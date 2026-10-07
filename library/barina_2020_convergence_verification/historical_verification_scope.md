@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-11T02:57:42Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:44:41Z
 ---
 
 # barina_2020_convergence_verification/historical_verification_scope
@@ -70,7 +70,7 @@ n/2,& n\equiv 0\pmod 2.
 $$
 
 These are the source's ordinary and shortcut conventions on positive integers.
-“Converges” refers to entering the cycle through 1, rather than a numerical
+Convergence here means entering the cycle through 1, rather than a numerical
 limit of the sequence. The historical sentence reports verification of this
 conjecture; it does not separately state a numbered theorem for $T$ or give a
 per-start trace to 1. The displayed relation between the conventions is source

@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T08:44:12Z
+updated: 2026-10-07T11:56:30Z
 ---
 
 # bugeaud_yao_2017_padic_irrationality_exponents
@@ -45,8 +45,10 @@ rho = limsup n_{i+1}/n_i, so exponent 2 when rho = 1; the Remark after its
 proof extends to rational arguments b = r p^w / s (r != 0, s > 0 coprime,
 p dividing neither). The proof of Theorem 1.1 displays the exact Thue-Morse
 functional equation z - (1-z^2)F(z) + (1-z^2)(1-z)F(z^2) = 0, and Theorem
-4.1's proof supplies the nonzero Hankel subsequence from
-non-eventual-periodicity. Consumed by
+4.1's proof supplies the nonzero Hankel subsequence with rho = 1 from the
+ultimate periodicity of the Hankel sequence of f mod 2 once f mod 2 is not
+rational, which for Thue-Morse the proof of Theorem 1.1 draws from the
+non-eventual-periodicity of (t_n mod 2). Consumed by
 [[../wiki/research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/w_tm_witness_kill/_index|w_tm_witness_kill]]
 at (p, w, r, s) = (2, 7, 1, 243): F(128/243) transcendental in Q_2, hence
 the W_TM corner word's 2-adic seed is transcendental — one countable

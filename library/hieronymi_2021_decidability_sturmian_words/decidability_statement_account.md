@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-14T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:54:44Z
 ---
 
 # hieronymi_2021_decidability_sturmian_words/decidability_statement_account
@@ -37,21 +37,21 @@ preprint text is established here.
 > $\mathrm{FO}(\mathcal K_{\mathrm{char}})$ are decidable.
 
 The theorem's footnote 2 defines the first-order logical theory of a class:
-given a signature $\mathcal L_0$ and a class $\mathcal K$ of
-$\mathcal L_0$-structures, $\mathrm{FO}(\mathcal K)$ is the set of all
-$\mathcal L_0$-sentences true in **all** structures in $\mathcal K$.
+for a signature $\mathcal L_0$ and a class $\mathcal K$ of
+$\mathcal L_0$-structures, $\mathrm{FO}(\mathcal K)$ consists of the
+$\mathcal L_0$-sentences that hold in **every** structure of $\mathcal K$.
 The sentence above has no additional printed hypothesis or exception;
 its classes and their restrictions are defined immediately before it.
 
 On printed 12:2 (file page 2), the source first lets $\alpha,\rho\in\mathbb R$
-with $\alpha$ irrational. Its **Sturmian word with slope $\alpha$ and intercept
-$\rho$** is the infinite $\{0,1\}$-word
+with $\alpha$ irrational and defines its **Sturmian word with slope $\alpha$
+and intercept $\rho$** as the infinite word over $\{0,1\}$
 
 $$
 c_{\alpha,\rho}=c_{\alpha,\rho}(1)c_{\alpha,\rho}(2)\cdots
 $$
 
-such that, for all $n\in\mathbb N$,
+whose letters are given, for every $n\in\mathbb N$, by
 
 $$
 c_{\alpha,\rho}(n)

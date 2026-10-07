@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-17T15:02:42Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:43:15Z
 ---
 
 # Väänänen (2009): on arithmetic properties of q-series
@@ -48,12 +48,13 @@ and is not held separately.
 The survey covers arithmetic properties of values of q-series, the
 solutions of q-difference equations, in five sections: 1 Introduction (the
 q-exponential functions and the general series f_q(z) of display (1) with
-its q-difference equation), 2 Tschakaloff function (irrationality, linear
-independence and measures for the values of T_q(z) = Σ q^{binom(n+1, 2)}
+its q-difference equation), 2 Tschakaloff function (linear independence
+and its quantitative measures for the values of T_q(z) = Σ q^{binom(n+1, 2)}
 z^n under the survey's standing assumption 0 < |q| < 1, from Tschakaloff
-1921 and Skolem through the quantitative forms),
+1921 and Skolem 1949 through the quantitative forms, the transcendence of
+T_q(α) recorded as open, and the [VZ3] results for different parameters),
 3 Results by using ideas of Siegel's method, 4 Results by Bézivin's method,
-and 5 Other functions, followed by the reference list on pages 58–59.
+and 5 Other functions f_q(z), followed by the reference list on pages 58–59.
 
 The corpus consumes no theorem of the survey. Its first use is
 bibliographic: page 49 of Section 2 records that quantitative forms of

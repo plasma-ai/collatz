@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T12:07:36Z
 ---
 
 # calegari_dimitrov_tang_2024_holonomy_bounds
@@ -38,20 +38,19 @@ holonomy bounds for spaces of power series. Consumed as a named
 candidate:
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
 sources_and_sharpening ledger names this arXiv id in the same
-holonomy-program row as the held 2025 survey, with the charge
-"re-check when the full development lands" -- this holding is that
-full development]]; any effective mu < 14.3 for the (ln 2, ln 3)
-plane extracted from this machinery propagates
+holonomy-program row as the held 2025 survey and charges this card
+with the re-check of the full development for a named measure -- this
+holding is that full development]]; any effective mu < 14.3 for the
+(ln 2, ln 3) plane extracted from this machinery propagates
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328's u=1 kill
 threshold]] below 2^295.
 
 Read status: unread — no theorem of this development is consumed; the
 corpus consumes the paper only as a named candidate source on L328's
-holonomy row (arXiv id and genre), and the charge "re-check when the
-full development lands" is now a reading task against this held text
-(read it for a named (mu, kappa, q0) in the (ln 2, ln 3) plane) that
-the holonomy ICM lead records as open — an open prior-art debt named
-as such; proofs not verified.
+holonomy row (arXiv id and genre), and the ledger's re-check charge is
+a reading task against this held text (read it for a named (mu, kappa,
+q0) in the (ln 2, ln 3) plane) that the holonomy ICM lead records as
+open — an open prior-art debt named as such; proofs not verified.
 
 
 ## Bounded locator coverage

@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T08:24:44Z
+updated: 2026-10-07T11:57:38Z
 ---
 
 # OpenAI (2026): Thompson's group F is nonamenable
@@ -77,12 +77,12 @@ and a δ > 0 with ||f(x) − x|| ≥ δ for all x in B (Benyamini–Sternfeld
 fact: for pairs I < J and I' < J' of basic dyadic intervals with endpoints
 in (0, 1), where I < J requires a positive gap, some h in F carries I onto
 I' and J onto J' affinely. With a Lipschitz constant L for f and an
-integer D > 4L²/δ² (display (2.4), page 4), each basic dyadic partition T
-receives a color p(T) in B by recursion on its number of cells: f applied
-to the mean of the colors of the normalized restrictions of T to D fixed
-separated internal intervals I_1 < ... < I_D, and 0 when T does not
-respect every I_j (display (2.5), page 4). Proposition 2.3 (page 5): for
-one finite set S ⊂ F of transports, fixed before any test set, every
+integer D ≥ 2 with D > 4L²/δ² (display (2.4), page 4), each basic dyadic
+partition T receives a color p(T) in B by recursion on its number of
+cells: f applied to the mean of the colors of the normalized restrictions
+of T to D fixed separated internal intervals I_1 < ... < I_D, and 0 when
+T does not respect every I_j (display (2.5), page 4). Proposition 2.3 (page 5):
+for one finite set S ⊂ F of transports, fixed before any test set, every
 nonempty finite A ⊂ F satisfies max over h in S of |hA △ A|/|A| at least
 (δ²/L² − 4/D)/(4(1 − 1/D)), which is positive and independent of A. The
 argument (pages 5–7) averages over A: exact covariance of normalized
@@ -120,9 +120,9 @@ implication (page 1), Theorem 1.1 (page 1), Lemma 1.2 (page 2), Lemma 2.2
 (page 4), the coloring recursion and the parameter choice (displays
 (2.4)–(2.5), page 4), Proposition 2.3 (page 5), the proof of Theorem 1.1
 (page 7), Corollaries 3.1 and 3.2 (pages 7–8) and Proposition A.1 (page
-8): each was read clause by clause in the canonical conversion beside the
-PDF and located on the page images of pages 1–10, which also fix the
-numbering used here (the conversion renumbers results consecutively). The
+8): each was compared clause by clause with the page images of pages 1–8,
+which fix the labels and page numbers used here (the canonical conversion
+beside the PDF, a reading aid, renumbers results consecutively). The
 proof of Proposition 2.3 (pages 5–7) was read for its architecture and is
 not verified. Not read: the proofs of Lemmas A.2 and A.3 and of
 Proposition A.1 (pages 9–11) and the references (pages 12–13). No proof

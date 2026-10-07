@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T20:48:36Z
-updated: 2026-10-07T08:24:55Z
+updated: 2026-10-07T11:56:30Z
 ---
 
 # Ostrowski (1922): remarks on the theory of Diophantine approximation
@@ -148,7 +148,7 @@ x^{(k+1)} = 0. Read clause by clause, this is the existence half of the
 system: every positive integer x is a sum of convergent denominators with
 positive digits at strictly decreasing indices, each digit the integer part
 of its remainder divided by its denominator, and x < q_{m+1} puts the top
-index at or below m. Page 80 asserts the digit bound, "da b^{(e)} <=
+index at or below m. Page 80 asserts the digit bound, "da b^{(e)} ≦
 a_{i_e+1} ist" (page 80), without argument; that it follows in one line
 from x^{(e)} < q_{i_e+1} = a_{i_e+1} q_{i_e} + q_{i_e-1}, by the recurrence
 and the positivity of the denominators, is this card's remark, not the

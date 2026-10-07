@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-13T00:00:00Z
-updated: 2026-10-07T08:32:04Z
+updated: 2026-10-07T11:57:38Z
 ---
 
 # hieronymi_terry_2014_ostrowski_addition_automata/addition_recognizability_statement_account
@@ -167,31 +167,27 @@ The immediate preface lets $\Sigma$ be a finite set and denotes the set of
 words of finite length on $\Sigma$ by $\Sigma^*$. Its external-reading
 pointer is not used as an additional definition or theorem.
 
-**Definition 3.1** calls a nondeterministic finite automaton $\mathcal A$
-over $\Sigma$ a quadruple $(S,I,T,F)$, with these components:
+**Definition 3.1** defines a nondeterministic finite automaton
+$\mathcal A$ over $\Sigma$ as a quadruple $(S,I,T,F)$: a finite nonempty
+set $S$ of states, a set $I\subseteq S$ of initial states, a nonempty
+transition table $T\subseteq S\times\Sigma\times S$, and a set
+$F\subseteq S$ of final states.
 
-- $S$ is a finite nonempty set, called the set of states of $\mathcal A$.
-- $I$ is a subset of $S$, called the set of initial states.
-- $T\subseteq S\times\Sigma\times S$ is a nonempty set, called the
-  transition table of $\mathcal A$.
-- $F$ is a subset of $S$, called the set of final states of $\mathcal A$.
-
-It says that an automaton $\mathcal A=(S,I,T,F)$ is deterministic if $I$
-contains exactly one element and, for every $s\in S$ and $w\in\Sigma^*$,
-there is exactly one $s'\in S$ such that $(s,w,s')\in T$. The star in this
-printed $w\in\Sigma^*$ clause is retained; no transition-extension
+The automaton is deterministic when $I$ has exactly one element and, in
+the printed clause, “for every $s\in S$ and $w\in\Sigma^*$ there is
+exactly one $s'\in S$ such that $(s,w,s')\in T$” (page 10). The star in
+this printed $w\in\Sigma^*$ clause is retained; no transition-extension
 definition or replacement by a letter is supplied here.
 
-It says that an automaton $\mathcal A$ on $\Sigma$ accepts a word
-$w=w_n\ldots w_1\in\Sigma^*$ if there is a sequence
-$s_n,\ldots,s_1,s_0\in S$ such that $s_n\in I$, $s_0\in F$, and,
-for $i=1,\ldots,n$, $(s_i,w_i,s_{i-1})\in T$. Both the word order and
-the initial/final state indices are preserved as printed.
+A word $w=w_n\ldots w_1\in\Sigma^*$ is accepted by $\mathcal A$ when some
+states $s_n,\ldots,s_1,s_0\in S$ have $s_n$ initial, $s_0$ final and
+$(s_i,w_i,s_{i-1})\in T$ for $i=1,\ldots,n$. Both the word order and the
+initial/final state indices are preserved as printed.
 
-A subset $L\subseteq\Sigma^*$ is recognized by $\mathcal A$ if $L$ is
-the set of $\Sigma$-words accepted by $\mathcal A$. The definition calls
-$L\subseteq\Sigma^*$ recognizable if $L$ is recognized by some
-deterministic finite automaton.
+A subset $L\subseteq\Sigma^*$ is recognized by $\mathcal A$ when it is
+exactly the set of $\Sigma$-words that $\mathcal A$ accepts, and the
+definition calls $L\subseteq\Sigma^*$ recognizable when some
+deterministic finite automaton recognizes it.
 
 The interposed recognizable-language equivalence attributed to [11], after
 Definition 3.1 and before the convolution paragraph, is outside the reading
@@ -201,22 +197,19 @@ coverage. No equivalence theorem or external reference is credited here.
 
 The selected paragraph lets $\Sigma$ be a set containing $0$, lets
 $z=(z_1,\ldots,z_n)\in(\Sigma^*)^n$, and lets $m$ be the maximal length
-of $z_1,\ldots,z_n$. It adds to each $z_i$ the necessary number of zeros
-to get a word $z_i'$ of length $m$. The side on which these zeros are added
-is not explicitly specified in this paragraph.
+of $z_1,\ldots,z_n$. It pads each $z_i$ with zeros to a word $z_i'$ of
+length $m$. The side on which these zeros are added is not explicitly
+specified in this paragraph.
 
-The convolution of $z$ is the word
-$z_1*\cdots*z_n\in(\Sigma^n)^*$ whose $i$-th letter is the element of
-$\Sigma^n$ consisting of the $i$-th letters of $z_1',\ldots,z_n'$.
+The convolution $z_1*\cdots*z_n$ of $z$ is then a word over the alphabet
+$\Sigma^n$ whose $i$-th letter is the $n$-tuple formed by the $i$-th
+letters of the padded words $z_1',\ldots,z_n'$.
 
-**Definition 3.2.** A subset $X\subset(\Sigma^*)^n$ is
-$\Sigma$-recognizable if the set
+Definition 3.2 is quoted from page 10:
 
-$$
-\{z_1*\cdots*z_n:(z_1,\ldots,z_n)\in X\}
-$$
-
-is $\Sigma^n$-recognizable.
+> **Definition 3.2.** A subset $X\subset(\Sigma^*)^n$ is
+> $\Sigma$-recognizable if the set
+> $\{z_1*\cdots*z_n:(z_1,\ldots,z_n)\in X\}$ is $\Sigma^n$-recognizable.
 
 The source's $\subset$ symbol, input tuple type, coordinate order and final
 $\Sigma^n$-recognizable qualification are retained. No strict-inclusion
@@ -225,15 +218,17 @@ representation-reminder paragraph nor the convolution footnote is included.
 
 ## Definition 3.3, file/printed page 11
 
-**Definition 3.3.** Let $X\subseteq\mathbb N^n$. We say that $X$ is
-$a$-recognizable if the set
+Definition 3.3 is quoted from page 11:
 
-$$
-\{(0^{l_1}\rho_a(N_1),\ldots,0^{l_n}\rho_a(N_n)):
-  (N_1,\ldots,N_n)\in X,\ l_1,\ldots,l_n\in\mathbb N\}
-$$
-
-is $\Sigma_a$-recognizable.
+> **Definition 3.3.** Let $X\subseteq\mathbb N^n$. We say that $X$ is
+> $a$-recognizable if the set
+>
+> $$
+> \{(0^{l_1}\rho_a(N_1),\ldots,0^{l_n}\rho_a(N_n)):
+>   (N_1,\ldots,N_n)\in X,\ l_1,\ldots,l_n\in\mathbb N\}
+> $$
+>
+> is $\Sigma_a$-recognizable.
 
 The zeros are explicit prefixes here and the lengths $l_1,\ldots,l_n$ are
 separately quantified as printed. This records Definition 3.3; it supplies no

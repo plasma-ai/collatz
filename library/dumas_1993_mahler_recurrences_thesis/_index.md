@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-17T04:49:53Z
-updated: 2026-10-07T11:05:11Z
+updated: 2026-10-07T11:45:49Z
 ---
 
 # Dumas (1993): Récurrences mahlériennes (thesis, third edition 2017)
@@ -39,11 +39,12 @@ the term is unstated. Held as
 
 The thesis treats Mahler recurrences (functional equations under z ↦ z^B),
 B-regular series, and the asymptotics of automatic sequences. Its Théorème 31
-(Théorème de structure) closes section 7.1 "Classification" of chapter 7
-"Asymptotique des suites mahlériennes" on printed page 153, PDF page 157 (the
-page's running head already reads 7.2; section 7.2 "Séries B-régulières" opens
-on the next page). It states that a Mahler series is the quotient of a series
-and an infinite product that are both B-regular and analytic in the unit disk.
+(Théorème de structure) is the last result of section 7.1 "Classification" of
+chapter 7 "Asymptotique des suites mahlériennes", on printed page 153, PDF
+page 157 (a remark paragraph and Figure 7.1 follow it; the page's running head
+already reads 7.2, and section 7.2 "Séries B-régulières" opens on the next
+page). It states that a Mahler series is the quotient of a series and an
+infinite product that are both B-regular and analytic in the unit disk.
 [[bell_coons_rowland_2013_mahler_dichotomy/_index|Bell, Coons and
 Rowland (2013)]] restate this result as their Theorem 3 (Structure Theorem of
 Dumas), journal page 4, citing "[4, Theorem 31]", on the way to the

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:59:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:57:05Z
 ---
 
 # Lemma 4: the Padé determinant of consecutive approximant pairs
@@ -22,18 +22,20 @@ updated: 2026-10-05T06:03:24Z
 
 Setting (§1, page 390): F(a, β, γ, z) = 1 + (aβ/(1·γ)) z +
 (a(a + 1)β(β + 1)/(1·2·γ(γ + 1))) z² + ... is the hypergeometric series.
-Lemma 1: let n_1, n_2 be positive integers with n = n_2 + n_1 and n_2 ≥ n_1,
-and put G(z) = F(−1/2 − n_2, −n_1, −n, z), H(z) = F(1/2 − n_1, −n_2, −n, z)
-and E(z) = F(n_2 + 1, n_1 + 1/2, n + 2, z)/F(n_2 + 1, n_1 + 1/2, n + 2, 1);
-then G(z) and H(z) are polynomials of degree n_1 and n_2 respectively and
-G(z) − √(1 − z) H(z) = z^{n+1} G(1) E(z).
+Lemma 1 (page 390): for positive integers n_1 ≤ n_2 with n = n_1 + n_2,
+the functions G(z) = F(−1/2 − n_2, −n_1, −n, z) and
+H(z) = F(1/2 − n_1, −n_2, −n, z) are polynomials, of degrees n_1 and n_2,
+and the remainder G(z) − √(1 − z) H(z) equals z^{n+1} G(1) E(z) with
+E(z) = F(n_2 + 1, n_1 + 1/2, n + 2, z)/F(n_2 + 1, n_1 + 1/2, n + 2, 1).
 
-Lemma 4 (page 392). Denote
+Lemma 4 (page 392). Let G*, H* be the approximants of Lemma 1 for the next
+index pair (n_1 + 1, n_2 + 1), with n + 2 in place of n:
 
     G*(z) = F(−1/2 − (n_2 + 1), −(n_1 + 1), −(n + 2), z),
     H*(z) = F(1/2 − (n_1 + 1), −(n_2 + 1), −(n + 2), z).
 
-Then G*(z) H(z) − H*(z) G(z) = c · z^{n+1} for some constant c ≠ 0.
+Then the determinant G*(z) H(z) − H*(z) G(z) equals c · z^{n+1} for a
+non-zero constant c.
 
 ## Proof and use
 

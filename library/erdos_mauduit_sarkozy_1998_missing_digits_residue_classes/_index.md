@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T11:41:29Z
-updated: 2026-10-07T10:57:26Z
+updated: 2026-10-07T11:44:41Z
 ---
 
 # Erdős–Mauduit–Sárközy (1998): integers with missing digits I, distribution in residue classes
@@ -46,8 +46,8 @@ pages carrying the printed pages 99–120, the publisher's 1998 typeset
 file with a text layer that drops the diacritics and renders many
 symbols wrongly (ε, ≤, ⊂, − and the script letters), so displays must
 be read on the page images; the first page prints "Copyright © 1998 by
-Academic Press. All rights of reproduction in any form reserved." and
-no license notice. Held as
+Academic Press" and "All rights of reproduction in any form reserved."
+and no license notice. Held as
 [erdos_mauduit_sarkozy_1998_missing_digits_residue_classes.pdf](erdos_mauduit_sarkozy_1998_missing_digits_residue_classes.pdf):
 261,795 bytes.
 

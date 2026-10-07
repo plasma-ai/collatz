@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T10:01:41Z
+updated: 2026-10-07T11:57:38Z
 ---
 
 # bourgain_varju_2010_expansion_sld
@@ -44,7 +44,7 @@ lead, "literally the named reopen condition"]]. Prospective — the corpus names
 no expansion literature and the lead is dormant, unwalked.
 
 Read status: unread — no consumer. The corpus names the paper once, as
-the "multi-scale template" for a uniform-in-level twist on L526's
+the multi-scale template for a uniform-in-level twist on L526's
 corner-displacement backlog, and L528's shallow-hover door names the
 reopen condition without citing it; no statement is consumed and none has
 been read against the text.

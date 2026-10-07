@@ -58,7 +58,7 @@ status: proved
 tier: 0
 depends_on: [L260, L261, L328]
 created: 2026-07-24T07:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-07T12:25:35Z
 ---
 
 # theory/g2_divergence/z/L346_balanced_word_kill
@@ -128,10 +128,21 @@ two-sided where the words here are one-sided (its beam theorems
 frequency alpha counts b's per cell, the slope here being
 alpha/(1 + alpha), so its formulas agree with the page's only after
 that change of variable. Proposition J7's rotation-word setting
-flags two more -- factor complexity 2n (Alessandri-Berthé) and the
+flags two more -- eventual factor complexity 2n under rational
+independence (Alessandri-Berthé) and the
 bounded-remainder characterization placing its words outside the
 balanced stratum (Kesten) -- both held on
 the symbolic shelf, whose [[../library/alessandri_berthe_1998_three_distance_theorems/_index|Alessandri-Berthé]] and [[../library/kesten_1966_bounded_remainder/theorem_4|Kesten Theorem 4]] pages record these source imports.
+Alessandri-Berthé's Theorem 10 (author-copy p. 16) is claims checked on its
+card for its statement, definitions and first remark, proof unread: an
+irrational rotation's interval coding on p arcs has p(n) = an + b for every
+n >= max(n^(1), n^(2)), n^(1) the connectedness index and n^(2) the
+smallest index at which the backward boundary-return count k_n reaches its
+limit a; when 1, alpha and the boundaries are rationally independent,
+n^(2) = 0, b = 0 and a = p -- the 2n cited here, for p = 2, from n^(1) on.
+Whether J7's two-boundary coding and its exclusion c not in Z + alpha Z
+meet these hypotheses is unresolved on that card, which establishes no
+all-length 2n for this page.
 Kesten's Theorem 4 (p. 193) is claims checked for its opening-page statement
 and definitions only: fixed xi in [0,1], 0 <= a < b <= 1, b-a < 1,
 and the count of integers 1 <= k <= M with a <= {k xi} < b.

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-06T00:00:00Z
-updated: 2026-10-07T08:24:44Z
+updated: 2026-10-07T11:57:38Z
 ---
 
 # Theorem 1.1: Thompson's group F is not amenable
@@ -64,10 +64,10 @@ uncarded here).
 definitions and display (1.1) (page 1), Lemma 1.2 (page 2), Lemma 2.1
 (page 3), Lemma 2.2 and displays (2.4)–(2.5) (page 4), Proposition 2.3
 (page 5), the proof of Theorem 1.1 (page 7) and Proposition A.1 (page 8)
-were read clause by clause in the canonical conversion beside the PDF
-(the conversion numbers them Theorem 1, Lemma 2, Lemma 3, Lemma 4,
-Proposition 5 and Proposition 8; its lines 21, 35, 67, 75, 131, 205 and
-229) and located on the page images, which fix the numbering used here.
+were compared clause by clause with the page images, which fix the labels
+and page numbers used here; the canonical conversion beside the PDF, a
+reading aid, numbers them Theorem 1, Lemma 2, Lemma 3, Lemma 4,
+Proposition 5 and Proposition 8 (its lines 21, 35, 67, 75, 131, 205 and 229).
 The proof of Proposition 2.3 (Section 2.3, pages 5–7: the correlation
 comparison through exact covariance, the variance estimate and the
 averaged displacement bound) was read for its structure and is not

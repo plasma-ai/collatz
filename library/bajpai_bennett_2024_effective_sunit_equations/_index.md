@@ -6,7 +6,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:42:18Z
 ---
 
 # bajpai_bennett_2024_effective_sunit_equations
@@ -22,7 +22,7 @@ updated: 2026-10-05T06:03:24Z
 ## Source and access
 
 Prajeet Bajpai and Michael A. Bennett, *Effective S-unit equations beyond
-three terms: Newman's conjecture*, Acta Arithmetica 214 (2024), 421–458,
+3 terms: Newman's conjecture*, Acta Arithmetica 214 (2024), 421–458,
 [DOI](https://doi.org/10.4064/aa230725-14-9).
 Inspected version: [arXiv:2308.05162v1](https://arxiv.org/abs/2308.05162v1),
 9 August 2023; the manuscript date is 11 August 2023. This preprint supplies

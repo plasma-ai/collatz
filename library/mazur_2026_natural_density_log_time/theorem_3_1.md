@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T23:13:06Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T12:21:20Z
 ---
 
 # Theorem 3.1: two-block transport and scheduled hitting
@@ -24,44 +24,47 @@ updated: 2026-10-05T06:03:24Z
 
 Setting (Section 2, pages 4–5). For odd N and real x ≥ 1 the extended-natural
 first-passage time is T_x(N) = min{m ∈ N : Syr^m(N) ≤ x} when that set is
-nonempty and ∞ otherwise (display (9)); the first-passage location is
-Pass_x(N) = Syr^{T_x(N)}(N) on a hit and is totalized to the distinguished
-value 1 on no hit, following Tao's convention, so that the pass law is a
-probability measure on [1, ⌊x⌋]. Following Tao's concrete choice,
-α = 1001/1000, and for y ≥ 1 the block is
+nonempty and ∞ otherwise (display (9)); the first-passage location Pass_x(N)
+is Syr^{T_x(N)}(N) when the orbit comes down to x and, by the totalization
+convention the paper takes from Tao, the value 1 when it never does, so that
+the pass law is a probability measure on [1, ⌊x⌋]. The scale exponent is
+Tao's α = 1001/1000, and for y ≥ 1 the block is
 B_y = {N ∈ N : N odd, ⌈y⌉ ≤ N ≤ ⌊y^α⌋}. On a nonempty block the
 natural-counting law is U_y = Unif(B_y) and the logarithmic law is
 L_y(N) = N^{-1}/Σ_{M ∈ B_y} M^{-1}. Expressions such as T_x(U_y) evaluate the
 function at a random input with law U_y, and L(·) denotes the resulting law.
 The full ℓ^1 distance is ‖μ − ν‖_1 = Σ_z |μ(z) − ν(z)| (display (10)),
 twice the other normalization of total variation. For x ≥ 2 (Section 3,
-page 5), write
+page 5), the schedule is
 
-    s(x) = ⌊log ⌊x⌋/(10 log 2)⌋.
+    s(x) = ⌊log ⌊x⌋/(10 log 2)⌋,
 
-Set
+and the two constants are
 
     C_hit = 184,    C_tr = 384256.    (11)
 
 **Theorem 3.1** (Two-block transport and scheduled hitting; pages 5–6). Fix d
-with 0 < d < 5/143. There is an x_0 ≥ 2 such that, whenever x ≥ x_0, the
-following bounds hold with the explicit, certified but not optimized
-constants in (11) for each y ∈ {x^α, x^{α²}}. The block B_y is nonempty, and
+with 0 < d < 5/143. Then there is a threshold x_0 ≥ 2 such that for every
+x ≥ x_0 and each of the two source scales y ∈ {x^α, x^{α²}}, the block B_y
+is nonempty and the two bounds
 
     P(T_x(U_y) > s(x)) ≤ C_hit x^{-1/32000},    (12)
 
-    ‖L(Pass_x(U_y)) − L(Pass_x(L_y))‖_1 ≤ C_tr (log x)^{-d}.    (13)
+    ‖L(Pass_x(U_y)) − L(Pass_x(L_y))‖_1 ≤ C_tr (log x)^{-d}    (13)
 
-The same literal d in (13) is available in Theorem 1.2.
+hold with the constants of (11), which the paper calls explicit and
+certified but not optimized. The paper adds that the d of (13) is the same
+literal exponent available in Theorem 1.2.
 
-The paper adds (page 6): the passage clause (13) is the checked ND-M2
-transport component; ND-M2's weaker never-hit bound and the separate stronger
-scheduled bound (12) both admit the witness 184, and equal witnesses do not
-identify the events. The scheduled no-hit estimate (12) is a genuine negative
-power of x, while the transport estimate (13) is a negative power of log x
-whose exponent is limited by a Diophantine phase estimate; since
-x^{-a} = o((log x)^{-d}) for a, d > 0, the exponent 1/32000 could be absorbed
-into any fixed logarithmic rate, but it is kept explicit and separate.
+The paper's remarks (page 6): the passage clause (13) is the checked ND-M2
+transport component; the weaker never-hit bound of ND-M2 and the stronger
+scheduled bound (12) happen to share the witness 184, which does not make
+them the same event. The scheduled no-hit bound (12) decays like a true
+negative power of x, while the transport bound (13) decays only like a
+negative power of log x, its exponent capped by a Diophantine phase
+estimate; since x^{-a} = o((log x)^{-d}) for a, d > 0, the exponent 1/32000
+could be absorbed into any fixed logarithmic rate, but it is kept explicit
+and separate.
 
 ## Proof and use
 

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T23:13:06Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T12:21:20Z
 ---
 
 # Theorem 1.1: natural-density logarithmic-time theorem
@@ -28,41 +28,42 @@ Syr(n) = (3n + 1)/2^{ν_2(3n+1)} (display (2)), one Syracuse step being the
 odd step with every immediately following halving. log is the natural
 logarithm. N = {0, 1, 2, ...}. A set A ⊆ N has natural density dens(A) when
 D_X(A) = #(A ∩ [0, X))/X converges as X → ∞ (display (7)), and a property P
-of odd integers holds on a set of "relative natural density one among the odd
-integers" when dens{N ∈ N : N odd and P(N)} = 1/2 (display (8)).
+of odd integers holds on a set of "relative natural density one among the
+odds" when dens{N ∈ N : N odd and P(N)} = 1/2 (display (8), page 4).
 
-**Theorem 1.1** (Natural-density logarithmic-time theorem; page 3). Set
+**Theorem 1.1** (Natural-density logarithmic-time theorem; page 3). The
+paper fixes the two clock constants
 
-    C_Syr = 501501/(5000 log 2),    C_Coll = 1509503/(5000 log 2).    (3)
+    C_Syr = 501501/(5000 log 2),    C_Coll = 1509503/(5000 log 2)    (3)
 
-Then the following statements hold.
+and proves two density statements about them.
 
-(i) If f : N → R tends to +∞ along the odd integers, then the odd inputs N
-for which there is an m ∈ N satisfying
+(i) Let f : N → R tend to +∞ along the odd integers. Then the set of odd N
+that have some m ∈ N with
 
     m ≤ C_Syr log N,    Syr^m(N) < f(N)
 
-have relative natural density one among the odd integers.
+has relative natural density one among the odd integers.
 
-(ii) If f : N → R tends to +∞, then the positive integers N for which there
-is an m ∈ N satisfying
+(ii) Let f : N → R tend to +∞. Then the set of positive integers N that have
+some m ∈ N with
 
     m ≤ C_Coll log N,    Col^m(N) < f(N)
 
-have natural density one.
+has natural density one.
 
-Moreover, C_Syr < 145 and C_Coll < 436.
+The theorem closes with the numerical bounds C_Syr < 145 and C_Coll < 436.
 
-The paper adds (page 3): the hypothesis in part (i) is deliberately weaker,
-growth being required only along odd arguments, while part (ii) uses growth
-along all natural numbers; the conclusion is strict, < f(N), not merely
-≤ f(N). The abstract (page 1) says that only the clock is uniform and that
-the density-one set may depend on f; the introduction (page 2) writes the
-quantifier order as ∃C ∀f, not ∀f ∃C_f. Section 6 (page 15) records the
-closed forms: the elementary estimate 0.693 < log 2 gives the two integer
-bounds; the exact coefficients are approximately 144.7026 and 435.5505; with
-the budget written against log_2 N the coefficients become
-501501/5000 = 100.3002 and 1509503/5000 = 301.9006.
+The paper's remarks (page 3): part (i) asks less of f than part (ii), growth
+along the odd arguments only against growth along all of N, and the hit
+below f(N) is strict, not ≤ f(N). The abstract (page 1) stresses that the
+uniformity lies in the clock alone and that the density-one set is allowed to
+depend on f; the introduction (page 2) writes the quantifier order as ∃C ∀f,
+not ∀f ∃C_f. Section 6 (page 15) records the closed forms: the elementary
+estimate 0.693 < log 2 gives the two integer bounds; the exact coefficients
+are approximately 144.7026 and 435.5505; with the budget written against
+log_2 N the coefficients become 501501/5000 = 100.3002 and
+1509503/5000 = 301.9006.
 
 ## Proof and use
 

@@ -15,7 +15,7 @@ license:
   rozier_2017_lower_bound_hypothesis_arxiv_v4.pdf: reserved
   rozier_2017_lower_bound_hypothesis_journal.pdf: reserved
 created: 2026-09-09T18:03:29Z
-updated: 2026-10-07T07:36:37Z
+updated: 2026-10-07T12:09:31Z
 ---
 
 # Rozier (2017): the 3x+1 problem, a lower bound hypothesis
@@ -67,9 +67,9 @@ Approximatio Commentarii Mathematici **56** (2017), no. 1, 7–23, DOI
 94A17 (arXiv record). The inspected copy is the journal's open file at Project
 Euclid
 (`https://projecteuclid.org/journals/functiones-et-approximatio-commentarii-mathematici/volume-56/issue-1/The-3x1-problem-a-lower-bound-hypothesis/10.7169/facm/1583.pdf`),
-17 pages, header "Functiones et Approximatio 56.1 (2017), 7–23, doi:
-10.7169/facm/1583"; PDF page n is printed page n + 6, and page numbers below
-are the printed ones. Held as
+17 pages, its first-page header reading "Functiones et Approximatio",
+"56.1 (2017), 7–23" and "doi: 10.7169/facm/1583" on three lines; PDF page n
+is printed page n + 6, and page numbers below are the printed ones. Held as
 [rozier_2017_lower_bound_hypothesis_journal.pdf](rozier_2017_lower_bound_hypothesis_journal.pdf):
 554,430 bytes. The preprint [arXiv:1510.01610](https://arxiv.org/abs/1510.01610)
 (v1 6 October 2015 to v4 17 November 2016, "to appear in Functiones et
@@ -133,14 +133,15 @@ c(2^j − 1) ≥ −log(1 − 2^{-j})/log j (display (20)).
 (page 14) states that LBH implies that every positive integer's
 trajectory reaches the trivial cycle. Theorem 4.1 (page 16) derives from
 LBH the bounds σ_∞(n) ≤ γ_H log n + O(log log n) on the total stopping
-time and log t(n) ≤ 2 log n + O(log log n) on the maximum excursion, with
-γ_H = (log 2 − r_H log 3)^{-1}, and Corollary 4.3 (page 19) identifies
-γ_H with the random-walk constant γ_RW ≈ 41.677647 of the stochastic
-models. Section 5 (pages 19–20) analyzes a uniform random model that
-suggests C > 3/2 suffices and lists three reasons the model may mislead;
-reason (ii) reads: "The values min I_0(j, q) and min I_0(j + 1, q) are
-often equal, and thus, correlated. For example, min I_0(50, 30) =
-min I_0(51, 30) = 103." Section 6 treats the case q = j − 1:
+time and log t(n) ≤ 2 log n + O(log log n) on the maximum excursion, for
+integers n ≥ 2, with γ_H = (log 2 − r_H log 3)^{-1}, and Corollary 4.3
+(page 19) identifies γ_H with the random-walk constant γ_RW ≈ 41.677647
+of the stochastic models. Section 5 (pages 19–20) analyzes a uniform
+random model that suggests C > 3/2 suffices and lists three reasons the
+model may mislead; reason (ii) reads: "The values min I_0(j, q) and
+min I_0(j + 1, q) are often equal, and thus, correlated. For example,
+min I_0(50, 30) = min I_0(51, 30) = 103." Section 6 treats the case
+q = j − 1:
 [[rozier_2017_lower_bound_hypothesis/lemma_6_1|Lemma 6.1]]
 (page 21) lists I_0(j, j − 1) = {n_{j,k}}_{k=0}^{j−1} explicitly through
 b_k(l) = 2^{-l} mod 3^k and bounds it below by 2^{j/(1+ρ)} − 2 (display

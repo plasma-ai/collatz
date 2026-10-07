@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T23:13:06Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T12:21:20Z
 ---
 
 # Proposition 3.2: Rhin phase gap
@@ -22,35 +22,36 @@ updated: 2026-10-05T06:03:24Z
 ## Statement
 
 For t ∈ R let ‖t‖_{R/Z} = inf_{k ∈ Z} |t − k| (Section 3.1, page 6). The
-phase estimate consumed by the transport proof has the form
+transport proof consumes a phase estimate of the shape
 
     ‖q log_2 3‖_{R/Z} ≥ c q^{1−κ}    (q ∈ N_{>0}),    (14)
 
-where 0 < c ≤ 1 and κ > 2.
+with a constant c in 0 < c ≤ 1 and an exponent κ > 2.
 
-**Proposition 3.2** (Rhin phase gap; page 6). There is a c ∈ (0, 1] for which
+**Proposition 3.2** (Rhin phase gap; page 6). Some constant c with
+0 < c ≤ 1 satisfies
 
-    ‖q log_2 3‖_{R/Z} ≥ c q^{-133/10}    (q ∈ N_{>0}).    (15)
+    ‖q log_2 3‖_{R/Z} ≥ c q^{-133/10}    for every q ∈ N_{>0}.    (15)
 
-Equivalently, (14) holds with κ = 143/10 = 14.3.
+That is, the phase estimate (14) holds with κ = 143/10 = 14.3.
 
 ## Proof and use
 
 **Read status: claims checked; printed proof read, not verified.** The
 statement, the definition of ‖·‖_{R/Z}, display (14) and the printed proof
 were read clause by clause on the page image of page 6. The proof invokes
-Rhin's Proposition (the paper's [13, p. 160, (7)]): for integers u_0, u_1,
-u_2 with H = max(|u_1|, |u_2|) ≥ 2, the form Λ = u_0 + u_1 log 2 + u_2 log 3
-satisfies |Λ| ≥ H^{-13.3}. It uses only the special case
-(u_0, u_1, u_2) = (0, −p, q): given q ≥ 1, choose a nearest integer p to
-q log_2 3; the form q log 3 − p log 2 is nonzero, since no positive power of
-2 equals a positive power of 3; since 3/2 < log_2 3 < 2, the nearest-integer
-choice gives 2 ≤ H = max(|p|, q) = max(p, q) ≤ 2q; hence
+Rhin's Proposition (the paper's [13, p. 160, (7)]), which bounds the form
+Λ = u_0 + u_1 log 2 + u_2 log 3 below by H^{-13.3} for integers u_0, u_1, u_2
+with H = max(|u_1|, |u_2|) ≥ 2, and uses it only in the special case
+(u_0, u_1, u_2) = (0, −p, q): for q ≥ 1 take an integer p nearest to
+q log_2 3; the form q log 3 − p log 2 cannot vanish, as no positive power of
+2 is a positive power of 3; because 3/2 < log_2 3 < 2, this p has
+2 ≤ H = max(|p|, q) = max(p, q) ≤ 2q; so
 ‖q log_2 3‖_{R/Z} = |q log 3 − p log 2|/log 2 ≥ (2^{-13.3}/log 2) q^{-13.3},
-and capping this constant by 1 proves the claim. The paper says the source is
-used only through a legitimate weakening of its constant-one three-term
-statement. The proof is the paper's; Rhin's Proposition itself is not checked
-here.
+and the smaller of this constant and 1 serves as the c of (15). The paper
+says the source is used "only through a legitimate weakening of its
+constant-one three-term statement". The proof is the paper's; Rhin's
+Proposition itself is not checked here.
 
 Corpus grounding. The printed input is the Proposition carded on
 [[rhin_1987_pade_effective_measures/proposition|Rhin's page 160, display (7)]],

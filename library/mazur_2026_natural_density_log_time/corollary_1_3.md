@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T23:13:06Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T12:21:20Z
 ---
 
 # Corollary 1.3: raw-time order optimality
@@ -22,24 +22,25 @@ updated: 2026-10-05T06:03:24Z
 
 ## Statement
 
-**Corollary 1.3** (Raw-time order optimality; page 4). For a
-natural-density-one set of positive integers N, there is an m ∈ N satisfying
+**Corollary 1.3** (Raw-time order optimality; page 4). There is a set of
+positive integers N of natural density one on which some m ∈ N satisfies
 
     log N/(2 log 2) < m ≤ C_Coll log N ≤ 436 log N,    Col^m(N) < √N.    (6)
 
-For every positive N, whether or not it lies in this density-one set, every
-m ∈ N for which Col^m(N) < √N automatically satisfies the first inequality in
-(6). Consequently the log N order of the raw time budget in Theorem 1.1 is
-optimal up to a multiplicative constant.
+The lower inequality in (6) is pointwise: for every positive N, inside or
+outside that density-one set, every m ∈ N with Col^m(N) < √N satisfies
+log N/(2 log 2) < m. The paper concludes that the log N order of the raw
+time budget in Theorem 1.1 cannot be lowered: it is optimal up to a
+multiplicative constant.
 
 Here Col is the raw map of display (1), C_Coll = 1509503/(5000 log 2) from
-display (3), and log is natural. The paper adds (page 4): this is an
-order-of-growth statement, not a claim that the constant 436 is sharp; for
-comparison, Inselmann's fixed-power trajectory results use the much smaller
-horizons 3/log(4/3) raw steps and 1/log(4/3) Syracuse steps per log N, the
+display (3), and log is natural. The paper adds (page 4): the corollary
+fixes the order of growth and makes no claim that 436 is sharp; for
+comparison, Inselmann's fixed-power trajectory results run on far shorter
+horizons, 3/log(4/3) raw steps and 1/log(4/3) Syracuse steps per log N, the
 tradeoff being that one clock here works for every diverging target; and
-there is no comparable pointwise lower bound for the Syracuse clock, since
-one Syracuse step can remove an arbitrarily large power of two.
+the Syracuse clock admits no pointwise lower bound of this kind, because a
+single Syracuse step may strip an arbitrarily large power of two.
 
 ## Proof and use
 

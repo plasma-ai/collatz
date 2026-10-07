@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:59:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:57:05Z
 ---
 
 # Lemma 6: the three-solution gap principle for x² − D = 2^n
@@ -20,15 +20,15 @@ updated: 2026-10-05T06:03:24Z
 
 ## Statement
 
-Lemma 6 (§5, page 397). Let D > 0, D ≡ 1 (mod 8), D not a square. Suppose
-there exist positive integers x, y, z, k, l, m such that x² − D = 2^k,
-y² − D = 2^l, z² − D = 2^m, m > l > k ≥ 1 and y − x ≥ 6. Then either
+Lemma 6 (§5, page 397). Fix D > 0 with D ≡ 1 (mod 8) and D not a square,
+and let positive integers x, y, z, k, l, m give three solutions
+x² − D = 2^k, y² − D = 2^l, z² − D = 2^m whose exponents satisfy
+m > l > k ≥ 1 and whose two smaller roots satisfy y − x ≥ 6. Then one of
+two cases holds:
 
-    (a)  m − 2l = 1  and
+    (a)  m − 2l = 1, and the six numbers are
          (x, y, z, k, l, m) = ((2^{l−2} − 17)/3, (2^{l−2} + 1)/3,
-                               (17·2^{l−2} − 1)/3, 5, l, 2l + 1),
-
-or
+                               (17·2^{l−2} − 1)/3, 5, l, 2l + 1);
 
     (b)  m − 2l ≥ 51.
 

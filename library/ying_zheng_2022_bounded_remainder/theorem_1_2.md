@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:13:31Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:56:30Z
 ---
 
 # Theorem 1.2: the one-sided boundedness criterion
@@ -32,18 +32,22 @@ convergents (p_n/q_n)_{n≥−2} are defined by
     p_{−2} = 0, p_{−1} = 1, q_{−2} = 1, q_{−1} = 0;
     p_n = a_n p_{n−1} + p_{n−2} and q_n = a_n q_{n−1} + q_{n−2}, for n ≥ 0.
 
-Theorem 1.2 (page 2). For α ∈ R^+ \ Q, c = h/k, let (a_n), (p_n/q_n) be
-the partial quotients and convergents of α respectively. Then the
-following statements are equivalent.
+Theorem 1.2 (page 2), restated in this card's words. Let α > 0 be
+irrational, with partial quotients (a_n)_{n≥0} and convergent
+denominators (q_n)_{n≥−2} as in the setting above, and let c = h/k with
+h, k coprime positive integers. The following three statements are
+equivalent, and they stay equivalent when "bounded above" is replaced
+by "bounded below" and "even" by "odd" in all three at once:
 
-- (1) (D_n(α, c)) is bounded from above (resp. below), i.e.
-  sup D_n(α, c) < +∞ (resp. inf D_n(α, c) > −∞);
-- (2) there exists even (resp. odd) m ≥ −1 such that for n ≥ 0,
-  k | q_{m+2n};
-- (3) there exists even (resp. odd) m ≥ −1 such that (a_0, a_1, ⋯, a_m)
-  is of type-k and k | a_{m+2n} for all n ≥ 1.
+- (1) the sequence (D_n(α, c)) is bounded above, that is
+  sup_n D_n(α, c) < +∞;
+- (2) for some even m ≥ −1, k divides q_{m+2n} for every n ≥ 0;
+- (3) for some even m ≥ −1, the tuple (a_0, a_1, …, a_m) is of type-k
+  and k divides a_{m+2n} for every n ≥ 1.
 
-(The definitions of tuples of type-k are introduced in § 4.)
+In the lower reading, (1) is inf_n D_n(α, c) > −∞ and m is odd in (2)
+and (3). Type-k tuples are defined in the paper's § 4, which this card
+has not read beyond their use in (3).
 
 ## Proof and use
 

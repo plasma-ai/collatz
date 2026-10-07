@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T17:59:05Z
-updated: 2026-10-07T10:57:26Z
+updated: 2026-10-07T11:57:05Z
 ---
 
 # Lemma 8: the two-solution gap principle from the unit group of Q(√d)
@@ -21,14 +21,15 @@ updated: 2026-10-07T10:57:26Z
 
 ## Statement
 
-Lemma 7 (§5, page 399), which the proof uses: let d ∈ N be square-free with
-d ≡ 1 (mod 8) and d > 1, and suppose there exist integers a, A, B, p, q ≠ 0
-with (A + B√d)/2 = ((p + qB√d)/2)^a, a > 1, p ≡ qB (mod 2); then a = 2 and
-p, q ∈ {−1, 1}.
+Lemma 7 (§5, page 399), which the proof uses: for a square-free d ∈ N with
+d ≡ 1 (mod 8) and d > 1, if integers a, A, B, p, q ≠ 0 satisfy
+(A + B√d)/2 = ((p + qB√d)/2)^a with exponent a > 1 and parity p ≡ qB
+(mod 2), then the exponent is a = 2 and p, q ∈ {−1, 1}.
 
-Lemma 8 (page 399). Let D > 0, D ≡ 1 (mod 8), D not a square. If
-A'² − D = 2^{n'}, A² − D = 2^n for some A, A', n, n' and n > n',
-2^{n'} > 49D, then
+Lemma 8 (page 399). Fix D > 0 with D ≡ 1 (mod 8) and D not a square, and
+let A'² − D = 2^{n'} and A² − D = 2^n be two solutions with n > n' and with
+the smaller power of two already large, 2^{n'} > 49D. Then the larger
+exponent satisfies
 
     n > (1/8.8) (log D/log 2) (2^{n'}/D)^{1/2}.
 

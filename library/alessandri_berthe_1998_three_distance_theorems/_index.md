@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T12:25:35Z
 ---
 
 # alessandri_berthe_1998_three_distance_theorems
@@ -59,9 +59,10 @@ its rotation/coding and factor-complexity definitions on pages 5–6;
 its connectedness-index definition and short-interval alternative on
 pages 14–15; its first rational-independence remark; and the endpoint and
 Sturmian qualifications on pages 6–7. This is source-statement reading and
-author comparison, not proof verification or independent acceptance. The
-unqualified `2n` attribution in L346 has not been matched to the source's
-hypotheses and threshold; no all-length `2n` conclusion for that consumer is
+author comparison, not proof verification or independent acceptance. L346's
+`2n` attribution carries the source's threshold and rational-independence
+condition (since 2026-10-07) but is not matched to the source's hypotheses
+here; no all-length `2n` conclusion for that consumer is
 established here. The three-distance hooks at L378's long-range zero-law door,
 L441's uniform-intercept door, L261 and L217 remain shape-only citation base,
 consumed at no strength; proofs not verified.

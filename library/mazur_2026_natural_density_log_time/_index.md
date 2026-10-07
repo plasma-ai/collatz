@@ -15,7 +15,7 @@ license:
   mazur_2026_natural_density_log_time.pdf: unstated
   proofatlas_checked_source_ca3dd0d63920.tar.gz: Apache-2.0
 created: 2026-09-09T23:13:06Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T11:57:05Z
 ---
 
 # Mazur (2026): natural-density almost-bounded orbits in logarithmic time
@@ -121,7 +121,7 @@ one Syracuse step is the odd step together with every immediately following
 halving; log is natural and log_2 is base two. N = {0, 1, 2, ...}. For
 A ⊆ N and X ∈ N_{>0}, D_X(A) = #(A ∩ [0, X))/X and dens(A) = lim D_X(A)
 when the limit exists (display (7), page 4), a half-open count; "relative
-natural density one among the odd integers" is encoded as
+natural density one among the odds" is encoded as
 dens{N ∈ N : N odd and P(N)} = 1/2 (display (8)). In the corpus's vocabulary
 the paper's Col is the ordinary map C (the corpus's T is the shortcut map
 (3n + 1)/2), and Syr is the odd-to-odd Syracuse map.

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:13:08Z
-updated: 2026-10-07T10:05:26Z
+updated: 2026-10-07T11:44:41Z
 ---
 
 # Theorem 1: the 2-adic series for Φ(1c_α)
@@ -49,7 +49,7 @@ for the lower mechanical word 0c_α (letters ⌊(j+1)α⌋ − ⌊jα⌋, j ≥ 
 **Read status: claims checked; proof not verified.** The proof is
 Section 3 (pages 149–155): the set M_2 of 2-adic integers whose digits
 form a rational or irrational upper mechanical word (Definition 10), the
-Halbeisen–Hungerbühler counting function ϕ (Definition 13), a right-gap
+Halbeisen–Hungerbühler function ϕ on words (Definition 13), a right-gap
 function on the rationals (Definition 16) and Lemmas 11–21; page 154
 states that Theorem 1 follows immediately from Lemma 17. The lemmas were
 not read.

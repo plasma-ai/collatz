@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T20:21:41Z
-updated: 2026-10-07T09:16:02Z
+updated: 2026-10-07T12:07:36Z
 ---
 
 # Yu (1998): p-adic logarithmic forms and group varieties I
@@ -115,7 +115,7 @@ factor a^n n^n (n+1)^{n+2} ω_q(n)/n! (n also enters the exponent n + 2
 of d/(f_𝔭 log p) and the term log(e^4 (n+1) d)), is at most 2 (a/2)^n
 n^n (n+1)^{n+2} by the page-31 bound on ω_q(n): the constant is
 super-exponential in the number of logarithms. Page 30 displays a bound
-the paper presents as a direct corollary of Theorem 1, ord_𝔭 Ξ < 12
+the paper presents as a simple consequence of Theorem 1, ord_𝔭 Ξ < 12
 (6(n+1) d/√(log p))^{2(n+1)} (p^{f_𝔭} − 1) log(e^5 nd) h_1 ⋯ h_n log B
 with h_j = max(h_0(α_j), log p) and B satisfying (1.8); the display
 stands before (1.2) and (1.9) are introduced and does not restate which

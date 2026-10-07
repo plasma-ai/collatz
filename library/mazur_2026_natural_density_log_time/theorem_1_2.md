@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T23:13:06Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-07T12:21:20Z
 ---
 
 # Theorem 1.2: quantitative fixed-target theorem
@@ -27,30 +27,31 @@ the odd-to-odd Syracuse map (3n + 1)/2^{ν_2(3n+1)}, log is natural,
 C_Syr = 501501/(5000 log 2) from display (3), and the count below is the
 inclusive real-endpoint count through ⌊x⌋ with a positive odd guard (page 4).
 
-**Theorem 1.2** (Quantitative fixed-target theorem; page 3). For every real d
-with
+**Theorem 1.2** (Quantitative fixed-target theorem; page 3). Let d be a real
+exponent in the open range
 
-    0 < d < 5/143
+    0 < d < 5/143.
 
-there is a constant C_d ≥ 0 such that, for all integers N_0 ≥ 2 and all real
-x ≥ 2,
+Then some constant C_d ≥ 0 bounds, for every integer target N_0 ≥ 2 and
+every real endpoint x ≥ 2, the proportion of odd N up to ⌊x⌋ whose timed
+Syracuse orbit never comes down to N_0:
 
     (1/x) #{N ∈ N : 1 ≤ N ≤ ⌊x⌋, N odd,
             ∄ m ∈ N : m ≤ C_Syr log N and Syr^m(N) ≤ N_0}
         ≤ C_d (log N_0)^{-d}.    (4)
 
-The same exponent d occurs in the underlying first-passage transport bound.
-In particular one may take
+The exponent d is the one of the underlying first-passage transport bound,
+and the paper names one admissible value,
 
     d_0 = 6993/200000 = 0.034965,    5/143 − d_0 = 1/28600000 > 0.    (5)
 
-The paper adds (page 3): the density prefactors implicit in the proof and the
-sufficiently-large threshold in the transport theorem are existential; the
-exponent d_0, the auxiliary no-hit exponent 1/32000 and both clocks in (3)
-are explicit; the exponent 1/32000 controls a different, polynomial no-hit
-error and is not part of the headline logarithmic rate. In (4) the bad event
-means exactly that the timed orbit has no value at most N_0, or equivalently
-that its timed minimum remains strictly above N_0. Section 3.6 (page 11) and
+The paper's remarks (page 3): the proof leaves the density prefactors
+existential, as the transport theorem leaves its sufficiently-large
+threshold, while d_0, the auxiliary no-hit exponent 1/32000 and both clocks
+in (3) are explicit; the exponent 1/32000 governs a separate, polynomial
+no-hit error outside the headline logarithmic rate; and the bad event in (4)
+is that the timed orbit takes no value ≤ N_0, that is, its timed minimum
+stays strictly above N_0. Section 3.6 (page 11) and
 Appendix D (page 24) explain the cap: the band-local analysis needs d < 1/20
 and d < 1/(2κ) for the phase exponent κ of
 [[mazur_2026_natural_density_log_time/proposition_3_2|Proposition 3.2]];

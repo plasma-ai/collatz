@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T18:13:31Z
-updated: 2026-10-07T06:07:46Z
+updated: 2026-10-07T12:16:15Z
 ---
 
 # Ying–Zheng (2022): one-sided boundedness of the local discrepancy
@@ -65,18 +65,20 @@ with convergents p_n/q_n defined by p_{−2} = 0, p_{−1} = 1, q_{−2} = 1,
 q_{−1} = 0, p_n = a_n p_{n−1} + p_{n−2}, q_n = a_n q_{n−1} + q_{n−2}
 (n ≥ 0).
 [[ying_zheng_2022_bounded_remainder/theorem_1_2|Theorem 1.2]]
-(page 2): for α ∈ R^+ \ Q and c = h/k, the following are equivalent:
-(1) (D_n(α, c)) is bounded from above (resp. below), i.e.
-sup D_n(α, c) < +∞ (resp. inf D_n(α, c) > −∞); (2) there exists even
-(resp. odd) m ≥ −1 such that k | q_{m+2n} for n ≥ 0; (3) there exists
-even (resp. odd) m ≥ −1 such that (a_0, a_1, ⋯, a_m) is of type-k and
-k | a_{m+2n} for all n ≥ 1 (type-k tuples are defined in § 4).
+(page 2), in this card's words: for such α and c = h/k, the sequence
+(D_n(α, c)) is bounded above, sup_n D_n(α, c) < +∞, exactly when some
+even m ≥ −1 has k dividing q_{m+2n} for every n ≥ 0, and exactly when
+some even m ≥ −1 has (a_0, a_1, …, a_m) a tuple of type-k and k dividing
+a_{m+2n} for every n ≥ 1; boundedness below, inf_n D_n(α, c) > −∞, is
+characterized the same way with m odd (type-k tuples are defined in
+§ 4).
 Theorem 1.3 (page 2): the set O_c of α ∈ R^+ \ Q with one-side-bounded
 (D_n(α, c)) is dense in R^+, of the first category, and of Hausdorff
 dimension in (0, 1), hence uncountable, Lebesgue-null and totally
 disconnected. § 2 (pages 3–5) describes the path: Lemma 2.1 (one point
-{jα}, 1 ≤ j ≤ q_n, per interval [r/q_n, (r+1)/q_n)), Proposition 2.2
-(the case k | q_n: D_{q_n} = 0 and D_{lq_n + j} = D_j), Proposition 2.3
+{jα}, 1 ≤ j ≤ q_n, per interval (r/q_n, (r+1)/q_n)), Proposition 2.2
+(the case k | q_n: D_{q_n} = 0 and D_{lq_n + j} = D_j for 1 ≤ j ≤ q_n
+and 0 ≤ l ≤ ⌊(q_{n+1} − j)/q_n⌋), Proposition 2.3
 (the case k ∤ q_n, n even) and Corollary 2.4; § 3 (pages 6–8) proves
 the convergent criterion (1) ⟺ (2); § 4 (pages 8–12) the partial
 quotient criterion through type-k tuples; § 5 (pages 12–15) the
