@@ -3,8 +3,9 @@ name: anatomy
 desc: |
   The corpus law: repository layout, precise claims, free-form research,
   evidence, verification tiers, generated views, source records, and
-  naming, followed by the Collatz-specific area names. Binding for every
-  contribution to wiki/ and library/, regardless of the tools used.
+  naming, followed by the Collatz-specific area names and rules for problem
+  pages and the library. Binding for every contribution to wiki/ and
+  library/, regardless of the tools used.
 tags: []
 sources: []
 created: 2026-07-23T11:32:25Z
@@ -32,7 +33,8 @@ claim. A source result has one canonical library page, linked wherever consumed.
 
 `lean/` holds the kernel corpus. `tools/` holds shared Python APIs, maintained
 commands, generators, and required checks; root `tests/` holds its test suite
-and repository-wide checks, outside the mathematical corpus. Root
+and repository-wide checks, outside the mathematical corpus. `scripts/` holds
+standalone maintenance programs run from the repository root. Root
 `pyproject.toml` owns packaging and check configuration, and tracked `uv.lock`
 pins the local `.venv/`. `docs/` holds repository conventions and method; none
 of its rules requires an agent harness. Optional integration instructions and

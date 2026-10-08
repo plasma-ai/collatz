@@ -29,20 +29,20 @@ Each fresh context first reads, from this worktree, `README.md`,
 `docs/anatomy.md` ("Evidence", "Naming", and "Collatz-specific"; the rest when
 the work touches cards or research pages), `campaign/AGENTS.md`, `docs/tools.md`
 ("Gate battery contract" and "Collatz-specific"; "Library surface" and "Ledger
-contract" when the product touches them), and `tools/README.md` ("Usage" and
-"Development"); root `AGENTS.md` is already loaded by the harness. The "Reading"
-section of `campaign/guides/research.md` governs every read beyond this list.
-Open `docs/approach_vetting.md` and the rest of `campaign/guides/research.md`
-only when the commission asks you to choose or attack a route;
-`docs/math_authoring.md` and
-`docs/weaving.md` before writing corpus pages; `docs/lean_authoring.md` before
-touching `lean/`; `campaign/guides/operations.md` and
-`campaign/guides/runtime.md` before intake, merges, commits, or closeout;
-`campaign/guides/children.md` before naming, composing, or launching a child,
-then the child station's README and `campaign/guides/commissioning.md` before
-launching it; and `docs/verification.md` with `campaign/guides/verification.md`,
-in full, before commissioning or grading independent review. The fresh
-CHALLENGE context reads only the list in its own step.
+contract" when the product touches them), and `tools/README.md` ("Evidence API"
+and "Repository gate"); root `AGENTS.md` is already loaded by the harness. The
+"Reading" section of `campaign/guides/research.md` governs every read beyond
+this list. Open `docs/approach_vetting.md` and the rest of
+`campaign/guides/research.md` only when the commission asks you to choose or
+attack a route; `docs/math_authoring.md` and `docs/weaving.md` before writing
+corpus pages; `docs/lean_authoring.md` before touching `lean/`;
+`campaign/guides/operations.md` and `campaign/guides/runtime.md` before intake,
+merges, commits, or closeout; `campaign/guides/children.md` before naming,
+composing, or launching a child, then the child station's README and
+`campaign/guides/commissioning.md` before launching it; and
+`docs/verification.md` with `campaign/guides/verification.md`, in full, before
+commissioning or grading independent review. The fresh CHALLENGE context reads
+only the list in its own step.
 
 Before implementing or running mathematical evidence, read `docs/evidence.md`.
 

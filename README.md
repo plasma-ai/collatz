@@ -31,14 +31,14 @@ toward them. The [library](library/_index.md) files the sources, each with its
 PDF, digest, and extracted results, and its
 [reading routes](library/reading_routes.md) lead from a mathematical question to
 the relevant papers; [research](wiki/research/_index.md) holds free-form working
-notes, [theory](wiki/theory/_index.md) holds precise claims at every status with
-their arguments and local evidence, and [problems](wiki/problems/_index.md)
-records the problems the corpus tracks with the results claimed about them. The
-generated [claim ledger](wiki/lemmas.md) lists every claim's exact statement,
-status, and tier, and the [standing table](wiki/standing.md) repeats the rows
-with a readable name in place of the statement. The
-[repository guidance](docs/_index.md) explains how to read, contribute to, and
-verify the corpus.
+notes, [theory](wiki/theory/_index.md) holds precise project claims at every
+status with their arguments and local evidence, and
+[problems](wiki/problems/_index.md) records the problems the corpus tracks with
+the results claimed about them. The generated [claim ledger](wiki/lemmas.md)
+lists every claim's exact statement, status, and tier, and the
+[standing table](wiki/standing.md) repeats the rows with a readable name in
+place of the statement. The [repository guidance](docs/_index.md) explains how
+to read, contribute to, and verify the corpus.
 
 ## Layout
 
@@ -47,10 +47,10 @@ verify the corpus.
   - `problems/` — one folder per problem the corpus tracks, its page recording
     the statement and standing and its claim pages recording the results claimed
     about it
-  - `research/` — approaches, experiments, obstructions, and useful
-    continuations
-  - `theory/` — precise claims at every status, with their proofs, refutations,
-    and evidence
+  - `research/` — free-form working notes: approaches, attempts, useful partial
+    results, and dead ends
+  - `theory/` — precise project claims at every status, with their arguments and
+    local evidence
 - `library/` — the sources, a second plasma-wiki named `library` beside the
   mathematics wiki: source documents, digests, and individually addressable
   source results, one folder per source

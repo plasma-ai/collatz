@@ -3,8 +3,8 @@ name: evidence
 desc: |
   Distinguish source claims, complete proofs, sketches, independent review,
   formal verification, and unpublished research when recording mathematics,
-  with the Collatz-specific read record, obligation register, and gold inputs
-  in their own section.
+  with the Collatz-specific read record and obligation register in their
+  own section.
 tags: []
 sources: []
 created: 2026-09-17T00:00:00Z
@@ -145,9 +145,17 @@ evidence/
 
 Create only the parts needed. Write new implementations from their mathematical
 specification and keep required exact inputs with its owner. Shared APIs belong
-in `tools/`. Canonical source artifacts remain in their source homes; link them
-instead of making duplicate library copies. Research probes use the same
-contract, with their exploratory or finite scope explicit.
+in `tools/`, and standalone reusable helpers in repository-root `scripts/`.
+Canonical source artifacts remain in their source homes; link them instead of
+making duplicate library copies. Research probes use the same contract, with
+their exploratory or finite scope explicit.
+
+An owner may also provide `produce.py` as an optional discovery entry point. It
+writes proposed inputs only to ignored `output/` or explicit working storage;
+those products are not evidence by themselves. The owner's `main.py`
+independently checks the required inputs and obligations. Retain an accepted
+exact input in `assets/`, with its role and provenance stated, rather than
+treating a discovery log as a certificate.
 
 An entry point states its checked clauses, input domain, arithmetic model,
 dependencies, full command, expected runtime, and limitations. Required code and
@@ -185,9 +193,11 @@ manifest or success summary cannot replace the witness. Validate the required
 input by path, domain and coverage. Only a declared gold input is refused by
 identity; a program that recomputes a large object it does not keep may compare
 the object's digest with an expected value kept beside it and listed under
-"Computed-result digests" in [[verification]]. If several probes are necessary,
-give each its own evidence subdirectory and make the owning `main.py` run every
-required probe and propagate failure.
+"Computed-result digests" in [[verification]]. A declared gold input is one
+named under 'Gold pins' in [[verification]], with its reason on the page that
+holds it. If several probes are necessary, give each its own evidence
+subdirectory and make the owning `main.py` run every required probe and
+propagate failure.
 
 Write disposable products only to ignored `output/` or explicit working storage.
 Retain useful observations in the mathematical account, but never use cached
@@ -258,6 +268,3 @@ an open prior-art debt.
 register. It can index the dependency relationships above, but must not be their
 only explanation; the owning pages hold the exact target statements and their
 standing.
-
-A declared gold input is one named under 'Gold pins' in [[verification]], with
-its reason on the page that holds it.

@@ -24,9 +24,12 @@ configuration; the tracked root `uv.lock` pins the local `.venv/`. From the
 repository root, install with `uv sync --group test --group lint --group type`,
 then prefix commands below with `uv run --no-sync` to use that environment.
 Verify the suite with `uv run --no-sync python -m pytest` from the same root.
-Everything computes with exact integer and `fractions.Fraction` arithmetic -- no
-floats anywhere. `tools/README.md` documents the package itself; this page
-records the contracts contributors build against.
+The root `pyproject.toml` dependency groups (`evidence`, `test`, `lint`, `type`,
+`docs`, `security`) and four-worker pytest default (`-n 4`) are shared with the
+sibling repository as one tooling block; change them on both sides. Everything
+computes with exact integer and `fractions.Fraction` arithmetic -- no floats
+anywhere. `tools/README.md` documents the package itself; this page records the
+contracts contributors build against.
 
 ## Library surface
 
@@ -42,9 +45,9 @@ calling `summary()` alone neither prints nor enforces a process verdict.
 ## Ledger contract
 
 `collatz ledger [--path <repo root>] [--check]` regenerates the two generated
-views at the mathematics wiki from claim `_index.md` frontmatter in one scan.
-`wiki/lemmas.md`, the ledger, carries one row per claim with columns id |
-statement | area | status | tier | lean | link, sorted by id.
+views at the top of the mathematics wiki from claim `_index.md` frontmatter in
+one scan. `wiki/lemmas.md`, the ledger, carries one row per claim with columns
+id | statement | area | status | tier | lean | link, sorted by id.
 `wiki/standing.md`, the compact standing table, carries the same rows with
 columns id | claim | area | status | tier | lean, where the claim cell links the
 claim's readable name — the folder slug with its id dropped and its underscores
@@ -52,9 +55,9 @@ spaced — to its `_index.md`. Both views render the shared cells identically: a
 `standing: stale` mark renders inside the status cell (`proved (stale)`), the
 tier cell stays empty while open, the lean cell is the backticked declaration or
 empty, and an `assumes: compiler` mark renders inside the lean cell
-(`` `Collatz.L20.claim` (compiler) ``). The ledger carries the exact statements;
-look one row up with `grep '^| L<id> |' wiki/lemmas.md`. A claim is any
-`L<id>_<slug>` folder holding an `_index.md` under `wiki/theory/` (research,
+(`` `Collatz.L<n>.claim` (compiler) ``). The ledger carries the exact
+statements; look one row up with `grep '^| L<id> |' wiki/lemmas.md`. A claim is
+any `L<id>_<slug>` folder holding an `_index.md` under `wiki/theory/` (research,
 library, and evidence subtrees are not claim homes); an empty corpus yields
 valid empty views. Generation preserves each existing file's frontmatter
 byte-for-byte (the wiki sweep owns its stamps) and rewrites only the body, so
@@ -550,13 +553,14 @@ canonical conversions, the evidence records (an `evidence/` folder's `assets/`,
 and its `verify/` apart from the Markdown report pages) and the Lean project
 apart from `lean/README.md` and the three gate scripts under `lean/scripts/`
 (`audit_selftest.sh`, `gate.sh`, `selftest_digest.sh`, checked by shfmt and
-shellcheck); the Markdown formatter also stays off the library, research and
-theory pages, whose LaTeX it would escape, and off the generated claim views.
-Mutating hook coverage uses Git's file list and fails on Git errors, excluding
-symlinks and paths below symlinked directories. It does not use the explicit
-non-Git fallback available to read-only reference/display inspection. The native
-gate covers the accepted native closure, compiler-assumed proofs included: the
-audit re-evaluates every compiler axiom on each run under [[compiler_trust]].
+shellcheck); the Markdown formatter also stays off the problem folders (the
+problem pages and their claim pages), the library, research and theory pages,
+whose LaTeX it would escape, and off the generated claim views. Mutating hook
+coverage uses Git's file list and fails on Git errors, excluding symlinks and
+paths below symlinked directories. It does not use the explicit non-Git fallback
+available to read-only reference/display inspection. The native gate covers the
+accepted native closure, compiler-assumed proofs included: the audit
+re-evaluates every compiler axiom on each run under [[compiler_trust]].
 
 The four wiki roots validate page names by the same rules, `ascii` and
 `identifier` in each root's `.wiki/settings.json` naming block. The mathematics
@@ -570,31 +574,32 @@ The required `problem claims` gate leg reads every problem page (an `_index.md`
 under `wiki/problems/` carrying a `status`) and the claim pages of its `claims/`
 folder, and checks them against the claims schema in [[anatomy]] "Problems and
 claims": the keys and their vocabularies (`tags` against `PROBLEM_TAGS` in
-`tools/constants.py`), the claim page name `<YYYY_MM_DD>_<claimant>.md`, the
-`authors` list (distinct nonempty names after `desc` and before `status`; a
-claim page without it is counted in the leg's detail and is a finding with
-`--settled`), the evidence list's fixed order, its presence on an accepted claim
-and its absence from a pending one, each link's `url`-first shape and kind, the
-**Covers.** paragraph of a partial claim, the **Depends on.** wikilinks (wiki
-pages, each resolving, none unaccepted under an accepted claim; or library
-result pages, each resolving, reported as a note with the page's read status and
-never counted toward the standing, a card in place of a result page being a
-finding), the optional `parts` list (distinct short labels) and each partial
-claim's `settles` labels (only on partial claims, only labels the problem
-lists), and the derivation of the problem's `status` and `claim` from its
-claims, part by part where parts are listed. A `not_provable` or
-`not_disprovable` claim states one side of an independence result and must be
-partial: on its own it leaves the problem, or the part it settles, open, and one
-accepted claim of each kind settles it as `independent`. A problem with no claim
-page keeps its provisional standing: the leg counts such problems in its detail
-and passes; with `--settled` each is a finding, the mode a release gate uses
-once the claim pages are written. `collatz problem-claims` runs the same check
-standalone, `collatz problem-claims --write` sets the derived values on every
-problem that has claim pages before checking, and repeatable `--problem <slug>`
-selections scope the write and the check alike. The leg reads frontmatter and
-the two labeled paragraphs only; it assesses no mathematics and awards no
-standing. The shared module `tools.core.problem_claims` is the sibling
-repositories' common code and knows no problem numbering, area list or site.
+`tools/constants.py` when that constant closes the vocabulary), the claim page
+name `<YYYY_MM_DD>_<claimant>.md`, the `authors` list (distinct nonempty names
+after `desc` and before `status`; a claim page without it is counted in the
+leg's detail and is a finding with `--settled`), the evidence list's fixed
+order, its presence on an accepted claim and its absence from a pending one,
+each link's `url`-first shape and kind, the **Covers.** paragraph of a partial
+claim, the **Depends on.** wikilinks (wiki pages, each resolving, none
+unaccepted under an accepted claim; or library result pages, each resolving,
+reported as a note with the page's read status and never counted toward the
+standing, a card in place of a result page being a finding), the optional
+`parts` list (distinct short labels) and each partial claim's `settles` labels
+(only on partial claims, only labels the problem lists), and the derivation of
+the problem's `status` and `claim` from its claims, part by part where parts are
+listed. A `not_provable` or `not_disprovable` claim states one side of an
+independence result and must be partial: on its own it leaves the problem, or
+the part it settles, open, and one accepted claim of each kind settles it as
+`independent`. A problem with no claim page keeps its provisional standing: the
+leg counts such problems in its detail and passes; with `--settled` each is a
+finding, the mode a release gate uses once the claim pages are written.
+`collatz problem-claims` runs the same check standalone, and
+`collatz problem-claims --write` sets the derived values on every problem that
+has claim pages before checking; repeatable `--problem <slug>` selections scope
+the write and the check alike. The leg reads frontmatter and the two labeled
+paragraphs only; it assesses no mathematics and awards no standing. The shared
+module `tools.core.problem_claims` is the sibling repositories' common code and
+knows no problem numbering, area list or site.
 
 ### Merge screen contract
 

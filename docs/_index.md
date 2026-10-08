@@ -7,15 +7,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:29:42Z
-updated: 2026-10-05T06:03:31Z
+updated: 2026-10-08T14:06:59Z
 ---
 
 # docs
 
 [[anatomy|anatomy]]: The corpus law: repository layout, precise claims,
 free-form research, evidence, verification tiers, generated views, source
-records, and naming, followed by the Collatz-specific area names. Binding for
-every contribution to wiki/ and library/, regardless of the tools used.
+records, and naming, followed by the Collatz-specific area names and rules for
+problem pages and the library. Binding for every contribution to wiki/ and
+library/, regardless of the tools used.
 
 [[approach_vetting|approach_vetting]]: Develop consequential proof routes with
 editable arguments, shared provisional work, and targeted checks. Scope
@@ -29,8 +30,8 @@ closure.
 
 [[evidence|evidence]]: Distinguish source claims, complete proofs, sketches,
 independent review, formal verification, and unpublished research when recording
-mathematics, with the Collatz-specific read record, obligation register, and
-gold inputs in their own section.
+mathematics, with the Collatz-specific read record and obligation register in
+their own section.
 
 [[integration_gate|integration_gate]]: The optional mechanical screen for
 coordinated contributions: the seven checks, what BLOCK, FLAG and BASELINE mean,
@@ -89,16 +90,18 @@ how-to, with the Collatz-specific rules in their own section.
 
 ***
 
-This wiki extends the root `AGENTS.md` with repository-specific conventions and
-context. It is independent of any execution harness. [[anatomy]],
-[[verification]], [[evidence]], [[research]], [[approach_vetting]],
-[[math_authoring]], [[lean_authoring]], [[tools]], [[weaving]] and
-[[compiler_trust]] carry a text shared with a sibling research corpus, and each
-ends in a section of rules specific to this repository. Start with [[anatomy]]
-for corpus structure and [[verification]] for what claim tiers warrant; use
-[[math_authoring]] and [[lean_authoring]] while writing the respective layers.
+This wiki extends the root `AGENTS.md` with repository rules and conventions. It
+is independent of any execution harness. [[anatomy]], [[verification]],
+[[evidence]], [[research]], [[approach_vetting]], [[math_authoring]],
+[[lean_authoring]], [[tools]], [[weaving]] and [[compiler_trust]] carry a text
+shared with a sibling research corpus, and each ends in a section of rules
+specific to this repository. Start with [[anatomy]] for corpus structure and
+[[verification]] for what claim tiers warrant; use [[math_authoring]] and
+[[lean_authoring]] while writing the respective layers.
 
 [[approach_vetting]] explains mathematical tests for research proposals,
 [[weaving]] explains honest connections between results and sources, and
-[[tools]] and [[integration_gate]] describe the shared checks. The mathematical
-record itself is the [Collatz corpus](../wiki/_index.md).
+[[tools]] and [[integration_gate]] describe the shared checks. The mathematics
+lives in the separate wiki under `wiki/` and its sources in the `library/` wiki
+beside it. Keep reusable repository guidance here and mathematical statements,
+proofs, sources, and research there.

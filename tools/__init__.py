@@ -1,9 +1,7 @@
 """The ``tools`` package.
 
-Shared tooling for the Collatz corpus: canonical maps, orbit calculus,
-the claim ledger generator, the reference linter, the display-extinction
-gate, the gate battery, the report-only evidence runner, the merge
-screen, and the repo-local hook installer.
+Shared mathematical primitives, evidence and repository tooling for the
+Collatz corpus.
 """
 
 from . import cli, constants, core, typing

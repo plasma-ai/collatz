@@ -555,9 +555,10 @@ def license_audit(app: typer.Typer) -> typer.Typer:
         terms whose arXiv record maps differently are notes, as is a
         missing `library/`. Nothing is written.
 
-        No gate leg, hook or merge step runs this command. Scripts should
-        branch on the exit code rather than parse the lines (0 no
-        findings, 1 findings, 2 a command or usage error).
+        The gate's `library licenses` leg runs the same audit; no hook or
+        merge step runs this command. Scripts should branch on the exit
+        code rather than parse the lines (0 no findings, 1 findings, 2 a
+        command or usage error).
         """
         # resolve the repository root and audit its library cards
         root = resolve_root(path)

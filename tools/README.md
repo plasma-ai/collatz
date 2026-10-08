@@ -1,9 +1,9 @@
-# tools
+# Collatz tools
 
-Shared tooling for the Collatz corpus: canonical maps, orbit calculus, the claim
-ledger generator, the reference linter, the display-extinction gate, the gate
-battery, the report-only evidence runner, the one-off audits, the merge screen,
-and the repo-local hook installer.
+`tools/` is the repository's shared Python package. The installed distribution
+is `collatz-tools`, its import name is `tools`, and its command is `collatz`.
+Keep research repositories in separate environments; this package does not need
+a cross-repository import namespace.
 
 The package holds the logic the corpus's machine evidence shares, so every
 claim's `evidence/main.py` states its check against one set of exactly-defined
@@ -60,32 +60,201 @@ uv run --no-sync wiki config --path campaign/guides
 uv run --no-sync collatz gate
 ```
 
-The root `pyproject.toml` owns the `collatz-tools` distribution, dependencies,
-and check configuration. The tracked root `uv.lock` pins the development
-environment in `.venv/`. The editable install exposes the `tools` import package
-and the `collatz` console script. Run commands with `uv run --no-sync` from the
-repository root so they use that environment.
+Do not install this project globally. The root `pyproject.toml` owns packaging,
+dependencies, and check configuration. The root `uv.lock` retains resolved
+dependencies for reproducibility, while the root `.venv/` and other runtime
+caches remain private.
 
-## Usage
+All tooling and repository tests live in the root `tests/`. Run
+`uv run --no-sync pytest` to collect that suite and doctests from `tools/`.
+Discovery does not traverse mathematical evidence or campaign scripts; the
+station deployment check, `campaign/scripts/validate_stations.py`, runs
+separately under the campaign instructions and is not part of pytest or the
+repository gate.
 
-Regenerate the generated claim views from claim `_index.md` frontmatter under
-`wiki/theory/`: the ledger (`wiki/lemmas.md`, one row per claim with the exact
-statement) and the compact standing table (`wiki/standing.md`, the same rows
-with a readable name in place of the statement). Library and research pages
-never mint claim rows; research has no mandatory lead/route/door taxonomy:
+The suite drives the generated pre-push hook through real pushes, so it needs
+`git-lfs` on `PATH`, as a clone does.
 
-```shell
-uv run --no-sync collatz ledger --path .
-uv run --no-sync collatz ledger --path . --check   # exit 1 when stale
+Lint, format-check, and type-check the tooling from the repository root:
+
+```sh
+uv run --no-sync ruff check tools tests
+uv run --no-sync ruff format --check tools tests
+uv run --no-sync pyright
 ```
 
-The views are regenerated explicitly, never as a side effect of a wiki sweep:
-run `collatz ledger` after any claim edit and before `wiki update --path wiki`,
-and let `--check` catch a stale view at the gate.
+The `docs` (Sphinx) and `security` (`safety`) dependency groups are template
+blocks carried from the org package template. The repository has no Sphinx
+configuration and runs no `safety` audit, so no install step names them;
+`uv sync` installs only the default `evidence` group unless asked.
+
+## Evidence API
+
+Claim- and research-local `evidence/main.py` programs import `Checker`,
+`evidence_parser` and the primitives above from `tools`:
+
+```python
+import sys
+
+from tools import Checker, stopping_time
+
+checker = Checker()
+checker.check('27 stops', stopping_time(27, max_steps=1000) == 59)
+sys.exit(checker.finish())
+```
+
+The default evidence run is the full declared computation. `--quick` is an
+optional reduced run and must report that reduced scope. Evidence drivers keep
+exact inputs and witnesses in their owning `assets/` directory and write only
+disposable products to ignored `output/`. The repository gate never runs
+mathematical evidence.
+
+`Checker.passed` is true only after at least one check succeeds and none fail.
+`finish()` prints the verdict and returns a process exit code: use
+`sys.exit(checker.finish())` so failures propagate. An empty run reports
+`NO CHECKS RUN` and exits nonzero, including under optimized Python.
+
+## Repository gate
+
+`collatz gate` checks the generated claim views (as `collatz ledger --check`
+does), the problem and claim pages against the claims schema, the library
+license audit, `wiki update --check` and `wiki lint` for the four wiki roots,
+the reference lint (`collatz reflint`, below), the display gate
+(`collatz display-gate`, below), the root test suite and package doctests, and
+pre-commit on every existing regular tracked or non-ignored untracked working
+file the pre-commit configuration's own top-level `files` and `exclude` patterns
+cover, read from `.pre-commit-config.yaml` and applied as pre-commit applies
+them, so the deployed node seeds, the converter's sidecars and canonicals, the
+evidence records apart from the Markdown report pages, and the Lean project
+apart from its README and gate scripts stay out of the hooks by the one rule the
+hooks follow. Git's ignore policy omits untracked disposable evidence `output/`;
+an intentionally tracked output remains covered. Deleted paths, symlinks, and
+paths below symlinked directories are omitted, so hooks never follow a link to
+an internal or external target. This coverage leg requires a Git checkout;
+missing Git, a non-checkout root, or an enumeration error fails the leg, even
+without `--strict`; it never substitutes a filesystem walk. The read-only
+reference and display checks fall back to a filesystem walk outside Git and then
+do not establish complete Git publication coverage. A missing `wiki` or
+`pre-commit` binary skips its leg visibly and marks it unavailable; `--strict`
+fails it instead. `--no-precommit` is an explicit visible skip.
+
+The gate exits 0 when its requested checks pass, 1 when a check fails, and 2
+when the command itself cannot run (for example, an invalid repository path).
+Command errors go to stderr; scripts should branch on the exit code.
+
+Check the problem folders and their claim pages against the claims schema:
+
+```sh
+uv run --no-sync collatz problem-claims --path .
+uv run --no-sync collatz problem-claims --path . --settled   # a provisional standing fails
+uv run --no-sync collatz problem-claims --path . --write     # set the derived values first
+```
+
+The required problem-claims leg reads every problem page and the claim pages of
+its `claims/` folder and checks the claims schema the corpus guidance states:
+keys and vocabularies, claim page names, the `authors` list between `desc` and
+`status` (a claim page without it is counted in the leg's detail and is a
+finding with `--settled`), the evidence order, the shape of `links`, the
+**Covers.** and **Depends on.** paragraphs, the dependency rule, the `parts` and
+`settles` labels of a multi-part problem and the derivation of each problem's
+`status` and `claim`, and prints one note per dependence on a library result
+page with the page's read status. A problem without a claim page keeps its
+provisional standing and is counted in the leg's detail; `--settled` makes each
+such problem a finding. `collatz problem-claims` runs the check standalone,
+`--write` sets the derived values first, and repeatable `--problem <slug>`
+options scope both to the named folders. Exit 0 means no findings, 1 findings, 2
+a command or usage error.
+
+Lean's build, universal audit, and self-test stamp validation are visibly
+skipped by default. `--lean` runs `lean/scripts/gate.sh` and, when it passes,
+refreshes the validated-tree receipt `lean/.lake/validated.json`; a missing
+launcher, a failed stamp check, or the launcher's refusal of a cold `lean/.lake`
+cache (no compiled Mathlib objects) before any build fails the requested leg.
+`--lean-if-changed` runs the launcher only when the prospective `lean/` tree
+differs from the receipt's, written after a passing run whose inputs held still;
+inputs that change while the launcher runs fail the leg. The validated-tree
+receipt is a gate convenience and never an acceptance record. `--strict` fails
+any leg whose required tool (`wiki`, `pre-commit`) is unavailable instead of
+skipping it.
+
+## Evidence command
+
+Run the corpus's executable evidence and report, gating nothing:
+
+```sh
+uv run --no-sync collatz evidence --list
+uv run --no-sync collatz evidence --quick --jobs 1
+uv run --no-sync collatz evidence --select wiki/theory/g0_cycles/L1_cycle_bijection
+```
+
+`collatz evidence` finds every `main.py` under an `evidence/` folder of `wiki/`
+or `library/`, plus programs declared `# evidence: entry`, runs each from the
+repository root with the same interpreter, prints one line per program under the
+stream convention, and writes a JSON Lines report under ignored `tmp/evidence/`.
+The default run is each program's full declared computation; `--quick` is the
+reduced run, `--lean` admits programs declared `lean` and unblocks the Lean
+toolchain, `--jobs` sets how many owners run at once, and `--stop-file` names
+the cooperative stop. Exit 0 means at least one program passed and none failed
+or stopped; 1 a failure or nothing passed; 2 a command or usage error. The
+third-party packages the evidence programs import live in the `evidence`
+dependency group, a default group the sync above installs. No gate leg or hook
+runs the command; `docs/tools.md` "Evidence command contract" states its rules.
+
+## Lead audit
+
+Audit the lead pages' metadata and report, gating nothing:
+
+```sh
+uv run --no-sync collatz lead-audit
+uv run --no-sync collatz lead-audit --path .
+```
+
+`collatz lead-audit` finds every lead page -- the `_index.md` of a folder
+directly under a `leads/` folder of `wiki/`, among the tracked and non-ignored
+untracked files -- and prints one line per defect in its frontmatter: a missing
+or unknown `research_state` or `review_status`, a closed lead whose `desc` does
+not begin with `Closed (<outcome>): ` or an unclosed lead whose `desc` does, a
+`last_reviewed` that is not a calendar date `YYYY-MM-DD`, a target field
+(`LEAD_TARGET_FIELDS` in `tools/constants.py`, empty here) missing or not a
+nonempty list of distinct positive integers, a forbidden key
+(`LEAD_FORBIDDEN_KEYS` there), or frontmatter that does not parse. It checks
+keys and vocabulary only, never the prose, and writes nothing. Exit 0 means no
+findings; 1 findings; 2 a command or usage error. No gate leg or hook runs the
+command; `docs/tools.md` "One-off audits" states its rules.
+
+## License audit
+
+Audit the library cards' license terms and report, gating nothing:
+
+```sh
+uv run --no-sync collatz license-audit
+uv run --no-sync collatz license-audit --path .
+```
+
+`collatz license-audit` finds every library card -- the `_index.md` of a folder
+directly under `library/` (`LIBRARY_CARD_DEPTH` in `tools/constants.py`, 1
+here), among the tracked and non-ignored untracked files -- and prints one line
+per defect of its `license` key against the third-party files the card folder
+holds (every file directly in it but its markdown pages and `.json` records, a
+transcription whose file is not held, and the conversion sidecars beside no held
+file): held files or sidecars without a `license`, a mapping for one held file
+or a scalar for several, mapping keys that do not name exactly the held files in
+byte order, a term outside the vocabulary (an SPDX license identifier, an
+unversioned Creative Commons `LicenseRef-CC-*` term, `reserved` or `unstated`),
+a held file under a term that is not an open license when the holding policy is
+enforced (`LIBRARY_OPEN_TERMS_ONLY` in `tools/constants.py`, off here: files are
+held under the terms the cards record), the term of a PDF disagreeing with its
+arXiv record, a record naming a license URL with no mapping, or frontmatter that
+does not parse. `reserved` terms whose arXiv record maps differently are notes,
+as is a missing `library/`. It writes nothing. Exit 0 means no findings; 1
+findings; 2 a command or usage error. The gate's `library licenses` leg runs the
+same audit; `docs/tools.md` "License audit contract" states its rules.
+
+## Reference lint
 
 Lint every reference surface of the repository:
 
-```shell
+```sh
 uv run --no-sync collatz reflint --path .
 ```
 
@@ -119,11 +288,11 @@ in its `library/<folder>/`, the paper's own words in full and never a page.
 Findings print as `path:line: message` diagnostics; the exit code is the
 contract (0 clean, 1 findings).
 
-Command errors exit 2; completed checks with failing findings exit 1.
+## Display gate
 
 Gate the decimal displays of the math tree:
 
-```shell
+```sh
 uv run --no-sync collatz display-gate
 ```
 
@@ -141,31 +310,44 @@ stem in its `library/<folder>/`, the paper's own words in full and never edited
 to satisfy a check. The scan also skips any path with a dot-directory part, such
 as the converter's record files under `.convert/`.
 
-Check the problem folders and their claim pages against the claims schema:
+## Claim ledger
 
-```shell
-uv run --no-sync collatz problem-claims --path .
-uv run --no-sync collatz problem-claims --path . --settled   # a provisional standing fails
-uv run --no-sync collatz problem-claims --path . --write     # set the derived values first
+Regenerate the generated claim views from claim `_index.md` frontmatter under
+`wiki/theory/`: the ledger (`wiki/lemmas.md`, one row per claim with the exact
+statement) and the compact standing table (`wiki/standing.md`, the same rows
+with a readable name in place of the statement). Library and research pages
+never mint claim rows; research has no mandatory lead/route/door taxonomy:
+
+```sh
+uv run --no-sync collatz ledger --path .
+uv run --no-sync collatz ledger --path . --check   # exit 1 when stale
 ```
 
-The check reads every problem page under `wiki/problems/` and the claim pages of
-its `claims/` folder and prints one line per schema defect (keys and
-vocabularies, claim page names, the `authors` list between `desc` and `status`,
-the evidence order, the shape of `links`, the **Covers.** and **Depends on.**
-paragraphs, the dependency rule, the `parts` and `settles` labels of a
-multi-part problem and the derivation of each problem's `status` and `claim`),
-and one note per dependence on a library result page with the page's read
-status; a claim page without `authors`, and a problem with no claim page, which
-keeps its provisional standing, are counted as transition debt unless
-`--settled` makes each a finding, and repeatable `--problem <slug>` options
-scope the write and the check alike to the named folders. The same check is the
-`problem claims` leg of `collatz gate`, which accepts `--settled` too. Exit 0
-means no findings, 1 findings, 2 a command or usage error.
+The views are regenerated explicitly, never as a side effect of a wiki sweep:
+run `collatz ledger` after any claim edit and before `wiki update --path wiki`,
+and let `--check` catch a stale view at the gate.
+
+## Merge screen
+
+`collatz screen` rehearses a candidate merge using ordinary Git and the corpus
+checks. It checks the entire contribution by default. An integration that
+separately removes runtime paths may explicitly pass `--exclude-prefix`; the
+screen reports the excluded surface, and the caller remains responsible for
+ensuring those paths are actually removed before publication.
+
+Screened Python commands load the rehearsed checkout's own `tools` package and
+root `pyproject.toml`, with isolated bytecode caches. They still use the
+invoking Python environment. Project or lockfile changes therefore receive a
+FLAG requiring a fresh environment, wheel/install, and entry-point check. The
+screen does not prove lifetime uniqueness of an allocated claim ID; the
+maintainer's allocation review remains required even when current-tree ID checks
+pass. Missing pre-commit is a visible FLAG, not a passing check.
+
+## Pre-push hook
 
 Install the repo-local git hooks (the pre-push backstop):
 
-```shell
+```sh
 uv run --no-sync collatz install-hooks
 ```
 
@@ -222,154 +404,3 @@ that prior commits are suitable for publication. Review contribution branches
 and commit messages before publishing. Local campaign configuration and
 integration procedures belong to the optional
 [Fractal guides](../campaign/guides/_index.md).
-
-`collatz gate` checks the current working files without requiring staging. Its
-pre-commit leg includes non-ignored new files as well as tracked files,
-excluding symlinks and paths below symlinked directories, and hands over every
-path the pre-commit configuration's own top-level `files` and `exclude` patterns
-cover, read from `.pre-commit-config.yaml` and applied as pre-commit applies
-them, so the converter's sidecars and canonicals, the evidence records and the
-Lean project apart from its README and gate scripts stay out of the hooks by the
-one rule the hooks follow. Failed Git enumeration fails this mutating leg, even
-without `--strict`; it never substitutes a filesystem walk. Read-only
-reference/display inspection retains an explicit non-Git fallback and does not
-establish complete Git publication coverage.
-
-Lean's build, universal audit, and self-test stamp validation run through
-`lean/scripts/gate.sh` with `collatz gate --lean`; otherwise they are visibly
-marked skipped. `collatz gate --lean-if-changed` runs them only when the
-prospective `lean/` tree differs from the validated-tree receipt
-(`lean/.lake/validated.json`, written after a passing run whose inputs held
-still), inputs that change while the legs run fail the leg, and a requested Lean
-leg fails when `lean/scripts/gate.sh` refuses a cold `lean/.lake` cache (no
-compiled mathlib objects) before any build or finds no `lake` at `lake build`.
-`collatz gate --strict` fails any leg whose required tool (wiki, pre-commit) is
-unavailable instead of skipping it.
-
-Run the corpus's executable evidence and report, gating nothing:
-
-```shell
-uv run --no-sync collatz evidence --list
-uv run --no-sync collatz evidence --quick --jobs 1
-uv run --no-sync collatz evidence --select wiki/theory/g0_cycles/L1_cycle_bijection
-```
-
-`collatz evidence` finds every `main.py` under an `evidence/` folder of `wiki/`
-or `library/`, plus programs declared `# evidence: entry`, runs each from the
-repository root with the same interpreter, prints one line per program under the
-stream convention, and writes a JSON Lines report under ignored `tmp/evidence/`.
-The default run is each program's full declared computation; `--quick` is the
-reduced run, `--lean` admits programs declared `lean` and unblocks the Lean
-toolchain, `--jobs` sets how many owners run at once, and `--stop-file` names
-the cooperative stop. Exit 0 means at least one program passed and none failed
-or stopped; 1 a failure or nothing passed; 2 a command or usage error. The
-third-party packages the evidence programs import live in the `evidence`
-dependency group, a default group the sync above installs. No gate leg or hook
-runs the command; `docs/tools.md` "Evidence command contract" states its rules.
-
-Audit the lead pages' metadata and report, gating nothing:
-
-```shell
-uv run --no-sync collatz lead-audit
-```
-
-`collatz lead-audit` finds every lead page -- the `_index.md` of a folder
-directly under a `leads/` folder of `wiki/`, among the tracked and non-ignored
-untracked files -- and prints one line per defect in its frontmatter: a missing
-or unknown `research_state` or `review_status`, a closed lead whose `desc` does
-not begin with `Closed (<outcome>): ` or an unclosed lead whose `desc` does, a
-`last_reviewed` that is not a calendar date `YYYY-MM-DD`, a target field
-(`LEAD_TARGET_FIELDS` in `tools/constants.py`, empty here) missing or not a
-nonempty list of distinct positive integers, a forbidden key
-(`LEAD_FORBIDDEN_KEYS` there), or frontmatter that does not parse. It checks
-keys and vocabulary only, never the prose, and writes nothing. Exit 0 means no
-findings; 1 findings; 2 a command or usage error. No gate leg or hook runs the
-command; `docs/tools.md` "One-off audits" states its rules.
-
-Audit the library cards' license terms and report, gating nothing:
-
-```shell
-uv run --no-sync collatz license-audit
-```
-
-`collatz license-audit` finds every library card -- the `_index.md` of a folder
-directly under `library/` (`LIBRARY_CARD_DEPTH` in `tools/constants.py`, 1
-here), among the tracked and non-ignored untracked files -- and prints one line
-per defect of its `license` key against the third-party files the card folder
-holds (every file directly in it but its markdown pages and `.json` records, a
-transcription whose file is not held, and the conversion sidecars beside no held
-file): held files or sidecars without a `license`, a mapping for one held file
-or a scalar for several, mapping keys that do not name exactly the held files in
-byte order, a term outside the vocabulary (an SPDX license identifier, an
-unversioned Creative Commons `LicenseRef-CC-*` term, `reserved` or `unstated`),
-a held file under a term that is not an open license when the holding policy is
-enforced (`LIBRARY_OPEN_TERMS_ONLY` in `tools/constants.py`, off here: files are
-held under the terms the cards record), the term of a PDF disagreeing with its
-arXiv record, a record naming a license URL with no mapping, or frontmatter that
-does not parse. `reserved` terms whose arXiv record maps differently are notes,
-as is a missing `library/`. It writes nothing. Exit 0 means no findings; 1
-findings; 2 a command or usage error. No gate leg or hook runs the command;
-`docs/tools.md` "License audit contract" states its rules. The same audit is the
-`library licenses` leg of `collatz gate`.
-
-`collatz screen` rehearses a candidate merge using ordinary Git and the corpus
-checks. It checks the entire contribution by default. An integration that
-separately removes runtime paths may explicitly pass `--exclude-prefix`; the
-screen reports the excluded surface, and the caller remains responsible for
-ensuring those paths are actually removed before publication.
-
-Screened Python commands load the rehearsed checkout's own `tools` package and
-root `pyproject.toml`, with isolated bytecode caches. They still use the
-invoking Python environment. Project or lockfile changes therefore receive a
-FLAG requiring a fresh environment, wheel/install, and entry-point check. The
-screen does not prove lifetime uniqueness of an allocated claim ID; the
-maintainer's allocation review remains required even when current-tree ID checks
-pass. Missing pre-commit is a visible FLAG, not a passing check.
-
-Library use from evidence code:
-
-```python
-import sys
-
-from tools import Checker, stopping_time
-
-checker = Checker()
-checker.check('27 stops', stopping_time(27, max_steps=1000) == 59)
-sys.exit(checker.finish())
-```
-
-`Checker.passed` requires at least one successful check and no failures.
-`finish()` reports `NO CHECKS RUN` and returns 1 for an empty run, including
-under optimized Python. Always propagate its exit code; reading or discarding
-`summary()` does not terminate a process with the appropriate verdict.
-
-## Development
-
-Run the suite from the repository root:
-
-```shell
-uv run --no-sync python -m pytest
-```
-
-The suite drives the generated pre-push hook through real pushes, so it needs
-`git-lfs` on `PATH`, as a clone does.
-
-The root `tests/` mirrors the shared package and holds repository-wide tests.
-Root pytest discovery is limited to `tests/` and `tools/`, including package
-doctests. Mathematical evidence and campaign scripts are not collected. The
-station deployment check, `campaign/scripts/validate_stations.py`, runs
-separately under the campaign instructions; it is not part of pytest or the
-repository gate.
-
-Lint and type-check the tooling:
-
-```shell
-uv run --no-sync ruff check tools tests
-uv run --no-sync ruff format --check tools tests
-uv run --no-sync pyright
-```
-
-The `docs` (Sphinx) and `security` (`safety`) dependency groups are template
-blocks carried from the org package template. The repository has no Sphinx
-configuration and runs no `safety` audit, so no install step names them;
-`uv sync` installs only the default `evidence` group unless asked.

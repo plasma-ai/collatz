@@ -143,9 +143,9 @@ declarations reach:
 
 ```json
 "compiler": [
-  {"axiom": "Collatz.L20.claim._native.native_decide.ax_1",
-   "declaration": "Collatz.L20.claim",
-   "module": "Collatz.L20"}
+  {"axiom": "Collatz.L<n>.claim._native.native_decide.ax_1",
+   "declaration": "Collatz.L<n>.claim",
+   "module": "Collatz.L<n>"}
 ]
 ```
 
@@ -170,7 +170,7 @@ a kernel-only proof of the same declaration.
 
 The ledger (`wiki/lemmas.md`) and the standing table (`wiki/standing.md`) add no
 column: the mark renders inside the lean cell,
-`` `Collatz.L20.claim` (compiler) ``. The status cell keeps `(stale)` and the
+`` `Collatz.L<n>.claim` (compiler) ``. The status cell keeps `(stale)` and the
 tier cell stays an integer.
 
 The card's standing paragraph (the `**Standing.**` paragraph here; the
@@ -251,7 +251,8 @@ axiom. The carry-over holds because the fidelity reviewer here reads
 the manifest pretty-print, never a proof file (the
 [Lean README](../lean/README.md)), so the pass changes nothing the record
 reviewed; a record whose frozen subject names proof modules takes a fresh review
-under its own rule.
+under its own rule. Like any change to the Lean build inputs, the pass leaves
+every other tier-2 warrant under the carry-forward rule.
 
 ## Toolchain changes and removal
 

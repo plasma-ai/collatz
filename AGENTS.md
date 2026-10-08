@@ -13,8 +13,8 @@ and obstructions, and `wiki/problems/` holds one folder per problem the corpus
 tracks, its page and its claim pages; `library/`, a second wiki beside it, holds
 source documents, digests, and extracted results, and the two wikis link each
 other through the wiki tool's external links. `docs/` extends these instructions
-with repository conventions and context, and `tools/` holds the shared package
-and its maintained commands.
+with repository rules and conventions, and `tools/` holds the shared package and
+its maintained commands.
 
 ### Read first
 
@@ -112,12 +112,13 @@ instructions:
 
 ### Checks
 
-The four wiki roots are `wiki/`, `library/`, `docs/`, and `campaign/guides/`.
-After changing claims, regenerate the ledger before updating the mathematics
-wiki: `collatz ledger` regenerates the two generated claim views,
-`wiki/lemmas.md` (the ledger) and `wiki/standing.md` (the compact standing
-table). Look up one claim's row with `grep '^| L<id> |' wiki/lemmas.md`; pinned
-to a revision, `git show REV:wiki/lemmas.md | grep '^| L<id> |'`.
+The four wiki roots are `wiki/`, `library/`, `docs/`, and `campaign/guides/`;
+`collatz gate` checks all four. After changing claims, regenerate the ledger
+before updating the mathematics wiki: `collatz ledger` regenerates the two
+generated claim views, `wiki/lemmas.md` (the ledger) and `wiki/standing.md` (the
+compact standing table). Look up one claim's row with
+`grep '^| L<id> |' wiki/lemmas.md`; pinned to a revision,
+`git show REV:wiki/lemmas.md | grep '^| L<id> |'`.
 
 ```sh
 uv run --no-sync collatz ledger
