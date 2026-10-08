@@ -7,8 +7,8 @@ desc: |
   tiles R^3 with no lattice-invariant tiling, real translations allowed: a
   negative resolution of the periodic tiling conjecture in dimension three,
   driven by a Greenfeld-Tao p-adic Sudoku line rule whose arrays can have
-  every column nonconstant but then never a vertical period. Unrefereed release
-  preprint; claims checked, proofs not verified.
+  every column nonconstant but then never a vertical period. Unrefereed;
+  claims checked; Theorem 1.1 formally verified, the rest not.
 tags: []
 sources: []
 license: Apache-2.0
@@ -51,8 +51,8 @@ Section 1, Definition 2.1, Lemmas 2.2, 2.3 and 2.5, Proposition 2.4, Theorem
 5.2, Corollary 6.3 and Propositions 7.2 and 7.5, read clause by clause in the
 canonical reading copy with labels and pages checked against the PDF. The
 proofs of Lemma 2.3, Proposition 2.4 and Lemma 2.5 were read, not verified;
-Sections 3-7 were followed for the architecture only. No proof is verified
-here, and no Lean was executed.
+Sections 3-7 were followed for the architecture only. The paper's proofs are
+not checked here; Theorem 1.1 is formally verified instead, as recorded below.
 
 ## Contents
 
@@ -122,10 +122,25 @@ lattice-invariant Euclidean tiling, with real translation vectors handled
 directly.
 
 The release's Lean catalog (`lean/formalization.yaml` in the release) lists a
-declaration for this paper's main result in its `OAI` namespace; the paper
-does not mention it, nothing was built, replayed or audited here, and the
-listing adds no reading or verification credit to this card. The release
-README warns that unformalized results "could have issues".
+declaration for this paper's main result in its `OAI` namespace, which the
+paper does not mention; the build recorded below covers it. The release README
+warns that unformalized results "could have issues".
+
+**Formal verification.** Theorem 1.1 is formally verified. This corpus's
+verification built
+`OAI.PeriodicTilingThree.periodic_tiling_counterexample_and_minimality` from
+the release's Lean development at revision adc7f1241 with toolchain
+`leanprover/lean4:v4.34.1` on 2026-10-08 and checked its axioms, which are
+exactly `propext`, `Classical.choice` and `Quot.sound`; the release's
+comparator challenge `lean/ComparatorChallenges/PeriodicTilingThree.lean` pins
+the declaration, and its fingerprint was found identical to the challenge. An
+audit of the Lean statement clause by clause against this card found Theorem
+1.1 in full: a finite nonempty T in Z^3 that tiles Z^3 by translations, with
+no tiling invariant under a finite-index subgroup, and whose unit-cube
+thickening tiles R^3 up to measure zero, with no tiling by any set of real
+translations invariant under a full-rank lattice. The declaration also states
+that three is the least such dimension: every finite nonempty tile of Z^d with
+d <= 2 that tiles has a fully periodic tiling.
 
 ## Bears on
 

@@ -106,7 +106,9 @@ A candidate explicit ingredient for the ceiling half,
 recorded from
 [[../library/openai_2026_entropy_rate_dimension_formula_self_similar_measures/_index|the
 2026 release preprint on the entropy-rate dimension formula]], an
-unrefereed manuscript (claims checked, proofs not verified). Its
+unrefereed manuscript (claims checked; Theorem 1.1 and Corollaries 6.3 and
+6.4 formally verified by a Lean build, the other proofs, Lemma 3.2's among
+them, not verified). Its
 Lemma 3.2 (page 9) bounds, for every finitely supported law ν on the real
 line and every scale ρ > 0, the entropy of k independent copies that is
 invisible at scale ρ:

@@ -6,7 +6,8 @@ desc: |
   possibly unequal ratios and every strictly positive weight vector, the
   self-similar measure has Hausdorff dimension min{1, h_RW/chi}; exact
   overlaps and repeated generators allowed, no separation hypothesis.
-  Claims checked; proof not verified; archimedean, no effective scale bound.
+  Claims checked; formally verified by a Lean build of the release's proof
+  with its statement audited; archimedean, no effective scale bound.
 tags: []
 sources: []
 created: 2026-10-07T00:43:40Z
@@ -62,11 +63,29 @@ overlaps, dim_H μ = min{1, H(p)/log(1/λ)} (Corollary 6.4).
 
 ## Proof and role
 
-**Read status: claims checked; proof not verified.** The statement, the
-definitions of h_RW, χ and dim_H and the exact-overlap convention were read
-clause by clause on the page images of the held PDF: Section 1, Theorem 1.1,
-page 2, with displays (1.1)–(1.4) on pages 2 and 4, and Section 6,
-pages 19–20. The source is an unrefereed release preprint.
+**Read status: claims checked; the paper's proof not checked.** The statement,
+the definitions of h_RW, χ and dim_H and the exact-overlap convention were
+read clause by clause on the page images of the held PDF: Section 1, Theorem
+1.1, page 2, with displays (1.1)–(1.4) on pages 2 and 4, and Section 6, pages
+19–20. The source is an unrefereed release preprint.
+
+**Formal verification.** The theorem is formally verified. This corpus's
+verification built `OAI.EntropyRateDimension.entropy_rate_dimension` from the
+release's Lean development at revision adc7f1241 with toolchain
+`leanprover/lean4:v4.34.1` on 2026-10-08 and checked its axioms, which are
+exactly `propext`, `Classical.choice` and `Quot.sound`; the release's
+comparator challenge `lean/ComparatorChallenges/SelfSimilar.lean` pins the
+declaration, and its fingerprint was found identical to the challenge. An
+audit of the Lean statement clause by clause against this page found it exact:
+for every finite nonempty family of maps `x -> r_i x + t_i` with `0 < |r_i| <
+1`, signed, unequal or repeated, every strictly positive probability vector
+and every Borel probability measure satisfying the self-similarity equation,
+the lower Hausdorff dimension equals `min{1, h_RW/chi}`, where `h_RW` is the
+infimum over `n >= 1` of `H(G_n)/n`, `H(G_n)` the entropy of the law of the
+composition of `n` random maps, counted over distinct maps rather than words
+as the exact-overlap convention requires, and `chi` is the Lyapunov exponent.
+Corollaries 6.3 and 6.4 are verified the same way, as the source digest
+records; Corollaries 6.2 and 6.5 are not.
 
 Proof pointer. The upper bound is the covering argument of Section 1.2
 (page 4). The lower bound (Sections 2–5, pages 5–19) argues by

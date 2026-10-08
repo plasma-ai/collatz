@@ -38,8 +38,9 @@ Sources in this subject are cataloged individually:
 
 ## Self-similar measures on the line (2026 release preprints)
 
-Two unrefereed release preprints (claims checked at most, proofs not
-verified) extend the Bernoulli-convolution toolkit that
+Two unrefereed release preprints (claims checked at most; the entropy-rate
+formula's Theorem 1.1 and Corollaries 6.3 and 6.4 formally verified by a Lean
+build, the other proofs not verified) extend the Bernoulli-convolution toolkit that
 [[varju_2016_bernoulli_convolutions/_index|Varjú's 2016 survey]] records.
 [[openai_2026_entropy_rate_dimension_formula_self_similar_measures/_index|The
 entropy-rate dimension formula]] claims dim_H μ = min{1, h_RW/χ} for every

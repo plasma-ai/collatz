@@ -6,7 +6,8 @@ desc: |
   for all integers p and all q >= Q(nu), fractions reduced or not; so
   mu(pi) = 2. The threshold is stated to be ineffective, no c/q^2 bound is
   claimed, and nothing is said about log 2 and log 3. Release preprint;
-  claims checked, proof not verified.
+  claims checked, and formally verified by a Lean build of the release's
+  proof with its statement audited.
 tags: []
 sources: []
 created: 2026-10-07T00:43:40Z
@@ -45,11 +46,26 @@ continued-fraction partial quotients; any value or computable bound for
 
 ## Proof and role
 
-**Read status: claims checked; proof not verified.** Theorem 1.1 was read
-clause by clause on the page image of the held copy, Section 1, page 1 (the
-canonical conversion beside the PDF prints it as Theorem 1, lines 15-18);
-its proof is Section 4, "Choice of parameters and proof of Theorem 1.1",
-pages 17-19, read on the page images and not checked.
+**Read status: claims checked; the paper's proof not checked.** Theorem 1.1
+was read clause by clause on the page image of the held copy, Section 1, page
+1 (the canonical conversion beside the PDF prints it as Theorem 1, lines
+15-18); its proof is Section 4, "Choice of parameters and proof of Theorem
+1.1", pages 17-19, read on the page images and not checked.
+
+**Formal verification.** The theorem is formally verified. This corpus's
+verification built `OAI.PiExponent.main` from the release's Lean development
+at revision adc7f1241 with toolchain `leanprover/lean4:v4.34.1` on 2026-10-08
+and checked its axioms, which are exactly `propext`, `Classical.choice` and
+`Quot.sound`; the release's comparator challenge
+`lean/ComparatorChallenges/PiExponent.lean` pins the declaration, and its
+fingerprint was found identical to the challenge. An audit of the Lean
+statement clause by clause against this page found both parts exact: for every
+real `nu > 2` an integer threshold `Q >= 2` with `|pi - p/q| >= q^(-nu)` for
+all integers `p` and all `q >= Q`, `p/q` read as real division so that
+unreduced fractions count, and `mu(pi) = 2` with the exponent defined as above
+over reduced fractions with denominator at least 2. Raising the threshold to
+`Q >= 2` costs nothing, and the supremum's value 2 forces the defining set to
+be nonempty and bounded.
 
 The paper's argument, in outline. Suppose some `nu > 2` admits
 approximations `|pi - p_i/q_i| <= q_i^(-nu)` with unbounded denominators.

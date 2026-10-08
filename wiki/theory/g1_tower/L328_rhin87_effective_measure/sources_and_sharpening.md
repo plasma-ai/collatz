@@ -141,7 +141,8 @@ consumed digit (v2 adds "nonzero" and a Section 4).
   all q >= Q(nu), by an interpolation determinant on logarithmic curves
   whose centres approximate the periods 2 pi i j of the exponential
   ([[../library/openai_2026_irrationality_exponent_of_pi_is_2/theorem_1_1|Theorem 1.1, page 1]];
-  unrefereed; claims checked, proof not verified). A non-source, excluded
+  unrefereed; claims checked and formally verified by a Lean build). A
+  non-source, excluded
   on two independent grounds, neither of them shape: the paper states that
   its threshold Q(nu) is not effective, so it carries no (mu, kappa, q0) of
   the polynomial form 1/(kappa q^mu) this claim consumes; and it concerns

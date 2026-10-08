@@ -3,12 +3,12 @@ name: openai_2026_incompressible_box_transport_finite_computation
 title: "OpenAI (2026): Incompressible Box Transport and Finite Computation"
 desc: |
   Theorem 3.4: positive diagonal determinant-one affine maps between two
-  separately pairwise disjoint families of rational boxes in R^3 are the
-  time-one map of a compactly supported solenoidal field; Theorem 4.1: a
-  three-stack recorder gives every machine and input a compactly supported
-  Navier-Stokes force on R^3, periodic after time one, whose zero-data
-  solution carries the particle at (4, 0, 0) into (-1, 2)^3 exactly when the
-  machine halts. Unrefereed; claims checked, proofs not verified.
+  families of pairwise disjoint rational boxes in R^3 are the time-one map
+  of a compactly supported solenoidal field; Theorem 4.1: every machine and
+  input get a compactly supported Navier-Stokes force on R^3, periodic after
+  time one, whose zero-data solution carries the particle at (4, 0, 0) into
+  (-1, 2)^3 exactly when the machine halts. Unrefereed; claims checked;
+  Theorems 3.4 and 4.1 formally verified.
 tags: []
 sources: []
 license: Apache-2.0
@@ -47,9 +47,10 @@ copied from the release at that revision.
 ```
 
 A release preprint, not refereed; the release's README warns that some
-unformalized results could have issues. Statement-grade throughout; the
-paper mentions neither Collatz nor Conway's generalized maps (checked by a
-text search of the canonical), and it states no undecidability corollary.
+unformalized results could have issues. Statement-grade throughout, with
+Theorems 3.4 and 4.1 formally verified as recorded below; the paper mentions
+neither Collatz nor Conway's generalized maps (checked by a text search of the
+canonical), and it states no undecidability corollary.
 
 **Read status: claims checked** for Lemmas 2.1–2.3 (Section 2, pages 4–5; lines
 60–99), Theorem 3.4 (page 10; line 183) and Theorem 4.1 (page 11; line 198),
@@ -59,7 +60,8 @@ verified. Not read: Sections 5–15 beyond their headings (pages 13–75; lines
 244–1489). The paper numbers its results by section; the reading copy numbers
 them consecutively (Lemmas 1–3, Lemma 5, Theorem 8, Theorem 9). The labels and
 statements were read on the page images of the held PDF; locations give the
-print's page and the reading copy's line. No proof is verified.
+print's page and the reading copy's line. The paper's proofs are not checked
+here; Theorems 3.4 and 4.1 are formally verified instead, as recorded below.
 
 ## Contents
 
@@ -131,6 +133,28 @@ Miranda and Peralta-Salas, and places the present work as the forced,
 fixed-metric, zero-initial-velocity variant (page 2; lines 21–31); it does
 not assert a regularity theorem for arbitrary fluid data (page 2; line 29)
 and asserts no uniform precision tolerance (page 3; line 41).
+
+**Formal verification.** Theorems 3.4 and 4.1 are formally verified. This
+corpus's verification built `OAI.BoxTransport.Routing.balanced_box_routing`
+and `OAI.BalancedTransport.balanced_three_stack_realization` from the
+release's Lean development at revision adc7f1241 with toolchain
+`leanprover/lean4:v4.34.1` on 2026-10-08 and checked their axioms, which are
+exactly `propext`, `Classical.choice` and `Quot.sound`; the release's
+comparator challenge `lean/ComparatorChallenges/BalancedBoxRouting.lean` pins
+the first declaration, `lean/ComparatorChallenges/BalancedThreeStack.lean` and
+`lean/ComparatorChallenges/ForcedNavierStokesComputation.lean` each pin the
+second, and every fingerprint was found identical to its challenge. An audit
+of each Lean statement clause by clause against the paper found that the first
+states Theorem 3.4 exactly, the field smooth, compactly supported,
+divergence-free, zero outside `[1/4, 3/4]` and effective for the given
+rational boxes, with a unique global flow whose time-one map is the prescribed
+affine map near each source box; and the second states Theorem 4.1 in full, in
+a form uniform in the machine and input, the velocity's uniqueness holding
+among smooth zero-data solutions as the paper states it. The release's Lean
+documentation for this paper lists three further challenges,
+`OAI.Solenoidal.sheet_theorem`, `OAI.AlternatingNS.alternating` and
+`OAI.VelocityDetection.main_result`, which formalize papers this library does
+not hold; they are credited to no card.
 
 ## Bears on
 

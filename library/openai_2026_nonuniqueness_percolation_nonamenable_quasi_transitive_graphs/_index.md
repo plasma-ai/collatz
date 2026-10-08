@@ -5,9 +5,10 @@ desc: |
   OpenAI (2026), unrefereed release preprint: Theorem 1.1, Bernoulli bond
   percolation on every nonamenable quasi-transitive graph has a bounded
   critical connection operator and p_c < p_{2->2} <= p_u, with a coupled
-  nonuniqueness interval; Corollary 1.2 gives this on every Cayley graph
-  of every nonamenable finitely generated group. Claims checked, proofs
-  not verified. Context on L526's Tarski-side leads; no claim consumes it.
+  nonuniqueness interval; Corollary 1.2 gives this on every Cayley graph of
+  every nonamenable finitely generated group. Claims checked; Theorem 1.1
+  and Corollaries 1.2 and 1.3 formally verified. Context on L526's
+  Tarski-side leads; no claim consumes it.
 tags: []
 sources: []
 license: Apache-2.0
@@ -55,7 +56,8 @@ bounds and references on pages 45–53. The proofs of
 Lemma 2.1, Lemma 2.2 and Lemma 2.4 were read and are not verified.
 Sections 3–10 (pages 15–51) were followed in the conversion for their
 architecture only; no statement is transcribed from them and no proof is
-verified here. The cited inputs (Hutchcroft 2016 and 2019,
+checked here. Theorem 1.1 and Corollaries 1.2 and 1.3 are formally verified
+instead, as recorded below. The cited inputs (Hutchcroft 2016 and 2019,
 Häggström–Peres–Schonmann 1999) are not held.
 
 ## Contents
@@ -116,8 +118,31 @@ side; uniqueness of the infinite cluster on amenable transitive graphs is the
 classical Burton–Keane argument, which the paper does not restate and the corpus
 has not carded. The thresholds and the interval are existential in G, with no
 bounds. The paper is an unrefereed release preprint, and the release's README
-warns that its unformalized results may have issues; the release's Lean
-catalogue, lists no formalization for this paper.
+warns that its unformalized results may have issues. The release's Lean
+catalogue lists no formalization for this paper, but its Lean development
+carries one, which the build recorded below covers.
+
+**Formal verification.** Theorem 1.1 and Corollaries 1.2 and 1.3 are formally
+verified. This corpus's verification built
+`OAI.Percolation.BenjaminiSchramm.full_main`,
+`OAI.Percolation.BenjaminiSchramm.cayley_main`,
+`OAI.Percolation.BenjaminiSchramm.critical_laws` and
+`OAI.Percolation.arbitrary_cayley` from the release's Lean development at
+revision adc7f1241 with toolchain `leanprover/lean4:v4.34.1` on 2026-10-08 and
+checked their axioms, which are exactly `propext`, `Classical.choice` and
+`Quot.sound`; the release's comparator challenges
+`lean/ComparatorChallenges/BenjaminiSchramm.lean` and
+`lean/ComparatorChallenges/CayleyPercolation.lean` pin the declarations, and
+their fingerprints were found identical to the challenges. An audit of each
+Lean statement clause by clause against the paper found that the first states
+Theorem 1.1 in full, for every infinite, connected, locally finite,
+quasi-transitive graph with positive vertex isoperimetric constant, loops and
+multiple edges allowed; the second and fourth state Corollary 1.2 on the
+simple Cayley graph of every finitely generated nonamenable group, the second
+with the rest of Theorem 1.1's conclusion added; and the third states
+Corollary 1.3, the triangle condition, the mean-field critical laws and `p_c <
+p_{2→2} <= p_exp` with exponential two-point decay below `p_{2→2}`, under
+Theorem 1.1's hypotheses and with constants that may depend on the vertex.
 
 ## Bears on
 

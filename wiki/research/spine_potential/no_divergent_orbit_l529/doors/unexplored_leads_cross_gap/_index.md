@@ -93,7 +93,8 @@ its own claim.
   transports verbatim to "periodic tail-0 tilings are cycles"
   (~1 day). Source note, recorded non-transfer:
   [[../library/openai_2026_translational_tile_no_fully_periodic_tiling_dimension_three/_index|the release preprint on a three-dimensional tile with no fully periodic tiling]]
-  (unrefereed; claims checked, proofs not verified) excludes
+  (unrefereed; claims checked, Theorem 1.1 formally verified by a Lean
+  build, the other proofs not verified) excludes
   vertical periods only for arrays that obey a p-adic Sudoku word
   rule along every integer-slope line and have every column
   nonconstant (its Proposition 2.4, page 5), then encodes that

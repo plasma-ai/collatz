@@ -4,11 +4,11 @@ title: "OpenAI (2026): Single-fold Diophantine representations"
 desc: |
   Theorem 1.1: every recursively enumerable S in N^n has a polynomial P over
   Z with exactly one auxiliary tuple w in N^m solving P(a, w) = 0 for each a
-  in S and none otherwise, every subsidiary variable counted: the single-fold
-  conjecture, hence the finite-fold conjecture; Corollary 1.2: for some m, D
-  no algorithm decides solvability in N^m of integer polynomials of degree at
-  most D under an at-most-one-solution promise. No Collatz content.
-  Unrefereed; claims checked, proofs not verified.
+  in S and none otherwise, every subsidiary variable counted: the
+  single-fold conjecture, hence the finite-fold one; Corollary 1.2:
+  solvability of bounded-degree integer polynomials in N^m is undecidable
+  under an at-most-one-solution promise. No Collatz content. Unrefereed;
+  claims checked; Theorem 1.1 formally verified, the rest not.
 tags: []
 sources: []
 license: Apache-2.0
@@ -60,8 +60,8 @@ results consecutively (Theorem 1, Corollary 2, Definition 3, Lemma 4,
 Proposition 5, Lemmas 6 and 7, Lemma 13, Proposition 14) and leaves its
 section headings unnumbered. The labels and statements were read on the page
 images of the held PDF; locations give the print's page and the
-reading copy's line. No proof is verified, and the release's Lean material
-was not examined.
+reading copy's line. The paper's proofs are not checked here; Theorem 1.1
+is formally verified instead, as recorded below.
 
 ## Contents
 
@@ -123,6 +123,21 @@ system of integer polynomial equations whose complete auxiliary tuple has
 exactly one solution when the initialized machine halts and none otherwise,
 a clock fixing one power-of-two base for the whole run; the sum of the
 squares of the equations is P (page 21; line 454).
+
+**Formal verification.** Theorem 1.1 is formally verified. This corpus's
+verification built `OAI.SingleFold.main` from the release's Lean development
+at revision adc7f1241 with toolchain `leanprover/lean4:v4.34.1` on 2026-10-08
+and checked its axioms, which are exactly `propext`, `Classical.choice` and
+`Quot.sound`; the release's comparator challenge
+`lean/ComparatorChallenges/SingleFold.lean` pins the declaration, and its
+fingerprint was found identical to the challenge. An audit of the Lean
+statement clause by clause against this card found Theorem 1.1 exact: for
+every `n >= 1` and every recursively enumerable `S` in `N^n` there are `m >=
+1` and an integer polynomial `P` in `n` inputs and `m` witnesses such that an
+input lies in `S` exactly when some witness tuple in `N^m` is a zero, and two
+zeros for the same input are equal, the whole witness tuple counted. Not
+certified: Corollary 1.2 and the finite-fold consequence, which the Lean
+development does not state.
 
 ## Bears on
 

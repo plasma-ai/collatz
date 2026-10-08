@@ -7,8 +7,8 @@ desc: |
   subgroup of a piecewise-translation group of a polygon Stone space over
   Z[(1+sqrt 5)/2], amenable by correlated random polygonal partitions
   (Theorem 4.1), finitely presented through its Schur multiplier and a
-  central cover. Claims checked, proofs not verified. Context on L526's
-  amenability leads; no claim consumes it.
+  central cover. Claims checked; Theorem 1.1 formally verified, the rest
+  not. Context on L526's amenability leads; no claim consumes it.
 tags: []
 sources: []
 license: Apache-2.0
@@ -57,7 +57,8 @@ conversion beside the PDF renumbers results consecutively and is not
 authoritative. The proofs of Lemmas 3.1–3.2, Theorem 3.3 and Lemma 9.1
 were read and are not verified. Sections 4–8 (pages 8–56) were followed
 for their architecture only; no statement beyond Theorems 4.1, 5.1 and
-8.8 is transcribed from them and no proof is verified here.
+8.8 is transcribed from them and no proof is checked here. Theorem 1.1 is
+formally verified instead, as recorded below.
 
 ## Contents
 
@@ -122,8 +123,22 @@ construction says nothing about piecewise-affine actions with scaling.
 It is an unrefereed release preprint, and the release's README warns that
 its unformalized results may have issues. The release's Lean catalogue
 lists a comparator declaration for this paper (`OAI.SimpleAmenable.main`
-in `OAI/GroupTheory/SimpleAmenable/Main.lean`, read in the release); no Lean was executed or audited here, and the read status
-above does not rest on it.
+in `OAI/GroupTheory/SimpleAmenable/Main.lean`, read in the release); the
+build recorded below covers it, and the read status above does not rest on
+it.
+
+**Formal verification.** Theorem 1.1 is formally verified. This corpus's
+verification built `OAI.SimpleAmenable.main` from the release's Lean
+development at revision adc7f1241 with toolchain `leanprover/lean4:v4.34.1` on
+2026-10-08 and checked its axioms, which are exactly `propext`,
+`Classical.choice` and `Quot.sound`; the release's comparator challenge
+`lean/ComparatorChallenges/SimpleAmenable.lean` pins the declaration, and its
+fingerprint was found identical to the challenge. An audit of the Lean
+statement clause by clause against the paper found Theorem 1.1 exact: a group
+that is infinite, finitely presented (a free group of finite rank modulo the
+normal closure of a finite set), simple and nontrivial, and amenable in the
+left Følner form of the paper's display (1), for every finite subset and every
+positive real tolerance.
 
 ## Bears on
 

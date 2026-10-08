@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-08T00:02:58Z
+updated: 2026-10-08T13:42:00Z
 ---
 
 # library
@@ -963,13 +963,13 @@ globally optimal positional strategies, fixed and minimum energy credits,
 and tropical feasibility within the same bound. Unrefereed release
 preprint; claims checked, proofs not verified.
 
-[[openai_2026_entropy_rate_dimension_formula_self_similar_measures/_index|openai_2026_entropy_rate_dimension_formula_self_similar_measures/]]: Claims dim_H mu = min{1, h_RW/chi} for every finite self-similar measure on
-the real line: signed unequal contraction ratios, repeated generators and
-exact overlaps allowed, no separation hypothesis, h_RW the entropy rate of
-the random composed affine map and chi the Lyapunov exponent; without exact
-overlaps the attractor has dimension min{1, s_*}. Unrefereed release
-preprint; claims checked, proofs not verified. Archimedean, dimension only,
-no absolute continuity and no effective scale bound.
+[[openai_2026_entropy_rate_dimension_formula_self_similar_measures/_index|openai_2026_entropy_rate_dimension_formula_self_similar_measures/]]: Claims dim_H mu = min{1, h_RW/chi} for every finite self-similar measure
+on the real line: signed unequal ratios, repeated maps and exact overlaps
+allowed, no separation hypothesis, h_RW the composed random map's entropy
+rate, chi the Lyapunov exponent; without exact overlaps the attractor has
+dimension min{1, s_*}. Unrefereed release preprint; claims checked;
+Theorem 1.1 and Corollaries 6.3 and 6.4 formally verified, the rest not.
+Archimedean, dimension only, no effective scale bound.
 
 [[openai_2026_finite_instructions_solenoidal_shear_flows/_index|openai_2026_finite_instructions_solenoidal_shear_flows/]]: Theorem 1.1: at fixed positive computable viscosity on the unit flat
 three-torus, an algorithm turns a one-tape machine M and input w into an
@@ -988,28 +988,28 @@ compiler's outputs. No Collatz content. Unrefereed; claims checked, proofs
 not verified.
 
 [[openai_2026_incompressible_box_transport_finite_computation/_index|openai_2026_incompressible_box_transport_finite_computation/]]: Theorem 3.4: positive diagonal determinant-one affine maps between two
-separately pairwise disjoint families of rational boxes in R^3 are the
-time-one map of a compactly supported solenoidal field; Theorem 4.1: a
-three-stack recorder gives every machine and input a compactly supported
-Navier-Stokes force on R^3, periodic after time one, whose zero-data
-solution carries the particle at (4, 0, 0) into (-1, 2)^3 exactly when the
-machine halts. Unrefereed; claims checked, proofs not verified.
+families of pairwise disjoint rational boxes in R^3 are the time-one map
+of a compactly supported solenoidal field; Theorem 4.1: every machine and
+input get a compactly supported Navier-Stokes force on R^3, periodic after
+time one, whose zero-data solution carries the particle at (4, 0, 0) into
+(-1, 2)^3 exactly when the machine halts. Unrefereed; claims checked;
+Theorems 3.4 and 4.1 formally verified.
 
 [[openai_2026_infinite_finitely_presented_simple_amenable_group/_index|openai_2026_infinite_finitely_presented_simple_amenable_group/]]: OpenAI (2026), unrefereed release preprint: Theorem 1.1, an infinite
 finitely presented simple amenable group exists -- the alternating
 subgroup of a piecewise-translation group of a polygon Stone space over
 Z[(1+sqrt 5)/2], amenable by correlated random polygonal partitions
 (Theorem 4.1), finitely presented through its Schur multiplier and a
-central cover. Claims checked, proofs not verified. Context on L526's
-amenability leads; no claim consumes it.
+central cover. Claims checked; Theorem 1.1 formally verified, the rest
+not. Context on L526's amenability leads; no claim consumes it.
 
 [[openai_2026_irrationality_exponent_of_pi_is_2/_index|openai_2026_irrationality_exponent_of_pi_is_2/]]: OpenAI release preprint (2026, unrefereed): the irrationality exponent of
 pi is 2 -- for every nu > 2 there is Q(nu) with |pi - p/q| >= q^(-nu) for
 all integers p and all q >= Q(nu) -- by an interpolation determinant on
-logarithmic curves; the Flint-Hills series converges as a corollary. The
-paper states that its threshold is not effective and says nothing about
-log 2 and log 3, so it is a non-source for the depth law's effective
-measure for log2(3). Claims checked, proof not verified.
+log curves; the Flint-Hills series converges as a corollary. The paper
+calls its threshold ineffective and says nothing about log 2 and log 3, so
+it is a non-source for the depth law's measure of log2(3). Claims checked;
+Theorem 1.1 formally verified, not the corollaries.
 
 [[openai_2026_mean_payoff_parity_games_quasipolynomial/_index|openai_2026_mean_payoff_parity_games_quasipolynomial/]]: A uniform deterministic algorithm computing, in 2^(O((log(L+2))^2)) bit
 operations, every vertex from which Max can force both an even least
@@ -1021,9 +1021,10 @@ Unrefereed release preprint; claims checked, proofs not verified.
 [[openai_2026_nonuniqueness_percolation_nonamenable_quasi_transitive_graphs/_index|openai_2026_nonuniqueness_percolation_nonamenable_quasi_transitive_graphs/]]: OpenAI (2026), unrefereed release preprint: Theorem 1.1, Bernoulli bond
 percolation on every nonamenable quasi-transitive graph has a bounded
 critical connection operator and p_c < p_{2->2} <= p_u, with a coupled
-nonuniqueness interval; Corollary 1.2 gives this on every Cayley graph
-of every nonamenable finitely generated group. Claims checked, proofs
-not verified. Context on L526's Tarski-side leads; no claim consumes it.
+nonuniqueness interval; Corollary 1.2 gives this on every Cayley graph of
+every nonamenable finitely generated group. Claims checked; Theorem 1.1
+and Corollaries 1.2 and 1.3 formally verified. Context on L526's
+Tarski-side leads; no claim consumes it.
 
 [[openai_2026_prefix_instructions_incompressible_flows/_index|openai_2026_prefix_instructions_incompressible_flows/]]: Theorem 1.1: at fixed positive computable viscosity, every machine and
 finite input effectively determine a smooth mean-zero general force on the
@@ -1042,12 +1043,12 @@ L-functions of cyclotomic fields containing the 12th roots of unity
 preprint. Claims checked, proofs not verified; no density is claimed.
 
 [[openai_2026_quasi_isometric_recognition_virtually_polycyclic_groups/_index|openai_2026_quasi_isometric_recognition_virtually_polycyclic_groups/]]: Theorem 1.1: a finitely generated group quasi-isometric to a finitely
-generated virtually polycyclic group is virtually polycyclic, presented as
-resolving the Eskin-Fisher-Whyte lattice-recognition conjecture;
-Corollary 1.2 restates it for lattices in simply connected solvable Lie
-groups, with the ambient group allowed to change; Theorem 1.4 is the
-uniform bounded-height estimate behind it. No Collatz content. Unrefereed
-release preprint; claims checked, proofs not verified.
+generated virtually polycyclic group is virtually polycyclic, resolving
+the Eskin-Fisher-Whyte lattice-recognition conjecture; Corollary 1.2
+restates it for lattices in simply connected solvable Lie groups, the
+ambient group allowed to change; Theorem 1.4 is the bounded-height
+estimate behind it. No Collatz content. Unrefereed release preprint;
+claims checked; Theorems 1.1 and 1.4 and Corollary 1.2 formally verified.
 
 [[openai_2026_randomized_quasipolynomial_mean_payoff_games/_index|openai_2026_randomized_quasipolynomial_mean_payoff_games/]]: A randomized algorithm computing the zero-threshold winning set of a finite
 mean-payoff game with signed binary weights in 2^(O((log(L+2))^2)) bit
@@ -1059,11 +1060,11 @@ release, not audited here; claims checked, proofs not verified.
 
 [[openai_2026_single_fold_diophantine_representations/_index|openai_2026_single_fold_diophantine_representations/]]: Theorem 1.1: every recursively enumerable S in N^n has a polynomial P over
 Z with exactly one auxiliary tuple w in N^m solving P(a, w) = 0 for each a
-in S and none otherwise, every subsidiary variable counted: the single-fold
-conjecture, hence the finite-fold conjecture; Corollary 1.2: for some m, D
-no algorithm decides solvability in N^m of integer polynomials of degree at
-most D under an at-most-one-solution promise. No Collatz content.
-Unrefereed; claims checked, proofs not verified.
+in S and none otherwise, every subsidiary variable counted: the
+single-fold conjecture, hence the finite-fold one; Corollary 1.2:
+solvability of bounded-degree integer polynomials in N^m is undecidable
+under an at-most-one-solution promise. No Collatz content. Unrefereed;
+claims checked; Theorem 1.1 formally verified, the rest not.
 
 [[openai_2026_subset_sum_time_2_power_0_49n/_index|openai_2026_subset_sum_time_2_power_0_49n/]]: A uniform randomized classical algorithm deciding worst-case Subset Sum
 with error at most 1/3 in at most C_c 2^(0.49 n) word operations on every
@@ -1086,8 +1087,8 @@ invariant under a finite-index subgroup, and whose unit-cube thickening
 tiles R^3 with no lattice-invariant tiling, real translations allowed: a
 negative resolution of the periodic tiling conjecture in dimension three,
 driven by a Greenfeld-Tao p-adic Sudoku line rule whose arrays can have
-every column nonconstant but then never a vertical period. Unrefereed release
-preprint; claims checked, proofs not verified.
+every column nonconstant but then never a vertical period. Unrefereed;
+claims checked; Theorem 1.1 formally verified, the rest not.
 
 [[ostrowski_1922_hamburg/_index|ostrowski_1922_hamburg/]]: Ostrowski, Bemerkungen zur Theorie der Diophantischen Approximationen,
 Abh. Math. Sem. Univ. Hamburg 1 (1922) 77-98: the source of the

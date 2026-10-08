@@ -3,12 +3,12 @@ name: openai_2026_quasi_isometric_recognition_virtually_polycyclic_groups
 title: "OpenAI (2026): Quasi-isometric Recognition of Virtually Polycyclic Groups"
 desc: |
   Theorem 1.1: a finitely generated group quasi-isometric to a finitely
-  generated virtually polycyclic group is virtually polycyclic, presented as
-  resolving the Eskin-Fisher-Whyte lattice-recognition conjecture;
-  Corollary 1.2 restates it for lattices in simply connected solvable Lie
-  groups, with the ambient group allowed to change; Theorem 1.4 is the
-  uniform bounded-height estimate behind it. No Collatz content. Unrefereed
-  release preprint; claims checked, proofs not verified.
+  generated virtually polycyclic group is virtually polycyclic, resolving
+  the Eskin-Fisher-Whyte lattice-recognition conjecture; Corollary 1.2
+  restates it for lattices in simply connected solvable Lie groups, the
+  ambient group allowed to change; Theorem 1.4 is the bounded-height
+  estimate behind it. No Collatz content. Unrefereed release preprint;
+  claims checked; Theorems 1.1 and 1.4 and Corollary 1.2 formally verified.
 tags: []
 sources: []
 license: Apache-2.0
@@ -58,15 +58,16 @@ and 70–71; lines 78–1426 and 1536–1553). The paper numbers its results by
 section; the reading copy numbers them consecutively (Theorem 1, Corollary 2,
 Definition 3, Theorem 4, Lemma 49, Proposition 51). The labels and statements
 were read on the page images of the held PDF; locations give the
-print's page and the reading copy's line. No proof is verified here, and the
-release's Lean material was not examined.
+print's page and the reading copy's line. The paper's proofs are not checked
+here; Theorems 1.1 and 1.4 and Corollary 1.2 are formally verified instead, as
+recorded below.
 
 ## Contents
 
 A release preprint, not refereed; the release's README warns that some
 unformalized results could have issues. Everything below is
-statement-grade: the statements were read, the proofs were not verified
-here, and the paper mentions neither Collatz nor Conway's generalized maps
+statement-grade: the statements were read, the proofs were not checked here,
+the main results are formally verified as recorded below, and the paper mentions neither Collatz nor Conway's generalized maps
 (checked by a text search of the canonical).
 
 **Objects (Section 1, pages 2–4; canonical lines 11–13 and 37–44).** A group
@@ -134,6 +135,25 @@ quasi-isometries beyond the height bound of Theorem 1.4, and it prescribes
 no ambient Lie group for the comparison group in Corollary 1.2 (pages 3
 and 69; lines 23 and 1534). Its only use here is as a fence on machine
 shapes, below.
+
+**Formal verification.** Theorems 1.1 and 1.4 and Corollary 1.2 are formally
+verified. This corpus's verification built
+`OAI.PolycyclicRecognition.group_recognition`,
+`OAI.PolycyclicRecognition.lattice_recognition` and
+`OAI.PolycyclicRecognition.main_uniform_bounded_height` from the release's
+Lean development at revision adc7f1241 with toolchain
+`leanprover/lean4:v4.34.1` on 2026-10-08 and checked their axioms, which are
+exactly `propext`, `Classical.choice` and `Quot.sound`; the release's
+comparator challenge `lean/ComparatorChallenges/PolycyclicRecognition.lean`
+pins the declarations, and their fingerprints were found identical to the
+challenge. An audit of each Lean statement clause by clause against the paper
+found that the first states Theorem 1.1 in full, with the stronger conclusion
+that the second group has a finite-index subgroup isomorphic to a uniform
+lattice in a connected, simply connected, solvable real Lie group; the second
+states Corollary 1.2 in full, the ambient group allowed to change; and the
+third states Theorem 1.4 in full, for any proper, left-invariant,
+large-scale-geodesic metric compatible with the topology, a left-invariant
+Riemannian metric being one.
 
 ## Bears on
 

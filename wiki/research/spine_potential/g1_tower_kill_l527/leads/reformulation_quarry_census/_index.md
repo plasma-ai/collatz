@@ -85,7 +85,8 @@ reopens only under its stated condition.**
   automatically too weak — a consumable import must consume the
   affine carry (the +1). Checked import, recorded non-transfer:
   [[../library/openai_2026_translational_tile_no_fully_periodic_tiling_dimension_three/_index|the release preprint on a three-dimensional tile with no fully periodic tiling]]
-  (unrefereed; claims checked, proofs not verified) prints a 2D
+  (unrefereed; claims checked, Theorem 1.1 formally verified by a Lean
+  build, the other proofs not verified) prints a 2D
   rigidity statement, its Proposition 2.4: an array over F_p^× on a
   strip of width p^2 (p > 200 prime) that obeys the Greenfeld–Tao
   two-digit p-adic Sudoku rule along every integer-slope line — the

@@ -5,15 +5,15 @@ desc: |
   OpenAI release preprint (2026, unrefereed): the irrationality exponent of
   pi is 2 -- for every nu > 2 there is Q(nu) with |pi - p/q| >= q^(-nu) for
   all integers p and all q >= Q(nu) -- by an interpolation determinant on
-  logarithmic curves; the Flint-Hills series converges as a corollary. The
-  paper states that its threshold is not effective and says nothing about
-  log 2 and log 3, so it is a non-source for the depth law's effective
-  measure for log2(3). Claims checked, proof not verified.
+  log curves; the Flint-Hills series converges as a corollary. The paper
+  calls its threshold ineffective and says nothing about log 2 and log 3, so
+  it is a non-source for the depth law's measure of log2(3). Claims checked;
+  Theorem 1.1 formally verified, not the corollaries.
 tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T19:37:07Z
+updated: 2026-10-08T13:38:09Z
 ---
 
 # OpenAI (2026): The irrationality exponent of π is 2
@@ -26,7 +26,8 @@ updated: 2026-10-07T19:37:07Z
 for all integers p and all q >= Q(nu), fractions reduced or not; so
 mu(pi) = 2. The threshold is stated to be ineffective, no c/q^2 bound is
 claimed, and nothing is said about log 2 and log 3. Release preprint;
-claims checked, proof not verified.
+claims checked, and formally verified by a Lean build of the release's
+proof with its statement audited.
 
 ***
 
@@ -57,9 +58,10 @@ and Corollary 5.2, read clause by clause on the page images of the held copy
 (pages 1, 4-5 and 20) and against the canonical conversion. Proposition 3.4,
 Lemma 4.1 and the proof of Theorem 1.1 (pages 16-19) were read on the page
 images, and the rest of the text in the canonical conversion only, to trace
-the architecture. No proof is verified here: neither the curve inequality
-and jet generation of Section 2, nor the determinant estimates of Section 3,
-nor the parameter choice of Section 4 has been checked.
+the architecture. The paper's proofs are not checked here: neither the curve
+inequality and jet generation of Section 2, nor the determinant estimates of
+Section 3, nor the parameter choice of Section 4 has been checked; Theorem
+1.1 is formally verified instead, as recorded below.
 
 ## Contents
 
@@ -125,13 +127,27 @@ even an ineffective one, is not addressed in the paper and is recorded as
 an open question on the ledger linked below. The manuscript is an
 unrefereed release preprint. The release's Lean documentation for it
 describes a formalization of the exponent-two statement, with the
-Flint-Hills consequence outside its scope; that development is not held,
-built or audited here, and the read status above does not rest on it. The
+Flint-Hills consequence outside its scope; that development is not held
+here, the build recorded below covers Theorem 1.1 only, and the read status
+above does not rest on it. The
 held PDF numbers its results by section (Theorem 1.1, Corollary 1.2,
 Theorem 2.1, Proposition 3.4, Lemma 4.1, Corollary 5.2); the canonical
 conversion beside it numbers them in one sequence (Theorem 1, Corollary 2,
 Theorem 3, Proposition 9, Lemma 10, Corollary 12). The card and the result
 page follow the PDF.
+
+**Formal verification.** Theorem 1.1 is formally verified. This corpus's
+verification built `OAI.PiExponent.main` from the release's Lean development
+at revision adc7f1241 with toolchain `leanprover/lean4:v4.34.1` on 2026-10-08
+and checked its axioms, which are exactly `propext`, `Classical.choice` and
+`Quot.sound`; the release's comparator challenge
+`lean/ComparatorChallenges/PiExponent.lean` pins the declaration, and its
+fingerprint was found identical to the challenge. An audit of the Lean
+statement clause by clause against the theorem page found that it states both
+parts of Theorem 1.1 exactly: the threshold form for every `nu > 2`, fractions
+reduced or not, and `mu(pi) = 2` under the paper's definition of the exponent.
+Not certified: Corollary 1.2, Lemma 5.1 and Corollary 5.2, which the Lean
+development does not state.
 
 - [[openai_2026_irrationality_exponent_of_pi_is_2/theorem_1_1|Theorem 1.1: the irrationality exponent of pi is 2]].
 

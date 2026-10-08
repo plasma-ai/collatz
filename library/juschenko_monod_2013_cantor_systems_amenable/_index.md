@@ -125,7 +125,8 @@ the lead's own and are not checked here.
 **Finite presentation.** An unrefereed 2026 release preprint, carded at
 [[openai_2026_infinite_finitely_presented_simple_amenable_group/_index|OpenAI (2026): an infinite finitely presented simple amenable group]],
 claims to construct an infinite finitely presented simple amenable group
-(its Theorem 1.1; claims checked there, proofs not verified) and presents
+(its Theorem 1.1; claims checked there and formally verified by a Lean
+build) and presents
 this as answering a finite-presentation existence question that it
 attributes to page 776 of the Annals version of this paper, beside Button
 (2010) and Zaremsky's 2026 problem list. The held arXiv v3 copy prints no

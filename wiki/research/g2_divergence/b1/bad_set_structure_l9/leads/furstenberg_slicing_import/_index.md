@@ -181,7 +181,8 @@ grave's obstruction before developing the proposed import further.
 **Method note.**
 [[../library/openai_2026_entropy_rate_dimension_formula_self_similar_measures/_index|The
 2026 release preprint on the entropy-rate dimension formula]] (an
-unrefereed manuscript; claims checked, proofs not verified) claims
+unrefereed manuscript; claims checked, the formula formally verified by a
+Lean build) claims
 dim_H mu = min{1, h_RW/chi} for every finite self-similar measure on the
 real line, with exact overlaps and signed unequal contraction ratios
 allowed and no separation hypothesis, h_RW the entropy rate of the random

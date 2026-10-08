@@ -91,8 +91,8 @@ so they do not move.
 **Release-manuscript note.** An unrefereed OpenAI release
 preprint,
 [[../library/openai_2026_irrationality_exponent_of_pi_is_2/_index|the
-card for "The irrationality exponent of pi is 2" (claims checked, proof
-not verified)]], claims mu(pi) = 2 exactly: for every nu > 2 a
+card for "The irrationality exponent of pi is 2" (claims checked; Theorem
+1.1 formally verified by a Lean build)]], claims mu(pi) = 2 exactly: for every nu > 2 a
 threshold Q(nu) beyond which |pi - p/q| >= q^(-nu) for all integers p
 and q, proved by an interpolation determinant on logarithmic curves --
 a machinery unrelated to the holonomy bounds. It changes the gauge

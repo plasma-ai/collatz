@@ -2,18 +2,18 @@
 name: openai_2026_entropy_rate_dimension_formula_self_similar_measures
 title: "OpenAI (2026): The entropy-rate dimension formula for self-similar measures on the line"
 desc: |
-  Claims dim_H mu = min{1, h_RW/chi} for every finite self-similar measure on
-  the real line: signed unequal contraction ratios, repeated generators and
-  exact overlaps allowed, no separation hypothesis, h_RW the entropy rate of
-  the random composed affine map and chi the Lyapunov exponent; without exact
-  overlaps the attractor has dimension min{1, s_*}. Unrefereed release
-  preprint; claims checked, proofs not verified. Archimedean, dimension only,
-  no absolute continuity and no effective scale bound.
+  Claims dim_H mu = min{1, h_RW/chi} for every finite self-similar measure
+  on the real line: signed unequal ratios, repeated maps and exact overlaps
+  allowed, no separation hypothesis, h_RW the composed random map's entropy
+  rate, chi the Lyapunov exponent; without exact overlaps the attractor has
+  dimension min{1, s_*}. Unrefereed release preprint; claims checked;
+  Theorem 1.1 and Corollaries 6.3 and 6.4 formally verified, the rest not.
+  Archimedean, dimension only, no effective scale bound.
 tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T19:37:02Z
+updated: 2026-10-08T13:38:09Z
 ---
 
 # OpenAI (2026): The entropy-rate dimension formula for self-similar measures on the line
@@ -26,7 +26,8 @@ updated: 2026-10-07T19:37:02Z
 possibly unequal ratios and every strictly positive weight vector, the
 self-similar measure has Hausdorff dimension min{1, h_RW/chi}; exact
 overlaps and repeated generators allowed, no separation hypothesis.
-Claims checked; proof not verified; archimedean, no effective scale bound.
+Claims checked; formally verified by a Lean build of the release's proof
+with its statement audited; archimedean, no effective scale bound.
 
 ***
 
@@ -61,9 +62,10 @@ available at the time of reading; the copy beside the PDF is a later seed
 from the TeX source, not checked against the statements); the abstract, the
 introduction's background and strategy (pages 1–4), the closing non-claims
 paragraph (page 20) and the references (pages 21–22) were read. The proofs of
-Sections 2–5 were followed for architecture only and are not verified; the
-admissible constant C_k = 60000 k^4 is the paper's statement, not
-recomputed here. No Lean was executed.
+Sections 2–5 were followed for architecture only and are not checked here;
+the admissible constant C_k = 60000 k^4 is the paper's statement, not
+recomputed here. Theorem 1.1 and Corollaries 6.3 and 6.4 are formally
+verified instead, as recorded below.
 
 ## Contents
 
@@ -131,9 +133,30 @@ in the proof "have no asserted effective bound" (page 20); no quantitative
 separation of distinct cylinder translations is used (page 15). The
 release's Lean catalog (`lean/formalization.yaml`) lists this manuscript
 with the declaration `OAI.EntropyRateDimension.entropy_rate_dimension` in
-`OAI/MeasureTheory/SelfSimilar/Main.lean`; the corpus has not read, built or
-audited that development, and no reading or verification credit follows
-from the listing.
+`OAI/MeasureTheory/SelfSimilar/Main.lean`; the build recorded below covers
+that declaration and two corollaries, and no further credit follows from the
+listing.
+
+**Formal verification.** Theorem 1.1 and Corollaries 6.3 and 6.4 are formally
+verified. This corpus's verification built
+`OAI.EntropyRateDimension.entropy_rate_dimension`,
+`OAI.EntropyRateDimension.Extensions.homogeneous_dimension_direct` and
+`OAI.CorSetReference.cor_set` from the release's Lean development at revision
+adc7f1241 with toolchain `leanprover/lean4:v4.34.1` on 2026-10-08 and checked
+their axioms, which are exactly `propext`, `Classical.choice` and
+`Quot.sound`; the release's comparator challenges
+`lean/ComparatorChallenges/SelfSimilar.lean` and
+`lean/ComparatorChallenges/SelfSimilarCorollaries.lean` pin the declarations,
+and their fingerprints were found identical to the challenges. An audit of
+each Lean statement clause by clause against the theorem page found that the
+first states Theorem 1.1 in full: every finite nonempty family of signed
+contractions, every strictly positive weight vector and every self-similar
+probability measure, with exact overlaps counted as the paper counts them and
+no separation hypothesis. The second states Corollary 6.4, adding the
+trivially true case of a single map, and the third states Corollary 6.3 with
+the attractor's compactness and the existence and uniqueness of the similarity
+dimension. Not certified: Corollaries 6.2 and 6.5, which the Lean development
+does not state.
 
 ## Bears on
 
