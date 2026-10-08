@@ -58,6 +58,9 @@ CLAIM_VALUES = (
     'not_disprovable',
     'independent',
 )
+#: the one-sided values: a claim that a statement is not provable, or not disprovable,
+#: leaves the problem open; one of each, accepted, settles it as ``independent``
+ONE_SIDED = frozenset({'not_provable', 'not_disprovable'})
 #: how much of the problem a claim settles
 CLAIM_SCOPES = ('full', 'partial', 'conditional')
 #: the acceptance evidence kinds, in the fixed order the list keeps
@@ -205,7 +208,10 @@ def derive(
     ``contested``. Otherwise pending full claims make it claimed, ``contested``
     when they disagree. Rejected, withdrawn and conditional claims derive
     nothing, nor do partial claims that name no part or reduce the problem to
-    a finite check (``decidable``).
+    a finite check (``decidable``), except one-sided ones: partial claims that
+    the statement is not provable and that it is not disprovable together
+    settle the problem, or a part both name, as ``independent``, accepted when
+    both are accepted and claimed when one of them is pending.
     """
     settling = sorted(
         {
@@ -230,13 +236,39 @@ def derive(
             continue
         for label in labels:
             settled[c['status']].setdefault(label, set()).add(c['claim'])
-    if parts and all(part in settled['accepted'] for part in parts):
-        values = sorted(set().union(*(settled['accepted'][part] for part in parts)))
+    # a part counts as settled, by the accepted claims or by the accepted and pending
+    # claims together, only when they say more than one side of an independence result
+    accepted: dict[str, set[str]] = {}
+    for part, values in settled['accepted'].items():
+        values = _independent(values)
+        if not values <= ONE_SIDED:
+            accepted[part] = values
+    together: dict[str, set[str]] = {}
+    for part in set(settled['accepted']) | set(settled['claimed']):
+        values = _independent(
+            settled['accepted'].get(part, set()) | settled['claimed'].get(part, set())
+        )
+        if not values <= ONE_SIDED:
+            together[part] = values
+    # one-sided partial claims that name no part bear on the whole problem
+    whole: dict[str, set[str]] = {'accepted': set(), 'claimed': set()}
+    for c in claims:
+        if (
+            c.get('scope') == 'partial'
+            and c.get('status') in whole
+            and not c.get('settles')
+            and c.get('claim') in ONE_SIDED
+        ):
+            whole[c['status']].add(c['claim'])
+    if whole['accepted'] >= ONE_SIDED:
+        return ('accepted', 'independent'), None
+    if parts and all(part in accepted for part in parts):
+        values = sorted(set().union(*(accepted[part] for part in parts)))
         claim = values[0] if len(values) == 1 else 'solved'
-        split = [part for part in parts if len(settled['accepted'][part]) > 1]
+        split = [part for part in parts if len(accepted[part]) > 1]
         if split:
             return ('accepted', claim), 'accepted claims settling part ' + ', '.join(
-                f'{part!r} disagree: {", ".join(sorted(settled["accepted"][part]))}'
+                f'{part!r} disagree: {", ".join(sorted(accepted[part]))}'
                 for part in split
             )
         return ('accepted', claim), None
@@ -249,18 +281,22 @@ def derive(
     )
     if pending:
         return ('claimed', pending[0] if len(pending) == 1 else 'contested'), None
-    if parts and all(
-        part in settled['accepted'] or part in settled['claimed'] for part in parts
-    ):
-        by_part = [
-            settled['accepted'].get(part, set()) | settled['claimed'].get(part, set())
-            for part in parts
-        ]
+    if parts and all(part in together for part in parts):
+        by_part = [together[part] for part in parts]
         if any(len(values) > 1 for values in by_part):
             return ('claimed', 'contested'), None
         values = sorted(set().union(*by_part))
         return ('claimed', values[0] if len(values) == 1 else 'solved'), None
+    if whole['accepted'] | whole['claimed'] >= ONE_SIDED:
+        return ('claimed', 'independent'), None
     return ('open', 'none'), None
+
+
+def _independent(values: set[str]) -> set[str]:
+    """Return ``values`` with a not-provable and a not-disprovable result read as independence."""
+    if values >= ONE_SIDED and values <= ONE_SIDED | {'independent'}:
+        return {'independent'}
+    return values
 
 
 def write_derived(root: pathlib.Path, *, select: tuple[str, ...] = ()) -> list[str]:

@@ -16,6 +16,7 @@ __all__ = [
     'test_each_schema_defect_is_one_finding',
     'test_the_standing_is_derived_from_the_full_claims',
     'test_named_parts_settle_the_problem_together',
+    'test_one_sided_results_settle_only_as_a_pair',
     'test_accepted_claims_differing_on_one_part_disagree',
     'test_parts_and_settles_are_checked',
     'test_a_provisional_standing_without_claims_is_debt_until_settled',
@@ -411,6 +412,65 @@ def test_named_parts_settle_the_problem_together(
 ) -> None:
     """Partial claims that name the problem's parts settle it together."""
     assert derive(claims, ('lower', 'upper')) == (expected, None)
+
+
+@pytest.mark.parametrize(
+    ('claims', 'parts', 'expected'),
+    [
+        # one side alone leaves the problem open
+        ([_partial('accepted', 'not_provable')], (), ('open', 'none')),
+        # one of each, accepted, settles it as independent
+        (
+            [
+                _partial('accepted', 'not_provable'),
+                _partial('accepted', 'not_disprovable'),
+            ],
+            (),
+            ('accepted', 'independent'),
+        ),
+        # with one of them pending, the problem is claimed
+        (
+            [
+                _partial('accepted', 'not_provable'),
+                _partial('claimed', 'not_disprovable'),
+            ],
+            (),
+            ('claimed', 'independent'),
+        ),
+        # a part both sides name is settled as independent
+        (
+            [
+                _partial('accepted', 'not_provable', 'lower'),
+                _partial('accepted', 'not_disprovable', 'lower'),
+                _partial('accepted', 'proved', 'upper'),
+            ],
+            ('lower', 'upper'),
+            ('accepted', 'solved'),
+        ),
+        # a part with one side alone stays open, and so does the problem
+        (
+            [
+                _partial('accepted', 'not_provable', 'lower'),
+                _partial('accepted', 'not_disprovable', 'lower'),
+                _partial('accepted', 'not_disprovable', 'upper'),
+            ],
+            ('lower', 'upper'),
+            ('open', 'none'),
+        ),
+    ],
+    ids=[
+        'one_side',
+        'both_sides',
+        'one_side_pending',
+        'part_independent',
+        'part_one_side',
+    ],
+)
+def test_one_sided_results_settle_only_as_a_pair(
+    claims: list[dict[str, object]], parts: tuple[str, ...], expected: tuple[str, str]
+) -> None:
+    """Not provable and not disprovable each leave a question open; together they settle it."""
+    assert derive(claims, parts) == (expected, None)
 
 
 def test_accepted_claims_differing_on_one_part_disagree() -> None:

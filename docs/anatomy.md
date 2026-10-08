@@ -483,12 +483,16 @@ settles under `settles`, labels from that list. Such a problem is also
 and pending claims together settle every part, its `claim` the settling claims'
 common value or `solved` when they differ across parts; a part counts as settled
 only by claims that answer it, never by a reduction to a finite check, and
-claims that answer one part differently disagree. `tags` lists the problem's tag
-strings exactly as its catalog states them; the repository-specific section
-names the catalog or the closed vocabulary. The problem page never carries a
-hand-set standing: a problem without a claim page keeps a provisional standing,
-which the schema check counts as transition debt and, in its settled mode,
-fails.
+claims that answer one part differently disagree. A result that the statement is
+not provable, or that it is not disprovable, is one-sided: its claim page
+carries `not_provable` or `not_disprovable` with scope `partial`, and on its own
+it leaves the problem, or the part it names, open; one of each, accepted,
+settles the problem or that part as `independent`, and with one of them pending
+it is `claimed`. `tags` lists the problem's tag strings exactly as its catalog
+states them; the repository-specific section names the catalog or the closed
+vocabulary. The problem page never carries a hand-set standing: a problem
+without a claim page keeps a provisional standing, which the schema check counts
+as transition debt and, in its settled mode, fails.
 
 A claim page carries `authors`, `status` (`claimed`, `accepted`, `rejected` or
 `withdrawn`), `claim` (the problem values without `none`, plus `decidable`, a
