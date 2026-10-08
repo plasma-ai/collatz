@@ -45,8 +45,7 @@ arXiv record, TeX source and rendered HTML in the `.arxiv/`, `.tex/` and
 [belk_bleak_2017_undecidability_torsion_brin_thompson_2v.pdf](belk_bleak_2017_undecidability_torsion_brin_thompson_2v.pdf):
 428,400 bytes; its printed page numbers equal its file pages. Result numbering
 here is pinned to arXiv v1 and read on the page images; the canonical reading
-copy numbers results consecutively (Theorem 1, 2, ..., Theorem 7 for the print's
-Theorem 2.4), and those numbers are not used. The arXiv record
+copy prints the same labels. The arXiv record
 (https://arxiv.org/abs/1405.0982v1, read 2026-10-06) names arXiv's non-exclusive
 distribution license, every other right reserved, so the term is `reserved`.
 

@@ -50,17 +50,15 @@ the release at that revision.
 pages 2–3; lines 11–26), Definition 2.1 and Lemma 2.2 (page 4; lines 49–55),
 Proposition 3.1 (page 5; line 80), Lemma 7.1 (page 16; line 350) and
 Proposition 7.2 (page 17; line 371), read clause by clause in the converter's
-reading copy. Read as exposition and not verified: the proof overview
-(pages 3–4; lines 30–43), the proof of Lemma 2.2 (pages 4–5; lines 57–63),
-the proof of Theorem 1.1 (pages 20–21; lines 454–456) and the proof of
-Corollary 1.2 (page 21; lines 462–466). Not read: the proofs in Sections 3–7
-and Appendices A–B (lines 72–348, 372–452 and 468–562). The paper numbers its
-results by section and letters its appendices; the reading copy numbers the
-results consecutively (Theorem 1, Corollary 2, Definition 3, Lemma 4,
-Proposition 5, Lemmas 6 and 7, Lemma 13, Proposition 14) and leaves its
-section headings unnumbered. The labels and statements were read on the page
-images of the held PDF; locations give the print's page and the
-reading copy's line. The paper's proofs are not checked here; Theorem 1.1
+reading copy. Read as exposition and not verified: the proof overview (pages
+3–4; lines 30–43), the proof of Lemma 2.2 (pages 4–5; lines 57–63), the proof
+of Theorem 1.1 (pages 20–21; lines 454–456) and the proof of Corollary 1.2
+(page 21; lines 462–466). Not read: the proofs in Sections 3–7 and Appendices
+A–B (lines 72–348, 372–452 and 468–562). The paper numbers its results by
+section and letters its appendices; the reading copy prints the same labels
+and leaves its section headings unnumbered. The labels and statements were
+read on the page images of the held PDF; locations give the print's page and
+the reading copy's line. The paper's proofs are not checked here; Theorem 1.1
 is formally verified instead, as recorded below.
 
 ## Contents

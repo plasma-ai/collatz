@@ -48,9 +48,9 @@ continued-fraction partial quotients; any value or computable bound for
 
 **Read status: claims checked; the paper's proof not checked.** Theorem 1.1
 was read clause by clause on the page image of the held copy, Section 1, page
-1 (the canonical conversion beside the PDF prints it as Theorem 1, lines
-15-18); its proof is Section 4, "Choice of parameters and proof of Theorem
-1.1", pages 17-19, read on the page images and not checked.
+1 (the canonical conversion beside the PDF prints it at lines 15-18); its
+proof is Section 4, "Choice of parameters and proof of Theorem 1.1", pages
+17-19, read on the page images and not checked.
 
 **Formal verification.** The theorem is formally verified. This corpus's
 verification built `OAI.PiExponent.main` from the release's Lean development

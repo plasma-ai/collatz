@@ -58,15 +58,14 @@ paper mentions neither Collatz nor Conway's generalized maps (checked by a
 text search of the canonical).
 
 **Read status: claims checked.** The whole canonical (346 lines) was read;
-Theorem 1.1 (page 2; lines 27–35), Lemma 2.1 (page 3; lines 46–55),
-Lemma 3.1 (page 5; line 104), Theorem 3.2 (page 6; lines 123–147),
-Corollary 3.3 (page 9; line 217), Lemma 4.1 (page 10; line 248) and
-Corollary 4.2 (page 12; line 296) were read clause by clause. Their proofs
-were read as exposition and not verified. The paper numbers its results by
-section; the converter's reading copy numbers them consecutively (Theorem 1,
-Lemma 2, Lemma 3, Theorem 4, Corollary 5, Lemma 6, Corollary 7). The labels
-and statements were read on the page images of the held PDF;
-locations give the print's page and the reading copy's line.
+Theorem 1.1 (page 2; lines 27–35), Lemma 2.1 (page 3; lines 46–55), Lemma 3.1
+(page 5; line 104), Theorem 3.2 (page 6; lines 123–147), Corollary 3.3 (page
+9; line 217), Lemma 4.1 (page 10; line 248) and Corollary 4.2 (page 12; line 296)
+were read clause by clause. Their proofs were read as exposition and not
+verified. The paper numbers its results by section, and the converter's
+reading copy prints the same labels. The labels and statements were read on
+the page images of the held PDF; locations give the print's page and the
+reading copy's line.
 
 ## Contents
 

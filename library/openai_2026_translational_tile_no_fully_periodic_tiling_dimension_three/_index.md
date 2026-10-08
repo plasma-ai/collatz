@@ -57,15 +57,15 @@ not checked here; Theorem 1.1 is formally verified instead, as recorded below.
 ## Contents
 
 The held copy has 26 letter-size pages, 465,691 bytes. The paper numbers its
-results by section (Theorem 1.1, Proposition 2.4); the converter's canonical
-reading copy beside the PDF numbers them consecutively (Theorem 1, Proposition
-5). This card cites the PDF's labels and pages. The print's cross-references
-call every numbered result "Theorem" whatever its heading: the global affine
-approximation is headed "Lemma 2.2" (page 4) and cited as "Theorem 2.2" in
-Lemma 2.3 and in the proof of Proposition 2.4 (page 5), and Lemma 2.5,
-Corollary 6.3 and Propositions 7.2 and 7.5 are cited as "Theorem 2.5",
-"Theorem 6.3", "Theorem 7.2" and "Theorem 7.5" (pages 3, 19, 21, 23 and 25);
-the canonical's cross-references to them are bare numerals.
+results by section (Theorem 1.1, Proposition 2.4), and the converter's
+canonical reading copy beside the PDF prints the same labels. This card cites
+the PDF's labels and pages. The print's cross-references call every numbered
+result "Theorem" whatever its heading: the global affine approximation is
+headed "Lemma 2.2" (page 4) and cited as "Theorem 2.2" in Lemma 2.3 and in the
+proof of Proposition 2.4 (page 5), and Lemma 2.5, Corollary 6.3 and
+Propositions 7.2 and 7.5 are cited as "Theorem 2.5", "Theorem 6.3", "Theorem
+7.2" and "Theorem 7.5" (pages 3, 19, 21, 23 and 25); the canonical's
+cross-references to them are bare numerals.
 
 Main theorem (Section 1, page 1). For subsets A, F of an abelian group G, the
 tiling equation A (+) F = G means that every element of G has a unique

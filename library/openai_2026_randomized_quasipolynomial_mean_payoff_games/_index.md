@@ -57,9 +57,9 @@ only. No proof is verified here, and no Lean was executed.
 ## Contents
 
 The held copy has 41 letter-size pages, 583,649 bytes. The paper numbers its
-results by section (Theorem 1.1, Corollary 8.1); the converter's canonical
-reading copy beside the PDF numbers them consecutively (Theorem 1, Corollary
-29). This card cites the PDF's labels and pages.
+results by section (Theorem 1.1, Corollary 8.1), and the converter's canonical
+reading copy beside the PDF prints the same labels. This card cites the PDF's
+labels and pages.
 
 Setting and main theorem (Section 1.1, page 2). The game model is that of the
 [[openai_2026_deterministic_quasipolynomial_mean_payoff_games/theorem_1_1|deterministic companion's Theorem 1.1]]:

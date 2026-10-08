@@ -46,18 +46,17 @@ copied from the release at that revision.
 }
 ```
 
-**Read status: claims checked** for the definitions and Theorem 1.1 (page
-1), Section 1.1 (pages 1–3) and Section 1.2 (pages 3–4), Lemma 2.1 (page
-4), the definitions of the Boolean polygons, X, Γ, F_m, A_m and the slots
-(pages 5–6), Lemmas 3.1 and 3.2 and Theorem 3.3 (pages 6–7), Theorem 4.1
-(page 8), Theorem 5.1 (page 19), Theorem 8.8 (page 55), Lemma 9.1 and the
-proof of Theorem 1.1 (page 56), read clause by clause on the page images,
-whose labels and page numbers are the ones cited; the canonical
-conversion beside the PDF renumbers results consecutively and is not
-authoritative. The proofs of Lemmas 3.1–3.2, Theorem 3.3 and Lemma 9.1
-were read and are not verified. Sections 4–8 (pages 8–56) were followed
-for their architecture only; no statement beyond Theorems 4.1, 5.1 and
-8.8 is transcribed from them and no proof is checked here. Theorem 1.1 is
+**Read status: claims checked** for the definitions and Theorem 1.1 (page 1),
+Section 1.1 (pages 1–3) and Section 1.2 (pages 3–4), Lemma 2.1 (page 4), the
+definitions of the Boolean polygons, X, Γ, F_m, A_m and the slots (pages 5–6),
+Lemmas 3.1 and 3.2 and Theorem 3.3 (pages 6–7), Theorem 4.1 (page 8), Theorem
+5.1 (page 19), Theorem 8.8 (page 55), Lemma 9.1 and the proof of Theorem 1.1
+(page 56), read clause by clause on the page images, whose labels and page
+numbers are the ones cited; the canonical conversion beside the PDF is a
+reading aid and not authoritative. The proofs of Lemmas 3.1–3.2, Theorem 3.3
+and Lemma 9.1 were read and are not verified. Sections 4–8 (pages 8–56) were
+followed for their architecture only; no statement beyond Theorems 4.1, 5.1
+and 8.8 is transcribed from them and no proof is checked here. Theorem 1.1 is
 formally verified instead, as recorded below.
 
 ## Contents

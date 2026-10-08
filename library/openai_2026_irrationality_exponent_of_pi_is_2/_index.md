@@ -114,27 +114,24 @@ irrationality bound for pi is assumed (page 4). The quantitative record
 Zeilberger-Zudilin, the last below 7.11) is cited as context, not input
 (page 2).
 
-**What it does not claim, and what it is here.** The result is about pi
-alone. The paper names no other number, no logarithm of a rational and no
-linear form in `log 2` and `log 3`; its threshold `Q(nu)` is not effective;
-it gives no `c/q^2` bound; and the Flint-Hills consequence uses a fixed
-exponent between 2 and 5/2. The depth law of the G1 tower consumes an
-effective measure `|log2(3) - p/q| > 1/(kappa q^mu)` with every constant in
-print; this paper supplies no such triple `(mu, kappa, q0)` and nothing
-about `log 2` and `log 3`. Whether its construction, whose centres
-approximate the points where `e^z = 1`, yields any exponent for `log2(3)`,
-even an ineffective one, is not addressed in the paper and is recorded as
-an open question on the ledger linked below. The manuscript is an
-unrefereed release preprint. The release's Lean documentation for it
-describes a formalization of the exponent-two statement, with the
-Flint-Hills consequence outside its scope; that development is not held
-here, the build recorded below covers Theorem 1.1 only, and the read status
-above does not rest on it. The
-held PDF numbers its results by section (Theorem 1.1, Corollary 1.2,
-Theorem 2.1, Proposition 3.4, Lemma 4.1, Corollary 5.2); the canonical
-conversion beside it numbers them in one sequence (Theorem 1, Corollary 2,
-Theorem 3, Proposition 9, Lemma 10, Corollary 12). The card and the result
-page follow the PDF.
+**What it does not claim, and what it is here.** The result is about pi alone.
+The paper names no other number, no logarithm of a rational and no linear form
+in `log 2` and `log 3`; its threshold `Q(nu)` is not effective; it gives no
+`c/q^2` bound; and the Flint-Hills consequence uses a fixed exponent between 2
+and 5/2. The depth law of the G1 tower consumes an effective measure
+`|log2(3) - p/q| > 1/(kappa q^mu)` with every constant in print; this paper
+supplies no such triple `(mu, kappa, q0)` and nothing about `log 2` and
+`log 3`. Whether its construction, whose centres approximate the points where
+`e^z = 1`, yields any exponent for `log2(3)`, even an ineffective one, is not
+addressed in the paper and is recorded as an open question on the ledger
+linked below. The manuscript is an unrefereed release preprint. The release's
+Lean documentation for it describes a formalization of the exponent-two
+statement, with the Flint-Hills consequence outside its scope; that
+development is not held here, the build recorded below covers Theorem 1.1
+only, and the read status above does not rest on it. The held PDF numbers its
+results by section (Theorem 1.1, Corollary 1.2, Theorem 2.1, Proposition 3.4,
+Lemma 4.1, Corollary 5.2), and the canonical conversion beside it prints the
+same labels. The card and the result page follow the PDF.
 
 **Formal verification.** Theorem 1.1 is formally verified. This corpus's
 verification built `OAI.PiExponent.main` from the release's Lean development

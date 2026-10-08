@@ -56,12 +56,10 @@ copied from the release at that revision.
 ```
 
 The held copy has 92 pages and prints "October 4, 2026" under the title on
-page 1. Result labels here follow the PDF, which numbers by section
-(Theorem 1.1, Theorem 1.2, Proposition 2.1, Proposition 2.2, Lemma 2.3,
-Lemma 2.4, Remark 2.5, Lemma 9.1); the converter's reading copy beside it
-numbers the same results in one sequence (Theorem 1, Theorem 2,
-Proposition 3, Proposition 4, Lemma 5, Lemma 6, Remark 7, Lemma 27), so a
-label read there is translated before it is cited.
+page 1. Result labels here follow the PDF, which numbers by section (Theorem
+1.1, Theorem 1.2, Proposition 2.1, Proposition 2.2, Lemma 2.3, Lemma 2.4,
+Remark 2.5, Lemma 9.1), and the converter's reading copy beside it prints the
+same labels.
 
 **Read status: claims checked** for Theorem 1.1, Theorem 1.2,
 Proposition 2.1, Proposition 2.2, Lemma 2.3, Lemma 2.4, the base-2 remark

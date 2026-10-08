@@ -56,14 +56,13 @@ release at that revision.
 **Read status: claims checked** for the definition of F and the Følner
 implication (page 1), Theorem 1.1 (page 1), Lemma 1.2 (page 2), Lemma 2.2
 (page 4), the coloring recursion and the parameter choice (displays
-(2.4)–(2.5), page 4), Proposition 2.3 (page 5), the proof of Theorem 1.1
-(page 7), Corollaries 3.1 and 3.2 (pages 7–8) and Proposition A.1 (page
-8): each was compared clause by clause with the page images of pages 1–8,
-which fix the labels and page numbers used here (the canonical conversion
-beside the PDF, a reading aid, renumbers results consecutively). The
-proof of Proposition 2.3 (pages 5–7) was read for its architecture and is
-not verified. Not read: the proofs of Lemmas A.2 and A.3 and of
-Proposition A.1 (pages 9–11) and the references (pages 12–13). No proof
+(2.4)–(2.5), page 4), Proposition 2.3 (page 5), the proof of Theorem 1.1 (page
+7), Corollaries 3.1 and 3.2 (pages 7–8) and Proposition A.1 (page 8): each was
+compared clause by clause with the page images of pages 1–8, which fix the
+labels and page numbers used here (the canonical conversion beside the PDF is
+a reading aid). The proof of Proposition 2.3 (pages 5–7) was read for its
+architecture and is not verified. Not read: the proofs of Lemmas A.2 and A.3
+and of Proposition A.1 (pages 9–11) and the references (pages 12–13). No proof
 is verified here, and the companion manuscripts' theorems that Section 3
 applies were not checked.
 

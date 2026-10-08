@@ -57,11 +57,11 @@ canonical), and it states no undecidability corollary.
 read clause by clause in the converter's reading copy, with the abstract,
 Section 1 and the proofs of Theorems 3.4 and 4.1 read as exposition and not
 verified. Not read: Sections 5–15 beyond their headings (pages 13–75; lines
-244–1489). The paper numbers its results by section; the reading copy numbers
-them consecutively (Lemmas 1–3, Lemma 5, Theorem 8, Theorem 9). The labels and
-statements were read on the page images of the held PDF; locations give the
-print's page and the reading copy's line. The paper's proofs are not checked
-here; Theorems 3.4 and 4.1 are formally verified instead, as recorded below.
+244–1489). The paper numbers its results by section, and the reading copy prints
+the same labels. The labels and statements were read on the page images of the
+held PDF; locations give the print's page and the reading copy's line. The
+paper's proofs are not checked here; Theorems 3.4 and 4.1 are formally verified
+instead, as recorded below.
 
 ## Contents
 

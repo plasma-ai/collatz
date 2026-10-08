@@ -46,19 +46,18 @@ were copied from the release at that revision.
 }
 ```
 
-**Read status: claims checked** for the definitions of Section 1.1 and
-Theorem 1.1 (page 3), Corollary 1.2 with its proof (page 4), Corollary
-1.3 as a statement (page 6), Lemmas 2.1 and 2.2 (page 9), and Lemma 2.4,
-Proposition 2.5 and Theorem 2.6 (page 11), read clause by clause in the
-canonical conversion beside the PDF, which renumbers results
-consecutively, and on the page images of pages 1–12, with the section
-bounds and references on pages 45–53. The proofs of
-Lemma 2.1, Lemma 2.2 and Lemma 2.4 were read and are not verified.
-Sections 3–10 (pages 15–51) were followed in the conversion for their
-architecture only; no statement is transcribed from them and no proof is
-checked here. Theorem 1.1 and Corollaries 1.2 and 1.3 are formally verified
-instead, as recorded below. The cited inputs (Hutchcroft 2016 and 2019,
-Häggström–Peres–Schonmann 1999) are not held.
+**Read status: claims checked** for the definitions of Section 1.1 and Theorem
+1.1 (page 3), Corollary 1.2 with its proof (page 4), Corollary 1.3 as a
+statement (page 6), Lemmas 2.1 and 2.2 (page 9), and Lemma 2.4, Proposition
+2.5 and Theorem 2.6 (page 11), read clause by clause in the canonical
+conversion beside the PDF and on the page images of pages 1–12, with the
+section bounds and references on pages 45–53. The proofs of Lemma 2.1, Lemma
+2.2 and Lemma 2.4 were read and are not verified. Sections 3–10 (pages 15–51)
+were followed in the conversion for their architecture only; no statement is
+transcribed from them and no proof is checked here. Theorem 1.1 and
+Corollaries 1.2 and 1.3 are formally verified instead, as recorded below. The
+cited inputs (Hutchcroft 2016 and 2019, Häggström–Peres–Schonmann 1999) are
+not held.
 
 ## Contents
 

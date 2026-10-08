@@ -46,21 +46,19 @@ were copied from the release at that revision.
 }
 ```
 
-**Read status: claims checked** for Theorem 1.1, Corollary 1.2,
-Definition 1.3 and Theorem 1.4 (Section 1, pages 2–4; canonical lines
-11–48), read clause by clause in the converter's reading copy, and for
-Lemma 11.1 (page 65; line 1440) and Proposition 11.3 (page 67; line 1487).
-Read as exposition, not verified: the outline in Section 1.3 (page 4;
-lines 54–76) and Section 11 with its proofs, among them those of
-Theorem 1.1 and Corollary 1.2 (pages 65–69; lines 1427–1534). Not read:
-Sections 2–10 and the appendix on Lipschitz representatives (pages 6–64
-and 70–71; lines 78–1426 and 1536–1553). The paper numbers its results by
-section; the reading copy numbers them consecutively (Theorem 1, Corollary 2,
-Definition 3, Theorem 4, Lemma 49, Proposition 51). The labels and statements
-were read on the page images of the held PDF; locations give the
-print's page and the reading copy's line. The paper's proofs are not checked
-here; Theorems 1.1 and 1.4 and Corollary 1.2 are formally verified instead, as
-recorded below.
+**Read status: claims checked** for Theorem 1.1, Corollary 1.2, Definition 1.3
+and Theorem 1.4 (Section 1, pages 2–4; canonical lines 11–48), read clause by
+clause in the converter's reading copy, and for Lemma 11.1 (page 65; line 1440)
+and Proposition 11.3 (page 67; line 1487). Read as exposition, not
+verified: the outline in Section 1.3 (page 4; lines 54–76) and Section 11 with
+its proofs, among them those of Theorem 1.1 and Corollary 1.2 (pages 65–69;
+lines 1427–1534). Not read: Sections 2–10 and the appendix on Lipschitz
+representatives (pages 6–64 and 70–71; lines 78–1426 and 1536–1553). The paper
+numbers its results by section, and the reading copy prints the same labels.
+The labels and statements were read on the page images of the held PDF;
+locations give the print's page and the reading copy's line. The paper's
+proofs are not checked here; Theorems 1.1 and 1.4 and Corollary 1.2 are
+formally verified instead, as recorded below.
 
 ## Contents
 

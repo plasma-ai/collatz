@@ -55,9 +55,9 @@ Lean was executed.
 ## Contents
 
 The held copy has 14 letter-size pages, 426,047 bytes. The paper numbers its
-results by section (Theorem 1.1, Proposition 2.1); the converter's canonical
-reading copy beside the PDF numbers them consecutively (Theorem 1, Proposition
-2). This card cites the PDF's labels and pages.
+results by section (Theorem 1.1, Proposition 2.1), and the converter's
+canonical reading copy beside the PDF prints the same labels. This card cites
+the PDF's labels and pages.
 
 Setting and main theorem (Section 1, page 1). An instance is a finite directed
 graph in which every vertex has an outgoing edge, a Max/Min partition of the

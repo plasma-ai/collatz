@@ -48,20 +48,19 @@ were copied from the release at that revision.
 ```
 
 **Read status: claims checked** for Theorem 2.1 with the definitions of
-Section 2 (displays (2.1)–(2.3)), Lemma 2.2, Propositions 4.1 and 4.2,
-Theorem 5.1, Corollary 5.4, Theorem 6.1 and Proposition 6.2, read clause by
-clause in the converter's reading copy and confirmed on the page images of
-the held PDF for Section 2 through Theorem 2.1 and Lemma 2.2 (pages 3–4),
-Propositions 4.1 and 4.2 (pages 10–11), Theorem 5.1 (page 12),
-Corollary 5.4 (page 17) and Theorem 6.1 with Proposition 6.2 (page 18); the
-abstract and introduction (pages 1–3) were read in the reading copy, and
-the statements of Propositions 3.2 and 3.5 and the quantifier matching that
-closes Section 3 were read there as architecture.
-The proofs of Sections 2–6 and the appendix certificate are not verified,
-and the accompanying script was not run. The reading copy numbers results
-consecutively (Theorem 1, Theorem 11, Corollary 14, Theorem 15) where the
-PDF numbers them by section (Theorem 2.1, Theorem 5.1, Corollary 5.4,
-Theorem 6.1); this card and its hooks follow the PDF.
+Section 2 (displays (2.1)–(2.3)), Lemma 2.2, Propositions 4.1 and 4.2, Theorem
+5.1, Corollary 5.4, Theorem 6.1 and Proposition 6.2, read clause by clause in
+the converter's reading copy and confirmed on the page images of the held PDF
+for Section 2 through Theorem 2.1 and Lemma 2.2 (pages 3–4), Propositions 4.1
+and 4.2 (pages 10–11), Theorem 5.1 (page 12), Corollary 5.4 (page 17) and
+Theorem 6.1 with Proposition 6.2 (page 18); the abstract and introduction
+(pages 1–3) were read in the reading copy, and the statements of Propositions
+3.2 and 3.5 and the quantifier matching that closes Section 3 were read there
+as architecture. The proofs of Sections 2–6 and the appendix certificate are
+not verified, and the accompanying script was not run. The PDF numbers its
+results by section (Theorem 2.1, Theorem 5.1, Corollary 5.4, Theorem 6.1), the
+reading copy prints the same labels, and this card and its hooks follow the
+PDF.
 
 ## Contents
 

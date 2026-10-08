@@ -61,20 +61,17 @@ uncarded here).
 ## Proof and role
 
 **Read status: claims checked; proof not verified.** Theorem 1.1, the
-definitions and display (1.1) (page 1), Lemma 1.2 (page 2), Lemma 2.1
-(page 3), Lemma 2.2 and displays (2.4)–(2.5) (page 4), Proposition 2.3
-(page 5), the proof of Theorem 1.1 (page 7) and Proposition A.1 (page 8)
-were compared clause by clause with the page images, which fix the labels
-and page numbers used here; the canonical conversion beside the PDF, a
-reading aid, numbers them Theorem 1, Lemma 2, Lemma 3, Lemma 4,
-Proposition 5, the proof of Theorem 1 and Proposition 8 (its lines 21, 35,
-67, 75, 131, 205 and 229).
-The proof of Proposition 2.3 (Section 2.3, pages 5–7: the correlation
-comparison through exact covariance, the variance estimate and the
-averaged displacement bound) was read for its structure and is not
-verified; the construction of the displacement map in Appendix A (pages
-8–11) was not read beyond the statement of Proposition A.1. The source is
-an unrefereed release preprint.
+definitions and display (1.1) (page 1), Lemma 1.2 (page 2), Lemma 2.1 (page
+3), Lemma 2.2 and displays (2.4)–(2.5) (page 4), Proposition 2.3 (page 5), the
+proof of Theorem 1.1 (page 7) and Proposition A.1 (page 8) were compared
+clause by clause with the page images, which fix the labels and page numbers
+used here; the canonical conversion beside the PDF, a reading aid, prints the
+same labels (its lines 21, 35, 67, 75, 131, 205 and 229). The proof of
+Proposition 2.3 (Section 2.3, pages 5–7: the correlation comparison through
+exact covariance, the variance estimate and the averaged displacement bound)
+was read for its structure and is not verified; the construction of the
+displacement map in Appendix A (pages 8–11) was not read beyond the statement
+of Proposition A.1. The source is an unrefereed release preprint.
 
 The result the corpus records is the bare conclusion and the shape of its
 certificate. Its consumer is
