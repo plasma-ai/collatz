@@ -36,7 +36,7 @@ status: open
 depends_on:
   - L1
 created: 2026-07-24T12:25:00Z
-updated: 2026-10-08T00:02:50Z
+updated: 2026-10-08T01:49:13Z
 ---
 
 # theory/g0_cycles/L411_theorem_tp_christoffel_exclusion
@@ -105,10 +105,10 @@ terminating procedure) and the executed P13 overflow repair with its
 exact 1,086-scale all-empty census; that flank has no claim here, so
 extending TP beyond the pair family is open work outside this
 claim's scope. Declared repair: the statement field differs from
-the text reviewed on 2026-09-18 by the removal, at the filing that
-day, of the refuted clause "-- the known cycles escape exactly
-through the |D| = 1 Catalan fence," from the "Hence" sentence, and
-by the corrections of 2026-10-07 recorded in the Standing. The
+the text reviewed on 2026-09-18 in that the filing that day struck
+the refuted clause "-- the known cycles escape exactly through
+the |D| = 1 Catalan fence," from the "Hence" sentence, and in the
+corrections of 2026-10-07 recorded in the Standing. The
 inventory and caveat paragraphs moved out of the field on
 2026-10-07 read, verbatim: "COMPLEMENTARY COVERAGE, recorded not
 warranted: UK-1 (all tree pairs including mixed-sign at every

@@ -133,7 +133,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T16:44:22Z
+updated: 2026-10-08T01:49:54Z
 ---
 
 # theory/g2_divergence/L548_pointwise_strata_floor_repair
@@ -247,8 +247,8 @@ eight convicting mutants; the pinned row survived.  The dependency audit
 found no consumed premises, so that grade was applied before L557's, whose
 sole consumed premise is this row's Corollary DIV.  The commissioner's
 verdict was **refutation-failed / contract met**.  What the tree retains of
-this pass is the adopted independent harness, with its `--falsify` mutation
-mode, and the disposition note beside it at
+that verification is the adopted independent harness, with its `--falsify`
+mutation mode, and the disposition note beside it at
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/evidence/verify/_index|evidence/verify]];
 the verifier's report is not retained, and the grade is the commissioning
 filing's own rather than a separate fresh-context grader's, so the record

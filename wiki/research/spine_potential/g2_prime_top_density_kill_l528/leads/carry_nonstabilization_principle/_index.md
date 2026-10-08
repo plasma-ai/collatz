@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T02:17:08Z
-updated: 2026-10-07T22:35:10Z
+updated: 2026-10-08T01:49:35Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle
@@ -766,5 +766,5 @@ THEOREM 2, THEOREM W), then the five named seams: THEOREM U resummation
 legality, LEMMA M(1) even-period counting, THEOREM W's odd-K alternating
 factor, U2(iii) |u|-growth, and the truncation-height telescope. §7.3's
 citation read has run and passed (recorded there); its clause-by-clause
-record is inside this pass's audit scope like any other page content, but
-no further step waits on the pass.
+record is inside this verification's scope like any other page content,
+but no further step waits on it.

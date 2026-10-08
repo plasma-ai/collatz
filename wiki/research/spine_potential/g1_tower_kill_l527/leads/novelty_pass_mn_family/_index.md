@@ -20,7 +20,7 @@ sources:
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T00:39:57Z
-updated: 2026-10-07T22:35:38Z
+updated: 2026-10-08T01:49:39Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/novelty_pass_mn_family
@@ -70,8 +70,8 @@ bare-uncountability readings of the family kill are NOT novel, and the
   published or derivable from printed statements, excludes any word
   family INSIDE the supply class — H1, every row `θ ∈ (0,1]`, slopes
   above `κ` — which is exactly where the 19/10 H1 slope floor shows the
-  published instrument vacuous. That reach is novel on this pass's
-  evidence, conditional on the filed exclusion law's rung.
+  published instrument vacuous. That reach is novel on the literature
+  evidence recorded here, conditional on the filed exclusion law's rung.
 - **(d) the entropy wall — NOVEL as an instrument-limitation statement,
   with low exterior weight.** Nothing else in print runs the exclusion
   at all, so nothing states its entropy defeat; the field's conjectures

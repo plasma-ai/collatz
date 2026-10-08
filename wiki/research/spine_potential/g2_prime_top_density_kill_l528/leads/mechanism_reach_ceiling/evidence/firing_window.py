@@ -15,7 +15,7 @@ and the window is nonempty only if  M < (2^(K_0) + 1)/h_1.
 Lower edge: firing needs 2^K + 2 > M*H*_w(p_w(K)) + 1, i.e. 2^K + 1 > M*H*_w(p_w(K)).
   H*_w nondecreasing and p_w(K) >= K+1 >= 2 (Morse-Hedlund, aperiodic) give
   H*_w(p_w(K)) >= H*_w(2) = h_1, so 2^K + 1 > M*h_1.
-Upper edge: the corrected CAP law (verified this pass) plus the RATE CEILING.
+Upper edge: the corrected CAP law (verified separately) plus the RATE CEILING.
 
 Consequence: the mechanism can only ever kill realizers of BOUNDED scale M,
 with the bound explicit in (gamma,h).  Discharging the residual therefore needs

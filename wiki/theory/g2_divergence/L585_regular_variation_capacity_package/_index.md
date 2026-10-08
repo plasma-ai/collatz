@@ -60,7 +60,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-10-07T21:36:06Z
+updated: 2026-10-08T01:49:14Z
 ---
 
 # theory/g2_divergence/L585_regular_variation_capacity_package
@@ -152,10 +152,10 @@ sentences, changed on 2026-10-07 as the grade's filing condition 2
 requires; the grade states that these edits leave the acceptance in force.
 In section 2, "The local-ratio hypothesis is necessary for this
 conclusion." became "The local-ratio hypothesis cannot be replaced by
-normalized slow variation alone.": the review found, and the grade
-confirmed, that the old sentence is false for the strict sign, since for an
-oscillation amplitude of 1/4 the first-order coefficient stays positive
-although the ratios of delta still oscillate.  Section 3 gained the
+normalized slow variation alone.": the old sentence is false for the strict
+sign, as the grade confirms, since for an oscillation amplitude of 1/4 the
+first-order coefficient stays positive although the ratios of delta still
+oscillate.  Section 3 gained the
 sentence that a regularly varying weight of positive index is not summable,
 which 2c's appeal to 2a needs, since 2a covers only rho >= 0.
 

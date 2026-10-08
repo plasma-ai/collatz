@@ -21,8 +21,8 @@ updated: 2026-10-07T20:42:36Z
 
 Conventions as on the claim page: T_c(u) = (q u + c) / 2^{v_2(qu+c)}
 on odd u coprime to q; INTO-u chains, rungs, budgets as on
-[[theory/wall/wallb/value_law/L253_margin_collatz_comparison/_index]] and
-[[theory/wall/wallb/value_law/L264_spine_growth_skeleton/_index]].
+[[theory/wall/wallb/value_law/L253_margin_collatz_comparison/_index|L253]] and
+[[theory/wall/wallb/value_law/L264_spine_growth_skeleton/_index|L264]].
 
 ## Theorem M0 (functional-graph dichotomy)
 
@@ -174,7 +174,7 @@ L = 2, so
 B_1(r + 2) <= B_1(r) + 5 with observed dB = 1, 4, 1, 4, ... —
 the per-period budget increment 5 is exactly the exponent shift
 of the companion block law rho'' = 25 rho + 7·2^E on
-[[theory/wall/wallb/value_law/L254_letter_residue_shift_invariance/_index]]:
+[[theory/wall/wallb/value_law/L254_letter_residue_shift_invariance/_index|L254]]:
 one block-law application is one cycle ride written as spine
 arithmetic.
 

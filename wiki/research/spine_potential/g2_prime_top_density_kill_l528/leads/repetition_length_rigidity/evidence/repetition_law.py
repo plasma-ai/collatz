@@ -20,9 +20,9 @@ Corpus standing (read from the live ledger): the MECHANISM is filed and proved
 word with an expanding block is realized by NO positive orbit; tier 0) and L35
 (the 2-adic valuation drop along a repeated affine block, "the template for
 every itinerary-forces-orbit argument").  L11's proof carries the explicit
-iterate bound m = v2(s_0) + 1.  The finite, coordinate-free form above was not
-found in the sweep; it is an elementary consequence of the filed mechanism and
-is filed as such -- a lead citing L11, never a new theorem.
+iterate bound m = v2(s_0) + 1.  The finite, coordinate-free form above is not
+filed as its own claim; it is an elementary consequence of the filed mechanism
+and is filed as such -- a lead citing L11, never a new theorem.
 
 CONSEQUENCE FOR THE OBSTRUCTION RECORD.  The dossier's enemy has, between the
 exceptional indices 2^k and 2^{k+1}, a run of 2^k - 1 consecutive copies of the

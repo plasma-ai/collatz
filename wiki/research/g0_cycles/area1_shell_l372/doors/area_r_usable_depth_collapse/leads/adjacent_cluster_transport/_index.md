@@ -12,9 +12,9 @@ desc: |
 tags: []
 sources: []
 research_state: candidate
-review_status: needs_update
+review_status: reviewed
 created: 2026-07-30T13:12:38Z
-updated: 2026-10-07T22:28:35Z
+updated: 2026-10-08T01:55:27Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport
@@ -52,18 +52,22 @@ certificate populations, all seven finite envelopes). The statement
 below is re-scoped to that surviving width; a width-dependent
 hypothesis controlling k from c' is the named missing lemma for any
 wider claim. Needs a claim id before any shell-level filing in theory.
-The non-author audit has run (see
-[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/verification_record|verification_record]]:
-refuted-as-stated on the spliced wider-witness row, the residual
-arbitrary-width transport prose, and the ungraded mixed_rung
-delegation, with the width-three k = 2 computation surviving whole);
-before any tier motion the recorded repairs remain to be completed. The
-four-seam witness row above carries the verification record's direct
-full-carry evaluation at the j = 8, r = 315 coordinates, in place of the
-spliced j = 7, r = 52 values A − V = 484 and q − B = 56 the record
-found there. This page's transport claims, and the docstring of
-`evidence/new_adjacent_cluster.py`, are restricted to k = 2; the
-mixed_rung carrier is still to be inlined or independently verified.
+
+The non-author audit of the re-scoped page
+([[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/verification_record|verification_record]])
+returned refuted-as-stated on three surfaces, with the width-three
+k = 2 computation surviving whole. Two are repaired in the text: the
+four-seam witness row above carries the record's direct full-carry
+evaluation at the j = 8, r = 315 coordinates, and every transport claim
+on this page and in the docstring of `evidence/new_adjacent_cluster.py`
+is restricted to k = 2, with only the coalescence identity kept at
+arbitrary width. The third stands: the proof delegates its transport
+sections to the
+[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/mixed_rung|mixed_rung]]
+carrier, a tier-0 candidate whose repaired text has had no non-author
+audit (the door's bar item 7), so that carrier must be inlined or
+independently verified before any tier motion here. The repaired text
+of this page has had no further audit.
 
 ## The observation
 
@@ -108,7 +112,7 @@ first term <= 3^{r+3} and case (9) <= 3^{q'+4}. Every H term is then
 ## Instantiation: the area-3 three-consecutive-unit stratum
 
 This is the **adjacent-support part** of the door's remaining three-distinct-unit
-component (the reduction of record's "exactly two items").
+component (one of the two items on the door's area-3 remaining list).
 
 - Coefficient table computed exactly over all **32** cases (8 sign patterns x 4
   local letter patterns (e_r, e_{r+1}) in {1,2}^2): every c is **nonzero**;

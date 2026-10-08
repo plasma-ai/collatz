@@ -11,7 +11,7 @@ desc: |
   (a) is finite. Claims checked; a problem, so no proof.
 tags: []
 sources: []
-created: 2026-10-06T00:00:00Z
+created: 2026-10-07T00:43:40Z
 updated: 2026-10-06T00:00:00Z
 ---
 

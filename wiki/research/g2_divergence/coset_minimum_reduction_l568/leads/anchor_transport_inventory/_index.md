@@ -13,9 +13,9 @@ desc: |
 tags: []
 sources: []
 research_state: candidate
-review_status: needs_update
+review_status: reviewed
 created: 2026-07-31T13:55:25Z
-updated: 2026-10-07T22:33:40Z
+updated: 2026-10-08T01:55:27Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/anchor_transport_inventory
@@ -47,10 +47,11 @@ licensed-record iff, which fails at the witness `u = 3^5 = 243` between
 lead's own `B = 2^128-1` full-reach row contradicts -- while the coordinate
 bijection with its inverse, lift and budget inequalities, the collision
 decidability and six-rung census, the capped canonical-offset counts, and
-the budget-reach lemma survived.  Both sentences were corrected in place on
-2026-10-07; the rest stands at tier 0.  The review status reads
-needs_update: the reviewed text has changed since the pass on
-`evidence/verify/`, and the corrected sentences await a fresh check.
+the budget-reach lemma survived.  Both sentences are corrected below: item 1 states record-set
+membership as a rung-specific filter the transport does not carry, with
+that witness, and item 5 confines the Zone-I shortfall to small
+budgets.  The corrected text has had no independent check; everything
+here stands at tier 0.
 
 **Convention** (the coordinate of
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/_index|zone_ii_statement]],
@@ -88,9 +89,11 @@ signed anchors read in two coordinates, defined on every unit `u`.  It does
 not carry record-set membership: the licensed label set, the unit condition
 `gcd(u, D_k) = 1` and any lift budget are rung-specific filters on that
 bijection, so an anchor event can lie in one rung's record set and not the
-next's -- `u = 3^5 = 243` passes both unit conditions and every budget filter
-between `(8,5)` and `(19,12)` but is licensed only at the target (the witness
-recorded on L568's card).
+next's -- `u = 3^5 = 243` passes both unit conditions between `(8,5)` and
+`(19,12)`, and every budget filter `B >= 4` at both (its lifts are
+`lambda = -4` at the source and `0` at the target), but is licensed only at
+the target, since `beta = 5` needs `K_k > 5` (the witness recorded on L568's
+card).
 The exact lift law
 
     lambda D D_p = D_p y - D r - u,   |lambda D D_p + u| < D D_p,

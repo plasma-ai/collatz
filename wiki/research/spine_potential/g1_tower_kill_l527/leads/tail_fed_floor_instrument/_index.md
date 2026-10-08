@@ -12,9 +12,9 @@ desc: |
 tags: []
 sources: []
 research_state: candidate
-review_status: needs_update
+review_status: reviewed
 created: 2026-07-30T15:30:05Z
-updated: 2026-10-07T20:36:50Z
+updated: 2026-10-08T01:59:36Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument
@@ -70,7 +70,16 @@ periodization controls, (VIII), and the scoped compression estimates — was
 **refutation-failed** under the disjoint pass; (VI) survived only as its
 written L601-conditional assertion. The target-sign and opposite-class
 corrections below are author repairs. Later bytes inherit neither candidate
-verdict and no promotion is asserted.
+verdict and no promotion is asserted. Two further candidate verdicts on
+frozen trees of 2026-07-31 are preserved with it under `evidence/verify/`.
+The FLOOR2 package (frozen 2026-07-31T02:30:20Z) was refuted-as-stated
+only on unqualified runtime sentences, its mathematical fragments
+refutation-failed; this page asserts no runtime ceiling. The KAPPA package
+frozen 2026-07-31T08:49:46Z was refuted-as-stated because three verdict
+predicates used binary floats, one check was decorative, and the page
+exhibited no critical-band `B = m` object for its conditional carry
+statement; (IX)(e) states that conditional as such and exhibits none, and
+the load-bearing comparisons in the evidence below are exact.
 
 ## Setting
 
@@ -464,7 +473,8 @@ anchor branch.
 >   to the fixed point is eventually constant). So (VII″)'s
 >   bounded-carry sufficient condition is met on exactly the class
 >   [[research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/_index|eventually_periodic_tif]]
->   already closes by the negative-seed sign, and the nonvacuity gap
+>   already closes by the negative-seed sign: the bounded-carry branch
+>   is priced at zero on the discriminated class, and the nonvacuity gap
 >   (IX)(e) flags is **empty on the discriminated class**, not
 >   merely unassessed.
 > - **(b)** The exact criterion `k_p/R_{p+1} → 0` is precisely `B = −ν`.

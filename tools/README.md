@@ -97,14 +97,15 @@ roots (`wiki/`, `library/`, `docs/`, `campaign/guides/`) resolves to a page or
 asset; generated files regenerate to an empty diff (the ledger scan's
 claim-frontmatter and claim-shape findings surface here); every `depends_on` id
 names an existing claim; every tier or status a research page writes beside a
-cited claim id is the ledger's and no refuted claim is cited as a warrant; when
-`lean/` is present, the claim surface and `lean/Manifest.json` name each other
-exactly (tier-2 claims name manifest declarations, manifest claim-surface
-declarations belong to pinned claims whose status matches what was declared, and
-every kernel dependency the manifest records for a claim is disclosed in that
-claim's `depends_on` frontmatter; while `lean/` is absent this check is skipped
-with a note on stderr); every tracked or non-ignored untracked text file is free
-of machine-local references -- absolute home paths, the private temp root, and
+cited claim id is the ledger's and no refuted claim is cited as a warrant (the
+cited-standing check, surface 5 of `docs/tools.md`); when `lean/` is present,
+the claim surface and `lean/Manifest.json` name each other exactly (tier-2
+claims name manifest declarations, manifest claim-surface declarations belong to
+pinned claims whose status matches what was declared, and every kernel
+dependency the manifest records for a claim is disclosed in that claim's
+`depends_on` frontmatter; while `lean/` is absent this check is skipped with a
+note on stderr); every tracked or non-ignored untracked text file is free of
+machine-local references -- absolute home paths, the private temp root, and
 paths into another checkout's `.fractal/` or `.worktrees/` tree -- with those
 two trees themselves exempt and noted on stderr; and every tracked or
 non-ignored untracked text file outside the retained copies and the records the
@@ -123,7 +124,7 @@ Command errors exit 2; completed checks with failing findings exit 1.
 Gate the decimal displays of the math tree:
 
 ```shell
-uv run --no-sync collatz display-gate --path .
+uv run --no-sync collatz display-gate
 ```
 
 The gate scans corpus `.md` and `.py` files under `wiki/` and `library/` and

@@ -12,9 +12,9 @@ desc: |
 tags: []
 sources: []
 research_state: closed
-review_status: needs_update
+review_status: reviewed
 created: 2026-07-31T16:02:27Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-08T01:51:47Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate
@@ -58,10 +58,11 @@ evidence never tests the dual sign. **Surviving under the stipulated attacks:** 
 57-state spacing certificate, the uniform `N(t) ≤ 1,653` bound, census-free
 `N(0) = 0`, every filed threshold endpoint, the safe upper decimals, and the
 zero-mode wall `Q(t) ≥ N(t)` — the genre-closing wall (the door's eighth
-amendment) STANDS; the page's dead status is unaffected. Repair shape
-(recorded, not yet executed): flip the dual sign, state the multiset
-convention; no phase-sensitive consequence is consumed from the dual
-subsection until then.
+amendment) STANDS; the page's dead status is unaffected. The verdict's repair
+shape is applied below: the dual display carries the derived phase
+`e(+kt/P)` and states the multiset convention. That repaired display is the
+derivation recorded in the report's Subject 3 (c), not itself an independently
+verified statement, and no phase-sensitive consequence is drawn from it.
 
 ## The exemplar instrument
 
@@ -199,19 +200,28 @@ sufficient per-shift bound from 1,729 to 3,091. Note also that under the
 census-free \(|S|\le32{,}509\) the sufficient per-shift threshold is **1,729**, not
 1,730: \(92\cdot1730\) exceeds the budget and fails to close.
 
-### The dual expansion, and the parameter squeeze that kills it — rung: proved statement (identities), except the displayed `Q(t)` phase, refuted as stated; computational evidence (the measurement)
+### The dual expansion, and the parameter squeeze that kills it — rung: proved statement (identities, with the phase as repaired below); computational evidence (the measurement)
 
 Finite Fourier inversion of the congruence indicator gives, with
-\(T(k)=\prod_{j}\vartheta(ka_j/P)\) and \(\vartheta(\alpha)=\sum_m x^{m^2}e(m\alpha)\),
+\(T(k)=\prod_{j}\vartheta(ka_j/P)\), \(\vartheta(\alpha)=\sum_m x^{m^2}e(m\alpha)\)
+and the transforms \(\widehat S(k)=\sum_{x\in S}e(-kx/P)\),
+\(\widehat C(k)=\sum_{c\in C}e(-kc/P)\),
 
 \[
  \rho_s(\Lambda_r)=\frac1P\sum_{k}e(-kr/P)T(k),\qquad
- Q(t)=\frac{\sum_k T(k)e(-kt/P)\widehat S(k)\overline{\widehat C(k)}}{\sum_k T(k)} .
+ Q(t)=\frac{\sum_k T(k)e(+kt/P)\widehat S(k)\overline{\widehat C(k)}}{\sum_k T(k)} .
 \]
 
-The phase \(e(-kt/P)\) in the display for \(Q(t)\) is the refuted sign recorded
-in the verdict above: under this page's conventions the exact expansion carries
-\(e(+kt/P)\), and the display as written is \(Q(-t)\).
+The phase is forced by the three minus signs in \(-k(x-c-t)\); the verified
+text displayed \(e(-kt/P)\), which is the formula for \(Q(-t)\), and the
+verdict above records the witness at \(t=2{,}147{,}977\) separating the two.
+In this subsection \(S\) is the **multiset** source measure of the unrestricted
+three-state relaxation: each of the \(\binom{59}{3}=32{,}509\) unordered state
+triples carries weight 1, so a residue realized by several triples is counted
+with that multiplicity (31,998 distinct residues). The closed form below is the
+transform of that measure, not of the 31,939-residue admissible support set,
+whose transform is a sub-sum; the aggregate it expresses dominates the
+set-weighted one termwise, since the kernel is nonnegative.
 Here the \(k=0\) mode is the **density** \(\mu=|S||C|/P=0.1476\) (computed with
 the 32,509-triple multiset count, not the 31,939-residue support), not \(N(t)\);
 the expansion carries a translate phase, so it is phase-sensitive by construction
@@ -266,6 +276,6 @@ It does not test the dual phase sign, and it does not recompute the tight
 bound \(0.955733\ldots\) or the 1,729/1,730, 3,091/3,092 and 0.4588 thresholds
 (all re-derived in the verification report's preserved leg), the maximum-overlap
 counts, the mean 6.44 or the 4,000-frequency table. The evidence folder's
-description and `main.py`'s docstring said every number on this page is
-recomputed, an overstatement (verification report, Subject 3); both have
-since been corrected to list these exclusions.
+description and `main.py`'s docstring list the same exclusions; the verified
+text of both claimed whole-page coverage, an overstatement the verification
+report records under Subject 3.

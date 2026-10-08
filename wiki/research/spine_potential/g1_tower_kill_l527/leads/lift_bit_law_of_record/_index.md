@@ -12,9 +12,9 @@ desc: |
 tags: []
 sources: []
 research_state: candidate
-review_status: needs_update
+review_status: reviewed
 created: 2026-07-31T04:30:00Z
-updated: 2026-10-07T20:36:50Z
+updated: 2026-10-08T01:57:39Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/lift_bit_law_of_record
@@ -42,9 +42,9 @@ check: [evidence/main.py](evidence/main.py) — integer arithmetic on every
 claim-bearing dictionary/grammar/coset leg; the C6 import-certificate leg
 decides its two sign-critical inequalities by exact integer certificates
 (`2^8 > 3^5`, `16·5 < 9^2`) and corroborates the remaining parameter
-comparisons in floating point at margins ≥ 10^-2 (a scope repair: the
-earlier unqualified "exact integer arithmetic" was false on that leg);
-mutation controls firing, no third-party imports.
+comparisons in floating point at margins ≥ 10^-2, so exact integer
+arithmetic is not claimed on that leg; mutation controls firing, no
+third-party imports.
 
 ## Setting
 
@@ -162,7 +162,10 @@ three legs beside it, each writing into `evidence/output/`:
   and `α_N = T^N(R_N)` instances; 34,000 three-way `η` identities;
   11,214 in-run cosets; 10,971 maximal-run cosets; 10,712 gap cosets;
   10,712 anchor-hop cosets with the forward map; and (D) with zero
-  violations.
+  violations. The same leg also carries the C6 legs (the theta identity
+  with two mutation controls, and the import-parameter certificate named
+  in the status above) and the C7 block-telescoping leg; these back no
+  clause of (A)–(E).
 - [evidence/lift_bit_grammar_check.py](evidence/lift_bit_grammar_check.py)
   and
   [evidence/independent_forced_window_audit.py](evidence/independent_forced_window_audit.py)

@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T14:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-08T01:49:22Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_cycles
@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: dormant.** Nothing here is wrong; nobody has pushed.
 This door is the cycle front's recorded negative space: approaches
-named and assessed by a systematic ideation sweep -- every entry
+each named and assessed -- every entry
 judged meritorious (novel and wall-plausible), with development limited to
 its recorded first test -- and retained so the assessments and the
 proposed first tests survive. No entry is a claim, no entry
@@ -200,4 +200,4 @@ experiment, unrun unless marked otherwise.
 test either dies (record the kill on this door or as its own
 walled door) or produces an object that graduates to its own
 claim. Until then the door stays dormant: the judgments above are
-the sweep's, and no deeper standing is asserted.
+first assessments, and no deeper standing is asserted.

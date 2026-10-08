@@ -11,17 +11,16 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-07T05:20:50Z
+updated: 2026-10-08T02:00:39Z
 ---
 
 # No nontrivial cycle of the 3x+1 map
 
 [[problems/collatz/_index|..]]
 
-[[problems/collatz/no_nontrivial_cycles/claims/_index|claims/]]: The results claimed from outside the project about the no-nontrivial-cycles
-problem, one page per claimant's result: the exclusion ladder of Simons,
-Simons and de Weger, and Hercher, every one a partial claim on an open
-problem.
+[[problems/collatz/no_nontrivial_cycles/claims/_index|claims/]]: The 3 claim pages of the no-nontrivial-cycles problem, one per claimant's
+result from outside the project: the exclusion ladder of Simons, Simons and
+de Weger, and Hercher, every one a partial claim on an open problem.
 
 ***
 

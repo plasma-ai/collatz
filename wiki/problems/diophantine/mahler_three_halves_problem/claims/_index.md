@@ -2,13 +2,13 @@
 name: problems/diophantine/mahler_three_halves_problem/claims
 title: Claims on Mahler's 3/2 problem
 desc: |
-  The results claimed from outside the project about Mahler's 3/2 problem, one
-  page per claimant's result: Mahler's own eventual bound (24) on the number
-  of Z-numbers, a partial claim on an open problem.
+  The 1 claim page of Mahler's 3/2 problem, for the one result claimed from
+  outside the project: Mahler's own eventual bound (24) on the number of
+  Z-numbers, a partial claim on an open problem.
 tags: []
 sources: []
 created: 2026-10-07T05:20:48Z
-updated: 2026-10-07T05:20:50Z
+updated: 2026-10-08T01:52:38Z
 ---
 
 # Claims on Mahler's 3/2 problem

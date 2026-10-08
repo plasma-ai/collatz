@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T03:48:00Z
-updated: 2026-10-07T21:27:39Z
+updated: 2026-10-08T01:51:36Z
 ---
 
 # The shape barrier: instance-side complexity typings of Pi-1 fragments transfer nothing
@@ -27,8 +27,6 @@ the shape kill executed in exact arithmetic — one typing construction erected
 over four \(\Pi_1\) sentences from three unrelated subject matters at both
 truth values, and over the section window at floors straddling each toy coset
 minimum.
-
-***
 
 **Author-recorded (tier 0).** The result is elementary and its normal-form
 ingredient is folklore in proof complexity; what is recorded here is the

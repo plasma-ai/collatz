@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-07T22:39:30Z
+updated: 2026-10-08T01:49:54Z
 ---
 
 # theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening
@@ -126,7 +126,7 @@ consumed digit (v2 adds "nonzero" and a Section 4).
   L3 measure.
 - **Holonomy program** (Calegari-Dimitrov-Tang genre, incl.
   arXiv:2408.15403 and arXiv:2510.04156): no named (mu, kappa, q0)
-  for the (ln 2, ln 3) plane as of the sweep behind this claim;
+  for the (ln 2, ln 3) plane in the parts read for this claim;
   both installments are held at
   the rational-approximation shelf, whose [[../library/calegari_dimitrov_tang_2024_holonomy_bounds/_index|Calegari-Dimitrov-Tang 2024]] and [[../library/calegari_dimitrov_tang_2025_holonomy_bounds/_index|Calegari-Dimitrov-Tang 2025]] cards carry this page's re-check charge -- the re-check itself
   (reading the full development for a named measure) remains open --

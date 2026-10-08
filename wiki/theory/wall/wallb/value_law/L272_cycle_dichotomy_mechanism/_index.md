@@ -16,11 +16,11 @@ statement: |
   CONVENTIONS. M_{q,c}, INTO-a chains, WALK-order words, budgets
   E, rho from the margin identity, the anchor loop letter
   s = v_2(q + c) and the loop-admitting set at the anchor fixed
-  point as fixed on [[theory/wall/wallb/value_law/L253_margin_collatz_comparison/_index]];
+  point as fixed on [[theory/wall/wallb/value_law/L253_margin_collatz_comparison/_index|L253]];
   rungs, spine budgets B_u(r), and the frontier law as fixed on
-  [[theory/wall/wallb/value_law/L264_spine_growth_skeleton/_index]];
+  [[theory/wall/wallb/value_law/L264_spine_growth_skeleton/_index|L264]];
   D_r = ord_{q^r}(2) and the companion block law as on
-  [[theory/wall/wallb/value_law/L254_letter_residue_shift_invariance/_index]].
+  [[theory/wall/wallb/value_law/L254_letter_residue_shift_invariance/_index|L254]].
   T_c is the full-extraction odd map u -> (q u + c) / 2^{v_2(qu+c)}
   on odd integers coprime to q. RESULTS. (M0, FUNCTIONAL-GRAPH
   DICHOTOMY) The state sequence of any INTO-u chain read backward

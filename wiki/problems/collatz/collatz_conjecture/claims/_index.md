@@ -2,14 +2,14 @@
 name: problems/collatz/collatz_conjecture/claims
 title: Claims on the Collatz conjecture
 desc: |
-  The results claimed from outside the project about the Collatz conjecture,
-  one page per claimant's result: the stopping-time and density theorems of
-  Terras, Everett, Krasikov, Applegate and Lagarias, Krasikov and Lagarias,
-  Tao and Mazur, every one a partial claim on an open problem.
+  The 8 claim pages of the Collatz conjecture, one per claimant's result from
+  outside the project: the stopping-time and density theorems of Terras,
+  Everett, Krasikov, Applegate and Lagarias, Krasikov and Lagarias, Tao and
+  Mazur, every one a partial claim on an open problem.
 tags: []
 sources: []
 created: 2026-10-07T05:20:48Z
-updated: 2026-10-07T05:30:02Z
+updated: 2026-10-08T01:52:38Z
 ---
 
 # Claims on the Collatz conjecture

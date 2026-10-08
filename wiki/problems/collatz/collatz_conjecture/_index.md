@@ -12,17 +12,17 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-07T19:46:57Z
+updated: 2026-10-08T02:00:39Z
 ---
 
 # The Collatz conjecture (the 3x+1 problem)
 
 [[problems/collatz/_index|..]]
 
-[[problems/collatz/collatz_conjecture/claims/_index|claims/]]: The results claimed from outside the project about the Collatz conjecture,
-one page per claimant's result: the stopping-time and density theorems of
-Terras, Everett, Krasikov, Applegate and Lagarias, Krasikov and Lagarias,
-Tao and Mazur, every one a partial claim on an open problem.
+[[problems/collatz/collatz_conjecture/claims/_index|claims/]]: The 8 claim pages of the Collatz conjecture, one per claimant's result from
+outside the project: the stopping-time and density theorems of Terras,
+Everett, Krasikov, Applegate and Lagarias, Krasikov and Lagarias, Tao and
+Mazur, every one a partial claim on an open problem.
 
 ***
 

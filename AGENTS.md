@@ -6,10 +6,10 @@ parent directories), also check the parent directory for `AGENTS.md`.
 
 ## Overview
 
-Guidance for agents working on the Collatz research corpus. `wiki/` is the
-mathematics wiki: `wiki/theory/` holds precise claims, proofs, refutations, and
-evidence, `wiki/research/frontiers.md` maps research directions and
-obstructions, and `wiki/problems/` holds one folder per problem the corpus
+Guidance for agents working on the Collatz research corpus. The mathematics wiki
+is the plasma-wiki under `wiki/`: `wiki/theory/` holds precise claims, proofs,
+refutations, and evidence, `wiki/research/frontiers.md` maps research directions
+and obstructions, and `wiki/problems/` holds one folder per problem the corpus
 tracks, its page and its claim pages; `library/`, a second wiki beside it, holds
 source documents, digests, and extracted results, and the two wikis link each
 other through the wiki tool's external links. `docs/` extends these instructions

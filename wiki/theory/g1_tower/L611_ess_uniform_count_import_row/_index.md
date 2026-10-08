@@ -47,7 +47,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-30T07:20:00Z
-updated: 2026-10-07T20:28:05Z
+updated: 2026-10-08T01:49:54Z
 ---
 
 # theory/g1_tower/L611_ess_uniform_count_import_row
@@ -231,7 +231,7 @@ reviewer's model is not disclosed.  The commission gave the reviewer the
 whole card at the pin, so its Current standing, Roadmap and How-to-verify
 prose (the pre-repair verdict with its quoted defect and survival
 sentence, the tier-0 booking, the author's statement-fidelity
-attestation, and this pass named as the next gate) and an L591 sibling
+attestation, and the verification named as the next gate) and an L591 sibling
 verdict were read with the statement; a separately spawned fresh-context
 grader (Claude Fable 5.1) ruled that exposure immaterial to this
 acceptance, every report fact that also appears in that text having an

@@ -12,9 +12,9 @@ desc: |
 tags: []
 sources: []
 research_state: candidate
-review_status: needs_update
+review_status: reviewed
 created: 2026-07-31T17:21:44Z
-updated: 2026-10-07T22:34:55Z
+updated: 2026-10-08T01:55:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge
@@ -32,9 +32,14 @@ repair is the standing OPEN ITEM).
 
 ***
 
-Every statement on this page is **Candidate proof awaiting adversarial audit**
-(tier 0, own chain) unless it is labeled *Computational evidence*, in which
-case it holds at its displayed finite range only. Nothing here closes L527.
+Every statement on this page is **Candidate proof** (tier 0, own chain) unless
+it is labeled *Computational evidence*, in which case it holds at its displayed
+finite range only. An independent verification cycle, recorded with its keeper
+legs at `evidence/verify/`, returned refutation-failed on THEOREM A, COROLLARY
+B with the `M = 1` witness, THEOREM N2 and the package-head equivalence, and
+refuted-as-stated on THEOREM N1 with COROLLARY N1′ and on THEOREM R2, their
+core surviving; the two-channel form of N1′ and R2's scoped wedge below are
+the repairs. The record asserts no tier. Nothing here closes L527.
 
 The pose this page answers: the successor demand of
 `leads/reanchor_realizer_pinch` (prove that H1's cofinal alignment windows force
@@ -169,11 +174,10 @@ height ratio of LEMMA R is `x̂_t = Λ_t/2^t`),
    `⌊log₂x̂_{t_i}⌋ − L_i = ⌊log₂Λ_{t_i}⌋ − t_i − L_i`. Extended to block 20,
    `t_i/L_i → 4`, `O_{t_i}/t_i → 1` (the zeros are `O(log² t)`-sparse), hence
    `δ̂/L_i → 4log₂3 − 5 = 1.33985…` exactly (1.33974 measured at block 20,
-   through the rational landmark `4/3` at block 13 — an earlier `→ 4/3`
-   reading here was the `19/12 ≈ log₂3` approximation, corrected).
+   through the rational landmark `4/3` at block 13; `4/3` is not the limit).
 
-**COROLLARY N1′ (repaired to the two-channel form after the first independent
-cycle; the original one-scalar ruling is refuted-as-stated).** There are TWO
+**COROLLARY N1′ (the two-channel form; a one-scalar ruling is
+refuted-as-stated).** There are TWO
 deficit scalars, not one: the exact carry-aware `δ(t,L) = ⌊log₂Λ_t⌋ − t − L`
 (N1(2)'s channel, and THEOREM R2's partition scalar) and the lower form
 `δ̂(t,L) = ⌊O_t log₂3⌋ − t − L` (N1(3)'s vacuity region and N1(4)'s lacunary
@@ -181,8 +185,8 @@ gap). `δ ≥ δ̂` always, and the difference is UNBOUNDED with SIGN CHANGE on
 N1(4)'s own maximal zero-flanked domain: for the strict past `0^{t−8}1^7 0`
 followed by the maximal window `11` and exit `0`, `O_t = 7`,
 `C_t = 2059·2^{t−8}`, so `δ(t,2) = 1` while `δ̂(t,2) = 9 − t` — opposite
-signs, gap `t − 8 → ∞` (the verification cycle's exhibit, re-verified at
-adjudication; `evidence/verify/theorem_n1_reproduce.py`, `OPPOSITE_SIGN_BAD=0`).
+signs, gap `t − 8 → ∞` (reproduced by
+`evidence/verify/theorem_n1_reproduce.py`, `OPPOSITE_SIGN_BAD=0`).
 Consequently no class-wide "every archimedean argument reduces to the sign of
 one scalar" ruling holds, and ANY transfer between the two channels requires
 an explicit hypothesis bounding `δ − δ̂`. What SURVIVES at full strength: by
@@ -295,8 +299,7 @@ N1's critical surface in the limsup reading.
    `d_i/A_i → R−1`). The wedge
    `{R + β > log₂3} ∩ {3R − 5 − 2β < 0} ∩ {β < log₂3 − 1}`
    has δ̂-super-critical slope, score-descending anchors (the H1 side), and
-   sits above `DIV*`'s density floor. REPAIRED SCOPE (first independent
-   cycle): the kill is PROVED on exactly TWO cells — the corridor's
+   sits above `DIV*`'s density floor. SCOPE: the kill is PROVED on exactly TWO cells — the corridor's
    `R > 5/3` slice (`leads/wide_gap_ratio_corridor`'s obstruction record,
    by the block-height and LOCK instruments, whose sign `R + β − log₂3` is
    `−δ̂`-slope — the δ̂ CHANNEL, distinct from N1(2)'s exact-δ channel) and
@@ -344,13 +347,16 @@ N1's critical surface in the limsup reading.
 - **Independent multiplication of window prices.** Nested cylinders, one 2-adic
   point in the intersection; a finite-support realizer satisfies every congruence
   with all late packets zero. (Corollary B + the `M=1` witness.)
-- **Archimedean height at an anchor / sparse-zeros irrationality.** Both are the
-  sign of `δ`; both vacuous at `δ̂ ≥ 1`, hence on `w*` with margin
-  `≍ (4log₂3−5)L_i`. (THEOREM N1.)
+- **Archimedean height at an anchor / sparse-zeros irrationality.** The first
+  reads the sign of `δ`, the second the sign of `δ̂` (COROLLARY N1′); on `w*`
+  both scalars diverge upward — `δ` through THEOREM T's T5 lock margins, `δ̂`
+  with margin `≍ (4log₂3−5)L_i` — so neither lane forces a digit there.
+  (THEOREM N1.)
 - **Measure → pointwise upgrade.** Closed by N2's index paragraph.
 - **The 3-adic channel.** Reading (1) 3-adically gives `v₃(T^n(m)) = v₃(C_n)`,
   a realizer-independent constraint that is automatically satisfied
-  (`C_n ≡ 2^{n−1} ≢ 0 mod 3` after any one step). Carries no information about
+  (`C_n ≡ 2^j ≢ 0 mod 3`, `j` the last odd position, once any odd step has
+  occurred). Carries no information about
   the seed.
 
 ## What remains

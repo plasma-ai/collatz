@@ -51,7 +51,7 @@ status: proved
 tier: 0
 depends_on: [L96, L32, L33]
 created: 2026-07-23T21:05:00Z
-updated: 2026-10-07T19:29:35Z
+updated: 2026-10-08T01:49:14Z
 ---
 
 # theory/g2_divergence/bx/L97_backward_tree_floor
@@ -163,9 +163,9 @@ by exact integers on independently computed ancestor sets, zero
 kills; and the derived tree rebuilt to depth 14, beyond the
 evidence's 12, both signs) -- that failed to refute the claim. The
 review's one robustness finding is folded in: the evidence's
-two steered-walk loops carry a doubling cap, converting the
-hang-class corruptions the review found (a sign-flipped odd child;
-a 3-divisible root label) into fast red failures. The two attacks
+two steered-walk loops carry a doubling cap, converting
+hang-class corruptions (a sign-flipped odd child; a 3-divisible
+root label) into fast red failures. The two attacks
 are preserved as the second-route check under `evidence/verify/`; no
 record of the review itself (revision, scope, verdict, grade) is
 retained, so it confers no tier.

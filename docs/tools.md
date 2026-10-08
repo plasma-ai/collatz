@@ -42,7 +42,7 @@ calling `summary()` alone neither prints nor enforces a process verdict.
 ## Ledger contract
 
 `collatz ledger [--path <repo root>] [--check]` regenerates the two generated
-views at the mathematics root from claim `_index.md` frontmatter in one scan.
+views at the mathematics wiki from claim `_index.md` frontmatter in one scan.
 `wiki/lemmas.md`, the ledger, carries one row per claim with columns id |
 statement | area | status | tier | lean | link, sorted by id.
 `wiki/standing.md`, the compact standing table, carries the same rows with
@@ -128,7 +128,9 @@ gate executes it.
   never an acceptance record; a tier-2 warrant is bound to the Lean tree that
   its dated non-author clean gate checked and carries forward over later changes
   to the Lean build inputs while the ordinary gate passes and the claim's
-  statement is unchanged in meaning (`docs/verification.md`).
+  statement is unchanged in meaning (`docs/verification.md`). The warrant also
+  stays in force when a change touches only Markdown, license texts or
+  attribution records under `lean/`, or only comments in a Lean file.
 - The launcher refuses a cold `lean/.lake` cache before any build (see
   `lean/README.md`); a missing `lake` binary fails it at `lake build` with the
   shell's command-not-found exit (127), also before any build. Either way a
@@ -149,7 +151,7 @@ and a wrapper that schedules it records exit 1 as failures reported and keeps
 going.
 
 - **Entry points.** Every `main.py` under an `evidence/` folder of the
-  mathematics root or the library, plus every program there declared
+  mathematics wiki or the library, plus every program there declared
   `# evidence: entry`, among the tracked and non-ignored untracked files; an
   `assets/`, `util/` or `output/` folder or a dot-folder between `evidence/` and
   the file keeps it out. Each carries a kind -- `owner`
@@ -192,7 +194,7 @@ going.
   prepended to `PYTHONPATH` so `import tools` resolves to the checkout being
   run, `PYTHONDONTWRITEBYTECODE=1`, and `PYTHONOPTIMIZE` removed. Two preflights
   fail the command before any program starts: a child must `import tools`, and
-  no file under the mathematics root or the library may be a Git LFS pointer.
+  no file under the mathematics wiki or the library may be a Git LFS pointer.
   The third-party packages the programs import form the `evidence` dependency
   group, a default group that `uv sync --group test --group lint --group type`
   installs; a failure ending in `ModuleNotFoundError` reads
@@ -246,7 +248,7 @@ gate leg: no gate leg, pre-commit hook, station script or merge step runs it.
 keys and vocabulary under [[research]] "Lead pages".
 
 - **Lead pages.** The `_index.md` of a folder directly under a folder named
-  `leads`, anywhere under the mathematics root outside dot-folders, among the
+  `leads`, anywhere under the mathematics wiki outside dot-folders, among the
   tracked and non-ignored untracked files. The `leads/` folder's own `_index.md`
   is never one, and a deeper `leads/x/y/_index.md` is not one.
 - **Findings.** One per defect, each naming its page: `research_state` missing
@@ -268,7 +270,7 @@ keys and vocabulary under [[research]] "Lead pages".
   `lead audit: N lead page(s), F finding(s)` (stderr when there are no findings,
   stdout otherwise), then `Lead audit passed.` on stdout with exit 0 when there
   are no findings. Findings exit 1. A command or usage error exits 2: no
-  checkout at the root, or no mathematics root under it.
+  checkout at the root, or no mathematics wiki under it.
 
 ### License audit contract
 
@@ -334,7 +336,7 @@ terms against the third-party files they hold and the holding policy;
   `license-audit: N cards, H held files, F findings, M notes` print on stderr;
   then `License audit passed.` prints on stdout with exit 0 when there are no
   findings. Findings exit 1. A command or usage error exits 2: no checkout at
-  the root, or no mathematics root under it.
+  the root, or no mathematics wiki under it.
 
 ## Collatz-specific
 
@@ -572,10 +574,12 @@ standing, a card in place of a result page being a finding), the optional
 `parts` list (distinct short labels) and each partial claim's `settles` labels
 (only on partial claims, only labels the problem lists), and the derivation of
 the problem's `status` and `claim` from its claims, part by part where parts are
-listed. A problem with no claim page keeps its provisional standing: the leg
-counts such problems in its detail and passes; with `--settled` each is a
-finding, the mode a release gate uses once the claim pages are written.
-`collatz problem-claims` runs the same check standalone,
+listed. A `not_provable` or `not_disprovable` claim is partial and one-sided: on
+its own it leaves the problem or part open, and one accepted claim of each kind
+settles it as `independent`. A problem with no claim page keeps its provisional
+standing: the leg counts such problems in its detail and passes; with
+`--settled` each is a finding, the mode a release gate uses once the claim pages
+are written. `collatz problem-claims` runs the same check standalone,
 `collatz problem-claims --write` sets the derived values on every problem that
 has claim pages before checking, and repeatable `--problem <slug>` selections
 scope the write and the check alike. The leg reads frontmatter and the two

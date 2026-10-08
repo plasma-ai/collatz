@@ -14,7 +14,7 @@ more than 64-66 of the 80, exactly two minimal 4-rung covers, and (12,7) in
 neither.  The page names the obstruction exactly: "a gap >= 7 makes an endpoint
 tape-eligible, but whether the carry dips there is rung-dependent."
 
-THEOREM G of this pass supplies the missing mechanism.  At a tape-eligible
+THEOREM G supplies the missing mechanism.  At a tape-eligible
 endpoint s <= A-1, with u = R mod 2^s, sigma = R >> s, L = 2^(A-s),
 x = [D sigma]_L and eps = floor((2^s x + D u)/2^A):  B_s = [L eps - x]_D.
 

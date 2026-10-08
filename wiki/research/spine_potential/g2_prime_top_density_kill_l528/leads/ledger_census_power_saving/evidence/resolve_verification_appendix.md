@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T22:32:12Z
-updated: 2026-07-31T22:32:12Z
+updated: 2026-10-08T01:49:35Z
 ---
 
 # Author-side shared-nothing check appendix (for the ledger_census_power_saving lead's evidence)
@@ -25,7 +25,7 @@ instrument is
 assessment; it does not establish independent non-author verification
 or promote a claim.
 
-## What this pass adds beyond the converge evidence
+## What this check adds beyond the converge evidence
 
 An independent verifier (`resolve_independent.py`, fresh code, stdlib only,
 exact integer/Fraction arithmetic) that re-proves, without reusing any
@@ -49,7 +49,7 @@ converge driver logic:
 4. **The increment identity and MASTER by independent code** — 200 random
    12-block words (exact Fractions) and the seed-27 orbit over 30 blocks.
 
-## One correction this pass contributes (already applied per RULINGS S1)
+## One correction this check contributes (already applied per RULINGS S1)
 
 The negative-control crossover ("the census caps `V_j = 2^j/j²` outright
 from J = …") is **J = 5611** at the real exponent — first J with

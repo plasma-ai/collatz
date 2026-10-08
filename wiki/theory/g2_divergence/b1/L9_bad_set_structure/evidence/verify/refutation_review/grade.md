@@ -184,8 +184,8 @@ the clean-checkout Lean gate condition does not apply.
    `wiki/theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/`
    (the claim's durable home), and retain the appendix `attack.py` there
    as a runnable file so the A7/A8 rerun lines are reruns from committed
-   bytes. Replace the report's local paths (`worktrees/collatz-review`,
-   the reviewer's scratch folder) with repository-relative citations; the
+   bytes. Replace the report's local paths (the reviewer's checkout and
+   scratch folder) with repository-relative citations; the
    date and paths (2026-09-18 plus paths) are the citation. No person,
    seat, session or harness names appear in either document; keep it so.
 2. Card update: `tier: 1`; Standing prose reconciled to cite the frozen

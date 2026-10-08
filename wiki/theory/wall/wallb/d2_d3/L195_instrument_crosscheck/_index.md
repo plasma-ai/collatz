@@ -73,7 +73,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T02:35:00Z
-updated: 2026-10-07T22:43:23Z
+updated: 2026-10-08T01:49:46Z
 ---
 
 # theory/wall/wallb/d2_d3/L195_instrument_crosscheck
@@ -202,6 +202,6 @@ and the float corpus selector is disclosed in-statement as
 deterministic and reproducible. Status stays proved, tier stays 0;
 the row is ready for regrade against the repaired statement.
 
-No report of this pass is retained in the tree, so the record names
+No report of this verification is retained in the tree, so the record names
 no UTC date of the examination and no paths it examined: it stands
 undated, and its verdict is carried here as author-recorded.

@@ -12,9 +12,9 @@ desc: |
 tags: []
 sources: []
 research_state: ready
-review_status: needs_update
+review_status: unreviewed
 created: 2026-07-30T00:00:00Z
-updated: 2026-10-07T20:30:51Z
+updated: 2026-10-08T01:53:28Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object
@@ -35,8 +35,8 @@ boundary (orbit-only witness, profile grid, census).
 **Status: open.** The first pass at bar (a) of the door
 [[research/models_computation/immortal_tag_configurations_l19/doors/minimal_programmable_extension/_index|minimal_programmable_extension]].
 Everything below is tier 0, author-recorded: the compiler theorem and the fence are
-candidate arguments awaiting adversarial audit, the sign-site counts are
-computations, and the published-boundary statements are cited literature, not
+candidate arguments (the independent audit folded below is itself a
+candidate record and awards no tier), the sign-site counts are computations, and the published-boundary statements are cited literature, not
 results of this tree. Nothing here beats Kaščák's modulus-396 record.
 
 ## Independent verification fold
@@ -173,8 +173,8 @@ progression) are immediate; for \(a\ge2\), the correct identity is
 g(n)-n=(a-1)(n-1)+(a+b-1).
 \]
 Both terms are nonnegative, and the first is positive for \(n>1\), so bounded
-search settles reachability. The former formula omitted the second term; for
-\(g(n)=2n\), \(n=2\), its two sides were \(2\) and \(1\).
+search settles reachability. The second term cannot be dropped: for
+\(g(n)=2n\), \(n=2\), the left side is \(2\) and the first term is \(1\).
 
 The exact map is a modulus-2 GCF in both standard presentations, and
 \(\mathrm{GCF}(2)\subseteq\mathrm{GCF}(m)\) whenever \(2\mid m\). Thus a
@@ -189,8 +189,8 @@ when not nonnegative integers. The GCF class defined on this page is instead
 a total map \(\mathbb Z_{>0}\to\mathbb Z_{>0}\), integral and positive on
 every member of every residue class. No construction here totalizes the
 partial object at modulus 396 while preserving reachability. Consequently
-“total-positive `GCF(396)` reachability is undecidable” and the former
-open-band/no-floor theorem are **unproved**. Their precise missing bridge is:
+“total-positive `GCF(396)` reachability is undecidable” and any
+open-band/no-floor theorem resting on it are **unproved**. Their precise missing bridge is:
 
 > construct, at the same branch modulus 396, a total-positive GCF and a
 > computable encoding that preserves and reflects the partial OLOA's halting
@@ -259,7 +259,7 @@ modulo-\(Q\) label class lies inside one behavioral class, and
 Q\ge\#(\text{bisimulation classes}),\qquad
 6Q\ge6\#(\text{bisimulation classes}).
 \]
-In the prior DEC notation \(\ell_s-\ell_{s'}=6kQ\), a nonzero target with
+Writing \(\ell_s-\ell_{s'}=6kQ\) for a `DECJZ` pair, a nonzero target with
 \(A_i\nmid k\) ceases to share modulo \(6Q\) but remains congruent modulo
 \(Q\), so it remains bisimulation-matched. The apparent loss of a factor
 weakens literal residue equality, not behavioral equivalence. There is no
@@ -356,9 +356,8 @@ same hypotheses imply
 \operatorname{rad}(AB)\mid\operatorname{rad}(m).
 \]
 Factor \(m^L=uv\), where \(u\) contains precisely the prime-power factors
-whose primes divide \(A\), so \((v,A)=1\). The originally drafted proof
-incorrectly inferred \(u\mid A^x\) from the size inequality
-\(x\ge\log_Au\). The correct threshold is
+whose primes divide \(A\), so \((v,A)=1\). The size inequality
+\(x\ge\log_Au\) does not give \(u\mid A^x\). The correct threshold is
 \[
 h_A(u)=\max_{q\mid u}
 \left\lceil\frac{v_q(u)}{v_q(A)}\right\rceil ,
@@ -370,9 +369,8 @@ exactly the least \(x\) with \(u\mid A^x\). For infinitely many
 \(x\ge h_A(u)\) divisible by
 \(\operatorname{ord}_v(A)\), both \(u\) and \(v\) divide every pairwise
 difference \(A^{x_2}-A^{x_1}\). Masking and subtraction force slope
-\(1/B\); hence \(B\mid m^L\). Mirror for \(A\). This repairs the proof
-without changing T′'s conclusion. For example, the discarded threshold
-fails at \(A=6,u=2^{100}\): its size threshold is \(39\), but
+\(1/B\); hence \(B\mid m^L\). Mirror for \(A\). For example, the size
+threshold fails at \(A=6,u=2^{100}\): its size threshold is \(39\), but
 \(v_2(6^{39})=39<100\).
 
 **Orbit corollary.** For \(A=2,B=3,m=2^k\), the three-state fixture
@@ -393,8 +391,8 @@ Indeed, for each fixed \(\lambda\), at most one \(x\) above the masking
 threshold can have that length, while at most \(e\lambda\) lie below it
 (here \(e=k\), the exponent of the orbit corollary's modulus
 \(m=2^k\), in the role Theorem T's prime-power exponent plays).
-The former draft incorrectly inverted this into the pointwise claim
-\(\lambda(x)=\Omega(\sqrt x)\). The count gives only finite sublevels and
+The count does not invert into the pointwise claim
+\(\lambda(x)=\Omega(\sqrt x)\). It gives only finite sublevels and
 an \(\Omega(\sqrt N)\) bound on the \(N\)-th *order statistic* of the
 overhead multiset. It permits sparse low-overhead exponents: the abstract
 assignment \(\lambda(4^k)=k\), \(\lambda(x)=x+1\) otherwise obeys the count
@@ -419,7 +417,7 @@ genuine strengthening on the existing page, not a new ladder entry.
 
 The evidence runs exact prime-power and composite-modulus probes, their
 failing fault twins, 783 exact cells for T′'s repaired threshold, and the
-sparse countermodel to the discarded pointwise conclusion.
+sparse countermodel to the pointwise conclusion.
 
 **Two-adic island intake — CLOSED as answered-and-fenced.** At \(L=1\),
 the orbit corollary is exactly the one-step island obstruction: for each
@@ -427,9 +425,9 @@ the orbit corollary is exactly the one-step island obstruction: for each
 \(y=0,1\), with \(x\ge k-v_2(Q)\), share one class modulo \(2^k\);
 their required outputs force slopes \(1\) and \(1/3\). The evidence checks
 1,024 exact choices of \(k,Q,C\), and labels, with a decrement-erasure
-fault twin. V15 in both directions: against Fence 1 alone the orbit result
-has a different hypothesis and neither full statement implies the other;
-after the bounded-microcode result is filed, its Corollary O at \(L=1\)
+fault twin. Checked for duplication in both directions: against Fence 1
+alone the orbit result has a different hypothesis and neither full
+statement implies the other; the orbit corollary at \(L=1\)
 implies the island statement, while the one-step statement does not imply
 arbitrary bounded \(L\). A separate ladder entry would duplicate the
 stronger result. The modulus-3 finite-orbit witness below survives because
@@ -525,7 +523,7 @@ Concretely it must supply:
 4. a **sign-consuming clause** — the transition at which the odd-branch \(+1\) is
    indispensable. A construction whose proof still works with every \(b_r=0\), or
    after replacing \(+1\) by the \(-1\) twin, has not crossed the bridge.
-   The previously stated DEC-sharing collision equation
+   The DEC-sharing collision equation
    \(Q(2^x3^y-2^{x'}3^{y'})=km\) would read the integrality coordinate of the
    same \(2\)-versus-\(3\) datum as \(\Delta=2^A-3^K\), but Fence 3's complete
    phase table closes state sharing before that global equation is reached; the
@@ -601,10 +599,11 @@ bisimulation, never past it. Inside this discipline the modulus question for
 universality therefore reduces to a state-minimization question: the least
 modulus of a step-exact offset compiler for a universal two-counter machine
 is \(6\min\{b(P):P\text{ universal}\}\), and the 65-state threshold above
-sharpens to a 65-**class** threshold — this route beats 396 exactly when a
+sharpens to a 65-**class** threshold — this route beats 396, in the
+qualified cross-format currency of Fence 2, exactly when a
 compatible universal two-counter machine with at most 65 bisimulation
 classes exists (66 ties). No value for that minimum is claimed here, and no
-comparison to Kaščák's 396 follows — that record is for a partial OLOA
+unqualified comparison to Kaščák's 396 follows — that record is for a partial OLOA
 construction and this total-positive discipline's floor is not known to be comparable to
 it. The exhaustive check (all 169 two-state and all 15,625 three-state
 programs compile at \(Q=b(P)\), labels equal to the bisimulation class) is
@@ -614,10 +613,10 @@ statement and is a candidate proof.
 ## The 65-class decision and the below-side floor
 
 The compiler probe's obligation is decided against its explicit published
-route, and the below side of the band now carries a floor of its own.
+route, and the below side of the band carries a floor of its own.
 Everything here is tier 0: the class counts are finite computer-assisted
 candidate proofs, the quotient and floor arguments are candidate proofs
-awaiting adversarial audit, and the decision against the explicit route is a
+(the folded audit is a candidate record), and the decision against the explicit route is a
 conditional result riding the exact-floor theorem above.
 
 **The explicit route comes out at 1620.** Ivanov's published 278-state weakly
@@ -702,7 +701,7 @@ b(P)\ge6,\qquad m=6\,b(P)\ge36 .
 The finite screen — all \(15{,}625\) shapes over a seed grid, every run
 decided except in exactly three shapes, all three `HALT`-free, worst decided
 run 186 steps at counter bound 20 — stands as independent computational
-corroboration of the certificate's termination, no longer the carrier of the
+corroboration of the certificate's termination, not the carrier of the
 bound.
 
 **The residual window, two-sided at candidate-proof grade.** A compatible

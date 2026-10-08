@@ -69,7 +69,7 @@ status: proved
 tier: 0
 depends_on: [L15, L16, L88, L89]
 created: 2026-07-23T22:00:00Z
-updated: 2026-10-07T19:26:17Z
+updated: 2026-10-08T01:49:18Z
 ---
 
 # theory/g2_divergence/realization/L113_level3_density_barrier
@@ -196,9 +196,9 @@ clause); confirmed the evidence green both modes with four mutation probes
 convicting red and fast; and mounted original attacks (a full independent
 19683x2 sweep both signs, the converged cap vector reproduced exactly, a Lemma-P
 concrete instance, and the odd-edge chain-length pin) that failed to refute the
-claim. The review discovered the sweep minimum is an exact 9-WAY TIE per sign
-with the tie sets mirror-equivariant under sigma_+(a) = -sigma_-(-a) -- a
-stronger end-to-end L16 corroboration than optimum-to-optimum, recorded in
+claim. The sweep minimum is an exact 9-WAY TIE per sign with the tie sets
+mirror-equivariant under sigma_+(a) = -sigma_-(-a) -- a stronger end-to-end
+L16 corroboration than optimum-to-optimum, recorded in
 [_proof.md](_proof.md) and checked tie-aware in the evidence (the statement is
 unaffected: it claims existence and the minimum value). The review's harness is
 retained verbatim under

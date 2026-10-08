@@ -13,8 +13,8 @@ Four legs, exact integers only (no floating point in any decision):
      compared against the closed forms 2^(J/c), J^(1/theta), J/gamma.
   3. The reach ladder's verdicts as exact integer inequalities: which cap
      strength fires on which profile.
-  4. The sharpened occupancy constant 32(H+1)2^(199H/200) (this pass's
-     correction to 32(H+1)2^H) and its crossing certificates.
+  4. The sharpened occupancy constant 32(H+1)2^(199H/200) (a correction to
+     32(H+1)2^H) and its crossing certificates.
 
 Usage:
     python3 occ_reach.py [--steps 20000] [--output PATH]
@@ -324,7 +324,7 @@ def ladder() -> dict[str, Any]:
 
     # (i) logarithmic band c = 251/250 IS reached: exact crossing search in the
     #     family T = 250m, J = 251m+1 with m = 149 (mod 200), for both the
-    #     attack's constant and this pass's sharpened one.
+    #     attack's constant and the sharpened one.
     first = {}
     for sharp in (False, True):
         for m in range(149, 200_000, 200):

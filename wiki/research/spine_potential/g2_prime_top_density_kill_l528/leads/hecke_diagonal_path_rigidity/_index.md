@@ -10,9 +10,9 @@ desc: |
 tags: []
 sources: []
 research_state: closed
-review_status: needs_update
+review_status: reviewed
 created: 2026-07-30T19:29:52Z
-updated: 2026-10-07T21:04:48Z
+updated: 2026-10-08T01:54:19Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity
@@ -118,12 +118,12 @@ face would erase the only contentful convention.
   is exactly `(n+s_k)/(3x_k)`, the reciprocal sum converges by
   [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0), and a
   discrete Gronwall bound gives `s_k ≤ (n/3)·A·e^{A/3}` with
-  `A = Σ 1/x_k`. Hence `m^R(g_k) → 0` at least exponentially,
+  `A = Σ_{x_k odd} 1/x_k`. Hence `m^R(g_k) → 0` at least exponentially,
   `{k : m^R(g_k) ≥ ε}` is finite for every `ε`, and every weak-* limit
   of the Cesàro empirical measures is the **zero** measure: total escape
   of mass, no probability limit to hand a classification theorem. For each
   fixed divergent orbit the thick phase (`m^R(g_k) ≥ 1/2`) is finite.
-  Writing `A(n)=Σ_{x_k odd}1/x_k`, the proved bound on a thick time is
+  Writing `A(n)` for that sum, the proved bound on a thick time is
   `k ≤ [log₂n+log₂(1+(A(n)/3)e^{A(n)/3})+1]/(1−log₂3/2)`.
   L683 gives pointwise finiteness of `A(n)`, not a uniform bound in `n`, so
   no uniform `O(log n)` estimate is established.
@@ -216,7 +216,7 @@ If a rebuilt receiver and G2 eventually supply the missing transports, the
 intended squeeze would exclude its Haar branch by proved drift, its
 closed-orbit branch by divergence, and its zero-entropy branch by the face
 hypothesis. That conditional design is exactly face-shaped and independent
-of CAP, but the collapsed receiver currently supplies none of its premises
+of CAP, but the collapsed receiver supplies none of its premises
 and yields no exclusion.
 
 **The moving-lattice thick-part reading is degenerate or escaping, never

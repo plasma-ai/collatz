@@ -12,9 +12,9 @@ desc: |
 tags: []
 sources: []
 research_state: candidate
-review_status: needs_update
+review_status: reviewed
 created: 2026-07-30T11:25:00Z
-updated: 2026-10-07T15:41:20Z
+updated: 2026-10-08T01:55:21Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual
@@ -182,9 +182,11 @@ all large N — a distinguished surviving datum, not a proved sole one.
 The one word-level mechanism on this ladder for forcing it —
 consecutive-repetition arithmetic
 ([[research/spine_potential/g2_prime_top_density_kill_l528/leads/repetition_length_rigidity/_index|repetition_length_rigidity]])
-— is itself fence-crossed at word level (the law-affordable member c
-on that page), so a bridge must consume the stabilization datum
-through an ORBIT-LEVEL law; the working model is the O(log N / N)
+— is not shown to cut the fence words: that page's candidate member c
+passes the law on a finite 100,275-letter census at a 906-bit seed,
+and whether c defeats the law at infinite depth is open there. So a
+bridge cannot rest on that mechanism as filed and must consume the
+stabilization datum through an ORBIT-LEVEL law; the working model is the O(log N / N)
 density pinch on bounded-depth pd times, the one non-word-level law
 that provably cuts every fence word. Fences: the L34 ghost has no
 x+1 depth register and fails the exact odd-step relation at its first
@@ -256,24 +258,25 @@ distinct values and any nondecreasing envelope Phi with
 x_n + 1 <= Phi(n) satisfies 2^K + 2 <= Phi(p_w(K)) for every K >= 1;
 its contrapositive (that card's exclusion law) fires from SOME K.
 Applied directly to the residual's fixed enemy orbit (distinctness from
-[[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i), tier 1;
-the enemy's own running height maximum as Phi), it gives, with no
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](a),
+tier 1: a non-eventually-periodic positive T-orbit has pairwise distinct
+values; the enemy's own running height maximum as Phi), it gives, with no
 intermediary and losslessly:
 
 > **Direct-consumption closure (tier-0 restatement).** PF-H2-minus
 > holds if and only if for every parity word w carrying the residual
 > conjunction (Div-compatible, H2, NT, (F) at word level) and every
 > admissible envelope Phi of a hypothetical realizer, there is SOME K
-> with 2^K + 2 > Phi(p_w(K)). Forward: a realizer would satisfy the
+> with 2^K + 2 > Phi(p_w(K)). (⇐) A realizer would satisfy the
 > firing condition at every K, so exclusion at one K refutes
 > realization; realization is equivalent to the least cylinder
 > representatives (r_N) stabilizing at the realizer, so the exclusion
 > conclusion lands exactly on the distinguished surviving datum above —
 > Archimedean stabilization of (r_N) — as its negation (the closure
 > consumes only realization ⟺ stabilization of (r_N), never soleness
-> of the datum). Backward: a
-> counterexample to PF-H2-minus is an actual orbit whose envelope
-> satisfies the firing condition at every K.
+> of the datum). (⇒) If PF-H2-minus holds, no word carrying the
+> conjunction has a realizer, so the right side holds vacuously; the
+> equivalence is a restatement, and its content is the gap below.
 
 The quantifier is deliberately the card's own: exclusion needs only
 SOME K. Any strengthening to "infinitely many K" (e.g. from

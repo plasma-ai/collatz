@@ -12,9 +12,9 @@ desc: |
 tags: []
 sources: []
 research_state: candidate
-review_status: needs_update
+review_status: reviewed
 created: 2026-07-30T11:45:00Z
-updated: 2026-10-07T21:00:41Z
+updated: 2026-10-08T01:52:01Z
 ---
 
 # research/g2_divergence/div/supercritical_count_escape_l581/leads/diagonal_exposure_wall
@@ -40,9 +40,9 @@ q_a's bit defect against the parity word. The diagonal charge is
 defined operationally, on this page: with q_N the length-N
 parity-cylinder realizer of the orbit word (q_N = n − 2^N u_N x_N in
 Z_2), the exposure sequence is e_N = bit_N(q_N) xor w_N and
-Delta+[a,b) = sum_{N=a}^{b-1} e_N. (This durable definition was
-missing — the page pointed only at a retired position-aware supplier
-design; see the verification record.)
+Delta+[a,b) = sum_{N=a}^{b-1} e_N. Since q_N agrees with n mod 2^N,
+adding 2^N u_N x_N carries nothing into bit N, so
+bit_N(n) = bit_N(q_N) xor (x_N mod 2) = bit_N(q_N) xor w_N.
 
 ## Statement A — exposure-inertness (the brick)
 
@@ -80,8 +80,9 @@ scope defect touches no consequence below.
 ## Consequences (each on Statement A alone)
 
 1. **BW-EXPOSE is a walled route**: it asks for Delta+ >= 1 at
-   cofinally late anchors, and Delta+ = 0 there at every depth — its
-   only possible proof would require the very theorem it is meant to supply.
+   cofinally late anchors, and Delta+ = 0 at every anchor
+   a >= bitlen(n) at every depth, so its demand is false on every
+   orbit.
 2. **BW-FRESH's count mode does not follow from A alone**: a positive
    diagonal charge forces the interval to contain a set bit of n —
    that much A gives — but bounded multiplicity does NOT follow: for

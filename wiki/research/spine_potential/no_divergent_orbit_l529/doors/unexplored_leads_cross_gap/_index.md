@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T14:00:00Z
-updated: 2026-10-07T20:52:47Z
+updated: 2026-10-08T01:49:25Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/doors/unexplored_leads_cross_gap
@@ -21,14 +21,13 @@ updated: 2026-10-07T20:52:47Z
 **Status: dormant.** The recorded negative space across the
 fronts: approaches that cut across them -- unified chart atlases,
 wall meta-theorems, certificate-synthesis pipelines, and
-moonshots -- named and judged meritorious by a systematic
-ideation sweep and never pushed past their first tests. They
-land on this claim because their target is the assembled
-divergence question (or the wall around every front at once)
-rather than a single horn. No entry is a claim or asserts a
-tier; pilots that RAN are recorded-only measurement data. A
-pushed entry that yields independent value graduates to its own
-claim.
+moonshots -- named and judged meritorious but never pushed past
+their first tests. They land on this claim because their target
+is the assembled divergence question (or the wall around every
+front at once) rather than a single horn. No entry is a claim or
+asserts a tier; pilots that RAN are recorded-only measurement
+data. A pushed entry that yields independent value graduates to
+its own claim.
 
 ## Unifying structures
 
@@ -254,9 +253,9 @@ claim.
   feasibility witness (a control row in every LP). First test:
   transcribe the plank list from the kernel amortization shell;
   enumerate integer points at small exponent bound; rank by the
-  guard objective.  Post-sweep position: the
-  adelic-necessity reading makes potential-design theory the
-  certified currency of the shallow horn.
+  guard objective. The adelic-necessity reading makes
+  potential-design theory the certified currency of the shallow
+  horn.
 - **The certified potential compiler.** Mech: a compiler
   contract (template point, exact Farkas certificate) to kernel
   descent-schema instantiation at near-zero marginal tier-2 cost
@@ -322,5 +321,4 @@ claim.
 
 **What would change this door.** A pushed entry either dies with
 its kill recorded or graduates to its own claim. The entries are
-the sweep's own -- named, never pushed -- and nothing deeper is
-asserted.
+named, never pushed, and nothing deeper is asserted.

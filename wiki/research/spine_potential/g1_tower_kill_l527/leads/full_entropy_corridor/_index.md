@@ -12,9 +12,9 @@ desc: |
 tags: []
 sources: []
 research_state: candidate
-review_status: needs_update
+review_status: reviewed
 created: 2026-07-31T10:45:00Z
-updated: 2026-10-07T20:44:58Z
+updated: 2026-10-08T01:57:28Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/full_entropy_corridor
@@ -37,15 +37,16 @@ asserted; the lead remains tier 0.
 **Lead, tier 0 (author-recorded).** Rungs per clause: the construction, the
 pd-verification lemma, the `DIV*` and entropy legs, the polynomial-height
 ceiling, the appearance-stabilization lemma, the cap consequence, and the
-full-shift ceiling (`w_FS`) are *candidate proofs awaiting independent
-adversarial audit*. The finite tables are *computational evidence* at exactly
-their stated ranges. The literature pass is a *partial result*: novelty is
-owed, not asserted. A first-cycle independent non-author adversarial
-pass returned refuted-as-stated on this lead's artifact surfaces with
-the mathematical constructions and named analytic conclusions surviving
-by name; the adjudicated artifact repairs are live in `evidence/`, and
-the disposition with its retained verifier legs is recorded at
-[verification_record.md](verification_record.md).
+full-shift ceiling (`w_FS`) are *candidate proofs*. The finite tables are
+*computational evidence* at exactly their stated ranges. The literature pass
+is a *partial result*: novelty is owed, not asserted. An independent
+non-author adversarial pass returned refuted-as-stated on this lead's
+artifact surfaces, with the mathematical constructions and named analytic
+conclusions surviving by name; the adjudicated artifact repairs are live in
+`evidence/`, and the disposition with its retained verifier legs is
+recorded at [verification_record.md](verification_record.md). That pass
+promotes nothing: the fresh whole-package pass its verdict requires is
+owed.
 
 Conventions are `positional_height_complexity_fence`'s and
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s: `λ = log₂(3/2)`,
@@ -296,7 +297,8 @@ appearance, and height can thin the full-exponential stratum.
 
 ## The ceiling: a full-shift-language word in `DIV* ∩ H1`
 
-> **Claim (candidate proof awaiting independent adversarial audit).** There
+> **Claim (candidate proof; its core survived the independent pass, and the
+> fresh whole-package pass is owed).** There
 > is an explicit word `w_FS ∈ DIV* ∩ H1` (strong, non-vacuous reading) whose
 > factor language is the full shift:
 > ```
@@ -384,7 +386,7 @@ consequences are analytic.
   anchor D3 checks, and the φ-injection yields exactly `2^q` distinct
   length-`3q` factors for `q = 1..9`. Run: `python3 evidence/main.py
   <outdir>`. Prints `PASS word_length=164124 blocks=1023 pd_positions=66318
-  anchor_D3=1022` and `CHECKS=12 FAILURES=0`. *Caution for any later reader:*
+  anchor_D3=1022` and `CHECKS=12 FAILURES=0`. *Caution:*
   its report JSON books a `mutation_controls` field counting two checks, and
   neither is a mutation control — one computes a counterfactual inequality on
   a discarded mutant word, the other asserts `2 ≠ 1`. Do not cite that field;

@@ -82,7 +82,7 @@ status: proved
 tier: 0
 depends_on: [L379, L577, L29]
 created: 2026-07-29T17:35:00Z
-updated: 2026-10-07T21:33:44Z
+updated: 2026-10-08T01:49:54Z
 ---
 
 # theory/g1_tower/L580_bounded_bank_sunit_exclusion
@@ -221,12 +221,12 @@ card is not the text that pass read, and no review of the current statement is
 retained. The card read tier 1 on the description of that pass alone.
 
 **Novelty flag (DISCHARGED — both halves of the literature pass of record
-landed: fidelity licensed as printed on all five seams; the
-divergent-side sweep found none of the three objects in print).** S-unit
+landed: fidelity licensed as printed on all five seams; none of the
+three divergent-side objects is known in print).** S-unit
 and Baker-type finiteness applied to 3x+1 structures is classical on the
 cycle side (Steiner; Simons–de Weger — cited on L328's page; Hercher's
 current champion tables per the cycle-lineage lead). On the divergent
-side the sweep of record found no printed statement of (i) the
+side no printed statement is known of (i) the
 anchor-hop four-term S-unit application, (ii) the endpoint-only bridge
 sums, or (iii) the bounded-endpoint exclusion — with three NAMED
 CONTACTS any novelty language must carry: the **Rozier–Terracol
@@ -237,7 +237,7 @@ results in our currency), **Kontorovich–Miller 2005** (Acta Arith. 120
 `log_B 2` for a measure-side Benford limit; no orbit quantity priced),
 and **Simons 2022** (arXiv 2205.10582, preprint — Baker applied to
 cycles only). This card claims corpus-internal novelty of the ASSEMBLY
-only, stated against those contacts; the sweep's report of record is
+only, stated against those contacts; the literature report of record is
 [[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/cycle_lineage_prior_pass/_index|cycle_lineage_prior_pass]].
 
 ## Roadmap

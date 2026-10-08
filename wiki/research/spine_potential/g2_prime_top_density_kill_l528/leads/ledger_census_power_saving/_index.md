@@ -12,9 +12,9 @@ desc: |
 tags: []
 sources: []
 research_state: blocked
-review_status: needs_update
+review_status: reviewed
 created: 2026-07-31T22:19:49Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-08T01:54:19Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/ledger_census_power_saving
@@ -270,10 +270,13 @@ the evidence driver's floored-exponent variant crosses at 5561).
 
 **Consequences.**
 
-- L565's five-clause financing schema is **retired as a route to its own
-  conclusion** on divergent-orbit ground. (Its clause apparatus remains a
+- L565's five-clause financing schema would be **retired as a route to its
+  own conclusion** on divergent-orbit ground. (Its clause apparatus remains a
   statement about window classes; what changes is that its target no longer
-  needs financing.)
+  needs financing.) The retirement rides
+  [[theory/g2_divergence/div/L651_ks_ledger_power_saving/_index|L651]]'s chain:
+  it is not of record until L651's conservative restatement survives a fresh
+  adversarial audit, as the grading note on L565's page states.
 - FLOOR follows as a corollary through L343(c) + L330(a) — an independent route
   to L683's boxed statement from the same source bound.
 - Any carry-flatness / DECAY pose must now name a payoff **other than** the
@@ -281,13 +284,18 @@ the evidence driver's floored-exponent variant crosses at 5561).
 - Still untouched: H2, the CARRY face, the `c = 2` flagship, L528. The corner
   `NT ∧ H2 ∧ convergent ledger` stands. **No kill language.**
 
-**Evidence:** `evidence/ks_ledger_discharge.py` (exact `Fraction` arithmetic;
-closed-form self-check against `2r/(1-r)^3` and a 400-term brute force; the
-absolute bounds at both exponents; the polynomial moments; the FLOOR-admissible
-negative control).
+**Evidence:** `evidence/ks_ledger_discharge.py` (the closed-form tail in exact
+`Fraction` arithmetic, reported as floats; closed-form self-check against
+`2r/(1-r)^3` and a 400-term brute force; the absolute bounds at `199/200` and
+at the tail ratio `277/278`; the polynomial moments, summed in floats; the
+FLOOR-admissible negative control). The driver prints its verdicts and exits 0
+without asserting them, and `evidence/ledger_census.py` likewise prints its
+verdict booleans and exits 0 whatever they read; fail-loud repairs of both
+gates are owed, as L651's outstanding-verification section states.
 
-**Open filing question:** this discharges a named conditional target of a
-live tier-0 row, so it may warrant its own claim row. No id is minted here.
+**Filing.** The KS-LEDGER bound is filed as
+[[theory/g2_divergence/div/L651_ks_ledger_power_saving/_index|L651]] (tier 0),
+which consumes this lead's census at the conservative exponent below.
 
 **Ruling of record from independent verification — read before consuming
 the sharp exponent.** The sharp-vs-conservative question is
@@ -298,5 +306,7 @@ statement transfers to the source theorem, so
 this census only at the source-custody-safe exponent `139/140` (its
 displayed constant recomputed at that exponent; the tail majorant
 `277/278` re-certifies at `q = 140`). The sharp presentation above
-stands as candidate material at its stated rung; its evidence-gate
-repairs are named in L651's open item.
+stands as candidate material at its stated rung. The tail ratio `277/278`
+serves both exponents (`2^{-1/140} ≤ 2^{-1/139} ≤ 277/278`), so the absolute
+bound `3.43e8` stands at `139/140`; L651 records it as `343000000`. The
+evidence-gate repairs are named in L651's outstanding-verification section.

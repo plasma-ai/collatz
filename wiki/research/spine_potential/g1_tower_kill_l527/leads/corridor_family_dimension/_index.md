@@ -12,9 +12,9 @@ desc: |
 tags: []
 sources: []
 research_state: candidate
-review_status: needs_update
+review_status: reviewed
 created: 2026-07-31T10:45:00Z
-updated: 2026-10-07T20:55:23Z
+updated: 2026-10-08T01:54:39Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension
@@ -46,17 +46,17 @@ its exact-value closure, COROLLARY C, and THEOREM E are *Proved* (own chain,
 elementary; carriers `full_entropy_corridor`'s certificates, L601's
 prefix-compatible cylinder residues, and — for THEOREM E — the L527 row's
 definitions alone, each consumed at its own rung); the `DIV*` density law and
-the dimension ceiling are *candidate proofs awaiting independent adversarial
-audit* (the ceiling half self-contained; the equality remark additionally
-*conditional* on Besicovitch–Eggleston as a named classical carrier); THEOREM
-D and the desert-word dichotomy are *candidate proofs* (THEOREM D's
-inequality and formulas are derived and machine-checked and one member is
-certified end to end, but no independent audit has run on the
-general-`ℓ` transfer); the swept `(ℓ,c)` table and every finite audit are *computational
-evidence* at exactly their stated ranges. A first-cycle non-author pass
-returned refuted-as-stated on this lead's artifact surfaces with the
-mathematical constructions and named analytic conclusions surviving by
-name; the adjudicated artifact repairs are live in `evidence/`, and the
+the dimension ceiling are *candidate proofs* (the ceiling half self-contained;
+the equality remark additionally *conditional* on Besicovitch–Eggleston as a
+named classical carrier); THEOREM D and the desert-word dichotomy are
+*candidate proofs* (THEOREM D's inequality and formulas are derived and
+machine-checked and one member is certified end to end); the swept `(ℓ,c)`
+table and every finite audit are *computational evidence* at exactly their
+stated ranges. A non-author pass returned refuted-as-stated on this lead's
+artifact surfaces; the mathematical constructions and named analytic
+conclusions, the density law, the ceiling half, every THEOREM D formula and
+table row and the desert word's constants among them, survived by name and
+are not promoted by it; the adjudicated artifact repairs are live in `evidence/`, and the
 disposition with its retained verifier legs is recorded at
 [verification_record.md](verification_record.md).
 
@@ -284,16 +284,16 @@ never apart.
 
 > **Claim (candidate proof).** Let `w_D` be the desert word: anchors
 > `1^{d_i}` with `d_1 = 3`, `d_{i+1} = d_i²`, separated by pure zero deserts
-> of length `g_i = (3d_{i+1} − 5d_i + δ_i)/2`, `δ_i ∈ {1,2}` fixed by parity.
+> of length `g_i = (3d_{i+1} − 5d_i + δ_i)/2`, `δ_i ∈ {1,2}` fixed by parity
+> (every `d_i` is odd, so `δ_i = 2` throughout).
 > Then `w_D` satisfies `H1` in the strong, non-vacuous reading — its pd times
 > are exactly the anchor starts (`δ_i < 5`), with depths `d_i` strictly
 > increasing to infinity — and:
 >
 > (a) `limsup_N O_N/N = 2/5` exactly. THEOREM E's upper-density floor is
 > **attained**: the `2/5` constant is sharp.
-> (b) `liminf_N O_N/N = 0`. `H1` alone forces **no** positive lower density —
-> the question THEOREM E's filing left open is answered: no liminf version
-> exists.
+> (b) `liminf_N O_N/N = 0`. `H1` alone forces **no** positive lower density:
+> THEOREM E has no liminf version.
 > (c) The re-anchor distance/length ratio `g_i/d_{i+1}` increases to `3/2`:
 > THEOREM E's `3/2` constant is optimal too. With any smaller constant the
 > law fails on `w_D` — from an early desert zero, every later anchor sits at

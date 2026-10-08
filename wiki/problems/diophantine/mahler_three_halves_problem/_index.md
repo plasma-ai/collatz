@@ -11,16 +11,16 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-07T19:45:44Z
+updated: 2026-10-08T02:00:39Z
 ---
 
 # Mahler's 3/2 problem: do Z-numbers exist?
 
 [[problems/diophantine/_index|..]]
 
-[[problems/diophantine/mahler_three_halves_problem/claims/_index|claims/]]: The results claimed from outside the project about Mahler's 3/2 problem, one
-page per claimant's result: Mahler's own eventual bound (24) on the number
-of Z-numbers, a partial claim on an open problem.
+[[problems/diophantine/mahler_three_halves_problem/claims/_index|claims/]]: The 1 claim page of Mahler's 3/2 problem, for the one result claimed from
+outside the project: Mahler's own eventual bound (24) on the number of
+Z-numbers, a partial claim on an open problem.
 
 ***
 

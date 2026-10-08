@@ -12,9 +12,9 @@ desc: |
 tags: []
 sources: []
 research_state: candidate
-review_status: needs_update
+review_status: reviewed
 created: 2026-07-30T04:25:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-08T01:55:27Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break
@@ -31,14 +31,16 @@ of the report-only data is the independent verifier's legs.
 
 ***
 
-**Independent corroboration (recorded after the research
-consolidation merged).** The consolidation's transport-window
-induction and conductor-step material independently reproduce this
-dossier's anchor phases (delta = -27 / -84), sign-prime rules, and
-0-hit membership walls on its own harnesses — two disjoint
-implementations agreeing on the break's exact seams (see
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/_index|ladder_step_closure]]'s
-closed-form transport, which carries the shared identity layer).
+**Independent corroboration.** The
+[[research/g2_divergence/coset_minimum_reduction_l419/routes/transport_window_induction/_index|transport_window_induction]]
+route and the closed-form transport-shift law of
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/_index|ladder_step_closure]],
+which carries the shared identity layer, reproduce this dossier's anchor
+phases on their own harnesses: the offset drifts 27 and 84 at the two
+anchor-perfect pairs (the measured shifts δ = −27 / −84 below), the
+β = 0 shifts 1686, 1001113 and 1146192361748037144726 of the
+single-shift law, and the transported-sign rules. The 0-hit membership
+walls are cited there from this dossier, not reproduced.
 
 **Status: open.** What a fixed-window rung-to-rung transfer of
 [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s windowed
@@ -65,17 +67,22 @@ surviving on structurally disjoint legs: the three refutations, both
 circularity identities and the pinned cocycle, the zero-hit membership
 censuses and single-shift laws, the anchor-perfect lifts, the guarded
 fragment with its four μ-rows, the 14-cell scalar data, the twin seam,
-and the alternate-ladder robustness. Three defects were found; the
-present formulation repairs them in place: the onset-within-one clause
+and the alternate-ladder robustness. Three defects were found, and
+the text below carries a repair for each: the onset-within-one clause
 is narrowed to the bit-length surrogate its battery actually prints,
 with the two counterexample cells recorded below as the narrowing
 witness; the CIRC-2 consequence sentence is reworded to the equivalence
 the identity proves, not an impossibility; and the two author evidence
 legs with no failing input (`window_census.py`, and all but the R2 rows
 of `adversarial.py`) are relabeled as printed reports here and on the
-evidence index — their assertion-bearing reproduction is the verifier's
-independent legs. No surviving formula changes. The lead remains
-author-recorded.
+evidence index. The verifier's independent legs reproduced those
+quantities with assertions, but the legs are not retained in this tree, so
+the report-only quantities rest on the printed reports and the retained
+report's per-result verdicts. No surviving formula changes. The
+arithmetic consumes no claim premise; identifying these residues with the
+route's actual transported carries leans on the tier-0
+ladder_step_closure identity, so that reading carries tier-0 standing.
+The lead remains author-recorded.
 
 **The objects (L568's pinned statement form; b = 0, ⟨2⟩-side).** Along
 the transport spine `(3,2), (5,3), (8,5), (19,12), (27,17), (46,29),
@@ -221,7 +228,7 @@ exhibited as the sole obstruction at some pair:
   reaches only the guarded fragment, never the pinned-window minimum: a
   stepping stone, not a door-opener.
 
-**The twin seam (new here).** At the sign-blind spine conductor
+**The twin seam.** At the sign-blind spine conductor
 `D = 1738366812781` (`−1 ∈ ⟨2⟩`, shift = half the order,
 18107527734), the plus and twin FULL cosets coincide after the shift,
 but the fixed anchored window minima differ: 10214057 vs 19344295 —

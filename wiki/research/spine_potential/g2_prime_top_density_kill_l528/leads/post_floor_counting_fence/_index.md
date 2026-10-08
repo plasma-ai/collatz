@@ -12,9 +12,9 @@ desc: |
 tags: []
 sources: []
 research_state: candidate
-review_status: needs_update
+review_status: reviewed
 created: 2026-07-30T11:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-08T01:55:21Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_counting_fence
@@ -105,9 +105,9 @@ The depth-1 anchor slots are freely placeable subject only to a density
 cap keeping A growing, so there are 2^{Omega(N)} fence words of length
 N — the fixed-length {P,Q} sub-family below carries this as a
 certificate (2^q uniquely decodable codes of length 25q). Six
-deterministic pseudo-random schedules also satisfied the whole
-post-FLOOR conjunction during authoring, but no committed leg runs
-them; the entropy core rests on the certificate, not on them. The
+deterministic pseudo-random schedules are reported to satisfy the
+whole post-FLOOR conjunction, but no committed leg runs them; the
+entropy core rests on the certificate, not on them. The
 fence is not one lucky word, so
 "measure-zero artifact of a periodic construction" does not retire it.
 Behind it sits the Terras parity-vector bijection (residues mod 2^N to
@@ -188,11 +188,13 @@ Applied to this page's own positive-entropy witness sets, that law:
   j-fold repetition past that index at an S-bit start is provably
   orbit-unrealizable (both horns: divergent by the crossover;
   bounded by cycle subcriticality against supercritical rotations,
-  3^16 > 2^25). Repetitions placed late enough are all affordable:
-  the member c below carries P-runs 4, 5, 6, … at quadratically
-  growing start positions, every one inside the law — an unqualified
-  unbounded-repetition kill would contradict it (see the
-  verification record).
+  3^16 > 2^25). Repetitions placed late enough are affordable: the
+  member c below carries P-runs 4, 5, 6, … at quadratically growing
+  start positions, and a run P^g demands 25(g−1) bits against a
+  clock supply of more than 19/53 bits per macroletter over
+  quadratically many earlier macroletters, so one seed of bounded
+  size affords every run power — an unqualified unbounded-repetition
+  kill would contradict it (see the verification record).
 - **is saturated on the witnesses' own least cylinder
   representatives** — at 40 repetitions the actual valuation
   v_2(x_25 − x_0) = 976 against a demand of 975, a one-bit margin at
@@ -204,12 +206,14 @@ Applied to this page's own positive-entropy witness sets, that law:
   minimum over codes runs at ~0.96 — a minimum-over-codes height
   number must never be read as the family's height law.
 - **leaves an early-square SIEVE fraction of ~0.55% — a sieve count,
-  never a law-survivor rate** — and the law-affordable set is
-  INFINITE by explicit construction: the word c on
+  never a law-survivor rate** — and no infinite law-affordable member
+  is established: the word c on
   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/repetition_length_rigidity/_index|repetition_length_rigidity]]
-  is an explicit infinite early-square survivor whose entire
-  repetition inventory the law affords at any seed ≥ 906 bits. The
-  early-square SIEVE is the reach of the early-square kill lemma, not
+  is a candidate whose 100,275-letter prefix has no early square of
+  period > 25 and whose maximal periodic stretches there the law
+  affords at a 906-bit seed (finite census, computational evidence);
+  its infinite early-square survival and infinite affordability are
+  open on that page. The early-square SIEVE is the reach of the early-square kill lemma, not
   of the law: the survivor tree also contains law-dead branches
   (every P-padded tail), so sieve-survivorship must never be read as
   law-affordability — and no law-affordable fraction or entropy rate
@@ -274,7 +278,7 @@ repaired to the surviving core. Defects found:
   dynamic programming over all 2^24 codes proves 48 is the exact
   maximum at that horizon;
 - "kills every witness code with unbounded repetitions" contradicted
-  this page's own law-affordable member c, whose P-runs are unbounded
+  this page's own member c, whose unbounded P-runs are each affordable
   — the demand is anchored at the repetition's start value, and the
   kill sentence is re-scoped above accordingly;
 - the ~0.55% figure counted early-square sieve survivors while
@@ -284,22 +288,20 @@ repaired to the surviving core. Defects found:
 - the committed fence evidence passes regardless of its own driver
   verdict — reconciled below.
 
-**Evidence reconciliation.** Every committed `output/*.json` records
-`countermodel_exists: false` and every direct `word_fence.py` run
+**Evidence reconciliation.** Every `output/*.json` the driver writes
+records `countermodel_exists: false` and every direct `word_fence.py` run
 prints `NO_COUNTERMODEL_IN_THIS_FAMILY`, while `main.py` prints
 `POST_FLOOR_COUNTING_FENCE_PASS`. The driver's countermodel Boolean is
 hard-coded to a visit maximum ≤ 4, which the m = 3 witness rows
 (maxima 74 and 75) never meet, and the aggregate wrapper never reads
 that field — it gates only the flatness of the visit maxima across
-the quadrupling horizons. So the committed artifacts' own verdict
-field denies the witness this page files, the wrapper's pass marker
+the quadrupling horizons. So the driver's own verdict field denies the witness this page files, the wrapper's pass marker
 does not test it, and the leg has no failing input for the advertised
 witness claim. The mathematical clauses are unaffected: the periodic
 witness has the direct uniform bound V_j ≤ 77 (at most 11 period
 indices per dyadic bin at each of the seven odd offsets), independent
-of any horizon, and the verifier's reruns matched the committed JSON
-byte for byte — the defect is in what the leg tests, not stale
-output.
+of any horizon, and reruns reproduce the driver's output exactly —
+the defect is in what the leg tests, not in its output.
 
 Survives: the five-clause periodic word theorem (with the direct
 uniform occupancy bound); the forced-package majorants at tier-0 lead

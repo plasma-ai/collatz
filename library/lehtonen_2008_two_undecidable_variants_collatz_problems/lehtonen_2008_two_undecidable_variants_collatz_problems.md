@@ -1,6 +1,6 @@
 NoteTwo undecidable variants of Collatz's problemsEero Lehtonen\*Department of Mathematics, University of Turku, FI-20014 Turku, FinlandARTICLE INFOArticle history:Received 21 September 2007Received in revised form 5 August 2008Accepted 25 August 2008Communicated by F. CuckerKeywords:Collatz's conjectureCollatz's original problemUndecidabilityABSTRACTThe paper introduces a simple way to show that certain iterative, number theoretic problems are undecidable. As applications, variants of the Collatz's conjecture and the so-called Collatz's original problem are shown to be undecidable.
 
-© 2008 Elsevier B.V. All rights reserved.1. IntroductionIn 1930s a German mathematician, Lothar Collatz, posed his famous conjecture known as the  $3n + 1$  conjecture [2]. It states that if the function
+1. IntroductionIn 1930s a German mathematician, Lothar Collatz, posed his famous conjecture known as the  $3n + 1$  conjecture [2]. It states that if the function
 
 $$C(n) = \begin{cases} 3n + 1, & \text{if } n \text{ is odd} \\ n/2, & \text{if } n \text{ is even} \end{cases}$$
 

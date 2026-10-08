@@ -10,9 +10,9 @@ desc: |
 tags: []
 sources: []
 research_state: candidate
-review_status: needs_update
+review_status: reviewed
 created: 2026-07-30T13:27:09Z
-updated: 2026-10-07T20:36:25Z
+updated: 2026-10-08T01:52:16Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif
@@ -32,23 +32,24 @@ with a three-mutation scratch-copy audit.
 **Status: open; tier 0 throughout.** The mathematics below is classical;
 what is recorded here is its consequence for this corpus's tape route.
 
-## Independent verifier ruling, folded in
+## Independent verification
 
-This repair folds the independent verifier ruling frozen on
-2026-07-30T13:55:32Z (report of 2026-07-30T17:16:25Z); the retained
-verifier leg and its candidate record are preserved at `evidence/verify/`.
-The audit independently reconstructed the periodic formulas and the
-structured-weld consequence rather than trusting the package's evidence
-output; it ran isolated from the author, received no messages, and read
-committed-byte archives. It preserved (1)--(3), the eventual-periodic
-TIF* theorem, and the aperiodicity of every TIF* counterexample. It refuted
-the advertised exact-rational disjointness: only eventual periodicity
-implies rationality here, while the reverse implication is the open
-Periodicity Conjecture. The exact witness below also directly refutes bare
-disjointness. This section records a candidate repair only, not a tier
-promotion. Parts (1)--(2) are self-contained. Part (3) is proved directly
-below; L601 names the same digit criterion but is not a premise, and its
-tier-0 status therefore carries no dependency load.
+An independent verifier ruling (frozen 2026-07-30T13:55:32Z, report of
+2026-07-30T17:16:25Z) reconstructed the periodic formulas and the
+structured-weld consequence independently rather than trusting the
+package's evidence output; it ran isolated from the author, received no
+messages, and read committed-byte archives. It preserved (1)--(3), the
+eventual-periodic TIF* theorem, and the aperiodicity of every TIF*
+counterexample. It refuted an advertised exact-rational disjointness: only
+eventual periodicity implies rationality here, while the reverse
+implication is the open Periodicity Conjecture. The exact witness below
+also directly refutes bare disjointness. The record at `evidence/verify/`
+is a candidate refutation-failed verdict on the repaired package, the
+`-19/11` witness and the conditional consequence included; it is
+recorded at tier 0 and promotes nothing. Parts (1)--(2) are
+self-contained. Part (3) is proved directly below; L601 names the same
+digit criterion but is not a premise, and its tier-0 status therefore
+carries no dependency load.
 
 ## Statement
 
@@ -97,7 +98,7 @@ parity words have rational tapes, but the converse is not available: for
 the parity-vector conjugacy it is precisely the still-open
 Bernstein--Lagarias Periodicity Conjecture (the reverse implication in
 [[research/spine_potential/g1_tower_kill_l527/leads/phi_conjugacy_dictionary/_index|the conjugacy dictionary]]).
-Thus the previous claimed equivalence and route closure do not follow.
+Thus no exact-rational equivalence follows, and the route is not closed.
 
 Bare disjointness is false even before that open bridge is considered.
 For the purely periodic word with period `1110`,
@@ -157,12 +158,14 @@ claim.
 `evidence/main.py` runs `periodic_tif.py` and `consequence_check.py`
 beside it (8 exit-determining
 checks: the periodic-point formula as an exact 2-adic identity at depths
-through 80 bits, `DIV* ⟺ 3^k > 2^p` on six periodic words, `ν < 0` with a
-nonzero bit in every high band checked, the eventually-periodic formula
-against the raw residue in 24 prefix cases, and the bridge lead's gcd-23
-witness word confirmed **outside** the `DIV*` class —
-`P_N(1+S_N) = 0.0098`, flat), the one-way implication truth table, and
-the exact `1110` overlap witness. `evidence/mutation_audit.py` plants a
+through 60 bits, `DIV*` growth on six periodic words, all six in the
+regime `3^k > 2^p`, `ν < 0` with a nonzero bit in the high band
+`[250, 300)`, the eventually-periodic formula against the raw residue in
+24 prefix cases at depths through 80 bits, and the bridge lead's gcd-23
+witness word, with `3^k < 2^p`, confirmed **outside** the `DIV*` class —
+`P_N(1+S_N) = 0.0098`, flat — the only subcritical word measured), the
+one-way implication truth table, and the exact `1110` overlap witness.
+The measured words illustrate (1); the proof above carries it. `evidence/mutation_audit.py` plants a
 wrong-sign conductor, reverses the implication, and corrupts `C_p` on
 scratch copies; each must exit nonzero at its named check.
 

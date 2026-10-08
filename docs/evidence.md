@@ -160,7 +160,7 @@ checks. Use the shared `Checker` and `evidence_parser` described in [[tools]]. A
 success banner without successful checks warrants nothing.
 
 `collatz evidence` finds every `main.py` under an `evidence/` folder of the
-mathematics root or the library, plus programs declared `# evidence: entry`, and
+mathematics wiki or the library, plus programs declared `# evidence: entry`, and
 runs them in its reports, which gate nothing; [[tools]] "Evidence command
 contract" states the runner's rules. An entry point may carry one `# evidence:`
 line among its leading comments, after any shebang and before the docstring:

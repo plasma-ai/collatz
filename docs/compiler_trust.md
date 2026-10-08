@@ -253,17 +253,22 @@ under its own rule.
 ## Toolchain changes and removal
 
 A toolchain or Mathlib pin change re-mints the axioms, whose names and counts
-may change; the audit re-evaluates them and `--emit` rewrites the rows. The pin
-files are build inputs under `lean/`, and a pin change ends the carry-forward: a
-tier-2 warrant bound to the earlier tree takes a fresh non-author clean gate of
-the new one, since the carry-forward rule's mechanical check stops at the
-Mathlib boundary; this is the remedy [[verification]] "Exact subjects and
-durable evidence" names for a pin change, and when the pin change also moves the
-claim's row the change-in-meaning remedy, re-grading, applies as well. No replay
-record, receipt, invalidation rule or `standing: stale` semantics attaches to a
-compiler-assumed proof: the gate is the replay, and a false evaluation fails it.
-A kernel-only proof of the same declaration removes the assumption by dropping
-the key and the compiler sentence in the commit that lands it.
+may change; the audit re-evaluates them and `--emit` rewrites the rows. The
+validated-tree receipt is a gate convenience and never an acceptance record; a
+tier-2 warrant is bound to the Lean tree that its dated non-author clean gate
+checked and carries forward over later changes to the Lean build inputs while
+the ordinary gate passes and the claim's statement is unchanged in meaning
+(`docs/verification.md`). The pin files are build inputs under `lean/`, and a
+pin change ends the carry-forward: a tier-2 warrant bound to the earlier tree
+takes a fresh non-author clean gate of the new one, since the carry-forward
+rule's mechanical check stops at the Mathlib boundary; this is the remedy
+[[verification]] "Exact subjects and durable evidence" names for a pin change,
+and when the pin change also moves the claim's row the change-in-meaning remedy,
+re-grading, applies as well. No replay record, receipt, invalidation rule or
+`standing: stale` semantics attaches to a compiler-assumed proof: the gate is
+the replay, and a false evaluation fails it. A kernel-only proof of the same
+declaration removes the assumption by dropping the key and the compiler sentence
+in the commit that lands it.
 
 ## A candidate consumer
 

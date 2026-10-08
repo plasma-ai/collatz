@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T22:45:00Z
-updated: 2026-10-07T21:35:31Z
+updated: 2026-10-08T01:49:22Z
 ---
 
 # The universal crossing-collision law
@@ -308,9 +308,9 @@ pages owe, and every N keeps its rung. Verbatim findings:
   unfound is its instance on actual crossing conductors.
 
 Citation consequence: any novelty prose on the adjacent-sourced results
-names the sources above; the remaining novelty surfaces are unaffected by
-this pass (its NOT-FOUND verdicts aim, and do not discharge, the audit). The
-full current primary-source audit remains the open act.
+names the sources above; the remaining novelty surfaces are unaffected (the
+NOT-FOUND verdicts above aim, and do not discharge, the audit). The full
+current primary-source audit remains the open act.
 
 ## Evidence
 

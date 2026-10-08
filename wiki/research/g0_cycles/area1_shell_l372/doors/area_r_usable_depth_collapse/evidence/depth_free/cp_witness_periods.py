@@ -2,7 +2,7 @@
 """Clause CP as a witness-period condition.
 
 The determinant modulus H_d = gcd(2^d - 1, 3^d - 1) decides cross-conductor
-coprimality (identity (9) of the attack's demand-set draft, verified this pass).
+coprimality (identity (9) of the attack's demand-set draft, proved there).
 Here CP is reduced further, to an explicit divisibility condition on the
 INTERMEDIATE CONTINUANTS of the continued fraction:
 

@@ -12,9 +12,9 @@ desc: |
 tags: []
 sources: []
 research_state: candidate
-review_status: needs_update
+review_status: reviewed
 created: 2026-07-30T23:21:17Z
-updated: 2026-10-07T20:49:06Z
+updated: 2026-10-08T01:55:21Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport
@@ -155,11 +155,12 @@ a bijection of the residues since `A` is odd. A `1`-letter sends `δ` to
 `(3δ−1)/2` when the endpoint's high residue lift is taken and to
 `(3A + 3δ − 1)/2 ≥ 3` when the low one is; hence `δ = 1` at the end of a
 one-run forces `δ = 1` at its start. (ii) The endpoint at the end of a one-run
-of length `d` satisfies `a ≡ −1 (mod 3^d)` — this is
+of length `d` satisfies `a ≡ −1 (mod 3^d)`, by the cylinder
+computation `C_{s+d} = 3^d C_s + 2^s(3^d − 2^d)` and
+`2^{−d}(3^d − 2^d) ≡ −1 (mod 3^d)`, which uses only the `d` one-letters.
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](D)'s block-exit law
-read on the least-residue orbit, cited and not re-proved; the cylinder
-computation `C_{s+d} = 3^d C_s + 2^s(3^d − 2^d)`,
-`2^{−d}(3^d − 2^d) ≡ −1 (mod 3^d)` is the same fact in tape coordinates.
+is the same congruence at an exact-depth anchor; it is not cited here,
+since the least-residue orbit can fail its exact-depth hypothesis (Lemma 2).
 (iii) `a^a_N = P^a_N` is `δ = 1` at tape time `n_N + d_N` (Lemma 2), hence
 `δ = 1` at `n_N`, i.e. `a_{n_N} ≡ −1 (mod 3^{D_N})`. Running the zero-run of
 length `g_{N−1}` backwards by (i) gives
@@ -190,9 +191,9 @@ exactly as Theorem 4 predicts.
 > of `(r_N)`"). The other two marginal items of (C) — the hypotheses weakened
 > to `B` alone, and the frontier rate — are untouched.
 
-*Ownership.* L528's ladder is L528's own page. Corollary 5 is recorded here
-for that page to take up; the re-scoping of (C) belongs on that page, and no
-edit to it is made from here.
+*Ownership.* L528's ladder is L528's own page. `band_to_digit_transfer`
+carries Corollary 5 as a cross-cite on its (C), with the scope fence; the
+re-scoping of (C) belongs on that page.
 
 ## 3. The digit formula the endpoint carries
 

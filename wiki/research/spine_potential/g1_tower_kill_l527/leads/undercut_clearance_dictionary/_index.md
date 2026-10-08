@@ -12,9 +12,9 @@ desc: |
 tags: []
 sources: []
 research_state: candidate
-review_status: needs_update
+review_status: reviewed
 created: 2026-07-30T12:56:59Z
-updated: 2026-10-07T20:47:13Z
+updated: 2026-10-08T01:54:19Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/undercut_clearance_dictionary
@@ -36,11 +36,12 @@ print.
 **Status: open (tier 0, author-recorded throughout). No tier is asserted.
 Blocks (A), (B), (D) are exact identities or reformulations given the
 stated hypotheses; (C) consumes divergence exactly once, through L683;
-the pd-block chain dictionary carries a verifier-filed, ungraded refuted-as-stated record under evidence/verify/ (clauses (i)-(v) survived; the tally and clause (D) repairs are owed).** Clause (D)'s
+the page carries a verifier-filed, ungraded refuted-as-stated record under evidence/verify/ (blocks (A)-(D) and pd-chain clauses (i)-(v) survived; the pd-chain mutation-tally repair is owed).** Clause (D)'s
 SIGN TRAP paragraph makes no tightness claim for `δ_13` at
 `x_{r_t} = 13, J_t = 1`, a tuple that record found impossible on the
-`Q_t > 0` terrain; the `δ_13` bound itself stands, and the
-mutation-tally repair to the evidence remains owed.
+`Q_t > 0` terrain; the `δ_13` bound itself stands. The pd-chain check
+prints its four mutation-control tallies but does not assert them, so
+the firing counts quoted below are reported, not enforced.
 
 ## The statement (tier 0, author-recorded)
 
@@ -130,7 +131,7 @@ given the stated hypotheses; (C) consumes divergence exactly once,
 through L683. The `h ≥ 2`, `x_p ≥ 13`, `K ≥ p+h−1` hypotheses are L332's
 and are never dropped.
 
-## The pd-block chain dictionary (candidate proof; verifier-filed ungraded record under evidence/verify/, repairs owed)
+## The pd-block chain dictionary (candidate proof; verifier-filed ungraded record under evidence/verify/, tally repair owed)
 
 Extended vocabulary (L577's, carried verbatim): positive
 shortcut-`T` orbit; `a_k = v2(x_k+1)`; `B_k = 3a_k − 2k`; pd at `k` iff
@@ -265,13 +266,13 @@ the fence and the eventually-always quantifier verbatim.
   `Σκ < ∞`.
 - L577 (tier 1): clauses (A), (B), (C), (E), (F). The row survived an
   independent verification pass, and each used clause is additionally
-  re-derived from the run law inside the proof, so the tier-0 exposure
-  is nominal.
+  re-derived from the run law inside the proof, so the dependence is
+  nominal.
 - L578 (tier 0), L579 (tier 1): their cards' earlier
   independent verification pass returned refuted-as-stated on
   evidence/card-surface defects, with the underlying mathematics
   surviving its route; no report or grade of a review of the repaired
-  L578 card is retained under its `evidence/verify/`, while the repaired
+  L578 statement is retained anywhere in the tree, while the repaired
   L579 card carries a graded review of 2026-09-18T03:50:30Z under its
   `evidence/verify/`. **This lead carries no load-bearing L578/L579
   dependency, and none may be re-introduced:** the one-hop bank identity
@@ -309,5 +310,7 @@ interpreter and exits 0 only if both print their PASS first lines.
   battery — the block-prefix law, attainment, the J-drop dictionary
   from raw scores independent of attainment's route, the exact bank
   identity, and the per-orbit telescope in exponentiated exact form —
-  plus the staircase probe, with four mutation controls that must fire.
-  Printed first line: `PD-BLOCK CHAIN CHECK PASS`.
+  plus the staircase probe, with four mutation controls whose tallies
+  are printed but not asserted (the owed repair: a control that stops
+  firing does not fail the check). Printed first line:
+  `PD-BLOCK CHAIN CHECK PASS`.

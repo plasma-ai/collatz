@@ -9,7 +9,7 @@ desc: |
   Claims checked; proof not verified; archimedean, no effective scale bound.
 tags: []
 sources: []
-created: 2026-10-06T00:00:00Z
+created: 2026-10-07T00:43:40Z
 updated: 2026-10-07T06:54:40Z
 ---
 

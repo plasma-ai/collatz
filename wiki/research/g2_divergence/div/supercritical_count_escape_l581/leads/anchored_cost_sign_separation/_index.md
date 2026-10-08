@@ -13,9 +13,9 @@ desc: |
 tags: []
 sources: []
 research_state: candidate
-review_status: needs_update
+review_status: reviewed
 created: 2026-07-30T11:35:00Z
-updated: 2026-10-07T22:32:23Z
+updated: 2026-10-08T01:55:27Z
 ---
 
 # research/g2_divergence/div/supercritical_count_escape_l581/leads/anchored_cost_sign_separation
@@ -52,8 +52,9 @@ and the anchored cost Z[a, a+d_a) = the Hamming defect of q_a's bits
 against the word over the descending run. Carriers:
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) (tier 0) for
 the realizer-residue identification,
-[[theory/wall/wallb/d1/L265_run_ledger/_index|L265]] Lemma RL1 (depth-run law),
-L334 Lemma DL-2 with its twin clause, and the elementary index-2
+[[theory/wall/wallb/d1/L265_run_ledger/_index|L265]] Lemma RL1 (depth-run law, tier 0),
+[[theory/wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/_index|L334]]
+Lemma DL-2 (tier 0) with its twin clause, and the elementary index-2
 structure of <3> in (Z/2^d)^*.
 
 ## Statement (the separation)
@@ -129,7 +130,7 @@ this page is repaired to the surviving core. Defects found here:
 - the separation quantified over every late anchor on both lanes
   without a finite-depth hypothesis, and is undefined at the mirror
   fixed point x = 1 (d_a = v_2(0) = +∞), which the census leg
-  silently skips — the hypothesis is now stated;
+  silently skips — the Statement carries the hypothesis;
 - the currency table's unqualified "unbounded" total-budget entry
   omitted the required infinite deep-anchor inventory — re-scoped
   above;

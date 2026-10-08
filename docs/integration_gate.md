@@ -112,7 +112,7 @@ complete repair list.
   (equivalently, `collatz ledger --check` gates the worktree). Drift means a
   generated view was hand-edited or left stale.
 - **C6 gate battery.** Wiki lint runs on every wiki root the delta touches — the
-  mathematics root always, other configured roots whenever they are written —
+  mathematics wiki always, other configured roots whenever they are written —
   and the reference linter and display gate run on the merged candidate.
   Conditional pytest and pre-commit legs follow the path coverage in [[tools]].
   A `lean/` touch is flagged as requiring the complete Lean gate: build, audit,

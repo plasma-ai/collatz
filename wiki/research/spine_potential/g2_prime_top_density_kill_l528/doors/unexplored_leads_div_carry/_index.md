@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T14:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-08T01:49:39Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_div_carry
@@ -339,5 +339,5 @@ are recorded-only measurement data.
 
 **What would change this door.** A pushed entry either dies with
 its kill recorded (the sheaf min-cut entry above already
-carries its fence) or graduates to its own claim. The assessments are
-the sweep's; no deeper standing is asserted.
+carries its fence) or graduates to its own claim. The assessments
+stand as recorded here; no deeper standing is asserted.

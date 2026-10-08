@@ -2,14 +2,13 @@
 name: problems/collatz/no_nontrivial_cycles/claims
 title: Claims on the no-nontrivial-cycles problem
 desc: |
-  The results claimed from outside the project about the no-nontrivial-cycles
-  problem, one page per claimant's result: the exclusion ladder of Simons,
-  Simons and de Weger, and Hercher, every one a partial claim on an open
-  problem.
+  The 3 claim pages of the no-nontrivial-cycles problem, one per claimant's
+  result from outside the project: the exclusion ladder of Simons, Simons and
+  de Weger, and Hercher, every one a partial claim on an open problem.
 tags: []
 sources: []
 created: 2026-10-07T05:20:48Z
-updated: 2026-10-07T05:20:50Z
+updated: 2026-10-08T01:52:38Z
 ---
 
 # Claims on the no-nontrivial-cycles problem

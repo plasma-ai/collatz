@@ -45,6 +45,10 @@ __all__ = [
 ]
 
 
+# a manifest row field left out entirely (not set to null)
+_MISSING = object()
+
+
 @pytest.fixture
 def repo(tmp_path: pathlib.Path) -> pathlib.Path:
     """Build a minimal healthy repository: the mathematics and conventions roots (wiki/ and docs/), current ledger."""
@@ -691,6 +695,12 @@ def test_manifest_surface_joins_coherently_with_claim_status(
             'lean/Manifest.json:1: claim row L1: compiler must be a list of axiom'
             ' records',
         ),
+        # a row without its depends key is malformed, never read as no depends
+        (
+            None,
+            {'compiler': [], 'depends': _MISSING},
+            'lean/Manifest.json:1: claim row L1: depends must be a list of claim ids',
+        ),
     ],
     ids=[
         'compiler-row-with-assumes',
@@ -702,6 +712,7 @@ def test_manifest_surface_joins_coherently_with_claim_status(
         'missing-field-without-assumes',
         'malformed-compiler-list',
         'null-compiler-list',
+        'depends-key-missing',
     ],
 )
 def test_manifest_compiler_axioms_and_the_card_key_require_each_other(
@@ -723,7 +734,10 @@ def test_manifest_compiler_axioms_and_the_card_key_require_each_other(
         lean='Collatz.L1.claim',
     )
     write_views(tmp_path / 'wiki')
-    rows = [] if row is None else [{'id': 'L1', 'depends': [], **row}]
+    fields = {} if row is None else {'id': 'L1', 'depends': [], **row}
+    rows = (
+        [] if row is None else [{k: v for k, v in fields.items() if v is not _MISSING}]
+    )
     write_manifest(tmp_path, ['Collatz.L1.statement', 'Collatz.L1.claim'], *rows)
     # the card and the row agree, or the findings name the card or the manifest
     report = lint_references(tmp_path)

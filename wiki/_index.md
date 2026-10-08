@@ -1,13 +1,13 @@
 ---
 name: wiki
 desc: |
-  The Collatz mathematics: research approaches and precise claims with proofs,
-  refutations, evidence, and explicit verification standing; the sources live
-  in the library beside it.
+  The mathematics wiki of the Collatz corpus: research approaches and precise
+  claims with proofs, refutations, evidence, and explicit verification
+  standing; the sources live in the library beside it.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T04:31:55Z
+updated: 2026-10-08T01:51:36Z
 ---
 
 # wiki

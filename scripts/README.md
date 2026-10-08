@@ -33,5 +33,15 @@ The shared importable API and the gate live in `tools/`, not here. Use the root
 Python project and its repository-local environment:
 
 ```sh
+uv sync --group test --group lint --group type
+uv run --no-sync pre-commit install
+uv run --no-sync wiki config --path wiki
+uv run --no-sync wiki config --path library
+uv run --no-sync wiki config --path docs
+uv run --no-sync wiki config --path campaign/guides
+uv run --no-sync collatz gate
+```
+
+```sh
 uv run --no-sync python scripts/claim_carry_forward.py L315 <bound-revision>
 ```

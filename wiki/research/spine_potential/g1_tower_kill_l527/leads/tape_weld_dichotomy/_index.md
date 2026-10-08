@@ -12,9 +12,9 @@ desc: |
 tags: []
 sources: []
 research_state: candidate
-review_status: needs_update
+review_status: reviewed
 created: 2026-07-30T13:27:09Z
-updated: 2026-10-07T22:36:10Z
+updated: 2026-10-08T01:54:19Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy
@@ -58,7 +58,7 @@ premise. Clause (g) is conditional on L601's named positionality inventory
 and does not treat that tier-0 row as independently warranted.
 
 Two post-report corrections are disclosed. The FLOOR cross-reference inside
-clause (f) postdates the assessed surface(the report never saw that sentence);
+clause (f) postdates the assessed surface (the report never saw that sentence);
 its narrowed restatement below is author judgment, not report authority. And the
 report retained the band-run obstruction within its stated fence, but a later
 transport check found its two sheets interchanged — the import had skipped
@@ -75,7 +75,7 @@ It refuted only the post-`(19,12)` principal-sheet forcing consequence, by the
 exact `(65,41)` certificate recorded below; the candidate package verdict on the
 frozen bytes was `refuted-as-stated`, and its leg is
 `evidence/verify/weld_dichotomy_disjoint.py`. The repair is author-side. A
-further disjoint candidate verdict on the repaired package, was
+further disjoint candidate verdict on the repaired package was
 `refutation-failed`: its leg (`evidence/verify/weldmin_frozen_disjoint.py`)
 reproduced the `(65,41)` repair certificate by direct modular arithmetic, and no
 retained clause failed. Both records are tier 0 and promote nothing.
@@ -114,9 +114,11 @@ invertible — `D` modulo `2^A`. ∎
 
 ## THEOREM (weld dichotomy)
 
-Let `F ⊆ Z/D` be nonempty; in particular
-[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s recursive
-`±3^β D_{j−1}^{−1}⟨2⟩` window family.
+Let `F ⊆ Z/D` be nonempty; in particular the recursive
+`±3^β D_{j−1}^{−1}⟨2⟩` window family of
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s
+superseded statement (its re-scoped card names a recursively specified
+family `C_{k,s}`).
 
 **(a) Freeness.** For every word `w` there is a lift `b ≡ X̂(w) (mod 2^A)`
 with `b mod D ∈ F`. *Proof.* `D` odd makes `2^A` a unit mod `D`, so
@@ -251,7 +253,7 @@ coincide and both match.
 
 ## The band-run kill: L568's missing bound does not yield TIF* family-uniformly
 
-The one candidate route from L568's `(MISSING)` windowed coset-minimum
+The one candidate route from L568's missing windowed coset-minimum
 bound to TIF* through this bridge runs: by (b) the tape `ν(w)` agrees
 with `X̂_j/D_j` on the first `A_j` digits, and Lemma 2 gives the
 periodic-part longest zero-run of that rational as
@@ -305,7 +307,7 @@ the word with `ν mod 2^{19} = 349525` has `X̂ ∈ ⟨2⟩` and band digits
 `10101010101`; the word with `ν mod 2^{19} = 217` has `X̂ ∈ −⟨2⟩` and an
 all-zero band — each observed band agreeing with the orbit(`−X̂`) reading
 and contradicting the orbit(`X̂`) reading. Consequence for the value of
-L568's `(MISSING)` bound: closing it serves its transport consumer (the
+L568's missing bound: closing it serves its transport consumer (the
 drifted-transport reduction on
 [[research/g2_divergence/coset_minimum_reduction_l419/routes/transport_window_induction/_index|transport_window_induction]])
 but does **not** yield TIF* through the bands — the same bound, two
@@ -405,7 +407,7 @@ candidate set it is false at all but finitely many rungs, and
 TIF\*(w) outright. So establishing it on the `DIV* ∧ H1` class would
 prove L527, and failing to establish it costs nothing — the band route
 is a **restatement of L527 in coset language, not a reduction of L527 to
-L568's `(MISSING)` bound**. That is the same disease the growth/analytic
+L568's missing bound**. That is the same disease the growth/analytic
 branch's residual statement carries on the sibling obstruction record
 [[research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument]]
 ("the residual statement is equivalent to L527 itself"): two independent
@@ -492,7 +494,7 @@ the bridge does not see. No “zero yield” consequence is asserted.
   author information only, with the height budget `H < D` as the stated
   reopening condition.
 - `eventually_periodic_tif`: its exact-rational consequence is conditional
-  on the open Periodicity Conjecture half, as that entry now states. This
+  on the open Periodicity Conjecture half, as that entry states. This
   record does not infer disjointness from it.
 - `post_tape_universality` (L600): (f) lands exactly inside L600's
   licensed non-positional class, but the omitted rule shows that the present
@@ -501,8 +503,8 @@ the bridge does not see. No “zero yield” consequence is asserted.
   class and uses its positionality inventory; it asserts no second
   equivalence.
 - L568: (c) reads L568's family as a density, not a structure, when read
-  through the bridge, and the band-run kill assesses its `(MISSING)` bound
-  for the tape side. The import consumes both of L568's dictionary
+  through the bridge, and the band-run kill assesses its missing
+  windowed-minimum bound for the tape side. The import consumes both of L568's dictionary
   clauses — the zero-run law and the twin clause that governs its sign;
   Lemma 2 is an independent proof of the form used here, so the citation
   is not load-bearing. Neither says anything about L568's own bound.
@@ -564,22 +566,29 @@ named check.
 
 ## Assessment
 
-**What the dichotomy identifies for L527.** The dichotomy names the
-anchor-data branch as the sole surviving weld-(f) input: prefix-determined
-lift rules are vacuous-or-false by the theorem, and the surviving input
-class is tail-fed and non-positional — mutually confirming with
+**What the dichotomy identifies for L527.** The two proved weld shapes
+are vacuous or false, THEOREM (lift freedom) shows that an unconstrained
+prefix-determined lift rule's residue carries only the information its
+author put there (height budget `H < D` the reopening condition), and
+THEOREM (band vacuity) reclassifies the band route as a restatement of
+L527. Clause (f) leaves two named external inputs, neither proved
+sufficient nor claimed unique: tail-fed growth/analytic data (L683's
+FLOOR, scoped on
+[[research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument]]
+with its approximation-quality route open) and anchor-side data (L580/L379's
+THEOREM U). This agrees with
 [[theory/g1_tower/L600_post_tape_universality/_index|L600]]'s obstruction
-corollary, each verdict reached independently. The sibling leads
+corollary, whose licensed class is non-positional; the omitted rule of (e)
+keeps the present two-shape argument from being a finite-window
+impossibility theorem in its own right. The sibling leads
 [[research/spine_potential/g1_tower_kill_l527/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall]],
 [[research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape/_index|whole_history_weld_escape]]
 and
 [[research/spine_potential/g1_tower_kill_l527/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]
 beside this page give the (f) input its finest-grain specification:
-the surviving demand is H1's ONE tail. A note added by a reader other
-than the entry's author: DIV\* is
-redundant on the integer slice
-([[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s card — H1 alone
-forces DIV\* there), so the dichotomy's pair-form input specification
-`DIV* ∧ H1` inherits that redundancy wherever the (f) input is consumed
-against integer realizations. Standing: a tier-0 record — it informs aim
-and fences, never supports a proof step.
+the surviving demand is H1's ONE tail. DIV\* is redundant on the integer
+slice ([[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s card —
+H1 alone forces DIV\* there), so the dichotomy's pair-form input
+specification `DIV* ∧ H1` inherits that redundancy wherever the (f) input
+is consumed against integer realizations. Standing: a tier-0 record — it
+informs aim and fences, never supports a proof step.

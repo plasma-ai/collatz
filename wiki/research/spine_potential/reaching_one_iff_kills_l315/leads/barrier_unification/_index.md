@@ -12,9 +12,9 @@ desc: |
 tags: []
 sources: []
 research_state: candidate
-review_status: needs_update
+review_status: unreviewed
 created: 2026-07-30T06:50:39Z
-updated: 2026-10-07T21:05:31Z
+updated: 2026-10-08T01:52:53Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification
@@ -66,25 +66,17 @@ core at that same pin was **refutation-failed** under a structurally disjoint
 scaling reproduction. The present preamble and census gate are author
 repairs; later bytes inherit neither verdict and no promotion is asserted.
 
-A premise page the second-cycle report (`evidence/verify/report.md`) read
-changed after it: on 2026-09-07 the proof page of L101 changed its verdict
-table for the literal basin form (finite K and K = infinity) from OPEN to
-WITNESS via the author-recorded L716 under its L715 premise, and reworded
-its Parts (a), (b) and 5 to cite L716; that report read the earlier text.
-
-The same day, 2026-09-07, this page's own section 2c and the roadmap's
-next-increment item were rewritten to record that L101(b)'s literal
-routing question has an author-recorded affirmative witness in L716 under
-L715's counting premise, where the earlier text recorded the routing
-problem as the open cell; that text postdates the reviews of 2026-07-31
-and inherits no verdict.
-
-On 2026-10-02 the evidence index's description of its live-row fidelity
-leg changed from fifteen tier-pinned carrying rows to fifteen carrying and
-ten quoted rows asserted present and proved, and kill test 7 in section 6
-no longer fails the evidence leg when a carrying row's tier moves, only
-when a cited row is refuted or disappears; both changes postdate the
-reviews of 2026-07-31 and inherit no verdict.
+**Text that postdates the reviews of 2026-07-31 and inherits no verdict.**
+The second-cycle report (`evidence/verify/report.md`) read L101's proof page
+when its verdict table recorded the literal basin form (finite K and
+K = infinity) as OPEN; that table now records WITNESS via L716, and L101's
+Parts (a), (b) and 5 cite L716 (changed 2026-09-07). This page's section 2c
+closing paragraph and the roadmap's next-increment item record the same L716
+witness where the reviewed text named the routing problem as the open cell
+(changed 2026-09-07). The evidence's live-row fidelity leg asserts fifteen
+carrying and ten quoted rows present and proved with no tier pinned, and kill
+test 7 in section 6 fails it only when a cited row is refuted or disappears;
+the reviewed leg pinned the carrying rows' tiers (changed 2026-10-02).
 
 **Dependency fence.** L568 and L580 are condition-setting rows only. The core
 direction-law correction, five-row classification, and Type-M derivation do
@@ -381,10 +373,10 @@ attractors (L97(iv)), and the two-track member S_W (L49) carries the full
 package with uniform O(1) discrepancy and KL-grade counting floors jointly
 with a bad set of lower density ≥ 1/5 (L99(iv), L100(IV)) — enriched-interface
 barrier rows of exactly this lead's mechanism. L101(b)'s literal routing
-question has an author-recorded affirmative witness in
-[[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]],
-under L715's counting premise: S_W's planted basin has positive lower
-density. This does not settle the divergence or partial-exactness questions
+question has an affirmative witness in
+[[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]]
+(proved, tier 0), which assumes L715's counting conclusion, itself proved at
+tier 2: S_W's planted basin has positive lower density. This does not settle the divergence or partial-exactness questions
 below. The two-sided resolution for the sparse-ray shape and the surviving
 BX witness family is recorded at the dormant door
 [[research/g2_divergence/b2/ghost_ray_divergence_l34/doors/ghost_under_stronger_axioms/_index|ghost_under_stronger_axioms]].
@@ -491,8 +483,9 @@ This lead is false or overstated if any of the following holds.
   is unexamined. L101(b)'s literal attractor-target routing question is
   resolved by
   [[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]]
-  at author-recorded standing under L715. That basin-density consequence settles neither a BX-compliant divergent
-  witness nor the joint BX + Ax5_k cell above.
+  (proved, tier 0, on L715's tier-2 counting conclusion). That basin-density
+  consequence settles neither a BX-compliant divergent witness nor the joint
+  BX + Ax5_k cell above.
 - **Second increment (the band's two remaining axes).** Integrality without the
   exact-division clause, and (Nd) weakened to bounded multiplicity. Each is a
   bounded exact computation over residues, and each either yields a surviving

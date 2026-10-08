@@ -136,11 +136,15 @@ cat lean/.lake/validated.json
 git rev-parse HEAD:lean
 ```
 
-The receipt must be version 2 and name the tree `HEAD:lean`. Run
-`sample_lean_count.sh` beside the battery and record the peak process count and
-the available-memory and swap readings. `clone_dirs=lean/.lake` (below) copies
-the receipt into every node worktree, so a node's commit hook skips the Lean leg
-for an unchanged `lean/`.
+The receipt must be version 2 and name the tree `HEAD:lean`. The validated-tree
+receipt is a gate convenience and never an acceptance record; a tier-2 warrant
+is bound to the Lean tree that its dated non-author clean gate checked and
+carries forward over later changes to the Lean build inputs while the ordinary
+gate passes and the claim's statement is unchanged in meaning
+(`docs/verification.md`). Run `sample_lean_count.sh` beside the battery and
+record the peak process count and the available-memory and swap readings.
+`clone_dirs=lean/.lake` (below) copies the receipt into every node worktree, so
+a node's commit hook skips the Lean leg for an unchanged `lean/`.
 
 **Evidence run at the launch tip.** With the clone hydrated, its environment
 synced (the documented sync installs the `evidence` dependency group:
@@ -542,11 +546,13 @@ delivery and never a validated Lean run.
 
 **The crash-healed run.** When the loop dies with the host, a later `node list`
 writes the iteration end and run end rows together (status `exited`, exit 1,
-empty metadata, one timestamp) with `end_reason` and `detail` null. Such a run
-is neither a budget end nor `goal_met`: inspect the node branch's last automatic
-or force-save commit, the worktree's uncommitted files and `frontier.md`, enter
-the run end row's cost in the ledger, and continue only with an explicit cap
-after the host reading passes.
+empty metadata, one timestamp) with `end_reason` `crashed` and `detail`
+`crashed: loop runtime gone, healed by reconcile`; the boot-time close of a
+stranded row carries the same signature. Such a run is neither a budget end nor
+`goal_met`: inspect the node branch's last automatic or force-save commit, the
+worktree's uncommitted files and `frontier.md`, enter the run end row's cost in
+the ledger, and continue only with an explicit cap after the host reading
+passes.
 
 **When to stop and when to kill.** `fractal node stop` is the ordinary brake and
 `fractal node finish` also signals descendants; `fractal node kill` ends the

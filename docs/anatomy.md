@@ -48,24 +48,24 @@ operational logs. A fresh clone must support continuing the mathematics without
 recovering someone's private runtime state.
 
 Prose carries no as-of dates. A page states what is known, not when its author
-looked: it gives no date on which the corpus accessed, read, fetched, searched
-or checked something ("accessed 2026-09-04", "read on the page images on
-2026-09-18", "(read 2026-10-07)", "a literature search dated 6 September 2026")
-and qualifies no statement by a date ("as of 2026-10-07"). When what is known
-changes, the page is rewritten in place. A date stays only where the thing it
-qualifies can change and the page relies on its state: the examination date in a
-formal verification or grading record, with the dated sentences [[verification]]
-requires of the record's owning page (a later change to examined text, the last
-check of a tier-2 Lean tree); a snapshot of a changing source, such as a forum
-thread, a registry, a live page ("page last edited 2026-04-06") or a repository
-("its commit of 2026-09-15"); and the license reading for a file the release
-holds. A date that is part of what is known stays as well: the date of an event
-in the history of a problem or a source, such as a publication, posting,
-submission, revision or catalog decision, and the dates a claim page's name and
-a link's `date` carry. When an as-of date is removed, an observation that held
-only on that date ("the repository had no statement file on 2026-09-27") is
-dropped or kept as a dated event, never restated in the present tense as if it
-still holds.
+looked: it gives no date on which the corpus read, searched or checked a source
+that does not change ("read on the page images on 2026-09-18", "(read
+2026-10-07)", "a literature search dated 6 September 2026") and qualifies no
+statement by a date ("as of 2026-10-07"). When what is known changes, the page
+is rewritten in place. A date stays only where the thing it qualifies can change
+and the page relies on its state: the examination date in a formal verification
+or grading record, with the dated sentences [[verification]] requires of the
+record's owning page (a later change to examined text, the last check of a
+tier-2 Lean tree); a snapshot of a changing source, such as the site's page as
+the Source line accessed it ("accessed 2026-09-04"), a forum thread, a registry,
+a live page ("page last edited 2026-04-06") or a repository ("its commit of
+2026-09-15"); and the license reading for a file the release holds. A date that
+is part of what is known stays as well: the date of an event in the history of a
+problem or a source, such as a publication, posting, submission, revision or
+catalog decision, and the dates a claim page's name and a link's `date` carry.
+When an as-of date is removed, an observation that held only on that date ("the
+repository had no statement file on 2026-09-27") is dropped or kept as a dated
+event, never restated in the present tense as if it still holds.
 
 Understand material before importing it: identify its statement, scope,
 dependencies, and warranted standing, and run available executable checks.
@@ -588,7 +588,7 @@ governs here.
 
 The mathematical areas include `g0_cycles`, `g1_tower`, `g2_divergence`, `wall`,
 `models_computation`, and `spine_potential`. Before 2026-09-05 the same areas
-lived directly under the mathematics root as `<area>/`, theory and research
+lived directly under the mathematics wiki as `<area>/`, theory and research
 together; a record dated before then names such paths under the root's name of
 its day, `math`, which resolve today under `theory/<area>/` or
 `research/<area>/`, and this sentence stands as the record of that move for

@@ -15,7 +15,7 @@ research_state: ready
 review_status: reviewed
 last_reviewed: 2026-10-02
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T20:32:41Z
+updated: 2026-10-08T01:49:21Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure
@@ -302,7 +302,7 @@ log and no factorization. Corollary: the orientation after a run of steps
 is the recorded eps/eta product times the parity of the number of straight
 steps — a parity count, the shape an attachment argument can consume.
 
-**Route obligations after this pass** (for the transport route this lead
+**Route obligations** (for the transport route this lead
 serves): (1) generic-offset phase repulsion — the whole remaining load,
 = DL-POSITION, already filed and Fourier-fenced; (2) turn-quotient
 q <= 2 — dissolved, false (C1/C2) and unnecessary (BETA-CL); (3)

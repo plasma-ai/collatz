@@ -312,15 +312,12 @@ of `marker`.
 
 ## Install the tools on a fresh machine
 
-The tools are on the campaign machine's PATH. A fresh machine needs the two
-Python tools `plasma-mdconvert` (the converter, command `mdconvert`) and
-`plasma-arxiv` (the arXiv fetcher, command `arxiv`), which the maintainers
-install.
-
-Python 3.11 to 3.13 is the range both accept. The maintainers upgrade every
-`arxiv` install together, with no `arxiv` run active (`pgrep -fl plasma-arxiv`
-prints nothing), with `uv tool upgrade --reinstall plasma-arxiv`; a node never
-upgrades a tool. No extras are needed for reading: `diff`, `status`, `state` and
-`check` use only the core install. An admiral's farm pass needs the converter's
-`modal` extra and the farm's credentials, which the campaign machine carries and
-the maintainers set up before a run; a node never deploys the farm.
+The tools are on the campaign machine's PATH. A fresh machine needs both
+installed as uv tools: plasma-mdconvert, which provides `mdconvert`, and
+plasma-arxiv, which provides `arxiv`. Python 3.11 to 3.13 is the range both
+accept. The maintainers upgrade every `arxiv` install together, with no `arxiv`
+run active (`pgrep -fl plasma-arxiv` prints nothing); a node never upgrades a
+tool. No extras are needed for reading: `diff`, `status`, `state` and `check`
+use only the core install. An admiral's farm pass needs the converter's `modal`
+extra and the farm's credentials, which the campaign machine carries and the
+maintainers set up before a run; a node never deploys the farm.

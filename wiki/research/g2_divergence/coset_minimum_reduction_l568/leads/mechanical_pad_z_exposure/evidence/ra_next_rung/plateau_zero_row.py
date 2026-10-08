@@ -43,7 +43,7 @@ with no computation.  The measured rung matches: p - 1 = 50507, phase 0.
 The script below checks the theorem's two bullets exactly (integers only) at all
 five supercritical rungs of L261's certified ladder plus the new rung, and prints
 the exact quantities that govern the SECOND row (the 1-plateau end
-L* = p + p' - 1), which this pass does NOT prove -- see the record.
+L* = p + p' - 1), which is NOT proved here -- see the record.
 """
 
 from __future__ import annotations

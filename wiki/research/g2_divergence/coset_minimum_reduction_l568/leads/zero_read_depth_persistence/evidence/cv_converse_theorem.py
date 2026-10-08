@@ -8,7 +8,7 @@ somewhere, but "a gap >= 7 makes an endpoint tape-eligible, but whether the carr
 dips there is rung-dependent", no single rung catches more than 66 of the 80, and
 exactly two minimal 4-rung covers exist.
 
-THEOREM C (this pass).  Let w >= 1, let q in [2^w, 2^(w+1)), let A >= w, and put
+THEOREM C.  Let w >= 1, let q in [2^w, 2^(w+1)), let A >= w, and put
 the designated state m = q * 2^(A-w), so R = m - 2^A = (q - 2^w) 2^(A-w).  Let D
 be odd with D > 2^w.  Put
 

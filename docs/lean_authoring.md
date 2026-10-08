@@ -341,7 +341,11 @@ inside them honest.
   row predates the surface field ([[verification]] "Exact subjects and durable
   evidence", the carry-forward rule). A fresh build plus `audit --check`
   verifies the present tree; the digests concern change detection, not a
-  substitute for that verification.
+  substitute for that verification. The validated-tree receipt is a gate
+  convenience and never an acceptance record; a tier-2 warrant is bound to the
+  Lean tree that its dated non-author clean gate checked and carries forward
+  over later changes to the Lean build inputs while the ordinary gate passes and
+  the claim's statement is unchanged in meaning (`docs/verification.md`).
 - **Temporal-custody hazards in staged correspondence prose** — the corpus
   timelessness law applied to statement-correspondence and verification packs,
   as a manual review checklist of four classes: `mutable_generated_digest` (a

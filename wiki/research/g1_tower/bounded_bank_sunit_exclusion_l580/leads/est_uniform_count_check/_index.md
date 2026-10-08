@@ -16,7 +16,7 @@ sources:
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T00:39:57Z
-updated: 2026-10-07T20:36:21Z
+updated: 2026-10-08T01:49:25Z
 ---
 
 # research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check
@@ -102,10 +102,10 @@ hypothetical solutions, an exhaustive proper-subsum census, Evertse
 1984 applied face by face, finitely many ratios recovered — the same
 instrument and consumption seam as the card's mechanism, on non-orbit
 data; any novelty language on the assembly must name it. Correction
-owed on the cycle-lineage pass's page: the prior sweep's
+owed on the cycle-lineage pass's page: its
 "citation-extraction error" line is version drift — arXiv:2603.11066
 v1 carries Evertse 1984 as entry [6] with a proximity sentence; v6
-carries no Evertse entry; the sweep line should pin the arXiv id AND
+carries no Evertse entry; that line should pin the arXiv id AND
 version. The one published reverse-citation contact remains
 Bell–Lagarias 2015 (Acta Arith. 170), whose sole ESS mention even
 echoes the counts-not-locates fence.
