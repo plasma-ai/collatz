@@ -240,8 +240,11 @@ gate's `--lean-if-changed` reads is a gate convenience and never an acceptance
 record; a tier-2 warrant is bound to the Lean tree that its dated non-author
 clean gate checked and carries forward over later changes to the Lean build
 inputs while the ordinary gate passes and the claim's statement is unchanged in
-meaning (`docs/verification.md`). See [docs/tools.md](../docs/tools.md) for the
-receipt contract.
+meaning (`docs/verification.md`). The warrant also carries forward, whatever a
+record's own wording, when a change touches only Markdown, license texts or
+attribution records under `lean/`, or only comments in a Lean file
+(`docs/verification.md`). See [docs/tools.md](../docs/tools.md) for the receipt
+contract.
 
 Toolchain and mathlib pins (`lean-toolchain`, `lakefile.toml`,
 `lake-manifest.json`) move only by explicit corpus-level decision, never as a

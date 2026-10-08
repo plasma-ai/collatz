@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T22:30:46Z
+updated: 2026-10-08T02:22:45Z
 ---
 
 # The 3x+1 Problem and Its Generalizations
@@ -28,7 +28,7 @@ dated January 16, 1996. Its revision is not interchangeable with the original
 journal pagination or historical cutoff. The [author's
 bibliography](https://websites.umich.edu/~lagarias/3x%2B1.html) identifies the
 later reprint in CMS Conference Proceedings **20** (1997), 305–331. The journal
-print is held as JSTOR's PDF of the article, downloaded (UTC) from the stable
+print is held as JSTOR's PDF of the article, downloaded from the stable
 URL `https://www.jstor.org/stable/2322189` (the article is not open access): the
 file opens with JSTOR's cover page, which carries its terms-of-use notice and
 the download stamp, followed by 21 PDF pages carrying the printed pages 3–23,

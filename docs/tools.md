@@ -129,8 +129,9 @@ gate executes it.
   its dated non-author clean gate checked and carries forward over later changes
   to the Lean build inputs while the ordinary gate passes and the claim's
   statement is unchanged in meaning (`docs/verification.md`). The warrant also
-  stays in force when a change touches only Markdown, license texts or
-  attribution records under `lean/`, or only comments in a Lean file.
+  carries forward, whatever a record's own wording, when a change touches only
+  Markdown, license texts or attribution records under `lean/`, or only comments
+  in a Lean file (`docs/verification.md`).
 - The launcher refuses a cold `lean/.lake` cache before any build (see
   `lean/README.md`); a missing `lake` binary fails it at `lake build` with the
   shell's command-not-found exit (127), also before any build. Either way a
@@ -574,12 +575,13 @@ standing, a card in place of a result page being a finding), the optional
 `parts` list (distinct short labels) and each partial claim's `settles` labels
 (only on partial claims, only labels the problem lists), and the derivation of
 the problem's `status` and `claim` from its claims, part by part where parts are
-listed. A `not_provable` or `not_disprovable` claim is partial and one-sided: on
-its own it leaves the problem or part open, and one accepted claim of each kind
-settles it as `independent`. A problem with no claim page keeps its provisional
-standing: the leg counts such problems in its detail and passes; with
-`--settled` each is a finding, the mode a release gate uses once the claim pages
-are written. `collatz problem-claims` runs the same check standalone,
+listed. A `not_provable` or `not_disprovable` claim states one side of an
+independence result and must be partial: on its own it leaves the problem, or
+the part it settles, open, and one accepted claim of each kind settles it as
+`independent`. A problem with no claim page keeps its provisional standing: the
+leg counts such problems in its detail and passes; with `--settled` each is a
+finding, the mode a release gate uses once the claim pages are written.
+`collatz problem-claims` runs the same check standalone,
 `collatz problem-claims --write` sets the derived values on every problem that
 has claim pages before checking, and repeatable `--problem <slug>` selections
 scope the write and the check alike. The leg reads frontmatter and the two

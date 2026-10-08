@@ -179,6 +179,22 @@ def test_a_problem_with_consistent_claims_passes(tmp_path: pathlib.Path) -> None
             'scope must be partial',
         ),
         (
+            _replace(_CLAIM, 'claim:', 'claim: not_provable'),
+            _BODY,
+            None,
+            'one side of an independence result',
+        ),
+        (
+            _replace(
+                _replace(_CLAIM, 'claim:', 'claim: not_disprovable'),
+                'scope:',
+                'scope: conditional',
+            ),
+            _BODY,
+            None,
+            'one side of an independence result',
+        ),
+        (
             _replace(_CLAIM, 'scope:', 'scope: partial'),
             _BODY,
             None,
@@ -191,6 +207,12 @@ def test_a_problem_with_consistent_claims_passes(tmp_path: pathlib.Path) -> None
             'in the order reviewed, refereed, formalized',
         ),
         (_without(_CLAIM, 'evidence:', '- refereed'), _BODY, None, 'missing evidence'),
+        (
+            _replace(_CLAIM, 'status:', 'status: claimed'),
+            _BODY,
+            None,
+            'a claimed page lists no evidence',
+        ),
         (
             _replace(
                 _CLAIM, '- url:', '- kind: paper', '  url: https://example.org/paper'

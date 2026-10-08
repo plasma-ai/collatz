@@ -40,8 +40,6 @@ PROBLEM_CLAIMS = (
     'proved',
     'disproved',
     'answered',
-    'not_provable',
-    'not_disprovable',
     'independent',
     'contested',
 )
@@ -500,6 +498,11 @@ def _claim_issues(
         issues.append(
             "claim 'decidable' is a reduction to a finite check; scope must be partial"
         )
+    if metadata.get('claim') in ONE_SIDED and metadata.get('scope') != 'partial':
+        issues.append(
+            f'claim {metadata["claim"]!r} is one side of an independence result;'
+            ' scope must be partial'
+        )
 
     # the parts a partial claim settles, labels from the problem's list
     if 'settles' in metadata:
@@ -548,6 +551,10 @@ def _claim_issues(
         )
     elif metadata.get('status') == 'accepted' and not evidence:
         issues.append('an accepted claim lists at least one evidence kind')
+    # acceptance evidence makes a claim accepted, so a pending claim lists none; a
+    # rejected claim lists it only when its own result is accepted
+    if evidence is not None and metadata.get('status') == 'claimed':
+        issues.append('a claimed page lists no evidence')
 
     # the postings of the claim, url first
     links = metadata.get('links')
