@@ -174,7 +174,7 @@ proof by routes distinct from both the author's code and the reviewer's.
 
 **Evidence program (author's).** From the frozen bytes: `--quick` gives
 exit 0, `ALL CHECKS PASS (18 checks)`; default gives exit 0,
-`ALL CHECKS PASS (19 checks)`. Wall time on this host was about 0.95 s in
+`ALL CHECKS PASS (19 checks)`. Wall time on the grading machine was about 0.95 s in
 both modes (Python 3.13.12; interpreter start and the `tools` import
 dominate), against the index's "~0.05 s / ~0.3 s" and the reviewer's
 0.24 s. Not load-bearing; consistent with the reviewer's Finding 5.

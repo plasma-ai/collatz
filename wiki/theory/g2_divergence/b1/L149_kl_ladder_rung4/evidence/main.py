@@ -76,7 +76,7 @@ Exact integer/rational arithmetic only (Fraction; floats appear only
 as seeds for integer-verified weights and in printed margins).
 Deterministic. Exit 0 iff all checks pass.
 
-Runtime: --quick ~20 s; full ~40 s (Apple M-class, single core).
+Runtime: --quick ~20 s; full ~40 s (arm64, single core).
 The heavy pieces are the order-2048 integer root for w(1), the
 frontier re-derivations at q = 1600, the recursion control's
 backward BFS (deep boxes to 2^21 w), and the forward sweeps to

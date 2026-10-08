@@ -519,7 +519,8 @@ presentational or evidence-hygiene points and do not touch the mathematics.
   the 0^389 1^665 breach over the first 1,200 blocks as a lower bound). They
   are confirmations of analytic arguments that I re-derived for all N; none
   is cited here as the proof of a universal statement.
-- Runtime measurements are machine-dependent (Python 3.13.12, this host).
+- Runtime measurements are machine-dependent (Python 3.13.12, the reviewer's
+  machine).
 - My independent code lives in the scratch `work/` folder as commissioned;
   filing it under the claim's durable verification home (`evidence/verify/`)
   is the integrator's step and has not been done by me.
