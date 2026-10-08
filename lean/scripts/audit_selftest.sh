@@ -31,8 +31,8 @@ LEAN_DIR="$(dirname "$SCRIPT_DIR")"
 PROBE="$LEAN_DIR/Collatz/AuditSelfTestProbe.lean"
 
 # Lake compiles one module per worker thread of its Lean runtime, sized by
-# this variable; at one thread per CPU a full build takes most of a shared
-# host's memory.
+# this variable; at one thread per CPU a full build can take most of a
+# machine's memory.
 export LEAN_NUM_THREADS="${LEAN_NUM_THREADS:-4}"
 
 # Never overwrite or unlink a source path that the caller already owns.
