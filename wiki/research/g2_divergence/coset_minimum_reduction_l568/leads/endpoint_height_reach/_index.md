@@ -44,8 +44,7 @@ cost at the enumerated rungs is worse than the lift budget's at the rung's
 own dyadic scale.  Two further facts close the loop onto orbits: dyadic-scale
 visits are **mandatory** for every divergent orbit (clause 9), and at those
 visits the read set carries **no freedom at all** -- it is a function of the
-rung residue (clause 10).  On 2026-10-07 the reach lemma's seed size was
-corrected from `~D_k` bits to `~phi(D_k)/I_k` bits (`I_k` the `<2>`-index).
+rung residue (clause 10).
 
 **Coordinate.**  The coordinate is that of
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/_index|zone_ii_statement]]:

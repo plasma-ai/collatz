@@ -112,9 +112,7 @@ Bohm-Sontacchi divisibility toward a global moving-target gcd bound.
    verifier's 922-row scan is corroboration, not the warrant), and its
    second and third cycles returned narrow refuted-as-stated verdicts
    on dossier record surfaces with no counterexample, the
-   keeper-currentness repair still owed. On 2026-10-07 this
-   verification-state sentence was corrected to the two cards: it had
-   called L576's audit adjudicated and the L587 wrap estimate unwritten.
+   keeper-currentness repair still owed.
    Instrument note (amended): the endpoint-uniformity mechanism
    "margins grow with j" is FALSE —
    exhausted at j = 15 (10,590,715 inner-edge rows + 8 terminals,

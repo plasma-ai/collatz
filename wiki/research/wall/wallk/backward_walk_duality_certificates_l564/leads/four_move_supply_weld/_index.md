@@ -170,9 +170,3 @@ Wirsching DM148 check; (ii) this claim through its promotion;
 coset-segment-minimum floors on the defect family) and the re-aimed census
 run, filed together — the acceptance check is the corollary's floor table
 against L561's `M_n(k)` values.
-
-On 2026-10-07 this page was corrected: the warrant-hygiene and composition
-paragraphs had relied on the superseded statements of L566 and L567 (L543's
-clauses as consumed there, and L567's one-object identification); the
-Wirsching monograph is not named on the collatz shelf catalog; and the L561
-and L568 fences were restated as their cards state them.

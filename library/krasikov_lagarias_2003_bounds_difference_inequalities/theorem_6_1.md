@@ -23,7 +23,7 @@ updated: 2026-10-05T06:03:24Z
 ## Statement
 
 Theorem 6.1 is on **printed page 16, PDF file page 16** of the held
-arXiv:math/0205002v1 preprint dated April 30, 2002. The map convention
+arXiv:math/0205002v1 preprint. The map convention
 appears on its unnumbered title page (file page 1). The journal edition
 has not been compared; these are preprint locations.
 

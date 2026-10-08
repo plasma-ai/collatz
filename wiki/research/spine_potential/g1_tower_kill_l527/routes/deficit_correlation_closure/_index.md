@@ -645,7 +645,7 @@ site-local budget. Kernel: `d3Term_le_bound` is the global bound; this
 is its localization. Verification state: author-recorded; an
 attached author-side audit SURVIVED — a rung confirmation, never a tier; that
 audit's record is not retained in the repository. An isolated fresh-context
-adversarial pass over this package as of 2026-08-01 is retained as the
+adversarial pass over this package is retained as the
 verdict of record in
 [evidence/verify/](evidence/verify/_index.md) (graded accepted): it refuted
 two filed surfaces as stated — a pinned decimal `12.2394…`, replaced by the

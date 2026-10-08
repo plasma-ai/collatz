@@ -33,8 +33,7 @@ between the charts. The instruments partition by VALUE STRUCTURE, never
 by family recipe: q-ladder ⟹ Tschakaloff irrationality; rotation-coded ⟹
 complexity collision; block-boundary lacunary ⟹ two-completion tail
 valuation; score-unbounded ⟹ free; structureless ⟹ nothing on the
-record. On 2026-10-07 link 5 was given the retrieval census's negative
-finding for the Amou–Matala-aho–Väänänen window at `(3, 2)`.
+record.
 
 1. **HELD — the address.**
    [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (tier 0 read live,

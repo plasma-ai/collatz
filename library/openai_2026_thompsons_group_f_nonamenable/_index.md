@@ -40,8 +40,8 @@ September 23, 2026. Released under the Apache License 2.0 at
 and the release's TeX bundle sits beside it as the
 `.tex/openai_2026_thompsons_group_f_nonamenable/` sidecar. The term was read in
 the release's root LICENSE file (Apache License 2.0) on 2026-10-06; the PDF
-prints no license notice; the PDF and the TeX bundle were copied on 2026-10-06
-from the release at that revision.
+prints no license notice; the PDF and the TeX bundle were copied from the
+release at that revision.
 
 ```bibtex
 @misc{OAI:Thompsons-group-F-is-nonamenable-September-23-2026,
@@ -127,8 +127,7 @@ group other than F. It is an unrefereed release preprint, and the
 release's README warns that its unformalized results may have issues. The
 release's Lean catalogue lists a comparator declaration for this paper
 (`OAI.ThompsonNonamenability.thompson_F_nonamenable_composition` in
-`OAI/GroupTheory/Thompson/Main.lean`, read in the release on
-2026-10-06); no Lean was executed or audited here, and the read status
+`OAI/GroupTheory/Thompson/Main.lean`, read in the release); no Lean was executed or audited here, and the read status
 above does not rest on it.
 
 ## Bears on

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:36:11Z
-updated: 2026-10-03T01:54:24Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/spine_potential/L27_schema_v1_impossibility/evidence

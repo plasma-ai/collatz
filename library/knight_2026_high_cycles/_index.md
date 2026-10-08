@@ -34,13 +34,13 @@ Attribution 4.0 license (https://creativecommons.org/licenses/by/4.0/).
 
 ## Digest and reading status
 
-Kevin Knight, *Collatz High Cycles Do Not Exist*. The held copy is the
-[HAL hal-04261183v1 preprint](https://hal.science/hal-04261183v1): the cover
-records submission on 26 October 2023, while printed page 1 is dated
-23 September 2023. The file has ten PDF pages, including the HAL cover.
-Printed page 1 is PDF index 1 (file page 2). The earlier catalog citation
-to Discrete Math. 349(3), 2026 is retained as bibliographic context; the
-journal edition and its numbering have not been inspected here.
+Kevin Knight, *Collatz High Cycles Do Not Exist*. The held copy is the [HAL
+hal-04261183v1 preprint](https://hal.science/hal-04261183v1): the cover records
+submission on 26 October 2023, while printed page 1 is. The file has ten PDF
+pages, including the HAL cover. Printed page 1 is PDF index 1 (file page 2). The
+earlier catalog citation to Discrete Math. 349(3), 2026 is retained as
+bibliographic context; the journal edition and its numbering have not been
+inspected here.
 
 The source uses the shortcut map T. Its introduction orders rational cycles
 with **both length k and odd-term count x fixed**, by their smallest members:
@@ -65,9 +65,7 @@ nontrivial-cycle qualifier, although the introduction names the trivial cycle
 1–2–1. At (k, x) = (2, 1), Equation (2.1) gives the members 1 and 2 for the
 parity vectors 10 and 01, so the only such cycle is 1–2–1, which is then both
 the circuit and the high cycle; an import of the theorem carries the exception
-(k, x) = (2, 1) that the source states for circuits. That boundary was
-recorded as unresolved until 2026-10-07, when the computation at (2, 1) was
-added here and on the result page.
+(k, x) = (2, 1) that the source states for circuits.
 
 The paper is named prior art for
 [[../wiki/theory/g0_cycles/L375_c1_kernel/_index|L375's stated novelty comparison]].

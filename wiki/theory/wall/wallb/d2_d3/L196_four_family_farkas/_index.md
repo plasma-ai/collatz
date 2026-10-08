@@ -144,18 +144,15 @@ equality refutations re-derived, the symbolic-in-c closure re-derived
 exactly (the batch verification report of record, shared with
 L195/L197/L199). Tier 0 as
 filed: promotion waits on the L195 dependency leg recorded below.
-On 2026-10-07 the grid range on this page was corrected to
-2^196-2^216 (the largest members at c = 1/2 and c = 2/3 have 197 to
-217 bits), the proof's closure rationals to the five the evidence
-checks, and the L167 erratum locator to L167's standing. On
-2026-10-07 the statement's grid range was corrected from
-2^196-2^207 to 2^196-2^216 (`evidence/main.py`, the family loops at
-c = 1/2 and c = 2/3), and the proof's JUMP_X net log2-size change
-from -(k0 - 2) + L3 - 1 to -(k0 - 1) + L3 - 1 = L3 - k0 (the window
-has k0 - 1 halvings; row (4) is unchanged). On 2026-10-07 the
-re-basing fence on this page and in the proof was narrowed from
-"j >= 2" to the j = 2 instance `evidence/main.py` checks (c = 1/2,
-t = 162..174).
+On 2026-10-07 the proof's closure rationals were corrected to the
+five the evidence checks. On 2026-10-07 the statement's grid range
+was corrected from 2^196-2^207 to 2^196-2^216 (`evidence/main.py`,
+the family loops at c = 1/2 and c = 2/3), and the proof's JUMP_X
+net log2-size change from -(k0 - 2) + L3 - 1 to -(k0 - 1) + L3 - 1 =
+L3 - k0 (the window has k0 - 1 halvings; row (4) is unchanged).
+On 2026-10-07 the re-basing fence on this page and in the proof was
+narrowed from "j >= 2" to the j = 2 instance `evidence/main.py`
+checks (c = 1/2, t = 162..174).
 
 ## Roadmap
 

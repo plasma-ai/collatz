@@ -49,5 +49,4 @@ be evaluated at doubled corners, not generic cells. These cells are
 not where T = F:
 [[theory/g0_cycles/L371_t_equals_f/_index|L371]] states the threshold
 T = 3^K/Delta exactly at every cell and proves that T and F are never
-equal. Correction (2026-10-07): an earlier wording placed these cells
-where the T = F threshold identity holds.
+equal.

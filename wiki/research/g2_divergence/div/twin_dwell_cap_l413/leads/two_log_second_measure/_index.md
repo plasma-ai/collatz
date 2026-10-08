@@ -28,12 +28,6 @@ excluded from L328's source ledger by shape for the headline measure,
 is the right shape for the one leg of this claim that rides L328
 alone -- and its provenance chain is disjoint from Rhin's. Literature
 is tier-0 context throughout; nothing below asserts standing.
-Corrected on 2026-10-07: Gouillon 2006 is held on its library card
-(this page had recorded it as held nowhere), its constant floor is
-c0 ~ 4.05e7 out to about q = e^996 with the print's b, L566 is no
-longer listed among the declarers of L343's cap, and Yamada 2025 is
-described as bounding a unit-circle form rather than sharpening
-Laurent's bound.
 
 **The observation.** The chain-avoidance lemma prices a window hit at
 depth k as the Diophantine event
@@ -139,7 +133,7 @@ beats.
 **What it chains toward.** The G2' dwell-cap chain: this claim is
 the twin transport of
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343, the
-plus-map dwell cap (tier 0 in the live ledger; as of 2026-09-17 it read
+plus-map dwell cap (tier 0 in the live ledger; it read
 tier 1) whose clause (c) reduces the DIV floor to the spray residual
 through the run-mass identity]], and every sign-blind
 DIV instrument that consumes a dwell cap consumes the twin's price

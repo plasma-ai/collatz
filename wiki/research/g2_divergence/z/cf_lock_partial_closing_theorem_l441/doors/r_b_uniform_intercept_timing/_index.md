@@ -80,7 +80,4 @@ the
 door prices the gap as M3-a's recurring multiplicative growth
 clause, which no effective irrationality measure supplies, or as
 M3-b's defect-free run form, and records the F0-offset quadratic
-supply route as infeasible on the whole certified ladder. (Corrected
-2026-10-07: this paragraph and the gloss on Lemma S above formerly
-read the face as closing in full on (R-a) alone and Lemma S as the
-F0 = 2 instance of the displayed bound.)
+supply route as infeasible on the whole certified ladder.

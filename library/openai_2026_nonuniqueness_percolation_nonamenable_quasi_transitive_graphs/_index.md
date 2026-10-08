@@ -33,7 +33,7 @@ and the release's TeX bundle sits beside it as the
 `.tex/openai_2026_nonuniqueness_percolation_nonamenable_quasi_transitive_graphs/`
 sidecar. The term was read in the release's root LICENSE file (Apache License
 2.0) on 2026-10-06; the PDF prints no license notice; the PDF and the TeX bundle
-were copied on 2026-10-06 from the release at that revision.
+were copied from the release at that revision.
 
 ```bibtex
 @misc{OAI:Nonuniqueness-of-percolation-on-nonamenable-quasi-transitive-graphs-September-24-2026,
@@ -109,16 +109,15 @@ which sprinkling opens the interval above p_c. Section 10 (pages 49–51)
 deduces Corollary 1.3 from the operator conclusion and cited conditional
 theorems.
 
-What the paper does not claim. The theorem needs quasi-transitivity:
-finitely many automorphism orbits on the vertices. It says nothing about
-Schreier graphs or orbital graphs that are not quasi-transitive, and
-nothing about the amenable side; uniqueness of the infinite cluster on
-amenable transitive graphs is the classical Burton–Keane argument, which
-the paper does not restate and the corpus has not carded. The thresholds
-and the interval are existential in G, with no bounds. The paper is an
-unrefereed release preprint, and the release's README warns that its
-unformalized results may have issues; the release's Lean catalogue, read
-on 2026-10-06, lists no formalization for this paper.
+What the paper does not claim. The theorem needs quasi-transitivity: finitely
+many automorphism orbits on the vertices. It says nothing about Schreier graphs
+or orbital graphs that are not quasi-transitive, and nothing about the amenable
+side; uniqueness of the infinite cluster on amenable transitive graphs is the
+classical Burton–Keane argument, which the paper does not restate and the corpus
+has not carded. The thresholds and the interval are existential in G, with no
+bounds. The paper is an unrefereed release preprint, and the release's README
+warns that its unformalized results may have issues; the release's Lean
+catalogue, lists no formalization for this paper.
 
 ## Bears on
 

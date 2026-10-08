@@ -28,9 +28,7 @@ updated: 2026-10-07T22:31:58Z
 undecidability half is carried by the sibling compass
 [[research/g2_divergence/carry_four_gap_reduction_l417/leads/complexity_transfer_ledger/_index|complexity_transfer_ledger]];
 filed beside it so the two halves sit together at the reformulation
-quarry. The fence's wording was corrected on 2026-10-07: it had equated
-a vertex-transitive machine with a group-like model of DL(2,3), though
-DL(2,3) is itself vertex-transitive.
+quarry.
 
 **The observation.** Eskin-Fisher-Whyte (Annals of Mathematics 176
 (2012)): the Diestel-Leader graph DL(m, n) with m != n is not
@@ -66,7 +64,7 @@ centrality, with the sign living on the boundary as the axis endpoint
 complement. The compass lead's costume table carries this fence as its
 exclusion row, at this fence's stated scope.
 
-**Copy note (2026-10-06).** The
+**Copy note.** The
 [[research/g2_divergence/carry_four_gap_reduction_l566/leads/efw_archimedean_seat_fence/_index|L566 copy of this fence]]
 is the live one and carries the release-intake clause on the
 archimedean side; this copy records nothing further.

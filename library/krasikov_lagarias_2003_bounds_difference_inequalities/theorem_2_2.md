@@ -22,7 +22,7 @@ updated: 2026-10-07T19:32:55Z
 ## Statement and location
 
 Theorem 2.2 is on **printed page 5, PDF file page 5** of the held
-arXiv:math/0205002v1 preprint dated April 30, 2002. Its definitions are on
+arXiv:math/0205002v1 preprint. Its definitions are on
 printed/file pages 3–5. The journal edition has not been compared.
 
 The system is introduced for integers `k >= 2`. The paper's notation is

@@ -25,10 +25,7 @@ updated: 2026-10-07T20:43:57Z
 
 **Status: open (the door-facing lead; the mathematics is minted).**
 Minted as [[theory/g1_tower/L600_post_tape_universality/_index|L600]];
-statement, proofs and evidence live on the row. Corrected on
-2026-10-07: the obstruction class below is restated as the row's
-COROLLARY states it (a satisfiable condition on positional window
-data), and the witnessed non-constancy is the clearance's.
+statement, proofs and evidence live on the row.
 
 ## The obstruction class (as the door consumes it)
 

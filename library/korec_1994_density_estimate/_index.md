@@ -66,8 +66,7 @@ statement check. No alternative edition or erratum was consulted.
 **Retained source-statement review:** The
 [[korec_1994_density_estimate/evidence/verify/theorem_1/_index|focused independent review records PASS]]
 for the selected literal statement, explicit definitions, labeled elementary
-convention translations and commissioned source-facing consumer clauses as of
-2026-09-11. It supplies no proof, actual consumer-dependency,
+convention translations and commissioned source-facing consumer clauses. It supplies no proof, actual consumer-dependency,
 pointwise-convergence or tier warrant. This filing notice and later generated
 metadata are outside that reviewed pin. The earlier reading account remains an
 author report of activity.

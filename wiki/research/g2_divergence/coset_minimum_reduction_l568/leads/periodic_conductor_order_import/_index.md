@@ -39,11 +39,7 @@ awaiting adversarial audit, carried with its evidence by the
 lead on L528's ladder; the import itself is an **open obligation** —
 missing mathematics stated as a gap, never a result. Everything on this page is tier 0: candidate proofs
 awaiting adversarial audit, or exact-integer computational evidence
-(re-runnable; committed outputs carry no weight). On 2026-10-07 the
-census paragraph below was corrected against a recomputation from its
-definitions: the deficit range 1.7× to 56.3× and the frozen-window law
-`[onset, ~Δ/log₂ 3]` recorded there did not match the failing windows,
-and the period-13 heuristic ratio at `k = 1` is 1.0000, not 1.0007.
+(re-runnable; committed outputs carry no weight).
 
 **The target.** PP-COS-ESC: no canonical all-odd tail in the gap-one
 depth-{1,2} corner grammar is eventually periodic with any

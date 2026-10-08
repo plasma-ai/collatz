@@ -113,7 +113,7 @@ filing gate over the default branch's Lean tree as it stood on
 2026-09-07T16:43:09Z, keyed to the Lean build inputs, and carries forward over
 later changes to them while the ordinary gate passes and the statement is
 unchanged in meaning (`docs/verification.md` "Exact subjects and durable
-evidence", the carry-forward rule of 2026-10-04, which overrides the grade's
+evidence", the carry-forward rule, which overrides the grade's
 own wording); a change to the statement's meaning ends coverage of the new tree
 until the claim is re-graded. On 2026-10-04 a non-author ran the clean-checkout
 gate over the default branch's Lean tree as it stood on 2026-10-04T22:49:57Z
@@ -159,7 +159,7 @@ set of convergent starts; that additional bridge remains unproved.
   account: the old rule's re-binding route, superseded by the carry-forward
   rule, under which the graded account's warrant carries forward from the
   filing gate (above) and no re-binding decision is owed.
-- [x] Coverage of later Lean trees. Under the carry-forward rule of 2026-10-04
+- [x] Coverage of later Lean trees. Under the carry-forward rule
   (`docs/verification.md` "Exact subjects and durable evidence") no fresh
   non-author clean gate is owed after a later change under `lean/`: the
   warrant carries forward from the filing gate while the ordinary gate passes

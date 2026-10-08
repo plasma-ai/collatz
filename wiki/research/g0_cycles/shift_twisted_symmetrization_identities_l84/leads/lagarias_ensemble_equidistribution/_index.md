@@ -84,7 +84,7 @@ shelf-held as
 [[../library/lagarias_1990_rational_cycles/_index|Lagarias 1990, whose
 card is claims checked for Theorem 2.1 only; Section 4 lies outside its
 read record]]; the Section 4 statements above were read against the
-held scan's page images (pp. 47-50) on 2026-10-07, without the proofs.
+held scan's page images (pp. 47-50), without the proofs.
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|L172's
 prior-art door waits on the same paper's Cor. 2.1b and p. 37
 dichotomy]].

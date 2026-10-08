@@ -14,8 +14,7 @@ updated: 2026-10-07T19:33:04Z
 ***
 
 Kevin Knight, *Collatz High Cycles Do Not Exist*,
-[HAL hal-04261183v1](https://hal.science/hal-04261183v1), paper dated
-23 September 2023, deposited 26 October 2023. The
+[HAL hal-04261183v1](https://hal.science/hal-04261183v1), paper, deposited 26 October 2023. The
 [[knight_2026_high_cycles/_index|source digest records the held version and reading limits]].
 All locations below refer to that preprint, not the journal edition.
 PDF indices are zero-based; file pages are one-based.
@@ -35,8 +34,7 @@ class of balanced or Christoffel words.
 **Read status: claims checked**, limited to the displayed statement and the
 listed definitions; the proof is unread. The displayed statement and the
 listed definitions were compared against page images. The trivial-cycle
-boundary is the exception \((k,x)=(2,1)\) computed below, recorded on
-2026-10-07 in place of the earlier note that it was unresolved; the
+boundary is the exception \((k,x)=(2,1)\) computed below; the
 correspondence to the corpus terminology remains unresolved. No complete,
 unqualified theorem import or blanket claims-checked status is asserted.
 

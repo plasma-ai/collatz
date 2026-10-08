@@ -103,7 +103,3 @@ survive the parity-void cell B~_11(1). The width-law lesson of
 stands: both closed-form width extrapolations died at depth 8
 while every fenced value survived -- extrapolation is not a
 route, mechanism is.
-
-On 2026-10-07 the sign-transport item was corrected: it had said
-L273 transports spine mechanism work between the signs, though
-L273 excludes the spine tables as coupled reads.

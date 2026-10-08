@@ -213,10 +213,6 @@ verified ranges of size delta^m, the ceiling itself -- so the floor route is
 brute force restated, not an amplifier. Author-recorded (tier 0): no independent
 verification record (revision, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named here.
-On 2026-10-07 the statement's gloss on L183 was corrected to say that
-L183's per-consumer machine check covers Hercher's Theorem 23 and
-Corollary 24 rows 1-3, not the by-product rows, which rest on printed
-Theorem 21.
 
 **Literature.** The three printed inputs are all shelf-held:
 [[../library/hercher_2023_no_mcycles_91/_index|the cycles shelf's Hercher 2023 card

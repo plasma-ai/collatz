@@ -105,9 +105,9 @@ and the propositional composition itself ("if both branches are impossible,
 the face is empty" is the whole warranted composition). The rider obstruction
 proves a bridge is NEEDED; it does not supply one. No branch theorem, four-gap
 exhaustiveness, "all other methods closed", or necessity/design-law sentence
-survives. A card that report read for this subject, L325, changed after it: on
-2026-09-05 the Significance and 'Scope and later progress' paragraphs of its
-card body were rewritten to record that L683 supplies the reciprocal-sum floor
+survives. A card that report read for this subject, L325, changed after it:
+the Significance and 'Scope and later progress' paragraphs of its card body
+were rewritten to record that L683 supplies the reciprocal-sum floor
 and that L325(e) composes with it to exclude the tame face; L325's statement,
 proof, evidence and tier were unchanged by that rewrite, and that report read
 the earlier text.

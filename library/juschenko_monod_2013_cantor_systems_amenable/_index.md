@@ -122,8 +122,7 @@ The corpus's paraphrases of Theorem A and Corollary B agree with the
 print; the minimality and embedding arguments on the odometer lead are
 the lead's own and are not checked here.
 
-**Finite presentation (note of 2026-10-06).** An unrefereed 2026 release
-preprint, carded at
+**Finite presentation.** An unrefereed 2026 release preprint, carded at
 [[openai_2026_infinite_finitely_presented_simple_amenable_group/_index|OpenAI (2026): an infinite finitely presented simple amenable group]],
 claims to construct an infinite finitely presented simple amenable group
 (its Theorem 1.1; claims checked there, proofs not verified) and presents

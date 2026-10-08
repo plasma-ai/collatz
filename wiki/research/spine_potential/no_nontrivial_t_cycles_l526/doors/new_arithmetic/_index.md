@@ -51,9 +51,6 @@ candidate proof at every convergent level j >= 4 on
 open row (no tier; one independent audit filed, ungraded), which
 closes it with the Wronskian ladder and no arithmetic beyond it;
 the stratum stays open here until that row holds a verified tier.
-On 2026-10-07 the earlier sentence that nothing prices this
-stratum was replaced by this one, and the barrier sentence above
-was narrowed to the three families the cited claims prove. The RC-0
-discharge map
+The RC-0 discharge map
 ([[theory/g0_cycles/L367_rc0_statement/_index|L367]]) is the standing
 frame any new stratum must discharge into.

@@ -162,8 +162,7 @@ verified here; no claim tier or L302 fence is changed.
 
 A separate [[tao_2019_almost_all_orbits/evidence/verify/source_statements/_index|source-fidelity record with exact inputs and clause boundaries]]
 reports PASS — refutation-failed for the selected literal Tao statements,
-necessary explicit definitions and source-versus-class qualifications as of
-2026-09-11. The earlier author reading records above remain historical. This
+necessary explicit definitions and source-versus-class qualifications. The earlier author reading records above remain historical. This
 filing paragraph and generated navigation are outside that reviewed subject. No
 source or consumer proof, class identification, import, application, transfer,
 dependency standing or tier is verified; the existing source fences and

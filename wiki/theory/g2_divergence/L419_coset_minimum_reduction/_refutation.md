@@ -38,6 +38,4 @@ recorded standing. The qualified successor is
 statement qualified the filed and unfiled inputs separately; that statement was
 in turn refuted as stated and re-scoped in place to an unconditional elementary
 coset dictionary and a conditional reduction, so L568 does not carry this
-card's exact and bidirectional reduction. This paragraph was corrected on
-2026-10-07; it had called L568 the corrected proposition consuming every filed
-input at its own tier.
+card's exact and bidirectional reduction.

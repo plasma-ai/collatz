@@ -64,8 +64,8 @@ the path and vocabulary repairs its page lists; its checks and frozen
 subject are unchanged, the finding of the D/E batch's license that its
 page audit tests is retained verbatim beside it, and its verdict-time
 ledger is read as it stood at the verdict's filing on
-2026-07-31T10:19:04Z. Rerun from this repository on 2026-09-17 it
-exits 0 with terminal line `AUDIT_RESULT PASS (verdict witness
+2026-07-31T10:19:04Z. Rerun from this repository, it exits 0 with
+terminal line `AUDIT_RESULT PASS (verdict witness
 reproduced: refuted-as-stated)`, every planted control observed. This
 record carries the verdict and every deciding witness in full.
 

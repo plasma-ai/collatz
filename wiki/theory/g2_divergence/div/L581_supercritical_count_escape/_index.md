@@ -112,9 +112,7 @@ row); the creature's hypothesis fails (eventually periodic); the
 constant-stride ghost is not a T-orbit and A, S, nu are undefined on it.
 
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its author,
-tier 0. On 2026-10-07 the Roadmap's account of the corollary's citation
-was corrected from the refuted L584 to its remint L583, which the
-statement cites; the statement is unchanged. The CLAIM sentence carries
+tier 0. The CLAIM sentence carries
 landed kernel content: the six plain-namespace modules at
 `lean/Collatz/G2Divergence/L581_SupercriticalCountEscape/` (`Content.lean`,
 `Clause326iii.lean`, `GlobalCap.lean`, `GlobalCapDischarge.lean`,
@@ -140,7 +138,7 @@ and
 [[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/l326_global_cap_correspondence|l326_global_cap_correspondence]]
 under `evidence/verify/` await their non-author fidelity audit. A
 dependency card the batch report retained there read for this claim, L325,
-changed after it: on 2026-09-05 the Significance and 'Scope and later
+changed after it: the Significance and 'Scope and later
 progress' paragraphs of its card body were rewritten to record that L683
 supplies the reciprocal-sum floor and that L325(e) composes with it to
 exclude the tame face; L325's statement, proof, evidence and tier were

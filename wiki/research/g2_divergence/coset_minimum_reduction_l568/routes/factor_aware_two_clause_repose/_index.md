@@ -33,10 +33,7 @@ surviving shape of the
 after the displayed inequality was refuted at exact census classes: no
 pure per-factor order statement recovering the display at all
 `r < r_0` exists, so the import survives only split into an arithmetic
-tail plus a certified finite window. On 2026-10-07 the census figures
-in obstruction 1 were corrected to the recomputation recorded on that
-lead: the earlier deficit range 1.7× to 56.3× and frozen-window law
-`[onset, ~Δ/log₂ 3]` did not match the failing windows.
+tail plus a certified finite window.
 
 **Why no pure order statement survives.** The obstruction is
 four-part, each part exact:

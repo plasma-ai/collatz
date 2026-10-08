@@ -131,7 +131,7 @@ T odd branch composed with the doubling inverse). The group-theoretic
 face (amenable or paradoxical) and the operator face (reducing
 subspaces) become two readings of one localization.
 
-**A certificate shape at pseudogroup grade (2026-10-06).** An unrefereed
+**A certificate shape at pseudogroup grade.** An unrefereed
 release preprint,
 [[../library/openai_2026_thompsons_group_f_nonamenable/theorem_1_1|whose Theorem 1.1 claims that Thompson's group F is not amenable]]
 (carded; claims checked, proof not verified), reaches the paradoxical

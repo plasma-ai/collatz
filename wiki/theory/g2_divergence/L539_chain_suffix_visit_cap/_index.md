@@ -83,8 +83,8 @@ sign-blind summability calculation proves the visit cap.
 claim beside the KS-mass consumer whose superseded window-to-run closing
 chain cited the chain-suffix visit cap]].
 
-**Standing and provenance.** Open: on 2026-10-07 the row was set to open,
-because the tree holds its statement and no proof of any of its clauses;
+**Standing and provenance.** Open, because the tree holds its statement and
+no proof of any of its clauses;
 the import cone does not supply one, L341(vi) itself being an analytic
 clause recorded at source standing and not re-derived in-tree.  What the
 tree does verify is recorded without inflating it: `evidence/main.py`
@@ -99,9 +99,8 @@ proof of the cap is filed in this repository.  L330 stands at tier 1 and
 L341 at tier 0.  The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is unchanged;
 there is no verification record to update because the claim has had no
-independent verification.  On 2026-10-07 the statement's glosses on L565 were
-corrected to name L565's superseded statement, since the re-scoped L565
-consumes no financing cap; clauses (a)--(c) are unchanged.
+independent verification.  The statement's glosses on L565 name L565's
+superseded statement, since the re-scoped L565 consumes no financing cap.
 
 **How to verify.** Compare clauses (a)--(c) against the recorded-frontier
 paragraph of the `spray_chain_pinning` door and the restatement of L565's

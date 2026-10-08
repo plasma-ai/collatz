@@ -24,7 +24,7 @@ Source: Jason P. Bell and Jeffrey C. Lagarias, *3x+1 Inverse Orbit Generating
 Functions Almost Always Have Natural Boundaries*,
 [held PDF](bell_lagarias_2014_genfun_natural_boundaries.pdf),
 [arXiv:1408.6884v1](https://arxiv.org/abs/1408.6884v1). The first-page strip
-is dated 28 August 2014; the internal date line is 22 August 2014, v4.3.
+is; the internal date line is 22 August 2014, v4.3.
 Both identify the same held file. It has 15 physical pages; all page numbers
 below are one-based **file pages**, not journal pagination. Printed page
 number 1 is visible on the first page. The

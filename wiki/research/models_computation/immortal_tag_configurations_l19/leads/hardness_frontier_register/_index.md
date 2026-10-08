@@ -127,7 +127,7 @@ their shells; nothing here kills a word or asserts a tier.
   exponent 2 is pinned above (Theorem 2.3, p. 238; Conjecture 3,
   p. 232, on the card).
 
-- **Release intake rows (2026-10-06).** New undecidability results
+- **Release intake rows.** New undecidability results
   from the OpenAI Math release of 2026-10-06, unrefereed manuscripts
   carded in the library at claims-checked grade with no proof verified,
   except (iii), read in the release's source only, and (iv), the

@@ -127,8 +127,8 @@ of the real case of that corollary, with six differences listed there.
 hypotheses and Theorem 2 — was read clause by clause on the page image and
 in the text layer; page 1 and the application on page 3 were read in the
 text layer, and the references on page 9; the digest's outline of §3 was
-compared with the page images of pages 3–9 on 2026-10-07. The proof of
-Theorem 1 is not verified and the list (1) was not checked.
+compared with the page images of pages 3–9. The proof of Theorem 1 is not
+verified and the list (1) was not checked.
 
 ## Extracted result
 

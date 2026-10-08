@@ -34,11 +34,11 @@ the theta family pages
 [[research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/_index|surplus_demand_law]])
 await outstanding literature retrievals before anything is minted from
 them; this route consumes their displays and the published theorems,
-and mints nothing.** Correction (2026-10-07): the surcharge question
-below was carried as settled only at derivation-audit level; the
-printed exponents of VW 1991 and SV 2007, as their cards read them,
-both carry the finite-place `1 +`, so the YES branch (μ = 1 + θ, the
-0.825K ceiling) is the prints' reading too.
+and mints nothing.** The surcharge question below is settled at
+derivation-audit level, and the printed exponents of VW 1991 and SV
+2007, as their cards read them, both carry the finite-place `1 +`, so
+the YES branch (μ = 1 + θ, the 0.825K ceiling) is the prints' reading
+too.
 
 ## The dividend
 

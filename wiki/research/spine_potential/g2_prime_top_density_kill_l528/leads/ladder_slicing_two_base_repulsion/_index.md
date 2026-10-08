@@ -58,11 +58,7 @@ lacks (link 2), and the pair itself is link 4's construction. The sign
 discipline is built in: the UNWINDOWED form of the minimum statement is false
 (a principal hover coset exists at the (19,12) rung), so any argument ignoring
 the window offsets proves a falsehood — the offsets are the additive datum's
-footprint, consumed as the (u, v) data. On 2026-10-07 this paragraph and
-link 2 were corrected to L568's re-scoped statement (they had cited its
-refuted reduction and both-primes clause as held), and link 3's dimension
-hypothesis, which read "when the dimensions sum past 1", was corrected to the
-print's.
+footprint, consumed as the (u, v) data.
 
 The path, one link per entry:
 
@@ -199,7 +195,7 @@ windows against the wild-place depth of its digit ledgers is controlled by a
 theorem family whose only inputs are dimension and base-invariance — no
 heights, no measures, no logarithmic forms.
 
-**2026-10-06, method note for the link-4 regime gate.**
+**Method note for the link-4 regime gate.**
 [[../library/openai_2026_entropy_rate_dimension_formula_self_similar_measures/_index|The
 2026 release preprint on the entropy-rate dimension formula]] (an
 unrefereed manuscript; claims checked, proofs not verified) claims

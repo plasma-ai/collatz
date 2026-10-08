@@ -37,7 +37,7 @@ evidentiary weight — the run is the evidence.
 `assets/frozen_subject/` retains the claim folder as it stood
 on 2026-07-30, at its paths of that day under `math/` (the pages with a
 `.txt` suffix, so that they are not read as live wiki pages), taken from the
-history on 2026-10-03 while it held those bytes; the regenerated 33.8 MB
+history while it held those bytes; the regenerated 33.8 MB
 `evidence/output/classes.tsv` is omitted, since `verify/main.py`'s
 author-rerun leg, which runs the frozen program from this copy,
 regenerates and digests it.

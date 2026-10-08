@@ -216,7 +216,7 @@ Roadmap). On 2026-10-07 the Conventions sentence on enclosure directions
 and the Scope sentence on value-space shadows were qualified, as the
 grade's fourth condition requires (its G3 and G4), without touching the
 statement field. Dependency reading: L63 proved, tier 1, no
-`standing: stale` mark in the live ledger at this filing (2026-10-07), the
+`standing: stale` mark in the live ledger at this filing, the
 reading the grade's first condition requires; L63 consumes nothing, so
 there is no cycle. An accepted review is read at its filing, and a grade
 written conditional on a premise's tier is governed by its condition:
@@ -242,8 +242,7 @@ states its cap on (k_p >= 1, with k_p = p here; at p = 0 the cap would read
 1 <= 0), that review's Finding 1. The change to the `statement:` field made
 a new frozen subject, which the 2026-09-18 record does not warrant; the
 tier of the repaired statement rests on the 2026-10-07 grade alone. An
-earlier fresh-context refutation review described on this card through
-2026-09-18 -- re-deriving the telescoping and 6x identities by hand,
+earlier fresh-context refutation review -- re-deriving the telescoping and 6x identities by hand,
 auditing the enclosure direction at every consumption site, re-running the
 evidence with two risk-direction mutations caught, and pressing three
 attack legs (a blind schedule and ledger re-derivation, a kill audit with a

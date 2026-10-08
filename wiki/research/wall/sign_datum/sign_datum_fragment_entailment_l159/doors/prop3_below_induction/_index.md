@@ -24,8 +24,7 @@ updated: 2026-10-07T21:05:57Z
 
 ***
 
-**Status: open.** The gloss of A0 below was corrected on 2026-10-07
-to L159's definition, from "universal quantifier available".
+**Status: open.**
 
 **The proposition (conjectured).** Over A0 -- L159's per-instance
 congruence arithmetic on closed numerals, with no exponent quantifier

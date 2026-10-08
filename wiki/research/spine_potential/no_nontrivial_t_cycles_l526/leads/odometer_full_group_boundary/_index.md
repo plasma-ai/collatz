@@ -93,7 +93,7 @@ amenable as a direct citation, no extension of the technology
 needed. What remains open in that sibling's cell is exactly what
 expansion adds, which is this boundary read from the other side.
 
-**Consistency check against unrefereed 2026 manuscripts (2026-10-06).**
+**Consistency check against unrefereed 2026 manuscripts.**
 Two release preprints touch this boundary and leave it where it is; both
 are carded with claims checked and no proof verified.
 [[../library/openai_2026_thompsons_group_f_nonamenable/theorem_1_1|Theorem 1.1 of the Thompson manuscript]]

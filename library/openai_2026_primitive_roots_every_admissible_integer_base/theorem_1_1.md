@@ -91,8 +91,7 @@ record. The theorem counts primes in dyadic intervals and says nothing
 about the prime divisors of a prescribed sequence such as 2^E - 3^k, about
 the order of 2 modulo a composite modulus, or about the position of
 discrete logarithms; the row's three bridges no longer serve L568's
-every-rung target, for which the market killed the A_2 route on 2026-10-07,
-and
+every-rung target, for which the market killed the A_2 route, and
 [[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73's clause (vi)]]
 shows that no rung with E odd and k even has a prime divisor in A_2.
 Consumers disclose the claims-checked, unrefereed standing of this source

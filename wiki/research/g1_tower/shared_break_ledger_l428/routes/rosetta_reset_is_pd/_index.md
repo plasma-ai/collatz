@@ -36,8 +36,7 @@ record elsewhere: the biconditional is
 L305 join (the first identity of the join display) is
 [[theory/g1_tower/L593_first_attainer_financing_law/_index|L593]]'s join
 clause, both proved at tier 0; the L241 residue and the spacing law are
-not claims of record. (Disclosed 2026-10-07: the page had posed all
-three as unminted.)
+not claims of record.
 
 **The dictionary.** On a positive shortcut-T orbit with anchors, depths,
 gaps, and clearances per [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier read live): for consecutive

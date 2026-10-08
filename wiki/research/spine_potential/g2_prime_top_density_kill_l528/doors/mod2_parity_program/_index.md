@@ -26,7 +26,7 @@ updated: 2026-10-07T20:56:12Z
 assessed against it. A candidate's death is recorded on this door
 with its brick, never re-walked.**
 
-On 2026-10-07 the periodic-pattern ground was restated to the
+The periodic-pattern ground follows the
 general_orbit_cardinality_criterion lead's own record: its gated theorem
 is least period exactly 15, periods 2–14 are author-recorded computation
 reports with zero survivors, no universal period-1–14 theorem is

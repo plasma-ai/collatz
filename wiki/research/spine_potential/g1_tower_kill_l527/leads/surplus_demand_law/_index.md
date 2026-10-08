@@ -39,9 +39,7 @@ its own tier-0 candidate rung and
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](E) at ledger
 tier 1; the barrier flag is a failed approach with its obstruction, and
 its walling-brick candidate is prose judgment, not a theorem. This entry
-is a lead and carries no claim id.** On 2026-10-07 this page's citation of
-the L614 reviewer verdict was corrected from "clause (e)" to its filed
-scope, COROLLARIES 1 and 2. Runnable check:
+is a lead and carries no claim id.** Runnable check:
 [evidence/main.py](evidence/main.py). The surplus-demand comparison, the
 mantissa identity, and the virtual-lock legs decide by exact
 integer/rational arithmetic (the surplus comparison by the exact integer

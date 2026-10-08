@@ -81,8 +81,7 @@ cites this paper as "accepted for publication in Izv. RAN. Ser. Mat.";
 the note has one theorem ("Theorem 1") and displays (1.1)–(1.4), so the
 corpus's "Theorem 1.1", "(1.7)–(1.13)", "Remark 1.1/1.2" and
 "Corollary 1.1", cited on pages that never write the id, are this
-paper's. The arXiv author listing for Igor Rochev (checked
-9 September 2026) holds 0811.1547, 0812.2921 (with Krattenthaler,
+paper's. The arXiv author listing for Igor Rochev holds 0811.1547, 0812.2921 (with Krattenthaler,
 Väänänen and Zudilin), 1006.5413 and 1102.2014 only.
 
 ## Digest and reading status

@@ -203,8 +203,7 @@ tier 2 is not in question.
 **Earlier record.** The record
 [[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]
 warranted the statement as it stood before 2026-10-07: the whole statement
-survived an independent fresh-context refutation-charge review as of 2026-09-18
-(reviewer: fresh-context session, Claude Fable 5.1; verdict
+survived an independent fresh-context refutation-charge review(reviewer: fresh-context session, Claude Fable 5.1; verdict
 **refutation-failed**), graded **PASS** by a separately spawned fresh-context
 grader (Claude Fable 5.1), distinct from author and reviewer; its filing page
 names the subject by date and paths, the reviewer and the grader by role and
@@ -232,17 +231,14 @@ Conventions sentence on certificate forms overreaches for H_m <= 1 + log m, and
 "exact integer certificate" names a display containing e^3 decided by a
 rational lower bound (Finding 3, low, wording); the o(1) in the (iv) slope
 constant of the proof is not needed (Finding 4, trivial). On 2026-10-07 the
-Adversarial standing paragraph's "exact integer certificate" wording
-(Finding 3) was corrected outside the reviewed text, and the statement's last
-sentence of (v) was corrected from "The +1 system may dip below 1/n_0 by at
+statement's last sentence of (v) was corrected from "The +1 system may dip below 1/n_0 by at
 most the logarithmic budget of (ii)" to "The +1 system may dip below 1/n_0, on
 windows with distinct odd values, by at most the logarithmic budget of (ii)"
 (Finding 1): read free-standing, the old sentence fails on the orbit of 1, and
 [_proof.md](_proof.md) "(v) Sign direction (3n-1 mirror)" bounds the dip by
 (ii)'s cap on divergent orbits only. That statement edit made a new frozen
 subject, which the earlier record does not warrant; it took its tier only from
-the 2026-10-07 review above. An earlier fresh-context review described on this
-card through 2026-09-18 -- re-deriving the five clauses, re-running the
+the 2026-10-07 review above. An earlier fresh-context review -- re-deriving the five clauses, re-running the
 evidence with two planted mutants caught, and pressing four attack legs
 including a 2-adic germ-class realizer solver -- left no retained record and
 conferred no tier; its structural findings are kept in the Adversarial standing

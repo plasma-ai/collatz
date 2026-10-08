@@ -27,10 +27,9 @@ updated: 2026-10-07T21:18:48Z
 A reformulation route per the corpus law's reformulation-entry contract:
 implication direction and bridge obligation stated below; the route's
 standing rests on the bridge, not the reformulation. Tier-0 throughout.
-Corrected 2026-10-07: target H was stated as "closure never produces
-u, v", which the ledger identity makes vacuously true and which does
-not imply L526; it now reads "closure produces u, v", and the adelic
-restatement names the odd finite places.
+Target H reads "closure produces u, v"; the form "closure never
+produces u, v" is vacuously true by the ledger identity and does not
+imply L526.
 The corner-parity ancestor of this statement lives on
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/quadratic_genus_sign_ledger/_index|the
 quadratic genus sign ledger]]; this entry is the all-parity, one-bit

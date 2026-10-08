@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:34:09Z
-updated: 2026-10-03T02:29:25Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/wall/drift/L134_depth_capacity_ledger/evidence

@@ -21,9 +21,9 @@ updated: 2026-10-07T22:31:16Z
 ***
 
 **Status: open — the F1 half is discharged by citation; F2 is the
-remaining gap.** On 2026-10-07 this page was corrected: L566, re-scoped
-to a conditional template, consumes neither leg, so landing F2 serves
-L396's own forced structure, not L566's SAT hypothesis.
+remaining gap.** L566, re-scoped to a conditional template, consumes
+neither leg, so landing F2 serves L396's own forced structure, not
+L566's SAT hypothesis.
 
 **The F1 half, carried.** The bare-divergence form is ALREADY a proved row
 (tier 0): [[theory/wall/foundations/L45_depth2_reentry_forcing/_index|L45]](iii)

@@ -30,10 +30,6 @@ route, filed separately because its value is independent of that
 route's mechanism: it is the one form of the band kill stated in the
 language every analytic-number-theory reader of the problem already
 speaks.
-On 2026-10-07 the print-status sentences were corrected against the
-held Garcia-Tal PDF: the page had said no o(X) count of a divergent
-orbit's odd points is in print, but the paper's window bound (6) and
-its Corollary 1 give one.
 
 ## The statement
 

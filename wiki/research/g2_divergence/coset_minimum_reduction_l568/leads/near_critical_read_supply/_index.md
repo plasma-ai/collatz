@@ -42,11 +42,7 @@ both visit quantifiers, and the refutation is a theorem, not a census.  What
 survives is sharper: any positive supply statement must add a genuinely
 orbit-global gate (clause 5).  The lead also records the exact
 lowest-endpoint read classification (clause 1), which names the carry
-coordinate any surviving nonlocal law must act on.  On 2026-10-07 clause
-8(e)'s sentence that no census at any computable rung can exhibit a
-lowest-endpoint read along an actual orbit was corrected to what it is, an
-expectation under the uniform-landing model: clause 6(b)'s plus/read pin is a
-first-upcross landing that reads at its lowest endpoint.
+coordinate any surviving nonlocal law must act on.
 
 **Coordinate.**  That of
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/endpoint_height_reach/_index|endpoint_height_reach]],
@@ -209,7 +205,7 @@ since `|2^A - 3^K| = 1` has only its small classical solutions.  Convergent
 denominators are unbounded and convergents are in lowest terms, so the
 family is cofinal and coprime.  Only the elementary convergent theorem is
 consumed; no anchored effective-irrationality input (CV1 respected).  The
-CF ladder carried by L261 (tier 0; as of 2026-09-17 it read tier 2) supplies
+CF ladder carried by L261 (tier 0; it read tier 2) supplies
 standing context: its certified convergents include `84/53`, `485/306`,
 `1054/665`.  **`(233,147)` is a semiconvergent, not a convergent**
 (`233/147 = (2*84+65)/(2*53+41)`); it is

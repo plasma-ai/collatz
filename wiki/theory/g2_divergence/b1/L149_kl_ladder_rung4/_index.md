@@ -249,12 +249,11 @@ adjustments its page declares) under
 [[theory/g2_divergence/b1/L149_kl_ladder_rung4/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, without a report or grade; no record of the
 review (subject revision, paths read, verdict, grade) is retained,
-so it confers no tier. On 2026-09-11 the gamma_k comparison list in
-the body was annotated: its values through k = 9 come from
-Krasikov-Lagarias Table 2, and Applegate-Lagarias 1995 Table 4.1
-prints different digits at k = 2, 5, 7, 9 (claims checked;
-certificates unverified); the printed entries remain comparison
-data, not certificates, and the statement and proof are unchanged.
+so it confers no tier. The gamma_k comparison list in the body takes
+its values through k = 9 from Krasikov-Lagarias Table 2, and
+Applegate-Lagarias 1995 Table 4.1 prints different digits at k = 2,
+5, 7, 9 (claims checked; certificates unverified); the printed
+entries are comparison data, not certificates.
 
 ## Roadmap
 

@@ -40,8 +40,8 @@ use:
 - **The analytic route self-kills by budget.** Deciding a single bin
   needs error below 1; square-root cancellation on the relevant
   exponential sums leaves an error on the order of sqrt(N) = 2^5640,
-  N the number of corner words (the figure the obstruction map pins;
-  corrected 2026-10-07 from 2^5500). This is the
+  N the number of corner words (the figure the obstruction map pins).
+  This is the
   same counting no-go recorded on the
   [[theory/g0_cycles/L229_w92_window/obstruction_map|obstruction map]]
   (the equidistribution channel), seen from the character side.

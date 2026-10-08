@@ -19,12 +19,12 @@ updated: 2026-10-07T13:04:15Z
 
 Terence Tao, *The Dichotomy Between Structure and Randomness, Arithmetic
 Progressions, and the Primes*. The inspected source is
-[arXiv:math/0512114v2](https://arxiv.org/abs/math/0512114v2), dated 31 December
-2005, with 27 PDF pages. The arXiv record describes a full-length submission for
-the 2006 ICM and lists 30 pages in its comments; the locators here follow the
-held 27-page rendering. The folder's 2006 year denotes the ICM association, not
-the preprint date. No separate publisher version was inspected. The PDF is not
-bundled; public availability is not treated as redistribution permission.
+[arXiv:math/0512114v2](https://arxiv.org/abs/math/0512114v2),, with 27 PDF
+pages. The arXiv record describes a full-length submission for the 2006 ICM and
+lists 30 pages in its comments; the locators here follow the held 27-page
+rendering. The folder's 2006 year denotes the ICM association, not the preprint
+date. No separate publisher version was inspected. The PDF is not bundled;
+public availability is not treated as redistribution permission.
 
 ## Digest
 

@@ -185,7 +185,7 @@ recomputes at every threshold-claiming height with threshold
 extremality (the recorded rationals are the extreme passing ones),
 k <= 40 table extension, and the k = 40 full death ledger.
 
-**Standing.** As of 2026-09-18T00:26:09Z the statement's clause (ii) was
+**Standing.** The statement's clause (ii) was
 **refuted-as-stated** on its upper implication over num/den > 2 by an
 independent fresh-context refutation-charge review (reviewer:
 fresh-context session, Claude Fable 5.1), graded **PASS** with no tier
@@ -222,14 +222,14 @@ statement is a new frozen statement that the record does not warrant
 at any tier: it is author-recorded (tier 0), and the fresh
 refutation-charge review it called for is the second record, next.
 
-The repaired statement was reviewed afresh as of 2026-09-18T02:48:12Z by a
+The repaired statement was reviewed afresh by a
 second independent fresh-context refutation-charge review (reviewer:
 fresh-context session, Claude Fable 5.1), verdict **refutation-failed**: every
 clause survived, with six findings, none a counterexample or an unsupported
 load-bearing step; the record is retained under
 [[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]].
 That reviewer disclosed that the card was read as one file, so its then Standing
-and Roadmap prose (card lines 181-297 as of 2026-09-18T02:48:12Z, carrying the
+and Roadmap prose (card lines 181-297 carrying the
 first review's verdict and witness and the account of an earlier unretained
 pass) entered context although the assignment excluded it, as did the
 one-sentence `verify/` link line of `evidence/_index.md`; the record's grader
@@ -252,7 +252,7 @@ presentation Finding 4 asked for. The grade asserts no tier. Tier 1 needed
 L47, L497 and L498 at tier 1 and a fresh review of the statement as it now
 stands; that review is the third record, next.
 
-The statement as it now stands was reviewed as of 2026-09-18T04:19:12Z by a
+The statement as it now stands was reviewed by a
 third independent fresh-context refutation-charge review (reviewer:
 fresh-context session, Claude Fable 5.1), verdict **refutation-failed**: every
 clause survived nine attacks structurally disjoint from the first two cycles —
@@ -267,8 +267,7 @@ counterexample or an unsupported load-bearing step; the record is retained
 under
 [[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_3/_index|evidence/verify/refutation_review_3/]].
 The separately spawned fresh-context grader (Claude Fable 5.1) graded it
-**PASS**, the tier-1 acceptance, asserting tier 1 for L115 as of
-2026-09-18T04:19:12Z effective only once L47, L497 and L498 stand at tier at
+**PASS**, the tier-1 acceptance, asserting tier 1 for L115 effective only once L47, L497 and L498 stand at tier at
 least 1 with no stale mark in the live ledger, each promoted before L115. That
 condition was met on 2026-09-18, when the graded records of L47, L48, L498
 and L497 were filed and their tiers moved in that order before this card's: L115
@@ -296,8 +295,8 @@ clause (iii) scope sentence was corrected from "Nothing is asserted for E in
 Finding 2 of the third review's report suggests. That is a change to the
 `statement:` field, so the corrected statement is a new frozen subject: this
 record warrants the statement as it stood before 2026-10-07 and none of its
-later text. Reassessed on 2026-10-07 under `docs/verification.md` "Grading and
-claim standing", as the fourth record's grade asks, this record's acceptance
+later text. Under `docs/verification.md` "Grading and claim standing", as
+the fourth record's grade asks, this record's acceptance
 also does not extend to clause (ii)'s parenthetical "L = 256 is too short to
 separate from 2", which stood verbatim in the text it accepted. Its report read
 that clause at the threshold ladder's resolution ("maxcol·256^256 ≥ 511^256, so
@@ -307,7 +306,7 @@ exact"), the neighboring-quantity check that the audit checklist's pattern
 record's exact witness, below, refutes the clause in that text too. Its findings
 on the theorems of parts (i) to (v) are unaffected.
 
-As of 2026-10-07 L115 is author-recorded (tier 0), because the fourth review's
+L115 is author-recorded (tier 0), because the fourth review's
 governing grade asserts no tier and no record warrants the statement as it now
 stands. The statement as frozen on 2026-10-07 (the `statement:` field with its
 in-statement convention and [_proof.md](_proof.md), with `evidence/main.py`,
@@ -385,11 +384,10 @@ Part (iii) is conditional on its two rate inputs at the standings on
 their own cards: L497's floor and L498's decay bound both read tier 1
 in the live ledger, each on its own graded record (before those
 records were filed on 2026-09-18, L498 read tier 0 when the first
-review read it as of 2026-09-18T00:26:09Z — its Finding 2, a tier-0 load-bearing citation for
-(iii); L497 read tier 1 then and was lowered on 2026-09-18T01:58:31Z;
-the second review of 2026-09-18T02:48:12Z and the third as of
-2026-09-18T04:19:12Z read both, and L47, at tier 0), and part (ii)'s
-block superset is L497(i). Tier 0 as of 2026-10-07, as the Standing
+review read it— its Finding 2, a tier-0 load-bearing citation for
+(iii); L497 read tier 1 then and was lowered;
+the second review of 2026-09-18T02:48:12Z and the third read both, and L47, at tier 0), and part (ii)'s
+block superset is L497(i). Tier 0 as the Standing
 paragraphs above say. An independent fresh-context verification pass
 (exact arithmetic throughout) is described here as having reproduced the
 fragment ladder from the statement text alone with the exact ledger
@@ -437,7 +435,7 @@ declaration is planned for this claim; kernel status: none.
   mark, in the order L47, L48, L498, L497, L115; it does not extend to the
   vacuity sentence, which stood verbatim in that text. The first two
   records assert no tier: the first reviewed the pre-repair
-  statement, the second the statement as of 2026-09-18T02:48:12Z before the
+  statement, the second the statement before the
   surface repairs; the earlier pass this card describes (exact arithmetic,
   ledger identity to k = 1500, all sixteen certificate cells re-derived) left
   none.

@@ -32,10 +32,10 @@ no nonidentity affine stabilizer. Exit 0 = green.
 (2,3)-deformed binomial structure may admit a q-Lucas-style EXACT
 evaluation law — a phase ledger evaluated at the point (arg f, never a
 magnitude), consuming only the cell relation, with the twin fibers as
-built-in positive controls. Corrected 2026-10-07: the 47/100 count is
-the scalar law's alone, the visible-affine instantiation died by
-finding no stabilizer, and the channelized law's survival is that of an
-identity, as `evidence/verdict.md` records.
+built-in positive controls. The 47/100 count is the scalar law's
+alone, the visible-affine instantiation died by finding no stabilizer,
+and the channelized law's survival is that of an identity, as
+`evidence/verdict.md` records.
 
 ## What survived and what died (evidence/, re-run from this location)
 

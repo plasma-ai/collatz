@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:17:57Z
-updated: 2026-10-03T02:24:04Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/g2_divergence/b1/L10_parity_words_above_floor/evidence

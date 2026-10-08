@@ -29,17 +29,17 @@ entry, compose: G0's first two ranked doors -- the M92+ residue
 and genuinely new arithmetic consuming Delta > 0 -- and the G2'
 center gate become one shared target on one 4-term S-unit
 family. The composition, not any single link, is this observation.
-Corrected 2026-10-07: two inputs are weaker than this entry first
-recorded. L568 was refuted as stated by batch fresh-context
-verification and re-scoped in place to its elementary coset
-dictionary plus a conditional reduction, so its ladder recurrences
-and recursive domain are finite data of a superseded statement,
-citable but never relied on. The two-defect frontier door records
-the 4-term S-unit premise and the 92.8/76.0-percent closure pair as
-unsupported: the collapsed two-defect object is a three-monomial
-integer with a moving quotient, not a fixed-coefficient 4-term
-S-unit equation under any normalization found. Links 1, 2 and 4 and
-the Upgrade below rest on those premises until they are re-derived.
+Two inputs are weaker than the composition needs. L568 was refuted
+as stated by batch fresh-context verification and re-scoped in
+place to its elementary coset dictionary plus a conditional
+reduction, so its ladder recurrences and recursive domain are
+finite data of a superseded statement, citable but never relied
+on. The two-defect frontier door records the 4-term S-unit premise
+and the 92.8/76.0-percent closure pair as unsupported: the
+collapsed two-defect object is a three-monomial integer with a
+moving quotient, not a fixed-coefficient 4-term S-unit equation
+under any normalization found. Links 1, 2 and 4 and the Upgrade
+below rest on those premises until they are re-derived.
 
 **Link 1 -- the transport law.**
 [[theory/g0_cycles/L337_necklace_gcd_package/_index|L337's bilinear law

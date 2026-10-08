@@ -165,9 +165,8 @@ for l = 2..20 with l = 3 the single exception; the four rationing
 compares run both routes; the deficit formula, tolls, and
 cross-cap compare are exact; and the in-vivo census on the
 documented battery pins the lag-2 exclusion and reports the
-realized control pair loud. On 2026-10-07 depends_on was completed
-from [L312] to [L299, L300, L312]: the proof consumes L299's cap-3
-ramp with its exceptional cell O_max(3) = 1 and L300's (9, 14)
+realized control pair loud. Beside L312, the proof consumes L299's
+cap-3 ramp with its exceptional cell O_max(3) = 1 and L300's (9, 14)
 floor cell, both proved at tier 0.
 
 ## Roadmap

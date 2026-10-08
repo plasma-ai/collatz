@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:13:00Z
-updated: 2026-10-03T01:58:43Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence

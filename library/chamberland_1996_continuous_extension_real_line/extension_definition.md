@@ -106,8 +106,7 @@ extracted. The comparisons are author checks, not independent verification.
 
 A later [[chamberland_1996_continuous_extension_real_line/evidence/verify/extension_definition/_index|independent
 source-statement review]] returned **PASS (refutation-failed)** on the exact
-reviewed source records and permitted L171 attribution excerpts as of
-2026-09-11. The [original
+reviewed source records and permitted L171 attribution excerpts. The [original
 report](evidence/verify/extension_definition/assets/REPORT.md.txt)
 and [source map](evidence/verify/extension_definition/assets/SOURCE_MAP.md.txt)
 preserve the literal-definition and explicit-convention comparisons, exact

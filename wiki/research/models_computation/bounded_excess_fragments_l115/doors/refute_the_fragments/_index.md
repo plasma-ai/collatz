@@ -84,7 +84,7 @@ decay bound]] themselves (each tier 1 on its own graded
 refutation-charge review) or a failure beyond the verified
 horizons, which the all-k proofs close by induction, not sampling.
 
-**What the program missed.** As of 2026-09-18 an independent
+**What the program missed.** An independent
 fresh-context refutation-charge review refuted clause (ii) as it
 then stood, on its upper implication over num/den > 2 (witness
 m = 3, L = 512, E = 2, num/den = 3, k = 1: the hypothesis holds,
@@ -92,7 +92,7 @@ while S_2(1) = 1 > 3 (2/3)^512); the prongs above tested only the
 recorded cells, all at num/den <= 2. The clause now quantifies the upper implication over
 1 < num/den <= 2, which every certified cell satisfies. No record
 of this program is retained in this repository: it is research
-narrative and warrants no tier. As of 2026-10-07 L115 reads tier 0:
+narrative and warrants no tier. L115 reads tier 0:
 the governing grade of its fourth refutation-charge review,
 [[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_4/_index|evidence/verify/refutation_review_4/]],
 found one clause of the repaired statement refuted as stated and

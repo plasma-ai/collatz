@@ -39,11 +39,7 @@ Exit 0 = green.
 which is not modified here): where L601 states `L527 ⟺ TIF*` whole, this
 page discharges TIF*'s obligation on one stratum. Conventions as on L601:
 `ν(w)` the 2-adic seed, `DIV*(w) :≡ P_N(1+S_N) → ∞`,
-`α = log₂3 − 1`, `κ = 1/α`. On 2026-10-07 the rotation join's drift was
-renamed `G` (it had shared the letter `s` with the complexity slope), the
-Dubickas attribution below was marked unchecked, the 19/10 fence's rung
-was restated as candidate proof, and the quotation of
-tail_fed_floor_instrument was matched to its text.
+`α = log₂3 − 1`, `κ = 1/α`.
 
 ## The stratum kill
 

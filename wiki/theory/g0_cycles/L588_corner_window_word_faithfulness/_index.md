@@ -400,8 +400,7 @@ lemma. It is off by default.
 - [ ] Execute the recorded repair shapes at the owner's pen: relabel
   the \(x=1\) leg as historical boundary regression and add a
   page-coupled current qualifier/first-descent leg (the j = 123 sentence
-  was narrowed to the proved chain/realizability-cap family on
-  2026-10-07).
+  is narrowed to the proved chain/realizability-cap family).
 - [ ] Residual audit surfaces for any tier motion (any tier move
   is the auditor's). Highest-risk surfaces, named by the author chain: the
   headroom of the unrefined bound, which clears its cutoff by only \(0.017\%\),

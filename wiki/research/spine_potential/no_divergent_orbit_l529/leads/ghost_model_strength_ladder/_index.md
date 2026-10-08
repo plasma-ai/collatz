@@ -16,7 +16,7 @@ research_state: ready
 review_status: reviewed
 last_reviewed: 2026-10-03
 created: 2026-08-05T20:35:00Z
-updated: 2026-10-07T20:54:52Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/ghost_model_strength_ladder

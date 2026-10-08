@@ -99,10 +99,7 @@ own standing (proved, tier 0, author-recorded); and the
 post-crossover emptying rides the
 [[research/spine_potential/g1_tower_kill_l527/leads/anchor_free_zone/_index|anchor_free_zone]]
 lead, an open lead at tier 0 (author-recorded) whose own claim
-waits on a novelty question. (Corrected 2026-10-07: this sentence
-had given L600's standing as "author-recorded, open" and the lead's
-as a failed batch claim; the ledger row and the lead's own status
-line read as above.)
+waits on a novelty question.
 
 ## The displays
 

@@ -37,10 +37,9 @@ below has had its evidence re-run on bare python3 by a second reader,
 reproducing "ALL ASSERTED IDENTITIES HOLD" with the unfactored-modulus
 NOT-VERIFIED row and the (149,94) I >= 1920 certification; no review
 record is retained and an independent pass is still owed; the upgrade
-stands as tier-0 lead content and has no claim page of its own). On
-2026-10-07 this page's citations of the RECURSIVE DOMAIN and BOTH PRIMES
-clauses were repointed to L419, whose statement carries them; L568's
-re-scoped statement drops both. The same date records that (UW)'s
+stands as tier-0 lead content and has no claim page of its own). This
+page cites the RECURSIVE DOMAIN and BOTH PRIMES clauses from L419, whose
+statement carries them; L568's re-scoped statement drops both. (UW)'s
 Wronskian half is already in L375's proof (Lemmas 3 and 5, below). The
 claim's nine-rung ladder and G0's necklace ladder are two different ladders sharing five rungs -- and at the
 shared rungs the hover coset is the <2>-coset of the cycle

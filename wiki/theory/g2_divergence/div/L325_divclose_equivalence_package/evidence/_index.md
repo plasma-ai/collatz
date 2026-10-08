@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:55:42Z
-updated: 2026-10-07T22:08:35Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/g2_divergence/div/L325_divclose_equivalence_package/evidence

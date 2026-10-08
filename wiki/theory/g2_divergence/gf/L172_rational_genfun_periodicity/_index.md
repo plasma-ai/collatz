@@ -184,11 +184,10 @@ harness is preserved verbatim under
 [[theory/g2_divergence/gf/L172_rational_genfun_periodicity/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, without a report, grade or subject revision, so it confers
 no tier: no verification record of an independent review of this claim is
-retained in this repository. As of 2026-09-17 the card read tier 1 on that
-description alone. On 2026-10-07 C3's gloss "the Berg-Meinardus forward-orbit
-generating function" was corrected to name Bell-Lagarias (7.2), since Berg and
-Meinardus introduced it only at k = 1; the statement's mathematics is
-unchanged.
+retained in this repository. The card read tier 1 on that
+description alone. C3's gloss names the forward-orbit generating function
+after Bell-Lagarias (7.2), not Berg-Meinardus, since Berg and Meinardus
+introduced it only at k = 1.
 
 **Kernel surface.** The Lean triple `Collatz.L172.statement` /
 `Collatz.L172.claim` (module

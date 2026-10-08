@@ -43,9 +43,7 @@ stated for a single global rule (scope I); with per-member rules S_k
 the realized violating window must be the stopped window of its own
 class's rule, which is again per-phase class constancy (L62's
 _proof.md, "The gaps, closed by name" item (b)), and L62 states gap
-(1) without restricting it to either prong. Correction (2026-10-07):
-this paragraph formerly said case ii kills over any (K) and that the
-door concerns only the never-firing prong.
+(1) without restricting it to either prong.
 
 **What survives.** Any resolution must either (a) find a pigeonhole
 substitute -- some finiteness the shadows impose on which family

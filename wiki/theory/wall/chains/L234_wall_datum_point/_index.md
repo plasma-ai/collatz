@@ -205,12 +205,12 @@ assembly, the point = channel corollary, and the adjudication verdicts. What is
 NOT established anywhere in this claim: a sign-CONSUMING argument in the sense
 of (CONS). Both known exhibits (the shell flip and the anchor-product law) are
 sigma-variant and adjudicated blind; the exact residual — pole-choice
-consumption at fixed integers — is recorded as this claim's open door. On
-2026-10-07 the statement's F2 dynamical clause was corrected from "the odd terms
+consumption at fixed integers — is recorded as this claim's open door. The
+statement's F2 dynamical clause was corrected from "the odd terms
 of a divergent orbit accumulate 2-adically exactly at the point" to L29 (iv)'s
 equivalence: the odd terms of a positive orbit accumulate at the point iff their
 letters are unbounded (iff 0 lies in the omega-limit set), L29 (iv) asserting no
-accumulation for divergent orbits. On 2026-10-07 the proof's F2 paragraph was
+accumulation for divergent orbits. The proof's F2 paragraph was
 repaired to match: it had claimed that a divergent orbit's odd-term omega-limit
 set consists of points of unbounded letter and accumulates exactly at -1/3,
 which L29 (iv) does not give.

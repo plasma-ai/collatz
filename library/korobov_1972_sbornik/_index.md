@@ -200,13 +200,6 @@ introduction's summaries and by their headings; the proofs (Russian
 the lines that fix the window choice and the final display of Theorem 4's
 proof, and nothing here verifies a proof.
 
-Disclosure: on 2026-10-07 the desc's summary of Theorem 5 was corrected to
-the print's hypotheses α > 16β and 2 < r < α/(8β) (it had carried Theorem
-4's α > 12β and 1.5 < r < α/(8β)), and property 1° was restated as printed,
-for any h′ ≥ 0 with h_2 ≡ h_1 + h′ (mod m′), the least such h′ being the
-choice made in Theorem 1's proof rather than part of 1°; the Theorem 5 page
-stated its hypotheses as printed throughout.
-
 ## Extracted results
 
 - [[korobov_1972_sbornik/identity_4|Identity (4): block counts as window counts of the walk a q^x mod m]].

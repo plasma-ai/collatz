@@ -137,7 +137,7 @@ homes under this entry's evidence/ when the carrier mints).
   place ~ x Delta, complex places ~ 3^{K-1}-scale, no cancellation); the
   route's content is the quotient structure, never bare size.
 
-**Source note (2026-10-06).** The meet-in-the-middle runs above are certified
+**Source note.** The meet-in-the-middle runs above are certified
 exhaustions: exact zero-hit censuses and exact defect spectra, regenerated and
 matched where stated.
 [[../library/openai_2026_subset_sum_time_2_power_0_49n/_index|An unrefereed release preprint]]

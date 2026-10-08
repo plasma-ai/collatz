@@ -25,11 +25,7 @@ updated: 2026-10-07T21:01:58Z
 
 **Status: open.** An in-tree supply identification: the counting machinery a
 door fences off as literature already stands in the corpus at tier 0,
-consumed by nothing on this face. Corrected 2026-10-07: "Where it points"
-formerly read a closed (R-b) as closing the full family at every scale
-served by availability and as the (R-b) half of the wall's all-scale lock;
-the door's corrected closing clause and the wall door's L583 re-scoping
-replace both readings.
+consumed by nothing on this face.
 
 **The observation.** The
 [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors/r_b_uniform_intercept_timing/_index|r_b_uniform_intercept_timing

@@ -166,14 +166,14 @@ family (caps, windows, buckets, row set) is quantified exactly and
 only over the assembled systems the evidence rebuilds
 deterministically; no claim is made outside the registered grid.
 Recorded by its author (tier 0); awaiting independent verification.
-On 2026-10-07 the statement's grid gloss was corrected from "V in
-{2^32, 2^40} x {A, B} x {P, D} x open windows {16, 64, 256} + closed
-stratum", serialized by the evidence assembler (readable as 32
-systems, all serialized), to the grid per V of {A, B} x ({P, D} x
-open windows + type-P closed stratum), 2 x 7 = 14 per V, the
-V = 2^32 copy serialized and the V = 2^40 copy re-assembled in
-memory, with "serialized" read as "assembled" in clause (a), the map
-tag and the scope note above (source: `evidence/util/lp5_assemble.py`
+The statement's grid gloss was corrected from "V in {2^32, 2^40} x
+{A, B} x {P, D} x open windows {16, 64, 256} + closed stratum",
+serialized by the evidence assembler (readable as 32 systems, all
+serialized), to the grid per V of {A, B} x ({P, D} x open windows +
+type-P closed stratum), 2 x 7 = 14 per V, the V = 2^32 copy
+serialized and the V = 2^40 copy re-assembled in memory, with
+"serialized" read as "assembled" in clause (a), the map tag and the
+scope note above (source: `evidence/util/lp5_assemble.py`
 `registered_lps` and `main`, `evidence/util/lp5_verify.py` part 4,
 as `_proof.md` Step 1 states).
 

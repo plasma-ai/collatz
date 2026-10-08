@@ -20,8 +20,7 @@ updated: 2026-10-07T20:26:40Z
 ***
 
 An isolated fresh-context non-author pass — the batch fresh-context
-verification whose report of record audited L620 against the frozen subject as
-of 2026-07-31 — returned REFUTED-AS-STATED on three grounds: the universal
+verification whose report of record audited L620 against the frozen subject— returned REFUTED-AS-STATED on three grounds: the universal
 bounded-depth threshold corollary, the identification of the capped
 `sigma_1`/`sigma_2` partial sums as exact rationals, and the unsafe depth-3
 width annotation; the stated core survived by name — the
@@ -47,30 +46,28 @@ The repaired statement was filed on 2026-08-01.
 
 ## Repaired-statement verification
 
-L620 remains tier 0, author-recorded, on the generated ledger. The
-independent verdict on the earlier statement establishes the refutation and
-the named surviving fragments; it does not verify the author-executed repair.
-Two later examiner reports read the repaired statement; neither is a grade,
-and neither moves the row. The focused assessment of part (B), below, covers
-(B) alone. The
+L620 remains tier 0, author-recorded, on the generated ledger. The independent
+verdict on the earlier statement establishes the refutation and the named
+surviving fragments; it does not verify the author-executed repair. Two later
+examiner reports read the repaired statement; neither is a grade, and neither
+moves the row. The focused assessment of part (B), below, covers (B) alone. The
 [whole-statement examination](evidence/verify/repaired_statement/_index.md)
-attempted to refute the repaired four-part statement as of
-2026-09-12T05:41:45Z and returns three dispositions: refutation-failed for
-the frontmatter clauses (A)–(D), including the band-population and
-census-growth sentences; refuted-as-stated for the proof page's former
-universal Scope gloss ("bounded-depth crossing families eventually kill every
-phase"), against which it exhibits a 2-adic phase whose alpha never exceeds
-`16/33`; and unverified, source missing, for the Lemma E DP figures, which no
-retained program computes. Its keeper and the frozen author programs are
-re-executed by the filing's replay. It awards no grade; a
-whole-row standing decision still needs its scope and the focused
-assessment's scope reconciled with the card.
+attempted to refute the repaired four-part statement and returns three
+dispositions: refutation-failed for the frontmatter clauses (A)–(D), including
+the band-population and census-growth sentences; refuted-as-stated for the proof
+page's former universal Scope gloss ("bounded-depth crossing families eventually
+kill every phase"), against which it exhibits a 2-adic phase whose alpha never
+exceeds `16/33`; and unverified, source missing, for the Lemma E DP figures,
+which no retained program computes. Its keeper and the frozen author programs
+are re-executed by the filing's replay. It awards no grade; a whole-row standing
+decision still needs its scope and the focused assessment's scope reconciled
+with the card.
 
 ## Focused assessment of part (B)
 
 The [focused report](evidence/verify/conditional_certificate/report.md)
 assesses the displacement identity and conditional crossing certificate in
-part (B) as of 2026-09-12T01:20:11Z. Its disposition
+part (B). Its disposition
 is **refutation-failed for (B) under the stated assumptions**. It assumes L2's
 cycle equation and L369's band and crossing expansion, with their retained
 standing, and does not independently re-verify those premises.

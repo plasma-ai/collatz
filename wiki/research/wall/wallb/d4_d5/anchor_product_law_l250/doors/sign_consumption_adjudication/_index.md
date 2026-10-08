@@ -42,7 +42,4 @@ The margin-comparison rows
 and
 [[theory/wall/wallb/value_law/L254_letter_residue_shift_invariance/_index|L254]]
 are context and name no verdict on it. Any push on this door starts
-by consuming L234's adjudication, not this page. (Corrected
-2026-10-07: this page formerly said L253/L254 classify what a
-sign-consuming read must deliver; neither row addresses sign
-consumption.)
+by consuming L234's adjudication, not this page.

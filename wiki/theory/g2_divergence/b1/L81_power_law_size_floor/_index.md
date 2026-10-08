@@ -159,9 +159,7 @@ closed by the review's harness, retained verbatim under
 [[theory/g2_divergence/b1/L81_power_law_size_floor/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, without a report or grade, so it confers no tier. No
 record of that review (subject paths, date, scope, verdict, grade) is
-retained. On 2026-10-07 the Significance, the density honesty paragraph and
-the roadmap were corrected: they had spoken of known zero-density statements
-about B, and none is known.
+retained.
 
 ## Roadmap
 

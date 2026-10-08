@@ -22,10 +22,10 @@ updated: 2026-10-07T21:02:24Z
 ***
 
 **Status: open** (the surviving component of the discrepancy-boundary
-question). Corrected 2026-10-07: a single orbit can place many points
-in one word (the ghost does), and L437 (beta-1) already excludes
-periodic-itinerary divergence from counting tightness alone, so a NO
-here would be the first such exclusion reaching aperiodic itineraries.
+question). A single orbit can place many points in one word (the
+ghost does), and L437 (beta-1) already excludes periodic-itinerary
+divergence from counting tightness alone, so a NO here would be the
+first such exclusion reaching aperiodic itineraries.
 
 **The question.** Class A grants Ax3 a slack of C2 N^(1/2). The
 uniform-O(1) subclass replaces it with |count(w, N) - N 2^(-k)| <= C2

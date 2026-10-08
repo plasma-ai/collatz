@@ -30,9 +30,9 @@ sqrt scales.
 
 ***
 
-**Status: open.**  On 2026-10-07 Floor 1 was restricted to slabs
-`s >= 2`: its own census exceeds the per-label bound at slabs 0 and 1,
-and the evidence checks the cap only from slab 2 on.  Two floors on the
+**Status: open.**  Floor 1 holds only on slabs `s >= 2`: its own
+census exceeds the per-label bound at slabs 0 and 1, and the evidence
+checks the cap only from slab 2 on.  Two floors on the
 selection layer of
 [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s
 conditional-inventory clause, filed beside the budget-reach lemma of

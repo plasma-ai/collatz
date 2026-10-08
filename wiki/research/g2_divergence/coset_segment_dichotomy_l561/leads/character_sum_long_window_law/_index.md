@@ -23,10 +23,7 @@ updated: 2026-10-07T22:34:17Z
 
 ***
 
-**Status: open.** On 2026-10-07 the prime-power bounds this lead cites
-were reattributed from the Konyagin–Shparlinski tract, which is not held
-and whose corpus inventory shows no fixed prime-power statement, to
-Korobov (1972).
+**Status: open.**
 
 **The observation.** S. V. Konyagin and I. E. Shparlinski, *Character Sums
 with Exponential Functions and their Applications*, Cambridge Tracts in

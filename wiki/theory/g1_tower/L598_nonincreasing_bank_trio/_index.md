@@ -187,10 +187,9 @@ Tier stays 0 throughout on this row's own gates (NBT-Q's candidate-proof
 rung; no fresh pass on the repaired card since the coverage repairs of
 the cycle pinned on 2026-07-30 landed); the consumed L577 row is read
 live at tier 1 (the batch dependency-ordered verify pass ran and booked
-it). The statement's gloss "L379, tier 1" records the standing L379 held
-until it was lowered on 2026-09-17; L379 has since returned to tier 1 on
-the record filed under its `evidence/verify/refutation_review/`. Nothing
-here promotes.
+it). The statement's gloss "L379, tier 1" matches L379's tier-1 standing
+on the record filed under its `evidence/verify/refutation_review/`.
+Nothing here promotes.
 
 ## Roadmap
 

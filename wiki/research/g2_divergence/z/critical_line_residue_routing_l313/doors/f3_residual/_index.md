@@ -45,9 +45,7 @@ M3-a's multiplicative growth clause or M3-b's run form, priced on
 [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m3_full_family/_index|L363's
 m3_full_family door]]. In the values form
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
-(tier 0) records both residuals as dissolved, not proved. (Corrected
-2026-10-07: this paragraph formerly read (R-a) and (R-b) together as
-closing F3 in full, conditional on nothing else.)
+(tier 0) records both residuals as dissolved, not proved.
 
 **Correction carried at the target.** The source record's earlier
 claim that any finite irrationality measure for L3 closes the

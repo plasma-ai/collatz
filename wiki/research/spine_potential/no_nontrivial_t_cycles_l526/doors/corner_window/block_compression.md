@@ -26,8 +26,7 @@ updated: 2026-10-07T21:35:31Z
 verification tier is asserted anywhere on this page. The independent
 verification cited under Lemma D's corollary has no report retained in this
 repository (the five-subject batch report under `evidence/verify/` does not
-read this page), so its verdicts stand on this page's record alone; recorded
-2026-10-07.
+read this page), so its verdicts stand on this page's record alone.
 
 ## Lemma A (m-block compression) — rung: candidate proof
 

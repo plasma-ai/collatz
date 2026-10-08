@@ -79,7 +79,7 @@ table with the observed match rate against the Hasse calibration
 would turn this observation into a developed approach to the
 classification.
 
-**2026-10-06 (background note).** The release preprint
+**Background note.** The release preprint
 [[../library/openai_2026_primitive_roots_every_admissible_integer_base/_index|OpenAI (2026), primitive roots for every admissible integer base]]
 claims, unconditionally, at least c x/(log x)^2 primes p in every large
 open dyadic interval (x, 2x) with ord_p(2) = p - 1 (an unrefereed
@@ -92,4 +92,3 @@ logarithm below the prime scale, and under GRH they have positive density
 already describes. The preprint adds no density information to the
 classification this lead calibrates and changes nothing here; the
 conditional-routes market under L315 is where its reservoir is consumed.
-Lead metadata unchanged.

@@ -53,6 +53,6 @@ other than eps positivity that such a pair must spend. Candidates
 already identified: the quantized dwell obligation (the s1-door genre
 on [[theory/g1_tower/L377_u1_residual_collapse/_index|L377]],
 transported to the twin), or per-pair depth-tax rigidity. Chain forms
-already cover the corner cumulatively. This framing replaced, on
-2026-10-07, one that asked for a resource every Dd >= 3, small-k twin
-pair must spend, which the witness already refutes at Dd = 3.
+already cover the corner cumulatively. The broader ask, a resource
+every Dd >= 3, small-k twin pair must spend, is refuted by the witness
+at Dd = 3.

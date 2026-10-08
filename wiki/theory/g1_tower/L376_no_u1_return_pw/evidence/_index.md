@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:48:04Z
-updated: 2026-10-03T01:41:48Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/g1_tower/L376_no_u1_return_pw/evidence

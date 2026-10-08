@@ -27,23 +27,21 @@ updated: 2026-10-07T19:40:48Z
 
 ## Source and access
 
-Igor E. Shparlinski, *Distribution of exponential functions modulo a
-prime power*, Journal of Number Theory **143** (2014), 224–231. DOI
-[10.1016/j.jnt.2014.04.010](https://doi.org/10.1016/j.jnt.2014.04.010).
-The running head reads "Journal of Number Theory 143 (2014) 224–231";
-the first page gives the author's affiliation as the Department of Pure
-Mathematics, University of New South Wales, Sydney, records "Received
-11 December 2013; Received in revised form 12 April 2014; Accepted 12
-April 2014; Available online 5 June 2014; Communicated by David Goss",
-and carries the classification "MSC: 11A07, 11B50, 11K45" and the
-keywords "Exponential function; Prime power". The held file is the
-publisher's PDF, fetched 2026-09-22 from
-`https://www.sciencedirect.com/science/article/pii/S0022314X14001498/pdfft`
-(the article's PDF link on ScienceDirect, whose per-request query
-string is not recorded). It has 8 PDF pages
-carrying the printed pages 224–231, the publisher's typeset file with a
-reliable text layer; the first page prints "© 2014 Elsevier Inc. All
-rights reserved." and no license notice. Held as
+Igor E. Shparlinski, *Distribution of exponential functions modulo a prime
+power*, Journal of Number Theory **143** (2014), 224–231. DOI
+[10.1016/j.jnt.2014.04.010](https://doi.org/10.1016/j.jnt.2014.04.010). The
+running head reads "Journal of Number Theory 143 (2014) 224–231"; the first page
+gives the author's affiliation as the Department of Pure Mathematics, University
+of New South Wales, Sydney, records "Received 11 December 2013; Received in
+revised form 12 April 2014; Accepted 12 April 2014; Available online 5 June
+2014; Communicated by David Goss", and carries the classification "MSC: 11A07,
+11B50, 11K45" and the keywords "Exponential function; Prime power". The held
+file is the publisher's PDF, fetched from
+`https://www.sciencedirect.com/science/article/pii/S0022314X14001498/pdfft` (the
+article's PDF link on ScienceDirect, whose per-request query string is not
+recorded). It has 8 PDF pages carrying the printed pages 224–231, the
+publisher's typeset file with a reliable text layer; the first page prints "©
+2014 Elsevier Inc. All rights reserved." and no license notice. Held as
 [shparlinski_2014_exponential_functions_prime_power.pdf](shparlinski_2014_exponential_functions_prime_power.pdf):
 284,592 bytes.
 

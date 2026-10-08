@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:43:53Z
-updated: 2026-10-03T02:19:59Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/models_computation/L48_b_blindness_theorem/evidence

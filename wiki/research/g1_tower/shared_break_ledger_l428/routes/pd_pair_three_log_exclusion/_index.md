@@ -33,10 +33,7 @@ no import).** An independent fresh-context adversarial pass recorded on
 L595's card failed to refute the pairwise engine or the qualitative
 corollary and withdrew a former explicit-rate display; L595 books no
 tier on it, and what remains is on L595's roadmap. The statement of
-record lives on L595 and this page keeps the route narrative. On
-2026-10-07 this page's desc and sibling-route note were corrected to
-drop the withdrawn rate φ(Q_n), and its sanity-witness note to match
-what L595's `evidence/main.py` evaluates.
+record lives on L595 and this page keeps the route narrative.
 
 ## The statement (route copy; L595 carries the statement of record)
 

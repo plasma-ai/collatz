@@ -51,9 +51,7 @@ convergent pair of L3. Beyond the certified ladder,
 extends Lemma S's agreement interval to [1, h + h' - 2] and its Lemma D+
 extends Lemma D's D q' < 2^h, both from certified pairs to every rung]];
 M1-c is the definition of the aligned profile, which L583 carries as
-L363's w_mid(h, q). (Corrected 2026-10-07: this paragraph formerly read
-the M1 proofs as L441's without its ladder scope, and recorded no filed
-row stating M1 beyond the certified ladder.) On the certified ladder,
+L363's w_mid(h, q). On the certified ladder,
 what the door names is verified grade
 on that claim, not a derivation: there this door's content has
 contracted to that dependency edge.

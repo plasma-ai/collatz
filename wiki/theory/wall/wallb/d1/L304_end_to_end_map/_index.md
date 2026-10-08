@@ -191,9 +191,7 @@ and failed), with its verdict scoped "modulo the named premise d1l5_1" (the
 premise object held at exhibit grade, never minted as a claim, and carried in
 the statement's deep-top clause), is described here, but no report, grade or
 verification record of that review is retained in this repository, so it
-warrants no tier. Correction of 2026-10-07: this paragraph and the roadmap no
-longer describe that review as survived on the record, since no record of it
-is filed. The interface source
+warrants no tier. The interface source
 [[theory/spine_potential/L24_windowed_descent_schema/_index|L24, the
 windowed-descent interface this row wires the candidate into]] is the one
 in-tree dependency worth a link; L25, L29(i), L63(ii), L315 and the sibling

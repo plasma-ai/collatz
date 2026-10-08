@@ -59,6 +59,4 @@ scalar s4 already fails the bar by reduction). The stratum's named
 classes are dead at the admission bar, but its
 outside-named-classes residual is open, so the label stays at
 L234's not-established verdict, neither earned nor refused, and the
-door stays dormant. Corrected 2026-10-07: this page had described
-the adjudication as wholly pending; it now records L234's sec 6
-verdict on the exhibit.
+door stays dormant.

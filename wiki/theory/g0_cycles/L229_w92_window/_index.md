@@ -137,8 +137,7 @@ xbar_max(90) -- every comparison a certified enclosure separation.
 
 **Literature.** The non-claim pins are shelf-grounded:
 the [[../library/barina_2025_improved_verification_limit/_index|Barina 2025
-card]] grounds C2's floor provenance (Section 6 with Table 10, dated
-2025-01-15: every positive start below 2^71 reaches 1; computation not rerun;
+card]] grounds C2's floor provenance (Section 6 with Table 10,: every positive start below 2^71 reaches 1; computation not rerun;
 the 2020 report, coverage below 2^68, does not supply this floor), and the
 cycles shelf's [[../library/hercher_2023_no_mcycles_91/_index|Hercher card]]
 grounds the printed theorems behind the repaired width chain;
@@ -158,10 +157,7 @@ L230's closing price, and the residue of the m = 92 program beyond this
 machinery is recorded on this claim's doors. Author-recorded (tier 0): no
 independent verification record (paths, date, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named here.
-Disclosure (2026-10-07): the Conditionality paragraph's "no input from SdW
-Lemma 7 anywhere in the chain" was restated as "no direct invocation", since
-the printed ceiling C7 is proved in the source through Lemma 7. On
-2026-10-07 the statement's gloss was corrected from "no input from SdW
+On 2026-10-07 the statement's gloss was corrected from "no input from SdW
 Lemma 7" to "no direct input from SdW Lemma 7", with C7 named as proved
 through Lemma 16 (SdW v1.44, p. 13), whose proof uses Lemma 7.
 

@@ -26,7 +26,7 @@ updated: 2026-10-07T22:30:56Z
 
 **Status: open.** The door's premise is quoted as its former
 wording, and the majorant inequality is located in Theorem 2.1's
-proof rather than its statement (corrected 2026-10-07).
+proof rather than its statement.
 
 **The contradicted premise.** The
 [[research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|density_zero_via_tree_bounds

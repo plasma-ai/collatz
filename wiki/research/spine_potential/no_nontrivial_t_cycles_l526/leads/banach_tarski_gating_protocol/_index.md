@@ -147,7 +147,7 @@ action piecewise affine with genuine scaling. Either verdict is
 end-blind under the twin fence, so what it yields is admissibility, not
 sign.
 
-**Link (4), updated from unrefereed 2026 manuscripts (2026-10-06).** Two
+**Link (4) and unrefereed 2026 manuscripts.** Two
 release preprints, carded with claims checked and no proof verified, bear
 on the filter and leave it in place.
 [[../library/openai_2026_nonuniqueness_percolation_nonamenable_quasi_transitive_graphs/_index|The percolation manuscript]],

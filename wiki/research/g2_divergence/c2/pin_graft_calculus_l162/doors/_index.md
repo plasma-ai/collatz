@@ -31,5 +31,4 @@ pin (its element 1 lies in class 1) but certifies no exponent, and
 L57's floor-8 union witnesses are +1 negation pullbacks, not -1
 models. The band between is the door: close it with a
 certified-exponent sub-floor pinned model, or wall it with a
-mixed-axiom obstruction. On 2026-10-07 the band was corrected from
-[8, ~894) to [1, ~894), following L162's corrected statement.
+mixed-axiom obstruction.

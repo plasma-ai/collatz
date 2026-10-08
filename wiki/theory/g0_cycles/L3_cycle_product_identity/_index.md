@@ -188,7 +188,7 @@ time, and the non-author decider's
 found the grader's filing conditions met and warranted tier 2 while that
 Lean subtree, the statement and Lean field, and the retained evidence as
 filed remained unchanged; the subtree has changed since and a gold keeper
-subject file was edited on 2026-10-01, so the decision no longer holds and
+subject file has been edited, so the decision no longer holds and
 tier 2 waits on a fresh non-author clean-checkout gate and a fresh decision.
 The exact decision preserves the disclosed independence,
 role and interpretation limits. The decider was also the lifecycle
@@ -215,7 +215,7 @@ and the frontier beyond its convergent window (iv) belongs to the
 Hercher-style block arguments, not to this card. The retained whole-statement
 fidelity finding, completed non-author clean gate and non-author promotion
 decision are filed; the tier they warranted lapsed with the Lean subtree they
-named and with the gold keeper file edited on 2026-10-01, and the card stands
+named and with the later edit to the gold keeper file, and the card stands
 at tier 0 until a fresh non-author clean-checkout gate and a fresh decision.
 
 - [ ] Tier 2 restored: the edited gold keeper file's edit recorded in the

@@ -63,9 +63,3 @@ orbit-value or order statistics outside the cylinder + v_2 + |n|
 grammar. A sigma-variant refinement, if one exists, must live there;
 constructing one, or proving none exists at the level of the full
 argument, would close this door.
-
-On 2026-10-07 this page was corrected: it had stated sigma-blindness
-at the interface as proved, though L302's verification record leaves
-the M4 leg unwarranted; it had said the paper's map differs from the
-corpus's, though the paper's Col is the corpus's charter map; and it
-had labeled the held PDF a card.

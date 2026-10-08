@@ -20,11 +20,7 @@ updated: 2026-10-07T22:33:39Z
 
 ***
 
-**Status: open.** On 2026-10-07 this page was corrected: it had called
-the ST-free fallback already financed and Lemma ST a comfort margin,
-and it had treated ST as a written proof whose scope only needed
-checking, while L565's defect record finds the fallback conditional and
-no statement or proof of ST is filed in this corpus.
+**Status: open.**
 
 **The gap.** The primary charge route prices each beyond-threshold
 non-dipping window at g*(j) + 1 ~ 0.664 j + 1 via Lemma ST (quoted at

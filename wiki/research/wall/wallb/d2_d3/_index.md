@@ -14,7 +14,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:21:06Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # research/wall/wallb/d2_d3
@@ -143,6 +143,4 @@ shapes, at the horizon c = 1 only conditionally on the chain-supply hypothesis
 H_Fa (L247, with F-a open), and its c = 2 line is parked as a vacuity, not
 killed (L200). Door 3's schedule-uniform kill (L202) is stated for templates
 with K >= 2; K = 1 is unclaimed, and schedules with zeros exit to the region
-door. The chain ledger survives as a kill mechanism. On 2026-10-07 this page's
-door-2 and door-3 verdicts were corrected to carry these fences, as the claim
-cards record them.
+door. The chain ledger survives as a kill mechanism.

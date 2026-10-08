@@ -185,9 +185,7 @@ consumes a fixed-point count), and the repaired form stated here is described
 as having survived a subsequent full independent attack program; the
 [[research/models_computation/negation_pairing_law_l70/doors/refute_the_exceptional_clause/_index|refute_the_exceptional_clause]]
 door catalogs that surface. No Lean declaration exists for this claim in this
-tree. On 2026-10-07 the statement's gloss on L69 was corrected to say that L69
-states the extension-state machine for the rig (3, +1) only; the mathematics is
-unchanged.
+tree.
 
 ## Roadmap
 

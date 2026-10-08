@@ -66,10 +66,6 @@ dead -- conservativity, absoluteness, limit-computability, with no
 reopening condition -- at the sibling grave
 [[research/g2_divergence/b1/bad_set_structure_l9/leads/choice_conservativity_grave/_index|choice_conservativity_grave]].
 
-On 2026-10-07 this page's reading of L48(iii)'s 5 -> 7 -> 10 witness
-was corrected: that cycle's word survives (supercritical), so it is
-the mirror of a subcritical positive T-cycle, not an instance of one.
-
 The live ledger dependencies remain exactly the stated obstruction:
 L261 Theorem B(i), L47's coefficient layer, L48's b-blindness and
 its cited 5 -> 7 -> 10 -> 5 witness in clause (iii), and L496's

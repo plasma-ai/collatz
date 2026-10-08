@@ -196,11 +196,11 @@ checker has teeth; the scale battery runs 9 streams with
 both-route signs; the order-reader kill tuples are pinned
 exactly; the ledger-collapse mechanics (chain-count freedom both
 ways, the affordability maximum, per-rung profit) and the
-pure-chain convergent-side anchor close the suite. On 2026-10-07
-`depends_on` was completed from [L310, L311, L312] to add L293,
-L294, L295 and L296, whose committed cap-2 clause inventory the
-seam lemma XL2 and Theorem X1 consume (`_proof.md`, opening
-paragraph); L298 is cited for the name of the block S only.
+pure-chain convergent-side anchor close the suite. Beside L310,
+L311 and L312, the card depends on L293, L294, L295 and L296,
+whose committed cap-2 clause inventory the seam lemma XL2 and
+Theorem X1 consume (`_proof.md`, opening paragraph); L298 is
+cited for the name of the block S only.
 
 ## Roadmap
 

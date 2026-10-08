@@ -34,7 +34,7 @@ head reads "ACTA ARITHMETICA XXXVI (1980)"; the author's affiliation is the
 Tata Institute of Fundamental Research, Bombay, and the last page records
 "Received on 14. 12. 1976 and in revised form on 24. 5. 1977". The held file is
 the scan in the Polish digital mathematics library,
-`https://matwbn.icm.edu.pl/ksiazki/aa/aa36/aa3613.pdf`, fetched 2026-09-21;
+`https://matwbn.icm.edu.pl/ksiazki/aa/aa36/aa3613.pdf`;
 the publisher's article page for the DOI offers the article as an open-access
 download under a CC-BY license, no version named (read 2026-10-02). It has 3
 landscape PDF pages with two printed pages each: PDF page 1 carries page 20

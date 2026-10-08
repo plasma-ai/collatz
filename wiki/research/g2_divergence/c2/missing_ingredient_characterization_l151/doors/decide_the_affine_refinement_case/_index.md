@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T22:55:00Z
-updated: 2026-10-07T20:47:54Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # research/g2_divergence/c2/missing_ingredient_characterization_l151/doors/decide_the_affine_refinement_case
@@ -56,7 +56,6 @@ door's expected direction and relocate MI-b's floor. Either result
 sharpens Hypothesis MI's (MI-b) from "proposal" toward "forced
 form".
 
-**Status.** Open both sides; no attack beyond the rescope proposal
-is recorded. The target's node-independent reading was made explicit
-on 2026-10-07, since L133(b) already settles the reading that lets the
-number of cuts grow with the node.
+**Status.** Open both sides; no attack beyond the rescope proposal is recorded.
+The target's node-independent reading was made explicit, since L133(b) already
+settles the reading that lets the number of cuts grow with the node.

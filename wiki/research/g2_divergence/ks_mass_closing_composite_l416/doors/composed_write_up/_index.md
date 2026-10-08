@@ -21,11 +21,7 @@ updated: 2026-10-07T22:12:08Z
 
 ***
 
-**Status: open.** On 2026-10-07 this page was corrected: it had said
-the financing rows were not yet filed in this corpus and that kill(S)
-stood at recorded strength, while L536--L539 are open rows, quoted with
-no proof in this tree, and no unconditional kill(S) survives on L416 or
-its successor L565.
+**Status: open.**
 
 **The gap.** The claim is a composition: each financing leg was quoted
 as a recorded row of the source registry, the closing chain is stated

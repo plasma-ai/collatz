@@ -24,10 +24,9 @@ updated: 2026-10-07T22:29:47Z
 
 ***
 
-**Status: open.** On 2026-10-07 this page's account of the printed
-theorem's scope was corrected: it covers positive run starts prime to 3
-only, so this lead alone does not demote all of Part B to a citation
-(see the domain caution below).
+**Status: open.** The printed theorem covers positive run starts
+prime to 3 only, so this lead alone does not demote all of Part B to
+a citation (see the domain caution below).
 
 **Where it points.**
 [[theory/g0_cycles/L135_difference_lattice_autocorrelation/_index|L135]]'s

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-05T22:36:50Z
-updated: 2026-10-03T05:59:15Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/kc_corner_window_weld/evidence

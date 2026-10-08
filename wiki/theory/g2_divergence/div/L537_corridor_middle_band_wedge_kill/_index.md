@@ -70,8 +70,8 @@ mechanism is not proved in this repository. Any argument using
 only the displayed crossover is sign-blind and is not a proof of the
 wedge kill.
 
-**Standing and provenance.** Open: on 2026-10-07 the row was set to
-open, because the tree holds its statement and no proof of it. The
+**Standing and provenance.** Open, because the tree holds its
+statement and no proof of it. The
 statement is quoted from the spray_chain_pinning door's “Recorded
 frontier” paragraph at author-recorded standing (L565 names it as a
 financing leg without restating it); no proof of the wedge kill is
@@ -84,10 +84,9 @@ exact-integer closure nor the channel coverage; it proves nothing of
 this row. The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is unchanged;
 there is no verification record to update because the claim has had no
-independent verification. On 2026-10-07 the statement's consumer gloss
-"consumed by L565" was corrected to "named by L565", since L565's
-re-scoped statement consumes none of its financing legs; the mathematics
-is unchanged.
+independent verification. The statement's consumer gloss reads
+"named by L565", not "consumed by L565", since L565's re-scoped
+statement consumes none of its financing legs.
 
 **How to verify.** Compare the statement with the “Recorded frontier”
 paragraph of

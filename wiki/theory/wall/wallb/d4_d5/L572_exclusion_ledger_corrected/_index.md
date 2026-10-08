@@ -81,11 +81,10 @@ clause (ii) was corrected from unchanged ("no MARF R", one amendment)
 to fenced to MARF readers on L167's U_PRIMARY or scale-independent
 anchor sets (two amendments), which narrows this row, per finding F2
 of the L204 review report (L204's evidence/verify/report.txt,
-"Secondary statement-level finding" and "Findings roster"). On
-2026-10-07
+"Secondary statement-level finding" and "Findings roster").
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167]] and
 [[theory/wall/wallb/d4_d5/L205_terras_instrument/_index|L205]] (both
-proved, tier 0) were added to `depends_on`: the carried clause (ii)
+proved, tier 0) are in `depends_on`: the carried clause (ii)
 consumes L167's MARF class, killer families and Farkas closure, and
 the carried clause (iv)'s constructive leg consumes L205's Terras
 certificate family at budget eps_3(K), per finding F3 of the same

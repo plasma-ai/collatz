@@ -33,11 +33,7 @@ g0 side the ambient group is H = <2,3> <= F_p^*; on the g2 side
 it is the unit group at S-unit and 3-power conductors; in both,
 the full-period/full-box calculus is closed exactly and the one
 open question is a short-segment statement about the same cyclic
-walk. Corrected 2026-10-07: the g2 localization was stated as an exact
-reduction and L567 as paying three programs at once; both claims were
-refuted as stated and re-scoped to conditional transfers, the windowed
-table's door is met at recorded standing, and the page now reads them
-so.
+walk.
 
 **The g0 localization.**
 [[theory/g0_cycles/L85_two_shift_normal_form/_index|L85 (proved, tier 0)

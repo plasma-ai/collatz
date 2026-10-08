@@ -44,10 +44,6 @@ macro-series transcendence), the deposit-flow stratum frame is walled
 as framed with its brick, and gap 5's surviving levers are (b) RATE and
 (d) SIGN-RIG.**
 
-On 2026-10-07 two statements were corrected: the L647 tier gloss under
-Records reads the ledger's tier 0 (it read tier 1), and the
-paperfolding code's letter-1 density reads `1/2` (it read `2/3`).
-
 ## The object
 
 Fix the anchor-block frame (L577's coordinates; blocks `(d_j, g_j)`,

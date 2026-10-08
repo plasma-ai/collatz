@@ -16,7 +16,7 @@ research_state: ready
 review_status: reviewed
 last_reviewed: 2026-10-03
 created: 2026-08-05T12:00:00Z
-updated: 2026-10-03T06:29:28Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/survivor_qsd_diffusive_repose
@@ -35,9 +35,9 @@ obligation, delivering the refine that
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/mcld_start_moment_stratification/_index|mcld_start_moment_stratification]]
 licenses: survivor conditioning is quasi-stationarity; the diffusive
 null and the retirement of the uniform-spectral-gap demand that this
-paragraph once asserted are withdrawn (see the centering section as
-corrected on 2026-10-03: the walk mixes within about `0.30 log2 p + 1`
-crossings and the uniform-gap question is open). The decisive recorded
+paragraph once asserted are withdrawn (see the centering section: the
+walk mixes within about `0.30 log2 p + 1` crossings and the uniform-gap
+question is open). The decisive recorded
 measurements are inlined below;
 their generating probe was float sanity-only (kernel verified against
 ord-folding, row sums, and the theta table) and is not carried — the
@@ -209,8 +209,8 @@ statement (R) and its Perron-root sentence; the horizon and the
 citation sentences of the posed sub-problem; the arithmetic
 qualification, leg (a) and the controls of the first act; and sentence
 (b) of the landing section. The suggested corrections are not landed.
-Two integrator edits outside the grade's text were made on 2026-10-03 so
-that the page does not contradict itself: the opening paragraph's
+Two integrator edits outside the grade's text were made so that the
+page does not contradict itself: the opening paragraph's
 restatement of the diffusive null and the false-shaped ruling is
 withdrawn with a pointer to the corrected section, and the Perron-root
 sentence says that the fourteen primes are not named on the page, where

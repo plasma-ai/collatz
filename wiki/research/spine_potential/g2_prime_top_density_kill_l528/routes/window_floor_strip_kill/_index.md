@@ -27,9 +27,7 @@ updated: 2026-10-07T20:55:39Z
 map (tier 0 throughout, author-recorded). The L528 program consumes it; the
 mint of WINDOW-FLOOR as its own claim row is a separate decision — this entry
 poses, it does not mint. Not an end-to-end map: L528's map shelf remains
-empty.** On 2026-10-07 the blocks at which the per-window bound first beats
-the trivial count (Honest limits) were corrected from the floored-exponent
-values 2801/1808 to the exact-exponent values 2901/1935.
+empty.**
 
 ## WINDOW-FLOOR (the unminted theorem inside L683)
 

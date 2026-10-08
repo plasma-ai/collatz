@@ -50,6 +50,6 @@ harness leg.
 
 No standing changes on this record: the m = 2 kill keeps its candidate rung
 and its window conditionality; the prose repair belongs to the card's author.
-The repair landed on the lead card on 2026-10-07: its parenthetical now names
+The repair has since landed on the lead card: its parenthetical now names
 the largest valuation 72, attained only at odd cofactor 3, so the refuted
 largest-start wording no longer stands there.

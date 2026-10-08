@@ -24,11 +24,7 @@ updated: 2026-10-07T21:07:31Z
 
 ***
 
-**Status: open lead (tier 0, author-recorded).** Corrected
-2026-10-07: the dark class's exemplar was recorded as `m = 35` at
-`D = 18659`, which a signed two-term form attains, and the ceiling was
-stated for every term-count-bounded method rather than for the two
-expansions the classifier tests.
+**Status: open lead (tier 0, author-recorded).**
 
 **The observation.** Classify the planted probe's 1126 retained coset
 minima at `A, K <= 12` (the nonprincipal minima below `D/(8I)`) three

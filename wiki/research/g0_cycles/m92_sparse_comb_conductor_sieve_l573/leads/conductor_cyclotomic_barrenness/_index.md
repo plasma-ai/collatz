@@ -148,7 +148,7 @@ the stated coverage gaps would sharpen the fence's boundary (not
 refute it -- the gaps are declared); incorporating the fence into the
 corner_window door's reopening condition.
 
-**2026-10-06 (library note; the power-residue law agrees).** The release
+**Library note (the power-residue law agrees).** The release
 preprint
 [[../library/openai_2026_primitive_roots_every_admissible_integer_base/_index|OpenAI (2026), primitive roots for every admissible integer base]]
 claims, unconditionally, at least c x/(log x)^2 primes p in every large
@@ -166,4 +166,4 @@ which already forces (2|p) = 1 here because A is odd and K is even, and
 with the one known conductor prime 17218217, where
 ord_p(2) = 40609 = (p - 1)/424 and 3, not 2, is the primitive root. The
 corner cell therefore cannot serve THIN-ARTIN's first increment, and the
-preprint changes nothing on this page. Lead metadata unchanged.
+preprint changes nothing on this page.

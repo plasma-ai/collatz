@@ -212,8 +212,8 @@ assignment listed attack surfaces, named the premises and stated the
 expected rerun outcome; the grader ruled the exposure immaterial by the
 content test, and the record's filing page states the ruling. Dependency
 reading: L12 proved, tier 1, no `standing: stale` mark, load-bearing for
-(R) only, in the frozen rows as of 2026-09-18T14:25:53Z (the reviewer's
-reading), in the live ledger as of 2026-09-18T19:46:23Z (the grader's) and
+(R) only, in the frozen rows(the reviewer's
+reading), in the live ledger(the grader's) and
 at this filing, the reading the grade's first condition requires; L12's
 and L13's tiers each rest on the `evidence/verify/refutation_review/`
 record in their own card folders; L12 consumes nothing, so
@@ -226,10 +226,10 @@ stale. The acceptance covers the statement field, [_proof.md](_proof.md),
 2026-09-18T14:25:53Z, which are the current text: since that date this
 folder has changed only in this card's `tier:` line, `updated:` stamp and
 body from Standing onward, one Significance sentence on L12's role in
-clause (1) corrected on 2026-10-07, the `verify/` row and `updated:` stamp
-in `evidence/_index.md`, and the added `evidence/verify/` record. Any edit to
+clause (1), the `verify/` row and `updated:` stamp in
+`evidence/_index.md`, and the added `evidence/verify/` record. Any edit to
 the statement field is a new subject needing its own review. An earlier
-review this paragraph described as of 2026-09-18T14:25:53Z left no record
+review this paragraph described left no record
 and conferred no tier; the filed acceptance supersedes that description. No
 Lean declaration exists for L14; tier 2 is not asserted.
 

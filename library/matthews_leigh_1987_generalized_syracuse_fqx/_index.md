@@ -28,24 +28,20 @@ updated: 2026-10-07T19:37:08Z
 
 ## Source and access
 
-K. R. Matthews and G. M. Leigh, *A generalization of the Syracuse
-algorithm in F_q[x]*, Journal of Number Theory **25** (1987), 274–278.
-DOI
+K. R. Matthews and G. M. Leigh, *A generalization of the Syracuse algorithm in
+F_q[x]*, Journal of Number Theory **25** (1987), 274–278. DOI
 [10.1016/0022-314X(87)90032-1](https://doi.org/10.1016/0022-314X(87)90032-1).
-The running head reads "JOURNAL OF NUMBER THEORY 25, 274-278 (1987)"
-and the printed title "A Generalization of the Syracuse Algorithm in
-F_q[x]"; the first page gives the authors' affiliation as the
-Department of Mathematics, University of Queensland, St. Lucia,
-Brisbane, and records "Communicated by E. Bombieri" and "Received
-February 1, 1985". The held file is the publisher's PDF, fetched
-2026-09-22 from
-`https://www.sciencedirect.com/science/article/pii/0022314X87900321/pdf`
-(the article's open-archive PDF link on ScienceDirect, whose per-request
-query string is not recorded). It has 5 PDF
-pages carrying the printed pages 274–278, a 2003 Acrobat Capture scan
-with an OCR text layer that garbles the displays and the subscripts, so
-statements must be read on the page images; the first page prints
-"Copyright © 1987 by Academic Press, Inc. All rights of reproduction in
+The running head reads "JOURNAL OF NUMBER THEORY 25, 274-278 (1987)" and the
+printed title "A Generalization of the Syracuse Algorithm in F_q[x]"; the first
+page gives the authors' affiliation as the Department of Mathematics, University
+of Queensland, St. Lucia, Brisbane, and records "Communicated by E. Bombieri"
+and "Received February 1, 1985". The held file is the publisher's PDF, fetched
+from `https://www.sciencedirect.com/science/article/pii/0022314X87900321/pdf`
+(the article's open-archive PDF link on ScienceDirect, whose per-request query
+string is not recorded). It has 5 PDF pages carrying the printed pages 274–278,
+a 2003 Acrobat Capture scan with an OCR text layer that garbles the displays and
+the subscripts, so statements must be read on the page images; the first page
+prints "Copyright © 1987 by Academic Press, Inc. All rights of reproduction in
 any form reserved." and no license notice. Held as
 [matthews_leigh_1987_generalized_syracuse_fqx.pdf](matthews_leigh_1987_generalized_syracuse_fqx.pdf):
 205,832 bytes.

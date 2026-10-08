@@ -106,7 +106,7 @@ second (`--quick` trims the exhaustive ranges).
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md),
 with green machine evidence. Tier 1 on a filed record: the whole statement,
-proof and evidence as of 2026-09-18 survived an independent
+proof and evidence survived an independent
 fresh-context refutation-charge review (reviewer: fresh-context session,
 Claude Fable 5.1; verdict **refutation-failed**), graded **PASS** with tier 1
 asserted by a separately spawned fresh-context grader (Claude Fable 5.1),

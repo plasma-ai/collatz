@@ -285,8 +285,8 @@ the twin/loophole fixtures).
 - [ ] Execute the recorded repair shapes at the owner's pen: make the
   keeper tree explicitly historical and pin-scoped, add a page-coupled
   current-repair leg, and delete/qualify the j = 22 sentence or
-  preserve its actual exact engine (the j = 22 sentence was qualified
-  on 2026-10-07; the keeper repairs remain).
+  preserve its actual exact engine (the j = 22 sentence is qualified;
+  the keeper repairs remain).
 - [ ] The sharp magnitude constant mu_max(j) (NOT claimed; the proved bound
   stands at (q_j - q_{j-1} - 2Q_j - 7)/(2 log_3 2)).
 

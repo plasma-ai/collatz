@@ -22,11 +22,12 @@ updated: 2026-10-05T06:03:24Z
 
 Jeffrey C. Lagarias and K. Soundararajan, *Benford's law for the 3x+1 function*,
 Journal of the London Mathematical Society **74** (2006), 289–303; published
-identity recorded in the [author's bibliography](https://websites.umich.edu/~lagarias/3x%2B1.html).
-The inspected [primary full text](https://arxiv.org/pdf/math/0509175v2) is
+identity recorded in the [author's
+bibliography](https://websites.umich.edu/~lagarias/3x%2B1.html). The inspected
+[primary full text](https://arxiv.org/pdf/math/0509175v2) is
 [arXiv:math/0509175v2](https://arxiv.org/abs/math/0509175v2), deposited and
-internally dated August 9, 2006. Page references here use this version.
-No general redistribution grant was verified under the legacy arXiv license: the
+internally dated August 9, 2006. Page references here use this version. No
+general redistribution grant was verified under the legacy arXiv license: the
 abstract page reads "assumed 1991-2003 license"
 (https://arxiv.org/abs/math/0509175v2, read 2026-10-02), every other right
 reserved. Held as

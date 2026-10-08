@@ -56,9 +56,8 @@ The theorem supplies no numerical value for `K`. Its threshold symbol is
 or a verified small-exponent range.
 
 **Read status: claims checked** for Theorem 1 and its necessary notation,
-by clause-by-clause author comparison with the page images (2026-09-11;
-compared again with the page images on 2026-10-07). Coverage includes the
-strict inequality, full base-2 expression and printed decimal precision,
+by clause-by-clause author comparison with the page images. Coverage
+includes the strict inequality, full base-2 expression and printed decimal precision,
 integer-exponent context, threshold comparison and exact effective-constant
 qualification; the opening-page passages define integer and fractional parts
 and the distance from a real number to the nearest integer. The bibliographic

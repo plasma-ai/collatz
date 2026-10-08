@@ -31,10 +31,7 @@ computational evidence.  K-path, K-count, and the guarded-undercount lemma are
 candidate proofs awaiting an independent adversarial pass.  The two closure
 obstructions are elementary candidate proofs with exact finite fixtures.  The
 width identity and the freeze theorem are candidate proofs with exact
-enumerated constants.  No guarded growth theorem is asserted.  On
-2026-10-07 three stale frontier statements were brought to the settled
-range \(V\le27\), and LEMMA B's value at the \(V=27\) witness, the
-shielded-word fraction and the saturation condition were corrected.
+enumerated constants.  No guarded growth theorem is asserted.
 
 ## Setting
 

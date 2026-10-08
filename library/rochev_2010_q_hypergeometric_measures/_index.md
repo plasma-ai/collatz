@@ -58,7 +58,7 @@ cross-cite: the note's reference [3] cites the Izvestiya paper as
 reference [17] cites the note as "arXiv: math/1006.5413v1"; the note has
 one theorem ("Theorem 1") and displays (1.1)–(1.4), (2.1)–(2.12),
 (3.1)–(3.3); and the Izvestiya paper has no arXiv version (the arXiv
-author listing for Igor Rochev, checked 9 September 2026, holds
+author listing for Igor Rochev, holds
 0811.1547, 0812.2921, 1006.5413 and 1102.2014, the last carded at
 [[rochev_2011_finite_place_measures/_index|rochev_2011_finite_place_measures]]).
 "Theorem 1.1", "(1.7)–(1.13)", "Remark 1.1/1.2" and "Corollary 1.1"

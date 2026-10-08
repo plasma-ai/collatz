@@ -90,9 +90,9 @@ statement, with its triviality onset on this ladder's conductors:
    where it matters.
 6. **Postnikov/Gallagher** (Invent. Math. 16 (1972) 191–201) for
    prime-power factors: relevant only to the `7^3` block at `(149,94)`.
-7. **Unconditional zero-free half-plane** (release manuscript, noted
-   2026-10-06): *The Quasi-Riemann Hypothesis: A Zero-Free Half-Plane
-   Re(s) > 7/8*, OpenAI Math Release preprint, September 30, 2026, at
+7. **Unconditional zero-free half-plane** (release manuscript): *The
+   Quasi-Riemann Hypothesis: A Zero-Free Half-Plane Re(s) > 7/8*, OpenAI
+   Math Release preprint, September 30, 2026, at
    <https://github.com/openai/math> under
    `preprints/The-Quasi-Riemann-Hypothesis-September-30-2026` -- an
    unrefereed manuscript for which the corpus holds no card and keeps no

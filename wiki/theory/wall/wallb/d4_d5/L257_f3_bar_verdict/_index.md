@@ -348,9 +348,7 @@ same day to _proof sec 8, where the open-face sentence stands. On
 F3-P/M/T, since the F3-W proof's step rho' = rho consumes the C2'b
 identity, a theorem only for r <= 6 (L245 clause (A) for r <= 5,
 L224 clause (A6) at r = 6); the proof's range was restricted to
-match. On 2026-10-07 depends_on was completed from
-[L252, L255, L256] to [L224, L245, L252, L255, L256], since F3-W and
-Theorem F3 (3) consume that identity.
+match.
 
 ## Roadmap
 

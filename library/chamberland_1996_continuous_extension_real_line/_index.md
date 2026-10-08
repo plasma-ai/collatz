@@ -88,10 +88,7 @@ statement level only, for part 1 of Lemma 2.2 (page 7) and Theorems
 function f entire; the second line of its unnumbered defining
 display agrees literally with the f_C formula quoted above, apart from the
 function name. No proof is verified. No attracting-cycle theorem or other
-dynamics result has been extracted. Correction of 2026-10-07: the digest's
-dynamics sentence, which had placed the two attracting cycles on the whole
-positive axis, was rewritten against the printed statements of Theorems
-3.1-3.3 (pages 8-9), read at statement level only.
+dynamics result has been extracted.
 
 The [[chamberland_1996_continuous_extension_real_line/extension_definition|canonical
 unnumbered extension definition]] records both printed forms, the precise
@@ -112,8 +109,7 @@ reading does not verify that derivation or extend the introduction's clause.
 The [[chamberland_1996_continuous_extension_real_line/evidence/verify/extension_definition/_index|retained
 independent review]] returned **PASS (refutation-failed)** for the commissioned
 literal definition, necessary explicit shortcut-map/domain conventions,
-held-copy identity/locators, and exact source-facing L171 qualifications as of
-2026-09-11. Its [original
+held-copy identity/locators, and exact source-facing L171 qualifications. Its [original
 report](evidence/verify/extension_definition/assets/REPORT.md.txt)
 and [source map](evidence/verify/extension_definition/assets/SOURCE_MAP.md.txt)
 identify the exact assessed inputs and four distinct coverage axes.

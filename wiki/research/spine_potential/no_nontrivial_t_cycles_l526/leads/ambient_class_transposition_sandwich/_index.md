@@ -191,8 +191,7 @@ the 3n + 1 data to the 3n - 1 data inside the same group germ --
 same germ, different end. The abstract group type is therefore
 end-blind, and no invariant of the type alone can decide the sign.
 
-**Pole update from an unrefereed 2026 manuscript, and a pointer
-(2026-10-06).**
+**The pole and an unrefereed 2026 manuscript, and a pointer.**
 [[../library/openai_2026_thompsons_group_f_nonamenable/theorem_1_1|Theorem 1.1 of a release preprint]]
 claims that Thompson's group F is not amenable (carded; claims checked,
 proof not verified; unrefereed). F ≤ T ≤ V is standard
@@ -213,8 +212,7 @@ opened on its own merits. The release's manuscript on Hilbert's tenth
 problem over Q, not held here, claims that rational solvability has the
 Turing degree of the halting problem through a Turing reduction from
 integer solvability and states that its argument does not establish
-many-one completeness (its Section 7, read in the release on
-2026-10-06), so it supplies no undecidable source problem for 21.74
+many-one completeness (its Section 7, read in the release), so it supplies no undecidable source problem for 21.74
 beyond the halting problem itself; an undecidability route for 21.74
 would still need an
 encoding of machines into products of class transpositions, which

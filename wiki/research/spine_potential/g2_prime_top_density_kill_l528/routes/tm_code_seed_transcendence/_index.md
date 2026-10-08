@@ -213,10 +213,10 @@ the point only through `0 < |α|₂ < 1` and `g(α^{2^k}) ≠ 0`, with
 `g = Q_0 = (1−z)(1−z²)` here; both hold at every `α = 2^r/3^s` with
 `r ≥ 1`, so Theorem 1, if it holds, gives `F₂(α)` transcendental at
 every such point, the general `2^{2r} > 3^s` criterion included.
-On 2026-10-07 this record was brought to the Wang 2006 card and the
-print: the primary-source read of the statement is done, the proof
-audit is what stays owed, and the paper's reference list names
-Molchanov 1983 but no Xu–Wang 2004 paper. The
+Against the Wang 2006 card and the print, the primary-source read of
+the statement is done, the proof audit is what stays owed, and the
+paper's reference list names Molchanov 1983 but no Xu–Wang 2004
+paper. The
 series-definition correction recorded above (G vs F) was
 independently confirmed: the two series are affinely related over Q,
 so irrationality at a point transfers between them — the defect was

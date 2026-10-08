@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:27:09Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/evidence

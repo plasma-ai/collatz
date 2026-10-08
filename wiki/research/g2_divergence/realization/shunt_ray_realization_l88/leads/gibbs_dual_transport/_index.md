@@ -31,10 +31,7 @@ stationary-value-equality door]] (gap R-b: gamma-model_k = gamma*_k via
 LP duality between the Bellman game and stationary schedules): the lead
 proposes for the door's open half the certificate pattern the corpus
 already runs in two other areas and has never carried to the realization
-program. On 2026-10-07 the lead's directions were corrected: it had
-called the L89 and L113 stationary witnesses the ">=" side, but they
-bound gamma*_k from above, the same side an L563(f)-shaped certificate
-bounds.
+program.
 
 **The observation.** The pattern is one rational multiplier certifying
 one side of a variational value, exact arithmetic end to end. In the

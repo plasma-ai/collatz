@@ -44,6 +44,4 @@ recorded standing. The mathematical core was carried forward as
 fresh-context verification refuted it as stated -- the four-gap
 exhaustiveness, the branch theorems and both design laws -- and re-scoped L566
 in place to a conditional branch template that relies on none of these
-inputs' results. On 2026-10-07 this section and the desc were corrected: they
-had called L566 the corrected proposition consuming every filed input at its
-own tier, and the core unrefuted.
+inputs' results.

@@ -22,7 +22,7 @@ updated: 2026-10-07T21:02:35Z
 **The question ([GAP-J2a']).** The claim decides two j = 2 mixed-offset
 menus, (1, 5) and (1, 7), and neither admits an Ax4 phase; only (1, 5)
 is a Level-M member, since (1, 7) fails L33's nondegeneracy (Nd) (claim
-standing, 2026-10-07). The general classification -- which mixed-offset
+standing). The general classification -- which mixed-offset
 Level-M systems (j >= 2, offsets not all equal) admit any Ax4 pair
 (theta, beta) -- remains open. Conjecture: none do. The
 deviation-dynamics mechanism on the claim page supports this: offset

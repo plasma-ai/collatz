@@ -27,13 +27,12 @@ refutation is by exhibited witness pairs, exhaustively at every
 computed m; no theorem row carries it because it is a
 counterexample family, not a positive claim). The computation is
 not retained in the tree; a high-precision recomputation
-(2026-10-07; 400-digit decimal arithmetic, not interval-certified;
+(400-digit decimal arithmetic, not interval-certified;
 entry K > 7.5311e11, ceiling 1.4784 m delta^m, c_m at
-X_0 = 2^71 - 1) reproduces the witness counts below and found the
+X_0 = 2^71 - 1) reproduces the witness counts below and finds the
 dense range's only non-witnesses at m = 120, 129 and 159; the
 m = 159 one, q_69 ~ 1.344e34, sits at 0.89996 of the ceiling, so the
-witnessed band was restated (2026-10-07) from below 0.90 to below
-0.8999 of the ceiling.
+witnessed band is below 0.8999 of the ceiling, not below 0.90.
 
 **The route.** At the verified floor 2^71 - 1 the ladder's stall
 leaves the K-window (entry(m), ceiling(m)) open for every m >= 92,

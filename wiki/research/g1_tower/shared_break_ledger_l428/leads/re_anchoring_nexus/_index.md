@@ -51,10 +51,7 @@ move names the moving-window extension as the door's live edge]], and
 same face at exhibit grade: the scoping premise d1l5_1 — anchored
 eps-dip windows on the deep-top face have a FINITE carrier — is a
 page-level object with no claim id, carrier weight rather than
-tree-warranted truth]]. When this lead was filed (2026-07-28), no page in
-wall/ linked L521 or L428, and outside this claim's leads no g1_tower page
-mentioned L242 or L304: four filings of one object, none wired across the
-boundary to another.
+tree-warranted truth]]. That makes four filings of one object.
 
 **Where it points.** One re-anchored-window rate law discharges all
 four filings, and its consumer is already ranked:

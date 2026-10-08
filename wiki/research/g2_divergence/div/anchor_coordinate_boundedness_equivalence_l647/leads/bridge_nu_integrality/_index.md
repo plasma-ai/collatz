@@ -39,9 +39,7 @@ ladder (row read live at tier 0): the one-page bridge that welds L647's
 anchor coordinate to the tape-infinitude coordinate of
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (tier 0, read live).
 Everything below is candidate structure with exact finite evidence;
-the bridge and its composed chain have no non-author audit.  On
-2026-10-07 the record of A1's review (What is not claimed) and the
-reading of THEOREM D's B1 as L647's pinch (Grounds) were corrected.
+the bridge and its composed chain have no non-author audit.
 
 **The bridge (candidate statement).**  On every block word `w` with
 convergent ledger (`sum_j 2^{-rho_j} < infinity`), writing `w'` for its
@@ -154,7 +152,7 @@ corner words to visit shadows — an immune family avoids them provably).
 **What is not claimed.**  No proof of either universal quantifier of
 the equivalence (the battery is finite); A1's general discharge stands
 at tier-0 candidate standing (the pincer page's argument; L647's
-retained fresh-context refutation review, as of 2026-09-17, proved A1
+retained fresh-context refutation review, proved A1
 unconditionally by a negative-seed route and returned
 refutation-failed, but its graded acceptance is out of force and L647
 stands at tier 0); no

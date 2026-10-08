@@ -200,7 +200,7 @@ wrap (\(R_w=3\)); the exact final-unit residue excludes it, and a
 structurally disjoint orbit-recovered-carry harness found no counterexample
 while five planted defects were detected.  The sole consumed premise is
 L548's Corollary DIV, which the same filing promoted to tier 1 on the
-preceding grade (as of 2026-09-17 it read tier 1; it reads tier 0 in the
+preceding grade (it read tier 1; it reads tier 0 in the
 live ledger for want of a retained record of its own); the L548-before-L557
 order is part of this history.  The commissioner's verdict was
 **refutation-failed / contract met**, and the filing promoted L557 to tier
@@ -214,7 +214,7 @@ report it graded, so the tier the retained record warrants is 0.
 - [x] The any-defect identity, conductor fence, uniform run-fraction formula,
   sign-site, proof, and fresh finite evidence are present.
 - [x] Proved, recorded by its author (tier 0): the card describes an
-  independent fresh-context adversarial pass as of 2026-07-27 whose
+  independent fresh-context adversarial pass whose
   whole row survived; the retained material under `evidence/verify/` is
   the commissioner's disposition and the adopted harness, without the
   reviewer's report or a separate grader's record.

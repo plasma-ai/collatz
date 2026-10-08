@@ -89,7 +89,7 @@ Tarski's alternative is amenable-or-paradoxical, and an F_2 subgroup
 certifies the paradoxical side without defining it -- which is why
 this is a first probe, well posed, not a dichotomy theorem.
 
-**Certificate update from unrefereed 2026 manuscripts (2026-10-06).**
+**Certificate update from unrefereed 2026 manuscripts.**
 Three release preprints change the named machinery above. None is
 refereed; each is carded with claims checked and no proof verified; none
 locates G_T. (i)

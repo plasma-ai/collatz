@@ -305,7 +305,7 @@ this card has described its verdict on this row as refuted-as-stated on
 card surfaces with the mathematics surviving, but no record of that
 verdict is retained on this card or under `evidence/`, so it confers
 nothing here and a post-repair re-verification of this row remains
-open (sentence corrected 2026-10-07). The author's own statement-fidelity
+open. The author's own statement-fidelity
 pass: every quantifier, hypothesis, and constant in the repaired
 statement traced to its proof or evidence line; no orphan claims.
 

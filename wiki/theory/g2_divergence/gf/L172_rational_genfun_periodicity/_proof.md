@@ -299,7 +299,7 @@ Fatou).
   periodic-point formula, Theorem 2.1 there, going back to
   [[../library/bohm_sontacchi_1978_cycles_given_length/proposition_5|Bohm-Sontacchi 1978 (card claims checked)]];
   corroborated by Bernstein-Lagarias 1996, pp. 2-3); both statements were read
-  against the held scan on 2026-10-07, and the corollary's proof, which rests
+  against the held scan, and the corollary's proof, which rests
   on the injectivity of the parity-sequence map proved in that paper's
   reference [10], was not verified. The (a, k, sigma)-uniform form of Steps 4-6
   is not stated there. The open door

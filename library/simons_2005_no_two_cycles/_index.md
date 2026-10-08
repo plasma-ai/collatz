@@ -18,7 +18,12 @@ updated: 2026-10-05T06:03:24Z
 
 ***
 
-John L. Simons, *On the nonexistence of 2-cycles for the 3x+1 problem*, Mathematics of Computation **74**(251) (2005), 1565–1572. DOI: [10.1090/S0025-5718-04-01728-4](https://doi.org/10.1090/S0025-5718-04-01728-4). The journal header states first electronic publication December 8, 2004; the volume year is 2005. An author-uploaded copy is dated July 25, 2016 on its hosting page; that upload is not a new mathematical revision.
+John L. Simons, *On the nonexistence of 2-cycles for the 3x+1 problem*,
+Mathematics of Computation **74**(251) (2005), 1565–1572. DOI:
+[10.1090/S0025-5718-04-01728-4](https://doi.org/10.1090/S0025-5718-04-01728-4).
+The journal header states first electronic publication December 8, 2004; the
+volume year is 2005. An author-uploaded copy is on its hosting page; that upload
+is not a new mathematical revision.
 
 **Read status: claims checked** for the map and cycle conventions of Section 1 (printed page 1565, PDF page 1; a printed page p sits on PDF page p − 1564 throughout), the trivial-cycle convention that opens Section 2 (page 1566), the statements of Lemmas 1–7 and Main Theorem 1 (pages 1566–1570) and Remarks 1–3 (pages 1570–1571). Each was read clause by clause on the page images of the held print, with the text layer as a check. No proof is verified: the proofs were read only far enough to name the instrument each lemma applies, and the computed inputs they cite (the search at or below 100 in Lemma 5, Steiner's partial-quotient table in the main proof, the cycle-length floor cited in Remark 1) are taken as printed. Remarks 4 and 5 (pages 1571–1572) were inspected, not checked. No result page is extracted and no claim consumes this card; the corpus reads it as a shelf and lineage source.
 
@@ -36,8 +41,7 @@ John L. Simons, *On the nonexistence of 2-cycles for the 3x+1 problem*, Mathemat
 
 The [publisher
 record](https://www.ams.org/journals/mcom/2005-74-251/S0025-5718-04-01728-4/) is
-the canonical publication link. The publisher's PDF is held: fetched 2026-09-21
-from
+the canonical publication link. The publisher's PDF is held, fetched from
 `https://www.ams.org/journals/mcom/2005-74-251/S0025-5718-04-01728-4/S0025-5718-04-01728-4.pdf`;
 8 PDF pages carrying the printed pages 1565–1572, with a text layer; no
 redistribution license has been verified. Held as

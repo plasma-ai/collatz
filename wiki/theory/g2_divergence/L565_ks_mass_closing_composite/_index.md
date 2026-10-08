@@ -123,7 +123,7 @@ functions Theta_eps(j) and r(j) + 1; and the conditional cashing through
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](c) and
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]](a):
 L343 reads tier 0 in the live ledger (author-recorded for want of a retained
-record of its own; it read tier 1 as of 2026-09-17), and L330 reads tier 1 on
+record of its own; it read tier 1), and L330 reads tier 1 on
 the refutation review filed under its `evidence/verify/refutation_review_2/`,
 with L343 already discharging the hover channel. No unconditional bound on
 the actual lifetime counts N^bT_j, no exhaustive partition of actual runs, and
@@ -132,7 +132,7 @@ the caps as named hypotheses) and the independent verification leg both support
 the surviving arithmetic; that leg additionally supplies logical
 countermodels proving that finite certification plus quoted slopes does not
 entail the universal orbit assertion. A dependency card that report read for
-this subject, L325, changed after it: on 2026-09-05 the Significance and 'Scope
+this subject, L325, changed after it: the Significance and 'Scope
 and later progress' paragraphs of its card body were rewritten to record that
 L683 supplies the reciprocal-sum floor and that L325(e) composes with it to
 exclude the tame face; L325's statement, proof, evidence and tier were

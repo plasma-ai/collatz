@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T04:42:27Z
-updated: 2026-10-03T02:46:41Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence

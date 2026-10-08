@@ -23,9 +23,7 @@ updated: 2026-10-07T21:16:24Z
 ***
 
 **Status: dead** (an obstruction entry: durable negative space,
-tier-0 recorded). The Scope paragraph's former statement that no small
-prime is known to divide Delta was corrected on 2026-10-07: at the
-corner cell the determinant prime 17218217 divides Delta.
+tier-0 recorded).
 
 **The obstruction, one line.** The closure demand on a word w is
 Delta | Sigma(w). For any auxiliary modulus M with gcd(M, Delta) = 1,

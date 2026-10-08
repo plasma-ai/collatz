@@ -24,10 +24,7 @@ updated: 2026-10-07T20:38:24Z
 
 **Status: open.** Tier-0 throughout; the universal-prefix lemma below
 carries no tier (lead evidence that survived independent review whole).
-On 2026-10-07 its former gloss "tier 1" was corrected, since the tier
-law grants a tier to a claim page only, and the A <= 11 census was
-restated as the five stored toy cells it covers. The route reads the
-corner containment demand as an order-statistic question about the carry
+The route reads the corner containment demand as an order-statistic question about the carry
 spectrum — the sorted multiset C(A,K) = {S(w) : w a K-in-A word} — in
 a neighborhood of the actual multiples x·Delta of the full modulus,
 and asks for a ONE-SIDED gap bound there.

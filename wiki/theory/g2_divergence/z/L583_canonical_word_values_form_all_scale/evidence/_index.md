@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T01:25:00Z
-updated: 2026-10-03T02:24:04Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence

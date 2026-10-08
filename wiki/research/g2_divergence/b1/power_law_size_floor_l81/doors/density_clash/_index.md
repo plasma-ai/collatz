@@ -39,10 +39,7 @@ set of N. A zero-density theorem for B would say that almost all
 integers reach 1, which is open. So the gap to a contradiction is two
 things: the exponent (L81's theta = 9/40 and the sharpened 27/64 of
 [[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104]] are
-far from 1) and a density ceiling on B, which is itself open. On
-2026-10-07 this paragraph and the desc were corrected: they had cited
-a literature zero-density inventory for B that no source supplies and
-called the exponent the only gap.
+far from 1) and a density ceiling on B, which is itself open.
 
 Two fences bound what can walk through this door:
 

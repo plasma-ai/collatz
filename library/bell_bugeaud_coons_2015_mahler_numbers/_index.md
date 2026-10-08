@@ -42,10 +42,8 @@ coefficients, but the abstract (page 1) states the result for
 $F(x)\in\mathbb Z[\![x]\!]$, and Theorem 5.3, from which Theorem 1.1 is
 obtained (page 2), assumes $F(x)\in\mathbb Z[\![x]\!]$; this card cites
 Theorem 1.1 for integer coefficients, and whether the paper covers rational
-ones was not checked. That scope was recorded on 2026-10-07; the card had
-stated the setting with $\mathbb Q[\![x]\!]$ alone. No quantitative bound
-from Theorem 5.3 or subsequent algebraic-approximation classification is
-extracted here.
+ones was not checked. No quantitative bound from Theorem 5.3 or subsequent
+algebraic-approximation classification is extracted here.
 
 The mechanism is a restriction on exceptionally good rational approximation
 to a specific class of real numbers. The introductory discussion explicitly

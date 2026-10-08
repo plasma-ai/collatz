@@ -116,32 +116,30 @@ every role, including the `Q = 0` face the clipped formulas hide.
 ## Current standing
 
 Proved, tier 0 — author-recorded. Adoption history: the law survived one
-independent fresh-context adversarial pass (a full re-derivation in this
-card's coordinates) and one detached re-walk that re-ran every check from
-a clean destination with byte-identical outputs — both non-author with
-respect to the map but SAME-CHAIN. An outside fresh-context
-adversarial pass, charged to refute and reading only bytes at the pin of
-2026-07-30, re-derived all four faces on a structurally disjoint route
-(exhaustive finite depth/gap words plus whole-anchor-hop advancement) and
-attacked exactly the repaired faces — zero clearance, reset/carry ties,
-non-maximal sub-stretches, the L305 convention — refuting no identity; its
-one finding was the evidence's coverage sentence (the first-attainer
-cross-check skipped the `Q = 0` face; witness seed 259, anchor time 0:
-true first attainer at time 7 with score −5 against the immediate anchor's
-−7), and the harness checks the raw first attainer on every role
-including that face, with its own firing mutation control. Tier stays 0:
-the row consumes L577 at its live tier 1 (the batch dependency-ordered
-verify pass ran and booked it; this row's own tier assertion is a separate
-act). Row citations read live tiers: L577 tier 1, L578 tier 0 (as of
-2026-09-18 it read tier 1), L305 tier 0 (author-recorded), L428 open
-(machinery citation), L527 open (only its kernel-held `d3_isGreatest`
-consumed, for attainment). No report or grade of these passes is
-retained under this card, so the tree warrants tier 0 only, and a tier
-assertion needs such a retained record first (noted 2026-10-07). On
-2026-10-07 the statement's Repair 1 carried term was corrected from
-`Q_{r+1} − 2(d′+g)` to `Q_{r′} − 2(d′+g)`, r′ = 23 the next anchor at
-seed 27 (time 19 is inside the anchor-18 block, not an anchor), as in
-L577(C)'s recursion and seed-27 witness.
+independent fresh-context adversarial pass (a full re-derivation in this card's
+coordinates) and one detached re-walk that re-ran every check from a clean
+destination with byte-identical outputs — both non-author with respect to the
+map but SAME-CHAIN. An outside fresh-context adversarial pass, charged to refute
+and reading only bytes at the pin of 2026-07-30, re-derived all four faces on a
+structurally disjoint route (exhaustive finite depth/gap words plus
+whole-anchor-hop advancement) and attacked exactly the repaired faces — zero
+clearance, reset/carry ties, non-maximal sub-stretches, the L305 convention —
+refuting no identity; its one finding was the evidence's coverage sentence (the
+first-attainer cross-check skipped the `Q = 0` face; witness seed 259, anchor
+time 0: true first attainer at time 7 with score −5 against the immediate
+anchor's −7), and the harness checks the raw first attainer on every role
+including that face, with its own firing mutation control. Tier stays 0: the row
+consumes L577 at its live tier 1 (the batch dependency-ordered verify pass ran
+and booked it; this row's own tier assertion is a separate act). Row citations
+read live tiers: L577 tier 1, L578 tier 0 (it read tier 1), L305 tier 0
+(author-recorded), L428 open (machinery citation), L527 open (only its
+kernel-held `d3_isGreatest` consumed, for attainment). No report or grade of
+these passes is retained under this card, so the tree warrants tier 0 only, and
+a tier assertion needs such a retained record first. On 2026-10-07 the
+statement's Repair 1 carried term was corrected from `Q_{r+1} −
+2(d′+g)` to `Q_{r′} − 2(d′+g)`, r′ = 23 the next anchor at seed 27 (time 19 is
+inside the anchor-18 block, not an anchor), as in L577(C)'s recursion and
+seed-27 witness.
 
 ## Roadmap
 

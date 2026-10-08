@@ -125,10 +125,6 @@ the digit-forcing door's own chain. No novelty or priority claim is made. In
 particular, the general-`L` construction and place bookkeeping remain explicit
 refutation targets rather than externally verified facts.
 
-On 2026-10-07 the Bugeaud-Yao note under Prior art was corrected: the
-Remark after their Theorem 3.1 reaches `q=2^D/3^D`, where the note had
-read the paper as confined to points `p^w`.
-
 ## Prior art
 
 The recorded relations for the whole W/P1/K/NT package live here; the

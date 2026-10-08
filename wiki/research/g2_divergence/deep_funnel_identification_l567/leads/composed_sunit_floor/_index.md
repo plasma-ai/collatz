@@ -35,11 +35,7 @@ whose windowed minima are its missing object]]. Everything here is
 navigation and possibility: the chain reads proved rows at their own
 tier together with the identity_weld door's author-recorded
 elementary mechanisms, and the claim-of-record steps are named under
-Upgrade. On 2026-10-07 the floor's conductors were restated as S-unit
-conductors not shown to be rungs of L568's family, the bridge
-sentence under Where it points was qualified to L567's re-scoped
-transfer, and the Upgrade's exponent was restated as the window's
-largest offset.
+Upgrade.
 
 **Link 1 (census transfer).**
 [[theory/wall/wallk/L564_backward_walk_duality_certificates/_index|L564's

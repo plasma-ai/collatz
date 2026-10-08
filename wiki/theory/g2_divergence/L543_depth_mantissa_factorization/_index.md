@@ -188,10 +188,7 @@ L135, which stands at tier 0 (author-recorded); citing it does not lift this
 claim above tier 0.  The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is unchanged;
 there is no verification record to update because the claim has had no
-independent verification.  On 2026-10-07 the Significance, cross-area alias
-and Next prose was corrected to stop describing this card as feeding L566's
-DEEP branch and L567's witness (i), which belong to those claims' superseded
-statements.
+independent verification.
 
 **How to verify.** Check the displayed elementary derivations, then run
 `evidence/main.py`.  Quick mode exhausts all distinct odd pairs below

@@ -148,6 +148,4 @@ doors that price it; its recorded upgrades are the four links in order.
 Per the (R-b) door's corrected closing clause, link 3 reaches all
 intercepts only on windows at least (F0+1) times the bit length (R-a)
 prices, and the wall-side G2'-Z door records (R-a) and (R-b) as
-dissolved, not proved, in the values form by L583 (tier 0). (Corrected
-2026-10-07: this paragraph formerly read the m1 verified grade as on
-record on this claim.)
+dissolved, not proved, in the values form by L583 (tier 0).

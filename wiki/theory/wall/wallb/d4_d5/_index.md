@@ -304,8 +304,6 @@ density 0, on its witnessed inventory, is open; that open clause (v) is also
 the s1a kill in the same scope; s1a and s2 in their full registered scope rest on L204
 clauses that survived attack but carry no standing, pending the open successor
 shell L572; s3 rides L303, stale; the two prior adversarial audits are history
-that does not transfer as warrant. On 2026-10-07 the shape table and the
-obituary synthesis were corrected to cite L571 where they cited the refuted L204
-and L249 as warrants, and to mark L302 and L303 stale where cited. Each row page
+that does not transfer as warrant. Each row page
 carries its own shape's post-mortem and self-contained machine evidence; this
 synthesis is the door-level reading of those verdicts.

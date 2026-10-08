@@ -58,8 +58,8 @@ statement is Theorem 8.1 (page 24), with the same hypothesis and conclusion and
 the window variable called a. The proof is Section 6 (pages 14–15), which
 passes to the product set K = A_3 × A_2 and a line l′ = {y = ux + v}, and rests
 on the discrepancy lemmas 5.1 and 5.2 and the dipole direction set of Section
-4.3, not on the ergodic sampling theorem of Section 7, which serves Theorem 1.6
-(corrected 2026-10-07); it was not read and nothing here verifies it. The
+4.3, not on the ergodic sampling theorem of Section 7, which serves
+Theorem 1.6; it was not read and nothing here verifies it. The
 print states the uniformity in k only; the O-constant is not stated to be uniform in u and v. The
 page-3 consequences of the theorem's method are Proposition 4.3 (s < 1/27 gives
 H_g(l_{u,v}) = 0 for g(x) = exp(−(−log x)^{27s})) and, for dimension sum below

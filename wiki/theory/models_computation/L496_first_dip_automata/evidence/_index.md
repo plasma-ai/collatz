@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:55:59Z
-updated: 2026-10-03T02:19:59Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/models_computation/L496_first_dip_automata/evidence

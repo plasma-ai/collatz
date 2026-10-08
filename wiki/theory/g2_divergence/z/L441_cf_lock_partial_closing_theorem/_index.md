@@ -268,12 +268,11 @@ to refute the claim. The review's harness is
 retained verbatim as
 [[theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/evidence/verify/_index|verify]]
 evidence, a reviewer leg without a report or grade, so it confers no tier; the
-"first tracked on 2026-07-26" on that index names the harness file's adoption
-date, not a reviewed subject date. A graded report would also
+"first tracked" date on that index names the harness file's adoption, not a
+reviewed subject date. A graded report would also
 have to clear the dependency check on the wall-side pins: the chained defect
-floor is consumed from L261 (tier 0 in the live ledger; it read tier 2 until it
-was lowered on 2026-09-18 for want of a retained whole-statement fidelity audit
-beside its kernel proof) and the sign law from L260 (tier 0), which the proof
+floor is consumed from L261 (tier 0 in the live ledger, for want of a retained
+whole-statement fidelity audit beside its kernel proof) and the sign law from L260 (tier 0), which the proof
 quotes as provenance only -- the L261 consumption, and the L260 pin read as a
 load-bearing citation, keep a tier-1 acceptance out of force until those rows
 stand at tier 1 or above.

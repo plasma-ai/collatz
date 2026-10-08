@@ -42,8 +42,8 @@ exactly when sum_j R_j^{-1} converges, which forces R_j -> infinity and
 so divergence; it does not exist on every divergent orbit, since one
 that stays level-W marginal forever has y_p >= x_0 + p 6^{-W}/3 by
 (ii). The lead's "converges precisely on the divergence window" holds
-in that one direction only; this page says so from 2026-10-07, and
-L154 is named for the signed-additive-term verdict its card records
-rather than a height-pairing family. Its own trap check (whether
+in that one direction only, and L154 is named for the
+signed-additive-term verdict its card records rather than a
+height-pairing family. Its own trap check (whether
 pairing with the primitive merely reproduces the window) is part of
 the upgrade condition.

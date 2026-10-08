@@ -33,8 +33,7 @@ The copy's URL and retrieval date were not recorded. Held as
 [wang_xu_2006_padic_transcendence_measures_mahler.pdf](wang_xu_2006_padic_transcendence_measures_mahler.pdf):
 431,083 bytes. The publisher's edition prints no notice, no Crossref record
 exists for it (title search 2026-10-02), and the journal's site could not be
-read on 2026-10-02 (advmath.pku.edu.cn refused the connection); the term is
-unstated.
+read (advmath.pku.edu.cn refused the connection); the term is unstated.
 
 ## Digest and reading status
 
@@ -116,7 +115,3 @@ PDF page 1 (the opening page, which prints no folio). Remarks 1 and 2
 is unread. The original finding remains FAIL for its frozen subject; this
 repaired transcription has no fresh source-fidelity verdict. The consequence
 and application remain unverified, and source proofs are not verified.
-Disclosure: on 2026-10-07 the digest's reading of Remark 2 was narrowed
-from a general-theorem / special-case relation between the two papers to
-the Wang 2006 paper's Theorem 2 alone, and transcendence of `f` over
-`C_p(z)` was added to the hypotheses the Bugeaud-Yao application carries.

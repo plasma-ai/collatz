@@ -98,8 +98,7 @@ independent verification follows from this disclosure.
 ## Retained source-statement review
 
 The [[applegate_lagarias_1995_density_bounds_2/evidence/verify/table_4_1/_index|retained review]]
-reports a scoped source-statement PASS for the exact source pages as of
-2026-09-11. It supplies no source-proof, numerical-certificate, application or
+reports a scoped source-statement PASS for the exact source pages. It supplies no source-proof, numerical-certificate, application or
 claim-tier warrant.
 
 The report treats caption retention at the combined two-page-record level:

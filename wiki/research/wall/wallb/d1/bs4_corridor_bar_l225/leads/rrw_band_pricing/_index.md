@@ -31,10 +31,7 @@ large-deviations apparatus of the Kontorovich-Lagarias
 stochastic-models paper prices exactly that regime — in the model
 the band is inhabited. Literature is tier-0 context throughout;
 nothing below asserts standing, and the band's face closes only under
-the door's own law, never by this lead existing. On 2026-10-07 the
-model verdict was corrected to the window constants at which the
-model count's exponent is positive; an earlier text asserted
-positivity at every Theta(log p) window length.
+the door's own law, never by this lead existing.
 
 **The observation.**
 [[research/wall/wallb/d1/bs4_corridor_bar_l225/doors/corridor_band/_index|The

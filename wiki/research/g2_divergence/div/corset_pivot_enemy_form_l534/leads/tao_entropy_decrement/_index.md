@@ -60,7 +60,7 @@ and Elliott conjectures*, Duke Mathematical Journal 168 (2019), sharpens the
 same bookkeeping. Tier-0 context: a published mechanism shape, read here as
 the design for a construction that does not yet exist in this tree.
 
-**Release-manuscript note (2026-10-06).** A second published-form mechanism,
+**Release-manuscript note.** A second published-form mechanism,
 this one reaching every scale: *Ordinary two-point correlations of
 multiplicative functions*, OpenAI Math Release preprint, September 24, 2026,
 at <https://github.com/openai/math> under

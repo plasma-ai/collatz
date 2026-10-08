@@ -101,10 +101,8 @@ tested forms) and re-scoped in place: what survives there is the
 unconditional elementary coset dictionary (zero-run law, z_max formula, run
 census, twin negation with the sign-split criterion, sieve lemma) and a
 conditional reduction that assumes an inventory theorem the corpus does not
-have, so the reduction core is refuted as stated there. This paragraph and the
-description were corrected on 2026-10-07 to state that re-scoping; they had
-called L568 the corrected whole proposition and the mathematical core
-unrefuted. The statement text was reworded
+have, so the reduction core is refuted as stated there. The statement text
+was reworded
 to remove predecessor identifiers and stale standing glosses; its mathematical
 content is unchanged; there is no verification record to update because the
 claim has had no independent verification.

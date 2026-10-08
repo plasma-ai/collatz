@@ -64,7 +64,7 @@ that attacks the decoder exhaustively at height 17.
 
 The exchange is exactly this wide and no wider: the K_cmd lead's
 coset-minimum clause and the rigidity stack's fiber law otherwise exchange
-nothing, and as of 2026-08-05 no math page outside L690–L692 read
+nothing, and no math page outside L690–L692 read
 `KeyholeRigidityCore` (the
 [[research/spine_potential/reaching_one_iff_kills_l315/routes/keyhole_iff_program/_index|keyhole_iff_program]]
 route has since named it as the vocabulary its `NatKR` lock and this

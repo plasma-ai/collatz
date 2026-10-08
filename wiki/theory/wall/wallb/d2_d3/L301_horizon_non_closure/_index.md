@@ -195,8 +195,8 @@ fidelity includes its consequence sentences and load-bearing imported
 steps.  No repaired theorem is filed under this id; the successor
 row, minted as its own claim, is
 [[theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558]].
-On 2026-10-07 two defects of the retained statement were noted and the
-text kept: part (ii)'s "JUMP_X1 — a pure alpha row: every read constant"
+Two defects of the retained statement are recorded and the text
+kept: part (ii)'s "JUMP_X1 — a pure alpha row: every read constant"
 holds only on one fixed constancy class such as t == 3 mod 4, since along
 the whole family D_{x-1}, D_{x+3} and D_{3x+1} vary with t (L558 part (i);
 this row's own proof extracts the row on t == 3 mod 4); and part (iii)'s
@@ -204,7 +204,7 @@ this row's own proof extracts the row on t == 3 mod 4); and part (iii)'s
 supply hypothesis H_Fa holds (L247 statement, CONDITIONAL CONSEQUENCE).
 On 2026-10-07 the proof's closing paragraph was corrected to the same
 conditional reading and to cite L559 for the chain ledger in place of the
-refuted L246. On 2026-10-07 a third defect was noted and the text kept:
+refuted L246. A third defect is recorded and the text kept:
 part (ii)'s "(interior point exhibited)" holds only as "(a point
 exhibited)", since the point (0, 1, 0, -1, -1) of this row's proof,
 part (ii), has B1 = 0 and lies on the cone's face B1 = 0 (L558 part (ii)

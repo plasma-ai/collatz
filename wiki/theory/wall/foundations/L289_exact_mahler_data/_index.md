@@ -166,8 +166,8 @@ by a separately spawned fresh-context grader (Claude Opus 5.5),
 distinct from author and reviewer, with no tier asserted
 (`grade.md`); the record is retained under
 [[theory/wall/foundations/L289_exact_mahler_data/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]].
-On 2026-10-07 the row fell to tier 0, because that grade warrants no
-tier for the statement frozen that day and the 2026-09-18 acceptance
+The row stands at tier 0, because that grade warrants no tier for
+the statement it reviewed and the 2026-09-18 acceptance
 below does not carry over to a changed `statement:` field. The
 defects, each shown by an exact witness: the (3) sentence "no
 finite set of Mahler coefficients constrains it" is false -- the head
@@ -201,11 +201,11 @@ governs the subject frozen on 2026-10-07 and does not regrade the
 2026-09-18 record, authorizes this standing. L30, the one consumed
 premise, used only for the continuity of C on Z_2, which the proof
 re-derives inline, stands proved at tier 1 with no stale mark in the
-live `wiki/standing.md` at this filing (2026-10-07). L290, the
+live `wiki/standing.md` at this filing. L290, the
 consumer the Scope names, was reassessed under the grade's third
 condition: its statement and [[theory/wall/foundations/L290_mahler_windows_level_blind/_proof|proof]]
-use none of this page (L290 dropped L289 from its `depends_on` on
-2026-10-07), its card prose reads the (3) gloss only in its true
+use none of this page (L289 is not in L290's `depends_on`), its card
+prose reads the (3) gloss only in its true
 form ("no finite set of Mahler coefficients determines" the level),
 and it stands at tier 0 with no verification resting on the false reading, so
 nothing on it becomes stale. The review's findings F5 ((4d): f o h

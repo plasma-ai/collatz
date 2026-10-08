@@ -119,8 +119,7 @@ its own claim.
   {5,7,10} is a value-0 loop (verified); its 17-cycle a
   zero-mean lasso in the mirrored arena. First test: one day --
   build the game at small block/width parameters, exact LP,
-  publish value + dual profile + twin control. Source note
-  (2026-10-06): the
+  publish value + dual profile + twin control. Source note: the
   [[../library/openai_2026_deterministic_quasipolynomial_mean_payoff_games/theorem_1_1|deterministic quasipolynomial winning-set theorem]]
   and its
   [[../library/openai_2026_randomized_quasipolynomial_mean_payoff_games/_index|randomized companion with a polynomial-time certificate check]]
@@ -144,7 +143,7 @@ its own claim.
   v_2(x+1) scores; mandatory calibrations on the adversarial
   family, the twin's cycles, and 5x+1 (the feasibility gap is
   the signal). First test: the two-block-type linear system by
-  hand in exact rationals. Source note (2026-10-06): the
+  hand in exact rationals. Source note: the
   [[../library/openai_2026_deterministic_quasipolynomial_mean_payoff_games/_index|deterministic mean-payoff preprint]]
   (unrefereed; claims checked, proofs not verified) computes
   exact minimum energy credits with positional policies in

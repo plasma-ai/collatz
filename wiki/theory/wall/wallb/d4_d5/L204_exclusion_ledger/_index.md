@@ -229,16 +229,13 @@ its clause (iv) bijection-identity sub-clause; its clause (ii)
 survived that review. The same review of this row filed a secondary
 statement-level finding: clause (ii) quantifies "no MARF R" without
 the anchor-set fence (L167's kill on its primary and scale-independent
-anchor sets) that only the Conventions paragraph above states. On
-2026-10-07 this paragraph was corrected to name L571, not the refuted
-L560, as the live carrier of the corrected sub-ledger, and to record
-that secondary finding. On 2026-10-07 a further defect in the retained
-statement was noted: clause (iv) calls the minimal budget "an open
-quantity in (0, eps_3(K)]", but positivity holds only for an attained
-minimum -- every valid budget is positive, yet nothing excludes an
-infimum of 0, so a minimum, if attained, lies in (0, eps_3(K)] and the
-infimum in [0, eps_3(K)] ([_proof.md](_proof.md) section (iv) and the
-minimal_budget door).
+anchor sets) that only the Conventions paragraph above states. The
+retained statement has a further defect: clause (iv) calls the minimal
+budget "an open quantity in (0, eps_3(K)]", but positivity holds only
+for an attained minimum -- every valid budget is positive, yet nothing
+excludes an infimum of 0, so a minimum, if attained, lies in
+(0, eps_3(K)] and the infimum in [0, eps_3(K)]
+([_proof.md](_proof.md) section (iv) and the minimal_budget door).
 
 The claim descends from a row of the prior corpus that survived two
 independent adversarial audits, both charged to refute it and both

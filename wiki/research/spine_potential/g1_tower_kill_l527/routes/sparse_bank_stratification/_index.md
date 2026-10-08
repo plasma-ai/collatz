@@ -40,12 +40,6 @@ is structural) is reopened here exactly because TIF\* makes the enemy
 configuration itself the tape-finite — base-2-finite — seed; the
 grave's reasons remain the bar any result here must clear.**
 
-Corrected on 2026-10-07: the forced binary tail of `3^d·m` (it is
-`0 1^{d'} 0^{g−1} 1`, not an all-ones block, once `g ≥ 2`), the odd case
-of the LTE face (`v_3 = 0`), the scale of the sparse-bank `v_3` records,
-the strictness of Stewart's bound, and which form of Evertse's theorem the
-stratification needs.
-
 Lens: R (DIV\* growth `P_N(1+S_N) → ∞`) vs Z_2 (the binary tape of
 `ν(w)`); transfer identity the cylinder identity `x_N = P_N(n + S_N)`
 (the tape lead); sign-site the carry recursion

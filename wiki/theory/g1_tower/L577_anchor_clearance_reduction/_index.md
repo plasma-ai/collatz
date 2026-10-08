@@ -176,9 +176,7 @@ The statement is byte-identical to the pin and `_proof.md` differs from the
 reviewed text only in three `theory/` path prefixes (the page name and two
 wiki links) and, from 2026-10-07, in its opening paragraph's locator for
 `exists_isPd_iterate_ge`, corrected from L527's statement module to its
-auxiliary proof file; no mathematical text changed. On 2026-10-07 the
-Significance paragraph's "strictly weaker than H1" was corrected to the
-non-entailment over the structural laws that L428 states. The keeper
+auxiliary proof file; no mathematical text changed. The keeper
 `evidence/verify/main.py` is the earlier pre-repair pass's harness, whose
 verdict on the then-statement was refuted-as-stated (the seed-27 tie that the
 repaired clause (C) now states); it is not this row's record. `depends_on` is

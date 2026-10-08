@@ -436,10 +436,7 @@ optimal) is the positive
 structural H1 law the terminal-form design law names as the one
 forward exception, Proved on this lead's own chain from the L527 row's
 definitions alone; and the desert word's no-liminf-floor dichotomy is
-the mandatory caveat every re-anchor citation carries. (On 2026-10-07
-this note's gloss of THEOREM E, formerly "re-anchors within `3/2` of its
-current depth", was corrected to the theorem's own form: the bound is
-`3/2` of the next run's length.) The dimension
+the mandatory caveat every re-anchor citation carries. The dimension
 and density rows are obstruction facts (what an instrument cannot
 read), taken as such — the DIMENSION channel closes exactly where
 L66(5d)'s MEASURE channel does. Consistency note from this front's own

@@ -68,8 +68,7 @@ v_2(3N + 1 - 2^k) = k + 1 exactly; within a root box N is the only
 state with v_2(3N + 1 - 2^k) >= k + 1. The uniqueness clause is
 conditional on a root box that no corpus page defines (the
 [[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]] card, proof
-and evidence define none; corrected 2026-10-07); the kill above
-consumes none of it.
+and evidence define none); the kill above consumes none of it.
 
 **Twin mirror (caveat, binding).** At an x_min == 1 (mod 4) minimum
 the mirror root N = +(2^k + 1)/3 satisfies
@@ -167,7 +166,7 @@ the full-cycle corner congruence: modulo 2^{p'} the closure
 constraint reads 3^{q'} N + S_y(q') == 2^k x_min (2^{p'} - 3^{q'}),
 with the miss carried by N in units 2^{p'}. QED.
 
-*Corrected 2026-10-07.* The display previously read
+*Correction.* The display previously read
 3^{q'} N + S_y(q') = x_min Delta 2^k with Delta undefined, derived
 by consuming S_x(q') through the segment identity; with
 Delta = 2^{p'} - 3^{q'} it omitted the term 2^{p'} N (trivial cycle,

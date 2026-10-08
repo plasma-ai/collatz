@@ -85,8 +85,7 @@ as a proof of the cap.
 block and window conventions named in the statement's map bracket (blocks and
 windows per L341)]].
 
-**Standing and provenance.** Open: on 2026-10-07 the row was set from
-proved at tier 0 to open, because the tree holds its statement and no
+**Standing and provenance.** Open: the tree holds its statement and no
 proof of it; no fragment of it has been verified. The statement is
 quoted from the door page, which records only the cap's
 shape \(\sim2^{0.9502j}\), and from L565's superseded statement, which
@@ -103,15 +102,13 @@ judgment is not filed as a clause of L538.
 The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is unchanged;
 there is no verification record to update because the claim has had no
-independent verification. On 2026-10-07 the statement's consumer gloss
-"This is L565's second financing leg" was corrected to name L565's superseded
-statement, since L565's re-scoped statement consumes none of the financing
-legs; the statement's mathematics is unchanged. On 2026-10-07 the
-statement's routing sentence was corrected from "every
-beyond-Theta_eps non-dipping window routes through this far-band
-cap" to the superseded route's routing, conditional on the exact
-comparison Theta_eps(j) > r(j)+1 for j >= 40 and on Lemma ST's
-crossing-window scope (L565's defect record, G3 and G4).
+independent verification. The statement's consumer gloss names L565's
+superseded statement, since L565's re-scoped statement consumes none of
+the financing legs. Its routing sentence states the superseded route's
+routing, conditional on the exact comparison Theta_eps(j) > r(j)+1 for
+j >= 40 and on Lemma ST's crossing-window scope (L565's defect record, G3
+and G4), not that every beyond-Theta_eps non-dipping window routes
+through this far-band cap.
 
 **How to verify.** Read clause (iii)'s shape against the “Recorded
 frontier” paragraph of

@@ -201,9 +201,7 @@ exists in the earlier record as its Theorem W; it is not credited by
 this claim and is recorded here only as lineage. Author-recorded
 (tier 0): no independent verification record (revision, scope, verdict) is
 retained under `evidence/verify/`; the standing rests on the proof and
-evidence named here. On 2026-09-17 the proof's section 8 was reworded to
-strike a predecessor identifier from its reference to the earlier
-deficit ledger; the mathematics is unchanged. On 2026-10-07 the proof's
+evidence named here. On 2026-10-07 the proof's
 section 6 was corrected to cite L576 as open on the ledger (it read
 "tier 0 pending independent audit") and section 8 to put the rank
 shortfall of 17218217 alone at some thirteen orders of magnitude (it
@@ -259,9 +257,8 @@ corner/straddle family]].
   frontier (statement clause (ii) and body prose) is a misnomer -- the
   collapsed object is three monomials, five with the unit conductor
   expanded, a moving quotient as an equality; the exact object is on the
-  door and in L576's dossier. The statement's clause (ii) was corrected
-  on 2026-10-07 to name that object; the mathematics it points at is
-  unchanged.
+  door and in L576's dossier. The statement's clause (ii) now names
+  that object; the mathematics it points at is unchanged.
 - [ ] Extend the exclusion to area 2 -- the two-unit-defect component
   holds a candidate proof at every convergent level j >= 4 (letter-valid
   words at j = 3),

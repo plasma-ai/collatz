@@ -21,9 +21,8 @@ updated: 2026-10-07T21:07:53Z
 
 ***
 
-**Status: walled.** On 2026-10-07 layer (2) below was corrected: L327(c)'s
-localization reaches this route through the constant-density count that
-layer (1) computes, not independently of it.
+**Status: walled.** L327(c)'s localization reaches this route through the
+constant-density count that layer (1) computes, not independently of it.
 
 **The approach.** Bound V_j by counting RETURNS: an orbit revisiting
 block B_j after a gap of g odd steps has its return entry pinned to a

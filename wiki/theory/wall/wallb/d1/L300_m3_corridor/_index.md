@@ -155,8 +155,7 @@ battery, single funded segments at an alive cell do exist:
 realized-witness addendum records five engineered integers whose
 orbits carry a funded M_seg = 2 segment at (19, 30), alive here
 (19 <= O_max(30) = 21). The statement's open realization question
-is therefore read as realization along a divergent tail (noted
-2026-10-07).
+is therefore read as realization along a divergent tail.
 
 **Consumer note.** L472 (the mean-lag floor at M = 3, in the wall
 area's value-floors terrain) consumes this claim as a bare id and

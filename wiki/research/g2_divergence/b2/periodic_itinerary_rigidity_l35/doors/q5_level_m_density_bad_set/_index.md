@@ -22,10 +22,7 @@ updated: 2026-10-07T21:02:24Z
 
 ***
 
-**Status: open** (both directions; a boundary target). Corrected
-2026-10-07: the two-track witnesses spend relabeling freedom, not Ax3
-slack, and the Tao-grade and backward-package extensions are recorded
-as theorems for T and T_minus, not for every j = 1 member.
+**Status: open** (both directions; a boundary target).
 
 **The question.** Does any Level-M system have a provably
 positive-density bad set (non-reaching-1 set of positive lower

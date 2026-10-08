@@ -177,9 +177,8 @@ range the assembly lemma proves,
 the b-blind letter carries its fixed-finite-depth reading scope, the
 evidence's conjugacy leg determines each affine branch from two
 points rather than restating coefficients, and its b-reading control
-reads the step-data sign as a genuine dialect sentence. On 2026-10-07
-the statement's map tag was corrected from "[map: Syr; ...]" to
-"[map: shortcut T_{a,b}; ...]", with the desc to match: the statement
+reads the step-data sign as a genuine dialect sentence. The
+statement's map tag is "[map: shortcut T_{a,b}; ...]": the statement
 fixes the shortcut (T-form) maps T_{a,b} and the Conventions read
 T-form parity words throughout, not the Syracuse map. No Lean
 declaration exists for this claim in this tree.

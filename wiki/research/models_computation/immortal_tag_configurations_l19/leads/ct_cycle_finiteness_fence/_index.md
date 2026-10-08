@@ -48,8 +48,8 @@ windows and not proved, the source theorem is held and claims checked but its
 proof is not verified, and nothing moves the standing of any claim. Its two
 prerequisites are met: the exact statement of the Kari-Ollinger counter-machine
 periodicity theorem is held and pinned on its card (G1 below), and the
-prior-art check that must precede any write-up (first step 1, 2026-10-07)
-found nothing that settles 21.74 (b) or (c). It is a candidate, not ready:
+prior-art check that must precede any write-up (first step 1) found
+nothing that settles 21.74 (b) or (c). It is a candidate, not ready:
 its next investigations, proving P1 and P2, have their inputs, but neither
 premise is proved.
 
@@ -249,7 +249,7 @@ reachability questions, and Hilbert-hotel streams on fixed residue classes
 would add infinite orbits even when M is periodic, breaking the forward
 direction.
 
-**G1 (the source theorem), pinned 2026-10-07.** The source theorem is
+**G1 (the source theorem), pinned.** The source theorem is
 [[../library/kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_3|Kari-Ollinger's
 Theorem 3: it is undecidable whether a given reversible two-counter machine
 is periodic (page 5 of the held HAL preprint; claims checked, proof not
@@ -340,13 +340,13 @@ problem page records the caveat).
 5. The result fences uniform algorithms only. It says nothing about α, G_T,
    or the 3n+1 map themselves.
 
-Prior art was the largest risk and was checked on 2026-10-07 (first step
+Prior art was the largest risk and was checked (first step
 1): nothing found settles (b) or (c). The residual risk is a source the check
 did not reach, so the check is repeated before any write-up.
 
 ## First steps
 
-1. Prior-art check (2026-10-07); nothing found settles (b) or (c).
+1. Prior-art check; nothing found settles (b) or (c).
    [[../library/lehtonen_2008_two_undecidable_variants_collatz_problems/theorem_8|Lehtonen
    2008, Theorem 8 (TCS 407, held, claims checked): a fixed recursive
    bijection of N for which "is n on a finite cycle" is undecidable]]: the
@@ -359,8 +359,7 @@ did not reach, so the check is repeated before any write-up.
    affine pieces, slopes 1/2 and 2, on recursive sets partitioning N, with
    the same pointwise question undecidable]], the closest print to the
    target, again for a fixed permutation outside CT(Z). The Kourovka
-   Notebook's arXiv version 48 (dated 2026-10-06; the held card is v47): the
-   21.74 entry is unchanged and carries no comment or solution.
+   Notebook's arXiv version 48 (the held card is v47): the 21.74 entry is unchanged and carries no comment or solution.
    [[../library/kohl_2011_cycle_structure_products_two_class_transpositions/_index|Kohl's
    preprint on the cycle structure of products of two class transpositions
    (2009, revised 2011), held]], which pins the two rows above and poses
@@ -390,7 +389,7 @@ did not reach, so the check is repeated before any write-up.
    syntactic completeness and surjectivity check on the rule table.
 5. Compose (b) with the held context, P1 and P2 proved and the pinned source
    theorem; then attempt (c) through G2, with P3 proved for the filler.
-6. Neighbour pages. Three carry notes dated 2026-10-06 that point here, and
+6. Neighbour pages. Three carry notes that point here, and
    two are untouched.
    [[research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|hardness_frontier_register]]
    carries row (iv), a prospective bijective-fence row beside the Conway and

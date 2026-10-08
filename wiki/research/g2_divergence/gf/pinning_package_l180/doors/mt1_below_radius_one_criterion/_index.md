@@ -69,6 +69,3 @@ sense: unexplored for lack of any starting point, not walled.
 routes (d) and (e) are live but unforced. Any progress on (d)'s
 valuation-growth lemma or (e)'s continuation mechanism reopens the
 analytic route to D2-exclusion at a precisely named point.
-Corrected on 2026-10-07: the constraints number four ((a)-(c) and
-the ratio-set discriminant), not the five this page and its
-consumers had counted.

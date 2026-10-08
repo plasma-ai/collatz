@@ -144,11 +144,10 @@ tree.  This filing does not spend that external warrant:
 `evidence/main.py` recomputes the finite certificates from exact arithmetic.
 L325, L329, L330 and L335 read tier 1 in the live ledger on the refutation
 reviews filed under their `evidence/verify/` (L335 on
-`refutation_review_2/`, after reading tier 0 from 2026-09-18 for want
-of a retained record of its own; as of 2026-09-17 all four read tier 1); the
+`refutation_review_2/`; all four read tier 1); the
 four are consumed at the standing on their own cards; so is the directly
 consumed re-proof of the universal law in L343 (lowered with this row for
-want of a retained report and distinct grade; as of 2026-09-17 it read tier
+want of a retained report and distinct grade; it read tier
 1).
 
 **Standing addendum (verification pass).**  The commissioning manager graded
@@ -174,7 +173,7 @@ not retained, and the grader is named only by the commissioning role while
 the reviewed card reads "Recorded by the filing author", so no grade distinct
 from the author is shown; the description therefore confers no tier, and the
 row is author-recorded at tier 0.  L343 reads tier 0 in the live ledger
-(as of 2026-09-17 it read tier 1) and is consumed at the standing on its own
+(it read tier 1) and is consumed at the standing on its own
 card.
 
 ## Roadmap

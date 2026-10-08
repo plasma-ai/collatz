@@ -109,10 +109,7 @@ record; the sibling lead's bibliographic record of the same scan.
 Lagarias 1990 itself is tier-0 literature context, consumed by no
 proof; the scan is held on the shelves at
 [[../library/lagarias_1990_rational_cycles/_index|its library card]],
-whose claims-checked read covers Theorem 2.1 and not Cor. 2.1a. On
-2026-10-07 the proof attribution was corrected (the paper's own proof
-runs through Theorem 2.1; Coppersmith's is the second, direct proof)
-and the holding record brought to the shelf copy.
+whose claims-checked read covers Theorem 2.1 and not Cor. 2.1a.
 
 **What would upgrade it.** Extend the shelf card
 lagarias_1990_rational_cycles so it pins Cor. 2.1a alongside

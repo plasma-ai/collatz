@@ -27,23 +27,22 @@ updated: 2026-10-07T10:34:23Z
 
 ## Source and access
 
-Aseem Raj Baranwal, *Decision Algorithms for Ostrowski-Automatic
-Sequences*, Master of Mathematics thesis in Computer Science, University of
-Waterloo, Waterloo, Ontario, Canada, 2020, as its title page states; the
-acknowledgements name Jeffrey Shallit as supervisor and Jason Bell and Eric
-Blais as readers. The thesis is deposited in UWSpace, the University of
-Waterloo's repository, as item `9b25240e-3e35-4074-8bcf-08a9d7e7c048`,
-handle [10012/15845](https://hdl.handle.net/10012/15845), date issued 13
-May 2020. The held file is the repository's PDF, fetched 2026-09-22 from
+Aseem Raj Baranwal, *Decision Algorithms for Ostrowski-Automatic Sequences*,
+Master of Mathematics thesis in Computer Science, University of Waterloo,
+Waterloo, Ontario, Canada, 2020, as its title page states; the acknowledgements
+name Jeffrey Shallit as supervisor and Jason Bell and Eric Blais as readers. The
+thesis is deposited in UWSpace, the University of Waterloo's repository, as item
+`9b25240e-3e35-4074-8bcf-08a9d7e7c048`, handle
+[10012/15845](https://hdl.handle.net/10012/15845), date issued 13 May 2020. The
+held file is the repository's PDF, fetched from
 `https://uwspace.uwaterloo.ca/bitstreams/309ba7a9-9627-417e-99f5-413eb30a0fa9/download`:
-65 letter-size PDF pages with a text layer, pdfTeX dated 13 May 2020.
-Pages i–ix carry the title page, the author's declaration, the abstract,
-the acknowledgements, the dedication, the table of contents and the lists
-of figures and tables; pages 1–56 carry the five chapters (1 Introduction,
-page 1; 2 Theoretical Framework, 9; 3 Implementation Details, 17; 4
-Applications, 22; 5 Open Problems, 45) and the references [1]–[59]
-(52–56). The title page prints "© Aseem Raj Baranwal 2020"; no license
-notice is printed. Held as
+65 letter-size PDF pages with a text layer, pdfTeX. Pages i–ix carry the title
+page, the author's declaration, the abstract, the acknowledgements, the
+dedication, the table of contents and the lists of figures and tables; pages
+1–56 carry the five chapters (1 Introduction, page 1; 2 Theoretical Framework,
+9; 3 Implementation Details, 17; 4 Applications, 22; 5 Open Problems, 45) and
+the references [1]–[59] (52–56). The title page prints "© Aseem Raj Baranwal
+2020"; no license notice is printed. Held as
 [baranwal_2020_ostrowski_decision_algorithms_thesis.pdf](baranwal_2020_ostrowski_decision_algorithms_thesis.pdf):
 1,369,987 bytes.
 

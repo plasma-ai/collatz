@@ -34,7 +34,7 @@ and the release's TeX bundle sits beside it as the
 `.tex/openai_2026_translational_tile_no_fully_periodic_tiling_dimension_three/`
 sidecar. The term was read in the release's root LICENSE file (Apache License
 2.0) on 2026-10-06; the PDF prints no license notice; the PDF and the TeX bundle
-were copied on 2026-10-06 from the release at that revision.
+were copied from the release at that revision.
 
 ```bibtex
 @misc{OAI:A-translational-tile-with-no-fully-periodic-tiling-in-dimension-three-September-23-2026,

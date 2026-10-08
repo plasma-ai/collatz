@@ -99,7 +99,7 @@ under the corner window, with its currency labels and controls — is bespoke.
 The bound is still exponential at rate `A/2`, far above the `2^64.44` ceiling:
 **this rung moves no price.**
 
-**Source note (2026-10-06).**
+**Source note.**
 [[../library/openai_2026_subset_sum_time_2_power_0_49n/_index|An unrefereed release preprint]]
 claims a uniform randomized bounded-error word-RAM algorithm deciding worst-case
 {0,1} Subset Sum in `O(2^(0.49 n))` word operations on every execution, on

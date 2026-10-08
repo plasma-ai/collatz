@@ -353,6 +353,4 @@ A fence-bounded "not found" is a fence datum: nothing on this
 lane is a non-existence claim beyond the proved classes — the
 fixed-template MARF class, and the horizon MARF class
 conditionally on H_Fa, with the validity notions committed on the
-rows. On 2026-10-07 the door-2 verdict, post-mortem, fences and
-this paragraph were corrected to state the horizon kill as
-conditional on H_Fa, as L247 and L248 record it.
+rows.

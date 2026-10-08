@@ -44,15 +44,11 @@ semiconvergent (11,7) and carrying non-convergent rungs, e.g. the
 mediant (149,94) -- the coincidence reconstructed rung by rung on
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/rho_coset_identification/_index|L568's
 rho-coset identification lead, the G2'-side companion of this
-observation]]. Correction of 2026-10-07: two premises this page took
-from the cited pages are repaired there and here -- the two-defect
-object is a three-monomial integer (five signed 2-3-monomials with
-the unit conductor expanded), not a fixed-coefficient 4-term S-unit
-equation, the 4-term name being a historical misnomer per L372; and
-the recorded 92.8/76.0 percent single-unit closure at j = 7/8 had no
-runnable derivation. The same date repoints the RECURSIVE DOMAIN,
-BOTH SIGNS and shape-uniqueness citations from L568 to L419, whose
-refuted statement carries them.
+observation]]. The two-defect object is a three-monomial integer
+(five signed 2-3-monomials with the unit conductor expanded), not a
+fixed-coefficient 4-term S-unit equation, the 4-term name being a
+historical misnomer per L372; and the 92.8/76.0 percent single-unit
+closure at j = 7/8 once recorded for it had no runnable derivation.
 
 **The shape identification.** The two-defect residue is the
 corner/straddle part of the door's exact object: the collapsed

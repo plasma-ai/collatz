@@ -75,6 +75,4 @@ energy of <2> mod D = |2^E - 3^r|, a modulus the paper does not treat. Only the
 abstract and the statements of Theorems 1-7 (pages 1-4) and the reference list
 (pages 33-34) were read, for the description above; nothing has been checked
 clause by clause, and the debt opens when the windowed-minimum-bound door first
-leans on a coset estimate. On 2026-10-07 the L567 hook was corrected to the
-claim's re-scoped statement, and the consumer attributions were corrected to
-separate the 2008 residue-ring paper from this one.
+leans on a coset estimate.

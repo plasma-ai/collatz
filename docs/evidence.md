@@ -50,7 +50,7 @@ not describe a local repair as an author-issued erratum.
 For web sources, record the author or account, URL, date, and available version
 or commit. Trace announcements to the actual argument and record acceptance
 evidence separately. An X post is not a citable web source: never link or quote
-one; cite the argument it points to, and name X only as part of the dated search
+one; cite the argument it points to, and name X only as part of the search
 scope. A search result, a status label, or the absence of a later paper does not
 by itself settle a mathematical question.
 
@@ -99,8 +99,8 @@ code with the result so their warrant is accessible from an ordinary clone. The
 recorded paths and date, or a retained snapshot named by path, identify the
 version actually reviewed; they do not extend that review to revised
 mathematics. Keep operational history in private receipts and Git. Factual
-source versions, publication dates and actual literature-search dates remain
-necessary provenance. [[verification]] governs report maintenance.
+source versions and publication dates remain necessary provenance.
+[[verification]] governs report maintenance.
 
 A substantive change to a statement, argument or relied-on dependency
 invalidates the affected review until rechecked. Explain its current state

@@ -161,10 +161,9 @@ definitions on the page image of page 6; Theorem 1.6, Corollary 1.7, the
 consequences on page 3, Section 3.6 and the remark on general bases were
 read on the text layer; the v1 text layer was read to locate Theorem 8.1
 and the v2 text layer to compare it with v3. The proof (Section 6, with
-Sections 4 and 5) was not read, and nothing here verifies it. On
-2026-10-07 the description of that proof was corrected: it uses Lemmas 5.1
-and 5.2 and does not rest on the ergodic sampling theorem of Section 7,
-which serves Theorem 1.6.
+Sections 4 and 5) was not read, and nothing here verifies it. That proof
+uses Lemmas 5.1 and 5.2 and does not rest on the ergodic sampling theorem of
+Section 7, which serves Theorem 1.6.
 
 ## Extracted result
 

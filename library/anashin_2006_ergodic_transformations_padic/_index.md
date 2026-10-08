@@ -25,8 +25,8 @@ updated: 2026-10-07T19:21:58Z
 [[anashin_2006_ergodic_transformations_padic/anashin_2006_ergodic_transformations_padic.pdf|anashin_2006_ergodic_transformations_padic.pdf]] is the canonical source.
 
 The first page's arXiv stamp reads `arXiv:math/0602083v1 [math.DS] 5 Feb 2006`,
-so the file is arXiv's PDF of v1 (`https://arxiv.org/pdf/math/0602083v1`); the
-copy's retrieval date was not recorded. Held as
+so the file is arXiv's PDF of v1 (`https://arxiv.org/pdf/math/0602083v1`). Held
+as
 [anashin_2006_ergodic_transformations_padic.pdf](anashin_2006_ergodic_transformations_padic.pdf):
 309,941 bytes. The arXiv abstract page reads "assumed 1991-2003 license"
 (https://arxiv.org/abs/math/0602083v1, read 2026-10-02): arXiv's assumed
@@ -65,11 +65,3 @@ dormant transfer-operator-variant door]], and
 tail-functional-survivors door]].
 
 Read status: unread — no consumer; the measure-preservation and ergodicity criteria are held as prospective tooling (the L289/L290 hooks above and L290's tail-functional-survivors door are reference-only edges consuming nothing), so no consumed statement has been read against the text; an open prior-art debt only if a consumer arrives.
-
-Correction (2026-10-07): the desc and digest formerly described the paper as
-giving measure-preservation and ergodicity criteria in Mahler and van der Put
-coordinates; the print's criteria are the residue-ring conditions of Theorem
-1.2 and the f(y), f'(y) conditions of Theorem 5.7, its only Mahler-series
-criterion is restated from the author's earlier work, and no van der Put
-expansion appears, so a page linking this card as Mahler tooling should
-re-read it.

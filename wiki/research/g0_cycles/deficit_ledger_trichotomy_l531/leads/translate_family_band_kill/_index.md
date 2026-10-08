@@ -26,10 +26,7 @@ updated: 2026-10-07T21:02:01Z
 
 **Status: open.** A kill law without a population, a population killed
 point by point, and between them a move algebra already proved whose
-dictionary to the kill law is still to be pinned. Correction
-(2026-10-07): an earlier wording identified one iterated L120 transfer
-pair with Lemma T's translate; that family has ratio 2, not 2/3, and
-the identification is withdrawn.
+dictionary to the kill law is still to be pinned.
 
 **The observation.**
 [[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/_index|L369's

@@ -28,8 +28,8 @@ shift, and the carry duality holds on every tabulated minimum.
 
 ***
 
-**Status: open.** Tier 0 throughout; the tiers below are the ledger's on
-2026-10-07.
+**Status: open.** Tier 0 throughout; the tiers cited below read live
+from the ledger.
 
 **The composition.** Fuse the L428 one-object observation (the shared
 arithmetic of the tower demand and the deep-cell gate) with the

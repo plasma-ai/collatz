@@ -22,9 +22,7 @@ updated: 2026-10-07T21:07:31Z
 
 ***
 
-**Status: open.** Tier 0 throughout. Corrected 2026-10-07: floor (a)'s
-check is marked author-recorded, and the fence no longer says that
-nothing transports to the S-unit conductor family.
+**Status: open.** Tier 0 throughout.
 
 **Floor (a) — rate-free fixed-window divergence.** The minima of the
 `3^tau` family diverge along fixed windows with no rate hypothesis — a

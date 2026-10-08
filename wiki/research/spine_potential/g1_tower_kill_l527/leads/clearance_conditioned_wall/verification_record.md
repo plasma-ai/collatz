@@ -57,7 +57,7 @@ dictionary and L601's gauge/tail statement, load-bearing in the theorem
 and its "one tail" fence. The refutation is exactly that consumption,
 not any local mathematical defect; it stands until those rows' standing
 changes or the filed package stops consuming them. L578 has since been
-lowered: the ledger reads it `proved|0` on 2026-10-07, so the lead's use
+lowered: the ledger reads it `proved|0`, so the lead's use
 of L578(a) (a depth-1 pd anchor has `Q ≤ 5`, consumed in the
 block-support limitation) is also a use of an author-only row; the
 verdict predates that change.

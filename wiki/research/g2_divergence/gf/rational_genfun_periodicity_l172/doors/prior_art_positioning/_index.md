@@ -45,10 +45,10 @@ still call the section-7 problem open.
 
 **Why the door is open, not closed.** Two tasks remain:
 
-1. The Lagarias 1990 citation was read against the held scan of
-   [[../library/lagarias_1990_rational_cycles/_index|Lagarias 1990]]
-   on 2026-10-07, and it matches. Corollary 2.1b (p. 38) reads "Any
-   divergent trajectory must have an aperiodic parity sequence", and
+1. The Lagarias 1990 citation matches the held scan of
+   [[../library/lagarias_1990_rational_cycles/_index|Lagarias 1990]].
+   Corollary 2.1b (p. 38) reads "Any divergent trajectory must have an
+   aperiodic parity sequence", and
    p. 37 states, for the 3x+1 function on rationals with odd
    denominator, that "any trajectory is either eventually periodic or
    divergent"; together they give the Steps-4-6 implication on that

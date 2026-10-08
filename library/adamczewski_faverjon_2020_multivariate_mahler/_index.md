@@ -34,20 +34,21 @@ and [addendum record](https://annals.math.princeton.edu/articles/22224) still la
 them forthcoming: the main was revised 10 February 2025, the addendum
 24 September 2024, and both accepted 29 September 2025. No DOI is asserted.
 
-Use the [author final main text](https://adamczewski.perso.math.cnrs.fr/MahlerFiniteAutomata_Final.pdf)
-and [separate addendum](https://adamczewski.perso.math.cnrs.fr/MahlerFiniteAutomata_Addendum.pdf)
+Use the [author final main
+text](https://adamczewski.perso.math.cnrs.fr/MahlerFiniteAutomata_Final.pdf) and
+[separate
+addendum](https://adamczewski.perso.math.cnrs.fr/MahlerFiniteAutomata_Addendum.pdf)
 for further extraction. Redistribution rights for those files were not
-established. The final main text has 68 pages and is internally dated
-10 February 2025. Held as
+established. The final main text has 68 pages and is internally. Held as
 [adamczewski_faverjon_2020_multivariate_mahler_final_main.pdf](adamczewski_faverjon_2020_multivariate_mahler_final_main.pdf):
 894,739 bytes. The addendum has 7 pages. Held as
 [adamczewski_faverjon_2020_multivariate_mahler_addendum.pdf](adamczewski_faverjon_2020_multivariate_mahler_addendum.pdf):
 404,374 bytes. Neither the final main text nor the addendum prints a copyright
 or license statement, and the author's page states no terms
 (https://boris-adamczewski.perso.math.cnrs.fr/?page_id=45, read 2026-10-02); as
-author copies, not the journal edition, their terms are unstated. The
-historical [arXiv:2012.08283v1](https://arxiv.org/abs/2012.08283v1), 15
-December 2020, is retained unchanged under its [CC BY 4.0
+author copies, not the journal edition, their terms are unstated. The historical
+[arXiv:2012.08283v1](https://arxiv.org/abs/2012.08283v1), 15 December 2020, is
+retained unchanged under its [CC BY 4.0
 license](https://creativecommons.org/licenses/by/4.0/). Held as
 [adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf](adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf):
 658,301 bytes. **That preprint is not the final main article or the addendum.**
@@ -58,8 +59,7 @@ is extracted or proof verified. The addendum’s Theorem A.1 (addendum p. 1)
 strengthens part (i) of the main paper’s Theorem 1.1 (final main text p. 3) by
 weakening its hypothesis: the evaluation points need only be pairwise, not
 globally, multiplicatively independent. This is a substantive version
-distinction. An earlier wording of this paragraph, corrected 2026-10-07, read
-the addendum as tightening that hypothesis.
+distinction.
 
 The prospective mechanism is to allow several variables and sufficiently
 independent transformations in Mahler value theory. It may accommodate

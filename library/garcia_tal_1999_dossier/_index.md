@@ -77,9 +77,3 @@ of L683's statement (not of the paper's lemmas) is adopted at
 (fidelity-confirmed, ungraded, warranting no tier). The paper's general-parameter theorem and its
 Proposition 1 census are not verified here; only the specialization the corpus
 consumes is.
-
-Disclosure: on 2026-10-07 the digest's statement of the Hasse-map family was
-completed with the print's standing hypotheses (`M > d >= 2`,
-`gcd(M, d) = 1`, a complete system of non-zero residues `R_d`) and its
-classical specialization was given its residue system `R_2 = {0, −1}`; the
-consumed bound GT(6) at `(3, 2)` is unchanged.

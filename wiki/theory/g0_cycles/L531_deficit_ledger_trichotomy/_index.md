@@ -163,15 +163,14 @@ with perturbation controls, and the flicker strata. ~10 s in
 awaiting an independent adversarial pass. The statement is designed
 against the failure mode that killed its predecessor: every clause
 that is a model statement says so in-statement, and the census law is
-stated only in the form the mathematics supports. On 2026-10-07 the
-statement's level-43 clause was corrected from "the single known
-corner-ledger prime 17218217" to "whose determinant's only known
-prime is 17218217", since 9343 | Delta_45 (L371) and 13 | Delta_47
-(clause (v)) are known corner primes too (the proof's section 6).
-On 2026-10-07 the proof's adjacent-pair closed form in Lemma T was
-corrected from C1 = 3^{K - k_i} 2^{k_i} (2^{l_i} - 1), right only
-for the pair (1, 2), to C1 = 3^{K_{>i}} 2^{A_{<i} + k_i} (2^{l_i} - 1);
-section 4 uses the pair (1, 2), so its constructions are unchanged.
+stated only in the form the mathematics supports. The statement's
+level-43 clause names 17218217 as the determinant's only known prime,
+not as the single known corner-ledger prime, since 9343 | Delta_45
+(L371) and 13 | Delta_47 (clause (v)) are known corner primes too (the
+proof's section 6). Lemma T's adjacent-pair closed form is
+C1 = 3^{K_{>i}} 2^{A_{<i} + k_i} (2^{l_i} - 1); the shorter form
+C1 = 3^{K - k_i} 2^{k_i} (2^{l_i} - 1) is right only for the pair
+(1, 2), which is the pair section 4 uses.
 
 ## Roadmap
 

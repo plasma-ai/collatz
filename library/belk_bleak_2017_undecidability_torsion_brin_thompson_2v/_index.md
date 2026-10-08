@@ -35,22 +35,20 @@ proof not verified.
 ## Source and access
 
 James Belk and Collin Bleak, *Some undecidability results for asynchronous
-transducers and the Brin–Thompson group 2V*, Trans. Amer. Math. Soc. 369
-(2017). The journal version is not held; its pagination and theorem numbering
-were not compared with the held file. Held is the arXiv preprint
-[arXiv:1405.0982v1](https://arxiv.org/abs/1405.0982v1) [math.GR], deposited
-5 May 2014, 16 pages, fetched 2026-10-06 from
-https://arxiv.org/pdf/1405.0982v1 with its arXiv record, TeX source and
-rendered HTML in the `.arxiv/`, `.tex/` and `.html/` sidecars, and the
-converter's canonical reading copy beside it. Held as
+transducers and the Brin–Thompson group 2V*, Trans. Amer. Math. Soc. 369 (2017).
+The journal version is not held; its pagination and theorem numbering were not
+compared with the held file. Held is the arXiv preprint
+[arXiv:1405.0982v1](https://arxiv.org/abs/1405.0982v1) [math.GR], deposited 5
+May 2014, 16 pages, fetched from https://arxiv.org/pdf/1405.0982v1 with its
+arXiv record, TeX source and rendered HTML in the `.arxiv/`, `.tex/` and
+`.html/` sidecars, and the converter's canonical reading copy beside it. Held as
 [belk_bleak_2017_undecidability_torsion_brin_thompson_2v.pdf](belk_bleak_2017_undecidability_torsion_brin_thompson_2v.pdf):
-428,400 bytes; its printed page numbers equal its file pages. Result
-numbering here is pinned to arXiv v1 and read on the page images; the
-canonical reading copy numbers results consecutively (Theorem 1, 2, ...,
-Theorem 7 for the print's Theorem 2.4), and those numbers are not used. The
-arXiv record (https://arxiv.org/abs/1405.0982v1, read 2026-10-06) names
-arXiv's non-exclusive distribution license, every other right reserved, so
-the term is `reserved`.
+428,400 bytes; its printed page numbers equal its file pages. Result numbering
+here is pinned to arXiv v1 and read on the page images; the canonical reading
+copy numbers results consecutively (Theorem 1, 2, ..., Theorem 7 for the print's
+Theorem 2.4), and those numbers are not used. The arXiv record
+(https://arxiv.org/abs/1405.0982v1, read 2026-10-06) names arXiv's non-exclusive
+distribution license, every other right reserved, so the term is `reserved`.
 
 ## Digest and reading status
 

@@ -165,7 +165,7 @@ counterexample preserved). The no-go of part (c) is scoped honestly: it
 kills proofs from Terras/Korec-grade statistics, not proofs consuming
 Tao-grade or backward-tree inputs -- that boundary lives on the dormant
 door. The whole statement survived an independent fresh-context
-refutation-charge review as of 2026-09-18 (reviewer: fresh-context
+refutation-charge review(reviewer: fresh-context
 session, Claude Fable 5.1; verdict **refutation-failed**), graded **PASS**
 by a separately spawned fresh-context grader (Claude Fable 5.1), distinct
 from author and reviewer; the record is retained under
@@ -235,8 +235,7 @@ this filing; if either later falls to tier 0 for want of a retained
 record rather than by refutation, this acceptance stays in force and this
 card discloses the premise's live standing. L35 is cited only in the
 proof's Honesty notes, is not a dependency and carries no step of
-(a)-(d). An earlier review described on this card through 2026-09-18
-(the statement audited clause for clause against the row of record, every
+(a)-(d). An earlier review described on this card (the statement audited clause for clause against the row of record, every
 load-bearing constant re-derived by hand, the depends_on edges checked
 for circularity, the negative control confirmed on the exact 3,689-point
 count, four original attacks -- a recount of the counterexample ray by

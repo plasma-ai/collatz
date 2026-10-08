@@ -33,20 +33,15 @@ a seven-mutation scratch-copy audit.
 
 **Status: open; tier 0 throughout.** Nothing on this page asserts a tier
 the tree can warrant beyond author-recorded standing. It records an
-obstruction with its kill tests, not a promotion. On 2026-10-07 clause (f)
-and the band-vacuity section were corrected from calling the FLOOR branch
-dead to its scoped obstruction record, which leaves that branch open, and
-the first ruling's paragraph was corrected to attribute the preserved
-`evidence/verify/` legs to the second verification.
+obstruction with its kill tests, not a promotion.
 
 ## Independent verification record
 
-**Candidate verdict: refuted-as-stated on the frozen surface as of
-2026-07-30T13:55:32Z.** The fresh-context ruling is recorded in the
-report of 2026-07-30T17:16:25Z; the legs and candidate records preserved
-at `evidence/verify/` belong to the second verification and its repair
-verdict below, not to this ruling. The verifier worked in
-isolation from the author, with no shared channel, and read committed
+**Candidate verdict: refuted-as-stated on the frozen surface.** The
+fresh-context ruling is recorded in the report of 2026-07-30T17:16:25Z; the legs
+and candidate records preserved at `evidence/verify/` belong to the second
+verification and its repair verdict below, not to this ruling. The verifier
+worked in isolation from the author, with no shared channel, and read committed
 bytes only.
 
 The report retained Lemma 0 on the classical-import reading, Lemma 1,
@@ -62,31 +57,28 @@ Terras--Everett--Lagarias prefix-residue bijection; L600 is context, not a
 premise. Clause (g) is conditional on L601's named positionality inventory
 and does not treat that tier-0 row as independently warranted.
 
-Two post-report corrections are disclosed. The FLOOR cross-reference
-inside clause (f) postdates the assessed surface as of
-2026-07-30T13:55:32Z (the report never saw that sentence); its narrowed
-restatement below is author judgment, not report authority. And the
-report retained the band-run obstruction within its stated fence, but a
-later transport check found its two sheets interchanged — the import had
-skipped L568's twin clause — so the band-run section below carries the
-corrected attribution, with the zero-run sign lemma and the exhaustive
-`(19,12)` census as its warrant. This fold and the repairs below are
-author-side adjudication and assert no verification tier.
+Two post-report corrections are disclosed. The FLOOR cross-reference inside
+clause (f) postdates the assessed surface(the report never saw that sentence);
+its narrowed restatement below is author judgment, not report authority. And the
+report retained the band-run obstruction within its stated fence, but a later
+transport check found its two sheets interchanged — the import had skipped
+L568's twin clause — so the band-run section below carries the corrected
+attribution, with the zero-run sign lemma and the exhaustive `(19,12)` census as
+its warrant. This fold and the repairs below are author-side adjudication and
+assert no verification tier.
 
-**Second independent verification (candidate; frozen on 2026-07-31).**
-The disjoint verifier retained Lemmas 0--2 with their qualifiers, clauses
-(a)--(g), the `(19,12)` `249,944` and `0/182/74` inventories, lift freedom,
-the `H≥D` boundary, band vacuity, the integer-slice restatement, and the
-null-set fence. It refuted only the post-`(19,12)` principal-sheet forcing
-consequence, by the exact `(65,41)` certificate recorded below; the candidate
-package verdict on the frozen bytes was `refuted-as-stated`, and its leg is
+**Second independent verification (candidate; frozen on 2026-07-31).** The
+disjoint verifier retained Lemmas 0--2 with their qualifiers, clauses (a)--(g),
+the `(19,12)` `249,944` and `0/182/74` inventories, lift freedom, the `H≥D`
+boundary, band vacuity, the integer-slice restatement, and the null-set fence.
+It refuted only the post-`(19,12)` principal-sheet forcing consequence, by the
+exact `(65,41)` certificate recorded below; the candidate package verdict on the
+frozen bytes was `refuted-as-stated`, and its leg is
 `evidence/verify/weld_dichotomy_disjoint.py`. The repair is author-side. A
-further disjoint candidate verdict on the repaired package, as of 2026-07-31,
-was `refutation-failed`: its leg (`evidence/verify/weldmin_frozen_disjoint.py`)
+further disjoint candidate verdict on the repaired package, was
+`refutation-failed`: its leg (`evidence/verify/weldmin_frozen_disjoint.py`)
 reproduced the `(65,41)` repair certificate by direct modular arithmetic, and no
-retained clause failed. Both records are tier 0 and promote nothing; the
-refutation-failed record was added here on 2026-10-07 from the verification
-index.
+retained clause failed. Both records are tier 0 and promote nothing.
 
 ## Setting
 

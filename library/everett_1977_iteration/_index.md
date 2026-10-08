@@ -30,7 +30,7 @@ The [publisher record](https://www.sciencedirect.com/science/article/pii/0001870
 provides the citation and abstract and advertises an open-archive PDF under an
 Elsevier user license. No separate deposited version was inspected.
 
-The publisher's PDF is held: fetched 2026-09-22 from
+The publisher's PDF is held: fetched from
 `https://www.sciencedirect.com/science/article/pii/0001870877900871/pdf` (the
 article's open-archive PDF link on ScienceDirect, whose per-request query
 string is not recorded). It has 4 PDF pages carrying the

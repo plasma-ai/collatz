@@ -194,9 +194,7 @@ second-route check under
 [[theory/g2_divergence/b1/L148_kl_ladder_rung3/evidence/verify/_index|evidence/verify/]]
 (as done for L52), a reviewer leg without a report or grade, so it
 confers no tier. No record of that review (revision, scope, verdict,
-grade) is retained. On 2026-10-07 the size-law paragraph's account of
-L105 and the Next item's account of the six-decimal comparisons were
-corrected to match L105 and the Table 2 card.
+grade) is retained.
 
 ## Roadmap
 

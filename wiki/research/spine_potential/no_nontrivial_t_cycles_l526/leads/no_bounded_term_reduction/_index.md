@@ -25,11 +25,7 @@ updated: 2026-10-07T22:37:25Z
 
 ***
 
-**Status: dead** (an obstruction entry, tier-0 recorded). Fact (iii)
-below was corrected on 2026-10-07: it had said that distinct block
-monomials never combine and that the monomial count is conserved,
-which additive merging refutes, and the consequence is narrowed to
-the moves the four facts block.
+**Status: dead** (an obstruction entry, tier-0 recorded).
 
 **The obstruction.** The m-block closure equation carries one
 monomial per block, and four independent structural facts jointly

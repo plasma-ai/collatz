@@ -42,15 +42,15 @@ for the article; no DOI is printed in the copy.
 The inspected copy is the journal's own file
 (`https://math.colgate.edu/~integers/j13/j13.pdf`, linked from the volume 9
 contents page; 22 pages; running head "INTEGERS: 9 (2009)" with the journal
-pagination 141–162; PDF dated 30 April 2009). Held as
+pagination 141–162; PDF). Held as
 [lopez_stoll_2009_sturmian_conjugacy.pdf](lopez_stoll_2009_sturmian_conjugacy.pdf):
 610,903 bytes. The copy carries no printed usage notice. The journal's policy
 page, read on 2026-10-02, states "An author's Work is licensed under a Creative
 Commons Attribution 4.0 International License" for every article
-(https://math.colgate.edu/~integers/policies.html), and that journal-wide
-grant decides the term. The same authors' later items — Integers 12 (2012)
-#A28 and the unrefereed manuscript arXiv:2101.12747 (2021) — are different
-sources and are not covered by this card.
+(https://math.colgate.edu/~integers/policies.html), and that journal-wide grant
+decides the term. The same authors' later items — Integers 12 (2012) #A28 and
+the unrefereed manuscript arXiv:2101.12747 (2021) — are different sources and
+are not covered by this card.
 
 ## Digest and reading status
 

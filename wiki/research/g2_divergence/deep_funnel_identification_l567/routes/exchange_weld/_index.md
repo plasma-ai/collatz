@@ -37,15 +37,15 @@ class −c'·2^{−Am} (mod d_P) on the admissible side of the rational offset
 −c/3^{pm}, where d_P = |D|/gcd(c, D). Under it: the kernel-pointwise
 minimum corresponds to the offset-nearest class element; the NPT floor of
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]] (tier 0;
-as of 2026-09-18 it read tier 1) is verbatim the |g| >= 1 instance; run
+it read tier 1) is verbatim the |g| >= 1 instance; run
 multiplicity slides the window at stride A_P (the universal form of the
 stride-3 grammar); and any windowed coset lower bound g >= B multiplies
 kernel floors: y >= (3^{pm}B − |c_P|)/|D_P|. The template is
 [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561]](e)'s two-modulus CRT
-splitting (tier 0; as of 2026-09-18 it read tier 1), instantiated at
+splitting (tier 0; it read tier 1), instantiated at
 (|D_P|, 3^{pm});
 [[theory/g2_divergence/L557_any_defect_pointwise_identity/_index|L557]] (tier 0;
-as of 2026-09-18 it read tier 1) carries the degenerate-fiber factorization.
+it read tier 1) carries the degenerate-fiber factorization.
 
 **Degeneracy classified.** d_P = 1 iff the pivot's fixed point c_P/D_P is
 an integer iff P is a realized-cycle word of either sign (census through
@@ -74,9 +74,9 @@ bridge).
 (19,12) rung, the cyclic pivot (2,2,1,2,1,2,2,1,2) has c_P = 81725,
 d_P = 2617 prime, normalized target 2109, and 2109^1308 ≡ −1 (mod 2617)
 while (−1), 2, 3 are all 1308th-power residues — the target lies outside
-⟨−1, 2, 3⟩ entirely (Euler criterion; the figures were recomputed exactly
-on 2026-10-07; evidence/ holds no leg for this certificate, its rung leg
-reading the (8,5) rung). The
+⟨−1, 2, 3⟩ entirely (Euler criterion; the figures recompute exactly;
+evidence/ holds no leg for this certificate, its rung leg reading the
+(8,5) rung). The
 weld claim therefore files WITHOUT that clause: either the label family
 widens, or the admissible pivot class restricts (at convergent-rung words
 the label equals the Böhm–Sontacchi numerator and the closure rides

@@ -26,25 +26,23 @@ updated: 2026-10-07T19:21:23Z
 
 ## Source and access
 
-J. Avron, R. Seiler and B. Simon, *The index of a pair of projections*,
-Journal of Functional Analysis **120** (1994), 220–237. DOI
-[10.1006/jfan.1994.1031](https://doi.org/10.1006/jfan.1994.1031). The
-running head reads "JOURNAL OF FUNCTIONAL ANALYSIS 120, 220–237 (1994)";
-the first page gives the authors' affiliations as the Department of
-Physics, Technion, Haifa (Avron), the Fachbereich Mathematik,
-Technische Universität Berlin (Seiler) and the Division of Physics,
-Mathematics and Astronomy, California Institute of Technology (Simon),
-and records "Communicated by L. Gross" and "Received March 1, 1993". The
-held file is the publisher's PDF, fetched 2026-09-22 from
-`https://www.sciencedirect.com/science/article/pii/S0022123684710317/pdf`
-(the article's open-archive PDF link on ScienceDirect, whose per-request
-query string is not recorded). It has 18 PDF pages carrying the printed
-pages 220–237, a 1999 scan (Acrobat PDFWriter) with no text layer: no
-page yields any extractable text, so the file was identified on the
-image of its first page and every statement must be read on the page
-images. The first page prints "Copyright © 1994 by Academic Press, Inc.
-All rights of reproduction in any form reserved." and no license notice.
-Held as
+J. Avron, R. Seiler and B. Simon, *The index of a pair of projections*, Journal
+of Functional Analysis **120** (1994), 220–237. DOI
+[10.1006/jfan.1994.1031](https://doi.org/10.1006/jfan.1994.1031). The running
+head reads "JOURNAL OF FUNCTIONAL ANALYSIS 120, 220–237 (1994)"; the first page
+gives the authors' affiliations as the Department of Physics, Technion, Haifa
+(Avron), the Fachbereich Mathematik, Technische Universität Berlin (Seiler) and
+the Division of Physics, Mathematics and Astronomy, California Institute of
+Technology (Simon), and records "Communicated by L. Gross" and "Received March
+1, 1993". The held file is the publisher's PDF, fetched from
+`https://www.sciencedirect.com/science/article/pii/S0022123684710317/pdf` (the
+article's open-archive PDF link on ScienceDirect, whose per-request query string
+is not recorded). It has 18 PDF pages carrying the printed pages 220–237, a 1999
+scan (Acrobat PDFWriter) with no text layer: no page yields any extractable
+text, so the file was identified on the image of its first page and every
+statement must be read on the page images. The first page prints "Copyright ©
+1994 by Academic Press, Inc. All rights of reproduction in any form reserved."
+and no license notice. Held as
 [avron_seiler_simon_1994_index_pair_projections.pdf](avron_seiler_simon_1994_index_pair_projections.pdf):
 497,873 bytes.
 

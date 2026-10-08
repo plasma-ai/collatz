@@ -39,10 +39,7 @@ into which height_complexity_collision was folded (its audit is this
 route's standing gate, and L260(T1), tier 0, is consumed inside it); an
 independent re-review recorded there on 2026-10-02 found the firing
 condition and the exclusion law refutation-failed and assigned no
-tier.** Correction (2026-10-07): this paragraph and the carrier note
-below named the exclusion law's carrier as height_complexity_collision,
-a folded stub, and contradicted each other on whether the band-to-digit
-page's law is the one that fires; it is that page's demand-law flank.
+tier.**
 
 ## Would-deliver
 

@@ -33,12 +33,7 @@ output-report path as argument; exit-determining in the content sense.
 
 **Lead, tier 0 (author-recorded), status dead.** Rung: *Candidate disproof* of
 the advertised geometric blind-spot claim. The obstruction below is a theorem
-about block schedules, not a prose judgment. On 2026-10-07 the displayed
-definition of `H_i` was corrected to `Σ_{j≤i}E_j`, the convention the table
-and the retained driver use (it had read `1 + Σ_{j≤i}E_j`, which counts
-`E_0 = 1` twice); the asymptotics are unchanged. On the same date the
-Boundary was corrected: it had listed geometric depth growth beyond `5/3`
-as a required ingredient, but the sign analysis never uses `R > 5/3`.
+about block schedules, not a prose judgment.
 
 ## The advertised claim, and the index error that produced it
 

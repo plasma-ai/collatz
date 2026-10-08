@@ -26,9 +26,7 @@ updated: 2026-10-07T22:34:59Z
 
 ***
 
-**Status: open.** On 2026-10-07 the desc and the correspondence
-paragraph were restated as a proposed match, conditional on the
-object-class transport the upgrade condition tests.
+**Status: open.**
 
 The host claim's necessity statement fences where every surviving MS
 boundary lives: (GM) -- phi not eventually per-residue polynomial
@@ -118,7 +116,7 @@ grows in the KEYING -- if the divide does not transport across that
 difference, the lead dies at the definitions and this entry says
 so.
 
-**Release intake note (2026-10-06).** Two items from the OpenAI Math
+**Release intake note.** Two items from the OpenAI Math
 release of 2026-10-06, both unrefereed, neither changing this lead's
 standing. First, Hilbert's tenth problem over Q (the release manuscript
 `preprints/Hilberts-tenth-problem-over-the-rational-numbers-September-24-2026`

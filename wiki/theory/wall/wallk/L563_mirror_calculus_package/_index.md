@@ -159,8 +159,8 @@ the Terras bijection) and is cited, never claimed as new. One component of the
 intended source package — the SBC refutation — is not here and is deliberately
 outside the statement; it is recorded as a lead with its missing definitions
 named, and the roadmap carries it. On 2026-10-07 the proof's clause-(e)
-paragraph and this card's description were aligned with the repaired (e): they
-claim only the two displayed modulo-32 failures, not irreducibility.
+paragraph was aligned with the repaired (e): it claims only the two displayed
+modulo-32 failures, not irreducibility.
 
 **Two neighbors, cited not re-proved.** L545's counting law
 `N_tau(Y) <= 2 Y^(log_3 2)` is a strictly sharper *aggregate* statement than

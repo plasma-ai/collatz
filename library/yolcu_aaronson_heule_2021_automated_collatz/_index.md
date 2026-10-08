@@ -70,7 +70,7 @@ notice.
 
 - The CADE author copy on Marijn Heule's publication page
   (`https://www.cs.cmu.edu/~mheule/publications/collatz.pdf`): 17 pages in
-  LNCS layout with running heads, pdfTeX dated 4 May 2021. Held as
+  LNCS layout with running heads, pdfTeX. Held as
   [yolcu_aaronson_heule_2021_automated_collatz_cade.pdf](yolcu_aaronson_heule_2021_automated_collatz_cade.pdf):
   341,404 bytes. Its title footnote names a full version at
   `cs.cmu.edu/~eyolcu/research/rewriting-collatz.pdf`. The page count

@@ -58,9 +58,8 @@ L10(a')/L115(i), tier 1) are consumed as that row restates them, and the
 `Γ_j` of its storage identity A1 at its **tier-0 candidate standing inside
 that row's own hypotheses bank**, never through the row's equivalence claim
 (L647 reads proved, tier 0). L527/L528 are used only for their statements as
-pinned in `wiki/lemmas.md`. The §3 proof's block composition was relabelled
-from A1 to L647's MASTER identity on 2026-10-07; the identity is unchanged.
-No clause here implies L528, L527, or the Collatz conjecture.
+pinned in `wiki/lemmas.md`. No clause here implies L528, L527, or the
+Collatz conjecture.
 
 **Fence.** Every statement is about words of `U` (unit gaps, depths `≥ 2`),
 their block coordinates, or hypothetical realizers: no member of any family

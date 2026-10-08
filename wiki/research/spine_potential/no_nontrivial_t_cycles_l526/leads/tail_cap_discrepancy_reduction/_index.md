@@ -36,12 +36,7 @@ control exits 1.
 not a theorem about L526: nothing here excludes a cycle or touches a
 ledger row. The reduction converts one filed proof obligation into
 another; the adjudication below decides which forms of the converted
-obligation are available at all. Corrected 2026-10-07: the Statement's
-threshold `δ_r > -2.2270` is the corner limit of the exact support
-threshold `R_{f_r,k_r}` and is sufficient for (TC) only as `f_r, k_r`
-grow, so the Statement now carries `R_{f_r,k_r}`; and the
-universal-prefix lemma is glossed as what it is, a candidate proof with
-a refutation-failed independent review and no claim tier, not tier 1.
+obligation are available at all.
 
 ## What (TC) is
 

@@ -20,10 +20,7 @@ updated: 2026-10-07T20:50:03Z
 
 ***
 
-**Status: open.** On 2026-10-07 this page was corrected: it had said
-the claim quotes the 2311 variant, which only the superseded
-unconditional statement did, and it did not record the exact-function
-gap of L565's defect record.
+**Status: open.**
 
 **The gap.** The wedge kill's "all j >= 2311" threshold has
 bookkeeping variants (2169 / 2209 / 2311) in the source record, and

@@ -97,8 +97,7 @@ this timing lemma as its (R-b) half]] on the G2' front; that door
 records (R-a) and (R-b) as dissolved, not proved, in the values form
 by [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
 (tier 0), the three-distance route serving only a sharper
-single-window statement. (Corrected 2026-10-07: this paragraph
-formerly put the kill at every scale availability serves.)
+single-window statement.
 
 **Adjacent, distinct.** The sibling
 [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/record_family_timing/_index|record_family_timing

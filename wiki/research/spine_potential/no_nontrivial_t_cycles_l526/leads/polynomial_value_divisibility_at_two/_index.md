@@ -25,9 +25,7 @@ updated: 2026-10-07T21:14:59Z
 
 **Status: open.** Tier-0 throughout; a reformulation entry under the
 anatomy contract, with its implication direction and bridge obligation
-stated here. On 2026-10-07 the equivalence's converse direction was
-separated from L2's tier-1 statement, and the claim that f is
-non-factorable was narrowed to what gcd(A, K) = 1 gives.
+stated here.
 
 ## The statement, and its bridge
 

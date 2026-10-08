@@ -49,10 +49,10 @@ outputs.
 proof were read in the converter's reading copy (Section 4.3, lines 296–298,
 where it is numbered Corollary 7), with Theorem 1.1 at lines 27–35 (numbered
 Theorem 1 there); the labels and statements were read on the page images of
-the held PDF on 2026-10-07, Corollary 4.2 on page 12 with its proof on
-page 13 and Theorem 1.1 on page 2. The proof is a reduction: a decider for
-the event, composed with the terminating compiler, would decide halting for
-arbitrary finite machine descriptions and inputs, and so Turing's
+the held PDF, Corollary 4.2 on page 12 with its proof on page 13 and
+Theorem 1.1 on page 2. The proof is a reduction: a decider for the event,
+composed with the terminating compiler, would decide halting for arbitrary
+finite machine descriptions and inputs, and so Turing's
 symbol-printing problem (modify a machine to halt on printing the designated
 symbol and to run forever otherwise). The event equivalence it relies on is
 Theorem 1.1 (iii), whose proof (Sections 2–4 of the source) is not verified

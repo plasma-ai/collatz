@@ -31,8 +31,7 @@ lim N3(k)^(1/k) exists is filed anywhere in this cluster. The
 proves N3(k) = Theta(k^(-3/2) 2^{H(log_3 2) k}), H the binary entropy
 in bits, so the limit exists and equals 2^{H(log_3 2)}, at author
 standing by generating identities rather than the ergodic route
-below, which this door keeps. Corrected on 2026-10-07: this page
-presented existence of the limit as open without naming that argument.
+below, which this door keeps.
 
 **Why existence is not free.** N3(k) is the total mass of
 [[theory/models_computation/L47_survival_sturmian_cocycle/_index|the L47

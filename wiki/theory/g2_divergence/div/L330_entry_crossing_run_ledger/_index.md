@@ -197,11 +197,11 @@ none of its own. The acceptance covers the statement field,
 [_proof.md](_proof.md) and `evidence/main.py`; `evidence/_index.md` is not
 part of that subject. The reviewer wrote the report during the blind cycle
 and returned its text, and the commissioner filed that text verbatim as
-`report.md` on 2026-10-07 at 21:38Z, after the verdict and before the grade;
-the grader confirmed the filing byte for byte. The reviewer disclosed one
-exposure: a directory listing of `evidence/` showed it the names of the
-earlier record folders `refutation_review/` and `refutation_review_2/` and of
-their files, none of which it opened; the grade ruled the exposure immaterial
+`report.md` after the verdict and before the grade; the grader confirmed the
+filing byte for byte. The reviewer disclosed one exposure: a directory
+listing of `evidence/` showed it the names of the earlier record folders
+`refutation_review/` and `refutation_review_2/` and of their files, none of
+which it opened; the grade ruled the exposure immaterial
 by the content test (nothing in the report could only have come from those
 names, some of which label the earlier review's planted mutants, and the
 names carry no verdict or finding). The review re-derived every clause and
@@ -302,25 +302,20 @@ evidence (two assertions that cannot fail; the `evidence/_index.md` rerun
 line assuming the repository environment). That acceptance covered the
 statement field, [_proof.md](_proof.md), `evidence/_index.md` and
 `evidence/main.py` as they stood on 2026-09-18T14:25:53Z, which were the
-current bytes until 2026-10-07: until then this folder changed only in this
-card's `tier:` line, `updated:` stamp, Standing and Roadmap, the description
-and standing prose of `evidence/verify/_index.md`, the generated `verify/`
-row and `updated:` stamp of `evidence/_index.md`, the added record and the
-leaf-page delimiter carried into `_proof.md` on 2026-10-01. Its grade's
+current bytes until the correction of 2026-10-07. Its grade's
 condition 2 read L325 and L329, consumed as that record reads them, at tier
 1 with no stale mark at its landing, as on 2026-09-18T14:25:53Z, in the order
 L325, L329, then L330. Its reviewer disclosed one exposure: after every
 attack and finding was fixed, a diff of the extraction's `evidence/_index.md`
 against the frozen file printed the cut `evidence/verify/` paragraph, which
-recounts the earlier harness leg and the graded review as of
-2026-09-18T12:20:51Z with its verdict and grade words and its tier remark;
+recounts the earlier harness leg and the graded review with its verdict and grade words and its tier remark;
 the grade ruled it immaterial by the content test (nothing in the report
 could only have come from those lines, and neither the direction of any
 attack nor the strength of the refutation charge followed them), and the
 record page states the exposure and the ruling. The earliest graded review,
 of the text before the (e) display repair, is retained under
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]
-(subject as of 2026-09-18T12:20:51Z; verdict refutation-failed; grade PASS
+(subject; verdict refutation-failed; grade PASS
 with tier 1 asserted for the reviewed text conditional on the display repair,
 which was made at the landing of 2026-09-18T14:25:53Z and is declared in the
 statement notes); under the frozen-statement rule that record left this card

@@ -19,9 +19,7 @@ updated: 2026-10-07T21:14:02Z
 
 ***
 
-**Status: open.** On 2026-10-07 this page was brought to the re-scoped
-rows: it had presented L565, L566 and L568 as the faces' named single
-objects, which their re-scoping no longer supports.
+**Status: open.**
 
 **The front.** G2' -- no divergent orbit has a bounded-depth pd
 subsequence ([[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]).

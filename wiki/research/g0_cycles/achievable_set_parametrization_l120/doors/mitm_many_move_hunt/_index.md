@@ -65,7 +65,7 @@ rather than enumeration. Absent that, deeper |T| costs 3^{|T|/2}
 per window against a target that recedes at 3^-|T|: the search
 class itself is out of reach.
 
-**Source note (2026-10-06).**
+**Source note.**
 [[../library/openai_2026_subset_sum_time_2_power_0_49n/_index|An unrefereed release preprint]]
 claims a uniform randomized bounded-error word-RAM algorithm
 deciding worst-case {0,1} Subset Sum in O(2^{0.49 n}) word

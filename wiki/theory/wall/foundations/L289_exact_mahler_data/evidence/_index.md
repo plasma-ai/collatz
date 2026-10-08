@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:15:54Z
-updated: 2026-10-07T23:42:19Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/wall/foundations/L289_exact_mahler_data/evidence

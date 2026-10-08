@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:08:23Z
-updated: 2026-10-03T02:29:25Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/wall/foundations/L29_divergence_dichotomy/evidence

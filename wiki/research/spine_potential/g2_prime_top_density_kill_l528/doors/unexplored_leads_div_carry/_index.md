@@ -323,7 +323,7 @@ are recorded-only measurement data.
   ([[theory/models_computation/L347_automatic_certificate_kills/_index|L347]]).
   Step 2: the energy-decidable stratum, honestly unrun. Checked
   sound with repairs; the wall paragraph judged "the best part".
-  Never dived. Source note (2026-10-06): the
+  Never dived. Source note: the
   [[../library/openai_2026_mean_payoff_parity_games_quasipolynomial/_index|mean-payoff parity preprint]]
   decides parity conjoined with nonnegative liminf mean payoff
   in deterministic quasipolynomial time in the binary input

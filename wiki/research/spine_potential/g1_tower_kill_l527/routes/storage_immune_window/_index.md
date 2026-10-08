@@ -22,9 +22,9 @@ updated: 2026-10-07T21:18:08Z
 ***
 
 **Status: open route (tier 0 throughout, author-recorded). This route
-belongs to g1's valuation species.** The series display below was
-corrected on 2026-10-07 to carry the Mersenne factor `2^{g_i} − 1`;
-without it the display holds only on unit-gap schedules.
+belongs to g1's valuation species.** The series display below carries
+the Mersenne factor `2^{g_i} − 1`; without it the display holds only on
+unit-gap schedules.
 
 ## The window (two proved bracketing lines; exact margins)
 

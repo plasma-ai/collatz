@@ -56,7 +56,7 @@ Three independent restatements corroborate the statement:
    (docnum.univ-lorraine.fr, record 2000METZ011S via theses.fr).
 2. **Waldschmidt** (lecture notes, "Linear independence of logarithms of
    algebraic numbers", The Institute of Mathematical Sciences, Madras,
-   IMSc Report 116 (1992), version dated 29 August 2016; held in-tree at
+   IMSc Report 116 (1992), version; held in-tree at
    [[../library/waldschmidt_2016_linear_independence_logs/waldschmidt_2016_linear_independence_logs.pdf|waldschmidt_2016_linear_independence_logs.pdf]]),
    ch. 12 p. 12-4: "for rational integers b0, b1, b2 with
    B = max{|b1|, |b2|} >= 2,
@@ -135,8 +135,7 @@ consumed digit (v2 adds "nonzero" and a Section 4).
   this triple (Wu 2003 p. 907 replaces a Rhin-Toffin measure for a
   related pair); the 1987 seminar Proposition is the best-of-family
   for (ln 2, ln 3).
-- **Interpolation-determinant exponent for pi** (release manuscript, read
-  2026-10-06): the
+- **Interpolation-determinant exponent for pi** (release manuscript): the
   [[../library/openai_2026_irrationality_exponent_of_pi_is_2/_index|OpenAI release preprint claiming mu(pi) = 2]]
   claims, for every nu > 2, |pi - p/q| >= q^(-nu) for all integers p and
   all q >= Q(nu), by an interpolation determinant on logarithmic curves

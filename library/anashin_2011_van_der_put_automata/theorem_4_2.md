@@ -23,7 +23,7 @@ index 6. All locations below refer to this eleven-page manuscript, not the
 journal version.
 
 The following reading-status and proof-coverage account is the historical
-author account as of 2026-09-11. The independent fresh-context review and
+author account. The independent fresh-context review and
 its broader contextual exposure are recorded separately.
 
 **Read status: claims checked**, limited to Theorem 4.2 and the definitions

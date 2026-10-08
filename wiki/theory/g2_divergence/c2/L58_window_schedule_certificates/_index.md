@@ -268,11 +268,8 @@ raise the falsifier barrier without escaping any level-k theorem]].
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md);
 the windowed-exponent table attaches as verified data per the row's history
 ruling, with per-row caps honesty above. The claim is recorded by its author
-(tier 0). On 2026-10-07 the Krasikov-Lagarias attribution was corrected (the
-x^0.84 bound is their Theorem 6.1 at k = 11, not at level 3^9), and the
-honest-limits note no longer says that L15 flags the parity-disjointness
-reliance, which L15's pages do not do. This card describes a fresh-context
-refutation review -- the statement
+(tier 0). This card describes a fresh-context refutation review -- the
+statement
 tracked clause-for-clause to the verbatim row of record, all nine table rows'
 constants, window tops, depth caps, completeness qualifiers and sign-provenance
 notes matched row-for-row, the statement refresh and the honest L16 dependency

@@ -48,14 +48,13 @@ reopens only under its stated condition.**
 - **Furstenberg ×2×3**: VOID on Z₂ by structure — the closure of the
   multiplicative monoid ⟨3⟩ is already open in Z₂^× (the index-2 subgroup
   `1 + 8Z₂ ∪ 3 + 8Z₂`; no lonely-ranks phenomenon to
-  transport), and the printed rim through 2026 (the survey trail:
+  transport), and the surveyed printed rim (the survey trail:
   Hochman–Shmerkin equidistribution-from-fractals, the
   pointwise-normality school, Fourier-coefficient and operator-algebra
   reformulations) is entirely real/Euclidean with measure-supported
   conclusions. Reopening condition, exact and standing: a genuinely
-  2-adic rigidity statement conditioned on a symbolic grammar. The
-  condition is confirmed unfilled by the latest rim sweep on the record
-  (nothing in print through 2026-07 meets it).
+  2-adic rigidity statement conditioned on a symbolic grammar. No rim
+  sweep on the record found a printed statement that meets it.
 - **‖(3/2)^n‖ smallness genre (Mahler Z-numbers, Flatto–Lagarias–
   Pollington)**: wrong completion — its statements bound archimedean
   fractional parts, and every transport into the tower kill runs
@@ -84,8 +83,7 @@ reopens only under its stated condition.**
   forcing). Sharp import test, sign-site-shaped: any CA-rigidity
   theorem that applies equally to the ×3 and the 3x+1 spacetimes is
   automatically too weak — a consumable import must consume the
-  affine carry (the +1). Checked import (2026-10-06), recorded
-  non-transfer:
+  affine carry (the +1). Checked import, recorded non-transfer:
   [[../library/openai_2026_translational_tile_no_fully_periodic_tiling_dimension_three/_index|the release preprint on a three-dimensional tile with no fully periodic tiling]]
   (unrefereed; claims checked, proofs not verified) prints a 2D
   rigidity statement, its Proposition 2.4: an array over F_p^× on a

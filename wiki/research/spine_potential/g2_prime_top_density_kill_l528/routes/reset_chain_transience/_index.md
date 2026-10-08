@@ -32,8 +32,7 @@ and author-recorded derivations, never standing. It serves the live map
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill/_index|div_face_direct_kill]]
 at its entry 3 (the Psi bar object): it proposes the CANONICAL COORDINATES
 for that object, and sharpens the gap's statement without shortening the
-chain. On 2026-10-07 the response-identity kill's forced-density constant
-was corrected from 0.6257 to 1/log2(124/41) ≈ 0.6263 (L241's delta*_41).
+chain.
 
 **The reset law (exact; the route's foundation).** For consecutive pd times
 s < s' with gap L = s' − s: every strictly-between point is fd, and D3 steps

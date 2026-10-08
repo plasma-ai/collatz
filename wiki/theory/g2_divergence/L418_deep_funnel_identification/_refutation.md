@@ -38,10 +38,7 @@ predicate, not the mathematical core assembled around those inputs, and it
 transfers no grade from their recorded standing. The core, the one-object
 identification, was refuted as stated separately, by the batch fresh-context
 verification filed under
-[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]] (report
-dated 2026-08-05): the identity contradicts its own rider, and no conductor map
+[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]] (report): the identity contradicts its own rider, and no conductor map
 or global inventory joins the three objects. L567 is re-scoped in place to the
 depth-mantissa identity, the conductor/subgroup obstruction and a conditional
-transfer; it does not carry L418's identification. Correction (2026-10-07):
-this section formerly said the core was not refuted and that L567 qualifies
-and consumes every filed input at its own tier.
+transfer; it does not carry L418's identification.

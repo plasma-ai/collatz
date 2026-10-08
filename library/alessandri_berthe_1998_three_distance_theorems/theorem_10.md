@@ -179,10 +179,9 @@ been located as a separately printed clause in the inspected packet. This
 page does not derive a binary specialization, prove an application to L346,
 or decide whether its argument needs an all-length complexity assertion.
 Those unresolved identifications do not alter L346's recorded standing.
-Since 2026-10-07 L346's literature-import passage states the source's
-threshold $\max(n^{(1)},n^{(2)})$ and the rational-independence remark
-beside its `2n` citation; the identifications in the table remain
-unresolved.
+L346's literature-import passage states the source's threshold
+$\max(n^{(1)},n^{(2)})$ and the rational-independence remark beside its
+`2n` citation; the identifications in the table remain unresolved.
 
 ## Source location, dependencies and limits
 

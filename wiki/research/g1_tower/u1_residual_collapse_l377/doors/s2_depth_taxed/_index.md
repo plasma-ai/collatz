@@ -42,5 +42,4 @@ the target is a finite list, each row carrying its own tax.
 **Status.** Open. Nothing here is claimed beyond the forced-depth
 necessity; reachability of ~10^10-bit-deep anchors is exactly the
 open question this door names. The anchor congruence reads
-mod 2^{tax+1} (corrected 2026-10-07 from mod 2^{tax+2}, following
-the L377 census page).
+mod 2^{tax+1}, following the L377 census page.

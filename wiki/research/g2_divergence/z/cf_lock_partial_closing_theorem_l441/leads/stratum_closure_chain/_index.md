@@ -35,9 +35,8 @@ pricing this face moved by one chain.
 door of L363 prices the composed canonical-core closure as verification debt —
 on the certified ladder, "what the door names is verified grade on that claim,
 not a derivation" — and itself records that grade as still owed]]: this
-claim's standing prose carried a tier-1 warrant until 2026-09-18, when it was
-lowered, and reads tier 0 in the live ledger (an independent fresh-context
-refutation attempt re-derived Lemma S, Lemma D, and Theorem L in full, exact
+claim reads tier 0 in the ledger (an independent fresh-context refutation
+attempt re-derived Lemma S, Lemma D, and Theorem L in full, exact
 per-scale sweep included, and failed to refute, but left only its harness in
 the tree and no graded report), so the condition the door names is not yet
 met; and this claim's card keeps a tier-1 acceptance out of force until the
@@ -158,9 +157,7 @@ the cost order: links 1-2 are free and compute and land regardless; link 3
 alone is new mathematics, and it alone converts the closure from the
 canonical word to all intercepts, and then only with the multiplicative
 window demand met; link 4 cashes the whole result on the wall's separator
-inventory. (Corrected 2026-10-07: link 3 and this paragraph formerly read
-the F3 lock as closing at every served scale and every intercept, ignoring
-the window demand of the (R-b) door's corrected closing clause.)
+inventory.
 
 **What it rests on.** The endpoint pages as they stand: the two door
 conditions read verbatim (m1_general_pair_debt's "verified grade",

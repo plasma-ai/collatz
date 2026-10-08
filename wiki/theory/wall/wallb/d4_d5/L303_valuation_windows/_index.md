@@ -263,8 +263,7 @@ Author-recorded, tier 0.
 premise's refutation).** Two sites -- the statement's clause (ii) closing
 sentence and the corresponding proof paragraph -- say the exclusion-ledger
 robustness "reasserts on the complement" and, in the proof, "applies
-verbatim"; the significance paragraph said the same until its 2026-10-07
-correction. L204(ii) is a no-AP-tail theorem: its hypothesis is that the
+verbatim". L204(ii) is a no-AP-tail theorem: its hypothesis is that the
 exceptional set contains no AP-tail, and this row's complement has
 density at least 1/2 at every depth -- at m = 1 it is exactly the odd
 numbers, an AP-tail. The theorem therefore does not apply
@@ -283,9 +282,9 @@ reaches the density-0 coordinate where L204(ii)-(iii) speak; no
 exclusion-ledger figure enters the kill", per the L204 statement's clause
 (ii) no-AP-tail hypothesis, and the proof paragraph's "applies verbatim"
 sentence was corrected the same way. The significance paragraph, which
-sits outside the statement span, carries the accurate relation, and since
-2026-10-07 its citation of L249 names that row's refutation and the
-surviving successor L571.
+sits outside the statement span, carries the accurate relation, and its
+citation of L249 names that row's refutation and the surviving successor
+L571.
 
 ## Roadmap
 

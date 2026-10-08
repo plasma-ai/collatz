@@ -20,10 +20,10 @@ updated: 2026-10-07T21:14:20Z
 
 ***
 
-The wall is conditional on L31. Corrected 2026-10-07: L31 is cited
-for supplying no per-window density floor, not for proving that none
-exists, and the window placement of the two densities is the proof
-page's exact comparison, not an evidence leg.
+The wall is conditional on L31. L31 is cited for supplying no
+per-window density floor, not for proving that none exists, and the
+window placement of the two densities is the proof page's exact
+comparison, not an evidence leg.
 
 **The approach.** Certify the give-back rule's (O1) from
 prefix-density data: show that any orbit whose (v,t)-prefix has the
@@ -35,7 +35,7 @@ congruence input.
 
 **The wall.** The density envelope claim
 [[theory/wall/foundations/L31_divergent_boundary_conditions/_index|L31]]
-(proved, tier 1 in the ledger as of 2026-10-07): its divergence window
+(proved, tier 1 in the ledger): its divergence window
 constrains prefix densities only and supplies no per-window density
 floor (its caveat (v)(a)), and the two cycles' block densities -- 2/5
 for the (-5,-7) cycle and 7/18 for the (-17)-cycle, exact values

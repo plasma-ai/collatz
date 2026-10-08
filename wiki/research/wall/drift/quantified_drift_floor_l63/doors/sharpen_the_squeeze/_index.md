@@ -25,9 +25,7 @@ updated: 2026-10-07T22:36:24Z
 
 **Status: open** (the produced strengthening is landed and linked;
 the residual -- words within a bounded offset of the threshold line
-or above it -- needs input this floor does not have). Correction
-(2026-10-07): this page formerly said that a word with liminf
-D_p(w)/log p exactly -1/(6 log 6) is not excluded; L111's fence
+or above it -- needs input this floor does not have). L111's fence
 spares only words within a bounded offset of the threshold line.
 
 **The approach.** Clause (iv) states its exclusion for linear

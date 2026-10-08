@@ -65,7 +65,6 @@ carrying dynamical content, the shape a builder here would need.
 Nothing on this door consumes it yet: C is not 1-Lipschitz, the
 Mahler-series form is restated rather than proved in the paper, and
 neither criterion is a rigidity statement against the trace; the
-edge reciprocates the shelf card's hook, no more. This paragraph
-read until 2026-10-07 that the paper reads its criteria off Mahler
-and van der Put coefficients; the print states them through residue
-rings, and no van der Put expansion appears.
+edge reciprocates the shelf card's hook, no more. The paper states
+its criteria through residue rings, not Mahler or van der Put
+coefficients, and no van der Put expansion appears.

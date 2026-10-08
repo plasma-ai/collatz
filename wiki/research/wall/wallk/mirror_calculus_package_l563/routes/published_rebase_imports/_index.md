@@ -24,11 +24,7 @@ updated: 2026-10-07T20:58:04Z
 
 **Status: open.** Recorded by its author; tier 0. Lead language throughout;
 this is citation infrastructure and a novelty-protection route, not an
-instrument — nothing here claims a kill. Disclosure (2026-10-07): the
-L563(a) entry formerly cited Bernstein–Lagarias Cor. A.3 for the uniqueness
-of Phi; the uniqueness proof is the one on page 2, and Cor. A.3 is the
-equivalence of solenoidal bijection, solenoidal homeomorphism and 2-adic
-isometry.
+instrument — nothing here claims a kill.
 
 **What the theorem-level reading found.** Grades per clause, each named
 by its published home:

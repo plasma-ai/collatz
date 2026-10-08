@@ -30,9 +30,8 @@ a settled fact; its existence half is settled on L199. The parent claim
 counterexample; parts (i) and (ii) survived as fragments, and the
 class-family non-closure is carried by its successor
 [[theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558]]
-(tier 0). On 2026-10-07 the sentence on L247's chains was corrected: L247
-exhibits finitely many shallow chains and leaves their supply at every length
-open as H_Fa.
+(tier 0). L247 exhibits finitely many shallow chains and leaves their supply
+at every length open as H_Fa.
 
 **The front, in two halves.** Re-arming the fixed-template kill's jump
 directions against the horizon would need (i) deep-ending horizon windows at

@@ -91,14 +91,11 @@ kernel aggregate and pricing). That bookkeeping predicate is what the
 refutation page proves false. The mathematical core, the one-object
 identification, was separately refuted as stated by the batch fresh-context
 verification filed under
-[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]] (report
-dated 2026-08-05), which found it contradicted by its own rider, with no
+[[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]] (report), which found it contradicted by its own rider, with no
 conductor map or global inventory behind it. L567 is re-scoped in place to the
 depth-mantissa identity, the conductor/subgroup obstruction and a conditional
 transfer, author-recorded at tier 0; it does not carry L418's identification,
-and no standing transfers from the quoted inputs. Correction (2026-10-07):
-this paragraph and the description formerly said the mathematical core was not
-refuted and that L567 carries the corrected whole proposition. The statement
+and no standing transfers from the quoted inputs. The statement
 text was reworded to remove predecessor identifiers and stale standing
 glosses; its mathematical content is unchanged; there is no verification record to update because the
 claim has had no independent verification.

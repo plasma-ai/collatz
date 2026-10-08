@@ -42,7 +42,7 @@ Theorem 3 (page 5): it is undecidable whether a given 2-RCM is periodic.
 ## Proof and role
 
 **Read status: claims checked; proof not verified.** The statement and the
-proof sketch were read on page 5 of the held preprint on 2026-10-07, with
+proof sketch were read on page 5 of the held preprint, with
 Theorem 1, its remark and the appendix proof of Theorem 1 (pages 4 and 14).
 The sketch: let M = (S, 2, T) be a 2-RCM whose reverse is mortal, so that M
 has no periodic configuration; by the remark after Theorem 1 the machines of

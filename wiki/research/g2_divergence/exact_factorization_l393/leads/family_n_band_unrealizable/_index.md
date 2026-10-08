@@ -55,10 +55,7 @@ sub-family is narrower than `G_n ≡ 0`, `Δ_0 ≥ 7`: with `L_n ≡ 1` the
 cone-tight depths are `Δ_n = 3` from block 1 on, `ρ` rises by
 `3a − 1 − β = log_2(81/64) > 0` per block (`a = log_2 3 − 1`,
 `β = log_2(4/3)`), and the series converges, so
-no exclusion follows for such words. On 2026-10-07 the statement was
-narrowed to the band lemma's words from all words with `G_n ≡ 0`,
-`Δ_0 ≥ 7`, and the warrant chain was corrected to name L379 and the
-forced package beside L683.
+no exclusion follows for such words.
 
 **Scope.** This lead consumes NO clause of
 [[theory/g2_divergence/L393_exact_factorization/_index|L393]] — the warrant

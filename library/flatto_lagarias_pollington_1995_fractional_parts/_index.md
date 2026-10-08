@@ -44,10 +44,9 @@ Crossref and the publisher's article record; no DOI is printed in the
 copy.
 
 The inspected copy is the Polish digital mathematics library file
-`http://matwbn.icm.edu.pl/ksiazki/aa/aa70/aa7023.pdf` (23
-pages; header "ACTA ARITHMETICA LXX.2 (1995)" and journal pagination
-[125]–147; a dvips/Ghostscript rendering of the journal typesetting dated
-30 November 2006, not a page scan). Held as
+`http://matwbn.icm.edu.pl/ksiazki/aa/aa70/aa7023.pdf` (23 pages; header "ACTA
+ARITHMETICA LXX.2 (1995)" and journal pagination [125]–147; a dvips/Ghostscript
+rendering of the journal typesetting, not a page scan). Held as
 [flatto_lagarias_pollington_1995_fractional_parts.pdf](flatto_lagarias_pollington_1995_fractional_parts.pdf):
 271,356 bytes; this is the corpus's only copy. The copy carries no printed usage
 notice. IMPAN's listing page for the volume, read on 2026-10-02, offers the PDF

@@ -63,8 +63,8 @@ describes descent below a start as the stopping criterion, distinguishing it
 from counting all iterates to 1. The result page retains that distinction and
 the strict endpoint; this is a historical finite-range report.
 
-The following preserves the author-recorded reading account as of
-2026-09-11; it is distinct from the independent review retained below.
+The following preserves the author-recorded reading account; it is distinct from
+the independent review retained below.
 
 **Read status: claims checked**, limited to the following clauses, inspected
 against primary page images:
@@ -94,11 +94,9 @@ PASS for that frozen revision. Its complete permitted-page context exposure is
 recorded separately and does not rewrite the author account above. It verifies
 neither the computation nor an inclusive endpoint or convention bridge, consumer
 application, later-source assertion or tier. This filing and its new status
-links are outside the reviewed pin and receive no new verdict. On 2026-10-07 the
-consumer paragraph closing this card was rewritten to name the W92* cards, L9
-and L83 directly, and the 2025 article's citation of this paper was added
-under the source record; the source clauses the review compared are
-unchanged.
+links are outside the reviewed pin and receive no new verdict. The consumer
+paragraph closing this card and the note of the 2025 article's citation under
+the source record lie outside the source clauses the review compared.
 
 ## Consumer scope and the distinct later publication
 

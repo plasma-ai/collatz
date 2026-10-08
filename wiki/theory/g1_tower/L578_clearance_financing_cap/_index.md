@@ -156,8 +156,7 @@ display (its other finding was that the citation of L577 could not stand
 while L577's own pre-repair row read refuted-as-stated in the same pass),
 and the later batch pass refuted the pre-repair evidence on its decorative
 eq21 leg. No report, grade or decision record for the repaired statement
-is retained anywhere in the tree. This row read tier 1 as of
-2026-09-18T00:26:09Z; that standing rested on the post-repair batch
+is retained anywhere in the tree. This row read tier 1; that standing rested on the post-repair batch
 verification (L600, L601, L599, L428, then L578, L579, L580), an isolated
 fresh-context pass reading only bytes at the pin of 2026-07-30T19:37:09Z,
 which filed this row refutation-failed — the repaired eq21 leg is the
@@ -174,9 +173,8 @@ countersign-defect on this card and made no tier move. Independently of the
 record, the four declared premises L577, L521, L134 and L29 read tier 1 in
 the live ledger: the load-bearing premise L521 reads tier 1 again on the
 refutation review filed under its card at
-`evidence/verify/refutation_review_2/` (lowered to tier 0 on 2026-09-17 for
-want of a retained record of its own; at the pin it read
-tier 1), and L134 and L29, lowered with it, read tier 1 again, their review
+`evidence/verify/refutation_review_2/` (once lowered to tier 0 for want
+of a retained record of its own; at the pin it read tier 1), and L134 and L29, lowered with it, read tier 1 again, their review
 records filed under their cards at
 `evidence/verify/refutation_review/` and
 `evidence/verify/refutation_review/`; what keeps this row
@@ -251,9 +249,8 @@ second bound. Both facts live as bar rationale on the rank-1 door.
   an independent fresh-context refutation review of the repaired statement
   naming its subject date, paths and verdict, graded PASS by a separate
   grader, with the premises L577, L521, L134 and L29 reading tier at least
-  1 at filing (L521 read tier 0 in the live ledger from 2026-09-17 until
-  the refutation review of 2026-09-18T23:06:10Z was filed under its card;
-  all four read tier 1 in the live ledger).
+  1 at filing (all four read tier 1 in the live ledger, L521 on the
+  refutation review of 2026-09-18T23:06:10Z filed under its card).
 - [ ] Spend the budget against the surviving face: the density-adequate
   g ≡ 1 regime, where E_n = 1 meets the budget with room and the residual
   obstruction is the coset demand (L428's object) — the door's gap, not this

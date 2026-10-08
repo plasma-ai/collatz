@@ -104,8 +104,6 @@ two readings define the same TIF\*; and the pd-free discharge is carried,
 by pd recurrence rather than by this corollary, on the
 [[research/g1_tower/tape_infinitude_form_l601/leads/convention_inertness/_index|convention_inertness]]
 lead (tier 0, candidate proof): no eventually-pd-free word is realized.
-(Disclosure, 2026-10-07: this page earlier listed the L601 paragraph as
-owed.)
 
 ## Posed sub-problem
 

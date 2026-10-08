@@ -72,6 +72,4 @@ nondegenerate — the sign proof of
 part (A), which states it for the odd-map form of the same equation
 and shows in part (B) that the equation's sign structure, not cycle
 shape, buys it. Any future route that does obtain a usable
-S-unit-type equation inherits this control for free. (Corrected
-2026-10-07: the case x·2^n equal to a tail subsum was formerly left
-as a divisibility question; it is excluded by size.)
+S-unit-type equation inherits this control for free.

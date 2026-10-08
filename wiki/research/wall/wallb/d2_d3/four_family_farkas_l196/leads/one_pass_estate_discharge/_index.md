@@ -147,8 +147,4 @@ stand at tier 0 as recorded; the door stays open; the proviso stays a
 hypothesis on L202 and L203 exactly as written; L543(d)/(e) stay a quoted,
 author-recorded link until the re-basing is actually recorded; the sporadic
 face stays open in both directions. Navigation and composition only: where
-one proof of the hinge would land, and what it would yield. On 2026-10-07
-LINK 4 was corrected to stop describing L543(d)/(e) as feeding L566's DEEP
-branch and L567's witness (i), which belong to those claims' superseded
-statements, and LINK 1's locator for L167's cure was corrected from a
-"Blocks note", which no L167 page carries, to its proof section.
+one proof of the hinge would land, and what it would yield.

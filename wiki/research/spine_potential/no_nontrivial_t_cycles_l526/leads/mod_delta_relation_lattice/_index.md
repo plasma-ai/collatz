@@ -27,7 +27,7 @@ updated: 2026-10-07T21:14:34Z
 enumeration at toy cells; tier-0.** No probe is retained beside this
 page; the boxes hold 19, 145, 455, 4,325 and 284,789 points at the
 five forward cells and 63 at the twin, each meeting the relation
-lattice only at (0,0) (recomputed 2026-10-07). Where it points:
+lattice only at (0,0). Where it points:
 distinct words whose (exponent-sum, length) pairs differ by a
 box-small vector cannot share a residue mod Delta — an injectivity
 radius for the closure congruence's alphabet, in Mann-style vocabulary

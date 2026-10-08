@@ -22,11 +22,7 @@ updated: 2026-10-07T21:16:46Z
 
 ***
 
-**Status: open.** On 2026-10-07 the obstructive half below was
-corrected: it had required ruling out every other word class, but by
-the equality case of the claim's part (I) only all-ones-prefix words
-reach the bar, so failure of the condition alone leaves the bar
-unattained.
+**Status: open.**
 
 **The approach.** Part (V) of the claim reduces bar attainment at a
 general pair (q, r) to an explicit power-residue condition: the

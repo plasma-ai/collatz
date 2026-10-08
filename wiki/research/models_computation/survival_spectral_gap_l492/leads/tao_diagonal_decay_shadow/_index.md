@@ -26,11 +26,7 @@ updated: 2026-10-07T21:11:58Z
 ***
 
 **Status: open.** Author-recorded navigation; the literature values
-are tier-0 context, and nothing here asserts standing. On 2026-10-07
-the Lemma 1.12 display was replaced by the printed finite form, and
-the claim that the door's operator is exactly that recursion was
-restated as a match of moves, with the live-tree restriction left to
-the bridge note.
+are tier-0 context, and nothing here asserts standing.
 
 **The observation.**
 [[research/models_computation/survival_spectral_gap_l492/doors/reopened_spectral_program/_index|The

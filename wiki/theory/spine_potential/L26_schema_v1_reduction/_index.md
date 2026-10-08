@@ -156,8 +156,7 @@ current text differs from the reviewed text; any change to the statement
 field needs a fresh blind review. The acceptance is in force only while
 [[theory/spine_potential/L24_windowed_descent_schema/_index|L24]] and
 [[theory/spine_potential/L25_reaching_one_equivalence/_index|L25]] stand at
-tier at least 1 with no stale mark in the live ledger; both do as of
-2026-10-07 (L25's own acceptance is conditioned on L24). Should either later
+tier at least 1 with no stale mark in the live ledger; both do(L25's own acceptance is conditioned on L24). Should either later
 read tier 0 or carry a stale mark for any reason, the same condition takes
 this acceptance out of force and this card says so; should either be
 refuted or return to open, this claim also becomes stale under the standing

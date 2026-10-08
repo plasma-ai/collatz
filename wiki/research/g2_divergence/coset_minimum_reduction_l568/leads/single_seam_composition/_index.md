@@ -33,12 +33,10 @@ recorded candidates, each supplying one piece, together arm most of
 that terrain, and composed they propose a single named seam for the
 residual they leave. Everything below is navigation over
 recorded ground; no piece supplies the repulsion bound itself, and
-nothing here moves standing. Corrected 2026-10-07: the transport form
-was cited as a law of L568, which was refuted as stated and re-scoped
-and states none; the opener's recorded probe outcome, the window-anchor
-limit on twin verdicts, and the L528 door ranking are stated, and
-the single seam is a proposal beside those obligations, not the whole
-residual.
+nothing here moves standing. L568, refuted as stated and re-scoped,
+states no transport law; the single seam is a proposal beside the
+opener's recorded probe outcome, the window-anchor limit on twin
+verdicts and the L528 door ranking, not the whole residual.
 
 **Piece one: the opener (transport recursion).** The door's stated
 opening move is the transport-recursion induction in its general form,

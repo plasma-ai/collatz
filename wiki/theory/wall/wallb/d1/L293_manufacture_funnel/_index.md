@@ -262,10 +262,9 @@ which records none; and the proof's remark that S = 1 stays forced deep
 was scoped to alpha >= 1/2, the range R1F-d gives it. On 2026-10-07
 the proof's R1F-d algebra was corrected from "= S + ell (S - (S+1)
 alpha)/(S + 1)" to "= S/(S + 1) + ell (S - (S+1) alpha)/(S + 1)", the
-bound excess <= S unchanged; and on 2026-10-07 `depends_on` was
-completed from [] to [L241, L265, L266, L291, L292], the claims whose
-results the proof consumes as cited (L304's M2 and M3 planks are
-re-derived in place and stay out).
+bound excess <= S unchanged. The proof consumes the results of L241,
+L265, L266, L291 and L292 as cited; L304's M2 and M3 planks are
+re-derived in place.
 
 ## Roadmap
 

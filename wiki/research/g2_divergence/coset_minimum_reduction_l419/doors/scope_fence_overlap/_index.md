@@ -26,9 +26,9 @@ updated: 2026-10-07T21:05:04Z
 as written; its successor
 [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]] was in turn
 refuted as stated in verification and stands at tier 0. The seams below are
-read from L419's text, not from a standing reduction. Corrected on
-2026-10-07: the second seam had been called bookkeeping on a proved transport
-law; the transport law is recorded at eight rung pairs only, and L568's
+read from L419's text, not from a standing reduction. The second seam is
+not bookkeeping on a proved transport law: the transport law is recorded at
+eight rung pairs only, and L568's
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/_index|rung_transfer_break
 lead]] measures the seam as genuine -- the full-period law loses the integer
 lift of the transported carry.

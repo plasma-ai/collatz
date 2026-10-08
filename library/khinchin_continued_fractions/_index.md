@@ -188,10 +188,10 @@ closing step of Theorem 17's proof (pages 27-28) was read only to locate
 the strict-decrease inequality; sections 8-16 were not read beyond their
 headings; the Dover reprint and the Russian editions were not inspected.
 
-Disclosure: on 2026-10-07 the digest's sentence that section 6 contains
-none of L46's facts was replaced by the account above, which locates
-the strict decrease of |e_j| inside the printed proof of Theorem 17; a
-consumer's reading of that fact can be revisited.
+Disclosure: the digest's earlier sentence that section 6 contains none of
+L46's facts was replaced by the account above, which locates the strict
+decrease of |e_j| inside the printed proof of Theorem 17; a consumer's
+reading of that fact can be revisited.
 
 ## Extracted results
 

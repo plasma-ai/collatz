@@ -33,7 +33,7 @@ accumulate along H1?). The near-critical regime itself is already
 excluded as a tail ([[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]](iv));
 this route prices the exits the exclusion forces.**
 
-Correction (2026-10-07): the rank-1 door's block-level census and
+Correction: the rank-1 door's block-level census and
 obstruction record (tier 0) correct three statements below — the
 even-gap 3-adic write `1 + v_3(g/2)` holds only on the separated
 valuation face, the cheap-window run cap of the supporting lemma is

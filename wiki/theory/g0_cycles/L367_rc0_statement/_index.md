@@ -182,9 +182,7 @@ the cycle face: the unbalanced middle between the two dead ends is nonempty as a
 word class, and closing it is downstream work that RC-0 prices but does not
 perform. Author-recorded (tier 0): no independent verification record (subject
 paths, date, scope, verdict) is retained under `evidence/verify/`; the standing
-rests on the proof and evidence named here. The Christoffel-end sentence above
-was corrected on 2026-10-07 to name the classical balanced-word/Christoffel
-equivalence among its inputs and the 2^71 floor beneath the Hercher end.
+rests on the proof and evidence named here.
 
 The corner cell (K, N) = (205632218873398596256,
 325919355854421968365) and its window constants are certified on

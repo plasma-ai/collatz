@@ -34,9 +34,7 @@ the no-unit convention. The proof first uses `g(n)>3/2` to bound the length
 of a possible product. Ordering the generator indices then permits a finite
 bound on the smallest index, followed recursively by bounds on the remaining
 indices. This is a proof pointer, not an independent verification record or
-an implemented checker. On 2026-10-07 the statement was corrected to the
-print's quantifier order, one procedure for all inputs `r`, where it had
-read as a separate procedure for each `r`.
+an implemented checker.
 
 The theorem supplies an effective algebraic relaxation useful for constructing
 rational-product witnesses. Such witnesses are not orbit certificates, and the

@@ -49,11 +49,11 @@ across the three rows; it is concentrated in this one. Because a load-bearing
 citation can be no stronger than the row it cites, each of the three is capped
 by L343's standing however thoroughly its own reasoning is attacked — and
 conversely, a single retained independent pass on L343 lifts that cap on all
-three at once. It does not promote them: as of 2026-10-07 L343, L533, L534 and
-L547 all read tier 0, each for want of a retained review record of its own, so
-each consumer still needs its own retained review, and L534 also waits on L533.
-Beyond the chain, L343's card names six further consumers (L341, L393,
-L413 and L565, proved, and L535 and L540, open rows). For anyone pricing verification work in this chapter,
+three at once. It does not promote them: L343, L533, L534 and L547 all read tier
+0, each for want of a retained review record of its own, so each consumer still
+needs its own retained review, and L534 also waits on L533. Beyond the chain,
+L343's card names six further consumers (L341, L393, L413 and L565, proved, and
+L535 and L540, open rows). For anyone pricing verification work in this chapter,
 L343 is the highest-leverage single row: one pass removes a shared gate from
 every consumer.
 

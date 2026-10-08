@@ -156,10 +156,9 @@ eventually periodic with bounded depths, so tower carriers are
 divergent -- the dichotomy is cited by L-number as L29(i)); finite
 prefixes below 41 shift constants, never the rate. On 2026-10-07 the
 statement's TL3 wording "my integer forms" was corrected to "the
-integer forms"; the clause is unchanged. On 2026-10-07 depends_on was
-completed from [L305, L521] to [L29, L305, L521]: TL3's "necessarily
+integer forms"; the clause is unchanged. TL3's "necessarily
 divergent carrier" and its >= 41 tail consume L29(i), proved at
-tier 1.
+tier 1, so depends_on lists L29 beside L305 and L521.
 
 One calibration remark on TL3(b): the 3B + 1 factor is honest but
 structurally unkillable on real orbits -- saturating the envelope

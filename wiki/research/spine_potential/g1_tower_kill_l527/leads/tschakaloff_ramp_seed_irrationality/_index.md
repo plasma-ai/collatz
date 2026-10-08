@@ -231,9 +231,7 @@ it is a special case of Väänänen–Wallisser 1991 Theorem 1 at `D = 1`
 (claims checked on its card) and of the 1989 SATZ at `ℓ = 1` (the
 proof-route section below); no proof of either print was verified here,
 and the 2006 primary is not held. The argument is written self-contained
-so that validity does not rest on those imports. This paragraph and the
-desc read "novelty unresolved" until 2026-10-07, when they were
-corrected to the literature page's standing.
+so that validity does not rest on those imports.
 
 ## Assessment
 
@@ -764,11 +762,11 @@ the literature's boundary drawn through it.
 
 ## Current review
 
-The refutation-first author-chain audit of 2026-07-30 is
+The refutation-first author-chain audit is
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/audit|the audit]];
 it is not a fresh-context review. Two earlier independent fresh-context
 refutation cycles are retained under `evidence/verify/`: the first, whose
-record is dated 2026-08-05, at
+record is, at
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/first_cycle_record|first_cycle_record]]
 — refutation-failed on the AP-ramp candidate against a pre-frozen attack
 list, with a structurally disjoint keeper leg adopted beside it — and the
@@ -779,14 +777,14 @@ exact-Fraction route. Neither record moved a tier, and until the review
 below the page recorded itself as tier 0 throughout, author-recorded,
 with no claim of record.
 
-Two passages changed between those cycles and the re-review below. On
-2026-09-22 the measure-strength companion section recorded the library's
+Two passages changed between those cycles and the re-review below. The
+measure-strength companion section came to record the library's
 clause-by-clause check of Väänänen–Wallisser 1991 Theorem 1 (the
-transcription agrees with the print; `H = max{|H_0|, |H_1|}`) and pinned
+transcription agrees with the print; `H = max{|H_0|, |H_1|}`) and to pin
 the SV 2007 minimal case to `M = φ²`, whose window covers `log₂3`; both
-retained cycles read the page as it stood on 2026-07-30, whose text left
-`M` unpinned. The same day the "nearly an integer" quotation in the
-growing-gap section was re-attributed to Väänänen (2009), page 49, after
+retained cycles read the earlier text, which left `M` unpinned. In the
+same change the "nearly an integer" quotation in the growing-gap
+section was re-attributed to Väänänen (2009), page 49, after
 the held AMV print was found to have no Remark 3 and none of those
 words; the sentence's claim about the corridor's demand is unchanged.
 

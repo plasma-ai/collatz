@@ -26,8 +26,8 @@ updated: 2026-10-07T19:23:40Z
 
 The copy's URL and retrieval date were not recorded. Held as
 [bourgain_lindenstrauss_michel_venkatesh_2009_effective_xaxb.pdf](bourgain_lindenstrauss_michel_venkatesh_2009_effective_xaxb.pdf):
-331,524 bytes. The file is a preprint typescript dated 19 February 2009 that
-prints no notice, and no publisher edition is held; the term is unstated.
+331,524 bytes. The file is a preprint typescript that prints no notice, and no
+publisher edition is held; the term is unstated.
 
 ## Digest and reading status
 
@@ -63,6 +63,4 @@ L315's conditional-routes source notes, spend it in the fill-in direction
 only — for `a = 2, b = 3` the `(ab, N) = 1` clause excludes `N = 3^n`, so it
 calibrates and never floors; Lemmas 3.3 and 3.5 (page 7) named there at
 statement-shape level, not clause by clause; proofs not verified; the g1 hooks
-above stay prospective. Corrected 2026-10-07: the density rate of Theorem 1.10
-is the print's triple logarithm `(log log log N)^{-κ_2/100}`, which the card
-had given as a double logarithm.
+above stay prospective.

@@ -94,7 +94,6 @@ The front's proved base -- the cycle bijection
 ([[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]]), and
 the C1 kernel packages
 ([[theory/g0_cycles/L375_c1_kernel/_index|L375]]) -- holds with L1 and
-L2 at tier 1 and L375 at tier 0. On 2026-10-07 the earlier sentence that the
-whole base holds at tier 0 was corrected to these ledger tiers.
+L2 at tier 1 and L375 at tier 0.
 The unexplored-approach pages retain initial hypotheses and proposed first
 tests, with their present support and limitations.

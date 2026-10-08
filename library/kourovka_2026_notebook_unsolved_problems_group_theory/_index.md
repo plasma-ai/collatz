@@ -37,26 +37,24 @@ finite cycles, (c) has no finite cycles? Stated with the definitions of
 E. I. Khukhro and V. D. Mazurov, editors, *Unsolved Problems in Group Theory.
 The Kourovka Notebook*, No. 21, Sobolev Institute of Mathematics, Russian
 Academy of Sciences, Siberian Branch, Novosibirsk, 2026. Held is the arXiv
-version [arXiv:1401.0300v47](https://arxiv.org/abs/1401.0300v47) [math.GR],
-dated 30 September 2026, fetched 2026-10-06 from
-https://arxiv.org/pdf/1401.0300v47 with its arXiv record, TeX source
-(`21tkt.tex` with the class file `kt.cls`) and rendered HTML in the
+version [arXiv:1401.0300v47](https://arxiv.org/abs/1401.0300v47) [math.GR],,
+fetched from https://arxiv.org/pdf/1401.0300v47 with its arXiv record, TeX
+source (`21tkt.tex` with the class file `kt.cls`) and rendered HTML in the
 `.arxiv/`, `.tex/` and `.html/` sidecars. Held as
 [kourovka_2026_notebook_unsolved_problems_group_theory.pdf](kourovka_2026_notebook_unsolved_problems_group_theory.pdf):
-1,476,249 bytes, 317 pages whose printed page numbers equal the file pages.
-No canonical reading copy is held: the converter's TeX pass does not accept
-the notebook's class file, and the entries below were read on the page images
-and in the TeX source. The notebook's later arXiv version
-[arXiv:1401.0300v48](https://arxiv.org/abs/1401.0300v48), dated 6 October
-2026, is not held; its TeX source was read on 2026-10-07 for entry 21.74 only,
-which is unchanged there. The preface (page 4) describes the issue as the 21st,
-with 150 new problems, comments on problems from earlier issues solved since
-the 2022 edition, and an archive of solved problems. The arXiv record
-(https://arxiv.org/abs/1401.0300v47, read 2026-10-06) names arXiv's
-non-exclusive distribution license, every other right reserved, so the term is
-`reserved`; the second page prints the editors' copyright notice. The card's
-folder is named for the notebook, the work every consumer cites, rather than
-for its editors, whom the citation names.
+1,476,249 bytes, 317 pages whose printed page numbers equal the file pages. No
+canonical reading copy is held: the converter's TeX pass does not accept the
+notebook's class file, and the entries below were read on the page images and in
+the TeX source. The notebook's later arXiv version
+[arXiv:1401.0300v48](https://arxiv.org/abs/1401.0300v48),, is not held; its TeX
+source was read for entry 21.74 only, which is unchanged there. The preface
+(page 4) describes the issue as the 21st, with 150 new problems, comments on
+problems from earlier issues solved since the 2022 edition, and an archive of
+solved problems. The arXiv record (https://arxiv.org/abs/1401.0300v47, read
+2026-10-06) names arXiv's non-exclusive distribution license, every other right
+reserved, so the term is `reserved`; the second page prints the editors'
+copyright notice. The card's folder is named for the notebook, the work every
+consumer cites, rather than for its editors, whom the citation names.
 
 ## Digest and reading status
 
@@ -135,8 +133,8 @@ entry carries no proof, so no proof grade applies.
 ct_cycle_finiteness_fence lead takes 21.74 (b) and (c) as its target and reads
 the definitions of 17.57 and 17.59; it is a candidate: its source theorem,
 Kari–Ollinger's Theorem 3, is held and pinned on its card, and its prior-art
-check (2026-10-07) read the notebook's arXiv version 48 for a comment on 21.74
-and found the entry unchanged]]. The same lead names 18.47 as the
+check read the notebook's arXiv version 48 for a comment on 21.74 and found
+the entry unchanged]]. The same lead names 18.47 as the
 three-generator cousin of the two-involution question its route would decide,
 and 18.48 only through the Bardakov–Iskra and Pan preprints that its prior-art
 check lists.

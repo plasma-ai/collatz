@@ -46,9 +46,8 @@ cube-root mean H_3 of its page 6, and its results are the
 generating-function and functional-equation reformulations; Neklyudov
 credits it with the adjoint F = T^* of his Definition 4.1 (page 6),
 whose fixed-point equation is its (29), not with the bound. The 1995
-paper is not held, so that half of the attribution is unchecked
-(attribution corrected 2026-10-07). Cycle-count finiteness is
-open, so the published claim is
+paper is not held, so that half of the attribution is unchecked.
+Cycle-count finiteness is open, so the published claim is
 conditional, non-effective, or gapped -- it deserves a corpus-grade
 audit, and the twin supplies the acceptance test: any sound reading
 must output at least 3 on 3n - 1 (the cycle classes of 1; 5, 7, 10;

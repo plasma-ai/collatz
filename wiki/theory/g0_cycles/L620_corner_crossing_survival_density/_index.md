@@ -114,13 +114,13 @@ without an accepted grade — see Examiner records.**
 **Examiner records.** Two retained reports read the repaired statement;
 neither is a grade, and neither moves the row from tier 0. The
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate/_index|focused
-L620(B) assessment]] as of 2026-09-12T01:20:11Z reports refutation-failed
+L620(B) assessment]] reports refutation-failed
 for (B) under the stated L2 and L369 assumptions; it does not examine
 (A), (C), (D), the Haar law or the consumers, and its editorial note
 discloses a status-only instruction departure that returned an empty
 table and exposed no message content. The
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/repaired_statement/_index|whole-statement
-examination]] as of 2026-09-12T05:41:45Z reports refutation-failed for
+examination]] reports refutation-failed for
 the frontmatter clauses (A)–(D), refuted-as-stated for the proof page's
 universal Scope gloss (a 2-adic phase whose alpha never exceeds `16/33`),
 and unverified for Lemma E's DP provenance. Both are examiner reports
@@ -230,8 +230,7 @@ must exit 1. Expected terminal line `RESULT: PASS (20/20 checks)`.
 
 **Standing.** Tier 0, author-recorded. The
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|batch fresh-context verification]]
-(its report of record with the L620 keeper leg; frozen subject as of
-2026-07-31) returned REFUTED-AS-STATED on three exact grounds — the
+(its report of record with the L620 keeper leg; frozen subject) returned REFUTED-AS-STATED on three exact grounds — the
 universal bounded-depth corner threshold corollary fails on a
 positive-mass depth-one Haar cylinder (`r = 2`, `E = K − 3`,
 `alpha_1 ∈ (1,2)` with `P_1 − Nq^2 < 0`; part (D)'s old "exact density"
@@ -246,7 +245,7 @@ band-population and census-growth laws all surviving by name. The
 statement above is the repaired form executing that verdict (threshold
 event retained in (D), certified brackets, safe width); the repair is
 author-executed and the row remains tier 0. The focused L620(B)
-assessment as of 2026-09-12T01:20:11Z was commissioned from the whole
+assessment was commissioned from the whole
 claim folder, so its reviewer (a fresh-context session, Claude Fable
 5.1) received this Standing paragraph, the Roadmap and
 `verification_record.md` with their account of the batch verification and
@@ -289,9 +288,7 @@ the count L720's proof computes (the frozen L369 card carries none), in
 whole-statement examination). The examinations of 2026-09-12 read the
 earlier text; neither is re-adjudicated by these edits, and the read-set
 ruling of 2026-09-18 rules only on the focused assessment's read set. The
-row stays at tier 0. On 2026-10-07 the Significance paragraph's account
-of the full_window door and the read-set ruling's date were corrected to
-match those pages. On 2026-10-07 the proof's Lemma B was corrected from
+row stays at tier 0. On 2026-10-07 the proof's Lemma B was corrected from
 leaving `j_ν < K` unstated to stating that the threshold `H_ν` gives it,
 so that `P_ν` is a partial sum of L369's crossing-time expansion (the
 whole-statement examination's finding F4, its section (c) W1).
@@ -337,8 +334,8 @@ whole-statement examination's finding F4, its section (c) W1).
   matched by Monte Carlo but not proved).
 - [ ] A whole-row standing decision on the repaired statement. The earlier
   verdict does not cover it; the two later examiner reports (the focused
-  L620(B) assessment as of 2026-09-12T01:20:11Z, the whole-statement
-  examination as of 2026-09-12T05:41:45Z) return mixed scope findings —
+  L620(B) assessment the whole-statement
+  examination) return mixed scope findings —
   refutation-failed for (A)–(D) and for (B) under the stated assumptions,
   refuted-as-stated for the proof page's universal Scope gloss, unverified
   for Lemma E's DP provenance — and no accepted grade. Reconciling those

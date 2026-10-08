@@ -18,8 +18,7 @@ updated: 2026-10-07T19:30:59Z
 
 This is an author-recorded source account of Alex V. Kontorovich and Jeffrey C.
 Lagarias, *Stochastic Models for the 3x + 1 and 5x + 1 Problems*, held
-arXiv:0910.1944v1, arXiv strip dated 11 October 2009, document dated 7 October
-2009. The [[kontorovich_lagarias_2009_stochastic_models/_index|source
+arXiv:0910.1944v1, arXiv strip, document. The [[kontorovich_lagarias_2009_stochastic_models/_index|source
 card identifies the unchanged PDF and preserves the earlier reading record]].
 The held copy has 66 file pages; the selected visible page labels agree with
 one-based file pages 1, 10, and 23–26. No equivalence with the pagination of the

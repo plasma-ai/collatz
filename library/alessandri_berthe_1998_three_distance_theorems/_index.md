@@ -62,9 +62,8 @@ pages 14–15; its first rational-independence remark; and the endpoint and
 Sturmian qualifications on pages 6–7. This is source-statement reading and
 author comparison, not proof verification or independent acceptance. L346's
 `2n` attribution carries the source's threshold and rational-independence
-condition (since 2026-10-07) but is not matched to the source's hypotheses
-here; no all-length `2n` conclusion for that consumer is
-established here. The three-distance hooks at L378's long-range zero-law door,
+condition but is not matched to the source's hypotheses here; no all-length
+`2n` conclusion for that consumer is established here. The three-distance hooks at L378's long-range zero-law door,
 L441's uniform-intercept door, L261 and L217 remain shape-only citation base,
 consumed at no strength; proofs not verified.
 
@@ -79,7 +78,7 @@ with journal pages 103–132. Locations below refer to the author copy, not to a
 assumed journal-page offset. The existing author-copy URL is a provenance
 reference; the held bytes are the source used here.
 
-The copy's URL and retrieval date were not recorded. Held as
+The copy's URL was not recorded. Held as
 [alessandri_berthe_1998_three_distance_theorems.pdf](alessandri_berthe_1998_three_distance_theorems.pdf):
 245,863 bytes. The file is a preprint typescript that prints no notice, and no
 publisher edition is held; the term is unstated.

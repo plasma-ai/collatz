@@ -37,10 +37,7 @@ proof of Theorem 1 breaks at its R-to-2-adic bridge: verdict, brick, and
 reopening conditions in the closing grave section. The quotation of
 Theorem 1 below is corrected of record — the source states a liminf, not
 a limit — and the route's kill logic survives that repair unchanged; what
-dies is the import, on the broken bridge. On 2026-10-07 the Monks–Yazinski
-Theorem 2.7(a) bracket below was corrected to the print's
-`ln2/ln(3 + 1/m)` form, and the posed audit's arms and Lemma 23 were
-restated with the lower limit the print uses.
+dies is the import, on the broken bridge.
 
 An audit-then-import route: the strongest published-adjacent statement
 the prior-art reading surfaced, whose soundness would collapse the

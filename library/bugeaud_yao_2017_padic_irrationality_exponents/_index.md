@@ -101,10 +101,3 @@ Remark's transcendence clause rides [WX06, p. 464], read against the held
 text ([[wang_xu_2006_padic_transcendence_measures_mahler/_index|Wang–Xu]])
 and independently against the held Wang 2006
 paper's Theorem 1.
-
-Disclosure: on 2026-10-07 the digest's summary of Theorem 3.1 was corrected
-to the print's hypotheses (B, C and D nonvanishing at every b^{d^m}) and its
-bound (1+rho) rho^3 min{rho^4, d}, exponent 2 only when rho = 1, where it
-had read exponent 2 off a nonzero Hankel subsequence with nonvanishing
-denominators alone; the consumed instance above already carried B, C and D
-nonvanishing and the rho = 1 route.

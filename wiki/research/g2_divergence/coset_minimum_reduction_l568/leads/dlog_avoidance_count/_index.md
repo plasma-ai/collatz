@@ -79,7 +79,7 @@ ord/D^theta degrades along rungs, the counts trivialize.
 counted objects are the run-closing carry artifacts of the digit
 ledger at the conductor.
 
-**2026-10-06 (library note; no change to this lead's state).** The
+**Library note.** The
 conditional-routes market under L315 aims its GRH-ARTIN row at this lead;
 that row assumed Hooley's GRH only to obtain a reservoir of primes with
 ord_p(2) = p - 1. The release preprint
@@ -98,7 +98,7 @@ other way on part of the ladder: on a rung with E odd and k even, 2 is a
 quadratic residue modulo every prime divisor, so no divisor has primitive
 root 2 -- at the pinned (19, 12) rung, |D| = 7153 = 23 * 311 with
 ord_23(2) = 11 and ord_311(2) = 155, index 2 at each; the market records
-(2026-10-07) that the primitive-root route therefore cannot serve this
-lead's every-rung target. The order lower
+that the primitive-root route therefore cannot serve this lead's
+every-rung target. The order lower
 bounds this lead already records at computed rungs are of the kind it
-needs and are not what the preprint supplies. Lead metadata unchanged.
+needs and are not what the preprint supplies.

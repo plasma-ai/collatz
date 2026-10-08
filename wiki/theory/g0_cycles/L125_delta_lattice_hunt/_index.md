@@ -101,17 +101,8 @@ promotion path, not claimed here.
 
 **Standing.** Rung arithmetic proved in-tree (exact); hunt
 clauses author-recorded, their artifacts not held here. Recorded by
-the filing author (tier 0). The statement text was reworded to
-remove predecessor identifiers and stale standing glosses; its
-mathematical content is unchanged (the text before rewording is
-this path's text as it stood on 2026-09-17, which is not retained).
-Consumers: L333 (N2 stratum), L154 (formalism 4), the wall
-chapter's four-formalism census. On 2026-10-07 the statement's
-minimizer clause was corrected from "attained at n*(k) =
-round(k log2 3)" to "attained at n*(k) in {floor(k log2 3),
-ceil(k log2 3)}", the rounding holding at the three named rungs
-but not in general (direct computation: |2^9 - 3^6| = 217 <
-295 = |2^10 - 3^6|, as How to verify records).
+the filing author (tier 0). Consumers: L333 (N2 stratum), L154
+(formalism 4), the wall chapter's four-formalism census.
 
 ## Roadmap
 

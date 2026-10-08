@@ -193,9 +193,8 @@ standing prose. The verification record and the door:
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
   of an independent fresh-context refutation review naming its subject
   revision, paths and verdict, graded by a separate grader, with the
-  premises L96, L97, L34 and L32 reading tier at least 1 at filing
-  (on 2026-10-07 the ledger reads L32 and L34 at tier 1, L96 and L97
-  at tier 0). The review described in Standing has none; the retained
+  premises L96, L97, L34 and L32 reading tier at least 1 at filing.
+  The review described in Standing has none; the retained
   reviewer harness under `evidence/verify/` is a leg, not a report.
 - [ ] Whether any class-A member with BX(eps, infinity) has a divergent point
   (open in both directions) -- the

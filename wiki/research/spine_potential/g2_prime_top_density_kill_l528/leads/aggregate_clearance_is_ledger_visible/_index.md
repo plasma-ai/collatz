@@ -36,10 +36,9 @@ completion seeds. Exact stdlib int/Fraction; both exit 0.
 model and family statements and the rational lift are **candidate proofs
 awaiting adversarial audit**; the finite battery is **computational
 evidence**; the closing disposition is a **failed approach and the obstruction
-it revealed** — prose judgment, scoped below. No tier is asserted. On
-2026-10-07 §3's reading of the rigidity lead's density wall as an empirical
-pinch of the whole family was scoped to that wall's search predicate, and the
-verification paragraph was corrected to name both in-tree drivers.
+it revealed** — prose judgment, scoped below. No tier is asserted. §3
+reads the rigidity lead's density wall as a pinch of that wall's search
+predicate, not as an empirical pinch of the whole family.
 
 ## 1. The exact aggregate identity (the null benchmark, not the injection)
 

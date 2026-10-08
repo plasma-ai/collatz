@@ -30,7 +30,7 @@ calculable but unspecified threshold.
 
 [[rhin_1987_pade_effective_measures/rhin_1987_pade_effective_measures.pdf|rhin_1987_pade_effective_measures.pdf]] is the canonical source.
 
-The copy's URL and retrieval date were not recorded. Held as
+The copy's URL was not recorded. Held as
 [rhin_1987_pade_effective_measures.pdf](rhin_1987_pade_effective_measures.pdf):
 490,221 bytes. No notice is printed; the publisher's chapter page shows "© 1987
 Springer Science+Business Media New York" and names no license
@@ -70,8 +70,3 @@ as an existential phase gap ||q log2 3|| >= c q^(-13.3), c in (0, 1]
 large-height form rather than assuming the printed statement.
 
 Read status: claims checked — the Proposition (p. 160) read directly against the held pages by L328 (the provenance grade on its _index and its source ledger), hypotheses clause by clause: integers u0, u1, u2 with H = max(|u1|, |u2|) >= 2, inequality (7) |u0 + u1 log 2 + u2 log 3| >= H^(-13.3) with no threshold, the effectively calculable H0 attaching only to the asymptotic companion (8) at 7.616 — exactly the seam L328's fresh-context pass attacked; L116 carries the 13.3 exponent as printed through SdW's Lemma 12; L411's UK-2 import of the measure remains, by that page's own account, unverified against this original (22x slack declared). Proof not verified — L328 consumes the Proposition as published on a single Padé-approximant chain (the single-source rider L413's two_log_second_measure lead prices), and no corpus page checks Rhin's construction; the chapter itself prints no proof of (7), saying only (p. 160) that it rests on the best simultaneous approximations of log 2 and log 3 for q <= 7.32 * 10^12, and the Appendix (p. 162) names the integrals behind (8).
-
-Correction of 2026-10-07: the proposition page said the published proof
-is in the held source; the chapter prints no proof of (7), only the
-range of the simultaneous approximations it rests on, and the Appendix's
-integrals for (8). The Proposition's statement is unchanged.

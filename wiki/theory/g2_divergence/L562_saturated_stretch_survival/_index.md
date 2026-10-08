@@ -172,8 +172,7 @@ corroboration leg `independent_nuclei.py`, and the commissioner's disposition
 note (subject pin, verdict, grade outcome).  Both programs are legs, not a
 report; the disposition is the commissioner's paraphrase, not the report or a
 grade document, and its sentence that the filing promotes L562 to tier 1
-describes that filing, not present standing (the row read tier 1 as of
-2026-09-18 and was lowered to tier 0 for want of a retained record); and the
+describes that filing, not present standing (the row read tier 1 and was lowered to tier 0 for want of a retained record); and the
 verifier's report itself — its subject block, independence section and parts
 (a)–(e) — is retained nowhere in the tree or its history, nor is any
 countersign.  The grading leg's docstring speaks of
@@ -181,7 +180,7 @@ countersign.  The grading leg's docstring speaks of
 the proof's author, not a grader distinct from author and reviewer as the tier
 law requires.  The text of 2026-07-27 is not in this repository's history; the
 reviewed pages are preserved as plain files under
-`evidence/assets/frozen_subject/`, and on 2026-10-03 the current statement is
+`evidence/assets/frozen_subject/`, and the current statement is
 byte-identical to the frozen statement while `_proof.md` differs from its
 frozen copy only in its path prefix and the separator line below its heading,
 so the subject text a future review would read is the text that was reviewed.

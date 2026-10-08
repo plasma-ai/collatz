@@ -27,9 +27,6 @@ updated: 2026-10-07T22:13:25Z
 **Status: open (structural narrowing of the rank-1 door's injection (b);
 tier 0, author-recorded). It consumes
 [[theory/g1_tower/L610_two_run_hop_ceiling/_index|L610]] and nothing else new.**
-On 2026-10-07 §3's floor was restricted to L610 (5.3)'s range
-`d <= 10^100`, and §1 and §5 were brought to L610's explicit L591
-conditional, L613's scope, L597's narrowed wall and L614's filed verdict.
 
 **What it is.** Not a density law. It is the structural narrowing of
 injection (b) that L610 forces, plus the honest measurement of how far the

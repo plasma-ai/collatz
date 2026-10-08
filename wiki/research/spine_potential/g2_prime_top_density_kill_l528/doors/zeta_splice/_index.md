@@ -22,9 +22,9 @@ updated: 2026-10-07T20:56:12Z
 
 **Status: open.**
 
-On 2026-10-07 the account of the splice's obligations was corrected to
-L363's card: M2 is discharged there and the M1 debt sits on L441's lemma
-package, not on the fence sentence L362, which needs neither.
+The account of the splice's obligations follows L363's card: M2 is
+discharged there and the M1 debt sits on L441's lemma package, not on
+the fence sentence L362, which needs neither.
 
 **The way in.** Independent of the DIV/CARRY decomposition, the
 generating-function line attacks G2' through word combinatorics

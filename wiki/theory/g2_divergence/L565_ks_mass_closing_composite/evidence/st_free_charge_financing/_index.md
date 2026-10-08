@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T11:31:03Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing

@@ -136,7 +136,7 @@ different grades, and neither subsumes the other:
 **The literature interface (primary-source anchors).** All citations are to the
 map T and the counting objects pi_a, pi*_a as defined in the statement; the
 source is the [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|held Krasikov-Lagarias
-preprint, arXiv:math/0205002v1, dated April 30, 2002]] (journal publication:
+preprint, arXiv:math/0205002v1,]] (journal publication:
 Acta Arith. 109 (2003), 237-258). Locations below refer to that preprint;
 the journal edition has not been compared. Theorem 6.1 and the specified
 Table 2 data are claims checked, not proof or feasibility verified. The
@@ -271,10 +271,7 @@ numeric-computation attribution supporting the provenance flag -- that
 failed to refute the claim. No harness keeper was flagged: the audit is
 process, and the filed evidence already covers the arithmetic side
 exhaustively. No record of that review (paths, date, scope, verdict, grade)
-is retained under `evidence/verify/`, so it confers no tier. On 2026-10-07
-the Significance, Stakes and Next items were corrected: they had measured the
-certified in-corpus floor at L104's 27/64 (it is L191's 41/64) and had named a
-published k = 11 feasible point that the paper does not print.
+is retained under `evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 

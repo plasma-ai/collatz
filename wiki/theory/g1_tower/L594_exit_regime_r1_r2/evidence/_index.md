@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:55:00Z
-updated: 2026-10-07T21:39:09Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/g1_tower/L594_exit_regime_r1_r2/evidence

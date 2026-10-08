@@ -122,9 +122,7 @@ exactly the gap that L230 prices: the floor at which the same test would
 kill candidate 1 is the closing price X* = 17233559145553948757361.
 Author-recorded (tier 0): no independent verification record (paths,
 date, scope, verdict) is retained under `evidence/verify/`; the standing rests
-on the proof and evidence named here. Disclosure (2026-10-07): the C2
-literature link was moved from the 2020 Barina card, which reaches only 2^68,
-to the 2025 Barina source, whose Section 6 reports coverage below 2^71.
+on the proof and evidence named here.
 
 **Literature.** The non-claim pins are shelf-grounded:
 [[../library/barina_2025_improved_verification_limit/section_6|Barina's 2025

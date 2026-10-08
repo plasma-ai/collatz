@@ -23,9 +23,9 @@ updated: 2026-10-07T20:58:39Z
 
 ***
 
-**Status: open.** On 2026-10-07 the routing through L567 was corrected:
-L567 was refuted as stated and re-scoped, so this lead no longer reads a
-one-object identity or a payment to L528's center gate from it.
+**Status: open.** L567 was refuted as stated and re-scoped, so this lead
+reads neither a one-object identity nor a payment to L528's center gate
+from it.
 
 **The observation.** This claim reduces H1 to 2-adic coset self-tuning —
 the anchor stream must meet m_k = 3^{-d_k}(1 - 2^{v_k}) mod
@@ -33,7 +33,7 @@ the anchor stream must meet m_k = 3^{-d_k}(1 - 2^{v_k}) mod
 as prose only, the promise that the same coset-coherence object is priced
 from the 3-adic completion elsewhere in the corpus, the two-completion pin
 to be recorded where those results land. Those results are landed rows —
-L561, L557, and L548 stand at tier 0 on their own pages (as of 2026-09-18 they
+L561, L557, and L548 stand at tier 0 on their own pages (they
 read tier 1) — and the pin exists unnamed.
 [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561's clause (e)
 supplies the exact dyadic-triadic carry identity 2^e M_n(k) = 1 + 3^n t

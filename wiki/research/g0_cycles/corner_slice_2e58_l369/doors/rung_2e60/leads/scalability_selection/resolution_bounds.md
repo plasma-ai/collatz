@@ -245,8 +245,7 @@ The universal Scope gloss once closing L620's proof, which read zero
 survival mass as eventual killing of every phase, is not consumed here.
 The whole-statement examination of 2026-09-12 reports it refuted as
 stated, it is not in the repaired four-part statement, and the proof's
-Scope was rewritten on 2026-09-17 to say that neither Haar statement is
-about every phase. The finite-band roadmap needs
+Scope now says that neither Haar statement is about every phase. The finite-band roadmap needs
 exact occupied tails and a certified complement. No complexity law or
 larger corner exclusion follows from the model bounds in this note.
 

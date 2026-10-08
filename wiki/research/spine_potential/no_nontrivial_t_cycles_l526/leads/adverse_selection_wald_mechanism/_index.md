@@ -39,9 +39,9 @@ return-time census path]], filed as a LEAD beside that route --
 deliberately not a route of its own: its chain to the kill is the census
 path's chain, and what is distinct here is the cost mechanism, not a
 mechanism of exclusion. An instrument for the census route.
-Tier-0 throughout. Corrected 2026-10-07: the word-descent cut was
-attributed to L619, which supplies only the budget predicate and
-excludes the descent branch from its statement.
+Tier-0 throughout. The word-descent cut is not L619's: L619 supplies
+only the budget predicate and excludes the descent branch from its
+statement.
 
 The bar this serves, as the routes shelf states it: the whole-window
 kill is a finite computation with a rigorous cost bracket of

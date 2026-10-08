@@ -33,9 +33,7 @@ the bounded legs and exits 0 iff every decisive check is green.
 
 **Status: open (tier 0, author-recorded). The floor statement is a
 conjecture; the fixed-t rung is a candidate proof with an exhaustive
-machine face; nothing is a claim of record.** On 2026-10-07 the printed
-shelf was corrected to read Rozier's `I_0(j, q)` as all integers
-`1 ≤ n ≤ 2^j`, not the odd seeds of the definition below.
+machine face; nothing is a claim of record.**
 
 ## The floor statement (conjecture — the lead)
 

@@ -31,10 +31,8 @@ exact integers, four mutation controls.
 
 Row citations here read the repaired rows; the consumed fragments —
 L577(C)'s inclusive recursion and L577(D), L579(vi)'s exact telescope —
-sit on rows that read tier 1 in the ledger as of 2026-10-07, each on its
-own filed record. On 2026-10-07 the drop rail's line below was corrected:
-the Archimedean cap gives the score drop a linear floor at rate `c`, not
-`ΣD_i ≈ 2ρ`.
+sit on rows that read tier 1 in the ledger each on its
+own filed record.
 
 ## The identity (tier 0, elementary; two standing rows composed)
 

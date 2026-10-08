@@ -104,8 +104,7 @@ upper bounds and a proved recurrence bootstrap.
 These conclusions retain author standing; the inherited L47/L492/L497
 certificates confer no independent verification on them. L47 and L497 read
 tier 1 by the acceptance records under their cards'
-`evidence/verify/refutation_review/` (L497 also read tier 1 as of
-2026-09-18); L492 is author-recorded at tier 0.
+`evidence/verify/refutation_review/` (L497 also read tier 1); L492 is author-recorded at tier 0.
 
 The
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/arithmetic|affine interface]]
@@ -228,11 +227,11 @@ mathematically required despite the genre's independent dead status.
 repaired threshold event and certified probability brackets at tier 0. Two
 examiner reports have read the repaired form without an accepted grade: the
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate/_index|focused L620(B) assessment]]
-as of 2026-09-12T01:20:11Z is refutation-failed for (B) under the stated L2 and
+is refutation-failed for (B) under the stated L2 and
 L369 assumptions and does not examine (A), (C), (D), the Haar law or the
 consumers; the
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/repaired_statement/_index|whole-statement examination]]
-as of 2026-09-12T05:41:45Z is refutation-failed for (A)–(D), refuted-as-stated
+is refutation-failed for (A)–(D), refuted-as-stated
 for the proof page's universal Scope gloss, and unverified for Lemma E's DP
 provenance. A whole-row standing decision still needs their scopes
 reconciled with the card.

@@ -169,8 +169,7 @@ forward from `m_0` and comparing parity words (all rows pass).
 
 The fifth column is the driver's bit-length difference of numerator and
 denominator, which on these rows is the ceiling of the logarithm (the floor
-is one less, e.g. `⌊log₂ 2^{10}(2/3)^9⌋ = ⌊4.735⌋ = 4`); the header read
-`⌊·⌋` until 2026-10-07, when it was corrected, the values unchanged.
+is one less, e.g. `⌊log₂ 2^{10}(2/3)^9⌋ = ⌊4.735⌋ = 4`).
 
 On the words that make (2) tight, the least integer realizer sits at nearly the
 full cylinder scale `2^{N−1}` with `N ≈ 2.5L`, against the `≈ 0.123L` bits (2)

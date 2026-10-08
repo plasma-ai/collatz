@@ -33,8 +33,8 @@ October 4, 2026. Released under the Apache License 2.0 at
 and the release's TeX bundle sits beside it as the
 `.tex/openai_2026_subset_sum_time_2_power_0_49n/` sidecar. The term was read in
 the release's root LICENSE file (Apache License 2.0) on 2026-10-06; the PDF
-prints no license notice; the PDF and the TeX bundle were copied on 2026-10-06
-from the release at that revision.
+prints no license notice; the PDF and the TeX bundle were copied from the
+release at that revision.
 
 ```bibtex
 @misc{OAI:Subset-Sum-in-Time-2-power-0-49n-October-4-2026,
@@ -59,7 +59,7 @@ verified here.
 The held copy has 33 letter-size pages, 530,957 bytes. The statements
 recorded here were read in the PDF's text layer, Theorem 1.1 was confirmed on
 the page image of page 2, and a converter rendering of the page images was
-checked against them on 2026-10-07 (Theorem 1.1, the word-RAM model,
+checked against them (Theorem 1.1, the word-RAM model,
 Proposition 2.4 and the success bound); the reading copy beside the PDF is
 seeded from the TeX source (its record notes two preamble includes the renderer
 could not load) and is not checked here, the PDF being canonical.
@@ -112,7 +112,7 @@ for ordinary Subset Sum" (page 2). The paper mentions no Lean formalization,
 and the release's Lean catalog lists none for it. The release README warns
 that unformalized results "could have issues".
 
-A correction dated 2026-10-07 conditioned the Bears-on note below on the
+A correction conditioned the Bears-on note below on the
 preprint's claim, which an earlier wording had stated as a fact.
 
 ## Bears on

@@ -39,8 +39,8 @@ the held PDF, `manuscript.pdf` in the release, is retained as
 and the release's TeX bundle sits beside it as the
 `.tex/openai_2026_finite_instructions_solenoidal_shear_flows/` sidecar. The term
 was read in the release's root LICENSE file (Apache License 2.0) on 2026-10-06;
-the PDF prints no license notice; the PDF and the TeX bundle were copied on
-2026-10-06 from the release at that revision.
+the PDF prints no license notice; the PDF and the TeX bundle were copied from
+the release at that revision.
 
 ```bibtex
 @misc{OAI:Finite-Instructions-and-Solenoidal-Shear-Flows-September-27-2026,
@@ -65,7 +65,7 @@ Corollary 4.2 (page 12; line 296) were read clause by clause. Their proofs
 were read as exposition and not verified. The paper numbers its results by
 section; the converter's reading copy numbers them consecutively (Theorem 1,
 Lemma 2, Lemma 3, Theorem 4, Corollary 5, Lemma 6, Corollary 7). The labels
-and statements were read on the page images of the held PDF on 2026-10-07;
+and statements were read on the page images of the held PDF;
 locations give the print's page and the reading copy's line.
 
 ## Contents

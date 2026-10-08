@@ -22,11 +22,9 @@ updated: 2026-10-07T19:29:25Z
 
 ***
 
-A.J.E.M. Janssen and J.S.H. van Leeuwaarden, *Spitzer's identity for
-discrete random walks*, manuscript dated 2017-12-06, ten pages. The
-inspected copy is the
-[author-hosted manuscript](https://nuhagphp.univie.ac.at/janssen/data/p230.pdf).
-Held as
+A.J.E.M. Janssen and J.S.H. van Leeuwaarden, *Spitzer's identity for discrete
+random walks*, manuscript, ten pages. The inspected copy is the [author-hosted
+manuscript](https://nuhagphp.univie.ac.at/janssen/data/p230.pdf). Held as
 [janssen_van_leeuwaarden_2017_spitzer_identity.pdf](janssen_van_leeuwaarden_2017_spitzer_identity.pdf):
 116,447 bytes. The manuscript prints no notice, and no publisher page applies to
 it; the term is unstated.
@@ -35,8 +33,7 @@ it; the term is unstated.
 on printed page 2 and Proposition 2, equation (1.4), on page 3 were compared
 with page images. The proof was read, but is not recorded as verified.
 The [Proposition 2 account](proposition_2.md) records the applicable scope
-and a sign defect in the displayed proof, which Proposition 4's (2.5) shares;
-the (2.5) defect was added to that account on 2026-10-07.
+and a sign defect in the displayed proof, which Proposition 4's (2.5) shares.
 
 The
 [[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival argument]]

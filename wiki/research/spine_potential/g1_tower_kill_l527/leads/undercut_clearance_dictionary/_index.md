@@ -36,11 +36,11 @@ print.
 **Status: open (tier 0, author-recorded throughout). No tier is asserted.
 Blocks (A), (B), (D) are exact identities or reformulations given the
 stated hypotheses; (C) consumes divergence exactly once, through L683;
-the pd-block chain dictionary carries a verifier-filed, ungraded refuted-as-stated record under evidence/verify/ (clauses (i)-(v) survived; the tally and clause (D) repairs are owed).** On 2026-10-07 clause (D)'s
-SIGN TRAP paragraph withdrew its claim that `δ_13` is tight at
+the pd-block chain dictionary carries a verifier-filed, ungraded refuted-as-stated record under evidence/verify/ (clauses (i)-(v) survived; the tally and clause (D) repairs are owed).** Clause (D)'s
+SIGN TRAP paragraph makes no tightness claim for `δ_13` at
 `x_{r_t} = 13, J_t = 1`, a tuple that record found impossible on the
-`Q_t > 0` terrain; the `δ_13` bound itself is
-unchanged, and the mutation-tally repair to the evidence remains owed.
+`Q_t > 0` terrain; the `δ_13` bound itself stands, and the
+mutation-tally repair to the evidence remains owed.
 
 ## The statement (tier 0, author-recorded)
 
@@ -267,8 +267,7 @@ the fence and the eventually-always quantifier verbatim.
   independent verification pass, and each used clause is additionally
   re-derived from the run law inside the proof, so the tier-0 exposure
   is nominal.
-- L578 (tier 0; as of 2026-09-18T00:26:09Z it read tier 1), L579 (tier
-  1; as of 2026-09-18T05:42:56Z it read tier 0): their cards' earlier
+- L578 (tier 0), L579 (tier 1): their cards' earlier
   independent verification pass returned refuted-as-stated on
   evidence/card-surface defects, with the underlying mathematics
   surviving its route; no report or grade of a review of the repaired

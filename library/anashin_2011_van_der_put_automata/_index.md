@@ -75,7 +75,7 @@ A1' converse door, live Nerode classes against binding-endpoint atoms]]. (A
 circulating citation of this title
 under arXiv id 1108.4222 is wrong; 1112.5089 is the correct id.)
 
-The following preserves the historical author-reading account as of 2026-09-11;
+The following preserves the historical author-reading account;
 the independent fresh-context review record below has a separate, broader
 permitted-page contextual read set.
 

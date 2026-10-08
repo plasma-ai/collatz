@@ -88,7 +88,7 @@ comparison beyond q_217]].
 are pure integer and rest on L376, not on the depth law's constants,
 so they do not move.
 
-**Release-manuscript note (2026-10-06).** An unrefereed OpenAI release
+**Release-manuscript note.** An unrefereed OpenAI release
 preprint,
 [[../library/openai_2026_irrationality_exponent_of_pi_is_2/_index|the
 card for "The irrationality exponent of pi is 2" (claims checked, proof

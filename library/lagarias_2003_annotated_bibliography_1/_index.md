@@ -25,8 +25,7 @@ updated: 2026-10-07T19:32:29Z
 
 The held file is arXiv's PDF of version 13, whose first page carries the
 stamp "arXiv:math/0309224v13 [math.NT] 11 Jan 2011", fetched from
-`https://arxiv.org/pdf/math/0309224v13`; the copy's retrieval date was not
-recorded. That URL served the identical bytes on 2026-09-23 (UTC). Held as
+`https://arxiv.org/pdf/math/0309224v13`. Held as
 [lagarias_2003_annotated_bibliography_1.pdf](lagarias_2003_annotated_bibliography_1.pdf):
 590,093 bytes. The file prints no usage notice; the arXiv record states arXiv's
 nonexclusive distribution license (nonexclusive-distrib/1.0), and no broader

@@ -131,8 +131,7 @@ Lemma-M break at depths and levels beyond the machine-checked range --
 is preserved as a walled door: the induction is uniform in k and j, and
 the degenerate control shows the (Nd) hypothesis is exactly where the
 theorem would break if it could. The whole statement survived an
-independent fresh-context refutation-charge review as of 2026-09-18
-(reviewer: fresh-context session, Claude Fable 5.1; verdict
+independent fresh-context refutation-charge review(reviewer: fresh-context session, Claude Fable 5.1; verdict
 **refutation-failed**), graded **PASS** by a separately spawned
 fresh-context grader (Claude Fable 5.1), distinct from author and
 reviewer; the record is retained under
@@ -173,10 +172,10 @@ scope paragraph (card body, not the statement field) and the consistency
 remark closing [_proof.md](_proof.md) (marked not needed for the proof)
 -- and by nothing else: since that date this folder has changed only in
 those two edits, this card's `tier:` line, `updated:` stamp, Standing
-and Roadmap, the 2026-10-07 correction of this card's separating-datum
+and Roadmap, the correction of this card's separating-datum
 paragraph (unreviewed card body: the N^(1/2) slack is consumed by L34's
 ghost ray, not by L49's members, and L35's rigidity proof uses (WD) and
-integrality, not the tight Ax3), the 2026-10-07 correction of its How to
+integrality, not the tight Ax3), the correction of its How to
 verify gloss of the degenerate control (unreviewed card body: the (Nd)
 images collide mod 4, not the offsets 1 and 3; the same wording in
 `evidence/main.py` is a reviewed byte and stands), the `updated:` stamp
@@ -201,7 +200,7 @@ stale mark in the live ledger at this filing; if L32 later falls to tier
 0 for want of a retained record this acceptance stays in force and this
 card discloses L32's live standing; if L32 is refuted or its proof
 fails, L33 becomes stale. An earlier review described on this card
-through 2026-09-18 (the statement audited clause by clause against the
+(the statement audited clause by clause against the
 row of record, every proof step re-derived, the evidence
 mutation-tested, and four original attacks: exhaustive T_minus orbit
 classification to 10^6 with stray-cycle detection, Lemma M at mixed j =

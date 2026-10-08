@@ -36,9 +36,6 @@ rules. Stdlib only; every verdict printed.
 WINDOW-FLOOR's own row belongs to L683's dossier, and this lead consumes
 the dossier instantiation without minting it. Not a kill: the
 `c = 2` flagship survives and no kill sentence appears anywhere below.**
-On 2026-10-07 the Evidence section's description of the second check was
-corrected to the author-side standing its appendix records, and the
-owed-source paragraph was brought to the held Garcia–Tal print.
 
 ## The statement
 
@@ -89,12 +86,9 @@ or the finite even-step bank. Those are the items L647 files inside its
 HYPOTHESES BANK as *tier-0 compositions*, and the earlier strip composition
 rested on them. Replacing them with MASTER moves the joint from those bank
 compositions, which have no ledger row of their own, onto proved ledger rows
-(L10(a′), L115(i)). Both read tier 1 until 2026-09-17, when they were lowered;
-L10 reads tier 1 in the live ledger by the acceptance record under its card's
-`evidence/verify/refutation_review/` (behind L9, promoted first)
-and L115 by the acceptance record under its card's
-`evidence/verify/refutation_review_3/` (behind L47, L497 and L498,
-promoted first).
+(L10(a′), L115(i)). L10 reads tier 1 by the acceptance record under its
+card's `evidence/verify/refutation_review/` (behind L9, promoted first);
+L115 reads tier 0.
 
 ## The derivation
 

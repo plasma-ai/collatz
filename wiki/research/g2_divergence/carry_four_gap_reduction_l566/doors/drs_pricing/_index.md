@@ -19,9 +19,8 @@ updated: 2026-10-07T22:33:40Z
 
 ***
 
-**Status: open.** On 2026-10-07 this page was corrected: L566, re-scoped
-to a conditional template, counts no gaps, so landing the pincer no longer
-reads as making the reduction three-gap.
+**Status: open.** L566 is a conditional template and counts no gaps, so
+landing the pincer does not make the reduction three-gap.
 
 **The gap.** The SAT branch's occupancy theorem (quoted in the open part of
 [[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]],

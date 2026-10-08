@@ -115,10 +115,7 @@ date, scope, verdict) is retained under `evidence/verify/`; the standing
 rests on the proof and evidence named here. Disclosure (2026-10-07): the
 statement's gloss "No statement consumes SdW Lemma 7" was corrected to
 "No statement directly invokes SdW Lemma 7", with C7 named as proved
-through Lemma 16 (SdW v1.44, p. 13), whose proof uses Lemma 7; the C2
-literature link was moved from the 2020 Barina card, which reaches only
-2^68, to the 2025 Barina source, whose Section 6 reports coverage below
-2^71.
+through Lemma 16 (SdW v1.44, p. 13), whose proof uses Lemma 7.
 
 **Literature.** The two non-claim pins are shelf-grounded:
 [[../library/barina_2025_improved_verification_limit/section_6|Barina's 2025

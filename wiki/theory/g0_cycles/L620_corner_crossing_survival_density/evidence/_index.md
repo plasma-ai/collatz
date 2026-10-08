@@ -39,5 +39,5 @@ in-tree cross-implementation check.
 `assets/frozen_subject/` retains the nine files of the
 repaired-statement examination's subject as they stood on 2026-09-12, at
 their repository paths (the pages with a `.txt` suffix, so that they are not
-read as live wiki pages), taken from the history on 2026-10-03 while it held
-those bytes; `verify/repaired_statement/main.py` reads them from this copy.
+read as live wiki pages), taken from the history while it held those
+bytes; `verify/repaired_statement/main.py` reads them from this copy.

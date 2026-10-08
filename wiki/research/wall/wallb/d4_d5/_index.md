@@ -179,6 +179,4 @@ order and positivity structure of the values survives as sign data. Those
 verdicts stand on the warrants the theory index records: L204 and L249 are
 refuted as stated, L571 carries s4/s4b, the open shell L572 succeeds L204, and
 L302 and L303 carry stale marks. Door 5 ran the pair-protocol terrain program to
-the flip-atom face obituary. On 2026-10-07 the door-4 list was corrected to name
-the affine collapse, not the door-5 Wieferich collapse, and the order and
-positivity conclusion was scoped to door 4.
+the flip-atom face obituary.

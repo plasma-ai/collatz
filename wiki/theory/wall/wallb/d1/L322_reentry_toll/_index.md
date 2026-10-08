@@ -270,8 +270,8 @@ date, scope, verdict, independence section) and no grade by a
 separate grader is retained, and the page was repaired after the
 described pass, so the description confers no tier. The consumed
 premises L307, L298, L260 and L261 all read tier 0 in the live
-ledger (L261 read tier 2 on its own assertion until its lowering on
-2026-09-17). On 2026-10-07 the statement's anchor-family clause was
+ledger (L261 read tier 2 on its own assertion until it was lowered).
+On 2026-10-07 the statement's anchor-family clause was
 corrected from every climb point x_j (j <= t/2) to the same at t >= 3,
 with the matching hypothesis in the proof's S5 data legs: j <= t/2
 gives t - j >= 2 only from t = 3, and the +7 pin fails at t = 0, 1, 2

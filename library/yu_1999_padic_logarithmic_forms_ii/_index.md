@@ -32,7 +32,7 @@ Arithmetica **89** (1999), no. 4, 337–378. DOI
 first page prints the running head "ACTA ARITHMETICA LXXXIX.4 (1999)" and
 the author's affiliation (Hong Kong). The held file is the journal's PDF in
 the Polish digital mathematics library,
-`https://matwbn.icm.edu.pl/ksiazki/aa/aa89/aa8944.pdf`, fetched 2026-09-21;
+`https://matwbn.icm.edu.pl/ksiazki/aa/aa89/aa8944.pdf`;
 the publisher's article page for the DOI offers the article as an open-access
 download under a CC-BY license, no version named (read 2026-10-02). It has 42
 PDF pages carrying the printed pages 337–378, with a text layer (a dvipdfm

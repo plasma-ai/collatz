@@ -27,23 +27,20 @@ updated: 2026-10-07T19:26:50Z
 
 ## Source and access
 
-Y. Dupain and Vera T. Sós, *On the one-sided boundedness of
-discrepancy-function of the sequence {nα}*, Acta Arithmetica **37**
-(1980), 363–374. DOI
-[10.4064/aa-37-1-363-374](https://doi.org/10.4064/aa-37-1-363-374). The
-running head reads "ACTA ARITHMETICA XXXVII (1980)"; the authors are
-given as Y. Dupain (Bordeaux) and Vera T. Sós (Budapest), with the
-addresses Université de Bordeaux I, Talence, and Eötvös Loránd
-University, Department of Analysis I, Budapest, on the last page, which
-records "Received on 15. 2. 1978". The held file is the scan in the
-Polish digital mathematics library,
-`https://matwbn.icm.edu.pl/ksiazki/aa/aa37/aa37133.pdf`, fetched
-2026-09-22. It has 7 landscape PDF pages: PDF page 1 carries page 363
-alone, PDF pages 2–6 carry pages 364–373 two to a page, and PDF page 7
-carries page 374 beside page 375, the first page of the following
-article, so the article is complete. The scan is image-only: no page has
-a text layer, so everything must be read on the page images; no page prints a
-copyright, usage or license notice. Held as
+Y. Dupain and Vera T. Sós, *On the one-sided boundedness of discrepancy-function
+of the sequence {nα}*, Acta Arithmetica **37** (1980), 363–374. DOI
+[10.4064/aa-37-1-363-374](https://doi.org/10.4064/aa-37-1-363-374). The running
+head reads "ACTA ARITHMETICA XXXVII (1980)"; the authors are given as Y. Dupain
+(Bordeaux) and Vera T. Sós (Budapest), with the addresses Université de Bordeaux
+I, Talence, and Eötvös Loránd University, Department of Analysis I, Budapest, on
+the last page, which records "Received on 15. 2. 1978". The held file is the
+scan in the Polish digital mathematics library,
+`https://matwbn.icm.edu.pl/ksiazki/aa/aa37/aa37133.pdf`. It has 7 landscape PDF
+pages: PDF page 1 carries page 363 alone, PDF pages 2–6 carry pages 364–373 two
+to a page, and PDF page 7 carries page 374 beside page 375, the first page of
+the following article, so the article is complete. The scan is image-only: no
+page has a text layer, so everything must be read on the page images; no page
+prints a copyright, usage or license notice. Held as
 [dupain_sos_1980_one_sided_discrepancy_boundedness.pdf](dupain_sos_1980_one_sided_discrepancy_boundedness.pdf):
 403,007 bytes. IMPAN's article page, read on 2026-10-02, offers the PDF "Free
 download under CC-BY license", no version named

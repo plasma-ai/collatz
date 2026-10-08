@@ -33,9 +33,6 @@ PROBE_OK / ORBIT_AUDIT_OK.
 
 **Status: open.** Tier-0 throughout; a designed lead — it names missing
 mathematics in the anatomy contract's form, never asserts it exists.
-Corrected 2026-10-07: the twin census reads ten minimal lifts and one
-decomposable lift, as `evidence/assets/census.json` records, not nine
-and two.
 
 ## What must exist
 

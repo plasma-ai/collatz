@@ -216,10 +216,10 @@ proof's BAR-entailment passage (`_proof.md` Section 3, paragraph (a),
 the word-eating ledger): its claim that every committed ledger cost is
 priced exactly by L204 is load-bearing for the filed terminal verdict.
 L204 stood at tier 0 at verdict filing and has since been refuted as
-stated at its clause (i) compound EVEN3X1 price. On 2026-10-07 a further
-defect was noted in the same paragraph (a) and left in the frozen text: its
-parenthetical "the word<->class bijection is the same for all six (q, c)" is
-false, since the six maps are per-family bijections that are pairwise distinct
+stated at its clause (i) compound EVEN3X1 price. The same paragraph (a)
+has a further defect, left in the frozen text: its parenthetical "the
+word<->class bijection is the same for all six (q, c)" is false, since
+the six maps are per-family bijections that are pairwise distinct
 (valuation 1 is the class 3 mod 4 under (3, +1) and 1 mod 4 under (3, -1)), as
 L560's refutation records; the count-level claims (cell counts 2^(N-A-1),
 identical censuses) are unaffected.

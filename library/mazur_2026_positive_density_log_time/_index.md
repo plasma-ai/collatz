@@ -66,7 +66,7 @@ that the paper has hosting permission with no general open-content license
 read 2026-10-02), so every other right is reserved; the Apache-2.0 term there
 covers the Lean source only, which this card does not hold. The version 2 bytes
 that were read are not held; the extracted statements below were re-read against
-version 2.1 on 2026-09-22 (the "Version 2.1 read" paragraph below). The
+version 2.1 (the "Version 2.1 read" paragraph below). The
 accompanying [formalization
 page](https://www.proofatlas.ai/formalizations/positive-density-log-time-collatz/)
 and [version 2 artifact
@@ -95,7 +95,7 @@ ordinary map. Its tier belongs to that adaptation; the library's read status
 does not become an independent proof verification merely because Lean code is
 available.
 
-**Version 2.1 read (2026-09-22).** The held version 2.1 file was read in full
+**Version 2.1 read.** The held version 2.1 file was read in full
 against every statement this card, its result pages, the native
 [[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715 claim]]
 and its fidelity record attribute to version 2; the statement-by-statement

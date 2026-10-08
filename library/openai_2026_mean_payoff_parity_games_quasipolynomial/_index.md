@@ -32,8 +32,8 @@ held PDF, `mean-payoff-parity.pdf` in the release, is retained as
 and the release's TeX bundle sits beside it as the
 `.tex/openai_2026_mean_payoff_parity_games_quasipolynomial/` sidecar. The term
 was read in the release's root LICENSE file (Apache License 2.0) on 2026-10-06;
-the PDF prints no license notice; the PDF and the TeX bundle were copied on
-2026-10-06 from the release at that revision.
+the PDF prints no license notice; the PDF and the TeX bundle were copied from
+the release at that revision.
 
 ```bibtex
 @misc{OAI:Mean-payoff-parity-games-in-quasipolynomial-time-October-5-2026,

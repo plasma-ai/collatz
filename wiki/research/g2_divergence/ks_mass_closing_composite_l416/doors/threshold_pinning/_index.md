@@ -20,9 +20,7 @@ updated: 2026-10-07T21:08:05Z
 
 ***
 
-**Status: open.** On 2026-10-07 this page was corrected: it had called
-the gap bookkeeping only and did not record the exact-function gap of
-L565's defect record, which L416's statement shares.
+**Status: open.**
 
 **The gap.** The wedge kill's "all j >= 2311" threshold has
 bookkeeping variants (2169 / 2209 / 2311) in the source record, and

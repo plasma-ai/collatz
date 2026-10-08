@@ -103,11 +103,9 @@ kills ([[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed
 are candidate-proof (tier 0) seed-irrationality instances on schedule
 slices of exactly this Cantor set — first entries for the census step of
 the three-step program posed here. The census itself remains to be
-carried out. On 2026-10-07 the band-return floor law and the two
-family kills, formerly cited here as law, audited and proved, were
-brought to their recorded candidate, tier-0 standing.
+carried out.
 
-**2026-10-06, method note.**
+**Method note.**
 [[../library/openai_2026_entropy_rate_dimension_formula_self_similar_measures/_index|The
 2026 release preprint on the entropy-rate dimension formula]] (an
 unrefereed manuscript; claims checked, proofs not verified) claims

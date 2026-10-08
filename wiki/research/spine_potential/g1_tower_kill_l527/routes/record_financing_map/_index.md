@@ -25,10 +25,9 @@ updated: 2026-10-07T20:37:44Z
 Minted as L593 (entry 3, the first-attainer financing law) — see
 wiki/theory/g1_tower/L593_first_attainer_financing_law/.
 
-**Status: open.** On 2026-10-07 entry 2's warrant was moved from the
-open route page to L577, the tier-1 row that holds the equivalence, and
-the entry-3 verdict's pass record was brought into line with L593's card
-(same-chain passes, an outside pass, tier 0).
+**Status: open.** Entry 2's warrant is L577, the tier-1 row that holds
+the equivalence, and the entry-3 verdict's pass record follows L593's
+card (same-chain passes, an outside pass, tier 0).
 
 **Form: map-lead.** A numbered path from held rows to the L527 kill, gaps
 named with owners. Held tiers are read from [[lemmas|the claim ledger]] at

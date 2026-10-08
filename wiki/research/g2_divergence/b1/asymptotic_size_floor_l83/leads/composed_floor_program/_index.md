@@ -27,9 +27,6 @@ updated: 2026-10-07T22:29:16Z
 that each stand on their own card; the load-bearing quotes are read
 off the live corpus pages and the held sources, the literature
 values are tier-0 context, and nothing here asserts standing.
-Corrected 2026-10-07: link 1's bar (L191's 41/64, not L104's
-27/64), link 2's rung depth and L104 locator, link 3's Theorem 1.2
-caveats, and link 4's premise wording.
 
 **Where it points.** Four links raise the certified bad-set floor
 past the in-house fence AND extend the effective floor's coverage

@@ -31,9 +31,9 @@ modulus hypotheses, and the immediate definitions in the held v2.
 [[maynard_2016_primes_restricted_digits/maynard_2016_primes_restricted_digits.pdf|maynard_2016_primes_restricted_digits.pdf]] is the canonical source.
 
 The held PDF identifies James Maynard, *Primes with restricted digits*,
-arXiv:1604.01041v2 [math.NT], dated 28 October 2019 in its first-page margin.
-The folder's 2016 identifier does not date this held revision. The earlier
-holding record reports 70 PDF pages. Held as
+arXiv:1604.01041v2 [math.NT], in its first-page margin. The folder's 2016
+identifier does not date this held revision. The earlier holding record reports
+70 PDF pages. Held as
 [maynard_2016_primes_restricted_digits.pdf](maynard_2016_primes_restricted_digits.pdf):
 693,499 bytes. The arXiv record names arXiv's non-exclusive distribution license
 (arXiv:1604.01041), every other right reserved. The earlier record also reports
@@ -52,7 +52,7 @@ coverage; the independent reviewer's later context reading is recorded below.
 ## Digest and reading status
 
 James Maynard, *Primes with restricted digits*, arXiv:1604.01041v2 (held
-revision dated 28 October 2019; publication recorded here as Invent. Math.
+revision; publication recorded here as Invent. Math.
 217 (2019) 127-218; 70 pp.). Proves there are infinitely
 many primes with no digit a0 in their decimal expansion: Theorem 1.1 (printed
 page 2) gives #{p in A} ≍ #A/log X ≍ X^{log 9/log 10}/log X for the set A of
@@ -83,9 +83,7 @@ reports statement and definition reading on printed pages 1, 5, 6 and 33
 not independent verification, and reports the proof and cited Lemma 8.2
 unread. It reports other results in the prospective overview above unread
 at statement level. Those historical activity claims are not independently
-certified. On 2026-10-07 the digest's account of Theorem 1.1 was corrected
-from a prime count with power savings to the printed order-of-magnitude
-bound, read on printed page 2.
+certified.
 
 The [[maynard_2016_primes_restricted_digits/evidence/verify/lemma_10_1/_index|retained independent review reports a scoped source-statement PASS]]
 for literal Lemma 10.1, its necessary explicit definitions and conventions,

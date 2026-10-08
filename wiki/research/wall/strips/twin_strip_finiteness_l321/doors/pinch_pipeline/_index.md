@@ -100,7 +100,5 @@ still costs is therefore a verified grade for L583; the M1
 verification leg of the canonical-core composed closure
 ([[research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pair_debt/_index|L363's
 m1_general_pair_debt door]]) is the debt of the earlier composed
-route. On 2026-10-07 this paragraph was corrected: it had priced the
-all-scale statement as the open (R-a) plus (R-b) residue plus M1.
-Navigation only: nothing here moves this door's walled status or any
+route. Navigation only: nothing here moves this door's walled status or any
 endpoint's standing.

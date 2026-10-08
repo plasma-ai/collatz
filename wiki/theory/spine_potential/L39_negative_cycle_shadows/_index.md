@@ -127,12 +127,12 @@ claim stands as author-recorded until a record is filed under
 `evidence/verify/`. [_proof.md](_proof.md) states the depth ledger per
 phase (max_j (s_j + t_j + 1)), with tightness at d_L - 1 exactly at
 max-t-closing phases. No Lean declaration for this claim exists in this
-tree, and no tier is asserted on kernel grounds. On 2026-10-07 the
-statement's growth clause was corrected from an exact ratio (9/8)^alpha
+tree, and no tier is asserted on kernel grounds. The statement's growth
+clause has since been corrected from an exact ratio (9/8)^alpha
 resp. (2187/2048)^alpha per period to a factor greater than
 (9/8)^{alpha L} resp. (2187/2048)^{alpha L} over L periods, the strict
-lower bound that [_proof.md](_proof.md) theorem (iii) proves. On
-2026-10-07 the proof's theorem was restricted from every odd integer
+lower bound that [_proof.md](_proof.md) theorem (iii) proves, and the
+proof's theorem has been restricted from every odd integer
 n = x (mod 2^{d_L}) to every positive one: (iii) fails at n = x itself
 (ratio 1) and at negative n, where rho > 0 puts the ratio below
 (3^p/2^sigma)^L, and Phi is defined on positive integers.

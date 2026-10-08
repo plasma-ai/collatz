@@ -39,7 +39,7 @@ Introduction" and a grant footnote; the last page (92) prints the
 references [14]–[26], the author's address at the Hong Kong University
 of Science and Technology and "Eingegangen 9. Januar 1997, in
 revidierter Fassung 5. November 1997". The held file is the publisher's
-PDF, De Gruyter's per-article download, fetched 2026-09-22 through
+PDF, De Gruyter's per-article download, fetched through
 `https://doi.org/10.1515/crll.1998.090` (the paper is not open access;
 the file prints no license notice, and this card claims no
 redistribution right). It has 64 PDF pages carrying the printed pages

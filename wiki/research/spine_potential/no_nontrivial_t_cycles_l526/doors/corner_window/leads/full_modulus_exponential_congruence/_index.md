@@ -106,9 +106,9 @@ unconditional_corner_m_floor lead]], which kills every \(m\le91\) at the
 cell with no complement machinery and stops at exactly \(m=92\) for the
 measured reason recorded on the door's fourth amendment. It excludes no live
 window minimum and lowers no finishing cost: a lead-level conditional
-theorem, not a reduction of the door's demand. On 2026-10-07 the
-valuation-cap parenthetical above was restated from largest start to
-largest valuation, the repair shape the
+theorem, not a reduction of the door's demand. Since the verification pass,
+the valuation-cap parenthetical above has been restated from largest start
+to largest valuation, the repair shape the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/verification_record|verification
 record]] names (\(X^*+1>3\cdot2^{72}\) is an even start of valuation one).
 

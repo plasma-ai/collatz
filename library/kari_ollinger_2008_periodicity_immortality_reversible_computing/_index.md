@@ -50,22 +50,21 @@ forwards and backwards. Page 9, full proof page 19; read, not verified.
 
 Jarkko Kari and Nicolas Ollinger, *Periodicity and immortality in reversible
 computing*, in Mathematical Foundations of Computer Science 2008 (MFCS 2008),
-Lecture Notes in Computer Science 5162, Springer, 2008, 419–430. The held
-copy is the authors' preprint deposited in HAL as
-[hal-00270815](https://hal.science/hal-00270815v1) (version 1, submitted
-7 April 2008, the deposit's file `mfcs.pdf`), retrieved from the record on
-2026-10-07 and held as
+Lecture Notes in Computer Science 5162, Springer, 2008, 419–430. The held copy
+is the authors' preprint deposited in HAL as
+[hal-00270815](https://hal.science/hal-00270815v1) (version 1, submitted 7 April
+2008, the deposit's file `mfcs.pdf`), retrieved from the record and held as
 [kari_ollinger_2008_periodicity_immortality_reversible_computing.pdf](kari_ollinger_2008_periodicity_immortality_reversible_computing.pdf).
 It has 28 PDF pages: the HAL cover sheet, then the paper's pages 1–27 (paper
 page n is PDF page n + 1). Pages 1–12 are the paper as submitted to the
-conference (abstract, introduction, three sections, references); page 13
-opens Appendix A, "Full Proofs", written for the referees, with the full
-proofs of Theorems 1, 4, 7, 8 and 12 (pages 14–21); page 22 is blank, and
-Appendix B (pages 23–27) documents the authors' Gnirut toolkit for
-programming reversible Turing machines. The LNCS chapter is the twelve-page
-version; its numbering was not checked against the preprint, and every
-label and page below is the preprint's. The text layer is good and was used
-to locate statements, which were then read on the page images.
+conference (abstract, introduction, three sections, references); page 13 opens
+Appendix A, "Full Proofs", written for the referees, with the full proofs of
+Theorems 1, 4, 7, 8 and 12 (pages 14–21); page 22 is blank, and Appendix B
+(pages 23–27) documents the authors' Gnirut toolkit for programming reversible
+Turing machines. The LNCS chapter is the twelve-page version; its numbering was
+not checked against the preprint, and every label and page below is the
+preprint's. The text layer is good and was used to locate statements, which were
+then read on the page images.
 
 Terms. The cover sheet prints HAL's standard deposit statement and the
 "Autorisation HAL" badge captioned "HAL Authorization", and no license line;
@@ -160,9 +159,9 @@ undecidable.
 
 **Read status: claims checked; proofs not verified.** The statements of Theorems
 1–12, Lemmas 1–5, Corollary 1, Conjectures 1–2 and Example 1 were read clause by
-clause on the page images on 2026-10-07; the proof sketches of Theorems 1, 3, 6,
-7, 8 and 12 and the appendix proofs of Theorems 1, 4 and 8 were read as
-exposition and are not verified; Morita's conversion of counter machines and
+clause on the page images; the proof sketches of Theorems 1, 3, 6, 7, 8 and 12
+and the appendix proofs of Theorems 1, 4 and 8 were read as exposition and are
+not verified; Morita's conversion of counter machines and
 Hooper's theorem, cited by the main-text sketches of Theorems 1, 3 and 6 (the
 appendix proof of Theorem 1 rests on Minsky's halting result and Morita's
 conversion instead), are not held; Appendix B was not read beyond its purpose.

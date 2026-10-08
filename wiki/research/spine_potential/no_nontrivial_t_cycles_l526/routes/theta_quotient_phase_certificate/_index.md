@@ -36,10 +36,6 @@ angles (inhomogeneous geometry of numbers; sparse membership mod N)
 arrived at the same object without sight of each other. The
 obstruction and reopen condition are stated in the closure section
 below; the probe record and the mechanism prose stand as delivered.
-Corrected 2026-10-07: the toy-scale bullets are attributed to the
-N = 101, 431, 1967 wall models and the twin rather than to the 46-dim
-exemplar, and the mechanism's single quotient is named F_s, which the
-certificate aggregate Q sums.
 
 ## Closure: why the quotient cannot beat emptiness
 

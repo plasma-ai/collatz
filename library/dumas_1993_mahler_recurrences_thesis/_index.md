@@ -24,14 +24,14 @@ updated: 2026-10-07T11:45:49Z
 ## Source and access
 
 Philippe Dumas, *Récurrences mahlériennes, suites automatiques, études
-asymptotiques*, thèse, Université Bordeaux I, defended 2 September 1993
-(numéro d'ordre 952), written at INRIA Rocquencourt, Projet Algorithmes. The
-held file is the author-posted third edition of 2017
+asymptotiques*, thèse, Université Bordeaux I, defended 2 September 1993 (numéro
+d'ordre 952), written at INRIA Rocquencourt, Projet Algorithmes. The held file
+is the author-posted third edition of 2017
 (`https://specfun.inria.fr/dumas/Publications/Dumas93.pdf`, listed on the
-[author's publications page](https://specfun.inria.fr/dumas/Publications/index.html)):
-234 PDF pages, pdfTeX dated 22 June 2017, title page printing "Troisième
-édition 2017". No redistribution license is printed in the file or inferred;
-the term is unstated. Held as
+[author's publications
+page](https://specfun.inria.fr/dumas/Publications/index.html)): 234 PDF pages,
+pdfTeX, title page printing "Troisième édition 2017". No redistribution license
+is printed in the file or inferred; the term is unstated. Held as
 [dumas_1993_mahler_recurrences_thesis.pdf](dumas_1993_mahler_recurrences_thesis.pdf):
 3,214,024 bytes.
 

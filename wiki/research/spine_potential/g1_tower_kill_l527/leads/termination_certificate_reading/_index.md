@@ -42,8 +42,7 @@ supplies nothing until restricted. The paper is carded at
 with the termination equivalence transcribed as
 [[../library/yolcu_aaronson_heule_2021_automated_collatz/theorem_3_17|Theorem 3.17]]
 (arXiv v3 numbering; CADE Theorem 3), claims checked against the arXiv
-v3 and CADE copies, proof not verified. The title above was corrected
-on 2026-10-07 to the printed title of both versions.
+v3 and CADE copies, proof not verified.
 
 ## The demand-bar reading (why it matters for L527)
 
@@ -66,10 +65,7 @@ termination) outside that ledger. The exclusion is carded as
 checked, proof not verified). As printed, the exclusion covers
 natural matrix interpretations (not arctic ones) for Z and its
 reversal only, and the authors leave nonexistence for their mixed-base
-system T open; on 2026-10-07 this paragraph's earlier reading of it as
-an exclusion "for the Collatz system" was narrowed to that scope, and
-its clause labels, which had (i) and (ii) swapped against the door's
-bar, were corrected.
+system T open.
 
 ## The bridge obligation (cost stated, standing)
 

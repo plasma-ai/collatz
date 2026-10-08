@@ -36,7 +36,7 @@ status: open
 depends_on:
   - L1
 created: 2026-07-24T12:25:00Z
-updated: 2026-10-07T20:45:47Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/g0_cycles/L411_theorem_tp_christoffel_exclusion
@@ -67,7 +67,7 @@ uniform statement, every two-block Christoffel concatenation u^m v^n
 (all rotations, both signs) from integer cyclehood -- so any new
 cycle word would have to be word-combinatorially FAR from the
 balanced/Christoffel family, not a perturbation of it. TP is open:
-no proof is recorded, and the review as of 2026-09-18 (Standing) could
+no proof is recorded, and the review(Standing) could
 neither prove nor disprove it beyond the pairs involving a trivial
 word. The known cycles are outside the family by their words, not by
 the |D| = 1 fence: every two-Christoffel-block factorization of the
@@ -145,7 +145,7 @@ p <= 120, q <= 80), with rerun lines and exit codes on the record
 page.
 
 **Standing.** Open (conjecture): proof absent, statement unresolved,
-not disproved. As of 2026-09-18 the statement was
+not disproved. The statement was
 **refuted-as-stated** by an independent fresh-context
 refutation-charge whole-claim review (reviewer: fresh-context
 session, Claude Fable 5.1; `report.md`), graded **PASS** with no
@@ -159,7 +159,7 @@ proof anywhere in the subject and only base-case finite coverage
 consequence sentence 'the known cycles escape exactly through the
 |D| = 1 Catalan fence' is false by the exact witness of the
 eleven-element T_{-1} cycle through 17 (finding 2)." The claim
-folder as of 2026-09-18 held no proof page and no proof-material
+folder held no proof page and no proof-material
 page; the only evidence was the finite grid (p <= 21, q <= 13,
 m, n <= 4), while the statement quantifies over infinitely many
 pairs and all m, n >= 1. Of the inequality TP itself the record
@@ -197,10 +197,9 @@ open, this card is author-recorded with no tier, the grid is
 described as base-case coverage, and the refuted clause is removed
 from the statement field -- the one statement edit (Statement
 notes), which makes the current statement a new frozen text this
-record does not warrant at any tier. The grade's other repair items
-stood on the Roadmap with the reviewed text in place until
-2026-10-07. On 2026-10-07 the statement field was corrected against
-the grade's condition 1 and the report's findings 1, 3, 6, 7 and 8
+record does not warrant at any tier. On 2026-10-07 the statement
+field was corrected against the grade's condition 1 and the report's
+findings 1, 3, 6, 7 and 8
 (`evidence/verify/refutation_review/report.md`, Findings): the label
 from "THEOREM TP" to "CONJECTURE TP"; the "Hence" sentence from
 "..., and the exclusion is floor-free (no value bound enters)" to
@@ -221,14 +220,12 @@ mathematics, no proof material and no author advocacy; nothing in
 the report could only have come from them; neither the direction of
 any attack nor the strength of the charge followed them). The
 premise L1 (declared, consumed by no clause: the statement is
-self-contained on T_c) read proved, tier 1, no stale mark, as of
-2026-09-18, in the frozen and the live ledger alike. No claim declares
+self-contained on T_c) read proved, tier 1, no stale mark, in the frozen and the live ledger alike. No claim declares
 L411 in `depends_on`; the chapter index row (generated from this
 card's `desc`, changed at that filing), `theory/wall/_index.md`
 and the Halbeisen-Hungerbuhler 1997, Knight 2026 and Rhin 1987
 library cards mention TP and consume nothing from it (the grade's
-condition 4 on their wording was met on 2026-09-18, the day this
-record was filed: `theory/wall/_index.md` and the
+condition 4 on their wording is met: `theory/wall/_index.md` and the
 Halbeisen-Hungerbuhler 1997 card describe TP as an open claim with
 no proof recorded, and the Roadmap item is checked); the grade also
 finds the statement notes' sentence about the source row's external
@@ -256,8 +253,7 @@ the two-block Christoffel concatenations]].
 - [x] Fidelity fences drawn: the beyond-pair flank deliberately not
   adopted; UK-1/UK-2 and the coverage inventory recorded, not
   warranted.
-- [x] Independent refutation-charge whole-claim review as of
-  2026-09-18 filed under `evidence/verify/refutation_review/`:
+- [x] Independent refutation-charge whole-claim review filed under `evidence/verify/refutation_review/`:
   verdict refuted-as-stated (the escape sentence false by the T_{-1}
   17-cycle, |D| = 139; THEOREM TP without a proof, the grid
   base-case coverage), TP itself proof absent, statement unresolved,
@@ -273,11 +269,11 @@ the two-block Christoffel concatenations]].
   and already contain the known cycles, so a proof must use the word
   structure of the trapped periodic points; the trivial-word pairs
   are proved in the report.
-- [x] The grade's statement repair items, applied on 2026-10-07
-  (Standing): X(u, v) defined as the reviewer's candidate, the
-  inventory and caveat paragraphs moved to the Statement notes, the
-  "floor-free" clause removed, one letter each for the word length
-  and the exponent, and the label CONJECTURE on the open statement.
+- [x] The grade's statement repair items, applied (Standing): X(u, v)
+  defined as the reviewer's candidate, the inventory and caveat
+  paragraphs moved to the Statement notes, the "floor-free" clause
+  removed, one letter each for the word length and the exponent, and
+  the label CONJECTURE on the open statement.
 - [ ] The grade's evidence repair item: extend `evidence/main.py` to
   the trivial words 0 and 1 and describe the grid as base-case
   coverage in its docstring.
@@ -294,8 +290,7 @@ the two-block Christoffel concatenations]].
   slack declared) if UK-2 is ever to become coverage of record.
 - [ ] A fresh whole-statement refutation-charge review of the
   repaired statement under the verification contract, with a
-  distinct grader, once a proof is recorded; the record as of
-  2026-09-18 covers the reviewed text and asserts no tier.
+  distinct grader, once a proof is recorded; the record covers the reviewed text and asserts no tier.
 
 **Next:**
 

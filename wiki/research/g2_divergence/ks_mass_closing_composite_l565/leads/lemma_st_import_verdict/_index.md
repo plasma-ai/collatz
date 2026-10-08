@@ -28,10 +28,7 @@ Lead language throughout; nothing here moves L565's row — the
 composite already consumes ST only as a named hypothesis, and this
 entry sets out the resolution path of its
 [[research/g2_divergence/ks_mass_closing_composite_l565/doors/lemma_st_scope/_index|lemma_st_scope]]
-door. Corrected 2026-10-07: the Consequence paragraph formerly read the
-first probe as demoting the ST-free citable scope to the
-sliver-plus-corridor classes; the financing route's delivered form
-exposes a high-chain weighted residue instead.
+door.
 
 **The verdict.** No statement of "Lemma ST" is reachable: not in-repo
 (the complete in-tree trace is a one-sentence charge quote whose own

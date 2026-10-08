@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-10-03T02:23:58Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/models_computation/L68_congruence_covering_partition/evidence
@@ -42,6 +42,5 @@ automaton operations used by the cross-checks.
 
 `assets/frozen_subject/` retains `main.py`, `util/dfa.py` and `util/ndk.py`
 as they stood on 2026-09-18, the subject of `verify/refutation_review/`, at
-their repository paths, taken from the history on 2026-10-03 while it held
-those bytes; that record's `mut/run_mutations.py` and the `mut/` page's
+their repository paths, taken from the history; that record's `mut/run_mutations.py` and the `mut/` page's
 recipe read the frozen programs from this copy, not from the history.

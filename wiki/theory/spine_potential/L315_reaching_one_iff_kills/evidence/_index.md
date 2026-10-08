@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z
-updated: 2026-10-03T03:18:12Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/spine_potential/L315_reaching_one_iff_kills/evidence

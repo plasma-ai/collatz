@@ -26,20 +26,20 @@ updated: 2026-10-07T19:32:18Z
 
 ## Source and access
 
-Stefan Kohl, *On the cycle structure of products of two class
-transpositions*, preprint, five pages. The author's publication list
-(https://stefan-kohl.github.io/publications_kohl.html, read 2026-10-07)
-lists it as a preprint of 2009, revised 2011, with no venue; the file's
-metadata date is 2012-03-18 and its references cite RCWA version 3.0.4 of
-2011, so the folder is named for the revision year. Held as
+Stefan Kohl, *On the cycle structure of products of two class transpositions*,
+preprint, five pages. The author's publication list
+(https://stefan-kohl.github.io/publications_kohl.html) lists it as a preprint of
+2009, revised 2011, with no venue; the file's metadata date is 2012-03-18 and
+its references cite RCWA version 3.0.4 of 2011, so the folder is named for the
+revision year. Held as
 [kohl_2011_cycle_structure_products_two_class_transpositions.pdf](kohl_2011_cycle_structure_products_two_class_transpositions.pdf),
 fetched from the author's page
-(`https://stefan-kohl.github.io/preprints/cycles.pdf`) on 2026-10-07. Terms:
-the file prints no copyright or license notice and the author's page names
-none, so the term is `unstated`. The preprint writes a class transposition
-as (r_1(m_1), r_2(m_2)) where the corpus writes τ_{r_1(m_1),r_2(m_2)}, and
-σ for the product of two of them; since the two factors are involutions, the
-product in either order has the same cycle type.
+(`https://stefan-kohl.github.io/preprints/cycles.pdf`). Terms: the file prints
+no copyright or license notice and the author's page named none when read on
+2026-10-07, so the term is `unstated`. The preprint writes a class
+transposition as (r_1(m_1), r_2(m_2)) where the corpus writes
+τ_{r_1(m_1),r_2(m_2)}, and σ for the product of two of them; since the two
+factors are involutions, the product in either order has the same cycle type.
 
 ## Digest and reading status
 
@@ -80,7 +80,7 @@ has finite orders up to 60 and mixed types such as ({1, 2, 3, ∞}, 2).
 
 **Read status: claims checked; the computations not reproduced.** The
 definitions, the reduction to 18 types and the two table rows named above
-were read clause by clause on the page images on 2026-10-07; the table is the
+were read clause by clause on the page images; the table is the
 author's RCWA computation and is not reproduced here, except that the lead
 below checks both example rows on finite windows, which proves nothing about
 the infinite cycle structure. The converter's reading copy omits page 2's

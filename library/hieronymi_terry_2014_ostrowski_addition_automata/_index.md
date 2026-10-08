@@ -39,9 +39,9 @@ not asserted. The held file has 17 file pages. Held as
 
 ## Digest and reading status
 
-The following catalog summary was compared on 2026-10-07 with the held copy's
-abstract and the introduction's addition paragraph (pages 1–2) only; its
-prospective hooks remain unexamined against the primary text:
+The following catalog summary was compared with the held copy's abstract and
+the introduction's addition paragraph (pages 1–2) only; its prospective hooks
+remain unexamined against the primary text:
 
 Philipp Hieronymi and Alonza Terry Jr., *Ostrowski numeration systems, addition
 and finite automata*, arXiv:1407.7000v2 (2015; published Notre Dame J. Form.

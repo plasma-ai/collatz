@@ -46,10 +46,10 @@ designed band families as ORBIT words, not the corner and not L528.
 The route stays `open` toward the corner via the widened fence and
 future tier promotion.**
 
-On 2026-10-07 the bounded-depth-core margin in mechanism item 5 was
-corrected from `c >= 1/log2 lambda_A` to `c < 1/log2 lambda_A`: a
-larger `c` lowers the escape demand, so the counting kill holds below
-the threshold, not above it.
+The bounded-depth-core margin in mechanism item 5 is
+`c < 1/log2 lambda_A`, not `c >= 1/log2 lambda_A`: a larger `c` lowers
+the escape demand, so the counting kill holds below the threshold, not
+above it.
 
 ## The mechanism
 

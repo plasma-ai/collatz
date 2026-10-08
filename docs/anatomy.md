@@ -47,6 +47,26 @@ Mathematical verification records and useful witnesses are durable evidence, not
 operational logs. A fresh clone must support continuing the mathematics without
 recovering someone's private runtime state.
 
+Prose carries no as-of dates. A page states what is known, not when its author
+looked: it gives no date on which the corpus accessed, read, fetched, searched
+or checked something ("accessed 2026-09-04", "read on the page images on
+2026-09-18", "(read 2026-10-07)", "a literature search dated 6 September 2026")
+and qualifies no statement by a date ("as of 2026-10-07"). When what is known
+changes, the page is rewritten in place. A date stays only where the thing it
+qualifies can change and the page relies on its state: the examination date in a
+formal verification or grading record, with the dated sentences [[verification]]
+requires of the record's owning page (a later change to examined text, the last
+check of a tier-2 Lean tree); a snapshot of a changing source, such as a forum
+thread, a registry, a live page ("page last edited 2026-04-06") or a repository
+("its commit of 2026-09-15"); and the license reading for a file the release
+holds. A date that is part of what is known stays as well: the date of an event
+in the history of a problem or a source, such as a publication, posting,
+submission, revision or catalog decision, and the dates a claim page's name and
+a link's `date` carry. When an as-of date is removed, an observation that held
+only on that date ("the repository had no statement file on 2026-09-27") is
+dropped or kept as a dated event, never restated in the present tense as if it
+still holds.
+
 Understand material before importing it: identify its statement, scope,
 dependencies, and warranted standing, and run available executable checks.
 Reorganization preserves useful mathematical content, evidence, and
@@ -397,8 +417,8 @@ pin gated by the backward check at any tier, which enforces the own-namespace
 rule for surfaced claims; the rule binds unsurfaced pins by the same law even
 though only source grep can check them. Generated files carry whatever their
 tooling writes, including the manifest's statement fingerprints; they are never
-hand-edited and never cited by digest — cite a generated view by name, with the
-date it was read.
+hand-edited and never cited by digest — cite a generated view by name, and in a
+record with the date it was read.
 
 ## Library cards
 
@@ -408,15 +428,14 @@ labels in their filenames and headings. The source digest links its result
 pages; a result has one canonical statement and proof discussion, linked from
 its consumers rather than duplicated. A held source file — a downloaded paper or
 an upstream archive — is described on its source card (`_index.md`) by what it
-is, the URL it was fetched from, the retrieval date where known, and the license
-or usage terms observed for it: a `license` frontmatter term per held file, with
-the place the term was read stated in the card's text (`library/_index.md`
-"Holding policy" gives the vocabulary). The card carries no SHA-256 line: Git
-LFS records the size and SHA-256 of every held PDF and every file over 1 MB in
-its pointer, a smaller held file is identified by its path, and result pages and
-consumers link the source card instead of repeating its provenance. A
-bibliography entry or a held PDF does not imply that all of its results have
-been extracted or verified.
+is, the URL it was fetched from, and the license or usage terms observed for it:
+a `license` frontmatter term per held file, with the place and the date the term
+was read stated in the card's text (`library/_index.md` "Holding policy" gives
+the vocabulary). The card carries no SHA-256 line: Git LFS records the size and
+SHA-256 of every held PDF and every file over 1 MB in its pointer, a smaller
+held file is identified by its path, and result pages and consumers link the
+source card instead of repeating its provenance. A bibliography entry or a held
+PDF does not imply that all of its results have been extracted or verified.
 
 Authored library pages are the corpus's own exposition of a source, never a copy
 of it. A result page states the result in the corpus's own words, keeping the
@@ -558,8 +577,8 @@ target matters. A claim mentioned as a **bare ID**, with no linked proof-chain
 edge, supplies reading or interpretive context; any substantive consumption must
 still be disclosed in `depends_on` and explained in the proof. Committed content
 never depends on a machine-local path, a private session artifact, or a file
-absent from the repository, and it names a committed file by path and date,
-never by commit or digest.
+absent from the repository, and it names a committed file by path, never by
+commit or digest; a record adds the date of its examination.
 
 ## Collatz-specific
 

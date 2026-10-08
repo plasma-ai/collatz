@@ -59,7 +59,7 @@ odd m < 2^16 (m < 2^12 with `--quick`) directly from the orbit
 definition of F_w — no closed form consumed — and confirms zero fixed
 points in range.
 
-**2026-10-06 (background note).** The Artin-genre order-floor route
+**Background note.** The Artin-genre order-floor route
 named above was set aside as conditional on multiplicative-order lower
 bounds outside this corpus's evidence discipline. The release preprint
 [[../library/openai_2026_primitive_roots_every_admissible_integer_base/_index|OpenAI (2026), primitive roots for every admissible integer base]]

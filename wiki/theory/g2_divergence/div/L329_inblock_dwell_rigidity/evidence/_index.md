@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:41:07Z
-updated: 2026-10-03T01:52:11Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence

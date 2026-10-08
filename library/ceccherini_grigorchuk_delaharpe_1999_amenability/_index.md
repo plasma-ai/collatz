@@ -44,7 +44,7 @@ it; a Crossref search returned no DOI, and the Russian original in Trudy
 Matematicheskogo Instituta imeni V. A. Steklova 224 was not located, so its
 pagination is omitted. The inspected copy is the arXiv post
 (`https://arxiv.org/pdf/1603.04212v1`, stamped "arXiv:1603.04212v1 [math.GR] 14
-Mar 2016", dated March 15, 2016 on its first page). Held as
+Mar 2016", on its first page). Held as
 [ceccherini_grigorchuk_delaharpe_1999_amenability.pdf](ceccherini_grigorchuk_delaharpe_1999_amenability.pdf):
 504,375 bytes. The arXiv record names arXiv's non-exclusive distribution license
 (arXiv:1603.04212), every other right reserved. It has 52 pages with a reliable
@@ -145,7 +145,7 @@ read, and the Steklov print is unread. The lead's paraphrase of the two
 theorems agrees with the print; the pseudogroup closure noted above is a
 placement of hypotheses, not a discrepancy.
 
-**Thompson's group F (note of 2026-10-06).** Section II.4 of the held
+**Thompson's group F.** Section II.4 of the held
 copy, on Tarski numbers of paradoxical group actions, in the paragraph on
 how the Tarski number behaves under extensions and HNN-constructions
 (page 13), recalls that Thompson's group F has no

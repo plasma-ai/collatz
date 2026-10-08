@@ -26,19 +26,18 @@ updated: 2026-10-05T06:03:24Z
 
 ## Source and access
 
-Stuart A. Kurtz and Janos Simon, *The Undecidability of the Generalized
-Collatz Problem*, in Theory and Applications of Models of Computation (TAMC
-2007), Lecture Notes in Computer Science **4484**, Springer, 2007, 542–553.
-DOI
+Stuart A. Kurtz and Janos Simon, *The Undecidability of the Generalized Collatz
+Problem*, in Theory and Applications of Models of Computation (TAMC 2007),
+Lecture Notes in Computer Science **4484**, Springer, 2007, 542–553. DOI
 [10.1007/978-3-540-72504-6_49](https://doi.org/10.1007/978-3-540-72504-6_49).
 The held file is the authors' copy from the second author's university page,
-`https://people.cs.uchicago.edu/~simon/RES/collatz.pdf`, fetched 2026-09-21:
-6 letter-size PDF pages with a text layer, dated "December 26, 2006" on the
-first page, giving both authors' affiliation as the Department of Computer
-Science, The University of Chicago, and carrying neither the LNCS pagination
-nor the volume's front matter; the published chapter's text and numbering
-were not compared with it. No license notice is printed, and no publisher page
-applies to the authors' copy; the term is unstated. Held as
+`https://people.cs.uchicago.edu/~simon/RES/collatz.pdf`, fetched: 6 letter-size
+PDF pages with a text layer, dated "December 26, 2006" on the first page, giving
+both authors' affiliation as the Department of Computer Science, The University
+of Chicago, and carrying neither the LNCS pagination nor the volume's front
+matter; the published chapter's text and numbering were not compared with it. No
+license notice is printed, and no publisher page applies to the authors' copy;
+the term is unstated. Held as
 [kurtz_simon_2007_generalized_collatz_undecidability.pdf](kurtz_simon_2007_generalized_collatz_undecidability.pdf):
 69,284 bytes.
 
@@ -124,7 +123,7 @@ records that Kurtz–Simon's exact branch-form hypotheses are held at
 secondary grade and must be pinned against the primary source before any
 corpus row consumes them; this card pins them to Definition 1.2 of the held
 author's copy, not to the LNCS print, and the lead's sentence stands as
-written. On 2026-10-06 the same register filed, beside this paper's
+written. The same register also carries, beside this paper's
 family-level fence, undecidability rows from an unrefereed release
 (forced-flow particle machines, single-fold Diophantine representations,
 Hilbert's tenth problem over Q), each read as a stronger-family or

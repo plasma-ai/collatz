@@ -25,9 +25,9 @@ updated: 2026-10-07T21:07:09Z
 
 **Status: superseded** (honest judgment, not a theorem wall: the
 route is sound but strictly dominated on the m = 3 rigs; for odd
-m >= 5 L108 does not apply, as below). On 2026-10-07 this page was
-scoped to the m = 3 rigs, after the correction of L127 _proof sec. 6
-that limits the L108-closed composite to them.
+m >= 5 L108 does not apply, as below). This page is scoped to the
+m = 3 rigs, since L127 _proof sec. 6 limits the L108-closed composite
+to them.
 
 The earlier shape of the composite leg-(iii) assessment
 ([[theory/models_computation/L127_affine_annotation_kill/_proof|_proof]]

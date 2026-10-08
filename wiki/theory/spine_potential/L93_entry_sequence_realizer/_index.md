@@ -179,7 +179,7 @@ door. Tier 1 on a filed record: the whole statement field, the three body
 paragraphs (Conventions; the infinite boundary; Scope honesty),
 [_proof.md](_proof.md), `evidence/_index.md` (outside its generated `verify/`
 row and the sentence recounting the `refutation_review_2/` review, the
-extraction's cut) and `evidence/main.py` as of 2026-09-19T02:44:11Z -- the text
+extraction's cut) and `evidence/main.py`-- the text
 repaired after the `refutation_review_2/` review -- survived an independent
 fresh-context refutation-charge whole-claim review (reviewer: fresh-context
 session, Claude Fable 5.1; `report.md`; twenty-one attacks and six planted
@@ -265,7 +265,7 @@ the intra-run depth profile at blocks p_i + k contradicts no clause; (10) low,
 of x's first j blocks, as the proof says. Two corrections outside the
 `statement:` field, each required by a grade condition and made at this filing
 exactly as its condition words it, are the places where the current text differs
-from the reviewed text as of 2026-09-19T02:44:11Z: (i) `evidence/main.py`'s
+from the reviewed text: (i) `evidence/main.py`'s
 docstring item 1 (condition 3), whose words "for the Syracuse map (3, 1) and --
 map-genericity -- the cousin maps (3, -1) and (5, 1) --" read "for the Syracuse
 map (3, 1), and -- map-genericity -- six short words (three under --quick) for
@@ -289,7 +289,7 @@ sentences beside its rerun line, and everything else the extraction conveyed are
 byte-identical to their text of 2026-09-19T02:44:11Z; beyond the two
 corrections, the `tier:` line (0 to 1), the `updated:` stamps, this Standing,
 the Roadmap, the disclosure sentences of `evidence/_index.md` -- its earlier
-sentence pinned by date ("`main.py` as of 2026-09-19 differs ..."), one sentence
+sentence pinned by date ("`main.py` differs ..."), one sentence
 added for condition 3, and its closing sentence now reading "Both changes are
 disclosed", all in the tail after the rerun line that the extraction cut -- with
 its generated `verify/` row, and the `evidence/verify/` pages, nothing else
@@ -302,9 +302,9 @@ grader's content test found none ("Nothing in the report could only have come
 from excluded material, and no attack's direction follows the earlier records
 rather than the statement. Ruling: independence met; no exposure to rule on.").
 L26, the one declared premise, read proved, tier 1, no stale mark as the record
-read it as of 2026-09-19T02:44:11Z, as the grader read it in the live ledger
-(then as of 2026-09-19T02:44:11Z) and in the live ledger at this landing
-(`wiki/standing.md` as of 2026-09-19T03:36:12Z, the tip this filing builds
+read it as the grader read it in the live ledger
+(then) and in the live ledger at this landing
+(`wiki/standing.md` the tip this filing builds
 on, and as regenerated at this landing), the order L26 then L93; the grade is
 written on that reading (its condition 2), so the sentence of
 `docs/verification.md` "Grading and claim standing" applies in the
@@ -350,7 +350,7 @@ violating a depth clause on thirteen cases including negative a, b < -a and
 non-expanding words. The grade's repairs are made at the landing of
 2026-09-18T22:32:02Z, as a new revision and not as an edit of the reviewed
 bytes, each exactly as its condition 2 specifies: the statement field differs
-from the reviewed text as of 2026-09-18T14:25:53Z by exactly three edits -- the
+from the reviewed text by exactly three edits -- the
 sign remark restricted to a > 0 (the restriction branch of the condition);
 "genuine consecutive re-entries at any finite schedule" qualified by d_1 > v_1,
 genuine meaning the exit depth below every threshold (the review's Finding 3: on
@@ -386,7 +386,7 @@ x_W = 35 on Syr_{3,-7} with V = (1, 2) being a positive-integer 2-cycle of
 infinite depth; Syr is undefined at n = -b/a on maps with a + b = 0 and
 similar, a partiality the statement does not mention) stand as findings on
 the record page and as an open Roadmap item. L26, the one declared premise,
-stood at tier 1 with no stale mark as of 2026-09-18T14:25:53Z and at the landing
+stood at tier 1 with no stale mark and at the landing
 of 2026-09-18T22:32:02Z; the review consumed it only for a fact it re-derived,
 and the derivation now inline leaves the row idle for validity (`depends_on` is
 unchanged here).
@@ -446,8 +446,8 @@ whose filing page names the subject by date and paths, the reviewer and the
 grader by role and model, and the dependency rows as read and as live. The
 grade's condition 3 repairs are made at the landing of 2026-09-19T02:44:11Z as a
 new revision, not as an edit of the reviewed bytes, each exactly as the
-condition specifies; the text as of 2026-09-19T02:44:11Z differs from the
-reviewed text as of 2026-09-18T23:06:10Z in these four places, in one disclosure
+condition specifies; the text differs from the
+reviewed text in these four places, in one disclosure
 sentence added to `evidence/_index.md` beside its rerun line, and -- beyond the
 `updated:` stamps and this Standing, the Roadmap and the `evidence/verify/`
 pages, none of which the extraction conveyed -- nowhere else.
@@ -483,7 +483,7 @@ not warrant at any tier; this card stayed author-recorded at tier 0, status
 proved (Lemma V and every load-bearing realizer clause survived), until the
 fresh blind refutation-charge review of the repaired statement was filed, its
 Roadmap's tier-1 item -- the `refutation_review_3/` record above, whose grader's
-PASS is the tier-1 acceptance of the statement as of 2026-09-19T02:44:11Z; this
+PASS is the tier-1 acceptance of the statement; this
 grade "does not pre-accept that outcome, although the record supports it".
 Findings 2 to 8 (informational or low, none load-bearing: L26 attribution only;
 L37 and L62 undeclared and unconsumed; "expanding" idle for the depth clauses;
@@ -492,9 +492,7 @@ pinned to non-negative integers; evidence coverage limited to (3, 1), the least
 member and a > 0; the dual-contract glosses without a precise negation) stand on
 the record page and fold into the Roadmap's findings item; its sub-item to guard
 the evidence's `v2` against a zero argument is discharged by the repair. L26,
-the one declared premise, stood at proved, tier 1, no stale mark as of
-2026-09-18T23:06:10Z, in the live ledger the grader read as of
-2026-09-19T00:15:11Z, and at the landing of 2026-09-19T02:44:11Z; the
+the one declared premise, stood at proved, tier 1, no stale mark in the live ledger the grader read and at the landing of 2026-09-19T02:44:11Z; the
 review consumed it only for a fact the proof derives inline (attribution;
 `depends_on` is unchanged here, the grade's condition 6 leaving the drop to the
 open Roadmap item). L37 and L62 are context, cited without declaration and
@@ -548,8 +546,7 @@ live, a mechanism tracking the orbit's actual entry sequence]].
   reviewed byte is disclosed in Standing when made: whether to drop "expanding"
   from the realizer's hypotheses, which Lemma V, ENTRY, EXIT and the class
   structure never use (the theorem holds on Syr_{3,1} with V = (2, 2), d =
-  (5, 9): entries [10, 15], exit [2]; 1840 non-expanding battery runs held as of
-  2026-09-18T23:06:10Z) and which enters only the sign remark and the divergence
+  (5, 9): entries [10, 15], exit [2]; 1840 non-expanding battery runs held) and which enters only the sign remark and the divergence
   gloss (Finding 6 of `refutation_review/`, Finding 4 of `refutation_review_2/`;
   the `refutation_review_3/` report records it under its attack 5 as an extra
   hypothesis, not a defect); whether to give the dual contract's glosses a

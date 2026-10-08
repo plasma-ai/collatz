@@ -26,10 +26,7 @@ updated: 2026-10-07T22:31:59Z
 **Status: open.** A composition ledger: four legs, each recorded on its own
 page, compose so that one buildable object -- the two-binade exit/entry letter
 calculus this claim's cross_block_complexity door asks for -- pays three
-mathematical consumers through one construction. On 2026-10-07 leg 3 was
-corrected to name the chain L413 walks as the twin map's, and leg 4 and the
-payoffs to cite L565 at its re-scoped standing, a conditional cashing lemma
-that does not consume L536 and that L528 no longer needs.
+mathematical consumers through one construction.
 
 **The observation.** Four legs compose.
 

@@ -46,7 +46,4 @@ windows at least (F0+1) times the bit length (R-a) prices at zero
 defects, so the full family also needs the multiplicative window
 demand that L363's m3_full_family door prices as a recurring growth
 clause or a run form. L583 (tier 0) records both residuals as
-dissolved, not proved, in the values form. (Corrected 2026-10-07:
-this paragraph formerly read the two doors together as closing the
-face conditional on nothing else, and either alone as extending
-the kill.)
+dissolved, not proved, in the values form.

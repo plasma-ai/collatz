@@ -87,6 +87,3 @@ priced here, more than this door's additive availability: the
 door prices it as M3-a's multiplicative growth clause or M3-b's run
 form. L583 (tier 0) records (R-b) as dissolved in the values form as
 well, through classical Sturmian occurrence at one bit of ceiling.
-(Corrected 2026-10-07: this paragraph formerly read the full family
-as closing on the timing lemma alone, and the page did not record
-L583's dissolution of (R-a).)

@@ -57,11 +57,11 @@ The non-author audit has run (see
 refuted-as-stated on the spliced wider-witness row, the residual
 arbitrary-width transport prose, and the ungraded mixed_rung
 delegation, with the width-three k = 2 computation surviving whole);
-before any tier motion the recorded repairs remain to be completed. On
-2026-10-07 the four-seam witness row above was corrected: it had carried
-the j = 7, r = 52 values A − V = 484 and q − B = 56 at the j = 8, r = 315
-coordinates, and now carries the verification record's direct full-carry
-evaluation there. This page's transport claims, and the docstring of
+before any tier motion the recorded repairs remain to be completed. The
+four-seam witness row above carries the verification record's direct
+full-carry evaluation at the j = 8, r = 315 coordinates, in place of the
+spliced j = 7, r = 52 values A − V = 484 and q − B = 56 the record
+found there. This page's transport claims, and the docstring of
 `evidence/new_adjacent_cluster.py`, are restricted to k = 2; the
 mixed_rung carrier is still to be inlined or independently verified.
 

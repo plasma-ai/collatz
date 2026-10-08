@@ -178,10 +178,10 @@ open. Beyond r = 7 the spine entry min_u[e_u + B_u(r)] on defined
 landings is a lower bound for E_fail at both signs, exact wherever
 the strict undercut persists, which is certified only in-window
 (proof, Section 4); the statement's "reduces exactly" is read in
-that scope. On 2026-10-07 the proof's c = +1 strictness step was
-corrected from a one-line bound rho < 2^(E') on every chain to the
-cell-by-cell in-window verification used at c = -1, since an INTO-u
-chain gives only rho_u < 2^(E') u (proof, Section 4).
+that scope. The proof's c = +1 strictness step is the cell-by-cell
+in-window verification used at c = -1, not a one-line bound
+rho < 2^(E') on every chain, since an INTO-u chain gives only
+rho_u < 2^(E') u (proof, Section 4).
 
 ## Roadmap
 

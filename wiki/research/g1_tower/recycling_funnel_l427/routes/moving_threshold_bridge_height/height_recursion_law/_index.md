@@ -31,7 +31,7 @@ conditional on L591's interface C1 (the linear-forms import row) exactly as
 the route's (1.3) is, the `u = 1` face on L328 (tier read live) alone.** The
 claim card L592 owns the standing. No novelty assertion of any kind is made;
 L580's novelty flag is discharged, and L580 claims corpus-internal novelty of
-its assembly only. As of 2026-10-07 this paragraph names the import by its row
+its assembly only. This paragraph names the import by its row
 L591, drops a stale "no claim id is requested" and a stale "L580's novelty
 flag remains blocking", and §§3–5 carry the onset and surrogate corrections
 of L592's proof page.

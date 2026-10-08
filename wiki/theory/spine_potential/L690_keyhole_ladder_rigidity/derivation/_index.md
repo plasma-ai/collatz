@@ -438,7 +438,7 @@ is claimed for them, nor for the interval-pigeonhole method, which is
 elementary. The corpus-local content is the exact statement on this surface
 (canonical bridge numerators at S-unit conductors \(\lvert2^A-3^K\rvert\)) and
 its consequence for statement design. The rung list and its alternating signs
-are read from L261 (tier 0; as of 2026-09-17 it read tier 2); L315 (tier 2)
+are read from L261 (tier 0; it read tier 2); L315 (tier 2)
 supplies the north-star context.
 The keyhole information ledger is the companion entry this sharpens; every fact
 load-bearing here — the prefix bijection, the lift-count law, the

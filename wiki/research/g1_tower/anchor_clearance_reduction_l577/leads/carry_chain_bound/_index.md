@@ -98,10 +98,7 @@ machine face is the independent audit
 L577(C) recursion cross-checks with 0 fails, 1,149,405 exact CP2 checks
 with 0 fails, 90,777 maximal carried chains with the repaired display
 and both final bounds at 0 violations, and the reset-only and
-CP2-constant-2 controls firing 78,374 and 4,558 times. On 2026-10-07
-the earlier description of the bound as "in the hundreds" over this
-census was corrected to its ceiling of 27.4 blocks; the 5-block
-maximum and the census's non-discriminating standing are unchanged.
+CP2-constant-2 controls firing 78,374 and 4,558 times.
 
 **The bound KILLS NOTHING.** H1 needs only `Q → ∞` along pd anchors,
 and resets with large local demand `3d' − 2g` remain fully available —

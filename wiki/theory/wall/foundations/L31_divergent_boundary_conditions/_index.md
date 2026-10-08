@@ -365,9 +365,8 @@ lines and hangs without an exit code. Dependency reading:
 the setting, L29(ii) and (iii) as definitions, L29(iv) as the last link
 of (v)(b), L30(iii) in (iii)(a), (iii)(e) and (iv), and L30(v) for
 mu_M[1] = 1/3, and nothing else; L29 read proved, tier 1, no stale mark,
-and L30 proved, tier 1, no stale mark, in the frozen rows as of
-2026-09-18T14:25:53Z, in the live ledger as of 2026-09-18T19:46:23Z (the
-grade's reading), as of 2026-09-18T20:53:20Z and in the ledger regenerated
+and L30 proved, tier 1, no stale mark, in the frozen rows in the live ledger(the
+grade's reading), and in the ledger regenerated
 at this landing — the reading the grade's first condition requires. Neither
 premise consumes a claim, so there is no cycle; each was accepted before
 this claim on its own filed record (L29 on the review of
@@ -388,9 +387,9 @@ covers the statement field with its Conventions and Scope paragraphs,
 corrections named here: since that date this folder has changed only in
 this card's `tier:` line, `updated:` stamp and body from Standing onward,
 the `verify/` row and `updated:` stamp in `evidence/_index.md`, the added
-`evidence/verify/` record, and on 2026-10-07 the Area frame's "both known
-positive twin cycles", corrected to "both known nontrivial positive twin
-cycles" (Finding 2's count). On 2026-10-07 the statement's (vi) was
+`evidence/verify/` record, and the Area frame's "both known positive twin
+cycles", corrected to "both known nontrivial positive twin cycles"
+(Finding 2's count). On 2026-10-07 the statement's (vi) was
 corrected from "the two known positive 3n-1 cycles" to "the two known
 nontrivial positive 3n-1 cycles", and the Scope paragraph's "both known
 positive cycles" to "both known nontrivial positive cycles" (Finding 2:
@@ -401,9 +400,8 @@ own review, and the repairs the review recommends are open Roadmap items,
 each an edit to a reviewed byte disclosed here when made. Tier 2 is not in
 question: no Lean declaration is involved.
 
-History by revision: this card was author-recorded (tier 0) through
-2026-09-18T20:53:20Z, and its Standing at that revision described an
-earlier fresh-context refutation review of which no report, grade or leg
+History: this card was once author-recorded (tier 0), and its Standing
+then described an earlier fresh-context refutation review of which no report, grade or leg
 was retained and which conferred no tier; the record above is the one
 that does. The reviewer of that record did not read this card; the
 grader's content test against the earlier description found the report's

@@ -31,7 +31,7 @@ and decomposable form equations*, Acta Arithmetica **123** (2006), no. 1,
 9–41. DOI [10.4064/aa123-1-2](https://doi.org/10.4064/aa123-1-2). The first
 page prints the running head "ACTA ARITHMETICA 123.1 (2006)" and the authors'
 affiliations (Debrecen and Hong Kong). The held file is the publisher's PDF,
-fetched 2026-09-21 from
+fetched from
 `https://www.impan.pl/shop/en/publication/transaction/download/product/83173`,
 which the publisher's article page offers as an open-access download under
 a CC-BY license, no version named (https://doi.org/10.4064/aa123-1-2, read

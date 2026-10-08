@@ -189,7 +189,7 @@ claims", since the statement asserts it; the wording repair changes no
 mathematics and leaves the acceptance in force. The
 earlier record,
 [[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-is the refutation-charge review of the statement as of 2026-09-18 (reviewer:
+is the refutation-charge review of the statement(reviewer:
 fresh-context session, Claude Fable 5.1; verdict **refutation-failed**),
 graded **PASS** by a separately spawned fresh-context grader (Claude Fable
 5.1); its filing page names the subject by date and paths, the reviewer and

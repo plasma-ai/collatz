@@ -34,10 +34,6 @@ which the frozen package was refuted as stated and the later repairs are
 the author's); the value-chart address of both faces is link 5 of
 [[research/spine_potential/no_divergent_orbit_l529/routes/residual_region_map/_index|residual_region_map]].**
 
-On 2026-10-07 this page's account of the cap face was corrected from a
-live face carrying the posed overlap sub-problem to the dead route its own
-page records, with the SUPPLY-ZERO consequence for this face stated below.
-
 ## The floor face (this route's statement)
 
 **(RC-floor)** DIV* plus finite support (`nu(w) in Z_{>=0}` — the realizer

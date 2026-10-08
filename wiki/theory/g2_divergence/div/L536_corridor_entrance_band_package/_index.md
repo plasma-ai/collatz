@@ -108,8 +108,8 @@ sign-sensitive theorem.
 capacity-crossing erratum 0.6642j = j/h_inf that clause (i)'s Paley--Zygmund
 block-escape argument theorem-backs, at author-recorded standing]].
 
-**Standing and provenance.** Open: on 2026-10-07 the row was set to
-open, because the tree holds its statement and no proof of it. The
+**Standing and provenance.** Open, because the tree holds its
+statement and no proof of it. The
 statement is quoted from the door page that records the package at
 author-recorded standing, with clause (vi)'s charge named after L565's
 statement; no proof of the package is filed in this repository, and no
@@ -120,17 +120,14 @@ ceiling slope, the ordering of the four quoted brackets and their
 conservative deficit shadow, and \(0.626\le1.8\)); it proves no clause
 of this row. The card records the statement, not a proof. Carried
 caveat: the bracket certification asserts its factor-enumeration
-complexity ("complexity == n+1") rather than proving it. On
-2026-10-07 the statement's quotation of that caveat was corrected to
-the door page's exact text; its mathematics is unchanged. On
-2026-10-07 clause (vi) was also corrected from "Lemma ST supplies the
-per-window dwell charge \(g^*(j)+1\sim0.664j+1\) used by L565's
-primary charge route" to a naming clause that asserts neither a
-value of \(g^*(j)+1\) nor Lemma ST, since neither source supports
-either: the door page does not name Lemma ST, and L565's statement names
-\(g^*(j)+1\) as Lemma ST's charge without a value and its body lists
-Lemma ST's source-level statement as a dependency debt; the clause is
-weakened.
+complexity ("complexity == n+1") rather than proving it; the
+statement quotes that caveat in the door page's exact text. Clause
+(vi) is a naming clause that asserts neither a value of
+\(g^*(j)+1\) nor that Lemma ST supplies the charge, since neither
+source supports either: the door page does not name Lemma ST, and L565's
+statement names \(g^*(j)+1\) as Lemma ST's charge without a value and
+its body lists Lemma ST's source-level statement as a dependency
+debt.
 The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is unchanged;
 there is no verification record to update because the claim has had no
@@ -153,9 +150,9 @@ Lemma ST, and L565 lists L536 only among its financing legs, which its
 re-scoped statement does not consume, and records the source-level
 statement and scope of Lemma ST as an explicit dependency debt. L565's
 statement names \(g^*(j)+1\) as Lemma ST's per-window dwell charge but
-gives it no value: the approximation \(\sim0.664j+1\) that clause (vi)
-carried before 2026-10-07 is in neither source page (it matches
-\(j/h_\infty\) of clause (i), L341's capacity-crossing erratum 0.6642j).
+gives it no value: an approximation \(\sim0.664j+1\) is in neither
+source page (it would match \(j/h_\infty\) of clause (i), L341's
+capacity-crossing erratum 0.6642j).
 
 ## Roadmap
 

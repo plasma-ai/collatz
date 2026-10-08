@@ -216,10 +216,9 @@ subcritical stretches are value-funded per the chain-ledger exchange
 rate (the headline alpha*(1/10) in (7/9, 4/5) reproduces from the
 rung certificates alone, replayed in evidence) and depth-starved per
 RL3a from the anchor; the two ledgers meet on the manufacture events
-RL1 names. On 2026-10-07 the `depends_on` field, which was empty, was
-completed with L304 (M1, the M3 anchor and AF(i)), L241 (OL0, W2(i)
-and OL2) and L29(i), which the proof consumes as the conventions above
-record. The open faces are doors: the critical line and the
+RL1 names. The `depends_on` field lists L304 (M1, the M3 anchor and
+AF(i)), L241 (OL0, W2(i) and OL2) and L29(i), which the proof consumes
+as the conventions above record. The open faces are doors: the critical line and the
 run-unbounded (F2) residue.
 
 ## Roadmap

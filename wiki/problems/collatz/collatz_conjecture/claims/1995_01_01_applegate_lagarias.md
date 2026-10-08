@@ -67,7 +67,7 @@ targets]].
 **Depends on.** Nothing in this wiki; the result is the paper's own theorem.
 
 **Dating.** Both cards record the issue the articles print, Math. Comp. 64,
-no. 209, January 1995; the Crossref records of both DOIs, read 2026-10-07,
+no. 209, January 1995; the Crossref records of both DOIs,
 give only the year 1995. The page is dated by the printed issue month, the
 day in the page name is a placeholder, and one page covers both papers
 because they appear in the same issue by the same authors.
@@ -81,7 +81,7 @@ the abstract and displays (1.1)–(1.3) (p. 427), Theorem 1.1 and the
 proof-location paragraph after it (p. 428), the conventions of Proposition
 2.1 (p. 429) and of (2.9c) (p. 430), the exponent convention (3.1) (p. 432),
 and Table 4.1 with its program (p. 436), with a retained scoped
-source-statement review recording a pass as of 2026-09-11. The part I card
+source-statement review recording a pass. The part I card
 records claims checked for Theorem 1.2 and definitions (1.1)–(1.2) (pp. 411
 and 413), with a retained review recording a pass. Neither proof, the
 linear-program solution, the tabulated values' feasibility nor any

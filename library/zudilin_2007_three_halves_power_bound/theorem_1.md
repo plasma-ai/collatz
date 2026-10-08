@@ -74,9 +74,8 @@ was used to strengthen the statement's qualitative qualification.
 ## Reading coverage and limits
 
 **Read status: claims checked** for the complete Theorem 1 statement and the
-notation passages specified here, by author comparison with the page images
-(2026-09-11; compared again with the page images on 2026-10-07). This status
-does not cover the source proof or any application; the independent
+notation passages specified here, by author comparison with the page images.
+This status does not cover the source proof or any application; the independent
 source-fidelity record is described below.
 
 | PDF page (index) | Observed printed label | Inspected material supporting this record |

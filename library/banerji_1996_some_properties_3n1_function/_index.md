@@ -31,7 +31,7 @@ Ranan B. Banerji, *Some properties of the 3n+1 function*, Cybernetics
 and Systems: An International Journal **27** (1996), no. 5, 473–486. DOI
 [10.1080/019697296126426](https://doi.org/10.1080/019697296126426). The
 held file is the publisher's PDF, Taylor and Francis's per-article
-download, fetched 2026-09-22 through
+download, reached through
 `https://doi.org/10.1080/019697296126426` (the paper is not open access;
 the file prints no license notice, and this card claims no
 redistribution right). It has 15 PDF pages: a publisher's cover sheet

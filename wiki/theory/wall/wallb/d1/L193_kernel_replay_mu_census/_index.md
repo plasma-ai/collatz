@@ -172,7 +172,7 @@ the W1-tight floor identity's home L316 are cited as bare ids. The
 statement's "pair-claimed upstream" describes C2'b as this row consumed
 it; at q = 3 C2'b is proved for every r <= 6, in both directions, by
 [[theory/wall/chains/L224_c2b_theorem_r6/_index|L224]] (tier 0), which
-this row neither uses nor checks (noted 2026-10-07).
+this row neither uses nor checks.
 
 ## Roadmap
 

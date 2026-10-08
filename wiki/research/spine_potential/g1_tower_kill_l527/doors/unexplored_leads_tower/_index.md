@@ -26,8 +26,7 @@ exactly one mechanism, one wall answer, and one concrete first
 test. Every entry quantifies against the repaired H1 form --
 depths TENDING to infinity along pd times -- per the shell's
 do-not-weaken warning. A push that produces independent value
-graduates to its own claim. On 2026-10-07 the forest pincer's stall note
-was brought to the integrality-sole-address lead's scoped wording.
+graduates to its own claim.
 
 - **Pole-proximality engine: the tower as proximality to -1 in
   Z_2 via minimal idempotents.** Mech: Auslander-Ellis idempotent

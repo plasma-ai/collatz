@@ -151,8 +151,8 @@ subject had been read and the evidence rerun; and a directory listing
 showed the names, only, of `refutation_review_cycle1/` and
 `refutation_review_cycle2/`, which the assignment's "fresh blind cycle"
 already implied. The grade's acceptance holds while L379, L577 and L579
-read tier at least 1 with no stale mark; at filing, on 2026-10-07, all
-three read proved, tier 1, with no stale mark, so it is in force.
+read tier at least 1 with no stale mark; at filing all three read
+proved, tier 1, with no stale mark, so it is in force.
 
 The two earlier records under `evidence/verify/` review the statement as it
 stood from 2026-09-17T18:18:48Z until the wording correction of 2026-10-07,
@@ -175,30 +175,26 @@ consequence of THEOREM U ... and holds on every gap-1 hop; R-2's bracket
 is proved for every near-critical hop and its conclusion follows from
 L579(iv) ... applied at exactly its statement with G = 1, M = m_N"; the
 grader (separately spawned fresh-context session, Claude Fable 5.1;
-`grade.md`) graded the report **PASS** and asserted tier 1 for L594 as of
-2026-09-17T18:18:48Z, "both parts, R-1 outright and R-2 as the explicit
+`grade.md`) graded the report **PASS** and asserted tier 1 for L594"both parts, R-1 outright and R-2 as the explicit
 conditional on L579(iv) the statement carries", on the condition that L379,
 L577 and L579 read proved at tier 1 with no stale mark at filing. On that
 tightened read set the second-cycle reviewer disclosed one incidental
 exposure — a `grep` for front-matter keys on the card returned its key lines
 (`status: proved`, `tier: 1`, `depends_on: [L379, L577, L579, L428]`,
 `created`, `updated`) and three truncated body lines (card lines 67, 121 and
-134 as of 2026-09-17T18:18:48Z, fragments of the evidence link description
+134 fragments of the evidence link description
 and of this Current standing section as it then read, recounting the
 pre-repair refutation) — which the grader checked against the frozen card
 and ruled "immaterial; independence stands"; the record's filing page
 states the ruling. At filing L577 and L579 so read, but L379 -- THEOREM U,
-load-bearing for both parts -- read tier 0 (lowered on 2026-09-17T20:31:07Z
-for want of a retained record of its own; as of 2026-09-17T18:18:48Z it
-read tier 1), and L579 was then lowered to tier 0 on 2026-09-18T01:58:31Z
-on the same ground (as of 2026-09-18T00:26:09Z it read tier 1). The
-condition governed: the acceptance stayed out of force and the row
-author-recorded through 2026-09-18T05:42:56Z. It came into force when L379
-read tier 1 on the regrade of its refutation-charge review as of
-2026-09-18T00:26:09Z, filed under its card at
+load-bearing for both parts -- read tier 0 (lowered for want of a
+retained record of its own), and L579 was then lowered to tier 0 on the
+same ground. The condition governed: the acceptance stayed out of force
+and the row author-recorded until L379 and L579 read tier 1 again. It came
+into force when L379
+read tier 1 on the regrade of its refutation-charge review filed under its card at
 `wiki/theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/refutation_review/`,
-and L579 read tier 1 on the blind re-review as of 2026-09-18T03:50:30Z
-(verdict refutation-failed), filed under its card at
+and L579 read tier 1 on the blind re-review(verdict refutation-failed), filed under its card at
 `wiki/theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review/`;
 L577 read tier 1 on its own record. From then until 2026-10-07 the row
 stood at tier 1 citing the cycle-2 grade, for the statement as it stood
@@ -213,56 +209,49 @@ EVERY UNCONDITIONAL COST LAW" fenced as the door's name for the regime, the
 sentence read exactly as its colon clause; and "LEAVES ... INFINITELY
 OFTEN" glossed as infinitely many hops outside the regime. The corrected
 statement was a new revision, reviewed afresh in the third cycle above. In
-`_proof.md`, the lowering of 2026-09-17T20:31:07Z changed the L379 tier
-gloss of its Setting line to author-recorded, and on 2026-10-07 it was
-restored to tier 1; no step of the proof changed. On 2026-10-07 L428 was
-dropped from `depends_on`: the proof re-derives the cofactor law it cites
+`_proof.md`, the L379 tier gloss of its Setting line was changed to
+author-recorded on 2026-09-17T20:31:07Z, when L379 was lowered, and on
+2026-10-07 it was restored to tier 1; no step of the proof changed. L428 was dropped from
+`depends_on`: the proof re-derives the cofactor law it cites
 from THEOREM U, so the edge was attribution only, not a consumed premise
 (the cycle-2 grader's flag and the first cycle's finding 3; the third
 cycle's reviewer and grader found the same); L428 stays cited by name. The
 statement's gloss "L379, tier 1" records the ledger as it stood when the
 statement was filed and reads so again. Row citations read live tiers:
-L379 tier 1 (fenced to hop identities; tier 0 from 2026-09-17T20:31:07Z
-through 2026-09-18T05:42:56Z), L577 tier 1, L579 tier 1 (tier 0 from
-2026-09-18T01:58:31Z through 2026-09-18T05:42:56Z; as of
-2026-09-18T00:26:09Z it read tier 1), L29 tier 1 (inside L579(iv) only),
-L428 open (attribution).
+L379 tier 1 (fenced to hop identities), L577 tier 1, L579 tier 1, L29
+tier 1 (inside L579(iv) only), L428 open (attribution).
 
-History, kept for the record and not the warrant for the current text.
-The pre-repair card was reviewed twice, both reports only in git history
-and neither reading the repaired statement above: the first-cycle
-verifier's tracked `memory/report.md` as it stood on 2026-07-30T04:53:38Z
-(the sections headed L594), verdict refutation-failed on the pre-repair
-statement, a same-chain pass at the pin of 2026-07-30T03:05:25Z (then
+History, kept for the record and not the warrant for the current text. The
+pre-repair card was reviewed twice, both reports only in git history and neither
+reading the repaired statement above: the first-cycle verifier's tracked
+`memory/report.md` as it stood on 2026-07-30T04:53:38Z (the sections headed
+L594), verdict refutation-failed on the pre-repair statement, a same-chain pass
+at the pin of 2026-07-30T03:05:25Z (then
 `math/g1_tower/L594_exit_regime_r1_r2/`), where R-2 was labeled a proved
-statement and the wild-subcorpus census sentence was present -- it found
-R-1 proved outright (the substitution
-`s(b·2^{d′+g} − a·3^d) = 2^g − 1` re-derived, coprimality at `g = 1`
-immediate), R-2 a valid composition conditional on L579(iv) whose
-strongest counterattacks (the orbit-dependent choice `M = m_N`; the
-infinitely-often quantifier) failed, and the census totals reproduced on a
+statement and the wild-subcorpus census sentence was present -- it found R-1
+proved outright (the substitution `s(b·2^{d′+g} − a·3^d) = 2^g − 1` re-derived,
+coprimality at `g = 1` immediate), R-2 a valid composition conditional on
+L579(iv) whose strongest counterattacks (the orbit-dependent choice `M = m_N`;
+the infinitely-often quantifier) failed, and the census totals reproduced on a
 disjoint direct-anchor route; and the second-cycle verifier's tracked
 `REPORT.md` as it stood on 2026-07-30T13:42:54Z (the L594 section), verdict
-refuted-as-stated on the pre-repair card AS PRINTED on two defects, graded
-in the commissioning chain, not by the author: (1) R-2's proof consumed
-L579(iv) load-bearing at tier 0 while the card labeled the result `proved`
--- the composition valid but CONDITIONAL until L579(iv) survived an
-independent pass; (2) the exact wild-subcorpus census was not reproducible
-from the frozen artifact (its generator absent; the count not numerically
-contradicted). Both were removed from the tree on 2026-09-05. The
-repair executed the conservative branch of both disjunctions: R-2 is
-restated in the statement as an explicit conditional on L579(iv) (read
-live at its row) and asserts nothing outright; the unreproducible
-wild-subcorpus census sentence is deleted, the statement keeping exactly
-the counts the committed evidence regenerates (the full-corpus identity
-census and the firing mutation control), labeled as such. L579's repaired
-card has since survived the post-repair verification's isolated blind pass
-refutation-failed; no report or grade of that pass is retained, so L579
-read tier 0 from 2026-09-18T01:58:31Z through 2026-09-18T05:42:56Z (as of
-2026-09-18T00:26:09Z it read tier 1); it reads tier 1 on the blind
-re-review as of 2026-09-18T03:50:30Z filed under its own card. The
-consequence sentence is pinned to its colon clause's narrow reading in the
-statement.
+refuted-as-stated on the pre-repair card AS PRINTED on two defects, graded in
+the commissioning chain, not by the author: (1) R-2's proof consumed L579(iv)
+load-bearing at tier 0 while the card labeled the result `proved` -- the
+composition valid but CONDITIONAL until L579(iv) survived an independent pass;
+(2) the exact wild-subcorpus census was not reproducible from the frozen
+artifact (its generator absent; the count not numerically contradicted). Both
+were later removed from the tree. The repair executed the conservative
+branch of both disjunctions: R-2 is restated in the statement as an explicit
+conditional on L579(iv) (read live at its row) and asserts nothing outright; the
+unreproducible wild-subcorpus census sentence is deleted, the statement keeping
+exactly the counts the committed evidence regenerates (the full-corpus identity
+census and the firing mutation control), labeled as such. L579's repaired card
+has since survived the post-repair verification's isolated blind pass
+refutation-failed; no report or grade of that pass is retained, so that
+pass confers no tier, and L579 reads tier 1 on the blind re-review filed
+under its own card. The consequence
+sentence is pinned to its colon clause's narrow reading in the statement.
 
 ## Roadmap
 
@@ -279,7 +268,7 @@ statement.
   2026-07-30T04:53:38Z, with no grade retained, and is not a record for
   the repaired statement.
 - [x] Independent review of the repaired statement filed under
-  `evidence/verify/`: the first cycle as of 2026-09-17T18:18:48Z as a
+  `evidence/verify/`: the first cycle as a
   focused record (verdict refutation-failed; grade WITHHELD on an isolation
   boundary, no tier), and the second cycle at the same revision as the
   record of standing for that text (verdict refutation-failed; grade PASS

@@ -154,10 +154,9 @@ escalations, the window lemma on realized suffixes and free words
 (including index wrap), depth uniformity on the freshly
 regenerated table, and the sign-at-the-index counts; the k = 8
 table artifact regenerates into `evidence/output/` with a semantics
-header. The grade is the author's (tier 0). On 2026-10-07 the
-proof's Lemma 2 range was corrected from every step t to every step
-t < r, since the anchor t = r of Lemma 1 has rho_r = 0 (proof,
-Lemmas 1 and 2).
+header. The grade is the author's (tier 0). The proof's Lemma 2
+holds at every step t < r, not at the anchor t = r of Lemma 1, where
+rho_r = 0 (proof, Lemmas 1 and 2).
 
 ## Roadmap
 

@@ -67,7 +67,3 @@ at k = 11 (3^10 = 59049 principal variables, one per class mod 3^11
 with m = 2 mod 3, and, on the page-5 reading of the auxiliary index
 set, 3^9 = 19683 auxiliary variables, with their inequality rows)
 is the only reason it has not been done in-tree.
-On 2026-10-07 this page's system size was corrected from 3^11
-residue classes, and its k = 11 route from a published point and an
-appendix construction that the paper does not supply, and its
-lower-rung variant from a bar at L104's 27/64 to L191's 41/64.

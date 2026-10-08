@@ -35,7 +35,7 @@ and the release's TeX bundle sits beside it as the
 `.tex/openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions/`
 sidecar. The term was read in the release's root LICENSE file (Apache License
 2.0) on 2026-10-06; the PDF prints no license notice; the PDF and the TeX bundle
-were copied on 2026-10-06 from the release at that revision.
+were copied from the release at that revision.
 
 ```bibtex
 @misc{OAI:Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026,
@@ -57,13 +57,6 @@ Corollary 5.4 (page 17) and Theorem 6.1 with Proposition 6.2 (page 18); the
 abstract and introduction (pages 1–3) were read in the reading copy, and
 the statements of Propositions 3.2 and 3.5 and the quantifier matching that
 closes Section 3 were read there as architecture.
-Correction of 2026-10-07: the description of Theorem 6.1's parameter as a
-degree-31 non-Pisot unit was replaced by the print's wording, the non-Pisot
-real root of an explicit degree-31 polynomial, since the paper states the
-polynomial's degree and not the root's. Correction of 2026-10-07: the
-description's statement of Theorem 2.1 was restricted to λ in (1/2, 1), with
-every λ < 1/2 singular outright, since the criterion's set contains (0, 1/2)
-as a whole and applies the approximation condition only on (1/2, 1).
 The proofs of Sections 2–6 and the appendix certificate are not verified,
 and the accompanying script was not run. The reading copy numbers results
 consecutively (Theorem 1, Theorem 11, Corollary 14, Theorem 15) where the

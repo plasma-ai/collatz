@@ -22,16 +22,17 @@ Jeffrey C. Lagarias, *The 3x+1 Problem and Its Generalizations*, American
 Mathematical Monthly **92**(1) (1985), 3–23,
 [DOI 10.2307/2322189](https://doi.org/10.2307/2322189).
 
-The public [CECM full text](https://www.cecm.sfu.ca/organics/papers/lagarias/paper/html/paper.html)
-is dated January 16, 1996. Its revision is not interchangeable with the original
-journal pagination or historical cutoff. The [author's bibliography](https://websites.umich.edu/~lagarias/3x%2B1.html)
-identifies the later reprint in CMS Conference Proceedings **20** (1997), 305–331.
-The journal print is held as JSTOR's PDF of the article, downloaded on
-2026-09-22 (UTC) from the stable URL `https://www.jstor.org/stable/2322189`
-(the article is not open access): the file opens with JSTOR's cover page,
-which carries its terms-of-use notice and the download stamp, followed by
-21 PDF pages carrying the printed pages 3–23, with a text layer. This card
-claims no redistribution right. Held as
+The public [CECM full
+text](https://www.cecm.sfu.ca/organics/papers/lagarias/paper/html/paper.html) is
+dated January 16, 1996. Its revision is not interchangeable with the original
+journal pagination or historical cutoff. The [author's
+bibliography](https://websites.umich.edu/~lagarias/3x%2B1.html) identifies the
+later reprint in CMS Conference Proceedings **20** (1997), 305–331. The journal
+print is held as JSTOR's PDF of the article, downloaded (UTC) from the stable
+URL `https://www.jstor.org/stable/2322189` (the article is not open access): the
+file opens with JSTOR's cover page, which carries its terms-of-use notice and
+the download stamp, followed by 21 PDF pages carrying the printed pages 3–23,
+with a text layer. This card claims no redistribution right. Held as
 [lagarias_1985_generalizations.pdf](lagarias_1985_generalizations.pdf):
 1,008,519 bytes. The article pages print no notice (the cover's terms are
 JSTOR's platform terms), the Crossref record carries no license field, and the

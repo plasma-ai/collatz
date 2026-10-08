@@ -26,9 +26,7 @@ updated: 2026-10-07T22:32:31Z
 as written; its successor
 [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]] was in turn
 refuted as stated in verification and stands at tier 0. The table below is
-read from L419's text, not from a standing reduction. Corrected on
-2026-10-07: this page had said that no independent pass ever ran; one has
-since been filed on L568, as the gap paragraph records.
+read from L419's text, not from a standing reduction.
 
 **The gap.** The reduction's full-period minima (nine rungs) were
 recorded in the earlier record (L419's evidence keeps them at

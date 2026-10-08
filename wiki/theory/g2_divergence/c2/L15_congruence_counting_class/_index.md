@@ -166,10 +166,8 @@ ladder itself lives behind
 raise-the-certified-ladder door]]: push k and the search caps, chase the sup
 question sup_k gamma*_k = 1. No record of that review (revision, scope, verdict,
 grade) is retained under `evidence/verify/`, so it confers no tier. On
-2026-10-07 the Significance note on the charter map was corrected (the
-T-tree and C-tree of b coincide only for b != 4 (mod 6); the T-tree is
-always contained in the C-tree), and the proof's Krasikov-Lagarias comparison was
-corrected (their x^0.84 is Theorem 6.1 at k = 11, not at level 3^9).
+2026-10-07 the proof's Krasikov-Lagarias comparison was corrected (their
+x^0.84 is Theorem 6.1 at k = 11, not at level 3^9).
 
 ## Roadmap
 

@@ -48,12 +48,11 @@ door-side composition (bar clause 3).  The law is carried as L592
 (proved, tier 0, author-recorded; import-conditional on the `u ≠ 1`
 face).
 
-The standing rows are read at their live tiers: L577, L328, L29, L379,
-L579, and L134 are tier 1; L578 and L580 are tier 0 (as of 2026-09-18
-they read tier 1); L381 and L591 are tier 0 and L521 is tier 1 (on the
-acceptance record under its card's
-`evidence/verify/refutation_review_2/`). Everything new on this page
-is author-recorded only.
+The standing rows are read at their live tiers: L577, L328, L29, L379, L579, and
+L134 are tier 1; L578 and L580 are tier 0 (they read tier 1); L381 and L591 are
+tier 0 and L521 is tier 1 (on the acceptance record under its card's
+`evidence/verify/refutation_review_2/`). Everything new on this page is
+author-recorded only.
 
 ## 1. The W-uniform endpoint law
 

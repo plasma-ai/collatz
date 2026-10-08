@@ -29,13 +29,7 @@ all eleven carve-out mismatch keys (audit.json).
 ***
 
 **Status: open (as a reformulation coordinate); the universal desert
-form is refuted — witnesses below. Tier 0 (author-recorded).** On
-2026-10-07 the display of the import's dominant case below was
-corrected: it had carried the power form
-`ord_{M_π}(2^S) > 2^Δ · M_π^{Δ/S}`, which the import page proves
-unsatisfiable at every primitive supercritical pattern; the desert
-threshold `2^Δ/S` with loss `O(log² M)` matches the repaired demand in
-its generic case `M_π < 2^S`.
+form is refuted — witnesses below. Tier 0 (author-recorded).**
 
 **The reformulation.** Direction: FOREIGN ⇒ import (a proved desert
 would imply the import's dominant case; the equivalence makes it

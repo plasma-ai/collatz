@@ -32,12 +32,7 @@ gcd-23 census witness, with a two-mutation scratch-copy audit.
 ***
 
 **Status: open; tier 0.** Author-recorded at the rungs stated below;
-nothing here asserts a tier the tree can warrant. On 2026-10-07 the
-weld-closure summary was brought to tape_weld_dichotomy's repaired
-statement (the former exhaustive vacuous-or-false dichotomy over
-prefix-determined rules is refuted there and replaced by lift freedom),
-and the exact-rational disjointness this page drew from
-eventually_periodic_tif, refuted there, was withdrawn.
+nothing here asserts a tier the tree can warrant.
 
 ## Would deliver
 

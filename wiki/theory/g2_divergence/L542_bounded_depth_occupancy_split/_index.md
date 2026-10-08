@@ -139,8 +139,7 @@ door and L566's superseded statement at author-recorded standing; no proof of
 them is filed in this repository, and L566's batch verification found that
 L540--L542 do not warrant them.  They stand in the statement's OPEN part as
 what this row owes, never as conclusions; the row's status judges the asserted
-part only.  On 2026-10-07 the statement was re-scoped to what the tree proves,
-moving (a), (b) and (d) to the open part, and the identity was labeled (M).
+part only.
 
 **How to verify.** Run `python3 evidence/main.py --quick` (the default run and
 `--quick` execute the same checks); [_proof.md](_proof.md) writes out the

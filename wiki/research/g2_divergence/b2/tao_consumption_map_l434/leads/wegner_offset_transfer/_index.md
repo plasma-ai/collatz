@@ -31,9 +31,7 @@ beta. Wegner's preprint is not held, so what is said of it below is
 an unchecked summary. Literature is tier-0 context throughout;
 nothing below asserts standing, and the transfer remains open until
 the door itself records how the class import supplies its beta
-clause. Corrected 2026-10-07: the door and the sibling headline pin
-no longer carry a digit-block rider, and the held Tao text is the
-arXiv v7, not the publisher edition.
+clause.
 
 **The observation.** The
 [[research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import/_index|character_sum_import

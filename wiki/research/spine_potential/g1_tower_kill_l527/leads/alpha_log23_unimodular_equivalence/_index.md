@@ -40,9 +40,7 @@ transported to `alpha` at the same exponent; no measure strong enough
 to pay arm 1's rate demand is asserted — the transducer arm's rider
 and the cycles front's out-of-reach fence are both carried verbatim.
 What this lead does is merge demand sites and transport
-infrastructure and fences: one rotation, three fronts. (Corrected
-2026-10-07: this paragraph and the rungs paragraph previously said
-no measure appears anywhere here, against the L328 transport below.)
+infrastructure and fences: one rotation, three fronts.
 
 ## The identity and the splice
 

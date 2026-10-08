@@ -28,7 +28,7 @@ updated: 2026-10-05T06:03:24Z
 
 The held file is the slide deck posted at
 `https://aseemrb.me/assets/pdf/Ostrowski-Decision-Algorithms.pdf` on the
-author's page, fetched 2026-09-21: 123 PDF pages in slide format (128 mm by
+author's page, fetched: 123 PDF pages in slide format (128 mm by
 96 mm), the overlays of 47 numbered frames ("1/47" to "47/47"), with a text
 layer. The title frame reads "Decision Algorithms for Ostrowski-Automatic
 Sequences, Aseem Baranwal, Supervised by Jeffrey Shallit, School of Computer

@@ -80,8 +80,7 @@ carries an OCR text layer that garbles formulas and Greek letters; the
 statements below were read on the page images except where the digest
 records a text-layer reading. The pages read carry no printed usage notice.
 The Crossref record carries no license field, and the publisher's
-page could not be read on 2026-10-02 (DOI 10.2307/2371431); the term is
-unstated.
+page was not read (DOI 10.2307/2371431); the term is unstated.
 
 Distinct from the companion paper
 [[morse_hedlund_1938_symbolic_dynamics/_index|Morse–Hedlund (1938), Symbolic Dynamics]],
@@ -309,7 +308,7 @@ text layer only; Theorem 11.5, Corollaries 11.1–11.2 and Theorem 11.6
 statements only; §§ 11–12 beyond these were not read. No proof is
 verified.
 
-Disclosure: on 2026-10-07 two card-side readings were corrected, the
+Disclosure: two card-side readings were corrected, the
 digest's account of (8.6), which now makes the trajectory of frequency
 γ = α(1 + α)^{−1} the one whose derived trajectory has frequency α, and
 the Theorem 5.3 page's correspondence, which now pairs the upper

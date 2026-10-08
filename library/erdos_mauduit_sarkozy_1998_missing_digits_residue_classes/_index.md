@@ -27,27 +27,25 @@ updated: 2026-10-07T11:44:41Z
 
 ## Source and access
 
-P. Erdős, C. Mauduit and A. Sárközy, *On arithmetic properties of
-integers with missing digits I: distribution in residue classes*,
-Journal of Number Theory **70** (1998), 99–120. DOI
-[10.1006/jnth.1998.2229](https://doi.org/10.1006/jnth.1998.2229). The
-running head reads "Journal of Number Theory 70, 99–120 (1998)" with
-"Article No. NT982229"; the first page gives the authors' affiliations
-as the Mathematical Institute of the Hungarian Academy of Science,
-Budapest (Erdős), the Institut de Mathématiques de Luminy, Marseille
-(Mauduit) and the Department of Algebra and Number Theory, Eötvös
-Loránd University, Budapest (Sárközy), and records "Communicated by
-Alan C. Woods" and "Received July 18, 1996". The held file is the
-publisher's PDF, fetched 2026-09-22 from
-`https://www.sciencedirect.com/science/article/pii/S0022314X98922296/pdf`
-(the article's open-archive PDF link on ScienceDirect, whose per-request
-query string is not recorded). It has 22 PDF
-pages carrying the printed pages 99–120, the publisher's 1998 typeset
-file with a text layer that drops the diacritics and renders many
-symbols wrongly (ε, ≤, ⊂, − and the script letters), so displays must
-be read on the page images; the first page prints "Copyright © 1998 by
-Academic Press" and "All rights of reproduction in any form reserved."
-and no license notice. Held as
+P. Erdős, C. Mauduit and A. Sárközy, *On arithmetic properties of integers with
+missing digits I: distribution in residue classes*, Journal of Number Theory
+**70** (1998), 99–120. DOI
+[10.1006/jnth.1998.2229](https://doi.org/10.1006/jnth.1998.2229). The running
+head reads "Journal of Number Theory 70, 99–120 (1998)" with "Article No.
+NT982229"; the first page gives the authors' affiliations as the Mathematical
+Institute of the Hungarian Academy of Science, Budapest (Erdős), the Institut de
+Mathématiques de Luminy, Marseille (Mauduit) and the Department of Algebra and
+Number Theory, Eötvös Loránd University, Budapest (Sárközy), and records
+"Communicated by Alan C. Woods" and "Received July 18, 1996". The held file is
+the publisher's PDF, fetched from
+`https://www.sciencedirect.com/science/article/pii/S0022314X98922296/pdf` (the
+article's open-archive PDF link on ScienceDirect, whose per-request query string
+is not recorded). It has 22 PDF pages carrying the printed pages 99–120, the
+publisher's 1998 typeset file with a text layer that drops the diacritics and
+renders many symbols wrongly (ε, ≤, ⊂, − and the script letters), so displays
+must be read on the page images; the first page prints "Copyright © 1998 by
+Academic Press" and "All rights of reproduction in any form reserved." and no
+license notice. Held as
 [erdos_mauduit_sarkozy_1998_missing_digits_residue_classes.pdf](erdos_mauduit_sarkozy_1998_missing_digits_residue_classes.pdf):
 261,795 bytes.
 

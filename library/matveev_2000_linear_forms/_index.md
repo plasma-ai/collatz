@@ -28,17 +28,17 @@ updated: 2026-10-07T19:37:08Z
 
 E. M. Matveev, *An explicit lower bound for a homogeneous rational linear form
 in the logarithms of algebraic numbers. II*, Izvestiya Mathematics **64**(6)
-(2000), 1217–1269. [DOI](https://doi.org/10.1070/im2000v064n06ABEH000314).
-The [Math-Net primary record](https://www.mathnet.ru/eng/im314) identifies the
-English translation and links its [full text](https://www.mathnet.ru/php/getFT.phtml?jrnid=im&option_lang=eng&paperid=314&what=fullteng).
-The original language is Russian. No arXiv identifier or explicit
-redistribution license was established. The English translation's PDF,
-Math-Net.Ru's file at that full-text link, is held:
-fetched 2026-09-21; 53 PDF pages carrying the printed pages 1217–1269 of the
-translation, with a text layer, the first page also giving the Russian
-original's pagination, Izvestiya RAN: Ser. Mat. 64:6, 125–180. Held as
-[matveev_2000_linear_forms.pdf](matveev_2000_linear_forms.pdf): 526,302
-bytes. Page 1 prints "© 2000 RAS(DoM) and LMS"; no license is stated.
+(2000), 1217–1269. [DOI](https://doi.org/10.1070/im2000v064n06ABEH000314). The
+[Math-Net primary record](https://www.mathnet.ru/eng/im314) identifies the
+English translation and links its [full
+text](https://www.mathnet.ru/php/getFT.phtml?jrnid=im&option_lang=eng&paperid=314&what=fullteng).
+The original language is Russian. No arXiv identifier or explicit redistribution
+license was established. The English translation's PDF, Math-Net.Ru's file at
+that full-text link, is held: fetched; 53 PDF pages carrying the printed pages
+1217–1269 of the translation, with a text layer, the first page also giving the
+Russian original's pagination, Izvestiya RAN: Ser. Mat. 64:6, 125–180. Held as
+[matveev_2000_linear_forms.pdf](matveev_2000_linear_forms.pdf): 526,302 bytes.
+Page 1 prints "© 2000 RAS(DoM) and LMS"; no license is stated.
 
 ## Digest and reading status
 

@@ -102,7 +102,7 @@ no template conclusion.
 
 ## Library note
 
-**2026-10-06.** A candidate explicit ingredient for the ceiling half,
+A candidate explicit ingredient for the ceiling half,
 recorded from
 [[../library/openai_2026_entropy_rate_dimension_formula_self_similar_measures/_index|the
 2026 release preprint on the entropy-rate dimension formula]], an

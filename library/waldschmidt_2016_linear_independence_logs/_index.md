@@ -33,7 +33,7 @@ prints no copyright or license statement; the term is unstated.
 
 Michel Waldschmidt, *Linear Independence of Logarithms of Algebraic
 Numbers* (lecture notes, IMSc Report 116 (1992), as the title page prints;
-version dated 29 August 2016). Chapter 12 (p. 12-4) restates Rhin's bound:
+version). Chapter 12 (p. 12-4) restates Rhin's bound:
 for rational integers b0, b1, b2 with B = max{|b1|, |b2|} >= 2,
 |b0 + b1 log 2 + b2 log 3| >= B^(-13.3), with the exponent 7.616 in place of
 13.3 only for sufficiently large B. An independent restatement consumed by

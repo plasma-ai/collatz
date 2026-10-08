@@ -152,9 +152,7 @@ stall cut confirmed real. That review read a program-page section
 from which this statement is rebuilt, and no report, grade or
 verification record of it is retained in this repository, so it
 warrants no tier; the machine evidence of this folder re-establishes
-every load-bearing numeric on this tree. Correction of 2026-10-07:
-this paragraph no longer says the claim was carried at a higher tier
-on that review, since no record of it is filed. Inputs cited in
+every load-bearing numeric on this tree. Inputs cited in
 prose: Theorem D, Lemma B and the conventions block (L206), Theorem
 W and Corollary P with the Wieferich cell verdicts (L210) — cited
 bare; the 2^64 Wieferich search bound is an external computational

@@ -108,8 +108,6 @@ face]] -- the G2' front's critical-line kill. In the values form,
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583
 (tier 0) records (R-a) and (R-b) as dissolved, not proved]], so this
 lead's F0 serves the defect-count form, not the values-form kill.
-(Corrected 2026-10-07: this paragraph formerly made the kill
-conditional on the sibling (R-a) door alone.)
 
 **Upgrade.** Derive a candidate absolute F0 from L188's
 anchor/even-site floors (or a return-time three-gap argument) at the

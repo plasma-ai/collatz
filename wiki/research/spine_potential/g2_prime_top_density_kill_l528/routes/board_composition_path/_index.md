@@ -55,7 +55,7 @@ re-implementation by a separate verifier). Its hypothesis normal form
 IS this spine's dependency list: the composite stands exactly on the
 re-scoped warranted clause sets of L565/L566/L567/L568 (as repaired on
 their pages) plus the DIV band it cites (L325 and L330 tier 1, L343 tier 0;
-as of 2026-09-17 L343 read tier 1); nothing in it leans on a
+L343 read tier 1); nothing in it leans on a
 refuted-as-stated clause.
 
 An end-to-end map on the G2' kill (a proof sketch in the sense of
@@ -129,7 +129,7 @@ entry 1.
    `R_p = x_p/(x_0 P_p)`, so FLOOR's finite `P_∞` plus `x_p → ∞` gives
    `R_p → ∞` — never cofinally tame in L393's own definition, on tier-0
    ground, with no second clock anywhere.
-5. **HELD — L343 (tier 0; as of 2026-09-17 it read tier 1) + L330 (tier 1)
+5. **HELD — L343 (tier 0; it read tier 1) + L330 (tier 1)
    + L341 (tier 0), the DIV artillery.** Dwell caps on distinct-values
    orbits, the run-mass identity, the single-residual reduction (FLOOR from
    Σ_j j·R_j·2^{-j} < ∞); L341's census core proved, analytic clauses at
@@ -199,7 +199,7 @@ entry 1.
     forced-structure legs only (F1) is proved there, and (F2), (F3) and the
     survivor-class reading sit in L396's open part.
 12. **HELD — L566 (tier 0), the four-gap reduction** composing L540–L545,
-    L402, L548 (tier 0, narrowed; as of 2026-09-18 it read tier 1) — riders
+    L402, L548 (tier 0, narrowed; it read tier 1) — riders
     carried verbatim: L544(e)'s margin quarantine, and L548's narrowed
     scope (the funnel weld citable only as residual naming; see the
     `exchange_weld` route on

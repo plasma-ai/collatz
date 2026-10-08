@@ -119,13 +119,7 @@ Tier 0, author-recorded: candidate proofs at their stated fences,
 recorded by the authoring chain after its own adversarial audit and
 an in-chain independent re-verification pass. Independent
 verification beyond tier 0 belongs to the verify channel; nothing
-here asserts it. On 2026-10-07 the statement's (N23**) and (N23.1)
-clauses were corrected from the bare symbols `alpha`, `M_l` and H1
-to symbols with their conventions named (`alpha = 2 - log_(3/2) 2`,
-N5's rotation number; `M_l` the exit-to-hit pass-gap of N20.2; H1
-the tower horn in L577(E)'s TENDING form), as the shared derivation
-(N5, N20, N20.2) and L577's clause (E) define them; the claim's
-meaning is unchanged.
+here asserts it.
 
 ## Roadmap
 

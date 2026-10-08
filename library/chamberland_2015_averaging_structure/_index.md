@@ -65,9 +65,8 @@ shortcut map (the smooth-flow claims L171/L177/L178), sourced from
 
 Read status: unread — no theory claim or research note consumes this paper's generating-function machinery, and no consumed statement has been read against the text. The smooth-flow claims' Chamberland dependency is the distinct 1996 extension paper linked above. This card is a bibliographic summary; a use of its averaging theorems must discharge its own source-reading obligation.
 
-Correction (2026-10-07): the desc and digest formerly described the paper as
-treating weighted averages over 3x+1 orbits and the structure behind a
-contracts-on-average heuristic; the print's averaging is the root-of-unity
+The paper does not treat weighted averages over 3x+1 orbits or the structure
+behind a contracts-on-average heuristic: its averaging is the root-of-unity
 residue data of Theorems 3.1 and 4.1 and its heuristic is the Montel
-normal-family argument, so a page citing this card for an orbit-contraction
-heuristic should re-read it.
+normal-family argument, so it does not ground an orbit-contraction
+heuristic.

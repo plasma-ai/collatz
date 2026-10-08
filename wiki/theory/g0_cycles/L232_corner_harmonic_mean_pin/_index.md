@@ -114,7 +114,7 @@ named here.
 
 **Literature.** [[../library/barina_2025_improved_verification_limit/_index|The
 Barina 2025 card grounds the C2 floor pin the pin clause consumes]]
-(Section 6 with Table 10, dated 2025-01-15: every positive start below
+(Section 6 with Table 10,: every positive start below
 2^71 reaches 1; computation not rerun; the 2020 report, coverage below
 2^68, does not supply this floor) -- its only non-claim input; every
 other quantity at the fixed cell is an exactly computed number.

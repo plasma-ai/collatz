@@ -132,7 +132,7 @@ all survivor states, realized dip levels exactly the Beatty set, per-class
 threshold audit against exact orbit values, the n = 1 tight-point data, and
 mutation probes (a parent-level survival test and a shifted Beatty law are both
 caught). The whole statement survived an independent fresh-context
-refutation-charge review as of 2026-09-18 (reviewer: a fresh-context
+refutation-charge review(reviewer: a fresh-context
 reviewer, Claude Fable 5.1; verdict **refutation-failed**), graded **PASS** by a
 separate fresh-context grader (Claude Fable 5.1), distinct from
 author and reviewer; the record is retained under
@@ -174,7 +174,7 @@ and L22, L492 and L493 are context only (F5); and the evidence index's `main.py`
 row carries no description (F6). The grade's PASS is the tier-1 acceptance: this
 card cites the grade (`grade.md`) and the report (`report.md`) and asserts no
 tier of its own. Per the grade's first condition the current text of
-[_proof.md](_proof.md) differs from the reviewed text as of 2026-09-18 by
+[_proof.md](_proof.md) differs from the reviewed text by
 exactly one addition: the parenthesis closing Step 2 ("the dipping a exists and
 the survivor count f_{j-1}(a) at that a is positive in the computed range") is
 replaced by the general realization witness 1^a 0^{j-1-a} with
@@ -192,7 +192,7 @@ the repair names those anchors and leaves the acceptance in force). The wording 
 F1 ("for every 1 <= j <= k" in the statement field and at the proof's opening
 definition) and the F6 description are not made here; each is an edit to a
 reviewed byte to be disclosed on this line when made. Dependency reading:
-`depends_on: [L20]`; L20 read proved, tier 1, no stale mark as of 2026-09-18 and
+`depends_on: [L20]`; L20 read proved, tier 1, no stale mark and
 reads the same in the live ledger at this filing; the proof takes from L20 the
 Terras bijection (definitional) and the threshold form n d_p > rho_p (a one-line
 consequence of the affine identity), both re-derived in the report and by the

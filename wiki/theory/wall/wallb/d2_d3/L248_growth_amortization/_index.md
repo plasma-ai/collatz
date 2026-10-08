@@ -254,12 +254,10 @@ under both readings for L200 and L558; their current tier-0 readings fail and
 therefore warrant no tier promotion. L196 is explicitly classified as
 attributive and non-load-bearing on this row; L559 read tier 1 at that grade
 and reads tier 0 on its live card (lowered for want of a retained record of
-its own; as of 2026-09-18 it read tier 1), and L247 passes in-batch. The old
+its own; it read tier 1), and L247 passes in-batch. The old
 L301/L246 invalidation has been replaced by live L558/L559 and the in-batch
 L247 edge. The commissioning grade removes the obsolete `standing: stale`
-marker and retains tier 0. On 2026-10-07 the alias-wall paragraph's
-"shifted-potential alias theorem" was corrected to L167's prose reading in
-its K = 1 proof section, which L167 does not state as a theorem.
+marker and retains tier 0.
 
 ## Roadmap
 

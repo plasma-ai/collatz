@@ -28,8 +28,8 @@ block capacities through j = 16, and the firing duplicate control.
 
 ***
 
-**Status: open.** The capacity law was scoped to blocks `j ≥ 1` on
-2026-10-07: block 0, the value 1 alone, exceeds the `1/6` cap.
+**Status: open.** The capacity law is scoped to blocks `j ≥ 1`: block
+0, the value 1 alone, exceeds the `1/6` cap.
 
 **The currency.** Odd points in dyadic block `j` (values in
 `[2^j, 2^{j+1})`) each fund `log2(1 + 1/(3x))` bits of supercritical

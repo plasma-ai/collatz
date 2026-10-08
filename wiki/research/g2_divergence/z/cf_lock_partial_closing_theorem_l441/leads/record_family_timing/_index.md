@@ -87,8 +87,7 @@ door prices the multiplicative demand. The g2z_all_scale door also
 records (R-a) and (R-b) as dissolved, not proved, in the values form
 by [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
 (tier 0), with the three-distance route to (R-b) serving only a
-sharper single-window statement. (Corrected 2026-10-07: this paragraph
-formerly read the face as closing in full on (R-a) alone.)
+sharper single-window statement.
 
 **Upgrade.** Mint the uniform-intercept first-entrance timing lemma
 as a standalone claim -- first entrances of {n beta + gamma} into

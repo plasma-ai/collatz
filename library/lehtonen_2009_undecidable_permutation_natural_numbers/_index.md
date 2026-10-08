@@ -37,9 +37,9 @@ Eero Lehtonen, *An undecidable permutation of the natural numbers*, in
 Reachability Problems (RP 2009), O. Bournez and I. Potapov (eds.), Lecture
 Notes in Computer Science 5797, Springer, 2009, 120–126. Held as
 [lehtonen_2009_undecidable_permutation_natural_numbers.pdf](lehtonen_2009_undecidable_permutation_natural_numbers.pdf):
-a PDF assembled on 2026-10-07, without recompression, from four screen
-captures of the publisher's online chapter made on the same day; PDF page 1
-shows the chapter's pages 120–121, page 2 shows 122–123, page 3 shows
+a PDF assembled, without recompression, from four screen captures of the
+publisher's online chapter; PDF page 1 shows the chapter's pages 120–121,
+page 2 shows 122–123, page 3 shows
 124–125 and page 4 shows page 126, and every page cited below is the
 chapter's printed page. The publisher's PDF is not held, no reading copy is
 kept beside the file, and the chapter's URL and DOI were not recorded when
@@ -95,7 +95,7 @@ original one.
 
 **Read status: claims checked; proof not verified.** Problems 1 and 2,
 Theorem 1, the coding (Definition 1), the sets S_A, S_D, S_H and Algorithm 1
-were read clause by clause on the page captures on 2026-10-07; Lemmas 1–5 and
+were read clause by clause on the page captures; Lemmas 1–5 and
 the proof in Section 5 were read as exposition and are not verified.
 
 **Bears on.**

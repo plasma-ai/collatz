@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T16:20:00Z
-updated: 2026-10-03T01:54:24Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps

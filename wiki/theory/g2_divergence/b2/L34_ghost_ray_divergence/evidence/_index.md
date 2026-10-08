@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:39:18Z
-updated: 2026-10-03T01:58:43Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence

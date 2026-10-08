@@ -65,5 +65,4 @@ at tier 0 ([[theory/g2_divergence/z/L363_rotation_constant_budget/_index|L363]])
 and the spliced pieces still await verification.
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
 (tier 0) records both of L441's residuals as dissolved, not proved, in the
-values form. (Corrected 2026-10-07: this page formerly listed the
-rotation-constant bound as open.)
+values form.

@@ -46,10 +46,6 @@ anchor-clearance route are filed as
 and everything here that mentions the clearance rides them at that row's
 standing. This entry bounds nothing, kills nothing, and leaves L528 exactly as
 open as it found it. Tier 0 by construction; lead language throughout.
-Corrections of 2026-10-07: the clearance clauses are cited at L577's tier 1,
-not as unaudited; L566's no-go and design law and L565's DIV-face closure are
-cited as the superseded statements those rows dropped when re-scoped; and the
-FLOOR corollary for the route ranking reads FLOOR as held by L683.
 
 ## Mechanism — why the reformulation could matter
 

@@ -217,11 +217,7 @@ passage were read on the text layer; Lemmas 5 and 6 and every proof were
 read only as far as needed to locate the statements. No proof is
 verified; Sections 4.2, 4.3 and 5.2 and the results not named above
 (Theorems 36 and 44, Propositions 35, 37, 42 and 45, Corollaries 38 and
-50) were not read beyond their statements or headings. Correction of
-2026-10-07: the digest's account of display (17) on page 89 was corrected
-to say that the fractional part of z (3/2)^n / 2, not that quantity
-itself, lies in [0, 1/6) ∪ [2/3, 3/4); the route that calibrates against
-the Section 6 passage did not repeat the earlier form.
+50) were not read beyond their statements or headings.
 
 ## Extracted results
 

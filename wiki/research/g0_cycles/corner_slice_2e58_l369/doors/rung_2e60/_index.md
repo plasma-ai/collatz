@@ -32,15 +32,15 @@ endpoint pair or endpoint inclusion convention, and no complete surviving
 scan/accounting record for the purported scanned remainder. The length
 does not identify a runnable interval or establish the remainder's coverage.
 These inputs must be recovered before a bounded completion can be specified.
-Inside the repository they are absent: as of 2026-09-21, a search of
+Inside the repository they are absent: a search of
 the history then reachable for the gap figure, written with and without
 thousands separators (`git log -S` on the raw figure over that history, and
 `git grep` for both forms at that revision), finds it in prose at six places
 (this page twice, the L369 card, its proof, its bounded-scanner contract and
 the corner-slice collection page), none with an endpoint pair, an inclusion
 convention or a remainder record, and otherwise only as an unrelated
-`check_x` value in an L205 Terras certificate output present from the
-initial import of 2026-07-26 until its removal on 2026-08-05. The search
+`check_x` value in an L205 Terras certificate output that the repository
+once held and has since removed. The search
 keys on the figure, so a record stating the endpoints without the length
 would escape it, and absence outside the repository is not certified.
 

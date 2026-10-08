@@ -114,11 +114,11 @@ at tier 0, its original statement refuted as stated by independent
 verification and re-scoped in place (the elementary coset
 dictionary unconditional with proof, the reduction conditional on
 an inventory theorem no page supplies, the windowed table finite
-data with an independent recomputation); on 2026-10-07 this lead's
-reads of L568 were brought to the re-scoped card: the superseded
-RECURSIVE DOMAIN and BOTH PRIMES clauses are no longer cited as
-live, and the former EXACTNESS and BOTH SIGNS reads are its
-ZERO-RUN and TWIN DICTIONARY clauses. L337 stands at its author's
+data with an independent recomputation); this lead reads L568 on
+the re-scoped card: the superseded RECURSIVE DOMAIN and BOTH PRIMES
+clauses are not cited as live, and the former EXACTNESS and BOTH
+SIGNS reads are its ZERO-RUN and TWIN DICTIONARY clauses. L337
+stands at its author's
 tier 0, L239's
 reduction reads tier 0 as well (its review material is retained
 without a report or grade), and the m92_residue door is a target,

@@ -33,7 +33,7 @@ matches L536's two named promotion obligations -- the independent
 n=1200 exact-rational bracket recomputation and the unproved
 "complexity == n+1" factor enumeration -- to machinery already
 standing in-tree: the L494/L495 certified exact-rational bracket
-engine (L494 and L495 tier 0; as of 2026-09-18 each read tier 1, each
+engine (L494 and L495 tier 0; each read tier 1, each
 verify folder retaining the review's checker without a report or
 grade) and L348(c)'s integer-only Sturmian complexity proof (tier 0),
 with one weld to check (the enumerated factor set must be the

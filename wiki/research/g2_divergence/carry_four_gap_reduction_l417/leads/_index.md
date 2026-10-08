@@ -58,6 +58,4 @@ table (FRACTRAN, tag, transducer, borrow machine, affine walk, and
 later intake rows) is filed on its page, with the fence as its
 exclusion row; what would sharpen the pair is the fence's own upgrade,
 the Eskin-Fisher-Whyte statement at citation grade and the DL(2,3)
-identification of the {2,3} shadow. This paragraph was corrected on
-2026-10-07: it had called the fence a ban on vertex-transitive machines
-and the filed costume table an upgrade still owed.
+identification of the {2,3} shadow.

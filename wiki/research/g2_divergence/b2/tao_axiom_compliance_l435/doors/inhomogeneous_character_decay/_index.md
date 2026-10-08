@@ -57,9 +57,8 @@ bounded multiplicative cocycle -- genuinely new work, since the
 recursion structure of the Syracuse random variable's Fourier
 coefficients uses offset constancy in its self-similarity step.
 
-**2026-10-06.** Two unrefereed 2026 release preprints joined
-[[../library/dynamics_rigidity|the rigidity shelf]] as prospective sources
-for [GAP-J2b]:
+**Prospective sources.** Two unrefereed 2026 release preprints on
+[[../library/dynamics_rigidity|the rigidity shelf]] bear on [GAP-J2b]:
 [[../library/openai_2026_entropy_rate_dimension_formula_self_similar_measures/_index|the
 entropy-rate dimension formula for self-similar measures on the line]]
 (dim_H mu = min{1, h_RW/chi} for every finite real self-similar measure,
@@ -80,5 +79,5 @@ worth recording: the dimension paper's Section 4 conditions the coding on
 block types and treats the law as a mixture of translates of conditional
 laws, an archimedean shape of route (i) above, but the mixture is
 controlled through entropy, not character sums, and nothing in it
-transfers to Z_3 or to offset-dependent self-similarity. The gap is
-unchanged; the hooks are prospective.
+transfers to Z_3 or to offset-dependent self-similarity. The gap stays
+open; the hooks are prospective.

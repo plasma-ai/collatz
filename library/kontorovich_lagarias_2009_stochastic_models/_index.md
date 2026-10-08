@@ -65,8 +65,8 @@ account: **claims checked, author comparison only**, for the clauses of
 Theorems 4.1–4.4 and the selected definition/model/statistic text at the
 locations above. The separately labeled two-segment passage was compared
 as source prediction/discussion; its Figure 4.4 reference and empirical
-comparison were not validated, and its slopes, recomputed against its vertices
-on 2026-10-07, show a misprint: the printed second slope
+comparison were not validated, and its slopes, recomputed against its
+vertices, show a misprint: the printed second slope
 $(\frac12\log\frac34)^{-1}\approx-0.1453$ disagrees with the vertices'
 $\frac12\log\frac34\approx-0.1438$; L192's rrw_extremal_shapes lead records
 the misprint and reads the descent at $-0.1438$. The account records the

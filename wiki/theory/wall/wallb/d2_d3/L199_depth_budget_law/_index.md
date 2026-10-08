@@ -272,12 +272,7 @@ day; the record is filed at
 and with it the acceptance of 2026-07-27 warranted the statement as it
 stood from 2026-09-17 until 2026-10-07, and the card was at tier 1
 from 2026-10-02 until the refutation of 2026-10-07. Earlier on
-2026-10-07 the Significance was corrected to stop describing
-L543(d)/(e) as the input to L566's DEEP branch and L567's witness (i),
-which belong to those claims' superseded statements, and the Area
-frame was repointed to the door-2 stratum index, which frames this
-row; those two corrections left the statement field unchanged. Also
-earlier on 2026-10-07 the statement's FENCE heuristic was corrected
+2026-10-07 the statement's FENCE heuristic was corrected
 from "the 2^(n-1-d) heuristic" to "about 2^(n-2-d) members of exact
 depth d (2^(n-1-d) of depth >= d)": the histogram's leads 65359,
 33018, 16395 are exact-depth counts (`evidence/main.py` check 5), near
@@ -295,16 +290,16 @@ every pinned census number by a structurally disjoint word-side DFS
 (no orbit iteration on the counting path), re-derived the bijection by
 explicit inverse construction, re-ran the frozen author evidence from
 committed bytes, and filed a clean dependency check — the only
-consumed premise, L167, stood at tier 1 at verdict filing (L167 reads
-tier 0 in the live ledger since it was lowered on 2026-09-17); the
+consumed premise, L167, stood at tier 1 at verdict filing (L167 was
+later lowered to tier 0); the
 SETTING import is definitional with the definition displayed inline.
 The commissioner's verdict is refutation-failed / contract met. The
 adopted keeper legs and the graded report live at
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/_index|evidence/verify]].
 The acceptance is read at its filing and covers the statement as frozen
 there; the graded statement comparison of 2026-10-02 (see Standing)
-carried it to the field as reworded on 2026-09-17. Inspected on
-2026-10-07 against the refutation's witness: the refuted sentences
+carried it to the field as reworded on 2026-09-17. Inspected
+against the refutation's witness: the refuted sentences
 ("ZERO depth budget: no residue-class family realizes ...", "existence
 at unbounded scale is OPEN" and "open both ways") stand verbatim in the
 copy it examined (`evidence/assets/frozen_subject/_index.md.txt`), with

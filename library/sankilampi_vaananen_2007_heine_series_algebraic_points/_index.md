@@ -38,7 +38,7 @@ title, the authors, the abstract, "Mathematics Subject Classification
 measure of linear independence"; the last page gives the authors'
 address (Department of Mathematical Sciences, University of Oulu). The
 held file is the publisher's PDF, Springer's per-article download,
-fetched 2026-09-22 through
+fetched through
 `https://doi.org/10.1007/s00025-006-0240-2` (the paper is not open
 access; the file prints no license notice, and this card claims no
 redistribution right). It has 13 PDF pages carrying the printed pages
@@ -195,10 +195,8 @@ window γ < M/(M − 1) (as printed) and pins the minimal case
 (d = D = U = 1, n = N = 0) at M̃ = 5, M = φ², whose window φ ≈ 1.618
 covers log₂3 ≈ 1.585, the window equalling 2 iff M = 2; all of this
 agrees with (6)–(7), and (5) admits γ = log₂3 for every
-M < log₂3/(log₂3 − 1) ≈ 2.71. The lead's text before 2026-09-22 left M
-unpinned and tied covering log₂3 to M = 2; the lead records that
-change. Its "window ladder-only" description of the shelf matches the
-print's points α_t q^p.
+M < log₂3/(log₂3 − 1) ≈ 2.71. Its "window ladder-only" description of
+the shelf matches the print's points α_t q^p.
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|The cyclotomic_hankel_2adic_window route]]
 lists the paper in its three-print wall with the same D = 2
 specialization (M̃ = 17, threshold (√17 + 1)/4) as terminating on the

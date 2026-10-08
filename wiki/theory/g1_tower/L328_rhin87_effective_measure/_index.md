@@ -190,7 +190,7 @@ threshold value, its interval, and the safe rounding direction
 53/100 > log2(1/ln 2). Tier 1, citing the grade of the independent
 refutation-charge whole-claim review retained under
 [[theory/g1_tower/L328_rhin87_effective_measure/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
-as of 2026-09-18 the reviewer (fresh-context session,
+the reviewer (fresh-context session,
 Claude Fable 5.1; `report.md`) attacked the transcription of Rhin's
 (7) against the held primary's p. 160 and the pinned Wu page, the
 H = p >= 2 hypothesis seam, the kappa bracket two-sidedly with its
@@ -222,34 +222,28 @@ takes effect once this claim stands at tier 1, with no new review of
 L376. The reviewed text is the current mathematical text: the
 statement field and `evidence/main.py` are unchanged since the
 review's subject revision of 2026-09-17, `_proof.md` differs from it
-by a separator line added below its heading on 2026-10-01 (no
-words changed; noted 2026-10-03) and by the source glosses of
-2026-10-07 recorded below, and the filing of 2026-09-18 changed
-this card's body, `evidence/_index.md` and the `evidence/verify/`
-pages only. Two companion pages the review read
+by a separator line added below its heading (no words changed) and
+by the source glosses of 2026-10-07 recorded below, and the filing of
+2026-09-18 changed this card's body, `evidence/_index.md` and the
+`evidence/verify/` pages only. Two companion pages the review read
 changed afterwards, outside the statement, the proof and
-`evidence/main.py`: on 2026-09-22 the Rhin proposition page's
-asymptotic companion (8) was corrected to the print's `H >= H_0` (the
-bound (7) this claim imports is unchanged, and the record's attack A1
-says the proof never uses (8)), and on 2026-09-23 the
-excluded-families entry of `sources_and_sharpening.md` was corrected
+`evidence/main.py`. The Rhin proposition page's asymptotic companion
+(8) was corrected to the print's `H >= H_0` (the bound (7) this claim
+imports is unchanged, and the record's attack A1 says the proof never
+uses (8)), and its read status records that the chapter prints no
+proof of (7), only the computation it rests on (the best simultaneous
+approximations of ln 2 and ln 3 for q <= 7.32 * 10^12, p. 160) -- the
+Proposition's statement and this claim's derivation are unchanged,
+and the tier never certified Rhin's proof. In
+`sources_and_sharpening.md`, the excluded-families entry was corrected
 to read Matveev's Corollary 2.3 (display (2.6), p. 1219) as a
-polynomial measure excluded by constants, not shape; and on 2026-10-06
-the same page's "Candidate families examined and excluded" list gained
-a non-source entry for the release manuscript on the irrationality
-exponent of pi; and on 2026-10-07 that examined text changed in three
-places: the Rhin proposition page's read status records that
-the chapter prints no proof of (7), only the computation it rests on
-(the best simultaneous approximations of ln 2 and ln 3 for
-q <= 7.32 * 10^12, p. 160) -- the Proposition's statement and this
-claim's derivation are unchanged, and the tier never certified Rhin's
-proof; the Simons-de Weger corroboration in
-`sources_and_sharpening.md` cites p. 11 (the proof of Lemma 12) and
-the authors' later revision, which was not compared with the published
-text; and its Waldschmidt citation names IMSc Report 116. On 2026-10-07
-the `desc` also regained the "under the u=1 depth-reduction formula"
-qualifier (the grade's Finding 2). On 2026-10-07 `_proof.md`
-section 2 was corrected to the print's `H >= H_0` for companion (8),
+polynomial measure excluded by constants, not shape; the "Candidate
+families examined and excluded" list gained a non-source entry for
+the release manuscript on the irrationality exponent of pi; the
+Simons-de Weger corroboration cites p. 11 (the proof of Lemma 12) and
+the authors' later revision, which was not compared with the
+published text; and its Waldschmidt citation names IMSc Report 116.
+On 2026-10-07 `_proof.md` section 2 was corrected to the print's `H >= H_0` for companion (8),
 to place the integrals over [2, 3] and [3, 4] in Rhin's Appendix
 (p. 162) as the route to (8), not (7), and to drop a sentence saying
 the evidence run checks a hash of the Wu page image, which it does
@@ -275,8 +269,7 @@ stack every return-side kill is priced against]].
   triple-route L3 certification, both planted negative controls, and
   the consumption threshold (294.03, 294.05) by two unrelated routes.
 - [x] Tier 1: the record under
-  `evidence/verify/refutation_review/` -- the subject as of
-  2026-09-18 and paths, the fresh-context reviewer's report
+  `evidence/verify/refutation_review/` -- the subject and paths, the fresh-context reviewer's report
   (verdict refutation-failed) with its runnable check, and the
   separate grader's grade (PASS, tier 1 asserted for the derivation
   from Rhin's (7), the CF-control form and the consumption

@@ -46,7 +46,4 @@ the discontinuity failure point named). The
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival author argument]]
 proves N3(k) = Theta(k^(-3/2) 2^{H(log_3 2) k}) at author standing:
 the limit exists and equals the entropy floor, so no certified upper
-rate below that floor is possible if the argument stands. Corrected
-on 2026-10-07: this page said any strictly better upper rate must
-re-consume prefix constraints, which L498's filed review (Finding 1)
-showed false at the convergent 306/485.
+rate below that floor is possible if the argument stands.

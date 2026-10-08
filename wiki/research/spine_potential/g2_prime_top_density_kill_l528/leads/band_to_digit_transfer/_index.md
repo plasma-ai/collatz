@@ -38,10 +38,10 @@ mathematical rung stated in place — candidate proof unless marked
 otherwise — checked by two independent fresh-context
 re-implementations and an audit re-derivation (four implementations
 total), working hygiene rather than a tier. The cited rows are
-consumed at their live `wiki/lemmas.md` standing. Correction
-(2026-10-07): the demand-law flank's attribution of the `1.7095`
-complexity slope to a published Dubickas bound is marked unchecked —
-L544(c) records the slope from quoted pages and names no author.
+consumed at their live `wiki/lemmas.md` standing. The demand-law
+flank's attribution of the `1.7095` complexity slope to a published
+Dubickas bound is unchecked — L544(c) records the slope from quoted
+pages and names no author.
 
 **Reconciliation note (discharged by the fold).** The independent
 filing formerly at
@@ -1098,7 +1098,7 @@ qualifier.
 
 The exact layer's four sections (A), (B), (D) and (E′) were adjudicated, as
 the Verification record above states, on the six-claim batch report of an
-independent fresh-context verifier dated 2026-07-30, whose retained copy of
+independent fresh-context verifier, whose retained copy of
 2026-09-09 is
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/report|report]]:
 (A) and (E′) refutation-failed; (B) and (D) refuted-as-stated and repaired in

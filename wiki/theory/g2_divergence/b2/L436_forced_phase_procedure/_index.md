@@ -168,7 +168,7 @@ finding (no positive control in the filed evidence) is supplied by
 the review's harness, retained verbatim under
 [[theory/g2_divergence/b2/L436_forced_phase_procedure/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg without a report or grade; it confers no tier.
-On 2026-10-07 the statement's Part II was corrected from treating
+The statement's Part II was corrected from treating
 (b1, b3) = (1, 7) as a Level-M member to stating it as a map of the
 same form outside Level M, refuted on Ax4's clauses by the argument of
 Part I, which uses only those clauses and the map's form (source: L33's

@@ -178,7 +178,7 @@ of the survival class plays the x2-invariant role -- with L497/L498
 supplying the dimension data; and run the statement against the
 grave's obstruction before developing the proposed import further.
 
-**2026-10-06, method note.**
+**Method note.**
 [[../library/openai_2026_entropy_rate_dimension_formula_self_similar_measures/_index|The
 2026 release preprint on the entropy-rate dimension formula]] (an
 unrefereed manuscript; claims checked, proofs not verified) claims

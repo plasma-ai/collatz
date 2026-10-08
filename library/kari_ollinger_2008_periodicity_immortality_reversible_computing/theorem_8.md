@@ -45,9 +45,9 @@ periodic.
 
 **Read status: claims checked; proof not verified.** The statement and the
 proof sketch were read on page 9 and the full proof on page 19 of the held
-preprint on 2026-10-07, with Theorem 7 and its remarks (pages 8–9). The
-proof: for an RTM A = (S, Σ, T) without periodic configurations, the complete
-RTM A' = (S × {+, −}, Σ, T') runs A forwards in the states (s, +) and
+preprint, with Theorem 7 and its remarks (pages 8–9). The proof: for an RTM
+A = (S, Σ, T) without periodic configurations, the complete RTM
+A' = (S × {+, −}, Σ, T') runs A forwards in the states (s, +) and
 backwards in the states (s, −), switching direction where the running copy
 halts (the local rule is displayed on page 19); A' is complete and
 reversible, and it is periodic iff every configuration of A is periodic or

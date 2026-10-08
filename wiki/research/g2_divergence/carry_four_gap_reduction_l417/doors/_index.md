@@ -60,7 +60,4 @@ closes kill(CARRY) by no theorem in this corpus: under
 [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]]'s
 conditional template they are named obligations inside the branch
 hypotheses, and the DEEP hypothesis also needs a proved event
-inventory and the L548-to-L568 conductor/subgroup weld. This
-paragraph was corrected on 2026-10-07: it had read the four as an
-exhaustive residual whose kill closes kill(CARRY), with the coset
-inequality as the whole DEEP branch.
+inventory and the L548-to-L568 conductor/subgroup weld.

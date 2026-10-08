@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:47:33Z
-updated: 2026-10-03T02:19:59Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/models_computation/L497_m3_survival_growth_floor/evidence

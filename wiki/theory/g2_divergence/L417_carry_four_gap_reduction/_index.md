@@ -123,19 +123,15 @@ bookkeeping predicate alone. The mathematical core was carried forward as
 fresh-context verification refuted it as stated -- the four-gap
 exhaustiveness, the branch theorems and both design laws -- and re-scoped L566
 in place to a conditional branch template, author-recorded at tier 0; no
-standing transfers from the quoted inputs. This paragraph and the desc were
-corrected on 2026-10-07: they had called L566 the corrected whole proposition
-and the core unrefuted. The statement text was reworded to remove predecessor
-identifiers and stale standing glosses; its mathematical content is unchanged;
-there is no verification record to update because the claim has had no
-independent verification. On 2026-10-07 the retained statement's DEEP and
-RIDER clauses were found to cite L418's deep-funnel object and L419's missing
-object as live warrants for the DEEP residual, although both cards are refuted
-as written and their successors L567 and L568 were refuted as stated, L567's
-record finding no one-object identification; the retained text is left as
-written, with that defect noted here. On 2026-10-07 the Area frame link was
-corrected: it had said the chapter frames L417 as kill(CARRY) reduced to
-exactly four named gaps, a framing the chapter gives to neither row.
+standing transfers from the quoted inputs. The statement text was reworded
+to remove predecessor identifiers and stale standing glosses; its
+mathematical content is unchanged; there is no verification record to update
+because the claim has had no independent verification. The retained
+statement's DEEP and RIDER clauses cite L418's deep-funnel object and L419's
+missing object as live warrants for the DEEP residual, although both cards
+are refuted as written and their successors L567 and L568 were refuted as
+stated, L567's record finding no one-object identification; the retained text
+is left as written, with that defect noted here.
 
 **Artifact record.** The original statement and argument below are retained as
 the artifact of record. Their old standing and roadmap language is historical,

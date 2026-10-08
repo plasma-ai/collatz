@@ -180,11 +180,10 @@ empties (c)'s eventually-periodic alternative per run for every
 j >= 3 (the dwell cap holds outright there), collapses (d)'s
 in-block twin cycle sparsity bound L*(j) to zero, and certifies
 that the j = 2 exception list every consumer of the L343/L413 pair
-must name is complete. On 2026-10-07 the proof's Lemma 4- constancy step
-was corrected from f^{-i}(seam) = f^{-(i-1)}(gamma-) to
+must name is complete. The proof's Lemma 4- constancy step uses
 f^{-(i+1)}(seam) = f^{-i}(gamma-), the set an arc point meeting the seam
-after i + 1 steps lies in; it is still inside S_{L-1} for i <= L - 2, so
-the lemma stands.
+after i + 1 steps lies in (not f^{-i}(seam) = f^{-(i-1)}(gamma-)); it is
+inside S_{L-1} for i <= L - 2, so the lemma stands.
 
 **What this claim does NOT assert.** No twin analog of L330's
 run-mass identity is claimed, so the plus side's reciprocal-floor

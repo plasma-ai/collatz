@@ -133,8 +133,7 @@ Supercomputing 77 (2021) 2681-2688 published 2^68,
 [[../library/barina_2020_convergence_verification/_index|the cycles shelf holds the Barina
 convergence-verification paper this floor lineage starts from]]; the 2^71
 floor is D. Barina, J. Supercomputing 81 (2025), art. 810, Section 6 and
-Table 10: every positive integer below 2^71 converges, as of 2025-01-15,
-[[../library/barina_2025_improved_verification_limit/_index|the shelf's
+Table 10: every positive integer below 2^71 converges,[[../library/barina_2025_improved_verification_limit/_index|the shelf's
 2025 card holding that published coverage]] -- the floor is a PARAMETER
 of the lemma and each instance states its floor).
 C4: 0 < Lambda <

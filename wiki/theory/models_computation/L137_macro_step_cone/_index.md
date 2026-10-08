@@ -196,11 +196,10 @@ cells (the direct LP duals for the j%16 pair being retained) is the
 door; the refutation surface (independent encoder, independent simplex,
 independent table re-derivation) is recorded at the
 [[research/models_computation/macro_step_cone_l137/doors/refute_the_cone/_index|refute_the_cone]]
-door. On 2026-10-07 the statement's j%16 citation was corrected to name L138's
-D' corollary for the D' cell, as [_proof.md](_proof.md) decides it, and its
-gloss "no direct LP dual is on disk" to "none among the committed
-certificates", since the reviewer's direct duals are retained under
-`evidence/verify/`. No Lean declaration exists for this claim in this tree.
+door. The statement's j%16 citation names L138's D' corollary for the D'
+cell, as [_proof.md](_proof.md) decides it, and its gloss says no direct LP
+dual is among the committed certificates, since the reviewer's direct duals
+are retained under `evidence/verify/`. No Lean declaration exists for this claim in this tree.
 
 ## Roadmap
 

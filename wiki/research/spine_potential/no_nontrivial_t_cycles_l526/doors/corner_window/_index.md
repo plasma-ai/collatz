@@ -107,28 +107,22 @@ sensitive to the measured additive constant. Tier 0, elementary.
 
 ***
 
-**Status: open.** On 2026-09-05 the third amendment was rewritten: Lemma
-D's depth-91 absorbing-tail error bound is recorded as refuted-as-stated,
-the N_occ >= 2^70.02 and >= 2^68.09 figures as conditional on a finite-net
-transfer, and the parity-cylinder floor as not held. The independent
-verification that refuted that error bound has no report retained in this
-repository: the five-subject report under `evidence/verify/` (2026-07-31)
-does not read block_compression and reads this page only as a Subject-5
-fence input (corrected 2026-10-07). On 2026-09-17 the standing
-sentence of the relative_phase_wall item above stopped asserting tier 1 on
-the parent countersign and says instead that the item was reviewed whole
-under the refutation charge with refutation failed, that the grader's record
-is not retained, and that no claim tier applies. On 2026-09-22 the
-mixed_exponent_prime_frontier route, which that verification read among
-its Subject 3 comparison inputs, gained a paragraph recording that the
+**Status: open.** The third amendment records Lemma D's depth-91
+absorbing-tail error bound as refuted-as-stated, the N_occ >= 2^70.02
+and >= 2^68.09 figures as conditional on a finite-net transfer, and the
+parity-cylinder floor as not held. The independent verification that refuted
+that error bound has no report retained in this repository: the five-subject
+report under `evidence/verify/` (2026-07-31) does not read block_compression
+and reads this page only as a Subject-5 fence input. The
+mixed_exponent_prime_frontier route, which that verification read among its
+Subject 3 comparison inputs, has since gained a paragraph recording that the
 Shorey (1980) primary is held and that its Corollary (page 22), read on
 the page image, gives the sqrt((log m) log log m) bound, while the row's
 log m power is Bugeaud's 1998 improvement, recorded from that note's
-abstract and not held. On 2026-10-07 the seventh amendment and the
-three-threshold pattern were re-scoped to padic_depth_wall's Theorems 6
-and 7 (the 3-adic leg is closed only at depths m <= A/6, invertible moduli
-only up to the slack bound), and the eighth amendment's dual phase was
-corrected to `e(+kt/Delta)`.
+abstract and not held. The seventh amendment and the three-threshold pattern
+are scoped to padic_depth_wall's Theorems 6 and 7 (the 3-adic leg is closed
+only at depths m <= A/6, invertible moduli only up to the slack bound), and
+the eighth amendment's dual phase is `e(+kt/Delta)`.
 
 **The way in.** The corner window is where the cycle front's
 next exclusions have a measured computational cost rather than

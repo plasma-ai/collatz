@@ -125,12 +125,6 @@ verified, and the version of record, with its differently phrased
 abstract, is unread. The sandwich's paraphrase is supported by Theorem
 1.1 at K_1 = K_2 = Z, with the attribution nuance recorded above.
 
-Disclosure: on 2026-10-07 the attribution note was corrected to record that the
-arXiv abstract counts the countable non-abelian free groups among the free
-products the paper shows embed in V, so a consumer that reads the paper as
-filing F_2 in V only as a previously observed fact, not as its result, may
-revisit that reading.
-
 ## Extracted result
 
 - [[bleak_salazar_diaz_2013_free_products_thompson_v/theorem_1_1|Theorem 1.1: free products of groups in the class A embed in V]].

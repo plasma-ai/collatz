@@ -50,7 +50,7 @@ L528. Bridge obligation, both directions priced:
 invariant, so subsystem tools apply where nothing applies to a bare time
 subsequence. The periodic stratum of P_V is repelled by held rows:
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]'s NPT
-alternative (tier 0; as of 2026-09-18 it read tier 1) and
+alternative (tier 0; it read tier 1) and
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]
 T3's floor shape (tier 0) price approach to a periodic pd point at
 2^m <= d·y + a, with d = 1 exactly at realized cycles — the trivial-cycle

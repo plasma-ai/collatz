@@ -129,7 +129,7 @@ narrowing the missing-ingredient hunt to the value/anchor channel]].
 (E)/(O) text, and the corollary's proof inlines in full the two steps
 it shares with the transported bound's argument, so no external
 citation is load-bearing. The sole `depends_on` row, L88, reads tier 0
-in the live ledger (as of 2026-09-17 it read tier 1); this page
+in the live ledger (it read tier 1); this page
 consumes only its Definition R1 text, not its theorem, so the review
 finding below that no Tier-0 cite is load-bearing still holds. The
 pre-O scoping sentence -- terminal E-runs are unconstrained, and

@@ -34,10 +34,7 @@ with denominator exactly 3^36, and the window certificates
 **Status: open lead (tier 0, author-recorded). The candidate proof has
 had no non-author audit; this page records the candidate exactly as
 its transcription of the published algebra and the attached exact
-checks warrant it.** On 2026-10-07 the transcription shelf and the
-reopening events were brought to the retrieval record (D2 retired
-negative, D3 alone unread), and the lens's carries were written as the
-integers `3^i − 2^i`.
+checks warrant it.**
 
 ## The candidate (the transposed criterion)
 

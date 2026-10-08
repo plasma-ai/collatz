@@ -78,9 +78,7 @@ statement beyond that, and the reading matches the print.
 preprint page 4, read clause by clause; the adjacent at-least-k-hit
 definition (1.11) and Theorem 1.5(1) distinguish the sets. Theorem 1.2
 with displays (1.4)–(1.5), preprint page 3, read on the page image for the
-route's caution. Proofs not verified. Correction of 2026-10-07: the result page states the counted range
-as printed, n ≤ X in display (1.9) and 1 ≤ n ≤ X in the proof's (3.2), in
-place of a gloss n ≥ 0 taken from equation (1.2).
+route's caution. Proofs not verified.
 
 ## Extracted result
 

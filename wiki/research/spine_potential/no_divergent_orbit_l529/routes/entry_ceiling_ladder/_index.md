@@ -29,11 +29,9 @@ sub-linear score band: E-words (theta -> +infinity, summable deficit)
 whose odd-point count below the p-th odd time grows like p^beta,
 beta < 1 -- the residual enemy ground after the score dichotomy
 narrows E and the linear strata fall to their own instruments.
-Corrected 2026-10-07: the desc had called the full ceiling a
-strengthened Garcia-Tal "with no published partial"; the held paper's
-window bound (6) and Corollary 1 (p. 249) already give a power-saving
-count of a divergent orbit's points below X, so what print lacks is
-an o(X^epsilon) count.
+The held Garcia-Tal paper's window bound (6) and Corollary 1
+(p. 249) already give a power-saving count of a divergent orbit's
+points below X, so what print lacks is an o(X^epsilon) count.
 
 ## The coordinate (band = occupancy)
 

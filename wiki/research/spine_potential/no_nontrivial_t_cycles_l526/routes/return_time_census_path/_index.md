@@ -28,9 +28,7 @@ shared-prefix class recursion (the r2 plank's design datum).
 
 ***
 
-**Status: open.** On 2026-10-07 link 7's corner-band envelope margin was
-corrected from about 2^72 to about 2^62.9 below the window floor; the
-conclusion it supports is unchanged.
+**Status: open.**
 
 An end-to-end map on the G0 kill, per the map form of `docs/anatomy.md` —
 lead language throughout; the map asserts navigation, never standing. It is

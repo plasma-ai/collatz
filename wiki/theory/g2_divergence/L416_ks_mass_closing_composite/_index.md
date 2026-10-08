@@ -93,10 +93,7 @@ scope, threshold pin and source-cap defects on L565's defect record), and L565
 carries, re-scoped in place, only a conditional KS-mass cashing lemma under
 five named financing hypotheses, author-recorded at tier 0. No standing
 transfers from the quoted inputs, and no unconditional KS-mass bound or DIV
-closure survives on either row. On 2026-10-07 this paragraph, the description
-and the refutation page were corrected to record L565's re-scope; they had
-presented L565 as the live corrected proposition and the mathematical core as
-unrefuted. The statement text was reworded
+closure survives on either row. The statement text was reworded
 to remove predecessor identifiers and stale standing glosses; its mathematical
 content is unchanged; there is no verification record to update because the
 claim has had no independent verification.

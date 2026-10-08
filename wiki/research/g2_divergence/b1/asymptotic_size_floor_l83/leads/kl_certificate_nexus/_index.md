@@ -27,11 +27,6 @@ updated: 2026-10-07T22:29:16Z
 **Status: open.** Author-recorded navigation, its load-bearing quotes
 read off the live corpus pages and the held source; the literature
 values are tier-0 context, and nothing here asserts standing.
-On 2026-10-07 this page's k = 3 and k = 11 system sizes, its account
-of the paper's appendix, and its L175 gap and warrant wording were
-corrected against the held preprint, the exact_lp_certification door
-and L175's card, and its certified bar was corrected from L104's 27/64
-to L191's 41/64.
 
 **Where it points.** Three cards in two areas -- this claim and
 L148 on the b1 ladder, L175 on the wall -- wait on one finite

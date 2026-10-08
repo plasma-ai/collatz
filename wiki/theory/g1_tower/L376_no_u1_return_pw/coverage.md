@@ -116,8 +116,7 @@ disjoint routes and moved zero downstream numbers; display riders
 (a threshold printed 42.91 that is 42.90; 86.09 display-rounded; the
 8,061 harvested validation pairs are occurrences, 118-140 distinct
 per fence) travel here so no page of this subtree re-inflates them.
-Two corrections of 2026-10-07 follow the refutation review's
-Findings 2 and 4: the exceedance list above had omitted (267, 75),
+Two corrections follow the refutation review's Findings 2 and 4: the exceedance list above had omitted (267, 75),
 and sec 3 had labeled the ~4.25e9 reach "at natural E" though it is
 the (N+2)-form return-natural slice; neither moves a ladder constant
 (100 is the maximum through a_229, 964 through a_329) or a table

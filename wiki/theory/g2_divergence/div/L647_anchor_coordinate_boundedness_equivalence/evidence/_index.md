@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T09:11:32Z
-updated: 2026-10-03T01:52:11Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence

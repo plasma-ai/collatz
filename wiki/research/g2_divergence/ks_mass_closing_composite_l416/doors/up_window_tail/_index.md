@@ -20,10 +20,7 @@ updated: 2026-10-07T22:33:06Z
 
 ***
 
-**Status: open.** On 2026-10-07 this page was corrected: it had offered
-a finite extension of the exact certificate as a way to close the gap
-and called the closing a bounded extension, while L565's defect record
-(G2) gives a countermodel that satisfies any finite-range package.
+**Status: open.**
 
 **The gap.** The far-band cap's exact-integer certificate range is
 j in [994, 100000]

@@ -189,8 +189,8 @@ leg already provides the independent second route this claim needs. No
 record of that review (revision, scope, verdict, grade) is retained
 under `evidence/verify/`, so it confers no tier.
 
-On 2026-10-07 a review of this card against L89 found that the corollary's
-894 floor had no retained certificate. L89's proof puts its committed
+A review of this card against L89 found that the corollary's 894
+floor had no retained certificate. L89's proof puts its committed
 vector's cap constant at about 896.4 (recomputed: 896.42), not 893.9...,
 so re-seeding M* at root size A is certified only for A at or above that
 constant. The fresh-Perron leg power-iterates (T v)_a = (1/2) v_{2a} +

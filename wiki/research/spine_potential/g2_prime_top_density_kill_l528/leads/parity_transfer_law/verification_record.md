@@ -30,18 +30,16 @@ clause (not a closed finite-state dynamics).
 warranted only in its stated carrier-specific sense — no general
 finite-automaton impossibility and no downstream G2-prime kill is obtained.
 
-**Dependency reading of record:** the transfer proof consumes no external
-claim — it is the displayed integer recurrence, a representative bound, and
-unit arithmetic. On the conservative reading that the sign/twin context is
-premise-bearing, the live rows read at the pass were L146 and L147 (proved,
-then tier 1), L260 and L261 (proved, then tier 2), and L683 (proved, read
-tier 1 on 2026-08-05), none stale at that revision; L34 is the ghost
-identification target, and L528 is the open target, not a premise. No
-load-bearing citation sat below tier 1 at that revision. Those tiers are
-the ones read at the pass, not current standing: the ledger as read on
-2026-10-07 carries L146, L147, L260, L261 and L683 as proved at tier 0.
-The verdict is unaffected, since the transfer proof consumes none of
-them.
+**Dependency reading of record:** the transfer proof consumes no external claim
+— it is the displayed integer recurrence, a representative bound, and unit
+arithmetic. On the conservative reading that the sign/twin context is
+premise-bearing, the live rows read at the pass were L146 and L147 (proved, then
+tier 1), L260 and L261 (proved, then tier 2), and L683 (proved, read tier 1),
+none stale at that revision; L34 is the ghost identification target, and L528 is
+the open target, not a premise. No load-bearing citation sat below tier 1 at
+that revision. Those tiers are the ones read at the pass, not current standing:
+the ledger as read carries L146, L147, L260, L261 and L683 as proved at tier 0.
+The verdict is unaffected, since the transfer proof consumes none of them.
 
 ## No tier asserted
 

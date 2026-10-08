@@ -33,8 +33,8 @@ PDF, `paper.pdf` in the release, is retained as
 and the release's TeX bundle sits beside it as the
 `.tex/openai_2026_single_fold_diophantine_representations/` sidecar. The term
 was read in the release's root LICENSE file (Apache License 2.0) on 2026-10-06;
-the PDF prints no license notice; the PDF and the TeX bundle were copied on
-2026-10-06 from the release at that revision.
+the PDF prints no license notice; the PDF and the TeX bundle were copied from
+the release at that revision.
 
 ```bibtex
 @misc{OAI:Single-fold-Diophantine-representations-September-24-2026,
@@ -59,7 +59,7 @@ results by section and letters its appendices; the reading copy numbers the
 results consecutively (Theorem 1, Corollary 2, Definition 3, Lemma 4,
 Proposition 5, Lemmas 6 and 7, Lemma 13, Proposition 14) and leaves its
 section headings unnumbered. The labels and statements were read on the page
-images of the held PDF on 2026-10-07; locations give the print's page and the
+images of the held PDF; locations give the print's page and the
 reading copy's line. No proof is verified, and the release's Lean material
 was not examined.
 

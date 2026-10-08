@@ -20,9 +20,9 @@ updated: 2026-10-07T21:14:20Z
 ***
 
 Walled: each probe lands green, and the designs are preserved as
-evidence legs so the wall is re-checkable, not archival. Corrected
-2026-10-07: the depth ledger is tight per phase, at the max-t-closing
-phases only, as the claim's proof states.
+evidence legs so the wall is re-checkable, not archival. The depth
+ledger is tight per phase, at the max-t-closing phases only, as the
+claim's proof states.
 
 **The approach.** Break the claim by attacking its weakest joints:
 

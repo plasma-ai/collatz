@@ -24,11 +24,10 @@ updated: 2026-10-07T20:56:12Z
 ***
 
 **Status: open.** Lead language throughout; nothing here asserts a tier
-beyond its cited ledger rows. On 2026-10-07 the Terras attribution was
-narrowed to what the print states (a Beatty-type condition on stopping-time
-values; the continued-fraction reading is this lead's), Theorem E's
-conclusion was restated as printed, and the twin's empty CT cell was
-relocated to the door that records it.
+beyond its cited ledger rows. The Terras attribution is what the print
+states (a Beatty-type condition on stopping-time values; the
+continued-fraction reading is this lead's), and Theorem E's conclusion is
+given as printed.
 
 **The design law.**
 [[../library/lagarias_1985_generalizations/_index|Lagarias 1985]]

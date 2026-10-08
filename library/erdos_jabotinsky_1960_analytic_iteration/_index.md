@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T19:28:24Z
+updated: 2026-10-08T00:02:58Z
 ---
 
 # Erdos–Jabotinsky (1960): On analytic iteration
@@ -46,4 +46,8 @@ the Chamberland extension]], at fixed points with multipliers 1/2 and
 3/2 rather than the multiplier-1 case the paper treats, and no page
 there consumes this paper yet.
 
-Read status: unread — no consumer; the card summarizes the paper's subject (complete analytic iterates of z + f_2 z^2 + ..., scope read on the page images of pages 361–362 on 2026-10-07) but records no statement read against the text, and no corpus page consumes it (the smooth-flow family is named as the prospective hook only). An open prior-art debt named as such.
+Read status: unread — no consumer; the card summarizes the paper's subject
+(complete analytic iterates of z + f_2 z^2 + ..., scope read on the page images
+of pages 361–362) but records no statement read against the text, and no corpus
+page consumes it (the smooth-flow family is named as the prospective hook only).
+An open prior-art debt named as such.

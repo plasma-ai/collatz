@@ -180,7 +180,7 @@ character_sum_import/), each stated exactly. The source quantifiers of
 [IMPORT-CS] are pinned at Proposition 1.17 of the held v7 (see
 Significance), so what remains of that import is the identification of
 the class Syracuse variable with the source law and the beta transfer.
-On 2026-10-07 the statement's gap clause was corrected from "the
+The statement's gap clause was corrected from "the
 unpinned quantifiers of [IMPORT-CS]" to the class identification and
 beta transfer of [IMPORT-CS], its source quantifiers pinned at Tao's
 Proposition 1.17 (held arXiv:1909.03562v7, printed/file page 12). Any future attack

@@ -27,9 +27,7 @@ as written; its successor
 four-gap exhaustiveness, branch theorems and both design laws refuted in
 verification and is re-scoped to a conditional branch template (tier 0). The
 gap below is a named obligation, (SAT-G2/SEAM), inside that template's SAT
-hypothesis, not one gap of a proved four-gap reduction. The design-law
-sentence under Ways in was corrected on 2026-10-07: it had cited the SAT
-design law as binding on any eventual kill.
+hypothesis, not one gap of a proved four-gap reduction.
 
 **The gap.** The earlier record's saturation chain states two
 gaps with exact quantifiers; G1 (the Cesaro upgrade) has its own

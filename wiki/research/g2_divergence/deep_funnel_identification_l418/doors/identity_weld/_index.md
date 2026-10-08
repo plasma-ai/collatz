@@ -19,10 +19,7 @@ updated: 2026-10-07T21:07:34Z
 
 ***
 
-**Status: open.** On 2026-10-07 the transport paragraphs below were
-restated: the conductors divisible by \(3^{2k_1}\) are S-unit conductors
-\(2^A-1\), not shown to be conductors of L419's recursively generated
-family, and the transport is about events of that family's kind.
+**Status: open.**
 
 **The certified scope.** The pointwise strata floors, refuted as worded,
 stand in repaired form as

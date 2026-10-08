@@ -79,10 +79,8 @@ refinements -- on x == 11 (mod 32) the class is L with probability
 while L563(e) asserts no stronger irreducibility (refining by the
 normalized odd part mod 8 preserves the kernel), so a pointwise use
 of NK is dead, a sub-stratum use must check its refinement, and the
-brick is a theorem, not a judgment. An earlier wording of this
-paragraph, corrected on 2026-10-07, read the law as failing on every
-refined stratum, the irreducibility sentence L563 records as
-refuted. The missing chain semantics are named at
+brick is a theorem, not a judgment. The missing chain semantics
+are named at
 [[research/wall/wallk/mirror_calculus_package_l563/leads/nk_departure_chain_naming/_index|nk_departure_chain_naming]].
 Criterion SBC is deliberately absent from L563: its missing
 definitions and fabrication risk live at

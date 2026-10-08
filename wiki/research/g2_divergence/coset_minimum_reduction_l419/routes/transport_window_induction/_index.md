@@ -35,9 +35,8 @@ bound.
 
 **Status: open.** The door's first opener (the
 transport-recursion induction, general form) made concrete, with two
-independent derivations converging on the same mechanism. On 2026-10-07 the
-citations of L568's (MISSING) and BOTH SIGNS clauses were repointed: L568's
-re-scoped statement carries neither label; the missing bound is its
+independent derivations converging on the same mechanism. L568's statement
+carries no (MISSING) or BOTH SIGNS clause: the missing bound is its
 windowed_minimum_bound door, and the sign clause is its TWIN DICTIONARY
 clause (2).
 

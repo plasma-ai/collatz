@@ -34,7 +34,7 @@ and the release's TeX bundle sits beside it as the
 `.tex/openai_2026_quasi_isometric_recognition_virtually_polycyclic_groups/`
 sidecar. The term was read in the release's root LICENSE file (Apache License
 2.0) on 2026-10-06; the PDF prints no license notice; the PDF and the TeX bundle
-were copied on 2026-10-06 from the release at that revision.
+were copied from the release at that revision.
 
 ```bibtex
 @misc{OAI:quasi-isometric-recognition-of-virtually-polycyclic-groups-September-24-2026,
@@ -57,7 +57,7 @@ Sections 2–10 and the appendix on Lipschitz representatives (pages 6–64
 and 70–71; lines 78–1426 and 1536–1553). The paper numbers its results by
 section; the reading copy numbers them consecutively (Theorem 1, Corollary 2,
 Definition 3, Theorem 4, Lemma 49, Proposition 51). The labels and statements
-were read on the page images of the held PDF on 2026-10-07; locations give the
+were read on the page images of the held PDF; locations give the
 print's page and the reading copy's line. No proof is verified here, and the
 release's Lean material was not examined.
 

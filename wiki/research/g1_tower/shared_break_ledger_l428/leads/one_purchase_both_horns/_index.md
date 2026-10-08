@@ -151,7 +151,7 @@ recursion on L351, the routing on the L527/L528 doors. The index-3 factor-4
 mechanism is quoted as what it is on L567's identity_weld door —
 author-recorded candidate, not independently audited. L567's original
 CONSEQUENCE clause, refuted as stated, is cited above as route motivation
-only, never as a live pricing (corrected 2026-10-07). Each cited result
+only, never as a live pricing. Each cited result
 keeps the standing its own page records and nothing here moves it; this
 entry asserts navigation and possibility, never standing —
 author-recorded lead material. No link supplies the

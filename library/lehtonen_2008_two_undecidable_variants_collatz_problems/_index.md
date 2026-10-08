@@ -44,7 +44,7 @@ revised 5 August 2008, accepted 25 August 2008; doi
 10.1016/j.tcs.2008.08.029). Held as
 [lehtonen_2008_two_undecidable_variants_collatz_problems.pdf](lehtonen_2008_two_undecidable_variants_collatz_problems.pdf),
 the publisher's PDF of the journal article, five pages numbered 596–600,
-retrieved from the publisher's site on 2026-10-07 (the fetch URL was not
+retrieved from the publisher's site (the fetch URL was not
 recorded; the DOI link is https://doi.org/10.1016/j.tcs.2008.08.029); page
 numbers below are the journal's. Terms: the first page prints "© 2008
 Elsevier B.V. All rights reserved." under the abstract and in its front-matter
@@ -103,7 +103,7 @@ halts on w_0.
 
 **Read status: claims checked; proofs not verified.** The statements of
 Problems 1 and 7, Conjectures 2 and 3, Definition 4, Lemma 5 and Theorems 6
-and 8 were read clause by clause on the page images on 2026-10-07; the two
+and 8 were read clause by clause on the page images; the two
 proofs (pages 598–600) were read as exposition, and the injectivity and
 surjectivity case analysis of Theorem 8's f was not checked. The converter's
 reading copy prints both bracket codes of Definition 4 as C′([ ]) where page

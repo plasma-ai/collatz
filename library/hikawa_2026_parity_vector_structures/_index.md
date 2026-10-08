@@ -18,11 +18,11 @@ updated: 2026-10-07T19:29:45Z
 
 ***
 
-Kazunobu Hikawa, *Finite-Dimensional Combinatorial and Arithmetic Structures
-of Parity Vectors for the Accelerated Collatz Map*,
-[author publication record](https://www.researchgate.net/publication/408442963_Finite-Dimensional_Combinatorial_and_Arithmetic_Structures_of_Parity_Vectors_for_the_Accelerated_Collatz_Map),
-DOI 10.13140/RG.2.2.29894.84804/1. The record identifies v2.1 with an
-author upload dated 2026-08-02.
+Kazunobu Hikawa, *Finite-Dimensional Combinatorial and Arithmetic Structures of
+Parity Vectors for the Accelerated Collatz Map*, [author publication
+record](https://www.researchgate.net/publication/408442963_Finite-Dimensional_Combinatorial_and_Arithmetic_Structures_of_Parity_Vectors_for_the_Accelerated_Collatz_Map),
+DOI 10.13140/RG.2.2.29894.84804/1. The record identifies v2.1 with an author
+upload.
 
 **Read status: unread**; selected primary HTML was inspected, but the
 consumed statements have not been compared with the exact pages. The v2.1

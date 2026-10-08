@@ -42,7 +42,7 @@ map of record]] as its arithmetic leg.**
 THEOREM U at gap 1 reads `m'·2^{d'+1} = 3^d·m + 1`
 ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1);
 [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561]](e) (tier 0;
-as of 2026-09-18 it read tier 1) reads `2^e·M_n(k) = 1 + 3^n·t`. These are
+it read tier 1) reads `2^e·M_n(k) = 1 + 3^n·t`. These are
 the SAME integer identity with slots renamed,
 `(e, n, M, t) ↔ (d'+1, d, m', m)`: the current mantissa is a
 representative of the address `(−, −d)` mod `2^{d'+1}`, and the next
@@ -74,7 +74,7 @@ Raw direction "proved coset-minimum floor ⟹ demand rate law" DIES at
 conductor transport: the S-unit floors live at `|2^A − 3^K|`, the G1
 demands at prime powers, and
 [[theory/g2_divergence/L557_any_defect_pointwise_identity/_index|L557]](c) (tier 0;
-as of 2026-09-18 it read tier 1) walls the family crossing — the
+it read tier 1) walls the family crossing — the
 two-prime coset minimum operates within one conductor, never across
 families. Raw converse dies on disjoint quantifier domains
 (orbit-conditional windows vs all-window conductor arithmetic). The
@@ -285,11 +285,7 @@ is the `+1` leaving every conductor unabsorbed beyond the unit rungs).
 duality identity (THEOREM U at `g = 1` against L561(e), the same
 integer identity under the stated slot renaming), both shared-realizer
 exhibits (`2^13·59 = 3^6·663 + 1`; `2^28·1768513 = 3^16·11028287 + 1`),
-and two-sign completeness were each machine-walked and hold. On
-2026-10-07 the duality section was brought to L596's repaired statement:
-the floor form `m' = r + q·3^d` with its genuine iff in place of "its
-iff-form false", both next-modulus exclusions in the two-sign sentences,
-and the segment `7 ≤ j ≤ 9` for the large exhibit. Clause 3
+and two-sign completeness were each machine-walked and hold. Clause 3
 withholds S-unit-scope novelty language until the primary-source pass
 lands. The duality lemma is minted as L596; the linear-forms import
 row is L591. The mint shrinks g1 to burst-gap + composition and closes

@@ -19,8 +19,7 @@ updated: 2026-10-07T22:31:16Z
 
 ***
 
-**Status: open.** On 2026-10-07 the window trilemma's citation was
-corrected from L566's statement, which no longer quotes it, to L540.
+**Status: open.**
 
 **The gap.** The reduction's second gate wants a window
 instrument surviving both of the carrier's fences. The original

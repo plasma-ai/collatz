@@ -48,9 +48,9 @@ Two files are held. The full article is held as the Göttingen
 digitization centre's scan of the volume,
 `https://gdz.sub.uni-goettingen.de/download/pdf/PPN365956996_0065/LOG_0016.pdf`
 (the DigiZeitschriften record `365956996_0065|log16` names the same
-digitization), fetched 2026-09-22: 15 PDF pages, of which page 1 is the
-centre's cover sheet (the work's record and its terms of use: access for
-noncommercial educational, research and private purposes, publication
+digitization): 15 PDF pages, of which page 1 is the centre's cover
+sheet (the work's record and its terms of use: access for noncommercial
+educational, research and private purposes, publication
 and reproduction reserved to the library's written permission) and pages
 2–15 carry the printed pages 199–212, one per PDF page, as page images
 with no text layer; page 212 prints "(Eingegangen am 24.April [sic] 1989)".

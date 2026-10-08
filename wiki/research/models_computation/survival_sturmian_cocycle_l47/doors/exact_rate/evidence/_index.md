@@ -24,7 +24,7 @@ Lean import closure, conferring no tier.
 This directory holds an exploratory Lean formalization of the Construction and
 Lemmas 3–4 of
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/mather_language_lift|the
-matrix-lift argument]] as of 2026-09-15: the [Lean
+matrix-lift argument]]: the [Lean
 source](assets/matrix_lift_lemmas34.lean) and its [clause-to-declaration
 correspondence](matrix_lift_lemmas34_correspondence.md), which records
 the proved scope, the domains and assumptions, and the command that checks the

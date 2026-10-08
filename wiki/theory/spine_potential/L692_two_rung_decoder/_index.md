@@ -101,9 +101,7 @@ verification pass, the renderings package's fresh-context verification of
 the derivation as it stood on 2026-07-31: the decoder component (D2) and the
 H1/DIV* rendering components that consume it (D3, D4) were adjudicated
 refutation-failed, verdicts the commissioning chain's grading record accepts.
-This card/statement pairing has not itself been audited. (Corrected
-2026-10-07: this paragraph had counted the commissioning chain's grading of
-that pass as a second independent verification pass.)
+This card/statement pairing has not itself been audited.
 
 ## Roadmap
 

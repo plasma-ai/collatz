@@ -33,8 +33,8 @@ held PDF, `manuscript.pdf` in the release, is retained as
 and the release's TeX bundle sits beside it as the
 `.tex/openai_2026_prefix_instructions_incompressible_flows/` sidecar. The term
 was read in the release's root LICENSE file (Apache License 2.0) on 2026-10-06;
-the PDF prints no license notice; the PDF and the TeX bundle were copied on
-2026-10-06 from the release at that revision.
+the PDF prints no license notice; the PDF and the TeX bundle were copied from
+the release at that revision.
 
 ```bibtex
 @misc{OAI:Prefix-Instructions-and-Incompressible-Flows-September-27-2026,
@@ -50,7 +50,7 @@ A release preprint, not refereed; the release's README warns that some
 unformalized results could have issues. The statements below were read on
 the page images of the held PDF (53 pages); page numbers are the print's; a
 converter rendering of the page images was checked against Theorem 1.1 and
-Lemmas 2.1 to 2.3 on 2026-10-07; the reading copy beside the PDF is seeded from
+Lemmas 2.1 to 2.3; the reading copy beside the PDF is seeded from
 the TeX source (its record notes one preamble include the renderer could not
 load) and is not checked here, the PDF being canonical.
 

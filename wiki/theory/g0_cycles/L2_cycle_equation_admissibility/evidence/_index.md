@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:35:50Z
-updated: 2026-10-03T00:56:27Z
+updated: 2026-10-08T00:02:50Z
 ---
 
 # theory/g0_cycles/L2_cycle_equation_admissibility/evidence

@@ -59,9 +59,8 @@ committed route.
 
 **What separates this from fully closed.** The statement of
 record deliberately says "no direct LP dual for that pair is among
-the committed certificates" (its wording since a 2026-10-07
-correction) ABOUT THE COMMITTED AUTHOR PIPELINE, whose cert inventory is
-30 by design and whose evidence asserts exactly that. Upgrading
+the committed certificates" ABOUT THE COMMITTED AUTHOR PIPELINE, whose
+cert inventory is 30 by design and whose evidence asserts exactly that. Upgrading
 the statement to a uniformly certificate-backed 32-cell grid —
 either by finishing an author-pipeline solve (better pivot rule,
 warm start from the j%12 support pattern) or by incorporating the

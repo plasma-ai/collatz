@@ -32,10 +32,9 @@ exact pinch constants are committed on the dichotomy row L304,
 cited not restated). Any proof of this statement, joint with a kill
 of the H1 branch (the cascade/tower; L304's gap G1, open) and the
 closures of the F2 and F3 pieces L313 routes away, closes divergence
-per the anchored dichotomy. On 2026-10-07 this sentence was corrected:
-it had read the statement joint with the H1 branch alone as closing
-divergence outright, but H1 is not killed and the routed F2/F3 pieces
-stay open.
+per the anchored dichotomy. H1 is not killed and the routed F2/F3
+pieces stay open, so the statement joint with the H1 branch alone does
+not close divergence.
 
 **Why it is the central wall.** The reduction
 ([[theory/g2_divergence/z/L313_critical_line_residue_routing/_index|L313]])

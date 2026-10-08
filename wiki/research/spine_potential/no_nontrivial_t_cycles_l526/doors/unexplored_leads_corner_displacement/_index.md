@@ -38,10 +38,9 @@ collapses to a 0/1 indicator; the statewise r < r_2 fallback). No
 entry is a claim, no entry asserts a tier; quoted measurements are
 recorded-only data unless a corpus evidence leg is cited. A push on
 any entry that produces independent value graduates to its own
-claim per the anatomy. On 2026-10-07 the former "tier 1" glosses on
-the universal-ladder lemma and the relative-phase wall were corrected:
-both are research results reviewed whole with refutation failed, and
-neither carries a claim tier.
+claim per the anatomy. The universal-ladder lemma and the
+relative-phase wall are research results reviewed whole with
+refutation failed, and neither carries a claim tier.
 
 **How to read an entry.** *Mech* is the idea with its exact kernel;
 *sign* is where the +1 is spent and what the inhabited 3n-1 twin

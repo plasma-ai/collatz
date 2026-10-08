@@ -48,8 +48,8 @@ middle-range-decay door]] and the character-sum decay that
 [[../wiki/theory/g2_divergence/b2/L435_tao_axiom_compliance/_index|L435's inhomogeneous
 offset-word functionals leave open]]. Consumed nowhere.
 
-**2026-10-06.** Two unrefereed release preprints sit beside this survey
-on [[dynamics_rigidity|the rigidity shelf]].
+Two unrefereed release preprints sit beside this survey on
+[[dynamics_rigidity|the rigidity shelf]].
 [[openai_2026_entropy_rate_dimension_formula_self_similar_measures/_index|The
 entropy-rate dimension formula preprint]] claims dim_H μ = min{1, h_RW/χ}
 for every finite self-similar measure on the real line, exact overlaps and

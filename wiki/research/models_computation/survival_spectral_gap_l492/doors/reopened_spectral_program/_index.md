@@ -56,8 +56,8 @@ periodic-vs-aperiodic comparison (see the exact_rate door of
 the window-monotonicity advisory, and the sup question (both held
 with the fragment family,
 [[theory/models_computation/L115_bounded_excess_fragments/_index|L115]]).
-The sharp-survival argument filed on 2026-09-15 under the exact_rate
-door derives the m = 3 entropy rate without any effective
+The sharp-survival argument filed under the exact_rate door
+derives the m = 3 entropy rate without any effective
 irrationality input (author standing), so the rate itself does not
 wait on this route; the periodic-vs-aperiodic comparison stays open
 there as a route to the Perron data of finite truncations.

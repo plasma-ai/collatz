@@ -25,10 +25,10 @@ updated: 2026-10-07T21:13:07Z
 **Status: open.**
 
 A researched approach to sign-consuming arithmetic at the corner cell.
-Tier-0 throughout; tiers read live from `wiki/lemmas.md`. On 2026-10-07
-the twin clause was corrected from "its sign-split primes occur to EVEN
-multiplicity" to even total multiplicity, since the twin's `(6, 9)`
-conductor `217 = 7 * 31` carries two such primes at multiplicity one.
+Tier-0 throughout; tiers read live from `wiki/lemmas.md`. The twin
+clause asks for even total multiplicity of the sign-split primes, not
+even multiplicity of each, since the twin's `(6, 9)` conductor
+`217 = 7 * 31` carries two such primes at multiplicity one.
 
 ## Mechanism
 

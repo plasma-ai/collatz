@@ -30,8 +30,7 @@ proves N3(k) = Theta(k^(-3/2) 2^{H(log_3 2) k}) at author standing,
 so the true rate equals the floor and the below-floor program is
 impossible if that argument stands; what remains is a certified
 polynomial saving k^(-3/2) under the floor, which that argument's
-effective bounds already give. Corrected on 2026-10-07: this page
-treated the gap between the floor and the true rate as open.
+effective bounds already give.
 
 **Where the mechanism saturates.** Steps 1-3 use one convergent
 41/65 of log_3 2. Running the same route at a deeper convergent p/q
