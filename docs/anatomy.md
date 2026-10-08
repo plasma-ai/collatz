@@ -447,22 +447,6 @@ disputed. Digests and hook sentences follow the same rule. The held PDF, and a
 transcription kept beside it as a reading aid, are the only files that carry the
 source's text.
 
-Conversion sidecars sit beside the PDF. An arXiv source may carry `.arxiv/` (the
-fetched source at the held version), `.tex/` and `.html/` (its extracted source
-and rendered pages) in its folder, tracked as pulled bytes with binaries in LFS
-and never edited; `.convert/` holds the converter's working output; git tracks
-only its records there (each work's state file, ledger, review notes and repair
-page payloads), through the managed block `mdconvert ignore` writes into the
-library's `.gitignore`, and leaves the renderings to a local pass. What is
-tracked is plain text and, like the canonical `author_year_slug.md` beside it,
-kept out of the library wiki by the exclude patterns in
-`library/.wiki/settings.json` and landed byte-exact: pre-commit's rewriting
-hooks skip the canonical and `.convert/`. The converter writes one canonical
-`author_year_slug.md` beside each PDF: a faithful conversion of the paper, the
-one place the paper's own words are kept in full, distinct from the card and
-result pages written in the corpus's own words. A hand-made transcription
-already at that name is kept as it stands.
-
 Each source digest in `library/` carries a **read status** identifying which
 statements the corpus consumes and at what depth: **unread** means the consumed
 statements have not been checked against the primary text; **claims checked**
@@ -629,3 +613,21 @@ and registers that bear on the problem) and `## Sources` (labeled edges to the
 library cards and result pages). Problem pages carry LaTeX and are formatted by
 hand, wrapped at 80 columns; the problems index and the area indexes stay
 formatter-owned.
+
+### Library
+
+- **Conversion sidecars sit beside the PDF.** An arXiv source may carry
+  `.arxiv/` (the fetched source at the held version), `.tex/` and `.html/` (its
+  extracted source and rendered pages) in its folder, tracked as pulled bytes
+  with binaries in LFS and never edited; `.convert/` holds the converter's
+  working output; git tracks only its records there (each work's state file,
+  ledger, review notes and repair page payloads), through the managed block
+  `mdconvert ignore` writes into the library's `.gitignore`, and leaves the
+  renderings to a local pass. What is tracked is plain text and, like the
+  canonical `author_year_slug.md` beside it, kept out of the library wiki by the
+  exclude patterns in `library/.wiki/settings.json` and landed byte-exact:
+  pre-commit's rewriting hooks skip the canonical and `.convert/`. The converter
+  writes one canonical `author_year_slug.md` beside each PDF: a faithful
+  conversion of the paper, the one place the paper's own words are kept in full,
+  distinct from the card and result pages written in the corpus's own words. A
+  hand-made transcription already at that name is kept as it stands.

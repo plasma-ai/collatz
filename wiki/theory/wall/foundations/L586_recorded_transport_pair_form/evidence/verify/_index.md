@@ -59,6 +59,9 @@ The frozen Subject 1 artifact named by
 from the tree as it stood on 2026-07-29T15:55:20Z: the author's draft
 `obstruction_draft.md`, recovered from that tree, where it was the author's
 tracked draft in the author's runtime directory.
+One sentence of its status line was edited in place under convention 9: it
+named the campaign role that would decide the filing and the run step that
+raised the question, and now says only that the filing is a separate decision.
 It preserves the original filename and scratch-path references; the author's
 absent scratch checks are not recovered by this archive. The five surviving
 component verdicts alone warrant no tier;

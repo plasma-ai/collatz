@@ -1,14 +1,16 @@
 ---
 name: theory/g0_cycles/L125_delta_lattice_hunt
 desc: |
-  L125 (the many-move delta-lattice hunt, honest negative): at the
-  three named rungs of the 2^n - 3^k lattice (k = 971, 15601, 190537)
-  the window optima track the information floor D/3^|T| and the hunt
-  found no box-shaped rows and no feasible nodes; all 37 windows
-  reproduced on the recorded rerun. The rung-lattice floor D(k) is
-  this row's object, read sign-blind by the wall's batteries. Hunt
-  clauses author-recorded; rung arithmetic verified in-tree. Map:
-  cycle-equation side.
+  L125 (the many-move delta-lattice hunt, honest negative): the rung
+  arithmetic of the 2^n - 3^k lattice at the three named rungs
+  (k = 971, 15601, 190537) -- the minimizing exponents n* and the
+  exact bit-lengths of D(k) -- is proved in-tree by exact big-integer
+  computation. Open, not proved in this tree (author-recorded): the
+  hunt verdict -- window optima tracking the information floor
+  D/3^|T|, no box-shaped rows, no feasible nodes, all 37 windows
+  reproduced on the recorded rerun -- and the LLL-embedding
+  diagnosis. The rung-lattice floor D(k) is this row's object, read
+  sign-blind by the wall's batteries. Map: cycle-equation side.
 tags: []
 sources: []
 id: L125
@@ -19,29 +21,32 @@ statement: |
   round(k log2 3) at the three named rungs, not in general: at
   k = 6, n = 9 gives 217 and round(6 log2 3) = 10 gives 295);
   delta(k) margins and the hunt-space parametrization are those of
-  L120. THE RECORDED HUNT
-  (many-move delta-lattice hunt; an honest negative): at all three
-  named rungs -- k = 971 (n* = 1539, D(k) a 1530-bit integer),
-  k = 15601 (n* = 24727, D(k) a 24712-bit integer), and k = 190537
-  (n* = 301994, D(k) a ~3.02e5-bit integer) -- over the hunt's
-  sliding windows, the window optima TRACK THE INFORMATION FLOOR
-  D/3^|T| (no anomalous concentration), and the hunt found NO
-  box-shaped rows and NO feasible nodes (including the T48 deep-t
-  checkpoint window k971_T48_s0: box_shaped_rows = 0,
-  nodes_feasible = 0); the full hunt is window-exact reproducible
-  (all 37 windows reproduced on the recorded rerun) with the
-  meet-in-the-middle coverage guarantee verified by independent
-  production-width brute force. The LLL-embedding diagnosis: the
-  hunt formalism embeds as a bounded-window lattice reduction, and
-  its negative is calibrated (optima at the floor), not vacuous.
-  [map: cycle-equation side; rung lattice 2^n - 3^k; windows and
-  hunt space per L120's parametrization]
+  L120. The three named rungs are k = 971 (n* = 1539, D(k) a
+  1530-bit integer), k = 15601 (n* = 24727, D(k) a 24712-bit
+  integer), and k = 190537 (n* = 301994, D(k) a ~3.02e5-bit
+  integer).
+  OPEN (not proved in this tree; author-recorded, the hunt harness
+  and window data not held here): THE RECORDED HUNT (many-move
+  delta-lattice hunt; an honest negative): at all three named
+  rungs, over the hunt's sliding windows, the window optima TRACK
+  THE INFORMATION FLOOR D/3^|T| (no anomalous concentration), and
+  the hunt found NO box-shaped rows and NO feasible nodes
+  (including the T48 deep-t checkpoint window k971_T48_s0:
+  box_shaped_rows = 0, nodes_feasible = 0); the full hunt is
+  window-exact reproducible (all 37 windows reproduced on the
+  recorded rerun) with the meet-in-the-middle coverage guarantee
+  verified by independent production-width brute force. The
+  LLL-embedding diagnosis: the hunt formalism embeds as a
+  bounded-window lattice reduction, and its negative is calibrated
+  (optima at the floor), not vacuous. [map: cycle-equation side;
+  rung lattice 2^n - 3^k; windows and hunt space per L120's
+  parametrization]
 status: proved
 tier: 0
 depends_on:
   - L120
 created: 2026-07-24T12:40:00Z
-updated: 2026-10-07T20:45:47Z
+updated: 2026-10-08T03:14:28Z
 ---
 
 # theory/g0_cycles/L125_delta_lattice_hunt
@@ -65,8 +70,8 @@ stress test
 [[theory/wall/sign_datum/L154_signed_term_stress_test/_index|L154]] cites
 the window-lattice hunt formalism as the fourth of the four
 formalisms through which it puts the signed term, one that cannot
-read the term, so its prediction there is floor-tracking. The row
-itself is a calibrated negative: it records that the many-move
+read the term, so its prediction there is floor-tracking. The row's
+open part, author-recorded, is a calibrated negative: it records that the many-move
 lattice hunt, run to depth at three rungs spanning more than two
 orders of magnitude in k (971 to 190537), found exactly what the
 information floor predicts and nothing below it. The space it searched is not defined here:
@@ -99,10 +104,15 @@ seconds. The hunt clauses are author-recorded; re-running them
 means porting the hunt harness, which is not held here -- the
 promotion path, not claimed here.
 
-**Standing.** Rung arithmetic proved in-tree (exact); hunt
-clauses author-recorded, their artifacts not held here. Recorded by
-the filing author (tier 0). Consumers: L333 (N2 stratum), L154
-(formalism 4), the wall chapter's four-formalism census.
+**Standing.** Rung arithmetic proved in-tree (exact); hunt clauses
+author-recorded, their artifacts not held here. The statement was
+re-scoped to the rung arithmetic the tree proves, with the hunt
+clauses in its open part, because the tree holds neither the hunt
+harness nor the window data those clauses rest on and so cannot
+re-run them; the row's status judges the rung arithmetic only.
+Recorded by the filing author (tier 0). Consumers: L333 (N2
+stratum), L154 (formalism 4), the wall chapter's four-formalism
+census.
 
 ## Roadmap
 

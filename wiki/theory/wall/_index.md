@@ -352,8 +352,12 @@ joint symbolic systems are exactly parity-word cylinders and carry no
 (quantified independently in four formalisms:
 [[theory/g0_cycles/L85_two_shift_normal_form/_index|L85]],
 [[theory/g0_cycles/L118_joint_local_blindness/_index|L118]],
-[[theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116]], and
-[[theory/g0_cycles/L125_delta_lattice_hunt/_index|L125]]).
+[[theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116]], and the
+window-lattice hunts, whose floor-tracking
+[[theory/wall/sign_datum/L154_signed_term_stress_test/_index|L154]] checks
+on committed hunt data at two rungs; the full hunt's verdict, recorded in
+[[theory/g0_cycles/L125_delta_lattice_hunt/_index|L125]], is author-recorded
+and open there).
 
 The sharpest named candidates for what a +1-consuming argument must
 read: the signed additive term of the size law — exact at every step

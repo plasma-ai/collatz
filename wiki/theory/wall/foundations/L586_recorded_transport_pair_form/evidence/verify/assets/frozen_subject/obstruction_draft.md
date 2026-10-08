@@ -16,7 +16,7 @@ updated: 2026-07-29T15:10:45Z
 # obstruction_draft
 
 Status: staged, NOT filed. The door's grade change and the filing of this
-prose are the chartroom's call (radioed up at iteration 1 REVIEW). Everything
+prose are a separate decision. Everything
 tier 0; no claim id proposed (the ingredients are classical; only the
 interface-level assembly is proper to the cell — see the scope note).
 

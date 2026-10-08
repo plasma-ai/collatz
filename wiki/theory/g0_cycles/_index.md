@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-10-08T00:02:50Z
+updated: 2026-10-08T03:16:26Z
 ---
 
 # theory/g0_cycles
@@ -60,14 +60,16 @@ intermediates; single moves are the prefix-sum shift algebra. The
 rung's achievable rho-set is fully parametrized. Proved; map: T
 (cycle-equation side).
 
-[[theory/g0_cycles/L125_delta_lattice_hunt/_index|L125_delta_lattice_hunt/]]: L125 (the many-move delta-lattice hunt, honest negative): at the
-three named rungs of the 2^n - 3^k lattice (k = 971, 15601, 190537)
-the window optima track the information floor D/3^|T| and the hunt
-found no box-shaped rows and no feasible nodes; all 37 windows
-reproduced on the recorded rerun. The rung-lattice floor D(k) is
-this row's object, read sign-blind by the wall's batteries. Hunt
-clauses author-recorded; rung arithmetic verified in-tree. Map:
-cycle-equation side.
+[[theory/g0_cycles/L125_delta_lattice_hunt/_index|L125_delta_lattice_hunt/]]: L125 (the many-move delta-lattice hunt, honest negative): the rung
+arithmetic of the 2^n - 3^k lattice at the three named rungs
+(k = 971, 15601, 190537) -- the minimizing exponents n* and the
+exact bit-lengths of D(k) -- is proved in-tree by exact big-integer
+computation. Open, not proved in this tree (author-recorded): the
+hunt verdict -- window optima tracking the information floor
+D/3^|T|, no box-shaped rows, no feasible nodes, all 37 windows
+reproduced on the recorded rerun -- and the LLL-embedding
+diagnosis. The rung-lattice floor D(k) is this row's object, read
+sign-blind by the wall's batteries. Map: cycle-equation side.
 
 [[theory/g0_cycles/L135_difference_lattice_autocorrelation/_index|L135_difference_lattice_autocorrelation/]]: L135 (difference lattice autocorrelation): the 2-adic difference
 lattice of a T-cycle IS the parity-word rotation autocorrelation;

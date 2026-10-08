@@ -9,7 +9,7 @@ license:
   adamczewski_faverjon_2023_nishioka_arxiv_v1.pdf: CC-BY-4.0
   adamczewski_faverjon_2023_nishioka_journal.pdf: CC-BY-4.0
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-08T03:06:17Z
 ---
 
 # Adamczewski–Faverjon (2023): A new proof of Nishioka’s theorem in Mahler’s method
@@ -38,8 +38,9 @@ preserved here and in the file. The earlier [arXiv:2210.14528v1](https://arxiv.o
 26 October 2022, 27 pages, uses different labels: Theorems 1.1 and 1.2 become
 published Theorems 1 and 2. Held as
 [adamczewski_faverjon_2023_nishioka_arxiv_v1.pdf](adamczewski_faverjon_2023_nishioka_arxiv_v1.pdf):
-360,988 bytes. The arXiv record for v1 states the Creative Commons Attribution
-4.0 license (https://creativecommons.org/licenses/by/4.0/).
+360,988 bytes. The arXiv record for v1
+(https://arxiv.org/abs/2210.14528v1, read 2026-09-23) states the Creative
+Commons Attribution 4.0 license (https://creativecommons.org/licenses/by/4.0/).
 
 Read status: **claims checked** for the system setup, regularity definition,
 and published Theorems 1–2, pp. 1011–1012, also compared with preprint pp. 1–2;

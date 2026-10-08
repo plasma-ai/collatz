@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: CC-BY-NC-ND-4.0
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T22:28:32Z
+updated: 2026-10-08T03:06:22Z
 ---
 
 # Rozier–Terracol (2026): paradoxical behavior
@@ -32,6 +32,6 @@ A finite shortcut-map segment is paradoxical when its parity-derived multiplicat
 
 The [exact PDF](https://arxiv.org/pdf/2502.00948v5) is licensed [CC BY-NC-ND
 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/), as the arXiv record
-for v5 states. Held as
+for v5 (https://arxiv.org/abs/2502.00948v5, read 2026-09-23) states. Held as
 [rozier_terracol_2026_paradoxical_behavior.pdf](rozier_terracol_2026_paradoxical_behavior.pdf):
 411,893 bytes.

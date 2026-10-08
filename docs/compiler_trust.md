@@ -219,9 +219,12 @@ where the repository has one, otherwise the closing claim's standing paragraph â
 carries the disclosure sentence: "The accepted proof assumes the compiler under
 `docs/compiler_trust.md`; the kernel-only pass is owed for this closure."
 
-Here a full problem, for the pass, is the conjecture itself, closed when a claim
-stating it flips to proved or refuted. A closure of one of the four named
-sub-problems
+Here a full problem is a problem page under `wiki/problems/`
+([the conjecture](../wiki/problems/collatz/collatz_conjecture/_index.md) among
+them), whose claim page for the project's proof moves to `accepted` resting on
+the claim card, so that the problem's `status` and `claim` follow; a claim
+card's own flip to proved or refuted closes no problem. A closure of one of the
+four named sub-problems
 ([L526](../wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/_index.md) no
 nontrivial T-cycles,
 [L527](../wiki/theory/spine_potential/L527_g1_tower_kill/_index.md) the g1 tower
@@ -237,10 +240,10 @@ claim a breakthrough rests on is also replicated: the same computation is rerun
 in a second, independent implementation (an evidence leg in another language, as
 the mathematics wiki does for its computed results) and, where feasible, under a
 second Lean toolchain version, and the replication is named beside the
-disclosure. This repository has no problem page, so the disclosure sentence goes
-in the closing claim's `**Standing.**` paragraph, and the owed pass is recorded
-in `wiki/research/verification_obligations.md` under its own heading, naming
-each claim it covers. The pass replaces each `native_decide` by a kernel route
+disclosure. The disclosure sentence goes in the problem page's `**Standing.**`
+paragraph, and the owed pass is recorded in
+`wiki/research/verification_obligations.md` under its own heading, naming each
+claim it covers. The pass replaces each `native_decide` by a kernel route
 (`decide +kernel`, accumulator twins, chunked declarations, under
 [[lean_authoring]] Kernel-scale decide) until the claim's row lists no compiler
 axiom. The carry-over holds because the fidelity reviewer here reads
