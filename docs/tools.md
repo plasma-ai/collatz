@@ -243,8 +243,10 @@ going.
 ## One-off audits
 
 A one-off audit is a report-only command that checks one slice of the corpus's
-metadata against its documented vocabulary. It writes nothing, and it is not a
-gate leg: no gate leg, pre-commit hook, station script or merge step runs it.
+metadata against its documented vocabulary. It writes nothing. No gate leg,
+pre-commit hook, station script or merge step runs a one-off audit, with one
+exception: the gate's `library licenses` leg runs the license audit, as "License
+audit contract" below states.
 
 ### Lead audit contract
 
