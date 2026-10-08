@@ -231,7 +231,7 @@ that does not cancel is a defect: stop, fix, restart. A node's spend cap and a
 generous step ceiling bound cost and hangs; no deadline inside a mathematical
 computation, and a step finishes when its work is done.
 
-An acceptance shares the host with no other paid launch, so that its receipts
+An acceptance shares its machine with no other paid launch, so that its receipts
 describe this acceptance alone: before every launch, including a continuation,
 confirm that no Fractal or Codex process outside the acceptance is running, and
 record the check. The pre-launch host reading in [[commissioning]] applies to

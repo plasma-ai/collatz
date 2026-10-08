@@ -1,4 +1,4 @@
-"""Behavior tests for the footprint helper's reading of top's MEM column."""
+"""Behavior tests for the footprint helper's reading of top's MEM column or ps's RSS."""
 
 from __future__ import annotations
 
@@ -12,6 +12,7 @@ from ._ops_host import install_host, run_ops
 
 __all__ = [
     'test_helper_prints_every_row_in_bytes',
+    'test_helper_reads_the_resident_set_off_macos',
     'test_helper_fails_loudly_without_the_header',
     'test_worktrees_form_names_each_process_worktree',
     'test_helper_parses_a_large_top_output_whole',
@@ -54,6 +55,19 @@ def test_helper_prints_every_row_in_bytes(tmp_path: pathlib.Path) -> None:
         '16 123456 root',
         '17 0 root',
     ]
+
+
+def test_helper_reads_the_resident_set_off_macos(tmp_path: pathlib.Path) -> None:
+    """Off macOS each row is ps's resident set, read from KiB as bytes."""
+    env = install_host(tmp_path)
+    write_page(tmp_path / 'control' / 'uname', 'Linux')
+    write_page(tmp_path / 'control' / 'top_no_header', '')
+    write_page(
+        tmp_path / 'control' / 'ps_rows', '   11   1024 alpha', '12 2097152 beta'
+    )
+    result = run_ops(_FOOTPRINTS, env)
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert result.stdout.splitlines() == ['11 1048576 alpha', '12 2147483648 beta']
 
 
 def test_helper_parses_a_large_top_output_whole(tmp_path: pathlib.Path) -> None:

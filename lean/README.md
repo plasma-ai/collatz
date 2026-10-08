@@ -197,23 +197,13 @@ LEAN_NUM_THREADS=4 lake exe audit --check
 ```
 
 Lake compiles one module per worker thread of its Lean runtime, and
-`LEAN_NUM_THREADS` sizes that pool. At the default of one thread per CPU a full
-build takes most of a shared host's memory (about 75 GiB at 18 threads on a 128
-GiB host; 15 GiB at 4). `scripts/gate.sh` and `scripts/audit_selftest.sh` export
-the variable with default 4 before any Lake command; a manual build sets it the
-same way. Before any Lean build, read the host and stop if a reading fails: at
-least 40 GiB of memory available (`hw.memsize` minus the memory programs use, as
-Activity Monitor counts Memory Used: `vm_stat`'s anonymous pages minus the
-purgeable ones, plus the wired pages, plus the pages occupied by the compressor,
-times the page size; the file cache counts as available), no swap-outs during
-the reading's 30-second window and at most 1 GiB of swap in use (`vm_stat`
-Swapouts sampled at both ends of the window, `sysctl vm.swapusage`), no `lean`
-or `lake` process (`pgrep -x lean`, `pgrep -x lake`; `pgrep -x` matches the
-executable name, and this `pgrep` has no `-c`, so count with `wc -l`), and fewer
-than 1,000 processes in all (`ps -e | wc -l`). Two Lean builds never run at once
-on the host, and no Lean build outside a paid node starts while that node runs,
-except a merge validation under the one-compile rule of
-`campaign/guides/captain.md` "Lean and memory".
+`LEAN_NUM_THREADS` sizes that pool. Memory grows with the thread count: a full
+build at `LEAN_NUM_THREADS=4` needs roughly 15 GiB, and the default of one
+thread per CPU can take most of a machine's memory. `scripts/gate.sh` and
+`scripts/audit_selftest.sh` export the variable with default 4 before any Lake
+command; a manual build sets it the same way. Lower the thread count to fit the
+machine, and start a build only when the memory it needs is free; a second build
+at the same time needs as much again.
 
 `scripts/gate.sh` runs the build and audit in place and additionally checks that
 the audit self-test stamp matches the audited surface. The root
@@ -264,9 +254,8 @@ state affect the total. Incremental builds reuse unaffected modules, so ordinary
 edits rarely pay for the whole corpus. Fetch mathlib binaries before building,
 and use a warm copy of the complete `lean/.lake` tree for new worktrees when
 available, with matching toolchain and dependency pins. The thread cap trades
-wall-clock for memory: an incremental gate compiles nothing and is unaffected
-(about 80 s on record), while a fresh full build at 4 threads takes roughly two
-to four times the 18-thread figure of about 7 minutes.
+wall-clock for memory: an incremental gate compiles nothing and is unaffected,
+while a fresh full build takes longer at fewer threads.
 
 ## The audit self-test
 

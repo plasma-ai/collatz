@@ -4,7 +4,8 @@
 # first launch", the baseline battery, and "Lean and memory"), appending
 # "<date -u> lean=<n> lake=<n> free_pages=<n> avail_gib=<n> swap_used_m=<n>"
 # lines, the memory figures from memory_reading.sh (`?` for each when the
-# reading is unparseable); stops when the marker file disappears.
+# reading is unparseable or the platform has none); stops when the marker
+# file disappears.
 # Usage: sample_lean_count.sh <log> <marker file> [<interval s>]
 LOG=${1:?log}
 MARK=${2:?marker}

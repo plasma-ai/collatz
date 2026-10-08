@@ -1,43 +1,47 @@
 #!/bin/bash
 # Host reading before a paid launch or a Lean build (campaign/guides/
-# captain.md "Before the first launch"). The thresholds are the guides':
-# campaign/guides/commissioning.md "Render and launch one leaf" (a paid
-# launch: at least 40 GiB of memory available, no swap-outs during the
+# captain.md "Before the first launch"). The thresholds are the guides',
+# campaign/guides/commissioning.md "Render and launch one leaf", the same for
+# a launch and a build: at least 10 GiB of memory available per Lean thread
+# (LEAN_NUM_THREADS, 4 when unset as in lean/scripts/gate.sh, so 40 GiB; a
+# build at 4 threads needs roughly 15 GiB, lean/README.md "Building", and the
+# rest is room for the programs already running), no swap-outs during the
 # reading's window and at most 1 GiB of swap in use, no lean or lake process,
-# fewer than 1,000 processes, fewer than 50 Python interpreters) and
-# lean/README.md "Building" (a Lean build: at least 40 GiB available, the
-# other three the same). Available memory is hw.memsize minus the memory
-# programs use, counted as Activity Monitor counts Memory Used: vm_stat's
-# anonymous pages minus the purgeable ones, plus the wired pages, plus the
-# pages occupied by the compressor, times the page size; the file cache,
-# which macOS evicts on demand, counts as available.
-# The swap test samples vm_stat's Swapouts counter at both ends of a window
+# fewer than 1,000 processes, fewer than 50 Python interpreters.
+# The memory figures are memory_reading.sh's, read with the platform's own
+# tools and evaluated at both ends of the window.
+# The swap test samples the Swapouts count at both ends of a window
 # (30 seconds by default; HOST_READING_SWAP_WINDOW sets another, 0 for a
-# test fixture) and reads vm.swapusage once: pages swapped out during the
+# test fixture) and reads swap in use once: pages swapped out during the
 # window, or more than 1024 M in use (the figure compared as read, with its
 # decimals), fail the reading; leftover swap under that figure with no
 # swap-outs passes. During a campaign this swap test governs every reading,
-# Lean builds included (captain.md "Lean and memory"). lean/README.md states
-# no interpreter count; captain.md applies the interpreter threshold to a
-# build as well. The memory figures are memory_reading.sh's, evaluated at
-# both ends of the window; an unparseable reading fails before any
-# threshold, with the helper's FAIL line in the report. Prints every reading
-# with a `date -u` line and exits 1 past any threshold; the caller stops
-# until the cause is found. Appends to a log when one is given.
+# Lean builds included (captain.md "Lean and memory"). An unparseable
+# reading fails before any threshold, with the helper's FAIL line in the
+# report; on a platform with no memory reading the helper's NOTE line stands
+# in the report, no memory threshold is applied and the process thresholds
+# decide alone. Prints every reading with a `date -u` line and exits 1 past
+# any threshold; the caller stops until the cause is found. Appends to a log
+# when one is given.
 #
 # Usage: host_reading.sh launch|lean [<log path>]
 set -uo pipefail
 MODE=${1:?launch or lean}
 LOG=${2:-}
 case "$MODE" in
-    launch) MIN_AVAIL_GIB=40 ;;
-    lean) MIN_AVAIL_GIB=40 ;;
+    launch | lean) ;;
     *)
         echo "usage: host_reading.sh launch|lean [<log>]" >&2
         exit 2
         ;;
 esac
+THREADS=${LEAN_NUM_THREADS:-4}
+if ! [[ "$THREADS" =~ ^[1-9][0-9]*$ ]]; then
+    echo "host_reading.sh: LEAN_NUM_THREADS must be a positive whole number, not '$THREADS'" >&2
+    exit 2
+fi
 OPS=$(cd "$(dirname "$0")" && pwd)
+MIN_AVAIL_GIB=$((THREADS * 10))
 MAX_PROCS=1000
 MAX_PY=50
 MAX_SWAP_USED_M=1024
@@ -45,8 +49,9 @@ SWAP_WINDOW=${HOST_READING_SWAP_WINDOW:-30}
 # The memory reading at both ends of the swap window: the figures are the
 # first reading's, the second supplies the Swapouts count at the window's
 # end. An unparseable reading keeps the helper's FAIL line in place of the
-# figures.
+# figures, and a platform with no reading its NOTE line.
 UNPARSEABLE=""
+UNAVAILABLE=""
 if VALUES=$(bash "$OPS/memory_reading.sh" --values); then
     eval "$VALUES"
     SWAPOUTS_BEFORE=$SWAPOUTS
@@ -56,6 +61,8 @@ if VALUES=$(bash "$OPS/memory_reading.sh" --values); then
     else
         UNPARSEABLE=$VALUES
     fi
+elif [ "$?" = 3 ]; then
+    UNAVAILABLE=$VALUES
 else
     UNPARSEABLE=$VALUES
 fi
@@ -68,9 +75,11 @@ REPORT=$(
     echo "== host reading ($MODE) $(date -u)"
     if [ -n "$UNPARSEABLE" ]; then
         echo "$UNPARSEABLE"
+    elif [ -n "$UNAVAILABLE" ]; then
+        echo "$UNAVAILABLE; no memory threshold applied"
     else
-        echo "available: $AVAIL_GIB GiB of $((MEMSIZE / 1073741824)) GiB (threshold $MIN_AVAIL_GIB GiB); used by programs $USED_GIB GiB = anonymous $ANON_PAGES - purgeable $PURGEABLE_PAGES + wired $WIRED_PAGES + compressor $COMPRESSOR_PAGES pages x $PAGE_SIZE bytes; free pages $FREE_PAGES = $FREE_GIB GiB"
-        echo "hw.memsize: $MEMSIZE"
+        echo "available: $AVAIL_GIB GiB of $((MEMSIZE / 1073741824)) GiB (threshold $MIN_AVAIL_GIB GiB, LEAN_NUM_THREADS $THREADS); used by programs $USED_GIB GiB = $USED_DETAIL; free pages $FREE_PAGES = $FREE_GIB GiB"
+        echo "memory size: $MEMSIZE bytes"
         echo "swap: $SWAP (used $SWAP_USED_M M; threshold $MAX_SWAP_USED_M M)"
         echo "swapouts: $SWAPOUTS_BEFORE before, $SWAPOUTS_AFTER after, over $SWAP_WINDOW s (threshold: no rise)"
     fi
@@ -79,10 +88,11 @@ REPORT=$(
     echo "python interpreters: $PY_N (threshold $MAX_PY)"
 )
 echo "$REPORT"
-# The memory thresholds; an unparseable reading has its FAIL line in the report.
+# The memory thresholds; an unparseable reading has its FAIL line in the
+# report, and a platform with no reading has no memory threshold.
 if [ -n "$UNPARSEABLE" ]; then
     FAIL=1
-else
+elif [ -z "$UNAVAILABLE" ]; then
     if [ "$AVAIL_GIB" -lt "$MIN_AVAIL_GIB" ]; then
         echo "FAIL: available memory under threshold"
         FAIL=1

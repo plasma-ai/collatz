@@ -141,7 +141,7 @@ gate executes it.
   requested leg fails outright, never a skip.
 - The launcher and the self-test harness export `LEAN_NUM_THREADS` (default 4)
   before any Lake command, capping the concurrent compiles; `lean/README.md`
-  "Building" states the reasoning and the host reading that precedes a build.
+  "Building" states the reasoning and the memory a build needs.
 - `--strict` turns a `SKIPPED` leg whose required tool is unavailable (`wiki`,
   `pre-commit`) into `FAIL`; deliberate skips (no Lean flag, `--no-precommit`, a
   receipt match) stay `SKIPPED`.

@@ -1,16 +1,21 @@
 """The stubbed host the ops-script tests run on.
 
-`vm_stat`, `sysctl`, `pgrep`, `top` and `ps -e` read their readings from the
-``control`` folder beside the stub bin, so a test sets the memory, swap and
-process picture by writing control files: ``used_pages`` (the anonymous pages),
-``swapouts`` (one count per line, each ``vm_stat`` call taking the next and the
-last one standing), ``swap_used`` (the ``vm.swapusage`` used figure),
-``pgrep_<name>`` (one line per process), ``top_rows`` (one ``<pid> <mem> <user>``
-row per line, none by default), ``no_header`` (present, ``vm_stat`` drops its
-page-size header) and ``top_no_header`` (present, ``top`` drops its ``PID``
-header). Any other ``ps`` form is the real one, so a script can read a real
-process. The defaults are a quiet 128 GiB host with 64 GiB available, no swap
-in use and no swap-outs.
+`uname`, `vm_stat`, `sysctl`, `getconf`, `pgrep`, `top`, `ps -e` and
+`ps -Ao pid=,rss=,user=` read their readings from the ``control`` folder beside
+the stub bin, so a test sets the platform, memory, swap and process picture by
+writing control files: ``uname`` (the platform, ``Darwin`` by default),
+``used_pages`` (the anonymous pages), ``swapouts`` (one count per line, each
+``vm_stat`` call taking the next and the last one standing), ``swap_used`` (the
+``vm.swapusage`` used figure), ``pgrep_<name>`` (one line per process),
+``top_rows`` (one ``<pid> <mem> <user>`` row per line, none by default),
+``ps_rows`` (one ``<pid> <KiB> <user>`` row per line, none by default),
+``no_header`` (present, ``vm_stat`` drops its page-size header) and
+``top_no_header`` (present, ``top`` drops its ``PID`` header). On a ``Linux``
+platform the memory reading reads ``meminfo`` and ``vmstat`` from the ``proc``
+folder a test writes beside the control folder, at a page size of 4096 bytes.
+Any other ``ps`` form is the real one, so a script can read a real process. The
+defaults are a quiet macOS host of 128 GiB with 64 GiB available, no swap in
+use and no swap-outs.
 """
 
 from __future__ import annotations
@@ -43,15 +48,28 @@ OPS_VARIABLES = (
     'RUNAWAY_GUARD_INTERVAL',
     'RUNAWAY_GUARD_KILL_WAIT',
     'HOST_READING_SWAP_WINDOW',
+    'LEAN_NUM_THREADS',
+    'MEMORY_READING_PROC',
     'FRACTAL_PY',
 )
 
 #: pages used by programs at 16 KiB each on the stub's 128 GiB host: 64 GiB used leaves
-#: 64 GiB available, above the Lean threshold; 96 GiB used leaves 32 GiB, under it
+#: 64 GiB available, above the Lean threshold at 4 threads (40 GiB); 96 GiB used leaves
+#: 32 GiB, under it
 USED_PAGES = '4194304'
 HIGH_USED_PAGES = '6291456'
 
 #: the stubs, each reading its control files from the folder beside its bin
+_UNAME = """\
+#!/bin/bash
+# `uname -s`: the platform the control file names
+cat "$(dirname "$0")/../control/uname"
+"""
+_GETCONF = """\
+#!/bin/bash
+# `getconf PAGESIZE`: 4096 bytes
+echo 4096
+"""
 _PGREP = """\
 #!/bin/bash
 # `pgrep -x <name>`: one line per process the control file names
@@ -102,9 +120,12 @@ cat "$control/top_rows"
 """
 _PS = """\
 #!/bin/bash
-# `ps -e | wc -l`: a quiet host, the header and three rows; any other form is the real ps
+# `ps -e | wc -l`: a quiet host, the header and three rows; `ps -Ao pid=,rss=,user=`: the
+# rows of the control file; any other form is the real ps
 if [ "$1" = -e ]; then
     printf 'PID TTY TIME CMD\\n1 ?? 0:00.01 launchd\\n2 ?? 0:00.01 bash\\n3 ?? 0:00.01 ps\\n'
+elif [ "$1 $2" = '-Ao pid=,rss=,user=' ]; then
+    cat "$(dirname "$0")/../control/ps_rows"
 else
     exec /bin/ps "$@"
 fi
@@ -115,16 +136,20 @@ def install_host(tmp_path: pathlib.Path, **stubs: str) -> dict[str, str]:
     """Install the host stubs and ``stubs`` first on ``PATH``; return the environment."""
     control = tmp_path / 'control'
     control.mkdir()
+    write_page(control / 'uname', 'Darwin')
     write_page(control / 'used_pages', USED_PAGES)
     write_page(control / 'swapouts', '0')
     write_page(control / 'swap_used', '0.00M')
     write_page(control / 'top_rows', '')
+    write_page(control / 'ps_rows', '')
     binaries = tmp_path / 'bin'
     binaries.mkdir()
     host = {
+        'uname': _UNAME,
         'pgrep': _PGREP,
         'vm_stat': _VM_STAT,
         'sysctl': _SYSCTL,
+        'getconf': _GETCONF,
         'top': _TOP,
         'ps': _PS,
     }
@@ -143,6 +168,7 @@ def install_host(tmp_path: pathlib.Path, **stubs: str) -> dict[str, str]:
     # shell that runs the tests (a captain's exported folders or guard settings)
     for name in OPS_VARIABLES:
         env.pop(name, None)
+    env['MEMORY_READING_PROC'] = f'{tmp_path / "proc"}'
     return env
 
 

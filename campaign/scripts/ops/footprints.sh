@@ -1,24 +1,27 @@
 #!/bin/bash
 # The footprint of every process (campaign/guides/captain.md "Lean and
-# memory"): `top -l 1 -stats pid,mem,user` read once and printed one line per
-# process as "<pid> <bytes> <user>". top's MEM column is the figure the
-# brake's KILL rule compares across nodes and the share is read against,
-# because under memory pressure a runaway's memory sits in the compressor and
-# in swap, which a resident-set sum (ps rss) cannot see. This is the one
-# parser of that column (a K, M, G or T suffix, a plain byte count, a
-# trailing + or - stripped), so runaway_guard.sh, liveness.sh and
-# share_check.sh read the same figure and cannot disagree. No filter and no
-# threshold is applied here: the callers keep their own.
+# memory"), read once and printed one line per process as
+# "<pid> <bytes> <user>". On macOS (`uname -s`) it is `top -l 1 -stats
+# pid,mem,user`: top's MEM column is the figure the brake's KILL rule
+# compares across nodes and the share is read against, because under memory
+# pressure a runaway's memory sits in the compressor and in swap, which a
+# resident-set sum (ps rss) cannot see. This is the one parser of that
+# column (a K, M, G or T suffix, a plain byte count, a trailing + or -
+# stripped), so runaway_guard.sh, liveness.sh and share_check.sh read the
+# same figure and cannot disagree. Elsewhere, where top has no such column,
+# the resident set from `ps -Ao pid=,rss=,user=` stands in, in KiB, so the
+# figure there leaves out memory in swap. No filter and no threshold is
+# applied here: the callers keep their own.
 #
 # With --worktrees each line carries a fourth field, the node worktree the
 # process belongs to: the `.worktrees/<node>` path named in its arguments
-# (`ps -axo pid,args`), or else the working directory `lsof` reports under
+# (`ps -Ao pid,args`), or else the working directory `lsof` reports under
 # one, or `-`. liveness.sh and share_check.sh attribute footprints to nodes
 # through this field, so the two agree on which process is whose.
 #
-# A top output without its `PID` header is unparseable: the helper prints
-# `FAIL: footprints unparseable (no PID header)` on stderr, no rows, and exits
-# 1, so a caller never reads a blind poll as zero.
+# On macOS a top output without its `PID` header is unparseable: the helper
+# prints `FAIL: footprints unparseable (no PID header)` on stderr, no rows,
+# and exits 1, so a caller never reads a blind poll as zero.
 #
 # Usage: footprints.sh [--worktrees]
 set -uo pipefail
@@ -30,25 +33,29 @@ case "$FORM" in
         exit 2
         ;;
 esac
-TOP=$(top -l 1 -stats pid,mem,user)
-if ! grep -q '^PID ' <<<"$TOP"; then
-    echo "FAIL: footprints unparseable (no PID header)" >&2
-    exit 1
+if [ "$(uname -s)" = Darwin ]; then
+    TOP=$(top -l 1 -stats pid,mem,user)
+    if ! grep -q '^PID ' <<<"$TOP"; then
+        echo "FAIL: footprints unparseable (no PID header)" >&2
+        exit 1
+    fi
+    ROWS=$(echo "$TOP" | awk '
+        /^PID / { rows = 1; next }
+        rows && NF >= 3 {
+            mem = $2
+            sub(/[+-]$/, "", mem)
+            unit = substr(mem, length(mem))
+            scale = 1
+            if (unit == "K") scale = 1024
+            else if (unit == "M") scale = 1048576
+            else if (unit == "G") scale = 1073741824
+            else if (unit == "T") scale = 1099511627776
+            if (scale > 1) mem = substr(mem, 1, length(mem) - 1)
+            printf "%s %.0f %s\n", $1, mem * scale, $3
+        }')
+else
+    ROWS=$(ps -Ao pid=,rss=,user= | awk 'NF >= 3 { printf "%s %.0f %s\n", $1, $2 * 1024, $3 }')
 fi
-ROWS=$(echo "$TOP" | awk '
-    /^PID / { rows = 1; next }
-    rows && NF >= 3 {
-        mem = $2
-        sub(/[+-]$/, "", mem)
-        unit = substr(mem, length(mem))
-        scale = 1
-        if (unit == "K") scale = 1024
-        else if (unit == "M") scale = 1048576
-        else if (unit == "G") scale = 1073741824
-        else if (unit == "T") scale = 1099511627776
-        if (scale > 1) mem = substr(mem, 1, length(mem) - 1)
-        printf "%s %.0f %s\n", $1, mem * scale, $3
-    }')
 if [ "$FORM" != "--worktrees" ]; then
     if [ -n "$ROWS" ]; then
         echo "$ROWS"
@@ -61,7 +68,7 @@ echo "$ROWS" >"$SCRATCH/rows"
 # The process table and the working directories, taken before the join so no
 # row of the join itself is in them; a path's worktree is its
 # `/.worktrees/<node>` component with everything before it.
-ps -axo pid,args >"$SCRATCH/table"
+ps -Ao pid,args >"$SCRATCH/table"
 lsof -a -d cwd -u "$(id -un)" -Fpn >"$SCRATCH/cwd" 2>/dev/null || true
 awk '
     FILENAME == ARGV[1] && NF { row[++n] = $0; pid[n] = $1; next }

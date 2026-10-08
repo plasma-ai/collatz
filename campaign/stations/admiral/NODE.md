@@ -71,7 +71,7 @@ commission's write scope names the paper folders and the generated rows, under
 at the base first and reuse a paper already there; fetch with the `arxiv` tool;
 convert on the farm with exactly
 `mdconvert convert --remote -y library/<slug>/`, never without `--remote`,
-since a local pass loads the converter's models on this host; then write the
+since a local pass loads the converter's models into memory; then write the
 card and regenerate the views. Run `arxiv` with `-v` after the subcommand
 (`arxiv add -v <id> <path>`) and a long timeout: a run that prints a waiting
 line is working and is never killed; a "has made no progress for 600 s" stall

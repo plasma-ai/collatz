@@ -10,14 +10,14 @@
 # contract").
 #
 # The pass skips itself only while a lean or lake process runs or available
-# memory (hw.memsize minus the memory programs use, as memory_reading.sh
-# counts it) is under the Lean build threshold, 40 GiB (lean/README.md
-# "Building", the figure host_reading.sh applies for `lean`), or while the
-# memory reading is unparseable; the swap test (no swap-outs during the
-# reading's window and at most 1 GiB in use), the process count and the
-# interpreter count do not gate it. A skip is written down with its
-# readings, and a skip right after a skip exits 4: that is the line the
-# captain reports to the maintainer.
+# memory (as memory_reading.sh reads it) is under the Lean build threshold,
+# 10 GiB per Lean thread (LEAN_NUM_THREADS, 4 when unset, so 40 GiB: the
+# figure host_reading.sh applies for `lean`), or while the memory reading is
+# unparseable; on a platform with no memory reading the process counts alone
+# gate it. The swap test (no swap-outs during the reading's window and at
+# most 1 GiB in use), the process count and the interpreter count do not
+# gate it. A skip is written down with its readings, and a skip right after
+# a skip exits 4: that is the line the captain reports to the maintainer.
 #
 # The stop file is <receipt dir>/STOP: the captain touches it to end a running
 # pass, and each pass removes it first, so a stale one never skips every
@@ -38,15 +38,15 @@
 #   3  skipped: a lean or lake process runs, available memory is under the
 #      threshold, or the memory reading is unparseable
 #   4  skipped, and the previous pass was skipped too: report to the maintainer
-#   5  the pass could not run: the worktree, its environment or the command's
-#      preflight failed
+#   5  the pass could not run: LEAN_NUM_THREADS is not a positive whole number,
+#      or the worktree, its environment or the command's preflight failed
 set -uo pipefail
 CLONE=${1:?clone path}
 OUT=${2:?receipt dir}
 OPS=$(cd "$(dirname "$0")" && pwd)
 CAPTAIN=${RUN_CAPTAIN:-}
 case "$OUT" in */receipts/*) CAPTAIN=${CAPTAIN:-${OUT%%/receipts/*}} ;; esac
-MIN_AVAIL_GIB=40
+THREADS=${LEAN_NUM_THREADS:-4}
 STAMP=$(date -u +%Y%m%dT%H%M%SZ)
 LOG=$OUT/evidence.log
 PASS_LOG=$OUT/$STAMP-quick.log
@@ -65,9 +65,15 @@ PREVIOUS=$(grep '^pass ' "$LOG" 2>/dev/null | tail -n 1 | awk '{print $3}' | tr 
 record() {
     echo "pass $STAMP $*" | tee -a "$LOG"
 }
+if ! [[ "$THREADS" =~ ^[1-9][0-9]*$ ]]; then
+    record "unrun; LEAN_NUM_THREADS must be a positive whole number, not '$THREADS'"
+    exit 5
+fi
+MIN_AVAIL_GIB=$((THREADS * 10))
 # The skip readings: the process counts, and the memory reading as
 # host_reading.sh takes it; an unparseable memory reading is a skip, recorded
-# with the helper's reason.
+# with the helper's reason, and a platform with no reading leaves the
+# process counts alone.
 LEAN_N=$(pgrep -x lean | wc -l | tr -d ' ')
 LAKE_N=$(pgrep -x lake | wc -l | tr -d ' ')
 SKIP=""
@@ -75,6 +81,11 @@ if VALUES=$(bash "$OPS/memory_reading.sh" --values); then
     eval "$VALUES"
     READING="lean processes $LEAN_N, lake processes $LAKE_N, available $AVAIL_GIB GiB (threshold $MIN_AVAIL_GIB GiB)"
     if [ "$LEAN_N" != "0" ] || [ "$LAKE_N" != "0" ] || [ "$AVAIL_GIB" -lt "$MIN_AVAIL_GIB" ]; then
+        SKIP=$READING
+    fi
+elif [ "$?" = 3 ]; then
+    READING="lean processes $LEAN_N, lake processes $LAKE_N, ${VALUES#NOTE: }"
+    if [ "$LEAN_N" != "0" ] || [ "$LAKE_N" != "0" ]; then
         SKIP=$READING
     fi
 else

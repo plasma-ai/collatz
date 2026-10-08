@@ -182,8 +182,8 @@ the converter finishes the remaining works. Four rules hold.
    record keeps the previous one. `arxiv clone` lands the PDF under the arXiv
    id's stem and never renames, so it is not a node's command.
 
-3. **Convert on the farm, never on this host.** The one conversion command a
-   node runs is exactly
+3. **Convert on the farm, never locally.** The one conversion command a node
+   runs is exactly
 
    ```sh
    mdconvert convert --remote -y library/<slug>/
@@ -191,18 +191,18 @@ the converter finishes the remaining works. Four rules hold.
 
    from the worktree root, with the paper's own folder as the root. `--remote`
    runs every heavy converter on the deployed farm while every write stays
-   local; a pass without it loads the converter's models on the host, whose
-   memory is the brake's budget ([[captain]] "The brake"), and the tool does not
-   refuse that, so the flag is the guarantee and `convert` is never run without
-   it. The farm preflight refuses a stale or incomplete farm at exit 2 before
-   any dispatch, so a farm failure ends the command and falls back to nothing;
-   `-y` skips the cost prompt, which a headless node cannot answer. The folder
-   root matters too: a pass rooted at `library/` rewrites every work's
-   `_state.json` in a fresh worktree. The pass writes the canonical `<slug>.md`
-   and `.convert/<slug>/`, whose tracked records are `_state.json` and
-   `_history.jsonl` (`library/.gitignore` already keeps the renderings out), and
-   a `.mdconvert.lock` that exists while the pass runs and is git-ignored. The
-   farm's GPU time sits outside the campaign cap and counts against the
+   local; a pass without it loads the converter's models into the local
+   machine's memory, which the brake guards ([[captain]] "The brake"), and the
+   tool does not refuse that, so the flag is the guarantee and `convert` is
+   never run without it. The farm preflight refuses a stale or incomplete farm
+   at exit 2 before any dispatch, so a farm failure ends the command and falls
+   back to nothing; `-y` skips the cost prompt, which a headless node cannot
+   answer. The folder root matters too: a pass rooted at `library/` rewrites
+   every work's `_state.json` in a fresh worktree. The pass writes the canonical
+   `<slug>.md` and `.convert/<slug>/`, whose tracked records are `_state.json`
+   and `_history.jsonl` (`library/.gitignore` already keeps the renderings out),
+   and a `.mdconvert.lock` that exists while the pass runs and is git-ignored.
+   The farm's GPU time sits outside the campaign cap and counts against the
    conversion budget the owner sets; the next section prices it from the paper's
    record, and the captain keeps the estimate ([[captain]] "Spend rules").
 
@@ -312,12 +312,12 @@ of `marker`.
 
 ## Install the tools on a fresh machine
 
-The tools are on the campaign machine's PATH. A fresh machine needs both
-installed as uv tools: plasma-mdconvert, which provides `mdconvert`, and
-plasma-arxiv, which provides `arxiv`. Python 3.11 to 3.13 is the range both
-accept. The maintainers upgrade every `arxiv` install together, with no `arxiv`
-run active (`pgrep -fl plasma-arxiv` prints nothing); a node never upgrades a
-tool. No extras are needed for reading: `diff`, `status`, `state` and `check`
-use only the core install. An admiral's farm pass needs the converter's `modal`
-extra and the farm's credentials, which the campaign machine carries and the
-maintainers set up before a run; a node never deploys the farm.
+A campaign needs both tools on its machine's PATH, installed as uv tools:
+plasma-mdconvert, which provides `mdconvert`, and plasma-arxiv, which provides
+`arxiv`. Python 3.11 to 3.13 is the range both accept. The maintainers upgrade
+every `arxiv` install together, with no `arxiv` run active
+(`pgrep -fl plasma-arxiv` prints nothing); a node never upgrades a tool. No
+extras are needed for reading: `diff`, `status`, `state` and `check` use only
+the core install. An admiral's farm pass needs the converter's `modal` extra and
+the farm's credentials, which the maintainers set up on the campaign's machine
+before a run; a node never deploys the farm.

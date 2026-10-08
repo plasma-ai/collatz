@@ -13,8 +13,8 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 LEAN_DIR="$(dirname "$SCRIPT_DIR")"
 
 # Lake compiles one module per worker thread of its Lean runtime, sized by
-# this variable; at one thread per CPU a full build takes most of a shared
-# host's memory.
+# this variable; at one thread per CPU a full build can take most of a
+# machine's memory.
 export LEAN_NUM_THREADS="${LEAN_NUM_THREADS:-4}"
 
 if [[ "$#" -gt 0 ]]; then

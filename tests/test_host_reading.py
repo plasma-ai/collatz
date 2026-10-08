@@ -1,7 +1,8 @@
 """Behavior tests for the host reading and the memory reading it is taken from.
 
-The host is the shared stub host: `vm_stat`, `sysctl`, `pgrep` and `ps` read
-their readings from control files, and the swap window is zero.
+The host is the shared stub host: `uname`, `vm_stat`, `sysctl`, `pgrep` and `ps`
+read their readings from control files, a Linux reading reads a fixture `proc`
+folder, and the swap window is zero.
 """
 
 from __future__ import annotations
@@ -18,7 +19,10 @@ from ._ops_host import HIGH_USED_PAGES, USED_PAGES, install_host, run_ops
 
 __all__ = [
     'test_reading_applies_each_memory_threshold_to_the_figure_as_read',
+    'test_memory_threshold_scales_with_the_lean_threads',
     'test_memory_reading_prints_its_lines_or_values_and_fails_loudly',
+    'test_memory_reading_reads_proc_on_linux',
+    'test_platform_without_a_reading_applies_no_memory_threshold',
     'test_sampler_writes_the_memory_figures_on_each_line',
 ]
 
@@ -50,10 +54,22 @@ _VALUES = [
     'USED_GIB',
     'AVAIL_GIB',
     'FREE_GIB',
+    'USED_DETAIL',
     'SWAP',
     'SWAP_USED_M',
     'SWAPOUTS',
 ]
+
+#: a Linux machine of 32 GiB with 24 GiB available, 4 GiB free and 1 GiB of swap in use
+_MEMINFO = (
+    'MemTotal:       33554432 kB',
+    'MemFree:         4194304 kB',
+    'MemAvailable:   25165824 kB',
+    'Cached:         12582912 kB',
+    'SwapTotal:       2097152 kB',
+    'SwapFree:        1048576 kB',
+)
+_VMSTAT = ('nr_free_pages 1048576', 'pswpin 12', 'pswpout 34')
 
 
 # ------ fixtures
@@ -78,9 +94,9 @@ def host(tmp_path: pathlib.Path) -> dict[str, str]:
             USED_PAGES,
             0,
             [
-                'available: 64 GiB of 128 GiB (threshold 40 GiB); used by programs'
-                ' 64 GiB = anonymous 4194304 - purgeable 0 + wired 0 + compressor 0'
-                ' pages x 16384 bytes; free pages 1000 = 0 GiB',
+                'available: 64 GiB of 128 GiB (threshold 40 GiB, LEAN_NUM_THREADS 4);'
+                ' used by programs 64 GiB = anonymous 4194304 - purgeable 0 + wired 0'
+                ' + compressor 0 pages x 16384 bytes; free pages 1000 = 0 GiB',
                 f'swap: {_SWAP} (used 0.00 M; threshold 1024 M)',
                 'swapouts: 0 before, 0 after, over 0 s (threshold: no rise)',
             ],
@@ -147,6 +163,42 @@ def test_reading_applies_each_memory_threshold_to_the_figure_as_read(
     assert logged[-1] == ('verdict: pass' if exit_code == 0 else 'verdict: FAIL')
 
 
+@pytest.mark.parametrize(
+    ('threads', 'exit_code', 'line'),
+    [
+        ('4', 1, 'FAIL: available memory under threshold'),
+        ('3', 0, 'verdict: host reading passes for launch'),
+        ('0', 2, ''),
+        ('four', 2, ''),
+    ],
+    ids=['four threads', 'three threads', 'zero', 'not a number'],
+)
+def test_memory_threshold_scales_with_the_lean_threads(
+    tmp_path: pathlib.Path,
+    host: dict[str, str],
+    threads: str,
+    exit_code: int,
+    line: str,
+) -> None:
+    """The threshold is 10 GiB per Lean thread; a thread count that is not one refuses."""
+    write_page(tmp_path / 'control' / 'used_pages', HIGH_USED_PAGES)
+    host['LEAN_NUM_THREADS'] = threads
+    result = run_ops(_HOST_READING, host, 'launch')
+    assert result.returncode == exit_code, result.stdout + result.stderr
+    if exit_code == 2:
+        assert result.stdout == ''
+        assert f"LEAN_NUM_THREADS must be a positive whole number, not '{threads}'" in (
+            result.stderr
+        )
+        return
+    printed = result.stdout.splitlines()
+    assert printed[1].startswith(
+        f'available: 32 GiB of 128 GiB (threshold {int(threads) * 10} GiB,'
+        f' LEAN_NUM_THREADS {threads});'
+    )
+    assert line in printed
+
+
 # ------ the memory reading
 
 
@@ -191,6 +243,75 @@ def test_memory_reading_prints_its_lines_or_values_and_fails_loudly(
         failed = run_ops(_MEMORY_READING, host, *arguments)
         assert failed.returncode == 1, failed.stdout + failed.stderr
         assert failed.stdout == f'{_UNPARSEABLE_LINE}\n'
+
+
+def test_memory_reading_reads_proc_on_linux(
+    tmp_path: pathlib.Path,
+    host: dict[str, str],
+) -> None:
+    """On Linux the figures come from meminfo and vmstat; a missing field fails loudly."""
+    write_page(tmp_path / 'control' / 'uname', 'Linux')
+    write_page(tmp_path / 'proc' / 'meminfo', *_MEMINFO)
+    write_page(tmp_path / 'proc' / 'vmstat', *_VMSTAT)
+    lines = run_ops(_MEMORY_READING, host)
+    assert lines.returncode == 0, lines.stdout + lines.stderr
+    assert lines.stdout.splitlines() == [
+        'available: 24 GiB of 32 GiB; used by programs 8 GiB = MemTotal 33554432'
+        ' - MemAvailable 25165824 kB; free pages 1048576 = 4 GiB',
+        'swap: total = 2048.00M  used = 1024.00M  free = 1024.00M (used 1024.00 M)',
+        'swapouts: 34',
+    ]
+    # the values are macOS's less its four page counts
+    values = run_ops(_MEMORY_READING, host, '--values')
+    assert values.returncode == 0, values.stdout + values.stderr
+    assert [line.split('=', 1)[0] for line in values.stdout.splitlines()] == [
+        name
+        for name in _VALUES
+        if name
+        not in ('ANON_PAGES', 'PURGEABLE_PAGES', 'WIRED_PAGES', 'COMPRESSOR_PAGES')
+    ]
+    # the host reading applies its thresholds to these figures: 24 GiB available
+    # falls short at four threads and suffices at two
+    assert run_ops(_HOST_READING, host, 'lean').returncode == 1
+    host['LEAN_NUM_THREADS'] = '2'
+    passed = run_ops(_HOST_READING, host, 'lean')
+    assert passed.returncode == 0, passed.stdout + passed.stderr
+    assert passed.stdout.splitlines()[1] == (
+        'available: 24 GiB of 32 GiB (threshold 20 GiB, LEAN_NUM_THREADS 2); used by'
+        ' programs 8 GiB = MemTotal 33554432 - MemAvailable 25165824 kB; free pages'
+        ' 1048576 = 4 GiB'
+    )
+    # without MemAvailable the reading is unparseable
+    write_page(
+        tmp_path / 'proc' / 'meminfo',
+        *(line for line in _MEMINFO if not line.startswith('MemAvailable')),
+    )
+    failed = run_ops(_MEMORY_READING, host)
+    assert failed.returncode == 1, failed.stdout + failed.stderr
+    assert failed.stdout == 'FAIL: memory reading unparseable (MemAvailable)\n'
+
+
+def test_platform_without_a_reading_applies_no_memory_threshold(
+    tmp_path: pathlib.Path,
+    host: dict[str, str],
+) -> None:
+    """Elsewhere the helper says so; the host reading keeps its process thresholds."""
+    write_page(tmp_path / 'control' / 'uname', 'FreeBSD')
+    note = run_ops(_MEMORY_READING, host, '--values')
+    assert note.returncode == 3, note.stdout + note.stderr
+    assert note.stdout == 'NOTE: no memory reading on FreeBSD\n'
+    reading = run_ops(_HOST_READING, host, 'lean')
+    assert reading.returncode == 0, reading.stdout + reading.stderr
+    printed = reading.stdout.splitlines()
+    assert (
+        printed[1] == 'NOTE: no memory reading on FreeBSD; no memory threshold applied'
+    )
+    assert printed[-1] == 'verdict: host reading passes for lean'
+    # a lean process still fails the reading
+    write_page(tmp_path / 'control' / 'pgrep_lean', 'lean')
+    failed = run_ops(_HOST_READING, host, 'lean')
+    assert failed.returncode == 1
+    assert 'FAIL: a lean or lake process runs' in failed.stdout.splitlines()
 
 
 # ------ the sampler

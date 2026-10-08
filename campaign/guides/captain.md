@@ -84,11 +84,11 @@ amends that record.
 
 **Host reading.** Before every paid launch, including a continuation, and before
 every Lean build, run `host_reading.sh launch` or `host_reading.sh lean` and
-keep the printout. The thresholds are the guides': [[commissioning]] "Render and
-launch one leaf" for a launch and the Lean project's `README.md` "Building" for
-a build; the interpreter count is applied to a build too, because a burst of
-interpreters is what a host crash looks like before it happens. A reading past
-any threshold refuses the operation until its cause is found.
+keep the printout. The thresholds are those of [[commissioning]] "Render and
+launch one leaf", for a build as for a launch: a burst of interpreters is what a
+host crash looks like before it happens, so the interpreter count applies to a
+build too. A reading past any threshold refuses the operation until its cause is
+found.
 
 **No live node and no other paid run.** `classify_processes.py` must exit 0 (no
 loop, no Codex process, no Claude process with a node-worktree argument, no
@@ -340,8 +340,9 @@ each in the node's receipt folder.
    observes; it stops nothing. The runaway guard runs beside it: at launch,
    start `runaway_guard.sh <log> <stop file>` in the background, both files
    under `<captain folder>/ledger/` (`runaway_guard.log`, `runaway_guard.STOP`);
-   every ten seconds it ends any process of the captain's user over 32 GiB
-   (TERM, then KILL) and logs the pid, footprint and command line,
+   every ten seconds it ends any process of the captain's user over its limit,
+   32 GiB unless `RUNAWAY_GUARD_LIMIT_GIB` sets one fitted to the machine (TERM,
+   then KILL), and logs the pid, footprint and command line,
    `RUNAWAY_GUARD_EXEMPT` exempting a planned heavy evidence run for its
    duration only; one guard runs at a time (a second start exits 3 while a live
    guard holds the lock beside the log, so a continuation starts none while one
@@ -581,14 +582,15 @@ repository owns, and repeat with a freshly initialized node, never a reseed,
 inside the arming rule; pause the affected branch if later nodes depend on the
 behavior, and say so in a checkpoint report. A behavior the engine or the wiki
 package owns is recorded with its records and reported to their maintainers. The
-hotfix rule: the captain may hotfix the local dev checkout of the engine or the
-wiki tool during a run when the fix is small, easy, and very helpful or
-necessary. The fix is committed on that checkout's dev branch with a message
-naming the defect; it is applied between steps where it can wait, since the
-editable install takes effect at once; the ledger records the commit, the time,
-the reason and the nodes running; and it is reported to the maintainer at the
-next checkpoint. A larger fix stops the affected nodes and goes to the
-maintainer. A finding that is not decisive is recorded and the run continues.
+hotfix rule: when the engine or the wiki tool runs from an editable development
+checkout, the captain may hotfix that checkout during a run when the fix is
+small, easy, and very helpful or necessary. The fix is committed on that
+checkout's development branch with a message naming the defect; it is applied
+between steps where it can wait, since the editable install takes effect at
+once; the ledger records the commit, the time, the reason and the nodes running;
+and it is reported to the maintainer at the next checkpoint. A larger fix stops
+the affected nodes and goes to the maintainer. A finding that is not decisive is
+recorded and the run continues.
 
 ## Lean and memory
 
@@ -633,11 +635,8 @@ toolchain). The stale-receipt fork is prevented, not sequenced:
 `inspect_node.sh` refuses the launch and `run_merge.sh` asserts the clone's
 receipt after every merge (exit 6), so nothing forks until `validate.sh` has
 been rerun. Merge validations run under the one-at-a-time rule and do not wait
-for a host with no paid node: the Lean reading gates them and the rows of any
-running node are kept with the receipt. [[commissioning]] "Render and launch one
-leaf" and the Lean project's `README.md` "Building" state the general rule, no
-Lean build outside a paid node while it runs, and name this page's one-compile
-rule as the campaign's exception.
+for the paid nodes to end: the Lean reading gates them and the rows of any
+running node are kept with the receipt.
 
 **The wave boundary.** A wave is the root's run: it ends when the top admiral's
 run has ended on its cap, its iteration count or its finish, which settles the
@@ -663,46 +662,46 @@ captain then prices the papers converted since launch and updates the conversion
 estimate of "Spend rules".
 
 **The memory reading.** A running node's memory is read at every liveness block:
-`liveness.sh` prints each node's footprint, the largest first (`top`'s MEM
-column through `footprints.sh`, each process attributed to the node whose
-worktree its arguments or working directory name; a resident-set sum would miss
-memory in the compressor and in swap) and the tree total under the root's
-worktree prefix, which the children's worktrees share, and the node's receipt
-states the peak over its blocks as a sampled upper bound, read against the share
-of the machine's memory the maintainer sets aside for the tree at launch. A
-child launch keeps the tree inside that share: the tree's current footprint (the
-tree total the liveness block prints, which `share_check.sh` recomputes for the
-launching node) plus 4 GiB stays within the share minus 16 GiB, keeping one Lean
-turn free, so a full tree never trips the stop below when a build starts; the
-launching node runs `share_check.sh <share GiB>` from its worktree, with the
-share its commission carries, and launches only when it passes. When a compile
-is needed and another `lean` or `lake` process runs, the compile waits, and the
-top admiral holds the next shipwright rather than queueing two. When the host
-reading fails, no build and no launch start until the cause is found; a running
-paid node is governed by the brake. Every wait or stop is a checkpoint report.
+`liveness.sh` prints each node's footprint, the largest first (the figure
+`footprints.sh` reads for the platform, each process attributed to the node
+whose worktree its arguments or working directory name) and the tree total under
+the root's worktree prefix, which the children's worktrees share, and the node's
+receipt states the peak over its blocks as a sampled upper bound, read against
+the share of the machine's memory the maintainer sets aside for the tree at
+launch. A Lean turn is the memory one capped compile needs: 16 GiB at the
+default four threads, in proportion at other `LEAN_NUM_THREADS` values
+(`lean/README.md` "Building"). A child launch keeps the tree inside that share:
+the tree's current footprint (the tree total the liveness block prints, which
+`share_check.sh` recomputes for the launching node) plus 4 GiB stays within the
+share minus 16 GiB, keeping one Lean turn free, so a full tree never trips the
+stop below when a build starts; the launching node runs
+`share_check.sh <share GiB>` from its worktree, with the share its commission
+carries, and launches only when it passes. When a compile is needed and another
+`lean` or `lake` process runs, the compile waits, and the top admiral holds the
+next shipwright rather than queueing two. When the host reading fails, no build
+and no launch start until the cause is found; a running paid node is governed by
+the brake. Every wait or stop is a checkpoint report.
 
 **The brake.** The brake runs at every liveness block while a paid node runs, on
 two figures of the block: `A`, the available memory in GiB, and `D`, the rise in
 the Swapouts count since the previous block (the block's
-`swapouts since previous block` line, in pages of 16 KiB). The swap test is
-skipped on the first block and when `D` is negative, and swap in use is never a
-trigger. STOP, when `A` is under 30 GiB or `D` is over 16,384 (256 MiB): stop
-the newest running paid node after its current step, and no other until it has
-exited; a replacement launch needs a passing host reading. KILL, when `A` is
-under 16 GiB or `D` is over 65,536 (1 GiB), confirmed at once by a fresh
-30-second host reading that still shows a swap-out or `A` under 16 GiB: first
-abort any Lean build the captain itself runs; otherwise kill the paid node with
-the largest footprint (the `node <name>:` line of the liveness block, `top`'s
-MEM column summed over the processes attributed to that node's worktree) and end
-any of its processes that outlive the kill; repeat, one target at a time, while
-a fresh reading still fails. Each stop or kill gets a ledger row and a
-checkpoint report. The figures come from the host's own record: normal running
-bottoms out near 34 GiB available (128 GiB minus about 30 GiB for other programs
-minus the full 64 GiB share), the healthy host's largest swap-out rise was 4,148
-pages over 33 minutes, and the kernel's own kill reports showed 39 and 27.6 GiB
-available while it killed processes, so swap-outs, not the level, are the main
-kill signal. Between blocks, `runaway_guard.sh` ends any single process of the
-captain's user over 32 GiB ("Each launch" item 6).
+`swapouts since previous block` line, a count of pages), in MiB at the machine's
+page size (`getconf PAGESIZE`). The swap test is skipped on the first block and
+when `D` is negative, and swap in use is never a trigger. STOP, when `A` is
+under two Lean turns or `D` is over 256 MiB: stop the newest running paid node
+after its current step, and no other until it has exited; a replacement launch
+needs a passing host reading. KILL, when `A` is under one Lean turn or `D` is
+over 1 GiB, confirmed at once by a fresh 30-second host reading that still shows
+a swap-out or `A` under one Lean turn: first abort any Lean build the captain
+itself runs; otherwise kill the paid node with the largest footprint (the
+`node <name>:` line of the liveness block, the footprint summed over the
+processes attributed to that node's worktree) and end any of its processes that
+outlive the kill; repeat, one target at a time, while a fresh reading still
+fails. Each stop or kill gets a ledger row and a checkpoint report. Swap-outs,
+not the level, are the main kill signal: a healthy machine swaps out little
+between blocks, and the kernel can start killing processes before the available
+figure looks low. Between blocks, `runaway_guard.sh` ends any single process of
+the captain's user over its limit ("Each launch" item 6).
 
 ## Records and closeout
 
@@ -863,13 +862,13 @@ the campaign's tooling.
 | `record_cmd.sh`          | Run one Fractal command from the clone through the wrapper and log it with every flag.                      |
 | `inspect_node.sh`        | The pre-start inspection; exit 6 refuses a launch on a Lean receipt mismatch.                               |
 | `chain_check.py`         | The pre-start chain check; exit 7 refuses a launch that breaks a station rule.                              |
-| `footprints.sh`          | Every process's footprint from `top`'s MEM column; `--worktrees` adds its node worktree.                    |
+| `footprints.sh`          | Every process's footprint (`top`'s MEM on macOS, else the resident set); `--worktrees` adds its worktree.   |
 | `share_check.sh`         | The share check before a child launch; exit 1 refuses when the tree would leave the share.                  |
 | `liveness.sh`            | One liveness block for a root and its subtree: each node's footprint and the tree total.                    |
 | `liveness_loop.sh`       | The liveness loop until the root and its subtree have ended.                                                |
 | `evidence_pass.sh`       | One daily evidence pass in a fresh worktree of `main`; exit 4 is a second skip in a row.                    |
 | `evidence_loop.sh`       | The evidence loop, one pass a day until the root and its subtree have ended.                                |
-| `runaway_guard.sh`       | The runaway guard, one per log: TERM, then KILL, for this user's processes over 32 GiB.                     |
+| `runaway_guard.sh`       | The runaway guard, one per log: TERM, then KILL, for this user's processes over its limit.                  |
 | `watch_main_end.sh`      | Poll the activity rows and run `main_capture.sh` once when the main step ends.                              |
 | `main_capture.sh`        | One-shot copy of a worktree's status, diff, untracked corpus files and `frontier.md`.                       |
 | `end_records.sh`         | The run-end records, with the preflight token count for the ledger.                                         |

@@ -6,10 +6,10 @@
 # "Lean and memory"), the wall time, and the squash inspection written to the
 # receipt folder. No model is called.
 #
-# One capped Lean compile at a time: the merge validation waits for a host
-# with no other compile, not for a host with no paid node. The Lean host
-# reading is what enforces that (it fails when any lean or lake process runs),
-# so this script refuses on a second compile, not on a running node. The
+# One capped Lean compile at a time: the merge validation waits until no
+# other compile runs, not until no paid node runs. The Lean host reading is
+# what enforces that (it fails when any lean or lake process runs), so this
+# script refuses on a second compile, not on a running node. The
 # census of active and paused nodes is still read and kept with the receipt,
 # and an unread census still refuses, because a census that could not be read
 # is not a census.

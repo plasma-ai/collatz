@@ -565,28 +565,25 @@ parent runs the chain check on the rendered node,
 which prints the retained chain with each step's route and ceiling and refuses
 (exit 7) a composition that breaks a station rule.
 
-Before every paid launch, including a continuation, read the host and record the
-reading: at least 40 GiB of memory available (`hw.memsize` minus the memory
-programs use, as Activity Monitor counts Memory Used: `vm_stat`'s anonymous
-pages minus the purgeable ones, plus the wired pages, plus the pages occupied by
-the compressor, times the page size; the file cache counts as available), no
-swap-outs during the reading's 30-second window and at most 1 GiB of swap in use
-(`vm_stat` Swapouts sampled at both ends of the window, `sysctl vm.swapusage`),
-no `lean` or `lake` process (`pgrep -x lean`, `pgrep -x lake`, counted with
-`wc -l`; this `pgrep` has no `-c`), fewer than 1,000 processes in all
-(`ps -e | wc -l`), and fewer than 50 Python interpreters
-(`pgrep -x 'python3(\.[0-9]+)?'`). A reading past any threshold refuses the
-launch until its cause is found. Before a child launch, run
-`bash campaign/scripts/ops/share_check.sh <share GiB>` from the launching
+Before every paid launch, including a continuation, take the host reading with
+`bash campaign/scripts/ops/host_reading.sh launch` and record it: at least 10
+GiB of memory available per Lean thread (`LEAN_NUM_THREADS`, 40 GiB at the
+default 4: room for a capped build and for the programs already running), no
+swap-outs during the reading's 30-second window and at most 1 GiB of swap in
+use, no `lean` or `lake` process, fewer than 1,000 processes in all, and fewer
+than 50 Python interpreters. The script reads memory with the platform's own
+tools (`vm_stat` and `sysctl` on macOS, `/proc` on Linux); on a platform with
+neither it says so and applies the process thresholds alone. A reading past any
+threshold refuses the launch until its cause is found. Before a child launch,
+run `bash campaign/scripts/ops/share_check.sh <share GiB>` from the launching
 worktree, the share being the figure the commission carries: it sums the
 footprint of every process under the clone's `.worktrees/` and refuses the
 launch (exit 1) when that total plus 4 GiB exceeds the share minus 16 GiB,
 keeping one Lean turn free, so a full tree never trips the stop when a build
 starts ([[captain]] "Lean and memory"); launch only when it passes. While a paid
-node runs, no Lean build outside the node starts anywhere on the host, in any
-checkout or clone, except a merge validation under the one-compile rule of
-[[captain]] "Lean and memory"; the node's own commit hooks run the capped gate
-(`lean/README.md`).
+node runs, a Lean build outside the node starts only under the one-compile rule
+of [[captain]] "Lean and memory", after a passing Lean reading; the node's own
+commit hooks run the capped gate (`lean/README.md`).
 
 With supervision ready, start and observe the node:
 

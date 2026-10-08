@@ -1,9 +1,9 @@
 """Behavior tests for the campaign's daily evidence pass and its loop.
 
 The clone is a scratch Git repository, and the host is stubbed: `uv` records
-its calls and plays the evidence command's outcome, `pgrep`, `vm_stat`, `sysctl`
-read their readings from control files (the shared stub host), and `fractal`
-reports an ended tree. No evidence program runs.
+its calls and plays the evidence command's outcome, `uname`, `pgrep`, `vm_stat`,
+`sysctl` read their readings from control files (the shared stub host), and
+`fractal` reports an ended tree. No evidence program runs.
 """
 
 from __future__ import annotations
@@ -22,6 +22,7 @@ __all__ = [
     'test_pass_runs_the_quick_set_in_a_fresh_worktree_and_records_it',
     'test_pass_records_each_outcome_with_its_exit',
     'test_pass_skips_while_lean_runs_or_memory_is_short',
+    'test_pass_without_a_memory_reading_is_gated_by_the_process_counts',
     'test_loop_runs_a_pass_and_ends_with_the_tree',
 ]
 
@@ -303,6 +304,26 @@ def test_pass_skips_while_lean_runs_or_memory_is_short(
     assert run_ops(_EVIDENCE_PASS, host, str(clone), str(out)).returncode == 0
     control_file.write_text(value, encoding='utf-8')
     assert run_ops(_EVIDENCE_PASS, host, str(clone), str(out)).returncode == 3
+
+
+def test_pass_without_a_memory_reading_is_gated_by_the_process_counts(
+    tmp_path: pathlib.Path,
+    clone: pathlib.Path,
+    host: dict[str, str],
+) -> None:
+    """With no memory reading on the platform a pass skips only while Lean runs."""
+    write_page(tmp_path / 'control' / 'uname', 'FreeBSD')
+    write_page(tmp_path / 'control' / 'pgrep_lean', 'lean')
+    out = tmp_path / 'receipts'
+    skipped = run_ops(_EVIDENCE_PASS, host, str(clone), str(out))
+    assert skipped.returncode == 3, skipped.stdout + skipped.stderr
+    assert _PASS_LINE.fullmatch(skipped.stdout.strip()).group(3) == (
+        'lean processes 1, lake processes 0, no memory reading on FreeBSD'
+    )
+    (tmp_path / 'control' / 'pgrep_lean').unlink()
+    passed = run_ops(_EVIDENCE_PASS, host, str(clone), str(out))
+    assert passed.returncode == 0, passed.stdout + passed.stderr
+    assert _PASS_LINE.fullmatch(passed.stdout.strip()).group(2) == 'passed'
 
 
 # ------ the loop

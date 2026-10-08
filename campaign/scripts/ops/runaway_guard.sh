@@ -18,7 +18,7 @@
 # seconds. The guard runs until the stop file exists (the captain touches it
 # at closeout) and removes a stale one first, so a stop file left behind
 # never ends the next guard at once. One guard per log: it holds a lock
-# directory beside the log (`<log>.lock`, since this host has no flock
+# directory beside the log (`<log>.lock`, since macOS ships no flock
 # binary) for its lifetime, a second start exits 3 with a message while the
 # lock is held, and the stale stop file is removed only after the lock is
 # taken, so a new guard never removes a live guard's stop request; to change
