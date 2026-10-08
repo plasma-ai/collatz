@@ -1,16 +1,16 @@
 ---
 name: adamczewski_bugeaud_2007_digit_complexity
-title: 'Adamczewski–Bugeaud: algebraic digit complexity'
+title: "Adamczewski–Bugeaud (2007): algebraic digit complexity"
 desc: |
   Subspace-theorem restrictions on actual Hensel digit sequences, distinct from Collatz parity words.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T10:54:17Z
+updated: 2026-10-08T03:40:38Z
 ---
 
-# Adamczewski–Bugeaud: algebraic digit complexity
+# Adamczewski–Bugeaud (2007): algebraic digit complexity
 
 [[_index|..]]
 

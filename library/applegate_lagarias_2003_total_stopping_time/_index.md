@@ -1,16 +1,16 @@
 ---
 name: applegate_lagarias_2003_total_stopping_time
-title: "Lower bounds for the total stopping time of 3x+1 iterates"
+title: "Applegate–Lagarias (2003): Lower bounds for the total stopping time of 3x+1 iterates"
 desc: |
   Infinitely many long convergent trajectories; preprint Theorem 1.1 checked.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-08T03:40:38Z
 ---
 
-# Lower bounds for the total stopping time of 3x+1 iterates
+# Applegate–Lagarias (2003): Lower bounds for the total stopping time of 3x+1 iterates
 
 [[_index|..]]
 

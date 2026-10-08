@@ -1,16 +1,16 @@
 ---
 name: lagarias_2006_wild_wooley
-title: "Wild and Wooley Numbers"
+title: "Lagarias (2006): Wild and Wooley Numbers"
 desc: |
   Wooley membership decidability and the distinction between two rational semigroups.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-08T03:40:38Z
 ---
 
-# Wild and Wooley Numbers
+# Lagarias (2006): Wild and Wooley Numbers
 
 [[_index|..]]
 

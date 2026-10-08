@@ -374,7 +374,7 @@ H1-TENDING itself is exactly divergence (the deficit is the height gain)
 and yields no rate. The two named instruments that would close the arms —
 an upper bound on consecutive-hit pass-gaps, or an exclusion of
 critically slow divergent orbits — are the frontier; neither is available
-on this route today.
+on this route.
 
 **(G3) narrowed: the drift arm is empty at candidate rung.** The lead's
 N22–N24.1 package (candidate proof, tier 0, machine-certified with armed

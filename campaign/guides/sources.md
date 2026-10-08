@@ -254,7 +254,7 @@ paper. One command prices a record, from the worktree root with `jq` 1.6 or
 later:
 
 ```sh
-jq -Rn --arg since 2026-10-06T00:00:00Z '[inputs|fromjson?|select(.event=="convert" and .seconds!=null and .timestamp>=$since and (.converter|IN("docling","glm-ocr","marker","marker-ocr","marker2","marker2-ocr","olm-ocr")))] | (map(.seconds)|add//0) as $run | (map([.run,.converter])|unique|length) as $n | {farm_seconds:$run, containers:$n, usd:((($run+420*$n)/3600*0.80)*100|round/100)}' library/<paper>/.convert/<stem>/_history.jsonl
+jq -Rn --arg since 2026-10-06T00:00:00Z '[inputs|fromjson?|select(.event=="convert" and .seconds!=null and .timestamp>=$since and (.converter|IN("docling","glm-ocr","marker","marker-ocr","marker2","marker2-ocr","olm-ocr")))] | (map(.seconds)|add//0) as $run | (map([.run,.converter])|unique|length) as $n | {farm_seconds:$run, containers:$n, usd:((($run+420*$n)/3600*0.80)*100|round/100)}' library/<slug>/.convert/<stem>/_history.jsonl
 ```
 
 Set `--arg since` to the launch instant, in UTC in the ledger's own timestamp

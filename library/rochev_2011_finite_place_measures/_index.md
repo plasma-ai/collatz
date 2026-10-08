@@ -1,6 +1,6 @@
 ---
 name: rochev_2011_finite_place_measures
-title: "Rochev (2011, arXiv:1102.2014): measures for generalized q-series"
+title: "Rochev (2011): measures for generalized q-series"
 desc: |
   Rochev (2011, arXiv:1102.2014v1): for q in a number field K with
   |q|_w > 1 at one place w and |q|_v <= 1 at every other place, Theorem 1
@@ -12,10 +12,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T18:09:37Z
-updated: 2026-10-07T19:40:41Z
+updated: 2026-10-08T03:40:38Z
 ---
 
-# Rochev (2011, arXiv:1102.2014): measures for generalized q-series
+# Rochev (2011): measures for generalized q-series
 
 [[_index|..]]
 

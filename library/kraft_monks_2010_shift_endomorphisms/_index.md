@@ -1,16 +1,16 @@
 ---
 name: kraft_monks_2010_shift_endomorphisms
-title: 'Kraft–Monks: shift endomorphisms and Collatz quotients'
+title: "Kraft–Monks (2010): shift endomorphisms and Collatz quotients"
 desc: |
   Continuous block maps classify quotient systems conjugate to the shortcut Collatz map.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T09:18:33Z
+updated: 2026-10-08T03:40:38Z
 ---
 
-# Kraft–Monks: shift endomorphisms and Collatz quotients
+# Kraft–Monks (2010): shift endomorphisms and Collatz quotients
 
 [[_index|..]]
 

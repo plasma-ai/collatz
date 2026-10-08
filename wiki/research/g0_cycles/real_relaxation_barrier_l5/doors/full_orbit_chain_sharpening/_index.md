@@ -48,7 +48,7 @@ chain-and-size templates with explicit constants. Generic tight
 rungs (partial-quotient spikes) remain open — exactly where a
 bounded-partial-quotients hypothesis would live.
 
-**A drafted consumer, not yet landed.** A banded-barrier statement
+**A consumer statement (unproved).** A banded-barrier statement
 is drafted on top of the octave law: real-relaxation witnesses on
 upper-convergent rungs with x_min confined to an explicit factor-2
 octave band, so that any integrality-consuming mechanism must

@@ -1,16 +1,16 @@
 ---
 name: applegate_lagarias_2006_semigroup
-title: "The 3x+1 Semigroup"
+title: "Applegate–Lagarias (2006): The 3x+1 Semigroup"
 desc: |
   Exact rational semigroup characterization; a proved weakening of the orbit problem.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-08T03:40:38Z
 ---
 
-# The 3x+1 Semigroup
+# Applegate–Lagarias (2006): The 3x+1 Semigroup
 
 [[_index|..]]
 

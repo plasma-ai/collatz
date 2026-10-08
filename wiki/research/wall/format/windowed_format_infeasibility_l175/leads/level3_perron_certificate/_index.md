@@ -56,7 +56,7 @@ certified in-corpus rung that variant clears]] (it stays below the
 untruncated_advance door]] holds the identity conjecture
 "untruncated C-native supremum = K-L gamma_k", whose k = 3 data
 point is that same 0.611262 -- six-decimal agreement, both sides
-floats today, on
+floats, on
 [[theory/g2_divergence/b1/L148_kl_ladder_rung3/_index|L148, the certified
 k = 3 rung whose effectivity price is, in floats, almost all truncation]]; a
 certified feasible point gives the K-L side of the conjectured

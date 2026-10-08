@@ -213,7 +213,7 @@ bits to name a pair and a prime against ≥ 1.585 bits gained); a divisor-sum or
 second-moment estimate is the right instrument, and N1/N2/N6 are the arithmetic
 that constrains the defect.
 
-(vi) *Conditional consequence today.* Granting the completion-side bound and the
+(vi) *Conditional consequence.* Granting the completion-side bound and the
 floor, `1/L_r ≤ 1/max_ν c_ν` is an `r`-independent constant, so this instrument
 decides crossing bands only up to `r ≈ 12`; the `r`-dependence is exactly (v).
 

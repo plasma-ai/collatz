@@ -1,16 +1,16 @@
 ---
 name: rozier_2023_abc
-title: "Rozier (2023/2025): Collatz and abc"
+title: "Rozier (2023): Collatz and abc"
 desc: |
   Conditional lower bounds for finite parity patterns with exactly one even term.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T09:59:40Z
+updated: 2026-10-08T03:40:38Z
 ---
 
-# Rozier (2023/2025): Collatz and abc
+# Rozier (2023): Collatz and abc
 
 [[_index|..]]
 

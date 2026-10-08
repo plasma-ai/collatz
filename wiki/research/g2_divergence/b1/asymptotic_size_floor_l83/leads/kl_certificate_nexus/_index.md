@@ -80,7 +80,7 @@ different L_2^EL program) settles three debts at once:
   [[theory/g2_divergence/b1/L148_kl_ladder_rung3/_index|L148, the certified
   k = 3 rung whose float decomposition puts most of its ~0.029 gap
   below that supremum (~0.0268) in the advanced-term truncation]].
-  Both sides of that comparison are floats today; a certified
+  Both sides of that comparison are floats; a certified
   K-L-side point at rational lambda' gives a certified lower bound
   log2 lambda' on the K-L side (the supremum gamma_3 itself), not its
   value, so the identity's K-L side stays a float above that bound.

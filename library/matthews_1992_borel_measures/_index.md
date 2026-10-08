@@ -1,16 +1,16 @@
 ---
 name: matthews_1992_borel_measures
-title: 'Matthews: Borel measures for generalized Collatz maps'
+title: "Matthews (1992): Borel measures for generalized Collatz maps"
 desc: |
   Profinite invariant measures and their heuristic relation to integer residue frequencies.
 tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-08T03:40:38Z
 ---
 
-# Matthews: Borel measures for generalized Collatz maps
+# Matthews (1992): Borel measures for generalized Collatz maps
 
 [[_index|..]]
 

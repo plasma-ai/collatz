@@ -1,16 +1,16 @@
 ---
 name: applegate_lagarias_1995_tree_distribution
-title: "The Distribution of 3x+1 Trees"
+title: "Applegate–Lagarias (1995): The Distribution of 3x+1 Trees"
 desc: |
   Inverse-tree statistics and branching models; Theorem 6.1 checked in the journal edition.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-08T03:40:38Z
 ---
 
-# The Distribution of 3x+1 Trees
+# Applegate–Lagarias (1995): The Distribution of 3x+1 Trees
 
 [[_index|..]]
 

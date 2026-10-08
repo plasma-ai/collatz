@@ -1,16 +1,16 @@
 ---
 name: peres_schlag_2010_lacunary_sequences
-title: "Two Erdős problems on lacunary sequences"
+title: "Peres–Schlag (2010): Two Erdős problems on lacunary sequences"
 desc: |
   Quantitative integer-avoidance multipliers and the free-parameter limitation for Collatz.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T19:39:54Z
+updated: 2026-10-08T03:40:38Z
 ---
 
-# Two Erdős problems on lacunary sequences
+# Peres–Schlag (2010): Two Erdős problems on lacunary sequences
 
 [[_index|..]]
 

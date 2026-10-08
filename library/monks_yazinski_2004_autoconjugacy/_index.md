@@ -1,16 +1,16 @@
 ---
 name: monks_yazinski_2004_autoconjugacy
-title: 'Monks–Yazinski: the autoconjugacy of the 3x+1 function'
+title: "Monks–Yazinski (2004): the autoconjugacy of the 3x+1 function"
 desc: |
   Rational preservation by the Collatz autoconjugacy as an exact periodicity interface.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-08T03:40:38Z
 ---
 
-# Monks–Yazinski: the autoconjugacy of the 3x+1 function
+# Monks–Yazinski (2004): the autoconjugacy of the 3x+1 function
 
 [[_index|..]]
 

@@ -1,16 +1,16 @@
 ---
 name: lagarias_2010_overview
-title: "The 3x+1 Problem: An Overview"
+title: "Lagarias (2010): The 3x+1 Problem: An Overview"
 desc: |
   Lagarias 2010 overview, deposited in 2021; map conventions and historical orientation.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-08T03:40:38Z
 ---
 
-# The 3x+1 Problem: An Overview
+# Lagarias (2010): The 3x+1 Problem: An Overview
 
 [[_index|..]]
 

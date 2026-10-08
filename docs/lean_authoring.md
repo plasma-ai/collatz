@@ -8,6 +8,8 @@ desc: |
   (tiers/audit law); this page is the tooling how-to, with the
   Collatz-specific module names, in-tree shapes, and bare-namespace
   refactor rule in their own section.
+tags: []
+sources: []
 created: 2026-07-24T06:42:50Z
 updated: 2026-09-05T00:00:00Z
 ---

@@ -25,7 +25,7 @@ updated: 2026-10-07T22:37:52Z
 **Status: walled** (author-recorded prose judgments over recorded
 computations; the "certified record", the mu- and V-tables and the
 closure ruling the entries cite are not linked from this page, nor
-is any report or grade of the skeptic review each proposal is
+is any report or grade of the review each proposal is
 described as having received, so the judgments stay
 author-recorded). Six proposals: five whose claimed sign mechanism
 died against the certified record or a misquoted premise, and one

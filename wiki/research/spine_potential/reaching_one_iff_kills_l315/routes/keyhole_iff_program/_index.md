@@ -191,7 +191,7 @@ is carried exactly, never waived.
 Status legend: **kernel-held** — the declaration exists in `lean/` and
 passes the universal axiom audit. **kernel-liftable-now** — a tier-0
 candidate proof is recorded with runnable evidence and the kernel
-statement is writable today in a kernel-held vocabulary (finite case
+statement is writable in a kernel-held vocabulary (finite case
 analysis, per-rung integer arithmetic, or elementary induction over
 kernel-held cores).
 **needs-theorem** — the candidate or its kernel statement still requires

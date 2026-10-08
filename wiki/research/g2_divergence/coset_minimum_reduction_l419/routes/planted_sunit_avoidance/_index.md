@@ -47,8 +47,8 @@ evidence leg reproduces them; theorem-grade). **Reopening condition:** a
 supply classification that predicts the unplanted A,K <= 12 minima (an
 extension of the planted family covering the witnesses), or a proof that
 the planted enrichment persists on a specified infinite conductor family —
-either restores a premise the reduction can stand on. Data collected under
-a skeptic's brief plus a continued-fraction characterization; the exact
+either restores a premise the reduction can stand on. What remains is the
+collected data and a continued-fraction characterization; the exact
 mediant identity and the per-coset index-carrying design rule survive as
 instruments below.
 

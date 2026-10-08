@@ -1,6 +1,6 @@
 ---
 name: yolcu_aaronson_heule_2021_automated_collatz
-title: "Yolcu–Aaronson–Heule (2021/2023): an automated approach to Collatz"
+title: "Yolcu–Aaronson–Heule (2021): an automated approach to Collatz"
 desc: |
   Yolcu–Aaronson–Heule (CADE-28 2021; JAR 2023): the Collatz conjecture as
   termination of an 11-rule mixed binary–ternary string rewriting system
@@ -15,10 +15,10 @@ license:
   yolcu_aaronson_heule_2021_automated_collatz_arxiv_v3.pdf: CC-BY-4.0
   yolcu_aaronson_heule_2021_automated_collatz_cade.pdf: CC-BY-4.0
 created: 2026-09-09T17:59:59Z
-updated: 2026-10-07T23:46:15Z
+updated: 2026-10-08T03:40:38Z
 ---
 
-# Yolcu–Aaronson–Heule (2021/2023): an automated approach to Collatz
+# Yolcu–Aaronson–Heule (2021): an automated approach to Collatz
 
 [[_index|..]]
 

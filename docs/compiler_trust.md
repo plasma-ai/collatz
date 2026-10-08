@@ -115,8 +115,8 @@ reach it. Its refusal lines are
 axioms:
 `audited N constants in M modules, K claims, C compiler axioms: AUDIT PASS|FAIL`.
 `AUDIT PASS` with a nonzero compiler-axiom count is a pass with a recorded
-assumption. Everything the audit refuses today it keeps refusing: `sorryAx`,
-custom axioms, unsafe, opaque and partial constants, `implemented_by`, `extern`,
+assumption. Everything the audit refuses it keeps refusing: `sorryAx`, custom
+axioms, unsafe, opaque and partial constants, `implemented_by`, `extern`,
 metaprogramming, and claim-shape defects.
 
 The refusal suite under `lean/scripts/selftest/` carries the admit fixture

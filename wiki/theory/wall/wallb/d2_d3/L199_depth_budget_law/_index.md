@@ -251,7 +251,7 @@ Earlier record. The boundary restatement is a recorded correction
 confirmed by an independent fresh-context adversarial verification
 (the batch report of record, shared with L195/L196/L197): lemma,
 corollary-as-fenced, and census all verified, the anchor
-counterexample machine-confirmed, and a skeptic re-check ran green on
+counterexample machine-confirmed, and an independent re-check passed on
 the restated form. The cross-row note of that verification calls this
 row otherwise self-contained. The statement field was reworded on
 2026-09-17: the realization hypothesis that the horizon corollary says

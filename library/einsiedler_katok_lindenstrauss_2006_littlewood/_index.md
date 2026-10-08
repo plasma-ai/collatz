@@ -1,16 +1,16 @@
 ---
 name: einsiedler_katok_lindenstrauss_2006_littlewood
-title: "Invariant measures and the set of exceptions to Littlewood's conjecture"
+title: "Einsiedler–Katok–Lindenstrauss (2006): Invariant measures and the set of exceptions to Littlewood's conjecture"
 desc: |
   Higher-rank measure rigidity and the distinction between small exceptional sets and no exceptional points.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T19:26:55Z
+updated: 2026-10-08T03:40:38Z
 ---
 
-# Invariant measures and the set of exceptions to Littlewood's conjecture
+# Einsiedler–Katok–Lindenstrauss (2006): Invariant measures and the set of exceptions to Littlewood's conjecture
 
 [[_index|..]]
 

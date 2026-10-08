@@ -1,16 +1,16 @@
 ---
 name: matthews_watts_1984_generalized_syracuse
-title: 'Matthews–Watts: generalized Syracuse dynamics'
+title: "Matthews–Watts (1984): generalized Syracuse dynamics"
 desc: |
   Residue-affine maps and Haar-typical residue frequencies on the d-adic completion.
 tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-08T03:40:38Z
 ---
 
-# Matthews–Watts: generalized Syracuse dynamics
+# Matthews–Watts (1984): generalized Syracuse dynamics
 
 [[_index|..]]
 

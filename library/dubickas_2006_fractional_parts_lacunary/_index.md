@@ -1,16 +1,16 @@
 ---
 name: dubickas_2006_fractional_parts_lacunary
-title: "On the fractional parts of lacunary sequences"
+title: "Dubickas (2006): On the fractional parts of lacunary sequences"
 desc: |
   Avoidance for lacunary real frequencies with a chosen multiplier and a fixed shift.
 tags: []
 sources: []
 license: unstated
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T19:28:02Z
+updated: 2026-10-08T03:40:38Z
 ---
 
-# On the fractional parts of lacunary sequences
+# Dubickas (2006): On the fractional parts of lacunary sequences
 
 [[_index|..]]
 

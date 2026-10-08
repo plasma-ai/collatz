@@ -1,6 +1,6 @@
 ---
 name: everett_1977_iteration
-title: "Iteration of the number-theoretic function"
+title: "Everett (1977): Iteration of the number-theoretic function"
 desc: |
   Everett (1977), Adv. Math. 25, 42–45, on the shortcut map: Theorem 1
   (page 43) is the finite parity-vector bijection with the affine form of
@@ -12,10 +12,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T19:29:02Z
+updated: 2026-10-08T03:40:38Z
 ---
 
-# Iteration of the number-theoretic function
+# Everett (1977): Iteration of the number-theoretic function
 
 [[_index|..]]
 

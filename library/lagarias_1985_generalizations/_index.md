@@ -1,16 +1,16 @@
 ---
 name: lagarias_1985_generalizations
-title: "The 3x+1 Problem and Its Generalizations"
+title: "Lagarias (1985): The 3x+1 Problem and Its Generalizations"
 desc: |
   Lagarias survey; original 1985 publication distinguished from the revised 1996 HTML text.
 tags: []
 sources: []
 license: unstated
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-08T02:22:45Z
+updated: 2026-10-08T03:40:38Z
 ---
 
-# The 3x+1 Problem and Its Generalizations
+# Lagarias (1985): The 3x+1 Problem and Its Generalizations
 
 [[_index|..]]
 

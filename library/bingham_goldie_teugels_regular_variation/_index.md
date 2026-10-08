@@ -1,6 +1,6 @@
 ---
 name: bingham_goldie_teugels_regular_variation
-title: "Bingham–Goldie–Teugels: Regular Variation"
+title: "Bingham–Goldie–Teugels (1987): Regular Variation"
 desc: |
   Bingham-Goldie-Teugels, Regular Variation (Encyclopedia of Mathematics
   and its Applications 27, CUP 1987; paperback with additions 1989):
@@ -13,10 +13,10 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-07T19:22:33Z
+updated: 2026-10-08T03:40:38Z
 ---
 
-# Bingham–Goldie–Teugels: Regular Variation
+# Bingham–Goldie–Teugels (1987): Regular Variation
 
 [[_index|..]]
 

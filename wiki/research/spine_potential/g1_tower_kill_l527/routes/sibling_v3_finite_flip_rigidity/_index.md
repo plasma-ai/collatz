@@ -108,7 +108,7 @@ re-run from the tree.
    Akiyama–Frougny–Sakarovitch). A genuine open wall: linear-exponent
    2-adic S-unit series have no published integrality classification.
 4. **Coverage gap (named; owner: L527 program — where any kill hope honestly
-   dies today).** TIF*_min quantifies over ALL H1 words; the free-filler
+   dies).** TIF*_min quantifies over ALL H1 words; the free-filler
    families cover only the slot-structured stratum. Even with B2 paid
    family-wide, the filler-free residual (the saturation word of
    [[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]], read live: proved

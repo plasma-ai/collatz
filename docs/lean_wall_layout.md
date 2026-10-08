@@ -6,6 +6,8 @@ desc: |
   lives and when each staging promotes, and the build-cost drivers a
   corpus-gate runner should expect. For the windowed-format (L175)
   cluster specifics see lean_wall_windows.
+tags: []
+sources: []
 created: 2026-07-24T07:57:12Z
 updated: 2026-07-24T07:57:12Z
 ---

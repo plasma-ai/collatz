@@ -1,16 +1,16 @@
 ---
 name: lagarias_soundararajan_2006_benford
-title: "Benford's law for the 3x+1 function"
+title: "Lagarias–Soundararajan (2006): Benford's law for the 3x+1 function"
 desc: |
   Quantitative discrepancy for most finite shortcut-orbit prefixes, with the seed-size constraint explicit.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-08T03:40:38Z
 ---
 
-# Benford's law for the 3x+1 function
+# Lagarias–Soundararajan (2006): Benford's law for the 3x+1 function
 
 [[_index|..]]
 

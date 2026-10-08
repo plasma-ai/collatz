@@ -5,6 +5,8 @@ desc: >
   the L175 claim folder carries as shared `namespace Collatz` leaves,
   which parts of L160 those leaves do and do not formalize, and the
   build gotchas of this cluster.
+tags: []
+sources: []
 created: 2026-07-24T07:18:48Z
 updated: 2026-07-24T07:18:48Z
 ---

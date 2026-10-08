@@ -1,16 +1,16 @@
 ---
 name: tao_2016_erdos_discrepancy
-title: "The Erdős discrepancy problem"
+title: "Tao (2016): The Erdős discrepancy problem"
 desc: |
   Unbounded homogeneous-progression discrepancy and its limited implications for Collatz orbit words.
 tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-08T03:40:38Z
 ---
 
-# The Erdős discrepancy problem
+# Tao (2016): The Erdős discrepancy problem
 
 [[_index|..]]
 

@@ -136,15 +136,15 @@ cat lean/.lake/validated.json
 git rev-parse HEAD:lean
 ```
 
-The receipt must be version 2 and name the tree `HEAD:lean`. The validated-tree
-receipt is a gate convenience and never an acceptance record; a tier-2 warrant
-is bound to the Lean tree that its dated non-author clean gate checked and
-carries forward over later changes to the Lean build inputs while the ordinary
-gate passes and the claim's statement is unchanged in meaning
-(`docs/verification.md`). Run `sample_lean_count.sh` beside the battery and
-record the peak process count and the available-memory and swap readings.
-`clone_dirs=lean/.lake` (below) copies the receipt into every node worktree, so
-a node's commit hook skips the Lean leg for an unchanged `lean/`.
+The receipt must be version 2 and name the tree `HEAD:lean`. Run
+`sample_lean_count.sh` beside the battery and record the peak process count and
+the available-memory and swap readings. `clone_dirs=lean/.lake` (below) copies
+the receipt into every node worktree, so a node's commit hook skips the Lean leg
+for an unchanged `lean/`. The validated-tree receipt is a gate convenience and
+never an acceptance record; a tier-2 warrant is bound to the Lean tree that its
+dated non-author clean gate checked and carries forward over later changes to
+the Lean build inputs while the ordinary gate passes and the claim's statement
+is unchanged in meaning (`docs/verification.md`).
 
 **Evidence run at the launch tip.** With the clone hydrated, its environment
 synced (the documented sync installs the `evidence` dependency group:
