@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:31.764534Z",
-  "run": "2026-10-07T19:45:31.526730Z",
+  "timestamp": "2026-10-08T17:13:40.432034Z",
+  "run": "2026-10-08T17:13:40.279351Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "9bd09df5eff068233674ed038a4880593c79fb3fa98f2292fe11b83d31cff875",
@@ -13,18 +13,18 @@
   "source": {
     "name": "beresnevich_leong_2017_inhomogeneous_shifted.pdf",
     "size": 192982,
-    "mtime_ns": 1791400308783678512,
+    "mtime_ns": 1791479514282310086,
     "pages": 15,
     "sha256": "471c16d7c38811d85b1d88a33617be014b17c0a79c47ff7c43a88721db04ffa8",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "a5bb4aef06d5f2b0fad19c3139582e43b17a4a318ebf48934815532ecf2fec88",
+      "stamp": "13c07b99717b1e673d9c470e595631c2459d66f6ec7ca55ef2ad6ba140d923b3",
       "sha256": "b6f1105c6484ebc2693231d0c406e4d9ca539572e77cad147de68b635dccdbbb"
     },
     "tex": {
-      "stamp": "1cbc4b283806e370554802c19e7925e37f5c1e74b37812cb05264325edaf0cbb",
+      "stamp": "b95a4704a4127556f342283f15d8a19c7f3a2910463d9d8e0ab16455ed03cc5b",
       "sha256": "749bf7de1e02c248b4da7380d4941152eb255e0cfcee270422e76fa80254d1c8"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 4011
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:31.764534Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:40.432034Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.199,
+      "seconds": 0.137,
       "pages": null,
       "chars": 32667,
       "sha256": "eb5ed3343427effed2fb71652b83a11fd0936031502fb877a78a2305514e1882",

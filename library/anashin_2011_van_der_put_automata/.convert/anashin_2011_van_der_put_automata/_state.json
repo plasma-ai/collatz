@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:28.480990Z",
-  "run": "2026-10-07T19:45:28.230348Z",
+  "timestamp": "2026-10-08T17:13:39.604700Z",
+  "run": "2026-10-08T17:13:39.451252Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "0fb80c9c892488dc0c032f09e8360c362da7fe9e844db21739a38a080284b5e4",
@@ -13,18 +13,18 @@
   "source": {
     "name": "anashin_2011_van_der_put_automata.pdf",
     "size": 192921,
-    "mtime_ns": 1791400308616062335,
+    "mtime_ns": 1791479514124006776,
     "pages": 11,
     "sha256": "5df4f5b6c726799b746e5e039fc64f5945ed2c93c0f7d2445a02a12ab90f6219",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "126d699cffa53ce878416b03d5adc7be095283afc0fc0d3005dbd37b592b6e8e",
+      "stamp": "78160ef7c12e77bd5081a9fbdf7435730ceb04ab06dbec5d16c8139d8328955a",
       "sha256": "632e7ff88555c8505d6b86828b5056c7fee481ba94d755c5ff6216a841eb63a0"
     },
     "tex": {
-      "stamp": "c0af2a670db4bf9392cfa6f6d3b04590b859107aededb863abd017c83db3a6cf",
+      "stamp": "75b0a63007f7b7604408000a2b746fb0f8fb29e71ef4bcc68063e7cfd60db2ee",
       "sha256": "011f5da928a3292c0d672b533bddb0ec0db5ef4b2833b07a793e4cd28936b540"
     }
   },
@@ -91,13 +91,13 @@
       "tokens": 4609
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:28.480990Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:39.604700Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.218,
+      "seconds": 0.138,
       "pages": null,
-      "chars": 33027,
-      "sha256": "0d9cd7d50200d2e067964a43f2dfdef890b331b48655600775981581f551f39e",
+      "chars": 33031,
+      "sha256": "ece7fab7843976ba3207c4ecb92219b00e0df6ed42669f4ab3d71e70a8c61423",
       "notes": null,
       "similarity": null,
       "tokens": 5097

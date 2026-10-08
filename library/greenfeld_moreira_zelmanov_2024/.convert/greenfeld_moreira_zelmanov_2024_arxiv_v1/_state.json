@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:36.710044Z",
-  "run": "2026-10-07T19:45:36.407992Z",
+  "timestamp": "2026-10-08T17:13:42.364994Z",
+  "run": "2026-10-08T17:13:42.167974Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "c9d868a809d9c6ff1b4fbb32f379f4c59b3a797a799e23bab6311050e4cb3c56",
@@ -13,18 +13,18 @@
   "source": {
     "name": "greenfeld_moreira_zelmanov_2024_arxiv_v1.pdf",
     "size": 260535,
-    "mtime_ns": 1791400309255701337,
+    "mtime_ns": 1791479514701317270,
     "pages": 19,
     "sha256": "4b285e9e5b15345d8d6047ad29b8435cdb65235bcc1ddbcf8c59922e48c4108e",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "e3e85e6889f773459ec0d2222f77a3ee3a960240f04df377b7f780d18ba3945c",
+      "stamp": "8a84dec73c16661474b5093cf9f6cf6fdaf577f9b189bad5e3520750bb93eb95",
       "sha256": "7c8044d72832f7bb61b03c5ab8adb99a87972c4758b2361bc8015fd031008143"
     },
     "tex": {
-      "stamp": "66ea7c90cbe0712a8ef6ed590b98517118861b33c5ecbce5c59ecfa43022166a",
+      "stamp": "8dc52b670a3ba4d5d6f6e9679b5f92eba91113f674232fb26a599bb295b24185",
       "sha256": "54d54413fd56f0be7dfe9ca1c3372129a9b3fda45b4ca7ed6eef6fbebe8367ad"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 6249
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:36.710044Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:42.364994Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.253,
+      "seconds": 0.178,
       "pages": null,
       "chars": 44099,
       "sha256": "0b4381f5cc920c28ca2b43b4eca5bd64bcb5c6483c3d3dce64eedc58f4739759",

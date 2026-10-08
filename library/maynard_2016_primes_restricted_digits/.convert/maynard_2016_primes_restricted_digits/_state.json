@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:42.207278Z",
-  "run": "2026-10-07T19:45:41.534114Z",
+  "timestamp": "2026-10-08T17:13:44.742241Z",
+  "run": "2026-10-08T17:13:44.199062Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "1428f3958c86136fae8f4ae7ed85bea7efe7388d6990d2a29c112bf4323cccd6",
@@ -13,18 +13,18 @@
   "source": {
     "name": "maynard_2016_primes_restricted_digits.pdf",
     "size": 693499,
-    "mtime_ns": 1791400309606879461,
+    "mtime_ns": 1791479515082262215,
     "pages": 70,
     "sha256": "d77407ee9abed7b735870b67d88cf8be86d677908396b0bc5aacd86fbf7f0d2a",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "de261d66b3222b1bb06cd13e2e23fddf3da1bfc272da3224c33be48c1952317a",
+      "stamp": "d9f681a0583d8123f2ec3310dfd8402ea29850025322bba02e6ab108dc2284a8",
       "sha256": "5a23c1304dcc7fc096d569fdfd6ec0776ce9da23864c9ba9ea6453dad1310292"
     },
     "tex": {
-      "stamp": "6ba2d4956251a4ec4eef69a8dfbc8f27beac521eabea05f58261e3f045e26f66",
+      "stamp": "509edea04cd942edf987314a97f510943df1ecf3cab328b4a10d7a3f6bd043c3",
       "sha256": "d029a1b2cb08258eeb0d9ebef9d08cbb66a99cbdd02adc270056f5d9dc546e96"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 18836
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:42.207278Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:44.742241Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.619,
+      "seconds": 0.497,
       "pages": null,
       "chars": 184169,
       "sha256": "737f3f48e11fac202d7eff43d7907ea8381f48e21e12aecd71c8d8429288a066",

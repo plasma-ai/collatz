@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:41.314129Z",
-  "run": "2026-10-07T19:45:40.883594Z",
+  "timestamp": "2026-10-08T17:13:44.265730Z",
+  "run": "2026-10-08T17:13:43.912149Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "4e17bcce578c954a5f9fb625d88e4f2a54eeeb5454d7df54cd5cc9e152d3d4e2",
@@ -13,18 +13,18 @@
   "source": {
     "name": "lagarias_2010_overview.pdf",
     "size": 548762,
-    "mtime_ns": 1791400309471519827,
+    "mtime_ns": 1791479514939782307,
     "pages": 27,
     "sha256": "e8afbab2fe4e904391d189bbb112d904851b24ca7881e7341f3043fd82d4995b",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "d47d90f98b9ad0fdb9b35a8bc9c46414a9c290cc21778a9dedbdbfe74dd3f768",
+      "stamp": "76a294f4bc9461a601dd752346190a9670014e2fa6c8e363656beea7bd1da2ee",
       "sha256": "130a0d1250469147d5fef12646b2ef8f0831cb889081817668be948b530816c1"
     },
     "tex": {
-      "stamp": "c6f36411afcd51fdeb7336f7cfaad8261351c9d66bcf85d1bb5c501246ffa9b3",
+      "stamp": "d373d5e6d00706ee9abe7147b606db7b6560a68feed695fd97a4872f20ccc62f",
       "sha256": "9df9d0fab7a79663839a0d936a2b0e973b9b695a6efc04b4a1b150b431ae298c"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 13487
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:41.314129Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:44.265730Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.4,
+      "seconds": 0.327,
       "pages": null,
       "chars": 74109,
       "sha256": "a7bc4b8a2653fa0d70a1d92c70773c0a2541ba828408c4d3e37cfb0e08153efb",

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:28.791433Z",
-  "run": "2026-10-07T19:45:28.564514Z",
+  "timestamp": "2026-10-08T17:13:39.595921Z",
+  "run": "2026-10-08T17:13:39.459358Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "1aee99b05f9a52b9f3ab90729404e772815adcf5bde6b0893978af9e493effad",
@@ -13,18 +13,18 @@
   "source": {
     "name": "applegate_lagarias_2003_total_stopping_time.pdf",
     "size": 214665,
-    "mtime_ns": 1791400308635900320,
+    "mtime_ns": 1791479514141096898,
     "pages": 21,
     "sha256": "ae21894767381d64405719666f4abb617ef241a731da3723a8696fe2ff8a4407",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "28e1cb532c6b79b33a5b4277d712928fd1905ca9517ec25f1c97365aa6448d68",
+      "stamp": "5ac3b4e8f6487b9357628cec2f8172e5ae847a8e33c7a264ffbb2641fb765691",
       "sha256": "57a4a51f26899d6dc55f97da270fdff082d2f137242789e60f5b869c2fcafa6a"
     },
     "tex": {
-      "stamp": "2e5921afd743cb677bb1759bfebe77248d27bf72ab8821f557e4b852f2ced931",
+      "stamp": "539009df4aff7c037b38e0d1c9f9d639934489c863bd9574d8b436be3948fd4b",
       "sha256": "2e664b136d6797a955b82a84802da02eb6944a69fd28b3d9f7eb3a7745b6079d"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 6148
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:28.791433Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:39.595921Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "error",
-      "seconds": 0.177,
+      "seconds": 0.12,
       "pages": null,
       "chars": null,
       "sha256": null,

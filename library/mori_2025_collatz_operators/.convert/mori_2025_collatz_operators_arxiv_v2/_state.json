@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:43.109401Z",
-  "run": "2026-10-07T19:45:42.495168Z",
+  "timestamp": "2026-10-08T17:13:44.972701Z",
+  "run": "2026-10-08T17:13:44.455394Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "2a72d7f15d7e86a1f71e14eb6142ec77caa0c4f3de97137565b3f41fe03ba62a",
@@ -13,18 +13,18 @@
   "source": {
     "name": "mori_2025_collatz_operators_arxiv_v2.pdf",
     "size": 255773,
-    "mtime_ns": 1791400309650389768,
+    "mtime_ns": 1791479515122243057,
     "pages": 27,
     "sha256": "e852509294f8698923aa31aa827cbdc0353b861fc24441b73558946b2874c92b",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "e0bf71774a3a2b223b040bb5de2223987593183eea1379a5b579be5036799e7e",
+      "stamp": "6ccce5bdf67119872c4bc0d79b864d55fa5e1b7bc94fb229f4d59c38e8e0509d",
       "sha256": "eb5cf8754fd91bef4764eb520ee59ea8c259c2577a76910a07223c87ae20b775"
     },
     "tex": {
-      "stamp": "ad9753c0bdaf6db774820cc0aa04c30051914ec24162b171ea8f98f1f5f55e45",
+      "stamp": "56494e674e4008a89f25d51205a65092559629dbd84df897d799eb7e6858f5e0",
       "sha256": "6636d2b46efcc6b11578b069838ab71450849db1617584f77e7da3d5206d6fc8"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 8268
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:43.109401Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:44.972701Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.235,
+      "seconds": 0.239,
       "pages": null,
       "chars": 64258,
       "sha256": "da1c350de5b32852604f1e7fa3daceec76e2c86af60665f80c2f5e712e9b06e8",

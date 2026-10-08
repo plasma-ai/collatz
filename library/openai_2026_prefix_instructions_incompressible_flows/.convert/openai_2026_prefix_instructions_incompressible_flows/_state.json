@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:47.808418Z",
-  "run": "2026-10-07T19:45:46.976088Z",
+  "timestamp": "2026-10-08T17:13:46.920861Z",
+  "run": "2026-10-08T17:13:46.332883Z",
   "mdconvert": "0.0.0",
   "seed": "pandoc-tex",
-  "seed_sha256": "4b19f7deb9921b06338cf18c7d888aead615b321127acca74cad6d2073497f31",
+  "seed_sha256": "76811ce4d8180f03e9fa414b90a469e27359935f99017f885c14aa204a7815ef",
   "seed_origin": "auto",
   "protected": null,
   "scan": false,
@@ -13,14 +13,14 @@
   "source": {
     "name": "openai_2026_prefix_instructions_incompressible_flows.pdf",
     "size": 702942,
-    "mtime_ns": 1791400309745537017,
+    "mtime_ns": 1791479515213438848,
     "pages": 53,
     "sha256": "8cd581420ec9967ac33296ba4f91342cb275bd63db72d0db630139381d3aa59e",
     "invalidated": false
   },
   "sidecar": {
     "tex": {
-      "stamp": "b40d19dedfd32db4a6a4db4aa8d6f2229f86a98c2e37d11cf8ce042011fc9b31",
+      "stamp": "ec9d888b2ca3d5675b22d14c1cfa11d07a4c3ccdb50bc8a07307f2e1fee9c4b5",
       "sha256": "7d0ecfc67b452c7414c6ae5dc093bb742b3f1992ca94855fe42af86db8073788"
     }
   },
@@ -75,13 +75,13 @@
       "tokens": null
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:47.791628Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:46.911608Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.787,
+      "seconds": 0.558,
       "pages": null,
-      "chars": 167408,
-      "sha256": "4b19f7deb9921b06338cf18c7d888aead615b321127acca74cad6d2073497f31",
+      "chars": 167411,
+      "sha256": "76811ce4d8180f03e9fa414b90a469e27359935f99017f885c14aa204a7815ef",
       "notes": [
         "preamble include glyphtounicode-cmex.tex not loaded (main.tex line 5)"
       ],

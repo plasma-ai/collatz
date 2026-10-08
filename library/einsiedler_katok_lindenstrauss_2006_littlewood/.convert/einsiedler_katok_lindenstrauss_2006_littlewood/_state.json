@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:36.018994Z",
-  "run": "2026-10-07T19:45:35.435557Z",
+  "timestamp": "2026-10-08T17:13:42.238196Z",
+  "run": "2026-10-08T17:13:41.784086Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "1f225cefd4c42312126a8a91b93a3b400528fca7b361809c9255f451d01528c8",
@@ -13,18 +13,18 @@
   "source": {
     "name": "einsiedler_katok_lindenstrauss_2006_littlewood.pdf",
     "size": 441125,
-    "mtime_ns": 1791400309157418125,
+    "mtime_ns": 1791479514587264802,
     "pages": 48,
     "sha256": "8f32c468132cc9cb3441beed933fb31a3dd2799a6ab46cc79c5050492b198a36",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "5bdbc7ff61e4fc40f6611b3e292152d77f813d9a9c7838ee4650e34ff406a4ef",
+      "stamp": "749020d5b84d4b14995c047c07f34c03d6b74eafa1829bd98472845f7a348a6c",
       "sha256": "fb0b9ab89e2280763298854ca7d41e612163ceb14a28c42057c26ef2ab04224c"
     },
     "tex": {
-      "stamp": "c3da93582a7722d5bf9d0b555e1ca2a4055c45e116ccfcc44b465ad9a5a4ec58",
+      "stamp": "8f6c9a8fdfaea6369b9f38f8c4fd52b09dfb417a9fa414f771449c0bf1f1e676",
       "sha256": "8d2df0281f8644145d47dbfa415d71a3fc9802a6559d4166181e15bd74ec2ce3"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 18141
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:36.018994Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:42.238196Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.535,
+      "seconds": 0.42,
       "pages": null,
       "chars": 121244,
       "sha256": "1fa15b2998cbbd94b8405f6659e3940e9ab147166bacc5b83d87b9910ece0e3e",

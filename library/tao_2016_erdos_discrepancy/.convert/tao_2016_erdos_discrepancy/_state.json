@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:54.310720Z",
-  "run": "2026-10-07T19:45:53.981630Z",
+  "timestamp": "2026-10-08T17:13:49.450447Z",
+  "run": "2026-10-08T17:13:49.199365Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "9e522056fdd773c0023a59004ba2b7db1dd9b349425cebfdcb55a130f067d43d",
@@ -13,18 +13,18 @@
   "source": {
     "name": "tao_2016_erdos_discrepancy.pdf",
     "size": 436359,
-    "mtime_ns": 1791400309928887257,
+    "mtime_ns": 1791479515409781814,
     "pages": 27,
     "sha256": "9c13d7a396da3354bf30bc719464230cf91ddf16ef0666612c9530b07e1d68a2",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "2683813e9956e22944c73329e5187eb91c5e5648cf050dc305a7086b1a401266",
+      "stamp": "64801cf5baec945ae885a0adc0c4d59b7569c5d95367ff7b315172d1855693d5",
       "sha256": "fe3246c5c6bb534ed01a8dc5ff2da5b1477853f17c9f1d9f7f7ad6fd23478b1b"
     },
     "tex": {
-      "stamp": "75b02f84c1bf0b9bd2c33cc6ca987a1440332c264e63c52bb8fac7f65588bb55",
+      "stamp": "7d39ad7b39a0f6641452356900f3f9ba7eda17c9a3adeea9b7822dc7e9ec8b95",
       "sha256": "bf859d91128648e8e26c4abc296c9444ef8190018cf14b9ebf05799d064c7386"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 8564
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:54.310720Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:49.450447Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.294,
+      "seconds": 0.227,
       "pages": null,
       "chars": 62775,
       "sha256": "e56bb09b3270c1a762f18b546fb2f649e0e69e8417e88e11cf12a0fbd376e4c2",

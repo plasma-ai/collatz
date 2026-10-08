@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:55.648481Z",
-  "run": "2026-10-07T19:45:55.460477Z",
+  "timestamp": "2026-10-08T17:13:49.732651Z",
+  "run": "2026-10-08T17:13:49.621834Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "74553e1f8ea331c36d9577a38a28733582823ca0aa95c34dc47f89b4b245d6be",
@@ -13,18 +13,18 @@
   "source": {
     "name": "yamada_2025_argument_algebraic_power.pdf",
     "size": 321452,
-    "mtime_ns": 1791400310049521123,
+    "mtime_ns": 1791479515545789368,
     "pages": 10,
     "sha256": "3f46af3070051b77cf523faf3092e39495ae633621f883cc28cb99e084411dc9",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "80cd3a3ea1ca76306d660d8100e0e365608299e21a9b03ea93d2f28da86a9419",
+      "stamp": "33f9309449b1e8b9232069c4b9ad8e9442f4eeea020b1df6343af7169d63a441",
       "sha256": "0814afec206e70f2756e481c1b8efc7cb43e9cc6b20ac6814e9e592ff861b89e"
     },
     "tex": {
-      "stamp": "d74bdced8194ada14e81cb81d446d2cf7e29084252fb144b76f7b4bee936fcb5",
+      "stamp": "5f8cd08c1ee15944092335819149389eff728b85625f0a3af70d0ff963117586",
       "sha256": "7bae8c6e8026df21b18efcadb61f32151b86c18541f5233292135a041c020438"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 2119
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:55.648481Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:49.732651Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.134,
+      "seconds": 0.095,
       "pages": null,
       "chars": 22080,
       "sha256": "51bf89514623568be98f9b6f67579a3f657a2ccba53b711a6e9bf85b9eef0f20",

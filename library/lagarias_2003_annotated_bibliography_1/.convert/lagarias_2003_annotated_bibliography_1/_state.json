@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:40.230658Z",
-  "run": "2026-10-07T19:45:40.015603Z",
+  "timestamp": "2026-10-08T17:13:43.721583Z",
+  "run": "2026-10-08T17:13:43.502362Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "44e12c734a064d1d9cb2ebcbf7c30e11a96b17e0e9c64700fcea7c390b80f49d",
@@ -13,18 +13,18 @@
   "source": {
     "name": "lagarias_2003_annotated_bibliography_1.pdf",
     "size": 590093,
-    "mtime_ns": 1791400309446353044,
+    "mtime_ns": 1791479514915041695,
     "pages": 74,
     "sha256": "99fd33f3fd78f24da07df625f32cdfb0edefd7c33b663fef20ff565cfd077c71",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "56a254dd6058246ccfc204d9295d262928765d98d98e50783529cd95403f216c",
+      "stamp": "c55fe101e18400ed12fefcebe906c52f10dd19e186fcb30337a60c2a2e75de16",
       "sha256": "a1764eb29b4af8d537a8cfc8ce25fa6d66b812f7dd5e9d3e5daf7ec3bfa0ef2a"
     },
     "tex": {
-      "stamp": "97ae118b2dc0e50361e23b996bcdad8921a0ae901d0b02de6bba943f349099fd",
+      "stamp": "4a19cfd63bfc3a98727598d80e03961430f72e8ce391ae3e9875a5d7f177eb0a",
       "sha256": "07dbaf7c7648075a55666bdb60ef3f7cc708b4e7adecebc1382a42907090b5bc"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 33383
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:40.230658Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:43.721583Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "error",
-      "seconds": 0.178,
+      "seconds": 0.183,
       "pages": null,
       "chars": null,
       "sha256": null,

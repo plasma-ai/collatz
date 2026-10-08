@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:40.994630Z",
-  "run": "2026-10-07T19:45:40.965309Z",
+  "timestamp": "2026-10-08T17:13:44.002991Z",
+  "run": "2026-10-08T17:13:43.979974Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "d6891f931322cb023e976d49860389072272bdc1f8b7618b21600cfabd85dfb6",
@@ -13,18 +13,18 @@
   "source": {
     "name": "lagarias_soundararajan_2006_benford.pdf",
     "size": 198492,
-    "mtime_ns": 1791400309476495292,
+    "mtime_ns": 1791479514943676594,
     "pages": 16,
     "sha256": "e8f9669ef2ec220221c780ef9f80babbee387e9f6797ddc14108c0aba5a998e7",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "ca891b290c0b02154de8ddfff6647356fd91895feac89badc00b6273f2daee1b",
+      "stamp": "f0c5b8dafb6878bbc0898f1bbd289db63497df6dd7c14a7112c2060bcd32f363",
       "sha256": "0bc6884ae669199fa4ee21708f248c02887f6dfe69d2c53ff6ae586f85c155f8"
     },
     "tex": {
-      "stamp": "a3fc422e42ecd9a8ed4f476eca9de32434bfc55de2d1262a0088d51aab240bfb",
+      "stamp": "d8dd740a00eae91c36630a566e024146bb231125a4a9227f306a852c4e8b17c2",
       "sha256": "9ac6e1e96aa9be8cd7db8cbe984d60aede303bae859285455646ef710a9552df"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 5900
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:40.994630Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:44.002991Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "error",
-      "seconds": 0.01,
+      "seconds": 0.008,
       "pages": null,
       "chars": null,
       "sha256": null,

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:46.509348Z",
-  "run": "2026-10-07T19:45:46.128945Z",
+  "timestamp": "2026-10-08T17:13:46.149406Z",
+  "run": "2026-10-08T17:13:45.879145Z",
   "mdconvert": "0.0.0",
   "seed": "pandoc-tex",
   "seed_sha256": "1f63c68eb7d6b28e07ec7c8840c62bd77e36e4f1155069a0780cb3c008362941",
@@ -13,14 +13,14 @@
   "source": {
     "name": "openai_2026_irrationality_exponent_of_pi_is_2.pdf",
     "size": 494460,
-    "mtime_ns": 1791400309733922669,
+    "mtime_ns": 1791479515201983363,
     "pages": 23,
     "sha256": "26eec5de7ac9dc49d28183fdea458e0858bc3323b5ba93c3d41bb105d8e3eab6",
     "invalidated": false
   },
   "sidecar": {
     "tex": {
-      "stamp": "b5a601796b286844390181ce9af79e63a4a15b333ee45589c5e890238696cdbe",
+      "stamp": "8451109b5a165f4b3219d50371fda4201b035f2d69070aa446fee9d86981a5b9",
       "sha256": "1aa6e68a0731a4466c69e5b082e6530fb9797ad5731505430a243b563946d0c1"
     }
   },
@@ -63,10 +63,10 @@
       "tokens": null
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:46.495700Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:46.141033Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.33,
+      "seconds": 0.248,
       "pages": null,
       "chars": 58094,
       "sha256": "1f63c68eb7d6b28e07ec7c8840c62bd77e36e4f1155069a0780cb3c008362941",

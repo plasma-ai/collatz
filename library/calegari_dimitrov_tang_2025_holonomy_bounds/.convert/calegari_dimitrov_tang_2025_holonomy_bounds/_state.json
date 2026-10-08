@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:33.426757Z",
-  "run": "2026-10-07T19:45:33.026291Z",
+  "timestamp": "2026-10-08T17:13:41.197381Z",
+  "run": "2026-10-08T17:13:40.862476Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "c6bca1e75e3672ccdea8cd38e47373d89934131de8e47ee0458903a61e425efb",
@@ -13,18 +13,18 @@
   "source": {
     "name": "calegari_dimitrov_tang_2025_holonomy_bounds.pdf",
     "size": 751610,
-    "mtime_ns": 1791400308946653892,
+    "mtime_ns": 1791479514396612640,
     "pages": 20,
     "sha256": "5f403f337fed8bfd776348a04aaaec7d57ca6f90c31dd871ed793bf24239c8f1",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "6ce9627dee5551b723f433ae6f7e241a03ffbed68186bf7d5ae35ee05f674793",
+      "stamp": "4901e1b41563bea5304e76302c94ed8744f3121bdc2417690346562b2e3d76bc",
       "sha256": "b7467282e2198b5e2c880845fb00b7e35a16083187ca0c4b9dcd60bb88bd3f63"
     },
     "tex": {
-      "stamp": "116f9da3fa3c75dcc59598903df234bac1e469d641aa100c6db7d040fe309a70",
+      "stamp": "1cfce6409b65d6cb39fe73991888f86087447d02dc59c6ab196aa77b65d23a05",
       "sha256": "37fd5ae609fac14d7e71cfb7702eff10c480f633d0acbfe44c669cc7fdb8ddf4"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 11806
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:33.426757Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:41.197381Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.37,
+      "seconds": 0.312,
       "pages": null,
       "chars": 89132,
       "sha256": "cc0b1de057865e2251221818d11dc3cee11bc7e05701f2528ab6fbd9be04ff5e",

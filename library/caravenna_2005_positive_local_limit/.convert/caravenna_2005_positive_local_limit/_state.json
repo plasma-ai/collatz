@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:34.002871Z",
-  "run": "2026-10-07T19:45:33.718267Z",
+  "timestamp": "2026-10-08T17:13:41.183569Z",
+  "run": "2026-10-08T17:13:40.967872Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "e6477bdd57678bd5deeb9063da86027d3ea494ccc92e69b5cb8941541c999138",
@@ -13,18 +13,18 @@
   "source": {
     "name": "caravenna_2005_positive_local_limit.pdf",
     "size": 285803,
-    "mtime_ns": 1791400308952407608,
+    "mtime_ns": 1791479514400491594,
     "pages": 20,
     "sha256": "9ce23a5eb1b9328a2d96309acd1c4c34e3d3806e93950450d9593a112d7e7b6d",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "8c63d49b076a1f1fb68c5e2f30a40c22e09820cea32fb9f30099adc2a6d6fb39",
+      "stamp": "3bf5781a465d6876a2555be43fbf05bf85d1b632a855b94fa6226ccc47afdffe",
       "sha256": "c88a08ee7a3168b459dc2b2aa09fa1aa5dcdc198698fa8d8f41a1e681a435f9d"
     },
     "tex": {
-      "stamp": "d7ccf9ac76819d322e07d12373f78a6ef79af885431a0c29c8ecaa375d3b17d8",
+      "stamp": "93067073fad3a9bd2857eb14b57fe5a4c3bb5cc3320e097ef13a1f09d6edb994",
       "sha256": "b1287e451c1a5f7c515672a0b74c296c5673a0bd8f5dd287eca9ee01c6cdc762"
     }
   },
@@ -91,13 +91,13 @@
       "tokens": 6269
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:34.002871Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:41.183569Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.261,
+      "seconds": 0.197,
       "pages": null,
       "chars": 60337,
-      "sha256": "71ba98108453400fcbd487bf2678c2ebd6c4ead8e2af38d91a097218c243f60f",
+      "sha256": "fd2402cda27a78bf171191c8329103742933533feeeed4bb7440570fbe663662",
       "notes": null,
       "similarity": null,
       "tokens": 8309

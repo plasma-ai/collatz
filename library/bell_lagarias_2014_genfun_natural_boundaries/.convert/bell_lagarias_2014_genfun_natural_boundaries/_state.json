@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:31.126491Z",
-  "run": "2026-10-07T19:45:30.856577Z",
+  "timestamp": "2026-10-08T17:13:40.352285Z",
+  "run": "2026-10-08T17:13:40.173389Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "1127cfa3239895312e9b7616fdce31c7d9b26fd6c32cd2fee19ebec483f5711e",
@@ -13,18 +13,18 @@
   "source": {
     "name": "bell_lagarias_2014_genfun_natural_boundaries.pdf",
     "size": 179593,
-    "mtime_ns": 1791400308768697076,
+    "mtime_ns": 1791479514270809059,
     "pages": 15,
     "sha256": "f65785666dc864a73594377a52bd52ecc4bc107450e4e2496b9386e2411a815a",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "b888a38409232f9534b22fd2a4bc5ff6cbd56691d3378916b22a38b7a6303924",
+      "stamp": "5129f207e8366df9e083a5e69eaac0211646bd0100c1d8a095f3b5939f1eed4f",
       "sha256": "d1823115dde1ee531ddf47d4211ca4f933787a3446db5984107b28664522f1d2"
     },
     "tex": {
-      "stamp": "0aa59c91887683e505d531c34c091f1f32c1e03cade600433aa640c91294411d",
+      "stamp": "afb1de198c543e5011e150174e9ae265b694e98e81cadc5e475e9742e97eef85",
       "sha256": "d6ab263b9898e1c3b1ca1e032e594a4a0ebe4864757ca8457241d423c23f0eb2"
     }
   },
@@ -91,13 +91,13 @@
       "tokens": 6904
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:31.126491Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:40.352285Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.23,
+      "seconds": 0.163,
       "pages": null,
-      "chars": 40927,
-      "sha256": "6626f23901a06709eb58d557d9538fd93ad785e092e7450080e256748c4675e3",
+      "chars": 40931,
+      "sha256": "3a3af75ea9558bb5374779854210316fd454dd02e652eacc4a49fb45b3cecf38",
       "notes": null,
       "similarity": null,
       "tokens": 7999

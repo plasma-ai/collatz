@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:51.308949Z",
-  "run": "2026-10-07T19:45:50.772277Z",
+  "timestamp": "2026-10-08T17:13:48.267430Z",
+  "run": "2026-10-08T17:13:47.962340Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "f3f73299bb7bd8198bae4391497f7e961c9a6694fea9dc480a84569289c07f17",
@@ -13,18 +13,18 @@
   "source": {
     "name": "palojarvi_seppala_2022_padic_linear_form.pdf",
     "size": 344457,
-    "mtime_ns": 1791400309792295662,
+    "mtime_ns": 1791479515268334041,
     "pages": 30,
     "sha256": "af85e0636d4e569a75808276d9b068c0e252a3d3796203cc68d5309cdd0a50e2",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "fd43d17dd85b703ab2a2afbf7d91fa630a9bfaf25a11a69b7d9a7e09bed93258",
+      "stamp": "acfe3f44a8be77f886c21e007a7d77b198b192f2783b39f367550d8d48a167ba",
       "sha256": "83b0c100e9d98badb36a4c45e6acd01d88941ff2e7784c38ea605b4244442a24"
     },
     "tex": {
-      "stamp": "76ca46599ea3b15e19c494246315ca6240622f4e679b451edb91706130ba4c5d",
+      "stamp": "75bac337b46aba27042247941842f24031de81c79868d8de97430089d7b7bc8d",
       "sha256": "c87060f2408db6c7e7cbb79cddd4821cab3b19ab619792988bcdc2c1fbe1c531"
     }
   },
@@ -91,13 +91,13 @@
       "tokens": 6685
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:51.308949Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:48.267430Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.469,
+      "seconds": 0.276,
       "pages": null,
-      "chars": 62475,
-      "sha256": "7fec8296c54b3ad0a55d269f21d9653273c51d21e9af72ea5a6d1bde6bde0f40",
+      "chars": 62493,
+      "sha256": "3d094ed473590f0fddeda3b36e3f685e661c84080fdd1a694d8a19fc737796d1",
       "notes": null,
       "similarity": null,
       "tokens": 9370

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:53.666266Z",
-  "run": "2026-10-07T19:45:53.049405Z",
+  "timestamp": "2026-10-08T17:13:49.414102Z",
+  "run": "2026-10-08T17:13:48.803441Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "ef9a5fdb90a19f4f4181a18fd618248a6ce9f98d956bac59af06307f90bd776e",
@@ -13,18 +13,18 @@
   "source": {
     "name": "salehi_golsefidy_varju_2012_expansion_perfect_groups.pdf",
     "size": 654686,
-    "mtime_ns": 1791400309875059603,
+    "mtime_ns": 1791479515354511284,
     "pages": 62,
     "sha256": "3d64af888a107edb190dcd713b3f82584d2b55426bca7e93bd5dfa5058179d68",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "a539cb7cf50d5eff623dcc9902d59742223d959b5d4a6aec661d355938f8cda0",
+      "stamp": "95540669678673928b969d8b0750307a83d9a31f0668c05fc4e9f4107d6f7f92",
       "sha256": "c6146c0741dda478dbbcc43c8573393905dc0067d98b2845a6ba0f714a0494f7"
     },
     "tex": {
-      "stamp": "b782b6df3d0638eefe189311bdd292a27477980236585ceed856f0ba59fcc842",
+      "stamp": "1fe96ac08d3e4dcefbe9c6fa6f31159cf43ec6bd32446f87054551ebffe2f3ac",
       "sha256": "ae97bf661281737cc6bf956e40d2acb4dcf8965b422206c047e90c1b9f5cd705"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 24413
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:53.666266Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:49.414102Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.572,
+      "seconds": 0.571,
       "pages": null,
       "chars": 163264,
       "sha256": "3c0cfb72875a1f9065fe6a78de2e746b012024add746b772cdac2d71a72babd8",

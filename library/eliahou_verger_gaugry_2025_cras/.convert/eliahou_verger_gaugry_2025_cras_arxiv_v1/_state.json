@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:35.731541Z",
-  "run": "2026-10-07T19:45:35.577908Z",
+  "timestamp": "2026-10-08T17:13:41.990487Z",
+  "run": "2026-10-08T17:13:41.875772Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "b2fa38efdd527a033232a0fecbec36919d72281eccbb797b87142c0e39de6b3d",
@@ -13,18 +13,18 @@
   "source": {
     "name": "eliahou_verger_gaugry_2025_cras_arxiv_v1.pdf",
     "size": 170744,
-    "mtime_ns": 1791400309162850007,
+    "mtime_ns": 1791479514590784252,
     "pages": 9,
     "sha256": "578449b0619900cbb2f2cac97191811da848024f104f938ae258fff9ebc40a84",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "a99ec68275a79167169bd69bb948ee5a19c9c61eefe2fa500be29bff10239794",
+      "stamp": "c8cd00b4d68483a59e9c9a420b7bc1c9ae17ecb934b3b72e58e12cb089526e0a",
       "sha256": "26520bec519f262fea95632b98e2016af05afc72c3b11aa2de6bb64d81080ed7"
     },
     "tex": {
-      "stamp": "c5d1f42d3d7a09fde495ff5a3ba9fd64ce6749dc72f014e33abcbc5931986e5f",
+      "stamp": "af53c4fe1bae32fec3a6c8369a2755763016c3fc9c65cd49faf160778eebea67",
       "sha256": "5366b01e26738e3a9072dfaf4f8d939e1b2dad672450e59092f15780187d00d1"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 2743
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:35.731541Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:41.990487Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.132,
+      "seconds": 0.1,
       "pages": null,
       "chars": 17855,
       "sha256": "ad69eb87d044a297d1a62d485b5fbae2c0a61927e8932734a4a4a31cf2e0694e",

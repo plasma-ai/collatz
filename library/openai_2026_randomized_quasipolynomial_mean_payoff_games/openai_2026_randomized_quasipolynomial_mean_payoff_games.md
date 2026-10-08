@@ -45,7 +45,7 @@ A dominion in a parity game is a vertex set in which one player can keep the pla
 
 Ohlmann’s symmetric recursion for mean-payoff games supplies a related potential viewpoint and leaves its subexponential complexity analysis open (Ohlmann 2026, secs. 3–5 and 7). We prove the weighted support invariant, the sampled orientation argument, and the resulting bit bound below, without importing a recursive solver as an oracle.
 
-Akian, Gaubert, and Guterman establish reductions between tropical feasibility and winning initial states in mean-payoff games (Akian et al. 2012, Theorem 3.2 and Corollary 3.7). There are also strongly polynomial claims based on tropical optimization and max-atoms (Truffet 2025, 2026). Appendix 9 examines the printed substitution rule in Truffet’s arXiv version 4 of August 29, 2026 and gives an explicit instance on which it loses the optimum. The exact theorem and procedure text of the distinct 2025 HAL/MSR claim was unavailable to us; the appendix makes no assertion about that proof. Its objection is specific to the cited version and rule. Neither claim is an input to our proof.
+Akian, Gaubert, and Guterman establish reductions between tropical feasibility and winning initial states in mean-payoff games (Akian et al. 2012, Theorem 3.2 and Corollary 3.7). There are also strongly polynomial claims based on tropical optimization and max-atoms (Truffet 2025, 2026). Appendix A examines the printed substitution rule in Truffet’s arXiv version 4 of August 29, 2026 and gives an explicit instance on which it loses the optimum. The exact theorem and procedure text of the distinct 2025 HAL/MSR claim was unavailable to us; the appendix makes no assertion about that proof. Its objection is specific to the cited version and rule. Neither claim is an input to our proof.
 
 ### How the solver finds the potential
 
@@ -61,7 +61,7 @@ This order of conditioning is the reason pointwise guarantees suffice. No event 
 
 ### Organization
 
-Section 2 establishes finite-box comparison and the game reduction. Section 3 proves the support and projection rules. Section 4 specifies the complete recursion and proves termination on every tape. Under a lower-rank solver hypothesis, Section 5 proves orientation; Section 6 then closes that rank induction and proves exact top-potential recovery. Section 7 bounds the full bit cost, and Section 8 assembles the game algorithm and derives the certifying and Las Vegas versions. Appendix 9 is an independent version-specific comparison.
+Section 2 establishes finite-box comparison and the game reduction. Section 3 proves the support and projection rules. Section 4 specifies the complete recursion and proves termination on every tape. Under a lower-rank solver hypothesis, Section 5 proves orientation; Section 6 then closes that rank induction and proves exact top-potential recovery. Section 7 bounds the full bit cost, and Section 8 assembles the game algorithm and derives the certifying and Las Vegas versions. Appendix A is an independent version-specific comparison.
 
 ## Integer boxes and the winning-set reduction
 

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:51.954513Z",
-  "run": "2026-10-07T19:45:51.655625Z",
+  "timestamp": "2026-10-08T17:13:48.555820Z",
+  "run": "2026-10-08T17:13:48.299945Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "51e681a0e5c884f044d1b9ff47ee9efa6d1c3b6788102a8b2c6ff0e16e73a7d3",
@@ -13,18 +13,18 @@
   "source": {
     "name": "pink_ziegler_2018_monatsh.pdf",
     "size": 327074,
-    "mtime_ns": 1791400309802285133,
+    "mtime_ns": 1791479515276440660,
     "pages": 25,
     "sha256": "ade0c2affe646fc278b9ec7f202d69e4c59ecab5fadf1ea018704d7fe2e4d723",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "9cf77ddc5902f8afe26d226e688734b1c7b1e8f89ecf24613089c4f1cc99cd05",
+      "stamp": "8f2fa234e829efee2cd4d3b384a40d3d1c3a74fc7dd303bdbb130260683f9e48",
       "sha256": "56c59a3b5e4f925757623e423aed3ebeca6f329cddca8366c9ba01b64c8a33b8"
     },
     "tex": {
-      "stamp": "d4dbce87d196dcca6e7814526419e9f4e6ec6e093eb2a1caecbf8ce1952eaf71",
+      "stamp": "8625cbe23b4cd9f5263393bc53007bdcafaebf22d888aa00feb3a96e6bd98b19",
       "sha256": "db33f3aef70f4fbc6234801e7e3fd9286a27da9aee2a888b5b5208f2338a1076"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 8618
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:51.954513Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:48.555820Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.271,
+      "seconds": 0.234,
       "pages": null,
       "chars": 58565,
       "sha256": "60ea9dbd2937c930353353fe8272e491bbb7a0c4b6aa89cf649aeef46b7ba0e6",

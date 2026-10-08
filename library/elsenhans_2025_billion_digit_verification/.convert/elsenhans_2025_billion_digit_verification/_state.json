@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:36.102447Z",
-  "run": "2026-10-07T19:45:35.984197Z",
+  "timestamp": "2026-10-08T17:13:42.014981Z",
+  "run": "2026-10-08T17:13:41.933199Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "ebbf2bb845bb049a325c2eb3799c2fa350fbe7061092f561a92175eb5ad49552",
@@ -13,18 +13,18 @@
   "source": {
     "name": "elsenhans_2025_billion_digit_verification.pdf",
     "size": 106498,
-    "mtime_ns": 1791400309166909346,
+    "mtime_ns": 1791479514593855531,
     "pages": 4,
     "sha256": "3b829427203ff32f08095758cacc33f4c3ab62fe141a0a619582d7a7f679f262",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "cb33eaf5994e9284cb28efb29b8be052b97f7b3bcd61519ee06561b300a46011",
+      "stamp": "c11a6fc9813f8fdcb4954272208345922cf53e14ca75b0869daef9997e640059",
       "sha256": "b7538531a1cc2e94becbd574c6f04f78d4da4cba44f1770ea5b1ab81fe614f76"
     },
     "tex": {
-      "stamp": "5f0c2f617879c3cbf747208108984c84e43159834fd8309bf9fef48633cbaa5c",
+      "stamp": "fe4752dedc28753751d4fd8baacffb80969c9f00aaadac5bffa5e5b68a6651a6",
       "sha256": "3924164b7bda68390aec2274a8f7b54c3ff5b7f976bce6fbeac8633a82e7bac7"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 1503
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:36.102447Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:42.014981Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.104,
+      "seconds": 0.071,
       "pages": null,
       "chars": 8583,
       "sha256": "a9d126e8fde7333f8dc0b6bc229cb7b3cffc5ac5a41ab2ae85488ceafbd000ee",

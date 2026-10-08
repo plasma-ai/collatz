@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:53.413713Z",
-  "run": "2026-10-07T19:45:53.234291Z",
+  "timestamp": "2026-10-08T17:13:49.104887Z",
+  "run": "2026-10-08T17:13:48.926523Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "a99ff3b9a2e77a41774e9bcadfaac31b858a1e1c33e81676b3a744c198ac768c",
@@ -13,18 +13,18 @@
   "source": {
     "name": "stephan_2026_steering_word_complexity_arxiv_v2.pdf",
     "size": 320275,
-    "mtime_ns": 1791400309909466273,
+    "mtime_ns": 1791479515382324884,
     "pages": 12,
     "sha256": "5c3c4df9570bc71e0c97ee02aaff05270127198d78dca67652511f84bf8c8330",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "580c6162bd96d20ce4039a98e633bb0cf726b134c46582b7e479532a22c0e5e3",
+      "stamp": "9a9873c220fa769adc0415b5800fb1944f3dbacc8cd5d7051979a4452705f878",
       "sha256": "31e2221ece5dd744da5ee2e2a4f9f03981d19f1ebdf8c08783aef7c2efbe089e"
     },
     "tex": {
-      "stamp": "3627906b436a0d1f9d41a52e40d817a4be581ca922c1cf2a0971f674c87670a0",
+      "stamp": "48b595b3085153b6ddb231a42546175c8056e85bfc680abfcc399dde4bb4439a",
       "sha256": "b469766130f9f1b986f7ca7f3cfba180e95921d93d7568e2bc97abf603b9f39e"
     }
   },
@@ -91,13 +91,13 @@
       "tokens": 4341
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:53.413713Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:49.104887Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
       "seconds": 0.156,
       "pages": null,
-      "chars": 27633,
-      "sha256": "79b48a4d09acfb40c2cfc7c61f36dff152bab207a85b136d5f1c8dd08b1511fb",
+      "chars": 27655,
+      "sha256": "70bb0730415d159c073ab3be00e2c18cb7418d3c303a284aaff697629df5ed05",
       "notes": null,
       "similarity": null,
       "tokens": 4331

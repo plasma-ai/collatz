@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:27.881389Z",
-  "run": "2026-10-07T19:45:27.504244Z",
+  "timestamp": "2026-10-08T17:13:39.286810Z",
+  "run": "2026-10-08T17:13:39.022644Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "cd3b91366b29ffb781d0757c4e28baa07c40a17528ea215501459bdc52373ea7",
@@ -13,18 +13,18 @@
   "source": {
     "name": "adamczewski_faverjon_2023_nishioka_arxiv_v1.pdf",
     "size": 360988,
-    "mtime_ns": 1791400308491592007,
+    "mtime_ns": 1791479514030852799,
     "pages": 27,
     "sha256": "614c1da0d61513059969805d330877f6349ccf37b65bbbe4c1dc0b5efaa38a8f",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "7f03be58d77455c3fe63f109e871efbe1dc7f042dadca77fdf75bc3a9836da30",
+      "stamp": "3305957a35e9980180b2a5b47ef96fa63c49bee680bc9a5c8a266e0958344724",
       "sha256": "6125805df477d25a095f027523644b7c9ca66677bd44cdb9b3a1aeab3520251b"
     },
     "tex": {
-      "stamp": "19392b0da60af513ac580401eeb101f0158538b6c220c6d8e3de2d28e624ed20",
+      "stamp": "f0fcc98fcd5dd9a1f0b81905a8a644b7c7c9981596c157bd42dd0772aa1e7fb7",
       "sha256": "25dbcc428242bfa0b514f04acee3c8eefd8406d7744544b552e139ee40dd728d"
     }
   },
@@ -91,13 +91,13 @@
       "tokens": 9026
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:27.881389Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:39.286810Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.324,
+      "seconds": 0.239,
       "pages": null,
       "chars": 77222,
-      "sha256": "4d1f415f672aacdd5e5b98ae6eaeca0fef80d3d1e792a6171594cf916b111fde",
+      "sha256": "408c106d8ff4d89d308efabfc4107e6b0405c99173b45682150cf3673cb74c18",
       "notes": [
         "result numbers run in order through the rendering, not as the print numbers them (hypo numbers within )"
       ],

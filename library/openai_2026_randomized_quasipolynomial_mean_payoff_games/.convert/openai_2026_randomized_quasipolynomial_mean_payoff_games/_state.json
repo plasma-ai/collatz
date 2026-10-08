@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:49.892084Z",
-  "run": "2026-10-07T19:45:49.389055Z",
+  "timestamp": "2026-10-08T17:13:47.578300Z",
+  "run": "2026-10-08T17:13:47.119070Z",
   "mdconvert": "0.0.0",
   "seed": "pandoc-tex",
-  "seed_sha256": "2ef576f119f19221c8ce3fba28a8e785390b142f3e08d95b4fb31fb761a1f4c4",
+  "seed_sha256": "b0654d419be6ca64d956ff825ab1d4e2ff7116b3d44dffccbf61a12f201577fe",
   "seed_origin": "auto",
   "protected": null,
   "scan": false,
@@ -13,14 +13,14 @@
   "source": {
     "name": "openai_2026_randomized_quasipolynomial_mean_payoff_games.pdf",
     "size": 583649,
-    "mtime_ns": 1791400309760115328,
+    "mtime_ns": 1791479515244310352,
     "pages": 41,
     "sha256": "4ab7552f58266134879a520c0d9a21a002438521e782418017ffe9bc1ecf23f3",
     "invalidated": false
   },
   "sidecar": {
     "tex": {
-      "stamp": "a586de7cdfdee23302d4fad2c9ff0302010410204f039a287744cc31aa02b4e8",
+      "stamp": "3e1655ad76be7cee3dd6aff67a8af8913b1e1e50042e9ba8aae09807beae814f",
       "sha256": "1a34efbe4755183a5a10b1e4845dc592ca050b553985d8848a089b5a8108fd27"
     }
   },
@@ -63,13 +63,13 @@
       "tokens": null
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:49.880547Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:47.569012Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.464,
+      "seconds": 0.432,
       "pages": null,
       "chars": 104460,
-      "sha256": "2ef576f119f19221c8ce3fba28a8e785390b142f3e08d95b4fb31fb761a1f4c4",
+      "sha256": "b0654d419be6ca64d956ff825ab1d4e2ff7116b3d44dffccbf61a12f201577fe",
       "notes": null,
       "similarity": 1.0,
       "tokens": 16853

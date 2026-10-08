@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:28.227063Z",
-  "run": "2026-10-07T19:45:27.815305Z",
+  "timestamp": "2026-10-08T17:13:39.264917Z",
+  "run": "2026-10-08T17:13:39.020290Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "e21e63670a2eb18bc1419b3a444ce91b1aecb5892ebaaf1312b8b58986c857bb",
@@ -13,18 +13,18 @@
   "source": {
     "name": "anashin_2006_ergodic_transformations_padic.pdf",
     "size": 309941,
-    "mtime_ns": 1791400308612199330,
+    "mtime_ns": 1791479514120870621,
     "pages": 22,
     "sha256": "df7e8502f24893ac26c5151f2510fae4589b5876b7b4f645d05dfcc2d4a488f4",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "41279a0a21d6eb66a01cb44c6b5ea1d125109ccc5ac51760759b53c6946c228a",
+      "stamp": "852e2c0b62b61ad87a98cb1d18bd73a02b25d1d3163d8e549ee86b82443a29e2",
       "sha256": "4daf6150ea0d1edd9f617b613c041601814cc9234a66cfc49a08808d72af7534"
     },
     "tex": {
-      "stamp": "49cd27f3899af48652fc3b62500308e9f56f3bf7eb0a5a96700035b53c716ad2",
+      "stamp": "96b6919ea2907f477be7630b44f1fea65a3e7be2bd1ab430c8656142a5c07fbd",
       "sha256": "5c71805000f4ed5c41f086815155dd2f409f4926e2924ffb8c5bc3b057297213"
     }
   },
@@ -91,13 +91,13 @@
       "tokens": 9026
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:28.227063Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:39.264917Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.376,
+      "seconds": 0.227,
       "pages": null,
-      "chars": 60752,
-      "sha256": "dad5505828ae48ceaca9ab83ce2e0c8224d34873e77cc8f9663aeaa46c816ba1",
+      "chars": 60770,
+      "sha256": "ca676da843e8ef1c3dd9dc6ada3bcad1067e56288742dec0cc8bd3ccc8440312",
       "notes": null,
       "similarity": null,
       "tokens": 9909

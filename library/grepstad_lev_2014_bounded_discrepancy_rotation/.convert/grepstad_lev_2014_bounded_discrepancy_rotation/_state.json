@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:37.303235Z",
-  "run": "2026-10-07T19:45:36.757149Z",
+  "timestamp": "2026-10-08T17:13:42.615381Z",
+  "run": "2026-10-08T17:13:42.181064Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "518b06d180006cd5fe5ecbf9b01c47aaf0f8b00aad65a5a0735c60281c641859",
@@ -13,18 +13,18 @@
   "source": {
     "name": "grepstad_lev_2014_bounded_discrepancy_rotation.pdf",
     "size": 499575,
-    "mtime_ns": 1791400309266749685,
+    "mtime_ns": 1791479514714593064,
     "pages": 39,
     "sha256": "1b2ea78d254742ebb8b56eeded78fecc09f75308882881b9af98f6a9fac632c4",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "9f47a19bb93ae13a7282c14cbb7d020b25766422b9c5582f42722631c924392f",
+      "stamp": "007ba9b024096e2e8371dc23e160986600df3ad2adb1ca231f15772997692d83",
       "sha256": "035b1a27729b9890bf597683d3c3e888f3c61920c337d1624ca87344796d38cc"
     },
     "tex": {
-      "stamp": "8f4c2958a9250c67e4782180ff80feb79ee608bfa7607823a9a1d3047a4eb870",
+      "stamp": "73298c03376ad79b44dc741627ff792e1d875a4947a6759382723f54dcbf1961",
       "sha256": "2519f13a7e2eabcd5912b2e9315a0b08a19a853ead65c567f9d7f766389ac144"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 17025
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:37.303235Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:42.615381Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.486,
+      "seconds": 0.396,
       "pages": null,
       "chars": 113238,
       "sha256": "b10f5b6d8e32bc935d1c9cf7c344d775788b55c2c4846e17080cc1ff36fa0706",

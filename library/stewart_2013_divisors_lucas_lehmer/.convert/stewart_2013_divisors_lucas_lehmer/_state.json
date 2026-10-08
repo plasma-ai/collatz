@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:54.218182Z",
-  "run": "2026-10-07T19:45:53.944527Z",
+  "timestamp": "2026-10-08T17:13:49.331213Z",
+  "run": "2026-10-08T17:13:49.115174Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "4b05c98d3f42329414145cff8341d12f00adf2e95db7373ac731ba5e7ce3c06a",
@@ -13,18 +13,18 @@
   "source": {
     "name": "stewart_2013_divisors_lucas_lehmer.pdf",
     "size": 259247,
-    "mtime_ns": 1791400309921711706,
+    "mtime_ns": 1791479515400050179,
     "pages": 18,
     "sha256": "72cc5a8a864ae9d3b0eb98504dd87afe5adafcc23067ab0ecb5c656417f0e8c4",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "385b498dc55155a829377fd9eed282b545b08d42d7a2661bd149729ecb64adf3",
+      "stamp": "b89d30e93af66e86e5c17424ac7847250b39b7077711a8b8d4fb8de8f05e4cdd",
       "sha256": "91a60e92c794a6e9fa21ee9210783313ec6101b25e344a699a72cb9ac6a520eb"
     },
     "tex": {
-      "stamp": "1f013e6a5c55606218121b8500c09be83923d56c58b2c4a1d42fad2f80867934",
+      "stamp": "37ed02cfa8a8c520a49dc6cdcf6743a54c567e76e108a2a8060b1efabd5d6944",
       "sha256": "2149ba3679434be7d0a4fe265c0123cc269ebf4b82418237815fcbae7c1ab9aa"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 6723
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:54.218182Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:49.331213Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.231,
+      "seconds": 0.196,
       "pages": null,
       "chars": 47165,
       "sha256": "293702238d3d197c8e66fb7f9ef16023ab7e178508efa3853b32169e00d3c262",

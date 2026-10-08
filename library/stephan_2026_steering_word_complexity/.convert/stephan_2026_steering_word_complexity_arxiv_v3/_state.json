@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:53.723526Z",
-  "run": "2026-10-07T19:45:53.234291Z",
+  "timestamp": "2026-10-08T17:13:49.405385Z",
+  "run": "2026-10-08T17:13:48.926523Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "2d86e6672e22c710f598e21e087306a27174ad366e45322e555935e92382025f",
@@ -13,18 +13,18 @@
   "source": {
     "name": "stephan_2026_steering_word_complexity_arxiv_v3.pdf",
     "size": 439410,
-    "mtime_ns": 1791400309910363399,
+    "mtime_ns": 1791479515383232185,
     "pages": 25,
     "sha256": "8ed933403a1843d864a269482d0a505050704c7de72a2448b3224b42b09734ee",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "7181523fa3f7c9bc8fc39feb2fab38962c0c1e37b5996e7e0658942d872a28fe",
+      "stamp": "c98daf25cc7769642a055487af8a11ae476252cc3cd9caec0750cec0865e8e52",
       "sha256": "7cc90ae6e90ed26e49aa9e4281883726f9abc302b83faa6290d62f9a6351b4bd"
     },
     "tex": {
-      "stamp": "9334c26ad2eeba3bb86e3dfc948507935ef750f0d91587696f53301103b87ade",
+      "stamp": "18456069032c4af479ebac1e774f86421743a59d612379c1c5966769f89b3500",
       "sha256": "0a2d2a1a5c42af0ae7e699ac2ea95d02aa89a55726c7207f01e84c259016c7b2"
     }
   },
@@ -91,13 +91,13 @@
       "tokens": 9408
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:53.723526Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:49.405385Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.28,
+      "seconds": 0.271,
       "pages": null,
-      "chars": 58286,
-      "sha256": "61a11a687518eef68e5edda38be290dc3a2498546cacac99dc6123211cbed378",
+      "chars": 58324,
+      "sha256": "f11a5ec4ee095b9c016c07753b5db458d7894b7c7c3eae737f1da950068b556e",
       "notes": null,
       "similarity": null,
       "tokens": 9362

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:42.851909Z",
-  "run": "2026-10-07T19:45:42.233060Z",
+  "timestamp": "2026-10-08T17:13:44.677874Z",
+  "run": "2026-10-08T17:13:44.243502Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "15533f3907bea0b735abe8dc56f10f93e6e1c7a9e7faa39aad5aa50ea5066ae9",
@@ -13,18 +13,18 @@
   "source": {
     "name": "mignotte_voutier_2022_three_logs_kit.pdf",
     "size": 530726,
-    "mtime_ns": 1791400309629377991,
+    "mtime_ns": 1791479515102186739,
     "pages": 44,
     "sha256": "b33893efa658c0e2f6ca967b0e188d27ab37eae04f140a402570009ba1e5321c",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "3d39a9a06baacaa83cd1fcf2f0c449b62c8e0e3c81690e98b4fe2fa46efeca15",
+      "stamp": "ef349e417626fc52fdf1b6da582dc28f6dc4d76642939eaf5f5f636c6cf641ce",
       "sha256": "81b46e8faae22491cd7eb7758441c58f3bdef052a9114c0fa4f243ac7b4ca9a7"
     },
     "tex": {
-      "stamp": "c53ff1b476bef9d6d7a8345ee720774f4d8b1af1112c40cf6ed8e3ea97e9db78",
+      "stamp": "6cb0bb2b7dcf7cba993d0497985bae48a6bac7a822407dd2a97aea54ba90f728",
       "sha256": "afbead8a9501b668337082f070588fa87dee14cea387e930b5296c5824da17e8"
     }
   },
@@ -91,16 +91,16 @@
       "tokens": 15882
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:42.851909Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:44.677874Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.581,
+      "seconds": 0.404,
       "pages": null,
-      "chars": 133920,
-      "sha256": "0d562e4f102f9a8d699950a568c1ab772c5146652cb6f944eccf98c025a9b2b1",
+      "chars": 133921,
+      "sha256": "53e6c104e3a6b3b9f4da4843fbd65adcb88215a10a260d2d10a3bd3bfea6da5d",
       "notes": null,
       "similarity": null,
-      "tokens": 21952
+      "tokens": 21943
     },
     "pymupdf": {
       "timestamp": null,

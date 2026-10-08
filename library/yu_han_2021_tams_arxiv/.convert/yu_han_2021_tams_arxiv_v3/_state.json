@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:56.638027Z",
-  "run": "2026-10-07T19:45:56.480424Z",
+  "timestamp": "2026-10-08T17:13:50.125005Z",
+  "run": "2026-10-08T17:13:50.022238Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "10e363c61c1313c597506f843db546e1238f437cb0082603d4bb51d0391018e2",
@@ -13,18 +13,18 @@
   "source": {
     "name": "yu_han_2021_tams_arxiv_v3.pdf",
     "size": 312048,
-    "mtime_ns": 1791400310162372812,
+    "mtime_ns": 1791479515639958313,
     "pages": 28,
     "sha256": "52bdc2e1aa8bacdae6ddb0bffd7475888f8a117863020c1640a0286c0511f2c2",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "2e48c2ec5bed3f63af1c4da87c6b53a8fef88988c74a458dfc31656877f5d3a3",
+      "stamp": "602eadf610062f52251affe29e04171b5497ab25038746ff84183568e49cd3cf",
       "sha256": "92eb9e6a21caeb99547faf1fca05bdc48948f2f91161df59d2e5f5b8303a8074"
     },
     "tex": {
-      "stamp": "6f08620563dbb9b6924023bdbb80d5ea5a4241cdc6daeddfa8364bac00a2d715",
+      "stamp": "f918995be528d2bdccbff6f5458f2220e55f0ccc6204e434e8f5369da65d2ad5",
       "sha256": "7ab61968934dd6cf6c87ba9c3bd69598bc1a20a7a24877dd8b79a6db48d695cb"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 10799
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:56.638027Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:50.125005Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "error",
-      "seconds": 0.016,
+      "seconds": 0.013,
       "pages": null,
       "chars": null,
       "sha256": null,

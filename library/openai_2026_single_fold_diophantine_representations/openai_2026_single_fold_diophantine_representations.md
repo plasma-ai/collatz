@@ -31,7 +31,7 @@ The proof appears in Section 8, after the construction of the single-fold repre
 
 The problem is to retain uniqueness when a computation is expressed by polynomial equations. We first obtain unique arithmetic witnesses, then a unique encoding of the accepting run. Section 2 explains how composition and disjoint cases preserve the complete witness, including variables introduced inside subsidiary calls.
 
-The arithmetic step begins with the rational points of $E:y^2=x^3-25x$. Its group is $\mathbb ZP\oplus\mathcal T$, with $\mathcal T$ finite. Section 3 gives unique natural-number codes for rational coordinates and point addition; Appendix 9 contains the rank calculation. Section 4 selects one point for each positive absolute index $j=|n|$ among points $nP+t$, where $n\in\mathbb Z$ and $t\in\mathcal T$. Apply a fixed scalar multiplication to each selected point. Let $W_j$ be the maximum of the absolute reduced numerator and positive denominator of its x-coordinate. These integer heights satisfy $$\log W_j=a_Ej^2+O(1),\qquad a_E>0,$$ with a uniformly bounded error. The scalar can enlarge $a_E$ while leaving that error bound fixed; a sufficiently large scalar also makes the sequence strictly increasing.
+The arithmetic step begins with the rational points of $E:y^2=x^3-25x$. Its group is $\mathbb ZP\oplus\mathcal T$, with $\mathcal T$ finite. Section 3 gives unique natural-number codes for rational coordinates and point addition; Appendix A contains the rank calculation. Section 4 selects one point for each positive absolute index $j=|n|$ among points $nP+t$, where $n\in\mathbb Z$ and $t\in\mathcal T$. Apply a fixed scalar multiplication to each selected point. Let $W_j$ be the maximum of the absolute reduced numerator and positive denominator of its x-coordinate. These integer heights satisfy $$\log W_j=a_Ej^2+O(1),\qquad a_E>0,$$ with a uniformly bounded error. The scalar can enlarge $a_E$ while leaving that error bound fixed; a sufficiently large scalar also makes the sequence strictly increasing.
 
 A discrete difference of the quadratic main term makes exact index selection possible. For positive indices $k,r$, the height product obeys $$\log\frac{W_{2k}W_rW_1}{W_k^2W_{r+1}}
       =2a_E(k^2-r)+O(1).$$ The error is bounded independently of both indices. A fixed multiplicative window for the ratio therefore singles out $r=k^2$, once $a_E$ is large enough to separate distinct integer values of $k^2-r$. The conditions use only products, comparisons and fixed additions of rational points; the indices and logarithms belong to their proof, not to the polynomial system.
@@ -40,7 +40,7 @@ For an input $u$, first choose the unique index $k$ with $W_k\le u+W_1<W_{k+1}$,
 
 Section 5 uses these two bounds to select prescribed solutions of two Pell equations. The upper bound forces their indices below a modulus, so congruences determine those indices exactly. The lower bound ensures that the intended solutions are admitted. An integer quotient then recovers $c=b^n$, with a unique complete witness for every $b\ge2$ and $n\ge0$. Section 6 uses powers and binomial parity to test whether every nonzero binary digit of one integer is also nonzero in another.
 
-Finally, Section 7 packs a deterministic counter machine’s states and counter values into digits of finitely many integers. Binary containment restricts the permitted digits, and polynomial identities enforce transitions and the first accepting halt. A clock fixes one power-of-two base for the entire run. Thus every solution decodes to the actual accepting computation, and that computation determines exactly one complete tuple. Substituting the single-fold arithmetic systems and taking a sum of squares proves Theorem 1.1. Appendix 10 specifies all coordinates counted in this uniqueness assertion.
+Finally, Section 7 packs a deterministic counter machine’s states and counter values into digits of finitely many integers. Binary containment restricts the permitted digits, and polynomial identities enforce transitions and the first accepting halt. A clock fixes one power-of-two base for the entire run. Thus every solution decodes to the actual accepting computation, and that computation determines exactly one complete tuple. Substituting the single-fold arithmetic systems and taking a sum of squares proves Theorem 1.1. Appendix B specifies all coordinates counted in this uniqueness assertion.
 
 ## Polynomial constructions with unique witnesses
 
@@ -79,7 +79,7 @@ Let $$E:\quad y^2=x^3-25x$$ denote the nonsingular projective cubic obtained by 
 
 **Proposition 3.1**. *The group $E(\mathbb Q)$ has rank one and torsion subgroup $$\mathcal T=\{O,(0,0),(5,0),(-5,0)\}.$$ Consequently there exists $P\in E(\mathbb Q)$ such that every rational point has a unique expression $nP+t$, with $n\in\mathbb Z$ and $t\in\mathcal T$.*
 
-A complete two-isogeny descent proof is given in Appendix 9. The construction below uses the group decomposition in the proposition and the explicit torsion points.
+A complete two-isogeny descent proof is given in Appendix A. The construction below uses the group decomposition in the proposition and the explicit torsion points.
 
 ### Unique codes for rational coordinates
 
@@ -214,7 +214,7 @@ The real constants used in the estimates are not variables or coefficients of th
 
 **Figure 1:** The index window, schematically for $k\ge2$. At index $r$, the logarithmic ratio lies within $6c_E$ of $2a_E(k^2-r)$. The choice $6c_E<\log\kappa<2a_E-6c_E$ puts the entire middle interval in the admissible band and every other integer-index interval outside it. The error bars represent bounds, not additional variables.
 
-The uniqueness assertion includes every intermediate point in every fixed scalar chain, all six coordinates of each rational code, and every nested comparison or branch witness. Inactive local tuples are zero. Appendix 10 specifies the complete tuple and follows it through the power and computation constructions.
+The uniqueness assertion includes every intermediate point in every fixed scalar chain, all six coordinates of each rational code, and every nested comparison or branch witness. Inactive local tuples are zero. Appendix B specifies the complete tuple and follows it through the power and computation constructions.
 
 ## A power graph from a growth function
 

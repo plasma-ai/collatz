@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:43.468641Z",
-  "run": "2026-10-07T19:45:43.090841Z",
+  "timestamp": "2026-10-08T17:13:45.310122Z",
+  "run": "2026-10-08T17:13:44.904162Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "be8f726fa11d3df8341c6bb7785b8d3b21b0422a566873bda1186bcb2da32789",
@@ -13,18 +13,18 @@
   "source": {
     "name": "morris_2011_mather_sets_jsr.pdf",
     "size": 432947,
-    "mtime_ns": 1791400309659145946,
+    "mtime_ns": 1791479515129108498,
     "pages": 31,
     "sha256": "a419195fb0f988aa195bd60015026b384be426ecf529b62c5c01a572458e02c5",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "65343ab5967de629e989b2bbe1f041df23d8bf8cd1988c137b0c161fbbba080f",
+      "stamp": "b5e16b4af30c81e52950f3ff87c7d5f099f51a15a5c2991c22fac2c296c3e535",
       "sha256": "440986b4334207f599ba1aa136f40e7cdf6311203cf33c61fc624e3df18c1bca"
     },
     "tex": {
-      "stamp": "07d933f1442d6776372cb529aa724131dee89e13c502746e236c397bb6aebde1",
+      "stamp": "a20df81d7493965500b63f0263fbeb74864bd9941c6def4caae4bb352a259fe3",
       "sha256": "efe285504fed29dd1fc9280eca3164c2dc603b55ec98d115ee9320495f84e5bd"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 15501
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:43.468641Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:45.310122Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.353,
+      "seconds": 0.375,
       "pages": null,
       "chars": 111949,
       "sha256": "3e04f97312381571f4aeec3466d6007e215d05d155fe41340ed5ae47e3f0f2aa",

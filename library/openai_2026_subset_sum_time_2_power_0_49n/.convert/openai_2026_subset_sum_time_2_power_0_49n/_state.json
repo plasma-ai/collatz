@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:50.464914Z",
-  "run": "2026-10-07T19:45:50.009446Z",
+  "timestamp": "2026-10-08T17:13:48.080060Z",
+  "run": "2026-10-08T17:13:47.706553Z",
   "mdconvert": "0.0.0",
   "seed": "pandoc-tex",
-  "seed_sha256": "3c86129e2eb66a3312c74cc1bfe96bad38cc8d4aa685a11006f68716932c1a49",
+  "seed_sha256": "29ff3383eeb59505f4298f6426f2e2f4232a3018f4ce0172f1a386b38dcd7657",
   "seed_origin": "auto",
   "protected": null,
   "scan": false,
@@ -13,14 +13,14 @@
   "source": {
     "name": "openai_2026_subset_sum_time_2_power_0_49n.pdf",
     "size": 530957,
-    "mtime_ns": 1791400309771327426,
+    "mtime_ns": 1791479515251529922,
     "pages": 33,
     "sha256": "69f9398e325a2628d32edc73109e2d008466170e35d8f7015636dc4f3f457566",
     "invalidated": false
   },
   "sidecar": {
     "tex": {
-      "stamp": "a9e01259d7765a380095123fb355d58620ff780a7027a6b507d7d8dd96bb6400",
+      "stamp": "d71580f921bcb6715bb319c87c4338a40c235d22f80e6a2389a4de5bb03e7e0d",
       "sha256": "8f76b77b62558f478319147d1fd117a18fbc95a28d690ff8c3bf4daea5eb605f"
     }
   },
@@ -75,13 +75,13 @@
       "tokens": null
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:50.448218Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:48.069883Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.417,
+      "seconds": 0.348,
       "pages": null,
       "chars": 94103,
-      "sha256": "3c86129e2eb66a3312c74cc1bfe96bad38cc8d4aa685a11006f68716932c1a49",
+      "sha256": "29ff3383eeb59505f4298f6426f2e2f4232a3018f4ce0172f1a386b38dcd7657",
       "notes": [
         "preamble include glyphtounicode.tex not loaded (main.tex line 14)",
         "preamble include glyphtounicode-cmex.tex not loaded (main.tex line 15)"

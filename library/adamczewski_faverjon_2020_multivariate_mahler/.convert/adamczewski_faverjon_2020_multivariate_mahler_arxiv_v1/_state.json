@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:27.469495Z",
-  "run": "2026-10-07T19:45:26.735596Z",
+  "timestamp": "2026-10-08T17:13:39.534433Z",
+  "run": "2026-10-08T17:13:39.020340Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "2ba921a79775812a729f377a45e58d578959feb7223230d6f7c543e5c9374b46",
@@ -13,18 +13,18 @@
   "source": {
     "name": "adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf",
     "size": 658301,
-    "mtime_ns": 1791400308474146567,
+    "mtime_ns": 1791479514021240415,
     "pages": 52,
     "sha256": "36fba9a84a085be9d86f7f3409bf4665d5be27f2b22ffffbbf5c7aaa36a2400e",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "6056d8c93593dd6771c4cab0414c4590828c6e1766c2d590fa36ba61d3f7ff92",
+      "stamp": "bc6449bf305efcb55de27fe96387c3afdda6fc1f9278e84b645a4d7748d62677",
       "sha256": "cff7cc25eaa076c4012d0ea82729f4292bc91db393e9675f839e31a5a1ae669e"
     },
     "tex": {
-      "stamp": "e88e083b02f1dbed7c2c6f1c0e6074e40c6eb0da766aaa724161a06582c82eae",
+      "stamp": "ad34ffcfd15573278f1fcf888f7bb9fe9c84ef07adc8e43f33181cd1b7dbe26c",
       "sha256": "bf6908030a9ad0b7d03124bb3470083f8df3d379b37cce46674ee06a3c86d2f2"
     }
   },
@@ -91,13 +91,13 @@
       "tokens": 20224
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:27.469495Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:39.534433Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.656,
+      "seconds": 0.468,
       "pages": null,
-      "chars": 186320,
-      "sha256": "2d7a0cd57d2eee380961888e752e829a0573d612fc91a8fee146cc313ec9c878",
+      "chars": 186315,
+      "sha256": "69062b92008292f50d9bb944b0122d2580594aa8e7257bdd5d31d728a74ecd88",
       "notes": [
         "result numbers run in order through the rendering, not as the print numbers them (hypo numbers within )"
       ],

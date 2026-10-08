@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:39.803988Z",
-  "run": "2026-10-07T19:45:39.094332Z",
+  "timestamp": "2026-10-08T17:13:43.784721Z",
+  "run": "2026-10-08T17:13:43.114887Z",
   "mdconvert": "0.0.0",
   "seed": null,
   "seed_sha256": null,
@@ -13,18 +13,18 @@
   "source": {
     "name": "kourovka_2026_notebook_unsolved_problems_group_theory.pdf",
     "size": 1476249,
-    "mtime_ns": 1791400309400756443,
+    "mtime_ns": 1791479514860058084,
     "pages": 317,
     "sha256": "a93b2d27c3f6dcba3103450a2e56ca083377a7431bec04fbc75bff025f145e76",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "c2fdc6d226334721516b33fd2ed16cf5ec2de6c65dbc4efa462d392639dc231b",
+      "stamp": "ecee17f926f9f169a51d3e69571c663db53340aafb91ca84e3abf30019332748",
       "sha256": "b41b4adfde408f941c19704a884e3f52537b5a8bee290617791f4f915f268fc1"
     },
     "tex": {
-      "stamp": "e82340c8aeb06677a35ffab0cee1a89a697fbb77d905d8bb96a55a7c65cc920d",
+      "stamp": "85fdbecdb01e9492e141ec74b7acaadcf63ec1c0787587ce7062b7a67fb92674",
       "sha256": "df96e73bbcc00fe6cb7e03492e6d43eb0d9e345f005af580a5c5dd410359827b"
     }
   },
@@ -79,10 +79,10 @@
       "tokens": null
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:39.803988Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:43.784721Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "error",
-      "seconds": 0.694,
+      "seconds": 0.654,
       "pages": null,
       "chars": null,
       "sha256": null,

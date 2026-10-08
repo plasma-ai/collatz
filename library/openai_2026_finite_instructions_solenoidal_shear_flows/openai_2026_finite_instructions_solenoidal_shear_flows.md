@@ -317,7 +317,7 @@ One may also adjoin a passive track with any finite alphabet. Extend every rule 
 
 ### Alternative shear schedules
 
-*Remark 8* (Two schedule variants). The chronological list $$\mathsf X(\lambda^{-1}-1),\quad \mathsf Y(1),\quad
+*Remark 5.1* (Two schedule variants). The chronological list $$\mathsf X(\lambda^{-1}-1),\quad \mathsf Y(1),\quad
  \mathsf X(\lambda-1),\quad \mathsf Y(-\lambda^{-1})$$ has the successive endpoints $$\begin{align*}
  &(r+(\lambda^{-1}-1)s,s),\\
  &(r+(\lambda^{-1}-1)s,r+s/\lambda),\\

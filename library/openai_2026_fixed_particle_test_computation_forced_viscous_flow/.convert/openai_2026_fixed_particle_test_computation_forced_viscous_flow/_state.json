@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:44.893467Z",
-  "run": "2026-10-07T19:45:44.722092Z",
+  "timestamp": "2026-10-08T17:13:45.696586Z",
+  "run": "2026-10-08T17:13:45.526162Z",
   "mdconvert": "0.0.0",
   "seed": "pandoc-tex",
-  "seed_sha256": "53c61b86b006f677eda63abdf9077194138116ba12196f8aad2f6dbf6c07fdb0",
+  "seed_sha256": "755b299bf780772a0d37bf826b161ea7f734bde55702149dc9c7959a87b2e96e",
   "seed_origin": "auto",
   "protected": null,
   "scan": false,
@@ -13,14 +13,14 @@
   "source": {
     "name": "openai_2026_fixed_particle_test_computation_forced_viscous_flow.pdf",
     "size": 403452,
-    "mtime_ns": 1791400309720191193,
+    "mtime_ns": 1791479515190196667,
     "pages": 13,
     "sha256": "87defbd4577b4c8ef80cd148000ffd55e7b3d2ce296d27b04efb16aae92f8c0d",
     "invalidated": false
   },
   "sidecar": {
     "tex": {
-      "stamp": "537a6943edb359e8e6a5f0ff7d393022bdab54e2189bd52aad6b48bf29d8b9a6",
+      "stamp": "5a9081a8f4ac4a6195fa8952a63cbb96ad0e0a85bc125e1ba6b52857a150d240",
       "sha256": "148518b18053fe0953a42e76a74eb1d7762960d8f0ed417c62ccb88e5b7d93f9"
     }
   },
@@ -63,13 +63,13 @@
       "tokens": null
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:44.884120Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:45.690620Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.151,
+      "seconds": 0.155,
       "pages": null,
       "chars": 35520,
-      "sha256": "53c61b86b006f677eda63abdf9077194138116ba12196f8aad2f6dbf6c07fdb0",
+      "sha256": "755b299bf780772a0d37bf826b161ea7f734bde55702149dc9c7959a87b2e96e",
       "notes": null,
       "similarity": 1.0,
       "tokens": 5638

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:30.895850Z",
-  "run": "2026-10-07T19:45:30.292324Z",
+  "timestamp": "2026-10-08T17:13:40.209335Z",
+  "run": "2026-10-08T17:13:39.819568Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "e2778f086b6a6b6646b7277d1a68b3bc81876ba9c1442ed147aba7b0221feac1",
@@ -13,18 +13,18 @@
   "source": {
     "name": "bell_bugeaud_coons_2015_mahler_numbers.pdf",
     "size": 534982,
-    "mtime_ns": 1791400308758084187,
+    "mtime_ns": 1791479514262865149,
     "pages": 53,
     "sha256": "36eae2509aa231a93d90457c13a21ac20f047ba07f641b61b28e8e6cac8f46e5",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "e15d517f15f88790813884c0ea28bd410a69cb5935b11361acd1c46f36897631",
+      "stamp": "aaaaf0242a5bb9990b94b0365c401115d3e39e3650e541bbb737573746230ad8",
       "sha256": "ae03faa333917db9d4b4c4e65b8fc8c989ad5e9204249c9243cf85da572d1972"
     },
     "tex": {
-      "stamp": "2f90bc894baa66e11d850edde59f3efc7f957efbcdd5caf14b3b61bcdfc09668",
+      "stamp": "14a710a71be25e2044c040a667397f5c28165d3154e455b13c77fc3a6583227f",
       "sha256": "cb6d609d359678439eaf6b605c44f931ce74da30f568208b74477d32c360bfce"
     }
   },
@@ -91,13 +91,13 @@
       "tokens": 16177
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:30.895850Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:40.209335Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.551,
+      "seconds": 0.358,
       "pages": null,
-      "chars": 122237,
-      "sha256": "99d66340dd2cbfb15b90ec15ec92f2c344523a487e662aaa0236d35f992620a8",
+      "chars": 122239,
+      "sha256": "78444baa1c568363d55a19f8d7b7e72ded4f2265ab68af21dbcce6b7d51737ea",
       "notes": null,
       "similarity": null,
       "tokens": 18328

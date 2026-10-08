@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:30.035941Z",
-  "run": "2026-10-07T19:45:29.412975Z",
+  "timestamp": "2026-10-08T17:13:40.102680Z",
+  "run": "2026-10-08T17:13:39.769073Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "d0bb45e5f0afa6ba9d44666ee9a175d0c1a1cca065b45dea1f5a920e0ab233eb",
@@ -13,18 +13,18 @@
   "source": {
     "name": "bajpai_bennett_2024_effective_sunit_equations.pdf",
     "size": 374531,
-    "mtime_ns": 1791400308700686487,
+    "mtime_ns": 1791479514211579074,
     "pages": 30,
     "sha256": "be15d92f9e0edd914b2525f4c9c888e3d83859028a03ccba3596b8feba9b91be",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "c74d6baa50721f995e7a3e171dcd994f6a623a37c8ff29e9d29b7ffc0f41a078",
+      "stamp": "6c17078870cc0c3f3c0c94fa7f1fedc48a5816c365572a7695c6efbb790a46e1",
       "sha256": "be6cea82f9b5fc09fc3b647fb593d3cedf8cb0e3bcf4de1976f9ee5a4378728d"
     },
     "tex": {
-      "stamp": "1e655d7d56d70827ba07b29baff2ee952d4ea29ded3bc84d06fe5b560f4d7a23",
+      "stamp": "17da237232b6f1b585ac2724c3588fe91842747c72217ac47610278a235c8e7f",
       "sha256": "b553479c29e8b3f63ccdcb1af9541a072c651a5155e8d9ef3bf4db7e30f1e8b3"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 10413
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:30.035941Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:40.102680Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.576,
+      "seconds": 0.309,
       "pages": null,
       "chars": 78410,
       "sha256": "462520cc1ec7de53245be3c9e3d32577c38c99dbf7408a33b24e41c7204e26fc",

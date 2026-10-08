@@ -546,7 +546,7 @@ We first replace coarse maps by continuous maps without losing uniformity. This 
  d(F(\bar F(g)),g)\le\Lambda
  \qquad(g\in G).$$*
 
-The proof is given in Appendix 12.
+The proof is given in Appendix A.
 
 Fix $\Lambda$ as in Lemma 5.1. Let $\Omega$ be the space of all pairs satisfying its displayed bounds, with the compact-open topology on both maps. More generally, everything below applies to any nonempty closed subspace invariant under the two translations that we now define. Target translation and domain translation act by $$\begin{align*}
  L_y(F,\bar F)&=(L_y\circ F,\bar F\circ L_{y^{-1}}),\\

@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:49.067687Z",
-  "run": "2026-10-07T19:45:48.200131Z",
+  "timestamp": "2026-10-08T17:13:47.665501Z",
+  "run": "2026-10-08T17:13:46.903716Z",
   "mdconvert": "0.0.0",
   "seed": "pandoc-tex",
-  "seed_sha256": "9a8e654247cf1dd0008a1f7c292a2c034652d0605b724f1d08e5e27bd61646d0",
+  "seed_sha256": "5bac089817752ec037bdaf2b018ab218a2c3459ea65b2a277096108b2afbc5f2",
   "seed_origin": "auto",
   "protected": null,
   "scan": false,
@@ -13,14 +13,14 @@
   "source": {
     "name": "openai_2026_quasi_isometric_recognition_virtually_polycyclic_groups.pdf",
     "size": 758442,
-    "mtime_ns": 1791400309756555115,
+    "mtime_ns": 1791479515241124197,
     "pages": 73,
     "sha256": "c7261a742d7ca88303c7c38071e7e69fc2a53d953a1d7890fbcc5aeb04d137b2",
     "invalidated": false
   },
   "sidecar": {
     "tex": {
-      "stamp": "a2ad2bc7cc0a40fbc373bcfe56fd3cf034856e5427e25294b38987c72b14132f",
+      "stamp": "67d1d433b73d4075ac6e39070d4ae45ff25113c255682057612d0132e53c8ccd",
       "sha256": "c6ddf8cdf619e85e944fea45995ad4ba36ff302665d4aff65a8930b00b940f0a"
     }
   },
@@ -63,13 +63,13 @@
       "tokens": null
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:49.059082Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:47.658126Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.831,
+      "seconds": 0.729,
       "pages": null,
-      "chars": 212342,
-      "sha256": "9a8e654247cf1dd0008a1f7c292a2c034652d0605b724f1d08e5e27bd61646d0",
+      "chars": 212341,
+      "sha256": "5bac089817752ec037bdaf2b018ab218a2c3459ea65b2a277096108b2afbc5f2",
       "notes": null,
       "similarity": 1.0,
       "tokens": 35034

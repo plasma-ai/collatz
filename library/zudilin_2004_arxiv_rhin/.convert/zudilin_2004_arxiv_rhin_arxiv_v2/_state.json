@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:57.146370Z",
-  "run": "2026-10-07T19:45:57.019003Z",
+  "timestamp": "2026-10-08T17:13:50.145113Z",
+  "run": "2026-10-08T17:13:50.032309Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "155bb9371e530006fee8c5c76409bd17a17d49c4a66bab67deb22592d636e495",
@@ -13,18 +13,18 @@
   "source": {
     "name": "zudilin_2004_arxiv_rhin_arxiv_v2.pdf",
     "size": 167684,
-    "mtime_ns": 1791400310176605538,
+    "mtime_ns": 1791479515649180568,
     "pages": 16,
     "sha256": "48f58b01e77eebd9b6cc6f2b0b86e9d5c9b7d588861020316fb6975bd1b8ba0d",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "153fce7ab1503f19099afadea22cafb4e33a7c01d9c352844c92cffec0688b75",
+      "stamp": "12140cb10ce6a7887c189f86eb229f84dcb6b3f9128f6b45ea8308bba62ea14b",
       "sha256": "521ee24ba28e456961592230cc9fe97dc0145ea2eb10ac53551bcaeb6ce1435d"
     },
     "tex": {
-      "stamp": "0629a4360fe57dc56104422dbdfbd592b63915e13695cda72e1c974f7b8a65d5",
+      "stamp": "4a85d604361b56260ee98d1f911582664ef69479e6392601a23dc3f7656b2b92",
       "sha256": "be17620c9a3e26ff79192acb22178e5390784c7300d8e2430d599e41b3ebc28c"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 3573
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:57.146370Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:50.145113Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "error",
-      "seconds": 0.069,
+      "seconds": 0.068,
       "pages": null,
       "chars": null,
       "sha256": null,

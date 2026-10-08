@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:38.880449Z",
-  "run": "2026-10-07T19:45:38.741977Z",
+  "timestamp": "2026-10-08T17:13:42.956977Z",
+  "run": "2026-10-08T17:13:42.817866Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "442d02d837a91726599fcaef7dbb8c0761b4c4111fb71080eeb09017bc38fb75",
@@ -13,18 +13,18 @@
   "source": {
     "name": "konstadinidis_2006_real_3x1.pdf",
     "size": 156058,
-    "mtime_ns": 1791400309353392715,
+    "mtime_ns": 1791479514801869235,
     "pages": 11,
     "sha256": "9b46f0e1661b89014094e1652040ecd19a63fcd098e092ac6975d50816974ee1",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "2d765b7ca3399b050b628111a782ea2f2abac00108f30cdddd860b6492131d3c",
+      "stamp": "f7fbcf1c782562922284fe86889db08a2eca0ba2539f51d06b109cda8f97ac24",
       "sha256": "775300b6189d487f87082f0c26dcced8cb372adfb7aa891fdfb22e27bc2cba15"
     },
     "tex": {
-      "stamp": "44351a400bd826e4742125750b9cc29ee52f7bb2abadb99e17c882cd95f64cb2",
+      "stamp": "1144723b5bbf50b488993093b02c0e43dc25f4b7e3405facb37afc3da856287f",
       "sha256": "ad2babb53ed0841b9a990b693268f96d5e31762b5b14ab2e8fef37d803c1f689"
     }
   },
@@ -91,13 +91,13 @@
       "tokens": 3708
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:38.880449Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:42.956977Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.122,
+      "seconds": 0.124,
       "pages": null,
-      "chars": 24940,
-      "sha256": "b24fd640b1fad09bba8cc885527bb7ddc609f7faead48856164007efe9f2b8b4",
+      "chars": 24944,
+      "sha256": "9ceaca933775bd293e345d129b25c629c3f2fd1378e66d8f3132fd74b88979e3",
       "notes": null,
       "similarity": null,
       "tokens": 4033

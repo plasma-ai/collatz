@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:37.787782Z",
-  "run": "2026-10-07T19:45:37.559089Z",
+  "timestamp": "2026-10-08T17:13:42.632655Z",
+  "run": "2026-10-08T17:13:42.423510Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "1dd39ecdf2e4f75e08321320dbd76a7e39d114ca0585fd130f88beeba7ac0afd",
@@ -13,18 +13,18 @@
   "source": {
     "name": "hercher_2023_no_mcycles_91.pdf",
     "size": 236361,
-    "mtime_ns": 1791400309287894004,
+    "mtime_ns": 1791479514739158883,
     "pages": 22,
     "sha256": "fe86c84a776dc7b9362e94c55c0f99914507b0909aa5f0a91fe07cf33da628f4",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "c866d08c1e96c4fbe51f79f52ed8a1c61dac5d252957a05c0ff8b2ab235f8c28",
+      "stamp": "e749c1afcb6eeea5cd101d50d51414ddbc3523fe271f986bf6f378b8e822ef11",
       "sha256": "a3833c3ab817ba2db47373d944fc8601232d5ded42d1e790abb3d40af97c26b0"
     },
     "tex": {
-      "stamp": "fe39e1207eb5e9089424c787c38b859e8d2b9821284b44633bd85964d498eda0",
+      "stamp": "b7b8a006331a7c85a202fce633d1cea5ac750a4a3cba05547c0732cb35e7bb4d",
       "sha256": "10cd26a8e40347638655f928a81efd0bc0b12fdf6a6dcc8d94aa3d6eb61888e4"
     }
   },
@@ -91,13 +91,13 @@
       "tokens": 6201
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:37.787782Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:42.632655Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.204,
+      "seconds": 0.191,
       "pages": null,
-      "chars": 46305,
-      "sha256": "72360a4179c0da73222791658a59b3b74017e83e21495a9b7ee399557ffee545",
+      "chars": 46323,
+      "sha256": "5f780fcf928d32910158661bf658c2059e45c06dc497bd6ea231892a50eb52ab",
       "notes": null,
       "similarity": null,
       "tokens": 7507

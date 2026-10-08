@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:43.487799Z",
-  "run": "2026-10-07T19:45:43.307723Z",
+  "timestamp": "2026-10-08T17:13:45.122027Z",
+  "run": "2026-10-08T17:13:44.902150Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "82ad3a55f02405b9ec2484d7440622e814ce9ca2de09b4e6bf728961c7c6379e",
@@ -13,18 +13,18 @@
   "source": {
     "name": "neklyudov_2021_functional_analysis_collatz.pdf",
     "size": 224601,
-    "mtime_ns": 1791400309698139372,
+    "mtime_ns": 1791479515172020784,
     "pages": 15,
     "sha256": "c07846a19777718a89a68408bc150d5c2ff83a9cb3abfb8a0909b72a26088ce3",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "1183ab6ec01e533b6103e1f6e133d5e4a24f035177dad9a0c6a3264f02877108",
+      "stamp": "46a2df681e79c90e14d8b3acd240ac09e66d25bb558fb42ba42c7f30fe18ca7f",
       "sha256": "53fac02d00c8f050fbd8f670ffea1401e8ea993d7d5fbc902112320f04b2501d"
     },
     "tex": {
-      "stamp": "673161b9f0468d5a058e4d7feea07a5eff19d256aaf7e8bd928be0fac9e2d0c3",
+      "stamp": "baa53ac484fa0d347c40e0d3ada9ed1a2b3172ce39d8de9cd55ccce0b135153a",
       "sha256": "bed8491e21111b0b762215bbe3051471f058b335eed2ec228abff4a8ffa32989"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 4013
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:43.487799Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:45.122027Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.164,
+      "seconds": 0.198,
       "pages": null,
       "chars": 35021,
       "sha256": "b8b4af4923112e410078790ca7f3aa83f16ad8d93c025a1a47778c6c65c592d6",

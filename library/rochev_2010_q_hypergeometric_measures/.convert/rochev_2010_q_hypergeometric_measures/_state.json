@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:52.058449Z",
-  "run": "2026-10-07T19:45:52.041046Z",
+  "timestamp": "2026-10-08T17:13:48.514418Z",
+  "run": "2026-10-08T17:13:48.476884Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "d8ff16956802481314f393e88789bd1cbe5d9c9637876405dc509f991d9774f7",
@@ -13,18 +13,18 @@
   "source": {
     "name": "rochev_2010_q_hypergeometric_measures.pdf",
     "size": 131037,
-    "mtime_ns": 1791400309810852311,
+    "mtime_ns": 1791479515285823709,
     "pages": 8,
     "sha256": "1c2a5d61628cb8cd6777148392ce38a199d0d4f2a10df0e162d8ea72c1c5a843",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "452d0d12def0f03059fc60d665bb4278b1e5ef9aa5df4e84b2a779afb3501ee5",
+      "stamp": "0cdf6264f4adb0c3900de7ff5cc2bf86c4b1aacc93f02186b41dabd0f3713dff",
       "sha256": "d9e19b4001fa0a7f7f4efc933b189b8804fcdf0753e37cca8bb999a08a54f444"
     },
     "tex": {
-      "stamp": "3889c6e9bf49e6472b2377e2f40fe14c0b46d1b567bb39ef37266166e987cd46",
+      "stamp": "dd0da4798b7ee39597fb2c0ec277138a50a84756cc33edebca8f55eaf95c5274",
       "sha256": "6457f7adc9e1651e735199694155652da6969ef8b03ce856486688648b268b4d"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 1588
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:52.058449Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:48.514418Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "error",
-      "seconds": 0.004,
+      "seconds": 0.006,
       "pages": null,
       "chars": null,
       "sha256": null,

@@ -39,7 +39,7 @@ Two local calculations govern the comparison. We choose generators for which sex
 
 On the Poisson side, a relative-norm formula identifies the cube of the cubic Gauss phase with the negative of a unitary Hecke-character value. A finite-order correction gives the target character $\eta$. At a prime ideal $\mathfrak p$ outside a fixed excluded set, the first squarefree theta term at the principal frequency is $-\eta(\mathfrak p)(\mathrm{N}\mathfrak p)^{-\xi}$, where $\xi$ is the Mellin variable for the coefficient norm. Together with the constant term, it supplies the local factor of the reciprocal target $L$-function. The remaining local terms give a holomorphic, nonvanishing correction in the region used at the end of the proof.
 
-Reflection and Poisson summation thus estimate the same additive average in two ways. A conductor large sieve and zero detection control the nonprincipal frequencies. The resulting power saving for the principal inverse Mellin integral continues its Mellin transform across the line $\operatorname{Re}s=1$ and excludes zeros of the target function. The use of ideal norms keeps the numerical exponents in this argument independent of the degree of $F$. Sections 3–8 carry out this proof; Appendix 13 provides the theta normalization.
+Reflection and Poisson summation thus estimate the same additive average in two ways. A conductor large sieve and zero detection control the nonprincipal frequencies. The resulting power saving for the principal inverse Mellin integral continues its Mellin transform across the line $\operatorname{Re}s=1$ and excludes zeros of the target function. The use of ideal norms keeps the numerical exponents in this argument independent of the degree of $F$. Sections 3–8 carry out this proof; Appendix A provides the theta normalization.
 
 ### Controlled predecessors in a fixed progression
 
@@ -53,7 +53,7 @@ The resulting fixed-progression construction is stated separately in Proposition
 
 ### Organization and notation
 
-Section 2 states the controlled-predecessor and splitting estimates and combines them to prove Theorem 1.1. Sections 3–8 prove Theorem 1.2 for a fixed arbitrary $F$ and $\eta$, independently of the integer base. The analytic scale parameters in those sections are local to that proof. Section 9 returns to the fixed integer $a$ and derives the uniform splitting bound. Section 10 proves the marked coefficient and rough-factor estimates; Section 11 supplies the elementary sieve facts; Section 12 proves the fixed-progression construction. Appendix 13 verifies the selected Kazhdan–Patterson specialization and Whittaker normalization.
+Section 2 states the controlled-predecessor and splitting estimates and combines them to prove Theorem 1.1. Sections 3–8 prove Theorem 1.2 for a fixed arbitrary $F$ and $\eta$, independently of the integer base. The analytic scale parameters in those sections are local to that proof. Section 9 returns to the fixed integer $a$ and derives the uniform splitting bound. Section 10 proves the marked coefficient and rough-factor estimates; Section 11 supplies the elementary sieve facts; Section 12 proves the fixed-progression construction. Appendix A verifies the selected Kazhdan–Patterson specialization and Whittaker normalization.
 
 Throughout, $\log$ is the natural logarithm, and $L=\log x$ in the prime-counting arguments. The symbols $\ll$ and $O$ have their usual meaning; subscripts record permitted dependence when it matters. Auxiliary parameters are fixed before the relevant asymptotic variable tends to infinity. Uniformity in those parameters is stated explicitly. The general representation-theoretic, class-field, Hecke-continuation, and classical sieve theorems are cited at their points of use. The marked Type II argument also uses the companion papers cited in the bibliography.
 
@@ -136,7 +136,7 @@ Subtracting these two losses leaves $\gg_a x/L^2$ primes with $i_p(a)=1$. All ch
 
 For $a=2$, the theorem gives $\gg x/L^2$ primes in $(x,2x)$ with primitive root $2$, with absolute constants. This case can use the particularly simple choice $(M,c,u)=(8,4,5)$ in Proposition 2.1: the predecessors are $4rQ$, and $p\equiv5\pmod8$ gives $(2/p)=-1$ directly.
 
-*Remark 7*. Negative squares are covered by the row $d_0=-1$ in the progression lemma. Odd perfect powers also require no separate exclusion. If $a=b^h$ with fixed odd $h>1$, every prime divisor of $h$ is eventually smaller than every prime factor of $rQ$; hence $(h,p-1)=1$ for the constructed primes. This explains directly how the controlled predecessor removes the obstruction from the fixed exponent.
+*Remark 2.5*. Negative squares are covered by the row $d_0=-1$ in the progression lemma. Odd perfect powers also require no separate exclusion. If $a=b^h$ with fixed odd $h>1$, every prime divisor of $h$ is eventually smaller than every prime factor of $rQ$; hence $(h,p-1)=1$ for the constructed primes. This explains directly how the controlled predecessor removes the obstruction from the fixed exponent.
 
 ## S-integers, residue symbols, and Gauss sums
 
@@ -376,7 +376,7 @@ The zero-detection argument proves, for sufficiently large $Z$, $$I_Z=c_0f_\eta(
 
 ## The normalized cubic theta input and its radial profiles
 
-To prove the reflected moment, we first realize the exterior coefficient $\gamma_2(\mathfrak c)/(q_{\mathfrak c}^{1/2}q_{\mathfrak n})$ in the family $B_m$. The cubic theta representation used here has one-dimensional local Whittaker spaces. Its selected central datum, together with normalized induction, gives the factor $q_{\mathfrak p}^{-1}$ for a triple valuation step. Compatible rational, torus, root, and compact sections fix the unit factor at valuation $e$ as $\chi_{\mathfrak p}(u)^{2e}$. We state this normalized input first and then identify its exterior coefficient. The verification of the Kazhdan–Patterson specialization is in 13.
+To prove the reflected moment, we first realize the exterior coefficient $\gamma_2(\mathfrak c)/(q_{\mathfrak c}^{1/2}q_{\mathfrak n})$ in the family $B_m$. The cubic theta representation used here has one-dimensional local Whittaker spaces. Its selected central datum, together with normalized induction, gives the factor $q_{\mathfrak p}^{-1}$ for a triple valuation step. Compatible rational, torus, root, and compact sections fix the unit factor at valuation $e$ as $\chi_{\mathfrak p}(u)^{2e}$. We state this normalized input first and then identify its exterior coefficient. The verification of the Kazhdan–Patterson specialization is in A.
 
 Throughout this section $F$ is the fixed cyclotomic field from the preceding section, and $\mathbb{A}_F$ is its adele ring. In particular, $\mu_{12}\subset F$. We use the standard trace character $\psi:F\backslash\mathbb{A}_F\longrightarrow\mathbb{C}^\times$, and choose the self-dual additive Haar measures, for which $F\backslash\mathbb{A}_F$ has volume one. Write $$n(x)=\begin{pmatrix}1&x\\0&1\end{pmatrix},\qquad
  \bar n(x)=\begin{pmatrix}1&0\\x&1\end{pmatrix},\qquad
@@ -448,7 +448,7 @@ We use the determinant-modified cover of Kazhdan and Patterson with parameter $c
        |y|_v^{1/2}K_{1/3}\bigl(c_v|y|_v^{1/2}\bigr),\qquad c_v>0.
     \end{equation}$$ The constant term of the automorphic theta function belongs to the Weyl-conjugate torus induction. In particular its dependence on a complex diagonal $a(y)$ is radial, also when the vector on its right has been acted on by a fixed compact element.*
 
-In (eq:theta-normalized-factorization), the condition $W_{\mathfrak p}(1)=1$ fixes every exterior spherical scalar; the remaining normalization belongs to the $S$-functional. 13 derives this product from the nonzero global functional and local uniqueness, including the correction to the original global formula. The noncompact norm integrations below require the separate absolute bounds in 5.4.
+In (eq:theta-normalized-factorization), the condition $W_{\mathfrak p}(1)=1$ fixes every exterior spherical scalar; the remaining normalization belongs to the $S$-functional. A derives this product from the nonzero global functional and local uniqueness, including the correction to the original global formula. The noncompact norm integrations below require the separate absolute bounds in 5.4.
 
 **Corollary 5.2** (The exterior theta coefficient). *At every exterior prime use an allowed prime generator as the uniformizer in 5.1. Let $A\in R\setminus\{0\}$ be an allowed generator of an integral exterior ideal $\mathfrak A$. Then $$\begin{equation}
 \label{eq:theta-exterior-coefficient}
@@ -518,7 +518,7 @@ For completeness, this gives a recurrence on the Whittaker values themselves. If
  W_\varphi(y)=0\quad(|y|_v>C_\varphi),\qquad
  |W_\varphi(y)|\le C_{\varphi,\delta}|y|_v^\delta
        \quad(|y|_v\le1).
-\end{equation}$$ All constants in this paragraph may depend on the place, the vector, and the functional. For a fixed finite list one may choose a common positive $\delta$. The local twisted Jacquet quotients of $\Theta_v$ are finite dimensional by the quotient argument in 13.2. Thus the same conclusions hold term by term for the finite sum of products at $S$ in 5.1.
+\end{equation}$$ All constants in this paragraph may depend on the place, the vector, and the functional. For a fixed finite list one may choose a common positive $\delta$. The local twisted Jacquet quotients of $\Theta_v$ are finite dimensional by the quotient argument in A.2. Thus the same conclusions hold term by term for the finite sum of products at $S$ in 5.1.
 
 **Lemma 5.3** (Finite torus cutoff). *Let $S_f$ be a finite set of nonarchimedean places and let $\lambda_f\ne0$ be a Whittaker functional with character $\prod_{v\in S_f}\psi_v$ on a smooth representation of the product of the local covers. For a vector $\varphi$, put $$W_\varphi(y)=\lambda_f\!\left(\pi\bigl((a(y_v))_{v\in S_f}\bigr)
                          \varphi\right),

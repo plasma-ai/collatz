@@ -29,7 +29,7 @@ The main step behind the criterion is a realization lemma. Concentration of the 
 
 The two non-Pisot results are proved directly; the criterion then yields the corresponding approximation properties. Theorem 5.1 proves singularity for the reciprocal of every quartic Salem number in $(1,2)$. We construct algebraic multipliers whose unit-circle conjugates become small faster than the associated cosine losses accumulate. Trace identities then localize many Fourier phases to disjoint windows of random signs. Their averages concentrate under the Bernoulli convolution while tending to zero in Lebesgue mean square. This yields singularity even though the Fourier transform tends to zero. The construction applies in particular to the two quartic polynomials specified in Corollary 5.4.
 
-Theorem 6.1 treats a root of an explicit degree-$31$ polynomial with a complex-conjugate pair outside the unit circle. Here word evaluations lie in a lattice whose box volume grows slightly faster than the reciprocal parameter to the word length. A product of positive trigonometric factors has bounded Lebesgue integral but grows exponentially on typical word evaluations. The resulting saving outweighs the extra volume growth. A finite-state description of nearly cancelling frequencies controls the integral; an explicit rational calculation verifies the required moment inequalities. Appendix 7 provides the root enclosures, finite recurrences, and analytic error bounds for that calculation.
+Theorem 6.1 treats a root of an explicit degree-$31$ polynomial with a complex-conjugate pair outside the unit circle. Here word evaluations lie in a lattice whose box volume grows slightly faster than the reciprocal parameter to the word length. A product of positive trigonometric factors has bounded Lebesgue integral but grows exponentially on typical word evaluations. The resulting saving outweighs the extra volume growth. A finite-state description of nearly cancelling frequencies controls the integral; an explicit rational calculation verifies the required moment inequalities. Appendix A provides the root enclosures, finite recurrences, and analytic error bounds for that calculation.
 
 Sections 2–4 prove the classification and recover the basic Pisot and Garsia cases. Sections 5 and 6 establish the two non-Pisot results. All logarithms are natural unless a base is specified, and all decimal constants used in estimates denote exact rational numbers.
 
@@ -433,7 +433,7 @@ Throughout this section, every terminating decimal denotes the corresponding exa
 
 **Theorem 6.1**. *The polynomial $p$ in (np:polynomial) has a unique real root $\beta\in(1.8392,1.8393)$. This root is not a Pisot number, and $\nu_{1/\beta}$ is singular with respect to Lebesgue measure.*
 
-We first record the root bounds needed in the proof. The proposition is proved by rational root disks in Section 7.1.
+We first record the root bounds needed in the proof. The proposition is proved by rational root disks in Section A.1.
 
 **Proposition 6.2** (Root bounds). *All roots of $p$ are simple. Its roots outside the unit circle are $\beta,\alpha,\overline\alpha$, where $\beta$ is real, $\operatorname{Im}\alpha>0$, and $$\begin{equation}
  \begin{gathered}
@@ -546,7 +546,7 @@ The weakly expanding pair produces long decaying tails in $C_0$. Some shifted ta
  \label{np:moment-estimates}
 \end{equation}$$ In particular, $|G_i^{(N)}(x)|\le x_*$ for every $N,i,x$, and $|\mathcal G_i|\le x_*$ for every bit sequence.*
 
-We fix weights supplied by Proposition 6.5. Their exact rational construction is given in Section 7.2, and the moment bounds are proved in Section 7.4.
+We fix weights supplied by Proposition 6.5. Their exact rational construction is given in Section A.2, and the moment bounds are proved in Section A.4.
 
 The next two subsections construct a positive product whose logarithm has a positive mean under this stationary model and whose integral is bounded in the expanding coordinates. These two estimates will remove an exponential proportion of the lattice points allowed by Lemma 6.3.
 
@@ -792,7 +792,7 @@ The only expanding root close to the unit circle is $\alpha$ and its conjugate. 
 \end{equation}$$ Their contribution to $C_A(m)$ for $m\ge H$ is $u_Aa^m+\overline{u_Aa^m}$. Let $(a',u'_0)$ be the pair in (cert:base-pairs) belonging to $z_\alpha$. Compute $$a'_0=1,\qquad a'_{n+1}=[a'a'_n]\quad(0\le n<K),\qquad
  u'_1=[u'_0(a'_3-1+[1/a'])].$$ The subscript in $a'_n$ is a power-array index.
 
-For a single moment use $w=u'_A$ and $k=0$. For a paired moment of types $A,B\in\{0,1\}$, sign $\sigma\in\{1,-1\}$, and lag $0\le k\le K$, use $w=u'_A+\sigma[u'_Ba'_k]$. In either case the following calculation returns an approximate moment. It retains the finite factors $-R-k\le m<H$, omits the rapidly convergent negative tail, and treats the positive tail by summing the degree-$2$, $4$, and $6$ terms of $-\log\cos$ through geometric series. Their sum is the variable `pen`; the divisors $2,12,45$ are the corresponding Taylor denominators. To compute $e^{-\texttt{pen}}$, the algorithm first approximates $e^{-\texttt{pen}/32}$ and then squares five times. This tail value is computed first, and the finite factors are then multiplied in increasing order of $m$. Section 7.3 bounds all omissions and rounding errors.
+For a single moment use $w=u'_A$ and $k=0$. For a paired moment of types $A,B\in\{0,1\}$, sign $\sigma\in\{1,-1\}$, and lag $0\le k\le K$, use $w=u'_A+\sigma[u'_Ba'_k]$. In either case the following calculation returns an approximate moment. It retains the finite factors $-R-k\le m<H$, omits the rapidly convergent negative tail, and treats the positive tail by summing the degree-$2$, $4$, and $6$ terms of $-\log\cos$ through geometric series. Their sum is the variable `pen`; the divisors $2,12,45$ are the corresponding Taylor denominators. To compute $e^{-\texttt{pen}}$, the algorithm first approximates $e^{-\texttt{pen}/32}$ and then squares five times. This tail value is computed first, and the finite factors are then multiplied in increasing order of $m$. Section A.3 bounds all omissions and rounding errors.
 
 ``` text
 U = [w*a'_H]
@@ -934,7 +934,7 @@ The exact finite calculations give $$\begin{equation}
  W^2S\widetilde v&=143920884250294630908494564120361905955993456,\\
  W^2S\widetilde T&=105303788239450118397416374596041413014338334.
  \end{aligned}
-\end{equation}$$ These are integer equalities: compute the arrays and products in Section 7.2, round the weights by (cert:weights), and use the unrounded rational sums (cert:corr-sum)–(cert:T-sum). In particular $$211810<10^9\widetilde c<211820,\quad
+\end{equation}$$ These are integer equalities: compute the arrays and products in Section A.2, round the weights by (cert:weights), and use the unrounded rational sums (cert:corr-sum)–(cert:T-sum). In particular $$211810<10^9\widetilde c<211820,\quad
  143910<10^9\widetilde v<143930,\quad
  105300<10^9\widetilde T<105310.$$ This gives $|G_i|<.199$ and $|G_i^{(N)}(x)|<.199$ by the triangle inequality. The total correlation error is at most $\Delta\cdot.199$, and the squared-norm error is at most $\Delta\cdot.199^2$. Thus $$\mathbb E\Re(Z_iG_i)>.0002108205>.000210,
  \qquad

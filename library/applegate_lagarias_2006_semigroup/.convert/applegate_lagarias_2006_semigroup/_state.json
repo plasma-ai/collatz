@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:29.102581Z",
-  "run": "2026-10-07T19:45:28.828497Z",
+  "timestamp": "2026-10-08T17:13:39.645497Z",
+  "run": "2026-10-08T17:13:39.495461Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "9adb9ecd88b91b32a23a77bb5ae73c5c381d176e0a902e4c442a148c1e2853df",
@@ -13,18 +13,18 @@
   "source": {
     "name": "applegate_lagarias_2006_semigroup.pdf",
     "size": 183248,
-    "mtime_ns": 1791400308641464285,
+    "mtime_ns": 1791479514145539941,
     "pages": 16,
     "sha256": "284979b80aee8a86c688a6c604a800ee2e0aea812aea29673a3084d03300d9c3",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "43a6953ae5a86c745851f544f0c784abb6f7f6c3e5aac971646126f3173d63f4",
+      "stamp": "0c084755f37883d8a3fe41d44a9196dcc6b0b423397a6a18e5e667f4fbe31a4c",
       "sha256": "78fd833180a3bbca05923cf7f4909f303f7b3cf52ca629bd20cf4f0dbd883653"
     },
     "tex": {
-      "stamp": "13d889e7ee8ed3306a87f4e773531494a87d7da97d3e591bd375e81313e80c40",
+      "stamp": "0c121121e4f19f4f0b32b307b04c683d6df87402a6ee8c89bccf538104e9d14f",
       "sha256": "44c0dd1ea8f5fcbc45b87c101ec897fd5f866b4e71fd6e589f0fcfac1eb764fb"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 4613
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:29.102581Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:39.645497Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.238,
+      "seconds": 0.133,
       "pages": null,
       "chars": 31968,
       "sha256": "8f780f457ab42cd8c51cfc48450b7d2a0d772ca7ee00c867f1848ddd262f16e1",

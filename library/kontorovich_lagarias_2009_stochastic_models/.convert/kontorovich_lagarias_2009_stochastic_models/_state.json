@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:39.262318Z",
-  "run": "2026-10-07T19:45:38.746491Z",
+  "timestamp": "2026-10-08T17:13:43.525102Z",
+  "run": "2026-10-08T17:13:43.081998Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "b050dea4869a14803998815f1e7ef78bfa08f3a24261104e4d3054335434a298",
@@ -13,18 +13,18 @@
   "source": {
     "name": "kontorovich_lagarias_2009_stochastic_models.pdf",
     "size": 823579,
-    "mtime_ns": 1791400309374775784,
+    "mtime_ns": 1791479514826120134,
     "pages": 66,
     "sha256": "9648fd7c2164f824f183cba8eab385edb9bf32179a757b1b1f7963a3eb5af70c",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "d6835c2c2334a5b75e64d194d4ced8e4e3d1c20896b94355318d5259ac23d53a",
+      "stamp": "3136045cd2cc9cbe80097fcee8cad07fcc9e8c8d6b776a484debe7166512f2b4",
       "sha256": "66f89b91be9a44f845784066efe5eb12eac8531db791f2d0e9e94390c36840c5"
     },
     "tex": {
-      "stamp": "c8c7c89380b590b5a44e8f1da3cb1f261829c111bb2e2d15f1beb8ebd7f4c64e",
+      "stamp": "95db9586658a8419e783062e495cc9f498cfa3ac8051882da6ec6e4a95f24161",
       "sha256": "cb8ef72258ffa287a9f931b83d71a786346c23135f754be82d3282148f32fdd6"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 22437
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:39.262318Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:43.525102Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "error",
-      "seconds": 0.475,
+      "seconds": 0.404,
       "pages": null,
       "chars": null,
       "sha256": null,

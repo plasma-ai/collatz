@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-07T19:45:32.782727Z",
-  "run": "2026-10-07T19:45:32.476066Z",
+  "timestamp": "2026-10-08T17:13:40.782728Z",
+  "run": "2026-10-08T17:13:40.589990Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "79de7367245da0f8a223ba48e66f7413dc1b84c261b500cc5068daa2b18f9cf6",
@@ -13,18 +13,18 @@
   "source": {
     "name": "bourgain_varju_2010_expansion_sld.pdf",
     "size": 210796,
-    "mtime_ns": 1791400308862477157,
+    "mtime_ns": 1791479514338354248,
     "pages": 19,
     "sha256": "4cca2184078d800609defec5ed4dcc5be736180d9a7c02924690d98babdd0356",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "575ae2cde937529341bf44d96630dda9859ecd1eaba61b94fe08bb19e9f0e49c",
+      "stamp": "18da46b6ae04904dda8d4cb3fef968db88683af431f493973dd59213718bdcf4",
       "sha256": "f7b51a6cd625c85c2c7a92e35bfa1f0060d44caec2241a5025b97290ac197695"
     },
     "tex": {
-      "stamp": "db964faa4a005f1c61ddc572823f47e74a9cc0d3a7c4cd3170cfc89bd00de3ad",
+      "stamp": "52983899f6f1e9eea45abdcef4cae0b4c5a4523d6837c15cbb367e6f458f1927",
       "sha256": "22541add8877cb72d393161d2ab750f362a461b32a1eb8c57ae42dd379e1ec45"
     }
   },
@@ -91,10 +91,10 @@
       "tokens": 6336
     },
     "pandoc-tex": {
-      "timestamp": "2026-10-07T19:45:32.782727Z",
-      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=0202eadd3458a9caafebd69e2229770d389cfba270104e667b400bcfca49f4b4",
+      "timestamp": "2026-10-08T17:13:40.782728Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=e63f322e91f259408a101463953eb540fc2f1806797125bdfa7cf154f1cea203",
       "status": "ok",
-      "seconds": 0.281,
+      "seconds": 0.175,
       "pages": null,
       "chars": 41945,
       "sha256": "ed2ea09d92154947f228b0dbd2f99d2f308402fa8e6637a4174125d9d96a3a7c",
