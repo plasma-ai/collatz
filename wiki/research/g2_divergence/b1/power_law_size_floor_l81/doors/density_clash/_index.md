@@ -31,7 +31,7 @@ dip below n^theta) bound stopping times and orbit minima, not B, and
 L49 shows that the axioms carrying Terras- and Korec-type consequences
 prove no density bound on a bad set. Tao's almost-bounded-values
 [[../library/tao_2019_almost_all_orbits/theorem_1_3|Theorem 1.3]] (held
-arXiv:1909.03562v7, page 3) is in logarithmic density, and his
+arXiv:1909.03562v7, page 3) is in logarithmic density, and Tao's
 Remark 1.4 on the same page calls even a bound Col_min(N) <= C_0 for almost all N
 likely almost as hard as the full conjecture, with heuristics that a
 single orbit avoiding small values would be met by a positive-density

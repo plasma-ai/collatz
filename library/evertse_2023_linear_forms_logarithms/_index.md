@@ -43,4 +43,4 @@ standing as the [[evertse_2014_linear_forms_logarithms/_index|2014
 edition]]; no corpus page cites either
 edition.
 
-Read status: unread — no consumer: no corpus page cites either edition of the chapter (the corpus's "Evertse" citations are to his research papers, among them the 1984 S-unit paper, Evertse–Győry 1988, Evertse–Schlickewei–Schmidt 2002 and the 2004 ESS-count carrier); held beside the 2014 edition for citation-numbering cover only, no statement read against the text.
+Read status: unread — no consumer: no corpus page cites either edition of the chapter (the corpus's "Evertse" citations are to Evertse's research papers, among them the 1984 S-unit paper, Evertse–Győry 1988, Evertse–Schlickewei–Schmidt 2002 and the 2004 ESS-count carrier); held beside the 2014 edition for citation-numbering cover only, no statement read against the text.

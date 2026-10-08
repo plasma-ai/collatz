@@ -99,7 +99,7 @@ proof, and calls the pairs (rho(w), D(w)) of its gcd upper-bound door
 Böhm–Sontacchi pairs; its proof applies that direction to both twins
 x -> (3x ± 1)/2^e, while the print treats only the 3x + 1 map u, the
 3x − 1 sequence appearing on page 261 as motivation alone. [[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b/_index|The
-Lagarias 1990 lead]] records Lagarias's credit of his Theorem 2.1 to this
+Lagarias 1990 lead]] records Lagarias's credit of that paper's Theorem 2.1 to this
 note, and the
 [[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|prior-art
 door of L172]] traces the periodic-point formula to it. The sufficiency

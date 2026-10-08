@@ -286,10 +286,10 @@ import at all: the corpus's L328 (tier 1) IS Rhin 1987's proposition
 with the sharper packaging.
 
 **The certified-CF floor (posed instrument upgrade; makes the Ellison
-import optional for the floor).** Ellison's own proof template (his
+import optional for the floor).** Ellison's own proof template (the paper's
 Lemma 4(b) best-approximation inequality plus the computed
 continued-fraction certificate of `log 2/log 3` — partial quotients
-`<= 700` to denominators `10^160` printed; extended to `10^550` per his
+`<= 700` to denominators `10^160` printed; extended to `10^550` per the paper's
 Remark (b), whose appendix is lost from the only located scan) applies
 to `F(D)` directly: for `q_n <= D < q_{n+1}` below a computed horizon,
 `||D·log2 3|| >= 1/(q_n + q_{n+1}) >= 1/(2·(a_max + 2)·D)`, so a

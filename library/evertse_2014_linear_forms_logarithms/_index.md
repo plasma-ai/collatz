@@ -50,4 +50,4 @@ log B, not the polynomial shape the consumption needs)]], and
 proves a better Baker-grade constant cannot close the m-cycle
 window -- the log is structural]].
 
-Read status: unread — no consumer: the corpus's "Evertse" citations are to his research papers (among them the 1984 S-unit paper, Evertse–Győry 1988, Evertse–Schlickewei–Schmidt 2002 and the 2004 ESS-count carrier, as on L580's evertse_primary_pass lead, L611 and L372's citation ledger), never to this chapter; held for orientation, no statement read against the text.
+Read status: unread — no consumer: the corpus's "Evertse" citations are to Evertse's research papers (among them the 1984 S-unit paper, Evertse–Győry 1988, Evertse–Schlickewei–Schmidt 2002 and the 2004 ESS-count carrier, as on L580's evertse_primary_pass lead, L611 and L372's citation ledger), never to this chapter; held for orientation, no statement read against the text.

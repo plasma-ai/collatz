@@ -124,7 +124,7 @@ effectively calculable H0 attaching only to the asymptotic companion
 (8) at exponent 7.616 -- exactly the form this claim consumes, on
 exactly the seam the fresh-context pass attacked. Three independent
 published restatements corroborate -- Wu's 2000 Metz doctoral thesis,
-directed by Rhin himself, p. 82 Proposition III-1.1 (the page image
+directed by Rhin, p. 82 Proposition III-1.1 (the page image
 is held at `evidence/assets/wu2000_p82_prop_III_1_1.png` as a
 committed input), Waldschmidt's lecture notes (IMSc Report 116, ch. 12),
 and Simons-de Weger's Lemma 12 proof as the authors' later revision prints

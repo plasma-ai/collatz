@@ -25,7 +25,7 @@ updated: 2026-10-07T20:45:25Z
 **What it gives this claim.** Both conclusions consume a
 program-reliance verification floor: the K > 1.375*10^11 conclusion
 takes the Barina 2^71 floor as hypothesis (i), and the m >= 92 clause
-runs Hercher's Theorem 23 at his Definition-4 floor 695*2^60 (both
+runs Hercher's Theorem 23 at Hercher's Definition-4 floor 695*2^60 (both
 pinned in _proof.md). The corpus cites no kernel-verified Collatz
 convergence floor; this door's route produces one — "every
 1 <= n < N reaches 1" as a genuine kernel theorem — so the floor

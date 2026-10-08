@@ -132,7 +132,7 @@ residue classes, has only finite cycles, or has no finite cycle), whose
 natural encodings are register machines, not polynomial equations.
 Second, a caution on what the tame/wild divide decides. Kohl's
 computed table in
-[[../library/kohl_2011_cycle_structure_products_two_class_transpositions/_index|his
+[[../library/kohl_2011_cycle_structure_products_two_class_transpositions/_index|Kohl's
 preprint on the cycle structure of products of two class transpositions
 (held; claims checked, the computation not reproduced)]] has products of
 two class transpositions of infinite order with only finite cycles (its

@@ -199,7 +199,7 @@ B ≥ h* + log c*, where c̃ = ((3/4) log³(5d) f_𝔭 log p)^n n! ≥ c* (14.3)
 (5.21)♣ and (5.24)♣. §15 (page 378): Lemma 15.1 is the same reduction for
 Theorem 2, whose proof takes n = 1 from Theorem 1 and the rest from part
 I's Theorem 2♣ with (14.1). The references [1]–[10] (page 378) include [5]
-Matveev's Oberwolfach abstract (Tagungsbericht 11/1996) and [6] his Izv.
+Matveev's Oberwolfach abstract (Tagungsbericht 11/1996) and [6] Matveev's Izv.
 Math. 62 (1998) paper, [7] Stewart–Yu, Math. Ann. 291 (1991), [8] Yu, Acta
 Arith. 53 (1989), [9] the Compositio Math. papers II and III (74 (1990), 91
 (1994)) and [10] part I, J. Reine Angew. Math. 502 (1998), 29–92; the paper

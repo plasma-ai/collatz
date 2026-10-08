@@ -76,7 +76,7 @@ printed usage notice on the pages read.
 Section 1.1 (pages 1–3) states Conjecture 1.1, the strong form of
 Furstenberg's intersection problem (closed ×2, ×3 invariant A_2, A_3 with
 dim_H A_2 + dim_H A_3 < 1 have A_2 ∩ A_3 ⊂ Q), recalls Furstenberg's
-density of {2^k 3^m a mod 1} [F67] and his CP-chain result that
+density of {2^k 3^m a mod 1} [F67] and Furstenberg's CP-chain result that
 dim_H A_2 ∩ A_3 = 0 when the dimension sum is below 0.5 [F70], Theorem 1.2
 (Hochman–Shmerkin's projection theorem for uA_2 + vA_3) and Theorem 1.3
 (Shmerkin, Wu: for u ≠ 0 the upper box dimension of A_2 ∩ (uA_3 + v) is

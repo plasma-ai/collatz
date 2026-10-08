@@ -6,7 +6,7 @@ desc: |
   up per odd step) and the fractional log2-phase as coordinates rather
   than bounding them, with a substitution-presentation recipe consuming
   the child-chain law. The lead reads Wirsching's predecessor-density
-  program as a worked instance of that design, with his Conjectures 1-3
+  program as a worked instance of that design, with its Conjectures 1-3
   as the published form of the self-propagation question; unverified
   context.
 tags: []
@@ -27,7 +27,7 @@ substitution-presentation recipe and its kill test.
 [[research/g2_divergence/c1/odd_children_rotation_l14/leads/_index|leads/]]: The claim's lead folder: observations on the phase-tower
 exact-system door. One entry stands -- Wirsching's published
 predecessor-density program read as a worked instance of the
-door's substitution-presentation recipe, with his Conjectures 1-3
+door's substitution-presentation recipe, with Wirsching's Conjectures 1-3
 as the published form of the door's self-propagation question.
 One directory per idea.
 

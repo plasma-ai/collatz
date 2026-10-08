@@ -104,7 +104,7 @@ omitted because D = 1, that μ and κ may be chosen to minimize C_3, that
 Schinzel gives a sharper bound for n = 2, and that the constant is
 expected to sharpen considerably; a note added in proof (footnote,
 page 329) says that K. R. Yu has since found such a sharpening, due in
-the 1986 Durham conference proceedings, and that his results bring the
+the 1986 Durham conference proceedings, and that Yu's results bring the
 Section 5 bounds below the square root of those derived from Lemma 2.2.
 Lemma 2.3, with its proof in Pethő and de Weger, is the bound
 x < (2a^{1/h} + 2b^{1/h} log(h^h b))^h for real x with

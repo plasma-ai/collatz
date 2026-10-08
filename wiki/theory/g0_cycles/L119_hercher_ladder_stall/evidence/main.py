@@ -11,7 +11,7 @@ claim-bearing paths) and checks every constant of the claim:
     prefix, and the Stern-Brocot simplest-fraction walk verified
     against brute force;
  2. calibration gate: Hercher's seven printed Theorem-23 rounds at
-    his own floor reproduce exactly (m2 sequence and exact integer
+    Hercher's own floor reproduce exactly (m2 sequence and exact integer
     thresholds), with floor and typo sensitivities bit-identical;
  3. stall-mode gate: the Thm-21-attributed Cor-24 rows (m <= 98,
     m <= 117) reproduce as exact per-m fixpoints;

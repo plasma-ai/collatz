@@ -105,7 +105,7 @@ ladder]].**
   check row hypotheses and reconstruction on declared synthetic inputs;
   they verify no source theorem, published census, or Collatz bridge. Engines
   with all constants: Matveev (restated in arXiv 1707.07229 §2 as a weakened
-  multiplicative form of the real case of his Corollary 2.3, carded at
+  multiplicative form of the real case of Matveev's Corollary 2.3, carded at
   [[../library/ddamulira_luca_rakotomalala_2017_matveev_carrier/theorem_2|Ddamulira–Luca–Rakotomalala (2017), Theorem 2]];
   the carrier's restatement is claims checked against the carrier only;
   Matveev's primary is claims checked on its card, printed page 1219),

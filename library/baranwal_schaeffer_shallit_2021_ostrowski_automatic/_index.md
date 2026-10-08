@@ -27,7 +27,7 @@ No source file is held. The citation and access limitations are recorded below.
 The first author's MMath thesis, *Decision Algorithms for
 Ostrowski-Automatic Sequences* (Waterloo, 2020), is held and carded at
 [[baranwal_2020_ostrowski_decision_algorithms_thesis/_index|Baranwal (2020, thesis)]],
-and his slide deck of the same title at
+and Baranwal's slide deck of the same title at
 [[baranwal_2020_ostrowski_decision_algorithms_slides/_index|Baranwal (2020, slides)]];
 neither is the paper, which is not held.
 

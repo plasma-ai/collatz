@@ -54,7 +54,7 @@ The statement the corpus consumes is recorded from the held survey
 [[alessandri_berthe_1998_three_distance_theorems/_index|Alessandri–Berthé (1998)]],
 whose Section 4 quotes the three gap theorem in Slater's formulation and
 notation (its reference [51] is this paper; [49] is Slater's 1950 paper
-in the same journal, volume 46, 525–534, and [50] his 1964 Compositio
+in the same journal, volume 46, 525–534, and [50] Slater's 1964 Compositio
 paper). Slater's other two papers are not carded.
 
 ## Digest and reading status

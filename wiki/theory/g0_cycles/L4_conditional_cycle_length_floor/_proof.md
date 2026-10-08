@@ -17,12 +17,12 @@ updated: 2026-10-07T20:20:51Z
 ***
 
 Conventions: shortcut map T(x) = x/2 (x even), (3x+1)/2 (x odd).
-Hercher's "Collatz operator C" is this shortcut map (his Definition 1:
-(3n+1)/2 on odds); his K counts the odd members of a cycle, which by
+Hercher's "Collatz operator C" is this shortcut map (Hercher's Definition 1:
+(3n+1)/2 on odds); Hercher's K counts the odd members of a cycle, which by
 [[theory/g0_cycles/L1_cycle_bijection/_index|L1]] is the same count in the
-charter-map convention. His X_0 denotes the largest number for which
+charter-map convention. Hercher's X_0 denotes the largest number for which
 it is known that every positive integer n ≤ X_0 has an orbit reaching
-the trivial cycle (his Definition 4).
+the trivial cycle (Hercher's Definition 4).
 
 ## External inputs (exact, from the primary sources)
 
@@ -41,7 +41,7 @@ preamble, Corollary 29).
 - **Theorem 23** (main): "There is no m-cycle with m ≤ 91." The proof
   preamble runs at the Definition-4 floor ([HJ]: 695·2^60; [H]:
   704·2^60) with identical printed iteration rounds in both texts, so
-  the theorem is version-stable. The iteration uses his Theorem 21
+  the theorem is version-stable. The iteration uses Hercher's Theorem 21
   and Lemma 22 plus the Simons–de Weger ceiling K < 1.4784·m·δ^m
   (δ = log_2 3) — Simons–de Weger's Main Theorem 3, part (d), stated
   for 91 ≤ m ≤ 515619 with different constants outside that range: a
@@ -66,7 +66,7 @@ preamble, Corollary 29).
 - **Corollary 29** (identical in both versions, verbatim): *"If
   X_0 ≥ 1536·2^60 = 3·2^69 then every nontrivial cycle contains at
   least K > 1.375·10^11 odd numbers."* Its proof is a C++ computation
-  (stated in the proof as five weeks on one machine) refining his
+  (stated in the proof as five weeks on one machine) refining Hercher's
   Lemma-26 case analysis; the code is public on the journal's article
   page. As a certifier the published program is defective — a
   shared-variable race on the holdout count (one-sided-unsound: a
@@ -133,7 +133,7 @@ m-increment" free. The primary source says otherwise:
    log_2 3 (the Lemma-22 interval arguments); 1.375·10^11 is the next
    threshold reachable — Theorem 27 cut the X_0 needed for it from
    3781·2^60 to 2836·2^60, and Corollary 29's computation cut it to
-   1536·2^60 (his Remark 28).
+   1536·2^60 (Hercher's Remark 28).
 2. **m ≥ 92 (Theorem 23) is unconditional on its stated input and
    version-stable**: both preamble floors (695·2^60 and 704·2^60) are
    below 2^71, so the theorem stands a fortiori under H.

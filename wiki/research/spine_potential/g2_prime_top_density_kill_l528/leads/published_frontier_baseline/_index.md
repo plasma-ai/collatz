@@ -60,7 +60,7 @@ touching these objects is read against.
   the least-representative stall law. The one published TRACE of the
   stall phenomenon is Rozier's LBH paper §5, model-flaws remark (ii)
   (min I0(j,q) = min I0(j+1,q) "often equal, and thus, correlated" —
-  observation only, no theorem, no rate); his
+  observation only, no theorem, no rate); Rozier's
   [[../library/rozier_2017_lower_bound_hypothesis/lemma_2_4|Lemma 2.4]]
   (min I0(j,q) = 2^{j−2q} for 2q ≤ j) and
   [[../library/rozier_2017_lower_bound_hypothesis/lemma_6_1|Lemma 6.1]]

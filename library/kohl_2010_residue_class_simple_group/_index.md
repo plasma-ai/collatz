@@ -54,9 +54,9 @@ author's page states no terms (https://stefan-kohl.github.io/); the term is
 unstated.
 
 Kohl's companion paper on lattices in Z^d (J. Group Theory 16 (2013),
-81–86), his
+81–86), Kohl's
 [[kohl_2017_collatz_groups/_index|2017 Collatz paper]], which
-cites this one as its reference [5], and his
+cites this one as its reference [5], and Kohl's
 [[kohl_2007_wildness_residue_class_wise_affine/_index|2007
 Advances in Applied Mathematics paper on wildness]], cited by the
 corpus's tame_wild_dichotomy lead, are separate sources; the 2017 and

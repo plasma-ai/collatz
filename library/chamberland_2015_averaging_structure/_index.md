@@ -27,7 +27,7 @@ updated: 2026-10-07T19:24:25Z
 
 The copy's URL and retrieval date were not recorded. Held as
 [chamberland_2015_averaging_structure.pdf](chamberland_2015_averaging_structure.pdf):
-133,022 bytes. The file is the author's 2014 manuscript from his own site, not
+133,022 bytes. The file is the author's 2014 manuscript from the author's own site, not
 the journal edition, and prints no notice; no publisher page applies, and the
 term is unstated.
 

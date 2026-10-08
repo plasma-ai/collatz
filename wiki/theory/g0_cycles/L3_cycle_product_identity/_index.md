@@ -90,12 +90,12 @@ entry-level form of the mechanism, not the frontier.
 
 **Calibration against the frontier.** The self-derived positive-cycle
 bound (ii), in its approximation form (iii), reproduces the
-shape of Hercher's m-independent bound (his Theorem 27, page 19 of arXiv v3,
+shape of Hercher's m-independent bound (Hercher's Theorem 27, page 19 of arXiv v3,
 2023: delta <
-(K+L)/K < delta + (3/4) * 1/(3 X_0 log 2), with his delta = log_2 3, his
-(K+L)/K our n/k, his X_0 our verification floor): the constant here is
-1/(3 x_min log 2), his is 3/4 of that with x_min replaced by the floor.
-His 25 percent gain comes from a block-structure case analysis, not from a
+(K+L)/K < delta + (3/4) * 1/(3 X_0 log 2), with Hercher's delta = log_2 3, Hercher's
+(K+L)/K our n/k, Hercher's X_0 our verification floor): the constant here is
+1/(3 x_min log 2), Hercher's is 3/4 of that with x_min replaced by the floor.
+Hercher's 25 percent gain comes from a block-structure case analysis, not from a
 different mechanism -- which confirms the derivation and locates exactly
 what combinatorial refinement buys at the m-independent level.
 

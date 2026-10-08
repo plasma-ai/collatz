@@ -275,7 +275,7 @@ cosine curvature), so DS2 works per-window inside DS3's renewal, never
 in one sweep. DS3 = Q_AGG-S, the hard core. Rate honesty: polynomial
 rates (Tao's printed shape) yield a polynomial aggregate law only; the
 `2^{−(2/5)N}` dividend needs the exponential upgrade (open even on the
-printed 3-adic side, his Remark 1.15) or the second-moment bypass
+printed 3-adic side, Tao's Remark 1.15) or the second-moment bypass
 (SM-G on deficit_correlation_closure — mean-square over `ξ` suffices
 for Paley–Zygmund, a strictly weaker demand than the sup-form).
 Printed-machinery verdicts, at exact statements: the

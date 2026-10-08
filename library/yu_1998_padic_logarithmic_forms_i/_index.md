@@ -176,7 +176,7 @@ times such an integral, the analogue of the Cauchy formula. Lemma 2.1
 with derivatives to order M, to the fractional points (l/q) p^θ, l ∈ Z
 and q a prime other than p: under the hypothesis (2.3) on the orders of
 those derivatives, ord_p F((l/q) p^θ) ≥ (M + 1)(2R + 1) θ for all l ∈ Z.
-Lemma 3.1 (page 39) is Masser's, printed with his proof: when a number
+Lemma 3.1 (page 39) is Masser's, printed with Masser's proof: when a number
 field of degree d has generators over Q whose absolute heights H(α) =
 e^{h_0(α)} are at most H, its discriminant is bounded in absolute value
 by d^d H^{2d(d−1)}; it serves the discriminant in the Bombieri–Vaaler

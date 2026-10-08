@@ -84,7 +84,7 @@ problem page, whose standing is derived from the claim pages recorded about
 it]].
 
 Kohl's own computations, tabulated in
-[[../library/kohl_2011_cycle_structure_products_two_class_transpositions/_index|his
+[[../library/kohl_2011_cycle_structure_products_two_class_transpositions/_index|Kohl's
 preprint on the cycle structure of products of two class transpositions
 (2009, revised 2011; held, claims checked, the RCWA computation not
 reproduced)]], say that both answers to (b) and (c) occur among products of

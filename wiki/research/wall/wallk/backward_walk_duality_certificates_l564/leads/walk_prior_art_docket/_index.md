@@ -29,7 +29,7 @@ published record rather than recollection.
 
 **Verdicts, clause by clause.** Across Applegate–Lagarias I and II (Math.
 Comp. 64, 1995), their 3x+1-trees and total-stopping-time papers,
-Krasikov–Lagarias 2003, Rozier's Lower Bound Hypothesis paper and his
+Krasikov–Lagarias 2003, Rozier's Lower Bound Hypothesis paper and Rozier's
 parity-sequences paper (Integers 19 (2019), A8), and both annotated
 Lagarias bibliographies: NO published theorem states or one-step-implies
 clause (2) (threshold-pruning completeness), clause (3) (the stems'
@@ -37,17 +37,17 @@ closed forms), clause (4) (the census certificate), or clause (5) (the
 minima table). Nearest misses, recorded: A–L 2003's prefix-code
 exhaustiveness is a cylinder cover, not threshold pruning; A–L II's
 inequality system is printed as not adaptable to upper bounds; Rozier's
-LBH ([[../library/rozier_2017_lower_bound_hypothesis/hypothesis_2_3|his
+LBH ([[../library/rozier_2017_lower_bound_hypothesis/hypothesis_2_3|Rozier's
 Hypothesis 2.3]], carded as a conjecture with its statement checked
 against the journal print) is the minima-law SHAPE at the prime 2 (the
-growth-law route beside this lead consumes it as ansatz), and his I_0(2q,q) /
+growth-law route beside this lead consumes it as ansatz), and Rozier's I_0(2q,q) /
 [[../library/rozier_2017_lower_bound_hypothesis/lemma_6_1|Lemma 6.1]]
 results (statement checked against the print, proof not verified) are
 the same species at the other prime. Beside the LBH shape, Rozier's
 §5 model-flaws remark (ii) is the one published TRACE of the
 least-representative stall phenomenon — "The values min I_0(j, q) and
 min I_0(j + 1, q) are often equal, and thus, correlated. For example,
-min I_0(50, 30) = min I_0(51, 30) = 103" — an observation on his random
+min I_0(50, 30) = min I_0(51, 30) = 103" — an observation on Rozier's random
 model, no theorem, no rate, no sub-automaton restriction (source
 status: page 20 of the journal print, held with the open arXiv v4 and
 read clause by clause on

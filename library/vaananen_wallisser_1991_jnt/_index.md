@@ -178,7 +178,7 @@ states no exponent, and the print does. The ramp lead's further remarks
 are of two kinds. Those checked here: the constant is per γ_j (the
 print's C depends on γ_1, …, γ_D); the print cites Stihl's Hilfssatz 4
 (page 229, for the integrality of r^{v(l−v)} times a q-binomial) as well
-as his Satz 4 (page 227, for the Padé polynomials); the denominator
+as Stihl's Satz 4 (page 227, for the Padé polynomials); the denominator
 factor 3^{d_0((D+1)l+λ−1)} the lead names is the (b_1)^{(D+1)l+λ−1}
 factor of the print's Ω_{l,λ} (page 229) when γ_1 has denominator
 3^{d_0}; and Γ(2) = (5 − √17)/4 is the print's Γ(D) at D = 2. Those not

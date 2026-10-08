@@ -38,12 +38,12 @@ certificate and clause (5)'s 52-row table:
       >= tau^(-C') (3/2)^tau    for some C' >= 0 and all tau >= 2.
 
 This is the exact 3-adic mirror of Rozier's published Lower Bound
-Hypothesis (his
+Hypothesis (Rozier's
 [[../library/rozier_2017_lower_bound_hypothesis/hypothesis_2_3|Hypothesis 2.3]],
 at the prime 2; carded as a conjecture, statement checked against the
 journal print) under the dictionary
 {surviving classes mod 3^tau on the binary alphabet, count 2^tau by
-clause (1), average gap 3^tau/2^tau = (3/2)^tau} <-> {his classes mod 2^j
+clause (1), average gap 3^tau/2^tau = (3/2)^tau} <-> {Rozier's classes mod 2^j
 at fixed ones-count, average gap 2^((1-H(r))j)} — minima at the average
 gap within polynomial corrections. The minima-law SHAPE is thereby
 published territory (citation obligation: Rozier's LBH paper), while the
@@ -72,13 +72,13 @@ lead now has a single-threshold floor, and handing the
 lead an exponential-in-tau floor generator in place of a constant one.
 
 **Why the published proof does not transfer (what the bridge needs).**
-Rozier's proved fragment (his
+Rozier's proved fragment (Rozier's
 [[../library/rozier_2017_lower_bound_hypothesis/theorem_2_6|Thm 2.6]], stated
 for distinct-term windows with ones-ratio at most log_3 2; statement
 checked against the print, proof not verified) controls the harmonic
 product along the walk exactly as the mirror telescope would here (the
 carry telescope of the mirror package's slack identity supplies the
-3-adic half), but his deterministic drift term has no analog the class
+3-adic half), but Rozier's deterministic drift term has no analog the class
 membership controls: here 3^tau 2^(-A) ranges over [(3/4)^tau,
 (3/2)^tau] on the binary alphabet and is small precisely at the minima
 (the tabulated subcritical exceptions at tau = 39..43 are exactly the
@@ -110,7 +110,7 @@ difficulty of its simplest stratum.
    state variable is the normalized excess — the binary/low-excess
    corner is exactly this chapter's stratum) against the 52-row minima
    table: a falsifiable predicted curve even unbridged; the uniformity
-   leg files heuristic-until-bridged, exactly as Wirsching files his
+   leg files heuristic-until-bridged, exactly as Wirsching's book files its
    conjectures.
 
 **Leg-1 record (integer-exact, finite; lead language).** The census was

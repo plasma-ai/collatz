@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T23:25:17Z
+updated: 2026-10-08T03:46:23Z
 ---
 
 # research/g2_divergence/c1
@@ -68,7 +68,7 @@ the rotation's exactness by carrying the 3-adic phase tower (one level
 up per odd step) and the fractional log2-phase as coordinates rather
 than bounding them, with a substitution-presentation recipe consuming
 the child-chain law. The lead reads Wirsching's predecessor-density
-program as a worked instance of that design, with his Conjectures 1-3
+program as a worked instance of that design, with its Conjectures 1-3
 as the published form of the self-propagation question; unverified
 context.
 

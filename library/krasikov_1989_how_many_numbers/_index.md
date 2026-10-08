@@ -143,7 +143,7 @@ size floor]]; no claim card consumes this paper.
 [[wirsching_1996_predecessor_sets_combinatorial_structure/_index|The
 Wirsching (1996) card]] transcribes Wirsching's page-276 remark that for
 a ≡ 0 (mod 3) the predecessor set is {2^n a}, which Wirsching calls exactly
-Lemma 2 of his reference [4], this paper. The print agrees: Lemma 2 states
+Lemma 2 of Wirsching's reference [4], this paper. The print agrees: Lemma 2 states
 that G(v) is a chain for v ≡ 0 (mod 3), the line before it identifies the
 chain as the doubling orbit, and both papers use the same shortcut map;
 the set form is Wirsching's rendering of a lemma stated about the graph.

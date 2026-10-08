@@ -6,7 +6,7 @@ desc: |
   (sign-blind) crossed product with a crossed product over R -- the
   one known functor moving solenoid-grade data to archimedean-grade
   data. Open question: does it transport the orbit partition, whose
-  class spans Mori's Lemma 4.2.2 shows are reducing subspaces of his
+  class spans are, by Mori's Lemma 4.2.2, reducing subspaces of the
   concrete representation? P_+ sits outside the C*-diagonal, so
   transport of the pair (rep, P_+) is the entire content.
 tags: []
@@ -42,7 +42,7 @@ solenoid-grade data to archimedean-grade data. The open question
 this lead records: does that bimodule transport the ORBIT PARTITION
 -- whose class spans Mori's Lemma 4.2.2 (see
 [[research/wall/foundations/no_affine_linearization_l66/leads/mori_reducing_subspaces/_index|mori_reducing_subspaces]])
-shows are reducing subspaces of his concrete representation, read
+shows are reducing subspaces of Mori's concrete representation, read
 here as that representation's reducing-subspace lattice -- from the
 blind side to the archimedean side? Lemma
 4.2.2 is transcribed at

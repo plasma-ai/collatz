@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-08T03:46:23Z
 ---
 
 # research/wall/foundations/no_affine_linearization_l66/leads
@@ -24,7 +24,7 @@ explicit imprimitivity bimodule exchanging a finite-adele
 (sign-blind) crossed product with a crossed product over R -- the
 one known functor moving solenoid-grade data to archimedean-grade
 data. Open question: does it transport the orbit partition, whose
-class spans Mori's Lemma 4.2.2 shows are reducing subspaces of his
+class spans are, by Mori's Lemma 4.2.2, reducing subspaces of the
 concrete representation? P_+ sits outside the C*-diagonal, so
 transport of the pair (rep, P_+) is the entire content.
 

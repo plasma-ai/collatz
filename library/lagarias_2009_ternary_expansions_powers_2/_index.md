@@ -35,7 +35,7 @@ The inspected version is retained unchanged. Held as
 ## Digest and reading status
 
 Lagarias studies how often doubling produces a ternary expansion without the
-digit 2. He separates the truncated real sequence from multiplication by 2 on
+digit 2. Lagarias separates the truncated real sequence from multiplication by 2 on
 the 3-adic integers. This separation matters: taking an integer part removes
 digits, whereas a 3-adic condition constrains every digit in an infinite
 expansion. The common starting value 1 recovers the ordinary powers of 2,

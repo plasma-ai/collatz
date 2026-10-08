@@ -113,10 +113,10 @@ and — the one printed floor strictly inside the supercritical regime —
 the one-even-letter closed form
 `min I_0(j, j−1) ≥ 2^{j/(1+log₂3)} − 2`
 ([[../library/rozier_2017_lower_bound_hypothesis/lemma_6_1|Lemma 6.1]], by
-inverse powers of 2 mod `3^k`); his Lower Bound Hypothesis
+inverse powers of 2 mod `3^k`); Rozier's Lower Bound Hypothesis
 ([[../library/rozier_2017_lower_bound_hypothesis/hypothesis_2_3|Hypothesis 2.3]];
 all ratios, polynomial correction) sits strictly above the whole
-sandwich (LBH ⟹ full Collatz via his
+sandwich (LBH ⟹ full Collatz via Rozier's
 [[../library/rozier_2017_lower_bound_hypothesis/lemma_3_1|Lemma 3.1]], whose
 selection consumes the tail and the bitlength lawfully). The printed
 floors (Theorem 2.6's (12) and (14), Lemmas 2.4 and 6.1), LBH and

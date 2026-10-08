@@ -39,12 +39,12 @@ enumeration); the v1 PDF remains downloadable and was read whole.
 ## Verdicts against the reduction as filed
 
 - **Chang**: elementary-finite results on a binarized burst/gap parse of
-  the Syracuse orbit. Dictionary: his gap-run length is the deep
-  anchor's depth minus one (his Lemma 4.1 is the run law read at mod 8);
-  his parse retains the depth stream but DISCARDS the even-gap
-  magnitudes and mantissas, so the clearance is not a function of his
+  the Syracuse orbit. Dictionary: Chang's gap-run length is the deep
+  anchor's depth minus one (Chang's Lemma 4.1 is the run law read at mod 8);
+  Chang's parse retains the depth stream but DISCARDS the even-gap
+  magnitudes and mantissas, so the clearance is not a function of Chang's
   run statistics. No future-conditioned record, no potential with a
-  carry/reset recursion, no horn partition. His Map Balance Theorem
+  carry/reset recursion, no horn partition. Chang's Map Balance Theorem
   (per-residue balance to within 1 at every modulus 2^K) is an
   independent, outside confirmation of this area's marginal wall: "all
   residual bias is orbit-level, not map-level." ORTHOGONAL; no priority
@@ -67,7 +67,7 @@ enumeration); the v1 PDF remains downloadable and was read whole.
   Rhin-based corollaries, re-denominated through `Q = 3D − 2τ`); the
   repulsion instrument's adjacency to the killed lane (ii) is flagged.
 - Load-bearing citations surfaced: Chang's companion arXiv 2603.11066
-  (carries his entire reduction frame — transfer operators, ensemble
+  (carries Chang's entire reduction frame — transfer operators, ensemble
   laws, bit-growth; a hypothesis-display question about its Lemma 10.33
   as quoted is logged: the printed lower bound appears to need an
   undisplayed valuation cap); Rozier–Terracol arXiv 2502.00948 (v5, May

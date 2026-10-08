@@ -191,7 +191,7 @@ h of (32), as L699 says, and no p-adic statement appears on the twelve pages.
 Neklyudov index-twin audit lead]] records that the 1994 half of a
 co-attribution to Berg–Meinardus (1994/95) of Neklyudov's Hardy-space operator
 and index bound on the number of cycles fails, and that Neklyudov credits the
-paper with the adjoint F = T^* of his Definition 4.1, not with the bound; its
+paper with the adjoint F = T^* of Neklyudov's Definition 4.1, not with the bound; its
 desc, mirrored on the L269 research collection and its leads shelf and in the
 research leads register, calls Neklyudov's bound "built on a Berg-Meinardus
 operator", and the L66 atom_count_reference lead names the audit the

@@ -115,7 +115,7 @@ carried in the card's novelty block.
 ## What would sharpen this
 
 Line-by-line cycle-freeness verification of Hercher's averaged
-reciprocal-sum lemmas before any transport of his growth control to
+reciprocal-sum lemmas before any transport of Hercher's growth control to
 consecutive-anchor stretches; the instrument-constants comparison (the
 lineage's printed two/three-log floors against the import row's chosen
 instrument) at mint time; and the small-coefficient

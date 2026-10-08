@@ -36,7 +36,7 @@ unstated.
 
 Yann Bugeaud, Pietro Corvaja, and Umberto Zannier, *An upper bound for the
 G.C.D. of a^n - 1 and b^n - 1*, Math. Z. 243 (2003) 79-84 (author copy from
-Bugeaud's Strasbourg page, converted from his posted PostScript; 4 pp.). Proves
+Bugeaud's Strasbourg page, converted from the PostScript posted there; 4 pp.). Proves
 gcd(a^n - 1, b^n - 1) < exp(epsilon n) for multiplicatively independent
 integers a, b >= 2, every epsilon > 0 and all sufficiently large n, by the
 Schmidt subspace theorem — ineffective but of exactly the shape the corpus

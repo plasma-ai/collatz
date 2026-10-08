@@ -406,7 +406,7 @@ range.
 The inspected primary HTML defines the same strict-prefix weight count
 for positive weights; the empty-word convention differs. Comparison with
 Hikawa's exact v2.1 PDF pages remains necessary before presenting the weight
-theorem as a fully source-matched resolution of his conjecture. Precise claim cards need
+theorem as a fully source-matched resolution of Hikawa's conjecture. Precise claim cards need
 coordinated IDs. Independent scrutiny and formalization have not been
 performed. The arithmetic argument bounds exceptional counts and does not
 exclude an individual positive integer exceptional orbit.

@@ -138,8 +138,8 @@ mutations fired. These instance runs are not retained in this page's
 - **The exponential-height branch of the stratum kill re-derives a
   published theorem at exact strength**: Dubickas 2009 ("Powers of a
   rational number modulo 1 cannot lie in a small interval", Glasgow
-  Math. J. 51, 243–252), Theorem 5 — same map (his U is the shortcut
-  T), same constant (`κ = 1/(log₂3 − 1)`; his 1.70951129… truncates
+  Math. J. 51, 243–252), Theorem 5 — same map (Dubickas's U is the shortcut
+  T), same constant (`κ = 1/(log₂3 − 1)`; Dubickas's 1.70951129… truncates
   it), same four proof steps. The kill AS FILED here remains an
   extension of the published floor, with the deltas named: the
   tape-side transfer to `ν(w)` (steps (1)–(2) above — the genuinely

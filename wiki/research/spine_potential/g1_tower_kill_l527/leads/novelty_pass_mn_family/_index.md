@@ -81,7 +81,7 @@ bare-uncountability readings of the family kill are NOT novel, and the
 - **(e) the assembled dichotomy — NOVEL as stated, PARTIAL in spirit.**
   No source states an exclusion boundary on Collatz words indexed by
   subword entropy with height ruled out as the index. Dubickas contains
-  both poles and prints the transcendence-field analogy himself.
+  both poles and prints the transcendence-field analogy.
 
 ## Candidate novelty statement
 

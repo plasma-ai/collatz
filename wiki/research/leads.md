@@ -1689,10 +1689,10 @@ its shelf folder is
 - [[research/g2_divergence/c1/odd_children_rotation_l14/leads/wirsching_predecessor_density/_index|wirsching_predecessor_density]]:
   Open lead: Wirsching's published predecessor-density program is a worked
   instance of the phase-tower door's design: e_l(k,a) descends to N_0 x Z_3 (the
-  3-adic phase an honest coordinate), his g_l obey an exact one-generation
-  substitution whose additive term is the inverse map's -1, e_l = p_l * g_l, and
-  DCDS 2003 Thm 1 needs one liminf bound sampled along the corpus's
-  1/L3-critical line.
+  3-adic phase an honest coordinate), Wirsching's g_l obey an exact
+  one-generation substitution whose additive term is the inverse map's -1, e_l =
+  p_l * g_l, and DCDS 2003 Thm 1 needs one liminf bound sampled along the
+  corpus's 1/L3-critical line.
 
 ### carry_four_gap_reduction_l417
 

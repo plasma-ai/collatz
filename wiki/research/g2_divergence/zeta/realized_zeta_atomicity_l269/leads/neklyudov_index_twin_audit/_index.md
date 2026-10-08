@@ -44,7 +44,7 @@ Hardy space, no composition or transfer operator, no Fredholm index
 and no bound on the number of cycles -- its only operator is the
 cube-root mean H_3 of its page 6, and its results are the
 generating-function and functional-equation reformulations; Neklyudov
-credits it with the adjoint F = T^* of his Definition 4.1 (page 6),
+credits it with the adjoint F = T^* of Neklyudov's Definition 4.1 (page 6),
 whose fixed-point equation is its (29), not with the bound. The 1995
 paper is not held, so that half of the attribution is unchecked.
 Cycle-count finiteness is open, so the published claim is

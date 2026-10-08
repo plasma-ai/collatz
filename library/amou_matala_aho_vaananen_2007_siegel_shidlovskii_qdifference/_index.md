@@ -32,7 +32,7 @@ theory for q-difference equations*, Acta Arithmetica **127** (2007), no. 4,
 309–335. DOI [10.4064/aa127-4-2](https://doi.org/10.4064/aa127-4-2). The
 first page prints the running head "ACTA ARITHMETICA 127.4 (2007)", the
 authors' affiliations (Kiryu, Oulu and Oulu) and a dedication to Yasuo Morita
-for his 60th birthday. The held file is the publisher's PDF, from
+for Morita's 60th birthday. The held file is the publisher's PDF, from
 `https://www.impan.pl/shop/en/publication/transaction/download/product/83675`,
 which the publisher's article page offers as an open-access download under
 a CC-BY license: 27 PDF pages carrying the printed pages 309–335, with a

@@ -104,7 +104,7 @@ S-units ε_i; ν_S is invariant under S-equivalence. Evertse's bound
 bound polynomial in s exists, since the Erdős–Stewart–Tijdeman paper, held on
 [[erdos_stewart_tijdeman_1988_many_solutions/_index|its own card]],
 gives for K = Q sets S of arbitrarily large cardinality with
-ν_S(1, 1, 1) > exp(C(s/log s)^{1/2}); Győry's bound s + 3t under his
+ν_S(1, 1, 1) > exp(C(s/log s)^{1/2}); Győry's bound s + 3t under Győry's
 condition (3) is recalled as well.
 [[evertse_gyory_stewart_tijdeman_1988_s_unit_equations/theorem_1|Theorem 1]]
 (page 462): there is a finite set 𝒜 of triples in (K*)³ such that every

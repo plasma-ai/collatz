@@ -102,7 +102,7 @@ mechanism Wegner generalizes.
 
 **What would upgrade it.** Pin Wegner's distribution relation at
 quantifier grade against the door's pin mandate -- which
-frequencies, which decay rate, uniformity in the rotation. If his
+frequencies, which decay rate, uniformity in the rotation. If Wegner's
 relation is distribution-level only, derive the decay transfer it
 implies for integer beta and file that derivation on the door as its
 beta clause at integer beta. Either way, repeat the [GAP-J2b] search

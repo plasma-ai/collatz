@@ -64,7 +64,7 @@ standing -- an attribution no chain page records.
 evaluator writes every shape-(n, k) word's rho as
 sum_t M_t 2^{u_t} = sum_t 3^{k-1-t} 2^{p_t + u_t} over the strictly
 increasing shifted positions of a valid displacement]]; the same
-reindexing puts a rung's numerators in Lagarias's form at his upper
+reindexing puts a rung's numerators in Lagarias's form at the paper's upper
 index one below the rung's odd count, so Cor. 2.1a is published
 across-word injectivity of the evaluator at a fixed rung: distinct
 valid displacements have distinct rho, and the achievable rho-set
