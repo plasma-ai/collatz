@@ -23,6 +23,11 @@ repository root with their documented commands.
   moved file is compared with its old text, and with an unreadable side, a
   construct the stripper does not follow or a move under `lean/` counted as code
   changed. Exit 0 when every changed file is comment-only.
+- `rename_status_values.py` renames the problem standing values in the
+  frontmatter of problem pages and claim pages, a problem's derived `status`
+  `accepted` to `solved` and the claim value `solved` to `answered`; it touches
+  no prose, writes nothing unless every page reads back, and supports
+  `--dry-run`.
 
 The shared importable API and the gate live in `tools/`, not here. Use the root
 Python project and its repository-local environment:

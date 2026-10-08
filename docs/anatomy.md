@@ -472,27 +472,28 @@ that exists, `formalized` when a landed Lean proof checks the statement and
 `reviewed` only for an outside reviewer; without either it stays `claimed`.
 
 A problem page carries `status`, `claim` and `tags`. `status` is derived from
-the claim pages: `accepted` when an accepted claim of scope `full` settles the
+the claim pages: `solved` when an accepted claim of scope `full` settles the
 problem, `claimed` when a pending full claim would settle it, else `open`.
 `claim` names what the settling or pending full claims assert: `none`, `proved`,
-`disproved`, `solved`, `not_provable`, `not_disprovable`, `independent`, or
-`contested` when pending full claims disagree. A problem with several parts may
-list them as `parts`, short labels; a partial claim then names the parts it
-settles under `settles`, labels from that list. Such a problem is also
-`accepted` when accepted claims settle every part and `claimed` when accepted
+`disproved`, `answered` (an answer that is neither a proof nor a disproof, such
+as a value the question asks for), `not_provable`, `not_disprovable`,
+`independent`, or `contested` when pending full claims disagree. A problem with
+several parts may list them as `parts`, short labels; a partial claim then names
+the parts it settles under `settles`, labels from that list. Such a problem is
+also `solved` when accepted claims settle every part and `claimed` when accepted
 and pending claims together settle every part, its `claim` the settling claims'
-common value or `solved` when they differ across parts; a part counts as settled
-only by claims that answer it, never by a reduction to a finite check, and
-claims that answer one part differently disagree. A result that the statement is
-not provable, or that it is not disprovable, is one-sided: its claim page
-carries `not_provable` or `not_disprovable` with scope `partial`, and on its own
-it leaves the problem, or the part it names, open; one of each, accepted,
-settles the problem or that part as `independent`, and with one of them pending
-it is `claimed`. `tags` lists the problem's tag strings exactly as its catalog
-states them; the repository-specific section names the catalog or the closed
-vocabulary. The problem page never carries a hand-set standing: a problem
-without a claim page keeps a provisional standing, which the schema check counts
-as transition debt and, in its settled mode, fails.
+common value or `answered` when they differ across parts; a part counts as
+settled only by claims that answer it, never by a reduction to a finite check,
+and claims that answer one part differently disagree. A result that the
+statement is not provable, or that it is not disprovable, is one-sided: its
+claim page carries `not_provable` or `not_disprovable` with scope `partial`, and
+on its own it leaves the problem, or the part it names, open; one of each,
+accepted, settles the problem or that part as `independent`, and with one of
+them pending it is `claimed`. `tags` lists the problem's tag strings exactly as
+its catalog states them; the repository-specific section names the catalog or
+the closed vocabulary. The problem page never carries a hand-set standing: a
+problem without a claim page keeps a provisional standing, which the schema
+check counts as transition debt and, in its settled mode, fails.
 
 A claim page carries `authors`, `status` (`claimed`, `accepted`, `rejected` or
 `withdrawn`), `claim` (the problem values without `none`, plus `decidable`, a
@@ -521,14 +522,14 @@ commit where one exists. The body says what a partial claim settles under
 **Covers.**, what the claim rests on under **Depends on.** (wikilinks to wiki
 pages, or to library result pages, which the check reports with their read
 status and never counts toward the standing; an accepted claim depends on no
-unaccepted wiki page), and states unproven hypotheses in prose. Claims are
-scoped and valued against the statement the problem page shows, the corrected or
-precise Statement where there is one: a theorem of the whole statement is
-`full`, one on a narrower range is `partial`, and the claim value follows the
-statement's polarity. A result that answers only the site's literal wording
-keeps its claim page with `status` `rejected` and the reason "answers the site's
-wording, not the corrected statement". That a problem is falsifiable or
-verifiable is a body note on an open problem, not a claim.
+unaccepted wiki page, a `solved` problem page counting as accepted), and states
+unproven hypotheses in prose. Claims are scoped and valued against the statement
+the problem page shows, the corrected or precise Statement where there is one: a
+theorem of the whole statement is `full`, one on a narrower range is `partial`,
+and the claim value follows the statement's polarity. A result that answers only
+the site's literal wording keeps its claim page with `status` `rejected` and the
+reason "answers the site's wording, not the corrected statement". That a problem
+is falsifiable or verifiable is a body note on an open problem, not a claim.
 
 Acceptance lives on the claim page: a claim moves from `claimed` to `accepted`
 only with the evidence it lists, and the problem's `status` and `claim` follow

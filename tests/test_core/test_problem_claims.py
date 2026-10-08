@@ -67,7 +67,7 @@ def open_tag_vocabulary(monkeypatch: pytest.MonkeyPatch) -> None:
 def _problem(
     root: pathlib.Path,
     folder: str = 'alpha/p1',
-    status: str = 'accepted',
+    status: str = 'solved',
     claim: str = 'proved',
     tags: str = '[alpha, beta]',
     extra: tuple[str, ...] = (),
@@ -263,10 +263,10 @@ def test_each_schema_defect_is_one_finding(
 @pytest.mark.parametrize(
     ('claims', 'expected', 'disagreement'),
     [
-        ([('accepted', 'proved', 'full')], ('accepted', 'proved'), None),
+        ([('accepted', 'proved', 'full')], ('solved', 'proved'), None),
         (
             [('accepted', 'proved', 'full'), ('accepted', 'disproved', 'full')],
-            ('accepted', 'disproved'),
+            ('solved', 'disproved'),
             'disagree',
         ),
         (
@@ -342,15 +342,15 @@ def _partial(status: str, claim: str, *settles: str) -> dict[str, object]:
                 _partial('accepted', 'proved', 'lower'),
                 _partial('accepted', 'proved', 'upper'),
             ],
-            ('accepted', 'proved'),
+            ('solved', 'proved'),
         ),
-        # the settling claims differ, so the problem is solved
+        # the settling claims differ, so the claim is answered
         (
             [
                 _partial('accepted', 'proved', 'lower'),
                 _partial('accepted', 'disproved', 'upper'),
             ],
-            ('accepted', 'solved'),
+            ('solved', 'answered'),
         ),
         # one part still rests on a pending claim
         (
@@ -393,7 +393,7 @@ def _partial(status: str, claim: str, *settles: str) -> dict[str, object]:
                 {'status': 'accepted', 'claim': 'disproved', 'scope': 'full'},
                 _partial('claimed', 'proved', 'lower', 'upper'),
             ],
-            ('accepted', 'disproved'),
+            ('solved', 'disproved'),
         ),
     ],
     ids=[
@@ -426,7 +426,7 @@ def test_named_parts_settle_the_problem_together(
                 _partial('accepted', 'not_disprovable'),
             ],
             (),
-            ('accepted', 'independent'),
+            ('solved', 'independent'),
         ),
         # with one of them pending, the problem is claimed
         (
@@ -445,7 +445,7 @@ def test_named_parts_settle_the_problem_together(
                 _partial('accepted', 'proved', 'upper'),
             ],
             ('lower', 'upper'),
-            ('accepted', 'solved'),
+            ('solved', 'answered'),
         ),
         # a part with one side alone stays open, and so does the problem
         (
@@ -457,6 +457,16 @@ def test_named_parts_settle_the_problem_together(
             ('lower', 'upper'),
             ('open', 'none'),
         ),
+        # a one-sided result beside an independence result on the same part agrees with it
+        (
+            [
+                _partial('accepted', 'independent', 'lower'),
+                _partial('accepted', 'not_provable', 'lower'),
+                _partial('accepted', 'proved', 'upper'),
+            ],
+            ('lower', 'upper'),
+            ('solved', 'answered'),
+        ),
     ],
     ids=[
         'one_side',
@@ -464,6 +474,7 @@ def test_named_parts_settle_the_problem_together(
         'one_side_pending',
         'part_independent',
         'part_one_side',
+        'one_side_beside_independent',
     ],
 )
 def test_one_sided_results_settle_only_as_a_pair(
@@ -481,7 +492,7 @@ def test_accepted_claims_differing_on_one_part_disagree() -> None:
         _partial('accepted', 'proved', 'upper'),
     ]
     assert derive(claims, ('lower', 'upper')) == (
-        ('accepted', 'solved'),
+        ('solved', 'answered'),
         "accepted claims settling part 'lower' disagree: disproved, proved",
     )
 
@@ -492,7 +503,7 @@ def test_parts_and_settles_are_checked(tmp_path: pathlib.Path) -> None:
     _problem(
         tmp_path,
         'alpha/p1',
-        status='accepted',
+        status='solved',
         claim='proved',
         extra=('parts: [lower, upper]',),
     )
@@ -557,14 +568,14 @@ def test_a_provisional_standing_without_claims_is_debt_until_settled(
     tmp_path: pathlib.Path,
 ) -> None:
     """A claimless problem keeps its provisional values, counted as debt; settled mode fails it."""
-    _problem(tmp_path, 'alpha/p1', status='accepted', claim='proved')
+    _problem(tmp_path, 'alpha/p1', status='solved', claim='proved')
     _problem(tmp_path, 'alpha/p2', status='open', claim='none')
     findings, notes = lint_problem_claims(tmp_path)
     assert findings == []
     assert '1 provisional standing(s) without a claim page' in notes[0]
     findings, _ = lint_problem_claims(tmp_path, settled=True)
     assert findings == [
-        "wiki/problems/alpha/p1/_index.md: provisional 'accepted'/'proved' with no claim page"
+        "wiki/problems/alpha/p1/_index.md: provisional 'solved'/'proved' with no claim page"
     ]
 
 
@@ -608,9 +619,10 @@ def test_an_empty_authors_list_records_an_unknown_name(tmp_path: pathlib.Path) -
 
 
 def test_an_accepted_claim_rests_only_on_accepted_pages(tmp_path: pathlib.Path) -> None:
-    """An accepted claim may depend on accepted claims and proved cards, not on pending ones."""
-    _problem(tmp_path, 'alpha/p1', status='accepted', claim='proved')
+    """An accepted claim may depend on accepted claims, solved problems and proved cards, not on pending ones."""
+    _problem(tmp_path, 'alpha/p1', status='solved', claim='proved')
     _problem(tmp_path, 'alpha/p2', status='claimed', claim='proved')
+    _problem(tmp_path, 'alpha/p3', status='solved', claim='proved')
     _claim(
         tmp_path,
         '2026_01_01_other.md',
@@ -631,7 +643,8 @@ def test_an_accepted_claim_rests_only_on_accepted_pages(tmp_path: pathlib.Path) 
     body = _replace(
         _BODY,
         '**Depends on.**',
-        '**Depends on.** [[theory/alpha/L1_card/_index|L1]], [[research/note|a note]] and',
+        '**Depends on.** [[theory/alpha/L1_card/_index|L1]], [[research/note|a note]],',
+        '[[problems/alpha/p3/_index|a solved problem]] and',
         '[[problems/alpha/p2/claims/2026_01_01_other|the pending claim]].',
     )
     _claim(tmp_path, body=body)
@@ -646,7 +659,7 @@ def test_a_dependence_on_a_library_result_page_is_noted_with_its_read_status(
     tmp_path: pathlib.Path,
 ) -> None:
     """A result page's read status is a note beside the entry and never enters the derivation."""
-    _problem(tmp_path, 'alpha/p1', status='accepted', claim='proved')
+    _problem(tmp_path, 'alpha/p1', status='solved', claim='proved')
     write_page(
         tmp_path / 'library/first/_index.md', '---', 'name: first', '---', '', '***'
     )
@@ -720,7 +733,7 @@ def test_write_derived_sets_the_two_standing_lines_only(tmp_path: pathlib.Path) 
     before = page.read_text(encoding='utf-8')
     assert write_derived(tmp_path) == ['wiki/problems/alpha/p1/_index.md']
     after = page.read_text(encoding='utf-8')
-    assert after == before.replace('status: open', 'status: accepted').replace(
+    assert after == before.replace('status: open', 'status: solved').replace(
         'claim: none', 'claim: proved'
     )
     assert write_derived(tmp_path) == []

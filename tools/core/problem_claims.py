@@ -3,7 +3,7 @@
 A problem is a folder under the mathematics wiki's ``problems/`` tree whose
 ``_index.md`` carries a ``status``; its claims are the pages of its ``claims/``
 folder, one per claimant's result. The problem's ``status`` and ``claim`` are
-derived from the claims: accepted when an accepted full claim settles it,
+derived from the claims: solved when an accepted full claim settles it,
 claimed when a pending full claim would, else open; a problem that lists its
 ``parts`` is also settled part by part. This module is shared by
 the sibling repositories and knows nothing repository-specific: no problem
@@ -33,13 +33,13 @@ __all__ = [
 ]
 
 #: a problem's standing, derived from its claims
-PROBLEM_STATUSES = ('open', 'claimed', 'accepted')
+PROBLEM_STATUSES = ('open', 'claimed', 'solved')
 #: what the settling or pending full claims assert about the problem
 PROBLEM_CLAIMS = (
     'none',
     'proved',
     'disproved',
-    'solved',
+    'answered',
     'not_provable',
     'not_disprovable',
     'independent',
@@ -47,12 +47,13 @@ PROBLEM_CLAIMS = (
 )
 #: a claim page's standing
 CLAIM_STATUSES = ('claimed', 'accepted', 'rejected', 'withdrawn')
-#: what a claim asserts; ``decidable`` is a reduction to a finite check and
-#: therefore always partial
+#: what a claim asserts; ``answered`` is an answer that is neither a proof nor
+#: a disproof, and ``decidable`` is a reduction to a finite check and therefore
+#: always partial
 CLAIM_VALUES = (
     'proved',
     'disproved',
-    'solved',
+    'answered',
     'decidable',
     'not_provable',
     'not_disprovable',
@@ -203,7 +204,7 @@ def derive(
     that lists its ``parts`` is also settled when accepted partial claims name
     every part under ``settles``, and claimed when accepted and pending partial
     claims together name every part; its claim is then the settling claims'
-    common value, or ``solved`` when they differ across parts; accepted claims
+    common value, or ``answered`` when they differ across parts; accepted claims
     that differ on one part are a disagreement, pending ones make the claim
     ``contested``. Otherwise pending full claims make it claimed, ``contested``
     when they disagree. Rejected, withdrawn and conditional claims derive
@@ -222,10 +223,10 @@ def derive(
     )
     if settling:
         if len(settling) > 1:
-            return ('accepted', settling[0]), (
+            return ('solved', settling[0]), (
                 'accepted full claims disagree: ' + ', '.join(settling)
             )
-        return ('accepted', settling[0]), None
+        return ('solved', settling[0]), None
     # the parts each accepted or pending partial claim settles, by status
     settled: dict[str, dict[str, set[str]]] = {'accepted': {}, 'claimed': {}}
     for c in claims:
@@ -261,17 +262,17 @@ def derive(
         ):
             whole[c['status']].add(c['claim'])
     if whole['accepted'] >= ONE_SIDED:
-        return ('accepted', 'independent'), None
+        return ('solved', 'independent'), None
     if parts and all(part in accepted for part in parts):
         values = sorted(set().union(*(accepted[part] for part in parts)))
-        claim = values[0] if len(values) == 1 else 'solved'
+        claim = values[0] if len(values) == 1 else 'answered'
         split = [part for part in parts if len(accepted[part]) > 1]
         if split:
-            return ('accepted', claim), 'accepted claims settling part ' + ', '.join(
+            return ('solved', claim), 'accepted claims settling part ' + ', '.join(
                 f'{part!r} disagree: {", ".join(sorted(accepted[part]))}'
                 for part in split
             )
-        return ('accepted', claim), None
+        return ('solved', claim), None
     pending = sorted(
         {
             c['claim']
@@ -286,15 +287,21 @@ def derive(
         if any(len(values) > 1 for values in by_part):
             return ('claimed', 'contested'), None
         values = sorted(set().union(*by_part))
-        return ('claimed', values[0] if len(values) == 1 else 'solved'), None
+        return ('claimed', values[0] if len(values) == 1 else 'answered'), None
     if whole['accepted'] | whole['claimed'] >= ONE_SIDED:
         return ('claimed', 'independent'), None
     return ('open', 'none'), None
 
 
 def _independent(values: set[str]) -> set[str]:
-    """Return ``values`` with a not-provable and a not-disprovable result read as independence."""
-    if values >= ONE_SIDED and values <= ONE_SIDED | {'independent'}:
+    """Return ``values`` with both sides of an independence result read as independence.
+
+    A not-provable and a not-disprovable result together are independence, and a
+    one-sided result beside an independence result says nothing more than it.
+    """
+    if values <= ONE_SIDED | {'independent'} and (
+        values >= ONE_SIDED or 'independent' in values
+    ):
         return {'independent'}
     return values
 
@@ -597,7 +604,8 @@ def _claim_issues(
             standing = _metadata(path).get('status')
         except ValueError:
             standing = None
-        if standing is not None and standing not in ('accepted', 'proved'):
+        # an accepted claim page, a solved problem page or a proved claim card
+        if standing is not None and standing not in ('accepted', 'solved', 'proved'):
             issues.append(
                 f'an accepted claim depends on {target!r}, whose status is {standing!r}'
             )
