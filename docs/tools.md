@@ -286,18 +286,24 @@ terms against the third-party files they hold and the holding policy;
   and non-ignored untracked files. The library's own `_index.md` is never one,
   nor is any index at another depth. A repository without `library/` is a note,
   not an error.
-- **Held files.** The files directly in the card folder whose names end in
-  `.pdf`, `.ps.gz`, `.html.gz` or `.tar.gz` are the third-party files the card
-  holds, each carrying a term. Files ending `.json` or `.json.gz` are the
-  corpus's own records and carry none; markdown pages and files inside
-  dot-folders (`.arxiv/`, `.convert/`, `.html/`, `.tex/`) carry none. Any other
-  file directly in the card folder is a note,
-  `<card>: unclassified file <name>`, so a new kind of capture is seen before
-  the audit rules on it.
+- **Held files.** Every file directly in the card folder is a third-party file
+  the card holds, each carrying a term, except the corpus's own: its markdown
+  pages and its records, files ending `.json` or `.json.gz`. A PDF, a source
+  bundle, a page capture and a file of any other kind are held alike. A markdown
+  file without frontmatter is a transcription of the work, never an authored
+  page: it shares the term of the held file its stem names (`<stem>.pdf` for
+  `<stem>.md`), and is held itself when no such file is held. Files in
+  subfolders carry no term of their own: `.arxiv/` holds records, and the
+  conversion sidecars `.convert/`, `.html/` and `.tex/` (an extracted arXiv
+  source, or a source bundle from outside arXiv, which has no record) carry the
+  work's text under the term of the held file beside them. Beside no held file,
+  the sidecars are held under each term the card records, so the text left when
+  a file is removed stays audited. Only tracked and non-ignored files are read,
+  so a sidecar git ignores is not held.
 - **The `license` key.** A scalar term when the card holds exactly one held
   file; a mapping from file name to term, keys in byte order, when it holds
-  several; optional when it holds none, so the term a card read stays when its
-  file is not held.
+  several; optional when it holds neither a file nor a sidecar, so the term a
+  card read stays when its file is not held.
 - **The holding policy.** With `LIBRARY_OPEN_TERMS_ONLY` (`tools/constants.py`)
   set, a held file under a term that is not an open license is a finding: the
   library holds a paper's file only under an open license, and otherwise the
@@ -325,13 +331,14 @@ terms against the third-party files they hold and the holding policy;
   finding. A card term `reserved` against a different mapped value is a note
   (`confirm the card quotes the printed notice`), not a finding; a term outside
   the vocabulary is not cross-checked.
-- **Findings.** One per defect, each naming its card: held files without a
-  `license`; a mapping for one held file or a scalar for several; mapping keys
-  that do not name exactly the held files (the missing and extra ones named) or
-  are out of byte order; a term outside the vocabulary; a held file under a term
-  that is not an open license, under the holding policy; the term of a PDF
-  disagreeing with its arXiv record; a record URL with no mapping; frontmatter
-  missing or invalid, a duplicate key included, which ends that card's checks.
+- **Findings.** One per defect, each naming its card: held files or sidecars
+  without a `license`; a mapping for one held file or a scalar for several;
+  mapping keys that do not name exactly the held files (the missing and extra
+  ones named) or are out of byte order; a term outside the vocabulary; a held
+  file, or the sidecars beside none, under a term that is not an open license,
+  under the holding policy; the term of a PDF disagreeing with its arXiv record;
+  a record URL with no mapping; frontmatter missing or invalid, a duplicate key
+  included, which ends that card's checks.
 - **Output.** Streams follow the convention above. Each finding prints on its
   own line on stdout as `<path>: <message>`; the notes and the summary
   `license-audit: N cards, H held files, F findings, M notes` print on stderr;

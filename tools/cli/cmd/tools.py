@@ -541,18 +541,19 @@ def license_audit(app: typer.Typer) -> typer.Typer:
         card depth under `library/` at the repository root, among the
         tracked and non-ignored untracked files -- and prints one line
         per defect of its `license` key against the third-party files
-        held directly in the card folder (`.pdf`, `.ps.gz`, `.html.gz`,
-        `.tar.gz`): held files without a `license`, a `license` without
+        the card folder holds (every file directly in it but its
+        markdown pages and `.json` records, a transcription whose file
+        is not held, and the conversion sidecars beside no held file):
+        held files or sidecars without a `license`, a `license` without
         a held file, a mapping for one held file or a scalar for
         several, mapping keys that do not name exactly the held files
         in byte order, a term outside the vocabulary (an SPDX license
         identifier, an unversioned Creative Commons `LicenseRef-CC-*`
         term, `reserved` or `unstated`), the term of a PDF disagreeing
         with its arXiv record, a record naming a license URL with no
-        mapping, or frontmatter that is missing or invalid. Files the
-        audit cannot classify and `reserved` terms whose arXiv record
-        maps differently are notes, as is a missing `library/`. Nothing
-        is written.
+        mapping, or frontmatter that is missing or invalid. `reserved`
+        terms whose arXiv record maps differently are notes, as is a
+        missing `library/`. Nothing is written.
 
         No gate leg, hook or merge step runs this command. Scripts should
         branch on the exit code rather than parse the lines (0 no

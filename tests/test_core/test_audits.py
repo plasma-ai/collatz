@@ -31,7 +31,9 @@ __all__ = [
     'test_arxiv_records_map_to_card_terms',
     'test_reserved_against_a_mapped_record_is_a_note',
     'test_arxiv_checks_cover_only_held_pdfs_with_vocabulary_terms',
-    'test_unclassified_files_are_notes',
+    'test_every_file_but_the_pages_and_records_is_held',
+    'test_a_transcription_is_held_when_its_file_is_not',
+    'test_sidecars_beside_no_held_file_are_held_under_the_card_terms',
     'test_card_depth_selects_the_cards',
     'test_missing_library_is_a_note',
     'test_audit_requires_a_math_root_inside_a_checkout',
@@ -54,6 +56,8 @@ _TERMS = (
     'an SPDX license identifier, an unversioned Creative Commons LicenseRef-CC-*'
     ' term, reserved or unstated'
 )
+#: the reason the holding policy gives for refusing a term
+_OPEN_ONLY = ': the library holds a file only under an open license'
 
 #: the arXiv identifiers the records carry, new-style and old-style
 _NEW_ID = '2305.07394'
@@ -720,24 +724,104 @@ def test_arxiv_checks_cover_only_held_pdfs_with_vocabulary_terms(
 # ------ scope
 
 
-def test_unclassified_files_are_notes(repository: pathlib.Path) -> None:
-    """Test that a file directly in the card folder of no known kind is a note, in byte order."""
+def test_every_file_but_the_pages_and_records_is_held(repository: pathlib.Path) -> None:
+    """Test that a file of any kind beside the card is held, in byte order, its pages and records not."""
     folder = repository / 'library' / 'first'
-    _card(repository, 'first', 'license: MIT', files=(_PDF, 'notes.txt', 'figure.png'))
-    # pages, records and the files inside dot-folders carry no term and no note
-    write_page(folder / 'theorem_1.md', '# theorem 1')
+    _card(repository, 'first', files=(_PDF, 'notes.txt', 'figure.png', 'first.json'))
+    # pages, records and the files below the card folder carry no term
+    write_page(
+        folder / 'theorem_1.md', '---', 'name: theorem_1', '---', '', '# theorem 1'
+    )
     write_page(folder / 'source_provenance.json', '{}')
-    write_page(folder / '.convert' / 'first.txt', 'rendered')
     write_page(folder / '.tex' / 'first.tex', '\\documentclass{article}')
     write_page(folder / 'evidence' / 'main.py', 'pass')
     assert audit_library_licenses(repository) == (
-        [],
+        [f'{_CARD}: missing license (holds figure.png, {_PDF}, notes.txt)'],
+        ['license-audit: 1 cards, 3 held files, 1 findings, 0 notes'],
+    )
+
+
+@pytest.mark.parametrize(
+    argnames=('files', 'name', 'text', 'holds'),
+    argvalues=[
+        # beside the file it transcribes, it shares that file's term
+        ((_PDF,), 'first.md', ('The paper.',), (_PDF,)),
+        # beside none, it is held itself, though its text opens with a rule
+        ((), 'first.md', ('The paper.',), ('first.md',)),
+        ((), 'first.md', ('---', '', 'A NOTE', '---', '', 'The paper.'), ('first.md',)),
+        # one edition's transcription beside another edition's file
+        ((_PDF,), 'first_v2.md', ('The paper.',), (_PDF, 'first_v2.md')),
+        # a page of the corpus's own, opening with frontmatter, is none
+        ((), 'first.md', ('---', 'name: first', '---', '', '# first'), ()),
+    ],
+    ids=['beside its file', 'beside none', 'opening rule', 'another edition', 'page'],
+)
+def test_a_transcription_is_held_when_its_file_is_not(
+    repository: pathlib.Path,
+    files: tuple[str, ...],
+    name: str,
+    text: tuple[str, ...],
+    holds: tuple[str, ...],
+) -> None:
+    """Test that a transcription shares its held file's term, and is held itself beside none."""
+    _card(repository, 'first', files=files)
+    write_page(repository / 'library' / 'first' / name, *text)
+    findings = [f'{_CARD}: missing license (holds {", ".join(holds)})'] if holds else []
+    assert audit_library_licenses(repository) == (
+        findings,
         [
-            f'{_CARD}: unclassified file figure.png',
-            f'{_CARD}: unclassified file notes.txt',
-            'license-audit: 1 cards, 1 held files, 0 findings, 2 notes',
+            f'license-audit: 1 cards, {len(holds)} held files,'
+            f' {len(findings)} findings, 0 notes'
         ],
     )
+
+
+@pytest.mark.parametrize(
+    argnames=('files', 'lines', 'messages'),
+    argvalues=[
+        # beside a held file, they share its term
+        ((_PDF,), ('license: CC-BY-4.0',), ()),
+        # beside none, they are held under each term the card records
+        ((), (), ('missing license (holds .convert/, .tex/)',)),
+        ((), ('license: CC-BY-4.0',), ()),
+        (
+            (),
+            ('license: reserved',),
+            (f"sidecars .convert/, .tex/ under the term 'reserved'{_OPEN_ONLY}",),
+        ),
+        (
+            (),
+            ('license:', f'  {_PDF}: CC-BY-4.0', f'  {_TARBALL}: unstated'),
+            (f"sidecars .convert/, .tex/ under the term 'unstated'{_OPEN_ONLY}",),
+        ),
+        (
+            (),
+            ('license: CC-BY',),
+            (f"license term 'CC-BY' for .convert/, .tex/ is not {_TERMS}",),
+        ),
+    ],
+    ids=[
+        'beside a held file',
+        'no license',
+        'open',
+        'reserved',
+        'mapping',
+        'vocabulary',
+    ],
+)
+def test_sidecars_beside_no_held_file_are_held_under_the_card_terms(
+    repository: pathlib.Path,
+    files: tuple[str, ...],
+    lines: tuple[str, ...],
+    messages: tuple[str, ...],
+) -> None:
+    """Test that the sidecars share a held file's term, and the card's terms beside none."""
+    folder = repository / 'library' / 'first'
+    _card(repository, 'first', *lines, files=files)
+    write_page(folder / '.convert' / 'first' / '_state.json', '{}')
+    write_page(folder / '.tex' / 'first.tex', '\\documentclass{article}')
+    findings, _ = audit_library_licenses(repository, open_only=True)
+    assert findings == [f'{_CARD}: {message}' for message in messages]
 
 
 def test_card_depth_selects_the_cards(repository: pathlib.Path) -> None:

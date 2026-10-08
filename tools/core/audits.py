@@ -13,11 +13,14 @@ gate leg, hook, or merge step calls it.
 The license audit reads every library card -- the ``_index.md`` of a folder at
 the card depth below ``library/`` at the repository root, among the same files --
 and reports each defect of its ``license`` key against the third-party files
-held directly in the card folder: a scalar term for one held file, a mapping
-from file name to term for several, each term an SPDX license identifier, a
-Creative Commons license named without a version, ``reserved`` or
-``unstated``, and the term of each PDF with an arXiv record agreeing with the
-license the record names. It writes nothing and gates nothing either.
+the card folder holds: every file directly in it but its pages and records, a
+transcription sharing the term of the held file it transcribes, and the
+conversion sidecars carrying the work's text under the card's terms when no
+file is held. A scalar term covers one held file, a mapping from file name to
+term several, each term an SPDX license identifier, a Creative Commons license
+named without a version, ``reserved`` or ``unstated``, and the term of each PDF
+with an arXiv record agrees with the license the record names. It writes
+nothing and gates nothing either.
 """
 
 from __future__ import annotations
@@ -67,12 +70,15 @@ LICENSE_REFS = (
 _LEADS_DIR = 'leads'
 # the page carrying a folder's metadata
 _INDEX = '_index.md'
-# the name endings of the third-party files a card holds, each carrying a term
-_HELD_SUFFIXES = ('.pdf', '.ps.gz', '.html.gz', '.tar.gz')
-# the name endings of the corpus's own records beside them, carrying none
+# the name endings of the corpus's own pages and records in a card folder,
+# carrying no term; every other file there is held and carries one
+_PAGE_SUFFIX = '.md'
 _RECORD_SUFFIXES = ('.json', '.json.gz')
 # the folder of arXiv records inside a card folder, one per held PDF
 _ARXIV_DIR = '.arxiv'
+# the conversion sidecars inside a card folder, carrying the work's text under
+# the terms of the file they convert
+_SIDECARS = ('.convert', '.html', '.tex')
 # the two terms outside SPDX: all rights reserved, and no terms found
 _RESERVED = 'reserved'
 _UNSTATED = 'unstated'
@@ -163,21 +169,28 @@ def audit_library_licenses(
 ) -> tuple[list[str], list[str]]:
     """Return library license findings, then the notes and the count summary.
 
-    One finding per defect, each naming its card: held files without a
-    ``license``, a mapping for one held file or a scalar for several, mapping
-    keys that do not name exactly the held files or are out of byte order, a
-    term outside the vocabulary (an SPDX license identifier as the SPDX list
-    spells it, one of ``LICENSE_REFS``, ``reserved`` or ``unstated``), a held
-    file under a term that is not an open license when ``open_only`` (the
-    holding policy: ``reserved``, ``unstated`` and every NC or ND term), the
-    term of a PDF disagreeing with the license its arXiv record names, a
-    record naming a license URL with no mapping, or frontmatter that is
-    missing or invalid (a duplicate key included), which ends that card's
-    checks. A ``license`` on a card holding no file is allowed: the term a
-    card read stays when its file is not held. The notes name
-    each file directly in a card folder that is neither held, a record nor
-    markdown, each ``reserved`` term whose arXiv record maps differently, and
-    a missing library; the count summary ends them. Nothing is written.
+    A card holds every file directly in its folder but its markdown pages
+    and the corpus's records (``.json``, ``.json.gz``). A markdown file
+    without frontmatter is a transcription of the work: it shares the term
+    of the held file whose name is its stem and a dot, and is held itself
+    when it transcribes none held. The conversion sidecars (``.convert/``,
+    ``.html/``, ``.tex/``) share the terms of the file they convert and,
+    beside no held file, are held under each term the card records.
+
+    One finding per defect, each naming its card: held files or sidecars
+    without a ``license``, a mapping for one held file or a scalar for
+    several, mapping keys that do not name exactly the held files or are out
+    of byte order, a term outside the vocabulary (an SPDX license identifier
+    as the SPDX list spells it, one of ``LICENSE_REFS``, ``reserved`` or
+    ``unstated``), a held file or sidecar under a term that is not an open
+    license when ``open_only`` (the holding policy: ``reserved``,
+    ``unstated`` and every NC or ND term), the term of a PDF disagreeing with
+    the license its arXiv record names, a record naming a license URL with no
+    mapping, or frontmatter that is missing or invalid (a duplicate key
+    included), which ends that card's checks. A ``license`` on a card holding
+    no file is allowed: the term a card read stays when its file is not held.
+    The notes name each ``reserved`` term whose arXiv record maps differently
+    and a missing library; the count summary ends them. Nothing is written.
 
     Raises:
         NotADirectoryError: If ``root`` is not a directory.
@@ -192,11 +205,13 @@ def audit_library_licenses(
     if not (root / MATH_DIR).is_dir():
         raise FileNotFoundError(f'No {MATH_DIR}/ root at {str(root)!r}.')
     # collect the files directly in each folder at card depth under the library,
-    # outside dot-folders, and the arXiv records one dot-folder below them, each
-    # record filed under the name of the PDF it describes
+    # outside dot-folders, the arXiv records one dot-folder below them, each
+    # record filed under the name of the PDF it describes, and the sidecars
+    # holding a file at any depth
     depth = 1 + card_depth
     files: dict[pathlib.Path, list[str]] = {}
     records: dict[pathlib.Path, dict[str, pathlib.Path]] = {}
+    sidecars: dict[pathlib.Path, set[str]] = {}
     for path in tools.core.files.repository_files(root):
         relative = path.relative_to(root)
         parts = relative.parts
@@ -210,6 +225,8 @@ def audit_library_licenses(
             if parts[-1].endswith('.json'):
                 name = relative.with_suffix('.pdf').name
                 records.setdefault(relative.parent.parent, {})[name] = relative
+        elif len(parts) > depth + 1 and parts[depth] in _SIDECARS:
+            sidecars.setdefault(pathlib.Path(*parts[:depth]), set()).add(parts[depth])
     # a repository without a library has no cards to audit
     findings: list[str] = []
     notes: list[str] = []
@@ -222,13 +239,30 @@ def audit_library_licenses(
     for folder in cards:
         where = (folder / _INDEX).as_posix()
         names = sorted(files[folder])
-        held = [name for name in names if name.endswith(_HELD_SUFFIXES)]
+        # every file but the pages and the records is held, and a transcription
+        # of none of them is held itself
+        held = [
+            name
+            for name in names
+            if not name.endswith((_PAGE_SUFFIX, *_RECORD_SUFFIXES))
+        ]
+        copies = [
+            name
+            for name in names
+            if name.endswith(_PAGE_SUFFIX)
+            and name != _INDEX
+            and not any(
+                other.startswith(f'{name.removesuffix(_PAGE_SUFFIX)}.')
+                for other in held
+            )
+            and _transcription(root / folder / name)
+        ]
+        held = sorted([*held, *copies])
         held_count += len(held)
-        # the files the audit cannot classify, for the reader to settle
-        for name in names:
-            carries_none = (_INDEX, *_RECORD_SUFFIXES, '.md')
-            if name not in held and not name.endswith(carries_none):
-                notes.append(f'{where}: unclassified file {name}')
+        # the sidecars, held under the card's terms when no file is
+        derived = (
+            [] if held else [f'{side}/' for side in sorted(sidecars.get(folder, ()))]
+        )
         try:
             metadata = _metadata(root / where)
         except ValueError as error:
@@ -240,7 +274,9 @@ def audit_library_licenses(
             for name, relative in records.get(folder, {}).items()
             if name in held
         }
-        issues, remarks = _license_issues(metadata, held, arxiv, open_only=open_only)
+        issues, remarks = _license_issues(
+            metadata, held, derived, arxiv, open_only=open_only
+        )
         findings.extend(f'{where}: {issue}' for issue in issues)
         notes.extend(f'{where}: {remark}' for remark in remarks)
     notes.append(
@@ -366,28 +402,56 @@ def _record(path: pathlib.Path) -> dict[str, Any]:
     return json.loads(path.read_text(encoding='utf-8'))
 
 
+def _transcription(path: pathlib.Path) -> bool:
+    """Return whether a markdown file in a card folder transcribes the work.
+
+    Every page the corpus authors opens with frontmatter; a transcription does
+    not, though its text may open with a rule that reads like one.
+    """
+    try:
+        _metadata(path)
+    except ValueError:
+        return True
+    return False
+
+
 def _license_issues(
     metadata: dict[str, Any],
     held: list[str],
+    derived: list[str],
     arxiv: dict[str, dict[str, Any]],
     *,
     open_only: bool,
 ) -> tuple[list[str], list[str]]:
     """Return one issue per defect in a card's license, and the remarks beside them.
 
-    ``held`` names the card's held files in byte order and ``arxiv`` maps a
-    held PDF's name to its arXiv record; ``open_only`` makes a held file under
-    a term that is not an open license an issue.
+    ``held`` names the card's held files in byte order, ``derived`` the
+    sidecars of a card holding none, and ``arxiv`` maps a held PDF's name to
+    its arXiv record; ``open_only`` makes a held file or sidecar under a term
+    that is not an open license an issue.
     """
     issues: list[str] = []
     remarks: list[str] = []
-    # the key, required when the card holds a file and kept when it holds none
+    # the key, required when the card holds a file or a sidecar and kept when
+    # it holds neither
     if 'license' not in metadata:
-        if held:
-            issues.append(f'missing license (holds {", ".join(held)})')
+        if held or derived:
+            issues.append(f'missing license (holds {", ".join(held or derived)})')
         return issues, remarks
     value = metadata['license']
     if not held:
+        # sidecars beside no held file carry the work's text under each term
+        # the card read for it: the scalar, or every term of a mapping
+        sides = ', '.join(derived)
+        read = list(value.values()) if isinstance(value, dict) else [value]
+        for term in read if derived else []:
+            if not _valid_term(term):
+                issues.append(f'license term {term!r} for {sides} is not {_TERMS}')
+            elif open_only and not _open_term(term):
+                issues.append(
+                    f'sidecars {sides} under the term {term!r}: the library holds'
+                    ' a file only under an open license'
+                )
         return issues, remarks
     # its shape: a scalar term for one held file, a mapping from file name to
     # term for several, the keys naming exactly the held files in byte order

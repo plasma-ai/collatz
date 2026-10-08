@@ -453,8 +453,8 @@ def test_license_audit_reports_findings_with_exit_codes(tmp_path: pathlib.Path) 
     assert (
         result.stderr == 'license-audit: 1 cards, 1 held files, 0 findings, 0 notes\n'
     )
-    # a defective card puts its finding on stdout and exits 1, the notes and the
-    # summary staying on stderr
+    # a defective card puts its finding on stdout and exits 1, the summary
+    # staying on stderr
     second = root / 'library' / 'second'
     second.mkdir()
     (second / 'second.pdf').write_bytes(b'')
@@ -463,11 +463,10 @@ def test_license_audit_reports_findings_with_exit_codes(tmp_path: pathlib.Path) 
     result = run_collatz(tmp_path, 'license-audit', '--path', f'{root}')
     assert result.returncode == 1, (result.stdout, result.stderr)
     assert result.stdout == (
-        'library/second/_index.md: missing license (holds second.pdf)\n'
+        'library/second/_index.md: missing license (holds figure.png, second.pdf)\n'
     )
-    assert result.stderr == (
-        'library/second/_index.md: unclassified file figure.png\n'
-        'license-audit: 2 cards, 2 held files, 1 findings, 1 notes\n'
+    assert (
+        result.stderr == 'license-audit: 2 cards, 3 held files, 1 findings, 0 notes\n'
     )
 
 

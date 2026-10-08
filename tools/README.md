@@ -295,21 +295,22 @@ uv run --no-sync collatz license-audit
 `collatz license-audit` finds every library card -- the `_index.md` of a folder
 directly under `library/` (`LIBRARY_CARD_DEPTH` in `tools/constants.py`, 1
 here), among the tracked and non-ignored untracked files -- and prints one line
-per defect of its `license` key against the third-party files held directly in
-the card folder (`.pdf`, `.ps.gz`, `.html.gz`, `.tar.gz`): held files without a
-`license`, a mapping for one held file or a scalar for several, mapping keys
-that do not name exactly the held files in byte order, a term outside the
-vocabulary (an SPDX license identifier, an unversioned Creative Commons
-`LicenseRef-CC-*` term, `reserved` or `unstated`), a held file under a term that
-is not an open license when the holding policy is enforced
-(`LIBRARY_OPEN_TERMS_ONLY` in `tools/constants.py`, off here: files are held
-under the terms the cards record), the term of a PDF disagreeing with its arXiv
-record, a record naming a license URL with no mapping, or frontmatter that does
-not parse. Files it cannot classify and `reserved` terms whose arXiv record maps
-differently are notes, as is a missing `library/`. It writes nothing. Exit 0
-means no findings; 1 findings; 2 a command or usage error. No gate leg or hook
-runs the command; `docs/tools.md` "License audit contract" states its rules. The
-same audit is the `library licenses` leg of `collatz gate`.
+per defect of its `license` key against the third-party files the card folder
+holds (every file directly in it but its markdown pages and `.json` records, a
+transcription whose file is not held, and the conversion sidecars beside no held
+file): held files or sidecars without a `license`, a mapping for one held file
+or a scalar for several, mapping keys that do not name exactly the held files in
+byte order, a term outside the vocabulary (an SPDX license identifier, an
+unversioned Creative Commons `LicenseRef-CC-*` term, `reserved` or `unstated`),
+a held file under a term that is not an open license when the holding policy is
+enforced (`LIBRARY_OPEN_TERMS_ONLY` in `tools/constants.py`, off here: files are
+held under the terms the cards record), the term of a PDF disagreeing with its
+arXiv record, a record naming a license URL with no mapping, or frontmatter that
+does not parse. `reserved` terms whose arXiv record maps differently are notes,
+as is a missing `library/`. It writes nothing. Exit 0 means no findings; 1
+findings; 2 a command or usage error. No gate leg or hook runs the command;
+`docs/tools.md` "License audit contract" states its rules. The same audit is the
+`library licenses` leg of `collatz gate`.
 
 `collatz screen` rehearses a candidate merge using ordinary Git and the corpus
 checks. It checks the entire contribution by default. An integration that

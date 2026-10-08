@@ -620,15 +620,17 @@ formatter-owned.
 - **Conversion sidecars sit beside the PDF.** An arXiv source may carry
   `.arxiv/` (the fetched source at the held version), `.tex/` and `.html/` (its
   extracted source and rendered pages) in its folder, tracked as pulled bytes
-  with binaries in LFS and never edited; `.convert/` holds the converter's
-  working output; git tracks only its records there (each work's state file,
-  ledger, review notes and repair page payloads), through the managed block
-  `mdconvert ignore` writes into the library's `.gitignore`, and leaves the
-  renderings to a local pass. What is tracked is plain text and, like the
-  canonical `author_year_slug.md` beside it, kept out of the library wiki by the
-  exclude patterns in `library/.wiki/settings.json` and landed byte-exact:
-  pre-commit's rewriting hooks skip the canonical and `.convert/`. The converter
-  writes one canonical `author_year_slug.md` beside each PDF: a faithful
-  conversion of the paper, the one place the paper's own words are kept in full,
-  distinct from the card and result pages written in the corpus's own words. A
-  hand-made transcription already at that name is kept as it stands.
+  with binaries in LFS and never edited; a source bundle from outside arXiv may
+  sit in `.tex/` the same way, without an `.arxiv/` record, its terms recorded
+  on the card; `.convert/` holds the converter's working output; git tracks only
+  its records there (each work's state file, ledger, review notes and repair
+  page payloads), through the managed block `mdconvert ignore` writes into the
+  library's `.gitignore`, and leaves the renderings to a local pass. What is
+  tracked is plain text and, like the canonical `author_year_slug.md` beside it,
+  kept out of the library wiki by the exclude patterns in
+  `library/.wiki/settings.json` and landed byte-exact: pre-commit's rewriting
+  hooks skip the canonical and `.convert/`. The converter writes one canonical
+  `author_year_slug.md` beside each PDF: a faithful conversion of the paper, the
+  one place the paper's own words are kept in full, distinct from the card and
+  result pages written in the corpus's own words. A hand-made transcription
+  already at that name is kept as it stands.
