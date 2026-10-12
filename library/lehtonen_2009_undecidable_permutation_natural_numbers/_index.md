@@ -12,6 +12,7 @@ desc: |
 tags: []
 sources: []
 license: reserved
+transcription: terms
 created: 2026-10-07T02:02:46Z
 updated: 2026-10-07T19:34:40Z
 ---

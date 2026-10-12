@@ -449,6 +449,19 @@ disputed. Digests and hook sentences follow the same rule. The held PDF, and a
 transcription kept beside it as a reading aid, are the only files that carry the
 source's text.
 
+Every short work the library holds under an open license has its full
+transcription beside its PDF, the markdown file of the PDF's stem
+(`author_year_slug.md`). Three cases may go without one, and the card says which
+in a sentence and in its `transcription` key: `book` for a whole book, `terms`
+for a work whose holding terms forbid a full copy, and `unreadable` for a source
+the converter cannot read. The key is a scalar for a card holding one PDF and,
+like `license`, maps each untranscribed PDF's file name to its reason for a card
+holding several. A copyrighted work is never transcribed where the holding
+policy admits only open licenses, since the library then holds no file of it;
+where a repository holds a work under the terms its card records, the
+transcription is a held file under the PDF's term. The license audit checks each
+held PDF for its transcription or a reason ([[tools]] "License audit contract").
+
 Each source digest in `library/` carries a **read status** identifying which
 statements the corpus consumes and at what depth: **unread** means the consumed
 statements have not been checked against the primary text; **claims checked**
