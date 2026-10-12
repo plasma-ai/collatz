@@ -45,7 +45,7 @@ here.
 
 In the corpus,
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/sustainable_class_residue_floor/_index|L527's sustainable_class_residue_floor lead]]
-records "LBH ⟹ full Collatz via his Lemma 3.1" and reads the proof's
+records "LBH ⟹ full Collatz via Rozier's Lemma 3.1" and reads the proof's
 selection of the trajectory minimum as consuming the tail lawfully; the
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_ceiling_reformulation/_index|deficit_ceiling_reformulation route]]
 relies on the same implication when it says LBH implies its target and

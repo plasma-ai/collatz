@@ -64,7 +64,7 @@ forces an eventually periodic orbit) for T = 3x+1 on Q[(2)].
 **Mechanism and scope: the fence holds, and narrows.** Lagarias
 proves the corollary via injectivity of the parity-sequence map
 x -> b(x) on Q[(2)] -- "proved more generally for all x in the 2-adic
-integers Z_2", citing his ref. 10 (J. C. Lagarias, "The 3x+1 problem
+integers Z_2", citing the paper's ref. 10 (J. C. Lagarias, "The 3x+1 problem
 and its generalizations", Amer. Math. Monthly 92 (1985), 3-23) --
 plus Theorem 2.1's periodic-point realization, not via
 [_proof.md](../../../../../../theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof.md)'s affine return map and 2-adic valuation
