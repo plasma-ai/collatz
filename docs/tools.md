@@ -353,7 +353,7 @@ card records. The gate's `library licenses` leg runs the same audit.
   under the holding policy; the term of a PDF disagreeing with its arXiv record;
   a record URL with no mapping; a held PDF with neither its transcription nor a
   transcription reason; a reason for a PDF that has its transcription, for a
-  file the card does not hold or on a card holding no PDF; a reason outside the
+  file that is not a held PDF or on a card holding no PDF; a reason outside the
   vocabulary; a `transcription` mapping for one PDF, a scalar for several, or
   keys out of byte order; frontmatter missing or invalid, a duplicate key
   included, which ends that card's checks.

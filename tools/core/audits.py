@@ -553,8 +553,9 @@ def _transcription_issues(
     issues: list[str] = []
     value = metadata.get('transcription')
     # its shape: a scalar reason for a card holding one PDF, a mapping from file
-    # name to reason for several, the keys in byte order
-    if value is None:
+    # name to reason for several, the keys in byte order; an empty key is a
+    # reason like any other
+    if 'transcription' not in metadata:
         reasons: dict[str, Any] = {}
     elif isinstance(value, dict):
         if len(pdfs) == 1:
@@ -580,9 +581,7 @@ def _transcription_issues(
     for name, reason in reasons.items():
         at = f' for {name}' if isinstance(value, dict) else ''
         if name not in pdfs:
-            issues.append(
-                f'transcription reason for {name}, a file the card does not hold'
-            )
+            issues.append(f'transcription reason for {name}, which is not a held PDF')
         elif name in transcribed:
             issues.append(
                 f'transcription reason for {name}, which has its transcription'

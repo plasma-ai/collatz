@@ -42,6 +42,7 @@ __all__ = [
     'test_transcriptions_and_reasons_of_each_shape_pass',
     'test_each_transcription_defect_is_one_finding',
     'test_only_a_page_without_frontmatter_transcribes_a_pdf',
+    'test_a_pdf_below_the_card_folder_needs_no_transcription',
     'test_card_depth_selects_the_cards',
     'test_missing_library_is_a_note',
     'test_audit_requires_a_math_root_inside_a_checkout',
@@ -913,7 +914,7 @@ def test_transcriptions_and_reasons_of_each_shape_pass(
             _PDFS,
             (*_PDF_TERMS, 'transcription:', '  other.pdf: book'),
             _PDFS,
-            'transcription reason for other.pdf, a file the card does not hold',
+            'transcription reason for other.pdf, which is not a held PDF',
         ),
         (
             (),
@@ -948,6 +949,40 @@ def test_transcriptions_and_reasons_of_each_shape_pass(
             (),
             'transcription keys must be in byte order',
         ),
+        # an empty key, a key naming a held file that is no PDF, and the mapping
+        # forms of the reason checks
+        (
+            (_PDF,),
+            ('license: MIT', 'transcription:'),
+            (),
+            'transcription reason None is not one of book, terms, unreadable',
+        ),
+        (
+            (_PDF, _TARBALL, _SECOND),
+            (
+                'license:',
+                f'  {_PDF}: MIT',
+                f'  {_TARBALL}: MIT',
+                f'  {_SECOND}: MIT',
+                'transcription:',
+                f'  {_TARBALL}: book',
+            ),
+            _PDFS,
+            f'transcription reason for {_TARBALL}, which is not a held PDF',
+        ),
+        (
+            _PDFS,
+            (*_PDF_TERMS, 'transcription:', f'  {_PDF}: book', f'  {_SECOND}: missing'),
+            (),
+            f"transcription reason 'missing' for {_SECOND} is not one of book, terms,"
+            ' unreadable',
+        ),
+        (
+            _PDFS,
+            (*_PDF_TERMS, 'transcription:', f'  {_PDF}: book', f'  {_SECOND}: terms'),
+            (_PDF,),
+            f'transcription reason for {_PDF}, which has its transcription',
+        ),
     ],
     ids=[
         'neither',
@@ -959,6 +994,10 @@ def test_transcriptions_and_reasons_of_each_shape_pass(
         'mapping for one',
         'scalar for several',
         'byte order',
+        'empty',
+        'held, not a PDF',
+        'mapped unknown reason',
+        'mapped transcribed',
     ],
 )
 def test_each_transcription_defect_is_one_finding(
@@ -1006,6 +1045,21 @@ def test_only_a_page_without_frontmatter_transcribes_a_pdf(
     assert audit_library_licenses(repository) == (
         findings,
         [f'license-audit: 1 cards, 1 held files, {len(findings)} findings, 0 notes'],
+    )
+
+
+def test_a_pdf_below_the_card_folder_needs_no_transcription(
+    repository: pathlib.Path,
+) -> None:
+    """Test that a PDF in a subfolder of a card, an evidence asset or a sidecar, needs none."""
+    _card(repository, 'first', 'license: MIT', files=(_PDF,))
+    folder = repository / 'library' / 'first'
+    for sub in ('evidence', '.tex'):
+        (folder / sub).mkdir()
+        (folder / sub / 'figure.pdf').write_bytes(b'')
+    assert audit_library_licenses(repository) == (
+        [],
+        ['license-audit: 1 cards, 1 held files, 0 findings, 0 notes'],
     )
 
 
