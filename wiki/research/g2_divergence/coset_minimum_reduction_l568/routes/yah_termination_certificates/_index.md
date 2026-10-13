@@ -256,6 +256,50 @@ arithmetic and artifacts, not that lemma); then translation of the
 mutation teeth retained. No SAT or interpretation search has run — the
 stage-(c) gate stands.
 
+**Barrier literature (Nashida 2026).** Three unrefereed Zenodo
+preprints by Hiroyuki Nashida, posted 2026-10-01 and 2026-10-08 under
+CC BY 4.0 (DOIs 10.5281/zenodo.23081447, 10.5281/zenodo.23081491 and
+10.5281/zenodo.23147025) and produced, by the author's disclosure,
+with substantial generative-AI assistance and no human expert review,
+claim barriers for Yolcu–Aaronson–Heule's own systems. Natural-number
+matrix interpretations of the Endrullis–Waldmann–Zantema form with
+every top-left entry at least 1, and arctic interpretations over the
+naturals with finite top-left entries, that weakly orient all 11 rules
+of their system T strictly orient none, in any dimension; both
+statements cover the reversed system, and the arctic one also the
+mod-8 system H (the arctic paper's Theorems 3.1 and 9.2, Lean-checked
+by the author's account). A non-negative interpretation weakly
+orienting all of T whose dominant relevant block is primitive has
+growth rate at most 0 (the second paper's Theorem 4.1, a paper
+proof), and no staged valuation certificate exists for entangled maps
+on the integers (the first paper). A read of the three papers against
+this route on 2026-10-13 found that none transfers as stated to the
+223-rule system. Every proof rests on the 2-adic arithmetic of a map
+on the integers read through binary digits (Terras point families,
+digit typicality, an entangled residue graph), while this system
+simulates a nondeterministic machine on ternary residues modulo a
+growing power of 3, with a free depth choice, a parity halt and a
+binary capital. One lemma transfers verbatim, because it uses nothing
+about the system: no arctic interpretation with finite top-left
+entries strictly orients a commutation rule XY -> YX (the arctic
+paper's Proposition 4.5(ii)), so the 32 commutation sweep rules
+cannot be removed that way, and no proof needs to remove them. A
+derivation-length bound would also block arctic removal of the
+roughly 104 sweep and division rules if the corner machine had
+arbitrarily long legal runs with positive digit frequencies, which is
+unproved. For the per-round rules (depth choice, append, initial
+carry, accept, quota and handoff), one of which a rule-removal proof
+must orient first, the papers say nothing, and their method would need
+new arithmetic about this machine, the 2-and-3-swapped mirror of the
+first paper's digit typicality. The "mod-8 demand-restricted system"
+named under the mechanism is defined nowhere in this route; if it
+means Yolcu–Aaronson–Heule's own mod-8 systems, the arctic and
+finite-abstraction barriers apply to it directly, while natural-number
+interpretations of those systems remain open in the papers. So the
+stage-(c) gate is unchanged, and a search on the restricted system
+should expect the failure shape reported for T, without a theorem that
+forces it.
+
 **Fence-legality.** The repunit brick is evaded by full-string state
 (no fixed-modulus closed dynamics); no equidistribution step
 anywhere; certificates are margin-covariant and respect the 450/465

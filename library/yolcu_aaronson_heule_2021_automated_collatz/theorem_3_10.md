@@ -83,3 +83,10 @@ and
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/termination_certificate_reading/_index|L527's termination_certificate_reading lead]]
 reads it as the published exclusion of natural matrix interpretations
 for Z and its reversal, with nonexistence for T left open, as printed.
+An unrefereed 2026 preprint by Hiroyuki Nashida (Zenodo, DOI
+10.5281/zenodo.23147025) claims part of that open question for T:
+natural matrix interpretations with every top-left entry at least 1,
+and arctic interpretations over the naturals with finite top-left
+entries, that weakly orient all eleven rules strictly orient none, in
+any dimension. The route page above records how far this reaches the
+route's own rewriting system.

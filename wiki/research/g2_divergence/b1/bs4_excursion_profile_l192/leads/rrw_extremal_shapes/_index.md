@@ -69,6 +69,33 @@ cadence, the stratum parameter sweeps out a whole family of them, and
 the Sinai scale calibrates which strata the p^{5/6} bar can and cannot
 bite.
 
+**Later claims for actual orbits (2026; low trust).** Eleven Zenodo
+deposits by David Leen, all of 2026-10-09 under CC BY 4.0 (ten
+preprints and a dataset, read 2026-10-13 at the level of their
+abstracts only), claim that parts of the model hold for actual orbits.
+"Brownian motion in Collatz orbits" (DOI 10.5281/zenodo.23252394)
+claims that for n uniform in [2, X] the time to fall to or below
+n^(1-s), or to reach the orbit minimum if sooner, centered at
+mu s log n with mu = 2/log(4/3) and scaled by sigma sqrt(log n),
+converges as a process in s in [0, 1] to standard Brownian motion,
+independently of the minimum, assuming nothing about the conjecture.
+"Extremal stopping-time coefficients for the Collatz map" (DOI
+10.5281/zenodo.23268828) claims that for every c < 7.626913 every
+large octave [X, 2X) holds at least X^e starts reaching 1 whose
+shortcut total stopping time is at least c log n, above
+[[../library/applegate_lagarias_2003_total_stopping_time/theorem_1_1|Applegate-Lagarias's
+coefficient 6.14316 for infinitely many n]] and far below the model's
+41.677647; its proof rests on a large exact certificate, and a Lean
+development the author calls not yet public. Other deposits in the
+batch treat the stopping-time histogram, the density of Tao's Syracuse
+random variable and the coalescence of consecutive starts. If the
+descent law holds, Sinai's model scale becomes a theorem about typical
+orbits; it still describes no divergent candidate, which is what the
+demand gate tests. Low trust: one author, eleven deposits in one day,
+no referee and no corpus check. Reading the extremal-coefficient paper
+against the Applegate-Lagarias card, with its certificate rerun, is
+the first step if either result is to be used.
+
 **Where it points.** The BS-4 corridor confrontation toward G2'. The
 bar instruments the corridor part (2) of
 [[theory/g2_divergence/b1/L189_regime1_window_discrepancy/_index|L189]] (the

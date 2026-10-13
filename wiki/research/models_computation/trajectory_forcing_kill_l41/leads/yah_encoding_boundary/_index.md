@@ -97,7 +97,15 @@ depth-budget relative-termination ladder over the known 11-rule
 string-rewriting system]] and
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover/_index|L528's
 fuel-labeled dependency pairs with arctic search]] -- carry no
-citation and record different connections.
+citation and record different connections. Both should read Nashida's
+unrefereed 2026 arctic-barrier preprint first, which
+[[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/_index|the
+yah_termination_certificates route records]]: on the eleven-rule
+system T it claims that arctic interpretations alone make no progress
+in any dimension, also in relative and dependency-pair form and after
+root labelling and tiling (that last part computer-assisted), that
+monotone natural-number interpretations alone make none either, and it
+leaves semantic labelling by general finite models open.
 
 **What it buys.** The models_computation fence inventory, by
 dichotomy. Either the kills transport to the paper's encodings --

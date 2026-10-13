@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-13T12:22:52Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads
@@ -448,6 +448,14 @@ measure by an elementary pairing (conditional on that import); the
 sub-geometric band (S = {2^k}) needs a genuinely new fold --
 coefficient-tolerant q-Pade at log-height o(n), unclaimed in print.
 Tier 0.
+
+[[research/spine_potential/g1_tower_kill_l527/leads/sturmian_conjugacy_transcendence/_index|sturmian_conjugacy_transcendence/]]: Open literature lead: De Jesús's unrefereed 2026 Zenodo note claims
+that the conjugacy values of the characteristic Sturmian word, its
+0- and 1-prefixed forms and their shifts are transcendental for every
+irrational slope below (3 + √5)/(4 log2 3), about 0.8259, the
+canonical slope log3 2 included. Its height control re-derives from
+balance; Ridout's theorem at 2 does the rest. Sturmian words fail H1,
+so L527's kill target is untouched.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/sub_kappa_stratum_kill/_index|sub_kappa_stratum_kill/]]: Lead: for every binary word satisfying DIV*,
 liminf p_w(N)/N < kappa = 1/(log2(3)-1) forces the 2-adic seed

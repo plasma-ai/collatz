@@ -47,7 +47,15 @@ holds]]. Without a page: Steiner 1977, the ladder's first rung, is not held;
 Eliahou 1993's cycle-length lower bound is not held, and the held
 Eliahou–Verger-Gaugry 2025 note is a base-3/2 reformulation, not a cycle
 result; Lagarias 1990's rational cycles place the problem among the 3x + d
-maps and settle nothing about the 3x + 1 cycles themselves; the
+maps and settle nothing about the 3x + 1 cycles themselves, nor do two 2026
+Zenodo works on other maps of the family, Shimizu's computation that
+for each prime q from 5 to 97 every start below 2^48 reaches a known
+cycle of the 3x + q map, and Smarandache and Leyva Vázquez's corrected
+cycle table for the 3n ± p maps with a Lean formalization of their
+elementary structure; Cerdá Bennassar's 2026 Zenodo note, unrefereed and
+read only at its abstract, claims that every nontrivial cycle of the
+odd-only map has at least four maximal runs of steps with a single
+halving, a count other than the ladder's local minima; the
 negative-integer clause has no held source claiming a result on it; L526
 and the corner-window program are the project's own claim card and leads,
 named under Project claims and leads. A nontrivial cycle would refute the

@@ -40,3 +40,9 @@ The reported finite search reaches depth 60. Its certificates and search have
 not been rerun here. This source can constrain proposed universal upper bounds,
 but importing its computationally supported proof requires retaining that
 source-evidence limitation.
+
+An unrefereed 2026 Zenodo preprint claims a larger coefficient: for every
+c < 7.626913, every large octave [X, 2X) holds at least X^e starts reaching 1
+with total stopping time at least c log n. The
+[[../wiki/research/g2_divergence/b1/bs4_excursion_profile_l192/leads/rrw_extremal_shapes/_index|stochastic-model
+lead]] records it at the level of its abstract; it is not checked here.
