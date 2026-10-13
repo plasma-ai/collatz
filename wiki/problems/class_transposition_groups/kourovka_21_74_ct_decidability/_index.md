@@ -68,8 +68,7 @@ No project claim card concerns the problem.
 
 ## Sources
 
-[[../library/kourovka_2026_notebook_unsolved_problems_group_theory/_index|The
-notebook card (arXiv v47 held)]];
+[[../library/kourovka_2026_notebook_unsolved_problems_group_theory/_index|The notebook card (arXiv v47 read)]];
 [[../library/kohl_2010_residue_class_simple_group/_index|Kohl 2010 (CT(Z)
 simple, not finitely generated)]] and
 [[../library/kohl_2017_collatz_groups/_index|Kohl 2017 (CT_P(Z) finitely

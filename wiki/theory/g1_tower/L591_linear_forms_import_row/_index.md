@@ -11,9 +11,9 @@ desc: |
   on each leg. Map: none consumed.
 tags: []
 sources:
-  - "M. Ddamulira, F. Luca, M. Rakotomalala, arXiv 1707.07229v1, §2, Theorem 2 (the Matveev-lineage quotation carrier; held on the library card ddamulira_luca_rakotomalala_2017_matveev_carrier)"
-  - "B. M. M. de Weger, Algorithms for Diophantine Equations, CWI Tract 65 (1989), Lemma 2.6, printed pp. 31–32 (the Yu-lineage primary carrier, including the full constant table; held on the library card de_weger_1989_algorithms_diophantine_equations)"
-  - "Y. Bugeaud, M. Laurent, J. Number Theory 61 (1996), Theorem 3 (the sharper two-log 2-adic source; the author copy is held on the library card bugeaud_laurent_1996_padic_distance_powers)"
+  - "M. Ddamulira, F. Luca, M. Rakotomalala, arXiv 1707.07229v1, §2, Theorem 2 (the Matveev-lineage quotation carrier; carded on the library card ddamulira_luca_rakotomalala_2017_matveev_carrier)"
+  - "B. M. M. de Weger, Algorithms for Diophantine Equations, CWI Tract 65 (1989), Lemma 2.6, printed pp. 31–32 (the Yu-lineage primary carrier, including the full constant table; carded on the library card de_weger_1989_algorithms_diophantine_equations)"
+  - "Y. Bugeaud, M. Laurent, J. Number Theory 61 (1996), Theorem 3 (the sharper two-log 2-adic source; the author copy is carded on the library card bugeaud_laurent_1996_padic_distance_powers)"
 id: L591
 statement: |
   Throughout, `log` means the real natural logarithm and `h` is the absolute
@@ -329,8 +329,7 @@ statement: |
 
   ## Sources and provenance
 
-  The three source files are held on their library cards, each with its
-  provenance line: `ddamulira_luca_rakotomalala_2017_matveev_carrier`
+  The three sources are carded in the library, each with its provenance line: `ddamulira_luca_rakotomalala_2017_matveev_carrier`
   (arXiv 1707.07229v1), `de_weger_1989_algorithms_diophantine_equations`
   (CWI Tract 65), and `bugeaud_laurent_1996_padic_distance_powers` (the
   author copy).  `python3 evidence/main.py` runs every

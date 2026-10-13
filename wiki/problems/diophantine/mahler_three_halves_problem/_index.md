@@ -54,8 +54,7 @@ Collatz divergence problem, not back.
 
 ## Sources
 
-[[../library/mahler_1968_powers_three_halves/_index|Mahler 1968, held with a
-verified statement record]] and its
+[[../library/mahler_1968_powers_three_halves/_index|Mahler 1968, with a verified statement record]] and its
 [[../library/mahler_1968_powers_three_halves/statement_24|result (24)]];
 [[../library/flatto_lagarias_pollington_1995_fractional_parts/_index|Flatto–Lagarias–Pollington
 1995]] on the fractional parts of ξ (3/2)^n; the

@@ -1,7 +1,7 @@
 ---
 name: corvaja_zannier_2005_height_sunit_points/corollary_1
 desc: |
-  Corollary 1 in the held 2004 arXiv version: literal height statement,
+  Corollary 1 in the 2004 arXiv version read: literal height statement,
   reformulation (1.3), and an explicit map of supplied and missing conventions.
 tags: []
 sources: []
@@ -22,7 +22,7 @@ proof, or provide an independent source-fidelity verdict.
 
 Pietro Corvaja and Umberto Zannier, *A lower bound for the height of a rational
 function at S-unit points*, **arXiv:math/0311030v2, 22 April 2004**, in the
-[held PDF](corvaja_zannier_2005_height_sunit_points.pdf). The title, authors and
+PDF. The title, authors and
 version stamp appear on file page 1, printed page 1. The holding has 18 file
 pages. The [source card](_index.md) retains the publication citation
 *Monatsh. Math.* 144 (2005), 203–224; this account does not compare the journal
@@ -211,7 +211,7 @@ subjects.
 
 ## Author reading coverage
 
-Only file/printed pages 1–3 of the held PDF were rendered and displayed for
+Only file/printed pages 1–3 of the PDF read were rendered and displayed for
 this account. Deliberate source reading and author comparisons cover:
 
 - Page 1: title, authors and edition stamp; the selected introductory Gamma

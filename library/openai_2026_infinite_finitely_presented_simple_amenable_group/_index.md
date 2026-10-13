@@ -113,7 +113,7 @@ these with Theorems 3.3 and 4.1.
 Attribution and limits. The paper says the finite-presentation existence
 question is recorded by Button (2010), raised again by Juschenko and
 Monod on page 776 of their Annals paper, and listed in Zaremsky's July
-2026 problem list (Section 1.1, pages 1–2); the held arXiv copy of
+2026 problem list (Section 1.1, pages 1–2); the arXiv copy of
 Juschenko–Monod does not print it, as the dated note on
 [[juschenko_monod_2013_cantor_systems_amenable/_index|that card]]
 records. It claims no bound on m, on the number of generators or on the

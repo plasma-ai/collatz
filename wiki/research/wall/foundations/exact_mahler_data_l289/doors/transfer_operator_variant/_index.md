@@ -57,9 +57,9 @@ backward data.
 
 **Literature, reference-only.** The van der Put functional language
 of
-[[../library/anashin_2011_van_der_put_automata/anashin_2011_van_der_put_automata.pdf|Anashin
-(2011)]] (which 1-Lipschitz maps are finite-automaton functions,
+Anashin
+(2011) (which 1-Lipschitz maps are finite-automaton functions,
 read off their van der Put coefficients) and the companion 2006
-ergodicity criteria are the held raw material for such a spectral
+ergodicity criteria are the raw material for such a spectral
 consumer; nothing here consumes them yet — the edge reciprocates the
 shelf card's hook.

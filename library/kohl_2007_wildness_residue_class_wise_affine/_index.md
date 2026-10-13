@@ -8,20 +8,18 @@ desc: |
   surjective, non-injective rcwa mapping is wild (Theorem 2.9, page
   326), the Collatz mapping T with Mod(T^(k)) = 2^k the example, and
   Table 1's examples show the other three combinations decide nothing;
-  the paper L141's tame_wild_dichotomy lead cites. Publisher's PDF held;
+  the paper L141's tame_wild_dichotomy lead cites. Publisher's PDF read;
   claims checked, no proof checked.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-22T11:41:29Z
-updated: 2026-10-07T22:30:24Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Kohl (2007): wildness of iteration of certain residue-class-wise affine mappings
 
 [[_index|..]]
-
-[[kohl_2007_wildness_residue_class_wise_affine/kohl_2007_wildness_residue_class_wise_affine.pdf|kohl_2007_wildness_residue_class_wise_affine.pdf]]: ...
 
 ***
 
@@ -36,14 +34,17 @@ Topologie, Universität Stuttgart, records "Received 15 February 2006; accepted 
 August 2006" and "Available online 17 October 2006", and carries the
 classification "MSC: 11B99; 54H99" and the keywords "3n + 1 Conjecture;
 Residue-class-wise affine mapping; Wildness criterion; Furstenberg topology".
-The held file is the publisher's PDF, fetched from
+The copy read is the publisher's PDF, fetched from
 `https://www.sciencedirect.com/science/article/pii/S0196885806001230/pdf` (the
 article's open-archive PDF link on ScienceDirect, whose per-request query string
 is not recorded). It has 7 PDF pages carrying the printed pages 322–328, the
 publisher's typeset file with a reliable text layer; the first page prints "©
-2006 Elsevier Inc. All rights reserved." and no license notice. Held as
-[kohl_2007_wildness_residue_class_wise_affine.pdf](kohl_2007_wildness_residue_class_wise_affine.pdf):
-154,048 bytes.
+2006 Elsevier Inc. All rights reserved." and no license notice. The copy read
+was `kohl_2007_wildness_residue_class_wise_affine.pdf`
+(154,048 bytes).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 Kohl's later papers carded at
 [[kohl_2010_residue_class_simple_group/_index|Kohl (2010)]] and

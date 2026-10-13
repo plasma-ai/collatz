@@ -2,7 +2,7 @@
 name: cassaigne_2002_intermediate_complexity
 title: "Cassaigne (2002): infinite words of intermediate complexity"
 desc: |
-  Cassaigne (2002), DLT 2002, LNCS 2450, pages 173–184: PDF held; claims
+  Cassaigne (2002), DLT 2002, LNCS 2450, pages 173–184: PDF read; claims
   checked. Theorem 3 (page 178) gives, for each admissible growth
   function phi, a uniformly recurrent word on {0, 1} with
   log_2 p(n) ~ phi(n); its Example phi(n) = sqrt(n) (pages 183–184) is
@@ -14,14 +14,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:55:27Z
-updated: 2026-10-07T10:05:26Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Cassaigne (2002): infinite words of intermediate complexity
 
 [[_index|..]]
-
-[[cassaigne_2002_intermediate_complexity/cassaigne_2002_intermediate_complexity.pdf|cassaigne_2002_intermediate_complexity.pdf]]: ...
 
 ***
 
@@ -43,16 +41,19 @@ CNRS UPR 9016 / FRUMAM, Marseille) and the abstract: two constructions
 of infinite words whose complexity function grows faster than any
 polynomial and slower than any exponential, the first simple but not
 uniformly recurrent, the second uniformly recurrent with the growth of
-the complexity function chosen in a large family. The held file is the
+the complexity function chosen in a large family. The copy read is the
 publisher's PDF, Springer's per-chapter download through
 `https://doi.org/10.1007/3-540-45005-X_15` (read 2026-09-22, the
 chapter is not open access; the file prints no license notice, and this
 card claims no redistribution right). It has 12 PDF pages carrying the
 printed pages 173–184, the
 publisher's typeset file with a reliable text layer; no download stamp
-or license notice is printed. Held as
-[cassaigne_2002_intermediate_complexity.pdf](cassaigne_2002_intermediate_complexity.pdf):
-248,822 bytes.
+or license notice is printed. The copy read was
+`cassaigne_2002_intermediate_complexity.pdf`
+(248,822 bytes).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

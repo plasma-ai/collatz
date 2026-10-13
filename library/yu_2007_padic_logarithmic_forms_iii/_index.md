@@ -8,20 +8,18 @@ desc: |
   (1.5) and other hypotheses; its first consequence drops (1.5) and
   reads n C_0(n, d, 𝔭) h_1 ⋯ h_n log B, with n C_0 = 1.5315e11 at
   (n, d, p) = (2, 1, 2), one route's figure. Named on three routes.
-  Publisher's PDF held; claims checked for Section 1 and Theorems I–II;
+  Publisher's PDF read; claims checked for Section 1 and Theorems I–II;
   proofs unread.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:24:11Z
-updated: 2026-10-07T19:46:31Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Yu (2007): p-adic logarithmic forms and group varieties III
 
 [[_index|..]]
-
-[[yu_2007_padic_logarithmic_forms_iii/yu_2007_padic_logarithmic_forms_iii.pdf|yu_2007_padic_logarithmic_forms_iii.pdf]]: ...
 
 ***
 
@@ -41,28 +39,29 @@ records the title, volume, issue and year with no page field and an
 issue date of 20 January 2007; the page range 187–280 of the HKUST
 institutional repository record for the DOI
 (`https://hdl.handle.net/1783.1/34013`, "Forum Mathematicum, v. 19, (2),
-p. 187-280") and of the corpus's own citation is the print's. The held
-file is the publisher's PDF, De Gruyter's per-article download,
-fetched through
+p. 187-280") and of the corpus's own citation is the print's. The file read is
+the publisher's PDF, De Gruyter's per-article download, fetched through
 `https://doi.org/10.1515/FORUM.2007.009` (the paper is not open access;
 the file prints no license notice, and this card claims no
 redistribution right). It has 94 PDF pages carrying the printed pages
 187–280, the publisher's typeset file (a 2006 Acrobat Distiller file)
 with a text layer that renders the mathematics through symbol-font
 substitutions, so displays must be read on the page images; no download
-stamp or license notice is printed on the pages read. Held as
-[yu_2007_padic_logarithmic_forms_iii.pdf](yu_2007_padic_logarithmic_forms_iii.pdf):
-696,612 bytes.
+stamp or license notice is printed on the pages read. The copy read was
+`yu_2007_padic_logarithmic_forms_iii.pdf`
+(696,612 bytes).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 Parts I and II of the series are *P-adic logarithmic forms and group
 varieties I*, J. reine angew. Math. **502** (1998), 29–92, DOI
 10.1515/crll.1998.090, and *II*, Acta Arith. **89** (1999), no. 4,
-337–378, DOI 10.4064/aa-89-4-337-378 (Crossref); both are carded and
-held, at [[yu_1998_padic_logarithmic_forms_i/_index|Yu (1998)]]
-and [[yu_1999_padic_logarithmic_forms_ii/_index|Yu (1999)]],
-each card carrying its own read status; Yu's Acta Math. 211 (2013) paper
-is not carded. The 1989 Acta Arith. paper behind de Weger's Lemma 2.6 is
-carded at
+337–378, DOI 10.4064/aa-89-4-337-378 (Crossref); both are carded, at
+[[yu_1998_padic_logarithmic_forms_i/_index|Yu (1998)]] and
+[[yu_1999_padic_logarithmic_forms_ii/_index|Yu (1999)]], each card carrying its
+own read status; Yu's Acta Math. 211 (2013) paper is not carded. The 1989 Acta
+Arith. paper behind de Weger's Lemma 2.6 is carded at
 [[yu_1989_linear_forms_padic_logarithms/_index|Yu (1989)]].
 
 ## Digest and reading status

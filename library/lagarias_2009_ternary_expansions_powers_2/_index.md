@@ -7,14 +7,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T22:30:32Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Lagarias (2009): Ternary expansions of powers of 2
 
 [[_index|..]]
-
-[[lagarias_2009_ternary_expansions_powers_2/lagarias_2009_ternary_expansions_powers_2.pdf|lagarias_2009_ternary_expansions_powers_2.pdf]]: ...
 
 [[lagarias_2009_ternary_expansions_powers_2/theorem_1_4|theorem_1_4]]: Theorem 1.4 bounds digit-omitting doubling times uniformly over nonzero 3-adic inputs.
 
@@ -25,12 +23,15 @@ updated: 2026-10-07T22:30:32Z
 Jeffrey C. Lagarias, *Ternary expansions of powers of 2*, Journal of the
 London Mathematical Society 79 (2009), 562–588,
 [DOI](https://doi.org/10.1112/jlms/jdn080).
-Statements inspected in [arXiv:math/0512006v4](https://arxiv.org/abs/math/0512006v4),
-11 July 2008, a 28-page preprint.
-The inspected version is retained unchanged. Held as
-[lagarias_2009_ternary_expansions_powers_2.pdf](lagarias_2009_ternary_expansions_powers_2.pdf):
-282,733 bytes. The arXiv record names arXiv's non-exclusive distribution license
-(arXiv:math/0512006), every other right reserved.
+Statements inspected in
+[arXiv:math/0512006v4](https://arxiv.org/abs/math/0512006v4), 11 July 2008, a
+28-page preprint. The copy read was
+`lagarias_2009_ternary_expansions_powers_2.pdf`
+(282,733 bytes). The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:math/0512006), every other right reserved.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

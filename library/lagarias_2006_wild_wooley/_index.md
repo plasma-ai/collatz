@@ -7,14 +7,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-08T03:40:38Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Lagarias (2006): Wild and Wooley Numbers
 
 [[_index|..]]
-
-[[lagarias_2006_wild_wooley/lagarias_2006_wild_wooley.pdf|lagarias_2006_wild_wooley.pdf]]: ...
 
 [[lagarias_2006_wild_wooley/theorem_2_1|theorem_2_1]]: Decidability and a generator-product witness for each positive rational in the Wooley semigroup.
 
@@ -29,8 +27,11 @@ The inspected [primary full text](https://arxiv.org/pdf/math/0411141v2) is
 No general redistribution permission was verified under the legacy arXiv
 license: the abstract page reads "assumed 1991-2003 license"
 (https://arxiv.org/abs/math/0411141v2, read 2026-10-02), every other right
-reserved. Held as
-[lagarias_2006_wild_wooley.pdf](lagarias_2006_wild_wooley.pdf): 141,602 bytes.
+reserved. The copy read was
+`lagarias_2006_wild_wooley.pdf` (141,602 bytes).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 **Read status: claims checked for Theorem 2.1, preprint p. 4**, and the
 semigroup and irreducibility definitions in Section 1. The proof structure was

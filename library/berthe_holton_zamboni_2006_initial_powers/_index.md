@@ -10,14 +10,12 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T15:13:08Z
-updated: 2026-10-07T20:08:07Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Berthé–Holton–Zamboni (2006): initial powers of Sturmian sequences
 
 [[_index|..]]
-
-[[berthe_holton_zamboni_2006_initial_powers/berthe_holton_zamboni_2006_initial_powers.pdf|berthe_holton_zamboni_2006_initial_powers.pdf]]: ...
 
 [[berthe_holton_zamboni_2006_initial_powers/proposition_3_3|proposition_3_3]]: The exact prefix power of a primitive word repeated at least twice at
 the start of a Sturmian sequence, from its S-adic digits, with the
@@ -48,11 +46,14 @@ title, the 1991 MSC line "Primary 37B10; Secondary 37A25,11J70,68R15" and NSF
 grant acknowledgments). Page numbers below refer to this copy. The version of
 record was not inspected — the publisher sells it, the free Polish digital
 library does not carry volume 122, and no arXiv version was located — so
-statement numbering and wording in print may differ from the preprint. Held as
-[berthe_holton_zamboni_2006_initial_powers.pdf](berthe_holton_zamboni_2006_initial_powers.pdf):
-318,900 bytes. The copy carries no printed usage notice, and no redistribution
+statement numbering and wording in print may differ from the preprint. The copy
+read was `berthe_holton_zamboni_2006_initial_powers.pdf`
+(318,900 bytes). The copy carries no printed usage notice, and no redistribution
 license has been verified; as an author preprint it has no publisher page, and
 its term is unstated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

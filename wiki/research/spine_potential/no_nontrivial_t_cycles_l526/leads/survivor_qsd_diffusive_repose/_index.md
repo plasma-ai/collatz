@@ -102,7 +102,7 @@ Champagnat-Villemonais (A1)/(A2) import
 `E_delta`. Landing delivers the stratified start-side law
 `P_x(log2 L_r <= y r) <= 2^(-g(y) r)` modulo the smooth-moduli
 multiplicity input (the sibling's named hole) and the divisor-sum
-assembly. Citation verified at statement level against the held arXiv
+assembly. Citation verified at statement level against the arXiv
 v1 and v2: Champagnat–Villemonais, PTRF 164 (2016)
 (`library/champagnat_villemonais_2016`). Not held and not verified: the
 Champagnat–Villemonais EJP 28 (2023) paper and Eberhard–Varjú, PTRF 179

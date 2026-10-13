@@ -166,7 +166,7 @@ L565's financing legs and primary charge route; L566's re-scoped template
 and its named obligations; and the three filed leads linked above.
 The Gouillon, Laurent-Mignotte-Nesterenko, Holte, and Diaconis-Fulman
 texts are tier-0 literature context, consumed by nothing; Gouillon
-2006 is held on
+2006 is carded on
 [[../library/gouillon_2006_two_logarithms/_index|its library card]],
 the other three nowhere.
 

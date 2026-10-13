@@ -16,7 +16,7 @@ sources:
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T00:00:00Z
-updated: 2026-10-07T20:54:50Z
+updated: 2026-10-13T05:32:02Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market
@@ -44,8 +44,8 @@ its normalization, nondegeneracy, and recovery lemmas.
 pointer, implication direction, twin behavior, and carrying
 claims with tiers.
 
-[[research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/source_notes|source_notes]]: The source audit: held primary sources with digests, what each
-verdict consumed from each, and the held-source scoping for the
+[[research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/source_notes|source_notes]]: The source audit: primary sources with digests, what each
+verdict consumed from each, and the source scoping for the
 Simons-de Weger cycle-exclusion figure.
 
 ***

@@ -58,9 +58,9 @@ arXiv:math/0201102); A. V. Kontorovich and J. C. Lagarias,
 arXiv:0910.1944, Theorems 5.1-5.2; A. Kontorovich and Ya. G. Sinai,
 "Structure theorem for (d,g,h)-maps", Bull. Braz. Math. Soc. (N.S.)
 33 (2002), no. 2, 213-224. The library holds the restatement:
-[[../library/kontorovich_lagarias_2009_stochastic_models/kontorovich_lagarias_2009_stochastic_models.pdf|the
+the
 held Kontorovich-Lagarias scan prints both theorems in sec. 5.1
-(pp. 28-29), attributing them to Sinai and Kontorovich-Sinai]], on
+(pp. 28-29), attributing them to Sinai and Kontorovich-Sinai, on
 [[../library/collatz_stochastic_models|the stochastic-models
 shelf]]; the Sinai and Kontorovich--Sinai primary texts are not
 held. On the corpus side the realizer content is carried at

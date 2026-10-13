@@ -32,7 +32,7 @@ version is not open access and no arXiv or author-page copy exists (the
 copies floating on academia.edu/ResearchGate are not legitimate
 open-access sources). The primary text: a sum-product theorem in F_p
 and the derived exponential-sum bounds over subgroups of order at
-least p^delta. An expository account of the proof is held as
+least p^delta. An expository account of the proof is carded as
 [[kowalski_2024_exponential_sums_small_subgroups/_index|Kowalski (2024)]],
 which proves a version of the Balog-Szemeredi-Gowers theorem and quotes the
 Bourgain-Katz-Tao sum-product theorem without proof. That card records the

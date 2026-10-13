@@ -228,8 +228,7 @@ Author-recorded (tier 0): no independent verification record (revision,
 scope, verdict) is retained under `evidence/verify/`; the standing rests
 on the proof and evidence named here.
 
-**Literature.** The printed chain this anatomy dissects is
-shelf-held:
+**Literature.** The printed chain this anatomy dissects is carded on the shelf:
 [[../library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms shelf's
 Simons-de Weger 2010 card grounds the whole printed inventory --
 Lemma 4/Corollary 5, Lemmas 6, 7, and 12, Theorem 3(d) with its

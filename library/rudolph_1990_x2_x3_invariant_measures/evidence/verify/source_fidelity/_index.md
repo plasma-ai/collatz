@@ -42,7 +42,7 @@ from the source card's provenance line: the source card `_index.md`,
 each reviewed path and the consumer slice bounds to those snapshots.
 
 The primary was the held
-[PDF](../../../rudolph_1990_x2_x3_invariant_measures.pdf) on the
+PDF on the
 [source card](../../../_index.md).
 Admitted file pages were **1, 2, 3, 4, 5, 10 and 11**, corresponding to printed
 395–399, 404 and 405. On file page 10 only the named Lebesgue measure and the

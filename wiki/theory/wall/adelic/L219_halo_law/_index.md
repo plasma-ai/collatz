@@ -125,7 +125,7 @@ constructed several times, apparently first in Lagarias (1985)
 their Corollary A.3 (page 13) makes such a solenoidal bijection a
 2-adic isometry
 ([[../library/bernstein_lagarias_1996_conjugacy_map/_index|the
-analytic shelf's held Bernstein–Lagarias conjugacy card]] is the
+analytic shelf's Bernstein–Lagarias conjugacy card]] is the
 attribution's source — attribution only; the proof here is
 self-contained, and the paper treats d = +1, the d = -1 twin falling
 under its ax + b generalization). The halo law is that isometry read at the

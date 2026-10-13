@@ -61,9 +61,9 @@ of the conjectural 5x+1 display. Supporting Markov-chain frame:
 G. M. Leigh, "A Markov process underlying the generalized Syracuse
 algorithm", Acta Arithmetica 46 (1986), 125-143 (MR 87i:11099). All
 three pin against
-[[../library/lagarias_2003_annotated_bibliography_1/lagarias_2003_annotated_bibliography_1.pdf|the
+the
 shelf's Lagarias annotated bibliography, part I -- entries 123, 122,
-and 114 respectively]].
+and 114 respectively.
 
 **What this upgrades.** The corpus's other falsifier for
 a.e.-transfer instruments is conjectural: the believed-divergent

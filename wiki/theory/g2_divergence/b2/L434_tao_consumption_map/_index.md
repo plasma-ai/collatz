@@ -94,8 +94,8 @@ froze (Ax4 phase, Ax5 joint equidistribution) and matches it,
 object by object, against the mechanism of Tao's almost-bounded-values
 theorem (arXiv 1909.03562: min orbit value < f(N) for almost all N in
 logarithmic density, for any f -> infinity;
-[[../library/tao_2019_almost_all_orbits/_index|the analytic shelf's held Tao card
-records the held arXiv:1909.03562v7 and its exact statement coverage;
+[[../library/tao_2019_almost_all_orbits/_index|the analytic shelf's Tao card
+records the arXiv:1909.03562v7 and its exact statement coverage;
 the canonical source pin is available, while class adoption remains
 with the character_sum_import door]]). The deliverable is the
 consumption map (T4): a complete inventory of what the mechanism
@@ -110,7 +110,7 @@ remains between Ax1-Ax5 and TaoCC is exactly two items, each a door
 below: the first-passage/restart implication [GAP-FP], and the
 character-sum decay import [IMPORT-CS]. The
 [[../library/tao_2019_almost_all_orbits/proposition_1_17|canonical Proposition 1.17]]
-pins the source quantifiers on printed/file page 12 of the held v7.
+pins the source quantifiers on printed/file page 12 of the v7.
 Its adoption for the class variables remains a separate obligation;
 this source reading closes neither [IMPORT-CS] nor [GAP-FP]. The per-member verdicts on who satisfies
 Ax4/Ax5 are the compliance claim

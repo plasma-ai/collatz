@@ -6,20 +6,18 @@ desc: |
   (page 43) is the finite parity-vector bijection with the affine form of
   the N-th iterate along a residue class; Theorem 2 (page 45) gives natural
   density one to the integers with some iterate below the start. Publisher's
-  open-archive PDF held; Theorem 1, its Corollary and Theorem 2 claims
+  open-archive PDF read; Theorem 1, its Corollary and Theorem 2 claims
   checked on the page images; proofs not verified.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-08T03:40:38Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Everett (1977): Iteration of the number-theoretic function
 
 [[_index|..]]
-
-[[everett_1977_iteration/everett_1977_iteration.pdf|everett_1977_iteration.pdf]]: ...
 
 ***
 
@@ -30,7 +28,7 @@ The [publisher record](https://www.sciencedirect.com/science/article/pii/0001870
 provides the citation and abstract and advertises an open-archive PDF under an
 Elsevier user license. No separate deposited version was inspected.
 
-The publisher's PDF is held: fetched from
+The copy read is the publisher's PDF, fetched from
 `https://www.sciencedirect.com/science/article/pii/0001870877900871/pdf` (the
 article's open-archive PDF link on ScienceDirect, whose per-request query
 string is not recorded). It has 4 PDF pages carrying the
@@ -38,8 +36,8 @@ printed pages 42–45, a 2003 Acrobat Capture scan with an OCR text layer that
 garbles the displays; the first page prints the running head "ADVANCES IN
 MATHEMATICS 25, 42-45 (1977)", the author's affiliation at the Los Alamos
 Scientific Laboratory, and "Copyright © 1977 by Academic Press, Inc. All rights
-of reproduction in any form reserved.", with no license notice. Held as
-[everett_1977_iteration.pdf](everett_1977_iteration.pdf): 186,114 bytes.
+of reproduction in any form reserved.", with no license notice. The copy read
+was `everett_1977_iteration.pdf` (186,114 bytes).
 
 No redistribution permission is inferred from the open-archive label.
 
@@ -49,7 +47,7 @@ No redistribution permission is inferred from the open-archive label.
 (page 44) and Theorem 2 (page 45), together with the definitions they depend
 on: the map, display (1), and the iterate sequence, display (2), on page 42;
 the parity sequence, display (3), on pages 42–43; and the counting function
-A(M) on page 44. Every clause was read on the page images of the held file,
+A(M) on page 44. Every clause was read on the page images of the file read,
 whose file pages 1–4 carry the printed pages 42–45 (the text layer garbles
 every display, so it was not relied on). The proofs are not verified: the
 induction that proves Theorem 1 (pages 43–44) was not checked, and the
@@ -58,6 +56,9 @@ locate the constants named below. The paper's single reference, Uspensky
 (1937) for the probability inequality it uses, is not held. No result page is
 extracted; the statements below are the canonical corpus record of both
 theorems.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 **Setting (pages 42–43).** The paper iterates f(m) = m/2 for even m and
 f(m) = (3m+1)/2 for odd m, display (1) on page 42, which is the title's

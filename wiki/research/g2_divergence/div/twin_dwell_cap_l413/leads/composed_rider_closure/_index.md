@@ -73,7 +73,7 @@ supplier for j >= 4500, whose provenance grade travels with every such
 consumption]]. The remaining 3001 < q < q0 strip would close by best
 approximation over
 [[theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188's exact
-certified 202-term CF ladder of log2 3]]. Gouillon 2006 is held on
+certified 202-term CF ladder of log2 3]]. Gouillon 2006 is carded on
 [[../library/gouillon_2006_two_logarithms/_index|its library card]], whose
 page-image reading of Corollary 2.3 matches the (2, 3) specialization; the
 Laurent-Mignotte-Nesterenko text is not held, and the nearest cards on the

@@ -15,7 +15,7 @@ license:
   rozier_2017_lower_bound_hypothesis_arxiv_v4.pdf: reserved
   rozier_2017_lower_bound_hypothesis_journal.pdf: reserved
 created: 2026-09-09T18:03:29Z
-updated: 2026-10-07T19:40:59Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Rozier (2017): the 3x+1 problem, a lower bound hypothesis
@@ -47,10 +47,6 @@ and n_{j,k} = (2/3)^k (b_k(j − k) 2^{j−k} − 1) − 1, b_k(l) = 2^{-l} mod
 b_k(l) ≥ 3^k/(e (l + k)^D), is the conjectural discrete-log floor LBH
 roughly amounts to here.
 
-[[rozier_2017_lower_bound_hypothesis/rozier_2017_lower_bound_hypothesis_arxiv_v4.pdf|rozier_2017_lower_bound_hypothesis_arxiv_v4.pdf]]: ...
-
-[[rozier_2017_lower_bound_hypothesis/rozier_2017_lower_bound_hypothesis_journal.pdf|rozier_2017_lower_bound_hypothesis_journal.pdf]]: ...
-
 [[rozier_2017_lower_bound_hypothesis/theorem_2_6|theorem_2_6]]: For 1 ≤ q < j with r = q/j ≤ log₃ 2 = 0.630… and n ∈ I(j, q) whose
 terms n, T(n), …, T^{(j)}(n) are all distinct, n ≥ j^{-1/6} 2^{(1−ρr)j}
 (ρ = log₂ 3); if also r ≤ r_H = 0.609089767…, then
@@ -69,24 +65,27 @@ Euclid
 (`https://projecteuclid.org/journals/functiones-et-approximatio-commentarii-mathematici/volume-56/issue-1/The-3x1-problem-a-lower-bound-hypothesis/10.7169/facm/1583.pdf`),
 17 pages, its first-page header reading "Functiones et Approximatio",
 "56.1 (2017), 7–23" and "doi: 10.7169/facm/1583" on three lines; PDF page n
-is printed page n + 6, and page numbers below are the printed ones. Held as
-[rozier_2017_lower_bound_hypothesis_journal.pdf](rozier_2017_lower_bound_hypothesis_journal.pdf):
-554,430 bytes. The preprint [arXiv:1510.01610](https://arxiv.org/abs/1510.01610)
-(v1 6 October 2015 to v4 17 November 2016, "to appear in Functiones et
-Approximatio") was also fetched (`https://arxiv.org/pdf/1510.01610`, served as
-v4): 18 pages, stamp "arXiv:1510.01610v4 [math.NT] 17 Nov 2016". Held as
-[rozier_2017_lower_bound_hypothesis_arxiv_v4.pdf](rozier_2017_lower_bound_hypothesis_arxiv_v4.pdf):
-211,826 bytes. For the journal file, Project Euclid's article page shows
-"Rights: Copyright © 2017 Adam Mickiewicz University" and names no license
-(https://doi.org/10.7169/facm/1583, read 2026-10-02); for the arXiv file, the
-arXiv record names arXiv's non-exclusive distribution license
-(arXiv:1510.01610); every other right is reserved for both. The statements
-consumed below carry the same numbers in both versions, and the same wording
-up to three changes: Hypothesis 2.2 counts "q odd integers" in v4 and "q odd
-terms" in print, Lemma 2.5 runs over the odd terms of "the finite sequence" in
-v4 and of "the sequence" in print, and the proof of Lemma 2.4 says "any
-integer m" in v4 and "any odd integer m" in print. Neither file prints a usage
-notice.
+is printed page n + 6, and page numbers below are the printed ones. The copy
+read was `rozier_2017_lower_bound_hypothesis_journal.pdf`
+(554,430 bytes). The preprint
+[arXiv:1510.01610](https://arxiv.org/abs/1510.01610) (v1 6 October 2015 to v4 17
+November 2016, "to appear in Functiones et Approximatio") was also fetched
+(`https://arxiv.org/pdf/1510.01610`, served as v4): 18 pages, stamp
+"arXiv:1510.01610v4 [math.NT] 17 Nov 2016". The copy read was
+`rozier_2017_lower_bound_hypothesis_arxiv_v4.pdf` (211,826 bytes). For the
+journal file, Project Euclid's article page shows "Rights: Copyright © 2017 Adam
+Mickiewicz University" and names no license (https://doi.org/10.7169/facm/1583,
+read 2026-10-02); for the arXiv file, the arXiv record names arXiv's
+non-exclusive distribution license (arXiv:1510.01610); every other right is
+reserved for both. The statements consumed below carry the same numbers in both
+versions, and the same wording up to three changes: Hypothesis 2.2 counts "q odd
+integers" in v4 and "q odd terms" in print, Lemma 2.5 runs over the odd terms of
+"the finite sequence" in v4 and of "the sequence" in print, and the proof of
+Lemma 2.4 says "any integer m" in v4 and "any odd integer m" in print. Neither
+file prints a usage notice.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 Rozier's other items cited in the corpus are different sources: the
 parity-sequences paper (Integers 19 (2019), A8; arXiv:1805.00133) is not

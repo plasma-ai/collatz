@@ -76,7 +76,7 @@ no. 1, 125-146, doi 10.5802/jtnb.537 -- open access at the journal;
 main result Theorem 2.1, real-pair specialization Corollary 2.3,
 proved by interpolation determinants in Schneider's method: no Pade
 approximants, no shared author, no shared primary with the
-Rhin 1987 / Wu 2000 chain. Gouillon 2006 is held on
+Rhin 1987 / Wu 2000 chain. Gouillon 2006 is carded on
 [[../library/gouillon_2006_two_logarithms/_index|its library card,
 which reads Corollary 2.3 on the page images of page 128]]; LMN 1995
 is not held. The other nearest held texts sit on

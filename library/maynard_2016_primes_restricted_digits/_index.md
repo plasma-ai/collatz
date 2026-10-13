@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T19:34:21Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Maynard (2016): Primes with restricted digits
@@ -20,26 +20,27 @@ updated: 2026-10-07T19:34:21Z
 and its exact examined inputs.
 
 [[maynard_2016_primes_restricted_digits/lemma_10_1|lemma_10_1]]: Maynard's Lemma 10.1: the decimal normalized Fourier bound, its exact
-modulus hypotheses, and the immediate definitions in the held v2.
-
-[[maynard_2016_primes_restricted_digits/maynard_2016_primes_restricted_digits.pdf|maynard_2016_primes_restricted_digits.pdf]]: ...
+modulus hypotheses, and the immediate definitions in the v2 read.
 
 ***
 
 ## Source
 
-[[maynard_2016_primes_restricted_digits/maynard_2016_primes_restricted_digits.pdf|maynard_2016_primes_restricted_digits.pdf]] is the canonical source.
+maynard_2016_primes_restricted_digits.pdf is the canonical source.
 
-The held PDF identifies James Maynard, *Primes with restricted digits*,
+The PDF read identifies James Maynard, *Primes with restricted digits*,
 arXiv:1604.01041v2 [math.NT], in its first-page margin. The folder's 2016
-identifier does not date this held revision. The earlier holding record reports
-70 PDF pages. Held as
-[maynard_2016_primes_restricted_digits.pdf](maynard_2016_primes_restricted_digits.pdf):
-693,499 bytes. The arXiv record names arXiv's non-exclusive distribution license
-(arXiv:1604.01041), every other right reserved. The earlier record also reports
-preservation of its original filename and bytes. That history, the total page
-count, publication and provenance metadata, and redistribution terms were not
-verified by the scoped examination below.
+identifier does not date this revision. The earlier holding record reports
+70 PDF pages. The copy read was
+`maynard_2016_primes_restricted_digits.pdf`
+(693,499 bytes). The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:1604.01041), every other right reserved. The earlier record also
+reports preservation of its original filename and bytes. That history, the total
+page count, publication and provenance metadata, and redistribution terms were
+not verified by the scoped examination below.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 Lemma 10.1 is on printed page 33 (PDF index 32, counting from zero).
 Its immediate notation and definition locations are printed pages 1, 5 and 6
@@ -51,17 +52,16 @@ coverage; the independent reviewer's later context reading is recorded below.
 
 ## Digest and reading status
 
-James Maynard, *Primes with restricted digits*, arXiv:1604.01041v2 (held
-revision; publication recorded here as Invent. Math.
-217 (2019) 127-218; 70 pp.). Proves there are infinitely
-many primes with no digit a0 in their decimal expansion: Theorem 1.1 (printed
-page 2) gives #{p in A} ≍ #A/log X ≍ X^{log 9/log 10}/log X for the set A of
-numbers below X with no digit a0 (X ≥ 4), an order of magnitude with absolute
-constants rather than an asymptotic -- by the Hardy-Littlewood circle method
-driven by the Fourier structure of digit-restricted sets. The strongest
-supply-not-packing template for far-band counting of digit-constrained
-survivors at density x^c: the theorem shape wanted by three obligations of
-the g2 front --
+James Maynard, *Primes with restricted digits*, arXiv:1604.01041v2 (revision
+read; publication recorded here as Invent. Math. 217 (2019) 127-218; 70 pp.).
+Proves there are infinitely many primes with no digit a0 in their decimal
+expansion: Theorem 1.1 (printed page 2) gives #{p in A} ≍ #A/log X ≍ X^{log
+9/log 10}/log X for the set A of numbers below X with no digit a0 (X ≥ 4), an
+order of magnitude with absolute constants rather than an asymptotic -- by the
+Hardy-Littlewood circle method driven by the Fourier structure of
+digit-restricted sets. The strongest supply-not-packing template for far-band
+counting of digit-constrained survivors at density x^c: the theorem shape wanted
+by three obligations of the g2 front --
 [[../wiki/research/g2_divergence/exact_factorization_l393/doors/two_band_residual/_index|L393's
 two-band-residual door, whose obstruction O1 is a far-band supply theorem at any
 exponent c < 1 -- beaten below capacity by supply, not per-block packing]],

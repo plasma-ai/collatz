@@ -78,8 +78,8 @@ problem. I. Tree-search method", Mathematics of Computation 64(209)
 for the depth-30 row (N^-(30) = 2747, g^-(30) = 1.302053, the
 minorizing vector's nonzero entries printed in full), Lemma 3.1 and
 bound (3.9) for the Chernoff step, Table 3.1 for the gamma*_k ladder
-([[../library/applegate_lagarias_1995_density_bounds_1/applegate_lagarias_1995_density_bounds_1.pdf|the
-held source on the analytic shelf]]). Two honesty notes read off the
+(the
+held source on the analytic shelf). Two honesty notes read off the
 same tables against the rung interface: (i) the printed gamma*_k
 ladder clears 41/64 only in its last few rows (the tail runs 0.629568
 -> 0.636608 -> 0.643504 -> 0.649338 -> 0.654717), so a re-derivation

@@ -10,14 +10,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:42:08Z
-updated: 2026-10-07T19:40:41Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Rochev (2010): linear independence measures for q-series values
 
 [[_index|..]]
-
-[[rochev_2010_q_hypergeometric_measures/rochev_2010_q_hypergeometric_measures.pdf|rochev_2010_q_hypergeometric_measures.pdf]]: ...
 
 [[rochev_2010_q_hypergeometric_measures/theorem_1|theorem_1]]: Theorem 1 (page 1): for q = q_1/q_2 with |q_1| > |q_2| and points
 alpha_j with alpha_j/alpha_k not in q^Z and alpha_j not in P(0) q^{Z>0},
@@ -37,11 +35,14 @@ carries no journal reference, and no DOI beyond the arXiv-issued one is
 asserted. The footnote on page 1 records support by RFBR grant
 09-01-00371a. Inspected copy: the arXiv PDF
 (`https://arxiv.org/pdf/1006.5413`, stamp "arXiv:1006.5413v1 [math.NT]
-28 Jun 2010"); page numbers below refer to it. Held as
-[rochev_2010_q_hypergeometric_measures.pdf](rochev_2010_q_hypergeometric_measures.pdf):
-131,037 bytes. The arXiv record names arXiv's non-exclusive distribution license
-(arXiv:1006.5413), every other right reserved. No redistribution license
+28 Jun 2010"); page numbers below refer to it. The copy read was
+`rochev_2010_q_hypergeometric_measures.pdf`
+(131,037 bytes). The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:1006.5413), every other right reserved. No redistribution license
 is verified, and the copy carries no printed usage notice.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 **Not the arXiv version of the Izvestiya paper.** This note and
 I. P. Rochev, *On linear independence of values of certain q-series*,

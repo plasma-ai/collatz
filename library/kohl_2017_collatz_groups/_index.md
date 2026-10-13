@@ -13,14 +13,12 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T18:08:05Z
-updated: 2026-10-07T22:30:46Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Kohl (2017): the Collatz conjecture in a group theoretic context
 
 [[_index|..]]
-
-[[kohl_2017_collatz_groups/kohl_2017_collatz_groups.pdf|kohl_2017_collatz_groups.pdf]]: ...
 
 [[kohl_2017_collatz_groups/proposition_2_2|proposition_2_2]]: With a = τ_{0(2),1(2)}, b = τ_{1(2),2(4)}, c = τ_{1(4),2(6)}, the group
 G_T = ⟨a, b, c⟩ < CT(Z) acts transitively on N_0 if and only if the
@@ -63,16 +61,18 @@ Journal of Group Theory **20** (2017), no. 5, 1025–1030, DOI
 adds MR3692062 and Zbl 1400.20022). The inspected copy is the author's
 preprint, linked from that list as the article's download and cited by
 the corpus at this address
-(`https://stefan-kohl.github.io/articles/collatzgroups.pdf`). Held as
-[kohl_2017_collatz_groups.pdf](kohl_2017_collatz_groups.pdf): 181,728
-bytes. It has 5 pages, pdfTeX, same title, no journal
-header, a 2010 Mathematics Subject Classification footnote (20B22, 11B99).
-The journal version (6 printed pages) was not inspected; its statement
-numbering and pagination are not verified against the preprint, whose page
-numbers are used below. It prints no usage notice, and as an author copy
+(`https://stefan-kohl.github.io/articles/collatzgroups.pdf`). The copy read was
+`kohl_2017_collatz_groups.pdf` (181,728 bytes). It has 5 pages, pdfTeX, same
+title, no journal header, a 2010 Mathematics Subject Classification footnote
+(20B22, 11B99). The journal version (6 printed pages) was not inspected; its
+statement numbering and pagination are not verified against the preprint, whose
+page numbers are used below. It prints no usage notice, and as an author copy
 it has no publisher page; the term is unstated. The paper's reference [5]
 is [[kohl_2010_residue_class_simple_group/_index|Kohl's Math. Z.
 264 (2010) paper]], carded separately.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

@@ -10,7 +10,7 @@ tags: []
 sources:
 - J.-H. Evertse, H. P. Schlickewei, and W. M. Schmidt, Linear equations in variables
   which lie in a multiplicative group, Ann. of Math. 155 (2002), 807-836, Theorem
-  1.1 (page 2 of the held author preprint).
+  1.1 (page 2 of the author preprint).
 created: 2026-09-05T00:36:37Z
 updated: 2026-10-07T07:08:31Z
 ---
@@ -45,12 +45,12 @@ location of any exceptional solution.
 ## Proof and read status
 
 **Read status: claims checked; proof not verified.** The source statement
-is Theorem 1.1 on page 2 of the held author preprint (PDF page 2; the
+is Theorem 1.1 on page 2 of the author preprint (PDF page 2; the
 copy carries no journal pagination, and the published page was not
 checked), together with its preceding definitions and following
 coefficient-uniformity paragraph.
 The published proof is in the
-[[evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf|held source]];
+source;
 it is imported, not re-proved in this repository.
 
 [[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's primary

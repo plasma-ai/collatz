@@ -7,21 +7,19 @@ desc: |
   at nonzero rational x for rational a = s/r with |s| > |r|^{(3+√5)/2}
   (Satz I, page 63), by a Hermite-type method whose optimized window
   (13)–(14), page 71, is the golden window γ < (3−√5)/2 the L601 and
-  L527 q-difference leads cite via Zudilin (2005). Göttingen scan held
+  L527 q-difference leads cite via Zudilin (2005). Göttingen scan read
   (page images); claims checked for Satz I, Satz II and the window;
   proof read, not verified.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-22T06:37:38Z
-updated: 2026-10-07T11:29:05Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Tschakaloff (1919): arithmetic properties of the series Σ x^ν a^{−ν(ν−1)/2}
 
 [[_index|..]]
-
-[[tschakaloff_1919_arithmetic_properties_theta_series/tschakaloff_1919_arithmetic_properties_theta_series.pdf|tschakaloff_1919_arithmetic_properties_theta_series.pdf]]: ...
 
 ***
 
@@ -31,7 +29,7 @@ Ljubomir Tschakaloff, *Arithmetische Eigenschaften der unendlichen Reihe
 Σ_{ν=0}^{∞} x^ν a^{−ν(ν−1)/2}*, Mathematische Annalen **80** (1919),
 62–74. DOI [10.1007/BF01463235](https://doi.org/10.1007/BF01463235). The
 title page (62) names the author "in Sofia" and page 74 is dated "Sofia,
-den 2. Mai 1918". The held file is the Göttingen digitization centre's
+den 2. Mai 1918". The copy read is the Göttingen digitization centre's
 scan of the volume,
 `https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0080/LOG_0014.pdf`:
 14 PDF pages, of which page 1 is the centre's cover
@@ -40,9 +38,12 @@ sheet (the work's record, Mathematische Annalen, Leipzig 1919, PPN
 educational, research and private purposes, publication and reproduction
 reserved to the library's written permission) and pages 2–14 carry the
 printed pages 62–74, one per PDF page, as page images with no text layer;
-only the cover sheet has text. Held as
-[tschakaloff_1919_arithmetic_properties_theta_series.pdf](tschakaloff_1919_arithmetic_properties_theta_series.pdf):
-1,005,998 bytes.
+only the cover sheet has text. The copy read was
+`tschakaloff_1919_arithmetic_properties_theta_series.pdf`
+(1,005,998 bytes).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -181,7 +182,7 @@ extension). The linear-independence results the corpus knows from
 are attributed there to Tschakaloff's 1921 sequel, which is not held.
 This difference between the note's introduction and the print is
 recorded here; the Zudilin card records that credit as the
-introduction's (page 1), the held print proving irrationality alone
+introduction's (page 1), the print read proving irrationality alone
 (Satz I and Satz II, page 63), and links this card. Bundschuh's 1974
 sharpening (Portugal. Math. 33) is not held. The series f of
 [[vaananen_wallisser_1989_tschakaloff_independence/_index|Väänänen–Wallisser (1989)]]

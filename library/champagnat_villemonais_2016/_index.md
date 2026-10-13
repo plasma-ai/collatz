@@ -15,16 +15,12 @@ license:
   champagnat_villemonais_2016_arxiv_v1.pdf: reserved
   champagnat_villemonais_2016_arxiv_v2.pdf: reserved
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-07T19:24:25Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Champagnat–Villemonais (2016): exponential QSD convergence
 
 [[_index|..]]
-
-[[champagnat_villemonais_2016/champagnat_villemonais_2016_arxiv_v1.pdf|champagnat_villemonais_2016_arxiv_v1.pdf]]: ...
-
-[[champagnat_villemonais_2016/champagnat_villemonais_2016_arxiv_v2.pdf|champagnat_villemonais_2016_arxiv_v2.pdf]]: ...
 
 [[champagnat_villemonais_2016/theorem_1_1|theorem_1_1]]: Theorem 1.1 (arXiv v2 page 2) with Assumption (A): (A1) and (A2)
 imply a probability measure alpha with
@@ -54,15 +50,17 @@ two versions: v1 of 4 April 2014 (46 pages), whose first page is stamped
 "arXiv:1404.1349v1 [math.PR] 4 Apr 2014", and v2 of 23 December 2014
 (48 pages), stamped "arXiv:1404.1349v2 [math.PR] 23 Dec 2014" (the
 compiled date line reads "December 25, 2014"; v1's reads "December 3,
-2024", an arXiv re-rendering date). Both are held: the inspected v2, the
+2024", an arXiv re-rendering date). Both were read: the inspected v2, the
 later revision, in which every statement below was read, and v1,
-compared at the consumed statements only. Held as
-[champagnat_villemonais_2016_arxiv_v2.pdf](champagnat_villemonais_2016_arxiv_v2.pdf):
-508,574 bytes. Held
-as [champagnat_villemonais_2016_arxiv_v1.pdf](champagnat_villemonais_2016_arxiv_v1.pdf):
-501,101 bytes. The arXiv record names arXiv's non-exclusive distribution license
-for both versions (arXiv:1404.1349), every other right reserved. Page numbers
-below are v2's. The arXiv copies carry no printed usage notice.
+compared at the consumed statements only. The copy read was
+`champagnat_villemonais_2016_arxiv_v2.pdf`
+(508,574 bytes). The copy read was `champagnat_villemonais_2016_arxiv_v1.pdf`
+(501,101 bytes). The arXiv record names arXiv's non-exclusive distribution
+license for both versions (arXiv:1404.1349), every other right reserved. Page
+numbers below are v2's. The arXiv copies carry no printed usage notice.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -136,7 +134,7 @@ lemma powering the Champagnat-Villemonais (A1)/(A2) import", read there
 as "uniform QSD convergence at horizon C log p" for all primes p
 outside a thin set, an intended application of Theorem 2.1 whose
 hypotheses it has not established, and records the citation as
-"verified at statement level against the held arXiv v1 and v2" for
+"verified at statement level against the arXiv v1 read and v2" for
 PTRF 164 (2016), listing the EJP 28 (2023) paper of the same authors
 as not held and not verified (it is not carded);
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|deficit_correlation_closure]]

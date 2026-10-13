@@ -162,7 +162,7 @@ base members that make the bounded-depth kill (beta-2) non-vacuous.
 **Honesty and scope.** (alpha-3), and (alpha-4) through Step 3 of
 (alpha-3), lean on the classical Tao theorem
 ([[../library/tao_2019_almost_all_orbits/theorem_1_3|Theorem 1.3]],
-held arXiv:1909.03562v7, printed/file page 3) as their SOLE
+arXiv:1909.03562v7, printed/file page 3) as their SOLE
 statement-grade external input. Its Col map uses 3N+1 on odd N
 and N/2 on even N, with time zero included in the minimum, and its
 f is any real-valued function tending to infinity, with no positivity

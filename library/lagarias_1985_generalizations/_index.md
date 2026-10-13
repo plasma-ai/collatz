@@ -7,14 +7,12 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-08T03:40:38Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Lagarias (1985): The 3x+1 Problem and Its Generalizations
 
 [[_index|..]]
-
-[[lagarias_1985_generalizations/lagarias_1985_generalizations.pdf|lagarias_1985_generalizations.pdf]]: ...
 
 ***
 
@@ -28,20 +26,23 @@ dated January 16, 1996. Its revision is not interchangeable with the original
 journal pagination or historical cutoff. The [author's
 bibliography](https://websites.umich.edu/~lagarias/3x%2B1.html) identifies the
 later reprint in CMS Conference Proceedings **20** (1997), 305–331. The journal
-print is held as JSTOR's PDF of the article, downloaded from the stable
-URL `https://www.jstor.org/stable/2322189` (the article is not open access): the
+print was read as JSTOR's PDF of the article, downloaded from the stable URL
+`https://www.jstor.org/stable/2322189` (the article is not open access): the
 file opens with JSTOR's cover page, which carries its terms-of-use notice and
 the download stamp, followed by 21 PDF pages carrying the printed pages 3–23,
-with a text layer. This card claims no redistribution right. Held as
-[lagarias_1985_generalizations.pdf](lagarias_1985_generalizations.pdf):
-1,008,519 bytes. The article pages print no notice (the cover's terms are
-JSTOR's platform terms), the Crossref record carries no license field, and the
-publisher's page could not be read on 2026-10-02 (DOIs 10.2307/2322189 and
-10.1080/00029890.1985.11971528); the term is unstated.
+with a text layer. This card claims no redistribution right. The copy read was
+`lagarias_1985_generalizations.pdf` (1,008,519 bytes). The article pages print
+no notice (the cover's terms are JSTOR's platform terms), the Crossref record
+carries no license field, and the publisher's page could not be read on
+2026-10-02 (DOIs 10.2307/2322189 and 10.1080/00029890.1985.11971528); the term
+is unstated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 **Read status: claims checked** for the statements the corpus consumes,
 unread for the rest of the survey. Read clause by clause on the page images
-of the held print (printed page p is file page p − 1): the map (2.1), the
+of the print read (printed page p is file page p − 1): the map (2.1), the
 three trajectory types and the stopping time (pages 4–5); the parity
 sequence (2.2), the parity vector (2.3) with the affine formula
 (2.4)–(2.6), the coefficient stopping time and Theorem B (pages 6–7); the

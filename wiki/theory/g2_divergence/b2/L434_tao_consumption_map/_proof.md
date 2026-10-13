@@ -64,7 +64,7 @@ distance grows. Nothing in this cluster ever imports TV-decay; what
 the selected source states is
 [[../library/tao_2019_almost_all_orbits/proposition_1_17|Proposition 1.17's characteristic-function bound]]
 for its Syracuse random residue at frequencies not divisible by 3
-(held arXiv:1909.03562v7, printed/file page 12). The proposition has
+(arXiv:1909.03562v7, printed/file page 12). The proposition has
 no digit-block hypothesis. Identifying that source law with the class
 variable and adopting the resulting [IMPORT-CS] input remain with
 the door; they are not established by the library statement check.
@@ -221,7 +221,7 @@ is < 1.)
 Survey-grade inventory of Tao's mechanism, with the class-level
 object and what feeds it. The
 [[../library/tao_2019_almost_all_orbits/character_sum_scope|source scope map]]
-pins selected statements in the held arXiv:1909.03562v7, with proofs
+pins selected statements in the arXiv:1909.03562v7, with proofs
 unverified and no comparison to the publisher edition. Source-object
 matching and class adoption remain explicit tasks of the
 character_sum_import door. Mechanism details beyond that selected

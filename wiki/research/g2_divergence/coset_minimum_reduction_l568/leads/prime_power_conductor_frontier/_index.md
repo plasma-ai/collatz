@@ -34,7 +34,7 @@ the first entry since corrected the other way).**
 
 - A Shparlinski 2014 prime-power paper does exist: "Distribution of
   exponential functions modulo a prime power", J. Number Theory 143
-  (2014) 224–231, held on
+  (2014) 224–231, carded on
   [[../library/shparlinski_2014_exponential_functions_prime_power/_index|its card]]
   (publisher's PDF, claims checked there for Theorems 1–4 and
   Corollary 5); when this inventory was

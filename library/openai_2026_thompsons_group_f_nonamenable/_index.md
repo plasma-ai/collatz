@@ -154,7 +154,7 @@ boundary.
 [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/tight_groupoid_localization/_index|The tight groupoid localization lead]]
 cites the pseudogroup Følner/Tarski frame of
 [[ceccherini_grigorchuk_delaharpe_1999_amenability/_index|Ceccherini-Silberstein–Grigorchuk–de la Harpe (1999)]],
-whose held copy records F's amenability as unknown on its page 13 and
+whose copy records F's amenability as unknown on its page 13 and
 carries a dated note pointing here; Proposition 2.3 is the negation of a
 Følner condition for one fixed finite set, the shape a verdict at
 pseudogroup grade would take.

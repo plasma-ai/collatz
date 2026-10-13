@@ -18,7 +18,7 @@ updated: 2026-10-05T06:03:24Z
 a linear form in logarithms*, arXiv:2107.00971v2, 18 May 2022;
 [[palojarvi_seppala_2022_padic_linear_form/_index|source identity and reading coverage]].
 The statements are on printed pages 7–8 and 9, respectively, in the
-[held PDF](palojarvi_seppala_2022_padic_linear_form.pdf).
+PDF.
 These are also one-based PDF pages; their zero-based indices are 6–7 and 8.
 Both labels are printed in this version. Lemma 4.2 constructs the coefficients;
 the displayed determinant is in Lemma 5.1.

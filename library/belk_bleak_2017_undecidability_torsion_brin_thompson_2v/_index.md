@@ -2,7 +2,7 @@
 name: belk_bleak_2017_undecidability_torsion_brin_thompson_2v
 title: "Belk–Bleak (2017): undecidability for asynchronous transducers and the Brin–Thompson group 2V"
 desc: |
-  Belk–Bleak, Trans. Amer. Math. Soc. 369 (2017), held as arXiv:1405.0982v1:
+  Belk–Bleak, Trans. Amer. Math. Soc. 369 (2017), read as arXiv:1405.0982v1:
   the torsion problem in the Brin–Thompson group nV (n ≥ 2) is unsolvable
   (Theorem 1.1): a complete reversible Turing machine is conjugated to an
   element of 2V of finite order iff it is uniformly periodic, with
@@ -14,14 +14,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-07T00:43:40Z
-updated: 2026-10-07T19:21:22Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Belk–Bleak (2017): undecidability for asynchronous transducers and the Brin–Thompson group 2V
 
 [[_index|..]]
-
-[[belk_bleak_2017_undecidability_torsion_brin_thompson_2v/belk_bleak_2017_undecidability_torsion_brin_thompson_2v.pdf|belk_bleak_2017_undecidability_torsion_brin_thompson_2v.pdf]]: ...
 
 [[belk_bleak_2017_undecidability_torsion_brin_thompson_2v/theorem_1_1|theorem_1_1]]: For n ≥ 2 the Brin–Thompson group nV has unsolvable torsion problem: no
 algorithm decides whether a word in its generators has finite order. Proved
@@ -37,17 +35,17 @@ proof not verified.
 James Belk and Collin Bleak, *Some undecidability results for asynchronous
 transducers and the Brin–Thompson group 2V*, Trans. Amer. Math. Soc. 369 (2017).
 The journal version is not held; its pagination and theorem numbering were not
-compared with the held file. Held is the arXiv preprint
+compared with the file read. The copy read is the arXiv preprint
 [arXiv:1405.0982v1](https://arxiv.org/abs/1405.0982v1) [math.GR], deposited 5
 May 2014, 16 pages, fetched from https://arxiv.org/pdf/1405.0982v1 with its
-arXiv record, TeX source and rendered HTML in the `.arxiv/`, `.tex/` and
-`.html/` sidecars, and the converter's canonical reading copy beside it. Held as
-[belk_bleak_2017_undecidability_torsion_brin_thompson_2v.pdf](belk_bleak_2017_undecidability_torsion_brin_thompson_2v.pdf):
-428,400 bytes; its printed page numbers equal its file pages. Result numbering
-here is pinned to arXiv v1 and read on the page images; the canonical reading
-copy prints the same labels. The arXiv record
-(https://arxiv.org/abs/1405.0982v1, read 2026-10-06) names arXiv's non-exclusive
-distribution license, every other right reserved, so the term is `reserved`.
+arXiv record, TeX source and rendered HTML, and the converter's canonical
+reading copy beside it. The copy read was
+`belk_bleak_2017_undecidability_torsion_brin_thompson_2v.pdf` (428,400 bytes);
+its printed page numbers equal its file pages. Result numbering here is pinned
+to arXiv v1 and read on the page images; the canonical reading copy prints the
+same labels. The arXiv record (https://arxiv.org/abs/1405.0982v1, read
+2026-10-06) names arXiv's non-exclusive distribution license, every other right
+reserved, so the term is `reserved`.
 
 ## Digest and reading status
 
@@ -126,16 +124,19 @@ Theorems 1.2 and 1.3 (page 2), Theorem 4.2, Propositions 4.3 and 4.4 and
 Theorem 4.5 (pages 7–8), Definition 6.1, the three conditions of the Section
 6 construction (pages 11–12), Theorem 6.3, Corollary 6.4, Definition 6.5
 (page 13) and Theorems 6.6–6.8 (page 14), each read clause by clause on the
-page images of the held copy and in the canonical reading copy. The proofs of
+page images of the copy read and in the canonical reading copy. The proofs of
 Theorems 4.2 and 4.5, Propositions 4.4 and 2.3 and Theorems 6.6–6.8 were read
 as exposition and are not verified. Not read: Section 3 on 2V, numbered
 pattern pairs and the word problem (pages 5–6) beyond the statements it
 supplies to Proposition 4.3; the proofs of Section 5 (pages 9–11); Examples
 4.6 and 6.2 and the figures. Kari–Ollinger's theorem is consumed here in the
-authors' restatement; the paper itself is held, and the theorem restated is
+authors' restatement; the paper itself is carded, and the theorem restated is
 [[kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_8|its
 Theorem 8, periodicity of complete reversible Turing machines, which is
 uniform periodicity on that compact space by its Lemma 1; claims checked]].
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 **Bears on.**
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|The
@@ -145,11 +146,10 @@ periodicity is uniform (Kari–Ollinger's Lemma 1, page 7, with the corpus's
 own proof note sketched on the theorem page) and torsion is the right target,
 while on Z the lead's target is the pointwise notion, and it records the
 Section 6 completion as the construction its route does not use]]; that
-lead's own source theorem is Kari–Ollinger's counter-machine Theorem 3, held
-and pinned on its card, not anything here.
+lead's own source theorem is Kari–Ollinger's counter-machine Theorem 3, pinned on its card, not anything here.
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/immortality_tradition_citations/_index|The
 immortality_tradition_citations lead names Kari–Ollinger 2008 as the modern
-edge of the mortality tradition; this card is the held consumer of that
+edge of the mortality tradition; this card is the carded consumer of that
 paper's Turing-machine periodicity theorem]]. A prospective hook, consumed by
 no page yet: Thompson's V, which
 [[kohl_2017_collatz_groups/remark_1_4|Kohl 2017 identifies with CT_{2}(Z)]], has

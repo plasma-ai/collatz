@@ -72,8 +72,8 @@ committed instruments and any positive eps.
 shelved: [[../library/kesten_1966_bounded_remainder/kesten_1966_bounded_remainder.pdf|the
 symbolic shelf's held Kesten card (the one-dimensional bounded-remainder
 characterization)]] and
-[[../library/grepstad_lev_2014_bounded_discrepancy_rotation/grepstad_lev_2014_bounded_discrepancy_rotation.pdf|its
-held Grepstad-Lev extension to the d-torus]] characterize which address sets
+its
+held Grepstad-Lev extension to the d-torus characterize which address sets
 admit uniform drift control under the log2(3)-rotation — reference-only: they
 chart the rotation-discrepancy terrain of the obligation, and no leg of this
 door consumes them.

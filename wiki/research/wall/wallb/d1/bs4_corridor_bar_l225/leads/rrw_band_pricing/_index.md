@@ -39,9 +39,9 @@ corridor_band door names the density-depth regime (delta*_3, ~1/L3] x
 Theta(log p) cadence as the surviving confrontation regime and asks
 for realizability or emptiness]]. The RRW model prices it. Read from
 the shelf copy
-([[../library/kontorovich_lagarias_2009_stochastic_models/kontorovich_lagarias_2009_stochastic_models.pdf|the
+(the
 Kontorovich-Lagarias card the corpus already holds as its canonical
-negative control]]): A. V. Kontorovich and J. C. Lagarias, "Stochastic
+negative control): A. V. Kontorovich and J. C. Lagarias, "Stochastic
 models for the 3x+1 and 5x+1 problems", arXiv:0910.1944 (published in
 "The Ultimate Challenge: The 3x+1 Problem", AMS, 2010), define the
 repeated-random-walk rate function g(a) := sup_theta (theta a -

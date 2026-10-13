@@ -100,8 +100,7 @@ untruncated C-native k = 2 supremum — numerically indistinguishable
 from the shortcut-map value gamma_2 = 0.4365880 printed in Table 2
 (preprint page 16) of Krasikov-Lagarias 2003, which takes its k <= 9
 values from Applegate-Lagarias (arXiv math/0205002, Acta Arith. 109;
-[[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|the analytic shelf's held
-Krasikov-Lagarias 2003 card grounds this frontier comparison --
+[[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|the analytic shelf's Krasikov-Lagarias 2003 card grounds this frontier comparison --
 consistency-only, not a proof dependency]]). The ~0.4261 and ~0.4350
 frontiers and the agreement with gamma_2 are the estimates the
 constant_polish door reports; on the frontier side the retained

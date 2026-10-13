@@ -138,7 +138,7 @@ equivalence), asserts a ternary-automaton computability (carried at the
 bibliography's own hedge), and is annotated with the Mahler Z-number analogy
 (Mahler 1968, on the corpus's diophantine shelf) — the published name for
 the one-prescribed-orbit wall this lead already records. The Banerji primary
-is held on [[../library/banerji_1996_some_properties_3n1_function/_index|its card]],
+is carded on [[../library/banerji_1996_some_properties_3n1_function/_index|its card]],
 claims checked there (pages 473–483: the walk map is the page-480 residue
 formulas, the death conjecture the page-483 parenthetical hedged "perhaps
 all", and neither it nor the automaton claim is proved in the print); any

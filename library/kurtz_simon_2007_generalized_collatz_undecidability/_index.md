@@ -6,21 +6,19 @@ desc: |
   affine residue-branch sense of its Definition 1.2, whether every input
   reaches 1 is undecidable (Theorem 1.4) and Π_2-complete (Theorem 1.5),
   strengthening Conway's form over inputs 2^k; the problem-side hardness
-  fence the L19, L566, L417 and L527 pages cite. Author's copy held (26
+  fence the L19, L566, L417 and L527 pages cite. Author's copy read (26
   December 2006, six pages, main-result section empty, so the theorems
   come without proof); claims checked; LNCS print not held.
 tags: []
 sources: []
 license: unstated
 created: 2026-09-22T05:58:28Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Kurtz–Simon (2007): the undecidability of the generalized Collatz problem
 
 [[_index|..]]
-
-[[kurtz_simon_2007_generalized_collatz_undecidability/kurtz_simon_2007_generalized_collatz_undecidability.pdf|kurtz_simon_2007_generalized_collatz_undecidability.pdf]]: ...
 
 ***
 
@@ -30,20 +28,23 @@ Stuart A. Kurtz and Janos Simon, *The Undecidability of the Generalized Collatz
 Problem*, in Theory and Applications of Models of Computation (TAMC 2007),
 Lecture Notes in Computer Science **4484**, Springer, 2007, 542–553. DOI
 [10.1007/978-3-540-72504-6_49](https://doi.org/10.1007/978-3-540-72504-6_49).
-The held file is the authors' copy from the second author's university page,
+The copy read is the authors' copy from the second author's university page,
 `https://people.cs.uchicago.edu/~simon/RES/collatz.pdf`, fetched: 6 letter-size
 PDF pages with a text layer, dated "December 26, 2006" on the first page, giving
 both authors' affiliation as the Department of Computer Science, The University
 of Chicago, and carrying neither the LNCS pagination nor the volume's front
 matter; the published chapter's text and numbering were not compared with it. No
 license notice is printed, and no publisher page applies to the authors' copy;
-the term is unstated. Held as
-[kurtz_simon_2007_generalized_collatz_undecidability.pdf](kurtz_simon_2007_generalized_collatz_undecidability.pdf):
-69,284 bytes.
+the term is unstated. The copy read was
+`kurtz_simon_2007_generalized_collatz_undecidability.pdf`
+(69,284 bytes).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
-The held author's copy is a six-page draft whose printed page numbers equal
+The author's copy read is a six-page draft whose printed page numbers equal
 its file pages. It states the paper's results on page 2 and proves none of
 them: Section 3, headed "The Main Result" (page 5), has a heading and no
 text; every reference except Minsky 1961 (printed Minski) is an empty entry;
@@ -81,7 +82,7 @@ Theorem 1.6 (page 2), which the paper attributes to Conway with no reference
 attached: for a given Collatz function g it is undecidable whether every x
 of the form 2^k reaches 1. The quantifier ranges differ across the three
 statements: Problem 1.3 asks about x > 0, Theorem 1.4 about all integers x,
-and Theorem 1.5 about all of ω, zero included; the held copy does not
+and Theorem 1.5 about all of ω, zero included; the copy read does not
 reconcile them, and the consumers below lean on none of the three readings.
 
 **The method (pages 3–5).** Page 3 explains why Conway's construction does
@@ -113,7 +114,7 @@ which would give Theorems 1.4 and 1.5, would belong to the empty Section 3.
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object/_index|L19's minimal_gap_object lead]]
 lists the paper by DOI among its anchors for Π^0_2-completeness, beside
 Conway's 1972 definition of the generalized family: that is Theorem 1.5,
-which the held copy states in the subscript-only notation Π_2 and does not
+which the copy read states in the subscript-only notation Π_2 and does not
 prove. The lead's own definition of a generalized Collatz function, which it
 attributes to Conway, asks for positive-integer values; Definition 1.2 here
 asks for integer values only, a difference between two records that the
@@ -121,8 +122,7 @@ lead's attribution to Conway, not to this paper, keeps outside this card.
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|Its hardness_frontier_register lead]]
 records that Kurtz–Simon's exact branch-form hypotheses are held at
 secondary grade and must be pinned against the primary source before any
-corpus row consumes them; this card pins them to Definition 1.2 of the held
-author's copy, not to the LNCS print, and the lead's sentence stands as
+corpus row consumes them; this card pins them to Definition 1.2 of the author's copy read, not to the LNCS print, and the lead's sentence stands as
 written. The same register also carries, beside this paper's
 family-level fence, undecidability rows from an unrefereed release
 (forced-flow particle machines, single-fold Diophantine representations,
@@ -148,8 +148,7 @@ hardness in its located-in-spirit triple, again Theorem 1.5. Every consumer
 cites the paper by name or DOI and none transcribes a statement, so the only
 difference between what the consumers attribute to this paper and the print
 is the superscript 0 the corpus supplies for the print's Π_2. No claim
-consumes the paper, and no result page is extracted. The shelf's related
-held cards are
+consumes the paper, and no result page is extracted. The shelf's related cards are
 [[de_mol_2008_tag_systems_collatz/_index|De Mol (2008)]] and
 [[de_mol_2009_solvability_boundaries_tag_systems/_index|De Mol (2009)]].
 
@@ -157,9 +156,8 @@ held cards are
 Definition 1.2 with its note, Problem 1.3, Theorems 1.4 and 1.5 with the
 definition of range−g(), and Theorem 1.6 as the authors restate it (page 2);
 and Theorems 2.1 and 2.3, with Theorem 2.2 as the authors restate Minsky's
-result (page 4), were read clause by clause on the page images of the held
-author's copy, and all six of its pages were read in full, text layer and
-image. No proof grade applies: the held copy has no proof of Theorems 1.4
+result (page 4), were read clause by clause on the page images of the author's copy read, and all six of its pages were read in full, text layer and
+image. No proof grade applies: the copy read has no proof of Theorems 1.4
 and 1.5, and the proof of Theorem 2.3 was read as exposition, not verified,
 with its Figure 1 truncated. Unread: the LNCS chapter of record, which is
 not held; its wording, numbering and Section 3 have not been compared with

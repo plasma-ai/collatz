@@ -48,7 +48,7 @@ calls Baire functions satisfying (1.2.1) "Baire slowly varying".)
 
 **Read status: claims checked; proof not read.** The definition, the
 theorem and Theorem 1.2.1B were read on the page images of pages 6 and
-8 of the held publisher preview (paperback edition, digital printing
+8 of the publisher preview (paperback edition, digital printing
 2001). The book gives several proofs (pages 6–10: Delange's first proof
 by dominated convergence, a qualitative second proof through Theorem
 1.1.1, and indirect proofs), attributing the theorem to Karamata (1930)

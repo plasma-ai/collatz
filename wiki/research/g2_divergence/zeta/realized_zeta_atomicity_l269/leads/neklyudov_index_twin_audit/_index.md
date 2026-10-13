@@ -31,15 +31,15 @@ updated: 2026-10-07T22:34:07Z
 
 A published quantitative claim adjacent to G0 sits in the corpus
 library unaudited: Neklyudov (arXiv:2106.11859; Results Math. 79:140,
-2024; [[../library/neklyudov_2021_functional_analysis_collatz/_index|PDF held on the Neklyudov 2021 card]])
-associates a composition/transfer operator T to the map on the Hardy
+2024;
+[[../library/neklyudov_2021_functional_analysis_collatz/_index|the Neklyudov 2021 card]]) associates a composition/transfer operator T to the map on the Hardy
 space H^2(D) and asserts that the index of Id - T upper-bounds the
-number of cycles (Theorem 4.4, page 7 of the held v9: the number of
+number of cycles (Theorem 4.4, page 7 of the v9: the number of
 cycles, the trivial one included, is at most the index of Id - T; the
 print writes "index" and does not show that Id - T is Fredholm).
 The 1994 half of a co-attribution to
 [[../library/berg_meinardus_1994_functional_equations/_index|Berg-Meinardus (1994/95)]]
-fails: the held 1994 print, claims checked, has no
+fails: the 1994 print, claims checked, has no
 Hardy space, no composition or transfer operator, no Fredholm index
 and no bound on the number of cycles -- its only operator is the
 cube-root mean H_3 of its page 6, and its results are the

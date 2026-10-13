@@ -25,7 +25,7 @@ updated: 2026-10-07T21:19:09Z
 **Status: open route (tier-0 throughout). Serves gap g2's bounded face
 (L427(b)); independent of gap g1's churning face. External frame:
 Rozier–Terracol, "Paradoxical behavior in Collatz sequences", Discrete
-Mathematics 349 (2026) 115167 (arXiv 2502.00948 v5, held as
+Mathematics 349 (2026) 115167 (arXiv 2502.00948 v5, carded as
 [[../library/rozier_terracol_2026_paradoxical_behavior/_index|rozier_terracol_2026_paradoxical_behavior]]).**
 
 ## The mechanism

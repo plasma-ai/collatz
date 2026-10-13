@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: CC-BY-NC-ND-4.0
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-08T03:06:22Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Rozier–Terracol (2026): paradoxical behavior
@@ -15,8 +15,6 @@ updated: 2026-10-08T03:06:22Z
 [[_index|..]]
 
 [[rozier_terracol_2026_paradoxical_behavior/corollary_3_3|corollary_3_3]]: Finiteness of all paradoxical finite segments implies universal positive-integer convergence.
-
-[[rozier_terracol_2026_paradoxical_behavior/rozier_terracol_2026_paradoxical_behavior.pdf|rozier_terracol_2026_paradoxical_behavior.pdf]]: ...
 
 [[rozier_terracol_2026_paradoxical_behavior/theorem_3_2|theorem_3_2]]: Infinite stopping time forces infinitely many paradoxical segments at power-of-two multiples of the start.
 
@@ -32,6 +30,10 @@ A finite shortcut-map segment is paradoxical when its parity-derived multiplicat
 
 The [exact PDF](https://arxiv.org/pdf/2502.00948v5) is licensed [CC BY-NC-ND
 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/), as the arXiv record
-for v5 (https://arxiv.org/abs/2502.00948v5, read 2026-09-23) states. Held as
-[rozier_terracol_2026_paradoxical_behavior.pdf](rozier_terracol_2026_paradoxical_behavior.pdf):
-411,893 bytes.
+for v5 (https://arxiv.org/abs/2502.00948v5, read 2026-09-23) states. The copy
+read was `rozier_terracol_2026_paradoxical_behavior.pdf`
+(411,893 bytes).
+
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.

@@ -63,7 +63,7 @@ evidence records under `proofatlas-evidence/`; the 604 files listed by the
 manifest total 8,441,407 bytes. The retained
 [corpus archive](proofatlas_checked_source_ca3dd0d63920.tar.gz) contains all
 605 files unchanged, totaling 8,713,038 bytes including the manifest. This is
-a corpus packaging of the held extracted release, not the original publisher
+a corpus packaging of the extracted release, not the original publisher
 ZIP. [source_provenance.json](source_provenance.json) records its packaging
 and the static boundary for native adaptation.
 
@@ -135,7 +135,7 @@ The publisher's
 (schema `proofatlas.public-release-credit.v1`) is the one record naming
 both: its `evidence.sourceCommits` list holds `ca3dd0d6…` and `f386357d…`
 side by side, next to asset entries for the paper PDF (the size and SHA-256
-of the held file recorded on the source card) and for `Paper.lean` (the
+of the file read recorded on the source card) and for `Paper.lean` (the
 `sourceArtifactHash` above), and it says nothing about how the two commits
 relate. The evidence records'
 `collectedAt` stamps are 2026-07-17, four days before the paper's version-2

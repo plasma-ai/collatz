@@ -7,14 +7,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Abram–Lagarias (2014): Intersections of multiplicative translates of 3-adic Cantor sets
 
 [[_index|..]]
-
-[[abram_lagarias_2014_3adic_cantor_intersections/abram_lagarias_2014_3adic_cantor_intersections.pdf|abram_lagarias_2014_3adic_cantor_intersections.pdf]]: ...
 
 [[abram_lagarias_2014_3adic_cantor_intersections/theorem_1_6|theorem_1_6]]: Theorem 1.6 constructs finite presentations and computes their 3-adic Hausdorff dimensions.
 
@@ -24,12 +22,15 @@ updated: 2026-10-07T13:04:15Z
 
 William C. Abram and Jeffrey C. Lagarias, *Intersections of multiplicative
 translates of 3-adic Cantor sets*, Journal of Fractal Geometry 1 (2014),
-349–390. Inspected version: [arXiv:1308.3133v1](https://arxiv.org/abs/1308.3133v1),
-14 August 2013, 31 pages.
-The inspected version is retained unchanged. Held as
-[abram_lagarias_2014_3adic_cantor_intersections.pdf](abram_lagarias_2014_3adic_cantor_intersections.pdf):
-372,071 bytes. The arXiv record names arXiv's non-exclusive distribution license
-(arXiv:1308.3133), every other right reserved.
+349–390. Inspected version:
+[arXiv:1308.3133v1](https://arxiv.org/abs/1308.3133v1), 14 August 2013, 31
+pages. The copy read was
+`abram_lagarias_2014_3adic_cantor_intersections.pdf`
+(372,071 bytes). The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:1308.3133), every other right reserved.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

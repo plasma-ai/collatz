@@ -115,7 +115,7 @@ and the ceiling SHARPENS to `δ₂ ≤ 0.7879K + O(1)` — 3.7 points. The
 bit was posed as settleable without the 1991 text (since held; see the
 caution closing this paragraph): a day-sized
 refutation-charged derivation audit of Rochev 2010 at w = 2, or a
-page read of the Result. Math. 50 (2007) 141–153 print, held on
+page read of the Result. Math. 50 (2007) 141–153 print, carded on
 [[../library/sankilampi_vaananen_2007_heine_series_algebraic_points/_index|its card]]
 and claims checked there for Theorem 1 with (5)–(8) and θ, proof unread
 (a read target superseding the J. Number Theory 39 (1991) 225–236
@@ -152,7 +152,7 @@ at `D = 1` (as
 and that transcription's exponent `θ = 1 + (1+√5)/(2 − γ(3+√5))`
 already contains the "+1" the surcharge question asks about — a
 comparison of records, not a reading of the print. The 1991 paper's
-open-archive PDF is held on
+open-archive PDF is carded on
 [[../library/vaananen_wallisser_1991_jnt/_index|its card]], claims
 checked there for Theorem 1 (page 226; proof unread), with the printed
 exponent `θ(γ, D) = 1 + θ_1989(D, 0, γ)` recorded in the card's digest

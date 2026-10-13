@@ -50,7 +50,7 @@ In the paper's notation (page 60) A ≲ B means |A| < |B| p^{o(1)}, that is,
 
 **Read status: claims checked; proof not read.** The setting, the
 theorem and the abstract were read on the page images of pages 59-60 of
-the held Russian original (identified on the source digest); the proof in
+the Russian original (identified on the source digest); the proof in
 section 4 (pages 63-64), which applies Lemma 3 and Corollary 3 of section 3, was
 not read. The implied constants in the two O-terms depend on the fixed ε and are
 not made explicit, and the "large prime" threshold is unspecified; the English

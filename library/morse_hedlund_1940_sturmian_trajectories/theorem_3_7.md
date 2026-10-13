@@ -55,7 +55,7 @@ their permutation numbers (SD § 6) coincide.
 **Read status: claims checked; proof read for its dependencies, not
 verified.** The statement and its printed proof (page 12), Lemma 3.3
 and Theorem 3.5 (page 11), Theorem 3.2 (page 8) and the passage of page
-24 were read on the page images of the held archive.org copy. Lemma 3.3
+24 were read on the page images of the archive.org copy. Lemma 3.3
 rests on Condition A and Lemma 3.2 (pages 10–11), read on the text
 layer; the lower bound "at least n + 1 different n-chains" for
 non-periodic sequences is not proved in this paper but taken from

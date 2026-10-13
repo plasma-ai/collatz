@@ -67,7 +67,7 @@ page 831 with (7.10) and (7.11), not extracted here.
 
 **Read status: claims checked; proof read for its shape, not
 verified.** Pages 817, 824 and 827–831 were read on the page images
-of the held archive.org copy. The printed proof of Theorem 7.3
+of the archive.org copy. The printed proof of Theorem 7.3
 (page 829) argues that, with just P(m) dissimilar m-blocks, the symbol
 following a copy of an m-block B_i is always the same ("Similarly the
 elements immediately preceding copies of B_i must always be the
@@ -97,9 +97,8 @@ proof uses both directions of the sequence. The consumers apply the
 inequality to one-sided streams and read its failure as "eventually
 periodic": that one-sided form (a one-sided word with P(n) ≤ n for
 some n is eventually periodic, so a word that is not eventually
-periodic has P(n) ≥ n + 1) is Theorem 1.3.13 of Lothaire's chapter 1
-(held, unread, on its own card) and Coven–Hedlund's (not held), not a
-statement of this paper. "Involving μ generating symbols" means that
-μ symbols actually occur (the proof of Lemma 7.2 takes (7.5) at n = 1,
-P(1) ≥ μ, as clear), so the binary bound n + 1 needs both letters to
-occur.
+periodic has P(n) ≥ n + 1) is Theorem 1.3.13 of Lothaire's chapter 1 (unread, on
+its own card) and Coven–Hedlund's (not held), not a statement of this paper.
+"Involving μ generating symbols" means that μ symbols actually occur (the proof
+of Lemma 7.2 takes (7.5) at n = 1, P(1) ≥ μ, as clear), so the binary bound n +
+1 needs both letters to occur.

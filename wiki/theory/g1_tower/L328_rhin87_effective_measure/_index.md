@@ -117,16 +117,14 @@ elementary transfer) -- prospective consumption gated behind those
 doors' own riders, not a dependency in either direction.
 
 **Provenance grade (load-bearing, primary-confirmed).** The primary
-Rhin 1987 text is held as [[../library/rhin_1987_pade_effective_measures/proposition|the Rhin card's Proposition page (p. 160; claims checked, proof not verified)]] and read directly: the Proposition (p. 160) states, for integers u0,
+Rhin 1987 text is carded as [[../library/rhin_1987_pade_effective_measures/proposition|the Rhin card's Proposition page (p. 160; claims checked, proof not verified)]] and read directly: the Proposition (p. 160) states, for integers u0,
 u1, u2 with H = max(|u1|, |u2|) >= 2, inequality (7)
 |u0 + u1 log 2 + u2 log 3| >= H^(-13.3) with no threshold, the
 effectively calculable H0 attaching only to the asymptotic companion
 (8) at exponent 7.616 -- exactly the form this claim consumes, on
 exactly the seam the fresh-context pass attacked. Three independent
 published restatements corroborate -- Wu's 2000 Metz doctoral thesis,
-directed by Rhin, p. 82 Proposition III-1.1 (the page image
-is held at `evidence/assets/wu2000_p82_prop_III_1_1.png` as a
-committed input), Waldschmidt's lecture notes (IMSc Report 116, ch. 12),
+directed by Rhin, p. 82 Proposition III-1.1 (the page image, `evidence/assets/wu2000_p82_prop_III_1_1.png`, was a committed input and is not held, since no license on record permits its redistribution), Waldschmidt's lecture notes (IMSc Report 116, ch. 12),
 and Simons-de Weger's Lemma 12 proof as the authors' later revision prints
 it -- plus two digit-level cross-checks (Wu 2003, crediting Rhin with the
 7.616 measure under the same height convention;

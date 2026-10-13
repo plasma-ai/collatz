@@ -35,7 +35,7 @@ progression".
 ## Proof and use
 
 **Read status: claims checked; proof not read.** Read on the page image
-of page 13 of the held 1964 Chicago copy (identified on the source
+of page 13 of the 1964 Chicago copy (identified on the source
 digest); the printed proof is the descent q_k >= 2 q_{k-2} from the recursion
 (7).
 

@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T19:58:04Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Bell–Miles–Ward (2013): Towards a Pólya–Carlson dichotomy for algebraic dynamics
@@ -20,13 +20,11 @@ updated: 2026-10-07T19:58:04Z
 periodic-point generating functions and algebraic dynamical zeta functions,
 with arithmetic hypotheses, radius normalizations, and missing orbit bridges.
 
-[[bell_miles_ward_2013_polya_carlson_dichotomy/bell_miles_ward_2013_polya_carlson_dichotomy.pdf|bell_miles_ward_2013_polya_carlson_dichotomy.pdf]]: ...
-
 ***
 
 ## Source
 
-[[bell_miles_ward_2013_polya_carlson_dichotomy/bell_miles_ward_2013_polya_carlson_dichotomy.pdf|bell_miles_ward_2013_polya_carlson_dichotomy.pdf]] is the canonical source.
+bell_miles_ward_2013_polya_carlson_dichotomy.pdf is the canonical source.
 
 ## Digest and reading status
 
@@ -55,25 +53,25 @@ the below-radius-one door remains a prospective hook. The interface preserves
 source hypotheses and records the missing object, arithmetic and normalization
 bridges to its posed target.
 
-## Held edition and access
+## Edition read and access
 
-The held PDF's first-page strip reads `arXiv:1307.2369v1 [math.DS] 9 Jul 2013`.
-The same page has an “August 18, 2021” preprint footer. These are separate visible
-features of this holding; the footer does not establish a different arXiv version.
-The file has 19 physical pages. The first page is unnumbered, and the selected numbered
-page images agree with their physical file-page numbers.
-The published citation above is retained bibliographic information; that edition
-has not been compared with this holding.
+The first-page strip of the PDF read is
+`arXiv:1307.2369v1 [math.DS] 9 Jul 2013`. The same page has an “August 18, 2021”
+preprint footer. These are separate visible features of this holding; the footer
+does not establish a different arXiv version. The file has 19 physical pages.
+The first page is unnumbered, and the selected numbered page images agree with
+their physical file-page numbers. The published citation above is retained
+bibliographic information; that edition has not been compared with this holding.
 
 The file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1307.2369v1`); the copy's
-retrieval date was not recorded. Held as
-[bell_miles_ward_2013_polya_carlson_dichotomy.pdf](bell_miles_ward_2013_polya_carlson_dichotomy.pdf):
-240,523 bytes. The arXiv record names arXiv's non-exclusive distribution license
-(arXiv:1307.2369), every other right reserved. The title, authors, arXiv strip
-and footer were inspected on its own page image. The selected statements were
-compared clause by clause with their page images: Section 2 definitions on pp.
-3–4, rationality on pp. 5 and 7, finite-prime singularities and boundary on pp.
-9 and 11, radius-one and thin-complement cases on pp. 7–8 and 13, and the
+retrieval date was not recorded. The copy read was
+`bell_miles_ward_2013_polya_carlson_dichotomy.pdf`
+(240,523 bytes). The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:1307.2369), every other right reserved. The title, authors, arXiv
+strip and footer were inspected on its own page image. The selected statements
+were compared clause by clause with their page images: Section 2 definitions on
+pp. 3–4, rationality on pp. 5 and 7, finite-prime singularities and boundary on
+pp. 9 and 11, radius-one and thin-complement cases on pp. 7–8 and 13, and the
 higher-dimensional setting and dichotomy on pp. 14–15. The entropy/radius
 normalization on pp. 16–17 was read as explicit source data. The general
 suggestion on pp. 2–3 remains unproved in the paper. Proofs are not verified.
@@ -82,3 +80,7 @@ auxiliary-lemma qualifications; unselected statements do not inherit this
 coverage. The paper's proposed general dichotomy and Theorem 15 concern each
 function's own circle of convergence, which need not be the unit circle; the
 unit circle belongs to the classical Pólya–Carlson comparison.
+
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.

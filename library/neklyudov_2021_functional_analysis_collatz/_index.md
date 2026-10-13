@@ -9,28 +9,29 @@ tags: []
 sources: []
 license: CC-BY-NC-SA-4.0
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Neklyudov (2021): Functional Analysis Approach to the Collatz Conjecture
 
 [[_index|..]]
 
-[[neklyudov_2021_functional_analysis_collatz/neklyudov_2021_functional_analysis_collatz.pdf|neklyudov_2021_functional_analysis_collatz.pdf]]: ...
-
 ***
 
 ## Source
 
-[[neklyudov_2021_functional_analysis_collatz/neklyudov_2021_functional_analysis_collatz.pdf|neklyudov_2021_functional_analysis_collatz.pdf]] is the canonical source.
+neklyudov_2021_functional_analysis_collatz.pdf is the canonical source.
 
 The first page's arXiv stamp reads `arXiv:2106.11859v9 [math.FA] 1 Jun 2022`, so
 the file is arXiv's PDF of v9 (`https://arxiv.org/pdf/2106.11859v9`); the copy's
-retrieval date was not recorded. Held as
-[neklyudov_2021_functional_analysis_collatz.pdf](neklyudov_2021_functional_analysis_collatz.pdf):
-224,601 bytes. The arXiv record for v9 states the Creative Commons
+retrieval date was not recorded. The copy read was
+`neklyudov_2021_functional_analysis_collatz.pdf`
+(224,601 bytes). The arXiv record for v9 states the Creative Commons
 Attribution-NonCommercial-ShareAlike 4.0 license
 (https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -51,4 +52,10 @@ determinant is the untruncated cycle zeta]], and
 composition operator on Mahler coefficients over Z_2]] -- a different space with
 no hypercyclicity content; the fit is not verbatim.
 
-Read status: unread — no consumer; the Fredholm-index cycle bound (index of Id - T on H^2(D) bounds the number of cycles) and the hypercyclicity dictionary are summarized from the paper, not read clause by clause, and the only in-tree contact is L269's open neklyudov_index_twin_audit lead, whose author-recorded page-level pass through the held PDF (sign-covariance of the quantitative skeleton) awaits the fresh-context audit and consumes nothing. Proofs not verified.
+Read status: unread — no consumer; the Fredholm-index cycle bound (index of Id -
+T on H^2(D) bounds the number of cycles) and the hypercyclicity dictionary are
+summarized from the paper, not read clause by clause, and the only in-tree
+contact is L269's open neklyudov_index_twin_audit lead, whose author-recorded
+page-level pass through the PDF read (sign-covariance of the quantitative
+skeleton) awaits the fresh-context audit and consumes nothing. Proofs not
+verified.

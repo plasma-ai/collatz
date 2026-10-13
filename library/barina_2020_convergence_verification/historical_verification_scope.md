@@ -14,7 +14,7 @@ updated: 2026-10-07T11:44:41Z
 ***
 
 **Source.** David Barina, *Convergence verification of the Collatz problem*,
-the eight-page manuscript/postprint held with
+the eight-page manuscript/postprint described with
 [[barina_2020_convergence_verification/_index|the source identity and version record]].
 The historical statement is unnumbered prose in Section 5, “Performance
 Evaluation”: the last paragraph of printed page 6 continues below Table 1 on

@@ -7,14 +7,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-08T03:40:38Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Lagarias–Soundararajan (2006): Benford's law for the 3x+1 function
 
 [[_index|..]]
-
-[[lagarias_soundararajan_2006_benford/lagarias_soundararajan_2006_benford.pdf|lagarias_soundararajan_2006_benford.pdf]]: ...
 
 [[lagarias_soundararajan_2006_benford/theorem_2_1|theorem_2_1]]: An exceptional-set estimate for first N iterates, for fixed integer base and X at least 2^N.
 
@@ -30,9 +28,12 @@ internally dated August 9, 2006. Page references here use this version. No
 general redistribution grant was verified under the legacy arXiv license: the
 abstract page reads "assumed 1991-2003 license"
 (https://arxiv.org/abs/math/0509175v2, read 2026-10-02), every other right
-reserved. Held as
-[lagarias_soundararajan_2006_benford.pdf](lagarias_soundararajan_2006_benford.pdf):
-198,492 bytes.
+reserved. The copy read was
+`lagarias_soundararajan_2006_benford.pdf`
+(198,492 bytes).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 **Read status: claims checked for Theorem 2.1, preprint p. 5**, the discrepancy
 definition in Section 2, and the shortcut-map convention. The introduction and

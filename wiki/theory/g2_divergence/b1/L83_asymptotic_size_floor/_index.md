@@ -97,8 +97,8 @@ a cycle-exclusion split on the effective branch, and numeric-LP-grade constants
 there. The proof re-runs the same two-case predecessor bridge as L81, anchored
 at the T-successor target m'' = (3m+1)/2 rather than the C-successor m' = 3m+1,
 and then consumes two theorems of
-[[../library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|Krasikov-Lagarias
-2003]] (the literature source for both floor legs) at that target. The witness
+Krasikov-Lagarias
+2003 (the literature source for both floor legs) at that target. The witness
 and all B-structure come from
 [[theory/g2_divergence/b1/L9_bad_set_structure/_index|L9]] (forward closure, the Barina
 floor V = 2^68 via L9(b), and the orbit-minimum witness of L9(d)); L81 itself is
@@ -135,7 +135,7 @@ different grades, and neither subsumes the other:
 
 **The literature interface (primary-source anchors).** All citations are to the
 map T and the counting objects pi_a, pi*_a as defined in the statement; the
-source is the [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|held Krasikov-Lagarias
+source is the [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|Krasikov-Lagarias
 preprint, arXiv:math/0205002v1,]] (journal publication:
 Acta Arith. 109 (2003), 237-258). Locations below refer to that preprint;
 the journal edition has not been compared. Theorem 6.1 and the specified

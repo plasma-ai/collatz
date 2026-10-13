@@ -2,14 +2,14 @@
 name: krasikov_lagarias_2003_bounds_difference_inequalities
 title: "Krasikov–Lagarias (2003): Bounds for the 3x+1 Problem using Difference Inequalities"
 desc: |
-  Krasikov-Lagarias: the held 2002 preprint of the 2003 paper, with
+  Krasikov-Lagarias: the 2002 preprint read of the 2003 paper, with
   Theorems 6.1 and 2.2, Table 2 numerical data, and explicit reading
   limits for the printed LP definitions and consumer translations.
 tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Krasikov–Lagarias (2003): Bounds for the 3x+1 Problem using Difference Inequalities
@@ -18,14 +18,12 @@ updated: 2026-10-07T13:04:15Z
 
 [[krasikov_lagarias_2003_bounds_difference_inequalities/evidence/_index|evidence/]]: Retained source-fidelity evidence and its exact review subjects.
 
-[[krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|krasikov_lagarias_2003_bounds_difference_inequalities.pdf]]: ...
-
-[[krasikov_lagarias_2003_bounds_difference_inequalities/table_2|table_2]]: Table 2 of the held 2002 preprint: the k = 11 numerical data and
+[[krasikov_lagarias_2003_bounds_difference_inequalities/table_2|table_2]]: Table 2 of the 2002 preprint read: the k = 11 numerical data and
 printed gamma ladder used by L83, L148 and L149. Computation
 attribution and supremum notation are explicit; the decimals
 are not exact feasible-point or optimality certificates.
 
-[[krasikov_lagarias_2003_bounds_difference_inequalities/theorem_2_2|theorem_2_2]]: Theorem 2.2 of the held 2002 preprint: a feasible LNT_k(lambda)
+[[krasikov_lagarias_2003_bounds_difference_inequalities/theorem_2_2|theorem_2_2]]: Theorem 2.2 of the 2002 preprint read: a feasible LNT_k(lambda)
 solution gives a normalized exponential bound for phi_k^m on the
 paper's m = 2 mod 3 classes. Printed definition and LP index
 conflicts remain explicit; proofs and numerical feasibility are unverified.
@@ -39,7 +37,8 @@ checked, and the source proof is not verified here.
 
 ## Source
 
-[[krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|krasikov_lagarias_2003_bounds_difference_inequalities.pdf]] is the canonical held source.
+The copy read, `krasikov_lagarias_2003_bounds_difference_inequalities.pdf`, is
+the canonical source.
 
 The title page identifies this copy as **arXiv:math/0205002v1 [math.NT],
 April 30, 2002**, by Ilia Krasikov and Jeffrey C. Lagarias. The PDF has 21
@@ -49,15 +48,18 @@ The Acta Arithmetica citation below identifies the journal publication;
 the journal edition has not been compared with this holding, so its
 pagination and any corrections are not substituted for the preprint's.
 
-Held as
-[krasikov_lagarias_2003_bounds_difference_inequalities.pdf](krasikov_lagarias_2003_bounds_difference_inequalities.pdf):
-219,192 bytes. The arXiv record for arXiv:math/0205002, a 2002 submission,
+The copy read was
+`krasikov_lagarias_2003_bounds_difference_inequalities.pdf`
+(219,192 bytes). The arXiv record for arXiv:math/0205002, a 2002 submission,
 carries no license field (arXiv's assumed 1991-2003 license applies); every
 right stays reserved. Its metadata names GPL Ghostscript 10.01.2 as producer and
 carries a November 26, 2024 creation/modification timestamp. These are
-properties of the held PDF object, not a later mathematical version or evidence
+properties of the PDF read object, not a later mathematical version or evidence
 that its bytes equal an original arXiv download. The source filename and bytes
 are preserved.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 The following locations have been inspected on this copy's page images.
 File-page numbers are one-based; the title page has no visible printed
@@ -86,7 +88,7 @@ verified by this location inventory.
 
 Ilia Krasikov and Jeffrey C. Lagarias, *Bounds for the 3x+1 Problem using
 Difference Inequalities*, arXiv:math/0205002v1 (April 30, 2002), is the
-held 21-page preprint. The existing bibliographic record identifies the
+21-page preprint read. The existing bibliographic record identifies the
 journal publication as *Acta Arithmetica* 109 (2003), 237–258. The paper
 uses functional difference inequalities and associated linear programs
 to obtain lower bounds for shortcut-map predecessor counts.

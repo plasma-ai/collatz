@@ -106,8 +106,8 @@ inequalities", Acta Arith. 109 (2003) 237-258 (arXiv:math/0205002)
 attribution to D. Applegate's numeric computation, pages 3-5 for the
 program, the appendix (pages 18-20) for the k = 2 difference
 inequalities and the L_2^EL program
-([[../library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|the
-held source on the analytic shelf]]).
+(the
+held source on the analytic shelf).
 
 **Chains toward.** G2' via the bad-set size-floor ladder: a
 nonempty-B size floor is density ammunition for the top-density

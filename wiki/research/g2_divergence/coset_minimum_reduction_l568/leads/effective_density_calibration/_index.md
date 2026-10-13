@@ -27,7 +27,7 @@ updated: 2026-10-07T22:33:21Z
 against the held author typescript, cited as literature -- tier-0 context,
 not refiled): J. Bourgain, E. Lindenstrauss, P. Michel, A.
 Venkatesh, "Some effective results for xa-xb", Ergodic Theory
-and Dynamical Systems 29 (2009), 1705-1722, held on
+and Dynamical Systems 29 (2009), 1705-1722, carded on
 [[../library/bourgain_lindenstrauss_michel_venkatesh_2009_effective_xaxb/_index|the rigidity shelf, whose card
 holds the paper as background only for L528's coset-minimum gate,
 since its density theorems bound covering radii from above, the

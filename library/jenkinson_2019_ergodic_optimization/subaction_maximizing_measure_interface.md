@@ -24,7 +24,7 @@ it would take,” through the words “and should expect” (lines 41–47); the
 continuation and the rest of the door are not assessed.
 
 **Source and standing.** This account uses the
-[held PDF](jenkinson_2019_ergodic_optimization.pdf): Oliver Jenkinson,
+PDF: Oliver Jenkinson,
 *Ergodic Optimization in Dynamical Systems*, arXiv:1712.02307v1 [math.DS],
 6 December 2017. Page references below are both printed and physical PDF page
 numbers on the inspected pages. The [source card](_index.md) records the holding.

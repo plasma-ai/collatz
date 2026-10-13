@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:15:07Z
-updated: 2026-10-07T22:29:00Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Evertse (2004): group solutions in a small number of subspaces
@@ -21,8 +21,6 @@ updated: 2026-10-07T22:29:00Z
 definition (1.3) with its {1, ..., r} index set, the ESS count
 e^{(6n)^{3n}(r+1)}, Rémond's 2^{n^{4n^2}(r+1)}, and the GSTE lower bound
 e^{2 r^{1/2} (log r)^{-1/2}} that rules out a group-independent bound.
-
-[[evertse_2004_multiplicative_group_subspaces/evertse_2004_multiplicative_group_subspaces.pdf|evertse_2004_multiplicative_group_subspaces.pdf]]: ...
 
 ***
 
@@ -42,13 +40,16 @@ latex file".
 The inspected copy is the arXiv v1 PDF
 (`https://arxiv.org/pdf/math/0312235v1`; 12 pages),
 whose first page carries the stamp "arXiv:math/0312235v1 [math.NT]
-11 Dec 2003". Held as
-[evertse_2004_multiplicative_group_subspaces.pdf](evertse_2004_multiplicative_group_subspaces.pdf):
-172,344 bytes. It is the copy L611's import row and L580's evertse_primary_pass
-lead read. The file prints no usage notice; the arXiv listing links arXiv's
-assumed-license notice for 1991–2003 submissions, and no license is inferred.
-Page numbers below are the arXiv pages 1–12, which are the pages the corpus
-cites; the journal pagination 347–355 was not seen.
+11 Dec 2003". The copy read was
+`evertse_2004_multiplicative_group_subspaces.pdf`
+(172,344 bytes). It is the copy L611's import row and L580's
+evertse_primary_pass lead read. The file prints no usage notice; the arXiv
+listing links arXiv's assumed-license notice for 1991–2003 submissions, and no
+license is inferred. Page numbers below are the arXiv pages 1–12, which are the
+pages the corpus cites; the journal pagination 347–355 was not seen.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -85,8 +86,8 @@ an example showing 2^n cannot be replaced by a quantity smaller than n
 (Lemmas 4.1–4.2).
 
 The corpus consumes the introduction only, as a carrier for statements proved
-elsewhere. [[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's
-uniform-count import row]] uses pages 2–3 as the self-citation carrier of the
+elsewhere.
+[[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's uniform-count import row]] uses pages 2–3 as the self-citation carrier of the
 ESS count, reconciles the formula with the Annals primary, discloses the (1.3)
 index-set seam (the carrier prints {1, ..., r} where ESS and the row require
 {1, ..., n}), takes its nondegeneracy convention from the primary alone,
@@ -109,7 +110,7 @@ cycle-lineage prior pass]] sweeps the paper as a node of the reverse-citation
 graph. The paper's own Theorem has no corpus consumer. The carried statements
 are extracted on
 [[evertse_2004_multiplicative_group_subspaces/carried_count_bounds|the
-carried-count-bounds page]]; the ESS primary is held on
+carried-count-bounds page]]; the ESS primary is carded on
 [[evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|its
 own card]] and the Evertse–Győry precursor on
 [[evertse_gyory_1988_weighted_unit_equations/_index|its card]].

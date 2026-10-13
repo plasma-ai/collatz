@@ -8,26 +8,28 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T19:45:10Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Zdun (2014): The embedding problem in iteration theory
 
 [[_index|..]]
 
-[[zdun_2014_embedding_problem_iteration/zdun_2014_embedding_problem_iteration.pdf|zdun_2014_embedding_problem_iteration.pdf]]: ...
-
 ***
 
 ## Source
 
-[[zdun_2014_embedding_problem_iteration/zdun_2014_embedding_problem_iteration.pdf|zdun_2014_embedding_problem_iteration.pdf]] is the canonical source.
+zdun_2014_embedding_problem_iteration.pdf is the canonical source.
 
 The first page prints the DOI `10.1051/proc/201446008`
 (`https://doi.org/10.1051/proc/201446008`); the copy's URL and retrieval date
-were not recorded. Held as
-[zdun_2014_embedding_problem_iteration.pdf](zdun_2014_embedding_problem_iteration.pdf):
-411,333 bytes. Page 1 prints "© EDP Sciences, SMAI 2014"; no license is stated.
+were not recorded. The copy read was
+`zdun_2014_embedding_problem_iteration.pdf`
+(411,333 bytes). Page 1 prints "© EDP Sciences, SMAI 2014"; no license is
+stated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

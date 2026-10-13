@@ -9,27 +9,28 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T19:43:22Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Yamada (2025): A note on Laurent's paper on linear forms in two logarithms: the argument of an algebraic power
 
 [[_index|..]]
 
-[[yamada_2025_argument_algebraic_power/yamada_2025_argument_algebraic_power.pdf|yamada_2025_argument_algebraic_power.pdf]]: ...
-
 ***
 
 ## Source
 
-[[yamada_2025_argument_algebraic_power/yamada_2025_argument_algebraic_power.pdf|yamada_2025_argument_algebraic_power.pdf]] is the canonical source.
+yamada_2025_argument_algebraic_power.pdf is the canonical source.
 
 The first page's arXiv stamp reads `arXiv:1906.00419v5 [math.NT] 2 Jun 2025`, so
 the file is arXiv's PDF of v5 (`https://arxiv.org/pdf/1906.00419v5`); the copy's
-retrieval date was not recorded. Held as
-[yamada_2025_argument_algebraic_power.pdf](yamada_2025_argument_algebraic_power.pdf):
-321,452 bytes. The arXiv record names arXiv's non-exclusive distribution license
-(arXiv:1906.00419), every other right reserved.
+retrieval date was not recorded. The copy read was
+`yamada_2025_argument_algebraic_power.pdf`
+(321,452 bytes). The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:1906.00419), every other right reserved.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -53,6 +54,11 @@ checked for its Corollary 2):
 coprime-base-points door instantiates Laurent's Corollary 2 literally and
 records it consumed nowhere on the proof path]]. L413's
 two_log_second_measure and composed_rider_closure research notes name this
-paper as a nearby held source, without consuming its statement.
+paper as a nearby carded source, without consuming its statement.
 
-Read status: unread — no consumer: L413's two_log_second_measure and composed_rider_closure leads name it only as a nearby held source in connection with the Laurent-Mignotte-Nesterenko and Gouillon bounds; the [[gouillon_2006_two_logarithms/_index|Gouillon source]] is held, while Laurent-Mignotte-Nesterenko remains unheld. L80's coprime-base-points door instantiates Laurent 2008, not this note; no statement read against the text.
+Read status: unread — no consumer: L413's two_log_second_measure and
+composed_rider_closure leads name it only as a nearby carded source in
+connection with the Laurent-Mignotte-Nesterenko and Gouillon bounds; the
+[[gouillon_2006_two_logarithms/_index|Gouillon source]] is carded, while
+Laurent-Mignotte-Nesterenko remains uncarded. L80's coprime-base-points door
+instantiates Laurent 2008, not this note; no statement read against the text.

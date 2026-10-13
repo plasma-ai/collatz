@@ -42,7 +42,7 @@ complete one.
 ## Proof and role
 
 **Read status: claims checked; proof not verified.** The statement and the
-proof sketch were read on pages 5–6 of the held preprint. The
+proof sketch were read on pages 5–6 of the preprint read. The
 sketch: Morita's construction shows that for a given 2-RCM M = (S, 2, T)
 without periodic configurations and two given states s_1, s_2 it is
 undecidable whether (s_1, n_1, m_1) reaches (s_2, n_2, m_2) for some counter

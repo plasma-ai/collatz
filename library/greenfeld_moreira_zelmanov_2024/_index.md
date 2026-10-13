@@ -16,16 +16,12 @@ license:
   greenfeld_moreira_zelmanov_2024_arxiv_v1.pdf: reserved
   greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf: reserved
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-07T09:08:07Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Greenfeld–Moreira–Zelmanov (2024): complexity of subshifts
 
 [[_index|..]]
-
-[[greenfeld_moreira_zelmanov_2024/greenfeld_moreira_zelmanov_2024_arxiv_v1.pdf|greenfeld_moreira_zelmanov_2024_arxiv_v1.pdf]]: ...
-
-[[greenfeld_moreira_zelmanov_2024/greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf|greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf]]: ...
 
 [[greenfeld_moreira_zelmanov_2024/proposition_1_2|proposition_1_2]]: Proposition 1.2 (arXiv v2 page 3): for every non-decreasing, unbounded,
 submultiplicative f: N -> N there is a minimal subshift X with
@@ -50,17 +46,20 @@ published online first 5 January 2026, DOI
 `10.4171/jems/1753`; the EMS Press page gives submission 30 July 2024
 and acceptance 21 September 2025, with no volume or page numbers yet),
 is not held and was not inspected; its numbering is unverified here.
-Both arXiv versions are held: the inspected v2, the later revision,
+Both arXiv versions were read: the inspected v2, the later revision,
 whose page numbers are used below, and v1, compared at the consumed
 statement. Each is the arXiv PDF of its stamped version, fetched from
 `https://arxiv.org/pdf/2408.03403v2` and `https://arxiv.org/pdf/2408.03403v1`;
-the copies' retrieval dates were not recorded. Held as
-[greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf](greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf):
-570,803 bytes. Held as
-[greenfeld_moreira_zelmanov_2024_arxiv_v1.pdf](greenfeld_moreira_zelmanov_2024_arxiv_v1.pdf):
-260,535 bytes. The arXiv record names arXiv's non-exclusive distribution license
-for both versions (arXiv:2408.03403), every other right reserved. The arXiv
-copies carry no printed usage notice.
+the copies' retrieval dates were not recorded. The copy read was
+`greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf`
+(570,803 bytes). The copy read was
+`greenfeld_moreira_zelmanov_2024_arxiv_v1.pdf`
+(260,535 bytes). The arXiv record names arXiv's non-exclusive distribution
+license for both versions (arXiv:2408.03403), every other right reserved. The
+arXiv copies carry no printed usage notice.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -118,7 +117,7 @@ hypotheses hold for f(n) = ⌈2^{√n}⌉, which is non-decreasing, unbounded
 and submultiplicative (√(n + m) ≤ √n + √m and ⌈x⌉⌈y⌉ ≥ ⌈xy⌉ for
 x, y ≥ 1). Cassaigne's paper, the page's primary citation, is carded at
 [[cassaigne_2002_intermediate_complexity/_index|Cassaigne (2002)]],
-whose publisher's PDF is held and claims checked, Theorem 3 (page 178)
+whose publisher's PDF was read and claims checked, Theorem 3 (page 178)
 read clause by clause there and the route's statements of it found to
 agree with the print. The Morse–Hedlund theorem the paper
 cites as [20] is carded at

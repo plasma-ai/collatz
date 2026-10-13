@@ -51,7 +51,7 @@ standing is changed by this filing.
 The held primary is Krasikov and Lagarias, *Bounds for the 3x+1 Problem using
 Difference Inequalities*, arXiv `math/0205002v1`, dated April 30, 2002.
 The primary is the
-[held PDF](../../../krasikov_lagarias_2003_bounds_difference_inequalities.pdf)
+held PDF
 on the source card.
 The report distinguishes that held preprint from the inherited journal citation
 and does not report a journal-edition or erratum comparison.

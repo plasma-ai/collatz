@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Halbeisen–Hungerbühler (1997): Optimal bounds for the length of rational Collatz cycles
@@ -20,26 +20,28 @@ conventions, and the separate consumer normalization Phi_R.
 
 [[halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/evidence/_index|evidence/]]: Retained source-examination material and exact inputs.
 
-[[halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf|halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf]]: ...
-
 ***
 
 ## Source
 
-[[halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf|halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf]] is the canonical source.
+halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf is the canonical
+source.
 
-## Held version and locations
+## Version read and locations
 
-The held PDF has 13 pages and preserves the author-copy title *Optimal bounds
+The PDF read has 13 pages and preserves the author-copy title *Optimal bounds
 for the length of rational Collatz cycles* and the printed author names Lorenz
 Halbeisen and Norbert Hungerbühler. The copy's URL and retrieval date were not
-recorded. Held as
-[halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf](halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf):
-216,615 bytes. The file is a preprint rendering that prints no notice, and no
+recorded. The copy read was
+`halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf`
+(216,615 bytes). The file is a preprint rendering that prints no notice, and no
 publisher edition is held; the term is unstated. The bibliographic journal range
 below is distinct from the pagination visible in this copy: the inspected pages
 are numbered 1, 2 and 3. An exact correspondence to individual journal pages has
 not been verified.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 The counting-function recursion is display **(2)** on printed author-copy
 page 2 (PDF page 2, zero-based index 1), in Section 2, “Auxiliary results.”
@@ -110,9 +112,9 @@ cycle not containing 1 has length at least 102 225 496 provided the
 conjecture is verified for all initial values x_0 <= 212 366 032 807 211
 (abstract and printed page 2), a range the paper states is about 3.3 times
 the one verified at its writing (printed page 2; the example is worked in
-Section 4.4, printed pages 11–12). Held because the Christoffel inequality TP,
-[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]], is
-open with no proof recorded, and its roadmap names the owed Lemma-9
+Section 4.4, printed pages 11–12). Carded because the Christoffel inequality TP,
+[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]],
+is open with no proof recorded, and its roadmap names the owed Lemma-9
 literature pass as binding before any mint-grade consumption of TP.
 
 The Lemma-9 leg of L411's literature pass remains unread. The existing catalog

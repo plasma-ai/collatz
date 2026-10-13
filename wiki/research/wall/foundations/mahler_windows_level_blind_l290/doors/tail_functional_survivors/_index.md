@@ -54,8 +54,8 @@ operator and dictionary. Nothing of this shape exists; the door
 records the only direction the Mahler/Fourier lane can still face.
 
 **Literature, reference-only.**
-[[../library/anashin_2006_ergodic_transformations_padic/anashin_2006_ergodic_transformations_padic.pdf|Anashin
-(2006)]] characterizes the measure-preserving and the ergodic
+Anashin
+(2006) characterizes the measure-preserving and the ergodic
 1-Lipschitz maps of Z_p by bijectivity and transitivity modulo p^k
 for every k (Theorem 1.2), and its Discussion (Section 6) restates
 from the author's earlier papers the p = 2 Mahler-series form of the

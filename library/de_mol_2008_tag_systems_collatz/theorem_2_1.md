@@ -2,7 +2,7 @@
 name: de_mol_2008_tag_systems_collatz/theorem_2_1
 title: Theorem 2.1 — three-symbol tag reduction
 desc: |
-  Theorem 2.1 in the held 2007 manuscript: the three-symbol tag construction,
+  Theorem 2.1 in the 2007 manuscript read: the three-symbol tag construction,
   its parity displays and counts, with printed map names distinguished from
   the account's shortcut-map and halt-endpoint interpretations.
 tags: []
@@ -15,13 +15,12 @@ updated: 2026-10-05T06:03:24Z
 
 ***
 
-**Source.** Liesbeth De Mol, *Tag systems and Collatz-like functions*, held
-17-page manuscript dated 22 October 2007, section 2.1, **PDF pp. 7-8**, ending
+**Source.** Liesbeth De Mol, *Tag systems and Collatz-like functions*, 17-page manuscript dated 22 October 2007, section 2.1, **PDF pp. 7-8**, ending
 before section 2.2. The statement and construction are on p. 7; the step counts,
 parity explanation and reachability conclusion are on p. 8. Definitions used
 here are in section 1.1, p. 2, and the opening of section 2, pp. 5-6. See the
-[[de_mol_2008_tag_systems_collatz/_index|source card for the held file's identity and scoped reading coverage]]
-and the [[de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf|primary manuscript]].
+[[de_mol_2008_tag_systems_collatz/_index|source card for the file read's identity and scoped reading coverage]]
+and the primary manuscript.
 All page references are one-based PDF positions; the inspected numbered pages
 carry the same printed numbers. The journal citation's 92-101 pagination does
 not locate passages in this file.
@@ -171,7 +170,7 @@ clauses are not extracted here as clauses of De Mol's Theorem 2.1. Reading this
 source does not audit, replace or extend the warrant of L17's argument.
 
 **Read status: claims checked** for the statement and construction information
-located above, by clause-by-clause reading against the held page images.
+located above, by clause-by-clause reading against the page images read.
 PDF pages 1, 2, 5, 6, 7 and 8 were read in full for identity, layout and notation
 context. Extraction is limited to the p. 2 tag convention, pp. 5-6 map
 definitions and section 2.1 through its final paragraph on p. 8. Other material
@@ -192,8 +191,8 @@ clarifications on this page, and carries no verification tier.
 
 ## What the paper prints and what L17 adds
 
-This section sets L17's attribution against the whole held manuscript, all 17
-PDF pages, to separate what the paper prints from what is this repository's
+This section sets L17's attribution against the whole manuscript, all 17 PDF
+pages, to separate what the paper prints from what is this repository's
 re-derivation. Section 2.1 prints the three productions, the unary encoding
 $\alpha^n$, and the two erasure-block displays ending at $\alpha^{n/2}$ and
 $\alpha^{3m+2}$ (p. 7), and the counts of $n$ (even) and $n+1$ (odd) tag
@@ -212,10 +211,9 @@ beyond the p. 6 label "equivalent form of the $3n+1$-function", which names no
 sense of equivalence and gives no argument. Outside section 2.1, $T_C$ is named
 only in passing (p. 11, the lead-in to Theorem 2.3; p. 13, "TS(3, 2) contains
 $T_C$"), and the only other count of tag iterations per simulated iteration of
-an encoded function is the bound for $T_G$, "maximally takes
-$2(\lfloor n/d\rfloor+1)$ iterations" (p. 10; that page's exact counts are for
-$T_G$'s intermediate phases), whose wording by contrast marks the p. 8 counts
-as exact.
+an encoded function is the bound for $T_G$, "maximally takes $2(\lfloor
+n/d\rfloor+1)$ iterations" (p. 10; that page's exact counts are for $T_G$'s
+intermediate phases), whose wording by contrast marks the p. 8 counts as exact.
 
 **Attribution in L17.** L17's attribution matches this inventory. Remark 1 of
 the [[../wiki/theory/models_computation/L17_tag_system_equivalence/_proof|L17 proof]]

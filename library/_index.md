@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-08T13:42:00Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # library
@@ -80,7 +80,7 @@ the Kato dual B = 1 − P − Q of A = P − Q with A² + B² = 1 and
 AB + BA = 0 (Theorem 2.1); the index of a Fredholm pair of projections
 (Section 3); and tr((P − Q)^{2n+1}) = index(P, Q), an integer, for
 P − Q in the trace ideal I_{2n+1} (Theorem 4.1), the "ASS relative
-index" L66's aadic_duality_orbit_transport lead names. Scan held, no
+index" L66's aadic_duality_orbit_transport lead names. Scan read, no
 text layer; pair index and Theorem 4.1 claims checked, proofs not read.
 
 [[baccelli_cohen_olsder_quadrat_1992_synchronization_linearity/_index|baccelli_cohen_olsder_quadrat_1992_synchronization_linearity/]]: Baccelli–Cohen–Olsder–Quadrat (1992), Chapter 3 only: the max-plus
@@ -99,16 +99,16 @@ and its inverse g^{-1}(3k+1) = 4k+1 (k even), g^{-1}(3k+2) = 2k+1 (k
 odd; page 480), Propositions 1–3 (page 479; 1 misstated, 2 a
 conjecture), the ternary automaton for g^{-1} (Figure 3), the
 conjecture that g^{-1}-chains end in a multiple of 3, and Theorem 1
-(page 483); the backward walk L564's leads cite. PDF held; claims
+(page 483); the backward walk L564's leads cite. PDF read; claims
 checked, proofs not verified.
 
 [[baranwal_2020_ostrowski_decision_algorithms_slides/_index|baranwal_2020_ostrowski_decision_algorithms_slides/]]: Aseem Baranwal, *Decision Algorithms for Ostrowski-Automatic Sequences*,
 a 47-frame slide deck (University of Waterloo, supervised by Jeffrey
 Shallit; PDF dated 30 July 2020) on the project published as
 Baranwal–Schaeffer–Shallit (2021) and as Baranwal's MMath thesis of the
-same title, held and carded separately; the paper is not held. States
+same title, carded separately; the paper is not held. States
 the nine-state Ostrowski adder and three word-combinatorics applications.
-Author's file held; claims checked, proofs not verified.
+Author's file read; claims checked, proofs not verified.
 
 [[baranwal_2020_ostrowski_decision_algorithms_thesis/_index|baranwal_2020_ostrowski_decision_algorithms_thesis/]]: Aseem Raj Baranwal, *Decision Algorithms for Ostrowski-Automatic
 Sequences*, MMath thesis, University of Waterloo, 2020: a
@@ -116,7 +116,7 @@ canonical-representation recognizer (Theorem 2.1) and an adder reading
 the continued fraction in parallel (Theorem 2.2), a Walnut
 implementation for quadratic irrationals, and applications to
 repetition thresholds, rich words, antisquares and Lucas words; the
-thesis behind the held slide deck and the 2021 paper. UWSpace PDF held;
+thesis behind the slide deck and the 2021 paper. UWSpace PDF read;
 Theorem 1.3 and Chapter 2 claims checked.
 
 [[baranwal_schaeffer_shallit_2021_ostrowski_automatic/_index|baranwal_schaeffer_shallit_2021_ostrowski_automatic/]]: Aseem Baranwal, Luke Schaeffer, and Jeffrey Shallit, *Ostrowski-automatic
@@ -132,7 +132,7 @@ with source maps, descent semantics and an inclusive-endpoint limitation.
 
 [[barina_2025_improved_verification_limit/_index|barina_2025_improved_verification_limit/]]: Published computational coverage below 2^71, with algorithms and distributed task accounting.
 
-[[belk_bleak_2017_undecidability_torsion_brin_thompson_2v/_index|belk_bleak_2017_undecidability_torsion_brin_thompson_2v/]]: Belk–Bleak, Trans. Amer. Math. Soc. 369 (2017), held as arXiv:1405.0982v1:
+[[belk_bleak_2017_undecidability_torsion_brin_thompson_2v/_index|belk_bleak_2017_undecidability_torsion_brin_thompson_2v/]]: Belk–Bleak, Trans. Amer. Math. Soc. 369 (2017), read as arXiv:1405.0982v1:
 the torsion problem in the Brin–Thompson group nV (n ≥ 2) is unsolvable
 (Theorem 1.1): a complete reversible Turing machine is conjugated to an
 element of 2V of finite order iff it is uniformly periodic, with
@@ -167,7 +167,7 @@ and real shift gamma, via the three distance theorem; Corollary 1 gives
 
 [[berg_meinardus_1994_functional_equations/_index|berg_meinardus_1994_functional_equations/]]: Berg–Meinardus (1994): forward-orbit generating functions and the linear
 functional equations equivalent to the Collatz conjecture. Publisher's
-PDF held; the map t, Lemma 5, the series (13), (14) and (20), Theorems
+PDF read; the map t, Lemma 5, the series (13), (14) and (20), Theorems
 2–5 and Conjectures 1–3 claims checked on the page images; no proof
 read.
 
@@ -203,7 +203,7 @@ the citable backbone of L75's Zsigmondy input.
 
 [[bingham_goldie_teugels_regular_variation/_index|bingham_goldie_teugels_regular_variation/]]: Bingham-Goldie-Teugels, Regular Variation (Encyclopedia of Mathematics
 and its Applications 27, CUP 1987; paperback with additions 1989):
-only the publisher preview is held (front matter and pages 1-30 of
+only the publisher preview was read (front matter and pages 1-30 of
 Chapter 1), which contains the two statements the corpus consumes,
 Theorem 1.2.1 (the Uniform Convergence Theorem for slowly varying
 functions, page 6) and Theorem 1.5.6 (Potter's Theorem, page 25), both
@@ -264,12 +264,12 @@ recalls and quantifies into effective measures.
 Diophantine approximation -- held as a candidate source for effectivity
 upgrades to log 2 / log 3 irrationality measures; none is extracted.
 
-[[caravenna_2005_positive_local_limit/_index|caravenna_2005_positive_local_limit/]]: Caravenna's conditioned local limit theorem: held 2005 arXiv version,
+[[caravenna_2005_positive_local_limit/_index|caravenna_2005_positive_local_limit/]]: Caravenna's conditioned local limit theorem: 2005 arXiv version,
 with the strict event, normal-domain hypothesis and translated-lattice
 statement checked. Its boundary error is compared with the stronger
 uniform endpoint estimate the survival toolkit proves, author-recorded.
 
-[[cassaigne_2002_intermediate_complexity/_index|cassaigne_2002_intermediate_complexity/]]: Cassaigne (2002), DLT 2002, LNCS 2450, pages 173–184: PDF held; claims
+[[cassaigne_2002_intermediate_complexity/_index|cassaigne_2002_intermediate_complexity/]]: Cassaigne (2002), DLT 2002, LNCS 2450, pages 173–184: PDF read; claims
 checked. Theorem 3 (page 178) gives, for each admissible growth
 function phi, a uniformly recurrent word on {0, 1} with
 log_2 p(n) ~ phi(n); its Example phi(n) = sqrt(n) (pages 183–184) is
@@ -380,7 +380,7 @@ log|Λ| > −1.4·30^{l+3} l^{4.5} d_L² (1 + log d_L)(1 + log D) A_1 ··· A_l
 integers -- the frozen quotation carrier of L591's archimedean leg, checked
 here against the carrier only.
 
-[[de_mol_2008_tag_systems_collatz/_index|de_mol_2008_tag_systems_collatz/]]: De Mol (2008), held 22 October 2007 manuscript: Theorem 2.1's three-symbol
+[[de_mol_2008_tag_systems_collatz/_index|de_mol_2008_tag_systems_collatz/]]: De Mol (2008), 22 October 2007 manuscript: Theorem 2.1's three-symbol
 tag construction, shortcut-valued displays, step counts and reachability
 target. Printed map names are distinguished from the account's interpretation;
 focused source comparison retained, source proofs unverified.
@@ -392,10 +392,9 @@ tag systems, with computer-experimental results on very small tag systems.
 finding all solutions of 0 < x − y < y^δ (Section 4: Theorems 4.1, 4.3
 and 4.6) and of x + y = z (Section 5: Theorems 5.1, 5.3 and 5.4) in
 integers composed of fixed primes, from Gelfond–Baker bounds reduced by
-the L³ lattice basis reduction algorithm; the paper in which the held
-1989 tract says its Chapter 5 and Chapter 6 results were published.
-Publisher's PDF held; claims checked for the six theorems and Lemmas
-2.1–2.3, no proof read.
+the L³ lattice basis reduction algorithm; the paper in which the 1989 tract
+says its Chapter 5 and Chapter 6 results were published. Publisher's PDF read;
+claims checked for the six theorems and Lemmas 2.1–2.3, no proof read.
 
 [[de_weger_1989_algorithms_diophantine_equations/_index|de_weger_1989_algorithms_diophantine_equations/]]: de Weger (1989), CWI Tract 65: Yu's p-adic linear-forms lemma with its
 explicit constant table (Lemma 2.6, the 2-adic carrier of L591), and the
@@ -424,7 +423,7 @@ with foundational reading and growing-parameter transfer questions.
 [[dubickas_2006_fractional_parts_lacunary/_index|dubickas_2006_fractional_parts_lacunary/]]: Avoidance for lacunary real frequencies with a chosen multiplier and a fixed shift.
 
 [[dumas_1993_mahler_recurrences_thesis/_index|dumas_1993_mahler_recurrences_thesis/]]: Dumas (1993): Bordeaux thesis on Mahler recurrences, B-regular series,
-and asymptotics of automatic sequences, held as the author's 2017 third
+and asymptotics of automatic sequences, read as the author's 2017 third
 edition for the structure theorem (Théorème 31) that Bell–Coons–Rowland
 restate as their Theorem 3. Unread.
 
@@ -489,7 +488,7 @@ for ((g − 1)g, m) = 1 and m < exp(c_1 (log N)^{1/2}) (Theorem 1,
 page 102), meet every class modulo some large prime (Theorem 2) and
 can miss a class modulo a small m (Theorem 3); the foundational
 missing-digit result L568's digit_fiber_count_estimate lead names.
-PDF held; Theorems 1–5 claims checked.
+PDF read; Theorems 1–5 claims checked.
 
 [[erdos_stewart_tijdeman_1988_many_solutions/_index|erdos_stewart_tijdeman_1988_many_solutions/]]: Erdős–Stewart–Tijdeman (1988): S-unit and Thue–Mahler equations with
 many solutions. Theorem 4: for s > s_0(ε) there is a set S of s primes
@@ -503,7 +502,7 @@ imported into a claim.
 (page 43) is the finite parity-vector bijection with the affine form of
 the N-th iterate along a residue class; Theorem 2 (page 45) gives natural
 density one to the integers with some iterate below the start. Publisher's
-open-archive PDF held; Theorem 1, its Corollary and Theorem 2 claims
+open-archive PDF read; Theorem 1, its Corollary and Theorem 2 claims
 checked on the page images; proofs not verified.
 
 [[evertse_1984_sums_of_s_units/_index|evertse_1984_sums_of_s_units/]]: Evertse (1984): only finitely many nondegenerate projective S-unit
@@ -553,7 +552,7 @@ lim sup − lim inf {ξ(p/q)^n} ≥ 1/p for every real ξ > 0.
 
 [[freidlin_wentzell_2012_random_perturbations/_index|freidlin_wentzell_2012_random_perturbations/]]: Freidlin and Wentzell: small-noise dynamics, action functionals, and exit problems.
 
-[[garaev_2018_steklov/_index|garaev_2018_steklov/]]: Garaev (2018), Trudy MIAN 303, 59-66 (Russian original, held; English
+[[garaev_2018_steklov/_index|garaev_2018_steklov/]]: Garaev (2018), Trudy MIAN 303, 59-66 (Russian original, read; English
 translation Proc. Steklov Inst. Math. 303, 50-57, not held): Theorem 1,
 for a large prime p, a subgroup G of F_p^*, an interval I mod p with
 |I| < p and any x_0, |x_0 G ∩ I| = (1 + O(p^{-eps/2})) |G||I|/p + O(R)
@@ -621,7 +620,7 @@ source obligation; no proof audit claimed.
 [[iwaniec_kowalski_2004_analytic_number_theory/_index|iwaniec_kowalski_2004_analytic_number_theory/]]: Iwaniec and Kowalski: characters, exponential sums, and sieve methods.
 
 [[janssen_van_leeuwaarden_2017_spitzer_identity/_index|janssen_van_leeuwaarden_2017_spitzer_identity/]]: Janssen and van Leeuwaarden, Spitzer's identity for discrete random walks:
-held 2017 manuscript, selected transform statements checked. The survival
+2017 manuscript, selected transform statements checked. The survival
 specialization is proved separately by a minimum factorization.
 
 [[jarczyk_2014_iterative_roots/_index|jarczyk_2014_iterative_roots/]]: Jarczyk (2014): survey of recent results on iterative roots (fractional
@@ -640,7 +639,7 @@ groups. Read in arXiv:1204.2132v3; cited as tier-0 literature context on
 L526's odometer full-group boundary and Tarski-side leads, and consumed
 by no claim.
 
-[[kari_ollinger_2008_periodicity_immortality_reversible_computing/_index|kari_ollinger_2008_periodicity_immortality_reversible_computing/]]: Kari and Ollinger, MFCS 2008, LNCS 5162, 419–430, held as the HAL preprint
+[[kari_ollinger_2008_periodicity_immortality_reversible_computing/_index|kari_ollinger_2008_periodicity_immortality_reversible_computing/]]: Kari and Ollinger, MFCS 2008, LNCS 5162, 419–430, read as the HAL preprint
 hal-00270815v1 with its appendices (term reserved). For reversible counter
 machines, immortality (Theorem 1) and pointwise periodicity (Theorem 3)
 are undecidable with two counters, uniform mortality and uniform
@@ -657,7 +656,7 @@ elementary convergent theory five corpus proofs cite -- Theorem 2 (the
 determinant identity), Theorems 8, 9, 12 and 13 (position, error bounds
 and growth of the convergents), Theorem 17 (convergents are best
 approximations of the second kind) and Theorem 19 (Legendre's
-criterion), read on the page images of the held 1964 copy; no proof
+criterion), read on the page images of the 1964 copy read; no proof
 verified.
 
 [[knight_2026_high_cycles/_index|knight_2026_high_cycles/]]: Knight (HAL v1, 2023): the high-cycle statement, fixed-(k, x)
@@ -669,7 +668,7 @@ of its powers stay bounded, wild otherwise (Definitions 1.2–1.3); a
 surjective, non-injective rcwa mapping is wild (Theorem 2.9, page
 326), the Collatz mapping T with Mod(T^(k)) = 2^k the example, and
 Table 1's examples show the other three combinations decide nothing;
-the paper L141's tame_wild_dichotomy lead cites. Publisher's PDF held;
+the paper L141's tame_wild_dichotomy lead cites. Publisher's PDF read;
 claims checked, no proof checked.
 
 [[kohl_2010_residue_class_simple_group/_index|kohl_2010_residue_class_simple_group/]]: Kohl (2010): CT(Z), the group generated by all class transpositions of
@@ -681,7 +680,7 @@ with 2 always admitted, simple — the simplicity the corpus reads for
 CT_{2,3}(Z). Read in the author's own file; the journal file was not
 inspected.
 
-[[kohl_2011_cycle_structure_products_two_class_transpositions/_index|kohl_2011_cycle_structure_products_two_class_transpositions/]]: Kohl's five-page preprint (2009, revised 2011 on the author's page), held as
+[[kohl_2011_cycle_structure_products_two_class_transpositions/_index|kohl_2011_cycle_structure_products_two_class_transpositions/]]: Kohl's five-page preprint (2009, revised 2011 on the author's page), read as
 the author's PDF (term unstated). The 18 intersection types of the four
 residue classes of two class transpositions and, by computation with RCWA
 for moduli at most 6, the 88 cases of order and cycle type among the 2415
@@ -712,7 +711,7 @@ predict from what they prove.
 every residue class a mod p^n with p not dividing a and n >= 1 is a
 sufficient set (every orbit meets an orbit from the class), of density
 p^{-n}; the closing remark announces 1 mod 4 and a density-zero set
-without proof. JSTOR's PDF held, claims checked; Chamberland (a primitive
+without proof. JSTOR's PDF read, claims checked; Chamberland (a primitive
 modulo p^2) and Lagarias (2 primitive modulo p) differ from the print.
 
 [[korobov_1972_sbornik/_index|korobov_1972_sbornik/]]: Korobov (1972): the count of a digit block in the first P positions of
@@ -721,11 +720,11 @@ residue window modulo m (identity (4)); for m = p^α,
 |Σ_{x<P} e^{2πi a q^x/p^α}| < 3P^{1−γ/r²} with γ = 1/(3·10⁶), P^r = p^α,
 α > 12β and 1.5 < r < α/(8β) (Theorem 4), and for α > 16β and
 2 < r < α/(8β), N_P = P/q^n + O(r P^{1−γ/r²} ln P) (Theorem 5). Russian
-original (Mat. Sb.) and English translation (Math. USSR-Sb.) held, each
+original (Mat. Sb.) and English translation (Math. USSR-Sb.) read, each
 statement located in both.
 
 [[kourovka_2026_notebook_unsolved_problems_group_theory/_index|kourovka_2026_notebook_unsolved_problems_group_theory/]]: Khukhro and Mazurov (eds.), *Unsolved Problems in Group Theory. The Kourovka
-Notebook*, No. 21, 2026, held as arXiv:1401.0300v47. Entries read, all by
+Notebook*, No. 21, 2026, read as arXiv:1401.0300v47. Entries read, all by
 S. Kohl: 17.57 (class transpositions, CT(Z)), 17.58, 17.59 (rcwa
 permutations), 17.60–17.61, 18.47, 18.48 (solved), 21.73, 21.74
 (partitions and finite cycles in CT(Z), open) and 21.75 (solved); the
@@ -747,7 +746,7 @@ Lemmas 1-4 and the system (2.4)-(2.5); proofs unread. Ancestor of the
 Applegate-Lagarias II and Krasikov-Lagarias 2003 inequalities. Hooks: the
 Wirsching (1996) card and L563's published re-base route.
 
-[[krasikov_lagarias_2003_bounds_difference_inequalities/_index|krasikov_lagarias_2003_bounds_difference_inequalities/]]: Krasikov-Lagarias: the held 2002 preprint of the 2003 paper, with
+[[krasikov_lagarias_2003_bounds_difference_inequalities/_index|krasikov_lagarias_2003_bounds_difference_inequalities/]]: Krasikov-Lagarias: the 2002 preprint read of the 2003 paper, with
 Theorems 6.1 and 2.2, Table 2 numerical data, and explicit reading
 limits for the printed LP definitions and consumer translations.
 
@@ -755,7 +754,7 @@ limits for the printed LP definitions and consumer translations.
 affine residue-branch sense of its Definition 1.2, whether every input
 reaches 1 is undecidable (Theorem 1.4) and Π_2-complete (Theorem 1.5),
 strengthening Conway's form over inputs 2^k; the problem-side hardness
-fence the L19, L566, L417 and L527 pages cite. Author's copy held (26
+fence the L19, L566, L417 and L527 pages cite. Author's copy read (26
 December 2006, six pages, main-result section empty, so the theorems
 come without proof); claims checked; LNCS print not held.
 
@@ -786,7 +785,7 @@ identity inspected. Corollary 2, its required definitions and the C2 row
 of Table 1 checked against page images; source proofs and corpus
 applications remain unchecked.
 
-[[lehtonen_2008_two_undecidable_variants_collatz_problems/_index|lehtonen_2008_two_undecidable_variants_collatz_problems/]]: Lehtonen, Theoret. Comput. Sci. 407 (2008) 596–600, held as the publisher
+[[lehtonen_2008_two_undecidable_variants_collatz_problems/_index|lehtonen_2008_two_undecidable_variants_collatz_problems/]]: Lehtonen, Theoret. Comput. Sci. 407 (2008) 596–600, read as the publisher
 PDF (term reserved). Theorem 6: with recursive sets A_t partitioning the odd
 numbers, whether some iterate reaches 1 is undecidable for f(n) = 3n + t on
 A_t, |t| ≤ 9, and n/2 on even n; Theorem 8: a recursive bijection of N for
@@ -794,7 +793,7 @@ which whether n lies on a finite cycle is undecidable, posed after Collatz's
 1932 permutation. Both by a ternary coding of Turing machine computations.
 Claims checked; proofs not verified.
 
-[[lehtonen_2009_undecidable_permutation_natural_numbers/_index|lehtonen_2009_undecidable_permutation_natural_numbers/]]: Lehtonen, RP 2009, LNCS 5797, 120–126, held as a PDF assembled from page
+[[lehtonen_2009_undecidable_permutation_natural_numbers/_index|lehtonen_2009_undecidable_permutation_natural_numbers/]]: Lehtonen, RP 2009, LNCS 5797, 120–126, read as a PDF assembled from page
 captures of the publisher's chapter (term reserved). Theorem 1: recursive
 sets A_1, ..., A_5 partitioning N make f(n) = n/2 − 1/2, n/2, n/2 + 1/2,
 2n, 2n + 1 on A_1, ..., A_5 a permutation for which it is undecidable
@@ -830,7 +829,7 @@ chapter file paginated 40-97: balanced words, Theorem 2.1.5 (Sturmian
 iff balanced aperiodic), mechanical words, Theorem 2.1.13 (Sturmian
 iff balanced aperiodic iff irrational mechanical) with Lemmas
 2.1.14-2.1.15, Proposition 2.1.18 (one factor set per slope). The
-complexity theorem is chapter 1's Theorem 1.3.13, held beside it, unread;
+complexity theorem is chapter 1's Theorem 1.3.13, carried beside it, unread;
 no recurrence function here.
 
 [[lyons_peres_2016_probability_trees_networks/_index|lyons_peres_2016_probability_trees_networks/]]: Lyons and Peres: branching, cutsets, electrical networks, and random walks on trees.
@@ -847,7 +846,7 @@ trajectories (Examples 1–2, pages 275–278) whose residues mod x follow
 a block pattern with no frequency limit, the second also with
 periodic trajectories T^{2^n}(g_n) = g_n for every n ≥ 1 (least period
 2^n by its (2.22), a consequence the note does not state); L30's
-matthews_cousin_falsifiers lead pins. PDF held; claims checked, proofs
+matthews_cousin_falsifiers lead pins. PDF read; claims checked, proofs
 unverified.
 
 [[matthews_watts_1984_generalized_syracuse/_index|matthews_watts_1984_generalized_syracuse/]]: Residue-affine maps and Haar-typical residue frequencies on the d-adic completion.
@@ -926,7 +925,7 @@ f(z) = A f(Ωz) + b(z) under a monomial map z ↦ Ωz (Theorems 3–5),
 and of their values at algebraic points α with Ω, α satisfying
 (I)–(IV) (Theorems 1, 2, 6; examples 7, 8); the paper L696's
 literature audit lists as a general Archimedean reference and
-consumes nothing from. Publisher's PDF held (Project Euclid); claims
+consumes nothing from. Publisher's PDF read (Project Euclid); claims
 checked, no proof read.
 
 [[nishioka_1996_lnm1631/_index|nishioka_1996_lnm1631/]]: Kumiko Nishioka, Mahler Functions and Transcendence, Lecture Notes in
@@ -935,7 +934,7 @@ bridge, Theorem 5.1.7 (the rational/transcendental dichotomy for Mahler
 functions), which the corpus reads only through the carded
 Bell-Coons-Rowland (2013) Corollary 8 and Adamczewski-Bell-Smertnig
 (2023) page 2537. Only Springer's two-page preview of chapter 5 (pages
-150-151) is held; Theorem 5.1.7 was not read, so the card is unread.
+150-151) was consulted; Theorem 5.1.7 was not read, so the card is unread.
 
 [[number_theory|number_theory]]: Analytic and combinatorial number theory beyond the Diophantine
 approximation lane: exponential and character sums over small multiplicative
@@ -1096,11 +1095,11 @@ Ostrowski numeration L187 (tier 0) consumes. The paper expands a positive
 integer greedily in the convergent denominators of a positive irrational
 (display (1), page 78), each digit at most a_{i+1} (page 80); uniqueness
 and the carry rule are stated only in the carrier, Allouche-Shallit's
-Theorem 3.9.1. PDF held; expansion and digit bound claims checked.
+Theorem 3.9.1. PDF read; expansion and digit bound claims checked.
 
 [[palojarvi_seppala_2022_padic_linear_form/_index|palojarvi_seppala_2022_padic_linear_form/]]: Palojarvi-Seppala (2022): explicit lower bound for the p-adic absolute
 value of a linear form in p-adic logarithms of rational numbers, by Pade
-approximation -- a held candidate for p-adic caps, consumed by no claim.
+approximation -- a carded candidate for p-adic caps, consumed by no claim.
 
 [[peres_schlag_2010_lacunary_sequences/_index|peres_schlag_2010_lacunary_sequences/]]: Quantitative integer-avoidance multipliers and the free-parameter limitation for Collatz.
 
@@ -1171,7 +1170,7 @@ with P(x) = x^d, the values 1, f^<u>(α_t q^p) of the ϑ-derivatives
 at algebraic α_t are linearly independent over K, with a measure (8)
 of exponent θ = (s/s_v) M/(M − γ(M − 1)) under the window
 γ < M/(M − 1) (5), M from (6)–(7) (Theorem 1, page 142); the SV 2007
-print of L527's vw_measure_dividend route. PDF held; Theorem 1 claims
+print of L527's vw_measure_dividend route. PDF read; Theorem 1 claims
 checked, proof unread.
 
 [[schinzel_1967_two_theorems_gelfond/_index|schinzel_1967_two_theorems_gelfond/]]: Schinzel: explicit archimedean and p-adic logarithm estimates and applications.
@@ -1195,7 +1194,7 @@ with a g^m in a length-N interval mod q = p^α, (MN)^{1/3+o(1)} for
 MN < q^{3/2} (Theorem 1, page 226) and M^{1−γ/(4η²)} log N, M^η = N
 (Theorem 2), from Korobov's 1972 bounds, applied to the exponential
 pseudorandom generator; reconstructed by L528's
-korobov_repetend_reformulation route. PDF held; Theorems 1–4 and
+korobov_repetend_reformulation route. PDF read; Theorems 1–4 and
 Corollary 5 claims checked; proofs unread.
 
 [[simons_2005_no_two_cycles/_index|simons_2005_no_two_cycles/]]: Historical two-cycle exclusion preceding the general m-cycle literature.
@@ -1228,8 +1227,9 @@ two multiplicatively independent bases number more than
 log log n / (log log log n + C) - 1, C effective in the bases;
 Senge–Straus's bounded-digit-sum finiteness follows.
 
-[[stewart_2013_divisors_lucas_lehmer/_index|stewart_2013_divisors_lucas_lehmer/]]: Stewart (2013), held 2010 preprint: Theorem 1 bounds greatest prime factors
-of homogeneous cyclotomic values, with an effective parameter-dependent threshold.
+[[stewart_2013_divisors_lucas_lehmer/_index|stewart_2013_divisors_lucas_lehmer/]]: Stewart (2013), 2010 preprint: Theorem 1 bounds greatest prime factors
+of homogeneous cyclotomic values, with an effective parameter-dependent
+threshold.
 
 [[tao_2006_structure_randomness/_index|tao_2006_structure_randomness/]]: Tao: structure and randomness survey, held as the December 2005 preprint.
 
@@ -1255,14 +1255,14 @@ variables mod 3^n.
 at nonzero rational x for rational a = s/r with |s| > |r|^{(3+√5)/2}
 (Satz I, page 63), by a Hermite-type method whose optimized window
 (13)–(14), page 71, is the golden window γ < (3−√5)/2 the L601 and
-L527 q-difference leads cite via Zudilin (2005). Göttingen scan held
+L527 q-difference leads cite via Zudilin (2005). Göttingen scan read
 (page images); claims checked for Satz I, Satz II and the window;
 proof read, not verified.
 
 [[vaananen_2009_arithmetic_properties_qseries/_index|vaananen_2009_arithmetic_properties_qseries/]]: Väänänen (2009): a thirteen-page survey of irrationality, linear
 independence and transcendence results for values of q-series
 (Tschakaloff function, Siegel-method and Bézivin-method results, other
-functions), held as the RIMS Kôkyûroku copy; consumed as the
+functions), read as the RIMS Kôkyûroku copy; consumed as the
 bibliographic locator of the p-adic Tschakaloff literature and for its
 page-49 remark that the nearly-an-integer hypothesis should not be
 needed, unread.
@@ -1277,7 +1277,7 @@ f(z) = sum q^{n(n-1)/2} z^n at rational q with |q|_p < 1, under the
 window 1 + log|q|_p / log H(q) < (2D + 1 - sqrt(1 + 4D^2))/(2D), with
 exponent theta = 1 + (2D - 1 + sqrt(1 + 4D^2))/(2 - gamma(2D + 1 +
 sqrt(1 + 4D^2))); Theorem 1 read clause by clause on page 226 of the
-held publisher's PDF and found to agree with the consumers' records;
+publisher's PDF and found to agree with the consumers' records;
 proof unread.
 
 [[varju_2016_bernoulli_convolutions/_index|varju_2016_bernoulli_convolutions/]]: Varju (2016): survey of recent progress on the regularity of Bernoulli convolutions.
@@ -1315,11 +1315,11 @@ money-changing lower bound for predecessor counts (Section 2, Theorem
 2.4 on page 276), and an averaging heuristics with a limiting density
 on the unit interval (Section 3, Theorem 3.5); the Wirsching DM148
 check L564's walk_prior_art_docket lead owes. Publisher's open-archive
-PDF held; claims checked.
+PDF read; claims checked.
 
 [[wu_2000_linear_independence_thesis/_index|wu_2000_linear_independence_thesis/]]: Wu (2000): doctoral thesis (dir. Rhin) restating Rhin's proposition in full
 (p. 82, Prop. III-1.1) -- a printed corroboration of the
-|Lambda| >= H^(-13.3) measure beside the held primary, Rhin (1987).
+|Lambda| >= H^(-13.3) measure beside the primary, Rhin (1987).
 
 [[wu_2003_linear_independence_logs/_index|wu_2003_linear_independence_logs/]]: Wu (2003): explicit linear independence measures for 1, log 2, log 3, log 5
 -- asymptotic exponents (H >= H0(eps), H0 unprinted) for |a log 2 - b log 3|.
@@ -1357,7 +1357,7 @@ the p-adic logarithmic forms and group varieties series; Theorem 1
 d, 𝔭) h′(α_1) ⋯ h′(α_n) log B with the explicit constant (1.10) under
 (1.2) and (1.9), and Theorem 2 (pages 31–32) is the δ-form with B_n
 and Ψ; named only as a series member, by four cards, the linear-forms
-shelf and one L528 route. Publisher's PDF held; claims checked, no
+shelf and one L528 route. Publisher's PDF read; claims checked, no
 proof read.
 
 [[yu_1999_padic_logarithmic_forms_ii/_index|yu_1999_padic_logarithmic_forms_ii/]]: Kunrui Yu (1999), Acta Arith. 89, 337–378: part II of the p-adic
@@ -1374,7 +1374,7 @@ forms series. The Main Theorem (page 190) bounds the 𝔭-adic order of
 (1.5) and other hypotheses; its first consequence drops (1.5) and
 reads n C_0(n, d, 𝔭) h_1 ⋯ h_n log B, with n C_0 = 1.5315e11 at
 (n, d, p) = (2, 1, 2), one route's figure. Named on three routes.
-Publisher's PDF held; claims checked for Section 1 and Theorems I–II;
+Publisher's PDF read; claims checked for Section 1 and Theorems I–II;
 proofs unread.
 
 [[yu_han_2021_tams_arxiv/_index|yu_han_2021_tams_arxiv/]]: Han Yu (2021): for closed ×2- and ×3-invariant A_2, A_3 ⊂ [0, 1] with
@@ -1393,7 +1393,7 @@ integral constructions behind the best irrationality exponents of log 2
 (Rukhadze), pi (Hata) and log 3 (Rhin); its section 3.4, "Measure for log
 3", prints Rhin's polynomial H_n(z) with its six exponents and Theorem 3,
 mu(gamma) < 8.616 on Q log 2 + Q log 3 -- the digit-level cross-check of
-L328's source ledger. Both versions held; statements checked.
+L328's source ledger. Both versions read; statements checked.
 
 [[zudilin_2005_tschakaloff_irrationality/_index|zudilin_2005_tschakaloff_irrationality/]]: Zudilin (2005): an elementary proof that the Tschakaloff value T_q(z)
 is irrational for non-zero rationals q = q_1/q_2 and z with |q| > 1
@@ -1436,50 +1436,48 @@ exists in no PDF form may be held as that markdown file, which is then the
 source itself and records its URL and capture date. Access to a catalog record
 does not imply access to the complete text.
 
-The library may hold available source PDFs, including purchased copies.
-Clearance for public redistribution is not a prerequisite for holding a research
-copy. Held files live in Git LFS: PDFs by the `*.pdf` pattern in
-`.gitattributes`, and any other holding over 1 MB (an upstream archive, a data
-asset) by its own exact path line under "Data assets over 1 MB", added by the
-change that lands the file. Source files retain their exact bytes; text and
-page-image conversions are regenerated from the canonical PDF. The card's
-provenance line says what the held file is (a publisher PDF, an author preprint,
-a scan, an archive), with the URL it was fetched from and the retrieval date
-where known; the file's size and SHA-256 are the Git LFS pointer's, not the
-card's, a held file outside Git LFS (a non-PDF under 1 MB) is identified by its
-path, and result pages and consumers link the card rather than repeat it. When
-the held edition differs from the one a claim card or a research page cites, the
-card says so and result pages cite the held edition's pages. Each card records
-the terms it observed for every file it holds or read. The frontmatter key
-`license` carries one term when the folder holds one file and a mapping from
-file name to term, keys in byte order, when it holds several; a card holding no
-file may still carry the term it read. Files are held under the terms the cards
-record: the open-license holding policy that the license audit can enforce is
-not enforced in this repository. A term is an SPDX license identifier as the
-SPDX list spells it
-(`CC-BY-4.0`, `Apache-2.0`), a Creative Commons license whose version the source
-does not state, named without one (`LicenseRef-CC-BY`,
-`LicenseRef-CC-BY-NC-ND`), `reserved` (every right reserved: a copyright or
-usage notice, a publisher's or repository's non-exclusive distribution license,
-or arXiv's assumed license), or `unstated` (no terms found on the file or in its
-record). When sources disagree, an explicitly named open license on the rights
-holder's page for the held edition decides, and the card records the older
-notice beside it with the date the page was read; otherwise the term comes from
-the arXiv record for an arXiv file, then the notice the file prints, then the
-publisher's page, then a web source's terms. "Free to read" without a named
-license is not a license, and where nothing in that order yields a term (the
-work's page cannot be read and no other source was observed), the term is
-`unstated`, with the reason. The card's provenance text says where each term was
-read -- the notice the file prints, quoted as printed; the publisher's or
-repository's record, with its URL and the date it was read; or an archive's own
-license file -- infers nothing beyond it, and claims no redistribution right the
-record does not establish. `collatz license-audit` checks the key against the
-held files and the arXiv records, and each held PDF for its transcription or the
-reason its card records (`docs/tools.md` "License audit contract").
-Acquisition logs stay outside the tracked corpus, and digests and extracted
-results remain readable without those private records: a card records what its
-file is, where it was fetched from and what terms it carries, not who obtained
-it or what it cost; prices, accounts and order identifiers stay out.
+The repository holds a paper's file only under an open license; otherwise the
+card cites the source, names the version read and says that no file is held
+because no license on record permits redistribution. Held files live in Git LFS:
+PDFs by the `*.pdf` pattern in `.gitattributes`, and any other holding over 1 MB
+(an upstream archive, a data asset) by its own exact path line under "Data
+assets over 1 MB", added by the change that lands the file. Source files retain
+their exact bytes; text and page-image conversions are regenerated from the
+canonical PDF. The card's provenance line says what the held file is (a
+publisher PDF, an author preprint, a scan, an archive), with the URL it was
+fetched from and the retrieval date where known; the file's size and SHA-256 are
+the Git LFS pointer's, not the card's, a held file outside Git LFS (a non-PDF
+under 1 MB) is identified by its path, and result pages and consumers link the
+card rather than repeat it. When the held edition differs from the one a claim
+card or a research page cites, the card says so and result pages cite the held
+edition's pages. Each card records the terms it observed for every file it holds
+or read. The frontmatter key `license` carries one term when the folder holds
+one file and a mapping from file name to term, keys in byte order, when it holds
+several; a card holding no file may still carry the term it read. A term is an
+SPDX license identifier as the SPDX list spells it (`CC-BY-4.0`, `Apache-2.0`),
+a Creative Commons license whose version the source does not state, named
+without one (`LicenseRef-CC-BY`, `LicenseRef-CC-BY-NC-ND`), `reserved` (every
+right reserved: a copyright or usage notice, a publisher's or repository's
+non-exclusive distribution license, or arXiv's assumed license), or `unstated`
+(no terms found on the file or in its record). When sources disagree, an
+explicitly named open license on the rights holder's page for the held edition
+decides, and the card records the older notice beside it with the date the page
+was read; otherwise the term comes from the arXiv record for an arXiv file, then
+the notice the file prints, then the publisher's page, then a web source's
+terms. "Free to read" without a named license is not a license, and where
+nothing in that order yields a term (the work's page cannot be read and no other
+source was observed), the term is `unstated`, with the reason. The card's
+provenance text says where each term was read -- the notice the file prints,
+quoted as printed; the publisher's or repository's record, with its URL and the
+date it was read; or an archive's own license file -- infers nothing beyond it,
+and claims no redistribution right the record does not establish.
+`collatz license-audit` checks the key against the held files and the arXiv
+records, and each held PDF for its transcription or the reason its card records
+(`docs/tools.md` "License audit contract"). Acquisition logs stay outside the
+tracked corpus, and digests and extracted results remain readable without those
+private records: a card records what its file is, where it was fetched from and
+what terms it carries, not who obtained it or what it cost; prices, accounts and
+order identifiers stay out.
 
 ## Extraction policy
 

@@ -193,15 +193,15 @@ with room.
 
 The two-log constants are carried by a claim:
 [[theory/g1_tower/L591_linear_forms_import_row/_index|L591]] (C.1)–(C.3) carries
-Bugeaud–Laurent 1996 Thm 3 as a held primary (the Pink–Ziegler
+Bugeaud–Laurent 1996 Thm 3 as a carded primary (the Pink–Ziegler
 transcription
 ([[../library/pink_ziegler_2018_monatsh/theorem_2|their Theorem 2, a quotation of Bugeaud–Laurent's Corollary 1]])
-— their preprint display ([[../library/pink_ziegler_2018_monatsh/equation_8|(8)]])
-is the log isometry `ν_p(log_p ξ) = ν_p(ξ − 1)` for
-`|ξ − 1|_p < p^{−1/(p−1)}` making the cap literally a pole-repulsion
-radius — remains the corroborating transcription). Card cautions on that
-transcription (Pink–Ziegler carded from the preprint only, claims
-checked): for `p = 2` the proviso reads `ξ ≡ 1 mod 4`, and at
+— their preprint display
+([[../library/pink_ziegler_2018_monatsh/equation_8|(8)]]) is the log isometry
+`ν_p(log_p ξ) = ν_p(ξ − 1)` for `|ξ − 1|_p < p^{−1/(p−1)}` making the cap
+literally a pole-repulsion radius — remains the corroborating transcription).
+Card cautions on that transcription (Pink–Ziegler carded from the preprint only,
+claims checked): for `p = 2` the proviso reads `ξ ≡ 1 mod 4`, and at
 `ν_2(ξ − 1) = 1` the print gives only `≥`; display (8) is a property
 Pink–Ziegler recall from the literature ("see e.g. [15, Chapter 5.1]"),
 not a result of theirs, and "(8)" is the preprint's number, the journal's

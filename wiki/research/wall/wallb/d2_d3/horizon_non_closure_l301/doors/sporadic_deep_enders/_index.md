@@ -46,9 +46,9 @@ floor(log2 3 * floor((n-1)/4)) - 3. The exhaustive censuses at bitlen n in
 scale censused, with endpoint-depth frequencies consistent with the 2^(n-1-d)
 heuristic — one n = 18 member reaches depth 15 = k0 - 2. The backward-tree
 counting in the Krasikov-Lagarias style
-([[../library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|the
-analytic shelf's held Krasikov-Lagarias card is the route's source —
-reference-only; nothing here consumes its bounds]]) that this door named for
+(the
+analytic shelf's Krasikov-Lagarias card is the route's source —
+reference-only; nothing here consumes its bounds) that this door named for
 (i) is not needed for it. Half (ii) meets the depth-budget law
 ([[theory/wall/wallb/d2_d3/L199_depth_budget_law/_index|L199]], tier 0), which
 L301's part (iii) and L558 consume: at c = 1 it leaves every family of classes

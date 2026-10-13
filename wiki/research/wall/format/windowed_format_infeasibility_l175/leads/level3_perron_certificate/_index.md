@@ -74,9 +74,9 @@ Table 2 reports. The source is I. Krasikov and J. C. Lagarias,
 "Bounds for the 3x+1 problem using difference inequalities", Acta
 Arith. 109 (2003) 237-258, whose held copy is the
 arXiv:math/0205002v1 preprint -- tier-0 context, on the analytic shelf
-([[../library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|the
+(the
 held source whose Table 2 (printed page 16) carries the untruncated
-gamma_k ladder]]). The corpus's
+gamma_k ladder). The corpus's
 exact-rational certificate harnesses are built for exactly this
 format:
 [[theory/g2_divergence/c2/L58_window_schedule_certificates/_index|L58

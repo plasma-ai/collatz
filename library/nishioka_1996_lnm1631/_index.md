@@ -8,19 +8,17 @@ desc: |
   functions), which the corpus reads only through the carded
   Bell-Coons-Rowland (2013) Corollary 8 and Adamczewski-Bell-Smertnig
   (2023) page 2537. Only Springer's two-page preview of chapter 5 (pages
-  150-151) is held; Theorem 5.1.7 was not read, so the card is unread.
+  150-151) was consulted; Theorem 5.1.7 was not read, so the card is unread.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:45:04Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Nishioka (1996): Mahler Functions and Transcendence
 
 [[_index|..]]
-
-[[nishioka_1996_lnm1631/nishioka_1996_lnm1631_preview.pdf|nishioka_1996_lnm1631_preview.pdf]]: ...
 
 [[nishioka_1996_lnm1631/theorem_5_1_7|theorem_5_1_7]]: Theorem 5.1.7 (chapter 5, pages 150-175; not read here): the
 rational/transcendental dichotomy for Mahler functions, recorded only in
@@ -48,18 +46,18 @@ Mahler functions, 150–175 (BFb0093677); back matter 176–186. The two
 records give different total page counts (Springer "IX, 191", zbMATH
 "viii, 185 p."); neither count is verified here.
 
-The full text is subscription content and is not held. Held here is
+The full text is subscription content and is not held. The copy read is
 Springer's free preview of chapter 5
-(`https://page-one.springer.com/pdf/preview/10.1007/BFb0093677`). Held as
-[nishioka_1996_lnm1631_preview.pdf](nishioka_1996_lnm1631_preview.pdf):
-84,220 bytes. It is two page images with a text layer, printed pages
-150–151: the chapter title, section 5.1 "Regular sequences", the definitions
-of the q-kernel and of q-regular sequences over a commutative Noetherian
-ring R, the operators τ_a s(n) = s(qn + a), and Theorem 5.1.1 (four
-equivalent forms of q-regularity) with the start of its proof. The preview
-carries no printed usage notice. The publisher's book page shows that
-copyright line and names no license (https://doi.org/10.1007/BFb0093672,
-read 2026-10-02). Theorem 5.1.7 lies beyond the preview and was not read.
+(`https://page-one.springer.com/pdf/preview/10.1007/BFb0093677`). The copy read
+was `nishioka_1996_lnm1631_preview.pdf` (84,220 bytes). It is two page images
+with a text layer, printed pages 150–151: the chapter title, section 5.1
+"Regular sequences", the definitions of the q-kernel and of q-regular sequences
+over a commutative Noetherian ring R, the operators τ_a s(n) = s(qn + a), and
+Theorem 5.1.1 (four equivalent forms of q-regularity) with the start of its
+proof. The preview carries no printed usage notice. The publisher's book page
+shows that copyright line and names no license
+(https://doi.org/10.1007/BFb0093672, read 2026-10-02). Theorem 5.1.7 lies beyond
+the preview and was not read.
 
 ## Digest and reading status
 
@@ -117,8 +115,11 @@ and
 (2023)]] is a separate paper about Nishioka's theorems, not this book.
 Nishioka's own paper of the same year, *Algebraic independence of Mahler
 functions and their values*, Tohoku Math. J. 48 (1996), whose title
-chapter 3 shares, is a separate source, carded and held at
+chapter 3 shares, is a separate source, carded and carded at
 [[nishioka_1996_algebraic_independence_mahler_values/_index|Nishioka (1996, Tohoku)]].
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 **Read status: unread.** Theorem 5.1.7 was not read; its statement is
 known here only in the two carriers' forms, and its consumer L699 relies

@@ -64,10 +64,10 @@ corroborate it --
 the full provenance chain, with the exact quotes, lives in
 [sources_and_sharpening.md](sources_and_sharpening.md), and the
 decisive artifact (Wu 2000, thesis directed by Rhin, p. 82
-Proposition III-1.1, the complete formal statement) is held as a
-page image at `evidence/assets/wu2000_p82_prop_III_1_1.png`. The
-transcendence-theoretic input itself is consumed as published, not
-re-derived.
+Proposition III-1.1, the complete formal statement) was read as a page image,
+`evidence/assets/wu2000_p82_prop_III_1_1.png`, which is not held, since no
+license on record permits its redistribution. The transcendence-theoretic input
+itself is consumed as published, not re-derived.
 
 ## 3. Normalization and the certified window
 

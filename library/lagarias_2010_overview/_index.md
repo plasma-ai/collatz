@@ -7,14 +7,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-08T03:40:38Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Lagarias (2010): The 3x+1 Problem: An Overview
 
 [[_index|..]]
-
-[[lagarias_2010_overview/lagarias_2010_overview.pdf|lagarias_2010_overview.pdf]]: ...
 
 ***
 
@@ -25,10 +23,13 @@ The inspected [primary full text](https://arxiv.org/pdf/2111.02635v1) is
 [arXiv:2111.02635v1](https://arxiv.org/abs/2111.02635v1), deposited November 4,
 2021; its first page explicitly identifies the 2010 publication. The deposit
 is not evidence of an updated 2021 survey.
-The inspected version is retained unchanged. Held as
-[lagarias_2010_overview.pdf](lagarias_2010_overview.pdf): 548,762 bytes. The
+The copy read was
+`lagarias_2010_overview.pdf` (548,762 bytes). The
 arXiv record names arXiv's non-exclusive distribution license
 (arXiv:2111.02635), every other right reserved.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 **Read status: claims checked only for the elementary map conventions in
 Section 1 (PDF p. 1).** The introductory framing was read; other theorems and

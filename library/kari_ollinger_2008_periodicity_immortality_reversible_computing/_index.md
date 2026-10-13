@@ -2,7 +2,7 @@
 name: kari_ollinger_2008_periodicity_immortality_reversible_computing
 title: "Kari–Ollinger (2008): periodicity and immortality in reversible computing"
 desc: |
-  Kari and Ollinger, MFCS 2008, LNCS 5162, 419–430, held as the HAL preprint
+  Kari and Ollinger, MFCS 2008, LNCS 5162, 419–430, read as the HAL preprint
   hal-00270815v1 with its appendices (term reserved). For reversible counter
   machines, immortality (Theorem 1) and pointwise periodicity (Theorem 3)
   are undecidable with two counters, uniform mortality and uniform
@@ -13,14 +13,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-07T00:43:40Z
-updated: 2026-10-07T19:30:08Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Kari–Ollinger (2008): periodicity and immortality in reversible computing
 
 [[_index|..]]
-
-[[kari_ollinger_2008_periodicity_immortality_reversible_computing/kari_ollinger_2008_periodicity_immortality_reversible_computing.pdf|kari_ollinger_2008_periodicity_immortality_reversible_computing.pdf]]: ...
 
 [[kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_3|theorem_3]]: No algorithm decides whether a given reversible two-counter machine is
 periodic, every configuration of S × N^2 returning to itself. Proved by
@@ -50,11 +48,11 @@ forwards and backwards. Page 9, full proof page 19; read, not verified.
 
 Jarkko Kari and Nicolas Ollinger, *Periodicity and immortality in reversible
 computing*, in Mathematical Foundations of Computer Science 2008 (MFCS 2008),
-Lecture Notes in Computer Science 5162, Springer, 2008, 419–430. The held copy
+Lecture Notes in Computer Science 5162, Springer, 2008, 419–430. The copy read
 is the authors' preprint deposited in HAL as
 [hal-00270815](https://hal.science/hal-00270815v1) (version 1, submitted 7 April
-2008, the deposit's file `mfcs.pdf`), retrieved from the record and held as
-[kari_ollinger_2008_periodicity_immortality_reversible_computing.pdf](kari_ollinger_2008_periodicity_immortality_reversible_computing.pdf).
+2008, the deposit's file `mfcs.pdf`), retrieved from the record as
+kari_ollinger_2008_periodicity_immortality_reversible_computing.pdf.
 It has 28 PDF pages: the HAL cover sheet, then the paper's pages 1–27 (paper
 page n is PDF page n + 1). Pages 1–12 are the paper as submitted to the
 conference (abstract, introduction, three sections, references); page 13 opens
@@ -66,6 +64,9 @@ not checked against the preprint, and every label and page below is the
 preprint's. The text layer is good and was used to locate statements, which were
 then read on the page images.
 
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
+
 Terms. The cover sheet prints HAL's standard deposit statement and the
 "Autorisation HAL" badge captioned "HAL Authorization", and no license line;
 the record's licence field, read through HAL's metadata interface on
@@ -75,8 +76,7 @@ repository's distribution authorisation and not an open license, so the
 term is `reserved`, and no redistribution right is inferred. Belk–Bleak cite
 the paper as their reference [21] and restate its Turing-machine periodicity
 theorem (Theorem 8 here) as their Theorem 2.4
-([[belk_bleak_2017_undecidability_torsion_brin_thompson_2v/_index|held and
-claims checked there]]).
+([[belk_bleak_2017_undecidability_torsion_brin_thompson_2v/_index|carded and claims checked there]]).
 
 ## Digest and reading status
 

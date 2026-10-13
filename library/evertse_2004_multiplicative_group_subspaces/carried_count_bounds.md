@@ -73,8 +73,7 @@ Compos. Math. 134 (2002), 337-366.
 
 **Read status: claims checked as carrier text; this paper proves none of
 them.** The passages were read clause by clause on the page images of arXiv
-pages 2–3 and agree with the text layer. The ESS count is held and
-claims-checked against its Annals primary on
+pages 2–3 and agree with the text layer. The ESS count is claims-checked against its Annals primary on
 [[evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/theorem_1_1|the
 ESS card]]; the Rémond and Győry–Stewart–Tijdeman–Evertse statements are
 carried here only, their primaries not read on this card.

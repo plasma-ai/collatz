@@ -17,7 +17,7 @@ updated: 2026-10-05T06:03:24Z
 This is an author-recorded statement account of David Damanik and Daniel
 Lenz, *A Condition of Boshernitzan and Uniform Convergence in the
 Multiplicative Ergodic Theorem*, arXiv:math/0403190v1 [math.DS],
-11 March 2004. The [held PDF](damanik_lenz_2004_uniform_ergodic_theorem.pdf)
+11 March 2004. The PDF
 prints that title and version on file page 1. The
 [source card](_index.md) records the holding and its limited reading coverage.
 All result labels below belong to this v1; the journal edition has not been
@@ -218,7 +218,7 @@ rotation coding or spectral consequence is imported into this account.
 
 Read status: **claims checked** for the complete statements of Theorems 1
 and 11 and the defining passages above. This is author-recorded reading
-against the held page images, not independent verification. Coverage is
+against the page images read, not independent verification. Coverage is
 limited to the stated definitions and statements on printed/file pages
 1–3 and 18–20. Adjacent historical material and other result labels visible
 while locating these passages are not included in that coverage.
@@ -229,7 +229,7 @@ uniform convergence has been read or verified. External works cited at
 Definition 1.1 ([39,90]), in the unique-ergodicity paragraph ([14]), and in
 the word-combinatorics introduction ([67,68]) were not inspected. The
 explicit definitions and statements needed for this account are present
-in the held PDF; no proof claim is inferred from those citations. The
+in the PDF read; no proof claim is inferred from those citations. The
 published edition and any changes between editions remain unexamined.
 
 ## Prospective counting-cocycle use

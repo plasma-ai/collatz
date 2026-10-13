@@ -8,20 +8,18 @@ desc: |
   d, 𝔭) h′(α_1) ⋯ h′(α_n) log B with the explicit constant (1.10) under
   (1.2) and (1.9), and Theorem 2 (pages 31–32) is the δ-form with B_n
   and Ψ; named only as a series member, by four cards, the linear-forms
-  shelf and one L528 route. Publisher's PDF held; claims checked, no
+  shelf and one L528 route. Publisher's PDF read; claims checked, no
   proof read.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-22T20:21:41Z
-updated: 2026-10-07T19:46:31Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Yu (1998): p-adic logarithmic forms and group varieties I
 
 [[_index|..]]
-
-[[yu_1998_padic_logarithmic_forms_i/yu_1998_padic_logarithmic_forms_i.pdf|yu_1998_padic_logarithmic_forms_i.pdf]]: ...
 
 ***
 
@@ -38,7 +36,7 @@ Professor Alan Baker on the occasion of his forthcoming 60th birthday on
 Introduction" and a grant footnote; the last page (92) prints the
 references [14]–[26], the author's address at the Hong Kong University
 of Science and Technology and "Eingegangen 9. Januar 1997, in
-revidierter Fassung 5. November 1997". The held file is the publisher's
+revidierter Fassung 5. November 1997". The copy read is the publisher's
 PDF, De Gruyter's per-article download, fetched through
 `https://doi.org/10.1515/crll.1998.090` (the paper is not open access;
 the file prints no license notice, and this card claims no
@@ -48,18 +46,20 @@ redistribution right). It has 64 PDF pages carrying the printed pages
 returns glyph codes while the pages render normally: the paper can be
 read only on the page images, and its identity was checked on the image
 of the first page; no download stamp or license notice is printed on the
-pages read. Held as
-[yu_1998_padic_logarithmic_forms_i.pdf](yu_1998_padic_logarithmic_forms_i.pdf):
-378,656 bytes.
+pages read. The copy read was
+`yu_1998_padic_logarithmic_forms_i.pdf`
+(378,656 bytes).
 
-Parts II and III of the series are carded and held at
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
+
+Parts II and III of the series are carded at
 [[yu_1999_padic_logarithmic_forms_ii/_index|Yu (1999)]] and
-[[yu_2007_padic_logarithmic_forms_iii/_index|Yu (2007)]], each
-card carrying its own read status; the 1989 Acta Arith. paper the corpus
-consumes through de Weger's tract is carded at
-[[yu_1989_linear_forms_padic_logarithms/_index|Yu (1989)]]. The
-author is not the Han Yu of [[yu_han_2021_tams_arxiv/_index|Han
-Yu (2021)]].
+[[yu_2007_padic_logarithmic_forms_iii/_index|Yu (2007)]], each card carrying its
+own read status; the 1989 Acta Arith. paper the corpus consumes through de
+Weger's tract is carded at
+[[yu_1989_linear_forms_padic_logarithms/_index|Yu (1989)]]. The author is not
+the Han Yu of [[yu_han_2021_tams_arxiv/_index|Han Yu (2021)]].
 
 ## Digest and reading status
 

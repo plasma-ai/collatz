@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T19:34:17Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Mahler (1968): An unsolved problem on the powers of 3/2
@@ -17,8 +17,6 @@ updated: 2026-10-07T19:34:17Z
 
 [[mahler_1968_powers_three_halves/evidence/_index|evidence/]]: Retained source-review records and preserved reviewed pages for Mahler's paper.
 
-[[mahler_1968_powers_three_halves/mahler_1968_powers_three_halves.pdf|mahler_1968_powers_three_halves.pdf]]: ...
-
 [[mahler_1968_powers_three_halves/statement_24|statement_24]]: Mahler's numbered result (24): an eventual bound for the number of
 Z-numbers, with definition (1), confinement, and recurrence (2).
 
@@ -26,9 +24,9 @@ Z-numbers, with definition (1), confinement, and recurrence (2).
 
 ## Source
 
-[[mahler_1968_powers_three_halves/mahler_1968_powers_three_halves.pdf|mahler_1968_powers_three_halves.pdf]] is the canonical source.
+mahler_1968_powers_three_halves.pdf is the canonical source.
 
-The held PDF has ten file pages. Its unnumbered reprint cover (PDF page 1,
+The PDF read has ten file pages. Its unnumbered reprint cover (PDF page 1,
 zero-based index 0) identifies K. Mahler, *An unsolved problem on the powers
 of 3/2*, *The Journal of the Australian Mathematical Society*, volume VIII,
 part 2, pp. 313–321 (1968). PDF page 2 is the opening journal page, identified
@@ -38,11 +36,14 @@ pp. 314 and 321 are PDF pages 3 and 10 (zero-based indices 2 and 9).
 The scan's attribution to the CARMA Kurt Mahler Archive is inherited from
 the source record and is not established by the cover. No alternate
 edition or erratum has been compared. The copy's URL and retrieval date were not
-recorded. Held as
-[mahler_1968_powers_three_halves.pdf](mahler_1968_powers_three_halves.pdf):
-728,960 bytes. No notice is printed on the pages read; the publisher's article
+recorded. The copy read was
+`mahler_1968_powers_three_halves.pdf`
+(728,960 bytes). No notice is printed on the pages read; the publisher's article
 page shows "Copyright © Australian Mathematical Society 1968" and names no
 license (https://doi.org/10.1017/S1446788700005371, read 2026-10-02).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 The canonical [[mahler_1968_powers_three_halves/statement_24|extraction of numbered result (24)]]
 retains the count's domain and eventual qualifier, together with definition
@@ -113,7 +114,6 @@ mixed 2-adic/3-adic potentials as open design space without citing this
 paper. The earlier source record attributes secondary reading to
 [[flatto_lagarias_pollington_1995_fractional_parts/_index|Flatto–Lagarias–Pollington]]
 and [[akiyama_frougny_sakarovitch_2008/_index|Akiyama–Frougny–Sakarovitch]],
-and mentions the held
-[[zudilin_2007_three_halves_power_bound/_index|Zudilin (2007)]] paper.
-These retained catalog associations establish no additional statement
+and mentions the [[zudilin_2007_three_halves_power_bound/_index|Zudilin (2007)]]
+paper. These retained catalog associations establish no additional statement
 coverage or mathematical composition.

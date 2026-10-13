@@ -7,14 +7,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-08T03:40:38Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Kraft–Monks (2010): shift endomorphisms and Collatz quotients
 
 [[_index|..]]
-
-[[kraft_monks_2010_shift_endomorphisms/kraft_monks_2010_shift_endomorphisms.pdf|kraft_monks_2010_shift_endomorphisms.pdf]]: ...
 
 [[kraft_monks_2010_shift_endomorphisms/theorem_1|theorem_1]]: The precise quotient construction and surjectivity criterion of Kraft–Monks.
 
@@ -26,11 +24,14 @@ continuous endomorphisms of the shift dynamical system*, Discrete Mathematics
 The text read is the [author
 manuscript](https://monks.scranton.edu/files/pubs/KraftMonks.pdf). All page
 references use its pagination. No explicit redistribution license was
-established. Held as
-[kraft_monks_2010_shift_endomorphisms.pdf](kraft_monks_2010_shift_endomorphisms.pdf):
-172,065 bytes. The file prints no notice; the hosting site's only rights
+established. The copy read was
+`kraft_monks_2010_shift_endomorphisms.pdf`
+(172,065 bytes). The file prints no notice; the hosting site's only rights
 statement is its footer "Copyright © Kenneth G. Monks", with no grant
 (https://monks.scranton.edu/).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 **Read status: claims checked** for Theorem 1 and its definitions in
 Sections 1–2, pp. 1–2. Section 3.1's proof location was checked, but its

@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Korec (1994): A density estimate for the 3x+1 problem
@@ -17,8 +17,6 @@ updated: 2026-10-07T13:04:15Z
 
 [[korec_1994_density_estimate/evidence/_index|evidence/]]: Retained Korec source-statement records and their exact subjects.
 
-[[korec_1994_density_estimate/korec_1994_density_estimate.pdf|korec_1994_density_estimate.pdf]]: ...
-
 [[korec_1994_density_estimate/theorem_1|theorem_1]]: Korec's Theorem 1: for each real c > log_4 3, a density-one set of
 nonnegative initial values has a shortcut-map iterate below its cth power.
 
@@ -26,23 +24,26 @@ nonnegative initial values has a shortcut-map iterate below its cth power.
 
 ## Source
 
-[[korec_1994_density_estimate/korec_1994_density_estimate.pdf|korec_1994_density_estimate.pdf]] is the canonical source.
+korec_1994_density_estimate.pdf is the canonical source.
 
-The held DML-CZ copy identifies Ivan Korec, *A density estimate for the
+The DML-CZ copy read identifies Ivan Korec, *A density estimate for the
 3x+1 problem*, *Mathematica Slovaca* **44** (1994), no. 1, 85–89. Its cover
 prints the persistent reference `http://dml.cz/dmlcz/133225`. The copy contains
 six PDF pages: the repository cover is PDF page 1 (zero-based index 0), and
 journal pages 85–89 are PDF pages 2–6 (indices 1–5). This identity and page map
 were inspected on the primary page images.
 
-Held as [korec_1994_density_estimate.pdf](korec_1994_density_estimate.pdf):
-383,521 bytes. The repository cover (PDF page 1) prints "© Mathematical
+The copy read was `korec_1994_density_estimate.pdf`
+(383,521 bytes). The repository cover (PDF page 1) prints "© Mathematical
 Institute of the Slovak Academy of Sciences, 1994" and journal page 85 (PDF
 page 2) prints "©1994", quoted as printed; the card infers no license from
 them. Theorem 1, display (2), is on journal page 85 (PDF page 2, index 1),
 together with the map, iteration, domain and asymptotic-density definitions
 needed to state it. Its proof begins on page 87 and ends on page 88 (PDF pages
 4–5, indices 3–4). These are location checks; they do not verify the proof.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

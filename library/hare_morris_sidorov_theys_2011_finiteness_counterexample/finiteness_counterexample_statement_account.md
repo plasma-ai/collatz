@@ -16,7 +16,7 @@ updated: 2026-10-05T06:03:24Z
 Kevin G. Hare, Ian D. Morris, Nikita Sidorov, and Jacques Theys, *An explicit
 counterexample to the Lagarias-Wang finiteness conjecture*, **Theorem 1.1**,
 equation **(1.1)**, file page 2, printed page 2 of the
-[held PDF](hare_morris_sidorov_theys_2011_finiteness_counterexample.pdf).
+PDF.
 The [source card](_index.md) records the holding and its prospective corpus
 connections. This is an author-recorded, claims-checked statement account;
 the source proofs have not been verified.

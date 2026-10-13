@@ -36,7 +36,7 @@ define a permutation f of N; for this f, Problem 2 is undecidable.
 
 **Read status: claims checked; proof not verified.** The statement and
 proof sketch were read on page 121 and the construction and proof on pages
-122–126 of the held page captures; the lemmas were read as
+122–126 of the page captures; the lemmas were read as
 exposition. The construction, in the corpus's words: a prefix-free binary
 coding turns a machine, its initial description and a computation into a
 natural number. On codes of unfinished computations f appends the next bit of

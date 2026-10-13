@@ -135,8 +135,7 @@ lead's author (its card checks Theorem 1 alone): measure strength
 (the `n = 0` rung); ladder-exactness is met exactly on the ray. The
 1991 paper is carded at
 [[../library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]],
-claims checked there: the publisher's open-archive PDF is held and
-Theorem 1 was read clause by clause on its page 226 against the ramp
+claims checked there: Theorem 1 was read clause by clause on its page 226 against the ramp
 lead's `D = 1` transcription and the zbMATH review's general statement
 on its [[../library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]]
 page, which agree with the print, so the `θ ≈ 48.93` instance rests on

@@ -2,7 +2,7 @@
 name: lehtonen_2008_two_undecidable_variants_collatz_problems
 title: "Lehtonen (2008): two undecidable variants of Collatz's problems"
 desc: |
-  Lehtonen, Theoret. Comput. Sci. 407 (2008) 596–600, held as the publisher
+  Lehtonen, Theoret. Comput. Sci. 407 (2008) 596–600, read as the publisher
   PDF (term reserved). Theorem 6: with recursive sets A_t partitioning the odd
   numbers, whether some iterate reaches 1 is undecidable for f(n) = 3n + t on
   A_t, |t| ≤ 9, and n/2 on even n; Theorem 8: a recursive bijection of N for
@@ -13,14 +13,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-07T02:02:46Z
-updated: 2026-10-07T19:35:39Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Lehtonen (2008): two undecidable variants of Collatz's problems
 
 [[_index|..]]
-
-[[lehtonen_2008_two_undecidable_variants_collatz_problems/lehtonen_2008_two_undecidable_variants_collatz_problems.pdf|lehtonen_2008_two_undecidable_variants_collatz_problems.pdf]]: ...
 
 [[lehtonen_2008_two_undecidable_variants_collatz_problems/theorem_6|theorem_6]]: There are recursive sets A_t, t = −9, ..., 9, partitioning the odd natural
 numbers, such that for f(n) = 3n + t on A_t and n/2 on even n it is
@@ -41,20 +39,22 @@ Posed after Collatz's 1932 permutation. Page 599; proof read, not verified.
 Eero Lehtonen, *Two undecidable variants of Collatz's problems*, Theoretical
 Computer Science 407 (2008), 596–600, a Note (received 21 September 2007,
 revised 5 August 2008, accepted 25 August 2008; doi
-10.1016/j.tcs.2008.08.029). Held as
-[lehtonen_2008_two_undecidable_variants_collatz_problems.pdf](lehtonen_2008_two_undecidable_variants_collatz_problems.pdf),
-the publisher's PDF of the journal article, five pages numbered 596–600,
-retrieved from the publisher's site (the fetch URL was not
-recorded; the DOI link is https://doi.org/10.1016/j.tcs.2008.08.029); page
-numbers below are the journal's. Terms: the first page prints "© 2008
-Elsevier B.V. All rights reserved." under the abstract and in its front-matter
-line, so the term is `reserved`. The held Lagarias bibliography
-([[lagarias_2006_annotated_bibliography_2/_index|part 2, item 57]]) prints
-the title as "Two undecidable versions of Collatz's problems"; the article's
-own title reads "variants", which this card follows. The author's 2009
-conference paper
-([[lehtonen_2009_undecidable_permutation_natural_numbers/_index|held as page
-captures]]) continues Section 3 with a binary coding and five affine pieces.
+10.1016/j.tcs.2008.08.029). The copy read was
+`lehtonen_2008_two_undecidable_variants_collatz_problems.pdf`, the publisher's
+PDF of the journal article, five pages numbered 596–600, retrieved from the
+publisher's site (the fetch URL was not recorded; the DOI link is
+https://doi.org/10.1016/j.tcs.2008.08.029); page numbers below are the
+journal's. Terms: the first page prints "© 2008 Elsevier B.V. All rights
+reserved." under the abstract and in its front-matter line, so the term is
+`reserved`. The Lagarias bibliography
+([[lagarias_2006_annotated_bibliography_2/_index|part 2, item 57]]) prints the
+title as "Two undecidable versions of Collatz's problems"; the article's own
+title reads "variants", which this card follows. The author's 2009 conference
+paper
+([[lehtonen_2009_undecidable_permutation_natural_numbers/_index|read as page captures]]) continues Section 3 with a binary coding and five affine pieces.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

@@ -7,14 +7,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T20:08:07Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Bajpai–Bennett (2024): Effective S-unit equations beyond 3 terms: Newman's conjecture
 
 [[_index|..]]
-
-[[bajpai_bennett_2024_effective_sunit_equations/bajpai_bennett_2024_effective_sunit_equations.pdf|bajpai_bennett_2024_effective_sunit_equations.pdf]]: ...
 
 [[bajpai_bennett_2024_effective_sunit_equations/theorem_1|theorem_1]]: Theorem 1 effectively bounds projective heights of nondegenerate solutions of a fixed five-term S-unit equation when S has at most three places, all infinite places among them.
 
@@ -28,10 +26,13 @@ Prajeet Bajpai and Michael A. Bennett, *Effective S-unit equations beyond
 Inspected version: [arXiv:2308.05162v1](https://arxiv.org/abs/2308.05162v1),
 9 August 2023; the manuscript date is 11 August 2023. This preprint supplies
 the theorem numbering used here.
-The inspected version is retained unchanged. Held as
-[bajpai_bennett_2024_effective_sunit_equations.pdf](bajpai_bennett_2024_effective_sunit_equations.pdf):
-374,531 bytes. The arXiv record names arXiv's non-exclusive distribution license
-(arXiv:2308.05162), every other right reserved.
+The copy read was
+`bajpai_bennett_2024_effective_sunit_equations.pdf`
+(374,531 bytes). The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:2308.05162), every other right reserved.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

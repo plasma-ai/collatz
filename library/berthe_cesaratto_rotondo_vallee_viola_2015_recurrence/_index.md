@@ -13,14 +13,12 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T17:55:09Z
-updated: 2026-10-07T19:22:47Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Berthé–Cesaratto–Rotondo–Vallée–Viola (2015): Sturmian recurrence
 
 [[_index|..]]
-
-[[berthe_cesaratto_rotondo_vallee_viola_2015_recurrence/berthe_cesaratto_rotondo_vallee_viola_2015_recurrence.pdf|berthe_cesaratto_rotondo_vallee_viola_2015_recurrence.pdf]]: ...
 
 [[berthe_cesaratto_rotondo_vallee_viola_2015_recurrence/proposition_2|proposition_2]]: Proposition 2 (author copy, page 3), attributed to Morse and Hedlund:
 for any Sturmian word of slope alpha the recurrence function is piecewise
@@ -44,18 +42,21 @@ Crossref gives the editors, the pages and the ISBNs 978-3-662-48056-4 and
 hal-01199096's, whose metadata give the series Lecture Notes in Computer
 Science, volume 9234, pages 116–128. The inspected copy is the author copy on
 Valérie Berthé's page, the file the corpus's two verification reports link
-(`https://www.irif.fr/~berthe/Articles/mfcs.pdf`). Held as
-[berthe_cesaratto_rotondo_vallee_viola_2015_recurrence.pdf](berthe_cesaratto_rotondo_vallee_viola_2015_recurrence.pdf):
-442,157 bytes. It has 13 pages numbered 1–13 by the authors, pdfTeX, created 12
-June 2015, with no LNCS header, copyright line or printed usage notice, and the
-author's page states no terms (https://www.irif.fr/~berthe/, read 2026-10-02),
-so its term is unstated; the statements below were read on its page images, and
-page numbers are the author copy's (Proposition 2 is on page 3). The LNCS
-version of record, with its pagination 116–128, and the HAL deposit hal-01199096
-were not inspected. The paper belongs beside
+(`https://www.irif.fr/~berthe/Articles/mfcs.pdf`). The copy read was
+`berthe_cesaratto_rotondo_vallee_viola_2015_recurrence.pdf`
+(442,157 bytes). It has 13 pages numbered 1–13 by the authors, pdfTeX, created
+12 June 2015, with no LNCS header, copyright line or printed usage notice, and
+the author's page states no terms (https://www.irif.fr/~berthe/, read
+2026-10-02), so its term is unstated; the statements below were read on its page
+images, and page numbers are the author copy's (Proposition 2 is on page 3). The
+LNCS version of record, with its pagination 116–128, and the HAL deposit
+hal-01199096 were not inspected. The paper belongs beside
 [[berthe_holton_zamboni_2006_initial_powers/_index|Berthé–Holton–Zamboni
 (2006)]], the Berthé card the same reports consume for the initial-power side of
 the L583 and L584 plateau statements.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

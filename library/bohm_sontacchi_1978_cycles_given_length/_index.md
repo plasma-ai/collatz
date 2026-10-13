@@ -8,14 +8,12 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T14:08:18Z
-updated: 2026-10-07T19:22:33Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Böhm–Sontacchi (1978): cycles of given length
 
 [[_index|..]]
-
-[[bohm_sontacchi_1978_cycles_given_length/bohm_sontacchi_1978_cycles_given_length.pdf|bohm_sontacchi_1978_cycles_given_length.pdf]]: ...
 
 [[bohm_sontacchi_1978_cycles_given_length/proposition_5|proposition_5]]: Printed criterion: an integer returns to itself after n shortcut steps
 (a cycle of length dividing n) iff it is the rational
@@ -38,10 +36,10 @@ The inspected copy is the bdim digitization (five article pages plus the
 repository cover), reached from the
 [catalog record](https://www.bdim.eu/item?id=RLINA_1978_8_64_3_260_0)
 through its PDF link
-(`https://www.bdim.eu/item?fmt=pdf&id=RLINA_1978_8_64_3_260_0`). Held as
-[bohm_sontacchi_1978_cycles_given_length.pdf](bohm_sontacchi_1978_cycles_given_length.pdf):
-373,523 bytes. Its cover carries this notice, quoted verbatim: "L’utilizzo e la
-stampa di questo documento digitale è consentito liberamente per motivi di
+(`https://www.bdim.eu/item?fmt=pdf&id=RLINA_1978_8_64_3_260_0`). The copy read
+was `bohm_sontacchi_1978_cycles_given_length.pdf`
+(373,523 bytes). Its cover carries this notice, quoted verbatim: "L’utilizzo e
+la stampa di questo documento digitale è consentito liberamente per motivi di
 ricerca e studio. Non è consentito l’utilizzo dello stesso per motivi
 commerciali. Tutte le copie di questo documento devono riportare questo
 avvertimento." (Use and printing of this digital document are freely permitted
@@ -50,6 +48,9 @@ permitted. All copies of this document must carry this notice.) The card
 records the notice as printed and infers no license from it. The article pages
 print no copyright line, and the publisher's page was not found; the term is
 unstated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

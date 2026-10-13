@@ -8,17 +8,15 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-07T19:24:32Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Corvaja–Zannier (2005): A lower bound for the height of a rational function at S-unit points
 
 [[_index|..]]
 
-[[corvaja_zannier_2005_height_sunit_points/corollary_1|corollary_1]]: Corollary 1 in the held 2004 arXiv version: literal height statement,
+[[corvaja_zannier_2005_height_sunit_points/corollary_1|corollary_1]]: Corollary 1 in the 2004 arXiv version read: literal height statement,
 reformulation (1.3), and an explicit map of supplied and missing conventions.
-
-[[corvaja_zannier_2005_height_sunit_points/corvaja_zannier_2005_height_sunit_points.pdf|corvaja_zannier_2005_height_sunit_points.pdf]]: ...
 
 [[corvaja_zannier_2005_height_sunit_points/evidence/_index|evidence/]]: Retained source-statement examination record for Corvaja and Zannier (2005)
 and its exact examined inputs.
@@ -27,7 +25,7 @@ and its exact examined inputs.
 
 ## Source
 
-[[corvaja_zannier_2005_height_sunit_points/corvaja_zannier_2005_height_sunit_points.pdf|corvaja_zannier_2005_height_sunit_points.pdf]] is the canonical source.
+corvaja_zannier_2005_height_sunit_points.pdf is the canonical source.
 
 ## Digest and reading status
 
@@ -56,32 +54,45 @@ ENS 38 (2005), is a different paper, carded at
 [[corvaja_zannier_2005_ens/_index|Corvaja–Zannier (2005), ENS]]
 (Theorem 3 claims checked; proofs not verified).
 
-Read status: claims checked — Corollary 1 (Gamma a finitely generated subgroup of G_m^2(Q̄); for multiplicatively independent pairs (u, v) in Gamma, h((u - 1)/(v - 1)) ~ h(1 : u : v) as max{h(u), h(v)} -> infinity) read against the held copy at L568's periodic_conductor_order_import lead, which records why the height form is cited rather than the introduction's integer gcd statement (the claimed absence of Theorem 1's exceptional subtorus translates for multiplicatively independent pairs is unverified consumer reasoning, not an explicit Corollary 1 or source-commentary clause) and consumes only the reachable ord -> infinity substatement; the domain `Q̄` denotes the algebraic closure of `Q` and is an author-recorded adoption of the reviewer finding. The [[corvaja_zannier_2005_height_sunit_points/evidence/verify/corollary_1_source_fidelity/_index|retained source-fidelity review]] of the text of 2026-09-11 remains INCOMPLETE: explicit lowercase projective-height and elementary group/independence definition closure was not established in the selected pages. This filed correction receives no favorable whole-statement verdict; the Main Theorem and Theorem 1 are cited by statement in none of the remaining consumers: L527's valuation_axis_ceiling lead and L526's s_unit_ascent_path route name this paper's gcd machinery in general, and L372's bcz_gcd_upper_bound door names the Bugeaud–Corvaja–Zannier / Levin line, not this paper — the 'Corvaja–Zannier Main-Theorem data point' of L527's band_return_seed_floors route is the Acta Math. 193 (2004) rational-approximation paper, not this one; proofs not verified.
+Read status: claims checked — Corollary 1 (Gamma a finitely generated subgroup
+of G_m^2(Q̄); for multiplicatively independent pairs (u, v) in Gamma, h((u -
+1)/(v - 1)) ~ h(1 : u : v) as max{h(u), h(v)} -> infinity) read against the copy
+read at L568's periodic_conductor_order_import lead, which records why the
+height form is cited rather than the introduction's integer gcd statement (the
+claimed absence of Theorem 1's exceptional subtorus translates for
+multiplicatively independent pairs is unverified consumer reasoning, not an
+explicit Corollary 1 or source-commentary clause) and consumes only the
+reachable ord -> infinity substatement; the domain `Q̄` denotes the algebraic
+closure of `Q` and is an author-recorded adoption of the reviewer finding. The
+[[corvaja_zannier_2005_height_sunit_points/evidence/verify/corollary_1_source_fidelity/_index|retained source-fidelity review]] of the text of 2026-09-11 remains INCOMPLETE: explicit lowercase projective-height and elementary group/independence definition closure was not established in the selected pages. This filed correction receives no favorable whole-statement verdict; the Main Theorem and Theorem 1 are cited by statement in none of the remaining consumers: L527's valuation_axis_ceiling lead and L526's s_unit_ascent_path route name this paper's gcd machinery in general, and L372's bcz_gcd_upper_bound door names the Bugeaud–Corvaja–Zannier / Levin line, not this paper — the 'Corvaja–Zannier Main-Theorem data point' of L527's band_return_seed_floors route is the Acta Math. 193 (2004) rational-approximation paper, not this one; proofs not verified.
 
-## Held edition and reading boundary
+## Edition read and reading boundary
 
-The held PDF identifies itself as arXiv:math/0311030v2, 22 April 2004,
+The PDF read identifies itself as arXiv:math/0311030v2, 22 April 2004,
 *A lower bound for the height of a rational function at S-unit points*, by
 Pietro Corvaja and Umberto Zannier. Its title and edition appear on file page 1
 (printed page 1). The PDF has 18 file pages; the source home retains the 2005
 publication citation above. No comparison with the journal edition is recorded
-here. Held as
-[corvaja_zannier_2005_height_sunit_points.pdf](corvaja_zannier_2005_height_sunit_points.pdf):
-191,501 bytes. The arXiv record for arXiv:math/0311030, a 2003 submission,
+here. The copy read was
+`corvaja_zannier_2005_height_sunit_points.pdf`
+(191,501 bytes). The arXiv record for arXiv:math/0311030, a 2003 submission,
 carries no license field (arXiv's assumed 1991-2003 license applies); every
 right stays reserved.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 The bounded primary reading covers the introduction's paragraph introducing
 Gamma and multiplicative dependence, and only the opening Gamma antecedent of
 Theorem 1, on file/printed page 1; Corollary 1, its immediately following
 reformulation (1.3), and the finite-exception sentence on file/printed page 2;
 and the initial definitions in section 2, before the Subspace Theorem, on
-file/printed page 3. These regions are readable in renderings of the held
-bytes. Full-page displays also expose neighboring text; that exposure does not
-extend the reading to the rest of Theorem 1, the Main Theorem, the Subspace
-Theorem, Lemma 1, or proof material. Those results and proofs remain unread in
-this account, apart from the expressly selected Gamma antecedent. This
-bounded reading does not establish definition closure or a new independent
+file/printed page 3. These regions are readable in renderings of the bytes read.
+Full-page displays also expose neighboring text; that exposure does not extend
+the reading to the rest of Theorem 1, the Main Theorem, the Subspace Theorem,
+Lemma 1, or proof material. Those results and proofs remain unread in this
+account, apart from the expressly selected Gamma antecedent. This bounded
+reading does not establish definition closure or a new independent
 source-fidelity verdict. The earlier INCOMPLETE record above retains its
 original subject; source proofs are unread and unverified.
 

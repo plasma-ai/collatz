@@ -35,7 +35,7 @@ proved.
 route one level above the Conway-programmable family: the generalized Collatz
 functions are many-to-one maps, and the published fences for them
 ([[../library/kurtz_simon_2007_generalized_collatz_undecidability/_index|Conway
-1972 with Kurtz-Simon 2007, held in the authors' draft, claims checked, the
+1972 with Kurtz-Simon 2007, read in the authors' draft, claims checked, the
 Π^0_2-completeness of "every input reaches 1" for the affine residue-branch
 family]]) say nothing about permutations. Kourovka Notebook problem 21.74 asks
 the permutation question for Kohl's class-transposition group CT(Z); the
@@ -136,14 +136,14 @@ the hooks are prospective.
 
 ## Route
 
-Held context, provisional premises and gaps are kept apart. Compositions
+Carded context, provisional premises and gaps are kept apart. Compositions
 apply the left factor first (the GAP convention Kohl's papers use), and
 ν = τ_{0(2),1(2)}.
 
-**Held context (not load-bearing).**
+**Carded context (not load-bearing).**
 [[../library/belk_bleak_2017_undecidability_torsion_brin_thompson_2v/theorem_1_1|Belk-Bleak's
 Theorem 1.1, the torsion problem in the Brin-Thompson group 2V is
-undecidable]] (arXiv v1 held; claims checked, proof not verified) is the
+undecidable]] (arXiv v1 read; claims checked, proof not verified) is the
 compact model of the route: a complete reversible Turing machine is
 conjugated to an element of 2V, and uniform periodicity of the machine becomes
 finite order of the element. On the compact configuration space pointwise
@@ -159,7 +159,7 @@ analogue there; on Z it is not, and 21.74 (b) is the non-compact, pointwise
 analogue. The source theorem they consume is Kari-Ollinger's Turing-machine
 theorem, restated as their Theorem 2.4;
 [[../library/kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_8|Kari-Ollinger's
-Theorem 8, held in the HAL preprint and claims checked, periodicity of
+Theorem 8, read in the HAL preprint and claims checked, periodicity of
 complete reversible Turing machines, which is uniform periodicity on that
 compact space by their Lemma 1]]. The simplicity of CT(Z) (Kohl 2010, Theorem 3.4) and of every
 CT_P(Z) with 2 ∈ P
@@ -252,7 +252,7 @@ direction.
 **G1 (the source theorem), pinned.** The source theorem is
 [[../library/kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_3|Kari-Ollinger's
 Theorem 3: it is undecidable whether a given reversible two-counter machine
-is periodic (page 5 of the held HAL preprint; claims checked, proof not
+is periodic (page 5 of the HAL preprint; claims checked, proof not
 verified)]], and the three things this gap asked of the body are read on its
 card. (i) Periodicity there is pointwise over the whole configuration space
 S × N^k, N including 0, and is defined for complete machines; uniform
@@ -282,7 +282,7 @@ is the decidable question there.
 **Gap G2 (problem (c)).** This needs Σ^0_1-hardness of "has a periodic
 configuration" for complete bijective reversible counter machines.
 [[../library/kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_6|Kari-Ollinger's
-Theorem 6 (pages 5–6 of the held preprint; claims checked, proof not
+Theorem 6 (pages 5–6 of the preprint; claims checked, proof not
 verified)]] states undecidability for complete reversible three-counter
 machines; as its proof reads (the corpus's reading, author-recorded on the
 card), a periodic configuration exists iff one marked state reaches another,
@@ -348,21 +348,20 @@ did not reach, so the check is repeated before any write-up.
 
 1. Prior-art check; nothing found settles (b) or (c).
    [[../library/lehtonen_2008_two_undecidable_variants_collatz_problems/theorem_8|Lehtonen
-   2008, Theorem 8 (TCS 407, held, claims checked): a fixed recursive
+   2008, Theorem 8 (TCS 407, claims checked): a fixed recursive
    bijection of N for which "is n on a finite cycle" is undecidable]]: the
    input is the point, not the permutation, and the bijection is defined
    through a coding of computations, not residue-class-wise affine,
    so P1 does not apply to it and it says nothing about elements of CT(Z);
    its Theorem 6 is a Conway-type fence with recursive branch sets.
    [[../library/lehtonen_2009_undecidable_permutation_natural_numbers/theorem_1|Lehtonen
-   2009, Theorem 1 (RP 2009, held as page captures, claims checked): five
+   2009, Theorem 1 (RP 2009, read as page captures, claims checked): five
    affine pieces, slopes 1/2 and 2, on recursive sets partitioning N, with
    the same pointwise question undecidable]], the closest print to the
    target, again for a fixed permutation outside CT(Z). The Kourovka
    Notebook's arXiv version 48 (the held card is v47): the 21.74 entry is unchanged and carries no comment or solution.
    [[../library/kohl_2011_cycle_structure_products_two_class_transpositions/_index|Kohl's
-   preprint on the cycle structure of products of two class transpositions
-   (2009, revised 2011), held]], which pins the two rows above and poses
+   preprint on the cycle structure of products of two class transpositions (2009, revised 2011)]], which pins the two rows above and poses
    no decidability question. The RCWA manual, chapters 2 and 3: the
    membership problem for rcwa groups is unsolvable in general (Kohl 2010,
    Corollary 4.5); nothing on cycle finiteness. arXiv: Boege, "On

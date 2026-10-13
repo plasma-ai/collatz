@@ -8,20 +8,18 @@ desc: |
   and of their values at algebraic points α with Ω, α satisfying
   (I)–(IV) (Theorems 1, 2, 6; examples 7, 8); the paper L696's
   literature audit lists as a general Archimedean reference and
-  consumes nothing from. Publisher's PDF held (Project Euclid); claims
+  consumes nothing from. Publisher's PDF read (Project Euclid); claims
   checked, no proof read.
 tags: []
 sources: []
 license: unstated
 created: 2026-09-22T06:37:01Z
-updated: 2026-10-07T19:36:59Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Nishioka (1996): algebraic independence of Mahler functions and their values
 
 [[_index|..]]
-
-[[nishioka_1996_algebraic_independence_mahler_values/nishioka_1996_algebraic_independence_mahler_values.pdf|nishioka_1996_algebraic_independence_mahler_values.pdf]]: ...
 
 ***
 
@@ -32,17 +30,20 @@ Tôhoku Mathematical Journal **48** (1996), no. 1, 51–70. DOI
 [10.2748/tmj/1178225412](https://doi.org/10.2748/tmj/1178225412). The first page
 prints the running head "Tôhoku Math. J. 48 (1996), 51–70", the dates "Received
 September 21, 1994, revised March 9, 1995" and the abstract; the last page gives
-the author's address at Keio University, Yokohama. The held file is the
+the author's address at Keio University, Yokohama. The copy read is the
 publisher's PDF on Project Euclid, fetched from
 `https://projecteuclid.org/journalArticle/Download?urlid=10.2748%2Ftmj%2F1178225412`:
 20 PDF pages carrying the printed pages 51–70, a digitization (PDF dated January
 2007) whose OCR text layer renders the prose but garbles the mathematics, so
 displays and symbols must be read on the page images. No usage notice is printed
-on the pages. Held as
-[nishioka_1996_algebraic_independence_mahler_values.pdf](nishioka_1996_algebraic_independence_mahler_values.pdf):
-1,210,842 bytes. The Crossref record carries no license field, and the
+on the pages. The copy read was
+`nishioka_1996_algebraic_independence_mahler_values.pdf`
+(1,210,842 bytes). The Crossref record carries no license field, and the
 publisher's page was not read (DOI 10.2748/tmj/1178225412); the term is
 unstated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -199,8 +200,7 @@ description as this card's hook with this card's read status. No claim
 consumes the paper. The
 monograph of the same year, whose chapter 3 carries the same title, is
 carded at
-[[nishioka_1996_lnm1631/_index|Nishioka (1996), LNM 1631]], held
-only as a two-page preview, and names this paper as a separate carded
+[[nishioka_1996_lnm1631/_index|Nishioka (1996), LNM 1631]], read only in a two-page preview, and names this paper as a separate carded
 source;
 [[adamczewski_faverjon_2023_nishioka/_index|Adamczewski–Faverjon (2023)]]
 is a later paper on Nishioka's theorems, carded separately.

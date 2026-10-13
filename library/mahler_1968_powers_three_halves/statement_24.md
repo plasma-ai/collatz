@@ -15,7 +15,7 @@ updated: 2026-10-05T06:03:24Z
 
 K. Mahler, *An unsolved problem on the powers of 3/2*, *Journal of the
 Australian Mathematical Society* **8**, part 2 (1968), 313–321, numbered
-result **(24)** on p. 321. The [held journal reprint](mahler_1968_powers_three_halves.pdf)
+result **(24)** on p. 321. The journal reprint
 contains an unnumbered cover followed by the article. The printed label is
 `(24)`, not “Theorem 24”; `statement_24.md` retains that numbered result
 rather than assigning an unnumbered-result filename.
@@ -127,7 +127,7 @@ confined for every $n$.
 The opening-page image has no visible journal-page numeral; its p. 313
 identification follows from the cover's 313–321 range and the next
 image's printed 314. The other two page numerals are visible. The
-[source digest](_index.md) records the held version and cover details.
+[source digest](_index.md) records the version read and cover details.
 
 **Historical author read status: claims checked for the listed material only.** The stated
 domains, quantifiers, endpoints, coefficient, exponent, labels and

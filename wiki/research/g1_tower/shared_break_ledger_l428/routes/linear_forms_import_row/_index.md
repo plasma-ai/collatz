@@ -346,8 +346,7 @@ off-fiber selection and no per-hop error accounting is used.
 
 ## Sources and provenance
 
-The three source files are held on their library cards, each with its
-provenance line:
+The three sources are carded in the library, each with its provenance line:
 [[../library/ddamulira_luca_rakotomalala_2017_matveev_carrier/_index|Ddamulira–Luca–Rakotomalala 2017]]
 (arXiv 1707.07229v1),
 [[../library/de_weger_1989_algorithms_diophantine_equations/_index|de Weger 1989]]

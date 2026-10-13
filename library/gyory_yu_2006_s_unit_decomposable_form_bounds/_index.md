@@ -164,10 +164,10 @@ improvement on those papers, at least in s; Lemma 3 (page 20, read on the page
 image) finds, for a nonzero S-integer α and every integer n ≥ 1, an S-unit ε
 with h(ε^n α) ≤ (1/d) log N_S(α) + n(c_3 R + (h/d) log Q), c_3 the Section 2
 constant. Proposition 4 (page 21) is the archimedean linear-forms bound,
-derived from Corollary 2.3 of Matveev's [25], the Izvestiya paper held as
+derived from Corollary 2.3 of Matveev's [25], the Izvestiya paper carded as
 [[matveev_2000_linear_forms/_index|Matveev (2000)]];
 Propositions 6 and 7 (pages 22–23) are the p-adic bounds, from Theorem 4 and
-its Corollary in Yu's [33], the Forum Mathematicum paper (then to appear) held
+its Corollary in Yu's [33], the Forum Mathematicum paper (then to appear) carded
 as
 [[yu_2007_padic_logarithmic_forms_iii/_index|Yu's part III]].
 Parts
@@ -212,7 +212,7 @@ lead transcribes a statement of the paper, so there is no transcription to
 compare and no difference between a consumer and the print was found. On the
 shelf,
 [[de_weger_1987_exponential_diophantine_lattice_reduction/_index|the de Weger (1987) card]]
-links this card as a neighbour, and the related held cards are
+links this card as a neighbour, and the related cards are
 [[evertse_gyory_1988_weighted_unit_equations/_index|Evertse–Győry (1988)]],
 [[evertse_gyory_stewart_tijdeman_1988_s_unit_equations/_index|Evertse–Győry–Stewart–Tijdeman (1988)]]
 and

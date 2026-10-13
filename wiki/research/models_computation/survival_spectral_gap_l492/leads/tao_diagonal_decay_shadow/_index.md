@@ -39,8 +39,8 @@ Tao card records that this door pursues Tao-adjacent character-sum
 contraction without citing the paper]]. The paper is cited here
 directly. In Terence Tao, *Almost all orbits of the Collatz map
 attain almost bounded values*, arXiv:1909.03562v7
-([[../library/tao_2019_almost_all_orbits/tao_2019_almost_all_orbits.pdf|the held
-source on the analytic shelf]]; publication citation Forum of
+(the held
+source on the analytic shelf; publication citation Forum of
 Mathematics, Pi 10 (2022), e12, an edition not compared with the
 held copy), Lemma 1.12 (page 10) gives the recursive formula for
 the Syracuse random variables: for n >= 0 and x in Z/3^{n+1}Z,
@@ -77,9 +77,9 @@ published theorem's regime, which sharpens the door's own success
 criterion: the citable artifact it names -- a certified counting
 exponent beyond the literature record -- is measured against the
 x^0.84 predecessor-count lower bound of Krasikov-Lagarias
-([[../library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|the
+(the
 held source, whose shelf card records the x^0.84 predecessor bound as
-its Theorem 6.1]]), the literature exponent
+its Theorem 6.1), the literature exponent
 [[theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83 imports
 statement-grade as the divergence-side size floor]]. That is the
 G2' chain: the door's value channel, capped by its own riders at a
@@ -106,7 +106,7 @@ statement of this claim or any other.
 the door's sub-Markov operator with Lemma 1.12's recursion
 restricted to the live tree (units mod 3^j), and record Prop 1.17's
 diagonal-regime statement -- exact quantifiers, exact conventions, as
-pinned from the held source on
+pinned from the source on
 [[../library/tao_2019_almost_all_orbits/proposition_1_17|the shelf's
 Proposition 1.17 page]] -- beside the kill-test protocol before the
 certified enclosure run: the same pin-before-load-bearing-use

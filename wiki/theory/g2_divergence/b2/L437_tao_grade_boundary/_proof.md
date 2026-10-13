@@ -115,7 +115,7 @@ therefore suffices to prove the bad set log-null for monotone f.
 
 **Step 3 (the external theorem, with convention bridge).** The cited
 theorem is [[../library/tao_2019_almost_all_orbits/theorem_1_3|Theorem 1.3]]
-(held arXiv:1909.03562v7, printed/file page 3): for each
+(arXiv:1909.03562v7, printed/file page 3): for each
 f: N+1 -> R tending to +infinity, Col_min(N) < f(N) for
 logarithmic-density almost all positive integers N. Here Col is C
 (odd 3N+1, even N/2), and the minimum includes time zero. Thus

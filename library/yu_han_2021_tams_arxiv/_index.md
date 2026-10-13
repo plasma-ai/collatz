@@ -14,7 +14,7 @@ license:
   yu_han_2021_tams_arxiv_v1.pdf: reserved
   yu_han_2021_tams_arxiv_v3.pdf: reserved
 created: 2026-09-09T20:40:36Z
-updated: 2026-10-07T22:28:35Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Han Yu (2021): an improvement on Furstenberg's intersection problem
@@ -26,10 +26,6 @@ dim_H A_2 + dim_H A_3 = s < 1/2, and l = l_{u,v} = A_2 ∩ (uA_3 + v),
 u ≠ 0. The distance set |l − l| is super sparse near 0, and, uniformly in
 k ∈ N, #(W(|l − l|) ∩ [k + 1, k + N]) = O(N^{27s}), W the sparse index of
 Definition 1.4 (arXiv:1811.11073v3, page 2).
-
-[[yu_han_2021_tams_arxiv/yu_han_2021_tams_arxiv_v1.pdf|yu_han_2021_tams_arxiv_v1.pdf]]: ...
-
-[[yu_han_2021_tams_arxiv/yu_han_2021_tams_arxiv_v3.pdf|yu_han_2021_tams_arxiv_v3.pdf]]: ...
 
 ***
 
@@ -51,25 +47,27 @@ Mathematics Subject Classification. Primary: 11K55, 28A50, 28A80, 28D05,
 37C45" and the key words "dynamical system, binary-ternary independence,
 discrepancy".
 
-Two arXiv copies are held. The inspected copy is v3
+Two arXiv copies were read. The inspected copy is v3
 (`https://arxiv.org/pdf/1811.11073v3`): 28 pages, stamp "arXiv:1811.11073v3
 [math.NT] 11 Jun 2021", dvips/Ghostscript output with a reliable text
-layer. Held as
-[yu_han_2021_tams_arxiv_v3.pdf](yu_han_2021_tams_arxiv_v3.pdf): 312,048
-bytes. The v2 file (also 312,048 bytes) has a text layer identical to v3's
-except for its stamp "arXiv:1811.11073v2 [math.NT] 26 Feb 2021", so Theorem 1.5
-has the same label and wording in v2 and v3; v2 is not held here. The first
-version (`https://arxiv.org/pdf/1811.11073v1`), 47 pages, stamp
-"arXiv:1811.11073v1 [math.NT] 27 Nov 2018", is a differently organized paper
-whose abstract leads with the binary expansions of powers of 3; there the
-statement corresponding to Theorem 1.5 is Theorem 8.1 (page 24), with the same
-hypothesis s < 1/2 and the same conclusion #W(|l − l|) ∩ [a + 1, a + N] =
-O(N^{27s}) uniform in a ∈ N, and no "Theorem 1.5" exists (Section 1 of v1 ends
-with Corollary 1.2). Held as
-[yu_han_2021_tams_arxiv_v1.pdf](yu_han_2021_tams_arxiv_v1.pdf): 882,489 bytes.
+layer. The copy read was
+`yu_han_2021_tams_arxiv_v3.pdf` (312,048 bytes). The v2 file (also 312,048
+bytes) has a text layer identical to v3's except for its stamp
+"arXiv:1811.11073v2 [math.NT] 26 Feb 2021", so Theorem 1.5 has the same label
+and wording in v2 and v3; v2 is not held here. The first version
+(`https://arxiv.org/pdf/1811.11073v1`), 47 pages, stamp "arXiv:1811.11073v1
+[math.NT] 27 Nov 2018", is a differently organized paper whose abstract leads
+with the binary expansions of powers of 3; there the statement corresponding to
+Theorem 1.5 is Theorem 8.1 (page 24), with the same hypothesis s < 1/2 and the
+same conclusion #W(|l − l|) ∩ [a + 1, a + N] = O(N^{27s}) uniform in a ∈ N, and
+no "Theorem 1.5" exists (Section 1 of v1 ends with Corollary 1.2). The copy read
+was `yu_han_2021_tams_arxiv_v1.pdf` (882,489 bytes).
 The arXiv record names arXiv's non-exclusive distribution license for both
 versions (arXiv:1811.11073), every other right reserved. Neither copy carries a
 printed usage notice on the pages read.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

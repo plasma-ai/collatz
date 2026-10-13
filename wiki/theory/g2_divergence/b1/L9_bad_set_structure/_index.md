@@ -87,8 +87,7 @@ trees over S_V, and no known theorem bounds the density of a union of alien
 predecessor trees from above ([[../library/terras_1976_stopping_time_problem/_index|the
 stochastic-models shelf's held Terras 1976 card grounds the stopping-time
 context -- what part (d) bridges, not a proof dependency]];
-[[../library/everett_1977_iteration/_index|the Everett companion is held on its
-card, its Theorem 2 claims checked at page 45]]). That gap is real and named --
+[[../library/everett_1977_iteration/_index|the Everett companion is carded, its Theorem 2 claims checked at page 45]]). That gap is real and named --
 see the
 [[research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|density_zero_via_tree_bounds]]
 door for why "B has density zero" is a target, not a known constraint, and what
@@ -119,7 +118,7 @@ in-statement hypothesis "every n <= 2^68 reaches 1 under C" is literally
 stronger than that report, by the endpoint and the step from descent to
 reaching 1. This corpus cites that verification and does not re-run it
 ([[../library/barina_2020_convergence_verification/_index|the cycles
-shelf's held Barina 2020 card grounds the floor input at exactly that
+shelf's Barina 2020 card grounds the floor input at exactly that
 cited-not-rerun strength]]); the evidence here checks the floor's LOGIC
 (a verified prefix forces orbit values of B-elements above it) and
 small-scale consistency, nothing more.

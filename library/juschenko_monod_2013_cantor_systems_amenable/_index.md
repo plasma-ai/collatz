@@ -13,14 +13,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:51:03Z
-updated: 2026-10-07T08:43:13Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Juschenko–Monod (2013): topological full groups are amenable
 
 [[_index|..]]
-
-[[juschenko_monod_2013_cantor_systems_amenable/juschenko_monod_2013_cantor_systems_amenable.pdf|juschenko_monod_2013_cantor_systems_amenable.pdf]]: ...
 
 [[juschenko_monod_2013_cantor_systems_amenable/theorem_a|theorem_a]]: Theorem A (arXiv v3, page 1): the topological full group of any minimal
 Cantor system (T, C), the homeomorphisms of C given piecewise by powers
@@ -37,13 +35,16 @@ simple amenable groups*, Annals of Mathematics (2) **178** (2013), no. 2,
 [10.4007/annals.2013.178.2.7](https://doi.org/10.4007/annals.2013.178.2.7)
 (Crossref). Preprint arXiv:1204.2132, first posted 10 April 2012. The inspected
 copy is the third and last arXiv version (`https://arxiv.org/pdf/1204.2132v3`,
-stamped "arXiv:1204.2132v3 [math.GR] 29 Apr 2012"). Held as
-[juschenko_monod_2013_cantor_systems_amenable.pdf](juschenko_monod_2013_cantor_systems_amenable.pdf):
-171,803 bytes. The arXiv record names arXiv's non-exclusive distribution license
-(arXiv:1204.2132), every other right reserved. It has 10 pages with a reliable
-text layer; the statements below were nevertheless read on the page images, and
-page numbers are the arXiv copy's. The Annals version of record (13 journal
-pages) was not inspected. The pages read carry no printed usage notice.
+stamped "arXiv:1204.2132v3 [math.GR] 29 Apr 2012"). The copy read was
+`juschenko_monod_2013_cantor_systems_amenable.pdf`
+(171,803 bytes). The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:1204.2132), every other right reserved. It has 10 pages with a
+reliable text layer; the statements below were nevertheless read on the page
+images, and page numbers are the arXiv copy's. The Annals version of record (13
+journal pages) was not inspected. The pages read carry no printed usage notice.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -129,7 +130,7 @@ claims to construct an infinite finitely presented simple amenable group
 build) and presents
 this as answering a finite-presentation existence question that it
 attributes to page 776 of the Annals version of this paper, beside Button
-(2010) and Zaremsky's 2026 problem list. The held arXiv v3 copy prints no
+(2010) and Zaremsky's 2026 problem list. The arXiv v3 read copy prints no
 such question: neither "finitely presented" nor "finite presentation"
 occurs in its text layer, and the Annals version of record is not held,
 so the attribution stands here as the manuscript's and is unverified.

@@ -14,7 +14,7 @@ updated: 2026-10-07T19:24:19Z
 
 ***
 
-The [held source](./_index.md), printed page 2, Theorem 2, assumes
+The [source](./_index.md), printed page 2, Theorem 2, assumes
 span one and $S_n/a_n$ converging to a standard normal law without
 additional centering. With support $b+\mathbb Z$ and
 $\mathcal C_n=\{S_1>0,\ldots,S_n>0\}$, its statement specializes to

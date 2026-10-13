@@ -93,7 +93,7 @@ throughout. Twin honesty is built in: the same modeling heuristics, run
 for the 5x+1 twin, predict divergence — the
 negative-control reading the
 [[../library/collatz_stochastic_models|stochastic_models shelf]]
-card records for the held Kontorovich-Lagarias survey
+card records for the Kontorovich-Lagarias survey
 (kontorovich_lagarias_2009_stochastic_models.pdf) — so a model profile
 satisfying the demand admits nothing, exactly the necessary-only rider.
 Nothing here asserts standing: a model trajectory is not a Syracuse
@@ -111,6 +111,6 @@ door: that turns the open face's profiles-to-test from empty to a
 censused table.
 [[../library/lagarias_weiss_1992_stochastic_models/_index|Lagarias-Weiss
 (1992) is on the stochastic_models shelf beside the Kontorovich-Lagarias
-survey, its scan held and claims checked there for Theorems 2.1-2.4, the
+survey, its scan read and claims checked there for Theorems 2.1-2.4, the
 two-segment passage (p. 239) and Theorem 3.1]]; acquire Sinai (2003)
 if the Wiener-scale calibration is consumed beyond a single constant.

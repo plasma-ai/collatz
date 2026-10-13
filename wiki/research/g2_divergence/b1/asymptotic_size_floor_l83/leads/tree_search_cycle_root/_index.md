@@ -37,8 +37,8 @@ as written. Both hypotheticals exist in print, in one paper the
 library already holds: David Applegate and Jeffrey C. Lagarias,
 "Density bounds for the 3x+1 problem. I. Tree-search method",
 Mathematics of Computation 64(209) (1995) 411-426
-([[../library/applegate_lagarias_1995_density_bounds_1/applegate_lagarias_1995_density_bounds_1.pdf|the
-held source on the analytic shelf]]) -- the tree-search ancestor of
+(the
+held source on the analytic shelf) -- the tree-search ancestor of
 the Krasikov-Lagarias 2003 paper this claim consumes.
 
 - **Route 2's object is Theorem 1.2.**

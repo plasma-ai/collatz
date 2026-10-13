@@ -35,7 +35,7 @@ is necessarily a convergent of alpha.
 ## Proof and use
 
 **Read status: claims checked; proof not read.** Read on the page images
-of pages 30-31 of the held 1964 Chicago copy (identified on the source
+of pages 30-31 of the 1964 Chicago copy (identified on the source
 digest). The printed proof reduces the claim, "on the basis of Theorem 16", to
 showing that a/b is a best approximation of the second kind of alpha; it was not
 checked here. The number alpha is the real number of Chapter II, represented by

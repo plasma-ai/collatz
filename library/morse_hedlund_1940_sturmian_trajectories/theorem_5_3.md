@@ -68,7 +68,7 @@ they are T(m, α) and T′(m, α) for a suitable integer m.
 **Read status: claims checked; proof not read.** Section 4's
 definitions with (4.0)–(4.1) (page 13), Theorem 4.1 (page 14), Theorem
 5.3 (page 19), Theorem 3.2 (page 8), Theorem 6.2 (page 20) and Theorem
-7.1 (page 22) were read on the page images of the held archive.org
+7.1 (page 22) were read on the page images of the archive.org
 copy. The proof of Theorem 5.3 (page 19) runs through Lemma 5.1 and a
 compactness argument on the poles a_n; it was not verified.
 

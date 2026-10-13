@@ -14,7 +14,7 @@ updated: 2026-10-07T06:54:07Z
 ***
 
 Source: C. L. Stewart, *On divisors of Lucas and Lehmer numbers*,
-[held preprint](stewart_2013_divisors_lucas_lehmer.pdf),
+preprint,
 arXiv:1008.1274v1 [math.NT], 6 Aug 2010. The statement is on manuscript
 p. 3, PDF page 3 (zero-based index 2), **display (7)**. The
 [[stewart_2013_divisors_lucas_lehmer/_index|source digest records the holding and its reading coverage]].

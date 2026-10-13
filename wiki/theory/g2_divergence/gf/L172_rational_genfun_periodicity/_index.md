@@ -77,8 +77,8 @@ the [[theory/g2_divergence/_index|area chapter]]'s maps diverges, its generating
 function F_n is irrational (C2); every analytic attack on divergence through F_n
 starts from this exact biconditional. Instantiated at a = 3, k = +-1, sigma = 1
 it resolves the open problem of
-[[../library/bell_lagarias_2014_genfun_natural_boundaries/bell_lagarias_2014_genfun_natural_boundaries.pdf|Bell-Lagarias
-2015]] section 7 -- their paper proves natural-boundary results for
+Bell-Lagarias
+2015 section 7 -- their paper proves natural-boundary results for
 *inverse*-orbit generating functions and leaves the forward-orbit rationality
 question open; C3 closes it in the expected direction. C3's display instantiates
 the two Collatz-family members k = +1 and k = -1; the section-7 family runs over

@@ -7,14 +7,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-08T03:40:38Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Applegate–Lagarias (1995): The Distribution of 3x+1 Trees
 
 [[_index|..]]
-
-[[applegate_lagarias_1995_tree_distribution/applegate_lagarias_1995_tree_distribution.pdf|applegate_lagarias_1995_tree_distribution.pdf]]: ...
 
 [[applegate_lagarias_1995_tree_distribution/theorem_6_1|theorem_6_1]]: Positive asymptotic constants for averages of pruned inverse-tree leaf counts.
 
@@ -27,10 +25,13 @@ The inspected [journal full text at EMIS](https://emis.de/ft/51981) has 17 pages
 and printed journal pagination. It is distinct from the author's longer
 preprint titled *On the Distribution of 3x+1 Trees*. All page references here
 use the journal edition. No explicit redistribution grant has been verified.
-Held as
-[applegate_lagarias_1995_tree_distribution.pdf](applegate_lagarias_1995_tree_distribution.pdf):
-316,651 bytes. Page 1 prints "© A K Peters, Ltd." with the journal's per-page
+The copy read was
+`applegate_lagarias_1995_tree_distribution.pdf`
+(316,651 bytes). Page 1 prints "© A K Peters, Ltd." with the journal's per-page
 fee code; no license is stated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 **Read status: claims checked for Theorem 6.1 and its defining average in
 Section 6, p. 204**, with the inverse-map and pruning definitions in Sections

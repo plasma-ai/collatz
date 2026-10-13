@@ -131,7 +131,7 @@ L34 ghost, and no direct horn use is possible or asserted.
   provenance sentences tying the approximants to Tschakaloff 1919 and
   Bundschuh 1974 Satz 2.
 - **T2 (carried via T1's attribution):** Tschakaloff, Math. Ann. 80
-  (1919) 62–74 — held as the Göttingen scan on
+  (1919) 62–74 — read as the Göttingen scan on
   [[../library/tschakaloff_1919_arithmetic_properties_theta_series/_index|the
   Tschakaloff (1919) card]] (page images, no text layer; Satz I–II and
   the window displays claims checked there, not consumed by this lead,
@@ -145,8 +145,8 @@ L34 ghost, and no direct horn use is possible or asserted.
   linear-exponent class): integer base only (`γ = 0`); no
   rational-base window in print for that class.
 - **T5 (debt D2, held, claims checked on its card, unread here;
-  attribution checked on the print):** Amou–Matala-aho–Väänänen, Acta Arith. 127 (2007) 309–335 —
-  publisher PDF (CC-BY) held on
+  attribution checked on the print):** Amou–Matala-aho–Väänänen, Acta Arith. 127
+  (2007) 309–335 — publisher PDF (CC-BY) held on
   [[../library/amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference/_index|the
   Amou–Matala-aho–Väänänen (2007) card]]. Theorem 5.1 (pages 319–320)
   states its linear-independence measure for values in `K_v` at any

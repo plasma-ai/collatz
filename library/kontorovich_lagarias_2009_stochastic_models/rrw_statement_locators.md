@@ -1,11 +1,11 @@
 ---
 name: kontorovich_lagarias_2009_stochastic_models/rrw_statement_locators
 desc: |
-  Page locators for the Section 4 RRW statements in the held
-  Kontorovich–Lagarias survey (Definitions 2.4–2.5, the RRW model,
-  Theorems 4.1–4.4 and the two-segment prediction), each restated in the
-  corpus's words with only its defining formula quoted, and the open
-  construction and application dependencies.
+  Page locators for the Section 4 RRW statements in the Kontorovich–Lagarias
+  survey (Definitions 2.4–2.5, the RRW model, Theorems 4.1–4.4 and the
+  two-segment prediction), each restated in the corpus's words with only its
+  defining formula quoted, and the open construction and application
+  dependencies.
 tags: []
 sources: []
 created: 2026-09-13T00:00:00Z
@@ -17,17 +17,16 @@ updated: 2026-10-07T19:30:59Z
 ***
 
 This is an author-recorded source account of Alex V. Kontorovich and Jeffrey C.
-Lagarias, *Stochastic Models for the 3x + 1 and 5x + 1 Problems*, held
-arXiv:0910.1944v1, arXiv strip, document. The [[kontorovich_lagarias_2009_stochastic_models/_index|source
-card identifies the unchanged PDF and preserves the earlier reading record]].
-The held copy has 66 file pages; the selected visible page labels agree with
+Lagarias, *Stochastic Models for the 3x + 1 and 5x + 1 Problems*,
+arXiv:0910.1944v1, arXiv strip, document. The
+[[kontorovich_lagarias_2009_stochastic_models/_index|source card identifies the unchanged PDF and preserves the earlier reading record]]. The copy read has 66 file pages; the selected visible page labels agree with
 one-based file pages 1, 10, and 23–26. No equivalence with the pagination of the
 separately attributed AMS 2010 publication is assumed.
 
 Each item below gives the file/visible page and the printed label of a
 statement and restates it in this account's words; only the defining formula
 of each item is quoted, with its printed display number where one is printed.
-The source text itself is read from the held PDF. Numbers and formulas are the
+The source text itself is read from the PDF read. Numbers and formulas are the
 source's, not endorsed model predictions; only the two-segment slopes are
 recomputed, below.
 
@@ -208,7 +207,7 @@ second does not: the vertices $(7.645,2)$ and $(21.55,0)$ give slope
 $-2/13.905\approx-0.1438$, which is $\tfrac12\log\tfrac34\approx-0.14384$,
 while the printed expression $(\tfrac12\log\tfrac34)^{-1}$ evaluates to about
 $-6.952$ and the printed value $-0.1453$ matches neither. The second slope is
-a misprint in the source (the held TeX source prints the same). Figure 4.4 was
+a misprint in the source (the TeX source prints the same). Figure 4.4 was
 not inspected and the empirical assertions were not validated. Conjectures 4.1
 and 4.2 and Section 4.4's critique are outside this account.
 

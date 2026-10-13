@@ -8,20 +8,18 @@ desc: |
   odd; page 480), Propositions 1–3 (page 479; 1 misstated, 2 a
   conjecture), the ternary automaton for g^{-1} (Figure 3), the
   conjecture that g^{-1}-chains end in a multiple of 3, and Theorem 1
-  (page 483); the backward walk L564's leads cite. PDF held; claims
+  (page 483); the backward walk L564's leads cite. PDF read; claims
   checked, proofs not verified.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-22T20:21:41Z
-updated: 2026-10-07T19:22:11Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Banerji (1996): some properties of the 3n+1 function
 
 [[_index|..]]
-
-[[banerji_1996_some_properties_3n1_function/banerji_1996_some_properties_3n1_function.pdf|banerji_1996_some_properties_3n1_function.pdf]]: ...
 
 ***
 
@@ -30,7 +28,7 @@ updated: 2026-10-07T19:22:11Z
 Ranan B. Banerji, *Some properties of the 3n+1 function*, Cybernetics
 and Systems: An International Journal **27** (1996), no. 5, 473–486. DOI
 [10.1080/019697296126426](https://doi.org/10.1080/019697296126426). The
-held file is the publisher's PDF, Taylor and Francis's per-article
+file read is the publisher's PDF, Taylor and Francis's per-article
 download, reached through
 `https://doi.org/10.1080/019697296126426` (the paper is not open access;
 the file prints no license notice, and this card claims no
@@ -49,9 +47,12 @@ University, Philadelphia), the abstract, the definition of h, the open
 question, a reference to Lagarias (1985), the correspondence address,
 the footer "Cybernetics and Systems: An International Journal,
 27:473–486, 1996", "Copyright © 1996 Taylor & Francis" and the journal's
-article code. Held as
-[banerji_1996_some_properties_3n1_function.pdf](banerji_1996_some_properties_3n1_function.pdf):
-366,116 bytes.
+article code. The copy read was
+`banerji_1996_some_properties_3n1_function.pdf`
+(366,116 bytes).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -244,7 +245,7 @@ g^{-1}(3k + 1) = 4k + 1 for even k and g^{-1}(3k + 2) = 2k + 1 for odd k
 with g^{-1}(3k) undefined (page 480); the eighteen digit identities and
 Figure 3 (pages 480–482); the death conjecture as the page-483
 parenthetical, Definition 1 and the statement of Theorem 1 (page 483),
-all read clause by clause on the page images of the held file and
+all read clause by clause on the page images of the file read and
 compared with the annotation's and the leads' transcriptions as recorded
 above. Unread at that grade: the binary-string manipulations of pages
 476–478 other than those two displays, the cousin cases of pages

@@ -9,19 +9,17 @@ desc: |
   2.4 on page 276), and an averaging heuristics with a limiting density
   on the unit interval (Section 3, Theorem 3.5); the Wirsching DM148
   check L564's walk_prior_art_docket lead owes. Publisher's open-archive
-  PDF held; claims checked.
+  PDF read; claims checked.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-22T09:30:58Z
-updated: 2026-10-07T19:44:20Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Wirsching (1996): on the combinatorial structure of 3N + 1 predecessor sets
 
 [[_index|..]]
-
-[[wirsching_1996_predecessor_sets_combinatorial_structure/wirsching_1996_predecessor_sets_combinatorial_structure.pdf|wirsching_1996_predecessor_sets_combinatorial_structure.pdf]]: ...
 
 ***
 
@@ -33,16 +31,19 @@ Discrete Mathematics **148** (1996), 265–286. DOI
 The running head reads "Discrete Mathematics 148 (1996) 265-286"; the first page
 gives the author's affiliation as the Katholische Universität Eichstätt,
 Mathematisch-Geographische Fakultät, and records "Received 21 October 1992;
-revised 4 May 1994". The held file is the publisher's PDF, fetched from
+revised 4 May 1994". The copy read is the publisher's PDF, fetched from
 `https://www.sciencedirect.com/science/article/pii/0012365X9400243C/pdf` (the
 article's open-archive PDF link on ScienceDirect, whose per-request query string
 is not recorded). It has 22 PDF pages carrying the printed pages 265–286, a 2002
 Acrobat Capture scan with an OCR text layer that garbles the script letters and
 the displays, so statements must be read on the page images; the first page
 prints "0012-365X/96/$15.00 © 1996—Elsevier Science B.V. All rights reserved"
-and no license notice. Held as
-[wirsching_1996_predecessor_sets_combinatorial_structure.pdf](wirsching_1996_predecessor_sets_combinatorial_structure.pdf):
-799,159 bytes.
+and no license notice. The copy read was
+`wirsching_1996_predecessor_sets_combinatorial_structure.pdf`
+(799,159 bytes).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -51,7 +52,7 @@ and (3n + 1)/2 for odd n, on the integers; the predecessor set P(a) is
 the set of integers n with T^k(n) = a for some k ≥ 0 (page 265), and the
 representation is stated for noncyclic a, meaning T^n(a) ≠ a for every n
 ≥ 1 (page 268). Every statement below was read on the page images of the
-held file, since the text layer garbles the script letters and the
+file read, since the text layer garbles the script letters and the
 displays; printed page p is PDF page p − 264.
 
 **Section 1, admissible sequences (pages 266–272).** F is the set of
@@ -243,7 +244,7 @@ Lemma 2.1, Lemma 2.2, Corollary 2.3 and Theorem 2.4 (pages 272–276);
 displays (2.15)–(2.18), (3.1)–(3.5), the count (3.7) in Corollary 3.2's
 proof, (3.8) and (3.10)–(3.18); Lemma 3.1, Corollary 3.2, Lemma 3.3,
 Corollary 3.4, Theorem 3.5, Conjecture 3.6 and Lemma 3.7 (pages
-279–283), all read clause by clause on the page images of the held file
+279–283), all read clause by clause on the page images of the file read
 and compared with the consumers' transcriptions as recorded above.
 Unread at that grade: every proof, including the appendix's sketch of
 Theorem 3.5 (page 285), located and not verified; no proof grade is

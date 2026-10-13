@@ -11,14 +11,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T18:11:45Z
-updated: 2026-10-07T11:06:59Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Beresnevich–Leong (2017): sums of reciprocals of {nα − γ}
 
 [[_index|..]]
-
-[[beresnevich_leong_2017_inhomogeneous_shifted/beresnevich_leong_2017_inhomogeneous_shifted.pdf|beresnevich_leong_2017_inhomogeneous_shifted.pdf]]: ...
 
 [[beresnevich_leong_2017_inhomogeneous_shifted/corollary_1|corollary_1]]: Corollary 1 (page 3): for irrational alpha with convergents p_k/q_k,
 N in N, K the largest integer with q_K <= N, real gamma and n* the
@@ -36,12 +34,15 @@ December 2017, 15 pages, the only version; a footnote records EPSRC grant
 EP/J018260/1. The arXiv record carries no journal reference and no DOI, and a
 Crossref bibliographic query on the title and authors returned no matching
 record, so no journal version is asserted here. Inspected copy: the arXiv PDF
-(`https://arxiv.org/pdf/1712.03758v1`). Held as
-[beresnevich_leong_2017_inhomogeneous_shifted.pdf](beresnevich_leong_2017_inhomogeneous_shifted.pdf):
-192,982 bytes. The arXiv record names arXiv's non-exclusive distribution license
-(arXiv:1712.03758), every other right reserved. Its stamp reads
+(`https://arxiv.org/pdf/1712.03758v1`). The copy read was
+`beresnevich_leong_2017_inhomogeneous_shifted.pdf`
+(192,982 bytes). The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:1712.03758), every other right reserved. Its stamp reads
 "arXiv:1712.03758v1 [math.NT] 11 Dec 2017"; page numbers below refer to it. The
 copy carries no printed usage notice.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

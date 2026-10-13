@@ -45,20 +45,18 @@ citation: the imported theorem is consumed exactly as printed.**
 
 - **Evertse 1984** — "On sums of S-units and linear recurrences,"
   Compositio Math. 53 (1984), no. 2, 225–244; numdam
-  `CM_1984__53_2_225_0.pdf`, held with its provenance line at
+  `CM_1984__53_2_225_0.pdf`, carded with its provenance line at
   [[../library/evertse_1984_sums_of_s_units/_index|evertse_1984_sums_of_s_units]];
   page images are the transcription authority (the embedded OCR layer
   drops displays). Independently fetched and transcribed twice from
   cold contexts with matching readings.
 - **Evertse–Győry 1988** — "On the numbers of solutions of weighted
   unit equations," Compositio Math. 66 (1988), 329–354; numdam
-  `CM_1988__66_3_329_0.pdf`, held with its provenance line at
+  `CM_1988__66_3_329_0.pdf`, carded with its provenance line at
   [[../library/evertse_gyory_1988_weighted_unit_equations/_index|evertse_gyory_1988_weighted_unit_equations]].
-- **Evertse 2004** (ESS-count carrier) — arXiv:math/0312235v1, held with
-  its provenance line at
-  [[../library/evertse_2004_multiplicative_group_subspaces/_index|evertse_2004_multiplicative_group_subspaces]].
-  ESS 2002 itself (Ann. of Math. 155, 807–836) is held with its
+- **Evertse 2004** (ESS-count carrier) — arXiv:math/0312235v1, carded with its
   provenance line at
+  [[../library/evertse_2004_multiplicative_group_subspaces/_index|evertse_2004_multiplicative_group_subspaces]]. ESS 2002 itself (Ann. of Math. 155, 807–836) is carded with its provenance line at
   [[../library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group]];
   the count is transcribed from Evertse's own citation, and the primary
   pass it needed at import time is discharged on L611 (above).

@@ -39,7 +39,7 @@ concerns an irrational alpha.
 ## Proof and use
 
 **Read status: claims checked; proof not read.** Read on the page images
-of page 15 and of the restatement on page 20 of the held 1964 Chicago
+of page 15 and of the restatement on page 20 of the 1964 Chicago
 copy (identified on the source digest). Multiplied by q_k it reads
 |q_k alpha - p_k| > 1/(q_{k+1} + q_k).
 

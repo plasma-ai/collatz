@@ -13,14 +13,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T19:37:08Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Matveev (2000): An explicit lower bound for a homogeneous rational linear form in the logarithms of algebraic numbers. II
 
 [[_index|..]]
-
-[[matveev_2000_linear_forms/matveev_2000_linear_forms.pdf|matveev_2000_linear_forms.pdf]]: ...
 
 ***
 
@@ -33,12 +31,12 @@ in the logarithms of algebraic numbers. II*, Izvestiya Mathematics **64**(6)
 English translation and links its [full
 text](https://www.mathnet.ru/php/getFT.phtml?jrnid=im&option_lang=eng&paperid=314&what=fullteng).
 The original language is Russian. No arXiv identifier or explicit redistribution
-license was established. The English translation's PDF, Math-Net.Ru's file at
-that full-text link, is held: fetched; 53 PDF pages carrying the printed pages
-1217–1269 of the translation, with a text layer, the first page also giving the
-Russian original's pagination, Izvestiya RAN: Ser. Mat. 64:6, 125–180. Held as
-[matveev_2000_linear_forms.pdf](matveev_2000_linear_forms.pdf): 526,302 bytes.
-Page 1 prints "© 2000 RAS(DoM) and LMS"; no license is stated.
+license was established. The copy read is the English translation's PDF,
+Math-Net.Ru's file at that full-text link: 53 PDF pages carrying the printed
+pages 1217–1269 of the translation, with a text layer, the first page also
+giving the Russian original's pagination, Izvestiya RAN: Ser. Mat. 64:6,
+125–180. The copy read was `matveev_2000_linear_forms.pdf` (526,302 bytes). Page
+1 prints "© 2000 RAS(DoM) and LMS"; no license is stated.
 
 ## Digest and reading status
 
@@ -61,9 +59,9 @@ Siegel's lemma, the discriminant, the initial auxiliary function, an
 interpolation formula, extrapolation of zeros, division of the argument and
 the zero estimate. Section 20 (pages 1259–1262) proves the main theorem,
 Section 21 (pages 1263–1266) the corollaries, Section 22 (pages 1266–1268) is
-a geometric appendix, and the bibliography fills pages 1268–1269. The held
-PDF carries the printed pages 1217–1269 on 53 pages, so printed page p is
-PDF page p − 1216.
+a geometric appendix, and the bibliography fills pages 1268–1269. The PDF read
+carries the printed pages 1217–1269 on 53 pages, so printed page p is PDF page p
+− 1216.
 
 **Conventions (pages 1217–1219).** K has degree D over Q; κ = 1 when K ⊆ R
 and κ = 2 otherwise. h is the absolute logarithmic height of Section 5
@@ -240,12 +238,15 @@ Theorem 2.1 with (2.3), Theorem 2.2 with (2.4) and (2.5), Corollary 2.3 with
 (2.6) and its B* clause, and Remarks 2.1–2.3 (pages 1219–1220), and the
 valuations and product formula (page 1225) and the absolute logarithmic
 height (page 1226) of Section 5; each was read clause by clause on the page
-images of the held print, with the text layer as a check. **Unread**:
+images of the print read, with the text layer as a check. **Unread**:
 everything else. No proof grade is claimed: Sections 3–20 were not read
 beyond their headings and the statement of Lemma 6.1 in the text layer;
 Section 21 was read in the text layer for its structure only, to locate
 where the corollaries are derived, and its inequalities were not checked;
 the appendix and the bibliography were not read.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 This is a primary-source anchor for effective linear-forms methods relevant to
 cycle equations. Such an application would need an exact nonzero logarithmic

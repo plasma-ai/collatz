@@ -48,7 +48,7 @@ proper linear subspaces of K^n.
 **Read status: claims checked; construction read, not verified.** Page
 464 and §5 (page 476) were read on the page images. The construction: by
 Theorem 3 of the Erdős–Stewart–Tijdeman paper (reference [2], printed
-"to appear"; Theorem 3 sits on page 49 of the print held on
+"to appear"; Theorem 3 sits on page 49 of the print carded on
 [[erdos_stewart_tijdeman_1988_many_solutions/_index|that card]], whose
 extracted Theorem 4 page carries a different count), for s large there are
 a set W of s − 1 prime numbers and a positive integer c such that

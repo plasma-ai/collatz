@@ -10,14 +10,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:15:07Z
-updated: 2026-10-07T19:28:20Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Evertse–Győry (1988): numbers of solutions of weighted unit equations
 
 [[_index|..]]
-
-[[evertse_gyory_1988_weighted_unit_equations/evertse_gyory_1988_weighted_unit_equations.pdf|evertse_gyory_1988_weighted_unit_equations.pdf]]: ...
 
 [[evertse_gyory_1988_weighted_unit_equations/theorem_1|theorem_1]]: For K finitely generated over Q, Γ a finitely generated subgroup of K^*,
 and nonzero coefficients, the weighted unit equation
@@ -38,9 +36,9 @@ catalog record carries none.
 The inspected copy is the Numdam digitization (27 PDF pages: the repository
 cover and journal pages 329–354), reached from the
 [catalog record](https://www.numdam.org/item/CM_1988__66_3_329_0/) through its
-PDF link (`https://www.numdam.org/item/CM_1988__66_3_329_0.pdf`). Held as
-[evertse_gyory_1988_weighted_unit_equations.pdf](evertse_gyory_1988_weighted_unit_equations.pdf):
-1,891,369 bytes. It is the copy L611's import row and L580's
+PDF link (`https://www.numdam.org/item/CM_1988__66_3_329_0.pdf`). The copy read
+was `evertse_gyory_1988_weighted_unit_equations.pdf`
+(1,891,369 bytes). It is the copy L611's import row and L580's
 evertse_primary_pass lead read. Its cover carries this notice, quoted verbatim:
 "© Foundation Compositio Mathematica, 1988, tous droits réservés. L’accès aux
 archives de la revue « Compositio Mathematica »
@@ -103,14 +101,14 @@ extend to K any subfield of C and Γ any subgroup of C* of finite rank,
 replacing Lemma 1 by Laurent's version.
 
 The corpus consumes Theorem 1 as a qualitative precursor, never as a number.
-[[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's uniform-count
-import row]] states it in its own letters F, G (to keep ESS's K, Γ free) as
-the coefficient-uniform bound C_1(n, G), records that it is not explicit for
-n > 2, and never substitutes it for the ESS constant; the row's evidence
-checks its own arithmetic and does not read the copy.
-[[../wiki/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580's bounded-bank
-S-unit exclusions]] list the paper as the cross-check of the weighted
-formulation, and
+[[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's
+uniform-count import row]] states it in its own letters F, G (to keep ESS's K, Γ
+free) as the coefficient-uniform bound C_1(n, G), records that it is not
+explicit for n > 2, and never substitutes it for the ESS constant; the row's
+evidence checks its own arithmetic and does not read the copy.
+[[../wiki/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580's
+bounded-bank S-unit exclusions]] list the paper as the cross-check of the
+weighted formulation, and
 [[../wiki/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_proof|L580's proof page]]
 cites it beside the 1984 import for the step that absorbs fixed coefficients:
 page 330's attribution sentence is the printed cross-check, reading the 1984
@@ -127,10 +125,13 @@ bounded-type hop-ceiling route]] names it with ESS 2002 as the count context
 (how many exceptional hops per pair) beside its own size bounds; and
 [[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/cycle_lineage_prior_pass/_index|the
 cycle-lineage prior pass]] sweeps it as a node of the reverse-citation
-graph. The explicit successor is held on
+graph. The explicit successor is carded on
 [[evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|the
 Evertse–Schlickewei–Schmidt card]]; the 1984 finiteness it refines on
 [[evertse_1984_sums_of_s_units/_index|the Evertse 1984 card]].
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 Against the print, L611's transcription is faithful: finitely generated K
 over Q, finitely generated Γ ≤ K*, solutions in Γ^n, nondegeneracy over every

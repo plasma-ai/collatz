@@ -9,32 +9,33 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Allouche–Shallit (2003): Automatic Sequences: Theory, Applications, Generalizations
 
 [[_index|..]]
 
-[[allouche_shallit_2003_automatic_sequences/allouche_shallit_2003_automatic_sequences.pdf|allouche_shallit_2003_automatic_sequences.pdf]]: ...
-
 ***
 
 ## Source
 
-[[allouche_shallit_2003_automatic_sequences/allouche_shallit_2003_automatic_sequences.pdf|allouche_shallit_2003_automatic_sequences.pdf]] is the canonical source.
+allouche_shallit_2003_automatic_sequences.pdf is the canonical source.
 
-The held file is the book's eBook PDF: 587 PDF pages, a typeset file
+The copy read is the book's eBook PDF: 587 PDF pages, a typeset file
 with a text layer (Acrobat Distiller in its metadata, dated 2005), whose
 copyright page (file page 4) prints the NetLibrary eBook ISBN
 978-0-511-06208-7 and the hardback ISBN 978-0-521-82332-6 (the book is
 not open access; no license notice is printed beyond the copyright
 page's reservation, and this card claims no redistribution right). The
 copy's URL and retrieval date were not recorded. The file prints no
-download stamp. Held as
-[allouche_shallit_2003_automatic_sequences.pdf](allouche_shallit_2003_automatic_sequences.pdf):
-3,037,170 bytes. The copyright page prints "© Jean-Paul Allouche & Jeffrey
+download stamp. The copy read was
+`allouche_shallit_2003_automatic_sequences.pdf`
+(3,037,170 bytes). The copyright page prints "© Jean-Paul Allouche & Jeffrey
 Shallit 2003" and "This book is in copyright"; no license is stated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

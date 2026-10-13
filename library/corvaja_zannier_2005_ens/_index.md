@@ -13,14 +13,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:24:11Z
-updated: 2026-10-07T10:16:19Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Corvaja–Zannier (2005): S-unit points on analytic hypersurfaces
 
 [[_index|..]]
-
-[[corvaja_zannier_2005_ens/corvaja_zannier_2005_ens.pdf|corvaja_zannier_2005_ens.pdf]]: ...
 
 [[corvaja_zannier_2005_ens/theorem_3|theorem_3]]: For a power series with algebraic coefficients converging near 0 in
 C_ν^n and a sequence of S-units of K tending to 0 in K_ν^n on which it
@@ -41,16 +39,15 @@ hypersurfaces*, Annales Scientifiques de l'École Normale Supérieure (4)
 item ASENS_2005_4_38_1_76_0; the print's header reads "Ann. Scient. Éc.
 Norm. Sup., 4e série, t. 38, 2005, p. 76 à 92"). The inspected copy is
 Numdam's file for the DOI
-(`https://www.numdam.org/item/10.1016/j.ansens.2004.09.003.pdf`). Held
-as [corvaja_zannier_2005_ens.pdf](corvaja_zannier_2005_ens.pdf):
-210,122 bytes. It has 17 PDF pages carrying printed pages 76–92 (printed page n
-is PDF page n − 75), the publisher's typeset file with a reliable text layer;
-the statements below were read on the page images. Page 76 prints "© 2005
-Elsevier SAS" under the abstract and the footer "0012-9593/01/© 2005
-Elsevier SAS. All rights reserved"; nothing is inferred from them. The
-same authors' *A lower bound for the height of a rational function at
-S-unit points*, Monatsh. Math. 144 (2005), is a different paper, carded
-at
+(`https://www.numdam.org/item/10.1016/j.ansens.2004.09.003.pdf`). The copy read
+was `corvaja_zannier_2005_ens.pdf` (210,122 bytes). It has 17 PDF pages carrying
+printed pages 76–92 (printed page n is PDF page n − 75), the publisher's typeset
+file with a reliable text layer; the statements below were read on the page
+images. Page 76 prints "© 2005 Elsevier SAS" under the abstract and the footer
+"0012-9593/01/© 2005 Elsevier SAS. All rights reserved"; nothing is inferred
+from them. The same authors' *A lower bound for the height of a rational
+function at S-unit points*, Monatsh. Math. 144 (2005), is a different paper,
+carded at
 [[corvaja_zannier_2005_height_sunit_points/_index|Corvaja–Zannier
 (2005), Monatshefte]]; their
 [[corvaja_zannier_2004_powers_algebraic_number/_index|Acta Math.
@@ -58,6 +55,9 @@ at
 number, which that card names, is a third, and
 [[bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|Bugeaud–Corvaja–Zannier
 (2003)]] a fourth.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

@@ -42,11 +42,10 @@ words.
   sum_breaks 1/x_{i+1} > ln2/(57 D) / 2 — some break target must be
   SMALL relative to its tower. Each term v_2(3^{d_i} m_i - 1) of
   the funding sum is a two-variable 2-adic form, and
-  [[../library/bugeaud_laurent_1996_padic_distance_powers/_index|the linear-forms shelf
-  holds Bugeaud-Laurent's specialized two-variable p-adic bounds as
-  a prospective instrument for these terms — held, not consumed by
-  this door]].
-- *Coset minima:* every break target satisfies
+  [[../library/bugeaud_laurent_1996_padic_distance_powers/_index|the
+  linear-forms shelf holds Bugeaud-Laurent's specialized two-variable p-adic
+  bounds as a prospective instrument for these terms — carded, not consumed by
+  this door]]. - *Coset minima:* every break target satisfies
   x' ≡ -2^{-v} (mod 3^d) (THEOREM U rearranged), so small break
   targets are small elements of the <2>-coset of -1 mod 3^d.
   Lower-bounding coset minima along the cycle's depth word

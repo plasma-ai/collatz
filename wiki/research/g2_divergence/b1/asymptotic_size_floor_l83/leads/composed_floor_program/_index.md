@@ -146,13 +146,13 @@ held sources, tier-0 context throughout: I. Krasikov and J. C.
 Lagarias, "Bounds for the 3x+1 problem using difference
 inequalities", Acta Arith. 109 (2003) 237-258, held as the
 arXiv:math/0205002v1 preprint of 2002 --
-[[../library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|the
-held source on the analytic shelf]] -- and David Applegate and
+the
+held source on the analytic shelf -- and David Applegate and
 Jeffrey C. Lagarias, "Density bounds for the 3x+1 problem. I.
 Tree-search method", Mathematics of Computation 64(209) (1995)
 411-426 --
-[[../library/applegate_lagarias_1995_density_bounds_1/applegate_lagarias_1995_density_bounds_1.pdf|the
-held source on the analytic shelf]].
+the
+held source on the analytic shelf.
 
 **Chains toward.** G2' via the b1 bad-set size-floor ladder feeding
 the density-clash program under L528. Possibility, not standing: no

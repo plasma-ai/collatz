@@ -55,9 +55,9 @@ Proposition itself is not checked here.
 
 Corpus grounding. The printed input is the Proposition carded on
 [[rhin_1987_pade_effective_measures/proposition|Rhin's page 160, display (7)]],
-read there against the held pages, and consumed as published by
-[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]], whose Case B
-is the same special case (0, −p, q) with H = p ≥ 2 and which derives the
+read there against the pages read, and consumed as published by
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]], whose
+Case B is the same special case (0, −p, q) with H = p ≥ 2 and which derives the
 explicit two-sided measure 1/(360 q^{14.3}) on the distance from log_2 3 to
 p/q for all integers p and all q ≥ 1 (its card records its own standing).
 Read at a nearest integer p, L328's bound gives

@@ -65,7 +65,7 @@ outside the verdict.
 
 The held primary is *An upper bound for the G.C.D. of a^n − 1 and b^n − 1*,
 by Yann Bugeaud, Pietro Corvaja and Umberto Zannier. The primary is the
-[held PDF](../../../bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf) on the
+held PDF on the
 source card.
 The catalog describes a four-page author copy converted from posted PostScript
 and cites *Math. Z.* 243 (2003), 79–84. The reviewer confirms title/authors on

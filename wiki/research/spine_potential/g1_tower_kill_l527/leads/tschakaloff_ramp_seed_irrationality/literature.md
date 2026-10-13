@@ -26,9 +26,10 @@ Wadim Zudilin, *An elementary proof of the irrationality of Tschakaloff
 series*, arXiv:math/0506086:
 
 - landing page: `https://arxiv.org/abs/math/0506086`;
-- fetched TeX source: `evidence/assets/literature/zudilin_math0506086.tex`;
-- source archive: `https://arxiv.org/e-print/math/0506086` (its only member is
-  the TeX source above); the paper's library card is
+- fetched TeX source: `evidence/assets/literature/zudilin_math0506086.tex`, not
+  held, since no license on record permits its redistribution; - source archive:
+  `https://arxiv.org/e-print/math/0506086` (its only member is the TeX source
+  above); the paper's library card is
   [[../library/zudilin_2005_tschakaloff_irrationality/_index|Zudilin (2005)]].
 
 Equations (3)--(10) give the polynomial expansion and denominator clearing
@@ -49,9 +50,8 @@ the place-specific estimates.
 Keijo Väänänen's survey on arithmetic properties of q-series was fetched
 from the Research Institute for Mathematical Sciences:
 
-- held on its library card,
-  [[../library/vaananen_2009_arithmetic_properties_qseries/_index|Väänänen (2009)]];
-- source URL:
+- carded on its library card,
+  [[../library/vaananen_2009_arithmetic_properties_qseries/_index|Väänänen (2009)]]; - source URL:
   `https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1665-08.pdf`.
 
 The survey points to p-adic Tschakaloff work, including Väänänen--Wallisser,
@@ -64,9 +64,8 @@ index, but its full text was not available.
 
 The 1991 paper is carded at
 [[../library/vaananen_wallisser_1991_jnt/_index|Väänänen--Wallisser (1991)]],
-claims checked there: the publisher's open-archive PDF is held on the
-card and Theorem 1 was read clause by clause on its page 226 against
-the ramp lead's D = 1 transcription and the zbMATH review's statement
+claims checked there: Theorem 1 was read clause by clause on its page 226
+against the ramp lead's D = 1 transcription and the zbMATH review's statement
 on its [[../library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]]
 page, which agree with the print; the proof is unread there, and
 whether the lead's copy is the held file is not checked.

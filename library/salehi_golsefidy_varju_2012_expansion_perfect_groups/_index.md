@@ -8,14 +8,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T19:41:26Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Salehi Golsefidy–Varjú (2012): Expansion in perfect groups
 
 [[_index|..]]
-
-[[salehi_golsefidy_varju_2012_expansion_perfect_groups/salehi_golsefidy_varju_2012_expansion_perfect_groups.pdf|salehi_golsefidy_varju_2012_expansion_perfect_groups.pdf]]: ...
 
 [[salehi_golsefidy_varju_2012_expansion_perfect_groups/theorem_1|theorem_1]]: Theorem 1: square-free congruence expansion and perfectness of the
 connected component of the Zariski closure; exact statement with
@@ -25,17 +23,20 @@ partial definition coverage.
 
 ## Source and version
 
-[[salehi_golsefidy_varju_2012_expansion_perfect_groups/salehi_golsefidy_varju_2012_expansion_perfect_groups.pdf|The held PDF]]
+The PDF read
 is the canonical source: Alireza Salehi Golsefidy and Péter P. Varjú,
 *Expansion in perfect groups*. Its first page bears
 [arXiv:1108.4900v3 [math.GR], 20 Aug 2012](https://arxiv.org/abs/1108.4900v3),
 while its title date is November 12, 2018. Both dates occur in this same
 holding; their cause is not established here. The PDF contains 62 pages.
 
-Held as
-[salehi_golsefidy_varju_2012_expansion_perfect_groups.pdf](salehi_golsefidy_varju_2012_expansion_perfect_groups.pdf):
-654,686 bytes. The arXiv record names arXiv's non-exclusive distribution license
-(arXiv:1108.4900), every other right reserved.
+The copy read was
+`salehi_golsefidy_varju_2012_expansion_perfect_groups.pdf`
+(654,686 bytes). The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:1108.4900), every other right reserved.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 The inherited journal citation is *Geom. Funct. Anal.* **22** (2012),
 1832–1891. That publication information has not been independently checked

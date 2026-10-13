@@ -13,14 +13,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:59:57Z
-updated: 2026-10-07T19:25:10Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Corvaja–Zannier (2004): approximations to powers of an algebraic number
 
 [[_index|..]]
-
-[[corvaja_zannier_2004_powers_algebraic_number/corvaja_zannier_2004_powers_algebraic_number.pdf|corvaja_zannier_2004_powers_algebraic_number.pdf]]: ...
 
 [[corvaja_zannier_2004_powers_algebraic_number/main_theorem|main_theorem]]: For Γ ⊂ Q̄* finitely generated, δ ∈ Q̄* and ε > 0, only finitely many pairs
 (q, u) ∈ Z × Γ with d = [Q(u) : Q] satisfy |δqu| > 1, δqu not pseudo-Pisot
@@ -42,16 +40,18 @@ and none is recorded here.
 
 The inspected copy is Project Euclid's file for the DOI
 (`https://projecteuclid.org/journalArticle/Download?urlId=10.1007%2FBF02392563`).
-Held as
-[corvaja_zannier_2004_powers_algebraic_number.pdf](corvaja_zannier_2004_powers_algebraic_number.pdf):
-788,437 bytes. It has 17 PDF pages, journal pages 175–191. It is a scan whose
+The copy read was
+`corvaja_zannier_2004_powers_algebraic_number.pdf`
+(788,437 bytes). It has 17 PDF pages, journal pages 175–191. It is a scan whose
 text layer garbles Greek letters and symbols, so the statements below were read
 on the page images. The pages read print no usage notice beyond the header's
-rights line. Distinct from the held
-[[bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|Bugeaud–Corvaja–Zannier
-(2003)]] and
+rights line. Distinct from the
+[[bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|Bugeaud–Corvaja–Zannier (2003)]] and
 [[corvaja_zannier_2005_height_sunit_points/_index|Corvaja–Zannier
 (2005)]] cards, which the consuming route names beside this paper.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

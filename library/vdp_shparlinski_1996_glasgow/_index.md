@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:35:47Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # van der Poorten–Shparlinski (1996): polynomial-coefficient recurrences
@@ -27,8 +27,6 @@ a rational generating function (Glasgow Math. J. 38 (1996), page 148; the
 proof runs through Carlson–Pólya and the absence of natural boundaries for
 D-finite series).
 
-[[vdp_shparlinski_1996_glasgow/vdp_shparlinski_1996_glasgow.pdf|vdp_shparlinski_1996_glasgow.pdf]]: ...
-
 ***
 
 ## Source and access
@@ -41,9 +39,9 @@ sequences with polynomial coefficients*, Glasgow Mathematical Journal
 Math. J. 38 (1996) 147-155" and its head "(Received 4 October, 1994)").
 The inspected copy is the Cambridge Core file for this DOI
 (`https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0017089500031372`).
-Held as
-[vdp_shparlinski_1996_glasgow.pdf](vdp_shparlinski_1996_glasgow.pdf):
-441,325 bytes. It has 9 page images (printed pages 147–155; PDF page n is
+The copy read was
+`vdp_shparlinski_1996_glasgow.pdf`
+(441,325 bytes). It has 9 page images (printed pages 147–155; PDF page n is
 printed page n + 146) with an OCR text layer that garbles every display, so the
 statements below were read on the page images. Every page carries the Cambridge
 Core footer, quoted here with its per-download stamp elided: "Downloaded from
@@ -52,6 +50,9 @@ Cambridge Core terms of use, available at
 https://www.cambridge.org/core/terms.
 https://doi.org/10.1017/S0017089500031372". The card infers nothing from
 it.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -110,7 +111,7 @@ it as "quoted as Theorem 1.2 in Bell–Chen 2017" — Bell and Chen's
 numbering, not this paper's, which prints the statement as Lemma 1 and
 its main result as an unnumbered THEOREM; the lead's upgrade condition
 asks for "the Glasgow paper's internal statement number pinned against
-the held PDF", which this card supplies. The
+the PDF read", which this card supplies. The
 [[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lane_hardening_pass/_index|lane_hardening_pass
 lead]] composes the same reading into its holonomic leg, and the folder
 pages

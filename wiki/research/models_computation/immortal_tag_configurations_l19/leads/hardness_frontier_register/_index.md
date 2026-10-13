@@ -119,7 +119,7 @@ their shells; nothing here kills a word or asserts a tier.
   Littlewood–Offord reduction, same channel, two ends; the datum
   belongs on L371's page when that page is next touched.
   Kurtz–Simon's exact branch-form hypotheses are pinned to Definition
-  1.2 of the held author's copy
+  1.2 of the author's copy
   ([[../library/kurtz_simon_2007_generalized_collatz_undecidability/_index|Kurtz–Simon
   (2007)]], claims checked), not to the LNCS print — pin against the
   print before any corpus row consumes them. The Applegate–Lagarias constant (~6.14) is

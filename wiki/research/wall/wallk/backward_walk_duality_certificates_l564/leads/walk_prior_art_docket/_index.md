@@ -49,8 +49,7 @@ least-representative stall phenomenon — "The values min I_0(j, q) and
 min I_0(j + 1, q) are often equal, and thus, correlated. For example,
 min I_0(50, 30) = min I_0(51, 30) = 103" — an observation on Rozier's random
 model, no theorem, no rate, no sub-automaton restriction (source
-status: page 20 of the journal print, held with the open arXiv v4 and
-read clause by clause on
+status: page 20 of the journal print, read with the arXiv v4 and clause by clause on
 [[../library/rozier_2017_lower_bound_hypothesis/_index|the Rozier card]]);
 any filing touching stall/waiting-time structure cites it as the
 published trace.
@@ -70,7 +69,7 @@ contains the back-tracing uniqueness/trichotomy rows (Theorems
 — adjacent back-walk species, no pruning-completeness or minima
 monotonicity. The one still-owed check is **Wirsching DM148**
 ("small sequences", the fiber counts, the feasible-vector residue
-lemma): the paper is held on
+lemma): the paper is carded on
 [[../library/wirsching_1996_predecessor_sets_combinatorial_structure/_index|the
 Wirsching (1996) card]] (publisher's open-archive PDF, claims checked
 there; its small-sequences section is Section 2, pages 272–278, with
@@ -90,7 +89,7 @@ hedge). The walk-death question is therefore prior art AS A QUESTION;
 the correction is folded into the neighboring
 [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_survival_reformulation/_index|walk_survival_reformulation]]
 lead, whose survival-census identity, basin framing, and equivalence
-packaging remain unfound in print. Banerji's primary text is held on
+packaging remain unfound in print. Banerji's primary text is carded on
 [[../library/banerji_1996_some_properties_3n1_function/_index|its card]],
 claims checked there (pages 473–483): the walk map is the page-480
 residue formulas, the death conjecture the unlabelled page-483

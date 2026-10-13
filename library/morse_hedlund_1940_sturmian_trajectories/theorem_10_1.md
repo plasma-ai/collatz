@@ -77,7 +77,7 @@ layer; the case is not part of the theorem).
 
 **Read status: claims checked; proof not read.** The statement and the
 displays (10.13)–(10.16) and (11.1)–(11.3) were read on the page images
-of pages 32 and 33 of the held archive.org copy, and the standing
+of pages 32 and 33 of the archive.org copy, and the standing
 hypothesis of § 10 on the text layer of page 29. The proof rests on
 § 8's derivation (8.6) (page 26), Theorem 9.1's formula (9.1) (page 27)
 through the ergodic function E(ε, α) and the shortest-interval function
@@ -111,7 +111,7 @@ N = h_{m+1} + h_m − 2, that is, for h_{m+1} ≤ N < h_{m+2}; L583's
 verification report and the L571 batch report asset read the card's
 premise as "the complete classical Morse–Hedlund recurrence theorem"
 with R_β(n) = n − 1 + q_k + q_{k−1}, the same formula with the index
-shifted. The held survey
+shifted. The survey
 [[alessandri_berthe_1998_three_distance_theorems/_index|Alessandri–Berthé (1998)]]
 proves it as its Theorem 11 from the three distance and three gap
 theorems.

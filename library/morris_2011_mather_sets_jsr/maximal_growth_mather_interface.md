@@ -16,7 +16,7 @@ updated: 2026-10-07T19:36:47Z
 
 Ian D. Morris, *Mather sets for sequences of matrices and applications to the
 study of joint spectral radii*, arXiv:1109.4615v1, 21 September 2011.
-This account uses the [held v1 PDF](morris_2011_mather_sets_jsr.pdf), whose
+This account uses the v1 PDF, whose
 identity is recorded on the
 [[morris_2011_mather_sets_jsr/_index|source card]]. Printed and
 physical file page numbers agree on the pages cited here. Equality with the
@@ -387,7 +387,7 @@ inferred from the page comparison.
 
 Full images of pages 1–5 and the Section 2 ending on page 6 were inspected.
 The post-theorem remark and example on page 5 are surrounding context, not
-extracted results. Navigation elsewhere in the held PDF does not give
+extracted results. Navigation elsewhere in the PDF read does not give
 statement coverage to the application sections or appendix. No application
 example, later edition, erratum or separate finiteness-counterexample result
 is incorporated. Recurrence-definition coverage, edition equality, the

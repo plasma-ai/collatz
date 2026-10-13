@@ -30,16 +30,16 @@ stopping time for almost all n; Allouche and Korec: almost all orbits
 dip below n^theta) bound stopping times and orbit minima, not B, and
 L49 shows that the axioms carrying Terras- and Korec-type consequences
 prove no density bound on a bad set. Tao's almost-bounded-values
-[[../library/tao_2019_almost_all_orbits/theorem_1_3|Theorem 1.3]] (held
-arXiv:1909.03562v7, page 3) is in logarithmic density, and Tao's
-Remark 1.4 on the same page calls even a bound Col_min(N) <= C_0 for almost all N
-likely almost as hard as the full conjecture, with heuristics that a
-single orbit avoiding small values would be met by a positive-density
-set of N. A zero-density theorem for B would say that almost all
-integers reach 1, which is open. So the gap to a contradiction is two
-things: the exponent (L81's theta = 9/40 and the sharpened 27/64 of
-[[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104]] are
-far from 1) and a density ceiling on B, which is itself open.
+[[../library/tao_2019_almost_all_orbits/theorem_1_3|Theorem 1.3]]
+(arXiv:1909.03562v7, page 3) is in logarithmic density, and Tao's Remark 1.4 on
+the same page calls even a bound Col_min(N) <= C_0 for almost all N likely
+almost as hard as the full conjecture, with heuristics that a single orbit
+avoiding small values would be met by a positive-density set of N. A
+zero-density theorem for B would say that almost all integers reach 1, which is
+open. So the gap to a contradiction is two things: the exponent (L81's theta =
+9/40 and the sharpened 27/64 of
+[[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104]] are far
+from 1) and a density ceiling on B, which is itself open.
 
 Two fences bound what can walk through this door:
 

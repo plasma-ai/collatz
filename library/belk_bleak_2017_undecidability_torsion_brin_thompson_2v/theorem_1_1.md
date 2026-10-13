@@ -42,7 +42,7 @@ introduction records as solvable, citing Belk–Matucci.
 ## Proof and role
 
 **Read status: claims checked; proof not verified.** The statement was read
-on page 1 of the held arXiv v1 and its proof on pages 6–8 (Section 4) with
+on page 1 of the arXiv v1 read and its proof on pages 6–8 (Section 4) with
 the source theorem on page 4. The proof reduces to n = 2 through the
 embeddings mV ≤ nV. For a complete reversible machine it encodes
 configurations into C² by a bijection Φ that carries the state and the left
@@ -56,7 +56,7 @@ undecidability then rests on Theorem 2.4, Kari–Ollinger's theorem that
 uniform periodicity of complete reversible Turing machines is undecidable,
 which the paper cites to MFCS 2008 and does not prove; that theorem is
 [[kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_8|Theorem
-8 of the held preprint, stated there for periodicity, which its Lemma 1 makes
+8 of the preprint read, stated there for periodicity, which its Lemma 1 makes
 uniform on the compact configuration space; claims checked, proof not
 verified]], so the restatement matches its source. The embedding and the
 two lemmas were read as exposition; nothing was verified here.
@@ -67,7 +67,7 @@ ct_cycle_finiteness_fence lead, whose target, Kourovka 21.74 (b), asks the
 pointwise question "every cycle finite" on the non-compact set Z, where
 pointwise and uniform periodicity differ]]. On the compact configuration
 space the two notions coincide, by Kari–Ollinger's Lemma 1 (page 7 of the
-held preprint: a DTM all of whose configurations are periodic has a uniform
+preprint read: a DTM all of whose configurations are periodic has a uniform
 period, "a periodic DTM is uniformly periodic"; the source here defines and
 uses only uniform periodicity). The corpus's own proof note (author-recorded)
 restricts the open cover of their short proof to zero net head

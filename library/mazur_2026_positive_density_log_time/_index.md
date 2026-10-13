@@ -11,7 +11,7 @@ sources:
   version 2, September 5, 2026, ProofAtlas, 13 pages.
 license: reserved
 created: 2026-09-06T22:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Mazur (2026): positive-density convergence in logarithmic time
@@ -32,8 +32,6 @@ multiplicity and per-source charge have been controlled.
 [[mazur_2026_positive_density_log_time/lemma_7_3|lemma_7_3]]: For the source's central and terminal restricted histories, all odd steps
 and all divisions by two, including the final seed-to-1 step, total at most
 (523/50) log x ordinary steps.
-
-[[mazur_2026_positive_density_log_time/mazur_2026_positive_density_log_time_v2_1.pdf|mazur_2026_positive_density_log_time_v2_1.pdf]]: ...
 
 [[mazur_2026_positive_density_log_time/proposition_4_2|proposition_4_2]]: A seed-uniform variation bound and finite ternary averaging select one
 positive odd unit M with S(M) = 1 and positive limiting central-history
@@ -58,18 +56,16 @@ version 2, September 5, 2026, 13 pages. The canonical inspected text is the
 [version 2 PDF](https://www.proofatlas.ai/papers/positive-density-log-time-collatz/Mazur_Explicit_Positive_Density_Collatz_Convergence_in_Logarithmic_Time_v2.pdf).
 The file that URL served on 2026-09-21 is a later revision, whose first page
 prints "Date: September 6, 2026; version 2.1": the same title and author, 13
-pages, and an abstract stating the same 523/50 time constant. It is held as
-[mazur_2026_positive_density_log_time_v2_1.pdf](mazur_2026_positive_density_log_time_v2_1.pdf):
-186,494 bytes. No notice is printed; the publisher's formalization page states
-that the paper has hosting permission with no general open-content license
+pages, and an abstract stating the same 523/50 time constant. The copy read was
+`mazur_2026_positive_density_log_time_v2_1.pdf` (186,494 bytes). No notice is
+printed; the publisher's formalization page states that the paper has hosting
+permission with no general open-content license
 (https://www.proofatlas.ai/formalizations/positive-density-log-time-collatz/,
 read 2026-10-02), so every other right is reserved; the Apache-2.0 term there
 covers the Lean source only, which this card does not hold. The version 2 bytes
 that were read are not held; the extracted statements below were re-read against
-version 2.1 (the "Version 2.1 read" paragraph below). The
-accompanying [formalization
-page](https://www.proofatlas.ai/formalizations/positive-density-log-time-collatz/)
-and [version 2 artifact
+version 2.1 (the "Version 2.1 read" paragraph below). The accompanying
+[formalization page](https://www.proofatlas.ai/formalizations/positive-density-log-time-collatz/) and [version 2 artifact
 page](https://www.proofatlas.ai/proofs/artifact.collatz.positive_density_log_time.lean-package.v002.html)
 identify the formal source and its supplied evidence: the public source is
 release commit `0aef8b0cfaaf6959500063472f2e328c60df8d54`, whose public module
@@ -77,7 +73,8 @@ release commit `0aef8b0cfaaf6959500063472f2e328c60df8d54`, whose public module
 paper is different from the same author's
 [[mazur_2026_natural_density_log_time/_index|natural-density
 almost-bounded orbits in logarithmic time]] (27 pages, version 2 of July 21,
-2026), which concerns descent below a growing threshold rather than arrival at 1.
+2026), which concerns descent below a growing threshold rather than arrival
+at 1.
 
 **Read status: claims checked.** The extracted statements of Theorem 1.1,
 Corollary 1.2, Proposition 4.2, Proposition 5.3, Lemma 6.1, and Lemma 7.3,
@@ -95,7 +92,7 @@ ordinary map. Its tier belongs to that adaptation; the library's read status
 does not become an independent proof verification merely because Lean code is
 available.
 
-**Version 2.1 read.** The held version 2.1 file was read in full
+**Version 2.1 read.** The version read 2.1 file was read in full
 against every statement this card, its result pages, the native
 [[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715 claim]]
 and its fidelity record attribute to version 2; the statement-by-statement
@@ -124,6 +121,9 @@ first page prints the date line "September 6, 2026; version 2.1" and a
 generative-AI disclosure paragraph; the version 2 text is not held, so
 differences between the two versions outside the recorded statements cannot
 be listed. No discrepancy for review.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Result and limits
 

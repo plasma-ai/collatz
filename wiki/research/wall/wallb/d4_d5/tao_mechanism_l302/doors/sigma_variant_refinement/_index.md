@@ -28,9 +28,9 @@ exceptional set, and the argument's interior works with barriers,
 f(N)-threshold sets, and fine 3-adic offset statistics. Does any of
 that STRUCTURE -- as opposed to the mechanism's declared inputs --
 admit a refinement that distinguishes 3x+1 from 3x-1? (The interior
-in question is the held primary text,
-[[../library/tao_2019_almost_all_orbits/tao_2019_almost_all_orbits.pdf|the
-analytic shelf's Tao 2019 PDF (arXiv:1909.03562v7)]] -- reference-only;
+in question is the primary text,
+the
+analytic shelf's Tao 2019 PDF (arXiv:1909.03562v7) -- reference-only;
 any push on this door starts by reading it, and its map is the
 charter map Col, not the claim's shortcut T_{q,c} and its Syracuse
 aggregation.)

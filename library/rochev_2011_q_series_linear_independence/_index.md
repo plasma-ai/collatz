@@ -13,16 +13,12 @@ license:
   rochev_2011_q_series_linear_independence_english.pdf: reserved
   rochev_2011_q_series_linear_independence_russian.pdf: reserved
 created: 2026-09-09T15:29:19Z
-updated: 2026-10-07T19:40:41Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Rochev (2011): linear independence of q-series values
 
 [[_index|..]]
-
-[[rochev_2011_q_series_linear_independence/rochev_2011_q_series_linear_independence_english.pdf|rochev_2011_q_series_linear_independence_english.pdf]]: ...
-
-[[rochev_2011_q_series_linear_independence/rochev_2011_q_series_linear_independence_russian.pdf|rochev_2011_q_series_linear_independence_russian.pdf]]: ...
 
 [[rochev_2011_q_series_linear_independence/theorem_1_1|theorem_1_1]]: Theorem 1.1 (Izv. Math. 75 (2011), pages 179-180): for P(y), Q = 1 and
 points alpha_j with (i)-(ii), the numbers 1, f^{(sigma)}(alpha_j q^k)
@@ -47,27 +43,30 @@ q-рядов*, Izvestiya Rossiiskoi Akademii Nauk, Seriya Matematicheskaya
 Both versions are free at Math-Net.Ru, reached from the
 [record page](https://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=im&paperid=4062&option_lang=eng).
 The inspected copies are bundled:
-[English translation](rochev_2011_q_series_linear_independence_english.pdf) and
-[Russian original](rochev_2011_q_series_linear_independence_russian.pdf).
+English translation and
+Russian original.
 No redistribution license has been verified; neither copy carries a printed
 usage notice on the pages read.
 
 - English translation
   (`https://www.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=4062&what=fullteng&option_lang=eng`).
-  Held as
-  [rochev_2011_q_series_linear_independence_english.pdf](rochev_2011_q_series_linear_independence_english.pdf):
-  533,385 bytes. It has 45 pages, pdfeTeX; first-page header "Izvestiya:
+  The copy read was
+  `rochev_2011_q_series_linear_independence_english.pdf`
+  (533,385 bytes). It has 45 pages, pdfeTeX; first-page header "Izvestiya:
   Mathematics 75:1 177–221 © 2011 RAS(DoM) and LMS / Izvestiya RAN: Ser. Mat.
   75:1 181–224 DOI 10.1070/IM2011v075n01ABEH002531". Page numbers below
   refer to it.
 - Russian original
   (`https://www.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=4062&what=fullt&option_lang=eng`).
-  Held as
-  [rochev_2011_q_series_linear_independence_russian.pdf](rochev_2011_q_series_linear_independence_russian.pdf):
-  764,776 bytes. It has 44 pages; header "СЕРИЯ МАТЕМАТИЧЕСКАЯ Том 75, № 1,
+  The copy read was
+  `rochev_2011_q_series_linear_independence_russian.pdf`
+  (764,776 bytes). It has 44 pages; header "СЕРИЯ МАТЕМАТИЧЕСКАЯ Том 75, № 1,
   2011", "УДК 511", "© И. П. Рочев, 2011". Its page numbers exceed the
   translation's by 4 in § 1 (Theorem 1.1 on pages 183–184 there, 179–180
   in the translation) and by 3 at the end (224 against 221).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 **This paper has no arXiv version.** The arXiv id 1006.5413, which the
 corpus cites on two route pages, vw_measure_dividend and
@@ -165,8 +164,7 @@ statement. Rochev's later note arXiv:1102.2014 — listed on the ramp
 lead among the instruments whose q-hypothesis forces |q|_∞ ≤ 1 and as
 the burn-guard that fires at w = 2 on h/c > log₂3 − 1 words, and read
 on vw_measure_dividend as "Rochev's own printed finite-place endgame"
-(proof of its Theorem 1) — is neither of these papers; it is carded, with
-its arXiv PDF held, at
+(proof of its Theorem 1) — is neither of these papers; it is carded at
 [[rochev_2011_finite_place_measures/_index|rochev_2011_finite_place_measures]]
 (claims checked; proof not verified).
 

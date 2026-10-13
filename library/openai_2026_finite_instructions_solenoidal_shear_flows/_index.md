@@ -169,5 +169,5 @@ nothing. The companions are
 [[openai_2026_prefix_instructions_incompressible_flows/_index|Prefix Instructions and Incompressible Flows]]
 and
 [[openai_2026_incompressible_box_transport_finite_computation/_index|Incompressible Box Transport and Finite Computation]];
-the shelf's held problem-side fence is
+the shelf's problem-side fence is
 [[kurtz_simon_2007_generalized_collatz_undecidability/_index|Kurtz–Simon (2007)]].

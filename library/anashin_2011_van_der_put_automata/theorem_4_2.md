@@ -17,8 +17,8 @@ updated: 2026-10-05T06:03:24Z
 Vladimir Anashin, *Automata finiteness criterion in terms of van der Put
 series of automata functions*, arXiv:1112.5089v1 [cs.FL], 21 December 2011.
 The [[anashin_2011_van_der_put_automata/_index|source digest records the
-held version and its coverage]]. The statement is on manuscript page 7,
-[PDF page 7](anashin_2011_van_der_put_automata.pdf#page=7), zero-based PDF
+version read and its coverage]]. The statement is on manuscript page 7,
+PDF page 7, zero-based PDF
 index 6. All locations below refer to this eleven-page manuscript, not the
 journal version.
 

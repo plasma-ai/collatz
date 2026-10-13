@@ -13,14 +13,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:55:36Z
-updated: 2026-10-07T19:28:24Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Erdős–Stewart–Tijdeman (1988): equations with many solutions
 
 [[_index|..]]
-
-[[erdos_stewart_tijdeman_1988_many_solutions/erdos_stewart_tijdeman_1988_many_solutions.pdf|erdos_stewart_tijdeman_1988_many_solutions.pdf]]: ...
 
 [[erdos_stewart_tijdeman_1988_many_solutions/theorem_4|theorem_4]]: For ε > 0 and s > s_0(ε), effectively computable in ε, there is a set S of
 s prime numbers for which x + y = z has at least exp((4 − ε)(s/log s)^{1/2})
@@ -41,10 +39,10 @@ the article and the Numdam catalog record carries none.
 The inspected copy is the Numdam digitization (21 PDF pages: the repository
 cover and journal pages 37–56), reached from the [catalog
 record](https://www.numdam.org/item/CM_1988__66_1_37_0/) through its PDF link
-(`https://www.numdam.org/item/CM_1988__66_1_37_0.pdf`). Held as
-[erdos_stewart_tijdeman_1988_many_solutions.pdf](erdos_stewart_tijdeman_1988_many_solutions.pdf):
-1,446,513 bytes. It is the copy the est_uniform_count_check lead read. The cover
-sheet and the catalog record spell the second author "C. L. Steward"; the
+(`https://www.numdam.org/item/CM_1988__66_1_37_0.pdf`). The copy read was
+`erdos_stewart_tijdeman_1988_many_solutions.pdf`
+(1,446,513 bytes). It is the copy the est_uniform_count_check lead read. The
+cover sheet and the catalog record spell the second author "C. L. Steward"; the
 article's own title page (page 37) and running heads print "C.L. Stewart". The
 cover carries this notice, quoted verbatim: "© Foundation Compositio
 Mathematica, 1988, tous droits réservés. L'accès aux archives de la revue «
@@ -59,6 +57,9 @@ systematic printing constitutes a criminal offence. Every copy or printout of
 this file must carry this copyright notice.) The card records the notice as
 printed. The text layer is an OCR of the scan that garbles the displays, so the
 statements below were read on the page images.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -94,7 +95,7 @@ integers, (11) ax + by = cz in integers composed of primes from S; the
 section recalls Mahler's finiteness, Evertse's bound 3 × 7^{2s+3} for coprime
 solutions, and the Evertse–Győry–Stewart–Tijdeman theorem that outside
 finitely many equivalence classes the equation has at most two coprime
-positive solutions, held on
+positive solutions, carded on
 [[evertse_gyory_stewart_tijdeman_1988_s_unit_equations/_index|its own card]].
 Theorem 3 (page 49): with 2 = p_1, p_2, ... the primes and ε > 0, for
 s > s_0(ε), effectively computable in terms of ε, there are positive integers
@@ -129,9 +130,9 @@ numerically.
 
 The corpus consumes Theorem 4 as a fence on how uniform a solution count can
 be, never as an input to a claim.
-[[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's uniform-count
-import row]] records it in its novelty embargo through page 3 of the ESS
-primary, held on
+[[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's
+uniform-count import row]] records it in its novelty embargo through page 3 of
+the ESS primary, carded on
 [[evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|the
 Evertse–Schlickewei–Schmidt card]], as the Erdős–Stewart–Tijdeman
 construction giving Ã(2, r) ≥ exp(c(r/log r)^{1/2}), extended to
@@ -169,8 +170,7 @@ Theorem 4" and then cautions that the general-n shape is the ESS remark. And
 the printed constant is 4 − ε (Theorem 4) or 4 + o(1) (page 48), where the
 carrier and the corpus write an absolute c. The example in §5 of the
 Inventiones paper builds on Theorem 3 here, not on Theorem 4. This paper is
-distinct from the held
-[[stewart_1975_greatest_prime_factor/_index|Stewart (1975)]],
+distinct from the [[stewart_1975_greatest_prime_factor/_index|Stewart (1975)]],
 [[stewart_1980_two_bases/_index|Stewart (1980)]] and
 [[tijdeman_wang_1988_sums_products_prime_powers/_index|Tijdeman–Wang
 (1988)]] cards, none of which the consumers above relate to it.

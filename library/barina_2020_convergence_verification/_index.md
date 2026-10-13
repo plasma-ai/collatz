@@ -8,14 +8,12 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T22:28:38Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Barina (2020): Convergence verification of the Collatz problem
 
 [[_index|..]]
-
-[[barina_2020_convergence_verification/barina_2020_convergence_verification.pdf|barina_2020_convergence_verification.pdf]]: ...
 
 [[barina_2020_convergence_verification/evidence/_index|evidence/]]: Retained source-statement examination record for Barina (2020) and its exact
 examined inputs.
@@ -25,31 +23,33 @@ examined inputs.
 
 ***
 
-## Source and held version
+## Source and version read
 
 David Barina, *Convergence verification of the Collatz problem*,
 J. Supercomput. 77 (2021), 2681–2688; online 2020. This is the inherited
-bibliographic citation for the eight-page author manuscript/postprint held
+bibliographic citation for the eight-page author manuscript/postprint fetched
 from the Brno University of Technology FIT publication repository.
 
-[[barina_2020_convergence_verification/barina_2020_convergence_verification.pdf|The unchanged held PDF]]
-is the canonical primary text. Its first page confirms the title, author,
-Journal of Supercomputing manuscript heading and FIT affiliation. The manuscript
-number and received/accepted dates are placeholders. The final volume, journal
-pagination and online-publication date above are inherited metadata, not
-confirmed by that page; FIT-repository custody is also inherited from the source
-record. The held copy is not journal-paginated 2681–2688: its first file page
-has no printed numeral, and its inspected subsequent pages use manuscript
-numerals 2, 3, 6 and 7. The later
+The PDF read, unchanged, is the canonical primary text. Its first page confirms
+the title, author, Journal of Supercomputing manuscript heading and FIT
+affiliation. The manuscript number and received/accepted dates are placeholders.
+The final volume, journal pagination and online-publication date above are
+inherited metadata, not confirmed by that page; FIT-repository custody is also
+inherited from the source record. The copy read is not journal-paginated
+2681–2688: its first file page has no printed numeral, and its inspected
+subsequent pages use manuscript numerals 2, 3, 6 and 7. The later
 [[barina_2025_improved_verification_limit/_index|2025 article]] cites this
 paper as its reference [4] (printed page 14 of 14) with the same volume and
 pages, issue 3 and DOI 10.1007/s11227-020-03368-x.
 
 The PDF has eight file pages. The copy's URL and retrieval date were not
-recorded. Held as
-[barina_2020_convergence_verification.pdf](barina_2020_convergence_verification.pdf):
-205,829 bytes. The author manuscript prints no copyright or license statement,
+recorded. The copy read was
+`barina_2020_convergence_verification.pdf`
+(205,829 bytes). The author manuscript prints no copyright or license statement,
 and no publisher page applies to it; the term is unstated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Historical result and reading status
 

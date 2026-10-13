@@ -8,14 +8,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T19:20:49Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Applegate–Lagarias (1995): Density bounds for the 3x+1 problem. II. Krasikov inequalities
 
 [[_index|..]]
-
-[[applegate_lagarias_1995_density_bounds_2/applegate_lagarias_1995_density_bounds_2.pdf|applegate_lagarias_1995_density_bounds_2.pdf]]: ...
 
 [[applegate_lagarias_1995_density_bounds_2/evidence/_index|evidence/]]: Retained source-statement records and their exact examined inputs.
 
@@ -31,14 +29,17 @@ II. Krasikov inequalities*, *Mathematics of Computation* **64**, no. 209
 (January 1995), 427–438. The existing bibliographic identifier is
 AMS S0025-5718-1995-1270613-2.
 
-[[applegate_lagarias_1995_density_bounds_2/applegate_lagarias_1995_density_bounds_2.pdf|The held journal PDF]]
+The journal PDF read
 is the canonical source. Its first page prints the journal identity, title,
 authors, and page range. The file has twelve pages, with printed p. 427 at
 PDF page 1 (zero-based index 0). The copy's URL and retrieval date were not
-recorded. Held as
-[applegate_lagarias_1995_density_bounds_2.pdf](applegate_lagarias_1995_density_bounds_2.pdf):
-1,050,578 bytes. Page 1 prints "©1995 American Mathematical Society"; no license
-is stated. No alternate edition or external erratum check is recorded.
+recorded. The copy read was
+`applegate_lagarias_1995_density_bounds_2.pdf`
+(1,050,578 bytes). Page 1 prints "©1995 American Mathematical Society"; no
+license is stated. No alternate edition or external erratum check is recorded.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Extracted historical table
 

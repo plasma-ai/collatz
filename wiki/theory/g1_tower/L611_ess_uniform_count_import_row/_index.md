@@ -9,9 +9,9 @@ desc: |
   Imported as published; no height or location bound. Map: none.
 tags: []
 sources:
-  - "J.-H. Evertse, H. P. Schlickewei, W. M. Schmidt, Linear equations in variables which lie in a multiplicative group, Annals of Mathematics 155 (2002), 807-836, Theorem 1.1; held on the library card evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group"
-  - "J.-H. Evertse, K. Gyory, On the numbers of solutions of weighted unit equations, Compositio Mathematica 66 (1988), 329-354, Theorem 1 for G^n with G a finitely generated subgroup of F^*; held on the library card evertse_gyory_1988_weighted_unit_equations"
-  - "J.-H. Evertse, Linear equations with unknowns from a multiplicative group whose solutions lie in a small number of subspaces, arXiv:math/0312235v1, p. 2; self-citation carrier held on the library card evertse_2004_multiplicative_group_subspaces"
+  - "J.-H. Evertse, H. P. Schlickewei, W. M. Schmidt, Linear equations in variables which lie in a multiplicative group, Annals of Mathematics 155 (2002), 807-836, Theorem 1.1; carded on the library card evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group"
+  - "J.-H. Evertse, K. Gyory, On the numbers of solutions of weighted unit equations, Compositio Mathematica 66 (1988), 329-354, Theorem 1 for G^n with G a finitely generated subgroup of F^*; carded on the library card evertse_gyory_1988_weighted_unit_equations"
+  - "J.-H. Evertse, Linear equations with unknowns from a multiplicative group whose solutions lie in a small number of subspaces, arXiv:math/0312235v1, p. 2; self-citation carrier carded on the library card evertse_2004_multiplicative_group_subspaces"
 id: L611
 statement: |
   THE ESS/E-G UNIFORM-COUNT IMPORT. Let `K` be an algebraically closed
@@ -62,12 +62,11 @@ and planted wrong-sign/rank controls.
 
 ## Primary transcription and seam audit
 
-The held PDF is
+The PDF is
 `library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf`,
-the authors' preprint of the Annals paper, paginated 1–33 and carrying
-no journal pagination, held with its provenance line on
-[[../library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|its library card]].
-On its page 2 (PDF page 2), Theorem 1.1 reads:
+the authors' preprint of the Annals paper, paginated 1–33 and carrying no
+journal pagination, carded with its provenance line on
+[[../library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|its library card]]. On its page 2 (PDF page 2), Theorem 1.1 reads:
 
 > “Suppose Γ has finite rank r. Then the number A(a₁,…,aₙ;Γ) of
 > non-degenerate solutions x∈Γ of equation (1.1) satisfies the estimate”
@@ -123,11 +122,11 @@ them from L580(b)'s bridge identity, rather than hidden in the import.
 
 ## Sources and provenance
 
-All three sources are held on their library cards, each with its
-provenance line:
+All three sources are carded in the library, each with its provenance line:
 [[../library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|Evertse–Schlickewei–Schmidt 2002]],
 [[../library/evertse_gyory_1988_weighted_unit_equations/_index|Evertse–Győry 1988]],
-and [[../library/evertse_2004_multiplicative_group_subspaces/_index|Evertse 2004]]
+and
+[[../library/evertse_2004_multiplicative_group_subspaces/_index|Evertse 2004]]
 (the self-citation carrier).  `evidence/main.py` does not read the PDFs.
 
 L591 is a discipline model only, not a mathematical dependency.  Its

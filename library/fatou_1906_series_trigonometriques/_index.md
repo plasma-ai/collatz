@@ -9,14 +9,12 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T15:23:06Z
-updated: 2026-10-07T19:30:14Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Fatou (1906): Séries trigonométriques et séries de Taylor
 
 [[_index|..]]
-
-[[fatou_1906_series_trigonometriques/fatou_1906_series_trigonometriques.pdf|fatou_1906_series_trigonometriques.pdf]]: ...
 
 [[fatou_1906_series_trigonometriques/integer_coefficients_lemma|integer_coefficients_lemma]]: Fatou's unnumbered argument of pages 369-370: a rational fraction A/B in
 lowest terms with integer coefficients that expands in a power series with
@@ -35,10 +33,10 @@ the
 [article page](https://projecteuclid.org/journals/acta-mathematica/volume-30/issue-none/S%C3%A9ries-trigonom%C3%A9triques-et-s%C3%A9ries-de-Taylor/10.1007/BF02418579.full)
 through its download link
 (`https://projecteuclid.org/journalArticle/Download?urlid=10.1007%2FBF02418579`).
-Held as
-[fatou_1906_series_trigonometriques.pdf](fatou_1906_series_trigonometriques.pdf):
-2,801,936 bytes. It has 66 pages, the printed pages 335–400 with no cover sheet
-(printed page n is PDF page n − 334). Page 335 carries the imprint "Acta
+The copy read was
+`fatou_1906_series_trigonometriques.pdf`
+(2,801,936 bytes). It has 66 pages, the printed pages 335–400 with no cover
+sheet (printed page n is PDF page n − 334). Page 335 carries the imprint "Acta
 mathematica. 30. Imprimé le 23 novembre 1906" and page 369 "Imprimé le 4
 décembre 1906". The OCR text layer is unreliable for formulas and accents, so
 the passage below was read on the page images. The pages carry no usage notice
@@ -46,6 +44,9 @@ and no license is inferred. The Crossref record carries no license field, and
 the publisher's page could not be read on 2026-10-02 (DOI 10.1007/BF02418579);
 the term is unstated. Springer's copy of the same DOI was not reachable by
 the fetch used here.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

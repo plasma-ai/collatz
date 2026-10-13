@@ -8,25 +8,26 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T19:35:21Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Misiurewicz–Rodrigues (2005): Real 3x+1
 
 [[_index|..]]
 
-[[misiurewicz_rodrigues_2005_real_3x1/misiurewicz_rodrigues_2005_real_3x1.pdf|misiurewicz_rodrigues_2005_real_3x1.pdf]]: ...
-
 ***
 
 ## Source
 
-[[misiurewicz_rodrigues_2005_real_3x1/misiurewicz_rodrigues_2005_real_3x1.pdf|misiurewicz_rodrigues_2005_real_3x1.pdf]] is the canonical source.
+misiurewicz_rodrigues_2005_real_3x1.pdf is the canonical source.
 
-The copy's URL and retrieval date were not recorded. Held as
-[misiurewicz_rodrigues_2005_real_3x1.pdf](misiurewicz_rodrigues_2005_real_3x1.pdf):
-185,061 bytes. Page 1 prints "©2004 American Mathematical Society" and "Reverts
-to public domain 28 years from publication"; no license is stated.
+The copy's URL and retrieval date were not recorded. The copy read was
+`misiurewicz_rodrigues_2005_real_3x1.pdf`
+(185,061 bytes). Page 1 prints "©2004 American Mathematical Society" and
+"Reverts to public domain 28 years from publication"; no license is stated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

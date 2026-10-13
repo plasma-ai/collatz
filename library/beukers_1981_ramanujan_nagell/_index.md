@@ -128,10 +128,10 @@ The corpus names the paper in one place and imports nothing from it.
 pair_rigidity_saturation route]], in the survey-level novelty pass that
 discharges its literature obligation for congruences 3^n ≡ −a (mod 2^k)
 with small a, records that its cross-d rigidity engine "is printed in three
-costumes": Bennett 2001 (display (3.5) and Lemma 4.1), held on
+costumes": Bennett 2001 (display (3.5) and Lemma 4.1), carded on
 [[bennett_2001_pillai_exponential_equations/_index|the Bennett card]];
 this paper's "Lemmas 4/6/8: the 2-adic gap principle and Padé determinant";
-and de Weger's CWI Tract 65, §3.9 and §3.11, held on
+and de Weger's CWI Tract 65, §3.9 and §3.11, carded on
 [[de_weger_1989_algorithms_diophantine_equations/_index|the de Weger
 card]] — while the route's own statement (two pure-form hits with free small
 cofactors at spacing s force a_d = 3^s a_e) is located in no print. The

@@ -8,25 +8,26 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Bernstein (1994): A non-iterative 2-adic statement of the 3N+1 conjecture
 
 [[_index|..]]
 
-[[bernstein_1994_noniterative_2adic/bernstein_1994_noniterative_2adic.pdf|bernstein_1994_noniterative_2adic.pdf]]: ...
-
 ***
 
 ## Source
 
-[[bernstein_1994_noniterative_2adic/bernstein_1994_noniterative_2adic.pdf|bernstein_1994_noniterative_2adic.pdf]] is the canonical source.
+bernstein_1994_noniterative_2adic.pdf is the canonical source.
 
-The copy's URL and retrieval date were not recorded. Held as
-[bernstein_1994_noniterative_2adic.pdf](bernstein_1994_noniterative_2adic.pdf):
-137,610 bytes. The file is the author's preprint, printing only a journal
+The copy's URL and retrieval date were not recorded. The copy read was
+`bernstein_1994_noniterative_2adic.pdf`
+(137,610 bytes). The file is the author's preprint, printing only a journal
 header line and no copyright or license statement; the term is unstated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -52,4 +53,18 @@ interface]], at the reading grade recorded below. See also the distinct
 [[bernstein_lagarias_1996_conjugacy_map/_index|Bernstein–Lagarias
 conjugacy paper]], which L219 credits.
 
-Read status: claims checked — the consumed statement is the defining expansion of Phi (display (2), page 1: Phi(z) = -sum_i 2^{a_i} 3^{-(i+1)} over the ones-positions a_i of z), with Corollary 1 (page 3: Phi(Q cap Z_2) subset Q cap Z_2) and Theorem 3 (page 2: a positive integer N in Phi((1/3)Z) has some iterate C^k(N) = 1, the converse of Theorem 2, so the conjecture is equivalent to the 3N+1 conjecture; the first step of its printed proof shows that for a positive integer N the 2-adic Q = Phi^{-1}(N) is not an integer, so the ones-positions of Q -- the parity word of N, Phi^{-1} being Lagarias's parity-vector map Q_infinity (page 2) -- form neither a finite nor a cofinite set), read against the held PDF on L527's phi_conjugacy_dictionary lead and machine-checked against the corpus's 2-adic seed nu(w) (sparse_bank_stratification evidence, PROBE 1: four seeds, 120 letters, zero mismatches), author-recorded; consumed by L601 (nu(w) is Phi(w) verbatim, so TIF* is a slice of the Periodicity Conjecture's open half) and read again at display (2) by L563's published_rebase_imports route; L27/L112 state the frame unattributed. Proofs not verified.
+Read status: claims checked — the consumed statement is the defining expansion
+of Phi (display (2), page 1: Phi(z) = -sum_i 2^{a_i} 3^{-(i+1)} over the
+ones-positions a_i of z), with Corollary 1 (page 3: Phi(Q cap Z_2) subset Q cap
+Z_2) and Theorem 3 (page 2: a positive integer N in Phi((1/3)Z) has some iterate
+C^k(N) = 1, the converse of Theorem 2, so the conjecture is equivalent to the
+3N+1 conjecture; the first step of its printed proof shows that for a positive
+integer N the 2-adic Q = Phi^{-1}(N) is not an integer, so the ones-positions of
+Q -- the parity word of N, Phi^{-1} being Lagarias's parity-vector map
+Q_infinity (page 2) -- form neither a finite nor a cofinite set), read against
+the PDF read on L527's phi_conjugacy_dictionary lead and machine-checked against
+the corpus's 2-adic seed nu(w) (sparse_bank_stratification evidence, PROBE 1:
+four seeds, 120 letters, zero mismatches), author-recorded; consumed by L601
+(nu(w) is Phi(w) verbatim, so TIF* is a slice of the Periodicity Conjecture's
+open half) and read again at display (2) by L563's published_rebase_imports
+route; L27/L112 state the frame unattributed. Proofs not verified.

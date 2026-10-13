@@ -25,7 +25,7 @@ updated: 2026-10-07T19:20:22Z
 
 No source file is held. The citation and access limitations are recorded below.
 The first author's MMath thesis, *Decision Algorithms for
-Ostrowski-Automatic Sequences* (Waterloo, 2020), is held and carded at
+Ostrowski-Automatic Sequences* (Waterloo, 2020), is carded at
 [[baranwal_2020_ostrowski_decision_algorithms_thesis/_index|Baranwal (2020, thesis)]],
 and Baranwal's slide deck of the same title at
 [[baranwal_2020_ostrowski_decision_algorithms_slides/_index|Baranwal (2020, slides)]];
@@ -48,7 +48,7 @@ layer); its hooks are the bundle's, prospective -- the same
 corner-word regularity and survivor-automaton growth-law doors the
 two held cards above link, with no page consuming any member.
 Baranwal's MMath thesis *Decision Algorithms for
-Ostrowski-Automatic Sequences* (Waterloo, 2020), held and carded at
+Ostrowski-Automatic Sequences* (Waterloo, 2020), carded at
 [[baranwal_2020_ostrowski_decision_algorithms_thesis/_index|Baranwal (2020, thesis)]],
 is the open surrogate: by its own account (page 2) parts of it reproduce
 text from a paper then to be submitted to Theoretical Computer Science, and

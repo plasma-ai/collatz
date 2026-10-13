@@ -7,14 +7,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Bell–Coons–Rowland (2013): The rational-transcendental dichotomy of Mahler functions
 
 [[_index|..]]
-
-[[bell_coons_rowland_2013_mahler_dichotomy/bell_coons_rowland_2013_mahler_dichotomy.pdf|bell_coons_rowland_2013_mahler_dichotomy.pdf]]: ...
 
 [[bell_coons_rowland_2013_mahler_dichotomy/theorem_1|theorem_1]]: The simultaneous differential and Mahler conditions imply rationality.
 
@@ -22,36 +20,40 @@ updated: 2026-10-07T13:04:15Z
 
 Jason P. Bell, Michael Coons, and Eric Rowland, *The rational-transcendental
 dichotomy of Mahler functions*, Journal of Integer Sequences **16** (2013),
-Article 13.2.10. [Journal article](https://cs.uwaterloo.ca/journals/JIS/VOL16/Bell/bell2.html).
+Article 13.2.10.
+[Journal article](https://cs.uwaterloo.ca/journals/JIS/VOL16/Bell/bell2.html).
 The readings below use the
-[published journal PDF](https://cs.uwaterloo.ca/journals/JIS/VOL16/Bell/bell2.pdf),
-11 pages, whose printed page numbers are its PDF page numbers. A DOI is not
-asserted. No explicit redistribution license was established. Held as
-[bell_coons_rowland_2013_mahler_dichotomy.pdf](bell_coons_rowland_2013_mahler_dichotomy.pdf):
-162,623 bytes. The journal file prints no notice; the journal's home page states
-"Authors retain the copyright of their submitted papers." and grants no reuse
-(https://cs.uwaterloo.ca/journals/JIS/, read 2026-10-02). The
+[published journal PDF](https://cs.uwaterloo.ca/journals/JIS/VOL16/Bell/bell2.pdf), 11 pages, whose printed page numbers are its PDF page numbers. A DOI is not
+asserted. No explicit redistribution license was established. The copy read was
+`bell_coons_rowland_2013_mahler_dichotomy.pdf`
+(162,623 bytes). The journal file prints no notice; the journal's home page
+states "Authors retain the copyright of their submitted papers." and grants no
+reuse (https://cs.uwaterloo.ca/journals/JIS/, read 2026-10-02). The
 [arXiv:1210.2070v2](https://arxiv.org/abs/1210.2070v2) file (10 pages,
 16 October 2012) and the [author-hosted
 preprint](https://ericrowland.github.io/papers/The_rational--transcendental_dichotomy_of_Mahler_functions.pdf)
 (10 pages, paginated differently from the journal) are earlier forms of the same
 paper; neither is held.
 
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
+
 Read status: **claims checked** for the k-Mahler definition (equation (2)),
-D-finiteness and Theorem 1 on p. 3 of the held journal print, and for
+D-finiteness and Theorem 1 on p. 3 of the journal print read, and for
 Corollary 8 (p. 8): a k-Mahler formal power series over C that is
 algebraic is rational, with the definition (p. 3) allowing polynomial
 coefficients a_0, ..., a_d subject only to a_0 a_d nonzero; the sentence
 introducing it attributes the result to Nishioka, LNM 1631, Theorem 5.1.7.
 Proofs not verified. This corollary is the rational/transcendental bridge
-consumed by [[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]'s
-prior-art note.
-The [[bell_coons_rowland_2013_mahler_dichotomy/theorem_1|Theorem 1 page]]
-records the D-finite rationality statement, attributed by the paper to Bézivin.
-The natural-boundary theorem is contextual reading, not a separately extracted
+consumed by
+[[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]'s
+prior-art note. The
+[[bell_coons_rowland_2013_mahler_dichotomy/theorem_1|Theorem 1 page]] records
+the D-finite rationality statement, attributed by the paper to Bézivin. The
+natural-boundary theorem is contextual reading, not a separately extracted
 analytic theorem. Nishioka's Theorem 5.1.7 is carded unread at
-[[nishioka_1996_lnm1631/theorem_5_1_7|Theorem 5.1.7]]; its statement
-is recorded there only through this card and Adamczewski–Bell–Smertnig's.
+[[nishioka_1996_lnm1631/theorem_5_1_7|Theorem 5.1.7]]; its statement is recorded
+there only through this card and Adamczewski–Bell–Smertnig's.
 
 The practical mechanism is to reduce a function-transcendence question to a
 rationality question inside the Mahler class. Algebraic power series are

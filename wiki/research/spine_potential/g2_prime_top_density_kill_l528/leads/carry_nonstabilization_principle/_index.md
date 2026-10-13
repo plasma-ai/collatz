@@ -512,8 +512,7 @@ the height budget is `log_2 S < (14 − log_2 243)·d = 6.0752…·d`, so height
 may grow like `2^{cd}` for any `c < 6.0752` and the instance still closes.
 
 **Prior art (the criterion's shape, recorded).** The criterion is a
-published shape, not a new one: Theorem 3.1's proof in the held
-Bugeaud–Yao manuscript
+published shape, not a new one: Theorem 3.1's proof in the Bugeaud–Yao manuscript
 ([[../library/bugeaud_yao_2017_padic_irrationality_exponents/_index|bugeaud_yao_2017_padic_irrationality_exponents]]) runs
 the same mechanism end to end — a Padé remainder whose p-adic value is
 computed exactly by leading-term domination under a nonvanishing
@@ -577,8 +576,7 @@ of a published object: with `u` the regular-paperfolding 0/1 code of
 following Bugeaud–Yao Theorem 3.1 "gives transcendence at `rp^w/s`, covering
 `(p,w,r,s) = (2,7,1,243)`" (recorded there for the Thue–Morse value at this
 same argument), and the pincer route records that "the same Remark applies"
-to the paperfolding member. That read has been performed against the held
-manuscript
+to the paperfolding member. That read has been performed against the manuscript
 ([[../library/bugeaud_yao_2017_padic_irrationality_exponents/_index|bugeaud_yao_2017_padic_irrationality_exponents]]), clause by
 clause, and **the Remark's hypotheses admit the instance**: `r = 1` and
 `s = 243` are coprime with `r ≠ 0`, `s > 0`, and `2 ∤ rs`; `G_{0,2}` has

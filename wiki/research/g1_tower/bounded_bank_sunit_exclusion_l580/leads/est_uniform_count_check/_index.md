@@ -11,8 +11,8 @@ desc: |
   primaries carded. Tier 0; facts only.
 tags: []
 sources:
-  - "P. Erdos, C. L. Stewart, R. Tijdeman, Some diophantine equations with many solutions, Compositio Math. 66 (1988), 37-56; fetched; held on the library card erdos_stewart_tijdeman_1988_many_solutions"
-  - "J.-H. Evertse, K. Gyory, C. L. Stewart, R. Tijdeman, On S-unit equations in two unknowns, Invent. Math. 92 (1988), 461-477; fetched via GDZ; held on the library card evertse_gyory_stewart_tijdeman_1988_s_unit_equations"
+  - "P. Erdos, C. L. Stewart, R. Tijdeman, Some diophantine equations with many solutions, Compositio Math. 66 (1988), 37-56; fetched; carded on the library card erdos_stewart_tijdeman_1988_many_solutions"
+  - "J.-H. Evertse, K. Gyory, C. L. Stewart, R. Tijdeman, On S-unit equations in two unknowns, Invent. Math. 92 (1988), 461-477; fetched via GDZ; carded on the library card evertse_gyory_stewart_tijdeman_1988_s_unit_equations"
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T00:39:57Z

@@ -55,8 +55,7 @@ Theorem or Theorem 1.5.3"; (ii) combines (i) with local boundedness on
 ## Proof and use
 
 **Read status: claims checked; proof not verified.** The theorem and its
-one-paragraph proof were read on the page image of page 25 of the held
-publisher preview (paperback edition, digital printing 2001). Theorem
+one-paragraph proof were read on the page image of page 25 of the publisher preview (paperback edition, digital printing 2001). Theorem
 1.5.3 and the Representation Theorem (§ 1.3) on which (i) rests were
 not read; nothing is verified here.
 

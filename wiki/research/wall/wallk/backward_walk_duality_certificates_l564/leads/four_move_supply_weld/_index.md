@@ -44,12 +44,12 @@ Wirsching (1996) card]]) —
 and Applegate-Lagarias, "Density bounds for the 3x+1 problem. I. Tree-search
 method" and "II. Krasikov inequalities", Math. Comp. 64 (1995) 411-426 and
 427-438,
-[[../library/applegate_lagarias_1995_density_bounds_1/applegate_lagarias_1995_density_bounds_1.pdf|part I
-on the shelf]] and
-[[../library/applegate_lagarias_1995_density_bounds_2/applegate_lagarias_1995_density_bounds_2.pdf|part
-II on the shelf]], with Lagarias's annotated bibliographies
-([[../library/lagarias_2003_annotated_bibliography_1/lagarias_2003_annotated_bibliography_1.pdf|arXiv:math/0309224]],
-[[../library/lagarias_2006_annotated_bibliography_2/lagarias_2006_annotated_bibliography_2.pdf|arXiv:math/0608208]])
+part I
+on the shelf and
+part
+II on the shelf, with Lagarias's annotated bibliographies
+(arXiv:math/0309224,
+arXiv:math/0608208)
 beside them.
 [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_prior_art_docket/_index|The
 prior-art docket beside this lead]] records the theorem-level verdicts across

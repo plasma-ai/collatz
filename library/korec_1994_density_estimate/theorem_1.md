@@ -16,9 +16,9 @@ updated: 2026-10-05T06:03:24Z
 Ivan Korec, *A density estimate for the 3x+1 problem*, *Mathematica Slovaca*
 **44** (1994), no. 1, 85–89. The statement is **Theorem 1**, with its set
 displayed as **(2)**, on journal page 85 of the
-[[korec_1994_density_estimate/korec_1994_density_estimate.pdf|held DML-CZ copy]]:
+DML-CZ copy:
 PDF page 2, zero-based index 1. The
-[[korec_1994_density_estimate/_index|source digest records the held version and reading coverage]].
+[[korec_1994_density_estimate/_index|source digest records the version read and reading coverage]].
 
 ## Source definitions
 
@@ -121,5 +121,5 @@ cited works have not been checked as part of this extraction.
 The **Proof of Theorem 1** starts on journal page 87 and ends on page 88,
 before Example 1 (PDF pages 4–5, indices 3–4). Only this proof location was
 inspected; the argument was not audited. The examples and other results on
-pages 86–89 are not covered by the claims-checked status. Only the held DML-CZ
-version is covered; no alternative edition or erratum was consulted.
+pages 86–89 are not covered by the claims-checked status. Only the DML-CZ
+version read is covered; no alternative edition or erratum was consulted.

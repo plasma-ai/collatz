@@ -8,13 +8,13 @@ desc: |
   window 1 + log|q|_p / log H(q) < (2D + 1 - sqrt(1 + 4D^2))/(2D), with
   exponent theta = 1 + (2D - 1 + sqrt(1 + 4D^2))/(2 - gamma(2D + 1 +
   sqrt(1 + 4D^2))); Theorem 1 read clause by clause on page 226 of the
-  held publisher's PDF and found to agree with the consumers' records;
+  publisher's PDF and found to agree with the consumers' records;
   proof unread.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-09T18:08:31Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Väänänen–Wallisser (1991): a p-adic linear independence measure
@@ -22,14 +22,12 @@ updated: 2026-10-05T06:03:24Z
 [[_index|..]]
 
 [[vaananen_wallisser_1991_jnt/theorem_1|theorem_1]]: Theorem 1 as the corpus records it (read clause by clause on page 226
-of the held print; both records agree; proof unread): for rational q with
+of the print read; both records agree; proof unread): for rational q with
 |q|_p < 1 and points gamma_1, ..., gamma_D in Q* with no ratio a power
 of q, a linear independence measure over Q for f(gamma_1), ...,
 f(gamma_D) under 1 + log|q|_p / log H(q) < (2D + 1 - sqrt(1 + 4D^2))/(2D);
 at D = 1 the ramp lead transcribes |H_0 + H_1 f(gamma_1)|_p >
 C H^{-theta-eps} with theta = 1 + (1 + sqrt 5)/(2 - gamma(3 + sqrt 5)).
-
-[[vaananen_wallisser_1991_jnt/vaananen_wallisser_1991_jnt.pdf|vaananen_wallisser_1991_jnt.pdf]]: ...
 
 ***
 
@@ -45,7 +43,7 @@ Distinct from the 1989 Manuscripta paper carded at
 [[vaananen_wallisser_1989_tschakaloff_independence/_index|vaananen_wallisser_1989_tschakaloff_independence]];
 the two share the threshold family Γ(D, 0) and are never merged.
 
-The publisher's PDF is held: fetched from
+The copy read is the publisher's PDF, fetched from
 `https://www.sciencedirect.com/science/article/pii/0022314X9190045D/pdf`
 (the article's open-archive PDF link on ScienceDirect, whose per-request
 query string is not recorded). It has 12 PDF pages
@@ -61,11 +59,14 @@ naming the first author's Alexander von Humboldt fellowship, and
 any form reserved.", with no license notice. The publisher's metadata
 lists the article in Elsevier's open archive, and Crossref records an
 Elsevier open-access user-license URL for the version of record; both are
-metadata, not a verified license. Held as
-[vaananen_wallisser_1991_jnt.pdf](vaananen_wallisser_1991_jnt.pdf):
-451,212 bytes. The ramp lead records having read a twelve-page copy it
+metadata, not a verified license. The copy read was
+`vaananen_wallisser_1991_jnt.pdf`
+(451,212 bytes). The ramp lead records having read a twelve-page copy it
 calls Internet-Archive-preserved; whether that copy is this file was not
 checked (the lead records no hash).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -184,7 +185,7 @@ factor of the print's Ω_{l,λ} (page 229) when γ_1 has denominator
 3^{d_0}; and Γ(2) = (5 − √17)/4 is the print's Γ(D) at D = 2. Those not
 checked here, being proof-level: that the proof is effective and that
 the γ_1-dependence of the constant enters polynomially. The lead records
-having primary-read a twelve-page copy; the held file has twelve PDF
+having primary-read a twelve-page copy; the file read has twelve PDF
 pages, and whether it is that copy was not checked.
 
 The corpus consumes the theorem on research pages only, at the ramp

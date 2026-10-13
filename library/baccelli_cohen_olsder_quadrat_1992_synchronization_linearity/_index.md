@@ -13,14 +13,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:54:16Z
-updated: 2026-10-07T05:43:05Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Baccelli–Cohen–Olsder–Quadrat (1992): the max-plus cyclicity theorem
 
 [[_index|..]]
-
-[[baccelli_cohen_olsder_quadrat_1992_synchronization_linearity/baccelli_cohen_olsder_quadrat_1992_synchronization_linearity.pdf|baccelli_cohen_olsder_quadrat_1992_synchronization_linearity.pdf]]: ...
 
 [[baccelli_cohen_olsder_quadrat_1992_synchronization_linearity/theorem_3_112|theorem_3_112]]: Theorem 3.112 (web edition, page 150): every matrix over
 (R ∪ {−∞}, max, +) with maximum cycle mean e = 0 is asymptotically
@@ -42,10 +40,9 @@ the authors host a free electronic edition; the inspected copy is that
 file
 (`https://www.rocq.inria.fr/metalau/cohen/documents/BCOQ-book.pdf`,
 linked from Guy Cohen's page
-`https://www.rocq.inria.fr/metalau/cohen/SED/SED1-book.html`). Held
-as
-[baccelli_cohen_olsder_quadrat_1992_synchronization_linearity.pdf](baccelli_cohen_olsder_quadrat_1992_synchronization_linearity.pdf):
-4,344,993 bytes. It has 501 PDF pages, PDF creation date 6 February 2002,
+`https://www.rocq.inria.fr/metalau/cohen/SED/SED1-book.html`). The copy read was
+`baccelli_cohen_olsder_quadrat_1992_synchronization_linearity.pdf`
+(4,344,993 bytes). It has 501 PDF pages, PDF creation date 6 February 2002,
 opening with a "Preface to the Web Edition". Its copyright statement reads,
 verbatim: "One may freely use and print this document for one's own purpose or
 even distribute it freely, but not commercially, provided it is distributed in
@@ -59,6 +56,9 @@ numbering of equations, theorems, remarks, etc."; so the theorem numbers below
 hold for the 1992 print, the page numbers are the web edition's (printed page n
 is PDF page n + 16), and the print was not inspected. The statements were read
 on the page images.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

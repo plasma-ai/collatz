@@ -9,25 +9,26 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T22:28:38Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Bennett (2001): On Some Exponential Equations of S. S. Pillai
 
 [[_index|..]]
 
-[[bennett_2001_pillai_exponential_equations/bennett_2001_pillai_exponential_equations.pdf|bennett_2001_pillai_exponential_equations.pdf]]: ...
-
 ***
 
 ## Source
 
-[[bennett_2001_pillai_exponential_equations/bennett_2001_pillai_exponential_equations.pdf|bennett_2001_pillai_exponential_equations.pdf]] is the canonical source.
+bennett_2001_pillai_exponential_equations.pdf is the canonical source.
 
-The copy's URL and retrieval date were not recorded. Held as
-[bennett_2001_pillai_exponential_equations.pdf](bennett_2001_pillai_exponential_equations.pdf):
-215,727 bytes. Page 1 prints "©Canadian Mathematical Society 2001."; no license
-is stated.
+The copy's URL and retrieval date were not recorded. The copy read was
+`bennett_2001_pillai_exponential_equations.pdf`
+(215,727 bytes). Page 1 prints "©Canadian Mathematical Society 2001."; no
+license is stated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -56,4 +57,28 @@ conductor ladder D = |2^A - 3^K|, whose rungs are values of the Pillai
 expression at (a, b) = (2, 3); this paper counts the solutions of
 2^x - 3^y = c for fixed c and bounds no gap]].
 
-Read status: claims checked — the statement the corpus's hooks rest on, Theorem 1.1 (with 1.3): a^x - b^y = c has at most two solutions in positive integers for fixed a, b >= 2 and nonzero c, essentially sharp in the print's words (the eleven known two-solution equations listed as (1.2), page 898), with the explicit-Pillai uniqueness clause of Theorem 1.3 (page 899): for positive a, b, c with a, b >= 2, at most one solution when c >= b^{2a^2 log a}, or when a is prime and c >= b^a — read on the page images of the held print, printed pages 898-899 (file pages 2-3); L579's pillai_source_pass lead transcribed the same two theorems from an author PDF, its pages 1-6 (a tier-0 report of facts, every transcription sourced). No proof path consumes it: L427's bounded_type_hop_ceiling route cites the at-most-two ceiling only as a consistency check on its in-vivo type census (max two distinct occurrences), L591's import row and L428's route name it as "the sharper Pillai-equation cross-check, not an input to (I.8)", L393's wave_minima_sunit_count lead records that it supplies no theorem for a correlated chain, and the corpus's dagger thresholds are self-derived from L376/L328. L527's pair_rigidity_saturation route also names two proof-internal displays as one printed form of its two-instance modulus-forcing engine, and consumes neither as an input: display (3.5) (page 904: for consecutive solutions (x_i, y_i), (x_{i+1}, y_{i+1}) of (1.1), a^{x_{i+1} - x_i} == 1 (mod b^{y_i}) and b^{y_{i+1} - y_i} == 1 (mod a^{x_i})) and Lemma 4.1 (page 906, cited by the print to Ribenboim: for relatively prime a, b >= 2 and positive integers N, M >= 2 with M >= m(a, b) and b^N == 1 (mod a^M), N is divisible by n(a, b)a^{M - m(a, b)}, where b^{n(a, b)} = 1 + l a^{m(a, b)} with gcd(l, a) = 1, m(a, b) >= 2 and n(a, b) minimal), both read on the page images, file pages 8 and 10. Proof not verified.
+Read status: claims checked — the statement the corpus's hooks rest on, Theorem
+1.1 (with 1.3): a^x - b^y = c has at most two solutions in positive integers for
+fixed a, b >= 2 and nonzero c, essentially sharp in the print's words (the
+eleven known two-solution equations listed as (1.2), page 898), with the
+explicit-Pillai uniqueness clause of Theorem 1.3 (page 899): for positive a, b,
+c with a, b >= 2, at most one solution when c >= b^{2a^2 log a}, or when a is
+prime and c >= b^a — read on the page images of the print read, printed pages
+898-899 (file pages 2-3); L579's pillai_source_pass lead transcribed the same
+two theorems from an author PDF, its pages 1-6 (a tier-0 report of facts, every
+transcription sourced). No proof path consumes it: L427's
+bounded_type_hop_ceiling route cites the at-most-two ceiling only as a
+consistency check on its in-vivo type census (max two distinct occurrences),
+L591's import row and L428's route name it as "the sharper Pillai-equation
+cross-check, not an input to (I.8)", L393's wave_minima_sunit_count lead records
+that it supplies no theorem for a correlated chain, and the corpus's dagger
+thresholds are self-derived from L376/L328. L527's pair_rigidity_saturation
+route also names two proof-internal displays as one printed form of its
+two-instance modulus-forcing engine, and consumes neither as an input: display
+(3.5) (page 904: for consecutive solutions (x_i, y_i), (x_{i+1}, y_{i+1}) of
+(1.1), a^{x_{i+1} - x_i} == 1 (mod b^{y_i}) and b^{y_{i+1} - y_i} == 1 (mod
+a^{x_i})) and Lemma 4.1 (page 906, cited by the print to Ribenboim: for
+relatively prime a, b >= 2 and positive integers N, M >= 2 with M >= m(a, b) and
+b^N == 1 (mod a^M), N is divisible by n(a, b)a^{M - m(a, b)}, where b^{n(a, b)}
+= 1 + l a^{m(a, b)} with gcd(l, a) = 1, m(a, b) >= 2 and n(a, b) minimal), both
+read on the page images, file pages 8 and 10. Proof not verified.

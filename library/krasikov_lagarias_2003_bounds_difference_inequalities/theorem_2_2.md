@@ -2,7 +2,7 @@
 name: krasikov_lagarias_2003_bounds_difference_inequalities/theorem_2_2
 title: 'Theorem 2.2: exponential bounds from a feasible linear program'
 desc: |
-  Theorem 2.2 of the held 2002 preprint: a feasible LNT_k(lambda)
+  Theorem 2.2 of the 2002 preprint read: a feasible LNT_k(lambda)
   solution gives a normalized exponential bound for phi_k^m on the
   paper's m = 2 mod 3 classes. Printed definition and LP index
   conflicts remain explicit; proofs and numerical feasibility are unverified.
@@ -21,9 +21,9 @@ updated: 2026-10-07T19:32:55Z
 
 ## Statement and location
 
-Theorem 2.2 is on **printed page 5, PDF file page 5** of the held
-arXiv:math/0205002v1 preprint. Its definitions are on
-printed/file pages 3–5. The journal edition has not been compared.
+Theorem 2.2 is on **printed page 5, PDF file page 5** of the
+arXiv:math/0205002v1 preprint. Its definitions are on printed/file pages 3–5.
+The journal edition has not been compared.
 
 The system is introduced for integers `k >= 2`. The paper's notation is
 
@@ -47,7 +47,7 @@ feasibility for the chosen parameter and principal variables. The
 contextual `k >= 2` restriction comes from the system's introduction,
 not a separate quantifier printed in the theorem sentence.
 
-**Textual limitation.** The held preprint has conflicting indices in the
+**Textual limitation.** The preprint read has conflicting indices in the
 phi definition and LP constraints. The conditional theorem above names
 the source's program; this page does not certify a silently corrected
 program. The literal discrepancies and the local contextual reading are

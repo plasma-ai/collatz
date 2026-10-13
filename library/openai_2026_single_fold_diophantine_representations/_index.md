@@ -155,5 +155,5 @@ on Kourovka 21.74 (whether it is decidable if a given element of Kohl's group
 CT(Z) has only finite cycles, or no finite cycles), names this paper as at most
 a method source, a
 promise-unique undecidable set for a construction its route as drafted does
-not need; nothing is consumed and no reduction is claimed. The shelf's held problem-side fence is
+not need; nothing is consumed and no reduction is claimed. The shelf's problem-side fence is
 [[kurtz_simon_2007_generalized_collatz_undecidability/_index|Kurtz–Simon (2007)]].

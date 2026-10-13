@@ -55,7 +55,7 @@ The reviewed bytes are those of the following paths as they stood on
 - `collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index.md`,
   inclusive lines 590–598;
 - the primary, the
-  [held PDF](../../../wang_xu_2006_padic_transcendence_measures_mahler.pdf) on
+  held PDF on
   the [source card](../../../_index.md), of which only PDF pages 1–3 were read.
 
 The reviewer also read holding-policy lines 970–1013 of

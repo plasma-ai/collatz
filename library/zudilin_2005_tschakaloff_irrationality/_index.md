@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:29:19Z
-updated: 2026-10-07T20:08:07Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Zudilin (2005): elementary irrationality of Tschakaloff series
@@ -26,8 +26,6 @@ makes I~_n = B_n T_q(z) - A_n with A_n, B_n integers.
 |q| > 1 and gamma = log|q_2|/log|q_1| < gamma_0 = (3 - sqrt 5)/2, T_q(z)
 is irrational and |T_q(z) - a/b| > |b|^{-1 - (sqrt 5 - 1)/(2(gamma_0 -
 gamma)) - eps} for |b| >= b_0(eps).
-
-[[zudilin_2005_tschakaloff_irrationality/zudilin_2005_tschakaloff_irrationality.pdf|zudilin_2005_tschakaloff_irrationality.pdf]]: ...
 
 ***
 
@@ -45,14 +43,17 @@ journal reference Fundam. Prikl. Mat. **11** (2005), no. 6, 59–64
 the Russian pages rest on the arXiv metadata alone). Inspected copy:
 the arXiv PDF (`https://arxiv.org/pdf/math/0506086`, stamp
 "arXiv:math/0506086v1 [math.NT] 5 Jun 2005"); page numbers below refer to
-it. Neither journal version was inspected. Held as
-[zudilin_2005_tschakaloff_irrationality.pdf](zudilin_2005_tschakaloff_irrationality.pdf):
-108,847 bytes. The arXiv abstract page reads "assumed 1991-2003 license"
+it. Neither journal version was inspected. The copy read was
+`zudilin_2005_tschakaloff_irrationality.pdf`
+(108,847 bytes). The arXiv abstract page reads "assumed 1991-2003 license"
 (https://arxiv.org/abs/math/0506086v1, read 2026-10-02): arXiv's assumed
 license, every other right reserved. No redistribution license is
-verified; the ramp lead keeps the arXiv TeX source as its own evidence
-asset (`evidence/assets/literature/zudilin_math0506086.tex`), a different
-file from the PDF held here.
+verified; the ramp lead read the arXiv TeX source as its own evidence input
+(`evidence/assets/literature/zudilin_math0506086.tex`), a different file from
+the PDF read here, and not held either.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -60,7 +61,7 @@ The Tschakaloff series is T_q(z) = Σ_{n≥0} z^n q^{−n(n−1)/2} (1),
 entire for |q| > 1; Tschakaloff (1919), the introduction says (page 1),
 proved irrationality and linear independence of its values at non-zero
 rational z, q under conditions on q, generalizing Szász's method for
-Θ_q(z) = Σ z^n q^{−n²} = T_{q²}(z/q); the held 1919 print proves
+Θ_q(z) = Σ z^n q^{−n²} = T_{q²}(z/q); the 1919 print read proves
 irrationality alone (Satz I and Satz II, page 63), as the
 [[tschakaloff_1919_arithmetic_properties_theta_series/_index|Tschakaloff (1919) card]]
 records. The note gives an elementary proof of Tschakaloff's theorem and

@@ -24,7 +24,7 @@ updated: 2026-10-05T06:03:24Z
 
 Not read in the source. Theorem 5.1.7 sits in chapter 5, "Regular
 sequences and Mahler functions" (pages 150–175 by Springer's chapter
-record), beyond the two held preview pages 150–151. What the corpus
+record), beyond the two preview pages 150–151. What the corpus
 knows of it comes from two carriers, each read on its own card:
 
 - [[bell_coons_rowland_2013_mahler_dichotomy/_index|Bell, Coons
@@ -49,7 +49,7 @@ unverified here.
 ## Proof and use
 
 **Read status: unread.** Neither the statement nor the proof of Theorem
-5.1.7 was read; the held preview (identified on the source digest) ends at page
+5.1.7 was read; the preview (identified on the source digest) ends at page
 151 with Theorem 5.1.1. The carriers' own proofs are not verified on their cards
 either.
 

@@ -11,7 +11,7 @@ license:
   vaananen_wallisser_1989_tschakaloff_independence.pdf: reserved
   vaananen_wallisser_1989_tschakaloff_independence_preview.pdf: reserved
 created: 2026-09-09T15:29:19Z
-updated: 2026-10-07T19:44:52Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Väänänen–Wallisser (1989): Skolem's theorem for theta series
@@ -24,12 +24,8 @@ independence measure |L|_p > Lambda H^(-delta(p)-theta-epsilon) for
 integer linear forms L in f(0) and the derivatives f^(tau)(alpha_j),
 tau <= sigma, under the window
 gamma = delta(p) + log|s|_p / log h < Gamma(l, sigma). Hypotheses
-read on page 200 and the conclusion on page 201 of the held scan,
+read on page 200 and the conclusion on page 201 of the scan read,
 clause by clause; proof not read.
-
-[[vaananen_wallisser_1989_tschakaloff_independence/vaananen_wallisser_1989_tschakaloff_independence.pdf|vaananen_wallisser_1989_tschakaloff_independence.pdf]]: ...
-
-[[vaananen_wallisser_1989_tschakaloff_independence/vaananen_wallisser_1989_tschakaloff_independence_preview.pdf|vaananen_wallisser_1989_tschakaloff_independence_preview.pdf]]: ...
 
 ***
 
@@ -44,7 +40,7 @@ issue dated June 1989). The running head reads "manuscripta math. 65,
 work was done while the first author held an Alexander von Humboldt
 fellowship.
 
-Two files are held. The full article is held as the Göttingen
+Two files were read. The full article was read as the Göttingen
 digitization centre's scan of the volume,
 `https://gdz.sub.uni-goettingen.de/download/pdf/PPN365956996_0065/LOG_0016.pdf`
 (the DigiZeitschriften record `365956996_0065|log16` names the same
@@ -54,9 +50,9 @@ educational, research and private purposes, publication
 and reproduction reserved to the library's written permission) and pages
 2–15 carry the printed pages 199–212, one per PDF page, as page images
 with no text layer; page 212 prints "(Eingegangen am 24.April [sic] 1989)".
-Held as
-[vaananen_wallisser_1989_tschakaloff_independence.pdf](vaananen_wallisser_1989_tschakaloff_independence.pdf):
-922,554 bytes. The
+The copy read was
+`vaananen_wallisser_1989_tschakaloff_independence.pdf`
+(922,554 bytes). The
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|ramp lead]]
 and its
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/_index|verification]]
@@ -65,11 +61,14 @@ other record pins it. Springer's free first-page preview
 (`https://page-one.springer.com/pdf/preview/10.1007/BF01168299`) carries
 article pages 199–200 as page images with an OCR layer that garbles the
 mathematics; the reading of pages 199–200 below is from its images, and
-the reading of page 201 from the full scan's page image. Held as
-[vaananen_wallisser_1989_tschakaloff_independence_preview.pdf](vaananen_wallisser_1989_tschakaloff_independence_preview.pdf):
-94,149 bytes. Its page 199 prints the "© Springer-Verlag 1989" line quoted
+the reading of page 201 from the full scan's page image. The copy read was
+`vaananen_wallisser_1989_tschakaloff_independence_preview.pdf`
+(94,149 bytes). Its page 199 prints the "© Springer-Verlag 1989" line quoted
 above; no license is stated. Springer's own article PDF is subscription content
 and is not held.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -98,7 +97,7 @@ or p = ∞; and condition (2),
        = (2l(σ + 1) + 1 − √(1 + 4l²(σ + 1)²)) / (2l(σ + 1)).
 
 Its conclusion and the definition of δ(p) follow on page 201 (PDF page
-4 of the held scan), read there clause by clause on the page image
+4 of the scan read), read there clause by clause on the page image
 against the consumers' record and transcribed on
 [[vaananen_wallisser_1989_tschakaloff_independence/satz|the SATZ page]]:
 δ(∞) = 0 and δ(p) = 1 for p prime; for the linear form (3)
@@ -160,7 +159,7 @@ checked against the print.
 images: its hypothesis clauses through condition (2) on page 200, and
 the definition of δ(p), the linear form (3), the constant Λ, the
 exponent θ, the height H and the measure |L|_p > Λ H^{−δ(p)−θ−ε} on
-page 201 (PDF page 4 of the held scan), each clause compared with the
+page 201 (PDF page 4 of the scan read), each clause compared with the
 consumers' record on
 [[vaananen_wallisser_1989_tschakaloff_independence/satz|the SATZ page]];
 the title, abstract, display (1), the functional equation and Skolem's

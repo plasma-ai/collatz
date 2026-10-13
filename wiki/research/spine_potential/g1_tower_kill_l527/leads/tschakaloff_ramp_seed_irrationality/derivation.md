@@ -48,10 +48,11 @@ It is not a proof of L527: arbitrary DIV\(*\)-and-H1 words need not have an
 eventually arithmetic-progression run schedule.
 
 The only imported construction is the polynomial/integer-form algebra in
-Zudilin's equations (3)--(10), whose arXiv source is preserved verbatim as
-`evidence/assets/literature/zudilin_math0506086.tex`. The source proves an Archimedean
-theorem. The 2-adic height comparison below is a transposition, not a theorem
-claimed from that paper.
+Zudilin's equations (3)--(10), whose arXiv source was read verbatim as
+`evidence/assets/literature/zudilin_math0506086.tex`; that file is not held,
+since no license on record permits its redistribution. The source proves an
+Archimedean theorem. The 2-adic height comparison below is a transposition, not
+a theorem claimed from that paper.
 
 ## 1. Collapse from two values to one
 

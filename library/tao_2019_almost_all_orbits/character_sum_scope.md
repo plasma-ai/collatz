@@ -14,7 +14,7 @@ updated: 2026-10-05T06:03:24Z
 
 ***
 
-This map concerns the held arXiv:1909.03562v7 of Terence Tao's *Almost all
+This map concerns the arXiv:1909.03562v7 of Terence Tao's *Almost all
 orbits of the Collatz map attain almost bounded values*,.
 The [source card](_index.md) records its bytes and the selected twelve
 statement-and-definition pages, printed/file pages 1–6 and 9–14. The

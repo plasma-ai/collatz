@@ -605,12 +605,11 @@ census of record.**
   page 49, in the letter `Q`, not from an AMV remark; the held AMV
   print has no Remark 3). Primary trails standing (VW 1991, SV 2007 and
   Rochev's Izvestiya paper held and claims checked on their cards,
-  no proof verified; AK I/II and KSV 2006 unobtained): AK I/II, VW 1991
-  full text (held on its card, claims checked there for Theorem 1,
-  proof unread), KSV 2006, SV 2007 (held on
-  [[../library/sankilampi_vaananen_2007_heine_series_algebraic_points/_index|its card]],
-  claims checked there for Theorem 1, proof unread), Rochev's
-  Izvestiya paper (held on
+  no proof verified; AK I/II and KSV 2006 unobtained): AK I/II, VW 1991 full
+  text (carded, claims checked there for Theorem 1, proof unread), KSV 2006, SV
+  2007 (carded on
+  [[../library/sankilampi_vaananen_2007_heine_series_algebraic_points/_index|its card]], claims checked there for Theorem 1, proof unread), Rochev's
+  Izvestiya paper (carded on
   [[../library/rochev_2011_q_series_linear_independence/_index|its card]],
   claims checked there for Theorem 1.1, proof not verified).
 - **The school's own frontier marks the corridor regime conjectural.**
@@ -698,14 +697,13 @@ print: `Γ(2) = (5−√17)/4 = 0.2192 < γ` — no `D ≥ 2` form at this pair.
 
 The paper is carded at
 [[../library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]],
-claims checked there: the publisher's open-archive PDF is held and
-Theorem 1 was read clause by clause on its page 226 against this lead's
-`D = 1` transcription above and the zbMATH review's general-`D` window
-on its [[../library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]]
-page, and the transcription agrees with the print, so the constants
-above rest on the checked transcription; the card locates the
-per-`γ_1` constants, Hilfssatz 4 and the Ω-denominator on pages 226 and
-229, and
+claims checked there: Theorem 1 was read clause by clause on its page 226
+against this lead's `D = 1` transcription above and the zbMATH review's
+general-`D` window on its
+[[../library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]] page, and the
+transcription agrees with the print, so the constants above rest on the checked
+transcription; the card locates the per-`γ_1` constants, Hilfssatz 4 and the
+Ω-denominator on pages 226 and 229, and
 leaves effectivity and the polynomial `γ_1`-dependence as unchecked
 proof-level claims. Cautions carried from the card: the `H` in the
 measure `H^{−θ−ε}` is undefined in the transcription above, and the
@@ -741,7 +739,7 @@ proof's all-of-`M` vanishing hypothesis, `M = {∞, 2}` at this `q`)
 carries a flagged reading debt. Windows remaining on the shelf,
 SV 2007 opened on its card and the other two not, named with
 their deciding quantities: Sankilampi–Väänänen,
-Results Math. 50 (2007), 141–153 (held on
+Results Math. 50 (2007), 141–153 (carded on
 [[../library/sankilampi_vaananen_2007_heine_series_algebraic_points/_index|its card]],
 claims checked there for Theorem 1 with its window (5) on page 142,
 proof unread; window `γ < M/(M−1)`; the print pins the minimal case

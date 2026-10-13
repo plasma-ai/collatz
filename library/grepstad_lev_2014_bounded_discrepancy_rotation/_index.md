@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T19:28:17Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Grepstad–Lev (2014): Sets of bounded discrepancy for multi-dimensional irrational rotation
@@ -20,19 +20,20 @@ updated: 2026-10-07T19:28:17Z
 characterization, its rotation and equidecomposition conventions, and
 the unresolved zero-measure endpoint of the printed statement.
 
-[[grepstad_lev_2014_bounded_discrepancy_rotation/grepstad_lev_2014_bounded_discrepancy_rotation.pdf|grepstad_lev_2014_bounded_discrepancy_rotation.pdf]]: ...
-
 ***
 
 ## Source
 
-[[grepstad_lev_2014_bounded_discrepancy_rotation/grepstad_lev_2014_bounded_discrepancy_rotation.pdf|grepstad_lev_2014_bounded_discrepancy_rotation.pdf]] is the canonical source.
+grepstad_lev_2014_bounded_discrepancy_rotation.pdf is the canonical source.
 
 The file is arXiv's PDF of v2 (`https://arxiv.org/pdf/1404.0165v2`); the copy's
-retrieval date was not recorded. Held as
-[grepstad_lev_2014_bounded_discrepancy_rotation.pdf](grepstad_lev_2014_bounded_discrepancy_rotation.pdf):
-499,575 bytes. The arXiv record names arXiv's non-exclusive distribution license
-(arXiv:1404.0165), every other right reserved.
+retrieval date was not recorded. The copy read was
+`grepstad_lev_2014_bounded_discrepancy_rotation.pdf`
+(499,575 bytes). The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:1404.0165), every other right reserved.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -71,7 +72,7 @@ source proof has been verified. This is author-recorded reading, not
 independent acceptance. The existing hooks (L377 and the wall's
 L44/L265/L321 fronts) remain prospective.
 
-The held text identifies itself as arXiv:1404.0165v2 [math.DS], 22 October
+The text read identifies itself as arXiv:1404.0165v2 [math.DS], 22 October
 2014, with an internal date of 21 October 2014 on its first page. It has 39
 file pages. The inspected printed page numbers 1–3, 6, 7 and 19 match the file
 page numbers; the locators here refer to this preprint, not the journal edition.

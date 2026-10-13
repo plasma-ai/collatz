@@ -148,10 +148,9 @@ decomposition. One estimate, obtained once, used three times; the
 statement is self-contained and independent of every Collatz fence.
 
 **The literature home.** Identification by titles and abstracts only
-— none of the papers below is consumed, and none is held except the
-Maynard entry and, since its filing, the Erdos–Mauduit–Sarkozy paper:
+— none of the papers below is consumed, and none is held; the Maynard entry and, since its filing, the Erdos–Mauduit–Sarkozy paper are carded:
 Erdos–Mauduit–Sarkozy, *On arithmetic properties of integers with
-missing digits I: distribution in residue classes* (1998), held on
+missing digits I: distribution in residue classes* (1998), carded on
 [[../library/erdos_mauduit_sarkozy_1998_missing_digits_residue_classes/_index|its
 card]] (publisher's open-archive PDF, claims checked there for Theorems
 1–5; Theorem 1 on page 102) — the foundational missing-digit equidistribution result;

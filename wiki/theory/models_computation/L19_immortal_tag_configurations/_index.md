@@ -167,8 +167,7 @@ The attack program run to ground is recorded at the
 door; the unsearched literature question is held open at the
 [[research/models_computation/immortal_tag_configurations_l19/doors/novelty_against_the_literature/_index|novelty_against_the_literature]]
 door, and the [[../library/de_mol_2009_solvability_boundaries_tag_systems/_index|computation shelf holds De
-Mol's 2009 solvability-boundaries survey for that charged search]] — a held
-input to the open door, not grounding for the claim. No kernel formalization
+Mol's 2009 solvability-boundaries survey for that charged search]] — a carded input to the open door, not grounding for the claim. No kernel formalization
 exists or is named for this claim.
 
 ## Roadmap

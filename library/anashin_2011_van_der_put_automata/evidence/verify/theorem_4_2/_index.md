@@ -109,7 +109,7 @@ state set, minimal state count or linked consumer result.
 The held source is Vladimir Anashin, *Automata finiteness criterion in terms of
 van der Put series of automata functions*, arXiv `1112.5089v1` [cs.FL],
 21 December 2011. The primary is the
-[held PDF](../../../anashin_2011_van_der_put_automata.pdf) on the source card.
+held PDF on the source card.
 Theorem 4.2 is on manuscript/file page 7, zero-based index 6; its proof heading
 is on page 8, index 7. Selected printed page numbers agree with file pages.
 The reported eleven-page count came from filtered metadata, not additional

@@ -23,7 +23,7 @@ updated: 2026-10-07T19:40:38Z
 
 ## Statement
 
-Carrier. Section 4, "The three gap theorem", of the held survey
+Carrier. Section 4, "The three gap theorem", of the survey
 [[alessandri_berthe_1998_three_distance_theorems/_index|Alessandri–Berthé (1998)]]
 (author-copy pages 13–14), which says "The formulation of the three gap
 theorem quoted below is due to Slater. Following the notation of [51]

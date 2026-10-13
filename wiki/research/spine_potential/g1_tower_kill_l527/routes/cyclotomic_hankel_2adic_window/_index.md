@@ -82,7 +82,7 @@ archimedean-place line (SV 2007, a print stated at every place `v`
 with `|q|_v < 1`, terminating on the strip's lower boundary; the open
 problem named on page 49 of
 [[../library/vaananen_2009_arithmetic_properties_qseries/_index|Väänänen (2009)]],
-not in an AMV remark — the held AMV print has no Remark 3) stands.
+not in an AMV remark — the AMV print has no Remark 3) stands.
 
 At `P(y) = y`, `Q(x) = 1`, `w = 2`, `m = 2`, `s_1 = s_2 = 1` the
 theorem's constants are exactly
@@ -226,7 +226,7 @@ is P6 on
 - Source provenance: Rochev, Izv. Math. 75:1 (2011) 177–221 — the
   retrieval is made; the statement is verified from the primary page
   images (the proof is unaudited on this tree — UNVERIFIED-IMPORT).
-  The inspected copies are held on
+  The inspected copies are carded on
   [[../library/rochev_2011_q_series_linear_independence/_index|the source card]].
 
 ## The corridor-close map

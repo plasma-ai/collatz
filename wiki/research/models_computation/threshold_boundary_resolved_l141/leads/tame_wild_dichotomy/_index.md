@@ -53,7 +53,7 @@ surrounding RCWA theory is where tameness criteria and a structure
 theory of tame rcwa mappings and groups are to be sought. Tier-0
 context throughout: the dichotomy and the wildness theorems are read from
 literature outside this tree, nothing below rests on them as
-verification, and the paper is held on
+verification, and the paper is carded on
 [[../library/kohl_2007_wildness_residue_class_wise_affine/_index|the
 Kohl (2007) card]], claims checked there: Conjecture 1.1, Definitions
 1.2-1.3, Example 1.4, its wildness criterion Theorem 2.9 (page 326) and
@@ -134,7 +134,7 @@ Second, a caution on what the tame/wild divide decides. Kohl's
 computed table in
 [[../library/kohl_2011_cycle_structure_products_two_class_transpositions/_index|Kohl's
 preprint on the cycle structure of products of two class transpositions
-(held; claims checked, the computation not reproduced)]] has products of
+(claims checked, the computation not reproduced)]] has products of
 two class transpositions of infinite order with only finite cycles (its
 (1,3,3,4) row), beside products with no finite cycle at all (its (0,3,3,1)
 row); the ct_cycle_finiteness_fence lead's window checks agree with both
@@ -148,6 +148,5 @@ cycle-finiteness; that question is 21.74(b), and the fence proposed for
 it lives on
 [[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the class-transposition cycle-finiteness fence lead]],
 not here. The wildness remark is a corpus-side deduction from Kohl's
-characterization of tameness, which the held
-[[../library/kohl_2007_wildness_residue_class_wise_affine/_index|Kohl (2007) card]]
+characterization of tameness, which the [[../library/kohl_2007_wildness_residue_class_wise_affine/_index|Kohl (2007) card]]
 does not pin; it is tier-0 context like the rest of this page.

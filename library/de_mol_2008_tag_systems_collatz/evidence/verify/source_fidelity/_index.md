@@ -46,7 +46,7 @@ provenance line. The [input identities](assets/INPUT_IDENTITIES.json) record
 their Git modes, paths and slice offsets.
 
 The primary was the held manuscript, the
-[PDF on the source card](../../../de_mol_2008_tag_systems_collatz.pdf).
+PDF on the source card.
 Only PDF file pages **1, 2, 5, 6, 7 and 8** were admitted. The
 [read record](assets/PRIMARY_READ_RECORD.json) distinguishes images rendered,
 displayed, actually read and assessed. The reviewer read both source accounts

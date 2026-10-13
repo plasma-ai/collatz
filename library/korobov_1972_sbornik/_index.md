@@ -8,7 +8,7 @@ desc: |
   |Σ_{x<P} e^{2πi a q^x/p^α}| < 3P^{1−γ/r²} with γ = 1/(3·10⁶), P^r = p^α,
   α > 12β and 1.5 < r < α/(8β) (Theorem 4), and for α > 16β and
   2 < r < α/(8β), N_P = P/q^n + O(r P^{1−γ/r²} ln P) (Theorem 5). Russian
-  original (Mat. Sb.) and English translation (Math. USSR-Sb.) held, each
+  original (Mat. Sb.) and English translation (Math. USSR-Sb.) read, each
   statement located in both.
 tags: []
 sources: []
@@ -16,7 +16,7 @@ license:
   korobov_1972_sbornik_english.pdf: reserved
   korobov_1972_sbornik_russian.pdf: reserved
 created: 2026-09-09T20:39:32Z
-updated: 2026-10-07T19:32:00Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Korobov (1972): distribution of digits in periodic fractions
@@ -28,10 +28,6 @@ block δ_1 ⋯ δ_n starts in the base-q period of a/m equals the number of
 x < P with a q^x ≡ y (mod m), h_1 < y ≤ h_2, for h_1 = [tm/q^n],
 h_2 = [(t+1)m/q^n], 0.δ_1 ⋯ δ_n = t/q^n (Mat. Sb. 89(131) (1972), pages
 655 and 658; translation pages 660 and 664).
-
-[[korobov_1972_sbornik/korobov_1972_sbornik_english.pdf|korobov_1972_sbornik_english.pdf]]: ...
-
-[[korobov_1972_sbornik/korobov_1972_sbornik_russian.pdf|korobov_1972_sbornik_russian.pdf]]: ...
 
 [[korobov_1972_sbornik/theorem_4|theorem_4]]: For p prime, m = p^α, (q, p) = (a, p) = 1, α > 12β, γ = 1/(3·10⁶) and r
 defined by P^r = p^α: if 1.5 < r < α/(8β) then
@@ -68,18 +64,21 @@ copies are the Math-Net.Ru full texts:
 - Russian original
   (`https://www.mathnet.ru/php/getFT.phtml?jrnid=sm&paperid=3253&what=fullt&option_lang=eng`),
   17 page images (printed 654–670; PDF page n is printed page n + 653) with
-  an OCR layer that garbles the mathematics. Held as
-  [korobov_1972_sbornik_russian.pdf](korobov_1972_sbornik_russian.pdf):
-  1,170,854 bytes. Math-Net.Ru's terms page states that its materials are "fully
+  an OCR layer that garbles the mathematics. The copy read was
+  `korobov_1972_sbornik_russian.pdf`
+  (1,170,854 bytes). Math-Net.Ru's terms page states that its materials are "fully
   copyrighted" and that reproduction requires written permission, naming no
   license (https://www.mathnet.ru/php/agreement.phtml?option_lang=eng, read
   2026-10-02).
 - English translation
   (`https://www.mathnet.ru/php/getFT.phtml?jrnid=sm&paperid=3253&what=fullteng&option_lang=eng`),
   18 page images (printed 659–676; PDF page n is printed page n + 658), OCR
-  layer likewise unreliable. Held as
-  [korobov_1972_sbornik_english.pdf](korobov_1972_sbornik_english.pdf):
-  707,258 bytes.
+  layer likewise unreliable. The copy read was
+  `korobov_1972_sbornik_english.pdf`
+  (707,258 bytes).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 Every statement below was read on the page images and is located as
 "Russian page / English page". Neither copy carries a printed usage notice
@@ -158,13 +157,12 @@ binary repetend of a/D"; it records Theorem 4's bound and Theorem 5's
 block-count form, the e^{M ln^{2/3} τ} threshold with M ≤ 165 and the
 P > τ^ε remark as the "ceiling" of its two-sided frontier, and names
 Korobov's h′-terms as its alignment obligation. Its "edition caveat" that
-γ appears as 1/(2·10⁶) in one edition is not borne out by the two 1972
-editions held: both print γ = 1/(3·10⁶) in Theorems 4 and 5 and the
-exponent 1 − 1/(3·10⁶ r²) at the end of Theorem 4's proof (669 / 674).
-The route states Theorem 4's hypotheses α > 12β, 1.5 < r < α/(8β) and
-the coprimality conditions beside its ceiling.
-[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|L527's
-deficit_correlation_closure route]] reads the theorem as effective
+γ appears as 1/(2·10⁶) in one edition is not borne out by the two 1972 editions
+read: both print γ = 1/(3·10⁶) in Theorems 4 and 5 and the exponent 1 − 1/(3·10⁶
+r²) at the end of Theorem 4's proof (669 / 674). The route states Theorem 4's
+hypotheses α > 12β, 1.5 < r < α/(8β) and the coprimality conditions beside its
+ceiling.
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|L527's deficit_correlation_closure route]] reads the theorem as effective
 power-saving cancellation for {a · 2^j mod 3^k} in ranges
 N ≥ exp(c (k log 3)^{2/3}), a derived reading consistent with Theorem 4 at
 p = 3, q = 2 (where (7) gives β = 1), not a printed statement.

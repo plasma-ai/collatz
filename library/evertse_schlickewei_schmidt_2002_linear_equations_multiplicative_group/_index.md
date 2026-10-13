@@ -9,14 +9,12 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-07T19:29:19Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Evertse–Schlickewei–Schmidt (2002): Linear equations in variables which lie in a multiplicative group
 
 [[_index|..]]
-
-[[evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf|evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf]]: ...
 
 [[evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/theorem_1_1|theorem_1_1]]: The Evertse-Schlickewei-Schmidt bound exp((6n)^(3n)(r+1)) for nondegenerate
 solutions in a rank-r multiplicative group, uniform in the coefficients. A
@@ -27,18 +25,22 @@ locations is asserted.
 
 ## Source
 
-[[evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf|evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf]] is the canonical source.
+evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf is
+the canonical source.
 
-The copy's URL and retrieval date were not recorded. Held as
-[evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf](evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf):
-260,884 bytes. The file is the authors' preprint with no journal header or
+The copy's URL and retrieval date were not recorded. The copy read was
+`evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf`
+(260,884 bytes). The file is the authors' preprint with no journal header or
 notice, and no publisher page applies to it; the term is unstated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
 Jan-Hendrik Evertse, Hans Peter Schlickewei, and Wolfgang M. Schmidt,
 *Linear equations in variables which lie in a multiplicative group*,
-Ann. of Math. 155 (2002) 807-836 (held as the authors' preprint, 33 pp.,
+Ann. of Math. 155 (2002) 807-836 (read as the authors' preprint, 33 pp.,
 whose source URL was not recorded). For a subgroup Gamma of finite rank r
 in (K*)^n over a field of characteristic 0, the equation
 a1 x1 + ... + an xn = 1 has at most exp((6n)^{3n}(r+1)) nondegenerate
@@ -59,9 +61,25 @@ door cites this paper, and the two-defect door records that its object is
 not a fixed-coefficient 4-term S-unit equation under any normalization
 found.
 
-Read status: claims checked — Theorem 1.1 (Gamma <= (K^*)^n of finite rank r over an algebraically closed field of characteristic 0; at most exp((6n)^{3n}(r + 1)) nondegenerate solutions of a_1 x_1 + ... + a_n x_n = 1, uniformly in the coefficients) transcribed from page 2 of this held author preprint (PDF page 2; the copy carries no journal pagination) at L611 together with the preceding definitions and the following coefficient-uniformity paragraph, and that transcription survived L611's fresh-context adversarial pass as L611's page describes it (the graded record of the post-repair pass is filed under L611's evidence/verify/refutation_review/, on which L611 reads tier 1 in the live ledger; it read tier 0 for want of a filed record, and tier 1); the introduction's n = p - 1 lower-bound example on preprint page 3 (permutations of -zeta - ... - zeta^{p-1} = 1, so any bound Ã(n, 0) admissible in (1.2) is at least n!) read and scoped verbatim at L238's proof appendix; the nondegeneracy convention alone is consumed by L184; L220's contrast and the S-unit door and lead L5's s_unit_subspace_recast and L580's ess_uniform_count name the count only, while L372's two_defect_frontier and L526's new_arithmetic doors do not cite this paper; proofs not verified — imported as published.
+Read status: claims checked — Theorem 1.1 (Gamma <= (K^*)^n of finite rank r
+over an algebraically closed field of characteristic 0; at most
+exp((6n)^{3n}(r + 1)) nondegenerate solutions of a_1 x_1 + ... + a_n x_n = 1,
+uniformly in the coefficients) transcribed from page 2 of this author preprint
+read (PDF page 2; the copy carries no journal pagination) at L611 together with
+the preceding definitions and the following coefficient-uniformity paragraph,
+and that transcription survived L611's fresh-context adversarial pass as L611's
+page describes it (the graded record of the post-repair pass is filed under
+L611's evidence/verify/refutation_review/, on which L611 reads tier 1 in the
+live ledger; it read tier 0 for want of a filed record, and tier 1); the
+introduction's n = p - 1 lower-bound example on preprint page 3 (permutations of
+-zeta - ... - zeta^{p-1} = 1, so any bound Ã(n, 0) admissible in (1.2) is at
+least n!) read and scoped verbatim at L238's proof appendix; the nondegeneracy
+convention alone is consumed by L184; L220's contrast and the S-unit door and
+lead L5's s_unit_subspace_recast and L580's ess_uniform_count name the count
+only, while L372's two_defect_frontier and L526's new_arithmetic doors do not
+cite this paper; proofs not verified — imported as published.
 
-The held copy is the author preprint, paginated 1-33, so Theorem 1.1 sits
+The copy read is the author preprint, paginated 1-33, so Theorem 1.1 sits
 on its page 2 and the journal page 808 is a bibliographic locator the copy
 does not carry; the n = p - 1 example is an introductory remark that bounds
 below any admissible Ã(n, 0), not a specialization of Theorem 1.1.

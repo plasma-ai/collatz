@@ -55,7 +55,7 @@ door names pins to three citations:
   immortality stays undecidable even for reversible counter machines,
   reversible Turing machines, and reversible one-dimensional cellular
   automata; the modern edge of the tradition, and the technique
-  inventory a census extension would raid first. Carded and held at
+  inventory a census extension would raid first. Carded and carded at
   [[../library/kari_ollinger_2008_periodicity_immortality_reversible_computing/_index|the
   Kari-Ollinger card: the HAL preprint with its appendices, claims
   checked, proofs not verified; immortality undecidable for reversible
@@ -64,8 +64,7 @@ door names pins to three citations:
   there), with uniform mortality decidable for counter machines (Theorem
   2)]]; its Turing-machine periodicity theorem is
   consumed, as restated, by
-  [[../library/belk_bleak_2017_undecidability_torsion_brin_thompson_2v/_index|Belk-Bleak
-  2017, held as arXiv v1, claims checked, proofs not verified, which
+  [[../library/belk_bleak_2017_undecidability_torsion_brin_thompson_2v/_index|Belk-Bleak 2017, read as arXiv v1, claims checked, proofs not verified, which
   makes the torsion problem in the Brin-Thompson group 2V undecidable
   from it]].
 - H. Wang, "Tag systems and lag systems", Math. Annalen 152 (1963),
@@ -88,9 +87,7 @@ door's own framing that nothing in the claim depends on the answer --
 what would change is attribution and whether a literature technique
 could strengthen the census]]; and
 [[../library/de_mol_2009_solvability_boundaries_tag_systems/_index|the computation shelf, which
-already holds De Mol's 2009 solvability-boundaries survey as a held
-input to this same open door]] -- these three citations extend that
-held stack from De Mol's own survey to the tradition the door names.
+already holds De Mol's 2009 solvability-boundaries survey as a carded input to this same open door]] -- these three citations extend that carded stack from De Mol's own survey to the tradition the door names.
 The papers themselves are tier-0 literature context, cited in full
 above and consumed by no proof; Hooper and Wang are held nowhere on
 the shelves, and Kari-Ollinger is carded and held.

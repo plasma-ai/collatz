@@ -53,7 +53,7 @@ generated multiplicative subgroup, or any subgroup of finite rank, of C*.
 **Read status: claims checked; proof read for its structure, not
 verified.** The statement was read on the page image of page 462 and the
 proof (§1, pages 464–466) on the page images. Lemma 1 (page 465) is Theorem
-1 of Evertse 1984, held on
+1 of Evertse 1984, carded on
 [[evertse_1984_sums_of_s_units/theorem_1|the Evertse 1984 card]],
 stated for projective points X = (X_0 : ... : X_n) with coordinates in U_S,
 "precisely ... all (1, 0, S)-admissible points": only finitely many satisfy

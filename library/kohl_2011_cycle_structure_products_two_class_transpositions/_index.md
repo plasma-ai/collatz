@@ -2,7 +2,7 @@
 name: kohl_2011_cycle_structure_products_two_class_transpositions
 title: "Kohl (2011): on the cycle structure of products of two class transpositions"
 desc: |
-  Kohl's five-page preprint (2009, revised 2011 on the author's page), held as
+  Kohl's five-page preprint (2009, revised 2011 on the author's page), read as
   the author's PDF (term unstated). The 18 intersection types of the four
   residue classes of two class transpositions and, by computation with RCWA
   for moduli at most 6, the 88 cases of order and cycle type among the 2415
@@ -13,14 +13,12 @@ tags: []
 sources: []
 license: unstated
 created: 2026-10-07T02:02:46Z
-updated: 2026-10-07T19:32:18Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Kohl (2011): on the cycle structure of products of two class transpositions
 
 [[_index|..]]
-
-[[kohl_2011_cycle_structure_products_two_class_transpositions/kohl_2011_cycle_structure_products_two_class_transpositions.pdf|kohl_2011_cycle_structure_products_two_class_transpositions.pdf]]: ...
 
 ***
 
@@ -31,15 +29,17 @@ preprint, five pages. The author's publication list
 (https://stefan-kohl.github.io/publications_kohl.html) lists it as a preprint of
 2009, revised 2011, with no venue; the file's metadata date is 2012-03-18 and
 its references cite RCWA version 3.0.4 of 2011, so the folder is named for the
-revision year. Held as
-[kohl_2011_cycle_structure_products_two_class_transpositions.pdf](kohl_2011_cycle_structure_products_two_class_transpositions.pdf),
-fetched from the author's page
-(`https://stefan-kohl.github.io/preprints/cycles.pdf`). Terms: the file prints
-no copyright or license notice and the author's page named none when read on
-2026-10-07, so the term is `unstated`. The preprint writes a class
+revision year. The copy read was
+`kohl_2011_cycle_structure_products_two_class_transpositions.pdf`, fetched from
+the author's page (`https://stefan-kohl.github.io/preprints/cycles.pdf`). Terms:
+the file prints no copyright or license notice and the author's page named none
+when read on 2026-10-07, so the term is `unstated`. The preprint writes a class
 transposition as (r_1(m_1), r_2(m_2)) where the corpus writes
 τ_{r_1(m_1),r_2(m_2)}, and σ for the product of two of them; since the two
 factors are involutions, the product in either order has the same cycle type.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

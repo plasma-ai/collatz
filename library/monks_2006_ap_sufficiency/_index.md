@@ -8,14 +8,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T14:08:18Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Monks (2006): arithmetic progressions are sufficient
 
 [[_index|..]]
-
-[[monks_2006_ap_sufficiency/monks_2006_ap_sufficiency.pdf|monks_2006_ap_sufficiency.pdf]]: ...
 
 ***
 
@@ -27,12 +25,15 @@ no. 10, 2861–2872. DOI:
 [10.1090/S0002-9939-06-08567-4](https://doi.org/10.1090/S0002-9939-06-08567-4).
 Inspected version: the [author-posted
 revision](https://monks.scranton.edu/files/pubs/SufficiencyRev4.pdf) (11 pages,
-PDF; page numbers below refer to it). Held as
-[monks_2006_ap_sufficiency.pdf](monks_2006_ap_sufficiency.pdf): 226,333 bytes.
+PDF; page numbers below refer to it). The copy read was
+`monks_2006_ap_sufficiency.pdf` (226,333 bytes).
 The file prints no notice; the hosting site's only rights statement is its
 footer "Copyright © Kenneth G. Monks", with no grant
 (https://monks.scranton.edu/). The version of record was not inspected. No
 redistribution license has been verified.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
