@@ -46,8 +46,9 @@ Steiner's and Simons's: an upper bound on Λ = (K + L) log 2 − K log 3
 exponential in K from the chain equation (Lemma 7), a lower bound from
 Rhin's irrationality measure of δ (Lemma 12), the resulting ceilings on K,
 L and x_min exponential in m, and floors from the verified range
-x_min > X_0 = 5 · 2^60 (Oliveira e Silva's computation Section 1.3) through a generalized Crandall lemma (Lemma 10) and an
-approximation-lattice search for 69 ≤ m ≤ 90 (Lemma 18).
+x_min > X_0 = 5 · 2^60 (Section 1.3: Oliveira e Silva's verification, which on
+August 31, 2010 had reached that bound) through a generalized Crandall lemma
+(Lemma 10) and an approximation-lattice search for 69 ≤ m ≤ 90 (Lemma 18).
 [[../library/simons_de_weger_2010_mcycles_bounds/_index|The paper is carded
 for Lemma 12's application of Rhin's proposition, and the card records which
 statements its consumers checked against version 1.44]].
