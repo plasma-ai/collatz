@@ -114,7 +114,7 @@ theorem shortcut_positive_cycle_of_traversal (X : ℕ → ℤ) (n k : ℕ)
   have hprod : (1 : ℚ) <
       ∏ j ∈ shortcutTraversalOddPositions X n, (1 + 1 / (3 * (X j : ℚ))) := by
     simpa only [Finset.prod_const_one] using
-      (Finset.prod_lt_prod_of_nonempty (f := fun _ => (1 : ℚ))
+      (Finset.prod_lt_prod_of_nonempty₀ (f := fun _ => (1 : ℚ))
         (fun _ _ => by norm_num) hfactor hnonempty)
   rw [← shortcut_cycle_product_of_traversal X n k h hk] at hprod
   have hpow : (3 : ℚ) ^ k < 2 ^ n := by

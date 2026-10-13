@@ -235,7 +235,7 @@ theorem forwardWeight_eq_ownerWeight_mul_wordAtom
       change _ = (U.state.outerWeight (U.forwardAncestor cap (n + 1) z) *
         ndGeom2PredictableRootSideUnitChildIncidenceAtom
           (U.forwardFirstIncidence cap n z)) * _ at h
-      rw [unitIncidenceAtom_eq_rootUniformWordAtom] at h
+      rw [unitIncidenceAtom_eq_rootUniformWordAtom (U.forwardFirstIncidence cap n z)] at h
       exact h.trans (by ring)
 
 /-- Relative physical growth: no seed-height factor is introduced. -/
@@ -298,7 +298,7 @@ theorem forwardWordOffset_le_rootUniform
       let d := b / 100
       have hd : 1 ≤ d := by have := U.floor_twoHundred; dsimp [d, b]; omega
       have hlen : w.length ≤ ndGeom2ShiftedWideSymmetricHorizon b := by
-        rw [ndGeom2PredictableRootSideUnitChildIncidence_rootSideWord_length]
+        rw [ndGeom2PredictableRootSideUnitChildIncidence_rootSideWord_length iz]
         exact (Finset.mem_Icc.mp iz.2.1.2).2
       have hF := rootUniformWordOffset_le_twoPow_of_length_le_horizon hlen
       have hW := U.next_wordAtom_mul_sixteenPow_le_one (cap 0) iz

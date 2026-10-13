@@ -51,7 +51,7 @@ theorem lemma79_pmfToOuterMeasure_gt_mul_le_expectation
     have hmem : cutoff < F omega := by simpa [Event] using hEvent
     simp only [Set.indicator, Set.mem_setOf_eq, hmem, if_true, one_mul]
     change mu omega * cutoff ≤ mu omega * F omega
-    exact mul_le_mul_left' hcutoff _
+    exact mul_le_mul_right hcutoff _
   · have hnot : ¬ cutoff < F omega := by simpa [Event] using hEvent
     simp [Set.indicator, hnot]
 
@@ -71,7 +71,7 @@ theorem lemma79_pmfToOuterMeasure_le_mul_le_expectation
   by_cases hEvent : omega ∈ Event
   · have hcutoff : cutoff ≤ F omega := by simpa [Event] using hEvent
     simp only [Set.indicator, Set.mem_setOf_eq, hcutoff, if_true, one_mul]
-    exact mul_le_mul_left' hcutoff _
+    exact mul_le_mul_right hcutoff _
   · have hnot : ¬ cutoff ≤ F omega := by simpa [Event] using hEvent
     simp [Set.indicator, hnot]
 

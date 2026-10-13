@@ -677,8 +677,8 @@
    "compiler": [],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"surface":
-   {"sha256": "b6846b9d1e28ebc063e56e9b34f5f262bd6199a3eec8d8073ebc53b6c6a5dc78",
-    "external": 61,
+   {"sha256": "c65df27a280468e2010c215da8d73692b14510026e526bfcb9212ecbdb3e6016",
+    "external": 62,
     "constants": 33},
    "statement":
    {"sha256Unfolded": "5a648eda92be6b49405e784cd85c507c779eee7e129fe7d6814ae0057ed8c230",
@@ -694,8 +694,8 @@
    "compiler": [],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"surface":
-   {"sha256": "4364535f539a0971e86dd40c118e44f17d547b88e6cae472516574ac415e33ef",
-    "external": 58,
+   {"sha256": "f297ca5506203294fb40d371fae086307513ee91e77c5023da0f395875f972e4",
+    "external": 59,
     "constants": 37},
    "statement":
    {"sha256Unfolded": "5e0edaeac1acefded45d71d9e9ea72cdc2321d2e9fe244c9458976dee5d49f9a",
@@ -813,8 +813,8 @@
    "compiler": [],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"surface":
-   {"sha256": "782b8b2df43c53f69356aee51e15810c69dd91dfd35d722647f0a51add716dca",
-    "external": 72,
+   {"sha256": "fd00a78542bac0d70332e3778cfed6446f5176f3efa4d1fbb0fcdd5eae7bb296",
+    "external": 70,
     "constants": 14},
    "statement":
    {"sha256Unfolded": "7034eaf0b1460992f30f2567d99e2d0ac7b1d25891a8aff22ed3f7a09fb87a3c",
@@ -830,7 +830,7 @@
    "compiler": [],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"surface":
-   {"sha256": "b83d832ca23e5f92394cf0ee627269339d0f334bb9c152ebe6bfe39d8d52fe19",
+   {"sha256": "465b809184c9ca369731f56f55000fb8ccf12b89710139a8826d445e59a3be4f",
     "external": 84,
     "constants": 28},
    "statement":
@@ -847,8 +847,8 @@
    "compiler": [],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"surface":
-   {"sha256": "f8c6d0a4b883122c7bb64e273a30e8b9edf906ec38939f2dc975e986265a33cd",
-    "external": 56,
+   {"sha256": "0407b07fe25742983971f0abf5f77901f30a4c8781396326913c51f956e29c09",
+    "external": 57,
     "constants": 26},
    "statement":
    {"sha256Unfolded": "121d6cab213fcd88a5cdd7217f0f65d90cedf4203b82ca1d7a5773ad8915e46a",
@@ -864,7 +864,7 @@
    "compiler": [],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"surface":
-   {"sha256": "c216cbff61eacb291dbf42fb3d5110890e4b3607be4cda0dcf5d5e39a104a823",
+   {"sha256": "63c5429f5d3de5810a46b1ce7de18b72acab511c3d2c84bdb422980845848220",
     "external": 85,
     "constants": 38},
    "statement":
@@ -881,7 +881,7 @@
    "compiler": [],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"surface":
-   {"sha256": "ba1baa7234d8863abd2a4b0f235b822e98d4c1a5ed8a4ca31f17dbedecca05a8",
+   {"sha256": "94238c5f493468cc80daf96500b786e531e65a9d437a88f96f11fd9a88e991e2",
     "external": 65,
     "constants": 29},
    "statement":
@@ -914,8 +914,8 @@
    "compiler": [],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"surface":
-   {"sha256": "ea7336717173646e692281208c9e10ac28417a7db59e279e267f091312612dde",
-    "external": 93,
+   {"sha256": "3a2ec228334c89741e53d62a085bb15fde5925b10e3748f8f91f473fd6071752",
+    "external": 94,
     "constants": 50},
    "statement":
    {"sha256Unfolded": "87a23b551f98a8a0697605e5e35d25f4b1558bfdaf2a77221d366dd929004d60",
@@ -931,8 +931,8 @@
    "compiler": [],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"surface":
-   {"sha256": "acd8802f7196998493394ef487abb86c59d5abf1b2a5de0cbb462a52f197dbde",
-    "external": 112,
+   {"sha256": "c3a1fc51a47db7fb5c06f890dd8a4cdf7392af8474eb2c8e9989771a94af0bf7",
+    "external": 113,
     "constants": 61},
    "statement":
    {"sha256Unfolded": "74002f195768e436b6c68d0b78b5ee1ee656c1521ce0cba8fc66ce40e4e859fa",
@@ -965,7 +965,7 @@
    "compiler": [],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"surface":
-   {"sha256": "fb39538896b2253b2588beb4b9d5d80be0a6feb970103d4cf15360924465d25d",
+   {"sha256": "40aa9fc8038b7c35be5e8ec7799b801d2af6f8a392df89a60ea7c1171daba42f",
     "external": 109,
     "constants": 37},
    "statement":
@@ -981,7 +981,7 @@
    "compiler": [],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"surface":
-   {"sha256": "0296e80756a505af8293306756a640060545c05a69779cd28abd461a251541fe",
+   {"sha256": "dce335199382bcc011535b3cf03536bc5c0578e73bc883d61651c72529523818",
     "external": 66,
     "constants": 29},
    "statement":
@@ -998,8 +998,8 @@
    "compiler": [],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"surface":
-   {"sha256": "7e0c349fb16125be71dfbea9fbd67ba7d6e95828e217ff799670469553e728e0",
-    "external": 57,
+   {"sha256": "be733d4bbafe3ccd645073d1dd0bc3a68576a72ad7000e7e7a3f2d255cb4ef2b",
+    "external": 58,
     "constants": 17},
    "statement":
    {"sha256Unfolded": "d9a34349edd25001330bb8dd9e63ac3b99e5ce3b2f3e80aeb655593923dab9b9",
@@ -1073,8 +1073,8 @@
    "compiler": [],
    "axioms": ["propext", "Quot.sound"]},
   {"surface":
-   {"sha256": "f2c6e71703fa7e08220ff0e0a661c46b8a2dfc2e8c1c8ca945e02acedd759b59",
-    "external": 83,
+   {"sha256": "9f3cc0e0499a05755cde3958fd97040292ad121de1881ebb560b6c10bc28b53b",
+    "external": 84,
     "constants": 25},
    "statement":
    {"sha256Unfolded": "803a99f7c7b2561233a6942da0e850f84d79d765df7f2b0bf14893f74288aa78",
@@ -1090,9 +1090,9 @@
    "compiler": [],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"surface":
-   {"sha256": "892733326c561cd84a8072426b91b8d6ab28edf6c460291db0daa5bf26720a90",
-    "external": 125,
-    "constants": 30},
+   {"sha256": "4d6e6c0d901e149e5ad21a27008fe1af80f8d9015ab666504f77c9b016e3bd04",
+    "external": 130,
+    "constants": 31},
    "statement":
    {"sha256Unfolded": "3a7288ba8967026dba78386222491d0751a29e06e05a7fdef0b976b3b165b51b",
     "sha256": "b9f18c203b181dddbfb8dd0ed1e70b31f0502f0b73511739dba7c3982287f4cb",
@@ -1106,8 +1106,8 @@
    "compiler": [],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"surface":
-   {"sha256": "d4b1da605d5e43b99b7fa2f2419e81e9c63af3b0e564b3b4197026b110566122",
-    "external": 65,
+   {"sha256": "132ce6a8c5db452020471bf0f2b4af801cf062e3d683d9ef72a3be409e775984",
+    "external": 66,
     "constants": 25},
    "statement":
    {"sha256Unfolded": "a39908270ad1f0fab21f28ad71fefc410eaf3bfeee0c044fa7ca127a2e920710",
@@ -1139,8 +1139,8 @@
    "compiler": [],
    "axioms": ["propext", "Classical.choice", "Quot.sound"]},
   {"surface":
-   {"sha256": "9e8c6c321c1df7c641325d263d198a28e25d8ee2158dab133bc1c80aa23bfa18",
-    "external": 64,
+   {"sha256": "f3bb67f7327d96294b682b1b1c1fa2af5f06f79d31ed179ebdaa651f288c1961",
+    "external": 65,
     "constants": 51},
    "statement":
    {"sha256Unfolded": "14b069b6e5ec0201d15910e8c4b27209e9128811ca90af9c1f9a83250a4e477d",

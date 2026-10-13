@@ -6,7 +6,8 @@ census (the three 3n-1 cycles) and positive census ({1, 2}), the
 T4 censuses at q = 5 and q = 9, and the S5 cells (the 17-cycle
 denominator). Six `decide +kernel` censuses via the hand-rolled
 `RealizesWord` Decidable instance (in `Words.lean`); the q = 3
-censuses need `maxHeartbeats 4000000` -- this leaf is the module's
+censuses need `maxHeartbeats 4000000` and, since the kernel enforces
+`maxRecDepth`, `maxRecDepth 4096` -- this leaf is the module's
 build-cost driver and is isolated so targeted rebuilds stay small.
 -/
 import Collatz.Wall.L260_ScheduleRigidity.Tables
@@ -16,6 +17,7 @@ namespace Collatz
 /-! ## Census legs (kernel-decided; fenced at p ≤ 12 / p ≤ 8) -/
 
 set_option maxHeartbeats 4000000 in
+set_option maxRecDepth 4096 in
 /-- q = 3 census, negative side, SOUND (fenced at p ≤ 12, all 8190
 words): every negative integer realizer value is one of the 15, and
 every negative-realizer word is supercritical. -/
@@ -27,6 +29,7 @@ theorem census_neg_q3 :
   decide +kernel
 
 set_option maxHeartbeats 4000000 in
+set_option maxRecDepth 4096 in
 /-- q = 3 census, positive side, SOUND (fenced at p ≤ 12): every
 positive integer realizer value is in `{1, 2}`, and every
 positive-realizer word is subcritical. -/

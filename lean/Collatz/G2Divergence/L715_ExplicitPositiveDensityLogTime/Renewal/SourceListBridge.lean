@@ -64,6 +64,8 @@ def taoSection7SourceWhiteRenewal
         (s + pre.sum + 3) next =
       taoSection7SourceHitPoint j s pre +
         taoSection7HoldIncrementOfPrefix next := by
+  have hshift : ∀ (i : ℕ+) (m : ℕ),
+      ((taoSection7ShiftIndex i m : ℕ+) : ℕ) = (i : ℕ) + m := fun _ _ => rfl
   ext
   · apply Subtype.ext
     change
@@ -72,7 +74,7 @@ def taoSection7SourceWhiteRenewal
         (((taoSection7ShiftIndex j pre.length : ℕ+) +
           (taoSection7ShiftIndex (1 : ℕ+) next.length : ℕ+)) : ℕ+)
     rw [PNat.add_coe]
-    simp [taoSection7ShiftIndex]
+    simp [hshift]
     omega
   · simp [taoSection7SourceHitPoint, taoSection7HoldIncrementOfPrefix]
     omega
@@ -103,6 +105,7 @@ theorem taoSection7WhiteHitCountFrom_blocks_eq_qvisit
         taoSection7WhiteHitIndicator, taoSection7WhiteHitCountFrom,
         taoSection7SourceWhiteRenewal, taoSection7SourceHitPoint,
         taoSection7ShiftIndex, Nat.cast_list_sum]
+      rfl
   | cons next rest ih =>
       intro hpre hpres
       have hnext : taoSection7NoThree next := hpres next (by simp)
@@ -121,7 +124,7 @@ theorem taoSection7WhiteHitCountFrom_blocks_eq_qvisit
                 (taoSection7ShiftIndex j (pre.length + 1))
                 (s + pre.sum + 3) next)
               (taoSection7HoldIncrementsOfPrefixes rest) := by
-        simpa [taoSection7ShiftIndex, Nat.add_assoc] using
+        exact
           ih (taoSection7ShiftIndex j (pre.length + 1))
             (s + pre.sum + 3) next hnext hrest
       rw [htail]
@@ -141,12 +144,14 @@ theorem taoSection7WhiteHitCountFrom_blocks_eq_qvisit
               (↑s + (List.map Nat.cast pre).sum + 3 : ℤ) := by
           simpa [← harg] using hw
         simp [hw']
+        exact (ite_eq_left hw').symm
       · have hw' :
             ¬ W ((j : ℕ) + pre.length)
               (↑s + (List.map Nat.cast pre).sum + 3 : ℤ) := by
           intro h
           exact hw (by simpa [harg] using h)
         simp [hw']
+        exact (ite_eq_right hw').symm
 
 theorem taoSection7WhiteHitCount_blocks_eq_qvisit
     (W : ℕ → ℤ → Prop)

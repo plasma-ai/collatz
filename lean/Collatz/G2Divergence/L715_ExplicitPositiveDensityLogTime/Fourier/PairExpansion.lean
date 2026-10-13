@@ -272,7 +272,7 @@ theorem norm_taoSection7PairExpansionFrom_eq_one
             (Int.ofNat (s + (a₁ : ℕ) + (a₂ : ℕ)))) a₂‖ = 1 by
         unfold taoSection7PairPhase
         exact norm_taoForwardDFTKernel_eq_one _ _]
-      rw [ih]
+      rw [ih ⟨(j : ℕ) + 1, by omega⟩]
       norm_num
 
 private theorem taoSection7PairExpansionFrom_even_eq_product :

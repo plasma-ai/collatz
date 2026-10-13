@@ -127,7 +127,7 @@ theorem tao_pmfToOuterMeasure_gt_mul_le_expectation
   · have hcut : cutoff ≤ F a := le_of_lt ha
     have hmem : cutoff < F a := by simpa [E] using ha
     simp only [Set.indicator, Set.mem_setOf_eq, hmem, if_true, one_mul]
-    exact mul_le_mul_left' hcut _
+    exact mul_le_mul_right hcut _
   · have hnot : ¬ cutoff < F a := by simpa [E] using ha
     simp [Set.indicator, hnot]
 

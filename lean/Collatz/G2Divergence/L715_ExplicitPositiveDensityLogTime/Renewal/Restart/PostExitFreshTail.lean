@@ -213,7 +213,7 @@ theorem lemma79_holdList_firstEntryKey_firstPassageFixedTailWeightedExpectation_
           (D * lemma79PMFENNExpectation
             (lemma79RawHoldFirstPassagePrefixPMF J entry gap)
             prefixWeight) :=
-      mul_le_mul_left' htower _
+      mul_le_mul_right htower _
 
 end Lemma79TailExpectation
 end TaoSection7Case3SourceStoppingRun

@@ -140,7 +140,8 @@ theorem forwardCoreMarkedMass_succ_eq_kernel
     rw [U.forwardCore_iff_last_parent_and_strip cap width n z,
       ← U.forwardLastIncidence_weight_eq cap n z, ← U.forwardLastIncidence_source_eq cap n z]
     simp only [f, forwardCoreOuterWeight, ndGeom2PredictableRootSideUnitChildIncidenceWeight,
-      ndRootCoreWordFilter, ndGeom2PredictableRootSideUnitChildIncidence_rootSideWord_length,
+      ndRootCoreWordFilter, ndGeom2PredictableRootSideUnitChildIncidence_rootSideWord_length
+        ((U.forwardLastIncidenceEquiv cap n) z),
       forwardLastParent, V, mul_one]
     split_ifs <;> simp_all
   have hf := sum_unitIncidence_word_mark_eq_filteredKernel

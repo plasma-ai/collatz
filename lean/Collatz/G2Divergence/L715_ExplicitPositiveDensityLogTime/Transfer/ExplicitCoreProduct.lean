@@ -100,7 +100,7 @@ private theorem finite_product_ge_one_sub_deficit (f : ℕ → ℝ)
   | zero => simp
   | succ n ih =>
     have hp : (∏ j ∈ Finset.range n, f j) ≤ 1 :=
-      Finset.prod_le_one (fun j _ => h0 j) (fun j _ => h1 j)
+      Finset.prod_le_one₀ (fun j _ => h0 j) (fun j _ => h1 j)
     have hh := mul_nonneg (sub_nonneg.mpr hp) (sub_nonneg.mpr (h1 n))
     rw [Finset.sum_range_succ, Finset.prod_range_succ]
     nlinarith

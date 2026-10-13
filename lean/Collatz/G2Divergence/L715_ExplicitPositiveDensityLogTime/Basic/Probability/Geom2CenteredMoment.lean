@@ -222,7 +222,7 @@ theorem geom2PNatListPMF_centeredExpMoment_ennreal
   | zero =>
       unfold taoPMFENNExpectation
       rw [tsum_eq_single []]
-      · simp [geom2PNatListPMF, taoGeom2CenteredListWeight]
+      · simp [geom2PNatListPMF, taoGeom2CenteredListWeight, taoTupleWeight]
       · intro as hne
         simp [geom2PNatListPMF, hne]
   | succ N ih =>

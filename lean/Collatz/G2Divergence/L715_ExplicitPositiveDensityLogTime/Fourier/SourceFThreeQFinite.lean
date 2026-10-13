@@ -44,7 +44,7 @@ def taoSection7SourceWhiteW
 theorem norm_taoForwardDFTKernel_eq_one
     {N : ℕ} [NeZero N] (x xi : ZMod N) :
     ‖taoForwardDFTKernel x xi‖ = 1 := by
-  simp [taoForwardDFTKernel, ZMod.stdAddChar]
+  simp [taoForwardDFTKernel, ZMod.stdAddChar_apply]
 
 /-- The two-point conditional average at `b = 3` is bounded by `1`. -/
 theorem norm_taoSection7PairAverage_le_one

@@ -338,7 +338,7 @@ theorem transferT_holds : transferT := by
     obtain ⟨k, hk⟩ := hconv ⟨n, hn⟩
     exact ⟨k, by
       have := congrArg Subtype.val hk
-      rwa [posT_iterate] at this⟩
+      rwa [posT_iterate k ⟨n, hn⟩] at this⟩
   exact collatzConjectureT_implies_C hT
 
 /-- **Certificate transfer, Syracuse side** (the corollary's second
@@ -353,7 +353,7 @@ theorem transferSyr_holds : transferSyr := by
     obtain ⟨k, hk⟩ := hconv ⟨n, hn⟩
     exact ⟨k, by
       have := congrArg Subtype.val hk
-      rwa [oddSyr_iterate] at this⟩
+      rwa [oddSyr_iterate k ⟨n, hn⟩] at this⟩
   exact collatzConjectureSyr_implies_C hSyr
 
 /-- **Claim L25**: the two equivalences and the two schema-transfer

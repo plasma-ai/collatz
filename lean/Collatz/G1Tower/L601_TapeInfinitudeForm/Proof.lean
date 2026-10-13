@@ -44,7 +44,7 @@ lemma nuTerm_zero_of_true {w : Word} (h : w 0 = true) :
 
 lemma nuTerm_succ_of_false {w : Word} (h : w 0 = false) (k : ℕ) :
     nuTerm w (k + 1) = (2 : ℤ_[2]) * nuTerm (tail w) k := by
-  rw [nuTerm, nuTerm, ones_tail]
+  rw [nuTerm, nuTerm, ones_tail, bit_tail]
   simp [bit, h, tail, pow_succ]
   ring_nf
 
@@ -52,7 +52,7 @@ lemma nuTerm_succ_of_true {w : Word} (h : w 0 = true) (k : ℕ) :
     nuTerm w (k + 1) =
       (2 : ℤ_[2]) * (((threeUnit : ℤ_[2]ˣ)⁻¹ : ℤ_[2]ˣ) : ℤ_[2]) *
         nuTerm (tail w) k := by
-  rw [nuTerm, nuTerm, ones_tail]
+  rw [nuTerm, nuTerm, ones_tail, bit_tail]
   simp [bit, h, tail, pow_succ, pow_add]
   ring_nf
 

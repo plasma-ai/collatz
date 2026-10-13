@@ -192,7 +192,7 @@ theorem fullTerminalPath_word_eq_reverse
             (ndGeom2PredictableRootSideUnitChildIncidence.toPhysical
               (U.forwardFirstIncidence cap n
                 (ndGeom2PredictableRootSideBoundedOvershootIncidenceLabel z))) = _
-      rw [ih]
+      rw [ih (U.next (cap 0)) (ndGeom2RootSideCapTail cap) shift z]
       simp only [fullTerminalWord, forwardWord,
         ndGeom2PredictableRootSideBoundedOvershootIncidenceChronologicalWord,
         ndGeom2PredictableRootSideUnitChildIncidence_toPhysical_word,

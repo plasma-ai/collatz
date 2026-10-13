@@ -154,7 +154,8 @@ theorem forwardCore_depth_band
   | succ n ih =>
       have h := ih (U := U.next (cap 0)) (cap := ndGeom2RootSideCapTail cap) z hz.2.2
       simp only [forwardWord, List.length_append,
-        ndGeom2PredictableRootSideUnitChildIncidence_rootSideWord_length, coreBaseSum, coreWidthSum]
+        ndGeom2PredictableRootSideUnitChildIncidence_rootSideWord_length
+          (U.forwardFirstIncidence cap n z), coreBaseSum, coreWidthSum]
       have hl := hz.1
       have hu := hz.2.1
       constructor <;> omega

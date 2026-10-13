@@ -95,7 +95,7 @@ theorem l393Product_bounded_of_reciprocalConvergent {x : ℕ → ℝ}
   calc
     (∏ j ∈ Finset.range N, (1 + 1 / (3 * x j) : ℝ))
         ≤ ∏ j ∈ Finset.range N, Real.exp (1 / (3 * x j)) := by
-          apply Finset.prod_le_prod
+          apply Finset.prod_le_prod₀
           · intro j _hj
             have hxj := hx j
             positivity
