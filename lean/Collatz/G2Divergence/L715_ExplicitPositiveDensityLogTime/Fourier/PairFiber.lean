@@ -145,7 +145,7 @@ theorem taoSection7PascalSourcePMF_apply_toReal (b : ℕ) :
         ∑' p : {p : ℕ+ × ℕ+ //
           b = (p.1 : ℕ) + (p.2 : ℕ)},
           (taoSection7Geom2PairPMF p.1).toReal := by
-      simpa only [Set.indicator, Set.mem_setOf_eq, Set.coe_setOf] using
+      simpa only [Set.indicator, Set.mem_ofPred_eq, Set.coe_ofPred] using
         (tsum_subtype
           {p : ℕ+ × ℕ+ | b = (p.1 : ℕ) + (p.2 : ℕ)}
           (fun p => (taoSection7Geom2PairPMF p).toReal)).symm

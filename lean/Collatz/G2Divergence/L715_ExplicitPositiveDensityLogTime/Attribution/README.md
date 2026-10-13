@@ -15,7 +15,7 @@ this adaptation uses this repository's pinned toolchain and dependency lock.
 The 383 mapped support modules retain a selected subset of 3,165 authored
 upstream declarations, including 227 private declarations. Their statement
 text is preserved under the documented namespace relocation. Proof scripts
-were adjusted in 66 source files for the pinned toolchain, followed by five
+were adjusted in 85 source files for the pinned toolchain, followed by five
 small proof-expression replacements in four of those files. Eighteen retained
 source comments or docstrings were rewritten or removed to describe the
 excerpt accurately, and 49 more were changed only to American spelling. The

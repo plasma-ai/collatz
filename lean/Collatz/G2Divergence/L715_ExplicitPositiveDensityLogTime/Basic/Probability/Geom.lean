@@ -48,7 +48,7 @@ theorem geom2Nat_apply_toReal (n : ℕ) :
 
 theorem geom2PNat_apply_eq_geom2Nat_pred (a : ℕ+) :
     geom2PNat a = geom2Nat ((a : ℕ) - 1) := by
-  rw [geom2PNat, PMF.map_apply]
+  erw [geom2PNat, PMF.map_apply]
   rw [tsum_eq_single ((a : ℕ) - 1)]
   · have heq : a = (⟨(a : ℕ) - 1 + 1, Nat.succ_pos ((a : ℕ) - 1)⟩ : ℕ+) := by
       apply Subtype.ext
@@ -91,7 +91,7 @@ theorem geom4Nat_apply_toReal (n : ℕ) :
 
 theorem geom4PNat_apply_eq_geom4Nat_pred (j : ℕ+) :
     geom4PNat j = geom4Nat ((j : ℕ) - 1) := by
-  rw [geom4PNat, PMF.map_apply]
+  erw [geom4PNat, PMF.map_apply]
   rw [tsum_eq_single ((j : ℕ) - 1)]
   · have heq : j = (⟨(j : ℕ) - 1 + 1, Nat.succ_pos ((j : ℕ) - 1)⟩ : ℕ+) := by
       apply Subtype.ext
@@ -117,7 +117,7 @@ theorem geom4PNat_apply_toReal (j : ℕ+) :
 theorem geom4PNat_apply_nat_succ_toReal (n : ℕ) :
     (geom4PNat ⟨n + 1, Nat.succ_pos n⟩).toReal =
       (1 / 4 : ℝ) * (3 / 4 : ℝ) ^ n := by
-  simp [geom4PNat_apply_toReal]
+  simp [geom4PNat_apply_toReal ⟨n + 1, Nat.succ_pos n⟩]
 
 
 /-- Zero-based mass for the number of misses before the first `b_j = 3` hit. -/
@@ -164,12 +164,14 @@ theorem tsum_geom2_positive_odd_real :
 theorem tsum_geom2PNat_even_param_toReal :
     (∑' k : ℕ,
         (geom2PNat ⟨2 * k + 2, by omega⟩).toReal) = 1 / 3 := by
-  simpa [geom2PNat_apply_toReal] using tsum_geom2_positive_even_real
+  simpa [fun k : ℕ => geom2PNat_apply_toReal ⟨2 * k + 2, by omega⟩] using
+    tsum_geom2_positive_even_real
 
 theorem tsum_geom2PNat_odd_param_toReal :
     (∑' k : ℕ,
         (geom2PNat ⟨2 * k + 1, by omega⟩).toReal) = 2 / 3 := by
-  simpa [geom2PNat_apply_toReal] using tsum_geom2_positive_odd_real
+  simpa [fun k : ℕ => geom2PNat_apply_toReal ⟨2 * k + 1, by omega⟩] using
+    tsum_geom2_positive_odd_real
 
 
 end Tao

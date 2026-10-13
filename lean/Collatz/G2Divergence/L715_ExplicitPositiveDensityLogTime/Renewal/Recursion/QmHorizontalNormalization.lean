@@ -99,7 +99,7 @@ theorem taoSection7SourceActualQ_horizontalAdvance_le_normalized
   have hendpoint : endpoint omega = start + h := by
     ext
     · apply PNat.eq
-      simpa [h, r] using hendpoint_j
+      exact hendpoint_j
     · simp [h]
   have hQ := taoSection7SourceActualQ_add_hold_le_case1InvPow_mul_qmPrev
     (n := n) (A := A) (m := m) (xi := xi) (epsilon := epsilon)

@@ -168,7 +168,7 @@ theorem lemma79_canonical_someKey_step_of_cutoff_eq
       intro full
       by_cases hfull : taoSection7HoldListPMF B full = 0
       · simp [hfull]
-      · exact mul_le_mul_left' (hvalue full hfull) _
+      · exact mul_le_mul_right (hvalue full hfull) _
     have htoTower :
         lemma79PMFENNExpectation
             (taoSection7HoldListPMF B)
@@ -264,13 +264,13 @@ theorem lemma79_canonical_someKey_step_of_cutoff_eq
                 lemma79PMFENNExpectation
                   (lemma79RawHoldFirstPassagePrefixPMF J entry gap)
                   prefixWeight)) * prefactor :=
-          mul_le_mul_right' htower prefactor
+          mul_le_mul_left htower prefactor
         _ ≤ ((taoSection7HoldListPMF B).toOuterMeasure longAtom *
               (ENNReal.ofReal (Real.exp epsilon) *
                 ENNReal.ofReal lemma79R2ContractionFactor)) * prefactor :=
-          mul_le_mul_right'
-            (mul_le_mul_left'
-              (mul_le_mul_left' hprefix
+          mul_le_mul_left
+            (mul_le_mul_right
+              (mul_le_mul_right hprefix
                 (ENNReal.ofReal (Real.exp epsilon)))
               ((taoSection7HoldListPMF B).toOuterMeasure longAtom))
             prefactor
@@ -280,7 +280,7 @@ theorem lemma79_canonical_someKey_step_of_cutoff_eq
           ac_rfl
         _ ≤ (taoSection7HoldListPMF B).toOuterMeasure longAtom *
               ENNReal.ofReal (Real.exp epsilon) :=
-          mul_le_mul_left' hscalarENN _
+          mul_le_mul_right hscalarENN _
     have hExpPull :=
       lemma79_holdList_keyAtom_cutoffTailMomentENN_expectation_eq_of_le
         hJB origin family hpair (some (p, entryPoint))

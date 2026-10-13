@@ -23,26 +23,36 @@ contain no dependency on a private checkout or a previous run.
 
 ## Proof-script adjustments
 
-Proof scripts in 66 selected source files were adjusted from the upstream Lean
-4.30.0-rc2 environment to this repository's pinned toolchain. The 101 changed
+Proof scripts in 85 selected source files were adjusted from the upstream Lean
+4.30.0-rc2 environment to this repository's pinned toolchain. The 140 changed
 text groups mostly replace proof normalization (`simpa`, `convert`, `ext`, or
 `dsimp`) with existing proof terms, explicit definition/projection rewrites, or
-congruence. The groups count contiguous textual changes, not mathematical
+congruence; others use Mathlib's renamed lemmas or pass explicit arguments to
+`rw` and `simp`. The groups count contiguous textual changes, not mathematical
 results. Declaration headers are unchanged. Exact source-form text is recorded
 in `toolchain_proof_adjustments` in the JSON record.
 
 | Native support file | Changed text groups |
 | --- | ---: |
+| [Basic/Probability/CountableMarkov.lean](../Basic/Probability/CountableMarkov.lean) | 1 |
+| [Basic/Probability/Geom.lean](../Basic/Probability/Geom.lean) | 5 |
+| [Basic/Probability/Geom2CenteredMoment.lean](../Basic/Probability/Geom2CenteredMoment.lean) | 1 |
 | [Basic/Probability/Geom2ListProjectivity.lean](../Basic/Probability/Geom2ListProjectivity.lean) | 2 |
 | [Basic/Probability/PascalPrime.lean](../Basic/Probability/PascalPrime.lean) | 1 |
-| [Counting/RootUniformGroupedCapacity.lean](../Counting/RootUniformGroupedCapacity.lean) | 2 |
+| [Counting/RootSideGeometricFullTerminalCount.lean](../Counting/RootSideGeometricFullTerminalCount.lean) | 1 |
+| [Counting/RootSideGeometricHistogramCapacity.lean](../Counting/RootSideGeometricHistogramCapacity.lean) | 2 |
+| [Counting/RootUniformCoreCapacity.lean](../Counting/RootUniformCoreCapacity.lean) | 1 |
+| [Counting/RootUniformGroupedCapacity.lean](../Counting/RootUniformGroupedCapacity.lean) | 4 |
+| [Fourier/Character.lean](../Fourier/Character.lean) | 1 |
 | [Fourier/Lemma74/CanonicalClaimStar.lean](../Fourier/Lemma74/CanonicalClaimStar.lean) | 7 |
 | [Fourier/Lemma74/CanonicalCoherence.lean](../Fourier/Lemma74/CanonicalCoherence.lean) | 3 |
 | [Fourier/Lemma74/ClaimStarMetric.lean](../Fourier/Lemma74/ClaimStarMetric.lean) | 2 |
 | [Fourier/Lemma74/ClaimStarPropagation.lean](../Fourier/Lemma74/ClaimStarPropagation.lean) | 1 |
-| [Fourier/PairExpansion.lean](../Fourier/PairExpansion.lean) | 1 |
+| [Fourier/PairExpansion.lean](../Fourier/PairExpansion.lean) | 2 |
+| [Fourier/PairExpectation.lean](../Fourier/PairExpectation.lean) | 1 |
 | [Fourier/PairFiber.lean](../Fourier/PairFiber.lean) | 1 |
 | [Fourier/SChiActualQ.lean](../Fourier/SChiActualQ.lean) | 1 |
+| [Fourier/SourceFThreeQFinite.lean](../Fourier/SourceFThreeQFinite.lean) | 1 |
 | [Mixing/AmbientTailDFT.lean](../Mixing/AmbientTailDFT.lean) | 1 |
 | [Mixing/ConductorDFT.lean](../Mixing/ConductorDFT.lean) | 1 |
 | [Mixing/ConductorProjectivity.lean](../Mixing/ConductorProjectivity.lean) | 1 |
@@ -58,6 +68,7 @@ in `toolchain_proof_adjustments` in the JSON record.
 | [Renewal/FirstPassage/SignedCenterSum.lean](../Renewal/FirstPassage/SignedCenterSum.lean) | 1 |
 | [Renewal/FirstPassage/SignedTotal.lean](../Renewal/FirstPassage/SignedTotal.lean) | 2 |
 | [Renewal/FirstPassage/Tails.lean](../Renewal/FirstPassage/Tails.lean) | 3 |
+| [Renewal/FirstPassage/Terminal.lean](../Renewal/FirstPassage/Terminal.lean) | 1 |
 | [Renewal/FreshEndpoint/Closeout.lean](../Renewal/FreshEndpoint/Closeout.lean) | 1 |
 | [Renewal/FreshEndpoint/Count.lean](../Renewal/FreshEndpoint/Count.lean) | 1 |
 | [Renewal/FreshEndpoint/EStarFiber.lean](../Renewal/FreshEndpoint/EStarFiber.lean) | 1 |
@@ -67,16 +78,22 @@ in `toolchain_proof_adjustments` in the JSON record.
 | [Renewal/FreshEndpoint/Tower.lean](../Renewal/FreshEndpoint/Tower.lean) | 1 |
 | [Renewal/GeometryBridge.lean](../Renewal/GeometryBridge.lean) | 2 |
 | [Renewal/Holds/IID.lean](../Renewal/Holds/IID.lean) | 1 |
+| [Renewal/Holds/ListHorizontalTail.lean](../Renewal/Holds/ListHorizontalTail.lean) | 1 |
 | [Renewal/Holds/ListVerticalTail.lean](../Renewal/Holds/ListVerticalTail.lean) | 1 |
 | [Renewal/Holds/PMF.lean](../Renewal/Holds/PMF.lean) | 1 |
 | [Renewal/Outer/Outer736HoldExpectation.lean](../Renewal/Outer/Outer736HoldExpectation.lean) | 1 |
+| [Renewal/Recursion/QmHorizontalNormalization.lean](../Renewal/Recursion/QmHorizontalNormalization.lean) | 1 |
 | [Renewal/Recursion/StoppedApprox.lean](../Renewal/Recursion/StoppedApprox.lean) | 2 |
+| [Renewal/Restart/AllRBound.lean](../Renewal/Restart/AllRBound.lean) | 1 |
 | [Renewal/Restart/FirstEntryCount.lean](../Renewal/Restart/FirstEntryCount.lean) | 2 |
 | [Renewal/Restart/InclusiveTrace.lean](../Renewal/Restart/InclusiveTrace.lean) | 1 |
-| [Renewal/Restart/OneStepBound.lean](../Renewal/Restart/OneStepBound.lean) | 1 |
+| [Renewal/Restart/NativeMarkov.lean](../Renewal/Restart/NativeMarkov.lean) | 2 |
+| [Renewal/Restart/OneStepBound.lean](../Renewal/Restart/OneStepBound.lean) | 5 |
+| [Renewal/Restart/PostExitFreshTail.lean](../Renewal/Restart/PostExitFreshTail.lean) | 1 |
 | [Renewal/Restart/R2MasterAtom.lean](../Renewal/Restart/R2MasterAtom.lean) | 1 |
 | [Renewal/Restart/Recurrence.lean](../Renewal/Restart/Recurrence.lean) | 1 |
 | [Renewal/SeparatedWindow/Flattening.lean](../Renewal/SeparatedWindow/Flattening.lean) | 1 |
+| [Renewal/SourceListBridge.lean](../Renewal/SourceListBridge.lean) | 6 |
 | [Renewal/SourceRegeneration.lean](../Renewal/SourceRegeneration.lean) | 1 |
 | [Section8/Canonical/Case1Threshold.lean](../Section8/Canonical/Case1Threshold.lean) | 1 |
 | [Section8/Canonical/Case2Threshold.lean](../Section8/Canonical/Case2Threshold.lean) | 1 |
@@ -93,7 +110,10 @@ in `toolchain_proof_adjustments` in the JSON record.
 | [Time/WholeHistoryOrdinaryClock.lean](../Time/WholeHistoryOrdinaryClock.lean) | 3 |
 | [Transfer/BinaryAtomHeight.lean](../Transfer/BinaryAtomHeight.lean) | 1 |
 | [Transfer/CommonZ/KCapLongTailFiberCentering.lean](../Transfer/CommonZ/KCapLongTailFiberCentering.lean) | 1 |
+| [Transfer/CoreBackwardMean.lean](../Transfer/CoreBackwardMean.lean) | 3 |
 | [Transfer/CoreSummedVariation.lean](../Transfer/CoreSummedVariation.lean) | 3 |
+| [Transfer/CoreVariation.lean](../Transfer/CoreVariation.lean) | 1 |
+| [Transfer/ExplicitCoreProduct.lean](../Transfer/ExplicitCoreProduct.lean) | 1 |
 | [Transfer/ReferenceDensityTransport.lean](../Transfer/ReferenceDensityTransport.lean) | 2 |
 | [Transfer/RootSide/BoundedOvershootPhysicalIncidence.lean](../Transfer/RootSide/BoundedOvershootPhysicalIncidence.lean) | 2 |
 | [Transfer/RootSide/GeometricSynchronizedIntervals.lean](../Transfer/RootSide/GeometricSynchronizedIntervals.lean) | 1 |

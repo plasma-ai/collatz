@@ -386,8 +386,8 @@ theorem forwardCoreMarkedMass_eq_backwardMark
       simp only [forwardCoreMarkedMass, forwardCore, forwardIterate, forwardAncestor,
         if_true, ndRootCoreBackwardMark, ndRootCoreBackwardConductor]
       apply Finset.sum_congr
-      · ext; simp
-      · intro i _; rfl
+      · rfl
+      · intro i _; exact ite_eq_left trivial
   | succ n ih =>
       letI := U.state.labelFintype
       let V := U.next (cap 0)
@@ -400,8 +400,10 @@ theorem forwardCoreMarkedMass_eq_backwardMark
         unfold forwardCoreMarkedMass
         apply Finset.sum_congr rfl
         intro z _
+        rw [forwardCore, forwardFirstIncidence]
         simp only [forwardCore, forwardAncestor, forwardIterate,
-          theta', ndRootCoreWordFilter, ndGeom2PredictableRootSideUnitChildIncidence_rootSideWord_length,
+          theta', ndRootCoreWordFilter, ndGeom2PredictableRootSideUnitChildIncidence_rootSideWord_length
+            ((U.next (cap 0)).forwardAncestor (ndGeom2RootSideCapTail cap) n z),
           forwardFirstIncidence, V]
         split_ifs <;> simp_all
       rw [hstep, ih V (ndGeom2RootSideCapTail cap) theta']

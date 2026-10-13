@@ -323,7 +323,7 @@ theorem lemma77_tsum_terminalCoordinateMass_eq_ofReal_terminalSplitMass
           (lemma77HorizontalShift732 (r : ℤ) q) (s - lp))
     · exact lemma77EndpointTerminalSplitRow_summable start r s overshoot
   rw [hreal]
-  unfold Lemma77TerminalCoordinate
+  unfold Lemma77TerminalCoordinate lemma77TerminalCoordinateMass
   rw [ENNReal.tsum_sigma']
   apply tsum_congr
   intro q

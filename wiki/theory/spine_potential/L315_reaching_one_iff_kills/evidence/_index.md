@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z
-updated: 2026-10-08T00:02:50Z
+updated: 2026-10-13T20:38:33Z
 ---
 
 # theory/spine_potential/L315_reaching_one_iff_kills/evidence
@@ -22,7 +22,8 @@ of `Collatz.L315.claim` as of 2026-09-17T18:18:48Z -- the reviewer's
 report (verdict refutation-failed) and the separate grader's grade
 (PASS, tier 2 asserted), by fresh-context sessions identified by role
 and model -- with the non-author clean-checkout gate recorded at
-filing.
+filing; clean_gate/ holds the non-author clean gate of 2026-10-13
+of the Lean v4.34.1 tree.
 
 ***
 

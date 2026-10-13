@@ -88,7 +88,7 @@ theorem shortcut_negative_cycle_of_traversal (X : ℕ → ℤ) (n k : ℕ)
   have hprod : (∏ j ∈ shortcutTraversalOddPositions X n,
       (1 + 1 / (3 * (X j : ℚ)))) < (1 : ℚ) := by
     simpa only [Finset.prod_const_one] using
-      (Finset.prod_lt_prod_of_nonempty
+      (Finset.prod_lt_prod_of_nonempty₀
         (f := fun j => 1 + 1 / (3 * (X j : ℚ))) (g := fun _ => (1 : ℚ))
         (fun j hj => by linarith [(hfactor j hj).1])
         (fun j hj => (hfactor j hj).2) hnonempty)

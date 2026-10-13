@@ -273,7 +273,7 @@ private theorem taoSection7Char_add {n : ℕ} (ξ x y : ZMod (3 ^ n)) :
 
 private theorem norm_taoForwardDFTKernel {n : ℕ} (x ξ : ZMod (3 ^ n)) :
     ‖taoForwardDFTKernel x ξ‖ = 1 := by
-  simp [taoForwardDFTKernel, ZMod.stdAddChar]
+  simp [taoForwardDFTKernel, ZMod.stdAddChar_apply]
 
 /-- The two-point conditional average from Tao equation (7.4) at `b = 3`. -/
 noncomputable def taoSection7PairAverage

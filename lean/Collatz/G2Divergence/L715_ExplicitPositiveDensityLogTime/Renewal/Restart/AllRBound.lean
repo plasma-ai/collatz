@@ -46,7 +46,7 @@ theorem lemma79PMFENNExpectation_le_const
       unfold lemma79PMFENNExpectation
       apply ENNReal.tsum_le_tsum
       intro omega
-      exact mul_le_mul_left' (hF omega) _
+      exact mul_le_mul_right (hF omega) _
     _ = (∑' omega, mu omega) * C := by
       unfold lemma79PMFENNExpectation
       exact ENNReal.tsum_mul_right

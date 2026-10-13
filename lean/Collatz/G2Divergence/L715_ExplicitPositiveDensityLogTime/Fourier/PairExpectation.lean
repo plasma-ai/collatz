@@ -327,7 +327,7 @@ private theorem taoSection7PairExpansionExpectation_add_two_eq_pair_tsum
         refine Summable.of_norm_bounded hmass ?_
         intro x
         rw [norm_mul, norm_mul, norm_mul,
-          norm_taoSection7PairExpansionFrom_eq_one]
+          norm_taoSection7PairExpansionFrom_eq_one N xi ⟨(j : ℕ) + 1, by omega⟩]
         have hphase : ‖taoSection7PairPhase N xi
             (taoSection7PairX N j
               (Int.ofNat (s + (x.1.1 : ℕ) + (x.1.2 : ℕ)))) x.1.2‖ = 1 := by

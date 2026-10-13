@@ -274,8 +274,8 @@ theorem fullTerminalPath_history_floor_4096
         (Nat.pow_le_pow_right (by norm_num) (U.floor_le_base i)).trans (U.state.rootLower i)
       have hb : ∀ _ : U.state.Label, 9 ≤ U.floor := fun _ => by
         have h := U.floor_twoHundred; omega
-      simp only [fullTerminalPath, NDGeom2RootSideSyracusePath.appendRootSideIncidence_depth,
-        NDGeom2RootSideSyracusePath.nil, Nat.zero_add]
+      simp only [fullTerminalPath, NDGeom2RootSideSyracusePath.nil]
+      erw [NDGeom2RootSideSyracusePath.appendRootSideIncidence_depth, Nat.zero_add]
       exact rootSidePhysicalBlock_history_floor_4096 U.state.root_odd hb hroot z
   | succ n ih =>
       have hroot : ∀ i, 16 ^ U.floor ≤ U.state.root i := fun i =>

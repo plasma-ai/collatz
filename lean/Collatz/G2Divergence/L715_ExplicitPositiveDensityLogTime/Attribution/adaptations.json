@@ -20,11 +20,77 @@
   },
   "toolchain_proof_adjustments": {
     "upstream_lean_toolchain": "leanprover/lean4:v4.30.0-rc2",
-    "native_lean_toolchain": "leanprover/lean4:v4.32.0-rc1",
-    "file_count": 66,
-    "changed_text_group_count": 101,
+    "native_lean_toolchain": "leanprover/lean4:v4.34.1",
+    "file_count": 85,
+    "changed_text_group_count": 140,
     "text_convention": "Exact before/after changed-line groups in selected source excerpts, before namespace/import relocation; excerpt line numbers are one-based. These adjustments change proof scripts, not declaration statements.",
     "files": [
+      {
+        "source_module": "Erdos1135.Tao.Probability.CountableMarkov",
+        "source_path": "Erdos1135/Tao/Probability/CountableMarkov.lean",
+        "native_path": "Basic/Probability/CountableMarkov.lean",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    exact mul_le_mul_left' hcut _\n",
+            "after": "    exact mul_le_mul_right hcut _\n",
+            "before_excerpt_line": 116,
+            "after_excerpt_line": 116
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Probability.Geom",
+        "source_path": "Erdos1135/Tao/Probability/Geom.lean",
+        "native_path": "Basic/Probability/Geom.lean",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "  rw [geom2PNat, PMF.map_apply]\n",
+            "after": "  erw [geom2PNat, PMF.map_apply]\n",
+            "before_excerpt_line": 37,
+            "after_excerpt_line": 37
+          },
+          {
+            "before": "  rw [geom4PNat, PMF.map_apply]\n",
+            "after": "  erw [geom4PNat, PMF.map_apply]\n",
+            "before_excerpt_line": 80,
+            "after_excerpt_line": 80
+          },
+          {
+            "before": "  simp [geom4PNat_apply_toReal]\n",
+            "after": "  simp [geom4PNat_apply_toReal ⟨n + 1, Nat.succ_pos n⟩]\n",
+            "before_excerpt_line": 106,
+            "after_excerpt_line": 106
+          },
+          {
+            "before": "  simpa [geom2PNat_apply_toReal] using tsum_geom2_positive_even_real\n",
+            "after": "  simpa [fun k : ℕ => geom2PNat_apply_toReal ⟨2 * k + 2, by omega⟩] using\n    tsum_geom2_positive_even_real\n",
+            "before_excerpt_line": 153,
+            "after_excerpt_line": 153
+          },
+          {
+            "before": "  simpa [geom2PNat_apply_toReal] using tsum_geom2_positive_odd_real\n",
+            "after": "  simpa [fun k : ℕ => geom2PNat_apply_toReal ⟨2 * k + 1, by omega⟩] using\n    tsum_geom2_positive_odd_real\n",
+            "before_excerpt_line": 158,
+            "after_excerpt_line": 159
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Probability.Geom2CenteredMoment",
+        "source_path": "Erdos1135/Tao/Probability/Geom2CenteredMoment.lean",
+        "native_path": "Basic/Probability/Geom2CenteredMoment.lean",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "      · simp [geom2PNatListPMF, taoGeom2CenteredListWeight]\n",
+            "after": "      · simp [geom2PNatListPMF, taoGeom2CenteredListWeight, taoTupleWeight]\n",
+            "before_excerpt_line": 211,
+            "after_excerpt_line": 211
+          }
+        ]
+      },
       {
         "source_module": "Erdos1135.Tao.Probability.Geom2ListProjectivity",
         "source_path": "Erdos1135/Tao/Probability/Geom2ListProjectivity.lean",
@@ -60,6 +126,54 @@
         ]
       },
       {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideGeometricFullTerminalCount",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideGeometricFullTerminalCount.lean",
+        "native_path": "Counting/RootSideGeometricFullTerminalCount.lean",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "      rw [ih]\n",
+            "after": "      rw [ih (U.next (cap 0)) (ndGeom2RootSideCapTail cap) shift z]\n",
+            "before_excerpt_line": 181,
+            "after_excerpt_line": 181
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideGeometricHistogramCapacity",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideGeometricHistogramCapacity.lean",
+        "native_path": "Counting/RootSideGeometricHistogramCapacity.lean",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "      rw [ih]\n",
+            "after": "      rw [ih (U.next (cap 0)) (ndGeom2RootSideCapTail cap) z]\n",
+            "before_excerpt_line": 182,
+            "after_excerpt_line": 182
+          },
+          {
+            "before": "",
+            "after": "      rfl\n",
+            "before_excerpt_line": 186,
+            "after_excerpt_line": 186
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootUniformCoreCapacity",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootUniformCoreCapacity.lean",
+        "native_path": "Counting/RootUniformCoreCapacity.lean",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "        ndGeom2PredictableRootSideUnitChildIncidence_rootSideWord_length, coreBaseSum, coreWidthSum]\n",
+            "after": "        ndGeom2PredictableRootSideUnitChildIncidence_rootSideWord_length\n          (U.forwardFirstIncidence cap n z), coreBaseSum, coreWidthSum]\n",
+            "before_excerpt_line": 143,
+            "after_excerpt_line": 143
+          }
+        ]
+      },
+      {
         "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootUniformGroupedCapacity",
         "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootUniformGroupedCapacity.lean",
         "native_path": "Counting/RootUniformGroupedCapacity.lean",
@@ -72,9 +186,35 @@
             "after_excerpt_line": 55
           },
           {
+            "before": "      rw [unitIncidenceAtom_eq_rootUniformWordAtom] at h\n",
+            "after": "      rw [unitIncidenceAtom_eq_rootUniformWordAtom (U.forwardFirstIncidence cap n z)] at h\n",
+            "before_excerpt_line": 222,
+            "after_excerpt_line": 224
+          },
+          {
             "before": "      (M : ℝ) := by simpa [forwardWord, forwardAncestor, forwardFirstIncidence] using ha\n",
             "after": "      (M : ℝ) := by simpa [forwardWord, forwardAncestor, forwardFirstIncidence, forwardIterate, W, M, N] using ha\n",
             "before_excerpt_line": 260,
+            "after_excerpt_line": 262
+          },
+          {
+            "before": "        rw [ndGeom2PredictableRootSideUnitChildIncidence_rootSideWord_length]\n",
+            "after": "        rw [ndGeom2PredictableRootSideUnitChildIncidence_rootSideWord_length iz]\n",
+            "before_excerpt_line": 285,
+            "after_excerpt_line": 287
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Fourier.Section7Character",
+        "source_path": "Erdos1135/Tao/Fourier/Section7Character.lean",
+        "native_path": "Fourier/Character.lean",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "  simp [taoForwardDFTKernel, ZMod.stdAddChar]\n",
+            "after": "  simp [taoForwardDFTKernel, ZMod.stdAddChar_apply]\n",
+            "before_excerpt_line": 262,
             "after_excerpt_line": 262
           }
         ]
@@ -200,6 +340,26 @@
             "after": "  simpa [taoTupleWeight, ← List.map_eq_flatMap, List.map_take,\n    Function.comp_def] using hsum\n",
             "before_excerpt_line": 74,
             "after_excerpt_line": 74
+          },
+          {
+            "before": "      rw [ih]\n",
+            "after": "      rw [ih ⟨(j : ℕ) + 1, by omega⟩]\n",
+            "before_excerpt_line": 260,
+            "after_excerpt_line": 261
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Fourier.Section7PairExpectation",
+        "source_path": "Erdos1135/Tao/Fourier/Section7PairExpectation.lean",
+        "native_path": "Fourier/PairExpectation.lean",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "          norm_taoSection7PairExpansionFrom_eq_one]\n",
+            "after": "          norm_taoSection7PairExpansionFrom_eq_one N xi ⟨(j : ℕ) + 1, by omega⟩]\n",
+            "before_excerpt_line": 316,
+            "after_excerpt_line": 316
           }
         ]
       },
@@ -211,7 +371,7 @@
         "edits": [
           {
             "before": "      simpa only [Set.indicator, Set.mem_setOf_eq] using\n",
-            "after": "      simpa only [Set.indicator, Set.mem_setOf_eq, Set.coe_setOf] using\n",
+            "after": "      simpa only [Set.indicator, Set.mem_ofPred_eq, Set.coe_ofPred] using\n",
             "before_excerpt_line": 134,
             "after_excerpt_line": 134
           }
@@ -228,6 +388,20 @@
             "after": "                    calc\n                      K + 1 = 1 + K := Nat.add_comm K 1\n                      _ ≤ (p.j : ℕ) + K := Nat.add_le_add_right p.j.property K)]\n",
             "before_excerpt_line": 425,
             "after_excerpt_line": 425
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Fourier.Section7SourceFThreeQFinite",
+        "source_path": "Erdos1135/Tao/Fourier/Section7SourceFThreeQFinite.lean",
+        "native_path": "Fourier/SourceFThreeQFinite.lean",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "  simp [taoForwardDFTKernel, ZMod.stdAddChar]\n",
+            "after": "  simp [taoForwardDFTKernel, ZMod.stdAddChar_apply]\n",
+            "before_excerpt_line": 33,
+            "after_excerpt_line": 33
           }
         ]
       },
@@ -484,6 +658,20 @@
         ]
       },
       {
+        "source_module": "Erdos1135.Tao.Renewal.CanonicalFirstPassageTerminal",
+        "source_path": "Erdos1135/Tao/Renewal/CanonicalFirstPassageTerminal.lean",
+        "native_path": "Renewal/FirstPassage/Terminal.lean",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "  unfold Lemma77TerminalCoordinate\n",
+            "after": "  unfold Lemma77TerminalCoordinate lemma77TerminalCoordinateMass\n",
+            "before_excerpt_line": 312,
+            "after_excerpt_line": 312
+          }
+        ]
+      },
+      {
         "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshCloseout",
         "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshCloseout.lean",
         "native_path": "Renewal/FreshEndpoint/Closeout.lean",
@@ -628,6 +816,20 @@
         ]
       },
       {
+        "source_module": "Erdos1135.Tao.Renewal.HoldListHorizontalTail",
+        "source_path": "Erdos1135/Tao/Renewal/HoldListHorizontalTail.lean",
+        "native_path": "Renewal/Holds/ListHorizontalTail.lean",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "        mul_le_mul_right' ((taoSection7HoldListPMF P).toOuterMeasure.mono hsubset) _\n",
+            "after": "        mul_le_mul_left ((taoSection7HoldListPMF P).toOuterMeasure.mono hsubset) _\n",
+            "before_excerpt_line": 80,
+            "after_excerpt_line": 80
+          }
+        ]
+      },
+      {
         "source_module": "Erdos1135.Tao.Renewal.HoldListVerticalTail",
         "source_path": "Erdos1135/Tao/Renewal/HoldListVerticalTail.lean",
         "native_path": "Renewal/Holds/ListVerticalTail.lean",
@@ -670,6 +872,20 @@
         ]
       },
       {
+        "source_module": "Erdos1135.Tao.Renewal.QmHorizontalNormalization",
+        "source_path": "Erdos1135/Tao/Renewal/QmHorizontalNormalization.lean",
+        "native_path": "Renewal/Recursion/QmHorizontalNormalization.lean",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "      simpa [h, r] using hendpoint_j\n",
+            "after": "      exact hendpoint_j\n",
+            "before_excerpt_line": 88,
+            "after_excerpt_line": 88
+          }
+        ]
+      },
+      {
         "source_module": "Erdos1135.Tao.Renewal.QStoppedApprox",
         "source_path": "Erdos1135/Tao/Renewal/QStoppedApprox.lean",
         "native_path": "Renewal/Recursion/StoppedApprox.lean",
@@ -686,6 +902,20 @@
             "after": "    exact taoSection7HoldSourcePrefixListPMF_map_holdPoint_eq N\n",
             "before_excerpt_line": 192,
             "after_excerpt_line": 192
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.Lemma79AllRBound",
+        "source_path": "Erdos1135/Tao/Renewal/Lemma79AllRBound.lean",
+        "native_path": "Renewal/Restart/AllRBound.lean",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "      exact mul_le_mul_left' (hF omega) _\n",
+            "after": "      exact mul_le_mul_right (hF omega) _\n",
+            "before_excerpt_line": 35,
+            "after_excerpt_line": 35
           }
         ]
       },
@@ -724,16 +954,74 @@
         ]
       },
       {
+        "source_module": "Erdos1135.Tao.Renewal.Lemma79NativeMarkov",
+        "source_path": "Erdos1135/Tao/Renewal/Lemma79NativeMarkov.lean",
+        "native_path": "Renewal/Restart/NativeMarkov.lean",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "    exact mul_le_mul_left' hcutoff _\n",
+            "after": "    exact mul_le_mul_right hcutoff _\n",
+            "before_excerpt_line": 40,
+            "after_excerpt_line": 40
+          },
+          {
+            "before": "    exact mul_le_mul_left' hcutoff _\n",
+            "after": "    exact mul_le_mul_right hcutoff _\n",
+            "before_excerpt_line": 60,
+            "after_excerpt_line": 60
+          }
+        ]
+      },
+      {
         "source_module": "Erdos1135.Tao.Renewal.Lemma79OneStepBound",
         "source_path": "Erdos1135/Tao/Renewal/Lemma79OneStepBound.lean",
         "native_path": "Renewal/Restart/OneStepBound.lean",
         "declaration_headers_preserved": true,
         "edits": [
           {
+            "before": "      · exact mul_le_mul_left' (hvalue full hfull) _\n",
+            "after": "      · exact mul_le_mul_right (hvalue full hfull) _\n",
+            "before_excerpt_line": 157,
+            "after_excerpt_line": 157
+          },
+          {
             "before": "      simpa [family, longAtom, towerIntegrand] using\n",
             "after": "      simpa [family, longAtom, towerIntegrand, entry] using\n",
             "before_excerpt_line": 194,
             "after_excerpt_line": 194
+          },
+          {
+            "before": "          mul_le_mul_right' htower prefactor\n",
+            "after": "          mul_le_mul_left htower prefactor\n",
+            "before_excerpt_line": 253,
+            "after_excerpt_line": 253
+          },
+          {
+            "before": "          mul_le_mul_right'\n            (mul_le_mul_left'\n              (mul_le_mul_left' hprefix\n",
+            "after": "          mul_le_mul_left\n            (mul_le_mul_right\n              (mul_le_mul_right hprefix\n",
+            "before_excerpt_line": 257,
+            "after_excerpt_line": 257
+          },
+          {
+            "before": "          mul_le_mul_left' hscalarENN _\n",
+            "after": "          mul_le_mul_right hscalarENN _\n",
+            "before_excerpt_line": 269,
+            "after_excerpt_line": 269
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.Lemma79PostExitFreshTail",
+        "source_path": "Erdos1135/Tao/Renewal/Lemma79PostExitFreshTail.lean",
+        "native_path": "Renewal/Restart/PostExitFreshTail.lean",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "      mul_le_mul_left' htower _\n",
+            "after": "      mul_le_mul_right htower _\n",
+            "before_excerpt_line": 202,
+            "after_excerpt_line": 202
           }
         ]
       },
@@ -776,6 +1064,50 @@
             "after": "      simpa only [Function.comp_def] using\n",
             "before_excerpt_line": 63,
             "after_excerpt_line": 63
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.SourceListBridge",
+        "source_path": "Erdos1135/Tao/Renewal/SourceListBridge.lean",
+        "native_path": "Renewal/SourceListBridge.lean",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "",
+            "after": "  have hshift : ∀ (i : ℕ+) (m : ℕ),\n      ((taoSection7ShiftIndex i m : ℕ+) : ℕ) = (i : ℕ) + m := fun _ _ => rfl\n",
+            "before_excerpt_line": 53,
+            "after_excerpt_line": 53
+          },
+          {
+            "before": "    simp [taoSection7ShiftIndex]\n",
+            "after": "    simp [hshift]\n",
+            "before_excerpt_line": 61,
+            "after_excerpt_line": 63
+          },
+          {
+            "before": "",
+            "after": "      rfl\n",
+            "before_excerpt_line": 92,
+            "after_excerpt_line": 94
+          },
+          {
+            "before": "        simpa [taoSection7ShiftIndex, Nat.add_assoc] using\n",
+            "after": "        exact\n",
+            "before_excerpt_line": 110,
+            "after_excerpt_line": 113
+          },
+          {
+            "before": "",
+            "after": "        exact (ite_eq_left hw').symm\n",
+            "before_excerpt_line": 130,
+            "after_excerpt_line": 133
+          },
+          {
+            "before": "",
+            "after": "        exact (ite_eq_right hw').symm\n",
+            "before_excerpt_line": 136,
+            "after_excerpt_line": 140
           }
         ]
       },
@@ -999,7 +1331,7 @@
           },
           {
             "before": "      simpa only [fullTerminalPath, NDGeom2RootSideSyracusePath.appendRootSideIncidence_depth,\n        NDGeom2RootSideSyracusePath.nil, Nat.zero_add] using\n        rootSidePhysicalBlock_history_floor_4096 U.state.root_odd hb hroot z\n",
-            "after": "      simp only [fullTerminalPath, NDGeom2RootSideSyracusePath.appendRootSideIncidence_depth,\n        NDGeom2RootSideSyracusePath.nil, Nat.zero_add]\n      exact rootSidePhysicalBlock_history_floor_4096 U.state.root_odd hb hroot z\n",
+            "after": "      simp only [fullTerminalPath, NDGeom2RootSideSyracusePath.nil]\n      erw [NDGeom2RootSideSyracusePath.appendRootSideIncidence_depth, Nat.zero_add]\n      exact rootSidePhysicalBlock_history_floor_4096 U.state.root_odd hb hroot z\n",
             "before_excerpt_line": 261,
             "after_excerpt_line": 263
           }
@@ -1034,6 +1366,32 @@
         ]
       },
       {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricCoreBackwardMean",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricCoreBackwardMean.lean",
+        "native_path": "Transfer/CoreBackwardMean.lean",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "      · ext; simp\n      · intro i _; rfl\n",
+            "after": "      · rfl\n      · intro i _; exact ite_eq_left trivial\n",
+            "before_excerpt_line": 375,
+            "after_excerpt_line": 375
+          },
+          {
+            "before": "",
+            "after": "        rw [forwardCore, forwardFirstIncidence]\n",
+            "before_excerpt_line": 389,
+            "after_excerpt_line": 389
+          },
+          {
+            "before": "          theta', ndRootCoreWordFilter, ndGeom2PredictableRootSideUnitChildIncidence_rootSideWord_length,\n",
+            "after": "          theta', ndRootCoreWordFilter, ndGeom2PredictableRootSideUnitChildIncidence_rootSideWord_length\n            ((U.next (cap 0)).forwardAncestor (ndGeom2RootSideCapTail cap) n z),\n",
+            "before_excerpt_line": 390,
+            "after_excerpt_line": 391
+          }
+        ]
+      },
+      {
         "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricCoreSummedVariation",
         "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricCoreSummedVariation.lean",
         "native_path": "Transfer/CoreSummedVariation.lean",
@@ -1056,6 +1414,34 @@
             "after": "      ((2 : ℝ) ^ (b + 1) + (16 : ℝ) ^ b)) * (2 / 3 : ℝ))).congr\n  intro n\n",
             "before_excerpt_line": 337,
             "after_excerpt_line": 337
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricCoreVariation",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricCoreVariation.lean",
+        "native_path": "Transfer/CoreVariation.lean",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "      ndRootCoreWordFilter, ndGeom2PredictableRootSideUnitChildIncidence_rootSideWord_length,\n",
+            "after": "      ndRootCoreWordFilter, ndGeom2PredictableRootSideUnitChildIncidence_rootSideWord_length\n        ((U.forwardLastIncidenceEquiv cap n) z),\n",
+            "before_excerpt_line": 129,
+            "after_excerpt_line": 129
+          }
+        ]
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricExplicitCoreProduct",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricExplicitCoreProduct.lean",
+        "native_path": "Transfer/ExplicitCoreProduct.lean",
+        "declaration_headers_preserved": true,
+        "edits": [
+          {
+            "before": "      Finset.prod_le_one (fun j _ => h0 j) (fun j _ => h1 j)\n",
+            "after": "      Finset.prod_le_one₀ (fun j _ => h0 j) (fun j _ => h1 j)\n",
+            "before_excerpt_line": 89,
+            "after_excerpt_line": 89
           }
         ]
       },

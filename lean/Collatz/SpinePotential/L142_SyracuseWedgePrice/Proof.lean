@@ -132,7 +132,7 @@ theorem rate_bound (hs : IsSpan a b x v) (hoff : OffBase x)
       ≤ d ^ p * ∏ j : Fin p, x j.castSucc := by
     have h1 : ∏ j : Fin p, (c * (a * x j.castSucc + b))
         ≤ ∏ j : Fin p, (d * x j.castSucc) :=
-      Finset.prod_le_prod (fun j _ => Nat.zero_le _)
+      Finset.prod_le_prod₀ (fun j _ => Nat.zero_le _)
         (fun j _ => hfac _ (hoff j.castSucc (by simp)))
     calc c ^ p * ∏ j : Fin p, (a * x j.castSucc + b)
         = ∏ j : Fin p, (c * (a * x j.castSucc + b)) := by
@@ -227,7 +227,7 @@ theorem five_growth (hs : IsSpan 5 1 x v) (hp : 1 ≤ p)
           rw [Finset.prod_mul_distrib, Finset.prod_const, Finset.card_univ,
             Fintype.card_fin]
       _ < ∏ j : Fin p, (5 * x j.castSucc + 1) :=
-          Finset.prod_lt_prod_of_nonempty
+          Finset.prod_lt_prod_of_nonempty₀
             (fun j _ => Nat.mul_pos (by norm_num) (hs.pos j.castSucc))
             (fun j _ => Nat.lt_succ_self _) hne
   have h1 : x 0 * (5 ^ p * ∏ j : Fin p, x j.castSucc)

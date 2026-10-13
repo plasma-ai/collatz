@@ -91,7 +91,7 @@ theorem taoSection7HoldListPMF_horizontalTail_outerMeasure_le
       (taoSection7HoldListPMF P).toOuterMeasure Event * cutoff ≤
           (taoSection7HoldListPMF P).toOuterMeasure
               {fresh | cutoff ≤ F fresh} * cutoff :=
-        mul_le_mul_right' ((taoSection7HoldListPMF P).toOuterMeasure.mono hsubset) _
+        mul_le_mul_left ((taoSection7HoldListPMF P).toOuterMeasure.mono hsubset) _
       _ ≤ lemma79PMFENNExpectation (taoSection7HoldListPMF P) F := hmarkov
       _ ≤ ENNReal.ofReal (Real.exp ((P : ℝ) / 2)) := hmean
   have hcutoff0 : cutoff ≠ 0 := by

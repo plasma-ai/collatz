@@ -4,7 +4,7 @@ desc: |
   Exact source inputs, independent statement checks and graded
   whole-statement fidelity evidence for L715.
 created: 2026-09-07T16:39:50Z
-updated: 2026-10-13T07:26:33Z
+updated: 2026-10-13T20:38:33Z
 ---
 
 # theory/g2_divergence/L715_explicit_positive_density_log_time/evidence
@@ -19,7 +19,9 @@ hypotheses and pages. Every recorded statement holds in 2.1 at the
 recorded page; no standing changes.
 
 [[theory/g2_divergence/L715_explicit_positive_density_log_time/evidence/verify/_index|verify/]]: Independent whole-statement fidelity report and grading for L715,
-preserving the frozen subject and exact limits of the kernel checks.
+preserving the frozen subject and exact limits of the kernel checks,
+and clean_gate/, the non-author clean gate of 2026-10-13 of the Lean
+v4.34.1 tree.
 
 ***
 

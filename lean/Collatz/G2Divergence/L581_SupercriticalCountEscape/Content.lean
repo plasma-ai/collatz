@@ -445,7 +445,7 @@ theorem l581P_at_oddTime_eq_oddP {x : ℕ → ℤ} {r : ℕ}
   let pred : ℕ → Prop := fun N => Odd (x (r + N))
   let f : ℕ → ℚ :=
     fun N => 1 + 1 / (3 * (x (r + N) : ℚ))
-  have hinf' : (setOf pred).Infinite := by
+  have hinf' : (Set.ofPred pred).Infinite := by
     simpa [pred] using hinf
   rw [l581P, ← Finset.prod_filter]
   simpa [l581OddP, l581OddPoint, l581OddTime, pred, f] using
