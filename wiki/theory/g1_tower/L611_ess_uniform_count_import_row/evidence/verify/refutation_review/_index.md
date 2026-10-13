@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T04:20:00Z
-updated: 2026-10-03T01:41:48Z
+updated: 2026-10-13T07:26:33Z
 ---
 
 # theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review
@@ -25,12 +25,6 @@ after walking the ESS transcription, the Evertse-Gyory reading and the
 B_W arithmetic against the published sources. Retained as the earlier
 non-author confirmation of the booking; grade.md is the operative grade
 of the record. Names replaced by roles.
-
-[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/ess_2002.txt|ess_2002.txt]]: ...
-
-[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/evertse_2004.txt|evertse_2004.txt]]: ...
-
-[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/evertse_gyory_1988.txt|evertse_gyory_1988.txt]]: ...
 
 [[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/grade|grade]]: Grade of the L611 post-repair refutation-charge review by a separately
 spawned fresh-context session (Claude Fable 5.1): contract and independence
@@ -232,17 +226,21 @@ provenance block, its default input paths, which resolve the repository
 root from the file's own location (the card is read from the repository,
 and the `pdftotext -layout` extractions from this folder), and one
 removal: on 2026-10-03 the leg's digest comparison of the three PDFs (three
-`*_pdf_digest` checks against copied values of the held files' digests) was
+`*_pdf_digest` checks against copied values of the PDFs' digests) was
 removed under convention 9 (Paths and dates, not hashes), since the library
-cards hold the PDFs by path and Git LFS guarantees their bytes; the six text
-and arithmetic checks are unchanged. The reviewer's own extractions were
-never committed;
-`ess_2002.txt`, `evertse_2004.txt` and `evertse_gyory_1988.txt` are
-regenerated at this filing from the held PDFs with `pdftotext -layout`
-(poppler 26.07.0), as the grader also reconstructed them, with one trailing
-newline added after the final form feed so that each file ends in a
-newline; the leg squashes all whitespace before it reads the text, so the
-added byte cannot change a check. From the repository root:
+cards then held the PDFs by path and Git LFS guaranteed their bytes; the six
+text and arithmetic checks are unchanged. The reviewer's own extractions were
+never committed. `ess_2002.txt`, `evertse_2004.txt` and
+`evertse_gyory_1988.txt` were regenerated at this filing from the PDFs the
+library then held, with `pdftotext -layout` (poppler 26.07.0), as the grader
+also reconstructed them, with one trailing newline added after the final form
+feed so that each file ends in a newline; the leg squashes all whitespace
+before it reads the text, so the added byte cannot change a check. Neither the
+three PDFs nor the three extractions are held any longer, since no license on
+record permits the redistribution of the three papers; a rerun first extracts
+each paper's text the same way from a copy of its PDF, into this folder under
+those names or at paths passed with `--ess-text`, `--carrier-text` and
+`--eg-text`. From the repository root:
 
 ```sh
 python3 wiki/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/verify_l611_repair.py
