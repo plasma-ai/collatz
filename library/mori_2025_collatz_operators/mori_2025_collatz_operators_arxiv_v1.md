@@ -957,7 +957,7 @@ When $w\in f^{-1}(z)$, it holds that $w\sim z$. This implies that $w\sim x$ and 
 
 **Corollary 5.1.6.** If $C^*(T)$ has no non-trivial reducing subspaces, then $x\sim y$ for every $x,y\in X$.
 
-*Proof.* From Theorem 3.4.6, if $C^{*}(T)$ has no non-trivial reducing subspaces, then every $a\in\mathcal{H}\backslash\{0\}$ is a cyclic vector for $C^{*}(T)$. Let $a=e_x$ for some $x\in X$. Then $x\sim y$ for every $x,y\in X$ by Theorem 5.1.5. \hfill$\Box$
+*Proof.* From Theorem 3.4.6, if $C^{*}(T)$ has no non-trivial reducing subspaces, then every $a\in\mathcal{H}\backslash\{0\}$ is a cyclic vector for $C^{*}(T)$. Let $a=e_x$ for some $x\in X$. Then $x\sim y$ for every $x,y\in X$ by Theorem 5.1.5. $\Box$
 
 Next, we define $k$ partial isometries $T_1,T_2,\cdots,T_k\in\mathcal{B}(\mathcal{H})$ by:
 
@@ -1027,7 +1027,7 @@ e_y=(T_{i_1}T_{i_2}\cdots T_{i_m})^{*}e_{f^m(y)}
 =(T_{i_1}T_{i_2}\cdots T_{i_m})^{*}(T_{j_1}T_{j_2}\cdots T_{j_n})e_x.
 $$
 
-Therefore, it holds that $e_y\in\overline{C^{*}(T_1,T_2,\cdots,T_k)e_x}$, which completes the proof. \hfill$\Box$
+Therefore, it holds that $e_y\in\overline{C^{*}(T_1,T_2,\cdots,T_k)e_x}$, which completes the proof. $\Box$
 
 From the former lemma, we obtain the following theorem and corollary.
 

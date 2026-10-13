@@ -382,11 +382,11 @@ Proof. We may assume that $n$ is odd. If $|D|<2^{96}$ then $n<1395$ according to
 
 **4. THEOREM 2.** Let $D\in\mathbb{N}$ be odd. The equation $x^2+D=2^n$ has two or more solutions in positive integers $x,n$ if and only if $D=7$, $23$ or $2^k-1$ for some $k\geq4$. The solutions in these exceptional cases are given by
 
-(a) $D=7$, \qquad $(x,n)=(1,3)$, $(3,4)$, $(5,5)$, $(11,7)$, $(181,15)$,
+(a) $D=7$, $(x,n)=(1,3)$, $(3,4)$, $(5,5)$, $(11,7)$, $(181,15)$,
 
-(b) $D=23$, \qquad $(x,n)=(3,5)$, $(45,11)$,
+(b) $D=23$, $(x,n)=(3,5)$, $(45,11)$,
 
-(c) $D=2^k-1$ $(k\geq4)$, \qquad $(x,n)=(1,k)$, $(2^{k-1}-1,2k-2)$.
+(c) $D=2^k-1$ $(k\geq4)$, $(x,n)=(1,k)$, $(2^{k-1}-1,2k-2)$.
 
 Proof. We first treat the case $D\not\equiv-1\pmod 8$. Suppose there exist two solutions $(y,l)$ and $(z,m)$ say. Since $y$ and $z$ are odd, we have $1+D\equiv2^l\pmod 8$ and $1+D\equiv2^m\pmod 8$. Furthermore, $D\not\equiv-1\pmod 8$ and hence $l,m<3$. This implies $1+D\equiv2^l\not\equiv2^m\equiv D+1\pmod 8$, which is a contradiction.
 

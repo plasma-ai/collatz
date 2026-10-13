@@ -948,7 +948,7 @@ $$
 \varphi_\alpha(d) \leq \beta d^{t_\alpha} \quad\text{and}\quad \varphi_z(d) \geq \gamma d^{t_z}, \qquad \forall d \gg 1.
 $$
 
-Using (42), we deduce (40) as wanted. \hfill $\square$
+Using (42), we deduce (40) as wanted. $\square$
 
 **Remark 16.** In the proof of Theorem 1, we do not need the full strength of Hilbert’s result. Suitable estimates for $\varphi_\alpha(d)$ and $\varphi_z(d)$ can be easily achieved by elementary means (see [4, Section A.4]).
 

@@ -790,7 +790,7 @@ b^{N(K-1)/3}&=(b_3'\eta_0)^{N(K-1)/3}(b_3''\zeta_0)^{N(K-1)/3}\left(\prod_{k=1}^
 \end{aligned}
 $$
 
-This completes the proof of the proposition. \hfill $\square$
+This completes the proof of the proposition. $\square$
 
 3.4. **A lower bound for $|\Delta|$.** Liouville’s inequality is the key tool that we need to obtain a lower bound for $|\Delta|$. The version of Liouville inequality that we use is the same as in [20] (p. 298–299) (also see Exercises 3.3(a) and 3.5 on pages 106–107 of [31]).
 
@@ -2043,7 +2043,7 @@ $$
 
 The reason we take this step is because we first need an upper bound on $p$ to control simultaneously the condition in (2.8) and the degenerate cases in our main theorem.
 
-\underline{Step (3): Non-degenerate case}
+<u>Step (3): Non-degenerate case</u>
 
 Here we apply Theorem 2.1 to reduce our bound on $p$.
 

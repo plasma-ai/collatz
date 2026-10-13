@@ -51,7 +51,7 @@ Let us point out the four main difficulties we have to face when trying to prove
 
 (i) We have to consider a bunch of *arbitrary $M$-functions*. In contrast, many results in the past where restricted to inhomogeneous
 
-\textsuperscript{1}This result was first proved by Bugeaud and the first author [4] by means of the subspace theorem.
+<sup>1</sup>This result was first proved by Bugeaud and the first author [4] by means of the subspace theorem.
 
 order one equations (see Section 2). That is, equations of the form $p_{-1}(z)+p_0(z)f(z)+p_1(z)f(z^q)=0$. Being able to deal with arbitrary equations becomes essential for applications involving automata.
 
@@ -1586,7 +1586,7 @@ $$
 (P_0(\boldsymbol{Y},\boldsymbol{z}),\ldots,P_{\delta_1}(\boldsymbol{Y},\boldsymbol{z}))\mapsto E'_p(\boldsymbol{Y},\boldsymbol{z})\mod\mathcal{J}(2\delta_1,p-1)
 $$
 
-has a nontrivial kernel. We deduce the existence of polynomials $P_0,\ldots,P_{\delta_1}$ in $\mathcal{I}^{\perp}(\delta_1,\delta_2)$, not all zero, such that $E'_p\in\mathcal{J}(2\delta_1,p-1)$. By (8.9), we obtain that $E'_p(\boldsymbol{\Theta}_l(\boldsymbol{z}),T_{\boldsymbol{k}_l-\boldsymbol{k}_{l_0}}\boldsymbol{z})=0$ for all $l\geq l_0$. This ends the proof. \hfill $\square$
+has a nontrivial kernel. We deduce the existence of polynomials $P_0,\ldots,P_{\delta_1}$ in $\mathcal{I}^{\perp}(\delta_1,\delta_2)$, not all zero, such that $E'_p\in\mathcal{J}(2\delta_1,p-1)$. By (8.9), we obtain that $E'_p(\boldsymbol{\Theta}_l(\boldsymbol{z}),T_{\boldsymbol{k}_l-\boldsymbol{k}_{l_0}}\boldsymbol{z})=0$ for all $l\geq l_0$. This ends the proof. $\square$
 
 Let $E'$ be a formal power series satisfying the properties of Lemma 8.4 and let $v_0$ be the smallest index such that the polynomial $P_{v_0}$ is nonzero. Then the formal power series
 

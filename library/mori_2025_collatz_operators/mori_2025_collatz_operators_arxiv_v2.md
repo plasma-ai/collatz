@@ -1033,11 +1033,11 @@ $$
 \overline{C^*(T_1,T_2,\cdots,T_k)e_x}=\overline{\operatorname{span}\{e_y\mid y\in X,y\sim x\}}=\overline{\operatorname{span}\{e_y\mid y\in X\}}=\mathcal{H}.
 $$
 
-Thus, $e_x$ is a cyclic vector for $C^*(T_1,T_2,\cdots,T_k)$. \hfill$\square$
+Thus, $e_x$ is a cyclic vector for $C^*(T_1,T_2,\cdots,T_k)$. $\square$
 
 **Corollary 5.1.9 (Sufficient condition).** *If $C^*(T_1,T_2,\cdots,T_k)$ has no non-trivial reducing subspaces, then $x\sim y$ for every $x,y\in X$.*
 
-*Proof.* If $C^*(T_1,T_2,\cdots,T_k)$ has no non-trivial reducing subspaces, then $e_x$ is a cyclic vector for every $x\in X$. Then $x\sim y$ for every $x,y\in X$ by Theorem 5.1.8. \hfill$\square$
+*Proof.* If $C^*(T_1,T_2,\cdots,T_k)$ has no non-trivial reducing subspaces, then $e_x$ is a cyclic vector for every $x\in X$. Then $x\sim y$ for every $x,y\in X$ by Theorem 5.1.8. $\square$
 
 ### 5.2 Separating condition
 

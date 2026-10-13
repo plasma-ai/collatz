@@ -2,10 +2,10 @@ Conspectus materiae tomi LIII, fasciculi 2
 
 Pagina
 
-K. Yu, Linear forms in $p$-adic logarithms \dotfill 107–186  
-T. N. Shorey, Integers with identical digits \dotfill 187–205  
+K. Yu, Linear forms in $p$-adic logarithms . . . 107–186  
+T. N. Shorey, Integers with identical digits . . . 187–205  
 G. Harman, Metric Diophantine approximation with two restricted variables IV:  
-&nbsp;&nbsp;&nbsp;&nbsp;Miscellaneous results \dotfill 207–216
+&nbsp;&nbsp;&nbsp;&nbsp;Miscellaneous results . . . 207–216
 
 La revue est consacrée à la Théorie des Nombres  
 The journal publishes papers on the Theory of Numbers  

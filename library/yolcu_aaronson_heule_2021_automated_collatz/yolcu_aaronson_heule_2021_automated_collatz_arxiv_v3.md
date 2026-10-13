@@ -17,42 +17,42 @@ Diagrammatic view of the Collatz trajectory of 27. Each row in the cascade is a 
 
 **Contents**
 
-**1 Introduction** \dotfill 4
+**1 Introduction** . . . 4
 
-**2 Preliminaries** \dotfill 5  
-2.1 String Rewriting Systems \dotfill 5  
-2.2 Interpretation Method \dotfill 7  
-2.3 Natural/Arctic Matrix Interpretations \dotfill 9  
-2.3.1 Natural Numbers \dotfill 9  
-2.3.2 Arctic Integers \dotfill 10  
-2.4 Generalized Collatz Functions \dotfill 12
+**2 Preliminaries** . . . 5  
+2.1 String Rewriting Systems . . . 5  
+2.2 Interpretation Method . . . 7  
+2.3 Natural/Arctic Matrix Interpretations . . . 9  
+2.3.1 Natural Numbers . . . 9  
+2.3.2 Arctic Integers . . . 10  
+2.4 Generalized Collatz Functions . . . 12
 
-**3 Rewriting the Collatz Function** \dotfill 13  
-3.1 Rewriting in Unary \dotfill 13  
-3.1.1 Nonexistence of Proofs via Natural Matrix Interpretations \dotfill 14  
-3.2 Rewriting in Mixed Base \dotfill 17  
-3.3 Rewriting with a Hybrid System \dotfill 22
+**3 Rewriting the Collatz Function** . . . 13  
+3.1 Rewriting in Unary . . . 13  
+3.1.1 Nonexistence of Proofs via Natural Matrix Interpretations . . . 14  
+3.2 Rewriting in Mixed Base . . . 17  
+3.3 Rewriting with a Hybrid System . . . 22
 
-**4 Automated Proofs** \dotfill 23  
-4.1 A Simple Example \dotfill 23  
-4.2 Farkas’ Variant \dotfill 25  
-4.3 Subsets of the Collatz System \dotfill 27  
-4.4 Odd Trajectories \dotfill 29  
-4.5 Collatz Trajectories Modulo 8 \dotfill 32  
-4.6 SAT Solving Considerations \dotfill 35
+**4 Automated Proofs** . . . 23  
+4.1 A Simple Example . . . 23  
+4.2 Farkas’ Variant . . . 25  
+4.3 Subsets of the Collatz System . . . 27  
+4.4 Odd Trajectories . . . 29  
+4.5 Collatz Trajectories Modulo 8 . . . 32  
+4.6 SAT Solving Considerations . . . 35
 
-**5 Related Work** \dotfill 37
+**5 Related Work** . . . 37
 
-**6 Conclusions** \dotfill 38
+**6 Conclusions** . . . 38
 
-**A Alternative Proof of Lemma 3.16** \dotfill 44
+**A Alternative Proof of Lemma 3.16** . . . 44
 
-**B Remaining Part of the Automated Proof for Farkas’ Variant** \dotfill 45
+**B Remaining Part of the Automated Proof for Farkas’ Variant** . . . 45
 
-**C More Problems to Approach via Rewriting** \dotfill 47  
-C.1 Mahler’s $3/2$ Problem \dotfill 47  
-C.2 Halting Problem for Busy Beavers \dotfill 47  
-C.3 Ternary Expansions of $2^n$ \dotfill 49
+**C More Problems to Approach via Rewriting** . . . 47  
+C.1 Mahler’s $3/2$ Problem . . . 47  
+C.2 Halting Problem for Busy Beavers . . . 47  
+C.3 Ternary Expansions of $2^n$ . . . 49
 
 ## 1 Introduction
 
@@ -1735,7 +1735,7 @@ In any case, the delimiters are unchanged, and only a single block is affected b
 
 (iii) $\triangleright N\triangleleft$: The SRS $\mathcal{T}$ contains no rules of the form $s\triangleleft\to t\triangleleft$ or $\triangleright s\to\triangleright t$ for any $s,t$, so this string can be rewritten using only the rules in $\mathcal{T}\setminus(\mathcal{B}\cup\mathcal{D}_{T})$. Since each subset of a terminating SRS is terminating, by Lemma 3.15 we conclude $\mathrm{SN}(\mathcal{T}\setminus(\mathcal{B}\cup\mathcal{D}_{T}))$, so there can be no infinite rewrite sequence.
 
-This proves the contrapositive of the lemma statement. \hfill$\square$
+This proves the contrapositive of the lemma statement. $\square$
 
 ## B Remaining Part of the Automated Proof for Farkas’ Variant
 

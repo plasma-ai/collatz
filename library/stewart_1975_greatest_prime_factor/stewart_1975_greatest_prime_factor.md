@@ -34,7 +34,7 @@ $$
 
 *where $f$ is a function, strictly increasing and unbounded, which can be specified explicitly in terms of $a$, $b$ and $x$ only.*
 
-It will be observed that, since almost all integers $n$ have $(1+o(1))\times\log\log n$ distinct prime factors (see p. 356 of [5]), the density of the set of integers covered by Theorem 1 is 1. Actually to demonstrate that $P_n/n\to\infty$ as $n$ runs through all integers excluding a set of density zero is relatively easy; in fact it follows from [3] or [8] that $\Phi_n(a,b)$ has a prime factor of the form $kn+1$ for all $n>6$ whence, for any $f$ as in Theorem 1, (3) holds for every $n$ such that $kn+1$ is composite for $k=1,2,\ldots,f(n)$, and, by the prime number theorem, these $n$ have density 1 if $f(n)=o(\log n)$\textsuperscript{(1)}. However, this clearly does not yield the characterisation of the integers as described in our theorem.
+It will be observed that, since almost all integers $n$ have $(1+o(1))\times\log\log n$ distinct prime factors (see p. 356 of [5]), the density of the set of integers covered by Theorem 1 is 1. Actually to demonstrate that $P_n/n\to\infty$ as $n$ runs through all integers excluding a set of density zero is relatively easy; in fact it follows from [3] or [8] that $\Phi_n(a,b)$ has a prime factor of the form $kn+1$ for all $n>6$ whence, for any $f$ as in Theorem 1, (3) holds for every $n$ such that $kn+1$ is composite for $k=1,2,\ldots,f(n)$, and, by the prime number theorem, these $n$ have density 1 if $f(n)=o(\log n)$<sup>(1)</sup>. However, this clearly does not yield the characterisation of the integers as described in our theorem.
 
 The size of $f$ relative to $n$ will be explicitly determined in the case when $n$ is a prime or twice a prime:
 
@@ -68,7 +68,7 @@ $$P(a^p-b^p)>\frac{1}{2}p(\log p)^{1/4},\qquad P(a^p+b^p)>p(\log p)^{1/4}$$
 
 for all sufficiently large primes $p$, and clearly the lower bound for these is effective.
 
-\textsuperscript{(1)} I am grateful to Professor Erdős for pointing this out. To obtain the estimate $o(\log n)$ one should note that, by [3], the prime factors of $\Phi_n(a,b)$ specified above are distinct for different $n$. In fact a slightly weaker estimate follows directly from theorems on primes in arithmetic progressions.
+<sup>(1)</sup> I am grateful to Professor Erdős for pointing this out. To obtain the estimate $o(\log n)$ one should note that, by [3], the prime factors of $\Phi_n(a,b)$ specified above are distinct for different $n$. In fact a slightly weaker estimate follows directly from theorems on primes in arithmetic progressions.
 
 **2. Preliminaries.** First we record the two results of Baker mentioned in § 1 which are required in the proofs of Theorems 1 and 2. We shall denote by $a_1,\ldots,a_n$ positive rationals and we shall suppose that, for each $j$, the numerator and denominator of $a_j$ do not exceed $A_j$ ($\geq4$). Further we denote by $b_1,\ldots,b_n$ rational integers with absolute values at most $B$ ($\geq4$), and we write, for brevity,
 

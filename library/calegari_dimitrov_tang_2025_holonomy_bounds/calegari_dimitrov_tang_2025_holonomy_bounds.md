@@ -600,7 +600,7 @@ $$
 6<\frac{3.92881\ldots+12\log 2}{(\log 14-\log 29)+12\log 2-175/36-12\log(2)\frac{2(1-\gamma)\kappa-(1-\gamma)^2}{\kappa^2}}.
 $$
 
-We bound the value of the Bost–Charles integral above by the rearrangement integral [34, Prop 8.1.13] which is easier to compute rigorously. \hfill$\square$
+We bound the value of the Bost–Charles integral above by the rearrangement integral [34, Prop 8.1.13] which is easier to compute rigorously. $\square$
 
 *Remark 5.3.* As far as the qualitative irrationality in Theorem 5.2 is concerned, the proof of $\zeta_2(5)\notin\mathbf{Q}$ neither requires the full force of the holonomy bounds in [34], nor even of their precursors in [35]. Indeed, the proof goes through (with the same $\varphi_\infty$ corresponding to $\Omega^{\mathrm{circ}}$) even after replacing the Bost–Charles integral term in the numerator by $\sup_{\mathbf{T}}\log|\varphi|$, and $\tau(\mathbf{b})$ by $\tau=5$. The corresponding computation for (5.6) is:
 

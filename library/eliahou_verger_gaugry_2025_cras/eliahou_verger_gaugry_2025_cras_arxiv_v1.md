@@ -362,7 +362,7 @@ $$
 
 **Authors addresses**
 
-- Shalom \textsc{Eliahou}$^{a,b}$,
+- Shalom Eliahou$^{a,b}$,
   
   $^{a}$Univ. Littoral Côte d’Opale, UR 2597 - LMPA - Laboratoire de Mathématiques Pures et Appliquées Joseph Liouville, F-62100 Calais, France
   
@@ -370,7 +370,7 @@ $$
   
   eliahou@univ-littoral.fr
 
-- Jean-Louis \textsc{Verger-Gaugry},
+- Jean-Louis Verger-Gaugry,
   
   Université-Grenoble-Alpes, Université Savoie Mont Blanc, F-73000 Chambéry, France
   

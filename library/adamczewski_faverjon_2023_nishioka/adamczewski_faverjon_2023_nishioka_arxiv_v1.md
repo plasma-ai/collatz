@@ -1344,10 +1344,10 @@ for some $\gamma>0$, since $p(\xi_1,\ldots,\xi_{m-1})\xi_m$ is integer over $\ma
 
 [27] O. Zariski and P. Samuel, Commutative algebra II, *Graduate Texts in Math.* **29** Springer-Verlag, New York-Heidelberg, 1975.
 
-\textsc{Univ Lyon, Université Claude Bernard Lyon 1, CNRS UMR 5208, Institut Camille Jordan, F-69622 Villeurbanne Cedex, France}
+Univ Lyon, Université Claude Bernard Lyon 1, CNRS UMR 5208, Institut Camille Jordan, F-69622 Villeurbanne Cedex, France
 
 *Email address:* `Boris.Adamczewski@math.cnrs.fr`
 
-\textsc{Univ Lyon, Université Claude Bernard Lyon 1, CNRS UMR 5208, Institut Camille Jordan, F-69622 Villeurbanne Cedex, France}
+Univ Lyon, Université Claude Bernard Lyon 1, CNRS UMR 5208, Institut Camille Jordan, F-69622 Villeurbanne Cedex, France
 
 *Email address:* `faverjon@math.univ-lyon1.fr`
