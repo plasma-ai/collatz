@@ -63,13 +63,14 @@ lesser results are sampled, identify the sample; do not extend that verdict to
 unsampled pages.
 
 New research follows selective independent review under [[verification]].
-Intermediate complete arguments may be retained as author-recorded and reused
-with explicit premises; completion or sharing alone does not commission review.
-Seek review when pivotal uncertainty threatens substantial wasted effort, and
-require whole-conclusion review before accepting a new repository proof or
-disproof as a solution of the target problem. These rules do not strengthen
-existing verdicts or erase literature review obligations. [[verification]]
-defines review scope, independence, exact subjects, and claim tiers.
+Complete intermediate arguments may be kept as author-recorded and reused with
+their premises stated; completing or sharing an argument does not by itself call
+for review. Seek review when a pivotal uncertainty could waste substantial
+effort. Before accepting a new proof or disproof from this repository as a
+solution of the target problem, require review of the whole conclusion. These
+rules do not strengthen existing verdicts or remove literature review
+obligations. [[verification]] defines review scope, independence, exact
+subjects, and claim tiers.
 
 Record the paths of the reviewed artifacts and the review date, and disclose
 later substantive edits on the owning page, so they can be distinguished from
@@ -80,8 +81,8 @@ logical connection to any claimed infinite or asymptotic theorem.
 
 Keep operational review records in the working storage used by the repository.
 Put mathematical corrections, source qualifications, and limitations needed to
-understand the result on the result page itself. A reader should not need an
-agent handoff or private task log to discover a proof gap.
+understand the result on the result page itself. A reader should not need a
+private handoff note or task log to discover a proof gap.
 
 ### Living verification records
 
@@ -93,13 +94,13 @@ verdict identifies what was and was not checked. Review of a statement, sketch
 or finite calculation does not certify an omitted full proof.
 
 Do not append dated agent activity logs to the corpus. The current account is
-distinct from an assessment of an exact historical subject. Keep independent
-mathematical reports, their exact subjects, reasoning, witnesses, and necessary
-code with the result so their warrant is accessible from an ordinary clone. The
-recorded paths and date, or a retained snapshot named by path, identify the
-version actually reviewed; they do not extend that review to revised
-mathematics. Keep operational history in private receipts and Git. Factual
-source versions and publication dates remain necessary provenance.
+separate from any assessment of an exact earlier version of the text. Keep
+independent mathematical reports, their exact subjects, reasoning, witnesses,
+and necessary code with the result, so that a reader with an ordinary clone can
+see what supports it. The recorded paths and date, or a retained snapshot named
+by path, identify the version actually reviewed; they do not extend that review
+to revised mathematics. Keep operational history in private records and Git.
+Factual source versions and publication dates remain necessary provenance.
 [[verification]] governs report maintenance.
 
 A substantive change to a statement, argument or relied-on dependency
@@ -114,9 +115,9 @@ Record the selected source artifact, exact result labels and required pages,
 pages actually checked, and any visual or access gaps in the source's read
 record; a downloaded source keeps its provenance line on its source card.
 Derived text must identify its scope; do not describe text-only access as visual
-inspection of an unavailable PDF. Keep critical evidence views and reproducible
-rendering instructions in working storage without retaining every routine
-rendering as corpus material.
+inspection of an unavailable PDF. Keep renderings that serve as critical
+evidence, and instructions to reproduce them, in working storage; do not add
+every routine rendering to the corpus.
 
 For a required proof route or a new or revised research argument, identify each
 relied-on premise by source version, exact statement and the specialization
@@ -144,11 +145,11 @@ evidence/
 ```
 
 Create only the parts needed. Write new implementations from their mathematical
-specification and keep required exact inputs with its owner. Shared APIs belong
-in `tools/`, and standalone reusable helpers in repository-root `scripts/`.
-Canonical source artifacts remain in their source homes; link them instead of
-making duplicate library copies. Research probes use the same contract, with
-their exploratory or finite scope explicit.
+specification and keep required exact inputs with their owner. Shared APIs
+belong in `tools/`, and standalone reusable helpers in repository-root
+`scripts/`. Canonical source artifacts remain in their source homes; link them
+instead of making duplicate library copies. Research probes use the same
+contract, with their exploratory or finite scope explicit.
 
 An owner may also provide `produce.py` as an optional discovery entry point. It
 writes proposed inputs only to ignored `output/` or explicit working storage;
@@ -172,12 +173,13 @@ mathematics wiki or the library, plus programs declared `# evidence: entry`, and
 runs them in its reports, which gate nothing; [[tools]] "Evidence command
 contract" states the runner's rules. An entry point may carry one `# evidence:`
 line among its leading comments, after any shebang and before the docstring:
-`full` for a program whose quick mode still exceeds a quick run, `manual` for
-one that needs external supervision or dedicated machine time, `historical` for
-one that read an earlier text, which its page dates, and is never run, `lean`
-for one that needs the built Lean project, `entry` to enroll a program not named
-`main.py`, and `args <argv>` for documented full-check arguments. Without a line
-the program runs in both modes and needs only the repository environment.
+`full` for a program too slow for a quick run even in its quick mode, `manual`
+for one that needs external supervision or dedicated machine time, `historical`
+for one that read an earlier text, which its page dates, and is never run,
+`lean` for one that needs the built Lean project, `entry` to enroll a program
+not named `main.py`, and `args <argv>` for documented full-check arguments.
+Without a line the program runs in both modes and needs only the repository
+environment.
 
 Checks must test the stated property and have meaningful failure cases. A bound
 or enclosure routine must fail on exhausted limits rather than returning an
@@ -189,14 +191,14 @@ for noncomputational reasoning or short exposed exact arithmetic.
 Retain required witnesses and their provenance even when an earlier search
 generated them. A checked witness can replace replaying its discovery search; a
 manifest or success summary cannot replace the witness. Validate the required
-input by path, domain and coverage. Only a declared gold input is refused by
-identity; a program that recomputes a large object it does not keep may compare
-the object's digest with an expected value kept beside it and listed under
-"Computed-result digests" in [[verification]]. A declared gold input is one
-named under 'Gold pins' in [[verification]], with its reason on the page that
-holds it. If several probes are necessary, give each its own evidence
-subdirectory and make the owning `main.py` run every required probe and
-propagate failure.
+input by path, domain and coverage. A program may refuse an input because its
+hash changed only when it is a declared gold input. A program that recomputes a
+large object it does not keep may compare the object's digest with an expected
+value kept beside it and listed under "Computed-result digests" in
+[[verification]]. A declared gold input is one named under 'Gold pins' in
+[[verification]], with its reason on the page that holds it. If several probes
+are necessary, give each its own evidence subdirectory and make the owning
+`main.py` run every required probe and propagate failure.
 
 Write disposable products only to ignored `output/` or explicit working storage.
 Retain useful observations in the mathematical account, but never use cached

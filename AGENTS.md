@@ -1,8 +1,7 @@
 # AGENTS
 
 This file provides guidance to coding agents (Claude Code, Codex) when working
-with code in this repository. If you are not Claude Code (which already reads
-parent directories), also check the parent directory for `AGENTS.md`.
+with code in this repository.
 
 ## Overview
 
@@ -78,9 +77,8 @@ configuration. Shared Python code lives in `tools/` (distribution
 `collatz-tools`, import `tools`, CLI `collatz`); all tooling and repository
 tests live in root `tests/`, outside the mathematical corpus. The separate
 import and CLI names and tracked root `uv.lock` are deliberate choices. This
-manually maintained project follows org patterns and selected template blocks;
-it is not cruft-managed. Use the repository-local `.venv/`, not a global
-editable install. From the repository root:
+manually maintained project is not cruft-managed. Use the repository-local
+`.venv/`, not a global editable install. From the repository root:
 
 ```sh
 uv sync --group test --group lint --group type
@@ -183,7 +181,7 @@ evidence" states the numbering and citation guarantee.
     by the ledger. Existing claims retain their IDs when moved. See
     `docs/anatomy.md` "Naming".
 08. **Self-contained corpus.** Committed content must not depend on
-    machine-local paths, private session artifacts, or prior campaign archives.
+    machine-local paths, private session artifacts, or private archives.
     Mathematical references and their required evidence must remain accessible
     to a reader of the repository. Committed files are identified by path and
     date, not by commit or byte hash (see convention 9). `docs/anatomy.md`
@@ -204,7 +202,7 @@ evidence" states the numbering and citation guarantee.
     program refuses to run because a file's hash changed, unless the file is
     gold data. Filed records may be edited in place to remove any other commit
     id or hash, replacing a removed commit with its UTC date where a sentence
-    needs one, and to remove the names of people, seats, sessions and tool
+    needs one, and to remove the names of people, agents, sessions and tool
     harnesses, keeping their paths, scope, dates and verdict. Private run state
     that never reaches the default branch may name commits.
 10. **No change logs.** Prose carries no change logs. Correct a page in place:

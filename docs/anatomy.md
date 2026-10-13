@@ -37,7 +37,7 @@ and repository-wide checks, outside the mathematical corpus. `scripts/` holds
 standalone maintenance programs run from the repository root. Root
 `pyproject.toml` owns packaging and check configuration, and tracked `uv.lock`
 pins the local `.venv/`. `docs/` holds repository conventions and method; none
-of its rules requires an agent harness.
+of its rules requires AI agent tooling.
 
 The corpus on `main` and public contribution branches is timeless: it states
 what is known, why, and what remains unresolved. It carries no current
@@ -109,7 +109,7 @@ declaration, when its triple is landed; see Generated views), and `depends_on`
 (claim IDs). Coordinate new IDs with a maintainer before allocating them;
 concurrent work may use disjoint allocated blocks. An allocated ID never changes
 or gets reused, even when its card is no longer in the tree. Neither allocation
-nor verification requires a particular agent role or communication system.
+nor verification requires a particular contributor role or messaging system.
 
 The optional `standing` key takes exactly one sanctioned value, `stale`: a
 refuted or no-longer-warranted premise has invalidated the claim's verification.
@@ -134,17 +134,18 @@ whose manifest row lists compiler axioms without the key, and a card with the
 key whose row lists none; the card's standing paragraph carries the compiler
 sentence under [[compiler_trust]].
 
-`depends_on` declares substantive consumption, neither more nor less: a row owes
-a declared edge exactly when its statement or proof consumes the cited row's
-result — never for prose context, and never in the reverse direction, where the
-cited row realizes this row's construction. The frontmatter graph is therefore
-an index, not a census: a refutation's blast-radius sweep is defined over prose
-citations — the statement and proof sites read — with declared edges as an entry
-point into the sweep, never its boundary. Decorative lineage or context recorded
-in `depends_on` is a defect the same way — it books exposure the cited sites do
-not warrant — so lineage rides labeled links or bare-id prose instead, and a
-blast-radius ruling audits the cited statement and proof sites before assigning
-exposure to any declared edge.
+`depends_on` declares substantive consumption, no more and no less. A claim
+declares an edge to another claim exactly when its statement or proof uses that
+claim's result. It declares none for prose context, and none in the reverse
+direction, where the cited claim carries out this claim's construction. The
+frontmatter graph is therefore an index, not a complete census. When a claim is
+refuted, the search for the claims it affects (its blast radius) runs over prose
+citations: the statement and proof sites that cite it. Declared edges are an
+entry point into that search, never its boundary. Lineage or context recorded in
+`depends_on` is a defect for the same reason: it marks claims as exposed when
+the cited sites do not warrant it. Record lineage with labeled links or a bare
+ID in prose instead. Before treating any declared edge as exposed, a
+blast-radius assessment audits the cited statement and proof sites.
 
 Every claim's body carries a `## Roadmap` section describing its current
 mathematical obligations and linking relevant research. Checkbox items may mark
@@ -153,12 +154,13 @@ establish. Detailed approaches live in research instead of being copied onto
 claim cards. A closed claim with nothing open says so in one line.
 
 Roadmaps are rewritten in place. They do not carry assignments, run dates,
-prices, session references, or wind-down markers. Unresolved mathematical gaps
-and limitations on verification remain visible when work stops; a change of
-plans does not discharge them. When a result discharges a roadmap item or
-changes standing, reconcile the owning page in the same change: check the item,
-rewrite the limitation, and state only the tier warranted by the accepted
-record. A superseding note beside incorrect standing prose is not a repair.
+costs, references to work sessions, or notes that work is ending. Unresolved
+mathematical gaps and limitations on verification remain visible when work
+stops; a change of plans does not discharge them. When a result discharges a
+roadmap item or changes standing, reconcile the owning page in the same change:
+check the item, rewrite the limitation, and state only the tier warranted by the
+accepted record. A superseding note beside incorrect standing prose is not a
+repair.
 
 `_proof.md` and `_refutation.md` are reserved for claims — only propositions
 have proofs and refutations. `_proof.md` holds the claim's proof as recorded —
@@ -173,18 +175,18 @@ canonical proof is a judgment call; alternates live as supporting pages.
 
 Research pages are free-form. Their useful content is the idea, its mathematical
 support, the obstruction or gap, and what would resolve it. They need no fixed
-headings, mandatory roadmap, promotion ladder, or harness authorization. Review
-an idea for mathematical value and search existing material before adding it;
-raw brainstorming transcripts and chronological work diaries stay in scratch. If
-an idea is already ruled out, sharpen or extend the existing obstruction instead
-of creating a duplicate page.
+headings, mandatory roadmap, promotion ladder, or approval from agent tooling.
+Review an idea for mathematical value and search existing material before adding
+it; raw brainstorming transcripts and chronological work diaries stay in
+scratch. If an idea is already ruled out, sharpen or extend the existing
+obstruction instead of creating a duplicate page.
 
-**Lead**, **route**, and **door** remain optional descriptions: an observation,
-a developed approach, or a way into a target. Existing folders with those names
-may be retained for navigation. They are not required stages, and a funded or
-unfunded assignment never changes the mathematical category of an approach.
+**Lead**, **route**, and **door** are optional descriptions: an observation, a
+developed approach, or a way into a target. Existing folders with those names
+may be kept for navigation. They are not required stages, and whether anyone is
+assigned or paid to work on an approach never changes its mathematical category.
 Existing `open`/`dead`, `open`/`walled`/`dormant`, and `complete` status words
-can remain as compact descriptions; no research page needs that taxonomy.
+can stay as compact descriptions; no research page needs that taxonomy.
 Conditionality and convention sensitivity belong in the prose.
 
 A dead end states its obstruction precisely enough to prevent rediscovery and,
@@ -204,7 +206,7 @@ enables. A missing ingredient can itself be useful research when the page says
 what must exist, what it would establish, and how one might construct it.
 
 Every sustained attack maintains an editable **proof sketch**, on its research
-page or a linked page. Scouts may discover routes before a sketch exists. The
+page or a linked page. Exploration may find routes before a sketch exists. The
 sketch states the precise target and scope, proposed argument, dependencies and
 gaps, and current mathematical standing. Explain how the argument would reach
 the target, including how adjacent steps compose when their conventions or
@@ -274,15 +276,18 @@ Every file in `evidence/` has a defined home:
   or upstream archive carries no SHA-256 line on its source card, since Git LFS
   records the size and SHA-256 of every held PDF and every file over 1 MB in its
   pointer and a smaller held file is identified by its path. Generated views
-  keep whatever their tooling writes; any other 64-hex digest in the tree is a
-  pin, legal only when the gold list names it and the page that holds it states
-  its reason — a new pin is added to the list in the change that lands it.
+  keep whatever their tooling writes, and a verbatim copy keeps the digests it
+  prints: a quotation of a source, an external URL, a transcription or retained
+  copy of a third-party file, or a preserved snapshot of reviewed text. Any
+  other 64-hex digest in the tree is a pin, legal only when the gold list names
+  it and the page that holds it states its reason — a new pin is added to the
+  list in the change that lands it.
 - `output/` contains only disposable files generated by a run. It is ignored and
   never committed. Captured terminal output and cached success summaries carry
   no evidentiary weight.
 - `verify/` holds independent assessments and runnable verification legs,
-  governed by [[verification|the independent verification contract]]. It is not
-  a home for commissioning budgets, inbox transcripts, or process logs.
+  governed by [[verification|the independent verification contract]]. It holds
+  no review budgets, message transcripts, or process logs.
 
 A claim's independent verification legs are alternative derivations or
 constructions made by a fresh-context verifier. Computational legs follow the
@@ -389,39 +394,44 @@ that warrant a tier.
 
 ## Generated views
 
-`wiki/lemmas.md` (the ledger) is generated from claim frontmatter — hand-written
-sources, generated views; the gate is regenerate-and-diff-empty.
-`wiki/standing.md` is a second generated view of the same frontmatter — the
-compact standing table (readable claim name, area, status, tier, Lean
-declaration) without the statements, regenerated by the same `collatz ledger`
-run. On the Lean side there is no hand-maintained roster: `lake exe audit` walks
-every declaration in the corpus (axiom hygiene has no opt-out and no silence),
-checks the claim surface (`Collatz.L<id>.statement` / `.claim` / `.refutation`),
-and emits `lean/Manifest.json`, committed and freshness-checked. Each manifest
-claim row records `depends` — the kernel dependency check: the ids of the other
-claims whose namespace constants the claim triple's proof closure reaches — and
-the reference linter gates every recorded id against the claim page's
-`depends_on`, so a page always discloses what its kernel proof rides on — and
-`compiler`: the compiler axioms `native_decide` minted in the triple's closure,
-each with its minting declaration and module, which the reference linter joins
-to the card's `assumes: compiler` in both directions. A claim's `lean:` field
-names a fully qualified declaration in that claim's own namespace
-(`Collatz.L<id>.*`) — the cell certifies the claim's own
-statement/claim/refutation triple and never points into another claim's
-namespace or at a declaration outside every claim namespace; a card whose
-statement is kernel-held only by an interior theorem of another claim, or only
-by a disclosed fragment landed outside its own namespace (a vocabulary landing),
-leaves the cell empty and names the holding declarations in its standing prose.
-The reference linter's forward check verifies the pin against the manifest for
-tier-2 claims only — an own-namespace pin on a claim below tier 2 that names no
-surfaced declaration (a partial-warrant pin) is not covered by the forward check
-and rests on source grep — while a claim that surfaces in the manifest has its
-pin gated by the backward check at any tier, which enforces the own-namespace
-rule for surfaced claims; the rule binds unsurfaced pins by the same law even
-though only source grep can check them. Generated files carry whatever their
-tooling writes, including the manifest's statement fingerprints; they are never
-hand-edited and never cited by digest — cite a generated view by name, and in a
-record with the date it was read.
+`wiki/lemmas.md` (the ledger) is generated from claim frontmatter: the sources
+are hand-written and the views are generated, and the gate regenerates the views
+and requires an empty diff. `wiki/standing.md` is a second generated view of the
+same frontmatter: the compact standing table (readable claim name, area, status,
+tier, Lean declaration), without the statements. The same `collatz ledger` run
+regenerates it.
+
+On the Lean side there is no hand-maintained roster. `lake exe audit` walks
+every declaration in the corpus; its axiom check has no opt-out and cannot be
+silenced. It checks the claim surface (`Collatz.L<id>.statement` / `.claim` /
+`.refutation`), and `lake exe audit --emit` writes `lean/Manifest.json`, which
+is committed and checked for freshness. Each claim row of the manifest records
+two fields. `depends` is the kernel dependency check: the ids of the other
+claims whose namespace constants the proof closure of the claim's triple
+reaches. The reference linter gates every recorded id against the claim page's
+`depends_on`, so a page always discloses what its kernel proof relies on.
+`compiler` lists the compiler axioms that `native_decide` minted in the triple's
+closure, each with the declaration and module that minted it; the reference
+linter matches them to the card's `assumes: compiler` in both directions.
+
+A claim's `lean:` field names a fully qualified declaration in that claim's own
+namespace (`Collatz.L<id>.*`). The field certifies the claim's own
+statement/claim/refutation triple. It never points into another claim's
+namespace or at a declaration outside every claim namespace. When a card's
+statement is held in the kernel only by an interior theorem of another claim, or
+only by a disclosed fragment landed outside its own namespace (a vocabulary
+landing), the card leaves the field empty and names the holding declarations in
+its standing prose. The reference linter's forward check verifies the pin
+against the manifest for tier-2 claims only. An own-namespace pin on a claim
+below tier 2 that names no surfaced declaration (a partial-warrant pin) is
+therefore not covered by the forward check; only a source grep checks it. The
+backward check gates the pin of every claim that surfaces in the manifest, at
+any tier, which enforces the own-namespace rule for surfaced claims. The rule
+binds unsurfaced pins too, even though only a source grep can check them.
+
+Generated files carry whatever their tooling writes, including the manifest's
+statement fingerprints. They are never hand-edited and never cited by digest:
+cite a generated view by name, and in a record, with the date it was read.
 
 ## Library cards
 
@@ -452,16 +462,18 @@ source's text.
 
 Every short work the library holds under an open license has its full
 transcription beside its PDF, the markdown file of the PDF's stem
-(`author_year_slug.md`). Three cases may go without one, and the card says which
-in a sentence and in its `transcription` key: `book` for a whole book, `terms`
-for a work whose holding terms forbid a full copy, and `unreadable` for a source
-the converter cannot read. The key is a scalar for a card holding one PDF and,
-like `license`, maps each untranscribed PDF's file name to its reason for a card
-holding several. Where the holding policy admits only open licenses, a work not
-under an open license has no transcription, since the library holds no file of
-it; where a repository holds works under the terms their cards record, a
-transcription shares its PDF's term. The license audit checks each held PDF for
-its transcription or a reason ([[tools]] "License audit contract").
+(`author_year_slug.md` beside `author_year_slug.pdf`,
+`author_year_slug_arxiv_v2.md` beside `author_year_slug_arxiv_v2.pdf`). Three
+cases may go without one, and the card says which in a sentence and in its
+`transcription` key: `book` for a whole book, `terms` for a work whose holding
+terms forbid a full copy, and `unreadable` for a source the converter cannot
+read. The key is a scalar for a card holding one PDF and, like `license`, maps
+each untranscribed PDF's file name to its reason for a card holding several.
+Where the holding policy admits only open licenses, a work not under an open
+license has no transcription, since the library holds no file of it; where a
+repository holds works under the terms their cards record, a transcription
+shares its PDF's term. The license audit checks each held PDF for its
+transcription or a reason ([[tools]] "License audit contract").
 
 Each source digest in `library/` carries a **read status** identifying which
 statements the corpus consumes and at what depth: **unread** means the consumed
@@ -508,12 +520,11 @@ not disprovable, is one-sided: its claim page carries `not_provable` or
 `not_disprovable` with scope `partial`, and on its own it leaves the problem, or
 the part it names, open; one of each, accepted, settles the problem or that part
 as `independent`, and with one of them pending it is `claimed`. `tags` lists the
-problem's tag strings exactly as its catalog states them; the
-repository-specific section names the catalog or the closed vocabulary. The
-problem page never carries a hand-set standing: a problem without a claim page
-stands `open` with claim `none`, the standing zero claims derive. Any other
-standing on a problem without a claim page is provisional; the schema check
-counts it as transition debt and, in its settled mode, fails it.
+problem's tag strings; the repository-specific section says where they come
+from. The problem page never carries a hand-set standing: a problem without a
+claim page keeps a provisional standing, which the schema check counts and, in
+its settled mode (the release mode), fails, unless that standing is `open` with
+claim `none`, which needs no claim page.
 
 A claim page carries `authors`, `status` (`claimed`, `accepted`, `rejected` or
 `withdrawn`), `claim` (the problem values without `none` and `contested`, plus
@@ -533,24 +544,28 @@ under its author's own account takes that person's name); a username or account
 name is never listed, so when no real name is known `authors` is the empty list
 `[]` and the body names the handle where there is one. A claim of this corpus's
 own (a `corpus` page) has no publication and lists none. The schema check counts
-any other claim page without `authors` as transition debt and, in its settled
+any other claim page without `authors` in its summary line and, in its settled
 mode, fails it. `evidence` lists the kinds of acceptance evidence in the fixed
 order `reviewed`, `refereed`, `formalized`; an accepted claim lists at least
 one, and its prose names who reviewed. `links` lists every posting of the
 claimant's result as `{url, kind, date?}`, `url` first, `kind` one of `paper`,
-`preprint`, `formalization`, `code`, `record` or `discussion`, pinned to a
-commit where one exists. The body says what a partial claim settles under
-**Covers.**, what the claim rests on under **Depends on.** (wikilinks to wiki
-pages, or to library result pages, which the check reports with their read
-status and never counts toward the standing; an accepted claim depends on no
-unaccepted wiki page, a `solved` problem page counting as accepted), and states
-unproven hypotheses in prose. Claims are scoped and valued against the statement
-the problem page shows, the modified Statement where there is one: a theorem of
-the whole statement is `full`, one on a narrower range is `partial`, and the
-claim value follows the statement's polarity. A result that answers only the
-site's wording keeps its claim page with `status` `rejected` and the reason
-"answers the site's wording, not the modified Statement". That a problem is
-falsifiable or verifiable is a body note on an open problem, not a claim.
+`preprint`, `formalization`, `code`, `record` or `discussion`. A link names an
+external commit only where the claim relies on that exact content, as the
+external-version case of [[verification]] "Exact subjects and durable evidence"
+states; a release, DOI or arXiv version is preferred, and a link that only
+points at a project uses the project URL. The body says what a partial claim
+settles under **Covers.**, what the claim rests on under **Depends on.**
+(wikilinks to wiki pages, or to library result pages, which the check reports
+with their read status and never counts toward the standing; an accepted claim
+depends on no unaccepted wiki page, a `solved` problem page counting as
+accepted), and states unproven hypotheses in prose. Claims are scoped and valued
+against the statement the problem page shows, the modified Statement where there
+is one: a theorem of the whole statement is `full`, one on a narrower range is
+`partial`, and the claim value follows the statement's polarity. A result that
+answers only the site's wording keeps its claim page with `status` `rejected`
+and the reason "answers the site's wording, not the modified Statement". That a
+problem is falsifiable or verifiable is a body note on an open problem, not a
+claim.
 
 Acceptance lives on the claim page: a claim moves from `claimed` to `accepted`
 only with the evidence it lists, and the problem's `status` and `claim` follow
@@ -578,9 +593,9 @@ linter. Links woven between claims, literature, and research state why the
 target matters. A claim mentioned as a **bare ID**, with no linked proof-chain
 edge, supplies reading or interpretive context; any substantive consumption must
 still be disclosed in `depends_on` and explained in the proof. Committed content
-never depends on a machine-local path, a private session artifact, or a file
-absent from the repository, and it names a committed file by path, never by
-commit or digest; a record adds the date of its examination.
+never depends on a machine-local path, a private working file, or a file absent
+from the repository, and it names a committed file by path, never by commit or
+digest; a record adds the date of its examination.
 
 ## Collatz-specific
 
