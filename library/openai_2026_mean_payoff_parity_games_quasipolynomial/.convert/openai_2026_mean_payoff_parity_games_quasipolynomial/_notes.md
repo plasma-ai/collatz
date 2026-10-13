@@ -5,10 +5,9 @@
   those equations, from `\tag{1}` to `\tag{9}`; KaTeX rejects `\label` in math.
 - Pages 1-12, prose: the 20 equation references left as label keys, such as
   "(eq:objective)", now read as printed, such as "(1)".
-- Pages 1, 5, 7, 8 and 9, math: the paper's own macros that pandoc left
-  unexpanded, which KaTeX does not know, are expanded as the paper's preamble
-  defines them: `\ensuremath{X}` as `X`, which is what TeX makes of it inside
-  math (30 uses).
+- Pages 1-11, math: the paper's own macros that pandoc left unexpanded, which
+  KaTeX does not know, are expanded as the paper's preamble defines them:
+  `\ensuremath{X}` as `X`, which is what TeX makes of it inside math (30 uses).
 - Source of the numbers: the paper's TeX in `.tex/` was compiled, and its pages
   hold the same characters as the held PDF's. Equation numbers come from its
   `.aux`, and each reference from the text the compiled PDF prints at it; each

@@ -14,7 +14,7 @@
   read as printed, such as "of Theorem 1.1". The four such references inside a
   figure's drawing, which the transcription does not carry, have nothing to
   repair.
-- Pages 7-23, math: the paper's own macros that pandoc left unexpanded, which
+- Pages 7-24, math: the paper's own macros that pandoc left unexpanded, which
   KaTeX does not know, are expanded as the paper's preamble defines them:
   `\abs{x}` as `\lvert x\rvert` (12 uses); `\norm{x}` as `\lVert x\rVert` (eight
   uses).

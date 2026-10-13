@@ -6,10 +6,9 @@
   math.
 - Pages 6-22, prose: the 28 equation references left as label keys, such as
   "(eq:operator)", now read as printed, such as "(2.3)".
-- Pages 6, 8, 10 and 11, math: the paper's own macros that pandoc left
-  unexpanded, which KaTeX does not know, are expanded as the paper's preamble
-  defines them: `\ensuremath{X}` as `X`, which is what TeX makes of it inside
-  math (10 uses).
+- Pages 6-18, math: the paper's own macros that pandoc left unexpanded, which
+  KaTeX does not know, are expanded as the paper's preamble defines them:
+  `\ensuremath{X}` as `X`, which is what TeX makes of it inside math (10 uses).
 - Source of the numbers: the paper's TeX in `.tex/` was compiled, and its pages
   hold the same characters as the held PDF's. Equation numbers come from its
   `.aux`, and each reference from the text the compiled PDF prints at it; each
