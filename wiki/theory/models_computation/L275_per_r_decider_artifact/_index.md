@@ -102,13 +102,7 @@ not rest clause (3) on it.
 **Standing.** Clause (3) corroborated in-tree on the bounded
 census above; all clauses adopted from the source row of record at
 its recorded standing. Recorded by the filing author (tier 0).
-Consumer: L284's definability-corpus read. On 2026-10-07 the
-statement note on clause (5) was corrected: its ranges are the two
-signs' minimized state counts, not two minimization runs. On
-2026-10-07 the statement's clause (5) was corrected from
-|Real_r| = 5, 13, 45-46, 156-158 to the per-sign minimized
-automaton state counts 5, 13, 46, 158 at c = -1 and 5, 13, 45, 156
-at c = +1 (L274 `_proof.md`, section 9, "Machine record").
+Consumer: L284's definability-corpus read.
 
 ## Roadmap
 

@@ -189,16 +189,7 @@ The review's harness is retained verbatim under
 [[theory/g2_divergence/c2/L57_quantified_anchor_barrier/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg; no report, grade or other record of the review
 (subject paths and date, scope, verdict) is retained there, so it
-confers no tier. On 2026-10-07 the statement's (d) qualifier was
-corrected from "A in [2, 8) at k = 1 is unwitnessed" to "has no
-polylog-count witness", since the k = 1 floor is 3 - 1 = 2 and
-Theorem 2 ([_proof.md](_proof.md) sec 3) witnesses every A >= 2;
-the same correction is made in the scope repair above and in
-[_proof.md](_proof.md) sec 7. On 2026-10-07 the statement's figure for
-gamma-hat was corrected from "this corpus certifies 1093/2500" to 1093/2500
-at fixed composition (L15) and 6887/10000 windowed (L58), matching L16's
-statement and L58's (6887/10000 at k = 9, sign-uniform for every base
-prime to 3, so for the -1 trees of 1, 5 and 17).
+confers no tier.
 
 ## Roadmap
 

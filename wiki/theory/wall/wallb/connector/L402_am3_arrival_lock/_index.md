@@ -146,9 +146,7 @@ are author-recorded: their derivation and clause (iii)'s window
 data are not held in this repository, so they stand in the
 statement's OPEN part, not as conclusions; the row's status judges
 clause (i) only. Recorded by the filing author (tier 0); never
-promoted by its own filer. On 2026-10-07 the statement was
-re-scoped to what this tree proves, moving (ii)-(iv) to its open
-part.
+promoted by its own filer.
 
 ## Roadmap
 

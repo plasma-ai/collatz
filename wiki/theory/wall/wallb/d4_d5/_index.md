@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-10-07T22:21:06Z
+updated: 2026-10-13T18:09:42Z
 ---
 
 # theory/wall/wallb/d4_d5
@@ -151,9 +151,8 @@ five-leg admission bar, and leg-(iii) T1/T2/T3 protocol that
 bind the shape rows. Proved; map: charter family.
 
 [[theory/wall/wallb/d4_d5/L302_tao_mechanism/_index|L302_tao_mechanism/]]: STALE VERIFICATION — supply repointed onto tier-0 L571 (i); the repointed
-row was adjudicated refuted-as-stated (2026-07-31) and re-scoped
-in place (2026-10-07): M3's drift is stated as a mean, and
-sigma-blindness is stated as not proved, awaiting a
+row was adjudicated refuted-as-stated (2026-07-31); the row states
+M3's drift as a mean, and sigma-blindness as not proved, awaiting a
 joint-invariance bridge. Proved: M2, M5, partial-sum identity,
 multiplier sign. L302 (Tao-2019 mechanism classification): the
 strongest known measure-relaxed decrease, reconstructed as M1-M5;

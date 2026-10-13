@@ -186,9 +186,9 @@ stood on 2026-09-18T14:25:53Z (reviewer: fresh-context session, Claude Fable
 5.1; verdict **refutation-failed**; graded **PASS** by a separately spawned
 fresh-context grader, Claude Fable 5.1), is retained under
 [[theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]];
-it warranted tier 1 for the statement as it stood before 2026-10-07, under its
-grade's condition that L20 and L21 stand at tier 1 at filing, and does not
-warrant the corrected statement. It covered the statement field, the Conventions
+it warranted tier 1 for that text, under its grade's condition that L20 and L21
+stand at tier 1 at filing, and does not warrant the corrected statement. It
+covered the statement field, the Conventions
 and Scope paragraphs, [_proof.md](_proof.md), `evidence/_index.md` less its
 `verify/` row and `evidence/main.py` as they stood on that date, and recorded
 four findings: the proof cites L20's proof page for the affine identity with
@@ -200,11 +200,11 @@ is 183 against a cap of 1000) but not failing loudly (F2, minor); the
 statement's parenthetical "would not imply convergence" is a flat
 non-implication that cannot be proved without a divergent-orbit model (F3,
 note); and the proof's per-level-minima sentence is true at its endpoints while
-the minima are not monotone in j (F4, note). On 2026-10-07 the proof's
+the minima are not monotone in j (F4, note). Since that review, the proof's
 per-level-minima sentence was reworded to state that the minima are not monotone
 in j (F4), and its locator for rho >= 0 on L20's proof page was corrected from
-step 0 to steps 0-1; neither changes a step. On 2026-10-07 the statement's
-parenthetical on convergence was corrected from "would not imply convergence" to
+step 0 to steps 0-1; neither changes a step. The statement's parenthetical on
+convergence was corrected from "would not imply convergence" to
 "is not known to imply convergence", the wording the earlier report recommends
 (F3); that correction made the new frozen subject the 2026-10-07 review covers.
 The remaining repairs the earlier review recommends (F1, F2) are an open Roadmap
@@ -227,7 +227,7 @@ door. No Lean declaration exists for this claim in this tree.
   (VOID, written before the report was filed), and the governing second
   grade PASS with its lift leg, by a grader distinct from author, reviewer
   and first grader. The earlier record `evidence/verify/refutation_review/`
-  warranted tier 1 for the statement as it stood before 2026-10-07.
+  warranted tier 1 for the statement as it stood on 2026-09-18T14:25:53Z.
 - [ ] The earlier review's recommended repairs, each an edit to a reviewed
   byte to be disclosed on the standing line when made: the proof page should
   cite L21's statement (prefix data and (iii)) in place of L20's proof page
@@ -236,7 +236,7 @@ door. No Lean declaration exists for this claim in this tree.
   `chi is not None and chi == sigma` (F2). The third and fourth, the
   statement's parenthetical reading "is not known to imply convergence" (F3)
   and the proof's per-level-minima sentence not reading as monotone growth
-  (F4), were made on 2026-10-07 and are disclosed on the standing line.
+  (F4), were made and are disclosed on the standing line.
   The 2026-10-07 review's Finding 1 suggests, as new evidence work, a
   mutation probe with a failing input in place of `check_mutations` leg (a),
   for example a planted literal least-member rule that the zero-violation

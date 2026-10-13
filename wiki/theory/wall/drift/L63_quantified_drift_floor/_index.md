@@ -202,7 +202,7 @@ tier 2 is not in question.
 
 **Earlier record.** The record
 [[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]
-warranted the statement as it stood before 2026-10-07: the whole statement
+warranted the statement as it stood before its repair: the whole statement
 survived an independent fresh-context refutation-charge review as of 2026-09-18
 (reviewer: fresh-context session, Claude Fable 5.1; verdict
 **refutation-failed**), graded **PASS** by a separately spawned fresh-context
@@ -231,7 +231,7 @@ test the constant 1/2, which the proof warrants (Finding 2, low); the
 Conventions sentence on certificate forms overreaches for H_m <= 1 + log m, and
 "exact integer certificate" names a display containing e^3 decided by a
 rational lower bound (Finding 3, low, wording); the o(1) in the (iv) slope
-constant of the proof is not needed (Finding 4, trivial). On 2026-10-07 the
+constant of the proof is not needed (Finding 4, trivial). The
 statement's last sentence of (v) was corrected from "The +1 system may dip below 1/n_0 by at
 most the logarithmic budget of (ii)" to "The +1 system may dip below 1/n_0, on
 windows with distinct odd values, by at most the logarithmic budget of (ii)"
@@ -258,7 +258,7 @@ paragraph.
   verdict refutation-failed, the reviewer's programs and two planted
   controls with their transcripts, the grader's spot-check, and the grade
   PASS by a grader distinct from author and reviewer. It does not warrant
-  the statement repaired on 2026-10-07.
+  the repaired statement.
 - [ ] The second review's optional repairs, permitted by its grade exactly
   as worded and each to be disclosed on the standing line when made: in the
   `evidence/main.py` docstring, replace "so the unconditional cap is

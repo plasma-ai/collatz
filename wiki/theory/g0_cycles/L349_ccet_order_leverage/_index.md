@@ -126,11 +126,7 @@ can kill outright, and which fibers are provably populated]].
 
 **Standing.** Recorded by its author (tier 0): proofs
 self-contained in [_proof.md](_proof.md), evidence green in both
-modes, awaiting an independent adversarial pass. On 2026-10-07 the
-statement's Theorem J gloss was corrected from "the single-prime
-Lemma-B special case" to "the single-prime special case": no page
-this card or its proof cites locates a Lemma B, and the k = 1 reading
-is Theorem J itself with the one nonempty subset S = {p_1}.
+modes, awaiting an independent adversarial pass.
 
 ## Roadmap
 

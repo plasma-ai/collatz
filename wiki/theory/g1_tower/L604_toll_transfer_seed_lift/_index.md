@@ -245,13 +245,13 @@ chain — no external tier asserted). The first independent
 fresh-context cycle, on the card as it stood on 2026-08-01, returned
 refuted-as-stated on the evidence surface alone; the mathematics
 survived (see the verification record). A fresh-context adversarial
-verification that the statement survives is still owed. On 2026-10-07
-the statement's adjacent-gap density clause was corrected from "lower
-density at least one half in every finite interval" to "lower density
-at least one half across alternative gap lengths", per step (8) of the
-proof above: an odd interval such as inactive, active, inactive has
-active fraction 1/3, so in every interval only the `floor(m/2)` count
-holds.
+verification that the statement survives is still owed. Since the cycle
+of 2026-08-01, the statement's adjacent-gap density clause was corrected
+from "lower density at least one half in every finite interval" to
+"lower density at least one half across alternative gap lengths", per
+step (8) of the proof above: an odd interval such as inactive, active,
+inactive has active fraction 1/3, so in every interval only the
+`floor(m/2)` count holds.
 
 ## Known consumers
 

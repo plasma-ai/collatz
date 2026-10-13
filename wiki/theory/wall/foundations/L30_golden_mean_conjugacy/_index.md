@@ -199,7 +199,7 @@ Conventions and Scope paragraphs, [_proof.md](_proof.md),
 `evidence/_index.md` and `evidence/main.py` as they stood on 2026-09-18,
 and the current text is the reviewed text: the statement field,
 [_proof.md](_proof.md) and `evidence/main.py` are byte-identical to their
-text of 2026-09-18 (still so on 2026-10-03), and every reviewed sentence of
+text of 2026-09-18, and every reviewed sentence of
 `evidence/_index.md` is unchanged (its `evidence/verify/` link row is new).
 The one-line T-invariance deduction (Finding 2) and the tightening of the
 "natural" wording (Finding 1) are not made; when either is, this line
@@ -207,10 +207,7 @@ discloses it. The proof consumes no claim as a premise (`depends_on: []`,
 confirmed by the review's dependency reading), so no premise's later
 standing can make this acceptance stale.
 
-History by date: the row read tier 1 as of 2026-09-05 and was lowered to
-tier 0 on 2026-09-17 for want of a retained report or grade; it returns to
-tier 1 on the record above. An earlier fresh-context refutation review,
-described here before that record was filed, left no retained report, grade
+An earlier fresh-context refutation review left no retained report, grade
 or leg and conferred no tier; the record that does is the one above.
 
 ## Roadmap

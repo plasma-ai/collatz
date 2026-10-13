@@ -22,24 +22,18 @@ updated: 2026-10-07T22:37:15Z
 
 ***
 
-**Scope repair (this door's headline was stale at the sentence
-level).** The ALL-SCALE tail-level sentence — no integral T-orbit tail
+**Scope repair.** The ALL-SCALE tail-level sentence — no integral T-orbit tail
 realizes any slope-1/L3 mechanical word — is proved at tier 0 by
 [[theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362]] (CLAIM ZK+−, for
 every intercept, sign-blind); it was never this door's live content.
 The live content is the **values form**: finite windows, effective
 per-rung ceilings, value-scale quantifiers — exactly what L362's scope
 note disclaims ("no per-scale values-form kills, no finite windows, no
-effective floors"). The same stale sentence-level fence sat verbatim
-in L261's own Theorem Z fence text and sits in L441's (R-b) gloss ("all
-intercepts, hence all orbit tails"); both rows were tier-protected when
-the repair was recorded (as of 2026-09-17 L261 read tier 2 and L441 tier 1;
-both read tier 0 on their live cards, lowered for want of a retained
-record of their own), so the repair was recorded HERE. On 2026-10-07
-L261's statement fence was corrected to cite L362 for the sentence and
-L583 for the values form (its card's standing paragraph records the
-edit); L441's `statement:` field still carries the stale gloss, and its
-fence text carries the repair by this cross-reference.
+effective floors"). A stale sentence-level fence sits in L441's (R-b)
+gloss ("all intercepts, hence all orbit tails"): L441's `statement:`
+field still carries it, and its fence text carries the repair by this
+cross-reference. L261's statement fence cites L362 for the sentence and
+L583 for the values form.
 
 **The values form is carried by
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]

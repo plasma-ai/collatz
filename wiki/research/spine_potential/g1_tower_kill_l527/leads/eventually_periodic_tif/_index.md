@@ -181,8 +181,9 @@ not bound anything on the aperiodic class, and must never be cited as
 progress toward TIF\* itself or as an unconditional exact-rational
 classification." Its value is exactly the novelty framing the record
 fixes: any TIF\* fragment on a named word class must be beyond
-eventually-periodic to count. Tier 0. On 2026-10-07 the classical-contact
-attribution was pinned to Bernstein 1994's Corollary 1, the quotation of
-the scope clause was matched to its text, and an unsupported claim that
-the post_tape_entry_theorem lead's novelty note relies on this framing
-was removed.
+eventually-periodic to count. Tier 0. Since the review, the
+classical-contact attribution is pinned to Bernstein 1994's Corollary
+1, the quotation of the scope clause matches its text, and an
+unsupported claim that the post_tape_entry_theorem lead's novelty note
+relies on this framing is removed; it touches no examined statement,
+proof, code or input.

@@ -70,9 +70,9 @@ mechanism is not proved in this repository. Any argument using
 only the displayed crossover is sign-blind and is not a proof of the
 wedge kill.
 
-**Standing and provenance.** Open: on 2026-10-07 the row was set to
-open, because the tree holds its statement and no proof of it. The
-statement is quoted from the spray_chain_pinning door's “Recorded
+**Standing and provenance.** Open, because the tree holds its statement
+and no proof of it. The statement is quoted from the
+spray_chain_pinning door's “Recorded
 frontier” paragraph at author-recorded standing (L565 names it as a
 financing leg without restating it); no proof of the wedge kill is
 filed in this repository and no independent adversarial pass has
@@ -81,13 +81,7 @@ the bare exponent satisfies \(2^{0.94996j}<2^j/j^4\) for every integer
 \(j\ge2311\), a consistency check of the two displayed shapes that
 certifies neither the \(O(\log j)\) factor, the threshold, the
 exact-integer closure nor the channel coverage; it proves nothing of
-this row. The statement text was reworded to remove predecessor
-identifiers and stale standing glosses; its mathematical content is unchanged;
-there is no verification record to update because the claim has had no
-independent verification. On 2026-10-07 the statement's consumer gloss
-"consumed by L565" was corrected to "named by L565", since L565's
-re-scoped statement consumes none of its financing legs; the mathematics
-is unchanged.
+this row.
 
 **How to verify.** Compare the statement with the “Recorded frontier”
 paragraph of

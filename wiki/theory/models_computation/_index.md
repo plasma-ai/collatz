@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:12:20Z
-updated: 2026-10-07T22:08:35Z
+updated: 2026-10-13T18:09:42Z
 ---
 
 # theory/models_computation
@@ -351,9 +351,8 @@ into first-dip classes at the Beatty levels plus the never-dipped set
 ND_k, machine-certified to k <= 22/12/12 on the rigs (3,+1), (3,-1),
 (5,+1), with lattice DP to k = 40; the sign of b enters the partition
 sets: full rays for b = +1; for (3,-1) ray covering fails on exactly 48
-finite pieces with a dipping member, j <= 12 (repaired after the
-refutation of 2026-09-18). Map: shortcut T_{m,b}, LSB-first residue
-words.
+finite pieces with a dipping member, j <= 12. Map: shortcut T_{m,b},
+LSB-first residue words.
 
 [[theory/models_computation/L69_terras_coding_nonregular/_index|L69_terras_coding_nonregular/]]: L69 (Terras coding not synchronized-regular): the union
 R = union_k R_k of the level-k Terras coding relations of the
@@ -502,21 +501,8 @@ and deterministic exact-arithmetic evidence that exits zero. Nine
 read tier 1 in the live ledger on refutation reviews filed under
 their `evidence/verify/` (L20, L21, L22, L47, L48, L68, L496, L497
 and L498; for L20, L22 and L68 it is `refutation_review_2/`, a fresh
-blind review of the current statement) and thirty-three read tier 0; L115
-returned to tier 0 on 2026-10-07, when its statement was corrected and its
-fourth review's grade asserted no tier.
-Forty held tier 1 until 2026-09-17T20:31:07Z, when the cards whose
-retained evidence did not warrant it were lowered; eight more (L20,
-L68, L69, L114, L129, L137, L493 and L496) read tier 1 as of
-2026-09-17T23:05:53Z and were lowered on 2026-09-18T00:26:09Z for want
-of a retained record of their own; the last three
-([[theory/models_computation/L494_cf_spectral_family/_index|L494]],
-[[theory/models_computation/L495_truncated_spectral_ladder/_index|L495]],
-[[theory/models_computation/L497_m3_survival_growth_floor/_index|L497]])
-read tier 1 as of 2026-09-18T00:26:09Z and were lowered for want of a
-retained record of their own, each keeping its reviewer's checker under
-`evidence/verify/` as a leg without a report or grade; L20, L68,
-L496 and L497 have since returned to tier 1 on filed reviews. Two rows
+blind review of the current statement) and thirty-three read tier 0, L115
+among them because its fourth review's grade asserted no tier. Two rows
 ([[theory/models_computation/L50_cousin_rig_state_datum/_index|L50]],
 [[theory/models_computation/L275_per_r_decider_artifact/_index|L275]])
 are adoptions of source-registry rows of record, their in-tree
@@ -525,7 +511,7 @@ L275 carries its adopted clauses at the source row's recorded
 standing; L50 asserts only its in-tree clause (3), the saturation
 caps, proved for every level on its proof page, and holds its
 adopted clauses (1)-(2) in its statement's open part as
-author-recorded machine data. Of the forty,
+author-recorded machine data. Of the other forty,
 thirty-seven are described on their cards as having survived an
 independent fresh-context verification pass — coding frozen before
 any author surface was read, statement-fidelity boundary
@@ -550,7 +536,7 @@ per the corpus law — frozen harnesses, re-run at the ceremonies that
 touch their claim; a harness alone confers no tier. The other three
 of the forty were reviewed under a residue-verifier charge to refute
 — each review returned not refuted with zero findings — and read
-tier 0 since 2026-09-17T20:31:07Z:
+tier 0:
 [[theory/models_computation/L42_cousin_kill_rig/_index|L42]],
 [[theory/models_computation/L90_polynomial_trajectory_impossibility/_index|L90]],
 and

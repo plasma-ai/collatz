@@ -103,8 +103,8 @@ stall guard, and proves the harness falsifiable by mutation.
 
 **Standing.** Proved at tier 1 by the self-contained argument in
 [_proof.md](_proof.md); the conclusion is conditional on a schema-v1
-certificate, and none exists (below). The statement field as repaired on
-2026-10-07 survived an independent fresh-context refutation-charge review of
+certificate, and none exists (below). The repaired statement field survived
+an independent fresh-context refutation-charge review of
 the statement field, [_proof.md](_proof.md) and `evidence/main.py` as they
 stood on 2026-10-07 (reviewer: fresh-context session, Claude Opus 5.5;
 verdict **refutation-failed**: the statement's class-determined (C2) is
@@ -168,8 +168,9 @@ reviewed the statement field, [_proof.md](_proof.md), `evidence/_index.md`
 and `evidence/main.py` as they stood on 2026-09-18 (reviewer: fresh-context
 session, Claude Fable 5.1; verdict **refutation-failed**), graded **PASS**
 by a separately spawned fresh-context grader (Claude Fable 5.1), who
-asserted tier 1 for the statement field as it then stood. On 2026-10-07 the
-statement's (C4) threshold clause was corrected from using rho_c undefined
+asserted tier 1 for the statement field as it then stood. Since that
+review, the statement's (C4) threshold clause has been corrected from
+using rho_c undefined
 to defining it inline as rho_c = sum over i = 1..L_c of
 3^{L_c-i} * 2^{s_{i-1}}, s_i the sum of the class's first i block
 valuations, exactly (B2) of [_proof.md](_proof.md) and `affine_data` in
@@ -259,7 +260,7 @@ four non-blocking evidence and remark repairs.
   review read a Lean file, and both grades declined tier 2 on that ground.
 - [ ] The reviews' remaining non-blocking repairs, each an edit to a
   reviewed byte to be disclosed on the standing line when made (the
-  earlier review's Finding 2, the inline rho_c, was made on 2026-10-07, see
+  earlier review's Finding 2, the inline rho_c, has been made, see
   Standing): Remark 4's unshipped probe and its "max slack 0" summary, true
   as max_c (s_c - (d_c - 1)) = 0 (F1 of `refutation_review_2/`, the earlier
   Finding 4; the grade's repair ships the probe in `evidence/main.py` and

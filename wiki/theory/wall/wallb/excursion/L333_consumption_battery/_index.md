@@ -247,25 +247,19 @@ describes an adversarial adjudication charged to refute the claim (verdict
 quoted as NOT REFUTED); its two reviewer legs are retained under
 [[theory/wall/wallb/excursion/L333_consumption_battery/evidence/verify/_index|evidence/verify/]]
 as a harness without a report, grade or subject revision, so they confer no
-tier. Two repairs from that adjudication are folded in honestly: (1) as
-originally committed, P1's detector tested the loop identity before its BFS, so
-the swapped-slope diagonal comparison was dead code — the statement's "under the
-true read only" rested on the identity alone; the repaired detector runs the
-diagonals at both reads, and the swapped slope fails at every r <= 8, both
-signs, so the CONSUMING verdict survives the stronger detector unchanged. (2)
-The transport-guardrail's break-at-22 constant was imported from L324's tables
-without an in-corpus check; the evidence computes it in place (first
-diagonal break exactly at r = 22, 43 < 44). Both repairs are re-derived in the
-retained reviewer legs. The uniqueness legs are grid-solves of the exact
+tier. The adjudication's two findings are met in place: (1) P1's detector runs
+the diagonals at both reads, and the swapped slope fails at every r <= 8, both
+signs, so the CONSUMING verdict holds under that detector; (2) the evidence
+computes the transport-guardrail's break-at-22 constant in place (first
+diagonal break exactly at r = 22, 43 < 44) rather than importing it from L324's
+tables. The retained reviewer legs re-derive both. The uniqueness legs are
+grid-solves of the exact
 residuals computed from the maps themselves ((c - b(q - 2))/2 on the odd branch,
 b/2 on the even branch), so the even-branch conclusion is carried by a check
 that can fail, not by a restatement. The open face -- whether a
 differently-shaped flip detector could reach a different verdict on some
 instance -- is recorded at
 [[research/wall/wallb/excursion/consumption_battery_l333/doors/flip_detector_shape/_index|doors/flip_detector_shape]].
-On 2026-10-07 the statement's locator for the position-dependence
-consequence was corrected from "L146's statement" to L146's
-absorption-by-normalization prose, where it is recorded.
 
 ## Roadmap
 

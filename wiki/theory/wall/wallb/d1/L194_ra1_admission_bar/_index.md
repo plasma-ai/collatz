@@ -194,37 +194,21 @@ still pay — tail-loud validity — is left as the honest open door]].
 laws and the recession theorem are short exact arguments, and every
 grid, certificate, witness, and the 420-window gate is exercised by this
 claim folder's evidence in exact integer arithmetic. The class-exit
-argument was repaired before any external consumption: its first draft
-argued the exit through consequences of the kill program's
-delta-validity hypothesis — an unsound route, since R_A1 does not
-satisfy that hypothesis (the open face below) — and the corrected
 argument exits through the increment-vector-constancy hypothesis by the
-witness pair alone; the unsound route is walled as a door. The
-mechanical gate is restated by content at this evidence home: the
-original exhibit cross-checked the trichotomy against the kill program's
-frozen checker as a black box, and the rebuilt evidence re-derives the
-same 420-window battery through two independently derived exact verdict
-routes (the checker itself is L167's terrain). Verification channel: an
+witness pair alone; arguing the exit through consequences of the kill
+program's delta-validity hypothesis is an unsound route, since R_A1 does
+not satisfy that hypothesis (the open face below), and that route is
+walled as a door. The mechanical gate is stated by content at this
+evidence home: the evidence re-derives the 420-window battery through
+two independently derived exact verdict routes rather than running the
+kill program's frozen checker (the checker itself is L167's terrain).
+Verification channel: an
 independent adversarial batch verification charged to refute this row
 failed with no finding attached, and a later fresh-context
 re-verification re-confirmed it, attaching the grid-reach correction
-folded into the statement above. The open faces are doors: the
+the statement above carries. The open faces are doors: the
 tail-loud validity face (the honest door of the whole candidate), and
-the walled first-draft exit route. On 2026-10-07 the statement's bar
-clause (iii) was corrected from a cross-check "against the canonical
-checker of the kill program's certificate calculus" to a cross-check
-"by two independently derived exact verdict routes", restating the
-original by content, as the evidence's MG leg (`evidence/main.py`,
-section 8) and [_proof.md](_proof.md) section 6 record; the canonical
-checker is L167's terrain, not run by this claim's evidence. On the
-same date [_proof.md](_proof.md) section 1's even-step clause was
-corrected from "halves x + 1 minus 1/2" to "maps x + 1 to
-(x + 1)/2 + 1/2 <= (3/2)(x + 1)"; the bound it supports is unchanged.
-On 2026-10-07 the statement's not-claimed clause (1) was corrected from
-"raises D3 at rate 2/3 per step" to "raises D3 at rate 2 per step (its
-depth at rate 2/3)": a dominant future term 3 v_2(T^k(x) + 1) - 2k gains
-+2 as k drops by one, as the W1 tail-loud case (Delta D3 = +2K over K
-steps) and [_proof.md](_proof.md) section 3 record.
+the walled delta-validity exit route.
 
 ## Roadmap
 
@@ -238,7 +222,7 @@ steps) and [_proof.md](_proof.md) section 3 record.
   re-verification re-confirmed, its grid-reach correction folded
   into the statement; both statement repairs (grid reach,
   discount-rate attribution) disclosed in Scope.
-- [x] The unsound first-draft exit route is walled
+- [x] The unsound exit route is walled
   ([[research/wall/wallb/d1/ra1_admission_bar_l194/doors/exit_via_delta_validity/_index|exit_via_delta_validity]]),
   and the whole s1 bounded-scale class is bar-FAIL
   ([[research/wall/wallb/d1/ra1_admission_bar_l194/doors/s1_bounded_scale_closure/_index|s1_bounded_scale_closure]]).

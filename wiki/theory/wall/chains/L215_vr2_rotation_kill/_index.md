@@ -153,20 +153,7 @@ the residual object it exposes (the mu table's sign-variance) is
 owned by [[theory/wall/chains/L216_direction_b_confinement/_index|L216]]. Machine
 evidence green in quick and full modes (quick runs the LTE, r = 1
 kill and every-r rotation legs at j <= 3; full adds the enumeration
-transport faces at j <= 2). On 2026-10-07 the statement's VR3
-attribution was corrected from "the per-residue refinement
-characterized sharply by L214" to that refinement "characterized
-sharply by L214 at 2-adic residues; at 3-adic residues L214 supplies
-Corollary M3's affine relabeling only", since L214's sharp
-per-residue results (Theorem K1(3), Theorem K2, Lemma Q) read
-v_0 mod 2^k. On 2026-10-07 the proof's Lemma R(ii) parity step was
-corrected from "2^E - 1 == 3 mod 8 for E >= 2" (false for E >= 3,
-where 2^E - 1 == 7 mod 8) to "2^E - 1 is odd, so (2^E - 1)/3 is
-odd". On 2026-10-07 the proof's VR3 reduction was corrected from
-"the maximal valid VR3 family is exactly the mu table" to the
-maximal valid floor per (class, residue mod 3^j), whose minimum over
-residues is mu_c(r, E), with the per-residue refinement attributed to
-L214 at 2-adic residues only, as in the statement.
+transport faces at j <= 2).
 
 ## Roadmap
 

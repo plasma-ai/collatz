@@ -192,16 +192,11 @@ both witness pairs with K(v) computed by direct maximum, an even-K
 family scan K = 4..64 showing every even K is a full witness with zero
 sigma_1 flips, and an independent census of the x = 100003 box) that
 failed to refute the claim. One provenance finding is folded in (the
-census-constancy door now attributes its third attack recipe as corpus
+census-constancy door attributes its third attack recipe as corpus
 synthesis, not inherited record). No second-route harness is filed: the
 review's legs are census and enumeration echoes of the filed evidence.
 No record of that review (revision, scope, verdict, grade) is retained
-under `evidence/verify/`, so it confers no tier. On 2026-10-07 the statement's
-clause (c) was restated from "the all-even-K statement (margins never obstruct)
-is OPEN" to proved at every even K >= 4 and false at K = 2, because the
-closed-form margin computation that [_proof.md](_proof.md) section 3 had
-carried as a remark already settles every sigma_1 bit at every even K >= 4; it
-is now written in full as the proof of (c), and the claim stays at tier 0.
+under `evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 

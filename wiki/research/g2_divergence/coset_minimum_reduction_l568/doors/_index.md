@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-13T18:09:42Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/doors
@@ -36,7 +36,7 @@ evidence leg on the claim (two structurally disjoint exact-integer
 generators, byte-identical, convention pins audited, mutation
 controls firing). Residual: the anchored-window reading's five
 disclosed convention choices are the ruled ones; consumers cite
-the leg, not the table as originally recorded.
+the leg, not the table.
 
 ***
 

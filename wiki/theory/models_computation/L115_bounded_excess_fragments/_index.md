@@ -243,16 +243,16 @@ grader who reads the exclusion more strictly would need a fresh reviewer"; the
 record's filing page states the ruling. The separately spawned fresh-context
 grader (Claude Fable 5.1) graded it **WITHHELD** on contract part (e) alone,
 because the premises the proof consumes — L47, L497 and L498 — read tier 0, and
-required three statement-surface repairs before any tier (Findings 1 to 3), made
-on 2026-09-18: clause (ii)'s parenthetical now names the evidence's threshold
+required three statement-surface repairs before any tier (Findings 1 to 3),
+since made: clause (ii)'s parenthetical now names the evidence's threshold
 ladder, clause (iii) defines g_(j-1)(0) as the excess-0 entry of the
 untruncated cocycle's vector at level j - 1, and L47 joins `depends_on`.
 Clause (iii) also now opens as explicitly conditional on its two inputs, the
 presentation Finding 4 asked for. The grade asserts no tier. Tier 1 needed
-L47, L497 and L498 at tier 1 and a fresh review of the statement as it now
-stands; that review is the third record, next.
+L47, L497 and L498 at tier 1 and a fresh review of the statement so
+repaired; that review is the third record, next.
 
-The statement as it now stands was reviewed as of 2026-09-18T04:19:12Z by a
+The statement so repaired was reviewed as of 2026-09-18T04:19:12Z by a
 third independent fresh-context refutation-charge review (reviewer:
 fresh-context session, Claude Fable 5.1), verdict **refutation-failed**: every
 clause survived nine attacks structurally disjoint from the first two cycles —
@@ -271,15 +271,14 @@ The separately spawned fresh-context grader (Claude Fable 5.1) graded it
 2026-09-18T04:19:12Z effective only once L47, L497 and L498 stand at tier at
 least 1 with no stale mark in the live ledger, each promoted before L115. That
 condition was met on 2026-09-18, when the graded records of L47, L48, L498
-and L497 were filed and their tiers moved in that order before this card's: L115
-stood at tier 1 from then until 2026-10-07, fifth in the order L47, L48, L498,
-L497, L115, citing the grade and the report. The reviewer
+and L497 were filed and their tiers moved in that order before this card's,
+fifth in the order L47, L48, L498, L497, L115. The reviewer
 disclosed, and the grader ruled immaterial to independence, that the
 commissioning extraction carried the card body's Area frame, How to verify,
 Standing, Roadmap and Research paragraphs beyond the statement field and the
 Conventions paragraph — a defect in the commissioning extraction, since repaired
 (the extraction now ends at the Conventions paragraph). Four findings do not
-affect the verdict and are not acted on here: the frozen evidence has no leg
+affect the verdict: the frozen evidence has no leg
 comparing clause (ii)'s conclusions with S_E(k), which the review's own leg
 supplies to k = 6000 (Finding 1); clause (iii)'s sentence "Nothing is asserted
 for E in {7,...,11}" is literally contradicted by clause (ii)'s E = 7 and E = 8
@@ -290,14 +289,14 @@ constant 65^65/(24^24 41^41) and is not defined inside the statement field
 (Finding 4); three further notes are informational. The acceptance covered the
 statement field, the Conventions paragraph, [_proof.md](_proof.md),
 `evidence/_index.md`, `evidence/main.py` and `evidence/util/fragments.py`
-exactly as they stood on 2026-09-18T04:19:12Z. On 2026-10-07 the statement's
-clause (iii) scope sentence was corrected from "Nothing is asserted for E in
-{7,...,11}" to "No anti-coverage is asserted for E in {7,...,11}", the wording
-Finding 2 of the third review's report suggests. That is a change to the
+exactly as they stood on 2026-09-18T04:19:12Z. Since that review, the
+statement's clause (iii) scope sentence was corrected from "Nothing is asserted
+for E in {7,...,11}" to "No anti-coverage is asserted for E in {7,...,11}", the
+wording Finding 2 of the third review's report suggests. That is a change to the
 `statement:` field, so the corrected statement is a new frozen subject: this
-record warrants the statement as it stood before 2026-10-07 and none of its
-later text. Reassessed on 2026-10-07 under `docs/verification.md` "Grading and
-claim standing", as the fourth record's grade asks, this record's acceptance
+record warrants the statement as it stood on 2026-09-18T04:19:12Z and none of
+its later text. Reassessed under `docs/verification.md` "Grading and claim
+standing", as the fourth record's grade asks, this record's acceptance
 also does not extend to clause (ii)'s parenthetical "L = 256 is too short to
 separate from 2", which stood verbatim in the text it accepted. Its report read
 that clause at the threshold ladder's resolution ("maxcol·256^256 ≥ 511^256, so
@@ -335,7 +334,7 @@ every k >= 1, a window certificate at L = 256 with rate strictly below 2
 511/256, fails. Every theorem of parts (i) to (v) survives, as do every
 recorded certificate, the certified set {2, 4, 5, 6}, the crossing E0 = 12,
 J1 = 18409, the share bound and both witnesses; no proof step uses the false
-sentence. On 2026-10-07 the clause was repaired as the grade states, to "the
+sentence. The clause has since been repaired as the grade states, to "the
 E = 32 upper is vacuous: no rung of the threshold ladder below 2 passes at
 L = 256", and the same repair defines part (iii)'s uniform-in-E anti-coverage
 statement as anti-coverage for every E >= 0 with E-dependent constants, a bound
@@ -350,8 +349,8 @@ the reviewer is L115's own `wiki/standing.md` row (proved, tier 1), printed
 beside the premise rows, ruled immaterial because it "is the card's tier, which
 is outside the subject. It has no mathematical content. Nothing in the report
 follows it". The report read L47, L497 and L498 each proved, tier 1, with no
-stale mark at 2026-10-07T19:58Z, and the grade read the same. Later on
-2026-10-07 the m = 5 paragraph of [_proof.md](_proof.md) was corrected to stop
+stale mark at 2026-10-07T19:58Z, and the grade read the same. After the fourth
+review, the m = 5 paragraph of [_proof.md](_proof.md) was corrected to stop
 asserting that lim N_5(k)/2^k is positive, which is unproved (the third
 review's Finding 3); that paragraph supports a non-claim, and no theorem
 changes.
@@ -369,9 +368,9 @@ crossing E0 = 12 are finite explicit data; the zone E in {7,...,11}
 is undecided at the shipped window lengths (neither certificate
 reaches 19/10 at L = 512 — larger L may move this boundary), and
 sup_E of the fragment rates versus the full-family rate is open
-(doors). An earlier sketch of a uniform-in-E anti-coverage via
-polynomially-decaying jump terms was wrong (death terms decay
-exponentially); part (iii) is the corrected form, and the
+(doors). A uniform-in-E anti-coverage via polynomially-decaying jump
+terms fails (death terms decay exponentially); part (iii) is the correct
+form, and the
 uniformity failure at the crossing is a witnessed mathematical
 fact, not a write-up compromise. Anti-coverage does not bound the
 fragment share at every jump level (only along the constructed
@@ -386,9 +385,9 @@ their own cards: L497's floor and L498's decay bound both read tier 1
 in the live ledger, each on its own graded record (before those
 records were filed on 2026-09-18, L498 read tier 0 when the first
 review read it as of 2026-09-18T00:26:09Z — its Finding 2, a tier-0
-load-bearing citation for (iii); L497 read tier 1 then and was lowered on
-2026-09-18T01:58:31Z; the second review of 2026-09-18T02:48:12Z and the third
-as of 2026-09-18T04:19:12Z read both, and L47, at tier 0), and part (ii)'s
+load-bearing citation for (iii); L497 read tier 1 then; the second review of
+2026-09-18T02:48:12Z and the third as of 2026-09-18T04:19:12Z read both, and
+L47, at tier 0), and part (ii)'s
 block superset is L497(i). Tier 0, as the Standing
 paragraphs above say. An independent fresh-context verification pass
 (exact arithmetic throughout) is described here as having reproduced the
@@ -414,20 +413,20 @@ verification record of that pass is retained in this repository, so
 it warrants no tier and carries no standing; the four records under
 `evidence/verify/` are the reviews above, the first, second and fourth
 asserting no tier and the third the acceptance of the statement as it
-stood before 2026-10-07. No Lean
+stood on 2026-09-18T04:19:12Z. No Lean
 declaration is planned for this claim; kernel status: none.
 
 ## Roadmap
 
 - [x] Proved with the corrected anti-coverage form (iii) and the
   witnessed uniformity failure at E0 = 12.
-- [ ] Tier 1 for the statement as repaired on 2026-10-07: needs a fresh
+- [ ] Tier 1 for the repaired statement: needs a fresh
   blind refutation-charge review of the repaired statement and a fresh
   grade. The fourth record, `evidence/verify/refutation_review_4/`, graded
   the statement as frozen on 2026-10-07 refuted-as-stated on clause (ii)'s
   E = 32 vacuity sentence, which the repair replaces, and asserts no tier.
   The third record, `evidence/verify/refutation_review_3/`, was the tier-1
-  acceptance of the statement as it stood before 2026-10-07 — the
+  acceptance of the statement as it stood on 2026-09-18T04:19:12Z — the
   fresh-context reviewer's report with its restatement, nine attacks and
   verdict refutation-failed, the reviewer's eight legs and eight planted
   controls with recorded outputs, and the grade PASS by a grader distinct

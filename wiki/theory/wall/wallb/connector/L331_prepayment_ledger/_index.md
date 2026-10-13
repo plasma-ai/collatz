@@ -250,17 +250,7 @@ from its (a, b) definition with the double-entry return executed, both witness
 cores' +7 reads and D3_7 values, the full slope-1 interior failure set, the
 fixed-shift constancy table, the countdown reads on computed orbits, the 816-LCD
 cycle ledger double-routed, and the pivot's spine, bracket, and minimality
-sweep. On 2026-10-07 the statement's CP1 floor clause was corrected from "sits
-above its universal odd floor ... within (3N - 6)/2 steps" to "sits at or above
-... (strictly above within fewer)": the ramp floor 3(N - 1) - 2g meets the
-floor 3 at g = (3N - 6)/2, as [_proof.md](_proof.md) "Lemma CP1" states. On
-2026-10-07 the proof's TG distance identity was corrected from
-4b x_per + a = 0 and v_2(4bx + a) = 2 + v_2(x - x_per) to b x_per + a = 0 and
-v_2(4bx + a) = 2 + v_2(x - x_per/4), the distance to the odd core x_per/4
-(with x_per = -a/b, 4b x_per + a = -3a; at the r_2 first core the three
-valuations read 61, 59 and 0), with the perturbation control's reading
-(x_per/4 - 1 for x_per/4) and the proof's description corrected to match; the
-countdown bounds and the statement's shift -x_per/4 are unchanged.
+sweep.
 
 ## Roadmap
 

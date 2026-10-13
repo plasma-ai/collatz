@@ -6,9 +6,8 @@ desc: |
   ND_k, machine-certified to k <= 22/12/12 on the rigs (3,+1), (3,-1),
   (5,+1), with lattice DP to k = 40; the sign of b enters the partition
   sets: full rays for b = +1; for (3,-1) ray covering fails on exactly 48
-  finite pieces with a dipping member, j <= 12 (repaired after the
-  refutation of 2026-09-18). Map: shortcut T_{m,b}, LSB-first residue
-  words.
+  finite pieces with a dipping member, j <= 12. Map: shortcut T_{m,b},
+  LSB-first residue words.
 tags: []
 sources: []
 id: L68
@@ -384,8 +383,7 @@ assessment survive this review" is an opinion inside the record, not a review
 of the repaired text. The fresh blind review of the repaired statement, filed
 under `evidence/verify/` with its own report and grade, is the
 `refutation_review_2/` record above, and its grader's PASS is
-the tier-1 acceptance of the repaired statement; from the repair's landing on
-2026-09-19T01:16:09Z until that filing this card was author-recorded (tier 0).
+the tier-1 acceptance of the repaired statement.
 The earlier retained harness under `evidence/verify/` still pins 1,755
 under the U >= 1 predicate as a leg (the folder as of 2026-09-18 contains
 neither 48 nor 1,767); the 48 was first computed inside the record
@@ -479,10 +477,10 @@ this page. No Lean declaration exists for this claim in this tree.
   tier asserted; the reviewer's legs and saved outputs, nine mutation
   probes as diffs and the grader's recount retained.
 - [x] The refuted clause repaired as the grade sketched -- a new frozen
-  statement, author-recorded at tier 0 at that landing, until the review
-  below: a piece entry is a (level, class) pair with d < 0, rho_j < 0 and
-  a member of the class in [1, U]; the statement reports 48 (with 1,755
-  for U >= 1 and 1,767 for the bare sign conditions) and states the
+  statement, reviewed below: a piece entry is a (level, class) pair with
+  d < 0, rho_j < 0 and a member of the class in [1, U]; the statement
+  reports 48 (with 1,755 for U >= 1 and 1,767 for the bare sign
+  conditions) and states the
   positive domain of the piece sentence (Finding 7); the proof rewords
   the first-witness sentence (Finding 2) and records that none of the 48
   lies in a class never-dipped through its level and that every dipping

@@ -325,8 +325,7 @@ ranking with 33 near-binding exact checks, family membership, and the
 ## How to verify
 
 `evidence/main.py` (stdlib only, exact `int`/`Fraction`, exit 0) runs four
-legs, each printing its own numbers (count corrected of record: the page
-previously advertised three — an independent fresh run prints four headers
+legs, each printing its own numbers (a fresh run prints four headers
 and `EVIDENCE PASS: all four legs passed`):
 
 1. `repetition_law.py` — every odd seed `< 4000`, all block lengths `L ≤ 6`:

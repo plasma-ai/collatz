@@ -181,12 +181,6 @@ The stated theorem carries its pinned-record qualification in part (4); the
 atlas census itself remains a recorded machine output. Author-recorded (tier 0):
 no independent verification record (revision, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named here.
-On 2026-10-07 the proof's section-4 lower end T of W92* was corrected from
-crediting L229 (whose window starts at 3.745000e21) to L371's m >= 2 seal
-(L371 statement part (v): S >= 3^K + 2^{K-2}, so x_min > T), and L371 was
-added to `depends_on`. On 2026-10-07 the proof's section-3 value m([2]^L) = 0 was
-corrected from citing Lemma M (stated only for words with both letter types)
-to the block-start rung definition (no letter 1 precedes any block).
 
 ## Roadmap
 

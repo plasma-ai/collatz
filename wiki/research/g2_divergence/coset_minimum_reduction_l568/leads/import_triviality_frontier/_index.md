@@ -117,8 +117,8 @@ statement, with its triviality onset on this ladder's conductors:
    interval is longer than Burgess's `D^{1/4}` (`~ 5.1e10` there) even at a
    quarter of the printed exponent (`A = 8`, `~ 1e16`), so at every
    recorded rung the row is weaker than row 2 and sits between rows 2 and
-   3 only in the asymptotic order of its hypothesis.  One row added; no
-   verdict changes: the deep regime's constant-length intervals stay
+   3 only in the asymptotic order of its hypothesis.  The row changes no
+   verdict: the deep regime's constant-length intervals stay
    beyond every analytic row, conditional or not.
 
 **The per-factor boundary, in corrected per-term form.**  Termwise, a

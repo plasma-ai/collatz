@@ -197,10 +197,8 @@ ceiling]] for the per-hop class.
 Every statement in this section is tier 0 (candidate proof, own chain)
 except where a live tier is cited; consumed at live tiers:
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 1),
-[[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](a) (tier 0; as of
-2026-09-18T00:26:09Z it read tier 1) and
-[[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]] (tier 1; as
-of 2026-09-18T05:42:56Z it read tier 0),
+[[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](a) (tier 0) and
+[[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]] (tier 1),
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (proved, tier 0, own
 chain), [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
 (tier 0). Vocabulary is the
@@ -1412,8 +1410,8 @@ observable.
 
 **Scope caution for the filer.** The readings of UC-1(b) and DL-2 are
 citations of rows outside this front's area, at the tiers the live
-ledger carries — L336 at tier 0, and L334 at tier 0 (lowered for want
-of a retained record; as of 2026-09-17 it read tier 1) — so both
+ledger carries — L336 at tier 0, and L334 at tier 0 (for want of a
+retained record) — so both
 readings are tier-0 row reads; if either row's scope narrows, this
 addendum's scope narrows with it.
 
@@ -1693,7 +1691,7 @@ produce a resource contradiction, at any `N`.
   `J`-account.
 - **Floor on that envelope (proved from
   [[theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]](a) — tier
-  0, read live (as of 2026-09-18T00:26:09Z it read tier 1); the pre-repair
+  0, read live; the pre-repair
   card refuted-as-stated at its independent verification on card-surface
   defects with the mathematics surviving, the repaired card carrying
   those repairs and surviving the post-repair pass, no report or grade

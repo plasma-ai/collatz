@@ -38,8 +38,8 @@ then tier 1), L260 and L261 (proved, then tier 2), and L683 (proved, read
 tier 1 on 2026-08-05), none stale at that revision; L34 is the ghost
 identification target, and L528 is the open target, not a premise. No
 load-bearing citation sat below tier 1 at that revision. Those tiers are
-the ones read at the pass, not current standing: the ledger as read on
-2026-10-07 carries L146, L147, L260, L261 and L683 as proved at tier 0.
+the ones read at the pass, not current standing: the live ledger carries
+L146, L147, L260, L261 and L683 as proved at tier 0.
 The verdict is unaffected, since the transfer proof consumes none of
 them.
 

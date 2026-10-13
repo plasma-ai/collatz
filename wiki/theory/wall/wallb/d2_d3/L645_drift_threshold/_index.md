@@ -259,20 +259,14 @@ arithmetic throughout, no analytic input — pending fresh-context
 adversarial verification. The lemma is the fence instrument of
 [[research/wall/wallb/d2_d3/shallow_chain_kill_l247/doors/margin_events/_index|margin_events]]
 (L247's F-a door): it turns "when can the 4^l-bumped itineraries
-diverge" into exact word conditions. On 2026-10-07 the statement's
-T8'(iv) scope was corrected from "at a run-opening mismatch row" to
+diverge" into exact word conditions. The statement's T8'(iv) holds
 "at a run-opening mismatch row on an agreed prefix (a first event)",
 later openers stated as swept-corpus evidence, because its proof
-consumes L644(I), which L644 proves only along an agreed itinerary;
-the clause is weakened. T8'(iv) stands author-recorded in both
-forms: no audit of the clause is retained in the tree.
-On 2026-10-07 the proof's T2 step was
-corrected from the undefined "+ delta_j" to "+ 2^(e_j) eta_j", and
-its T6 display from sum (2/3)^(k+1) (which sums to
-2(1 - (2/3)^j)) to sum 2^k/3^(k+1), the G_k = 0 terms of T5, which
-sum to the stated 1 - (2/3)^j. On 2026-10-07 this row's consumption of
+consumes L644(I), which L644 proves only along an agreed itinerary.
+T8'(iv) stands author-recorded: no audit of the clause is retained in
+the tree. This row consumes
 [[theory/wall/wallb/d2_d3/L644_drift_carry_identity_and_p1/_index|L644]](I)
-(tier 0, author-recorded) was made explicit: T5's negative-arm
+(tier 0, author-recorded): T5's negative-arm
 identity zeta'_J 2^(-e_J) - zeta_J = -eta_J and T8'(iv)'s bound
 |eta_j| <= max(zeta_j, zeta'_j 2^(-e_j)) take it as a premise on the
 agreed prefix. The premise is recorded here and not in `depends_on`,

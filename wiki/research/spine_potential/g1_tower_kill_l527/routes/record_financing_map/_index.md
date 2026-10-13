@@ -67,19 +67,18 @@ is a gap.
    positive-clearance stretch; saturated exactly by the trivial cycle), and
    the terminal single-hop spike form — the localization to spikes is ONE
    algebraic line from the first-attainer identity,
-   `3d_j − 2g_h = Q_i + 2(e_h − e_i)` (localization_note.md, moved to
+   `3d_j − 2g_h = Q_i + 2(e_h − e_i)` (localization_note.md, in
    L593's evidence). Machine evidence: zero failures over 423,390 anchor
    roles, 394,595 consecutive-pd-anchor pairs, 80,820 positive ledger
    stretches, and 294,285 terminal resets, four independent mutation
-   controls firing (probe_cluster.py, moved to L593's evidence —
+   controls firing (probe_cluster.py, in L593's evidence —
    wiki/theory/g1_tower/L593_first_attainer_financing_law/evidence/); the
    record-ledger face separately green on
    453,676 maximal stretches over all seeds below 10^5 with the 5↦4
-   mutation failing everywhere. The formerly outstanding work is
-   done: the fresh-context adversarial pass over the first-attainer
-   argument and its horizon convention, and the
-   [[theory/g1_tower/L305_arrival_depth_atlas_ii/_index|L305]] join (a join, never
-   a rename), both landed with the verdict below.
+   mutation failing everywhere. The fresh-context adversarial pass over the
+   first-attainer argument and its horizon convention, and the
+   [[theory/g1_tower/L305_arrival_depth_atlas_ii/_index|L305]] join (a
+   join, never a rename), are recorded with the verdict below.
 
 4. **HELD — the exact hop telescope** (
    [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U and LEMMA

@@ -44,7 +44,7 @@ Therefore the entire residue of bar item 4 is **threshold feasibility**.
 
 The `F_0` base inequality needs `E_A > log2 K_{r,j} + b + 3 - log2|D_j|` —
 the exact normalized family is `K·2^{b-E_A+1} < |D_j|/4`, which costs three
-bits, not the two an earlier draft of this line printed (witness to the
+bits, not two (witness to the
 one-bit gap: `K = 1, b = 10, D = 17, E_A = 8` passes the `+2` form and fails
 the exact form; the door's staged proofs use the exact `+3` form
 throughout); the

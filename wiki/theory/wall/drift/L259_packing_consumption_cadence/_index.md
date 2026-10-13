@@ -165,7 +165,7 @@ the path-cap kills at their explicit p*, the band exclusion at M* = 2 and
 every M in [2, 60], the two-marks-ahead sweep with its asymptotic margin
 (through M = 59 and in the non-certifying direction; F3 and F4 below), the
 decade comparison including the K* = 2 firing, the g-brackets, and the
-division-of-labor legs. The statement as repaired on 2026-10-07 survived an
+division-of-labor legs. The statement as repaired survived an
 independent fresh-context refutation-charge whole-claim review (reviewer:
 fresh-context session, Claude Opus 5.5; verdict **refutation-failed**),
 graded **PASS** with tier 1 asserted by a separately spawned fresh-context
@@ -212,7 +212,7 @@ the range of the display it follows (G2). F1, F2 and G2 (with F5) are
 statement wording, and editing them would make a new frozen subject; F3,
 F4, F6 and G1 are evidence edits the grade permits under this acceptance
 if made exactly as it writes them and disclosed here; none is made (see
-Roadmap). On 2026-10-07 the Conventions sentence on enclosure directions
+Roadmap). The Conventions sentence on enclosure directions
 and the Scope sentence on value-space shadows were qualified, as the
 grade's fourth condition requires (its G3 and G4), without touching the
 statement field. Dependency reading: L63 proved, tier 1, no
@@ -235,8 +235,8 @@ retained under
 verdict refutation-failed, grade PASS), warranted the statement field with
 the Conventions and Scope paragraphs, `_proof.md`, `evidence/_index.md` and
 `evidence/main.py` as they stood on 2026-09-18, before the statement
-repair, and its eight findings are recorded on its filing page. On
-2026-10-07 the statement's cap and reciprocal-R ledger display were
+repair, and its eight findings are recorded on its filing page. The
+statement's cap and reciprocal-R ledger display were
 corrected from unqualified in p to holding for p >= 1, the range L63(ii)
 states its cap on (k_p >= 1, with k_p = p here; at p = 0 the cap would read
 1 <= 0), that review's Finding 1. The change to the `statement:` field made
@@ -264,14 +264,14 @@ stands behind the page. No Lean declaration exists for this claim, so tier
 
 ## Roadmap
 
-- [x] Tier 1 on the statement as repaired on 2026-10-07: filed at
+- [x] Tier 1 on the statement as repaired: filed at
   `evidence/verify/refutation_review_2/` -- the frozen subject's paths and
   times, the fresh-context reviewer's report with its restatement, attacks
   and verdict refutation-failed, the reviewer's legs with their output, the
   grader's spot-check with its output, and the grade PASS by a grader
   distinct from author and reviewer.
 - [x] Tier 1 on the statement as it stood on 2026-09-18, before the
-  2026-10-07 repair: filed at `evidence/verify/refutation_review/` -- the
+  repair: filed at `evidence/verify/refutation_review/` -- the
   subject revision and paths, the fresh-context reviewer's report with its
   restatement, eleven attacks and verdict refutation-failed, the
   reviewer's leg and twelve planted controls with their transcripts, the

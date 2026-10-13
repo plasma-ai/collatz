@@ -606,7 +606,7 @@ transporting a false exclusion.
 ## Exact horizon corollary
 
 The checker verifies the hypotheses, the full eleven-family table, the
-former (H4) data (now checked instances of h4_level_free's exact
+(H4) data (checked instances of h4_level_free's exact
 \(p_r\)/\(2p_r\) law), the determinant, and the unit-chain controls at
 the following pairs:
 
@@ -620,8 +620,8 @@ the following pairs:
 
 These are sufficient selector triples, not claimed to be exact extrema.
 They independently re-close the exact horizon already covered by the
-\(j=8\) and shared-threshold dossiers. The finite tie data — formerly
-\((H4)\) hypotheses, now checked instances of h4_level_free's exact
+\(j=8\) and shared-threshold dossiers. The finite tie data — checked
+instances of h4_level_free's exact
 law (\(w=p_r\), blocks \(2p_r\)) — are:
 
 - \(j=8\): \(u=b\) shape \((358,-1)\), block valuations \(84,168\),

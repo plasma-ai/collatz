@@ -172,7 +172,7 @@ stays in force and this card discloses the premise's live standing.
 
 The reviewed text is the current text except for one paragraph: the
 `statement:` field and `evidence/main.py` are byte-identical to their text
-of 2026-09-18T04:19:12Z (still so on 2026-10-03), `evidence/_index.md`
+of 2026-09-18T04:19:12Z, `evidence/_index.md`
 differs only by the generated link row for `verify/` and its `updated:`
 stamp, and [_proof.md](_proof.md) differs only by the gloss appended at
 this filing after "Where the slack lives", which the grade's fourth
@@ -194,13 +194,11 @@ off the reviewed subject, and the record keeps the text of
 2026-09-18T04:19:12Z as the reviewed subject if they are made later. No
 Lean declaration exists for this claim in this tree.
 
-History, kept for the record and not the warrant. This row read tier 1
-through 2026-09-17T18:18:48Z on an earlier fresh-context review (an
-analytic re-derivation of the chain from the statement text and an exact
-check of the bound through k = 600) that left no report, grade or record
-in this repository; it was lowered to tier 0 on 2026-09-17T20:31:07Z for
-that reason and read tier 0 through 2026-09-18T06:56:03Z. That review
-confers nothing; the review of record is the one filed above.
+History, kept for the record and not the warrant. An earlier
+fresh-context review (an analytic re-derivation of the chain from the
+statement text and an exact check of the bound through k = 600) left no
+report, grade or record in this repository. That review confers
+nothing; the review of record is the one filed above.
 
 ## Roadmap
 

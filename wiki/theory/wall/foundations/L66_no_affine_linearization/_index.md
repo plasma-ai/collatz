@@ -200,17 +200,7 @@ algebra, the slaving congruence with its n_0-independence, the past
 formula on the all-odd past and on every phase of the -7 cycle, the
 solenoid coboundary identity in Z[1/6], the one-cylinder realizing
 sets, and the full window/Chernoff certificate chain are all checked
-in exact arithmetic. Recorded at tier 0 by its author. On 2026-10-07
-the statement's entropy citation in (2) was corrected from "(L30)"
-to "(via L30's conjugacy to the golden-mean shift)", since L30
-supplies the conjugacy pi o C = sigma o pi (its clause (iii)) and no
-entropy figure, the value being the golden-mean shift's entropy
-carried by that conjugacy ([_proof.md](_proof.md) (2c)). On 2026-10-07
-the statement's past-formula check in (3) was corrected from "(all-odd
-past: -1/2, ...)" to "(formal check on the inadmissible all-odd past:
--1/2, ...)", since an odd step of C is always followed by an even one, so
-the all-odd past is no fiber of the natural extension and checks the
-formula only ([_proof.md](_proof.md) (3c)).
+in exact arithmetic. Recorded at tier 0 by its author.
 
 ## Roadmap
 

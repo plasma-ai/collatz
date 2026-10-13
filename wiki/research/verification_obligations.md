@@ -279,7 +279,7 @@ candidacy is not an open literature target.
 
 | Product | Existing standing | Missing statement check |
 | --- | --- | --- |
-| L325 | Whole row tier 1 on the graded refutation review filed under its `evidence/verify/` as of 2026-09-18 (lowered to tier 0 earlier that day for want of a retained record, it returned to tier 1 on that review); Lean triple and claim pin present | Non-author whole-statement comparison with the card and correspondence record |
+| L325 | Whole row tier 1 on the graded refutation review filed under its `evidence/verify/` as of 2026-09-18; Lean triple and claim pin present | Non-author whole-statement comparison with the card and correspondence record |
 | L619 | Whole row tier 0; Lean triple and claim pin present | Non-author whole-statement comparison |
 | L581-PI | Kernel fragment, with no separate claim surface; L581 remains tier 0 | Audit the exact fragment and its scope, without promoting the enclosing row |
 | L393(a)+(b) | Two ungraded refutation-failed cycles, no tier; plain-namespace Lean modules; whole row tier 0 | Audit its statement-correspondence record; (c)+(d) are outside the kernel fragment |
@@ -289,7 +289,7 @@ candidacy is not an open literature target.
 
 | Claim | Existing standing | Owed |
 | --- | --- | --- |
-| L3 | Whole row tier 0, kernel-checked: the whole-statement fidelity examination and accepted grade are retained, the promotion decision's tier-2 warrant lapsed when the Lean subtree changed and a gold keeper subject file was edited on 2026-10-01, and the earlier refutation review is unretained | Either route back up: a fresh retained graded refutation review for tier 1, or the gold file's edit recorded in the record's transformation list, then a fresh non-author clean-checkout gate with a fresh decision for tier 2 |
+| L3 | Whole row tier 0, kernel-checked: the whole-statement fidelity examination and accepted grade are retained, the promotion decision's tier-2 warrant lapsed when the Lean subtree changed and a gold keeper subject file was edited, and the earlier refutation review is unretained | Either route back up: a fresh retained graded refutation review for tier 1, or the gold file's edit recorded in the record's transformation list, then a fresh non-author clean-checkout gate with a fresh decision for tier 2 |
 | L302 | Whole row tier 0, `proved (stale)`: its supply was repointed onto L571 and whole-row re-verification is owed; no Lean surface | Independent re-verification of the whole row against the reconstruction it binds to |
 | L303 | Whole row tier 0, `proved (stale)`: a fragment-survival dependent of refuted L204 under the marking rule; no Lean surface | Independent re-verification of the dependent whole, which alone lifts the stale mark |
 

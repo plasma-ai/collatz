@@ -160,13 +160,8 @@ a pointer to a proof artifact, not a stated proposition) — kernel coverage of
 these planks, when it lands, is warranted through the corpus audit manifest —
 but THIS ROW as a row was never kernel-checked, so it
 carries no kernel-checked marker: kernel-checked is a property of the row, not
-of its neighborhood. One dated context note belongs to that coverage map: the
-originally wired H1 shell statement was found provable as a classical tautology
-and was repaired to the live form (pd depths tend to infinity; the equivalence
-on the repaired horn is L315's, bare id); the fence "proved wiring around named
-open shells is never citable as lemma progress" held everywhere, so no consumer
-of this row was affected — the repair is carried here because it explains why
-downstream consumers were insulated.
+of its neighborhood. That coverage map is fenced: proved wiring around named
+open shells is never citable as lemma progress.
 
 **Area frame.** [[theory/wall/_index|The wall chapter's exact decomposition of
 remaining distance: the candidate is wired into the convergence interface, and

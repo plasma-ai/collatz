@@ -138,11 +138,7 @@ unfenced forms are recorded in the derivation package as fence witnesses, with t
 terminal cycle `1 <-> 2` the standing counterexample witness).
 Tier 1 needs an independent fresh-context adversarial verification
 (`docs/anatomy.md` "Tiers"); none is recorded, and nothing here asserts
-it. On 2026-10-07 the derivation's N2 proof step `x/2 >= n_k/2 >=
-n_{k-2}` was corrected from the upper bound `n_k <= (9/4) n_{k-2} +
-15/4` to the lower bound `n_k >= (9/4) n_{k-2} >= 2 n_{k-2}` it needs
-(from `n_{j+1} = ceil(3 n_j/2) >= (3/2) n_j`, N1); N2's statement is
-unchanged.
+it.
 
 ## Roadmap
 

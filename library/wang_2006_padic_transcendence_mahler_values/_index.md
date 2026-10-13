@@ -81,9 +81,9 @@ qualification for `ρ` is the author-recorded repair that report prompted,
 adopted in this transcription. That finding remains FAIL for its frozen subject.
 This repair has no fresh source-fidelity verdict; the `n_0 = 1` reduction and
 second-cover application remain unverified, and source proofs are not verified.
-Disclosure: on 2026-10-07 the desc and digest were corrected to present Theorem
-1 as a proposed second cover of the Bugeaud-Yao step, which Bugeaud-Yao rest on
-Wang-Xu, not as the theorem under it, and the reduction's hypotheses to carry
-were extended from the coprimality of `A/B` and `C/D` alone to the relative
-primality of `Q_0` and `Q_1` (which also needs `B` and `D` coprime) and the
-transcendence of `f` over `C_p(z)`.
+Disclosure: since the review, the desc and digest have been corrected to
+present Theorem 1 as a proposed second cover of the Bugeaud-Yao step, which
+Bugeaud-Yao rest on Wang-Xu, not as the theorem under it, and the reduction's
+hypotheses to carry have been extended from the coprimality of `A/B` and `C/D`
+alone to the relative primality of `Q_0` and `Q_1` (which also needs `B` and
+`D` coprime) and the transcendence of `f` over `C_p(z)`.

@@ -123,17 +123,7 @@ full-cycle closure form. ~0.2 s quick, ~1.5 s full.
 **Standing.** Recorded by its author (tier 0): proofs
 self-contained in [_proof.md](_proof.md) modulo an undefined root
 box (consumed only by the uniqueness rider), evidence green in both
-modes, awaiting an independent adversarial pass. On 2026-10-07 the
-statement's root-box citation was corrected from "within the L183
-root box" to a root box no corpus page defines, since the L183
-card, proof and evidence (Hercher Theorem 21 repair) define none:
-the uniqueness rider has no located premise. On 2026-10-07 the
-statement's full-cycle closure form was corrected from
-3^{q'} N + S_y(q') = x_min Delta 2^k (Delta undefined) to
-3^{q'} N + S_y(q') = 2^k x_min (2^{p'} - 3^{q'}) + 2^{p'} N, which
-is (E) of [_proof.md](_proof.md) for the closed y-orbit with
-y_0 = 2^k x_min + N (sec 5 "Closure form"; at the trivial cycle
-with k = 1, N = -1 both sides are -2, while x_min Delta 2^k is 2).
+modes, awaiting an independent adversarial pass.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as an RC-0 dependency bundle converted to a claim: the

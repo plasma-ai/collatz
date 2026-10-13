@@ -70,7 +70,7 @@ kernel but their coefficient ratios (4:3, 9:8, 256:243) lie outside the ±6
 range a three-defect difference can produce, so the census cannot express
 them.
 
-**A previously unrecorded exact cancellation.** Ten collisions have zero
+**An exact cancellation.** Ten collisions have zero
 difference vector, because lambda_{+1} + 2 lambda_{−1} = 1 + 2(−1/2) = 0: one
 c = +1 and two c = −1 defects at the *same* state cancel identically and
 leave the base pin.

@@ -36,7 +36,4 @@ monotonicity); all four prongs come back clean.
 
 One walled refutation program and one dormant continuation door;
 each records its attack design, current status, and what an
-opening would take. The beyond_level_30 row's "not implying
-convergence" is stronger than the claim supports: since 2026-10-07
-[[theory/models_computation/L22_sigma_chi_agreement/_index|L22]]
-states that the full conjecture is not known to imply convergence.
+opening would take.

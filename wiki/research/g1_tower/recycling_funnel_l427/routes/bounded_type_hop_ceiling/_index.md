@@ -302,13 +302,12 @@ not the pen. At `W = 1` L592 §1 is strictly dominated by L610 (an `X`-cap
 bounds `d` only when the source anchor is the window minimum; L610's cap
 is absolute) — consumers price `W = 1` at L610 and `W ≥ 2` at L592 §1.
 
-**Corrected constants (certified, exact rationals; the pre-mint text of
-this section overstated).** `C_A·ln3·ln2 ∈ (2.6168·10^12, 2.6169·10^12)`
-— the `> 2.81·10^12` previously printed here is refuted. Every unequal
+**Constants (certified, exact rationals).**
+`C_A·ln3·ln2 ∈ (2.6168·10^12, 2.6169·10^12)`. Every unequal
 reduced pair has `max(m̃_0, m̃_W) ≥ 3`, so the minimal realizable exponent
 is `C_M ≥ C_A·ln3·ln2·ln3 > 2.8749·10^12`, and the force region is
 correspondingly exact: at `W = 1` the (A.4)-face ceiling excludes nothing
-below `x_min ≈ 10^{2.114·10^12}` (previously printed `10^{2.06·10^12}`).
+below `x_min ≈ 10^{2.114·10^12}`.
 Every realizable window has `A_W ≥ 2W`, so the clause stays all-distances
 in FORM and force-empty at every reachable scale; the REACHABLE force
 lives on the `m̃_0 = m̃_W` diagonal (L592's display (1.5)), owned import-free

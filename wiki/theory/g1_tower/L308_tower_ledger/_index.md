@@ -154,9 +154,7 @@ prefixes whose odd points are all >= 41, and every carrier of an
 infinite envelope tower has such a tail (a bounded orbit is
 eventually periodic with bounded depths, so tower carriers are
 divergent -- the dichotomy is cited by L-number as L29(i)); finite
-prefixes below 41 shift constants, never the rate. On 2026-10-07 the
-statement's TL3 wording "my integer forms" was corrected to "the
-integer forms"; the clause is unchanged. TL3's "necessarily
+prefixes below 41 shift constants, never the rate. TL3's "necessarily
 divergent carrier" and its >= 41 tail consume L29(i), proved at
 tier 1, so depends_on lists L29 beside L305 and L521.
 

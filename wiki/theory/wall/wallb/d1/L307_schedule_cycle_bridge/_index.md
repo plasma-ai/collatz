@@ -239,22 +239,8 @@ beyond-fence cells. Second, the kill data are pinned as exact integers
 bounds: the evidence recomputes each from its pieces, and the
 corollary check is likewise recomputed from the census split plus the
 per-cell deaths plus the (19, 30) compares rather than asserted, so
-no check in the chain can pass vacuously. On 2026-10-07 the
-statement's BR-K reading of the fixed point was corrected from
-"c_u/D in (447, 448) -- the only value scale at which a funded walker
-of W*(17) could live, and it holds no integer" to "funding caps any
-walker of W*(17) at x_0 <= c_u/D, which lies in (447, 448) -- far below
-the cylinder floor 2^28 - 28", since funded walkers fill the integers
-up to 447 and the kill is the floor exceeding that cap (BR-P's funding
-inequality, _proof.md "BR-P" and "BR-K"); the same sentence in
-_proof.md "BR-K" was amended to match. On 2026-10-07 the statement's
-not-claimed item (1) was corrected from "whether any integral orbit
-realizes a funded supercritical cell is OPEN" to L295's five engineered
-integers realizing a funded floor segment at (19, 30), natural
-batteries realizing none, and only whether a divergent tail can walk
-the funded M = 2 corridor OPEN (L295, "Realized witnesses" addendum and
-not-claimed item (1)); each of the five lies in BR0's class
--28 mod 2^31.
+no check in the chain can pass vacuously. Each of L295's five engineered
+integers in not-claimed item (1) lies in BR0's class -28 mod 2^31.
 
 ## Roadmap
 

@@ -145,7 +145,7 @@ filed pre-adjudication (refutation-failed; harness and report retained
 at `evidence/verify/`, see the roadmap); grading and any tier motion
 remain the grader's, and no tier is asserted. A second-cycle verifier's
 verdict found the repaired Lemma SZ's "j >= 4" header refuted-as-stated,
-narrow; the header is restated to j >= 6, all that Theorem A2 consumes,
+narrow; the header states j >= 6, all that Theorem A2 consumes,
 with j = 3, 4, 5 closed by the finite scans (see the roadmap and
 [_proof.md](_proof.md)). No record of that second-cycle verdict is
 retained under `evidence/verify/`, whose one report is the
@@ -156,9 +156,9 @@ collapse/normalization/W2S/rotation sections; the general terminal
 X2''/top-pair algebra beyond the
 exhaustively tested a_j = 1 level (j = 6; symbolically re-derived
 and adversarially spot-checked at j = 12, 13 in the iteration
-record); the L328-dependent tail; whole-statement fidelity at j = 3. On
-2026-10-07 the level-coverage branch analysis in [_proof.md](_proof.md)
-was corrected for a_j = 1 from LHS >= q_{j-3} >= q_13 (false at j = 15,
+record); the L328-dependent tail; whole-statement fidelity at j = 3. Since
+the filed audit, the level-coverage branch analysis in [_proof.md](_proof.md)
+has been corrected for a_j = 1 from LHS >= q_{j-3} >= q_13 (false at j = 15,
 where q_12 = 111202 < q_13) to LHS = q_{j-1} - q_{j-2}, which is
 q_14 - q_13 = 10400200 at j = 15 and >= q_{j-3} = q_13 at j = 16; the
 conclusion and the evidence's branch leg are unchanged.

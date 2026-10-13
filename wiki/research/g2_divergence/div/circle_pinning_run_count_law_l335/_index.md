@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-13T18:09:42Z
 ---
 
 # research/g2_divergence/div/circle_pinning_run_count_law_l335
@@ -24,8 +24,8 @@ updated: 2026-10-07T21:32:31Z
 (f) from the depth dial, and two dormant halves of one
 integer-realizability attack -- the EIM-direct hover cap
 (archimedean-2-adic shape mismatch, waiting on a coupling lemma)
-and the miss-rate probe (demoted to sharpening-only after the
-tier-0 dwell-cap theorem L343 closed the hover target).
+and the miss-rate probe (sharpening-only, since the tier-0
+dwell-cap theorem L343 closes the hover target).
 
 ***
 

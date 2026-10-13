@@ -241,7 +241,7 @@ arithmetic attacks at the mathematical sign-site: the `x+1` anchor read and
 the endpoint correction `c_K = 3^K - 2^K`. The attacks found no substantive
 failure. The only load-bearing external premise, L167's MARF template and
 block genericity proviso, stood at tier 1 at verdict filing (L167 reads tier
-0 in the live ledger since it was lowered on 2026-09-17). Neither that
+0 in the live ledger). Neither that
 report nor its grade is retained: the report commit and the claim pin are
 not in this repository's history, and the verification home says so, so the
 verdict and grade exist only in this paragraph, which is not a record. What
@@ -251,16 +251,7 @@ is custody only and asserts no tier and no refutation: the second pass's
 keeper legs `l201_anchor_leg.py` and `exactlog2.py`, the first pass's
 `leg_a_disjoint.py` (its report was graded void on a reporting-ceremony
 omission), and the plain-file snapshot of the reviewed pages at the pin
-under `evidence/assets/frozen_subject/`. On 2026-10-07 two steps of the
-proof's witness-depth arithmetic were corrected (`_proof.md`, Theorem (i),
-case E_C = 0, alpha < 0): "square both sides of 2^{t/(2p)} >= t" became
-"raise both sides to the p-th power at p >= 1, p = 0 trivial", and
-"t(x_0) = t at the canonical member" became "t(x_0) = t - 1 at the
-canonical member 2^t - 1 (the evidence's `climb_member(t, 0)`), so the
-comparison holds a fortiori"; the conclusion is unchanged. On
-2026-10-07 the statement's locator "L167's Blocks note", which no L167
-page carries, was corrected to L167's proof section "General finite U:
-genericity, correctly scoped"; the mathematics is unchanged.
+under `evidence/assets/frozen_subject/`.
 
 **Later-refutation trigger.** If L201 is later refuted, re-audit every other
 pass by the same second verifier.  That batch verification supplied no

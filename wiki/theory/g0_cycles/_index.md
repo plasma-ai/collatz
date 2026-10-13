@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-10-13T13:10:24Z
+updated: 2026-10-13T18:09:42Z
 ---
 
 # theory/g0_cycles
@@ -363,8 +363,8 @@ same-sign Farey-adjacent pair of lower Christoffel words u, v with
 |D(u) D(v)| >= 2 and all m, n >= 1, gcd(rho(u^m v^n),
 D(u^m v^n)) <= |D|/2 -- no rotation of u^m v^n is an integer
 cycle word, both maps 3x +- 1. Proof absent, statement unresolved:
-refuted-as-stated as of 2026-09-18 on its escape sentence (the
-T_{-1} 17-cycle has |D| = 139), not disproved; the small-slope
+refuted as stated on its escape sentence (the T_{-1} 17-cycle has
+|D| = 139), not disproved; the small-slope
 grid is base-case coverage. Map: T, both signs.
 
 [[theory/g0_cycles/L46_records_are_rungs/_index|L46_records_are_rungs/]]: L46 (records are rungs): the record set of the log2(3) near-miss

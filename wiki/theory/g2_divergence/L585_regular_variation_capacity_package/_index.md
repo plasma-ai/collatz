@@ -96,8 +96,8 @@ Theorem 1.5.6(i) used in clause 2a is a consequence of the printed two-sided
 ratio bound (y = X fixed), not a printed clause; both theorems are printed
 for positive measurable functions of a real variable on a neighborhood of
 infinity, and the step to the integer weight w(x) = x^{-rho} L(x) is stated
-in section 1 of [_proof.md](_proof.md) since 2026-10-07 and was re-derived
-by the review of that date under both integer readings without the sequence
+in section 1 of [_proof.md](_proof.md) and was re-derived by the review of
+2026-10-07 under both integer readings without the sequence
 theory of § 1.9 (not held); and the preview read is the 1989 paperback's 2001
 digital printing, while the 2013 online edition cited above was not
 inspected, so its numbering of the two theorems used is assumed, not checked.
@@ -148,7 +148,7 @@ library exposure immaterial and the docstring labels immaterial and inside
 the subject.
 
 The current [_proof.md](_proof.md) differs from the reviewed text in two
-sentences, changed on 2026-10-07 as the grade's filing condition 2
+sentences, changed as the grade's filing condition 2
 requires; the grade states that these edits leave the acceptance in force.
 In section 2, "The local-ratio hypothesis is necessary for this
 conclusion." became "The local-ratio hypothesis cannot be replaced by
@@ -168,20 +168,18 @@ commissioning parent, a non-author grader, recorded on
 `evidence/verify/report.md`, the grading record, and the reviewer's
 structurally disjoint checker `evidence/verify/disjoint_verifier.py` -- is
 retained under `evidence/verify/`; it does not warrant the proof as
-repaired on 2026-10-07.
+repaired.
 
-The card was marked stale from 2026-10-02 to 2026-10-07.  The step from
-BGT's real-variable theorems to the integer weight was not stated on the
-page or its reports, so the review of 2026-07-29 could not have checked it;
-and the lead that review read as its Subject 2 had recorded since
-2026-09-09 that the lower direction of Theorem 1.5.6(i) used in 2a is a
-consequence of the printed two-sided bound, not a printed clause.  On
-2026-10-07 the integer-weight step was stated in section 1 of
-[_proof.md](_proof.md), which also names the lower direction as the y = X
-instance of the printed bound.  The second review re-checked the whole
-repaired proof, re-deriving 2a under both integer readings; its grade
-records it as the independent re-verification the stale mark awaited, and
-the mark is lifted on that grade.
+The step from BGT's real-variable theorems to the integer weight was not
+stated on the page or its reports, so the review of 2026-07-29 could not
+have checked it; and the lead that review read as its Subject 2 has since
+recorded that the lower direction of Theorem 1.5.6(i) used
+in 2a is a consequence of the printed two-sided bound, not a printed
+clause.  Since that review, the integer-weight step has been stated in
+section 1 of [_proof.md](_proof.md), which also names the lower direction
+as the y = X instance of the printed bound.  The second review re-checked
+the whole repaired proof, re-deriving 2a under both integer readings; its
+grade records it as the proof's independent re-verification.
 
 The card's statement (the map convention and clauses 2a to 2d) is
 identical, apart from formatting, to the clause block the review of

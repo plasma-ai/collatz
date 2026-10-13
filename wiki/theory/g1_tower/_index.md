@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-10-13T07:26:33Z
+updated: 2026-10-13T18:09:42Z
 ---
 
 # theory/g1_tower
@@ -358,9 +358,9 @@ and the displayed L577/L578/L598/L600/L610/L612/L613 statements can
 force a low bank on those realizations; route (i) of L600's
 trichotomy, consumed only as positional truth of the word, is
 insufficient there. A no-go; bounds nothing, kills a proof class. The
-corollaries were restated in this finite-prefix reading on 2026-10-07,
-after an ungraded reviewer verdict found them refuted as first stated;
-(a)-(e) survive. Map: T.
+corollaries are stated in this finite-prefix reading, since an ungraded
+reviewer verdict found the unrestricted reading refuted; (a)-(e)
+survive. Map: T.
 
 [[theory/g1_tower/L696_doubling_ladder_mahler_class/_index|L696_doubling_ladder_mahler_class/]]: L696 (the doubled-pair Mahler class): every constant-gap word
 W_{D,g}=product_m(1^(D2^m)0^g)^2 is aperiodic, H1-TENDING,

@@ -135,12 +135,7 @@ paths, scope and verdict), and no other independent verification record is
 retained under `evidence/verify/`, so the card is author-recorded
 (tier 0). The executed port path is recorded on the
 [[research/g0_cycles/c1_kernel_l375/doors/kernel_port/_index|kernel_port]]
-door. On 2026-10-07 the cross-level law's exponent, in the
-Statement precision paragraph and in the first sentence and proof of
-the proof's Lemma 11, was corrected from the signed determinant
-d = p_1 q_2 - p_2 q_1 (for which 2^d - 1 need not be an integer) to
-d = |p_1 q_2 - p_2 q_1|, the form the Lemma's Hence-sentence and the
-evidence's N6 leg already use.
+door.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the exclusion front's kernel landing: the loophole-word

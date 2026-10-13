@@ -159,13 +159,7 @@ as a reviewer leg, without a report or grade, so it confers no tier. The
 premise
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]] is
 consumed at the standing on its own card: it reads tier 1, on the graded
-refutation review retained under its own `evidence/verify/`. On 2026-10-07
-the localization step in [_proof.md](_proof.md) was corrected from the
-constant c = |S|/q (the integer density of the allowed classes; 2/3 at the
-mod-3 instance) to the density of odd integers in the allowed classes
-(|S|/(2q) for odd q, |S|/q for even q; 1/3 at the mod-3 instance, as in
-(b)), counting admissible odd integers per block; the conclusion that c is
-a fixed positive constant is unchanged.
+refutation review retained under its own `evidence/verify/`.
 
 ## Roadmap
 

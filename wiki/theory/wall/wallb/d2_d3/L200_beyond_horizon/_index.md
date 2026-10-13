@@ -129,17 +129,7 @@ random-class probe mod 2^40 (quick = full, < 1 s). These computations
 support the budget law and exhibit; the scoped consequence follows
 from the guaranteed-population bound B <= s, not from a finite
 nonexistence search. Tier 0 as filed: authored here; independent
-verification of the narrowed whole statement is pending. On
-2026-10-07 the statement's horizon gloss was corrected to name L301
-as refuted with L247/L558/L559 as the live horizon rows. On
-2026-10-07 the statement's exhibit gloss was corrected from "plus one
-coincidental step" to "plus one step forced by their common class mod
-2^31": r + i 2^30 = 12345 + (1 + i) 2^30 with 1 + i even, so the L199
-bijection at (31, 0) pins position 30 (proof, "The committed
-exhibit").
-The statement text was reworded to remove predecessor
-identifiers and stale standing glosses; its mathematical content is
-unchanged (see the verification record below).
+verification of the narrowed whole statement is pending.
 
 ## Roadmap
 
@@ -172,18 +162,11 @@ The independent verification pass on this row returned
 **refuted-as-stated against its pinned statement**: the exact
 bit-budget premise and the committed exhibit SURVIVE; the pinned
 version's two vacuity consequences omitted the sporadic singleton
-inventory. The repair the verdict orders is implemented by the
-statement as repaired (the repair pass on the wall pages,
-prior to the grade): sporadic singleton classes and symbolic responses along
+inventory. The current statement implements the repair the verdict
+orders: sporadic singleton classes and symbolic responses along
 sporadic families are excluded from neither vacuity consequence,
 in-statement. Status stays proved, tier stays 0; the row is ready for
-regrade against the current statement. After that pass the statement
-was reworded once more, to remove a bare predecessor claim identifier
-(the consequence clause names the class-family kind by L167's
-recession reduction, P7 of its proof); the text before that rewording,
-as this path stood on 2026-09-17, is not retained, and the reworded
-statement is mathematically identical to it --
-no hypothesis, conclusion, quantifier, convention or constant changed.
+regrade against the current statement.
 
 ## Research
 

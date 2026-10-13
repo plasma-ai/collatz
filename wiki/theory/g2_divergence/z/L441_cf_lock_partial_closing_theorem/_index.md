@@ -229,14 +229,7 @@ irrationality-measure overclaim and its correction), and the
 door carries the timing residual with its engineered intercept battery. The
 two residuals do not simply add up to the full face: the window a positive
 (R-b) count needs is at least (F0+1) times the bit length (R-a) prices at zero
-defects, so (R-a)'s additive availability does not serve (R-b) by itself. On
-2026-10-07 the
-statement's (R-b) consequence was corrected from "the same mechanism at
-d <= F0 kills every W_gamma ... at every scale served by availability" to the
-pin at d = floor(F0 + 2(L+1)^2/(h h')) killing W_gamma at each scale b0 for
-which some window length L satisfies 2^{L-d} > (D 2^{b0} + c_max)^{d+1}, the
-defect count (R-b) supplies and the demand of L261's Theorem A as pinned in
-[_proof.md](_proof.md) section 3, which section 4 now derives.
+defects, so (R-a)'s additive availability does not serve (R-b) by itself.
 
 Author-recorded (tier 0): no independent verification record (subject date,
 paths, verdict, grade) is retained under `evidence/verify/`. This card describes
@@ -271,10 +264,10 @@ evidence, a reviewer leg without a report or grade, so it confers no tier; the
 "first tracked on 2026-07-26" on that index names the harness file's adoption
 date, not a reviewed subject date. A graded report would also
 have to clear the dependency check on the wall-side pins: the chained defect
-floor is consumed from L261 (tier 0 in the live ledger; it read tier 2 until it
-was lowered on 2026-09-18 for want of a retained whole-statement fidelity audit
-beside its kernel proof) and the sign law from L260 (tier 0), which the proof
-quotes as provenance only -- the L261 consumption, and the L260 pin read as a
+floor is consumed from L261 (tier 0 in the live ledger, for want of a retained
+whole-statement fidelity audit beside its kernel proof) and the sign law from
+L260 (tier 0), which the proof quotes as provenance only -- the L261
+consumption, and the L260 pin read as a
 load-bearing citation, keep a tier-1 acceptance out of force until those rows
 stand at tier 1 or above.
 

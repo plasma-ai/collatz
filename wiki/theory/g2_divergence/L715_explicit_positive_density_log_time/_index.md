@@ -113,7 +113,7 @@ filing gate over the default branch's Lean tree as it stood on
 2026-09-07T16:43:09Z, keyed to the Lean build inputs, and carries forward over
 later changes to them while the ordinary gate passes and the statement is
 unchanged in meaning (`docs/verification.md` "Exact subjects and durable
-evidence", the carry-forward rule of 2026-10-04, which overrides the grade's
+evidence", the carry-forward rule, which overrides the grade's
 own wording); a change to the statement's meaning ends coverage of the new tree
 until the claim is re-graded. On 2026-10-04 a non-author ran the clean-checkout
 gate over the default branch's Lean tree as it stood on 2026-10-04T22:49:57Z
@@ -121,9 +121,9 @@ gate over the default branch's Lean tree as it stood on 2026-10-04T22:49:57Z
 completed successfully (9211 jobs).`, `audited 11323 constants in 556 modules, 32 claims, 0 compiler axioms: AUDIT PASS`, `Lean gate passed.`), a
 confirming run over that tree. The grader's earlier clean gate, over the Lean
 tree as it stood on 2026-09-07T12:32:13Z, is supporting history.
-From 2026-09-08 to 2026-10-01 `lean/` changed in comments of 36 of this
-claim's modules (`FidelitySpec.lean` among them) and, outside the claim, in
-tooling and other claims; the statement, constants, `Fidelity.lean`,
+Between the filing gate and the confirming run, `lean/` changed in comments of
+36 of this claim's modules (`FidelitySpec.lean` among them) and, outside the
+claim, in tooling and other claims; the statement, constants, `Fidelity.lean`,
 `Proof.lean`, the seven definition sources and the three toolchain pins are
 unchanged; the non-author clean gate of 2026-10-04 (above) checked the tree of
 2026-10-04T22:49:57Z, and later trees are covered only by carry-forward. Checked
@@ -164,7 +164,7 @@ estimates without the clock; no corpus claim states it.
   account: the old rule's re-binding route, superseded by the carry-forward
   rule, under which the graded account's warrant carries forward from the
   filing gate (above) and no re-binding decision is owed.
-- [x] Coverage of later Lean trees. Under the carry-forward rule of 2026-10-04
+- [x] Coverage of later Lean trees. Under the carry-forward rule
   (`docs/verification.md` "Exact subjects and durable evidence") no fresh
   non-author clean gate is owed after a later change under `lean/`: the
   warrant carries forward from the filing gate while the ordinary gate passes

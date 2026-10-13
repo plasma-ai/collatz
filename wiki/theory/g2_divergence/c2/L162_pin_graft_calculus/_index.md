@@ -201,17 +201,8 @@ C0 = v_root/min(v), not sum(v)/v_root, so its "K <= 894" check certifies
 nothing about M* (it does corroborate the Perron bound, since a matrix and
 its transpose share their spectral radius). The A >= 907 corollary is
 unaffected, since L89's evidence checks K <= 907 exactly; the 894 floor
-rests on the sharper certificate below, whose nine inequalities are
-displayed in _proof.md but checked by no machine evidence. On 2026-10-07 the statement's floor clause was corrected from
-"root-size uniformity of the certificate" to "root-size uniformity of the
-cap form, under a sharper certificate of the same Perron bound", the proof
-displaying a vector v with T v <= (191/250) v entrywise under L89's T and
-cap constant 3091250/3481 < 894 (L89 _proof.md sections 2 and 3: the cap
-form is per-vector); and its band clause was corrected from "A in [8, 894)
-... (L57's floor witnesses)" to "A in [1, 894) ... (the true data of
-tree_{-1}(1))", since L57's floor-8 witnesses (Theorem 6 there) are negation
-pullbacks modelling the +1 axioms, while L57's Definition 1 records that the
-true tree of 1 contains 1 itself.
+rests on the sharper certificate whose nine inequalities are
+displayed in _proof.md but checked by no machine evidence.
 
 ## Roadmap
 

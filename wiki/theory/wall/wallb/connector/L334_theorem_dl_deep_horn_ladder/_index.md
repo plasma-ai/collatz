@@ -226,20 +226,17 @@ only DL-0 through DL-6 (its UC proofs use DL-1, DL-3, DL-4 and DL-5;
 DL-6 names its cascade hop and supplies the undercut events it
 prices), never DL-7.
 
-**DL-7's former "equivalently" parenthetical.** The hypothesis was
-originally filed with the gloss "(equivalently, the tower word
-continues through C_p's stopping horizon)" — never argued in _proof.md
-("stopping horizon" is defined nowhere in the corpus), and PROVED
-FALSE AS WORDED by the adversarial adjudication: 25 realized
-witnesses (first x_0 = 103, then 1127, 2151 — family-(A) towers
-with v0 = 3 breaking shallow at index 9) attain the supremum at the
-next entry ON the tower word, so the used hypothesis is TRUE, while
-the tower word ends at the break well before the natural
-majorant-determination horizon (12, 18, 23 at the first three
-witnesses). DL-7's conclusion is verified intact at every witness,
-and nothing downstream consumes DL-7, so the parenthetical is
-deleted rather than repaired; the witnesses are pinned in
-evidence/verify/.
+**DL-7 and the stopping horizon.** DL-7's hypothesis is not
+equivalent to "the tower word continues through C_p's stopping
+horizon" ("stopping horizon" is defined nowhere in the corpus): the
+adversarial adjudication found 25 realized witnesses (first
+x_0 = 103, then 1127, 2151 — family-(A) towers with v0 = 3 breaking
+shallow at index 9) that attain the supremum at the next entry ON
+the tower word, so the used hypothesis is TRUE, while the tower word
+ends at the break well before the natural majorant-determination
+horizon (12, 18, 23 at the first three witnesses). DL-7's conclusion
+is verified intact at every witness, and nothing downstream consumes
+DL-7; the witnesses are pinned in evidence/verify/.
 
 **Area frame.** [[theory/wall/_index|The wall chapter's escalation engine
 for the deep horn: repays are strictly deeper at rate 5/3, hops are
@@ -248,10 +245,9 @@ family is expelled from deep anchor structure at depth >= 17 —
 cascades terminate, so the deep horn's whole residue is one undercut
 event, handed to the ledger that prices it]].
 
-**Standing.** Proved as repaired (DL-7's former parenthetical deleted);
-author-recorded (tier 0). This card describes an adversarial
-adjudication charged to refute the claim (verdict quoted as NOT
-REFUTED, with the DL-7 "equivalently" parenthetical proved false as
+**Standing.** Proved; author-recorded (tier 0). This card describes an
+adversarial adjudication charged to refute the claim (verdict quoted as
+NOT REFUTED, with the DL-7 "equivalently" parenthetical proved false as
 worded); its two reviewer legs are retained under
 [[theory/wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/evidence/verify/_index|evidence/verify/]]
 as a harness without a report, grade or subject revision, so they

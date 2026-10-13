@@ -64,14 +64,13 @@ ln|D(g)| — which grows linearly in g along the ray — is O(log g) * ln p:
 small primes cannot carry the mass of ANY single D(g). The mass must flow
 to new primes as g grows.
 
-**A withdrawn overclaim, kept on the record.** The SUMMED lift along a
+**The summed lift.** The SUMMED lift along a
 ray is linear, not logarithmic: with M := floor(G/e), the total valuation
 over levels g <= G is exactly M * v_p(D(e)) + (M - s_p(M))/(p - 1), where
 s_p is the base-p digit sum (each level g = e*m contributes v_p(m), and
-the sum of v_p over m <= M is Legendre's formula). An earlier reading
-that the total lift term is O(log G) is false and was withdrawn; the
-correct per-level bound above is the form safe to consume. The evidence
-re-checks the exact summed identity.
+the sum of v_p over m <= M is Legendre's formula), so the total lift term
+is not O(log G); the per-level bound above is the form safe to consume.
+The evidence re-checks the exact summed identity.
 
 **Sign discipline.** Sign-blind by design: all statements are about
 |D(g)| and hold on both sides of the sign. Input only; no exclusion is

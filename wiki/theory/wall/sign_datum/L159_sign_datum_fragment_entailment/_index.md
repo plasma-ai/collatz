@@ -266,10 +266,7 @@ in-tree consumer; it stands as a fence. Doors:
 [[research/wall/sign_datum/sign_datum_fragment_entailment_l159/doors/prop3_below_induction/_index|prop3_below_induction]]
 and
 [[research/wall/sign_datum/sign_datum_fragment_entailment_l159/doors/cuts_determine_channel/_index|cuts_determine_channel]],
-both open. On 2026-10-07 the statement's R1 growth formula was corrected from
-v2(3^{2^k} - 1) = 2 + k to the same formula for k >= 1 (at k = 0 the value is
-v2(2) = 1), as the proof's Theorem 1 (i) and R2's even-N value 2 + v2(N) state
-it.
+both open.
 
 ## Roadmap
 

@@ -6,8 +6,8 @@ desc: |
   |D(u) D(v)| >= 2 and all m, n >= 1, gcd(rho(u^m v^n),
   D(u^m v^n)) <= |D|/2 -- no rotation of u^m v^n is an integer
   cycle word, both maps 3x +- 1. Proof absent, statement unresolved:
-  refuted-as-stated as of 2026-09-18 on its escape sentence (the
-  T_{-1} 17-cycle has |D| = 139), not disproved; the small-slope
+  refuted as stated on its escape sentence (the T_{-1} 17-cycle has
+  |D| = 139), not disproved; the small-slope
   grid is base-case coverage. Map: T, both signs.
 tags: []
 sources: []
@@ -108,9 +108,9 @@ claim's scope. Declared repair: the statement field differs from
 the text reviewed on 2026-09-18 in that the filing that day struck
 the refuted clause "-- the known cycles escape exactly through
 the |D| = 1 Catalan fence," from the "Hence" sentence, and in the
-corrections of 2026-10-07 recorded in the Standing. The
-inventory and caveat paragraphs moved out of the field on
-2026-10-07 read, verbatim: "COMPLEMENTARY COVERAGE, recorded not
+later corrections recorded in the Standing. The
+inventory and caveat paragraphs moved out of the field read,
+verbatim: "COMPLEMENTARY COVERAGE, recorded not
 warranted: UK-1 (all tree pairs including mixed-sign at every
 distance >= 2), UK-2 (the complete a^m b^k classification; its Rhin
 import is unverified against the French original, 22x slack
@@ -197,9 +197,8 @@ open, this card is author-recorded with no tier, the grid is
 described as base-case coverage, and the refuted clause is removed
 from the statement field -- the one statement edit (Statement
 notes), which makes the current statement a new frozen text this
-record does not warrant at any tier. The grade's other repair items
-stood on the Roadmap with the reviewed text in place until
-2026-10-07. On 2026-10-07 the statement field was corrected against
+record does not warrant at any tier.
+Since the review, the statement field has been corrected against
 the grade's condition 1 and the report's findings 1, 3, 6, 7 and 8
 (`evidence/verify/refutation_review/report.md`, Findings): the label
 from "THEOREM TP" to "CONJECTURE TP"; the "Hence" sentence from
@@ -273,7 +272,7 @@ the two-block Christoffel concatenations]].
   and already contain the known cycles, so a proof must use the word
   structure of the trapped periodic points; the trivial-word pairs
   are proved in the report.
-- [x] The grade's statement repair items, applied on 2026-10-07
+- [x] The grade's statement repair items, applied since the review
   (Standing): X(u, v) defined as the reviewer's candidate, the
   inventory and caveat paragraphs moved to the Statement notes, the
   "floor-free" clause removed, one letter each for the word length

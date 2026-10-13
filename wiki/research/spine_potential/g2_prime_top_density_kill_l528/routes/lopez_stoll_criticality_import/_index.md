@@ -298,8 +298,8 @@ family (the threshold words and their cycle-grafted extensions) — the
 unrestricted form of this premise is refuted above, so a repair must
 narrow the hypotheses rather than supply the missing step; or (2) a direct
 `ℚ₂` proof of the liminf criticality statement that does not pass through
-the real pseudo-orbit. (The previously recorded condition — that a
-rational 2-adic `Φ(v)` forces `Φ_ℝ(v)` to equal that same rational — is
+the real pseudo-orbit. (The condition that a rational 2-adic `Φ(v)` forces
+`Φ_ℝ(v)` to equal that same rational is
 the converse premise; it remains open, and proving it would not by itself
 repair the accumulation-point step.)
 

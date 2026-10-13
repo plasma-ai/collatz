@@ -194,10 +194,10 @@ the Conventions paragraph, the scope sentences below in this paragraph,
 `_proof.md`, `evidence/_index.md` less its generated `verify/` row and
 `updated:` stamp, `evidence/main.py`, `evidence/util/dfa.py` and
 `evidence/util/first_dip.py` are the reviewed bytes, unchanged at this filing
-(since 2026-09-18 this folder has changed only in this card's tier line,
-`updated:` stamp and body, the `verify/` pages, the `verify/` row and
-`updated:` stamp of `evidence/_index.md`, and the added record; still so on
-2026-10-03). Dependency reading: `depends_on: [L21, L497, L498]`; all three
+(apart from path moves, this folder has changed since the review of
+2026-09-18 only in this card's tier line, `updated:` stamp and body, the
+`verify/` pages, the `verify/` row and `updated:` stamp of
+`evidence/_index.md`, and the added record). Dependency reading: `depends_on: [L21, L497, L498]`; all three
 read proved, tier 1, no stale mark as of 2026-09-18 and read the same in the
 live ledger at this filing, each having reached tier 1 on its own record before
 this filing (L497 and L498 at `refutation_review/`, L21 at

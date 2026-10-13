@@ -160,8 +160,8 @@ anchor of depth d >= 2, all points >= 13) is stated exactly in
 _proof.md sec 2 and consumed as the wall band's climb theorem —
 discharged consumed-as-stated by
 [[theory/wall/wallb/connector/L332_theorem_aw_anchored_depth_law/_index|L332]]
-(tier 0 in the live ledger; it read tier 1 until it was lowered on
-2026-09-18), whose THEOREM AW clause (ii) gives 3d - 5 < C_p <= 3d at
+(tier 0 in the live ledger), whose THEOREM AW clause (ii) gives
+3d - 5 < C_p <= 3d at
 a K-local anchor of depth d >= 2 with x_p >= 13, exactly the
 consumed bound (C_p is an attained sup of integers, so the strict
 form is C_p >= 3d - 4) — and

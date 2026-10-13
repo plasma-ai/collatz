@@ -183,16 +183,6 @@ extends this corollary to M = 4 and 5 and proves the floor ETERNAL
 at every M >= 4 -- the corridors at M = 4 and 5 coincide with
 common floor (7, 11), so the M = 3 floor (9, 14) filed here is the
 last floor that moves. Not a dependency of anything claimed here.
-On 2026-10-07 the statement's (c) was corrected from naming
-ceil((4O + 6)/3) as every O's minimal ramp-admissible N to excepting
-O = 1, whose minimal admissible N is 3 (O_max(3) = 1, RM3 of
-[[theory/wall/wallb/d1/L299_m3_ramp/_index|L299]]) with the cell
-(1, 3) dead in the kill table (a), and the proof's (c) step was
-repaired to match. On 2026-10-07 the statement's realization clause
-was corrected from "whether an integral orbit realizes any alive
-cell is OPEN" to the same question along a divergent tail, since
-L295's realized-witness addendum realizes single funded segments at
-the alive cell (19, 30).
 
 ## Roadmap
 

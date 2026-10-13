@@ -180,13 +180,9 @@ F_m^beta with beta-scaling; and an L3 sharpness probe with maximal
 counting error landing comfortably inside the claimed bracket) -- that
 failed to refute the claim. No record of that review (revision, scope,
 verdict, grade) is retained under `evidence/verify/`, so it confers no
-tier. On 2026-10-07 the statement's (L1c) value clause was corrected from
-"takes all values in 3 Z/3^m" to "takes all its values in 3 Z/3^m": the
-proof's (L1c) and the evidence show only that every value lies there, and the
-values miss 9 Z/3^m for m >= 2. On 2026-10-07 the statement's (L1c) range was
-corrected from "for every m" to "for every m >= 1", and the proof's (L1c)
-support step restricted to m >= 1 with it: at m = 0 the group Z/3^0 is trivial
-and the distance is 0.
+tier. The statement's (L1c) says only that every value lies in 3 Z/3^m,
+which is what the proof's (L1c) and the evidence show; the
+values miss 9 Z/3^m for m >= 2.
 
 ## Roadmap
 

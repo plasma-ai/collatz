@@ -34,8 +34,8 @@ probe and its candidate H1 proof.
 **Status: open. Tier 0 — a candidate corollary, not a claim of record.
 Consumed at live tiers: L601 (tier 0), L577 (tier 1); the exclusion law
 is a candidate proof on the demand-law flank of
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]],
-into which height_complexity_collision was folded (its audit is this
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]
+(its audit is this
 route's standing gate, and L260(T1), tier 0, is consumed inside it); an
 independent re-review recorded there on 2026-10-02 found the firing
 condition and the exclusion law refutation-failed and assigned no
@@ -316,8 +316,8 @@ law's counting reason in polynomial dress: the occupancy inequality
 there (candidate lemma E2, same route) — so this route's residual
 sentence is a theorem-shaped boundary, liminf-sharp, not a judgment.
 Carrier note: this composition consumes the SAME filed exclusion law as
-the collision instruments (its carrier, formerly
-height_complexity_collision, is band_to_digit_transfer's demand-law
+the collision instruments (its carrier
+is band_to_digit_transfer's demand-law
 flank); the band-to-digit transfer's own exact layer is a different
 instrument and is not what fires here.
 

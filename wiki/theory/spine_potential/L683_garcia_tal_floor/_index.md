@@ -73,13 +73,13 @@ changes no tier. The four author-record defects that report names are
 stale-locator/historical-rerun genre on the kernel lane's staging
 records, not on the frozen theorem type. No separate fresh-context grader
 graded the audit, no non-author clean-checkout gate is recorded, and no
-grader or decider asserted the tier; the tier law has required all three
-since 2026-09-17, so the record warrants no tier 2. On 2026-09-17, after
-the audit, the statement text was reworded to remove predecessor
-identifiers and stale standing glosses and its parenthetical on L393(a)'s
-standing was restated from the row-level reading to a clause-level one,
-and the Scope section below was expanded to match. On 2026-10-07 the
-statement changed again: the clause-level reading was withdrawn, and the
+grader or decider asserted the tier; the tier law requires all three, so
+the record warrants no tier 2. Since the audit, the statement text has
+been reworded to remove predecessor identifiers and stale standing
+glosses, its parenthetical on L393(a)'s standing restated from the
+row-level reading to a clause-level one, and the Scope section below
+expanded to match. The statement has since changed again: the
+clause-level reading was withdrawn, and the
 parenthetical now reads only that the L393 row is tier 0. The mathematical
 content is unchanged by either change (see the verification record), the
 fidelity record of 2026-07-31 audited the earlier text, and any raise of

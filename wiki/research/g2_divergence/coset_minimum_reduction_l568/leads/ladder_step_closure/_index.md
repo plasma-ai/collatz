@@ -97,11 +97,11 @@ D.  The previous prose that every computed 3-index collapses to an anchor
 translation is therefore false at (149,94) and is replaced by this
 conductor-by-conductor statement.
 
-**The fan closed form (rung: candidate proof).** The formerly open piece —
-a general proof that the transported twist lies in +/-H at every deeper
-step — is settled by determinant mode, with no discrete log, and the answer
-is that signed closure is NOT general: it holds exactly when the
-turn-quotient condition below does. For w = (a,c) write E(w) = 2^a - 3^c.
+**The fan closed form (rung: candidate proof).** Whether the transported
+twist lies in +/-H at every deeper step is settled by determinant mode, with
+no discrete log, and the answer is that signed closure is NOT general: it
+holds exactly when the turn-quotient condition below does. For w = (a,c)
+write E(w) = 2^a - 3^c.
 Let v = (A,K), r = (R,S), u = (a,c) have positive coordinates with
 |det(v,r)| = |det(v,u)| = 1, D = |E(v)| > 1, gcd(E(r),D) = 1; put
 x = E(u) E(r)^{-1} mod D and H = <2>. The gcd hypothesis is automatic, as
@@ -388,17 +388,16 @@ external transport theorem was counted as an internal component, the stated
 accepted deletion of its deep rows), while the conductor, fan, (PROJ), C1, C2,
 (BETA-CL), phase and stride mathematical core was refutation-failed under a
 structurally disjoint cyclic-coordinate pass; the author repairs that followed
-inherited neither verdict, and until the review below the page recorded itself
-as author-recorded at tier 0.
+inherited neither verdict.
 
-A premise page the second-cycle report read changed after it: on 2026-09-07
-the proof page of L101 changed its verdict table for the literal basin form
-(finite K and K = infinity) from OPEN to WITNESS via the author-recorded L716
-under its L715 premise, and reworded its Parts (a), (b) and 5 to cite L716;
-that report read the earlier text.
+A premise page the second-cycle report read changed after it: the proof page
+of L101 changed its verdict table for the literal basin form (finite K and
+K = infinity) from OPEN to WITNESS via the author-recorded L716 under its L715
+premise, and reworded its Parts (a), (b) and 5 to cite L716; that report read
+the earlier text.
 
-The same report's Subject A page, the barrier_unification lead, changed on
-2026-10-02: its evidence index now describes its live-row fidelity leg as
+The same report's Subject A page, the barrier_unification lead, changed
+after it: its evidence index now describes its live-row fidelity leg as
 fifteen carrying and ten quoted rows asserted present and proved rather than
 tier-pinned, and its kill test 7 no longer fails the evidence leg when a
 carrying row's tier moves, only when a cited row is refuted or disappears;

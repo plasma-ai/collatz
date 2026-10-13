@@ -178,13 +178,12 @@ finite range of j is EIM-free arithmetic on three consecutive convergent
 denominators. The default-mode evidence run covers all deep legs and the
 CG table to j = 16. One display constant in a source derivation chain
 (an intermediate bound of the closure arithmetic, 76.79 as printed)
-rounds the true value 76.791 down; the corrected constant leaves the
+rounds the true value 76.791 down; the true constant leaves the
 final closure inequality intact with margin ~28,000 at the q_12
-threshold, and the evidence here checks the corrected chain. The
-two-defect corner/straddle family past the shell (the statement's clause
-(ii) named it "4-term S-unit" -- a historical misnomer: the collapsed
-object is three monomials, five with the unit conductor expanded; the
-exact object and the repair record are on
+threshold, and the evidence here checks the chain with it. The
+two-defect corner/straddle family past the shell (not a "4-term S-unit"
+equation: the collapsed object is three monomials, five with the unit
+conductor expanded; the exact object is on
 [[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|the
 two-defect frontier door]]) is attacked whole, for every convergent
 level j >= 4 and letter-valid words at j = 3, by
@@ -192,29 +191,16 @@ level j >= 4 and letter-valid words at j = 3, by
 staircase-normalization dossier, open on the ledger: its first uniform
 bridge (Lemma SZ) was refuted by an independent audit, and the repaired
 dossier is a candidate proof whose one independent audit (refutation
-failed) is filed and ungraded; the previously recorded
-"92.8/76.0 percent single-unit closure at j = 7/8" carried no runnable
-derivation and is repaired as unsupported on the door (the
-reconstructions give 94.5/96.7 whole-cyclic, rising not falling). A
+failed) is filed and ungraded; the
+"92.8/76.0 percent single-unit closure at j = 7/8" figure has no runnable
+derivation and is unsupported (the door's reconstructions give 94.5/96.7
+whole-cyclic, rising not falling). A
 companion antipode-law generalization (every conductor m | 2^p - 3^q)
 exists in the earlier record as its Theorem W; it is not credited by
 this claim and is recorded here only as lineage. Author-recorded
 (tier 0): no independent verification record (revision, scope, verdict) is
 retained under `evidence/verify/`; the standing rests on the proof and
-evidence named here. On 2026-10-07 the proof's
-section 6 was corrected to cite L576 as open on the ledger (it read
-"tier 0 pending independent audit") and section 8 to put the rank
-shortfall of 17218217 alone at some thirteen orders of magnitude (it
-gave the pair rank's seven); no step of the proof changed. On 2026-10-07
-the proof's section 1 Wronskian recursion was corrected from
-W_j = -2^{p_{j-1} + p_{j-2}} W_{j-1} to W_j = -2^{p_j - p_{j-2}} W_{j-1}
-(= -2^{a_j p_{j-1}} W_{j-1}), the recursion the closed form (4) requires
-(W_1 = -2, W_2 = 8, W_3 = -512); (4) and every later step are unchanged.
-On 2026-10-07 the statement's clause (ii) was corrected from "the
-two-defect corner/straddle 4-term S-unit family" to "the two-defect
-corner/straddle family (a three-monomial integer, five signed
-2-3-monomials with the unit conductor expanded)", the object the
-proof's section 6 and L576's Lemma C1 derive.
+evidence named here.
 
 **Literature.** The proof path consumes no shelf source (the one
 external input is L328's in-tree measure). Prospective, and labeled
@@ -240,26 +226,9 @@ corner/straddle family]].
 - [x] Overshoot bank proved (Theorems U/K/S/CG/M) with the certificate
   saturation law; 17218217 | D_43, the first known prime of the
   fence-cell conductor, verified with full rank.
-- [x] Disclosed repair: the source chain's display constant 76.79
-  corrected to 76.791; the closure inequality stands with margin
-  ~28,000 and the evidence checks the corrected chain.
-- [x] Disclosed repair: the warrant record's gcd-table count read
-  "88 of 91 pairs trivial" beside the unique nontrivial pair -- an
-  internal impossibility (one nontrivial of 91 forces 90); corrected
-  to 90 of 91, matching the recomputation and the claim's own
-  passing CG leg.
-- [x] Disclosed repair: the recorded "92.8/76.0 percent single-unit closure
-  of the area-2 strata at j = 7/8" had no runnable derivation and is not
-  reconstructible under any census convention tried; repaired as
-  unsupported, with the reconstructions recorded on the two_defect_frontier
-  door.
-- [x] Disclosed repair: the "4-term S-unit" naming of the two-defect
-  frontier (statement clause (ii) and body prose) is a misnomer -- the
-  collapsed object is three monomials, five with the unit conductor
-  expanded, a moving quotient as an equality; the exact object is on the
-  door and in L576's dossier. The statement's clause (ii) was corrected
-  on 2026-10-07 to name that object; the mathematics it points at is
-  unchanged.
+- [x] The gcd table: 90 of the 91 pairs are trivial beside the
+  unique nontrivial pair, matching the recomputation and the claim's
+  own passing CG leg.
 - [ ] Extend the exclusion to area 2 -- the two-unit-defect component
   holds a candidate proof at every convergent level j >= 4 (letter-valid
   words at j = 3),

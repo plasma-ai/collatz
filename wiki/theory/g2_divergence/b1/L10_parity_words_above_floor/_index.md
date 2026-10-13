@@ -240,9 +240,10 @@ acceptance took effect second, as the grade directs. The condition
 governs: the tier lapses if L9 is lowered or marked stale. This card
 cites the grade and asserts no tier of its own. The `statement:` field,
 [_proof.md](_proof.md) and `evidence/main.py` are the reviewed text,
-byte-identical to their text of 2026-09-18 (and still so on 2026-10-03);
-this card and the evidence index differ from that text only in the prose,
-fields and generated rows that record the filing. On 2026-10-07 two
+byte-identical to their text of 2026-09-18 except for the two
+corrections below; this card and the evidence index differ from that
+text only in the prose, fields and generated rows that record the
+filing. Since the review, two
 mechanical corrections were made in [_proof.md](_proof.md), changing no
 step: the citation "L9(0)(i)" reads "L9(0)", the grade's citation-label
 repair, and Remark 2's integer inequality "111 > 102" reads "105 > 102",

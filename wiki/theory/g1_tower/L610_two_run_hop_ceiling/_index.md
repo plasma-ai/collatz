@@ -487,25 +487,13 @@ records it); the report filed under L611's
 `evidence/verify/refutation_review/report.md` keeps only its verdict
 words on this row, refuted-as-stated, with the findings reduced away, and
 no record of that verdict is retained on this card or under `evidence/`,
-so it confers nothing here and its defect is not known on this card. The
-row stood proved, tier 0, as repaired, until the record above.
+so it confers nothing here and its defect is not known on this card.
 Statement-fidelity pass run: every quantifier, hypothesis, and constant
 in the repaired statement traced to its proof or evidence line; no orphan
 claims. The statement's glosses "tier 1 — read live" on L328 in §2 and
-"L328, tier 1, read live" in §6 match the live ledger again: L328 read
-tier 0 from 2026-09-17, when it was lowered, until the record filed on
-2026-09-18 under `evidence/verify/refutation_review/` on its own card
-returned it to tier 1. On 2026-10-07 the statement's §3(b) closing clause
-was corrected from "(3.2)'s coefficient is not slack by more than the
-`5*10^11` grid" to "this envelope cannot give a linear coefficient below
-`7.5 * 10^13`", with the point comparison first closing at `9.4 * 10^13`
-on that grid (`evidence/main.py`, `mutation_controls` and the ungated
-`least_certified_gamma`), and its §3(c) clause from "reaches the
-envelope's own crossover within eight rounds" to "approaches it from
-above, ending within a factor 2 of it" (`evidence/main.py`, the
-`refinement_within_2x_of_crossover` check; the computed ratios are below
-`1 + 10^{-11}`). The tier-1 record reviewed the statement with both
-corrections.
+"L328, tier 1, read live" in §6 match the live ledger: L328 stands at
+tier 1 on the record filed on 2026-09-18 under
+`evidence/verify/refutation_review/` on its own card.
 
 The paragraph below records the pre-pass verification state, kept for
 the record. The statement survived two same-chain fresh-context

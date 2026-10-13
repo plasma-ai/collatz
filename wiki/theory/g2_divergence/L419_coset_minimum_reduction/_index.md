@@ -101,11 +101,7 @@ tested forms) and re-scoped in place: what survives there is the
 unconditional elementary coset dictionary (zero-run law, z_max formula, run
 census, twin negation with the sign-split criterion, sieve lemma) and a
 conditional reduction that assumes an inventory theorem the corpus does not
-have, so the reduction core is refuted as stated there. The statement text
-was reworded
-to remove predecessor identifiers and stale standing glosses; its mathematical
-content is unchanged; there is no verification record to update because the
-claim has had no independent verification.
+have, so the reduction core is refuted as stated there.
 
 **Artifact record.** The original statement and argument below are retained as
 the artifact of record. Their old standing and roadmap language is historical,

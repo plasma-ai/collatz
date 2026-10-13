@@ -176,10 +176,8 @@ premise
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](b)
 is consumed at the standing on its own card: it reads tier 1 on the
 refutation review and grade filed under its card at
-`evidence/verify/refutation_review_2/`, the record for its statement as
-corrected on 2026-10-07 (it read tier 0 from 2026-09-18T00:26:09Z, lowered
-for want of a retained record of its own, until its first record was filed
-under `evidence/verify/refutation_review/`).
+`evidence/verify/refutation_review_2/`, the record for its corrected
+statement.
 
 **Sharp-constant note (tier 0, kernel-anchored).** The filed GLOBAL CAP
 constant (10/9) e^{1/3} = 1.550680... is provably not sharp: the sharper

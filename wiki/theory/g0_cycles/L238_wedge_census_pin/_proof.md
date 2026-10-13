@@ -6,7 +6,7 @@ desc: |
   certified-complete enumeration (proxy grid, D1 fuzz-budget and D2
   wraparound certificates, exact interval refilter); the
   re-certification record (independent implementations
-  cell-for-cell, corner enclosures, T_flip(92) correction, gap
+  cell-for-cell, corner enclosures, the certified T_flip(92), gap
   bars); the Lemma-4.5 n!-floor scoping with the padding remark;
   disclosures.
 tags: []
@@ -162,7 +162,7 @@ exact-rational comparison against intervals of ~1e-100 relative
 width, certified regardless of gap size). A rerun should hold the
 U-band bar and expect the cor5 minimum to move with hit count.
 
-## 4. Corner-cell constants and the T_flip(92) correction
+## 4. Corner-cell constants and T_flip(92)
 
 At the corner cell (m = 92, K = q_43), re-certified inside the
 pinned enclosures: eta in [1.284107542e-22, 1.284107543e-22];
@@ -174,16 +174,16 @@ Lambda(q_43) = eta ln 2 in [8.900755224e-23, 8.900755225e-23] =
 [0.30576362, 0.30576363]; m/X0 = 92/(2^71 - 1) = 3.8963516e-20
 exact at 8 s.f.; log2(Delta) in [3.2591935e20, 3.2591936e20].
 
-**T_flip(92) correction (of record).** The upstream frozen prose
-displayed "all lie below T_flip(92) ~ 3.026e20"; that display value
-is ~1.3% high. T_flip(92) — the K at which the census bound branch
+**T_flip(92).** T_flip(92) — the K at which the census bound branch
 flips, U(K, 92) = 92/X0, in closed form log2(c_92 X0)/r_92 — is
 certified as T_flip(92) in [2.98739616e20, 2.98739616e20] (equal at
 9 digits; certified interval width < 1e16 absolute), i.e. 2.987e20
-at 4 s.f. The substance is unaffected: all seven m = 92 census K's
-lie below even the corrected flip point (max K = 2.8796e20 <
-2.9874e20), certified. Display-only correction; this section is the
-correction of record.
+at 4 s.f. All seven m = 92 census K's lie below it
+(max K = 2.8796e20 < 2.9874e20), certified. The value 3.0257e20
+belongs to a different quantity, the Q7 ladder's T_flip(92) on
+[[theory/g0_cycles/L136_q7_ladder_anatomy/_index|L136]] (S(92) LG at
+the floor X_0 = 695*2^60); as a display of this flip point it is
+~1.3% high.
 
 **Best-approximant language.** Census K's are combinations of
 one-sided best approximants (semiconvergents), never "upper

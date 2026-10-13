@@ -442,23 +442,10 @@ report, grade or verification record of either pass is retained in this
 repository, so they confer no tier. The frontmatter carries the
 statement's real consumption: L381's pair ledger,
 consumed in degenerate-ledger item 3, and L328's `u = 1` slice, cited in
-degenerate-ledger item 1. No novelty assertion is made. On 2026-10-07 the
-statement's C1 hypotheses were corrected from "`a, b` positive odd, `a != b`"
-to the same with `b_1, b_2 >= 1` added, the hypothesis `r, s >= 1` that (A.4)
-carries in the same statement. On 2026-10-07 the statement's closing sentence
-was corrected from "the positive odd Mersenne carry `c'`" to "the positive odd
-carry `c'` (the Mersenne number `2^g - 1` on a single hop, L579's type)", since
-L381's carry ledger (`_proof.md`, Lemma D2(iv)) makes `c'` a sum of
-3-power-times-2-power terms that is Mersenne only on a single hop. On
-2026-10-07 the statement's provenance list was corrected from calling
-Palojärvi–Seppälä "the modern Yu-line bench" to a p-adic bench by Padé
-approximation compared with Yu's bounds, as the paper's abstract and
-Appendix A.2 (page 30) state and its library card records. On 2026-10-13 the
-statement's sources paragraph was corrected from "The three source files are
-held on their library cards" to "The three sources are carded in the
-library", and its three legs from calling their carriers "held" to "read",
-when the library stopped holding the three papers' files, since no license on
-record permits their redistribution.
+degenerate-ledger item 1. No novelty assertion is made. The carry `c'` of the
+statement's closing sentence is Mersenne only on a single hop: L381's carry
+ledger (`_proof.md`, Lemma D2(iv)) makes it a sum of 3-power-times-2-power
+terms.
 
 ## Roadmap
 

@@ -203,17 +203,7 @@ value comparison, floor and prefix replays on every
 doubly-defined cell, box-minimality with shift-reduce round
 trips, window stability, the parity-void cell, both fresh-q legs
 including the widened window, and the negative control -- all in
-exact integer arithmetic. Recorded by its author. On 2026-10-07 the
-statement's c = -1 leaf list was corrected from 3, 171 to 3, 171,
-10923: f = 15 gives (2^15 + 1)/3 = 10923 = 3 x 3641, a q-divisible
-preimage inside e_u <= 19 (see [_proof.md](_proof.md) section 1); the
-rung list is unchanged. On 2026-10-07 statement (4) and the exactness
-fence of [_proof.md](_proof.md) section 4 were corrected: they had
-proved the tabulated B exact only at r <= 2 through the box and
-offered window stability as evidence at r >= 3, but the enumeration
-caps the total budget at E_WIN, so a word cheaper than a tabulated B
-lies inside the window and every tabulated B (and B~) is exact at
-every r; window stability is now a consistency check.
+exact integer arithmetic. Recorded by its author.
 
 ## Roadmap
 

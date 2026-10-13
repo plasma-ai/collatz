@@ -150,22 +150,7 @@ Machine evidence green (~0.2 s, exact integers in every verdict
 path): an independent reimplementation covering all four clauses
 with negative controls; its ledger-side sections re-verify L321's
 caps as a side effect (shared strip machinery — the leg is kept
-whole rather than split; disclosed in the evidence index). On
-2026-10-07 the statement's clause (a) was corrected from "BRANCHING
-exists iff width >= L3" to branching if width > L3, never below,
-and at width = L3 only at countably many phases, since there the
-two-child window is the one point c - B + 1, never met at c = 0
-(it would need 3^{2O+1} = 2^{2k+2}; proof section 2). On 2026-10-07
-the statement's clause (c) was corrected from "giving one infinite
-word" to one word at all but countably many phases and two (the
-lower and upper mechanical words) at the others, as the endpoint
-index of the length-1 window admits both representatives (proof
-section 4). On 2026-10-07 proof section 2 gained the phase-general
-real-window argument and the reachability of a branch state above
-L3, which it had proved only as window nonemptiness at phase 0. On
-2026-10-07 proof section 4 was corrected from a unique word per
-phase to at most one ambiguous index per phase, giving two words
-at the countably many exceptional phases.
+whole rather than split; disclosed in the evidence index).
 
 ## Roadmap
 

@@ -59,9 +59,8 @@ ladder]].**
   for S-integers `x > y >= 3`, `x − y > y/(log y)^c` with `c` computable
   from `max(p_i)` only — a per-pair gap theorem with no two-solution
   hypothesis anywhere.
-- **de Weger, CWI Tract 65.** The lead originally declared
-  `read: §1.1, §2.4, ch. 5–6`; this is a historical reading declaration,
-  not chapter-wide coverage established by the
+- **de Weger, CWI Tract 65.** The tract's coverage here is not
+  chapter-wide: it is the
   [[../library/de_weger_1989_algorithms_diophantine_equations/sunit_census_statement_interfaces|selected statement account]].
   That account records author reading of the specified statements,
   definitions and table headers, with proofs and censuses unverified.

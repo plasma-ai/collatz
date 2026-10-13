@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/div/circle_pinning_run_count_law_l335/doors/realizability_miss_rate
 desc: |
-  Dormant (demoted to sharpening-only): the integer-realizability
+  Dormant (sharpening-only): the integer-realizability
   miss-rate probe -- for a word class w at level m ~ L*(j), does
   the unique residue representative mod 2^{E_w} land in arc(w)?
   Each miss kills a hover candidate; any polylog miss rate closes

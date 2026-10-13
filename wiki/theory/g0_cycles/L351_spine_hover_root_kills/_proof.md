@@ -166,9 +166,5 @@ the full-cycle corner congruence: modulo 2^{p'} the closure
 constraint reads 3^{q'} N + S_y(q') == 2^k x_min (2^{p'} - 3^{q'}),
 with the miss carried by N in units 2^{p'}. QED.
 
-*Correction.* The display previously read
-3^{q'} N + S_y(q') = x_min Delta 2^k with Delta undefined, derived
-by consuming S_x(q') through the segment identity; with
-Delta = 2^{p'} - 3^{q'} it omitted the term 2^{p'} N (trivial cycle,
-k = 1, N = -1: -2 against 2). Sections 1 to 4 and the segment
-identity and hover reading do not use it.
+Sections 1 to 4 and the segment identity and hover reading do not use
+the closure form.

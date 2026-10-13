@@ -186,10 +186,7 @@ conventions, s-law),
 outside this cluster: L209 (word-constancy wall), L207, L167 (kill
 families and the scoped genericity argument — the kill whose bar this
 shape answers to), and the fixed-target thinness genre of the door's
-earlier stratum. Corrected 2026-10-07: the statement's P-V citation
-of L167 named a "Blocks note" that L167 does not carry under that
-name; it now names L167's scoped genericity section, and the body
-names L167's kill families by their labels there, P3-P6.
+earlier stratum.
 
 ## Roadmap
 

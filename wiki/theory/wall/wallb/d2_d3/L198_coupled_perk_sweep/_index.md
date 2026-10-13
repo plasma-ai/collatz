@@ -168,13 +168,13 @@ and its audit files the c = 1/2 consumption of L196 (tier 0) as the
 edge on which the row's (e) audit does not pass at the current
 ledger, and files the "(L301)" citation as a second such edge under
 the stricter reading. No promotion ceremony was executed for
-this row; tier is 0 as filed: authored here. On 2026-10-07 the
+this row; tier is 0 as filed: authored here. The
 statement's "(L301)" gloss was marked refuted as stated and pointed
 to its successor L558's part (ii), and its F-D2-1 provenance gloss
 was corrected to say the ruling's text is not held; the mathematics
 of the reviewed statement is unchanged. The proof page carries the
-F-3 correction of the c = 1/2 anchor formula to floor((t - 1)/2). On
-2026-10-07 the statement's supporting-data bound was corrected from
+F-3 correction of the c = 1/2 anchor formula to floor((t - 1)/2). The
+statement's supporting-data bound was corrected from
 x_max(K) < 2^((K+1)q/p) to x_max(K) < 2^((K+1)q'/p') for c = p'/q', the
 whole-row report's F-5 (the bare q collided with q = 3; L195 names the rate
 p'/q', as the proof page's supporting-data section already does).

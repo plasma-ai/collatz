@@ -296,7 +296,7 @@ consumed by no proof step, and its standing does not bear on the acceptance.
 L93 is context only. The premises: L329 (the setting, (a), (b) and Lemma T
 with W and its recurrence in (c)) and L325(a) are load-bearing and read
 proved, tier 1, no stale mark in `wiki/standing.md` at the grading of
-2026-10-07. L325's statement was repaired on 2026-10-07 in clause (c) only,
+2026-10-07. L325's statement was repaired in clause (c) only,
 so its tier for the repaired text rests on its fresh review, whose
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_2/grade|grade]],
 filed on 2026-10-07T21:44:01Z, is PASS with tier 1 asserted. The acceptance
@@ -319,8 +319,8 @@ and the added record. The earlier graded review under
 (subject as of 2026-09-18T23:06:10Z; reviewer and grader fresh-context
 sessions, Claude Fable 5.1; verdict refutation-failed; grade PASS, tier 1
 asserted, clause (g) uncertified; eight findings, none load-bearing, whose
-open items stand on the Roadmap) warranted the statement as it stood before
-2026-10-07, and it does not warrant the corrected statement. On 2026-10-07
+open items stand on the Roadmap) warranted the statement as it then stood,
+and it does not warrant the corrected statement. After that review,
 the statement's (b) comparison clause was corrected from "W(m) ~ (4/3)^m" to
 "W(m) <= 2 (4/3)^m (L329(c))", the bound L329(c) states: by L329(c)'s
 recurrence W(m) = W(m-2) + W(m-3), W grows like rho^m with rho ~ 1.3247 the
@@ -354,7 +354,7 @@ claim; tier 2 is not in question.
   in their literal reading and the SHARPNESS datum; clause (g) carried under
   its label, uncertified), taking effect after L325's fresh grade (PASS, tier
   1). The graded review under `evidence/verify/refutation_review_2/`
-  warranted the statement as it stood before 2026-10-07; the graded review
+  warranted the statement as it stood on 2026-09-18; the graded review
   under `evidence/verify/refutation_review/` (verdict refuted-as-stated on
   the (f) closing sentence; grade PASS, no tier) covers the text before the
   (f) repair; the retained reviewer harness under `evidence/verify/` is a
@@ -414,7 +414,7 @@ claim; tier 2 is not in question.
   E ~ (3/2)L.
 - [ ]
   [[research/g2_divergence/div/circle_pinning_run_count_law_l335/doors/realizability_miss_rate/_index|realizability_miss_rate]]
-  (dormant, demoted to sharpening-only after L343 closed the hover target).
+  (dormant and sharpening-only, since L343 closes the hover target).
 
 **Next:**
 1. Push

@@ -498,14 +498,14 @@ on findings (`path:line: message` on stdout, advisory notes on stderr):
    page. The `.fractal/` and `.worktrees/` trees are themselves exempt, with a
    note on stderr. Private runtime data must not appear in the publication tree.
    Outside a Git checkout the machine-local sweep is skipped with a note.
-8. Retired conventions paths (the swap guard of 2026-10-05): every tracked or
-   non-ignored untracked text file, swept UNMASKED like surface 7, is free of
-   the thirteen conventions page names and the `nodes/` folder under `wiki/`,
-   the folder the conventions left that day (now the mathematics wiki) -- in a
-   plain path ending at `.md` (or at the folder's slash), in a relative link
-   that climbs to that folder, and in a wikilink whose target ends at the name,
-   its label or its fragment; a longer target behind the same climb is a folder
-   of the mathematics wiki and passes. The names are reserved as well: a
+8. Retired conventions paths (the swap guard): every tracked or non-ignored
+   untracked text file, swept UNMASKED like surface 7, is free of the thirteen
+   conventions page names and the `nodes/` folder under `wiki/`, the folder the
+   conventions left at the folder swap (now the mathematics wiki) -- in a plain
+   path ending at `.md` (or at the folder's slash), in a relative link that
+   climbs to that folder, and in a wikilink whose target ends at the name, its
+   label or its fragment; a longer target behind the same climb is a folder of
+   the mathematics wiki and passes. The names are reserved as well: a
    `<name>.md` page or a `nodes/` folder at the top of the mathematics wiki is a
    finding, reported by its path with no line. Retained copies and the filed
    records the linter lists by path (the records that kept a retired path as

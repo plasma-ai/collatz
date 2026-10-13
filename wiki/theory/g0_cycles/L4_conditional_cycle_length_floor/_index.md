@@ -127,10 +127,6 @@ odd-element-preserving bijection]] carries the odd-element bound between the
 shortcut and charter conventions verbatim. Author-recorded (tier 0): no
 independent verification record (revision, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named here.
-Corrected 2026-10-07 against the arXiv v3 print: this paragraph and the proof
-page had said that Theorem 23's iteration consumes Corollary 19's C++ case
-analysis; it does not, and the m ≥ 92 clause rests on Theorem 21 (as repaired
-by L183) and Lemma 22.
 
 **Literature.** [[../library/hercher_2023_no_mcycles_91/_index|The cycles shelf's
 Hercher 2023 card grounds both named Hercher inputs -- Corollary 29,

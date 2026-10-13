@@ -211,10 +211,7 @@ necessary-only numeric pre-gate armed for this door never received its
 input constants and never ran; because it was necessary-only, its
 absence cannot hide a pass — recorded so the verification surface is
 priced honestly. Old-world verification history does not transfer as
-tier: filed tier 0, the area verification ceremony re-grades. On
-2026-10-07 the statement's locator for the genericity proviso was
-corrected from "L167's Blocks note", which no L167 page carries, to
-the L167 proof section that states it; the mathematics is unchanged.
+tier: filed tier 0, the area verification ceremony re-grades.
 
 ## Roadmap
 

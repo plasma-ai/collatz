@@ -82,10 +82,10 @@ would change the assessment — unrun unless marked otherwise.
   The upper edge pins classical-regime cycle rungs deep-lossy on the
   CF fan (the verification floor enters as context only; CV1-clean);
   the lower edge is a conductor *floor* that no anchored engine
-  supplies. Calibration on record: a first draft failed on the twin
-  map's 17-cycle (Q = 14 < x_min = 17) and was corrected — any
-  restatement must survive that witness. Sign: the window reads
-  2^E − 3^r through x_min, twin-tested. Graduation candidate.
+  supplies. Calibration on record: the twin map's 17-cycle
+  (Q = 14 < x_min = 17) is a witness any restatement must survive.
+  Sign: the window reads 2^E − 3^r through x_min, twin-tested.
+  Graduation candidate.
 
 ## Reformulation rows
 

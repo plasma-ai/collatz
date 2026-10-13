@@ -160,10 +160,9 @@ graded records at the same subject revision, promoted in the order L47,
 L48, L498, then L497, recorded here and on the record; the card asserts
 no tier of its own. The tier covers the statement field, `_proof.md`,
 `evidence/_index.md` and `evidence/main.py` as they stood on
-2026-09-18; on 2026-10-03 the statement field, `_proof.md` and
-`evidence/main.py` were still byte-identical to that text, and
-`evidence/_index.md` differed from it only by its generated `verify/`
-row and `updated:` stamp. L48 stands in `depends_on` as the cited home
+2026-09-18; the statement field, `_proof.md` and `evidence/main.py` are
+byte-identical to that text, and `evidence/_index.md` differs from it
+only by its generated `verify/` row and `updated:` stamp. L48 stands in `depends_on` as the cited home
 of b-blindness (the statement's b = -1 remark); the review classified it
 as a scope remark whose content L47 (iii) already carries, so its tier
 does not gate this row, and it was promoted before this row regardless.
@@ -176,10 +175,10 @@ same right-continuity; `word_prefix` in `evidence/main.py` returns first
 letter 1 where the statement's s_1 = 0, an index no check consumes; and
 the Scope paragraph's display for B(3, 512)^(1/512) read ~1.907 and was
 repaired at this filing to ~1.905 (exactly
-1.905251 < B(3, 512)^(1/512) < 1.905252). That repair was made on
-2026-09-18, the day of the filing, as the textual repair the grade's
-condition 5 names ("~1.907" -> "~1.905" may be repaired in place, the
-statement field unchanged, not required for the tier); the review read
+1.905251 < B(3, 512)^(1/512) < 1.905252). That repair is the textual
+repair the grade's condition 5 names ("~1.907" -> "~1.905" may be
+repaired in place, the statement field unchanged, not required for the
+tier); the review read
 the earlier display, which placed the value near 2^(477/512), and the
 Scope paragraph lies outside the statement field, so the acceptance
 stays in force. The commissioning extraction

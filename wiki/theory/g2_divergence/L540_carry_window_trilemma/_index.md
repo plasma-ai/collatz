@@ -77,7 +77,7 @@ carry entropy left after pricing this \(+1\)-fed depth information.
 trilemma on L566's bounded-depth SAT branch, where it fences window-only
 instruments]].
 
-**Standing and provenance.** Open: on 2026-10-07 the row was set to open,
+**Standing and provenance.** Open,
 because the tree holds its statement and no proof of it.  The statement is
 quoted from L566's superseded statement, which recorded the trilemma at
 author-recorded standing; the constructive entropy witness of clause (a) and

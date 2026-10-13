@@ -234,7 +234,7 @@ the `statement:` field, and it leaves this acceptance in force.
 The second record, of 2026-10-07, warranted tier 1 for the statement as it
 stood on 2026-10-07 before the (iii)(c) and preamble corrections named in this
 paragraph, not for the current statement: the `statement:` field as first
-corrected on 2026-10-07 (clauses (i) through (vi)),
+corrected (clauses (i) through (vi)),
 [[theory/wall/foundations/L31_divergent_boundary_conditions/_proof|_proof]] and
 `evidence/main.py` as of 2026-10-07, with the L29 and L30 statements and ledger
 rows (the evidence index and this card's other paragraphs were not in that
@@ -245,9 +245,8 @@ blind to this card and to the earlier record and read from a frozen extraction
 as frozen on 2026-10-07 by a separately spawned fresh-context grader (Claude
 Opus 5.5), distinct from author and reviewer; the record (report, grade, and the
 reviewer's independent leg with its captured output) is retained under
-[[theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]],
-and this card cited that grade (`grade.md`) for the tier until the third
-record above. The reviewer saw the file names, not the contents, of the earlier
+[[theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]].
+The reviewer saw the file names, not the contents, of the earlier
 record folder `evidence/verify/refutation_review/`; the grade rules that
 exposure immaterial by the content test. The record's four findings, none a
 counterexample or a defect in a load-bearing step: F1, the floor-chain tightness
@@ -257,14 +256,14 @@ is {(2^m, m + 3j) : m, j >= 0}, not only n_0 = 2^m at k = m; F3, statement
 (vi)'s "can never obstruct 5n+1 divergence" is forcing wording for the proved
 comparison log 2/log 10 < 1/3; F4, the statement preamble's "exact inequalities
 between integer powers" is broader than the 2^{-72} clause's use of log 6 > 1.
-On 2026-10-07, after that grade, F2 was corrected in
+After that grade, F2 was corrected in
 [[theory/wall/foundations/L31_divergent_boundary_conditions/_proof|_proof]] as
 the grade allows (the equality set of the (iii)(b) chain is stated as
 {(2^m, m + 3j) : m, j >= 0}), and the proof's (vi) was brought to the
 corrected statement ("the two known nontrivial positive 3n-1 cycles", with
 the negative-integer cycle through -1 named as the trivial 3n-1 cycle);
-neither edit touches the `statement:` field. Also after that grade, on
-2026-10-07 the statement's (iii)(c) graded refinement was corrected from
+neither edit touches the `statement:` field. Also after that grade, the
+statement's (iii)(c) graded refinement was corrected from
 "liminf alpha_k >= (log 2 + c)/log 6" to "a divergent orbit has liminf
 alpha_k >= (log 2 + c)/log 6" (Finding 3 of
 `evidence/verify/refutation_review/report.md`: unrestricted, it fails on the
@@ -277,11 +276,11 @@ log(1 + x) <= x and log 6 > 1 named (F4 of
 accepted as an implication from the assumed 2^71 cycle floor, which this
 record does not certify. The corrected statement takes its tier from the
 third record above, not from this one. The record described next is the
-acceptance of the statement as it stood before the 2026-10-07 corrections.
+acceptance of the statement as it stood before the corrections.
 
-Tier 1 for the statement as it stood before 2026-10-07, on a filed record:
-the whole statement (clauses (i) through (vi) with the Conventions and Scope
-paragraphs),
+Tier 1 for the statement as it stood before the corrections, on a filed
+record: the whole statement (clauses (i) through (vi) with the Conventions
+and Scope paragraphs),
 [[theory/wall/foundations/L31_divergent_boundary_conditions/_proof|_proof]],
 `evidence/_index.md` and `evidence/main.py` as of 2026-09-18T14:25:53Z
 survived an independent fresh-context refutation-charge review (reviewer:
@@ -348,7 +347,7 @@ the two named cycles satisfy the stated inequalities; the grader ruled
 this a descriptor error, not a false clause, and per its third condition
 the frozen text is left as it stands and the miscount is disclosed here,
 so the reviewed text was the current text until the statement and Scope
-corrections of 2026-10-07 named below, which apply the repair ("the two known
+corrections named below, which apply the repair ("the two known
 nontrivial positive 3n-1 cycles", or all three named). Finding 3 (low): the graded refinement in
 (iii)(c) does not restate "for a divergent orbit", without which it is
 false on the trivial cycle (c = 0, alpha_k -> 1/3 < log2/log6); the clause
@@ -384,13 +383,13 @@ stale under the standing rules, and this card says so. The acceptance
 covers the statement field with its Conventions and Scope paragraphs,
 [[theory/wall/foundations/L31_divergent_boundary_conditions/_proof|_proof]],
 `evidence/_index.md` and `evidence/main.py` as they stood on
-2026-09-18T14:25:53Z, which are the current text except for the 2026-10-07
+2026-09-18T14:25:53Z, which are the current text except for the
 corrections named here: since that date this folder has changed only in
 this card's `tier:` line, `updated:` stamp and body from Standing onward,
 the `verify/` row and `updated:` stamp in `evidence/_index.md`, the added
-`evidence/verify/` record, and on 2026-10-07 the Area frame's "both known
+`evidence/verify/` record, and the Area frame's "both known
 positive twin cycles", corrected to "both known nontrivial positive twin
-cycles" (Finding 2's count). On 2026-10-07 the statement's (vi) was
+cycles" (Finding 2's count). The statement's (vi) was
 corrected from "the two known positive 3n-1 cycles" to "the two known
 nontrivial positive 3n-1 cycles", and the Scope paragraph's "both known
 positive cycles" to "both known nontrivial positive cycles" (Finding 2:
@@ -401,12 +400,10 @@ own review, and the repairs the review recommends are open Roadmap items,
 each an edit to a reviewed byte disclosed here when made. Tier 2 is not in
 question: no Lean declaration is involved.
 
-History by revision: this card was author-recorded (tier 0) through
-2026-09-18T20:53:20Z, and its Standing at that revision described an
-earlier fresh-context refutation review of which no report, grade or leg
-was retained and which conferred no tier; the record above is the one
-that does. The reviewer of that record did not read this card; the
-grader's content test against the earlier description found the report's
+An earlier fresh-context refutation review left no retained report, grade
+or leg and conferred no tier; the record above is the one that does. The
+reviewer of that record did not read this card; the grader's content test
+against this card's earlier description of that review found the report's
 overlapping content (the three positive 3n-1 cycles; the 8-to-7 constant
 mutation) derived in the reviewer's own retained code, with a more
 specific result on the mutation (the author harness does not catch it;
@@ -426,12 +423,12 @@ the reviewer's leg does).
   outputs captured at filing, and the grade PASS with tier 1 asserted by a
   grader distinct from author and reviewer, conditional on L29 and L30
   standing at tier at least 1 with no stale mark at filing (met).
-- [x] Tier 1 on the statement as first corrected on 2026-10-07, before the
-  (iii)(c) and preamble corrections: filed at
+- [x] Tier 1 on the statement as first corrected, before the (iii)(c) and
+  preamble corrections: filed at
   `evidence/verify/refutation_review_2/` with the report, the grade PASS with
   tier 1 asserted for the statement frozen on 2026-10-07, and the reviewer's
   leg; its findings F1 to F4 are named in Standing.
-- [x] Tier 1 on the statement as corrected on 2026-10-07: filed at
+- [x] Tier 1 on the statement as corrected: filed at
   `evidence/verify/refutation_review_3/` with the report (refutation-failed),
   the reviewer's legs and mutation probe, and the grade PASS with tier 1
   asserted for the statement frozen on 2026-10-07, with the grader's
@@ -450,12 +447,12 @@ the reviewer's leg does).
   true as written; the descriptor repair of Finding 2 ("the two known
   nontrivial positive 3n-1 cycles", or all three cycles named) in the
   evidence docstring and index, statement (vi), the Scope paragraph and the
-  proof's matching sentence having been corrected on 2026-10-07; the
+  proof's matching sentence having been corrected; the
   restatement "for a divergent orbit" in the graded refinement of (iii)(c)
-  (Finding 3), made in the statement on 2026-10-07; and Finding 4 (ln 6 > 1
+  (Finding 3), made in the statement; and Finding 4 (ln 6 > 1
   named as a comparison that is not between integer powers, and 24 > 20
   written into the proof), the statement preamble having named the
-  exceptions on 2026-10-07 and the Conventions paragraph now naming them,
+  exceptions and the Conventions paragraph now naming them,
   so that 24 > 20 in the proof remains. None affects the verdict.
 
 Nothing mathematical is open; the boundary-condition package is

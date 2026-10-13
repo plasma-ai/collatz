@@ -213,7 +213,7 @@ potential, the certificate, the window data and the s1 schedule, and
 no step uses its asserted results); L195 stands proved at tier 0 in
 the live ledger.
 
-On 2026-10-07 the statement was corrected as the review names: the
+The statement was corrected as the review names: the
 CONSEQUENCE says the class alone decides its one member past the
 boundary, in place of "(sporadic, not class-forced)"; the COROLLARY's
 zero budget is restricted to every-class families (modulus at most
@@ -253,14 +253,15 @@ confirmed by an independent fresh-context adversarial verification
 corollary-as-fenced, and census all verified, the anchor
 counterexample machine-confirmed, and an independent re-check passed on
 the restated form. The cross-row note of that verification calls this
-row otherwise self-contained. The statement field was reworded on
-2026-09-17: the realization hypothesis that the horizon corollary says
+row otherwise self-contained. The statement field was reworded after
+the acceptance of 2026-07-27: the realization hypothesis that the
+horizon corollary says
 fails is named by its source, L167's recession reduction (P7 of its
 proof), in place of the bare identifier that the graded report's
 finding F2 found undefined; the rest of the field is unchanged in
 words. Under the frozen-statement rule (`docs/verification.md`,
 Grading and claim standing) the reworded statement was a new frozen
-subject, author-recorded at tier 0, until a blind fresh-context
+subject; a blind fresh-context
 comparison of the reviewed statement (preserved under
 `evidence/assets/frozen_subject/`) with the reworded one, made on
 2026-10-02 and charged to find any difference in meaning, found the
@@ -269,15 +270,9 @@ denote the same lemma, L167's P7, whose text is unchanged) and a
 grader distinct from the comparer graded the comparison PASS the same
 day; the record is filed at
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/statement_comparison/_index|evidence/verify/statement_comparison]],
-and with it the acceptance of 2026-07-27 warranted the statement as it
-stood from 2026-09-17 until 2026-10-07, and the card was at tier 1
-from 2026-10-02 until the refutation of 2026-10-07. Earlier on
-2026-10-07 the Significance was corrected to stop describing
-L543(d)/(e) as the input to L566's DEEP branch and L567's witness (i),
-which belong to those claims' superseded statements, and the Area
-frame was repointed to the door-2 stratum index, which frames this
-row; those two corrections left the statement field unchanged. Also
-earlier on 2026-10-07 the statement's FENCE heuristic was corrected
+and with it the acceptance of 2026-07-27 warranted the reworded
+statement. Before the review of 2026-10-07 the statement's FENCE
+heuristic was corrected
 from "the 2^(n-1-d) heuristic" to "about 2^(n-2-d) members of exact
 depth d (2^(n-1-d) of depth >= d)": the histogram's leads 65359,
 33018, 16395 are exact-depth counts (`evidence/main.py` check 5), near
@@ -296,14 +291,14 @@ every pinned census number by a structurally disjoint word-side DFS
 explicit inverse construction, re-ran the frozen author evidence from
 committed bytes, and filed a clean dependency check — the only
 consumed premise, L167, stood at tier 1 at verdict filing (L167 reads
-tier 0 in the live ledger since it was lowered on 2026-09-17); the
+tier 0 in the live ledger); the
 SETTING import is definitional with the definition displayed inline.
 The commissioner's verdict is refutation-failed / contract met. The
 adopted keeper legs and the graded report live at
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/_index|evidence/verify]].
 The acceptance is read at its filing and covers the statement as frozen
 there; the graded statement comparison of 2026-10-02 (see Standing)
-carried it to the field as reworded on 2026-09-17. Inspected
+carried it to the field as reworded. Inspected
 against the refutation's witness: the refuted sentences
 ("ZERO depth budget: no residue-class family realizes ...", "existence
 at unbounded scale is OPEN" and "open both ways") stand verbatim in the
@@ -326,17 +321,14 @@ It warrants no tier for any version of the statement.
   k + d <= n - 1 with its sharp boundary (the anchor class holds
   exactly one member per scale), the every-class zero-budget horizon
   corollary, the single-class family {K_n} with depth growing with
-  the scale, and the deep-ender theorem (the corrected statement of
-  2026-10-07, tier 0).
+  the scale, and the deep-ender theorem (the corrected statement, tier
+  0).
 - [x] Evidence green: exhaustive bijection and boundary sweeps, the
   anchor-class boundary case with its unbounded-excess variant, the
   sporadic census at n in {16, 18, 20}; full 0.8 s.
 - [x] Survived the batch independent fresh-context adversarial
   verification (the boundary restatement is a recorded correction it
-  confirmed); it was the warrant for the card's tier 1, carried over
-  the rewording of the statement field on 2026-09-17 by the graded
-  statement comparison of 2026-10-02, until the refutation of
-  2026-10-07.
+  confirmed).
 - [ ]
   [[research/wall/wallb/d2_d3/depth_budget_law_l199/doors/sporadic_deep_enders/_index|sporadic_deep_enders]]
   — deep-ending horizon windows exist at every depth (DEEP-ENDERS);
@@ -345,15 +337,14 @@ It warrants no tier for any version of the statement.
   c = 1.
 - [x] A blind fresh-context comparison of the reviewed statement
   (`evidence/assets/frozen_subject/_index.md.txt`) with the
-  statement field as reworded on 2026-09-17, graded PASS by a grader
-  distinct from the comparer on 2026-10-02, restored tier 1 until
-  2026-10-07.
+  statement field as reworded, graded PASS by a grader distinct from
+  the comparer on 2026-10-02.
 - [x] Tier-1 refutation review of the statement as frozen on
   2026-10-07: refuted-as-stated, grade PASS, no tier; the statement
-  was corrected the same day (record at
+  was corrected (record at
   `evidence/verify/refutation_review/`).
-- [ ] A blind fresh-context review of the corrected statement of
-  2026-10-07; until it passes the card stays at tier 0.
+- [ ] A blind fresh-context review of the corrected statement; until
+  it passes the card stays at tier 0.
 - [ ] Open findings 4 (the undefined "increment vector" in the Scope
   sentence) and 5 (the overclaiming labels of checks 2 and 4 in
   `evidence/main.py`) of the 2026-10-07 review.

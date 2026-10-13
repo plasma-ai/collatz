@@ -165,9 +165,7 @@ ladder itself lives behind
 [[research/g2_divergence/c2/congruence_counting_class_l15/doors/raise_the_certified_ladder/_index|the
 raise-the-certified-ladder door]]: push k and the search caps, chase the sup
 question sup_k gamma*_k = 1. No record of that review (revision, scope, verdict,
-grade) is retained under `evidence/verify/`, so it confers no tier. On
-2026-10-07 the proof's Krasikov-Lagarias comparison was corrected (their
-x^0.84 is Theorem 6.1 at k = 11, not at level 3^9).
+grade) is retained under `evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 

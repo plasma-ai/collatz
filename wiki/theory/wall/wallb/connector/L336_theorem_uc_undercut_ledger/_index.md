@@ -229,26 +229,26 @@ batteries live on convergent-prefix terrain; divergent tails are
 unscannable, and the theorems carry no fence — they are proved. No
 kill on divergence is claimed anywhere on the anchored lane.
 
-**The bridge repair.** The y/x BRIDGE clause originally read
-"Always Phi < Phi_y, and 0 < Lambda - log2 Phi < 3 for x >= 13" —
+**The bridge's pd restriction.** The y/x BRIDGE clause unrestricted,
+"Always Phi < Phi_y, and 0 < Lambda - log2 Phi < 3 for x >= 13", is
 refuted as worded by adversarial verification. The unrestricted
 clause is false at EVERY non-pd point x >= 13, both parities, and
 not marginally: non-pd means the integer gap D3 >= 3v + 1, which
 with UCc4 forces 4 Phi_y < Phi — reversed by more than two bits
 (first counterexample x = 14, first odd x = 27; the failing side is
 exactly the lower bound — the upper bound Phi_y < 8 Phi never fails
-in range). The statement now carries the pd-restricted form, which
+in range). The statement carries the pd-restricted form, which
 is exactly what the proof uses: every bridge application is at a pd
 point (UC-2 at the anchors, UC-3 at the deep anchor, UC-4 at p' and
-at k*, pd by L332's AW(iii)), so UC-0/2/3/4/5 stand unchanged on
-the repaired bridge. The verifier's two attack legs — adopted
-runnable under evidence/verify/ — confirm the repaired form
+at k*, pd by L332's AW(iii)), so UC-0/2/3/4/5 stand on
+the restricted bridge. The verifier's two attack legs — adopted
+runnable under evidence/verify/ — confirm the restricted form
 at every point of [13, 2e5] with D3 = 3v, both parities, with the
 x >= 13 fence exactly placed (at pd x = 11 the upper bound fails as
 integers, 12^24 >= 8 * 11^24; at x = 13 the clause holds), and the
 evidence carries a clause-shaped bridge leg testing the same
-dichotomy. The repaired statement has no adversarial verdict of its
-own: the claim stays tier 0, and a future verification batch owns
+dichotomy. The restricted statement has no adversarial verdict of its
+own: the claim is tier 0, and a future verification batch owns
 the tier.
 
 **Area frame.** [[theory/wall/_index|The wall chapter's closing act of the
@@ -263,7 +263,7 @@ is rewritten in full on
 [[theory/wall/wallb/connector/L336_theorem_uc_undercut_ledger/_proof|_proof]].
 Machine evidence verifies the certificates and exact reductions, both
 step identities exhaustively below 2^16 and on grid members to
-~2^180, the y/x BRIDGE as restated via a clause-shaped dichotomy
+~2^180, the y/x BRIDGE as stated via a clause-shaped dichotomy
 sweep on [13, 2e5] both parities (pd-restricted positive plus the
 non-pd counterexample control, with a second D3 evaluator
 cross-validated against the primary -- the even-x regression), the
@@ -278,12 +278,6 @@ continuation-eligible chains beside the cascade-kind hops), and the
 twin transport spot leg; evidence/verify/ preserves the
 adversarial legs of the bridge adjudication, runnable. Exact
 integer arithmetic; ~0.2 s --quick, ~0.5 s full; exit 0 = green.
-On 2026-10-07 the statement's UC-1(b) premium clause was corrected
-from "Delta Lambda ...: the ARRIVAL PREMIUM, net positive exactly
-at arrival depth v' >= 2" to the premium 15 v' - 24 net positive
-exactly at v' >= 2, with Delta Lambda positive at v' = 1 only at
-x = 2 (y = 3, where -9 + 24 log2(4/3) > 0), per UC-1(b) of
-[[theory/wall/wallb/connector/L336_theorem_uc_undercut_ledger/_proof|_proof]].
 
 ## Roadmap
 

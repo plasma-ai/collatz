@@ -186,12 +186,11 @@ preserved as plain files under `evidence/assets/frozen_subject/`.
 Family-uniformity of the price sheet is rescuable from per-`(q, c)` bijectivity
 alone, and the one-clause narrowing is refiled as
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]]. This row's
-statement, proof, and evidence bytes are frozen apart from the dated tier-gloss
+statement, proof, and evidence bytes are frozen apart from the tier-gloss
 correction below; the id stays refuted as
-stated, permanently, like its predecessor L249. Correction (2026-10-07): the
-statement's two glosses on L167 read "cited at tier 1", the standing recorded
-as of 2026-09-17T18:18:48Z, and now read "cited at tier 0", L167's ledger tier
-since it was lowered on 2026-09-17T20:31:07Z; the frozen copy under
+stated, permanently, like its predecessor L249. Correction: since the review,
+the statement's two glosses on L167 read "cited at tier 0", L167's ledger
+tier, in place of the reviewed "cited at tier 1"; the frozen copy under
 `evidence/assets/frozen_subject/` keeps the reviewed wording.
 
 ## Roadmap

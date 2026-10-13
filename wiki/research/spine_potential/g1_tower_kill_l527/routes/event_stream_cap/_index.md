@@ -49,9 +49,10 @@ equivalence omitted the eventual negative sign, admitting `1^∞` with seed
 `−1`. The five-row table, corrected absorption argument, IDENT/local/tail, and
 gap-one corridor impossibility were **refutation-failed** under the disjoint
 pass. The weak boundary and sign clause below are author repairs. Later bytes
-inherit neither candidate verdict and no promotion is asserted. On 2026-10-07
-the pin_deficit_ledger quotation in Increment B was matched to its text, with
-that page's non-uniformity caveat.
+inherit neither candidate verdict and no promotion is asserted. Since the
+review, the pin_deficit_ledger quotation in Increment B matches its text,
+with that page's non-uniformity caveat; it touches no examined statement,
+proof, code or input.
 
 ## The event dictionary (retained)
 

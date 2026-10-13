@@ -177,21 +177,21 @@ imported steps.  No repaired theorem is filed under this id; the successor
 row is the quantifier-honest
 [[theory/wall/wallb/d2_d3/L559_chain_ledger_repair/_index|L559]].
 
-Corrected 2026-10-07: the statement's corollary (i) calls the r <= 16
+The statement's corollary (i) calls the r <= 16
 exhibit bound unconditional and (iii) says L247 constructs
 both-ends-shallow chains at every (n0, r); the exhibits hold only for
 n0 up to the thresholds L559 records, and L247 proves its kill only
 conditionally on the open chain supply H_Fa. The Scope paragraph and
-the L247 references in the body now say so; the statement is left as
+the L247 references in the body say so; the statement is left as
 frozen. The same two overstatements stand in the proof page's
 corollary (i) and (iii), kept as retained text: the r = 16
 exhibit bound holds only for n0 <= 9673040141129092653018155 (L559
 statement, COMMITTED FINITE EXHIBITS), and (iii)'s conclusion that no
 alpha = 0 candidate survives holds only if H_Fa holds (L247 statement,
-SUPPLY HYPOTHESIS H_Fa). On 2026-10-07 L247 was added to `depends_on`
-beside L301 as a recorded premise: corollary (i)'s unbounded chains and
-(iii)'s kill direction consume its construction, which L247 supplies
-only conditionally on H_Fa; the refuted status is unchanged.
+SUPPLY HYPOTHESIS H_Fa). L247 stands in `depends_on` beside L301 as a
+recorded premise: corollary (i)'s unbounded chains and (iii)'s kill
+direction consume its construction, which L247 supplies only
+conditionally on H_Fa.
 
 **Archive reading notes.** The committed chain data is map-convention
 sensitive: under the charter map C the committed chains provably fail — a

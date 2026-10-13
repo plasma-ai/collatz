@@ -52,7 +52,7 @@ structure from divisibility at one point — known results need
 divisibility at many points — and reduction mod f blows coefficients
 up, so no size collapse is available; Mason-Stothers reaches only the
 syntactic (polynomial-identity) branch. The frame is filed because it
-is clean, previously unstated in-tree, and the natural home for any
+is clean and the natural home for any
 future "polynomial abc at a point" progress: a theorem of that shape
 would consume this entry directly.
 

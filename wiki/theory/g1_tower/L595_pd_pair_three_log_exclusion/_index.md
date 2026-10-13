@@ -153,14 +153,7 @@ gate — the `u ≠ 1` face rides the L591 import at rung Conditional and no
 booking is asserted here; of the consumed L577/L578/L579 rows L577 and
 L579 read tier 1 in the ledger (L579 on the retained review of its
 card), while L578 reads tier 0 for want of a retained record of its own.
-The statement records its rung honestly; nothing here promotes. On
-2026-10-07 the statement's single-crossing reason in (4) was corrected
-from "the crossing past δ ≈ C_M where the slope has fallen under
-1/(ln C_M · ln 2)" (at δ ≈ C_M the right side's slope is about
-1/ln 2 > 19/30) to "the right side is concave in δ' and the left linear,
-so their difference is convex … crosses zero once" (the right side
-displayed in (4) is a sum of logarithms of increasing affine functions);
-the conclusion, one crossing, is unchanged.
+The statement records its rung honestly; nothing here promotes.
 
 ## Priority: UNCHECKED, and blocking
 

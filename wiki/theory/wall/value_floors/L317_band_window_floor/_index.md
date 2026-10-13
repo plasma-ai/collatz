@@ -137,12 +137,7 @@ twin diagonal violation at B = 1..4, r = B + 1..12, the B = 1
 sharpness walk, and the attainment-dodge arithmetic, all in exact
 integers. The population counts of (v) are taken over r >= B + 1,
 the floor's range, as the evidence enumerates them: at B = 1 the
-in-band r = 1 chain 1 -> 1 lies outside that range. On 2026-10-07 the
-statement's population clause (v) was corrected from "(over all r)" to
-"(over all r >= B + 1)", the range `evidence/main.py` part B enumerates
-(at B = 1 the in-band r = 1 chain would make the count 2), and its
-sharpness clause (iii) from "E = 4 <= 2 * 3^2" to "2^E = 16 <= 2 * 3^2",
-the band condition 2^E <= 2^B 3^r as the proof page writes it.
+in-band r = 1 chain 1 -> 1 lies outside that range.
 
 ## Roadmap
 

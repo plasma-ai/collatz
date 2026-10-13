@@ -96,11 +96,7 @@ dated 2026-08-05), which found it contradicted by its own rider, with no
 conductor map or global inventory behind it. L567 is re-scoped in place to the
 depth-mantissa identity, the conductor/subgroup obstruction and a conditional
 transfer, author-recorded at tier 0; it does not carry L418's identification,
-and no standing transfers from the quoted inputs. The statement
-text was reworded to remove predecessor identifiers and stale standing
-glosses, and on 2026-10-13 to drop two funding phrases; its mathematical
-content is unchanged, and there is no verification record to update
-because the claim has had no independent verification.
+and no standing transfers from the quoted inputs.
 
 **Artifact record.** The original statement and argument below are retained as
 the artifact of record. Their old standing and roadmap language is historical,

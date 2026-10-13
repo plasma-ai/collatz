@@ -217,8 +217,8 @@ from the author is shown.  A tier-1 promotion therefore needs a retained
 review record as well as the dependency gate.  Since
 2026-07-27 the statement field is unchanged; the proof's opening paragraph
 and section 8 were rewritten to disclose L341(vi)'s quoted entrance slope as
-an import beside L341(iv) (the reviewed text named only L341(iv)), and on
-2026-10-07 section 5's last sentence was corrected to name the cheapness
+an import beside L341(iv) (the reviewed text named only L341(iv)), and
+section 5's last sentence was corrected to name the cheapness
 threshold \(17095(j-1)/10000\) instead of equation (11); the reviewed pages
 are preserved under `evidence/assets/frozen_subject/`.
 

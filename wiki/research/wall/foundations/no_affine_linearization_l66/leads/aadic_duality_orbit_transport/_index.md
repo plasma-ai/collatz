@@ -246,8 +246,8 @@ instead through (w, I_c, c), where I_c is L586's FULL realized
 tail-class inventory, including aperiodic classes; it is still
 component-partition-determined. A finite inventory of primitive cycle words
 would not suffice for this global sentence. The index contributes no new component
-coordinate and cannot be the sign-consuming step. This names the formerly
-unnamed interface condition with its locality quantifier made explicit; it
+coordinate and cannot be the sign-consuming step. This names the
+interface condition with its locality quantifier made explicit; it
 does not cover a class genuinely computed outside, and not determined by,
 the recorded interface. Such a non-factoring construction remains the live
 wake shape, with the five-clause condition below unchanged. If L586 is

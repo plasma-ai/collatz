@@ -178,12 +178,10 @@ a finite family of exact integer or rational comparisons, executed
 in full by the evidence in both modes. Machine evidence green in
 quick and full modes. Author-recorded (tier 0): that proof and the
 machine evidence under `evidence/` are the warrant on this page; the
-premise L115 reads tier 0 in the live ledger from 2026-10-07 (its
-statement was corrected that day and the review of the corrected
-statement asserted no tier, a side clause of its part (ii) refuted as
-stated with every theorem standing; it read tier 1 on the review filed
-under its `evidence/verify/refutation_review_3/`), and L494 is consumed
-at the standing on its own card. L115's statement was repaired on 2026-09-18
+premise L115 reads tier 0 in the live ledger (the review of its
+corrected statement asserted no tier, a side clause of its part (ii)
+refuted as stated with every theorem standing), and L494 is consumed
+at the standing on its own card. L115's statement was repaired
 (the repaired statement is the subject of L115's second review, as of
 2026-09-18T02:48:12Z) -- clause (ii)'s upper implication,
 refuted-as-stated over num/den > 2 by the review recorded under
@@ -207,16 +205,14 @@ extensions (interpolating rungs E = 11..15 on both flagships and a
 two precision notes (bracket data carried on the statement surface;
 the quick-mode smoke rung) are folded in. The review's checker
 `l435.py` is preserved verbatim, with the engine `l434.py` it
-imports (its checks unedited; one comment banner reworded on
-2026-09-17), under
+imports (its checks unedited; one comment banner reworded), under
 [[theory/models_computation/L495_truncated_spectral_ladder/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg covering clauses (i)-(v) and the two extensions,
 with the disclosed defect in its mutation phase; the placement-row
 re-check of clause (vi) is described here only. The leg carries no
 report, grade or subject revision, so it confers no tier: no
 verification record of an independent review of this claim is
-retained in this repository. As of 2026-09-18T00:26:09Z the card read
-tier 1 on that description alone. No Lean declaration exists for this
+retained in this repository. No Lean declaration exists for this
 claim in this tree.
 
 ## Roadmap

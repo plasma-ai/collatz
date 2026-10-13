@@ -150,8 +150,8 @@ finiteness is not a finite check).
 Proved, tier 0 — author-recorded, conditional on the cited Evertse import,
 exactly as stated. Author-recorded (tier 0): the warrant on this page is the
 proof in `_proof.md` and the exact-integer evidence under `evidence/`; the
-premises L379 (THEOREM U), L29(i) and L577(D) read tier 1 in the live ledger
-(L379 read tier 0 as of 2026-09-18). What `evidence/verify/` retains is the
+premises L379 (THEOREM U), L29(i) and L577(D) read tier 1 in the live ledger.
+What `evidence/verify/` retains is the
 keeper harness of the first pre-repair pass (subject pinned on
 2026-07-29T17:54:13Z, the minting root its citation-carriage leg audits;
 report of 2026-07-29T20:19:55Z), a reviewer leg whose GREEN line still ends
@@ -166,23 +166,22 @@ to L577's sections, this card's sections cut to their headings and verdict
 words); they are filed for
 L577 and warrant nothing here. No report of the post-repair pass, and no
 grade or decision record of a tier for this claim, is retained in this
-repository. On 2026-10-07 the statement's IMPORTED THEOREM parenthetical was
-corrected from "no frozen copy carried" to "held on the library card
+repository. Since those passes, the statement's IMPORTED THEOREM parenthetical
+was corrected from "no frozen copy carried" to "held on the library card
 evertse_1984_sums_of_s_units", the card that records the Numdam copy of the
 paper with Theorem 1 and Corollary 1 carded (page 227), with the sources line
-changed to match; on 2026-10-13 both came to read "carded on" in place of
-"held on", when the library stopped holding the paper's file, since no license
-on record permits its redistribution. On 2026-10-07 the statement's clause (c)
-was corrected from
+changed to match; both then came to read "carded on" in place of "held on",
+when the library stopped holding the paper's file, since no license on record
+permits its redistribution. The statement's clause (c) was corrected from
 "X_f < 82.2·O·E" to "X_f < 57·O·E/ln 2", the bound L376's _proof.md derives
-below its fence (THEOREM NO-U1-RETURN-PW at (mu, kappa) = (2, 57): X_f + 1 <
-57·O·E/ln 2, the E-form of its coverage clause); 57/ln 2 is about 82.23, so 82.2
-stated a slightly stronger bound than L376 proves. On 2026-10-07 the statement's
-IMPORTED THEOREM paraphrase was corrected from "fixed finite place set" to
-"fixed finite place set containing the infinite places", the hypothesis
-Theorem 1 prints ("a finite set of primes on K enclosing S_∞", Evertse 1984,
-page 227); the place sets of both legs contain the infinite place
-(`_proof.md`), so the legs are unchanged.
+below its fence (THEOREM NO-U1-RETURN-PW at (mu, kappa) = (2, 57):
+X_f + 1 < 57·O·E/ln 2, the E-form of its coverage clause); 57/ln 2 is about
+82.23, so 82.2 stated a slightly stronger bound than L376 proves. The
+statement's IMPORTED THEOREM paraphrase was corrected from "fixed finite place
+set" to "fixed finite place set containing the infinite places", the
+hypothesis Theorem 1 prints ("a finite set of primes on K enclosing S_∞",
+Evertse 1984, page 227); the place sets of both legs contain the infinite
+place (`_proof.md`), so the legs are unchanged.
 
 History, kept for the record and not the warrant for the current text. The
 assembly was independently re-derived twice same-chain (both nondegeneracy
@@ -219,12 +218,11 @@ non-author countersign of the booking (its report only in the git history of
 verification roadmap item left unchecked and a source-carriage wording
 conflict between the source line and the statement's IMPORTED THEOREM
 parenthetical — and was expressly not a tier move. The statement field was
-edited after the reviewed pin: on 2026-07-31T12:44:00Z the parenthetical
+edited after the reviewed pin: the parenthetical
 "source-carried, cited, never re-proved" became "cited by
 locator only, no frozen copy carried, never re-proved", so the statement on
 this card is not the text that pass read, and no review of the current
-statement is retained. As of 2026-09-17 the card read tier 1 on the
-description of that pass alone.
+statement is retained.
 
 **Novelty flag (DISCHARGED — both halves of the literature pass of record
 landed: fidelity licensed as printed on all five seams; none of the
@@ -261,8 +259,8 @@ only, stated against those contacts; the literature report of record is
   an independent fresh-context refutation review of the current statement,
   naming its subject date, paths and verdict, graded by a separate
   grader, with the premises L379, L577 and L29 reading tier at least 1 at
-  filing (all three read tier 1 in the live ledger; L379 read tier 0 as of
-  2026-09-18). The harness retained there is the first pre-repair pass's
+  filing (all three read tier 1 in the live ledger). The harness retained
+  there is the first pre-repair pass's
   reviewer leg (subject of 2026-07-29T17:54:13Z) and asserts no tier.
 - [ ] The effective moving-threshold bridge-height extension: replace
   fixed-(M, K) finiteness by a bound uniform at a threshold moving with

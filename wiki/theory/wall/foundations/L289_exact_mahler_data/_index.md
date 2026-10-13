@@ -166,7 +166,7 @@ by a separately spawned fresh-context grader (Claude Opus 5.5),
 distinct from author and reviewer, with no tier asserted
 (`grade.md`); the record is retained under
 [[theory/wall/foundations/L289_exact_mahler_data/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]].
-On 2026-10-07 the row fell to tier 0, because that grade warrants no
+The row stands at tier 0, because that grade warrants no
 tier for the statement frozen that day and the 2026-09-18 acceptance
 below does not carry over to a changed `statement:` field. The
 defects, each shown by an exact witness: the (3) sentence "no
@@ -182,7 +182,7 @@ also found the tail-invariance "therefore" of (3) true but unproved
 on the page (F2), the (4b) sentence true but unproved for windows
 W >= 1 (F3), and the Scope calling attainment by natural level-m
 observables load-bearing while the page proves it only for m = 1
-(F4). On 2026-10-07 the two false sentences were corrected as the
+(F4). The two false sentences were corrected as the
 grade's fourth condition names -- (3) now says that no finite set of
 coefficients determines the level, a finite head bounding it only
 from below, and (4b) now excludes the constants' window -- with the
@@ -204,8 +204,8 @@ re-derives inline, stands proved at tier 1 with no stale mark in the
 live `wiki/standing.md` at this filing (2026-10-07). L290, the
 consumer the Scope names, was reassessed under the grade's third
 condition: its statement and [[theory/wall/foundations/L290_mahler_windows_level_blind/_proof|proof]]
-use none of this page (L290 dropped L289 from its `depends_on` on
-2026-10-07), its card prose reads the (3) gloss only in its true
+use none of this page (L289 is not in its `depends_on`), its card
+prose reads the (3) gloss only in its true
 form ("no finite set of Mahler coefficients determines" the level),
 and it stands at tier 0 with no verification resting on the false reading, so
 nothing on it becomes stale. The review's findings F5 ((4d): f o h
@@ -225,7 +225,7 @@ survived an independent fresh-context refutation-charge review
 fresh-context grader (Claude Fable 5.1), distinct from author and
 reviewer; that grade was the tier-1 acceptance of the statement,
 proof and evidence as they stood on 2026-09-18, and it warrants that
-text only, not the statement as changed on 2026-10-07. The record is
+text only, not the changed statement. The record is
 retained under
 [[theory/wall/foundations/L289_exact_mahler_data/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject by date and paths, the reviewer
@@ -301,8 +301,7 @@ it. No Lean declaration exists for this claim in this tree.
 - [x] Proved: the closed forms (1)-(3) and the operator (4), by exact
   algebra from the two cited classical inputs (Mahler, Kummer)
   ([_proof.md](_proof.md)), with the level-as-tail-data and
-  window-stability arguments of the corrected (3) and (4b) added on
-  2026-10-07.
+  window-stability arguments of the corrected (3) and (4b).
 - [x] Machine evidence green in quick and full modes; slope attainment
   machine-attested for m <= 4 and load-bearing nowhere -- no proof
   consumes this page, and L290 cites only the valuation lower bound
@@ -319,14 +318,14 @@ it. No Lean declaration exists for this claim in this tree.
   together with L290, which names it in prose only) recorded on
   L290's
   [[research/wall/foundations/mahler_windows_level_blind_l290/doors/estate_verification/_index|estate_verification]]
-  door; it does not warrant the statement as changed on 2026-10-07.
+  door; it does not warrant the changed statement.
 - [x] Re-verification of the statement frozen on 2026-10-07: filed at
   `evidence/verify/refutation_review_2/` -- verdict refuted-as-stated
   (the (3) "constrains" sentence and the (4b) window sentence false),
   grade PASS with no tier asserted; the row stands at tier 0, and the
-  two sentences were corrected the same day.
-- [ ] A fresh blind review of the corrected statement of 2026-10-07;
-  surviving it, with a grade, warrants tier 1.
+  two sentences were corrected.
+- [ ] A fresh blind review of the corrected statement; surviving it,
+  with a grade, warrants tier 1.
 - [ ] Open wording findings, each an edit to a statement or evidence
   byte and so part of the next frozen subject: in (4d), "with f o h
   read on 2Z_2" (F5 of 2026-10-07, F4 of 2026-09-18); the evidence

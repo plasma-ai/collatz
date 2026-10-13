@@ -244,23 +244,16 @@ k = 9; the beta-2 kill for the nontrivial word (1,1,0) with the
 proof's explicit constants; and the convention bridge exhaustive to
 n <= 20000, ten times the evidence's horizon) that failed to refute
 the claim. One finding of that review was folded in: `depends_on`
-records consumption, not motivation -- L32 added (the statement's
-setting; the sibling pages all list it), L33 and L436 removed
+records consumption, not motivation -- it lists L32 (the statement's
+setting; the sibling pages all list it) and not L33 or L436
 (respectively never consumed, and consumed only as the design-note
-analogy the prose above still names in place); the edit has no
+analogy the prose above names in place); that reading has no
 retained ruling record and stands author-recorded with the rest of
 the card. The filed evidence carries no in-file negative controls;
 the review's four external mutants proved its teeth, and its harness
 is retained (with a three-line quick gate added on filing) under
 [[theory/g2_divergence/b2/L437_tao_grade_boundary/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg without a report or grade; it confers no tier.
-On 2026-10-07 the proof's (beta-1) preliminary was corrected from
-"multiplies the factors to 3^a/2^p <= the running product's bound" to
-"multiplies the factors to 3^a/2^p", the per-period bound unchanged;
-and on 2026-10-07 the proof's (beta-2) S* floor was corrected from
-citing L435 (e)'s count_G(N) >= (17/10) log2 N - 6 without its range
-to citing it for N >= 4 with N <= 3 trivial (negative right side),
-so the statement's (17/10) log2 N - 9 floor holds for all N >= 1.
 
 ## Roadmap
 

@@ -202,7 +202,6 @@ All three scripts exit nonzero on a failed integrity assertion;
    theorems — Väänänen–Wallisser (1991), Theorem 1 at \(D=1\), and the
    Väänänen–Wallisser (1989) SATZ at \(\ell=1\) (see `literature.md`
    and the lead's proof-route section) — so no novelty attaches to it.
-   (Corrected 2026-10-07 from "novelty is unresolved".)
 3. The theorem covers eventual AP run schedules only. There is no transfer
    from arbitrary DIV\(*\)-and-H1 words to this family.
 

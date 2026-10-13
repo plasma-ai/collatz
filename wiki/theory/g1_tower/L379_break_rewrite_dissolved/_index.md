@@ -221,10 +221,10 @@ certified). THEOREM U, A-dagger, S-dagger, K-dagger with its census,
 L-dagger and R-dagger consume nothing beyond elementary arithmetic.
 The reviewed text is the current text of the statement field, of
 [_proof.md](_proof.md), of [break_ledger.md](break_ledger.md) and of
-the evidence, except for one citation repair: since 2026-09-18 this
+the evidence, except for one citation repair: since the review this
 folder has changed only in this card's tier line and body, the
 `verify/` index row in `evidence/_index.md`, the added
-`evidence/verify/` record, and, on 2026-10-07, the proof's section 0
+`evidence/verify/` record, and the proof's section 0
 consumed-inequality item, which now also cites LEMMA PW in L376's
 `_proof.md` section 1 for the fenced measure (the regrade's fifth
 condition; no mathematics changed).

@@ -82,19 +82,18 @@ finite scan in `evidence/main.py` includes witnesses for which deleting
 the exponent's \(+1\) makes the pin false, but it does not verify the
 general dip or twin-sign lemma.
 
-**Standing and provenance.** Open: on 2026-10-07 the row was set to
-open, because the tree holds the statement and no proof of it. The
-statement is quoted from the door page that records the weld at
-author-recorded standing; the door gives one-line descriptions of D1--D5
-and not their formulas, so no clause of the package can be reconstructed
+**Standing and provenance.** Open, because the tree holds the statement
+and no proof of it. The statement is quoted from the door page that
+records the weld at author-recorded standing; the door gives one-line
+descriptions of D1--D5 and not their formulas, so no clause of the
+package can be reconstructed
 or proved here, and no independent adversarial pass has touched it.
 `evidence/main.py` checks a finite shadow of L341(i)'s pin
 \(2^{E+1}>3^g\) through level 17, which corroborates the pin's exponent
 and proves nothing of this row. L393(d) is a reduction conditional on
 this row; L565's re-scoped statement consumes none of the band filings.
-On 2026-10-07 the L325 entry was removed from `depends_on`: the weld's
-dependency cone is L330 + L341 + L343, and L325 named the package's
-lineage, not a premise the weld consumes.
+The weld's dependency cone is L330 + L341 + L343; L325 names the
+package's lineage, not a premise the weld consumes.
 
 **How to verify.** Read the statement clause by clause against
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/chain_pin_entrance_band/_index|the door page that records the weld]],

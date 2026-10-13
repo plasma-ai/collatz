@@ -111,14 +111,7 @@ report, grade or verification record of that review is retained in this
 repository, so it warrants no tier, and the claim stands as author-recorded
 until a record is filed under `evidence/verify/`. Depends on no other
 claim. No Lean declaration for this claim exists in this tree, and no
-tier is asserted on kernel grounds. On 2026-10-07 the statement's clause
-(v) was corrected from an unscoped "the landing classes partition the
-positive odd integers exactly; over negative odds the exceptions are
-exactly -1 and its preimages" to the partition when a > 0 and a + b > 0
-(as for (3,1)) and the negative-side exception set for (3,1), the scope
-that the coverage step of [_proof.md](_proof.md) (v) and its Remark 2
-support (at (3,-5), n = 1 lands on -1); the clause is weaker for general
-odd a, b.
+tier is asserted on kernel grounds.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the certificate stratum's shared frame: the
