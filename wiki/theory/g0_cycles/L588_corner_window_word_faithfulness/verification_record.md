@@ -59,7 +59,7 @@ recovered from the tree as it stood on 2026-09-05 with
 the path and vocabulary repairs its page lists; its checks and frozen
 subject are unchanged, and the four sentences of the earlier batch's
 license that its page-coupled audits test are retained verbatim beside
-it. Rerun from this repository, it exits 0 with terminal
+it. Rerun from this repository on 2026-09-17 it exits 0 with terminal
 line
 `REGRADE_RESULT PASS (verdict witnesses reproduced: refuted-as-stated)`,
 every planted control observed. This record carries the verdict and

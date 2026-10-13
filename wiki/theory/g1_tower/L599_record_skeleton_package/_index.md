@@ -169,7 +169,7 @@ make); L577 reads tier 1 in the live ledger, and L579 has since
 returned to tier 1 on the record filed under its
 `evidence/verify/refutation_review/`, while L578 reads
 tier 0 (author-recorded, for want of a retained record of its own;
-it read tier 1), so part (c) still inherits
+as of 2026-09-18 it read tier 1), so part (c) still inherits
 provisional standing from it. The plus-lane package (a)–(h) itself —
 the `Q = 0` fence, the seed-27 tie, the all-anchor predecessor
 convention, and the exact score/bank algebra included — survived the
@@ -210,7 +210,7 @@ chain with zero gaps; nothing here promotes.
   `evidence/verify/refutation_review/`, so part (d) no longer
   inherits provisional standing from it either, while L578 reads tier 0
   (no report or grade of that pass is retained under its
-  `evidence/verify/`; it read tier 1), so part (c)
+  `evidence/verify/`; as of 2026-09-18 it read tier 1), so part (c)
   inherits provisional standing from it until its record is retained.
 
 **Next:**

@@ -38,15 +38,16 @@ all 16,382 words of length ≤ 13 at every position, 4,132 integer seeds to
 300 bits with both N_0 off-by-ones refuted on every seed, 8,191 prefixes'
 tracked continuations, six-way mutation controls all caught).**
 
-Two passages are later than the verification recorded under
-`evidence/verify/`, which read the page before them, and that
-verification examined neither: the saturation-demand paragraph's account
-of the pair-rigidity route's author proof (tier 0) of the supply for the
-(6/5, 3/10, 3/20) family at every d₀ ≥ 24, with its explicit
-inequalities; and the design-fence sentence on the forecast automaton,
-which asserts rather than establishes the finite-state restriction,
-together with the source-scope paragraph saying that Anashin's Theorem
-4.2 alone does not establish it.
+Two paragraphs changed after the verification recorded under
+`evidence/verify/`, which read the page as it stood on 2026-08-01. On
+2026-09-07 the saturation-demand paragraph gained the pair-rigidity
+route's author proof (tier 0) of the supply for the (6/5, 3/10, 3/20)
+family at every d₀ ≥ 24, with its explicit inequalities, where the
+earlier text named the demand as the one open input. On 2026-09-11 the
+design-fence sentence on the forecast automaton was changed from
+established to asserted, and a source-scope paragraph was added saying
+that Anashin's Theorem 4.2 alone does not establish the finite-state
+restriction. Neither change was examined by that verification.
 
 ## The dictionary (candidate lemma)
 
@@ -303,7 +304,7 @@ fresh-context passes plus an attached audit whose record is not
 retained in the repository — a rung confirmation, never a tier); that
 chain did not catch the nested-subcase defect recorded above, so it
 does **not** transfer. The isolated fresh-context pass retained under
-`evidence/verify/`, which read the package as it stood,
+`evidence/verify/`, which read the package as it stood on 2026-08-01,
 filed refuted-as-stated on four evidence and scope surfaces (the nested
 subcase among them) and re-derived the surviving identities; it moved no
 tier. The repaired clause and the repaired evidence

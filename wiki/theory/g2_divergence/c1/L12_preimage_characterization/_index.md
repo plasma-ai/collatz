@@ -94,7 +94,8 @@ branching biconditional, and the odd-preimage residue facts as
 companion declarations); no such declaration exists in this tree yet,
 so the `lean:` field stays empty until it lands, and no tier is
 asserted on its account. The whole statement survived an independent
-fresh-context refutation-charge review(reviewer: fresh-context session, Claude Fable 5.1; verdict
+fresh-context refutation-charge review as of 2026-09-18
+(reviewer: fresh-context session, Claude Fable 5.1; verdict
 **refutation-failed**), graded **PASS** by a separately spawned
 fresh-context grader (Claude Fable 5.1), distinct from author and
 reviewer; the record is retained under

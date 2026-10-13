@@ -195,11 +195,12 @@ per-residue-affine impossibility
 superseded: L139's Corollary S gives the unconditional kill, and
 [[theory/models_computation/L140_nonaffine_boundary_empty/_index|L140]] decides the
 shapes through it. No Lean declaration exists for this claim in this tree.
-The proof's margin/Q corollary step argues well-foundedness of the
-Q_{>=0}-valued certificate's image for every phi, not only for phi with a
-common denominator: phi(n) <= L forces the T-orbit of n to reach 1 within
-floor(L) steps, so finitely many image values lie below any bound
-([_proof.md](_proof.md), The margin/Q corollary).
+On 2026-10-07 the proof's margin/Q corollary step was corrected from
+well-foundedness of the Q_{>=0}-valued certificate's image argued only for
+phi with a common denominator to every phi: phi(n) <= L forces the T-orbit
+of n to reach 1 within floor(L) steps, so finitely many image values lie
+below any bound ([_proof.md](_proof.md), The margin/Q corollary); the
+statement stands as written.
 
 ## Roadmap
 

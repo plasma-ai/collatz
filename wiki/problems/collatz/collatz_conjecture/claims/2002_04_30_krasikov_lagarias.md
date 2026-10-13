@@ -65,9 +65,9 @@ predecessor-density claim page, an unrefereed preprint]].
 **Depends on.** Nothing in this wiki; the result is the paper's own theorem.
 
 **Dating.** The page is dated by the first posting, arXiv:math/0205002v1,
-submitted 2002-04-30 (the arXiv API record, and the date
+submitted 2002-04-30 (the arXiv API record, read 2026-10-07, and the date
 on the preprint's title page); the refereed publication is Acta Arith. 109
-(2003), no. 3, 237–258, whose Crossref record gives only
+(2003), no. 3, 237–258, whose Crossref record, read 2026-10-07, gives only
 the year 2003.
 
 **Acceptance.** Refereed: Acta Arith. 109 (2003), no. 3, 237–258. The copy
@@ -81,7 +81,7 @@ pp. 16 and 1) and for Table 2's k = 11 data (pp. 16–17); Theorem 2.2's
 statement and the program text (pp. 3–5) are read clause by clause but
 carry the preprint's conflicting indices, which the result page records
 rather than resolves; a retained scoped source-fidelity review records a
-pass for Theorem 2.2 and Table 2. No proof is verified, the
+pass as of 2026-09-11 for Theorem 2.2 and Table 2. No proof is verified, the
 feasibility of the k = 11 solution is not checked, and the journal edition
 is not compared. This page claims Theorem 6.1 as printed in the preprint
 and nothing about the proof, the numerical certificate or the published

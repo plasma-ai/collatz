@@ -136,7 +136,7 @@ different grades, and neither subsumes the other:
 **The literature interface (primary-source anchors).** All citations are to the
 map T and the counting objects pi_a, pi*_a as defined in the statement; the
 source is the [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|Krasikov-Lagarias
-preprint, arXiv:math/0205002v1,]] (journal publication:
+preprint, arXiv:math/0205002v1, dated April 30, 2002]] (journal publication:
 Acta Arith. 109 (2003), 237-258). Locations below refer to that preprint;
 the journal edition has not been compared. Theorem 6.1 and the specified
 Table 2 data are claims checked, not proof or feasibility verified. The

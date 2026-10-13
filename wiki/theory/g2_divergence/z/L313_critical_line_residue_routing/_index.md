@@ -253,7 +253,7 @@ of this page. The review's harness is retained verbatim as
 evidence, a reviewer leg without a report or grade, so it confers no tier. A
 graded report alone could not put a tier-1 acceptance in force while a
 load-bearing wall supplier stands at tier 0: of the statement's plain-text
-pins, L261 (which read tier 2 until it was lowered), L260
+pins, L261 (which read tier 2 until it was lowered on 2026-09-18), L260
 (realizer rigidity, the aperiodicity step), L265 (the anchored kill and collar),
 L304 (the anchor) and L295 (the M = 2 corridor cell) all stand at tier 0 in the
 live ledger, and a grader decides under the dependency check which of these

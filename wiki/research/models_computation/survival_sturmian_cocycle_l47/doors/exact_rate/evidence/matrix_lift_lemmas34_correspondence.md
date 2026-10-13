@@ -17,7 +17,7 @@ updated: 2026-09-17T15:18:18Z
 ***
 
 This exploratory construction targets the Construction and Lemmas 3–4 of
-[the matrix-lift argument](../mather_language_lift.md).
+[the matrix-lift argument](../mather_language_lift.md) as of 2026-09-15.
 It is outside the accepted Lean import closure and confers no verification tier.
 
 ## Result and standing

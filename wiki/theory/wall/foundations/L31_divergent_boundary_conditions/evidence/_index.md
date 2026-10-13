@@ -62,9 +62,9 @@ clauses over divergent orbits have no computational instances — no
 divergent orbit is available, conjecturally none exists; the checks
 pin every finite and pointwise ingredient the proofs stand on.
 
-This page's cycle descriptor was corrected from "the two known positive
-3n-1 cycles" to "the two known nontrivial positive 3n-1 cycles" (three
-positive 3n-1 cycles are known, through 1, 5 and 17;
+On 2026-10-07 this page's cycle descriptor was corrected from "the two
+known positive 3n-1 cycles" to "the two known nontrivial positive 3n-1
+cycles" (three positive 3n-1 cycles are known, through 1, 5 and 17;
 Finding 2 of `verify/refutation_review/`), and "at every C-step" was
 qualified to the steps before arrival at 1 (Finding 1 of the same
 record); the docstring of `main.py` still carries the uncorrected

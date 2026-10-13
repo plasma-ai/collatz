@@ -203,7 +203,8 @@ tier 2 is not in question.
 **Earlier record.** The record
 [[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]
 warranted the statement as it stood before 2026-10-07: the whole statement
-survived an independent fresh-context refutation-charge review(reviewer: fresh-context session, Claude Fable 5.1; verdict
+survived an independent fresh-context refutation-charge review as of 2026-09-18
+(reviewer: fresh-context session, Claude Fable 5.1; verdict
 **refutation-failed**), graded **PASS** by a separately spawned fresh-context
 grader (Claude Fable 5.1), distinct from author and reviewer; its filing page
 names the subject by date and paths, the reviewer and the grader by role and

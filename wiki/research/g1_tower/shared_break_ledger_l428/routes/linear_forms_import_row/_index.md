@@ -373,8 +373,8 @@ algebra, exact finite witnesses, and negative controls only.
 ## What remains before review
 
 L591's card describes an independent quantifier-by-quantifier fidelity
-audit against the three PDFs read, which the imports, specializations
-and interfaces survived and which refuted only the former
+audit against the three PDFs read (pin of 2026-07-30), which the imports,
+specializations and interfaces survived and which refuted only the former
 degenerate-ledger item-5 consequence, repaired as item 5 reads above;
 no report or grade of it is retained, so it confers no tier.  Tier 1
 needs a filed record of such an audit, covering every quantifier and

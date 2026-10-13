@@ -116,7 +116,8 @@ wrapper `run.py` and a provenance note -- kept under
 as a runnable second-route leg without a report, grade or subject revision, so
 it confers no tier; the consumed premises L47 and L48 read tier 1 in the live
 ledger, each on the refutation review filed under its own
-`evidence/verify/refutation_review/`.
+`evidence/verify/refutation_review/` (both promoted from tier 0 to tier 1 on
+2026-09-18).
 This card describes the fresh-context refutation review that produced that
 harness:
 the review re-implemented the survival machinery from the statement text alone

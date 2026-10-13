@@ -83,7 +83,7 @@ no importable engine below the kill's strength).
 
 2. **HELD — [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0) +
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
-   (tier 1 read live; it read tier 1 and tier
+   (tier 1 read live; as of 2026-09-17 it read tier 1 and as of 2026-09-18 tier
    0), normalized as PF-H2-minus on
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]].**
    L528 is equivalent to: no `n ≥ 1`, `V ≥ 0` with `Div(n)`, `H2_V(n)`,
@@ -113,8 +113,8 @@ no importable engine below the kill's strength).
 4. **HELD — the corner filter (tier-0 composition; carriers:
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]
    and [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s
-   FORCED PACKAGE riding L683 tier 0, L325(c)(e) tier 1 (it
-   read tier 1 and tier 0),
+   FORCED PACKAGE riding L683 tier 0, L325(c)(e) tier 1 (as of 2026-09-17 it
+   read tier 1 and as of 2026-09-18 tier 0),
    [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] tier 1, L577(C)(D)
    tier 1; depth reading definitional,
    [[theory/wall/wallb/d1/L265_run_ledger/_index|L265]] RL1 tier 0).** Every
@@ -344,8 +344,8 @@ no importable engine below the kill's strength).
     seed-support coordinate available (link 3 is audit-independent).
 
 **Composed warrant.** Held prefix: links 1–2 at tier 0 (minimum over L315
-tier 2, L683 tier 0, L325(e) tier 1; L325 read tier 1 and
-tier 0). Links 3–6 are tier-0 links (link 3's equivalence
+tier 2, L683 tier 0, L325(e) tier 1; as of 2026-09-17 L325 read tier 1 and
+as of 2026-09-18 tier 0). Links 3–6 are tier-0 links (link 3's equivalence
 kernel-held; links 4–6 compositions at their card-recorded states); link
 5's stratum-(iii) clause additionally qualified by g4. The ordered gap list
 g1 < g2 < g3 < g4 is the posed sub-problem set; g1 is the posed sub-problem

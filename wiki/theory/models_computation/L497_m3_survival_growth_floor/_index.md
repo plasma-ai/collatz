@@ -160,7 +160,10 @@ graded records at the same subject revision, promoted in the order L47,
 L48, L498, then L497, recorded here and on the record; the card asserts
 no tier of its own. The tier covers the statement field, `_proof.md`,
 `evidence/_index.md` and `evidence/main.py` as they stood on
-2026-09-18. L48 stands in `depends_on` as the cited home
+2026-09-18; on 2026-10-03 the statement field, `_proof.md` and
+`evidence/main.py` were still byte-identical to that text, and
+`evidence/_index.md` differed from it only by its generated `verify/`
+row and `updated:` stamp. L48 stands in `depends_on` as the cited home
 of b-blindness (the statement's b = -1 remark); the review classified it
 as a scope remark whose content L47 (iii) already carries, so its tier
 does not gate this row, and it was promoted before this row regardless.

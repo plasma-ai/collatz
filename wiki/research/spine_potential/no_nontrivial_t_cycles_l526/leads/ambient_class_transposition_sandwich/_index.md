@@ -212,7 +212,8 @@ opened on its own merits. The release's manuscript on Hilbert's tenth
 problem over Q, not held here, claims that rational solvability has the
 Turing degree of the halting problem through a Turing reduction from
 integer solvability and states that its argument does not establish
-many-one completeness (its Section 7, read in the release), so it supplies no undecidable source problem for 21.74
+many-one completeness (its Section 7, read in the release on
+2026-10-06), so it supplies no undecidable source problem for 21.74
 beyond the halting problem itself; an undecidability route for 21.74
 would still need an
 encoding of machines into products of class transpositions, which

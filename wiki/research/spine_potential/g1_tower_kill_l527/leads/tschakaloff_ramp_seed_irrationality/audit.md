@@ -192,7 +192,7 @@ All three scripts exit nonzero on a failed integrity assertion;
 
 ## Remaining risks
 
-1. The first independent fresh-context cycle (record)
+1. The first independent fresh-context cycle (record dated 2026-08-05)
    and the blind re-review of the lead as it stood on 2026-10-02 (records
    under evidence/verify/) found the derivation refutation-failed; the
    second independent cycle there attacked the growing-gap R1/R2 core,
@@ -202,6 +202,7 @@ All three scripts exit nonzero on a failed integrity assertion;
    theorems — Väänänen–Wallisser (1991), Theorem 1 at \(D=1\), and the
    Väänänen–Wallisser (1989) SATZ at \(\ell=1\) (see `literature.md`
    and the lead's proof-route section) — so no novelty attaches to it.
+   (Corrected 2026-10-07 from "novelty is unresolved".)
 3. The theorem covers eventual AP run schedules only. There is no transfer
    from arbitrary DIV\(*\)-and-H1 words to this family.
 

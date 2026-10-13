@@ -270,8 +270,8 @@ until repaired. Independent fresh-context verification is owed.
 - [ ] Outstanding repairs: a batch independent adversarial verification
   graded this card refuted-as-stated on five evidence/card surfaces.
   These defects prevent treating the affected surfaces as established.
-  The exact defect shapes: (i) REPAIRED — LEMMA C's displayed
-  clearance coefficient was false — on the period-one
+  The exact defect shapes: (i) REPAIRED 2026-10-07 — LEMMA C's
+  displayed clearance coefficient was false — on the period-one
   schedule `(a,c,b,e) = (1,2,1,1)` every anchor is pd with exact
   clearance `Q_i = max(0, 4 − i)`, eventually zero, while the
   displayed `σ*(0) = 3a − 2c = −1`; the period-two schedule

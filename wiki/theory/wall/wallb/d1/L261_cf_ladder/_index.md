@@ -279,7 +279,7 @@ Classical.choice, Quot.sound; no sorry, no native_decide). This card describes
 a non-author statement audit that found the declaration to render the whole
 statement faithfully; no record of that audit (revision, scope, verdict, grade)
 is retained in this repository, so the kernel proof does not lift the card
-above author-recorded (the card read tier 2 on its own
+above author-recorded (as of 2026-09-17 the card read tier 2 on its own
 assertion). This page's own evidence is the fresh integer harness below.
 Disclosed delivery
 scope, fidelity-preserving: the Lean Theorem-Z leg is the FULL 14-CELL kill
@@ -378,7 +378,7 @@ corrected to match.
   form is carried at every scale and intercept by L583 (bare id, tier 0), where
   (R-a) and (R-b) are dissolved, not proved; refinement only remains. The
   statement's Theorem Z fence and its intercept aside were corrected to this
-  reading (Standing).
+  reading on 2026-10-07 (Standing).
 
 **Next:**
 1. G2'-Z needs refinement only: the three-distance timing route serves a

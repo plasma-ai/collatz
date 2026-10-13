@@ -31,7 +31,7 @@ exact integers, four mutation controls.
 
 Row citations here read the repaired rows; the consumed fragments —
 L577(C)'s inclusive recursion and L577(D), L579(vi)'s exact telescope —
-sit on rows that read tier 1 in the ledger each on its
+sit on rows that read tier 1 in the ledger, each on its
 own filed record.
 
 ## The identity (tier 0, elementary; two standing rows composed)

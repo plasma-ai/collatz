@@ -162,7 +162,7 @@ precision 3A + 32); the window-distance formula and the
 depth-blindness witness packages of the walled door and the
 wild-prime counterexamples of the open door are re-derived and
 checked exactly.
-The statement's word range was corrected from
+On 2026-10-07 the statement's word range was corrected from
 V in {0,1}^A to V in {0,1}^A, A >= 1: at A = 0 Delta(V) = 0, so
 Delta is not odd and x_d(V) is undefined (the proof's preamble and
 the Conventions paragraph already take A >= 1).

@@ -144,7 +144,7 @@ least 1 with no stale mark in the live ledger, which under L26's filed
 acceptance requires
 [[theory/spine_potential/L24_windowed_descent_schema/_index|L24]] and
 [[theory/spine_potential/L25_reaching_one_equivalence/_index|L25]] to do so; all
-three do at the grader's live reading and at this
+three do as of 2026-09-18T14:25:53Z, at the grader's live reading and at this
 filing, and the four rows moved to tier 1 in the order L24 and L25 (subject
 2026-09-18T09:03:29Z), L26 (subject 2026-09-18T12:20:51Z), then L27 (subject
 2026-09-18T14:25:53Z), recorded here and on the record. An accepted review is
@@ -166,7 +166,7 @@ stamp and body, the `verify/` row and `updated:` stamp in `evidence/_index.md` a
 added `evidence/verify/` pages; the non-blocking repairs the grade leaves to the
 author (Findings 1-4) are open Roadmap items, each an edit to reviewed text
 disclosed here when made. An earlier fresh-context refutation review described
-on this card left no record here and is distinct from
+on this card as of 2026-09-18T14:25:53Z left no record here and is distinct from
 the filed review; nothing above is attributed to it. No Lean declaration for
 this claim exists in this tree, and no tier is asserted on kernel grounds.
 

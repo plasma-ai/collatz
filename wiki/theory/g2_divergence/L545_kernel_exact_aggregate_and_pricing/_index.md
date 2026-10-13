@@ -98,8 +98,8 @@ as a sign-sensitive pointwise statement.  The term “two-sided” in K-MOM is
 retained as quoted terminology and is not reinterpreted here as a new theorem
 about the \(c=\pm1\) transport.
 
-**Standing and provenance.** Open, because the tree holds its statement and
-no proof of it; the only verified
+**Standing and provenance.** Open: on 2026-10-07 the row was set to open,
+because the tree holds its statement and no proof of it; the only verified
 fragment is the decimal bracket \(0.6309<\log_3 2<0.631\) in clause (b),
 certified exactly by the integer powers in `evidence/main.py`.  The proposition
 is quoted from item (2) of the kernel-program door, which records the kernel
@@ -111,15 +111,19 @@ The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is unchanged;
 there is no verification record to update because the claim has had no
 independent verification.  The re-scoped statements of L567 and L568 do not
-quote the aggregate.  Clause (c)'s residual is a lower bound on the windowed
-coset minima of L568's conditional reduction, the object L568's statement and
-its "What this claim does NOT assert" leave missing.  Clause (b) cites
-clauses (d) and (g) of L563, the LD and LD-X slack tails that item (2) of the
-kernel-program door cites as L563(d)/(g).  Clause (c) lists five directions
-"of which the recorded aggregate names four": item (2) of the kernel-program
-door lists four directions and names completion only among the quantitatively
-closed detours, which the clause's next sentence keeps, so the clause does not
-identify completion as the fifth direction.
+quote the aggregate.  On 2026-10-07 the statement's clause (c) residual was
+corrected from "the coset-segment family named by L568" to a lower bound on the
+windowed coset minima of L568's conditional reduction, the object L568's
+statement and its "What this claim does NOT assert" leave missing.  On
+2026-10-07 the statement's clause (b) locator was corrected from "clause (d) of
+L563" to clauses (d) and (g) of L563, the LD and LD-X slack tails that item
+(2) of the kernel-program door cites as L563(d)/(g).  On 2026-10-07 the
+statement's clause (c) was corrected from five directions listed as four "with
+the completion route included in the closure ledger" to five directions "of
+which the recorded aggregate names four": item (2) of the kernel-program door
+lists four directions and names completion only among the quantitatively
+closed detours, which the clause's next sentence keeps, so the correction drops
+the implied identification of completion as the fifth direction.
 
 **How to verify.** First check quotation fidelity against item (2) of the
 [[research/wall/wallk/anchored_census_transport_l273/doors/kernel_k_program/_index|kernel K program door]]:

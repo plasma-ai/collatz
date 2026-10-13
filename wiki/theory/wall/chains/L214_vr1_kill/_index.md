@@ -179,7 +179,7 @@ up by [[theory/wall/chains/L216_direction_b_confinement/_index|L216]]. Machine
 evidence green in quick and full modes (the extended hunt and the
 lattice census run in full mode; quick covers the primary caps and
 the uncapped family certificates).
-The statement's Lemma Q census clause was corrected from
+On 2026-10-07 the statement's Lemma Q census clause was corrected from
 "all other doubly-realized cells sit at >= +1 step" to "... at >= 0
 steps" (a weakening): the census leg of
 [evidence/main.py](evidence/main.py) (check 9) asserts the lattice and

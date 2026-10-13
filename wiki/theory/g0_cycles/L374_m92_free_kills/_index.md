@@ -140,7 +140,13 @@ conventions are settled by naming the denominator with every filed number.
 Evidence `--quick` and `--full` both exit 0 (the spine-3 full census: 3,928,423
 killed, zero survivors). Author-recorded (tier 0): no independent verification
 record (revision, scope, verdict) is retained under `evidence/verify/`; the
-standing rests on the proof and evidence named here.
+standing rests on the proof and evidence named here. On 2026-10-13 the
+pricing vocabulary was dropped from the statement's LIFO clause ("the $13.7B
+LIFO certification form" to "the LIFO certification form", "equal budget" to
+"equal work"), from six phrases of the proof (K6's heading, the end of sec 3,
+the spine-2 bullet of sec 4, and three phrases in two sentences of sec 6) and
+from two check labels of `evidence/main.py`; no number, proof step or check
+logic changed, so the statement's mathematical content is unchanged.
 
 ## Roadmap
 

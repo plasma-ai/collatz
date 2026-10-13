@@ -172,7 +172,8 @@ corroboration leg `independent_nuclei.py`, and the commissioner's disposition
 note (subject pin, verdict, grade outcome).  Both programs are legs, not a
 report; the disposition is the commissioner's paraphrase, not the report or a
 grade document, and its sentence that the filing promotes L562 to tier 1
-describes that filing, not present standing (the row read tier 1 and was lowered to tier 0 for want of a retained record); and the
+describes that filing, not present standing (the row read tier 1 as of
+2026-09-18 and was lowered to tier 0 for want of a retained record); and the
 verifier's report itself — its subject block, independence section and parts
 (a)–(e) — is retained nowhere in the tree or its history, nor is any
 countersign.  The grading leg's docstring speaks of

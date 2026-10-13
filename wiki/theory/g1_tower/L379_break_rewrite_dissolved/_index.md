@@ -169,7 +169,8 @@ raw map; the mantissa-1 fiber notes; and a planted-defect negative
 control. Exact integer and Fraction arithmetic throughout.
 
 **Current standing.** Proved at tier 1. The whole statement survived
-an independent fresh-context refutation-charge review(reviewer: fresh-context session, Claude Fable 5.1),
+an independent fresh-context refutation-charge review as of 2026-09-18
+(reviewer: fresh-context session, Claude Fable 5.1),
 first graded **WITHHELD** on dependency standing alone by a
 separately spawned fresh-context grader (Claude Fable 5.1) while
 L376 and L328 read tier 0, then graded **PASS** by a second

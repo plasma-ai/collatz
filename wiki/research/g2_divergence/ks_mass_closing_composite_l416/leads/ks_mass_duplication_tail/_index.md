@@ -48,14 +48,14 @@ the Krasikov-Lagarias difference-inequality method (Acta Arith. 109
 bounds -- citations verified against the published record,
 author-recorded).
 
-The regular-variation floor paragraph below carries library links for
-BGT Theorems 1.5.6(i) and 1.2.1 and the card cautions that the lower
-direction of Theorem 1.5.6(i) is a consequence of the printed two-sided
-bound, not a printed clause, and that the passage from real-variable
-functions to the integer weight w(x) is not stated; the batch report of
-2026-07-29, filed under L585's and L586's `evidence/verify/`, read this
-page as its Subject 2 claim and proof page before those cautions were
-added.
+On 2026-09-09 the regular-variation floor paragraph below gained library
+links for BGT Theorems 1.5.6(i) and 1.2.1 and the card cautions that the
+lower direction of Theorem 1.5.6(i) is a consequence of the printed
+two-sided bound, not a printed clause, and that the passage from
+real-variable functions to the integer weight w(x) is not stated; the
+batch report of 2026-07-29, filed under L585's and L586's
+`evidence/verify/`, read this page as its Subject 2 claim and proof page
+before those cautions existed.
 
 **Cheapest decisive probe: the transfer certificate comes first.**  A
 Krasikov--Lagarias difference-inequality computation can be finite while its

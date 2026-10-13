@@ -66,8 +66,9 @@ composition, never a duplicate.
   X* = 2^73.8676 = 7.30x the floor]] both ground their C2 floor provenance
   on the Barina 2025 card, and
   [[theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/_index|L235, whose
-  headline kill fires at (92, 2^71 - 1)]] cites the 2025 print for its
-  C2 floor in its External inputs paragraph and _proof.md section 4. Two
+  headline kill fires at (92, 2^71 - 1)]] has cited the 2025 print for
+  its C2 floor since 2026-10-07, when its External inputs paragraph and
+  _proof.md section 4 were re-pointed from the 2021 print. Two
   provenance lines for the same verified-floor premise still lack the
   print: this claim's own clause (C1)
   ([_proof.md](../../../../../theory/g0_cycles/L367_rc0_statement/_proof.md), group C: "Barina-class computation", no

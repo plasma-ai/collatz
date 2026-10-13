@@ -111,8 +111,8 @@ report, grade or verification record of that review is retained in this
 repository, so it warrants no tier, and the claim stands as author-recorded
 until a record is filed under `evidence/verify/`. Depends on no other
 claim. No Lean declaration for this claim exists in this tree, and no
-tier is asserted on kernel grounds. The statement's clause (v) has since
-been corrected from an unscoped "the landing classes partition the
+tier is asserted on kernel grounds. On 2026-10-07 the statement's clause
+(v) was corrected from an unscoped "the landing classes partition the
 positive odd integers exactly; over negative odds the exceptions are
 exactly -1 and its preimages" to the partition when a > 0 and a + b > 0
 (as for (3,1)) and the negative-side exception set for (3,1), the scope

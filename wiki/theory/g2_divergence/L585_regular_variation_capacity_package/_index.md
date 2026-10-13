@@ -96,8 +96,8 @@ Theorem 1.5.6(i) used in clause 2a is a consequence of the printed two-sided
 ratio bound (y = X fixed), not a printed clause; both theorems are printed
 for positive measurable functions of a real variable on a neighborhood of
 infinity, and the step to the integer weight w(x) = x^{-rho} L(x) is stated
-in section 1 of [_proof.md](_proof.md) and was re-derived by the second
-review under both integer readings without the sequence
+in section 1 of [_proof.md](_proof.md) since 2026-10-07 and was re-derived
+by the review of that date under both integer readings without the sequence
 theory of § 1.9 (not held); and the preview read is the 1989 paperback's 2001
 digital printing, while the 2013 online edition cited above was not
 inspected, so its numbering of the two theorems used is assumed, not checked.
@@ -170,11 +170,11 @@ structurally disjoint checker `evidence/verify/disjoint_verifier.py` -- is
 retained under `evidence/verify/`; it does not warrant the proof as
 repaired on 2026-10-07.
 
-The card carried a stale mark until the second review.  The step from
+The card was marked stale from 2026-10-02 to 2026-10-07.  The step from
 BGT's real-variable theorems to the integer weight was not stated on the
 page or its reports, so the review of 2026-07-29 could not have checked it;
-and the lead that review read as its Subject 2 later recorded that the
-lower direction of Theorem 1.5.6(i) used in 2a is a
+and the lead that review read as its Subject 2 had recorded since
+2026-09-09 that the lower direction of Theorem 1.5.6(i) used in 2a is a
 consequence of the printed two-sided bound, not a printed clause.  On
 2026-10-07 the integer-weight step was stated in section 1 of
 [_proof.md](_proof.md), which also names the lower direction as the y = X
@@ -185,7 +185,8 @@ the mark is lifted on that grade.
 
 The card's statement (the map convention and clauses 2a to 2d) is
 identical, apart from formatting, to the clause block the review of
-2026-07-29 verdicted, the commission's docket text.  Measured against the fuller lead page the review derived
+2026-07-29 verdicted, the commission's docket text.  Measured against the
+fuller lead page the review derived
 from, that clause block is a condensation: it omits auxiliary facts and
 examples, and in 2b it states the oscillatory witness as a summable
 index-one weight without the page's explicit hypothesis a > 1, which the

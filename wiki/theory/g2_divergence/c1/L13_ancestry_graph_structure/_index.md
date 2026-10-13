@@ -105,7 +105,7 @@ template the exact-cover program hunts positive-density analogs of]].
 [_proof.md](_proof.md), consuming
 [[theory/g2_divergence/c1/L12_preimage_characterization/_index|L12]] for
 every preimage computation. Tier 1 on a filed record: the whole statement,
-proof and evidence survived an independent
+proof and evidence as of 2026-09-18 survived an independent
 fresh-context refutation-charge review (reviewer: fresh-context session,
 Claude Fable 5.1; verdict **refutation-failed**), graded **PASS** with
 tier 1 asserted by a separately spawned fresh-context grader (Claude Fable
@@ -149,7 +149,8 @@ tree and two trivial ones (clarity). The reviewer disclosed a name listing
 of `tools/`, `git rev-parse HEAD` and `git status` outside the extraction;
 the grader ruled them immaterial by the content test, and ruled that the
 overlap in kind between the reviewer's attack routes and those of the
-earlier, unretained review this paragraph described indicates no exposure (natural attacks, different ranges, no shared
+earlier, unretained review this paragraph described as of 2026-09-18
+indicates no exposure (natural attacks, different ranges, no shared
 phrase); the record's filing page states both rulings. The acceptance
 applies to the statement field, [_proof.md](_proof.md),
 `evidence/_index.md` and `evidence/main.py` as they stood on 2026-09-18,
@@ -157,7 +158,7 @@ which are the current text: since that date this folder has changed only
 in this card's tier line, `updated:` stamp and body, the `verify/` row and
 `updated:` stamp in `evidence/_index.md` and the added `evidence/verify/`
 record. Dependency reading: L12 proved, tier 1, no `standing: stale` mark
-in the live ledger and at this filing, the reading the
+in the live ledger as of 2026-09-18 and at this filing, the reading the
 grade's second condition requires; L12 consumes nothing, so there is no
 cycle.
 

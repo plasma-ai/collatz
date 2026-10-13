@@ -35,7 +35,8 @@ revision of either pass is retained, and
 [[theory/models_computation/L68_congruence_covering_partition/_index|L68]]
 reads tier 1 on its live card by the filed record
 `evidence/verify/refutation_review_2/` -- the fresh blind
-refutation-charge review of its repaired statement verdict refutation-failed, grade PASS with tier 1 asserted -- not by
+refutation-charge review of its repaired statement as of 2026-09-19,
+verdict refutation-failed, grade PASS with tier 1 asserted -- not by
 either attack; what the second attack left behind is its harness,
 kept as runnable legs under L68's
 [[theory/models_computation/L68_congruence_covering_partition/evidence/verify/_index|evidence/verify/]],

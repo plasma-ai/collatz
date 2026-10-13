@@ -440,7 +440,7 @@ The tier is conditional on L591. It warrants outright (0.1)–(0.3), (1.2),
 (2.3) and the C→T lemma (a)–(c). It warrants (1.1), the §2 Lemma and
 (2.2), (3.1), (3.2), §3(c), (4.1)–(4.2), (5.2)–(5.3) and the 22845 cap
 only as implications from L591 (A.4) and (C.2) as L591's statement field
-reads, with (C.3) the classical lifting-the-exponent law.
+reads on 2026-10-07, with (C.3) the classical lifting-the-exponent law.
 L591 stands proved, tier 0, read live, and this tier does not certify
 those clauses. The tier also covers the finite sub-claim of §3(c) at the
 tested conductors, as the reviewer's check C6 certifies it. It does not
@@ -450,7 +450,8 @@ discloses it, and the acceptance then covers the implication from the
 2026-10-07 text only, until a grader rules on the new text.
 
 The reviewer wrote the report during the blind cycle and returned it as
-text, and the commissioner filed it verbatim before the grade. The reviewer disclosed two exposures: the docstring of
+text, and the commissioner filed it verbatim on 2026-10-07T23:24Z, before
+the grade. The reviewer disclosed two exposures: the docstring of
 `resolve_recheck.py`, inside the subject, says its certificates close gaps
 that earlier checks found and cites an absent `RESOLUTION.md`; and one
 directory listing showed the names of the files under `evidence/verify/`,
@@ -491,14 +492,14 @@ row stood proved, tier 0, as repaired, until the record above.
 Statement-fidelity pass run: every quantifier, hypothesis, and constant
 in the repaired statement traced to its proof or evidence line; no orphan
 claims. The statement's glosses "tier 1 — read live" on L328 in §2 and
-"L328, tier 1, read live" in §6 match the live ledger: L328 stands at
-tier 1 on the record filed on 2026-09-18 under
-`evidence/verify/refutation_review/` on its own card. On 2026-10-07 the
-statement's §3(b) closing clause was corrected from "(3.2)'s
-coefficient is not slack by more than the `5*10^11` grid" to "this
-envelope cannot give a linear coefficient below `7.5 * 10^13`", with
-the point comparison first closing at `9.4 * 10^13` on that grid
-(`evidence/main.py`, `mutation_controls` and the ungated
+"L328, tier 1, read live" in §6 match the live ledger again: L328 read
+tier 0 from 2026-09-17, when it was lowered, until the record filed on
+2026-09-18 under `evidence/verify/refutation_review/` on its own card
+returned it to tier 1. On 2026-10-07 the statement's §3(b) closing clause
+was corrected from "(3.2)'s coefficient is not slack by more than the
+`5*10^11` grid" to "this envelope cannot give a linear coefficient below
+`7.5 * 10^13`", with the point comparison first closing at `9.4 * 10^13`
+on that grid (`evidence/main.py`, `mutation_controls` and the ungated
 `least_certified_gamma`), and its §3(c) clause from "reaches the
 envelope's own crossover within eight rounds" to "approaches it from
 above, ending within a factor 2 of it" (`evidence/main.py`, the
@@ -529,7 +530,7 @@ certificate. No novelty assertion is made.
   under evidence/verify/.
 - [x] A post-repair re-verification of the repaired row with a retained
   record: refutation-failed, graded PASS, tier 1 conditional on L591
-  (A.4) and (C.2) as they read
+  (A.4) and (C.2) as they read on 2026-10-07
   (`evidence/verify/refutation_review/`).
 - [ ] The non-binding repairs the tier-1 grade lists (section 9, item 5):
   name the §2 Lemma, the 22845 cap and (1.2) in §6's lists and rename the

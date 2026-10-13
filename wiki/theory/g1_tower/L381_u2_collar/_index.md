@@ -164,9 +164,9 @@ beta = 0 instance) and cites
 unfenced comparison beyond q_217 only; outside the statement, the
 auxiliary plank LEMMA G+1 reads
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]]'s THEOREM U
-at v = 1 (_proof sec 7.5). Nothing else is consumed. The
-statement's FC3 range reads "through O <= 10^104", not "through
-O <= 10^105": the retained BD battery (evidence check 8,
+at v = 1 (_proof sec 7.5). Nothing else is consumed. On 2026-10-07
+the statement's FC3 range was corrected from "through O <= 10^105" to
+"through O <= 10^104": the retained BD battery (evidence check 8,
 decades j = 1..104 with M = 10^j, each decade's floor covering
 O <= M) certifies floors only through O <= 10^104, as _proof sec 6
 and its evidence summary record.

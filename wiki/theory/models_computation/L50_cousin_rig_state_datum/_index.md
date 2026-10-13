@@ -116,14 +116,19 @@ statement's OPEN part, not as conclusions. L70 proves the
 same-shaped law for its own extension-state machine; consuming it
 for (1)-(2) needs the harness's state notion identified with L70's,
 the open promotion move the Roadmap names. Recorded by the filing
-author (tier 0). The statement's map clause is the shortcut form
-x -> x/2 for even x, (m x + b)/2 for odd x, not the full-extraction
-form x -> (m x + b)/2^{v_2(m x + b)} on odd x: it is the map that
-"shortcut shape" and T_{m,b} name across the cousin-rig cards (L47,
-L70), whose extension states saturate at the cap ord_{2^j}(m) 2^j of
-clause (3) (L69 Theorem 2, at m = 3) and reproduce the twelve m = 3
-cells of clause (2) (L70 statement (IV) and its evidence). Consumer:
-L234's calibration face.
+author (tier 0). The statement text was reworded to remove
+predecessor identifiers and stale standing glosses; its mathematical
+content is unchanged (the text before rewording is the one this path
+held on 2026-09-17; that text is not retained). On 2026-10-07 the
+statement's map clause was corrected from the full-extraction form
+x -> (m x + b)/2^{v_2(m x + b)} on odd x to the shortcut form
+x -> x/2 for even x, (m x + b)/2 for odd x, the map that "shortcut
+shape" and T_{m,b} name across the cousin-rig cards (L47, L70), whose
+extension states saturate at the cap ord_{2^j}(m) 2^j of clause (3)
+(L69 Theorem 2, at m = 3) and reproduce the twelve m = 3 cells of
+clause (2) (L70 statement (IV) and its evidence). On 2026-10-07 the
+statement was re-scoped to what the tree proves, clause (3), moving
+(1)-(2) to its open part. Consumer: L234's calibration face.
 
 ## Roadmap
 

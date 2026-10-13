@@ -134,8 +134,9 @@ anchor's −7), and the harness checks the raw first attainer on every role
 including that face, with its own firing mutation control. Tier stays 0: the row
 consumes L577 at its live tier 1 (the batch dependency-ordered verify pass ran
 and booked it; this row's own tier assertion is a separate act). Row citations
-read live tiers: L577 tier 1, L578 tier 0 (it read tier 1), L305 tier 0
-(author-recorded), L379 tier 1 (THEOREM U, for the hop congruence), L527 open (only its
+read live tiers: L577 tier 1, L578 tier 0 (as of 2026-09-18 it read
+tier 1), L305 tier 0 (author-recorded), L379 tier 1 (THEOREM U, for the
+hop congruence), L527 open (only its
 kernel-held `d3_isGreatest` consumed, for attainment). No report or grade of
 these passes is retained under this card, so the tree warrants tier 0 only, and
 a tier assertion needs such a retained record first. On 2026-10-07 the

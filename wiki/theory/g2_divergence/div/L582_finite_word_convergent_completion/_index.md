@@ -94,14 +94,16 @@ the exhaustive form replacing the recorded probe.
 bijection step, as the statement's map bracket records]]. L260 is
 author-recorded (tier 0): its kernel declaration `Collatz.L260.claim` and a
 reproduction leg under its `evidence/verify/` are retained, with an
-independent whole-statement fidelity audit on file whose verdict is refuted-as-stated (some clauses of L260's statement are
+independent whole-statement fidelity audit on file as of 2026-09-17,
+whose verdict is refuted-as-stated (some clauses of L260's statement are
 not conjuncts of its Lean statement; the T1 realizer and bijection legs
 are) and whose grade, PASS, asserts no tier; no graded refutation review
 is on file. The map bracket was reworded once to drop the stale tier gloss
 on that citation ("L260(T1), tier 2" became "L260(T1)"); the statement's
 mathematical content is unchanged, the text this card's fidelity audit
-read is the statement as it stood before the rewording, and
-`Collatz.L582.claim` is untouched. This card
+read, the statement as of 2026-07-31, is identical to the statement as of
+2026-09-17, the last before the rewording, and `Collatz.L582.claim` is
+untouched. This card
 is author-recorded; its retained record (the kernel triple and an
 ungraded fidelity audit) does not meet the tier-2 law.
 
@@ -118,8 +120,8 @@ audit report is adopted at `evidence/verify/fidelity_report.md`, and the
 report itself says it is only the whole-statement correspondence half
 and does not move the ledger tier. No separate fresh-context grader
 graded it, no non-author clean-checkout gate is recorded, and no grader
-or decider asserted the tier; the tier law requires all three, so the
-record warrants no tier 2. The statement was reworded
+or decider asserted the tier; the tier law has required all three since
+2026-09-17, so the record warrants no tier 2. The statement was reworded
 once after the audit (see the dependency roles above), so a fresh audit
 should cover the current statement.
 (iii) The adversarial history beneath it: the whole statement survived
@@ -190,18 +192,20 @@ mathematical ones.
 
 ## Later record reconciliation
 
-A later fresh-context verification froze the L582 record and returned
-**refuted-as-stated** on the record only: at that freeze, the adopted bundle
-still named no second grader and carried no durable verdict-bearing
-commissioning/grading record. The underlying all-word completion theorem and its
-executable mathematics survived that audit.
+A later fresh-context verification froze the L582 record as of
+2026-07-31T10:06:08Z and returned **refuted-as-stated** on the record only:
+at that freeze, the adopted bundle still named no second grader and carried
+no durable verdict-bearing commissioning/grading record. The underlying
+all-word completion theorem and its executable mathematics survived that
+audit.
 
-That defect is recorded, not erased. A later mainline adoption adopted
-the non-author
+That defect is recorded, not erased. The later mainline adoption of
+2026-07-31T14:08:07Z adopted the non-author
 `evidence/verify/fidelity_report.md`, whose overall verdict is
-`fidelity-confirmed` for the whole statement frozen, and paired it with the
-existing kernel triple `Collatz.L582.statement` / `.claim` / `.refutation` on
-the standard axiom trio. That audit is ungraded, with no non-author clean gate
+`fidelity-confirmed` for the whole statement frozen on
+2026-07-31T05:07:52Z, and paired it with the existing kernel triple
+`Collatz.L582.statement` / `.claim` / `.refutation` on the
+standard axiom trio. That audit is ungraded, with no non-author clean gate
 and no asserting grade or decision, so the card is author-recorded (tier 0)
-under the tier law, as the standing paragraph records. No statement repair is
-owed by that verdict.
+under the tier law, as the standing paragraph records. No statement repair
+is owed by that verdict.

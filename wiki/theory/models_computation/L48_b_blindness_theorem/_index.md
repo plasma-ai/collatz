@@ -144,7 +144,7 @@ threshold vacuity. Machine evidence green in quick and full modes.
 The consequence clause of (iii) is a meta-statement about what
 survival-derived proofs can establish, not an orbit statement; it is
 stated as such. Tier 1 on a filed record: the whole statement, proof
-and evidence were reviewed by an independent
+and evidence as of 2026-09-18 were reviewed by an independent
 fresh-context refutation-charge review (reviewer: fresh-context
 session, Claude Fable 5.1), verdict **refutation-failed** -- every
 mathematical sentence of (i), (ii) and (iii) survived re-derivation

@@ -42,11 +42,11 @@ partial claim names under `settles`.
 **Standing.** Open. No claim page is recorded, so the frontmatter carries
 `status: open`, `claim: none`, the standing zero claims derive. The entry
 carries no comment or solution in the notebook's v47 (the copy read) or v48
-(read in its source), and the corpus holds no prior work that settles (b) or
-(c). Under the finite-partition reading, (a) is Σ^0_1, (b) is Π^0_2 and (c) is
-Π^0_1, the corpus's own analysis. Both answers to (b) and (c) occur among
-products of two class transpositions (Kohl's computed table), so (b) is not the
-torsion problem.
+(dated 2026-10-06, read in its source), and the corpus holds no prior work
+that settles (b) or (c). Under the finite-partition reading, (a) is Σ^0_1,
+(b) is Π^0_2 and (c) is Π^0_1, the corpus's own analysis. Both answers to (b)
+and (c) occur among products of two class transpositions (Kohl's computed
+table), so (b) is not the torsion problem.
 
 ## Project claims and leads
 

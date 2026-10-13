@@ -257,8 +257,9 @@ corner/straddle family]].
   frontier (statement clause (ii) and body prose) is a misnomer -- the
   collapsed object is three monomials, five with the unit conductor
   expanded, a moving quotient as an equality; the exact object is on the
-  door and in L576's dossier. The statement's clause (ii) now names
-  that object; the mathematics it points at is unchanged.
+  door and in L576's dossier. The statement's clause (ii) was corrected
+  on 2026-10-07 to name that object; the mathematics it points at is
+  unchanged.
 - [ ] Extend the exclusion to area 2 -- the two-unit-defect component
   holds a candidate proof at every convergent level j >= 4 (letter-valid
   words at j = 3),

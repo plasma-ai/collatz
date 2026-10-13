@@ -50,7 +50,7 @@ Three independent restatements corroborate the statement:
    (docnum.univ-lorraine.fr, record 2000METZ011S via theses.fr).
 2. **Waldschmidt** (lecture notes, "Linear independence of logarithms of
    algebraic numbers", The Institute of Mathematical Sciences, Madras,
-   IMSc Report 116 (1992), version; carded at waldschmidt_2016_linear_independence_logs),
+   IMSc Report 116 (1992), version dated 29 August 2016; carded at waldschmidt_2016_linear_independence_logs),
    ch. 12 p. 12-4: "for rational integers b0, b1, b2 with
    B = max{|b1|, |b2|} >= 2,
    |b0 + b1 log 2 + b2 log 3| >= B^(-13.3)", with 7.616 only "for

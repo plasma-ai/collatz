@@ -239,11 +239,11 @@ mathematically required despite the genre's independent dead status.
 repaired threshold event and certified probability brackets at tier 0. Two
 examiner reports have read the repaired form without an accepted grade: the
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate/_index|focused L620(B) assessment]]
-is refutation-failed for (B) under the stated L2 and
+as of 2026-09-12T01:20:11Z is refutation-failed for (B) under the stated L2 and
 L369 assumptions and does not examine (A), (C), (D), the Haar law or the
 consumers; the
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/repaired_statement/_index|whole-statement examination]]
-is refutation-failed for (A)–(D), refuted-as-stated
+as of 2026-09-12T05:41:45Z is refutation-failed for (A)–(D), refuted-as-stated
 for the proof page's universal Scope gloss, and unverified for Lemma E's DP
 provenance. A whole-row standing decision still needs their scopes
 reconciled with the card.

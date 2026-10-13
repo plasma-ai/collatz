@@ -135,7 +135,8 @@ one case analysis). Machine evidence green in quick and full modes. Coverage
 honesty: the semantic class sweep exhausts levels k <= 18 in full mode
 (k <= 12 quick); higher levels rest on the proved recursion plus the exact
 agreement of two structurally different DPs through k = 40. The whole
-statement survived an independent fresh-context refutation-charge review(reviewer: fresh-context session, Claude Fable 5.1;
+statement survived an independent fresh-context refutation-charge review as of
+2026-09-18T04:19:12Z (reviewer: fresh-context session, Claude Fable 5.1;
 verdict **refutation-failed**), graded **PASS** by a separately spawned
 fresh-context grader (Claude Fable 5.1), distinct from author and reviewer;
 the record is retained under
@@ -176,7 +177,8 @@ declaration; the proof cites L21 once, in Step 4, as the source of the term
 never-dipped, which the statement defines inline, and the grader ruled L21
 terminology and definitional material, not a load-bearing premise, so the
 acceptance holds whatever L21's tier; L21 read proved, tier 0, no stale mark,
-in the live ledger and when the record was filed, and reads tier 1 on the refutation review filed
+in the live ledger as of 2026-09-18T04:19:12Z and as of 2026-09-18T08:06:37Z,
+when the record was filed, and reads tier 1 on the refutation review filed
 under its `evidence/verify/`. A preserved checker under L497's
 `evidence/verify/` re-derives clauses (i), (ii) and (iv) as inputs to that
 claim's second-route leg; it names L497 as its subject, covers no part of
@@ -211,7 +213,7 @@ for this claim in this tree.
 - [ ] The review's non-blocking repairs, each an edit to a reviewed byte to
   be disclosed on the standing line when made (Finding 1's repair, the
   irrationality of log_m 2 in Step 1 and the closing Remark narrowed to
-  (ii)-(iv), was made and is disclosed on the standing line): leg D of `evidence/main.py` could
+  (ii)-(iv), was made on 2026-10-07): leg D of `evidence/main.py` could
   assert distinctness of the 2^KSEM words, and "against the actual maps" in `evidence/_index.md` and
   the docstring overstates what it discriminates (Finding 2);
   `evidence/_index.md` lists the legs in an order the program does not run

@@ -212,8 +212,8 @@ assignment listed attack surfaces, named the premises and stated the
 expected rerun outcome; the grader ruled the exposure immaterial by the
 content test, and the record's filing page states the ruling. Dependency
 reading: L12 proved, tier 1, no `standing: stale` mark, load-bearing for
-(R) only, in the frozen rows(the reviewer's
-reading), in the live ledger(the grader's) and
+(R) only, in the frozen rows as of 2026-09-18T14:25:53Z (the reviewer's
+reading), in the live ledger as of 2026-09-18T19:46:23Z (the grader's) and
 at this filing, the reading the grade's first condition requires; L12's
 and L13's tiers each rest on the `evidence/verify/refutation_review/`
 record in their own card folders; L12 consumes nothing, so

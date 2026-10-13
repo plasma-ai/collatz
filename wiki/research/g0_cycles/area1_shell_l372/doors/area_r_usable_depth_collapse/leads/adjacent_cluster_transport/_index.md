@@ -57,10 +57,11 @@ The non-author audit of the re-scoped page
 ([[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/verification_record|verification_record]])
 returned refuted-as-stated on three surfaces, with the width-three
 k = 2 computation surviving whole. Two are repaired in the text: the
-four-seam witness row above carries the record's direct full-carry
-evaluation at the j = 8, r = 315 coordinates, and every transport claim
-on this page and in the docstring of `evidence/new_adjacent_cluster.py`
-is restricted to k = 2, with only the coalescence identity kept at
+four-seam witness row above, corrected on 2026-10-07, carries the record's
+direct full-carry evaluation at the j = 8, r = 315 coordinates, and every
+transport claim on this page and in the docstring of
+`evidence/new_adjacent_cluster.py` is restricted to k = 2, with only the
+coalescence identity kept at
 arbitrary width. The third stands: the proof delegates its transport
 sections to the
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/mixed_rung|mixed_rung]]

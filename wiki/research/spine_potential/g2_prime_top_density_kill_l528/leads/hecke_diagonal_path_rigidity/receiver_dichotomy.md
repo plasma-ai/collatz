@@ -21,6 +21,8 @@ Corollary D, the pointwise thick phase, and the `Z[1/2]`-module
 consequences refutation-failed, and the frozen package around them
 refuted-as-stated; `evidence/verify/README.md` records the verdicts.
 This text inherits neither verdict, and no tier move is asserted.
+L683's tier beside its id was corrected to the ledger's `0` on
+2026-10-07.
 
 **Scope.** The lead's recorded design offers two place sets
 (`S = {∞,2,3}`, and `S = {∞,2}` with the 3-part acting as a Hecke

@@ -161,9 +161,10 @@ sibling claim. The TYPE gate and the composite leg-(iii) status
 [[theory/models_computation/L108_denominator_realization/_index|L108]]
 under three binding caveats — the only content
 behind this page's depends_on) are standing assessments recorded in
-_proof.md secs. 5-6; the lemma itself never uses L108. Sec. 6 scopes
-the L108-closed composite to the m = 3 rigs, the only step data L108
-treats, and cites L108's clauses by their own labels. Machine evidence green in quick and full modes.
+_proof.md secs. 5-6; the lemma itself never uses L108. On 2026-10-07
+sec. 6 was corrected to scope the L108-closed composite to the m = 3
+rigs, the only step data L108 treats, and to cite L108's clauses by
+their own labels. Machine evidence green in quick and full modes.
 Author-recorded at tier 0.
 An independent fresh-context verification pass, frozen before any
 author surface was read, is described here as having rebuilt the
