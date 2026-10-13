@@ -53,7 +53,7 @@ Papers*, vol. 3, Birkhäuser, 1984, pages 57–78 and 79–80 (Crossref DOIs
 Allouche–Shallit entry gives "pp. 57–80").
 
 The copy read is the publisher's PDF of the paper, Springer's
-per-article download, fetched through
+per-article download, fetched 2026-09-22 through
 `https://doi.org/10.1007/BF02940581` (the paper is not open access; the
 file prints no license notice, and this card claims no redistribution
 right). It has 22 PDF pages

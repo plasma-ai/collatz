@@ -25,7 +25,7 @@ updated: 2026-10-13T05:32:04Z
 ## Source
 
 The copy read is the publisher's PDF, Springer's per-article download,
-fetched through
+fetched 2026-09-22 through
 `https://doi.org/10.1007/s00222-018-0831-z` (the paper is not open
 access and was never posted to arXiv; the author's Michigan State page
 links a read-only Springer SharedIt copy, rdcu.be/8ANE; the file prints

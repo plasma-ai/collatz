@@ -36,7 +36,7 @@ title, the authors, the abstract, "Mathematics Subject Classification
 measure of linear independence"; the last page gives the authors'
 address (Department of Mathematical Sciences, University of Oulu). The
 file read is the publisher's PDF, Springer's per-article download,
-fetched through
+fetched 2026-09-22 through
 `https://doi.org/10.1007/s00025-006-0240-2` (the paper is not open
 access; the file prints no license notice, and this card claims no
 redistribution right). It has 13 PDF pages carrying the printed pages

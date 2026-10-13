@@ -26,7 +26,8 @@ The text read is the [author manuscript dated February 10,
 use its pagination. No explicit redistribution license was established. The copy
 read was `kraft_monks_2010_shift_endomorphisms.pdf` (172,065 bytes). The file
 prints no notice; the hosting site's only rights statement is its footer
-"Copyright © Kenneth G. Monks", with no grant (https://monks.scranton.edu/).
+"Copyright © Kenneth G. Monks", with no grant (https://monks.scranton.edu/, read
+2026-10-02).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

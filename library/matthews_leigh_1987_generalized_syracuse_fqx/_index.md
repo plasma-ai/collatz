@@ -34,7 +34,8 @@ printed title "A Generalization of the Syracuse Algorithm in F_q[x]"; the first
 page gives the authors' affiliation as the Department of Mathematics, University
 of Queensland, St. Lucia, Brisbane, and records "Communicated by E. Bombieri"
 and "Received February 1, 1985". The copy read is the publisher's PDF, fetched
-from `https://www.sciencedirect.com/science/article/pii/0022314X87900321/pdf`
+2026-09-22 from
+`https://www.sciencedirect.com/science/article/pii/0022314X87900321/pdf`
 (the article's open-archive PDF link on ScienceDirect, whose per-request query
 string is not recorded). It has 5 PDF pages carrying the printed pages 274–278,
 a 2003 Acrobat Capture scan with an OCR text layer that garbles the displays and

@@ -42,7 +42,7 @@ revised 5 August 2008, accepted 25 August 2008; doi
 10.1016/j.tcs.2008.08.029). The copy read was
 `lehtonen_2008_two_undecidable_variants_collatz_problems.pdf`, the publisher's
 PDF of the journal article, five pages numbered 596–600, retrieved from the
-publisher's site (the fetch URL was not recorded; the DOI link is
+publisher's site on 2026-10-07 (the fetch URL was not recorded; the DOI link is
 https://doi.org/10.1016/j.tcs.2008.08.029); page numbers below are the
 journal's. Terms: the first page prints "© 2008 Elsevier B.V. All rights
 reserved." under the abstract and in its front-matter line, so the term is

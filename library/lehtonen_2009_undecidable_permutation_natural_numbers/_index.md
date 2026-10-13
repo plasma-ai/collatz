@@ -34,18 +34,18 @@ by f and downward by f^{-1}, closes the orbit iff the machine halts. Page
 Eero Lehtonen, *An undecidable permutation of the natural numbers*, in
 Reachability Problems (RP 2009), O. Bournez and I. Potapov (eds.), Lecture
 Notes in Computer Science 5797, Springer, 2009, 120–126. The copy read was
-`lehtonen_2009_undecidable_permutation_natural_numbers.pdf`, a PDF assembled,
-without recompression, from four screen captures of the publisher's online
-chapter; PDF page 1 shows the chapter's pages 120–121, page 2 shows 122–123,
-page 3 shows 124–125 and page 4 shows page 126, and every page cited below is
-the chapter's printed page. The publisher's PDF is not held, and the chapter's
-URL and DOI were not recorded when the captures were made. No transcription was
-made, since the condition of provision below forbids copying its text. Terms:
-the chapter's first page prints "© Springer-Verlag Berlin Heidelberg 2009", so
-the term is `reserved`. Beyond that term, the captures were provided under a
-condition: that they stay in this repository and are not copied into any sibling
-corpus, and that pages drawing on them paraphrase and do not quote. The paper
-continues Section 3 of
+`lehtonen_2009_undecidable_permutation_natural_numbers.pdf`, a PDF assembled
+on 2026-10-07, without recompression, from four screen captures of the
+publisher's online chapter made on the same day; PDF page 1 shows the
+chapter's pages 120–121, page 2 shows 122–123, page 3 shows 124–125 and page 4
+shows page 126, and every page cited below is the chapter's printed page. The
+publisher's PDF is not held, and the chapter's URL and DOI were not recorded
+when the captures were made. No transcription was made, since the condition of
+provision below forbids copying its text. Terms: the chapter's first page
+prints "© Springer-Verlag Berlin Heidelberg 2009", so the term is `reserved`.
+Beyond that term, the captures were provided under a condition: that they stay
+in this repository and are not copied into any sibling corpus, and that pages
+drawing on them paraphrase and do not quote. The paper continues Section 3 of
 [[lehtonen_2008_two_undecidable_variants_collatz_problems/_index|the author's 2008 note]], its reference [1], with a binary coding.
 
 No file of this source is held: no license on record permits its redistribution,

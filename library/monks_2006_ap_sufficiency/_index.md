@@ -28,8 +28,9 @@ revision](https://monks.scranton.edu/files/pubs/SufficiencyRev4.pdf) (11 pages,
 PDF dated 11 August 2005; page numbers below refer to it). The copy read was
 `monks_2006_ap_sufficiency.pdf` (226,333 bytes). The file prints no notice; the
 hosting site's only rights statement is its footer "Copyright © Kenneth G.
-Monks", with no grant (https://monks.scranton.edu/). The version of record was
-not inspected. No redistribution license has been verified.
+Monks", with no grant (https://monks.scranton.edu/, read 2026-10-02). The
+version of record was not inspected. No redistribution license has been
+verified.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

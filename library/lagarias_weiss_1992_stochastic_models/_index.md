@@ -67,7 +67,7 @@ Before consuming a model theorem, identify the underlying distribution, independ
 
 Project Euclid serves the article under DOI
 [10.1214/aoap/1177005779](https://doi.org/10.1214/aoap/1177005779); its file is
-the IMS/JSTOR digitization scan, fetched from
+the IMS/JSTOR digitization scan, fetched 2026-09-21 from
 `https://projecteuclid.org/journalArticle/Download?urlid=10.1214%2Faoap%2F1177005779`:
 33 PDF pages carrying the printed pages 229–261, with JSTOR's digitization
 notice at the foot of the first page and no text layer on the scanned pages. No
