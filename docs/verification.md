@@ -15,13 +15,13 @@ updated: 2026-09-18T08:15:36Z
 
 ***
 
-Independent review tests mathematical uncertainty through fresh-context
-adversarial attack. A focused review can inform a research decision without
+Independent review tests mathematical uncertainty by adversarial attack from a
+fresh context: the reviewer has not seen the author's working context and tries
+to break the claim. A focused review can inform a research decision without
 asserting a claim tier. Tier 1 is earned only by surviving a whole-statement
 review charged to refute the claim under the full contract below. These rules
-apply regardless of whether people, isolated agent sessions, or another workflow
-perform the review. The tier law and claim layout live in
-[[anatomy|the corpus law]].
+apply whether people or isolated AI agents perform the review. The tier law and
+claim layout live in [[anatomy|the corpus law]].
 
 An author's checks, a collaborator's exchange, or another step in the author's
 own working context can find errors and demote a claim. They do not establish
@@ -75,24 +75,25 @@ author's own loop. Where a report is graded, the grader is distinct from both
 the author and the reviewer: reviewing a claim does not authorize grading one's
 own report. Identify the reviewer and any grader by role and by the independence
 facts that qualify them — fresh context, isolation, and the model when disclosed
-— never by person, seat, session or harness name.
+— never by the name of a person, agent, session or tool harness.
 
 An author may request review and assemble its inputs, but cannot be the sole
-judge of either independence or the report. A tier-bearing review requires a
-grader, distinct from author and reviewer, who checks the assignment against the
-exclusions below, grades the report, and makes any tier assertion; where a
-separate decision record applies the grader's accepted judgment, that record
-asserts the tier: its decider is a non-author distinct from author, reviewer and
-grader, it cites the grade and the tier law's clean-checkout gate, and the
-integrator files it without supplying a tier assertion. For tier 1, a PASS grade
-on a refutation-charge whole-claim review whose verdict is refutation-failed is
-that acceptance: the card records the tier citing the grade and asserts none of
-its own; tier 2 keeps the grader-or-decider assertion. The claim card records
-that grader and the reviewer by role. If more than one grader is needed to
-resolve a conflict, preserve their distinct judgments and identify, by role, the
-judgment that authorized the resulting standing. A fresh-context session reviews
-and a separate fresh-context session grades, each given only its assignment;
-both are named on the claim card by role, and by model when disclosed.
+judge of either independence or the report. A review that bears a tier needs a
+grader distinct from the author and the reviewer. The grader checks the
+assignment against the exclusions below, grades the report, and makes any tier
+assertion. Where a separate decision record applies the grader's accepted
+judgment, that record asserts the tier instead. Its decider is a non-author
+distinct from the author, reviewer and grader. It cites the grade and the tier
+law's clean-checkout gate, and the integrator who files it adds no tier
+assertion. For tier 1, a PASS grade on a whole-claim review under a refutation
+charge, with the verdict refutation-failed, is itself the acceptance: the card
+records the tier, cites the grade, and asserts no tier of its own. For tier 2,
+the grader or the decider still asserts the tier. The claim card records the
+grader and the reviewer by role. If a conflict needs more than one grader,
+preserve each grader's judgment and identify, by role, the judgment that
+authorized the resulting standing. The review and the grading each run in their
+own fresh context, given only their own assignment; the claim card names both by
+role, and by model when disclosed.
 
 For a review seeking tier 1, the assignment contains:
 
@@ -115,8 +116,8 @@ For a review seeking tier 1, the assignment contains:
    Standing, Status, History and Roadmap text and its front-matter tier are
    outside the reviewer's subject. The commissioner, or a preparer distinct from
    the reviewer, builds the extraction to this cut and names its path in the
-   assignment; the reviewer reads the supplied extraction and does not archive
-   card paths itself, since a card file carries its own standing and tier. The
+   assignment. The reviewer reads the supplied extraction and does not extract
+   card files itself, since a card file carries its own standing and tier. The
    same cut applies when the subject is a problem page or a source card: its
    statement, formulation and mathematical sections (proof and result pages,
    evidence excluding `evidence/verify/`) travel; its status field, Current
@@ -151,20 +152,20 @@ second independent cycle are the explicit exception, not permission to read
 unrelated reviews.
 
 Do not feed substantive reconciliation, encouragement, or verification content
-into a blind review before its verdict. A stop directive or a ruling resolving
-an isolation boundary may be conveyed without introducing mathematical content.
-An isolation breach must be disclosed immediately and resolved before a verdict
-is accepted. If excluded content reached the reviewer's context, use a fresh
-reviewer unless the grader's filed materiality ruling finds the exposure
+into a blind review before its verdict. An instruction to stop, or a decision on
+what the reviewer may read, may be passed on if it carries no mathematical
+content. An isolation breach must be disclosed immediately and resolved before a
+verdict is accepted. If excluded content reached the reviewer's context, use a
+fresh reviewer unless the grader's filed materiality ruling finds the exposure
 immaterial; merely closing the channel afterward does not restore independence.
-When excluded text nonetheless reached the reviewer, the report discloses what
-was received, the grader rules on its materiality by a content test (whether
-anything in the report could only have come from it, or whether the direction of
-an attack or the strength of the refutation charge followed it) and records the
-ruling, and the filed record's index page and the card's Standing paragraph
-state the exposure and the ruling; an acceptance whose record carries an
-exposure with no ruling is not relied on until a grader distinct from author and
-reviewer has ruled.
+When excluded text did reach the reviewer, the report discloses what was
+received. The grader rules on its materiality by a content test: whether
+anything in the report could only have come from it, and whether the direction
+of an attack or the strength of the refutation charge followed it. The grader
+records the ruling, and the filed record's index page and the card's Standing
+paragraph state the exposure and the ruling. An acceptance whose record shows an
+exposure with no ruling is not relied on until a grader distinct from the author
+and the reviewer has ruled.
 
 ## Exact subjects and durable evidence
 
@@ -187,19 +188,20 @@ declarations it checked, with the date and UTC time of its run on the default
 branch after the artifacts landed; each carries its own date. When the reviewed
 text was never on the default branch, a snapshot under `evidence/assets` is
 named by path. Filed records, preserved snapshots included, may be edited in
-place to remove names of people, seats, sessions and tool harnesses and any
-commit id or hash this page does not allow, replacing a removed commit with its
-UTC date where a sentence needs one and keeping their paths, scope, dates and
-verdict; the record's index page lists each such edit.
+place to remove the names of people, agents, sessions and tool harnesses, and
+any commit id or hash this page does not allow. A removed commit is replaced by
+its UTC date where a sentence needs one, and the paths, scope, dates and verdict
+are kept. The record's index page lists each such edit.
 
 On 2026-10-05 the library moved from `collatz/library/` to `library/` at the
-repository root and the mathematics wiki root `collatz/` was renamed `math/`. In
-the filed verification records under `evidence/**/verify/` the subject paths
-that resolved before the move were updated in place on that date so that they
-resolve after it; historical names that did not resolve, the commands the
-records quote and their other mentions of the old names stay as written, as
-history; retained copies under `evidence/**/assets/` keep the paths as received;
-and no index page lists these edits. No statement, check or verdict changed.
+repository root, and the mathematics wiki root `collatz/` was renamed `math/`.
+On that date, the subject paths in the filed verification records under
+`evidence/**/verify/` that resolved before the move were updated in place so
+that they resolve after it. Historical names that did not resolve, the commands
+the records quote, and the records' other mentions of the old names stay as
+written, as history. Retained copies under `evidence/**/assets/` keep the paths
+as received, and no index page lists these edits. No statement, check or verdict
+changed.
 
 Later on 2026-10-05 the conventions folder `wiki/` became `docs/` and the
 mathematics wiki root `math/` became `wiki/`; the campaign folder of the captain
@@ -234,13 +236,13 @@ guide became the captain's folder; the repository's `campaign/` kept its name:
 
 In text that the swap did not rewrite (commit messages, receipts, transcripts,
 and the mentions kept below), a `wiki/` name dated before this note means the
-conventions folder, now `docs/`, and a `math/` name the mathematics wiki, now
-`wiki/`; in the tree itself every path that resolved before the swap was updated
-in place, so a filed record's subject paths read under the new names while its
-date stays, and a path tied to a revision (`<rev>:path`, a `git archive` or
-`git show` line, a frozen extraction) keeps the layout of that revision's day.
-By the earlier note's rule, five records keep seven bare `wiki/` mentions as
-history (under `wiki/theory/g1_tower/L521_lock_pinch_package/`,
+conventions folder, now `docs/`, and a `math/` name means the mathematics wiki,
+now `wiki/`. In the tree itself, every path that resolved before the swap was
+updated in place, so a filed record's subject paths read under the new names
+while its date stays. A path tied to a revision (`<rev>:path`, a `git archive`
+or `git show` line, a frozen extraction) keeps the layout of that revision's
+day. Under the earlier note's rule, five records keep seven bare `wiki/`
+mentions as history (under `wiki/theory/g1_tower/L521_lock_pinch_package/`,
 `wiki/theory/g1_tower/L594_exit_regime_r1_r2/`,
 `wiki/theory/wall/wallb/d2_d3/L199_depth_budget_law/` and
 `wiki/theory/wall/wallb/d4_d5/L204_exclusion_ledger/`), one record keeps
@@ -380,13 +382,15 @@ necessary, in these four cases:
   page that only points at a project uses the project URL; a pin that duplicates
   a retained lock-file copy names that copy by path.
 
-No other checksum or commit id is kept. A held source file carries no SHA-256
-line on its source card: Git LFS records the size and SHA-256 of every held PDF
-and every file over 1 MB in its pointer, and a smaller held file is identified
-by its path. An edition the repository does not hold is named by its
-bibliographic identifier, version, URL and retrieval date. Private run state
-that never reaches the default branch (working notes and receipts kept outside
-the clone) may name commits.
+No other checksum or commit id is kept, except where a verbatim copy prints one:
+a quotation of a source, an external URL, a transcription or retained copy of a
+third-party file, or a preserved snapshot of reviewed text. A held source file
+carries no SHA-256 line on its source card: Git LFS records the size and SHA-256
+of every held PDF and every file over 1 MB in its pointer, and a smaller held
+file is identified by its path. An edition the repository does not hold is named
+by its bibliographic identifier, version, URL and retrieval date. Private run
+state that never reaches the default branch (working notes and receipts kept
+outside the clone) may name commits.
 
 A record cites the root `AGENTS.md` by a section heading in quotes or by a
 binding convention's number with its short name (`AGENTS.md` section "Checks";
@@ -406,13 +410,13 @@ read.
 The durable record contains the mathematical reasoning, verdict, dependency
 check and explicit assumptions, the reviewer's and any grader's role
 attribution, relevant independence facts, and runnable independent checks. It
-excludes launch commands, current allocations, spending arithmetic, inbox
-transcripts, message identifiers, process snapshots, and chronological run logs.
-An old commissioning record may be reduced to its necessary subject and
-independence facts without pretending it reviewed a new subject or removing the
-justification for an accepted tier. Preserve witnesses, finite data, and useful
-coverage required for recomputation as mathematical assets, even if a search
-originally generated them.
+excludes launch commands, resource allocations and spending, message transcripts
+and identifiers, process snapshots, and chronological run logs. An old
+commissioning record may be reduced to its necessary subject and independence
+facts without pretending it reviewed a new subject or removing the justification
+for an accepted tier. Preserve witnesses, finite data, and useful coverage
+required for recomputation as mathematical assets, even if a search originally
+generated them.
 
 ## Report contract — void if any part is missing
 

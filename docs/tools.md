@@ -24,12 +24,12 @@ configuration; the tracked root `uv.lock` pins the local `.venv/`. From the
 repository root, install with `uv sync --group test --group lint --group type`,
 then prefix commands below with `uv run --no-sync` to use that environment.
 Verify the suite with `uv run --no-sync python -m pytest` from the same root.
-The root `pyproject.toml` dependency groups (`evidence`, `test`, `lint`, `type`,
-`docs`, `security`) and four-worker pytest default (`-n 4`) are shared with the
-sibling repository as one tooling block; change them on both sides. Everything
-computes with exact integer and `fractions.Fraction` arithmetic -- no floats
-anywhere. `tools/README.md` documents the package itself; this page records the
-contracts contributors build against.
+The root `pyproject.toml` holds the tooling block: the dependency groups
+(`evidence`, `test`, `lint`, `type`, `docs`, `security`) and the four-worker
+pytest default (`-n 4`). Everything computes with exact integer and
+`fractions.Fraction` arithmetic -- no floats anywhere. `tools/README.md`
+documents the package itself; this page records the contracts contributors build
+against.
 
 ## Library surface
 
@@ -60,14 +60,15 @@ statements; look one row up with `grep '^| L<id> |' wiki/lemmas.md`. A claim is
 any `L<id>_<slug>` folder holding an `_index.md` under `wiki/theory/` (research,
 library, and evidence subtrees are not claim homes); an empty corpus yields
 valid empty views. Generation preserves each existing file's frontmatter
-byte-for-byte (the wiki sweep owns its stamps) and rewrites only the body, so
-the gate is regenerate-and-diff-empty. Malformed claim frontmatter (missing id
-or statement, id/folder mismatch, invalid status, standing, or tier, tier on an
-open claim, tier 2 without `lean:`, `assumes` without the claim's own proof pin,
-duplicate ids), a claim-shaped folder outside a legal claim home (under a
-`leads/`, `routes/`, or `doors/` folder or inside another claim), or a
-claim-shaped folder at a legal home without an `_index.md` fails the run, naming
-every offending folder.
+byte-for-byte (the wiki sweep owns its stamps and re-stamps `updated:` only on a
+write of its own) and rewrites only the body, so the gate is
+regenerate-and-diff-empty. Malformed claim frontmatter (missing id or statement,
+id/folder mismatch, invalid status, standing, or tier, tier on an open claim,
+tier 2 without `lean:`, `assumes` without the claim's own proof pin, duplicate
+ids), a claim-shaped folder outside a legal claim home (under a `leads/`,
+`routes/`, or `doors/` folder or inside another claim), or a claim-shaped folder
+at a legal home without an `_index.md` fails the run, naming every offending
+folder.
 
 Regeneration is explicit, never a side effect of a wiki sweep: `collatz ledger`
 rewrites each stale view and names it (`Wrote standing.md.`),
@@ -148,8 +149,8 @@ doctests; it does not collect mathematical evidence.
 
 `collatz evidence [--path <repo root>] [--quick] [--lean] [--jobs N] [--select <prefix>]... [--stop-file <file>] [--report <file>] [--list]`
 runs the corpus's executable evidence and reports; it gates nothing. No gate
-leg, pre-commit hook, merge screen check or merge step runs it, and a wrapper
-that schedules it records exit 1 as failures reported and keeps going.
+leg, pre-commit hook, merge screen check or merge step runs it. A wrapper that
+schedules it records exit 1 as "failures reported" and keeps going.
 
 - **Entry points.** Every `main.py` under an `evidence/` folder of the
   mathematics wiki or the library, plus every program there declared
@@ -282,11 +283,11 @@ held PDF's transcription; `library/_index.md` "Holding policy" states what a
 card records. The gate's `library licenses` leg runs the same audit.
 
 - **Cards.** The `_index.md` exactly `LIBRARY_CARD_DEPTH` folders
-  (`tools/constants.py`, 1 here) below the library root `library/` at the
-  repository root (`LIBRARY_DIR` there), outside dot-folders, among the tracked
-  and non-ignored untracked files. The library's own `_index.md` is never one,
-  nor is any index at another depth. A repository without `library/` is a note,
-  not an error.
+  (`tools/constants.py`, 1 here: `library/<slug>/_index.md`) below `library/` at
+  the repository root (`LIBRARY_DIR` there), outside dot-folders, among the
+  tracked and non-ignored untracked files. The library's own `_index.md` is
+  never one, nor is any index at another depth. A repository without `library/`
+  is a note, not an error.
 - **Held files.** Every file directly in the card folder is a third-party file
   the card holds, each carrying a term, except the corpus's own: its markdown
   pages and its records, files ending `.json` or `.json.gz`. A PDF, a source
@@ -300,7 +301,8 @@ card records. The gate's `library licenses` leg runs the same audit.
   work's text under the term of the held file beside them. Beside no held file,
   the sidecars are held under each term the card records, so the text left when
   a file is removed stays audited. Only tracked and non-ignored files are read,
-  so a sidecar git ignores is not held.
+  so a sidecar git ignores is not held. In this repository the root `.gitignore`
+  ignores all three sidecars, so none is held.
 - **The `license` key.** A scalar term when the card holds exactly one held
   file; a mapping from file name to term, keys in byte order, when it holds
   several; optional when it holds neither a file nor a sidecar, so the term a
