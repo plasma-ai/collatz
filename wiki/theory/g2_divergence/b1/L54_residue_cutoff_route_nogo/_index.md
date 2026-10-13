@@ -200,9 +200,9 @@ load-bears for channels (b)-(c); channels (a) and (d) are
 self-contained. Recorded by its author (tier 0). This card describes a
 fresh-context refutation review that matched the filed statement
 clause-for-clause to the row of record including every corrected
-figure and the AUDIT-CORRECTED history (the withdrawn depth-cap
-artifact figures and the double-counted mirror nodes recorded exactly
-as the old record demands); read the model hostilely and found the
+figure and the AUDIT-CORRECTED history (the depth-12-capped artifact
+figures and the double-counted mirror nodes recorded exactly as the
+source record demands); read the model hostilely and found the
 as-modeled scope honestly fenced with channel grades separated (exact
 theorem vs finite-x measurement); confirmed the evidence green both
 modes with three mutation probes convicting red and fast; and

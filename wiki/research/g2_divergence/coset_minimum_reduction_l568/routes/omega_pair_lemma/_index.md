@@ -62,8 +62,7 @@ exactly FIVE wraps <= 2^20:
     481 (105 -> 47, gap 15),     42805  (73 -> 27, gap 22),
     229857 (49 -> 47, gap 25),
 
-the last two being the events a prefix enumeration misses
-(42805 = (73*2^22 - 27)/7153 and 229857 = (49*2^25 - 47)/7153, each
+the last two (42805 = (73*2^22 - 27)/7153 and 229857 = (49*2^25 - 47)/7153, each
 crosscheck-verified directly).  evidence/main.py recomputes the whole
 spectrum from scratch and exits 0 only on this catalog.  Any statement
 citing the base-event prefix cites these five events.

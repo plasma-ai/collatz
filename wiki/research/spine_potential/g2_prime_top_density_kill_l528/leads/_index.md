@@ -14,7 +14,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-13T21:16:40Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads
@@ -389,8 +389,8 @@ pure-depth-2 sustaining set is the explicit self-similar set
 8*3^{-M} + 2K with an exact capital formula; and a THEOREM lands: no
 all-odd tail is eventually constant depth 2 (-1 in <8> mod 3^v kills
 the digit window). The capital ledger toward (H) is dead as stated;
-the periodic bridge is corrected to the reduced conductor M_pi and
-handed to the sibling lead.
+the periodic bridge uses the reduced conductor M_pi and belongs to
+the sibling lead.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual/]]: P5 on unit-gap depth-{2,3} germs: return system, lift criterion,
 scoped walls and conserved-offset window. Candidate proofs exclude

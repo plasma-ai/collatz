@@ -820,17 +820,17 @@ the same place the band/entropy instrument bottoms out at `c = c_*`.
   itself** a plus-lane discriminator — the lane specificity enters
   upstream, at the renewal.
 - *Twin:* a different `C_π`, hence possibly a different reduced
-  conductor, is not established. What
-  stands is two facts. (a) If the twin deposit is the bare sign flip,
-  then `C^- = -C_π` exactly (settled algebra conditional on the
-  sibling lead's definitional read of the twin deposit, which is not
-  asserted here): the reduced conductor is then the **same** and only
-  the coset constant flips to `-c`; and `-1 ∈ ⟨3⟩ (mod M_π)` fails at
-  all 15 tracked conductors, so the twin's coset `-c⟨3⟩` is disjoint
-  from `c⟨3⟩` and the coset-based exact branch provably does not
-  transport. (b) (T7) is sign-blind and kills the twin lane wherever
-  it fires. The lane symmetry of the full boundary computation is
-  recorded in §1; periods 30 and 32 remain the twin-side gap.
+  conductor, is not established. What stands is two facts. (a) If the
+  twin deposit is the bare sign flip, then `C^- = -C_π` exactly
+  (settled algebra conditional on the sibling lead's definitional read
+  of the twin deposit, which is not asserted here): the reduced
+  conductor is then the **same** and only the coset constant flips to
+  `-c`; and `-1 ∈ ⟨3⟩ (mod M_π)` fails at all 15 tracked conductors,
+  so the twin's coset `-c⟨3⟩` is disjoint from `c⟨3⟩` and the
+  coset-based exact branch provably does not transport. (b) (T7) is
+  sign-blind and kills the twin lane wherever it fires. The lane
+  symmetry of the full boundary computation is recorded in §1; periods
+  30 and 32 remain the twin-side gap.
 - *Ghost L34:* no integral `A`, so §4's first congruence has no
   content — the ghost exits before the theorem starts.
 - *Creature:* the theorem is a plus-lane statement through the

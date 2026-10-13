@@ -110,14 +110,12 @@ characterization.
 
 **The fence, honestly.** The statement is proved ONLY for non-periodic roots,
 and this is load-bearing, not decorative. Properness for every admissible root
-is REFUTED: at the five eps = -1
-periodic roots 10, 34, 68, 82, 136 the backward tree revisits its own root label
-every cycle lap while the surgered sizes contract per lap (affine lap maps with
-slopes 8/9 on the 3-cycle and 2048/2187 on the 11-cycle, both < 1), so
-infinitely many tree nodes carry bounded size and finite-sublevel properness
-fails; at eps = +1 the periodic root u0 = 2 already breaks the label-injectivity
-step. The refutation is recorded as a
-walled door
+is REFUTED: at the five eps = -1 periodic roots 10, 34, 68, 82, 136 the backward
+tree revisits its own root label every cycle lap while the surgered sizes
+contract per lap (affine lap maps with slopes 8/9 on the 3-cycle and 2048/2187
+on the 11-cycle, both < 1), so infinitely many tree nodes carry bounded size and
+finite-sublevel properness fails; at eps = +1 the periodic root u0 = 2 already
+breaks the label-injectivity step. The refutation is recorded as a walled door
 ([[research/g2_divergence/bx/wsat_engine_witness_l156/doors/unfenced_form/_index|unfenced
 form]]), and the evidence reproduces the counterexample laps as checks. Under
 the fence, injectivity is a two-line argument (a repeated label would force the

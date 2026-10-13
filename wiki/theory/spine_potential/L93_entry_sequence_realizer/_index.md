@@ -479,21 +479,21 @@ both modes rerun at the landing of 2026-09-19T02:44:11Z exit 0 with the last
 line `L93 evidence: ALL CHECKS PASS`, printing what the frozen file printed.
 Under the frozen-statement rule (`docs/verification.md`, Grading and claim
 standing) the repaired statement is a new frozen subject that this record does
-not warrant at any tier (Lemma V and every load-bearing realizer clause
-survived it). The tier-1 acceptance of the repaired statement is the fresh
-blind refutation-charge review filed as the `refutation_review_3/` record
-above, whose grader's PASS accepts the statement as of 2026-09-19T02:44:11Z; this
-grade "does not pre-accept that outcome, although the record supports it".
-Findings 2 to 8 (informational or low, none load-bearing: L26 attribution only;
-L37 and L62 undeclared and unconsumed; "expanding" idle for the depth clauses;
-the gap-word paragraph silent on a first letter below v_1; the depth range not
-pinned to non-negative integers; evidence coverage limited to (3, 1), the least
-member and a > 0; the dual-contract glosses without a precise negation) stand on
-the record page and fold into the Roadmap's findings item; its sub-item to guard
-the evidence's `v2` against a zero argument is discharged by the repair. L26,
-the one declared premise, stood at proved, tier 1, no stale mark as of
-2026-09-18T23:06:10Z, in the live ledger the grader read as of
-2026-09-19T00:15:11Z, and at the landing of 2026-09-19T02:44:11Z; the
+not warrant at any tier (Lemma V and every load-bearing realizer clause survived
+it). The tier-1 acceptance of the repaired statement is the fresh blind
+refutation-charge review filed as the `refutation_review_3/` record above, whose
+grader's PASS accepts the statement as of 2026-09-19T02:44:11Z; the
+`refutation_review_2/` grade "does not pre-accept that outcome, although the
+record supports it". Findings 2 to 8 (informational or low, none load-bearing:
+L26 attribution only; L37 and L62 undeclared and unconsumed; "expanding" idle
+for the depth clauses; the gap-word paragraph silent on a first letter below
+v_1; the depth range not pinned to non-negative integers; evidence coverage
+limited to (3, 1), the least member and a > 0; the dual-contract glosses without
+a precise negation) stand on the record page and fold into the Roadmap's
+findings item; its sub-item to guard the evidence's `v2` against a zero argument
+is discharged by the repair. L26, the one declared premise, stood at proved,
+tier 1, no stale mark as of 2026-09-18T23:06:10Z, in the live ledger the grader
+read as of 2026-09-19T00:15:11Z, and at the landing of 2026-09-19T02:44:11Z; the
 review consumed it only for a fact the proof derives inline (attribution;
 `depends_on` is unchanged here, the grade's condition 6 leaving the drop to the
 open Roadmap item). L37 and L62 are context, cited without declaration and

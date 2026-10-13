@@ -198,13 +198,12 @@ walled as a door. The mechanical gate is stated by content at this
 evidence home: the evidence re-derives the 420-window battery through
 two independently derived exact verdict routes rather than running the
 kill program's frozen checker (the checker itself is L167's terrain).
-Verification channel: an
-independent adversarial batch verification charged to refute this row
-failed with no finding attached, and a later fresh-context
-re-verification re-confirmed it, attaching the grid-reach correction
-the statement above carries. The open faces are doors: the
-tail-loud validity face (the honest door of the whole candidate), and
-the walled delta-validity exit route.
+Verification channel: an independent adversarial batch verification
+charged to refute this row failed with no finding attached, and a later
+fresh-context verification confirmed it; the statement carries the
+~2^608 grid reach. The open faces are doors: the tail-loud validity face
+(the honest door of the whole candidate), and the walled delta-validity
+exit route.
 
 ## Roadmap
 

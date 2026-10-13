@@ -8,8 +8,8 @@ desc: |
   of an integer-realizability attack -- the
   effective-irrationality-measure hover cap, blocked on an
   archimedean-2-adic coupling lemma, and the residue miss-rate probe
-  -- survive only as sharpening routes since the tier-0 dwell-cap
-  theorem L343 closed the hover channel.
+  -- are sharpening routes only, since the tier-0 dwell-cap theorem
+  L343 closes the hover channel.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

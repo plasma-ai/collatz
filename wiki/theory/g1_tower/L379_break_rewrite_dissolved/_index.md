@@ -228,16 +228,16 @@ mathematics changed). Its closing scope note now limits the
 unconditional full-stratum death to deep-top all-tight cycles
 (S-dagger (a)) and says that all-tight cycles with a depth-1 hop, the
 trivial cycle among them, are not excluded; this narrows examined
-proof text. Since the review the folder has also changed in this
-card's tier line and body, the `verify/` index row in
-`evidence/_index.md` and the added `evidence/verify/` record.
-Earlier passes on this row left no retained record and
-carry no standing. The review's non-blocking repairs
+proof text. Apart from path moves and `updated:` stamps, since the
+review the folder has also changed in this card's tier line and body,
+the `verify/` index row in `evidence/_index.md` and the added
+`evidence/verify/` record. Earlier passes on this row left no retained
+record and carry no standing. The review's non-blocking repairs
 (Findings 3 to 7) are open Roadmap items; each is an edit to a
-reviewed byte and is disclosed here when made. The statement's scope discipline is
-deliberate: S/K-dagger, the thresholds, and E1/E2/E3 are cycle or
-mantissa-return statements — no claim about divergent orbits rides
-this row.
+reviewed byte and is disclosed here when made. The statement's scope
+discipline is deliberate: S/K-dagger, the thresholds, and E1/E2/E3 are
+cycle or mantissa-return statements — no claim about divergent orbits
+rides this row.
 
 **Area frame.** [[theory/g1_tower/_index|The g1_tower chapter frames this
 claim as the depth side's identity theorem: what depth production is

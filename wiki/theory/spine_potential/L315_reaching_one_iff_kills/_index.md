@@ -111,12 +111,13 @@ stood on 2026-09-17T20:31:07Z, keyed to the Lean build inputs, and carries
 forward over later changes to them while the ordinary gate passes and the
 statement is unchanged in meaning (`docs/verification.md` "Exact subjects and
 durable evidence", the carry-forward rule, which overrides the
-grade's own wording); a change to the statement's meaning ends coverage of the
-new tree until the claim is re-graded. Between the filing gate and the
-confirming run, `lean/` changed only in the audit program, the gate and self-test
-scripts, the refusal fixtures and stamp, the manifest's compiler fields and
-one README under `lean/Collatz/G0Cycles`, none of them this claim's statement
-surface or import closure. On 2026-10-04 a non-author ran the clean-checkout gate
+grade's own wording); a change to the statement's meaning ends coverage
+of the new tree until the claim is re-graded. Between the filing gate
+and the confirming run, `lean/` changed only in the audit program, the
+gate and self-test scripts, the refusal fixtures and stamp, the
+manifest's compiler fields, `lean/README.md` and one README under
+`lean/Collatz/G0Cycles`, none of them this claim's statement surface or
+import closure. On 2026-10-04 a non-author ran the clean-checkout gate
 over the default branch's Lean tree as it stood on 2026-10-04T22:49:57Z
 (`bash scripts/gate.sh --clean`, exit 0; `Build completed successfully (9211
 jobs).`, `audited 11323 constants in 556 modules, 32 claims, 0 compiler axioms: AUDIT PASS`, `Lean gate passed.`), a confirming run over that tree. Checked by

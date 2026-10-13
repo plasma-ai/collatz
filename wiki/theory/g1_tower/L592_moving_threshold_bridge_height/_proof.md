@@ -134,8 +134,8 @@ TENDING permits large spikes followed by much smaller (but still tending)
 clearances, so the tail minimum need not be comparable to the current
 `Q_n`, and replacing every future depth in a `K(Q_n)`-window by `Q_n/5`
 would assume monotonicity not present in L577(E). Monotonicity is indeed
-absent — and unnecessary.
-(H-DROP) supplies a **geometric** tail floor, which is enough.
+absent — and unnecessary. (H-DROP) supplies a **geometric** tail floor,
+which is enough.
 
 Let the stretch begin at the pd anchor `p_0` carrying clearance `Q`. Then
 
@@ -199,7 +199,7 @@ distance. It is recorded because it is the same composition with its
 constant made small, and it shows the composition is not an artifact of the
 astronomical `C_M`.)
 
-## 4. Relation to the obstruction as originally recorded
+## 4. Relation to the route's obstruction
 
 - The obstruction arrow (3.1) does not bind: (2.5) is exactly the
   `t_+`-versus-`t_-` comparison that H1 does not give, and it comes from
@@ -213,14 +213,13 @@ astronomical `C_M`.)
   countermodel family can send `t_+ → ∞` with `(t_-, J)` fixed. At
   `J = 2, t_- = 20` the cap is `2142`.
 - The restoring input (HC) is the right *kind* of input but the wrong
-  *shape*: polynomial in `H` is unnecessary. And (HF)'s
-  second half — the current-to-tail floor modulus `psi` — is not needed
-  either: (H-DROP) supplies `psi(Q) = (19/60)(2/5)^{H-1} Q` geometrically
-  (§3b). The route's §5 schedule `Q_n = n^3` at squares, `n` otherwise,
-  refutes *monotonicity*, which the argument never uses. The
-  restoring-input analysis is therefore superseded in full; what it was
-  reaching for is proved, at a weaker growth rate than it hoped
-  (logarithmic in `Q`, not `exp(cQ/C_M)`).
+  *shape*: polynomial in `H` is unnecessary. And (HF)'s second half — the
+  current-to-tail floor modulus `psi` — is not needed either: (H-DROP)
+  supplies `psi(Q) = (19/60)(2/5)^{H-1} Q` geometrically (§3b). The
+  route's §5 schedule `Q_n = n^3` at squares, `n` otherwise, refutes
+  *monotonicity*, which the argument never uses. The current-clearance
+  threshold is therefore proved, at a weaker growth rate (logarithmic in
+  `Q`, not `exp(cQ/C_M)`).
 
 ## 5. Scope, stated loud
 

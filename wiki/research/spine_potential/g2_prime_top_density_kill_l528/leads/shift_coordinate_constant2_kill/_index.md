@@ -7,8 +7,8 @@ desc: |
   8*3^{-M} + 2K with an exact capital formula; and a THEOREM lands: no
   all-odd tail is eventually constant depth 2 (-1 in <8> mod 3^v kills
   the digit window). The capital ledger toward (H) is dead as stated;
-  the periodic bridge is corrected to the reduced conductor M_pi and
-  handed to the sibling lead.
+  the periodic bridge uses the reduced conductor M_pi and belongs to
+  the sibling lead.
 tags: []
 sources: []
 research_state: closed

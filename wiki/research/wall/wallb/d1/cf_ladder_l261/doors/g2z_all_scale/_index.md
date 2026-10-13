@@ -1,14 +1,13 @@
 ---
 name: research/wall/wallb/d1/cf_ladder_l261/doors/g2z_all_scale
 desc: |
-  G2'-Z, re-scoped to the values form: the tail-level SENTENCE (no
-  integral orbit tail realizes any slope-1/L3 mechanical word) is
-  proved at tier 0 by L362; the door's live content was the
-  finite-window values form with effective per-rung ceilings, and
-  L583 carries it at every scale and every intercept -- (R-a)
-  and (R-b) both dissolved, not proved. What remains open here is
-  refinement only; the enemy-space frontier moved to the band-wide
-  half (h2_cap_div) and the entropic bulk.
+  G2'-Z in the values form: the tail-level SENTENCE (no integral
+  orbit tail realizes any slope-1/L3 mechanical word) is proved at
+  tier 0 by L362, and L583 carries the finite-window values form
+  with effective per-rung ceilings at every scale and every
+  intercept -- (R-a) and (R-b) both dissolved, not proved. What
+  remains open here is refinement only; the enemy-space frontier is
+  the band-wide half (h2_cap_div) and the entropic bulk.
 tags: []
 sources: []
 status: open

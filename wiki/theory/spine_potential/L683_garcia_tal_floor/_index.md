@@ -77,8 +77,8 @@ grader or decider asserted the tier; the tier law requires all three, so
 the record warrants no tier 2. Since the audit, the statement text has
 been reworded to remove predecessor identifiers and stale standing
 glosses, its parenthetical on L393's standing reads only that the L393
-row is tier 0, and the Scope section below is expanded. The mathematical
-content is unchanged (see the verification record), the
+row is tier 0, and the Scope section below has been expanded. The
+mathematical content is unchanged (see the verification record), the
 fidelity record of 2026-07-31 audited the earlier text, and any raise of
 this claim's tier audits the current statement text.
 (iii) The adversarial history beneath it: an independent, sealed,
@@ -104,13 +104,11 @@ fresh-context cycles cited by date in
 but neither cycle was graded, so they warrant no tier, and the L393 row is
 tier 0. The parenthetical in the statement records exactly this standing;
 no grade supports a tier-1 fragment warrant for clauses (a)+(b). The
-fidelity record of 2026-07-31
-audited earlier text, and any raise of this claim's tier audits the current
-`statement:` field (see the verification record). The consequence sentence
-itself remains outside this
-claim and is no
-claim card's statement: the DIV-face composition it names has no claim card
-of its own and is recorded on the research side
+fidelity record of 2026-07-31 audited earlier text, and any raise of this
+claim's tier audits the current `statement:` field (see the verification
+record). The consequence sentence itself remains outside this claim and is
+no claim card's statement: the DIV-face composition it names has no claim
+card of its own and is recorded on the research side
 ([[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]).
 
 ## Consumers

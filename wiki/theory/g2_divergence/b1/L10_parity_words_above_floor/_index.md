@@ -112,24 +112,22 @@ program leans on -- see the
 [[research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|density_zero_via_tree_bounds]]
 door on L9, whose re-aimed invariant is stated in this claim's language.
 
-**Two clauses in hardened form.** (1) REALIZATION IS FINITE-PREFIX ONLY:
-infinite-word realization is FALSE: every infinite
-0-1 word is the T-parity word of a unique 2-adic integer, but not of a
-positive integer, and the no-11 subshift contains words with no Z_{>=1}
-realization at all ((10)^infinity is one; the eventually periodic
-expanding words of
-[[theory/g2_divergence/b1/L11_divergent_aperiodic_parity/_index|L11]] -- the
-claim supplying the non-realization mechanism -- are a systematic
-family). The filed (a) is a
-symbol-space bijection plus an explicit non-realization warning, and
-(a') is the true, finite-prefix realization statement. (2) CAP 2's W IS
-PINNED INTEGER: the distinct-values cap packs a(k) distinct integers
-> W into the slots W + 1, ..., W + a(k), which is valid exactly when W
-is an integer; for real W the displayed bound is false (a single odd
-value 17 above W = 33/2 already violates it -- the exact witness is in
-[_proof.md](_proof.md) and machine-checked), and a real-W reading of any
-downstream transport of Cap 2 is unsound. Both clauses tighten the
-statement without weakening any consumer: Cap 1 remains real-W-safe.
+**Two clauses in hardened form.** (1) REALIZATION IS FINITE-PREFIX ONLY.
+Infinite-word realization is false: every infinite 0-1 word is the
+T-parity word of a unique 2-adic integer, but not of a positive integer,
+and the no-11 subshift contains words with no Z_{>=1} realization at all
+((10)^infinity is one; the eventually periodic expanding words of
+[[theory/g2_divergence/b1/L11_divergent_aperiodic_parity/_index|L11]] --
+the claim supplying the non-realization mechanism -- are a systematic
+family). The filed (a) is a symbol-space bijection plus an explicit
+non-realization warning, and (a') is the true, finite-prefix realization
+statement. (2) CAP 2's W IS PINNED INTEGER: the distinct-values cap
+packs a(k) distinct integers > W into the slots W + 1, ..., W + a(k),
+which is valid exactly when W is an integer; for real W the displayed
+bound is false (a single odd value 17 above W = 33/2 already violates it
+-- the exact witness is in [_proof.md](_proof.md) and machine-checked),
+and a real-W reading of any downstream transport of Cap 2 is unsound.
+Neither clause weakens any consumer: Cap 1 remains real-W-safe.
 
 **Boundary conditions.** Together with L9 and L11 (aperiodicity), this
 claim assembles the full known boundary profile of a hypothetical
@@ -209,12 +207,11 @@ constraint builds on]].
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green in quick and full modes.
 Nothing in this corpus consumes the readings these two clauses exclude.
-Tier 1 on
-the retained record
+Tier 1 on the retained record
 [[theory/g2_divergence/b1/L10_parity_words_above_floor/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
 an independent fresh-context refutation-charge review of the whole
-statement and proof as of 2026-09-18 (reviewer: fresh-context
-session, Claude Fable 5.1) returned **refutation-failed** after seventeen
+statement and proof as of 2026-09-18 (reviewer: fresh-context session,
+Claude Fable 5.1) returned **refutation-failed** after seventeen
 independent attacks in exact arithmetic -- the one-class realization law
 (a') checked exhaustively with the sharpness of its modulus, Cap 2's
 integer pin against adversarial packings and the real-W falsifier
@@ -233,18 +230,19 @@ on its own record, a review of L9 as of the same date
 promoted first at the landing that filed both records, and this
 acceptance took effect second, as the grade directs. The condition
 governs: the tier lapses if L9 is lowered or marked stale. This card
-cites the grade and asserts no tier of its own. The `statement:` field,
-[_proof.md](_proof.md) and `evidence/main.py` are the reviewed text,
-byte-identical to their text of 2026-09-18 except for the two
-corrections below; this card and the evidence index differ from that
-text only in the prose, fields and generated rows that record the
-filing. Since the review, two
-mechanical corrections were made in [_proof.md](_proof.md), changing no
-step: the citation "L9(0)(i)" reads "L9(0)", the grade's citation-label
-repair, and Remark 2's integer inequality "111 > 102" reads "105 > 102",
-the comparison the Cap 2 witness uses. The grade's other non-blocking
-author repairs (a docstring in `evidence/main.py`, an optional domain
-restatement in (d)) are unmade and listed in the Roadmap. An earlier fresh-context refutation review,
+cites the grade and asserts no tier of its own. Apart from mechanical
+maintenance, the `statement:` field, [_proof.md](_proof.md) and
+`evidence/main.py` are the reviewed text, byte-identical to their text of
+2026-09-18 except for the two corrections below; this card and the
+evidence index differ from that text in the prose, fields and generated
+rows that record the filing and in the Significance section's tier
+glosses. Since the review, two mechanical corrections were made in
+[_proof.md](_proof.md), changing no step: the citation "L9(0)(i)" reads
+"L9(0)", the grade's citation-label repair, and Remark 2's integer
+inequality "111 > 102" reads "105 > 102", the comparison the Cap 2
+witness uses. The grade's other non-blocking author repairs (a docstring
+in `evidence/main.py`, an optional domain restatement in (d)) are unmade
+and listed in the Roadmap. An earlier fresh-context refutation review,
 described on this card before the filing (the finite-k window
 instantiated on real orbit segments across three floors, adversarially
 tight Cap-2 packings, realization stress past the evidence's word-length
@@ -269,7 +267,7 @@ material" -- and the record's filing page states the ruling.
 ## Roadmap
 
 Nothing mathematical is open on this row: the delivered clause set, the two
-hardened statement repairs, the cousin calibration, and the recorded review
+hardened clauses, the cousin calibration, and the recorded review
 are folded into the standing prose above. The excursion-pricing successor
 work lives on L9's
 [[research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|density_zero_via_tree_bounds]]

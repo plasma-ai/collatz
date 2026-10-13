@@ -1,13 +1,13 @@
 ---
 name: research/models_computation/macro_step_cone_l137/doors
 desc: |
-  Doors of L137: the walled grid-count honesty incident (a 32-of-32
-  claim once outran the true 30 on-disk certificates; the inventory
-  check enforces the count), the mostly closed j%16 door (direct LP
-  duals for the pair are retained as a verify leg; the decision of
-  record stays by theorem, and a 32-cell recount awaits a fresh
-  verdict), and the walled attack brief against the cone (tables,
-  sub-cone split, duals, re-decision, normalization prose).
+  Doors of L137: the walled grid-count honesty door (the inventory
+  check enforces the count of 30 certificate-backed LP cells), the
+  mostly closed j%16 door (direct LP duals for the pair are retained
+  as a verify leg; the decision of record stays by theorem, and a
+  32-cell recount awaits a fresh verdict), and the walled attack
+  brief against the cone (tables, sub-cone split, duals,
+  re-decision, normalization prose).
 tags: []
 sources: []
 created: 2026-07-23T18:01:26Z

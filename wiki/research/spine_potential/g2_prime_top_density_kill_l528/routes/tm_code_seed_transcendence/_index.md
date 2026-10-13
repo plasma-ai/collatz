@@ -70,8 +70,7 @@ language throughout; every carrier is named at its live ledger tier.
      functional-equation shape, ρ² > n₀²·max{ρ, m₀} at (ρ, n₀, m₀) =
      (2, 1, 1), |λ|₂ = 2⁻⁷ < min{1, R}, eliminant nonvanishing along
      λ^{2^k}, transcendence of F over C₂(z). CAVEAT, stated hard: the
-     paper is carded, and its Theorem 1
-     (p. 188) is transcribed on
+     paper is carded, and its Theorem 1 (p. 188) is transcribed on
      [[../library/wang_2006_padic_transcendence_mahler_values/_index|the Wang 2006 card]]
      (claims checked, author-recorded) with exactly the hypotheses
      listed here, but its proof is unverified — it rests on Lemma 1.5.4

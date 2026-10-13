@@ -312,13 +312,13 @@ regenerated). The fourth place: the Scope paragraph's gloss of L683's tier
 reads tier 0, kernel-checked, where the reviewed text read tier 2, recording
 the live standing of the floor premise that sentence composes with; the gloss
 is not examined mathematics, and the grade is not conditional on it. The
-fifth place: the statement's (c) dyadic bracket was corrected
-from "sum_j V_j 2^{-(j+1)} < sum_j 1/x_j" to "<=", the left strict when
+fifth place: the statement's (c) dyadic bracket was corrected from
+"sum_j V_j 2^{-(j+1)} < sum_j 1/x_j" to "<=", the left strict when
 sum_j 1/x_j < inf, weakening the display to what [_proof.md](_proof.md)'s
 (1) <=> (5) paragraph and its gloss prove (strictness for finite prefixes and
 convergent series only), per Finding 1 of the review's `report.md`; the
-gloss's closing clause records the correction, and the corrected statement is
-the subject of the second record above. That review's dependency reading
+gloss's closing clause states the corrected display, and the corrected statement
+is the subject of the second record above. That review's dependency reading
 likewise classified the mentions of L92, L326, L683 and L63 as none of them
 load-bearing.
 The filed acceptance of

@@ -153,16 +153,15 @@ The c = -1 admitting set {q : q - 1 a 2-power} coincides with a known open
 convergence set elsewhere in the wall; the coincidence is noted, no convergence
 claim rides on it.
 
-**Two points of clause (i).** The
-c = +1 admitting set is {2^e - 1 : e >= 2}: any display omitting the
-composite member 15 = 2^4 - 1 contradicts the law it accompanies,
-since the 2-power criterion is indifferent to primality -- the set is
-NOT the Mersenne primes. And the general append law is
-rho' = q rho + 2^E with the modulus q as multiplier: a display
-carrying the literal multiplier 3 in general-q scope fails off q = 3,
-with the minimal witness q = 5, c = -1, word (6): rho = 1, and the
-appended word has rho' = 69 = 5 * 1 + 2^6, not 67. Both points
-are exercised by the machine evidence.
+**Two points of clause (i).** The c = +1 admitting set is
+{2^e - 1 : e >= 2}: any display omitting the composite member
+15 = 2^4 - 1 contradicts the law it accompanies, since the 2-power
+criterion is indifferent to primality -- the set is NOT the Mersenne
+primes. And the general append law is rho' = q rho + 2^E with the
+modulus q as multiplier: a display carrying the literal multiplier 3 in
+general-q scope fails off q = 3, with the minimal witness q = 5, c = -1,
+word (6): rho = 1, and the appended word has rho' = 69 = 5 * 1 + 2^6,
+not 67. Both points are exercised by the machine evidence.
 
 **How to verify.** Run `evidence/main.py` (quick < 5 s; full mode
 documented on the evidence page). The proof is self-contained

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-13T21:16:40Z
 ---
 
 # research/models_computation
@@ -221,8 +221,8 @@ grid. The live question is the j%16 pair, decided by theorem rather
 than an author-pipeline Farkas dual: independent verifying duals exist
 in this tree, and recounting the grid as 32 certificate-backed cells
 would amend the statement of record. Also kept: the grid-count
-incident, whose count the inventory check enforces, and the walled
-attack brief against the cone.
+honesty door, whose inventory check enforces the count, and the
+walled attack brief against the cone.
 
 [[research/models_computation/ms_localization_theorem_l138/_index|ms_localization_theorem_l138/]]: Two lines of work around the MS localization theorem: a refutation
 program that rebuilds both tag-system steppers from the 2-tag rule and
