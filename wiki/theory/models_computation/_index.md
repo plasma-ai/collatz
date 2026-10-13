@@ -501,9 +501,9 @@ record with its exact class boundary, a self-contained proof page,
 and deterministic exact-arithmetic evidence that exits zero. Nine
 read tier 1 in the live ledger on refutation reviews filed under
 their `evidence/verify/` (L20, L21, L22, L47, L48, L68, L496, L497
-and L498; L68's is `refutation_review_2/`, the fresh blind review of
-its repaired statement) and thirty-three read tier 0; L115 returned
-to tier 0 on 2026-10-07, when its statement was corrected and its
+and L498; for L20, L22 and L68 it is `refutation_review_2/`, a fresh
+blind review of the current statement) and thirty-three read tier 0; L115
+returned to tier 0 on 2026-10-07, when its statement was corrected and its
 fourth review's grade asserted no tier.
 Forty once held tier 1, and the cards whose retained evidence did
 not warrant it were lowered; eight more (L20, L68, L69, L114, L129,

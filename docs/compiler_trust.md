@@ -171,9 +171,7 @@ column: the mark renders inside the lean cell,
 `` `Collatz.L<n>.claim` (compiler) ``. The status cell keeps `(stale)` and the
 tier cell stays an integer.
 
-The card's standing paragraph (the `**Standing.**` paragraph here; the
-`## Current standing` section in the sibling repository) carries the compiler
-sentence:
+The card's standing paragraph carries the compiler sentence:
 
 > This proof assumes the compiler: its `native_decide` evaluations are admitted
 > as compiler axioms by the universal audit, which re-evaluates them on every
@@ -217,40 +215,18 @@ where the repository has one, otherwise the closing claim's standing paragraph â
 carries the disclosure sentence: "The accepted proof assumes the compiler under
 `docs/compiler_trust.md`; the kernel-only pass is owed for this closure."
 
-Here a full problem is a problem page under `wiki/problems/`
-([the conjecture](../wiki/problems/collatz/collatz_conjecture/_index.md) among
-them), whose claim page for the project's proof moves to `accepted` resting on
-the claim card, so that the problem's `status` and `claim` follow; a claim
-card's own flip to proved or refuted closes no problem. A closure of one of the
-four named sub-problems
-([L526](../wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/_index.md) no
-nontrivial T-cycles,
-[L527](../wiki/theory/spine_potential/L527_g1_tower_kill/_index.md) the g1 tower
-kill,
-[L528](../wiki/theory/spine_potential/L528_g2_prime_top_density_kill/_index.md)
-the g2 prime-top density kill,
-[L529](../wiki/theory/spine_potential/L529_no_divergent_orbit/_index.md) no
-divergent orbit) on a compiler-assumed claim is disclosed on its card and in the
-register the same way, but its pass waits for the conjecture's closure: until
-then, effort goes to the remaining sub-problems, and the compiler-assumed proof
-serves as a premise at its tier with the assumption stated. Any compiler-assumed
-claim a breakthrough rests on is also replicated: the same computation is rerun
-in a second, independent implementation (an evidence leg in another language, as
-the mathematics wiki does for its computed results) and, where feasible, under a
-second Lean toolchain version, and the replication is named beside the
-disclosure. The disclosure sentence goes in the problem page's `**Standing.**`
-paragraph, and the owed pass is recorded in
-`wiki/research/verification_obligations.md` under its own heading, naming each
-claim it covers. The pass replaces each `native_decide` by a kernel route
-(`decide +kernel`, accumulator twins, chunked declarations, under
+Any compiler-assumed claim a breakthrough rests on is also replicated: the same
+computation is rerun in a second, independent implementation (an evidence leg in
+another language, as the mathematics wiki does for its computed results) and,
+where feasible, under a second Lean toolchain version, and the replication is
+named beside the disclosure. The pass replaces each `native_decide` by a kernel
+route (`decide +kernel`, accumulator twins, chunked declarations, under
 [[lean_authoring]] Kernel-scale decide) until the claim's row lists no compiler
-axiom. The carry-over holds because the fidelity reviewer here reads
-`Collatz/Core.lean`, the claim's `Statement.lean`, its `Fidelity.lean` pins and
-the manifest pretty-print, never a proof file (the
-[Lean README](../lean/README.md)), so the pass changes nothing the record
-reviewed; a record whose frozen subject names proof modules takes a fresh review
-under its own rule. Like any change to the Lean build inputs, the pass leaves
-every other tier-2 warrant under the carry-forward rule.
+axiom. The carry-over holds when the fidelity record's frozen subject leaves out
+the proof files the pass changes; a record whose frozen subject names proof
+modules takes a fresh review under its own rule. Like any change to the Lean
+build inputs, the pass leaves every other tier-2 warrant under the carry-forward
+rule.
 
 ## Toolchain changes and removal
 
@@ -281,6 +257,34 @@ governs here.
 The policy rests on the owner's ruling: "Proofs using the compiler are fine.
 Only if we close a full problem will we try to make it bullet-proof and get rid
 of native_decide."
+
+A card's standing paragraph here is its `**Standing.**` paragraph.
+
+### Problem closure here
+
+A full problem is a problem page under `wiki/problems/`
+([the conjecture](../wiki/problems/collatz/collatz_conjecture/_index.md) among
+them), whose claim page for the project's proof moves to `accepted` resting on
+the claim card, so that the problem's `status` and `claim` follow; a claim
+card's own flip to proved or refuted closes no problem. The disclosure sentence
+goes in the problem page's `**Standing.**` paragraph, and the owed pass is
+recorded in `wiki/research/verification_obligations.md` under its own heading,
+naming each claim it covers. A closure of one of the four named sub-problems
+([L526](../wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/_index.md) no
+nontrivial T-cycles,
+[L527](../wiki/theory/spine_potential/L527_g1_tower_kill/_index.md) the g1 tower
+kill,
+[L528](../wiki/theory/spine_potential/L528_g2_prime_top_density_kill/_index.md)
+the g2 prime-top density kill,
+[L529](../wiki/theory/spine_potential/L529_no_divergent_orbit/_index.md) no
+divergent orbit) on a compiler-assumed claim is disclosed on its card and in
+that register the same way, but its pass waits for the conjecture's closure:
+until then, effort goes to the remaining sub-problems, and the compiler-assumed
+proof serves as a premise at its tier with the assumption stated. The fidelity
+reviewer here reads `Collatz/Core.lean`, the claim's `Statement.lean`, its
+`Fidelity.lean` pins and the manifest pretty-print, never a proof file (the
+[Lean README](../lean/README.md)), so the pass changes nothing the record
+reviewed.
 
 ### A candidate consumer
 

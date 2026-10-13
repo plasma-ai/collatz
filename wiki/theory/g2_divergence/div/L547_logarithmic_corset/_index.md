@@ -146,9 +146,9 @@ distinct from the author are not retained, so the description confers no
 tier. Freshly
 derived here from in-tree claims only — no external warrant is spent or
 inherited. L329, L330 and L335 read tier 1 in the live ledger on the
-refutation reviews filed under their `evidence/verify/` (L335 on
-`refutation_review_3/`); L343 reads tier 0 (lowered for want of a
-retained record of its own; all four read tier 1); the four
+refutation reviews filed under their `evidence/verify/` (L330 and L335
+on `refutation_review_3/`); L343 reads tier 0 (lowered for want of a
+retained record of its own; on 2026-09-17 all four read tier 1); the four
 are consumed at the standing on their own cards. On 2026-10-07 the
 proof's §7 per-group bound was corrected from \(k^{-(1+\varepsilon)}\) to
 \(Kk^{-(1+\varepsilon)}\), restoring the constant of the hypothesis on

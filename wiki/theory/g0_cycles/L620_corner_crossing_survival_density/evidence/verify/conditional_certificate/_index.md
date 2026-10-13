@@ -60,12 +60,19 @@ runs, tested inputs and limitations. Captured outputs document the
 assessment but do not replace rerunning the checks.
 
 [The editorial note](EDITORIAL_NOTE.md) records the filing changes. The
-frozen subject is the committed content as of 2026-09-12 at the paths the
-report names; the operating pages the reviewer read are recorded there as
-independence facts and are not part of the mathematical subject.
+frozen subject is the committed content as of 2026-09-12T01:20:11Z at the
+paths the report names; the operating pages the reviewer read are recorded
+there as independence facts and are not part of the mathematical subject.
+
+**In-place edits.** On 2026-10-13 `report.md` was edited in place: its
+reproduction recipe names the subject's paths under `collatz/theory/`, the
+root the tree carried at the frozen subject, where it had named
+`math/theory/`, and its three mentions of the frozen subject give the time
+2026-09-12T01:20:11Z, since files the recipe names changed later that day.
+The checks, findings and verdict are unchanged.
 
 **Read-set exposure.** The commission froze the whole claim folder as of
-2026-09-12 rather than a redacted subject, so the reviewer (a
+2026-09-12T01:20:11Z rather than a redacted subject, so the reviewer (a
 fresh-context session, Claude Fable 5.1) received, beyond the statement,
 proof and evidence, the card's Standing, Roadmap and Next paragraphs and
 the whole `verification_record.md`; those pages carried the account of the

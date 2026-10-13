@@ -248,10 +248,10 @@ law-comparison grid, and exact certificates for every display
 constant ([evidence/](evidence/)).
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter lists
-L335 among its fourteen tier-1 claims, its graded review of the repaired
-statement retained as refutation_review_2/, and records that the floor
-lane's kernel law L348 proves the Sturmian complexity bound in integers
-only, eliminating the circle-pinning machinery from the law]].
+L335 among its fourteen tier-1 claims, its graded review of the statement
+as frozen on 2026-10-07 retained as refutation_review_3/, and records that
+the floor lane's kernel law L348 proves the Sturmian complexity bound in
+integers only, eliminating the circle-pinning machinery from the law]].
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md).
 Tier 1 on a filed record: the `statement:` field, [_proof.md](_proof.md) and

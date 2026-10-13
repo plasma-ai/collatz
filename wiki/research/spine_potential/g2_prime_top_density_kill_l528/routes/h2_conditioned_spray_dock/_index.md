@@ -68,7 +68,7 @@ the H2 hypothesis must enter through a non-budget channel.
    it read tier 1) firing
    [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335]](f)
    (tier 1, on the acceptance record under its card's
-   `evidence/verify/refutation_review_2/`): the hover channel is
+   `evidence/verify/refutation_review_3/`): the hover channel is
    closed and the floor reduces to the SPRAY residual — capping
    block-entry counts R_j at O(2^j/(j^2 (log j)^{1+eps})).
 6. GAP — the H2-conditioned spray cap (owner: this program, jointly with

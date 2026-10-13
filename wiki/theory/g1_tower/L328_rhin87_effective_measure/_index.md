@@ -248,7 +248,11 @@ the evidence run checks a hash of the Wu page image, which it does
 not; section 4.2 now says Simons-de Weger's u0 = 0 application is read
 in the authors' 2010 revision. None of these changes touches the
 statement, a step of the derivation or `evidence/main.py`, so the
-record stays in force. Promotion to tier 2 would run only
+record stays in force. The Rhin 1987 PDF whose printed pages 159-161
+the record examined has not been held in the repository since
+2026-10-13, so the page images it cites are no longer reproducible
+from the tree; the record stands as examined. Promotion to tier 2
+would run only
 through the kernel.
 The known sharpening (an asymptotic exponent 7.6155 with no printed
 validity threshold, expected kill gain to roughly 2^173 if a

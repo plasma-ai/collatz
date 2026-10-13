@@ -27,8 +27,8 @@ no-nontrivial-cycles problem this is the conjecture: every positive orbit
 either enters a cycle or diverges, and the only cycle is to be {1, 2}.
 
 **Standing.** Open. No claim page is recorded, so the frontmatter carries
-the provisional values `status: open`, `claim: none`. No published result
-settles the problem. The stopping-time, density and counting results of
+`status: open`, `claim: none`, the standing zero claims derive. No published
+result settles the problem. The stopping-time, density and counting results of
 Terras 1976, Everett 1977, Krasikov–Lagarias 2003, Tao 2019 and Mazur 2026
 are recorded as partial claims on
 [[problems/collatz/collatz_conjecture/_index|the conjecture]]. Only the

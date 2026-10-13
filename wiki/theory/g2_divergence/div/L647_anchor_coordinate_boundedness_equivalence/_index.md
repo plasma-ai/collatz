@@ -164,9 +164,11 @@ lowering of 2026-09-17T20:31:07Z changed only standing prose); its text
 differs from the reviewed text only in the L683 tier gloss corrected on
 2026-10-07 (below), and `_proof.md` differs from the reviewed text only in
 its opening standing paragraph: that lowering changed its tier gloss on
-L10(a')/L115(i) to tier 0, and on 2026-10-07 the gloss was set to the
+L10(a')/L115(i) to tier 0; on 2026-10-07 the gloss was set to the
 ledger's tier 1 and the label "candidate proof awaiting adversarial audit"
-was replaced by the row's tier-0 standing, the proof steps unchanged.
+was replaced by the row's tier-0 standing; and on 2026-10-13 that standing
+named L115 beside L683 and the gloss was set to L10(a') tier 1 and L115(i)
+tier 0, the proof steps unchanged.
 MASTER and the prefix
 cylinders consume
 [[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]]/[[theory/models_computation/L115_bounded_excess_fragments/_index|L115]],

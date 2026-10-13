@@ -37,9 +37,7 @@ The journal PDF read identifies receipt on 8 September 1987 and revision on
 [doi:10.1017/S0143385700005629](https://doi.org/10.1017/S0143385700005629),
 printed in the Cambridge University Press footer.
 
-The canonical edition is
-the journal PDF,
-12 PDF pages. The copy read was
+The copy read was the journal PDF, 12 PDF pages,
 `rudolph_1990_x2_x3_invariant_measures.pdf`
 (463,520 bytes). The file carries only the publisher's download stamp and no
 copyright line; the publisher's article page shows "Copyright © Cambridge

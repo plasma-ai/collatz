@@ -23,8 +23,8 @@ law were not examined.
 
 - **Reviewer.** Fable 5.1, in a fresh, isolated review context. The reviewer
   is not L620's author and has not built on L620.
-- **Frozen subject.** The tree as it stood on 2026-09-12, extracted with
-  `git archive`. Paths:
+- **Frozen subject.** The tree as it stood on 2026-09-12T01:20:11Z,
+  extracted with `git archive`. Paths:
   `wiki/theory/g0_cycles/L620_corner_crossing_survival_density/`
   (`_index.md`, `_proof.md`, `evidence/_index.md`, `evidence/main.py`,
   `evidence/sigma3_exact.py`, `evidence/bracket_check.py`,
@@ -81,7 +81,8 @@ law were not examined.
   frozen statement frontmatter verbatim. The communication-instruction
   departure is disclosed above.
 - The dependency-standing read used the commissioned channel only:
-  `main` resolved to the pin itself, the tree as it stood on 2026-09-12, and
+  `main` resolved to the pin itself, the tree as it stood on
+  2026-09-12T01:20:11Z, and
   its `wiki/lemmas.md` shows L2 proved at tier 2 (`Collatz.L2.claim`),
   L369 proved at tier 1, L620 proved at tier 0. The frozen and current
   ledgers are byte-identical. No pending grade is known to this reviewer, so
@@ -281,7 +282,7 @@ from the pinned revision into a fresh directory:
 
     repo=$(git rev-parse --show-toplevel)
     subject_dir=$(mktemp -d)
-    git -C "$repo" archive <the tree as it stood on 2026-09-12> \
+    git -C "$repo" archive <the tree as it stood on 2026-09-12T01:20:11Z> \
       collatz/theory/g0_cycles/L620_corner_crossing_survival_density \
       collatz/theory/g0_cycles/L2_cycle_equation_admissibility/_index.md \
       collatz/theory/g0_cycles/L2_cycle_equation_admissibility/_proof.md \

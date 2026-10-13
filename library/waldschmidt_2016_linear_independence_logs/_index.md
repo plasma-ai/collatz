@@ -39,7 +39,7 @@ for rational integers b0, b1, b2 with B = max{|b1|, |b2|} >= 2,
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
 source ledger as one of its three agreeing restatements of Rhin's
 Proposition]] (log = ln throughout the notes; the B >= 2 validity
-condition explicit), which links this PDF directly.
+condition explicit), which cites this card.
 
 Read status: claims checked — the ch. 12 (p. 12-4) restatement of Rhin's bound
 read against the notes read by L328's source ledger, hypotheses named: B =
