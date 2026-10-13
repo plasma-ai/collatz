@@ -141,6 +141,11 @@ Theorem 6.1]]. That earlier theorem also concerns other positive targets not
 divisible by three; Mazur's theorem here does **not** supply a positive-density
 conclusion for every such target. Existing uses of the general-target theorem
 therefore cannot be replaced merely by substituting the new linear bound.
+The same author's later
+[[mazur_2026_positive_lower_density_predecessors/_index|predecessor-density
+note]] claims that conclusion separately, from this paper's estimates taken
+before the seed is specialized to reach 1; it gives no time bound, and its
+constants depend on the target and are not effective.
 The paper also distinguishes Tao's almost-bounded conclusion, whose allowed
 target tends to infinity, from reaching the fixed target 1.
 

@@ -202,9 +202,10 @@ above V, so the B_cyc branch is live until no-cycles is a theorem.
    is a T-count. Re-running the three-step bridge at m'' = T(m) is
    shorter and keeps the dependency list minimal: L9 plus literature
    -- no other in-tree claim is consumed.
-3. **What L83 adds.** The strongest exponent on record in this corpus for the
-   "nonempty B is large" shape (0.84, vs L81's certified 9/40 and L104's
-   certified 27/64), at the honest price named in the statement: T-count
+3. **What L83 adds.** The strongest exponent among this corpus's claim cards
+   for the "nonempty B is large" shape (0.84, vs L81's certified 9/40 and
+   L104's certified 27/64; the card's Record status notes an unrefereed
+   linear count), at the honest price named in the statement: T-count
    bridging, ineffective threshold in general, cycle-exclusion split, and
    numeric-LP constants on the effective branch. It also makes the exponent
    ladder's stakes concrete: closing the gap between the in-tree certified 27/64

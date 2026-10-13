@@ -2,12 +2,13 @@
 name: research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds
 desc: |
   Open door: prove density(B) = 0 through L9(d)'s predecessor-tree
-  decomposition. Mazur gives upper natural density(B) <= 1-c for
-  fixed c > 0; density zero and the required uniform alien-tree
-  upper bounds remain open. The residue-class/scaled-cutoff format
-  is insufficient at three identified channels; the live re-aim is
-  a within-window bound plus an excursion-control invariant, and
-  the closing input must be +1-specific.
+  decomposition. Mazur gives upper natural density(B) <= 1-c and
+  claims B empty or of positive lower density, so density zero would
+  be the conjecture; it and the uniform alien-tree upper bounds remain
+  open. The residue-class/scaled-cutoff format fails at three
+  identified channels; the live re-aim is a within-window bound
+  plus an excursion-control invariant, and the closing input must
+  be +1-specific.
 tags: []
 sources: []
 status: open
@@ -50,6 +51,15 @@ no conversion of Mazur's ordinary-step time bound. The native
 [[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]
 records the source theorem as an adaptation with a kernel proof and
 independently graded whole-statement fidelity, tier 2.
+
+[[../library/mazur_2026_positive_lower_density_predecessors/corollary_1_2|Mazur's
+predecessor-density corollary]] (claims checked; an unrefereed preprint
+whose Lean development is not built here) says that B is either empty
+or of positive lower natural density. If it holds, density zero for B
+in any of the four senses forces B to be empty, so this door's target
+is as strong as the conjecture rather than a step toward it. The
+missing inequality below keeps its shape; its conclusion would settle
+the whole problem.
 
 **The exact missing inequality.** By L9(d),
 B = union over m in S_V of PredTree(m) with S_V of natural density 0.

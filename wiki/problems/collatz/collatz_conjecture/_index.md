@@ -12,14 +12,14 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-08T02:00:39Z
+updated: 2026-10-13T12:04:38Z
 ---
 
 # The Collatz conjecture (the 3x+1 problem)
 
 [[problems/collatz/_index|..]]
 
-[[problems/collatz/collatz_conjecture/claims/_index|claims/]]: The 8 claim pages of the Collatz conjecture, one per claimant's result from
+[[problems/collatz/collatz_conjecture/claims/_index|claims/]]: The 9 claim pages of the Collatz conjecture, one per claimant's result from
 outside the project: the stopping-time and density theorems of Terras,
 Everett, Krasikov, Applegate and Lagarias, Krasikov and Lagarias, Tao and
 Mazur, every one a partial claim on an open problem.
@@ -32,7 +32,7 @@ Equivalently, for the shortcut map T(n) = n/2 for even n and (3n + 1)/2 for odd
 n, every positive T-orbit reaches the cycle {1, 2}; the two forms are the same
 problem, since T skips the halving that follows every odd step of C.
 
-**Standing.** Open: `status: open`, `claim: none`, derived from eight claim
+**Standing.** Open: `status: open`, `claim: none`, derived from nine claim
 pages, every one `partial`, none settling the problem. Accepted on refereed
 publication:
 [[problems/collatz/collatz_conjecture/claims/1976_01_01_terras|Terras 1976,
@@ -56,10 +56,14 @@ the adapted Lean proof:
 [[problems/collatz/collatz_conjecture/claims/2026_09_05_mazur|Mazur 2026, a
 positive natural lower density of starts reach 1 within (523/50) log n
 ordinary steps, the theorem the project adapted natively as L715]]. Claimed,
-an unrefereed preprint whose Lean development the corpus has not built:
+unrefereed preprints whose Lean developments the corpus has not built:
 [[problems/collatz/collatz_conjecture/claims/2026_07_21_mazur|Mazur 2026,
 natural density one of starts fall below any threshold tending to infinity
-within C_Coll log N ordinary steps]]. Applegate–Lagarias 1995 part I, the
+within C_Coll log N ordinary steps]];
+[[problems/collatz/collatz_conjecture/claims/2026_09_06_mazur|Mazur 2026, the
+predecessors of each positive target not divisible by 3 have positive lower
+natural density, so the starts that never reach 1 are either none or of
+positive lower density]]. Applegate–Lagarias 1995 part I, the
 tree-search paper whose weaker exponent 0.65 part II supersedes, shares the
 Applegate–Lagarias page, which lists both papers. Without a page: the
 Lagarias surveys and the two annotated bibliographies, which claim no
@@ -109,9 +113,11 @@ Partial results: [[../library/terras_1976_stopping_time_problem/_index|Terras
 [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|Krasikov–Lagarias
 2003]], [[../library/tao_2019_almost_all_orbits/_index|Tao 2019]],
 [[../library/mazur_2026_positive_density_log_time/_index|Mazur 2026, the
-positive-density paper]] and
-[[../library/mazur_2026_natural_density_log_time/_index|its natural-density
-companion]]. Hardness fences on the generalized problem, which say nothing
+positive-density paper]],
+[[../library/mazur_2026_positive_lower_density_predecessors/_index|its
+predecessor-density companion]] and
+[[../library/mazur_2026_natural_density_log_time/_index|the natural-density
+paper]]. Hardness fences on the generalized problem, which say nothing
 about the conjecture itself, are recorded on
 [[../library/kurtz_simon_2007_generalized_collatz_undecidability/_index|the
 Kurtz–Simon card]] and

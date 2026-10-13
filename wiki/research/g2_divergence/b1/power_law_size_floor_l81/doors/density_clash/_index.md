@@ -3,11 +3,13 @@ name: research/g2_divergence/b1/power_law_size_floor_l81/doors/density_clash
 desc: |
   Open door: push the uniform floor exponent theta to 1 (positive
   lower density of B somewhere) and pair it with a density ceiling on
-  B to conclude B is empty; no zero-density statement about B is
-  known, so the ceiling is itself open. Fenced twice: counting-grade
-  inputs alone cannot force that ceiling (relabeling covariance +
-  two-track witness), and the missing invariant is +1-specific -- the
-  named candidate is excursion control.
+  B to conclude B is empty; Mazur claims the exponent half (positive
+  lower density of a nonempty B) ineffectively, and no zero-density
+  statement about B is known.
+  Fenced twice: counting-grade inputs alone cannot force that ceiling
+  (relabeling covariance + two-track witness), and the missing
+  invariant is +1-specific -- the named candidate is excursion
+  control.
 tags: []
 sources: []
 status: open
@@ -40,6 +42,18 @@ open. So the gap to a contradiction is two things: the exponent (L81's theta =
 9/40 and the sharpened 27/64 of
 [[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104]] are far
 from 1) and a density ceiling on B, which is itself open.
+
+The exponent half has a claimed answer outside the ladder.
+[[../library/mazur_2026_positive_lower_density_predecessors/corollary_1_2|Mazur's
+predecessor-density corollary]] (claims checked; an unrefereed preprint
+whose Lean development is not built here) gives a nonempty B positive
+lower natural density, with a constant that is not effective and does
+not come from a uniform floor. If it holds, the clash needs only the
+ceiling: any zero-density statement about B, even lower natural
+density zero, would prove B empty. The ceiling is therefore as hard as
+the conjecture, and the fences below, which bound what can force it,
+are unchanged. A certified uniform theta still matters to the ladder
+for its effective constants, not to this clash.
 
 Two fences bound what can walk through this door:
 

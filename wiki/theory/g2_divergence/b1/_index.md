@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:36:25Z
-updated: 2026-10-07T20:36:59Z
+updated: 2026-10-13T12:04:38Z
 ---
 
 # theory/g2_divergence/b1
@@ -178,7 +178,7 @@ floor: the two lower edges cross, and the crossing is exact.
 Proved.
 
 [[theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83_asymptotic_size_floor/]]: L83 (asymptotic size floor at 0.84): a nonempty bad set B forces
-N_B(x) >= x^0.84 for all sufficiently large x -- the record
+N_B(x) >= x^0.84 for all sufficiently large x -- the refereed
 literature exponent, imported from Krasikov-Lagarias 2003 through
 a three-step bridge to the T-successor target m'' = (3m+1)/2 of
 the S_V witness. Part (b) is unconditional but ineffective; part

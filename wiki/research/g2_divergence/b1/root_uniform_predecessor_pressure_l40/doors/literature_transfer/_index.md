@@ -51,7 +51,16 @@ T-orbit values are a subsequence of C-orbit values, so
 Pred_T(m) subset Pred_C(m) and either bound transfers to P_m in the
 >= direction (Theorem 2.2's only for roots m == 2 (mod 3) off T-cycles).
 The transfer route thus yields a C-statement at exponent 0.84 -- far
-above anything the ladder in this area certifies.
+above anything the ladder in this area certifies. A C-native linear
+statement has a claimed source:
+[[../library/mazur_2026_positive_lower_density_predecessors/theorem_1_1|Mazur's
+predecessor-density theorem]] (claims checked; an unrefereed preprint
+whose Lean development is not built here) gives P_m(x) >= c_m x for
+all large x, positive lower natural density of Pred(m), for every
+root m with 3 nmid m, cycle members included, with c_m and the
+threshold depending on m and not effective. Loss (1) below applies to
+it unchanged; losses (2) and (3) do not, but its own standing is
+weaker than the refereed import's.
 
 **Why it was not taken.** Three losses, each fatal to the intended
 use. (1) Effectivity: Theorem 6.1's threshold is ineffective, and a

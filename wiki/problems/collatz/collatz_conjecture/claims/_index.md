@@ -2,14 +2,14 @@
 name: problems/collatz/collatz_conjecture/claims
 title: Claims on the Collatz conjecture
 desc: |
-  The 8 claim pages of the Collatz conjecture, one per claimant's result from
+  The 9 claim pages of the Collatz conjecture, one per claimant's result from
   outside the project: the stopping-time and density theorems of Terras,
   Everett, Krasikov, Applegate and Lagarias, Krasikov and Lagarias, Tao and
   Mazur, every one a partial claim on an open problem.
 tags: []
 sources: []
 created: 2026-10-07T05:20:48Z
-updated: 2026-10-13T07:26:33Z
+updated: 2026-10-13T12:01:08Z
 ---
 
 # Claims on the Collatz conjecture
@@ -47,6 +47,11 @@ within C_Coll log N steps, C_Coll < 436. Unrefereed, unbuilt here; partial.
 [[problems/collatz/collatz_conjecture/claims/2026_09_05_mazur|2026_09_05_mazur]]: Mazur's Theorem 1.1 (ProofAtlas, version 2) that with a fixed explicit c > 0
 and cutoff X0 at least cX starts below every X >= X0 reach 1 within
 (523/50) log n ordinary steps. Formalized as L715; unrefereed; partial.
+
+[[problems/collatz/collatz_conjecture/claims/2026_09_06_mazur|2026_09_06_mazur]]: Mazur's Theorem 1.1 (ProofAtlas, manuscript 1.0) that each positive target
+not divisible by 3 has at least c_a X ordinary-map predecessors below every
+large X, so the starts not reaching 1, if any, have positive lower density.
+Unrefereed, unbuilt here; partial.
 
 ***
 

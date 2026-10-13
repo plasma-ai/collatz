@@ -49,6 +49,15 @@ preserves restricted histories through the conversion to counts. A potential
 bridge would establish arithmetic access from arbitrary starts to the favorable
 set, or a covering property of those inverse histories. Neither bridge, nor a
 positive-density conclusion for every target, is supplied by the source.
+Then read the same author's
+[[mazur_2026_positive_lower_density_predecessors/_index|predecessor-density
+note]] (claims checked; proof not verified), which reruns the construction
+from a seed reaching any target a with 3 ∤ a and claims positive lower natural
+density for the predecessors of every such target, without a clock or
+effective constants. Because failing to reach 1 is invariant along orbits, its
+corollary makes the nonconvergent starts empty or of positive lower density.
+It gives no access from an arbitrary start either: it counts the starts that
+reach a target, not where a given start goes.
 
 A concrete bridge question is whether non-descending starts can be placed in
 arithmetic classes with a uniform conditional estimate, and whether recurrence

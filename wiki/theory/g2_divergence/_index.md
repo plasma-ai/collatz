@@ -856,7 +856,11 @@ push starts warm. **The backward-tree equidistribution tool**
 (promise grade A at proposal; never funded): a certified counting
 exponent 1 - eps for every eps > 0 on the backward tree — strictly
 above the classical 0.84, explicitly NOT density one and not
-no-divergence. Priced first increment: the j <= 12 certified gap
+no-divergence. (An ineffective exponent 1 for every target not
+divisible by 3 is claimed in
+[[../library/mazur_2026_positive_lower_density_predecessors/theorem_1_1|Mazur's
+unrefereed predecessor-density note]]; the tool's object stays the
+certified exponent.) Priced first increment: the j <= 12 certified gap
 pipeline plus the counting LP re-run on certified occupation
 inputs, under a binding reading — the certified object is uniform
 k-step character-sum contraction restricted to conductors up to
