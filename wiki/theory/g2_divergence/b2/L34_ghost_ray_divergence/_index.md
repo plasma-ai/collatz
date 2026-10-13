@@ -235,8 +235,8 @@ this filing; if either later falls to tier 0 for want of a retained
 record rather than by refutation, this acceptance stays in force and this
 card discloses the premise's live standing. L35 is cited only in the
 proof's Honesty notes, is not a dependency and carries no step of
-(a)-(d). An earlier review described on this card (the statement audited
-clause for clause against the row of record, every
+(a)-(d). An earlier review described on this card through 2026-09-18 (the
+statement audited clause for clause against the row of record, every
 load-bearing constant re-derived by hand, the depends_on edges checked
 for circularity, the negative control confirmed on the exact 3,689-point
 count, four original attacks -- a recount of the counterexample ray by

@@ -197,7 +197,7 @@ on the inhabited 3n-1 cousin, the evidence rerun in both modes, and ten planted
 mutants of `main.py`. A separately spawned fresh-context grader (Claude Fable
 5.1; `grade.md`) graded that report **PASS** and asserted tier 1 for L9 as of
 2026-09-18. The statement, proof and `evidence/main.py` were unchanged from
-2026-09-18 until that correction (checked again on 2026-10-03), and that filing
+2026-09-18 until that correction, and that filing
 changed on this card only the `tier:` field, this paragraph and the Roadmap (the
 evidence index gained the `verify/` row). That review's four findings were
 precision items, none load-bearing: the floor clause "every n <= 2^68 reaches 1

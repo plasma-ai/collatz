@@ -46,10 +46,11 @@ path); (3) the advertised 92-rotation certificate / two-verifier
 record is not preserved in the evidence tree. Repair shapes: restate
 the rung claims in the profile-block statistic or prove the
 dictionary to L370's; rebase the witness script path; either preserve
-or withdraw the 92-rotation record sentence. No tier moves. As of
-2026-10-07 the witness script resolves the corner_window profiles relative to
-its own location, the shape of repair (2), but no rerun is recorded; the
-92-rotation sentence below is qualified as unretained pending repair (3).
+or withdraw the 92-rotation record sentence. No tier moves. On
+2026-10-07 the 92-rotation sentence below was qualified as unretained
+pending repair (3). The witness script's hard-coded path (its lines
+27-28) was replaced on 2026-08-05 by one relative to its own location,
+the shape of repair (2), but no rerun is recorded.
 
 ## The mechanism
 

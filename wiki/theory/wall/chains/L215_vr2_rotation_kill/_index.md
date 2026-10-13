@@ -159,10 +159,10 @@ characterized sharply by L214" to that refinement "characterized
 sharply by L214 at 2-adic residues; at 3-adic residues L214 supplies
 Corollary M3's affine relabeling only", since L214's sharp
 per-residue results (Theorem K1(3), Theorem K2, Lemma Q) read
-v_0 mod 2^k. The proof's Lemma R(ii) parity step was
+v_0 mod 2^k. On 2026-10-07 the proof's Lemma R(ii) parity step was
 corrected from "2^E - 1 == 3 mod 8 for E >= 2" (false for E >= 3,
 where 2^E - 1 == 7 mod 8) to "2^E - 1 is odd, so (2^E - 1)/3 is
-odd". The proof's VR3 reduction was corrected from
+odd". On 2026-10-07 the proof's VR3 reduction was corrected from
 "the maximal valid VR3 family is exactly the mu table" to the
 maximal valid floor per (class, residue mod 3^j), whose minimum over
 residues is mu_c(r, E), with the per-residue refinement attributed to

@@ -171,8 +171,8 @@ this card's tier line, `updated:` stamp and body, that separator line, the
 suggests is an open Roadmap item, an edit to a reviewed byte disclosed here
 when made. `depends_on` is empty and the proof cites no claim, so no
 premise's standing can make this acceptance stale. An earlier review
-described on this card left no retained record and conferred no tier; the
-on-page discharge of the exponential-moment bound it
+described on this card through 2026-09-18 left no retained record and
+conferred no tier; the on-page discharge of the exponential-moment bound it
 described is part of the text this record reviewed. No Lean declaration
 exists for this claim in this tree.
 
