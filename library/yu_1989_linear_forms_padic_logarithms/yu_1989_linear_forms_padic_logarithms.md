@@ -112,7 +112,7 @@ $$
 
 and keep the notations $D$, $\mathfrak p$, $p$, $e_{\mathfrak p}$, $f_{\mathfrak p}$, $N\mathfrak p=N_{K/Q}\mathfrak p$ and $\operatorname{ord}_{\mathfrak p}$ introduced above. Denote by $K_{\mathfrak p}$ the completion of $K$ with respect to the (additive) valuation $\operatorname{ord}_{\mathfrak p}$, and the completion of $\operatorname{ord}_{\mathfrak p}$ will be denoted again by $\operatorname{ord}_{\mathfrak p}$. Now let $\Sigma$ be an algebraic closure of $Q_p$. Write $C_p$ for the completion of $\Sigma$ with respect to its valuation, which is the unique extension of the valuation $|\ |_p$ of $Q_p$. Denote by $\operatorname{ord}_p$ the additive form of the valuation of $C_p$. According to Hasse [17], pp.
 
-298–302, we can embed $K_{\mathfrak p}$ into $C_p$; there exists a $Q$-isomorphism $\sigma$ from $K$ into $\Sigma$ such that $K_{\mathfrak p}$ is value-isomorphic to $Q_p(\sigma(K))$, whence we can identify $K_p$ with $Q_p(\sigma(K))$. Obviously,
+298–302, we can embed $K_{\mathfrak p}$ into $C_p$; there exists a $Q$-isomorphism $\sigma$ from $K$ into $\Sigma$ such that $K_{\mathfrak p}$ is value-isomorphic to $Q_p(\sigma(K))$, whence we can identify $K_{\mathfrak p}$ with $Q_p(\sigma(K))$. Obviously,
 
 $$
 \operatorname{ord}_{\mathfrak p}\beta=e_{\mathfrak p}\operatorname{ord}_p\beta

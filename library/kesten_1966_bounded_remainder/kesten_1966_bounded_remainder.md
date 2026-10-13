@@ -61,7 +61,7 @@ and
 
 $$
 (1.6)\quad q'_{n+1}=q'_{n+1}(\xi)=a'_{n+1}q_n+q_{n-1}
-=q_{n+1}+\frac{q_n}{a'_{n+2}}=\frac{q_{n+2}}{a'_{n+2}}.
+=q_{n+1}+\frac{q_n}{a'_{n+2}}=\frac{q'_{n+2}}{a'_{n+2}}.
 $$
 
 As in Ostrowski [9], one can expand $N$ as
@@ -148,7 +148,7 @@ $$
 \begin{cases}
 0 & \text{if }x<1,\\
 \frac{12}{\pi^2}\displaystyle\int_{x^{-1}}^{1}\frac{xt-1}{t}\log\frac{x(2t-1)}{xt-1}\,dt+\frac{12}{\pi^2}\displaystyle\int_{x^{-1}}^{1}\frac{\log xt}{t}\,dt & \text{if }1\leq x\leq2,\\
-=\frac{12}{\pi^2}\displaystyle\int_{1-x^{-1}}^{1}\frac{xt-1}{t}\log\frac{x(2t-1)}{xt-1}\,dt+\frac{12}{\pi^2}\displaystyle\int_{1/2}^{1-x^{-1}}\frac{1}{t}\log\frac{t}{1-t}\,dt+\\
+\frac{12}{\pi^2}\displaystyle\int_{1-x^{-1}}^{1}\frac{xt-1}{t}\log\frac{x(2t-1)}{xt-1}\,dt+\frac{12}{\pi^2}\displaystyle\int_{1/2}^{1-x^{-1}}\frac{1}{t}\log\frac{t}{1-t}\,dt\\
 \qquad+\frac{12}{\pi^2}\displaystyle\int_{1-x^{-1}}^{1}\frac{\log xt}{t}\,dt & \text{if }2<x.
 \end{cases}
 $$
