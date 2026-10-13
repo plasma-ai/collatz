@@ -147,7 +147,7 @@ $$
 C^{k_i+1}(n_i')=a\cdot 3^{k_i}+\frac{3^{k_i}-1}{4}=C^{k_i+2}(n_i).
 $$
 
-\hfill$\square$
+$\square$
 
 *Remark 10.* From this lemma we also get a small result for unbounded Collatz sequences:
 
@@ -281,7 +281,7 @@ T(n_i)+T(n_{i+1})+T(n_{i+2})&<\left(\frac{19}{9}+\frac{560}{243}\right)\cdot\fra
 \end{aligned}
 $$
 
-\hfill $\square$
+$\square$
 
 With this, we also get a similar but slightly better result than with Lemma 12:
 
@@ -313,7 +313,7 @@ $$
 \sum_{i=1}^{m_1}T(n_i)<\frac{97(m_1-2)}{54}\cdot\frac{1}{X_0}+\frac{89}{18}\cdot\frac{1}{X_0}=\frac{97m_1+73}{54}\cdot\frac{1}{X_0}.
 $$
 
-\hfill $\square$
+$\square$
 
 ## 3 On Collatz $m$-cycles
 

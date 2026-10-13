@@ -436,8 +436,8 @@ To prove the converse, it suffices to see that $e_m\in\overline{C^*(T_1,T_2)e_n}
 
 $$
 \begin{aligned}
-(T_{i_1}T_{i_2}\cdots T_{i_k})e_m&=e_{f^k(m)}, \tag{29}\\
-(T_{j_1}T_{j_2}\cdots T_{j_l})e_n&=e_{f^l(n)}. \tag{30}
+(T_{i_1}T_{i_2}\cdots T_{i_k})e_m&=e_{f^k(m)}, \qquad (29)\\
+(T_{j_1}T_{j_2}\cdots T_{j_l})e_n&=e_{f^l(n)}. \qquad (30)
 \end{aligned}
 $$
 
@@ -656,8 +656,8 @@ In this subsection, we formulate the Collatz conjecture as a problem of operator
 
 $$
 \begin{aligned}
-N_{1}&=\{n\in\mathbb{N}\mid n\equiv 1,5\pmod{6}\}, \tag{35}\\
-N_{2}&=f(N_{1})=\{n\in\mathbb{N}\mid n\equiv 4,16\pmod{18}\}. \tag{36}
+N_{1}&=\{n\in\mathbb{N}\mid n\equiv 1,5\pmod{6}\}, \qquad (35)\\
+N_{2}&=f(N_{1})=\{n\in\mathbb{N}\mid n\equiv 4,16\pmod{18}\}. \qquad (36)
 \end{aligned}
 $$
 
@@ -689,9 +689,9 @@ Notice that $N_1=\{n\in\mathbb{N}\mid n\equiv 1,5\pmod{6}\}=\{n\in\mathbb{N}\mid
 
 From the above, we can obtain the conclusion. $\square$
 
-**Proposition 4.3.3** (Transformation of the Collatz conjecture). *The Collatz conjecture holds if and only if $1\in\orb(n;P)$ for every $n\in N_1\cup N_2$.*
+**Proposition 4.3.3** (Transformation of the Collatz conjecture). *The Collatz conjecture holds if and only if $1\in\operatorname{orb}(n;P)$ for every $n\in N_1\cup N_2$.*
 
-*Proof.* Assume that the Collatz conjecture holds. For every $n\in N_1\cup N_2$, $1\in\orb(n;f)$ and $\orb(n;f)$ is a finite set. Since $\orb(n;P)\subseteq\orb(n;f)$, it follows that $\orb(n;P)$ is finite. Then, there are integers $l<m\in\mathbb{N}$ such that
+*Proof.* Assume that the Collatz conjecture holds. For every $n\in N_1\cup N_2$, $1\in\operatorname{orb}(n;f)$ and $\operatorname{orb}(n;f)$ is a finite set. Since $\operatorname{orb}(n;P)\subseteq\operatorname{orb}(n;f)$, it follows that $\operatorname{orb}(n;P)$ is finite. Then, there are integers $l<m\in\mathbb{N}$ such that
 
 $$
 P^l(n)=P^m(n). \tag{37}
@@ -703,9 +703,9 @@ $$
 k=P^{m-l}(k)=P^{2(m-l)}(k)=\cdots=P^{N(m-l)}(k)\in\{1,2,4\}.
 $$
 
-Because $k$ is in $N_1\cup N_2$, $k\neq 2$. Since $P(4)=1$, $1\in\orb(n;P)$.
+Because $k$ is in $N_1\cup N_2$, $k\neq 2$. Since $P(4)=1$, $1\in\operatorname{orb}(n;P)$.
 
-Let us prove the converse. For every $n\in\mathbb{N}$, there is a positive integer $m\in\mathbb{N}$ such that $f^m(n)\in N_1$. By assumption, $1\in\orb(f^m(n);P)$ and $\orb(f^m(n);P)\subseteq\orb(n;f)$ implies that the Collatz conjecture holds. $\square$
+Let us prove the converse. For every $n\in\mathbb{N}$, there is a positive integer $m\in\mathbb{N}$ such that $f^m(n)\in N_1$. By assumption, $1\in\operatorname{orb}(f^m(n);P)$ and $\operatorname{orb}(f^m(n);P)\subseteq\operatorname{orb}(n;f)$ implies that the Collatz conjecture holds. $\square$
 
 Consider the Hilbert space $\mathcal{H}$ whose C.O.N.S. is $\{e_n\}_{n\in N_1\cup N_2}$. We define $T_1,T_2\in\mathcal{B}(\mathcal{H})$ by:
 
@@ -823,7 +823,7 @@ $$
 P^{2k}(n)\in N_{1}. \tag{42}
 $$
 
-If the Collatz conjecture holds, then $1\in\orb(n;P)$ by Proposition 4.3.3. It follows that $P^{2k}(n)\in\{1,4\}$ for sufficiently large $k\in\mathbb{N}$. Since $P^{2k}(n)\in N_{1}$, $P_{2k}(n)=1$. Then,
+If the Collatz conjecture holds, then $1\in\operatorname{orb}(n;P)$ by Proposition 4.3.3. It follows that $P^{2k}(n)\in\{1,4\}$ for sufficiently large $k\in\mathbb{N}$. Since $P^{2k}(n)\in N_{1}$, $P_{2k}(n)=1$. Then,
 
 $$
 (T_{2}T_{1})^{k}e_{n}=e_{1}. \tag{43}
@@ -897,7 +897,7 @@ Hereinafter, we will assume that $f$ satisfies the bounded condition. Now, we ge
 
 **Problem 5.1.3.** For given $X$ and $f$, does it hold that $x\sim y$ for every $x,y\in X$?
 
-It is easy to see that this problem does not have an affirmative answer for every $f$ satisfying the bounded condition. When $f=\id_X$, $f$ satisfies the bounded condition and $x\sim y$ implies $x=y$. This gives a counterexample. Thus, our interests are when the statement of the problem is true for $f$ and how we can verify the statement is true or false for $f$.
+It is easy to see that this problem does not have an affirmative answer for every $f$ satisfying the bounded condition. When $f=\operatorname{id}_X$, $f$ satisfies the bounded condition and $x\sim y$ implies $x=y$. This gives a counterexample. Thus, our interests are when the statement of the problem is true for $f$ and how we can verify the statement is true or false for $f$.
 
 In order to formulate this problem by operator theory, let $\mathcal{H}$ be a Hilbert space on $\mathbb{C}$ with $\dim\mathcal{H}=\aleph_0$ and $\{e_x\}_{x\in X}$ be a C.O.N.S. for $\mathcal{H}$. We define $T:\mathcal{H}\to\mathcal{H}$ by:
 
@@ -957,7 +957,7 @@ When $w\in f^{-1}(z)$, it holds that $w\sim z$. This implies that $w\sim x$ and 
 
 **Corollary 5.1.6.** If $C^*(T)$ has no non-trivial reducing subspaces, then $x\sim y$ for every $x,y\in X$.
 
-*Proof.* From Theorem 3.4.6, if $C^{*}(T)$ has no non-trivial reducing subspaces, then every $a\in\mathcal{H}\backslash\{0\}$ is a cyclic vector for $C^{*}(T)$. Let $a=e_x$ for some $x\in X$. Then $x\sim y$ for every $x,y\in X$ by Theorem 5.1.5. \hfill$\Box$
+*Proof.* From Theorem 3.4.6, if $C^{*}(T)$ has no non-trivial reducing subspaces, then every $a\in\mathcal{H}\backslash\{0\}$ is a cyclic vector for $C^{*}(T)$. Let $a=e_x$ for some $x\in X$. Then $x\sim y$ for every $x,y\in X$ by Theorem 5.1.5. $\Box$
 
 Next, we define $k$ partial isometries $T_1,T_2,\cdots,T_k\in\mathcal{B}(\mathcal{H})$ by:
 
@@ -1027,7 +1027,7 @@ e_y=(T_{i_1}T_{i_2}\cdots T_{i_m})^{*}e_{f^m(y)}
 =(T_{i_1}T_{i_2}\cdots T_{i_m})^{*}(T_{j_1}T_{j_2}\cdots T_{j_n})e_x.
 $$
 
-Therefore, it holds that $e_y\in\overline{C^{*}(T_1,T_2,\cdots,T_k)e_x}$, which completes the proof. \hfill$\Box$
+Therefore, it holds that $e_y\in\overline{C^{*}(T_1,T_2,\cdots,T_k)e_x}$, which completes the proof. $\Box$
 
 From the former lemma, we obtain the following theorem and corollary.
 
@@ -1305,14 +1305,14 @@ Let $\mathcal{H}$ be a Hilbert space with $\dim\mathcal{H}=\aleph_0$ and $\{e_n\
 
 $$
 \begin{aligned}
-T_1e_n&=\begin{cases}e_{P(n)},&n\in N_1,\\0,&n\in N_2,\end{cases} \tag{67}\\
-T_2e_n&=\begin{cases}0,&n\in N_1,\\e_{P(n)},&n\in N_2.\end{cases} \tag{68}
+T_1e_n&=\begin{cases}e_{P(n)},&n\in N_1,\\0,&n\in N_2,\end{cases} \qquad (67)\\
+T_2e_n&=\begin{cases}0,&n\in N_1,\\e_{P(n)},&n\in N_2.\end{cases} \qquad (68)
 \end{aligned}
 $$
 
 and $S_1,S_2\in\mathcal{B}(\mathcal{H})$ as $S_1=T_1^*T_2^*,S_2=T_2^*$. Then, $C^*(T_1,T_2)=C^*(S_1,S_2)$ is isomorphic to the Cuntz algebra $\mathcal{O}_2$.
 
-For every $n\in\mathbb{N}$, $\orb(n;f_q)$ includes an even number $qm+1$ for some odd number $m\in\mathbb{N}$. Let $x\in\mathbb{N}$ be the positive number satisfying that $2^{-x}(qm+1)$ is an odd number. Since $1+q^2\equiv(1+q)^l\pmod{2q^2}$ for some $l\in\mathbb{N}$ and $1+q=2^k$, there exists $l'\in\mathbb{N}$ such that $l'>x$ and $2^{l'}\equiv1+q^2\pmod{2q^2}$. It follows that $2^{l'+1}\equiv2+2q^2\equiv2\pmod{2q^2}$. For $qm+1$, there exists $l''\in\mathbb{N}$ such that $qm+1\equiv(1+q)^{l''}\pmod{2q^2}$. Then,
+For every $n\in\mathbb{N}$, $\operatorname{orb}(n;f_q)$ includes an even number $qm+1$ for some odd number $m\in\mathbb{N}$. Let $x\in\mathbb{N}$ be the positive number satisfying that $2^{-x}(qm+1)$ is an odd number. Since $1+q^2\equiv(1+q)^l\pmod{2q^2}$ for some $l\in\mathbb{N}$ and $1+q=2^k$, there exists $l'\in\mathbb{N}$ such that $l'>x$ and $2^{l'}\equiv1+q^2\pmod{2q^2}$. It follows that $2^{l'+1}\equiv2+2q^2\equiv2\pmod{2q^2}$. For $qm+1$, there exists $l''\in\mathbb{N}$ such that $qm+1\equiv(1+q)^{l''}\pmod{2q^2}$. Then,
 
 $$
 \begin{aligned}
@@ -1322,7 +1322,7 @@ $$
 \end{aligned}
 $$
 
-Hence, $2^{-x}(qm+1)\in\orb(n;f_q)\cap N_1$, and so $\orb(n;f_q)\cap(N_1\cup N_2)\ne\emptyset$. Furthermore, $1$ is a periodic point for $f_q$ satisfying $\orb(1;P)=\orb(1;f_q)\cap(N_1\cup N_2)$. According to proposition 5.4.1, 5.4.2, $n\sim m$ by $f_q$ for every $n,m\in\mathbb{N}$ if and only if $n\sim m$ by $P$ for every $n,m\in N_1\cup N_2$.
+Hence, $2^{-x}(qm+1)\in\operatorname{orb}(n;f_q)\cap N_1$, and so $\operatorname{orb}(n;f_q)\cap(N_1\cup N_2)\ne\emptyset$. Furthermore, $1$ is a periodic point for $f_q$ satisfying $\operatorname{orb}(1;P)=\operatorname{orb}(1;f_q)\cap(N_1\cup N_2)$. According to proposition 5.4.1, 5.4.2, $n\sim m$ by $f_q$ for every $n,m\in\mathbb{N}$ if and only if $n\sim m$ by $P$ for every $n,m\in N_1\cup N_2$.
 
 (ii) ($3x+d$-function) Let $d>0$ be an odd integer and $k\geq 0$ be the integer satisfying that $3^k\mid d$ and $3^{k+1}\nmid d$. Define $N_1=\{n\in\mathbb{N}\mid n\equiv 3^k,5\cdot3^k\pmod{6\cdot3^k}\}$ and $N_2=f_d(N_1)=\{n+d\mid n\in\mathbb{N},n\equiv 3\cdot3^k,15\cdot3^k\pmod{18\cdot3^k}\}$. Consider the first-return map for $f_d$ on $N_1\cup N_2$, denoted by $P$. It follows that $P(N_1)=N_2$. Since $\{n\pmod{18\cdot3^k}\mid n\in\mathbb{N},\gcd(n,18\cdot3^k)=2\cdot3^k\}=\{2^l\cdot3^k\pmod{18\cdot3^k}\mid1\leq l\leq6\}$, for every $n\in N_1\cup N_2$, there exists sufficiently large $m\in\mathbb{N}$ such that $2^mn\in N_2$.
 

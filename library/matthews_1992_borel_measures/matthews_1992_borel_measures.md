@@ -211,9 +211,9 @@ EXAMPLE 3.1. The mapping $T(x)=x/2$ if $x$ is even, $T(x)=(5x-3)/2$ if $x$ is od
 
 There are two projective systems of ergodic sets. We have, for example,
 
-(a) $\Phi_{15,5}(3\widehat{\mathbb{Z}}\setminus 5\widehat{\mathbb{Z}})=\widehat{\mathbb{Z}}\setminus 5\widehat{\mathbb{Z}}$; \qquad (b) $\Phi_{15,5}((\widehat{\mathbb{Z}}\setminus 3\widehat{\mathbb{Z}})\setminus 5\widehat{\mathbb{Z}})=\widehat{\mathbb{Z}}\setminus 5\widehat{\mathbb{Z}}$;
+(a) $\Phi_{15,5}(3\widehat{\mathbb{Z}}\setminus 5\widehat{\mathbb{Z}})=\widehat{\mathbb{Z}}\setminus 5\widehat{\mathbb{Z}}$; (b) $\Phi_{15,5}((\widehat{\mathbb{Z}}\setminus 3\widehat{\mathbb{Z}})\setminus 5\widehat{\mathbb{Z}})=\widehat{\mathbb{Z}}\setminus 5\widehat{\mathbb{Z}}$;
 
-(c) $\Phi_{15,3}(3\widehat{\mathbb{Z}}\setminus 5\widehat{\mathbb{Z}})=3\widehat{\mathbb{Z}}$; \qquad (d) $\Phi_{15,3}((\widehat{\mathbb{Z}}\setminus 3\widehat{\mathbb{Z}})\setminus 5\widehat{\mathbb{Z}})=\widehat{\mathbb{Z}}\setminus 3\widehat{\mathbb{Z}}$.
+(c) $\Phi_{15,3}(3\widehat{\mathbb{Z}}\setminus 5\widehat{\mathbb{Z}})=3\widehat{\mathbb{Z}}$; (d) $\Phi_{15,3}((\widehat{\mathbb{Z}}\setminus 3\widehat{\mathbb{Z}})\setminus 5\widehat{\mathbb{Z}})=\widehat{\mathbb{Z}}\setminus 3\widehat{\mathbb{Z}}$.
 
 EXAMPLE 3.2. The mapping $T(x)=7x/2$ if $x$ is even, $T(x)=(7x+3)/2$ if $x$ is odd. Here $\Delta=3$ and there are infinitely many ergodic sets:
 

@@ -1007,7 +1007,7 @@ $$
 5=m\leq\frac{\log 8+(4G/\pi)}{\log 8-69/50}=4.640395\ldots,
 $$
 
-a contradiction. \hfill$\square$
+a contradiction. $\square$
 
 2.11.12. *Some mixed periods.* We give an application to irrationality of the theorem we just proved.
 
@@ -1966,7 +1966,7 @@ $$L_{n,k}\leq\exp\left(\left(\sum_{h=1}^{\lfloor 1/\gamma\rfloor-1}\frac{1}{h}\r
 
 where $\gamma=k/n$ and and if $k=0$, $\gamma=0$, the above formula is to be interpreted as $\exp(o(n))$. The error term $o(n)$ in this upper bound is uniform.
 
-**Basic Remark 5.0.2.** If $k\geq n/2$, then $[1,2,\ldots,n]=[(n-k),\ldots,n]$, because if $p\leq n$ then some multiple of $p$ lies in $[n/2,n]$. Hence $L_{n,k}$ does not depend on $k within this range. With $\gamma = k/n$ and $n \to \infty$, the exponent in this inequality in terms of $\gamma$ as a multiple of $n$ is given in Figure 5.0.3.
+**Basic Remark 5.0.2.** If $k\geq n/2$, then $[1,2,\ldots,n]=[(n-k),\ldots,n]$, because if $p\leq n$ then some multiple of $p$ lies in $[n/2,n]$. Hence $L_{n,k}$ does not depend on $k$ within this range. With $\gamma = k/n$ and $n \to \infty$, the exponent in this inequality in terms of $\gamma$ as a multiple of $n$ is given in Figure 5.0.3.
 
 $\triangle$
 
@@ -3020,7 +3020,7 @@ m\leq\frac{\displaystyle\int_0^1 2t\cdot g_{\boldsymbol{\varphi},\boldsymbol{\ga
 \tag{6.7.3}
 $$
 
-which is precisely our claimed holonomy bound. \hfill $\square$
+which is precisely our claimed holonomy bound. $\square$
 
 *At this point, a reader primarily interested in the proof of Theorems A and C can skip directly ahead to § 9 on a first reading.*
 
@@ -4221,7 +4221,7 @@ $$
 \end{aligned}
 $$
 
-which rearranges into the claimed bound on $m$. \hfill$\square$
+which rearranges into the claimed bound on $m$. $\square$
 
 **Example 7.5.9.** In the proof of Theorem A, we use $\varphi$ as in § A.5, and recall that
 
@@ -4252,7 +4252,7 @@ $$\chi_1=1.0522\ldots,\qquad\chi_0=0.57035\ldots,$$
 
 meeting the special assumptions that we made in Theorem 7.1.13, and supplying the holonomy bound $m\leq 13.8527\ldots<14$. The contradiction supplies a proof of Theorem A (see § 13), with a better numeric than when we use Theorem 7.0.1 alone like in § A.5, prior to the convexity enhancement by Theorem 7.1.10.
 
-If we only work with 9 functions as in Remark A.5.2, with the same parameters above replacing $m=9,\tau(\mathbf{b}^{\prime};0)=2\cdot\frac{157}{81}$, we have the bound in Theorem 7.1.13 is $9.5234\ldots<10$, but not enough to draw a contradiction to deduce Theorem A. \hfill$\triangle$
+If we only work with 9 functions as in Remark A.5.2, with the same parameters above replacing $m=9,\tau(\mathbf{b}^{\prime};0)=2\cdot\frac{157}{81}$, we have the bound in Theorem 7.1.13 is $9.5234\ldots<10$, but not enough to draw a contradiction to deduce Theorem A. $\triangle$
 
 **7.6. A further improvement.** The setup is similar to Theorem 7.1.6: fix a set of subradii $1=r_l>r_{l-1}>\cdots>r_0>0$. The following is the counterpart — and ultimate sharpening — of the archimedean term in the refined bound from § 6. In place of using the Hermitian line bundle $\overline{\mathcal{L}}=(\iota,\varphi)_*([0],\log^{+}|z|^{-1})$, we introduce weights $s_0,\ldots,s_l\in[0,1]$ with total mass $\sum_{h=0}^{l}s_h=1$, and use the $\mathbf{s}$-weighted average of the Hermitian line bundles defined by the restricted maps $\varphi(r_kz)$:
 
@@ -5048,7 +5048,7 @@ $$
 $$
 
 Now the first assertion follows from the arithmetic Hilbert–Samuel formula (7.3.4).  
-The second assertion follows from the first one by (7.2.4)). \(\square\)
+The second assertion follows from the first one by (7.2.4)). $\square$
 
 **Remark 8.2.7.** A proof of this calculation is also a consequence of the general arithmetic Hilbert–Samuel formula in Krull dimension $d+1$. In [Zha95, Theorem 1.4], the Hilbert–Samuel formula is proven for an arithmetic variety of any dimension and an ample Hermitian line bundle with smooth metric of pointwise non-negative Chern form. Using the idea in [Bos99, §5] and [BC22, §§3–4], the same formula continues to hold for an ample line bundle with a $\mathcal{C}^{\mathrm{b}\Delta}$ Hermitian metric of pointwise non-negative Chern form over an arithmetic variety of any dimension. Thus we may also deduce Lemma 8.2.5 directly from the arithmetic Hilbert–Samuel formula for $(\mathcal{X},\overline{\mathcal{L}})$:
 
@@ -5062,7 +5062,7 @@ $$
 \overline{\mathcal{L}}^{d+1}=d\binom{d+1}{2}(d-1)!\left(\overline{\mathcal{O}(1)}\cdot\overline{\mathcal{O}(1)}\right),
 $$
 
-and we recover Lemma 8.2.5 by this perspective also. \(\triangle\)
+and we recover Lemma 8.2.5 by this perspective also. $\triangle$
 
 8.2.8. *Evaluation filtration.* Writing $X := \mathcal{X}_{\mathbf{Q}}$, we can identify $\operatorname{Spf}\,\mathbf{Q}\llbracket\mathbf{x}\rrbracket=\widehat{X}_{\mathbf{0}}$, giving in particular elements
 

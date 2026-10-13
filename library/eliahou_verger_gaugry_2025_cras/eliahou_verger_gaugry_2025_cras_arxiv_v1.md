@@ -106,7 +106,7 @@ Let $\sigma=(2\ 1\ 0)$ be the cyclic permutation $2\mapsto 1\mapsto 0\mapsto 2$.
 The rule applies even if $u$ or $v$ is the empty word. In particular, if $\langle n\rangle=v\in\{1,2\}^*$, then identifying $v$ with $0v$, we get $\langle n+1\rangle=2v^\sigma$. Table 1 below, listing $\langle n\rangle$ for $1\leq n\leq 27$, was constructed by hand using this description of the odometer. The interested reader will effortlessly extend it much farther.
 
 $$
-\begin{array}{c@{\qquad}c@{\qquad}c}
+\begin{array}{ccc}
 \begin{array}{|r||r|}
 \hline
 n&\langle n\rangle\\
@@ -157,7 +157,7 @@ n&\langle n\rangle\\
 \end{array}
 $$
 
-**Table 1.** The words $\langle n\rangle$ for $1\leq n\leq 27
+**Table 1.** The words $\langle n\rangle$ for $1\leq n\leq 27$
 
 **2.3. The Collatz conjecture.** Dating back to the 1930’s, this conjecture deals with iterates $T^{(k)}$ of the Collatz function $T:\mathbb{N}\to\mathbb{N}$ defined in (1).
 
@@ -224,24 +224,24 @@ $$
 
 The digits $1,2$ of the saturated words in rational base $3/2$ turn out to be unpredictable in some sense and closely related to the $3x+1$ problem. Recall that $|w|$ denotes the length of the finite word $w$.
 
-**Notation 3.4.** Given $k \geq 1$, we denote by $\sat(k)$ the largest positive integer whose representation in base $3/2$ is of length $k$. That is,
+**Notation 3.4.** Given $k \geq 1$, we denote by $\operatorname{sat}(k)$ the largest positive integer whose representation in base $3/2$ is of length $k$. That is,
 
 $$
-\sat(k)=\max\{n\in\mathbb{N},|\langle n\rangle|=k\}.
+\operatorname{sat}(k)=\max\{n\in\mathbb{N},|\langle n\rangle|=k\}.
 $$
 
-**Proposition 3.5.** For all $k\geq 1$, $\langle\sat(k)\rangle$ is the unique admissible word of length $k$ with digits in $\{1,2\}$.
+**Proposition 3.5.** For all $k\geq 1$, $\langle\operatorname{sat}(k)\rangle$ is the unique admissible word of length $k$ with digits in $\{1,2\}$.
 
 *Proof.* By the odometer as described in Proposition 2.3, if $\langle n\rangle$ is of length $k$ and contains a 0 digit, then $\langle n+1\rangle$ is of the same length $k$. This shows that the inequality $|\langle n+1\rangle|>|\langle n\rangle|$ happens exactly when $\langle n\rangle$ contains no 0 digit except possibly as an irrelevant prefix. $\square$
 
-For instance, a look at $\langle n\rangle$ for $1\leq n\leq 27$ in Table 1 yields $\sat(k)$ and the corresponding word for $k\leq 7$ in Table 2 below.
+For instance, a look at $\langle n\rangle$ for $1\leq n\leq 27$ in Table 1 yields $\operatorname{sat}(k)$ and the corresponding word for $k\leq 7$ in Table 2 below.
 
 **Table 2.** The first seven saturated numbers and words
 
 $$
 \begin{array}{|r||c|l|}
 \hline
-k&\sat(k)&\langle\sat(k)\rangle\\
+k&\operatorname{sat}(k)&\langle\operatorname{sat}(k)\rangle\\
 \hline
 1&1&2\\
 2&2&21\\
@@ -254,15 +254,15 @@ k&\sat(k)&\langle\sat(k)\rangle\\
 \end{array}
 $$
 
-Observe in Table 2 that $\langle\sat(k-1)\rangle$ is a prefix of $\langle\sat(k)\rangle$. Indeed, this is true for all $k\geq 1$.
+Observe in Table 2 that $\langle\operatorname{sat}(k-1)\rangle$ is a prefix of $\langle\operatorname{sat}(k)\rangle$. Indeed, this is true for all $k\geq 1$.
 
-**Proposition 3.6.** For all $k\geq 2$, we have $\langle\sat(k)\rangle=\langle\sat(k-1)\rangle a_{0}$ where $a_{0}\in\{1,2\}$ and $a_{0}\equiv\sat(k-1)\bmod 2$.
+**Proposition 3.6.** For all $k\geq 2$, we have $\langle\operatorname{sat}(k)\rangle=\langle\operatorname{sat}(k-1)\rangle a_{0}$ where $a_{0}\in\{1,2\}$ and $a_{0}\equiv\operatorname{sat}(k-1)\bmod 2$.
 
-*Proof.* Since $\mathcal{L}$ is prefix-closed, it follows from Proposition 3.5 that the length $k-1$ prefix of $\langle\sat(k)\rangle$ equals $\langle\sat(k-1)\rangle$. Thus $\langle\sat(k)\rangle=\langle\sat(k-1)\rangle a_{0}$ where $a_{0}\in\{1,2\}$, and $a_{0}\equiv\sat(k-1)\bmod 2$ by Proposition 2.2. $\square$
+*Proof.* Since $\mathcal{L}$ is prefix-closed, it follows from Proposition 3.5 that the length $k-1$ prefix of $\langle\operatorname{sat}(k)\rangle$ equals $\langle\operatorname{sat}(k-1)\rangle$. Thus $\langle\operatorname{sat}(k)\rangle=\langle\operatorname{sat}(k-1)\rangle a_{0}$ where $a_{0}\in\{1,2\}$, and $a_{0}\equiv\operatorname{sat}(k-1)\bmod 2$ by Proposition 2.2. $\square$
 
 ### 3.3. The function $U$.
 
-It turns out that the sequence $(\sat(k))_{k\geq 1}$ coincides with the sequence of iterates $U^{(k)}(0)$ of a certain function $U$ closely related to the Collatz function $T$. See Proposition 3.10 below.
+It turns out that the sequence $(\operatorname{sat}(k))_{k\geq 1}$ coincides with the sequence of iterates $U^{(k)}(0)$ of a certain function $U$ closely related to the Collatz function $T$. See Proposition 3.10 below.
 
 **Notation 3.7.** *Let $U:\mathbb{N}\to\mathbb{N}$ be defined as*
 
@@ -290,17 +290,17 @@ $$
 
 A particularly interesting sequence of iterates $U^{(k)}(n_0)$ is for $n_0=0$.
 
-**Proposition 3.10.** *For all $k\geq 1$, we have $\sat(k)=U^{(k)}(0)$.*
+**Proposition 3.10.** *For all $k\geq 1$, we have $\operatorname{sat}(k)=U^{(k)}(0)$.*
 
-*Proof.* For $k=1$, we have $\sat(1)=2$ and $U(1)=T(1)=2$. For $k\geq 2$, we only need show $\sat(k)=U(\sat(k-1))$. Indeed, it follows from Proposition 3.6 that
+*Proof.* For $k=1$, we have $\operatorname{sat}(1)=2$ and $U(1)=T(1)=2$. For $k\geq 2$, we only need show $\operatorname{sat}(k)=U(\operatorname{sat}(k-1))$. Indeed, it follows from Proposition 3.6 that
 
 $$
-\sat(k)=\frac{3\sat(k-1)+a_0}{2}
+\operatorname{sat}(k)=\frac{3\operatorname{sat}(k-1)+a_0}{2}
 $$
 
-where $a_0\in\{1,2\}$ and $a_0\equiv\sat(k-1)\bmod 2$. Hence $\sat(k)=U(\sat(k-1))$ by definition of $U$, as desired. $\square$
+where $a_0\in\{1,2\}$ and $a_0\equiv\operatorname{sat}(k-1)\bmod 2$. Hence $\operatorname{sat}(k)=U(\operatorname{sat}(k-1))$ by definition of $U$, as desired. $\square$
 
-Consequently, the growth factor of the sequence $\sat(k)$ tends to $3/2$.
+Consequently, the growth factor of the sequence $\operatorname{sat}(k)$ tends to $3/2$.
 
 ## 4. Open questions
 
@@ -312,23 +312,23 @@ We conclude this note with two questions and two conjectures.
 1211222212212222221211111221221212211211222211122111222122221211212  
 122122212122212121211111111212122222111112211121212222122111112112
 
-**Table 3.** The word $\langle\sat(200)\rangle = \langle U^{200}(0)\rangle$
+**Table 3.** The word $\langle\operatorname{sat}(200)\rangle = \langle U^{200}(0)\rangle$
 
-More specifically, for $n_0 = 0$, we have $U^{(k)}(0) = \sat(k)$ for all $k \geq 1$ by Proposition 3.10. Having computed $\sat(k)$ up to $k = 2^{20} = 1\,048\,576$, we find that the word $w = \langle\sat(2^{20})\rangle$, of length $k = 2^{20}$, counts exactly $525\,067$ digits “1” and $523\,509$ digits “2”. Moreover, for all $1 \leq \ell < 17$, the word $w$ contains all $2^\ell$ words in $\{1,2\}^\ell$ as subwords, showing a great degree of randomness of its digits. See Table 3 for the word $\langle\sat(200)\rangle$, with exactly 100 digits “1”. This numerical evidence leads us to the following conjecture.
+More specifically, for $n_0 = 0$, we have $U^{(k)}(0) = \operatorname{sat}(k)$ for all $k \geq 1$ by Proposition 3.10. Having computed $\operatorname{sat}(k)$ up to $k = 2^{20} = 1\,048\,576$, we find that the word $w = \langle\operatorname{sat}(2^{20})\rangle$, of length $k = 2^{20}$, counts exactly $525\,067$ digits “1” and $523\,509$ digits “2”. Moreover, for all $1 \leq \ell < 17$, the word $w$ contains all $2^\ell$ words in $\{1,2\}^\ell$ as subwords, showing a great degree of randomness of its digits. See Table 3 for the word $\langle\operatorname{sat}(200)\rangle$, with exactly 100 digits “1”. This numerical evidence leads us to the following conjecture.
 
-**Conjecture 4.2.** *The proportion of digits “1” in the word $\langle\sat(k)\rangle$ tends to $1/2$ as $k$ tends to infinity.*
+**Conjecture 4.2.** *The proportion of digits “1” in the word $\langle\operatorname{sat}(k)\rangle$ tends to $1/2$ as $k$ tends to infinity.*
 
 Is Conjecture 4.2 equivalent to the Collatz conjecture? The question arises from the close relationship between the functions $T$ and $U$, Remark 3.8 and the analogy with Conjecture 2.5. At any rate, even if not equivalent to Conjecture 2.5, Conjecture 4.2 might well be of the same order of difficulty.
 
-In fact, the numerical evidence below Table 3 leads to an even stronger conjecture. Since $\langle\sat(k-1)\rangle$ is a prefix of $\langle\sat(k)\rangle$ for all $k \geq 2$, we may define the limit
+In fact, the numerical evidence below Table 3 leads to an even stronger conjecture. Since $\langle\operatorname{sat}(k-1)\rangle$ is a prefix of $\langle\operatorname{sat}(k)\rangle$ for all $k \geq 2$, we may define the limit
 
 $$
-\langle\sat(\infty)\rangle = \lim_{k\to\infty}\langle\sat(k)\rangle,
+\langle\operatorname{sat}(\infty)\rangle = \lim_{k\to\infty}\langle\operatorname{sat}(k)\rangle,
 $$
 
 an infinite word over $\{1,2\}$. Informally, recall that an infinite word $w$ over a finite alphabet $\mathcal{B}$ of cardinality $|\mathcal{B}| = b$ is said to be *normal* if for all $\ell \geq 1$, all $b^\ell$ words in $\mathcal{B}^\ell$ occur as subwords in $w[n]$, the length $n$ prefix of $w$, with frequency tending to $1/b^\ell$ as $n\to\infty$. Our stronger conjecture runs as follows.
 
-**Conjecture 4.3.** *The word $\langle\sat(\infty)\rangle$ is normal.*
+**Conjecture 4.3.** *The word $\langle\operatorname{sat}(\infty)\rangle$ is normal.*
 
 Our second question is about fully understanding the Collatz map $T$ in rational base $3/2$.
 
@@ -362,7 +362,7 @@ $$
 
 **Authors addresses**
 
-- Shalom \textsc{Eliahou}$^{a,b}$,
+- Shalom Eliahou$^{a,b}$,
   
   $^{a}$Univ. Littoral Côte d’Opale, UR 2597 - LMPA - Laboratoire de Mathématiques Pures et Appliquées Joseph Liouville, F-62100 Calais, France
   
@@ -370,7 +370,7 @@ $$
   
   eliahou@univ-littoral.fr
 
-- Jean-Louis \textsc{Verger-Gaugry},
+- Jean-Louis Verger-Gaugry,
   
   Université-Grenoble-Alpes, Université Savoie Mont Blanc, F-73000 Chambéry, France
   

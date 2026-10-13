@@ -126,7 +126,7 @@ $$
 
 *conditionally on the positive denominator.*
 
-If we set $\mu(\eta)\to\infty$ in (2.4), we recover (2.2). In particular, every qualitative irrationality proof by the holonomy bounds method of Theorem 2.1 automatically refines via (2.4) to an explicit measure of irrationality. It must be said, however, that in this form of the result, the extra coefficient $2$ of $\mu(\eta)^{-1}$ in (2.4) means that, when the \emph{usual} Apéry limit works, Proposition 2.4 \emph{does not} recover the most basic standard bound on the irrationality measure. It remains an open problem to give an $\varepsilon$-improvement over the usual irrationality measure in every single case.
+If we set $\mu(\eta)\to\infty$ in (2.4), we recover (2.2). In particular, every qualitative irrationality proof by the holonomy bounds method of Theorem 2.1 automatically refines via (2.4) to an explicit measure of irrationality. It must be said, however, that in this form of the result, the extra coefficient $2$ of $\mu(\eta)^{-1}$ in (2.4) means that, when the *usual* Apéry limit works, Proposition 2.4 *does not* recover the most basic standard bound on the irrationality measure. It remains an open problem to give an $\varepsilon$-improvement over the usual irrationality measure in every single case.
 
 **Remark 2.5.** Consider the general denominator type as in [34, Thm 6.0.2 and 7.0.1], i.e., $A_i,B_i$ are of the form
 
@@ -600,7 +600,7 @@ $$
 6<\frac{3.92881\ldots+12\log 2}{(\log 14-\log 29)+12\log 2-175/36-12\log(2)\frac{2(1-\gamma)\kappa-(1-\gamma)^2}{\kappa^2}}.
 $$
 
-We bound the value of the Bost–Charles integral above by the rearrangement integral [34, Prop 8.1.13] which is easier to compute rigorously. \hfill$\square$
+We bound the value of the Bost–Charles integral above by the rearrangement integral [34, Prop 8.1.13] which is easier to compute rigorously. $\square$
 
 *Remark 5.3.* As far as the qualitative irrationality in Theorem 5.2 is concerned, the proof of $\zeta_2(5)\notin\mathbf{Q}$ neither requires the full force of the holonomy bounds in [34], nor even of their precursors in [35]. Indeed, the proof goes through (with the same $\varphi_\infty$ corresponding to $\Omega^{\mathrm{circ}}$) even after replacing the Bost–Charles integral term in the numerator by $\sup_{\mathbf{T}}\log|\varphi|$, and $\tau(\mathbf{b})$ by $\tau=5$. The corresponding computation for (5.6) is:
 

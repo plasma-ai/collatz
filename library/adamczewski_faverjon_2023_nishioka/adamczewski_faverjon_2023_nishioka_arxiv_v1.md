@@ -162,7 +162,7 @@ $$
 \dim\mathcal{I}^{\perp}(\delta_1,\delta_2)\sim c(\delta_1)\delta_2,\quad\text{as }\delta_2\text{ tends to infinity},
 $$
 
-as wanted. A more detailed argument is provided in Section A.1. \(\square\)
+as wanted. A more detailed argument is provided in Section A.1. $\square$
 
 **Lemma 2.3.** *For every pair of non-negative integers $(\delta_1,\delta_2)$, one has*
 
@@ -183,7 +183,7 @@ $$
 \left(\overline{\mathbb{Q}}[\boldsymbol{Y},z]_{\delta_1,\delta_2}/\mathcal{I}(\delta_1,\delta_2)\right)^{2^{m^2}}\mapsto\overline{\mathbb{Q}}[\boldsymbol{Y},z]_{2\delta_1,\delta_2}/\mathcal{I}(2\delta_1,\delta_2)
 $$
 
-that is surjective. The result follows. \(\square\)
+that is surjective. The result follows. $\square$
 
 #### 2.2.2. Nullstellensatz and relation matrices.
 
@@ -223,7 +223,7 @@ The next lemma plays a central role in the proof of Theorem 2.1.
 
 $$P\left(\boldsymbol{\phi}(z)A_{k}(z),z^{q^{k}}\right)=0,$$
 
-for all $P\in\mathcal{I}$ and all $k\geq 0.
+for all $P\in\mathcal{I}$ and all $k\geq 0$.
 
 *Proof.* Let $P \in \mathcal{I}$, $\phi(z) \in \mathrm{GL}_m(\mathbb{A})$ be a relation matrix, and $k$ be a non-negative integer. Set $Q(\boldsymbol{Y},z):=P(\boldsymbol{Y}A_k(z),z^{q^k})\in\overline{\mathbb{Q}}(z)[\boldsymbol{Y}]$. For every $\ell\gg 1$, the polynomial $Q(\boldsymbol{Y},\alpha^{q^\ell})$ is well-defined and we have
 
@@ -817,7 +817,7 @@ $$
 A^{\otimes d}:=\underbrace{A\otimes\cdots\otimes A}_{d\text{ times}},
 $$
 
-denote the $d$th Kronecker power of the matrix $A.
+denote the $d$th Kronecker power of the matrix $A$.
 
 *Proof of Theorem 1.2.* Let $d$ denote the total degree of $P$ and $\boldsymbol{\lambda}_1,\ldots,\boldsymbol{\lambda}_t$ be an enumeration of the set $\{\boldsymbol{\lambda}\in(\mathbb{Z}_{\geq 0})^m:|\boldsymbol{\lambda}|=d\}$. Then, we have
 
@@ -1176,7 +1176,7 @@ $$
 h(a_{i,j}^{(k)}(\alpha))\leq(\gamma_4+\gamma_5)q^k
 $$
 
-and the lemma holds with $\gamma:=\gamma_4+\gamma_5$. \(\square\)
+and the lemma holds with $\gamma:=\gamma_4+\gamma_5$. $\square$
 
 **A.3. Kronecker product.** For the sake of completeness, we provide a proof of the basic properties that we used about Kronecker product in Section 3.
 
@@ -1344,10 +1344,10 @@ for some $\gamma>0$, since $p(\xi_1,\ldots,\xi_{m-1})\xi_m$ is integer over $\ma
 
 [27] O. Zariski and P. Samuel, Commutative algebra II, *Graduate Texts in Math.* **29** Springer-Verlag, New York-Heidelberg, 1975.
 
-\textsc{Univ Lyon, Université Claude Bernard Lyon 1, CNRS UMR 5208, Institut Camille Jordan, F-69622 Villeurbanne Cedex, France}
+Univ Lyon, Université Claude Bernard Lyon 1, CNRS UMR 5208, Institut Camille Jordan, F-69622 Villeurbanne Cedex, France
 
 *Email address:* `Boris.Adamczewski@math.cnrs.fr`
 
-\textsc{Univ Lyon, Université Claude Bernard Lyon 1, CNRS UMR 5208, Institut Camille Jordan, F-69622 Villeurbanne Cedex, France}
+Univ Lyon, Université Claude Bernard Lyon 1, CNRS UMR 5208, Institut Camille Jordan, F-69622 Villeurbanne Cedex, France
 
 *Email address:* `faverjon@math.univ-lyon1.fr`

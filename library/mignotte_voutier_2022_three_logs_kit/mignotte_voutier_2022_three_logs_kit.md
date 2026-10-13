@@ -790,7 +790,7 @@ b^{N(K-1)/3}&=(b_3'\eta_0)^{N(K-1)/3}(b_3''\zeta_0)^{N(K-1)/3}\left(\prod_{k=1}^
 \end{aligned}
 $$
 
-This completes the proof of the proposition. \hfill $\square$
+This completes the proof of the proposition. $\square$
 
 3.4. **A lower bound for $|\Delta|$.** Liouville’s inequality is the key tool that we need to obtain a lower bound for $|\Delta|$. The version of Liouville inequality that we use is the same as in [20] (p. 298–299) (also see Exercises 3.3(a) and 3.5 on pages 106–107 of [31]).
 
@@ -1981,7 +1981,7 @@ $$
 
 In the notation of Theorem 3.1, we have $D=2$, $\alpha_1=\omega^k/y$, $\alpha_2=\omega$, $\alpha_3=\sqrt{5}$, $b_1=p$, $b_2=-q>-p$ and $b_3=1$.
 
-Recall that $A_j\geq\max\{D\h(\alpha_j),|\log\alpha_j|\}$. Thus, we can take $A_2=\log(\omega)$ and $A_3=\log(5)$. For $A_1$, we need a little more work.
+Recall that $A_j\geq\max\{D\operatorname{h}(\alpha_j),|\log\alpha_j|\}$. Thus, we can take $A_2=\log(\omega)$ and $A_3=\log(5)$. For $A_1$, we need a little more work.
 
 From the first expression above for $\Lambda$ and (6.3), we have
 
@@ -2009,13 +2009,13 @@ $$
 
 since $p>10\cdot 10^6$.
 
-The conjugate of $\omega^k/y$ is $\omega^{-k}/y<1$, so $\h(\omega^k/y)=(2\log(y)+k\log(\omega)-\log(y))/2=(k/2)\log(\omega)+(1/2)\log(y)$ (the $2\log(y)$ is because we need a factor of $y^2$ to clear the denominator in the minimal polynomial of $\omega^k/y$). From (6.4), we have $k\log(\omega)<\log(\omega)+\log(y)+10^{-6}$, so
+The conjugate of $\omega^k/y$ is $\omega^{-k}/y<1$, so $\operatorname{h}(\omega^k/y)=(2\log(y)+k\log(\omega)-\log(y))/2=(k/2)\log(\omega)+(1/2)\log(y)$ (the $2\log(y)$ is because we need a factor of $y^2$ to clear the denominator in the minimal polynomial of $\omega^k/y$). From (6.4), we have $k\log(\omega)<\log(\omega)+\log(y)+10^{-6}$, so
 
 $$
-\h(\alpha_1)=\h(\omega^k/y)<(1/2)\log(\omega)+\log(y)+10^{-6} \tag{6.5}
+\operatorname{h}(\alpha_1)=\operatorname{h}(\omega^k/y)<(1/2)\log(\omega)+\log(y)+10^{-6} \tag{6.5}
 $$
 
-and $A_1=2\h(\alpha_1)<2\log(y)+0.4813$. Thus $\max\{|b_j|A_j/A_1:1\leq j\leq 3\}=p$ and we can take $B=p$.
+and $A_1=2\operatorname{h}(\alpha_1)<2\log(y)+0.4813$. Thus $\max\{|b_j|A_j/A_1:1\leq j\leq 3\}=p$ and we can take $B=p$.
 
 Applying Matveev’s theorem (Theorem 3.1 above) with $\chi=1$ and the above quantities gives
 
@@ -2043,7 +2043,7 @@ $$
 
 The reason we take this step is because we first need an upper bound on $p$ to control simultaneously the condition in (2.8) and the degenerate cases in our main theorem.
 
-\underline{Step (3): Non-degenerate case}
+<u>Step (3): Non-degenerate case</u>
 
 Here we apply Theorem 2.1 to reduce our bound on $p$.
 
@@ -2606,7 +2606,7 @@ $$
 \delta_{a,b,c}(V)=\operatorname{Card}\{V\cap\pi_1^{-1}(L_a)\cap\pi_2^{-1}(L_b)\cap\pi_3^{-1}(L_c)\},
 $$
 
-where $L_a$, $L_b$ and $L_c$ stand for generic linear subvarieties in $\mathbf{P}^{1}(\mathbb{K})$ with respective dimensions $a$, $b and $c$ (thus $L_1=\mathbf{P}^{1}(\mathbb{K})$ and $L_0$ is a point) and where the maps $\pi_j:\mathbf{P}\to\mathbf{P}^{1}(\mathbb{K})$ denote the three canonical projections. We also extend to cycles (meaning formal linear combinations with integer coefficients of closed irreducible subvarieties of codimension $r$ in $\mathbf{P}$) the above definition of the multidegrees $\delta_{a,b,c}$. Let $Z$ be a cycle of codimension $r\leq 2$ in $\mathbf{P}$ and let $s\in\mathbb{K}[X_1,U_1;X_2,U_2;Y,V]$ be a non-zero polynomial which is homogeneous of respective degrees $D_{X_1}$, $D_{X_2}$, $D_Y$ in each of the three pairs of variables $(X_1,U_1)$, $(X_2,U_2)$ and $(Y,V)$. Assume that $s$ does not vanish identically on each component of $Z$. Then Bezout's Theorem gives us the multidegrees of the intersection cycle $Z\cdot(s)$ of codimension $r+1$ in $\mathbf{P}$. For any $a$, $b$ and $c$ as above with $a+b+c=r+1$, we have the equalities:
+where $L_a$, $L_b$ and $L_c$ stand for generic linear subvarieties in $\mathbf{P}^{1}(\mathbb{K})$ with respective dimensions $a$, $b$ and $c$ (thus $L_1=\mathbf{P}^{1}(\mathbb{K})$ and $L_0$ is a point) and where the maps $\pi_j:\mathbf{P}\to\mathbf{P}^{1}(\mathbb{K})$ denote the three canonical projections. We also extend to cycles (meaning formal linear combinations with integer coefficients of closed irreducible subvarieties of codimension $r$ in $\mathbf{P}$) the above definition of the multidegrees $\delta_{a,b,c}$. Let $Z$ be a cycle of codimension $r\leq 2$ in $\mathbf{P}$ and let $s\in\mathbb{K}[X_1,U_1;X_2,U_2;Y,V]$ be a non-zero polynomial which is homogeneous of respective degrees $D_{X_1}$, $D_{X_2}$, $D_Y$ in each of the three pairs of variables $(X_1,U_1)$, $(X_2,U_2)$ and $(Y,V)$. Assume that $s$ does not vanish identically on each component of $Z$. Then Bezout's Theorem gives us the multidegrees of the intersection cycle $Z\cdot(s)$ of codimension $r+1$ in $\mathbf{P}$. For any $a$, $b$ and $c$ as above with $a+b+c=r+1$, we have the equalities:
 
 $$
 \delta_{a,b,c}(Z\cdot(s))=D_{X_1}\delta_{a-1,b,c}(Z)+D_{X_2}\delta_{a,b-1,c}(Z)+D_Y\delta_{a,b,c-1}(Z), \tag{A.4}

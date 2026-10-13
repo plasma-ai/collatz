@@ -274,7 +274,7 @@ Let $b$ denote the common value of these sums. From $\lambda_k(n)=3^b/2^k<1$ one
 
 Next we shall show that (b) implies (c). If $b$ is contained in the real interval $[(k-1)\gamma,k\gamma]$ then $b=[k\gamma]$ and the inequality $3^{[k\gamma]}/2^{k-1}>1$ also clearly holds.
 
-Finally, we shall show that (c) implies (a). Suppose $3^{[k\gamma]}/2^{k-1}>1$. Let $b=[k\gamma]$. Define $\varepsilon_0=\varepsilon_1=\cdots=\varepsilon_{b-1}=1$ and $\varepsilon_b=\varepsilon_{b+1}=\cdots=\varepsilon_k=0$. Find $n\in[1,2^k]$ such that $E_k(n)=\{\varepsilon_i\}$. Since every initial truncation of $\{\varepsilon_i\}$ is an active sequence it follows $\tau(n)\geq k$. Since $3^{[k\gamma]}/2^k<1$, it follows that $\{\varepsilon_i\}$ is terminal and thus $\tau(n)=k$. ■
+Finally, we shall show that (c) implies (a). Suppose $3^{[\gamma k]}/2^{k-1}>1$. Let $b=[k\gamma]$. Define $\varepsilon_0=\varepsilon_1=\cdots=\varepsilon_{b-1}=1$ and $\varepsilon_b=\varepsilon_{b+1}=\cdots=\varepsilon_k=0$. Find $n\in[1,2^k]$ such that $E_k(n)=\{\varepsilon_i\}$. Since every initial truncation of $\{\varepsilon_i\}$ is an active sequence it follows $\tau(n)\geq k$. Since $3^{[k\gamma]}/2^k<1$, it follows that $\{\varepsilon_i\}$ is terminal and thus $\tau(n)=k$. ■
 
 One may recursively tabulate the values of $\tau$ by using either statement (b) or (c) of the preceding proposition. Observe that $\tau(0)=1$ and $\tau(1)=2$. By the (finite) values of $\tau$ we mean the set $\{k\in N\mid k=\tau(n)\text{ for some }n\in N\}$.
 
@@ -372,7 +372,7 @@ $$
 From (19) one derives that $\lambda_j(n)\leq\lambda_j(m)$ holds for $j=1,2,\ldots,k-2$, and from (20) it follows that $\lambda_k(n)=\lambda_k(m)$. By utilizing these relations in (2) one then obtains that
 
 $$
-\varrho_k(n)\geq\varrho_k(m). \tag{21}
+\varrho_k(n)\geq\varrho_k(m) \tag{21}
 $$
 
 holds for all $m$ satisfying $\tau(m)=k$. By the uniqueness assertion of Theorem 2.4 it follows that inequality (21) is sharp if $m\ne n$ mod $2^k$. There remarks may now be summarized by the following theorem.
@@ -433,4 +433,4 @@ References
 
 [4] F. Spitzer, *A combinatorial lemma and its application to probability theory*, Trans. Amer. Math. Soc. 82 (1956), pp. 323–339.
 
-*Received on 24. 10. 1974*
+*Received on 24. 10. 1974* (631)

@@ -335,7 +335,7 @@ Termination of the rewriting system $\mathcal{F} = \mathcal{D}_F \cup \mathcal{X
 **Theorem 5.** *For all $n \in \mathbb{N}^+$, the trajectory $F_\tau(n)$ contains 1.*
 
 *Proof.* We will show $\mathrm{SN}(\mathcal{F})$. By Lemmas 3 and 2, we have $\mathrm{SN}(\mathcal{X}^{\mathrm{rev}})$. The arctic in-
-terpretations below (with the empty cells standing for $-\infty$) prove $\mathrm{SN}(\mathcal{D}_F^{\mathrm{rev}}_{\mathrm{top}}/\mathcal{X}^{\mathrm{rev}})$ by Theorem 1, which implies $\mathrm{SN}(\mathcal{D}_F^{\mathrm{rev}}/\mathcal{X}^{\mathrm{rev}})$ by Lemma 4. As we know $\mathcal{X}^{\mathrm{rev}}$ is termi-
+terpretations below (with the empty cells standing for $-\infty$) prove $\mathrm{SN}({\mathcal{D}_F}^{\mathrm{rev}}_{\mathrm{top}}/\mathcal{X}^{\mathrm{rev}})$ by Theorem 1, which implies $\mathrm{SN}(\mathcal{D}_F^{\mathrm{rev}}/\mathcal{X}^{\mathrm{rev}})$ by Lemma 4. As we know $\mathcal{X}^{\mathrm{rev}}$ is termi-
 nating, by Lemma 1 we conclude $\mathrm{SN}(\mathcal{D}_F^{\mathrm{rev}} \cup \mathcal{X}^{\mathrm{rev}})$, implying $\mathrm{SN}(\mathcal{F})$ via Lemma 2.
 
 $$

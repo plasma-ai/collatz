@@ -30,7 +30,7 @@ $$
 m<c_1.
 $$
 
-The proof of the theorem depends on the results of Baker [2] and Van der Poorten [3] on linear forms in logarithms. As remarked earlier, the theorem generalizes the results of [4] and [5], Theorem 2. The results on the greatest prime factor of a polynomial or a binary form are used in [4] and [5]. We remark that the theorem does not depend on these results. This feature appears to be essential for the proof of the theorem on the lines of [4].
+The proof of the theorem depends on the results of Baker [2] and Van der Poorten [3] on linear forms in logarithms. As romarked earlier, the theorem generalizes the results of [4] and [5], Theorem 2. The results on the greatest prime factor of a polynomial or a binary form are used in [4] and [5]. We remark that the theorem does not depend on these results. This feature appears to be essential for the proof of the theorem on the lines of [4].
 
 Denote by $P[x]$ the greatest prime factor of the integer $x$. An immediate consequence of the theorem is the following result that strengthens Theorem 3 of [5].
 

@@ -2,10 +2,10 @@ Conspectus materiae tomi LIII, fasciculi 2
 
 Pagina
 
-K. Yu, Linear forms in $p$-adic logarithms \dotfill 107–186  
-T. N. Shorey, Integers with identical digits \dotfill 187–205  
+K. Yu, Linear forms in $p$-adic logarithms . . . 107–186  
+T. N. Shorey, Integers with identical digits . . . 187–205  
 G. Harman, Metric Diophantine approximation with two restricted variables IV:  
-&nbsp;&nbsp;&nbsp;&nbsp;Miscellaneous results \dotfill 207–216
+&nbsp;&nbsp;&nbsp;&nbsp;Miscellaneous results . . . 207–216
 
 La revue est consacrée à la Théorie des Nombres  
 The journal publishes papers on the Theory of Numbers  
@@ -64,13 +64,13 @@ References
 
 In 1939, Gelfond [14] proved a quantitative result on linear forms in two $p$-adic logarithms in analogy with his classic work on Hilbert's seventh problem relating to two complex logarithms. In 1967, Schinzel [28] improved Gelfond's result and computed all the constants explicitly.
 
-In the 1960s Baker published his first series of papers [3], [4] on linear forms in $n\geq 2$ logarithms of algebraic numbers. His method has subsequently been employed to the investigation on linear forms in $n\geq 2$ $p$-adic logarithms of algebraic numbers. To begin with, in 1967, Brumer [9] proved that if $\alpha_1,\ldots,\alpha_n$ are multiplicatively independent $p$-adic units then any nontrivial linear form in $p$-adic logarithms
+In the 1960s Baker published his first series of papers [3], [4] on linear forms in $n\geq 2$ logarithms of algebraic numbers. His method has subsequently been employed to the investigation on linear forms in $n\geq 2$ $p$-adic logarithms of algebraic numbers. To begin with, in 1967, Brumer [9] proved that if $\alpha_1,\ldots,\alpha_n$ are multiplicatively independent $\mathfrak p$-adic units then any nontrivial linear form in $\mathfrak p$-adic logarithms
 
 $$
 \beta_1\log\alpha_1+\cdots+\beta_n\log\alpha_n
 $$
 
-does not vanish. Later, Coates [12] proved a quantitative $p$-adic analogue following Baker's result [4]; Sprindžuk [30], [31] proved $p$-adic analogues of Baker's results [3], [4]; Kaufman [18] proved a $p$-adic analogue of Feldman's result [13]. Further, in 1975, Baker and Coates [7] established in the case $n=2$ a $p$-adic analogue of a sharpened inequality of Baker [5]. In 1977, van der Poorten [26] published a paper, containing four theorems on linear forms in $p$-adic logarithms, with much more generality than the previous work and essentially with the same degree of precision as Baker's result [6]. In order to state van der Poorten's results, we introduce some notation. Denote by $\alpha_1,\ldots,\alpha_n$ ($n\geq 2$) non-zero algebraic numbers in an algebraic number field $K$ of degree $D$ over $Q$, and of heights not exceeding $A_1,\ldots,A_n$ respectively (with $A_j\geq e^e$, $1\leq j\leq n$). Write
+does not vanish. Later, Coates [12] proved a quantitative $p$-adic analogue following Baker's result [4]; Sprindžuk [30], [31] proved $p$-adic analogues of Baker's results [3], [4]; Kaufman [18] proved a $\mathfrak p$-adic analogue of Feldman's result [13]. Further, in 1975, Baker and Coates [7] established in the case $n=2$ a $p$-adic analogue of a sharpened inequality of Baker [5]. In 1977, van der Poorten [26] published a paper, containing four theorems on linear forms in $p$-adic logarithms, with much more generality than the previous work and essentially with the same degree of precision as Baker's result [6]. In order to state van der Poorten's results, we introduce some notation. Denote by $\alpha_1,\ldots,\alpha_n$ ($n\geq 2$) non-zero algebraic numbers in an algebraic number field $K$ of degree $D$ over $Q$, and of heights not exceeding $A_1,\ldots,A_n$ respectively (with $A_j\geq e^e$, $1\leq j\leq n$). Write
 
 $$
 \Omega'=\log A_1\ldots\log A_{n-1},\qquad \Omega=\Omega'\log A_n.
@@ -100,7 +100,7 @@ $$
 \left(\frac{G_{\mathfrak p}}{\log p}\right)\Omega(\log B)^2
 $$
 
-*have no solutions in rational integers $b_1,\ldots,b_n$ with absolute values at most $B.*
+*have no solutions in rational integers $b_1,\ldots,b_n$ with absolute values at most $B$.*
 
 Unfortunately, the proof in van der Poorten [26] involves several errors and inaccuracies, which we should like to remark upon at the end of § 3.4 and in the Appendix, so that a complete revision is necessary.
 
@@ -115,7 +115,7 @@ and keep the notations $D$, $\mathfrak p$, $p$, $e_{\mathfrak p}$, $f_{\mathfrak
 298–302, we can embed $K_{\mathfrak p}$ into $C_p$; there exists a $Q$-isomorphism $\sigma$ from $K$ into $\Sigma$ such that $K_{\mathfrak p}$ is value-isomorphic to $Q_p(\sigma(K))$, whence we can identify $K_{\mathfrak p}$ with $Q_p(\sigma(K))$. Obviously,
 
 $$
-\operatorname{ord}_p\beta=e_{\mathfrak p}\operatorname{ord}_{\mathfrak p}\beta
+\operatorname{ord}_{\mathfrak p}\beta=e_{\mathfrak p}\operatorname{ord}_p\beta
 \qquad\text{for all }\beta\in K_{\mathfrak p}.
 $$
 
@@ -123,7 +123,7 @@ Further, for an algebraic number $\alpha$, write $h(\alpha)$ for its logarithmic
 
 $$
 \tag{0.1}
-q\nmid p(p^{f_p}-1).
+q\nmid p(p^{f_{\mathfrak p}}-1).
 $$
 
 Let $V_1,\ldots,V_n,V_{n-1}^{+},B_0,B_n,B',B,W$ be real numbers satisfying the following conditions
@@ -131,7 +131,7 @@ Let $V_1,\ldots,V_n,V_{n-1}^{+},B_0,B_n,B',B,W$ be real numbers satisfying the f
 $$
 \tag{0.2}
 \begin{aligned}
-V_j&\geq\max\left(h(\alpha_j),\frac{f_p\log p}{D}\right)
+V_j&\geq\max\left(h(\alpha_j),\frac{f_{\mathfrak p}\log p}{D}\right)
 \qquad(1\leq j\leq n),\\
 V_1&\leq\cdots\leq V_{n-1},\qquad
 V_{n-1}^{+}=\max(1,V_{n-1}),
@@ -154,16 +154,16 @@ W\geq
 \begin{cases}
 \displaystyle
 \max\left\{
-\log\left(1+\frac{3}{8n}\frac{f_p\log p}{D}
+\log\left(1+\frac{3}{8n}\frac{f_{\mathfrak p}\log p}{D}
 \left(\frac{B_n}{V_1}+\frac{B'}{V_n}\right)\right),
-\log B_0,\frac{f_p\log p}{D}
+\log B_0,\frac{f_{\mathfrak p}\log p}{D}
 \right\},
 &\text{if }\displaystyle\min_{1\leq j\leq n}\operatorname{ord}_p b_j>0,\\[12pt]
 \displaystyle
 \max\left\{
-\log\left(1+\frac{3}{8n}\frac{f_p\log p}{D}
+\log\left(1+\frac{3}{8n}\frac{f_{\mathfrak p}\log p}{D}
 \left(\frac{B_n}{V_1}+\frac{B'}{V_n}\right)\right),
-\frac{f_p\log p}{D}
+\frac{f_{\mathfrak p}\log p}{D}
 \right\},
 &\text{if }\displaystyle\min_{1\leq j\leq n}\operatorname{ord}_p b_j=0.
 \end{cases}
@@ -175,11 +175,11 @@ $$
 W\geq
 \begin{cases}
 \displaystyle
-\max\left\{\log\left(1+\frac{3}{4n}B\right),\log B_0,\frac{f_p\log p}{D}\right\},
+\max\left\{\log\left(1+\frac{3}{4n}B\right),\log B_0,\frac{f_{\mathfrak p}\log p}{D}\right\},
 &\text{if }\displaystyle\min_{1\leq j\leq n}\operatorname{ord}_p b_j>0,\\[10pt]
 \displaystyle
-\max\left\{\log\left(1+\frac{3}{4n}B\right),\frac{f_p\log p}{D}\right\},
-&\text{if }\displaystyle\min_{1\leq j\leq n}\operatorname{ord}_p b_j=0.
+\max\left\{\log\left(1+\frac{3}{4n}B\right),\frac{f_{\mathfrak p}\log p}{D}\right\},
+&\text{if }\displaystyle\min_{1\leq j\leq n}\operatorname{ord}_p b_j=0.)
 \end{cases}
 $$
 
@@ -189,7 +189,7 @@ THEOREM 1. Suppose that
 
 $$
 \tag{0.5}
-\operatorname{ord}_p\alpha_j=0\qquad(1\leq j\leq n),
+\operatorname{ord}_{\mathfrak p}\alpha_j=0\qquad(1\leq j\leq n),
 $$
 
 $$
@@ -213,12 +213,12 @@ $$
 
 $$
 \begin{aligned}
-\operatorname{ord}_p(\alpha_1^{b_1}\cdots\alpha_n^{b_n}-1)
-&< C_1(p,n)a_1^n n^{n+5/2}q^{2n}(q-1)\log^2(nq)(p^{f_p}-1)
-\frac{\left(2+\frac{1}{p-1}\right)^n}{(f_p\log p)^{n+2}}\\
+\operatorname{ord}_{\mathfrak p}(\alpha_1^{b_1}\cdots\alpha_n^{b_n}-1)
+&< C_1(p,n)a_1^n n^{n+5/2}q^{2n}(q-1)\log^2(nq)(p^{f_{\mathfrak p}}-1)
+\frac{\left(2+\frac{1}{p-1}\right)^n}{(f_{\mathfrak p}\log p)^{n+2}}\\
 &\quad\times D^{n+2}V_1\cdots V_n
 \left(\frac{W}{6n}+\log(4D)\right)
-\left(\log(4DV_{n-1}^{+})+\frac{f_p\log p}{8n}\right),
+\left(\log(4DV_{n-1}^{+})+\frac{f_{\mathfrak p}\log p}{8n}\right),
 \end{aligned}
 $$
 
@@ -279,16 +279,16 @@ W\geq
 \begin{cases}
 \displaystyle
 \max\left\{
-\log\left(1+\frac{2}{5n}\frac{f_p\log p}{D}
+\log\left(1+\frac{2}{5n}\frac{f_{\mathfrak p}\log p}{D}
 \left(\frac{B_n}{V_1}+\frac{B'}{V_n}\right)\right),
-\log B_0,\frac{f_p\log p}{D}
+\log B_0,\frac{f_{\mathfrak p}\log p}{D}
 \right\},
 &\displaystyle\text{if }\min_{1\leq j\leq n}\operatorname{ord}_p b_j>0,\\[6pt]
 \displaystyle
 \max\left\{
-\log\left(1+\frac{2}{5n}\frac{f_p\log p}{D}
+\log\left(1+\frac{2}{5n}\frac{f_{\mathfrak p}\log p}{D}
 \left(\frac{B_n}{V_1}+\frac{B'}{V_n}\right)\right),
-\frac{f_p\log p}{D}
+\frac{f_{\mathfrak p}\log p}{D}
 \right\},
 &\displaystyle\text{if }\min_{1\leq j\leq n}\operatorname{ord}_p b_j=0.
 \end{cases}
@@ -298,9 +298,9 @@ $$
 
 $$
 \begin{aligned}
-\operatorname{ord}_p(\alpha_1^{b_1}\cdots\alpha_n^{b_n}-1)
-&< C_2(p,n)a_2^n n^{n+7/2}q^{2n}(q-1)\log^2(nq)e_p(p^{f_p}-1)
-\frac{\left(2+\frac{1}{p-1}\right)^n}{(f_p\log p)^{n+2}}\\
+\operatorname{ord}_{\mathfrak p}(\alpha_1^{b_1}\cdots\alpha_n^{b_n}-1)
+&< C_2(p,n)a_2^n n^{n+7/2}q^{2n}(q-1)\log^2(nq)e_{\mathfrak p}(p^{f_{\mathfrak p}}-1)
+\frac{\left(2+\frac{1}{p-1}\right)^n}{(f_{\mathfrak p}\log p)^{n+2}}\\
 &\quad\times D^{n+2}V_1\cdots V_n
 \left(\frac{W}{6n}+\log(4D)\right)^2,
 \end{aligned}
@@ -358,12 +358,12 @@ W\geq
 \begin{cases}
 \displaystyle
 \max\left\{
-\log\left(1+\frac{4B}{5n}\right),\log B_0,\frac{f_p\log p}{D}
+\log\left(1+\frac{4B}{5n}\right),\log B_0,\frac{f_{\mathfrak p}\log p}{D}
 \right\},
 &\displaystyle\text{if }\min_{1\leq j\leq n}\operatorname{ord}_p b_j>0,\\[6pt]
 \displaystyle
 \max\left\{
-\log\left(1+\frac{4B}{5n}\right),\frac{f_p\log p}{D}
+\log\left(1+\frac{4B}{5n}\right),\frac{f_{\mathfrak p}\log p}{D}
 \right\},
 &\displaystyle\text{if }\min_{1\leq j\leq n}\operatorname{ord}_p b_j=0.
 \end{cases}
@@ -544,10 +544,10 @@ is a normal series, because of the well-known fact that $\operatorname{ord}_p k!
 **1.3. Supernormality.** For $\theta=c/d$, where $c,d$ are positive rational integers with $(c,d)=1$, we define
 
 $$
-p^\theta=q^c,
+p^\theta=\varrho^c,
 $$
 
-where $q$ is a fixed root of $x^d-p=0$ in $C_p$. Thus
+where $\varrho$ is a fixed root of $x^d-p=0$ in $C_p$. Thus
 
 $$
 \operatorname{ord}_p p^\theta=\theta.
@@ -556,7 +556,7 @@ $$
 If $\delta\in C_p$ satisfies
 
 $$
-\operatorname{ord}_p\delta>0+\frac{1}{p-1},
+\operatorname{ord}_p\delta>\theta+\frac{1}{p-1},
 $$
 
 then $\exp(\delta z)$ has supernormality in the sense that
@@ -567,19 +567,19 @@ $$
 
 is a normal function.
 
-The following lemma shows that there exists a nonnegative integer $\chi$ bounded in terms of $p$ and $e_p$ such that for every $\beta\in C_p$ satisfying $\operatorname{ord}_p(\beta-1)\geq1/e_p$ the $p$-adic function
+The following lemma shows that there exists a nonnegative integer $\varkappa$ bounded in terms of $p$ and $e_{\mathfrak p}$ such that for every $\beta\in C_p$ satisfying $\operatorname{ord}_p(\beta-1)\geq1/e_{\mathfrak p}$ the $p$-adic function
 
 $$
-(\beta^{p^\chi})^z=\exp(z\log\beta^{p^\chi})
+(\beta^{p^\varkappa})^z=\exp(z\log\beta^{p^\varkappa})
 $$
 
 has supernormality required for our $p$-adic analytic part of the proofs of our theorems.
 
-**LEMMA 1.2.** *Let $\chi$ be the rational integer satisfying*
+**LEMMA 1.2.** *Let $\varkappa$ be the rational integer satisfying*
 
 $$
 \tag{1.3}
-p^{\chi-1}(p-1)\leq\left(1+\frac{p-1}{p}\right)e_p<p^\chi(p-1)
+p^{\varkappa-1}(p-1)\leq\left(1+\frac{p-1}{p}\right)e_{\mathfrak p}<p^\varkappa(p-1)
 $$
 
 *and put*
@@ -588,24 +588,24 @@ $$
 \tag{1.4}
 \theta=
 \begin{cases}
-1, & \text{if }\chi\geq1\text{ and }p^{\chi-1}(p-1)>e_p;\\[4pt]
-\dfrac{p^\chi}{(2+1/(p-1))e_p}, & \text{otherwise.}
+1, & \text{if }\varkappa\geq1\text{ and }p^{\varkappa-1}(p-1)>e_{\mathfrak p};\\[4pt]
+\dfrac{p^\varkappa}{(2+1/(p-1))e_{\mathfrak p}}, & \text{otherwise.}
 \end{cases}
 $$
 
 If $\beta\in C_p$ satisfies
 
 $$
-\operatorname{ord}_p(\beta-1)\geq1/e_p,
+\operatorname{ord}_p(\beta-1)\geq1/e_{\mathfrak p},
 $$
 
 then
 
 $$
-\operatorname{ord}_p(\beta^{p^\chi}-1)>0+\frac{1}{p-1}.
+\operatorname{ord}_p(\beta^{p^\varkappa}-1)>\theta+\frac{1}{p-1}.
 $$
 
-**Remark.** By the remark at the end of the last section, $(\beta^{p^\chi})^{p^{-\theta}z}=\exp(p^{-\theta}z\log\beta^{p^\chi})$ is a normal function.
+**Remark.** By the remark at the end of the last section, $(\beta^{p^\varkappa})^{p^{-\theta}z}=\exp(p^{-\theta}z\log\beta^{p^\varkappa})$ is a normal function.
 
 **Proof.** (For details see Lemma 2 in Yu [36].) By considering $(\gamma-1)^p$ it is easy to verify that for integral $\gamma\in C_p$ we have
 
@@ -614,50 +614,50 @@ $$
 \operatorname{ord}_p(\gamma^p-1)\geq\min\bigl(p\operatorname{ord}_p(\gamma-1),1+\operatorname{ord}_p(\gamma-1)\bigr).
 $$
 
-The lemma is evidently true if $\chi=0$. If $\chi\geq1$, then we obtain by inductive use of (1.5) that
+The lemma is evidently true if $\varkappa=0$. If $\varkappa\geq1$, then we obtain by inductive use of (1.5) that
 
 $$
 \tag{1.6}
-\operatorname{ord}_p(\beta^{p^j}-1)\geq p^j/e_p\quad\text{for }j=0,1,\ldots,\chi-1.
+\operatorname{ord}_p(\beta^{p^j}-1)\geq p^j/e_{\mathfrak p}\quad\text{for }j=0,1,\ldots,\varkappa-1.
 $$
 
-On combining (1.6) for $j=\chi-1$ with (1.5) we obtain the required conclusion
+On combining (1.6) for $j=\varkappa-1$ with (1.5) we obtain the required conclusion
 
 $$
-\operatorname{ord}_p(\beta^{p^\chi}-1)\geq\min\left(\frac{p^\chi}{e_p},\frac{p^{\chi-1}}{e_p}+1\right)>\theta+\frac{1}{p-1}.
+\operatorname{ord}_p(\beta^{p^\varkappa}-1)\geq\min\left(\frac{p^\varkappa}{e_{\mathfrak p}},\frac{p^{\varkappa-1}}{e_{\mathfrak p}}+1\right)>\theta+\frac{1}{p-1}.
 $$
 
 For later references, note that by (1.3) and (1.4) we have
 
 $$
 \tag{1.7}
-\theta\leq1\quad\text{and}\quad\frac{p^\chi}{e_p}\leq\frac{p^\chi}{e_p\theta}\leq2+\frac{1}{p-1}.
+\theta\leq1\quad\text{and}\quad\frac{p^\varkappa}{e_{\mathfrak p}}\leq\frac{p^\varkappa}{e_{\mathfrak p}\theta}\leq2+\frac{1}{p-1}.
 $$
 
 Let
 
 $$
-G=N_{K_p/Q}\mathfrak p-1=p^{f_p}-1.
+G=N_{K/Q}\mathfrak p-1=p^{f_{\mathfrak p}}-1.
 $$
 
-It is well known (see Hasse [17], p. 220) that if $m$ is a positive rational integer with $(p,m)=1$, then $K_p$ contains the $m$th roots of unity if and only if $m\mid G$. In particular, $K_p$ contains the $G$th roots of unity. In the remaining part of this paper, let $\zeta$ be a fixed $G$th primitive root of unity in $K_p$.
+It is well known (see Hasse [17], p. 220) that if $m$ is a positive rational integer with $(p,m)=1$, then $K_{\mathfrak p}$ contains the $m$th roots of unity if and only if $m\mid G$. In particular, $K_{\mathfrak p}$ contains the $G$th roots of unity. In the remaining part of this paper, let $\zeta$ be a fixed $G$th primitive root of unity in $K_{\mathfrak p}$.
 
-For any integral elements $\alpha,\ \beta$ in $K_p$ we write
+For any integral elements $\alpha,\ \beta$ in $K_{\mathfrak p}$ we write
 
 $$
 \alpha\equiv\beta\pmod{\mathfrak p},
 $$
 
-if $\operatorname{ord}_p(\alpha-\beta)\geq1$. Obviously, this defines an equivalence relation on
+if $\operatorname{ord}_{\mathfrak p}(\alpha-\beta)\geq1$. Obviously, this defines an equivalence relation on
 
 $$
-O_p=\{\alpha\in K_p\mid\operatorname{ord}_p\alpha\geq0\}.
+O_{\mathfrak p}=\{\alpha\in K_{\mathfrak p}\mid\operatorname{ord}_{\mathfrak p}\alpha\geq0\}.
 $$
 
-**LEMMA 1.3.** For any $\alpha\in K_p$ with $\operatorname{ord}_p\alpha=0$, there exists $r\in\mathbb Z$ with $0\leq r<G$ such that
+**LEMMA 1.3.** For any $\alpha\in K_{\mathfrak p}$ with $\operatorname{ord}_{\mathfrak p}\alpha=0$, there exists $r\in\mathbb Z$ with $0\leq r<G$ such that
 
 $$
-e_p\operatorname{ord}_p(\alpha\zeta^r-1)=\operatorname{ord}_p(\alpha\zeta^r-1)\geq1.
+e_{\mathfrak p}\operatorname{ord}_p(\alpha\zeta^r-1)=\operatorname{ord}_{\mathfrak p}(\alpha\zeta^r-1)\geq1.
 $$
 
 **Proof.** By Hasse [17], p. 153, 155, 220, we see that the set
@@ -666,7 +666,7 @@ $$
 \{0,1,\zeta,\zeta^2,\ldots,\zeta^{G-1}\}
 $$
 
-is a complete residue system of $O_p$ mod $\mathfrak p$. Since $\operatorname{ord}_p\alpha=0$, there exists $r'\in\mathbb Z$ with $0\leq r'<G$ such that
+is a complete residue system of $O_{\mathfrak p}$ mod $\mathfrak p$. Since $\operatorname{ord}_{\mathfrak p}\alpha=0$, there exists $r'\in\mathbb Z$ with $0\leq r'<G$ such that
 
 $$
 \alpha\equiv\zeta^{r'}\pmod{\mathfrak p}.
@@ -853,7 +853,7 @@ $$
 
 for $\lambda\geq1$, $1\leq s\leq R$, $(s,q)=1$.
 
-Note that (1.17) is also true for $\lambda=0$, by (1.13). Now we estimate $\operatorname{ord}_pB_{s,\lambda}\left(\frac{l}{q}p^\theta\right)$. By the definition of $B_{s,\lambda}(z)$ we obtain for $\lambda\geq1$
+Note that (1.17) is also true for $\lambda=0$, by (1.13). Now we estimate $\operatorname{ord}_pB_{s,\lambda_i}\left(\frac{l}{q}p^\theta\right)$. By the definition of $B_{s,\lambda}(z)$ we obtain for $\lambda\geq1$
 
 $$
 \begin{aligned}
@@ -1074,7 +1074,7 @@ $$
 F(z)=Q(z)+g(z)\prod_{\substack{s=1\\(s,q)=1}}^R(z-sp^\theta)^M.
 $$
 
-Note that $\operatorname{ord}_p g\left(\frac{l}{q}p^\theta\right)\geq0$, because $g(z)$ is normal and $(q,p)=1$, whence $\operatorname{ord}_p\left(\frac{l}{q}p^\theta\right)\geq0>0$. Thus for every $l\in\mathbb{Z}$, we have
+Note that $\operatorname{ord}_p g\left(\frac{l}{q}p^\theta\right)\geq0$, because $g(z)$ is normal and $(q,p)=1$, whence $\operatorname{ord}_p\left(\frac{l}{q}p^\theta\right)\geq\theta>0$. Thus for every $l\in\mathbb{Z}$, we have
 
 $$
 \operatorname{ord}_pF\left(\frac{l}{q}p^\theta\right)\geq
@@ -1105,7 +1105,7 @@ $$
 H_E(\alpha)=\prod_v\max(1,|\alpha|_v), \tag{2.1}
 $$
 
-where $v$ runs over all valuations of $E$ normalized in the usual way to satisfy the product formula $\prod_v|\alpha|_v=1$ for $\alpha\ne0$. More precisely, for each embedding $\sigma$ of $E$ into $\mathbb{C}$ there is an archimedean valuation $v$ defined by $|\alpha|_v=|\sigma(\alpha)|$; and for each prime ideal $\mathfrak{P}$ of $O_E$ (the ring of algebraic integers in $E) with absolute norm $N\mathfrak{P}=N_{E/\mathbb{Q}}\mathfrak{P}$ there is a non-archimedean valuation defined by
+where $v$ runs over all valuations of $E$ normalized in the usual way to satisfy the product formula $\prod_v|\alpha|_v=1$ for $\alpha\ne0$. More precisely, for each embedding $\sigma$ of $E$ into $\mathbb{C}$ there is an archimedean valuation $v$ defined by $|\alpha|_v=|\sigma(\alpha)|$; and for each prime ideal $\mathfrak{P}$ of $O_E$ (the ring of algebraic integers in $E$) with absolute norm $N\mathfrak{P}=N_{E/\mathbb{Q}}\mathfrak{P}$ there is a non-archimedean valuation defined by
 
 $$
 |\alpha|_v=(N\mathfrak{P})^{-\operatorname{ord}_{\mathfrak{P}}\alpha},
@@ -1114,7 +1114,7 @@ $$
 where $\mathfrak{P}^{\operatorname{ord}_{\mathfrak{P}}\alpha}$ is the exact power of $\mathfrak{P}$ in the fractional principal ideal of $E$ generated by $\alpha$. The numbers
 
 $$
-H(\alpha)=(H_E(\alpha))^{[E:\mathbb{Q}]}
+H(\alpha)=(H_E(\alpha))^{\frac{1}{[E:\mathbb{Q}]}}
 $$
 
 and
@@ -1245,7 +1245,7 @@ $$
 |\xi-\mu_v|_v\leq M_v
 $$
 
-for all $v.
+for all $v$.
 
 **LEMMA 2.2.** Let $\beta_1,\ldots,\beta_r$ be algebraic numbers in an algebraic number field $E$ of degree $D$. Suppose that
 
@@ -1423,7 +1423,7 @@ $$
 
 This completes the proof of the lemma.
 
-For every positive integer $k$, let $v(k)$ be the least common multiple of $1, 2, \ldots, k. Define for $z\in\mathbb{C}$
+For every positive integer $k$, let $\nu(k)$ be the least common multiple of $1, 2, \ldots, k$. Define for $z\in\mathbb{C}$
 
 $$
 \tag{2.11}
@@ -1452,13 +1452,13 @@ Let $q$ be a positive integer, and let $x$ be a rational number such that $qx$ i
 
 $$
 \tag{2.14}
-q^{2kl}(v(k))^m\Delta(x;k,l,m)\in\mathbb{Z},
+q^{2kl}(\nu(k))^m\Delta(x;k,l,m)\in\mathbb{Z},
 $$
 
 and we have
 
 $$
-v(k)\leq3^k.
+\nu(k)\leq3^k.
 $$
 
 Finally, for any positive integers $k$, $R$ and $L$ with $k\geq R$, the polynomials
@@ -1469,7 +1469,7 @@ $$
 
 are linearly independent.
 
-Proof. Inequality (2.13) is a slight improvement of Lemma 2.4 of Waldschmidt [33] and is proved below. Formula (2.14) is just Lemma T1 of Tijdeman [32]. His upper bound $4^k$ of $v(k)$ can be replaced by $3^k$ by using inequality (3.35) of Rosser and Schoenfeld [27] (see also Hanson [16] for a simple and alternative proof). The last assertion of Lemma 2.3 is just Lemma 4 of Cijsouw and Waldschmidt [11].
+Proof. Inequality (2.13) is a slight improvement of Lemma 2.4 of Waldschmidt [33] and is proved below. Formula (2.14) is just Lemma T1 of Tijdeman [32]. His upper bound $4^k$ of $\nu(k)$ can be replaced by $3^k$ by using inequality (3.35) of Rosser and Schoenfeld [27] (see also Hanson [16] for a simple and alternative proof). The last assertion of Lemma 2.3 is just Lemma 4 of Cijsouw and Waldschmidt [11].
 
 To prove (2.13), we may assume $m\leq kl$. Then
 
@@ -1674,52 +1674,52 @@ In this chapter we prove a proposition towards the proof of Theorem 1.
 
 The proof follows the main lines of Baker [6] and Waldschmidt [33].
 
-We use the notation introduced for Theorem 1 and let $\chi$ and $\theta$ be defined
+We use the notation introduced for Theorem 1 and let $\varkappa$ and $\theta$ be defined
 
 as in Lemma 1.2. Put
 
 $$
-G=Np-1=p^{f_p}-1
+G=N\mathfrak p-1=p^{f_{\mathfrak p}}-1
 $$
 
-and let $\zeta\in K_p$ be the $G$th primitive root of unity fixed in Section 1.3. By the fact that $\operatorname{ord}_p\alpha_j=0$ $(1\leq j\leq n)$ (see (0.5)) and Lemma 1.3, there exists $(r'_1,\ldots,r'_n)\in Z^n$ with $0\leq r'_j<G$ $(1\leq j\leq n)$ such that
+and let $\zeta\in K_{\mathfrak p}$ be the $G$th primitive root of unity fixed in Section 1.3. By the fact that $\operatorname{ord}_{\mathfrak p}\alpha_j=0$ $(1\leq j\leq n)$ (see (0.5)) and Lemma 1.3, there exists $(r'_1,\ldots,r'_n)\in Z^n$ with $0\leq r'_j<G$ $(1\leq j\leq n)$ such that
 
 $$
-e_p\operatorname{ord}_p(\alpha_j\zeta^{r'_j}-1)\geq1\qquad(1\leq j\leq n).
+e_{\mathfrak p}\operatorname{ord}_p(\alpha_j\zeta^{r'_j}-1)\geq1\qquad(1\leq j\leq n).
 $$
 
 Let $r_1,\ldots,r_n$ be the rational integers such that
 
 $$
-r_j\equiv p^\chi r'_j\pmod G,\qquad 0\leq r_j<G\qquad(1\leq j\leq n).
+r_j\equiv p^\varkappa r'_j\pmod G,\qquad 0\leq r_j<G\qquad(1\leq j\leq n).
 $$
 
 Then we see, by Lemma 1.2, that
 
 $$
 \tag{3.1}
-\operatorname{ord}_p(\alpha_j^{p^\chi}\zeta^{r_j}-1)>\theta+\frac{1}{p-1}\qquad(1\leq j\leq n).
+\operatorname{ord}_p(\alpha_j^{p^\varkappa}\zeta^{r_j}-1)>\theta+\frac{1}{p-1}\qquad(1\leq j\leq n).
 $$
 
 For later references, we give an expression (the following formula (3.3)) for
 
 $$
-(\alpha_j^{p^\chi}\zeta^{r_j})^{1/q}
-=\exp\left(\frac{1}{q}\log(\alpha_j^{p^\chi}\zeta^{r_j})\right),
+(\alpha_j^{p^\varkappa}\zeta^{r_j})^{1/q}
+=\exp\left(\frac{1}{q}\log(\alpha_j^{p^\varkappa}\zeta^{r_j})\right),
 $$
 
 where the logarithmic and exponential functions are $p$-adic functions, which are well defined by (3.1) and the fact that $\operatorname{ord}_p q=0$ (see (0.1)). By Section 1.1, (d), we have
 
 $$
 \tag{3.2}
-\bigl((\alpha_j^{p^\chi}\zeta^{r_j})^{1/q}\bigr)^q=\alpha_j^{p^\chi}\zeta^{r_j}.
+\bigl((\alpha_j^{p^\varkappa}\zeta^{r_j})^{1/q}\bigr)^q=\alpha_j^{p^\varkappa}\zeta^{r_j}.
 $$
 
-On comparing (3.2) with $(\alpha'_j{}^{p^\chi}\zeta^{br_j})^q=\alpha_j^{p^\chi}\zeta^{r_j}$, where $\alpha'_j\in C_p$ is a $q$th root of $\alpha_j$ and $b$ is defined by $bq\equiv1\pmod G$ and $0\leq b<G$, and on noting that $(p^\chi,q)=1$ (see (0.1)), it is possible to choose a $q$th root $\alpha_j^{1/q}\in C_p$ of $\alpha_j$ such that
+On comparing (3.2) with $(\alpha'_j{}^{p^\varkappa}\zeta^{br_j})^q=\alpha_j^{p^\varkappa}\zeta^{r_j}$, where $\alpha'_j\in C_p$ is a $q$th root of $\alpha_j$ and $b$ is defined by $bq\equiv1\pmod G$ and $0\leq b<G$, and on noting that $(p^\varkappa,q)=1$ (see (0.1)), it is possible to choose a $q$th root $\alpha_j^{1/q}\in C_p$ of $\alpha_j$ such that
 
 $$
 \tag{3.3}
-(\alpha_j^{p^\chi}\zeta^{r_j})^{1/q}=(\alpha_j^{1/q})^{p^\chi}\zeta^{br_j}\qquad(1\leq j\leq n).
+(\alpha_j^{p^\varkappa}\zeta^{r_j})^{1/q}=(\alpha_j^{1/q})^{p^\varkappa}\zeta^{br_j}\qquad(1\leq j\leq n).
 $$
 
 3.1. Statement of the proposition. We define $h_j=h_j(n,q;c_0,c_2)$ $(0\leq j\leq7)$, $h_8=h_8(n,q;c_0,c_2,c_3)$, $\varepsilon_j=\varepsilon_j(n,q;c_0,c_2)$ $(j=1,2)$ by the following 11 formulas, which will be referred as (3.4):
@@ -1780,9 +1780,9 @@ $$
 \left(2+\frac{1}{p-1}\right)\frac{1}{c_3}\\
 &\quad+\left(1+\frac{1}{h_4}\right)
 \left\{4+\frac{1}{2^{10}nq}+\frac{2\log h_5}{h_0}
-+\frac{1}{n}\left(1+\frac{1}{c_0-1}\right)\right\}\\
-&\quad+\left(1+\frac{1}{p-1}\right)\frac{1}{q^n}
-\left\{\frac{1}{c_4}\right\};
++\frac{1}{n}\left(1+\frac{1}{c_0-1}\right)\right.\\
+&\quad\left.+\left(1+\frac{1}{p-1}\right)\frac{1}{q^n}
+\right\}\frac{1}{c_4};
 \end{aligned}
 \tag{3.6}
 $$
@@ -1802,7 +1802,7 @@ $$
 The existence of such real numbers $c_0,\ldots,c_4$ will be proved in Chapter 5. Put
 
 $$
-V_{n-1}^*=\max\left(p^{f_p},
+V_{n-1}^*=\max\left(p^{f_{\mathfrak p}},
 \left(2^{11}nq^{\frac{n+1}{n-1}}D^{\frac{n}{n-1}}
 V_{n-1}^{+}\right)^n\right),
 \tag{3.8}
@@ -1819,7 +1819,7 @@ $$
 \begin{aligned}
 U={}&(1+\varepsilon_1)(1+\varepsilon_2)c_0c_1c_2^nc_3c_4
 \frac{n^{2n+1}}{n!}q^{2n}(q-1)\\
-&\times\frac{G(2+1/(p-1))^n}{e_p(f_p\log p)^{n+2}}
+&\times\frac{G(2+1/(p-1))^n}{e_{\mathfrak p}(f_{\mathfrak p}\log p)^{n+2}}
 D^{n+2}V_1\ldots V_nW^*\log V_{n-1}^*.
 \end{aligned}
 \tag{3.10}
@@ -1834,17 +1834,17 @@ $$
 **3.2. Notations.** The following 8 formulas will be referred as (3.11):
 
 $$
-Y=\frac{e_pf_p\log p}{q^nD}\cdot U,
+Y=\frac{e_{\mathfrak p}f_{\mathfrak p}\log p}{q^nD}\cdot U,
 $$
 
 $$
-S=q\left[\frac{c_3nDW^*}{f_p\log p}\right],
+S=q\left[\frac{c_3nDW^*}{f_{\mathfrak p}\log p}\right],
 $$
 
 $$
-T=\left[\frac{Uf_p\log p}{q^nD}\cdot
+T=\left[\frac{Uf_{\mathfrak p}\log p}{q^nD}\cdot
 \frac{1}{c_1c_3W^*\theta}\right]
-=\left[\frac{Y}{c_1c_3W^*e_p\theta}\right],
+=\left[\frac{Y}{c_1c_3W^*e_{\mathfrak p}\theta}\right],
 $$
 
 $$
@@ -1852,15 +1852,15 @@ L_{-1}=[W^*],
 $$
 
 $$
-L_0=\left[\frac{Ue_pf_p\log p}{q^nD}\cdot
+L_0=\left[\frac{Ue_{\mathfrak p}f_{\mathfrak p}\log p}{q^nD}\cdot
 \frac{1}{c_1c_4(L_{-1}+1)\log V_{n-1}^*}\right]
 =\left[\frac{Y}{c_1c_4(L_{-1}+1)\log V_{n-1}^*}\right],
 $$
 
 $$
-L_j=\left[\frac{Ue_pf_p\log p}{q^nD}\cdot
-\frac{1}{c_1c_2np^*SV_j}\right]
-=\left[\frac{Y}{c_1c_2np^*SV_j}\right]\quad(1\leq j\leq n),
+L_j=\left[\frac{Ue_{\mathfrak p}f_{\mathfrak p}\log p}{q^nD}\cdot
+\frac{1}{c_1c_2np^\varkappa SV_j}\right]
+=\left[\frac{Y}{c_1c_2np^\varkappa SV_j}\right]\quad(1\leq j\leq n),
 $$
 
 $$
@@ -1872,7 +1872,7 @@ $$
 X_0={}&\left\{D\prod_{j=-1}^{n}(L_j+1)\right\}3^{T(L_{-1}+1)}
 \left(2e\left(2+\frac{S}{L_{-1}+1}\right)\right)^{(L_{-1}+1)(L_0+1)}\\
 &\times\left(1+\frac{(n-1)(B_nL_1+B'L_n)}{T}\right)^T
-\exp\left\{p^*S\sum_{j=1}^{n}L_jV_j+nD\max_{1\leq j\leq n}V_j\right\}.
+\exp\left\{p^\varkappa S\sum_{j=1}^{n}L_jV_j+nD\max_{1\leq j\leq n}V_j\right\}.
 \end{aligned}
 $$
 
@@ -1892,7 +1892,7 @@ $$
 
 $$
 \tag{3.14}
-p^*S\sum_{j=1}^{n}L_jV_j\leq\frac{1}{c_1c_2}Y,
+p^\varkappa S\sum_{j=1}^{n}L_jV_j\leq\frac{1}{c_1c_2}Y,
 $$
 
 $$
@@ -1983,14 +1983,14 @@ Proof of (3.12). Note that
 
 $$
 \tag{3.28}
-\log V_{n-1}^*\geq\max(f_p\log p,h_0)
+\log V_{n-1}^*\geq\max(f_{\mathfrak p}\log p,h_0)
 $$
 
-(see (3.8)). By (1.7), (3.28), $DV_j\geq f_p\log p$ $(1\leq j\leq n)$ (see (0.2)), $D\geq e_p$, and (3.10), we see that
+(see (3.8)). By (1.7), (3.28), $DV_j\geq f_{\mathfrak p}\log p$ $(1\leq j\leq n)$ (see (0.2)), $D\geq e_{\mathfrak p}$, and (3.10), we see that
 
 $$
 \tag{3.29}
-\frac{Ue_pf_p\log p}{q^nDc_1c_2np^*SV_jG}\geq h_2
+\frac{Ue_{\mathfrak p}f_{\mathfrak p}\log p}{q^nDc_1c_2np^\varkappa SV_jG}\geq h_2
 \qquad(1\leq j\leq n),
 $$
 
@@ -1999,8 +1999,8 @@ whence
 $$
 \tag{3.30}
 L_j+1-G>
-\frac{Ue_pf_p\log p}{q^nDc_1c_2np^*SV_j}-G
-\geq\frac{Ue_pf_p\log p}{q^nDc_1c_2np^*SV_j}
+\frac{Ue_{\mathfrak p}f_{\mathfrak p}\log p}{q^nDc_1c_2np^\varkappa SV_j}-G
+\geq\frac{Ue_{\mathfrak p}f_{\mathfrak p}\log p}{q^nDc_1c_2np^\varkappa SV_j}
 \left(1-\frac{1}{h_2}\right)
 \qquad(1\leq j\leq n).
 $$
@@ -2012,9 +2012,9 @@ $$
 \begin{aligned}
 &(L_{-1}+1)(L_0+1)\prod_{j=1}^{n}(L_j+1-G)\\
 &>
-\left(\frac{Ue_pf_p\log p}{q^nD}\right)^{n+1}
+\left(\frac{Ue_{\mathfrak p}f_{\mathfrak p}\log p}{q^nD}\right)^{n+1}
 \frac{1}{c_1c_4\log V_{n-1}^*}
-\cdot\frac{1}{(c_1c_2np^*S)^nV_1\ldots V_n}
+\cdot\frac{1}{(c_1c_2np^\varkappa S)^nV_1\ldots V_n}
 (1+\varepsilon_1)^{-1}.
 \end{aligned}
 $$
@@ -2022,14 +2022,14 @@ $$
 Further, by (0.2), (3.28) and the fact that
 
 $$
-G=p^{f_p}-1\geq f_p\log p,\qquad D\geq e_p,\qquad\theta\leq1
+G=p^{f_{\mathfrak p}}-1\geq f_{\mathfrak p}\log p,\qquad D\geq e_{\mathfrak p},\qquad\theta\leq1
 $$
 
 (see (1.7)), we obtain
 
 $$
 \tag{3.32}
-\frac{Uf_p\log p}{q^nDc_1c_3W^*\theta}\geq h_1.
+\frac{Uf_{\mathfrak p}\log p}{q^nDc_1c_3W^*\theta}\geq h_1.
 $$
 
 This and (3.11) yield
@@ -2062,7 +2062,7 @@ $$
 \tag{3.34}
 ST\leq\frac{n}{q^{n-1}}\frac{1}{\theta}\frac{1}{c_1}U,
 \qquad
-S\leq\frac{c_3nqDW^*}{f_p\log p}.
+S\leq\frac{c_3nqDW^*}{f_{\mathfrak p}\log p}.
 $$
 
 In virtue of (3.31), (3.33), (3.34), to prove (3.12) it suffices to show
@@ -2070,8 +2070,8 @@ In virtue of (3.31), (3.33), (3.34), to prove (3.12) it suffices to show
 $$
 \begin{aligned}
 U\geq{}&(1+\varepsilon_1)(1+\varepsilon_2)c_0c_1c_2^nc_3c_4
-\frac{n^{2n+1}}{n!}q^{2n}(q-1)\frac{G}{e_p(f_p\log p)^{n+2}}
-\left(\frac{p^*}{e_p\theta}\right)^n\\
+\frac{n^{2n+1}}{n!}q^{2n}(q-1)\frac{G}{e_{\mathfrak p}(f_{\mathfrak p}\log p)^{n+2}}
+\left(\frac{p^\varkappa}{e_{\mathfrak p}\theta}\right)^n\\
 &\quad\times D^{n+2}V_1\ldots V_nW^*\log V_{n-1}^*.
 \end{aligned}
 \tag{3.35}
@@ -2082,16 +2082,16 @@ By (1.7), (3.35) follows from (3.10) at once. This proves (3.12).
 Proof of (3.13). By (3.11), (0.4) and (3.9), we have
 
 $$
-S>q\left(\frac{c_3nDW^*}{f_p\log p}-1\right)
-\geq\frac{c_3nqDW^*}{f_p\log p}\left(1-\frac{1}{c_3n}\right).
+S>q\left(\frac{c_3nDW^*}{f_{\mathfrak p}\log p}-1\right)
+\geq\frac{c_3nqDW^*}{f_{\mathfrak p}\log p}\left(1-\frac{1}{c_3n}\right).
 \tag{3.36}
 $$
 
 By (3.32) we get
 
 $$
-T>\frac{Uf_p\log p}{q^nDc_1c_3W^*\theta}-1
-\geq\frac{Uf_p\log p}{q^nDc_1c_3W^*\theta}\left(1-\frac{1}{h_1}\right).
+T>\frac{Uf_{\mathfrak p}\log p}{q^nDc_1c_3W^*\theta}-1
+\geq\frac{Uf_{\mathfrak p}\log p}{q^nDc_1c_3W^*\theta}\left(1-\frac{1}{h_1}\right).
 \tag{3.37}
 $$
 
@@ -2102,7 +2102,7 @@ Now (3.36) and (3.37) imply (3.13) immediately.
 Proof of (3.15). By (3.9), $W^*\geq h_0$. Hence we see, by (3.11) and (1.7), that
 
 $$
-T(L_{-1}+1)\leq\frac{Y(W^*+1)}{c_1c_3W^*e_p\theta}
+T(L_{-1}+1)\leq\frac{Y(W^*+1)}{c_1c_3W^*e_{\mathfrak p}\theta}
 \leq\left(1+\frac{1}{h_0}\right)\left(2+\frac{1}{p-1}\right)\frac{1}{c_1c_3}Y.
 $$
 
@@ -2116,7 +2116,7 @@ $$
 By (1.4),
 
 $$
-\frac{e_p\theta}{p^*}<\frac{p-1}{p}<1.
+\frac{e_{\mathfrak p}\theta}{p^\varkappa}<\frac{p-1}{p}<1.
 $$
 
 So by (3.11) and (3.13) we see that
@@ -2124,11 +2124,11 @@ So by (3.11) and (3.13) we see that
 $$
 \begin{aligned}
 \frac{(n-1)qL_j}{T}
-&\leq(n-1)q\frac{Ue_pf_p\log p}{q^nD}\cdot
-\frac{1}{c_1c_2np^*STV_j}\\
-&\leq\frac{e_p\theta}{p^*}\cdot\frac{f_p\log p}{DV_j}\cdot
+&\leq(n-1)q\frac{Ue_{\mathfrak p}f_{\mathfrak p}\log p}{q^nD}\cdot
+\frac{1}{c_1c_2np^\varkappa STV_j}\\
+&\leq\frac{e_{\mathfrak p}\theta}{p^\varkappa}\cdot\frac{f_{\mathfrak p}\log p}{DV_j}\cdot
 \frac{n-1}{c_2n^2\left(1-\frac{1}{c_3n}\right)\left(1-\frac{1}{h_1}\right)}\\
-&\leq\frac{1}{c_2n}\cdot\frac{f_p\log p}{DV_j}.
+&\leq\frac{1}{c_2n}\cdot\frac{f_{\mathfrak p}\log p}{DV_j}.
 \end{aligned}
 \tag{3.38}
 $$
@@ -2138,9 +2138,9 @@ Hence, on noting that $c_2\geq 8/3$ (see (3.5)), we get
 $$
 \begin{aligned}
 \log\left(1+\frac{(n-1)q(B_nL_1+B'L_n)}{T}\right)
-&\leq\log\left(1+\frac{1}{c_2n}\frac{f_p\log p}{D}
+&\leq\log\left(1+\frac{1}{c_2n}\frac{f_{\mathfrak p}\log p}{D}
 \left(\frac{B_n}{V_1}+\frac{B'}{V_n}\right)\right)\\
-&\leq\log\left(1+\frac{3}{8n}\frac{f_p\log p}{D}
+&\leq\log\left(1+\frac{3}{8n}\frac{f_{\mathfrak p}\log p}{D}
 \left(\frac{B_n}{V_1}+\frac{B'}{V_n}\right)\right)\leq W\leq W^*.
 \end{aligned}
 $$
@@ -2149,7 +2149,7 @@ This together with (1.7) implies (3.16):
 
 $$
 T\log\left(1+\frac{(n-1)q(B_nL_1+B'L_n)}{T}\right)
-\leq TW^*\leq\frac{Y}{c_1c_3e_p\theta}
+\leq TW^*\leq\frac{Y}{c_1c_3e_{\mathfrak p}\theta}
 \leq\left(2+\frac{1}{p-1}\right)\frac{Y}{c_1c_3}.
 $$
 
@@ -2161,7 +2161,7 @@ $$
 \tag{3.39}
 $$
 
-By $DV_j\geq f_p\log p$ (see (0.2)), $W^*\geq h_0$ (see (3.9)) and $G=p^{f_p}-1\geq f_p\log p$, we have
+By $DV_j\geq f_{\mathfrak p}\log p$ (see (0.2)), $W^*\geq h_0$ (see (3.9)) and $G=p^{f_{\mathfrak p}}-1\geq f_{\mathfrak p}\log p$, we have
 
 $$
 \frac{Y}{c_1c_4(L_{-1}+1)\log V_{n-1}^*}\geq h_4,
@@ -2175,13 +2175,13 @@ L_0+1\leq
 \left(1+\frac{1}{h_4}\right)
 $$
 
-and (3.39) follow at once.
+and (3.39) follows at once.
 
-Proof of (3.17). By (3.28) and $e_p\leq D$, we have
+Proof of (3.17). By (3.28) and $e_{\mathfrak p}\leq D$, we have
 
 $$
 \frac{Y}{\log V_{n-1}^*}
-=\frac{Ue_pf_p\log p}{q^nD\log V_{n-1}^*}
+=\frac{Ue_{\mathfrak p}f_{\mathfrak p}\log p}{q^nD\log V_{n-1}^*}
 \leq\frac{U}{q^n}.
 $$
 
@@ -2193,7 +2193,7 @@ $$
 \begin{aligned}
 2e\left(2+\frac{S}{L_{-1}+1}\right)
 &\leq2e\left(2+\frac{S}{W^*}\right)
-\leq2e\left(2+\frac{c_3nqD}{f_p\log p}\right)\\
+\leq2e\left(2+\frac{c_3nqD}{f_{\mathfrak p}\log p}\right)\\
 &\leq2e\left(2+\frac{2^8nqD}{\log 2}\right)
 \leq2e\left(1+\frac{2^8}{\log 2}\right)nqD\\
 &\leq2^{11}nqD\leq(V_{n-1}^*)^{1/n},
@@ -2205,7 +2205,7 @@ where the last inequality follows from (3.8). This and (3.39) imply (3.18).
 Proof of (3.19). By (3.10), (3.11) and (3.36), we see that
 
 $$
-qL_n\leq\frac{(1+\varepsilon_1)(1+\varepsilon_2)c_0c_4}{1-\frac{1}{c_3n}}c_2^{n-1}\frac{n^{2n-1}}{n!}q^n(q-1)\frac{G(2+\frac{1}{p-1})^n}{p^*(f_p\log p)^n}D^nV_1\ldots V_{n-1}\log V_{n-1}^*.
+qL_n\leq\frac{(1+\varepsilon_1)(1+\varepsilon_2)c_0c_4}{1-\frac{1}{c_3n}}c_2^{n-1}\frac{n^{2n-1}}{n!}q^n(q-1)\frac{G(2+\frac{1}{p-1})^n}{p^\varkappa(f_{\mathfrak p}\log p)^n}D^nV_1\ldots V_{n-1}\log V_{n-1}^*.
 $$
 
 On noting the facts that $c_4\leq 2^8$, $c_2\leq14$ (see (3.5)), $n!\geq\sqrt{2\pi n}\,n^ne^{-n}$ (Lemma 2.7) and $V_1\leq\cdots\leq V_{n-1}\leq V_{n-1}^{+}$ (see (0.2)), the above inequality gives
@@ -2226,7 +2226,7 @@ So by the definitions of $V_{n-1}^*$ (see (3.8)) and $h_5$ (see (3.4)), we get
 
 $$
 \tag{3.40}
-qL_n\leq h_5(V_{n-1}^*)^{1-1/n}\log V_{n-1}^*.
+qL_n\leq h_5(V_{n-1}^*)^{2-1/n}\log V_{n-1}^*.
 $$
 
 Now we show that
@@ -2285,7 +2285,7 @@ $$
 
 This proves (3.44), whence (3.41) follows. On combining (3.39), (3.40), (3.41) and (3.28), we obtain (3.19).
 
-Proof of (3.20). By (3.8)–(3.11), (3.5), (3.4) and $G=p^{f_p}-1\geq f_p\log p$, it is readily verified that
+Proof of (3.20). By (3.8)–(3.11), (3.5), (3.4) and $G=p^{f_{\mathfrak p}}-1\geq f_{\mathfrak p}\log p$, it is readily verified that
 
 $$
 \tag{3.45}
@@ -2313,9 +2313,9 @@ By (3.36), (0.2), (3.5), (3.9) we see that
 $$
 \tag{3.48}
 \begin{aligned}
-(c_1c_2np^*S)^nV_1\ldots V_n
+(c_1c_2np^\varkappa S)^nV_1\ldots V_n
 &\geq(c_1c_2n)^n\left(1-\frac{1}{c_3n}\right)^n(c_3nqW^*)^n
-\frac{D^nV_1\ldots V_n}{(f_p\log p)^n}\\
+\frac{D^nV_1\ldots V_n}{(f_{\mathfrak p}\log p)^n}\\
 &\geq(c_1c_2(c_3n^2-n)qW^*)^n
 \geq\left(2\cdot\frac{8}{3}\cdot(2^7-2)\cdot3\cdot18.83\right)^n\\
 &=(37961.28)^n.
@@ -2325,7 +2325,7 @@ $$
 Now (3.29) yields
 
 $$
-L_j+1\leq\frac{Y}{c_1c_2np^*SV_j}\left(1+\frac{1}{h_2}\right)
+L_j+1\leq\frac{Y}{c_1c_2np^\varkappa SV_j}\left(1+\frac{1}{h_2}\right)
 \quad(1\leq j\leq n),
 $$
 
@@ -2365,8 +2365,8 @@ and $W^*\geq h_0$ (see (3.9)), and by (3.11), (1.7), we see that
 $$
 \begin{aligned}
 \frac{T\log(L_{-1}+1)}{\log p}
-&\leq\frac{U}{q^n}\cdot\frac{f_p}{D\theta}\cdot\frac{\log(W^*+1)}{W^*}\cdot\frac{1}{c_1c_3}\\
-&\leq\frac{U}{q^n}\cdot\frac{1}{e_p\theta}\cdot\frac{\log(h_0+1)}{h_0}\cdot\frac{1}{c_1c_3}\\
+&\leq\frac{U}{q^n}\cdot\frac{f_{\mathfrak p}}{D\theta}\cdot\frac{\log(W^*+1)}{W^*}\cdot\frac{1}{c_1c_3}\\
+&\leq\frac{U}{q^n}\cdot\frac{1}{e_{\mathfrak p}\theta}\cdot\frac{\log(h_0+1)}{h_0}\cdot\frac{1}{c_1c_3}\\
 &\leq\frac{\log(h_0+1)}{h_0}\cdot\frac{2+1/(p-1)}{q^n}\cdot\frac{1}{c_1c_3}U.
 \end{aligned}
 $$
@@ -2377,7 +2377,7 @@ $$
 \operatorname{ord}_p b_n\leq\frac{\log B_0}{\log p}\leq\frac{W}{\log p}\leq\frac{W^*}{\log p}.
 $$
 
-By (0.2), (3.38) (using its second line) and the fact that $p^*/(e_p\theta)>1$, we see that
+By (0.2), (3.38) (using its second line) and the fact that $p^\varkappa/(e_{\mathfrak p}\theta)>1$, we see that
 
 $$
 \tag{3.50}
@@ -2386,7 +2386,7 @@ $$
 \geq h_8.
 $$
 
-So by $e_pf_p\leq D$, (1.7) and (3.50), we obtain
+So by $e_{\mathfrak p}f_{\mathfrak p}\leq D$, (1.7) and (3.50), we obtain
 
 $$
 \begin{aligned}
@@ -2405,8 +2405,8 @@ $$
 and
 
 $$
-\frac{1}{p-1}+\left(1-\frac{1}{q}\right)0
-<\left(2+\frac{1}{p-1}-\frac{1}{q}\right)0
+\frac{1}{p-1}+\left(1-\frac{1}{q}\right)\theta
+<\left(2+\frac{1}{p-1}-\frac{1}{q}\right)\theta
 <\left(2+\frac{1}{p-1}\right)\theta.
 $$
 
@@ -2424,7 +2424,7 @@ $$
 Proof of (3.25). By (3.9), $W^*\geq n\log(2^{11}nqD)\geq h_0$. So by (3.5) we get
 
 $$
-\log\left(\frac{c_3nqD}{f_p\log p}\right)
+\log\left(\frac{c_3nqD}{f_{\mathfrak p}\log p}\right)
 \leq\log\left(\frac{2^8}{\log 2}nqD\right)
 <\log(2^{11}nqD)
 \leq\frac{1}{n}W^*
@@ -2434,16 +2434,16 @@ and
 
 $$
 \frac{\log S}{W^*}
-\leq\frac{1}{W^*}\left(\log\left(\frac{c_3nqD}{f_p\log p}\right)+\log W^*\right)
+\leq\frac{1}{W^*}\left(\log\left(\frac{c_3nqD}{f_{\mathfrak p}\log p}\right)+\log W^*\right)
 \leq\frac{1}{n}+\frac{\log h_0}{h_0}.
 $$
 
-Hence, by $e_pf_p\leq D$ and (1.7), we obtain
+Hence, by $e_{\mathfrak p}f_{\mathfrak p}\leq D$ and (1.7), we obtain
 
 $$
 \tag{3.51}
 T\frac{\log S}{\log p}
-\leq\frac{f_p}{D\theta}\cdot\frac{1}{q^n}\cdot\frac{U}{c_1c_3}\cdot\frac{\log S}{W^*}
+\leq\frac{f_{\mathfrak p}}{D\theta}\cdot\frac{1}{q^n}\cdot\frac{U}{c_1c_3}\cdot\frac{\log S}{W^*}
 \leq\left(\frac{1}{n}+\frac{\log h_0}{h_0}\right)\frac{2+1/(p-1)}{q^n}\cdot\frac{1}{c_1c_3}U.
 $$
 
@@ -2455,7 +2455,7 @@ $$
 T\frac{\log q^k}{\log p}
 &\leq\frac{(n-1)T\log q}{\log p}
 \leq\frac{(n-1)T}{\log p}\cdot\frac{1}{n}W^*\\
-&\leq\left(1-\frac{1}{n}\right)\frac{U}{q^nc_1c_3}\cdot\frac{f_p}{D\theta}\\
+&\leq\left(1-\frac{1}{n}\right)\frac{U}{q^nc_1c_3}\cdot\frac{f_{\mathfrak p}}{D\theta}\\
 &\leq\left(1-\frac{1}{n}\right)\frac{2+1/(p-1)}{q^n}\cdot\frac{1}{c_1c_3}U.
 \end{aligned}
 $$
@@ -2466,12 +2466,12 @@ $$
 \frac{\log q^J}{q^J}\leq\frac{\log q}{q}\quad\text{for }J\geq0,
 $$
 
-we get (again by $e_pf_p\leq D$, (1.7) and (3.9))
+we get (again by $e_{\mathfrak p}f_{\mathfrak p}\leq D$, (1.7) and (3.9))
 
 $$
 \tag{3.53}
 \frac{T}{\log p}\cdot\frac{\log q^J}{q^J}
-\leq\frac{Uf_p}{q^nDc_1c_3W^*\theta}\cdot\frac{\log q}{q}
+\leq\frac{Uf_{\mathfrak p}}{q^nDc_1c_3W^*\theta}\cdot\frac{\log q}{q}
 \leq\frac{1}{h_0}\cdot\frac{\log q}{q}\cdot\frac{2+1/(p-1)}{q^n}\cdot\frac{1}{c_1c_3}U.
 $$
 
@@ -2481,11 +2481,11 @@ $$
 \begin{aligned}
 \left(1-\frac{1}{q}\right)\frac{1}{n}q^{-J}T\frac{\log(q^{J+k}S)}{\log p}
 &\leq\frac{1}{n}\left(T\frac{\log S}{\log p}+T\frac{\log q^k}{\log p}+\frac{T}{\log p}\cdot\frac{\log q^J}{q^J}\right)\\
-&\leq\left(1+\frac{\log h_0}{h_0}+\frac{1}{h_0}\cdot\frac{\log q}{q}\right)\frac{2+1/(p-1)}{nq^n}\cdot\frac{1}{c_1c_3}\cdot U.
+&\leq\left(1+\frac{\log h_0}{h_0}+\frac{1}{h_0}\cdot\frac{\log q}{q}\right)\frac{2+1/(p-1)}{nq^n}\cdot\frac{1}{c_1c_3}U.
 \end{aligned}
 $$
 
-Proof of (3.26). By (3.38), (0.2) and \(c_2\geq 8/3\) (see (3.5)), \(q\geq3\) (see (0.1)), we have
+Proof of (3.26). By (3.38), (0.2) and $c_2\geq 8/3$ (see (3.5)), $q\geq3$ (see (0.1)), we have
 
 $$
 \frac{L_j}{T}\leq\frac{1}{c_2n(n-1)q}\leq\frac{1}{8n(n-1)}
@@ -2500,7 +2500,7 @@ $$
 
 This proves (3.26).
 
-Proof of (3.27). By (3.13) and the facts that \(\theta\leq1\) (see (1.7)), \(c_3\geq2^5\), \(h_1>2\) (see (3.4), (3.5)), we have
+Proof of (3.27). By (3.13) and the facts that $\theta\leq1$ (see (1.7)), $c_3\geq2^5$, $h_1>2$ (see (3.4), (3.5)), we have
 
 $$
 \frac{1}{4}ST>\frac{1}{q^{n-1}\theta}\cdot\frac{1}{4}\cdot\left(n-\frac{1}{c_3}\right)\left(1-\frac{1}{h_1}\right)\frac{1}{c_1}U
@@ -2511,10 +2511,10 @@ $$
 =\frac{U}{8q^{n-1}c_1}.
 $$
 
-On the other hand, by (3.39), (3.28) and the facts that \(h_4\geq1\) (see (3.46)), \(c_4\geq2^5\) (see (3.5)), \(q\geq3\) (see (0.1)), we obtain
+On the other hand, by (3.39), (3.28) and the facts that $h_4\geq1$ (see (3.46)), $c_4\geq2^5$ (see (3.5)), $q\geq3$ (see (0.1)), we obtain
 
 $$
-(L_{-1}+1)(L_0+1)\leq\frac{2}{c_1c_4}\cdot\frac{1}{\log V_{n-1}^*}\cdot\frac{Ue_pf_p\log p}{q^nD}
+(L_{-1}+1)(L_0+1)\leq\frac{2}{c_1c_4}\cdot\frac{1}{\log V_{n-1}^*}\cdot\frac{Ue_{\mathfrak p}f_{\mathfrak p}\log p}{q^nD}
 $$
 
 $$
@@ -2523,14 +2523,14 @@ $$
 
 Now (3.27) follows from the above two inequalities.
 
-So far we have established the inequalities (3.12)–(3.27). Now we introduce more notation. For \((J,\lambda_{-1},\ldots,\lambda_n,\tau_0,\ldots,\tau_{n-1})\in N^{2n+3}\) set
+So far we have established the inequalities (3.12)–(3.27). Now we introduce more notation. For $(J,\lambda_{-1},\ldots,\lambda_n,\tau_0,\ldots,\tau_{n-1})\in N^{2n+3}$ set
 
 $$
 \tag{3.54}
-A_J(z,\tau)=\Delta(q^{-J}z+\lambda_{-1};L_{-1}+1,\lambda_0+1,\tau_0)\prod_{j=1}^{n-1}\Delta(b_n\lambda_j-b_j\lambda_n;\tau_j),
+\Lambda_J(z,\tau)=\Delta(q^{-J}z+\lambda_{-1};L_{-1}+1,\lambda_0+1,\tau_0)\prod_{j=1}^{n-1}\Delta(b_n\lambda_j-b_j\lambda_n;\tau_j),
 $$
 
-where \(\Delta(z;k)\) and \(\Delta(z;k,l,m)\) are defined by (2.11) and (2.12). In the sequel of this chapter, we abbreviate \((\lambda_{-1},\ldots,\lambda_n)\) as \(\lambda\), \((\tau_0,\ldots,\tau_{n-1})\) as \(\tau\) and write \(|\tau|=\tau_0+\cdots+\tau_{n-1}\). Using a remark from Mignotte and Waldschmidt [24], § 4.2, we can fix a basis \(\xi_1,\ldots,\xi_D\) of \(K=Q(\alpha_1,\ldots,\alpha_n)\) over \(Q\) of the shape
+where $\Delta(z;k)$ and $\Delta(z;k,l,m)$ are defined by (2.11) and (2.12). In the sequel of this chapter, we abbreviate $(\lambda_{-1},\ldots,\lambda_n)$ as $\lambda$, $(\tau_0,\ldots,\tau_{n-1})$ as $\tau$ and write $|\tau|=\tau_0+\cdots+\tau_{n-1}$. Using a remark from Mignotte and Waldschmidt [24], § 4.2, we can fix a basis $\xi_1,\ldots,\xi_D$ of $K=Q(\alpha_1,\ldots,\alpha_n)$ over $Q$ of the shape
 
 $$
 \tag{3.55}
@@ -2546,9 +2546,9 @@ $$
 \qquad(1\leq d\leq D).
 $$
 
-**3.3. Construction of the rational integers \(p_d(\lambda)\).** We recall that \(r_1,\ldots,r_n\) are the rational integers introduced in the beginning of this chapter, \(G=p^{f_p}-1\), \(X_0\) is defined in (3.11).
+**3.3. Construction of the rational integers $p_d(\lambda)$.** We recall that $r_1,\ldots,r_n$ are the rational integers introduced in the beginning of this chapter, $G=p^{f_{\mathfrak p}}-1$, $X_0$ is defined in (3.11).
 
-**LEMMA 3.1.** For \(d=1,\ldots,D\) and \(\lambda=(\lambda_{-1},\ldots,\lambda_n)\) in the range
+**LEMMA 3.1.** For $d=1,\ldots,D$ and $\lambda=(\lambda_{-1},\ldots,\lambda_n)$ in the range
 
 $$
 \tag{3.56}
@@ -2556,7 +2556,7 @@ $$
 r_1\lambda_1+\cdots+r_n\lambda_n\equiv0\pmod G
 $$
 
-there exist rational integers \(p_d(\lambda)\) with
+there exist rational integers $p_d(\lambda)$ with
 
 $$
 0<\max_{d,\lambda}|p_d(\lambda)|\leq X_0^{1/(c_0-1)}
@@ -2566,33 +2566,33 @@ such that
 
 $$
 \tag{3.57}
-\sum_{\lambda}\sum_{d=1}^{D}p_d(\lambda)\xi_dA_0(s,\tau)
-\prod_{j=1}^{n}(\alpha_j^{p^*}\zeta^{r_j})^{\lambda_js}=0
+\sum_{\lambda}\sum_{d=1}^{D}p_d(\lambda)\xi_d\Lambda_0(s,\tau)
+\prod_{j=1}^{n}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\lambda_js}=0
 $$
 
-for all \((s,\tau_0,\ldots,\tau_{n-1})\in N^{n+1}\) satisfying
+for all $(s,\tau_0,\ldots,\tau_{n-1})\in N^{n+1}$ satisfying
 
 $$
 1\leq s\leq S,\qquad(s,q)=1,\qquad|\tau|\leq T,
 $$
 
-where \(\sum_\lambda\) ranges over (3.56).
+where $\sum_\lambda$ ranges over (3.56).
 
-*Remark.* In the rest of this chapter \(s\) always denotes a rational integer and \(\tau\) a point \((\tau_0,\ldots,\tau_{n-1})\in N^n\). The expression “for \((s,\tau_0,\ldots,\tau_{n-1})\in N^{n+1}\)” will be omitted.
+*Remark.* In the rest of this chapter $s$ always denotes a rational integer and $\tau$ a point $(\tau_0,\ldots,\tau_{n-1})\in N^n$. The expression “for $(s,\tau_0,\ldots,\tau_{n-1})\in N^{n+1}$” will be omitted.
 
 *Proof.* Write
 
 $$
 \begin{aligned}
 P_{d,\lambda;s,\tau}(x_1,\ldots,x_n)
-&=(v(L_{-1}+1))^{\tau_0}A_0(s,\tau)x_1^{p^*\lambda_1s+k_{1d}}\cdots x_n^{p^*\lambda_ns+k_{nd}}\\
-&=(v(L_{-1}+1))^{\tau_0}\Delta(s+\lambda_{-1};L_{-1}+1,\lambda_0+1,\tau_0)\\
+&=(\nu(L_{-1}+1))^{\tau_0}\Lambda_0(s,\tau)x_1^{p^\varkappa\lambda_1s+k_{1d}}\cdots x_n^{p^\varkappa\lambda_ns+k_{nd}}\\
+&=(\nu(L_{-1}+1))^{\tau_0}\Delta(s+\lambda_{-1};L_{-1}+1,\lambda_0+1,\tau_0)\\
 &\quad\times\prod_{j=1}^{n-1}\Delta(b_n\lambda_j-b_j\lambda_n;\tau_j)
-\prod_{j=1}^{n}x_j^{p^*\lambda_js+k_{jd}}
+\prod_{j=1}^{n}x_j^{p^\varkappa\lambda_js+k_{jd}}
 \end{aligned}
 $$
 
-for \(d,\lambda,s,\tau\) with \(1\leq d\leq D\), \(\lambda\) in the range (3.56), \(1\leq s\leq S\), \((s,q)=1\) and \(|\tau|\leq T\). By Lemmas 2.3 and 2.4 we see that each \(P_{d,\lambda;s,\tau}\) is a monomial in \(x_1,\ldots,x_n\) with rational integer coefficient, whose absolute value is at most
+for $d,\lambda,s,\tau$ with $1\leq d\leq D$, $\lambda$ in the range (3.56), $1\leq s\leq S$, $(s,q)=1$ and $|\tau|\leq T$. By Lemmas 2.3 and 2.4 we see that each $P_{d,\lambda;s,\tau}$ is a monomial in $x_1,\ldots,x_n$ with rational integer coefficient, whose absolute value is at most
 
 $$
 \begin{aligned}
@@ -2613,7 +2613,7 @@ $$
 Further
 
 $$
-\deg_{x_j}P_{d,\lambda;s,\tau}\leq p^*SL_j+D\qquad(1\leq j\leq n).
+\deg_{x_j}P_{d,\lambda;s,\tau}\leq p^\varkappa SL_j+D\qquad(1\leq j\leq n).
 $$
 
 On noting that
@@ -2646,7 +2646,7 @@ unknowns $p_d(\lambda)$. By (3.12), we can apply Lemma 2.2 to $\alpha_1,\ldots,\
 
 $$
 \tag{3.58}
-\varphi_J(z,\tau)=\sum_\lambda^{(J)}\sum_{d=1}^{D}p_d^{(J)}(\lambda)\xi_dA_J(z,\tau)\prod_{j=1}^n(\alpha_j^{p^*}\zeta^{r_j})^{\lambda_jz},
+\varphi_J(z,\tau)=\sum_\lambda^{(J)}\sum_{d=1}^{D}p_d^{(J)}(\lambda)\xi_d\Lambda_J(z,\tau)\prod_{j=1}^n(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\lambda_jz},
 $$
 
 where $\sum_\lambda^{(J)}$ is taken over the range of $\lambda=(\lambda_{-1},\ldots,\lambda_n)$:
@@ -2660,8 +2660,8 @@ $$
 Note that, by (3.1), the $p$-adic functions
 
 $$
-(\alpha_j^{p^*}\zeta^{r_j})^{\lambda_jz}
-=\exp(\lambda_jz\log(\alpha_j^{p^*}\zeta^{r_j}))\qquad(1\leq j\leq n)
+(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\lambda_jz}
+=\exp(\lambda_jz\log(\alpha_j^{p^\varkappa}\zeta^{r_j}))\qquad(1\leq j\leq n)
 $$
 
 are normal.
@@ -2721,18 +2721,18 @@ Set
 $$
 \begin{aligned}
 f_J(z,\tau)
-&=\sum_\lambda^{(J)}\sum_{d=1}^{D}p_d^{(J)}(\lambda)\xi_dA_J(z,\tau)
-\prod_{j=1}^{n-1}(\alpha_j^{p^*}\zeta^{r_j})^{\gamma_jz}\\
-&=\sum_\lambda^{(J)}p^{(J)}(\lambda)A_J(z,\tau)
-\prod_{j=1}^{n-1}(\alpha_j^{p^*}\zeta^{r_j})^{\gamma_jz}.
+&=\sum_\lambda^{(J)}\sum_{d=1}^{D}p_d^{(J)}(\lambda)\xi_d\Lambda_J(z,\tau)
+\prod_{j=1}^{n-1}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\gamma_jz}\\
+&=\sum_\lambda^{(J)}p^{(J)}(\lambda)\Lambda_J(z,\tau)
+\prod_{j=1}^{n-1}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\gamma_jz}.
 \end{aligned}
 $$
 
 Note that, by (3.1) and (0.7), the $p$-adic functions
 
 $$
-(\alpha_j^{p^*}\zeta^{r_j})^{\gamma_jp^{-\theta}z}
-=\exp(\gamma_jp^{-\theta}z\log(\alpha_j^{p^*}\zeta^{r_j}))
+(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\gamma_jp^{-\theta}z}
+=\exp(\gamma_jp^{-\theta}z\log(\alpha_j^{p^\varkappa}\zeta^{r_j}))
 \qquad(1\leq j\leq n-1)
 $$
 
@@ -2752,63 +2752,63 @@ $$
 b_1r_1+\cdots+b_nr_n\equiv0\pmod G.
 $$
 
-We use the concept of congruence mod $p$ (introduced in § 1.3) on $O_p=\{\alpha\in K_p\mid\operatorname{ord}_p\alpha\geq0\}$. Note that if $\alpha,\beta,\gamma,\delta$ in $O_p$ satisfy $\alpha\equiv\beta\pmod p$, $\gamma\equiv\delta\pmod p$, then $\alpha\gamma\equiv\beta\delta\pmod p$; and if $\operatorname{ord}_p\alpha=\operatorname{ord}_p\beta=0$, $\alpha\equiv\beta\pmod p$, then $\alpha^{-1}\equiv\beta^{-1}\pmod p$. Hence from the congruences
+We use the concept of congruence mod $\mathfrak p$ (introduced in § 1.3) on $O_{\mathfrak p}=\{\alpha\in K_{\mathfrak p}\mid\operatorname{ord}_{\mathfrak p}\alpha\geq0\}$. Note that if $\alpha,\beta,\gamma,\delta$ in $O_{\mathfrak p}$ satisfy $\alpha\equiv\beta\pmod{\mathfrak p}$, $\gamma\equiv\delta\pmod{\mathfrak p}$, then $\alpha\gamma\equiv\beta\delta\pmod{\mathfrak p}$; and if $\operatorname{ord}_{\mathfrak p}\alpha=\operatorname{ord}_{\mathfrak p}\beta=0$, $\alpha\equiv\beta\pmod{\mathfrak p}$, then $\alpha^{-1}\equiv\beta^{-1}\pmod{\mathfrak p}$. Hence from the congruences
 
 $$
-\alpha_j\zeta^{r'_j}\equiv1\pmod p\quad(1\leq j\leq n)
+\alpha_j\zeta^{r'_j}\equiv1\pmod{\mathfrak p}\quad(1\leq j\leq n)
 $$
 
-(see the beginning of this chapter) and $\operatorname{ord}_p\alpha_j=0$ $(1\leq j\leq n)$ (see (0.5)) we get
+(see the beginning of this chapter) and $\operatorname{ord}_{\mathfrak p}\alpha_j=0$ $(1\leq j\leq n)$ (see (0.5)) we get
 
 $$
-\alpha_j^{b_j}\zeta^{b_jr'_j}\equiv1\pmod p\quad(1\leq j\leq n),
+\alpha_j^{b_j}\zeta^{b_jr'_j}\equiv1\pmod{\mathfrak p}\quad(1\leq j\leq n),
 $$
 
 whence
 
 $$
-\zeta^{-b_jr'_j}\equiv\alpha_j^{b_j}\pmod p\quad(1\leq j\leq n).
+\zeta^{-b_jr'_j}\equiv\alpha_j^{b_j}\pmod{\mathfrak p}\quad(1\leq j\leq n).
 $$
 
 This together with (3.60) and the fact that $U\geq2$ implies
 
 $$
-\zeta^{-(b_1r'_1+\cdots+b_nr'_n)}\equiv\alpha_1^{b_1}\cdots\alpha_n^{b_n}\equiv1\pmod p.
+\zeta^{-(b_1r'_1+\cdots+b_nr'_n)}\equiv\alpha_1^{b_1}\cdots\alpha_n^{b_n}\equiv1\pmod{\mathfrak p}.
 $$
 
-Since $\zeta\in K_p$ is a primitive $G$th root of unity, we obtain, by Hasse [17], p. 153, 155, 220,
+Since $\zeta\in K_{\mathfrak p}$ is a primitive $G$th root of unity, we obtain, by Hasse [17], p. 153, 155, 220,
 
 $$
 b_1r'_1+\cdots+b_nr'_n\equiv0\pmod G.
 $$
 
-On recalling $r_j\equiv p^\chi r'_j\pmod G$, (3.61) follows at once.
+On recalling $r_j\equiv p^\varkappa r'_j\pmod G$, (3.61) follows at once.
 
 Next we show that
 
 $$
 \tag{3.62}
-\operatorname{ord}_p\left(\prod_{j=1}^{n}(\alpha_j^{p^\chi}\zeta^{r_j})^{-\frac{b_j}{b_n}\lambda_ny}-1\right)\geq U-\operatorname{ord}_pb_n.
+\operatorname{ord}_p\left(\prod_{j=1}^{n}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{-\frac{b_j}{b_n}\lambda_ny}-1\right)\geq U-\operatorname{ord}_pb_n.
 $$
 
 By (0.7), (3.1), §1.1 (b), we see that
 
 $$
-\operatorname{ord}_p\left(-\frac{b_j}{b_n}\lambda_ny\log(\alpha_j^{p^\chi}\zeta^{r_j})\right)\geq\operatorname{ord}_p\log(\alpha_j^{p^\chi}\zeta^{r_j})
-=\operatorname{ord}_p(\alpha_j^{p^\chi}\zeta^{r_j}-1)>\theta+\frac{1}{p-1}.
+\operatorname{ord}_p\left(-\frac{b_j}{b_n}\lambda_ny\log(\alpha_j^{p^\varkappa}\zeta^{r_j})\right)\geq\operatorname{ord}_p\log(\alpha_j^{p^\varkappa}\zeta^{r_j})
+=\operatorname{ord}_p(\alpha_j^{p^\varkappa}\zeta^{r_j}-1)>\theta+\frac{1}{p-1}.
 $$
 
 From this inequality and by §1.1 (a), (b), (d), (3.61), (3.60) and the fact that $U\geq16W^*\geq16$, we obtain
 
 $$
 \begin{aligned}
-\prod_{j=1}^{n}(\alpha_j^{p^\chi}\zeta^{r_j})^{-\frac{b_j}{b_n}\lambda_ny}
-&=\prod_{j=1}^{n}\exp\left(-\frac{b_j}{b_n}\lambda_ny\log(\alpha_j^{p^\chi}\zeta^{r_j})\right)\\
-&=\exp\left(-\frac{\lambda_n}{b_n}y\sum_{j=1}^{n}b_j\log(\alpha_j^{p^\chi}\zeta^{r_j})\right)\\
-&=\exp\left(-\frac{\lambda_n}{b_n}y\sum_{j=1}^{n}\log(\alpha_j^{p^\chi}\zeta^{r_j})^{b_j}\right)\\
-&=\exp\left(-\frac{\lambda_n}{b_n}y\log\prod_{j=1}^{n}(\alpha_j^{p^\chi}\zeta^{r_j})^{b_j}\right)\\
-&=\exp\left(-\frac{\lambda_n}{b_n}y\log(\alpha_1^{b_1}\cdots\alpha_n^{b_n})^{p^\chi}\right)\\
-&=\exp\left(-\frac{\lambda_n}{b_n}yp^\chi\log(\alpha_1^{b_1}\cdots\alpha_n^{b_n})\right).
+\prod_{j=1}^{n}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{-\frac{b_j}{b_n}\lambda_ny}
+&=\prod_{j=1}^{n}\exp\left(-\frac{b_j}{b_n}\lambda_ny\log(\alpha_j^{p^\varkappa}\zeta^{r_j})\right)\\
+&=\exp\left(-\frac{\lambda_n}{b_n}y\sum_{j=1}^{n}b_j\log(\alpha_j^{p^\varkappa}\zeta^{r_j})\right)\\
+&=\exp\left(-\frac{\lambda_n}{b_n}y\sum_{j=1}^{n}\log(\alpha_j^{p^\varkappa}\zeta^{r_j})^{b_j}\right)\\
+&=\exp\left(-\frac{\lambda_n}{b_n}y\log\prod_{j=1}^{n}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{b_j}\right)\\
+&=\exp\left(-\frac{\lambda_n}{b_n}y\log(\alpha_1^{b_1}\cdots\alpha_n^{b_n})^{p^\varkappa}\right)\\
+&=\exp\left(-\frac{\lambda_n}{b_n}yp^\varkappa\log(\alpha_1^{b_1}\cdots\alpha_n^{b_n})\right).
 \end{aligned}
 $$
 
@@ -2822,7 +2822,7 @@ and using (3.60), §1.1 (b), we get
 
 $$
 \begin{aligned}
-\operatorname{ord}_p\left(-\frac{\lambda_n}{b_n}yp^\chi\log(\alpha_1^{b_1}\cdots\alpha_n^{b_n})\right)
+\operatorname{ord}_p\left(-\frac{\lambda_n}{b_n}yp^\varkappa\log(\alpha_1^{b_1}\cdots\alpha_n^{b_n})\right)
 &\geq\operatorname{ord}_p\log(\alpha_1^{b_1}\cdots\alpha_n^{b_n})-\operatorname{ord}_pb_n\\
 &=\operatorname{ord}_p(\alpha_1^{b_1}\cdots\alpha_n^{b_n}-1)-\operatorname{ord}_pb_n\geq U-\operatorname{ord}_pb_n\\
 &>\frac{1}{p-1}.
@@ -2833,9 +2833,9 @@ Therefore by §1.1 (a)
 
 $$
 \begin{aligned}
-\operatorname{ord}_p\left(\prod_{j=1}^{n}(\alpha_j^{p^\chi}\zeta^{r_j})^{-\frac{b_j}{b_n}\lambda_ny}-1\right)
-&=\operatorname{ord}_p\left(\exp\left(-\frac{\lambda_n}{b_n}yp^\chi\log(\alpha_1^{b_1}\cdots\alpha_n^{b_n})\right)-1\right)\\
-&=\operatorname{ord}_p\left(-\frac{\lambda_n}{b_n}yp^\chi\log(\alpha_1^{b_1}\cdots\alpha_n^{b_n})\right)\\
+\operatorname{ord}_p\left(\prod_{j=1}^{n}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{-\frac{b_j}{b_n}\lambda_ny}-1\right)
+&=\operatorname{ord}_p\left(\exp\left(-\frac{\lambda_n}{b_n}yp^\varkappa\log(\alpha_1^{b_1}\cdots\alpha_n^{b_n})\right)-1\right)\\
+&=\operatorname{ord}_p\left(-\frac{\lambda_n}{b_n}yp^\varkappa\log(\alpha_1^{b_1}\cdots\alpha_n^{b_n})\right)\\
 &\geq U-\operatorname{ord}_pb_n.
 \end{aligned}
 $$
@@ -2845,13 +2845,13 @@ This proves (3.62).
 We assert that
 
 $$
-\operatorname{ord}_p(\alpha_j^{p^\chi}\zeta^{r_j})^{\lambda_jy}=0\quad(1\leq j\leq n),
+\operatorname{ord}_p(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\lambda_jy}=0\quad(1\leq j\leq n),
 $$
 
 for the inequality
 
 $$
-\operatorname{ord}_p(\lambda_jy\log(\alpha_j^{p^\chi}\zeta^{r_j}))\geq\operatorname{ord}_p\log(\alpha_j^{p^\chi}\zeta^{r_j})=\operatorname{ord}_p(\alpha_j^{p^\chi}\zeta^{r_j}-1)
+\operatorname{ord}_p(\lambda_jy\log(\alpha_j^{p^\varkappa}\zeta^{r_j}))\geq\operatorname{ord}_p\log(\alpha_j^{p^\varkappa}\zeta^{r_j})=\operatorname{ord}_p(\alpha_j^{p^\varkappa}\zeta^{r_j}-1)
 >\theta+\frac{1}{p-1}
 $$
 
@@ -2859,47 +2859,47 @@ implies
 
 $$
 \begin{aligned}
-\operatorname{ord}_p((\alpha_j^{p^\chi}\zeta^{r_j})^{\lambda_jy}-1)
-&=\operatorname{ord}_p(\exp(\lambda_jy\log(\alpha_j^{p^\chi}\zeta^{r_j}))-1)\\
-&=\operatorname{ord}_p(\lambda_jy\log(\alpha_j^{p^\chi}\zeta^{r_j}))>\theta+\frac{1}{p-1},
+\operatorname{ord}_p((\alpha_j^{p^\varkappa}\zeta^{r_j})^{\lambda_jy}-1)
+&=\operatorname{ord}_p(\exp(\lambda_jy\log(\alpha_j^{p^\varkappa}\zeta^{r_j}))-1)\\
+&=\operatorname{ord}_p(\lambda_jy\log(\alpha_j^{p^\varkappa}\zeta^{r_j}))>\theta+\frac{1}{p-1},
 \end{aligned}
 $$
 
 whence
 
 $$
-\operatorname{ord}_p(\alpha_j^{p^\chi}\zeta^{r_j})^{\lambda_jy}
-=\min\{\operatorname{ord}_p1,\operatorname{ord}_p((\alpha_j^{p^\chi}\zeta^{r_j})^{\lambda_jy}-1)\}=0.
+\operatorname{ord}_p(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\lambda_jy}
+=\min\{\operatorname{ord}_p1,\operatorname{ord}_p((\alpha_j^{p^\varkappa}\zeta^{r_j})^{\lambda_jy}-1)\}=0.
 $$
 
 On combining the above assertion and (3.62), and noting, by §1.1 (d), that
 
 $$
 \begin{aligned}
-\prod_{j=1}^{n-1}(\alpha_j^{p^\chi}\zeta^{r_j})^{\gamma_jy}
--\prod_{j=1}^{n}(\alpha_j^{p^\chi}\zeta^{r_j})^{\lambda_jy}
-&=\left\{\prod_{j=1}^{n}(\alpha_j^{p^\chi}\zeta^{r_j})^{\lambda_jy}\right\}\\
-&\quad\times\left\{\prod_{j=1}^{n}(\alpha_j^{p^\chi}\zeta^{r_j})^{-\frac{b_j}{b_n}\lambda_ny}-1\right\},
+\prod_{j=1}^{n-1}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\gamma_jy}
+-\prod_{j=1}^{n}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\lambda_jy}
+&=\left\{\prod_{j=1}^{n}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\lambda_jy}\right\}\\
+&\quad\times\left\{\prod_{j=1}^{n}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{-\frac{b_j}{b_n}\lambda_ny}-1\right\},
 \end{aligned}
 $$
 
 we obtain
 
 $$
-\operatorname{ord}_p\left\{\prod_{j=1}^{n-1}(\alpha_j^{p^*}\zeta^{r_j})^{\gamma_jy}-\prod_{j=1}^{n}(\alpha_j^{p^*}\zeta^{r_j})^{\lambda_jy}\right\}\geq U-\operatorname{ord}_p b_n.
+\operatorname{ord}_p\left\{\prod_{j=1}^{n-1}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\gamma_jy}-\prod_{j=1}^{n}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\lambda_jy}\right\}\geq U-\operatorname{ord}_p b_n.
 \tag{3.63}
 $$
 
 Write $y=k/h$, where $h>0$, $k>0$ are coprime rational integers. Then $\operatorname{ord}_p h=0$, since $\operatorname{ord}_p y\geq0$. Note also that $\operatorname{ord}_p q=0$ (see (0.1)). Now by Lemma 2.3 we have
 
 $$
-(q^Jh)^{2(L_{-1}+1)(L_0+1)}(v(L_{-1}+1))^T A_J(y,\tau)\in\mathbb{Z},
+(q^Jh)^{2(L_{-1}+1)(L_0+1)}(\nu(L_{-1}+1))^T \Lambda_J(y,\tau)\in\mathbb{Z},
 $$
 
 whence
 
 $$
-\operatorname{ord}_p A_J(y,\tau)\geq-T\operatorname{ord}_p v(L_{-1}+1)\geq-T\frac{\log(L_{-1}+1)}{\log p}.
+\operatorname{ord}_p \Lambda_J(y,\tau)\geq-T\operatorname{ord}_p \nu(L_{-1}+1)\geq-T\frac{\log(L_{-1}+1)}{\log p}.
 \tag{3.64}
 $$
 
@@ -2913,7 +2913,7 @@ $$
 Now on noting
 
 $$
-f_J(y,\tau)-\varphi_J(y,\tau)=\sum_{\lambda}^{(J)}\sum_{d=1}^{D}p_d^{(J)}(\lambda)\xi_dA_J(y,\tau)\left\{\prod_{j=1}^{n-1}(\alpha_j^{p^*}\zeta^{r_j})^{\gamma_jy}-\prod_{j=1}^{n}(\alpha_j^{p^*}\zeta^{r_j})^{\lambda_jy}\right\},
+f_J(y,\tau)-\varphi_J(y,\tau)=\sum_{\lambda}^{(J)}\sum_{d=1}^{D}p_d^{(J)}(\lambda)\xi_d\Lambda_J(y,\tau)\left\{\prod_{j=1}^{n-1}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\gamma_jy}-\prod_{j=1}^{n}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\lambda_jy}\right\},
 $$
 
 the lemma follows from (3.63)--(3.65) immediately.
@@ -2939,19 +2939,19 @@ for $1\leq s\leq q^{J+k}S$, $(s,q)=1$, $|\tau|\leq\left(1-\left(1-\frac{1}{q}\ri
 Note that, by (3.1) and (0.7), the $p$-adic function
 
 $$
-\prod_{j=1}^{n-1}(\alpha_j^{p^*}\zeta^{r_j})^{\gamma_jp^{-\theta}z}
+\prod_{j=1}^{n-1}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\gamma_jp^{-\theta}z}
 $$
 
 is normal. Further by (2.15) and $\operatorname{ord}_p q=0$ we see that
 
 $$
-p^{(L_{-1}+1)(L_0+1)\theta}((L_{-1}+1)!)^{L_0+1}A_J(p^{-\theta}z,\tau)
+p^{(L_{-1}+1)(L_0+1)\theta}((L_{-1}+1)!)^{L_0+1}\Lambda_J(p^{-\theta}z,\tau)
 $$
 
 is a normal function, whence so is
 
 $$
-p^{(L_{-1}+1)(L_0+1)(\theta+\frac{1}{p-1})}A_J(p^{-\theta}z,\tau).
+p^{(L_{-1}+1)(L_0+1)(\theta+\frac{1}{p-1})}\Lambda_J(p^{-\theta}z,\tau).
 $$
 
 Thus by the definition of $f_J(z,\tau)$,
@@ -3016,19 +3016,19 @@ $$
 \Delta(q^{-J}z+\lambda_{-1};L_{-1}+1,\lambda_0+1,\tau_0)\right\}\\
 &\times\prod_{j=1}^{n-1}\Delta(b_n\gamma_j;\tau_j)
 \prod_{j=1}^{n-1}\frac{1}{\mu_j!}\frac{d^{\mu_j}}{dz^{\mu_j}}
-(\alpha_j^{p^*}\zeta^{r_j})^{\gamma_jz}\\
+(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\gamma_jz}\\
 ={}&\sum_{|\mu|=m}q^{-J\mu_0}\binom{\tau_0+\mu_0}{\mu_0}
 b_n^{-(\mu_1+\cdots+\mu_{n-1})}
-\prod_{j=1}^{n-1}\frac{(\log(\alpha_j^{p^*}\zeta^{r_j}))^{\mu_j}}{\mu_j!}\\
+\prod_{j=1}^{n-1}\frac{(\log(\alpha_j^{p^\varkappa}\zeta^{r_j}))^{\mu_j}}{\mu_j!}\\
 &\times\sum_{\lambda}^{(J)}p^{(J)}(\lambda)
 \Delta(q^{-J}z+\lambda_{-1};L_{-1}+1,\lambda_0+1,\tau_0+\mu_0)\\
 &\times\left\{\prod_{j=1}^{n-1}
 \left(\Delta(b_n\gamma_j;\tau_j)(b_n\gamma_j)^{\mu_j}\right)\right\}
-\prod_{j=1}^{n-1}(\alpha_j^{p^*}\zeta^{r_j})^{\gamma_jz}\\
+\prod_{j=1}^{n-1}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\gamma_jz}\\
 ={}&\sum_{|\mu|=m}q^{-J\mu_0}\binom{\tau_0+\mu_0}{\mu_0}
 b_n^{-(m-\mu_0)}
 \left\{\prod_{j=1}^{n-1}
-\frac{(\log(\alpha_j^{p^*}\zeta^{r_j}))^{\mu_j}}{\mu_j!}\right\}\\
+\frac{(\log(\alpha_j^{p^\varkappa}\zeta^{r_j}))^{\mu_j}}{\mu_j!}\right\}\\
 &\times\sum_{\sigma_1=0}^{\tau_1+\mu_1}\cdots
 \sum_{\sigma_{n-1}=0}^{\tau_{n-1}+\mu_{n-1}}
 \left\{\prod_{j=1}^{n-1}a_{\sigma_j}^{(\tau_j,\mu_j)}\right\}
@@ -3040,7 +3040,7 @@ By (3.1) and §1.1 (b),
 
 $$
 \operatorname{ord}_p\prod_{j=1}^{n-1}
-\frac{(\log(\alpha_j^{p^*}\zeta^{r_j}))^{\mu_j}}{\mu_j!}
+\frac{(\log(\alpha_j^{p^\varkappa}\zeta^{r_j}))^{\mu_j}}{\mu_j!}
 \geq\sum_{j=1}^{n-1}\left\{\mu_j\left(\theta+\frac{1}{p-1}\right)-\frac{\mu_j}{p-1}\right\}
 \geq\theta(\mu_1+\cdots+\mu_{n-1})\geq0.
 $$
@@ -3075,8 +3075,6 @@ $$
 \operatorname{ord}_p f_J(s,\tau_0+\mu_0,\sigma_1,\ldots,\sigma_{n-1})
 \geq U-\frac{T\log(L_{-1}+1)}{\log p}-\operatorname{ord}_p b_n
 $$
-
-for all $f_J(z,\tau_0+\mu_0,\sigma_1,\ldots,\sigma_{n-1})$ appearing in (3.73) and $1\leq s\leq q^{J+k}S$, $(s,q)=1$.
 
 for all $f_J(z,\tau_0+\mu_0,\sigma_1,\ldots,\sigma_{n-1})$ appearing in (3.73) and $1\leq s\leq q^{J+k}S$, $(s,q)=1$. On combining the above observations, (3.73) yields
 
@@ -3151,7 +3149,7 @@ Now we see from (3.74), (3.75), (3.7) that each $F_J(z,\tau)$ in (3.68) satisfie
 
 $$
 \begin{aligned}
-\operatorname{ord}_pF_J\left(\frac{s}{q},\tau\right)
+\operatorname{ord}_pf_J\left(\frac{s}{q},\tau\right)
 &\geq\operatorname{ord}_pF_J\left(\frac{s}{q}p^\theta,\tau\right)
 -(L_{-1}+1)(L_0+1)\left(\theta+\frac{1}{p-1}\right)\\
 &\geq\left(1-\frac{1}{q}\right)RM\theta
@@ -3215,19 +3213,19 @@ $$
 $$
 \begin{aligned}
 &\zeta^{-r^{(J)}s}q^{J\cdot2(L_{-1}+1)(L_0+1)}
-(v(L_{-1}+1))^{\tau_0}\varphi_J(s,\tau)\\
+(\nu(L_{-1}+1))^{\tau_0}\varphi_J(s,\tau)\\
 &=\sum_{\lambda}^{(J)}\sum_{d=1}^{D}p_d^{(J)}(\lambda)
-q^{2J(L_{-1}+1)(L_0+1)}(v(L_{-1}+1))^{\tau_0}
+q^{2J(L_{-1}+1)(L_0+1)}(\nu(L_{-1}+1))^{\tau_0}
 \Delta(q^{-J}s+\lambda_{-1};L_{-1}+1,\lambda_0+1,\tau_0)\\
 &\quad\times\left\{\prod_{j=1}^{n-1}\Delta(b_n\lambda_j-b_j\lambda_n;\tau_j)\right\}
-\prod_{j=1}^{n}\alpha_j^{p^*\lambda_js+k_{jd}},
+\prod_{j=1}^{n}\alpha_j^{p^\varkappa\lambda_js+k_{jd}},
 \end{aligned}
 $$
 
 which is the value at the point $(\alpha_1,\ldots,\alpha_n)$ of a polynomial, say, $Q_{J;s,\tau}(x_1,\ldots,x_n)$ in $\mathbb{Z}[x_1,\ldots,x_n]$ of degree at most
 
 $$
-p^*L_j^{(J)}q^{J+k+1}S+D\leq p^*q^{k+1}SL_j+D
+p^\varkappa L_j^{(J)}q^{J+k+1}S+D\leq p^\varkappa q^{k+1}SL_j+D
 $$
 
 in $x_j$, $(1\leq j\leq n)$. Note that by the main inductive hypothesis for $J$ and Lemmas 2.3, 2.4, for $1\leq d\leq D$, $\lambda$ satisfying (3.59), $1\leq s\leq q^{J+k+1}S$, $(s,q)=1$,
@@ -3252,7 +3250,7 @@ $$
 
 $$
 \begin{aligned}
-&(v(L_{-1}+1))^{\tau_0}\prod_{j=1}^{n-1}
+&(\nu(L_{-1}+1))^{\tau_0}\prod_{j=1}^{n-1}
 \left|\Delta(b_n\lambda_j-b_j\lambda_n;\tau_j)\right|\\
 &\leq3^{(L_{-1}+1)\tau_0}e^{T-\tau_0}
 \left(1+\frac{(n-1)(B_nL^{(J)}+B'L_n^{(J)})}{q^{-J}T}\right)^T\\
@@ -3290,13 +3288,13 @@ and we proceed to deduce a contradiction. By Lemma 2.1 and the definition of $X_
 $$
 \begin{aligned}
 \operatorname{ord}_p\varphi_J(s,\tau)
-&\leq\operatorname{ord}_p\left(\zeta^{-r^{(J)}s}q^{2J(L_{-1}+1)(L_0+1)}(v(L_{-1}+1))^{\tau_0}\varphi_J(s,\tau)\right)\\
-&\leq\frac{D}{e_pf_p\log p}\left\{\log\left(D\prod_{j=-1}^{n}(L_j+1)\right)+\frac{1}{c_0-1}\log X_0+\log3\cdot T(L_{-1}+1)\right.\\
+&\leq\operatorname{ord}_p\left(\zeta^{-r^{(J)}s}q^{2J(L_{-1}+1)(L_0+1)}(\nu(L_{-1}+1))^{\tau_0}\varphi_J(s,\tau)\right)\\
+&\leq\frac{D}{e_{\mathfrak p}f_{\mathfrak p}\log p}\left\{\log\left(D\prod_{j=-1}^{n}(L_j+1)\right)+\frac{1}{c_0-1}\log X_0+\log3\cdot T(L_{-1}+1)\right.\\
 &\quad+T\log\left(1+\frac{(n-1)(B_nL_1+B'L_n)}{T}\right)\\
 &\quad+2(L_{-1}+1)(L_0+1)\log L_n+q^{k+1}(L_{-1}+1)(L_0+1)\log\left(2e\left(2+\frac{S}{L_{-1}+1}\right)\right)\\
-&\quad\left.+p^*q^{k+1}S\sum_{j=1}^{n}L_jV_j+nD\max_{1\leq j\leq n}V_j\right\}\\
-&\leq q^{k+1-n}\frac{q^nD}{e_pf_p\log p}\left\{\frac{1}{q}\left(1+\frac{1}{c_0-1}\right)\left(\log\left(D\prod_{j=-1}^{n}(L_j+1)\right)+nD\max_{1\leq j\leq n}V_j\right)\right.\\
-&\quad+\left(1+\frac{1}{q(c_0-1)}\right)p^*S\sum_{j=1}^{n}L_jV_j+\frac{1}{q}\left(1+\frac{1}{c_0-1}\right)\log3\cdot T(L_{-1}+1)\\
+&\quad\left.+p^\varkappa q^{k+1}S\sum_{j=1}^{n}L_jV_j+nD\max_{1\leq j\leq n}V_j\right\}\\
+&\leq q^{k+1-n}\frac{q^nD}{e_{\mathfrak p}f_{\mathfrak p}\log p}\left\{\frac{1}{q}\left(1+\frac{1}{c_0-1}\right)\left(\log\left(D\prod_{j=-1}^{n}(L_j+1)\right)+nD\max_{1\leq j\leq n}V_j\right)\right.\\
+&\quad+\left(1+\frac{1}{q(c_0-1)}\right)p^\varkappa S\sum_{j=1}^{n}L_jV_j+\frac{1}{q}\left(1+\frac{1}{c_0-1}\right)\log3\cdot T(L_{-1}+1)\\
 &\quad+\frac{1}{q}\left(1+\frac{1}{c_0-1}\right)T\log\left(1+\frac{(n-1)(B_nL_1+B'L_n)}{T}\right)\\
 &\quad+\left(1+\frac{1}{q(c_0-1)}\right)(L_{-1}+1)(L_0+1)\log\left(2e\left(2+\frac{S}{L_{-1}+1}\right)\right)\\
 &\quad\left.+\frac{1}{q}\cdot2(L_{-1}+1)(L_0+1)\log L_n\right\}\\
@@ -3314,7 +3312,7 @@ $$
 \begin{aligned}
 \operatorname{ord}_p\varphi_J(s,\tau)
 &\leq\frac{U}{c_1}q^{k+1-n}\left\{\left(1-\frac{1}{q}\right)^2\left(1-\frac{1}{c_3n}\right)\left(1-\frac{1}{h_1}\right)\right.\\
-&\quad-\frac{1}{q^{k+1}}\left(1+\frac{1}{h_4}\right)\left(1+\frac{1}{p-1}\right)\frac{1}{c_4}\\
+&\quad-\left(1+\frac{1}{h_4}\right)\left(1+\frac{1}{p-1}\right)\frac{1}{q^n}\cdot\frac{1}{c_4}\\
 &\quad\left.-\left(1-\frac{1}{q}\right)\left(1+\frac{1}{h_4}\right)\left(4+\frac{1}{2^{10}nq}+\frac{2\log h_5}{h_0}\right)\frac{1}{c_4}\right\}.
 \end{aligned}
 $$
@@ -3323,7 +3321,7 @@ On noting that
 
 $$
 \left(1+\frac{1}{p-1}\right)\frac{1}{q^n}+\left(1-\frac{1}{q}\right)\left(4+\frac{1}{2^{10}nq}+\frac{2\log h_5}{h_0}\right)
->\left(1+\frac{1}{p-1}\right)\frac{1}{q}+4\left(1-\frac{1}{q}\right)>\left(1+\frac{1}{p-1}\right)\frac{1}{q}\geq\left(1+\frac{1}{p-1}\right)\frac{1}{q^{k+1}}.
+>\left(1+\frac{1}{p-1}\right)\frac{1}{q^n}+4\left(1-\frac{1}{q}\right)>\left(1+\frac{1}{p-1}\right)\frac{1}{q}\geq\left(1+\frac{1}{p-1}\right)\frac{1}{q^{k+1}}.
 $$
 
 (3.77) yields
@@ -3384,12 +3382,12 @@ $$
 
 $$
 \begin{aligned}
-\prod_{j=1}^{n}(\alpha_j^{p^*}\zeta^{r_j})^{\lambda_js/q}
-&=\prod_{j=1}^{n}\left((\alpha_j^{p^*}\zeta^{r_j})^{1/q}\right)^{\lambda_js}\\
-&=\prod_{j=1}^{n}\left\{(\alpha_j^{1/q})^{p^*}\zeta^{br_j}\right\}^{\lambda_js}\\
-&=\left\{\prod_{j=1}^{n}(\alpha_j^{1/q})^{p^*\lambda_js}\right\}\cdot
+\prod_{j=1}^{n}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\lambda_js/q}
+&=\prod_{j=1}^{n}\left((\alpha_j^{p^\varkappa}\zeta^{r_j})^{1/q}\right)^{\lambda_js}\\
+&=\prod_{j=1}^{n}\left\{(\alpha_j^{1/q})^{p^\varkappa}\zeta^{br_j}\right\}^{\lambda_js}\\
+&=\left\{\prod_{j=1}^{n}(\alpha_j^{1/q})^{p^\varkappa\lambda_js}\right\}\cdot
 \zeta^{bs(r_1\lambda_1+\cdots+r_n\lambda_n)}\\
-&=\zeta^{bsr^{(J)}}\prod_{j=1}^{n}(\alpha_j^{1/q})^{p^*\lambda_js},
+&=\zeta^{bsr^{(J)}}\prod_{j=1}^{n}(\alpha_j^{1/q})^{p^\varkappa\lambda_js},
 \end{aligned}
 \tag{3.79}
 $$
@@ -3399,20 +3397,20 @@ we see that for $1\leq s\leq q^{J+1}S$, $(s,q)=1$, $|\tau|\leq q^{-(J+1)}T$
 $$
 \begin{aligned}
 &\zeta^{-bsr^{(J)}}(q^{J+1})^{2(L_{-1}+1)(L_0+1)}
-(v(L_{-1}+1))^{\tau_0}\varphi_J(s/q,\tau)\\
+(\nu(L_{-1}+1))^{\tau_0}\varphi_J(s/q,\tau)\\
 &=\sum_{\lambda}^{(J)}\sum_{d=1}^{D}p_d^{(J)}(\lambda)
 q^{2(J+1)(L_{-1}+1)(L_0+1)}
 \Delta(q^{-(J+1)}s+\lambda_{-1};L_{-1}+1,\lambda_0+1,\tau_0)\\
-&\quad\times(v(L_{-1}+1))^{\tau_0}
+&\quad\times(\nu(L_{-1}+1))^{\tau_0}
 \prod_{j=1}^{n-1}\Delta(b_n\lambda_j-b_j\lambda_n;\tau_j)
-\prod_{j=1}^{n}(\alpha_j^{1/q})^{p^*\lambda_js+qk_{jd}},
+\prod_{j=1}^{n}(\alpha_j^{1/q})^{p^\varkappa\lambda_js+qk_{jd}},
 \end{aligned}
 $$
 
 is the value at the point $(\alpha_1^{1/q},\ldots,\alpha_n^{1/q})$ of a polynomial, say, $Q^*_{J;s,\tau}(x_1,\ldots,x_n)$ in $\mathbf{Z}[x_1,\ldots,x_n]$ of degree at most
 
 $$
-p^*q^{J+1}SL_j^{(J)}+qD\leq p^*qSL_j+qD
+p^\varkappa q^{J+1}SL_j^{(J)}+qD\leq p^\varkappa qSL_j+qD
 $$
 
 in $x_j$ $(1\leq j\leq n)$. By the main inductive hypothesis for $J$, Lemmas 2.3, 2.4 we have for $1\leq s\leq q^{J+1}S$, $(s,q)=1$, $|\tau|\leq q^{-(J+1)}T$, $1\leq d\leq D$, $\lambda$ in the range (3.59),
@@ -3433,7 +3431,7 @@ $$
 
 $$
 \begin{aligned}
-&(v(L_{-1}+1))^{\tau_0}\prod_{j=1}^{n-1}
+&(\nu(L_{-1}+1))^{\tau_0}\prod_{j=1}^{n-1}
 \left|\Delta(b_n\lambda_j-b_j\lambda_n;\tau_j)\right|\\
 &\leq3^{(L_{-1}+1)\tau_0}e^{\frac{1}{q}T-\tau_0}
 \left(1+\frac{(n-1)(B_nL^{(J)}+B'L_n^{(J)})}{q^{-(J+1)}T}\right)^{q^{-(J+1)}T}\\
@@ -3491,8 +3489,8 @@ implies
 $$
 \begin{aligned}
 \operatorname{ord}_p\varphi_J\left(\frac{s}{q},\tau\right)
-&\leq\operatorname{ord}_p\left\{\zeta^{-bsr^{(J)}}q^{2(J+1)(L_{-1}+1)(L_0+1)}(v(L_{-1}+1))^{\tau_0}\varphi_J\left(\frac{s}{q},\tau\right)\right\}\\
-&\leq\frac{q^nD}{e_pf_p\log p}\left\{\log\left(D\prod_{j=-1}^{n}(L_j+1)\right)+\frac{1}{c_0-1}\log X_0+p^*S\sum_{j=1}^{n}L_jV_j+nD\max_{1\leq j\leq n}V_j\right.\\
+&\leq\operatorname{ord}_p\left\{\zeta^{-bsr^{(J)}}q^{2(J+1)(L_{-1}+1)(L_0+1)}(\nu(L_{-1}+1))^{\tau_0}\varphi_J\left(\frac{s}{q},\tau\right)\right\}\\
+&\leq\frac{q^nD}{e_{\mathfrak p}f_{\mathfrak p}\log p}\left\{\log\left(D\prod_{j=-1}^{n}(L_j+1)\right)+\frac{1}{c_0-1}\log X_0+p^\varkappa S\sum_{j=1}^{n}L_jV_j+nD\max_{1\leq j\leq n}V_j\right.\\
 &\quad+(\log3)\frac{1}{q}T(L_{-1}+1)+\frac{1}{q}T\log\left(1+\frac{(n-1)q(B_nL_1+B'L_n)}{T}\right)\\
 &\quad\left.+(L_{-1}+1)(L_0+1)\log\left(2e\left(2+\frac{S}{L_{-1}+1}\right)\right)+2(L_{-1}+1)(L_0+1)\log(qL_n)\right\}\\
 &\leq\frac{U}{c_1}\left\{\left(\frac{1}{h_6}+\frac{1}{h_7}\right)\left(1+\frac{1}{c_0-1}\right)c_1+\left(1+\frac{1}{c_0-1}\right)\frac{1}{c_2}\right.\\
@@ -3516,8 +3514,8 @@ The proof of the lemma is thus complete.
 
 $$
 \tag{3.80}
-\prod_{j=1}^{n}(\alpha_j^{p^*}\zeta^{r_j})^{\mu_js/q}
-=\zeta^{bsr}\prod_{j=1}^{n}(\alpha_j^{1/q})^{p^*\mu_js}.
+\prod_{j=1}^{n}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\mu_js/q}
+=\zeta^{bsr}\prod_{j=1}^{n}(\alpha_j^{1/q})^{p^\varkappa\mu_js}.
 $$
 
 Writing
@@ -3530,8 +3528,8 @@ we see that
 
 $$
 \tag{3.81}
-(\alpha_j^{1/q})^{p^*\mu_js}
-=\alpha_j^{p^*\lambda_js}(\alpha_j^{1/q})^{p^*\lambda_j^*s}\qquad(1\leq j\leq n).
+(\alpha_j^{1/q})^{p^\varkappa\mu_js}
+=\alpha_j^{p^\varkappa\lambda_js}(\alpha_j^{1/q})^{p^\varkappa\lambda_j^*s}\qquad(1\leq j\leq n).
 $$
 
 By Lemma 3.4, (3.80), (3.81), we obtain
@@ -3540,12 +3538,12 @@ $$
 \tag{3.82}
 \begin{aligned}
 &\sum_{\lambda_1^*=0}^{q-1}\cdots\sum_{\lambda_n^*=0}^{q-1}
-\prod_{j=1}^{n}(\alpha_j^{1/q})^{p^*\lambda_j^*s}\\
+\prod_{j=1}^{n}(\alpha_j^{1/q})^{p^\varkappa\lambda_j^*s}\\
 &\quad\times\sum_{\lambda_{-1}=0}^{L_{-1}^{(J)}}\sum_{\lambda_0=0}^{L_0^{(J)}}\sum_{\lambda_1,\ldots,\lambda_n}\sum_{d=1}^{D}
 p_d^{(J)}(\lambda_{-1},\lambda_0,\lambda_1^*+q\lambda_1,\ldots,\lambda_n^*+q\lambda_n)\xi_d\\
 &\quad\times\Delta(q^{-(J+1)}s+\lambda_{-1};L_{-1}+1,\lambda_0+1,\tau_0)\\
 &\quad\times\prod_{j=1}^{n-1}\Delta\left(q(b_n\lambda_j-b_j\lambda_n)+(b_n\lambda_j^*-b_j\lambda_n^*);\tau_j\right)
-\prod_{j=1}^{n}\alpha_j^{p^*\lambda_js}=0
+\prod_{j=1}^{n}\alpha_j^{p^\varkappa\lambda_js}=0
 \end{aligned}
 $$
 
@@ -3612,7 +3610,7 @@ r_1\lambda_1+\cdots+r_n\lambda_n\equiv r^{(J+1)}\pmod G.
 \end{aligned}
 $$
 
-By the condition (0.6) and the fact that $(p^*s,q)=1$, we obtain from (3.82) that
+By the condition (0.6) and the fact that $(p^\varkappa s,q)=1$, we obtain from (3.82) that
 
 $$
 \tag{3.86}
@@ -3620,7 +3618,7 @@ $$
 &\sum_{\lambda}^{(J+1)}\sum_{d=1}^{D}p_d^{(J+1)}(\lambda)\xi_d
 \Delta(q^{-(J+1)}s+\lambda_{-1};L_{-1}+1,\lambda_0+1,\tau_0)\\
 &\quad\times\prod_{j=1}^{n-1}\Delta\bigl(q(b_n\lambda_j-b_j\lambda_n)+(b_n\lambda_j^*-b_j\lambda_n^*);\tau_j\bigr)
-\cdot\prod_{j=1}^{n}\alpha_j^{p^*\lambda_js}=0
+\cdot\prod_{j=1}^{n}\alpha_j^{p^\varkappa\lambda_js}=0
 \end{aligned}
 $$
 
@@ -3658,7 +3656,7 @@ $$
 with coefficients independent of $\lambda_1,\ldots,\lambda_n$. By this observation we see that (3.86) implies
 
 $$
-\zeta^{-sp^{(J+1)}}\varphi_{J+1}(s,\tau)=0
+\zeta^{-sr^{(J+1)}}\varphi_{J+1}(s,\tau)=0
 $$
 
 for
@@ -3682,7 +3680,7 @@ g_{\mathfrak p}=\left[\frac12+\frac{e_{\mathfrak p}}{p-1}\right],\qquad
 G_{\mathfrak p}=N\mathfrak p^{g_{\mathfrak p}}\cdot(N\mathfrak p-1)
 $$
 
-and let $\zeta'$ be a $G_{\mathfrak p}$-th primitive root of unity in $C_{\mathfrak p}$. It is asserted in [26], p. 35 that for $\alpha\in K$ with $\operatorname{ord}_{\mathfrak p}\alpha=0$ there is an integer $r$, $0\leq r<G_{\mathfrak p}$, such that
+and let $\zeta'$ be a $G_{\mathfrak p}$-th primitive root of unity in $C_p$. It is asserted in [26], p. 35 that for $\alpha\in K$ with $\operatorname{ord}_{\mathfrak p}\alpha=0$ there is an integer $r$, $0\leq r<G_{\mathfrak p}$, such that
 
 $$
 \tag{3.87}
@@ -3708,7 +3706,7 @@ which seems to be essential to make his proof work. On the other hand, if one do
 **3.5. The completion of the proof of Proposition 1.** We suppose that Proposition 1 is false, that is, there exist algebraic numbers $\alpha_1,\ldots,\alpha_n$ and rational integers $b_1,\ldots,b_n$ satisfying (0.5)–(0.8) such that
 
 $$
-\operatorname{ord}_{\mathfrak p}(\alpha_1^{b_1}\cdots\alpha_n^{b_n}-1)\geq U,
+\operatorname{ord}_p(\alpha_1^{b_1}\cdots\alpha_n^{b_n}-1)\geq U,
 $$
 
 then we proceed to deduce a contradiction. By the main inductive argument for
@@ -3753,7 +3751,7 @@ $$
 p^{(J_0)}(\lambda_{-1},\ldots,\lambda_{n-1},0)
 \Delta(q^{-J_0}s+\lambda_{-1};L_{-1}+1,\lambda_0+1,\tau_0)\right.\\
 &\quad\left.\times\left(\prod_{j=1}^{n-2}\Delta(b_n\lambda_j;\tau_j)\right)\cdot
-\prod_{j=1}^{n-1}(\alpha_j^{p^*}\zeta^{r_j})^{\lambda_js}\right\}
+\prod_{j=1}^{n-1}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\lambda_js}\right\}
 \Delta(b_n\lambda_{n-1};\tau_{n-1})=0
 \end{aligned}
 $$
@@ -3787,8 +3785,8 @@ $$
 \sum_{\lambda_{n-3}=0}^{L_{n-3}^{(J_0)}}
 p^{(J_0)}(\lambda_{-1},\ldots,\lambda_{n-1},0)
 \Delta(q^{-J_0}s+\lambda_{-1};L_{-1}+1,\lambda_0+1,\tau_0)\right.\\
-&\quad\times\left(\prod_{j=1}^{n-3}\Delta(b_n\lambda_j;\tau_j)
-\prod_{j=1}^{n-2}(\alpha_j^{p^*}\zeta^{r_j})^{\lambda_js}\right\}
+&\quad\left.\times\left(\prod_{j=1}^{n-3}\Delta(b_n\lambda_j;\tau_j)\right)
+\prod_{j=1}^{n-2}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\lambda_js}\right\}
 \Delta(b_n\lambda_{n-2};\tau_{n-2})=0
 \end{aligned}
 $$
@@ -3957,9 +3955,9 @@ where $W$ is a real number satisfying (0.9), and let $U$ be a real number satisf
 $$
 \tag{4.6}
 \begin{aligned}
-U={}&(1+\varepsilon_1)(1+\varepsilon_2)c_0c_1c_2^nc_3^{2n+2}
+U={}&(1+\varepsilon_1)(1+\varepsilon_2)c_0c_1c_2^nc_3^2
 \frac{n^{2n+2}}{n!}q^{2n}(q-1)\\
-&\times\frac{G\left(2+\frac{1}{p-1}\right)^n}{(f_p\log p)^{n+2}}
+&\times\frac{G\left(2+\frac{1}{p-1}\right)^n}{(f_{\mathfrak p}\log p)^{n+2}}
 D^{n+2}V_1\ldots V_n(W^*)^2.
 \end{aligned}
 $$
@@ -3973,23 +3971,23 @@ $$
 **4.2. Notations.** The following 6 formulas will be referred as (4.7).
 
 $$
-Y=\frac{e_pf_p\log p}{q^nD}U,
+Y=\frac{e_{\mathfrak p}f_{\mathfrak p}\log p}{q^nD}U,
 $$
 
 $$
-S=q\left[\frac{c_3nDW^*}{f_p\log p}\right],
+S=q\left[\frac{c_3nDW^*}{f_{\mathfrak p}\log p}\right],
 $$
 
 $$
-T=\left[\frac{Uf_p\log p}{q^nD}\cdot\frac{1}{c_1c_3W^*\theta}\right]
-=\left[\frac{Y}{c_1c_3W^*e_p\theta}\right],
+T=\left[\frac{Uf_{\mathfrak p}\log p}{q^nD}\cdot\frac{1}{c_1c_3W^*\theta}\right]
+=\left[\frac{Y}{c_1c_3W^*e_{\mathfrak p}\theta}\right],
 $$
 
 $$
 \tag{4.7}
 \begin{aligned}
-L_j&=\left[\frac{Ue_pf_p\log p}{q^nD}\cdot\frac{1}{c_1c_2np^*SV_j}\right]
-=\left[\frac{Y}{c_1c_2np^*SV_j}\right]\quad(1\leq j\leq n),\\
+L_j&=\left[\frac{Ue_{\mathfrak p}f_{\mathfrak p}\log p}{q^nD}\cdot\frac{1}{c_1c_2np^\varkappa SV_j}\right]
+=\left[\frac{Y}{c_1c_2np^\varkappa SV_j}\right]\quad(1\leq j\leq n),\\
 L&=\max_{1\leq j<n}L_j=L_1\quad(\text{see (0.2)}),
 \end{aligned}
 $$
@@ -3998,7 +3996,7 @@ $$
 \begin{aligned}
 X_0={}&\left(D\prod_{j=1}^{n}(L_j+1)\right)e^T
 \left(1+\frac{(n-1)(B_nL_1+B'L_n)}{T}\right)^T\\
-&\times\exp\left(p^*S\sum_{j=1}^{n}L_jV_j+nD\max_{1\leq j\leq n}V_j\right).
+&\times\exp\left(p^\varkappa S\sum_{j=1}^{n}L_jV_j+nD\max_{1\leq j\leq n}V_j\right).
 \end{aligned}
 $$
 
@@ -4017,7 +4015,7 @@ $$
 
 $$
 \tag{4.10}
-p^*S\sum_{j=1}^{n}L_jV_j\leq\frac{1}{c_1c_2}Y,
+p^\varkappa S\sum_{j=1}^{n}L_jV_j\leq\frac{1}{c_1c_2}Y,
 $$
 
 $$
@@ -4076,7 +4074,7 @@ $$
 Proof of (4.11). By (4.5), $W^*\geq n\log(2^{11}nqD)\geq h_0$. Hence the definition of $T$ in (4.7) and (1.7) imply
 
 $$
-T\leq\frac{Y}{c_1c_3W^*e_p\theta}\leq\frac{1}{h_0}\left(2+\frac{1}{p-1}\right)\frac{1}{c_1c_3}Y.
+T\leq\frac{Y}{c_1c_3W^*e_{\mathfrak p}\theta}\leq\frac{1}{h_0}\left(2+\frac{1}{p-1}\right)\frac{1}{c_1c_3}Y.
 $$
 
 Proof of (4.14). By (0.1), (0.2), (0.9), (4.1), (4.2), (4.5)–(4.7), we have
@@ -4085,8 +4083,8 @@ $$
 \begin{aligned}
 q&\geq3,\quad W^*\geq h_0\geq2\log(2^{11}\cdot2\cdot3)\geq18.832,\quad h_2\geq2^9\cdot15,\\
 Y&\geq2^5h_0h_1D,\\
-\frac{Y}{c_1c_2np^*SV_j}&\geq h_0h_2,\\
-c_1c_2np^*SV_j&\geq c_1c_2n(c_3n-1)qW^*\geq17513.76.
+\frac{Y}{c_1c_2np^\varkappa SV_j}&\geq h_0h_2,\\
+c_1c_2np^\varkappa SV_j&\geq c_1c_2n(c_3n-1)qW^*\geq17513.76.
 \end{aligned}
 $$
 
@@ -4094,8 +4092,8 @@ Thus we see that
 
 $$
 \begin{aligned}
-\prod_{j=1}^{n}(L_j+1)&\leq\prod_{j=1}^{n}\left(\frac{Y}{c_1c_2np^*SV_j}+1\right)\\
-&\leq\prod_{j=1}^{n}\left\{\frac{Y}{c_1c_2np^*SV_j}\left(1+\frac{1}{h_0h_2}\right)\right\}\\
+\prod_{j=1}^{n}(L_j+1)&\leq\prod_{j=1}^{n}\left(\frac{Y}{c_1c_2np^\varkappa SV_j}+1\right)\\
+&\leq\prod_{j=1}^{n}\left\{\frac{Y}{c_1c_2np^\varkappa SV_j}\left(1+\frac{1}{h_0h_2}\right)\right\}\\
 &\leq Y^n\left(\frac{1+6.9143\cdot10^{-6}}{17513.76}\right)^2\\
 &\leq3.2603\cdot10^{-9}Y^n.
 \end{aligned}
@@ -4143,7 +4141,7 @@ $$
 *such that*
 
 $$
-\sum_{\lambda}\sum_{d=1}^{D}p_d(\lambda)\xi_d\Lambda(\tau)\prod_{j=1}^{n}(\alpha_j^{p^*}\zeta^{r_j})^{\lambda_js}=0
+\sum_{\lambda}\sum_{d=1}^{D}p_d(\lambda)\xi_d\Lambda(\tau)\prod_{j=1}^{n}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\lambda_js}=0
 $$
 
 *for $1\leq s\leq S$, $(s,q)=1$, $|\tau|\leq T$, where $\sum_\lambda$ denotes the summation over the range (4.19).*
@@ -4153,7 +4151,7 @@ Proof. Similar to the proof of Lemma 3.1.
 **4.4. The main inductive argument.** For rational integers $r^{(J)}$, $L_j^{(J)}$ $(1\leq j\leq n)$ and $p_d^{(J)}(\lambda)=p_d^{(J)}(\lambda_1,\ldots,\lambda_n)$, which will be constructed in the following “main inductive argument”, we set
 
 $$
-\varphi_J(z,\tau)=\sum_{\lambda}^{(J)}\sum_{d=1}^{D}p_d^{(J)}(\lambda)\xi_d\Lambda(\tau)\prod_{j=1}^{n}(\alpha_j^{p^*}\zeta^{r_j})^{\lambda_jz},
+\varphi_J(z,\tau)=\sum_{\lambda}^{(J)}\sum_{d=1}^{D}p_d^{(J)}(\lambda)\xi_d\Lambda(\tau)\prod_{j=1}^{n}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\lambda_jz},
 \tag{4.20}
 $$
 
@@ -4209,7 +4207,7 @@ $$
 and put
 
 $$
-f_J(z,\tau)=\sum_{\lambda}^{(J)}\sum_{d=1}^D p_d^{(J)}(\lambda)\xi_d\Lambda(\tau)\prod_{j=1}^{n-1}(\alpha_j^{p^*}\zeta^{r_j})^{\gamma_jz}.
+f_J(z,\tau)=\sum_{\lambda}^{(J)}\sum_{d=1}^D p_d^{(J)}(\lambda)\xi_d\Lambda(\tau)\prod_{j=1}^{n-1}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\gamma_jz}.
 $$
 
 We write $p^{(J)}(\lambda)$ for
@@ -4227,13 +4225,13 @@ $$
 **Proof.** By the definitions of $\varphi_J(z,\tau)$ and $f_J(z,\tau)$, we have
 
 $$
-\varphi_J(y,\tau)-f_J(y,\tau)=\sum_{\lambda}^{(J)}p^{(J)}(\lambda)\Lambda(\tau)\left\{\prod_{j=1}^{n}(\alpha_j^{p^*}\zeta^{r_j})^{\lambda_jy}-\prod_{j=1}^{n-1}(\alpha_j^{p^*}\zeta^{r_j})^{\gamma_jy}\right\}.
+\varphi_J(y,\tau)-f_J(y,\tau)=\sum_{\lambda}^{(J)}p^{(J)}(\lambda)\Lambda(\tau)\left\{\prod_{j=1}^{n}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\lambda_jy}-\prod_{j=1}^{n-1}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\gamma_jy}\right\}.
 $$
 
 It is easy to see $\operatorname{ord}_p\Lambda(\tau)\geq0$ (since $\Lambda(\tau)\in\mathbb{Z}$) and $\operatorname{ord}_p p^{(J)}(\lambda)\geq0$ by (0.5). Similarly to the proof of (3.63), we can readily show that
 
 $$
-\operatorname{ord}_p\left\{\prod_{j=1}^{n}(\alpha_j^{p^*}\zeta^{r_j})^{\lambda_jy}-\prod_{j=1}^{n-1}(\alpha_j^{p^*}\zeta^{r_j})^{\gamma_jy}\right\}\geq U-\operatorname{ord}_p b_n.
+\operatorname{ord}_p\left\{\prod_{j=1}^{n}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\lambda_jy}-\prod_{j=1}^{n-1}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\gamma_jy}\right\}\geq U-\operatorname{ord}_p b_n.
 $$
 
 Now the lemma follows from the above observations at once.
@@ -4259,7 +4257,7 @@ $$
 for $1\leq s\leq q^{J+k}S$, $(s,q)=1$, $|\tau|\leq\left(1-\left(1-\frac{1}{q}\right)\frac{k}{n}\right)q^{-J}T$. By (0.7), (3.1) and the remark below the proof of Lemma 1.1,
 
 $$
-\prod_{j=1}^{n-1}(\alpha_j^{p^*}\zeta^{r_j})^{\gamma_jp^{-\theta}z}
+\prod_{j=1}^{n-1}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\gamma_jp^{-\theta}z}
 $$
 
 is a $p$-adic normal function, whence so are
@@ -4352,11 +4350,11 @@ $$
 \begin{aligned}
 \operatorname{ord}_p\varphi_J(s,\tau)
 &=\operatorname{ord}_p\left(\zeta^{-r^{(J)}s}\varphi_J(s,\tau)\right)\\
-&\leq\frac{D}{e_pf_p\log p}\left\{\log\left(D(L_1+1)\dots(L_n+1)\right)+\frac{1}{c_0-1}\log X_0+T\right.\\
+&\leq\frac{D}{e_{\mathfrak p}f_{\mathfrak p}\log p}\left\{\log\left(D(L_1+1)\dots(L_n+1)\right)+\frac{1}{c_0-1}\log X_0+T\right.\\
 &\qquad\left.+T\log\left(1+\frac{(n-1)(B_nL_1+B'L_n)}{T}\right)\right.\\
-&\qquad\left.+p^*q^{k+1}S\sum_{j=1}^nL_jV_j+nD\max_{1\leq j\leq n}V_j\right\}\\
-&\leq q^{k+1-n}\frac{q^nD}{e_pf_p\log p}\left\{\frac{1}{q}\left(1+\frac{1}{c_0-1}\right)\left(\log\left(D(L_1+1)\dots(L_n+1)\right)+nD\max_{1\leq j\leq n}V_j\right)\right.\\
-&\quad+\left(1+\frac{1}{q(c_0-1)}\right)p^*S\sum_{j=1}^{n}L_jV_j\\
+&\qquad\left.+p^\varkappa q^{k+1}S\sum_{j=1}^nL_jV_j+nD\max_{1\leq j\leq n}V_j\right\}\\
+&\leq q^{k+1-n}\frac{q^nD}{e_{\mathfrak p}f_{\mathfrak p}\log p}\left\{\frac{1}{q}\left(1+\frac{1}{c_0-1}\right)\left(\log\left(D(L_1+1)\dots(L_n+1)\right)+nD\max_{1\leq j\leq n}V_j\right)\right.\\
+&\quad+\left(1+\frac{1}{q(c_0-1)}\right)p^\varkappa S\sum_{j=1}^{n}L_jV_j\\
 &\quad\left.+\frac{1}{q}\left(1+\frac{1}{c_0-1}\right)\left(T+T\log\left(1+\frac{(n-1)(B_nL_1+B'L_n)}{T}\right)\right)\right\}\\
 &\leq\frac{U}{c_1}q^{k+1-n}\left\{\left(\frac{1}{h_4}+\frac{1}{h_5}\right)\left(1+\frac{1}{c_0-1}\right)c_1+\left(1+\frac{1}{c_0-1}\right)\frac{1}{c_2}\right.\\
 &\quad\left.+\left(\frac{1}{q}+\frac{1}{c_0-1}\right)\left(1+\frac{1}{h_0}\right)\left(2+\frac{1}{p-1}\right)\frac{1}{c_3}\right\}\\
@@ -4364,7 +4362,7 @@ $$
 \end{aligned}
 $$
 
-(where the last inequality follows from (4.3), contrary to (4.29). This contradiction proves
+(where the last inequality follows from (4.3)), contrary to (4.29). This contradiction proves
 
 $$
 \varphi_J(s,\tau)=0\quad\text{for }1\leq s\leq q^{J+k+1}S,\quad (s,q)=1,\quad|\tau|\leq\left(1-\left(1-\frac{1}{q}\right)\frac{k+1}{n}\right)q^{-J}T,
@@ -4399,10 +4397,10 @@ $$
 \varphi_J\left(\frac{s}{q},\tau\right)\ne0,
 $$
 
-we proceed to deduce a contradiction. On applying Lemma 2.1, in a way similar to that in the proof of Lemma 3.4, to the polynomial $P\in\mathbf{Z}[x_1,\ldots,x_n]$, whose value at the point $(\alpha_1^{1/q},\ldots,\alpha_n^{1/q})$ is $\zeta^{-bsr^{(J)}}\varphi_J(s/q,\tau)$ (recalling that $b$ is introduced in (3.3)) and whose degree in $x_j$ $(1\leq j\leq n)$ is at most
+we proceed to deduce a contradiction. On applying Lemma 2.1, in a way similar to that in the proof of Lemma 3.4, to the polynomial in $\mathbf{Z}[x_1,\ldots,x_n]$, whose value at the point $(\alpha_1^{1/q},\ldots,\alpha_n^{1/q})$ is $\zeta^{-bsr^{(J)}}\varphi_J(s/q,\tau)$ (recalling that $b$ is introduced in (3.3)) and whose degree in $x_j$ $(1\leq j\leq n)$ is at most
 
 $$
-p^*L_j^{(J)}q^{J+1}S+qD\leq q(p^*SL_j+D)\qquad(1\leq j\leq n),
+p^\varkappa L_j^{(J)}q^{J+1}S+qD\leq q(p^\varkappa SL_j+D)\qquad(1\leq j\leq n),
 $$
 
 and on utilizing (4.10)–(4.14), $|p_d^{(J)}(\lambda)|\leq X_0^{1/(c_0-1)}$ (from the main inductive argument for $J$) and the definition of $X_0$ in (4.7), we obtain
@@ -4410,10 +4408,10 @@ and on utilizing (4.10)–(4.14), $|p_d^{(J)}(\lambda)|\leq X_0^{1/(c_0-1)}$ (fr
 $$
 \begin{aligned}
 \operatorname{ord}_p\varphi_J\left(\frac{s}{q},\tau\right)
-&\leq\frac{q^nD}{e_pf_p\log p}\left\{
+&\leq\frac{q^nD}{e_{\mathfrak p}f_{\mathfrak p}\log p}\left\{
 \left(1+\frac{1}{c_0-1}\right)
 \left(\log(D(L_1+1)\ldots(L_n+1))+nD\max_{1\leq j\leq n}V_j\right)\right.\\
-&\quad+\left(1+\frac{1}{c_0-1}\right)p^*S\sum_{j=1}^{n}L_jV_j\\
+&\quad+\left(1+\frac{1}{c_0-1}\right)p^\varkappa S\sum_{j=1}^{n}L_jV_j\\
 &\quad\left.+\left(\frac{1}{q}+\frac{1}{c_0-1}\right)
 \left(T+T\log\left(1+\frac{(n-1)q(B_nL_1+B'L_n)}{T}\right)\right)\right\}\\
 &\leq\frac{U}{c_1}\left\{
@@ -4428,7 +4426,7 @@ $$
 \end{aligned}
 $$
 
-(where the last inequality follows from (4.3), contrary to (4.30). This contradiction proves
+(where the last inequality follows from (4.3)), contrary to (4.30). This contradiction proves
 
 $$
 \varphi_J\left(\frac{s}{q},\tau\right)=0
@@ -4478,7 +4476,7 @@ $$
 |\tau|=\tau_1+\cdots+\tau_{n-1}\leq q^{-J_0}(L_1+\cdots+L_{n-1})\leq q^{-J_0}T.
 $$
 
-Thus (4.31) implies (writing $p^{(J_0)}(\lambda)=\sum_{d=1}^{D}p_d^{(J_0)}(\lambda)\xi_d$)
+Thus (4.31) implies (writing $p^{(J)}(\lambda)=\sum_{d=1}^{D}p_d^{(J)}(\lambda)\xi_d$)
 
 $$
 \begin{aligned}
@@ -4486,9 +4484,9 @@ $$
 \sum_{\lambda_{n-1}=0}^{L_{n-1}^{(J_0)}}\Bigg\{&
 \sum_{\lambda_1=0}^{L_1^{(J_0)}}\cdots
 \sum_{\lambda_{n-2}=0}^{L_{n-2}^{(J_0)}}
-p^{(J_0)}(\lambda_1,\ldots,\lambda_{n-1},0)
+p^{(J)}(\lambda_1,\ldots,\lambda_{n-1},0)
 \prod_{j=1}^{n-2}\Delta(b_n\lambda_j;\tau_j)\\
-&\quad\times\prod_{j=1}^{n-1}(\alpha_j^{p^*}\zeta^{r_j})^{\lambda_js}
+&\quad\times\prod_{j=1}^{n-1}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\lambda_js}
 \Bigg\}\Delta(b_n\lambda_{n-1};\tau_{n-1})=0
 \end{aligned}
 $$
@@ -4514,7 +4512,7 @@ $$
 \sum_{\lambda_{n-3}=0}^{L_{n-3}^{(J_0)}}
 p^{(J_0)}(\lambda_1,\ldots,\lambda_{n-1},0)
 \prod_{j=1}^{n-3}\Delta(b_n\lambda_j;\tau_j)\\
-&\quad\times\prod_{j=1}^{n-2}(\alpha_j^{p^*}\zeta^{r_j})^{\lambda_js}
+&\quad\times\prod_{j=1}^{n-2}(\alpha_j^{p^\varkappa}\zeta^{r_j})^{\lambda_js}
 \Bigg\}\Delta(b_n\lambda_{n-2};\tau_{n-2})=0
 \end{aligned}
 $$
@@ -4582,7 +4580,7 @@ h_1\geq h_1(2,3;8,56/15)\geq7.74103\cdot10^7,\qquad
 $$
 
 $$
-h_2(2,3;8,56/15)\geq\frac{7}{8}\cdot2^{15},\qquad
+h_2(2,3;8,56/15)\geq\frac{7}{5}\cdot2^{15},\qquad
 (h_2(2,3;8,56/15))^{-1}\leq2.17983\cdot10^{-5},
 $$
 
@@ -4598,7 +4596,9 @@ $$
 \leq5.167273\cdot10^{-8}.
 $$
 
+$$
 1+\varepsilon_2\leq1+\varepsilon_2(2,3;8,56/15)\leq1+5.167274\cdot10^{-8},
+$$
 
 $$
 (1+\varepsilon_1)(1+\varepsilon_2)\leq1+4.366\cdot10^{-5},
@@ -4776,7 +4776,7 @@ and $c_0$, $c_1$, $c_2$, $c_3$, $c_4$ be positive numbers given by the following
 | $p=3$ | $2\leq n\leq7$ | $8$ | $2.5889785$ | $\frac{56}{15}$ | $32$ | $32$ |
 |  | $n\geq8$ | $16$ | $2.52941225$ | $\frac{8}{3}$ | $32$ | $35.671814$ |
 
-| Case |  | $c_0$ | $c_1\left(2+\frac{1}{p-1}\right)$ | $c_2$ | $c_3\left(2+\frac{1}{p-1}\right)$ | $c_4$ |
+| Case |  | $c_0$ | $c_1/\left(2+\frac{1}{p-1}\right)$ | $c_2$ | $c_3/\left(2+\frac{1}{p-1}\right)$ | $c_4$ |
 |---|---|---:|---:|---:|---:|---:|
 | $p\geq5$ | $2\leq n\leq6$ | $8$ | $1.0723192$ | $\frac{56}{15}$ | $16.457689$ | $77.89776$ |
 |  | $n=7$ | $8$ | $1.0192253$ | $\frac{56}{15}$ | $16$ | $69.994513$ |
@@ -4787,7 +4787,7 @@ Let
 $$
 U=(1+\varepsilon)c_0c_1c_2^nc_3c_4
 \frac{n^{2n+1}}{n!}q^{2n}(q-1)
-\frac{G\left(2+\frac{1}{p-1}\right)^n}{e_p(f_p\log p)^{n+2}}
+\frac{G\left(2+\frac{1}{p-1}\right)^n}{e_{\mathfrak p}(f_{\mathfrak p}\log p)^{n+2}}
 D^{n+2}V_1\ldots V_nW^*\log V_{n-1}^*.
 $$
 
@@ -4974,7 +4974,7 @@ $$
 | $p=3$ | $2\leq n\leq7$ | $16$ | $2.62791175$ | $\frac{8}{3}$ | $16$ |
 |  | $n\geq8$ | $16$ | $2.5314965$ | $\frac{5}{2}$ | $16$ |
 
-| Case |  | $c_0$ | $c_1\left(2+\frac{1}{p-1}\right)$ | $c_2$ | $c_3\left(2+\frac{1}{p-1}\right)$ |
+| Case |  | $c_0$ | $c_1/\left(2+\frac{1}{p-1}\right)$ | $c_2$ | $c_3/\left(2+\frac{1}{p-1}\right)$ |
 |---|---|---:|---:|---:|---:|
 | $p\geq5$ | $2\leq n\leq7$ | $16$ | $1.1010155$ | $\frac{8}{3}$ | $11.977897$ |
 |  | $n\geq8$ | $16$ | $1.0250654$ | $\frac{5}{2}$ | $24.322856$ |
@@ -4983,7 +4983,7 @@ $$
 
 $$
 \tag{5.1}
-U=(1+\varepsilon)c_0c_1c_2^nc_3^{2n+2}\frac{n^{2n+2}}{n!}q^{2n}(q-1)\frac{G(2+1/(p-1))^n}{(f_p\log p)^{n+2}}D^{n+2}V_1\ldots V_n(W^*)^2.
+U=(1+\varepsilon)c_0c_1c_2^nc_3^2\frac{n^{2n+2}}{n!}q^{2n}(q-1)\frac{G(2+1/(p-1))^n}{(f_{\mathfrak p}\log p)^{n+2}}D^{n+2}V_1\ldots V_n(W^*)^2.
 $$
 
 *Suppose that (0.5)–(0.8) hold. Then*
@@ -5020,7 +5020,7 @@ $$
 $$
 \tag{5.3}
 \begin{aligned}
-\log V_{n-1}^*&\leq v_n n\log(nq)\cdot\left(\log(4DV_{n-1}^+)+\frac{f_p\log p}{8n}\right),\\
+\log V_{n-1}^*&\leq v_n n\log(nq)\cdot\left(\log(4DV_{n-1}^+)+\frac{f_{\mathfrak p}\log p}{8n}\right),\\
 W^*&\leq w(n)n\log(nq)\cdot\left(\frac{W}{6n}+\log(4D)\right),
 \end{aligned}
 $$
@@ -5069,8 +5069,8 @@ Now by the definition of $V_{n-1}^*$ (see (3.8)) and by (5.6), (5.7), we have
 
 $$
 \begin{aligned}
-\log V_{n-1}^*&\leq n\log\left(2^{11}nq^{\frac{n+1}{n-1}}D^{\frac{n}{n-1}}V_{n-1}^+\right)+f_p\log p\\
-&\leq v_n n\log(nq)\left(\log(4DV_{n-1}^+)+\frac{f_p\log p}{n v_n\log(3n)}\right).
+\log V_{n-1}^*&\leq n\log\left(2^{11}nq^{\frac{n+1}{n-1}}D^{\frac{n}{n-1}}V_{n-1}^+\right)+f_{\mathfrak p}\log p\\
+&\leq v_n n\log(nq)\left(\log(4DV_{n-1}^+)+\frac{f_{\mathfrak p}\log p}{n v_n\log(3n)}\right).
 \end{aligned}
 $$
 
@@ -5226,7 +5226,7 @@ $$
 Proof. By induction on $k$. For $k=1$ the formula is correct. Assume the formula is correct for $k=1,\ldots,l-1$. Then
 
 $$
-0=\left(\frac{1}{g}\right)^{(l)}
+0=\left(\frac{1}{g}\cdot g\right)^{(l)}
 =\sum_{h=0}^{l}\binom{l}{h}g^{(l-h)}\left(\frac{1}{g}\right)^{(h)}
 $$
 
@@ -5333,7 +5333,7 @@ Q(z)
 \left(\frac{(g_h^{(\lambda_j)}(y))_{y=\beta_h}}
 {\lambda_j!g_h(\beta_h)}\right)\\
 ={}&\sum_{h=1}^{n}\sum_{t=1}^{\tau_h}q_{h,t-1}(-1)^{\tau_h-t}
-\frac{(z-\beta_h)^{\tau_h-1}}{(t-1)!}
+\frac{(z-\beta_h)^{t-1}}{(t-1)!}
 \left\{\prod_{\substack{k=1\\k\ne h}}^{n}
 \left(\frac{z-\beta_k}{\beta_h-\beta_k}\right)^{\tau_k}\right\}\\
 &\quad\times\sum_{s=1}^{\tau_h-t}(-1)^{s-1}\sum_{(\lambda)}
@@ -5442,7 +5442,7 @@ T. N. SHOREY (Bombay)
 
 *In memory of Professor V. G. Sprindžuk*
 
-**1.** For an integer $v>1$, we denote by $\omega(v)$ the number of distinct prime factors of $v$ and we write $\omega(1)=0$. Let $N>2$ be an integer. Let $S(N)$ be the set of all integers $x$ with $1<x<N-1$ such that $N$ has all the digits equal to one in its $x$-adic expansion. We write $s(N)$ for the number of distinct elements of $S(N)$. Goormaghtigh in 1917 observed that $s(31)=s(8191)=2$;
+**1.** For an integer $\nu>1$, we denote by $\omega(\nu)$ the number of distinct prime factors of $\nu$ and we write $\omega(1)=0$. Let $N>2$ be an integer. Let $S(N)$ be the set of all integers $x$ with $1<x<N-1$ such that $N$ has all the digits equal to one in its $x$-adic expansion. We write $s(N)$ for the number of distinct elements of $S(N)$. Goormaghtigh in 1917 observed that $s(31)=s(8191)=2$;
 
 $$
 31=\frac{2^5-1}{2-1}=\frac{5^3-1}{5-1},\qquad
@@ -5467,7 +5467,7 @@ $$
 N-1=x\frac{x^{\mu-1}-1}{x-1}. \tag{3}
 $$
 
-for some integer $\mu\geq3. We write
+for some integer $\mu\geq3$. We write
 
 $$
 \mu=l(N;x)\geq3. \tag{4}

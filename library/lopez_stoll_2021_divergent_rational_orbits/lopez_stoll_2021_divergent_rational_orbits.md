@@ -129,7 +129,7 @@ $$
 \end{aligned}
 $$
 
-where $\varepsilon$ is the empty word and $\ell(u)$ the length of $u$. Let $h(u)$ be the *height* of $u; that is, the number of 1’s in $u$. Using the pointer notation $d_i$, we have ([6])
+where $\varepsilon$ is the empty word and $\ell(u)$ the length of $u$. Let $h(u)$ be the *height* of $u$; that is, the number of 1’s in $u$. Using the pointer notation $d_i$, we have ([6])
 
 $$
 \varphi(u)=3^{h(u)}\sum_{i=0}^{h(u)-1}\frac{1}{3^{1+i}}2^{d_i}.
@@ -920,7 +920,7 @@ Figure 14: Proof of Lemma 22
 
 By joining the points of $G(v)$ by a polygonal line $L_v$ and those of $G(1c_{\alpha})$ by $L_{1c_{\alpha}}$, the area between $L_v$ and $L_{1c_{\alpha}}$ can be subdivided into small rhomboids, each of them with two horizontal sides representing $0$’s, and the other two sides representing $1$’s in a 45 degree angle with the axis $\ell$. Each rhomboid represents a replacement $01\to 10$. If there are 2 or more rhomboids at the same level, the replacements are done from right to left. For instance, $0001\to 0010\to 0100\to 1000$.
 
-The number of rhomboids from one level to the next one increases or decreases at most 1. The first replacement $01\to 10$ corresponds to the rightmost rhomboid at the bottom. \(\Box\)
+The number of rhomboids from one level to the next one increases or decreases at most 1. The first replacement $01\to 10$ corresponds to the rightmost rhomboid at the bottom. $\Box$
 
 **Lemma 23** *Let $v$ be an aperiodic word.*
 
@@ -992,7 +992,7 @@ For any non-negative integer $j$ $\max\{\ell\mid n_\ell=j\}$ exists.*
 Let $v=v_0v_1\cdots v_i\cdots$ be an aperiodic word such that $\underline{\lim}\;\bigl(\frac{h}{\ell}\bigr)_{\ell=1}^{\infty}=\frac{\ln(2)}{\ln(3)}$, $\bigl(\frac{2^\ell}{3^{\lceil\ell\alpha\rceil+n_\ell}}\bigr)_{\ell=1}^{\infty}\to0$ and $1c_\alpha=s_0s_1\cdots s_i\cdots$ for $\alpha=\frac{\ln(2)}{\ln(3)}$. The index $i$ in $v_i$ is related with the index $\ell$ in $n_\ell$ by $i=\ell-1$. Since $i=\max\{\ell\mid n_\ell=j\}-1$ is the largest index where $n_\ell=j$ for some fixed $j$, we have $v_{i+1}=1$ and $s_{i+1}=0$. We replace these special 0’s in $1c_\alpha$ by 1’s applying Lemma 28 and define the resulting word as follows:
 
 **Definition 1** *Let $v=v_0v_1\cdots v_i\cdots$ be an aperiodic word such that $\underline{\lim}\;\bigl(\frac{h}{\ell}\bigr)_{\ell=1}^{\infty}=\frac{\ln(2)}{\ln(3)}=\alpha$ and $\bigl(\frac{2^\ell}{3^h}\bigr)_{\ell=1}^{\infty}\to0$. Let $\ell_j:=\max\{\ell\mid n_\ell=j\}$ and $1c_\alpha=s_0s_1\cdots s_i\cdots$.
-Word $1c_v:=s'_0s'_1\cdots s'_i\cdots$—called the associated word to $v—is defined by $s'_i:=1$ if $i\in\{\ell_j\mid j=0,1,2,\ldots\}$ otherwise, $s'_i:=s_i$.*
+Word $1c_v:=s'_0s'_1\cdots s'_i\cdots$—called the associated word to $v$—is defined by $s'_i:=1$ if $i\in\{\ell_j\mid j=0,1,2,\ldots\}$ otherwise, $s'_i:=s_i$.*
 
 Note that $s'_0=1$. Word $1c_v$ coincides piecewise with $1c_\alpha$, wherein infinitely many 0’s have been replaced by 1’s, depending on $v$, by means of Lemma 28.
 
@@ -1005,7 +1005,7 @@ $$
 v^{(j)}:=v_{\ell_j}v_{\ell_j+1}\cdots v_{\ell_{j+1}-1}=1v_{\ell_j+1}\cdots v_{\ell_{j+1}-1};\qquad s^{\prime(j)}=s'_{\ell_j}s'_{\ell_j+1}\cdots s'_{\ell_{j+1}-1}=1s_{\ell_j+1}\cdots s_{\ell_{j+1}-1}.
 $$
 
-Note that $v_{\ell_j}$ is the $(\ell_j+1)$’th digit of $v$. Thus $n_{\ell_j}=j$ and $n_{\ell_{j+1}}=j+1$. We have $n_\ell\ge j+1$ for $\ell_j+1\le\ell\le\ell_{j+1}$, because $n_{\ell_{j+1}}=j+1$ is the last $n_\ell$ with value $j+1. Hence for the points of $G(v^{(j)}):=(\ell,h)_{\ell=1+\ell_j}^{\ell_{j+1}}$, $n_\ell\ge j+1$ and $n_{\ell_j+1}=n_{\ell_{j+1}}=j+1$ hold.
+Note that $v_{\ell_j}$ is the $(\ell_j+1)$’th digit of $v$. Thus $n_{\ell_j}=j$ and $n_{\ell_{j+1}}=j+1$. We have $n_\ell\ge j+1$ for $\ell_j+1\le\ell\le\ell_{j+1}$, because $n_{\ell_{j+1}}=j+1$ is the last $n_\ell$ with value $j+1$. Hence for the points of $G(v^{(j)}):=(\ell,h)_{\ell=1+\ell_j}^{\ell_{j+1}}$, $n_\ell\ge j+1$ and $n_{\ell_j+1}=n_{\ell_{j+1}}=j+1$ hold.
 
 [^11]: $\ell_0-1$ is the largest index $i$ such that $n_{\ell_0}=0$ (see Lemma 28).
 
@@ -1499,7 +1499,7 @@ where $0<\xi_k<1$. Thus $m_{n+1}-m_n=\frac{\alpha}{1-\alpha}\bigl(Z_n+n+1-2(Z_{n
 Exponent $m_{n+1}$ depends on $Z_{n-2}$, $Z_{n-1}$, and $Z_n$. Factor $1^{m_{n+1}}0^i$ belongs to block $B_i$ with $i=\left\lfloor\frac{n}{6}\right\rfloor+1$. We have three cases: factor $1^{m_{n+1}}0^i$ is the first, the second, or another term of $B_i$.
 
 $$
-\begin{array}{c@{\qquad}c@{\qquad}c}
+\begin{array}{ccc}
 \text{term 1} & \text{term 2} & 3\leq\text{term}\leq 6\\
 Z_n-Z_{n-1}=i-1 & Z_n-Z_{n-1}=i & Z_n-Z_{n-1}=i\\
 Z_{n-2}-Z_{n-1}=-i+1 & Z_{n-2}-Z_{n-1}=-i+1 & Z_{n-2}-Z_{n-1}=-i
