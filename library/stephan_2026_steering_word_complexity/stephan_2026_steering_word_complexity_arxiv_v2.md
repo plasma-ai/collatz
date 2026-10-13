@@ -38,7 +38,7 @@ The elementary consequences of Stage 0 and the Stage 1 reduction are uncondition
 **Definition 1.2 (The orbit decomposition and the steering word).** For $n\in\mathbb{N}$ put
 
 $$
-m_n:=\round\big((3/2)^n\big),\qquad \varepsilon_n:=(3/2)^n-m_n\in[-\tfrac{1}{2},\tfrac{1}{2}),\qquad R_n:=3^n-2^n m_n,
+m_n:=\operatorname{round}\big((3/2)^n\big),\qquad \varepsilon_n:=(3/2)^n-m_n\in[-\tfrac{1}{2},\tfrac{1}{2}),\qquad R_n:=3^n-2^n m_n,
 $$
 
 so that $\varepsilon_n=R_n/2^n$; here round rounds half-integers up, placing $\varepsilon_n$ in the half-open window $[-\tfrac{1}{2},\tfrac{1}{2})$. The *steering letter* is $t_n:=2m_{n+1}-3m_n$, the *steering word* is $T=(t_n)_{n\geq 0}$, and the *parity word* is $b=(b_n)$, $b_n:=m_n\mathbin{\bmod}2$.

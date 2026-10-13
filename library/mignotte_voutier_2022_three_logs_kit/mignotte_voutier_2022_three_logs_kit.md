@@ -1981,7 +1981,7 @@ $$
 
 In the notation of Theorem 3.1, we have $D=2$, $\alpha_1=\omega^k/y$, $\alpha_2=\omega$, $\alpha_3=\sqrt{5}$, $b_1=p$, $b_2=-q>-p$ and $b_3=1$.
 
-Recall that $A_j\geq\max\{D\h(\alpha_j),|\log\alpha_j|\}$. Thus, we can take $A_2=\log(\omega)$ and $A_3=\log(5)$. For $A_1$, we need a little more work.
+Recall that $A_j\geq\max\{D\operatorname{h}(\alpha_j),|\log\alpha_j|\}$. Thus, we can take $A_2=\log(\omega)$ and $A_3=\log(5)$. For $A_1$, we need a little more work.
 
 From the first expression above for $\Lambda$ and (6.3), we have
 
@@ -2009,13 +2009,13 @@ $$
 
 since $p>10\cdot 10^6$.
 
-The conjugate of $\omega^k/y$ is $\omega^{-k}/y<1$, so $\h(\omega^k/y)=(2\log(y)+k\log(\omega)-\log(y))/2=(k/2)\log(\omega)+(1/2)\log(y)$ (the $2\log(y)$ is because we need a factor of $y^2$ to clear the denominator in the minimal polynomial of $\omega^k/y$). From (6.4), we have $k\log(\omega)<\log(\omega)+\log(y)+10^{-6}$, so
+The conjugate of $\omega^k/y$ is $\omega^{-k}/y<1$, so $\operatorname{h}(\omega^k/y)=(2\log(y)+k\log(\omega)-\log(y))/2=(k/2)\log(\omega)+(1/2)\log(y)$ (the $2\log(y)$ is because we need a factor of $y^2$ to clear the denominator in the minimal polynomial of $\omega^k/y$). From (6.4), we have $k\log(\omega)<\log(\omega)+\log(y)+10^{-6}$, so
 
 $$
-\h(\alpha_1)=\h(\omega^k/y)<(1/2)\log(\omega)+\log(y)+10^{-6} \tag{6.5}
+\operatorname{h}(\alpha_1)=\operatorname{h}(\omega^k/y)<(1/2)\log(\omega)+\log(y)+10^{-6} \tag{6.5}
 $$
 
-and $A_1=2\h(\alpha_1)<2\log(y)+0.4813$. Thus $\max\{|b_j|A_j/A_1:1\leq j\leq 3\}=p$ and we can take $B=p$.
+and $A_1=2\operatorname{h}(\alpha_1)<2\log(y)+0.4813$. Thus $\max\{|b_j|A_j/A_1:1\leq j\leq 3\}=p$ and we can take $B=p$.
 
 Applying Matveev’s theorem (Theorem 3.1 above) with $\chi=1$ and the above quantities gives
 

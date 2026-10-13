@@ -1499,7 +1499,7 @@ where $0<\xi_k<1$. Thus $m_{n+1}-m_n=\frac{\alpha}{1-\alpha}\bigl(Z_n+n+1-2(Z_{n
 Exponent $m_{n+1}$ depends on $Z_{n-2}$, $Z_{n-1}$, and $Z_n$. Factor $1^{m_{n+1}}0^i$ belongs to block $B_i$ with $i=\left\lfloor\frac{n}{6}\right\rfloor+1$. We have three cases: factor $1^{m_{n+1}}0^i$ is the first, the second, or another term of $B_i$.
 
 $$
-\begin{array}{c@{\qquad}c@{\qquad}c}
+\begin{array}{ccc}
 \text{term 1} & \text{term 2} & 3\leq\text{term}\leq 6\\
 Z_n-Z_{n-1}=i-1 & Z_n-Z_{n-1}=i & Z_n-Z_{n-1}=i\\
 Z_{n-2}-Z_{n-1}=-i+1 & Z_{n-2}-Z_{n-1}=-i+1 & Z_{n-2}-Z_{n-1}=-i

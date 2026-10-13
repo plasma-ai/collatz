@@ -615,8 +615,8 @@ How big ought $F(n,M)$ to be? If the elements of $\Sigma_n$ were uniformly distr
 $$
 F(n,M)\leq
 \begin{cases}
-n^c,&M>2^n,\tag{4.2a}\\
-n^c2^n/M,&M\leq2^n.\tag{4.2b}
+n^c,&M>2^n,\qquad (4.2a)\\
+n^c2^n/M,&M\leq2^n.\qquad (4.2b)
 \end{cases}
 $$
 
@@ -629,8 +629,8 @@ We begin with an upper bound for $F(n,M)$ valid for all $M$.
 $$
 F(n,M)\leq
 \begin{cases}
-n+1,&\alpha>\log_2 3,\tag{4.3a}\\
-2n2^{(1-\varphi\alpha)n},&0<\alpha\leq\log_2 3.\tag{4.3b}
+n+1,&\alpha>\log_2 3,\qquad (4.3a)\\
+2n2^{(1-\varphi\alpha)n},&0<\alpha\leq\log_2 3.\qquad (4.3b)
 \end{cases}
 $$
 

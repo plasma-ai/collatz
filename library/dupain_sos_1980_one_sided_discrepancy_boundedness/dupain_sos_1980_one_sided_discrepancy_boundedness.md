@@ -107,7 +107,7 @@ $$
 
 Then $\Delta_N([0,\beta);\alpha)$ is bounded from above, resp. from below if and only if it is bounded; if and only if $\beta=\{k\alpha\}$ with some integer $k$. (See 2.)
 
-III. Suppose $\alpha$ has bounded partial quotients. Then the set of all the $\beta$'s with one-sidedly bounded $\Delta_N([0,\beta);\alpha)$ is a countable set. $\textsuperscript{(3)}$
+III. Suppose $\alpha$ has bounded partial quotients. Then the set of all the $\beta$'s with one-sidedly bounded $\Delta_N([0,\beta);\alpha)$ is a countable set. $^{(3)}$
 
 **Notations and some previous results.** Let $\alpha=[0,a_1,a_2,\ldots]$ be the continued fraction expansion of $\alpha$. We shall use the notations and consequences:
 
@@ -158,9 +158,9 @@ d_k=0\quad\text{if }d_{k+1}=a_{k+1}.
 \tag{12}
 $$
 
-$\textsuperscript{(2)}$ g.c.d. $(c_1,\ldots)$ denotes the greatest common divisor of $(c_1,\ldots)$.
+$^{(2)}$ g.c.d. $(c_1,\ldots)$ denotes the greatest common divisor of $(c_1,\ldots)$.
 
-$\textsuperscript{(3)}$ However, it could be shown that for $\alpha$ with unbounded partial quotients it can be a set of power of continuum.
+$^{(3)}$ However, it could be shown that for $\alpha$ with unbounded partial quotients it can be a set of power of continuum.
 
 It also is known (Descombes [2], Sós [18], Lesca [11], [12]) that each $\beta$ with $-\alpha \leq \beta < 1-\alpha$ can be uniquely represented in the form
 

@@ -946,7 +946,7 @@ $\blacksquare$
 
 Let $B(\lambda,r)\subseteq\mathbb{C}$, respectively $\overline{B(\lambda,r)}\subseteq\mathbb{C}$, denote the open, respectively closed, disc of radius $r\in\mathbb{R}_{\geq 0}$ with center $\lambda\in\mathbb{C}$.
 
-**Lemma 7.5** (Special case of [2, Lemma 10.2]). *Let $d\in\mathbb{Z}_{>0}$, let $\zeta\in\mathbb{C}\setminus\{0\}$ be such that $\zeta^k=\zeta$, and let $A:\overline{B(0,1)}\to\mathbb{C}^{d\times d}$ be a continuous, matrix-valued function. Assume that $w(z)\in\mathbb{C[[z]]^d$ satisfies the equation*
+**Lemma 7.5** (Special case of [2, Lemma 10.2]). *Let $d\in\mathbb{Z}_{>0}$, let $\zeta\in\mathbb{C}\setminus\{0\}$ be such that $\zeta^k=\zeta$, and let $A:\overline{B(0,1)}\to\mathbb{C}^{d\times d}$ be a continuous, matrix-valued function. Assume that $w(z)\in\mathbb{C}[[z]]^d$ satisfies the equation*
 
 $$
 w(\lambda)=A(\lambda)w(\lambda^k)\quad\text{for all }\lambda\in B(0,1).

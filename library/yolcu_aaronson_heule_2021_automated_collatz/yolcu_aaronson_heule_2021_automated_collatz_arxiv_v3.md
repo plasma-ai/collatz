@@ -103,7 +103,7 @@ We briefly review the notions related to string rewriting that are used in the r
 
 **Definition 2.1 (String rewriting system).** Let $\Sigma$ be an alphabet, i.e., a set of symbols. A *string rewriting system* (SRS) over $\Sigma$ is a relation $R \subseteq \Sigma^{*} \times \Sigma^{*}$. Elements $(\ell, r) \in R$ are called *rewrite rules* and are usually written as $\ell \to r$. The system $R$ induces a *rewrite relation* $\mathord{\to}_{R} \coloneqq \{(s\ell t, srt) \mid s,t \in \Sigma^{*},\; \ell \to r \in R\}$ on the set $\Sigma^{*}$ of strings.
 
-**Definition 2.2 (Termination).** A relation $\mathord{\to}$ on $A$ is *terminating* if there is no infinite sequence $s_{0}, s_{1}, \dotsc \in A$ such that $s_{i} \to s_{i+1}$ for all $i \geq 0$. A terminating relation is also commonly called Noetherian, well-founded, or strongly normalizing. We write $\SN(\mathord{\to})$ to denote that $\mathord{\to}$ is terminating.
+**Definition 2.2 (Termination).** A relation $\mathord{\to}$ on $A$ is *terminating* if there is no infinite sequence $s_{0}, s_{1}, \dotsc \in A$ such that $s_{i} \to s_{i+1}$ for all $i \geq 0$. A terminating relation is also commonly called Noetherian, well-founded, or strongly normalizing. We write $\operatorname{SN}(\mathord{\to})$ to denote that $\mathord{\to}$ is terminating.
 
 We often conflate an SRS $R$ with the rewrite relation it induces when discussing termination. In particular, we write “$R$ is terminating” instead of “$\mathord{\to}_{R}$ is terminating”. We also often do not specify the alphabet and take it to be the set of all the symbols that appear in a given rewriting system.
 
@@ -141,7 +141,7 @@ Another useful technique is reversal:
 
 **Definition 2.7 (Reversal).** Let $s=s_1\dots s_n\in\Sigma^*$ be a string and $R$ be an SRS. Letting $s^{\mathrm{rev}}:=s_n\dots s_1$, the *reversal of $R$* is defined as $R^{\mathrm{rev}}:=\{\ell^{\mathrm{rev}}\to r^{\mathrm{rev}}\mid \ell\to r\in R\}$.
 
-**Lemma 2.8** (Rule reversal [Zan05, Lemma 2]). Let $R, S$ be SRSs. Then, $\SN(R\mathbin{/}S)$ if and only if $\SN({R}^{\mathrm{rev}}\mathbin{/}{S}^{\mathrm{rev}})$.
+**Lemma 2.8** (Rule reversal [Zan05, Lemma 2]). Let $R, S$ be SRSs. Then, $\operatorname{SN}(R\mathbin{/}S)$ if and only if $\operatorname{SN}({R}^{\mathrm{rev}}\mathbin{/}{S}^{\mathrm{rev}})$.
 
 Reversal is of interest because methods for proving termination are not necessarily invariant under reversal, that is, a given technique may fail to show the termination of a system $R$ while succeeding for its reversal ${R}^{\mathrm{rev}}$.
 
@@ -151,7 +151,7 @@ Yet another important notion is top termination:
 
 In plain language, top termination allows rewrites to be performed only at the leftmost end of a string, so it requires a condition less strict than that of termination. As we will see in the next section (Theorem 2.15), top termination problems can admit proofs of a more relaxed form compared with termination.
 
-Relative top termination, i.e., proving $\SN({R}_{\mathrm{top}}\mathbin{/}S)$ for SRSs $R$ and $S$, is a crucial component in the dependency pair approach [AG00], which reduces a termination problem to a relative top termination problem that often ends up being easier to solve via automated methods compared with the original problem. In order to avoid requiring familiarity with the dependency pair approach, we omit its discussion and instead prove a self-contained result (Lemma 3.18) that encapsulates dependency pairs in a more elementary manner for the specific rewriting systems that we consider in this paper.
+Relative top termination, i.e., proving $\operatorname{SN}({R}_{\mathrm{top}}\mathbin{/}S)$ for SRSs $R$ and $S$, is a crucial component in the dependency pair approach [AG00], which reduces a termination problem to a relative top termination problem that often ends up being easier to solve via automated methods compared with the original problem. In order to avoid requiring familiarity with the dependency pair approach, we omit its discussion and instead prove a self-contained result (Lemma 3.18) that encapsulates dependency pairs in a more elementary manner for the specific rewriting systems that we consider in this paper.
 
 ### 2.2 Interpretation Method
 
@@ -200,7 +200,7 @@ Letting $[\cdot]_{\Sigma}=\{[\sigma]\mid\sigma\in\Sigma\}$, the structure $(A,[\
 
 Relative termination (resp. top termination) is characterized as the existence of extended (resp. weakly) monotone algebras.
 
-**Theorem 2.15 ([EWZ08, Theorem 2]).** Let $R$ and $S$ be SRSs over the alphabet $\Sigma$. We have $\SN(R/S)$ (resp. $\SN(R_{\mathrm{top}}/S)$) if and only if there exists an extended (resp. weakly) monotone $\Sigma$-algebra $(A,[\cdot]_{\Sigma},>,\gtrsim)$ such that
+**Theorem 2.15 ([EWZ08, Theorem 2]).** Let $R$ and $S$ be SRSs over the alphabet $\Sigma$. We have $\operatorname{SN}(R/S)$ (resp. $\operatorname{SN}(R_{\mathrm{top}}/S)$) if and only if there exists an extended (resp. weakly) monotone $\Sigma$-algebra $(A,[\cdot]_{\Sigma},>,\gtrsim)$ such that
 
 - for each rule $\ell\to r\in R$ we have $[\ell](x)>[r](x)$ for all $x\in A$,
 
@@ -454,7 +454,7 @@ The following system of Zantema [Zan05] simulates the iterated application of th
 **Example 3.1.** $\mathcal{Z}$ denotes the following SRS, consisting of 5 symbols and 7 rules.
 
 $$
-\begin{array}{rcl@{\qquad}rcl@{\qquad}rcl}
+\begin{array}{rclrclrcl}
 h11&\to&1h&11h\diamond&\to&11s\diamond&h1\diamond&\to&t11\diamond\\
 &&&1s&\to&s1&1t&\to&t111\\
 &&&\diamond s&\to&\diamond h&\diamond t&\to&\diamond h
@@ -682,7 +682,7 @@ Each positive integer can be expressed as some composition of these functions, w
 **Example 3.13.** Viewing the expression $\mathtt{\triangleleft}(x)$ as the constant $1$, we can write
 
 $$
-19=\Val(\mathtt{\triangleleft}\mathtt{0}\mathtt{f}\mathtt{1}\mathtt{\triangleright})=\mathtt{\triangleright}(\mathtt{1}(\mathtt{f}(\mathtt{0}(\mathtt{\triangleleft}(x))))).
+19=\operatorname{Val}(\mathtt{\triangleleft}\mathtt{0}\mathtt{f}\mathtt{1}\mathtt{\triangleright})=\mathtt{\triangleright}(\mathtt{1}(\mathtt{f}(\mathtt{0}(\mathtt{\triangleleft}(x))))).
 $$
 
 The string representation ends with a ternary symbol, so we will rewrite it.  
@@ -692,13 +692,13 @@ $$
 \mathtt{1}(\mathtt{f}(x))=3(2x)+1=6x+1=2(3x)+1=\mathtt{t}(\mathtt{0}(x)).
 $$
 
-This shows that we could also write $19=\Val(\mathtt{\triangleleft}\mathtt{0}\mathtt{0}\mathtt{t}\mathtt{\triangleright})$, which now ends with the binary digit $1_2$. This gives us the rewrite rule $\mathtt{f}\mathtt{1}\to\mathtt{0}\mathtt{t}$. We can now apply the Collatz function to this representation by rewriting only the rightmost two symbols of the string since
+This shows that we could also write $19=\operatorname{Val}(\mathtt{\triangleleft}\mathtt{0}\mathtt{0}\mathtt{t}\mathtt{\triangleright})$, which now ends with the binary digit $1_2$. This gives us the rewrite rule $\mathtt{f}\mathtt{1}\to\mathtt{0}\mathtt{t}$. We can now apply the Collatz function to this representation by rewriting only the rightmost two symbols of the string since
 
 $$
 T(\mathtt{\triangleright}(\mathtt{t}(x)))=\frac{3(2x+1)+1}{2}=\frac{6x+4}{2}=3x+2=(\mathtt{\triangleright}(\mathtt{2}(x))).
 $$
 
-This gives us the rewrite rule $\mathtt{t}\mathtt{\triangleright}\to\mathtt{2}\mathtt{\triangleright}$. After applying this rule to the string $\mathtt{\triangleleft}\mathtt{0}\mathtt{0}\mathtt{t}\mathtt{\triangleright}$, we indeed obtain $T(19)=29=\Val(\mathtt{\triangleleft}\mathtt{0}\mathtt{0}\mathtt{2}\mathtt{\triangleright})$.
+This gives us the rewrite rule $\mathtt{t}\mathtt{\triangleright}\to\mathtt{2}\mathtt{\triangleright}$. After applying this rule to the string $\mathtt{\triangleleft}\mathtt{0}\mathtt{0}\mathtt{t}\mathtt{\triangleright}$, we indeed obtain $T(19)=29=\operatorname{Val}(\mathtt{\triangleleft}\mathtt{0}\mathtt{0}\mathtt{2}\mathtt{\triangleright})$.
 
 In the manner of the above example, we compute all the necessary transformations and obtain the following 11-rule SRS $\mathcal{T}$.
 
@@ -713,7 +713,7 @@ $$
 \qquad
 \mathcal{A}=
 \left\{
-\begin{array}{rcl@{\qquad}rcl}
+\begin{array}{rclrcl}
 \mathtt{f}\mathtt{0}&\to&\mathtt{0}\mathtt{f}&
 \mathtt{t}\mathtt{0}&\to&\mathtt{1}\mathtt{t}\\
 \mathtt{f}\mathtt{1}&\to&\mathtt{0}\mathtt{t}&
@@ -738,7 +738,7 @@ This SRS is split into subsystems $\mathcal{D}_{T}$ (dynamic rules for $T$) and 
 **Example 3.14** (Rewrite sequence of $\mathcal{T}$). Consider the string $s=\mathtt{\triangleleft}\mathtt{f}\mathtt{f}\mathtt{0}\mathtt{\triangleright}$, which represents the number 12. Below is a possible rewrite sequence of $\mathcal{T}$ that starts from $s$, with the corresponding values (under the interpretations from (8)) displayed above the strings. Underlines indicate the parts of the strings where the rules are applied.
 
 $$
-\begin{array}[c]{*{16}{@{\,}c@{\,}}}
+\begin{array}{cccccccccccccccc}
 &12&&12&&6&&6&&3&&3&&5&&5\\[2.5pt]
 &\mathtt{\triangleleft}\mathtt{f}\underline{\mathtt{f}\mathtt{0}}\mathtt{\triangleright}
 &\to_{\mathcal{A}}&
@@ -861,20 +861,20 @@ This proves the second part of the claim. $\square$
 
 Assume that the SRS $\mathcal{T}$ is not terminating. Let $(N_i)_{i=0}^{\infty}$ be an infinite rewrite sequence for $\mathcal{T}$, and consider the sequence $(\nu_i)_{i=0}^{\infty}$, where $\nu_i=\operatorname{Val}(N_i)$. By Claim 1, for all $i\in\mathbb{N}$, we have either $\nu_{i+1}=\nu_i$ or $\nu_{i+1}=T(\nu_i)$ depending on the rewrite rule used. Let $I=\{i\in\mathbb{N}\mid\nu_{i+1}=T(\nu_i)\}$, which is the same as the set of indices at which some rule from $\mathcal{D}_T$ is applied in the rewrite sequence. By Lemma 3.15, the subsystem $\mathcal{X}=\mathcal{T}\setminus\mathcal{D}_T$ is terminating, so the rewrite $\to_{\mathcal{D}_T}$ is performed infinitely many times in the sequence. This implies that $I$ is infinite, proving that the sequence $(\nu_i)_{i\in I}$ is a Collatz trajectory. Moreover, this trajectory is nonconvergent, i.e., it does not contain $1$, since otherwise the rewrite sequence could not be infinite (because of Claim 2). This proves the backward implication in the theorem statement.
 
-Assume that the function $T$ is not convergent. Let $(\nu_i)_{i=0}^{\infty}$ be a nonconvergent trajectory, and note that $\nu_i>1$ for all $i\in\mathbb{N}$. We will inductively define a sequence $(N_i)_{i=0}^{\infty}$ such that $\Val(N_i)=\nu_i$ for all $i\in\mathbb{N}$. Let $N_0$ be any string with $\Val(N_0)=\nu_0$. For each $i\in\mathbb{N}^{+}$, assuming $\Val(N_{i-1})=\nu_{i-1}$, let $N_i$ be a string such that $N_{i-1}\to_{\mathcal{T}}^{*}N_i$ and $\Val(N_i)=T(\nu_{i-1})=\nu_i$, which exists by Claim 3. Defined in this manner, the sequence $(N_i)_{i=0}^{\infty}$ satisfies $N_i\to_{\mathcal{T}}^{*}N_{i+1}$ for all $i\in\mathbb{N}$, meaning that $\mathcal{T}$ is not terminating. This proves the forward implication in the theorem statement, which concludes the proof. $\square$
+Assume that the function $T$ is not convergent. Let $(\nu_i)_{i=0}^{\infty}$ be a nonconvergent trajectory, and note that $\nu_i>1$ for all $i\in\mathbb{N}$. We will inductively define a sequence $(N_i)_{i=0}^{\infty}$ such that $\operatorname{Val}(N_i)=\nu_i$ for all $i\in\mathbb{N}$. Let $N_0$ be any string with $\operatorname{Val}(N_0)=\nu_0$. For each $i\in\mathbb{N}^{+}$, assuming $\operatorname{Val}(N_{i-1})=\nu_{i-1}$, let $N_i$ be a string such that $N_{i-1}\to_{\mathcal{T}}^{*}N_i$ and $\operatorname{Val}(N_i)=T(\nu_{i-1})=\nu_i$, which exists by Claim 3. Defined in this manner, the sequence $(N_i)_{i=0}^{\infty}$ satisfies $N_i\to_{\mathcal{T}}^{*}N_{i+1}$ for all $i\in\mathbb{N}$, meaning that $\mathcal{T}$ is not terminating. This proves the forward implication in the theorem statement, which concludes the proof. $\square$
 
 When trying to remove a rule in $\mathcal{D}_T$ or $\mathcal{B}$ it suffices to show relative top termination, allowing us to use weakly (instead of extended) monotone algebras when applying Theorem 2.15 and take advantage of the more relaxed constraints when searching for matrix interpretations. As we mentioned back in Section 2.1, the lemma below encapsulates dependency pairs, and it can in fact be automatically proved by the existing termination tools via the dependency pair transformation followed by an application of the dependency pair framework [GTSF06].[^9]
 
 **Lemma 3.18.**
 
-1. For each subset $\mathcal{R}\subseteq\mathcal{B}$, if $\SN(\mathcal{R}_{\mathrm{top}}\mathbin{/}\mathcal{T})$ then $\SN(\mathcal{R}\mathbin{/}\mathcal{T})$.
-2. For each subset $\mathcal{Q}\subseteq\mathcal{D}_T$, if $\SN(\mathcal{Q}^{\mathrm{rev}}_{\mathrm{top}}\mathbin{/}\mathcal{T}^{\mathrm{rev}})$ then $\SN(\mathcal{Q}^{\mathrm{rev}}\mathbin{/}\mathcal{T}^{\mathrm{rev}})$.
+1. For each subset $\mathcal{R}\subseteq\mathcal{B}$, if $\operatorname{SN}(\mathcal{R}_{\mathrm{top}}\mathbin{/}\mathcal{T})$ then $\operatorname{SN}(\mathcal{R}\mathbin{/}\mathcal{T})$.
+2. For each subset $\mathcal{Q}\subseteq\mathcal{D}_T$, if $\operatorname{SN}(\mathcal{Q}^{\mathrm{rev}}_{\mathrm{top}}\mathbin{/}\mathcal{T}^{\mathrm{rev}})$ then $\operatorname{SN}(\mathcal{Q}^{\mathrm{rev}}\mathbin{/}\mathcal{T}^{\mathrm{rev}})$.
 
 *Proof.* Without loss of generality (due to Lemma 3.16), consider only the rewrite sequences that start with some string of the canonical form $\mathtt{\triangleleft}(\mathtt{f}|\mathtt{t}|\mathtt{0}|\mathtt{1}|\mathtt{2})^{*}\mathtt{\triangleright}$ (resp. its reversal).
 
 Let $\mathcal{R}\subseteq\mathcal{B}$ (resp. $\mathcal{Q}\subseteq\mathcal{D}_T$). The rules in $\mathcal{R}$ (resp. $\mathcal{Q}^{\mathrm{rev}}$) can be applied only at the leftmost end as they are all of the form $\mathtt{\triangleleft}s\to\mathtt{\triangleleft}t$ for some $s$, $t$ not containing $\mathtt{\triangleleft}$ (resp. $\mathtt{\triangleright}s^{\prime}\to\mathtt{\triangleright}t^{\prime}$ for some $s^{\prime}$, $t^{\prime}$ not containing $\mathtt{\triangleright}$).
 
-Assume $\neg\SN(\mathcal{R}\mathbin{/}\mathcal{T})$ (resp. $\neg\SN(\mathcal{Q}^{\mathrm{rev}}\mathbin{/}\mathcal{T}^{\mathrm{rev}})$). Then there exists an infinite rewrite sequence for $\mathcal{T}$ (resp. $\mathcal{T}^{\mathrm{rev}}$) where the rules from $\mathcal{R}$ (resp. $\mathcal{Q}^{\mathrm{rev}}$) are applied infinitely many times. As these rules can be applied only at the leftmost end, this implies relative top nontermination, i.e., $\neg\SN(\mathcal{R}_{\mathrm{top}}\mathbin{/}\mathcal{T})$ (resp. $\neg\SN(\mathcal{Q}^{\mathrm{rev}}_{\mathrm{top}}\mathbin{/}\mathcal{T}^{\mathrm{rev}})$). $\square$
+Assume $\neg\operatorname{SN}(\mathcal{R}\mathbin{/}\mathcal{T})$ (resp. $\neg\operatorname{SN}(\mathcal{Q}^{\mathrm{rev}}\mathbin{/}\mathcal{T}^{\mathrm{rev}})$). Then there exists an infinite rewrite sequence for $\mathcal{T}$ (resp. $\mathcal{T}^{\mathrm{rev}}$) where the rules from $\mathcal{R}$ (resp. $\mathcal{Q}^{\mathrm{rev}}$) are applied infinitely many times. As these rules can be applied only at the leftmost end, this implies relative top nontermination, i.e., $\neg\operatorname{SN}(\mathcal{R}_{\mathrm{top}}\mathbin{/}\mathcal{T})$ (resp. $\neg\operatorname{SN}(\mathcal{Q}^{\mathrm{rev}}_{\mathrm{top}}\mathbin{/}\mathcal{T}^{\mathrm{rev}})$). $\square$
 
 ### 3.3 Rewriting with a Hybrid System
 
@@ -937,9 +937,9 @@ All of the rewriting systems, scripts to reproduce the proofs, and our minimal i
 
 Earlier we mentioned a generalized Collatz function $W$ as a simple example that could serve as a sanity check for an automated method aiming to solve Collatz-like problems. With the mixed binary–ternary scheme, this function can be seen to be simulated by the system $\mathcal{W}^{\prime}=\{\mathtt{f}\triangleright\to\mathtt{0}\triangleright\}\cup\mathcal{X}$. A small matrix interpretations proof is found for this system in less than a second, in contrast to its variant $\mathcal{W}$ that uses unary representations for which no automated proof is known. Additionally, the function $W$ can be simulated by the rewriting system $\mathcal{W}^{\prime\prime}=\{\mathtt{f}\triangleright\to\mathtt{0}\triangleright\}\cup\mathcal{X}^{\prime}$ adapted from the hybrid system $\mathcal{L}$, although we were unable to find an automated proof of termination for $\mathcal{W}^{\prime\prime}$.
 
-**Theorem 4.1.** $\SN(\mathcal{W}^{\prime})$.
+**Theorem 4.1.** $\operatorname{SN}(\mathcal{W}^{\prime})$.
 
-*Proof.* The interpretations below prove $\SN(\{\mathtt{\triangleright}\mathtt{f}\to\mathtt{\triangleright}\mathtt{0}\}/{\mathcal{X}}^{\mathrm{rev}})$:
+*Proof.* The interpretations below prove $\operatorname{SN}(\{\mathtt{\triangleright}\mathtt{f}\to\mathtt{\triangleright}\mathtt{0}\}/{\mathcal{X}}^{\mathrm{rev}})$:
 
 $$
 \begin{gathered}
@@ -1039,7 +1039,7 @@ $$
 
 Termination of the rewriting system $\mathcal{F}=\mathcal{D}_{F}\cup\mathcal{X}$ is equivalent to the convergence of $F$. The proof of the equivalence is essentially the same as that of Theorem 3.17 except for the step where we construct a nonterminating rewrite sequence from a nonconvergent trajectory. To construct such a rewrite sequence for $\mathcal{F}$, we take any nonconvergent $F$-trajectory and write the first number in the trajectory in *ternary* (instead of binary). If the leading digit turns out to be $2_{3}$ we replace it by $1_{0}0_{2}$ since the leading digit is always assumed to be $1_{0}$ in our mixed-base representations. Then repeatedly performing the rightmost possible rewrite results in a rewrite sequence that simulates the $F$-trajectory.
 
-Farkas gave an inductive proof of convergence for $F'$ via case analysis. We found an automated proof that $\mathcal{F}$ is terminating via arctic matrix interpretations. Below, we present both a manual proof of convergence for $F$ and the automated proof of $\SN(\mathcal{F})$. It is worth mentioning that the default configurations of the existing termination tools (e.g., AProVE, Matchbox) are too conservative to prove the termination of this system, but after their authors tweaked the strategies they were also able to find automated proofs via arctic matrix interpretations. It also remains an interesting question whether the automated proof somehow captures the argument in the inductive proof.
+Farkas gave an inductive proof of convergence for $F'$ via case analysis. We found an automated proof that $\mathcal{F}$ is terminating via arctic matrix interpretations. Below, we present both a manual proof of convergence for $F$ and the automated proof of $\operatorname{SN}(\mathcal{F})$. It is worth mentioning that the default configurations of the existing termination tools (e.g., AProVE, Matchbox) are too conservative to prove the termination of this system, but after their authors tweaked the strategies they were also able to find automated proofs via arctic matrix interpretations. It also remains an interesting question whether the automated proof somehow captures the argument in the inductive proof.
 
 **Theorem 4.2.** *For all $n \in \mathbb{N}^{+}$, the trajectory $F^{\mathbb{N}}(n)$ contains 1.*
 
@@ -1179,7 +1179,7 @@ The reason for our interest in these problems is threefold:
 
 1. Termination of $\mathcal{T}$ implies termination of all of its subsystems, so proving its termination is at least as difficult a task as proving termination of the 11 subsystems. Therefore, the subproblems serve as additional sanity checks that an automated approach aspiring to succeed for the Collatz conjecture ought to be able to pass. Furthermore, they form an additional source of weakened variants that give us a heuristic idea of the suitable choice of parameters to use when searching for interpretations for the full problem.
 
-2. When proving termination in a stepwise manner, we solve a sequence of relative termination problems. Having proved termination of all 11 subsystems is a partial solution to the full problem, since it implies that for any single rule $\ell \to r \in \mathcal{T}$, proving $\SN(\{\ell \to r\}/\mathcal{T})$ settles the Collatz conjecture.
+2. When proving termination in a stepwise manner, we solve a sequence of relative termination problems. Having proved termination of all 11 subsystems is a partial solution to the full problem, since it implies that for any single rule $\ell \to r \in \mathcal{T}$, proving $\operatorname{SN}(\{\ell \to r\}/\mathcal{T})$ settles the Collatz conjecture.
 
 3. After the removal of a rule, the termination of the remaining system still encodes a valid mathematical question about the Collatz trajectories. The question of the termination of a proper subset is equivalent to asking if every corresponding Collatz trajectory that does not require the use of the left-out rule is convergent. For instance, removing $\{\mathtt{t}\triangleright \to \mathtt{2}\triangleright\}$ deletes the odd case of the Collatz function, which gives a clearly convergent function. Removing the auxiliary rules in $\mathcal{X}$ lead to potentially more interesting questions: For instance, the termination of $\mathcal{T}\setminus\{\mathtt{t1}\to\mathtt{2f}\}$ implies that the trajectories where the pattern $\mathtt{t1}$ is never encountered during the simulation are all convergent.
 
@@ -1251,7 +1251,7 @@ $$
 The above interpretations witness for instance that the Collatz trajectory starting at $3$ (represented as $\mathtt{\triangleleft t\triangleright}$) is convergent, because the missing rule is not used in any derivation of $1$ ($\mathtt{\triangleleft\triangleright}$) from $3$. Below is an example derivation along with the values each string represents and a vector value of each string under the interpretations above (setting $\mathbf{x}=(0,0)$ for the purpose of demonstration). We omit the subscripts from the rewrite relations and simply write $\to$.
 
 $$
-\begin{array}{*{17}{c}}
+\begin{array}{ccccccccccccccccc}
 3&&5&&5&&8&&8&&8&&4&&2&&1\\
 \mathtt{\triangleleft}\underline{\mathtt{t}\mathtt{\triangleright}}&\to&
 \underline{\mathtt{\triangleleft}\mathtt{2}}\mathtt{\triangleright}&\to&
@@ -1340,7 +1340,7 @@ Termination of the rewriting system $\mathcal{S}=\mathcal{D}_S\cup\mathcal{X}$ i
 
 2. $\operatorname{SN}(\mathcal{S}_2)$ if and only if all nonconvergent $S$-trajectories contain some $n\equiv 5 \pmod{8}$.
 
-We can prove automatically via matrix interpretations that $\mathcal{S}_{3}=\mathcal{S}\setminus\{\mathmakebox[.57em]{\mathtt{t}}\mathmakebox[.57em]{\mathtt{\bullet}}\to\mathmakebox[.57em]{\mathtt{2}}\mathmakebox[.57em]{\mathtt{\bullet}}\}$ is terminating, which implies the following through an equivalence of the above form for $\mathcal{S}_{3}$.
+We can prove automatically via matrix interpretations that $\mathcal{S}_{3}=\mathcal{S}\setminus\{{\mathtt{t}}{\mathtt{\bullet}}\to{\mathtt{2}}{\mathtt{\bullet}}\}$ is terminating, which implies the following through an equivalence of the above form for $\mathcal{S}_{3}$.
 
 **Proposition 4.6.** *All nonconvergent $S$-trajectories contain some $n\equiv 3\pmod{4}$.*
 
@@ -1377,23 +1377,23 @@ Propositions of the above kind can also be formulated as termination of some rew
 
 We start by studying the smallest interesting case $m=4$. Consider the following two sets of dynamic rules to simulate the Collatz function.
 
-$$\mathcal{D}_{C}^{\mathrm{Even}/4}=\left\{\begin{array}{rcl}\mathmakebox[.57em]{\mathtt{f}}\mathmakebox[.57em]{\mathtt{f}}\mathmakebox[.57em]{\mathtt{\triangleright}}&\to&\mathmakebox[.57em]{\mathtt{f}}\mathmakebox[.57em]{\mathtt{\triangleright}}\\
-\mathmakebox[.57em]{\mathtt{t}}\mathmakebox[.57em]{\mathtt{f}}\mathmakebox[.57em]{\mathtt{\triangleright}}&\to&\mathmakebox[.57em]{\mathtt{t}}\mathmakebox[.57em]{\mathtt{\triangleright}}\\
-\mathmakebox[.57em]{\mathtt{t}}\mathmakebox[.57em]{\mathtt{\triangleright}}&\to&\mathmakebox[.57em]{\mathtt{2}}\mathmakebox[.57em]{\mathtt{f}}\mathmakebox[.57em]{\mathtt{\triangleright}}\end{array}\right\}\qquad\mathcal{D}_{T}^{\mathrm{Odd}/4}=\left\{\begin{array}{rcl}\mathmakebox[.57em]{\mathtt{f}}\mathmakebox[.57em]{\mathtt{\triangleright}}&\to&\mathmakebox[.57em]{\mathtt{\triangleright}}\\
-\mathmakebox[.57em]{\mathtt{f}}\mathmakebox[.57em]{\mathtt{t}}\mathmakebox[.57em]{\mathtt{\triangleright}}&\to&\mathmakebox[.57em]{\mathtt{1}}\mathmakebox[.57em]{\mathtt{f}}\mathmakebox[.57em]{\mathtt{\triangleright}}\\
-\mathmakebox[.57em]{\mathtt{t}}\mathmakebox[.57em]{\mathtt{t}}\mathmakebox[.57em]{\mathtt{\triangleright}}&\to&\mathmakebox[.57em]{\mathtt{2}}\mathmakebox[.57em]{\mathtt{t}}\mathmakebox[.57em]{\mathtt{\triangleright}}\end{array}\right\}$$
+$$\mathcal{D}_{C}^{\mathrm{Even}/4}=\left\{\begin{array}{rcl}{\mathtt{f}}{\mathtt{f}}{\mathtt{\triangleright}}&\to&{\mathtt{f}}{\mathtt{\triangleright}}\\
+{\mathtt{t}}{\mathtt{f}}{\mathtt{\triangleright}}&\to&{\mathtt{t}}{\mathtt{\triangleright}}\\
+{\mathtt{t}}{\mathtt{\triangleright}}&\to&{\mathtt{2}}{\mathtt{f}}{\mathtt{\triangleright}}\end{array}\right\}\qquad\mathcal{D}_{T}^{\mathrm{Odd}/4}=\left\{\begin{array}{rcl}{\mathtt{f}}{\mathtt{\triangleright}}&\to&{\mathtt{\triangleright}}\\
+{\mathtt{f}}{\mathtt{t}}{\mathtt{\triangleright}}&\to&{\mathtt{1}}{\mathtt{f}}{\mathtt{\triangleright}}\\
+{\mathtt{t}}{\mathtt{t}}{\mathtt{\triangleright}}&\to&{\mathtt{2}}{\mathtt{t}}{\mathtt{\triangleright}}\end{array}\right\}$$
 
 It is straightforward to see that the SRS $\mathcal{C}^{\mathrm{Even}/4}=\mathcal{D}_{C}^{\mathrm{Even}/4}\cup\mathcal{X}$ simulates the function $C$ and the SRS $\mathcal{T}^{\mathrm{Odd}/4}=\mathcal{D}_{T}^{\mathrm{Odd}/4}\cup\mathcal{X}$ simulates the function $T$. The first two rules of $\mathcal{D}_{C}^{\mathrm{Even}/4}$ express the application of $C$ to numbers of the form $4n$ and $4n+2$. Similarly, the last two rules of $\mathcal{D}_{T}^{\mathrm{Odd}/4}$ express the application of $T$ to numbers of the form $4n+1$ and $4n+3$. Observing that a $T$-trajectory contains the same odd numbers as the corresponding $C$-trajectory, we have the following equivalences.
 
 **Proposition 4.8.**
 
-1. $\SN(\mathcal{C}^{\mathrm{Even}/4}\setminus\{\mathmakebox[.57em]{\mathtt{f}}\mathmakebox[.57em]{\mathtt{f}}\mathmakebox[.57em]{\mathtt{\triangleright}}\to\mathmakebox[.57em]{\mathtt{f}}\mathmakebox[.57em]{\mathtt{\triangleright}}\})$ if and only if all nonconvergent $C$-trajectories contain some $n\equiv 0\pmod{4}$.
+1. $\operatorname{SN}(\mathcal{C}^{\mathrm{Even}/4}\setminus\{{\mathtt{f}}{\mathtt{f}}{\mathtt{\triangleright}}\to{\mathtt{f}}{\mathtt{\triangleright}}\})$ if and only if all nonconvergent $C$-trajectories contain some $n\equiv 0\pmod{4}$.
 
-2. $\SN(\mathcal{C}^{\mathrm{Even}/4}\setminus\{\mathmakebox[.57em]{\mathtt{t}}\mathmakebox[.57em]{\mathtt{f}}\mathmakebox[.57em]{\mathtt{\triangleright}}\to\mathmakebox[.57em]{\mathtt{t}}\mathmakebox[.57em]{\mathtt{\triangleright}}\})$ if and only if all nonconvergent $C$-trajectories contain some $n\equiv 2\pmod{4}$.
+2. $\operatorname{SN}(\mathcal{C}^{\mathrm{Even}/4}\setminus\{{\mathtt{t}}{\mathtt{f}}{\mathtt{\triangleright}}\to{\mathtt{t}}{\mathtt{\triangleright}}\})$ if and only if all nonconvergent $C$-trajectories contain some $n\equiv 2\pmod{4}$.
 
-3. $\SN(\mathcal{T}^{\mathrm{Odd}/4}\setminus\{\mathmakebox[.57em]{\mathtt{f}}\mathmakebox[.57em]{\mathtt{t}}\mathmakebox[.57em]{\mathtt{\triangleright}}\to\mathmakebox[.57em]{\mathtt{1}}\mathmakebox[.57em]{\mathtt{f}}\mathmakebox[.57em]{\mathtt{\triangleright}}\})$ if and only if all nonconvergent $C$-trajectories contain some $n\equiv 1\pmod{4}$.
+3. $\operatorname{SN}(\mathcal{T}^{\mathrm{Odd}/4}\setminus\{{\mathtt{f}}{\mathtt{t}}{\mathtt{\triangleright}}\to{\mathtt{1}}{\mathtt{f}}{\mathtt{\triangleright}}\})$ if and only if all nonconvergent $C$-trajectories contain some $n\equiv 1\pmod{4}$.
 
-4. $\SN(\mathcal{T}^{\mathrm{Odd}/4}\setminus\{\mathmakebox[.57em]{\mathtt{t}}\mathmakebox[.57em]{\mathtt{t}}\mathmakebox[.57em]{\mathtt{\triangleright}}\to\mathmakebox[.57em]{\mathtt{2}}\mathmakebox[.57em]{\mathtt{t}}\mathmakebox[.57em]{\mathtt{\triangleright}}\})$ if and only if all nonconvergent $C$-trajectories contain some $n\equiv 3\pmod{4}$.
+4. $\operatorname{SN}(\mathcal{T}^{\mathrm{Odd}/4}\setminus\{{\mathtt{t}}{\mathtt{t}}{\mathtt{\triangleright}}\to{\mathtt{2}}{\mathtt{t}}{\mathtt{\triangleright}}\})$ if and only if all nonconvergent $C$-trajectories contain some $n\equiv 3\pmod{4}$.
 
 We were able to prove termination of the above four systems via matrix interpretations, thus establishing the following.
 
@@ -1489,18 +1489,17 @@ One can enable negative branching in most SAT solvers, which in our case improve
 
 Modern SAT solvers incorporate heuristics that alleviate the heavy-tailed behavior to some extent; however, the variability in runtime (especially on satisfiable instances) is not completely eliminated. In our termination prover, we run multiple instances of the SAT solver (specifically, CaDiCaL [Bie19]) in parallel on the formula that encodes the existence of an interpretation. We introduce additional randomness to the procedure by running each parallel instance with a different shuffling of the clauses in the formula. Ideally, solver performance would be invariant to the ordering of the clauses; however, the clause order indirectly affects the variable selection heuristic, which ends up influencing runtime.
 
-**Experiments with solver configurations.** Table 2 shows the difference in runtime for both MiniSat and CaDiCaL due to negative branching and parallelism with a few small-scale experiments. From all the automated proofs in this paper, we selected the steps where the SAT solving phase took longer than 2 seconds, and reran the prover for these specific steps with different configurations of those SAT solvers. When running only a single instance of a solver, we used the nonshuffled formula. In the parallel case, we ran 8 solver instances with one of the instances receiving the nonshuffled formula and the other 7 receiving random shuffles. Running multiple instances of a solver in parallel is a considerable improvement in all cases where the allotted time is enough to find an interpretation. Negative branching has an adverse effect in some cases, although in two of the most difficult instances ($\mathcal{F}$ and $\mathcal{C}^{\mathrm{Even}/8}\setminus\{\mathmakebox[.57em]{\mathtt{t}}\mathmakebox[.57em]{\mathtt{t}}\mathmakebox[.57em]{\mathtt{f}}\mathmakebox[.57em]{\mathtt{\triangleright}}\to\mathmakebox[.57em]{\mathtt{t}}\mathmakebox[.57em]{\mathtt{t}}\mathmakebox[.57em]{\mathtt{\triangleright}}\}$) it makes the difference between finding an interpretation relatively quickly and timing out. It also appears that, at least for the more difficult cases, replacing MiniSat by CaDiCaL can be beneficial. These experiments are not extensive enough to derive broad conclusions; however, they suggest that running multiple instances of a modern SAT solver with negative branching enabled in some and disabled in others can be a reasonably diverse strategy when searching for matrix interpretations.
+**Experiments with solver configurations.** Table 2 shows the difference in runtime for both MiniSat and CaDiCaL due to negative branching and parallelism with a few small-scale experiments. From all the automated proofs in this paper, we selected the steps where the SAT solving phase took longer than 2 seconds, and reran the prover for these specific steps with different configurations of those SAT solvers. When running only a single instance of a solver, we used the nonshuffled formula. In the parallel case, we ran 8 solver instances with one of the instances receiving the nonshuffled formula and the other 7 receiving random shuffles. Running multiple instances of a solver in parallel is a considerable improvement in all cases where the allotted time is enough to find an interpretation. Negative branching has an adverse effect in some cases, although in two of the most difficult instances ($\mathcal{F}$ and $\mathcal{C}^{\mathrm{Even}/8}\setminus\{{\mathtt{t}}{\mathtt{t}}{\mathtt{f}}{\mathtt{\triangleright}}\to{\mathtt{t}}{\mathtt{t}}{\mathtt{\triangleright}}\}$) it makes the difference between finding an interpretation relatively quickly and timing out. It also appears that, at least for the more difficult cases, replacing MiniSat by CaDiCaL can be beneficial. These experiments are not extensive enough to derive broad conclusions; however, they suggest that running multiple instances of a modern SAT solver with negative branching enabled in some and disabled in others can be a reasonably diverse strategy when searching for matrix interpretations.
 
 **Table 2:** Difference in runtime due to negative branching and parallelism. Each row corresponds to a single step of a relative termination proof occurring in the previous sections of this paper. The leftmost columns show the original system being proved as terminating, along with the parameters of the interpretations being searched for ($D$ for dimension, $V$ for the number of different values each coefficient may take) that remove at least a single rule from the system. For each solver, each of the remaining columns shows the median time the experiment takes over 25 repetitions. Each run times out after 120 seconds, and runs that time out are counted as having taken double the allowed time.
 
 $$
 \begin{array}{l l c c c r r r r}
 \hline
-&&&&&\multicolumn{2}{c}{\text{Phase-saving}}&\multicolumn{2}{c}{\text{Negative branching}}\\
-\cline{6-7}\cline{8-9}
+&&&&&\text{Phase-saving}&&\text{Negative branching}&\\
 \text{Problem}&\text{Interp.}&D&V&\text{Solver}&\text{Single}&\text{Parallel}&\text{Single}&\text{Parallel}\\
 \hline
-\mathcal{F}&\text{Arctic}&5&8&\multirow{8}{*}{\rotatebox{90}{\text{MiniSat}}}&\text{240.00s}&\text{240.00s}&\text{85.60s}&\mathbf{5.47s}\\
+\mathcal{F}&\text{Arctic}&5&8&\text{MiniSat}&\text{240.00s}&\text{240.00s}&\text{85.60s}&\mathbf{5.47s}\\
 \mathcal{T}\setminus\{\mathtt{f}\mathtt{\triangleright}\to\mathtt{\triangleright}\}&\text{Arctic}&3&5&&\text{0.62s}&\mathbf{0.09s}&\text{67.69s}&\text{15.74s}\\
 \mathcal{T}\setminus\{\mathtt{f}\mathtt{0}\to\mathtt{0}\mathtt{f}\}&\text{Arctic}&3&4&&\text{3.18s}&\text{0.91s}&\text{2.19s}&\text{0.91s}\\
 \mathcal{T}\setminus\{\mathtt{t}\mathtt{2}\to\mathtt{2}\mathtt{t}\}&\text{Natural}&4&4&&\text{240.00s}&\text{63.71s}&\text{240.00s}&\text{87.85s}\\
@@ -1509,7 +1508,7 @@ $$
 \mathcal{C}^{\mathrm{Even}/8}\setminus\{\mathtt{t}\mathtt{t}\mathtt{f}\mathtt{\triangleright}\to\mathtt{t}\mathtt{t}\mathtt{\triangleright}\}&\text{Natural}&3&11&&\text{240.00s}&\text{240.00s}&\text{240.00s}&\text{240.00s}\\
 \mathcal{T}^{\mathrm{Odd}/8}\setminus\{\mathtt{f}\mathtt{t}\mathtt{t}\mathtt{\triangleright}\to\mathtt{1}\mathtt{f}\mathtt{t}\mathtt{\triangleright}\}&\text{Arctic}&3&12&&\text{2.35s}&\text{0.36s}&\text{117.37s}&\text{0.88s}\\
 \hline
-\mathcal{F}&\text{Arctic}&5&8&\multirow{8}{*}{\rotatebox{90}{\text{CaDiCaL}}}&\text{240.00s}&\text{240.00s}&\text{44.45s}&\text{9.22s}\\
+\mathcal{F}&\text{Arctic}&5&8&\text{CaDiCaL}&\text{240.00s}&\text{240.00s}&\text{44.45s}&\text{9.22s}\\
 \mathcal{T}\setminus\{\mathtt{f}\mathtt{\triangleright}\to\mathtt{\triangleright}\}&\text{Arctic}&3&5&&\text{1.52s}&\text{0.13s}&\text{29.95s}&\text{13.12s}\\
 \mathcal{T}\setminus\{\mathtt{f}\mathtt{0}\to\mathtt{0}\mathtt{f}\}&\text{Arctic}&3&4&&\text{3.75s}&\mathbf{0.83s}&\text{3.27s}&\text{1.71s}\\
 \mathcal{T}\setminus\{\mathtt{t}\mathtt{2}\to\mathtt{2}\mathtt{t}\}&\text{Natural}&4&4&&\text{75.78s}&\text{19.12s}&\text{29.62s}&\mathbf{8.13s}\\
@@ -2212,18 +2211,18 @@ $$
 Convergence of the above function can be studied via the termination of a corresponding rewriting system, although the translation is not as straightforward as the other generalized Collatz functions we have in this paper. Specifically, the mixed base scheme results in a compact rewriting system only when all the mappings $an+b\mapsto cn+d$ applied by the generalized Collatz function at hand satisfy $d<c$. This is not the case for the function $B$ above since it requires us to express $3n\mapsto 5n+6$ and $3n+1\mapsto 5n+9$. These mappings are expressed more easily by the help of unary representations, so we can have the following hybrid rewriting system $\mathcal{B}\mathcal{B}'$ over the alphabet $\{\mathtt{i},\mathtt{v},\mathtt{0},\triangleleft,\triangleright\}$ to simulate the function $B$, where the new symbol $\mathtt{v}$ has the functional view $\mathtt{v}(x)=5x$.
 
 $$
-\begin{array}[t]{rcl}
+\begin{array}{rcl}
 \mathtt{0}\mathtt{\triangleright}&\to&\mathtt{i}\mathtt{v}\mathtt{i}\mathtt{\triangleright}\\
 \mathtt{0}\mathtt{i}\mathtt{\triangleright}&\to&\mathtt{i}\mathtt{v}\mathtt{i}\mathtt{i}\mathtt{i}\mathtt{i}\mathtt{\triangleright}
 \end{array}
 \qquad
-\begin{array}[t]{rcl}
+\begin{array}{rcl}
 \mathtt{0}\mathtt{i}\mathtt{i}\mathtt{i}&\to&\mathtt{i}\mathtt{0}\\
 \mathtt{i}\mathtt{v}&\to&\mathtt{v}\mathtt{i}\mathtt{i}\mathtt{i}\mathtt{i}\mathtt{i}\\
 \mathtt{0}\mathtt{v}&\to&\mathtt{v}\mathtt{0}
 \end{array}
 \qquad
-\begin{array}[t]{rcl}
+\begin{array}{rcl}
 \mathtt{\triangleleft}\mathtt{i}\mathtt{i}&\to&\mathtt{\triangleleft}\mathtt{0}\\
 \mathtt{\triangleleft}\mathtt{v}&\to&\mathtt{\triangleleft}\mathtt{0}\mathtt{i}\mathtt{i}
 \end{array}
@@ -2271,7 +2270,7 @@ $$
 With these symbols, we have the following mixed $\{3,5\}$-ary (ternary–quinary) system $\mathcal{B}\mathcal{B}$ the termination of which is equivalent to the convergence of $B$. The dynamic rules on the left implement the mappings from (11) and the rest are auxiliary rules that push ternary symbols towards the rightmost end of the string while preserving its value. We were unable to prove the termination of this system, so we include it as yet another challenge for automated termination proving.
 
 $$
-\begin{array}[t]{rcl}
+\begin{array}{rcl}
 \mathtt{00}\triangleright&\to&\mathtt{yw}\triangleright\\
 \mathtt{01}\triangleright&\to&\mathtt{zw}\triangleright\\
 \mathtt{020}\triangleright&\to&\mathtt{xxz}\triangleright\\
@@ -2282,7 +2281,7 @@ $$
 \mathtt{12220}\triangleright&\to&\mathtt{yxwwz}\triangleright
 \end{array}
 \qquad
-\begin{array}[t]{rcl}
+\begin{array}{rcl}
 \mathtt{0v}&\to&\mathtt{v0}\\
 \mathtt{0w}&\to&\mathtt{v1}\\
 \mathtt{0x}&\to&\mathtt{v2}\\
@@ -2290,7 +2289,7 @@ $$
 \mathtt{0z}&\to&\mathtt{w1}
 \end{array}
 \qquad
-\begin{array}[t]{rcl}
+\begin{array}{rcl}
 \mathtt{1v}&\to&\mathtt{w2}\\
 \mathtt{1w}&\to&\mathtt{x0}\\
 \mathtt{1x}&\to&\mathtt{x1}\\
@@ -2298,7 +2297,7 @@ $$
 \mathtt{1z}&\to&\mathtt{y0}
 \end{array}
 \qquad
-\begin{array}[t]{rcl}
+\begin{array}{rcl}
 \mathtt{2v}&\to&\mathtt{y1}\\
 \mathtt{2w}&\to&\mathtt{y2}\\
 \mathtt{2x}&\to&\mathtt{z0}\\
@@ -2306,7 +2305,7 @@ $$
 \mathtt{2z}&\to&\mathtt{z2}
 \end{array}
 \qquad
-\begin{array}[t]{rcl}
+\begin{array}{rcl}
 \triangleleft\mathtt{v}&\to&\triangleleft\mathtt{0}\\
 \triangleleft\mathtt{w}&\to&\triangleleft\mathtt{1}\\
 \triangleleft\mathtt{x}&\to&\triangleleft\mathtt{2}\\
@@ -2328,7 +2327,7 @@ $$
 \qquad
 \overleftarrow{\mathcal{X}}=
 \left\{
-\begin{array}{rcl@{\qquad}rcl@{\qquad}rcl}
+\begin{array}{rclrclrcl}
 \mathtt{0f}&\to&\mathtt{f0}&
 \mathtt{1t}&\to&\mathtt{t0}&
 \triangleleft\mathtt{t}&\to&\triangleleft\mathtt{0}\\

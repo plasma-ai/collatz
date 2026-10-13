@@ -1219,7 +1219,7 @@ By Lemma 5.2, at least one of the sets $\mathcal{Z}_0(\boldsymbol{k})$, $\boldsy
 Now, let
 
 $$
-\mathcal{K}:=\{\boldsymbol{k}\in V_{+}^{\perp}:\ \mathcal{Z}_0(\boldsymbol{k})\ \mbox{is piecewise syndetic}\}
+\mathcal{K}:=\{\boldsymbol{k}\in V_{+}^{\perp}:\ \mathcal{Z}_0(\boldsymbol{k})\ \text{is piecewise syndetic}\}
 $$
 
 denote this infinite set.
