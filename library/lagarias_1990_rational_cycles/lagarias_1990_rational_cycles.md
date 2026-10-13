@@ -67,12 +67,12 @@ The set $\mathcal C$ has another interpretation, in terms of the set of all elem
 $$
 T_k(n)=
 \begin{cases}
-(3n+k)/2,&\text{if }n\equiv1\pmod{2},\\
-n/2,&\text{if }n\equiv0\pmod{2},
+(3n+k)/2&\text{if }n\equiv1\pmod{2},\\
+n/2&\text{if }n\equiv0\pmod{2},
 \end{cases}
 $$
 
-with $k\geq1$ and $k\equiv\pm1\pmod{6}$. Each rational cycle of $T$ is associated to an integer cycle of a unique such $T_k$ by clearing denominators; all the rationals in a given rational cycle of $T$ have this denominator $k$ when written in lowest terms. An integer cycle of $T_k$ obtained in this way has all integers relatively prime to $k$; a cycle with this property is called a primitive cycle of $T_k$. Conversely, each primitive cycle of $T_k$ arises from a rational cycle of $T$, so that the elements of $\mathcal C$ are in one-to-one correspondence with the set of elements $\mathcal C$ in all primitive cycles of the set of $3x+k$ functions $T_k$ as $k$ varies over all positive integers with $k\equiv1\pmod{6}$.
+with $k\geq1$ and $k\equiv\pm1\pmod{6}$. Each rational cycle of $T$ is associated to an integer cycle of a unique such $T_k$ by clearing denominators; all the rationals in a given rational cycle of $T$ have this denominator $k$ when written in lowest terms. An integer cycle of $T_k$ obtained in this way has all integers relatively prime to $k$; a cycle with this property is called a primitive cycle of $T_k$. Conversely, each primitive cycle of $T_k$ arises from a rational cycle of $T$, so that the elements of $\mathcal C$ are in one-to-one correspondence with the set of elements $\hat{\mathcal C}$ in all primitive cycles of the set of $3x+k$ functions $T_k$ as $k$ varies over all positive integers with $k\equiv1\pmod{6}$.
 
 The main results of this paper concern how the elements of $\mathcal C$ are distributed among the various $k$. The complexity of this problem arises from the fact that the representation (1.2) for an element in a cycle of period $n$ may not be in lowest terms, and large cancellations of common factors between the numerator and denominator of fractions (1.3) sometimes occur. Let $C_{\mathrm{prim}}(k)$ count the number of primitive cycles of $T_k$ and let $C_{\mathrm{prim}}(k,y)$ count the number of such primitive cycles of period at most $y$. In Section 3 we give heuristic arguments for the two conjectures that for all $k\equiv\pm1\pmod{6}$ one has:
 
@@ -112,7 +112,7 @@ n+1,&M>3^n,\\
 \end{cases}
 $$
 
-where $\varphi=(\log_2 3)^{-1}=0.63093$ (Theorem 4.1). We also prove a stronger estimate valid for $M=2^{\alpha n}$ with $\alpha\leq\alpha_c=0.04766$:
+where $\varphi=(\log_2 3)^{-1}\doteq0.63093$ (Theorem 4.1). We also prove a stronger estimate valid for $M=2^{\alpha n}$ with $\alpha\leq\alpha_c\doteq0.04766$:
 
 $$
 \tag{1.5}
@@ -127,7 +127,7 @@ $$
 
 $$
 f(\beta)=\begin{cases}
-1&\text{if }1\leq\beta\leq\beta_c=1.050005,\\
+1&\text{if }1\leq\beta\leq\beta_c\doteq1.050005,\\
 (1-\varphi)\beta+\varphi&\text{if }\beta>\beta_c,
 \end{cases}
 $$
@@ -154,7 +154,7 @@ I am indebted to Ralph Tamlyn for the computation of Table 3.1.
 **2. Rational $3x+1$ cycles.** The $3x+1$ function $T$ defined by (1.1) makes sense on the ring $Q[(2)]$ of all rationals $p/q$ such that $q$ is odd, where one considers such rationals even or odd, according to the parity of their numerator $p$. Associate to any such rational $x$ its *parity sequence* $b(x)=(b_0(x),b_1(x),\ldots,b_j(x),\ldots)$ where
 
 $$
-b_j(x)=T^{(j)}(x)\;(\mathrm{mod}\ 2),
+b_j(x)\equiv T^{(j)}(x)\;(\mathrm{mod}\ 2),
 $$
 
 and each $b_j(x)=0$ or $1$. Call $b_n(x)$ the $n$-th bit in the parity sequence of $x$.
@@ -173,7 +173,7 @@ $$
 
 $$
 \tag{2.2}
-x=U_{v_{n-1}}(U_{v_{n-2}}(\ldots(U_{v_0}(x))\ldots)).
+x=U_{v_{n-1}}(U_{v_{n-2}}(\ldots(U_{v_0}(x)))\ldots).
 $$
 
 Substituting the definition of the $U_i(x)$ yields
@@ -190,14 +190,14 @@ The main assertion of the theorem is that the solution (2.1) actually is never e
 Now $x(\mathbf{v})\in Q[(2)]$ so $T^{(n)}(x(\mathbf{v}))\in Q[(2)]$, while
 
 $$
-U_{v_{n-1}}(U_{v_{n-2}}(\ldots(U_{v_0}(x(\mathbf{v})))\ldots))\in Q[(2)]
+U_{v_{n-1}}(U_{v_{n-2}}(\ldots(U_{v_0}(x(\mathbf{v})))))\in Q[(2)]
 $$
 
 by (2.2), hence
 
 $$
 T^{(n)}(x(\mathbf{v}))=
-U_{v_{n-1}}(U_{v_{n-2}}(\ldots(U_0(x(\mathbf{v})))\ldots))
+U_{v_{n-1}}(U_{v_{n-2}}(\ldots(U_0(x(\mathbf{v}))))\ldots)
 =x(\mathbf{v}),
 $$
 
@@ -326,7 +326,7 @@ Note that $T_{-k}$ and $T_k$ are essentially the same function because $T_k(n)=T
 
 The map $T_k$ sends $\mathbb{Z}$ to $\mathbb{Z}$; more generally define for $d\mid k$ the set $\mathbb{Z}(d,k)=\{n:(n,k)=d\}$ and observe that $T_k$ maps $\mathbb{Z}(d,k)$ into $\mathbb{Z}(d,k)$. The action of $T_k$ on $\mathbb{Z}(d,k)$ is the same as the action of $T_{k/d}$ on $\mathbb{Z}(1,k/d)$ up to a multiplicative scale factor. For this reason we study the action of $T_k$ on the domain $\mathbb{Z}(1,k)$, which we call the set of *primitive integers* (mod $k$). A cycle of $T_k$ on $\mathbb{Z}(1,k)$ is called a *primitive cycle* (mod $k$). (Minimal invariant sets of residue classes (mod $N$) for a class of functions generalizing $T_k$ are studied by Matthews and Watts [11] and Buttsworth and Matthews [5].)
 
-The discussion so far describes a bijection between the set $\mathcal{C}$ of elements of $\mathbb{Q}[(2)]$ in some cycle of the $3x+1$ function $T_1$ and the set $\mathcal{C}$ of all members of primitive cycles of some $T_k$ with $k>0$ and $k\equiv\pm1\pmod{6}$. In the remainder of this section we shall therefore suppose that $k>0$ and $k\equiv\pm1\pmod{6}$.
+The discussion so far describes a bijection between the set $\mathcal{C}$ of elements of $\mathbb{Q}[(2)]$ in some cycle of the $3x+1$ function $T_1$ and the set $\hat{\mathcal{C}}$ of all members of primitive cycles of some $T_k$ with $k>0$ and $k\equiv\pm1\pmod{6}$. In the remainder of this section we shall therefore suppose that $k>0$ and $k\equiv\pm1\pmod{6}$.
 
 **3.1.** *Two conjectures about primitive cycles.* Let $C_{\rm prim}(k)$ count the number of primitive cycles of $T_k$, and let $C_{\rm prim}(k,y)$ be the somewhat more tractable function that counts the number of primitive cycles of $T_k$ of period $\leq y$. One expects that the behavior of iterates of $T_k$ on $\mathbb{Z}(1,k)$ will be qualitatively similar to that of the $3x+1$ function $T_1$ on $\mathbb{Z}$. A heuristic argument similar to that in [10], Sec. 2.1, suggests that (averaged over a long series of iterates) $T_k(n)$ is about $(\frac{3}{4})^{1/2} n$. One then expects that no trajectory can diverge to infinity, hence every trajectory becomes eventually periodic. This leads to the following conjecture.
 
@@ -450,7 +450,7 @@ for infinitely many $k$.
 
 $$
 \tag{3.5}
-C_{\mathrm{prim}}^+(k,2n)\geq \frac{1}{n}\binom{2n}{n}d(B_n)^{-1}\geq 2^{2n-c_0/\log\log n}
+C_{\mathrm{prim}}^+(k,2n)\geq \frac{1}{n}\binom{2n}{n}d(B_n)^{-1}\geq 2^{2n-c_0/\log\log n}.
 $$
 
 Let $k_n$ denote the smallest $k$ such that (3.5) holds. We claim that, for any fixed $\varepsilon>0$, $k_n\geq 2^{(1-\varepsilon)2n}$ for all $n\geq n_0(\varepsilon)$. Assuming that this claim is proved, the bound (3.4) holds with $1+\varepsilon'=(1-\varepsilon)^{-1}$ for all $k_n$ with $n\geq n_0(\varepsilon')$ since $2n<(1+\varepsilon')\log k_n$. Also since $2^{2n}\geq k_n\geq 2^{(1-\varepsilon)2n}$ there are infinitely many different $k_n$ for which (3.4) holds.
@@ -458,7 +458,7 @@ Let $k_n$ denote the smallest $k$ such that (3.5) holds. We claim that, for any 
 It remains to prove the claim. To do this, we use an estimate to be proved later (Theorem 4.1), which shows that the number of $v\in\{0,1\}^n$ with $M\mid N(v)$ is at most $2n^2 2^n/M^\varphi$, where $\varphi=(\log_2 3)^{-1}$. Now suppose $K\leq 2^{(1-\varepsilon)2n}$, so that for any $B=2^{2n}-3^l$ with $K\mid B$ one has $M=B/K\geq n^{-c_1}2^{2\varepsilon n}$ using (3.3). Consequently, the number of $v\in\{0,1\}^n$ having $M\mid N(v)$ is at most $2n^{2+c_1}2^{(1-\varphi\varepsilon)2n}$. Now there are $n+1$ choices of $l$, hence at most $n+1$ choices of $M$, so that
 
 $$
-C_{\mathrm{prim}}^+(K,2n)\leq 2n^{3+c_1}2^{(1-\varphi\varepsilon)2n}
+C_{\mathrm{prim}}^+(K,2n)\leq 2n^{3+c_1}2^{(1-\varphi\varepsilon)2n}.
 $$
 
 This contradicts (3.5) for all large enough $n$, so $k_n\nmid K$ and thus $k_n>2^{(1-\varepsilon)2n}$, proving the claim. $\blacksquare$
@@ -551,7 +551,7 @@ Now one obtains a $\mathbf v$ with $k=\delta(\mathbf v)=1$ if and only if $N(\ma
 *Case 1:* $1\leq l\leq \frac{3}{5}n$. In this case $D_{n,l}\geq 2^n-3^{3n/5}\geq 2^{n-1}$ while
 
 $$
-|\Sigma_{n,l}|\leq\binom{n}{\left[\frac{3}{5}n\right]}\leq\frac{1}{\sqrt n}2^n.
+|\Sigma_{n,l}|\leq\binom{n}{\left[\frac{1}{2}n\right]}\leq\frac{1}{\sqrt n}2^n.
 $$
 
 Hence
@@ -581,12 +581,12 @@ $$
 
 converges extremely rapidly. It is this fact that suggests $C_{\mathrm{prim}}(1)<\infty$. Similar heuristic arguments suggest that $C_{\mathrm{prim}}(k)<\infty$ for all $k$.
 
-How convincing is this heuristic argument? In its precise details, not very. The heuristic hypothesis is certainly false because the denominators $\delta(\mathbf v)$ of elements in a cycle are correlated. However, the extreme rapidity of convergence of (3.10) suggests that $C_{\mathrm{prim}}(1)<\infty$ would follow from a much weaker heuristic hypothesis concerning the distribution of $\{N(\mathbf v):\mathbf v\in\Sigma_{n,l}\}$ (mod $D_{n,l}$). The next section gives general results on the distribution of $\{N(\mathbf v):\mathbf v\in\{0,1\}^n\}$ (mod $M$) for arbitrary moduli $M$, which show that the distribution is nearly uniform for $M<2^{0.047n}$, and cannot be too non-uniform for all $M$.
+How convincing is this heuristic argument? In its precise details, not very. The heuristic hypothesis is certainly false because the denominators $\delta(\mathbf v)$ of elements in a cycle are correlated. However, the extreme rapidity of convergence of (3.10) suggests that $C_{\mathrm{prim}}(1)<\infty$ would follow from a much weaker heuristic hypothesis concerning the distribution of $\{N(\mathbf v):\mathbf v\in\Sigma_{n,l}\}$ (mod $D_{n,l}$). The next section gives general results on the distribution of $\{N(\mathbf v):\mathbf v\in\{0,1\}^n\}$ (mod $M$) for artibrary moduli $M$, which show that the distribution is nearly uniform for $M<2^{0.047n}$, and cannot be too non-uniform for all $M$.
 
 **4. Upper bounds for the number of primitive $3x+k$ cycles.** We obtain upper bounds for the sums
 
 $$
-\Phi(x,y)=\sum_{\substack{1\leq k\leq x\\ k\equiv\pm1\pmod{6}}}C_{\mathrm{prim}}(k,y)
+\Phi(x,y)=\sum_{\substack{1\leq k\leq x\\ k\equiv\pm1\pmod{6}}}C_{\mathrm{prim}}(k,y),
 \tag{4.1}
 $$
 
@@ -630,11 +630,11 @@ $$
 F(n,M)\leq
 \begin{cases}
 n+1,&\alpha>\log_2 3,\qquad (4.3a)\\
-2n2^{(1-\varphi\alpha)n},&0<\alpha\leq\log_2 3.\qquad (4.3b)
+2n2^{(1-\varphi\alpha)n},&0<\alpha\leq\log_2 3,\qquad (4.3b)
 \end{cases}
 $$
 
-where $\varphi=(\log_2 3)^{-1}=0.63093$.
+where $\varphi=(\log_2 3)^{-1}\doteq0.63093$.
 
 *Proof.* We first consider the easy case where $\alpha>\log_2 3$, i.e. $M>3^n$. The maximum element of $\Sigma_n$ is
 
@@ -643,9 +643,9 @@ $$
 \tag{4.4}
 $$
 
-so any two elements of $\Sigma_n$ in a congruence class (mod $M$) necessarily are equal. Now for any $M\in[0,3^n-1]$ there can be at most one element of value $M$ in $\Sigma_{n,l}$ for $0\leq l\leq n$ by Corollary 2.1a, hence the value $M$ is taken at most $n+1$ times.
+so any two elements of $\Sigma_n$ in a congruence class (mod $M$) necessarily are equal. Now for any $M\in[0,3^n-1]$ there can be at most one element of value $M$ in $\Sigma_{n,l}$ for $0\leq M\leq n$ by Corollary 2.1a, hence the value $M$ is taken at most $n+1$ times.
 
-Now consider the more interesting case $0<\alpha\leq\log_2 3$. Given $\mathbf v\in\{0,1\}^n$ write $\mathbf v=\mathbf w\bar{\mathbf w}$ where $\mathbf w$ is of length $m$ and $\bar{\mathbf w}$ is of length $n-m$. Set $\langle\mathbf w,\mathbf w\rangle=\sum_{i=1}^m w_i^2=\sum_{i=1}^m w_i$, and let $|\mathbf w|$ denote the length $m$ of $\mathbf w$.
+Now consider the more interesting case $0<\alpha\leq\log_2 3$. Given $\mathbf v\in\{0,1\}^n$ write $\mathbf v=\mathbf w\bar{\mathbf w}$ where $\mathbf w$ is of length $m$ and $\bar{\mathbf w}$ is of length $n-m$. Set $\langle\mathbf w,\mathbf w\rangle=\sum_{i=1}^m w_i^2=\sum_{i=1}^m w_i$ and let $|\mathbf w|$ denote the length $m$ of $\mathbf w$.
 
 Then
 
@@ -658,7 +658,7 @@ N(\mathbf v)&=\left(\sum_{j=0}^{m-1}v_j2^j3^{v_{j+1}+\cdots+v_{m-1}}\right)3^{\l
 \end{aligned}
 $$
 
-Consider the set of $2^m$ vectors $\mathbf v\in\{0,1\}^n$ having a fixed vector $\bar{\mathbf w}$, and choose $m=[\varphi\alpha n]$. We claim that for any fixed residue class $r$ (mod $M$) at most $m$ choices of $\mathbf w\in\Sigma_m$ will yield $\mathbf v=\mathbf w\bar{\mathbf w}$ with $N(\mathbf v)\equiv r\;(\mathrm{mod}\ M)$. To prove the claim, we prove that there is at most one choice of $\mathbf w$ having $\langle\mathbf w,\mathbf w\rangle=l$ with $0\leq l\leq m$ and $N(\mathbf w\bar{\mathbf w})=r$. Suppose not. If there were two different choices $\mathbf w^{(1)}$ and $\mathbf w^{(2)}$, giving the residue class $r$ (mod $M$), then (4.5) would give
+Consider the set of $2^m$ vectors $\mathbf v\in\{0,1\}^n$ having a fixed vector $\bar{\mathbf w}$, and choose $m=\lfloor\varphi\alpha n\rfloor$. We claim that for any fixed residue class $r$ (mod $M$) at most $m$ choices of $\mathbf w\in\Sigma_m$ will yield $\mathbf v=\mathbf w\bar{\mathbf w}$ with $N(\mathbf v)\equiv r\;(\mathrm{mod}\ M)$. To prove the claim, we prove that there is at most one choice of $\mathbf w$ having $\langle\mathbf w,\mathbf w\rangle=l$ with $0\leq l\leq m$ and $N(\mathbf w\bar{\mathbf w})=r$. Suppose not. If there were two different choices $\mathbf w^{(1)}$ and $\mathbf w^{(2)}$, giving the residue class $r$ (mod $M$), then (4.5) would give
 
 $$
 3^{\langle\bar{\mathbf w},\bar{\mathbf w}\rangle}\bigl(N(\mathbf w^{(1)})-N(\mathbf w^{(2)})\bigr)\equiv0\;(\mathrm{mod}\ M).
@@ -671,7 +671,7 @@ $$
 N(\mathbf w^{(1)})-N(\mathbf w^{(2)})\equiv0\;(\mathrm{mod}\ M).
 $$
 
-However, the choice of $m=[\varphi\alpha n]$ guarantees that $0\leq N(\mathbf w^{(i)})<3^m\leq M$, so (4.6) forces $N(\mathbf w^{(1)})=N(\mathbf w^{(2)})$. Now since $\langle\mathbf w^{(1)},\mathbf w^{(1)}\rangle=\langle\mathbf w^{(2)},\mathbf w^{(2)}\rangle=l$, by Corollary 2.1a one has $\mathbf w^{(1)}=\mathbf w^{(2)}$, a contradiction proving the claim. The claim shows that
+However, the choice of $m=\lfloor\varphi\alpha n\rfloor$ guarantees that $0\leq N(\mathbf w^{(i)})<3^m\leq M$, so (4.6) forces $N(\mathbf w^{(1)})=N(\mathbf w^{(2)})$. Now since $\langle\mathbf w^{(1)},\mathbf w^{(1)}\rangle=\langle\mathbf w^{(2)},\mathbf w^{(2)}\rangle=l$, by Corollary 2.1a one has $\mathbf w^{(1)}=\mathbf w^{(2)}$, a contradiction proving the claim. The claim shows that
 
 $$
 F(n,M)\leq m2^{n-m}\leq2n2^{(1-\varphi\alpha)n}.\quad\blacksquare
@@ -679,7 +679,7 @@ $$
 
 We are able to give a much sharper estimate for $F(n,M)$ valid for “small” $M$.
 
-**THEOREM 4.2.** Let $M$ be given satisfying $(M,6)=1$. If $M=2^{\alpha n}$, with
+**THEOREM 4.2.** Let $M$ be given satisfying $(M,6)=1$. If $M=2^{n\alpha}$, with
 
 $$
 \alpha\leq\alpha_c=\frac{1-H(\varphi)}{2-H(\varphi)}\doteq0.04766,
@@ -694,24 +694,24 @@ $$
 
 Here $H(x)=-x\log_2x-(1-x)\log_2(1-x)$ and $\varphi=(\log_2 3)^{-1}$.
 
-Proof. We start with the decomposition $\mathbf v\in\{0,1\}^n$ as $\mathbf v=\mathbf w\bar{\mathbf w}\widetilde{\mathbf w}$, where $\bar{\mathbf w}$ is an arbitrarily placed “window” of $m$ bits, which gives
+Proof. We start with the decomposition $\mathbf v\in\{0,1\}^n$ as $\mathbf v=\mathbf w\bar{\mathbf w}\bar{\bar{\mathbf w}}$, where $\bar{\mathbf w}$ is an arbitrarily placed “window” of $m$ bits, which gives
 
 $$
 \tag{4.8}
 \begin{aligned}
-N(\mathbf v)={}&3^{\langle\bar{\mathbf w},\bar{\mathbf w}\rangle+\langle\widetilde{\mathbf w},\widetilde{\mathbf w}\rangle}N(\mathbf w)\\
-&+2^{|\mathbf w|}3^{\langle\widetilde{\mathbf w},\widetilde{\mathbf w}\rangle}N(\bar{\mathbf w})
-+2^{|\mathbf w|+|\bar{\mathbf w}|}N(\widetilde{\mathbf w}).
+N(\mathbf v)={}&3^{\langle\bar{\mathbf w},\bar{\mathbf w}\rangle+\langle\bar{\bar{\mathbf w}},\bar{\bar{\mathbf w}}\rangle}N(\mathbf w)\\
+&+2^{|\mathbf w|}3^{\langle\bar{\bar{\mathbf w}},\bar{\bar{\mathbf w}}\rangle}N(\bar{\mathbf w})
++2^{|\mathbf w|+|\bar{\mathbf w}|}N(\bar{\bar{\mathbf w}}).
 \end{aligned}
 $$
 
-We will choose $m=[\alpha n-2\log_2 n-1]$, so that $M=2^{\alpha n}>2n^2 2^m$. Now we divide the vectors $\bar{\mathbf w}\in\{0,1\}^m$ into two sets, the *normal set* are those with $N(\bar{\mathbf w})\leq M$ and the *oversize set* are those with $N(\bar{\mathbf w})>M$. We claim that for any residue class $r$ (mod $M$) and any fixed choice of vectors $\mathbf w,\widetilde{\mathbf w}$ there are at most $m$ vectors $\bar{\mathbf w}$ in the normal set such that $\mathbf v=\mathbf w\bar{\mathbf w}\widetilde{\mathbf w}$. This claim is proved the same way as in Theorem 4.1. Hence for a fixed window location, say with $|\mathbf w|=l$ and $0\leq l\leq n-m$, at most $(n-m+1)2^{n-m}$ vectors $\mathbf v=\mathbf w\bar{\mathbf w}\widetilde{\mathbf w}$ with $\bar{\mathbf w}$ normal have $N(\mathbf v)\equiv r\;(\mathrm{mod}\ M)$. Now we let the window location vary, by varying $l$, and conclude that at most $(n-m)(m)2^{n-m}$ vectors $\mathbf v$ occur such that
+We will choose $m=\lfloor\alpha n-2\log_2 n-1\rfloor$, so that $M=2^{\alpha n}>2n^2 2^m$. Now we divide the vectors $\bar{\mathbf w}\in\{0,1\}^m$ into two sets, the *normal set* are those with $N(\bar{\mathbf w})\leq M$ and the *oversize set* are those with $N(\bar{\mathbf w})>M$. We claim that for any residue class $r$ (mod $M$) and any fixed choice of vectors $\mathbf w,\bar{\bar{\mathbf w}}$ there are at most $m$ vectors $\bar{\mathbf w}$ in the normal set such that $\mathbf v=\mathbf w\bar{\mathbf w}\bar{\bar{\mathbf w}}$. This claim is proved the same way as in Theorem 4.1. Hence for a fixed window location, say with $|\mathbf w|=l$ and $0\leq l\leq n-m$, at most $(n-m+1)2^{n-m}$ vectors $\mathbf v=\mathbf w\bar{\mathbf w}\bar{\bar{\mathbf w}}$ with $\bar{\mathbf w}$ normal have $N(\mathbf v)\equiv r\;(\mathrm{mod}\ M)$. Now we let the window location vary, by varying $l$, and conclude that at most $(n-m)(m)2^{n-m}$ vectors $\mathbf v$ occur such that
 
 (i) $N(\mathbf v)\equiv r\;(\mathrm{mod}\ M)$,
 
 (ii) $\mathbf v$ contains some window vector $\mathbf w$ of length $m$ that is normal.
 
-It remains to count the number $E$ of exceptional vectors $\mathbf v$ such that $N(\mathbf v)\equiv r\;(\mathrm{mod}\ M)$ and all window vectors $\bar{\mathbf w}$ of size $m$ inside $\mathbf v$ are oversize. We bound these by the size $|\Omega|$ of the set $\Omega$ consisting of those vectors $\mathbf v$ in $\{0,1\}^n$ all of whose window vectors $\bar{\mathbf w}$ of length $m$ are oversize. Suppose $\mathbf v\in\Omega$. Let $\{\bar{\mathbf w}^{(l)}:0\leq l\leq n-m-1\}$ denote the $n-m$ possible window vectors of $\mathbf v$ of length $m$. If $B(j)=v_{j+1}+\cdots+v_{n-1}$ then (4.8) gives
+It remains to count the number $E$ of exceptional vectors $\mathbf v$ such that $N(\mathbf v)\equiv r\;(\mathrm{mod}\ M)$ and all window vectors $\mathbf w$ of size $m$ inside $\mathbf v$ are oversize. We bound these by the size $|\Omega|$ of the set $\Omega$ consisting of those vectors $\mathbf v$ in $\{0,1\}^n$ all of whose window vectors $\mathbf w$ of length $m$ are oversize. Suppose $\mathbf v\in\Omega$. Let $\{\bar{\mathbf w}^{(l)}:0\leq l\leq n-m-1\}$ denote the $n-m$ possible window vectors of $\mathbf v$ of length $m$. If $B(j)=v_{j+1}+\cdots+v_{n-1}$ then (4.8) gives
 
 $$
 \tag{4.9}
@@ -773,10 +773,10 @@ $$
 whenever $(1-\alpha)n\geq\alpha n+H(\varphi)(1-\alpha)n$, and this condition simplifies to
 
 $$
-\alpha\leq\alpha_c\equiv\frac{1-H(\varphi)}{2-H(\varphi)}\doteq0.0476598.\quad\blacksquare
+\alpha\leq\alpha_c\equiv\frac{1-H(\varphi)}{2-H(\varphi)}\cong0.0476598.\quad\blacksquare
 $$
 
-The upper bounds for $n^{-1}\log F(n,2^{\alpha n})$ obtained in Theorems 4.1 and 4.2 are graphed in Fig. 4.1 by the heavy line. The flat segment between $\alpha_c$ and 1 is proved by a modification of the proof of Theorem 4.2 that we omit: one chooses $m=[\alpha_c n-2\log_2 n-1]$ for $\alpha_c\leq\alpha\leq(\log_2 3)\alpha_c$. The dotted line in Fig. 4.1 indicates the upper bound for $n^{-1}\log F(n,2^{\alpha n})$ asserted by the Equidistribution Conjecture.
+The upper bounds for $n^{-1}\log F(n,2^{\alpha n})$ obtained in Theorems 4.1 and 4.2 are graphed in Fig. 4.1 by the heavy line. The flat segment between $\alpha_c$ and 1 is proved by a modification of the proof of Theorem 4.2 that we omit: one chooses $m=\lfloor\alpha_c n-2\log_2 n-1\rfloor$ for $\alpha_c\leq\alpha\leq(\log_2 3)\alpha_c$. The dotted line in Fig. 4.1 indicates the upper bound for $n^{-1}\log F(n,2^{\alpha n})$ asserted by the Equidistribution Conjecture.
 
 Fig. 4.1. Upper bounds for $n^{-1}\log_2 F(n,2^{\alpha n})$ (dotted line indicates Equidistribution Conjecture)
 
@@ -837,7 +837,7 @@ $$
 
 with $\varphi=(\log_2 3)^{-1}\doteq0.63093$, and $c_0$ is an absolute constant.
 
-**Proof.** Let $n=\log x$, and consider all 0-1 vectors $v$ of length $[\beta n]$. For simplicity in what follows we treat $\beta n$ as an integer; the proof works with $[\beta n]$ replacing $\beta n$ throughout. How many of these $v$ can produce an $x(v)$ which in lowest terms has a denominator $\delta(v)<x$? To begin with, the unreduced denominator
+**Proof.** Let $n=\log x$, and consider all 0-1 vectors $v$ of length $\lfloor\beta n\rfloor$. For simplicity in what follows we treat $\beta n$ as an integer; the proof works with $\lfloor\beta n\rfloor$ replacing $\beta n$ throughout. How many of these $v$ can produce an $x(v)$ which in lowest terms has a denominator $\delta(v)<x$? To begin with, the unreduced denominator
 
 $$
 D(v)=2^{\beta n}-3^l
@@ -949,4 +949,5 @@ AT&T BELL LABORATORIES
 Murray Hill, New Jersey 07974-2070, USA
 
 *Received on 22.11.1988*  
-*and in revised form on 20.4.1989*
+*and in revised form on 20.4.1989*  
+(1885)

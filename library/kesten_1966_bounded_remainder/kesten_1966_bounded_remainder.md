@@ -1,4 +1,4 @@
-On a conjecture of Erdős and Szüsz related  
+On a conjecture of Erdös and Szüsz related  
 to uniform distribution mod 1
 
 by
@@ -21,7 +21,7 @@ $$
 b-a=\{j\xi\}\qquad\text{for some integer }j.
 $$
 
-It was known for a long time (cf. [6], [10]) that (1.2) is a sufficient condition for the boundedness of $R$ and the result that (1.2) is also necessary confirms a recent conjecture of Erdős and Szüsz [2].
+It was known for a long time (cf. [6], [10]) that (1.2) is a sufficient condition for the boundedness of $R$ and the result that (1.2) is also necessary confirms a recent conjecture of Erdös and Szüsz [2].
 
 Throughout this paper we shall make heavy use of continued fraction expansions in the following notations:
 
@@ -52,7 +52,7 @@ We introduce also
 $$
 \begin{aligned}
 (1.5)\quad a'_{n+1}=a'_{n+1}(\xi)&=a_{n+1}+[a_{n+2},a_{n+3},\ldots]\\
-&=a_{n+1}+\frac{1}{a_{n+2}+\frac{1}{a_{n+3}+\cdots}}
+&=a_{n+1}+\frac{1}{a_{n+2}+\frac{1}{a_{n+3}\ldots}}
 =a_{n+1}+\frac{1}{a'_{n+2}}
 \end{aligned}
 $$
@@ -61,7 +61,7 @@ and
 
 $$
 (1.6)\quad q'_{n+1}=q'_{n+1}(\xi)=a'_{n+1}q_n+q_{n-1}
-=q_{n+1}+\frac{q_n}{a'_{n+2}}=\frac{q'_{n+2}}{a'_{n+2}}.
+=q_{n+1}+\frac{q_n}{a'_{n+2}}=\frac{q_{n+2}}{a'_{n+2}}.
 $$
 
 As in Ostrowski [9], one can expand $N$ as
@@ -147,23 +147,23 @@ $$
 \lim_{N\to\infty}|\{\xi:NL_N(\xi)\leq x\}|=
 \begin{cases}
 0 & \text{if }x<1,\\
-\frac{12}{\pi^2}\displaystyle\int_{x-1}^{1}\frac{xt-1}{t}\log\frac{x(2t-1)}{xt-1}\,dt+\frac{12}{\pi^2}\displaystyle\int_{x-1}^{1}\frac{\log xt}{t}\,dt & \text{if }1\leq x\leq2,\\
+\frac{12}{\pi^2}\displaystyle\int_{x^{-1}}^{1}\frac{xt-1}{t}\log\frac{x(2t-1)}{xt-1}\,dt+\frac{12}{\pi^2}\displaystyle\int_{x^{-1}}^{1}\frac{\log xt}{t}\,dt & \text{if }1\leq x\leq2,\\
 =\frac{12}{\pi^2}\displaystyle\int_{1-x^{-1}}^{1}\frac{xt-1}{t}\log\frac{x(2t-1)}{xt-1}\,dt+\frac{12}{\pi^2}\displaystyle\int_{1/2}^{1-x^{-1}}\frac{1}{t}\log\frac{t}{1-t}\,dt+\\
 \qquad+\frac{12}{\pi^2}\displaystyle\int_{1-x^{-1}}^{1}\frac{\log xt}{t}\,dt & \text{if }2<x.
 \end{cases}
 $$
 
-Theorem 3 is proved by the methods of Friedman and Niven [4] and Erdős, Szüsz and Turán [3] who also used Farey series. The author has used those techniques elsewhere [7] to derive the limiting distribution$^{(4)}$
+Theorem 3 is proved by the methods of Friedman and Niven [4] and Erdös, Szüsz and Turán [3] who also used Farey series. The author has used those techniques elsewhere [7] to derive the limiting distribution$^{(4)}$
 
 $$
-\lim_{N\to\infty}|\{\xi:0\leq\xi\leq1,\ N\min_{1\leq k\leq N}\|k\xi-\alpha\|\leq x\}|.
+\lim_{N\to\infty}|\{\xi:0\leq\xi\leq1,\ N\min_{1\leq k\leq N}\|k\xi-\alpha\|\leq x\}.
 $$
 
 in case $\alpha=0$. It seems that the techniques of the present paper are strong enough to treat the case of general $\alpha$ but the computations become too complicated to be carried out.
 
 **2. The successive values of $\{k\xi\}$.** A large part of the information in this section can be found in, or derived from, V. Sós [11] and [12]. It is more convenient though, to give direct derivations here, which are adapted to the needs in section 4. Throughout this section $N$ and $\xi$ will be fixed, $\xi$ irrational. $N$ will be expanded as in (1.7) and $m$ will stand for $m(N,\xi)$. As before the points 0 and 1 will be identified. $q_{-1}$ is defined as zero.
 
-**THEOREM 1.** Each interval $\left(\frac{r}{q_m},\frac{r+1}{q_m}\right)$, $r=0,1,\ldots,q_m-1$ contains exactly one point $\{k\xi\}$ with $1\leq k\leq q_m$. Denote the point in $\left(\frac{r}{q_m},\frac{r+1}{q_m}\right)$ by $P_r$ and the interval $[P_r,P_{r+1})$ by $J_r$ in case $m$ is even. If $m$ is odd, let $P_r$ be the point in $\left(\frac{q_m^{r-1}}{q_m},\frac{q_m^r}{q_m}\right)$ and $J_r$ the interval $(P_{r+1},P_r]$. Then
+**THEOREM 1.** Each interval $\left(\frac{r}{q_m},\frac{r+1}{q_m}\right)$, $r=0,1,\ldots,q_m-1$ contains exactly one point $\{k\xi\}$ with $1\leq k\leq q_m$. Denote the point in $\left(\frac{r}{q_m},\frac{r+1}{q_m}\right)$ by $P_r$ and the interval $[P_r,P_{r+1})$ by $J_r$ in case $m$ is even. If $m$ is odd, let $P_r$ be the point in $\left(\frac{q_m^{-r-1}}{q_m},\frac{q_m^{-r}}{q_m}\right)$ and $J_r$ the interval $(P_{r+1},P_r]$. Then
 
 ---
 
@@ -288,7 +288,7 @@ $$
 \end{cases}
 $$
 
-As stated in the theorem there are therefore $q_m-q_{m-1}$ “short” intervals and $q_{m-1}$ “long” intervals, the latter occurring if $P_r=\{\lambda_r\xi\}$ with $1\leq\lambda_r\leq q_{m-1}$. The remaining statements concerning the subdivision of $J_r$ are immediate now since, by (2.2) and (2.5),
+As stated in the theorem there are therefore $q_m-q_{m-1}$ “short” intervals and $q_{m-1}$ “long” intervals, the latter occuring if $P_r=\{\lambda_r\xi\}$ with $1\leq\lambda_r\leq q_{m-1}$. The remaining statements concerning the subdivision of $J_r$ are immediate now since, by (2.2) and (2.5),
 
 $$
 \text{(2.10)}\quad
@@ -303,7 +303,7 @@ COROLLARY 1. Among the $N$ intervals into which $[0,1]$ is divided by the points
 $$
 \sum_{i=0}^{m-1}c_iq_i+(c_m-1)q_m=N-q_m
 \quad\text{intervals of length}\quad
-\frac{1}{q_{m+1}}=\frac{a'_{m+2}}{q'_{m+2}}.
+\frac{1}{q'_{m+1}}=\frac{a'_{m+2}}{q'_{m+2}}.
 $$
 
 If $\sum_{i=0}^{m-1}c_iq_i\geq q_{m-1}$, then there are in addition
@@ -423,7 +423,7 @@ $$
 
 When we combine this with corollary 2 we obtain theorem 2 of the introduction.
 
-We proceed with the proof of theorem 2. For $N=1$, the theorem is trivial and we may assume $N\geq2$. For irrational $\xi$, $\min\{k\xi\}$ and $\max\{k\xi\}$ occur for unique values of $k$. Comparison of (2.11)-(2.14) with (2.17) shows that either
+We proceed with the proof of theorem 2. For $N=1$, the theorem is trivial and we may assume $N\geq2$. For irrational $\xi$, $\min_{1\leq k\leq N}\{k\xi\}$ and $\max_{1\leq k\leq N}\{k\xi\}$ occur for unique values of $k$. Comparison of (2.11)-(2.14) with (2.17) shows that either
 
 $$
 \text{(i)}\quad m\text{ is even, }\ q_m=k_1\text{ and }q_{m-1}+\left[\frac{N-q_{m-1}}{q_m}\right]q_m=k_2
@@ -564,10 +564,10 @@ implies
 
 $$
 \tag{4.2}
-|R(M,\xi,a,b)|\leq O(k)
+|R(M,\xi,a,b)|\leq C(k)
 $$
 
-for some constant $C$ and all $M\geq 0$ was proved by Hecke [6] and Ostrowski [10]. (The precise value of $C(k)$ is not important here. Ostrowski gives $C(k)=|k|$ but this can be improved for most $\xi$'s.) We therefore only have to prove that (4.1) is a necessary condition for (4.2). Except for a slight modification this was conjectured by Erdős and Szüsz ([2], p. 61). For $\xi$ rational it is not difficult to see that boundedness of $R(M,\xi,a,b)$ implies that $b=\{k\xi\}$ for some $\xi$. In the sequel $\xi$ will therefore be assumed to be a fixed irrational number. By a result of Bohl ([1], p. 226) the boundedness in $M$ of $R(M,\xi,a,b)$ for a given $\xi$ depends only on $b-a$ and not on $a$ and $b$ separately. It therefore suffices to take $a=0$ and $0<b<1$ and for shortness we write $R(M,b)$ for $R(M,\xi,0,b)$.
+for some constant $C$ and all $M\geq 0$ was proved by Hecke [6] and Ostrowski [10]. (The precise value of $C(k)$ is not important here. Ostrowski gives $C(k)=|k|$ but this can be improved for most $\xi$'s.) We therefore only have to prove that (4.1) is a necessary condition for (4.2). Except for a slight modification this was conjectured by Erdös and Szüsz ([2], p. 61). For $\xi$ rational it is not difficult to see that boundedness of $R(M,\xi,a,b)$ implies that $b=\{k\xi\}$ for some $\xi$. In the sequel $\xi$ will therefore be assumed to be a fixed irrational number. By a result of Bohl ([1], p. 226) the boundedness in $M$ of $R(M,\xi,a,b)$ for a given $\xi$ depends only on $b-a$ and not on $a$ and $b$ separately. It therefore suffices to take $a=0$ and $0<b<1$ and for shortness we write $R(M,b)$ for $R(M,\xi,0,b)$.
 
 We want to approximate $b$ by points of the form $\{k\xi\}$, in particular we shall want a good approximation of this form with $k\leq q_n=q_n(\xi)$ for each $n$. For this purpose we apply theorem 1 with $N=q_n$. In this case $m(N,\xi)=n$ and theorem 1 states that exactly one point $\{k\xi\}$ with $k\leq q_n$ belongs to $(rq_n^{-1},(r+1)q_n^{-1})$. This point was denoted by $P_r$ if $n$ is even and by $P_{q_n-r-1}$ if $n$ is odd. In agreement with (2.5) $\lambda_r$ denotes the unique positive integer not exceeding $q_n$ for which
 
@@ -587,7 +587,7 @@ b\in J_{r_n}^{(n)}
 \end{cases}
 $$
 
-To avoid cumbersome notation we shall use the following abbreviations:
+To avoid cumbersone notation we shall use the following abbreviations:
 
 $$
 \tag{4.5}
@@ -648,11 +648,11 @@ $$(4.12c)\quad J_{q_n-1}^{(n)}\cap[0,b)=[0,P_0)=\left[0,\frac{1}{q'_{n+1}}\right
 
 Among the $d_nq_n$ multiples $\{k\xi\}$, $q_n+1\le k\le(d_n+1)q_n$, there are by theorem 1 exactly $d_n$ in each interval $J_i^{(n)}$. Therefore for each $0\le i<r_n$ exactly the $(d_n+1)$ points $\{k\xi\}$ with $1\le k\le(d_n+1)q_n=M_n$ which belong to $J_i^{(n)}$ also belong to $[0,b)$, namely the points
 
-$$-P_i^{(n)}+\{d q_n\xi\}=P_i^{(n)}+\frac{d}{q'_{n+1}},\quad 0\le d\le d_n.$$
+$$P_i^{(n)}+\{d q_n\xi\}=P_i^{(n)}+\frac{d}{q'_{n+1}},\quad 0\le d\le d_n.$$
 
-This is still true for $i=r_n$ because of (4.9). For $i>r_n$ no point in $J_i^{(n)}$ belongs to $[0,b)$. This is obvious for $r_n<i\le q_n-2$ from (4.12b). For $i=q_n-1$ it follows from (2.10) with $q_n-1$ substituted for $r$. These data prove
+This is still true for $i=r(n)$ because of (4.9). For $i>r_n$ no point in $J_i^{(n)}$ belongs to $[0,b)$. This is obvious for $r_n<i\le q_n-2$ from (4.12b). For $i=q_n-1$ it follows from (2.10) with $q_n-1$ substituted for $r$. These data prove
 
-$$(4.13)\quad N(M_n,\xi,0,b)=(d_n+1)(r_n+1).$$
+$$(4.13)\quad N(M_n,\xi,0,b,)=(d_n+1)(r_n+1).$$
 
 On the other hand, by (4.3) and (2.6)
 
@@ -684,7 +684,7 @@ or
 
 $$(4.18b)\quad 0\le d_n=a_{n+1}-2\quad\text{and}\quad a_{n+2}\le6.$$
 
-Because of the assumption that $b\ne\{k\xi\}$ for all $k$ there exists an $\epsilon_n>0$ such that the number of $1\le k\le M_n$ with $0<\{\epsilon+k\xi\}<b=N(M_n,\xi,0,b)$ whenever $|\epsilon|<\epsilon_n$.
+Because of the assumption that $b\ne\{k\xi\}$ for all $k$ there exists an $\varepsilon_n>0$ such that the number of $1\le k\le M_n$ with $0<\{\varepsilon+k\xi\}<b=N(M_n,\xi,0,b)$ whenever $|\varepsilon|<\varepsilon_n$.
 
 In particular this holds for
 
@@ -724,7 +724,7 @@ $$
 N(M,\xi,0,b)
 &=\sum_{j=1}^{t}\left(
 N\left(\sum_{i=j+1}^{t}M_{n_i}+M_{n_j},\xi,0,b\right)\right.\\
-&\qquad\left.-N\left(\sum_{i=j+1}^{t}M_{n_i},\xi,0,b\right)\right)
+&\qquad\left.-N\left(\sum_{i=i+1}^{t}M_{n_i},\xi,0,b\right)\right)
 =\sum_{j=1}^{t}N(M_{n_j},\xi,0,b).
 \end{aligned}
 \tag{4.20}
@@ -776,7 +776,7 @@ $$b<\{(\lambda(n+1)+d_{n+1}q_{n+1})\xi\}=P(n+1)-\frac{d_{n+1}}{q'_{n+2}}=P(n)+\f
 
 If we now substitute $d_n=a_{n+1}-2$ and use the fact that $d_{n+1}\geq a_{n+2}-2$ since $n+1\geq n\geq n_0$, we obtain in the same manner as in (4.15)
 
-$$b<\frac{r_n}{q_n}+\frac{a_{n+1}-(a_{n+2}-2)}{q'_{n+1}}.$$
+$$b<\frac{r_n}{q_n}+\frac{a_{n+1}-(a_{n+2}-2)/a'_{n+2}}{q'_{n+1}}.$$
 
 With
 
@@ -806,9 +806,9 @@ The argument which led from (4.22) to (4.23) now shows that
 
 $$(4.26a)\quad J(n+1)=\left[\{(\lambda(n)+d_nq_n)\xi\},\{\lambda_{r_n+1}^{(n)}\xi\}\right],$$
 
-$$(4.26b)\quad P(n+1)=P_{r_{n+1}}^{(n+1)}=\{\lambda_{r_{n+1}}^{(n+1)}\xi\},$$
+$$(4.26b)\quad P(n+1)=P_{r_n+1}^{(n)}=\{\lambda_{r_n+1}^{(n)}\xi\},$$
 
-$$(4.26c)\quad \lambda(n+1)=\lambda_{r_{n+1}}^{(n+1)}\leq q_n.$$
+$$(4.26c)\quad \lambda(n+1)=\lambda_{r_n+1}^{(n)}\leq q_n.$$
 
 The last inequality follows from the definition of $\lambda_r^{(n)}$ (see (4.3)) and will be crucial for our argument. In particular it implies that $J(n+1)$ is a “long interval” and $\lambda(n+1)+a_{n+2}q_{n+1}\leq q_{n+2}$. Since $n>n_1$, $d_{n+1}$ can only take the values $a_{n+2}-1$ and $a_{n+2}$.
 
@@ -854,7 +854,7 @@ $$(4.31)\quad N(M_{n+1},\xi,0,b)=a_{n+2}(q_{n+1}-r_{n+1}-1).$$
 
 Indeed none of the points $P(n+1)+\{cq_{n+1}\xi\}$, $c\leq a_{n+2}-1$, will belong to $[0,b)$ by the second inequality of (4.28). In each interval $J_r^{(n+1)}$ with $r_{n+1}<r\leq q_{n+1}-1$ there will be exactly $a_{n+2}$ points $\{k\xi\}$, $k\leq M_{n+1}$, by theorem 1, and all of them belong to $[0,b)$ and none of the points $\{k\xi\}$ in $J_r^{(n+1)}$ with $r<r_{n+1}$ belong to $[0,b)$. (This argument is merely a repetition of the proof of (4.13), now with an odd index). From (4.30) and (4.31) we conclude
 
-$$R(M_{n+1},b)\leq-\frac{a_{n+2}\cdot a_{n+3}q_{n+1}}{q'_{n+3}}\leq-\frac{a_{n+2}}{a_{n+2}+2}\cdot\frac{a_{n+3}}{a_{n+3}+1}\leq-\frac{1}{6}.$$
+$$R(M_{n+1},b)\leq-\frac{a_{n+2}\cdot a_{n+3}q_{n+1}}{a'_{n+3}\cdot q'_{n+2}}\leq-\frac{a_{n+2}}{a_{n+2}+2}\cdot\frac{a_{n+3}}{a_{n+3}+1}\leq-\frac{1}{6}.$$
 
 As before this can only happen a finite number of times if $R(M,b)$ is to remain bounded and therefore (4.24) and (4.27) together can only happen a finite number of times. Thus if $R$ remains bounded we may assume that for every $n\geq n_2$
 
@@ -868,18 +868,18 @@ but both (4.24a) and (4.24b) fail or (4.27) fails. This only leaves the followin
 
 (iii) $d_n=a_{n+1}-1$ and $J(n)$ is a “long interval”. Then $\lambda(n)+a_{n+1}q_n\leq q_{n+1}$ and (4.9) is still valid. By the argument leading from (4.22) to (4.23) we conclude that
 
-$$J(n+1)=\left[\{(\lambda(n)+d_nq_n)\xi\},\{(\lambda(n)+(d_n+1)q_n)\xi\}\right]$$
+$$J(n+1)=\left(\{(\lambda(n)+d_nq_n)\xi\},\{(\lambda(n)+(d_n+1)q_n)\xi\}\right)$$
 
 which has length
 
 $$\{q_n\xi\}=\frac{1}{q'_{n+1}}=\frac{a'_{n+2}}{q'_{n+2}}$$
 
-and is therefore a short $J_{r_{n+1}}^{(n+1)}$. At the $(n+1)$st step we are therefore in case (i) or case (ii) and $d_{n+i}=a_{n+i+1}$ for $i\geq2$.
+and is therefore a short $J_r^{(n+1)}$. At the $(n+1)$st step we are therefore in case (i) or case (ii) and $d_{n+i}=a_{n+i+1}$ for $i\geq2$.
 
 The final conclusion is that if $b$ is not of the form $\{k\xi\}$, then $R(M,b)$ can only be bounded if $d_n=a_{n+1}$ for $n\geq n_3=n_2+2$. However, as remarked before (4.7), $d_n=a_{n+1}$ can occur only if $J(n)$ is a long interval and in addition it was proved in (4.26) that $d_n=a_{n+1}$ implies
 
 $$\begin{aligned}
-P(n+1)&=P_{r_{n+1}}^{(n)}=P_{r_n}^{(n)}+(-1)^n\cdot\text{length of }J_n\\
+P(n+1)&=P_{r_n+1}^{(n)}=P_{r_n}^{(n)}+(-1)^n\cdot\text{length of }J_n\\
 &=P(n)+(-1)^n\frac{a'_{n+1}+1}{q'_{n+1}}=P(n)+\{q_n\xi\}-\{q_{n-1}\xi\}+(-1)^n.
 \end{aligned}$$
 
@@ -905,7 +905,7 @@ References
 [1] P. Bohl, *Über eine in der Theorie der säkularen Störungen vorkommendes  
 Problem*, Jour. f. d. reine and angew. Math. 135 (1909), pp. 189-283.
 
-[2] P. Erdős, *Problems and results on diophantine approximations*, Comp.  
+[2] P. Erdös, *Problems and results on diophantine approximations*, Comp.  
 Math. 16 (1964), pp. 52-65.
 
 [3] — P. Szüsz and P. Turán, *Remarks on the theory of diophantine approxi-  
@@ -923,7 +923,7 @@ eins*, Abh. Math. Semin. Hamburg Univ. 1 (1922), pp. 54-76.
 [7] H. Kesten, *Some probabilistic theorems on diophantine approximations*,  
 Trans. Am. Math. Soc. 103 (1962), pp. 189-217.
 
-[8] — and V. T. Sós, *On two problems of Erdős, Szüsz and Turán concerning  
+[8] — and V. T. Sós, *On two problems of Erdös, Szüsz and Turán concerning  
 diophantine approximations*, Acta Arithm. this volume, pp. 183-192.
 
 [9] A. Ostrowski, *Bemerkungen zur Theorie der Diophantischen Approxi-  
@@ -956,7 +956,7 @@ FONDÉ PAR S. LUBELSKI ET A. WALFISZ
 
 PUBLIÉ SOUS LA DIRECTION DE
 
-H. DAVENPORT, P. ERDŐS, V. JARNÍK, Yu. V. LINNIK, L. J. MORDELL,  
+H. DAVENPORT, P. ERDÖS, V. JARNÍK, Yu. V. LINNIK, L. J. MORDELL,  
 W. SIERPIŃSKI (RÉDACTEUR EN CHEF) ET P. TURÁN. SECRÉTAIRE M. STARK
 
 EN COLLABORATION AVEC

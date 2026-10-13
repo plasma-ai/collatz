@@ -1,7 +1,7 @@
 is asymptotic to
 
 $$
-2k^{1/2}\left\{\frac{2}{3}L(1-\theta^2)+\frac{1}{3}L(1-\theta^3)-L(1-\theta)-\frac{1}{6}L(1-\theta^6)\right\}^{1/2},
+2k^{1/2}\left\{\frac{3}{2}L(1-\theta^2)+\frac{1}{3}L(1-\theta^3)-L(1-\theta)-\frac{1}{6}L(1-\theta^6)\right\}^{1/2},
 $$
 
 with $\theta=2\cos4\pi/9$. However, the theorem cannot be applied to (P13) because the terms of the series there do not have positive coefficients. This makes it possible for cancellation to occur between the terms, and the identity shows that this does in fact occur to a rather surprising extent.
@@ -14,7 +14,7 @@ with $\theta=2\cos4\pi/9$. However, the theorem cannot be applied to (P13) becau
 
 [3] L. Lewin, *Polylogarithms and associated functions*, North-Holland, 1981.
 
-[4] — *The dilogarithm in algebraic fields*, J. Austral. Math. Soc. Series A, 33 (1982), pp. 302–330.
+[4] — *The dilogarithm in algebraic fields*, J. Austral. Math. Soc. Series A, 33 (1982), pp. 302–330
 
 [5] B. Richmond and G. Szekeres, *Some formulae related to dilogarithms, the zeta function and the Rogers–Ramanujan identities*, ibid. 31 (1981), pp. 362–373.
 
@@ -22,7 +22,7 @@ with $\theta=2\cos4\pi/9$. However, the theorem cannot be applied to (P13) becau
 
 [7] G. Szekeres, *Some asymptotic formulae in the theory of partitions II*, Quart. J. Math. (2) 4 (1953), pp. 96–111.
 
-[8] G. N. Watson, *A note on Spence's logarithmic transcendent*, Quart. J. Math. Oxford Ser. 8 (1937), pp. 39–42.
+[8] G. N. Watson, *A note an Spence's logarithmic transcendant*, Quart. J. Math. Oxford Ser. 8 (1937), pp. 39–42.
 
 SCHOOL OF MATHEMATICS  
 UNIVERSITY OF NEW SOUTH WALES  
@@ -43,10 +43,10 @@ K. R. MATTHEWS and A. M. WATTS (Brisbane, Australia)
 **1. Introduction.** In 1978, H. Möller [6] discussed an algorithm due to Hasse: Let $m$ and $d$ be relatively prime positive integers, $d\geq 2$; $R_d$ is a complete set of residues mod $d$, not including a representative of the multiples of $d$; $N_d=\{n\in Z\mid d\nmid n\}$. Then $H:N_d\to N_d$ is defined by
 
 $$
-(1.1)\quad H(x)=\frac{mx-r}{d^a},
+(1.1)\quad H(x)=\frac{mx-r}{d^\alpha},
 $$
 
-where $mx-r=d^a M$, $a\geq 1$, $d\nmid M$, $r\in R_d$. [It is assumed that $r\in R_d\Rightarrow m\nmid r$, to ensure $H$ is well-defined.]
+where $mx-r=d^\alpha M$, $\alpha\geq 1$, $d\nmid M$, $r\in R_d$. (It is assumed that $r\in R_d\Rightarrow m\nmid r$, to ensure $H$ is well-defined.)
 
 Möller conjectured that the sequence of iterates $(H^k(n))_{k\geq0}$ is periodic for all $n\in N_d$ if and only if $m<d^{d/(d-1)}$ and that the set of pure periods is finite for each choice of $m$, $d$ and $R_d$. (See Terras [7], [8], Everett [3], Crandall [2] for the special case $d=2$, $R_d=\{-1\}$, $m=3$ known as the Syracuse algorithm, and Heppner [4] for the general case.)
 
@@ -63,9 +63,9 @@ $$
 In fact $H^k(n)=T^{\sigma_k}(n)$, where (using Möller's notation)
 
 $$
-H^k(n)=\frac{mH^{k-1}(n)-r_{k-1}}{d^{\sigma_k}}
+H^k(n)=\frac{mH^{k-1}(n)-r_{k-1}}{d^{\alpha_k}}
 \quad\text{and}\quad
-\sigma_k=\sum_{i=0}^{k}a_i.
+\sigma_k=\sum_{i=0}^{k}\alpha_i.
 $$
 
 In the present paper a more symmetric mapping which generalizes $T$ is studied. Let $d$, $m_1,\ldots,m_d$ be positive integers, $d\geq 2$, $\gcd(m_i,d)=1$ for $i=1,\ldots,d$; $R_d=\{x_1,\ldots,x_d\}$ is a complete set of residues mod $d$; $r_i\in R_d$ is defined for $i=1,\ldots,d$ by $m_ix_i\equiv r_i\pmod d$. Then $T:Z\to Z$ is given by
@@ -90,17 +90,17 @@ Numerical evidence supports the following conjectures, the first three correspon
 
 CONJECTURES. (i) If $m_1\cdots m_d<d^d$ the sequence $(T^K(n))_{K\geq0}$ is periodic for all $n\in\mathbb Z$.
 
-(ii) If $m_1\cdots m_d>d^d$, the sequence $(T^K(n))_{K\geq0}$ is unbounded for almost all $n\in\mathbb Z$.
+(ii) If $m_1\cdots m_d>d^d$, the sequence $(T^K(n))_{K\geq0}$ is unbounded for almost all $n$.
 
 (iii) For each choice of $d,m_1,\ldots,m_d,R_d$, the number of pure periods is finite.
 
-(iv) If the sequence $(T^K(n))_{K\geq0}$ is unbounded, it is uniformly distributed mod $d^a$ for each $a\geq1$, i.e.
+(iv) If the sequence $(T^K(n))_{K\geq0}$ is unbounded, it is uniformly distributed mod $d^\alpha$ for each $\alpha\geq1$, i.e.
 
 $$
 \tag{1.5}
-\lim_{N\to\infty}\frac{1}{N}\operatorname{card}\{K\leq N\mid T^K(n)\equiv j\pmod{d^a}\}
-=\frac{1}{d^a}
-\quad\text{for }j=0,\ldots,d^a-1.
+\lim_{N\to\infty}\frac{1}{N}\operatorname{card}\{K\leq N\mid T^K(n)\equiv j\pmod{d^\alpha}\}
+=\frac{1}{d^\alpha}
+\quad\text{for }j=0,\ldots,d^\alpha-1.
 $$
 
 Conjecture (iv) has the following easily-proved consequences for Möller's algorithm: If the sequence $(H^k(n))_{k\geq0}$ is unbounded then
@@ -113,11 +113,11 @@ $$
 $$
 \tag{1.7}
 \text{(b)}\quad
-\lim_{N\to\infty}\frac{1}{N}\operatorname{card}\{k\leq N\mid H^k(n)\equiv s\pmod{d^{a+1}}\}
-=\frac{1}{(d-1)d^a}
+\lim_{N\to\infty}\frac{1}{N}\operatorname{card}\{k\leq N\mid H^k(n)\equiv s\pmod{d^{\alpha+1}}\}
+=\frac{1}{(d-1)d^\alpha}
 $$
 
-if $a\geq0$, $d\nmid s$,
+if $\alpha\geq0$, $d\nmid s$,
 
 $$
 \tag{1.8}
@@ -127,9 +127,9 @@ $$
 \quad\text{if }j\geq1.
 $$
 
-Our main result (Theorem 1) is that conjecture (iv) (with $a=1$) implies conjecture (i).
+Our main result (Theorem 1) is that conjecture (iv) (with $\alpha=1$) implies conjecture (i).
 
-In Section 3 we elaborate on the remark that definition (1.3) extends to that of a mapping $T:\mathbb Z_d\to\mathbb Z_d$ of the $d$-adic completion of $\mathbb Z$. (Here $x\equiv x_i\pmod d$ means $(x-x_i)/d\in\mathbb Z_d$.) We prove that $T$ is measure-preserving and strongly-mixing with respect to Haar measure on $\mathbb Z_d$. (See Billingsley [1] and Kuipers-Niederreiter [5] for background to these terms.) The ergodic theorem, applied to the congruence class $\{x\in\mathbb Z_d\mid x\equiv x_i\pmod{d^a}\}$, then shows that conjecture (iv) holds for almost all $d$-adic integers $n$ (Theorem 3).
+In Section 3 we elaborate on the remark that definition (1.3) extends to that of a mapping $T:\mathbb Z_d\to\mathbb Z_d$ of the $d$-adic completion of $\mathbb Z$. (Here $x\equiv x_i\pmod d$ means $(x-x_i)/d\in\mathbb Z_d$.) We prove that $T$ is measure-preserving and strongly-mixing with respect to Haar measure on $\mathbb Z_d$. (See Billingsley [1] and Kuipers-Niederreiter [5] for background to these terms.) The ergodic theorem, applied to the congruence class $\{x\in\mathbb Z_d\mid x\equiv x_i\pmod{d^\alpha}\}$, then shows that conjecture (iv) holds for almost all $d$-adic integers $n$ (Theorem 3).
 
 **2. Asymptotic results.** For each $n\in\mathbb Z$, $n\equiv x_i\pmod d$, we let $m(n)=m_i$, $r(n)=r_i$, $x(n)=x_i$, where $m_i x_i\equiv r_i\pmod d$, $r_i\in R_d$. Then definition (1.3) becomes
 
@@ -171,7 +171,7 @@ LEMMA 2. Suppose the sequence $(T^K(n))_{K\geq0}$ is unbounded. Then (a) $T^K(n)
 $$
 \tag{2.5}
 \text{(b)}\quad
-\lim_{K\to\infty}\frac{1}{K}\sum_{i=0}^{K-1}\log m_i(n)\geq\log d,
+\varliminf_{K\to\infty}\frac{1}{K}\sum_{i=0}^{K-1}\log m_i(n)\geq\log d,
 $$
 
 $$
@@ -238,7 +238,7 @@ $$
 \begin{aligned}
 \frac{1}{K}\sum_{i=0}^{K-1}\log m_i(n)
 &=\frac{1}{K}\sum_{j=1}^{d}\sum_{i=0}^{K-1}{}'\log m_i(n)\\
-&=\frac{1}{d}\sum_{j=1}^{d}\log m_j\frac{1}{K}\sum_{i=0}^{K-1}{}'1\\
+&=\sum_{j=1}^{d}\log m_j\frac{1}{K}\sum_{i=0}^{K-1}{}'1\\
 &\longrightarrow \frac{1}{d}\sum_{j=1}^{d}\log m_j\quad\text{as }K\to\infty,
 \end{aligned}
 $$
@@ -270,7 +270,7 @@ $$
 Now if $\sum_{i=0}^{\infty}t_i(n)d^i$ converges to $s$, we have $\lim_{i\to\infty}t_i(n)d^i=0$. Hence
 
 $$
-\lim_{i\to\infty}\frac{d^i}{m_0(n)\ldots m_i(n)}=0
+\varliminf_{i\to\infty}\frac{d^i}{m_0(n)\ldots m_i(n)}=0
 $$
 
 if $r_i(n)\neq 0$ for infinitely many $i$, as $r_i(n)\in Z$. However $r_i(n)=0$ for $i\geq i_0$ implies $n=\sum_{i=0}^{i_0-1}t_i(n)d^i$ by (2.4) and hence $n=s$.
@@ -299,22 +299,22 @@ n-\sum_{i=0}^{K-1}t_i(n)d^i
 =n\prod_{i=0}^{K-1}\left(1-\frac{r_i(n)}{m_i(n)T^i(n)}\right).
 $$
 
-However the infinite product $\prod_{i=0}^{\infty}\left(1-\frac{r_i(n)}{m_i(n)T^i(n)}\right)$ is absolutely con-
+However the infinite product $\prod_{i=0}^{\infty}\left(1-\frac{r^i(n)}{m_i(n)T^i(n)}\right)$ is absolutely con-
 vergent, as by Theorem 1(b), the series $\sum_{i=0}^{\infty}1/T^i(n)$ is absolutely convergent.
 
 Hence $n-s\ne 0$.
 
-**3. Measure-theoretic results.** From now on we regard $T$ as a mapping $T:\mathbb{Z}_d\to\mathbb{Z}_d$ of the ring of $d$-adic integers. With the Haar measure on $\mathbb{Z}_d$ normalised so that $\mu(\mathbb{Z}_d)=1$, the congruence class $B(y,d^a)=\{x\in\mathbb{Z}_d\mid x\equiv y\pmod{d^a}\}$ has measure $1/d^a$.
+**3. Measure-theoretic results.** From now on we regard $T$ as a mapping $T:\mathbb{Z}_d\to\mathbb{Z}_d$ of the ring of $d$-adic integers. With the Haar measure on $\mathbb{Z}_d$ normalised so that $\mu(\mathbb{Z}_d)=1$, the congruence class $B(y,d^\alpha)=\{x\in\mathbb{Z}_d\mid x\equiv y\pmod{d^\alpha}\}$ has measure $1/d^\alpha$.
 
 **LEMMA 3.** $T$ is measure-preserving. (i.e. $T^{-1}(A)$ is measurable for each measurable subset $A$ of $\mathbb{Z}_d$ and $\mu(T^{-1}(A))=\mu(A)$.)
 
 Proof. It suffices to verify the result for a congruence class. Then it is easily verified that
 
 $$
-T^{-1}(B(y,d^a))=\bigcup_{i=1}^{d}B\left(\frac{r_i+dy}{m_i},d^{a+1}\right),
+T^{-1}(B(y,d^\alpha))=\bigcup_{i=1}^{d}B\left(\frac{r_i+dy}{m_i},d^{\alpha+1}\right),
 $$
 
-a disjoint union of $d$ congruence classes, each of measure $1/d^{a+1}$.
+a disjoint union of $d$ congruence classes, each of measure $1/d^{\alpha+1}$.
 
 **LEMMA 4.** With $x_i(n)$ defined as in Section 2, and $x_{i_0},\ldots,x_{i_{K-1}}\in R_d$, we define
 
@@ -432,15 +432,15 @@ $$
 
 Proof. The result holds trivially from (ii) Lemma 5 if $A$ and $B$ are congruence classes. Then standard arguments about approximating measurable sets give the general result. (See Billingsley [1], p. 12.)
 
-**THEOREM 3.** For $j=0,\ldots,d^a-1$, we have
+**THEOREM 3.** For $j=0,\ldots,d^\alpha-1$, we have
 
 $$
-(3.11)\quad \lim_{N\to\infty}\frac{1}{N}\operatorname{card}\{K\leq N\mid T^K(n)\equiv j\pmod{d^a}\}=\frac{1}{d^a}
+(3.11)\quad \lim_{N\to\infty}\frac{1}{N}\operatorname{card}\{K\leq N\mid T^K(n)\equiv j\pmod{d^\alpha}\}=\frac{1}{d^\alpha}
 $$
 
 for almost all $n\in Z_d$.
 
-Proof. By Corollary 1, $T$ is strongly-mixing and hence ergodic (i.e. $T^{-1}(A)=A\Rightarrow\mu(A)=0$ or 1). Hence the ergodic theorem applied to $\chi_A$, the characteristic function of $A=B(j,d^a)$, gives
+Proof. By Corollary 1, $T$ is strongly-mixing and hence ergodic (i.e. $T^{-1}(A)=A\Rightarrow\mu(A)=0$ or 1). Hence the ergodic theorem applied to $\chi_A$, the characteristic function of $A=B(j,d^\alpha)$, gives
 
 $$
 \lim_{N\to\infty}\frac{1}{N}\sum_{K=0}^{N}\chi_A(T^K(n))=\mu(A)

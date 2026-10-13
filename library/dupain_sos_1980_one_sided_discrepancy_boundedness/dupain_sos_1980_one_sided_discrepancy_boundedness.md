@@ -117,7 +117,7 @@ $$
 q_{n+1}=a_nq_n+q_{n-1},\quad
 p_{n+1}=a_np_n+p_{n-1},\\
 \theta_n&=q_n\alpha-p_n,\quad
-\theta_{n+1}=a_n\theta_n+\theta_{n-1}.
+\theta_{n+1}=a_n\theta_n+\theta_{n-1},
 \end{aligned}
 \tag{7}
 $$
@@ -126,7 +126,7 @@ $$
 \begin{aligned}
 \lambda_n&=|\theta_n|=(-1)^{n+1}\theta_n,\\
 \sum_{\nu=0}^{\infty}a_{k+2\nu}\theta_{k+2\nu}
-&=-\theta_{k-1},\quad k=1,\ldots\quad(\theta_0=-1).
+&=-\theta_{k-1},\quad k=1,\ldots\quad(\theta_0=-1),
 \end{aligned}
 \tag{8}
 $$
@@ -166,7 +166,7 @@ It also is known (Descombes [2], Sós [18], Lesca [11], [12]) that each $\beta$ 
 
 $$
 \tag{13}
-\beta=\sum_{k=1}^{\infty}b_k\theta_k
+\beta=\sum_{k=1}^{\infty}b_k\theta_k,
 $$
 
 where
@@ -213,9 +213,9 @@ $$
 \tag{20}
 \begin{aligned}
 b_k&=0\quad\text{for }k>k_0(\beta)\quad\text{iff}\quad
-\beta\equiv\{k\alpha\}\pmod 1\quad\text{with some nonnegative integer }k,\\
+\beta\equiv\{k\alpha\}\bmod 1\quad\text{with some nonnegative integer }k,\\
 b_{2k}&=a_{2k}\quad\text{for }k>k_0(\beta)\quad\text{iff}\quad
-\beta\equiv\{-k\alpha\}\pmod 1\quad\text{with some positive integer }k.
+\beta\equiv\{-k\alpha\}\bmod 1\quad\text{with some positive integer }k.
 \end{aligned}
 $$
 
@@ -269,7 +269,7 @@ $$
 ={}&\sum_{k=1}^{m}(-1)^{k+1}\min(b_k,d_k)
 -d_k\left(q_k\sum_{\nu=k+1}^{\infty}b_\nu\theta_\nu
 +\theta_k\sum_{\nu=1}^{k}b_\nu q_\nu\right)
-+\sum_{k=1}^{m}\delta_k.
++\sum_{k=1}^{m}\delta_k,
 \end{aligned}
 $$
 
@@ -283,7 +283,7 @@ $$
 \displaystyle\sum_{\nu=1}^{k-1}d_\nu q_\nu>
 \displaystyle\sum_{\nu=1}^{k-1}b_\nu q_\nu,\\[6pt]
 -1 & \text{if }k\text{ even},\ b_k<d_k\text{ and }
-\displaystyle\sum_{\nu=1}^{k-1}d'_\nu q_\nu\leq
+\displaystyle\sum_{\nu=1}^{k-1}d_\nu q_\nu\leq
 \displaystyle\sum_{\nu=1}^{k-1}b_\nu q_\nu,\\[6pt]
 0 & \text{otherwise.}
 \end{cases}
@@ -374,14 +374,14 @@ where $l$ is defined by
 
 $$
 \begin{aligned}
-b_\nu=b'_\nu=d_\nu,\quad&\text{if }n<\nu<l,\\
+b_\nu=b'_\nu=d_\nu\quad&\text{if }n<\nu<l,\\
 b_l=b'_l\neq d_l.&
 \end{aligned}
 $$
 
 Thus by this and by (25) we have (29).
 
-LEMMA 2. Let $a$ be an irrational number with bounded partial quotients; $a_n\leq A$ and
+LEMMA 2. Let $\alpha$ be an irrational number with bounded partial quotients; $a_n\leq A$ and
 
 $$\beta=\sum_{\nu=1}^{\infty}b_\nu\theta_\nu$$
 
@@ -502,7 +502,7 @@ $$
 \Delta_{N'}(\beta)\geq nc-3.
 $$
 
-LEMMA 4. Let $a$ be an irrational number with bounded partial quotients; $a_n\leq A$ and
+LEMMA 4. Let $\alpha$ be an irrational number with bounded partial quotients; $a_n\leq A$ and
 
 $$
 \beta=\sum_{\nu=1}^{\infty}b_{2\nu}\theta_{2\nu}.
@@ -511,7 +511,7 @@ $$
 If
 
 $$
-(30)\quad r=\lim_{n\to\infty}\frac{b_{2n}}{a_{2n}}\ne\lim_{n\to\infty}\frac{b_{2n}}{a_{2n}},
+(30)\quad r=\varliminf_{n\to\infty}\frac{b_{2n}}{a_{2n}}\ne\lim_{n\to\infty}\frac{b_{2n}}{a_{2n}},
 $$
 
 $\Delta_N(\beta)$ is unbounded from above.
@@ -519,7 +519,7 @@ $\Delta_N(\beta)$ is unbounded from above.
 Proof. Since by the assumption the range of $r_{2k}=b_{2k}/a_{2k}$ is finite, by Lemma 1 we may suppose, that
 
 $$
-r=\lim_{n\to\infty}\frac{b_{2n}}{a_{2n}}=\min\frac{b_{2n}}{a_{2n}}.
+r=\varliminf_{n\to\infty}\frac{b_{2n}}{a_{2n}}=\min\frac{b_{2n}}{a_{2n}}.
 $$
 
 (30) implies that for infinitely many $k$ we have with some $m=m(k)>k$
@@ -533,7 +533,7 @@ By (23) we have, using $b_{2\nu}=r_{2\nu}a_{2\nu}$ and (31)
 $$
 \begin{aligned}
 \Delta_{q_{2m+1}}&=q_{2m+1}\sum_{\nu>m}b_{2\nu}\lambda_{2\nu}-\lambda_{2m+1}\sum_{\nu=1}^{m}b_{2\nu}q_{2\nu}\\
-&=r\lambda_{2m+1}+q_{2m+1}\sum_{\nu>m}(r_{2\nu}-r)a_{2\nu}\lambda_{2\nu}-\lambda_{2m+1}\sum_{\nu=1}^{k}(r_{2\nu}-r)a_{2\nu}q_{2\nu}.
+&=r\lambda_{2m+1}+q_{2m+1}\sum_{\nu>m}(r_{2\nu}-r)a_{2\nu}\lambda_{2\nu}-\lambda_{2m+1}\sum_{\nu=1}^{k}(r_{2\nu}-r)a_{2\nu}\lambda_{2\nu}
 \end{aligned}
 $$
 
@@ -541,8 +541,8 @@ and
 
 $$
 \begin{aligned}
-\Delta_{q_{2k+1}}&=q_{2k+1}\sum_{\nu>m}b_{2\nu}\lambda_{2\nu}-\lambda_{2k+1}\sum_{\nu=1}^{k}(r_{2\nu}-r)a_{2\nu}q_{2\nu}\\
-&=r\lambda_{2k+1}+q_{2k+1}\sum_{\nu>m}(r_{2\nu}-r)a_{2\nu}\lambda_{2\nu}-\lambda_{2k+1}\sum_{\nu=1}^{k}(r_{2\nu}-r)a_{2\nu}q_{2\nu}.
+\Delta_{q_{2k+1}}&=q_{2k+1}\sum_{\nu>m}b_{2\nu}\lambda_{2\nu}-\lambda_{2k+1}\sum_{\nu=1}^{k}(r_{2\nu}-r)a_{2\nu}\lambda_{2\nu}\\
+&=r\lambda_{2k+1}+q_{2k+1}\sum_{\nu>m}(r_{2\nu}-r)a_{2\nu}\lambda_{2\nu}-\lambda_{2k+1}\sum_{\nu=1}^{k}(r_{2\nu}-r)a_{2\nu}\lambda_{2\nu}.
 \end{aligned}
 $$
 
@@ -550,9 +550,9 @@ Thus
 
 $$
 \begin{aligned}
-\Delta_{q_{2m+1}}-\Delta_{q_{2k+1}}&=r(\lambda_{2m+1}-\lambda_{2k+1})+(q_{2m+1}-q_{2k+1})\sum_{\nu>m}(r_{2\nu}-r)a_{2\nu}\lambda_{2\nu}+\\
+\Delta_{q_{2m+1}}-\Delta_{q_{2k+1}}&=r(\lambda_{2m+1}-\lambda_{2k+1})+(q_{2m+1}-q_{2k+1})\sum_{\nu>m}(r_{2\nu}-r)a_{2\nu}\lambda_{2\nu}\\
 &\quad+(\lambda_{2k+1}-\lambda_{2m+1})\sum_{\nu=1}^{k}(r_{2\nu}-r)a_{2\nu}q_{2\nu}\\
-&\geq(q_{2m+1}-q_{2k+1})(r_{2m+2}-r)a_{2m+2}\lambda_{2m+2}+\\
+&\geq(q_{2m+1}-q_{2k+1})(r_{2m+2}-r)a_{2m+2}\lambda_{2m+2}\\
 &\quad+(\lambda_{2k+1}-\lambda_{2m+1})(r_{2k}-r)a_{2k}\lambda_{2k}-\lambda_{2k+1}.
 \end{aligned}
 $$
@@ -577,7 +577,7 @@ $$
 
 Hence, with $c=\frac{1}{8}\frac{1}{(A+1)^3}$
 
-$$\max\{|\Delta_{a_{2m+1}}(\beta)|,|\Delta_{a_{2k+1}}(\beta)|\}>c\quad\text{if}\quad k>k_0.$$
+$$\max(|\Delta_{q_{2m+1}}(\beta)|,|\Delta_{q_{2k+1}}(\beta)|)>c\quad\text{if}\quad k>k_0.$$
 
 Thus by Lemma 3 we get that under the condition (30)
 
@@ -607,9 +607,9 @@ Proof of Theorem B. The proof will follow by the following simple
 
 LEMMA 5. Let with $0\leq r\leq 1$
 
-$$\beta=\sum_{\nu=1}^{\infty}b_{2\nu}\theta_{2\nu}\quad\text{and}\quad b_{2\nu}=ra_{2\nu},\quad\text{for }\nu=1,\ldots,$$
+$$\beta=\sum_{\nu=1}^{\infty}b_{2\nu}\theta_{2\nu}\quad\text{and}\quad b_{2\nu}=ra_{2\nu}\quad\text{for }\nu=1,\ldots,$$
 
-$$N=\sum_{\nu=1}^{m}d_\nu q_\nu,\quad\text{and}\quad N^+=N-\sum_\nu d_{2\nu}q_{2\nu}.$$
+$$N=\sum_{\nu=1}^{m}d_\nu q_\nu\quad\text{and}\quad N^+=N-\sum_\nu d_{2\nu}q_{2\nu}.$$
 
 Then
 
@@ -629,7 +629,7 @@ $$\begin{aligned}
 
 which proves (32).
 
-Now let $N^+$ be the set of integers $N$, for which in their expansion (with respect to $a$)
+Now let $N^+$ be the set of integers $N$, for which in their expansion (with respect to $\alpha$)
 
 $$N=\sum_{\nu=1}^{m}d_\nu q_\nu,\quad d_{2\nu}=0\quad\text{for all }\nu.$$
 
@@ -646,11 +646,11 @@ Using (9) and (26) we get
 $$\begin{aligned}
 \Delta_N(\beta)&=\sum d_{2k+1}\Delta_{2k+1}(\beta)\\
 &=-\sum_{k=1}^{m}d_{2k+1}\left[q_{2k+1}\sum_{\nu>k}b_{2\nu}\theta_{2\nu}+\theta_{2k+1}\sum_{\nu=1}^{k}b_{2\nu}q_{2\nu}\right]\\
-&=\sum d_{2k+1}\left[q_{2k+1}^{r}\lambda_{2k+1}-\lambda_{2k+1}^{r}(q_{2k+1}-1)\right]\\
+&=\sum d_{2k+1}\left[q_{2k+1}r\lambda_{2k+1}-\lambda_{2k+1}r(q_{2k+1}-1)\right]\\
 &=\sum d_{2k+1}\lambda_{2k+1}\leq1.
 \end{aligned}$$
 
-Remark. It could be shown, that the conclusion in Lemma 3 remains true without the assumption $a$ has bounded partial quotients.
+Remark. It could be shown, that the conclusion in Lemma 3 remains true without the assumption $\alpha$ has bounded partial quotients.
 
 Also the conclusion in Lemma 5 remains true with the weaker assump-  
 tion $(a_{2n})$ is bounded. This means, that the conclusion of Theorem A remains true when we suppose only the boundedness of $(a_{2n})$ (for the boundedness of $\Delta_N(\beta)$ from above) resp. the boundedness of $a_{2n+1}$ (for the boundedness of $\Delta_N(\beta)$ from below).
@@ -663,9 +663,9 @@ References
 [2] I. R. Descombes, *Sur la répartition des sommets d'une ligne polygonale régu-  
 lière nonfermée*, Ann. Sci. École Norm. Sup. 75 (1956), pp. 284–355.
 
-[3] Y. Dupain, *Intervalles à restes majorés pour la suite (na)*, Acta Math. Acad. Sci. Hungar. 29 (1977), pp. 289–303.
+[3] Y. Dupain, *Intervalles à restes majorés pour la suite $(n\alpha)$*, Acta Math. Acad. Sci. Hungar. 29 (1977), pp. 289–303.
 
-[4] — *Intervalles à restes majores pour la suite (na)*, Bull. Soc. Math. France (to appear).
+[4] — *Intervalles à restes majores pour la suite $(n\alpha)$*, Bull. Soc. Math. France (to appear).
 
 [5] H. Furstenberg, H. Keynes, L. Shapiro, *Prime flows in topological dynamics*, Israel J. Math. 14 (1973), pp. 26–38.
 
@@ -679,9 +679,9 @@ lière nonfermée*, Ann. Sci. École Norm. Sup. 75 (1956), pp. 284–355.
 
 [10] — *Sur la conjugaison différentiable des difféomorphismes du cercle à des rotations*, Thèses, Orsay, CNRS, No. A.O. 12. 451.
 
-[11] J. Lesca, *Sur la répartition modulo 1 des suites*, Séminaire Delange–Pisot–Poiton (1966–67), f.1, n.2.
+[11] J. Lesca, *Sur la repartition modulo 1 des suites*, Seminaire Delange–Pisot–Poiton (1966–67), f.1, n.2.
 
-[12] — *Sur la répartition modulo 1 de la suite na*, Acta Arith. 20 (1972), pp. 345–352.
+[12] — *Sur la repartition modulo 1 de la suite $n\alpha$*, Acta Arith. 20 (1972), pp. 345–352.
 
 [13] A. Ostrowski, *Bemerkungen zur Theorie der diophantischen Approximationen*, Abh. Math. Sem. Hamburg 1 (1922), pp. 77–98.
 
@@ -689,9 +689,9 @@ lière nonfermée*, Ann. Sci. École Norm. Sup. 75 (1956), pp. 284–355.
 
 [15] V. T. Sós, *On the theory of diophantine approximation I*, Acta Math. Acad. Sci. Hungar. 8 (1957), pp. 461–472.
 
-[16] — *On the distribution of the sequence $\{na\}$*, Tagungsbericht Math. Inst., Oberwolfach, 28 (1972).
+[16] — *On the distribution of the sequence $\{n\alpha\}$*, Tagungsbericht Math. Inst., Oberwolfach, 28 (1972).
 
-[17] — *On the discrepancy of the sequence $\{na\}$*, Coll. Math. Soc. J. Bolyai, Vol. 13, pp. 359–367, 1976.
+[17] — *On the discrepancy of the sequence $\{n\alpha\}$*, Coll. Math. Soc. J. Bolyai, Vol. 13, pp. 359–367, 1976.
 
 [18] — *On the theory of diophantine approximation II*, Acta Math. Acad. Sci. Hungar. 9 (1958), pp. 229–241.
 
@@ -703,4 +703,4 @@ EÖTVÖS LORÁND UNIVERSITY
 DEPARTMENT OF ANALYSIS I  
 Budapest, Hungary
 
-*Received on 15. 2. 1978*
+*Received on 15. 2. 1978* (1044)
