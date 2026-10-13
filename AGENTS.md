@@ -25,10 +25,9 @@ Read `docs/math_authoring.md` (page mechanics and formatting) and
 `docs/weaving.md` (how labeled links between claims, research, and sources are
 written) before writing corpus pages, and `lean/README.md` and
 `docs/lean_authoring.md` before Lean work. `docs/tools.md` records the tooling
-contracts; use `wiki map --path docs` to find further guidance. The repository
-can be used without Fractal; its optional instructions start at
-`campaign/AGENTS.md`. Independent examinations follow their commissioned read
-set and verification rules; general reading links do not expand that set.
+contracts; use `wiki map --path docs` to find further guidance. Independent
+examinations follow their commissioned read set and verification rules; general
+reading links do not expand that set.
 
 ### Research policy
 
@@ -89,7 +88,6 @@ uv run --no-sync pre-commit install
 uv run --no-sync wiki config --path wiki
 uv run --no-sync wiki config --path library
 uv run --no-sync wiki config --path docs
-uv run --no-sync wiki config --path campaign/guides
 ```
 
 ### Lean
@@ -112,13 +110,12 @@ instructions:
 
 ### Checks
 
-The four wiki roots are `wiki/`, `library/`, `docs/`, and `campaign/guides/`;
-`collatz gate` checks all four. After changing claims, regenerate the ledger
-before updating the mathematics wiki: `collatz ledger` regenerates the two
-generated claim views, `wiki/lemmas.md` (the ledger) and `wiki/standing.md` (the
-compact standing table). Look up one claim's row with
-`grep '^| L<id> |' wiki/lemmas.md`; pinned to a revision,
-`git show REV:wiki/lemmas.md | grep '^| L<id> |'`.
+The three wiki roots are `wiki/`, `library/`, and `docs/`; `collatz gate` checks
+all three. After changing claims, regenerate the ledger before updating the
+mathematics wiki: `collatz ledger` regenerates the two generated claim views,
+`wiki/lemmas.md` (the ledger) and `wiki/standing.md` (the compact standing
+table). Look up one claim's row with `grep '^| L<id> |' wiki/lemmas.md`; pinned
+to a revision, `git show REV:wiki/lemmas.md | grep '^| L<id> |'`.
 
 ```sh
 uv run --no-sync collatz ledger
@@ -128,8 +125,6 @@ uv run --no-sync wiki update --path library
 uv run --no-sync wiki lint --path library
 uv run --no-sync wiki update --path docs
 uv run --no-sync wiki lint --path docs
-uv run --no-sync wiki update --path campaign/guides
-uv run --no-sync wiki lint --path campaign/guides
 uv run --no-sync collatz gate --lean
 ```
 
@@ -139,13 +134,12 @@ them only when the `lean/` tree differs from the validated-tree receipt
 (`lean/.lake/validated.json`), a gate convenience and never an acceptance
 record; `--strict` fails a leg whose required tool is unavailable instead of
 skipping it. The gate never runs mathematical evidence and awards no
-verification tier. Corpus checks require no Fractal installation. Run expensive
-claim evidence separately when the change affects it; passing the repository
-battery does not certify every mathematical computation. `docs/tools.md` "Gate
-battery contract" states the battery's rules. `collatz evidence` runs every
-evidence entry point (or `--select <owner path>` for one owner's) and writes a
-private report under ignored `tmp/evidence/`; it gates nothing, and
-`docs/tools.md` "Evidence command contract" states its rules.
+verification tier. Run expensive claim evidence separately when the change
+affects it; passing the repository battery does not certify every mathematical
+computation. `docs/tools.md` "Gate battery contract" states the battery's rules.
+`collatz evidence` runs every evidence entry point (or `--select <owner path>`
+for one owner's) and writes a private report under ignored `tmp/evidence/`; it
+gates nothing, and `docs/tools.md` "Evidence command contract" states its rules.
 
 ## Binding conventions
 
@@ -177,7 +171,7 @@ evidence" states the numbering and citation guarantee.
 5. **Generated views.** Never hand-edit `wiki/lemmas.md`, `wiki/standing.md`,
    `lean/Manifest.json`, or wiki index link rows. Fix their source and
    regenerate. See `docs/anatomy.md` "Generated views".
-6. **Gates before commits.** Wiki update and lint must be clean on all four
+6. **Gates before commits.** Wiki update and lint must be clean on all three
    roots, and every other leg of the repository battery, including pre-commit,
    must pass. Lean changes require the complete Lean gate: build, axiom audit,
    and self-test stamp validation (`lean/scripts/gate.sh`). Use

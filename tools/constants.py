@@ -30,8 +30,8 @@ LIBRARY_OPEN_TERMS_ONLY = True
 #: the depth of a card's folder below the library (1: ``library/<slug>/_index.md``)
 LIBRARY_CARD_DEPTH = 1
 #: wiki roots checked by the repository gate: the mathematics wiki, the
-#: library, the conventions root docs/ and the campaign guidance
-WIKI_ROOTS = (MATH_DIR, LIBRARY_DIR, DOCS_DIR, 'campaign/guides')
+#: library and the conventions root docs/
+WIKI_ROOTS = (MATH_DIR, LIBRARY_DIR, DOCS_DIR)
 #: lean corpus manifest path, relative to the repository root
 LEAN_MANIFEST = 'lean/Manifest.json'
 #: the tag vocabulary problem pages draw from: the library's subject shelves

@@ -37,8 +37,7 @@ and repository-wide checks, outside the mathematical corpus. `scripts/` holds
 standalone maintenance programs run from the repository root. Root
 `pyproject.toml` owns packaging and check configuration, and tracked `uv.lock`
 pins the local `.venv/`. `docs/` holds repository conventions and method; none
-of its rules requires an agent harness. Optional integration instructions and
-templates have their own home under `campaign/`.
+of its rules requires an agent harness.
 
 The corpus on `main` and public contribution branches is timeless: it states
 what is known, why, and what remains unresolved. It carries no current

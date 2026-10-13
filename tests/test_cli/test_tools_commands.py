@@ -42,7 +42,6 @@ __all__ = [
     'test_screen_rejects_malformed_options_before_repository_access',
     'test_screen_propagates_verdicts_and_exit_codes',
     'test_install_hooks_plants_the_pre_push_backstop',
-    'test_install_hooks_publishes_fractal_setup_and_rejects_its_runtime',
     'test_install_hooks_checks_every_ref_and_skips_deletions',
     'test_install_hooks_replaces_git_lfs_own_hook',
     'test_install_hooks_never_clobbers_a_foreign_hook',
@@ -782,105 +781,6 @@ def test_install_hooks_plants_the_pre_push_backstop(
     result = run_collatz(root, 'install-hooks')
     assert result.returncode == 0, result.stderr
     assert result.stdout == f'{hook.resolve()} is up to date.\n'
-
-
-def test_install_hooks_publishes_fractal_setup_and_rejects_its_runtime(
-    tmp_path: pathlib.Path,
-) -> None:
-    """Accept a tip carrying tracked Fractal seeds; name every runtime record."""
-    # stand up a scratch clone with one commit and a local bare remote
-    remote = tmp_path / 'remote.git'
-    remote.mkdir()
-    run_git(remote, 'init', '--bare')
-    clone = tmp_path / 'clone'
-    clone.mkdir()
-    run_git(clone, 'init', '-b', 'main')
-    run_git(clone, 'remote', 'add', 'origin', f'{remote}')
-    run_git(clone, 'config', 'user.name', 'tools')
-    run_git(clone, 'config', 'user.email', 'tools@collatz.test')
-    (clone / 'readme.md').write_text('# scratch\n', encoding='utf-8')
-    run_git(clone, 'add', 'readme.md')
-    run_git(clone, 'commit', '-m', 'scratch')
-    result = run_collatz(clone, 'install-hooks')
-    assert result.returncode == 0, result.stderr
-    # the record set of a tracked seed is published: the charter, config,
-    # and template provenance at the estate root, and text records under
-    # the record directories, where .wiki/ and .gitkeep are the only
-    # dot-named entries; so is the project's settings file, the one
-    # record directly under .fractal/
-    setup = [
-        '.fractal/.settings.json',
-        '.fractal/main/NODE.md',
-        '.fractal/main/_template.toml',
-        '.fractal/main/config.json',
-        '.fractal/main/memory/_index.md',
-        '.fractal/main/memory/.wiki/config.toml',
-        '.fractal/main/plans/.gitkeep',
-        '.fractal/main/plans/20260916T000000Z-1.1-orient.md',
-        '.fractal/main/scripts/setup.sh',
-        '.fractal/main/skills/corpus/SKILL.md',
-        '.fractal/main/steps/01-PLAN.md',
-    ]
-    for path in setup:
-        (clone / path).parent.mkdir(parents=True, exist_ok=True)
-        (clone / path).write_text('tracked setup\n', encoding='utf-8')
-    run_git(clone, 'add', '-f', '--', *setup)
-    run_git(clone, 'commit', '-m', 'track fractal setup')
-    result = run_git(clone, 'push', 'origin', 'main')
-    assert result.returncode == 0, result.stderr
-    setup_oid = run_git(clone, 'rev-parse', 'HEAD').stdout.strip()
-    # the names Fractal's exclude template hides, anywhere under .fractal/,
-    # and estate content outside the record set are runtime records
-    runtime = [
-        # a file in no estate
-        '.fractal/stray',
-        # the database and its sidecars, loop markers and process handles,
-        # the config write lock, logs, agent stderr, and write-atomic temps
-        '.fractal/main/.db',
-        '.fractal/main/.db-wal',
-        '.fractal/main/registry.db',
-        '.fractal/main/.paused',
-        '.fractal/main/.status',
-        '.fractal/main/.pgid',
-        '.fractal/main/.session',
-        '.fractal/main/config.json.lock',
-        '.fractal/main/setup.log',
-        '.fractal/main/headless.log',
-        '.fractal/main/claude.err',
-        '.fractal/main/.config-1a2b3c.tmp',
-        # the excluded directories, at any depth
-        '.fractal/main/tmp/err/1-1-WORK.err',
-        '.fractal/main/memory/tmp/scratch.md',
-        '.fractal/main/.claude/settings.json',
-        '.fractal/main/skills/.system/wiki/SKILL.md',
-        '.fractal/main/memory/.wiki/cache/index.json',
-        # outside the record set: an unknown estate root file, a non-record
-        # directory, non-text suffixes, and dot-named entries
-        '.fractal/main/notes.md',
-        '.fractal/main/output/run.log',
-        '.fractal/main/scripts/key.pem',
-        '.fractal/main/steps/Makefile',
-        '.fractal/main/memory/.env',
-        '.fractal/main/plans/.ssh/known_hosts.txt',
-    ]
-    for path in runtime:
-        (clone / path).parent.mkdir(parents=True, exist_ok=True)
-        (clone / path).write_text('runtime record\n', encoding='utf-8')
-    run_git(clone, 'add', '-f', '--', *runtime)
-    run_git(clone, 'commit', '-m', 'local runtime records')
-    result = run_git(clone, 'push', 'origin', 'main', check=False)
-    assert result.returncode != 0, result.stdout
-    assert 'runtime records in pushed tip refs/heads/main:' in result.stderr
-    # every runtime record is named, on its own line, and no setup path is
-    listed = set(result.stderr.splitlines())
-    assert set(runtime) <= listed
-    assert not set(setup) & listed
-    assert run_git(remote, 'rev-parse', 'refs/heads/main').stdout.strip() == setup_oid
-    # removing the runtime records restores a publishable tip
-    run_git(clone, 'rm', '-q', '--', *runtime)
-    run_git(clone, 'commit', '-m', 'remove runtime records from published tree')
-    result = run_git(clone, 'push', 'origin', 'main')
-    assert result.returncode == 0, result.stderr
 
 
 def test_install_hooks_checks_every_ref_and_skips_deletions(
