@@ -9,7 +9,7 @@ We give an arithmetic classification of singular and absolutely continuous unbia
 ## Introduction
 
 For $0<\lambda<1$, the unbiased Bernoulli convolution $\nu_\lambda$ is the law of $$\begin{equation}
-\label{intro:series}
+\tag{1.1}
  Y_\lambda=\sum_{n=0}^{\infty}\varepsilon_n\lambda^n,
  \qquad \mathbb P(\varepsilon_n=1)=\mathbb P(\varepsilon_n=-1)=\tfrac12,
 \end{equation}$$ where the signs are independent. The series converges absolutely. We also use the bit form $\mu_\lambda$, the law of $$X_\lambda=\sum_{n=0}^{\infty}u_n\lambda^n,
@@ -40,7 +40,7 @@ The criterion in this section is expressed through finite sets of algebraic unit
 For integers $n\geq 1$ and $d\geq 2$, let $R(n,d)$ be the set of real algebraic units $r\in(1/2,1)$ of degree $dn$ whose minimal polynomial has all coefficients in $\{-1,0,1\}$ and is irreducible modulo $2$. An algebraic unit here means an algebraic integer with algebraic-integer inverse. Write $p_r$ for the minimal polynomial with its sign chosen so that its constant coefficient is $-1$, and set $$\pi_n(p_r)=([t^0]p_r,\ldots,[t^{n-1}]p_r)\in\{-1,0,1\}^n.$$ For $r\in R(n,d)$, define the finite set $$\begin{equation}
   W_n(r;d)=
   \left\{\pi_n(p_q):q\in R(n,d),\ |q-r|\leq 4^{-n}\right\}.
-  \label{cls:projection-set}
+  \tag{2.1}
 \end{equation}$$ This is a set of vectors: repeated projections, including those arising from conjugate roots of one polynomial, are counted only once.
 
 For a bit word $u=(u_0,\ldots,u_{n-1})\in\{0,1\}^n$, let $$\mathcal O_u=
@@ -50,7 +50,7 @@ For a bit word $u=(u_0,\ldots,u_{n-1})\in\{0,1\}^n$, let $$\mathcal O_u=
     \#\left\{u\in\{0,1\}^n:
        \#(W_n(r;d)\cap\mathcal O_u)\geq j(2r)^n
     \right\}\geq\frac{2^n}{d}\right\}.
-  \label{cls:retained-roots}
+  \tag{2.2}
 \end{equation}$$ All comparisons in this definition involve algebraic numbers and finite sets. In particular, $R(n,d)$ and $R_*(n,d,j)$ can be obtained by finite enumeration of integer polynomials and exact algebraic comparisons.
 
 **Theorem 2.1** (Arithmetic criterion). *Define the parameter set $$\begin{equation}
@@ -59,8 +59,8 @@ For a bit word $u=(u_0,\ldots,u_{n-1})\in\{0,1\}^n$, let $$\mathcal O_u=
   \bigcup_{d\geq2}\ \bigcap_{j\geq1}\
   \limsup_{n\to\infty}
   \bigcup_{r\in R_*(n,d,j)}[r-4^{-n},r)\right].
-  \label{cls:criterion}
-\end{equation}$$ For every $\lambda\in(0,1)$, the measure $\nu_\lambda$ is singular if and only if $\lambda\in\mathcal C$, and is absolutely continuous if and only if $\lambda\notin\mathcal C$. Replacing $\limsup$ by $\liminf$ in (cls:criterion) gives the same set.*
+  \tag{2.3}
+\end{equation}$$ For every $\lambda\in(0,1)$, the measure $\nu_\lambda$ is singular if and only if $\lambda\in\mathcal C$, and is absolutely continuous if and only if $\lambda\notin\mathcal C$. Replacing $\limsup$ by $\liminf$ in (2.3) gives the same set.*
 
 Thus the degree multiplier $d$ may be fixed before the crowding level $j$ is chosen. For a singular parameter in $(1/2,1)$, each level $j$ is attained at every sufficiently large $n$, with the threshold in $n$ allowed to depend on $j$. The predicate uses only polynomial arithmetic, one-sided approximation, and counts of coefficient vectors. Determining membership for a particular parameter can nevertheless be difficult; the theorem does not supply a finite decision procedure for arbitrary real inputs.
 
@@ -69,7 +69,7 @@ Thus the degree multiplier $d$ may be fixed before the crowding level $j$ is cho
 We use the bit form $$X_\lambda=\sum_{i=0}^\infty u_i\lambda^i,
   \qquad \mathbb P(u_i=0)=\mathbb P(u_i=1)=\tfrac12,$$ with law $\mu_\lambda$, and write $L=(1-\lambda)^{-1}$. The affine identity $Y_\lambda=2X_\lambda-L$ shows that $\mu_\lambda$ and $\nu_\lambda$ have the same measure type. For a word $u\in\{0,1\}^n$, put $$\begin{equation}
   s_u(\lambda)=\sum_{i=0}^{n-1}u_i\lambda^i.
-  \label{cls:prefix-sum}
+  \tag{2.4}
 \end{equation}$$ Conditioned on this prefix, $X_\lambda$ lies in $s_u(\lambda)+\lambda^n[0,L]$.
 
 **Lemma 2.2** (Pure type and the baseline parameters). *For $0<\lambda<1$, the measure $\mu_\lambda$ is either singular or absolutely continuous. It is singular for $\lambda<1/2$ and uniform on $[0,2]$ for $\lambda=1/2$. Consequently, $\nu_{1/2}$ is uniform on $[-2,2]$.*
@@ -80,7 +80,7 @@ The operator $\mathcal T$ preserves absolute continuity and singularity. By uniq
 
 For $\lambda<1/2$, the support is covered, for every $n$, by $2^n$ intervals of length $L\lambda^n$. Its Lebesgue measure is therefore zero. For $\lambda=1/2$, the usual fair binary expansion gives the uniform law on $[0,2]$. ◻
 
-We shall also use the following elementary formulation of concentration. It isolates the measure-theoretic input needed to establish membership in (cls:criterion).
+We shall also use the following elementary formulation of concentration. It isolates the measure-theoretic input needed to establish membership in (2.3).
 
 **Lemma 2.3** (Compact concentration). *A Borel probability measure $\rho$ on $\mathbb R$ is singular if and only if, for every $\varepsilon>0$, there is a compact set $K$ with $$\operatorname{Leb}(K)<\varepsilon,
   \qquad \rho(K)>1-\varepsilon.$$*
@@ -89,20 +89,20 @@ We shall also use the following elementary formulation of concentration. It isol
 
 ### Algebraic clusters imply singularity
 
-Suppose $\lambda\in(1/2,1)$ satisfies the condition in (cls:criterion), and fix a degree multiplier $d$ witnessing it. For each $j$, there are arbitrarily large $n$ and $r\in R_*(n,d,j)$ such that $$r-4^{-n}\leq\lambda<r.$$ If $w\in W_n(r;d)$, choose a polynomial $p_q$ giving this projection. Its root $q$ satisfies $|q-\lambda|\leq2\cdot4^{-n}$. On any fixed compact subinterval of $(0,1)$ containing $\lambda$ in its interior, $$|p_q'(t)|\leq\sum_{k\geq1}k t^{k-1}=\frac1{(1-t)^2}.$$ The coefficients of index at least $n$ contribute at most $L\lambda^n$ at $\lambda$. Thus there is a constant $B=B(\lambda)$, independent of $n,d,j,w$, such that for all sufficiently large $n$, $$\begin{equation}
+Suppose $\lambda\in(1/2,1)$ satisfies the condition in (2.3), and fix a degree multiplier $d$ witnessing it. For each $j$, there are arbitrarily large $n$ and $r\in R_*(n,d,j)$ such that $$r-4^{-n}\leq\lambda<r.$$ If $w\in W_n(r;d)$, choose a polynomial $p_q$ giving this projection. Its root $q$ satisfies $|q-\lambda|\leq2\cdot4^{-n}$. On any fixed compact subinterval of $(0,1)$ containing $\lambda$ in its interior, $$|p_q'(t)|\leq\sum_{k\geq1}k t^{k-1}=\frac1{(1-t)^2}.$$ The coefficients of index at least $n$ contribute at most $L\lambda^n$ at $\lambda$. Thus there is a constant $B=B(\lambda)$, independent of $n,d,j,w$, such that for all sufficiently large $n$, $$\begin{equation}
   \left|\sum_{i=0}^{n-1}w_i\lambda^i\right|\leq B\lambda^n.
-  \label{cls:slab}
+  \tag{2.5}
 \end{equation}$$ Here we used $4^{-n}=o(\lambda^n)$.
 
-If $w\in\mathcal O_u\cap\{-1,0,1\}^n$, then $v=u-w$ belongs to $\{0,1\}^n$. Different $w$ give different $v$. By (cls:retained-roots), at least $2^n/d$ words $u$ consequently have at least $j(2r)^n\geq j(2\lambda)^n$ neighbors $v$ satisfying $$|s_u(\lambda)-s_v(\lambda)|\leq B\lambda^n.$$
+If $w\in\mathcal O_u\cap\{-1,0,1\}^n$, then $v=u-w$ belongs to $\{0,1\}^n$. Different $w$ give different $v$. By (2.2), at least $2^n/d$ words $u$ consequently have at least $j(2r)^n\geq j(2\lambda)^n$ neighbors $v$ satisfying $$|s_u(\lambda)-s_v(\lambda)|\leq B\lambda^n.$$
 
 Partition the line into half-open bins of length $\lambda^n$, and let $\mathcal I$ be the bins containing at least one of these words $u$, where a word occupies the bin containing its prefix sum. For each $J\in\mathcal I$, choose one such word. Its neighbors lie in the $B\lambda^n$-enlargement of $J$. Each prefix sum can belong to the enlargements of at most $N_B=2\lceil B\rceil+3$ bins. Counting word–bin incidences yields $$\#\mathcal I\,j(2\lambda)^n\leq N_B2^n,
   \qquad
-  \#\mathcal I\leq\frac{N_B\lambda^{-n}}j.$$ Enlarge each bin $J=[a,a+\lambda^n)$ to $[a,a+(1+L)\lambda^n]$, and denote their union by $E_j$. The tail bound following (cls:prefix-sum) gives $$\begin{equation}
+  \#\mathcal I\leq\frac{N_B\lambda^{-n}}j.$$ Enlarge each bin $J=[a,a+\lambda^n)$ to $[a,a+(1+L)\lambda^n]$, and denote their union by $E_j$. The tail bound following (2.4) gives $$\begin{equation}
   \operatorname{Leb}(E_j)\leq\frac{(1+L)N_B}{j},
   \qquad \mu_\lambda(E_j)\geq\frac1d.
-  \label{cls:forward-concentration}
-\end{equation}$$ Absolute continuity of a finite measure makes its mass uniformly small on sets of sufficiently small Lebesgue measure. Therefore (cls:forward-concentration), as $j\to\infty$, rules out absolute continuity. Lemma 2.2 proves singularity.
+  \tag{2.6}
+\end{equation}$$ Absolute continuity of a finite measure makes its mass uniformly small on sets of sufficiently small Lebesgue measure. Therefore (2.6), as $j\to\infty$, rules out absolute continuity. Lemma 2.2 proves singularity.
 
 ## Constructing the algebraic approximants
 
@@ -126,7 +126,7 @@ Write $H$ for Shannon entropy using natural logarithms, and put $h_2(\eta)=-\eta
 **Proposition 3.2** (Many close prefixes with opposite first bits). *If $\mu_\lambda$ is singular, there are constants $a\in(0,L/2)$ and $c>0$, depending only on $\lambda$, with the following property. For every $Q>1$ and all sufficiently large $n$, at least $c2^n$ words $u\in\{0,1\}^n$ with $u_0=0$ each have at least $Q(2\lambda)^n$ distinct neighbors $v\in\{0,1\}^n$ such that $$\begin{equation}
   v_0=1,
   \qquad |s_u-s_v|\leq(L-a)\lambda^n.
-  \label{cls:cross-pair-bound}
+  \tag{3.1}
 \end{equation}$$ The constants $a,c$ are independent of $Q$ and $n$.*
 
 *Proof.* Fix $\xi$ from Lemma 3.1, and write $b=\xi(\mathbb R)>0$. The endpoints $0,L$ have $\mu$-measure zero, because each requires all the bits to have one prescribed value. Choose $a\in(0,L/2)$ so that $\mu([a,L-a])>1-b/8$.
@@ -138,15 +138,15 @@ Fix $Q>1$. By Lemma 2.3, choose a compact set $K$ with $\operatorname{Leb}(K)<\
   \qquad \frac{2\varepsilon Q}{a}<\frac b4.$$ Then $\xi(K)>7b/8$. Partition the line into half-open intervals of length $a\lambda^n$, and let $\mathcal J_n$ consist of those meeting $K$. Compactness of $K$ implies, for all sufficiently large $n$, $$\#\mathcal J_n\leq\frac{2\varepsilon}{a\lambda^n}.$$ To see this, their union is contained in the closed $a\lambda^n$-neighborhood of $K$, whose Lebesgue measure tends to $\operatorname{Leb}(K)$. Moreover, $$\begin{equation}
   \sum_{J\in\mathcal J_n}
        \min_{i=0,1}\mu'_{i,n}(J)\geq\frac{3b}{4}.
-  \label{cls:common-bin-mass}
+  \tag{3.2}
 \end{equation}$$ Indeed, the corresponding sum with $\mu_i$ in place of $\mu'_{i,n}$ is at least $\xi(K)$, and restricting the two measures loses less than $b/8$ in total.
 
-Let $U_i(J)$ be the set of words $u$ of length $n$ with $u_0=i$ for which $$\bigl(s_u+\lambda^n[a,L-a]\bigr)\cap J\ne\varnothing.$$ Each prefix has probability $2^{-n}$, so $\mu'_{i,n}(J)\leq2^{-n}\#U_i(J)$. Discard the intervals for which $\#U_1(J)<Q(2\lambda)^n$. Their contribution to (cls:common-bin-mass) is at most $$\frac{2\varepsilon}{a\lambda^n}\,
+Let $U_i(J)$ be the set of words $u$ of length $n$ with $u_0=i$ for which $$\bigl(s_u+\lambda^n[a,L-a]\bigr)\cap J\ne\varnothing.$$ Each prefix has probability $2^{-n}$, so $\mu'_{i,n}(J)\leq2^{-n}\#U_i(J)$. Discard the intervals for which $\#U_1(J)<Q(2\lambda)^n$. Their contribution to (3.2) is at most $$\frac{2\varepsilon}{a\lambda^n}\,
   2^{-n}Q(2\lambda)^n
   =\frac{2\varepsilon Q}{a}<\frac b4.$$ Thus the sum of the minima over the remaining intervals is at least $b/2$.
 
 A fixed interval $s_u+\lambda^n[a,L-a]$ meets at most $$C_a=\left\lceil\frac{L-2a}{a}\right\rceil+2$$ of the bins. If $\mathcal U$ is the union of $U_0(J)$ over the retained bins, it follows that $$\frac b2\leq2^{-n}\sum_{J\text{ retained}}\#U_0(J)
-       \leq2^{-n}C_a\#\mathcal U.$$ Take $c=b/(2C_a)$. For every $u\in\mathcal U$, choose one retained bin $J$ with $u\in U_0(J)$. All $v\in U_1(J)$ satisfy (cls:cross-pair-bound): two points in $J$ differ by less than $a\lambda^n$, and two tails in $\lambda^n[a,L-a]$ differ by at most $(L-2a)\lambda^n$. There are at least $Q(2\lambda)^n$ such neighbors. ◻
+       \leq2^{-n}C_a\#\mathcal U.$$ Take $c=b/(2C_a)$. For every $u\in\mathcal U$, choose one retained bin $J$ with $u\in U_0(J)$. All $v\in U_1(J)$ satisfy (3.1): two points in $J$ differ by less than $a\lambda^n$, and two tails in $\lambda^n[a,L-a]$ differ by at most $(L-2a)\lambda^n$. There are at least $Q(2\lambda)^n$ such neighbors. ◻
 
 ### Completion to irreducible polynomials
 
@@ -158,11 +158,11 @@ For every pair in Proposition 3.2, the difference $w=u-v$ has $w_0=-1$ and $|\s
 *Proof.* There exist $M\geq1$ and $\delta>0$ such that $$\begin{equation}
   \max_{0\leq k\leq M}
      \left|\frac{p^{(k)}(\lambda)}{k!}\right|\geq\delta
-  \label{cls:jet-bound}
+  \tag{3.3}
 \end{equation}$$ for every polynomial in the stated class. Otherwise, for each $m$ one could choose a polynomial for which all these quantities through order $m$ are less than $1/m$. Extend its coefficient sequence by zeros. A coefficientwise convergent subsequence exists by compactness of $[-1,1]^{\mathbb N}$. The associated series converge, with every derivative, uniformly on compact subsets of the unit disk. Their limit would have all derivatives zero at $\lambda$ and constant coefficient $-1$, contradicting the identity theorem.
 
 For fixed $M$, equivalence of norms on polynomials of degree at most $M$ gives $\kappa_M>0$ such that $$\sup_{0\leq t\leq1}\left|\sum_{k=0}^M b_kt^k\right|
-       \geq\kappa_M\max_{k\leq M}|b_k|.$$ Apply this to the Taylor polynomial of $p(\lambda+xt)$. For $x\leq1$, (cls:jet-bound) makes the right-hand side at least $\kappa_M\delta x^M$. The coefficient bound gives a uniform bound on the $(M+1)$st derivative in a fixed neighborhood of $\lambda$, so the Taylor remainder is $O_\lambda(x^{M+1})$, with $M$ fixed. Reducing $x_0$ proves the assertion with $c_0=\kappa_M\delta/2$. ◻
+       \geq\kappa_M\max_{k\leq M}|b_k|.$$ Apply this to the Taylor polynomial of $p(\lambda+xt)$. For $x\leq1$, (3.3) makes the right-hand side at least $\kappa_M\delta x^M$. The coefficient bound gives a uniform bound on the $(M+1)$st derivative in a fixed neighborhood of $\lambda$, so the Taylor remainder is $O_\lambda(x^{M+1})$, with $M$ fixed. Reducing $x_0$ proves the assertion with $c_0=\kappa_M\delta/2$. ◻
 
 To impose irreducibility without disturbing the prescribed coefficients, we use the prime-polynomial theorem in arithmetic progressions. We include the deduction needed here from the function-field Riemann hypothesis; its character-sum formulation is recalled in (Gorodetsky and Kovaleva 2024, Theorem 3.2 and Lemma 3.3).
 
@@ -176,16 +176,16 @@ To impose irreducibility without disturbing the prescribed coefficients, we use 
   \sum_{\substack{f\text{ monic},\ \deg f=s\\f\equiv A\bmod t^\ell}}
        \Lambda(f)
   \geq \frac{2^s-1}{2^{\ell-1}}-\ell2^{s/2}.
-  \label{cls:prime-progression-bound}
+  \tag{3.4}
 \end{equation}$$ The contribution from proper prime powers, even without the congruence restriction, is at most $$\sum_{\substack{k\mid s\\k\geq2}}2^{s/k}
-       \leq s2^{s/2}.$$ Take $\ell=Dn+1$, $s=dn$, and $A=F+t^{Dn}$. This is an invertible class. The main term in (cls:prime-progression-bound) has order $2^{(d-D)n}$, whereas the character error and proper-power contribution are $O(n2^{dn/2})$. Since $d>2D$, at least one irreducible polynomial remains for all sufficiently large $n$, uniformly in $A$. ◻
+       \leq s2^{s/2}.$$ Take $\ell=Dn+1$, $s=dn$, and $A=F+t^{Dn}$. This is an invertible class. The main term in (3.4) has order $2^{(d-D)n}$, whereas the character error and proper-power contribution are $O(n2^{dn/2})$. Since $d>2D$, at least one irreducible polynomial remains for all sufficiently large $n$, uniformly in $A$. ◻
 
 **Proposition 3.5** (Realization of a polynomial prefix). *Fix $\lambda\in(1/2,1)$ and $a\in(0,L)$, where $L=(1-\lambda)^{-1}$. There is an integer $d_0$ such that, for each integer $d\geq d_0$ and all sufficiently large $n$, the following assertion holds uniformly over $w\in\{-1,0,1\}^n$. If $$\begin{equation}
   w_0=-1,
   \qquad
   \left|\sum_{i=0}^{n-1}w_i\lambda^i\right|
       \leq(L-a)\lambda^n,
-  \label{cls:realization-hypothesis}
+  \tag{3.5}
 \end{equation}$$ then some $r\in R(n,d)$ satisfies $$\lambda<r\leq\lambda+\tfrac12 4^{-n},
   \qquad \pi_n(p_r)=w.$$*
 
@@ -193,19 +193,19 @@ To impose irreducibility without disturbing the prescribed coefficients, we use 
 
 Let $M,c_0,x_0$ be supplied by Lemma 3.3. Choose an integer $D\geq2$ with $$\begin{equation}
   \lambda^D<4^{-M},
-  \label{cls:D-choice}
+  \tag{3.6}
 \end{equation}$$ and then take $d_0=2D+1$.
 
-Start with the polynomial in (cls:realization-hypothesis) and append coefficients through index $Dn-1$. If the next index is $k$, let $e$ be the negative of the current value at $\lambda$, divided by $\lambda^k$. Appending $e_0\in\{-1,0,1\}$ changes this residual to $$e\longmapsto\frac{e-e_0}{\lambda}.$$ Choose a nearest digit $e_0$. Once $|e|\leq1$, the next residual has absolute value at most $1/(2\lambda)<1$, so this bound is preserved. Before that time, the residual keeps its sign and its absolute value updates by $$|e|\longmapsto\frac{|e|-1}{\lambda}
+Start with the polynomial in (3.5) and append coefficients through index $Dn-1$. If the next index is $k$, let $e$ be the negative of the current value at $\lambda$, divided by $\lambda^k$. Appending $e_0\in\{-1,0,1\}$ changes this residual to $$e\longmapsto\frac{e-e_0}{\lambda}.$$ Choose a nearest digit $e_0$. Once $|e|\leq1$, the next residual has absolute value at most $1/(2\lambda)<1$, so this bound is preserved. Before that time, the residual keeps its sign and its absolute value updates by $$|e|\longmapsto\frac{|e|-1}{\lambda}
         =L+\frac{|e|-L}{\lambda}.$$ The initial bound $|e|\leq L-a$ implies that $|e|\leq1$ is reached within a number of steps depending only on $\lambda,a$. Indeed, after $k$ steps without reaching this interval the absolute value is at most $L-a\lambda^{-k}$, which eventually falls below $1$. Consequently, for all sufficiently large $n$, the polynomial $p_0$ constructed through index $Dn-1$ satisfies $$\begin{equation}
   |p_0(\lambda)|\leq\frac{\lambda^{Dn}}{2\lambda}.
-  \label{cls:residual}
+  \tag{3.7}
 \end{equation}$$
 
-Put $x_n=4^{-n}/2$. By Lemma 3.3, there is $t_n\in[\lambda,\lambda+x_n]$ with $|p_0(t_n)|\geq c_0x_n^M$. Meanwhile every possible appendage with coefficients of absolute value at most one, starting at index $Dn$, is bounded throughout this interval by $$\frac{(\lambda+x_n)^{Dn}}{1-\lambda-x_n}=o(x_n^M).$$ This follows from (cls:D-choice), since $Dn x_n\to0$. The estimate is uniform in the prefix and in the eventual length of the appendage.
+Put $x_n=4^{-n}/2$. By Lemma 3.3, there is $t_n\in[\lambda,\lambda+x_n]$ with $|p_0(t_n)|\geq c_0x_n^M$. Meanwhile every possible appendage with coefficients of absolute value at most one, starting at index $Dn$, is bounded throughout this interval by $$\frac{(\lambda+x_n)^{Dn}}{1-\lambda-x_n}=o(x_n^M).$$ This follows from (3.6), since $Dn x_n\to0$. The estimate is uniform in the prefix and in the eventual length of the appendage.
 
 Fix $d\geq d_0$. Apply Lemma 3.4 to the reduction of $p_0$ modulo $2$, obtaining a monic irreducible polynomial $P$ of degree $dn$ with $P\equiv p_0+t^{Dn}\pmod{t^{Dn+1}}$. Represent its coefficients of indices $Dn,\ldots,dn$ by integers $b_k\in\{0,1\}$, and let $$T(t)=\sum_{k=Dn}^{dn}b_kt^k,
-  \qquad p_\pm(t)=p_0(t)\pm T(t).$$ Here $b_{Dn}=b_{dn}=1$. Thus $T(\lambda)\geq\lambda^{Dn}$, and (cls:residual) implies $p_-(\lambda)<0<p_+(\lambda)$. At $t_n$, the negligible-tail estimate shows that both polynomials have the same nonzero sign as $p_0(t_n)$. One of them therefore has a real root $$r\in(\lambda,t_n]\subset(\lambda,\lambda+x_n].$$
+  \qquad p_\pm(t)=p_0(t)\pm T(t).$$ Here $b_{Dn}=b_{dn}=1$. Thus $T(\lambda)\geq\lambda^{Dn}$, and (3.7) implies $p_-(\lambda)<0<p_+(\lambda)$. At $t_n$, the negligible-tail estimate shows that both polynomials have the same nonzero sign as $p_0(t_n)$. One of them therefore has a real root $$r\in(\lambda,t_n]\subset(\lambda,\lambda+x_n].$$
 
 Both $p_\pm$ reduce to $P$ modulo $2$, so they are irreducible over $\mathbb Q$. They have degree $dn$, leading coefficient $\pm1$, constant coefficient $-1$, and all coefficients in $\{-1,0,1\}$. Their roots are algebraic units. For sufficiently large $n$, the chosen $r$ is in $(1/2,1)$, belongs to $R(n,d)$, and its signed minimal polynomial is the chosen $p_\pm$. Its first $n$ coefficients are $w$. ◻
 
@@ -216,24 +216,23 @@ Suppose $\mu_\lambda$ is singular. Proposition 3.2 gives constants $a,c>0$. Cho
 Fix any integer $j\geq1$ and choose $Q>2j$. For all sufficiently large $n$, each of at least $c2^n$ words $u$ has at least $Q(2\lambda)^n$ neighbors $v$ supplied by Proposition 3.2. For each difference $w=u-v$, Proposition 3.5 supplies a root $r_w\in R(n,d)$ with signed minimal polynomial projecting to $w$, and $$\lambda<r_w\leq\lambda+\tfrac12 4^{-n}.$$ Choose any one of these roots as a center $r$. All of them lie within $4^{-n}$ of $r$, so all their projected vectors belong to $W_n(r;d)$. For fixed $u$, its different neighbors give distinct vectors $u-v$, each in $\mathcal O_u$. Furthermore, $$1\leq\left(\frac r\lambda\right)^n
        \leq\left(1+\frac{4^{-n}}{2\lambda}\right)^n\longrightarrow1$$ uniformly in the choice of center. Hence, for all sufficiently large $n$, each of these $c2^n$ orthants contains at least $j(2r)^n$ distinct vectors of $W_n(r;d)$. Since $c>1/d$, we have $r\in R_*(n,d,j)$ and $\lambda\in[r-4^{-n},r)$.
 
-We have proved that a single $d$ works for every $j$, at every sufficiently large $n$. This proves membership in the expression (cls:criterion) with $\liminf$. Membership in that expression implies membership with $\limsup$, which implies singularity by Section 2.2. Lemma 2.2 handles $\lambda\leq1/2$ and supplies the absolute continuity of every remaining parameter. This completes the proof of Theorem 2.1.
+We have proved that a single $d$ works for every $j$, at every sufficiently large $n$. This proves membership in the expression (2.3) with $\liminf$. Membership in that expression implies membership with $\limsup$, which implies singularity by Section 2.2. Lemma 2.2 handles $\lambda\leq1/2$ and supplies the absolute continuity of every remaining parameter. This completes the proof of Theorem 2.1.
 
 ## Recovery of classical parameter classes
 
-The arithmetic criterion is compatible with the classical norm separation argument for Garsia parameters and the Fourier argument for Pisot parameters. The first example directly bounds the crowding in (cls:retained-roots); the second establishes singularity and then uses Theorem 2.1 to obtain the approximation property.
+The arithmetic criterion is compatible with the classical norm separation argument for Garsia parameters and the Fourier argument for Pisot parameters. The first example directly bounds the crowding in (2.2); the second establishes singularity and then uses Theorem 2.1 to obtain the approximation property.
 
-**Proposition 4.1** (Garsia parameters, (Garsia 1962)). *Let $\beta\in(1,2)$ be an algebraic integer of absolute norm $2$ whose conjugates all have modulus greater than $1$. Then $1/\beta\notin
-\mathcal C$, and $\nu_{1/\beta}$ is absolutely continuous.*
+**Proposition 4.1** (Garsia parameters, (Garsia 1962)). *Let $\beta\in(1,2)$ be an algebraic integer of absolute norm $2$ whose conjugates all have modulus greater than $1$. Then $1/\beta\notin \mathcal C$, and $\nu_{1/\beta}$ is absolutely continuous.*
 
 *Proof.* Put $\lambda=1/\beta$. Consider distinct vectors $w,w'\in\{-1,0,1\}^n$ lying in one closed orthant. Their difference has coefficients in $\{-1,0,1\}$, so $$P(t)=\sum_{i=0}^{n-1}(w_i-w'_i)t^{n-1-i}$$ is a nonzero polynomial of that coefficient type. It cannot vanish at $\beta$. Otherwise, after removing any power of $t$ dividing $P$, its constant coefficient would be $\pm1$, while divisibility by the monic minimal polynomial of $\beta$ would force that coefficient to be divisible by $2$.
 
 For every other conjugate $\gamma$ of $\beta$, $$|P(\gamma)|\leq\frac{|\gamma|^n}{|\gamma|-1}.$$ The nonzero algebraic integer $P(\beta)$ has absolute norm at least one. Since the product of the moduli of all conjugates of $\beta$ is $2$, the preceding estimate gives a constant $c_\beta>0$ such that $$\begin{equation}
   \left|\sum_{i=0}^{n-1}(w_i-w'_i)\lambda^i\right|
   =\beta^{-(n-1)}|P(\beta)|\geq c_\beta2^{-n}.
-  \label{cls:garsia-spacing}
+  \tag{4.1}
 \end{equation}$$
 
-For any potential hit of (cls:criterion) at a sufficiently large $n$, all projected vectors satisfy the slab bound (cls:slab). Within any one orthant, (cls:garsia-spacing) bounds their number by $$1+\frac{2B\lambda^n}{c_\beta2^{-n}}
+For any potential hit of (2.3) at a sufficiently large $n$, all projected vectors satisfy the slab bound (2.5). Within any one orthant, (4.1) bounds their number by $$1+\frac{2B\lambda^n}{c_\beta2^{-n}}
        \leq C_\beta(2\lambda)^n.$$ Choose an integer $j>C_\beta$. Since a hit has $r>\lambda$, no orthant can then meet the threshold $j(2r)^n$. This excludes all sufficiently large $n$, for every degree multiplier $d$. Thus $\lambda\notin\mathcal C$, and Theorem 2.1 gives absolute continuity. ◻
 
 **Proposition 4.2** (Reciprocal Pisot parameters, (Erdős 1939)). *If $\beta\in(1,2)$ is a Pisot number, then $1/\beta\in\mathcal C$, and $\nu_{1/\beta}$ is singular.*
@@ -257,7 +256,7 @@ The proof has two quantitative requirements. The Fourier products must lose litt
 Fix $\beta$ as in Theorem 5.1, and write its conjugates as $\beta^{-1},z,\bar z$, where $z=e^{i\theta}$. The number $\beta$ is a unit: the product of its four conjugates is $1$. Moreover, $\theta/\pi$ is irrational, since otherwise $z$, and hence its conjugate $\beta$, would be a root of unity.
 
 For positive integers $k_1,k_2,\ldots$, to be chosen, define $$\begin{equation}
-\label{sal:multipliers}
+\tag{5.1}
 \begin{aligned}
  A_m&=\prod_{h=1}^m(\beta^{k_h}-\beta^{-k_h}),
  &b_m&=\sum_{h=1}^m k_h,\\
@@ -265,42 +264,42 @@ For positive integers $k_1,k_2,\ldots$, to be chosen, define $$\begin{equation}
  &\delta_m&=|c_m|,\qquad L_m=\log(1/\delta_m).
 \end{aligned}
 \end{equation}$$ Here and throughout this section logarithms are natural. Irrationality ensures $\delta_m>0$, and $0<A_m\le\beta^{b_m}$. For $j\in\mathbb Z$, put $u_{m,j}=A_m\beta^j$. All these numbers are algebraic integers, because $\beta$ is a unit. Their field traces are the integers $$\begin{equation}
-\label{sal:trace}
+\tag{5.2}
  T_{m,j}=u_{m,j}+(-1)^m u_{m,-j}
                   +2\operatorname{Re}(c_mz^j)\in\mathbb Z.
 \end{equation}$$ Indeed, the embedding taking $\beta$ to $\beta^{-1}$ takes $A_m$ to $(-1)^mA_m$. Also $u_{m,j}\notin\mathbb Z+\tfrac12$, since a rational algebraic integer is an integer. Thus none of the cosine factors used below vanishes.
 
 The construction below balances the decrease of $\delta_m$ against the cosine losses generated by $A_m$. Eventually $L_m$ grows by a factor greater than two while $k_{m+1}\delta_m^2$ tends to zero; these are the margins used in the loss estimate below. It also keeps $b_m$ small compared with $\delta_m^{-1}$, leaving room for many separated blocks of signs. A uniform lower bound on the cosines will permit a quadratic estimate for perturbations of their logarithms.
 
-**Lemma 5.2**. *There are positive integers $k_m$ and a constant $\gamma>0$ for which the numbers $L_m$ in (sal:multipliers) are positive and satisfy the following properties. Set $$D=\frac{10}{\log\beta},\qquad
+**Lemma 5.2**. *There are positive integers $k_m$ and a constant $\gamma>0$ for which the numbers $L_m$ in (5.1) are positive and satisfy the following properties. Set $$D=\frac{10}{\log\beta},\qquad
  K_m=\left\lceil2b_m+DL_m\right\rceil\quad(m\ge2).$$ Then $A_m\ge1$ for every $m$, and $$\begin{align}
  K_m\le k_{m+1}\le e^{1.9L_m},\qquad
- L_{m+1}&\ge1.75L_m &&(m\ge2),\label{sal:growth-initial}\\
+ L_{m+1}&\ge1.75L_m &&(m\ge2),\tag{5.3}\\
  \log K_m\le .75L_m,\qquad
- L_{m+1}&\ge2.1L_m &&(m\ge3).\label{sal:growth}
+ L_{m+1}&\ge2.1L_m &&(m\ge3).\tag{5.4}
 \end{align}$$ Moreover, $$\begin{equation}
-\label{sal:cosine-floor}
+\tag{5.5}
  |\cos(\pi u_{m,j})|\ge\gamma
        \quad(m\ge1,\ j\in\mathbb Z),
 \end{equation}$$ and, for $m\ge2$, $$\begin{equation}
-\label{sal:small-errors}
+\tag{5.6}
  2\delta_m\le\frac{\gamma}{2\pi},\qquad
  \beta^{b_m-k_{m+1}}\le e^{-10L_m}
                        \le\frac{\gamma}{2\pi}.
 \end{equation}$$*
 
 *Proof.* Write $\|x\|_{\mathbb R/\mathbb Z}$ for distance to the nearest integer. The pigeonhole principle gives, for every integer $N\ge1$, an integer $q\in[1,N]$ such that $$\begin{equation}
-\label{sal:dirichlet}
+\tag{5.7}
  \|q\theta/\pi\|_{\mathbb R/\mathbb Z}\le N^{-1}.
-\end{equation}$$ For example, place the $N+1$ fractional parts of $0,\theta/\pi,\ldots,N\theta/\pi$ in $N$ intervals of length $1/N$. Since $\theta/\pi$ is irrational, the possible $q$ in (sal:dirichlet) are unbounded as $N\to\infty$. In particular there are arbitrarily large $q$ with $\|q\theta/\pi\|_{\mathbb R/\mathbb Z}\le1/q$.
+\end{equation}$$ For example, place the $N+1$ fractional parts of $0,\theta/\pi,\ldots,N\theta/\pi$ in $N$ intervals of length $1/N$. Since $\theta/\pi$ is irrational, the possible $q$ in (5.7) are unbounded as $N\to\infty$. In particular there are arbitrarily large $q$ with $\|q\theta/\pi\|_{\mathbb R/\mathbb Z}\le1/q$.
 
 Choose and fix $k_1$ so that $A_1>1$ and $\delta_1<1/16$. Define $$\gamma_m=\inf_{j\in\mathbb Z}|\cos(\pi u_{m,j})|.$$ At this point $\gamma_1>0$: as $j\to-\infty$, $u_{1,j}\to0$; as $j\to+\infty$, the trace identity shows that the absolute cosine differs from $|\cos(\pi u_{1,-j})|$ by at most $2\pi\delta_1<\pi/8$. The remaining finite set of factors contains no zero.
 
 Next choose $k_2>k_1$ from the unbounded sequence satisfying $\|k_2\theta/\pi\|_{\mathbb R/\mathbb Z}\le1/k_2$. We will impose finitely many lower thresholds on this choice. Since $$\delta_2\le\frac{2\pi\delta_1}{k_2},\qquad
  L_2\ge\log k_2-\log(2\pi\delta_1),$$ both $k_2$ and $L_2$ can be made arbitrarily large. In particular, $\log K_2\le1.1L_2$ for every sufficiently large such choice: the last inequality bounds $k_2$ by a fixed multiple of $e^{L_2}$, whereas the other contribution $DL_2$ to $K_2$ is only linear in $L_2$.
 
-For $m\ge2$, suppose $L=L_m$ is large and $\log K_m\le1.1L$. Take $N=\lfloor e^{1.9L}\rfloor$ and choose $q$ by (sal:dirichlet). Define $$\begin{equation}
-\label{sal:choice-k}
+For $m\ge2$, suppose $L=L_m$ is large and $\log K_m\le1.1L$. Take $N=\lfloor e^{1.9L}\rfloor$ and choose $q$ by (5.7). Define $$\begin{equation}
+\tag{5.8}
  k_{m+1}=\begin{cases}
  q,&q\ge K_m,\\
  \lceil K_m/q\rceil q,&q<K_m.
@@ -310,20 +309,20 @@ For $m\ge2$, suppose $L=L_m$ is large and $\log K_m\le1.1L$. Take $N=\lfloor e^{
  \qquad b_{m+1}\le2e^{1.9L}.$$ If $q<K_m$, the multiplier $\lceil K_m/q\rceil$ is at most $2K_m$ and $K_m\le k_{m+1}<2K_m$. Using $|\sin(\pi x)|\le\pi\|x\|_{\mathbb R/\mathbb Z}$ gives $$\delta_{m+1}\le4\pi\delta_mK_m/N,
  \qquad L'\ge2.9L-\log K_m-O(1)\ge1.75L,$$ and $b_{m+1}\le3e^{1.1L}$. In both cases $K_m\le k_{m+1}\le e^{1.9L}$ when $L$ is sufficiently large.
 
-These estimates also give $\log K_{m+1}\le .75L'$. To see this without an upper bound on $L'$, write $$K_{m+1}\le2b_{m+1}+DL'+1.$$ The bound on $b_{m+1}$ makes the first term at most $\tfrac12e^{.75L'}$ for large $L$, since $1.9<.75\cdot2.8$ in the first case and $1.1<.75\cdot1.75$ in the second. The remaining term satisfies the same bound for every sufficiently large $L'$. Thus the construction iterates. From $m=3$ onward, the improved bound $\log K_m\le .75L_m$ gives $L_{m+1}\ge(2.9-.75)L_m-O(1)\ge2.1L_m$ in the second case; the first case already gives more. This proves (sal:growth-initial)–(sal:growth) after a lower threshold on $L_2$ depending only on $\beta$.
+These estimates also give $\log K_{m+1}\le .75L'$. To see this without an upper bound on $L'$, write $$K_{m+1}\le2b_{m+1}+DL'+1.$$ The bound on $b_{m+1}$ makes the first term at most $\tfrac12e^{.75L'}$ for large $L$, since $1.9<.75\cdot2.8$ in the first case and $1.1<.75\cdot1.75$ in the second. The remaining term satisfies the same bound for every sufficiently large $L'$. Thus the construction iterates. From $m=3$ onward, the improved bound $\log K_m\le .75L_m$ gives $L_{m+1}\ge(2.9-.75)L_m-O(1)\ge2.1L_m$ in the second case; the first case already gives more. This proves (5.3)–(5.4) after a lower threshold on $L_2$ depending only on $\beta$.
 
 It remains to choose $k_2$ large enough to obtain the cosine floor. For $j\le0$ and $k=k_{m+1}$, the exact identity $$\begin{equation}
-\label{sal:shift}
+\tag{5.9}
  u_{m+1,j}=u_{m,j+k}-u_{m,j-k},\qquad
  |u_{m,j-k}|\le\beta^{b_m-k}\beta^j
-\end{equation}$$ and the Lipschitz bound for the cosine give a lower bound $\gamma_m-\pi\beta^{b_m-k}$. For positive $j$, reflect to $-j$ using (sal:trace) at level $m+1$. Consequently $$\begin{equation}
-\label{sal:floor-recurrence}
+\end{equation}$$ and the Lipschitz bound for the cosine give a lower bound $\gamma_m-\pi\beta^{b_m-k}$. For positive $j$, reflect to $-j$ using (5.2) at level $m+1$. Consequently $$\begin{equation}
+\tag{5.10}
  \gamma_{m+1}\ge\gamma_m
               -\pi\beta^{b_m-k_{m+1}}-2\pi\delta_{m+1}.
-\end{equation}$$ For $m\ge2$, the inequality $k_{m+1}\ge2b_m+DL_m$ implies $\beta^{b_m-k_{m+1}}\le e^{-10L_m}$. Also $L_m\ge1.75^{m-2}L_2$. Thus the sum of the decrements in (sal:floor-recurrence) is at most $$\pi\beta^{k_1-k_2}+2\pi e^{-L_2}
+\end{equation}$$ For $m\ge2$, the inequality $k_{m+1}\ge2b_m+DL_m$ implies $\beta^{b_m-k_{m+1}}\le e^{-10L_m}$. Also $L_m\ge1.75^{m-2}L_2$. Thus the sum of the decrements in (5.10) is at most $$\pi\beta^{k_1-k_2}+2\pi e^{-L_2}
  +\sum_{r=0}^{\infty}
    \left(\pi e^{-10\cdot1.75^rL_2}
-         +2\pi e^{-1.75^{r+1}L_2}\right).$$ This tends to zero as $k_2\to\infty$ along the chosen sequence. Choose $k_2$ so that this sum is less than $\gamma_1/10$, and so that $2e^{-L_2}$ and $e^{-10L_2}$ are at most $\gamma_1/(4\pi)$. These requirements are compatible with the earlier lower thresholds. Now fix $k_2$ and the resulting sequence, and put $\gamma=\gamma_1/2$. Equations (sal:cosine-floor)–(sal:small-errors) follow. Finally, $k_m$ is increasing and every factor $\beta^{k_m}-\beta^{-k_m}$ is at least its first factor $A_1>1$, so $A_m\ge1$. ◻
+         +2\pi e^{-1.75^{r+1}L_2}\right).$$ This tends to zero as $k_2\to\infty$ along the chosen sequence. Choose $k_2$ so that this sum is less than $\gamma_1/10$, and so that $2e^{-L_2}$ and $e^{-10L_2}$ are at most $\gamma_1/(4\pi)$. These requirements are compatible with the earlier lower thresholds. Now fix $k_2$ and the resulting sequence, and put $\gamma=\gamma_1/2$. Equations (5.5)–(5.6) follow. Finally, $k_m$ is increasing and every factor $\beta^{k_m}-\beta^{-k_m}$ is at least its first factor $A_1>1$, so $A_m\ge1$. ◻
 
 ### The loss in the cosine products
 
@@ -332,54 +331,54 @@ Fix the sequence furnished by Lemma 5.2. Constants denoted by $C$ below may cha
  \qquad S_m=\sum_{j\le0}f(u_{m,j}).$$ Each $S_m$ is finite: its terms have a geometrically decaying tail because $u_{m,j}\to0$ as $j\to-\infty$ and $f(u)=O(u^2)$ near zero. The next estimate controls the entire negative-power contribution even though $A_m$ becomes large.
 
 **Lemma 5.3**. *For the sequence in Lemma 5.2, $S_m=o(L_m)$. Furthermore, with $\eta=.01$, for $m\ge2$ and $n\ge0$, $$\begin{equation}
-\label{sal:total-loss}
+\tag{5.11}
  \sum_{j\le n}f(u_{m,j})
        \le(2+\eta)S_m+Cn\delta_m^2.
 \end{equation}$$*
 
 *Proof.* We first record a perturbation estimate. If $|\cos(\pi u)|\ge\gamma$ and $|v|\le\gamma/(2\pi)$, then $$\begin{equation}
-\label{sal:taylor}
+\tag{5.12}
  f(u+v)\le(1+\eta)f(u)+Cv^2.
-\end{equation}$$ Indeed, the absolute cosine is at least $\gamma/2$ along the segment from $u$ to $u+v$, so $f''$ is bounded there. Also $$|f'(u)|\le\frac{\pi}{\gamma}\sqrt{2f(u)},$$ because $1-|\cos(\pi u)|^2\le2f(u)$. Taylor’s formula and $|f'(u)v|\le\eta f(u)+Cv^2$ prove (sal:taylor).
+\end{equation}$$ Indeed, the absolute cosine is at least $\gamma/2$ along the segment from $u$ to $u+v$, so $f''$ is bounded there. Also $$|f'(u)|\le\frac{\pi}{\gamma}\sqrt{2f(u)},$$ because $1-|\cos(\pi u)|^2\le2f(u)$. Taylor’s formula and $|f'(u)v|\le\eta f(u)+Cv^2$ prove (5.12).
 
-The function $f$ is even and $1$-periodic. Reflecting positive indices by (sal:trace), and using (sal:small-errors), gives $$\begin{equation}
-\label{sal:reflection-loss}
+The function $f$ is even and $1$-periodic. Reflecting positive indices by (5.2), and using (5.6), gives $$\begin{equation}
+\tag{5.13}
  f(u_{m,i})\le(1+\eta)f(u_{m,-i})+C\delta_m^2
                      \quad(m\ge2,\ i\ge1).
-\end{equation}$$ Summing this inequality proves (sal:total-loss).
+\end{equation}$$ Summing this inequality proves (5.11).
 
-To estimate $S_{m+1}$, apply (sal:taylor) to (sal:shift), with base point $u_{m,j+k}$ and $v=-u_{m,j-k}$, where $k=k_{m+1}$. The cosine floor holds at every base point, including those with positive index. The squared perturbations have a geometric sum, so $$\begin{align*}
+To estimate $S_{m+1}$, apply (5.12) to (5.9), with base point $u_{m,j+k}$ and $v=-u_{m,j-k}$, where $k=k_{m+1}$. The cosine floor holds at every base point, including those with positive index. The squared perturbations have a geometric sum, so $$\begin{align*}
  S_{m+1}
  &\le(1+\eta)\left(S_m+\sum_{i=1}^k f(u_{m,i})\right)
        +C\beta^{2(b_m-k)}\\
  &\le(1+\eta)(2+\eta)S_m+C(1+k\delta_m^2).
-\end{align*}$$ By (sal:growth-initial), $k\delta_m^2\le e^{-.1L_m}\le1$. Therefore $S_{m+1}\le rS_m+C$, where $r=(1.01)(2.01)=2.0301$. The already fixed value $S_2$ is finite, so iteration gives $S_m=O(r^{m-2})$. In contrast, (sal:growth) gives $L_m\ge2.1^{m-3}L_3$ for $m\ge3$. Since $r<2.1$, their ratio tends to zero. ◻
+\end{align*}$$ By (5.3), $k\delta_m^2\le e^{-.1L_m}\le1$. Therefore $S_{m+1}\le rS_m+C$, where $r=(1.01)(2.01)=2.0301$. The already fixed value $S_2$ is finite, so iteration gives $S_m=O(r^{m-2})$. In contrast, (5.4) gives $L_m\ge2.1^{m-3}L_3$ for $m\ge3$. Since $r<2.1$, their ratio tends to zero. ◻
 
 ### Independent blocks of Fourier phases
 
 We now turn the product estimates into sets of almost full $\nu_{1/\beta}$-measure and vanishing Lebesgue measure. The comparison of phase averages under two measures is analogous to the separation argument for Riesz products in (Peyrière 1975, sec. 1.1, Theorem 1.2). Here the needed estimates follow from the independent signs, as we now show. Work on the probability space of independent uniform signs $(\epsilon_\ell)_{\ell\ge0}$, and write $$Y=\sum_{\ell\ge0}\epsilon_\ell\beta^{-\ell},\qquad
  W_{m,n}=\exp(i\pi A_m\beta^nY)\quad(n\ge0).$$ The law of $Y$ is $\nu_{1/\beta}$, supported on $I=[-(1-\beta^{-1})^{-1},(1-\beta^{-1})^{-1}]$. Independence, followed by passage to the limit in the convergent sign series, gives $$\begin{equation}
-\label{sal:expectation}
+\tag{5.14}
  \mathbb EW_{m,n}=\prod_{j=-\infty}^n\cos(\pi u_{m,j}).
 \end{equation}$$ This is a nonzero real number; the negative-index tail has a convergent sum of logarithmic losses.
 
 Set $$J_m=\lfloor e^{1.5L_m}\rfloor,\qquad
  H_m=\lceil b_m+DL_m\rceil,$$ $$\mathcal N_m=\{H_m+s(2H_m+1):s\in\mathbb Z_{\ge0}\}\cap[0,J_m],$$ and let $M_m=|\mathcal N_m|$. All subsequent estimates concern sufficiently large $m$. Since $H_m\le K_m\le e^{.75L_m}$, $$\begin{equation}
-\label{sal:block-count}
+\tag{5.15}
  e^{.7L_m}\le M_m\le J_m+1.
 \end{equation}$$ Lemma 5.3 and $J_m\delta_m^2\le e^{-.5L_m}$ show that $$\begin{equation}
-\label{sal:mean-lower}
+\tag{5.16}
  |\mathbb EW_{m,n}|\ge e^{-L_m/20}
              \quad(0\le n\le J_m).
 \end{equation}$$
 
 For $n\in\mathcal N_m$, retain only the signs whose indices lie in $[n-H_m,n+H_m]$, and define $$\begin{equation}
-\label{sal:window-phase}
+\tag{5.17}
  \widetilde W_{m,n}
  =(-1)^{\sum_{j=H_m+1}^nT_{m,j}}
    \exp\left(i\pi\sum_{\ell=n-H_m}^{n+H_m}
                       u_{m,n-\ell}\epsilon_\ell\right).
-\end{equation}$$ The integer sum in the prefactor is empty when $n=H_m$. To explain this approximation, expand the exponent of $W_{m,n}$ as $\pi\sum_{j\le n}u_{m,j}\epsilon_{n-j}$. For $j>H_m$, replace $u_{m,j}$ by its integer trace $T_{m,j}$; the resulting factor is deterministic because $e^{i\pi T_{m,j}\epsilon_{n-j}}=(-1)^{T_{m,j}}$. For $j<-H_m$, drop the term. The remaining indices are exactly those in (sal:window-phase).
+\end{equation}$$ The integer sum in the prefactor is empty when $n=H_m$. To explain this approximation, expand the exponent of $W_{m,n}$ as $\pi\sum_{j\le n}u_{m,j}\epsilon_{n-j}$. For $j>H_m$, replace $u_{m,j}$ by its integer trace $T_{m,j}$; the resulting factor is deterministic because $e^{i\pi T_{m,j}\epsilon_{n-j}}=(-1)^{T_{m,j}}$. For $j<-H_m$, drop the term. The remaining indices are exactly those in (5.17).
 
 The difference of the two phase angles, after these replacements, is a sum of independent mean-zero signs. The inequality $|e^{ix}-e^{iy}|\le|x-y|$ therefore gives $$\begin{align}
  \|W_{m,n}-\widetilde W_{m,n}\|_2^2
@@ -387,24 +386,24 @@ The difference of the two phase angles, after these replacements, is a sum of in
        \sum_{j=H_m+1}^n|u_{m,j}-T_{m,j}|^2
                   +\sum_{j<-H_m}|u_{m,j}|^2\right)\notag\\
  &\le C\left(\beta^{2(b_m-H_m)}+n\delta_m^2\right)
- \le Ce^{-L_m/2}.\label{sal:window-error}
-\end{align}$$ Here (sal:trace) bounds the first summand by a geometric tail and a contribution $C n\delta_m^2$; the other sum is itself a geometric tail. Finally, $D\log\beta=10$ and $n\le J_m$ give the last inequality. All norms in (sal:window-error) refer to the sign probability space. The windows belonging to consecutive members of $\mathcal N_m$ are disjoint, so the variables $\widetilde W_{m,n}$ are independent.
+ \le Ce^{-L_m/2}.\tag{5.18}
+\end{align}$$ Here (5.2) bounds the first summand by a geometric tail and a contribution $C n\delta_m^2$; the other sum is itself a geometric tail. Finally, $D\log\beta=10$ and $n\le J_m$ give the last inequality. All norms in (5.18) refer to the sign probability space. The windows belonging to consecutive members of $\mathcal N_m$ are disjoint, so the variables $\widetilde W_{m,n}$ are independent.
 
-*Proof of Theorem 5.1.* For $n\in\mathcal N_m$, let $\sigma_{m,n}\in\{-1,1\}$ be the sign of the real expectation in (sal:expectation). Define the continuous function $$F_m(y)=\frac1{M_m}\sum_{n\in\mathcal N_m}
-                       \sigma_{m,n}e^{i\pi A_m\beta^ny}.$$ Its mean at $Y$ is real and, by (sal:mean-lower), $a_m:=\mathbb EF_m(Y)\ge e^{-L_m/20}$. The corresponding average of the independent variables $\sigma_{m,n}\widetilde W_{m,n}$ has centered $L^2$ norm at most $M_m^{-1/2}$, since each variable has modulus one. By the triangle inequality and (sal:window-error), $$\begin{equation}
-\label{sal:concentration}
+*Proof of Theorem 5.1.* For $n\in\mathcal N_m$, let $\sigma_{m,n}\in\{-1,1\}$ be the sign of the real expectation in (5.14). Define the continuous function $$F_m(y)=\frac1{M_m}\sum_{n\in\mathcal N_m}
+                       \sigma_{m,n}e^{i\pi A_m\beta^ny}.$$ Its mean at $Y$ is real and, by (5.16), $a_m:=\mathbb EF_m(Y)\ge e^{-L_m/20}$. The corresponding average of the independent variables $\sigma_{m,n}\widetilde W_{m,n}$ has centered $L^2$ norm at most $M_m^{-1/2}$, since each variable has modulus one. By the triangle inequality and (5.18), $$\begin{equation}
+\tag{5.19}
  \|F_m(Y)-a_m\|_2
        \le M_m^{-1/2}+Ce^{-L_m/4}.
 \end{equation}$$ Subtracting the means of the approximation errors introduces at most a factor two, included in $C$.
 
 On the other hand, the same average is small in Lebesgue $L^2(I)$. Write its frequencies in increasing order as $\xi_1<\cdots<\xi_{M_m}$. Since $A_m\ge1$ and their exponents are distinct nonnegative integers, $\xi_{r+1}-\xi_r\ge\pi(\beta-1)$. Thus $|\xi_r-\xi_s|\ge\pi(\beta-1)|r-s|$ and $$\left|\int_I e^{i(\xi_r-\xi_s)y}\,dy\right|
        \le\frac2{|\xi_r-\xi_s|}\quad(r\ne s).$$ Expanding the square and summing by the rank difference yields $$\begin{equation}
-\label{sal:lebesgue-average}
+\tag{5.20}
  \int_I|F_m(y)|^2\,dy
        \le C\frac{1+\log M_m}{M_m}.
 \end{equation}$$
 
-Consider the compact sets $$E_m=\{y\in I:\operatorname{Re}F_m(y)\ge\tfrac12e^{-L_m/20}\}.$$ Chebyshev’s inequality, (sal:concentration), and (sal:block-count) imply $$1-\nu_{1/\beta}(E_m)
+Consider the compact sets $$E_m=\{y\in I:\operatorname{Re}F_m(y)\ge\tfrac12e^{-L_m/20}\}.$$ Chebyshev’s inequality, (5.19), and (5.15) imply $$1-\nu_{1/\beta}(E_m)
  \le4e^{L_m/10}\left(M_m^{-1/2}+Ce^{-L_m/4}\right)^2
  \longrightarrow0.$$ Likewise, writing $|E_m|$ for Lebesgue measure, $$|E_m|\le4e^{L_m/10}\int_I|F_m(y)|^2\,dy
        \le C e^{L_m/10}\frac{1+\log M_m}{M_m}
@@ -425,13 +424,13 @@ The final example uses a polynomial with one conjugate pair just outside the uni
 
 Throughout this section, every terminating decimal denotes the corresponding exact rational number. Put $$\begin{equation}
  p(t)=t^{31}-2t^{30}+\sum_{j=0}^{9}(t^{3j+1}-t^{3j}).
- \label{np:polynomial}
+ \tag{6.1}
 \end{equation}$$ The identity $$\begin{equation}
  (t^2+t+1)p(t)=t^{33}-t^{32}-t^{31}-t^{30}-1
- \label{np:relation}
+ \tag{6.2}
 \end{equation}$$ will control the near-cancellations in the trigonometric product.
 
-**Theorem 6.1**. *The polynomial $p$ in (np:polynomial) has a unique real root $\beta\in(1.8392,1.8393)$. This root is not a Pisot number, and $\nu_{1/\beta}$ is singular with respect to Lebesgue measure.*
+**Theorem 6.1**. *The polynomial $p$ in (6.1) has a unique real root $\beta\in(1.8392,1.8393)$. This root is not a Pisot number, and $\nu_{1/\beta}$ is singular with respect to Lebesgue measure.*
 
 We first record the root bounds needed in the proof. The proposition is proved by rational root disks in Section A.1.
 
@@ -441,13 +440,13 @@ We first record the root bounds needed in the proof. The proposition is proved b
   1.0002089<|\alpha|^2<1.0002094,\\
   |\alpha|^{-1}<0.9999.
  \end{gathered}
- \label{np:root-bounds}
+ \tag{6.3}
 \end{equation}$$ The remaining roots are fourteen nonreal conjugate pairs, each of modulus less than $0.994$.*
 
 Write $D=\{\beta,\alpha,\overline\alpha\}$ and let $I$ be the set of remaining roots. The expanding volume factor is $$\begin{equation}
  \mathcal M=\prod_{r\in D}|r|=\beta|\alpha|^2,
  \qquad \log\mathcal M<\log\beta+0.0002094.
- \label{np:mahler}
+ \tag{6.4}
 \end{equation}$$ The last inequality uses $\log(1+u)<u$ for $u>0$.
 
 The root bounds already show that $\beta$ is not Pisot. Indeed, suppose $\beta$ were Pisot, and divide $p$ by its monic minimal polynomial. The quotient is monic and integral, has constant term of absolute value one, and contains $\alpha,\overline\alpha$ among its roots but not $\beta$. The product of the moduli of its roots is greater than one if it has no roots in $I$, and otherwise is at most $1.0002094\cdot0.994<1$. Both conclusions contradict the constant term. It remains to prove singularity.
@@ -457,7 +456,7 @@ The root bounds already show that $\beta$ is not Pisot. Indeed, suppose $\beta$ 
 For a word $a=(a_0,\ldots,a_{N-1})\in\{0,1\}^N$, define $$\begin{equation}
  y_r(a)=\sum_{j=0}^{N-1}a_jr^j\quad(r\in D\cup I),
  \qquad x_r(a)=r^{-N}y_r(a)\quad(r\in D).
- \label{np:word-coordinates}
+ \tag{6.5}
 \end{equation}$$ Vectors indexed by roots are always constrained by $y_{\overline r}=\overline{y_r}$, and a conjugate pair counts as one complex coordinate, or two real coordinates. In particular, the space of all $y$-vectors has real dimension $31$.
 
 **Lemma 6.3**. *All vectors $y(a)$, for all $N$ and all words $a$, belong to a fixed full lattice in this real vector space. Their contracting coordinates $(y_r)_{r\in I}$ and normalized expanding coordinates $(x_r)_{r\in D}$ lie in fixed bounded boxes. The change from $(x_D,y_I)$ to $(y_D,y_I)$ has real Jacobian determinant of absolute value $\mathcal M^N$.*
@@ -472,7 +471,7 @@ To distinguish the word vectors from typical points of these boxes, define the r
   \displaystyle-\sum_{r\in D}\frac{r^{-1-m}}{p'(r)},&m\ge0,
  \end{cases}
  \qquad C_1(m)=C_0(m+3)-C_0(m)+C_0(m-1).
- \label{np:coefficients}
+ \tag{6.6}
 \end{equation}$$ Partial fractions give $$\frac1{p(t)}=\sum_{m\in\mathbb Z}C_0(m)t^m,
  \qquad \max_{r\in I}|r|<|t|<\min_{r\in D}|r|.$$ Thus $C_0$ is the bilateral Laurent coefficient sequence of $1/p$, and both $C_0,C_1$ decay exponentially at both ends. The same inversion by an exponentially decaying two-sided sequence is used by Lind and Schmidt (Lind and Schmidt 1999, Lemma 4.5 and Example 4.7) to construct homoclinic points for algebraic actions. Here the explicit root formula will give characters adapted to the word vectors.
 
@@ -486,22 +485,22 @@ For arbitrary expanding coordinates $x_D$, with $x_\beta\in\mathbb R$ and $x_{\o
  &=Z_{i-3}^{(0,N)}(x)\overline{Z_i^{(0,N)}(x)}Z_{i+1}^{(0,N)}(x),
  \qquad i\in\mathbb Z.
  \end{split}
- \label{np:characters}
+ \tag{6.7}
 \end{equation}$$ These functions have modulus one.
 
 **Lemma 6.4** (Characters at word vectors). *If $b_k=a_{N-1-k}$, then for $A\in\{0,1\}$ and $i\in\mathbb Z$, $$\begin{equation}
  Z_i^{(A,N)}(x(a))
  =\exp\!\left(\pi\mathrm i\sum_{k=0}^{N-1}
                      C_A(k-i)(2b_k-1)\right).
- \label{np:word-character-formula}
+ \tag{6.8}
 \end{equation}$$*
 
-*Proof.* The reversed word gives $x_r(a)=\sum_{k=0}^{N-1}b_kr^{-1-k}$. For each integer $l\ge0$, Lagrange interpolation shows that $$\sum_{r\in D\cup I}\frac{r^l}{p'(r)}$$ is the coefficient of $t^{30}$ in the remainder of $t^l$ modulo $p$, and hence is an integer. Consequently, when $m<0$, the coefficient $-\sum_{r\in D}r^{-1-m}/p'(r)$ differs from $C_0(m)$ by an integer. Its contribution to the exponent with coefficient $2\pi\mathrm i b_k$ is unchanged by this replacement. When $m\ge0$, the coefficients already agree. The second factor in (np:characters) supplies the centering by $-1$, proving the formula for $A=0$. Multiplication of the three characters proves it for $A=1$. ◻
+*Proof.* The reversed word gives $x_r(a)=\sum_{k=0}^{N-1}b_kr^{-1-k}$. For each integer $l\ge0$, Lagrange interpolation shows that $$\sum_{r\in D\cup I}\frac{r^l}{p'(r)}$$ is the coefficient of $t^{30}$ in the remainder of $t^l$ modulo $p$, and hence is an integer. Consequently, when $m<0$, the coefficient $-\sum_{r\in D}r^{-1-m}/p'(r)$ differs from $C_0(m)$ by an integer. Its contribution to the exponent with coefficient $2\pi\mathrm i b_k$ is unchanged by this replacement. When $m\ge0$, the coefficients already agree. The second factor in (6.7) supplies the centering by $-1$, proving the formula for $A=0$. Multiplication of the three characters proves it for $A=1$. ◻
 
 The corresponding stationary model uses independent fair bits $(b_k)_{k\in\mathbb Z}$ and the unit random variables $$\begin{equation}
  \mathcal Z_i^{(A)}=
  \exp\!\left(\pi\mathrm i\sum_{k\in\mathbb Z}C_A(k-i)(2b_k-1)\right).
- \label{np:stationary}
+ \tag{6.9}
 \end{equation}$$ The series converges absolutely. Independence gives the real moments $$\begin{equation}
  \begin{split}
  P_A&=\mathbb E\mathcal Z_i^{(A)}
@@ -512,7 +511,7 @@ The corresponding stationary model uses independent fair bits $(b_k)_{k\in\mathb
    &=\prod_{m\in\mathbb Z}\cos\bigl(\pi(C_A(m)\pm C_B(m+k))\bigr),
  \qquad k\ge0.
  \end{split}
- \label{np:scalar-products}
+ \tag{6.10}
 \end{equation}$$
 
 ### A predictor with a positive mean gain
@@ -529,13 +528,13 @@ The weakly expanding pair produces long decaying tails in $C_0$. Some shifted ta
            w_{ks}(\mathcal Z_{i-k}^{(0)})^{1-2s},\\
  \mathcal L_i&=\operatorname{Re}(\mathcal Z_i^{(0)}\mathcal G_i).
  \end{split}
- \label{np:predictor}
+ \tag{6.11}
 \end{equation}$$
 
 **Proposition 6.5** (Predictor estimates). *There exist weights $w_{ks}\in10^{-9}\mathbb Z$, indexed by $30\le k\le2000$ and $s\in\{0,1\}$, such that $$\begin{equation}
  0.001+0.0055+\sum_{k,s}|w_{ks}|
    =\frac{198442946}{10^9}<x_*:=0.199
- \label{np:weight-sum}
+ \tag{6.12}
 \end{equation}$$ and, in the stationary model, $$\begin{equation}
  \begin{gathered}
  \mathbb E\mathcal L_i>0.000210,\qquad
@@ -543,7 +542,7 @@ The weakly expanding pair produces long decaying tails in $C_0$. Some shifted ta
  \left|\mathbb E\bigl[(\mathcal Z_i^{(0)})^2\mathcal G_i^2\bigr]\right|
      <0.000007.
  \end{gathered}
- \label{np:moment-estimates}
+ \tag{6.13}
 \end{equation}$$ In particular, $|G_i^{(N)}(x)|\le x_*$ for every $N,i,x$, and $|\mathcal G_i|\le x_*$ for every bit sequence.*
 
 We fix weights supplied by Proposition 6.5. Their exact rational construction is given in Section A.2, and the moment bounds are proved in Section A.4.
@@ -554,19 +553,19 @@ The next two subsections construct a positive product whose logarithm has a posi
 
 Choose a fixed integer $i_0\ge1$ so that $$\begin{equation}
  \frac{0.1\beta^{i_0}}{|p'(\beta)|}>1.
- \label{np:initial-index}
+ \tag{6.14}
 \end{equation}$$ For a word length $N$, use every complete block $$B_q=\{i_0+22q,\ldots,i_0+22q+20\}\subseteq\{0,\ldots,N-1\},
  \qquad q\ge0,$$ and write $J_N$ for their union. Thus each block has $21$ indices and consecutive blocks are separated by one unused index.
 
-The near-relation (np:relation) dictates which signed digit patterns need to be retained when integrating a block. For a pattern $(d_i)_{i\in B_q}\in\{-1,0,1\}^{B_q}$, let $b=\max B_q$ and set $$v_i=\beta^{-i}\sum_{j=i}^{b}d_j\beta^j,\qquad
- v_{b+1}=0.$$ Reading from the largest index downwards gives $v_i=\beta v_{i+1}+d_i$. At the root $\beta$, (np:relation) becomes $$\begin{equation}
+The near-relation (6.2) dictates which signed digit patterns need to be retained when integrating a block. For a pattern $(d_i)_{i\in B_q}\in\{-1,0,1\}^{B_q}$, let $b=\max B_q$ and set $$v_i=\beta^{-i}\sum_{j=i}^{b}d_j\beta^j,\qquad
+ v_{b+1}=0.$$ Reading from the largest index downwards gives $v_i=\beta v_{i+1}+d_i$. At the root $\beta$, (6.2) becomes $$\begin{equation}
  \beta^3-\beta^2-\beta-1=\beta^{-30}.
- \label{np:near-cubic}
+ \tag{6.15}
 \end{equation}$$ In particular, the four digits $[\sigma,-\sigma,-\sigma,-\sigma]$ leave the small normalized remainder $\sigma\beta^{-30}$. We encode these approximate returns by the transitions in Figure 1. The initial state is $0$, and the permitted terminal states are $0,C_+,C_-$. For each sign $\sigma\in\{-1,1\}$, the numerical values assigned to the states are $$\begin{equation}
  0,\qquad A_\sigma:\ \sigma,\qquad
  B_\sigma:\ \sigma(\beta-1),\qquad
  C_\sigma:\ \sigma(\beta^2-\beta-1).
- \label{np:state-values}
+ \tag{6.16}
 \end{equation}$$ A pattern is called *admissible* if every transition is allowed and its terminal state is permitted.
 
 **Figure 1:** Admissible digits, read from high exponents to low exponents. There are two copies of the three nonzero states, one for each sign $\sigma$, sharing state $0$. Edge labels are digits; double circles mark permitted terminal states. A return to $0$ may be followed by either sign.
@@ -574,13 +573,13 @@ The near-relation (np:relation) dictates which signed digit patterns need to be 
 Let $o(d)=\#\{i:d_i\ne0\}$. At a position $i$ of a block, define $$\begin{equation}
  \eta_i=\sum_{\substack{d\text{ admissible}\\d_i\ne0}}
                   \frac{x_*^{o(d)-2}}{o(d)}.
- \label{np:damping}
+ \tag{6.17}
 \end{equation}$$ The same coefficients are repeated in every block. An admissible nonzero pattern has at least three nonzero digits, so all summands are well defined.
 
 **Lemma 6.6** (Cost of admissible patterns). *Set $$\begin{equation}
  S_*=\left(1+\frac{2x_*^4}{1-x_*^2}\right)^{18}
        \left(1+\frac{2x_*^3}{1-x_*^2}\right)-1.
- \label{np:pattern-cost}
+ \tag{6.18}
 \end{equation}$$ Then $S_*<0.081$, and $$\begin{equation}
  \begin{gathered}
  \sum_{\substack{d\text{ admissible}\\o(d)>0}}x_*^{o(d)}\le S_*,
@@ -588,20 +587,20 @@ Let $o(d)=\#\{i:d_i\ne0\}$. At a position $i$ of a block, define $$\begin{equati
  \frac{\overline\eta}{1-S_*/3}<0.101,
  \qquad \overline\eta=\frac1{21}\sum_{i\in B_q}\eta_i.
  \end{gathered}
- \label{np:damping-estimates}
+ \tag{6.19}
 \end{equation}$$*
 
 *Proof.* A completed excursion from $0$ to $0$ has the digit string $$[\sigma,-\sigma,-\sigma,(0,-\sigma,-\sigma)^l,-\sigma],
- \qquad l\ge0.$$ It has $4+2l$ nonzero digits and can begin in at most $18$ positions of a block. An optional final excursion ending at $C_\sigma$ has the same form without the last digit; its sign and length determine its starting position. Ignoring incompatibilities between these choices overcounts the admissible patterns and gives (np:pattern-cost). At $x_*=0.199$, the two fractions in that expression are less than $0.00327$ and $0.01642$. The inequality $(1+a)^{18}\le(1-18a)^{-1}$, valid for $0\le18a<1$, proves $S_*<0.081$ by rational arithmetic.
+ \qquad l\ge0.$$ It has $4+2l$ nonzero digits and can begin in at most $18$ positions of a block. An optional final excursion ending at $C_\sigma$ has the same form without the last digit; its sign and length determine its starting position. Ignoring incompatibilities between these choices overcounts the admissible patterns and gives (6.18). At $x_*=0.199$, the two fractions in that expression are less than $0.00327$ and $0.01642$. The inequality $(1+a)^{18}\le(1-18a)^{-1}$, valid for $0\le18a<1$, proves $S_*<0.081$ by rational arithmetic.
 
-Since $o(d)\ge3$, each $\eta_i x_*^2\le S_*/3$. Summing (np:damping) over positions gives $\sum_i\eta_i\le S_*/x_*^2$. Thus $$\frac{\overline\eta}{1-S_*/3}
+Since $o(d)\ge3$, each $\eta_i x_*^2\le S_*/3$. Summing (6.17) over positions gives $\sum_i\eta_i\le S_*/x_*^2$. Thus $$\frac{\overline\eta}{1-S_*/3}
  \le\frac{0.081}{21(0.199)^2(1-0.081/3)}<0.101.$$ ◻
 
 For the moment fix $N$, and abbreviate $Z_i=Z_i^{(0,N)}$, $G_i=G_i^{(N)}$, and $x_i=|G_i|$. Define $$\begin{equation}
  h_i=1-\eta_i x_i^2,\qquad
  F_i=h_i\bigl(1+(1-x_i^2)(Z_iG_i+\overline{Z_iG_i})\bigr),
  \qquad i\in J_N.
- \label{np:factors}
+ \tag{6.20}
 \end{equation}$$ These factors are bounded above and bounded away from zero uniformly in $N,i,x_D$. Indeed, $h_i\ge1-S_*/3$, and the other factor is at least $1-2x_*>0$.
 
 **Proposition 6.7** (Bounded integral). *For every $N$ and every fixed complex coordinate $x_\alpha$, $$\begin{equation}
@@ -609,34 +608,34 @@ For the moment fix $N$, and abbreviate $Z_i=Z_i^{(0,N)}$, $G_i=G_i^{(N)}$, and $
  \le\int_\mathbb R\psi(x_\beta)\,dx_\beta,
  \qquad
  \psi(v)=\left(\frac{\sin(\pi v/10)}{\pi v/10}\right)^2,
- \label{np:integral-bound}
+ \tag{6.21}
 \end{equation}$$ where $\psi(0)=1$.*
 
 *Proof.* We use the Fourier convention $e^{2\pi\mathrm i\xi x_\beta}$. The nonnegative integrable function $\psi$ has Fourier transform supported in $[-0.1,0.1]$, hence in $[-1,1]$. On suppressing the common frequency factor $-1/p'(\beta)$, the frequency of $Z_i$ is $\beta^i$. Every phase appearing in $G_i$ has frequency of absolute value at most $\beta^{i-30}$. For the type-1 term this follows from $$\bigl|\beta^{i-33}(\beta^{-3}-1+\beta)\bigr|\le\beta^{i-30}.$$ We call these predictor frequencies slow. Expanding a factor $F_i$ gives monomials with one fast digit $d_i\in\{-1,0,1\}$, corresponding to $Z_i^{d_i}$, and at most five slow frequencies: two from $h_i$, two from $1-|G_i|^2$, and one from $G_i$ or its conjugate.
 
-Expand the last block according to its fast digits, keeping all earlier factors for the moment. We first show that every inadmissible pattern has zero integral, even after multiplication by those earlier factors. Expand the latter and all slow pieces into monomials. If the current index is $i$, the fast sum accumulated from the top of the last block, divided by $\beta^i$, follows the recurrence $v\mapsto\beta v+d_i$. By (np:near-cubic), each allowed transition agrees with the state values (np:state-values) up to an injected error of absolute value at most $\beta^{-30}$. The propagated error, including at a first forbidden step, is bounded by $$\begin{equation}
+Expand the last block according to its fast digits, keeping all earlier factors for the moment. We first show that every inadmissible pattern has zero integral, even after multiplication by those earlier factors. Expand the latter and all slow pieces into monomials. If the current index is $i$, the fast sum accumulated from the top of the last block, divided by $\beta^i$, follows the recurrence $v\mapsto\beta v+d_i$. By (6.15), each allowed transition agrees with the state values (6.16) up to an injected error of absolute value at most $\beta^{-30}$. The propagated error, including at a first forbidden step, is bounded by $$\begin{equation}
  \frac{\beta^{-30}\beta^{21}}{\beta-1}<0.005.
- \label{np:recurrence-error}
+ \tag{6.22}
 \end{equation}$$
 
-At a first forbidden step, the ideal absolute value is at least $\beta(\beta-1)$ for a departure from $A_\sigma$ or $B_\sigma$, and at least $2$ for a departure from $C_\sigma$. After (np:recurrence-error), it is greater than $1.5$. All lower fast digits together contribute at most $(\beta-1)^{-1}<1.192$ in the same units. If instead all transitions are allowed but the terminal state is $A_\sigma$ or $B_\sigma$, the absolute value at the bottom index $i$ is at least $\beta-1-0.005$. The one-index gap then bounds the earlier fast terms by $1/(\beta(\beta-1))<0.649$.
+At a first forbidden step, the ideal absolute value is at least $\beta(\beta-1)$ for a departure from $A_\sigma$ or $B_\sigma$, and at least $2$ for a departure from $C_\sigma$. After (6.22), it is greater than $1.5$. All lower fast digits together contribute at most $(\beta-1)^{-1}<1.192$ in the same units. If instead all transitions are allowed but the terminal state is $A_\sigma$ or $B_\sigma$, the absolute value at the bottom index $i$ is at least $\beta-1-0.005$. The one-index gap then bounds the earlier fast terms by $1/(\beta(\beta-1))<0.649$.
 
 In either case, all slow terms, including those from earlier blocks, contribute at most $$\begin{equation}
  \frac{5\beta^{-30}\beta^{21}}{\beta-1}<0.025
- \label{np:slow-error}
+ \tag{6.23}
 \end{equation}$$ relative to $\beta^i$. To see this, sum at most five frequencies of size $\beta^{j-30}$ over indices $j$ no larger than the top of the last block; that top is at most $i+20$. Thus the full frequency has absolute value greater than $0.1\beta^i/|p'(\beta)|>1$. Its integral against $\psi$ is zero.
 
 After removing these zero integrals, the last block contributes $\prod_{i\in B_q}h_i$ times the sum over admissible fast patterns. The zero pattern contributes one. A nonzero pattern has absolute value at most $\prod_{d_i\ne0}x_i$, since $0\le1-x_i^2\le1$. The arithmetic–geometric mean inequality gives $$\prod_{d_i\ne0}x_i
- \le x_*^{o(d)-2}\frac1{o(d)}\sum_{d_i\ne0}x_i^2.$$ The absolute value of the retained pattern sum is therefore at most $1+\sum_{i\in B_q}\eta_i x_i^2$. Writing $t_i=\eta_i x_i^2$, we have $0\le t_i<1$ and $$\prod_{i\in B_q}(1-t_i)\left(1+\sum_{i\in B_q}t_i\right)\le1;$$ for example, use $\prod(1-t_i)\le\exp(-\sum t_i)$. Since $\psi$ and all earlier factors are nonnegative, removing the last block can only increase the upper bound for the integral. Repeat with the preceding blocks to obtain (np:integral-bound). ◻
+ \le x_*^{o(d)-2}\frac1{o(d)}\sum_{d_i\ne0}x_i^2.$$ The absolute value of the retained pattern sum is therefore at most $1+\sum_{i\in B_q}\eta_i x_i^2$. Writing $t_i=\eta_i x_i^2$, we have $0\le t_i<1$ and $$\prod_{i\in B_q}(1-t_i)\left(1+\sum_{i\in B_q}t_i\right)\le1;$$ for example, use $\prod(1-t_i)\le\exp(-\sum t_i)$. Since $\psi$ and all earlier factors are nonnegative, removing the last block can only increase the upper bound for the integral. Repeat with the preceding blocks to obtain (6.21). ◻
 
 ### A typical exponential gain
 
-We now evaluate the same factors in the stationary model, replacing $Z_i,G_i$ in (np:factors) by $\mathcal Z_i^{(0)},\mathcal G_i$; denote the resulting factors by $\mathcal F_i$. The damping coefficients remain periodic with period $22$, and are used at the same $21$ positions per period.
+We now evaluate the same factors in the stationary model, replacing $Z_i,G_i$ in (6.20) by $\mathcal Z_i^{(0)},\mathcal G_i$; denote the resulting factors by $\mathcal F_i$. The damping coefficients remain periodic with period $22$, and are used at the same $21$ positions per period.
 
 **Lemma 6.8** (A logarithmic estimate). *For $0\le x\le x_*$ and $|u|\le2x$, $$\begin{equation}
  \log(1+(1-x^2)u)\ge u-\frac{u^2}{2}-C_*x^3,
  \qquad C_*:=\frac2{3\sqrt{1-x_*^2}}.
- \label{np:log-bound}
+ \tag{6.24}
 \end{equation}$$*
 
 *Proof.* The assertion is immediate for $x=0$. Otherwise let $D_x(u)=u-u^2/2-\log(1+(1-x^2)u)$. Its derivative is $$D_x'(u)=\frac{x^2-x^2u-(1-x^2)u^2}{1+(1-x^2)u}.$$ For $u\ge0$, this is at most the positive part of $x^2-(1-x^2)u^2$. Integrating that positive part on $[0,\infty)$ gives $2x^3/(3\sqrt{1-x^2})\le C_*x^3$. On $[-2x,0]$, the only possible interior critical point is a minimum, so the maximum is at an endpoint. We have $D_x(0)=0$, whereas $$\frac{d}{dx}D_x(-2x)
@@ -645,7 +644,7 @@ We now evaluate the same factors in the stationary model, replacing $Z_i,G_i$ in
 **Proposition 6.9** (Growth on typical words). *For uniformly distributed words $a\in\{0,1\}^N$, $$\begin{equation}
  \Pr\left\{\sum_{i\in J_N}\log F_i(x(a))>0.000220N\right\}
  \longrightarrow1.
- \label{np:typical-gain-bound}
+ \tag{6.25}
 \end{equation}$$*
 
 *Proof.* Apply Lemma 6.8 with $x=|\mathcal G_i|$ and $u=2\mathcal L_i$. The identity $$2\mathbb E\mathcal L_i^2
@@ -663,7 +662,7 @@ We now evaluate the same factors in the stationary model, replacing $Z_i,G_i$ in
  &>\frac{21}{22}\bigl(2(0.000210)-1.237(0.000145)-0.000007\bigr)
    >0.000222.
  \end{split}
- \label{np:mean-gain}
+ \tag{6.26}
 \end{equation}$$
 
 For completeness, we justify passage from this mean to finite words. Truncate each sequence $C_A$ to $[-H,H]$, for a fixed integer $H$. The stationary logarithmic block sums formed from these truncated sequences depend on finitely many bits. They are uniformly bounded, have the same mean from block to block, and are independent when their blocks are sufficiently far apart. The variance of an average of $Q$ such block sums is therefore $O_H(Q^{-1})$. Their averages converge in probability to their means.
@@ -673,7 +672,7 @@ Absolute summability of $C_0,C_1$ makes the truncated characters uniformly close
 
 Couple the reversed word bits to $(b_0,\ldots,b_{N-1})$ in this stationary sequence. For fixed $H$, the truncated finite and stationary characters used in a factor agree whenever $H+2000\le i\le N-1-H$. Only a number of boundary indices depending on $H$, not on $N$, remain. The same uniform approximation thus shows $$\frac1N\left(
    \sum_{i\in J_N}\log F_i(x(a))
-       -\sum_{i\in J_N}\log\mathcal F_i\right)\longrightarrow0$$ uniformly over the coupled bit sequences. Together with (np:mean-gain), this proves (np:typical-gain-bound). ◻
+       -\sum_{i\in J_N}\log\mathcal F_i\right)\longrightarrow0$$ uniformly over the coupled bit sequences. Together with (6.26), this proves (6.25). ◻
 
 ### Counting typical vectors and proving singularity
 
@@ -683,31 +682,31 @@ The integral bound applies to continuous coordinates, whereas Proposition 6.9 c
  \left|\sum_{i\in J_N}\log F_i(x'_D)
        -\sum_{i\in J_N}\log F_i(x_D(a))\right|\le C_{\mathrm{thick}},
  \qquad x'_r=r^{-N}y'_r\quad(r\in D).
- \label{np:thickening-bound}
+ \tag{6.27}
 \end{equation}$$*
 
 *Proof.* Choose $\rho\le1$ smaller than half the minimum distance between distinct points of the lattice. A coordinate change of size at most one in $y$ changes the exponent of $Z_j^{(0,N)}$ by at most $$2\pi\sum_{r\in D}\frac{|r|^{j-N}}{|p'(r)|}.$$ Every character occurring in $F_i$, including those in the type-1 term of the predictor, has index at most $i$. The logarithm of $F_i$ is a uniformly Lipschitz function of these unit phases, since the coefficient sums and damping coefficients are bounded and $F_i$ is uniformly positive. Its variation is therefore at most a fixed constant times $\sum_{r\in D}|r|^{i-N}$. Finally, $$\sum_{i\in J_N}|r|^{i-N}
  \le\sum_{i=0}^{N-1}|r|^{i-N}
  <\frac1{|r|-1}\qquad(r\in D).$$ This proves a bound independent of $N$. ◻
 
-*Proof of Theorem 6.1.* The root assertion and the fact that $\beta$ is not Pisot were proved above. Call a word typical if it satisfies the inequality in (np:typical-gain-bound), and let $\mathcal Y_N$ be the set of distinct vectors $y(a)$ obtained from typical words. Typical words have probability tending to one. Lemma 6.10 implies that, for all sufficiently large $N$, the product $\prod_{i\in J_N}F_i$ is at least $\exp(0.000216N)$ throughout each of the disjoint balls about $\mathcal Y_N$.
+*Proof of Theorem 6.1.* The root assertion and the fact that $\beta$ is not Pisot were proved above. Call a word typical if it satisfies the inequality in (6.25), and let $\mathcal Y_N$ be the set of distinct vectors $y(a)$ obtained from typical words. Typical words have probability tending to one. Lemma 6.10 implies that, for all sufficiently large $N$, the product $\prod_{i\in J_N}F_i$ is at least $\exp(0.000216N)$ throughout each of the disjoint balls about $\mathcal Y_N$.
 
 All these balls lie in fixed bounded boxes in $(x_D,y_I)$ coordinates, enlarged from those of Lemma 6.3. In the real expanding coordinate one may take $|x_\beta|\le3$. The function $\psi$ has a positive minimum on $[-3,3]$. Integrating first in $x_\beta$, Proposition 6.7 bounds the integral of the product over this fixed box by a constant independent of $N$. The product does not depend on $y_I$. Changing back to $y$ coordinates contributes the Jacobian $\mathcal M^N$. Comparing with the disjoint balls, each of the same positive volume, gives $$\begin{equation}
  \#\mathcal Y_N\le C_{\mathrm{count}}
        \exp\bigl((\log\mathcal M-0.000216)N\bigr)
- \label{np:count}
+ \tag{6.28}
 \end{equation}$$ for a constant $C_{\mathrm{count}}$.
 
-Let $\mu$ be the law of $\sum_{k\ge0}b_k\beta^{-k}$ for independent fair bits. By reversal in (np:word-coordinates), its length-$N$ prefix has the distribution of $\beta x_\beta(a)$. Projecting $\mathcal Y_N$ to this coordinate cannot increase its cardinality. For each resulting prefix value, attach an interval of length $\beta^{-N}/(1-\beta^{-1})$, which contains all possible remaining tails. Their union $K_N$ is compact, $\mu(K_N)\to1$, and (np:mahler) and (np:count) give $$\begin{equation}
+Let $\mu$ be the law of $\sum_{k\ge0}b_k\beta^{-k}$ for independent fair bits. By reversal in (6.5), its length-$N$ prefix has the distribution of $\beta x_\beta(a)$. Projecting $\mathcal Y_N$ to this coordinate cannot increase its cardinality. For each resulting prefix value, attach an interval of length $\beta^{-N}/(1-\beta^{-1})$, which contains all possible remaining tails. Their union $K_N$ is compact, $\mu(K_N)\to1$, and (6.4) and (6.28) give $$\begin{equation}
  |K_N|\le C_{\mathrm{cover}}\exp\bigl((0.0002094-0.000216)N\bigr)
        =C_{\mathrm{cover}}e^{-0.0000066N}.
- \label{np:cover-bound}
+ \tag{6.29}
 \end{equation}$$ Choose a subsequence $N_j$ with $\mu(K_{N_j})>1-2^{-j}$. Then $\liminf_jK_{N_j}$ has full $\mu$-measure and zero Lebesgue measure. Thus $\mu$ is singular. Finally, $$\sum_{k\ge0}(2b_k-1)\beta^{-k}
  =2\sum_{k\ge0}b_k\beta^{-k}-\frac1{1-\beta^{-1}},$$ so its law $\nu_{1/\beta}$ is an affine image of $\mu$ and is singular as well. ◻
 
 ## A rational certificate for the degree-31 example
 
-This appendix proves the root bounds in Proposition 6.2 and the predictor estimates in Proposition 6.5. The root calculation uses exact rational arithmetic. The moment calculation combines finite rational products with an analytic estimate for their infinite tails. We specify the rounding and the order of operations so that the rational weights in (cert:weights) are completely determined. The accompanying script `verification/verify_degree31.py` implements these instructions using only Python integers and rational fractions; the recurrences below give the complete certificate independently of that implementation. Every terminating decimal in this appendix denotes its exact rational value.
+This appendix proves the root bounds in Proposition 6.2 and the predictor estimates in Proposition 6.5. The root calculation uses exact rational arithmetic. The moment calculation combines finite rational products with an analytic estimate for their infinite tails. We specify the rounding and the order of operations so that the rational weights in (A.7) are completely determined. The accompanying script `verification/verify_degree31.py` implements these instructions using only Python integers and rational fractions; the recurrences below give the complete certificate independently of that implementation. Every terminating decimal in this appendix denotes its exact rational value.
 
 ### Locating all the roots
 
@@ -735,22 +734,22 @@ Recall the polynomial $$p(t)=\sum_{j=0}^{9}(-t^{3j}+t^{3j+1})-2t^{30}+t^{31}.$$ 
 | 9715324892541617145821300300817663390044 | 1019107767839771580294306582422817927060 |
 
 For a complex number write $\|z\|_1=|\Re z|+|\Im z|$ and $\|z\|_\infty=\max(|\Re z|,|\Im z|)$. Exact Horner evaluation gives, at every displayed center, $$\begin{equation}
-\label{cert:residual}
+\tag{A.1}
  |z|<2,\qquad \|p'(z)\|_\infty>1,\qquad
  2\cdot10^{35}\|p(z)\|_1<\|p'(z)\|_\infty.
-\end{equation}$$ Here is an integer prescription for these comparisons. For $q(t)=\sum_{j=0}^d q_jt^j$ and the Gaussian integer $Z=Ez$, initialize $(V,h)=(q_d,1)$ and, for $j=d-1,d-2,\ldots,0$, replace $$h\leftarrow Eh,\qquad V\leftarrow ZV+hq_j.$$ The final value is $q(z)=V/h$. Apply this to $p$ and $p'$, and clear the positive denominators in (cert:residual). Comparisons of squared distances give $|z-z'|>.01$ for distinct centers, including conjugates. Comparisons of coordinates and squared moduli also give $$\begin{equation}
-\label{cert:center-bounds}
+\end{equation}$$ Here is an integer prescription for these comparisons. For $q(t)=\sum_{j=0}^d q_jt^j$ and the Gaussian integer $Z=Ez$, initialize $(V,h)=(q_d,1)$ and, for $j=d-1,d-2,\ldots,0$, replace $$h\leftarrow Eh,\qquad V\leftarrow ZV+hq_j.$$ The final value is $q(z)=V/h$. Apply this to $p$ and $p'$, and clear the positive denominators in (A.1). Comparisons of squared distances give $|z-z'|>.01$ for distinct centers, including conjugates. Comparisons of coordinates and squared moduli also give $$\begin{equation}
+\tag{A.2}
  \begin{gathered}
  1.83928<z_\beta<1.83929,\qquad
  1.0002090<|z_\alpha|^2<1.0002093,\\
  |z|<.9939\quad\hbox{at all other displayed centers}.
  \end{gathered}
-\end{equation}$$ For $|h|=\delta$, the terms of degree at least two in $p(z+h)-p(z)-p'(z)h$ have total modulus at most $$\delta^2\sum_{j=0}^{31}|p_j|3^j<10^{17}\delta^2.$$ Indeed, $|z|<2$ and $\delta<1$, so the binomial expansion gives this bound term by term. By (cert:residual), the constant term is less than $|p'(z)|\delta/2$, whereas the displayed remainder is less than $|p'(z)|\delta/2$. Rouché’s theorem therefore puts exactly one root, counted with multiplicity, in each disk. The disks are disjoint and their number is the degree, so these are all the roots and all are simple. The root in the real-centered disk is real by conjugation. Every other disk misses the real axis, so the remaining roots form fifteen nonreal conjugate pairs. The radius $10^{-35}$ and (cert:center-bounds) imply every bound in Proposition 6.2, including $|1/\alpha|<.9999$.
+\end{equation}$$ For $|h|=\delta$, the terms of degree at least two in $p(z+h)-p(z)-p'(z)h$ have total modulus at most $$\delta^2\sum_{j=0}^{31}|p_j|3^j<10^{17}\delta^2.$$ Indeed, $|z|<2$ and $\delta<1$, so the binomial expansion gives this bound term by term. By (A.1), the constant term is less than $|p'(z)|\delta/2$, whereas the displayed remainder is less than $|p'(z)|\delta/2$. Rouché’s theorem therefore puts exactly one root, counted with multiplicity, in each disk. The disks are disjoint and their number is the degree, so these are all the roots and all are simple. The root in the real-centered disk is real by conjugation. Every other disk misses the real axis, so the remaining roots form fifteen nonreal conjugate pairs. The radius $10^{-35}$ and (A.2) imply every bound in Proposition 6.2, including $|1/\alpha|<.9999$.
 
 ### Rounded coefficient arrays and finite products
 
-The numerical inputs are the sequences $C_0,C_1$ defined in the main text in (np:coefficients). We approximate their single and paired moments $$\begin{equation}
-\label{cert:exact-moments}
+The numerical inputs are the sequences $C_0,C_1$ defined in the main text in (6.6). We approximate their single and paired moments $$\begin{equation}
+\tag{A.3}
  P_A=\prod_{m\in\mathbb Z}\cos(\pi C_A(m)),\qquad
  P_{AB}^{\sigma}(k)=
  \prod_{m\in\mathbb Z}\cos\bigl(\pi(C_A(m)+\sigma C_B(m+k))\bigr),
@@ -760,14 +759,14 @@ We now specify the approximations used to define the weights. Use $$S=10^{30},\q
  \qquad W=10^9.$$ For a real rational $x$ set $$[x]=\frac{\lfloor Sx+1/2\rfloor}{S},$$ and round complex numbers componentwise. Thus, if $x=u/v$ with integers $u,v$ and $v>0$, its rounded numerator is $\lfloor(2Su+v)/(2v)\rfloor$. Additions, subtractions, conjugation, and multiplication by an integer are exact unless brackets are explicitly displayed. Set $$\pi'=\frac{3141592653589793238462643383279}{S}.$$ The inequality $|\pi'-\pi|<1/S$ follows by using $30$ terms of the alternating series for $\arctan(1/5)$ and $10$ for $\arctan(1/239)$ in Machin’s identity $\pi=16\arctan(1/5)-4\arctan(1/239)$. The total remainder bound is $$\frac{16}{61\cdot5^{61}}+\frac4{21\cdot239^{21}}.$$ In particular this verification, too, uses rational arithmetic only.
 
 The contracting and expanding roots are denoted by $I$ and $D$, as in the main text. For each representative center $z$ first form $r_z=[1/p'(z)]$, with $p'(z)$ evaluated exactly. Store a base and a coefficient as follows: $$\begin{equation}
-\label{cert:base-pairs}
+\tag{A.4}
  (a_z,v_z)=
  \begin{cases}
  ([z],r_z),&|z|<1,\\
  ([1/z],-[[1/z]r_z]),&|z|>1.
  \end{cases}
 \end{equation}$$ For a contracting representative, start $v=v_z$ and add $2\Re v$ to $c_0(-1)$, then to $c_0(-2),c_0(-3),\ldots$, replacing $v\leftarrow[va_z]$ after each addition. For an expanding representative do the same on $c_0(0),c_0(1),\ldots$; the multiplier is $1$ for the real root and $2$ for the nonreal representative. All arrays start at zero. Compute $c_0(m)$ on $$-R-K-5\le m\le H+K+5$$ and define, wherever these three entries are present, $$\begin{equation}
-\label{cert:shift-array}
+\tag{A.5}
  c_1(m)=c_0(m+3)-c_0(m)+c_0(m-1).
 \end{equation}$$ These extra endpoint entries ensure that every subsequent use of $c_1$ lies in its defined range. The arrays approximate the sequences $C_0,C_1$ in the main text.
 
@@ -786,10 +785,10 @@ return (g,h)
 Write $g_A(m)=g(c_A(m))$ and $h_A(m)=h(c_A(m))$.
 
 The only expanding root close to the unit circle is $\alpha$ and its conjugate. To treat their long tail, set $$\begin{equation}
-\label{cert:weak-coefficients}
+\tag{A.6}
  a=1/\alpha,\qquad u_0=-a/p'(\alpha),\qquad
  u_1=u_0(a^3-1+1/a).
-\end{equation}$$ Their contribution to $C_A(m)$ for $m\ge H$ is $u_Aa^m+\overline{u_Aa^m}$. Let $(a',u'_0)$ be the pair in (cert:base-pairs) belonging to $z_\alpha$. Compute $$a'_0=1,\qquad a'_{n+1}=[a'a'_n]\quad(0\le n<K),\qquad
+\end{equation}$$ Their contribution to $C_A(m)$ for $m\ge H$ is $u_Aa^m+\overline{u_Aa^m}$. Let $(a',u'_0)$ be the pair in (A.4) belonging to $z_\alpha$. Compute $$a'_0=1,\qquad a'_{n+1}=[a'a'_n]\quad(0\le n<K),\qquad
  u'_1=[u'_0(a'_3-1+[1/a'])].$$ The subscript in $a'_n$ is a power-array index.
 
 For a single moment use $w=u'_A$ and $k=0$. For a paired moment of types $A,B\in\{0,1\}$, sign $\sigma\in\{1,-1\}$, and lag $0\le k\le K$, use $w=u'_A+\sigma[u'_Ba'_k]$. In either case the following calculation returns an approximate moment. It retains the finite factors $-R-k\le m<H$, omits the rapidly convergent negative tail, and treats the positive tail by summing the degree-$2$, $4$, and $6$ terms of $-\log\cos$ through geometric series. Their sum is the variable `pen`; the divisors $2,12,45$ are the corresponding Taylor denominators. To compute $e^{-\texttt{pen}}$, the algorithm first approximates $e^{-\texttt{pen}/32}$ and then squares five times. This tail value is computed first, and the finite factors are then multiplied in increasing order of $m$. Section A.3 bounds all omissions and rounding errors.
@@ -820,7 +819,7 @@ return value
 Denote the outputs by $\widetilde P_A$ and $\widetilde P_{AB}^{\sigma}(k)$, respectively.
 
 We use only lags $30\le k\le2000$. With $s=0$ for $\sigma=1$ and $s=1$ for $\sigma=-1$, put $r=\widetilde P_{00}^{\sigma}(k)$ and set $$\begin{equation}
-\label{cert:weights}
+\tag{A.7}
  w_{ks}=\frac{\operatorname{sgn}(r)}{W}
  \left\lfloor .68W\max(0,|r|-.00026)+\frac12\right\rfloor,
  \qquad 30\le k\le2000.
@@ -829,7 +828,7 @@ We use only lags $30\le k\le2000$. With $s=0$ for $\sigma=1$ and $s=1$ for $\sig
 ### A uniform error bound for the moment calculation
 
 We prove $$\begin{equation}
-\label{cert:delta}
+\tag{A.8}
  |\widetilde P_A-P_A|<\Delta,
  \qquad
  |\widetilde P_{AB}^{\sigma}(k)-P_{AB}^{\sigma}(k)|<\Delta,
@@ -838,21 +837,21 @@ We prove $$\begin{equation}
 
 ##### Coefficient and trigonometric errors.
 
-For $|z|<2.001$, termwise differentiation gives $$|p''(z)|<4\cdot10^{13}.$$ Hence $p'$ changes by less than $4\cdot10^{-22}$ between a center and its root. By (cert:residual), reciprocal differentiation and rounding in (cert:base-pairs) give base errors less than $2/S$ and coefficient errors less than $10^{-21}$. Direct squared modulus comparisons give $|a_z|<1$ and $|v_z|\le1$ for every stored pair. The corresponding exact coefficients have modulus less than $1.001$. Thus each recurrence step $v\leftarrow[va_z]$ propagates the existing error with factor at most $1$ and adds less than $4/S$. There are fewer than $5100$ such steps in any needed entry. Each coefficient-times-power term consequently has error less than $2\cdot10^{-21}$, and $$\begin{equation}
-\label{cert:coefficient-errors}
+For $|z|<2.001$, termwise differentiation gives $$|p''(z)|<4\cdot10^{13}.$$ Hence $p'$ changes by less than $4\cdot10^{-22}$ between a center and its root. By (A.1), reciprocal differentiation and rounding in (A.4) give base errors less than $2/S$ and coefficient errors less than $10^{-21}$. Direct squared modulus comparisons give $|a_z|<1$ and $|v_z|\le1$ for every stored pair. The corresponding exact coefficients have modulus less than $1.001$. Thus each recurrence step $v\leftarrow[va_z]$ propagates the existing error with factor at most $1$ and adds less than $4/S$. There are fewer than $5100$ such steps in any needed entry. Each coefficient-times-power term consequently has error less than $2\cdot10^{-21}$, and $$\begin{equation}
+\tag{A.9}
  |c_0(m)-C_0(m)|<7\cdot10^{-20},\qquad
  |c_1(m)-C_1(m)|<2.1\cdot10^{-19}.
 \end{equation}$$
 
 The finite recurrence also gives the following rational comparisons: $$\begin{equation}
-\label{cert:array-bounds}
+\tag{A.10}
  \begin{gathered}
  \max_{A,m}|c_A(m)|<.847,\qquad
  \max_{m\ge-20}|c_0(m)|<.018,\qquad
  \max_A|u'_A|<.0087,\\
  .8460<\max_{A,m}|c_A(m)|<.8462.
  \end{gathered}
-\end{equation}$$ The maxima here range over the computed entries; use squared moduli for the complex coefficients $u'_A$. To reproduce them, perform the coefficient recurrences in (cert:base-pairs), the additions in (cert:shift-array), and the displayed definition of $u'_1$. These comparisons require neither evaluation of trigonometric functions nor a root-finding routine.
+\end{equation}$$ The maxima here range over the computed entries; use squared moduli for the complex coefficients $u'_A$. To reproduce them, perform the coefficient recurrences in (A.4), the additions in (A.5), and the displayed definition of $u'_1$. These comparisons require neither evaluation of trigonometric functions nor a root-finding routine.
 
 Every later trigonometric input is a sum of at most four of these coefficients, counted with multiplicity. Its error is less than $10^{-18}$, and its rounded angle satisfies $|x|\le13$ and $|y|\le170$. The angle error is less than $4\cdot10^{-18}$. For the Taylor recurrences at a fixed value of $y$, each term-rounding error contributes at most $e^{14}/S$ to the final sum: the subsequent factorial denominators bound the amplification by $\sum_{j\ge0}170^j/(2j)!<e^{14}$. Replacing $x^2$ by $y$ costs at most $100e^{14}/S$, by differentiating the absolute term sums. The omitted Taylor tails at $|x|\le13$ are less than $10^{-30}$. Together these effects give errors below $10^{-20}$ relative to the computed angle, and below $10^{-16}$ relative to the true cosine and sine. In particular every single or paired finite factor has error less than $10^{-15}$.
 
@@ -866,7 +865,7 @@ On the negative side, $|C_0(m)|\le32(.994)^{-1-m}$ for $m<0$, by summing the con
 ##### The geometric tail and its rounding.
 
 Let $w_*=u_A$ in the single case and $w_*=u_A+\sigma u_Ba^k$ in the paired case. Put $U_*=w_*a^H$. The exact sums of the even powers of the weak-root tail are $$\begin{equation}
-\label{cert:geometric-moments}
+\tag{A.11}
  \mu_d=\sum_{n\ge0}(U_*a^n+\overline{U_*a^n})^d
  =\sum_{j=0}^d\binom dj\Re
  \frac{U_*^j\overline{U_*}^{d-j}}{1-a^j\bar a^{d-j}}
@@ -875,7 +874,7 @@ Let $w_*=u_A$ in the single case and $w_*=u_A+\sigma u_Ba^k$ in the paired case.
 
 The power-array errors satisfy $|a'_n-a^n|\le3n/S$. Because $|a|,|a'|>.99$, the formula for $u'_1$ gives errors below $5\cdot10^{-21}$ for both $u'_A$, and $|u_A|\le.00871$. It follows that the computed $U$ has error below $10^{-19}$; its powers through degree $6$ have errors below $10^{-18}$. In each quotient in the algorithm, the numerator error is below $3\cdot10^{-18}$ and the denominator error is below $10^{-28}$. The true and computed denominators have modulus greater than $.00019$: use $$|1-a^j\bar a^{d-j}|\ge1-|a|^d
  >1-(.9999)^2>.00019$$ and the stated rounding error. Hence each quotient error is below $2\cdot10^{-14}$, the error in each computed $\mu_d$ is below $2\cdot10^{-12}$, and $|\mu_d|<4\cdot10^5$ by the same denominator bound. The rounded powers of $\pi'$ through degree $6$ have errors below $10^{-22}$. Consequently `pen` approximates the nonnegative number $$\begin{equation}
-\label{cert:penalty}
+\tag{A.12}
  P=\frac{\pi^2\mu_2}{2}+\frac{\pi^4\mu_4}{12}
        +\frac{\pi^6\mu_6}{45}
 \end{equation}$$ to within $10^{-9}$.
@@ -883,23 +882,23 @@ The power-array errors satisfy $|a'_n-a^n|\le3n/S$. Because $|a|,|a'|>.99$, the 
 For $m\ge H$, the weak coefficient has angle bounded by $$3.142\cdot4\cdot.00871\cdot(.9999)^m
  <.11(.9999)^m.$$ Summing the powers of this bound gives $$P\le\frac{.11^2}{2(1-.9999^2)}
       +\frac{.11^4}{12(1-.9999^4)}
-      +\frac{.11^6}{45(1-.9999^6)}<31.$$ Thus $|\texttt{pen}|<32$ and $|x|<1.1$ in the exponential calculation. The $40$-term exponential recurrence has Taylor remainder less than $10^{-40}$. Its rounding errors, bounded using $e^{1.1}$, are negligible compared with $10^{-9}$. Each squaring amplifies its existing error by at most $3$, since the true intermediate values for the computed penalty are at most $e^{10^{-9}}$. Including the error in (cert:penalty), the returned exponential is within $4\cdot10^{-9}$ of $e^{-P}$.
+      +\frac{.11^6}{45(1-.9999^6)}<31.$$ Thus $|\texttt{pen}|<32$ and $|x|<1.1$ in the exponential calculation. The $40$-term exponential recurrence has Taylor remainder less than $10^{-40}$. Its rounding errors, bounded using $e^{1.1}$, are negligible compared with $10^{-9}$. Each squaring amplifies its existing error by at most $3$, since the true intermediate values for the computed penalty are at most $e^{10^{-9}}$. Including the error in (A.12), the returned exponential is within $4\cdot10^{-9}$ of $e^{-P}$.
 
 ##### The analytic remainder of the tail.
 
 For real $z$ with $|z|\le.11$ one has $$\begin{equation}
-\label{cert:logcos-remainder}
+\tag{A.13}
  \left| -\log\cos z-\frac{z^2}{2}-\frac{z^4}{12}
                          -\frac{z^6}{45}\right|\le.1z^8.
-\end{equation}$$ Here are elementary bounds proving the stated constant. Set $y=z^2$, $h=1-\cos z$, and $h_0=y/2-y^2/24+y^3/720$. Then $0\le h\le y/2$ and $|h-h_0|\le y^4/40320$. In $-\log(1-h)=h+h^2/2+h^3/3+\cdots$, the terms after the third are bounded by $h^4/(4(1-h))<.016y^4$. Substitution of $h_0$ in the first three terms costs less than $.00004y^4$. The terms through degree $3$ are $y/2+y^2/12+y^3/45$; the sum of the absolute values of the remaining coefficients is less than $.03$, so their contribution is less than $.03y^4$ for $0\le y\le.0121$. These bounds imply (cert:logcos-remainder).
+\end{equation}$$ Here are elementary bounds proving the stated constant. Set $y=z^2$, $h=1-\cos z$, and $h_0=y/2-y^2/24+y^3/720$. Then $0\le h\le y/2$ and $|h-h_0|\le y^4/40320$. In $-\log(1-h)=h+h^2/2+h^3/3+\cdots$, the terms after the third are bounded by $h^4/(4(1-h))<.016y^4$. Substitution of $h_0$ in the first three terms costs less than $.00004y^4$. The terms through degree $3$ are $y/2+y^2/12+y^3/45$; the sum of the absolute values of the remaining coefficients is less than $.03$, so their contribution is less than $.03y^4$ for $0\le y\le.0121$. These bounds imply (A.13).
 
-Applying (cert:logcos-remainder) to all weak tail angles gives $$\left|\sum_{m\ge H}-\log\cos
+Applying (A.13) to all weak tail angles gives $$\left|\sum_{m\ge H}-\log\cos
        \bigl(\pi(w_*a^m+\overline{w_*a^m})\bigr)-P\right|
- \le\frac{.1(.11)^8}{1-(.9999)^8}<3\cdot10^{-6}.$$ Both penalties are nonnegative, so the same bound applies to the difference of their exponentials. Combining this with the rounding error, the finite-factor error, and the two omitted ends proves (cert:delta); indeed the sum of the stated errors is below $3.055\cdot10^{-6}$.
+ \le\frac{.1(.11)^8}{1-(.9999)^8}<3\cdot10^{-6}.$$ Both penalties are nonnegative, so the same bound applies to the difference of their exponentials. Combining this with the rounding error, the finite-factor error, and the two omitted ends proves (A.8); indeed the sum of the stated errors is below $3.055\cdot10^{-6}$.
 
 ### Correlation, variance, and the absolute Gram sum
 
-For the rest of the appendix, abbreviate $Z_i=\mathcal Z_i^{(0)}$ and $G_i=\mathcal G_i$ from (np:stationary) and (np:predictor). All expectations are under the stationary law of the two-sided independent bits.
+For the rest of the appendix, abbreviate $Z_i=\mathcal Z_i^{(0)}$ and $G_i=\mathcal G_i$ from (6.9) and (6.11). All expectations are under the stationary law of the two-sided independent bits.
 
 The preceding calculation defines exact rational weights and bounds each moment error uniformly. We next sum those moments to prove the first three estimates of Proposition 6.5. A final finite-product estimate will prove the fourth.
 
@@ -907,7 +906,7 @@ Write $X=-.001$, $Y=.0055$, and let $\mathcal R$ be the nonzero rows $(w_{ks},k,
  m_{k0}=\widetilde P_{00}^{+}(k),\quad
  m_{k1}=\widetilde P_{00}^{-}(k),\qquad
  e=\widetilde P_{01}^{+}(33).$$ The approximated correlation is $$\begin{equation}
-\label{cert:corr-sum}
+\tag{A.14}
  \widetilde c=Xb_0+Ye+\sum_{(w,k,s)\in\mathcal R}wm_{ks}.
 \end{equation}$$ For each lag $k$, let $J_{k0}$ and $J_{k1}$ be respectively the second (minus) and first (plus) entries of the following pair: $$\begin{cases}
  (\widetilde P_{10}^{+}(k-33),\widetilde P_{10}^{-}(k-33)),&k\ge33,\\
@@ -917,14 +916,14 @@ Write $X=-.001$, $Y=.0055$, and let $\mathcal R$ be the nonzero rows $(w_{ks},k,
  +2\sum_{(w,k,s)\in\mathcal R}w(Xb_0+YJ_{ks})
  \notag\\[-2pt]
  &+\sum_{(w,k,s),(v,l,t)\in\mathcal R}
-           wv\,m_{|k-l|,\,\mathbf1_{s=t}},\label{cert:var-sum}\\
+           wv\,m_{|k-l|,\,\mathbf1_{s=t}},\tag{A.15}\\
  \widetilde T={}&
  \sum_{\substack{(w,k,s),(v,l,t)\in\mathcal R\\k,l\ge50}}
-       |wv\,m_{|k-l|,\,\mathbf1_{s=t}}|.\label{cert:T-sum}
+       |wv\,m_{|k-l|,\,\mathbf1_{s=t}}|.\tag{A.16}
 \end{align}$$ Both double sums are over ordered pairs. Equal signs require the minus moment in a conjugated phase pair; opposite signs require the plus moment. This explains the index $\mathbf1_{s=t}$, including the diagonal cases.
 
 The exact finite calculations give $$\begin{equation}
-\label{cert:exact-output}
+\tag{A.17}
  \begin{aligned}
  |\mathcal R|&=753,\\
  |X|+|Y|+\sum_{\mathcal R}|w|&=198442946/W,\\
@@ -934,24 +933,24 @@ The exact finite calculations give $$\begin{equation}
  W^2S\widetilde v&=143920884250294630908494564120361905955993456,\\
  W^2S\widetilde T&=105303788239450118397416374596041413014338334.
  \end{aligned}
-\end{equation}$$ These are integer equalities: compute the arrays and products in Section A.2, round the weights by (cert:weights), and use the unrounded rational sums (cert:corr-sum)–(cert:T-sum). In particular $$211810<10^9\widetilde c<211820,\quad
+\end{equation}$$ These are integer equalities: compute the arrays and products in Section A.2, round the weights by (A.7), and use the unrounded rational sums (A.14)–(A.16). In particular $$211810<10^9\widetilde c<211820,\quad
  143910<10^9\widetilde v<143930,\quad
  105300<10^9\widetilde T<105310.$$ This gives $|G_i|<.199$ and $|G_i^{(N)}(x)|<.199$ by the triangle inequality. The total correlation error is at most $\Delta\cdot.199$, and the squared-norm error is at most $\Delta\cdot.199^2$. Thus $$\mathbb E\Re(Z_iG_i)>.0002108205>.000210,
  \qquad
  \mathbb E|G_i|^2<.000144119<.000145.$$
 
 To prepare for the last estimate, call the constant row, the type-$1$ row, and the rows with $k<50$ the *small rows*; the remaining rows are the *big rows*. A row of weight $w_v$ has phase $U_v=\exp(\pi\mathrm i\sum_m f_v(m)e_m)$, where $e_m=2b_{i+m}-1$. Its sequence $f_v$ is zero for the constant, $C_1(m+33)$ for the type-$1$ row, and $(1-2s)C_0(m+k)$ for a row $(w,k,s)$. Define the true absolute Gram sum $$\begin{equation}
-\label{cert:true-T}
+\tag{A.18}
  T=\sum_{v,v'\ {\rm big}}|w_vw_{v'}\mathbb E U_v\overline{U_{v'}}|.
-\end{equation}$$ The error between this sum and (cert:T-sum) is at most $\Delta\cdot.199^2$, by $||x|-|y||\le|x-y|$. Hence $$\begin{equation}
-\label{cert:T-bound}
+\end{equation}$$ The error between this sum and (A.16) is at most $\Delta\cdot.199^2$, by $||x|-|y||\le|x-y|$. Hence $$\begin{equation}
+\tag{A.19}
  T<.000116,\qquad \sqrt T<.011.
 \end{equation}$$ The total absolute weight of the small rows is less than $.012$.
 
 ### Finite products controlling the remaining moment
 
-We now bound $\mathbb E(Z_i^2G_i^2)$. The big rows have small coefficients on the $71$ positions $-70\le m\le0$. More precisely, with $t=.06$, (cert:coefficient-errors) and (cert:array-bounds) give $$\begin{equation}
-\label{cert:tangent-bound}
+We now bound $\mathbb E(Z_i^2G_i^2)$. The big rows have small coefficients on the $71$ positions $-70\le m\le0$. More precisely, with $t=.06$, (A.9) and (A.10) give $$\begin{equation}
+\tag{A.20}
  |\tan(\pi f_v(m))|\le t
  \quad(v\hbox{ big},\ -70\le m\le0).
 \end{equation}$$ Indeed $m+k\ge-20$ for these rows, and the coefficient bound $.018$, together with $\sin u\le u$ and $\cos u\ge1-u^2/2$, is sufficient.
@@ -960,10 +959,10 @@ For any real sequence $V$ put $c_m=|\cos(\pi V(m))|$ and $s_m=|\sin(\pi V(m))|$.
  B_2(V)&=\prod_{m=-70}^0
   \min\left(1,\frac{(1+t^2)c_m+2ts_m}{1-t^2}\right),\notag\\
  B_1(V)&=\prod_{m=-70}^0
-  \min\left(1,\frac{c_m+ts_m}{\sqrt{1-t^2}}\right),\label{cert:B-def}\\
+  \min\left(1,\frac{c_m+ts_m}{\sqrt{1-t^2}}\right),\tag{A.21}\\
  B_0(V)&=\prod_{m=-200}^0c_m.\notag
 \end{align}$$ Their bounds are $$\begin{equation}
-\label{cert:B-bounds}
+\tag{A.22}
  B_2(2C_0)<.011,\qquad
  \max_{f\ {\rm small}}B_1(2C_0+f)<.015,\qquad
  \max_{f,g\ {\rm small}}B_0(2C_0+f+g)<.0032.
@@ -973,25 +972,25 @@ For any real sequence $V$ put $c_m=|\cos(\pi V(m))|$ and $s_m=|\sin(\pi V(m))|$.
  Ww_{ks}&-536932&1265024&331701&47119&1483338&436861&458216&756904
 \end{array}$$
 
-For completeness, the following upper-rounding calculation verifies all of (cert:B-bounds). For each of its three cases and each indicated choice of small rows, form the approximate sequence $V'$ by replacing $C_A$ by $c_A$. Initialize $v=1$. For increasing $m$ in the relevant interval, compute $$\begin{align*}
+For completeness, the following upper-rounding calculation verifies all of (A.22). For each of its three cases and each indicated choice of small rows, form the approximate sequence $V'$ by replacing $C_A$ by $c_A$. Initialize $v=1$. For increasing $m$ in the relevant interval, compute $$\begin{align*}
  b&=|g(V'(m))|+10^{-15},& y&=|h(V'(m))|+10^{-15},\\
  F_0&=b,&
  F_1&=S^{-1}+[1.002(b+.06y)],\\
  &&F_2&=S^{-1}+[1.004(1.0036b+.12y)],\\
  v&\leftarrow S^{-1}+[v\min(1,F_j)]&&\text{in case }j.
 \end{align*}$$ The factors $1.002$ and $1.004$ bound $(1-t^2)^{-1/2}$ and $(1-t^2)^{-1}$, respectively. The added $10^{-15}$ exceeds the trigonometric error proved above, and each added $S^{-1}$ compensates for a possibly downward rounding. Thus this calculation gives upper bounds, including for $B_0$ because its true factors are at most $1$. The maximum final numerators at scale $S$, in the order $B_2,B_1,B_0$, are $$\begin{equation}
-\label{cert:B-output}
+\tag{A.23}
  \begin{gathered}
  10861284406435197401851134503,\\
  14731866010915969694738277129,\\
  3155364376927094122833206055.
  \end{gathered}
-\end{equation}$$ Multiplication by $10^6/S$ bounds them respectively by $10862$, $14732$, and $3156$, proving (cert:B-bounds).
+\end{equation}$$ Multiplication by $10^6/S$ bounds them respectively by $10862$, $14732$, and $3156$, proving (A.22).
 
 ### From the finite products to the anisotropy bound
 
 The estimates just obtained concern individual coefficients and finite products. We finish by showing how they control the full sum of phases without expanding every three-phase moment. Write $G_i=G_{\rm small}+G_{\rm big}$ according to the preceding partition, and fix any subset $J\subset\{-70,\ldots,0\}$. Expanding the big phases in the independent signs $e_m$ on $J$ gives $$\begin{equation}
-\label{cert:walsh-expansion}
+\tag{A.24}
  G_{\rm big}=\sum_{A\subset J}\mathrm i^{|A|}e_AH_A,
  \qquad e_A=\prod_{m\in A}e_m,
 \end{equation}$$ where $$H_A=\sum_{v\ {\rm big}}w_vU_v^{\rm out}
@@ -999,21 +998,21 @@ The estimates just obtained concern individual coefficients and finite products.
        \prod_{m\in A}\tan(\pi f_v(m)).$$ The phase $U_v^{\rm out}$ depends only on signs outside $J$, so each $H_A$ is independent of the signs on $J$.
 
 We claim that $$\begin{equation}
-\label{cert:H-bound}
+\tag{A.25}
  \|H_A\|_2\le\sqrt T\,t^{|A|}(1-t^2)^{-|J|/2}.
 \end{equation}$$ For two big rows, independence gives their full Gram entry as the outside Gram entry times $$\prod_{m\in J}\cos(\pi f_v(m))\cos(\pi f_{v'}(m))
-       \bigl(1+\tan(\pi f_v(m))\tan(\pi f_{v'}(m))\bigr).$$ By (cert:tangent-bound), each last factor is at least $1-t^2$. In the expansion of $\|H_A\|_2^2$, the extra tangent products have modulus at most $t^{2|A|}$. Taking absolute values term by term therefore bounds the squared norm by $Tt^{2|A|}(1-t^2)^{-|J|}$, proving (cert:H-bound).
+       \bigl(1+\tan(\pi f_v(m))\tan(\pi f_{v'}(m))\bigr).$$ By (A.20), each last factor is at least $1-t^2$. In the expansion of $\|H_A\|_2^2$, the extra tangent products have modulus at most $t^{2|A|}$. Taking absolute values term by term therefore bounds the squared norm by $Tt^{2|A|}(1-t^2)^{-|J|}$, proving (A.25).
 
-First consider $\mathbb E(Z_i^2G_{\rm big}^2)$ and set $V=2C_0$. For a pair $A,A'\subset J$ in (cert:walsh-expansion), averaging the signs on $J$ contributes a factor of modulus $c_m$ where membership in $A,A'$ agrees, and a factor of modulus $s_m$ where it differs. The outside expectation is bounded by $\|H_A\|_2\|H_{A'}\|_2$ using Cauchy–Schwarz and the unit modulus of the outside part of $Z_i^2$. Summing over the four membership choices at each site gives $$|\mathbb E(Z_i^2G_{\rm big}^2)|
+First consider $\mathbb E(Z_i^2G_{\rm big}^2)$ and set $V=2C_0$. For a pair $A,A'\subset J$ in (A.24), averaging the signs on $J$ contributes a factor of modulus $c_m$ where membership in $A,A'$ agrees, and a factor of modulus $s_m$ where it differs. The outside expectation is bounded by $\|H_A\|_2\|H_{A'}\|_2$ using Cauchy–Schwarz and the unit modulus of the outside part of $Z_i^2$. Summing over the four membership choices at each site gives $$|\mathbb E(Z_i^2G_{\rm big}^2)|
  \le T\prod_{m\in J}\frac{(1+t^2)c_m+2ts_m}{1-t^2}.$$ Choose $J$ to contain precisely those positions whose displayed factor is less than $1$. This yields $$\begin{equation}
-\label{cert:big-square}
+\tag{A.26}
  |\mathbb E(Z_i^2G_{\rm big}^2)|\le T B_2(2C_0).
 \end{equation}$$
 
 For a fixed small phase $U$ with sequence $f$, use the same expansion with $V=2C_0+f$. There is now one subset $A$; summing its two membership choices produces $c_m+ts_m$. The outside expectation is bounded by $\|H_A\|_2$. Optimizing $J$ as before gives $$|\mathbb E(Z_i^2UG_{\rm big})|
  \le\sqrt T B_1(2C_0+f).$$ For two small phases with sequences $f,g$, independence directly bounds their full moment by $B_0(2C_0+f+g)$: discard all the other absolute cosine factors, which are at most $1$.
 
-Finally sum these bounds with the absolute row weights. Using (cert:T-bound), (cert:B-bounds), and the small-weight bound $.012$, we obtain $$\begin{split}
+Finally sum these bounds with the absolute row weights. Using (A.19), (A.22), and the small-weight bound $.012$, we obtain $$\begin{split}
  |\mathbb E(Z_i^2G_i^2)|
  &\le T\cdot.011+2(.012)\sqrt T\cdot.015
                            +(.012)^2\cdot.0032\\
