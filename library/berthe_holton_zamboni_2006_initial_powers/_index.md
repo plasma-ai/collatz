@@ -41,13 +41,13 @@ inspected copy shows none of them.
 The inspected copy is the author preprint on Berthé's publication page
 (`https://www.irif.fr/~berthe/Articles/sturm15.pdf`, listed there as "Initial
 powers of Sturmian words, Acta Arithmetica 122 (2006), 315–347"; 27 pages with
-the preprint's own pagination 1–27; pdfTeX file; the first page carries the
-title, the 1991 MSC line "Primary 37B10; Secondary 37A25,11J70,68R15" and NSF
-grant acknowledgments). Page numbers below refer to this copy. The version of
-record was not inspected — the publisher sells it, the free Polish digital
-library does not carry volume 122, and no arXiv version was located — so
-statement numbering and wording in print may differ from the preprint. The copy
-read was `berthe_holton_zamboni_2006_initial_powers.pdf`
+the preprint's own pagination 1–27; pdfTeX file dated 23 October 2005; the first
+page carries the title, the 1991 MSC line "Primary 37B10; Secondary
+37A25,11J70,68R15" and NSF grant acknowledgments). Page numbers below refer to
+this copy. The version of record was not inspected — the publisher sells it, the
+free Polish digital library does not carry volume 122, and no arXiv version was
+located — so statement numbering and wording in print may differ from the
+preprint. The copy read was `berthe_holton_zamboni_2006_initial_powers.pdf`
 (318,900 bytes). The copy carries no printed usage notice, and no redistribution
 license has been verified; as an author preprint it has no publisher page, and
 its term is unstated.

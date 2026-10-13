@@ -13,11 +13,12 @@ updated: 2026-10-07T19:33:04Z
 
 ***
 
-Kevin Knight, *Collatz High Cycles Do Not Exist*,
-[HAL hal-04261183v1](https://hal.science/hal-04261183v1), paper, deposited 26 October 2023. The
-[[knight_2026_high_cycles/_index|source digest records the held version and reading limits]].
-All locations below refer to that preprint, not the journal edition.
-PDF indices are zero-based; file pages are one-based.
+Kevin Knight, *Collatz High Cycles Do Not Exist*, [HAL
+hal-04261183v1](https://hal.science/hal-04261183v1), paper dated 23 September
+2023, deposited 26 October 2023. The [[knight_2026_high_cycles/_index|source
+digest records the held version and reading limits]]. All locations below refer
+to that preprint, not the journal edition. PDF indices are zero-based; file
+pages are one-based.
 
 ## Printed statement and standing
 

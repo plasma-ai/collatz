@@ -26,10 +26,10 @@ updated: 2026-10-13T05:32:04Z
 
 Stefan Kohl, *On the cycle structure of products of two class transpositions*,
 preprint, five pages. The author's publication list
-(https://stefan-kohl.github.io/publications_kohl.html) lists it as a preprint of
-2009, revised 2011, with no venue; the file's metadata date is 2012-03-18 and
-its references cite RCWA version 3.0.4 of 2011, so the folder is named for the
-revision year. The copy read was
+(https://stefan-kohl.github.io/publications_kohl.html, read 2026-10-07) lists it
+as a preprint of 2009, revised 2011, with no venue; the file's metadata date is
+2012-03-18 and its references cite RCWA version 3.0.4 of 2011, so the folder is
+named for the revision year. The copy read was
 `kohl_2011_cycle_structure_products_two_class_transpositions.pdf`, fetched from
 the author's page (`https://stefan-kohl.github.io/preprints/cycles.pdf`). Terms:
 the file prints no copyright or license notice and the author's page named none
@@ -89,11 +89,11 @@ their example; the PDF governed the table.
 
 **Bears on.**
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|The
-ct_cycle_finiteness_fence lead takes the two example rows as its witnesses
-that both answers to Kourovka 21.74 (b) and (c) occur among products of two
-class transpositions, so that (b) is not the torsion problem and (c) has
-yes-instances; its prior-art check pinned this preprint's reference and
-carded it here]].
+ct_cycle_finiteness_fence lead takes the two example rows as its witnesses that
+both answers to Kourovka 21.74 (b) and (c) occur among products of two class
+transpositions, so that (b) is not the torsion problem and (c) has
+yes-instances; its prior-art check pinned this preprint's reference and carded
+it here]].
 [[../wiki/research/models_computation/threshold_boundary_resolved_l141/leads/tame_wild_dichotomy/_index|L141's
 tame_wild_dichotomy lead rests the existence half of its note, an element of
 infinite order with only finite cycles, on the (1,3,3,4) row read here]].

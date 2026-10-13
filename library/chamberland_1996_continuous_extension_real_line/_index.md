@@ -80,18 +80,21 @@ those pages use is re-derived and machine-checked in-tree.
 The following reading account records the original author checks. It is
 kept separate from the later independent source-statement review below.
 
-Read status: claims checked — for the extension definition and its
-map/domain conventions on the images of printed/PDF pages 1–2 and, at
-statement level only, for part 1 of Lemma 2.2 (page 7) and Theorems
-3.1–3.3 (pages 8–9) as the digest states them. Section 1 calls its
-function f entire; the second line of its unnumbered defining
-display agrees literally with the f_C formula quoted above, apart from the
-function name. No proof is verified. No attracting-cycle theorem or other
-dynamics result has been extracted.
+Read status: claims checked — for the extension definition and its map/domain
+conventions on the images of printed/PDF pages 1–2 and, at statement level only,
+for part 1 of Lemma 2.2 (page 7) and Theorems 3.1–3.3 (pages 8–9) as the digest
+states them. Section 1 calls its function f entire; the second line of its
+unnumbered defining display agrees literally with the f_C formula quoted above,
+apart from the function name. No proof is verified. No attracting-cycle theorem
+or other dynamics result has been extracted. Correction of 2026-10-07: the
+digest's dynamics sentence, which had placed the two attracting cycles on the
+whole positive axis, was rewritten against the printed statements of Theorems
+3.1-3.3 (pages 8-9), read at statement level only.
 
-The [[chamberland_1996_continuous_extension_real_line/extension_definition|canonical
-unnumbered extension definition]] records both printed forms, the precise
-source domains, and the attribution boundary for L171.
+The
+[[chamberland_1996_continuous_extension_real_line/extension_definition|canonical
+unnumbered extension definition]] records both printed forms, the precise source
+domains, and the attribution boundary for L171.
 
 The domain wording must be kept explicit. The abstract writes T from the
 integers to the integers and describes f as interpolating T on the real line.
@@ -106,12 +109,13 @@ reading does not verify that derivation or extend the introduction's clause.
 ## Retained source-statement review
 
 The
-[[chamberland_1996_continuous_extension_real_line/evidence/verify/extension_definition/_index|retained independent review]] returned **PASS (refutation-failed)** for the commissioned
-literal definition, necessary explicit shortcut-map/domain conventions,
-copy identity/locators, and exact source-facing L171 qualifications. Its
-[original report](evidence/verify/extension_definition/assets/REPORT.md.txt)
-and [source map](evidence/verify/extension_definition/assets/SOURCE_MAP.md.txt)
-identify the exact assessed inputs and four distinct coverage axes.
+[[chamberland_1996_continuous_extension_real_line/evidence/verify/extension_definition/_index|retained
+independent review]] returned **PASS (refutation-failed)** for the commissioned
+literal definition, necessary explicit shortcut-map/domain conventions, copy
+identity/locators, and exact source-facing L171 qualifications. Its [original
+report](evidence/verify/extension_definition/assets/REPORT.md.txt) and [source
+map](evidence/verify/extension_definition/assets/SOURCE_MAP.md.txt) identify the
+exact assessed inputs and four distinct coverage axes.
 
 The abstract's integer map domain, the introduction's positive-integer
 agreement clause, and the non-negative real study domain including zero

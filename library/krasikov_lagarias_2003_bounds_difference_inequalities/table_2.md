@@ -22,9 +22,9 @@ updated: 2026-10-05T06:03:24Z
 ## Source and reported values
 
 **Table 2, “NLP Lower Bounds: No truncation of advanced terms”, is on printed
-page 16, PDF file page 16**, in arXiv:math/0205002v1. This is preprint
-pagination; the journal edition has not been compared. The table's `k = 11` row
-prints:
+page 16, PDF file page 16**, in arXiv:math/0205002v1 dated April 30, 2002. This
+is preprint pagination; the journal edition has not been compared. The table's
+`k = 11` row prints:
 
 | k | gamma_k | lambda_k | C_k^max | bar_c_(k,k) | bar_c_(k-1,k) | Difference of the means |
 | --- | --- | --- | --- | --- | --- | --- |

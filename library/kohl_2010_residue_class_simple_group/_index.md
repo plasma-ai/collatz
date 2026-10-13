@@ -43,13 +43,12 @@ classes of the integers*, Mathematische Zeitschrift **264** (2010), no. 4,
 (Crossref; the author's publication list adds MR2593301 and Zbl 1210.20026). The
 inspected copy is the author's file linked from that list
 (`https://stefan-kohl.github.io/articles/simplegp.pdf`). The copy read was
-`kohl_2010_residue_class_simple_group.pdf`
-(180,613 bytes). It has 11 pages, pdfTeX, no journal header, a 2000 Mathematics
-Subject Classification footnote (primary 20E32). The version of record (12
-printed pages) was not inspected, so page numbers below are the author copy's
-and the printed pagination is not verified. It prints no usage notice, and the
-author's page states no terms (https://stefan-kohl.github.io/); the term is
-unstated.
+`kohl_2010_residue_class_simple_group.pdf` (180,613 bytes). It has 11 pages,
+pdfTeX dated 15 September 2009, no journal header, a 2000 Mathematics Subject
+Classification footnote (primary 20E32). The version of record (12 printed
+pages) was not inspected, so page numbers below are the author copy's and the
+printed pagination is not verified. It prints no usage notice, and the author's
+page states no terms (https://stefan-kohl.github.io/); the term is unstated.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

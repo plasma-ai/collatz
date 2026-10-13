@@ -44,33 +44,30 @@ is verified, and the copy carries no printed usage notice.
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
 
-**Not the arXiv version of the Izvestiya paper.** This note and
-I. P. Rochev, *On linear independence of values of certain q-series*,
-Izv. Math. 75 (2011) 177–221
-([[rochev_2011_q_series_linear_independence/_index|its card]])
-are distinct papers, and this card exists so that the two are not read
-as one. The corpus cites them on disjoint pages: the note by its arXiv
-id on two route pages, vw_measure_dividend and
-measure_extraction_endgame, that never name the Izvestiya paper, and the
-Izvestiya paper by theorem, remarks and pages on other pages that never
-write the id; no corpus page treats the two as one work. They
-cross-cite: the note's reference [3] cites the Izvestiya paper as
-"accepted for publication in Izv. RAN. Ser. Mat."; the Izvestiya paper's
-reference [17] cites the note as "arXiv: math/1006.5413v1"; the note has
-one theorem ("Theorem 1") and displays (1.1)–(1.4), (2.1)–(2.12),
-(3.1)–(3.3); and the Izvestiya paper has no arXiv version (the arXiv
-author listing for Igor Rochev, holds
-0811.1547, 0812.2921, 1006.5413 and 1102.2014, the last carded at
+**Not the arXiv version of the Izvestiya paper.** This note and I. P. Rochev,
+*On linear independence of values of certain q-series*, Izv. Math. 75 (2011)
+177–221 ([[rochev_2011_q_series_linear_independence/_index|its card]]) are
+distinct papers, and this card exists so that the two are not read as one. The
+corpus cites them on disjoint pages: the note by its arXiv id on two route
+pages, vw_measure_dividend and measure_extraction_endgame, that never name the
+Izvestiya paper, and the Izvestiya paper by theorem, remarks and pages on other
+pages that never write the id; no corpus page treats the two as one work. They
+cross-cite: the note's reference [3] cites the Izvestiya paper as "accepted for
+publication in Izv. RAN. Ser. Mat."; the Izvestiya paper's reference [17] cites
+the note as "arXiv: math/1006.5413v1"; the note has one theorem ("Theorem 1")
+and displays (1.1)–(1.4), (2.1)–(2.12), (3.1)–(3.3); and the Izvestiya paper has
+no arXiv version (the arXiv author listing for Igor Rochev, checked 9 September
+2026, holds 0811.1547, 0812.2921, 1006.5413 and 1102.2014, the last carded at
 [[rochev_2011_finite_place_measures/_index|rochev_2011_finite_place_measures]]).
-"Theorem 1.1", "(1.7)–(1.13)", "Remark 1.1/1.2" and "Corollary 1.1"
-belong to the Izvestiya paper; the "M-window", the "lane identity
-θ = (M − 1)/(1 − Mγ)", the "§§4–5 endgame" and the Rochev half of
-"the SV 2007/Rochev M-formula" belong to this note. The corpus never names the note by
-title: it appears as "arXiv:1006.5413", "Rochev 2010" and "Rochev's
-primary" on the two route pages, neither of which cites the Izvestiya
-paper or its Theorem 1.1, and by its M-formula alone on the flank route
-and the ramp lead, which cite "Rochev 2011 Theorem 1.1" and never write
-the note's id; the sites are named under the hooks below.
+"Theorem 1.1", "(1.7)–(1.13)", "Remark 1.1/1.2" and "Corollary 1.1" belong to
+the Izvestiya paper; the "M-window", the "lane identity θ = (M − 1)/(1 − Mγ)",
+the "§§4–5 endgame" and the Rochev half of "the SV 2007/Rochev M-formula" belong
+to this note. The corpus never names the note by title: it appears as
+"arXiv:1006.5413", "Rochev 2010" and "Rochev's primary" on the two route pages,
+neither of which cites the Izvestiya paper or its Theorem 1.1, and by its
+M-formula alone on the flank route and the ramp lead, which cite "Rochev 2011
+Theorem 1.1" and never write the note's id; the sites are named under the hooks
+below.
 
 ## Digest and reading status
 
@@ -115,38 +112,35 @@ is a nonzero integer while at the annihilating vector it is at most
 1/2, and reads the measure off the height bound — the
 forms-to-measure step.
 
-The corpus consumes the note, not the Izvestiya theorem, wherever it
-writes "arXiv:1006.5413":
+The corpus consumes the note, not the Izvestiya theorem, wherever it writes
+"arXiv:1006.5413":
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
-reads (1.3)–(1.4) as the lane identity θ = (M − 1)/(1 − Mγ) with
-M = 1/Γ(D, 0) against the Väänänen–Wallisser threshold
-([[vaananen_wallisser_1989_tschakaloff_independence/satz|the
-VW SATZ]]; at d = 1 and monomial P, M = S + 1/2 + √(S² + 1/4) is the
-reciprocal of Γ(S, 0) = (2S + 1 − √(1 + 4S²))/(2S)), calls the note
-"Rochev's primary (arXiv:1006.5413, in hand, self-contained)" in its
-surcharge-question paragraph and "Rochev 2010" in the audit it
-proposes, and verifies its transposed 2-adic window "term-by-term on
+reads (1.3)–(1.4) as the lane identity θ = (M − 1)/(1 − Mγ) with M = 1/Γ(D, 0)
+against the Väänänen–Wallisser threshold
+([[vaananen_wallisser_1989_tschakaloff_independence/satz|the VW SATZ]]; at d = 1
+and monomial P, M = S + 1/2 + √(S² + 1/4) is the reciprocal of Γ(S, 0) = (2S + 1
+− √(1 + 4S²))/(2S)), calls the note "Rochev's primary (arXiv:1006.5413, in hand,
+self-contained)" in its surcharge-question paragraph and "Rochev 2010" in the
+audit it proposes, and verifies its transposed 2-adic window "term-by-term on
 the 1006.5413 M-window";
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/measure_extraction_endgame/_index|measure_extraction_endgame]]
-quotes "the Rochev linear-independence law transposed to the 2-adic
-place" for its cross-check exponent μ = 47.91 — the polynomial exponent
-(1.4), which the Izvestiya theorem does not have — and takes the
-integer-forms endgame as its worked template, citing "arXiv:1006.5413
-§§4–5": the forms are § 4 and the passage to the measure is § 5. Those
-two pages name this note only (as "Rochev's primary" and by id) and
-never cite the Izvestiya paper. The route
+quotes "the Rochev linear-independence law transposed to the 2-adic place" for
+its cross-check exponent μ = 47.91 — the polynomial exponent (1.4), which the
+Izvestiya theorem does not have — and takes the integer-forms endgame as its
+worked template, citing "arXiv:1006.5413 §§4–5": the forms are § 4 and the
+passage to the measure is § 5. Those two pages name this note only (as "Rochev's
+primary" and by id) and never cite the Izvestiya paper. The route
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window]]
 and the lead
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
-cite the Izvestiya paper and also name this note's threshold, without
-its id, as "the SV 2007/Rochev M-formula" (the lead: the
-"VW–SV–Rochev-2010 M-formula lineage") in a three-print wall: their
-bound M/(M − 1) = (√17 + 1)/4 is γ < 1/M written as λ < M/(M − 1) with
-λ = 1/(1 − γ), at d = 1, monomial P and S = 2, where (1.3) gives
-M = (5 + √17)/2. The lead
+cite the Izvestiya paper and also name this note's threshold, without its id, as
+"the SV 2007/Rochev M-formula" (the lead: the "VW–SV–Rochev-2010 M-formula
+lineage") in a three-print wall: their bound M/(M − 1) = (√17 + 1)/4 is γ < 1/M
+written as λ < M/(M − 1) with λ = 1/(1 − γ), at d = 1, monomial P and S = 2,
+where (1.3) gives M = (5 + √17)/2. The lead
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter]]
-cites the Izvestiya paper only and consumes nothing from this note. No
-theory page cites the note.
+cites the Izvestiya paper only and consumes nothing from this note. No theory
+page cites the note.
 
 **Read status: claims checked.** Theorem 1 with displays (1.1)–(1.4)
 was read clause by clause on the page image of page 1; §§ 2–5 were read

@@ -21,11 +21,11 @@ updated: 2026-10-13T05:32:04Z
 ***
 
 A.J.E.M. Janssen and J.S.H. van Leeuwaarden, *Spitzer's identity for discrete
-random walks*, manuscript, ten pages. The inspected copy is the [author-hosted
-manuscript](https://nuhagphp.univie.ac.at/janssen/data/p230.pdf). The copy read
-was `janssen_van_leeuwaarden_2017_spitzer_identity.pdf`
-(116,447 bytes). The manuscript prints no notice, and no publisher page applies
-to it; the term is unstated.
+random walks*, manuscript dated 2017-12-06, ten pages. The inspected copy is the
+[author-hosted manuscript](https://nuhagphp.univie.ac.at/janssen/data/p230.pdf).
+The copy read was `janssen_van_leeuwaarden_2017_spitzer_identity.pdf` (116,447
+bytes). The manuscript prints no notice, and no publisher page applies to it;
+the term is unstated.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

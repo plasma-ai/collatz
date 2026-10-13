@@ -25,7 +25,7 @@ updated: 2026-10-07T21:13:19Z
 here doubts the claim). The graded fresh-context refutation review
 behind
 [[theory/models_computation/L47_survival_sturmian_cocycle/_index|L47]]'s
-tier 1 () ran three of the designs below -- the third
+tier 1 ran three of the designs below -- the third
 implementation, the off-by-one hunt and the (5,-1) corner at
 k <= 18 -- and did not reach raw-map sweeps above k = 18 or direct
 per-level g_j(0) pinning, which remain open here.

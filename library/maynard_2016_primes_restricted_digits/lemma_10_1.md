@@ -13,10 +13,11 @@ updated: 2026-10-05T06:03:24Z
 
 ***
 
-James Maynard, *Primes with restricted digits*, arXiv:1604.01041v2 [math.NT], in
-the PDF read. The statement is on printed page 33, PDF index 32 (zero-based),
-file page 33. The
-[[maynard_2016_primes_restricted_digits/_index|source card records the version read and its reading limits]]; the PDF is the primary text.
+James Maynard, *Primes with restricted digits*, arXiv:1604.01041v2 [math.NT],
+dated 28 October 2019 in the PDF read. The statement is on printed page 33, PDF
+index 32 (zero-based), file page 33. The
+[[maynard_2016_primes_restricted_digits/_index|source card records the version
+read and its reading limits]]; the PDF is the primary text.
 
 Read status: **claims checked**, limited to the complete printed Lemma 10.1
 statement and immediate definitions below. The earlier record describes an

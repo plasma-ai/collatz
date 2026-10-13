@@ -71,7 +71,8 @@ Proposition 2.3 (Section 2.3, pages 5–7: the correlation comparison through
 exact covariance, the variance estimate and the averaged displacement bound)
 was read for its structure and is not verified; the construction of the
 displacement map in Appendix A (pages 8–11) was not read beyond the statement
-of Proposition A.1. The source is an unrefereed release preprint.
+of Proposition A.1. The source is an unrefereed release preprint dated September
+23, 2026.
 
 The result the corpus records is the bare conclusion and the shape of its
 certificate. Its consumer is

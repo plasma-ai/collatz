@@ -42,8 +42,8 @@ Problem 21.74 (S. Kohl, page 188), quoted as posed: "Is it algorithmically
 decidable whether a given element g ∈ CT(Z) (a) permutes a nontrivial
 partition of Z into residue classes? (b) has only finite cycles? (c) has no
 finite cycles?" In v47 the entry carries no solved mark, no comment and no
-answer, and in the notebook's arXiv version 48, read in its TeX source, the
-entry is unchanged.
+answer, and in the notebook's arXiv version 48, dated 2026-10-06 and read in its
+TeX source, the entry is unchanged.
 
 **Finite-partition caveat.** The print does not say that the partition in (a)
 has finitely many classes. Partitions of Z into infinitely many residue

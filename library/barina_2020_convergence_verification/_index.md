@@ -53,15 +53,15 @@ and the card cites the edition it names above.
 
 ## Historical result and reading status
 
-[[barina_2020_convergence_verification/historical_verification_scope|The canonical historical verification scope]]
-records the unnumbered statement in Section 5, “Performance Evaluation,”
-across printed pages 6–7 (file pages 6–7; zero-based PDF indices 5–6).
-Barina reports that the project verified the conjecture for all numbers
-**below** $2^{68}$ during September 2019–May 2020. Sections 1 and 3 give the
-positive-integer domain and convergence to the cycle through 1. Section 2
-describes descent below a start as the stopping criterion, distinguishing it
-from counting all iterates to 1. The result page retains that distinction and
-the strict endpoint; this is a historical finite-range report.
+[[barina_2020_convergence_verification/historical_verification_scope|The
+canonical historical verification scope]] records the unnumbered statement in
+Section 5, “Performance Evaluation,” across printed pages 6–7 (file pages 6–7;
+zero-based PDF indices 5–6). Barina reports that the project verified the
+conjecture for all numbers **below** $2^{68}$ during September 2019–May 2020.
+Sections 1 and 3 give the positive-integer domain and convergence to the cycle
+through 1. Section 2 describes descent below a start as the stopping criterion,
+distinguishing it from counting all iterates to 1. The result page retains that
+distinction and the strict endpoint; this is a historical finite-range report.
 
 The following preserves the author-recorded reading account; it is distinct from
 the independent review retained below.
@@ -88,24 +88,28 @@ rule; it is not read as a universal strict-descent certificate for every
 positive start. Proofs, implementation, evidence of full computational coverage,
 path records and file pages 4, 5 and 8 remain outside this reading coverage.
 
-The [[barina_2020_convergence_verification/evidence/verify/historical_verification_scope/_index|retained independent review]]
-records a scoped historical source-statement and explicit-definition fidelity
-PASS for that frozen revision. Its complete permitted-page context exposure is
-recorded separately and does not rewrite the author account above. It verifies
-neither the computation nor an inclusive endpoint or convention bridge, consumer
-application, later-source assertion or tier. This filing and its new status
-links are outside the reviewed pin and receive no new verdict. The consumer
-paragraph closing this card and the note of the 2025 article's citation under
-the source record lie outside the source clauses the review compared.
+The
+[[barina_2020_convergence_verification/evidence/verify/historical_verification_scope/_index|retained
+independent review]] records a scoped historical source-statement and
+explicit-definition fidelity PASS for that frozen revision. Its complete
+permitted-page context exposure is recorded separately and does not rewrite the
+author account above. It verifies neither the computation nor an inclusive
+endpoint or convention bridge, consumer application, later-source assertion or
+tier. This filing and its new status links are outside the reviewed pin and
+receive no new verdict. On 2026-10-07 the consumer paragraph closing this card
+was rewritten to name the W92* cards, L9 and L83 directly, and the 2025
+article's citation of this paper was added under the source record; the source
+clauses the review compared are unchanged.
 
 ## Consumer scope and the distinct later publication
 
-[[../wiki/theory/g0_cycles/L46_records_are_rungs/_index|L46's T7 consumes a named finite-convergence hypothesis]]
-$H(V)$ for every positive integer **at most** $V$, under shortcut $T$.
-Its $V=2^{68}$ hypothesis includes an endpoint the source's strict historical
-range omits. The result page names the separate endpoint justification and
-convention identification still needed; it proves neither an endpoint bridge
-nor the reported computation. L46's conditional standing is unchanged.
+[[../wiki/theory/g0_cycles/L46_records_are_rungs/_index|L46's T7 consumes a
+named finite-convergence hypothesis]] $H(V)$ for every positive integer **at
+most** $V$, under shortcut $T$. Its $V=2^{68}$ hypothesis includes an endpoint
+the source's strict historical range omits. The result page names the separate
+endpoint justification and convention identification still needed; it proves
+neither an endpoint bridge nor the reported computation. L46's conditional
+standing is unchanged.
 
 This paper does **not** supply the later $2^{71}$ floor. The
 [[barina_2025_improved_verification_limit/_index|distinct 2025 source card owns the later publication's coverage]]:
@@ -115,23 +119,21 @@ independently verified or rerun. That prior record is preserved as separate
 coverage; neither those pages nor the 2025 source were re-examined for this
 historical extraction.
 
-[[../wiki/theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4's literature paragraph]]
-links the historical result page and keeps its $2^{71}$ hypothesis on the later
-publication. Of the W92* cards whose hypothesis C2 is the floor
-$X_0=2^{71}-1$,
+[[../wiki/theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4's
+literature paragraph]] links the historical result page and keeps its $2^{71}$
+hypothesis on the later publication. Of the W92* cards whose hypothesis C2 is
+the floor $X_0=2^{71}-1$,
 [[../wiki/theory/g0_cycles/L227_w92_cor5_population/_index|L227]] links this
 card for C2's computational provenance and places the $2^{71}$ figure on the
-2025 publication, while
-[[../wiki/theory/g0_cycles/L229_w92_window/_index|L229]] and
-[[../wiki/theory/g0_cycles/L230_w92_closing_price/_index|L230]] link only the
-2025 card. This paper supplies no such floor; the $2^{71}$ figure is the 2025
-card's.
-[[../wiki/theory/g2_divergence/b1/L9_bad_set_structure/_index|L9]] states its
-floor as every $n\le 2^{68}$ reaching 1 under $C$: it attributes to this paper
-only the strict-range descent report of pages 6-7 and states itself the two
-bridging steps to the inclusive endpoint (strong induction below $2^{68}$, and
-68 halvings at $2^{68}$), and
+2025 publication, while [[../wiki/theory/g0_cycles/L229_w92_window/_index|L229]]
+and [[../wiki/theory/g0_cycles/L230_w92_closing_price/_index|L230]] link only
+the 2025 card. This paper supplies no such floor; the $2^{71}$ figure is the
+2025 card's. [[../wiki/theory/g2_divergence/b1/L9_bad_set_structure/_index|L9]]
+states its floor as every $n\le 2^{68}$ reaching 1 under $C$: it attributes to
+this paper only the strict-range descent report of pages 6-7 and states itself
+the two bridging steps to the inclusive endpoint (strong induction below
+$2^{68}$, and 68 halvings at $2^{68}$), and
 [[../wiki/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83]]
-consumes that floor through L9. These consumer claims and
-their proof chains are not covered by this reading, and none acquires a
-$2^{71}$ warrant from the present source or the historical extraction.
+consumes that floor through L9. These consumer claims and their proof chains are
+not covered by this reading, and none acquires a $2^{71}$ warrant from the
+present source or the historical extraction.

@@ -39,7 +39,7 @@ displays and symbols must be read on the page images. No usage notice is printed
 on the pages. The copy read was
 `nishioka_1996_algebraic_independence_mahler_values.pdf`
 (1,210,842 bytes). The Crossref record carries no license field, and the
-publisher's page was not read (DOI 10.2748/tmj/1178225412); the term is
+publisher's page could not be read (DOI 10.2748/tmj/1178225412); the term is
 unstated.
 
 No file of this source is held: no license on record permits its redistribution,

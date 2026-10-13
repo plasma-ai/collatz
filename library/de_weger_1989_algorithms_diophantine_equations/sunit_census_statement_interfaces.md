@@ -319,8 +319,8 @@ The **Examples** following the proof (printed 118 / file 123) state
 | $s=3, \{2,3,5\}$ | $C_8<3.98\cdot10^{17}$ |
 | $s=6, \{2,3,5,7,11,13\}$ | $C_8<5.60\cdot10^{27}$ |
 
-These strict numerical bounds are quoted from the source, not evaluated from
-the unresolved formula line above. The theorem's own inequality is $m(xyz)\le C_8$.
+These strict numerical bounds are quoted from the source, not evaluated from the
+unresolved formula line above. The theorem's own inequality is $m(xyz)\le C_8$.
 
 Neither example is a census assertion. The six-prime $5.60\cdot10^{27}$
 bound and the three-prime tables of Theorem 6.2 have different scopes.
@@ -372,12 +372,12 @@ theorem's totals, but they are not the asserted contents of Table I.
 
 **Object and sign conventions.** This theorem is about powers of three
 specified, distinct primes in the displayed roles, with both signs in the
-equation and a bounded integer multiplier. It is not the unrestricted
-equation $x+y=z$ in arbitrary $\{2,3,5\}$-integers. The condition $p\nmid w$ is retained literally, including when $u=0$;
-it must not be weakened to $\gcd(w,p^u)=1$ at that endpoint. The integer
-$w$ may be negative; it cannot be zero
-under $p\nmid w$. These are direct domain translations. The source
-does not impose $x>y$ or $w>0$ in this statement.
+equation and a bounded integer multiplier. It is not the unrestricted equation
+$x+y=z$ in arbitrary $\{2,3,5\}$-integers. The condition $p\nmid w$ is retained
+literally, including when $u=0$; it must not be weakened to $\gcd(w,p^u)=1$ at
+that endpoint. The integer $w$ may be negative; it cannot be zero under $p\nmid
+w$. These are direct domain translations. The source does not impose $x>y$ or
+$w>0$ in this statement.
 
 **Table I scope and headers.** Printed 127–129 / files 132–134 have
 Table I (Theorem 6.2), followed by its continuations. The $p=2$ panel
@@ -389,11 +389,11 @@ x_0,\quad p_0^{x_0},\quad x_1,\quad p_1^{x_1},\quad
 \text{sign},\quad u,\quad w.
 $$
 
-In the displayed equation, the sign column records the choice of $+$ or $-$ before $y$; it is separate from the sign of $w$. The theorem asserts
-completeness of these tables only for $u\ge3$ in its specified domain.
-No table row, count, or enumeration is verified by this account.
-The proof begins immediately after the remark on printed 120 / file 125;
-it is not verified here.
+In the displayed equation, the sign column records the choice of $+$ or $-$
+before $y$; it is separate from the sign of $w$. The theorem asserts
+completeness of these tables only for $u\ge3$ in its specified domain. No table
+row, count, or enumeration is verified by this account. The proof begins
+immediately after the remark on printed 120 / file 125; it is not verified here.
 
 ## Named dependencies and unresolved source material
 
@@ -422,9 +422,9 @@ proof and computational prerequisites have not been verified.
 The [pillai_source_pass
 citation](../../wiki/research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index.md)
 names these results as bounds and finished censuses. The comparison here is
-limited to its six-line passage, lines 57–62. The whole consumer and its
-mathematical argument are not assessed. Each quoted fragment below is evaluated
-only as a source-use clause.
+limited to its six-line passage, lines 57–62 of that page as it stood on
+2026-09-14. The whole consumer and its mathematical argument are not assessed.
+Each quoted fragment below is evaluated only as a source-use clause.
 
 | Consumer clause | Source support and required hypotheses | Disposition |
 | --- | --- | --- |

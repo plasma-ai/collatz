@@ -32,12 +32,13 @@ text](https://adamczewski.perso.math.cnrs.fr/MahlerFiniteAutomata_Final.pdf) and
 [separate
 addendum](https://adamczewski.perso.math.cnrs.fr/MahlerFiniteAutomata_Addendum.pdf)
 for further extraction. Redistribution rights for those files were not
-established. The final main text has 68 pages and is internally. The copy read
-was `adamczewski_faverjon_2020_multivariate_mahler_final_main.pdf`
-(894,739 bytes). The addendum has 7 pages. The copy read was
-`adamczewski_faverjon_2020_multivariate_mahler_addendum.pdf`
-(404,374 bytes). Neither the final main text nor the addendum prints a copyright
-or license statement, and the author's page states no terms
+established. The final main text has 68 pages and is internally dated 10
+February 2025. The copy read was
+`adamczewski_faverjon_2020_multivariate_mahler_final_main.pdf` (894,739 bytes).
+The addendum has 7 pages. The copy read was
+`adamczewski_faverjon_2020_multivariate_mahler_addendum.pdf` (404,374 bytes).
+Neither the final main text nor the addendum prints a copyright or license
+statement, and the author's page states no terms
 (https://boris-adamczewski.perso.math.cnrs.fr/?page_id=45, read 2026-10-02); as
 author copies, not the journal edition, their terms are unstated. The historical
 [arXiv:2012.08283v1](https://arxiv.org/abs/2012.08283v1), 15 December 2020, is

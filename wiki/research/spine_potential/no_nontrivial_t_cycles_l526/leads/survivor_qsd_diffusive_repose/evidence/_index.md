@@ -24,7 +24,7 @@ corrections and states the outcome.
 
 Evidence attached to the survivor_qsd_diffusive_repose lead. The lead has
 no evidence programs, assets or outputs; this tree holds the records of
-its first blind review,, under `verify/`: the independent
+its first blind review, dated 2026-10-03, under `verify/`: the independent
 reviewer's record and the distinct grader's grade.
 
 The two conversions of Champagnat and Villemonais that the review read

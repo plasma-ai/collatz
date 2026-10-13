@@ -22,8 +22,8 @@ updated: 2026-10-13T05:32:04Z
 
 The copy's URL and retrieval date were not recorded. The copy read was
 `bourgain_lindenstrauss_michel_venkatesh_2009_effective_xaxb.pdf`
-(331,524 bytes). The file is a preprint typescript that prints no notice, and no
-publisher edition is held; the term is unstated.
+(331,524 bytes). The file is a preprint typescript dated 19 February 2009 that
+prints no notice, and no publisher edition is held; the term is unstated.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
