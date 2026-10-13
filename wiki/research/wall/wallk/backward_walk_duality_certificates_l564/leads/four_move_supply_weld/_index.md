@@ -7,7 +7,7 @@ desc: |-
   every defect word (all off-stem) and clauses (2)/(4)/(5)
   restate as the coset-segment-minimum floors L548 and L557 fence
   as absent; the pruned census re-aims at fixed conductor 3^{2k_1}
-  over offset windows in k_2; re-basing L543 (d)/(e) on tier-1
+  over offset windows in k_2; re-basing L543 (d)/(e) on tier-0
   L199 replaces a quoted, author-recorded realizer-supply link.
 tags: []
 sources: []

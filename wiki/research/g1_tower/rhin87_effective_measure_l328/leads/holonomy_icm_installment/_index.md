@@ -2,13 +2,13 @@
 name: research/g1_tower/rhin87_effective_measure_l328/leads/holonomy_icm_installment
 desc: |-
   Open lead: the Calegari-Dimitrov-Tang ICM proceedings installment
-  (doi 10.1137/25M1806776), the published form of the held survey,
-  shows polynomial-shape effectivity with printed exponents --
-  |L(2, chi_-3) - p/q| > q^(-24781) outside a finite computable
-  list, mu_eff of r-th roots << sqrt(r (log r)^3),
+  (doi 10.1137/25M1806776, unchecked here), the published form of the
+  held survey, shows polynomial-shape effectivity with printed
+  exponents -- |L(2, chi_-3) - p/q| > q^(-24781) outside a finite
+  computable list, mu_eff of r-th roots << sqrt(r (log r)^3),
   mu(pi) <= 15.086 -- but no (mu, kappa, q0) for the (ln 2, ln 3)
-  plane; a literature-watch fact, and the ledger's re-check stays
-  open against the held full development. Tier-0 lead material.
+  plane; the survey defers the full development, so the ledger's
+  re-check stays open. Tier 0.
 tags: []
 sources: []
 research_state: ready
@@ -30,15 +30,19 @@ updated: 2026-10-07T20:48:21Z
 L328 source ledger's holonomy row]] excludes the
 Calegari-Dimitrov-Tang program with the exact reason "no named
 (mu, kappa, q0) for the (ln 2, ln 3) plane" and leaves its re-check
-open -- the re-check charge (reading the full development for a
-named measure) carried on the two Calegari-Dimitrov-Tang cards of
-the rational-approximation shelf, which holds both installments of the program: [[../library/calegari_dimitrov_tang_2024_holonomy_bounds/_index|the 2024 development]] and [[../library/calegari_dimitrov_tang_2025_holonomy_bounds/_index|the 2025 survey]]. That open re-check is a reading task against text
-already in hand: the held full development (arXiv:2408.15403),
-read for a named (mu, kappa, q0) in the (ln 2, ln 3) plane. The
-ICM proceedings publication of the held survey is a separate
-literature-watch fact -- it confirms the machinery's polynomial
-output shape, but it is not the charge's trigger and not its
-discharge.
+open -- the re-check charge (reading for a named measure) carried on
+the two Calegari-Dimitrov-Tang cards of the rational-approximation
+shelf: [[../library/calegari_dimitrov_tang_2024_holonomy_bounds/_index|the 2024 paper]] and [[../library/calegari_dimitrov_tang_2025_holonomy_bounds/_index|the 2025 survey]]. Neither
+held text is the full development of the effective method: the
+survey's abstract defers that development to future work, and the
+2024 paper (arXiv:2408.15403) is the earlier paper on the linear
+independence of 1, zeta(2) and L(2, chi_-3), whose holonomy bounds are
+qualitative.
+So the re-check waits on the deferred development, read for a named
+(mu, kappa, q0) in the (ln 2, ln 3) plane. The ICM proceedings
+publication of the held survey is a separate literature-watch fact --
+it confirms the machinery's polynomial output shape, but it is not the
+charge's trigger and not its discharge.
 
 **What it rests on.** The published installment is Frank Calegari,
 Vesselin Dimitrov, and Yunqing Tang, "Arithmetic Holonomy Bounds
@@ -50,8 +54,8 @@ published form of
 held survey text (arXiv:2510.04156), whose shelf card carries the
 ledger's re-check charge]], trailing
 [[../library/calegari_dimitrov_tang_2024_holonomy_bounds/calegari_dimitrov_tang_2024_holonomy_bounds.pdf|the
-held full development (arXiv:2408.15403), the other card under the
-same charge]]. Its announced effective measures -- tier-0 context,
+held 2024 irrationality paper (arXiv:2408.15403), the other card under
+the same charge]]. Its announced effective measures -- tier-0 context,
 read in the held survey text (arXiv:2510.04156v1, whose pages print
 the "Copyright (c) 2026 by SIAM" line; the proceedings volume itself
 is not held, so its volume and doi are unchecked here), verified
@@ -104,14 +108,14 @@ ledger the smaller figure is the less usable one, and the two are not
 comparable as sources. The paper names no (mu, kappa, q0) for the
 (ln 2, ln 3) plane and no linear form in log 2 and log 3; the ledger's
 exclusion of the holonomy program stands as written, the re-check
-charge against the held full development is untouched, and
+charge is untouched, and
 [[theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|the
 ledger]] records the paper as a non-source with the open question
 whether its method gives any exponent for log2(3). Nothing here moves
 standing.
 
 **Upgrade condition.** Discharge the ledger's re-check by reading
-the held full development (arXiv:2408.15403) for a named
+the full effective development, once it is published, for a named
 (mu, kappa, q0) in the (ln 2, ln 3) plane and recording the
 outcome on the holonomy row; the ICM citation lands on that row
 only as a supplementary watch reference, not as the discharge.

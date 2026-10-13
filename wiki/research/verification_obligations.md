@@ -282,7 +282,7 @@ candidacy is not an open literature target.
 | L325 | Whole row tier 1 on the graded refutation review filed under its `evidence/verify/`(lowered to tier 0 earlier that day for want of a retained record, it returned to tier 1 on that review); Lean triple and claim pin present | Non-author whole-statement comparison with the card and correspondence record |
 | L619 | Whole row tier 0; Lean triple and claim pin present | Non-author whole-statement comparison |
 | L581-PI | Kernel fragment, with no separate claim surface; L581 remains tier 0 | Audit the exact fragment and its scope, without promoting the enclosing row |
-| L393(a)+(b) | Tier-1 fragment and plain-namespace Lean modules; whole row tier 0 | Audit its statement-correspondence record; (c)+(d) are outside the kernel fragment |
+| L393(a)+(b) | Two ungraded refutation-failed cycles, no tier; plain-namespace Lean modules; whole row tier 0 | Audit its statement-correspondence record; (c)+(d) are outside the kernel fragment |
 | L601 | Whole row tier 0; repaired Lean rendering and vacuity disclosures | Whole-statement and boundary-convention fidelity as specified above |
 
 ## Re-verification queue

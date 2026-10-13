@@ -120,8 +120,9 @@ consumed digit (v2 adds "nonzero" and a Section 4).
   for the (ln 2, ln 3) plane in the parts read for this claim;
   both installments are held at
   the rational-approximation shelf, whose [[../library/calegari_dimitrov_tang_2024_holonomy_bounds/_index|Calegari-Dimitrov-Tang 2024]] and [[../library/calegari_dimitrov_tang_2025_holonomy_bounds/_index|Calegari-Dimitrov-Tang 2025]] cards carry this page's re-check charge -- the re-check itself
-  (reading the full development for a named measure) remains open --
-  a potential future sharpening source.
+  (reading for a named measure the full effective development, which
+  the 2025 survey defers to future work) remains open -- a potential
+  future sharpening source.
 - **Rhin-Toffin 1986** (J. Number Theory 24, 284-297): superseded for
   this triple (Wu 2003 p. 907 replaces a Rhin-Toffin measure for a
   related pair); the 1987 seminar Proposition is the best-of-family

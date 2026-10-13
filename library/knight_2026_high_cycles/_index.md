@@ -36,8 +36,8 @@ Attribution 4.0 license (https://creativecommons.org/licenses/by/4.0/).
 
 Kevin Knight, *Collatz High Cycles Do Not Exist*. The held copy is the [HAL
 hal-04261183v1 preprint](https://hal.science/hal-04261183v1): the cover records
-submission on 26 October 2023, while printed page 1 is. The file has ten PDF
-pages, including the HAL cover. Printed page 1 is PDF index 1 (file page 2). The
+submission on 26 October 2023, while printed page 1 is dated 23 September
+2023. The file has ten PDF pages, including the HAL cover. Printed page 1 is PDF index 1 (file page 2). The
 earlier catalog citation to Discrete Math. 349(3), 2026 is retained as
 bibliographic context; the journal edition and its numbering have not been
 inspected here.

@@ -54,7 +54,12 @@ Internat. J. Math. Math. Sci. 12 (1989) 791-796
 printed pages 791–796 (file page = printed page − 790); page numbers below
 are printed ones. The text layer drops subscripts, superscripts and the
 relation signs, so every statement below was read from page images
-rendered from the held file.
+rendered from the held file. The transcription beside the PDF misreads
+six relations on page 792 as strict: θ's definition there reads
+k > 0 and u < x, and the displayed bound reads x > 1, n < vx, k > 1 and
+> c_0 x^{3/7}, where the print has k ≥ 0, u ≤ x, x ≥ 1, n ≤ vx, k ≥ 1
+and ≥ c_0 x^{3/7}. The PDF governs these readings, as it does the
+statements below.
 
 **What the paper proves.** The map is the shortcut map T of display (1.1)
 on page 791: T(a) = (3a + 1)/2 for odd a and a/2 for even a on the positive

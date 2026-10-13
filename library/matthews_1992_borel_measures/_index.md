@@ -23,7 +23,7 @@ mapping*, Colloquium Mathematicum **63** (1992), 191–202.
 [DOI](https://doi.org/10.4064/cm-63-2-191-202).
 The text read is the [published PDF](https://matwbn.icm.edu.pl/ksiazki/cm/cm63/cm6327.pdf),
 retained unchanged as [[matthews_1992_borel_measures/matthews_1992_borel_measures.pdf|the source PDF]].
-The [publisher record](https://www.impan.pl/en/publishing-house/journals-and-series/colloquium-mathematicum/all/63/2/107649/en/publishing-house/journals-and-series/colloquium-mathematicum/all/63)
+The [publisher record](https://www.impan.pl/en/publishing-house/journals-and-series/colloquium-mathematicum/all/63/2/107649/some-borel-measures-associated-with-the-generalized-collatz-mapping)
 explicitly offers the article under CC-BY; the record does not identify the
 license version
 (https://www.impan.pl/en/publishing-house/journals-and-series/colloquium-mathematicum/all/63/2,
