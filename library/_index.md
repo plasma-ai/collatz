@@ -1448,9 +1448,10 @@ PDFs by the `*.pdf` pattern in `.gitattributes`, and any other holding over 1 MB
 (an upstream archive, a data asset) by its own exact path line under "Data
 assets over 1 MB", added by the change that lands the file. Source files retain
 their exact bytes; text and page-image conversions are regenerated from the
-canonical PDF. The card's provenance line says what the held file is (a
-publisher PDF, an author preprint, a scan, an archive), with the URL it was
-fetched from and the retrieval date where known; the file's size and SHA-256 are
+canonical PDF. The card's provenance line names which edition the
+held file is (a publisher PDF, an author preprint or a scan) and the
+URL it was fetched from, where known, and gives no retrieval date,
+since the held bytes identify it; the file's size and SHA-256 are
 the Git LFS pointer's, not the card's, a held file outside Git LFS (a non-PDF
 under 1 MB) is identified by its path, and result pages and consumers link the
 card rather than repeat it. When the held edition differs from the one a claim
