@@ -156,14 +156,14 @@ ladder, and the scaling-free coverage refutation are stated in
 [coverage.md](coverage.md) as standing fact. The
 reviewed text is the current text of the statement and of the
 evidence; [_proof.md](_proof.md) and [coverage.md](coverage.md)
-differ from it only by the grade's fifth condition: the lists of
-partial quotients exceeding 55 in _proof.md section 1 and
-coverage.md section 4 are completed with a_267 = 75 (the review's
-Finding 2), and coverage.md section 3 labels the ~4.25e9 reach as
-the (N+2)-form return-natural slice rather than "at natural E"
-(Finding 4). Neither is load-bearing, and no ladder constant or
-table value moves. Statement hygiene: the statement needs no
-X_f >= N hypothesis, and E >= 1 is a consequence, not a hypothesis.
+differ from it, apart from mechanical maintenance, only by the grade's
+fifth condition: the lists of partial quotients exceeding 55 in
+_proof.md section 1 and coverage.md section 4 are completed with
+a_267 = 75 (the review's Finding 2), and coverage.md section 3 labels
+the ~4.25e9 reach as the (N+2)-form return-natural slice rather than
+"at natural E" (Finding 4). Neither is load-bearing, and no ladder
+constant or table value moves. Statement hygiene: the statement needs
+no X_f >= N hypothesis, and E >= 1 is a consequence, not a hypothesis.
 
 **A prospective consumer of the fence facts.** The exact
 continued-fraction inventory certified here below the fence -- max

@@ -167,11 +167,10 @@ words); they are filed for
 L577 and warrant nothing here. No report of the post-repair pass, and no
 grade or decision record of a tier for this claim, is retained in this
 repository. Since those passes, the statement's IMPORTED THEOREM parenthetical
-was corrected from "no frozen copy carried" to "held on the library card
-evertse_1984_sums_of_s_units", the card that records the Numdam copy of the
-paper with Theorem 1 and Corollary 1 carded (page 227), with the sources line
-changed to match; both then came to read "carded on" in place of "held on",
-when the library stopped holding the paper's file, since no license on record
+reads "carded on the library card evertse_1984_sums_of_s_units" in place of
+"no frozen copy carried", with the sources line changed to match; that card
+records the Numdam copy of the paper with Theorem 1 and Corollary 1 carded
+(page 227), and the library holds no file of it, since no license on record
 permits its redistribution. The statement's clause (c) was corrected from
 "X_f < 82.2·O·E" to "X_f < 57·O·E/ln 2", the bound L376's _proof.md derives
 below its fence (THEOREM NO-U1-RETURN-PW at (mu, kappa) = (2, 57):

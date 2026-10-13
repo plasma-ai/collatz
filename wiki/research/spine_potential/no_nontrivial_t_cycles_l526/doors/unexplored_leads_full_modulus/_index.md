@@ -74,7 +74,7 @@ kill-or-continue experiment, unrun unless marked.
 - **The stratum kill engine.** Mech: on two-term-reducible strata
   (equal-split, palindromic, periodic, dominant-block) the
   opposite-symbol one-bit composes with the size face into a
-  stratum kill; a worked demo existed in a source no longer carried
+  stratum kill; its worked demo is not carried
   (reconstruction-owing). Sign: rides the symbol law's sign-site
   (the J(-1|Delta) trichotomy). First test: extend the demo census
   across strata at toy cells; a consumer of the opposite-symbol
@@ -209,9 +209,8 @@ kill-or-continue experiment, unrun unless marked.
   wrap arithmetic mod 2^n - 1 (closed, with reasons); sparse
   double-base counting; Bourgain-school harmonic analysis mod
   composites; automata/decidability markers. The per-method
-  reusable fragments were named in a source no longer carried --
-  this digest is what survives, and per-method detail is
-  reconstruction-owing.
+  reusable fragments are not carried -- this digest is all the
+  corpus holds, and per-method detail is reconstruction-owing.
 - **The two-base digit inventory.** Per-method digest at full
   magnitude: the Senge-Straus digit-sum theorem and Stewart's
   effective digit-sum bounds

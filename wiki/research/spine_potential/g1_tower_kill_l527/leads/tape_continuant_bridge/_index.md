@@ -5,8 +5,8 @@ desc: |
   presentation — re-encoding L601's own seed residue by a unit — and its
   disjoint rung bands are divisibility/odd-state events for a generic
   odd-denominator recurrence. Equivalent dictionary, unconditional,
-  proved; no difficulty reduction, infinitude, or minimum bound. The
-  structured-numerator weld it once owed is CLOSED in the negative by
+  proved; no difficulty reduction, infinitude, or minimum bound. Its
+  structured-numerator weld is CLOSED in the negative by
   tape_weld_dichotomy: an unconstrained prefix-determined lift rule's
   residue carries only what its author put there (height budget H < D
   the reopening condition).
@@ -192,10 +192,9 @@ exact state/divisibility dictionary in L568's currency.
 
 ## The weld obligations, closed
 
-This lead formerly owed a three-item weld program (produce a coherent
-word-derived lift of `X_j`; prove it a unit modulo `D_j`; prove its
-class lies in L568's recursive family). That program is **closed in the
-negative** by
+The lead's three-item weld program (produce a coherent word-derived
+lift of `X_j`; prove it a unit modulo `D_j`; prove its class lies in
+L568's recursive family) is **closed in the negative** by
 [[research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/_index|tape_weld_dichotomy]]:
 
 - the existential weld is **vacuous** (free lifts exist into every

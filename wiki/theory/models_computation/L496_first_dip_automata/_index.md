@@ -197,20 +197,20 @@ the Conventions paragraph, the scope sentences below in this paragraph,
 (apart from path moves, this folder has changed since the review of
 2026-09-18 only in this card's tier line, `updated:` stamp and body, the
 `verify/` pages, the `verify/` row and `updated:` stamp of
-`evidence/_index.md`, and the added record). Dependency reading: `depends_on: [L21, L497, L498]`; all three
-read proved, tier 1, no stale mark as of 2026-09-18 and read the same in the
-live ledger at this filing, each having reached tier 1 on its own record before
-this filing (L497 and L498 at `refutation_review/`, L21 at
-`refutation_review/`), so no acceptance filed together with this one
-is behind them; L21 is consumed as attribution of the class-level Beatty
-mechanism only, L497 and L498 as the definition of N_m, well-defined without
-their bounds. The grade's tier assertion was written conditional on that
-standing (its first condition) and is governed by it: should a premise later
-fall to tier 0 for want of a retained record rather than by refutation, the
-acceptance stays in force, this card discloses the premise's live standing,
-and the tier this card records follows the grade's condition. No excluded
-material reached the reviewer; the grade records no exposure. The second-route
-checker retained under
+`evidence/_index.md`, and the added record). Dependency reading:
+`depends_on: [L21, L497, L498]`; all three read proved, tier 1, no stale mark
+as of 2026-09-18 and read the same in the live ledger at this filing, each
+having reached tier 1 on its own record before this filing (L497 and L498 at
+`refutation_review/`, L21 at `refutation_review/`), so no acceptance filed
+together with this one is behind them; L21 is consumed as attribution of the
+class-level Beatty mechanism only, L497 and L498 as the definition of N_m,
+well-defined without their bounds. The grade's tier assertion was written
+conditional on that standing (its first condition) and is governed by it:
+should a premise later fall to tier 0 for want of a retained record rather
+than by refutation, the acceptance stays in force, this card discloses the
+premise's live standing, and the tier this card records follows the grade's
+condition. No excluded material reached the reviewer; the grade records no
+exposure. The second-route checker retained under
 [[theory/models_computation/L496_first_dip_automata/evidence/verify/_index|evidence/verify]]
 (`aut.py`, `l436.py`, `run.py`, with its provenance page) is the leg of an
 earlier fresh-context pass without a report or grade, outside the graded

@@ -36,8 +36,8 @@ obligation, delivering the refine that
 licenses: survivor conditioning is quasi-stationarity; the diffusive
 null and the retirement of the uniform-spectral-gap demand are not
 asserted here (see the centering section: the walk mixes within about
-`0.30 log2 p + 1` crossings and the uniform-gap question is open). The decisive recorded
-measurements are inlined below;
+`0.30 log2 p + 1` crossings and the uniform-gap question is open). The
+decisive recorded measurements are inlined below;
 their generating probe was float sanity-only (kernel verified against
 ord-folding, row sums, and the theta table) and is not carried — the
 exact re-run is the posed first act.

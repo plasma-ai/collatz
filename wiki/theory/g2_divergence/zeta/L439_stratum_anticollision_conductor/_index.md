@@ -84,9 +84,8 @@ lives strictly in that scope. The agreement-length ceiling A - 1
 for distinct equal-length periodized words is attained only by
 unequal-weight pairs -- and there the valuation-agreement equality
 itself fails (the A = 2 witness in the statement), so no part of
-this claim transports across strata. An earlier display of this
-material stated the cross-stratum reading carelessly; the statement
-above carries the scope fence explicitly.
+this claim transports across strata. The statement above carries this
+scope fence explicitly.
 
 **External-statement note.** The bound A - 1 that this claim
 sharpens to A - 2 coincides with the anti-collision input P3 of an

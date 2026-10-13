@@ -70,27 +70,25 @@ cell fires at every value scale B ≤ B_safe = ⌊log2(q'(2^{h'−2}−2q)−1)�
   carries the corrected exact form and the (3,2) brick: the advertised
   closed form ⌊L*′ − log2 D⌋ fails exactly at the two D = 1 rungs).
 
-**Prose correction (recorded, replaces the old aside).** "Intercept
-variation is absorbed by the phase quantifier inside Theorem Z" was
-imprecise: the phase quantifier runs over profile rotations, and
-intercepts outside {sβ mod 1} give words that are not translates of the
-canonical word. What absorbs the intercept is factor-set invariance
-plus the Morse–Hedlund recurrence window, and it is not free — measured
-price one bit of ceiling and a window longer by Λ/N ≈ 2.8–3.9 at the
-checked rungs (Λ = 230 / 2105 / 101013 against N = 82 / 567 / 25779 at
-(19,12) / (84,53) / (1054,665); the earlier figure 3.8–4.9 was
-(Λ + N)/N, the window-price display L583's verification refuted).
+**Intercepts.** The phase quantifier inside Theorem Z runs over profile
+rotations, so it does not absorb intercept variation: intercepts outside
+{sβ mod 1} give words that are not translates of the canonical word.
+What absorbs the intercept is factor-set invariance plus the
+Morse–Hedlund recurrence window, and it is not free — measured price one
+bit of ceiling and a window longer by Λ/N ≈ 2.8–3.9 at the checked rungs
+(Λ = 230 / 2105 / 101013 against N = 82 / 567 / 25779 at
+(19,12) / (84,53) / (1054,665)). The ratio (Λ + N)/N ≈ 3.8–4.9 is not
+that price; L583's verification refuted it as the window-price display.
 
-**The irrationality-measure fence, re-scoped.** The old ban ("a measure
-bound serves availability, not the closing conditions") was scoped to
-(R-a)'s need for recurring LOWER bounds on rung gaps. Availability is
-dissolved, so that need is gone; a published effective measure for
-log2 3 serves only upper bounds on partial-quotient growth
+**The irrationality-measure fence.** A measure bound serves none of the
+closing conditions. With availability dissolved, (R-a) needs no
+recurring lower bounds on rung gaps, and a published effective measure
+for log2 3 serves only upper bounds on partial-quotient growth
 (a_{k+2} ≲ h'^{μ−1}-type), which sharpens Λ(k)'s growth in the
 deviation-rate fence but decides nothing alone. Cite a measure only in
 that role.
 
-**Where the frontier moved.** With the band-narrow half dead in the
+**Where the frontier stands.** With the band-narrow half dead in the
 values form at every scale and intercept, the surviving enemy space on
 clause (iii) is the band-wide half — recorded on
 [[research/g2_divergence/div/supercritical_count_escape_l581/doors/h2_cap_div/_index|h2_cap_div]]

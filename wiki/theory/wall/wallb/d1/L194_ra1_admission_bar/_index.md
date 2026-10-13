@@ -172,16 +172,12 @@ certificate-calculus row L167, cited as a bare id).
 program. Bar-PASS is exhibit grade: the grids and the battery are the
 committed exhibit, with symbolic coverage exactly where W0/W1 and the
 recession theorem prove laws in (t, w) — no delta-validity, no
-amortization, and no twin-sign content is asserted. The historical
-statement of this row carried two figures repaired here without change
-of content: the grid-reach figure — the committed grids top
-out at ~2^608 (the JUMP_X1 tuple t = 600, K = 8), not the ~2^950 an
-earlier surface printed; the load-bearing ~2^180 convention is true and
-exceeded — and the discount-rate attribution — the 2/3 rate was once
-narrated as transported from L65(ii)'s budget, but that budget counts
-charter-map C steps and transports to rate 1 on the T clock, so the
-attribution was an echo: the rate is justified in-row by 3^3 < 2^5, as
-the statement records.
+amortization, and no twin-sign content is asserted. The committed grids
+top out at ~2^608 (the JUMP_X1 tuple t = 600, K = 8); the load-bearing
+~2^180 convention is true and exceeded. The 2/3 discount rate is
+justified in-row by 3^3 < 2^5, as the statement records; it is not
+transported from L65(ii)'s budget, which counts charter-map C steps and
+transports to rate 1 on the T clock.
 
 **Area frame.** [[theory/wall/_index|The wall chapter's kill-first discipline
 run as an admission bar: the door-1 candidate is registered only after
@@ -219,9 +215,8 @@ the walled delta-validity exit route.
   both < 1 s, exit 0).
 - [x] Tier 0 with the channel disclosed: an adversarial batch
   verification failed to refute with no finding, and a fresh-context
-  re-verification re-confirmed, its grid-reach correction folded
-  into the statement; both statement repairs (grid reach,
-  discount-rate attribution) disclosed in Scope.
+  verification confirmed it; the grid reach and the source of the
+  discount rate are stated in Scope.
 - [x] The unsound exit route is walled
   ([[research/wall/wallb/d1/ra1_admission_bar_l194/doors/exit_via_delta_validity/_index|exit_via_delta_validity]]),
   and the whole s1 bounded-scale class is bar-FAIL

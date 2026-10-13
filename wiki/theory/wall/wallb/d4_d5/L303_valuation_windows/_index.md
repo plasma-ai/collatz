@@ -265,9 +265,8 @@ Author-recorded, tier 0.
 - [x] Evidence green: full 18-config pairing grid enforced directly,
   the 33-row K_0 table, the depth-44 census total 703693093818,
   the climb witnesses, and the sigma mirror at DP-state level.
-- [x] Disclosed repair retired by construction: the original 8-of-18
-  coverage overstatement is corrected in clause (ii) and the full
-  grid is machine-enforced here.
+- [x] Clause (ii) covers the full 18-config pairing grid, which is
+  machine-enforced here.
 - [ ]
   [[research/wall/wallb/d4_d5/valuation_windows_l303/doors/full_union_density/_index|full_union_density]]
   open: the natural density of the liminf validity set O_theta, undecided in

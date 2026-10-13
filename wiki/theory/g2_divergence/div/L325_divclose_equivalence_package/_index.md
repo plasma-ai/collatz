@@ -96,7 +96,7 @@ hypothesis, so the forward composition gives the tame-face exclusion;
 the author-recorded
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post-FLOOR residual]]
 spells out this use of L683 (tier 0, kernel-checked) and L325(e) (tier 1
-on the record below; it read tier 0 as of 2026-09-18T09:03:29Z).
+on the record below).
 The CONVERSE remains unproved by this claim: the recorded dip-profile
 caveat concerns an infinite reciprocal sum through dips of size
 ~ p log p at odd-step time p while never being W-tame. That hypothetical

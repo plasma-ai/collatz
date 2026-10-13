@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:17:02Z
-updated: 2026-10-13T18:09:42Z
+updated: 2026-10-13T19:55:44Z
 ---
 
 # research/g2_divergence/div/circle_pinning_run_count_law_l335/doors
@@ -28,9 +28,9 @@ archimedean-2-adic coupling lemma at depth E ~ (3/2)L.
 miss-rate probe -- for a word class w at level m ~ L*(j), does
 the unique residue representative mod 2^{E_w} land in arc(w)?
 Each miss kills a hover candidate; any polylog miss rate closes
-hover via (f). The hover target was since closed by the
-dwell-cap theorem L343, so this door survives only as a
-sharpening/independent-route probe.
+hover via (f). L343, the dwell-cap theorem, closes the hover
+target, so this door is a sharpening and independent-route
+probe only.
 
 [[research/g2_divergence/div/circle_pinning_run_count_law_l335/doors/saturation_occupancy_route/_index|saturation_occupancy_route/]]: Open door: close L335's hover/occupancy channel from the depth
 dial -- the per-step carry ledger, the two-gauge saturation

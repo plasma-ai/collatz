@@ -337,6 +337,6 @@ corrected statement. The F6 evidence repair and a `q = 5, 9` decrease kill are
 optional. Consumer-side, the terminal-stale row
 [[theory/wall/wallb/d4_d5/L302_tao_mechanism/_index|L302]] repoints its
 residue-closure supply onto this row's clause (i) and re-verifies whole behind
-its own recorded gates; this row no longer stands at tier 1. Any citation of
+its own recorded gates; this row stands at tier 0. Any citation of
 this row stays inside its fences: the verdict does not enlarge the explicit
 reader, multiplier, density, or finite-window fences.

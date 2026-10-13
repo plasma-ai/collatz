@@ -157,9 +157,8 @@ criterion, and that form is load-bearing: classes beyond the boundary
 are not empty — each holds at most one member per scale block, decided
 by the class alone — and the anchor class C_n sits exactly on that
 line with exactly one member at every scale (the mod 2^(n+e) variant
-pushes the excess arbitrarily high while keeping its one member). An
-earlier boundary sentence claiming membership itself forces
-k + d <= n - 1 was false at this boundary and is corrected here. The
+pushes the excess arbitrarily high while keeping its one member).
+Membership alone does not force k + d <= n - 1 at this boundary. The
 horizon corollary's zero budget holds for every-class families only;
 single classes past the boundary, the family {K_n}, force endpoint
 depth growing with the scale. At c = 1 the window length is tied to

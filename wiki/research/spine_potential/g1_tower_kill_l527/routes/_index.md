@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-13T20:24:43Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes
@@ -321,7 +321,7 @@ substitution matrices. Obligations: B1 summed-Beatty functional
 system; B2 2-adic admissibility + P-5 check (p-adic Mahler print
 status verification-owed); B3 H1-cell nonemptiness via L577(E),
 with a tier-0 candidate witness cell held, independent
-verification owed. Retargeted to the DRIFTED critical class
+verification owed. Its target is the DRIFTED critical class
 (pure balanced Sturmian is dichotomy-dead). Tier 0.
 
 [[research/spine_potential/g1_tower_kill_l527/routes/sunit_alignment_bridge/_index|sunit_alignment_bridge/]]: The carry run-compresses into pure 2-3-S-units: the cofinal

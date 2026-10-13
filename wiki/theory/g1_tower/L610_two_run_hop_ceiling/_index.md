@@ -495,16 +495,12 @@ claims. The statement's glosses "tier 1 — read live" on L328 in §2 and
 tier 1 on the record filed on 2026-09-18 under
 `evidence/verify/refutation_review/` on its own card.
 
-The paragraph below records the pre-pass verification state, kept for
-the record. The statement survived two same-chain fresh-context
-verification passes that walked every load-bearing step, re-checked
-every imported constant against L591 as filed, and re-ran every
-computation from digest-proved copies; those passes are
-verification, not the independent adversarial audit tier 1 requires, and the
-card claims no tier from them. An earlier posed form of this claim carried a sign
-error in the archimedean display and an unsupported `7.5*10^13 * ln M`
-calibration; both are corrected above, the second refuted by an explicit
-certificate. No novelty assertion is made.
+Two same-chain fresh-context verification passes walked every
+load-bearing step, re-checked every imported constant against L591 as
+filed, and re-ran every computation from digest-proved copies. They are
+verification, not the independent adversarial audit tier 1 requires, and
+the card claims no tier from them. An explicit certificate refutes the
+calibration `7.5*10^13 * ln M`. No novelty assertion is made.
 
 ## Roadmap
 

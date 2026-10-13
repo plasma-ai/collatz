@@ -118,9 +118,9 @@ bound in (d) is asserted only for rational B in (L3/2, 1]; the
 measured finite-length DP slopes match the bound to 3-4 decimals
 there (0.00550 vs 0.00554 at B = 51/64, 0.26200 vs 0.26186 at
 B = 1; the reading just below the bound at B = 51/64 is
-finite-length error, not a violation) and only >= is claimed. One earlier one-line compression of this row dropped
-the (L3/2, 1] scope; the statement above restores it, and the
-evidence exhibits the out-of-scope failure at B = 2 explicitly.
+finite-length error, not a violation) and only >= is claimed. The
+(L3/2, 1] scope is load-bearing: the evidence exhibits the
+out-of-scope failure at B = 2 explicitly.
 
 **Area frame.** [[theory/wall/_index|The wall chapter frames the width
 classification as the strips face's word-level chart: a sign-blind

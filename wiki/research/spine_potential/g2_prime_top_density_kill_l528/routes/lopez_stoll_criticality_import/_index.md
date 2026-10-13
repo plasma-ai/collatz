@@ -34,10 +34,10 @@ cycle-grafted hybrid witness). Exit 0 each.
 
 **Status: dead — GRAVED.** The posed audit is complete and the source's
 proof of Theorem 1 breaks at its R-to-2-adic bridge: verdict, brick, and
-reopening conditions in the closing grave section. The quotation of
-Theorem 1 below is corrected of record — the source states a liminf, not
-a limit — and the route's kill logic survives that repair unchanged; what
-dies is the import, on the broken bridge.
+reopening conditions in the closing grave section. The source's
+Theorem 1, quoted below, states a liminf, not a limit, and the route's
+kill logic holds for that liminf form; what dies is the import, on the
+broken bridge.
 
 An audit-then-import route: the strongest published-adjacent statement
 the prior-art reading surfaced, whose soundness would collapse the

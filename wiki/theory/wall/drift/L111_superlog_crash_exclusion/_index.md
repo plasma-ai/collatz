@@ -178,7 +178,7 @@ and 1/6 (Finding 6); the evidence's `tools` import needs `typer`
 (Finding 8). The current statement field, Conventions and Fence paragraphs,
 `_proof.md`, `evidence/_index.md` (outside its `verify/` row) and
 `evidence/main.py` are the reviewed text of 2026-09-18T23:06:10Z,
-byte-identical: since that date this folder has
+byte-identical: apart from path moves, since that date this folder has
 changed only in this card's `tier:` line, `updated:` stamp, Standing and
 Roadmap; the description, standing prose, two record link rows and
 `updated:` stamp of `evidence/verify/_index.md`; the `verify/` row and

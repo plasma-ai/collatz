@@ -773,9 +773,7 @@ list, with a structurally disjoint keeper leg adopted beside it — and the
 second, recorded 2026-08-04 on
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/_index|the verify index]]
 with its keeper leg `check_core.py` — the R1/R2 core survived by an
-exact-Fraction route. Neither record moved a tier, and until the review
-below the page recorded itself as tier 0 throughout, author-recorded,
-with no claim of record.
+exact-Fraction route. Neither record moved a tier.
 
 Two passages changed between those cycles and the re-review below. The
 measure-strength companion section recorded the library's

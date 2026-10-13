@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-10-13T12:22:52Z
+updated: 2026-10-13T20:24:43Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads
@@ -518,8 +518,8 @@ substance.
 presentation — re-encoding L601's own seed residue by a unit — and its
 disjoint rung bands are divisibility/odd-state events for a generic
 odd-denominator recurrence. Equivalent dictionary, unconditional,
-proved; no difficulty reduction, infinitude, or minimum bound. The
-structured-numerator weld it once owed is CLOSED in the negative by
+proved; no difficulty reduction, infinitude, or minimum bound. Its
+structured-numerator weld is CLOSED in the negative by
 tape_weld_dichotomy: an unconstrained prefix-determined lift rule's
 residue carries only what its author put there (height budget H < D
 the reopening condition).

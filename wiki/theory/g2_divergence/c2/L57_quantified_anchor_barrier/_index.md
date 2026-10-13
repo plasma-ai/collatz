@@ -100,15 +100,14 @@ not transport (L16), and anchoring the class of 1 transports exactly down to
 
 ## The entailment lesson
 
-An earlier form of this claim stated the strengthening as an
-UNQUANTIFIED "class-seeing effective anchor": the counting data
-contains an element of the class of 1 at some effective size. That
-form is vacuous: the class of 1 mod 3^k is a unit class, so the
-anchor axiom (vii) of L15 already entails an effective anchor
-there, and the unquantified extension adds no models and no power.
-The repair is the threshold quantification (vii''_{k,A}) above,
-whose floor lemma the earlier form had already proved. The
-program-level lesson is recorded because it recurs: classifying
+Stated UNQUANTIFIED, as a "class-seeing effective anchor" (the
+counting data contains an element of the class of 1 at some
+effective size), the strengthening is vacuous: the class of 1 mod
+3^k is a unit class, so the anchor axiom (vii) of L15 already
+entails an effective anchor there, and the unquantified extension
+adds no models and no power. The threshold quantification
+(vii''_{k,A}) above is what carries content. The program-level
+lesson is recorded because it recurs: classifying
 anchor axioms by whether their SYNTACTIC FORM transports under the
 negation map N is the wrong test -- an axiom whose form does not
 transport can still be entailed by transportable axioms and then

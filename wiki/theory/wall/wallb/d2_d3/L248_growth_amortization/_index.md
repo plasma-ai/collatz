@@ -254,7 +254,7 @@ under both readings for L200 and L558; their current tier-0 readings fail and
 therefore warrant no tier promotion. L196 is explicitly classified as
 attributive and non-load-bearing on this row; L559 read tier 1 at that grade
 and reads tier 0 on its live card, for want of a retained record of its own,
-and L247 passes in-batch. Its edges run to the live L558/L559 and the
+and L247 passes in-batch. This row's edges run to the live L558/L559 and the
 in-batch L247, not the refuted L301/L246, so it carries no `standing: stale`
 marker; the commissioning grade retains tier 0.
 

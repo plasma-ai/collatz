@@ -129,10 +129,9 @@ carried here as statement data) against the periodic intervals -- and
 assert nothing about
 the true aperiodic rate versus the periodic rate. r_E is
 monotone along each ladder and sup_E r_E is bounded by R(p,q), but no
-limit or sup identity is claimed. The old statement of this material asserted
-primitivity only where an exponent was recorded; the certified runs
-produce an exponent at every listed rung, so the statement here
-asserts primitivity at every rung outright.
+limit or sup identity is claimed. The certified runs produce an exponent
+at every listed rung, so the statement asserts primitivity at every
+rung.
 
 One structure verdict is on the record here because an audit of the
 polynomial-impossibility claim

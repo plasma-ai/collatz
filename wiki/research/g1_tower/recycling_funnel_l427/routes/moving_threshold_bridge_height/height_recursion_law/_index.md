@@ -31,20 +31,18 @@ conditional on L591's interface C1 (the linear-forms import row) exactly as
 the route's (1.3) is, the `u = 1` face on L328 (tier read live) alone.** The
 claim card L592 owns the standing. No novelty assertion of any kind is made;
 L580's novelty flag is discharged, and L580 claims corpus-internal novelty of
-its assembly only. This paragraph names the import by its row
-L591, drops a stale "no claim id is requested" and a stale "L580's novelty
-flag remains blocking", and §§3–5 carry the onset and surrogate corrections
-of L592's proof page.
+its assembly only. §§3–5 state the onset and the surrogate `C_M_lower` as
+L592's proof page does.
 
-This page extends the route's §§1–7 and repairs its recorded obstruction.
-The route originally recorded, as its exact obstruction, the arrow
+This page extends the route's §§1–7 and repairs the obstruction of its §3,
+the arrow
 
-    t_- → ∞  =/=>  log B_w = o(t_-)   uniformly in the tested stretch,
+    t_- → ∞  =/=>  log B_w = o(t_-)   uniformly in the tested stretch.
 
-and states that the restoring input is a cross-window upper height law (HC)
-which "H1/TENDING alone supplies neither" of. The input is in fact available
-from the standing rows alone, with an exponential-in-`J` constant — a shape
-(HC) excludes but which suffices, because the value floor it collides with is
+The restoring input is a cross-window upper height law, which H1/TENDING
+alone does not supply. It is available from the standing rows alone, with an
+exponential-in-`J` constant — a shape the polynomial law (HC), `A H^r t^s`,
+excludes but which suffices, because the value floor it collides with is
 itself exponential in `t_-`.
 
 ## 1. The two new legs
@@ -155,12 +153,12 @@ labeling of the printed arguments differs.
 
 ## 3b. The threshold indexed by the CURRENT clearance
 
-The route's *second* seam reads: "TENDING permits large spikes followed by much
-smaller (but still tending) clearances, so the tail minimum need not be
-comparable to the current `Q_n`. Replacing every future depth in a
-`K(Q_n)`-window by `Q_n/5` would silently assume monotonicity not present in
-L577(E)." Monotonicity is indeed absent — and unnecessary. (H-DROP) supplies a
-**geometric** tail floor, which is enough.
+The route's *second* seam is the current-clearance seam: TENDING permits large
+spikes followed by much smaller (but still tending) clearances, so the tail
+minimum need not be comparable to the current `Q_n`, and replacing every
+future depth in a `K(Q_n)`-window by `Q_n/5` would silently assume
+monotonicity not present in L577(E). Monotonicity is indeed absent — and
+unnecessary. (H-DROP) supplies a **geometric** tail floor, which is enough.
 
 Let the stretch begin at the pd anchor `p_0` carrying clearance `Q`. Then
 
@@ -230,27 +228,26 @@ for G1 purposes, and L376 prices it at any distance. It is recorded because it i
 composition with its constant made small, and it shows the composition is not
 an artifact of the astronomical `C_M`.)
 
-## 4. Relation to the obstruction as originally recorded
+## 4. Relation to the route's obstruction
 
 - The recorded arrow (3.1) is **repaired**, not merely named: (2.5) is exactly
-  the `t_+`-versus-`t_-` comparison the obstruction said H1 does not give,
+  the `t_+`-versus-`t_-` comparison the obstruction says H1 does not give,
   and it comes from L578(a)–(d) with no H1 content.
-- The original countermodels are inadmissible twice over. First, as constructed they
+- The harness countermodels are inadmissible twice over. First, as constructed they
   violate the exact even-step budget `5E + c_6 O < 3(log2 x_e + 1)` of L578(b)/(c)
   (the harness tests only its `E`-only corollary `E < (3/5) t`); a corrected
   countermodel exists at fixed `(t_-, H, J)` with `t_+` as large as the
   budgets allow. Second — and decisively — (2.5) caps `t_+` at
   `102^{J-1}(t_- + 1)`, so **no** countermodel family can send `t_+ → ∞`
   with `(t_-, J)` fixed. At `J = 2, t_- = 20` the cap is `2142`.
-- The originally proposed restoring input (HC) was the right *kind* of input
-  but the wrong *shape*: polynomial in `H` is unnecessary. And (HF)'s second
-  half — the current-to-tail floor modulus `psi` — is not needed either:
+- The polynomial law (HC) is the right *kind* of input but the wrong *shape*:
+  polynomial in `H` is unnecessary. And (HF)'s second half — the
+  current-to-tail floor modulus `psi` — is not needed either:
   (H-DROP) supplies `psi(Q) = (19/60)(2/5)^{H-1} Q` geometrically (§3b).
   The route's §5 schedule `Q_n = n^3` at squares, `n` otherwise, refutes
-  *monotonicity*, which the argument never uses. The restoring-input analysis
-  is therefore superseded in full; what it was reaching for is proved, at a
-  weaker growth rate than it hoped (logarithmic in `Q`, not
-  `exp(cQ/C_M)`).
+  *monotonicity*, which the argument never uses. The current-clearance
+  threshold is therefore proved, at a weaker growth rate (logarithmic in
+  `Q`, not `exp(cQ/C_M)`).
 
 ## 5. Scope, stated loud
 
@@ -280,7 +277,7 @@ an artifact of the astronomical `C_M`.)
 
 ## 6. Verification
 
-The evidence moved whole to L592 (the height_recursion_law leg —
+The evidence lives whole at L592 (the height_recursion_law leg —
 wiki/theory/g1_tower/L592_moving_threshold_bridge_height/evidence/); from that
 directory:
 

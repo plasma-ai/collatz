@@ -209,7 +209,7 @@ implication \(H_{\rm Fa}\Rightarrow\) "no s1 \(c=1\) member"; it does not
 prove \(H_{\rm Fa}\). Clause (e) is filed under both readings for L196, L200,
 and L558; their current tier-0 readings fail and therefore warrant no tier
 promotion. L559 read tier 1 at that grade and reads tier 0 on its live card,
-for want of a retained record of its own. Its edges run to the live
+for want of a retained record of its own. This row's edges run to the live
 L558/L559, not the refuted L301/L246, so it carries no `standing: stale`
 marker; the commissioning grade retains tier 0. The statement's "only
 bar-passing schedule" parenthetical was corrected from "c > 1 is vacuous,

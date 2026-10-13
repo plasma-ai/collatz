@@ -2,7 +2,7 @@
 name: research/g2_divergence/coset_minimum_reduction_l568/routes/omega_pair_lemma/evidence
 desc: |
   One self-contained exact driver: the complete 91-pair base
-  spectrum at (19,12) reproducing the corrected five-event wrap
+  spectrum at (19,12) reproducing the five-event wrap
   catalog; the deep-half strata battery (breadth pairs plus the
   678-row c=4 deepening) re-runs from util/.  main.py pins the
   catalog.

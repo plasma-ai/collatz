@@ -76,12 +76,9 @@ graded the audit, no non-author clean-checkout gate is recorded, and no
 grader or decider asserted the tier; the tier law requires all three, so
 the record warrants no tier 2. Since the audit, the statement text has
 been reworded to remove predecessor identifiers and stale standing
-glosses, its parenthetical on L393(a)'s standing restated from the
-row-level reading to a clause-level one, and the Scope section below
-expanded to match. The statement has since changed again: the
-clause-level reading was withdrawn, and the
-parenthetical now reads only that the L393 row is tier 0. The mathematical
-content is unchanged by either change (see the verification record), the
+glosses, its parenthetical on L393's standing reads only that the L393
+row is tier 0, and the Scope section below is expanded. The mathematical
+content is unchanged (see the verification record), the
 fidelity record of 2026-07-31 audited the earlier text, and any raise of
 this claim's tier audits the current statement text.
 (iii) The adversarial history beneath it: an independent, sealed,
@@ -105,10 +102,9 @@ assumes. That dependency's standing: L393(a)+(b) survived two independent
 fresh-context cycles cited by date in
 [[theory/g2_divergence/L393_exact_factorization/_index|L393's verification record]],
 but neither cycle was graded, so they warrant no tier, and the L393 row is
-tier 0. The parenthetical in the statement records exactly this standing. It
-once credited clauses (a)+(b) with a tier-1 fragment warrant, a reading no
-grade supports, and now reads only that the L393 row is tier 0; the
-mathematical content is unchanged. The fidelity record of 2026-07-31
+tier 0. The parenthetical in the statement records exactly this standing;
+no grade supports a tier-1 fragment warrant for clauses (a)+(b). The
+fidelity record of 2026-07-31
 audited earlier text, and any raise of this claim's tier audits the current
 `statement:` field (see the verification record). The consequence sentence
 itself remains outside this

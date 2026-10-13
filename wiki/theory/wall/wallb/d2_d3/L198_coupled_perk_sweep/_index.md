@@ -113,11 +113,10 @@ means the fixed-K climb response of L167's kill (o = K,
 D_{x+1} = -K, all other reads 0, gamma classes equal). LTE denotes
 the standard lifting-the-exponent identities nu2(3^j - 1) = 1 for j
 odd and 2 + nu2(j) for j even, nu2(3^j + 1) = 2 for j odd and 1 for
-j even. An earlier form of this row led with the vacuous
-"delta-valid above n0" reading; it is superseded by the coupled
-form, and the fiber tables it produced are retained as supporting
-data only — the exclusion of that subsection from the statement is
-part of the statement.
+j even. The "delta-valid above n0" reading is vacuous; the
+statement uses the coupled form, and the fiber tables computed under
+that reading are supporting data only — their exclusion from the
+statement is part of the statement.
 
 **Scope.** The survival side at c = 1 is a satisfiability claim
 about the coupled constraint system inside the forced alpha = 0 cone

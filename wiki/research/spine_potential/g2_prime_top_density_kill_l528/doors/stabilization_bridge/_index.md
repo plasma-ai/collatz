@@ -36,7 +36,7 @@ finite, for every tail base — is a THEOREM on divergent orbits
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e),
 L683 at tier 0 and L325(e) at tier 1 in the live ledger), so any proof
 that Div ∧ H2_V forces cofinal tameness kills the residual outright. The
-old pd-clock-to-tame-clock coupling returns aimed the other way (the
+pd-clock-to-tame-clock coupling enters here aimed the other way (the
 [[research/g2_divergence/div/supercritical_count_escape_l581/doors/h2_cap_div/_index|h2_cap_div]]
 retirement's bar-3 note). The residual's rank currently places out
 (iii) (force non-divergence) FIRST and this door second — this door's
@@ -143,20 +143,19 @@ its pinch is excluded before any attempt, per the vetting lens.
 ## Frontier
 
 The door opens on the surviving pair (stabilization datum,
-orbit-level law). The first attempt (the band-to-digit transfer,
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]])
-built the instrument's exact algebra and did NOT open the door; its
+orbit-level law). The band-to-digit transfer
+([[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]])
+builds the instrument's exact algebra and does NOT open the door; its
 conditional criterion answers bars 2, 3, and 5, states bar 4's
 uniformity as an explicit hypothesis, and re-coordinatizes bar 1's
 datum; its diagonal subclass is a theorem on the datum that does not
-pass bars 1 or 4. The frontier after it:
+pass bars 1 or 4. The frontier beyond it:
 
 1. **The anchored floor is not a separable sub-task** (the interface
    identity, a theorem): F_N → ∞ ⟺ r̄_N → ∞ ⟺ non-realization, and on
-   any realizable word the floor is false. Continuation (iii) as
-   originally charted — import a least-representative lower bound —
-   is retired; the cross-horn entry-9 survey supplies context,
-   never a discharging engine.
+   any realizable word the floor is false. The continuation that imports
+   a least-representative lower bound is retired; the cross-horn entry-9
+   survey supplies context, never a discharging engine.
 2. **The datum's cheapest known coordinates.** The branch criterion
    makes realization equivalent (up to the pullback clause) to a
    congruence demand of modulus at most 16 (8 at a depth-one target,
@@ -177,10 +176,10 @@ pass bars 1 or 4. The frontier after it:
    choice-budget artifact of the harness, and the NT-guarded
    letter-level dodger's 0.4333 (the NT guard consuming 215/300 of
    its choices) is a bounded-search datum, not a floor — so the
-   computational no-cheap-counterexample evidence at modulus 2 is
-   withdrawn at that strength; the parity event still fires
+   computations carry no evidence at that strength that modulus 2
+   lacks cheap counterexamples; the parity event still fires
    infinitely often in every measured run, and the sufficiency
-   theorem is untouched; a proof remains exactly as far as the kill
+   theorem stands; a proof remains exactly as far as the kill
    on the class. Not necessary, so a failed attempt at modulus 2 does
    not close the door.
 
@@ -201,10 +200,10 @@ pass bars 1 or 4. The frontier after it:
    deep-letter bias). The exhaustive measured all-odd ceiling is
    ~0.50–0.53 asymptotically (0.68 at horizon 50, decaying; 112 onsets,
    no onset reaching p* at any horizon — computational evidence).
-   **The statement to aim for here is no longer a renewal law but the density
+   **The statement to aim for here is not a renewal law but the density
    inequality "an all-odd low-lift tail cannot sustain depth-2
    density p*" — strictly weaker, with ~0.18 of measured slack, and
-   needing no recurrence statement.** Standing fence unchanged: the
+   needing no recurrence statement.** Standing fence: the
    route from depth-symmetry to the density bound via
    equidistribution is walled by L545(d), an open row quoted with no proof
    in this tree; a fence-legal proof must
@@ -243,8 +242,8 @@ pass bars 1 or 4. The frontier after it:
    the remaining finite `K` nor transfers exponential cardinality of a
    witness family to memberwise complexity.  The exact mutation
    `gamma = 1/4`, `h = 1`, `K = 1`, `Phi(n) = 2^(1+n/4)` gives
-   `Phi(p_w(1))^4 = 64 < 256 = 4^4`, so the former every-`K` cap and its
-   “beyond every refinement” residual are withdrawn.  The live lever on
+   `Phi(p_w(1))^4 = 64 < 256 = 4^4`, so the every-`K` cap fails, and no
+   “beyond every refinement” residual follows.  The live lever on
    this door's side remains a proved memberwise subword-complexity bound
    `p_w(q) = O(q^gamma)`, `gamma < 1/theta`, supplemented by a check over
    the finite `K`-range or positional/H2 information capable of forcing

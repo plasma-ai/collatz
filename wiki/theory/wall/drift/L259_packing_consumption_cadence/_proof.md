@@ -103,14 +103,13 @@ whenever g(lambda) > 2 — true at both lambda = 6 and lambda = 10:
 the one-decade-ahead band also fires, at its own explicit K* = 2 on
 the decade staircase (marks p_k = p_0 10^k, p_0 = max{p : p^5 <=
 (2^30 c)^6}, depths v_k = min{v : (2^v c)^6 >= p_{k+1}^5}). The
-exclusion is stretch-resolved, not a spacing threshold — a draft
-form of this claim asserted a spacing threshold near 6^{6/5}, and
-the decade computation refutes it; the band calculus above is the
-corrected form. What IS cadence-sensitive is the forced overshoot
-factor g(lambda), strictly decreasing in lambda: the certified
-brackets are, per term as integer 6th-power comparisons, 6^{-i/6} >
-74/100, 55/100, 40/100, 30/100, 22/100 (i = 1..5, sum > 2, so
-g(6) > 3) and 10^{-i/6} < 69/100, 47/100, 32/100, 22/100, 15/100
+exclusion is stretch-resolved, not a spacing threshold: the decade
+computation refutes a spacing threshold near 6^{6/5}, and the band
+calculus above is the exact form. What IS cadence-sensitive is the
+forced overshoot factor g(lambda), strictly decreasing in lambda: the
+certified brackets are, per term as integer 6th-power comparisons,
+6^{-i/6} > 74/100, 55/100, 40/100, 30/100, 22/100 (i = 1..5, sum > 2,
+so g(6) > 3) and 10^{-i/6} < 69/100, 47/100, 32/100, 22/100, 15/100
 (sum < 2, so g(10) < 3). Hence g(6) > 3 > g(10): packing binds
 strictly tighter at the factor-6 cadence, in the overshoot norm.
 Two marks ahead has Lambda >= lambda^{10/6}, and lambda^{5/6} >

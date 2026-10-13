@@ -5,10 +5,10 @@ desc: |
   same-sign Farey-adjacent pair of lower Christoffel words u, v with
   |D(u) D(v)| >= 2 and all m, n >= 1, gcd(rho(u^m v^n),
   D(u^m v^n)) <= |D|/2 -- no rotation of u^m v^n is an integer
-  cycle word, both maps 3x +- 1. Proof absent, statement unresolved:
-  refuted as stated on its escape sentence (the T_{-1} 17-cycle has
-  |D| = 139), not disproved; the small-slope
-  grid is base-case coverage. Map: T, both signs.
+  cycle word, both maps 3x +- 1. No proof; statement unresolved:
+  its review of 2026-09-18 refuted an escape sentence absent from the
+  statement (the T_{-1} 17-cycle has |D| = 139); not disproved. The
+  small-slope grid covers base cases. Map: T, both signs.
 tags: []
 sources: []
 id: L411

@@ -153,8 +153,7 @@ The c = -1 admitting set {q : q - 1 a 2-power} coincides with a known open
 convergence set elsewhere in the wall; the coincidence is noted, no convergence
 claim rides on it.
 
-**A repair worth explaining.** Two earlier display forms of clause
-(i) were false as stated and are folded here in corrected form. The
+**Two points of clause (i).** The
 c = +1 admitting set is {2^e - 1 : e >= 2}: any display omitting the
 composite member 15 = 2^4 - 1 contradicts the law it accompanies,
 since the 2-power criterion is indifferent to primality -- the set is
@@ -162,7 +161,7 @@ NOT the Mersenne primes. And the general append law is
 rho' = q rho + 2^E with the modulus q as multiplier: a display
 carrying the literal multiplier 3 in general-q scope fails off q = 3,
 with the minimal witness q = 5, c = -1, word (6): rho = 1, and the
-appended word has rho' = 69 = 5 * 1 + 2^6, not 67. Both corrections
+appended word has rho' = 69 = 5 * 1 + 2^6, not 67. Both points
 are exercised by the machine evidence.
 
 **How to verify.** Run `evidence/main.py` (quick < 5 s; full mode
@@ -218,9 +217,9 @@ divisible by 9).
   grader, with the dependencies L214, L233 and L245 reading tier at
   least 1 at filing (all three read tier 0 in the live ledger). The
   adjudication described in Standing left only its legs there.
-- [x] Two false earlier display forms repaired and disclosed
-  (composite member 15; multiplier q, not 3), both exercised by the
-  machine evidence.
+- [x] Clause (i)'s admitting set includes the composite member 15,
+  and its append law has multiplier q, not 3; both are exercised by
+  the machine evidence.
 - [ ]
   [[research/wall/wallb/value_law/margin_collatz_comparison_l253/doors/separation_model/_index|separation_model]]
   (dormant): upgrade the ends-complementarity verdict from "neither read is

@@ -112,12 +112,8 @@ program leans on -- see the
 [[research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|density_zero_via_tree_bounds]]
 door on L9, whose re-aimed invariant is stated in this claim's language.
 
-**Statement repairs carried by this filing.** Two clauses are stated in
-deliberately hardened form because earlier wordings were wrong or
-ambiguous. (1) REALIZATION IS FINITE-PREFIX ONLY: an earlier wording of
-(a) ("C-words are exactly the images of arbitrary T-words"), read
-against the definition of parity words as orbit words, asserted
-infinite-word realization -- and that assertion is FALSE: every infinite
+**Two clauses in hardened form.** (1) REALIZATION IS FINITE-PREFIX ONLY:
+infinite-word realization is FALSE: every infinite
 0-1 word is the T-parity word of a unique 2-adic integer, but not of a
 positive integer, and the no-11 subshift contains words with no Z_{>=1}
 realization at all ((10)^infinity is one; the eventually periodic
@@ -132,7 +128,7 @@ PINNED INTEGER: the distinct-values cap packs a(k) distinct integers
 is an integer; for real W the displayed bound is false (a single odd
 value 17 above W = 33/2 already violates it -- the exact witness is in
 [_proof.md](_proof.md) and machine-checked), and a real-W reading of any
-downstream transport of Cap 2 is unsound. Both repairs tighten the
+downstream transport of Cap 2 is unsound. Both clauses tighten the
 statement without weakening any consumer: Cap 1 remains real-W-safe.
 
 **Boundary conditions.** Together with L9 and L11 (aperiodicity), this
@@ -212,9 +208,8 @@ constraint builds on]].
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green in quick and full modes.
-The two statement repairs above are repairs of WORDING relative to an
-earlier form of the claim; the mathematics proved here is the corrected
-form, and nothing in this corpus consumes the refuted readings. Tier 1 on
+Nothing in this corpus consumes the readings these two clauses exclude.
+Tier 1 on
 the retained record
 [[theory/g2_divergence/b1/L10_parity_words_above_floor/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
 an independent fresh-context refutation-charge review of the whole

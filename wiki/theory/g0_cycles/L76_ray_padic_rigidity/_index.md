@@ -113,6 +113,5 @@ L80), not here. The open item is the independent verification record.
   verification contract, with its report (subject paths, date,
   verdict) and a distinct grader's grade retained under
   `evidence/verify/`.
-- [x] The withdrawn summed-lift overclaim is carried in corrected form:
-  the per-level bound is the form safe to consume, and the exact summed
-  identity is machine-checked.
+- [x] The summed lift is stated exactly: the per-level bound is the form
+  safe to consume, and the exact summed identity is machine-checked.

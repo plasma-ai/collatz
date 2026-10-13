@@ -11,20 +11,18 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:01:26Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-13T20:24:43Z
 ---
 
 # research/models_computation/macro_step_cone_l137/doors
 
 [[research/models_computation/macro_step_cone_l137/_index|..]]
 
-[[research/models_computation/macro_step_cone_l137/doors/grid_count_honesty/_index|grid_count_honesty/]]: Walled process door: the claim's history contains a
-grid-completeness incident — a 32-of-32 certificate count was
-once asserted while the true on-disk state was 30 certificates
-(one heavy mode pair decided but untracked, one pair not yet
-run). The wall is procedural: the standing count is enforced by
-the evidence's inventory check, which recounts the committed
-certificates against the LP-decided cell set on every run.
+[[research/models_computation/macro_step_cone_l137/doors/grid_count_honesty/_index|grid_count_honesty/]]: Walled process door: the claim's grid count lives with its
+certificates, not with its prose. The wall is procedural: the
+standing count is enforced by the evidence's inventory check,
+which recounts the committed certificates against the LP-decided
+cell set on every run.
 
 [[research/models_computation/macro_step_cone_l137/doors/jmod16_direct_duals/_index|jmod16_direct_duals/]]: Door, mostly closed: verifying Farkas duals for both j%16 grid
 cells live in this tree — a fresh-context verifier's independent

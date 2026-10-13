@@ -479,11 +479,10 @@ both modes rerun at the landing of 2026-09-19T02:44:11Z exit 0 with the last
 line `L93 evidence: ALL CHECKS PASS`, printing what the frozen file printed.
 Under the frozen-statement rule (`docs/verification.md`, Grading and claim
 standing) the repaired statement is a new frozen subject that this record does
-not warrant at any tier; this card stayed author-recorded at tier 0, status
-proved (Lemma V and every load-bearing realizer clause survived), until the
-fresh blind refutation-charge review of the repaired statement was filed, its
-Roadmap's tier-1 item -- the `refutation_review_3/` record above, whose grader's
-PASS is the tier-1 acceptance of the statement as of 2026-09-19T02:44:11Z; this
+not warrant at any tier (Lemma V and every load-bearing realizer clause
+survived it). The tier-1 acceptance of the repaired statement is the fresh
+blind refutation-charge review filed as the `refutation_review_3/` record
+above, whose grader's PASS accepts the statement as of 2026-09-19T02:44:11Z; this
 grade "does not pre-accept that outcome, although the record supports it".
 Findings 2 to 8 (informational or low, none load-bearing: L26 attribution only;
 L37 and L62 undeclared and unconsumed; "expanding" idle for the depth clauses;

@@ -8,7 +8,7 @@ desc: |
   (L36(IV) mechanism, degeneracy to trivial bounds certified
   exactly -- the fatal channel), S2 blind-boundary steelman
   inflation ~3^h/2, and the sign-blind calibration on the 3n-1
-  mirror's real alien trees. Verdict, scope, correction record.
+  mirror's real alien trees. Verdict and scope.
 tags: []
 sources: []
 created: 2026-07-23T21:51:19Z

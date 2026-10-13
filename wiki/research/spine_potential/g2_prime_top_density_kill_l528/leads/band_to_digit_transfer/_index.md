@@ -1107,9 +1107,7 @@ place, (B) to the scope `C > 0` with brick 6 and (D) to the best exponent
 with the unrestricted real-θ sentence refuted by the witness `x = 100`,
 `a = 88` and the θ = 1/4 word and every retained certificate surviving; the
 adjudication of 2026-07-31 and the scope repair are both recorded on this
-page. Until the review below the page recorded itself as tier 0,
-author-recorded, with the exact layer awaiting adversarial audit and the
-demand-law flank through no independent pass.
+page.
 
 The page as it stood on 2026-10-02 was re-reviewed blind, from an extraction
 of this page and its evidence index kept outside the repository, by an

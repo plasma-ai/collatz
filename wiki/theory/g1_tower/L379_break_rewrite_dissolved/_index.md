@@ -221,13 +221,16 @@ certified). THEOREM U, A-dagger, S-dagger, K-dagger with its census,
 L-dagger and R-dagger consume nothing beyond elementary arithmetic.
 The reviewed text is the current text of the statement field, of
 [_proof.md](_proof.md), of [break_ledger.md](break_ledger.md) and of
-the evidence, except for one citation repair: since the review this
-folder has changed only in this card's tier line and body, the
-`verify/` index row in `evidence/_index.md`, the added
-`evidence/verify/` record, and the proof's section 0
-consumed-inequality item, which now also cites LEMMA PW in L376's
-`_proof.md` section 1 for the fenced measure (the regrade's fifth
-condition; no mathematics changed).
+the evidence, except for two edits to the proof. Its section 0
+consumed-inequality item now also cites LEMMA PW in L376's `_proof.md`
+section 1 for the fenced measure (the regrade's fifth condition; no
+mathematics changed). Its closing scope note now limits the
+unconditional full-stratum death to deep-top all-tight cycles
+(S-dagger (a)) and says that all-tight cycles with a depth-1 hop, the
+trivial cycle among them, are not excluded; this narrows examined
+proof text. Since the review the folder has also changed in this
+card's tier line and body, the `verify/` index row in
+`evidence/_index.md` and the added `evidence/verify/` record.
 Earlier passes on this row left no retained record and
 carry no standing. The review's non-blocking repairs
 (Findings 3 to 7) are open Roadmap items; each is an edit to a

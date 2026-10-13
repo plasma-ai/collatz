@@ -189,10 +189,11 @@ pre-repair refutation) — which the grader checked against the frozen card
 and ruled "immaterial; independence stands"; the record's filing page
 states the ruling. At filing L577 and L579 so read, but L379 -- THEOREM U,
 load-bearing for both parts -- read tier 0 for want of a retained record of
-its own (as of 2026-09-17T18:18:48Z it read tier 1). The condition governed:
-the acceptance stayed out of force through 2026-09-18T05:42:56Z. It came
-into force when L379 read tier 1 on the regrade of its refutation-charge
-review as of 2026-09-18T00:26:09Z, filed under its card at
+its own (as of 2026-09-17T18:18:48Z it read tier 1), and L579 was then
+lowered for want of a retained record. The condition governed: the
+acceptance stayed out of force through 2026-09-18T05:42:56Z. It came into
+force when L379 read tier 1 on the regrade of its refutation-charge review
+as of 2026-09-18T00:26:09Z, filed under its card at
 `wiki/theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/refutation_review/`,
 and L579 read tier 1 on the blind re-review as of 2026-09-18T03:50:30Z
 (verdict refutation-failed), filed under its card at

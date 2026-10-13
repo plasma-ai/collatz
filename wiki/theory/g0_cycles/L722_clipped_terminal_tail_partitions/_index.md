@@ -40,7 +40,8 @@ updated: 2026-10-07T20:45:39Z
 
 ***
 
-**Standing.** Author-recorded proof, tier 0. No independent whole-statement examination or new tier is supplied.
+**Standing.** Author-recorded proof, tier 0. No independent
+whole-statement examination or new tier is supplied.
 
 A final threshold permits several actual terminal valuations in one
 object. This is a separate grammar from an exact forced word. The

@@ -178,9 +178,9 @@ value graduates to its own claim per the anatomy.
 - **The explicit-modulus Skolem program.** The local-global Skolem
   method at explicit moduli, re-targeted at the two-defect stratum
   (the [[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|two_defect_frontier]]
-  door's residue). Judged worth a note, with its bridge estimated in a
-  source no longer carried -- flagged reconstruction-owing: the
-  estimate must be re-derived before anything is built on it.
+  door's residue). Judged worth a note, with its bridge estimate not
+  carried -- flagged reconstruction-owing: the estimate must be
+  re-derived before anything is built on it.
 - **The four-term bridge aim flag.** The
   four_term_window_bridge lead's object was flagged as needing an
   aim correction before it is pursued; the correction itself is

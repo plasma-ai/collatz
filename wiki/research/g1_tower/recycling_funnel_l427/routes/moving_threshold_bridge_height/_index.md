@@ -39,9 +39,9 @@ endpoint law of §1 is a candidate proof conditional, on its `u ≠ 1`
 face, on the linear-forms import filed as L591 (interface C1).  The
 cross-window height recursion (see §3 /
 [[research/g1_tower/recycling_funnel_l427/routes/moving_threshold_bridge_height/height_recursion_law/_index|the
-height-recursion page]]) supplies the coefficient input this route
-originally recorded as missing, and two effective moving thresholds
-follow: `H > K_M(t_-)` in the stretch-minimum-height currency and
+height-recursion page]]) supplies the coefficient input the standing
+cap (2.1) lacks, and two effective moving thresholds follow:
+`H > K_M(t_-)` in the stretch-minimum-height currency and
 `H_0^M(Q) → ∞` indexed by the current clearance.  What remains open is
 a rate — H1's TENDING form gives no effective onset index — and the
 door-side composition (bar clause 3).  The law is carried as L592
@@ -173,9 +173,9 @@ and is import-free.  Equivalently,
 
 Equations (1.3) and (2.3) are the strongest recorded partial law.
 
-## 3. The obstruction, recorded and repaired
+## 3. The obstruction and its repair
 
-This route originally recorded, as its exact obstruction to `K(Q)`,
+The exact obstruction to `K(Q)` from the standing budgets alone is
 the arrow
 
     L577(E): late t_- → ∞  =/=>  log B_w = o(t_-)
@@ -191,14 +191,13 @@ import and no H1 content: the cross-window height recursion
 even step arithmetic — give `t_+ < 102^{J-1}(t_- + 1)`, hence
 `B_w < 2H 102^H (t_- + 1)`; and (H-DROP) iterated from the stretch
 source gives the geometric tail floor
-`t_- > (19/60)(2/5)^{H-1} Q`, which replaces the
-monotonicity the current-clearance seam was thought to need.  The
-derivations, the resulting thresholds `K_M(t_-)` (linear in
-`t_-`) and `H_0^M(Q)` (logarithmic in `Q`), their certified
+`t_- > (19/60)(2/5)^{H-1} Q`, so the current-clearance seam needs no
+monotonicity.  The derivations, the resulting thresholds `K_M(t_-)`
+(linear in `t_-`) and `H_0^M(Q)` (logarithmic in `Q`), their certified
 collisions, and their exact-integer battery live in
 [[research/g1_tower/recycling_funnel_l427/routes/moving_threshold_bridge_height/height_recursion_law/_index|the height-recursion page]].
 
-Of the original obstruction analysis, what survives is: (i) (2.1) by
+Two points of this route's obstruction analysis hold: (i) (2.1) by
 itself indeed sees only `t_+` — the repair is a NEW comparison, not
 a re-reading of (2.1); (ii) the countermodel harness in this route's
 evidence shows the `E`-only corollary `E < (3/5) t` is too weak to
@@ -288,16 +287,16 @@ multi-window maximum `t_+`.
 The result improves the arithmetic side of L580(b) from ineffective
 fixed-term finiteness to an explicit endpoint-height inequality, but
 does not improve its return-hop conclusion to a function of `Q`.
-On the rank-1 door it remains an F-2-style fragment.  The height comparison is no longer missing — the recursion supplies
-it.  The door's live demand is now the supply side: a recurrence
-bound forcing low-bank returns within the threshold, plus a rate for
-the onset (H2's territory, fenced).  On the rank-1 door this route
-and the height-recursion page together remain an F-2-style fragment
-upgrade, not a door opening.
+On the rank-1 door it remains an F-2-style fragment.  The recursion
+supplies the height comparison.  The door's live demand is the
+supply side: a recurrence bound forcing low-bank returns within the
+threshold, plus a rate for the onset (H2's territory, fenced).  On
+the rank-1 door this route and the height-recursion page together
+remain an F-2-style fragment upgrade, not a door opening.
 
 ## 8. Verification
 
-The evidence moved whole to L592 (the endpoint_law leg —
+The evidence lives whole at L592 (the endpoint_law leg —
 wiki/theory/g1_tower/L592_moving_threshold_bridge_height/evidence/); from that
 directory:
 

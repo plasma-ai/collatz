@@ -819,8 +819,8 @@ the same place the band/entropy instrument bottoms out at `c = c_*`.
   alone (`2n' ≡ C_π mod F` independently of `A`) and is **not by
   itself** a plus-lane discriminator — the lane specificity enters
   upstream, at the renewal.
-- *Twin, corrected:* the older reading — a different `C_π`, hence
-  possibly a different reduced conductor — is not established. What
+- *Twin:* a different `C_π`, hence possibly a different reduced
+  conductor, is not established. What
   stands is two facts. (a) If the twin deposit is the bare sign flip,
   then `C^- = -C_π` exactly (settled algebra conditional on the
   sibling lead's definitional read of the twin deposit, which is not
@@ -933,25 +933,20 @@ reproduce them.
 ## Current review
 
 Two earlier independent adjudications of the page as it stood on
-2026-07-31 were recorded here, and until the review below the page
-recorded itself as tier 0, author-recorded, with ladder rungs per clause
-and a fresh-context audit owed on its coset clause, word-to-class
-bijection, tail arithmetic, exact-decision and transversal arguments,
-census filters, rotation leans, sweep bookkeeping and phase-cover
-branch. The first returned refuted-as-stated on the dependency clause
-and on the period-32 boundary as an evidentiary theorem, not on the
-conditional cancellation and coset algebra: the verifier canceled
-denominators and rebuilt the bridge blocks independently and found no
-counterexample, and the combinatorial procedure, the transversal and
-the period-15 row survived, but the bridge rode the then-unreviewed
-parity-transfer and shift-coordinate chain and no committed driver
-covered the period 16 to 32 decisions. The second, charged with
-refuting (T7), its stabilized-`r` reduction and structural ceiling,
-T7-prime, Lemma P1, the (T7) columns through period 32 and the four
-zero-exact rows, returned refutation-failed, rederiving the phase-cover
-and Kummer arguments and the exact tables without reviving the
-period-32 boundary; a further independent probe reproduced the workload
-totals of periods 16, 24 and 30 without deciding survivors.
+2026-07-31 are recorded here. The first returned refuted-as-stated on
+the dependency clause and on the period-32 boundary as an evidentiary
+theorem, not on the conditional cancellation and coset algebra: the
+verifier canceled denominators and rebuilt the bridge blocks
+independently and found no counterexample, and the combinatorial
+procedure, the transversal and the period-15 row survived, but the
+bridge rode the then-unreviewed parity-transfer and shift-coordinate
+chain and no committed driver covered the period 16 to 32 decisions. The
+second, charged with refuting (T7), its stabilized-`r` reduction and
+structural ceiling, T7-prime, Lemma P1, the (T7) columns through period
+32 and the four zero-exact rows, returned refutation-failed, rederiving
+the phase-cover and Kummer arguments and the exact tables without
+reviving the period-32 boundary; a further independent probe reproduced
+the workload totals of periods 16, 24 and 30 without deciding survivors.
 
 The page as it stood on 2026-10-02 was re-reviewed blind, from an
 extraction of this page and its evidence index kept outside the

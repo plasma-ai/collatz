@@ -151,11 +151,11 @@ observed that the proof of (iv) yields strictly more than the stated
 linear-decay exclusion; by the discipline that statements never grow in place,
 that strengthening is a separate claim (the
 [[research/wall/drift/quantified_drift_floor_l63/doors/sharpen_the_squeeze/_index|sharpen_the_squeeze]]
-door records the continuation). The mirror boundary in (v) is stated in its
-corrected form above: an earlier phrasing asserted P_p^- < 1 unqualified, which
-fails at pure-halving cuts (empty product; witness n_0 = 8 with M_3 = 1/n_0
-exactly) -- the corrected boundary is the honest one, and the ledger sentence
-"the -1 system cannot dip at all" is the non-strict form, unaffected.
+door records the continuation). The mirror boundary in (v) is qualified as
+stated above: P_p^- < 1 does not hold unqualified, since it fails at
+pure-halving cuts (empty product; witness n_0 = 8 with M_3 = 1/n_0 exactly),
+and the ledger sentence "the -1 system cannot dip at all" is the non-strict
+form and holds.
 
 **Area frame.** [[theory/wall/_index|The wall chapter frames the drift floor
 as the drift family's quantitative anchor: the packing brick under
@@ -274,7 +274,7 @@ paragraph.
   (iv) slope constant in `_proof.md` (Finding 4).
 - [x] Machine evidence green in quick and full modes; the cap (ii) is
   tight (the orbit of 3 attains C(3) = 128/81 exactly), and the mirror
-  boundary (v) stands in its corrected form.
+  boundary (v) stands as qualified.
 - [x] The super-logarithmic strengthening the proof already buys is
   landed as [[theory/wall/drift/L111_superlog_crash_exclusion/_index|L111]].
 - [ ]

@@ -162,33 +162,32 @@ no tier of its own. The tier covers the statement field, `_proof.md`,
 `evidence/_index.md` and `evidence/main.py` as they stood on
 2026-09-18; the statement field, `_proof.md` and `evidence/main.py` are
 byte-identical to that text, and `evidence/_index.md` differs from it
-only by its generated `verify/` row and `updated:` stamp. L48 stands in `depends_on` as the cited home
-of b-blindness (the statement's b = -1 remark); the review classified it
-as a scope remark whose content L47 (iii) already carries, so its tier
-does not gate this row, and it was promoted before this row regardless.
-The review's findings, none a counterexample or an unproved load-bearing
-step, are recorded here and not applied to the reviewed bytes: the
-proof's display conversion in (iii) is written for k >= L, the k < L
-case closing by N_m(k) >= 1; the proof's interiority argument covers the
-windows at j >= 1, the j = 0 window being the block of cell 0 by the
-same right-continuity; `word_prefix` in `evidence/main.py` returns first
-letter 1 where the statement's s_1 = 0, an index no check consumes; and
-the Scope paragraph's display for B(3, 512)^(1/512) read ~1.907 and was
-repaired at this filing to ~1.905 (exactly
-1.905251 < B(3, 512)^(1/512) < 1.905252). That repair is the textual
-repair the grade's condition 5 names ("~1.907" -> "~1.905" may be
-repaired in place, the statement field unchanged, not required for the
-tier); the review read
-the earlier display, which placed the value near 2^(477/512), and the
-Scope paragraph lies outside the statement field, so the acceptance
-stays in force. The commissioning extraction
-carried, beyond the statement field and the Conventions and Scope
-paragraphs, this card's Area frame, How to verify, Standing, Roadmap and
-Research paragraphs; the reviewer disclosed the exposure and the grader
-ruled it immaterial (committed content of the frozen page, none of whose
-routes the review used) -- a defect in the commissioning extraction,
-since repaired, the extraction now ending at the Conventions paragraph.
-Also retained under
+only by its generated `verify/` row and `updated:` stamp. L48 stands in
+`depends_on` as the cited home of b-blindness (the statement's b = -1
+remark); the review classified it as a scope remark whose content L47
+(iii) already carries, so its tier does not gate this row, and it was
+promoted before this row regardless. The review's findings, none a
+counterexample or an unproved load-bearing step, are recorded here and
+not applied to the reviewed bytes: the proof's display conversion in
+(iii) is written for k >= L, the k < L case closing by N_m(k) >= 1; the
+proof's interiority argument covers the windows at j >= 1, the j = 0
+window being the block of cell 0 by the same right-continuity;
+`word_prefix` in `evidence/main.py` returns first letter 1 where the
+statement's s_1 = 0, an index no check consumes; and the Scope
+paragraph's display for B(3, 512)^(1/512) read ~1.907 and was repaired
+at this filing to ~1.905 (exactly 1.905251 < B(3, 512)^(1/512) <
+1.905252). That repair is the textual repair the grade's condition 5
+names ("~1.907" -> "~1.905" may be repaired in place, the statement
+field unchanged, not required for the tier); the review read the earlier
+display, which placed the value near 2^(477/512), and the Scope
+paragraph lies outside the statement field, so the acceptance stays in
+force. The commissioning extraction carried, beyond the statement field
+and the Conventions and Scope paragraphs, this card's Area frame, How to
+verify, Standing, Roadmap and Research paragraphs; the reviewer
+disclosed the exposure and the grader ruled it immaterial (committed
+content of the frozen page, none of whose routes the review used) -- a
+defect in the commissioning extraction, since repaired, the extraction
+now ending at the Conventions paragraph. Also retained under
 [[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/_index|evidence/verify]]
 is the earlier second-route checker of a fresh-context refutation review
 (`iv_l437.py`, its word-side DP `iv_survival.py` and the `N_counts.json`

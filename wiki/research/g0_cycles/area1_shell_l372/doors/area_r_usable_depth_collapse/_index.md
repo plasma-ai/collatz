@@ -27,7 +27,7 @@ statement: |
   exactly, and no current result bounds the normalized collapse.
 status: open
 created: 2026-07-29T21:45:00Z
-updated: 2026-10-07T22:28:35Z
+updated: 2026-10-13T20:24:43Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse
@@ -161,9 +161,9 @@ evidence/depth_free/selector_reduction.py.
 (thresholds (A,2A,3A)) makes the four-case frame rule satisfy all
 three UC_mS(j,3) clauses at every depth passing the exact ladder
 window (W), the coefficient gap (G), and cross-conductor coprimality
-— (H4), the finite tie datum, is DELETED (h4_level_free). Uniform as
-an implication over convergent levels j >= 8; existence of such a
-depth at every level is not claimed.
+— (H4), the finite tie datum, is not a hypothesis (h4_level_free).
+Uniform as an implication over convergent levels j >= 8; existence
+of such a depth at every level is not claimed.
 
 ***
 

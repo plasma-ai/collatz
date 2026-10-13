@@ -549,7 +549,7 @@ the problem page shows, the modified Statement where there is one: a theorem of
 the whole statement is `full`, one on a narrower range is `partial`, and the
 claim value follows the statement's polarity. A result that answers only the
 site's wording keeps its claim page with `status` `rejected` and the reason
-"answers the site's wording, not the corrected statement". That a problem is
+"answers the site's wording, not the modified Statement". That a problem is
 falsifiable or verifiable is a body note on an open problem, not a claim.
 
 Acceptance lives on the claim page: a claim moves from `claimed` to `accepted`

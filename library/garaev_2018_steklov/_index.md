@@ -107,8 +107,8 @@ The corpus consumes Theorem 1, in the abstract's form, on research pages
 only.
 [[../wiki/research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/_index|L419's
 dlog_avoidance_count lead]] transcribes it ("displayed statement
-transcribed from the publisher source; exponents no longer provisional")
-as the "directly consumable count", names the inputs from Cilleruelo and
+and exponents transcribed from the publisher source") as the
+"directly consumable count", names the inputs from Cilleruelo and
 Garaev, Murphy, Rudnev, Shkredov and Shteinikov, and Bourgain, Konyagin,
 Shparlinski and Garaev, records that the o(1), p^{o(1)} and large-p
 threshold are not explicit so that no evaluation of the display is a
