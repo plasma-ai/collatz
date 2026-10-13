@@ -108,27 +108,35 @@ that landed the native fidelity files, this card applied the grader's
 recommendation as the tier assertion it cites. Its constant comparison is an
 independent symbolic derivation; the retained Lean statement checks keep the
 two constant-equality hypotheses explicit. The assessment and its exact inputs
-are retained, together with the record of that gate. The warrant is bound to that
-filing gate over the default branch's Lean tree as it stood on
-2026-09-07T16:43:09Z, keyed to the Lean build inputs, and carries forward over
-later changes to them while the ordinary gate passes and the statement is
-unchanged in meaning (`docs/verification.md` "Exact subjects and durable
-evidence", the carry-forward rule, which overrides the grade's
-own wording); a change to the statement's meaning ends coverage of the new tree
-until the claim is re-graded. On 2026-10-04 a non-author ran the clean-checkout
-gate over the default branch's Lean tree as it stood on 2026-10-04T22:49:57Z
-(`bash scripts/gate.sh --clean`, exit 0; `Build
-completed successfully (9211 jobs).`, `audited 11323 constants in 556 modules, 32 claims, 0 compiler axioms: AUDIT PASS`, `Lean gate passed.`), a
-confirming run over that tree. The grader's earlier clean gate, over the Lean
-tree as it stood on 2026-09-07T12:32:13Z, is supporting history.
-Between the filing gate and the confirming run, `lean/` changed in comments of
-36 of this claim's modules (`FidelitySpec.lean` among them) and, outside the
-claim, in tooling and other claims; the statement, constants, `Fidelity.lean`,
-`Proof.lean`, the seven definition sources and the three toolchain pins are
-unchanged; the non-author clean gate of 2026-10-04 (above) checked the tree of
-2026-10-04T22:49:57Z, and later trees are covered only by carry-forward. Checked
-by `scripts/claim_carry_forward.py` on 2026-10-05 from the bound revision to the
-tree of 2026-10-05: clause (b) holds on both legs.
+are retained, together with the record of that gate. The warrant is bound to the
+non-author clean gate of 2026-10-13 (receipt
+`wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/evidence/verify/clean_gate/clean_gate.json`,
+with the captured log `clean_gate_log.txt` beside it), run from
+2026-10-13T20:24:59Z to 2026-10-13T20:34:43Z over a fresh archive of the whole
+`lean/` tree of the change that moved the project to Lean v4.34.1, as committed
+at 2026-10-13T20:18:11Z, exit 0, which built the claim's modules, reported
+`AUDIT PASS` with 0 compiler axioms over 32 claims and matched the committed
+self-test stamp. A grade decision, by a maintainer who took no part in that
+change, applied the filed grade to the Lean v4.34.1 tree: its surface differs
+only by the boundary entry `PProd`, which Lean v4.34.1 now records from
+projection nodes in three structural-recursion helpers whose bodies are
+unchanged, no definition the statement reaches changed, and the statement and
+its fingerprints in `lean/Manifest.json` are unchanged. The proof is
+kernel-only: the L715 row of `lean/Manifest.json` lists the axioms `propext`,
+`Classical.choice` and `Quot.sound` and an empty `compiler` list. The warrant is
+keyed to the build inputs under `lean/`. Under the carry-forward rule
+(`docs/verification.md` "Exact subjects and durable evidence"), which overrides
+the grade's own wording about later changes, the warrant carries forward over
+every later change to the build inputs while (a) the ordinary gate passes and
+(b) the claim's statement is unchanged in meaning: its declaration
+`Collatz.L715.statement`, every definition it reaches, its manifest row over
+every field both rows carry except `module`, and the `statement:` field above. A
+later change under `lean/` does not lower this card; only a change that ends
+coverage is listed here, with what it touched, until the claim is re-graded, and
+none is listed. The earlier non-author clean gates checked the trees of
+2026-09-07T16:43:09Z, the filing gate, and 2026-10-04T22:49:57Z, on
+Lean v4.32.0-rc1; the grader's clean gate, over the tree of
+2026-09-07T12:32:13Z, is supporting history.
 
 The paper's version 2.1 (September 6, 2026), the copy named on the
 source card, was read against every statement this card and the fidelity
@@ -160,16 +168,15 @@ separate, unrefereed claim of
 same author's predecessor-density note]], which reuses this construction's
 estimates without the clock; no corpus claim states it.
 
-- [x] The keeper comparison, cited by a decision that applies the graded
-  account: the old rule's re-binding route, superseded by the carry-forward
-  rule, under which the graded account's warrant carries forward from the
-  filing gate (above) and no re-binding decision is owed.
-- [x] Coverage of later Lean trees. Under the carry-forward rule
-  (`docs/verification.md` "Exact subjects and durable evidence") no fresh
-  non-author clean gate is owed after a later change under `lean/`: the
-  warrant carries forward from the filing gate while the ordinary gate passes
-  and the statement is unchanged in meaning, checked by
-  `scripts/claim_carry_forward.py` (clause (b) holds on both legs from the
-  bound revision to the tree of 2026-10-05), and a change to the statement's
-  meaning ends coverage of the new tree until the claim is re-graded; the
-  non-author clean gate of 2026-10-04 is a confirming run.
+- [x] Re-bound to the Lean v4.34.1 tree: the non-author clean gate of
+  2026-10-13, under `evidence/verify/clean_gate/`, ran from
+  2026-10-13T20:24:59Z to 20:34:43Z over the `lean/` tree of the change that
+  moved the project to Lean v4.34.1, as committed at 2026-10-13T20:18:11Z,
+  exit 0, and a grade decision applied the graded account to that tree, whose
+  surface differs only by the boundary entry `PProd`.
+- [x] Closed by the carry-forward rule (`docs/verification.md` "Exact
+  subjects and durable evidence"): no fresh non-author clean gate is owed
+  after a later change under `lean/`; the warrant carries forward while the
+  ordinary gate passes and the statement is unchanged in meaning, checked by
+  `scripts/claim_carry_forward.py`, and a change to the statement's meaning
+  ends coverage of the new tree until the claim is re-graded.

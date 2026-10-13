@@ -44,14 +44,15 @@ revision, worktree and lock directory the same way.
 
 The receipt and the log record `/bin/bash lean/scripts/gate.sh --clean`, run
 under `LEAN_NUM_THREADS=4` and `nice -n 10` on a fresh `git archive` of the
-checked source's `lean/` tree, from 2026-10-13T20:24:59Z to 20:34:43Z (584 s;
-no memory sampler ran): whole-shell exit 0; the dependency fetch and the
-Mathlib cache passed; "Build completed successfully (9487 jobs)." (log line
-1922), every one of the 556 modules built, the claim's statement module as job 9031 (line 385) and its proof module as job 9486 (line 1921); "audited 11314
-constants in 556 modules, 32 claims, 0 compiler axioms: AUDIT PASS" (line
-1923); and "Lean gate passed." (line 1924), after the committed self-test
-stamp matched. Per-leg exit codes are inferred from the gate's
-`set -euo pipefail` source and the located markers.
+checked source's `lean/` tree, from 2026-10-13T20:24:59Z to 20:34:43Z (584 s; no
+memory sampler ran): whole-shell exit 0; the dependency fetch and the Mathlib
+cache passed; "Build completed successfully (9487 jobs)." (log line 1922), every
+one of the 556 modules built, the claim's statement module as job 9031
+(line 385) and its proof module as job 9486 (line 1921); "audited 11314
+constants in 556 modules, 32 claims, 0 compiler axioms: AUDIT PASS" (line 1923);
+and "Lean gate passed." (line 1924), after the committed self-test stamp
+matched. Per-leg exit codes are inferred from the gate's `set -euo pipefail`
+source and the located markers.
 
 The streams carry 404 warning diagnostics from 139 modules: 286 deprecations
 (44 of deprecated Mathlib imports, the rest of deprecated lemma names), 114
