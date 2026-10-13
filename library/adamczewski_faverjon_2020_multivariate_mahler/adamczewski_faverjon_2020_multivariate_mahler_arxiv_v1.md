@@ -95,7 +95,7 @@ f_m(\boldsymbol{z})\end{array}\right)\,,\tag{2.2}$$
 
 where $A(\boldsymbol{z})\in\mathrm{GL}_m(\overline{\mathbb{Q}}(\boldsymbol{z}))$. A *Mahler function* $f(\boldsymbol{z})\in\overline{\mathbb{Q}}\{\boldsymbol{z}\}$ is a coordinate of a vector representing a solution to a linear Mahler system.
 
-**Definition 2.2.** A point $\boldsymbol{\alpha}\in(\overline{\mathbb{Q}}^\star)^n$ is said to be *regular* with respect to the Mahler system (2.2) if the matrix $A(\boldsymbol{z})$ is well-defined and invertible at $T^k\boldsymbol{\alpha}$ for all nonnegative integers $k.
+**Definition 2.2.** A point $\boldsymbol{\alpha}\in(\overline{\mathbb{Q}}^\star)^n$ is said to be *regular* with respect to the Mahler system (2.2) if the matrix $A(\boldsymbol{z})$ is well-defined and invertible at $T^k\boldsymbol{\alpha}$ for all nonnegative integers $k$.
 
 **Warning.** Independently of the choice of the Mahler system (2.2), there are some unavoidable restrictions that one has to impose on the matrix transformation $T$ and on the algebraic point $\alpha$. When these conditions are fulfilled, the pair $(T,\alpha)$ is said to be *admissible*. We postpone the definition of an admissible pair to Section 4, but let us just already say that, in this respect, our results are as general as possible. With this formalism, all our results are concerned with values at some algebraic point $\alpha$ of some Mahler functions $f_1(z),\ldots,f_m(z)$ related by a system of the form (2.2) under the assumption that:
 
@@ -1140,7 +1140,7 @@ as wanted. $\square$
 
 We first prove the following lemma.
 
-**Lemma 7.3.** *The set $\mathcal{I}$ is a radical ideal of $\overline{\mathbb{Q}}(\boldsymbol{z})[\boldsymbol{Y}].*
+**Lemma 7.3.** *The set $\mathcal{I}$ is a radical ideal of $\overline{\mathbb{Q}}(\boldsymbol{z})[\boldsymbol{Y}]$.*
 
 *Proof.* Checking that $\mathcal{I}$ is an ideal of $\overline{\mathbb{Q}}(\boldsymbol{z})[\boldsymbol{Y}]$ is not difficult. If $P_1,P_2\in\mathcal{I}$, and if $\mathcal{Z}_1$ (resp. $\mathcal{Z}_2$) are full sets of nonnegative integers $l$ for which $P_1(\boldsymbol{R}_{\boldsymbol{k}_l}(\boldsymbol{\alpha}),T_{\boldsymbol{k}_l}\boldsymbol{\alpha})=0$ (resp. $P_2(\boldsymbol{R}_{\boldsymbol{k}_l}(\boldsymbol{\alpha}),T_{\boldsymbol{k}_l}\boldsymbol{\alpha})=0$), then $P_1+P_2$ vanishes at the points $(\boldsymbol{R}_{\boldsymbol{k}_l}(\boldsymbol{\alpha}),T_{\boldsymbol{k}_l}\boldsymbol{\alpha})$ for all $l\in\mathcal{Z}_1\cap\mathcal{Z}_2$. By Lemma 5.3, this set is full. Hence $P_1+P_2\in\mathcal{I}$.
 

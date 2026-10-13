@@ -100,7 +100,7 @@ $$
 \left(\frac{G_{\mathfrak p}}{\log p}\right)\Omega(\log B)^2
 $$
 
-*have no solutions in rational integers $b_1,\ldots,b_n$ with absolute values at most $B.*
+*have no solutions in rational integers $b_1,\ldots,b_n$ with absolute values at most $B$.*
 
 Unfortunately, the proof in van der Poorten [26] involves several errors and inaccuracies, which we should like to remark upon at the end of § 3.4 and in the Appendix, so that a complete revision is necessary.
 
@@ -1105,7 +1105,7 @@ $$
 H_E(\alpha)=\prod_v\max(1,|\alpha|_v), \tag{2.1}
 $$
 
-where $v$ runs over all valuations of $E$ normalized in the usual way to satisfy the product formula $\prod_v|\alpha|_v=1$ for $\alpha\ne0$. More precisely, for each embedding $\sigma$ of $E$ into $\mathbb{C}$ there is an archimedean valuation $v$ defined by $|\alpha|_v=|\sigma(\alpha)|$; and for each prime ideal $\mathfrak{P}$ of $O_E$ (the ring of algebraic integers in $E) with absolute norm $N\mathfrak{P}=N_{E/\mathbb{Q}}\mathfrak{P}$ there is a non-archimedean valuation defined by
+where $v$ runs over all valuations of $E$ normalized in the usual way to satisfy the product formula $\prod_v|\alpha|_v=1$ for $\alpha\ne0$. More precisely, for each embedding $\sigma$ of $E$ into $\mathbb{C}$ there is an archimedean valuation $v$ defined by $|\alpha|_v=|\sigma(\alpha)|$; and for each prime ideal $\mathfrak{P}$ of $O_E$ (the ring of algebraic integers in $E$) with absolute norm $N\mathfrak{P}=N_{E/\mathbb{Q}}\mathfrak{P}$ there is a non-archimedean valuation defined by
 
 $$
 |\alpha|_v=(N\mathfrak{P})^{-\operatorname{ord}_{\mathfrak{P}}\alpha},
@@ -1245,7 +1245,7 @@ $$
 |\xi-\mu_v|_v\leq M_v
 $$
 
-for all $v.
+for all $v$.
 
 **LEMMA 2.2.** Let $\beta_1,\ldots,\beta_r$ be algebraic numbers in an algebraic number field $E$ of degree $D$. Suppose that
 
@@ -1423,7 +1423,7 @@ $$
 
 This completes the proof of the lemma.
 
-For every positive integer $k$, let $v(k)$ be the least common multiple of $1, 2, \ldots, k. Define for $z\in\mathbb{C}$
+For every positive integer $k$, let $v(k)$ be the least common multiple of $1, 2, \ldots, k$. Define for $z\in\mathbb{C}$
 
 $$
 \tag{2.11}
@@ -5467,7 +5467,7 @@ $$
 N-1=x\frac{x^{\mu-1}-1}{x-1}. \tag{3}
 $$
 
-for some integer $\mu\geq3. We write
+for some integer $\mu\geq3$. We write
 
 $$
 \mu=l(N;x)\geq3. \tag{4}

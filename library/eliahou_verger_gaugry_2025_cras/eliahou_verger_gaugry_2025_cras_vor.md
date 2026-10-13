@@ -108,7 +108,7 @@ $$
 \langle n \rangle = a_k a_{k-1} \cdots a_0 \in \{0,1,2\}^*,
 $$
 
-called the *representation of $n$ in rational base $3/2*. We set $\langle 0 \rangle = \epsilon$, the empty word, and we identify any word $0w \in \{0,1,2\}^*$ with $w$.
+called the *representation of $n$ in rational base $3/2$*. We set $\langle 0 \rangle = \epsilon$, the empty word, and we identify any word $0w \in \{0,1,2\}^*$ with $w$.
 
 By [5, Lemma 4.1], the length of the word $\langle n \rangle$ is given by $|\langle n \rangle| = \log_{3/2}(n) + O(1)$.
 

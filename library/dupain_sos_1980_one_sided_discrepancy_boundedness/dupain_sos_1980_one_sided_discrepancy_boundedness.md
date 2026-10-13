@@ -430,7 +430,7 @@ By (23) and (24) we have
 
 $$\Delta_N(\beta)\geq\sum_{i=1}^{n}\Delta_{b_{2k_i+1}q_{2k_i+1}}(\beta)>nc.$$
 
-By Lemma 1 and Lemma 2 to finish the proof of the necessity of the conditions (1)–(3) ((21)) we may suppose that $b_{2k+1}=0$ for $k=0,1,\dots
+By Lemma 1 and Lemma 2 to finish the proof of the necessity of the conditions (1)–(3) ((21)) we may suppose that $b_{2k+1}=0$ for $k=0,1,\dots$
 
 LEMMA 3. Let
 

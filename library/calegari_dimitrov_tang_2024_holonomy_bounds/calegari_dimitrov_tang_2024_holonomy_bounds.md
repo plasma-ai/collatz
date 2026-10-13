@@ -1966,7 +1966,7 @@ $$L_{n,k}\leq\exp\left(\left(\sum_{h=1}^{\lfloor 1/\gamma\rfloor-1}\frac{1}{h}\r
 
 where $\gamma=k/n$ and and if $k=0$, $\gamma=0$, the above formula is to be interpreted as $\exp(o(n))$. The error term $o(n)$ in this upper bound is uniform.
 
-**Basic Remark 5.0.2.** If $k\geq n/2$, then $[1,2,\ldots,n]=[(n-k),\ldots,n]$, because if $p\leq n$ then some multiple of $p$ lies in $[n/2,n]$. Hence $L_{n,k}$ does not depend on $k within this range. With $\gamma = k/n$ and $n \to \infty$, the exponent in this inequality in terms of $\gamma$ as a multiple of $n$ is given in Figure 5.0.3.
+**Basic Remark 5.0.2.** If $k\geq n/2$, then $[1,2,\ldots,n]=[(n-k),\ldots,n]$, because if $p\leq n$ then some multiple of $p$ lies in $[n/2,n]$. Hence $L_{n,k}$ does not depend on $k$ within this range. With $\gamma = k/n$ and $n \to \infty$, the exponent in this inequality in terms of $\gamma$ as a multiple of $n$ is given in Figure 5.0.3.
 
 $\triangle$
 

@@ -157,7 +157,7 @@ n&\langle n\rangle\\
 \end{array}
 $$
 
-**Table 1.** The words $\langle n\rangle$ for $1\leq n\leq 27
+**Table 1.** The words $\langle n\rangle$ for $1\leq n\leq 27$
 
 **2.3. The Collatz conjecture.** Dating back to the 1930’s, this conjecture deals with iterates $T^{(k)}$ of the Collatz function $T:\mathbb{N}\to\mathbb{N}$ defined in (1).
 

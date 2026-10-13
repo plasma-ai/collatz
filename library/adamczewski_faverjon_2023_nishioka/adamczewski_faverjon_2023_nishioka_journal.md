@@ -790,7 +790,7 @@ $$Q(z,\mathbf{f}(z))=0.$$
 
 There is only one point left to address: we have lifted the linear relation between $f_1(\alpha),\ldots,f_m(\alpha)$ into a linear relation between $f_1(z),\ldots,f_m(z)$, but this relation is over $\overline{\mathbb{Q}}[z,\varphi(z^{q^{k_0}})]$. Since the field $\overline{\mathbb{Q}}(z,\mathbf{f}(z))$ is a regular extension of $\overline{\mathbb{Q}}(z)$ (see [1, Lemme 3.2]), we have that $\overline{\mathbb{Q}}(z)(\mathbf{f}(z))$ and $\mathbb{A}$ are linearly disjoint over $\overline{\mathbb{Q}}(z)$ (see [14, Chapter VIII]). Let $\delta$ denote the degree of $\varphi(z^{q^{k_0}})$ over $\overline{\mathbb{Q}}(z)$, so that the functions $\varphi(z^{q^{k_0}})^j$, $0\leq j\leq\delta-1$, are linearly independent over $\overline{\mathbb{Q}}(z)$. Since $\overline{\mathbb{Q}}(z)(\mathbf{f}(z))$ and $\mathbb{A}$ are linearly disjoint over $\overline{\mathbb{Q}}(z)$, these functions remain linearly independent over $\overline{\mathbb{Q}}(z)(\mathbf{f}(z))$. Thus, splitting the linear form $Q$ as
 
-$$Q := \sum_{j=0}^{\delta-1} Q_j(z,\mathbf{X})\varphi(z^{q^{k_0}})^j,$$$
+$$Q := \sum_{j=0}^{\delta-1} Q_j(z,\mathbf{X})\varphi(z^{q^{k_0}})^j,$$
 
 where $Q_j(z,\mathbf{X}) \in \overline{\mathbb{Q}}[z,\mathbf{X}]$ are linear forms, we deduce that
 
@@ -840,7 +840,7 @@ $$
 \mathbf{f}(z)^{\otimes d}=A(z)^{\otimes d}\mathbf{f}(z^q)^{\otimes d}. \tag{39}
 $$
 
-Since $\alpha$ is a regular point with respect to the system (1) the matrix $A(z)$ is well-defined and invertible at $\alpha^{q^k}$ for all integers $k\geq 0$. The entries of the matrix $A(z)^{\otimes d}$ being products of the entries of $A(z)$, the matrix $A(z)^{\otimes d}$ is well-defined at $\alpha^{q^k}$ for all integers $k\geq 0. Furthermore, since $\det A(\alpha^{q^k})\neq 0$ we have $\det A(\alpha^{q^k})^{\otimes d}\neq 0$ (see [12, Corollary 4.2.11]), for all integers $k\geq 0$. Hence $\alpha$ is a regular point with respect to the system (39).
+Since $\alpha$ is a regular point with respect to the system (1) the matrix $A(z)$ is well-defined and invertible at $\alpha^{q^k}$ for all integers $k\geq 0$. The entries of the matrix $A(z)^{\otimes d}$ being products of the entries of $A(z)$, the matrix $A(z)^{\otimes d}$ is well-defined at $\alpha^{q^k}$ for all integers $k\geq 0$. Furthermore, since $\det A(\alpha^{q^k})\neq 0$ we have $\det A(\alpha^{q^k})^{\otimes d}\neq 0$ (see [12, Corollary 4.2.11]), for all integers $k\geq 0$. Hence $\alpha$ is a regular point with respect to the system (39).
 
 For each $j$, $1\leq j\leq t$, let $\mathcal{J}_j\subset\{1,\ldots,m^d\}$ denote the set of integers $i$ for which the $i$th entry of $\mathbf{X}^{\otimes d}$ is $\mathbf{X}^{\lambda_j}$. For each $j$, we pick an integer $i_j$ in $\mathcal{J}_j$. Let $Y_1,\ldots,Y_{m^d}$ be a family of indeterminates and let us consider the linear form $L$ defined by
 

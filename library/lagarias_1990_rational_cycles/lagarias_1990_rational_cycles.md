@@ -72,7 +72,7 @@ n/2,&\text{if }n\equiv0\pmod{2},
 \end{cases}
 $$
 
-with $k\geq1$ and $k\equiv\pm1\pmod{6}$. Each rational cycle of $T$ is associated to an integer cycle of a unique such $T_k$ by clearing denominators; all the rationals in a given rational cycle of $T$ have this denominator $k$ when written in lowest terms. An integer cycle of $T_k$ obtained in this way has all integers relatively prime to $k; a cycle with this property is called a primitive cycle of $T_k$. Conversely, each primitive cycle of $T_k$ arises from a rational cycle of $T$, so that the elements of $\mathcal C$ are in one-to-one correspondence with the set of elements $\mathcal C$ in all primitive cycles of the set of $3x+k$ functions $T_k$ as $k$ varies over all positive integers with $k\equiv1\pmod{6}$.
+with $k\geq1$ and $k\equiv\pm1\pmod{6}$. Each rational cycle of $T$ is associated to an integer cycle of a unique such $T_k$ by clearing denominators; all the rationals in a given rational cycle of $T$ have this denominator $k$ when written in lowest terms. An integer cycle of $T_k$ obtained in this way has all integers relatively prime to $k$; a cycle with this property is called a primitive cycle of $T_k$. Conversely, each primitive cycle of $T_k$ arises from a rational cycle of $T$, so that the elements of $\mathcal C$ are in one-to-one correspondence with the set of elements $\mathcal C$ in all primitive cycles of the set of $3x+k$ functions $T_k$ as $k$ varies over all positive integers with $k\equiv1\pmod{6}$.
 
 The main results of this paper concern how the elements of $\mathcal C$ are distributed among the various $k$. The complexity of this problem arises from the fact that the representation (1.2) for an element in a cycle of period $n$ may not be in lowest terms, and large cancellations of common factors between the numerator and denominator of fractions (1.3) sometimes occur. Let $C_{\mathrm{prim}}(k)$ count the number of primitive cycles of $T_k$ and let $C_{\mathrm{prim}}(k,y)$ count the number of such primitive cycles of period at most $y$. In Section 3 we give heuristic arguments for the two conjectures that for all $k\equiv\pm1\pmod{6}$ one has:
 
@@ -157,7 +157,7 @@ $$
 b_j(x)=T^{(j)}(x)\;(\mathrm{mod}\ 2),
 $$
 
-and each $b_j(x)=0$ or $1$. Call $b_n(x)$ the $n$-th bit in the parity sequence of $x.
+and each $b_j(x)=0$ or $1$. Call $b_n(x)$ the $n$-th bit in the parity sequence of $x$.
 
 The following result shows that every periodic parity sequence corresponds to a unique $x\in Q[(2)]$ in some rational cycle and vice versa; the proof follows that of Böhm and Sontacchi [4], Thm. 5.
 
@@ -243,7 +243,7 @@ A parity sequence is said to be aperiodic if it is not eventually periodic. A tr
 
 **Proof.** We use the fact proved in [10] that the mapping from $Q[(2)]$ that sends $x$ to its parity sequence $b(x)$ is one-to-one. (This was proved more generally for all $x$ in the 2-adic integers $\mathbb{Z}_2$.) Suppose the corollary were false, and that $y$ gives a counterexample. By iterating $y$ if necessary we may assume that it has a divergent trajectory with a purely periodic bit sequence. Suppose that this bit sequence has period $v$. Then $x(v)$ given by Theorem 2.1 has the same bit sequence, and $x(v)$ has a purely periodic trajectory under $T$ so $x(v)\ne y$. This contradicts the map $b(\cdot)$ being one-to-one. $\blacksquare$
 
-It is an easy matter to count the number of cycles of a given length. Call a 0-1 vector $\mathbf{v}=(v_0,\ldots,v_{n-1})$ reducible if $\mathbf{v}=\mathbf{w}^j$ for some $j\geq2$, where $\mathbf{w}^j$ denotes the concatenation of $j$ copies of $\mathbf{w}$; otherwise call it irreducible. A vector $\mathbf{v}$ is irreducible if and only if its $n$ cyclic permutations $\sigma_k(\mathbf{v})=(v_k,v_{k+1},\ldots,v_{n-1},v_0,\ldots,v_{k-1})$ are all distinct. An irreducible cycle of length $n$ corresponds to a set of $n$ cyclic permutations of an irreducible vector $\mathbf{v}$ of length $n. Let $I(n)$ denote the number of irreducible cycles of length $n$. Using the action of the group of cyclic permutations on the set $\{0,1\}^n$ one has
+It is an easy matter to count the number of cycles of a given length. Call a 0-1 vector $\mathbf{v}=(v_0,\ldots,v_{n-1})$ reducible if $\mathbf{v}=\mathbf{w}^j$ for some $j\geq2$, where $\mathbf{w}^j$ denotes the concatenation of $j$ copies of $\mathbf{w}$; otherwise call it irreducible. A vector $\mathbf{v}$ is irreducible if and only if its $n$ cyclic permutations $\sigma_k(\mathbf{v})=(v_k,v_{k+1},\ldots,v_{n-1},v_0,\ldots,v_{k-1})$ are all distinct. An irreducible cycle of length $n$ corresponds to a set of $n$ cyclic permutations of an irreducible vector $\mathbf{v}$ of length $n$. Let $I(n)$ denote the number of irreducible cycles of length $n$. Using the action of the group of cyclic permutations on the set $\{0,1\}^n$ one has
 
 $$(2.4)\qquad \sum_{d\mid n}dI(d)=2^n.$$
 
@@ -711,7 +711,7 @@ We will choose $m=[\alpha n-2\log_2 n-1]$, so that $M=2^{\alpha n}>2n^2 2^m$. No
 
 (ii) $\mathbf v$ contains some window vector $\mathbf w$ of length $m$ that is normal.
 
-It remains to count the number $E$ of exceptional vectors $\mathbf v$ such that $N(\mathbf v)\equiv r\;(\mathrm{mod}\ M)$ and all window vectors $\bar{\mathbf w}$ of size $m$ inside $\mathbf v$ are oversize. We bound these by the size $|\Omega|$ of the set $\Omega$ consisting of those vectors $\mathbf v$ in $\{0,1\}^n$ all of whose window vectors $\bar{\mathbf w}$ of length $m$ are oversize. Suppose $\mathbf v\in\Omega$. Let $\{\bar{\mathbf w}^{(l)}:0\leq l\leq n-m-1\}$ denote the $n-m$ possible window vectors of $\mathbf v$ of length $m. If $B(j)=v_{j+1}+\cdots+v_{n-1}$ then (4.8) gives
+It remains to count the number $E$ of exceptional vectors $\mathbf v$ such that $N(\mathbf v)\equiv r\;(\mathrm{mod}\ M)$ and all window vectors $\bar{\mathbf w}$ of size $m$ inside $\mathbf v$ are oversize. We bound these by the size $|\Omega|$ of the set $\Omega$ consisting of those vectors $\mathbf v$ in $\{0,1\}^n$ all of whose window vectors $\bar{\mathbf w}$ of length $m$ are oversize. Suppose $\mathbf v\in\Omega$. Let $\{\bar{\mathbf w}^{(l)}:0\leq l\leq n-m-1\}$ denote the $n-m$ possible window vectors of $\mathbf v$ of length $m$. If $B(j)=v_{j+1}+\cdots+v_{n-1}$ then (4.8) gives
 
 $$
 \tag{4.9}

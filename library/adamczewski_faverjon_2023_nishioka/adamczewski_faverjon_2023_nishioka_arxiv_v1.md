@@ -223,7 +223,7 @@ The next lemma plays a central role in the proof of Theorem 2.1.
 
 $$P\left(\boldsymbol{\phi}(z)A_{k}(z),z^{q^{k}}\right)=0,$$
 
-for all $P\in\mathcal{I}$ and all $k\geq 0.
+for all $P\in\mathcal{I}$ and all $k\geq 0$.
 
 *Proof.* Let $P \in \mathcal{I}$, $\phi(z) \in \mathrm{GL}_m(\mathbb{A})$ be a relation matrix, and $k$ be a non-negative integer. Set $Q(\boldsymbol{Y},z):=P(\boldsymbol{Y}A_k(z),z^{q^k})\in\overline{\mathbb{Q}}(z)[\boldsymbol{Y}]$. For every $\ell\gg 1$, the polynomial $Q(\boldsymbol{Y},\alpha^{q^\ell})$ is well-defined and we have
 
@@ -817,7 +817,7 @@ $$
 A^{\otimes d}:=\underbrace{A\otimes\cdots\otimes A}_{d\text{ times}},
 $$
 
-denote the $d$th Kronecker power of the matrix $A.
+denote the $d$th Kronecker power of the matrix $A$.
 
 *Proof of Theorem 1.2.* Let $d$ denote the total degree of $P$ and $\boldsymbol{\lambda}_1,\ldots,\boldsymbol{\lambda}_t$ be an enumeration of the set $\{\boldsymbol{\lambda}\in(\mathbb{Z}_{\geq 0})^m:|\boldsymbol{\lambda}|=d\}$. Then, we have
 

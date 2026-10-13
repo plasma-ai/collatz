@@ -244,7 +244,7 @@ $$
 
 For a general map $G : X \to X$ one prescribes a symbolic dynamics by an auxiliary map $S : X \to \Sigma$ onto a *symbol space* $\Sigma$. Letting $G^{(k)}(x)$ denote
 
-<sup>(2)</sup> Boyd shows that, for all integers $m \geq 3$, each interval $[m,m+1)$ contains uncountably many $\theta$ for which there exists a $\xi$ such that $\|\xi\theta^n\| \leq (2e\theta(\theta+1)(1+\log \xi))^{-1}$ for $n=0,1,2,\ldots
+<sup>(2)</sup> Boyd shows that, for all integers $m \geq 3$, each interval $[m,m+1)$ contains uncountably many $\theta$ for which there exists a $\xi$ such that $\|\xi\theta^n\| \leq (2e\theta(\theta+1)(1+\log \xi))^{-1}$ for $n=0,1,2,\ldots$
 
 the $k$th iterate of $G(x)$, one associates to $x$ the *itinerary*
 

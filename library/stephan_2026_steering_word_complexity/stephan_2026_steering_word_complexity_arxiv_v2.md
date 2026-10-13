@@ -219,7 +219,7 @@ Apply Theorem 4.1 with $\delta=1$, $q=3^a$ (a positive integer), and $u=(3/2)^s$
 
 *Remark 4.6.* The same input yields, as a corollary of Theorem 4.3, that fixed-gap repetitions are short in a strong sense: for each $s_0\geq 1$ and each certified rational slope $\mu>0$, only finitely many pairs $(a,k)$ satisfy $k\geq\mu a$ together with a repetition of length $k$ at $(a,a+s_0)$.
 
-After these two slices, what remains open of (K) is exactly the middle band $\varepsilon'c\leq a$ with gap $s=c-a\to\infty.
+After these two slices, what remains open of (K) is exactly the middle band $\varepsilon'c\leq a$ with gap $s=c-a\to\infty$.
 
 ## 5. The gap dichotomy and superlinear complexity
 

@@ -2238,7 +2238,7 @@ $$
 \mathcal{S}_0(\mathcal{T}_0+1)>\mathcal{D}_0.
 $$
 
-This and (13.10) establish $(6.1)^{\clubsuit}$ with $m=0.
+This and (13.10) establish $(6.1)^{\clubsuit}$ with $m=0$.
 
 (ii) $1\leq m<r$. By (13.7), (13.4), (11.15), (9.18), (9.19), we have
 
@@ -2270,7 +2270,7 @@ $$
 (q\eta^{r+1})^{Im}>(e^4(r+1)d)^{5m}\quad(\text{see (9.8), (9.1)}),
 $$
 
-we obtain $(6.1)^{\clubsuit}$ for $1\leq m<r.
+we obtain $(6.1)^{\clubsuit}$ for $1\leq m<r$.
 
 (iii) $m = r$. We have, similarly to (13.12),
 

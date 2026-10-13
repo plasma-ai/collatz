@@ -378,7 +378,7 @@ $$
 n<18+2\log|D|/\log2.
 $$
 
-Proof. We may assume that $n$ is odd. If $|D|<2^{96}$ then $n<1395$ according to Corollary 1. Let $\sqrt{2}=\sum_{k=0}^{\infty}a_k2^{-k}$ with $a_k\in\{0,1\}$ for all $k. The values of $a_k$ for $k\leq700$ are given in the appendix. It follows from Table III that $|x-2^{n/2}|\geq2^{-9}$ for $n<1395$. Combining this estimate with $|x-2^{n/2}|<|D|/2^{n/2}$ we find $n<18+2\log|D|/\log2$.
+Proof. We may assume that $n$ is odd. If $|D|<2^{96}$ then $n<1395$ according to Corollary 1. Let $\sqrt{2}=\sum_{k=0}^{\infty}a_k2^{-k}$ with $a_k\in\{0,1\}$ for all $k$. The values of $a_k$ for $k\leq700$ are given in the appendix. It follows from Table III that $|x-2^{n/2}|\geq2^{-9}$ for $n<1395$. Combining this estimate with $|x-2^{n/2}|<|D|/2^{n/2}$ we find $n<18+2\log|D|/\log2$.
 
 **4. THEOREM 2.** Let $D\in\mathbb{N}$ be odd. The equation $x^2+D=2^n$ has two or more solutions in positive integers $x,n$ if and only if $D=7$, $23$ or $2^k-1$ for some $k\geq4$. The solutions in these exceptional cases are given by
 
@@ -709,7 +709,7 @@ We therefore conclude that $y-x\geq6$. Applying Lemma 6 we find that $m\geq51+2l
 
 If $D<10^{12}$ then it follows from (14) that the solution $(z,m)$ cannot exist.
 
-**THEOREM 4.** Let $D\in N$ be odd. The equation $x^2-D=2^n$ has at most four solutions in positive integers $x,n.
+**THEOREM 4.** Let $D\in N$ be odd. The equation $x^2-D=2^n$ has at most four solutions in positive integers $x,n$.
 
 Proof. By Theorem 3 it suffices to prove that a type I equation has at most four solutions. Assume $D=1-3\cdot2^{k+1}+2^{2k}$ for some $k\geq3$. The functions $\sqrt{1+z^2-6z}$ can be written as a power series in $z$ with integer coefficients. This can be seen as follows. Write
 

@@ -413,7 +413,7 @@ and r.h.s. of (3.8) and (3.9) are congruent (mod $d^\beta$),
 
 $\Rightarrow x_K(n)=x_0(a),\ldots,x_{K+\alpha-1}(n)=x_{\alpha-1}(a);$
 
-$x_0(n)=x_0(b),\ldots,x_{\beta-1}(n)=x_{\beta-1}(b).`
+$x_0(n)=x_0(b),\ldots,x_{\beta-1}(n)=x_{\beta-1}(b)$.
 
 Hence if $K \geq \beta$ we have $n\in \Delta_{x_0(b),\ldots,x_{\beta-1}(b),c_\beta,\ldots,c_{K-1},x_0(a),\ldots,x_{\alpha-1}(a)}$, where $c_\beta=x_\beta(n),\ldots,c_{K-1}=x_{K-1}(n)$. The converse implication is also straight-
 forward.

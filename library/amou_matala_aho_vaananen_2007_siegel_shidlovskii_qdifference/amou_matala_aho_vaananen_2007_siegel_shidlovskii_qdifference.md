@@ -413,7 +413,7 @@ $$
 a(z)=\sum_{\nu=0}^{t}a_\nu z^\nu,\qquad a_0a_t\ne0.
 $$
 
-If $\deg a(z)=s$, assume further that for all $i=1,\ldots,m$ and $n=s,s+1,\ldots,
+If $\deg a(z)=s$, assume further that for all $i=1,\ldots,m$ and $n=s,s+1,\ldots$,
 
 $$
 \tag{5.8}
