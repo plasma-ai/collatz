@@ -56,7 +56,11 @@ it settles no single orbit, and the statement gives its threshold neither
 in computable form nor uniformly over targets. A linear count for the target
 1 is
 [[problems/collatz/collatz_conjecture/claims/2026_09_05_mazur|Mazur's
-positive-density claim page, which does not extend to other targets]].
+positive-density claim page, which does not extend to other targets]]; a
+linear count for every target not divisible by 3, with an ineffective
+threshold as here, is claimed on
+[[problems/collatz/collatz_conjecture/claims/2026_09_06_mazur|Mazur's
+predecessor-density claim page, an unrefereed preprint]].
 
 **Depends on.** Nothing in this wiki; the result is the paper's own theorem.
 

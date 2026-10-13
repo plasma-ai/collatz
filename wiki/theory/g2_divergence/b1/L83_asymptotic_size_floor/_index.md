@@ -2,7 +2,7 @@
 name: theory/g2_divergence/b1/L83_asymptotic_size_floor
 desc: |
   L83 (asymptotic size floor at 0.84): a nonempty bad set B forces
-  N_B(x) >= x^0.84 for all sufficiently large x -- the record
+  N_B(x) >= x^0.84 for all sufficiently large x -- the refereed
   literature exponent, imported from Krasikov-Lagarias 2003 through
   a three-step bridge to the T-successor target m'' = (3m+1)/2 of
   the S_V witness. Part (b) is unconditional but ineffective; part
@@ -83,15 +83,15 @@ Thm 6.1 threshold, numeric-LP feasible point, conditional B-side).
 
 ***
 
-**Significance.** This is the strongest exponent on record in this corpus for
-the "nonempty B is large" shape: 0.84, against the fully in-corpus,
+**Significance.** This is the strongest exponent among this corpus's claim cards
+for the "nonempty B is large" shape: 0.84, against the fully in-corpus,
 exact-certified 9/40 of [[theory/g2_divergence/b1/L81_power_law_size_floor/_index|L81]],
 27/64 of [[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104]], 149/256
 of [[theory/g2_divergence/b1/L190_b_floor_theta3/_index|L190]] and 41/64 of
 [[theory/g2_divergence/b1/L191_b_floor_theta4/_index|L191]]. The two families are
 complementary, not competing: the in-corpus rungs buy certified constants,
 C-native counting, cycle-root inclusiveness, and all-real-x effectivity at a
-modest exponent; L83 buys the record literature exponent at the honest price
+modest exponent; L83 buys the refereed literature exponent at the honest price
 named in the statement -- T-count bridging, an ineffective threshold in general,
 a cycle-exclusion split on the effective branch, and numeric-LP-grade constants
 there. The proof re-runs the same two-case predecessor bridge as L81, anchored
@@ -181,10 +181,17 @@ of those conflicts is claimed here.
   context: gamma_2 ~ 0.4365880, gamma_3 ~ 0.6112620,
   gamma_9 ~ 0.8168300 (the Applegate-Lagarias 1995 values); the
   k = 2 system is printed in full in the paper's appendix. Method
-  ceiling: lambda_k -> 2 iff x^{1-eps} bounds, open.
-- **Record status**: the 0.84 exponent stands as the record for this
-  counting shape (independent restatements in later arXiv literature
-  concur).
+  ceiling: lambda_k -> 2 iff the method gives x^{1-eps} bounds, open.
+- **Record status**: the 0.84 exponent stands as the refereed record
+  for this counting shape (independent restatements in later arXiv
+  literature concur). An unrefereed linear count is claimed:
+  [[../library/mazur_2026_positive_lower_density_predecessors/corollary_1_2|Mazur's
+  predecessor-density note, Corollary 1.2]], gives positive lower
+  natural density of B when B is nonempty, so N_B(x) >= c x for all
+  large x, with c and the threshold ineffective as in (b) and with no
+  T-count bridge. The source is claims checked only and its Lean
+  development is not built here, so (b) keeps the refereed import;
+  (c)'s effective form is untouched.
 
 **Map hygiene.** B is C-defined; the imported counts are T-counts.
 The bridge works at orbit-VALUE level: every T-iterate of n is also a
@@ -208,8 +215,10 @@ covariant counting, the literature bound rides on genuine +1
 structure.
 
 **Stakes.** The gap between the in-corpus certified 41/64 of
-[[theory/g2_divergence/b1/L191_b_floor_theta4/_index|L191]] and the literature
-0.84 here is the concrete measure of what exact certification forgoes; the
+[[theory/g2_divergence/b1/L191_b_floor_theta4/_index|L191]] and the refereed
+literature 0.84 here is the concrete measure of what exact certification
+forgoes (the ineffective linear count under Record status gives no certified
+exponent and does not shorten it); the
 exponent-raising route (K-L's own k-ladder: gamma_4 ~ 0.689 at k = 4) is
 recorded on
 [[research/g2_divergence/b1/power_law_size_floor_l81/doors/theta_ladder/_index|L81's
@@ -233,7 +242,7 @@ feasible point is consumed at numeric-LP grade as flagged; the
 evidence documents both exclusions.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
-L83 as the ladder's literature-grade endpoint: the record 0.84
+L83 as the ladder's literature-grade endpoint: the refereed 0.84
 exponent held at its honest price beside the certified in-corpus
 rungs]].
 

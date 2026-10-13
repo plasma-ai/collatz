@@ -77,7 +77,11 @@ clock `262/25 = 10.48` counts at least as many starts. The declaration
 `c` and `X0`; the claim's sharper bound is `523/50 = 10.46`. Neither bound
 asserts a density limit, density one, convergence of every start, or a
 positive-density conclusion for every target. In particular, this result alone
-does not exclude a hypothetical divergent orbit.
+does not exclude a hypothetical divergent orbit. A positive-density conclusion
+for every target not divisible by three is the separate, unrefereed claim of
+[[../library/mazur_2026_positive_lower_density_predecessors/theorem_1_1|the
+same author's predecessor-density note]], which reuses this construction's
+estimates without the clock; no corpus claim states it.
 
 **Proof.** The [[theory/g2_divergence/L715_explicit_positive_density_log_time/_proof|proof explanation]]
 connects quantitative mixing, a convergent unit seed, marked-history selection,

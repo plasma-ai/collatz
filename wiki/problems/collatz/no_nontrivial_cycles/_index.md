@@ -52,7 +52,12 @@ negative-integer clause has no held source claiming a result on it; L526
 and the corner-window program are the project's own claim card and leads,
 named under Project claims and leads. A nontrivial cycle would refute the
 conjecture, so this problem is the first of the two weak forms the
-project's reduction separates.
+project's reduction separates. By
+[[problems/collatz/collatz_conjecture/claims/2026_09_06_mazur|Mazur's
+predecessor-density theorem, claimed on the conjecture and unrefereed]], the
+starts entering a nontrivial cycle would have positive lower natural
+density, since the cycle holds a value not divisible by 3; the result
+excludes no cycle.
 
 ## Project claims and leads
 

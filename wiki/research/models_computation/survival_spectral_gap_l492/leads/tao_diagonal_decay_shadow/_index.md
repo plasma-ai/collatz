@@ -81,7 +81,13 @@ x^0.84 predecessor-count lower bound of Krasikov-Lagarias
 source, whose shelf card records the x^0.84 predecessor bound as
 its Theorem 6.1), the literature exponent
 [[theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83 imports
-statement-grade as the divergence-side size floor]]. That is the
+statement-grade as the divergence-side size floor]]. Among
+ineffective bounds that record is now exponent 1:
+[[../library/mazur_2026_positive_lower_density_predecessors/theorem_1_1|Mazur's
+predecessor-density note]] (unrefereed) claims a linear count for
+every target not divisible by 3 with ineffective constants, so the
+artifact's value lies in a certified exponent with effective
+constants, still measured against 0.84. That is the
 G2' chain: the door's value channel, capped by its own riders at a
 counting exponent below one, feeds the divergence-side survival-line
 and counting programs.

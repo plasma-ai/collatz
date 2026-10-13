@@ -39,9 +39,15 @@ upper natural density at most 1 − c. Terras's and Everett's iterate below the
 start and Tao's orbit minimum below a slowly growing threshold are properties
 a divergent orbit can have, so those theorems bound no set of divergent
 starts; Tao's Remark 1.4 (p. 3) expects an unbounded orbit to be met by a
-positive density of starts. The stochastic models of Lagarias–Weiss and
-Kontorovich–Lagarias predict that no orbit diverges, a heuristic and not a
-claim.
+positive density of starts.
+[[problems/collatz/collatz_conjecture/claims/2026_09_06_mazur|Mazur's
+predecessor-density theorem, claimed on the conjecture and unrefereed]],
+would make that expectation a theorem: every start that reaches an orbit
+value not divisible by 3 shares the orbit's tail, so if one orbit diverged,
+the starts whose orbits diverge would have positive lower natural density,
+with a constant that is not effective. The stochastic models of
+Lagarias–Weiss and Kontorovich–Lagarias predict that no orbit diverges, a
+heuristic and not a claim.
 
 ## Project claims and leads
 
@@ -67,9 +73,10 @@ approaches and obstructions, and the research areas
 [[../library/terras_1976_stopping_time_problem/_index|Terras 1976]],
 [[../library/everett_1977_iteration/_index|Everett 1977]],
 [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|Krasikov–Lagarias
-2003]], [[../library/tao_2019_almost_all_orbits/_index|Tao 2019]] and
-[[../library/mazur_2026_positive_density_log_time/_index|Mazur 2026]] are the
-partial results; [[../library/lagarias_weiss_1992_stochastic_models/_index|Lagarias–Weiss
+2003]], [[../library/tao_2019_almost_all_orbits/_index|Tao 2019]],
+[[../library/mazur_2026_positive_density_log_time/_index|Mazur 2026]] and
+[[../library/mazur_2026_positive_lower_density_predecessors/_index|its
+predecessor-density companion]] are the partial results; [[../library/lagarias_weiss_1992_stochastic_models/_index|Lagarias–Weiss
 1992]] and
 [[../library/kontorovich_lagarias_2009_stochastic_models/_index|Kontorovich–Lagarias
 2009]] are the stochastic models, collected on

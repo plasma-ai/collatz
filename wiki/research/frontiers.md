@@ -60,6 +60,18 @@ time bound. One possible research direction asks whether its favorable histories
 admit an arithmetic transport or covering argument reaching prescribed starts;
 the [[../library/reading_routes|reading routes]] place that question alongside the
 earlier density and inverse-tree literature. Such a bridge remains to be proved.
+The same author's
+[[../library/mazur_2026_positive_lower_density_predecessors/_index|predecessor-density note]]
+(claims checked; unrefereed; its Lean development not built here; recorded on
+[[problems/collatz/collatz_conjecture/claims/2026_09_06_mazur|its claim page]])
+reruns the construction from a seed reaching any target not divisible by 3,
+without the clock or effective constants. Its corollary makes the starts that
+never reach 1 either none or of positive lower natural density: a nontrivial
+cycle or a divergent orbit would be met by a positive density of starts, and
+convergence to 1 on a set of upper density one would prove the conjecture. That
+is a criterion, not progress on either horn: the density-one premise is open,
+and a zero-density statement about the starts that never reach 1 is now as
+strong as the conjecture.
 Positive density alone closes neither the cycle target nor either divergence
 horn below. A second Mazur paper,
 [[../library/mazur_2026_natural_density_log_time/theorem_1_1|natural-density almost-bounded orbits in logarithmic time]]

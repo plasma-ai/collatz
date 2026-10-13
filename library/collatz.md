@@ -57,8 +57,16 @@ density, not density one or existence of the natural density. This imported
 statement is claims checked; its
 [[mazur_2026_positive_density_log_time/_index|source card]] records the
 separate formalization standing.
+[[mazur_2026_positive_lower_density_predecessors/theorem_1_1|Mazur's
+predecessor-density theorem]] (claims checked; proof not verified) carries
+the target 1 to every positive target a with 3 ∤ a: at least c_a X positive
+starts below every large X reach a, with c_a and the cutoff depending on a
+and not effective, and no clock.
 
-These conclusions alone do not exclude a nonempty set of nonconvergent starts.
+These conclusions alone do not exclude a nonempty set of nonconvergent starts,
+but by [[mazur_2026_positive_lower_density_predecessors/corollary_1_2|the
+predecessor-density corollary]] such a set would have positive lower natural
+density.
 A useful next question is whether the remaining starts obey an arithmetic
 restriction, covering relation, or recurrence principle that combines with
 these estimates or reaches the favorable set. Corpus obstructions in
