@@ -74,7 +74,7 @@ rigidity priced against the certified threshold tower
 [[theory/g0_cycles/L369_corner_slice_2e58/_index|L369's corner-slice
 certificate]] transfers to the spine cells and
 closes every root state at spine-2 m <= 93 and spine-3/4 m <= 94, so
-both enumerations close with no enumeration at all; and the rebuilt
+both rows close with no enumeration at all; and the rebuilt
 FIFO instrument shows the prohibitive size was an artifact of LIFO
 certificate ordering, not a property of the residual. What
 remains genuinely open at these cells is exactly the m = 94 wide

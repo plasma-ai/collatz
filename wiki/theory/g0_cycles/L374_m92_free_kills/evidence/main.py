@@ -438,7 +438,7 @@ checker.check(
 checker.check(
     'LIFO root-cut identity: the measured LIFO certified fraction '
     '0.4721152069643317 is exactly the sub-duty mass (raw - duty)/raw '
-    '-- LIFO at equal budget certifies nothing beyond the root cut',
+    '-- LIFO at equal work certifies nothing beyond the root cut',
     (root_cut * 10 ** 16 + Fraction(1, 2)).__floor__()
     == 4721152069643317)
 

@@ -185,7 +185,7 @@ edge exists and the kill stops at m = 93.
 j = 2, m <= 93 closes at k <= 2 up to exactly one enumeration job —
 (k, N) = (1, +1) at m = 93, window [X*_2(92), X*_2(93)],
 309,456,174,090,513 points after x == 3 (mod 4) — and the spine-2
-ladder (sec 4) then closes that job too, at zero cost.
+ladder (sec 4) then closes that job too, with no enumeration.
 
 ## 4. The spine ladders (the closure theorems)
 

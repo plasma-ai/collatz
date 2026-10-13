@@ -37,12 +37,12 @@ statement: |
   (PRICING, recorded): every Fourier/moment/completion
   detour is quantitatively closed (exact two-sided
   pseudorandomness at every 3-adic scale; the counting law
-  N_tau(Y) <= 2 Y^{log_3 2}), and the fundable residual is named:
+  N_tau(Y) <= 2 Y^{log_3 2}), and the remaining residual is named:
   coset-segment minima at ladder conductors -- L419's family.
   (CONSEQUENCE): one windowed coset-minimum increment advances
   the deep-horn program, the kernel-pointwise program, and this
-  funnel simultaneously -- L419's missing bound is the gate; do
-  not fund the same lane twice. (RIDER): the pointwise strata
+  funnel simultaneously -- L419's missing bound is the gate for
+  all three. (RIDER): the pointwise strata
   floors' certified repaired wording is filed as
   [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]].
   Its F1 leg identifies the kernel-pointwise object on f=1 with
@@ -97,8 +97,9 @@ depth-mantissa identity, the conductor/subgroup obstruction and a conditional
 transfer, author-recorded at tier 0; it does not carry L418's identification,
 and no standing transfers from the quoted inputs. The statement
 text was reworded to remove predecessor identifiers and stale standing
-glosses; its mathematical content is unchanged; there is no verification record to update because the
-claim has had no independent verification.
+glosses, and on 2026-10-13 to drop two funding phrases; its mathematical
+content is unchanged, and there is no verification record to update
+because the claim has had no independent verification.
 
 **Artifact record.** The original statement and argument below are retained as
 the artifact of record. Their old standing and roadmap language is historical,

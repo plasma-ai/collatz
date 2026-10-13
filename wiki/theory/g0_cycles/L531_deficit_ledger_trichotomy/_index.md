@@ -95,7 +95,7 @@ ledger of one 24-bit prime — Def_word(92) = 11255.667 bits, growing
 one bit per doubling of sweep work. The threshold side: the level-45
 corner enters at rung 102 with threshold 2^81.0514, and the corner
 thresholds never decrease from rung 92 on, so every rung past the
-level-43 fan sits above that threshold. The supply
+level-43 fan sits at or above that threshold. The supply
 side is LEMMA T: the exact rigidity S(w_s) = C0 + C1·(2/3)^s makes
 every two-block translate family's mod-p survivor set a trichotomy —
 empty, everything, or one class mod ord_p(2/3) — so a ledger prime's
@@ -130,7 +130,8 @@ its ledger role lives here.
 censuses, an exact rational rigidity identity, and machine-realized
 branch certificates. Clauses (iii) and (iv) consume the pinned
 ceiling model for their corner selection; clause (iv)'s threshold and
-per-rung monotonicity are exact at the cells the model selects. The
+per-rung monotonicity are computed, not modeled, at the cells the model
+selects. The
 trichotomy weakens uniform ledger accounting in principle, not just at
 contrived
 inputs: the random small-cell scan realizes all three branches. The
