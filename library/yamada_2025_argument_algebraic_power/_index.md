@@ -20,8 +20,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-yamada_2025_argument_algebraic_power.pdf is the canonical source.
-
 The first page's arXiv stamp reads `arXiv:1906.00419v5 [math.NT] 2 Jun 2025`, so
 the file is arXiv's PDF of v5 (`https://arxiv.org/pdf/1906.00419v5`); the copy's
 retrieval date was not recorded. The copy read was

@@ -121,8 +121,8 @@ the C1 identity (1 - z^p) F_n = polynomial on eventually periodic
 orbits across all six covered systems, the onset sharpening (orbit
 preperiod = parity-word periodicity onset, period for period), the
 structural e >= 1 / no-consecutive-odd facts, and mutation controls.
-The Bell-Lagarias PDF section 7 should be read directly (library
-copy linked above).
+The Bell-Lagarias PDF section 7 should be read directly (carded in
+the library).
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md).
 The proof was re-derived fresh for this page, in the one-stroke form in which

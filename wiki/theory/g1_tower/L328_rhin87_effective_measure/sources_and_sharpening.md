@@ -1,8 +1,8 @@
 ---
 name: theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening
 desc: |
-  The L328 source ledger: the held primary and its corroborating chain for
-  Rhin's 1987 Proposition (Wu 2000 thesis p. 82, Waldschmidt,
+  The L328 source ledger: the carded primary and its corroborating chain
+  for Rhin's 1987 Proposition (Wu 2000 thesis p. 82, Waldschmidt,
   Simons-de Weger, with Wu 2003 / Zudilin 2004 digit-level
   cross-checks), the candidate families examined and excluded with
   exact reasons (two-log Baker genre, Bryansk single-log school,
@@ -79,7 +79,7 @@ Proposition III-1.1 in Wu's thesis (and Zudilin's rescaled quadratics are the
 same polynomials: 17x^2 - 102x + 144 = 9(17z^2 - 34z + 16) under x = 3z). All
 five sources trace to one and the same Proposition (the first three restate (7);
 Wu 2003 and Zudilin reach it only through the 7.616 companion and the polynomial
-data), and the primary text itself is held on the linear-forms shelf and read
+data), and the primary text itself is carded on the linear-forms shelf and read
 directly: p. 160 confirms inequality (7) at H >= 2 with no threshold, the
 effectively calculable H0 attaching only to the asymptotic companion (8). The
 transcription question is

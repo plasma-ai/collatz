@@ -31,9 +31,8 @@ folder
 `preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026`;
 the held PDF, `paper.pdf` in the release, is retained as
 [openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions.pdf](openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions.pdf),
-and the release's TeX bundle sits beside it as the
-`.tex/openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions/`
-sidecar. The term was read in the release's root LICENSE file (Apache License
+and the release's TeX bundle is not held.
+The term was read in the release's root LICENSE file (Apache License
 2.0) on 2026-10-06; the PDF prints no license notice; the PDF and the TeX bundle
 were copied from the release at that revision.
 

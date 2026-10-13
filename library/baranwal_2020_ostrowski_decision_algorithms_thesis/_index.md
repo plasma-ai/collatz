@@ -237,7 +237,7 @@ addition when α is quadratic, the case its Chapter 3 implements.
 its two conventions and Examples 2.1 and 2.2 (pages 9–10); Theorem 2.1
 with Figure 2.1 (page 11); the adder's input convention, state set and
 invariant (2.1) (page 12); and Theorem 2.2 with Figure 2.2 (page 13) were
-read clause by clause on the page images and in the text layer of the file read. The transition law (2.3), the state elimination and Figure 2.3
+read clause by clause on the page images and in the text layer of the file. The transition law (2.3), the state elimination and Figure 2.3
 (pages 15–16) and the implementation's restriction to quadratic α (pages
 17–18) were read the same way, as the exposition those statements' use
 depends on; the recurrences (1.1)–(1.2) (page 4), Definitions 1.1–1.4 and

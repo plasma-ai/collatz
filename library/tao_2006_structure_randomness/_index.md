@@ -2,7 +2,7 @@
 name: tao_2006_structure_randomness
 title: "Tao (2006): The Dichotomy Between Structure and Randomness, Arithmetic Progressions, and the Primes"
 desc: |
-  Tao: structure and randomness survey, held as the December 2005 preprint.
+  Tao: structure and randomness survey, carded as the December 2005 preprint.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
@@ -21,7 +21,7 @@ Terence Tao, *The Dichotomy Between Structure and Randomness, Arithmetic
 Progressions, and the Primes*. The inspected source is
 [arXiv:math/0512114v2](https://arxiv.org/abs/math/0512114v2),, with 27 PDF
 pages. The arXiv record describes a full-length submission for the 2006 ICM and
-lists 30 pages in its comments; the locators here follow the held 27-page
+lists 30 pages in its comments; the locators here follow the 27-page
 rendering. The folder's 2006 year denotes the ICM association, not the preprint
 date. No separate publisher version was inspected. The PDF is not bundled;
 public availability is not treated as redistribution permission.

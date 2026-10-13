@@ -4,7 +4,7 @@ title: Simons and de Weger, no nontrivial m-cycle with few local minima
 desc: |
   Simons and de Weger's Theorem 3: no nontrivial m-cycle of the shortcut map
   for m ≤ 67 in the refereed edition (Acta Arith. 2005) as reported, m ≤ 75 in
-  the held 2010 revision, with bounds on K, L and the least element beyond.
+  the 2010 revision read, with bounds on K, L and the least element beyond.
 authors:
 - John Simons
 - Benne de Weger
@@ -31,9 +31,9 @@ count the odd and even members, x_min is the least member,
 m-cycle; an m-cycle containing a number greater than 2 is nontrivial.
 The refereed evidence this page lists covers the published edition, which
 Hercher's introduction reports as excluding every nontrivial m-cycle with
-m ≤ 67 (Covers below); the wider range the held revision prints rests on the
+m ≤ 67 (Covers below); the wider range the revision prints rests on the
 authors' later unrefereed update.
-Theorem 3 (Main Theorem, page 5 of the held version 1.44) states: (a) for
+Theorem 3 (Main Theorem, page 5 of version 1.44) states: (a) for
 every m there are only finitely many m-cycles, which the paper credits to
 Brox; (b) for 1 ≤ m ≤ 75 there is no nontrivial m-cycle; (c) for m = 76
 and 77 every possible nontrivial m-cycle has x_min > 5.7646 · 10^18 and one
@@ -48,8 +48,8 @@ Rhin's irrationality measure of δ (Lemma 12), the resulting ceilings on K,
 L and x_min exponential in m, and floors from the verified range
 x_min > X_0 = 5 · 2^60 (Oliveira e Silva's computation Section 1.3) through a generalized Crandall lemma (Lemma 10) and an
 approximation-lattice search for 69 ≤ m ≤ 90 (Lemma 18).
-[[../library/simons_de_weger_2010_mcycles_bounds/_index|The card holds the
-paper for Lemma 12's application of Rhin's proposition and records which
+[[../library/simons_de_weger_2010_mcycles_bounds/_index|The paper is carded
+for Lemma 12's application of Rhin's proposition, and the card records which
 statements its consumers checked against version 1.44]].
 
 **Covers.** Rungs 1 through 75 of the local-minimum ladder of
@@ -57,14 +57,14 @@ statements its consumers checked against version 1.44]].
 cycle of T on the positive integers with at most 75 local minima exists
 other than repetitions of {1, 2}. Rung 1 is Steiner's and rung 2 Simons's,
 reproved here from m = 2 on (Lemmas 15, 17 and 18(a) cover 2 ≤ m ≤ 63,
-2 ≤ m ≤ 68 and 69 ≤ m ≤ 75). The refereed range is narrower than the held
-statement: the held file is the authors' version 1.44 of August 2010,
+2 ≤ m ≤ 68 and 69 ≤ m ≤ 75). The refereed range is narrower than the
+statement read: the file is the authors' version 1.44 of August 2010,
 whose footnote says that version 1.3 is the one published in Acta
 Arithmetica, and Hercher's introduction (held arXiv v3, pages 2–3) reports
 the published edition as proving m ≥ 68 and the 2010 update as proving
 m ≥ 76 with the larger X_0 then known; the paper's own Section 8 says the border
 75/76 is set directly by X_0. The journal edition is not held, so the range
-its Theorem 3(b) prints was not read here, and the rungs of the held version
+its Theorem 3(b) prints was not read here, and the rungs of version 1.44
 above the published range, through m = 75, rest on the authors' unrefereed
 update and on the 2010 verified range. Parts (c) and (d) bound but do not
 exclude m ≥ 76. Nothing on divergent trajectories or on negative integers.
@@ -78,11 +78,11 @@ and the verified range X_0 = 5 · 2^60, taken as the paper cites them.
 **Dating.** The Crossref record for the DOI, gives Acta
 Arithmetica 117 (2005), issue 1, pages 51–70, with the year 2005 as its
 only date; the month and day in the page name are placeholders. The page
-is named by the 2005 publication, not by the held 2010 version.
+is named by the 2005 publication, not by the 2010 version read.
 
 **Acceptance.** Refereed: Acta Arithmetica 117 (2005), no. 1, 51–70; the
 DOI resolves in Crossref to that record. The refereed edition is version
-1.3 by the held file's footnote; the held version 1.44 is the authors'
+1.3 by the footnote of the file read; version 1.44 is the authors'
 later update, with no publisher page of its own, and was not compared with
 the journal edition.
 
@@ -95,7 +95,7 @@ Section 2.1 convention m ≥ 2 and the Section 8 border commentary; proofs
 are consumed at printed strength, not verified. Theorem 3(b), the
 exclusion this page records, is not among the statements the card lists as
 checked; for this page the statement of Theorem 3 was read on the page
-image of page 5 of the held print, and Lemma 18(a) on the page image of
+image of page 5 of version 1.44, and Lemma 18(a) on the page image of
 page 15, statements only. The lattice computation behind Lemma 18
 (3.2 seconds by the paper's account) and the external value of X_0 are
 taken as printed. This page does not claim a verified proof, a comparison

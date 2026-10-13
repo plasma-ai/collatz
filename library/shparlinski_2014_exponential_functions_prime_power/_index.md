@@ -60,7 +60,7 @@ prime power*, J. Number Theory 143 (2014) 224–231. The eight PDF pages of the
 file read carry the printed pages 224–231 (file page = printed page − 223); page
 numbers below are printed ones. The text layer keeps the prose but flattens the
 displays (exponents, fraction bars and case braces run together), so every
-statement below was read on page images rendered from the file read; only the
+statement below was read on page images rendered from the file; only the
 reference list (page 231) was read in the text layer.
 
 No file of this source is held: no license on record permits its redistribution,

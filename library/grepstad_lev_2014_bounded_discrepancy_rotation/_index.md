@@ -24,8 +24,6 @@ the unresolved zero-measure endpoint of the printed statement.
 
 ## Source
 
-grepstad_lev_2014_bounded_discrepancy_rotation.pdf is the canonical source.
-
 The file is arXiv's PDF of v2 (`https://arxiv.org/pdf/1404.0165v2`); the copy's
 retrieval date was not recorded. The copy read was
 `grepstad_lev_2014_bounded_discrepancy_rotation.pdf`

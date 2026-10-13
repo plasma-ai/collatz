@@ -1,6 +1,6 @@
 ---
 name: tao_2019_almost_all_orbits/evidence
-desc: Exact inputs and scoped assessments for the held Tao source.
+desc: Exact inputs and scoped assessments for the Tao source.
 tags: []
 sources: []
 created: 2026-09-11T00:00:00Z

@@ -7,12 +7,12 @@ desc: |
   Furstenberg slicing import (the proved instance of the required
   statement shape), the Erdos-ternary pre-test (the banked table's
   consumer), and the open alien-tree majorant (the density-zero
-  door's former no-upper-bound premise contradicted by the held
+  door's former no-upper-bound premise contradicted by the
   Applegate-Lagarias majorant half; S3 wall untouched).
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-13T07:26:33Z
 ---
 
 # research/g2_divergence/b1/bad_set_structure_l9/leads
@@ -21,7 +21,7 @@ updated: 2026-10-07T22:47:23Z
 
 [[research/g2_divergence/b1/bad_set_structure_l9/leads/alien_tree_majorant/_index|alien_tree_majorant/]]: Open lead: the density-zero door's former premise that nothing
 bounds alien predecessor trees from above was contradicted at
-leaf-count grade by the held Applegate-Lagarias 1995 tree-search
+leaf-count grade by the Applegate-Lagarias 1995 tree-search
 paper: the upper inequality in Theorem 2.1's proof bounds the
 level counts of every pruned backward tree from above,
 root-uniformly and effectively, and the
@@ -78,7 +78,7 @@ its bridge obligation; the Erdos-ternary pre-test names the cheapest
 flagship of the same statement class and gives the banked
 calibration table its consumer. The alien-tree majorant records that
 the density-zero door's former premise that nothing bounds alien trees
-from above was contradicted at leaf-count grade by the held
+from above was contradicted at leaf-count grade by the
 Applegate-Lagarias 1995 Theorem 2.1 majorant half -- root-uniform,
 and effective through the explicit level-count bound in its proof,
 with the majorant-Chernoff heavy-leaf counts

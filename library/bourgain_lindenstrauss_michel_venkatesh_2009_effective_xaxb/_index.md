@@ -20,9 +20,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-bourgain_lindenstrauss_michel_venkatesh_2009_effective_xaxb.pdf is the canonical
-source.
-
 The copy's URL and retrieval date were not recorded. The copy read was
 `bourgain_lindenstrauss_michel_venkatesh_2009_effective_xaxb.pdf`
 (331,524 bytes). The file is a preprint typescript that prints no notice, and no
@@ -59,7 +56,7 @@ radii from above, the opposite direction.
 Read status: claims checked — Theorem 1.10 (`a, b` multiplicatively
 independent, `(ab, N) = 1`, `m ∈ (Z/NZ)^×`, the range `0 < k, l < 3 log N`,
 `κ_7 (log log log N)^{-κ_2/100}`-density, `κ_7` depending only on `a, b` and
-`κ_2` as in Theorem 1.4) read clause by clause on page 3 of the preprint read;
+`κ_2` as in Theorem 1.4) read clause by clause on page 3 of the preprint;
 its two consumers, L568's effective-density-calibration lead and L315's
 conditional-routes source notes, spend it in the fill-in direction only — for
 `a = 2, b = 3` the `(ab, N) = 1` clause excludes `N = 3^n`, so it calibrates and

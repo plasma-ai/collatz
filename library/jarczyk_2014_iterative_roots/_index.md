@@ -21,8 +21,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-jarczyk_2014_iterative_roots.pdf is the canonical source.
-
 The first page prints the DOI `10.1051/proc/201446005`
 (`https://doi.org/10.1051/proc/201446005`); the copy's URL and retrieval date
 were not recorded. The copy read was

@@ -29,7 +29,7 @@ Original formulation, fixed before probing (verbatim):
 > recorded). Controls: perturb the bracket constant (must break); drop the
 > L326 cap (must break the pinch). Verdict decides: filable / exact gap named.
 
-The input named above is the paper held on the library card
+The input named above is the paper carded on the library card
 [[../library/rozier_terracol_2026_paradoxical_behavior/_index|Rozier–Terracol
 2026]] (arXiv 2502.00948); the `tmp/` path was the commission's private copy.
 

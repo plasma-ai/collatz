@@ -229,7 +229,7 @@ is pinned to Kohl 2017, Theorem 3.2 and Proposition 3.3; simplicity
 to Corollary 3.7 of Kohl 2010 as cited in Kohl 2017; CT_2(Z) = V to
 Kohl 2017, Remarks 1.4 and 3.4; and F_2 to Bleak and Salazar-Diaz,
 Trans. AMS 365 (2013). All three sources are carded with the pinned
-statements checked against the held copies and no proof verified
+statements checked against the copies read and no proof verified
 (Bleak-Salazar-Diaz in the arXiv version only), with the attribution
 cautions recorded above. The remaining condition is to file the
 sandwich as a compass clause with the twin fence attached.

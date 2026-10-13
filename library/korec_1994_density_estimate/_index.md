@@ -24,8 +24,6 @@ nonnegative initial values has a shortcut-map iterate below its cth power.
 
 ## Source
 
-korec_1994_density_estimate.pdf is the canonical source.
-
 The DML-CZ copy read identifies Ivan Korec, *A density estimate for the
 3x+1 problem*, *Mathematica Slovaca* **44** (1994), no. 1, 85–89. Its cover
 prints the persistent reference `http://dml.cz/dmlcz/133225`. The copy contains

@@ -21,8 +21,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-bugeaud_yao_2017_padic_irrationality_exponents.pdf is the canonical source.
-
 The copy's URL and retrieval date were not recorded. The copy read was
 `bugeaud_yao_2017_padic_irrationality_exponents.pdf`
 (363,465 bytes). The file is a preprint typescript that prints no copyright or
@@ -36,7 +34,7 @@ and the card cites the edition it names above.
 Yann Bugeaud and Jia-Yan Yao, *Hankel determinants, Pade approximations, and
 irrationality exponents for p-adic numbers*, Ann. Mat. Pura Appl. 196 (2017)
 929-946 (author manuscript; the published version is a distinct edition and
-is NOT this holding). Theorem 3.1 gives transcendence
+is NOT the copy read). Theorem 3.1 gives transcendence
 for values f(b) of integer-coefficient power series f satisfying a
 Mahler-type functional equation f(z) = A/B + (C/D) f(z^d) with A, B, C, D
 in Z[z] and d >= 2, at p-adic arguments b = p^w with B, C and D
@@ -80,7 +78,7 @@ records and neither proof verified here). The WX06 primary text — Wang Tian-qi
 and Xu Guang-shan, *p-adic transcendence measures for the values of functions
 satisfying algebraic functional equation of Mahler type*, Adv. Math.
 (China) 35 (2006), no. 4, 463-475 (issue-internal pages 81-93; written in
-English); Zbl 1482.11142, MR2289669, ISSN 1000-0917, no DOI — is held
+English); Zbl 1482.11142, MR2289669, ISSN 1000-0917, no DOI — is carded
 in the [[wang_xu_2006_padic_transcendence_measures_mahler/_index|Wang–Xu
 source folder]]. Its p. 464 Theorem is a transcendence measure, from which
 the consumed step is drawn by the inference that a polynomial vanishing at

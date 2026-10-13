@@ -19,8 +19,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-chamberland_2003_update_survey.pdf is the canonical source.
-
 The copy's URL and retrieval date were not recorded. The copy read was
 `chamberland_2003_update_survey.pdf`
 (250,580 bytes). The file is the author's English manuscript with no

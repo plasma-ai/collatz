@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-13T07:26:33Z
 ---
 
 # research/g2_divergence/b1/asymptotic_size_floor_l83/leads
@@ -48,8 +48,8 @@ proven in-tree (L137, L282, L278); k = 11 recovers 0.84 certified.
 Not probed.
 
 [[research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index|tree_search_cycle_root/]]: Open lead: both hypothetical routes of the dormant
-cycle_root_effective_branch door exist in print in a held library
-PDF. Applegate-Lagarias 1995 (tree-search) Thm 1.2 is a
+cycle_root_effective_branch door exist in print in a carded library
+paper. Applegate-Lagarias 1995 (tree-search) Thm 1.2 is a
 general-target floor pi_a(x) >= c_a x^0.65 on signed integers for
 all x >= |a| and every a != 0 mod 3, no cycle exclusion, constant
 c_a unprinted and not stated effective, a signed-to-positive bridge
@@ -77,7 +77,7 @@ without in-tree work, alongside the conditional ladder theorem
 L119's formalization door wants; what would sharpen it is a landed
 audit artifact re-run under the corpus evidence contract. The
 tree-search precedent reads both hypothetical routes of the dormant
-cycle_root_effective_branch door out of the held Applegate-Lagarias
+cycle_root_effective_branch door out of the Applegate-Lagarias
 1995 tree-search paper -- the no-cycle-condition floor of its
 Theorem 1.2 (a signed count with an existential per-target constant,
 so effectivity and the signed-to-positive bridge are still owed) and

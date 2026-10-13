@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T23:44:34Z
+updated: 2026-10-13T07:28:26Z
 ---
 
 # research/wall/foundations
@@ -67,7 +67,7 @@ conditional growth under uniform distribution mod d) and
 Matthews-Leigh 1987 (provably divergent F_q[x] trajectories whose
 regular behavior violates the expected uniformity) -- a
 theorem-grade fence against a.e.-to-pointwise transfer, sharper
-than the conjectural 5x+1 display. Both papers held.
+than the conjectural 5x+1 display. Both papers carded.
 
 [[research/wall/foundations/mahler_windows_level_blind_l290/_index|mahler_windows_level_blind_l290/]]: Past L290's finite-window kill, any Mahler/Fourier foothold on
 divergence must be a tail-functional rigidity statement in the

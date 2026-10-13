@@ -17,8 +17,8 @@ updated: 2026-10-05T06:03:24Z
 
 These are source-attributed statements from B.M.M. de Weger,
 *Algorithms for Diophantine Equations*, CWI Tract 65 (1989), ISBN
-90 6196 375 3. The [source card](_index.md) records the edition and holding
-of the scan.
+90 6196 375 3. The [source card](_index.md) records the edition of the scan
+read.
 It has 216 physical file pages. Printed pages 1–103 correspond to file pages
 8–110, printed 106–203 to file 111–208, and printed 205–212 to file 209–216.
 Printed 104–105 and 204 are absent. Page references below name both systems.
@@ -413,7 +413,7 @@ The remaining source gaps are thus: the original six-prime $C_2$ numerical
 example at the end of Section 5.2; Theorem 5.2(a)'s missing statement; the
 unparenthesized $U/6\cdot t$ grouping; and the unrepeated imported
 definitions and unread algorithmic prerequisites above. Missing printed 204
-is a separate holding defect and does not remove any of the four selected
+is a separate scan defect and does not remove any of the four selected
 statements. A complete census **assertion** can be read even though its
 proof and computational prerequisites have not been verified.
 

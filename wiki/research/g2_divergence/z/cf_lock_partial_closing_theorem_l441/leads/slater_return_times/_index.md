@@ -131,7 +131,7 @@ supply -- tier-0 context until an in-tree proof lands as its own
 claim and wires into the door. Acquisition rides the weaving rule:
 this edge demands a source the shelves lack, so a held open-access
 copy of Slater 1967 files on the symbolic-dynamics shelf beside the
-Alessandri-Berthe survey.
+Alessandri-Berthe card.
 
 **Fence.** Navigation and possibility only: literature is tier-0
 context, never verification; nothing here moves standing, asserts a

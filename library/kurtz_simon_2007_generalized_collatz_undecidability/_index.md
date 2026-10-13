@@ -156,7 +156,7 @@ consumes the paper, and no result page is extracted. The shelf's related cards a
 Definition 1.2 with its note, Problem 1.3, Theorems 1.4 and 1.5 with the
 definition of range−g(), and Theorem 1.6 as the authors restate it (page 2);
 and Theorems 2.1 and 2.3, with Theorem 2.2 as the authors restate Minsky's
-result (page 4), were read clause by clause on the page images of the author's copy read, and all six of its pages were read in full, text layer and
+result (page 4), were read clause by clause on the page images of the author's copy, and all six of its pages were read in full, text layer and
 image. No proof grade applies: the copy read has no proof of Theorems 1.4
 and 1.5, and the proof of Theorem 2.3 was read as exposition, not verified,
 with its Figure 1 truncated. Unread: the LNCS chapter of record, which is

@@ -245,7 +245,7 @@ convergence remark and Theorem 2 (page 4); the degree of p_m, Conjecture 2 and
 Theorem 3 (page 5); F (20) with its polydisk, (21)–(23), H_3 and Theorem 4
 (page 6); (27), Corollary 2, (28) and (29) (page 7); (30)–(35) with Lemma 6
 (page 8); and (39), Conjecture 3 and Theorem 5 (page 9), each read clause by
-clause on the page images of the print read, whose text layer garbles the
+clause on the page images of the print, whose text layer garbles the
 displays. Everything else named above is **unread**. No proof grade is
 claimed, and no result page is extracted: the consumers take attribution and
 reformulations, and a page that later consumes a statement of the paper

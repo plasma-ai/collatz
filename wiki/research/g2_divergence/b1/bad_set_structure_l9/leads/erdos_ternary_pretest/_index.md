@@ -110,4 +110,4 @@ calibration. Two separate motions remain outside this entry's
 ownership: updating the banked table's consumer note in the area
 chapter, and shelving the two Sterin-Woods papers under
 [[../library/collatz_computation|the computation shelf]] beside
-the De Mol holdings. They await an owner of those paths.
+the De Mol cards. They await an owner of those paths.

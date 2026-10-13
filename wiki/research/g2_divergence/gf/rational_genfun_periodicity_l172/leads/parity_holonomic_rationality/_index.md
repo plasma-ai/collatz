@@ -8,7 +8,7 @@ desc: |-
   Bell-Chen 2017); pi_n has {0,1} coefficients, so the probe
   door's iff chain gains a holonomic leg with no new gate, radius
   1 unless pi_n is a polynomial, no D2 split. Carlson 1921 scopes mt2's Rubel gate to
-  the D2 stratum. Only van der Poorten-Shparlinski 1996 is held.
+  the D2 stratum. Only van der Poorten-Shparlinski 1996 is carded.
 tags: []
 sources: []
 research_state: candidate
@@ -27,7 +27,7 @@ updated: 2026-10-07T22:33:30Z
 the claim's dormant doors parks behind an open problem is already a
 published theorem for the parity object the other dormant door owns,
 in sources the gf lane names repeatedly but, van der Poorten-Shparlinski
-1996 apart, holds nowhere. Literature
+1996 apart, records nowhere. Literature
 is tier-0 context throughout; nothing below asserts standing.
 
 **The observation.** The
@@ -108,11 +108,11 @@ cap, which locates its dead adelic route against the mt1 target
 named as a Polya-Carlson/Szego analog below radius 1]], and L180
 with [[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|its
 mt1 door, whose named theorem target carries the same analog
-below radius 1]] -- with one citation held: van der
-Poorten-Shparlinski 1996 is held
+below radius 1]] -- with one citation carded: van der
+Poorten-Shparlinski 1996 is carded
 ([[../library/vdp_shparlinski_1996_glasgow/_index|card]]), and none of
 Szego 1922, Bell-Chen 2017, or Carlson 1921 is recorded anywhere on
-the shelves. The closest holding is
+the shelves. The closest card is
 [[../library/bell_miles_ward_2013_polya_carlson_dichotomy/_index|the analytic shelf's
 Bell-Miles-Ward card, the shelf's specimen of pushing the
 Polya-Carlson dichotomy beyond its classical home, hooked
@@ -133,7 +133,7 @@ claim's Lemma A and growth-free steps
 ([_proof.md](../../../../../../theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof.md)); L180's wall theorems at their
 recorded standing. The four literature sources are tier-0 context --
 cited in prose above, consumed by nothing; van der Poorten-Shparlinski
-1996 is held on its card, the other three are held nowhere.
+1996 is carded on its card, the other three are held nowhere.
 
 **What would upgrade it.** Mint the parity-series iff-chain row --
 the probe door's named first increment -- with the holonomic leg
@@ -144,9 +144,9 @@ weaving rule -- the edge demands sources the shelves lack -- so held
 open-access copies (van der Poorten-Shparlinski via Cambridge Core
 S0017089500031372; Bell-Chen via arXiv:1606.04986, Chen's copy at
 mmrc.iss.ac.cn/~schen/BC2016.pdf, or UBC cIRcle 1.0364587) file on
-the analytic shelf beside Bell-Lagarias and Bell-Miles-Ward, with
-the Glasgow paper's internal statement number pinned against the
-PDF at shelving (satisfied:
+the analytic shelf beside the Bell-Lagarias and Bell-Miles-Ward
+cards, with the Glasgow paper's internal statement number pinned
+against the PDF at shelving (satisfied:
 [[../library/vdp_shparlinski_1996_glasgow/lemma_1|Lemma 1, p. 148]]). And
 annotate the mt2 door's fence with the
 Carlson-1921 radius-1-stratum discharge -- a deliberate grade

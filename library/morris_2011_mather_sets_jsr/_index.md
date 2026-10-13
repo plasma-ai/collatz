@@ -22,10 +22,6 @@ the unresolved periodic-versus-aperiodic consumer interface.
 
 ***
 
-## Source
-
-morris_2011_mather_sets_jsr.pdf is the canonical source.
-
 ## Digest and reading status
 
 Ian D. Morris, *Mather sets for sequences of matrices and applications

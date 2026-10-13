@@ -8,7 +8,7 @@ desc: |
   Matthews-Leigh 1987 (provably divergent F_q[x] trajectories whose
   regular behavior violates the expected uniformity) -- a
   theorem-grade fence against a.e.-to-pointwise transfer, sharper
-  than the conjectural 5x+1 display. Both papers held.
+  than the conjectural 5x+1 display. Both papers carded.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

@@ -20,8 +20,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-simons_de_weger_2010_mcycles_bounds.pdf is the canonical source.
-
 The copy's URL and retrieval date were not recorded. The copy read was
 `simons_de_weger_2010_mcycles_bounds.pdf`
 (266,827 bytes). The file is the authors' version 1.44 of 2010, which prints no
@@ -36,7 +34,7 @@ and the card cites the edition it names above.
 John Simons and Benne de Weger, *Theoretical and computational bounds
 for m-cycles of the 3n+1 problem*, v1.44 (August 31, 2010); the
 first-page footnote records that version 1.3 was published as Acta
-Arith. 117 (2005) 51-70, and the v1 read.44 was not compared with that
+Arith. 117 (2005) 51-70, and the v1.44 read was not compared with that
 published text. Rules out nontrivial m-cycles for m <= 75 (Theorem
 3(b), p. 5) via linear forms in logarithms, continued fractions and
 approximation lattices. Carded for its proof of Lemma 12 (statement

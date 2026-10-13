@@ -124,7 +124,7 @@ Theorems 1.2 and 1.3 (page 2), Theorem 4.2, Propositions 4.3 and 4.4 and
 Theorem 4.5 (pages 7–8), Definition 6.1, the three conditions of the Section
 6 construction (pages 11–12), Theorem 6.3, Corollary 6.4, Definition 6.5
 (page 13) and Theorems 6.6–6.8 (page 14), each read clause by clause on the
-page images of the copy read and in the canonical reading copy. The proofs of
+page images of the copy and in the canonical reading copy. The proofs of
 Theorems 4.2 and 4.5, Propositions 4.4 and 2.3 and Theorems 6.6–6.8 were read
 as exposition and are not verified. Not read: Section 3 on 2V, numbered
 pattern pairs and the word problem (pages 5–6) beyond the statements it

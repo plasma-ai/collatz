@@ -19,7 +19,7 @@ Lenz, *A Condition of Boshernitzan and Uniform Convergence in the
 Multiplicative Ergodic Theorem*, arXiv:math/0403190v1 [math.DS],
 11 March 2004. The PDF
 prints that title and version on file page 1. The
-[source card](_index.md) records the holding and its limited reading coverage.
+[source card](_index.md) records the copy and its limited reading coverage.
 All result labels below belong to this v1; the journal edition has not been
 inspected or compared. At the cited locations, printed page numbers and
 one-based PDF file page numbers agree.
@@ -218,7 +218,7 @@ rotation coding or spectral consequence is imported into this account.
 
 Read status: **claims checked** for the complete statements of Theorems 1
 and 11 and the defining passages above. This is author-recorded reading
-against the page images read, not independent verification. Coverage is
+against the page images, not independent verification. Coverage is
 limited to the stated definitions and statements on printed/file pages
 1–3 and 18–20. Adjacent historical material and other result labels visible
 while locating these passages are not included in that coverage.

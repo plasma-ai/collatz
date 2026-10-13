@@ -20,8 +20,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-anashin_2006_ergodic_transformations_padic.pdf is the canonical source.
-
 The first page's arXiv stamp reads `arXiv:math/0602083v1 [math.DS] 5 Feb 2006`,
 so the file is arXiv's PDF of v1 (`https://arxiv.org/pdf/math/0602083v1`). The
 copy read was `anashin_2006_ergodic_transformations_padic.pdf`
@@ -64,4 +62,4 @@ dormant transfer-operator-variant door]], and
 [[../wiki/research/wall/foundations/mahler_windows_level_blind_l290/doors/tail_functional_survivors/_index|L290's
 tail-functional-survivors door]].
 
-Read status: unread — no consumer; the measure-preservation and ergodicity criteria are held as prospective tooling (the L289/L290 hooks above and L290's tail-functional-survivors door are reference-only edges consuming nothing), so no consumed statement has been read against the text; an open prior-art debt only if a consumer arrives.
+Read status: unread — no consumer; the measure-preservation and ergodicity criteria are carded as prospective tooling (the L289/L290 hooks above and L290's tail-functional-survivors door are reference-only edges consuming nothing), so no consumed statement has been read against the text; an open prior-art debt only if a consumer arrives.

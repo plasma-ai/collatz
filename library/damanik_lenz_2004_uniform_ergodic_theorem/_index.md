@@ -29,7 +29,7 @@ The PDF read
 is the canonical primary object: David Damanik and Daniel Lenz,
 *A Condition of Boshernitzan and Uniform Convergence in the Multiplicative
 Ergodic Theorem*, arXiv:math/0403190v1 [math.DS], 11 March 2004.
-The title, authors, version and date are printed on file page 1. The holding
+The title, authors, version and date are printed on file page 1. The copy read
 has 38 file pages. Printed and file page numbers agree at the inspected
 locations 1, 2, 3, 18, 19 and 20. Its stable version reference is
 [arXiv:math/0403190v1](https://arxiv.org/abs/math/0403190v1).
@@ -77,7 +77,7 @@ page 19 specifies aperiodicity and $p(n)=n+1$ for every $n\in\mathbb N$.
 
 Read status: **claims checked**, limited to the statements of Theorems 1 and
 11 and the defining passages listed above. This records an author's reading
-against the page images read. No source proof has been verified, no
+against the page images. No source proof has been verified, no
 independent statement-fidelity acceptance is asserted, and the rest of the
 paper is not covered by this status. The proof heading for Theorem 1 on
 printed/file page 11 was inspected only as a location pointer. Locating words

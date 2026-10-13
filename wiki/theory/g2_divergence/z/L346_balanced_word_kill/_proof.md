@@ -419,7 +419,7 @@ additions:
   normalization conventions recorded on the Morse-Hedlund card (see the
   claim card). The Slater structure is carded unread at
   [[../library/slater_1967_pcps/three_gap_theorem|Slater's three-gap theorem]]
-  (the held Alessandri-Berthé survey's transcription, not Slater's
+  (the Alessandri-Berthé survey's form, not Slater's
   print); listing it here among the classical imports sits beside the
   lemma package's record that Lemma GS is self-contained -- a
   consumer-side inconsistency recorded, not resolved. Machine-verified at

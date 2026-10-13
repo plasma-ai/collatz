@@ -19,8 +19,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-bourgain_varju_2010_expansion_sld.pdf is the canonical source.
-
 The first page's arXiv stamp reads `arXiv:1006.3365v1 [math.GR] 17 Jun 2010`, so
 the file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1006.3365v1`); the copy's
 retrieval date was not recorded. The copy read was

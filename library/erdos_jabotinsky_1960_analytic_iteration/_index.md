@@ -19,8 +19,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-erdos_jabotinsky_1960_analytic_iteration.pdf is the canonical source.
-
 The copy's URL and retrieval date were not recorded. The copy read was
 `erdos_jabotinsky_1960_analytic_iteration.pdf`
 (2,440,357 bytes). No notice is printed; the publisher's article page shows "©

@@ -141,7 +141,7 @@ for positive measurable functions of a real variable on a neighborhood
 of infinity, and the passage to the integer weight w(x) = x^{-rho} L(x)
 (by interpolation, or by the book's sequence theory of Section 1.9, not
 held) is not stated here; and the corpus's DOI is the 2013 online
-edition while the held preview is the 1989 paperback's 2001 digital
+edition while the preview read is the 1989 paperback's 2001 digital
 printing; the online edition was not inspected, so that the two theorem
 numbers agree between the two printings is assumed, not checked.
 

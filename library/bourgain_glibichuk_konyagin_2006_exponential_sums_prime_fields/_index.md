@@ -5,7 +5,7 @@ desc: |
   Bourgain-Glibichuk-Konyagin (2006; J. London Math. Soc. (2) 73, 380-398):
   a sum-product theorem in F_p and the derived exponential-sum bounds over
   multiplicative subgroups of order at least p^delta. No file held (not open
-  access); an expository account of the proof is held as Kowalski (2024).
+  access); an expository account of the proof is carded as Kowalski (2024).
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z

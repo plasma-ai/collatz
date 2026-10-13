@@ -39,8 +39,7 @@ preprint, October 4, 2026. Released under the Apache License 2.0 at
 the held PDF, `primitive-roots-all-integer-bases.pdf` in the release, is
 retained as
 [openai_2026_primitive_roots_every_admissible_integer_base.pdf](openai_2026_primitive_roots_every_admissible_integer_base.pdf),
-and the release's TeX bundle sits beside it as the
-`.tex/openai_2026_primitive_roots_every_admissible_integer_base/` sidecar. The
+and the release's TeX bundle is not held. The
 term was read in the release's root LICENSE file (Apache License 2.0) on
 2026-10-06; the PDF prints no license notice; the PDF and the TeX bundle were
 copied from the release at that revision.

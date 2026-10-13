@@ -13,7 +13,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-13T07:26:33Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads
@@ -24,7 +24,7 @@ updated: 2026-10-07T22:47:23Z
 if an element of Kohl's class-transposition group CT(Z) has only finite
 cycles or none, as the bijective analogue of the Conway and Kurtz-Simon
 fences. Route for (b): reversible two-counter machine periodicity
-(Kari-Ollinger 2008, Theorem 3, held and pinned) through a base-point
+(Kari-Ollinger 2008, Theorem 3, carded and pinned) through a base-point
 residue encoding and a doubling lemma into CT_{2,3}(Z), the group holding
 G_T and Collatz's 1932 permutation; (c) only through an unbuilt
 construction in CT_{2,3,7}(Z). Prior art checked; two premises unproved;
@@ -45,7 +45,7 @@ property, immortality, for D; Kari-Ollinger 2008 push it into
 reversible machines and reversible 1-D cellular automata; Wang 1963 is the
 tag/lag-system frame the door names. Attribution baseline plus
 candidate census techniques past start length 14; extends the
-shelf's held De Mol 2009 input to the tradition.
+shelf's carded De Mol 2009 input to the tradition.
 
 [[research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object/_index|minimal_gap_object/]]: Open lead: the minimal-gap object for the
 minimal_programmable_extension door: residue-decoded prime-exponent
@@ -62,8 +62,8 @@ Four leads stand on this claim. The immortality-tradition citation
 pin -- the three verified citations (Hooper 1966, Kari-Ollinger 2008,
 Wang 1963) pinning the lineages the novelty_against_the_literature
 door names, carried as the attribution baseline and candidate census
-techniques for the door's still-unexecuted search, with the shelf's held
-De Mol 2009 survey as the stack they extend. And the minimal-gap
+techniques for the door's still-unexecuted search, with the shelf's
+carded De Mol 2009 survey as the stack they extend. And the minimal-gap
 object -- the first pass at the minimal_programmable_extension
 door's bar (a): the mechanism, the six-axis card with the +1's
 placement on each axis, the itemized bridge obligation, the compiler

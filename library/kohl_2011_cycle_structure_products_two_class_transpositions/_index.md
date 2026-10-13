@@ -83,9 +83,9 @@ definitions, the reduction to 18 types and the two table rows named above
 were read clause by clause on the page images; the table is the
 author's RCWA computation and is not reproduced here, except that the lead
 below checks both example rows on finite windows, which proves nothing about
-the infinite cycle structure. The converter's reading copy omits page 2's
-figure of the 18 types and misaligns thirteen table rows, five of them losing
-their example; the PDF governs the table.
+the infinite cycle structure. The converter's reading copy omitted page 2's
+figure of the 18 types and misaligned thirteen table rows, five of them losing
+their example; the PDF governed the table.
 
 **Bears on.**
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|The
@@ -93,7 +93,7 @@ ct_cycle_finiteness_fence lead takes the two example rows as its witnesses
 that both answers to Kourovka 21.74 (b) and (c) occur among products of two
 class transpositions, so that (b) is not the torsion problem and (c) has
 yes-instances; its prior-art check pinned this preprint's reference and
-holds it here]].
+carded it here]].
 [[../wiki/research/models_computation/threshold_boundary_resolved_l141/leads/tame_wild_dichotomy/_index|L141's
 tame_wild_dichotomy lead rests the existence half of its note, an element of
 infinite order with only finite cycles, on the (1,3,3,4) row read here]].

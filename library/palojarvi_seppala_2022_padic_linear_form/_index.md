@@ -24,8 +24,6 @@ and boundary conventions kept explicit.
 
 ## Source
 
-palojarvi_seppala_2022_padic_linear_form.pdf is the canonical source.
-
 The copy read identifies Neea Palojärvi and Louna Seppälä as its authors
 and prints **arXiv:2107.00971v2 [math.NT], 18 May 2022** on its first page.
 Its public version reference is

@@ -41,7 +41,7 @@ partial claim names under `settles`.
 
 **Standing.** Open. No claim page is recorded, so the frontmatter carries
 the provisional values `status: open`, `claim: none`. The entry carries no
-comment or solution in the notebook's v47 (held) or v48 (read in its
+comment or solution in the notebook's v47 (the copy read) or v48 (read in its
 source), and the corpus holds no prior work that settles (b) or (c). Under
 the finite-partition reading, (a) is Σ^0_1, (b) is Π^0_2 and (c) is Π^0_1,
 the corpus's own analysis. Both answers to (b) and (c)

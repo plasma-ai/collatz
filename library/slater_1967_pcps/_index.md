@@ -8,19 +8,19 @@ desc: |
   cf_lock leads name - returns of {n theta + gamma} to an interval take
   at most three values, one the sum of the other two, fixed by the
   continued fraction of theta and the interval length - is recorded here
-  as the held Alessandri-Berthe survey states it, with that carrier's
+  as the Alessandri-Berthe survey states it, with that carrier's
   hypotheses.
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-07T19:40:38Z
+updated: 2026-10-13T07:26:35Z
 ---
 
 # Slater (1967): gaps and steps for the sequence nθ mod 1
 
 [[_index|..]]
 
-[[slater_1967_pcps/three_gap_theorem|three_gap_theorem]]: The three gap (return-time) theorem as the held Alessandri-Berthe
+[[slater_1967_pcps/three_gap_theorem|three_gap_theorem]]: The three gap (return-time) theorem as the Alessandri-Berthe
 survey states it in Slater's notation: for irrational alpha in (0, 1)
 and beta in (0, 1/2), the gaps between successive j with {j alpha} <
 beta take at most three values, one the sum of the other two, namely
@@ -60,7 +60,7 @@ paper). Slater's other two papers are not carded.
 ## Digest and reading status
 
 What the survey attributes to this paper (author-copy pages 11–14 and
-22 and its reference list, read on the text layer of the held PDF and
+22 and its reference list, read on the text layer of the PDF and
 checked against the page images of pages 11–14). Section 3 (page 11) lists Slater
 [51] among the provers of the three distance theorem after Sós,
 Świerczkowski and Surányi. Section 4 (pages 13–14): "This theorem
@@ -138,7 +138,7 @@ here without one.
 
 **Read status: unread.** No page of Slater's paper was seen; the
 abstract was read on the publisher's record. The theorem on the result
-page is the held Alessandri–Berthé survey's transcription (author-copy
+page is the Alessandri–Berthé survey's transcription (author-copy
 pages 13–14, text layer), attributed by the survey to Slater; its
 hypotheses, notation and remarks are the survey's, and nothing here
 verifies them against Slater's print or verifies any proof.

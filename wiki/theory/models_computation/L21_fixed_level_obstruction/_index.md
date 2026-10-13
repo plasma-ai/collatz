@@ -202,7 +202,7 @@ refutation program against the dip law and the count table is recorded walled at
 the
 [[research/models_computation/fixed_level_obstruction_l21/doors/refute_beatty_dip_law/_index|refute_beatty_dip_law]]
 door. The [[../library/dynamics_symbolic|symbolic shelf's Ostrowski-automata
-holdings name this page's Beatty dip law as the substrate they would ground]] —
+cards name this page's Beatty dip law as the substrate they would ground]] —
 a prospective hook through
 [[research/models_computation/congruence_covering_partition_l68/doors/ndk_growth_law/_index|L68's
 ndk_growth_law door, which this dip law feeds]], not grounding consumed by this

@@ -48,7 +48,7 @@ the delivered Archimedean inequality never sees it. ∎
 
 This verdict is scoped.  Simons--de Weger's published argument combines
 transcendence bounds with finite-\(m\) estimates and computation to exclude
-nontrivial \(m\)-cycles for \(m\le75\) — the held source's figure
+nontrivial \(m\)-cycles for \(m\le75\) — the carded source's figure
 (`source_notes.md`), cited as that source's actual result, not as the
 current published frontier.  That result is real.  What is proved worthless
 is the proposed *uniform window-only* route.

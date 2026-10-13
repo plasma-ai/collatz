@@ -19,9 +19,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-bourgain_konyagin_shparlinski_2012_cosets_small_subgroups.pdf is the canonical
-source.
-
 The first page's arXiv stamp reads `arXiv:1103.0567v1 [math.NT] 2 Mar 2011`, so
 the file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1103.0567v1`); the copy's
 retrieval date was not recorded. The copy read was

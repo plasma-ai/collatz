@@ -21,8 +21,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-chamberland_2015_averaging_structure.pdf is the canonical source.
-
 The copy's URL and retrieval date were not recorded. The copy read was
 `chamberland_2015_averaging_structure.pdf`
 (133,022 bytes). The file is the author's 2014 manuscript from the author's own

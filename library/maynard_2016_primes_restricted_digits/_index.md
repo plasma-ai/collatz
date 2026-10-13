@@ -26,8 +26,6 @@ modulus hypotheses, and the immediate definitions in the v2 read.
 
 ## Source
 
-maynard_2016_primes_restricted_digits.pdf is the canonical source.
-
 The PDF read identifies James Maynard, *Primes with restricted digits*,
 arXiv:1604.01041v2 [math.NT], in its first-page margin. The folder's 2016
 identifier does not date this revision. The earlier holding record reports

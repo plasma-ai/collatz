@@ -106,7 +106,7 @@ Ellison) and `F(D) ≥ ln2/(1,397,630·D)` out to `5.30·10^118378` —
 versus the L328 fallback's 12.3 orders of floor lost per depth decade.
 The Legendre-rigidity rung family below deepens from 13 to 229,483
 certified rungs. Import disposition: the published champion table
-(Simons–de Weger 2005/2010 §6.2, held) is REPRODUCED exactly at printed
+(Simons–de Weger 2005/2010 §6.2, carded) is REPRODUCED exactly at printed
 strength (nine champion rows, three q-magnitudes — a fidelity
 certificate its printed-strength consumers inherit) and RETIRED as an
 import: the printed table is even-index-only by its authors' Lemma-9

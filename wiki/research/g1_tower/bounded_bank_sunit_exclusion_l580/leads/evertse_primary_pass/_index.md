@@ -25,7 +25,7 @@ updated: 2026-10-07T20:31:39Z
 
 The ESS 2002 primary pass owed here at import time is discharged on
 [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]] (the Annals
-primary is held on the library shelf and transcribed with page
+primary is carded on the library shelf and transcribed with page
 provenance; the carrier reconciles exactly; the GSTE coefficient-class
 and EST rank lower bounds are recorded there with their distinct
 attributions, and Rémond's published bound is named; as printed on page
@@ -37,11 +37,11 @@ Evertse–Győry–Stewart–Tijdeman (1988), carded at
 (claims checked; construction read, not verified; printed constant
 `4 + o(1)` in `s = |S|`, carried on L611 in Evertse 2004's form).
 
-**Report of facts (tier-0; verbatim transcriptions from the held library
+**Report of facts (tier-0; verbatim transcriptions from the carded library
 sources, never verification-by-authority). Serves the claim's source-honest
 citation: the imported theorem is consumed exactly as printed.**
 
-## Sources, held on the library shelf
+## Sources, carded on the library shelf
 
 - **Evertse 1984** — "On sums of S-units and linear recurrences,"
   Compositio Math. 53 (1984), no. 2, 225–244; numdam
@@ -161,7 +161,7 @@ quantitative content beyond bare finiteness).
   built on EST's Theorem 3) blocks only coefficient-CLASS
   uniformity claims, not this fixed-Γ use. The import row is
   [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]],
-  carrying E–G 1988 and ESS 2002 (both held above; the ESS primary pass
+  carrying E–G 1988 and ESS 2002 (both carded above; the ESS primary pass
   is discharged there); size bounds for the same hops live on
   [[research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the
   hop-ceiling route]] — counts and sizes compose, neither implies the

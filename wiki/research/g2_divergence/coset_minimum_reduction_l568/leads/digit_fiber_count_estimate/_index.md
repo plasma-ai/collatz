@@ -158,7 +158,7 @@ card]] (publisher's open-archive PDF, claims checked there for Theorems
 *Distribution of integers with digit restrictions via Markov chains*
 (arXiv:2411.07418) — Markov-chain rather than Fourier conditions,
 covering all missing-digit sets; and Maynard, *Primes with restricted
-digits* (2016), held at
+digits* (2016), carded at
 [[../library/number_theory_exponential_sums|the exponential-sums
 shelf]]. **The degeneracy caveat.** The modulus `2^{kS}` is a power
 of the digit base, so the residue-class version of the question is
@@ -349,6 +349,6 @@ uniformity failure at this family). Source-visible degeneracy note:
 Maynard's [[../library/maynard_2016_primes_restricted_digits/lemma_10_1|Lemma 10.1]] hypothesis (`q_1 > 1`, `(q_1, 10) = 1`) is empty
 at base-power moduli. The four verdicts above stand untouched.
 
-The linked extraction covers the held v2 statement and its immediate definitions
+The linked extraction covers the v2 statement and its immediate definitions
 (printed p. 33; definitions pp. 1, 5–6), with claims checked and proof unread.
 It does not assess the exclusion recorded here.

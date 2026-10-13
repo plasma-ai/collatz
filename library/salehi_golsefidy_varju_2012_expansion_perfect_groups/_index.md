@@ -28,7 +28,7 @@ is the canonical source: Alireza Salehi Golsefidy and Péter P. Varjú,
 *Expansion in perfect groups*. Its first page bears
 [arXiv:1108.4900v3 [math.GR], 20 Aug 2012](https://arxiv.org/abs/1108.4900v3),
 while its title date is November 12, 2018. Both dates occur in this same
-holding; their cause is not established here. The PDF contains 62 pages.
+copy; their cause is not established here. The PDF contains 62 pages.
 
 The copy read was
 `salehi_golsefidy_varju_2012_expansion_perfect_groups.pdf`

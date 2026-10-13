@@ -9,14 +9,14 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-13T07:26:35Z
 ---
 
 # Stewart (2013): On divisors of Lucas and Lehmer numbers
 
 [[_index|..]]
 
-[[stewart_2013_divisors_lucas_lehmer/evidence/_index|evidence/]]: Retained source-comparison records and inputs for the Stewart holding.
+[[stewart_2013_divisors_lucas_lehmer/evidence/_index|evidence/]]: Retained source-comparison records and inputs for the Stewart source.
 
 [[stewart_2013_divisors_lucas_lehmer/theorem_1|theorem_1]]: Stewart's Theorem 1: an effective greatest-prime-factor bound for homogeneous
 cyclotomic values, with its parameter hypotheses and threshold dependencies.
@@ -24,8 +24,6 @@ cyclotomic values, with its parameter hypotheses and threshold dependencies.
 ***
 
 ## Source
-
-stewart_2013_divisors_lucas_lehmer.pdf is the canonical source.
 
 The file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1008.1274v1`); the copy's
 retrieval date was not recorded. The copy read was
@@ -68,7 +66,7 @@ been extracted, and no order estimate follows merely from recording this bound.
 
 Read status: claims checked — display (2) (Zsigmondy / Birkhoff–Vandiver as
 restated by Stewart: for integers a > b > 0 and n > 2, P(a^n - b^n) >= n + 1)
-read against the copy read at L75, which consumes it as one citable carrier of
+read against the copy at L75, which consumes it as one citable carrier of
 its primitive-divisor backbone and checks the (2, 1, 6) exception (P(63) = 7 =
 6 + 1) against it; author-recorded; proofs not verified. This existing display
 (2) record is preserved without a new extraction or additional verification

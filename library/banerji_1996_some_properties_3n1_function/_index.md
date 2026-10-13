@@ -245,7 +245,7 @@ g^{-1}(3k + 1) = 4k + 1 for even k and g^{-1}(3k + 2) = 2k + 1 for odd k
 with g^{-1}(3k) undefined (page 480); the eighteen digit identities and
 Figure 3 (pages 480–482); the death conjecture as the page-483
 parenthetical, Definition 1 and the statement of Theorem 1 (page 483),
-all read clause by clause on the page images of the file read and
+all read clause by clause on the page images of the file and
 compared with the annotation's and the leads' transcriptions as recorded
 above. Unread at that grade: the binary-string manipulations of pages
 476–478 other than those two displays, the cousin cases of pages

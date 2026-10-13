@@ -20,8 +20,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-bennett_2001_pillai_exponential_equations.pdf is the canonical source.
-
 The copy's URL and retrieval date were not recorded. The copy read was
 `bennett_2001_pillai_exponential_equations.pdf`
 (215,727 bytes). Page 1 prints "©Canadian Mathematical Society 2001."; no
@@ -63,7 +61,7 @@ fixed a, b >= 2 and nonzero c, essentially sharp in the print's words (the
 eleven known two-solution equations listed as (1.2), page 898), with the
 explicit-Pillai uniqueness clause of Theorem 1.3 (page 899): for positive a, b,
 c with a, b >= 2, at most one solution when c >= b^{2a^2 log a}, or when a is
-prime and c >= b^a — read on the page images of the print read, printed pages
+prime and c >= b^a — read on the page images of the print, printed pages
 898-899 (file pages 2-3); L579's pillai_source_pass lead transcribed the same
 two theorems from an author PDF, its pages 1-6 (a tier-0 report of facts, every
 transcription sourced). No proof path consumes it: L427's

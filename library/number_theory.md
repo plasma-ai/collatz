@@ -17,7 +17,7 @@ updated: 2026-10-07T14:20:22Z
 Sum-and-character machinery imported for the corpus's arithmetic
 fronts: how the elements of small multiplicative subgroups of residue
 rings (the <2>- and <3>-generated groups above all) distribute, and
-what cancellation incomplete sums over them admit. The holdings feed
+what cancellation incomplete sums over them admit. The sources feed
 the coset-minimum and windowed-bound doors of the divergence and spine
 programs.
 

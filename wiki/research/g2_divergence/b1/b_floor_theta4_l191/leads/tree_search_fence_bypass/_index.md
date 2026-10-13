@@ -25,7 +25,7 @@ updated: 2026-10-07T20:59:58Z
 ***
 
 **Status: open.** Author-recorded navigation, its load-bearing quotes
-read off the live corpus pages and the held source; the literature
+read off the live corpus pages and the source PDF; the literature
 values are context -- printed floats, never verification, carrying
 no corpus tier -- and nothing here asserts standing.
 
@@ -79,7 +79,7 @@ for the depth-30 row (N^-(30) = 2747, g^-(30) = 1.302053, the
 minorizing vector's nonzero entries printed in full), Lemma 3.1 and
 bound (3.9) for the Chernoff step, Table 3.1 for the gamma*_k ladder
 (the
-held source on the analytic shelf). Two honesty notes read off the
+source carded on the analytic shelf). Two honesty notes read off the
 same tables against the rung interface: (i) the printed gamma*_k
 ladder clears 41/64 only in its last few rows (the tail runs 0.629568
 -> 0.636608 -> 0.643504 -> 0.649338 -> 0.654717), so a re-derivation

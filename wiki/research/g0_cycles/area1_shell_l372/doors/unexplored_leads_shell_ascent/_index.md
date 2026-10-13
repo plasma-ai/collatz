@@ -94,7 +94,7 @@ value graduates to its own claim per the anatomy.
   checked on the page images, uniqueness and the carry rule still read
   only in the Allouche-Shallit carrier (Theorem 3.9.1, p. 106); the
   proof-route description here (three-term recurrence + positivity +
-  Wronskian) is not checked against any print; the held carrier's
+  Wronskian) is not checked against any print; the carrier's
   proof runs through the inequality (3.33); Rockett-Szusz and Berthe
   2001 are not held. Fence honesty: this pose answers the
   area_r door's cut/wrap obituary at its stated reopen clause

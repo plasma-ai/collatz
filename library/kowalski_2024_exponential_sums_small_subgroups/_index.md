@@ -21,8 +21,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-kowalski_2024_exponential_sums_small_subgroups.pdf is the canonical source.
-
 The first page's arXiv stamp reads `arXiv:2401.04756v2 [math.NT] 29 Jan 2024`,
 so the file is arXiv's PDF of v2 (`https://arxiv.org/pdf/2401.04756v2`); the
 copy's retrieval date was not recorded. The copy read was

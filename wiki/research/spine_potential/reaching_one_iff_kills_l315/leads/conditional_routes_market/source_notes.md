@@ -130,7 +130,7 @@ there.
   Release preprint, October 4, 2026; unrefereed.
 - Held primary:
   [[../library/openai_2026_primitive_roots_every_admissible_integer_base/_index|the library card]],
-  whose folder holds the release PDF and TeX bundle; the extracted result
+  whose folder holds the release PDF; the extracted result
   is
   [[../library/openai_2026_primitive_roots_every_admissible_integer_base/theorem_1_1|Theorem 1.1]].
 

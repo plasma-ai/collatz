@@ -50,8 +50,8 @@ per-depth data (endpoint tables, coverage counts) is effectively
 computable, so the obstruction is uniformity, not computability.
 
 **A published candidate coordinate system.** The shelves already
-hold one exact formalism pitched at this terrain:
-[[../library/anashin_2011_van_der_put_automata/_index|the p-adic dynamics shelf holds
+record one exact formalism pitched at this terrain:
+[[../library/anashin_2011_van_der_put_automata/_index|the p-adic dynamics shelf records
 Anashin's automata-finiteness criterion — when a 1-Lipschitz map
 Z_p -> Z_p is the function of a finite automaton, read purely off
 its van der Put coefficients]]. The criterion is

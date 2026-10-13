@@ -20,8 +20,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-konstadinidis_2006_real_3x1.pdf is the canonical source.
-
 The first page's arXiv stamp reads `arXiv:math/0410481v3 [math.DS] 26 Oct 2004`,
 so the file is arXiv's PDF of v3 (`https://arxiv.org/pdf/math/0410481v3`); the
 copy's retrieval date was not recorded. The copy read was

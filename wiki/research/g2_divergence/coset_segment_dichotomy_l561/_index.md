@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-13T07:26:33Z
 ---
 
 # research/g2_divergence/coset_segment_dichotomy_l561
@@ -26,7 +26,7 @@ inclusion, so a full period's value set is completely pinned and
 conductor-free, and what stays open for proper segments is the
 order of visitation, never which values occur; and the
 long-window character-sum law at q = 3^n (cited to the
-Konyagin-Shparlinski tract, not held; Korobov 1972 is the held
+Konyagin-Shparlinski tract, not held; Korobov 1972 is the carded
 source), the literature cap on where a proper-segment floor can
 live.  Tier-0 by construction; one directory per idea.
 

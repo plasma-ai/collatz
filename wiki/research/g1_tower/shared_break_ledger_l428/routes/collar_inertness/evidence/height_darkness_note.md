@@ -40,7 +40,7 @@ linearly:
   same order-shortfall as the graveyard's subspace/Ridout row (q^{-delta}
   needed vs q^{-1-eps} delivered): 2-adic gap events are q^{-1}-quality
   events per digit, and the machinery's threshold sits one order above.
-- Subspace-theorem moving-target results (BCZ 2003, CZ 2005, held on the
+- Subspace-theorem moving-target results (BCZ 2003, CZ 2005, carded on the
   s_unit shelf) have the right SHAPE for "3^d m - 1 has small 2-part
   infinitely often is impossible"-type statements but are INEFFECTIVE and
   aimed at gcd/height, not at a rate along a recursive stream; ineffectivity
@@ -64,7 +64,7 @@ the machinery, and what it would cost. These gaps ARE the leads:**
    (no vanishing subsums for g >= 1; sporadic solutions exist, e.g.
    9 + 64 = 73 = 8 * 9 + 1 from 3^2(2^3 - 1) = 2^6 - 1). Effective
    treatment is plausibly in reach as a self-contained Pillai problem
-   (Bennett 2001 held; mixed archimedean/2-adic/3-adic two-logs), and would
+   (Bennett 2001 read; mixed archimedean/2-adic/3-adic two-logs), and would
    prove "the tube is effectively transient" — but it yields only the
    S-unit corner, which no live route needs. Its value: a curiosity, not
    demand-law progress.

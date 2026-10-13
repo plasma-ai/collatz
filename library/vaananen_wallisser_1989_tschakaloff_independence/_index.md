@@ -24,7 +24,7 @@ independence measure |L|_p > Lambda H^(-delta(p)-theta-epsilon) for
 integer linear forms L in f(0) and the derivatives f^(tau)(alpha_j),
 tau <= sigma, under the window
 gamma = delta(p) + log|s|_p / log h < Gamma(l, sigma). Hypotheses
-read on page 200 and the conclusion on page 201 of the scan read,
+read on page 200 and the conclusion on page 201 of the scan,
 clause by clause; proof not read.
 
 ***

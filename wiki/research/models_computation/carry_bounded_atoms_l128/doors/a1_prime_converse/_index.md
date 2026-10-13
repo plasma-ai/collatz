@@ -63,7 +63,7 @@ sandwich was skipped is the first place a strict inequality
 atoms(binding) > signatures could appear. (3) The rerun line for
 the sandwich data is the claim's evidence in full mode. (4) A
 published exact language for the terrain sits on the shelves:
-[[../library/anashin_2011_van_der_put_automata/_index|the p-adic dynamics shelf holds
+[[../library/anashin_2011_van_der_put_automata/_index|the p-adic dynamics shelf records
 Anashin's automata-finiteness criterion, characterizing finite-state
 1-Lipschitz maps purely by their van der Put coefficients]] — a
 machine-independent handle on exactly the finite-state boundary

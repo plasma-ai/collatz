@@ -24,8 +24,6 @@ Z-numbers, with definition (1), confinement, and recurrence (2).
 
 ## Source
 
-mahler_1968_powers_three_halves.pdf is the canonical source.
-
 The PDF read has ten file pages. Its unnumbered reprint cover (PDF page 1,
 zero-based index 0) identifies K. Mahler, *An unsolved problem on the powers
 of 3/2*, *The Journal of the Australian Mathematical Society*, volume VIII,
@@ -104,7 +102,7 @@ for that use. It does not establish the lead's integer-seed interpretation,
 ghost identification, or a bridge from those comparisons to Collatz.
 **Import structure only; never export into Mahler's Z-number problem.**
 
-The existing catalog also associates this holding with
+The existing catalog also associates this paper with
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover/_index|L528's shallow-hover import-only fence]]
 and, prospectively, with
 [[../wiki/theory/spine_potential/L62_t_gauge_capstone/_index|L62's positional and mixed 2-adic/3-adic design space]].

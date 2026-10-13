@@ -59,7 +59,7 @@ full.
 congruence-counting attack on divergence is fought. Counting arguments
 for the backward tree of 1 -- from elementary residue bookkeeping up to
 the Krasikov--Lagarias difference-inequality machinery
-(the analytic shelf holds the [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|Krasikov-Lagarias 2003]] and Applegate-Lagarias 1995 papers ([[../library/applegate_lagarias_1995_density_bounds_1/_index|part I]], [[../library/applegate_lagarias_1995_density_bounds_2/_index|part II]]) this class formalizes the consumption pattern of -- ancestry, not a proof dependency) -- consume only
+(carded on the analytic shelf: the [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|Krasikov-Lagarias 2003]] and Applegate-Lagarias 1995 papers ([[../library/applegate_lagarias_1995_density_bounds_1/_index|part I]], [[../library/applegate_lagarias_1995_density_bounds_2/_index|part II]]) this class formalizes the consumption pattern of -- ancestry, not a proof dependency) -- consume only
 level data: residue classes mod 3^k, the backward edge relation, size
 scales, and monotone counting. This page formalizes that consumption as
 an axiom class (i)-(vii), defines certificates inside it, proves their

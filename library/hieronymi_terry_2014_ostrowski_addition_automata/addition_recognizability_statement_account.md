@@ -16,7 +16,7 @@ updated: 2026-10-07T19:29:45Z
 This is the canonical account of **Theorem B** in Philipp Hieronymi and Alonza
 Terry Jr., *Ostrowski numeration systems, addition and finite automata*. The
 [[hieronymi_terry_2014_ostrowski_addition_automata/_index|source card]]
-records the holding and the unexamined catalog context. The
+records the copy read and the unexamined catalog context. The
 primary PDF
 is the source of the statements below.
 

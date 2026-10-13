@@ -437,7 +437,7 @@ such a structured window-projection estimate.
 
 - **Bugeaud–Corvaja–Zannier**, *An upper bound for the G.C.D. of
   `a^n - 1` and `b^n - 1`*, Math. Z. 243 (2003)
-  (held copy):
+  (copy read):
   for fixed multiplicatively independent integers `a, b ≥ 2` and
   every `ε > 0`, `gcd(a^n - 1, b^n - 1) < exp(εn)` for all
   sufficiently large `n`. Their Remark 5 says their method does not
@@ -448,7 +448,7 @@ such a structured window-projection estimate.
   exponents `Δ, S, m` varying independently.
 - **Corvaja–Zannier**, *A lower bound for the height of a rational
   function at S-unit points*, Monatsh. Math. 144 (2005)
-  (held copy):
+  (copy read):
   the cited statement is **Corollary 1 — the height form, for
   multiplicatively independent pairs in a finitely generated subgroup
   `Γ ⊂ G_m^2(Q̄)`**, where `Q̄` denotes the algebraic closure of `Q`.
@@ -459,9 +459,10 @@ such a structured window-projection estimate.
   pages. The claimed absence of exceptional translates for independent
   pairs is unverified consumer reasoning, not a clause of Corollary 1. This is
   the nearest matching shape; what it yields here is the reachable substatement
-  below, nothing stronger. - **Stewart**, *On divisors of Lucas and Lehmer
-  numbers*, Acta Math. 211 (2013); text read arXiv:1008.1274v1 (6 Aug 2010)
-  ([[../library/stewart_2013_divisors_lucas_lehmer/theorem_1|Theorem 1, display (7), preprint p. 3]]; copy read):
+  below, nothing stronger.
+- **Stewart**, *On divisors of Lucas and Lehmer numbers*, Acta Math.
+  211 (2013); read as arXiv:1008.1274v1 (6 Aug 2010)
+  ([[../library/stewart_2013_divisors_lucas_lehmer/theorem_1|Theorem 1, display (7), preprint p. 3]]):
   claims checked (author-recorded); source proof not verified.
   For complex `α,β` with `(α+β)^2` and `αβ` nonzero integers and `α/β`
   not a root of unity, the theorem bounds `P(Φ_n(α,β))` from below by

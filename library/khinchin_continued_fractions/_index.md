@@ -8,7 +8,7 @@ desc: |
   determinant identity), Theorems 8, 9, 12 and 13 (position, error bounds
   and growth of the convergents), Theorem 17 (convergents are best
   approximations of the second kind) and Theorem 19 (Legendre's
-  criterion), read on the page images of the 1964 copy read; no proof
+  criterion), read on the page images of the 1964 copy; no proof
   verified.
 tags: []
 sources: []
@@ -182,7 +182,7 @@ corollaries of section 2 (pages 4-6), Theorems 8 and 9 (page 9), Theorem
 12 (page 13), Theorem 13 (page 15), the definition of best approximations
 of the second kind with Theorems 16 and 17 (pages 24 and 26) and Theorems
 18 and 19 (pages 30-31) were read clause by clause on the page images of
-the 1964 copy read; the consumers' citations agree with the print as
+the 1964 copy; the consumers' citations agree with the print as
 recorded above, with the range caveat noted for L235 and the unnumbered
 strict decrease noted for L46. No proof was read for verification; the
 closing step of Theorem 17's proof (pages 27-28) was read only to locate

@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-13T07:26:35Z
 ---
 
 # Tao (2019): Almost All Orbits of the Collatz Map Attain Almost Bounded Values
@@ -19,7 +19,7 @@ updated: 2026-10-13T05:32:04Z
 [[tao_2019_almost_all_orbits/character_sum_scope|character_sum_scope]]: Scope of Tao's primitive-frequency character bound and fine-scale mixing,
 separated from the corpus's class variables and unresolved imports.
 
-[[tao_2019_almost_all_orbits/evidence/_index|evidence/]]: Exact inputs and scoped assessments for the held Tao source.
+[[tao_2019_almost_all_orbits/evidence/_index|evidence/]]: Exact inputs and scoped assessments for the Tao source.
 
 [[tao_2019_almost_all_orbits/lemma_1_12|lemma_1_12]]: Tao Lemma 1.12: exact finite recursion for the Syracuse random-variable distribution, including depth zero.
 
@@ -35,10 +35,8 @@ separated from the corpus's class variables and unresolved imports.
 
 ## Source
 
-tao_2019_almost_all_orbits.pdf is the canonical source.
-
 The object read is the 58-page arXiv:1909.03562v7 PDF, whose first
-page is stamped **16 July 2026**. Its filename is preserved. The copy read was
+page is stamped **16 July 2026**. The copy read was
 `tao_2019_almost_all_orbits.pdf` (1,774,306 bytes). The arXiv record names
 arXiv's non-exclusive distribution license (arXiv:1909.03562), every other right
 reserved. The version-specific primary reference is
@@ -120,7 +118,7 @@ self-contained reconstruction of the paper's mechanism behind a source fence]]
 against a statement whose residue clause consumed refuted-as-stated L249, and
 with its supply repointed onto L571 the row may not be newly cited until a fresh
 whole-row verification is graded; cited from memory, the line-by-line audit that
-would retire the fence deliberately not claimed; this holding is what that audit
+would retire the fence deliberately not claimed; this paper is what that audit
 would read -- with
 [[../wiki/research/wall/wallb/d4_d5/tao_mechanism_l302/doors/sigma_variant_refinement/_index|the open sigma_variant_refinement door]] on the exceptional-set structure.
 Prospective beyond that:

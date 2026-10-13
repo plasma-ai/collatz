@@ -27,7 +27,7 @@ Sources in this subject are cataloged individually:
 - [[levin_2019_gcd_vojta_blowups/_index|levin_2019_gcd_vojta_blowups]]
 - [[gyory_yu_2006_s_unit_decomposable_form_bounds/_index|Győry–Yu (2006): completely explicit effective height bounds for the solutions of S-unit equations and decomposable form equations, named as background by two leads]] (claims checked for the main statements, proofs unread; publisher PDF held).
 - [[shorey_1980_greatest_prime_factor/_index|Shorey (1980): an effective lower bound on the greatest prime factor of ax^m + by^n for fixed a, b, n, cited by L372's citation audit and L526's mixed-exponent wall]] (claims checked: Theorem and Corollary read on the page images, proof not read; journal scan held, no text layer).
-- [[de_weger_1987_exponential_diophantine_lattice_reduction/_index|de Weger (1987): algorithms finding all solutions of 0 < x − y < y^δ and of x + y = z in integers composed of fixed primes, by Gelfond–Baker bounds reduced with the L³ lattice basis reduction algorithm; the paper in which the held 1989 tract says its Chapter 5 results were published]] (claims checked, no proof read; publisher's PDF held).
+- [[de_weger_1987_exponential_diophantine_lattice_reduction/_index|de Weger (1987): algorithms finding all solutions of 0 < x − y < y^δ and of x + y = z in integers composed of fixed primes, by Gelfond–Baker bounds reduced with the L³ lattice basis reduction algorithm; the paper in which the carded 1989 tract says its Chapter 5 results were published]] (claims checked, no proof read; publisher's PDF read).
 
 ## Effective short equations and prime-power sums
 

@@ -185,7 +185,7 @@ condition. Those mathematical obligations remain on the consumer page.
 
 Read status: **claims checked** for the fixed-pair statements and definitions
 above, with the printed projection-notation issue disclosed. The canonical
-holding and full coverage table are on the
+edition and full coverage table are on the
 [[rudolph_1990_x2_x3_invariant_measures/_index|source card]].
 Theorem 4.9 and its hypotheses were read against the image of **405 / PDF 11**;
 the circle wording against **395 / PDF 1**; the required definitions against

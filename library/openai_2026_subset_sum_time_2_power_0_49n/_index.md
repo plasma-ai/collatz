@@ -30,8 +30,7 @@ October 4, 2026. Released under the Apache License 2.0 at
 `preprints/Subset-Sum-in-Time-2-power-0-49n-October-4-2026`; the held PDF,
 `subset-sum.pdf` in the release, is retained as
 [openai_2026_subset_sum_time_2_power_0_49n.pdf](openai_2026_subset_sum_time_2_power_0_49n.pdf),
-and the release's TeX bundle sits beside it as the
-`.tex/openai_2026_subset_sum_time_2_power_0_49n/` sidecar. The term was read in
+and the release's TeX bundle is not held. The term was read in
 the release's root LICENSE file (Apache License 2.0) on 2026-10-06; the PDF
 prints no license notice; the PDF and the TeX bundle were copied from the
 release at that revision.
@@ -61,7 +60,7 @@ recorded here were read in the PDF's text layer, Theorem 1.1 was confirmed on
 the page image of page 2, and a converter rendering of the page images was
 checked against them (Theorem 1.1, the word-RAM model,
 Proposition 2.4 and the success bound); the reading copy beside the PDF is
-seeded from the TeX source (its record notes two preamble includes the renderer
+seeded from the TeX source (its record noted two preamble includes the renderer
 could not load) and is not checked here, the PDF being canonical.
 
 Problem and model (Sections 1 and 1.1, pages 1-2). An instance is n >= 2

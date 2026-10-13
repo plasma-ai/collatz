@@ -26,8 +26,6 @@ attribution boundary for L171.
 
 ## Source
 
-chamberland_1996_continuous_extension_real_line.pdf is the canonical source.
-
 The inherited catalog records 18 PDF pages, which the file read has; that
 page count was not independently checked by the scoped review below. The
 copy's URL and retrieval date were not recorded. The copy read was

@@ -194,7 +194,7 @@ Simons--de Weger ceiling constants and their range]], and
 consumer-checked repair of Hercher's Theorem 21]]. The
 [[../library/hercher_2023_no_mcycles_91/_index|cycles shelf holds Hercher's paper
 behind the repaired Q7 provenance]], while the
-linear-forms shelf holds [[../library/simons_de_weger_2010_mcycles_bounds/_index|Simons--de Weger’s Lemma-12 source]] and [[../library/rhin_1987_pade_effective_measures/_index|the Rhin source chain (card: claims checked; proof not verified)]]
+linear-forms shelf lists [[../library/simons_de_weger_2010_mcycles_bounds/_index|Simons--de Weger’s Lemma-12 source]] and [[../library/rhin_1987_pade_effective_measures/_index|the Rhin source chain (card: claims checked; proof not verified)]]
 consumed by the ceiling and F' calculations.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames the

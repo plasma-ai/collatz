@@ -4,7 +4,7 @@ title: Krasikov and Lagarias, at least x^0.84 starts reach each target
 desc: |
   Krasikov–Lagarias's Theorem 6.1 (Acta Arith. 2003; arXiv 2002) that every
   positive target not divisible by 3 has at least x^0.84 shortcut-map
-  predecessors up to x for all large x. Refereed; partial; preprint held.
+  predecessors up to x for all large x. Refereed; partial; preprint read.
 authors:
 - Ilia Krasikov
 - Jeffrey C. Lagarias
@@ -28,7 +28,7 @@ updated: 2026-10-07T19:46:57Z
 **Claim.** For the shortcut map T(n) = n/2 for even n and (3n + 1)/2 for odd
 n on the positive integers, and a positive integer target a, let pi_a(x)
 count the positive integers n ≤ x whose T-orbit reaches a at some iterate
-j ≥ 0. Krasikov and Lagarias prove (Theorem 6.1, p. 16 of the held preprint)
+j ≥ 0. Krasikov and Lagarias prove (Theorem 6.1, p. 16 of the preprint read)
 that for every positive integer a not divisible by 3 there is a threshold
 x_0(a) such that pi_a(x) ≥ x^{0.84} for every x ≥ x_0(a). The target carries
 no parity or non-cycle restriction; the threshold depends on a and is not
@@ -62,17 +62,17 @@ positive-density claim page, which does not extend to other targets]].
 
 **Dating.** The page is dated by the first posting, arXiv:math/0205002v1,
 submitted 2002-04-30 (the arXiv API record, and the date
-on the held title page); the refereed publication is Acta Arith. 109
+on the preprint's title page); the refereed publication is Acta Arith. 109
 (2003), no. 3, 237–258, whose Crossref record gives only
 the year 2003.
 
-**Acceptance.** Refereed: Acta Arith. 109 (2003), no. 3, 237–258. The held
-copy is the 2002 preprint; the card records that the journal edition has not
+**Acceptance.** Refereed: Acta Arith. 109 (2003), no. 3, 237–258. The copy
+read is the 2002 preprint; the card records that the journal edition has not
 been compared with it, so the published pagination and any corrections are
 not recorded here.
 
 **Read depth.** The card records claims checked, on the page images of the
-held preprint, for Theorem 6.1's statement and the map convention (file
+preprint read, for Theorem 6.1's statement and the map convention (file
 pp. 16 and 1) and for Table 2's k = 11 data (pp. 16–17); Theorem 2.2's
 statement and the program text (pp. 3–5) are read clause by clause but
 carry the preprint's conflicting indices, which the result page records

@@ -25,8 +25,6 @@ proof is not verified by the corpus's finite evidence.
 
 ## Source
 
-bugeaud_laurent_1996_padic_distance_powers.pdf is the canonical source.
-
 The copy's URL and retrieval date were not recorded. The copy read was
 `bugeaud_laurent_1996_padic_distance_powers.pdf`
 (255,948 bytes). The file is the authors' rendering with only a journal running
@@ -77,7 +75,7 @@ max{h(alpha_i), log p / D}, b' = b_1/(D log A_2) + b_2/(D log A_1), g the least
 exponent making both alpha_i^g principal units, multiplicative independence —
 specialized source-literally at (p, alpha_1, alpha_2, b_1, b_2) = (2, 3, 1/m,
 d, 1) to the display (C.2), the dependent face m = 3^r closed exactly by LTE
-(C.3); the copy read is the source L591 read. Consumed as published, proof not
+(C.3); the copy is the source L591 read. Consumed as published, proof not
 verified (L591: Theorem (C.1) is "not 'verified' by the finite evidence"; the
 evidence checks the transcription, specialization algebra, and negative controls
 only). Further consumers ride L591's interface: L580's two_completion_bank_pinch

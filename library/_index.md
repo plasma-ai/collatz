@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-13T07:26:35Z
 ---
 
 # library
@@ -230,7 +230,7 @@ q_K <= N < q_{K+1} (page 4) and the Legendre step q_k | n whenever
 [[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/]]: Bourgain-Glibichuk-Konyagin (2006; J. London Math. Soc. (2) 73, 380-398):
 a sum-product theorem in F_p and the derived exponential-sum bounds over
 multiplicative subgroups of order at least p^delta. No file held (not open
-access); an expository account of the proof is held as Kowalski (2024).
+access); an expository account of the proof is carded as Kowalski (2024).
 
 [[bourgain_konyagin_shparlinski_2012_cosets_small_subgroups/_index|bourgain_konyagin_shparlinski_2012_cosets_small_subgroups/]]: Bourgain-Konyagin-Shparlinski (2012): distribution of small-height elements
 in cosets of small multiplicative subgroups mod p.
@@ -584,7 +584,7 @@ characterization.
 [[group_theory|group_theory]]: Group theory inputs beyond the Collatz specifics: the Kourovka Notebook's
 open problems, amenability and non-amenability results for Thompson-type
 and finitely presented groups, and the recognition of polycyclic groups up
-to quasi-isometry, held for the routes that read residue-class-wise affine
+to quasi-isometry, carded for the routes that read residue-class-wise affine
 maps and their groups.
 
 [[gyory_yu_2006_s_unit_decomposable_form_bounds/_index|gyory_yu_2006_s_unit_decomposable_form_bounds/]]: Győry–Yu (2006), Acta Arith. 123: completely explicit effective height
@@ -656,7 +656,7 @@ elementary convergent theory five corpus proofs cite -- Theorem 2 (the
 determinant identity), Theorems 8, 9, 12 and 13 (position, error bounds
 and growth of the convergents), Theorem 17 (convergents are best
 approximations of the second kind) and Theorem 19 (Legendre's
-criterion), read on the page images of the 1964 copy read; no proof
+criterion), read on the page images of the 1964 copy; no proof
 verified.
 
 [[knight_2026_high_cycles/_index|knight_2026_high_cycles/]]: Knight (HAL v1, 2023): the high-cycle statement, fixed-(k, x)
@@ -1209,7 +1209,7 @@ against the print. The return-time (three gap) theorem the corpus's
 cf_lock leads name - returns of {n theta + gamma} to an interval take
 at most three values, one the sum of the other two, fixed by the
 continued fraction of theta and the interval length - is recorded here
-as the held Alessandri-Berthe survey states it, with that carrier's
+as the Alessandri-Berthe survey states it, with that carrier's
 hypotheses.
 
 [[stephan_2026_steering_word_complexity/_index|stephan_2026_steering_word_complexity/]]: Stephan (arXiv:2607.11648v2, 2026, unrefereed): the steering word
@@ -1231,9 +1231,9 @@ Senge–Straus's bounded-digit-sum finiteness follows.
 of homogeneous cyclotomic values, with an effective parameter-dependent
 threshold.
 
-[[tao_2006_structure_randomness/_index|tao_2006_structure_randomness/]]: Tao: structure and randomness survey, held as the December 2005 preprint.
+[[tao_2006_structure_randomness/_index|tao_2006_structure_randomness/]]: Tao: structure and randomness survey, carded as the December 2005 preprint.
 
-[[tao_2012_higher_order_fourier/_index|tao_2012_higher_order_fourier/]]: Tao: higher-order Fourier analysis, with held draft pagination distinguished.
+[[tao_2012_higher_order_fourier/_index|tao_2012_higher_order_fourier/]]: Tao: higher-order Fourier analysis, with draft pagination distinguished.
 
 [[tao_2016_erdos_discrepancy/_index|tao_2016_erdos_discrepancy/]]: Unbounded homogeneous-progression discrepancy and its limited implications for Collatz orbit words.
 

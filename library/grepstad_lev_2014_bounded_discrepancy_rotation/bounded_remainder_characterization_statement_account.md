@@ -18,8 +18,8 @@ Sigrid Grepstad and Nir Lev, *Sets of bounded discrepancy for multi-dimensional
 irrational rotation*, primary
 PDF, arXiv:1404.0165v2
 [math.DS]. The first-page margin stamp is dated 22 October 2014; the internal
-date is 21 October 2014. The
-holding has 39 file pages. Corollary 3 is in §1.3, file page 3, printed page 3,
+date is 21 October 2014. The copy read
+has 39 file pages. Corollary 3 is in §1.3, file page 3, printed page 3,
 at the bottom of the page. All page locators below use this preprint. The
 inspected file pages 1–3, 6, 7 and 19 have the same printed numbers. No
 journal-edition pagination or later version is being substituted.

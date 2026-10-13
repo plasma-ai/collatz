@@ -22,7 +22,7 @@ updated: 2026-10-13T05:32:04Z
 
 ***
 
-## Source and holding
+## Source and access
 
 David Applegate and Jeffrey C. Lagarias, *Density bounds for the 3x+1 problem.
 II. Krasikov inequalities*, *Mathematics of Computation* **64**, no. 209

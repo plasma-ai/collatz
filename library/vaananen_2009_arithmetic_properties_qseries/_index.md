@@ -94,7 +94,7 @@ says that the condition −Λ < λ ≤ −1 corresponds to the condition
 "Q is nearly an integer" of the rational case and that removing it would
 be an important improvement. That remark is the survey's, not the AMV
 print's. The page 49 sentence and the page 52 remark were read on the
-page images of the copy read; no theorem is consumed through them.
+page images of the copy; no theorem is consumed through them.
 
 **Read status: unread.** No theorem of the survey is consumed, so none has
 been checked against the text. The two page 49 sentences, the page 52

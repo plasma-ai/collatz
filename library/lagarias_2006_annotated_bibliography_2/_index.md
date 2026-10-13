@@ -19,8 +19,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-lagarias_2006_annotated_bibliography_2.pdf is the canonical source.
-
 The first page's arXiv stamp reads `arXiv:math/0608208v6 [math.NT] 12 Feb 2012`,
 so the file is arXiv's PDF of v6 (`https://arxiv.org/pdf/math/0608208v6`); the
 copy's retrieval date was not recorded. The copy read was

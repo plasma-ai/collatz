@@ -1,7 +1,7 @@
 ---
 name: stewart_2013_divisors_lucas_lehmer/evidence
 desc: |
-  Retained source-comparison records and inputs for the Stewart holding.
+  Retained source-comparison records and inputs for the Stewart source.
 tags: []
 sources: []
 created: 2026-09-11T00:00:00Z

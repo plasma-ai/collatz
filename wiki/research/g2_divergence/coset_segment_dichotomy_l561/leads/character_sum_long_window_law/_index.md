@@ -34,8 +34,8 @@ of consecutive exponents, but its core chapters work at prime moduli, and
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier/_index|L568's
 prime-power conductor frontier]] records no statement in it at a fixed
 prime-power modulus.  The regime this lead needs — \(p\) fixed, the exponent
-\(\alpha\) growing — is Korobov's (1972), held on the shelf as recorded under
-"What it rests on".  This claim's modulus family sits in that regime:
+\(\alpha\) growing — is Korobov's (1972), carded on the shelf as recorded
+under "What it rests on".  This claim's modulus family sits in that regime:
 \(q=3^n\) with \(g=2\) a primitive root, so
 the exponential function \(2^k\) has the maximal order \(2\cdot3^{n-1}\), and
 L561's orbit rides it directly — in discrete-log-base-2 coordinates
@@ -78,7 +78,7 @@ the full order of \(2\), modulo every 3-power, and the mod-9 localization —
 on the corpus side; Korobov's prime-power bounds on the literature side.
 The tract is not on the shelf, but those bounds are:
 [[../library/number_theory_exponential_sums|the exponential-sums shelf]]
-holds
+records
 [[../library/shparlinski_2014_exponential_functions_prime_power/_index|Shparlinski
 (2014)]], which restates (page 225) Korobov's 1972 bounds, carded at
 [[../library/korobov_1972_sbornik/_index|Korobov (1972)]], at
@@ -103,7 +103,7 @@ it.  Nothing here proves or implies anything about Collatz divergence, and
 the literature carries no standing in this tree.
 
 **What would upgrade it.** Recompute Korobov's exponents at \(q=3^n\) —
-prime-power reduction at maximal order, starting from the held display (2)
+prime-power reduction at maximal order, starting from display (2)
 at \(p=3\), \(g=8\), \(a=2^{-1}\), which already gives a windowed count
 for this orbit past window length \(q^{1/2+\varepsilon}\) with constants not
 made explicit — and state the crossover window

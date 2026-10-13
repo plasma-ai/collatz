@@ -59,7 +59,7 @@ their named homes on the mirror package's published-rebase route —
 while clause (2) came back unpublished there too. Of the three
 completeness-neighbor checks once owed, two are done from
 primary text (both papers' full texts read at theorem level; the
-corpus library holds the A–L PDFs): **A–L MC64-I** contains
+A–L papers are carded in the corpus library): **A–L MC64-I** contains
 tree-leaf counting with Chernoff bounds (Theorems 1.1/1.2/2.1,
 Conjectures A/B/C) and no threshold-pruning or least-element
 monotonicity statement; **arXiv:1204.3904** (Monks–Monks–Monks–Monks)
@@ -108,14 +108,14 @@ the walk's class transfer — a structural cite; a quenched-vs-annealed
 counting bridge is the named upgrade that would make it an instrument).
 Beside these: Lagarias's Mahler Z-number gloss on Banerji supplies the
 published name for the one-prescribed-orbit wall this chapter keeps
-meeting (Mahler 1968, held on the corpus's diophantine shelf), and the
-Bernstein–Lagarias sentence that their results "are not related to the
-3x+1 Conjecture in any immediate way" is a quotable fence for
+meeting (Mahler 1968, carded on the corpus's diophantine shelf), and
+the Bernstein–Lagarias sentence that their results "are not related to
+the 3x+1 Conjecture in any immediate way" is a quotable fence for
 weighing conjugacy-flavored attacks.
 
 **What would sharpen it.** A proof-level read of the Banerji primary,
-held on its card and claims checked there (pages 473–483); the
-Wirsching DM148 check on the held copy (the
+carded on its card and claims checked there (pages 473–483); the
+Wirsching DM148 check (the
 one completeness-neighbor check still owed above); and source
 confirmation of the far-side attribution details carried at hedge
 (Crandall 1978's endpoint-1 display — cite no theorem number until read

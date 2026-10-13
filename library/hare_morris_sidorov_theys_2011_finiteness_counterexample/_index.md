@@ -36,7 +36,7 @@ Kevin G. Hare, Ian D. Morris, Nikita Sidorov, and Jacques Theys, *An explicit
 counterexample to the Lagarias-Wang finiteness conjecture*. The file read has
 27 pages. Its first page bears the strip
 `arXiv:1006.2117v2 [math.OC] 11 Nov 2010` and, separately, the printed date
-`October 30, 2018`. Both are visible features of this holding; the differing
+`October 30, 2018`. Both are visible features of the file read; the differing
 dates are not resolved by assuming another edition. The stable version reference
 is [arXiv:1006.2117v2](https://arxiv.org/abs/1006.2117v2).
 
@@ -44,7 +44,7 @@ The existing catalog records publication in *Advances in Mathematics* 226
 (2011), 4667–4701. That journal citation is retained as catalog information;
 the object read is not identified here as the journal pagination. In the
 inspected opening pages, file pages 1–5 are printed pages 1–5. All source
-locators below refer to this holding, not to journal pages.
+locators below refer to the file read, not to journal pages.
 
 ## Digest and reading status
 

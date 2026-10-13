@@ -28,8 +28,8 @@ the account's shortcut-map and halt-endpoint interpretations.
 ## Source and version
 
 Liesbeth De Mol, *Tag systems and Collatz-like functions*, Theoret.
-Comput. Sci. 390 (2008), 92-101. The bibliographic pointer recorded for this
-holding is the Ghent University academic bibliography, biblio.ugent.be
+Comput. Sci. 390 (2008), 92-101. The bibliographic pointer recorded for the
+copy read is the Ghent University academic bibliography, biblio.ugent.be
 record 436211.
 
 The PDF read is the canonical text for this account: a 17-page manuscript whose
@@ -42,8 +42,8 @@ agree with those file-page numbers; the title page is PDF page 1.
 The copy's URL and retrieval date were not recorded. The copy read was
 `de_mol_2008_tag_systems_collatz.pdf`
 (196,655 bytes). The manuscript prints no copyright or license statement, and
-no publisher page applies to it; the term is unstated. It is readable without a
-password and keeps its original filename. The published journal layout has not
+no publisher page applies to it; the term is unstated. It was readable without a
+password and kept its original filename. The published journal layout has not
 been inspected or collated with this manuscript; journal pagination and theorem
 wording are not substituted for the text read. No separate erratum or revised
 edition is part of this account.
@@ -67,7 +67,7 @@ definition in section 1.1 (PDF p. 2), the definitions of C and C-prime in the
 opening of section 2 (PDF pp. 5-6), and Theorem 2.1 with its alphabet, production
 rules, unary encoding, two parity displays, stated step counts and final
 reachability paragraph (section 2.1, PDF pp. 7-8, ending before section 2.2).
-These statements and conventions were read against the page images read, using
+These statements and conventions were read against the page images, using
 text extraction as an aid. This records the author's statement reading, not
 proof verification. A separate
 [[de_mol_2008_tag_systems_collatz/evidence/verify/source_fidelity/_index|focused source-fidelity examination]]

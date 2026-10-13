@@ -103,7 +103,7 @@ of neighboring material.
 Read status: **claims checked**, limited to Theorem 1.2 and definitions
 (1.1)–(1.2). Their domains, map branches, counted set, iteration range,
 target restriction, constant quantifier, exponent, and threshold were read
-clause by clause against the page images read. The source locations were
+clause by clause against the page images. The source locations were
 checked against those images as well. This is an author comparison, not
 independent acceptance or proof verification.
 

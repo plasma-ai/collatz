@@ -23,17 +23,15 @@ unresolved bridge to component-level annihilation.
 
 ## Source
 
-jenkinson_2019_ergodic_optimization.pdf is the canonical source.
-
 The PDF read visibly identifies Oliver Jenkinson, *Ergodic Optimization in
 Dynamical Systems*, arXiv:1712.02307v1 [math.DS], 6 December 2017. It has
 26 physical file pages. Printed and file-page numbers agree on the inspected
-pages 1–3, 8–11 and 21–25. The holding is the arXiv version; the journal
+pages 1–3, 8–11 and 21–25. The copy read is the arXiv version; the journal
 citation below is bibliographic context, not a second inspected edition. The
 copy read was `jenkinson_2019_ergodic_optimization.pdf`
 (412,896 bytes). The arXiv record names arXiv's non-exclusive distribution
-license (arXiv:1712.02307), every other right reserved. The local PDF opens
-without a password and the selected page images are readable. No alternate
+license (arXiv:1712.02307), every other right reserved. The copy read opened
+without a password and the selected page images were readable. No alternate
 edition or external reference text has been inspected.
 
 No file of this source is held: no license on record permits its redistribution,

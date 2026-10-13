@@ -8,7 +8,7 @@ desc: |-
   reversible machines and reversible 1-D cellular automata; Wang 1963 is the
   tag/lag-system frame the door names. Attribution baseline plus
   candidate census techniques past start length 14; extends the
-  shelf's held De Mol 2009 input to the tradition.
+  shelf's carded De Mol 2009 input to the tradition.
 tags: []
 sources: []
 research_state: candidate
@@ -55,7 +55,7 @@ door names pins to three citations:
   immortality stays undecidable even for reversible counter machines,
   reversible Turing machines, and reversible one-dimensional cellular
   automata; the modern edge of the tradition, and the technique
-  inventory a census extension would raid first. Carded and carded at
+  inventory a census extension would raid first. Carded at
   [[../library/kari_ollinger_2008_periodicity_immortality_reversible_computing/_index|the
   Kari-Ollinger card: the HAL preprint with its appendices, claims
   checked, proofs not verified; immortality undecidable for reversible
@@ -86,14 +86,16 @@ encodings]], which is what the tradition positions;
 door's own framing that nothing in the claim depends on the answer --
 what would change is attribution and whether a literature technique
 could strengthen the census]]; and
-[[../library/de_mol_2009_solvability_boundaries_tag_systems/_index|the computation shelf, which
-already holds De Mol's 2009 solvability-boundaries survey as a carded input to this same open door]] -- these three citations extend that carded stack from De Mol's own survey to the tradition the door names.
+[[../library/de_mol_2009_solvability_boundaries_tag_systems/_index|the computation shelf, on which De Mol's
+2009 solvability-boundaries survey is already carded as an input to
+this same open door]] -- these three citations extend that carded
+stack from De Mol's own survey to the tradition the door names.
 The papers themselves are tier-0 literature context, cited in full
 above and consumed by no proof; Hooper and Wang are held nowhere on
-the shelves, and Kari-Ollinger is carded and held.
+the shelves, and Kari-Ollinger is carded.
 
 **Acquisition rows.** Two cards of the lineage exist in the library,
-each with a row on the computation shelf. Kari-Ollinger 2008 is held
+each with a row on the computation shelf. Kari-Ollinger 2008 is carded
 as the HAL preprint with its appendices, claims checked and proofs not
 verified: the exact immortality theorems are Theorem 1 (a given
 reversible two-counter machine is immortal), Theorem 7 (a given
@@ -103,9 +105,9 @@ searches become recursive calls of the simulated counter machine from
 empty counters) and Theorem 11 (a given reversible one-dimensional
 cellular automaton is immortal, cited there to Kari and Lukkarila),
 while uniform mortality and uniform periodicity are decidable for
-counter machines (Theorems 2 and 4). Belk-Bleak 2017, the held modern
+counter machines (Theorems 2 and 4). Belk-Bleak 2017, the modern
 consumer of that paper's Turing-machine periodicity theorem (its
-Theorem 8), is carded with the arXiv v1 PDF; it is not one of the
+Theorem 8), is carded as the arXiv v1 preprint; it is not one of the
 three lineages but the place where the Kari-Ollinger line is consumed.
 The same body supplies
 [[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the

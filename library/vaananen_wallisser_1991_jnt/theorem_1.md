@@ -3,7 +3,7 @@ name: vaananen_wallisser_1991_jnt/theorem_1
 title: "Theorem 1: the D-point p-adic measure, as the records carry it"
 desc: |
   Theorem 1 as the corpus records it (read clause by clause on page 226
-  of the print read; both records agree; proof unread): for rational q with
+  of the print; both records agree; proof unread): for rational q with
   |q|_p < 1 and points gamma_1, ..., gamma_D in Q* with no ratio a power
   of q, a linear independence measure over Q for f(gamma_1), ...,
   f(gamma_D) under 1 + log|q|_p / log H(q) < (2D + 1 - sqrt(1 + 4D^2))/(2D);
@@ -57,7 +57,7 @@ D = 1.
 ## Proof and use
 
 **Read status: claims checked; proof not read.** Theorem 1 was read
-clause by clause on page 226 of the print read, on the source card; the
+clause by clause on page 226 of the print, on the source card; the
 proof (Sections 3–6, pages 227–235) is unread there. The review names
 the method: Padé approximants of the second kind of the system
 (f(γ_1 z), …, f(γ_D z)) determined by T. Stihl; the print takes them

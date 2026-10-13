@@ -1152,10 +1152,10 @@ its shelf folder is
 [[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/_index|leads/]].
 
 - [[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/sinai_structure_source/_index|sinai_structure_source]]:
-  Open lead: a printed source for L135's Part B run-start separation exists in
-  the ergodic line -- Sinai's Structure Theorem realizes each Syracuse valuation
-  word by a SINGLE arithmetic progression, printed as Theorems 5.1(iii) and 5.2
-  of the held Kontorovich-Lagarias restatement.
+  Open lead: a candidate printed source for L135's Part B run-start separation
+  in the ergodic line -- Sinai's Structure Theorem realizes each Syracuse
+  valuation word by a SINGLE arithmetic progression, printed as Theorems
+  5.1(iii) and 5.2 of the Kontorovich-Lagarias restatement.
 - [[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source/_index|terras_run_start_source]]:
   Open lead: the Terras coding statement is pinned to Theorem 1.2 and Corollary
   1.3.
@@ -1603,7 +1603,7 @@ its shelf folder is
   that identity a certified anchor.
 - [[research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index|tree_search_cycle_root]]:
   Open lead: both hypothetical routes of the dormant cycle_root_effective_branch
-  door exist in print in a held library PDF.
+  door exist in print in a carded library paper.
 
 ### b1/b_floor_theta4_l191
 
@@ -1628,12 +1628,12 @@ its shelf folder is
 [[research/g2_divergence/b1/bad_set_structure_l9/leads/_index|leads/]].
 
 - [[research/g2_divergence/b1/bad_set_structure_l9/leads/alien_tree_majorant/_index|alien_tree_majorant]]:
-  Open lead: the density-zero door's premise that nothing bounds alien
-  predecessor trees from above is contradicted at leaf-count grade by the held
-  Applegate-Lagarias 1995 tree-search paper: Theorem 2.1's majorant half bounds
-  every pruned backward tree from above, root-uniformly and effectively, and the
-  majorant-Chernoff bounds on heavy-weight leaves count exactly the small-value
-  descendants the door's within-window re-aim piece asks to bound.
+  Open lead: the density-zero door's former premise that nothing bounds alien
+  predecessor trees from above was contradicted at leaf-count grade by the
+  Applegate-Lagarias 1995 tree-search paper: the upper inequality in Theorem
+  2.1's proof bounds the level counts of every pruned backward tree from above,
+  root-uniformly and effectively, and the majorant-Chernoff bounds on
+  heavy-weight leaves count the small-value descendants the door's ...
 - [[research/g2_divergence/b1/bad_set_structure_l9/leads/choice_conservativity_grave/_index|choice_conservativity_grave]]:
   Closed (refuted): no reopening condition for the literal form;
   choice/forcing/diagonalization cannot construct a divergent integer ...
@@ -1673,7 +1673,7 @@ its shelf folder is
 [[research/g2_divergence/b2/tao_consumption_map_l434/leads/_index|leads/]].
 
 - [[research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin/_index|headline_decay_pin]]:
-  Open literature lead: canonical statements in held Tao arXiv v7 pin
+  Open literature lead: canonical statements in Tao arXiv v7 pin
   primitive-frequency decay and fine-scale mixing.
 - [[research/g2_divergence/b2/tao_consumption_map_l434/leads/wegner_offset_transfer/_index|wegner_offset_transfer]]:
   Open lead (literature): a printed constant-offset discharge of the [IMPORT-CS]
@@ -1885,9 +1885,9 @@ its shelf folder is
   multiplicative-order lower bound at the REDUCED conductors M_pi.
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier/_index|prime_power_conductor_frontier]]:
   Source-level frontier at prime-power conductors, corrected at inventory level:
-  the Shparlinski 2014 prime-power paper exists and is held on its card, claims checked;
-  the 1999 Konyagin-Shparlinski book carries no pointwise short-window prime-power
-  statement ...
+  the Shparlinski 2014 prime-power paper exists and is carded on its card,
+  claims checked; the 1999 Konyagin-Shparlinski book carries no pointwise
+  short-window prime-power statement ...
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/r_shadow_law/_index|r_shadow_law]]:
   Exact structure on the three-field transport coordinate of
   anchor_transport_inventory: the shadow residue obeys r = -u * D^{-1} (mod
@@ -2299,9 +2299,9 @@ its shelf folder is
 [[research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads/_index|leads/]].
 
 - [[research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads/neklyudov_index_twin_audit/_index|neklyudov_index_twin_audit]]:
-  Open lead: the published Fredholm-index bound on cycle count (Neklyudov,
-  in-library, built on a Berg-Meinardus operator) sits unaudited -- cycle
-  finiteness is open, so the claim is conditional, non-effective, or gapped.
+  Open lead: the published operator-index bound on cycle count (Neklyudov's
+  Theorem 4.4, carded: the index of Id - T on the Hardy space; T's adjoint is
+  the operator of a Berg-Meinardus functional equation, whose 1994 ...
 
 ## models_computation: machine models of the iteration
 

@@ -17,13 +17,13 @@ Kevin G. Hare, Ian D. Morris, Nikita Sidorov, and Jacques Theys, *An explicit
 counterexample to the Lagarias-Wang finiteness conjecture*, **Theorem 1.1**,
 equation **(1.1)**, file page 2, printed page 2 of the
 PDF.
-The [source card](_index.md) records the holding and its prospective corpus
+The [source card](_index.md) records the copy read and its prospective corpus
 connections. This is an author-recorded, claims-checked statement account;
 the source proofs have not been verified.
 
 The first page visibly bears `arXiv:1006.2117v2 [math.OC] 11 Nov 2010` and,
 separately, `Date: October 30, 2018`. Both markers identify the inspected
-holding; their differing dates are unresolved. The holding has 27 file pages.
+copy; their differing dates are unresolved. The copy read has 27 file pages.
 The locators used here have matching file and printed numbers on pages 1–5;
 they are not the journal pagination recorded in the catalog. No alternate
 edition or erratum has been compared.

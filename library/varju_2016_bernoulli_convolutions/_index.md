@@ -19,8 +19,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-varju_2016_bernoulli_convolutions.pdf is the canonical source.
-
 The first page's arXiv stamp reads `arXiv:1608.04210v1 [math.CA] 15 Aug 2016`,
 so the file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1608.04210v1`); the
 copy's retrieval date was not recorded. The copy read was

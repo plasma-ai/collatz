@@ -19,8 +19,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-bernstein_lagarias_1996_conjugacy_map.pdf is the canonical source.
-
 The copy's URL and retrieval date were not recorded. The copy read was
 `bernstein_lagarias_1996_conjugacy_map.pdf`
 (329,231 bytes). The file is the authors' preprint dated 15 February 1996, not
@@ -64,7 +62,7 @@ isometry, Corollary A.3 (page 13): a solenoidal bijection, a solenoidal
 homeomorphism and a 2-adic isometry of Z_2 are the same maps, which with (1.5)
 gives the reading that parity agreement equals 2-adic proximity (the uniqueness
 of Phi is proved on page 2 from (1.3) with (1.4), not in Appendix A), read
-against the retypeset PDF read on L527's phi_conjugacy_dictionary lead -- which
+against the retypeset PDF on L527's phi_conjugacy_dictionary lead -- which
 also records the paper's k == +-1 (mod 6) no-divergence equivalence and its "not
 related to the 3x+1 Conjecture" disclaimer, both on page 3 -- and at (1.6)/Cor.
 A.3 by L563's published_rebase_imports route, author-recorded; consumed by L601

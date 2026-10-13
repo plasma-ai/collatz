@@ -42,7 +42,7 @@ introduction records as solvable, citing Belk–Matucci.
 ## Proof and role
 
 **Read status: claims checked; proof not verified.** The statement was read
-on page 1 of the arXiv v1 read and its proof on pages 6–8 (Section 4) with
+on page 1 of the arXiv v1 and its proof on pages 6–8 (Section 4) with
 the source theorem on page 4. The proof reduces to n = 2 through the
 embeddings mV ≤ nV. For a complete reversible machine it encodes
 configurations into C² by a bijection Φ that carries the state and the left

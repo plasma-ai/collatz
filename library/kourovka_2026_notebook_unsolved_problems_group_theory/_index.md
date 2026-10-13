@@ -41,7 +41,7 @@ https://arxiv.org/pdf/1401.0300v47 with its arXiv record, TeX source
 (`21tkt.tex` with the class file `kt.cls`) and rendered HTML. The copy read was
 `kourovka_2026_notebook_unsolved_problems_group_theory.pdf` (1,476,249 bytes),
 317 pages whose printed page numbers equal the file pages. No canonical reading
-copy is held: the converter's TeX pass does not accept the notebook's class
+copy was made: the converter's TeX pass does not accept the notebook's class
 file, and the entries below were read on the page images and in the TeX source.
 The notebook's later arXiv version
 [arXiv:1401.0300v48](https://arxiv.org/abs/1401.0300v48), dated 6 October 2026,
@@ -119,7 +119,7 @@ the notebook's site (neither read).
 **Read status: claims checked** for entries 17.57, 17.58, 17.59, 17.60 and
 17.61 (page 118), 18.47 and 18.48 with its solved mark (page 131), 21.73
 (page 187) and 21.74 and 21.75 with its solved mark (page 188), each read
-clause by clause on the page images of the copy read and in the TeX source
+clause by clause on the page images of the copy and in the TeX source
 (`21tkt.tex`, lines 9911–9951, 10900–10922 and 14462–14494). The title page,
 editors' page, contents and preface (pages 1–4) were read for the
 bibliographic data. Nothing else of the 317 pages was read; the archive of

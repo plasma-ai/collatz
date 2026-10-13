@@ -25,8 +25,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-wang_2006_padic_transcendence_mahler_values.pdf is the canonical source.
-
 The copy's URL and retrieval date were not recorded. The copy read was
 `wang_2006_padic_transcendence_mahler_values.pdf`
 (189,744 bytes). No notice is printed; the publisher's article page records the

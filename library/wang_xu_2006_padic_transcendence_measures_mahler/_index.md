@@ -25,8 +25,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-wang_xu_2006_padic_transcendence_measures_mahler.pdf is the canonical source.
-
 The copy's URL and retrieval date were not recorded. The copy read was
 `wang_xu_2006_padic_transcendence_measures_mahler.pdf`
 (431,083 bytes). The publisher's edition prints no notice, no Crossref record

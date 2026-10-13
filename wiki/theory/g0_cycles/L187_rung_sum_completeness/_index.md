@@ -74,7 +74,7 @@ original "within one rung" sharpness note to exact attainment.
 ([[../library/ostrowski_1922_hamburg/_index|Ostrowski 1922 (card claims checked for the expansion scheme, display (1), page 78, and the digit bound, page 80; uniqueness and the carry rule read in Allouche-Shallit Theorem 3.9.1)]];
 Rockett-Szuesz, *Continued Fractions*;
 Allouche-Shallit
-ch. 3, the held citation base for exactly these expansion and carry rules):
+ch. 3, the citation base for exactly these expansion and carry rules):
 unique digit expansions b = sum_j c_j q_j with 0 <= c_0 <= a_1 - 1,
 0 <= c_j <= a_{j+1}, and c_j = a_{j+1} forcing c_{j-1} = 0, together with
 E(b) = b theta - sum_j c_j p_j = sum_j c_j (-1)^j beta_j and the recurrence

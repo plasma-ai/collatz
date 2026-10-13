@@ -4,9 +4,10 @@ desc: |
   L611 (the ESS/Evertse-Győry uniform-count import row): the
   coefficient-uniform bound for nondegenerate solutions of a linear
   equation in a finite-rank multiplicative group, with the exact
-  exp((6n)^(3n)(r+1)) constant, held library sources, a primary-source
-  transcription, and the bridge-count specialization constants.
-  Imported as published; no height or location bound. Map: none.
+  exp((6n)^(3n)(r+1)) constant, carded library sources, a
+  primary-source transcription, and the bridge-count specialization
+  constants. Imported as published; no height or location bound.
+  Map: none.
 tags: []
 sources:
   - "J.-H. Evertse, H. P. Schlickewei, W. M. Schmidt, Linear equations in variables which lie in a multiplicative group, Annals of Mathematics 155 (2002), 807-836, Theorem 1.1; carded on the library card evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group"
@@ -62,7 +63,7 @@ and planted wrong-sign/rank controls.
 
 ## Primary transcription and seam audit
 
-The PDF is
+The PDF read was
 `library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf`,
 the authors' preprint of the Annals paper, paginated 1–33 and carrying no
 journal pagination, carded with its provenance line on
@@ -131,7 +132,7 @@ and
 
 L591 is a discipline model only, not a mathematical dependency.  Its
 non-author audit adjudicated that row refuted as stated while preserving
-the held-source and specialization-checking clauses copied here; none of
+the source and specialization-checking clauses copied here; none of
 L591's mathematical assertions is consumed.
 
 The imported theorems themselves are not proved or numerically tested by
@@ -224,7 +225,7 @@ its run sheet are filed there. The tier rests on the grade of that report
 by a separately spawned fresh-context grader (Claude Fable 5.1;
 `grade.md`), distinct from the author and the reviewer: PASS, asserting
 tier 1 after re-deriving the transcription, the carrier seam and the
-`B_W` substitution against the held sources and rerunning every leg, in
+`B_W` substitution against the sources and rerunning every leg, in
 force under five refiling conditions that this filing meets; the
 reviewer's model is not disclosed.  The commission gave the reviewer the
 whole card at the pin, so its Current standing, Roadmap and How-to-verify
@@ -285,7 +286,7 @@ in this corpus.
 
 ## Roadmap
 
-- [x] Primary ESS transcription, carrier reconciliation, held sources,
+- [x] Primary ESS transcription, carrier reconciliation, carded sources,
   specialization constants, and runnable seam checks assembled.
 - [x] Statement repair per the batch verification verdict (by the owner):
   the carrier's eq (1.3) index-set seam disclosed in place of the false
@@ -305,7 +306,7 @@ in this corpus.
   verifier quotations are claims, a cache-reading gate is defective),
   which the grade checked itself and names as an observation, not a
   condition.
-- [x] The Evertse–Győry and Evertse 2004 sources are held on their
+- [x] The Evertse–Győry and Evertse 2004 sources are carded on their
   library cards beside the ESS primary.
 
 **Next:**

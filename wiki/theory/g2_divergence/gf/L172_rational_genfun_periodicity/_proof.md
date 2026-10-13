@@ -216,9 +216,8 @@ its F_n is not rational. **QED C2.**
 
 Bell-Lagarias, "3x+1 inverse orbit generating functions almost always have
 natural boundaries", Acta Arithmetica 170 (2015), no. 2, 101-120
-(arXiv:1408.6884; library copy:
-Bell-Lagarias
-2015), Section 7 "Concluding remarks", discussing the forward orbit
+(arXiv:1408.6884; carded in the
+library), Section 7 "Concluding remarks", discussing the forward orbit
 generating functions h_{k,n}(w) = sum_{m>=0} T_k^m(n) w^m (their (7.2), which
 Berg and Meinardus introduced for k = 1; T-norm; the open problem is posed for
 given T_k, k = +-1 mod 6):

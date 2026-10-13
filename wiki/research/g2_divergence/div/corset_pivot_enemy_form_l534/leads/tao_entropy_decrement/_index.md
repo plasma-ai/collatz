@@ -144,9 +144,9 @@ marked stale) — all a
 different paper and a different mechanism (Fourier-analytic transport of
 Syracuse phase laws, not an entropy ledger), and none of it cites the
 decrement. On the shelves, [[../library/tao_2019_almost_all_orbits/_index|the collatz
-analytic shelf holds the almost-all-orbits paper]] but no entropy-decrement
-card, and [[../library/number_theory|the number_theory shelf —
-exponential sums only — has no home for it either]].
+analytic shelf records the almost-all-orbits paper]] but no
+entropy-decrement card, and [[../library/number_theory|the number_theory
+shelf — exponential sums only — has no home for it either]].
 
 **Chains toward.** Any entry-sparsity output of shape
 `R_j = O(2^j / (j (log2 j)^{2+eps}))` pays

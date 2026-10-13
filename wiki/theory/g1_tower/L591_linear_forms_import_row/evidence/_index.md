@@ -26,7 +26,7 @@ theorems.  From this directory:
 python3 main.py
 ```
 
-The source PDFs are held on their library cards and are not read by the
+The sources are carded on their library cards and are not read by the
 driver.
 
 The output destination may be changed with `--output`; by default it is

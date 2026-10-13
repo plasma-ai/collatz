@@ -23,10 +23,6 @@ and its exact examined inputs.
 
 ***
 
-## Source
-
-corvaja_zannier_2005_height_sunit_points.pdf is the canonical source.
-
 ## Digest and reading status
 
 Pietro Corvaja and Umberto Zannier, *A lower bound for the height of a
@@ -56,8 +52,7 @@ ENS 38 (2005), is a different paper, carded at
 
 Read status: claims checked — Corollary 1 (Gamma a finitely generated subgroup
 of G_m^2(Q̄); for multiplicatively independent pairs (u, v) in Gamma, h((u -
-1)/(v - 1)) ~ h(1 : u : v) as max{h(u), h(v)} -> infinity) read against the copy
-read at L568's periodic_conductor_order_import lead, which records why the
+1)/(v - 1)) ~ h(1 : u : v) as max{h(u), h(v)} -> infinity) read against the copy at L568's periodic_conductor_order_import lead, which records why the
 height form is cited rather than the introduction's integer gcd statement (the
 claimed absence of Theorem 1's exceptional subtorus translates for
 multiplicatively independent pairs is unverified consumer reasoning, not an

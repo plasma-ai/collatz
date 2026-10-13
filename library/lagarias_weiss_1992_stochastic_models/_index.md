@@ -27,7 +27,7 @@ function of Lemma 2.2 (pp. 235–236) and the unnumbered two-segment passage (p.
 bounds (1.4)–(1.6) with δ ≤ log 2 and σ∞(n) ≥ log n/log 2, the O(log n)
 heuristic sentence, the identity (1.7), Conjectures 1–3 and the disclaimer
 quoted below (pp. 229–232). Everything was read on page images rendered from the
-scan read, which has no text layer; file page = printed page − 228. No proof was
+scan, which has no text layer; file page = printed page − 228. No proof was
 verified: the proofs of Theorems 2.1 and 2.2 (pp. 234–237) were paged through
 only to locate their Chernoff and Borel–Cantelli steps, the print gives Theorem
 2.3 a sketch and omits Theorem 2.4's proof. Theorems 3.2–3.4, Corollary 3.1,
@@ -75,7 +75,7 @@ explicit redistribution grant was verified. The copy read was
 `lagarias_weiss_1992_stochastic_models.pdf`
 (2,518,409 bytes). The publisher's edition prints no notice, the Crossref record
 carries no license field, and the publisher's page could not be read on
-2026-10-02 (DOI 10.1214/aoap/1177005779); the term is unstated. The scan read is
+2026-10-02 (DOI 10.1214/aoap/1177005779); the term is unstated. The scan is
 the copy read for this card, on page images rendered from it. An
 [author-uploaded full-text
 location](https://www.researchgate.net/profile/Jeffrey-Lagarias/publication/265672392_The_3x_1_Problem_Two_Stochastic_Models/links/554a229a0cf29752ee7b4b9a/The-3x-1-Problem-Two-Stochastic-Models.pdf)

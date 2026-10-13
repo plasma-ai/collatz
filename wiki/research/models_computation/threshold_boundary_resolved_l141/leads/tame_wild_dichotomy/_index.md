@@ -107,7 +107,7 @@ language above is read off the live pages.
 corpus material and verify the exact statements of Kohl 2007's
 wildness theorem (Theorem 2.9, page 326) and its table of examples
 (Table 1, page 327; six classifications stated without proof) against
-the held copy -- done on the card at claims-checked grade; then test
+the copy read -- done on the card at claims-checked grade; then test
 whether tameness criteria decide any of L140's undecided boundary
 shapes -- uncapped v_2 keys, unbounded secondaries. The cheap kill
 is a mismatch of object classes: an rcwa mapping is a self-map of Z

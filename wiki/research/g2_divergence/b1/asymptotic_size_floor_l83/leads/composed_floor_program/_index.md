@@ -25,7 +25,7 @@ updated: 2026-10-07T22:29:16Z
 
 **Status: open.** Author-recorded navigation composing four leads
 that each stand on their own card; the load-bearing quotes are read
-off the live corpus pages and the held sources, the literature
+off the live corpus pages and the source PDFs, the literature
 values are tier-0 context, and nothing here asserts standing.
 
 **Where it points.** Four links raise the certified bad-set floor
@@ -64,7 +64,7 @@ the exponent and the scope:
   fence-bypass lead on L191]]: the Applegate-Lagarias tree-search
   format carries no advanced-term truncation toll, so an in-tree
   exact re-derivation of a depth 28-30 minorant rung (Table 3.1 of
-  the held part I, printed p. 423, prints gamma*_28 = 0.643504
+  part I, printed p. 423, prints gamma*_28 = 0.643504
   through gamma*_30 = 0.654717; gamma*_27 = 0.636608 falls short)
   beats the best certified counting rung --
   [[theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149's 41/64 =
@@ -90,7 +90,7 @@ the exponent and the scope:
   condition; pi_a counts signed integers n with |n| <= x, and c_a
   is asserted positive with no value or effectivity qualifier)
   plus the p. 417 off-cycle re-anchoring step in the proof of
-  Theorem 2.1's lower bound (2.15) -- both in the held part I --
+  Theorem 2.1's lower bound (2.15) -- both in part I --
   would remove the B_div-only conditionality of this claim's
   effective leg at the 0.65 exponent grade, once the
   signed-to-positive counting bridge and an effective constant are
@@ -99,7 +99,7 @@ the exponent and the scope:
   [[theory/g0_cycles/L77_cycle_valuation_balance/_index|L77's p = 3
   corollary (no element of any T-cycle is divisible by 3)]], and
   the pinch then covers B = B_div ∪ B_cyc. This instantiates from
-  held literature two routes of the
+  carded literature two routes of the
   [[research/g2_divergence/b1/asymptotic_size_floor_l83/doors/cycle_root_effective_branch/_index|cycle_root_effective_branch
   door]], which also argues the off-cycle re-anchoring directly at
   K-L grade (anchor 4^j m'', author-recorded and unfiled).
@@ -142,17 +142,17 @@ certificate-vs-certificate.
 
 **What it rests on.** The four candidate leads as filed, each
 carrying its own endpoint quotes and honesty notes, and the two
-held sources, tier-0 context throughout: I. Krasikov and J. C.
+carded sources, tier-0 context throughout: I. Krasikov and J. C.
 Lagarias, "Bounds for the 3x+1 problem using difference
-inequalities", Acta Arith. 109 (2003) 237-258, held as the
+inequalities", Acta Arith. 109 (2003) 237-258, read as the
 arXiv:math/0205002v1 preprint of 2002 --
 the
-held source on the analytic shelf -- and David Applegate and
+source carded on the analytic shelf -- and David Applegate and
 Jeffrey C. Lagarias, "Density bounds for the 3x+1 problem. I.
 Tree-search method", Mathematics of Computation 64(209) (1995)
 411-426 --
 the
-held source on the analytic shelf.
+source carded on the analytic shelf.
 
 **Chains toward.** G2' via the b1 bad-set size-floor ladder feeding
 the density-clash program under L528. Possibility, not standing: no
@@ -169,8 +169,9 @@ consumers wait on it); then port A-L I's minorant vector and Lemma
 3.1 optimization at one depth with certified exponent above 41/64
 into exact rationals and fire L191's pre-authorized Step 4'; then
 file the B_cyc extension and the L9 door's citation of the
-majorant half, citing the held PDF. Any one executed link is that link's own promotion to
-route; the composition sharpens as each lands.
+majorant half, citing the carded paper. Any one executed link is
+that link's own promotion to route; the composition sharpens as
+each lands.
 
 **Fences.** Navigation and possibility only: nothing consumed, no
 statement touched, no probe run; the composition asserts that the

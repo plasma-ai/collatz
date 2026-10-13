@@ -2,7 +2,7 @@
 name: research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import
 desc: |
   Open door [IMPORT-CS]: the source quantifiers are pinned at Tao's
-  Proposition 1.17 in the held arXiv v7. Explicit class-object matching
+  Proposition 1.17 in arXiv v7. Explicit class-object matching
   and adoption through the retained beta-scaling argument remain open;
   source statement reading does not verify the class import.
 tags: []

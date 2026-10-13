@@ -49,7 +49,7 @@ Then
 ## Proof and read status
 
 **Read status: claims checked; proof not verified.** The statement was
-read on page 4 of the copy read, with its setting on pages 2–4. The
+read on page 4 of the copy, with its setting on pages 2–4. The
 published proof of Theorem 3 is in the
 primary author copy.
 [[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591, section

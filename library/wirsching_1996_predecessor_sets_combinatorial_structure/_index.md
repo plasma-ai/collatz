@@ -52,7 +52,7 @@ and (3n + 1)/2 for odd n, on the integers; the predecessor set P(a) is
 the set of integers n with T^k(n) = a for some k ≥ 0 (page 265), and the
 representation is stated for noncyclic a, meaning T^n(a) ≠ a for every n
 ≥ 1 (page 268). Every statement below was read on the page images of the
-file read, since the text layer garbles the script letters and the
+file, since the text layer garbles the script letters and the
 displays; printed page p is PDF page p − 264.
 
 **Section 1, admissible sequences (pages 266–272).** F is the set of
@@ -244,7 +244,7 @@ Lemma 2.1, Lemma 2.2, Corollary 2.3 and Theorem 2.4 (pages 272–276);
 displays (2.15)–(2.18), (3.1)–(3.5), the count (3.7) in Corollary 3.2's
 proof, (3.8) and (3.10)–(3.18); Lemma 3.1, Corollary 3.2, Lemma 3.3,
 Corollary 3.4, Theorem 3.5, Conjecture 3.6 and Lemma 3.7 (pages
-279–283), all read clause by clause on the page images of the file read
+279–283), all read clause by clause on the page images of the file
 and compared with the consumers' transcriptions as recorded above.
 Unread at that grade: every proof, including the appendix's sketch of
 Theorem 3.5 (page 285), located and not verified; no proof grade is

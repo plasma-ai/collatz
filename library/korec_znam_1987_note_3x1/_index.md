@@ -88,8 +88,7 @@ note gives none of these three a proof, so this card records them as
 announcements.
 
 The two carded secondary sources report the Theorem in forms that each
-differ from the print in one clause (read in the text layers of the copies
-read): the [[lagarias_2003_annotated_bibliography_1/_index|Lagarias
+differ from the print in one clause (read in the text layers of the copies): the [[lagarias_2003_annotated_bibliography_1/_index|Lagarias
 annotated bibliography]] (entry 104, page 41) puts the primitive-root
 condition on 2 modulo p, not p², with (a, p) = 1 and density p^{-n}; the
 [[chamberland_2003_update_survey/_index|Chamberland (2003)
@@ -124,7 +123,7 @@ Monks (2006), Theorem 1.1, and lists the note among the sources of its
 comparison. The frontier map transcribes nothing.
 
 **Read status: claims checked.** The whole note (pages 771–772) was read
-on the page images of the file read; the definitions of f, of X < Y and
+on the page images of the file; the definitions of f, of X < Y and
 of a (mod m) (page 771) and the Theorem with its density sentence and
 its list of primes (page 772) were read clause by clause. The proof
 (page 772) was read and is not verified here; the Remark's three

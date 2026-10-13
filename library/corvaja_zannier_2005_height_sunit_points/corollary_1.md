@@ -23,7 +23,7 @@ proof, or provide an independent source-fidelity verdict.
 Pietro Corvaja and Umberto Zannier, *A lower bound for the height of a rational
 function at S-unit points*, **arXiv:math/0311030v2, 22 April 2004**, in the
 PDF. The title, authors and
-version stamp appear on file page 1, printed page 1. The holding has 18 file
+version stamp appear on file page 1, printed page 1. The copy read has 18 file
 pages. The [source card](_index.md) retains the publication citation
 *Monatsh. Math.* 144 (2005), 203–224; this account does not compare the journal
 edition or another version.

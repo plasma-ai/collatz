@@ -35,7 +35,7 @@ particular orbit calculation really produces its kind of arithmetic sum.
 The edition matters. Montgomery's second-edition preface explains that §§23-29
 were rewritten, including the route to Bombieri's theorem. Consequently, a
 section or theorem citation copied from the first or third edition should not
-be treated as a locator for this held text. A future extraction needs the exact
+be treated as a locator for this edition. A future extraction needs the exact
 second-edition statement, not merely a familiar theorem name.
 
 For Collatz research, the main benefit is diagnostic: express a residue

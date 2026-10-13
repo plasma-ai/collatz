@@ -39,7 +39,7 @@ cycle: [[problems/collatz/no_nontrivial_cycles/claims/2005_07_01_simons|Simons
 2005 excludes every nontrivial 2-cycle]],
 [[problems/collatz/no_nontrivial_cycles/claims/2005_01_01_simons_de_weger|no
 nontrivial m-cycle with m ≤ 67 exists by Simons and de Weger 2005 as the
-refereed edition is reported, m ≤ 75 in the held 2010 revision, which also
+refereed edition is reported, m ≤ 75 in the 2010 revision read, which also
 bounds K, L and the least element beyond]] and
 [[problems/collatz/no_nontrivial_cycles/claims/2022_01_02_hercher|Hercher
 2023 excludes every m-cycle with m ≤ 91, the highest rung the corpus
@@ -71,11 +71,12 @@ read the problem inside Kohl's group G_T. The conjecture itself is
 
 ## Sources
 
-[[../library/simons_2005_no_two_cycles/_index|Simons 2005]],
+[[../library/simons_2005_no_two_cycles/_index|Simons 2005]] and
 [[../library/simons_de_weger_2010_mcycles_bounds/_index|Simons–de Weger
-2010]], [[../library/hercher_2023_no_mcycles_91/_index|Hercher 2023]] and
+2010]] are carded;
+[[../library/hercher_2023_no_mcycles_91/_index|Hercher 2023]] and
 [[../library/lagarias_1990_rational_cycles/_index|Lagarias 1990]] are held;
 [[../library/collatz_cycles|the cycles shelf]] lists the rest of the cycle
-literature the corpus holds, and
+literature carded in the corpus, and
 [[../library/eliahou_verger_gaugry_2025_cras/_index|Eliahou–Verger-Gaugry
 2025]] reformulates the problem in base 3/2.

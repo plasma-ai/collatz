@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-13T07:26:33Z
 ---
 
 # research/g0_cycles/difference_lattice_autocorrelation_l135
@@ -31,7 +31,7 @@ held article prints the coding as Theorem 1.2 and Corollary 1.3,
 but its searched pages locate no printed run-start specialization)
 and the Sinai structure source (the ergodic line prints the
 single-AP realizer as Sinai's Structure Theorem, restated as
-Theorems 5.1(iii) and 5.2 of the held Kontorovich-Lagarias paper).
+Theorems 5.1(iii) and 5.2 of the Kontorovich-Lagarias paper).
 Either lead's endpoint closes the rider: a printed specialization
 demotes Part B to a citation, and the Terras lead's fallback is a
 filed in-corpus specialization.

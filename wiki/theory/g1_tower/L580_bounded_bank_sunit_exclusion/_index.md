@@ -170,7 +170,10 @@ repository. On 2026-10-07 the statement's IMPORTED THEOREM parenthetical was
 corrected from "no frozen copy carried" to "held on the library card
 evertse_1984_sums_of_s_units", the card that records the Numdam copy of the
 paper with Theorem 1 and Corollary 1 carded (page 227), with the sources line
-changed to match. On 2026-10-07 the statement's clause (c) was corrected from
+changed to match; on 2026-10-13 both came to read "carded on" in place of
+"held on", when the library stopped holding the paper's file, since no license
+on record permits its redistribution. On 2026-10-07 the statement's clause (c)
+was corrected from
 "X_f < 82.2·O·E" to "X_f < 57·O·E/ln 2", the bound L376's _proof.md derives
 below its fence (THEOREM NO-U1-RETURN-PW at (mu, kappa) = (2, 57): X_f + 1 <
 57·O·E/ln 2, the E-form of its coverage clause); 57/ln 2 is about 82.23, so 82.2

@@ -84,14 +84,16 @@ above. The literature side is tier-0 context, full citations: I.
 Krasikov and J. C. Lagarias, "Bounds for the 3x+1 problem using
 difference inequalities", Acta Arith. 109 (2003) 237-258
 (the
-held arXiv:math/0205002v1 preprint on the analytic shelf); R. Terras, "A stopping time
+carded arXiv:math/0205002v1 preprint on the analytic shelf); R.
+Terras, "A stopping time
 problem on the positive integers", Acta Arith. 30 (1976) 241-252
 ([[../library/terras_1976_stopping_time_problem/terras_1976_stopping_time_problem.pdf|the
 held source on the stochastic-models shelf]]); D. J. Bernstein and
 J. C. Lagarias, "The 3x+1 conjugacy map", Canad. J. Math. 48 (1996)
 1154-1169
 (the
-held 1996 author preprint on the analytic shelf); S. Eliahou, "The 3x+1 problem:
+carded 1996 author preprint on the analytic shelf); S. Eliahou,
+"The 3x+1 problem:
 new lower bounds on nontrivial cycle lengths", Discrete Math. 118
 (1993) 45-56 (no held copy; citation only). The pipeline's status
 lines -- what is queued, what is in formalization -- are the

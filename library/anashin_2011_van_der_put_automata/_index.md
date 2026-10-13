@@ -27,8 +27,6 @@ a finite rational p-adic set and have finite p-kernel.
 
 ## Source
 
-anashin_2011_van_der_put_automata.pdf is the canonical source.
-
 The manuscript read identifies itself on page 1 as arXiv:1112.5089v1
 [cs.FL], 21 December 2011. Its title and author agree with the citation below.
 The PDF has eleven

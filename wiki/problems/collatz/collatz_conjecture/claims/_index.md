@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T05:20:48Z
-updated: 2026-10-08T01:52:38Z
+updated: 2026-10-13T07:26:33Z
 ---
 
 # Claims on the Collatz conjecture
@@ -34,11 +34,11 @@ shortcut-map orbit reaches a number at least c_a x^0.81. Refereed; partial.
 
 [[problems/collatz/collatz_conjecture/claims/2002_04_30_krasikov_lagarias|2002_04_30_krasikov_lagarias]]: Krasikov–Lagarias's Theorem 6.1 (Acta Arith. 2003; arXiv 2002) that every
 positive target not divisible by 3 has at least x^0.84 shortcut-map
-predecessors up to x for all large x. Refereed; partial; preprint held.
+predecessors up to x for all large x. Refereed; partial; preprint read.
 
 [[problems/collatz/collatz_conjecture/claims/2019_09_08_tao|2019_09_08_tao]]: Tao's Theorem 1.3 (Forum Math. Pi 2022; arXiv 2019) that for every function
 f tending to infinity the orbit minimum satisfies Col_min(N) < f(N) for
-almost all N in logarithmic density. Refereed; partial; arXiv v7 held.
+almost all N in logarithmic density. Refereed; partial; arXiv v7 read.
 
 [[problems/collatz/collatz_conjecture/claims/2026_07_21_mazur|2026_07_21_mazur]]: Mazur's Theorem 1.1 (ProofAtlas, version 2) that for every f tending to
 infinity, natural density one of starts have an ordinary iterate below f(N)

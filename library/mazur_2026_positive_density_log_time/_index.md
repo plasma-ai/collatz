@@ -92,7 +92,7 @@ ordinary map. Its tier belongs to that adaptation; the library's read status
 does not become an independent proof verification merely because Lean code is
 available.
 
-**Version 2.1 read.** The version read 2.1 file was read in full
+**Version 2.1 read.** The version 2.1 file was read in full
 against every statement this card, its result pages, the native
 [[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715 claim]]
 and its fidelity record attribute to version 2; the statement-by-statement

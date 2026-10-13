@@ -5,7 +5,7 @@ desc: |
   consumption map: the first-passage/restart implication ([GAP-FP]),
   with no class-level proof, and the character-sum decay import
   ([IMPORT-CS]), whose source quantifiers are pinned at Tao's
-  Proposition 1.17 in the held arXiv v7 while the class identification
+  Proposition 1.17 in arXiv v7 while the class identification
   and beta transfer remain open. Two literature leads bear on the
   import: that Proposition 1.17 pin, which carries no digit-block
   hypothesis, and Wegner's constant-offset 3x+k relation, reported from
@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-13T07:26:33Z
 ---
 
 # research/g2_divergence/b2/tao_consumption_map_l434
@@ -27,7 +27,7 @@ are pinned at Tao's Proposition 1.17 while class adoption and the
 beta transfer remain open.
 
 [[research/g2_divergence/b2/tao_consumption_map_l434/leads/_index|leads/]]: The claim's lead folder: headline decay pin (Tao's Proposition 1.17
-in the held arXiv v7 pins the [IMPORT-CS] source quantifiers with no
+in arXiv v7 pins the [IMPORT-CS] source quantifiers with no
 digit-block hypothesis; class identification and the beta transfer
 remain open) and wegner offset transfer (a constant-offset 3x+k
 relation reported from Wegner's unheld preprint, unchecked, with a

@@ -19,8 +19,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-misiurewicz_rodrigues_2005_real_3x1.pdf is the canonical source.
-
 The copy's URL and retrieval date were not recorded. The copy read was
 `misiurewicz_rodrigues_2005_real_3x1.pdf`
 (185,061 bytes). Page 1 prints "©2004 American Mathematical Society" and

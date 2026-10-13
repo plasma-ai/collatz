@@ -277,7 +277,7 @@ paragraph, with their proof outside this account.
 
 ## Reading coverage and remaining source limits
 
-| Held location | Coverage |
+| File location | Coverage |
 | --- | --- |
 | File p. 1 | Title, version/date strip, (1.1), and the positive-integer Collatz condition read. Abstract is overview only. |
 | File p. 2 | (1.3), unnumbered forward/backward definitions, (1.5), admissible integer parameters, and positive-support convention checked. |

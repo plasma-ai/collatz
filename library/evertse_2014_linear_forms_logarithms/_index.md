@@ -19,8 +19,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-evertse_2014_linear_forms_logarithms.pdf is the canonical source.
-
 The copy's URL and retrieval date were not recorded. The copy read was
 `evertse_2014_linear_forms_logarithms.pdf`
 (280,769 bytes). The file is a chapter of the author's lecture notes, printing

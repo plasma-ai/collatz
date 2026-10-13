@@ -56,7 +56,7 @@ statement: |
   asserted and NOT derived from Ax1-Ax5: the gap between this page
   and TaoCC is exactly [GAP-FP] plus the class identification and
   beta transfer of [IMPORT-CS] (its source quantifiers pinned at
-  Tao's Proposition 1.17, held arXiv:1909.03562v7, p. 12). [map:
+  Tao's Proposition 1.17, arXiv:1909.03562v7, p. 12). [map:
   abstract class-A systems in shortcut normalization per L32;
   nothing here asserts anything about the charter map C]
 status: proved
@@ -177,13 +177,13 @@ proved is T1-T4 as stated -- existence and matching of the mechanism's
 objects. TaoCC is not claimed: the two named gaps are recorded as
 open doors ([GAP-FP] in first_passage_restart/, [IMPORT-CS] in
 character_sum_import/), each stated exactly. The source quantifiers of
-[IMPORT-CS] are pinned at Proposition 1.17 of the held v7 (see
+[IMPORT-CS] are pinned at Proposition 1.17 of the v7 (see
 Significance), so what remains of that import is the identification of
 the class Syracuse variable with the source law and the beta transfer.
 The statement's gap clause was corrected from "the
 unpinned quantifiers of [IMPORT-CS]" to the class identification and
 beta transfer of [IMPORT-CS], its source quantifiers pinned at Tao's
-Proposition 1.17 (held arXiv:1909.03562v7, printed/file page 12). Any future attack
+Proposition 1.17 (arXiv:1909.03562v7, printed/file page 12). Any future attack
 on [GAP-FP] should settle that import first. Nothing on this page asserts anything about the genuine bad
 set; class and model statements only. Author-recorded (tier 0): no
 report, grade or verification record of an independent review of
@@ -216,7 +216,10 @@ identity harness, retained verbatim under
 as a reviewer leg without a report or grade; it confers no tier. The
 review's two precision findings are folded in: the exact 29/63 value
 is pinned in the evidence beside the truncated table, and the
-harness stands as second-route evidence.
+harness stands as second-route evidence. On 2026-10-13 the statement's
+source pin was corrected from "held arXiv:1909.03562v7" to
+"arXiv:1909.03562v7", when the library stopped holding the preprint's
+file, since no license on record permits its redistribution.
 
 ## Roadmap
 

@@ -594,11 +594,11 @@ closed by published prior art**: `T_{pf}(128/243)` is transcendental in
 `Q_2`, so `#supp_2 ν(W_{ε*}) = ∞` and `Φ_j(W_{ε*}) → ∞`. Honest rungs
 carried with the close: source-transcription corrections are author-recorded.
 The Remark's alleged transcendence leg cites Wang–Xu [WX06, p. 464] —
-Adv. Math. (China) 35 (2006) 463–475, held, its p. 464 Theorem — whose
+Adv. Math. (China) 35 (2006) 463–475, carded, its p. 464 Theorem — whose
 [[../library/wang_xu_2006_padic_transcendence_measures_mahler/evidence/verify/page_464_theorem/_index|original scoped FAIL]] records the measure-transcription defects.
 The `m = deg_y P = 1` reductions, conditions (2) reading `d^2 > d` and
 `d > 1`, and the proposed sufficiency of `B·C·D ≠ 0` along the orbit
-remain unverified author reasoning. The DISTINCT held Wang 2006 paper
+remain unverified author reasoning. The DISTINCT carded Wang 2006 paper
 (Acta Math. Sin. Engl. Ser. 22 (2006) 187–194) has a separate
 [[../library/wang_2006_padic_transcendence_mahler_values/evidence/verify/theorem_1/_index|original scoped FAIL]] for an omitted integer qualification.
 The proposed use of its Theorem 1 on the Remark's first-order equation as

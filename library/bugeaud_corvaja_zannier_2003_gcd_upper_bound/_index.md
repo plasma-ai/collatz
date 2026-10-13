@@ -22,8 +22,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf is the canonical source.
-
 The copy's URL and retrieval date were not recorded. The copy read was
 `bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf`
 (108,570 bytes). The file is the authors' four-page preprint, not the journal
@@ -55,7 +53,7 @@ All three prospective: only L372's door names this machinery.
 
 Read status: claims checked — the Theorem (multiplicatively independent integers
 a, b >= 2, every epsilon > 0, n sufficiently large, gcd(a^n - 1, b^n - 1) <
-exp(epsilon n)) and Remark (5)'s ineffectivity clause read against the copy read
+exp(epsilon n)) and Remark (5)'s ineffectivity clause read against the copy
 at L568's periodic_conductor_order_import lead, which records the hypothesis
 walk and the exact non-fit (fixed bases, one shared exponent) it consumes; the
 [[bugeaud_corvaja_zannier_2003_gcd_upper_bound/evidence/verify/theorem_remark_5_source_fidelity/_index|retained scoped source-fidelity PASS]] covers the named clauses with Remark (5) interpreted only as saying that the authors' method does not compute the threshold. The card's explicit statement of that qualification was written after the review and carries no verdict of its own; an expanded standalone definition of multiplicative independence, proofs and applications remain unverified; every other consumer (L372's bcz_gcd_upper_bound door and demand_set frontier lead, L219's chim_wild_prime_cap lead, L526's s_unit_ascent_path route, L527's clearance_carry_perimeter_rail and band_return_seed_floors routes, L527's valuation_axis_ceiling lead) names the theorem's shape only; proof not verified.

@@ -2,8 +2,8 @@
 name: research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root
 desc: |-
   Open lead: both hypothetical routes of the dormant
-  cycle_root_effective_branch door exist in print in a held library
-  PDF. Applegate-Lagarias 1995 (tree-search) Thm 1.2 is a
+  cycle_root_effective_branch door exist in print in a carded library
+  paper. Applegate-Lagarias 1995 (tree-search) Thm 1.2 is a
   general-target floor pi_a(x) >= c_a x^0.65 on signed integers for
   all x >= |a| and every a != 0 mod 3, no cycle exclusion, constant
   c_a unprinted and not stated effective, a signed-to-positive bridge
@@ -26,19 +26,19 @@ updated: 2026-10-07T22:30:56Z
 ***
 
 **Status: open.** Author-recorded navigation, its load-bearing quotes
-read off the live corpus pages and the held source; the literature
+read off the live corpus pages and the source PDF; the literature
 content is tier-0 context, and nothing here asserts standing.
 
 **Where it points.** The
 [[research/g2_divergence/b1/asymptotic_size_floor_l83/doors/cycle_root_effective_branch/_index|dormant
 cycle_root_effective_branch door]] faces part (c)'s B_div
 conditionality with three recorded routes, two of them hypothetical
-as written. Both hypotheticals exist in print, in one paper the
-library already holds: David Applegate and Jeffrey C. Lagarias,
+as written. Both hypotheticals exist in print, in one paper already
+carded in the library: David Applegate and Jeffrey C. Lagarias,
 "Density bounds for the 3x+1 problem. I. Tree-search method",
 Mathematics of Computation 64(209) (1995) 411-426
 (the
-held source on the analytic shelf) -- the tree-search ancestor of
+source carded on the analytic shelf) -- the tree-search ancestor of
 the Krasikov-Lagarias 2003 paper this claim consumes.
 
 - **Route 2's object is Theorem 1.2.**
@@ -132,5 +132,5 @@ on the door.
 
 **Fences.** Navigation only: nothing consumed, no statement touched,
 no probe run; the route readings rest on the quoted door prose and
-the held PDF as they stand, and the literature values are tier-0
+the source PDF as they stand, and the literature values are tier-0
 context throughout.

@@ -30,8 +30,7 @@ September 24, 2026. Released under the Apache License 2.0 at
 `preprints/Single-fold-Diophantine-representations-September-24-2026`; the held
 PDF, `paper.pdf` in the release, is retained as
 [openai_2026_single_fold_diophantine_representations.pdf](openai_2026_single_fold_diophantine_representations.pdf),
-and the release's TeX bundle sits beside it as the
-`.tex/openai_2026_single_fold_diophantine_representations/` sidecar. The term
+and the release's TeX bundle is not held. The term
 was read in the release's root LICENSE file (Apache License 2.0) on 2026-10-06;
 the PDF prints no license notice; the PDF and the TeX bundle were copied from
 the release at that revision.

@@ -109,14 +109,14 @@ inventory]].
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md);
 De Mol's three-symbol construction, parity displays and stated step counts
-appear in section 2.1 of the held 22 October 2007 manuscript (PDF pp. 7-8).
+appear in section 2.1 of the 22 October 2007 manuscript read (PDF pp. 7-8).
 The [[../library/de_mol_2008_tag_systems_collatz/theorem_2_1|page-located source account]]
 records claims-checked provenance (source proofs not verified). It distinguishes
 the printed name C from its own interpretation of the displayed outputs as
 C-prime (= corpus T), and derives its n = 1 halt-endpoint qualification from
 the source's length convention (PDF p. 2). Those identifications and endpoint
 qualifications are interpretations, not additional printed theorem clauses.
-That page's comparison of this attribution against all 17 pages of the held
+That page's comparison of this attribution against all 17 pages of the
 file confirms this reading: the paper prints the construction, the displays and
 the n / n+1 counts (pp. 7-8), but not the identification of the displayed
 outputs with C-prime, not a halting convention applied to its T_C (whose

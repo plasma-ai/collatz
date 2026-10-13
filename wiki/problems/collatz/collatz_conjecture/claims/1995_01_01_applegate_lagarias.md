@@ -76,7 +76,7 @@ because they appear in the same issue by the same authors.
 and 411–426 (part I).
 
 **Read depth.** The part II card records claims checked for Table 4.1 and
-the listed statement clauses, on the page images of the held journal PDF:
+the listed statement clauses, on the page images of the journal PDF:
 the abstract and displays (1.1)–(1.3) (p. 427), Theorem 1.1 and the
 proof-location paragraph after it (p. 428), the conventions of Proposition
 2.1 (p. 429) and of (2.9c) (p. 430), the exponent convention (3.1) (p. 432),

@@ -22,11 +22,7 @@ with the map, cutoff, target restrictions, and constant convention explicit.
 
 ***
 
-## Source
-
-applegate_lagarias_1995_density_bounds_1.pdf is the canonical source.
-
-## Citation and holding
+## Citation and access
 
 David Applegate and Jeffrey C. Lagarias, *Density Bounds for the 3x+1
 Problem. I. Tree-Search Method*, *Mathematics of Computation* **64**, no. 209

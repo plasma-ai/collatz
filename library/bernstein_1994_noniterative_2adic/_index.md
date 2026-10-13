@@ -19,8 +19,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-bernstein_1994_noniterative_2adic.pdf is the canonical source.
-
 The copy's URL and retrieval date were not recorded. The copy read was
 `bernstein_1994_noniterative_2adic.pdf`
 (137,610 bytes). The file is the author's preprint, printing only a journal
@@ -62,7 +60,7 @@ C^k(N) = 1, the converse of Theorem 2, so the conjecture is equivalent to the
 integer N the 2-adic Q = Phi^{-1}(N) is not an integer, so the ones-positions of
 Q -- the parity word of N, Phi^{-1} being Lagarias's parity-vector map
 Q_infinity (page 2) -- form neither a finite nor a cofinite set), read against
-the PDF read on L527's phi_conjugacy_dictionary lead and machine-checked against
+the PDF on L527's phi_conjugacy_dictionary lead and machine-checked against
 the corpus's 2-adic seed nu(w) (sparse_bank_stratification evidence, PROBE 1:
 four seeds, 120 letters, zero mismatches), author-recorded; consumed by L601
 (nu(w) is Phi(w) verbatim, so TIF* is a slice of the Periodicity Conjecture's

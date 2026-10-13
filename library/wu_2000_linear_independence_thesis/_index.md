@@ -20,8 +20,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-wu_2000_linear_independence_thesis.pdf is the canonical source.
-
 The copy's URL and retrieval date were not recorded. The copy read was
 `wu_2000_linear_independence_thesis.pdf`
 (2,634,997 bytes). Page 1 prints the repository's notice "Il est soumis à la

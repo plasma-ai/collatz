@@ -28,7 +28,7 @@ circle dichotomy, coding conventions, and entropy-hypothesis limits.
 
 ***
 
-## Source and holding
+## Source and access
 
 Daniel J. Rudolph, *×2 and ×3 invariant measures and entropy*,
 *Ergodic Theory and Dynamical Systems* **10** (1990), 395–406.
@@ -37,7 +37,7 @@ The journal PDF read identifies receipt on 8 September 1987 and revision on
 [doi:10.1017/S0143385700005629](https://doi.org/10.1017/S0143385700005629),
 printed in the Cambridge University Press footer.
 
-The canonical holding is
+The canonical edition is
 the journal PDF,
 12 PDF pages. The copy read was
 `rudolph_1990_x2_x3_invariant_measures.pdf`
@@ -120,4 +120,4 @@ and
 [[../wiki/theory/wall/foundations/L66_no_affine_linearization/_index|L66's no-affine-linearization discussion]].
 These are prospective context, not applications established by this source
 account. No conclusion about Collatz, affine rigidity, or a corpus claim's
-verification standing follows from this holding or reading record.
+verification standing follows from this source or reading record.

@@ -20,8 +20,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-waldschmidt_2016_linear_independence_logs.pdf is the canonical source.
-
 The copy's URL and retrieval date were not recorded. The copy read was
 `waldschmidt_2016_linear_independence_logs.pdf`
 (810,543 bytes). The file is a set of lecture notes dated 29 August 2016 that

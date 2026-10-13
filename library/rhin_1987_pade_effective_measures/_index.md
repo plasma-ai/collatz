@@ -26,8 +26,6 @@ calculable but unspecified threshold.
 
 ## Source
 
-rhin_1987_pade_effective_measures.pdf is the canonical source.
-
 The copy's URL was not recorded. The copy read was
 `rhin_1987_pade_effective_measures.pdf`
 (490,221 bytes). No notice is printed; the publisher's chapter page shows "©
@@ -51,7 +49,7 @@ printed source of the Proposition (p. 160): for integers u0, u1, u2
 with H = max(|u1|, |u2|) >= 2, inequality (7)
 |u0 + u1 log 2 + u2 log 3| >= H^(-13.3) with no threshold, the
 effectively calculable H0 attaching only to the asymptotic companion
-(8) at exponent 7.616 -- confirmed by direct read of the pages read,
+(8) at exponent 7.616 -- confirmed by direct read of the pages,
 settling exactly the seam
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328's provenance
 chain otherwise consumes only through restatements]].

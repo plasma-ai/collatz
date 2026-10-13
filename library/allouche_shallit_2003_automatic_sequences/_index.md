@@ -20,8 +20,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-allouche_shallit_2003_automatic_sequences.pdf is the canonical source.
-
 The copy read is the book's eBook PDF: 587 PDF pages, a typeset file
 with a text layer (Acrobat Distiller in its metadata, dated 2005), whose
 copyright page (file page 4) prints the NetLibrary eBook ISBN

@@ -20,8 +20,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-neklyudov_2021_functional_analysis_collatz.pdf is the canonical source.
-
 The first page's arXiv stamp reads `arXiv:2106.11859v9 [math.FA] 1 Jun 2022`, so
 the file is arXiv's PDF of v9 (`https://arxiv.org/pdf/2106.11859v9`); the copy's
 retrieval date was not recorded. The copy read was
@@ -56,6 +54,6 @@ Read status: unread — no consumer; the Fredholm-index cycle bound (index of Id
 T on H^2(D) bounds the number of cycles) and the hypercyclicity dictionary are
 summarized from the paper, not read clause by clause, and the only in-tree
 contact is L269's open neklyudov_index_twin_audit lead, whose author-recorded
-page-level pass through the PDF read (sign-covariance of the quantitative
+page-level pass through the PDF (sign-covariance of the quantitative
 skeleton) awaits the fresh-context audit and consumes nothing. Proofs not
 verified.

@@ -65,7 +65,7 @@ notebook states none of this.
 ## Proof and role
 
 **Read status: claims checked; a problem entry, so no proof applies.** The
-entry was read clause by clause on the page image of page 188 of the arXiv v47 read and in the TeX source (`21tkt.tex`, lines 14469–14477), and the
+entry was read clause by clause on the page image of page 188 of the arXiv v47 and in the TeX source (`21tkt.tex`, lines 14469–14477), and the
 definitions on page 118 (lines 9911–9932). The caveat, the classification,
 the input convention (an element given as a word in class transpositions) and
 the remark that every element of CT(Z) fixes N_0 setwise are the corpus's own

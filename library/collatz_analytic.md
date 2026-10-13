@@ -45,7 +45,7 @@ Sources in this subject are cataloged individually:
 - [[applegate_lagarias_1995_density_bounds_1/_index|applegate_lagarias_1995_density_bounds_1]]
 - [[applegate_lagarias_1995_density_bounds_2/_index|applegate_lagarias_1995_density_bounds_2]]
 - [[krasikov_1989_how_many_numbers/_index|Krasikov (1989): the count θ(x) of integers up to x whose shortcut-map trajectory reaches 1 exceeds c_2 x^{3/7} (Theorem 1), from the mod-9 split of the inverse map with U_1–U_4 and the system (2.4)–(2.5) of Lemma 4; the ancestor of the Applegate–Lagarias II and Krasikov–Lagarias 2003 inequalities and the published home of L563's mod-9 trichotomy]] (claims checked; proofs unread).
-- [[wirsching_1996_predecessor_sets_combinatorial_structure/_index|Wirsching (1996): the combinatorial structure of 3n + 1 predecessor sets through admissible and small sequences, with a money-changing lower bound for predecessor counts (Theorem 2.4) and an averaging heuristics; the Discrete Math. 148 check L564's walk_prior_art_docket lead owes]] (claims checked; proofs not verified; publisher's PDF held).
+- [[wirsching_1996_predecessor_sets_combinatorial_structure/_index|Wirsching (1996): the combinatorial structure of 3n + 1 predecessor sets through admissible and small sequences, with a money-changing lower bound for predecessor counts (Theorem 2.4) and an averaging heuristics; the Discrete Math. 148 check L564's walk_prior_art_docket lead owes]] (claims checked; proofs not verified; publisher's PDF read).
 
 ## Analytic foundations
 

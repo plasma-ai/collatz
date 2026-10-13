@@ -140,7 +140,7 @@ preprint, arXiv:math/0205002v1,]] (journal publication:
 Acta Arith. 109 (2003), 237-258). Locations below refer to that preprint;
 the journal edition has not been compared. Theorem 6.1 and the specified
 Table 2 data are claims checked, not proof or feasibility verified. The
-Theorem 2.2 extraction is partially covered: the held phi/LP definitions
+Theorem 2.2 extraction is partially covered: the preprint's phi/LP definitions
 contain conflicting indices, with literal and contextual readings
 separated on its canonical page. Those qualifications remain part of
 this literature interface. The older claim audit retains its original

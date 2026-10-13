@@ -408,8 +408,8 @@ The carry-nonstabilization page, section 7.3, closes the named instance
 clause-by-clause source read applies the Remark after Bugeaud–Yao Theorem 3.1
 at `(p,w,r,s) = (2,7,1,243)` to the paperfolding series `G_(0,2)`, then uses
 the proved affine transfer to obtain transcendence in `Q_2`. The source read
-is author-recorded. The Remark's transcendence leg rests on the held Wang–Xu
-theorem, with a proposed second cover by the held Wang 2006 Theorem 1; both
+is author-recorded. The Remark's transcendence leg rests on the carded Wang–Xu
+theorem, with a proposed second cover by the carded Wang 2006 Theorem 1; both
 applications, and the independence of the second cover, are unverified author
 reasoning, and each source card's retained verification record is a scoped
 FAIL of its original transcription, repaired only at author standing. This

@@ -238,7 +238,7 @@ Theorem 2.1 with (2.3), Theorem 2.2 with (2.4) and (2.5), Corollary 2.3 with
 (2.6) and its B* clause, and Remarks 2.1–2.3 (pages 1219–1220), and the
 valuations and product formula (page 1225) and the absolute logarithmic
 height (page 1226) of Section 5; each was read clause by clause on the page
-images of the print read, with the text layer as a check. **Unread**:
+images of the print, with the text layer as a check. **Unread**:
 everything else. No proof grade is claimed: Sections 3–20 were not read
 beyond their headings and the statement of Lemma 6.1 in the text layer;
 Section 21 was read in the text layer for its structure only, to locate

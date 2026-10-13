@@ -216,7 +216,7 @@ Thm 21' repair): neither Corollary 29 nor the m-independent row of
 Corollary 24 consumes Theorem 21 (L183's consumer map), so the
 consistency cross-check stands on audited ground. Provenance of (i): the
 intrinsic-prime clause has a classical ancestor -- Stewart's Lemma 1
-(held 2010 preprint of the Acta Math. 211 (2013) paper, manuscript
+(2010 preprint of the Acta Math. 211 (2013) paper, manuscript
 p. 5, proved there by citing Lemma 6 of an earlier Stewart paper)
 states that if (alpha + beta)^2 and alpha beta are coprime, n > 4 and
 n != 6, 12, then P(n/(3, n)) divides Phi_n(alpha, beta) to at most the

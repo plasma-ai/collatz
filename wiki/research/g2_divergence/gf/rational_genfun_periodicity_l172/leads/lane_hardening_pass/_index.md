@@ -133,7 +133,7 @@ with its journal scan]];
 van der Poorten-Shparlinski 1996 is carded ([[../library/vdp_shparlinski_1996_glasgow/_index|card]]). Szego 1922,
 Carlson 1921 and Bell-Chen 2017 remain unheld.
 The
-Bell-Lagarias shelf copy serves as the prior-art reading's
+Bell-Lagarias copy read serves as the prior-art reading's
 consistency check.
 
 **What would upgrade it.** The three absorptions the component leads

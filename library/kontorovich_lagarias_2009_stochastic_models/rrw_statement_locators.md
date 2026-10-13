@@ -26,7 +26,7 @@ separately attributed AMS 2010 publication is assumed.
 Each item below gives the file/visible page and the printed label of a
 statement and restates it in this account's words; only the defining formula
 of each item is quoted, with its printed display number where one is printed.
-The source text itself is read from the PDF read. Numbers and formulas are the
+The source text itself is read from the PDF. Numbers and formulas are the
 source's, not endorsed model predictions; only the two-segment slopes are
 recomputed, below.
 

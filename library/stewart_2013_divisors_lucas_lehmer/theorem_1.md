@@ -17,7 +17,7 @@ Source: C. L. Stewart, *On divisors of Lucas and Lehmer numbers*,
 preprint,
 arXiv:1008.1274v1 [math.NT], 6 Aug 2010. The statement is on manuscript
 p. 3, PDF page 3 (zero-based index 2), **display (7)**. The
-[[stewart_2013_divisors_lucas_lehmer/_index|source digest records the holding and its reading coverage]].
+[[stewart_2013_divisors_lucas_lehmer/_index|source digest records the copy read and its reading coverage]].
 
 The previous digest's display (8) attribution does not match this version:
 display (8), on manuscript p. 4, is a following consequence for integer bases

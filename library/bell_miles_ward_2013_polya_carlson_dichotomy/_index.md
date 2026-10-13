@@ -22,10 +22,6 @@ with arithmetic hypotheses, radius normalizations, and missing orbit bridges.
 
 ***
 
-## Source
-
-bell_miles_ward_2013_polya_carlson_dichotomy.pdf is the canonical source.
-
 ## Digest and reading status
 
 Jason Bell, Richard Miles, and Thomas Ward, *Towards a Pólya–Carlson dichotomy
@@ -40,8 +36,8 @@ Polya-Carlson/Szego analog below radius 1 -- this paper is the shelf's
 specimen of pushing the dichotomy beyond its classical home]], including that
 door's residual routes (d)/(e) and the algebraization-criteria upgrade path (the
 Borel-Dwork line) on [[../wiki/theory/g2_divergence/gf/L180_pinning_package/_index|L180's
-pinning package]]. Hook prospective -- no proof consumes a statement of this paper. Shelved
-beside bell_lagarias_2014_genfun_natural_boundaries.pdf.
+pinning package]]. Hook prospective -- no proof consumes a statement of this paper. Carded
+beside bell_lagarias_2014_genfun_natural_boundaries.
 
 Read status: claims checked for the selected statements and explicit definitions
 in the [[bell_miles_ward_2013_polya_carlson_dichotomy/algebraic_dynamics_dichotomy_interface|algebraic-dynamics dichotomy interface]]:
@@ -57,11 +53,11 @@ bridges to its posed target.
 
 The first-page strip of the PDF read is
 `arXiv:1307.2369v1 [math.DS] 9 Jul 2013`. The same page has an “August 18, 2021”
-preprint footer. These are separate visible features of this holding; the footer
+preprint footer. These are separate visible features of the copy; the footer
 does not establish a different arXiv version. The file has 19 physical pages.
 The first page is unnumbered, and the selected numbered page images agree with
 their physical file-page numbers. The published citation above is retained
-bibliographic information; that edition has not been compared with this holding.
+bibliographic information; that edition has not been compared with the copy.
 
 The file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1307.2369v1`); the copy's
 retrieval date was not recorded. The copy read was

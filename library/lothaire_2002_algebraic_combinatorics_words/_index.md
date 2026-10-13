@@ -71,10 +71,10 @@ are the book's chapter-section-item numbers. The PDF text layer drops the letter
 printed usage notice appears in the chapter file.
 
 Chapter 1, "Finite and Infinite Words", whose Theorem 1.3.13 chapter 2 relies
-on, was read beside it in the same form: the chapter file
+on, was obtained beside it in the same form: the chapter file
 `http://www-igm.univ-mlv.fr/~berstel/Lothaire/ChapitresACW/C1.ps` from the same
 page, fetched and converted to PDF with Ghostscript 10.07.1; the PostScript
-container is not held. The copy read was
+container is not held. The copy obtained was
 `lothaire_2002_algebraic_combinatorics_words_chapter_1.pdf` (345,051 bytes). For
 the chapter 2 file, the publisher's book page shows "© Cambridge University
 Press 2002" and names no license (https://doi.org/10.1017/CBO9781107326019, read
@@ -87,7 +87,7 @@ dropped, the fonts being dvips bitmaps), so it must be read on the page images.
 Theorem 1.3.13 and Proposition 1.3.14 sit on chapter file page 19, and the notes
 on page 38 attribute Theorem 1.3.13 to Coven and Hedlund (1973); these locators
 were found in the text layer when the file was filed, and nothing of the chapter
-has been read: chapter 1 is unread. No other chapter of the book is held.
+has been read: chapter 1 is unread. No chapter of the book is held.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

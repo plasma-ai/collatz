@@ -124,7 +124,7 @@ with the witnessed ranges (T side every k = 3..8, twin k = 7, 9), since
 only there and give no argument for every k >= 3.
 
 **Literature.** [[../library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/theorem_1_1|The s-unit
-shelf's Evertse-Schlickewei-Schmidt card holds the uniform counting
+shelf's Evertse-Schlickewei-Schmidt card records the uniform counting
 theorem whose degeneracy hatch this claim closes]] -- the downstream
 frame this floor serves, not a proof input; both proofs here are
 elementary and self-contained.

@@ -45,7 +45,7 @@ not in the theorem's own words.
 ## Proof and role
 
 **Read status: claims checked; proof not verified.** The statement and its
-proof were read on pages 598–599 of the PDF read. The proof
+proof were read on pages 598–599 of the PDF. The proof
 defines f on the odd numbers case by case. On an odd n of the form (3) that
 codes an unfinished computation, f(n) is the number one ternary digit longer
 whose digits extend the code by the next digit of the computation, so

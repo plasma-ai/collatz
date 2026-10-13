@@ -34,7 +34,7 @@ realizes the endpoint of what bounded partial quotients can give.
 (The three-distance structure invoked here has its printed base in
 the Alessandri-Berthe survey on
 [[../library/dynamics_symbolic|the dynamics/symbolic shelf]] —
-held as citation base; the wall judgment consumes no printed theorem
+carded as citation base; the wall judgment consumes no printed theorem
 at strength.)
 Summing any such floor over a chain of germ returns with word
 lengths o_i growing like i^{1+eps} converges: counting arguments

@@ -91,9 +91,9 @@ recorded on the
 [[mazur_2026_natural_density_log_time/formalization|formalization page]];
 all 605 files of the held checked-source distribution are retained in a
 deterministic corpus packaging of the extracted release, not the original
-publisher ZIP. The copy read was
-`proofatlas_checked_source_ca3dd0d63920.tar.gz`
-(1,550,748 bytes). The archive's LICENSE file and the provenance record state
+publisher ZIP. Held as
+[proofatlas_checked_source_ca3dd0d63920.tar.gz](proofatlas_checked_source_ca3dd0d63920.tar.gz):
+1,550,748 bytes. The archive's LICENSE file and the provenance record state
 Apache-2.0 for the distribution; the paper itself prints no terms, so its term
 is unstated. [source_provenance.json](source_provenance.json) records its
 packaging and the static boundary for native adaptation. The formalization page

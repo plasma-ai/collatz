@@ -19,8 +19,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-wu_2003_linear_independence_logs.pdf is the canonical source.
-
 The copy's URL and retrieval date were not recorded. The copy read was
 `wu_2003_linear_independence_logs.pdf`
 (385,807 bytes). Page 1 prints "© 2002 American Mathematical Society"; no

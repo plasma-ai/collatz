@@ -24,8 +24,6 @@ bridge to a forward value-set indicator.
 
 ## Source
 
-bell_lagarias_2014_genfun_natural_boundaries.pdf is the canonical source.
-
 The copy read was
 `bell_lagarias_2014_genfun_natural_boundaries.pdf`
 (179,593 bytes). The arXiv record names arXiv's non-exclusive distribution
@@ -38,7 +36,7 @@ The edition read is [arXiv:1408.6884v1](https://arxiv.org/abs/1408.6884v1).
 The first file page identifies Jason P. Bell and Jeffrey C. Lagarias and bears
 the arXiv date 28 August 2014; its internal date line reads 22 August 2014,
 v4.3. These are two labels within the same edition read. The PDF contains
-15 physical file pages. Page references for this holding use one-based file
+15 physical file pages. Page references for the copy read use one-based file
 pages; the first page visibly carries printed page number 1. The journal
 citation below is the existing bibliographic record, not a claim that the
 bytes read are the published journal edition.
@@ -49,7 +47,7 @@ Jason P. Bell and Jeffrey C. Lagarias, *3x+1 Inverse Orbit Generating Functions
 Almost Always Have Natural Boundaries*, arXiv:1408.6884v1 (2014; 15 pp.;
 published Acta Arith. 170 (2015) 101-120). The main inverse-orbit statements are
 [Theorems 1.1–1.4 and their definitions](inverse_orbit_natural_boundary_interface.md),
-read against this edition read. Theorem 1.1 characterizes rationality for a
+read against this edition. Theorem 1.1 characterizes rationality for a
 finite set-union of backward orbits. Theorem 1.4 asserts a unit-circle natural
 boundary for all but finitely many positive inverse targets for each fixed
 integer k congruent to +1 or -1 modulo 6. For k=1, Theorem 1.2 is unconditional
@@ -63,7 +61,7 @@ of these conclusions to a forward orbit.
 Consumed directly in the separate Section 7 account:
 [[../wiki/theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172
 (proved, tier 0, author-recorded) states a resolution of this paper's section-7
-open problem (Corollary C3) and links this PDF as its primary source]], with
+open problem (Corollary C3) and cites it as its primary source]], with
 the novelty scan recorded in L172's _proof.md and tracked by
 [[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|its
 prior_art_positioning door]]. Comparison:
@@ -95,7 +93,7 @@ and no independent statement-fidelity acceptance is asserted.
 Read status: claims checked — the consumed statement is the Section 7 open
 problem on the forward-orbit generating functions h_{k,n} (with its easy half,
 eventually periodic orbit implies rational h_{k,n}), read directly from the PDF
-read and quoted verbatim in L172's _proof.md (C3), author-recorded (the novelty
+and quoted verbatim in L172's _proof.md (C3), author-recorded (the novelty
 scan in L172's _proof.md records "a direct read of section 7 from the paper
 PDF"); the fresh-context refutation review described on L172's card, whose
 harness is retained without a report and so is no verification record, flagged

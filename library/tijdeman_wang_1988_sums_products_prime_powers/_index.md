@@ -29,7 +29,7 @@ printed title page. The copy read was
 `tijdeman_wang_1988_sums_products_prime_powers.pdf` (1,500,476 bytes). No notice
 is printed; the publisher's article page shows "© Copyright 1988 Pacific Journal
 of Mathematics. All rights reserved." and names no license
-(https://msp.org/pjm/1988/132-1/p10.xhtml, read 2026-10-02).  Page references
+(https://msp.org/pjm/1988/132-1/p10.xhtml, read 2026-10-02). Page references
 use printed journal pagination.
 
 No file of this source is held: no license on record permits its redistribution,

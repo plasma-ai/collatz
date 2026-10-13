@@ -22,11 +22,6 @@ conventions, and the separate consumer normalization Phi_R.
 
 ***
 
-## Source
-
-halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf is the canonical
-source.
-
 ## Version read and locations
 
 The PDF read has 13 pages and preserves the author-copy title *Optimal bounds

@@ -2,7 +2,7 @@
 name: research/g2_divergence/b2/tao_consumption_map_l434/leads
 desc: |-
   The claim's lead folder: headline decay pin (Tao's Proposition 1.17
-  in the held arXiv v7 pins the [IMPORT-CS] source quantifiers with no
+  in arXiv v7 pins the [IMPORT-CS] source quantifiers with no
   digit-block hypothesis; class identification and the beta transfer
   remain open) and wegner offset transfer (a constant-offset 3x+k
   relation reported from Wegner's unheld preprint, unchecked, with a
@@ -10,14 +10,14 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-13T07:26:33Z
 ---
 
 # research/g2_divergence/b2/tao_consumption_map_l434/leads
 
 [[research/g2_divergence/b2/tao_consumption_map_l434/_index|..]]
 
-[[research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin/_index|headline_decay_pin/]]: Open literature lead: canonical statements in held Tao arXiv v7
+[[research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin/_index|headline_decay_pin/]]: Open literature lead: canonical statements in Tao arXiv v7
 pin primitive-frequency decay and fine-scale mixing. Source clauses
 are author claims checked; class adoption, restart and inhomogeneous
 offset-word use remain separate obligations.
@@ -37,7 +37,7 @@ Two leads stand on this claim, both open, both reading the
 [IMPORT-CS] door against the literature. The headline decay pin
 reads the door's mandate -- pin which frequencies, which decay rate,
 uniform in what, from arXiv 1909.03562 before any load-bearing use
--- against the held arXiv v7: Proposition 1.17 (page 12) bounds the
+-- against arXiv v7: Proposition 1.17 (page 12) bounds the
 characteristic function of the source's Syracuse random residue by
 C_A n^(-A) for every fixed A > 0, uniformly in n >= 1 and in every
 frequency not divisible by 3, and the proposition carries no

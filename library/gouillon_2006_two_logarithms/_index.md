@@ -114,8 +114,8 @@ supplies; the
 and
 [[../wiki/research/g2_divergence/div/twin_dwell_cap_l413/leads/board_supply_hardening/_index|board_supply_hardening]]
 leads cite the same reading. All three record the bound as tier-0
-literature context, consumed by nothing, and cite this card as its
-holding; their recorded upgrade is a certified (2, 3) specialization
+literature context, consumed by nothing, and cite this card for it;
+their recorded upgrade is a certified (2, 3) specialization
 with a computed crossover, filed as its own claim. That specialization
 does not exist yet, so the hook to L413 is prospective. On the
 linear-forms shelf, [[diophantine_linear_forms|the shelf guide]]

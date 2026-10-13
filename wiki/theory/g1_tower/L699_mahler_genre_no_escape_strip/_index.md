@@ -141,7 +141,7 @@ record those fences anticipate. Nothing below changes any standing.
   p-adically through Pade pinches, with stronger conclusions
   (transcendence, irrationality exponent 2 when `rho=1`), stated in their
   Theorem 3.1 at points `b=p^w`. The Remark after its proof (p. 13 of the
-  held manuscript) extends the transcendence conclusion, through
+  manuscript read) extends the transcendence conclusion, through
   [WX06, p. 464], to rational points `b=rp^w/s` with `p` dividing neither
   `r` nor `s`, `q=2^D/3^D` among them, and states an irrationality-exponent
   bound under `max{rp^w,s}<p^{2w}`, which at `q` reads `3^D<4^D`, the
@@ -267,7 +267,7 @@ record those fences anticipate. Nothing below changes any standing.
   Collatz/Mahler-value crossover is located anywhere swept. Not
   inspectable through those channels: zbMATH review pages, MathSciNet,
   and Nishioka LNM 1631 beyond its table of contents; both Wang texts
-  are held (see the coverage note above).
+  are carded (see the coverage note above).
 
 ## Threshold sharpness (the sub-threshold witness)
 

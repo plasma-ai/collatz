@@ -45,7 +45,7 @@ April 30, 2002**, by Ilia Krasikov and Jeffrey C. Lagarias. The PDF has 21
 file pages. The public version reference is
 [arXiv:math/0205002v1](https://arxiv.org/abs/math/0205002v1).
 The Acta Arithmetica citation below identifies the journal publication;
-the journal edition has not been compared with this holding, so its
+the journal edition has not been compared with the copy read, so its
 pagination and any corrections are not substituted for the preprint's.
 
 The copy read was
@@ -56,7 +56,7 @@ right stays reserved. Its metadata names GPL Ghostscript 10.01.2 as producer and
 carries a November 26, 2024 creation/modification timestamp. These are
 properties of the PDF read object, not a later mathematical version or evidence
 that its bytes equal an original arXiv download. The source filename and bytes
-are preserved.
+were preserved.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

@@ -2,7 +2,7 @@
 name: tao_2012_higher_order_fourier
 title: "Tao (2012): Higher Order Fourier Analysis"
 desc: |
-  Tao: higher-order Fourier analysis, with held draft pagination distinguished.
+  Tao: higher-order Fourier analysis, with draft pagination distinguished.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
@@ -54,7 +54,7 @@ The missing interface is a uniformly controlled representation of the relevant
 Collatz residue measures or weighted observables in a setting covered by the
 chosen norm and inverse statement. Structured components must then be excluded
 or estimated with their full dependence on scale. Any future import also needs
-reconciliation of the held draft's numbering with the author's errata and final
+reconciliation of the draft's numbering with the author's errata and final
 edition. Neither that import nor proof verification is recorded here.
 
 ## Selected reading map

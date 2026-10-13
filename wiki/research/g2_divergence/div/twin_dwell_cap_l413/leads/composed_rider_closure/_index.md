@@ -143,7 +143,7 @@ clause (d) at its recorded tier; L565's and L393's declared dwell-cap
 consumption; and the three filed candidate entries linked above. The
 Gouillon and Laurent-Mignotte-Nesterenko texts are tier-0 literature
 context -- cited in prose above, consumed by nothing; Gouillon 2006 is
-held on its library card, LMN 1995 is not.
+carded on its library card, LMN 1995 is not.
 
 **What would upgrade it.** One recorded upgrade per candidate, no joint
 step beyond the third: wire L368(vi) into (c)/(d) where consumers read

@@ -22,8 +22,6 @@ arXiv v2 copy, with literal wording questions and unresolved prerequisites.
 
 ## Source
 
-hieronymi_terry_2014_ostrowski_addition_automata.pdf is the canonical source.
-
 The PDF read is Philipp Hieronymi and Alonza Terry Jr., *Ostrowski numeration
 systems, addition and finite automata*. Its file/printed page 1 carries the
 strip `arXiv:1407.7000v2 [math.LO] 8 Oct 2015` and the separate footer
@@ -75,7 +73,7 @@ prerequisites without a Collatz application.
 
 Read status: claims checked for the literal Theorem B and the selected explicit
 definition/notation clauses in that account, by author clause comparison only.
-The regions read and compared directly with the copy read are listed below;
+The regions read and compared directly with the copy are listed below;
 bibliographic and introductory wording and page-10 setup retain the narrower
 roles stated there. This is not whole-source coverage, dependency completeness,
 independent source-fidelity acceptance or proof verification.

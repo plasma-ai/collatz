@@ -897,7 +897,7 @@ the particular cyclic-spread/digit-window pair; no priority claim is made.
    spread of all cyclic carry residues; it is more than mere nonintegrality.
 
 4. **Simons--de Weger and the finite \(m\)-cycle frontier.** Simons and de
-   Weger, Acta Arith. 117 (2005), 51--70, held as the authors' 2010
+   Weger, Acta Arith. 117 (2005), 51--70, carded as the authors' 2010
    revision v1.44 (not compared with the published text), whose Theorem
    3(b) excludes nontrivial \(m\)-cycles for \(m\le75\) using Archimedean
    linear forms and computational Diophantine approximation. The strongest published rung
@@ -931,9 +931,9 @@ the particular cyclic-spread/digit-window pair; no priority claim is made.
    in \(\mathbb Z_2\).
 
 Primary or cataloged source locations used for this survey include
-library/bernstein_1994_noniterative_2adic/bernstein_1994_noniterative_2adic.pdf,
-library/bernstein_lagarias_1996_conjugacy_map/bernstein_lagarias_1996_conjugacy_map.pdf,
-library/simons_de_weger_2010_mcycles_bounds/simons_de_weger_2010_mcycles_bounds.pdf,
+library/bernstein_1994_noniterative_2adic/,
+library/bernstein_lagarias_1996_conjugacy_map/,
+library/simons_de_weger_2010_mcycles_bounds/,
 and library/hercher_2023_no_mcycles_91/hercher_2023_no_mcycles_91.pdf. Bibliographic
 cross-checks: [Korec--Znám DOI](https://doi.org/10.1080/00029890.1987.12000716),
 [Monks author PDF](https://monks.scranton.edu/files/pubs/SufficiencyRev4.pdf),

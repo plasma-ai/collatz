@@ -28,7 +28,7 @@ is not a new mathematical revision.
 throughout), the trivial-cycle convention that opens Section 2 (page 1566), the
 statements of Lemmas 1–7 and Main Theorem 1 (pages 1566–1570) and Remarks 1–3
 (pages 1570–1571). Each was read clause by clause on the page images of the
-print read, with the text layer as a check. No proof is verified: the proofs
+print, with the text layer as a check. No proof is verified: the proofs
 were read only far enough to name the instrument each lemma applies, and the
 computed inputs they cite (the search at or below 100 in Lemma 5, Steiner's
 partial-quotient table in the main proof, the cycle-length floor cited in
@@ -62,7 +62,7 @@ from
 redistribution license has been verified. The copy read was
 `simons_2005_no_two_cycles.pdf` (149,405 bytes).
 Page 1 prints "©2004 American Mathematical Society"; no license is stated. The
-digest above was read from this print read.
+digest above was read from this print.
 
 
 No file of this source is held: no license on record permits its redistribution,

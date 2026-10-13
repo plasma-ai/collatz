@@ -47,7 +47,7 @@ No redistribution permission is inferred from the open-archive label.
 (page 44) and Theorem 2 (page 45), together with the definitions they depend
 on: the map, display (1), and the iterate sequence, display (2), on page 42;
 the parity sequence, display (3), on pages 42–43; and the counting function
-A(M) on page 44. Every clause was read on the page images of the file read,
+A(M) on page 44. Every clause was read on the page images of the file,
 whose file pages 1–4 carry the printed pages 42–45 (the text layer garbles
 every display, so it was not relied on). The proofs are not verified: the
 induction that proves Theorem 1 (pages 43–44) was not checked, and the

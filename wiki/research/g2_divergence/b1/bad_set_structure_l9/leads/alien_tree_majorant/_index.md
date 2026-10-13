@@ -3,7 +3,7 @@ name: research/g2_divergence/b1/bad_set_structure_l9/leads/alien_tree_majorant
 desc: |-
   Open lead: the density-zero door's former premise that nothing
   bounds alien predecessor trees from above was contradicted at
-  leaf-count grade by the held Applegate-Lagarias 1995 tree-search
+  leaf-count grade by the Applegate-Lagarias 1995 tree-search
   paper: the upper inequality in Theorem 2.1's proof bounds the
   level counts of every pruned backward tree from above,
   root-uniformly and effectively, and the
@@ -50,7 +50,7 @@ limsup_j N*_j(a)^{1/j} <= g^+(k) in (2.14), with Table 2.2
 supplying g^+(30) = 1.358386 -- bounds the level counts of every pruned
 backward tree from above, alien roots included (any root
 a != 0 mod 3), root-uniformly and effectively.
-[[../library/applegate_lagarias_1995_density_bounds_1/_index|The analytic shelf holds the
+[[../library/applegate_lagarias_1995_density_bounds_1/_index|The analytic shelf records the
 paper as its Applegate-Lagarias part I tree-search card]]; tier-0
 context, as all literature: a published theorem the corpus cites,
 never verification.

@@ -19,8 +19,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-de_mol_2009_solvability_boundaries_tag_systems.pdf is the canonical source.
-
 The first page prints the DOI `10.4204/EPTCS.1.5`
 (`https://doi.org/10.4204/EPTCS.1.5`); the copy's URL and retrieval date were
 not recorded. The copy read was

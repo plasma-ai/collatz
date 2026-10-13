@@ -125,9 +125,9 @@ Lemmas 18–26 into a typed obligations list — the checklist the audit
 consumes. The manuscript is public (arXiv 2101.12747) and carded at
 [[../library/lopez_stoll_2021_divergent_rational_orbits/_index|López–Stoll (2021)]];
 the corpus
-library holds the adjacent published pieces (Bernstein–Lagarias 1996
-conjugacy; the Monks–Yazinski statement is quoted with its theorem
-number above).
+library has the adjacent published pieces carded (Bernstein–Lagarias
+1996 conjugacy; the Monks–Yazinski statement is quoted with its
+theorem number above).
 
 ## Wall pricing, sign-site, battery
 

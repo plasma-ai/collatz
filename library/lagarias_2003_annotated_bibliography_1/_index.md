@@ -19,8 +19,6 @@ updated: 2026-10-13T05:32:04Z
 
 ## Source
 
-lagarias_2003_annotated_bibliography_1.pdf is the canonical source.
-
 The copy read is arXiv's PDF of version 13, whose first page carries the
 stamp "arXiv:math/0309224v13 [math.NT] 11 Jan 2011", fetched from
 `https://arxiv.org/pdf/math/0309224v13`. The copy read was

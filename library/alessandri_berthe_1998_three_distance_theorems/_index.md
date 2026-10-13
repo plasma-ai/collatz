@@ -23,10 +23,6 @@ unresolved convention match to L346's 2n attribution.
 
 ***
 
-## Source
-
-alessandri_berthe_1998_three_distance_theorems.pdf is the canonical source.
-
 ## Digest and reading status
 
 Pascal Alessandri and Valerie Berthe, *Three distance theorems and combinatorics
@@ -65,7 +61,7 @@ condition but is not matched to the source's hypotheses here; no all-length
 L441's uniform-intercept door, L261 and L217 remain shape-only citation base,
 consumed at no strength; proofs not verified.
 
-## Holding and inspected locations
+## Copy read and inspected locations
 
 The title and author names on the copy read's first page are *Three distance
 theorems and combinatorics on words*, Pascal Alessandri and Valérie Berthé.

@@ -31,8 +31,8 @@ question, in the words of Kourovka 21.74 (b) for this one element: does every
 cycle of α have finite length?
 
 **Standing.** Open. No claim page is recorded, so the frontmatter carries
-the provisional values `status: open`, `claim: none`. What is known, read on
-held cards: α has at most finitely many cycles of any given finite length
+the provisional values `status: open`, `claim: none`. What is known, read in
+carded sources: α has at most finitely many cycles of any given finite length
 (Keller, as Kohl 2010 records on page 6), and whether the cycle of 8 is finite
 is not known (Wirsching, the same page); there are fixed recursive
 permutations of N for which it is undecidable whether a given point lies on a

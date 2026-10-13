@@ -25,8 +25,6 @@
       "*/*_[12][0-9][0-9][0-9]_*.md",
       "*/*_[12][0-9][0-9][0-9].md",
       "garcia_tal_1999_dossier/official.md",
-      "khinchin_continued_fractions/khinchin_continued_fractions.md",
-      "bingham_goldie_teugels_regular_variation/bingham_goldie_teugels_regular_variation_preview.md",
       "**/.convert/**"
     ]
   },

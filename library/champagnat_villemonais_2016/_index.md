@@ -134,7 +134,7 @@ lemma powering the Champagnat-Villemonais (A1)/(A2) import", read there
 as "uniform QSD convergence at horizon C log p" for all primes p
 outside a thin set, an intended application of Theorem 2.1 whose
 hypotheses it has not established, and records the citation as
-"verified at statement level against the arXiv v1 read and v2" for
+"verified at statement level against the arXiv v1 and v2" for
 PTRF 164 (2016), listing the EJP 28 (2023) paper of the same authors
 as not held and not verified (it is not carded);
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|deficit_correlation_closure]]

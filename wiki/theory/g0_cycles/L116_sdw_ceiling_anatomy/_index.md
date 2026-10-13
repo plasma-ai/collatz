@@ -235,7 +235,7 @@ Lemma 4/Corollary 5, Lemmas 6, 7, and 12, Theorem 3(d) with its
 range anatomy, and the champion table -- consumed at printed
 strength as the object of parts A and C]]; the two-log exponent
 constant 13.3 is Rhin's measure, reaching this page through
-[[../library/rhin_1987_pade_effective_measures/_index|the Rhin 1987 card (claims checked; proof not verified), reached here only through SdW's Lemma 12 at printed strength, with its held secondary chain (Wu's thesis, Waldschmidt's notes)]]. On the floor side,
+[[../library/rhin_1987_pade_effective_measures/_index|the Rhin 1987 card (claims checked; proof not verified), reached here only through SdW's Lemma 12 at printed strength, with its carded secondary chain (Wu's thesis, Waldschmidt's notes)]]. On the floor side,
 the cycles shelf's [[../library/hercher_2023_no_mcycles_91/_index|Hercher card]] grounds the published Corollary-24 floor K > 7.20e10, its [[../library/barina_2020_convergence_verification/_index|Barina 2020 card]] the 2^68 verification-floor provenance (a historical report for starts below 2^68), and the [[../library/barina_2025_improved_verification_limit/_index|Barina 2025 card]] the 2^71 floor behind the conditional inputs (coverage below 2^71).
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames the

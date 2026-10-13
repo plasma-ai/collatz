@@ -30,8 +30,7 @@ Release preprint, September 27, 2026. Released under the Apache License 2.0 at
 `preprints/Incompressible-Box-Transport-and-Finite-Computation-September-27-2026`;
 the held PDF, `manuscript.pdf` in the release, is retained as
 [openai_2026_incompressible_box_transport_finite_computation.pdf](openai_2026_incompressible_box_transport_finite_computation.pdf),
-and the release's TeX bundle sits beside it as the
-`.tex/openai_2026_incompressible_box_transport_finite_computation/` sidecar. The
+and the release's TeX bundle is not held. The
 term was read in the release's root LICENSE file (Apache License 2.0) on
 2026-10-06; the PDF prints no license notice; the PDF and the TeX bundle were
 copied from the release at that revision.

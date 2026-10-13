@@ -24,10 +24,6 @@ dependencies.
 
 ***
 
-## Source
-
-kontorovich_lagarias_2009_stochastic_models.pdf is the canonical source.
-
 ## Identity of the copy read and page locations
 
 The title page of the copy read names Alex V. Kontorovich and Jeffrey C.
@@ -114,7 +110,7 @@ Map-convention caution (T vs C vs Syr) applies to every quoted constant.
 
 Read status: claims checked, at lead grade only — eqs. 4.3-4.7 and Theorem 4.2
 (RRW rate function and scaled stopping-time distribution, alpha range included)
-read from the copy read at L225's rrw_band_pricing lead; Theorems 5.1(iii) and
+read from the copy at L225's rrw_band_pricing lead; Theorems 5.1(iii) and
 5.2 (the Structure Theorem restatement, sec. 5.1, pp. 28-29) read at L135's
 sinai_structure_source lead; Theorems 4.1-4.4 and the two-segment extremal shape
 (an unproved prediction, p. 26, its printed descent slope a misprint the lead
