@@ -78,7 +78,7 @@ Use coordinatewise order, maxima, and minima throughout. A scalar added to a vec
 Apply the integer cycle perturbation used by Björklund and Vorobyov (Björklund and Vorobyov 2007, sec. 9), and define $$\begin{equation}
  t(e)=(n+1)w(e)+1,\qquad
  W=\max\bigl\{1,\max_{e\in E}|t(e)|\bigr\},\qquad B_*=8nW.
- \label{eq:transformed}
+ \tag{2.1}
 \end{equation}$$ A simple directed cycle has no repeated vertex except its two endpoints; a self-loop therefore has length one.
 
 **Lemma 2.1** (Cycle signs). *Every simple directed cycle has nonzero $t$-sum. Its $t$-sum is positive exactly when its $w$-sum is nonnegative, and negative exactly when its $w$-sum is negative.*
@@ -86,14 +86,14 @@ Apply the integer cycle perturbation used by Björklund and Vorobyov (Björklun
 *Proof.* For a cycle of length $\ell\in\{1,\ldots,n\}$ and integer $w$-sum $c$, the new sum is $(n+1)c+\ell$. If $c\ge0$ this is at least one. If $c<0$, then $c\le-1$, and the new sum is at most $-(n+1)+n=-1$. The calculation concerns the actual edges of the cycle and so also covers parallel edges. ◻
 
 On the whole space $\mathbb Z^V$, define $$\begin{equation}
-\label{eq:operator}
+\tag{2.2}
  F_i(p)=
  \begin{cases}
   \displaystyle\max_{e:i\to j}(t(e)+p_j),&i\in V_{\mathrm{Max}},\\[2mm]
   \displaystyle\min_{e:i\to j}(t(e)+p_j),&i\in V_{\mathrm{Min}}.
  \end{cases}
 \end{equation}$$ The graph is finite and has no sinks, so these extrema exist and are attained. Two properties will be used repeatedly: $$\begin{equation}
-\label{box:operator-properties}
+\tag{2.3}
  p\le q\ \Longrightarrow\ F(p)\le F(q),\qquad
  F(p+c)=F(p)+c\quad(c\in\mathbb Z).
 \end{equation}$$ Defining $F$ outside any particular box is essential: later comparisons will be translated before being clipped into new boxes.
@@ -104,43 +104,43 @@ On the whole space $\mathbb Z^V$, define $$\begin{equation}
 
 The comparison inequalities are imposed only on their respective supports. Nevertheless, their conclusion orders the vectors everywhere.
 
-**Lemma 2.3** (Comparison principle). *Let $F$ be the transformed operator in Equation (eq:operator). For arbitrary integer bounds $a\le b$, every subsolution $y\in[a,b]$ and supersolution $z\in[a,b]$ satisfy $y_i\le z_i$ for *all* $i\in V$. This includes boxes with negative, nonconstant, or collapsed coordinate intervals.*
+**Lemma 2.3** (Comparison principle). *Let $F$ be the transformed operator in Equation (2.2). For arbitrary integer bounds $a\le b$, every subsolution $y\in[a,b]$ and supersolution $z\in[a,b]$ satisfy $y_i\le z_i$ for *all* $i\in V$. This includes boxes with negative, nonconstant, or collapsed coordinate intervals.*
 
 *Proof.* Suppose that $d=\max_i(y_i-z_i)>0$, and take a vertex attaining this maximum. There $y_i>z_i\ge a_i$ and $z_i<y_i\le b_i$, so both defining inequalities apply. Since $y\le z+d$, monotonicity and translation give $$d=y_i-z_i\le F_i(y)-F_i(z)\le d.$$ Equality forces both comparison slacks to vanish: $$\begin{equation}
-\label{box:comparison-equalities}
+\tag{2.4}
  y_i=F_i(y),\qquad z_i=F_i(z).
 \end{equation}$$ We claim that a common tight edge leads to another vertex attaining $d$. At a Max vertex choose an edge $e:i\to j$ attaining $F_i(y)$; at a Min vertex choose one attaining $F_i(z)$. In either case, $$d=F_i(y)-F_i(z)
  \le (t(e)+y_j)-(t(e)+z_j)=y_j-z_j\le d.$$ Every inequality is therefore an equality. The edge is tight for both vectors, and its head again attains the maximum difference.
 
 Continue choosing edges in this way. Finiteness supplies a repeated vertex; stopping at the first repetition produces a simple cycle of edges satisfying $y_i=t(e)+y_j$. Summing these equalities gives a zero $t$-sum, in conflict with Lemma 2.1. Thus no positive maximum difference exists, proving the assertion on all coordinates. ◻
 
-**Lemma 2.4** (The box solution and basic iteration). *For the same operator $F$ and any finite integer box $[a,b]$, there is exactly one vector $x\in[a,b]$ that is both a subsolution and a supersolution. It is exactly the unique fixed point of $$T_{a,b}(p)=\mathop{\mathrm{clip}}_{[a,b]}F(p).$$ The synchronous procedure $\ensuremath{\mathsf{Basic}}(a,b)$ initializes $p=a$, evaluates $q=T_{a,b}(p)$, returns $p$ if $q=p$, and otherwise replaces $p$ by $q$ and repeats. It returns $x$ after at most $$1+\sum_{i\in V}(b_i-a_i)\le1+nB$$ operator evaluations, including the final stability test, for any reference width $B$. No positivity or nondegeneracy of the coordinate intervals is assumed.*
+**Lemma 2.4** (The box solution and basic iteration). *For the same operator $F$ and any finite integer box $[a,b]$, there is exactly one vector $x\in[a,b]$ that is both a subsolution and a supersolution. It is exactly the unique fixed point of $$T_{a,b}(p)=\mathop{\mathrm{clip}}_{[a,b]}F(p).$$ The synchronous procedure $\mathsf{Basic}(a,b)$ initializes $p=a$, evaluates $q=T_{a,b}(p)$, returns $p$ if $q=p$, and otherwise replaces $p$ by $q$ and repeats. It returns $x$ after at most $$1+\sum_{i\in V}(b_i-a_i)\le1+nB$$ operator evaluations, including the final stability test, for any reference width $B$. No positivity or nondegeneracy of the coordinate intervals is assumed.*
 
 *Proof.* First inspect the fixed-point condition in one coordinate. In the strict interior it says $F_i(p)=p_i$, the conjunction of the two comparison inequalities. At $p_i=a_i<b_i$, clipping fixes $p_i$ exactly when $F_i(p)\le p_i$, the active supersolution inequality. At $a_i<p_i=b_i$, it fixes $p_i$ exactly when $F_i(p)\ge p_i$, the active subsolution inequality. A collapsed coordinate is always fixed by clipping and imposes neither comparison. Fixed points are thus precisely the vectors having both comparison properties.
 
 The map $T_{a,b}$ is monotone and takes the box into itself. Its first iterate is at least $a$, so all successive iterates from $a$ are nondecreasing. Each strict update increases the integer sum of the coordinates by at least one, whereas the available total increase is $\sum_i(b_i-a_i)$. This proves existence, termination, and the count, with one extra evaluation to recognize stability. If $x,x'$ are fixed points, apply Lemma 2.3 to them in both orders to obtain $x\le x'$ and $x'\le x$. Hence $x=x'$. ◻
 
-We call $x$ the *box solution*. The count above may be enormous for binary-encoded endpoints. Our recursive solver will use $\ensuremath{\mathsf{Basic}}$ only at small reference width; the next result explains why recovering the solution of one much wider box is sufficient.
+We call $x$ the *box solution*. The count above may be enormous for binary-encoded endpoints. Our recursive solver will use $\mathsf{Basic}$ only at small reference width; the next result explains why recovering the solution of one much wider box is sufficient.
 
 ### The two potential bands
 
-**Proposition 2.5** (Reduction to a box solution). *Let $x$ solve the constant box $[0,B_*]$, with $B_*=8nW$ as in Equation (eq:transformed). Then the original game’s exact zero-threshold winning set is $$U=\{i\in V:x_i>B_*/2\}.$$ A positional Max strategy guarantees original mean payoff at least zero from every vertex of $U$. Outside $U$, a positional Min strategy ensures that every consistent play has original upper limiting average at most $-1/n$, including against arbitrary history-dependent Max strategies.*
+**Proposition 2.5** (Reduction to a box solution). *Let $x$ solve the constant box $[0,B_*]$, with $B_*=8nW$ as in Equation (2.1). Then the original game’s exact zero-threshold winning set is $$U=\{i\in V:x_i>B_*/2\}.$$ A positional Max strategy guarantees original mean payoff at least zero from every vertex of $U$. Outside $U$, a positional Min strategy ensures that every consistent play has original upper limiting average at most $-1/n$, including against arbitrary history-dependent Max strategies.*
 
 *Proof.* We first locate all coordinates of $x$. At an interior coordinate, $x_i=F_i(x)$, so an attaining edge is tight: $x_i=t(e)+x_j$. Follow such edges while the vertices remain interior. A repetition would give a simple zero-sum $t$-cycle, which Lemma 2.1 excludes. A boundary is therefore reached within $n-1$ edges. For a coordinate already on a boundary the path has length zero. Telescoping proves that every coordinate lies within $nW$ of one boundary, giving the partition $$\begin{equation}
-\label{box:bands}
+\tag{2.5}
  V_{\mathrm{lo}}=\{i:0\le x_i\le nW\},\qquad
  V_{\mathrm{hi}}=\{i:7nW\le x_i\le8nW\}.
 \end{equation}$$ The midpoint $B_*/2=4nW$ separates these bands.
 
 On the high band the subsolution inequality is active. At a high Max vertex choose an attaining edge; at a high Min vertex keep every edge. All these permitted edges satisfy $$\begin{equation}
-\label{box:high-edge}
+\tag{2.6}
  x_i\le t(e)+x_j.
 \end{equation}$$ Their heads must also be high, since a low head would imply $$7nW\le x_i\le t(e)+x_j\le(n+1)W<7nW$$ for $n\ge1$. The selected Max edges, extended arbitrarily at low vertices, define a positional strategy preserving the high band against all choices of Min.
 
-Every simple cycle in this permitted graph has nonnegative $t$-sum by Equation (box:high-edge); hence it has nonnegative $w$-sum by Lemma 2.1. Set $M=\max_e|w(e)|$. Decompose any length-$T$ prefix of any consistent play into simple cycles and a residual walk: repeatedly remove the segment ending at the first repeated vertex. The residual walk has at most $n-1$ edges, while the removed cycles have nonnegative original sums. The prefix weight is at least $-(n-1)M$. Dividing by $T$ and taking the lower limit proves Max’s assertion, with no restriction on Min’s dependence on the past.
+Every simple cycle in this permitted graph has nonnegative $t$-sum by Equation (2.6); hence it has nonnegative $w$-sum by Lemma 2.1. Set $M=\max_e|w(e)|$. Decompose any length-$T$ prefix of any consistent play into simple cycles and a residual walk: repeatedly remove the segment ending at the first repeated vertex. The residual walk has at most $n-1$ edges, while the removed cycles have nonnegative original sums. The prefix weight is at least $-(n-1)M$. Dividing by $T$ and taking the lower limit proves Max’s assertion, with no restriction on Min’s dependence on the past.
 
 On the low band the supersolution inequality is active. At a low Min vertex choose an attaining edge, and at a low Max vertex keep all edges. These edges satisfy $$\begin{equation}
-\label{box:low-edge}
+\tag{2.7}
  x_i\ge t(e)+x_j.
 \end{equation}$$ A high head would give $$nW\ge x_i\ge t(e)+x_j\ge(7n-1)W>nW,$$ so this permitted graph stays low. Extend the chosen Min edges to a positional strategy on all vertices. Each permitted simple cycle has nonpositive $t$-sum and therefore strictly negative integer $w$-sum, at most $-1$. In a decomposition of a length-$T$ prefix into $r$ simple cycles and a residual walk, the cycle lengths are at most $n$ and the residual length at most $n-1$. Consequently $$r\ge\frac{T-(n-1)}n,
  \qquad
@@ -158,8 +158,8 @@ Choose positive rational weights $\alpha,\beta\in\mathbb Q_{>0}^V$ and positive 
 
 **Definition 3.1** (Admissible comparisons). A subsolution $y$ of $[a,b]$ is *admissible* if $\alpha(S_y)\le k$. A supersolution $z$ of that box is admissible if $\beta(S_z)\le m$. The supports are relative to $[a,b]$ and have the boundary conventions of Definition 2.2.
 
-Given these parameters and a reference width $1\le B\le B_*$, the procedure $\ensuremath{\mathsf{Solve}}$ will always return an integer vector $p\in[a,b]$. Its target comparisons are $$\begin{equation}
-\label{eq:comparison-guarantees}
+Given these parameters and a reference width $1\le B\le B_*$, the procedure $\mathsf{Solve}$ will always return an integer vector $p\in[a,b]$. Its target comparisons are $$\begin{equation}
+\tag{3.1}
  \mathop{\mathrm{Pr}}(p\not\ge y)\le\frac1{16},\qquad
  \mathop{\mathrm{Pr}}(p\not\le z)\le\frac1{16},
 \end{equation}$$ separately for each fixed admissible $y$ and each fixed admissible $z$. The event $p\not\ge y$ means that the inequality fails in at least one coordinate. Thus each success is a whole-vector event, but the comparison is fixed outside the probability. Section 6 proves this pointwise assertion; it does not assert simultaneous success for all admissible comparisons.
@@ -167,7 +167,7 @@ Given these parameters and a reference width $1\le B\le B_*$, the procedure $\en
 ### A rank that decreases with the support parameters
 
 Define the positive rational parameter $R$ and a probability measure $\mu$ on $V$ by $$\begin{equation}
-\label{eq:rank-parameter}
+\tag{3.2}
  R=km\sum_{i\in V}\frac1{\alpha_i\beta_i},\qquad
  \mu(S)=
  \frac{\displaystyle\sum_{i\in S}1/(\alpha_i\beta_i)}
@@ -231,7 +231,7 @@ There is a second consequence of support containment that will be used in orient
 
 Before truncating a box, the algorithm will test whether a comparison near that boundary can be handled with a reduced budget. A translated comparison gives the test: if successful, it forces enough motion to continue tightening. In this lemma take any integer $s\ge1$, put $h=1/s$, and let $B$ be the reference width. Their algorithmic values are fixed in Section 4.
 
-**Lemma 3.6** (Tightening projection). *Suppose $B>128s$ and define $$\delta=\floor{B/(4s)},\qquad C=B-\delta,\qquad h=1/s.$$ Then $\delta>0$, and the following statements hold for $[a,b]$.*
+**Lemma 3.6** (Tightening projection). *Suppose $B>128s$ and define $$\delta=\lfloor B/(4s)\rfloor,\qquad C=B-\delta,\qquad h=1/s.$$ Then $\delta>0$, and the following statements hold for $[a,b]$.*
 
 1.  *If $y$ is a subsolution with $d=\max_i(y_i-a_i)>C$, then $u=\max(y-d+\delta,a)$ is a subsolution in the same box, $u\le y$, and $$\begin{align*}
      S_u&=\{i:y_i-a_i>d-\delta\}
@@ -246,9 +246,9 @@ Before truncating a box, the algorithm will test whether a comparison near that 
     \end{align*}$$*
 
 *Proof.* We have $B/(4s)>32$, so $\delta\ge32$, whereas $\delta\le B/4$. In particular $B-2\delta\ge B/2>0$ and $2\delta\le B/(2s)\le hB$. For part (i), set $c=d-\delta$. The threat $d>B-\delta$ implies $$\begin{equation}
-\label{bud:tightening-shift}
+\tag{3.3}
  c>B-2\delta\ge B-hB,\qquad c>0.
-\end{equation}$$ It follows that $a\le u=\max(y-c,a)\le y\le b$. A coordinate is active precisely when $y_i-a_i>c$. At such a coordinate $u_i=y_i-c$ and $y_i>a_i$, whence $$u_i=y_i-c\le F_i(y)-c=F_i(y-c)\le F_i(u).$$ Equation (bud:tightening-shift) also places every active coordinate strictly above $a_i+B-hB$, and therefore in the asserted inclusive set; no rounding of that real threshold is used. Finally, $$u_i-a_i=\max\{y_i-a_i-d+\delta,0\}\le\delta,$$ with equality at a coordinate attaining $d$.
+\end{equation}$$ It follows that $a\le u=\max(y-c,a)\le y\le b$. A coordinate is active precisely when $y_i-a_i>c$. At such a coordinate $u_i=y_i-c$ and $y_i>a_i$, whence $$u_i=y_i-c\le F_i(y)-c=F_i(y-c)\le F_i(u).$$ Equation (3.3) also places every active coordinate strictly above $a_i+B-hB$, and therefore in the asserted inclusive set; no rounding of that real threshold is used. Finally, $$u_i-a_i=\max\{y_i-a_i-d+\delta,0\}\le\delta,$$ with equality at a coordinate attaining $d$.
 
 For part (ii), put $c=e-\delta$. The same inequalities show $c>B-2\delta\ge B-hB$ and $c>0$, so $a\le z\le v=\min(z+c,b)\le b$. Its active test is $b_i-z_i>c$. At an active coordinate $z_i<b_i$, and $$v_i=z_i+c\ge F_i(z)+c=F_i(z+c)\ge F_i(v).$$ The active coordinate lies strictly below $b_i-B+hB$, giving the low set in the statement. Moreover, $$b_i-v_i=\max\{b_i-z_i-e+\delta,0\}\le\delta,$$ with equality wherever $e$ is attained. This proves the second part. ◻
 
@@ -256,10 +256,10 @@ If the high set in part (i) has $\alpha$-weight at most $\eta k$, then $u$ quali
 
 ## Recursive procedures and unconditional termination
 
-There are four mutually recursive procedures. The main procedure $\ensuremath{\mathsf{Solve}}$ narrows a box, using repeated smaller-rank solves through $\ensuremath{\mathsf{Ask}}$. It chooses the direction of the final narrowing through $\ensuremath{\mathsf{OrientPlus}}$, which repeats $\ensuremath{\mathsf{Orient}}$. We give all instructions first and then prove that this recursion terminates on every tape. The later correctness argument will place probabilistic guarantees on these already defined computations.
+There are four mutually recursive procedures. The main procedure $\mathsf{Solve}$ narrows a box, using repeated smaller-rank solves through $\mathsf{Ask}$. It chooses the direction of the final narrowing through $\mathsf{OrientPlus}$, which repeats $\mathsf{Orient}$. We give all instructions first and then prove that this recursion terminates on every tape. The later correctness argument will place probabilistic guarantees on these already defined computations.
 
 The graph, transformed operator $F$, and number $B_*$ are fixed for the whole run. All vector operations are coordinatewise. Scalar shifts such as $a+C$ use the same scalar at every coordinate, and rational floors, including floors of negative values, are taken toward minus infinity. Set $$\begin{equation}
-\label{eq:global-parameters}
+\tag{4.1}
 \begin{gathered}
  \eta=\frac45,\qquad
  g=1+\left\lceil\log_2(B_*+1)\right\rceil,\qquad
@@ -271,47 +271,47 @@ The graph, transformed operator $F$, and number $B_*$ are fixed for the whole ru
 A permitted solver input is $$(a,b;B,\alpha,\beta,k,m),\qquad
  a,b\in\mathbb Z^V,\quad a\le b,\quad1\le B\le B_*,\quad b-a\le B,$$ with positive rational support weights and budgets. Unmentioned parameters are inherited by a subcall. A changed parameter belongs only to that subcall and never alters its caller’s parameters. Each subcall uses fresh fair bits, independent of its pre-call history. Repetitions on a fixed input are independent.
 
-The deterministic routine $\ensuremath{\mathsf{Basic}}(a,b)$ is exactly that of Lemma 2.4: start at $p=a$, compute $p'=\mathop{\mathrm{clip}}_{[a,b]}F(p)$ synchronously, return $p$ when $p'=p$, and otherwise replace $p$ by $p'$. It will be invoked only at small reference widths.
+The deterministic routine $\mathsf{Basic}(a,b)$ is exactly that of Lemma 2.4: start at $p=a$, compute $p'=\mathop{\mathrm{clip}}_{[a,b]}F(p)$ synchronously, return $p$ when $p'=p$, and otherwise replace $p$ by $p'$. It will be invoked only at small reference widths.
 
 ### The two repetition wrappers
 
 The following wrappers refer to procedures specified immediately below. Their termination, together with the rest of the mutual recursion, is proved in Proposition 4.5.
 
-**Procedure 4.1** (Repeated comparison). For its given solver input, $\ensuremath{\mathsf{Ask}}$ runs $J$ independent copies of $\ensuremath{\mathsf{Solve}}$ and returns their coordinatewise median.
+**Procedure 4.1** (Repeated comparison). For its given solver input, $\mathsf{Ask}$ runs $J$ independent copies of $\mathsf{Solve}$ and returns their coordinatewise median.
 
-**Procedure 4.2** (Repeated orientation). For its given orientation input, $\ensuremath{\mathsf{OrientPlus}}$ runs $J$ independent copies of $\ensuremath{\mathsf{Orient}}$. It returns the majority choice in $\{Y,Z\}$ and the concatenation of all exceptional-set lists in trial order. It retains minority-trial lists and duplicate entries.
+**Procedure 4.2** (Repeated orientation). For its given orientation input, $\mathsf{OrientPlus}$ runs $J$ independent copies of $\mathsf{Orient}$. It returns the majority choice in $\{Y,Z\}$ and the concatenation of all exceptional-set lists in trial order. It retains minority-trial lists and duplicate entries.
 
-Every $\ensuremath{\mathsf{Ask}}$ below reduces a budget or applies Lemma 3.3. The main continuation of $\ensuremath{\mathsf{Solve}}$ is a single unamplified call. Orientation is used only at $R\ge1$, and its own width recursion leaves all support parameters unchanged.
+Every $\mathsf{Ask}$ below reduces a budget or applies Lemma 3.3. The main continuation of $\mathsf{Solve}$ is a single unamplified call. Orientation is used only at $R\ge1$, and its own width recursion leaves all support parameters unchanged.
 
 ### Narrowing the box
 
 The tightening loop raises the lower bound or lowers the upper bound whenever a repeated solve moves some coordinate by at least $\delta$. After it stops, the choice $Z$ caps the upper boundary, while $Y$ caps the lower boundary. The exceptional-set calls supplement that one main continuation.
 
-**Procedure 4.3** (The solver). Given $(a,b;B,\alpha,\beta,k,m)$, compute $R,\mu$ from Equation (eq:rank-parameter) and execute these steps.
+**Procedure 4.3** (The solver). Given $(a,b;B,\alpha,\beta,k,m)$, compute $R,\mu$ from Equation (3.2) and execute these steps.
 
-1.   If $R<1$, return the vector with coordinate $b_i$ when $\beta_i>m$ and $a_i$ otherwise. If $R\ge1$ but $B\le128s$, return $\ensuremath{\mathsf{Basic}}(a,b)$.
+1.   If $R<1$, return the vector with coordinate $b_i$ when $\beta_i>m$ and $a_i$ otherwise. If $R\ge1$ but $B\le128s$, return $\mathsf{Basic}(a,b)$.
 
 2.   Define $\delta=\lfloor B/(4s)\rfloor$ and $C=B-\delta$. Run the following loop with fixed $B,\alpha,\beta,k,m$ and changing bounds, still denoted by $a,b$.
 
-    1.  Evaluate $$r=\ensuremath{\mathsf{Ask}}(a,b;B,\alpha,\beta,\eta k,m).$$ If $r_i-a_i\ge\delta$ for some $i$, replace the entire lower-bound vector $a$ by $r$ and restart the loop. Otherwise proceed without changing $a$.
+    1.  Evaluate $$r=\mathsf{Ask}(a,b;B,\alpha,\beta,\eta k,m).$$ If $r_i-a_i\ge\delta$ for some $i$, replace the entire lower-bound vector $a$ by $r$ and restart the loop. Otherwise proceed without changing $a$.
 
-    2.  Evaluate $$r=\ensuremath{\mathsf{Ask}}(a,b;B,\alpha,\beta,k,\eta m).$$ If $b_i-r_i\ge\delta$ for some $i$, replace the entire upper-bound vector $b$ by $r$ and restart. Otherwise stop the loop with both bounds unchanged in this pass.
+    2.  Evaluate $$r=\mathsf{Ask}(a,b;B,\alpha,\beta,k,\eta m).$$ If $b_i-r_i\ge\delta$ for some $i$, replace the entire upper-bound vector $b$ by $r$ and restart. Otherwise stop the loop with both bounds unchanged in this pass.
 
-3.   Using the final tightening box, evaluate $$(\chi,\mathcal H)=\ensuremath{\mathsf{OrientPlus}}(a,b;B,\alpha,\beta,k,m),$$ where $\chi\in\{Y,Z\}$ and $\mathcal H$ is a list of subsets of $V$.
+3.   Using the final tightening box, evaluate $$(\chi,\mathcal H)=\mathsf{OrientPlus}(a,b;B,\alpha,\beta,k,m),$$ where $\chi\in\{Y,Z\}$ and $\mathcal H$ is a list of subsets of $V$.
 
 4.   When $\chi=Z$:
 
     1.  For every entry $H$ of $\mathcal H$, form $$\alpha_i^H=\begin{cases}\alpha_i/2,&i\in H,\\\alpha_i,&i\notin H,\end{cases}
-         \qquad r_H=\ensuremath{\mathsf{Ask}}(a,b;B,\alpha^H,\beta,3k/5,m).$$
+         \qquad r_H=\mathsf{Ask}(a,b;B,\alpha^H,\beta,3k/5,m).$$
 
-    2.  Execute the main continuation $$p=\ensuremath{\mathsf{Solve}}\bigl(a,\min(b,a+C);C,\alpha,\beta,k,m\bigr),$$ and return the coordinatewise maximum of $p$ and all $r_H$.
+    2.  Execute the main continuation $$p=\mathsf{Solve}\bigl(a,\min(b,a+C);C,\alpha,\beta,k,m\bigr),$$ and return the coordinatewise maximum of $p$ and all $r_H$.
 
 5.   When $\chi=Y$:
 
     1.  For every entry $H$ of $\mathcal H$, form $$\beta_i^H=\begin{cases}\beta_i/2,&i\in H,\\\beta_i,&i\notin H,\end{cases}
-         \qquad r_H=\ensuremath{\mathsf{Ask}}(a,b;B,\alpha,\beta^H,k,3m/5).$$
+         \qquad r_H=\mathsf{Ask}(a,b;B,\alpha,\beta^H,k,3m/5).$$
 
-    2.  Execute the main continuation $$p=\ensuremath{\mathsf{Solve}}\bigl(\max(a,b-C),b;C,\alpha,\beta,k,m\bigr),$$ and return the coordinatewise minimum of $p$ and all $r_H$.
+    2.  Execute the main continuation $$p=\mathsf{Solve}\bigl(\max(a,b-C),b;C,\alpha,\beta,k,m\bigr),$$ and return the coordinatewise minimum of $p$ and all $r_H$.
 
 A listed call always uses the final tightening box, independent of all previous listed outputs. Duplicate entries cause distinct calls. The maximum or minimum always includes $p$, so an empty list is permitted.
 
@@ -321,20 +321,20 @@ An orientation trial repeatedly averages results from the two reduced budgets. L
 
 **Procedure 4.4** (Orientation). For $(a,b;B,\alpha,\beta,k,m)$ with $R\ge1$, compute $\mu$ and proceed as follows.
 
-1.   If $B\le128s$, compute $p=\ensuremath{\mathsf{Basic}}(a,b)$ and put $$P=\{i:p_i\ge a_i+B/2\}.$$ Return $Y$ with the one-entry list $(V\setminus P)$ if $\mu(P)>1/2$; otherwise return $Z$ with $(P)$.
+1.   If $B\le128s$, compute $p=\mathsf{Basic}(a,b)$ and put $$P=\{i:p_i\ge a_i+B/2\}.$$ Return $Y$ with the one-entry list $(V\setminus P)$ if $\mu(P)>1/2$; otherwise return $Z$ with $(P)$.
 
 2.   Initialize $$q_0=\left\lfloor\frac{a+b}{2}\right\rfloor,\qquad
      D=\left\lfloor\frac{B}{32s}\right\rfloor,\qquad
      E_0=\left\lfloor\frac B8\right\rfloor.$$ For $j=0,\ldots,s-1$, make independent calls $$\begin{aligned}
-     r_1&=\ensuremath{\mathsf{Ask}}(q_j-D,q_j+D;2D,\alpha,\beta,\eta k,m),\\
-     r_2&=\ensuremath{\mathsf{Ask}}(q_j-D,q_j+D;2D,\alpha,\beta,k,\eta m),
+     r_1&=\mathsf{Ask}(q_j-D,q_j+D;2D,\alpha,\beta,\eta k,m),\\
+     r_2&=\mathsf{Ask}(q_j-D,q_j+D;2D,\alpha,\beta,k,\eta m),
     \end{aligned}$$ and set $$q_{j+1}=\mathop{\mathrm{clip}}_{[a,b]}\left(\left\lfloor\frac{r_1+r_2}{2}\right\rfloor\right).$$
 
 3.   Form the disjoint displacement sets $$P=\{i:(q_s)_i-(q_0)_i>2hB\},\qquad
      N=\{i:(q_s)_i-(q_0)_i<-2hB\}.$$ If $\mu(P)>1/2$, return $Y$ and $(V\setminus P)$. If that test fails but $\mu(N)>1/2$, return $Z$ and $(V\setminus N)$.
 
 4.   If neither test returned, draw $j$ uniformly from $\{0,\ldots,s-1\}$ using $\log_2s$ fresh bits. Evaluate $$(\chi,\mathcal H)=
-     \ensuremath{\mathsf{Orient}}(q_j-E_0,q_j+E_0;2E_0,\alpha,\beta,k,m).$$ Return $\chi$ and the list $\mathcal H$ followed by $P,N$.
+     \mathsf{Orient}(q_j-E_0,q_j+E_0;2E_0,\alpha,\beta,k,m).$$ Return $\chi$ and the list $\mathcal H$ followed by $P,N$.
 
 Store the iterates $q_0,\ldots,q_{s-1}$ as they are produced so that the sampled one is available. This is finite local storage and will be charged in Section 7. The comparison cores used to analyze these procedures are never computed by the algorithm.
 
@@ -342,38 +342,38 @@ Store the iterates $q_0,\ldots,q_{s-1}$ as they are produced so that the sampled
 
 Before discussing accuracy, we prove that every execution is finite and that all recursive inputs and outputs have their stated types. These facts must survive failed comparisons: a failed tape may change the answers, but it must not invalidate the program or its resource bounds. Recall that $d(R)$ is the least nonnegative integer satisfying $(9/10)^{d(R)}R<1$.
 
-**Proposition 4.5**. *For every permitted $\ensuremath{\mathsf{Solve}}$ input, the execution and all its subroutine executions terminate on every random tape. The outputs of $\ensuremath{\mathsf{Solve}}$ and $\ensuremath{\mathsf{Ask}}$ are integer vectors in their respective input boxes. The outputs of $\ensuremath{\mathsf{Orient}}$ and $\ensuremath{\mathsf{OrientPlus}}$ have the stated choice and list types, and each listed set has input measure at most $1/2$. Moreover:*
+**Proposition 4.5**. *For every permitted $\mathsf{Solve}$ input, the execution and all its subroutine executions terminate on every random tape. The outputs of $\mathsf{Solve}$ and $\mathsf{Ask}$ are integer vectors in their respective input boxes. The outputs of $\mathsf{Orient}$ and $\mathsf{OrientPlus}$ have the stated choice and list types, and each listed set has input measure at most $1/2$. Moreover:*
 
-1.  *Tightening makes at most $8ns$ updates and $16ns+2$ calls to $\ensuremath{\mathsf{Ask}}$.*
+1.  *Tightening makes at most $8ns$ updates and $16ns+2$ calls to $\mathsf{Ask}$.*
 
-2.  *A chain of main $\ensuremath{\mathsf{Solve}}$ continuations contains at most $$\begin{equation}
-    \label{eq:main-chain-length}
+2.  *A chain of main $\mathsf{Solve}$ continuations contains at most $$\begin{equation}
+    \tag{4.2}
      K=8s(g+1)+1
     \end{equation}$$ solver invocations.*
 
-3.  *One $\ensuremath{\mathsf{Orient}}$ trial visits at most $g+1$ orientation invocations and returns at most $2g+2$ sets. Consequently $\ensuremath{\mathsf{OrientPlus}}$ returns at most $J(2g+2)$ sets, counting repetitions.*
+3.  *One $\mathsf{Orient}$ trial visits at most $g+1$ orientation invocations and returns at most $2g+2$ sets. Consequently $\mathsf{OrientPlus}$ returns at most $J(2g+2)$ sets, counting repetitions.*
 
 *Proof.* We induct on the solver rank and establish the output assertions at the same time as termination. At rank zero, $R<1$, and the endpoint rule returns immediately in the given box. Fix a positive rank and assume these properties for every smaller-rank solver input.
 
 An ordinary budget change multiplies $R$ by $4/5$. Reweighting a set with $\mu(H)\le1/2$ multiplies it by $(3/5)(1+\mu(H))\le9/10$. For either change, $$(9/10)^{d(R)-1}R_{\mathrm{child}}
- \le(9/10)^{d(R)}R<1,$$ so the child has smaller rank. Such $\ensuremath{\mathsf{Ask}}$ calls terminate by the induction hypothesis. Their medians remain integer vectors in their input boxes, irrespective of comparison accuracy.
+ \le(9/10)^{d(R)}R<1,$$ so the child has smaller rank. Such $\mathsf{Ask}$ calls terminate by the induction hypothesis. Their medians remain integer vectors in their input boxes, irrespective of comparison accuracy.
 
 ##### Orientation at the current rank.
 
-The only solver calls within orientation are through budget-reduced $\ensuremath{\mathsf{Ask}}$. At width $B\le128s$, $\ensuremath{\mathsf{Basic}}$ terminates by Lemma 2.4; the returned set is either $P$ of measure at most $1/2$ or the complement of a set of measure greater than $1/2$. At larger width, both $D=\floor{B/(32s)}$ and $E_0=\floor{B/8}$ are positive. Each reduced call uses a legitimate centered box with reference width $2D\le B/(16s)$. Its result lies between $q_j-D$ and $q_j+D$. The integer floor of their average lies between these same integer endpoints. Since $q_j\in[a,b]$, subsequent clipping keeps the next center in $[a,b]$ and cannot increase its distance from $q_j$. Therefore $$\begin{equation}
-\label{alg:center-step-bound}
+The only solver calls within orientation are through budget-reduced $\mathsf{Ask}$. At width $B\le128s$, $\mathsf{Basic}$ terminates by Lemma 2.4; the returned set is either $P$ of measure at most $1/2$ or the complement of a set of measure greater than $1/2$. At larger width, both $D=\lfloor B/(32s)\rfloor$ and $E_0=\lfloor B/8\rfloor$ are positive. Each reduced call uses a legitimate centered box with reference width $2D\le B/(16s)$. Its result lies between $q_j-D$ and $q_j+D$. The integer floor of their average lies between these same integer endpoints. Since $q_j\in[a,b]$, subsequent clipping keeps the next center in $[a,b]$ and cannot increase its distance from $q_j$. Therefore $$\begin{equation}
+\tag{4.3}
  |(q_{j+1})_i-(q_j)_i|\le D\qquad(i\in V).
 \end{equation}$$ This proves that all $s$ loop steps terminate with valid centers.
 
-The early returns again use complements of sets with measure greater than $1/2$. When both tests fail, the appended $P,N$ each have measure at most $1/2$. The child box has positive width $2E_0\le B/4$ and unchanged support parameters, hence unchanged $\mu$. A separate induction on this decreasing positive integer width proves orientation termination and the measure assertion. After $r$ child edges its width is at most $B_*/4^r$. Since $g>\log_2 B_*$, there are at most $g$ edges, or $g+1$ invocations. The final one returns one set and each ancestor adds two, giving $1+2g\le2g+2$ entries. Repeating this finite trial $J$ times gives a well-defined majority because $J$ is odd, and concatenation proves the list bound for $\ensuremath{\mathsf{OrientPlus}}$.
+The early returns again use complements of sets with measure greater than $1/2$. When both tests fail, the appended $P,N$ each have measure at most $1/2$. The child box has positive width $2E_0\le B/4$ and unchanged support parameters, hence unchanged $\mu$. A separate induction on this decreasing positive integer width proves orientation termination and the measure assertion. After $r$ child edges its width is at most $B_*/4^r$. Since $g>\log_2 B_*$, there are at most $g$ edges, or $g+1$ invocations. The final one returns one set and each ancestor adds two, giving $1+2g\le2g+2$ entries. Repeating this finite trial $J$ times gives a well-defined majority because $J$ is odd, and concatenation proves the list bound for $\mathsf{OrientPlus}$.
 
 ##### Tightening at the current rank.
 
 The solver’s small-width branch is already covered by basic iteration. Otherwise $B>128s$, and $$\begin{equation}
-\label{alg:delta-bound}
- \delta=\floor{B/(4s)}\ge\frac{B}{8s}>0,
+\tag{4.4}
+ \delta=\lfloor B/(4s)\rfloor\ge\frac{B}{8s}>0,
  \qquad0<C=B-\delta<B.
-\end{equation}$$ Every tightening output is inside the current box. A lower update only raises $a$, an upper update only lowers $b$, and both preserve $a\le b$. At least one coordinate moves by $\delta$. The integer quantity $\sum_i(b_i-a_i)$ starts at most $nB$ and decreases by at least $\delta$ at each update. There are at most $nB/\delta\le8ns$ updates. A pass contains at most two $\ensuremath{\mathsf{Ask}}$ calls and either restarts after an update or is the final pass. This gives $2(8ns+1)=16ns+2$ calls.
+\end{equation}$$ Every tightening output is inside the current box. A lower update only raises $a$, an upper update only lowers $b$, and both preserve $a\le b$. At least one coordinate moves by $\delta$. The integer quantity $\sum_i(b_i-a_i)$ starts at most $nB$ and decreases by at least $\delta$ at each update. There are at most $nB/\delta\le8ns$ updates. A pass contains at most two $\mathsf{Ask}$ calls and either restarts after an update or is the final pass. This gives $2(8ns+1)=16ns+2$ calls.
 
 ##### The main continuation and its returned vector.
 
@@ -386,17 +386,17 @@ Work backwards along this finite chain. All reweighted outputs lie in the node�
 
 The solver uses an orientation to choose which boundary to truncate. Choice $Z$ lowers the upper bound and can exclude a subsolution; choice $Y$ raises the lower bound and can exclude a supersolution. The alternative below applies when a fixed comparison has sufficiently heavy support near the affected boundary: with high probability, the procedure either chooses the other direction or returns a set on which that support is concentrated enough for reweighting. Section 6 shows that tightening ensures this hypothesis whenever truncation threatens the comparison.
 
-Fix an integer rank $r\geq1$. Throughout this section, assume Equation (eq:comparison-guarantees) for every $\ensuremath{\mathsf{Solve}}$ input of rank less than $r$, and consider $\ensuremath{\mathsf{Orient}}$ inputs of rank $r$. The support parameters remain unchanged in an orientation’s recursive call, so that call retains rank $r$. We prove its guarantee by induction on the reference width. Calls from the center loop to $\ensuremath{\mathsf{Ask}}$, on the other hand, reduce rank and may use the assumed comparison guarantees. As in Equation (eq:global-parameters), write $$\varepsilon=2^{-J}.$$ This error parameter is used only in the proof.
+Fix an integer rank $r\geq1$. Throughout this section, assume Equation (3.1) for every $\mathsf{Solve}$ input of rank less than $r$, and consider $\mathsf{Orient}$ inputs of rank $r$. The support parameters remain unchanged in an orientation’s recursive call, so that call retains rank $r$. We prove its guarantee by induction on the reference width. Calls from the center loop to $\mathsf{Ask}$, on the other hand, reduce rank and may use the assumed comparison guarantees. As in Equation (4.1), write $$\varepsilon=2^{-J}.$$ This error parameter is used only in the proof.
 
 For a box $[a,b]$ with reference width $B$, define the extreme cores of a subsolution $y$ and a supersolution $z$ by $$\begin{equation}
-\label{eq:orientation-cores}
+\tag{5.1}
   I_y=\{i:y_i\geq a_i+B-hB\},
   \qquad
   I_z=\{i:z_i\leq b_i-B+hB\}.
 \end{equation}$$ The inequalities $B>0$ and $h<1$ imply $I_y\subseteq S_y$ and $I_z\subseteq S_z$.
 
-**Proposition 5.1** (Orientation). *Assume the lower-rank comparison guarantees stated at the beginning of this section. On a fixed permitted input $(a,b;B,\alpha,\beta,k,m)$ of rank $r$, let $(\chi,\mathcal H)$ be the output of $\ensuremath{\mathsf{Orient}}$. For every fixed admissible subsolution $y$ of $[a,b]$ whose core in Equation (eq:orientation-cores) satisfies $\alpha(I_y)>\eta k$, $$\begin{equation}
-\label{ori:positive-alternative}
+**Proposition 5.1** (Orientation). *Assume the lower-rank comparison guarantees stated at the beginning of this section. On a fixed permitted input $(a,b;B,\alpha,\beta,k,m)$ of rank $r$, let $(\chi,\mathcal H)$ be the output of $\mathsf{Orient}$. For every fixed admissible subsolution $y$ of $[a,b]$ whose core in Equation (5.1) satisfies $\alpha(I_y)>\eta k$, $$\begin{equation}
+\tag{5.2}
   \Pr\left(
      \chi=Y
      \ \text{or}\
@@ -404,7 +404,7 @@ For a box $[a,b]$ with reference width $B$, define the extreme cores of a subsol
           \alpha(S_y\cap H)>\eta k
   \right)\geq 1-\frac1{16}.
 \end{equation}$$ Separately, for every fixed admissible supersolution $z$ of $[a,b]$ with $\beta(I_z)>\eta m$, $$\begin{equation}
-\label{ori:negative-alternative}
+\tag{5.3}
   \Pr\left(
      \chi=Z
      \ \text{or}\
@@ -413,13 +413,13 @@ For a box $[a,b]$ with reference width $B$, define the extreme cores of a subsol
   \right)\geq 1-\frac1{16}.
 \end{equation}$$ On every tape, every set in $\mathcal H$ has $\mu$-measure at most $1/2$. Each probability statement remains valid conditional on a pre-call history that fixes its input and qualifying comparison, when the call uses fresh random bits.*
 
-The two assertions are separate pointwise guarantees: they do not require one event that works for all comparisons. Every returned set $H$ has $\mu$-measure at most $1/2$, so a heavy support intersection is exactly what Lemma 3.3 needs to preserve the comparison while decreasing rank. We first prove the proposition for one orientation trial, then amplify its alternative for $\ensuremath{\mathsf{OrientPlus}}$.
+The two assertions are separate pointwise guarantees: they do not require one event that works for all comparisons. Every returned set $H$ has $\mu$-measure at most $1/2$, so a heavy support intersection is exactly what Lemma 3.3 needs to preserve the comparison while decreasing rank. We first prove the proposition for one orientation trial, then amplify its alternative for $\mathsf{OrientPlus}$.
 
 The proof follows the deviation of a fixed comparison from the centers produced by the procedure. Reliable lower-rank comparisons make this deviation nonincreasing. Whenever the projected support meets the reduced budget, both tests qualify and force a definite decrease. Many such times move the entire extreme core into a recorded displacement set. If few times qualify, a fresh sampled center usually has a heavy projected support; we will place that support in the extreme core of the smaller recursive box. The next lemmas establish these two routes before the width-induction proof.
 
 ### Whole-vector amplification
 
-**Lemma 5.2** (Amplified comparisons). *Let $\ensuremath{\mathsf{Ask}}$ have an input of rank less than $r$, and let $p$ be its returned vector. For each fixed admissible subsolution $y$ of its input box, and separately for each fixed admissible supersolution $z$, $$\Pr(p\not\geq y)\leq\varepsilon,
+**Lemma 5.2** (Amplified comparisons). *Let $\mathsf{Ask}$ have an input of rank less than $r$, and let $p$ be its returned vector. For each fixed admissible subsolution $y$ of its input box, and separately for each fixed admissible supersolution $z$, $$\Pr(p\not\geq y)\leq\varepsilon,
   \qquad
   \Pr(p\not\leq z)\leq\varepsilon.$$ Both conclusions also hold conditional on any pre-call history that determines the input and the indicated admissible comparison, provided the call uses fresh randomness.*
 
@@ -434,10 +434,10 @@ To apply either argument conditionally, first fix the history preceding the call
 
 The loop tests comparisons in boxes of radius $D$; a recursive orientation call uses the larger radius $E_0$. Both projections must be admissible, and the support tested at radius $D$ must lie in the extreme core of the radius-$E_0$ box. The next estimates supply these facts: the deviations are large enough for both projections, and the boundary layer of the larger box is at least $2D$ wide. Only a nonempty core is needed here, and the estimates hold on every tape.
 
-**Lemma 5.3** (Center estimates). *Let $B>128s$, and let $q_0,\ldots,q_s$ be the centers in Step [alg:orient-loop] of $\ensuremath{\mathsf{Orient}}$. Put $$D=\left\lfloor\frac{B}{32s}\right\rfloor,
+**Lemma 5.3** (Center estimates). *Let $B>128s$, and let $q_0,\ldots,q_s$ be the centers in Step O2 of $\mathsf{Orient}$. Put $$D=\left\lfloor\frac{B}{32s}\right\rfloor,
   \qquad
   E_0=\left\lfloor\frac B8\right\rfloor.$$ Then $q_j\in[a,b]$ and $\lvert q_{j+1,i}-q_{j,i}\rvert\leq D$ for every applicable $i,j$, on every random tape. Moreover, $$\begin{equation}
-\label{ori:radius-estimates}
+\tag{5.4}
   D\geq\frac{B}{64s}>0,
   \qquad
   sD\leq E_0,
@@ -445,43 +445,43 @@ The loop tests comparisons in boxes of radius $D$; a recursive orientation call 
   2D\leq h(2E_0).
 \end{equation}$$ For a subsolution $y$ with $I_y\ne\varnothing$, set $d_j=\max_i(y_i-q_{j,i})$. Then $$\begin{align}
   d_j&\geq B/2-hB-sD-1\geq 2E_0
-       &&(0\leq j\leq s), \label{ori:positive-deviation}\\
+       &&(0\leq j\leq s), \tag{5.5}\\
   d_0-(y_i-q_{0,i})&\leq hB+1
-       &&(i\in I_y). \label{ori:positive-deficit}
+       &&(i\in I_y). \tag{5.6}
 \end{align}$$ For a supersolution $z$ with $I_z\ne\varnothing$, set $e_j=\max_i(q_{j,i}-z_i)$. Then $$\begin{align}
   e_j&\geq B/2-hB-sD-1\geq 2E_0
-       &&(0\leq j\leq s), \label{ori:negative-deviation}\\
+       &&(0\leq j\leq s), \tag{5.7}\\
   e_0-(q_{0,i}-z_i)&\leq hB+1
-       &&(i\in I_z). \label{ori:negative-deficit}
+       &&(i\in I_z). \tag{5.8}
 \end{align}$$ The coordinate widths may be unequal and may be zero.*
 
 *Proof.* The output-type assertion of Proposition 4.5 puts both answers at time $j$, and therefore their floored average, in $[q_j-D,q_j+D]$. Since $q_j\in[a,b]$, clipping that average to $[a,b]$ cannot move a coordinate farther from $q_j$. Starting with $q_0\in[a,b]$, induction proves containment and the step bound without any comparison-success assumption.
 
 For the radius estimates, $B/(32s)>4$, so its floor is at least half its value. Also, $$sD\leq \frac{B}{32}
        \leq \frac B8-1
-       \leq E_0.$$ Here $B>128s$ and the global bound $s\geq16$ justify the middle inequality. Dividing the resulting inequality $sD\leq E_0$ by $s$ gives the last inequality in Equation (ori:radius-estimates).
+       \leq E_0.$$ Here $B>128s$ and the global bound $s\geq16$ justify the middle inequality. Dividing the resulting inequality $sD\leq E_0$ by $s$ gives the last inequality in Equation (5.4).
 
 To compare a core coordinate with the initial center, write $\ell_i=b_i-a_i$. Then $0\leq\ell_i\leq B$ and $$q_{0,i}=a_i+\left\lfloor\frac{\ell_i}{2}\right\rfloor.$$ On the subsolution side, $y_i\leq b_i$ implies $$d_0\leq\max_i\left\lceil\frac{\ell_i}{2}\right\rceil
       \leq\left\lceil\frac B2\right\rceil.$$ A coordinate of the high core, however, satisfies $$y_i-q_{0,i}
   \geq B-hB-\left\lfloor\frac{\ell_i}{2}\right\rfloor
-  \geq \frac B2-hB.$$ The difference between these two bounds is at most $hB+1/2$, which proves Equation (ori:positive-deficit). During the loop each coordinate moves by at most $sD$ in total. Keeping any one high-core coordinate in the maximum defining $d_j$ therefore gives $d_j\geq B/2-hB-sD$, and in particular the first inequality of Equation (ori:positive-deviation).
+  \geq \frac B2-hB.$$ The difference between these two bounds is at most $hB+1/2$, which proves Equation (5.6). During the loop each coordinate moves by at most $sD$ in total. Keeping any one high-core coordinate in the maximum defining $d_j$ therefore gives $d_j\geq B/2-hB-sD$, and in particular the first inequality of Equation (5.5).
 
 For the supersolution, $z_i\geq a_i$ instead gives $$e_0\leq\max_i\left\lfloor\frac{\ell_i}{2}\right\rfloor
       \leq\left\lfloor\frac B2\right\rfloor.$$ At a coordinate in the low core, $$q_{0,i}-z_i
   \geq B-hB-\left\lceil\frac{\ell_i}{2}\right\rceil
-  \geq \frac B2-hB-\frac12.$$ This proves the initial-deficit bound (ori:negative-deficit). Subtracting the possible movement $sD$ proves the first inequality in Equation (ori:negative-deviation).
+  \geq \frac B2-hB-\frac12.$$ This proves the initial-deficit bound (5.8). Subtracting the possible movement $sD$ proves the first inequality in Equation (5.7).
 
 It remains to place both deviations above the child-box width. Using $sD\leq B/32$ and $2E_0\leq B/4$, we obtain $$\left(\frac B2-hB-sD-1\right)-2E_0
   \geq B\left(\frac7{32}-\frac1s\right)-1
   >0.$$ The final inequality follows from $s\geq16$ and $B>128s$. It completes both deviation estimates. ◻
 
 These estimates let us use the centered projections from Lemma 3.5 at both radii needed by the algorithm: $D$ in the loop and $E_0$ in the recursive call. Whenever the corresponding core is nonempty, denote these projections by $$\begin{equation}
-\label{ori:projected-comparisons}
+\tag{5.9}
   y^{j,A}=\max(y-d_j+A,q_j-A),
   \qquad
   z^{j,A}=\min(z+e_j-A,q_j+A).
 \end{equation}$$ For $A\in\{D,E_0\}$, they are comparisons in $[q_j-A,q_j+A]$, with exact supports $$\begin{equation}
-\label{ori:projected-supports}
+\tag{5.10}
   S_{y^{j,A}}=\{i:y_i-q_{j,i}>d_j-2A\}\subseteq S_y,
   \qquad
   S_{z^{j,A}}=\{i:q_{j,i}-z_i>e_j-2A\}\subseteq S_z.
@@ -489,11 +489,11 @@ These estimates let us use the centered projections from Lemma 3.5 at both radi
 
 ### Reduced budgets force a decrease in deviation
 
-Consider one of these fixed admissible comparisons. At each time its projection qualifies for the $\ensuremath{\mathsf{Ask}}$ call that retains its own budget. Sometimes it also qualifies for the call that reduces that budget. We call those times *light*, referring to the weight of the projected support. For $y$, the condition is $$\begin{equation}
-\label{ori:bad-positive}
+Consider one of these fixed admissible comparisons. At each time its projection qualifies for the $\mathsf{Ask}$ call that retains its own budget. Sometimes it also qualifies for the call that reduces that budget. We call those times *light*, referring to the weight of the projected support. For $y$, the condition is $$\begin{equation}
+\tag{5.11}
   \alpha\bigl(\{i:y_i-q_{j,i}>d_j-2D\}\bigr)\leq\eta k.
 \end{equation}$$ For $z$, it is $$\begin{equation}
-\label{ori:bad-negative}
+\tag{5.12}
   \beta\bigl(\{i:q_{j,i}-z_i>e_j-2D\}\bigr)\leq\eta m.
 \end{equation}$$ These conditions are defined separately for the two comparisons. Each is determined by the history before the two calls at time $j$. We next show why a light time forces progress for its fixed comparison.
 
@@ -505,11 +505,11 @@ Consider one of these fixed admissible comparisons. At each time its projection 
 
 *Proof.* We first work with $y$ and condition on the history before time $j$. The projection $y^{j,D}$ is now fixed and is admissible for the second call, which retains the subsolution budget $k$ and reduces $m$. This call has rank less than $r$, so Lemma 5.2 gives, with conditional error at most $\varepsilon$, $$r_2\geq y^{j,D}\geq y-d_j+D.$$ The first answer satisfies, without a correctness assumption, $$r_1\geq q_j-D\geq y-d_j-D.$$ Averaging gives the integer lower bound $y-d_j$, which is preserved by flooring. Since $b\geq y\geq y-d_j$, upper clipping preserves it as well; lower clipping can only help. Thus the next center obeys $q_{j+1}\geq y-d_j$, equivalently $d_{j+1}\leq d_j$.
 
-At a light time, the exact support formula (ori:projected-supports) and the qualification (ori:bad-positive) also make $y^{j,D}$ admissible for the first call, whose budget is $\eta k$. Allowing one more conditional error of at most $\varepsilon$, both answers are at least $y-d_j+D$. Their floored average retains this integer lower bound. Furthermore, $d_j\geq2E_0\geq2D$, so $y-d_j+D\leq y\leq b$; clipping also retains it. This yields $q_{j+1}\geq y-d_j+D$, or $d_{j+1}\leq d_j-D$.
+At a light time, the exact support formula (5.10) and the qualification (5.11) also make $y^{j,D}$ admissible for the first call, whose budget is $\eta k$. Allowing one more conditional error of at most $\varepsilon$, both answers are at least $y-d_j+D$. Their floored average retains this integer lower bound. Furthermore, $d_j\geq2E_0\geq2D$, so $y-d_j+D\leq y\leq b$; clipping also retains it. This yields $q_{j+1}\geq y-d_j+D$, or $d_{j+1}\leq d_j-D$.
 
 For the separate supersolution argument, condition on the same kind of pre-step history. The first call retains the full supersolution budget, so its comparison with $z^{j,D}$ gives, except with conditional probability $\varepsilon$, $$r_1\leq z^{j,D}\leq z+e_j-D.$$ The second answer always satisfies $$r_2\leq q_j+D\leq z+e_j+D.$$ Their average is at most $z+e_j$, and flooring preserves an upper bound. Lower clipping preserves it because $a\leq z\leq z+e_j$; upper clipping can only help. We obtain $q_{j+1}\leq z+e_j$ and therefore $e_{j+1}\leq e_j$.
 
-At a light time for $z$, Equation (ori:bad-negative) lets us request the comparison with $z^{j,D}$ from the second call too. With one additional conditional error of at most $\varepsilon$, both answers are at most $z+e_j-D$. Flooring respects this bound, and $e_j\geq2D$ gives $z+e_j-D\geq z\geq a$, so lower clipping respects it. Hence $e_{j+1}\leq e_j-D$.
+At a light time for $z$, Equation (5.12) lets us request the comparison with $z^{j,D}$ from the second call too. With one additional conditional error of at most $\varepsilon$, both answers are at most $z+e_j-D$. Flooring respects this bound, and $e_j\geq2D$ gives $z+e_j-D\geq z\geq a$, so lower clipping respects it. Hence $e_{j+1}\leq e_j-D$.
 
 For either chosen side, at most two amplified comparisons are requested per step. The comparison vector and any reduced-budget qualification are determined before the appropriate fresh call. Applying the conditional assertion of Lemma 5.2 and summing over the $s$ steps bounds the chance of any required failure by $2s\varepsilon$. ◻
 
@@ -519,7 +519,7 @@ The decrease in maximum deviation translates into displacement of every coordina
 
 **Lemma 5.5** (Core displacement). *On the subsolution event of Lemma 5.4, $I_y\cap N=\varnothing$; if there are more than $256$ light times for $y$, then $I_y\subseteq P$. On the separate supersolution event, $I_z\cap P=\varnothing$; more than $256$ light times for $z$ imply $I_z\subseteq N$.*
 
-*Proof.* For $i\in I_y$, compare the definition of $d_s$ with the initial-deficit estimate (ori:positive-deficit): $$\begin{align*}
+*Proof.* For $i\in I_y$, compare the definition of $d_s$ with the initial-deficit estimate (5.6): $$\begin{align*}
   q_{s,i}-q_{0,i}
   &\geq y_i-d_s-q_{0,i}\\
   &=(d_0-d_s)-\bigl(d_0-(y_i-q_{0,i})\bigr)\\
@@ -529,7 +529,7 @@ The decrease in maximum deviation translates into displacement of every coordina
   =\frac{65}{64}hB-1
   >0.$$ The strict inequality is exactly what is needed for $i\in P$.
 
-For $i\in I_z$, use (ori:negative-deficit) to get $$\begin{align*}
+For $i\in I_z$, use (5.8) to get $$\begin{align*}
   q_{s,i}-q_{0,i}
   &\leq z_i+e_s-q_{0,i}\\
   &=\bigl(e_0-(q_{0,i}-z_i)\bigr)-(e_0-e_s)\\
@@ -568,13 +568,13 @@ For a sampled index that is not light, write $$T_y=\{i:y_i-q_{j,i}>d_j-2D\},
   \qquad
   B'=2E_0,
   \qquad
-  a'=q_j-E_0,\quad b'=q_j+E_0.$$ Then $\alpha(T_y)>\eta k$. In the child box use the comparison $$y'=y^{j,E_0}=\max(y-d_j+E_0,q_j-E_0).$$ The projection formula (ori:projected-supports) makes $y'$ admissible and gives $S_{y'}\subseteq S_y$. For $i\in T_y$, $$\begin{align*}
+  a'=q_j-E_0,\quad b'=q_j+E_0.$$ Then $\alpha(T_y)>\eta k$. In the child box use the comparison $$y'=y^{j,E_0}=\max(y-d_j+E_0,q_j-E_0).$$ The projection formula (5.10) makes $y'$ admissible and gives $S_{y'}\subseteq S_y$. For $i\in T_y$, $$\begin{align*}
   y'_i
   &\geq y_i-d_j+E_0\\
   &>q_{j,i}+E_0-2D\\
   &\geq q_{j,i}+E_0-hB'
    =a'_i+B'-hB'.
-\end{align*}$$ The last inequality uses $2D\leq hB'$ from Equation (ori:radius-estimates). It places all of $T_y$ in the child’s high core, so $\alpha(I_{y'})>\eta k$. In particular, the strict inequality in the preceding line is compatible with the inclusive threshold defining that core.
+\end{align*}$$ The last inequality uses $2D\leq hB'$ from Equation (5.4). It places all of $T_y$ in the child’s high core, so $\alpha(I_{y'})>\eta k$. In particular, the strict inequality in the preceding line is compatible with the inclusive threshold defining that core.
 
 The completed loop and the sampled index together determine the child input and $y'$. Fix this information before drawing the child’s fresh bits. The width induction applies conditionally, with failure probability at most $\lambda(B')\gamma$. On success the child either returns $Y$, which the parent copies, or supplies a set $H$ satisfying $$\alpha(S_{y'}\cap H)>\eta k.$$ The parent retains $H$. Since $S_{y'}\subseteq S_y$ and the support weights and budgets have not changed, $\alpha(S_y\cap H)>\eta k$ follows with the same strict threshold.
 
@@ -614,7 +614,7 @@ At each probabilistic step we fixed the relevant input and one qualified compari
 
 A trial can succeed either through its choice or through its list. The majority operation applies to the choices, while concatenation preserves the possible certificates from every trial. The following argument uses precisely this output rule, including the lists of minority trials.
 
-**Lemma 5.6** (Amplified orientation). *Under the lower-rank assumption of this section, the output of $\ensuremath{\mathsf{OrientPlus}}$ satisfies Equation (ori:positive-alternative) for each fixed qualifying subsolution and, separately, Equation (ori:negative-alternative) for each fixed qualifying supersolution, with failure probability at most $\varepsilon$ in each case. The same bounds hold conditional on a history that fixes the input and comparison before the call’s fresh randomness. On every tape its list has length at most $J(2g+2)$, and each listed set has measure at most $1/2$.*
+**Lemma 5.6** (Amplified orientation). *Under the lower-rank assumption of this section, the output of $\mathsf{OrientPlus}$ satisfies Equation (5.2) for each fixed qualifying subsolution and, separately, Equation (5.3) for each fixed qualifying supersolution, with failure probability at most $\varepsilon$ in each case. The same bounds hold conditional on a history that fixes the input and comparison before the call’s fresh randomness. On every tape its list has length at most $J(2g+2)$, and each listed set has measure at most $1/2$.*
 
 *Proof.* Fix an input and a qualifying $y$. Failure of the amplified alternative means that the majority choice is $Z$ and that no set anywhere in the concatenated list has $\alpha(S_y\cap H)>\eta k$. Every trial voting $Z$ consequently failed its own alternative: it neither chose $Y$ nor returned a qualifying set. There are at least $(J+1)/2$ such trials. By Proposition 5.1, each trial has failure probability at most $1/16$. Independence and the same subset count used for median amplification give $$\Pr(\text{amplified failure for }y)
   \leq 2^J(1/16)^{J/2}
@@ -624,7 +624,7 @@ Because all lists are retained, including those of minority trials, the absence 
 
 ## Correctness of the recursive solver
 
-The orientation alternative now supplies the missing ingredient for $\ensuremath{\mathsf{Solve}}$: each fixed admissible subsolution lies below its entire output with probability at least $15/16$, and each fixed admissible supersolution lies above it with the same probability. We prove these two assertions separately by induction on $d(R)$. The transformed operator and all global parameters remain fixed.
+The orientation alternative now supplies the missing ingredient for $\mathsf{Solve}$: each fixed admissible subsolution lies below its entire output with probability at least $15/16$, and each fixed admissible supersolution lies above it with the same probability. We prove these two assertions separately by induction on $d(R)$. The transformed operator and all global parameters remain fixed.
 
 The main continuation preserves rank, so its comparison guarantee is not yet available in this induction. Instead, we follow one comparison through the entire chain of main continuations. At each node, the local calls either establish the required inequality or pass one admissible comparison to the next node. Bounding the probability of the first local error along this finite chain closes the induction. Throughout the section, $\varepsilon=2^{-J}$ is analysis notation.
 
@@ -640,26 +640,26 @@ A transported comparison can depend on earlier outputs. What matters is that the
 
 We will use the lemma in a first-error argument. Suppose that an analysis requests at most $M$ comparisons, ceasing its requests after the first failure. Each request and its qualification must be determined before the corresponding call. If every qualified request has conditional failure probability at most $\rho$, the probability that a first failure occurs is at most $M\rho$. Indeed, reaching a specified request with no earlier failure is a pre-call event. Apply Lemma 6.1 on that event and sum over the $M$ possible positions, treating unreached positions as empty events. This argument requires only the single comparison at each position.
 
-Under the induction hypothesis for smaller ranks, Lemma 5.2 gives this rule for $\ensuremath{\mathsf{Ask}}$ with $\rho=\varepsilon$. Proposition 5.1 and Lemma 5.6 give it for $\ensuremath{\mathsf{OrientPlus}}$ whenever the fixed comparison satisfies the required core condition. Those results use only smaller-rank solver guarantees; they are therefore available before we prove correctness at the current rank.
+Under the induction hypothesis for smaller ranks, Lemma 5.2 gives this rule for $\mathsf{Ask}$ with $\rho=\varepsilon$. Proposition 5.1 and Lemma 5.6 give it for $\mathsf{OrientPlus}$ whenever the fixed comparison satisfies the required core condition. Those results use only smaller-rank solver guarantees; they are therefore available before we prove correctness at the current rank.
 
 ### Preserving a comparison while tightening the box
 
 Tightening has two roles. It transports the comparison through each change of bounds, and it ensures that a comparison threatened by the subsequent truncation has a heavy extreme core. That second property is precisely the hypothesis needed by the orientation alternative.
 
-**Lemma 6.2** (Tightening a fixed comparison). *Assume the comparison guarantees at every smaller rank. Consider a $\ensuremath{\mathsf{Solve}}$ tightening loop with $B>128s$, and fix an admissible subsolution $y^{\mathrm{in}}$ before the loop begins. Outside an event of probability at most $(16ns+2)\varepsilon$, its final box $[a,b]$ contains an admissible subsolution $y\ge y^{\mathrm{in}}$, obtained by successive lower-bound projections, such that $$\begin{equation}
+**Lemma 6.2** (Tightening a fixed comparison). *Assume the comparison guarantees at every smaller rank. Consider a $\mathsf{Solve}$ tightening loop with $B>128s$, and fix an admissible subsolution $y^{\mathrm{in}}$ before the loop begins. Outside an event of probability at most $(16ns+2)\varepsilon$, its final box $[a,b]$ contains an admissible subsolution $y\ge y^{\mathrm{in}}$, obtained by successive lower-bound projections, such that $$\begin{equation}
  \max_i(y_i-a_i)>C
  \quad\Longrightarrow\quad
  \alpha\bigl(\{i:y_i\ge a_i+B-hB\}\bigr)>\eta k,
  \qquad C=B-\delta.
- \label{sol:tightened-high-core}
+ \tag{6.1}
 \end{equation}$$ Separately, for each admissible supersolution $z^{\mathrm{in}}$ fixed before the loop, outside an event with the same probability bound, the final box contains an admissible $z\le z^{\mathrm{in}}$ satisfying $$\begin{equation}
  \max_i(b_i-z_i)>C
  \quad\Longrightarrow\quad
  \beta\bigl(\{i:z_i\le b_i-B+hB\}\bigr)>\eta m.
- \label{sol:tightened-low-core}
+ \tag{6.2}
 \end{equation}$$ Both assertions also hold conditionally on any preceding history that determines the loop input and the initial comparison.*
 
-*Proof.* We specify at most one comparison to request from each actual $\ensuremath{\mathsf{Ask}}$ call. The analysis stops at its first failed request; the algorithm continues to execute its prescribed instructions on every tape.
+*Proof.* We specify at most one comparison to request from each actual $\mathsf{Ask}$ call. The analysis stops at its first failed request; the algorithm continues to execute its prescribed instructions on every tape.
 
 ##### The subsolution.
 
@@ -669,11 +669,11 @@ Whenever the algorithm raises the lower bound to an output $r$, replace the prot
 
 At every reduced-$m$ call that is reached, request comparison with the current $y$. Its full subsolution weights and budget are unchanged, so it qualifies. Success gives $r\ge y$; lowering the upper bound to $r$, if an update occurs, still contains $y$ and leaves its defining support and inequalities unchanged.
 
-Consider now the final pass, in which neither bound changes. Its reduced-$k$ call used the final box and the final protected vector. If $d>C$ but $\alpha(I_y)\le\eta k$, the candidate $u$ at that call qualifies because $S_u\subseteq I_y$. In the absence of a charged failure its output forces an update, contradicting that this was the final pass. This proves Equation (sol:tightened-high-core). Every candidate was fixed before its own call; identifying the final pass afterwards makes no additional probabilistic demand.
+Consider now the final pass, in which neither bound changes. Its reduced-$k$ call used the final box and the final protected vector. If $d>C$ but $\alpha(I_y)\le\eta k$, the candidate $u$ at that call qualifies because $S_u\subseteq I_y$. In the absence of a charged failure its output forces an update, contradicting that this was the final pass. This proves Equation (6.1). Every candidate was fixed before its own call; identifying the final pass afterwards makes no additional probabilistic demand.
 
 ##### The supersolution.
 
-Let $z$ now denote the current protected vector. At each reduced-$k$ call request an output at most $z$. The call retains the full supersolution parameters, and its successful output keeps $z$ inside the box if the lower bound is raised. Before a reduced-$m$ call, put $e=\max_i(b_i-z_i)$. If $e>C$, define $$v=\min(z+e-\delta,b).$$ Lemma 3.6 makes $v$ a supersolution. Its support lies in $I_z=\{i:z_i\le b_i-B+hB\}$, since an active coordinate satisfies $b_i-z_i>e-\delta>B-2\delta\ge B-hB$. A coordinate attaining $e$ has $v_i=b_i-\delta$. Whenever $v$ qualifies for the reduced budget, request an output at most $v$; success forces an upper-bound update. After any upper-bound update to $r$, project $z$ to $\min(z,r)$. Lemma 3.4 preserves admissibility and keeps the support from increasing. At the final pass, $e>C$ together with $\beta(I_z)\le\eta m$ would again force an update. This proves Equation (sol:tightened-low-core).
+Let $z$ now denote the current protected vector. At each reduced-$k$ call request an output at most $z$. The call retains the full supersolution parameters, and its successful output keeps $z$ inside the box if the lower bound is raised. Before a reduced-$m$ call, put $e=\max_i(b_i-z_i)$. If $e>C$, define $$v=\min(z+e-\delta,b).$$ Lemma 3.6 makes $v$ a supersolution. Its support lies in $I_z=\{i:z_i\le b_i-B+hB\}$, since an active coordinate satisfies $b_i-z_i>e-\delta>B-2\delta\ge B-hB$. A coordinate attaining $e$ has $v_i=b_i-\delta$. Whenever $v$ qualifies for the reduced budget, request an output at most $v$; success forces an upper-bound update. After any upper-bound update to $r$, project $z$ to $\min(z,r)$. Lemma 3.4 preserves admissibility and keeps the support from increasing. At the final pass, $e>C$ together with $\beta(I_z)\le\eta m$ would again force an update. This proves Equation (6.2).
 
 ##### The error count.
 
@@ -685,7 +685,7 @@ After successful tightening, fix the resulting comparison in the final box $[a,b
 
 ##### A subsolution and the returned minimum or maximum.
 
-Let $y$ be the current subsolution. When $\max_i(y_i-a_i)>C$, Equation (sol:tightened-high-core) allows us to request the $\ensuremath{\mathsf{OrientPlus}}$ guarantee for $y$. This vector is fixed before the orientation randomness; the conditional failure probability is at most $\varepsilon$. When $\max_i(y_i-a_i)\le C$, no orientation guarantee is needed.
+Let $y$ be the current subsolution. When $\max_i(y_i-a_i)>C$, Equation (6.1) allows us to request the $\mathsf{OrientPlus}$ guarantee for $y$. This vector is fixed before the orientation randomness; the conditional failure probability is at most $\varepsilon$. When $\max_i(y_i-a_i)\le C$, no orientation guarantee is needed.
 
 1.  Suppose the choice is $Y$, so the node returns a minimum. The reweighted calls change only the supersolution weights and budget. The vector $y$ therefore qualifies in every one of them; request a lower comparison with $y$ from each call. Define $$a'=\max(a,b-C),\qquad y'=\max(y,a').$$ By Lemma 3.4, $y'$ is an admissible subsolution in the main box $[a',b]$, with the unchanged subsolution parameters. If the main output is at least $y'$ and all requested local outputs are at least $y$, their minimum is at least $y$. Pass the single comparison $y'$ to the main successor.
 
@@ -693,14 +693,14 @@ Let $y$ be the current subsolution. When $\max_i(y_i-a_i)>C$, Equation (sol:tig
 
     If instead $y\not\le b'$, then $y\le b$ implies $\max_i(y_i-a_i)>C$. A successful requested orientation guarantee supplies a listed set $H$ satisfying $$\begin{equation}
      \alpha(S_y\cap H)>\eta k.
-     \label{sol:witness-high}
+     \tag{6.3}
     \end{equation}$$ For the analysis, select the first such entry. The reweighting lemma makes $y$ admissible for that entry’s call. Request its lower comparison with $y$. Success makes the returned maximum at least $y$, whatever the main output may be. The obligation ends at this node.
 
-The selected witness in Equation (sol:witness-high) is a function of the completed list and the vector fixed before orientation. Thus its index is determined before any reweighted call begins. The algorithm executes every list entry without computing this analysis-dependent index. Earlier entries may already have returned when the selected entry is reached, but its own bits are still fresh. Lemma 6.1 therefore applies to a witness chosen from the random list.
+The selected witness in Equation (6.3) is a function of the completed list and the vector fixed before orientation. Thus its index is determined before any reweighted call begins. The algorithm executes every list entry without computing this analysis-dependent index. Earlier entries may already have returned when the selected entry is reached, but its own bits are still fresh. Lemma 6.1 therefore applies to a witness chosen from the random list.
 
 ##### A supersolution and the returned maximum or minimum.
 
-For the current supersolution $z$, request the orientation guarantee exactly when $\max_i(b_i-z_i)>C$; the needed core condition is Equation (sol:tightened-low-core). The two output rules give the following obligations.
+For the current supersolution $z$, request the orientation guarantee exactly when $\max_i(b_i-z_i)>C$; the needed core condition is Equation (6.2). The two output rules give the following obligations.
 
 1.  For choice $Z$, all reweighted calls retain the supersolution parameters. Request an upper comparison with $z$ from every entry. Put $b'=\min(b,a+C)$ and $z'=\min(z,b')$. Lemma 3.4 makes $z'$ admissible in $[a,b']$. If the main output is at most $z'$, and all reweighted outputs are at most $z$, their maximum is at most $z$. Pass $z'$ to the main successor.
 
@@ -710,14 +710,14 @@ For the current supersolution $z$, request the orientation guarantee exactly whe
 
 The minimum for a subsolution under choice $Y$, and the maximum for a supersolution under choice $Z$, require all the reweighted comparisons just specified. The witness cases require only one. In either situation, Proposition 4.5 bounds the number of entries by $J(2g+2)$ on every tape. Each entry has a fixed input and comparison before its own fresh call. Applying the first-error bound to these entries, together with the one possible orientation request, charges at most $$\begin{equation}
  \bigl(1+J(2g+2)\bigr)\varepsilon
- \label{sol:post-tightening-error}
-\end{equation}$$ at this node for either protected side. The internal calls of $\ensuremath{\mathsf{OrientPlus}}$ are included in its guarantee and contribute no second error charge here.
+ \tag{6.4}
+\end{equation}$$ at this node for either protected side. The internal calls of $\mathsf{OrientPlus}$ are included in its guarantee and contribute no second error charge here.
 
 ### Closing the rank induction along a main chain
 
-**Theorem 6.3** (Pointwise comparisons for the solver). *Let $[a,b]$ be an allowed integer box with positive integer reference width $B\le B_*$, and let the support weights and budgets be positive rationals. For the output $p$ of $\ensuremath{\mathsf{Solve}}$, each fixed admissible subsolution $y$ and, separately, each fixed admissible supersolution $z$ satisfy $$\Pr(p\ge y)\ge 1-\frac1{16},
+**Theorem 6.3** (Pointwise comparisons for the solver). *Let $[a,b]$ be an allowed integer box with positive integer reference width $B\le B_*$, and let the support weights and budgets be positive rationals. For the output $p$ of $\mathsf{Solve}$, each fixed admissible subsolution $y$ and, separately, each fixed admissible supersolution $z$ satisfy $$\Pr(p\ge y)\ge 1-\frac1{16},
  \qquad
- \Pr(p\le z)\ge 1-\frac1{16}.$$ These are whole-vector inequalities, as in Equation (eq:comparison-guarantees): a fixed comparison is chosen before the invocation, and its inequality holds at every coordinate on its success event.*
+ \Pr(p\le z)\ge 1-\frac1{16}.$$ These are whole-vector inequalities, as in Equation (3.1): a fixed comparison is chosen before the invocation, and its inequality holds at every coordinate on its success event.*
 
 *Proof.* Induct on $d(R)$, allowing every permitted box and all positive rational support parameters at each rank. Rank zero means $R<1$, so Lemma 3.2 proves both assertions without error. At any rank, the small-width branch $B\le128s$ returns the exact box solution. Lemmas 2.3 and 2.4 put it above every subsolution and below every supersolution.
 
@@ -725,10 +725,10 @@ Now fix a positive rank and assume the assertions at all smaller ranks. Budget r
 
 Fix one admissible subsolution before the present invocation starts. Follow its obligation along the actual main chain according to the preceding subsection. On arrival at a node, the entry box and comparison are functions of the computations already completed. Until the first charged error, tightening preserves admissibility and increases the protected vector. The subsequent local work either completes its obligation or passes one admissible comparison to the main successor. In the latter case, we analyze that successor’s local work next; we do not invoke an unproved same-rank guarantee.
 
-By Equation (eq:main-chain-length), every tape has at most $K=8s(g+1)+1$ nodes in this chain. Combining the tightening count with Equation (sol:post-tightening-error), the first-error charge at any one reached node is at most $\Lambda\varepsilon$, where $$\begin{equation}
+By Equation (4.2), every tape has at most $K=8s(g+1)+1$ nodes in this chain. Combining the tightening count with Equation (6.4), the first-error charge at any one reached node is at most $\Lambda\varepsilon$, where $$\begin{equation}
  \Lambda=16ns+3+J(2g+2)
  \le 100s(n+1)+10J(g+2).
- \label{sol:node-error}
+ \tag{6.5}
 \end{equation}$$ The $16ns+2$ possible tightening requests give the first part of the count, followed by one orientation request and at most $J(2g+2)$ reweighted requests. This conditional charge applies on precisely the histories that reach the node with no earlier error, for those histories retain the necessary comparison invariants. The first-error union bound over the whole chain gives total probability at most $K\Lambda\varepsilon$.
 
 To verify success when no charged error occurs, start at the node that completes the obligation, or at the exact terminal solver if it is passed all the way to the end. Its output has the required inequality. Work backwards through the preceding nodes. Each has the local inequalities required by its maximum or minimum rule, and the main successor supplies the one passed inequality. Consequently its output dominates its protected vector. The tightening projections dominate the vector at that node’s entry, so the inequality propagates to the initial comparison. The algorithm still executes a main call below a node that completes the obligation; that computation is irrelevant to this implication.
@@ -742,14 +742,14 @@ It remains to check the numerical error bound. Set $Q=s(n+1)$. The global choice
  \le180JQ^3\,2^{-J}
  \le180J^2\,2^{-J}
  <\frac1{16}.
- \label{sol:chain-error-bound}
+ \tag{6.6}
 \end{equation}$$ Indeed, $J^2 2^{-J}$ decreases for integers $J\ge3$, and $180\cdot32^2 2^{-32}<1/16$. This proves both pointwise assertions at the current rank and completes the induction. ◻
 
 ### Recovering the entire top-box potential
 
 The two pointwise inequalities can now be applied to one deterministic vector: the exact solution of the initial box. Their intersection recovers every coordinate, so the success probability needs no union bound over vertices.
 
-**Corollary 6.4** (Exact recovery of the top box solution). *Let $x$ be the box solution for $[0,B_*]$. Let $p$ be the output of $\ensuremath{\mathsf{Solve}}$ on that box with unit support weights, budgets $k=m=n$, and reference width $B_*$. Then $$\Pr(p=x)\ge\frac78.$$ Hence $\{i:p_i>B_*/2\}$ is the complete winning set with probability at least $7/8$.*
+**Corollary 6.4** (Exact recovery of the top box solution). *Let $x$ be the box solution for $[0,B_*]$. Let $p$ be the output of $\mathsf{Solve}$ on that box with unit support weights, budgets $k=m=n$, and reference width $B_*$. Then $$\Pr(p=x)\ge\frac78.$$ Hence $\{i:p_i>B_*/2\}$ is the complete winning set with probability at least $7/8$.*
 
 *Proof.* The vector $x$ is both a subsolution and a supersolution, and each support has cardinality at most $n$. It qualifies on both sides for the prescribed unit weights and budgets. Apply Theorem 6.3 to this same deterministic vector in its two roles and to the same output $p$. Then $$\Pr(p=x)
  =\Pr(p\ge x\text{ and }p\le x)
@@ -765,7 +765,7 @@ We now bound the complete cost of the game algorithm. Its prescribed root input 
 *Proof.* There are two parts to the cost bound. We first count the solver invocations by contracting each chain of main continuations. We then show that the work attached to one invocation has polynomial bit cost, including the arithmetic in boxes that extend beyond their parents.
 
 Write $x=L+2$. Explicit encoding of the graph, ownership, and edge list gives $n=O(x)$ and $|E|=O(x)$, and every input weight uses at most $L$ bits. The transformation $t(e)=(n+1)w(e)+1$ and the definitions of $W,B_*$ consequently imply $$\begin{equation}
-\label{cost:parameter-sizes}
+\tag{7.1}
  \log_2(B_*+1)=O(x),\quad
  g=O(x),\quad s=O(x),\quad J=O(x^{12}).
 \end{equation}$$ For the bound on $s$, its choice as the least sufficiently large power of two gives $s<2^{18}(g+1)$. These estimates use the binary length of the weights, even when their magnitudes are exponential in that length.
@@ -773,45 +773,45 @@ Write $x=L+2$. Explicit encoding of the graph, ownership, and edge list gives $n
 ##### Counting the calls made at one rank.
 
 The initial parameter is $R=n^3$. No descendant increases it, so the largest rank on an ancestry is $$\begin{equation}
-\label{cost:initial-rank}
+\tag{7.2}
  D_*=d(n^3)
-     =1+\floor{\log_{10/9}(n^3)}
+     =1+\lfloor \log_{10/9}(n^3)\rfloor
      =O(\log(n+1))=O(\log x).
 \end{equation}$$ In particular, the strict rank convention gives $D_*=1$ when $n=1$.
 
-Consider one node on a main $\ensuremath{\mathsf{Solve}}$ chain. Expose the calls to $\ensuremath{\mathsf{Solve}}$ inside its amplification and orientation routines, but leave smaller-rank solver calls unexpanded. The resulting counts are as follows.
+Consider one node on a main $\mathsf{Solve}$ chain. Expose the calls to $\mathsf{Solve}$ inside its amplification and orientation routines, but leave smaller-rank solver calls unexpanded. The resulting counts are as follows.
 
-- The tightening loop makes at most $16ns+2$ calls to $\ensuremath{\mathsf{Ask}}$, each consisting of $J$ solver invocations. Its contribution is at most $(16ns+2)J$.
+- The tightening loop makes at most $16ns+2$ calls to $\mathsf{Ask}$, each consisting of $J$ solver invocations. Its contribution is at most $(16ns+2)J$.
 
-- The $\ensuremath{\mathsf{OrientPlus}}$ call performs $J$ orientation trials. Each trial has at most $g+1$ levels, with at most $2s$ $\ensuremath{\mathsf{Ask}}$ calls per level and $J$ solver invocations per such call. This contributes at most $2s(g+1)J^2$.
+- The $\mathsf{OrientPlus}$ call performs $J$ orientation trials. Each trial has at most $g+1$ levels, with at most $2s$ $\mathsf{Ask}$ calls per level and $J$ solver invocations per such call. This contributes at most $2s(g+1)J^2$.
 
 - The concatenated exceptional list has at most $J(2g+2)$ entries. Every entry triggers an amplified reweighted call of $J$ solver invocations, contributing at most $(2g+2)J^2$.
 
 Proposition 4.5 makes all three counts unconditional. Their sum is $$\begin{equation}
-\label{cost:branching}
+\tag{7.3}
  A_0=(16ns+2)J+\bigl[2s(g+1)+2g+2\bigr]J^2.
 \end{equation}$$ Both quadratic amplification terms are needed: orientation trials contain amplified comparisons, and every entry returned by the amplified orientation has its own amplified reweighted call. Entries from minority trials and duplicate sets are all counted. Besides these smaller-rank calls, a nonterminal solver invocation makes exactly one unamplified main continuation, as shown in Figure 1.
 
-**Figure 1:** Contracting the main continuation chain. The lower boxes represent all immediate smaller-rank $\ensuremath{\mathsf{Solve}}$ calls exposed inside $\ensuremath{\mathsf{Ask}}$, $\ensuremath{\mathsf{Orient}}$, and $\ensuremath{\mathsf{OrientPlus}}$, including every trial and repeated exceptional-set entry. The horizontal chain has only one successor per nonterminal node and at most $K$ nodes, so it generates at most $KA_0$ such descendants. These bounds hold on every random tape. In the correctness proof, the same chain carries at most one protected comparison until a local answer establishes it or the terminal solver is reached.
+**Figure 1:** Contracting the main continuation chain. The lower boxes represent all immediate smaller-rank $\mathsf{Solve}$ calls exposed inside $\mathsf{Ask}$, $\mathsf{Orient}$, and $\mathsf{OrientPlus}$, including every trial and repeated exceptional-set entry. The horizontal chain has only one successor per nonterminal node and at most $K$ nodes, so it generates at most $KA_0$ such descendants. These bounds hold on every random tape. In the correctness proof, the same chain carries at most one protected comparison until a local answer establishes it or the terminal solver is reached.
 
-Let $N_d$ bound the total number of solver invocations generated by one invocation of rank at most $d$, including that invocation, for the fixed graph and global parameters. A rank-zero invocation returns directly. For positive rank, contract the main chain of at most $K$ invocations from Equation (eq:main-chain-length). At each node of this chain there are at most $A_0$ immediately smaller-rank solver descendants. It follows that $$\begin{equation}
-\label{cost:call-recurrence}
+Let $N_d$ bound the total number of solver invocations generated by one invocation of rank at most $d$, including that invocation, for the fixed graph and global parameters. A rank-zero invocation returns directly. For positive rank, contract the main chain of at most $K$ invocations from Equation (4.2). At each node of this chain there are at most $A_0$ immediately smaller-rank solver descendants. It follows that $$\begin{equation}
+\tag{7.4}
  N_0=1,\qquad N_d\le K+KA_0N_{d-1}\quad(d\ge1).
-\end{equation}$$ There is only one main successor at each node, and its call is not amplified. This is the reason one chain can be contracted. The separation of one full-precision continuation from reduced-precision calls also appears in Parys’s parity-game recursion (Parys 2019, Algorithm 2 and Section 5); here Equation (cost:branching) supplies the count for our particular routines.
+\end{equation}$$ There is only one main successor at each node, and its call is not amplified. This is the reason one chain can be contracted. The separation of one full-precision continuation from reduced-precision calls also appears in Parys’s parity-game recursion (Parys 2019, Algorithm 2 and Section 5); here Equation (7.3) supplies the count for our particular routines.
 
-Equation (cost:parameter-sizes) gives $$K=O(x^2),\qquad A_0=O(x^{26}),\qquad KA_0=O(x^{28}).$$ With $A=KA_0$, induction in Equation (cost:call-recurrence) yields $N_d\le(K+1)(A+1)^d$. Since $D_*=O(\log x)$, we obtain $$\begin{equation}
-\label{cost:call-count}
+Equation (7.1) gives $$K=O(x^2),\qquad A_0=O(x^{26}),\qquad KA_0=O(x^{28}).$$ With $A=KA_0$, induction in Equation (7.4) yields $N_d\le(K+1)(A+1)^d$. Since $D_*=O(\log x)$, we obtain $$\begin{equation}
+\tag{7.5}
                 N_{D_*}=2^{O((\log_2 x)^2)}.
 \end{equation}$$ Every step of this count used a deterministic bound on every tape. We must still bound the bit cost of the work done between these solver calls.
 
 ##### Controlling integer magnitudes along an ancestry.
 
-The number of calls alone does not bound coordinate sizes, because centered boxes can extend outside their parents. Consider any path of ancestry in the full subroutine tree. Every child box is contained in its parent except possibly a centered box $$[q-A,q+A],\qquad A\in\{D,E_0\},$$ formed by $\ensuremath{\mathsf{Orient}}$. On every tape, its center $q$ belongs to the parent box, its radius satisfies $A\le B/8$, and its reference width is $2A\le B/4$. All other transitions preserve or decrease the reference width.
+The number of calls alone does not bound coordinate sizes, because centered boxes can extend outside their parents. Consider any path of ancestry in the full subroutine tree. Every child box is contained in its parent except possibly a centered box $$[q-A,q+A],\qquad A\in\{D,E_0\},$$ formed by $\mathsf{Orient}$. On every tape, its center $q$ belongs to the parent box, its radius satisfies $A\le B/8$, and its reference width is $2A\le B/4$. All other transitions preserve or decrease the reference width.
 
 List the radii of just these centered transitions as $A_1,A_2,\ldots$. The first is at most $B_*/8$. After a transition of radius $A_r$, the width is $2A_r$ and cannot increase before the next such transition. Therefore $A_{r+1}\le(2A_r)/8=A_r/4$. The possible outward displacement of either endpoint is bounded by the convergent sum $$\sum_{r\ge1}A_r
            \le\frac{B_*}{8}\sum_{r\ge0}4^{-r}
            =\frac{B_*}{6}.$$ Starting from $[0,B_*]$, this proves that every actual endpoint, center, and returned coordinate lies in $$\begin{equation}
-\label{cost:endpoint-bound}
+\tag{7.6}
                        [-B_*/6,\,7B_*/6].
 \end{equation}$$ These are real bounds on integer values; no rounding of the displayed endpoints is intended.
 
@@ -822,7 +822,7 @@ The temporary sums used for midpoints, differences, scalar shifts, and caps also
 Weights and budgets change only on a parameter-reducing edge into a solver call. There are at most $D_*$ such edges on any ancestry. Starting from unit weights, every reachable coordinate weight is $$\alpha_i=2^{-u_i^\alpha},\qquad \beta_i=2^{-u_i^\beta},
        \qquad u_i^\alpha,u_i^\beta\in\mathbb Z_{\ge0},\quad
        u_i^\alpha+u_i^\beta\le D_*.$$ Starting from $k=m=n$, the budgets have the forms $$\begin{equation}
-\label{cost:budget-forms}
+\tag{7.7}
  k=n\frac{4^{u_k}3^{v_k}}{5^{u_k+v_k}},\qquad
  m=n\frac{4^{u_m}3^{v_m}}{5^{u_m+v_m}},\qquad
  u_k+v_k+u_m+v_m\le D_*,
@@ -836,21 +836,21 @@ The global integers $g,s$ are computable by binary lengths and integer compariso
 
 ##### Bounding the local work, including terminal iterations.
 
-The bit sizes are now controlled. For the small-width branch, $\ensuremath{\mathsf{Basic}}$ is used only when $B\le128s$, and Lemma 2.4 bounds it by $$1+128ns$$ operator evaluations. Each evaluation scans the explicit edge list, adding and comparing $O(x)$-bit integers, then clips the result. This iteration count is independent of endpoint offsets and numerical weight magnitudes. The other terminal branch, $R<1$, uses no iteration. Thus neither branch entails work proportional to $W$ or $B_*$.
+The bit sizes are now controlled. For the small-width branch, $\mathsf{Basic}$ is used only when $B\le128s$, and Lemma 2.4 bounds it by $$1+128ns$$ operator evaluations. Each evaluation scans the explicit edge list, adding and comparing $O(x)$-bit integers, then clips the result. This iteration count is independent of endpoint offsets and numerical weight magnitudes. The other terminal branch, $R<1$, uses no iteration. Thus neither branch entails work proportional to $W$ or $B_*$.
 
 For a concrete representation, store a subset of $V$ as an $n$-bit incidence vector. Compute a coordinatewise median by sorting the $J$ entries in each coordinate and selecting entry $(J+1)/2$. Majority votes, list concatenation, clipping, floored averages, and coordinate extrema take polynomially many operations on the bounded-size values above.
 
-The work attached to one main-chain node includes at most $J(g+1)$ orientation invocations and polynomially many local vector-loop steps. Terminal $\ensuremath{\mathsf{Basic}}$ calls in these orientation invocations contribute at most $J(g+1)(1+128ns)$ operator evaluations; they are not additional solver invocations in $N_d$. Keeping every center iterate and every exceptional-list entry still uses polynomial local data and work. Consequently the local work attached to one node, leaving its solver calls unexpanded, is bounded by a polynomial $P(L)$ of absolute degree.
+The work attached to one main-chain node includes at most $J(g+1)$ orientation invocations and polynomially many local vector-loop steps. Terminal $\mathsf{Basic}$ calls in these orientation invocations contribute at most $J(g+1)(1+128ns)$ operator evaluations; they are not additional solver invocations in $N_d$. Keeping every center iterate and every exceptional-list entry still uses polynomial local data and work. Consequently the local work attached to one node, leaving its solver calls unexpanded, is bounded by a polynomial $P(L)$ of absolute degree.
 
 ##### Generating bits and implementing the recursion.
 
 The only random primitive selects an iterate index. Because $s$ is a power of two, exactly $\log_2s$ fair bits select a uniform index from $\{0,\ldots,s-1\}$, without a rejection loop. The $J$ trials in either amplification are run sequentially, taking fresh bits from one tape. By Proposition 4.5, each preceding subroutine terminates on every tape. Under fair randomness the unread tail after this finite stopping time supplies independent fresh bits, as required by the correctness proof. On a fixed arbitrary tape the same execution respects every deterministic call bound used above. Each orientation invocation reads at most $\log_2s$ bits of its own, already covered by its polynomial local cost.
 
-All routines are finite binary computations: $\ensuremath{\mathsf{Ask}}$ performs its $J$ solver calls, and $\ensuremath{\mathsf{OrientPlus}}$ performs its $J$ orientation calls. The final winning set requires $n$ comparisons with $B_*/2$. Enlarge $P$ to include this output step and the preprocessing. For the total bit cost $T_d$, contracting the main chain as before gives $$\begin{equation}
-\label{cost:bit-recurrence}
+All routines are finite binary computations: $\mathsf{Ask}$ performs its $J$ solver calls, and $\mathsf{OrientPlus}$ performs its $J$ orientation calls. The final winning set requires $n$ comparisons with $B_*/2$. Enlarge $P$ to include this output step and the preprocessing. For the total bit cost $T_d$, contracting the main chain as before gives $$\begin{equation}
+\tag{7.8}
  T_0\le P(L),\qquad
  T_d\le KP(L)+KA_0T_{d-1}\quad(d\ge1).
-\end{equation}$$ The estimates used in Equation (cost:call-count) now yield $T_{D_*}=2^{O((\log_2(L+2))^2)}$.
+\end{equation}$$ The estimates used in Equation (7.5) now yield $T_{D_*}=2^{O((\log_2(L+2))^2)}$.
 
 A uniform machine can perform every instruction on binary strings. Polynomial simulation overhead for data access or recursion in a chosen standard model changes only the absolute constant in the exponent. Arithmetic, storage manipulation, preprocessing, random bits, and all recursive simulations are thereby included, on every tape, in the asserted bound. ◻
 
@@ -858,7 +858,7 @@ A uniform machine can perform every instruction on binary strings. Polynomial si
 
 The preceding results now fit together without a further probabilistic argument. One root call recovers the potential, and one threshold test per vertex converts it to the required set.
 
-*Proof of Theorem 1.1.* From the explicit input compute $t,W,B_*$ according to Equation (eq:transformed), and initialize the global parameters of Equation (eq:global-parameters). Run $$p=\ensuremath{\mathsf{Solve}}(0,B_*;B_*,\boldsymbol1,\boldsymbol1,n,n)$$ and return $U_p=\{i\in V:p_i>B_*/2\}$. Scalars in the box positions denote constant vectors.
+*Proof of Theorem 1.1.* From the explicit input compute $t,W,B_*$ according to Equation (2.1), and initialize the global parameters of Equation (4.1). Run $$p=\mathsf{Solve}(0,B_*;B_*,\boldsymbol1,\boldsymbol1,n,n)$$ and return $U_p=\{i\in V:p_i>B_*/2\}$. Scalars in the box positions denote constant vectors.
 
 Lemma 2.4 gives the unique deterministic solution $x$ of $[0,B_*]$. Its two supports have size at most $n$ and so satisfy the root budgets. By Corollary 6.4, the single event $p=x$ has probability at least $7/8$. On that event, Proposition 2.5 identifies $U_p$ with the entire zero-threshold winning set for the original weights and liminf payoff, including against every opposing history-dependent strategy.
 
@@ -881,7 +881,7 @@ For independent repetitions, the probability that the first $r$ trials all rejec
 This appendix is independent of the game algorithm. It examines the minimization variable-selection rule printed in Truffet’s `arXiv:2603.26423v4`, dated August 29, 2026 (Truffet 2026). That version claims a strongly polynomial tropical optimization algorithm and a mean-payoff consequence through reductions. The example below loses its optimum under the stated rule; the conclusion is confined to that version and procedure.
 
 In ordinary arithmetic, consider $$\begin{equation}
-\label{eq:substitution-example}
+\tag{A.1}
  \min x_1\quad\text{subject to}\quad
  \max(x_1,x_2)\ge0,\qquad x_1\ge\max(x_2+1,-2).
 \end{equation}$$ The point $(0,-1)$ is feasible. Conversely, a feasible point with $x_1<0$ would have $x_2\le x_1-1<0$, contradicting the first constraint. Thus the true minimum is exactly zero.
@@ -901,7 +901,7 @@ Numerotation convention 4.1 assigns index $0$ to the objective row. The lower a
 
 ##### The resulting loss of the optimum.
 
-After substitution the second row requires $x_1\ge h+1$. The next eligible saturation consequently sets $x_1=h+1$. The stopping test in Equation (39) fails before each of these two substitutions. At both stages the objective still depends on $x_1$, so the separate rule for an objective-independent switch to maximization does not apply. Normalizing to $h=0$ gives objective value $1$, whereas the original minimum in Equation (eq:substitution-example) is $0$.
+After substitution the second row requires $x_1\ge h+1$. The next eligible saturation consequently sets $x_1=h+1$. The stopping test in Equation (39) fails before each of these two substitutions. At both stages the objective still depends on $x_1$, so the separate rule for an objective-independent switch to maximization does not apply. Normalizing to $h=0$ gives objective value $1$, whereas the original minimum in Equation (A.1) is $0$.
 
 The first substitution already removes every optimum: selecting a lower-bound disjunct on the basis of an upper occurrence of its variable does not preserve the optimum of these coupled constraints. This calculation does not address a different variable-selection rule, a repaired algorithm, or another version. In particular, it is not an assessment of the distinct 2025 HAL/MSR max-atom proof discussed in the introduction. None of the results of that work or of the cited tropical procedure is used in the proof of Theorem 1.1.
 

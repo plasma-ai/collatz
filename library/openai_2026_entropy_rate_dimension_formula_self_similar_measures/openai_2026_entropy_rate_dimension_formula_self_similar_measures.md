@@ -15,7 +15,7 @@ For a word $w=i_1\cdots i_n$, write $\varphi_w=\varphi_{i_1}\circ\cdots\circ\var
 
 The relevant entropy counts maps rather than addresses. Set $$G_n=\varphi_{I_1}\circ\cdots\circ\varphi_{I_n},\qquad
  \mathbb P(G_n=g)=\sum_{w\in\Lambda^n:\,\varphi_w=g}p_w.$$ All logarithms below have base two. For a finite-valued random variable $Z$, its Shannon entropy is $H(Z)=-\sum_z\mathbb P(Z=z)\log\mathbb P(Z=z)$, with $0\log0=0$. Define the random-walk entropy rate and the Lyapunov exponent by $$\begin{equation}
-\label{eq:rate-and-lyapunov}
+\tag{1.1}
  h=h_{\mathrm{RW}}(\Phi,p)
    :=\lim_{n\to\infty}\frac{H(G_n)}n
     =\inf_{n\ge1}\frac{H(G_n)}n,
@@ -24,7 +24,7 @@ The relevant entropy counts maps rather than addresses. Set $$G_n=\varphi_{I_1}\
 \end{equation}$$ Indeed, a length-$(n+m)$ map is a function of two independent maps with laws $G_n,G_m$, so $H(G_{n+m})\le H(G_n)+H(G_m)$; subadditivity gives the displayed limit and infimum. Also $0\le h\le H(p):=-\sum_i p_i\log p_i$. The ratio $h/\chi$ is independent of the common logarithm base.
 
 We use the lower Hausdorff dimension of a measure: $$\dim_H\nu=\inf\{\dim_H E:E\subset\mathbb R\text{ Borel},\ \nu(E)>0\}.$$ Feng–Hu’s exact-dimensionality theorem (Feng and Hu 2009, Theorem 2.8) applies to finite self-similar systems without separation. Indeed, the maps preserve a sufficiently large compact interval, extend to contracting smooth diffeomorphisms, and have derivative norm and least singular value both equal to $|r_i|$. The system is therefore conformal, and its Bernoulli coding law is ergodic. These observations also cover negative ratios and repeated indexed maps. Thus, for the measure $\mu$ above, there is a constant $d$ such that $$\begin{equation}
-\label{eq:exact-dimensionality}
+\tag{1.2}
  \lim_{s\downarrow0}\frac{\log\mu(B(x,s))}{\log s}=d
  \quad\text{for $\mu$-almost every $x$}.
 \end{equation}$$ For an exact-dimensional measure this constant equals both $\dim_H\mu$ and $\inf\{\dim_H E:\mu(E)=1\}$. To see the equivalence, restrict to countably many sets on which the local bounds $s^{d+\varepsilon}\le\mu(B(x,s))\le s^{d-\varepsilon}$ hold uniformly for all sufficiently small $s$. The lower mass bound gives a full-measure union of sets of dimension at most $d+\varepsilon$ by a covering argument; the upper mass bound gives dimension at least $d-\varepsilon$ for every positive-mass set. Let $\varepsilon\downarrow0$. Consequently either Hausdorff measure-dimension convention gives the same statement below.
@@ -61,10 +61,10 @@ Section 2 proves the entropy calculus, nonsaturation, and two-point gain. Secti
 We prove the upper bound before turning to the contradiction argument. Fix a positive integer $n$. Use the finite set of distinct maps in the support of $G_n$ as a new alphabet, giving each map $g$ its exact probability $q_g=\mathbb P(G_n=g)>0$. Grouping independent coding symbols into $n$-blocks shows that this new system has the same measure $\mu$. Its one-symbol entropy is $H(G_n)$ and its mean contraction depth is $n\chi$, since coincident maps have the same absolute slope.
 
 For $0<\varepsilon<n\chi$, the strong law shows that almost every address in this block system eventually has, at every length $j$, a prefix of probability at least $2^{-j(H(G_n)+\varepsilon)}$ and absolute contraction at most $2^{-j(n\chi-\varepsilon)}$. There are at most $2^{j(H(G_n)+\varepsilon)}$ such prefixes. For each fixed eventual starting length $J$, let $E_J$ be the closed set of addresses satisfying both conditions for every $j\ge J$. Its compact coding image is covered by intervals of diameter at most $C2^{-j(n\chi-\varepsilon)}$, where $C$ bounds the attractor diameter. The total $a$th power of these diameters tends to zero when $a>(H(G_n)+\varepsilon)/(n\chi-\varepsilon)$. The countable union over eventual starting lengths is a full-measure Borel set with this dimension bound. The case of zero attractor diameter is immediate. Letting $\varepsilon\downarrow0$, then taking the infimum over $n$, gives $$\begin{equation}
-\label{eq:upper-bound}
+\tag{1.3}
  d\le\min\{1,h/\chi\}.
 \end{equation}$$ In particular, the conclusion of Theorem 1.1 already holds when $h=0$, including a single-map system. To prove equality in all other cases, it suffices to rule out $$\begin{equation}
-\label{eq:dimension-loss}
+\tag{1.4}
  d<1,\qquad d\chi<h.
 \end{equation}$$ These inequalities are the contradiction hypothesis in Sections 4 and 5.
 
@@ -79,20 +79,20 @@ For a finite-valued variable $Z$, write $H(Z)=-\sum_z\mathbb P(Z=z)\log\mathbb P
 The smoothing and nested-grid identities are the averaged-entropy calculus of (Varjú 2019a, sec. 2.2, Lemmas 5, 6, and 10); we include their proofs.
 
 **Lemma 2.1** (Entropy calculus). *For every compactly supported real law, $$\begin{equation}
-\label{eq:entropy-smoothing}
+\tag{2.1}
  \mathcal H_s(X)=h(X+V_s)-\log s,
  \qquad
  \mathcal H_s(aX+b)=\mathcal H_{s/|a|}(X)
  \quad(a\ne0).
 \end{equation}$$ If $t/s=N$ is a positive integer, then $G_{s,t}$ is concave in the law, $$\begin{equation}
-\label{eq:entropy-integer-window}
+\tag{2.2}
  0\le G_{s,t}\le\log N,
  \qquad G_{s,t}(X+Y)\ge G_{s,t}(X)
 \end{equation}$$ for independent bounded $X,Y$. For arbitrary $z\ge s>0$, $$\begin{equation}
-\label{eq:entropy-scale-comparison}
+\tag{2.3}
  \mathcal H_s-\log(z/s+2)\le\mathcal H_z\le\mathcal H_s+1.
 \end{equation}$$ Furthermore, $$\begin{equation}
-\label{eq:entropy-grid-comparison}
+\tag{2.4}
  |\mathcal H_s(X)-H_s^0(X)|\le1,
  \qquad |H_s^0(X+b)-H_s^0(X)|\le1.
 \end{equation}$$*
@@ -101,16 +101,16 @@ The smoothing and nested-grid identities are the averaged-entropy calculus of (V
 
 Suppose $t=Ns$. Let $A$ be independent uniform on $[0,t)$ and define $$F=\left\lfloor\frac{X+A}{s}\right\rfloor,
  \qquad C=\left\lfloor\frac{X+A}{t}\right\rfloor.$$ These are jointly translated nested grids, with $C=\lfloor F/N\rfloor$. Averaging their entropies gives $$\begin{equation}
-\label{eq:nested-conditional-entropy}
+\tag{2.5}
  G_{s,t}(X)=H(F\mid C,A).
 \end{equation}$$ Each coarse cell contains $N$ fine cells, proving the two bounds. For a mixture of laws, conditioning additionally on its mixing variable can only reduce the right-hand side; this proves concavity, including for general probability mixtures. A convolution is a mixture of translates, so translation invariance proves the convolution inequality.
 
-Finally, for any two translated grids of lengths $s\le z$, a $z$-cell intersects at most $\lfloor z/s\rfloor+2$ fine cells, and an $s$-cell intersects at most two coarse cells. The chain rule bounds the two conditional entropies by $\log(z/s+2)$ and $1$. Averaging gives (eq:entropy-scale-comparison). The same argument for two grids of equal length proves (eq:entropy-grid-comparison). ◻
+Finally, for any two translated grids of lengths $s\le z$, a $z$-cell intersects at most $\lfloor z/s\rfloor+2$ fine cells, and an $s$-cell intersects at most two coarse cells. The chain rule bounds the two conditional entropies by $\log(z/s+2)$ and $1$. Averaging gives (2.3). The same argument for two grids of equal length proves (2.4). ◻
 
 The integer-ratio hypothesis is essential to our use of concavity. In the argument below it is applied only with ratios $2$, a chosen integer $K$, or the square of a chosen integer $M$.
 
 **Lemma 2.2** (Entropy and dimension). *Let $\nu$ be a compactly supported exact-dimensional probability measure on $\mathbb R$ of dimension $d$. Then $$\begin{equation}
-\label{eq:entropy-dimension-upper}
+\tag{2.6}
  \limsup_{s\downarrow0}
  \frac{\max\{\mathcal H_s(\nu),H_s^0(\nu)\}}
  {\log(1/s)}\le d.
@@ -127,29 +127,29 @@ For any translated grid of length $s<2r_0$, choose one point of $E$ in each cell
 For Bernoulli convolutions, the following nonsaturation property appears in Breuillard–Varjú (Breuillard and Varjú 2019, Lemma 13). The stopping-time argument below extends it to unequal contractions of either sign.
 
 **Lemma 2.3** (Uniform nonsaturation). *Let $\mu$ be a self-similar probability measure for a finite affine system $x\mapsto r_i x+t_i$ with $0<|r_i|<1$. If $\mu$ is exact dimensional with dimension $d<1$, then $$\begin{equation}
-\label{eq:uniform-nonsaturation}
+\tag{2.7}
  \delta:=\inf_{v>0}\Delta_v(\mu)>0.
 \end{equation}$$ No separation or orientation assumption is needed.*
 
 *Proof.* By Lemma 2.1, $0\le\Delta_v\le1$. We show that a vanishing one-bit deficit would force almost maximal entropy in a fixed wider scale interval. Stopped self-similarity then transfers that estimate to every smaller scale, contradicting the entropy bound supplied by exact dimensionality. Suppose there are $v_n>0$ with $\Delta_{v_n}(\mu)\to0$. For $X\sim\mu$, let $\lambda_v$ be the law of $X+V_v$. An independent fair bit $J$ gives $$\begin{equation}
-\label{eq:one-bit-information}
+\tag{2.8}
  \Delta_v(\mu)
  =h(X+V_{2v})-h(X+V_v)
  =I(J;X+V_v+vJ).
 \end{equation}$$ Thus the equal mixture of $\lambda_v$ and its translate by $v$ carries little information about its input label.
 
-Here is a quantitative form of that observation. For two laws $P,Q$, write $\|P-Q\|_{\mathrm{TV}}=\sup_B|P(B)-Q(B)|$. Observing whether the mixture sample lies in $B$ bounds the information in (eq:one-bit-information) below by $$h_2\bigl((P(B)+Q(B))/2\bigr)
+Here is a quantitative form of that observation. For two laws $P,Q$, write $\|P-Q\|_{\mathrm{TV}}=\sup_B|P(B)-Q(B)|$. Observing whether the mixture sample lies in $B$ bounds the information in (2.8) below by $$h_2\bigl((P(B)+Q(B))/2\bigr)
  -\tfrac12h_2(P(B))-\tfrac12h_2(Q(B)),$$ where $h_2$ is binary entropy. Since $h_2''(u)=-1/(\ln(2)u(1-u))\le-4/\ln2$, this expression is at least $(P(B)-Q(B))^2/(2\ln2)$. Consequently, for $e_v=\|\lambda_v-T_v\lambda_v\|_{\mathrm{TV}}$, where $T_v$ denotes translation by $v$, $$\begin{equation}
-\label{eq:small-information-tv}
+\tag{2.9}
  e_v\le\sqrt{2\ln(2)\Delta_v(\mu)}.
 \end{equation}$$
 
 Fix an integer $K\ge2$. The laws $P_i=T_{iv}\lambda_v$, $0\le i<K$, have densities $f_i$ and satisfy $\|P_i-P_0\|_{\mathrm{TV}}\le i e_v$. Their common density $f_*:=\min_{0\le i<K}f_i$ has mass $m_v$ with $$\begin{equation}
-\label{eq:common-density-mass}
+\tag{2.10}
  1-m_v\le\sum_{i=1}^{K-1}\int(f_0-f_i)_+
  \le\frac{K(K-1)}2 e_v.
 \end{equation}$$ For each input label, decompose its law into this same common submeasure and a residual submeasure of mass $1-m_v$. The common/residual flag can be sampled independently of the input label. On the common branch the output gives no information; on the residual branch it gives at most $\log K$. The mutual information of the uniform mixture is therefore at most $(1-m_v)\log K$. That mixture is $\mu*\mathop{\mathrm{Law}}(V_{Kv})$, and all its conditional differential entropies equal $h(X+V_v)$. For this fixed $K$, $$\begin{equation}
-\label{eq:large-window-saturation}
+\tag{2.11}
  G_{v_n,Kv_n}(\mu)\longrightarrow\log K.
 \end{equation}$$
 
@@ -158,16 +158,16 @@ We next transfer this near-saturation to every smaller scale. Put $a_*:=\min_i|r
  &\ge\inf_{z\in[v,v/a_*]}G_{z,Kz}(\mu)\notag\\
  &\ge G_{v,Kv}(\mu)-C_* ,
  \qquad C_*:=\log(1/a_*+2)+1.
- \label{eq:stopped-scale-transfer}
-\end{align}$$ For the second inequality, apply (eq:entropy-scale-comparison) at $(v,z)$ and $(Kv,Kz)$. The loss $C_*$ is independent of $K$ and the scales.
+ \tag{2.12}
+\end{align}$$ For the second inequality, apply (2.3) at $(v,z)$ and $(Kv,Kz)$. The loss $C_*$ is independent of $K$ and the scales.
 
-Choose an integer $K$ with $(1-d)\log K>C_*+2$. Then choose one $v=v_n$ such that $G_{v,Kv}(\mu)>\log K-1$, using (eq:large-window-saturation). For every $0<s<v$, $$G_{s,Ks}(\mu)>B:=\log K-C_*-1>d\log K.$$ At $s_m=vK^{-m}$, telescoping gives $$\mathcal H_{s_m}(\mu)-\mathcal H_v(\mu)
+Choose an integer $K$ with $(1-d)\log K>C_*+2$. Then choose one $v=v_n$ such that $G_{v,Kv}(\mu)>\log K-1$, using (2.11). For every $0<s<v$, $$G_{s,Ks}(\mu)>B:=\log K-C_*-1>d\log K.$$ At $s_m=vK^{-m}$, telescoping gives $$\mathcal H_{s_m}(\mu)-\mathcal H_v(\mu)
  =\sum_{j=1}^mG_{vK^{-j},vK^{-(j-1)}}(\mu)>mB.$$ Its entropy ratio has lower limit at least $B/\log K>d$, contradicting Lemma 2.2. This proves the lemma. ◻
 
 The next estimate explains how the deficit produces gain. Unlike the concavity statements, it does not require an integer ratio of scales. The fair-pair comparison follows the method of (Varjú 2019a, Proposition 20 and Lemma 22).
 
 **Lemma 2.4** (Two-point gain). *Let $X$ be bounded and $J$ an independent fair bit. For $0<s<v<t$, $$\begin{equation}
-\label{eq:two-point-gain}
+\tag{2.13}
  G_{s,t}(X+vJ)-G_{s,t}(X)
  \ge\Delta_v(X)-s/v-v/t.
 \end{equation}$$ The same estimate holds for convolution with any fair two-point law whose two points have distance $v$.*
@@ -178,7 +178,7 @@ To compare $s$ and $v$, use independent shifts $U_s,U_v$ and the same sample $Y$
  \le I(J;Z_s\mid U_s,U_v)
        +H(Z_v\mid Z_s,U_s,U_v).$$ The first two terms are $D_v$ and $D_s$ because the unused shift is independent. For each fixed fine grid and each of its cells of positive probability, the conditional sample law is independent of $U_v$. That cell, of length $s<v$, contains a boundary of the $v$-grid on a proportion $s/v$ of its shifts. Otherwise the coarse label is fixed; when a boundary occurs there are at most two coarse labels. Averaging therefore gives $H(Z_v\mid Z_s,U_s,U_v)\le s/v$, whence $D_s\ge D_v-s/v$.
 
-For the coarse-scale gain, adjoining $X$ to the observation yields $$D_t\le I(J;Z_t,X\mid U_t)=I(J;Z_t\mid X,U_t).$$ For fixed $X=x$, the two labels at $x$ and $x+v$ differ on a proportion $v/t$ of shifts. Their conditional information is then one bit and is otherwise zero. Thus $D_t\le v/t$. Subtracting proves (eq:two-point-gain). The proof allows atoms, since boundary coincidences occur on null sets of shifts. Finally, any fair pair is a translate of $\{0,v\}$ after ordering its two points; translation invariance proves the last assertion, including for reflected pairs. ◻
+For the coarse-scale gain, adjoining $X$ to the observation yields $$D_t\le I(J;Z_t,X\mid U_t)=I(J;Z_t\mid X,U_t).$$ For fixed $X=x$, the two labels at $x$ and $x+v$ differ on a proportion $v/t$ of shifts. Their conditional information is then one bit and is otherwise zero. Thus $D_t\le v/t$. Subtracting proves (2.13). The proof allows atoms, since boundary coincidences occur on null sets of shifts. Finally, any fair pair is a translate of $\{0,v\}$ after ordering its two points; translation invariance proves the last assertion, including for reflected pairs. ◻
 
 ## Pair mass below a fixed scale
 
@@ -192,7 +192,7 @@ We next consider a finite probability law without any separation assumption. Its
 Thus $c_\ell(\nu)$ is the largest total weight of fair two-point laws in the indicated distance band whose weighted sum is a submeasure of $\nu$. Summing the constraints gives $\sum_e w_e\le1$; the feasible set is compact, so the maximum exists and $0\le c_\ell(\nu)\le1$. For example, if $\nu=p\delta_x+(1-p)\delta_y$ with $x\ne y$, then the capacity in the band containing $|x-y|$ is $2\min\{p,1-p\}$, and all its other capacities vanish.
 
 **Lemma 3.2** (Finite-law pair bound). *For every integer $k\ge1$ there is a finite constant $C_k$ such that every finitely supported probability law $\nu$ on $\mathbb R$ and every $\rho>0$ satisfy $$\begin{equation}
-\label{eq:pair-bound}
+\tag{3.1}
  k\bigl(H(\nu)-H^0_\rho(\nu)\bigr)
  \le \log|kF|
    +C_k\sum_{\ell:\,2^{-\ell}\le2\rho}c_\ell(\nu),
@@ -204,7 +204,7 @@ Thus $c_\ell(\nu)$ is the largest total weight of fair two-point laws in the ind
 ##### The partitions.
 
 Set $\rho_h=\rho4^{-h}$ for integers $h\ge0$, and start with the half-open grid intervals of length $\rho$. Suppose a parent at level $h$ has length $L\in[\rho_h/2,2\rho_h]$. Let $N$ be a nearest integer to $L/\rho_{h+1}$, with ties resolved by a fixed rule. Then $2\le N\le8$. Divide the parent into $N$ equal pieces, and perturb its internal cuts independently and uniformly by amounts in $[-\rho_{h+1}/10,\rho_{h+1}/10]$. The unperturbed child lengths belong to $[0.75\rho_{h+1},1.25\rho_{h+1}]$; after perturbation they belong to $[0.55\rho_{h+1},1.45\rho_{h+1}]$. Thus the cuts remain ordered and every child has length in $[\rho_{h+1}/2,2\rho_{h+1}]$. Conditional on the previous partitions, every new cut has density at most $$\begin{equation}
-\label{eq:pair-cut-density}
+\tag{3.2}
  \frac{5}{\rho_{h+1}}=\frac{20}{\rho_h}.
 \end{equation}$$ All cuts are sampled independently of $\mathbf X$; a parent that contains several coordinates uses the same cuts for each coordinate.
 
@@ -216,14 +216,14 @@ For a fixed partition scheme, denote by $\mathbf C_h$ the tuple of level-$h$ cel
  &\le\log|kF|+H(\mathbf X\mid\mathbf C_0,Y)\notag\\
  &=\log|kF|+
    \sum_{h=0}^{J-1}H(\mathbf C_{h+1}\mid\mathbf C_h,Y).
- \label{eq:pair-chain}
+ \tag{3.3}
 \end{align}$$ The whole partition scheme is sampled independently of $\mathbf X$. We now average this finite chain over the schemes; equivalently, the conditional entropies on its right also condition on that scheme. For the summand at level $h$, the cell labels involved use only cuts through level $h+1$. Conditional on those cuts, all later cuts are independent of $\mathbf X$ and hence of $Y$ and these labels, so they may be discarded from the conditioning.
 
 ##### One refinement after observing the sum.
 
 Fix the partitions through level $h$, and condition first on a tuple of current cells $A_1,\ldots,A_k$ of positive probability. The coordinates remain independent, with laws $\nu(\cdot\mid A_i)$. Write $m_i=\mathbb EX_i$ in this conditional law. Each mean belongs to its half-open parent, since it is an average of finitely many points of that parent. Fix the new cuts and let $$a=\min_{\substack{1\le i\le k\\
               c\text{ a new internal cut of }A_i}}|m_i-c|.$$ This minimum is positive almost surely in the new cuts. Call coordinate $i$ exceptional when $|X_i-m_i|\ge a/(4k)$, let $p_i$ be its probability, and put $t=\sum_i p_i$. Let $E$ be the event that at least two coordinates are exceptional, and write $q=\mathbb P(E)$. Independence, before conditioning on $Y$, gives $$\begin{equation}
-\label{eq:pair-two-exceptions}
+\tag{3.4}
  q\le\sum_{i<j}p_ip_j\le t^2,
  \qquad q\le t.
 \end{equation}$$ Also put $$B=\left\{\left|Y-\sum_i m_i\right|\ge a/2\right\}.$$ This second event is known once $Y$ is known, and $\mathbb P(B)\le t$: if every coordinate is nonexceptional, the sum deviation is less than $a/4$.
@@ -233,25 +233,25 @@ On $E^c\cap B^c$, every child label equals the child label of its mean. Indeed, 
  H(\mathbf C_{h+1}\mid Y,\mathbf C_h=(A_i))
  &\le h_2(q)+3k\bigl(q+\mathbb P(B)\bigr)\notag\\
  &\le (3+6k)t\le9k\sum_i p_i.
- \label{eq:pair-flag}
-\end{align}$$ Here $h_2(q)\le3\sqrt q$ and (eq:pair-two-exceptions) were used. The elementary binary entropy bound follows from $-(1-q)\ln(1-q)\le q$ and $-\sqrt q\ln q\le2/e$. There is no binary-entropy cost for $B$, since it is determined by the conditioned observation $Y$. This distinction is what makes (eq:pair-flag) linear in the exceptional probabilities.
+ \tag{3.5}
+\end{align}$$ Here $h_2(q)\le3\sqrt q$ and (3.4) were used. The elementary binary entropy bound follows from $-(1-q)\ln(1-q)\le q$ and $-\sqrt q\ln q\le2/e$. There is no binary-entropy cost for $B$, since it is determined by the conditioned observation $Y$. This distinction is what makes (3.5) linear in the exceptional probabilities.
 
 ##### Averaging the cuts and converting to pairs.
 
-For a fixed value of $X_i$, set $u=|X_i-m_i|$. The event $a\le4ku$ requires one of at most $7k$ cuts to be within $4ku$ of its corresponding mean. The density bound (eq:pair-cut-density) and a union bound give $$\mathbb P_{\rm cuts}(a\le4ku)
+For a fixed value of $X_i$, set $u=|X_i-m_i|$. The event $a\le4ku$ requires one of at most $7k$ cuts to be within $4ku$ of its corresponding mean. The density bound (3.2) and a union bound give $$\mathbb P_{\rm cuts}(a\le4ku)
  \le7k\frac{20}{\rho_h}(8ku)
  =1120k^2\frac{u}{\rho_h}.$$ Consequently $$\mathbb E_{\rm cuts}p_i
  \le\frac{1120k^2}{\rho_h}\mathbb E|X_i-m_i|
  \le\frac{1120k^2}{\rho_h}\mathbb E|X_i-X_i'|,$$ where $X_i'$ is an independent copy in the same current cell. The last inequality is Jensen’s inequality. These expectations still use the current-cell conditional laws.
 
 For a fixed level-$h$ partition, integrating the cells out gives the symmetric coupling $$\pi_h=\sum_{A:\,\nu(A)>0}\nu(A)
- \bigl(\nu(\cdot\mid A)\otimes\nu(\cdot\mid A)\bigr).$$ Both its marginals equal $\nu$, and its pairs have distance at most $2\rho_h$. Each of the $k$ coordinate contributions becomes the same integral against $\pi_h$. Thus (eq:pair-flag), averaged over the new cuts and current cells, is at most $$\begin{equation}
-\label{eq:pair-distance-cost}
+ \bigl(\nu(\cdot\mid A)\otimes\nu(\cdot\mid A)\bigr).$$ Both its marginals equal $\nu$, and its pairs have distance at most $2\rho_h$. Each of the $k$ coordinate contributions becomes the same integral against $\pi_h$. Thus (3.5), averaged over the new cuts and current cells, is at most $$\begin{equation}
+\tag{3.6}
  \frac{10080k^4}{\rho_h}\int|x-y|\,d\pi_h(x,y).
 \end{equation}$$
 
-For each band $2^{-\ell}\le|x-y|<2^{1-\ell}$, the corresponding portion of $\pi_h$ supplies a feasible mixture in Definition 3.1. Explicitly, the weight assigned to the unordered pair $\{x,y\}$ is $\pi_h(x,y)+\pi_h(y,x)=2\pi_h(x,y)$. The resulting submeasure has mass $\sum_{y:\,2^{-\ell}\le|x-y|<2^{1-\ell}}\pi_h(x,y)$ at $x$, which is at most $\nu(\{x\})$. Its total weight equals the mass of that band under $\pi_h$. Therefore (eq:pair-distance-cost) is at most $$\begin{equation}
-\label{eq:pair-one-level}
+For each band $2^{-\ell}\le|x-y|<2^{1-\ell}$, the corresponding portion of $\pi_h$ supplies a feasible mixture in Definition 3.1. Explicitly, the weight assigned to the unordered pair $\{x,y\}$ is $\pi_h(x,y)+\pi_h(y,x)=2\pi_h(x,y)$. The resulting submeasure has mass $\sum_{y:\,2^{-\ell}\le|x-y|<2^{1-\ell}}\pi_h(x,y)$ at $x$, which is at most $\nu(\{x\})$. Its total weight equals the mass of that band under $\pi_h$. Therefore (3.6) is at most $$\begin{equation}
+\tag{3.7}
  20160k^4
  \sum_{\ell:\,2^{-\ell}\le2\rho_h}
  \frac{2^{-\ell}}{\rho_h}c_\ell(\nu).
@@ -260,14 +260,14 @@ For each band $2^{-\ell}\le|x-y|<2^{1-\ell}$, the corresponding portion of $\pi_
 ##### Summing all finer scales.
 
 For a fixed $\ell$, the factors $2^{-\ell}/\rho_h$ grow by four at each step and are summed only while they are at most two. Hence $$\sum_{h\ge0:\,2^{-\ell}\le2\rho_h}
-       \frac{2^{-\ell}}{\rho_h}\le\frac83.$$ Summing (eq:pair-one-level) in (eq:pair-chain) proves (eq:pair-bound); one may take $C_k=60000k^4$. The separating depth $J$ disappears from the bound. In particular, the estimate includes separations smaller than any prescribed exponential scale. ◻
+       \frac{2^{-\ell}}{\rho_h}\le\frac83.$$ Summing (3.7) in (3.3) proves (3.1); one may take $C_k=60000k^4$. The separating depth $J$ disappears from the bound. In particular, the estimate includes separations smaller than any prescribed exponential scale. ◻
 
 For a fixed finite law only finitely many pair capacities are nonzero. Later we will apply Lemma 3.2 to a finite family of finite laws for each fixed block count. Their nonzero capacities therefore lie in a common finite range, although the upper endpoint need not have any effective bound.
 
 ## Conditioning on block types
 
 Let $\Phi=(\varphi_i)_{i\in\Lambda}$ be a finite affine iterated function system on $\mathbb R$, where $\varphi_i(x)=r_ix+t_i$ and $0<|r_i|<1$. Let $p=(p_i)_{i\in\Lambda}$ be a strictly positive probability vector, and let $\mu$ be its self-similar measure. Write $G_n$ for the random complete affine map obtained from $n$ independent symbols with law $p$, and let $h=\lim_{n\to\infty}H(G_n)/n$ be its entropy rate. Throughout this section assume $$\begin{equation}
-\label{eq:types-loss}
+\tag{4.1}
  d:=\dim_H\mu<1,
  \qquad d\chi<h,
  \qquad \chi=-\sum_{i\in\Lambda}p_i\log|r_i|.
@@ -277,13 +277,13 @@ We condition on the number of occurrences of each symbol in a short block. These
 
 ### Parameters and conditional coding laws
 
-Write $m=|\Lambda|$. The second inequality in (eq:types-loss) implies $h>0$, hence $m\ge2$. Choose $\alpha>\chi$ such that $d\alpha<h$. For $d>0$ we may take $\chi<\alpha<h/d$; for $d=0$ we may take $\alpha=\chi+1$. Choose an integer $b\ge1$ sufficiently large that $$m\log(b+1)<b\bigl(h-d\alpha\bigr),$$ and set $$\begin{equation}
-\label{eq:types-parameters}
+Write $m=|\Lambda|$. The second inequality in (4.1) implies $h>0$, hence $m\ge2$. Choose $\alpha>\chi$ such that $d\alpha<h$. For $d>0$ we may take $\chi<\alpha<h/d$; for $d=0$ we may take $\alpha=\chi+1$. Choose an integer $b\ge1$ sufficiently large that $$m\log(b+1)<b\bigl(h-d\alpha\bigr),$$ and set $$\begin{equation}
+\tag{4.2}
  A=b\alpha,
  \qquad A'=\frac{b(\chi+\alpha)}2,
  \qquad h_b=bh-m\log(b+1).
 \end{equation}$$ Then $$\begin{equation}
-\label{eq:types-gap}
+\tag{4.3}
  b\chi<A'<A,
  \qquad \gamma:=h_b-dA>0.
 \end{equation}$$ These parameters remain fixed throughout the rest of the proof.
@@ -294,14 +294,14 @@ Group the iid symbols with law $p$ into words $W_0,W_1,\ldots\in\Lambda^b$. For 
    =\mathop{\mathrm{Law}}\bigl(W_0\mid\operatorname{type}(W_0)=\kappa\bigr).$$ Every word of type $\kappa$ has probability $\prod_i p_i^{\kappa_i}$, so $Q_\kappa$ is uniform on its $N_\kappa$ words. Equivalently, we can generate the original coding by first choosing independent types $\omega_0,\omega_1,\ldots$ with distribution $q$, then choosing the words independently with respective conditional laws $Q_{\omega_0},Q_{\omega_1},\ldots$. This follows by multiplying the probabilities of any finite sequence of blocks. In particular it preserves the original, possibly unequal, symbol weights $p_i$.
 
 Write $\omega=(\omega_h)_{h\ge0}$ for the type sequence and $\theta\omega=(\omega_{h+1})_{h\ge0}$ for its shift. For $j\ge0$, let $\mathcal F_j$ be the sigma-algebra generated by $\omega_0,\ldots,\omega_{j-1}$; $\mathcal F_0$ is trivial. For a type $\kappa$ and an environment $\omega$, define $$\begin{equation}
-\label{eq:types-products}
+\tag{4.4}
  r(\kappa)=\prod_{i\in\Lambda}r_i^{\kappa_i},
  \qquad R_j=R_j(\omega)=\prod_{h<j}r(\omega_h),
  \qquad \sigma_j=-\log|R_j|,
 \end{equation}$$ with $R_0=1$ and $\sigma_0=0$. Thus $R_j$ is $\mathcal F_j$-measurable, including its sign. Let $$D=\max_{\kappa\in\mathcal T_b}\bigl(-\log|r(\kappa)|\bigr).$$ The increments of $\sigma_j$ are iid bounded positive random variables of mean $b\chi$, and $0\le\sigma_j\le Dj$.
 
 Given $\omega$, use the independent conditional block draws above to define $$\begin{equation}
-\label{eq:types-laws}
+\tag{4.5}
  \nu_{\omega,n}
  =\mathop{\mathrm{Law}}_{\omega}\!\left(\sum_{h=0}^{n-1}
        R_h\varphi_{W_h}(0)\right),
@@ -312,20 +312,20 @@ Given $\omega$, use the independent conditional block draws above to define $$\b
 \end{equation}$$ Here $\mathop{\mathrm{Law}}_\omega$ denotes the law under those conditional word draws. The infinite sum converges uniformly, since the block translations form a finite set and $\max_i|r_i|<1$. The law $\nu_{\omega,n}$ depends only on $\mathcal F_n$, whereas $\mu_\omega$ can depend on the entire environment. Averaging over the types gives $\mu=\mathbb E\mu_\omega$. For any real $u\ne0$ and any law $\lambda$, write $\mathsf D_u\lambda=\mathop{\mathrm{Law}}(uX)$ when $X$ has law $\lambda$; this notation retains the sign of $u$.
 
 For $n\ge1$, let $\Omega_n=(\omega_0,\ldots,\omega_{n-1})$ be the tuple of the first $n$ types, and put $$\begin{equation}
-\label{eq:types-scales}
+\tag{4.6}
  \rho_n=2^{-\lceil An\rceil},
  \qquad E_n=\{\omega:\sigma_n\le A'n\},
  \qquad a_n=\lceil An\rceil-1.
 \end{equation}$$
 
-**Lemma 4.1** (Entropy retained by types). *For a system satisfying (eq:types-loss), with the parameters (eq:types-parameters) and conditional laws (eq:types-laws), for every $n\ge1$ and $s>0$ we have $$\begin{align}
+**Lemma 4.1** (Entropy retained by types). *For a system satisfying (4.1), with the parameters (4.2) and conditional laws (4.5), for every $n\ge1$ and $s>0$ we have $$\begin{align}
  \mathbb EH(\nu_{\omega,n})
  &=H(G_{bn}\mid\Omega_n)
- \ge nh_b,\label{eq:types-exact-entropy}\\
+ \ge nh_b,\tag{4.7}\\
  \mathbb EH_s^0(\nu_{\omega,n})
- &\le H_s^0(\mu)+1.\label{eq:types-grid-entropy}
+ &\le H_s^0(\mu)+1.\tag{4.8}
 \end{align}$$ Moreover, there are $\varepsilon>0$ and an integer $n_0$ such that for every $n\ge n_0$, $$\begin{equation}
-\label{eq:types-deficit}
+\tag{4.9}
  \mathbb E\!\left[\mathbf1_{E_n}
     \bigl(H(\nu_{\omega,n})-H_{\rho_n}^0(\nu_{\omega,n})\bigr)
     \right]\ge\varepsilon n.
@@ -336,36 +336,36 @@ For $n\ge1$, let $\Omega_n=(\omega_0,\ldots,\omega_{n-1})$ be the tuple of the f
  H(G_{bn}\mid\Omega_n)
  &\ge H(G_{bn})-H(\Omega_n)\\
  &\ge bnh-nm\log(b+1)=nh_b.
-\end{align*}$$ This conditioning inequality does not require $\Omega_n$ to be a function of $G_{bn}$; equal maps may arise from different type tuples. This proves (eq:types-exact-entropy).
+\end{align*}$$ This conditioning inequality does not require $\Omega_n$ to be a function of $G_{bn}$; equal maps may arise from different type tuples. This proves (4.7).
 
 We next compare the finite sum with the original measure at a fixed grid scale. Translation changes fixed-grid entropy by at most one bit: for any bounded random variable $X$ and $t\in\mathbb R$, $$\begin{equation}
-\label{eq:types-grid-translation}
+\tag{4.10}
  H_s^0(X+t)\ge H_s^0(X)-1.
-\end{equation}$$ This is the fixed-grid bound in Lemma 2.1, Equation (eq:entropy-grid-comparison).
+\end{equation}$$ This is the fixed-grid bound in Lemma 2.1, Equation (2.4).
 
 Condition now only on $\mathcal F_n$. The original symbols after the first $bn$ positions are still independent with law $p$, and are independent of the prefix. Consequently the full coding law conditional on $\mathcal F_n$ is $$\lambda_\omega
    =\nu_{\omega,n}*\mathsf D_{R_n}\mu,
- \qquad \mu=\mathbb E\lambda_\omega.$$ For each fixed type prefix this convolution is a mixture of translations of $\nu_{\omega,n}$. Applying concavity of fixed-grid entropy first to these translations and then to the type mixture, and using (eq:types-grid-translation), gives $$H_s^0(\mu)
+ \qquad \mu=\mathbb E\lambda_\omega.$$ For each fixed type prefix this convolution is a mixture of translations of $\nu_{\omega,n}$. Applying concavity of fixed-grid entropy first to these translations and then to the type mixture, and using (4.10), gives $$H_s^0(\mu)
  \ge\mathbb EH_s^0(\lambda_\omega)
- \ge\mathbb EH_s^0(\nu_{\omega,n})-1.$$ All entropies are finite because the laws have bounded support. The sign of $R_n$ affects only the random translation in this argument. This proves (eq:types-grid-entropy).
+ \ge\mathbb EH_s^0(\nu_{\omega,n})-1.$$ All entropies are finite because the laws have bounded support. The sign of $R_n$ affects only the random translation in this argument. This proves (4.8).
 
 Set $V_n=H(\nu_{\omega,n})-H_{\rho_n}^0(\nu_{\omega,n})$. Quantization is a function of the exact finite value, so $$\begin{equation}
-\label{eq:types-deficit-bound}
+\tag{4.11}
  0\le V_n\le H(\nu_{\omega,n})\le nb\log m.
 \end{equation}$$ By Lemma 2.2, $\limsup_{s\downarrow0}H_s^0(\mu)/\log(1/s)\le d$. Choose $\eta=\gamma/(4A)>0$. For all sufficiently large $n$, the preceding estimates give $$\begin{align*}
  \mathbb EV_n
  &\ge nh_b-(d+\eta)\lceil An\rceil-1\\
  &\ge\tfrac34\gamma n-(d+\eta)-1
  \ge\tfrac12\gamma n.
-\end{align*}$$ The law of large numbers and $b\chi<A'$ imply $\mathbb P(E_n^c)\to0$. By (eq:types-deficit-bound), after increasing the threshold on $n$, $$\mathbb E[\mathbf1_{E_n^c}V_n]
- \le nb\log m\,\mathbb P(E_n^c)\le\tfrac14\gamma n.$$ Thus (eq:types-deficit) holds with $\varepsilon=\gamma/4$. ◻
+\end{align*}$$ The law of large numbers and $b\chi<A'$ imply $\mathbb P(E_n^c)\to0$. By (4.11), after increasing the threshold on $n$, $$\mathbb E[\mathbf1_{E_n^c}V_n]
+ \le nb\log m\,\mathbb P(E_n^c)\le\tfrac14\gamma n.$$ Thus (4.9) holds with $\varepsilon=\gamma/4$. ◻
 
 ### From the deficit to bands of pair mass
 
 The preceding lemma produces entropy that is invisible at scale $\rho_n$. To apply the finite-law estimate, we must also control the number of possible sums of several independent copies of a conditional prefix. Fixing the types makes that count uniform in the environment.
 
 **Proposition 4.2** (Pair mass in finite scale bands). *Under the assumptions and notation of Lemma 4.1, there exist $c>0$ and an integer $n_0$ such that, for each $n\ge n_0$, there is a deterministic finite integer $B_n\ge a_n$ satisfying $$\begin{equation}
-\label{eq:types-pair-bands}
+\tag{4.12}
  \mathbb E\!\left[\mathbf1_{E_n}
        \sum_{\ell=a_n}^{B_n}c_\ell(\nu_{\omega,n})\right]\ge cn.
 \end{equation}$$ Here $c_\ell(\nu)$ is the maximum total weight of fair two-point laws with separations in $[2^{-\ell},2^{1-\ell})$ whose weighted sum is a submeasure of $\nu$, as in Lemma 3.2. The constants $b,A,A',c,n_0$ are independent of $n$ and $\omega$; no growth bound on $B_n$ is asserted.*
@@ -373,17 +373,17 @@ The preceding lemma produces entropy that is invisible at scale $\rho_n$. To app
 *Proof.* Let $\mathcal D_b=\{\varphi_w(0):w\in\Lambda^b\}$. It has at most $m^b$ elements. For fixed types, write $S=\mathop{\mathrm{supp}}\nu_{\omega,n}$. Since every $R_h$ is fixed by the types, $$S\subseteq\sum_{h<n}R_h\mathcal D_b,
  \qquad kS\subseteq\sum_{h<n}R_h(k\mathcal D_b)
  \quad(k\ge1).$$ A sum of $k$ elements of $\mathcal D_b$ is specified by the number of occurrences of each digit. Each count belongs to $\{0,\ldots,k\}$, so $|k\mathcal D_b|\le(k+1)^{m^b}$ and hence $$\begin{equation}
-\label{eq:types-sumset}
+\tag{4.13}
  \log|kS|\le nm^b\log(k+1).
 \end{equation}$$ This is an upper bound regardless of any collisions among the represented sums and regardless of the signs of the $R_h$.
 
 With $b$ and $\varepsilon$ already fixed, choose an integer $k$ so large that $$m^b\log(k+1)<\frac{k\varepsilon}{2}.$$ Apply Lemma 3.2 to each $\nu_{\omega,n}$ at scale $\rho_n$. Its conclusion, with a positive constant $C_k$ depending only on $k$, is $$k\bigl(H(\nu_{\omega,n})-H_{\rho_n}^0(\nu_{\omega,n})\bigr)
- \le\log|kS|+C_k\sum_{\ell\ge a_n}c_\ell(\nu_{\omega,n});$$ the index condition follows from $2^{-\ell}\le2\rho_n$ if and only if $\ell\ge a_n$. Multiply by $\mathbf1_{E_n}$ and take expectations. Lemma 4.1 and (eq:types-sumset) give $$C_k\mathbb E\!\left[\mathbf1_{E_n}
+ \le\log|kS|+C_k\sum_{\ell\ge a_n}c_\ell(\nu_{\omega,n});$$ the index condition follows from $2^{-\ell}\le2\rho_n$ if and only if $\ell\ge a_n$. Multiply by $\mathbf1_{E_n}$ and take expectations. Lemma 4.1 and (4.13) give $$C_k\mathbb E\!\left[\mathbf1_{E_n}
        \sum_{\ell\ge a_n}c_\ell(\nu_{\omega,n})\right]
  \ge k\varepsilon n-nm^b\log(k+1)
  \ge\frac{k\varepsilon n}{2}.$$
 
-For fixed $n$ there are finitely many type prefixes and thus finitely many laws $\nu_{\omega,n}$, all with finite support. Collect the dyadic band indices of all distinct pairs of support points in all these laws into a finite set $J_n\subset\mathbb Z$, and set $$B_n=\max\bigl(\{a_n\}\cup J_n\bigr).$$ For every environment, $c_\ell(\nu_{\omega,n})=0$ when $\ell>B_n$. Thus the infinite sum in the last inequality equals the sum from $a_n$ to $B_n$, and (eq:types-pair-bands) follows with $c=k\varepsilon/(2C_k)$. ◻
+For fixed $n$ there are finitely many type prefixes and thus finitely many laws $\nu_{\omega,n}$, all with finite support. Collect the dyadic band indices of all distinct pairs of support points in all these laws into a finite set $J_n\subset\mathbb Z$, and set $$B_n=\max\bigl(\{a_n\}\cup J_n\bigr).$$ For every environment, $c_\ell(\nu_{\omega,n})=0$ when $\ell>B_n$. Thus the infinite sum in the last inequality equals the sum from $a_n$ to $B_n$, and (4.12) follows with $c=k\varepsilon/(2C_k)$. ◻
 
 The bands in Proposition 4.2 can extend far beyond the scale $2^{-An}$. Their finiteness is enough: the next step will select successive block lengths after the earlier upper endpoints $B_n$ are known. No quantitative separation of distinct cylinder translations has been used.
 
@@ -394,16 +394,16 @@ Proposition 4.2 supplies a linear amount of fair-pair weight in a finite interv
 Throughout this section, retain the environment and constants from Section 4. Thus $\sigma_j=-\log|R_j|$ is the contraction depth after $j$ blocks, $D$ bounds each block’s depth, and $\mathcal F_j=\sigma(\omega_0,\ldots,\omega_{j-1})$ records the first $j$ types. In particular, $\sigma_j\le Dj$. The logarithmic-depth bands are $[a_n,B_n]$, where $a_n=\lceil An\rceil-1$, and their expected total weight on $E_n=\{\sigma_n\le A'n\}$ is at least $cn$.
 
 Let $\theta$ denote the left shift of the type sequence. Define the suffix laws, including their contraction from the initial scale, by $$\tau_j=\mathsf D_{R_j}\mu_{\theta^j\omega},\qquad j\ge0.$$ The independent conditional block draws give the pathwise identity $$\begin{equation}
-\label{eq:suffix-convolution}
+\tag{5.1}
  \tau_j=(\mathsf D_{R_j}\nu_{\theta^j\omega,n})*\tau_{j+n},
  \qquad n\ge1.
 \end{equation}$$ All these laws have compact support. The signs of $R_j$ are retained in the laws; only scale changes use $|R_j|$.
 
 By Lemma 2.3, choose $\delta>0$ such that $$\Delta_v(\mu):=1-G_{v,2v}(\mu)\ge\delta\qquad(v>0).$$ Fix an integer $M>4$ with $5/M<\delta/2$. For an integer target depth $L\ge1$, write $r=2^{-L}$ and define $$\begin{equation}
-\label{eq:window-entropy}
+\tag{5.2}
  g_j=G_{r/M,Mr}(\tau_j).
-\end{equation}$$ Here and below $g_j$ depends on $L$ and $\omega$. The ratio of the two window scales is the integer $M^2$. Lemma 2.1 and (eq:suffix-convolution) therefore imply, for every environment, $$\begin{equation}
-\label{eq:window-monotonicity}
+\end{equation}$$ Here and below $g_j$ depends on $L$ and $\omega$. The ratio of the two window scales is the integer $M^2$. Lemma 2.1 and (5.1) therefore imply, for every environment, $$\begin{equation}
+\tag{5.3}
  0\le g_j\le2\log M,\qquad g_j\ge g_{j+1}.
 \end{equation}$$
 
@@ -411,8 +411,8 @@ By Lemma 2.3, choose $\delta>0$ such that $$\Delta_v(\mu):=1-G_{v,2v}(\mu)\ge\d
 
 An individual conditional tail need not satisfy the nonsaturation bound for $\mu$. To use that bound, we condition only on the types through the end of the finite block segment producing a fair pair. The unobserved future types then average its tail law back to a scaled copy of $\mu$.
 
-**Lemma 5.1** (Conditional pair gain). *For all integers $j\ge0$, $n\ge1$, and $L\ge1$, with $g_j$ as in (eq:window-entropy), $$\begin{equation}
-\label{eq:conditional-gain}
+**Lemma 5.1** (Conditional pair gain). *For all integers $j\ge0$, $n\ge1$, and $L\ge1$, with $g_j$ as in (5.2), $$\begin{equation}
+\tag{5.4}
  \mathbb E\bigl[g_j-g_{j+n}\mid\mathcal F_{j+n}\bigr]
  \ge \frac{\delta}{2}
  c_{L-\lceil\sigma_j\rceil}(\nu_{\theta^j\omega,n}).
@@ -440,20 +440,20 @@ Apply concavity of $G_{r/M,Mr}$ to the selected pairs and the residual positive 
 ### Choosing disjoint block windows
 
 Fix any positive integer $q$. Choose sufficiently large integers $n_1<\cdots<n_q$ successively so that Proposition 4.2 applies, $a_{n_i}\ge1$, and $$\begin{equation}
-\label{eq:separated-bands}
+\tag{5.5}
  a_{n_i}-A'n_i-1>B_{n_h}\qquad(h<i).
 \end{equation}$$ This is possible because the previously chosen $B_{n_h}$ are finite and $$a_n-A'n-1=\lceil An\rceil-A'n-2
- \ge(A-A')n-2\longrightarrow\infty.$$ In particular, the choice uses no upper bound on how fast $B_n$ grows. Call $[a_{n_i},B_{n_i}]$ band $i$. Larger $i$ means finer physical scales, since (eq:separated-bands) gives $a_{n_i}>B_{n_h}$ for $h<i$.
+ \ge(A-A')n-2\longrightarrow\infty.$$ In particular, the choice uses no upper bound on how fast $B_n$ grows. Call $[a_{n_i},B_{n_i}]$ band $i$. Larger $i$ means finer physical scales, since (5.5) gives $a_{n_i}>B_{n_h}$ for $h<i$.
 
 Choose an even integer $T$ with $$\begin{equation}
-\label{eq:target-range}
+\tag{5.6}
  \frac T2>\max_{1\le i\le q}B_{n_i}.
 \end{equation}$$ For band $i$, use the candidate starts $$\begin{equation}
-\label{eq:candidate-starts}
+\tag{5.7}
  J_i=\left\{kn_i:k\in\mathbb Z,\ 0\le k\le
                   \left\lfloor\frac{T}{2Dn_i}\right\rfloor\right\}.
 \end{equation}$$ For each target $L\in\{1,\ldots,T\}$, retain the window $[j,j+n_i)$, $j\in J_i$, exactly on the event $$\begin{equation}
-\label{eq:retention}
+\tag{5.8}
  \mathcal A_{i,j,L}=
  \left\{\sigma_{j+n_i}-\sigma_j\le A'n_i,\quad
  a_{n_i}\le L-\lceil\sigma_j\rceil\le B_{n_i}\right\}.
@@ -461,8 +461,8 @@ Choose an even integer $T$ with $$\begin{equation}
 
 The reason for the separation condition is simple. As a block start $j$ moves forward, the adjusted target depth $L-\lceil\sigma_j\rceil$ is nonincreasing. A retained window in a finer band cannot decrease this depth far enough to reach any coarser band. The next lemma makes this order precise for every environment.
 
-**Lemma 5.2** (Disjoint retained windows). *For each fixed environment and target $L\in\{1,\ldots,T\}$, all the retained windows in (eq:retention) are pairwise disjoint. Consequently, $$\begin{equation}
-\label{eq:telescoping-windows}
+**Lemma 5.2** (Disjoint retained windows). *For each fixed environment and target $L\in\{1,\ldots,T\}$, all the retained windows in (5.8) are pairwise disjoint. Consequently, $$\begin{equation}
+\tag{5.9}
  \sum_{i=1}^q\sum_{j\in J_i}
  \mathbf1_{\mathcal A_{i,j,L}}(g_j-g_{j+n_i})
  \le2\log M.
@@ -470,12 +470,12 @@ The reason for the separation condition is simple. As a block start $j$ moves fo
 
 *Proof.* Set $x_j=L-\lceil\sigma_j\rceil$; this is nonincreasing in $j$. If the band-$i$ window $[j,j+n_i)$ is retained, then $$\lceil\sigma_{j+n_i}\rceil-\lceil\sigma_j\rceil
  \le\sigma_{j+n_i}-\sigma_j+1\le A'n_i+1,$$ so $$\begin{equation}
-\label{eq:window-end-depth}
+\tag{5.10}
  x_{j+n_i}\ge a_{n_i}-A'n_i-1.
-\end{equation}$$ If $[k,k+n_h)$ is a retained window in a coarser band $h<i$, then $x_k\le B_{n_h}$. By (eq:separated-bands) and (eq:window-end-depth), $$x_{j+n_i}>B_{n_h}\ge x_k.$$ Monotonicity of $x_j$ forces $k>j+n_i$. Thus the window from the finer band ends before the window from the coarser band starts. Within a single band, distinct starts are distinct multiples of its length $n_i$, so its half-open windows also do not overlap.
+\end{equation}$$ If $[k,k+n_h)$ is a retained window in a coarser band $h<i$, then $x_k\le B_{n_h}$. By (5.5) and (5.10), $$x_{j+n_i}>B_{n_h}\ge x_k.$$ Monotonicity of $x_j$ forces $k>j+n_i$. Thus the window from the finer band ends before the window from the coarser band starts. Within a single band, distinct starts are distinct multiples of its length $n_i$, so its half-open windows also do not overlap.
 
-List the retained windows in increasing order as $[u_1,v_1),\ldots,[u_N,v_N)$, with $v_t\le u_{t+1}$. By (eq:window-monotonicity), $$\sum_{t=1}^N(g_{u_t}-g_{v_t})
- \le g_{u_1}-g_{v_N}\le2\log M.$$ The empty sum is zero. This proves (eq:telescoping-windows). ◻
+List the retained windows in increasing order as $[u_1,v_1),\ldots,[u_N,v_N)$, with $v_t\le u_{t+1}$. By (5.3), $$\sum_{t=1}^N(g_{u_t}-g_{v_t})
+ \le g_{u_1}-g_{v_N}\le2\log M.$$ The empty sum is zero. This proves (5.9). ◻
 
 Figure 1 shows the order of retained windows from two different bands in this proof.
 
@@ -485,7 +485,7 @@ Figure 1 shows the order of retained windows from two different bands in this p
 
 The disjointness lemma bounds the total gain at one physical scale. Summing over targets recovers every pair scale in each band. Indeed, for a candidate $j\in J_i$, $$0\le\sigma_j\le Dj\le T/2.$$ Because $T$ is even, this also gives $0\le\lceil\sigma_j\rceil\le T/2$. Each integer $\ell\in[a_{n_i},B_{n_i}]$ therefore occurs exactly once as $L-\lceil\sigma_j\rceil$ for $1\le L\le T$: take $L=\ell+\lceil\sigma_j\rceil$. Its lower bound is $1$, and its upper bound is at most $B_{n_i}+T/2<T$.
 
-Each band has at least $T/(2Dn_i)$ candidate starts, and each contributes expected pair mass at least $cn_i$ after summing the targets. The block length cancels, so every band supplies a fixed multiple of $T$. Take expectations in (eq:telescoping-windows). Since the retention indicator is $\mathcal F_{j+n_i}$-measurable, the tower property and Lemma 5.1 apply to each summand. Sum the result over $L=1,\ldots,T$ and use the preceding exact correspondence to obtain $$\begin{align}
+Each band has at least $T/(2Dn_i)$ candidate starts, and each contributes expected pair mass at least $cn_i$ after summing the targets. The block length cancels, so every band supplies a fixed multiple of $T$. Take expectations in (5.9). Since the retention indicator is $\mathcal F_{j+n_i}$-measurable, the tower property and Lemma 5.1 apply to each summand. Sum the result over $L=1,\ldots,T$ and use the preceding exact correspondence to obtain $$\begin{align}
  2T\log M
  &\ge\frac\delta2\sum_{i=1}^q\sum_{j\in J_i}
  \mathbb E\left[
@@ -495,11 +495,11 @@ Each band has at least $T/(2Dn_i)$ candidate starts, and each contributes expect
  \notag\\
  &\ge\frac{\delta c}{2}\sum_{i=1}^q |J_i|n_i
  \ge\frac{\delta c qT}{4D}.
- \label{eq:final-window-count}
+ \tag{5.11}
 \end{align}$$ The second inequality uses Proposition 4.2 and the identical distribution of the type environment under $\theta^j$; independence between different candidate windows is not needed. The last inequality follows from the exact count $$|J_i|=\left\lfloor\frac{T}{2Dn_i}\right\rfloor+1
- \ge\frac{T}{2Dn_i}.$$ After canceling $T$, (eq:final-window-count) bounds the arbitrary integer $q$ by $8D\log M/(\delta c)$. All the constants in this bound were fixed before $q$ was chosen, so this is impossible.
+ \ge\frac{T}{2Dn_i}.$$ After canceling $T$, (5.11) bounds the arbitrary integer $q$ by $8D\log M/(\delta c)$. All the constants in this bound were fixed before $q$ was chosen, so this is impossible.
 
-*Completion of the proof of Theorem 1.1.* The standard upper bound gives $\dim_H\mu\le\min\{1,h/\chi\}$. If the inequality were strict, then $d=\dim_H\mu$ would satisfy $d<1$ and $d\chi<h$. Section 4 would supply the pair bands used above, and (eq:final-window-count) would give a contradiction. Therefore $\dim_H\mu=\min\{1,h/\chi\}$ for the prescribed positive vector $p$. Since $p$ was arbitrary, the conclusion holds for every such vector, including the cases $h=\chi$ and $h>\chi$. ◻
+*Completion of the proof of Theorem 1.1.* The standard upper bound gives $\dim_H\mu\le\min\{1,h/\chi\}$. If the inequality were strict, then $d=\dim_H\mu$ would satisfy $d<1$ and $d\chi<h$. Section 4 would supply the pair bands used above, and (5.11) would give a contradiction. Therefore $\dim_H\mu=\min\{1,h/\chi\}$ for the prescribed positive vector $p$. Since $p$ was arbitrary, the conclusion holds for every such vector, including the cases $h=\chi$ and $h>\chi$. ◻
 
 ## Overlap conventions and dimension of the attractor
 
@@ -507,8 +507,7 @@ We first reconcile the two usual word-length conventions for an exact overlap. T
 
 **Lemma 6.1**. *For a finite family of maps $x\mapsto r_i x+t_i$ with $0<|r_i|<1$, an equality of maps for two distinct nonempty words of arbitrary lengths implies such an equality for two distinct words of the same length.*
 
-*Proof.* Suppose $\varphi_u=\varphi_v$ and $u\ne v$. If $u$ were a proper prefix of $v$, writing $v=uw$ and cancelling the invertible map $\varphi_u$ would give $\varphi_w=\mathrm{id}$. This is impossible because a nonempty word has absolute contraction less than one. The same applies with the words interchanged. Now $\varphi_{uv}=\varphi_u\circ\varphi_v
-=\varphi_v\circ\varphi_u=\varphi_{vu}$. The words $uv$ and $vu$ have the same length and are distinct: if they were equal, their first $\min\{|u|,|v|\}$ symbols would show that either $u=v$ or the shorter word is a proper prefix of the longer. ◻
+*Proof.* Suppose $\varphi_u=\varphi_v$ and $u\ne v$. If $u$ were a proper prefix of $v$, writing $v=uw$ and cancelling the invertible map $\varphi_u$ would give $\varphi_w=\mathrm{id}$. This is impossible because a nonempty word has absolute contraction less than one. The same applies with the words interchanged. Now $\varphi_{uv}=\varphi_u\circ\varphi_v =\varphi_v\circ\varphi_u=\varphi_{vu}$. The words $uv$ and $vu$ have the same length and are distinct: if they were equal, their first $\min\{|u|,|v|\}$ symbols would show that either $u=v$ or the shorter word is a proper prefix of the longer. ◻
 
 **Corollary 6.2** (No exact overlaps). *Let $\Phi$ be a finite nonempty indexed family of real similarities with $0<|r_i|<1$ and no exact overlaps. For every strictly positive probability vector $p$, $$\dim_H\mu_{\Phi,p}=\min\{1,H(p)/\chi(\Phi,p)\}.$$*
 

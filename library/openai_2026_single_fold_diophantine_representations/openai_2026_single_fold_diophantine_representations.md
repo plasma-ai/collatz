@@ -65,7 +65,7 @@ For example, $h=\max(a,b)$ is obtained from the disjoint cases $a\ge b$, $h=a$ a
 Point coordinates will be given fixed tuples of natural numbers in Section 3. A single-fold system on such points always means a system on these entire tuples. To use an unprescribed point existentially, its entire code is part of the witness. We will prove uniqueness of that point before appealing to uniqueness of its code.
 
 Finally, a finite system $F_1=\cdots=F_r=0$ is equivalent over $\mathbb N$ to $$\begin{equation}
-\label{eq:squares}
+\tag{1}
  F_1^2+\cdots+F_r^2=0.
 \end{equation}$$ This changes neither its variables nor its solutions. We may consequently work with finite systems until the final conversion to one polynomial.
 
@@ -84,13 +84,13 @@ A complete two-isogeny descent proof is given in Appendix A. The construction b
 ### Unique codes for rational coordinates
 
 We must count all coordinates of a rational-point computation, including the witnesses for reducedness. Restricting a Bézout coefficient to one residue interval is a standard way to make coprimality witnesses unique; see (Cantone et al. 2024, sec. 2). The following shifted inverse identity also handles denominator one without a separate case. A rational number is represented by six natural numbers $(p,n,d,t,s,q)$ satisfying $$\begin{equation}
-\label{eq:rational-code}
+\tag{2}
  pn=0,\qquad d=1+t+s,\qquad (p+n)t+d=1+qd.
 \end{equation}$$ Its value is $(p-n)/d$. The denominator is positive and $0\le t<d$; the last equation asserts that $t$ is an inverse of $p+n$ modulo $d$.
 
-**Lemma 3.2**. *Every rational number has exactly one code satisfying (eq:rational-code). Any fixed finite sequence of rational additions, subtractions, multiplications, divisions by nonzero divisors, and comparisons on valid codes has a polynomial implementation with unique outputs and auxiliary coordinates.*
+**Lemma 3.2**. *Every rational number has exactly one code satisfying (2). Any fixed finite sequence of rational additions, subtractions, multiplications, divisions by nonzero divisors, and comparisons on valid codes has a polynomial implementation with unique outputs and auxiliary coordinates.*
 
-*Proof.* Put $a=p+n$. Equation (eq:rational-code) gives $\gcd(a,d)=1$, so the represented fraction is reduced. The constraint $pn=0$ uniquely splits its numerator into its positive and negative parts. Conversely a reduced fraction with positive denominator fixes $p,n,d$. If $d>1$, its inverse modulo $d$ has exactly one representative $t$ in $[0,d-1]$; then $$s=d-1-t,\qquad q=\frac{(p+n)t+d-1}{d}$$ are uniquely determined nonnegative integers. If $d=1$, the equations force $t=s=q=0$. In particular the unique code of zero is $(0,0,1,0,0,0)$.
+*Proof.* Put $a=p+n$. Equation (2) gives $\gcd(a,d)=1$, so the represented fraction is reduced. The constraint $pn=0$ uniquely splits its numerator into its positive and negative parts. Conversely a reduced fraction with positive denominator fixes $p,n,d$. If $d>1$, its inverse modulo $d$ has exactly one representative $t$ in $[0,d-1]$; then $$s=d-1-t,\qquad q=\frac{(p+n)t+d-1}{d}$$ are uniquely determined nonnegative integers. If $d=1$, the equations force $t=s=q=0$. In particular the unique code of zero is $(0,0,1,0,0,0)$.
 
 Clear positive denominators in any prescribed rational arithmetic equation. For instance, if the signed numerator and denominator of the $i$-th code are $a_i,d_i$, the equation $z_1+z_2=z_3$ becomes $a_1d_2d_3+a_2d_1d_3=a_3d_1d_2$. The same procedure applies to products and to any fixed rational expression whose denominators are known to be nonzero. A comparison becomes an integer polynomial comparison after multiplication by positive denominators, and has a unique slack as in Section 2. When the resulting rational value is uniquely specified, its entire code is unique by the first part. ◻
 
@@ -131,13 +131,13 @@ We now use the curve to construct a total single-fold function whose growth is f
 
 For a reduced rational number $a/d$ with $d>0$, define $$H(a/d)=\max\{|a|,d\}.$$ Put $h_x(Q)=\log H(x(Q))$ for affine $Q$, and $h_x(O)=0$. We use the canonical height with normalization $$\widehat h(Q)=\frac12\lim_{N\to\infty}
                   4^{-N}h_x([2^N]Q).$$ The Néron–Tate canonical-height theorem gives existence of this limit, $\widehat h([j]Q)=j^2\widehat h(Q)$, and $\widehat h(Q)>0$ for nontorsion rational $Q$. Since $x$ is an even function of degree two, it also gives a constant $c_E>0$, depending only on this curve and coordinate, such that $$\begin{equation}
-\label{eq:uniform-height}
+\tag{3}
  \bigl|\log H(x(Q))-2\widehat h(Q)\bigr|\le c_E
  \qquad(Q\in E(\mathbb Q),\ Q\ne O).
 \end{equation}$$ These are precisely the uniform comparison and quadraticity statements of (Silverman 2009, VIII, Proposition 9.1 and Theorem 9.3).
 
 We will compare a bounded height error with the gap between distinct integer indices. A fixed scalar multiplication enlarges the quadratic coefficient while leaving the uniform error bound unchanged. Choose an integer $\kappa>e^{6c_E}$, then choose a positive even integer $m_*$ so large that $a_E=2m_*^2\widehat h(P)$ satisfies $$\begin{equation}
-\label{eq:height-constants}
+\tag{4}
  a_E>2c_E,
  \qquad 2a_E-6c_E>\log\kappa.
 \end{equation}$$ Such a choice exists because $\widehat h(P)>0$.
@@ -149,14 +149,14 @@ Define a positive integer-valued function on rational points by $$W(Q)=
  \end{cases}$$ It has a unique polynomial computation from the point code: compute $[m_*]Q$ using Lemma 3.3, and take the maximum of the absolute numerator $p+n$ and denominator $d$ in its x-code. The dummy x-code at infinity gives the same value one. The two disjoint comparisons used to compute a maximum have unique slacks and selectors.
 
 Because $m_*$ kills $\mathcal T$, the value of $W(nP+t)$ depends only on $j=|n|$. Denote it by $W_j$. Then $$\begin{equation}
-\label{eq:quadratic-sequence}
+\tag{5}
  W_0=1,\qquad
  \log W_j=a_Ej^2+\varepsilon_j,
  \quad |\varepsilon_j|\le c_E\quad(j\ge1).
 \end{equation}$$ In particular $W_1>1$. For $j\ge1$ the successive logarithmic difference is at least $a_E(2j+1)-2c_E>0$. Hence $(W_j)_{j\ge0}$ is strictly increasing and unbounded.
 
 We next choose one point for each positive absolute index. Call a rational point $Q$ a *representative* if it satisfies $$\begin{equation}
-\label{eq:representative}
+\tag{6}
  \begin{gathered}
  Q\ne O,\qquad y(Q)\ge0,\qquad W(Q)>1,\\
  Q+t\ne O\quad\hbox{and}\quad x(Q)\ge x(Q+t)
@@ -164,51 +164,51 @@ We next choose one point for each positive absolute index. Call a rational point
  \end{gathered}
 \end{equation}$$ This is a finite polynomial system on its point code, with unique auxiliaries for each point satisfying it: there are only four translates, and their addition and comparison computations are unique.
 
-**Lemma 4.1**. *For each integer $j\ge1$, exactly one point in $(jP+\mathcal T)\cup(-jP+\mathcal T)$ satisfies (eq:representative). These are all the representatives.*
+**Lemma 4.1**. *For each integer $j\ge1$, exactly one point in $(jP+\mathcal T)\cup(-jP+\mathcal T)$ satisfies (6). These are all the representatives.*
 
-*Proof.* The condition $W(Q)>1$ excludes exactly the torsion points by (eq:quadratic-sequence). Every translate of a nontorsion point by torsion is affine. In a coset $jP+\mathcal T$, $j\ne0$, the x-coordinates are distinct: equality of two x-coordinates on the short Weierstrass curve means that the points are equal or negatives. Equality identifies the torsion translates; the negative possibility would imply that $2jP$ is torsion.
+*Proof.* The condition $W(Q)>1$ excludes exactly the torsion points by (5). Every translate of a nontorsion point by torsion is affine. In a coset $jP+\mathcal T$, $j\ne0$, the x-coordinates are distinct: equality of two x-coordinates on the short Weierstrass curve means that the points are equal or negatives. Equality identifies the torsion translates; the negative possibility would imply that $2jP$ is torsion.
 
-The finite coset therefore has a unique point of maximal x-coordinate. The inequalities in (eq:representative) pick precisely this point. Negation sends it to the unique maximal point in the opposite coset, since negation preserves x and permutes $\mathcal T$. Neither maximal point has y-coordinate zero, because such points are torsion. Exactly one of the two has positive y-coordinate. This proves the claim, including exhaustiveness by Proposition 3.1. ◻
+The finite coset therefore has a unique point of maximal x-coordinate. The inequalities in (6) pick precisely this point. Negation sends it to the unique maximal point in the opposite coset, since negation preserves x and permutes $\mathcal T$. Neither maximal point has y-coordinate zero, because such points are torsion. Exactly one of the two has positive y-coordinate. This proves the claim, including exhaustiveness by Proposition 3.1. ◻
 
 ### Selecting and squaring an index
 
 The next construction specifies its points by finitely many height comparisons. Its proof of uniqueness uses the index in $E(\mathbb Q)/\mathcal T$; that index is not an additional variable of the polynomial system.
 
 **Proposition 4.2**. *There are a total function $g:\mathbb N\to\mathbb N$, a real constant $\delta>0$, and an integer $u_0\ge4$ such that the graph of $g$ has a single-fold Diophantine representation, including uniqueness of its output and every auxiliary coordinate for each input, and $$\begin{equation}
-\label{eq:growth-bounds}
+\tag{7}
  \delta(\log u)^2<\log g(u)<u\log u
        \qquad(u\ge u_0).
 \end{equation}$$*
 
 *Proof.* *Selecting an index at the input scale.* The integer $W_1=W(P)$ is now fixed. On input $u\in\mathbb N$, require a representative $Q$ satisfying $$\begin{equation}
-\label{eq:index-bracket}
+\tag{8}
  W(Q)\le u+W_1<
           \max\{W(Q+P),W(Q-P)\}.
 \end{equation}$$ If $Q$ has absolute index $k\ge1$, its two neighbors have W-values $W_{k-1}$ and $W_{k+1}$, in some order. Thus their maximum is $W_{k+1}$. Since the sequence is strictly increasing and unbounded, and $u+W_1\ge W_1$, there is exactly one $k\ge1$ such that $$W_k\le u+W_1<W_{k+1}.$$ Lemma 4.1 then gives exactly one permissible point $Q$. This reasoning includes $u=0$, for which $k=1$.
 
-*Selecting the squared index.* Require a second representative $R$. To derive the comparisons that will determine it, write $r\ge1$ for its absolute index. Like $k$, this is notation for the proof, not a variable of the system. We want to impose $r=k^2$ using only point operations and height comparisons. The quadratic main terms in (eq:quadratic-sequence) suggest the identity $$(2k)^2-2k^2-\bigl((r+1)^2-r^2\bigr)+1=2(k^2-r).$$ Thus the first difference in $r$ cancels its quadratic term, while doubling $k$ leaves a multiple of $k^2$. The same linear combination of logarithmic heights therefore tests $k^2-r=0$ with bounded error. Products express this test without logarithms: using the unique point and height computations, form the positive integers $$\begin{align*}
+*Selecting the squared index.* Require a second representative $R$. To derive the comparisons that will determine it, write $r\ge1$ for its absolute index. Like $k$, this is notation for the proof, not a variable of the system. We want to impose $r=k^2$ using only point operations and height comparisons. The quadratic main terms in (5) suggest the identity $$(2k)^2-2k^2-\bigl((r+1)^2-r^2\bigr)+1=2(k^2-r).$$ Thus the first difference in $r$ cancels its quadratic term, while doubling $k$ leaves a multiple of $k^2$. The same linear combination of logarithmic heights therefore tests $k^2-r=0$ with bounded error. Products express this test without logarithms: using the unique point and height computations, form the positive integers $$\begin{align*}
  L_0&=W([2]Q)\,W(R)\,W_1,\\
  D_0&=W(Q)^2\max\{W(R+P),W(R-P)\},
 \end{align*}$$ and impose $$\begin{equation}
-\label{eq:square-window}
+\tag{9}
  L_0\le\kappa D_0,\qquad D_0\le\kappa L_0.
-\end{equation}$$ The neighbor maximum in $D_0$ equals $W_{r+1}$, by the same argument as for $Q$. All indices in the following calculation are positive, so (eq:quadratic-sequence) gives $$\begin{align*}
+\end{equation}$$ The neighbor maximum in $D_0$ equals $W_{r+1}$, by the same argument as for $Q$. All indices in the following calculation are positive, so (5) gives $$\begin{align*}
  \log\frac{L_0}{D_0}
  &=a_E\bigl((2k)^2+r^2+1-2k^2-(r+1)^2\bigr)+e\\
  &=2a_E(k^2-r)+e,\qquad |e|\le6c_E.
-\end{align*}$$ The error has six terms when multiplicity is counted: one each from $W_{2k},W_r,W_1,W_{r+1}$, and two from $W_k$. If $r=k^2$, its absolute value is less than $\log\kappa$, so (eq:square-window) holds. If $r\ne k^2$, integer separation and (eq:height-constants) give $$\left|\log\frac{L_0}{D_0}\right|
+\end{align*}$$ The error has six terms when multiplicity is counted: one each from $W_{2k},W_r,W_1,W_{r+1}$, and two from $W_k$. If $r=k^2$, its absolute value is less than $\log\kappa$, so (9) holds. If $r\ne k^2$, integer separation and (4) give $$\left|\log\frac{L_0}{D_0}\right|
      \ge2a_E-6c_E>\log\kappa,$$ so the window fails. Therefore exactly the representative of absolute index $k^2$ can serve as $R$. Figure 1 illustrates this separation.
 
 *Totality and unique witnesses.* Set the output to $$g(u)=W(R)=W_{k^2}.$$ The construction uses only fixed addition chains, rational point codes, maxima, products, and comparisons. It is therefore a finite polynomial system. For every $u$, the bracket pins $Q$ and the window pins $R$. Once these points are fixed, their complete codes, every intermediate point and height, all comparison slacks, and all branch selectors are fixed. Lemmas 3.2 and 3.3, together with the inactive-variable convention, give uniqueness of every expanded auxiliary. Conversely those uniquely specified points and computations satisfy the system. This proves totality and the single-fold assertion before any asymptotic cutoff is chosen.
 
-*Growth estimates.* Write $U=u+W_1$. The bracket and (eq:quadratic-sequence) imply $$\begin{equation}
-\label{eq:index-growth-estimate}
+*Growth estimates.* Write $U=u+W_1$. The bracket and (5) imply $$\begin{equation}
+\tag{10}
  a_Ek^2-c_E\le\log U
    <a_E(k+1)^2+c_E\le4a_Ek^2+c_E.
 \end{equation}$$ For all sufficiently large $u$, the upper estimate on $\log U$ gives $k^2>\log u/(8a_E)$. Hence $$\log g(u)\ge a_Ek^4-c_E
-       >\frac{(\log u)^2}{128a_E}$$ eventually. We may take $\delta=1/(128a_E)$. The other estimate in (eq:index-growth-estimate) gives $$\log g(u)\le a_Ek^4+c_E
+       >\frac{(\log u)^2}{128a_E}$$ eventually. We may take $\delta=1/(128a_E)$. The other estimate in (10) gives $$\log g(u)\le a_Ek^4+c_E
     \le\frac{(\log(u+W_1)+c_E)^2}{a_E}+c_E
-    =O((\log u)^2).$$ This is eventually strictly less than $u\log u$. Choose an integer $u_0\ge4$ beyond both thresholds, proving (eq:growth-bounds). ◻
+    =O((\log u)^2).$$ This is eventually strictly less than $u\log u$. Choose an integer $u_0\ge4$ beyond both thresholds, proving (7). ◻
 
 The real constants used in the estimates are not variables or coefficients of the polynomial system. They justify choices of fixed integers, while all fixed rational points enter through integer codes. Proposition 4.2 is thus an existence statement about an integer polynomial; no numerical determination of a generator or of the height constants is asserted.
 
@@ -221,11 +221,11 @@ The uniqueness assertion includes every intermediate point in every fixed scalar
 We now turn the growth function into a single-fold definition of exponentiation. The two sides of its growth estimate serve different purposes. The upper bound limits the indices of solutions to two Pell equations, so that congruences determine those indices. The lower bound ensures that the intended Pell solutions satisfy the imposed limit. The use of Pell sequences to recover exponentiation belongs to the classical Diophantine representation method. The paired Pell equations, index congruences, and quotient used here adapt Matiyasevich’s exponential single-fold construction (Matiyasevich 1974, sec. 4), as presented in (Cantone et al. 2024, sec. 6, Lemma 6.1 and Theorem 5). Our cutoff is supplied by the complete single-fold polynomial graph of Proposition 4.2. We begin with the elementary facts about Pell equations needed for this argument.
 
 **Lemma 5.1**. *For an integer $a\ge2$, put $D=a^2-1$ and define integers $x_i(a),y_i(a)$ by $$(a+\sqrt D)^i=x_i(a)+y_i(a)\sqrt D\qquad(i\ge0).$$ Every solution in positive integers of $x^2-Dy^2=1$ is $(x_i(a),y_i(a))$ for exactly one $i\ge1$. Moreover, $$\begin{equation}
-\label{eq:pell-bounds}
+\tag{11}
  y_i(a)\equiv i\pmod{a-1},\qquad
  (2a-1)^{i-1}\le y_i(a)\le(2a)^{i-1}\quad(i\ge1).
 \end{equation}$$ If $b,u\ge2$ and $n\ge0$ are integers, then $$\begin{equation}
-\label{eq:pell-ratio}
+\tag{12}
  b^n\le \frac{y_{n+1}(bu)}{y_{n+1}(u)}
  \le b^n\left(1+\frac1{2u-1}\right)^n.
 \end{equation}$$*
@@ -234,18 +234,18 @@ We now turn the growth function into a single-fold definition of exponentiation.
  y'=\frac{\gamma-\gamma^{-1}}{2\sqrt D}>0.$$ Thus $y'\ge1$ and $x'^2=1+Dy'^2\ge a^2$, which implies $\gamma\ge\alpha$, a contradiction. Consequently $\gamma=1$ and $\beta=\alpha^i$. Since $\beta>1$, the index is positive; it is unique because $\alpha>1$.
 
 Taking coefficients gives $$y_0(a)=0,\quad y_1(a)=1,\quad
- y_{i+2}(a)=2a\,y_{i+1}(a)-y_i(a).$$ Reduction modulo $a-1$ proves the congruence in (eq:pell-bounds) by induction. For $i\ge1$ define $R_i(a)=y_{i+1}(a)/y_i(a)$. The recurrence gives $$R_1(a)=2a,\qquad R_{i+1}(a)=2a-\frac1{R_i(a)}.$$ Induction therefore yields $2a-1\le R_i(a)\le2a$. Multiplying these bounds proves the remaining assertions of (eq:pell-bounds). In particular, $$\begin{equation}
-\label{eq:pell-index-lower}
+ y_{i+2}(a)=2a\,y_{i+1}(a)-y_i(a).$$ Reduction modulo $a-1$ proves the congruence in (11) by induction. For $i\ge1$ define $R_i(a)=y_{i+1}(a)/y_i(a)$. The recurrence gives $$R_1(a)=2a,\qquad R_{i+1}(a)=2a-\frac1{R_i(a)}.$$ Induction therefore yields $2a-1\le R_i(a)\le2a$. Multiplying these bounds proves the remaining assertions of (11). In particular, $$\begin{equation}
+\tag{13}
  y_{n+1}(a)\ge(2a-1)^n\ge n+1\qquad(n\ge0).
 \end{equation}$$
 
 We also have $R_i(bu)\ge bR_i(u)$ for every $i\ge1$. There is equality for $i=1$, and the induction step follows from $$R_{i+1}(bu)-bR_{i+1}(u)
- =\frac b{R_i(u)}-\frac1{R_i(bu)}\ge0.$$ On the other hand, the bounds just proved give $$\frac{R_i(bu)}{R_i(u)}\le\frac{2bu}{2u-1}.$$ Multiplication for $i=1,\ldots,n$ proves (eq:pell-ratio). For $n=0$ both products are empty and $y_1(bu)=y_1(u)=1$, so the same assertion holds. ◻
+ =\frac b{R_i(u)}-\frac1{R_i(bu)}\ge0.$$ On the other hand, the bounds just proved give $$\frac{R_i(bu)}{R_i(u)}\le\frac{2bu}{2u-1}.$$ Multiplication for $i=1,\ldots,n$ proves (12). For $n=0$ both products are empty and $y_1(bu)=y_1(u)=1$, so the same assertion holds. ◻
 
 The next proposition uses only the growth estimate and the uniqueness of the entire witness for its defining system. In particular, no monotonicity hypothesis on the growth function is needed.
 
 **Proposition 5.2**. *Suppose that $g:\mathbb N\to\mathbb N$ has a complete single-fold graph and that there are fixed constants $\delta>0$ and $u_0\in\mathbb N$, with $u_0\ge4$, such that $$\begin{equation}
-\label{eq:power-growth-hypothesis}
+\tag{14}
  \delta(\log u)^2<\log g(u)<u\log u
  \qquad(u\ge u_0).
 \end{equation}$$ Then the relation $$\operatorname{Pow}(b,n,c)\quad\Longleftrightarrow\quad
@@ -255,59 +255,59 @@ The next proposition uses only the growth estimate and the uniqueness of the ent
 *Proof.* The ratio in Lemma 5.1 suggests taking $c$ as the integer quotient of $y_{n+1}(bu)$ by $y_{n+1}(u)$. To make its error less than one without introducing a free scale, we prescribe $u$ as a polynomial in $c,b,n$. Once the cutoff and congruences have fixed both Pell indices at $n+1$, the lower ratio bound gives $c\ge b^n$, allowing the factor $c+1$ to control the error. For the intended output $c=b^n$, a sufficiently large fixed power of $c+1$ also makes $g(u)$ exceed both intended Pell coordinates.
 
 Choose a fixed positive integer $$\begin{equation}
-\label{eq:power-ell}
+\tag{15}
  \ell>\frac3{\delta\log2}.
 \end{equation}$$ Use the following finite system, in which all displayed variables are natural numbers and $v=g(u)$ denotes one call to the given single-fold system: $$\begin{align}
  &b\ge2,\qquad
  u=(c+1)^\ell(n+1)(b+1)+u_0,\qquad v=g(u),
-       \label{eq:power-input}\\
+       \tag{16}\\
  &X^2-\bigl((bu)^2-1\bigr)F^2=1,\qquad
- Y^2-(u^2-1)H^2=1,                         \label{eq:power-pell}\\
- &0<F<v,\qquad 0<H<v,                     \label{eq:power-cutoff}\\
- &F=n+1+(bu-1)q,\qquad H=n+1+(u-1)q',      \label{eq:power-residue}\\
- &F=cH+r,\qquad r<H.                      \label{eq:power-division}
-\end{align}$$ The exponent $\ell$ is fixed, so the formula for $u$ is polynomial. As in Section 2, each inequality contributes its unique slack variable. The constants in (eq:power-growth-hypothesis) determine the choice of $\ell$. Only the fixed integers $\ell,u_0$ enter the system; $\delta$ and logarithms occur only in its proof.
+ Y^2-(u^2-1)H^2=1,                         \tag{17}\\
+ &0<F<v,\qquad 0<H<v,                     \tag{18}\\
+ &F=n+1+(bu-1)q,\qquad H=n+1+(u-1)q',      \tag{19}\\
+ &F=cH+r,\qquad r<H.                      \tag{20}
+\end{align}$$ The exponent $\ell$ is fixed, so the formula for $u$ is polynomial. As in Section 2, each inequality contributes its unique slack variable. The constants in (14) determine the choice of $\ell$. Only the fixed integers $\ell,u_0$ enter the system; $\delta$ and logarithms occur only in its proof.
 
 *Every solution has the prescribed output.* First observe the numerical bound $$\begin{equation}
-\label{eq:pell-index-cutoff}
+\tag{21}
  u^u<(2u-1)^{u-1}\qquad(u\in\mathbb N,\ u\ge4).
 \end{equation}$$ Indeed, let $f(u)=(2-1/u)^{u-1}/u$. Then $f(4)=343/256>1$, and $$\frac{f(u+1)}{f(u)}
  =\frac u{u+1}
    \frac{(2-1/(u+1))^u}{(2-1/u)^{u-1}}
- >\frac{2u-1}{u+1}>1\qquad(u\ge4).$$ This proves (eq:pell-index-cutoff).
+ >\frac{2u-1}{u+1}>1\qquad(u\ge4).$$ This proves (21).
 
-In a solution to (eq:power-input)–(eq:power-division), $u\ge u_0\ge4$. The positive coordinates $F,H$ make $X,Y$ positive as well. Lemma 5.1 therefore gives unique indices $i,j\ge1$ with $$F=y_i(bu),\qquad H=y_j(u).$$ By (eq:power-growth-hypothesis) and (eq:pell-index-cutoff), $$F,H<v<u^u<(2u-1)^{u-1}.$$ If either index were at least $u$, the lower bound in (eq:pell-bounds) would contradict this strict inequality. Hence $1\le i,j<u$.
+In a solution to (16)–(20), $u\ge u_0\ge4$. The positive coordinates $F,H$ make $X,Y$ positive as well. Lemma 5.1 therefore gives unique indices $i,j\ge1$ with $$F=y_i(bu),\qquad H=y_j(u).$$ By (14) and (21), $$F,H<v<u^u<(2u-1)^{u-1}.$$ If either index were at least $u$, the lower bound in (11) would contradict this strict inequality. Hence $1\le i,j<u$.
 
-The formula for $u$ also gives $1\le n+1<u-1$. The congruence for $H$ in (eq:power-residue) forces $j\equiv n+1\pmod{u-1}$. Among $1,\ldots,u-1$ exactly the integer $n+1$ has that residue. Similarly, $i\equiv n+1\pmod{bu-1}$, and both integers lie between $1$ and $u-1<bu-1$. Thus $$\begin{equation}
-\label{eq:pinned-pell-indices}
+The formula for $u$ also gives $1\le n+1<u-1$. The congruence for $H$ in (19) forces $j\equiv n+1\pmod{u-1}$. Among $1,\ldots,u-1$ exactly the integer $n+1$ has that residue. Similarly, $i\equiv n+1\pmod{bu-1}$, and both integers lie between $1$ and $u-1<bu-1$. Thus $$\begin{equation}
+\tag{22}
  i=j=n+1.
-\end{equation}$$ We have now determined the two Pell indices. It remains to identify the integer quotient imposed by (eq:power-division).
+\end{equation}$$ We have now determined the two Pell indices. It remains to identify the integer quotient imposed by (20).
 
-By (eq:pell-ratio), $$b^n\le F/H\le b^n(1+z)^n,
+By (12), $$b^n\le F/H\le b^n(1+z)^n,
  \qquad z=\frac1{2u-1}.$$ Since $0\le r<H$, the division equation gives $c=\lfloor F/H\rfloor\ge b^n$. We have $nz<1$, and the binomial theorem followed by a geometric series gives $$(1+z)^n-1
  \le\sum_{h=1}^{n}(nz)^h
  \le\frac{nz}{1-nz}.$$ This also holds when $n=0$, with an empty sum. It follows that $$\begin{equation}
-\label{eq:power-quotient-error}
+\tag{23}
  0\le \frac FH-b^n
  \le\frac{b^n n}{2u-1-n}
  \le\frac{cn}{2u-1-n}<1.
 \end{equation}$$ For the last inequality, the formula for $u$ and $\ell\ge1$ give $u\ge(c+1)(n+1)+4$, whence $$2u-1-n-cn\ge cn+2c+n+9>0.$$ The integer quotient is consequently $c=b^n$.
 
-*The prescribed output has a witness.* Fix $b\ge2$ and $n\ge0$, set $c=b^n$, and define $u$ by (eq:power-input). Take the unique output and complete witness for $v=g(u)$, and put $$\begin{split}
+*The prescribed output has a witness.* Fix $b\ge2$ and $n\ge0$, set $c=b^n$, and define $u$ by (16). Take the unique output and complete witness for $v=g(u)$, and put $$\begin{split}
  F=y_{n+1}(bu),&\qquad X=x_{n+1}(bu),\\
  H=y_{n+1}(u),&\qquad Y=x_{n+1}(u).
- \end{split}$$ These coordinates satisfy the Pell equations. The congruences in (eq:pell-bounds), together with (eq:pell-index-lower), give the nonnegative integer quotients $$q=\frac{F-n-1}{bu-1},\qquad
- q'=\frac{H-n-1}{u-1}.$$ The ratio estimate and the same calculation as (eq:power-quotient-error), now with $c=b^n$, give $0\le F/H-c<1$. Thus $r=F-cH$ is a natural number less than $H$.
+ \end{split}$$ These coordinates satisfy the Pell equations. The congruences in (11), together with (13), give the nonnegative integer quotients $$q=\frac{F-n-1}{bu-1},\qquad
+ q'=\frac{H-n-1}{u-1}.$$ The ratio estimate and the same calculation as (23), now with $c=b^n$, give $0\le F/H-c<1$. Thus $r=F-cH$ is a natural number less than $H$.
 
-We must still check that these particular Pell coordinates lie below $v$. From $c=b^n$ and the definition of $u$ we obtain $$\log u\ge\ell n\log b\ge\ell n\log2.$$ Also $b<u$ and $2<u$, so $\log(2bu)\le3\log u$. The upper bound in (eq:pell-bounds) now gives $$\begin{equation}
-\label{eq:power-existence-cutoff}
+We must still check that these particular Pell coordinates lie below $v$. From $c=b^n$ and the definition of $u$ we obtain $$\log u\ge\ell n\log b\ge\ell n\log2.$$ Also $b<u$ and $2<u$, so $\log(2bu)\le3\log u$. The upper bound in (11) now gives $$\begin{equation}
+\tag{24}
  \log F\le n\log(2bu)
  \le\frac3{\ell\log2}(\log u)^2
  <\delta(\log u)^2<\log v.
 \end{equation}$$ The same estimate applies to $H$, using $H\le(2u)^n\le(2bu)^n$. Hence $0<F,H<v$, as required. When $n=0$, these statements give explicitly $$c=1,\quad F=H=1,\quad X=bu,\quad Y=u,
- \quad q=q'=r=0;$$ the strict cutoff still follows from (eq:power-existence-cutoff).
+ \quad q=q'=r=0;$$ the strict cutoff still follows from (24).
 
-*The whole witness is unique.* For fixed $b,n$, the soundness argument first fixes $c$. The formula in (eq:power-input) then fixes $u$, after which the single-fold hypothesis fixes $v$ and every auxiliary variable in its call. Equation (eq:pinned-pell-indices) fixes $F,H$. Their Pell equations fix the natural coordinates $X,Y$, since a nonnegative square root is unique. The two residue equations fix $q,q'$, and the division equation fixes $r$. All inequality slacks are then fixed. Any variables introduced to name polynomial arguments are fixed by their defining equalities. The indices $i,j$ used in the proof introduce no variables in the system. Thus the complete tuple is unique. Finally, the constraint $b\ge2$ excludes all solutions at $b=0,1$. ◻
+*The whole witness is unique.* For fixed $b,n$, the soundness argument first fixes $c$. The formula in (16) then fixes $u$, after which the single-fold hypothesis fixes $v$ and every auxiliary variable in its call. Equation (22) fixes $F,H$. Their Pell equations fix the natural coordinates $X,Y$, since a nonnegative square root is unique. The two residue equations fix $q,q'$, and the division equation fixes $r$. All inequality slacks are then fixed. Any variables introduced to name polynomial arguments are fixed by their defining equalities. The indices $i,j$ used in the proof introduce no variables in the system. Thus the complete tuple is unique. Finally, the constraint $b\ge2$ excludes all solutions at $b=0,1$. ◻
 
 Applying Proposition 5.2 to the function supplied by Proposition 4.2 gives the power graph used in the rest of the proof.
 
@@ -319,19 +319,19 @@ For $x,y\in\mathbb N$, write $x\preccurlyeq y$ if every binary digit equal to on
 **Proposition 6.1**. *The relation $x\preccurlyeq y$ on $\mathbb N^2$ has a complete single-fold Diophantine representation.*
 
 *Proof.* Require $x\le y$ and use three calls to Proposition 5.2 to specify $$\begin{equation}
-\label{eq:subset-powers}
+\tag{25}
  B=2^{y+1},\qquad H=B^x,\qquad N=(B+1)^y.
 \end{equation}$$ All three bases are at least two. Introduce natural variables $s,d,r,t$ and impose $$\begin{equation}
-\label{eq:subset-digit}
+\tag{26}
  N=sBH+dH+r,\qquad d<B,\qquad r<H,\qquad d=2t+1.
 \end{equation}$$ For fixed $B,H,N$, the equation and the two bounds determine $s,d,r$ uniquely. Indeed, division of $N$ by $H$ first determines $r$ and the quotient $sB+d$; division of this quotient by $B$ then determines $s,d$.
 
-The binomial theorem gives $$N=(B+1)^y=\sum_{j=0}^{y}\binom yj B^j.$$ Every coefficient is at most $\sum_{j=0}^{y}\binom yj=2^y<B$, so this is the base-$B$ expansion of $N$ without carries. As $H=B^x$ and $0\le x\le y$, the digit $d$ extracted in (eq:subset-digit) is therefore $\binom yx$.
+The binomial theorem gives $$N=(B+1)^y=\sum_{j=0}^{y}\binom yj B^j.$$ Every coefficient is at most $\sum_{j=0}^{y}\binom yj=2^y<B$, so this is the base-$B$ expansion of $N$ without carries. As $H=B^x$ and $0\le x\le y$, the digit $d$ extracted in (26) is therefore $\binom yx$.
 
 To determine its parity, work in the polynomial ring over the field $\mathbb F_2$ with two elements. Repeated squaring gives $(1+Z)^{2^i}=1+Z^{2^i}$, and hence $$(1+Z)^y=\prod_{i:\,y_i=1}(1+Z^{2^i})
- \qquad\hbox{in }\mathbb F_2[Z].$$ Each monomial in the product is obtained by choosing some of the positions where $y_i=1$. Uniqueness of binary expansion ensures that distinct choices have distinct exponents. The coefficient of $Z^x$ is thus one precisely when $x\preccurlyeq y$. Equivalently, $\binom yx$ is odd precisely in that case. The final equation $d=2t+1$ in (eq:subset-digit) proves the required equivalence.
+ \qquad\hbox{in }\mathbb F_2[Z].$$ Each monomial in the product is obtained by choosing some of the positions where $y_i=1$. Uniqueness of binary expansion ensures that distinct choices have distinct exponents. The coefficient of $Z^x$ is thus one precisely when $x\preccurlyeq y$. Equivalently, $\binom yx$ is odd precisely in that case. The final equation $d=2t+1$ in (26) proves the required equivalence.
 
-For a true instance, the three outputs in (eq:subset-powers) and all their auxiliary variables are unique by Proposition 5.2. The two divisions uniquely determine $s,d,r$, and oddness uniquely determines the natural number $t=(d-1)/2$. Every inequality slack is likewise unique. Conversely, when the relation is false, either $x>y$ or the extracted digit is even, so the system has no solution. The case $x=y=0$ causes no exception: it gives $$B=2,\quad H=N=1,\quad s=r=t=0,\quad d=1.$$ Thus existence and uniqueness include every natural input pair. ◻
+For a true instance, the three outputs in (25) and all their auxiliary variables are unique by Proposition 5.2. The two divisions uniquely determine $s,d,r$, and oddness uniquely determines the natural number $t=(d-1)/2$. Every inequality slack is likewise unique. Conversely, when the relation is false, either $x>y$ or the extracted digit is even, so the system has no solution. The case $x=y=0$ causes no exception: it gives $$B=2,\quad H=N=1,\quad s=r=t=0,\quad d=1.$$ Thus existence and uniqueness include every natural input pair. ◻
 
 ## One witness for a halting computation
 
@@ -360,7 +360,7 @@ To pop a nonempty stack, repeatedly decrement its counter, keeping the number of
 Initialize the right stack by pushing the input word in reverse: for $i=n,n-1,\ldots,1$, push $\#$ and then push a $1$ for each successful decrement of input counter $i$. Pop once to obtain the initial current symbol; the left stack is empty. A zero test on the counter that is always zero implements an unconditional jump. Every subroutine uses finitely many states; duplicating these states supplies its finitely many required return destinations. This gives a deterministic counter machine with a sole halt state reached exactly on acceptance. ◻
 
 Fix such a machine for the remainder of the construction. Write $r$ for its number of counters and $s$ for its number of states. Its initial counter values are $d_1,\ldots,d_r$, where each $d_j$ is an input coordinate or zero. In the proof below it is harmless to allow any fixed list of such initial values. Put $$\begin{equation}
-\label{eq:machine-C}
+\tag{27}
  C=1+s+\sum_{j=1}^r d_j.
 \end{equation}$$ The symbol $C$ denotes this expression, not an additional choice. At time $t$ in any run, counter $j$ has value at most $d_j+t<C+t$, since an instruction increases a counter by at most one. A clock with value $C+t$ will therefore give a common bound for the counter values.
 
@@ -374,78 +374,78 @@ We first give the system using the single-fold relations $\operatorname{Pow}$ an
 
 Introduce natural variables $w,B,b,k,H,J,M$ and require $$\begin{align}
  &\operatorname{Pow}(2,w,B),\qquad B=4b,\qquad B>2C,\qquad k>0,
-       \qquad\operatorname{Pow}(B,k,H),\label{eq:machine-base}\\
- &BJ=H,\qquad (B-1)M=H-1.\label{eq:machine-geometric}
+       \qquad\operatorname{Pow}(B,k,H),\tag{28}\\
+ &BJ=H,\qquad (B-1)M=H-1.\tag{29}
 \end{align}$$ These equations force $$\begin{equation}
-\label{eq:machine-JM}
+\tag{30}
  B=2^w,\qquad J=B^{k-1},\qquad M=\sum_{t=0}^{k-1}B^t.
 \end{equation}$$ The intended run has $k$ configurations, at times $0,\ldots,k-1$. In its base-$B$ encodings, each time occupies one block of $w$ binary digits. The number $M$ has a single $1$ in the lowest position of each block. Multiplication by $B$ shifts each block from time $t$ to time $t+1$. The transition equations below use this shift to place a selected arc’s destination and its counter update in the next configuration.
 
 For every state $q$, introduce $I_q$ and impose $$\begin{equation}
-\label{eq:machine-state-partition}
+\tag{31}
  I_q\preccurlyeq M,\qquad \sum_q I_q=M.
 \end{equation}$$ The intended meaning is that the base-$B$ digit of $I_q$ at time $t$ is one exactly when the machine is in state $q$. For every test state $q$, introduce $Z_q,N_q,V_q$ and impose $$\begin{equation}
-\label{eq:machine-test-partition}
+\tag{32}
  Z_q\preccurlyeq I_q,\qquad N_q\preccurlyeq I_q,\qquad
  Z_q+N_q=I_q,\qquad Z_q+V_q=M.
 \end{equation}$$ Here $Z_q$ records zero branches, $N_q$ records decrement branches, and $V_q$ records the complement of the zero-branch times. Define the arc expression $E_a$ to be $I_q$ for an increment arc from $q$, and $Z_q$ or $N_q$ for the corresponding arc from a test state $q$. These are expressions in existing variables. For every state impose $$\begin{equation}
-\label{eq:machine-state-transition}
+\tag{33}
  I_q=\mathbf 1_{q=q_*}
        +B\sum_{\substack{a\in\mathcal A\\\operatorname{dest}(a)=q}}E_a.
 \end{equation}$$ The coefficient $\mathbf 1_{q=q_*}$ is the fixed integer zero or one.
 
 Counter digits will use only the lowest $w-1$ bits of each block, so their values lie between zero and $B/2-1=2b-1$. Reserving the top bit will let the decoding proof exclude signed carries in the counter updates, which include subtraction. For each counter $j=1,\ldots,r$, introduce $R_j,\rho_j,\eta_j$ and impose $$\begin{align}
  &R_j\preccurlyeq(2b-1)M,\qquad R_j=\rho_jJ+\eta_j,
-       \qquad\eta_j<J,\label{eq:machine-counter-bound}\\
+       \qquad\eta_j<J,\tag{34}\\
  &R_j=d_j+B\left(R_j-\rho_jJ+
        \sum_{a\in\mathcal A_j^+}E_a-
        \sum_{a\in\mathcal A_j^-}E_a\right).
-       \label{eq:machine-counter-transition}
+       \tag{35}
 \end{align}$$ For every test state $q$ operating on counter $j$, additionally require $$\begin{equation}
-\label{eq:machine-zero-test}
+\tag{36}
  R_j\preccurlyeq(B-1)V_q.
 \end{equation}$$ The intended base-$B$ digits of $R_j$ are the successive values of the counter. The quotient $\rho_j$ is its final value. Removing $\rho_jJ$ before multiplying by $B$ makes the recurrence stop at the final time. The mask $(B-1)V_q$ has a zero block at each time selected by $Z_q$ and has all $w$ binary digits equal to one in every other time block. Thus the containment condition forces the tested counter to vanish at the selected times.
 
 Finally introduce $R_0,\rho_0,\eta_0$ for a clock and impose $$\begin{align}
  &R_0\preccurlyeq(2b-1)M,\qquad R_0=\rho_0J+\eta_0,
-       \qquad\eta_0<J,\label{eq:machine-clock-bound}\\
- &R_0=C+B(R_0-\rho_0J+M-J),\label{eq:machine-clock-update}\\
- &b\leq\rho_0,\qquad 2\rho_0<B.\label{eq:machine-clock-scale}
+       \qquad\eta_0<J,\tag{37}\\
+ &R_0=C+B(R_0-\rho_0J+M-J),\tag{38}\\
+ &b\leq\rho_0,\qquad 2\rho_0<B.\tag{39}
 \end{align}$$ Its intended value at time $t$ is $C+t$. The last two inequalities put its final value in $[B/4,B/2)$; this leaves room for all counter digits and will select exactly one power-of-two base. We now prove that every solution has these intended meanings, and that every halting run supplies a solution.
 
-*Proof of Proposition 7.2.* *States and the final halt.* Take any solution. Since $B>2C$ and $C\geq 1+s$, we have $B>2s$; also $B=4b\geq 4$. By (eq:machine-JM), binary containment in $M$ means that every base-$B$ digit of $I_q$ is zero or one, with no nonzero digits outside times $0,\ldots,k-1$. The sum in (eq:machine-state-partition) has at most $s<B$ in each digit, so it has no carries. Thus exactly one state is present at each time. Similarly, (eq:machine-test-partition) partitions the times of each test state into its two branches. Consequently a nonhalt state has exactly one selected outgoing arc, and the halt state has none.
+*Proof of Proposition 7.2.* *States and the final halt.* Take any solution. Since $B>2C$ and $C\geq 1+s$, we have $B>2s$; also $B=4b\geq 4$. By (30), binary containment in $M$ means that every base-$B$ digit of $I_q$ is zero or one, with no nonzero digits outside times $0,\ldots,k-1$. The sum in (31) has at most $s<B$ in each digit, so it has no carries. Thus exactly one state is present at each time. Similarly, (32) partitions the times of each test state into its two branches. Consequently a nonhalt state has exactly one selected outgoing arc, and the halt state has none.
 
-The digit sums on the right of (eq:machine-state-transition) are at most $|\mathcal A|<B$. Hence those equations also have no carries. They give state $q_*$ at time zero, and at every later time they give the destination of the selected arc at the preceding time. The halt mask has an exact form. Each nonhalt state occurrence selects one arc, so $\sum_{a\in\mathcal A}E_a=M-I_h$. Summing the state equations gives $$M=1+B(M-I_h),\qquad
+The digit sums on the right of (33) are at most $|\mathcal A|<B$. Hence those equations also have no carries. They give state $q_*$ at time zero, and at every later time they give the destination of the selected arc at the preceding time. The halt mask has an exact form. Each nonhalt state occurrence selects one arc, so $\sum_{a\in\mathcal A}E_a=M-I_h$. Summing the state equations gives $$M=1+B(M-I_h),\qquad
  BI_h=1+(B-1)M=H=BJ.$$ Thus $I_h=J$: the halt state occurs precisely at time $k-1$. There is exactly one selected arc at each time $t<k-1$, and none at the final time. This also excludes earlier halts and padded records.
 
 *Counter values and zero tests.* Since $B=2^w=4b$, the integer $(2b-1)M=(B/2-1)M$ allows exactly the lowest $w-1$ bits of each block. Thus we can write uniquely $$\begin{equation}
-\label{eq:machine-counter-digits}
+\tag{40}
  R_j=\sum_{t=0}^{k-1}r_{j,t}B^t,
  \qquad 0\leq r_{j,t}\leq B/2-1.
 \end{equation}$$ Division by $J=B^{k-1}$ gives $\rho_j=r_{j,k-1}$ and determines $\eta_j$ uniquely. Let $a_{j,t}$ and $f_{j,t}$ indicate whether the selected arc at time $t$ increments or decrements counter $j$. They belong to $\{0,1\}$, never both equal one, and are both zero at the final time.
 
-Expand (eq:machine-counter-transition) using these digits. The coefficient of $B^0$ in the resulting signed sum is $r_{j,0}-d_j$. For $1\leq t<k$ it is $$\begin{equation}
-\label{eq:machine-signed-coefficient}
+Expand (35) using these digits. The coefficient of $B^0$ in the resulting signed sum is $r_{j,0}-d_j$. For $1\leq t<k$ it is $$\begin{equation}
+\tag{41}
  r_{j,t}-r_{j,t-1}-a_{j,t-1}+f_{j,t-1}.
-\end{equation}$$ There are no higher coefficients: the final digit of $R_j$ was removed, and no final arc was selected. The constant coefficient has absolute value less than $B$, because $d_j<C<B/2$; every coefficient in (eq:machine-signed-coefficient) has absolute value at most $B/2<B$. An integer sum $\sum_{t=0}^{k-1}c_tB^t=0$ with $|c_t|<B$ has every $c_t=0$: reduce modulo $B$, use that the only multiple of $B$ in $(-B,B)$ is zero, divide by $B$, and repeat. It follows that $$\begin{equation}
-\label{eq:machine-actual-update}
+\end{equation}$$ There are no higher coefficients: the final digit of $R_j$ was removed, and no final arc was selected. The constant coefficient has absolute value less than $B$, because $d_j<C<B/2$; every coefficient in (41) has absolute value at most $B/2<B$. An integer sum $\sum_{t=0}^{k-1}c_tB^t=0$ with $|c_t|<B$ has every $c_t=0$: reduce modulo $B$, use that the only multiple of $B$ in $(-B,B)$ is zero, divide by $B$, and repeat. It follows that $$\begin{equation}
+\tag{42}
  r_{j,0}=d_j,\qquad
  r_{j,t+1}=r_{j,t}+a_{j,t}-f_{j,t}\quad(0\leq t<k-1).
 \end{equation}$$ This argument rules out borrowing as well as carrying.
 
-Since $Z_q$ selects some of the ones of $M$, the equation $V_q=M-Z_q$ gives base-$B$ digit zero at its zero-branch times and one at all other times. Thus $(B-1)V_q$ allows every bit in a block except at those zero-branch times, where it allows none. Condition (eq:machine-zero-test) forces the tested counter to be zero whenever the zero branch is selected. On a decrement branch, (eq:machine-actual-update) and nonnegativity of the next digit force the tested counter to be positive. Hence every test and every update is a valid machine instruction.
+Since $Z_q$ selects some of the ones of $M$, the equation $V_q=M-Z_q$ gives base-$B$ digit zero at its zero-branch times and one at all other times. Thus $(B-1)V_q$ allows every bit in a block except at those zero-branch times, where it allows none. Condition (36) forces the tested counter to be zero whenever the zero branch is selected. On a decrement branch, (42) and nonnegativity of the next digit force the tested counter to be positive. Hence every test and every update is a valid machine instruction.
 
-*The clock and the block size.* Apply the same coefficient argument to the clock. In (eq:machine-clock-update), the expression $M-J$ has digit one exactly at times $t<k-1$. Its digit recurrence is therefore $r_{0,0}=C$ and $r_{0,t+1}=r_{0,t}+1$. In particular, $$\begin{equation}
-\label{eq:machine-clock-value}
+*The clock and the block size.* Apply the same coefficient argument to the clock. In (38), the expression $M-J$ has digit one exactly at times $t<k-1$. Its digit recurrence is therefore $r_{0,0}=C$ and $r_{0,t+1}=r_{0,t}+1$. In particular, $$\begin{equation}
+\tag{43}
  \rho_0=C+k-1.
-\end{equation}$$ The state and counter arguments show that the encoded configurations form the actual deterministic run from the specified initialization, and that it first reaches $h$ at time $k-1$. If the machine does not halt, no solution exists. If it halts after $T$ instructions, then $k=T+1$ is forced. Conditions (eq:machine-clock-scale) become $$\begin{equation}
-\label{eq:machine-unique-scale}
+\end{equation}$$ The state and counter arguments show that the encoded configurations form the actual deterministic run from the specified initialization, and that it first reaches $h$ at time $k-1$. If the machine does not halt, no solution exists. If it halts after $T$ instructions, then $k=T+1$ is forced. Conditions (39) become $$\begin{equation}
+\tag{44}
  2(C+T)<B\leq4(C+T).
-\end{equation}$$ For every positive integer $L$, the interval $(2L,4L]$ contains exactly one power of two: take the smallest power strictly greater than $2L$, whose predecessor is at most $2L$. Its successor exceeds $4L$. Thus (eq:machine-unique-scale) determines $B$ uniquely, including when an endpoint is a power of two.
+\end{equation}$$ For every positive integer $L$, the interval $(2L,4L]$ contains exactly one power of two: take the smallest power strictly greater than $2L$, whose predecessor is at most $2L$. Its successor exceeds $4L$. Thus (44) determines $B$ uniquely, including when an endpoint is a power of two.
 
-*Existence from a halting run.* Suppose the initialized machine halts after $T$ instructions. Set $k=T+1$ and choose the unique power of two $B$ in (eq:machine-unique-scale). Since $C\geq2$, we have $B>4$, so $B$ is divisible by four. Set $b=B/4$, choose the unique exponent $w$ with $B=2^w$, set $H=B^k$, and use (eq:machine-JM) to define $J,M$. At time $t\leq T$ each counter has value at most $d_j+t$, because one instruction increases a counter by at most one. Hence its value is at most $\sum_jd_j+T<C+T<B/2$. The clock values $C+t$ also are less than $B/2$. Form $R_j$ and $R_0$ from these digits, and form the state and branch masks from the actual run.
+*Existence from a halting run.* Suppose the initialized machine halts after $T$ instructions. Set $k=T+1$ and choose the unique power of two $B$ in (44). Since $C\geq2$, we have $B>4$, so $B$ is divisible by four. Set $b=B/4$, choose the unique exponent $w$ with $B=2^w$, set $H=B^k$, and use (30) to define $J,M$. At time $t\leq T$ each counter has value at most $d_j+t$, because one instruction increases a counter by at most one. Hence its value is at most $\sum_jd_j+T<C+T<B/2$. The clock values $C+t$ also are less than $B/2$. Form $R_j$ and $R_0$ from these digits, and form the state and branch masks from the actual run.
 
-All state equations follow from the transitions. The zero-test constraints follow from the zero branches. Summing the actual counter updates gives (eq:machine-counter-transition), with the final digit removed before shifting; summing the clock updates gives (eq:machine-clock-update). The remaining inequalities follow from (eq:machine-unique-scale). Every power and binary-containment call is true on these arguments and therefore has its required unique auxiliary tuple. This also handles $T=0$: then $q_*=h$, $k=1$, $J=M=1$, all arc masks vanish, and every update sum is empty.
+All state equations follow from the transitions. The zero-test constraints follow from the zero branches. Summing the actual counter updates gives (35), with the final digit removed before shifting; summing the clock updates gives (38). The remaining inequalities follow from (44). Every power and binary-containment call is true on these arguments and therefore has its required unique auxiliary tuple. This also handles $T=0$: then $q_*=h$, $k=1$, $J=M=1$, all arc masks vanish, and every update sum is empty.
 
 *Uniqueness of the complete tuple.* In any solution, the deterministic run fixes $T$, every state, every selected branch, and every counter value. It therefore fixes $k$; the clock inequalities then fix $B$, and hence $w,b,H,J,M$. The run fixes all $I_q,Z_q,N_q,R_j,R_0$, while $V_q=M-Z_q$ fixes every $V_q$. Division by the positive $J$ fixes every $\rho_j,\eta_j$, including the clock pair. These are all the displayed variables. Each introduced argument variable is equal to an already determined polynomial expression; every inequality slack is determined by its endpoints. Finally, Propositions 5.2 and 6.1 determine all auxiliary variables in every expanded call. Their internal case selectors and inactive variables are included in that guarantee. Thus uniqueness holds for the complete tuple, not only for the numbers recording the run. ◻
 
@@ -472,35 +472,35 @@ The bounds in Corollary 1.2 are existential: no numerical values for them or fo
  \phi:E_{a,b}&\longrightarrow E',&
  \phi(x,y)&=\left(\frac{y^2}{x^2},
                   y\left(1-\frac b{x^2}\right)\right),
- \label{eq:phi-descent}\\
+ \tag{45}\\
  \psi:E'&\longrightarrow E_{a,b},&
  \psi(X,Y)&=\left(\frac{Y^2}{4X^2},
                   \frac Y8\left(1-\frac{b'}{X^2}\right)\right).
- \label{eq:psi-descent}
+ \tag{46}
 \end{align}$$ Here are the algebraic and geometric checks needed for this assertion. For the first map, put $X=x+a+b/x$. Substitution gives $$X\bigl((X-a)^2-4b\bigr)
-     =y^2\left(1-\frac b{x^2}\right)^2,$$ which is the target equation. Applying the same formula to $E'$ gives $E_{4a,16b}$. The scaling $(x,y)\mapsto(4x,8y)$ is an isomorphism from $E_{a,b}$ to $E_{4a,16b}$; composing with its inverse gives (eq:psi-descent).
+     =y^2\left(1-\frac b{x^2}\right)^2,$$ which is the target equation. Applying the same formula to $E'$ gives $E_{4a,16b}$. The scaling $(x,y)\mapsto(4x,8y)$ is an isomorphism from $E_{a,b}$ to $E_{4a,16b}$; composing with its inverse gives (46).
 
-These rational formulas extend over the indicated exceptional points. At $(0,0)$, the equation $y^2=x(b+ax+x^2)$ shows that $y$ has order one and $x$ has order two. The target coordinates in (eq:phi-descent) therefore have poles of orders two and three. Their ratios $X/Y$ and $1/Y$, which are coordinates in the target chart at infinity, are regular and vanish there. At $O$, the functions $x,y$ have poles of orders two and three, and the same argument applies. Away from these points the formulas are regular. The argument also applies to the map from $E'$, and scaling preserves regularity. Thus the two maps are nonconstant morphisms preserving the identity; they are group homomorphisms by the standard isogeny theorem (Silverman 2009, III, Theorem 4.8).
+These rational formulas extend over the indicated exceptional points. At $(0,0)$, the equation $y^2=x(b+ax+x^2)$ shows that $y$ has order one and $x$ has order two. The target coordinates in (45) therefore have poles of orders two and three. Their ratios $X/Y$ and $1/Y$, which are coordinates in the target chart at infinity, are regular and vanish there. At $O$, the functions $x,y$ have poles of orders two and three, and the same argument applies. Away from these points the formulas are regular. The argument also applies to the map from $E'$, and scaling preserves regularity. Thus the two maps are nonconstant morphisms preserving the identity; they are group homomorphisms by the standard isogeny theorem (Silverman 2009, III, Theorem 4.8).
 
 Write $[c]$ for the class of $c\in\mathbb Q^*$ in $\mathbb Q^*/\mathbb Q^{*2}$. Define $$\alpha:E_{a,b}(\mathbb Q)\longrightarrow\mathbb Q^*/\mathbb Q^{*2},\qquad
  \alpha(O)=[1],\quad \alpha((0,0))=[b],\quad
  \alpha((x,y))=[x]\quad(x\ne0).$$ This is a homomorphism. Indeed, a nonvertical line $y=\lambda x+\nu$ meets the cubic, with multiplicity, at roots of $$x^3+(a-\lambda^2)x^2+(b-2\lambda\nu)x-\nu^2.$$ If $\nu\ne0$, the product of the three roots is $\nu^2$. If $\nu=0$, the root at $(0,0)$ is simple, since $b\ne0$, and the other two roots have product $b$. In either case the product of the three $\alpha$-values is trivial. The third intersection is the negative of the sum of the first two, and negation leaves $\alpha$ unchanged. Vertical pairs have product class one; pairs involving $O$ are immediate. This also treats tangencies, with intersection multiplicity understood.
 
 We next prove the exact kernel identity $$\begin{equation}
-\label{eq:descent-kernel}
+\tag{47}
  \ker\alpha=\psi E'(\mathbb Q).
-\end{equation}$$ An affine image other than $(0,0)$ has square x-coordinate by (eq:psi-descent). An image equal to $(0,0)$ must have $X\ne0$, $Y=0$, and hence $X=a\pm2\sqrt b$. Such a rational preimage exists exactly when $b$ is a rational square; its x-coordinate is nonzero since $b'\ne0$. Thus every image is in the kernel, including the exceptional points.
+\end{equation}$$ An affine image other than $(0,0)$ has square x-coordinate by (46). An image equal to $(0,0)$ must have $X\ne0$, $Y=0$, and hence $X=a\pm2\sqrt b$. Such a rational preimage exists exactly when $b$ is a rational square; its x-coordinate is nonzero since $b'\ne0$. Thus every image is in the kernel, including the exceptional points.
 
-Conversely, suppose $x=s^2\ne0$ for a point $(x,y)$ in the kernel. Set $$X=2x+a+2y/s,\qquad Y=2sX.$$ The product of $2x+a+2y/s$ and $2x+a-2y/s$ is $b'$, so $X\ne0$. The identity $X^2-(2a+4x)X+b'=0$ implies $Y^2=X^3-2aX^2+b'X$. Formula (eq:psi-descent) then gives first coordinate $x$ and second coordinate $s(X-b'/X)/4=y$. When $(0,0)$ is in the kernel, its preimages were just exhibited; $O$ is always an image. This proves (eq:descent-kernel).
+Conversely, suppose $x=s^2\ne0$ for a point $(x,y)$ in the kernel. Set $$X=2x+a+2y/s,\qquad Y=2sX.$$ The product of $2x+a+2y/s$ and $2x+a-2y/s$ is $b'$, so $X\ne0$. The identity $X^2-(2a+4x)X+b'=0$ implies $Y^2=X^3-2aX^2+b'X$. Formula (46) then gives first coordinate $x$ and second coordinate $s(X-b'/X)/4=y$. When $(0,0)$ is in the kernel, its preimages were just exhibited; $O$ is always an image. This proves (47).
 
 Let $\alpha'$ be the analogous squareclass homomorphism on $E'$. Applying the kernel calculation to $E'$, and using the scaling above, gives $\ker\alpha'=\phi E_{a,b}(\mathbb Q)$. For $xy\ne0$, the x-coordinate of $\psi\phi(x,y)$ is $$\frac{(x^2-b)^2}{4y^2}=x([2](x,y)),$$ as follows by expanding the usual tangent formula $((3x^2+2ax+b)/(2y))^2-a-2x$. The points therefore agree up to sign. At $O$ and the points with $y=0$, the composition and doubling both give $O$. Since the image of a homomorphism is closed under negation, this pointwise sign ambiguity still gives $\psi\phi E_{a,b}(\mathbb Q)=2E_{a,b}(\mathbb Q)$. The map induced by $\psi$ from $E'(\mathbb Q)/\phi E_{a,b}(\mathbb Q)$ onto $\psi E'(\mathbb Q)/2E_{a,b}(\mathbb Q)$ consequently yields $$\begin{equation}
-\label{eq:descent-index}
+\tag{48}
  [E_{a,b}(\mathbb Q):2E_{a,b}(\mathbb Q)]
  \le |\operatorname{im}\alpha|\,
       |\operatorname{im}\alpha'|.
 \end{equation}$$
 
-The descent has reduced the desired index bound to two squareclass computations. We now bound those images for our concrete curve; finite generation will then turn the index bound into a rank bound. We specialize to $a=0,b=-25$. For integral $a,b$, a point with $xy\ne0$ can have an odd valuation in its x-coordinate only at a prime dividing $b$. Write $v_p(x)$ for the exponent of the prime $p$ in the rational number $x$. To see the assertion, if $v_p(x)<0$, then $x^2$ is the unique term of smallest valuation in $x^2+ax+b$, so $2v_p(y)=3v_p(x)$. If $v_p(x)>0$ and $p\nmid b$, then $x^2+ax+b$ is a unit, so $2v_p(y)=v_p(x)$. In either situation $v_p(x)$ is even. Including the exceptional points, this gives $$\operatorname{im}\alpha\subseteq\{[1],[-1],[5],[-5]\}.$$ The second curve is $E':y^2=x^3+100x$. Every nonzero x-coordinate on it is positive, and the same valuation argument gives $$\operatorname{im}\alpha'\subseteq\{[1],[2],[5],[10]\}.$$ Its image does not contain $[2]$. Otherwise write $x=2m^2/e^2$, with nonzero coprime integers $m,e$. Substitution gives $$\left(\frac{ye^3}{2m}\right)^2=2m^4+50e^4=N^2$$ for an integer $N$, because a rational number with integral square is integral. Reduction modulo five first forces $5\mid m,N$. Writing $m=5m_1$, $N=5N_1$ then gives $$N_1^2=50m_1^4+2e^4,$$ which is again impossible modulo five, since $5\nmid e$. A subgroup of the four displayed squareclasses that omits $[2]$ has size at most two. Thus (eq:descent-index) gives $[E(\mathbb Q):2E(\mathbb Q)]\le8$.
+The descent has reduced the desired index bound to two squareclass computations. We now bound those images for our concrete curve; finite generation will then turn the index bound into a rank bound. We specialize to $a=0,b=-25$. For integral $a,b$, a point with $xy\ne0$ can have an odd valuation in its x-coordinate only at a prime dividing $b$. Write $v_p(x)$ for the exponent of the prime $p$ in the rational number $x$. To see the assertion, if $v_p(x)<0$, then $x^2$ is the unique term of smallest valuation in $x^2+ax+b$, so $2v_p(y)=3v_p(x)$. If $v_p(x)>0$ and $p\nmid b$, then $x^2+ax+b$ is a unit, so $2v_p(y)=v_p(x)$. In either situation $v_p(x)$ is even. Including the exceptional points, this gives $$\operatorname{im}\alpha\subseteq\{[1],[-1],[5],[-5]\}.$$ The second curve is $E':y^2=x^3+100x$. Every nonzero x-coordinate on it is positive, and the same valuation argument gives $$\operatorname{im}\alpha'\subseteq\{[1],[2],[5],[10]\}.$$ Its image does not contain $[2]$. Otherwise write $x=2m^2/e^2$, with nonzero coprime integers $m,e$. Substitution gives $$\left(\frac{ye^3}{2m}\right)^2=2m^4+50e^4=N^2$$ for an integer $N$, because a rational number with integral square is integral. Reduction modulo five first forces $5\mid m,N$. Writing $m=5m_1$, $N=5N_1$ then gives $$N_1^2=50m_1^4+2e^4,$$ which is again impossible modulo five, since $5\nmid e$. A subgroup of the four displayed squareclasses that omits $[2]$ has size at most two. Thus (48) gives $[E(\mathbb Q):2E(\mathbb Q)]\le8$.
 
 By the Mordell–Weil theorem, $E(\mathbb Q)$ is finitely generated (Silverman 2009, VIII, Theorem 4.1). If its rank is $r$ and its finite torsion subgroup is $\mathcal T$, then $$[E(\mathbb Q):2E(\mathbb Q)]
    =2^r|\mathcal T/2\mathcal T|
@@ -518,7 +518,7 @@ A polynomial equality introduces no auxiliary variable. A weak comparison $F\ge 
 
 ##### Rational and point arithmetic.
 
-The six coordinates of a rational code are $(p,n,d,t,s,q)$ from (eq:rational-code): the two sign parts, positive denominator, inverse residue, its interval slack, and the inverse quotient. A point has its identity flag and both complete rational codes. For an addition, the caller counts the output point once. The internal addition tuple consists of seven selectors, four local six-coordinate slope codes (Cases 3, 4, 6, and 7), and the four strict comparison slacks in those cases. Other guards are equalities and require no further witnesses. Clearing denominators introduces no free multiplier. A maximum uses two selectors and one local comparison slack in each case; the first case receives a tie. All inactive local coordinates are zero.
+The six coordinates of a rational code are $(p,n,d,t,s,q)$ from (2): the two sign parts, positive denominator, inverse residue, its interval slack, and the inverse quotient. A point has its identity flag and both complete rational codes. For an addition, the caller counts the output point once. The internal addition tuple consists of seven selectors, four local six-coordinate slope codes (Cases 3, 4, 6, and 7), and the four strict comparison slacks in those cases. Other guards are equalities and require no further witnesses. Clearing denominators introduces no free multiplier. A maximum uses two selectors and one local comparison slack in each case; the first case receives a tie. All inactive local coordinates are zero.
 
 Fix one addition chain for $[m_*]Q$ once and for all; for example, use $Q,2Q,\ldots,m_*Q$. Each addition contributes its output point and the internal addition tuple just described. A height call $W(Q)$ has one displayed height output, counted by its caller. Its internal tuple contains the scalar chain and the maximum tuple applied to the final x-coordinate’s absolute numerator and denominator. The chain length is a fixed constant.
 

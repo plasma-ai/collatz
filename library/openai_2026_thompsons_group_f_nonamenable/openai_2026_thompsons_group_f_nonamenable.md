@@ -11,7 +11,7 @@ We prove that Thompson’s group $F$ is nonamenable. This confirms Geoghegan’s
 Thompson’s group $F$ consists of the increasing piecewise linear homeomorphisms of $[0,1]$ with finitely many pieces, dyadic rational breakpoints, and slopes in $2^{\mathbb Z}$. We use the multiplication convention $hg=h\circ g$ and regard $F$ as a discrete group.
 
 A discrete group $G$ is *amenable* if its bounded real-valued functions admit a positive normalized left-invariant mean: a linear functional $M:\ell^\infty(G;\mathbb R)\to\mathbb R$ satisfying $M(1)=1$, $M(\varphi)\ge0$ whenever $\varphi\ge0$, and $M(g\mapsto\varphi(hg))=M(\varphi)$ for every $h\in G$. This invariant-mean viewpoint belongs to the classical theory developed by von Neumann and Day (Neumann 1929; Day 1957). We use the following forward implication of the Følner criterion (Følner 1955): if $G$ is amenable, then for every finite $S\subset G$ and every $\varepsilon>0$, there is a nonempty finite $A\subset G$ such that $$\begin{equation}
-\label{eq:folner}
+\tag{1.1}
   \frac{|hA\mathbin{\triangle}A|}{|A|}<\varepsilon
   \qquad(h\in S).
 \end{equation}$$ The modern left-translation formulation in (Moore 2013a, Theorem 1.2) bounds the sum of these ratios and hence implies each strict individual bound by taking a smaller tolerance. Thus amenability requires finite sets whose relative boundaries are simultaneously small under any fixed finite family of translations.
@@ -42,7 +42,7 @@ Fix this map $f$, a positive Lipschitz constant $L$, and a large integer $D$. A 
 
 The group $F$ can carry any ordered pair of separated basic intervals with endpoints in $(0,1)$ affinely onto any other such pair. Choose a finite set $S$ of these transports comparing every separated pair among the parents and descendants with one reference pair. The set $S$ is fixed before the arbitrary nonempty finite set $A\subset F$; only the common partition level, chosen fine enough for $A\cup SA$, may depend on $A$. Write $\eta$ for the largest relative $S$-boundary of $A$. Exact covariance of normalized restrictions and finite-average cancellation make all averaged scalar correlations of separated interval colors differ from one common value by at most $\eta$.
 
-Expand the average over $A$ of $\lVert z_i-m\rVert^2$. The common correlation cancels; diagonal and nested pairs occupy only a fraction $1/D$ of each relevant sum, as Figure 1 illustrates. Unit-ball bounds control those exceptions, giving a universal constant times $D^{-1}+\eta$. Since $m$ is also the mean of the $f(z_i)$, convexity and Lipschitz continuity bound the average squared displacement $\lVert m-f(m)\rVert^2$ by a constant times $L^2(D^{-1}+\eta)$. For large $D$ and small $\eta$, this contradicts the uniform lower bound $\delta^2$. Section 2 makes the argument precise and proves a uniform positive boundary bound in Proposition 2.3, contradicting (eq:folner).
+Expand the average over $A$ of $\lVert z_i-m\rVert^2$. The common correlation cancels; diagonal and nested pairs occupy only a fraction $1/D$ of each relevant sum, as Figure 1 illustrates. Unit-ball bounds control those exceptions, giving a universal constant times $D^{-1}+\eta$. Since $m$ is also the mean of the $f(z_i)$, convexity and Lipschitz continuity bound the average squared displacement $\lVert m-f(m)\rVert^2$ by a constant times $L^2(D^{-1}+\eta)$. For large $D$ and small $\eta$, this contradicts the uniform lower bound $\delta^2$. Section 2 makes the argument precise and proves a uniform positive boundary bound in Proposition 2.3, contradicting (1.1).
 
 Section 3 records consequences for uniformly bounded representations and percolation, using separate companion theorems.
 
@@ -58,7 +58,7 @@ A *basic dyadic interval* is an interval $$[k2^{-r},(k+1)2^{-r}]\subseteq[0,1],
   \qquad r\in\mathbb N\cup\{0\},\quad 0\leq k<2^r.$$ A *basic partition* is a finite partition of $[0,1]$ into such intervals; cells may share endpoints. Its mesh is the greatest length of a cell. A partition $T$ *respects* an interval $I$ if $I$ is a union of cells of $T$.
 
 For a basic interval $I$, let $s_I:[0,1]\to I$ be the increasing affine map, and write $I\cdot J=s_I(J)$. If $T$ respects $I$, define its normalized restriction by $$T_I=\{s_I^{-1}(K):K\in T,\ K\subseteq I\}.$$ Both $I\cdot J$ and the cells of $T_I$ are basic dyadic intervals. Indeed, if $I$ has length $2^{-r}$, a basic cell contained in $I$ has length $2^{-s}$ with $s\geq r$; applying $s_I^{-1}$ gives a cell of length $2^{-(s-r)}$ whose left endpoint is a multiple of that length. The affine charts satisfy $s_{I\cdot J}=s_I\circ s_J$. Consequently, whenever $T$ respects both $I$ and $I\cdot J$, the partition $T_I$ respects $J$ and $$\begin{equation}
-\label{dyad:restriction}
+\tag{2.1}
   (T_I)_J=T_{I\cdot J}.
 \end{equation}$$
 
@@ -77,24 +77,24 @@ Write $I<J$ when $\max I<\min J$; in particular this notation requires a positiv
 *Proof.* The two selected intervals leave three complementary gaps, all of positive length and with dyadic endpoints. Partition each gap into basic cells, for example by a sufficiently fine uniform dyadic grid. Do this for both pairs. Within each corresponding pair of gaps, equalize the numbers of cells by successively bisecting cells on the side with fewer cells. Each bisection increases the number by one. The source and target partitions now have the same number of cells, with the two selected intervals in matching positions. Map corresponding cells increasingly and affinely. All breakpoints are dyadic and all slopes are ratios of basic lengths, hence powers of two. This defines the required element of $F$. ◻
 
 The relevant covariance is exact. If $h$ carries $I$ affinely onto $I'$, then $h\circ s_I=s_{I'}$. Thus, if $gT^{(n)}$ and $(hg)T^{(n)}$ are basic and respect $I$ and $I'$, respectively, $$\begin{equation}
-\label{dyad:covariance}
+\tag{2.2}
   \bigl((hg)T^{(n)}\bigr)_{I'}=(gT^{(n)})_I.
 \end{equation}$$ Here, as throughout, $hg=h\circ g$. To verify the equality, match each source cell $C$ with its image $h(C)$ and apply $s_{I'}^{-1}\circ h=s_I^{-1}$ on $I$.
 
 ### The recursive coloring
 
 Fix a real Hilbert space $H$, its closed unit ball $B$, and a Lipschitz map $f:B\to B$ as in Lemma 1.2. Fix $L>0$ and $\delta>0$ such that $$\begin{equation}
-\label{color:map}
+\tag{2.3}
   \lVert f(x)-f(y)\rVert\leq L\lVert x-y\rVert,\qquad
   \lVert f(x)-x\rVert\geq\delta
   \quad(x,y\in B).
 \end{equation}$$ Choose an integer $D\geq2$ so that $$\begin{equation}
-\label{color:parameters}
+\tag{2.4}
   D>\frac{4L^2}{\delta^2}.
 \end{equation}$$ Choose internal basic intervals $I_1<\cdots<I_D$. Such a family exists for every finite $D$: take $2^r>2D$ and use $I_j=[(2j-1)2^{-r},2j2^{-r}]$.
 
 Define a color $p(T)\in B$ for every basic partition $T$ by induction on its number of cells: $$\begin{equation}
-\label{color:recursion}
+\tag{2.5}
   p(T)=
   \begin{cases}
   \displaystyle f\left(\frac1D\sum_{j=1}^D p(T_{I_j})\right),
@@ -108,7 +108,7 @@ For the displayed choice $|I_j|=2^{-r}$, the one-cell partition $T^{(0)}$ has co
 
 We use the finite family of parent intervals and their descendants $$\mathcal I=\{I_i:1\leq i\leq D\}
        \cup\{I_i\cdot I_j:1\leq i,j\leq D\}.$$ All these intervals are internal. Call $(n,g)$ *admissible* if $gT^{(n)}$ is a basic partition respecting every member of $\mathcal I$. For every $n$, every $g\in F$, and every $I\in\mathcal I$, define $$\begin{equation}
-\label{color:global}
+\tag{2.6}
   X_I^{(n)}(g)=
   \begin{cases}
     p\bigl((gT^{(n)})_I\bigr),&\text{if $(n,g)$ is admissible},\\
@@ -122,20 +122,20 @@ We use the finite family of parent intervals and their descendants $$\mathcal I=
 For every ordered pair $I<J$ in $\mathcal I$, choose, using Lemma 2.2, an element $h_{I,J}\in F$ carrying $I,J$ affinely onto $I_1,I_2$, respectively. Let $S$ be the finite set of these elements. All choices so far, in particular $S$, are independent of the finite set to be tested.
 
 For any nonempty finite $A\subset F$, any $h\in F$, and any $\varphi:F\to[-1,1]$, cancellation over $hA\cap A$ gives $$\begin{equation}
-\label{eq:finite-translation}
+\tag{2.7}
  \left|\frac1{|A|}\sum_{g\in A}\varphi(hg)
        -\frac1{|A|}\sum_{g\in A}\varphi(g)\right|
  \le\frac{|hA\mathbin{\triangle}A|}{|A|}.
 \end{equation}$$ This is the finite-average comparison we will apply to the scalar correlations.
 
 **Proposition 2.3**. *For every nonempty finite set $A\subset F$, $$\begin{equation}
-\label{avg:boundary-bound}
+\tag{2.8}
   \max_{h\in S}\frac{|hA\mathbin{\triangle}A|}{|A|}
   \geq \frac{\delta^2/L^2-4/D}{4(1-1/D)}>0.
 \end{equation}$$*
 
 *Proof.* Fix such a set $A$ and put $$\begin{equation}
-\label{avg:defect}
+\tag{2.9}
   \eta=\max_{h\in S}\frac{|hA\mathbin{\triangle}A|}{|A|}.
 \end{equation}$$ Choose a single $n$ for which $(n,g)$ is admissible for all $$g\in A\cup SA,
   \qquad SA=\bigcup_{h\in S}hA.$$ This choice is possible because that union is finite; the level $n$ may depend on $A$. We now fix this $n$, omit its superscript, and write $$\mathbb E_A\psi=\frac1{|A|}\sum_{g\in A}\psi(g),
@@ -144,10 +144,9 @@ For any nonempty finite $A\subset F$, any $h\in F$, and any $\varphi:F\to[-1,1]$
 
 ##### Comparing correlations.
 
-For $I<J$ in $\mathcal I$ and $g\in A$, admissibility of both $g$ and $h_{I,J}g$, together with (dyad:covariance), gives $$X_I(g)=X_{I_1}(h_{I,J}g),\qquad
-  X_J(g)=X_{I_2}(h_{I,J}g).$$ It follows that $\varphi_{I,J}(g)
-=\varphi_{I_1,I_2}(h_{I,J}g)$. Apply (eq:finite-translation) to the globally bounded function $\varphi_{I_1,I_2}$ and use (avg:defect). We obtain $$\begin{equation}
-\label{avg:correlation}
+For $I<J$ in $\mathcal I$ and $g\in A$, admissibility of both $g$ and $h_{I,J}g$, together with (2.2), gives $$X_I(g)=X_{I_1}(h_{I,J}g),\qquad
+  X_J(g)=X_{I_2}(h_{I,J}g).$$ It follows that $\varphi_{I,J}(g) =\varphi_{I_1,I_2}(h_{I,J}g)$. Apply (2.7) to the globally bounded function $\varphi_{I_1,I_2}$ and use (2.9). We obtain $$\begin{equation}
+\tag{2.10}
   \left|\mathbb E_A\langle X_I,X_J\rangle-\alpha\right|
        \leq\eta
   \qquad\text{whenever $I,J\in\mathcal I$ are strictly separated}.
@@ -157,8 +156,8 @@ For $I<J$ in $\mathcal I$ and $g\in A$, admissibility of both $g$ and $h_{I,J}g$
 
 For $g\in A$, put $$m(g)=\frac1D\sum_{k=1}^D X_{I_k}(g),\qquad
   z_i(g)=\frac1D\sum_{j=1}^D X_{I_i\cdot I_j}(g)
-       \quad(1\leq i\leq D).$$ These vectors lie in $B$. Admissibility ensures that the partition $(gT^{(n)})_{I_i}$ respects each $I_j$. Applying the recursion and (dyad:restriction) therefore yields the exact identities $$\begin{equation}
-\label{avg:recursive-identity}
+       \quad(1\leq i\leq D).$$ These vectors lie in $B$. Admissibility ensures that the partition $(gT^{(n)})_{I_i}$ respects each $I_j$. Applying the recursion and (2.1) therefore yields the exact identities $$\begin{equation}
+\tag{2.11}
   X_{I_i}(g)=f(z_i(g))\qquad(g\in A, 1\leq i\leq D).
 \end{equation}$$ Consequently, for every $g\in A$, the displacement bound, the convexity of the squared norm, and the Lipschitz bound give $$\begin{align}
   \delta^2
@@ -168,41 +167,41 @@ For $g\in A$, put $$m(g)=\frac1D\sum_{k=1}^D X_{I_k}(g),\qquad
   &\leq\frac1D\sum_{i=1}^D
                    \lVert f(z_i(g))-f(m(g))\rVert^2\notag\\
   &\leq\frac{L^2}{D}\sum_{i=1}^D\lVert z_i(g)-m(g)\rVert^2.
-       \label{avg:displacement}
+       \tag{2.12}
 \end{align}$$
 
-We bound the finite average of each squared distance in the last line. In the expansion of $\lVert m\rVert^2$, the $D(D-1)$ off-diagonal terms pair strictly separated parents, so (avg:correlation) applies. Each of the $D$ diagonal terms is at most one. The same statements hold for the siblings in $\lVert z_i\rVert^2$. Hence $$\begin{align}
+We bound the finite average of each squared distance in the last line. In the expansion of $\lVert m\rVert^2$, the $D(D-1)$ off-diagonal terms pair strictly separated parents, so (2.10) applies. Each of the $D$ diagonal terms is at most one. The same statements hold for the siblings in $\lVert z_i\rVert^2$. Hence $$\begin{align}
   \mathbb E_A\lVert m\rVert^2
        &\leq\left(1-\frac1D\right)(\alpha+\eta)+\frac1D,
-       \label{avg:parent-bound}\\
+       \tag{2.13}\\
   \mathbb E_A\lVert z_i\rVert^2
        &\leq\left(1-\frac1D\right)(\alpha+\eta)+\frac1D.
-       \label{avg:child-bound}
+       \tag{2.14}
 \end{align}$$ In the mixed term $$\langle z_i,m\rangle
     =\frac1{D^2}\sum_{j=1}^D\sum_{k=1}^D
                   \langle X_{I_i\cdot I_j},X_{I_k}\rangle,$$ the $D(D-1)$ terms with $k\ne i$ pair strictly separated intervals. Each has average at least $\alpha-\eta$. The remaining $D$ terms pair a descendant with its own parent; each is at least $-1$ by the unit-ball bound. Figure 1 shows this division of the mixed pairs. Thus $$\begin{equation}
-\label{avg:mixed-bound}
+\tag{2.15}
   \mathbb E_A\langle z_i,m\rangle
     \geq\left(1-\frac1D\right)(\alpha-\eta)-\frac1D.
 \end{equation}$$
 
 **Figure 1:** For fixed $i$, the $(j,k)$ entry is $\langle X_{I_i\cdot I_j},X_{I_k}\rangle$. Rows index the children of $I_i$ and columns index all parents; the grid is schematic. Only column $i$ contains nested pairs, a fraction $1/D$ of the $D^2$ terms.
 
-Expanding the squared distance and using (avg:parent-bound)–(avg:mixed-bound), the coefficients of $\alpha$ cancel and give $$\begin{equation}
-\label{avg:variance}
+Expanding the squared distance and using (2.13)–(2.15), the coefficients of $\alpha$ cancel and give $$\begin{equation}
+\tag{2.16}
   \mathbb E_A\lVert z_i-m\rVert^2
     \leq\frac4D+4\left(1-\frac1D\right)\eta
     \qquad(1\leq i\leq D).
 \end{equation}$$ This estimate does not require any sign assumption on $\alpha$.
 
-Average (avg:displacement) over $A$ and apply (avg:variance): $$\begin{align*}
+Average (2.12) over $A$ and apply (2.16): $$\begin{align*}
   \delta^2
   &\leq\frac{L^2}{D}\sum_{i=1}^D
                  \mathbb E_A\lVert z_i-m\rVert^2\\
   &\leq L^2\left(\frac4D+4\left(1-\frac1D\right)\eta\right).
-\end{align*}$$ Rearranging proves (avg:boundary-bound); its right-hand side is positive by (color:parameters) and does not depend on $A$. ◻
+\end{align*}$$ Rearranging proves (2.8); its right-hand side is positive by (2.4) and does not depend on $A$. ◻
 
-*Proof of Theorem 1.1.* The fixed finite set $S$ and the uniform positive lower bound in Proposition 2.3 violate the Følner criterion (eq:folner). Hence $F$ is not amenable. ◻
+*Proof of Theorem 1.1.* The fixed finite set $S$ and the uniform positive lower bound in Proposition 2.3 violate the Følner criterion (1.1). Hence $F$ is not amenable. ◻
 
 ## Consequences
 
@@ -246,7 +245,7 @@ Define functions on $\mathbb R$ by $$a(t)=
  \qquad \gamma(t)=a(t)v(t).$$ Thus $\lVert v(t)\rVert=1$, $\gamma(0)=0$, and $\gamma$ follows a straight line for $t\le1$; its tail for $t\ge1$ lies in the ball of radius $5/16$. The next lemma shows that, although the positive tail is bounded, curve points whose parameters differ by a fixed amount remain uniformly separated. This permits a tube of fixed radius along the whole curve.
 
 **Lemma A.2**. *The curve $\gamma$ is injective, has a bounded Lipschitz derivative, and $$c:=\inf_{t\in\mathbb R}\lVert \gamma'(t)\rVert=\frac18.$$ Its unit tangent $u(t)=\gamma'(t)/\lVert \gamma'(t)\rVert$ is Lipschitz, $\langle u(t),v(t)\rangle\ge0$, and $u(t)=v(t)$ for $t\le1$. There is a radius $0<\rho<1/32$ such that every point in $$U=\{x\in H:\operatorname{dist}(x,\gamma(\mathbb R))<\rho\}$$ has a unique nearest point $\gamma(t(x))$. Writing $e(x)=x-\gamma(t(x))$, we have $e(x)\perp u(t(x))$, and $$\begin{equation}
-\label{aux:parameter}
+\tag{A.1}
  |t(x)-t(y)|\le16\lVert x-y\rVert
  \quad\text{if }x,y\in U\text{ and }\lVert x-y\rVert<\rho.
 \end{equation}$$*
@@ -256,34 +255,34 @@ Define functions on $\mathbb R$ by $$a(t)=
  \lVert \gamma'(t)\rVert^2=a'(t)^2+\frac{a(t)^2\theta'(t)^2}{3}.$$ For $t\le2$ the first term is $1/64$; for $t\ge2$ we have $a(t)\ge1/4$ and $\theta'(t)=1$. Equality in the claimed lower speed bound holds for $t\le1$. The first derivatives match at the junctions $1,2,3$, and their derivatives on the intervening intervals are bounded. On the unbounded negative interval the angular derivatives vanish. Consequently $\gamma'$ is bounded and Lipschitz. The same is true of $v$ and $u$, and $\langle u(t),v(t)\rangle=a'(t)/\lVert \gamma'(t)\rVert\ge0$.
 
 We need the following uniform separation property: $$\begin{equation}
-\label{aux:separation}
+\tag{A.2}
  \sigma(d):=\inf_{|t-s|\ge d}\lVert \gamma(t)-\gamma(s)\rVert>0
  \qquad(d>0).
 \end{equation}$$ Indeed, with $\operatorname{sinc}(q)=\sin(q)/q$ for $q\ne0$ and $\operatorname{sinc}(0)=1$, we have $$\langle v(s),v(t)\rangle=\operatorname{sinc}(\theta(t)-\theta(s)).$$ Since $|\operatorname{sinc}(q)|<1$ for $q\ne0$, distinct angular parameters give noncollinear unit vectors. On $(-\infty,1]$ the coefficient $a$ is strictly increasing, whereas $\theta$ is strictly increasing on $(1,\infty)$ and $a$ is positive there. This proves injectivity.
 
-If (aux:separation) failed, choose $s_n<t_n$ with $t_n-s_n\ge d$ and $\lVert \gamma(t_n)-\gamma(s_n)\rVert\to0$, and pass to subsequences for which both parameters have limits in the extended real line. Finite limits contradict injectivity. If both limits are $-\infty$, the distances equal $(t_n-s_n)/8$ eventually. If only $s_n\to-\infty$, the first radii tend to infinity while the second remain bounded. If $s_n\to s\in\mathbb R$ and $t_n\to+\infty$, the displayed inner product tends to zero, and the squared distances tend to $a(s)^2+(5/16)^2$. Finally, if both parameters tend to $+\infty$, then eventually $$\lVert \gamma(t_n)-\gamma(s_n)\rVert^2
- =2(5/16)^2\bigl(1-\operatorname{sinc}(t_n-s_n)\bigr).$$ This is bounded away from zero because $\sup_{q\ge d}\operatorname{sinc}(q)<1$, by continuity and decay at infinity. These cases establish (aux:separation).
+If (A.2) failed, choose $s_n<t_n$ with $t_n-s_n\ge d$ and $\lVert \gamma(t_n)-\gamma(s_n)\rVert\to0$, and pass to subsequences for which both parameters have limits in the extended real line. Finite limits contradict injectivity. If both limits are $-\infty$, the distances equal $(t_n-s_n)/8$ eventually. If only $s_n\to-\infty$, the first radii tend to infinity while the second remain bounded. If $s_n\to s\in\mathbb R$ and $t_n\to+\infty$, the displayed inner product tends to zero, and the squared distances tend to $a(s)^2+(5/16)^2$. Finally, if both parameters tend to $+\infty$, then eventually $$\lVert \gamma(t_n)-\gamma(s_n)\rVert^2
+ =2(5/16)^2\bigl(1-\operatorname{sinc}(t_n-s_n)\bigr).$$ This is bounded away from zero because $\sup_{q\ge d}\operatorname{sinc}(q)<1$, by continuity and decay at infinity. These cases establish (A.2).
 
 Write $K=\mathop{\mathrm{Lip}}(\gamma')$ and $K_u=\mathop{\mathrm{Lip}}(u)$. Choose $d>0$ with $Kd\le c/2$. The estimate $$\lVert \gamma(t)-\gamma(s)-(t-s)\gamma'(s)\rVert
  \le\frac K2|t-s|^2$$ then implies $$\begin{equation}
-\label{aux:tangent}
+\tag{A.3}
  |\langle \gamma(t)-\gamma(s),u(s)\rangle|
  \ge\frac{3c}{4}|t-s|
  \qquad(|t-s|\le d).
 \end{equation}$$ Choose $\rho>0$ so that $$\begin{equation}
-\label{aux:radius}
+\tag{A.4}
  \rho<\frac1{32},\qquad 4\rho<\sigma(d),\qquad \rho K_u<\frac c4.
 \end{equation}$$
 
-For $x\in U$, take a minimizing sequence $\gamma(t_n)$ for the distance from $x$ to the curve. Its late terms satisfy $\lVert x-\gamma(t_n)\rVert<2\rho$, so their pairwise distances are less than $4\rho$. By (aux:separation) their parameters differ by less than $d$. Fixing one late parameter therefore confines all later ones to a compact real interval. A convergent subsequence attains the minimum. Differentiating $\lVert x-\gamma(t)\rVert^2$ at any minimizing parameter gives $(x-\gamma(t))\perp u(t)$.
+For $x\in U$, take a minimizing sequence $\gamma(t_n)$ for the distance from $x$ to the curve. Its late terms satisfy $\lVert x-\gamma(t_n)\rVert<2\rho$, so their pairwise distances are less than $4\rho$. By (A.2) their parameters differ by less than $d$. Fixing one late parameter therefore confines all later ones to a compact real interval. A convergent subsequence attains the minimum. Differentiating $\lVert x-\gamma(t)\rVert^2$ at any minimizing parameter gives $(x-\gamma(t))\perp u(t)$.
 
-For $x,y\in U$ with $\lVert x-y\rVert<\rho$, choose any minimizing parameters $t,s$ and write $x=\gamma(t)+e_t$, $y=\gamma(s)+e_s$. The curve points are less than $3\rho$ apart, so $|t-s|<d$. Orthogonality and (aux:tangent) give $$\begin{align*}
+For $x,y\in U$ with $\lVert x-y\rVert<\rho$, choose any minimizing parameters $t,s$ and write $x=\gamma(t)+e_t$, $y=\gamma(s)+e_s$. The curve points are less than $3\rho$ apart, so $|t-s|<d$. Orthogonality and (A.3) give $$\begin{align*}
  \lVert x-y\rVert
  &\ge |\langle \gamma(t)-\gamma(s),u(s)\rangle|
        -|\langle e_t,u(s)-u(t)\rangle|\\
  &\ge\left(\frac{3c}{4}-\rho K_u\right)|t-s|
  \ge\frac c2|t-s|.
-\end{align*}$$ Taking $y=x$ proves uniqueness; the same inequality proves (aux:parameter). ◻
+\end{align*}$$ Taking $y=x$ proves uniqueness; the same inequality proves (A.1). ◻
 
 We next arrange that a residual perpendicular to the curve’s tangent is carried to a vector perpendicular to $v(t)$. This will let us change the coefficient along $v(t)$ without cancellation by that residual.
 
@@ -306,7 +305,7 @@ We next arrange that a residual perpendicular to the curve’s tangent is carrie
  2-2r/\rho,&\rho/2<r<\rho,\\
  0,&r\ge\rho.
  \end{cases}$$ Define $G:B\to H$ to equal the identity outside $U$. For $x\in B\cap U$, write $t=t(x)$, $e=x-\gamma(t)$, $r=\lVert e\rVert$, and set $$\begin{equation}
-\label{aux:G}
+\tag{A.5}
  \begin{split}
  G(x)&=\gamma(t)+\beta(r)q(t)v(t)
        +\bigl((1-\chi(r))\mathrm{Id}+\chi(r)R_t\bigr)e\\
@@ -314,17 +313,17 @@ We next arrange that a residual perpendicular to the curve’s tangent is carrie
  \end{split}
 \end{equation}$$
 
-First, $G$ is globally Lipschitz on $B$. For tube points at distance less than $\rho$, (aux:parameter) controls their parameters, and, with $M=\sup_t\lVert \gamma'(t)\rVert$, their residuals satisfy $$\lVert e(x)-e(y)\rVert\le(1+16M)\lVert x-y\rVert.$$ Moreover, $r(x)=\operatorname{dist}(x,\gamma(\mathbb R))$ is $1$-Lipschitz. Every factor in the second line of (aux:G) is therefore Lipschitz for such pairs with uniform constants; the factors are uniformly bounded, using $\lVert e\rVert<\rho$, $|q|\le7/16$, $\lVert v\rVert=1$ and $\lVert R_t\rVert=1$. The product estimates give one finite Lipschitz bound for all these pairs. Also, on all of $B$, $$\lVert G(x)\rVert\le1+7/16+2\rho<3/2,$$ so pairs at distance at least $\rho$ are controlled by $3/\rho$. For the remaining pairs, let $x\in U$ and $y\notin U$. Both cutoffs satisfy $\beta(r),\chi(r)\le2(\rho-r)/\rho$, whence $$\lVert G(x)-x\rVert
+First, $G$ is globally Lipschitz on $B$. For tube points at distance less than $\rho$, (A.1) controls their parameters, and, with $M=\sup_t\lVert \gamma'(t)\rVert$, their residuals satisfy $$\lVert e(x)-e(y)\rVert\le(1+16M)\lVert x-y\rVert.$$ Moreover, $r(x)=\operatorname{dist}(x,\gamma(\mathbb R))$ is $1$-Lipschitz. Every factor in the second line of (A.5) is therefore Lipschitz for such pairs with uniform constants; the factors are uniformly bounded, using $\lVert e\rVert<\rho$, $|q|\le7/16$, $\lVert v\rVert=1$ and $\lVert R_t\rVert=1$. The product estimates give one finite Lipschitz bound for all these pairs. Also, on all of $B$, $$\lVert G(x)\rVert\le1+7/16+2\rho<3/2,$$ so pairs at distance at least $\rho$ are controlled by $3/\rho$. For the remaining pairs, let $x\in U$ and $y\notin U$. Both cutoffs satisfy $\beta(r),\chi(r)\le2(\rho-r)/\rho$, whence $$\lVert G(x)-x\rVert
  \le\left(\frac{7}{8\rho}+4\right)(\rho-r).$$ Since distance to the curve is $1$-Lipschitz and $y\notin U$, $\rho-r\le\lVert x-y\rVert$. Together with $G(y)=y$, this proves the required bound across the tube boundary. Outside the tube $G$ is the identity.
 
 Next, we claim that $$\begin{equation}
-\label{aux:nonzero}
+\tag{A.6}
  \lVert G(x)\rVert\ge\rho/4\qquad(x\in B).
-\end{equation}$$ Outside $U$, the fact that $0=\gamma(0)$ gives $\lVert G(x)\rVert=\lVert x\rVert\ge\rho$. Inside $U$, if $r\le\rho/2$, then $\chi(r)=1$ and $R_te\perp v(t)$, with $\lVert R_te\rVert=r$. For $r\le\rho/4$, the coefficient along $v(t)$ is $b(t)\le-1/8$; for $\rho/4\le r\le\rho/2$, the perpendicular component has norm at least $\rho/4$. If $\rho/2\le r<\rho$, then $\beta(r)=0$ and the last term in the first line of (aux:G) has norm at most $r<\rho$. When $t>1$, we have $a(t)\ge1/8$, so $\lVert G(x)\rVert\ge1/8-\rho>\rho/4$. When $t\le1$, we have $R_t=\mathrm{Id}$ and $e\perp v(t)$, so $\lVert G(x)\rVert\ge r\ge\rho/2$. This proves (aux:nonzero).
+\end{equation}$$ Outside $U$, the fact that $0=\gamma(0)$ gives $\lVert G(x)\rVert=\lVert x\rVert\ge\rho$. Inside $U$, if $r\le\rho/2$, then $\chi(r)=1$ and $R_te\perp v(t)$, with $\lVert R_te\rVert=r$. For $r\le\rho/4$, the coefficient along $v(t)$ is $b(t)\le-1/8$; for $\rho/4\le r\le\rho/2$, the perpendicular component has norm at least $\rho/4$. If $\rho/2\le r<\rho$, then $\beta(r)=0$ and the last term in the first line of (A.5) has norm at most $r<\rho$. When $t>1$, we have $a(t)\ge1/8$, so $\lVert G(x)\rVert\ge1/8-\rho>\rho/4$. When $t\le1$, we have $R_t=\mathrm{Id}$ and $e\perp v(t)$, so $\lVert G(x)\rVert\ge r\ge\rho/2$. This proves (A.6).
 
-Finally, $G(x)=x$ whenever $\lVert x\rVert\ge1/2$. This holds by definition outside $U$. Inside $U$, the reverse triangle inequality gives $$|a(t)|=\lVert \gamma(t)\rVert\ge\lVert x\rVert-r>1/2-\rho>5/16.$$ Since $a(t)\le5/16$ everywhere, this forces $a(t)<-1/8$ and $t\le1$. Thus $q(t)=0$ and $R_t=\mathrm{Id}$, so (aux:G) again gives $G(x)=x$.
+Finally, $G(x)=x$ whenever $\lVert x\rVert\ge1/2$. This holds by definition outside $U$. Inside $U$, the reverse triangle inequality gives $$|a(t)|=\lVert \gamma(t)\rVert\ge\lVert x\rVert-r>1/2-\rho>5/16.$$ Since $a(t)\le5/16$ everywhere, this forces $a(t)<-1/8$ and $t\le1$. Thus $q(t)=0$ and $R_t=\mathrm{Id}$, so (A.5) again gives $G(x)=x$.
 
-Define $$f(x)=-\frac{G(x)}{\lVert G(x)\rVert}.$$ Normalization on vectors of norm at least $\rho/4$ is Lipschitz with constant at most $8/\rho$, so $f$ is globally Lipschitz by (aux:nonzero), and its values have norm one. If $\lVert x\rVert<1/2$, then $\lVert f(x)-x\rVert\ge1-\lVert x\rVert>1/2$. Otherwise $G(x)=x$, and $\lVert f(x)-x\rVert=1+\lVert x\rVert\ge3/2$. ◻
+Define $$f(x)=-\frac{G(x)}{\lVert G(x)\rVert}.$$ Normalization on vectors of norm at least $\rho/4$ is Lipschitz with constant at most $8/\rho$, so $f$ is globally Lipschitz by (A.6), and its values have norm one. If $\lVert x\rVert<1/2$, then $\lVert f(x)-x\rVert\ge1-\lVert x\rVert>1/2$. Otherwise $G(x)=x$, and $\lVert f(x)-x\rVert=1+\lVert x\rVert\ge3/2$. ◻
 
 ## References
 

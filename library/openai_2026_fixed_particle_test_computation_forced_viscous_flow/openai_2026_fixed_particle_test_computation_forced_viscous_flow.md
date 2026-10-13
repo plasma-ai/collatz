@@ -29,7 +29,7 @@ The result concerns exact material trajectories for these explicitly constructed
 ## The statement and the history invariant
 
 Write $\mathbb T=\mathbb R/\mathbb Z$ and fix a positive computable viscosity $\nu$. For velocity $u(t,X)$, pressure $p(t,X)$ and external force $f(t,X)$, the incompressible Navier–Stokes equations are $$\begin{equation}
-\label{eq:NS}
+\tag{1}
  \partial_tu+(u\cdot\nabla)u=-\nabla p+\nu\Delta u+f,
  \qquad \mathop{\mathrm{div}}u=0,\qquad u(0)=0
 \end{equation}$$ on the unit flat torus $\mathbb T^3$. Pressure is periodic and has mean zero. We write $X=(x,y,z)$ for a spatial point, use representatives in $[0,1)$ when specifying a coordinate interval, and take $\|\cdot\|_\infty$ over space. The material flow of a smooth velocity $u$ is defined by $$\frac{d}{dt}\Phi_u(t,a)=u(t,\Phi_u(t,a)),\qquad \Phi_u(0,a)=a.$$ For a label $a_*\in\mathbb T^3$ and an open set $O\subset\mathbb T^3$, the particle event is $\Phi_u(t,a_*)\in O$ for some finite $t$.
@@ -38,7 +38,7 @@ An effective force prescription is a finite program that evaluates the force and
 
 A classical competitor has continuous velocity, spatial derivatives through order two, time derivative, pressure and pressure gradient on every closed cylinder $[0,T]\times\mathbb T^3$, with the periodicity and pressure normalization above. The constructed solution is smooth, including all one-sided time derivatives at zero.
 
-**Theorem 1**. *There is an algorithm taking a deterministic single-tape machine $M$ and a finite word $w$ to an effective smooth mean-zero force $f_{M,w}$ for (eq:NS), with the following properties.*
+**Theorem 1**. *There is an algorithm taking a deterministic single-tape machine $M$ and a finite word $w$ to an effective smooth mean-zero force $f_{M,w}$ for (1), with the following properties.*
 
 1.  *The equation has a global smooth solution $u_{M,w}$, unique among classical solutions on every finite time interval.*
 
@@ -51,14 +51,14 @@ A classical competitor has continuous velocity, spatial derivatives through orde
 *The force may additionally be chosen divergence free, with unchanged velocity and observation. Constants in the derivative estimates may depend on $M,w,\nu$ and the derivative orders. After a loading interval, the prescribed velocity mechanism depends on $M$ but not on $w$.*
 
 The proof has one particularly useful invariant. A branch specifies the current state and the symbols read by one local instruction; the precise list is given in Section 3. Number these finitely many branches by $1,\ldots,J$ and put $\Lambda=J+1$. If the first $n$ selected branches are $j_0,\ldots,j_{n-1}$, we will arrange $$\begin{equation}
-\label{eq:history}
+\tag{2}
  z_n=\sum_{i<n}j_i\Lambda^{-i-1}.
 \end{equation}$$ Thus $\Lambda^n z_n$ is an integer. Translating $z$ by $j_n\Lambda^{-n-1}$ makes its new value satisfy $$\begin{equation}
-\label{eq:selector}
+\tag{3}
  \Lambda^n z=\frac{j_n}{\Lambda}\pmod 1.
 \end{equation}$$ A smooth periodic gate can now select instruction $j_n$. This is the continuous history record corresponding to the transition-index record in Bennett’s reversible simulation [1]. The earlier digits have become an integer and do not affect this gate. They have not been erased: they remain in $z$, so two planar updates with overlapping images can still represent different pasts.
 
-We next construct the planar branches and then realize (eq:history) by a divergence-free field. The symbols $j_n$ describe the trajectory in the proof; they will not occur in the formula for the force.
+We next construct the planar branches and then realize (2) by a divergence-free field. The symbols $j_n$ describe the trajectory in the proof; they will not occur in the formula for the force.
 
 Here is the route through the proof. Section 3 converts each instruction into an area-preserving planar motion and proves that it cannot cause a false detection between nonhalting configurations. Section 4 combines the recorder and these motions into one smooth incompressible velocity, and proves the event equivalence. Section 5 chooses the force, establishes the derivative bounds and uniqueness, and verifies effective evaluation without running the machine. The Fourier projection there gives the optional solenoidal force.
 
@@ -78,7 +78,7 @@ The positional coding is the generalized-shift representation of a tape [8, Sect
 If the head is at cell $k$, encode the two relative tape halves by $$\ell=v(s_{k-1}s_{k-2}\ldots),\qquad r=v(s_ks_{k+1}\ldots).$$ Put $\kappa=(16N)^{-1}$ and $y_0=3/8$. Enumerate nonhalting states as $q_0,\ldots,q_{N-2}$ and choose $$c(q_i)=1/8+2i\kappa,\qquad c(q_h)=3/4.$$ The planar code is $P=(c(q)+\kappa\ell,y_0+\kappa r)$. The state box $[c(q),c(q)+\kappa]\times[y_0,y_0+\kappa]$ lies in $$K=[1/8,13/16]\times[3/8,7/16].$$ Every nonhalting state box has $x\leq1/4$; the halting box has $x\geq3/4$. These inequalities leave room for a fixed detector between the two.
 
 Index the triples $j=(q,l,a)$ by $1,\ldots,J=Nm^2$. Here $a$ is the letter under the head and $l$ the letter immediately to its left. Their closed source rectangles are $$R_j=(c(q)+\kappa I_l)\times(y_0+\kappa I_a).$$ They are pairwise disjoint. If $\ell_*=B\ell-d_l$ and $r_*=Br-d_a$, the tape instruction is exactly $$\begin{equation}
-\label{eq:branches}
+\tag{4}
 \begin{array}{c|cc}
 D&\ell'&r'\\ \hline
 R&(d_b+\ell)/B&r_*\\
@@ -93,14 +93,14 @@ We have obtained the correct endpoint update. We now realize it by a continuous 
 
 Let $C_j^0,C_j^1$ be the centers of $R_j,F_j(R_j)$ and $E_j=C_j^1-C_j^0$. For $0\leq s\leq1$ define $$C_j(s)=C_j^0+sE_j,\quad g_j(s)=1-s+s\lambda_j,
  \quad \gamma_j(s)=\frac{\lambda_j-1}{g_j(s)},$$ $$\begin{equation}
-\label{eq:path}
+\tag{5}
  \Psi_{j,s}(P)=C_j(s)+
  \operatorname{diag}(g_j(s),g_j(s)^{-1})(P-C_j^0).
 \end{equation}$$ This path starts at $P$ and ends at $F_j(P)$. Its first coordinate is the convex combination of the two endpoint coordinates. To control the second coordinate, let $a$ be the source rectangle’s vertical half-width. Convexity of the reciprocal gives $$\frac{a}{g_j(s)}\leq(1-s)a+s\frac{a}{\lambda_j}.$$ Together with the linear motion of the center, this keeps the entire rectangle in $K$. In particular, an instruction with nonhalting source and target stays in $x\leq1/4$ throughout its motion.
 
 Choose a smooth cutoff $\chi$ equal to one on a neighborhood of $K$ and supported in the open unit square. Periodize the compactly supported Hamiltonian $$H_j(s,x,y)=\chi(x,y)\bigl[
  E_{j,x}(y-C_{j,y}(s))-E_{j,y}(x-C_{j,x}(s))
- +\gamma_j(s)(x-C_{j,x}(s))(y-C_{j,y}(s))\bigr].$$ The planar field $V_j=(\partial_yH_j,-\partial_xH_j)$ is divergence free and has mean zero. On the moving rectangle its components are $E_{j,x}+\gamma_j(x-C_{j,x})$ and $E_{j,y}-\gamma_j(y-C_{j,y})$. Differentiating (eq:path) gives exactly these velocities. Uniqueness for the smooth ODE therefore shows that $V_j$ realizes the claimed path, including its intermediate-time bound. The cutoff introduces no error there because all its derivatives vanish on that path.
+ +\gamma_j(s)(x-C_{j,x}(s))(y-C_{j,y}(s))\bigr].$$ The planar field $V_j=(\partial_yH_j,-\partial_xH_j)$ is divergence free and has mean zero. On the moving rectangle its components are $E_{j,x}+\gamma_j(x-C_{j,x})$ and $E_{j,y}-\gamma_j(y-C_{j,y})$. Differentiating (5) gives exactly these velocities. Uniqueness for the smooth ODE therefore shows that $V_j$ realizes the claimed path, including its intermediate-time bound. The cutoff introduces no error there because all its derivatives vanish on that path.
 
 ## Recording and selecting the instruction
 
@@ -122,7 +122,7 @@ Let $\theta(s)=\sigma(2s-1/2)$. It rises smoothly from zero to one inside $(0,1)
  \beta_n(t)=\frac{t-t_n-S_n}{S_n}.$$ Step $n$ has a recorder interval and an equally long planar interval.
 
 The initial planar code $P_{\rm in}$ is rational. Let $V_{\rm load}$ be the Hamiltonian field of $$\chi(x,y)[(P_{{\rm in},x}-1/8)y-(P_{{\rm in},y}-3/8)x].$$ It translates $(1/8,3/8)$ along its straight segment to $P_{\rm in}$. Define the velocity on $[0,\infty)\times\mathbb T^3$ by $$\begin{equation}
-\label{eq:field}
+\tag{6}
 \begin{split}
  U(t,x,y,z)={}&(\theta'(t)V_{\rm load}(x,y),0)\\
  &+\sum_{n\geq0}\left(
@@ -136,11 +136,11 @@ The initial planar code $P_{\rm in}$ is rational. Let $V_{\rm load}$ be the Hami
 
 At any time only one stage can be active. Since $t_n\geq1+2n$, the sum is locally finite; the zero collars make every join smooth. Multiplying a planar divergence-free field by a function of $z$ preserves its planar divergence, and the vertical component is independent of $z$. Thus $\mathop{\mathrm{div}}U=0$. Each planar field has zero planar mean, while $G$ has zero planar mean, so $U$ has zero spatial mean. Also $U(0)=0$.
 
-After the loader, the particle has planar coordinate $P_{\rm in}$ and $z_0=0$. Suppose at $t_n$ it has the current planar configuration and history (eq:history). It belongs to exactly one source rectangle, say $R_{j_n}$. During the recorder interval its planar coordinate stays fixed, while integration of the last component in (eq:field) adds $j_n\Lambda^{-n-1}$ to $z$. Equation (eq:selector) follows. On the planar interval only $b_{j_n}$ is nonzero at this particle, and its value is one. Its path is therefore $\Psi_{j_n,\theta(\beta_n(t))}(P(t_n))$, ending at the next machine code. The third coordinate stays fixed on this interval. This proves the induction and (eq:history) for every $n$.
+After the loader, the particle has planar coordinate $P_{\rm in}$ and $z_0=0$. Suppose at $t_n$ it has the current planar configuration and history (2). It belongs to exactly one source rectangle, say $R_{j_n}$. During the recorder interval its planar coordinate stays fixed, while integration of the last component in (6) adds $j_n\Lambda^{-n-1}$ to $z$. Equation (3) follows. On the planar interval only $b_{j_n}$ is nonzero at this particle, and its value is one. Its path is therefore $\Psi_{j_n,\theta(\beta_n(t))}(P(t_n))$, ending at the next machine code. The third coordinate stays fixed on this interval. This proves the induction and (2) for every $n$.
 
 There is no wraparound ambiguity for the tracked history: $0\leq z_n\leq1-\Lambda^{-n}$. At a known step its finite radix expansion recovers every previous branch, hence every head displacement and the absolute head position. The planar coordinates recover the state and relative tape. This is an encoding of the computation, not merely a halting indicator.
 
-If the machine halts, a planar code with $x\geq3/4$ is reached after finitely many finite stages. If it is initially halted, the loader already reaches such a code. Conversely, for a nonhalting run the loader stays in $x\leq1/4$, a recorder interval does not change $x$, and (eq:path) stays in $x\leq1/4$ at every planar stage. This proves both directions of the event equivalence at every real time.
+If the machine halts, a planar code with $x\geq3/4$ is reached after finitely many finite stages. If it is initially halted, the loader already reaches such a code. Conversely, for a nonhalting run the loader stays in $x\leq1/4$, a recorder interval does not change $x$, and (5) stays in $x\leq1/4$ at every planar stage. This proves both directions of the event equivalence at every real time.
 
 ## Slowing the gates and obtaining the force
 
@@ -149,18 +149,18 @@ The velocity now implements the machine and gives the correct event at every tim
 ### Bounds for the prescribed velocity
 
 Why choose the rapidly growing stage lengths $S_n$? Differentiating a gate $b_j(\Lambda^n z)$ $k$ times costs a factor $\Lambda^{nk}$. The factor $S_n^{-1}$ in the velocity compensates for this at every fixed derivative order. More precisely, for a time order $h$ and spatial multi-index $\mu=(\mu_x,\mu_y,\mu_z)$, the fixed smooth profiles above give, throughout step $n$, $$\begin{equation}
-\label{eq:bounds}
+\tag{7}
  \|\partial_t^h\partial_X^\mu U(t)\|_\infty
  \leq C_{h,\mu}S_n^{-1-h}\Lambda^{n\mu_z}.
 \end{equation}$$ The profiles $V_j$ and their phase derivatives are uniformly bounded for $0\leq s\leq1$, because $g_j(s)>0$. The recorder has no $z$ dependence and has an additional small factor $\Lambda^{-n-1}$, so it also satisfies this estimate. The constants depend on the finite table and derivative orders but not on $n$.
 
-The right side of (eq:bounds) is bounded, and integration over the two intervals of length $S_n$ gives $$\int_1^\infty
+The right side of (7) is bounded, and integration over the two intervals of length $S_n$ gives $$\int_1^\infty
  \|\partial_t^h\partial_X^\mu U(t)\|_\infty^2\,dt
  \leq 2C_{h,\mu}^2\sum_{n\geq0}
  2^{-(1+2h)n^2}\Lambda^{2n\mu_z}<\infty.$$ The loader occupies a compact time interval and adds a finite amount. Now prescribe $$\begin{equation}
-\label{eq:force}
+\tag{8}
  f=\partial_tU+(U\cdot\nabla)U-\nu\Delta U.
-\end{equation}$$ Then $(u,p)=(U,0)$ solves (eq:NS). Every mixed derivative of $f$ is a finite sum of derivatives of $U$ and products of two such derivatives. Each factor is bounded, and each has the stated temporal $L^2$ norm; use one bounded factor and one $L^2$ factor in a product. All force estimates in the theorem follow. Integration of (eq:force) over the torus gives zero mean, because $U$ has zero mean and $(U\cdot\nabla)U=\mathop{\mathrm{div}}(U\otimes U)$.
+\end{equation}$$ Then $(u,p)=(U,0)$ solves (1). Every mixed derivative of $f$ is a finite sum of derivatives of $U$ and products of two such derivatives. Each factor is bounded, and each has the stated temporal $L^2$ norm; use one bounded factor and one $L^2$ factor in a product. All force estimates in the theorem follow. Integration of (8) over the torus gives zero mean, because $U$ has zero mean and $(U\cdot\nabla)U=\mathop{\mathrm{div}}(U\otimes U)$.
 
 ### Uniqueness for the constructed torus flow
 
@@ -173,20 +173,20 @@ The residual identity gives the solution. We now show that its particle event is
 The Helmholtz–Leray projection removes the divergence of the force. Because it changes a gradient, it also changes the pressure. The following quantitative version is useful both for the present $L^2$ bounds and for other time profiles.
 
 **Lemma 1** (Effective periodic projection). *Let $g$ be a smooth mean-zero vector field on $[0,\infty)\times\mathbb T^3$, effectively evaluable together with all mixed derivatives and with effective bounds for those derivatives on every finite time interval. There is a unique smooth mean-zero $\phi$ satisfying $\Delta\phi=\mathop{\mathrm{div}}g$. Both $\phi$ and $g_{\rm sol}=g-\nabla\phi$ are effective, and $g_{\rm sol}$ is divergence free and mean zero. For every $h\geq0$ and spatial multi-index $\mu$, $$\begin{equation}
-\label{eq:projection-estimate}
+\tag{9}
  \|\partial_t^h\partial_X^\mu\nabla\phi(t)\|_\infty
  \leq C_\mu\max_{1\leq i\leq3}
  \|\partial_t^h\partial_{X_i}^{|\mu|+5}g(t)\|_\infty.
-\end{equation}$$ Thus, when all mixed derivatives of $g$ are bounded, square-integrable in time in spatial supremum norm, or rapidly decaying, the same property holds for $g_{\rm sol}$. Here rapid decay means a finite supremum after multiplication by $(1+t)^A$, for every $A\geq0$ and every fixed derivative order. Time periodicity and stationarity after a given time are also preserved. If $(U,P)$ solves the equation with force $g$, then it solves it with force $g_{\rm sol}$ and pressure $P-\phi$. More precisely, any common pointwise time weight on the finitely many derivatives on the right of (eq:projection-estimate) passes to the derivative on its left. Thus a specified polynomial bound is preserved whenever those higher spatial derivatives have that bound.*
+\end{equation}$$ Thus, when all mixed derivatives of $g$ are bounded, square-integrable in time in spatial supremum norm, or rapidly decaying, the same property holds for $g_{\rm sol}$. Here rapid decay means a finite supremum after multiplication by $(1+t)^A$, for every $A\geq0$ and every fixed derivative order. Time periodicity and stationarity after a given time are also preserved. If $(U,P)$ solves the equation with force $g$, then it solves it with force $g_{\rm sol}$ and pressure $P-\phi$. More precisely, any common pointwise time weight on the finitely many derivatives on the right of (9) passes to the derivative on its left. Thus a specified polynomial bound is preserved whenever those higher spatial derivatives have that bound.*
 
 *Proof.* For the Fourier basis $e^{2\pi i k\cdot X}$ set $$\widehat\phi(k)=-\frac{i k\cdot\widehat g(k)}{2\pi|k|^2}
- \quad(k\ne0),\qquad \widehat\phi(0)=0.$$ The multiplier for $\nabla\phi$ is $kk^{\mathsf T}/|k|^2$, whose operator norm is one. For a derivative of order $r$, integrate the coefficients of $\partial_t^hg$ by parts $r+5$ times in a coordinate with maximal $|k_i|$. A term of the differentiated series is bounded by a fixed multiple of $|k|^{-5}$ times the right-hand derivative norm in (eq:projection-estimate). There are $O(n^2)$ points in the shell $\|k\|_\infty=n$. The series and its derivatives therefore converge absolutely, with an explicit tail bounded by $C\sum_{n>K}n^{-3}$. The series for $\phi$ has one further factor $|k|^{-1}$. Termwise differentiation proves the Poisson equation; the Fourier coefficients also prove uniqueness among mean-zero solutions and establish (eq:projection-estimate).
+ \quad(k\ne0),\qquad \widehat\phi(0)=0.$$ The multiplier for $\nabla\phi$ is $kk^{\mathsf T}/|k|^2$, whose operator norm is one. For a derivative of order $r$, integrate the coefficients of $\partial_t^hg$ by parts $r+5$ times in a coordinate with maximal $|k_i|$. A term of the differentiated series is bounded by a fixed multiple of $|k|^{-5}$ times the right-hand derivative norm in (9). There are $O(n^2)$ points in the shell $\|k\|_\infty=n$. The series and its derivatives therefore converge absolutely, with an explicit tail bounded by $C\sum_{n>K}n^{-3}$. The series for $\phi$ has one further factor $|k|^{-1}$. Termwise differentiation proves the Poisson equation; the Fourier coefficients also prove uniqueness among mean-zero solutions and establish (9).
 
 The Fourier identification used here is justified in Appendix A.2. Since $g$ is real, $\widehat\phi(-k)=\overline{\widehat\phi(k)}$, so $\phi$ is real.
 
 Riemann sums with a bound on one more spatial derivative compute each coefficient to any requested error. Combined with the tail estimate, this gives effective evaluation of every derivative. The estimate is pointwise in time and commutes with time derivatives, so it proves each stated norm and weighted-decay assertion. Linearity and uniqueness of the mean-zero Poisson solution preserve periodicity and eventual stationarity. Finally, $$-\nabla(P-\phi)+(g-\nabla\phi)=-\nabla P+g,$$ which proves the pressure formula. Conversely, a classical solution with force $g_{\rm sol}$ and pressure $p$ solves the equation with force $g$ and pressure $p+\phi$. This correspondence preserves the normalized classical class on the torus, since $\phi$ is smooth and mean zero. It therefore preserves uniqueness for fixed initial data, as well as the reference velocity. ◻
 
-To apply Lemma 1 to the force in (eq:force), we still need to verify its effective-evaluation hypotheses. The next subsection supplies them and completes the optional solenoidal construction. This periodic projection does not assert preservation of compact support on a Euclidean domain, nor does it preserve pressure zero.
+To apply Lemma 1 to the force in (8), we still need to verify its effective-evaluation hypotheses. The next subsection supplies them and completes the optional solenoidal construction. This periodic projection does not assert preservation of compact support on a Euclidean domain, nor does it preserve pressure zero.
 
 ### Effective evaluation without a simulated execution
 
@@ -198,9 +198,9 @@ It remains to check that the prescription really is effective. We record the ele
 
 For a profile $\psi$ with support in a supplied rational interval $[a,b]$, obtain a rational $q$ with $|s-q|\leq1$. A translate $\psi(s-k)$ can be nonzero only for an integer $k\in[q-b-1,q-a+1]$. Evaluating all integers in this rational interval therefore computes the periodization and each of its derivatives; no integer-part computation on the real $s$ is required. The same argument works coordinatewise for a supplied rational box. A supplied finite active-index bound reduces the last assertion to a finite sum. Local finiteness without that effective bound would not suffice for this argument. ◻
 
-All tables, rational initial codes, affine maps and stage times are obtained from the finite input. Lemma 2 applies to their cutoffs and phase functions; the denominators $g_j(s)$ have the effective positive lower bounds $\min\{1,\lambda_j\}$. The supports of $\chi$ and the rectangle cutoffs lie in the rational coordinatewise enlargements of $K$ by $1/32$ and of $R_j$ by $\kappa/(4B)$, respectively. The unperiodized gate defining $b_j$ is supported in $[(j-1/4)/\Lambda,(j+1/4)/\Lambda]$. Thus every periodization has the supplied support enclosure required by the lemma. For a time argument, obtain a rational upper bound $T>t$. The inequality $t_n\geq1+2n$ gives a finite superset of possible active stages in (eq:field); evaluating all of them is sufficient. Periodizations are evaluated by the same finite-superset procedure in coordinate charts, without deciding a real argument’s integer part. The Gaussian series above gives effective norm bounds: for example, if $n\geq4\Lambda\mu_z$, then $\Lambda^{2n\mu_z}\leq2^{n^2/2}$.
+All tables, rational initial codes, affine maps and stage times are obtained from the finite input. Lemma 2 applies to their cutoffs and phase functions; the denominators $g_j(s)$ have the effective positive lower bounds $\min\{1,\lambda_j\}$. The supports of $\chi$ and the rectangle cutoffs lie in the rational coordinatewise enlargements of $K$ by $1/32$ and of $R_j$ by $\kappa/(4B)$, respectively. The unperiodized gate defining $b_j$ is supported in $[(j-1/4)/\Lambda,(j+1/4)/\Lambda]$. Thus every periodization has the supplied support enclosure required by the lemma. For a time argument, obtain a rational upper bound $T>t$. The inequality $t_n\geq1+2n$ gives a finite superset of possible active stages in (6); evaluating all of them is sufficient. Periodizations are evaluated by the same finite-superset procedure in coordinate charts, without deciding a real argument’s integer part. The Gaussian series above gives effective norm bounds: for example, if $n\geq4\Lambda\mu_z$, then $\Lambda^{2n\mu_z}\leq2^{n^2/2}$.
 
-We may now apply Lemma 1 to $f$ in (eq:force). It gives an effective mean-zero solenoidal force $f-\nabla\phi$ with solution $(U,-\phi)$, the same derivative bounds, and the same particle event. The lemma’s pressure correspondence also transfers uniqueness from the original force. Riemann sums with derivative error bounds compute the Fourier coefficients, and the summable tail controls truncation. Neither this procedure nor the raw-force evaluation uses the branch sequence $j_0,j_1,\ldots$. For $t\geq1$ the loader and all its derivatives vanish, so the raw force depends on $M$ and $\nu$ but not on $w$. Its spatial projection at that time has the same independence. This completes the proof of Theorem 1.
+We may now apply Lemma 1 to $f$ in (8). It gives an effective mean-zero solenoidal force $f-\nabla\phi$ with solution $(U,-\phi)$, the same derivative bounds, and the same particle event. The lemma’s pressure correspondence also transfers uniqueness from the original force. Riemann sums with derivative error bounds compute the Fourier coefficients, and the summable tail controls truncation. Neither this procedure nor the raw-force evaluation uses the branch sequence $j_0,j_1,\ldots$. For $t\geq1$ the loader and all its derivatives vanish, so the raw force depends on $M$ and $\nu$ but not on $w$. Its spatial projection at that time has the same independence. This completes the proof of Theorem 1.
 
 **Corollary 1**. *No algorithm decides the fixed particle event for every force description produced by this construction.*
 
@@ -213,7 +213,7 @@ The main particle theorem is already complete. We record two analytic details se
 ### The precise comparison class
 
 Let $\Omega$ be $\mathbb T^3$, $\mathbb R^3$, or $\mathbb R^2\times\mathbb T$. A classical solution on $[0,T]$ has continuous $u$, $u_t$, all spatial derivatives of $u$ through order two, $p$, and $\nabla p$ on the closed time cylinder, and satisfies the equation pointwise. In the noncompact cases we additionally require $$\begin{equation}
-\label{eq:energy-class}
+\tag{10}
  \begin{gathered}
  u\in C([0,T];H^2(\Omega))\cap C^1([0,T];L^2(\Omega)),
  \qquad p\in C([0,T];H^1(\Omega)),\\
@@ -221,7 +221,7 @@ Let $\Omega$ be $\mathbb T^3$, $\mathbb R^3$, or $\mathbb R^2\times\mathbb T$. A
  \end{gathered}
 \end{equation}$$ The Sobolev spaces are periodic in the torus coordinates. On $\mathbb T^3$ the pressure has mean zero; on the noncompact domains its $H^1$ membership fixes the representative, since a nonzero spatial constant is not in $L^2$.
 
-**Lemma 3** (Prescribed motion and uniqueness). *Fix $\nu>0$ and $\Omega\in\{\mathbb T^3,\mathbb R^3,\mathbb R^2\times\mathbb T\}$. Let $U$ be smooth and divergence free on $[0,\infty)\times\Omega$, with $U(0)=0$, and suppose $U$ and $\nabla U$ are bounded on every finite closed time cylinder. In the noncompact cases assume the velocity conditions in (eq:energy-class). Then the force $$\mathcal F_\nu[U]=U_t+(U\cdot\nabla)U-\nu\Delta U$$ has the solution $(u,p)=(U,0)$, unique in the classical class just defined on each finite time interval. Its material trajectories exist uniquely for every finite time. On $\mathbb T^3$, mean-zero $U$ gives mean-zero $\mathcal F_\nu[U]$.*
+**Lemma 3** (Prescribed motion and uniqueness). *Fix $\nu>0$ and $\Omega\in\{\mathbb T^3,\mathbb R^3,\mathbb R^2\times\mathbb T\}$. Let $U$ be smooth and divergence free on $[0,\infty)\times\Omega$, with $U(0)=0$, and suppose $U$ and $\nabla U$ are bounded on every finite closed time cylinder. In the noncompact cases assume the velocity conditions in (10). Then the force $$\mathcal F_\nu[U]=U_t+(U\cdot\nabla)U-\nu\Delta U$$ has the solution $(u,p)=(U,0)$, unique in the classical class just defined on each finite time interval. Its material trajectories exist uniquely for every finite time. On $\mathbb T^3$, mean-zero $U$ gives mean-zero $\mathcal F_\nu[U]$.*
 
 *More generally, if an independently constructed pair $(U,P)$ is a classical solution in the same class for a given force and initial velocity, it is the unique solution for those data in that class. In either noncompact uniqueness statement, the competitor’s gradient bound can be omitted while keeping its bounded velocity and all other conditions. The reference velocity $U$ still has bounded gradient. For smooth $U$, each finite-time material map $\Phi_t$ is a smooth diffeomorphism and satisfies $$U(t,\cdot)=(\partial_t\Phi_t)\circ\Phi_t^{-1},\qquad
  \partial_{tt}\Phi_t(a)
@@ -229,16 +229,16 @@ Let $\Omega$ be $\mathbb T^3$, $\mathbb R^3$, or $\mathbb R^2\times\mathbb T$. A
 
 *Proof.* Substitution proves the residual assertion. For either uniqueness statement, let $(v,p)$ be another solution for the same data, and set $w=v-U$ and $q=p-P$. Subtracting the equations gives $$w_t+(v\cdot\nabla)w+(w\cdot\nabla)U
    =-\nabla q+\nu\Delta w,\qquad \mathop{\mathrm{div}}w=0.$$ On the torus, multiplication by $w$ and periodic integration give $$\begin{equation}
-\label{eq:energy-comparison}
+\tag{11}
  \frac12\frac{d}{dt}\|w\|_2^2+\nu\|\nabla w\|_2^2
  \leq\|\nabla U(t)\|_{\infty,\mathrm{op}}\|w\|_2^2.
 \end{equation}$$ The transport and pressure integrals vanish by incompressibility.
 
 Here are the cutoff details on the other two domains. Let $x'$ denote the noncompact coordinates, choose $0\leq\zeta\leq1$ smooth with compact support, equal to one on $|x'|\leq1$, and set $\zeta_R(x')=\zeta(x'/R)$. Multiply the difference equation by $\zeta_Rw$ and integrate in all coordinates. Integration by parts leaves, besides the term $-\int\zeta_Rw\cdot(w\cdot\nabla)U$, three boundary errors. Their absolute values are at most $$\frac C R\|v\|_\infty\|w\|_2^2,\qquad
  \frac C R\|q\|_2\|w\|_2,\qquad
- \frac {C\nu}R\|\nabla w\|_2\|w\|_2,$$ respectively for transport, pressure, and viscosity. For example, the pressure term is $\int q\nabla\zeta_R\cdot w$ because $\mathop{\mathrm{div}}w=0$. Each displayed norm is uniformly bounded on $[0,T]$ by (eq:energy-class). Also $w\in C^1([0,T];L^2)$ justifies differentiating $\int\zeta_R|w|^2$. Integrate the identity between any two times and then let $R\to\infty$. Dominated convergence applies to the quadratic terms and the error integrals tend to zero. This gives (eq:energy-comparison) in integrated form, equivalently almost everywhere in time. Thus no decay of the pressure beyond the stated $C_tH^1$ condition has been assumed.
+ \frac {C\nu}R\|\nabla w\|_2\|w\|_2,$$ respectively for transport, pressure, and viscosity. For example, the pressure term is $\int q\nabla\zeta_R\cdot w$ because $\mathop{\mathrm{div}}w=0$. Each displayed norm is uniformly bounded on $[0,T]$ by (10). Also $w\in C^1([0,T];L^2)$ justifies differentiating $\int\zeta_R|w|^2$. Integrate the identity between any two times and then let $R\to\infty$. Dominated convergence applies to the quadratic terms and the error integrals tend to zero. This gives (11) in integrated form, equivalently almost everywhere in time. Thus no decay of the pressure beyond the stated $C_tH^1$ condition has been assumed.
 
-On every finite interval the coefficient in (eq:energy-comparison) is bounded. Its integrating factor and $w(0)=0$ imply $w=0$. The equation then gives $\nabla q=0$; the mean-zero or $H^1$ pressure convention gives $q=0$. The estimates use boundedness of $v$ but never a bound on $\nabla v$, which proves the stated competitor extension.
+On every finite interval the coefficient in (11) is bounded. Its integrating factor and $w(0)=0$ imply $w=0$. The equation then gives $\nabla q=0$; the mean-zero or $H^1$ pressure convention gives $q=0$. The estimates use boundedness of $v$ but never a bound on $\nabla v$, which proves the stated competitor extension.
 
 Finally, bounded spatial gradient gives a uniformly Lipschitz vector field on each finite time interval, so the material ODE has unique local solutions. Bounded velocity prevents escape to infinity in finite time. Successive local solutions therefore cover each finite interval, and periodic coordinates descend to their quotients. Solving the same ODE backwards on $[0,t]$ gives the inverse map. Smooth dependence on the initial point proves the diffeomorphism assertion; differentiating the trajectory equation proves the two displayed identities. For the mean assertion, integrate the residual: the integrals of $\Delta U$ and $(U\cdot\nabla)U=\mathop{\mathrm{div}}(U\otimes U)$ vanish on the torus. ◻
 

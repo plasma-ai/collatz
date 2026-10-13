@@ -19,14 +19,14 @@ Our construction follows one complete path from an ordinary machine to a forced 
 The flat metric, positive viscosity, zero fluid data, particle label, and observation strip are all fixed before the machine and input are supplied. The force depends on the finite table and finite input. This is a forced reachability construction; the prescribed velocity supplies existence, and an energy comparison supplies uniqueness for those data. The encoding uses exact real coordinates and makes no finite-precision robustness assertion. The existence result concerns this constructed family of forces, not regularity for arbitrary Navier–Stokes data.
 
 Write $\mathbb T_L^3=(\mathbb R/L\mathbb Z)^3$. We use $$\begin{equation}
-\label{eq:NS}
+\tag{1}
  u_t+(u\cdot\nabla)u=-\nabla p+\nu\Delta u+f,
  \qquad \operatorname{div}u=0,\qquad u(0)=0.
 \end{equation}$$ Pressure is spatially periodic and has mean zero. A classical competitor on a torus has continuous $u,u_t$, spatial derivatives of $u$ through order two, and $p,\nabla p$ on every finite closed time cylinder. The material position of label $a$ solves $\dot X=u(t,X)$, $X(0)=a$. An effective prescription evaluates each requested mixed derivative at computably supplied arguments to prescribed rational error, with effective bounds on compact sets. It specifies every instruction branch, without first running and replaying the distinguished computation.
 
 **Theorem 1.1** (Initialized computation by a solenoidal force). *Fix a positive computable viscosity $\nu$ on the unit flat torus $\mathbb T^3$. There is an algorithm taking a deterministic one-tape machine $M$ with head moves in $\{-1,0,1\}$ and a finite input word $w$ to an effective smooth force $f_{M,w}$ with these properties.*
 
-1.  *The force is divergence free and has zero spatial mean. Equation (eq:NS) has a global smooth solution $(u,p)=(U,0)$, unique in the classical class just specified on every finite time interval.*
+1.  *The force is divergence free and has zero spatial mean. Equation (1) has a global smooth solution $(u,p)=(U,0)$, unique in the classical class just specified on every finite time interval.*
 
 2.  *All mixed derivatives of $U$ and $f_{M,w}$ are globally bounded, and the kinetic energy is uniformly bounded. Both fields have period one for $t\ge1$ and vanish on a neighborhood of every integer time. The period-one mechanism after initialization depends on $M$ alone.*
 
@@ -50,7 +50,7 @@ Let $Q$ be a finite state set, let $H\subseteq Q$ be the halting states, and let
 2.  *The destination control and the written complete symbol determine the preceding control and the read complete symbol.*
 
 *Initialize its work track with a prescribed finite input, its head at zero, and its control at $S_q$, where $q$ is the original initial state. For any integer $r_0\ge2$, put the history frontier at $r_0$, empty history elsewhere, and mark zero at every cell. At the $n$th checkpoint it represents exactly the original configuration after $n$ instructions, and its frontier is at $r_0+n$. If that original instruction has next head position $h'$, the next checkpoint is reached after exactly $$\begin{equation}
-\label{eq:count}
+\tag{2}
  2(r_0+n-h')+4
 \end{equation}$$ local transitions. A nonhalting original run gives an indefinitely defined recorder run, and a halting checkpoint is reached exactly when the original machine halts.*
 
@@ -90,7 +90,7 @@ It remains to show that this reversible table performs the original work. We pro
 
 For a nonhalting instruction, the first row makes exactly the prescribed work write and move. The resulting head position satisfies $$h'=h_n+d_r\le n+1<r_0+n=g.$$ The second row marks $h'$ and starts the scan to the right. There is no other mark and no frontier before $g$. The scan therefore reaches $g$, replaces $P$ by $[r]$, and steps into the empty cell $g+1$. The fifth row puts the new frontier there and starts the return scan. On reaching the unique mark at $h'$, the last row clears it and enters $S_{q_r}$ without moving the work head. Every required rule is defined, and the checkpoint invariant is restored.
 
-There are $g-h'-1$ right-loop transitions, $g-h'$ left-loop transitions, and five other transitions. This gives (eq:count), which is positive and finite. Induction proves continued execution of every nonhalting run. The run reaches a halting checkpoint precisely when its control is $S_q$ with $q\in H$, including the possibility that the original initial state is halting. ◻
+There are $g-h'-1$ right-loop transitions, $g-h'$ left-loop transitions, and five other transitions. This gives (2), which is positive and finite. Induction proves continued execution of every nonhalting run. The run reaches a halting checkpoint precisely when its control is $S_q$ with $q\in H$, including the possibility that the original initial state is halting. ◻
 
 ## A smooth realization by seven shear stages
 
@@ -102,7 +102,7 @@ The only linear maps needed here expand one coordinate by exactly the factor by 
  \mathsf Y(a)(r,s)=(r,s+ar).$$ Each is the unit-time map of a shear. The following estimate uses the sizes of the initial and final offsets, rather than the norms of the four shear matrices separately.
 
 **Lemma 3.1**. *Let $\lambda,h>0$ and suppose that $$|r|,\ |s|,\ |\lambda r|,\ |s/\lambda|\le h.$$ The four shears, in chronological order, $$\begin{equation}
-\label{eq:shears}
+\tag{3}
  \mathsf Y(-\lambda),\quad \mathsf X(\lambda^{-1}-1),\quad
  \mathsf Y(1),\quad \mathsf X(\lambda-1)
 \end{equation}$$ send $(r,s)$ to $(\lambda r,s/\lambda)$. At every intermediate endpoint, and throughout every partially completed shear, both coordinates have absolute value at most $2h$.*
@@ -142,7 +142,7 @@ Write $\mathbb T_L^3=(\mathbb R/L\mathbb Z)^3$, where $L>0$ is rational. In each
 
 4.  *Starting from $(X,z_0)$ with $X\in P_i$, the four scaling stages stay within horizontal sup distance $2h$ of $p_i$. The next stage follows $((1-\theta)p_i+\theta q_i)+d$, where $0\le\theta\le1$ and $|d|_\infty\le h$. The lifting and lowering stages leave $X$ unchanged.*
 
-5.  *For each fixed positive computable $\nu$, the force $f=\partial_tV-\nu\Delta V$ is smooth, mean zero, and solenoidal, with period one and bounded mixed derivatives. Equation (eq:NS) from zero initial velocity has the solution $(u,p)=(V,0)$, with uniformly bounded kinetic energy. This solution is unique among spatially periodic classical solutions for which $u$, its spatial derivatives through order two, $u_t$, $p$, and $\nabla p$ are continuous on each finite closed time cylinder, and $p$ has zero spatial mean at each time.*
+5.  *For each fixed positive computable $\nu$, the force $f=\partial_tV-\nu\Delta V$ is smooth, mean zero, and solenoidal, with period one and bounded mixed derivatives. Equation (1) from zero initial velocity has the solution $(u,p)=(V,0)$, with uniformly bounded kinetic energy. This solution is unique among spatially periodic classical solutions for which $u$, its spatial derivatives through order two, $u_t$, $p$, and $\nabla p$ are continuous on each finite closed time cylinder, and $p$ has zero spatial mean at each time.*
 
 *No separation between a source and a target is required. For $N=0$ the zero velocity has all the asserted properties, with no branch conditions.*
 
@@ -156,7 +156,7 @@ For explicit smooth profiles, set $$E(t)=\begin{cases}e^{-1/t},&t>0,\\0,&t\le0,\
  \qquad S(t)=\frac{E(t)}{E(t)+E(1-t)}.$$ Thus $S=0$ on $(-\infty,0]$ and $S=1$ on $[1,\infty)$. For $a<b\le c<d$, the product $S((t-a)/(b-a))S((d-t)/(d-c))$ is a cutoff supported in $[a,d]$ and equal to one on $[b,c]$. Rational choices and products of these functions give the cutoffs below. Every product involving a chart coordinate is supported strictly inside its chart and is extended by zero, then periodically.
 
 Choose rational collars around the source rectangles, pairwise disjoint and contained in the chart. Do the same independently for the targets. Let $\chi_i^-,\chi_i^+$ be product cutoffs supported in those collars and equal to one on positive neighborhoods of $P_i,Q_i$. Define $$\begin{equation}
-\label{eq:A}
+\tag{4}
  \begin{split}
  A_i^-(x,y)&=\partial_x\bigl((x-p_{i,1})\chi_i^-(x,y)\bigr),\\
  A_i^+(x,y)&=\partial_x\bigl((x-q_{i,1})\chi_i^+(x,y)\bigr).
@@ -164,7 +164,7 @@ Choose rational collars around the source rectangles, pairwise disjoint and cont
 \end{equation}$$ Each has integral zero. It equals one near its own rectangle and zero near every other rectangle of the same family.
 
 Choose distinct rational heights $z_i$ in the vertical chart. Take cutoffs $\gamma_i$ equal to one near $z_i$, with disjoint supports inside that chart, and define $$\begin{equation}
-\label{eq:Z}
+\tag{5}
  Z_i(z)=\partial_z\bigl((z-z_i)\gamma_i(z)\bigr).
 \end{equation}$$ Then $\int Z_i=0$, and near $z_i$ we have $Z_i=1$ and $Z_j=0$ for $j\ne i$. Finitely many heights leave positive rational margins. The segment from $z_0$ to each $z_i$ stays in the chart.
 
@@ -180,9 +180,9 @@ With $e_x,e_y,e_z$ the coordinate unit vectors, define $$\begin{align}
  W_4&=e_y\sum_i Z_i g_i^x,\notag\\
  W_5&=e_x\sum_i(\lambda_i-1)Z_i g_i^y, &
  W_6&=\sum_i Z_i\,(q_i-p_i,0),\notag\\
- W_7&=e_z\sum_i(z_0-z_i)A_i^+.&&\label{eq:fields}
+ W_7&=e_z\sum_i(z_0-z_i)A_i^+.&&\tag{6}
 \end{align}$$ Choose seven successive, disjoint closed intervals inside $(0,1)$ with rational endpoints. A rescaled derivative of $S$ gives a nonnegative smooth pulse $b_j$ of integral one in each interval. Set $$\begin{equation}
-\label{eq:velocity}
+\tag{7}
  V(t,X)=\sum_{j=1}^7 b_j(t)W_j(X),\qquad 0\le t\le1,
 \end{equation}$$ and extend it periodically. The pulses vanish to all orders at their endpoints. The gaps between stages and around the ends of the period make this extension smooth and give $V=0$ near every integer time.
 
@@ -201,7 +201,7 @@ Choose positive rational margins inside the source-mask and target-mask plateaus
 
 ##### The equation and uniqueness.
 
-For $W_1,W_7$, the sole component is vertical and independent of height. For $W_2,\ldots,W_5$, the sole component is independent of its direction of motion. For $W_6$, both horizontal components depend only on height. Thus each $W_j$ is divergence free and has zero self-advection. The derivative representations (eq:A) and (eq:Z) give zero spatial mean. Since at most one pulse is active at a time, these three identities hold for $V$ as well; no cross-stage convection terms occur. It follows that $f=V_t-\nu\Delta V$ is solenoidal and mean zero and that $(V,0)$ solves (eq:NS) with zero initial velocity.
+For $W_1,W_7$, the sole component is vertical and independent of height. For $W_2,\ldots,W_5$, the sole component is independent of its direction of motion. For $W_6$, both horizontal components depend only on height. Thus each $W_j$ is divergence free and has zero self-advection. The derivative representations (4) and (5) give zero spatial mean. Since at most one pulse is active at a time, these three identities hold for $V$ as well; no cross-stage convection terms occur. It follows that $f=V_t-\nu\Delta V$ is solenoidal and mean zero and that $(V,0)$ solves (1) with zero initial velocity.
 
 We prove uniqueness by energy comparison, as in Leray’s analysis of regular solutions [6, Section 18]; the periodic forced calculation is included here. For another solution $v$ in the stated classical class, put $w=v-V$. Subtract the equations and integrate by parts on the torus. The pressure term and transport by $v$ vanish, giving $$\frac12\frac{d}{dt}\|w\|_2^2+\nu\|\nabla w\|_2^2
  \le \|\nabla V\|_{\infty,\mathrm{op}}\|w\|_2^2.$$ The stated regularity justifies these operations on each finite closed time cylinder. Since $w(0)=0$, Gronwall’s inequality gives $w=0$. The remaining pressure gradient vanishes, and the mean-zero pressure normalization gives $p=0$. Smooth periodicity gives uniformly bounded kinetic energy and all derivative bounds. The smooth bounded velocity and spatial derivative also give a unique global material flow.
@@ -228,7 +228,7 @@ We use the positional-coding viewpoint of generalized shifts [7, Lemma 0], keep
  T_a(v)=\frac{d_a+v}{B},\quad I_a=T_a([0,1]).$$ A code lies in its first-symbol interval, and $T_a^{-1}$ removes that symbol. Distinct $I_a$ have gaps at least $1/B$. Distinct two-symbol intervals $T_a(I_b)$ have gaps at least $1/B^2$: if their first symbols differ they lie in separated first-symbol intervals; otherwise the common map $T_a$ scales a first-symbol gap by $1/B$. These assertions concern entire closed intervals, including their endpoints.
 
 If the current head is at $k$, put $L=C(s_{k-1}s_{k-2}\cdots)$ and $R=C(s_ks_{k+1}\cdots)$. For each allowed recorder instruction $(s,a)\mapsto(s',b,d)$, and each possible letter $l$ immediately to the left, use the source rectangle $I_l\times I_a$. On that rectangle the normalized update is $$\begin{equation}
-\label{eq:b-radix-table}
+\tag{8}
 \begin{array}{c|c|c}
  d&(L',R')&\text{full target rectangle}\\\hline
  +1&(T_b(L),T_a^{-1}(R))&T_b(I_l)\times[0,1]\\
@@ -240,37 +240,37 @@ If the current head is at $k$, put $L=C(s_{k-1}s_{k-2}\cdots)$ and $R=C(s_ks_{k+
 
 Let $\mathcal S$ be the finite recorder control set and $N=|\mathcal S|$. Only $S_q$ with $q\in H$ are terminal controls. In particular $F_q$ and $L_q$ are nonterminal even when $q\in H$: recording and returning must finish before the terminal checkpoint. Put $\kappa=1/(32N)$ and $y_0=3/8$. Enumerate the nonterminal controls and place their state squares at $$[c_s,c_s+\kappa]\times[y_0,y_0+\kappa],
  \qquad c_s=1/8+2j\kappa\quad(0\le j<N).$$ Enumerate the terminal controls separately with $c_s=3/4+2j\kappa$. Only as many indices as occur are used in each list. All nonterminal squares lie in $1/8\le x<3/16$, all terminal squares in $3/4\le x<13/16$, and distinct squares have horizontal gaps at least $\kappa$. The physical code is $$\begin{equation}
-\label{eq:b-code}
+\tag{9}
  G_s(L,R)=(c_s+\kappa L,y_0+\kappa R).
-\end{equation}$$ For branch $i=(s,a,l)$, denote its source by $P_i=G_s(I_l\times I_a)$, and its target by $Q_i$, obtained by applying the appropriate row of (eq:b-radix-table) and then $G_{s'}$. Thus its physical map is $$F_i=G_{s'}\circ F_i^{\rm norm}\circ G_s^{-1},\qquad
+\end{equation}$$ For branch $i=(s,a,l)$, denote its source by $P_i=G_s(I_l\times I_a)$, and its target by $Q_i$, obtained by applying the appropriate row of (8) and then $G_{s'}$. Thus its physical map is $$F_i=G_{s'}\circ F_i^{\rm norm}\circ G_s^{-1},\qquad
  DF_i=\operatorname{diag}(\lambda_i,\lambda_i^{-1}),\qquad \lambda_i=B^{-d_i}.$$
 
 **Lemma 4.1** (Separate source and target gaps). *The finite families $(P_i)$ and $(Q_i)$ are separately pairwise positively separated, with gap at least $\kappa/B^2$ in some coordinate for every pair. Their side lengths are positive, rational, and at most $\kappa$. No source–target separation is asserted or needed.*
 
 *Proof.* Different source controls lie in different state squares. Within one control, determinism permits at most one rule for a read letter $a$. Distinct branches therefore differ in $a$ or in $l$, giving the source gap $\kappa/B$.
 
-For targets, different destination controls again give the state-square gap. For one fixed destination control, Lemma 2.1 gives a single incoming displacement $d$. The same lemma says that a written complete letter $b$ determines the preceding control and read complete letter. Consequently two different branches entering that control must differ in $b$ or in $l$. For $d=+1$, the left image has the two-symbol prefix $(b,l)$; for $d=-1$, the right image has prefix $(l,b)$. The previous two-symbol estimate gives gap $\kappa/B^2$. For $d=0$, the two coordinates expose $l$ and $b$ separately, giving gap $\kappa/B$. The full target descriptions in (eq:b-radix-table) prove this for filled rectangles, not only for their tape-code subsets. The side-length claim follows directly from those descriptions. ◻
+For targets, different destination controls again give the state-square gap. For one fixed destination control, Lemma 2.1 gives a single incoming displacement $d$. The same lemma says that a written complete letter $b$ determines the preceding control and read complete letter. Consequently two different branches entering that control must differ in $b$ or in $l$. For $d=+1$, the left image has the two-symbol prefix $(b,l)$; for $d=-1$, the right image has prefix $(l,b)$. The previous two-symbol estimate gives gap $\kappa/B^2$. For $d=0$, the two coordinates expose $l$ and $b$ separately, giving gap $\kappa/B$. The full target descriptions in (8) prove this for filled rectangles, not only for their tape-code subsets. The side-length claim follows directly from those descriptions. ◻
 
 Take $h=\kappa/2$, $z_0=1/2$, and $K=[1/8,13/16]\times[3/8,7/16]$. Use planar charts $(1/32,31/32)$ in both coordinates and vertical chart $(1/8,7/8)$. Each has length strictly less than one. All source and target centers belong to $K$, and $K+[-2h,2h]^2$ lies strictly inside that chart. Theorem 3.2 therefore produces a period-one velocity $V_M$ acting exactly on all these rectangles and on positive neighborhoods of them. This construction uses only the finite recorder table and rational choices; it does not depend on which branches will be visited.
 
 For every branch with nonterminal source and target, both first-coordinate centers are at most $1/4$. Corollary 3.3 then gives throughout its entire period $$\begin{equation}
-\label{eq:b-safe}
+\tag{10}
  x\le1/4+2h=1/4+\kappa\le9/32<1/2.
-\end{equation}$$ Every terminal code has $x\ge3/4$ and hence lies in $O$. The estimate (eq:b-safe) is deliberately applied only to branches whose two ends are nonterminal; the last transition into a terminal checkpoint may enter the detector. No identity rule is added at terminal controls. Such a rule could conflict with an incoming target and is unnecessary for a reachability assertion.
+\end{equation}$$ Every terminal code has $x\ge3/4$ and hence lies in $O$. The estimate (10) is deliberately applied only to branches whose two ends are nonterminal; the last transition into a terminal checkpoint may enter the detector. No identity rule is added at terminal controls. Such a rule could conflict with an incoming target and is unnecessary for a reachability assertion.
 
 ### Loading the fixed label
 
 Initialize the recorder at head zero and control $S_{q_0}$, with the original finite work input, frontier $P$ at cell $2$, history $E$ at every other cell, and every return mark zero. Both complete tape tails are eventually the constant symbol $(\square,E,0)$. If a tail is constant after $r$ symbols, its code equals a finite rational sum plus $B^{-r}d_{(\square,E,0)}/(B-1)$. Hence its initial physical point $P_{\rm in}=(x_{\rm in},y_{\rm in})$ is computed by finite rational arithmetic, including all history and mark tracks.
 
 Choose a smooth periodic function $Z$ with zero integral and $Z=1$ near $z_0=1/2$, for example $Z(z)=\partial_z((z-z_0)\gamma(z))$ with $\gamma=1$ near $z_0$ and supported strictly inside $(0,1)$. Choose nonnegative smooth pulses $\beta_x,\beta_y$ of integral one, supported respectively in $(1/8,3/8)$ and $(5/8,7/8)$. Define on $0\le t\le1$ $$\begin{equation}
-\label{eq:b-loader}
+\tag{11}
  U_{\rm load}(t,x,y,z)=
  \beta_x(t)(x_{\rm in}-1/8)Z(z)e_x+
  \beta_y(t)(y_{\rm in}-3/8)Z(z)e_y.
 \end{equation}$$ The point $a_*$ first travels horizontally from $(1/8,3/8,z_0)$ to $(x_{\rm in},3/8,z_0)$, then vertically in the planar chart to $(x_{\rm in},y_{\rm in},z_0)$. Height stays $z_0$, so $Z=1$ along both segments. If the initial control is nonterminal, this path stays in $x\le1/4$. If it is terminal, the endpoint is already in $O$, as required. Both velocity terms have zero spatial mean and zero self-advection, and their supports in time are disjoint.
 
 Now prescribe $$\begin{equation}
-\label{eq:b-U}
+\tag{12}
  U(t)=\begin{cases}U_{\rm load}(t),&0\le t\le1,\\
                     V_M(t-1),&t\ge1.
        \end{cases}
@@ -278,16 +278,16 @@ Now prescribe $$\begin{equation}
 
 ### Completion of the fluid and observation statements
 
-After loading, the particle is precisely the initial code at height $z_0$. At every initialized microstep before a terminal checkpoint it belongs to one and only one source rectangle: its control and the two first letters select that branch. Equations (eq:b-radix-table) and (eq:b-code), together with Theorem 3.2, send it to exactly the successor recorder code at height $z_0$. This proves the simulation by induction over all microsteps that are defined. The checkpoint induction in Lemma 2.1 verifies every guard between these checkpoints; arbitrary malformed nonterminal tapes are not asserted to have successors.
+After loading, the particle is precisely the initial code at height $z_0$. At every initialized microstep before a terminal checkpoint it belongs to one and only one source rectangle: its control and the two first letters select that branch. Equations (8) and (9), together with Theorem 3.2, send it to exactly the successor recorder code at height $z_0$. This proves the simulation by induction over all microsteps that are defined. The checkpoint induction in Lemma 2.1 verifies every guard between these checkpoints; arbitrary malformed nonterminal tapes are not asserted to have successors.
 
-If the original machine never halts, Lemma 2.1 says that all recorder steps are defined. It also says that each original instruction finishes after the positive finite number $2(2+n-h_{n+1})+4$ of microsteps. In fact this is at least $6$, since $h_{n+1}\le n+1$. Thus the nonhalting run yields infinitely many periods; no accumulation of infinitely many periods in finite time occurs. All control states encountered are nonterminal, so (eq:b-safe) excludes $O$ at every intermediate time, while the loader is safe by construction.
+If the original machine never halts, Lemma 2.1 says that all recorder steps are defined. It also says that each original instruction finishes after the positive finite number $2(2+n-h_{n+1})+4$ of microsteps. In fact this is at least $6$, since $h_{n+1}\le n+1$. Thus the nonhalting run yields infinitely many periods; no accumulation of infinitely many periods in finite time occurs. All control states encountered are nonterminal, so (10) excludes $O$ at every intermediate time, while the loader is safe by construction.
 
 If the machine halts after finitely many original instructions, the finite sum of their finite microstep counts gives a finite period at which the particle reaches a terminal checkpoint, whose code belongs to $O$. If it was initially halted, the loader supplies the hit. A machine with no original instruction at a nonhalting pair is first normalized by the explicit stationary stop transition in Section 2; if its initial state is already halting, only the loader is needed for the hit. We impose no condition on later motion after a hit. This proves both directions of the event equivalence for all real times.
 
 Finally set $$\begin{equation}
-\label{eq:b-force}
+\tag{13}
  f_{M,w}=U_t-\nu\Delta U.
-\end{equation}$$ Since $(U\cdot\nabla)U=0$, substitution proves that $(U,0)$ solves (eq:NS). Differentiation and integration preserve the vanishing divergence and mean, so the force is solenoidal and mean zero. Its smoothness, periodicity after initialization, and mixed-derivative bounds follow from those of $U$. The energy comparison proved in Theorem 3.2 applies on every finite interval also across initialization: the reference gradient is bounded there and no time symmetry is required of a competitor. It gives uniqueness in the stated class. Compactness of the torus and the uniform bound for $U$ give the uniform energy bound and the global material flow.
+\end{equation}$$ Since $(U\cdot\nabla)U=0$, substitution proves that $(U,0)$ solves (1). Differentiation and integration preserve the vanishing divergence and mean, so the force is solenoidal and mean zero. Its smoothness, periodicity after initialization, and mixed-derivative bounds follow from those of $U$. The energy comparison proved in Theorem 3.2 applies on every finite interval also across initialization: the reference gradient is bounded there and no time symmetry is required of a competitor. It gives uniqueness in the stated class. Compactness of the torus and the uniform bound for $U$ give the uniform energy bound and the global material flow.
 
 All state placements, digits, rectangles, and initial rational codes are finite constructions. The effective cutoffs and pulses were proved in Theorem 3.2; the one-time loader uses the same profiles. An approximate time argument near the join may be handled by evaluating both smooth terms using their zero collars. Periodic evaluation uses a finite superset of nearby translates. Thus no exact equality test at a joining time is needed, and no part of the force evaluator follows the particular machine execution. This completes Theorem 1.1.
 
@@ -306,7 +306,7 @@ The complete initialized construction above uses neither of the changes in this 
 Some encodings use a marked work head at a checkpoint. This change has an exact description on all configurations, so it does not require a separate simulation argument.
 
 Let $T$ be the partial transition of Lemma 2.1. Define an involution $J$ on recorder configurations by toggling the mark under the head when the control is $S_q$, and making no change in any other control. The head position, control, work track, and history track remain fixed. Put $$\begin{equation}
-\label{eq:conjugacy}
+\tag{14}
  T_{\mathrm{per}}=J\circ T\circ J,
  \qquad \operatorname{dom}T_{\mathrm{per}}=J(\operatorname{dom}T).
 \end{equation}$$ Only the first and last rows of the table change. The first now reads mark one and writes mark zero before moving to $A_r$. The last preserves mark one while entering $S_q$. All five other rows, including their history guards, are unchanged.

@@ -17,7 +17,7 @@ The planar map need not preserve area. Appending one history letter, for example
 ### The fluid problem and a first result
 
 Let $\mathbb T^3=(\mathbb R/\mathbb Z)^3$ with its flat metric, and fix a positive computable viscosity $\nu$. For an arbitrary fixed positive real $\nu$, the same formulas and conclusions hold, and numerical evaluation is relative to that coefficient. We use $$\begin{equation}
-\label{eq:sheets-ns}
+\tag{1}
  u_t+(u\cdot\nabla)u-\nu\Delta u+\nabla p=f,
  \qquad \operatorname{div}u=0,\qquad u(0)=0.
 \end{equation}$$ An instance is a deterministic machine with finite state set, finite work alphabet with a blank, an initial state, a specified halt set, and a finite input written on an otherwise blank two-sided tape. Its head starts at cell zero. Missing transitions may be interpreted as halting. For a fixed initial label $a$, the material position satisfies $X'(t)=u(t,X(t))$ and $X(0)=a$. The observation asks whether $X(t)\in O$ for some $t\ge0$, where $O$ is a fixed open set.
@@ -110,7 +110,7 @@ Projection generally changes pressure. It supplies no compact-support conclusion
 ##### Effective flat profiles.
 
 For later cutoff formulas put $$\begin{equation}
-\label{eq:p2-step}
+\tag{2}
  \rho(s)=\begin{cases}e^{-1/s},&s>0,\\0,&s\le0,\end{cases}
  \qquad \sigma(s)=\frac{\rho(s)}{\rho(s)+\rho(1-s)}.
 \end{equation}$$ Positive-side derivatives of $\rho$ are polynomials in $1/s$ times $e^{-1/s}$ and extend flatly at zero. The estimate $v^me^{-v}\le(m+k)!v^{-k}$ gives effective error bounds near the seam, and $\rho(s)+\rho(1-s)\ge e^{-2}$. Products, translations, rescalings, and derivatives therefore yield effective cutoffs with all requested derivative bounds. Periodization uses zero collars; at approximate real arguments a finite superset of possible translates is evaluated. No real equality test at a seam or execution of the encoded computation is used.
@@ -137,37 +137,36 @@ The history mechanism follows Bennett’s information-retaining approach (Bennet
 
 ### Local motion and normal compensation
 
-Write $\sigma$ for the effective flat step of (eq:p2-step) and $\theta(s)=\sigma(3s-1)$. All schedules below are finite rescalings of these functions. For an interval $[a,b]$ and margin $\rho>0$, the product $$\sigma\!\left(\frac{x-a+\rho}{\rho/2}\right)
+Write $\sigma$ for the effective flat step of (2) and $\theta(s)=\sigma(3s-1)$. All schedules below are finite rescalings of these functions. For an interval $[a,b]$ and margin $\rho>0$, the product $$\sigma\!\left(\frac{x-a+\rho}{\rho/2}\right)
  \sigma\!\left(\frac{b+\rho-x}{\rho/2}\right)$$ equals one on its $\rho/2$ enlargement and is supported in its $\rho$ enlargement. Products in the coordinates give box cutoffs. The effective flatness estimates in Section 2 justify evaluation of all mixed derivatives across their seams; no equality test at a seam is used.
 
 **Lemma 3.2** (Localized affine motions). *Let $c(t)\in\mathbb R^3$ and a positive diagonal matrix $D(t)$ be smooth effective functions on a compact interval, with $D(t_0)=I$ and $\det D(t)=1$. Put $A=\dot D D^{-1}$. Let $K_0$ be a rectangular box, allowing zero thickness in a coordinate. If an effective smooth compactly supported cutoff $\chi$ equals one on a positive collar of the moving box $K_t=c(t)+D(t)(K_0-c(t_0))$, then $$\begin{equation}
-\label{eq:sa-curl}
+\tag{3}
  V(t,x)=\nabla\times\left\{\chi(t,x)
  \left[\tfrac12\dot c\times(x-c)
        +\tfrac13(A(x-c))\times(x-c)\right]\right\}
 \end{equation}$$ is divergence free and its trajectory from $x_0\in K_0$ is $$\begin{equation}
-\label{eq:sa-affine-path}
+\tag{4}
  x(t)=c(t)+D(t)(x_0-c(t_0)).
 \end{equation}$$ The formula holds on an effective positive neighborhood of $K_0$. Disjoint moving supports allow finitely many such motions to be summed.*
 
 *Proof.* Differentiating $\det D=1$ gives $\operatorname{tr}A=0$. With $Y=x-c$, $$\nabla\times(\dot c\times Y)=2\dot c,\qquad
- \nabla\times((AY)\times Y)=3AY.$$ The second identity follows by expanding the curl and using $\operatorname{div}(AY)=0$. Thus on the plateau $V=\dot c+AY$, and (eq:sa-affine-path) solves its ODE. If $M\ge1$ bounds $\|D\|$ and the collar width is $\eta$, an initial perturbation smaller than $\eta/(2M)$ remains on that plateau. For a finite sequence, decrease this radius by the product of the preceding affine norms. Smooth ODE uniqueness proves the assertion, and disjoint supports prevent interference. ◻
+ \nabla\times((AY)\times Y)=3AY.$$ The second identity follows by expanding the curl and using $\operatorname{div}(AY)=0$. Thus on the plateau $V=\dot c+AY$, and (4) solves its ODE. If $M\ge1$ bounds $\|D\|$ and the collar width is $\eta$, an initial perturbation smaller than $\eta/(2M)$ remains on that plateau. For a finite sequence, decrease this radius by the product of the preceding affine norms. Smooth ODE uniqueness proves the assertion, and disjoint supports prevent interference. ◻
 
 **Lemma 3.3** (Transport of area-changing sheets). *Let $B_i$ and $C_i$, $1\le i\le N$, be two separately positively separated finite families of nondegenerate rational closed rectangles in $(0,1)^2$. Let $F_i:B_i\to C_i$ be the positive diagonal affine map, and let $z_0\in(0,1)$ be rational. There is an effective smooth divergence-free field supported in $(0,1)\times(0,1)^3$ whose time-one map agrees on a positive three-dimensional neighborhood of each $B_i\times\{z_0\}$ with a diagonal affine map restricting to the map $(x,z_0)\mapsto(F_i(x),z_0)$, with normal scale reciprocal to its planar area multiplier. On the sheet, each horizontal coordinate is constant during ascent and descent and is a convex combination of its two endpoint coordinates during the middle stage. The same construction applies in a larger bounded Euclidean region after translations and a choice of separated heights.*
 
 *Proof.* For $N=0$ take zero. Write $p_i,q_i$ for the centers and $w_i^0,w_i^1$ for side-length vectors. In three successive stages, lift to $z_i=1/2+i/[4(N+1)]$, transform there, and lower to $z_0$. During the middle stage, with a flat progress parameter $s\in[0,1]$, put $$p_i(s)=(1-s)p_i+sq_i,\quad w_i(s)=(1-s)w_i^0+sw_i^1,$$ $$D_i(s)=\operatorname{diag}\left(\frac{w_{i1}(s)}{w_{i1}^0},
  \frac{w_{i2}(s)}{w_{i2}^0},
- \frac{w_{i1}^0w_{i2}^0}{w_{i1}(s)w_{i2}(s)}\right).$$ All scales are positive and their product is one. Give the sheets a sufficiently small rational thickness. The reciprocal scale is bounded by $\max_i[\min(1,w_{i1}^1/w_{i1}^0)
-\min(1,w_{i2}^1/w_{i2}^0)]^{-1}$, so an effective positive thickness keeps the middle-stage boxes apart vertically. During lifting use the source separation, and during lowering the target separation. Choose a rational collar smaller than a quarter of the corresponding coordinate gaps and boundary clearances. Lemma 3.2 now supplies the three local motions on disjoint supports, including a positive initial neighborhood. A sheet point has zero normal displacement relative to its center. Its fixed fractional coordinate in the interpolated interval gives $(1-s)x_a+sF_i(x)_a$ in each horizontal direction. Flat stage collars finish the construction. The larger-region version uses exactly the same finite clearance argument. ◻
+ \frac{w_{i1}^0w_{i2}^0}{w_{i1}(s)w_{i2}(s)}\right).$$ All scales are positive and their product is one. Give the sheets a sufficiently small rational thickness. The reciprocal scale is bounded by $\max_i[\min(1,w_{i1}^1/w_{i1}^0) \min(1,w_{i2}^1/w_{i2}^0)]^{-1}$, so an effective positive thickness keeps the middle-stage boxes apart vertically. During lifting use the source separation, and during lowering the target separation. Choose a rational collar smaller than a quarter of the corresponding coordinate gaps and boundary clearances. Lemma 3.2 now supplies the three local motions on disjoint supports, including a positive initial neighborhood. A sheet point has zero normal displacement relative to its center. Its fixed fractional coordinate in the interpolated interval gives $(1-s)x_a+sF_i(x)_a$ in each horizontal direction. Flat stage collars finish the construction. The larger-region version uses exactly the same finite clearance argument. ◻
 
 ### Closing the fluid argument
 
 **Lemma 3.4** (Realization and comparison). *Let $U$ be an effective smooth divergence-free field, $U(0)=0$, on the unit torus or with fixed compact spatial support on $\mathbb R^3$. Assume its mixed derivatives are bounded on each finite time interval. Then $$\begin{equation}
-\label{eq:sa-residual}
+\tag{5}
  f=\partial_tU+(U\cdot\nabla)U-\nu\Delta U
 \end{equation}$$ is an effective prescribed force and $(u,p)=(U,0)$ is a global solution. Its velocity is unique in the applicable comparison classes of Lemma 2.2; pressure is determined with exactly the normalization or additive time function specified there. Uniform mixed-derivative bounds, a time period, fixed compact support, and spatial mean zero pass from $U$ to $f$ when imposed on $U$. The material flow is defined for every finite time.*
 
-*Proof.* The compactly supported field satisfies the whole-space velocity class $C_tH^2\cap C_t^1L^2$ and has bounded velocity and gradient; zero pressure satisfies $C_tH^1$. Thus Lemma [lem:p2-realization] applies in either domain. Derivatives of (eq:sa-residual) are finite sums of products of derivatives of $U$, proving the stated bounds and support. For mean zero use $(U\cdot\nabla)U=\operatorname{div}(U\otimes U)$ and integrate. The effective cutoff formulas and differentiation give the force program. Periodic evaluation uses a finite superset of potentially active translates, including adjoining intervals at a seam. ◻
+*Proof.* The compactly supported field satisfies the whole-space velocity class $C_tH^2\cap C_t^1L^2$ and has bounded velocity and gradient; zero pressure satisfies $C_tH^1$. Thus Lemma 2.2 applies in either domain. Derivatives of (5) are finite sums of products of derivatives of $U$, proving the stated bounds and support. For mean zero use $(U\cdot\nabla)U=\operatorname{div}(U\otimes U)$ and integrate. The effective cutoff formulas and differentiation give the force program. Periodic evaluation uses a finite superset of potentially active translates, including adjoining intervals at a seam. ◻
 
 Two refinements of the whole-space comparison will be used explicitly. Lemma 2.2(ii) permits pressure in $H^1$ modulo spatial constants at each time, without continuity into that norm, when the competing velocity retains $C_tH^2\cap C_t^1L^2$ and finite-interval bounds on velocity and gradient. Its case (i) instead permits omission of the competing-gradient bound when pressure belongs to $C_tH^1$. The compactly supported reference fields below satisfy the hypotheses of both statements. We retain each theorem’s declared comparison class when applying the corresponding case.
 
@@ -186,7 +185,7 @@ Let $\Gamma$ be the work alphabet, $Q$ the states, and $H$ the halt set. Adjoin 
 *Proof.* At a main control, erasing records makes $R$ the head-and-right tape and $L$ the reversed left tape. The first row writes $b$ and saves the lost information in $g$. A stay is complete. For a right move, $b$ has been put on $L$ and $C_+$ transfers the intervening records until the next work symbol is exposed. For a left move, $C_-$ transfers the intervening records from $L$ and finally its first work symbol; that symbol becomes the new head immediately before $b$ after erasure. At finite rule time there are finitely many records and infinitely many work cells in each direction, so every scan finishes. Writes preserve the origin bit.
 
 The complete rule list is $$\begin{equation}
-\label{eq:sa-interleaved-table}
+\tag{6}
 \begin{aligned}
  (M(q,h);\epsilon,a)&\to
  \begin{cases}
@@ -207,7 +206,7 @@ We now prove Theorem 1.1.
 
 *Proof.* For $K=|A\sqcup G|$, use digits $1,3,\ldots,2K-1$ and base $B=2K+2$. Enumerate all $m$ controls by $i=1,\ldots,m$, put $\ell=1/[16(m+1)]$, and use the code $$(\beta_i+\ell E(L),1/4+\ell E(R),1/4),\qquad
  \beta_i=2i\ell+\begin{cases}5/8,&\text{halting},\\1/4,&\text{otherwise}.
- \end{cases}$$ Nonhalt intervals lie in $(1/4,3/8)$ and halt intervals in $(5/8,3/4)$. All prefixes in (eq:sa-interleaved-table) have length at most two; Lemma 3.1 therefore gives source and target gaps at least $\ell/B^2$. Let $N$ be the number of rules. Apply Lemma 3.3, with collar at most $\min(\ell/(4B^2),1/[16(N+1)],1/16)$, to their full closed rectangles. Its normal scale compensates the unequal total prefix lengths. The initial code is rational. A localized curl translation of radius $1/32$ loads it along the segment from the fixed label during $[0,1]$. Repeat the unit rule pulse thereafter. All pulses have zero collars inside the cube and are curls, giving a smooth mean-zero velocity $U$ with $U(0)=0$. Lemma 3.4 supplies the force.
+ \end{cases}$$ Nonhalt intervals lie in $(1/4,3/8)$ and halt intervals in $(5/8,3/4)$. All prefixes in (6) have length at most two; Lemma 3.1 therefore gives source and target gaps at least $\ell/B^2$. Let $N$ be the number of rules. Apply Lemma 3.3, with collar at most $\min(\ell/(4B^2),1/[16(N+1)],1/16)$, to their full closed rectangles. Its normal scale compensates the unequal total prefix lengths. The initial code is rational. A localized curl translation of radius $1/32$ loads it along the segment from the fixed label during $[0,1]$. Repeat the unit rule pulse thereafter. All pulses have zero collars inside the cube and are curls, giving a smooth mean-zero velocity $U$ with $U(0)=0$. Lemma 3.4 supplies the force.
 
 At time $1+k$ induction gives the code after $k$ rules until the first halt. A halt is in the observed arc, including at $t=1$ if initial. For a nonhalting run the loader stays below $1/2$, and every subsequent horizontal coordinate is constant during vertical motion and between its two nonhalt endpoints during the middle stage. Thus the observer is avoided at every time. At rule time $k$ the raw stacks are blank beyond $\max(1,|w|)+2k$ symbols, so this code retains the whole configuration, not merely the event bit. ◻
 
@@ -224,21 +223,21 @@ This proof permits different initial thicknesses because it uses only the finite
 
 ### Records attached to individual work cells
 
-A related recorder keeps a word of history immediately after each work cell. This changes the actual rule cylinders: a stay writes its record on the right, and a right move transfers its newly written history in a separate scan. It is not a renaming of (eq:sa-interleaved-table).
+A related recorder keeps a word of history immediately after each work cell. This changes the actual rule cylinders: a stay writes its record on the right, and a right move transfers its newly written history in a separate scan. It is not a renaming of (6).
 
 Use an origin-tagged work alphabet $\Sigma$, moves $D=\{0,+,-\}$, and an incoming tag $e\in D\sqcup\{*\}$. Extend halt states by idle instructions. The controls are $C(q,e),F(p),G(p)$; the distinct records are $\gamma(q,e,a)$, all outside $\Sigma$; write $\mathcal G$ for their alphabet. Initialize at $C(q_0,*)$ with stacks $\square^\infty$ and $w\square^\infty$, where $w$ includes the permanent origin tag. At a main control with head at $j$, its invariant is $$L=\operatorname{rev}(a_{j-1}W_{j-1})
    \operatorname{rev}(a_{j-2}W_{j-2})\cdots,
  \qquad R=a_jW_j\,a_{j+1}W_{j+1}\cdots,$$ where every $W_i$ is a finite record word, initially empty. For an instruction writing $b$ and retaining its record $g$, the main update changes $a_jW_j$ to $bgW_j$. The $F$ scan transfers the whole record word $gW_j$ before exposing the next work cell; the $G$ scan transfers the previous cell’s reversed record and then its work symbol. Thus every instruction finishes in finitely many positive steps and gives the stated invariant. Erasing records and using the origin tag recovers the original tape.
 
 If $\delta(q,a)=(p,b,d)$ and $g=\gamma(q,e,a)$, use $$\begin{equation}
-\label{eq:sa-cell-records-3}
+\tag{7}
 \begin{array}{ll}
  d=0:&(C(q,e);\epsilon,a)\to(C(p,0);\epsilon,bg),\\
  d=+:&(C(q,e);\epsilon,a)\to(F(p);b,g),\\
  d=-:&(C(q,e);\epsilon,a)\to(G(p);\epsilon,bg).
 \end{array}
 \end{equation}$$ For each record $g'$ and work symbol $a'$, add $$\begin{equation}
-\label{eq:sa-cell-records-4}
+\tag{8}
 \begin{array}{ll}
  (F(p);\epsilon,g')\to(F(p);g',\epsilon),&
  (F(p);\epsilon,a')\to(C(p,+);\epsilon,a'),\\
@@ -252,7 +251,7 @@ The sources are separated by their tested top symbols. Image cylinders into $C(p
 **Theorem 5.2** (Input shifts and periodic full-box motion). *This recorder gives an effective smooth general force on $\mathbb R^3$ with fixed compact spatial support, period one from $t=0$, and all mixed derivatives bounded. Its zero-data solution is globally smooth with uniformly bounded energy. The particle starting at the origin has first coordinate greater than $2$ at some time exactly when the machine halts. Uniqueness holds for smooth velocities in $C_tH^2\cap C_t^1L^2$ with velocity and gradient bounded on finite intervals, and pressure in $H^1$ modulo constants at each time. Pressure is determined modulo a function of time.*
 
 *Proof.* Take odd digits and base $B=2|\Sigma\sqcup\mathcal G|+1$, where $\mathcal G$ is the record alphabet. Put $l_0=E(\square^\infty)$ and $r_0=E(w\square^\infty)$. Give $C(q_0,*)$ offset zero, other nontrigger controls distinct offsets $-4,-8,\ldots$, and trigger controls $C(q,d)$ with $q$ halting and $d\in D$ offsets $4,8,\ldots$. Encode by $$\begin{equation}
-\label{eq:sa-cell-records-5}
+\tag{9}
  (o_s-l_0+E(L),-r_0+E(R),0).
 \end{equation}$$ The initial code is exactly zero. For every rule use its two prefix rectangles, with scales $\lambda_1=B^{|v|-|v'|}$, $\lambda_2=B^{|w|-|w'|}$ and $\lambda_3=(\lambda_1\lambda_2)^{-1}$. Lemma 5.1 acts on the entire box $R^-\times[-1,1]$, sending it to $R^+\times[-\lambda_3,\lambda_3]$. The encoded central sheet returns to the same plane $z=0$ on successive periods; the full box thickness generally changes. One may take margin $B^{-m_*}/10$, where $m_*$ is the maximum prefix length, and heights $4(Z+1)i$ as in that lemma. Periodize the resulting pulse from time zero; the time collars give $U(0)=0$. Lemma 3.4 and its pointwise $H^1$ pressure refinement give the equation and uniqueness.
 
@@ -272,7 +271,7 @@ All segment-to-stationary-center squared distances and boundary clearances have 
 Widths may be interpolated exponentially or linearly. With padded plateaus, either choice gives an effective positive initial neighborhood by the finite products of affine norms. A cutoff that equals one only on the closed moving rectangle still proves the same formula there, including its boundary, but by itself asserts no exterior neighborhood. We shall state explicitly when such a closed-rectangle implementation is being retained. The empty-family case uses the zero field. ◻
 
 **Lemma 6.2** (Invariant-plane lift). *Let $b(t,r)$ be an effective smooth planar field, periodic on $\mathbb T^2$ or compactly supported in $\mathbb R^2$, with bounded mixed derivatives. Let $h$ be smooth effective with bounded derivatives, $h(z_0)=0$ and $h'(z_0)=1$. Then $$\begin{equation}
-\label{eq:sa-lift}
+\tag{10}
  U(t,r,z)=(h'(z)b_1,h'(z)b_2,-h(z)\operatorname{div}_r b)
 \end{equation}$$ is divergence free and carries exactly the planar flow on $z=z_0$. The choice $h(z)=\sin(2\pi z)/(2\pi)$ for $z_0=0$ gives a mean-zero unit-torus field. The choice $h=(z-z_0)\chi(z)$, with $\chi=1$ near $z_0$ and compact support, gives compact support on $\mathbb R^3$ when $b$ is compactly supported, or a mean-zero torus field when $h$ is supported in one vertical chart. Time periods and mixed-derivative bounds are preserved.*
 
@@ -296,7 +295,7 @@ A delimiter lets a finite left work word sit above its history. A marker on the 
  \end{cases}$$ It also places $\star$ before $R'$. The $D_i$ scan transfers $|L'|$ work symbols until $\#$ is exposed, inserts $h_i$ below it, and enters $U_{q^+(i)}$. Exactly $|L'|$ reverse transfers restore $L'$, and the marker-removal rule finishes the step. This proves the count and tape invariant, including the new blank at the left boundary. Record displacements recover the absolute head position.
 
 The complete rules are $$\begin{equation}
-\label{eq:sa-delimiter-table}
+\tag{11}
 \begin{aligned}
  (N_q;\epsilon,a)&\to(D_i;b,\star),&&d=+,\\
  (N_q;\epsilon,a)&\to(D_i;\epsilon,\star b),&&d=0,\\
@@ -323,7 +322,7 @@ Three useful choices of observation follow from this same delimiter mechanism. O
 
 *The repeated pulse uses only the machine; a separate loader uses the input. All formulas allow arbitrary fixed positive real viscosity as a parameter; absolute computability uses computable viscosity.*
 
-*Proof.* *The third processor.* For a branch $i$ of (eq:sa-delimiter-table), replace its normal rule by a rule that performs the same tape update but enters a fresh state $B_i$ without pushing $\star$, followed by $(B_i;\epsilon,\epsilon)\to(D_i;\epsilon,\star)$. Use exactly the other rows of that table. Every $B_i$ has one incoming and one outgoing rule. Into $D_i$ its new entry has right top $\star$, whereas loop entries have ordinary right top, so the previous full-cylinder inverse proof remains valid. On every full source cylinder, the composite of the two new rules equals the old normal rule. This proves the exact relationship, and the machine-step count is now $2|L'|+4$.
+*Proof.* *The third processor.* For a branch $i$ of (11), replace its normal rule by a rule that performs the same tape update but enters a fresh state $B_i$ without pushing $\star$, followed by $(B_i;\epsilon,\epsilon)\to(D_i;\epsilon,\star)$. Use exactly the other rows of that table. Every $B_i$ has one incoming and one outgoing rule. Into $D_i$ its new entry has right top $\star$, whereas loop entries have ordinary right top, so the previous full-cylinder inverse proof remains valid. On every full source cylinder, the composite of the two new rules equals the old normal rule. This proves the exact relationship, and the machine-step count is now $2|L'|+4$.
 
 *Codes and placement.* Use odd digits and base $B=2m+1$, where $m$ is the relevant full alphabet size. Apply Lemma 3.1 in the following state rectangles. For the first row take the halt square $[7/10,4/5]^2$. For the $M$ other controls take centers $(1/8+(2j+1)/(8M),1/4)$, $0\le j<M$, and half-side $1/(16M)$. For the second row take the halt rectangle $[3/4,7/8]\times[1/4,1/2]$ and other rectangles $$[1/8+j/(4M),1/8+j/(4M)+1/(8M)]\times[1/4,1/2].$$ For the third row give the halt control the square centered at $(7/8,1/2)$ of side $1/16$, and the other $M$ controls squares centered at $(i/[2(M+1)],1/2)$, $1\le i\le M$, of side $1/[8(M+1)]$. The first two nonhalt families lie in $(0,1/2)^2$, respectively $(0,1/2)\times(0,1)$; the third lies in the latter open rectangle. In each case the full source and target rectangle families are separately separated by the proved cylinder checks and digit gaps.
 
@@ -342,7 +341,7 @@ A fixed initial code can instead load the input through an ordinary prefix rule.
  d=-:&(q;c,a)\to(F_j;\epsilon,\diamond cb),\quad c\in\Gamma,\\
      &(q;\sharp,a)\to(F_j;\sharp,\diamond\square b).
 \end{array}$$ Every alternative, including initialization, has its own $j$ and history letter $h_j$, and $q(j)=q'$. Complete the table by $$\begin{equation}
-\label{eq:sa-prefix-insertion-scans}
+\tag{12}
 \begin{array}{ll}
  (F_j;c,\epsilon)\to(F_j;\epsilon,c),&c\in\Gamma,\\
  (F_j;\sharp,\epsilon)\to(G_{q(j)};\sharp h_j,\epsilon),\\
@@ -378,8 +377,7 @@ At a ready control $A_q$ use stacks $L\#H\square^\infty$ and $R\#\square^\infty$
  (S_r;\#,\epsilon)\to(T_{q'(r)};\#\rho_r,\epsilon),\\
  (T_q;\epsilon,c)\to(T_q;c,\epsilon),&c\in\Gamma,\\
  (T_q;\epsilon,J)\to(A_q;\epsilon,\epsilon).
-\end{array}$$ The full alphabet is $\Gamma_{\rm full}=\Gamma\sqcup\{\#,J\}
-\sqcup\{\rho_r\}_r$, with all added symbols distinct. There is no work rule from $A_h$. The work rule updates the finite tape interval, adjoining a blank exactly when a move crosses one of its ends. After pushing $J$, the $S_r$ scan transfers the updated left word, inserts $\rho_r$ below its delimiter, and the $T_q$ scan restores it and removes $J$. Hence one step takes $4+2|L'|$ rules and leaves $R'$ nonempty. All finite scans terminate. Sources at $A_q$ are separated by the scanned symbol and the displayed additional boundary test. Each $P_r$ has one incoming rule. Images into $S_r$ have right top $J$ or an ordinary letter; images into $T_q$ have left prefix $\#\rho_r$ or an ordinary letter. Each $A_q$ has one marker-removal entry. These observations prove source and image separation for arbitrary tails, as well as the initialized halt equivalence.
+\end{array}$$ The full alphabet is $\Gamma_{\rm full}=\Gamma\sqcup\{\#,J\} \sqcup\{\rho_r\}_r$, with all added symbols distinct. There is no work rule from $A_h$. The work rule updates the finite tape interval, adjoining a blank exactly when a move crosses one of its ends. After pushing $J$, the $S_r$ scan transfers the updated left word, inserts $\rho_r$ below its delimiter, and the $T_q$ scan restores it and removes $J$. Hence one step takes $4+2|L'|$ rules and leaves $R'$ nonempty. All finite scans terminate. Sources at $A_q$ are separated by the scanned symbol and the displayed additional boundary test. Each $P_r$ has one incoming rule. Images into $S_r$ have right top $J$ or an ordinary letter; images into $T_q$ have left prefix $\#\rho_r$ or an ordinary letter. Each $A_q$ has one marker-removal entry. These observations prove source and image separation for arbitrary tails, as well as the initialized halt equivalence.
 
 **Theorem 7.5** (Finite windows and a fixed slab). *This processor gives an effective smooth mean-zero force on the unit torus, periodic of period one for $t\ge1$, with every mixed derivative bounded. Its zero-data solution is globally smooth, unique in the classical periodic class, and has uniformly bounded energy. The particle from $(1/4,1/4,1/4)$ enters $\{x:1/2<x_1<3/4\}$ exactly when the machine halts. A general residual force with pressure zero or a solenoidal projected force with its accompanying pressure may be chosen; both give the same velocity. The repeated pulse depends only on the table and the loader on the input.*
 
@@ -420,11 +418,11 @@ Add a pair of equal-size loader squares centered at $(1/2,1/2)$ and $$y_{\rm in}
 
 Apply Lemma 3.3 to this family, including the loader. More explicitly, if there are $N$ pairs, choose heights $h_i=1/2+i/[4(N+1)]$. Write $F_i$ for the affine map of pair $i$. For its horizontal scale factors $\lambda_{ia}$ let $$\Lambda=\max(\{1\}\cup\{\lambda_{ia}:1\le i\le N,\ a=1,2\}),\quad
  \Lambda_z=\max_i[\min(1,\lambda_{i1})\min(1,\lambda_{i2})]^{-1}.$$ If $g$ is the minimum of $1$, horizontal boundary clearances, and the positive within-family coordinate-separating gaps, take horizontal source padding $g/(10\Lambda)$ and vertical half-thickness $1/[40(N+1)\Lambda_z]$. The linear horizontal scale $1-s+s\lambda_{ia}$ and reciprocal normal scale keep endpoint padding at most $g/10$ and middle-stage half-thickness at most one tenth of the height gap. The moving supports are consequently separate inside the cube. Use ascent, transformation, descent switches on $[1/8,2/8]$, $[3/8,5/8]$, $[6/8,7/8]$. The curl formula gives a mean-zero periodic velocity with zero collars at integer times. Its central-sheet horizontal path is $$\begin{equation}
-\label{eq:sa-loader-convex-path}
+\tag{13}
        (1-s)y+sF_i(y).
 \end{equation}$$ Lemma 3.4 supplies the force, with pressure zero.
 
-The first period loads the input. Thereafter each period performs the next primitive rule. After $r$ ordinary steps $|H|=r$, so the sample time after $k$ steps is $1+\sum_{r=0}^{k-1}(2r+3)=(k+1)^2$. A halt code lies in the observed arc, also when $k=0$. If the machine does not halt, all endpoints after loading have first coordinate below $1/4$, while the initial one is $1/2$. Equation (eq:sa-loader-convex-path) excludes the observed arc at every intermediate time. History displacements recover the absolute head index, and removing $H,M_L$ recovers the tape. All branch and loader data were prepared from finite input, with no run computed. ◻
+The first period loads the input. Thereafter each period performs the next primitive rule. After $r$ ordinary steps $|H|=r$, so the sample time after $k$ steps is $1+\sum_{r=0}^{k-1}(2r+3)=(k+1)^2$. A halt code lies in the observed arc, also when $k=0$. If the machine does not halt, all endpoints after loading have first coordinate below $1/4$, while the initial one is $1/2$. Equation (13) excludes the observed arc at every intermediate time. History displacements recover the absolute head index, and removing $H,M_L$ recovers the tape. All branch and loader data were prepared from finite input, with no run computed. ◻
 
 ## History tracks and return scans
 
@@ -490,7 +488,7 @@ Since $|h_n|\le n$, $T_n>h_n$. The compute rule marks $h_n$; the outgoing scan r
 The two initial pointer positions remain distinct: the $a=2$ initialization uses two more local steps per ordinary instruction than $a=1$, by the exact count in Lemma 8.2.
 
 To encode $G$, enumerate every applicable control and full triple $(v_{-1},v_0,v_1)$. These triples include every tested and edited cell and partition the domain into finitely many cylinders. The left and right source prefixes have lengths $1$ and $2$. If the move is $\ell$ and the edited triple is $\widetilde v$, the target prefixes are $$\begin{equation}
-\label{eq:sa-neighbor-prefixes}
+\tag{14}
  L'=(\widetilde v_{\ell-j})_{1\le j\le\ell+1},\qquad
  R'=(\widetilde v_{\ell+j-1})_{1\le j\le2-\ell}.
 \end{equation}$$ The old free tails at indices $-2,-3,\ldots$ and $2,3,\ldots$ remain unchanged and ordered. Thus each image is a full cylinder; distinct images are disjoint by injectivity. Lemma 3.1 consequently gives full separated source and target rectangles, with linear parts $\operatorname{diag}(B^{-\ell},B^\ell)$ when state-square scales agree.
@@ -504,7 +502,7 @@ To encode $G$, enumerate every applicable control and full triple $(v_{-1},v_0,v
 *The repeated field depends only on the table; only the loader uses the input. Neither force is required to decay or be solenoidal. The same formulas are effective relative to arbitrary fixed real positive viscosity.*
 
 *Proof.* For the torus use $a=2$, odd digits, base $B=2|\Gamma|+1$, and $\lambda=1/(16|\mathcal S|)$. Enumerating each type from zero, assign corners $$b_s=(1/8+2j\lambda,1/4)\quad(s\notin\mathcal H),\qquad
- b_s=(5/8+2j\lambda,1/4)\quad(s\in\mathcal H).$$ Use the code $b_s+\lambda(E(L),E(R))$. The nonhalt squares lie in $0<x<1/4$ and the halt squares in $1/2<x<7/8$. For Euclidean space use $a=1$, base $B=2|\Gamma|$ and digits $0,2,\ldots,B-2$. Give halt controls offsets $-2,-4,\ldots$ and all others offsets $2,4,\ldots$, writing $H(s)$ for the offset. Use $(H(s)+E(L),E(R))$. Zero digits can put codes on rectangle boundaries; our maps are exact on the full closed rectangles. Nonhalt rectangles lie in $x\ge2$, and halt codes have $x<0$. In each construction the prefixes in (eq:sa-neighbor-prefixes) give the separated rectangles required for planar routing.
+ b_s=(5/8+2j\lambda,1/4)\quad(s\in\mathcal H).$$ Use the code $b_s+\lambda(E(L),E(R))$. The nonhalt squares lie in $0<x<1/4$ and the halt squares in $1/2<x<7/8$. For Euclidean space use $a=1$, base $B=2|\Gamma|$ and digits $0,2,\ldots,B-2$. Give halt controls offsets $-2,-4,\ldots$ and all others offsets $2,4,\ldots$, writing $H(s)$ for the offset. Use $(H(s)+E(L),E(R))$. Zero digits can put codes on rectangle boundaries; our maps are exact on the full closed rectangles. Nonhalt rectangles lie in $x\ge2$, and halt codes have $x<0$. In each construction the prefixes in (14) give the separated rectangles required for planar routing.
 
 Here are explicit choices retaining the two all-time avoidance bounds. Let $N$ be the number of rectangle pairs. In the torus chart park at $$p_i=(x_*,i/(N+1)),\qquad
  x_*={\tfrac12}\min(\{1/4\}\cup\{c_{i1},d_{i1}\}),$$ where $c_i,d_i$ are endpoint centers. A bend with $0<x<1/4$ can be chosen off the forbidden lines as follows: choose its abscissa below all vertical forbidden abscissae and $1/4$, then its positive ordinate below $1$ and below all positive values of the other lines there. All segments stay in the chart; when both endpoints are nonhalt their centers stay below $1/4$. Let $\rho$ be the minimum of $1$, endpoint half-sides, boundary clearances, and squared distances from each segment to stationary centers. Half-side $\epsilon=\rho/10$ gives disjoint translation supports because $3\sqrt2\epsilon<\rho\le\sqrt\rho$. In Euclidean space park on the horizontal axis to the right of every endpoint and of $2$. For a transfer use a bend $(m,m^2)$, where the integer $m\ge2$ exceeds the Cauchy root bounds of all polynomials obtained by restricting forbidden lines to that parabola. Each polynomial is nonzero of degree at most two, so this terminates. A rational $\epsilon<1$, below every endpoint half-side and one tenth of the minimum squared segment clearance, gives disjoint supports. A branch joining nonhalt rectangles has centers at least $2$ throughout.
@@ -678,7 +676,7 @@ The first processor keeps a finite left tape word above a delimiter and hides th
 
 **Lemma 10.3** (Finite left word and a subsequent history sweep). *The delimiter-history table of Lemma 7.1, with $(N_q,D_i,U_q,\star)$ renamed $(P_q,T_i,U_q,\diamond)$, applies to any finite halt set $H$ by omitting its normal rules at every $q\in H$. It simulates one machine transition in exactly $2|L'|+3$ instructions, with $L'$ the updated finite left word, and has separately disjoint full source and image cylinders. Starting with an empty left word, $|L_j|\le j$ after $j$ machine transitions.*
 
-*Proof.* The displayed renaming is bijective and changes no write, displacement or top-letter guard in (eq:sa-delimiter-table); it therefore conjugates the partial maps on all their cylinders. Allowing several halt states only omits their normal rules. The inverse distinctions at transfer, history-insertion and restoration states are unchanged, so the full-domain proof of Lemma 7.1 applies to this extension. That lemma also gives the initialized simulation and the exact count. The finite left word increases in length by at most one per ordinary transition, hence $|L_j|\le j$. Displacement records recover the absolute head position. It lies in $[-j,j]$ after $j$ transitions, and every nonblank work cell lies in $[-j,|w|+j]$: each step writes at the old head and moves by at most one. These bounds recover the finite tape content in addition to the halting event. ◻
+*Proof.* The displayed renaming is bijective and changes no write, displacement or top-letter guard in (11); it therefore conjugates the partial maps on all their cylinders. Allowing several halt states only omits their normal rules. The inverse distinctions at transfer, history-insertion and restoration states are unchanged, so the full-domain proof of Lemma 7.1 applies to this extension. That lemma also gives the initialized simulation and the exact count. The finite left word increases in length by at most one per ordinary transition, hence $|L_j|\le j$. Displacement records recover the absolute head position. It lies in $[-j,j]$ after $j$ transitions, and every nonblank work cell lies in $[-j,|w|+j]$: each step writes at the old head and moves by at most one. These bounds recover the finite tape content in addition to the halting event. ◻
 
 The bottom history tail may be $\#^\infty$, $\square^\infty$, or a reserved letter $h_*\square^\infty$. None changes a rule: the history scan stops at the exposed delimiter. More precisely, on the invariant sets reached from these starts, replace the bottom tail while retaining the finite record list. This replacement commutes with every instruction. The following applications choose the tail according to their loading geometry; the symbolic inverse and count remain those just proved.
 
@@ -805,7 +803,7 @@ Fix the source symbols at $-1,0,1$ and the label wherever a row is defined. The 
 Use the gapped coding of Lemma 3.1. For an alphabet $\Sigma$ of size $m$, the notation in this section is $$c(S)=E(S),\qquad b(v)=E(v),\qquad I_v=I(v).$$ Thus $c(vS)=b(v)+B^{-|v|}c(S)$, and eventually constant codes are rational. The lemma supplies injectivity and closed-prefix gaps for each digit convention listed below, including zero-digit boundary codes.
 
 Choose a positive diagonal affine map $E_s$ from $[0,1]^2$ onto a state rectangle, with the state rectangles pairwise disjoint. The configuration code is $E_s(c(L),c(R))$. Every prefix rule prescribes the positive diagonal affine map $$\begin{equation}
-\label{eq:sb-coded-map}
+\tag{15}
  E_s\big(b(\alpha)+B^{-|\alpha|}u,
           b(\beta)+B^{-|\beta|}v\big)
  \longmapsto
@@ -813,9 +811,9 @@ Choose a positive diagonal affine map $E_s$ from $[0,1]^2$ onto a state rectangl
           b(\beta')+B^{-|\beta'|}v\big).
 \end{equation}$$ This equality holds for every $(u,v)\in[0,1]^2$. Separately disjoint symbolic cylinder families therefore give separately disjoint closed rectangle families, not merely separated initialized code points.
 
-**Lemma 10.10** (Exact equivalence of code conventions). *If two encodings use the same prefix table, possibly after a bijective renaming of letters and states, the map that sends each encoded state and pair of words to its other encoding conjugates the partial updates on their entire coded domains. On every branch, both extensions in (eq:sb-coded-map) retain precisely the two tail coordinates. Changes of base, digits, or state rectangles require no identification of the surrounding fluid motions.*
+**Lemma 10.10** (Exact equivalence of code conventions). *If two encodings use the same prefix table, possibly after a bijective renaming of letters and states, the map that sends each encoded state and pair of words to its other encoding conjugates the partial updates on their entire coded domains. On every branch, both extensions in (15) retain precisely the two tail coordinates. Changes of base, digits, or state rectangles require no identification of the surrounding fluid motions.*
 
-*Proof.* The encodings are injective by the gap argument, so the indicated map and inverse are well defined on the coded sets. Applying one branch replaces exactly its two prefixes, leaving both words’ tails unchanged in either convention; the two possible compositions therefore yield the same encoded output. Equation (eq:sb-coded-map) proves the stronger full-rectangle identity in each encoding. This is a conjugacy of the specified partial symbolic dynamics; the separately given interpolation paths establish their respective all-time fluid events. ◻
+*Proof.* The encodings are injective by the gap argument, so the indicated map and inverse are well defined on the coded sets. Applying one branch replaces exactly its two prefixes, leaving both words’ tails unchanged in either convention; the two possible compositions therefore yield the same encoded output. Equation (15) proves the stronger full-rectangle identity in each encoding. This is a conjugacy of the specified partial symbolic dynamics; the separately given interpolation paths establish their respective all-time fluid events. ◻
 
 The encoding is also part of the loading argument. A zero blank digit can put the fixed initial point on a prefix boundary. Odd positive digits instead put eventually constant codes strictly inside their prefix intervals, leaving room for a reserved loading rectangle. The following choices record the two possibilities for the applications below.
 
@@ -849,9 +847,9 @@ For the additive-margin realization choose $$H_3=\max_{i,\pm}h_{i3}^\pm,\qquad
 
 The normal scale has an explicit symbolic meaning. For an unscaled state interval $[o_s,o_s+1]$ and a prefix rule, the horizontal factors are $$\lambda_1=B^{|\alpha|-|\alpha'|},\qquad
  \lambda_2=B^{|\beta|-|\beta'|},\qquad
- \lambda_3=(\lambda_1\lambda_2)^{-1}.$$ Source thickness $[-1,1]$ and target thickness $[-\lambda_3,\lambda_3]$ therefore satisfy Lemma [lem:sb-boxes]. A code lies at height zero at every instruction boundary, so it lies in the next source box regardless of the previous target thickness. No invariant three-dimensional neighborhood of the code set is asserted.
+ \lambda_3=(\lambda_1\lambda_2)^{-1}.$$ Source thickness $[-1,1]$ and target thickness $[-\lambda_3,\lambda_3]$ therefore satisfy Lemma 5.1. A code lies at height zero at every instruction boundary, so it lies in the next source box regardless of the previous target thickness. No invariant three-dimensional neighborhood of the code set is asserted.
 
-The same proof permits the following two concrete choices of collars and stage times. These choices change the interpolating field, while preserving its proved endpoint map and observer estimate. For the odd-digit left-word code let $m_*$ be the largest prefix length and take relative padding $\eta_*=B^{-m_*}/4$. Enlarge every moving box by a factor $1+\eta_*$. Endpoint horizontal widths are at most $1$, so a separating gap loses at most $\eta_*$ and stays positive. The heights $$Z_i=4(1+\eta_*)\max_j\{1,\lambda_{j3}\}\,i$$ separate the middle-stage vertical extents. Use three successive ramps $r_j(t)=r(3t-j+1)$, where $r(v)=\rho(v-1/4)/(\rho(v-1/4)+\rho(3/4-v))$ and $\rho$ is the flat function in (eq:p2-step). These are exactly the three lift, change, and lower stages of the proof, with geometric shape interpolation. For the boot-window code use instead $\gamma=B^{-m_*}$, additive padding $\gamma/4$, and private heights $4(R+1)i$, $R=\max(1,\max_i\lambda_{i3})$, on three equal stages with progress $\sigma(3v-1)$. Both choices meet the same disjoint-neighborhood proof, including every closed-box boundary point.
+The same proof permits the following two concrete choices of collars and stage times. These choices change the interpolating field, while preserving its proved endpoint map and observer estimate. For the odd-digit left-word code let $m_*$ be the largest prefix length and take relative padding $\eta_*=B^{-m_*}/4$. Enlarge every moving box by a factor $1+\eta_*$. Endpoint horizontal widths are at most $1$, so a separating gap loses at most $\eta_*$ and stays positive. The heights $$Z_i=4(1+\eta_*)\max_j\{1,\lambda_{j3}\}\,i$$ separate the middle-stage vertical extents. Use three successive ramps $r_j(t)=r(3t-j+1)$, where $r(v)=\rho(v-1/4)/(\rho(v-1/4)+\rho(3/4-v))$ and $\rho$ is the flat function in (2). These are exactly the three lift, change, and lower stages of the proof, with geometric shape interpolation. For the boot-window code use instead $\gamma=B^{-m_*}$, additive padding $\gamma/4$, and private heights $4(R+1)i$, $R=\max(1,\max_i\lambda_{i3})$, on three equal stages with progress $\sigma(3v-1)$. Both choices meet the same disjoint-neighborhood proof, including every closed-box boundary point.
 
 **Lemma 11.1** (Storage and delivery for a bounded observer). *Suppose the horizontal source and target rectangles for a prefix table lie in state bands $[o_s,o_s+1]\times[0,1]$, where the unique halting band has $o_h=0$ and every other band has $o_s\ge3$. Give source boxes half-height $$h=\frac1{1+\sum_j\lambda_{j3}}$$ and target boxes half-height $h\lambda_{j3}$. An effective divergence-free pulse implements their determinant-one affine maps in $7N$ slots. Every trajectory from a box whose source and target bands are nonhalting avoids $\mathcal O=(-1,2)\times(-1,2)\times(-1,1)$ throughout the pulse.*
 
@@ -898,11 +896,11 @@ For the trigonometric variants put $$U(X,z,t)=\left(\cos(2\pi z)b(X,t),
 
 A correct time-one instruction map does not yet prove a halting event. We must locate the initial code, make the particle reach it from a fixed label, and exclude the detector during every intermediate motion of a nonhalting computation. We now prove Theorem 10.2 by giving the actual placement and checking the event for each of its rows.
 
-*Proof of Theorem 10.2.* We specify the geometric data and check the all-time events in three groups. Whenever one halting patch is specified, first merge the halting states as allowed above; this preserves the event, including initial halting. The positive digit gaps remain valid at every closed rectangle edge. In every case equation (eq:sb-coded-map) makes the time-one map equal to the complete symbolic rule on its entire prefix rectangle. For boxes and moving sheets, the stated affine formula holds on a three-dimensional neighborhood. For an invariant-plane construction, planar routing gives the formula on a planar neighborhood, and the lift reproduces that motion exactly on its invariant plane; no prescribed affine map off that plane is inferred. Smooth flat collars allow the chosen pulse to be repeated every unit interval while preserving $U(0)=0$.
+*Proof of Theorem 10.2.* We specify the geometric data and check the all-time events in three groups. Whenever one halting patch is specified, first merge the halting states as allowed above; this preserves the event, including initial halting. The positive digit gaps remain valid at every closed rectangle edge. In every case equation (15) makes the time-one map equal to the complete symbolic rule on its entire prefix rectangle. For boxes and moving sheets, the stated affine formula holds on a three-dimensional neighborhood. For an invariant-plane construction, planar routing gives the formula on a planar neighborhood, and the lift reproduces that motion exactly on its invariant plane; no prescribed affine map off that plane is inferred. Smooth flat collars allow the chosen pulse to be repeated every unit interval while preserving $U(0)=0$.
 
-*Euclidean full boxes.* For left-word boxes use Lemma 10.3 with initial stacks $\#^\infty,w\square^\infty$, the odd-digit base $2m+2$, and state offsets $o_s$ given by distinct positive multiples of $3$ for nonhalting labels and distinct negative multiples for halting main labels. The spatial code is $(o_s+c(L),c(R),0)$. Use the relative-padding private-height construction following Lemma [lem:sb-boxes], and load the rational initial code from the origin by a localized straight translation during $[0,1]$. A cutoff with a unit-box plateau and a larger compact support suffices. At a halt the first coordinate is at most $-2$. On every nonhalting instruction both endpoint centers have first coordinate at least $3$, while the first half-width is at most $1/2$ throughout the period. The entire path is therefore positive in that coordinate. A nonhalting loading segment is nonnegative. This proves the first row.
+*Euclidean full boxes.* For left-word boxes use Lemma 10.3 with initial stacks $\#^\infty,w\square^\infty$, the odd-digit base $2m+2$, and state offsets $o_s$ given by distinct positive multiples of $3$ for nonhalting labels and distinct negative multiples for halting main labels. The spatial code is $(o_s+c(L),c(R),0)$. Use the relative-padding private-height construction following Lemma 5.1, and load the rational initial code from the origin by a localized straight translation during $[0,1]$. A cutoff with a unit-box plateau and a larger compact support suffices. At a halt the first coordinate is at most $-2$. On every nonhalting instruction both endpoint centers have first coordinate at least $3$, while the first half-width is at most $1/2$ throughout the period. The entire path is therefore positive in that coordinate. A nonhalting loading segment is nonnegative. This proves the first row.
 
-For right-word boxes use Lemma 10.5, even digits in base $2m$ with blank digit zero, offsets $-2j$ for the $j$th halting state and $2j$ for the $j$th other state, both numbered from $1$. The initial code is $(o_{q_0},b(w\square\#),0)$. The full-box data have unit source half-height and reciprocal target half-height, and use exactly the additive-gap construction of Lemma [lem:sb-boxes]. Initialize by the same lemma for one translated unit cube with all scales equal to one. Its initial and final centers have height zero, although the loading path rises and descends; its first coordinate still interpolates from zero to the initial code. Halting gives first coordinate at most $-1$. Nonhalting rule centers are at least $2$ and half-widths at most $1/2$, excluding $x_1<-1/2$ at all times.
+For right-word boxes use Lemma 10.5, even digits in base $2m$ with blank digit zero, offsets $-2j$ for the $j$th halting state and $2j$ for the $j$th other state, both numbered from $1$. The initial code is $(o_{q_0},b(w\square\#),0)$. The full-box data have unit source half-height and reciprocal target half-height, and use exactly the additive-gap construction of Lemma 5.1. Initialize by the same lemma for one translated unit cube with all scales equal to one. Its initial and final centers have height zero, although the loading path rises and descends; its first coordinate still interpolates from zero to the initial code. Halting gives first coordinate at most $-1$. Nonhalting rule centers are at least $2$ and half-widths at most $1/2$, excluding $x_1<-1/2$ at all times.
 
 For tagged storage use Lemma 10.6, digits $1,4,\ldots,3m-2$ in base $3m$, and offsets $o_s=3\operatorname{index}(s)$ with the halting main state indexed zero. Use the thin boxes and $7N$-slot storage pulse of Lemma 11.1. Load from $(-4,0,0)$ by three localized translations through $$(-4,0,0),\quad(-4,0,6),\quad a_{\rm in}+(0,0,6),\quad a_{\rm in}.$$ Take unit-box plateaus and margin $1/4$ for these loading pulses. A nonhalting initial code has first coordinate at least $3$, so the vertical loading legs are outside the observation box and the horizontal leg is at height $6$. The storage lemma excludes it on every later nonhalting period. At a halting code both horizontal coordinates belong to $(0,1)$ and the height is zero, so the code lies strictly inside the observation box.
 
@@ -962,7 +960,7 @@ Use the frontier recorder of Lemma 10.8 throughout this section. Its frontier s
 Choose the combined alphabet $\mathcal A$ of the recorder, of size $m$. Give its letters the even digits $g_a=0,2,\ldots,2m-2$, with the fully blank combined letter first. We will use either $B=2m$ or $B=2m+1$. For a tape $v$ whose head is at its relative index zero, set $$x=\sum_{j\ge1}g_{v_{-j}}B^{-j},\qquad
  y=\sum_{j\ge0}g_{v_j}B^{-j-1},\qquad
  I_a=[g_a/B,(g_a+1)/B].$$ These are the gapped codes of Section 10.7. A state $s$ is placed at $(o_s+x,y,0)$ for a specified offset $o_s$. If a rule reads $a$, writes $b$, moves by $d$, and enters $s'$, its coordinate map relative to the source and target offsets is $$\begin{equation}
-\label{eq:p2:rapid-rectangle-rules}
+\tag{16}
 \begin{array}{c|c|c}
  d&\text{source rectangle}&(x',y')\\\hline
  1 &[0,1]\times I_a&((g_b+x)/B,\ By-g_a)\\
@@ -984,7 +982,7 @@ The code also retains absolute, rather than only head-relative, configuration in
 
 *In each case the particle enters the detector at some real time if and only if the machine halts. The repeated part of the prescription depends only on the machine; the input appears only in a one-time loading pulse.*
 
-*Proof.* Let $R_i,R_i'$ be the planar source and target rectangles in (eq:p2:rapid-rectangle-rules), with centers $c_i,c_i'$ and first scale $\lambda_i$. All their side lengths are at most one. If there are no instructions, use the zero repeated field and the same loader described below. Empty pairwise margin tests are omitted for a singleton family.
+*Proof.* Let $R_i,R_i'$ be the planar source and target rectangles in (16), with centers $c_i,c_i'$ and first scale $\lambda_i$. All their side lengths are at most one. If there are no instructions, use the zero repeated field and the same loader described below. Empty pairwise margin tests are omitted for a singleton family.
 
 For the first realization choose $B=2m$. Put terminal offsets at $4,7,10,\ldots$ and all other offsets at $-4,-7,-10,\ldots$. Choose private heights $h_i=4i$. On four successive quarters of a unit period, perform the following autonomous motions, each with flat progress from zero to one:
 
@@ -1008,8 +1006,8 @@ For the second realization choose $B=2m+1$, nonterminal offsets $3,6,9,\ldots$, 
      \operatorname{diag}(\lambda_i^\Theta,\lambda_i^{-\Theta},1)\\
  \text{lower}&c_i^1+6i(1-\Theta)e_3&
      \operatorname{diag}(\lambda_i,\lambda_i^{-1},1),
-\end{array}$$ where $\Theta$ is $\vartheta$ rescaled to the active third. The proof of Lemma [lem:sb-boxes] applies to these exact data: horizontal gaps separate the collars during lift and lowering, while height gaps six separate vertical half-widths $1+\epsilon$ during transfer. The localized field is explicitly $$\begin{equation}
-\label{eq:p2:rapid-moving-box}
+\end{array}$$ where $\Theta$ is $\vartheta$ rescaled to the active third. The proof of Lemma 5.1 applies to these exact data: horizontal gaps separate the collars during lift and lowering, while height gaps six separate vertical half-widths $1+\epsilon$ during transfer. The localized field is explicitly $$\begin{equation}
+\tag{17}
  \sum_i\operatorname{curl}_X\left[
  \chi_i\left\{\frac{\dot c_i\times(X-c_i)}2+
        \frac{(\dot L_iL_i^{-1}(X-c_i))\times(X-c_i)}3\right\}\right].
@@ -1026,11 +1024,11 @@ All rectangles, cutoffs, scales and finite branch fields are computed from the f
 The preceding constructions repeat a time-dependent pulse. We now make that repetition part of an autonomous divergence-free field: a third coordinate runs through the phases of a planar Hamiltonian motion. The observer is restricted to a quiet clock window, so transient transport paths cannot give false detections. An onto scalar time change then starts the fluid from rest and makes its force decay.
 
 **Theorem 14.1**. *At fixed positive computable viscosity, a deterministic one-tape machine and finite input effectively determine a smooth mean-zero general force on the unit torus such that, for every $k\ge0$ and spatial multi-index $\beta$, $$\begin{equation}
-\label{eq:sa-autonomous-force-class}
+\tag{18}
  \|\partial_t^k\partial_x^\beta f(t)\|_\infty
        \le C_{k,\beta}(1+t)^{-1}.
 \end{equation}$$ Its zero-data Navier–Stokes solution is globally smooth and unique in the classical periodic comparison class, with uniformly bounded kinetic energy and mean-zero pressure. For the fixed label and open set $$\begin{equation}
-\label{eq:sa-autonomous-event}
+\tag{19}
  y_*=(1/2,1/2,1/4),\qquad
  \mathcal O=\{(x_1,x_2,z):1/2<x_1<1,\ 0<z<1/8\},
 \end{equation}$$ its material trajectory enters $\mathcal O$ exactly when the machine halts. Samples encode the full machine computation through the first halt, or indefinitely if there is none. The prescription uses only the finite table and input; arbitrary fixed real positive viscosity is allowed as a relative coefficient.*
@@ -1042,20 +1040,20 @@ Normalize to one halt state $q_f$ and a total nonhalt table. Add a fresh initial
                   \times\{0,1\}.$$ The main controls are $B_q$; the other controls are $A_r,R_r,N_q,L_q$. At a main checkpoint the work track represents the ordinary tape, all return marks vanish, and a rightward frontier follows the finite history block. One ordinary step writes and moves the work head, marks its new position, records the instruction at the frontier, advances that frontier, and returns to the marked position. Lemma 10.8 proves this cycle and its full-domain inverse with every nonfrontier guard. In particular each target control has a fixed incoming displacement and the written whole symbol determines its incoming instruction. These are the precise hypotheses used for the reciprocal rectangles below.
 
 Initialize at $B_{q_I}$, head zero, with the input work tape, all marks zero, history frontier $\mathtt F$ at cell two and $\mathtt e$ elsewhere. At the $n$th ordinary checkpoint, after primitive count $m_n$, the work configuration is the normalized machine’s $n$th configuration, records occupy cells $2,\ldots,n+1$, and the frontier is at $n+2$. If $h_{n+1}$ is the new work-head position, the same lemma gives $$\begin{equation}
-\label{eq:sa-autonomous-count}
+\tag{20}
        m_{n+1}-m_n=2(n+2-h_{n+1})+4.
 \end{equation}$$ Thus each ordinary step takes finitely many positive primitive steps. The fresh state $q_I$ occurs only at the initial ordinary checkpoint, and at least one ordinary step precedes any halt. In a nonhalting run no positive primitive sample has main control $B_{q_f}$ or $B_{q_I}$.
 
 ### Reciprocal rectangle maps
 
 Use odd digits and base $K=2|\Sigma|+1$ in Lemma 3.1. For a tape relative to its head let $x=E(\sigma_{-1}\sigma_{-2}\cdots)$ and $y=E(\sigma_0\sigma_1\cdots)$, and encode by $o_r+(x,y)$. The two internal initial coordinates $x_{\rm in},y_{\rm in}$ are rational. Choose $$\begin{equation}
-\label{eq:sa-autonomous-offsets}
+\tag{21}
  o_{B_{q_I}}=(-x_{\rm in},-y_{\rm in}),\qquad
  o_{B_{q_f}}=(2,0),\qquad o_r=(-3j,0)\quad(j=1,2,\ldots)
 \end{equation}$$ for the remaining controls. The initial code is zero, and the closed state squares $o_r+[0,1]^2$ are disjoint.
 
 For an instruction $(r,\eta)\mapsto(r',\beta,d)$ write $h_\sigma(v)=(d(\sigma)+v)/K$. The normalized branches are $$\begin{equation}
-\label{eq:sa-autonomous-branches}
+\tag{22}
 \begin{array}{ll}
  d=0:&(x,h_\eta(v))\mapsto(x,h_\beta(v)),\\
  d=1:&(x,h_\eta(v))\mapsto(h_\beta(x),v),\\
@@ -1075,21 +1073,21 @@ The area-preserving requirement rules out the simultaneous contraction used in L
 *Proof.* Choose a positive rational margin $\epsilon$ at most one quarter of a positive coordinate-separating gap for each pair in each family; for empty pair lists take $\epsilon=1$. The enlarged families stay disjoint. Choose rational $D_0$ larger than $\epsilon$ plus every source or target half-side. Take an integer $G\ge1$ so that within each family the scaled centers $Gc_i$ and $G\widehat c_i$ are more than $10D_0$ apart in the sup norm. Choose parking centers $e_i$ more than $10D_0$ apart from one another and from all these scaled centers. A sufficiently distant row with spacing $20D_0$ does this effectively.
 
 Use affine paths $$\begin{equation}
-\label{eq:sa-autonomous-moving-box}
+\tag{23}
  X\mapsto C_i(\xi)+\operatorname{diag}(a_i(\xi),a_i(\xi)^{-1})(X-c_i).
 \end{equation}$$ First translate centers simultaneously $c_i\to Gc_i$, keeping shapes fixed; any coordinate separation can only increase. Next move one rectangle at a time to $e_i$. At those parking centers change $a_i$ from $1$ to $\lambda_i$. Each half-side stays between its endpoint values and hence below $D_0-\epsilon$. Move the target-shaped rectangles one at a time to $G\widehat c_i$, then translate centers simultaneously down to $\widehat c_i$. In this last phase the target separations stay valid down to scale one. During source evacuation, occupied centers are scaled source centers or parking centers. During target delivery, every source has already been evacuated, and occupied centers are parking centers or scaled target centers. Each such mixed family has separation greater than $10D_0$ by the choices above. Thus arbitrary intersections between the original source and target families never place two occupied rectangles at the same location. The obstacle family for each transfer consists of every other currently occupied rectangle, wherever it is in that phase.
 
 For a one-at-a-time transfer, put a closed square of sup radius $4D_0$ around every stationary center. These obstacles are disjoint, and the transfer endpoints are outside them. Follow the straight segment, replacing any portion inside one obstacle by a boundary detour in a fixed orientation. Entry and exit points solve rational linear inequalities, so all waypoints are rational. A tangent contact, a corner contact without entry, or a segment already on the boundary needs no detour: it already has the required clearance. A segment crossing the interior has rational first and last intersection points, found by clipping its rational parameter interval against the four rational side inequalities. A fixed clockwise boundary arc between those points uses only rational corners. The obstacles are separated, so each detour misses every other obstacle. The moving center remains at sup distance at least $4D_0$ from all stationary centers; both enlarged rectangles have radius less than $D_0$, proving separation throughout.
 
 Schedule the finitely many submotions in successive equal slots inside $[1/3,2/3]$, using a flat step for each segment and scale change. This smooths time without changing any path or clearance. Let $\chi_i$ equal one on a positive collar of the moving rectangle and be supported in its $\epsilon$ enlargement. With $Y=X-C_i$, set $$\begin{equation}
-\label{eq:sa-autonomous-hamiltonian}
+\tag{24}
  \mathcal H=\sum_i\chi_i\left(
        \dot C_{i1}Y_2-\dot C_{i2}Y_1
                   +\frac{\dot a_i}{a_i}Y_1Y_2\right),\qquad
  V=(\partial_{X_2}\mathcal H,-\partial_{X_1}\mathcal H).
-\end{equation}$$ The supports are disjoint. On rectangle $i$ the field is $\dot C_i+\operatorname{diag}(\dot a_i/a_i,-\dot a_i/a_i)(X-C_i)$, so (eq:sa-autonomous-moving-box) solves its ODE exactly. The same formula holds on a positive initial neighborhood by the plateau and finite affine norm bounds. Smooth ODE uniqueness identifies the motion. A rational support bound follows from the finite endpoint and waypoint list plus $D_0+1$. Every operation is effective finite geometry and the fixed flat step, proving the lemma. ◻
+\end{equation}$$ The supports are disjoint. On rectangle $i$ the field is $\dot C_i+\operatorname{diag}(\dot a_i/a_i,-\dot a_i/a_i)(X-C_i)$, so (23) solves its ODE exactly. The same formula holds on a positive initial neighborhood by the plateau and finite affine norm bounds. Smooth ODE uniqueness identifies the motion. A rational support bound follows from the finite endpoint and waypoint list plus $D_0+1$. Every operation is effective finite geometry and the fixed flat step, proving the lemma. ◻
 
-Apply this lemma to (eq:sa-autonomous-branches). With $I_\eta=h_\eta([0,1])$, the normalized target rectangles for moves $0,1,-1$ are, respectively, $[0,1]\times I_\beta$, $I_\beta\times[0,1]$, and $[0,1]\times h_\gamma(I_\beta)$. Their side lengths are exactly those of their source rectangles multiplied by $(1,1)$, $(K^{-1},K)$, and $(K,K^{-1})$. Adding the respective state offsets verifies the compatibility equation for every branch. The branch list is nonempty because of the fresh initial state. Choose rational $M>1$ so that its support, controlled paths, and all state squares lie in $(-M,M)^2$. We now have one complete planar transition pulse with its own proof of area preservation; no third-dimensional strain has been used.
+Apply this lemma to (22). With $I_\eta=h_\eta([0,1])$, the normalized target rectangles for moves $0,1,-1$ are, respectively, $[0,1]\times I_\beta$, $I_\beta\times[0,1]$, and $[0,1]\times h_\gamma(I_\beta)$. Their side lengths are exactly those of their source rectangles multiplied by $(1,1)$, $(K^{-1},K)$, and $(K,K^{-1})$. Adding the respective state offsets verifies the compatibility equation for every branch. The branch list is nonempty because of the fresh initial state. Choose rational $M>1$ so that its support, controlled paths, and all state squares lie in $(-M,M)^2$. We now have one complete planar transition pulse with its own proof of area preservation; no third-dimensional strain has been used.
 
 ### The spatial clock and the observation window
 
@@ -1098,40 +1096,40 @@ Set $\kappa=1/(16M)$ and $T(X)=(1/2,1/2)+\kappa X$. All relevant geometry lies a
 For an explicit vertical clock choose a flat step $\theta$ that is zero on $(-\infty,1/3]$ and one on $[2/3,\infty)$. Put $$\psi(s)=(1-\theta(16(s-1/8)))
              (1-\theta(16(-s-1/8))),\qquad
  b(x_1,x_2)=\psi(x_1-1/2)\psi(x_2-1/2),$$ periodize $b$, and set $w(x_1,x_2)=b(x_1,x_2)-b(x_1-1/2,x_2)$. The bump is one on $[3/8,5/8]^2$ and supported in $(5/16,11/16)^2$. Its half-period translate has disjoint support, so $w=1$ on all scaled state squares and controlled paths, and $\int w=0$. The autonomous field $$\begin{equation}
-\label{eq:sa-autonomous-W}
+\tag{25}
  W=(\widetilde V_1,\widetilde V_2,w)
 \end{equation}$$ is divergence free and mean zero. Write $\Psi_\tau$ for its global smooth flow on the torus.
 
 From $(T(X),1/4)$ with $X$ in a source rectangle, the clock increases at speed one and the horizontal coordinates follow its prescribed path with planar phase $\xi=1/4+\tau$. After that pulse, the horizontal target stays fixed while the clock passes from $z=0$ to $z=1/4$. The entire path has $w=1$, so this description solves the autonomous ODE. Thus at unit times the map performs one primitive transition and returns the clock to $1/4$. If $X_j$ is the primitive configuration code, induction gives $$\begin{equation}
-\label{eq:sa-autonomous-samples}
+\tag{26}
        \Psi_j(y_*)=(T(X_j),1/4)
 \end{equation}$$ through halt or indefinitely in a nonhalting run. Along these controlled paths, $z=1/4+\tau\pmod1$. Hence for every positive such $j$, in the window $$\begin{equation}
-\label{eq:sa-autonomous-window}
+\tag{27}
                   j-1/4<\tau<j-1/8
-\end{equation}$$ the horizontal coordinate is exactly $T(X_j)$ and $0<z<1/8$. If the machine halts, its primitive arrival index is positive and its halt square has first offset $2$, so this window meets $\mathcal O$. If it never halts, the clock test in (eq:sa-autonomous-event) holds only in these windows. At their positive samples the control is neither $B_{q_I}$ nor $B_{q_f}$, hence its square has first offset $-3k$, $k\ge1$, and $T(X_j)_1<1/2$. This excludes all false detections, regardless of where intermediate transport paths pass. The samples at $m_n$ encode the normalized work configuration. Discarding its initial stay step recovers the supplied machine’s computation. Count the records to recover $n$, including $n=0$ at initialization. The frontier has absolute position $n+2$; subtracting its decoded head-relative index recovers the absolute head position. The work track then gives the absolute tape configuration.
+\end{equation}$$ the horizontal coordinate is exactly $T(X_j)$ and $0<z<1/8$. If the machine halts, its primitive arrival index is positive and its halt square has first offset $2$, so this window meets $\mathcal O$. If it never halts, the clock test in (19) holds only in these windows. At their positive samples the control is neither $B_{q_I}$ nor $B_{q_f}$, hence its square has first offset $-3k$, $k\ge1$, and $T(X_j)_1<1/2$. This excludes all false detections, regardless of where intermediate transport paths pass. The samples at $m_n$ encode the normalized work configuration. Discarding its initial stay step recovers the supplied machine’s computation. Count the records to recover $n$, including $n=0$ at initialization. The frontier has absolute position $n+2$; subtracting its decoded head-relative index recovers the absolute head position. The work track then gives the absolute tape configuration.
 
 ### Starting from rest while covering all internal time
 
 Use the scalar profile $$\begin{equation}
-\label{eq:sa-autonomous-profile}
+\tag{28}
  A_0(t)=\frac{t}{(1+t)^2}=(1+t)^{-1}-(1+t)^{-2}
 \end{equation}$$ and prescribe $$\begin{equation}
-\label{eq:sa-autonomous-force}
+\tag{29}
  f=A_0'W+A_0^2(W\cdot\nabla)W-\nu A_0\Delta W.
-\end{equation}$$ Then $(u,p)=(A_0W,0)$ solves the forced equation and has $u(0)=0$. In contrast, $A_0'(0)=1$ gives $f(0)=W$; the force need not vanish at zero. All three terms have zero spatial mean, using $(W\cdot\nabla)W=\operatorname{div}(W\otimes W)$. Lemma [lem:p2-realization] gives uniqueness in the periodic comparison class. Since $0\le A_0\le1/4$, the kinetic energy is at most $\|W\|_2^2/32$.
+\end{equation}$$ Then $(u,p)=(A_0W,0)$ solves the forced equation and has $u(0)=0$. In contrast, $A_0'(0)=1$ gives $f(0)=W$; the force need not vanish at zero. All three terms have zero spatial mean, using $(W\cdot\nabla)W=\operatorname{div}(W\otimes W)$. Lemma 2.2 gives uniqueness in the periodic comparison class. Since $0\le A_0\le1/4$, the kinetic energy is at most $\|W\|_2^2/32$.
 
 For explicit derivative bounds put $B_{r,k}=r(r+1)\cdots(r+k-1)$, with $B_{r,0}=1$. The $k$th derivative of $(1+t)^{-r}$ has absolute value $B_{r,k}(1+t)^{-r-k}$. Writing $$a_k=B_{1,k}+B_{2,k},\quad b_k=B_{2,k}+2B_{3,k},\quad
  c_k=B_{2,k}+2B_{3,k}+B_{4,k},$$ and letting $M_{0,\beta},M_{1,\beta},M_{2,\beta}$ be the sup norms of the spatial $\beta$ derivatives of $W,(W\cdot\nabla)W,\Delta W$, respectively, gives $$\|\partial_t^k\partial_x^\beta f(t)\|_\infty
  \le (b_kM_{0,\beta}+c_kM_{1,\beta})(1+t)^{-2-k}
-              +\nu a_kM_{2,\beta}(1+t)^{-1-k}.$$ This proves (eq:sa-autonomous-force-class) at every order, including time zero, and supplies the sharper derivativewise decay as well.
+              +\nu a_kM_{2,\beta}(1+t)^{-1-k}.$$ This proves (18) at every order, including time zero, and supplies the sharper derivativewise decay as well.
 
 The material flow is $$\begin{equation}
-\label{eq:sa-autonomous-material}
+\tag{30}
  F(t,y)=\Psi_{S(t)}(y),\qquad
  S(t)=\int_0^t A_0(s)\,ds=\log(1+t)+(1+t)^{-1}-1.
 \end{equation}$$ Differentiation proves the formula. Since $A_0(t)>0$ for $t>0$ and $S(t)\to\infty$, this clock is continuous and strictly increasing from zero onto $[0,\infty)$. Every finite autonomous event and every sample $S^{-1}(j)$ therefore occur at finite physical time. The established window equivalence proves the theorem.
 
-All finite tables, initial geometric tails, rectangle offsets, clearances, waypoints, and scaling constants are effective. The Hamiltonian cutoff uses only rescaled flat steps and positive rational margins, and its periodization has known zero collars. The remaining force operations are finite differentiation and the rational profile (eq:sa-autonomous-profile). The input affects the initial-state translation in (eq:sa-autonomous-offsets); no list of executed states is used. At every finite time the material map is a smooth diffeomorphism, with $u=\partial_tF\circ F^{-1}$ and $\partial_t^2F=(\nu\Delta u-\nabla p+f)\circ F$, as follows by differentiating its trajectory equation.
+All finite tables, initial geometric tails, rectangle offsets, clearances, waypoints, and scaling constants are effective. The Hamiltonian cutoff uses only rescaled flat steps and positive rational margins, and its periodization has known zero collars. The remaining force operations are finite differentiation and the rational profile (28). The input affects the initial-state translation in (21); no list of executed states is used. At every finite time the material map is a smooth diffeomorphism, with $u=\partial_tF\circ F^{-1}$ and $\partial_t^2F=(\nu\Delta u-\nabla p+f)\circ F$, as follows by differentiating its trajectory equation.
 
 ## References
 

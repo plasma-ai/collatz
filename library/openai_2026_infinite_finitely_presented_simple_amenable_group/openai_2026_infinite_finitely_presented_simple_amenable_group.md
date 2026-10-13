@@ -9,7 +9,7 @@ We construct an infinite finitely presented simple amenable group, giving a posi
 ## Introduction
 
 A discrete group $G$ is *amenable* if, for every finite $K\subseteq G$ and every $\varepsilon>0$, there is a nonempty finite $D\subseteq G$ such that $$\begin{equation}
-\label{eq:folner-introduction}
+\tag{1}
  |gD\mathbin{\triangle}D|<\varepsilon |D|
  \qquad(g\in K).
 \end{equation}$$ It is *simple* if its only normal subgroups are the trivial group and $G$, and *finitely presented* if $G\cong F(S)/\langle\!\langle R\rangle\!\rangle$ for finite sets of generators $S$ and relator words $R$. We address the existence problem asking whether these three properties can hold together in an infinite group.
@@ -44,7 +44,7 @@ The polygons have edges on level lines of $$x,\quad y,\quad y-\lambda x,\quad x-
 
 Strict area comparison supplies spare pieces. It implies that $A_m=[F_m,F_m]$ is infinite, perfect, and simple (Theorem 3.3). The remaining proof has three parts.
 
-1.  *Amenability.* For a fixed finite collection of exchanges, we build partition boundaries from marked segments on allowable lines. One random field selects subdivision points on each line, and a second selects the segments between them. The fields are correlated over a range of scales in the conjugate embedding. The correlations make bounded translations inexpensive in total variation while keeping individual fluctuations small. Prescribed mean values force the chart-edge intersections to be marked and the chart boundaries to be barriers on an event of arbitrarily high probability. On that event every partition cell stays in a translation chart, so its image has the same shape. Uniform matchings between cells of the same shape convert the partition laws into finitely supported almost invariant group measures, and then into the Følner sets in (eq:folner-introduction) (Theorem 4.1).
+1.  *Amenability.* For a fixed finite collection of exchanges, we build partition boundaries from marked segments on allowable lines. One random field selects subdivision points on each line, and a second selects the segments between them. The fields are correlated over a range of scales in the conjugate embedding. The correlations make bounded translations inexpensive in total variation while keeping individual fluctuations small. Prescribed mean values force the chart-edge intersections to be marked and the chart boundaries to be barriers on an event of arbitrarily high probability. On that event every partition cell stays in a translation chart, so its image has the same shape. Uniform matchings between cells of the same shape convert the partition laws into finitely supported almost invariant group measures, and then into the Følner sets in (1) (Theorem 4.1).
 
 2.  *Finite generation of the multiplier.* We prove that the Schur multiplier $H_2(A_m;\mathbb Z)$ is finitely generated once $m$ is sufficiently large. An ordered-embedding complex gives homological stability for $F_m$ in the needed degrees. A symmetric monoidal category of polygons then reduces its stable homology to translation homology of integer-valued polygonal functions. Such functions are detected by finitely many translation types of corner data, giving the required algebraic finiteness. An argument using a fixed finite bank of reserved tracks transfers the result to $A_m$ (Theorem 5.1).
 
@@ -64,7 +64,7 @@ We first construct the group to which the three main arguments will apply. Four 
 ### A quadratic ring and four directions
 
 Put $$\tau=\frac{1+\sqrt5}{2},\qquad \mathcal O=\mathbb Z[\tau].$$ The conjugate embedding sends $\tau$ to $\bar\tau=(1-\sqrt5)/2$; a bar on a vector means conjugation in each coordinate. The unit $\tau$ satisfies $|\bar\tau|=\tau^{-1}$. Choose a positive integer $a$, to be fixed below, and put $\lambda=\tau^a$. Our four linear forms are $$\begin{equation}
-\label{eq:four-forms}
+\tag{2}
  \ell_1(x,y)=x,\quad \ell_2(x,y)=y,\quad
  \ell_3(x,y)=y-\lambda x,\quad
  \ell_4(x,y)=x-\lambda y.
@@ -78,7 +78,7 @@ Put $$\tau=\frac{1+\sqrt5}{2},\qquad \mathcal O=\mathbb Z[\tau].$$ The conjugate
 
 3.  *The image of $\mathcal O$ under $z\mapsto(z,\bar z)$ is a lattice in $\mathbb R^2$. There are absolute constants $C,c>0$ such that, for every integer $n\ge1$ and every interval $J$ of $n$ consecutive integers, the points $\{i\tau\bmod1:i\in J\}$ have largest circular gap at most $C/n$; any two distinct points in this set have circular distance at least $c/n$.*
 
-*Proof.* The coefficient determinants of pairs in (eq:four-forms) belong, up to sign, to $\{1,\lambda,1-\lambda^2\}$. The first two are units in $\mathcal O$. Since the reciprocal of a nonzero algebraic integer $v$ is $\bar v/N(v)$, a common positive integer denominator gives the asserted $D$. The group $D^{-1}\mathcal O^2/\mathcal O^2$ is finite. Moreover, whether $\ell_i(v)$ belongs to $\mathcal O$ depends only on this residue class, so the directions through a vertex introduce no additional infinite choice. Every coset has dense ordinary image because $\mathcal O^2$ does.
+*Proof.* The coefficient determinants of pairs in (2) belong, up to sign, to $\{1,\lambda,1-\lambda^2\}$. The first two are units in $\mathcal O$. Since the reciprocal of a nonzero algebraic integer $v$ is $\bar v/N(v)$, a common positive integer denominator gives the asserted $D$. The group $D^{-1}\mathcal O^2/\mathcal O^2$ is finite. Moreover, whether $\ell_i(v)$ belongs to $\mathcal O$ depends only on this residue class, so the directions through a vertex introduce no additional infinite choice. Every coset has dense ordinary image because $\mathcal O^2$ does.
 
 For the coordinate directions the tangent translation groups have bases $(1,0),(\tau,0)$ and $(0,1),(0,\tau)$. For the other directions they have bases $$(1,\lambda),\ \tau(1,\lambda)
  \quad\hbox{and}\quad
@@ -92,7 +92,7 @@ For separation, choose the representative $z=k+(i-j)\tau$ of a nonzero circular 
  \le |z|(\sqrt5 n+1/2).$$ Taking, for example, $c=(\sqrt5+1)^{-1}$ proves the claim. ◻
 
 Fix $a$ sufficiently large that $$\begin{equation}
-\label{eq:lambda-choice}
+\tag{3}
  \lambda c>1000(C+1),\qquad |\bar\lambda|<1/1000.
 \end{equation}$$ This choice is possible because the two embeddings of $\tau^a$ have reciprocal absolute values. All constants below may depend on this fixed choice. The two-dimensional version of the lattice statement is obtained by taking a product: $(z,\bar z)$ for $z\in\mathcal O^2$ is a lattice in $\mathbb R^4$ with the same simultaneous rescaling property.
 
@@ -111,11 +111,11 @@ All partitions and maps used below have finite descriptions. In particular, comp
 ### Tracks, translation tables, and slots
 
 For a positive integer $m$, write $mX=\{1,\ldots,m\}\times X$ and call its copies of $X$ *tracks*. Extend $\mu$ additively, so $\mu(mX)=m$. Define $F_m$ to consist of all bijections of $mX$ that have a finite clopen partition on whose pieces they take the form $$\begin{equation}
-\label{eq:translation-table}
+\tag{4}
  (i,x)\longmapsto(j,x+\gamma),\qquad \gamma\in\Gamma.
 \end{equation}$$ These maps form a countable group and preserve $\mu$.
 
-Let $U$ be a nonempty Boolean polygon. A *slot with parameter set $U$* is an embedding $e:U\longrightarrow mX$ given by finitely many translations and track changes. These slots give the local multisections used to define alternating full groups in (Nekrashevych 2019, sec. 3). A collection $e_1,\ldots,e_r$ of such embeddings with disjoint images realizes every $\sigma\in\mathop{\mathrm{Sym}}(r)$ as a group element that sends $e_i(x)$ to $e_{\sigma(i)}(x)$ and fixes the complement. The subgroup $A_m\le F_m$ is generated by these elements for $\sigma\in\mathop{\mathrm{Alt}}(r)$, over all finite disjoint slot collections. It suffices to use three slots and a $3$-cycle, since these generate each finite alternating group. It also suffices to require each individual slot to be an ordinary translated copy in a single track: refine $U$ until all the finitely many embeddings have the form (eq:translation-table), and multiply the resulting permutations on disjoint pieces.
+Let $U$ be a nonempty Boolean polygon. A *slot with parameter set $U$* is an embedding $e:U\longrightarrow mX$ given by finitely many translations and track changes. These slots give the local multisections used to define alternating full groups in (Nekrashevych 2019, sec. 3). A collection $e_1,\ldots,e_r$ of such embeddings with disjoint images realizes every $\sigma\in\mathop{\mathrm{Sym}}(r)$ as a group element that sends $e_i(x)$ to $e_{\sigma(i)}(x)$ and fixes the complement. The subgroup $A_m\le F_m$ is generated by these elements for $\sigma\in\mathop{\mathrm{Alt}}(r)$, over all finite disjoint slot collections. It suffices to use three slots and a $3$-cycle, since these generate each finite alternating group. It also suffices to require each individual slot to be an ordinary translated copy in a single track: refine $U$ until all the finitely many embeddings have the form (4), and multiply the resulting permutations on disjoint pieces.
 
 The allowance of piecewise embeddings makes $A_m$ visibly normal in $F_m$: conjugation simply composes each slot embedding with an element of $F_m$. Section 3 proves that this alternating subgroup is the desired infinite simple group. The rest of the paper establishes its two harder properties, amenability and finite presentation, after a sufficiently large finite $m$ has been chosen.
 
@@ -168,18 +168,18 @@ Let $D$ be as in Lemma 2.1, and set $$L=D^{-1}\mathcal O^2,
  \Lambda=\{(z,\bar z):z\in L\}\subset\mathbb R^2\times\mathbb R^2.$$ Write $\rho$ for the density of this four-dimensional lattice. Norms on the ordinary and conjugate planes may be taken to be the maximum norm; replacing them by Euclidean norms changes only constants.
 
 We record the quantitative consequences of unit rescaling that will be used. For intervals $I,J\subset\mathbb R$ of lengths $a,b>0$, $$\begin{equation}
-\label{eq:am-one-count}
+\tag{5}
  \#\{u\in D^{-1}\mathcal O:u\in I,\ \bar u\in J\}\le C(ab+1).
 \end{equation}$$ To prove this when $ab\ge1$, rescale by a power of the unit $\tau$ so that the two side lengths become comparable to $\sqrt{ab}$. A fixed fundamental parallelogram then gives the bound by counting tiles meeting the rectangle. When $ab<1$, either the same argument applies after enlarging the rectangle to area one, or one uses $|u\bar u|\ge D^{-2}$ for a nonzero difference $u$ and subdivides the rectangle into a fixed number of smaller rectangles. This also proves that the constant is independent of the positions of $I,J$.
 
 There is a corresponding uniform Riemann-sum statement. For ordinary scale $s>0$ and conjugate scale $t>0$, the lattice in coordinates $(z/s,\bar z/t)$ has fundamental tiles of diameter at most $$\begin{equation}
-\label{eq:am-tile}
+\tag{6}
  C(st)^{-1/2}.
 \end{equation}$$ Indeed, apply a unit with ordinary size comparable to $\sqrt{s/t}$ to a fixed basis of $\Lambda$ before scaling the two coordinates. Both parts of each resulting basis vector have size $O((st)^{-1/2})$. The tile volume is $1/(\rho s^2t^2)$. If $st\to\infty$, integrating a compactly supported Lipschitz function over these tiles and replacing its value by the value at the lattice point changes the normalized sum by $O((st)^{-1/2})$, uniformly over translates of the lattice. Tiles meeting the boundary of a fixed box contribute the same order of error. Thus, in particular, a box of ordinary side lengths $O(s)$ and conjugate side lengths $O(t)$ contains $O(s^2t^2)$ sites once $st\ge1$.
 
 At a point on a cut, a side must be specified. Fix vectors $v,w\in\mathbb R^2$ such that $v\ne0$ and $\ell_j(w)\ne0$ whenever $\ell_j(v)=0$. The *flag* $(v,w)$ assigns the sign of $\ell_j-c$ at $z$ to be the lexicographic sign of $$(\ell_j(z)-c,\ell_j(v),\ell_j(w)).$$ This is a formal convention, denoted $z+\varepsilon v+\varepsilon^2w$; no common numerical choice of $\varepsilon$ for the infinitely many cuts is intended. Each Boolean polygon has a well-defined value at this flag. On the torus, represent a flagged point by the unique lift in the closed square whose flag enters the square. For a fixed flag type, let $\mathcal S$ be the countable set of these representatives in the $m$ tracks with base point in $L$ modulo $\mathbb Z^2$. Each exchange permutes $\mathcal S$: use the translation belonging to the Boolean chart selected by the flag, and then choose the square representative again. The inverse exchange proves bijectivity. Translation leaves the two flag vectors unchanged.
 
-All subsequent field estimates hold for any one fixed flag type, with constants allowed to depend on that type. A finite number of independent copies, also with different flag types, will be used for the four directions. Boundary representatives affect none of the counts: along a fixed allowable line in a bounded ordinary region and a conjugate ball of radius $N$, there are $O(N)$ sites, by (eq:am-one-count) in a tangent coordinate.
+All subsequent field estimates hold for any one fixed flag type, with constants allowed to depend on that type. A finite number of independent copies, also with different flag types, will be used for the four directions. Boundary representatives affect none of the counts: along a fixed allowable line in a bounded ordinary region and a conjugate ball of radius $N$, there are $O(N)$ sites, by (5) in a tangent coordinate.
 
 The partitions will use two bit fields for each of the four line directions. On a finite collection of allowable line segments in the squares, the first field marks subdivision points. The second field decides whether the interval beginning at each marked point is a barrier. Together with the square edges, these barriers cut each track into polygonal cells. An interval uses the second bit at its initial endpoint, interpreted by a flag pointing along the interval into its chart. Its terminal endpoint will be forced independently when it lies on a chart edge. This is why we use tangent flags. The exact rule, including the square endpoints, and its covariance verification follow the field estimates.
 
@@ -193,18 +193,18 @@ We will construct a positive semidefinite matrix $B_N$ with finitely many nonzer
 
 Let $\mathcal R_N$ be the powers of two between $N^{1/4}$ and $N^{1/2}$. For $r\in\mathcal R_N$ put $s=r/N$ and $$K(u)=(1-|u_1|)_+(1-|u_2|)_+.$$ The lines in the next definition are auxiliary separators for the averaging matrix. We average over their thresholds to obtain a deterministic matrix; the partition barriers will instead be sampled from the bit fields. The auxiliary separators suppress matrix entries across chart edges while retaining averaging at most sites.
 
-Independently for each of the four direction families choose a threshold uniformly in $[\kappa/s,2\kappa/s]$, and cut the plane along all lines $\ell_j=c$, $c\in\mathcal O$, with $|\bar c|$ at most that threshold. There are only finitely many such lines in any bounded ordinary region, by (eq:am-one-count). The flags determine on which side a site lies. Let $P_r(z,w)$ be the probability that no chosen line separates the two flagged sites. This definition is used for sites on the same track.
+Independently for each of the four direction families choose a threshold uniformly in $[\kappa/s,2\kappa/s]$, and cut the plane along all lines $\ell_j=c$, $c\in\mathcal O$, with $|\bar c|$ at most that threshold. There are only finitely many such lines in any bounded ordinary region, by (5). The flags determine on which side a site lies. Let $P_r(z,w)$ be the probability that no chosen line separates the two flagged sites. This definition is used for sites on the same track.
 
 Define a matrix, zero between different tracks, by $$\begin{equation}
-\label{eq:am-matrix}
+\tag{7}
  M_r(z,w)=
  \frac{\chi(\bar z/N)\chi(\bar w/N)}{\rho(r\eta)^2}
  K\left(\frac{z-w}{s}\right)
  K\left(\frac{\bar z-\bar w}{N\eta}\right)P_r(z,w).
-\end{equation}$$ Only $O(N^2)$ rows or columns can be nonzero. This follows by applying the box count to the bounded ordinary square and a conjugate ball of radius $O(N)$. Every $M_r$ is positive semidefinite. Indeed, $(1-|u|)_+$ is the overlap length of two translates of a unit interval, so its convolution kernel is positive semidefinite. Products give the two kernels in (eq:am-matrix). For a fixed collection of separating lines, the matrix that is one exactly when two sites lie in the same chamber is positive semidefinite, since its quadratic form is the sum, over chambers, of the squares of the coordinate sums. Averaging gives positivity of $P_r$. Entrywise products preserve positivity: Gram representations turn them into inner products of tensor products. Finally multiplication by $\chi$ on the two sides and the direct sum over tracks preserve positivity.
+\end{equation}$$ Only $O(N^2)$ rows or columns can be nonzero. This follows by applying the box count to the bounded ordinary square and a conjugate ball of radius $O(N)$. Every $M_r$ is positive semidefinite. Indeed, $(1-|u|)_+$ is the overlap length of two translates of a unit interval, so its convolution kernel is positive semidefinite. Products give the two kernels in (7). For a fixed collection of separating lines, the matrix that is one exactly when two sites lie in the same chamber is positive semidefinite, since its quadratic form is the sum, over chambers, of the squares of the coordinate sums. Averaging gives positivity of $P_r$. Entrywise products preserve positivity: Gram representations turn them into inner products of tensor products. Finally multiplication by $\chi$ on the two sides and the direct sum over tracks preserve positivity.
 
 We use the finite matrix $$\begin{equation}
-\label{eq:am-B}
+\tag{8}
  B_N=(\log N)^{-3/4}\sum_{r\in\mathcal R_N}M_r,
  \qquad
  W_N=(\log N)^{-3/4}|\mathcal R_N|.
@@ -212,60 +212,60 @@ We use the finite matrix $$\begin{equation}
 
 **Lemma 4.2**. *For each $g\in\mathcal K$, let $U_g$ be its permutation operator on $\ell^2(\mathcal S)$ and put $h_N=U_g\mu_N-\mu_N$. With $\eta,\kappa$ fixed, $$\begin{align}
  \|U_gB_NU_g^{-1}-B_N\|_{\mathrm{HS}}&\longrightarrow0,
-       \label{eq:am-covariance}\\
+       \tag{9}\\
  \Pr\{\|B_N\xi\|_\infty>1/2\}&\longrightarrow0,
-       \label{eq:am-concentration}
+       \tag{10}
 \end{align}$$ where the $\xi_z$ are independent, centered random variables supported on $[-1,1]$. Moreover $$\begin{equation}
-\label{eq:am-signal-bound}
+\tag{11}
  \limsup_{N\to\infty}\|(I+B_N)^{-1}h_N\|_2
        \le C(\eta+\sqrt\kappa),
 \end{equation}$$ where $C$ is independent of sufficiently small $\eta,\kappa$. All assertions hold uniformly over the fixed finite set $\mathcal K$.*
 
-*Proof.* We give separately the covariance, concentration, and signal estimates. The count following (eq:am-tile), now with $t=N\eta$, shows that a row of $M_r$ has $O_\eta(r^2)$ nonzero entries, each $O_\eta(r^{-2})$. Therefore $$\begin{equation}
-\label{eq:am-row-norms}
+*Proof.* We give separately the covariance, concentration, and signal estimates. The count following (6), now with $t=N\eta$, shows that a row of $M_r$ has $O_\eta(r^2)$ nonzero entries, each $O_\eta(r^{-2})$. Therefore $$\begin{equation}
+\tag{12}
  \|M_r(z,\cdot)\|_2\le C_\eta/r.
 \end{equation}$$ The row sums are bounded by an absolute constant for all sufficiently large $N$ at any fixed $\eta$: omit $P_r$ and $\chi$, and use the uniform Riemann sum for $K(u)K(v)$, whose integral is one. In particular this bound can be chosen independently of small $\eta,\kappa$ once $N$ is large enough.
 
 Write $\Delta_r=U_gM_rU_g^{-1}-M_r$. Compare its entries by comparing $(z,w)$ with $(gz,gw)$. If $z,w$ lie in different continuity pieces on the same source track, some supporting line of the fixed continuity partition separates their flags. To see this, assign to a point the signs of all the finitely many supporting lines; each sign chamber lies in one continuity piece. Thus different pieces have different sign assignments. Its conjugate level is bounded independently of $N$, so it is included for every threshold $\kappa/s$ when $N$ is large. The original separator factor is zero. Their images lie in different image pieces; the same reasoning makes the image factor zero if they are on the same track, and otherwise the image matrix entry is zero by definition. This also deals with points on different source tracks whose images share a track. Hence only pairs in a common continuity piece need be considered.
 
-For such a pair, $gz=z+u$ and $gw=w+u$ in the chosen square charts, for a fixed $u\in\mathcal O^2$. Both difference kernels in (eq:am-matrix) are unchanged. In one direction let $d$ be the least absolute conjugate level of a line separating $z,w$, taking $d=+\infty$ if there is none. The probability that the threshold is less than $d$ is a function of $d$ with Lipschitz constant $s/\kappa$. Translation bijects the separating lines, changing their conjugate levels by $\overline{\ell_j(u)}$. Either both minima are infinite, or they differ by a bounded amount. Taking the product over the four directions gives a change $O_\kappa(s)$ in $P_r$. Each cutoff factor changes by $O(N^{-1})$. We have proved, on the union of the two entry supports, $$\begin{equation}
-\label{eq:am-entry-change}
+For such a pair, $gz=z+u$ and $gw=w+u$ in the chosen square charts, for a fixed $u\in\mathcal O^2$. Both difference kernels in (7) are unchanged. In one direction let $d$ be the least absolute conjugate level of a line separating $z,w$, taking $d=+\infty$ if there is none. The probability that the threshold is less than $d$ is a function of $d$ with Lipschitz constant $s/\kappa$. Translation bijects the separating lines, changing their conjugate levels by $\overline{\ell_j(u)}$. Either both minima are infinite, or they differ by a bounded amount. Taking the product over the four directions gives a change $O_\kappa(s)$ in $P_r$. Each cutoff factor changes by $O(N^{-1})$. We have proved, on the union of the two entry supports, $$\begin{equation}
+\tag{13}
  |\Delta_r(z,w)|\le \frac{C_{\eta,\kappa}}{Nr}.
 \end{equation}$$ This union contains $O_\eta(N^2r^2)$ pairs, also after permutation. For $r\le r'$, the intersection of the two entry supports contains at most the number of pairs in the smaller support. It follows that $$|\langle\Delta_r,\Delta_{r'}\rangle_{\mathrm{HS}}|
  \le C_{\eta,\kappa}\frac{r}{r'}.$$ The scales are dyadic, so the sum of $r/r'$ over $r\le r'$ is $O(|\mathcal R_N|)$. Consequently $$\|U_gB_NU_g^{-1}-B_N\|_{\mathrm{HS}}^2
  \le C_{\eta,\kappa}(\log N)^{-3/2}|\mathcal R_N|
- =O_{\eta,\kappa}((\log N)^{-1/2}),$$ which proves (eq:am-covariance).
+ =O_{\eta,\kappa}((\log N)^{-1/2}),$$ which proves (9).
 
-For concentration, (eq:am-row-norms) and the geometric sum over scales give $$\|B_N(z,\cdot)\|_2
+For concentration, (12) and the geometric sum over scales give $$\|B_N(z,\cdot)\|_2
  \le C_\eta(\log N)^{-3/4}N^{-1/4}.$$ The rowwise bounded-independent-summand estimate is Hoeffding’s inequality (Hoeffding 1963, Theorem 2), rederived here. If $\xi$ is centered and $|\xi|\le1$, convexity bounds its exponential moment by $\cosh t\le e^{t^2/2}$. Multiplication of the independent exponential moments and optimization in $t$ therefore give $$\Pr\{|(B_N\xi)_z|>1/2\}
- \le 2\exp\{-c_\eta N^{1/2}(\log N)^{3/2}\}.$$ There are $O(N^2)$ active rows; outside them $B_N\xi=0$. The union bound proves (eq:am-concentration).
+ \le 2\exp\{-c_\eta N^{1/2}(\log N)^{3/2}\}.$$ There are $O(N^2)$ active rows; outside them $B_N\xi=0$. The union bound proves (10).
 
 It remains to explain why the matrices average the signal difference. On an image chart whose source translation is $u$, the exact formula is $$h_N(z)=\theta\left(\frac{\bar z-\bar u}{N}\right)
               -\theta\left(\frac{\bar z}{N}\right).$$ Thus $|h_N|\le C/N$, it is supported on $O(N^2)$ sites, and $Nh_N$, viewed as a function of $\bar z/N$, has a uniformly bounded Lipschitz constant on each fixed chart. In particular $\|h_N\|_2\le C$. For large $N$ its support, together with its $2\eta$-neighborhood in scaled conjugate coordinates, lies where $\chi=1$ whenever $\eta$ is sufficiently small. This guarantees that the cutoff introduces no error in averaging $h_N$.
 
-We bound the exceptional rows where a separator or a chart boundary can interfere with this averaging. For each direction $\ell_j$ one may complete it to an $\mathcal O$-unimodular coordinate system, using respectively $$(x,y),\quad(y,x),\quad(y-\lambda x,x),\quad(x-\lambda y,y).$$ In these coordinates the paired lattice is again a product of two one-dimensional quadratic lattices. In a bounded ordinary region and a conjugate ball of radius $O(N)$, the number of sites within ordinary distance $C s$ of a line $\ell_j=c$ is, by (eq:am-one-count), at most $$C(sN+1)(N+1)\le C sN^2,$$ since $sN=r\to\infty$. The number of lines meeting that ordinary region with $|\bar c|\le2\kappa/s$ is $O(\kappa/s+1)$. The rows within distance $Cs$ of any of them consequently number at most $$\begin{equation}
-\label{eq:am-bad-rows}
+We bound the exceptional rows where a separator or a chart boundary can interfere with this averaging. For each direction $\ell_j$ one may complete it to an $\mathcal O$-unimodular coordinate system, using respectively $$(x,y),\quad(y,x),\quad(y-\lambda x,x),\quad(x-\lambda y,y).$$ In these coordinates the paired lattice is again a product of two one-dimensional quadratic lattices. In a bounded ordinary region and a conjugate ball of radius $O(N)$, the number of sites within ordinary distance $C s$ of a line $\ell_j=c$ is, by (5), at most $$C(sN+1)(N+1)\le C sN^2,$$ since $sN=r\to\infty$. The number of lines meeting that ordinary region with $|\bar c|\le2\kappa/s$ is $O(\kappa/s+1)$. The rows within distance $Cs$ of any of them consequently number at most $$\begin{equation}
+\tag{14}
  C(\kappa+s)N^2.
 \end{equation}$$ The same estimate with only finitely many lines gives $O(sN^2)$ rows near the fixed chart boundaries and square edges. These estimates include rows exactly on a line, independently of the flag convention.
 
-Outside these exceptional rows, every contributing neighbor is in the same ordinary chart, and no line allowed in the definition of $P_r$ separates it from the row. Hence $P_r=1$. The normalized Riemann-sum argument in (eq:am-tile), together with the Lipschitz bound on $Nh_N$, gives $$|(M_rh_N)(z)-h_N(z)|
+Outside these exceptional rows, every contributing neighbor is in the same ordinary chart, and no line allowed in the definition of $P_r$ separates it from the row. Hence $P_r=1$. The normalized Riemann-sum argument in (6), together with the Lipschitz bound on $Nh_N$, gives $$|(M_rh_N)(z)-h_N(z)|
  \le \frac{C}{N}\left(\eta+(r\eta)^{-1/2}\right).$$ The assertion also holds for rows where $h_N(z)=0$: a contributing nonzero value of $h_N$ still lies in the cutoff-one neighborhood. On exceptional rows the bound $C/N$ suffices, since the row sums are bounded. Outside a conjugate ball of radius $RN$, with $R$ fixed, both terms vanish. Squaring and summing yields, uniformly over $r\in\mathcal R_N$, $$\begin{equation}
-\label{eq:am-approx-identity}
+\tag{15}
  \|M_rh_N-h_N\|_2
  \le C\left(\eta+\sqrt\kappa+\sqrt{s}+(r\eta)^{-1/2}\right)
  = C(\eta+\sqrt\kappa)+o(1).
 \end{equation}$$ The constant $C$ in this estimate is independent of sufficiently small $\eta,\kappa$; the $o(1)$ is taken with them fixed.
 
-Finally put $e_N=B_Nh_N-W_Nh_N$. Equation (eq:am-approx-identity) implies $\|e_N\|_2\le W_N(C(\eta+\sqrt\kappa)+o(1))$. The identity $$(I+B_N)h_N=(1+W_N)h_N+e_N$$ and the contraction bound for $(I+B_N)^{-1}$ give $$\|(I+B_N)^{-1}h_N\|_2
+Finally put $e_N=B_Nh_N-W_Nh_N$. Equation (15) implies $\|e_N\|_2\le W_N(C(\eta+\sqrt\kappa)+o(1))$. The identity $$(I+B_N)h_N=(1+W_N)h_N+e_N$$ and the contraction bound for $(I+B_N)^{-1}$ give $$\|(I+B_N)^{-1}h_N\|_2
  \le \frac{\|h_N\|_2}{1+W_N}
-   +\frac{W_N}{1+W_N}\bigl(C(\eta+\sqrt\kappa)+o(1)\bigr).$$ Since $W_N\to\infty$, this proves (eq:am-signal-bound). ◻
+   +\frac{W_N}{1+W_N}\bigl(C(\eta+\sqrt\kappa)+o(1)\bigr).$$ Since $W_N\to\infty$, this proves (11). ◻
 
 The three estimates have different purposes. The matrix covariance controls a change of the noise law. The inverse signal estimate makes a bounded Euclidean displacement of the mean inexpensive in that law. Concentration will force marks on specified regions, simultaneously at every relevant site. We now put these statements together in total variation on the whole countable set of sites.
 
 ### Total variation of the entire field
 
 Choose a nonnegative even smooth function $f$ supported on $[-1,1]$, positive on $(-1,1)$, with $\int f^2=1$. Give each $\xi_z$ the density $f^2$ and make the coordinates independent. Define $$\begin{equation}
-\label{eq:am-field}
+\tag{16}
  Y_N=\mu_N+(I+B_N)\xi,
  \qquad b_N(z)=\mathbf1_{\{Y_N(z)>0\}}.
 \end{equation}$$ The next elementary finite-dimensional calculation supplies a bound whose constant does not grow with the number of sites.
@@ -278,12 +278,12 @@ Choose a nonnegative even smooth function $f$ supported on $[-1,1]$, positive on
  \mathbb E[\xi_i a(\xi_i)]=-\tfrac12,\quad
  \mathbb E\xi_i=0.$$ The diagonal summands are $L_{ii}(\xi_i a(\xi_i)+1/2)$ and the mean summands are $v_i a(\xi_i)$. They have mean zero, uniformly bounded second moments, and different coordinates are orthogonal. The two types on the same coordinate are orthogonal as well, by parity. An off-diagonal summand is $L_{ij}\xi_j a(\xi_i)$; it has mean zero separately in each of its two coordinates. Therefore it is orthogonal to every single-coordinate summand and to off-diagonal summands with a different unordered coordinate pair. The two terms for $(i,j)$ and $(j,i)$ need not be orthogonal, but Cauchy–Schwarz bounds their combined second moment by $C_f(L_{ij}^2+L_{ji}^2)$. Summing over unordered pairs proves the estimate. ◻
 
-**Proposition 4.4**. *For any finite list of smooth signals constant outside compact sets, and any finite list of flag types, the laws of the independent fields in (eq:am-field) can be chosen so that, for every $g\in\mathcal K$, the total variation distance between their joint law and its image under $g$ is arbitrarily small on all sites at once. With probability tending to one as $N\to\infty$, every bit is one wherever its signal is at least two, and zero wherever its signal is at most minus two.*
+**Proposition 4.4**. *For any finite list of smooth signals constant outside compact sets, and any finite list of flag types, the laws of the independent fields in (16) can be chosen so that, for every $g\in\mathcal K$, the total variation distance between their joint law and its image under $g$ is arbitrarily small on all sites at once. With probability tending to one as $N\to\infty$, every bit is one wherever its signal is at least two, and zero wherever its signal is at most minus two.*
 
 *Proof.* We first consider one signal and one flag type. The two noise matrices are $T_0=I+B_N$ and $T_1=I+U_gB_NU_g^{-1}$, and the two means are $\mu_N$ and $U_g\mu_N$. There is a finite set $J_N$ of $O(N^2)$ sites containing the row and column supports of both perturbation matrices and the supports of $\mu_N-q$ and $U_g\mu_N-q$, where $q$ is the constant value of $\theta$ outside a compact set. Outside $J_N$ both laws have exactly the same independent background factor, namely the constant outside value of $\theta$ plus independent noise with density $f^2$. Thus their total variation distance on the whole product space is exactly the total variation distance of their restrictions to $J_N$. This is the reason that the calculation below proves an assertion about all sites, rather than only about finitely many specified marginals.
 
 On $J_N$ interpolate linearly between the matrices and means. Write $\Delta=T_1-T_0$, $T_t=T_0+t\Delta$, and $h=h_N$. Each $T_t$ is the identity plus a positive semidefinite matrix, so $\|T_t^{-1}\|_{\mathrm{op}}\le1$. Also the resolvent identity gives $$\begin{equation}
-\label{eq:am-resolvent}
+\tag{17}
  T_t^{-1}h=(I-tT_t^{-1}\Delta)T_0^{-1}h.
 \end{equation}$$ Consequently $$\sup_{0\le t\le1}\|T_t^{-1}h\|_2
  \le(1+\|\Delta\|_{\mathrm{op}})\|T_0^{-1}h\|_2,
@@ -291,19 +291,19 @@ On $J_N$ interpolate linearly between the matrices and means. Write $\Delta=T_1-
  \|T_t^{-1}\Delta\|_{\mathrm{HS}}\le\|\Delta\|_{\mathrm{HS}}.$$ Lemma 4.3, integrated over $t$, bounds the $L^2$ distance between the square-root densities by $$C_f\bigl(\|\Delta\|_{\mathrm{HS}}
  +(1+\|\Delta\|_{\mathrm{op}})\|T_0^{-1}h\|_2\bigr).$$ For probability densities $p,q$, Cauchy–Schwarz gives $\frac12\|p-q\|_1\le\|\sqrt p-\sqrt q\|_2$. Lemma 4.2 therefore proves that the limiting total variation error is at most $C(\eta+\sqrt\kappa)$. Choose these two parameters small and then $N$ large. Thresholding the fields cannot increase total variation. For finitely many independent fields the joint error is bounded by the sum of their errors, using independent couplings.
 
-On the event $\|B_N\xi\|_\infty\le1/2$, the noise in each coordinate of $Y_N$ has absolute value at most $3/2$. Hence every signal value at least two gives bit one, and every value at most minus two gives bit zero, simultaneously. The event has probability tending to one by (eq:am-concentration). Outside the finite matrix support the same statement holds deterministically because $|\xi_z|\le1$. ◻
+On the event $\|B_N\xi\|_\infty\le1/2$, the noise in each coordinate of $Y_N$ has absolute value at most $3/2$. Hence every signal value at least two gives bit one, and every value at most minus two gives bit zero, simultaneously. The event has probability tending to one by (10). Outside the finite matrix support the same statement holds deterministically because $|\xi_z|\le1$. ◻
 
 ### Finite barriers and exact covariance at chart edges
 
 For each family $j$ choose a nonzero tangent vector $v_j$ and a transverse vector $w_j$, and use the flag $(v_j,w_j)$. There will be two independent bit fields of this type: the first selects subdivision points on the lines, and the second selects which intervals between consecutive points become barriers. The constants and signals are chosen once from the fixed finite chart data, before choosing the small smoothing parameters.
 
 Call a line $\ell_j=c$, $c\in\mathcal O$, a *candidate line* if it meets the interior of the square and $$\begin{equation}
-\label{eq:am-candidate}
+\tag{18}
  |\bar c|\le4N.
-\end{equation}$$ There are $O(N)$ candidates in each track and direction. Indeed, their ordinary levels lie in a fixed bounded interval, and their conjugate levels lie in an interval of length $8N$, so (eq:am-one-count) applies. Let $Q$ bound $|\overline{\ell_j(u)}|$ for every translation vector in the source and image charts, including the square corrections.
+\end{equation}$$ There are $O(N)$ candidates in each track and direction. Indeed, their ordinary levels lie in a fixed bounded interval, and their conjugate levels lie in an interval of length $8N$, so (5) applies. Let $Q$ bound $|\overline{\ell_j(u)}|$ for every translation vector in the source and image charts, including the square corrections.
 
 We next choose a conjugate-coordinate core that contains every endpoint needed in comparing these candidates. If a candidate $\ell_j=c$ meets a nonparallel chart edge on $\ell_k=b$, then its intersection $p$ satisfies $$\begin{equation}
-\label{eq:am-core-equations}
+\tag{19}
  \bar p=
  \begin{pmatrix}\bar\ell_j\\ \bar\ell_k\end{pmatrix}^{-1}
  \binom{\bar c}{\bar b}.
@@ -313,10 +313,10 @@ Choose $R_1>R_0+1$. Take a smooth first signal $\theta_{1,j}$ equal to $3$ on $\
  \theta_{2,j}(v)&=3
     &&\text{if } |v|\le R_1
           \text{ and }|\bar\ell_j(v)|\le1,
-       \label{eq:am-positive-core}\\
+       \tag{20}\\
  \theta_{2,j}(v)&=-3
     &&\text{if }|\bar\ell_j(v)|\ge3.
-       \label{eq:am-negative-band}
+       \tag{21}
 \end{align}$$ For example choose smooth cutoffs $\alpha_j,\beta$ with $\alpha_j=1$ on $\{|\bar\ell_j|\le1\}$ and zero on $\{|\bar\ell_j|\ge3\}$, and with $\beta=1$ on the radius-$R_1$ ball and compact support; then $6\alpha_j\beta-3$ has the stated properties. This choice gives a negative band of fixed scaled width between any possibly active line and the artificial cutoff $4N$.
 
 Apply Proposition 4.4 to these eight fields. Call a sample *successful* when all the positive and negative signal requirements in that proposition hold simultaneously. Its failure probability $\alpha_N$ tends to zero for fixed small $\eta,\kappa$. In a successful sample, every required chart-edge intersection is marked by the first field, and every first mark lies in $|\bar z|<R_1N$.
@@ -328,13 +328,13 @@ The open connected components of the complement of the barriers give a finite Bo
 **Lemma 4.5**. *The signals just chosen have the following property. Given $\delta>0$, one can choose $\eta,\kappa$ and then $N$ so that, for each $g\in\mathcal K$, there is a coupling of two partitions $\mathcal P$ and $\mathcal P'$ having the law of $\mathcal P_N$ for which, with probability greater than $1-\delta$, every cell of $\mathcal P$ is contained in a translation chart of $g$ and $$\mathcal P'=g\mathcal P=\{gC:C\in\mathcal P\}.$$ The equality is as Boolean partitions, including track labels.*
 
 *Proof.* For the eight bit fields, Proposition 4.4 provides a coupling of an original sample $b$ and a sample $b'$ with the same law such that $$\begin{equation}
-\label{eq:am-bit-coupling}
+\tag{22}
  b'(gz)=b(z)
 \end{equation}$$ for both bits in every direction and every site, except on an event of arbitrarily small probability $\varepsilon_N$. Such a coupling follows directly from the common part of the two probability measures: the mass of their pointwise minimum is one minus their total variation distance; on that mass make the samples identical, and couple the residual measures arbitrarily. This construction also applies to the countable product space, since the measures here differ only on a finite coordinate set. Intersect this coupling event with success of both samples. The resulting event has probability at least $1-\varepsilon_N-2\alpha_N$. We prove the required equality deterministically on it.
 
-First every fixed chart-edge supporting line meeting the square interior is a full barrier in both samples for large $N$. Its conjugate level is bounded, so it is a candidate and satisfies the positive condition (eq:am-positive-core). Every subdivision start lies in the first-mark support and hence in the radius-$R_1$ ball after scaling. Its second bit is therefore one. The incoming square endpoint is forced by the core, and the final endpoint is supplied geometrically, so all of this line’s segment in the square is covered by activated intervals. Square edges are barriers by definition. In particular the open cells of each sample stay in the corresponding source or image continuity charts.
+First every fixed chart-edge supporting line meeting the square interior is a full barrier in both samples for large $N$. Its conjugate level is bounded, so it is a candidate and satisfies the positive condition (20). Every subdivision start lies in the first-mark support and hence in the radius-$R_1$ ball after scaling. Its second bit is therefore one. The incoming square endpoint is forced by the core, and the final endpoint is supplied geometrically, so all of this line’s segment in the square is covered by activated intervals. Square edges are barriers by definition. In particular the open cells of each sample stay in the corresponding source or image continuity charts.
 
-Fix one open source chart $U$, translated by $u$ onto the open image chart $V$. Consider a candidate line $L$ that meets $U$. Its image is the parallel allowable line $L+u$, with conjugate level shifted by $\overline{\ell_j(u)}$. First suppose that both lines are candidates. Interior marked points of $L\cap U$ correspond exactly to interior marked points of $(L+u)\cap V$ by (eq:am-bit-coupling). At every transverse crossing of $L$ with $\partial U$, the subdivision point was already forced by (eq:am-core-equations); the corresponding intersection with $\partial V$ is likewise forced independently. Thus the subdivision intervals in these open charts have exactly corresponding interiors and endpoints under translation.
+Fix one open source chart $U$, translated by $u$ onto the open image chart $V$. Consider a candidate line $L$ that meets $U$. Its image is the parallel allowable line $L+u$, with conjugate level shifted by $\overline{\ell_j(u)}$. First suppose that both lines are candidates. Interior marked points of $L\cap U$ correspond exactly to interior marked points of $(L+u)\cap V$ by (22). At every transverse crossing of $L$ with $\partial U$, the subdivision point was already forced by (19); the corresponding intersection with $\partial V$ is likewise forced independently. Thus the subdivision intervals in these open charts have exactly corresponding interiors and endpoints under translation.
 
 The direction of the flag matters at the endpoints. If an interval starts at $p$ and then enters $U$, its positive tangent flag selects $U$. Its initial second bit consequently maps to the bit at $p+u$, which is the start of the corresponding interval in $V$. Hence the two intervals have the same activation decision. If the terminal endpoint is $q$, its positive tangent flag may enter a different source chart and use a translation different from $u$. No identity between its second bit and the bit at $q+u$ is needed: the preceding interval uses the bit at $p$. The point $q+u$ is instead an independently forced destination subdivision point when it lies on an interior chart edge, or a geometric truncation when it is a square exit. In particular, this comparison never inserts a new random subdivision into an already activated interval. Both source and destination were subdivided at all transverse chart crossings before the activation decisions were made. Figure 1 records the distinction.
 
@@ -342,7 +342,7 @@ The direction of the flag matters at the endpoints. If an interval starts at $p$
 
 At a vertex where several chart edges meet, an interval entering an open chart still has its positive tangent flag in that chart. If an interval runs along a chart boundary, that boundary is already a full barrier and requires no activation comparison. Parallel lines either do not cross an edge or coincide with its supporting line; these alternatives have just been covered. Intersections that only touch at a point make no difference to Boolean cells.
 
-It remains to handle the finite line cutoff. If $L$ is a candidate but $L+u$ is not, then $$|\bar c|\ge4N-Q>3N$$ for sufficiently large $N$. Every second bit at a start on $L$ is zero by (eq:am-negative-band), so the line contributes no active segment. The reverse mismatch is handled by the same inequality on the destination line. A line absent because it misses the square cannot produce a mismatch inside $U,V$, since a line meeting one of these corresponding open charts translates to a line meeting the other. Square seam translations were included in the bound $Q$ and in the endpoint core. Thus active barriers inside $U$ translate exactly to the active barriers inside $V$ in every case.
+It remains to handle the finite line cutoff. If $L$ is a candidate but $L+u$ is not, then $$|\bar c|\ge4N-Q>3N$$ for sufficiently large $N$. Every second bit at a start on $L$ is zero by (21), so the line contributes no active segment. The reverse mismatch is handled by the same inequality on the destination line. A line absent because it misses the square cannot produce a mismatch inside $U,V$, since a line meeting one of these corresponding open charts translates to a line meeting the other. Square seam translations were included in the bound $Q$ and in the endpoint core. Thus active barriers inside $U$ translate exactly to the active barriers inside $V$ in every case.
 
 Since all chart edges are full barriers in both samples, this equality inside each pair of open charts identifies their connected complementary components. Each source cell therefore translates to precisely one destination cell, and all destination cells occur. It follows that $\mathcal P'=g\mathcal P$. Finally choose $\eta,\kappa$ small enough and then $N$ large enough that $\varepsilon_N+2\alpha_N<\delta$, simultaneously for the finite set $\mathcal K$. ◻
 
@@ -355,7 +355,7 @@ Two nonempty polygonal cells have the same *shape* if one is a translate of the 
 For every multiset of shapes that occurs for a partition of $mX$, fix one baseline partition with that multiset. There are only countably many partitions, so these choices require no measurability qualification. Given a sampled partition $\mathcal P$, choose uniformly a shape-preserving bijection from its baseline partition onto $\mathcal P$. On each baseline cell use the unique translating identification to the assigned cell. Their union is a piecewise translation $a\in F_m$. Denote its probability law by $\nu$.
 
 In the successful coupling of Lemma 4.5, the partitions $\mathcal P$ and $g\mathcal P$ have the same multiset of shapes, because each cell lies in one translation chart. They consequently have the same baseline. Composition by $g$ bijects the shape-preserving matchings to $\mathcal P$ with the shape-preserving matchings to $g\mathcal P$. Thus a uniform matching to the first, followed by $g$, is a uniform matching to the second. Extend this coupling by arbitrary uniform matchings on the exceptional event. Each marginal is still the law prescribed above, and the resulting group elements are related by left multiplication by $g$ on the successful event. Hence $$\begin{equation}
-\label{eq:am-reiter}
+\tag{23}
  \|g\nu-\nu\|_{\mathrm{TV}}<\delta
  \qquad(g\in\mathcal K).
 \end{equation}$$ Here $(g\nu)(a)=\nu(g^{-1}a)$, and for measures on a countable set $\|\sigma-\sigma'\|_{\mathrm{TV}}=\frac12\sum_a|\sigma(a)-\sigma'(a)|$. For the concrete construction at a fixed scale $N$ there are in fact only finitely many possible successful marked configurations and hence finitely many partitions and matchings. The following argument allows countable support as well and proves subgroup inheritance at the same time.
@@ -372,7 +372,7 @@ In the successful coupling of Lemma 4.5, the partitions $\mathcal P$ and $g\mat
  \int_0^\infty\sum_{k\in K}|kA_t\mathbin\triangle A_t|\,dt
  =\sum_{k\in K}\|kq-q\|_1<\varepsilon.$$ If every nonempty $A_t$ had its summed boundary at least $\varepsilon|A_t|$, integration would contradict these two formulas. For some $t$ the nonempty finite set $A=A_t$ therefore satisfies the asserted strict inequality. ◻
 
-*Proof of Theorem 4.1.* Fix a subgroup $H\le F_m$, a finite $K\subset H$, and $\varepsilon>0$. For nonempty $K$, apply the construction with $\mathcal K=K\cup K^{-1}$ and with the total variation error in (eq:am-reiter) less than $\varepsilon/(4|K|)$. It supplies a probability measure on $F_m$ whose summed $\ell^1$ error for $K$ is less than $\varepsilon/2$. Lemma 4.6 supplies a nonempty finite $A\subset H$ with summed boundary less than $\varepsilon|A|$, and hence $|kA\mathbin\triangle A|<\varepsilon|A|$ for every $k\in K$. The empty $K$ case is immediate. Taking $H=F_m$ proves amenability of $F_m$, and taking $H=A_m$ gives the assertion needed for the simple group. All choices were made with $m$ fixed; no passage to infinitely many tracks has occurred. ◻
+*Proof of Theorem 4.1.* Fix a subgroup $H\le F_m$, a finite $K\subset H$, and $\varepsilon>0$. For nonempty $K$, apply the construction with $\mathcal K=K\cup K^{-1}$ and with the total variation error in (23) less than $\varepsilon/(4|K|)$. It supplies a probability measure on $F_m$ whose summed $\ell^1$ error for $K$ is less than $\varepsilon/2$. Lemma 4.6 supplies a nonempty finite $A\subset H$ with summed boundary less than $\varepsilon|A|$, and hence $|kA\mathbin\triangle A|<\varepsilon|A|$ for every $k\in K$. The empty $K$ case is immediate. Taking $H=F_m$ proves amenability of $F_m$, and taking $H=A_m$ gives the assertion needed for the simple group. All choices were made with $m$ fixed; no passage to infinitely many tracks has occurred. ◻
 
 ## Finite generation of the multiplier
 
@@ -399,7 +399,7 @@ The group $F_m$ acts on $\mathcal E_m$ by postcomposition. For a fixed $p$ and s
 **Lemma 5.3**. *For $q=0,1,2$, adding an identity track induces an isomorphism $$H_q(F_{m-1})\longrightarrow H_q(F_m)$$ for all sufficiently large $m$. The same assertion holds with $F_m$ replaced by the finite symmetric group $\mathop{\mathrm{Sym}}(m)$.*
 
 *Proof.* Tensor the augmented configuration complex with a free right $\mathbb Z[F_m]$-resolution of $\mathbb Z$ and take its total complex. One filtration, together with Lemma 5.2, shows that its homology vanishes in any prescribed bounded range when $m$ is large. The other filtration has, in columns $p\geq-1$, $$\begin{equation}
-\label{eq:hom-configuration-ss}
+\tag{24}
  E^1_{p,q}=H_q(F_{m-p-1}),\qquad
  E^1_{-1,q}=H_q(F_m).
 \end{equation}$$ Here and below only boundedly many columns are needed. The identification follows directly from the permutation module on simplices: restricting the free resolution to a stabilizer is still a free resolution.
@@ -418,17 +418,17 @@ The groupoid $\mathcal S$ records the finite sets of track labels over points of
 
 Here is a concrete bar convention, needed later for the resolution. For a symmetric monoidal groupoid $\mathcal C$ and $p\geq0$, let $D_p\mathcal C$ have objects $$(C_{ij},\alpha_{ijk})_{0\leq i\leq j\leq k\leq p},\qquad
  \alpha_{ijk}:C_{ij}\sqcup C_{jk}\xrightarrow{\ \cong\ } C_{ik},$$ with $C_{ii}$ the unit, the evident unit maps, and the associativity condition at every four ordered indices. Morphisms are families of isomorphisms commuting with every $\alpha_{ijk}$. Pullback along monotone maps of index sets defines faces and degeneracies. Tensor product is coordinatewise, using the symmetry to interchange the middle summands in the decomposition maps. Evaluation on the elementary intervals gives an equivalence $$\begin{equation}
-\label{eq:hom-bar-product}
+\tag{25}
  D_p\mathcal C\simeq\mathcal C^p.
 \end{equation}$$ An inverse replaces every interval by the ordered sum of its elementary entries; coherence of the $\alpha$’s supplies its comparison isomorphism.
 
 Write $B^0\mathcal C=|N\mathcal C|$ and let $B^d\mathcal C$ be the realization of the nerve of $D_{p_1}\cdots D_{p_d}\mathcal C$ over all $d$ bar indices. We use the usual realizations of these simplicial sets, or equivalently their fat realizations. Degeneracies are inclusions of simplicial subsets, so these models are well based and levelwise equivalences remain equivalences on realization. For $M=|N\mathcal C|$, the first bar is the usual $BM$: inserting ordered sums gives the level equivalences with the ordinary simplicial bar. The interval convention preserves the symmetric product during iteration.
 
-The coordinatewise tensor product and its symmetry make $B^1\mathcal C$ a connected homotopy-commutative $H$-space. We will use two standard bar facts, with their hypotheses visible in this model. The product equivalences (eq:hom-bar-product), the contractible level zero, and the cofibration condition just noted satisfy the realization hypotheses in (Segal 1974, Proposition 1.5 and its preceding Note; Proposition A.1 and Definition A.4). They imply that $$\begin{equation}
-\label{eq:hom-deloop}
+The coordinatewise tensor product and its symmetry make $B^1\mathcal C$ a connected homotopy-commutative $H$-space. We will use two standard bar facts, with their hypotheses visible in this model. The product equivalences (25), the contractible level zero, and the cofibration condition just noted satisfy the realization hypotheses in (Segal 1974, Proposition 1.5 and its preceding Note; Proposition A.1 and Definition A.4). They imply that $$\begin{equation}
+\tag{26}
  B^{d-1}\mathcal C\simeq\Omega B^d\mathcal C\qquad(d\geq2).
 \end{equation}$$ At these stages the preceding space is connected, so its component monoid is already a group, as required by the delooping criterion. The skeletal bar filtration also shows that $$\begin{equation}
-\label{eq:hom-connectivity}
+\tag{27}
  \widetilde H_i(B^d\mathcal C)=0\quad(i<d),
  \qquad \pi_1(B^d\mathcal C)=0\quad(d\geq2).
 \end{equation}$$ For example, after the first bar the spaces are connected. In the next bar the normalized level-zero row contributes only the base point, and the first possible positive homology in the other levels gains one in total degree. The same product model, or the fundamental-group calculation of the bar, gives simple connectivity from the second bar onward. This proves the displayed homological range inductively.
@@ -466,10 +466,10 @@ The bar two-skeleton identifies $\pi_1(BM)$ with the group completion of the com
 
 *Proof.* Finite groups have finitely generated integral homology in every degree, as their bar chain groups have finite rank in each degree. Lemma 5.3 therefore gives finite generation of the stable homology of $\mathop{\mathrm{Sym}}(m)$ through degree two. By Lemma 5.5, this is the homology through degree two of $\Omega_0 B^1\mathcal S$, or equivalently of $\Omega\widetilde{B^1\mathcal S}$. Lemma 5.4(i) gives finite generation for the cover through degree three. The fundamental group of $B^1\mathcal S$ is the group completion of $\mathbb N$, hence $\mathbb Z$. Part (ii) gives finite generation for $B^1\mathcal S$ through degree three.
 
-Ascend the bars using their skeletal filtrations and the product models (eq:hom-bar-product). In the normalized filtration for the next bar, column zero is a point, so a positive-degree term of total degree at most $d+2$ has bar degree at least one and internal degree at most $d+1$. The induction hypothesis and the integral Künneth theorem make the homology of every finite product in this range finitely generated. There are finitely many bidegrees on each relevant diagonal. This proves the assertion successively for $d=2$ and $d=3$. ◻
+Ascend the bars using their skeletal filtrations and the product models (25). In the normalized filtration for the next bar, column zero is a point, so a positive-degree term of total degree at most $d+2$ has bar degree at least one and internal degree at most $d+1$. The induction hypothesis and the integral Künneth theorem make the homology of every finite product in this range finitely generated. There are finitely many bidegrees on each relevant diagonal. This proves the assertion successively for $d=2$ and $d=3$. ◻
 
 Consequently the three coefficient groups $$\begin{equation}
-\label{eq:hom-Kj}
+\tag{28}
  K_j=H_j(B^3\mathcal S),\qquad j=3,4,5,
 \end{equation}$$ are finitely generated. The remaining task is to obtain the same degree-five bound for $B^3\mathcal B$. We first describe its resolution completely, including the maps that identify it.
 
@@ -490,48 +490,48 @@ The levels are now expressed in terms of finite sets. The next lemma shows that 
 **Lemma 5.7**. *There is a zigzag of natural realization equivalences between $B^3\mathcal B$ and the realization in $p$ of $B^3\mathcal C_p$.*
 
 *Proof.* Fix three bar indices $\boldsymbol n=(n_1,n_2,n_3)$, and put $\mathcal D=D_{n_1}D_{n_2}D_{n_3}\mathcal B$. Let $\mathcal D^{\mathrm{pos}}$ have those objects of $\mathcal D$ whose decomposition isomorphisms at every bar level preserve positions in $X$, but retain *all* horizontal diagram isomorphisms between them. The inclusion $$\begin{equation}
-\label{eq:hom-pos-inclusion}
+\tag{29}
  \mathcal D^{\mathrm{pos}}\longrightarrow\mathcal D
 \end{equation}$$ is full and essentially surjective. Indeed, replace every multi-interval object by the lexicographically ordered sum of its elementary entries, indexed by products of consecutive intervals $[i_1-1,i_1]\times[i_2-1,i_2]\times[i_3-1,i_3]$ in the three bar-index sets. Its decomposition maps are canonical reorderings and preserve positions. The original coherent decomposition maps identify each ordered sum with the corresponding original multi-interval. They form a diagram isomorphism because changing the order of the cuts only introduces the specified symmetric reordering. The comparison is allowed to translate pieces: it is a horizontal arrow. For example, in one bar at degree two, the long edge $U_{02}$ is replaced by $U_{01}\sqcup U_{12}$, and the comparison on that edge is the original map $\alpha_{012}$, regardless of whether it preserves positions.
 
-The inclusions (eq:hom-pos-inclusion) commute with all bar operations. A face pulls back the existing interval diagram and its specified decomposition maps; it does not choose a new ordered-sum normalization. Composing position-preserving decompositions, inserting a unit, and reordering sums remain position-preserving. We use these inclusions as the natural maps; no strictly natural choice of an inverse normalization is required.
+The inclusions (29) commute with all bar operations. A face pulls back the existing interval diagram and its specified decomposition maps; it does not choose a new ordered-sum normalization. Composing position-preserving decompositions, inserting a unit, and reordering sums remain position-preserving. We use these inclusions as the natural maps; no strictly natural choice of an inverse normalization is required.
 
 Now take the double nerve whose horizontal strings use arbitrary arrows of $\mathcal D^{\mathrm{pos}}$ and whose vertical arrows preserve positions. Reading it horizontally first gives exactly the nerve of $D_{n_1}D_{n_2}D_{n_3}\mathcal C_p$: its decomposition maps are position-preserving ladders, precisely the condition built into the morphisms of $\mathcal C_p$.
 
 Read the same double nerve vertically first, fixing a vertical string length $q$. Its groupoid has objects strings $V_0\xrightarrow{v_1}\cdots\xrightarrow{v_q}V_q$ of position-preserving arrows and has arbitrary horizontal commuting ladders. Evaluation at $V_0$ is an equivalence with $\mathcal D^{\mathrm{pos}}$. It is essentially surjective by constant strings. It is fully faithful because a horizontal arrow $a_0:V_0\to W_0$ uniquely determines all its components: $$\begin{equation}
-\label{eq:hom-ladder-formula}
+\tag{30}
  a_i=w_{0i}\,a_0\,v_{0i}^{-1},
  \qquad v_{0i}=v_i\cdots v_1,
  \quad w_{0i}=w_i\cdots w_1.
-\end{equation}$$ Every map in (eq:hom-ladder-formula) is an allowed horizontal diagram map. Constant-string inclusions are natural in $q$ and in every bar index, and are levelwise equivalences. Thus the constant-string maps and (eq:hom-pos-inclusion) give the asserted zigzag after taking nerves and successive realizations. The levelwise-equivalence criterion applies to these simplicial-set models as explained before (eq:hom-deloop). ◻
+\end{equation}$$ Every map in (30) is an allowed horizontal diagram map. Constant-string inclusions are natural in $q$ and in every bar index, and are levelwise equivalences. Thus the constant-string maps and (29) give the asserted zigzag after taking nerves and successive realizations. The levelwise-equivalence criterion applies to these simplicial-set models as explained before (26). ◻
 
-We now apply this finite-fiber description to homology. Put $E=B^3\mathcal S$. By (eq:hom-connectivity), $H_0(E)=\mathbb Z$ and $\widetilde H_i(E)=0$ for $i<3$. For a finite product $E^s$, the integral Künneth formula gives $$\begin{equation}
-\label{eq:hom-product-additivity}
+We now apply this finite-fiber description to homology. Put $E=B^3\mathcal S$. By (27), $H_0(E)=\mathbb Z$ and $\widetilde H_i(E)=0$ for $i<3$. For a finite product $E^s$, the integral Künneth formula gives $$\begin{equation}
+\tag{31}
  H_j(E^s)=\bigoplus_{a=1}^s H_j(E)
  \qquad(j=3,4,5).
-\end{equation}$$ A tensor term using two positive-degree factors first has degree six; a corresponding $\operatorname{Tor}$ term first has degree seven. Terms involving $H_0(E)=\mathbb Z$ have no such torsion term. The disjoint-union map on the fibers restricts to the identity on either factor when the other is empty. Hence under (eq:hom-product-additivity) it induces ordinary addition. Refinement induces the diagonal, since the same fiber is copied onto every new atom. Exactness of filtered colimits therefore identifies $$\begin{equation}
-\label{eq:hom-trajectory-chains}
+\end{equation}$$ A tensor term using two positive-degree factors first has degree six; a corresponding $\operatorname{Tor}$ term first has degree seven. Terms involving $H_0(E)=\mathbb Z$ have no such torsion term. The disjoint-union map on the fibers restricts to the identity on either factor when the other is empty. Hence under (31) it induces ordinary addition. Refinement induces the diagonal, since the same fiber is copied onto every new atom. Exactness of filtered colimits therefore identifies $$\begin{equation}
+\tag{32}
  H_j(B^3\mathcal C_p)
   =\bigoplus_{(\gamma_1,\ldots,\gamma_p)\in\Gamma^p}
         C(X,\mathbb Z)\otimes K_j\qquad(j=3,4,5),
 \end{equation}$$ where $C(X,\mathbb Z)$ denotes the Boolean step functions. There is no derived tensor hidden here: $C(X,\mathbb Z)$ is the filtered union of the free groups of functions on finite Boolean partitions.
 
-For clarity, all the differential maps in (eq:hom-trajectory-chains) can be written on trajectories: $$\begin{align}
+For clarity, all the differential maps in (32) can be written on trajectories: $$\begin{align}
  d_0(x;\gamma_1,\ldots,\gamma_p)
    &=(x+\gamma_1;\gamma_2,\ldots,\gamma_p),\notag\\
  d_i(x;\gamma_1,\ldots,\gamma_p)
    &=(x;\gamma_1,\ldots,\gamma_i+\gamma_{i+1},\ldots,\gamma_p),
-       &&0<i<p,\label{eq:hom-trajectory-faces}\\
+       &&0<i<p,\tag{33}\\
  d_p(x;\gamma_1,\ldots,\gamma_p)
    &=(x;\gamma_1,\ldots,\gamma_{p-1}).\notag
 \end{align}$$ Fibers acquiring the same label are disjointly summed. In the coefficient convention $\gamma_*f(y)=f(y-\gamma)$, the first face therefore applies $\gamma_{1*}$ to the coefficient, each interior face adds two consecutive increments, and the last face leaves the coefficient unchanged. The alternating sum of these maps is the inhomogeneous group-homology bar differential for the translation module $C(X,\mathbb Z)\otimes K_j$ (the group $\Gamma$ is abelian, so the same pushforward convention also gives a right module).
 
 The skeletal spectral sequence for the resolution in Lemma 5.7 consequently has, in the reduced rows relevant to total degree at most five, $$\begin{equation}
-\label{eq:hom-trajectory-ss}
+\tag{34}
  E^2_{p,j}
    =H_p\bigl(\Gamma;C(X,\mathbb Z)\otimes K_j\bigr),
        \qquad j=3,4,5.
-\end{equation}$$ Rows one and two are zero. Row zero is the constant simplicial group $\mathbb Z$, since every $B^3\mathcal C_p$ is connected; its homology contributes only the degree-zero copy of $\mathbb Z$. We now establish finite generation of the coefficient homology in (eq:hom-trajectory-ss).
+\end{equation}$$ Rows one and two are zero. Row zero is the constant simplicial group $\mathbb Z$, since every $B^3\mathcal C_p$ is connected; its homology contributes only the degree-zero copy of $\mathbb Z$. We now establish finite generation of the coefficient homology in (34).
 
 ### Corner symbols and polygonal coefficients
 
@@ -545,10 +545,10 @@ Translation modules of polyhedral step functions also occur in the homology of p
 *Proof.* Let $V$ be the set of intersections of at least two nonparallel allowable lines. At $z\in V$, let $r(z)\in\{2,3,4\}$ be the number of allowable lines through $z$. Their $2r(z)$ sectors give a free abelian group of sector germs. Quotient it by the constant germ and the indicator germs of either half-plane for each incident line; call the quotient $Q_z$.
 
 We spell out this integral quotient. Number the sectors cyclically, put $r=r(z)$, and write a germ as $(a_0,\ldots,a_{2r-1})$. With indices modulo $2r$, let $$d_i=a_{i+1}-a_i,\qquad q_i=d_i+d_{i+r}\quad(0\leq i<r).$$ Then $\sum_iq_i=0$, and $$\begin{equation}
-\label{eq:hom-corner-quotient}
+\tag{35}
  Q_z\cong\{(q_0,\ldots,q_{r-1})\in\mathbb Z^r:\textstyle\sum_iq_i=0\}
        \cong\mathbb Z^{r-1}.
-\end{equation}$$ Indeed, cyclic differences identify germs modulo constants with $\{d\in\mathbb Z^{2r}:\sum_i d_i=0\}$. A half-plane germ has difference vector $\pm(e_i-e_{i+r})$. These vectors generate exactly the kernel of the pair-sum map $d\mapsto q$; the map is onto, since $d=(q,0)$ has zero total sum. This proves (eq:hom-corner-quotient) over $\mathbb Z$.
+\end{equation}$$ Indeed, cyclic differences identify germs modulo constants with $\{d\in\mathbb Z^{2r}:\sum_i d_i=0\}$. A half-plane germ has difference vector $\pm(e_i-e_{i+r})$. These vectors generate exactly the kernel of the pair-sum map $d\mapsto q$; the map is onto, since $d=(q,0)$ has zero total sum. This proves (35) over $\mathbb Z$.
 
 For $f\in L$, record its sector germ modulo this subgroup at every $z$. The result is a translation-equivariant map $$c:L\longrightarrow\bigoplus_{z\in V}Q_z.$$ This has finite support. To define the germ, use the finite line family defining $f$ and take a small neighborhood excluding its nonincident lines; other allowable directions through $z$ merely refine sectors with equal values. A nonzero symbol can occur only where two of the finitely many defining lines cross. The density of the collection of all allowable lines causes no difficulty.
 
@@ -561,27 +561,27 @@ Lemma 2.1 places $V$ inside $D^{-1}\mathcal O^2$ for a fixed integer $D>0$. Thu
 **Lemma 5.9**. *For every finitely generated abelian group $K$ and every $i\geq0$, $$H_i\bigl(\Gamma;C(X,\mathbb Z)\otimes K\bigr)$$ is a finitely generated abelian group.*
 
 *Proof.* Put $N=\mathbb Z^2$ and $J=\tau\mathbb Z^2$. Then $H=N\oplus J$ and $J\cong\Gamma$. Cutting a compactly supported function along the integer square grid gives, as $N$-modules, $$\begin{equation}
-\label{eq:hom-square-induction}
+\tag{36}
  L\cong\mathbb Z[N]\otimes C(X,\mathbb Z).
 \end{equation}$$ The second factor is represented by functions supported in one unit square, and $N$ shifts the square index. Only finitely many squares meet any given support. The Boolean convention makes the half-open choice on square edges immaterial.
 
-Tensor (eq:hom-square-induction) with $K$. Induction from the trivial subgroup, or the two-generator free abelian resolution, gives $$H_q(N;L\otimes K)=
+Tensor (36) with $K$. Induction from the trivial subgroup, or the two-generator free abelian resolution, gives $$H_q(N;L\otimes K)=
  \begin{cases}
  C(X,\mathbb Z)\otimes K,&q=0,\\
  0,&q>0.
  \end{cases}$$ On the coinvariants, a translation in $J$ cuts and moves pieces back to the chosen square, so its action is exactly translation modulo one. Taking the two successive free abelian resolutions for $N$ and $J$ therefore identifies $$\begin{equation}
-\label{eq:hom-plane-torus}
+\tag{37}
  H_i(H;L\otimes K)
    \cong H_i\bigl(\Gamma;C(X,\mathbb Z)\otimes K\bigr).
 \end{equation}$$
 
-By Lemma 5.8, $L\otimes K$ is a finitely generated $R$-module: tensor a finite set of $R$-module generators of $L$ with a finite set of abelian generators of $K$. The Koszul resolution on $t_1-1,\ldots,t_4-1$ computes the left side of (eq:hom-plane-torus). Its chain groups are finite sums of $L\otimes K$, and its homology is finitely generated over $R$ by noetherianity. On this complex, exterior multiplication $\varepsilon_a$ by the $a$th basis vector satisfies $$d\varepsilon_a+\varepsilon_a d=(t_a-1)\mathop{\mathrm{id}}.$$ Thus each $t_a-1$ acts trivially on homology. The homology is therefore a finitely generated module over $R/(t_1-1,\ldots,t_4-1)=\mathbb Z$, as required. We have proved finite generation of $L$ integrally before tensoring; no preservation of the corner-map injection under tensor product is being assumed. ◻
+By Lemma 5.8, $L\otimes K$ is a finitely generated $R$-module: tensor a finite set of $R$-module generators of $L$ with a finite set of abelian generators of $K$. The Koszul resolution on $t_1-1,\ldots,t_4-1$ computes the left side of (37). Its chain groups are finite sums of $L\otimes K$, and its homology is finitely generated over $R$ by noetherianity. On this complex, exterior multiplication $\varepsilon_a$ by the $a$th basis vector satisfies $$d\varepsilon_a+\varepsilon_a d=(t_a-1)\mathop{\mathrm{id}}.$$ Thus each $t_a-1$ acts trivially on homology. The homology is therefore a finitely generated module over $R/(t_1-1,\ldots,t_4-1)=\mathbb Z$, as required. We have proved finite generation of $L$ integrally before tensoring; no preservation of the corner-map injection under tensor product is being assumed. ◻
 
 **Proposition 5.10**. *For all sufficiently large finite $m$, the groups $H_1(F_m)$ and $H_2(F_m)$ are finitely generated.*
 
-*Proof.* By Lemma 5.6, each $K_j$ in (eq:hom-Kj) is finitely generated. Lemma 5.9 makes every relevant term of (eq:hom-trajectory-ss) finitely generated. There are finitely many terms of total degree at most five, apart from the rows already shown to vanish. Hence Lemma 5.7 gives finite generation of $H_i(B^3\mathcal B)$ for $i\leq5$.
+*Proof.* By Lemma 5.6, each $K_j$ in (28) is finitely generated. Lemma 5.9 makes every relevant term of (34) finitely generated. There are finitely many terms of total degree at most five, apart from the rows already shown to vanish. Hence Lemma 5.7 gives finite generation of $H_i(B^3\mathcal B)$ for $i\leq5$.
 
-Apply (eq:hom-deloop) and Lemma 5.4(i) twice. First $H_i(B^2\mathcal B)$ is finitely generated for $i\leq4$, and then $H_i(B^1\mathcal B)$ is finitely generated for $i\leq3$. Both bases in these applications are simply connected by (eq:hom-connectivity). The connected $H$-space $B^1\mathcal B$ has finitely generated abelian fundamental group, and part (ii) of the same Lemma gives finite generation of its universal-cover homology through degree three. Part (i) now gives finite generation of $H_i(\Omega_0 B^1\mathcal B)$ for $i\leq2$. Lemma 5.5 identifies these with the stable homology groups of $F_m$, and Lemma 5.3 transfers the conclusion to every sufficiently large finite $m$. ◻
+Apply (26) and Lemma 5.4(i) twice. First $H_i(B^2\mathcal B)$ is finitely generated for $i\leq4$, and then $H_i(B^1\mathcal B)$ is finitely generated for $i\leq3$. Both bases in these applications are simply connected by (27). The connected $H$-space $B^1\mathcal B$ has finitely generated abelian fundamental group, and part (ii) of the same Lemma gives finite generation of its universal-cover homology through degree three. Part (i) now gives finite generation of $H_i(\Omega_0 B^1\mathcal B)$ for $i\leq2$. Lemma 5.5 identifies these with the stable homology groups of $F_m$, and Lemma 5.3 transfers the conclusion to every sufficiently large finite $m$. ◻
 
 ### Returning to the alternating group on finitely many tracks
 
@@ -612,13 +612,13 @@ Let $\alpha=\tau\bmod1$. Choose a sufficiently small square $Q$ about the origin
  Q\cap\{x-\lambda y>0\}.$$ Boundary conventions make no difference in the Boolean algebra. Complements are generated using the constant permutations, so they need not be additional basic tests.
 
 For $U\in\mathcal U_0$ and every even permutation $\sigma$ supported on at most five tracks, include a generator $c_{U,\sigma}$. Include also the balanced translations $$\begin{equation}
-\label{eq:lifting-generators}
+\tag{38}
  t_{i,r}=t(\varepsilon_r e_i-\varepsilon_r e_m),
  \qquad i<m,\quad r=1,2,
  \qquad
  \varepsilon_1=(\alpha,0),\quad\varepsilon_2=(0,\alpha).
 \end{equation}$$ Here $e_i$ designates a track, and the notation $t(d)$ denotes the corresponding piecewise translation. This is a finite list, denoted by $S_m$. The conditional permutations belong to $A_m$. The balanced translations do as well: if $i,j,k,h$ are distinct, $v\in\Gamma$, and $\sigma=(i\ j\ k)$, then in $F_m$ $$\begin{equation}
-\label{eq:translation-commutator}
+\tag{39}
  [\sigma,t(v e_i-v e_h)]=t(v e_j-v e_i).
 \end{equation}$$ The right side is a commutator in $F_m$, and these differences generate $B_m$.
 
@@ -633,10 +633,10 @@ Fix an alphabet $I$ with $|I|\ge5$. The group $\mathop{\mathrm{Alt}}(I)$ is perf
 An alternating permutation of slots is a product of permutations of three slots. Subdivide their common parameter piece if necessary and add two spare slots, so that each such permutation lies in an alternating group on five slots. When their tracks are distinct, a balanced translation aligns the five offsets; the conditional group on the parameter piece is already available. If tracks repeat, move each slot to a private track using a conditional $3$-cycle with two private auxiliary tracks. These operations do not interfere on a repeated original track because the slots there are disjoint. After this routing the preceding distinct-track construction applies, and conjugating back gives the original slot permutation. Five slots require only finitely many private tracks. Processing each generator and each subdivision piece separately proves the assertion for one fixed sufficiently large $m$. ◻
 
 We describe carefully how finite relations will be chosen. If $\mathcal V$ is any fixed finite list of polygonal tests and $I$ is a fixed proper alphabet, its pointwise conditional group is finite: it is $$\begin{equation}
-\label{eq:pointwise-table}
+\tag{40}
  C_{\mathcal V,I}=\prod_{P\in\operatorname{At}(\mathcal V)}\mathop{\mathrm{Alt}}(I),
 \end{equation}$$ where $\operatorname{At}(\mathcal V)$ consists of the nonzero Boolean atoms. By Lemma 6.1, choose a word $w_g$ representing each $g$ in this finite group. Choose it as a product of conditional permutations on translated basic tests on $I$; the translations in these expressions are balanced outside $I$. Expanding gives a finite word on the original generators. Impose the finitely many true relations $$\begin{equation}
-\label{eq:table-relations}
+\tag{41}
  w_1=1,\qquad w_gw_h=w_{gh},
 \end{equation}$$ and identify each specified input conditional permutation with its chosen representative. The resulting copy of the table is exact: the table relations give a homomorphism, and projection to $A_m$ is its left inverse. Several chosen descriptions of the same bounded configuration can also be identified by finitely many true relations.
 
@@ -650,14 +650,14 @@ Here and below *bounded data* means data belonging to one fixed finite list befo
 
 4.  the finite tables, with their specified overlap identities, for the geometric configurations described below, on all alphabets needed for the support and conditional-move arguments;
 
-5.  the identities (eq:translation-commutator) for the basis differences in (eq:lifting-generators).
+5.  the identities (39) for the basis differences in (38).
 
 All these relations hold in $A_m$.
 
 The finite geometric menu in (iv), including its initial coordinate window, is specified in Section 7. That section orders the choices and proves that common translates of this fixed menu suffice at every later stage. Each of its regions has a finite expression in translated basic tests by Lemma 6.1, so the table construction above applies. The menu is fixed before any propagation or later word is considered; the algebraic rules below apply to any such finite choice.
 
 For the resulting fixed $m$ and menu, every relation above is a finite word on $S_m$. If $L$ is their maximum length, one possible single presentation is $$\begin{equation}
-\label{eq:finite-presented-cover}
+\tag{42}
  \widehat G=\langle S_m\mid R_L\rangle,
  \qquad
  R_L=\{w:|w|\le L,\ w=1\text{ in }A_m\}.
@@ -684,20 +684,20 @@ This is the universal central-extension construction; compare (Weibel 1994, Cons
 Fix tests $U_1,\ldots,U_r$, an alphabet $I$ with $|I|\ge5$, and a set $\Omega\subseteq\{0,1\}^r$ of allowed assignments. Initially $\Omega$ may contain assignments not realized in $X$. It must contain every actual assignment, and we retain any exclusions already established for a subfamily. The *assignment group* is $$C_{\Omega,I}=\prod_{\omega\in\Omega}\mathop{\mathrm{Alt}}(I).$$ A permutation conditional on $U_j$ evaluates as that permutation in the factors with $\omega_j=1$ and as the identity elsewhere. The constant group evaluates diagonally. These groups generate $C_{\Omega,I}$: commutators construct intersections, complements follow using the diagonal, and perfection gives every factor.
 
 Let $H$ be the subgroup of $\widehat G$ generated by the specified conditional copies. They may be exact copies of $\mathop{\mathrm{Alt}}(I)$ or images of $\mathop{\mathrm{Alt}}(I)^\ast$ already obtained. We say they have the *central law for $\Omega$* if every word that evaluates to $1$ in $C_{\Omega,I}$ belongs to $Z(H)$. When star groups are used, evaluation means evaluation of their underlying alternating permutations. Equivalently, the specified generator maps induce a surjection $$\begin{equation}
-\label{eq:central-law-map}
+\tag{43}
  C_{\Omega,I}\longrightarrow H/Z(H).
 \end{equation}$$ This definition does not presume a map from $H$ to the formal assignment group. In particular it remains meaningful before unrealizable assignments have been removed.
 
-Applying Lemma 6.2 to (eq:central-law-map) gives a canonical representation $$\begin{equation}
-\label{eq:sector-representation}
+Applying Lemma 6.2 to (43) gives a canonical representation $$\begin{equation}
+\tag{44}
  \rho_{P,I}:\mathop{\mathrm{Alt}}(I)^\ast\longrightarrow H\subseteq\widehat G
 \end{equation}$$ for every sector $P$, and for every union of sectors. A formal sector is designated by its assignment, even if its geometric intersection is empty; its representation need not yet vanish. When the assignments are actual, $P$ denotes the corresponding Boolean region.
 
 The images for disjoint sectors commute, and if $P$ is a disjoint union of sectors $P_a$, then $$\begin{equation}
-\label{eq:canonical-splitting}
+\tag{45}
  \rho_{P,I}(s)=\prod_a\rho_{P_a,I}(s),
  \qquad s\in\mathop{\mathrm{Alt}}(I)^\ast.
-\end{equation}$$ Indeed the factors commute by Lemma 6.2(b), and the two homomorphisms in (eq:canonical-splitting) have the same map to $H/Z(H)$, so (a) applies. These images generate $H$: their product $H_0$ maps onto $H/Z(H)$, whence $H=H_0Z(H)$, and perfection of $H$ gives $H=H_0$. The same uniqueness proves compatibility with refinement and restriction to a subalphabet within this lawful family, and with any previously specified perfect copy in that family. An excluded factor is trivial because its perfect image is central.
+\end{equation}$$ Indeed the factors commute by Lemma 6.2(b), and the two homomorphisms in (45) have the same map to $H/Z(H)$, so (a) applies. These images generate $H$: their product $H_0$ maps onto $H/Z(H)$, whence $H=H_0Z(H)$, and perfection of $H$ gives $H=H_0$. The same uniqueness proves compatibility with refinement and restriction to a subalphabet within this lawful family, and with any previously specified perfect copy in that family. An excluded factor is trivial because its perfect image is central.
 
 Later we shall enlarge a lawful family and exclude some assignments that were previously allowed. The centers of the two generated groups need not agree, so this comparison requires a separate argument.
 
@@ -725,7 +725,7 @@ Fix a five-letter reserve $E\subseteq I$ and a transposition $a$ on two of its l
  u_tu_s^{-1}u_tu_{tst}^{-1}=1
  \quad(s,t\text{ transpositions}).$$ The involution relations rewrite to cancellations. This also proves the subgroup presentation: insert the running representatives in a product of conjugates of symmetric relators representing a null word. No letter outside those in the relator and $a$ is introduced.
 
-For each $\omega\in\Omega$, realize its conditional copy of $a t_{bc}$ by a word in the test copies on $E\cup\{b,c\}$, an alphabet of size at most seven. Such a word exists by the intersection-and-complement argument preceding (eq:central-law-map); its length can depend on $\Omega$. Use the rewritten alternating presentation on each assignment, and cross commutators between distinct assignments. Every relator so lifted involves at most the five reserve letters and four other letters, hence at most nine tracks.
+For each $\omega\in\Omega$, realize its conditional copy of $a t_{bc}$ by a word in the test copies on $E\cup\{b,c\}$, an alphabet of size at most seven. Such a word exists by the intersection-and-complement argument preceding (43); its length can depend on $\Omega$. Use the rewritten alternating presentation on each assignment, and cross commutators between distinct assignments. Every relator so lifted involves at most the five reserve letters and four other letters, hence at most nine tracks.
 
 An original generator on five tracks can be compared with the product of its assignment generators on the union of those tracks with $E$, of size at most ten. Include all these comparisons and the internal relations of the input perfect copies. The resulting relations present the assignment group: after the comparisons every input is expressed by assignment generators, and the preceding product presentation then applies. Equivalently, the kernel of evaluation from the free group on the specified input symbols is normally generated by null words supported on at most ten tracks. This argument also applies to star inputs: their internal words evaluate through the underlying alternating permutations, and remain supported on the same five tracks.
 
@@ -734,7 +734,7 @@ Let $r$ be any one of these small null words and let $g$ belong to an original f
 This argument explains a convention used henceforth. Laws are proved simultaneously for small alphabets, including one extra five-track input whenever centrality is tested, and are then extended by Lemma 6.4. A central error in one small subgroup has not been declared central in a larger one without this additional test.
 
 **Lemma 6.5** (Translated primitives). *Let $U$ be a basic test and let $I$ be a proper alphabet. For $u\in\Gamma$, choose $d\in B_m$ with $d_i=u$ for $i\in I$. Then $$\begin{equation}
-\label{eq:translated-copy}
+\tag{46}
  \rho_{U+u,I}(s)
    =t(d)\rho_{U,I}(s)t(d)^{-1}
 \end{equation}$$ is independent of the balancing values off $I$. The same assertion holds for words and canonical perfect factors obtained from a lawful family on $I$. It has the following consequences.*
@@ -765,9 +765,9 @@ We next formalize containment. Let $J$ be a test with specified conditional repr
 
 4.  *If $J,K$ have a joint central law and a fragment is controlled inside each, it is controlled inside $J\cap K$. Fragments controlled on disjoint sides of a lawful decomposition commute, even if those fragments do not yet have a joint law with one another.*
 
-*Proof.* Part (a) follows from the commuting sector factors and (eq:canonical-splitting). A formal predicate side over an actual rectangular cell satisfies this hypothesis for that cell and its known rectangular containers: those implications already hold in the retained rectangular coordinates of the assignment model. Geometric emptiness of the formal predicate side alone is not sufficient. For (b), test one perfect copy on an alphabet $I$ of five tracks. Choose a fresh alphabet $I'$ disjoint from the track support of $u$ and an even permutation $\sigma$ carrying $I$ onto $I'$. If necessary, two further unused letters correct its parity. Let $v$ be a lift of this permutation conditional on $J$, on the union of the relevant alphabets. By hypothesis $[u,v]=1$. Control gives $$v\rho_{P,I}(s)v^{-1}
+*Proof.* Part (a) follows from the commuting sector factors and (45). A formal predicate side over an actual rectangular cell satisfies this hypothesis for that cell and its known rectangular containers: those implications already hold in the retained rectangular coordinates of the assignment model. Geometric emptiness of the formal predicate side alone is not sufficient. For (b), test one perfect copy on an alphabet $I$ of five tracks. Choose a fresh alphabet $I'$ disjoint from the track support of $u$ and an even permutation $\sigma$ carrying $I$ onto $I'$. If necessary, two further unused letters correct its parity. Let $v$ be a lift of this permutation conditional on $J$, on the union of the relevant alphabets. By hypothesis $[u,v]=1$. Control gives $$v\rho_{P,I}(s)v^{-1}
    =\rho_{P,I'}(\sigma_*s),$$ where $\sigma_*$ is induced reindexing of the star group. The right side commutes with $u$ by disjoint-alphabet commutation. Therefore $$\begin{equation}
-\label{eq:conditional-move}
+\tag{47}
  [u,\rho_{P,I}(s)]
  =v^{-1}[u,v\rho_{P,I}(s)v^{-1}]v=1.
 \end{equation}$$ Only this one fragment is moved at a time.
@@ -809,16 +809,16 @@ Let $\mathcal P$ be a finite rectangular partition, with its actual central law.
 *Proof.* For different cells, take one generating perfect copy in each. A permutation conditional on the first cell moves that copy to fresh letters and fixes the other one, using their separate laws with $\mathcal P$. Disjoint-alphabet commutation and conjugation back show that $H_P$ and $H_{P'}$ commute. The exact splittings of the original copies show that the subgroup generated by the $H_P$ contains $H$.
 
 Fix an original generator $p(s)$ and one cell $P$. Its own separate law with $\mathcal P$ gives $$\begin{equation}
-\label{eq:cell-invariance-split}
+\tag{48}
  p(s)=p_P(s)p_{P^c}(s),\qquad p_P(s)\in H_P.
 \end{equation}$$ For a generating five-track fragment $a_P$ of $H_P$, move its letters off the support of $p_{P^c}(s)$ by a permutation conditional on $P$. This is the ordinary reindexing on $a_P$, by $a_P$’s own $P$-law, and fixes $p_{P^c}(s)$, by $p$’s own $P$-law. Disjoint-alphabet commutation gives $$\begin{equation}
-\label{eq:cell-complement-commutes}
+\tag{49}
  [p_{P^c}(s),a_P]=1.
 \end{equation}$$ Thus $p$ acts on $H_P$ by its factor $p_P(s)$, an inner automorphism of $H_P$. This proves invariance using only two separate rectangular laws; no law relating the predicates of $p$ and $a_P$ was used.
 
 All original conjugations can now be composed as automorphisms of the same $H_P$. A replacement with the same action also preserves $H_P$. Equality of their individual actions therefore implies equality of the actions of the two words. If the replacement word acts trivially, then $w$ centralizes $H_P$. Doing this for every cell proves that $w$ centralizes the group they generate, and therefore $H$.
 
-For clarity, consider one container comparison. Let $u$ be the ratio of two proposed replacements, and suppose their known joint law says that $u$ centralizes every conditional perfect copy on $J$. The fragment $a_P$ is controlled inside $P$, and actual rectangular containment and Lemma 6.6 make it controlled inside $J$. Equation (eq:conditional-move) gives $[u,a_P]=1$. Intersections of controlling rectangles are permitted by the intersection part of that lemma, so the argument includes clipped containers.
+For clarity, consider one container comparison. Let $u$ be the ratio of two proposed replacements, and suppose their known joint law says that $u$ centralizes every conditional perfect copy on $J$. The fragment $a_P$ is controlled inside $P$, and actual rectangular containment and Lemma 6.6 make it controlled inside $J$. Equation (47) gives $[u,a_P]=1$. Intersections of controlling rectangles are permitted by the intersection part of that lemma, so the argument includes clipped containers.
 
 Finally let $r$ be a central relator in a template containing $J$. The central-law assertion is applied on the union of the alphabet of $r$, that of the particular fragment $a_P$, and a fresh bank for the move. In that template group $r$ commutes with the $J$-conditional mover. After the move, $a_P$ has disjoint alphabet from $r$, so they commute exactly; conjugating back proves $[r,a_P]=1$. This applies one generator of $H_P$ at a time. It does not require $H_P$ to belong to the template group. Nor does it promote centrality in a smaller subgroup without testing the additional letters. The proof therefore also applies to formal wrong-side fragments, whose actual rectangular control was available from the start. ◻
 
@@ -835,7 +835,7 @@ We retain the notation $\rho_{P,I}:\mathop{\mathrm{Alt}}(I)^\ast\to\widehat G$ f
 ### The fixed geometric data
 
 Write $T=\mathbb R^2/\mathbb Z^2$ for the ordinary coordinate torus used to discuss local geometry. For $z=p+q\tau\in\mathcal O$, put $$\nu(z)=q=\frac{z-\bar z}{\sqrt5}.$$ The function $\nu$ is unchanged by adding an integer, so it also labels an endpoint in $\mathcal O/\mathbb Z$. Let $c,C>0$ be the separation and mesh constants of Lemma 2.1. We use the choice $$\begin{equation}
-\label{eq:prop-slope-choice}
+\tag{50}
  \lambda c>1000(C+1),\qquad |\bar\lambda|<10^{-3}.
 \end{equation}$$ All constants below may depend on this fixed $\lambda$.
 
@@ -864,7 +864,7 @@ The following lemma gives the precise transfer needed when a chart has large lab
 Choose an $L$-window $V_T$ containing the endpoint labels of the target interval and their prescribed margin. Its starting label can be reached from that of $V_0$ in steps of at most $S$, with $$T\le \lceil20(K+2)\rceil$$ after increasing $n$ to absorb the fixed $B$ terms. Write the successive windows as $V_0,\ldots,V_T$. The integer interval spanned by consecutive windows has length at most $L+S$; even after adding the fixed margins its length is less than $n$. Having obtained $E_{j-1}$, enclose it by cells from $\mathcal D(V_j)$ to obtain $E_j$. Both enclosures occur in the old law on the interval spanned by $V_{j-1}\cup V_j$. Thus they have their common canonical representations there, and $E_{j-1}\subset E_j$ transfers control. Each endpoint grows by at most $9C/n$ at this step.
 
 It follows that $E_T$ enlarges $I$ at each end by at most $$\begin{equation}
-\label{eq:bridge-error}
+\tag{51}
  \frac{9C(T+1)}{n}.
 \end{equation}$$ Choose $n$ so large that this quantity is less than $\delta$. Then $E_T\subset J_\alpha$. The terminal comparison is in the old law on $V_T$ with its margin. Transitivity of control proves the claim for that coordinate. A circular interval crossing the chosen seam is simply a union of cells; the same argument is made in a coordinate lift and then projected to the circle. The estimate and the available old laws are unchanged.
 
@@ -884,24 +884,24 @@ The important bound in Lemma 7.1 is the number $T=O(K)$ of transfers, not the s
  \mathcal R(\lfloor6n/5\rfloor)$$ for every sufficiently large $n$; iteration from $n_0$ gives unbounded window lengths. Put $n'=\lfloor6n/5\rfloor$. In a window of length $n'$ on the $x$ axis take the two end subwindows $W_-$ and $W_+$, each of length $\lfloor0.9n\rfloor$. Their intersection has length at least $0.59n$ for large $n$. Its circular cells form an anchor partition of mesh at most $2C/n$.
 
 Fix an anchor cell $U$. Each of the two old laws decomposes its canonical copy into prefixes and suffixes at that subwindow’s cuts. Both give the same copy on $U$, since the common anchor partition already has its old law. Contributions on different anchor cells commute, including contributions obtained from different subwindows: move one small alphabet to unused letters conditionally on its anchor cell, as in Lemma 6.6. For a cut $a$ in $U$ write its prefix and suffix representations as $l_a,h_a$; these have common star source $\mathop{\mathrm{Alt}}(I)^\ast$. If the cut occurs in both subwindows it belongs to the anchor partition, and the two representations already agree. Lemma 7.2 shows that it remains to prove $$\begin{equation}
-\label{eq:prefix-suffix}
+\tag{52}
  [l_a(\mathop{\mathrm{Alt}}(I)^\ast),h_b(\mathop{\mathrm{Alt}}(I')^\ast)]=1\qquad(a<b)
 \end{equation}$$ for arbitrary small alphabets, and then to apply Lemma 6.4. Pairs coming from one subwindow already commute by its old law.
 
 Suppose, then, that $a$ and $b$ come from different subwindows. The two embeddings of $\lambda$ have complementary roles in this comparison: its large ordinary value separates two thin rectangles, and its small conjugate value keeps the new transverse label in an old window. Use an ordinary lift of $U$ to order them. The endpoint separation bound gives $$\begin{equation}
-\label{eq:gap-ab}
+\tag{53}
  b-a\ge c/n'.
 \end{equation}$$ Split both copies by a $y$-grid from $\lfloor n/4\rfloor$ consecutive labels. This is permitted separately for each copy by the old rectangular law. Contributions on different $y$-cells commute by the conditional move on those cells. Thus fix one lifted $y$-cell $[t,t+h]$, where $h\le5C/n$. The two rectangles to be compared are $$R_-=(U\cap\{x<a\})\times[t,t+h],\qquad
- R_+=(U\cap\{x>b\})\times[t,t+h].$$ They have diameter $O(1/n)$. By (eq:prop-slope-choice) and (eq:gap-ab), $$\begin{equation}
-\label{eq:slope-separation}
+ R_+=(U\cap\{x>b\})\times[t,t+h].$$ They have diameter $O(1/n)$. By (50) and (53), $$\begin{equation}
+\tag{54}
  h<\lambda(b-a).
 \end{equation}$$ The allowable line $$\begin{equation}
-\label{eq:separating-line}
+\tag{55}
  y-t=\lambda(x-a)
 \end{equation}$$ therefore separates these rectangles: $R_-$ is above it and $R_+$ is below it.
 
-This geometric separation must now be proved at the level of controlled copies. Put $$z_-=(a,t),\qquad z_+=(b,t+\lambda(b-a)).$$ Both points lie in $\mathcal O^2$ in the chosen planar lifts. In the chart at $z_-$, the northwest quadrant lies above (eq:separating-line); in the chart at $z_+$, the southeast quadrant lies below it. For large $n$, both rectangles lie in the inner chart boxes. The actual quadrant tables, followed by intersection control, show that the copy on $R_-$ is controlled in the first positive sign and the copy on $R_+$ in the second negative sign. To justify using these tables we check the old coordinate windows explicitly. At $z_-$ the cuts $a,t$ are already available, and adding fixed chart sides to a window of length at most $0.9n$ still leaves length less than $n$. At $z_+$ the new $y$-label is governed by $$\begin{equation}
-\label{eq:label-contraction}
+This geometric separation must now be proved at the level of controlled copies. Put $$z_-=(a,t),\qquad z_+=(b,t+\lambda(b-a)).$$ Both points lie in $\mathcal O^2$ in the chosen planar lifts. In the chart at $z_-$, the northwest quadrant lies above (55); in the chart at $z_+$, the southeast quadrant lies below it. For large $n$, both rectangles lie in the inner chart boxes. The actual quadrant tables, followed by intersection control, show that the copy on $R_-$ is controlled in the first positive sign and the copy on $R_+$ in the second negative sign. To justify using these tables we check the old coordinate windows explicitly. At $z_-$ the cuts $a,t$ are already available, and adding fixed chart sides to a window of length at most $0.9n$ still leaves length less than $n$. At $z_+$ the new $y$-label is governed by $$\begin{equation}
+\tag{56}
  \nu(\lambda d)=\bar\lambda\nu(d)+\nu(\lambda)d,
  \qquad d=b-a.
 \end{equation}$$ Here $|\nu(d)|\le n'$ and $|d|\le2C/n$. Consequently $|\nu(\lambda d)|\le|\bar\lambda|n'+O(1)$. Adding this displacement and the fixed chart margins to the transverse window of length $n/4$ gives a window of length less than $n$. The $x$ coordinates use the second subwindow with a fixed margin. Every quadrant and box containment just invoked is thus a consequence of $\mathcal R(n)$.
@@ -912,7 +912,7 @@ By the choice of the small basis, the successive charts therefore have overlap r
 
 Apply Lemma 7.1 to the original $R_-$ and *each* overlap rectangle separately. The source windows have lengths $0.9n$ and $n/4$ as required, and the overlap has the fixed margin just obtained. Thus the copy on $R_-$ is controlled in that overlap. The two sign decisions agree there in the fixed table, so Lemma 6.6 says that their conjugations on the copy on $R_-$ agree exactly. Composing these equalities identifies the first positive sign’s action with the last one’s action.
 
-Although the chart chain has $O(n)$ steps, its geometric error does not grow with that number. The only enlargement is (eq:bridge-error), separately for each overlap and always starting from $R_-$. The chart chain composes equalities of actions, rather than successively enlarged rectangles. Figure 2 summarizes the separation and the short-window transfer used for each overlap. The copy on $R_-$ is now controlled in the last positive sign, whereas the copy on $R_+$ is controlled in its negative sign. These two signs have a true split table. The disjoint-control part of Lemma 6.6 proves their commutation and hence (eq:prefix-suffix).
+Although the chart chain has $O(n)$ steps, its geometric error does not grow with that number. The only enlargement is (51), separately for each overlap and always starting from $R_-$. The chart chain composes equalities of actions, rather than successively enlarged rectangles. Figure 2 summarizes the separation and the short-window transfer used for each overlap. The copy on $R_-$ is now controlled in the last positive sign, whereas the copy on $R_+$ is controlled in its negative sign. These two signs have a true split table. The disjoint-control part of Lemma 6.6 proves their commutation and hence (52).
 
 Lemma 7.2 now splits all the new cuts of $U$ into their actual consecutive intervals. Their perfect factor images commute. The central kernel of each source $\mathop{\mathrm{Alt}}(I)^\ast\to\mathop{\mathrm{Alt}}(I)$ has central image in its own factor, and hence in the product of all factors. Every original input copy is the prescribed product of these interval copies. Quotienting their generated group by its center therefore gives a quotient of the product of ordinary alternating groups indexed by the actual intervals. Doing this in every anchor cell supplies exactly the assignment-group map for the new one-coordinate central law. The identical argument with $x-\lambda y$ proves the $y$ law. Every pair of one primitive $x$ test and one primitive $y$ test has a joint true table at arbitrary offsets: a translation in the two coordinates changes the offsets independently. Apply Lemma 6.7 to assemble the new coordinate laws. Their already established one-coordinate exclusions leave exactly the products of actual interval cells, so no spurious rectangular assignment remains. Lemma 6.4 extends this law simultaneously to the required alphabets, completing the induction. ◻
 
@@ -955,11 +955,11 @@ The remaining task is to remove those formal extra sides and prove the joint law
 *Proof.* Outside $B$ the actual law of $p$ with its own clipping box gives the assertion, by exterior rectangular control. Consider the interior side, allowing $z$ itself to be on an edge or corner of $B$. We give the argument for $L=\{y-\lambda x=c_0\}$; interchange coordinates for the other slope. Put $d=z_y-\lambda z_x-c_0\ne0$.
 
 Suppose first that $d>0$. The point on $L$ with coordinates $$(z_x+d/(2\lambda),\ z_y-d/2)$$ has $z$ strictly northwest of it. By density choose $q_x\in\mathcal O$ within $d/(4\lambda)$ of its first coordinate, and put $q_y=\lambda q_x+c_0\in\mathcal O$. Then $$\begin{equation}
-\label{eq:strict-quadrant}
+\tag{57}
  q_x-z_x>d/(4\lambda),\qquad z_y-q_y>d/4.
 \end{equation}$$ The northwest quadrant based at $q=(q_x,q_y)$ lies wholly on the positive side of $L$. For $d<0$, the same formula with $|d|/(4\lambda)$ as the allowed perturbation puts $z$ strictly southeast of $q$; that quadrant lies wholly on the negative side. Thus the coordinate inequalities have positive room even when the inactive line is arbitrarily close to $z$.
 
-If $|d|$ is below a fixed small threshold, choose that threshold so that $q$ and $z$ fit in the inner margins of a line chart. Lemma 7.4 compares the original predicate with that chart near $z$, clipping the first overlap to $B$. By (eq:strict-quadrant), all sufficiently small cells on the interior side of $B$ are controlled in the indicated quadrant and in the chart box. The genuine line–quadrant table says that its sign decision there is respectively the constant permutation or the identity. Intersection and transitivity of control give the claimed action on the controlled copy. No sign attached to a formal sector was used to infer its location.
+If $|d|$ is below a fixed small threshold, choose that threshold so that $q$ and $z$ fit in the inner margins of a line chart. Lemma 7.4 compares the original predicate with that chart near $z$, clipping the first overlap to $B$. By (57), all sufficiently small cells on the interior side of $B$ are controlled in the indicated quadrant and in the chart box. The genuine line–quadrant table says that its sign decision there is respectively the constant permutation or the identity. Intersection and transitivity of control give the claimed action on the controlled copy. No sign attached to a formal sector was used to infer its location.
 
 For $|d|$ above the fixed threshold, use the finite rectangular grid included with the primitive chart. Choose its mesh small enough that every cell meeting the part with this lower bound on $|d|$ lies strictly on the same side of the line. This is possible because the defining linear form has fixed norm. The individual actual table of $p$ with the grid gives its constant action there. Rectangular control transfers the assertion to any sufficiently small $P$ near $z$. Cells meeting a grid boundary may be further split by that fixed grid; this changes neither the conclusion nor the initial data.
 
@@ -993,9 +993,9 @@ Every polygon is a Boolean combination of finitely many translated primitive tes
 
 ### Why one finite presentation suffices
 
-For clarity, we finish by giving the order of the choices used in this section. First fix the arithmetic constants and choose $\lambda$ satisfying (eq:prop-slope-choice). Next choose the finite concurrent representatives, chart boxes and margins, quadrant tables, and the fixed grids used away from a line. Choose the short tangent bases, finite recentering offsets, and comparison tables inside those margins. These choices determine a finite label bound $B$ for every fixed relative configuration, and a finite constant $K$ for the chart walks in the rectangular induction. They also determine all bounded support requirements. Choose the finite track number $m$ beyond these requirements, the spare banks of the lifting calculus, and the thresholds required elsewhere in the argument.
+For clarity, we finish by giving the order of the choices used in this section. First fix the arithmetic constants and choose $\lambda$ satisfying (50). Next choose the finite concurrent representatives, chart boxes and margins, quadrant tables, and the fixed grids used away from a line. Choose the short tangent bases, finite recentering offsets, and comparison tables inside those margins. These choices determine a finite label bound $B$ for every fixed relative configuration, and a finite constant $K$ for the chart walks in the rectangular induction. They also determine all bounded support requirements. Choose the finite track number $m$ beyond these requirements, the spare banks of the lifting calculus, and the thresholds required elsewhere in the argument.
 
-Only now choose $n_0$. It is large enough for every strict window inequality, for the rectangles and the separating segment to fit in the prescribed chart margins, and for $$\frac{9C(\lceil20(K+2)\rceil+1)}{n_0}<\delta.$$ Enlarge it also for the fixed margins in (eq:label-contraction). Finally impose the finite true tables for the coordinate window of length $n_0$ and for the finite geometric menu, with their specified representative words and bounded alphabet enlargements. After common translations these are exactly the tables used above.
+Only now choose $n_0$. It is large enough for every strict window inequality, for the rectangles and the separating segment to fit in the prescribed chart margins, and for $$\frac{9C(\lceil20(K+2)\rceil+1)}{n_0}<\delta.$$ Enlarge it also for the fixed margins in (56). Finally impose the finite true tables for the coordinate window of length $n_0$ and for the finite geometric menu, with their specified representative words and bounded alphabet enlargements. After common translations these are exactly the tables used above.
 
 Later induction levels add no initial relation. Nor does an arbitrarily close inactive line require a new small geometric template: its strict quadrant is a translate of a fixed line–quadrant table, and only the independently controlled rectangular cell becomes smaller. Likewise arbitrarily long words require more cells and more successive comparisons, but only finitely many tracks at any one comparison. Thus Theorem 7.7 is a statement inside a single finitely presented group $\widehat G$.
 
@@ -1017,24 +1017,24 @@ Here is the elementary consequence of perfection that will repeatedly turn a cen
 A parameterized five-slot configuration is data $$\begin{equation}
  S=(U;(i_1,u_1),\ldots,(i_5,u_5)),
  \qquad U\subseteq X,\quad i_j\in\{1,\ldots,m\},\quad u_j\in\Gamma,
- \label{eq:slot-configuration}
+ \tag{58}
 \end{equation}$$ where $U$ is a Boolean polygon and the five images of the maps $$s_j:U\longrightarrow mX,\qquad s_j(x)=(i_j,x+u_j)$$ are pairwise disjoint. Addition is modulo the coordinate periods, with the induced action on $X$. Thus equal track indices are allowed precisely when the corresponding translated pieces are disjoint. The ordering identifies slot permutations with $E=\mathop{\mathrm{Alt}}(\{1,\ldots,5\})$. All representations associated to five-slot configurations will have the same source $E^\ast$. For an empty $U$ the representation is the trivial one, and empty pieces in refinements will be omitted.
 
 For a proper track set $J$ and offsets $a_i\in\Gamma$ for $i\in J$, choose $f\in B_m$ with $f_i=a_i$ on $J$. Such an $f$ exists by balancing the sum on one track outside $J$. Conjugating aligned representations on $J$ by $t(f)$ gives their representations in the *offset frame* $a$. The choice of $f$ has no effect: if $f'$ is another choice, then $f'-f$ vanishes on $J$ and $t(f'-f)$ commutes with every aligned word there. Every finite central law on $J$ consequently gives the same central law in this frame.
 
-Suppose first that the $i_j$ in (eq:slot-configuration) are distinct. Put $I=\{i_1,\ldots,i_5\}$, let $\iota_{\boldsymbol i}^\ast:E^\ast\to\mathop{\mathrm{Alt}}(I)^\ast$ be the isomorphism induced by $j\mapsto i_j$, and choose $f\in B_m$ with $f_{i_j}=u_j$. Define $$\begin{equation}
+Suppose first that the $i_j$ in (58) are distinct. Put $I=\{i_1,\ldots,i_5\}$, let $\iota_{\boldsymbol i}^\ast:E^\ast\to\mathop{\mathrm{Alt}}(I)^\ast$ be the isomorphism induced by $j\mapsto i_j$, and choose $f\in B_m$ with $f_{i_j}=u_j$. Define $$\begin{equation}
  \rho_S(s)=t(f)\rho_{U,I}(\iota_{\boldsymbol i}^\ast(s))t(f)^{-1},
  \qquad s\in E^\ast.
- \label{eq:distinct-slot-copy}
+ \tag{59}
 \end{equation}$$ This is independent of the balancing coordinates of $f$, and its projection is the indicated alternating slot permutation.
 
-**Lemma 8.1** (Compatibility of frames). *For distinct-track configurations, the representations (eq:distinct-slot-copy) have the following properties.*
+**Lemma 8.1** (Compatibility of frames). *For distinct-track configurations, the representations (59) have the following properties.*
 
 1.  *Replacing $U$ by $U+v$ and every $u_j$ by $u_j-v$ leaves the representation unchanged, with the corresponding reparameterization.*
 
 2.  *If $U=\bigsqcup_{\alpha=1}^r U_\alpha$, then $$\begin{equation}
      \rho_S(s)=\prod_{\alpha=1}^r\rho_{S|U_\alpha}(s),
-     \label{eq:slot-refinement-distinct}
+     \tag{60}
     \end{equation}$$ and the factor images commute pairwise.*
 
 3.  *For a constant even track permutation $c$, conjugation by its fixed lift sends $\rho_S$ to the representation of the tuple obtained by replacing $i_j$ by $c(i_j)$.*
@@ -1043,7 +1043,7 @@ Suppose first that the $i_j$ in (eq:slot-configuration) are distinct. Put $I=\{
      t(d)\rho_S(s)t(d)^{-1}=\rho_{dS}(s),
      \qquad
      dS=(U;(i_j,u_j+d_{i_j})_{j=1}^5).
-     \label{eq:distinct-translation}
+     \tag{61}
     \end{equation}$$*
 
 *More generally, a representation on a subalphabet computed in an offset frame agrees with its own frame definition. Two frames giving the same offsets on that subalphabet, up to the common reparameterization in (i), give identical representations there.*
@@ -1061,54 +1061,54 @@ We next prove transport by aligned words. Private track blocks move the entire r
  \qquad L_j=\{i_j,p_{j,1},\ldots,p_{j,4}\},
  \qquad K_j=\rho_{V_j,L_j}(\mathop{\mathrm{Alt}}(L_j)^\ast).$$ The projected element $\pi(b)$ fixes the source track pointwise on $V_j$ and fixes every private track. It therefore commutes with the projection of $K_j$. Take the finite family consisting of all tests occurring in a chosen aligned expression for $b$, the five tests $V_j$, and constants, on the union of the track sets involved. Theorem 7.7 gives a central extension of its pointwise group. Within that subgroup, $[b,k]$ is central for $k\in K_j$. Since $K_j$ is perfect, the central-commutator argument above proves $$\begin{equation}
  [b,K_j]=1\qquad (1\leq j\leq5).
- \label{eq:fixer-private-commutation}
+ \tag{62}
 \end{equation}$$
 
 Choose $a_j\in K_j$ projecting to the cycle $(i_j\ p_{j,1}\ p_{j,2})$ on $V_j$, and set $a=a_5\cdots a_1$. There is one common offset frame on the union of the $L_j$: assign offset $u_j$ to every track in $L_j$. In this frame, $K_j$ is the aligned conditional copy on $U$ with track set $L_j$. Thus $a$ and $\rho_S$ lie in one conjugate of a subgroup with an aligned central law. In its pointwise model, $a$ sends the $j$th slot to $(p_{j,1},U+u_j)$. Uniqueness for homomorphisms from $E^\ast$ in this central extension gives the exact identity $$\begin{equation}
  a\rho_S(s)a^{-1}=\rho_T(s),
  \qquad T=(U;(p_{j,1},u_j)_{j=1}^5).
- \label{eq:private-evacuation}
-\end{equation}$$ Here compatibility of subframes in Lemma 8.1 identifies the two maps with their definitions in (eq:distinct-slot-copy).
+ \tag{63}
+\end{equation}$$ Here compatibility of subframes in Lemma 8.1 identifies the two maps with their definitions in (59).
 
-The tracks occupied by $T$ are outside $J$. Write its representation using a balancing vector $f_T$ which is zero on $J$: prescribe $u_j$ on $p_{j,1}$ and balance on a further track outside both sets. The aligned base copy for $T$ commutes with $b$ by disjoint-track commutation, and $t(f_T)$ commutes with $b$ because $f_T$ vanishes on $J$. Consequently $[b,\rho_T(E^\ast)]=1$. Equation (eq:fixer-private-commutation) also gives $[b,a]=1$. Conjugating (eq:private-evacuation) back proves $[b,\rho_S(E^\ast)]=1$. ◻
+The tracks occupied by $T$ are outside $J$. Write its representation using a balancing vector $f_T$ which is zero on $J$: prescribe $u_j$ on $p_{j,1}$ and balance on a further track outside both sets. The aligned base copy for $T$ commutes with $b$ by disjoint-track commutation, and $t(f_T)$ commutes with $b$ because $f_T$ vanishes on $J$. Consequently $[b,\rho_T(E^\ast)]=1$. Equation (62) also gives $[b,a]=1$. Conjugating (63) back proves $[b,\rho_S(E^\ast)]=1$. ◻
 
 **Lemma 8.3** (Aligned transport between distinct-track tuples). *Let $S=(U;(i_j,u_j)_{j=1}^5)$ and $T=(U;(k_j,u_j)_{j=1}^5)$ be configurations, each with distinct track indices. If an aligned word $b$ sends the $j$th parameterized slot of $S$ to the $j$th slot of $T$, then $$\begin{equation}
  b\rho_S(s)b^{-1}=\rho_T(s)\qquad(s\in E^\ast),
- \label{eq:distinct-aligned-transport}
+ \tag{64}
 \end{equation}$$ whenever the fixed reserve supplies the tracks of Lemma 8.2 for $b$ and an even constant reindexing of the two tuples.*
 
 *Proof.* Extend the bijection $i_j\mapsto k_j$ to a permutation of the union of the two five-element sets. If it is odd, multiply by a transposition on two additional tracks. The resulting even constant permutation $c$ has support at most twelve and sends $S$ to $T$ parameterwise. The aligned word $c^{-1}b$ fixes $S$ pointwise. Apply Lemma 8.2, and then the constant-reindexing identity of Lemma 8.1. ◻
 
 ### Repeated tracks and independence of routing
 
-We now construct the representation of (eq:slot-configuration) without a distinctness assumption on the $i_j$. An *admissible routing* of $S$ is an aligned word $r$ on an alphabet of at most $25$ tracks containing all source and terminal track labels, whose projected action sends its five slots parameterwise to a tuple $T$ on distinct tracks. Since an aligned word preserves base coordinates, $T$ has the form $(U;(k_j,u_j)_{j=1}^5)$. A routing need not act trivially outside the specified slots; this is useful when the same routing is applied to a subdivision of $U$.
+We now construct the representation of (58) without a distinctness assumption on the $i_j$. An *admissible routing* of $S$ is an aligned word $r$ on an alphabet of at most $25$ tracks containing all source and terminal track labels, whose projected action sends its five slots parameterwise to a tuple $T$ on distinct tracks. Since an aligned word preserves base coordinates, $T$ has the form $(U;(k_j,u_j)_{j=1}^5)$. A routing need not act trivially outside the specified slots; this is useful when the same routing is applied to a subdivision of $U$.
 
 Such a routing always exists. Choose four private tracks for each leg, all outside the occupied source tracks and all different. On $V_j=U+u_j$ choose an element of the perfect aligned copy on $$L_j=\{i_j,p_{j,1},p_{j,2},p_{j,3},p_{j,4}\}$$ projecting to $(i_j\ p_{j,1}\ p_{j,2})$. Multiply these five elements to obtain $r$. Each factor sends its own slot to $p_{j,1}$. It fixes every other source slot: different source tracks are not in its private block, and slots sharing $i_j$ have disjoint Boolean regions by hypothesis. Private destinations of different legs are distinct. The total support is at most $5+5\cdot4=25$.
 
 For an admissible routing $r:S\to T$, define provisionally $$\begin{equation}
  \rho_S^{\,r}(s)=r^{-1}\rho_T(s)r.
- \label{eq:routed-copy}
+ \tag{65}
 \end{equation}$$ The next lemma proves equality of these maps in $\widehat G$ itself.
 
-**Lemma 8.4** (Independence of routing). *For every five-slot configuration $S$, the homomorphism (eq:routed-copy) is independent of its admissible routing. Denote it by $\rho_S:E^\ast\to\widehat G$. It agrees with (eq:distinct-slot-copy) when the tracks are distinct. For every finite polygonal partition $U=\bigsqcup_\alpha U_\alpha$, $$\begin{equation}
+**Lemma 8.4** (Independence of routing). *For every five-slot configuration $S$, the homomorphism (65) is independent of its admissible routing. Denote it by $\rho_S:E^\ast\to\widehat G$. It agrees with (59) when the tracks are distinct. For every finite polygonal partition $U=\bigsqcup_\alpha U_\alpha$, $$\begin{equation}
  \rho_S(s)=\prod_\alpha\rho_{S|U_\alpha}(s),
- \label{eq:slot-refinement}
+ \tag{66}
 \end{equation}$$ with pairwise commuting factor images. Common reparameterization of $U$ and the $u_j$ leaves $\rho_S$ unchanged.*
 
 *Proof.* Let $r_1:S\to T_1$ and $r_2:S\to T_2$ be two admissible routings. The aligned word $b=r_2r_1^{-1}$ sends $T_1$ to $T_2$ parameterwise. Both terminal tuples have distinct tracks, so Lemma 8.3 applies and gives $$r_2r_1^{-1}\rho_{T_1}(s)r_1r_2^{-1}=\rho_{T_2}(s).$$ After multiplying by $r_2^{-1}$ and $r_2$, this is precisely $\rho_S^{\,r_1}(s)=\rho_S^{\,r_2}(s)$. A distinct-track tuple admits the identity routing, proving agreement with its earlier definition.
 
-Fix one routing $r:S\to T$. It is also an admissible routing of every $S|U_\alpha$ to $T|U_\alpha$: its support bound has not changed. Apply Lemma 8.1(ii) to $T$, and conjugate the identity and its commutation assertions by $r^{-1}$. This proves (eq:slot-refinement). For common reparameterization, use the same routing, which depends only on the actual parameterized slot maps after their domain identification, and apply Lemma 8.1(i) at its distinct-track target. ◻
+Fix one routing $r:S\to T$. It is also an admissible routing of every $S|U_\alpha$ to $T|U_\alpha$: its support bound has not changed. Apply Lemma 8.1(ii) to $T$, and conjugate the identity and its commutation assertions by $r^{-1}$. This proves (66). For common reparameterization, use the same routing, which depends only on the actual parameterized slot maps after their domain identification, and apply Lemma 8.1(i) at its distinct-track target. ◻
 
 Routing independence has now been established using aligned words only. In particular, it is available before any claim that a translation transports a repeated-track configuration.
 
 **Lemma 8.5** (Aligned transport of arbitrary tuples). *Let $b$ be an aligned word supported on at most five tracks. Suppose that it sends a five-slot configuration $S$ parameterwise to a configuration $T$ with constant track labels on each leg. Then $$\begin{equation}
  b\rho_S(s)b^{-1}=\rho_T(s)\qquad(s\in E^\ast).
- \label{eq:aligned-slot-transport}
-\end{equation}$$ If track labels vary within $U$, the same assertion holds piecewise on a finite polygonal partition of $U$, with the product interpretation of (eq:slot-refinement).*
+ \tag{67}
+\end{equation}$$ If track labels vary within $U$, the same assertion holds piecewise on a finite polygonal partition of $U$, with the product interpretation of (66).*
 
 *Proof.* Choose admissible routings $r_S:S\to S'$ and $r_T:T\to T'$. The word $r_Tbr_S^{-1}$ is aligned and sends the distinct-track tuple $S'$ to $T'$. Lemma 8.3 gives $$(r_Tbr_S^{-1})\rho_{S'}(s)(r_Tbr_S^{-1})^{-1}=\rho_{T'}(s).$$ Conjugate by $r_T^{-1}$ and use the definitions of $\rho_S$ and $\rho_T$. The support of the transition word is at most $25+5+25=55$, so this application uses a fixed reserve.
 
-For the last assertion, the finitely many polygon tests in $b$ induce a finite partition on each map $x\mapsto x+u_j$. Their common refinement makes all five terminal track labels constant. Apply the proved identity on every part and multiply, using (eq:slot-refinement). ◻
+For the last assertion, the finitely many polygon tests in $b$ induce a finite partition on each map $x\mapsto x+u_j$. Their common refinement makes all five terminal track labels constant. Apply the proved identity on every part and multiply, using (66). ◻
 
 ### Balanced translations
 
@@ -1117,7 +1117,7 @@ The representations on repeated tracks are now independent of routing. We next u
 **Lemma 8.6** (Translation transport). *For every $d\in B_m$ and every five-slot configuration $S$, $$\begin{equation}
  t(d)\rho_S(s)t(d)^{-1}=\rho_{dS}(s),
  \qquad s\in E^\ast,
- \label{eq:translation-slot-transport}
+ \tag{68}
 \end{equation}$$ where $dS=(U;(i_j,u_j+d_{i_j})_{j=1}^5)$.*
 
 *Proof.* It suffices to treat the fixed generators of $B_m$, each supported on two tracks, and their inverses. The general statement then follows by composition and additivity of $t$.
@@ -1125,21 +1125,21 @@ The representations on repeated tracks are now independent of routing. We next u
 Choose the private-block routing $r:S\to T$ used in the existence proof above. Its $j$th factor lies in $\rho_{V_j,L_j}(\mathop{\mathrm{Alt}}(L_j)^\ast)$, where $V_j=U+u_j$. Choose $d'\in B_m$ as follows: $$\begin{equation}
  d'_i=d_i\quad\text{on every occupied source track }i,
  \qquad d'_{p_{j,a}}=d_{i_j}\quad(1\leq j\leq5,\ 1\leq a\leq4).
- \label{eq:blockwise-translation}
+ \tag{69}
 \end{equation}$$ Put $d'=0$ on the other tracks except for one unused track, on which we balance the sum. Repeated source labels give consistent prescriptions because they prescribe the same $d_i$. Thus $d'$ is constant on each $L_j$, and has support at most $26$. Set $$\delta=d-d'.$$ The translation $\delta$ vanishes on all occupied source tracks and has bounded support (at most $28$ is sufficient).
 
 We first show $$\begin{equation}
  [t(\delta),\rho_S(E^\ast)]=1.
- \label{eq:delta-centralizes}
+ \tag{70}
 \end{equation}$$ Choose another private-block routing $q:S\to T_0$, with all its private tracks outside the support of $\delta$. Every track in each of its five blocks then has $\delta_i=0$. Outside-support translation commutation, from Lemma 6.5, gives $[t(\delta),q]=1$ factor by factor. The tuple $T_0$ has distinct tracks, all outside the support of $\delta$. Write $$\rho_{T_0}(s)=t(f)\rho_{U,I_0}
-       (\iota_{\boldsymbol k}^\ast(s))t(f)^{-1}.$$ The element $t(\delta)$ commutes with $t(f)$ by additivity and with the aligned representation on $I_0$ because it is zero on $I_0$. It therefore centralizes $\rho_{T_0}(E^\ast)$. By the already proved routing independence, $\rho_S=q^{-1}\rho_{T_0}q$, proving (eq:delta-centralizes). This argument uses only the distinct-track frame formula and outside-support commutation.
+       (\iota_{\boldsymbol k}^\ast(s))t(f)^{-1}.$$ The element $t(\delta)$ commutes with $t(f)$ by additivity and with the aligned representation on $I_0$ because it is zero on $I_0$. It therefore centralizes $\rho_{T_0}(E^\ast)$. By the already proved routing independence, $\rho_S=q^{-1}\rho_{T_0}q$, proving (70). This argument uses only the distinct-track frame formula and outside-support commutation.
 
-Next conjugate the original routing by $t(d')$. Since $d'$ is constant on $L_j$, the common-translation law for aligned polygon representations replaces its $j$th conditional factor on $V_j$ by the same factor on $V_j+d_{i_j}$. Hence $$r'=t(d')rt(d')^{-1}$$ is an aligned word on the same at-most-$25$ tracks. It routes $d'S$ to $d'T$, preserving base coordinates at this new configuration. It is therefore an admissible routing. The distinct-track formula (eq:distinct-translation) gives $$\begin{split}
+Next conjugate the original routing by $t(d')$. Since $d'$ is constant on $L_j$, the common-translation law for aligned polygon representations replaces its $j$th conditional factor on $V_j$ by the same factor on $V_j+d_{i_j}$. Hence $$r'=t(d')rt(d')^{-1}$$ is an aligned word on the same at-most-$25$ tracks. It routes $d'S$ to $d'T$, preserving base coordinates at this new configuration. It is therefore an admissible routing. The distinct-track formula (61) gives $$\begin{split}
  t(d')\rho_S(s)t(d')^{-1}
  &=r'^{-1}\bigl(t(d')\rho_T(s)t(d')^{-1}\bigr)r'\\
  &=r'^{-1}\rho_{d'T}(s)r'
  =\rho_{d'S}(s).
- \end{split}$$ Finally, $d'S=dS$ because $d'=d$ on the occupied source tracks, while $t(d)=t(d')t(\delta)$. Equation (eq:delta-centralizes) now proves (eq:translation-slot-transport). ◻
+ \end{split}$$ Finally, $d'S=dS$ because $d'=d$ on the occupied source tracks, while $t(d)=t(d')t(\delta)$. Equation (70) now proves (68). ◻
 
 ##### The fixed number of tracks.
 
@@ -1157,10 +1157,10 @@ Let $N\leq\widehat G$ be the subgroup generated by $\rho_S(E^\ast)$ over all par
 
 It remains to include the balanced translation generators. Let $v$ be one of the two fixed generators of $\Gamma$, and choose four distinct tracks $i,j,k,h$. Put $$c=(i\ j\ k),\qquad a=v e_i-v e_h\in B_m,$$ where $e_i$ denotes placement in the $i$th track coordinate. We use the same symbol $c$ for the specified constant lift. The additive and constant-reindexing relations give $$\begin{equation}
  [c,t(a)]=t(c\cdot a-a)=t(v e_j-v e_i).
- \label{eq:translation-as-slot-product}
-\end{equation}$$ The commutator convention is $[x,y]=xyx^{-1}y^{-1}$. On the other hand, $$[c,t(a)]=c\,\bigl(t(a)c^{-1}t(a)^{-1}\bigr).$$ The first factor belongs to a constant five-track representation, after adjoining two track labels to the three moved by $c$. The second belongs to its offset-frame conjugate and hence, by (eq:distinct-slot-copy), to another five-slot representation. Both factors are in $N$, so $t(v e_j-v e_i)\in N$.
+ \tag{71}
+\end{equation}$$ The commutator convention is $[x,y]=xyx^{-1}y^{-1}$. On the other hand, $$[c,t(a)]=c\,\bigl(t(a)c^{-1}t(a)^{-1}\bigr).$$ The first factor belongs to a constant five-track representation, after adjoining two track labels to the three moved by $c$. The second belongs to its offset-frame conjugate and hence, by (59), to another five-slot representation. Both factors are in $N$, so $t(v e_j-v e_i)\in N$.
 
-Such differences generate $B_m$. Only the fixed basis differences are needed for the finite generator list, and the finitely many instances of (eq:translation-as-slot-product) are among the initial relations of Section 6 (they also follow from its additive and reindexing relations). This proves $N=\widehat G$ without assuming that any conjugating translation already belongs to $N$. ◻
+Such differences generate $B_m$. Only the fixed basis differences are needed for the finite generator list, and the finitely many instances of (71) are among the initial relations of Section 6 (they also follow from its additive and reindexing relations). This proves $N=\widehat G$ without assuming that any conjugating translation already belongs to $N$. ◻
 
 **Theorem 8.8** (A finitely presented central cover). *For all sufficiently large fixed finite $m$, there is a finitely presented group $\widehat G$ and a surjective homomorphism $\pi:\widehat G\to A_m$ whose kernel is central.*
 
@@ -1173,10 +1173,10 @@ There is a finite polygonal partition $U=\bigsqcup_\alpha U_\alpha$ such that, a
 On a nonempty $U_\alpha$, follow the resulting five-slot tuple through successive letters. The images remain disjoint because every projected letter is a bijection. Lemma 8.5 applies to aligned letters and Lemma 8.6 to translation letters. Composing their exact conjugation identities gives $$\begin{equation}
  w\rho_{S|U_\alpha}(s)w^{-1}
    =\rho_{\pi(w)(S|U_\alpha)}(s).
- \label{eq:word-slot-transport}
-\end{equation}$$ Since $\pi(w)=1$, the terminal tuple equals the initial tuple parameterwise. In particular the terminal track labels are the same; the terminal offsets are the same in $\Gamma$, since the translation action on $X$ is free. The right side of (eq:word-slot-transport) is consequently $\rho_{S|U_\alpha}(s)$.
+ \tag{72}
+\end{equation}$$ Since $\pi(w)=1$, the terminal tuple equals the initial tuple parameterwise. In particular the terminal track labels are the same; the terminal offsets are the same in $\Gamma$, since the translation action on $X$ is free. The right side of (72) is consequently $\rho_{S|U_\alpha}(s)$.
 
-Multiply these identities over $\alpha$ and use the exact refinement formula (eq:slot-refinement). We obtain $[w,\rho_S(E^\ast)]=1$ for every configuration $S$. Lemma 8.7 says that these images generate $\widehat G$, so $w\in Z(\widehat G)$. Since $w$ was arbitrary, $\ker\pi\subseteq Z(\widehat G)$, as required. ◻
+Multiply these identities over $\alpha$ and use the exact refinement formula (66). We obtain $[w,\rho_S(E^\ast)]=1$ for every configuration $S$. Lemma 8.7 says that these images generate $\widehat G$, so $w\in Z(\widehat G)$. Since $w$ was arbitrary, $\ker\pi\subseteq Z(\widehat G)$, as required. ◻
 
 ## Finite presentation and the main theorem
 
@@ -1189,7 +1189,7 @@ We now combine the two finiteness statements. Their separation is useful: finite
  \longrightarrow K\longrightarrow E_{\mathrm{ab}}
  \longrightarrow G_{\mathrm{ab}}\longrightarrow0.$$ Here the usual coinvariant term $K/[E,K]$ is $K$ because the kernel is central. The image of $H_2(G;\mathbb Z)$ is a finitely generated abelian subgroup of $K$. Its quotient in $K$ embeds in the finitely generated abelian group $E_{\mathrm{ab}}$, and hence is finitely generated as well. Thus $K$ is finitely generated abelian. Choose generators $k_1,\ldots,k_s$ and represent them by words in a finite presentation of $E$. Adding these $s$ words as relators presents $E/K\cong G$, since a central subgroup generated by these elements is also their normal closure. ◻
 
-*Proof of Theorem 1.1.* Choose $\lambda$ as in (eq:lambda-choice). Then choose a finite number $m$ of tracks large enough for both Theorem 5.1 and Theorem 8.8, including the fixed reserves used in the latter. These are finitely many requirements on $m$; none depends on the length of a later word or the size of a later polygon partition.
+*Proof of Theorem 1.1.* Choose $\lambda$ as in (3). Then choose a finite number $m$ of tracks large enough for both Theorem 5.1 and Theorem 8.8, including the fixed reserves used in the latter. These are finitely many requirements on $m$; none depends on the length of a later word or the size of a later polygon partition.
 
 Set $G=A_m$. Theorem 3.3 makes $G$ infinite, perfect, and simple. Theorem 4.1 makes $F_m$ amenable, and the subgroup passage proved there makes $G$ amenable in the stated Følner sense. Theorem 5.1 gives finite generation of $H_2(G;\mathbb Z)$, while Theorem 8.8 gives a finitely presented central extension of $G$. Lemma 9.1 now proves that $G$ is finitely presented. These are all the required properties. ◻
 

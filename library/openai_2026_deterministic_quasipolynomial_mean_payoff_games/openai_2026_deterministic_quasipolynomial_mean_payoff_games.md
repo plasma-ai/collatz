@@ -66,10 +66,10 @@ This section specifies the finite-box input used from the companion, then proves
 Fix the input graph and ownership throughout. Following the integer cycle perturbation of Björklund and Vorobyov (Björklund and Vorobyov 2007, sec. 9), put $$\begin{equation}
  \widehat w(e)=(n+1)w(e)+1,
  \qquad W=\max_{e\in E}|\widehat w(e)|.
- \label{eq:bias}
+ \tag{2.1}
 \end{equation}$$ The edge set is nonempty. Each transformed weight is a nonzero integer, so $W\ge1$. If a simple directed cycle has length $\ell$ and original sum $c$, then $$\begin{equation}
  \widehat w(C)=(n+1)c+\ell,\qquad 1\le\ell\le n.
- \label{eq:cycle-signs}
+ \tag{2.2}
 \end{equation}$$ For $c\ge0$ the transformed sum is positive; for $c\le-1$ it is negative. Thus no simple cycle has zero transformed sum, and positive transformed sums correspond exactly to nonnegative original sums. A self-loop has $\ell=1$, and the calculation applies to every actual edge sequence when parallel edges are present.
 
 For all $z\in\mathbb Z^V$, define $$\begin{equation}
@@ -78,41 +78,41 @@ For all $z\in\mathbb Z^V$, define $$\begin{equation}
   \displaystyle\max_{e:i\to j}(\widehat w(e)+z_j),&i\in V_{\mathrm{Max}},\\[2mm]
   \displaystyle\min_{e:i\to j}(\widehat w(e)+z_j),&i\in V_{\mathrm{Min}}.
  \end{cases}
- \label{eq:operator}
+ \tag{2.3}
 \end{equation}$$ The finite, nonempty outgoing-edge sets ensure that these extrema are attained. With coordinatewise vector order and common scalar shifts, $$\begin{equation}
  z\le z'\ \Longrightarrow\ F(z)\le F(z'),
  \qquad F(z+t)=F(z)+t\quad(t\in\mathbb Z).
- \label{eq:operator-properties}
+ \tag{2.4}
 \end{equation}$$ For integer vectors $A\le u$, the notation $[A,u]$ denotes all integer vectors between them. A *subsolution* is a full vector $x\in[A,u]$ satisfying $x_i\le F_i(x)$ at every coordinate where $x_i>A_i$. A *supersolution* is a full vector $y\in[A,u]$ satisfying $y_i\ge F_i(y)$ wherever $y_i<u_i$. No inequality is required on the respective excluded boundary. These conventions agree with the companion’s Definition 2.2 (OpenAI 2026).
 
-**Lemma 2.1** (Finite-box comparison and basic iteration). *For the operator in Equation (eq:operator) and arbitrary finite integer bounds $A\le u$, every subsolution $x$ and supersolution $y$ in $[A,u]$ satisfy $x_i\le y_i$ for all $i\in V$. There is a unique $h\in[A,u]$ that is both a subsolution and a supersolution. It is precisely the unique fixed point of $$T_{A,u}(z)=\min\{u,\max\{A,F(z)\}\}.$$ Consequently every such pair satisfies $x\le h\le y$.*
+**Lemma 2.1** (Finite-box comparison and basic iteration). *For the operator in Equation (2.3) and arbitrary finite integer bounds $A\le u$, every subsolution $x$ and supersolution $y$ in $[A,u]$ satisfy $x_i\le y_i$ for all $i\in V$. There is a unique $h\in[A,u]$ that is both a subsolution and a supersolution. It is precisely the unique fixed point of $$T_{A,u}(z)=\min\{u,\max\{A,F(z)\}\}.$$ Consequently every such pair satisfies $x\le h\le y$.*
 
 *The following synchronous iteration finds $h$. Start with $p=A$; evaluate $q=T_{A,u}(p)$; return $p$ if $q=p$, and otherwise set $p=q$ and repeat. It uses at most $$1+\sum_{i\in V}(u_i-A_i)$$ evaluations of $T_{A,u}$, including the final stability test.*
 
-We use this statement from the complete September 25 companion, Lemmas 2.3–2.4 (OpenAI 2026). It permits negative endpoints and collapsed coordinates $A_i=u_i$. In particular its comparison conclusion concerns all vertices, even though each hypothesis is imposed only on its stated support. The operator and integer hypotheses are exactly those above, and Equation (eq:cycle-signs) verifies the required absence of zero simple-cycle sums. The sandwich inequality follows by comparing with $h$ on each side. We call $h$ the *box solution* and the iteration $\ensuremath{\mathsf{Basic}}$. The algorithm will invoke $\ensuremath{\mathsf{Basic}}$ only when the box width is bounded by an absolute constant.
+We use this statement from the complete September 25 companion, Lemmas 2.3–2.4 (OpenAI 2026). It permits negative endpoints and collapsed coordinates $A_i=u_i$. In particular its comparison conclusion concerns all vertices, even though each hypothesis is imposed only on its stated support. The operator and integer hypotheses are exactly those above, and Equation (2.2) verifies the required absence of zero simple-cycle sums. The sandwich inequality follows by comparing with $h$ on each side. We call $h$ the *box solution* and the iteration $\mathsf{Basic}$. The algorithm will invoke $\mathsf{Basic}$ only when the box width is bounded by an absolute constant.
 
 ### The two bands of a wide box
 
 Choose the initial dyadic width $$\begin{equation}
  D_0=\min\{2^d:d\in\mathbb Z_{\ge0},\ 2^d\ge64(n+1)(W+1)\}.
- \label{eq:initial-width}
+ \tag{2.5}
 \end{equation}$$ The next proposition establishes the game reduction for this width. The companion uses width $8nW$ in its own reduction; that different choice is not an input to the proof here.
 
 **Proposition 2.2** (Winning partition from the wide box). *Let $h$ be the box solution in $[0,D_0]^V$. Then $$V_{\mathrm{lo}}=\{i:h_i\le nW\},\qquad
  V_{\mathrm{hi}}=\{i:h_i\ge D_0-nW\}$$ partition $V$. There is a positional Max strategy under which every play starting in $V_{\mathrm{hi}}$ has original mean payoff at least zero. There is a positional Min strategy under which every play starting in $V_{\mathrm{lo}}$ has original upper limiting average at most $-1/n$. Both assertions allow arbitrary history-dependent opposition.*
 
-*Proof.* We first locate the coordinates of $h$, then construct the two strategies. If $0<h_i<D_0$, both box inequalities apply and give $h_i=F_i(h)$. Follow an edge attaining that equality and continue from its head as long as the current coordinate is interior. A first repeated vertex would yield a simple cycle of tight equalities $h_i=\widehat w(e)+h_j$, with transformed sum zero. This is impossible by Equation (eq:cycle-signs). A boundary is therefore reached within $n$ edges. Each edge changes the potential by at most $W$. Including the length-zero path from a boundary coordinate, every coordinate is within $nW$ of either $0$ or $D_0$. Since $D_0>2nW$, the two bands are disjoint and exhaust $V$.
+*Proof.* We first locate the coordinates of $h$, then construct the two strategies. If $0<h_i<D_0$, both box inequalities apply and give $h_i=F_i(h)$. Follow an edge attaining that equality and continue from its head as long as the current coordinate is interior. A first repeated vertex would yield a simple cycle of tight equalities $h_i=\widehat w(e)+h_j$, with transformed sum zero. This is impossible by Equation (2.2). A boundary is therefore reached within $n$ edges. Each edge changes the potential by at most $W$. Including the length-zero path from a boundary coordinate, every coordinate is within $nW$ of either $0$ or $D_0$. Since $D_0>2nW$, the two bands are disjoint and exhaust $V$.
 
 Every high coordinate is above the lower boundary. At a high Max vertex choose one outgoing edge satisfying $$\begin{equation}
                          h_i\le\widehat w(e)+h_j;
- \label{eq:high-edge}
+ \tag{2.6}
 \end{equation}$$ such an edge exists by the subsolution inequality. At a high Min vertex every outgoing edge satisfies this inequality. Each of these permitted edges has $$h_j\ge D_0-(n+1)W>nW,$$ so its head is high by the partition just proved. Fixing the Max choices and extending them arbitrarily outside the high band gives a positional strategy keeping all consistent plays from high vertices in that band.
 
-On a simple cycle of permitted edges, Equation (eq:high-edge) telescopes to a nonnegative transformed sum. Its original sum is therefore nonnegative. Let $W_0=\max_e|w(e)|$. Delete simple cycles successively from any finite play prefix until fewer than $n$ edges remain. The removed cycles have nonnegative original sums, and the remaining walk has weight at least $-(n-1)W_0$. Hence every prefix of every consistent play has at least that weight. Dividing by its length and taking a lower limit proves Max’s assertion.
+On a simple cycle of permitted edges, Equation (2.6) telescopes to a nonnegative transformed sum. Its original sum is therefore nonnegative. Let $W_0=\max_e|w(e)|$. Delete simple cycles successively from any finite play prefix until fewer than $n$ edges remain. The removed cycles have nonnegative original sums, and the remaining walk has weight at least $-(n-1)W_0$. Hence every prefix of every consistent play has at least that weight. Dividing by its length and taking a lower limit proves Max’s assertion.
 
 For the other band, every low coordinate is below the upper boundary. At a low Min vertex fix an edge attaining the minimum in $F_i(h)$, and at a low Max vertex permit all outgoing edges. The supersolution inequality gives $$\begin{equation}
                          h_i\ge\widehat w(e)+h_j
- \label{eq:low-edge}
+ \tag{2.7}
 \end{equation}$$ for each permitted edge. Its head satisfies $h_j\le(n+1)W<D_0-nW$, so it is low. These choices, extended arbitrarily elsewhere, give a positional Min strategy preserving the low band.
 
 Every simple cycle of permitted edges now has nonpositive transformed sum and hence original integer sum at most $-1$. Deleting simple cycles from a prefix of length $T$ leaves at most $n-1$ edges. Each deleted cycle has at most $n$ edges, so the number removed is at least $(T-(n-1))/n$. The original prefix weight is at most $$-\frac{T-(n-1)}n+(n-1)W_0.$$ Its upper limiting average is at most $-1/n$. The prefix estimates on both sides apply to every consistent edge sequence, independently of how the opposing player uses the history. ◻
@@ -122,21 +122,21 @@ Every simple cycle of permitted edges now has nonpositive transformed sum and he
 The recursion works on inputs $$\begin{equation}
  A\in\mathbb Z^V,\qquad D=2^d\ (d\in\mathbb Z_{\ge0}),\qquad
  a,b\in\mathbb Q_{>0}^V.
- \label{eq:recursive-input}
+ \tag{2.8}
 \end{equation}$$ Its box is $[A,u]$ with $u=A+D$, and its claim margin is $P=D/32$. For $S\subseteq V$ let $a(S)=\sum_{i\in S}a_i$ and $b(S)=\sum_{i\in S}b_i$. The positive rational vectors $a,b$ are called *masses*.
 
 **Definition 2.3** (Witnesses and their claims). A *Max witness* for $(A,D,a,b)$ is a subsolution $x\in[A,u]$ with support $S_x=\{i:x_i>A_i\}$ and $a(S_x)\le1$. It *claims* each $i$ with $x_i\ge u_i-P$. A *Min witness* is a supersolution $y\in[A,u]$ with support $S_y=\{i:y_i<u_i\}$ and $b(S_y)\le1$. It claims each $i$ with $y_i\le A_i+P$. A witness is *relevant* when it claims at least one index.
 
 Since $P<D$, every claim belongs to its witness’s support. Claims of opposite types cannot coincide: otherwise box comparison would give $u_i-P\le x_i\le y_i\le A_i+P$, contradicting $2P<D$. Masses limit the witnesses covered by an obligation; the graph itself always retains every vertex and edge.
 
-**Theorem 2.4** (Simultaneous labelling). *For every input in Equation (eq:recursive-input), the procedure $\ensuremath{\mathsf{Label}}(A,D,a,b)$ of Section 4 terminates and returns a vector in $\{+,-\}^V$. It assigns $+$ to every index claimed by any Max witness and $-$ to every index claimed by any Min witness.*
+**Theorem 2.4** (Simultaneous labelling). *For every input in Equation (2.8), the procedure $\mathsf{Label}(A,D,a,b)$ of Section 4 terminates and returns a vector in $\{+,-\}^V$. It assigns $+$ to every index claimed by any Max witness and $-$ to every index claimed by any Min witness.*
 
 All witnesses of a call are covered by this one output. They are neither enumerated nor supplied to the procedure. On vertices with no claim the theorem permits either label.
 
 Apply this guarantee to $$\begin{equation}
                   A=0,\qquad D=D_0,\qquad a_i=b_i=1/n.
- \label{eq:main-call}
-\end{equation}$$ Every support then has mass at most one. The box solution $h$ is therefore a witness of both types. Moreover $P=D_0/32\ge nW$, so its Max claims include all high vertices and its Min claims include all low vertices. By Proposition 2.2, a labelling satisfying Theorem 2.4 returns the exact winning set by taking its positively labelled vertices. This uses the existence and boundary location of $h$, without executing $\ensuremath{\mathsf{Basic}}$ on the wide initial box.
+ \tag{2.9}
+\end{equation}$$ Every support then has mass at most one. The box solution $h$ is therefore a witness of both types. Moreover $P=D_0/32\ge nW$, so its Max claims include all high vertices and its Min claims include all low vertices. By Proposition 2.2, a labelling satisfying Theorem 2.4 returns the exact winning set by taking its positively labelled vertices. This uses the existence and boundary location of $h$, without executing $\mathsf{Basic}$ on the wide initial box.
 
 ## Moving witnesses to a narrower box
 
@@ -145,38 +145,38 @@ A recursive child will receive a box centered at a pivot $k$ near the middle of 
 Consider an input $(A,D,a,b)$ with dyadic $D\ge4096$. In addition to $u=A+D$ and $P=D/32$, fix $$\begin{equation}
  c=A+D/2,\qquad M=D/8,\qquad q=D/128,\qquad
  p=q/32=D/4096.
- \label{eq:pivot-parameters}
+ \tag{3.1}
 \end{equation}$$ The vector $c$ is the center, $M$ bounds the pivot’s displacement, $q$ is the narrow child width, and $p$ will be one pivot step. All these quantities, as well as $q/2$ and $D/4$, are integral. We consider integer pivots $c-M\le k\le c+M$.
 
 For a relevant Max witness $x$, let $$\begin{equation}
  s_x(k)=\max_{i\in V}(x_i-k_i),\qquad
  g_i^x(k)=s_x(k)-(x_i-k_i).
- \label{eq:max-gaps}
+ \tag{3.2}
 \end{equation}$$ We call $s_x(k)$ its *peak* and $g_i^x(k)$ its gap at $i$. For a relevant Min witness $y$ the dual definitions are $$\begin{equation}
  s_y(k)=\max_{i\in V}(k_i-y_i),\qquad
  g_i^y(k)=s_y(k)-(k_i-y_i).
- \label{eq:min-gaps}
+ \tag{3.3}
 \end{equation}$$ Every gap is a nonnegative integer. The following lemma treats the two widths that the recursion will use.
 
 **Lemma 3.1** (Translated supports and claims). *Let $(A,D,a,b)$ be an input with $D\ge4096$, let $c-M\le k\le c+M$ be integral, and let $r\in\{q,D/2\}$. For any relevant Max witness $x$, the vector $$\begin{equation}
  x_i'=\max\{k_i-r/2,\ x_i-s_x(k)+r/2\}
- \label{eq:max-translation}
+ \tag{3.4}
 \end{equation}$$ is an integer subsolution in $[k-r/2,k+r/2]$. Its support is $$S_{x'}=\{i:g_i^x(k)<r\}\subseteq S_x.$$ For any positive new Max masses $a'$ with $a'(S_{x'})\le1$, it is a Max witness and claims every $i$ with $g_i^x(k)\le r/32$.*
 
 *For any relevant Min witness $y$, the vector $$\begin{equation}
  y_i'=\min\{k_i+r/2,\ y_i+s_y(k)-r/2\}
- \label{eq:min-translation}
+ \tag{3.5}
 \end{equation}$$ is an integer supersolution in the same box, with support $$S_{y'}=\{i:g_i^y(k)<r\}\subseteq S_y.$$ For any positive new Min masses $b'$ with $b'(S_{y'})\le1$, it is a Min witness and claims every $i$ with $g_i^y(k)\le r/32$. In particular, the corresponding unchanged masses $a$ and $b$ always make these translated vectors witnesses.*
 
 *Proof.* The support assertion requires knowing which coordinates could survive the clipping. Relevance supplies that information. A Max claim at $j$ gives $x_j\ge A_j+D-P$, while $k_j\le A_j+D/2+M$; hence $$\begin{equation}
                          s_x(k)\ge D/2-M-P.
- \label{eq:peak-lower}
+ \tag{3.6}
 \end{equation}$$ If $i\notin S_x$, then $x_i=A_i$ and $x_i-k_i\le-D/2+M$. Combining the two inequalities gives $$\begin{equation}
                   g_i^x(k)\ge D-2M-P=23D/32>D/2.
- \label{eq:outside-gap}
-\end{equation}$$ The untruncated term in Equation (eq:max-translation) is $$k_i+r/2-g_i^x(k).$$ It lies below or at the new upper boundary. Taking its maximum with the lower boundary puts $x'$ inside the new box, with support exactly where $g_i^x(k)<r$. Since $r\le D/2$, Equation (eq:outside-gap) shows that this support lies in $S_x$. Integrality follows from the integral half-widths and peaks.
+ \tag{3.7}
+\end{equation}$$ The untruncated term in Equation (3.4) is $$k_i+r/2-g_i^x(k).$$ It lies below or at the new upper boundary. Taking its maximum with the lower boundary puts $x'$ inside the new box, with support exactly where $g_i^x(k)<r$. Since $r\le D/2$, Equation (3.7) shows that this support lies in $S_x$. Integrality follows from the integral half-widths and peaks.
 
-Write $t=-s_x(k)+r/2$. Globally $x'\ge x+t$; on its new support, $x_i'=x_i+t$ and the parent’s subsolution inequality applies. Equation (eq:operator-properties) therefore yields $$F_i(x')\ge F_i(x+t)=F_i(x)+t
+Write $t=-s_x(k)+r/2$. Globally $x'\ge x+t$; on its new support, $x_i'=x_i+t$ and the parent’s subsolution inequality applies. Equation (2.4) therefore yields $$F_i(x')\ge F_i(x+t)=F_i(x)+t
                                 \ge x_i+t=x_i'.$$ Thus $x'$ is a subsolution. Its witness condition is precisely the stated mass bound. If $g_i^x(k)\le r/32$, its untruncated entry is at least $k_i+r/2-r/32$, the new Max claim threshold; taking a maximum with the lower boundary cannot destroy that claim.
 
 For Min, relevance likewise gives $s_y(k)\ge D/2-M-P$. Outside $S_y$, one has $y_i=A_i+D$, so $k_i-y_i\le-D/2+M$. The gap is again at least $23D/32>D/2$. Now the translated term before clipping is $$k_i-r/2+g_i^y(k).$$ It is above or at the lower boundary, and taking its minimum with the upper boundary leaves support exactly at gaps $<r$. The support is contained in $S_y$ by the same outside-support estimate. Set $t=s_y(k)-r/2$. The vector inequality $y'\le y+t$ and equality $y_i'=y_i+t$ on the new support imply $$F_i(y')\le F_i(y+t)=F_i(y)+t
@@ -188,17 +188,17 @@ The two thresholds serve different purposes: gaps strictly below $r$ describe th
 
 We now give the procedure whose output meets the simultaneous obligations of Theorem 2.4. Every step uses exact integers or rationals and label vectors from children. The witnesses from the preceding section are proof objects; no execution searches for or tests them.
 
-For an integer pivot $k$ and an even width $r$, a *centered call* with masses $(a',b')$ means $\ensuremath{\mathsf{Label}}(k-r/2,r,a',b')$, on the box $[k-r/2,k+r/2]$. This notation will only be used with integer half-widths.
+For an integer pivot $k$ and an even width $r$, a *centered call* with masses $(a',b')$ means $\mathsf{Label}(k-r/2,r,a',b')$, on the box $[k-r/2,k+r/2]$. This notation will only be used with integer half-widths.
 
 In each pivot pass, one side’s masses remain unchanged. Its translated witnesses force labels at all gaps at most $p=q/32$; those labels will keep these coordinates fixed while the pivot moves. The later width-$D/2$ call has unchanged masses on both sides and makes all gaps below $q$ into claims, supplying the labels for reweighting.
 
-**Procedure 4.1** ($\ensuremath{\mathsf{Label}}(A,D,a,b)$). Set $u=A+D$ and $P=D/32$. Execute the first applicable base case; if neither applies, proceed through Steps 3–6.
+**Procedure 4.1** ($\mathsf{Label}(A,D,a,b)$). Set $u=A+D$ and $P=D/32$. Execute the first applicable base case; if neither applies, proceed through Steps 3–6.
 
 1.  **Mass base case.** If $a_i b_i>1$ for all $i\in V$, return $+$ where $b_i>1$ and return $-$ at the remaining vertices.
 
-2.  **Width base case.** If $D<4096$, compute the box solution $z$ by $\ensuremath{\mathsf{Basic}}$. Return $+$ at $i$ if $z_i>A_i+D/2$, and $-$ otherwise.
+2.  **Width base case.** If $D<4096$, compute the box solution $z$ by $\mathsf{Basic}$. Return $+$ at $i$ if $z_i>A_i+D/2$, and $-$ otherwise.
 
-3.  **Downward pass.** Use $c,M,q,p$ from Equation (eq:pivot-parameters) and initialize $k=c$. Repeatedly make a centered width-$q$ call with masses $(a,\frac43 b)$ and, from its labels, set simultaneously $$k_i^{\mathrm{new}}=
+3.  **Downward pass.** Use $c,M,q,p$ from Equation (3.1) and initialize $k=c$. Repeatedly make a centered width-$q$ call with masses $(a,\frac43 b)$ and, from its labels, set simultaneously $$k_i^{\mathrm{new}}=
      \begin{cases}
        \max\{c_i-M,k_i-p\},&\text{if the label at }i\text{ is }-,\\
        k_i,&\text{if the label at }i\text{ is }+.
@@ -216,10 +216,10 @@ In each pivot pass, one side’s masses remain unchanged. Its translated witness
       (\frac45 a_i,\frac85 b_i),&\lambda_i^0=+,\\[1mm]
       (\frac85 a_i,\frac45 b_i),&\lambda_i^0=-.
      \end{cases}
-     \label{eq:reweighting}
+     \tag{4.1}
     \end{equation}$$
 
-6.  **Continuation and overrides.** Call $\ensuremath{\mathsf{Label}}(A,D,\bar a,\bar b)$. In that child’s output put $-$ on $I_-$ and $+$ on $I_+\setminus I_-$, leaving every other label unchanged. Return the resulting vector.
+6.  **Continuation and overrides.** Call $\mathsf{Label}(A,D,\bar a,\bar b)$. In that child’s output put $-$ on $I_-$ and $+$ on $I_+\setminus I_-$, leaving every other label unchanged. Return the resulting vector.
 
 Each pass includes a final child call whose update changes no coordinate. Correctness will use that call’s guarantee together with the stationary update. The two passes run in the stated order; within one update every coordinate uses the same returned label vector and the same old pivot.
 
@@ -227,12 +227,12 @@ Each pass includes a final child call whose update changes no coordinate. Correc
 
 The next facts depend only on the mechanics of the procedure, not on the meaning of the returned labels.
 
-**Lemma 4.2**. *Every recursive child is a valid input of the form Equation (eq:recursive-input), and its box is contained in its parent’s box. In a nonbase call the pivot satisfies $$\begin{aligned}
+**Lemma 4.2**. *Every recursive child is a valid input of the form Equation (2.8), and its box is contained in its parent’s box. In a nonbase call the pivot satisfies $$\begin{aligned}
  c-M\le k\le c&\qquad\text{during the downward pass},\\
  c-M\le k\le c+M&\qquad\text{during the upward pass}.
  \end{aligned}$$ If child calls terminate, each pass makes at most $1024n+1$ calls.*
 
-*Proof.* In the recursive case, $D\ge4096$ is dyadic, so all parameters in Equation (eq:pivot-parameters), both child half-widths, and every pivot coordinate are integral. The child widths $D/128$ and $D/2$ are positive powers of two. The update caps imply the stated pivot bounds. A centered child has width $r\le D/2$, and its endpoints satisfy $$c-M-r/2\ge A+D/8\ge A,
+*Proof.* In the recursive case, $D\ge4096$ is dyadic, so all parameters in Equation (3.1), both child half-widths, and every pivot coordinate are integral. The child widths $D/128$ and $D/2$ are positive powers of two. The update caps imply the stated pivot bounds. A centered child has width $r\le D/2$, and its endpoints satisfy $$c-M-r/2\ge A+D/8\ge A,
  \qquad c+M+r/2\le A+7D/8\le A+D.$$ The continuation has the unchanged parent box. All mass multipliers preserve positivity and rationality.
 
 The pivot lies on the grid of spacing $p$ through $c$, since $M/p=512$ is integral and both caps belong to that grid. In a changing update at least one coordinate moves by at least $p$. Each pass is coordinatewise monotone over a range of at most $2M$, so a coordinate moves at most $2M/p=1024$ times. At most $1024n$ updates can change the pivot. One further child call certifies the unchanged update at which the pass stops. ◻
@@ -248,12 +248,12 @@ For positive masses define $$\begin{equation}
   0,&\mu>1,\\
   1+\lfloor\log_{\rho}(1/\mu)\rfloor,&0<\mu\le1.
  \end{cases}
- \label{eq:budget}
+ \tag{4.2}
 \end{equation}$$ The integer $B$ measures how many guaranteed increases of the minimum mass product can precede the mass base case. It is used for analysis only; the executable procedure does not evaluate logarithms.
 
-**Lemma 4.3** (Well-founded recursion). *The procedure terminates on every input in Equation (eq:recursive-input). Writing $D=2^d$, every child of a nonbase call has smaller rank $$R=d+B(\mu(a,b)).$$ The provisional child in Step 5 is the only child that preserves $B$. Every other child decreases $B$ by at least one.*
+**Lemma 4.3** (Well-founded recursion). *The procedure terminates on every input in Equation (2.8). Writing $D=2^d$, every child of a nonbase call has smaller rank $$R=d+B(\mu(a,b)).$$ The provisional child in Step 5 is the only child that preserves $B$. Every other child decreases $B$ by at least one.*
 
-*Proof.* If $\mu>1$, the mass base case applies. Otherwise multiplying $\mu$ by a factor at least $\rho$ decreases $B$ by at least one: either the new value exceeds one, or its logarithm in Equation (eq:budget) falls by at least one before rounding down.
+*Proof.* If $\mu>1$, the mass base case applies. Otherwise multiplying $\mu$ by a factor at least $\rho$ decreases $B$ by at least one: either the new value exceeds one, or its logarithm in Equation (4.2) falls by at least one before rounding down.
 
 In either pivot pass, each product $a_i b_i$ is multiplied by $4/3\ge\rho$. In the continuation, each product is multiplied by $(4/5)(8/5)=\rho$, independent of the provisional label. Thus these children decrease $B$ and do not increase $d$. The provisional child keeps the masses and halves the width, decreasing $d$ by one. Every child has strictly smaller nonnegative rank $R$.
 
@@ -267,13 +267,13 @@ The distinction between width reduction and budget reduction is shown in Figure�
 
 Termination supplies a well-founded order for the correctness proof. At a nonbase call, assume that all children satisfy the simultaneous labelling guarantee. We will show first that the marks $I_-$ and $I_+$ can safely receive their prescribed labels. We will then show that every witness with a remaining claim survives the mass change. These two statements allow the continuation to finish the call.
 
-In the next three lemmas, fix a nonbase input $(A,D,a,b)$ and assume Theorem 2.4 for all its children. Witnesses, supports, and claims without a prime refer to this parent input. Peaks and gaps are those of Equations (eq:max-gaps)–(eq:min-gaps).
+In the next three lemmas, fix a nonbase input $(A,D,a,b)$ and assume Theorem 2.4 for all its children. Witnesses, supports, and claims without a prime refer to this parent input. Peaks and gaps are those of Equations (3.2)–(3.3).
 
 ### Protection during motion and mass at stopping
 
 **Lemma 5.1** (The downward pass). *For every relevant Max witness $x$, its peak $s_x(k)$ is constant throughout Step 3 and at most $D/2$. In particular, no Max witness claims an index in $I_-$. For every Min witness $y$ that has a claim outside $I_-$, $$\begin{equation}
              b\bigl(\{i:g_i^y(k^{\downarrow})<q\}\bigr)>3/4.
- \label{eq:down-heavy}
+ \tag{5.1}
 \end{equation}$$*
 
 *Proof.* Fix $x$ and consider one downward update from pivot $k$. Its width-$q$ translation is a witness for the child, since that child keeps Max masses $a$. By Lemma 3.1, every coordinate of gap at most $q/32=p$ is a Max claim of the translated witness. The child’s guarantee labels these coordinates $+$, and they do not move. In particular at least one gap-zero coordinate continues to attain the old peak.
@@ -284,30 +284,30 @@ At every other coordinate, the downward movement $\delta_i$ lies in $[0,p]$. For
 
 For the mass assertion, let $y$ claim $j\notin I_-$. The stopped pivot satisfies $k_j^{\downarrow}\ge c_j-P$, and the claim gives $y_j\le A_j+P$. Hence $$\begin{equation}
  s_y(k^{\downarrow})\ge D/2-2P>D/2-M.
- \label{eq:down-uncapped}
+ \tag{5.2}
 \end{equation}$$ A coordinate at the lower cap would have $k_i^{\downarrow}-y_i\le D/2-M$, since $y_i\ge A_i$. Every maximizer of $k_i^{\downarrow}-y_i$ is therefore strictly above its cap.
 
-Suppose the mass in Equation (eq:down-heavy) were at most $3/4$. The width-$q$ Min translation has exactly that support, so it would have support mass at most one for the last child’s masses $\frac43 b$. Its gap-zero maximizers would all have to receive $-$. At least one of those coordinates would then move down by a positive amount, because it is above the cap and $p>0$. This contradicts the final unchanged update. Equality at $3/4$ also leads to this contradiction, proving the strict mass bound. ◻
+Suppose the mass in Equation (5.1) were at most $3/4$. The width-$q$ Min translation has exactly that support, so it would have support mass at most one for the last child’s masses $\frac43 b$. Its gap-zero maximizers would all have to receive $-$. At least one of those coordinates would then move down by a positive amount, because it is above the cap and $p>0$. This contradicts the final unchanged update. Equality at $3/4$ also leads to this contradiction, proving the strict mass bound. ◻
 
 The downward marks are now safe, but the pivot will still move upward. The next lemma both protects the other type of claim and shows why the first mass certificate survives that later movement.
 
 **Lemma 5.2** (The upward pass). *For every relevant Min witness $y$, its peak $s_y(k)$ is constant throughout Step 4 and at most $D/2$. Thus no Min witness claims an index in $I_+$. At the final pivot, $$\begin{align}
  b\bigl(\{i:g_i^y(k^f)<q\}\bigr)&>3/4
    &&\text{if }y\text{ has a claim outside }I_-;
-   \label{eq:final-min-heavy}\\
+   \tag{5.3}\\
  a\bigl(\{i:g_i^x(k^f)<q\}\bigr)&>3/4
    &&\text{if }x\text{ has a claim outside }I_+.
-   \label{eq:final-max-heavy}
+   \tag{5.4}
 \end{align}$$*
 
 *Proof.* In every upward child the Min masses are unchanged. Translate a fixed relevant Min witness $y$ to that width-$q$ box. All gaps at most $p$ become Min claims, so those coordinates are labelled $-$ and stay fixed. Every other coordinate has gap greater than $p$ and moves upward by at most $p$. Its new deviation $k_i^{\mathrm{new}}-y_i$ is therefore strictly below the old peak. A gap-zero coordinate does not move, proving exact peak preservation. At the start, $k^{\downarrow}\le c$ and $y\ge A$ imply $s_y\le D/2$. A Min claim at $i$ consequently gives $$k_i^f\le y_i+D/2\le c_i+P,$$ so it is outside $I_+$.
 
 Each coordinate $k_i$ is nondecreasing during this pass while $s_y$ is fixed. It follows that $$\begin{equation}
                   g_i^y(k^f)\le g_i^y(k^{\downarrow}).
- \label{eq:min-gap-persistence}
-\end{equation}$$ The set of Min gaps $<q$ can only grow. Its $b$-mass was greater than $3/4$ at $k^{\downarrow}$ whenever $y$ had a claim outside $I_-$, by Lemma 5.1. Positivity of $b$ proves Equation (eq:final-min-heavy).
+ \tag{5.5}
+\end{equation}$$ The set of Min gaps $<q$ can only grow. Its $b$-mass was greater than $3/4$ at $k^{\downarrow}$ whenever $y$ had a claim outside $I_-$, by Lemma 5.1. Positivity of $b$ proves Equation (5.3).
 
-It remains to obtain the Max mass certificate at this second stopping point. If $x$ claims $j\notin I_+$, then $x_j\ge A_j+D-P$ and $k_j^f\le c_j+P$, giving $$s_x(k^f)\ge D/2-2P>D/2-M.$$ At an upper-capped coordinate, the inequalities $k_i^f=c_i+M$ and $x_i\le A_i+D$ would give a deviation at most $D/2-M$. Thus every maximizer lies strictly below the upper cap. If the $a$-mass of the gaps $<q$ were at most $3/4$, the width-$q$ translation would be a Max witness for the final child’s masses $\frac43 a$. Its maximizers would receive $+$ and force a positive upward movement, contradicting the unchanged update. This proves Equation (eq:final-max-heavy). ◻
+It remains to obtain the Max mass certificate at this second stopping point. If $x$ claims $j\notin I_+$, then $x_j\ge A_j+D-P$ and $k_j^f\le c_j+P$, giving $$s_x(k^f)\ge D/2-2P>D/2-M.$$ At an upper-capped coordinate, the inequalities $k_i^f=c_i+M$ and $x_i\le A_i+D$ would give a deviation at most $D/2-M$. Thus every maximizer lies strictly below the upper cap. If the $a$-mass of the gaps $<q$ were at most $3/4$, the width-$q$ translation would be a Max witness for the final child’s masses $\frac43 a$. Its maximizers would receive $+$ and force a positive upward movement, contradicting the unchanged update. This proves Equation (5.4). ◻
 
 The mass bounds are absolute: each qualifying set has mass greater than $3/4$, while the entire witness support has mass at most one. They are not merely fractional lower bounds relative to a support that might have much smaller mass. This strength is exactly what the reweighting calculation needs.
 
@@ -348,24 +348,24 @@ Correctness now gives the complete winning set. To finish the theorem, we must b
 
 ### The recursion tree
 
-For the initial data of Equation (eq:main-call), write $$\begin{equation}
+For the initial data of Equation (2.9), write $$\begin{equation}
  d_0=\log_2 D_0,\qquad B_0=B(1/n^2),\qquad
  H=d_0+B_0,\qquad s=2048n+3.
- \label{eq:initial-resources}
+ \tag{6.1}
 \end{equation}$$ The minimum initial mass product is $1/n^2$. Every path in the call tree has at most $H$ edges by the rank decrease of Lemma 4.3. At most $B_0$ of its edges can decrease $B$, even if an individual edge decreases it by more than one. At any node there is at most one child preserving $B$, namely the provisional child. There are at most $2(1024n+1)$ loop children and one continuation, so at most $s$ children decrease $B$.
 
 **Lemma 6.1** (Number of calls). *The complete main computation makes at most $$\begin{equation}
  \sum_{\ell=0}^{H}\sum_{j=0}^{\min(\ell,B_0)}
        \binom{\ell}{j}s^j
  \ \le\ (H+1)(B_0+1)(1+Hs)^{B_0}
- \label{eq:node-bound}
+ \tag{6.2}
 \end{equation}$$ calls, including the initial call.*
 
 *Proof.* Consider a node at depth $\ell$ whose path uses $j$ budget-decreasing edges. Their positions can be chosen in $\binom{\ell}{j}$ ways. Order each node’s budget-decreasing children by execution order. At each chosen position there are at most $s$ choices of that ordinal; at each other position there is at most one. This specifies at most $\binom{\ell}{j}s^j$ possible nodes. Sum over all depths $0\le\ell\le H$ and $0\le j\le\min(\ell,B_0)$. For the second inequality, each summand is at most $(Hs)^j\le(1+Hs)^{B_0}$ and there are at most $(H+1)(B_0+1)$ summands. ◻
 
 This count uses the same recursion principle as the reduced-precision analysis of Parys (Parys 2019, sec. 5), further developed in (Lehtinen et al. 2022): one child retains the bounded parameter while all others improve it. Here the two parameters are the logarithm of an integer width and the budget derived from rational mass products.
 
-The explicit encoding bounds both $n$ and $m=|E|$ polynomially in $L+1$, and each original weight has $O(L+1)$ bits. The perturbation and Equation (eq:initial-width) imply $$\log_2(W+1)=O(L+\log(n+1)),\qquad
+The explicit encoding bounds both $n$ and $m=|E|$ polynomially in $L+1$, and each original weight has $O(L+1)$ bits. The perturbation and Equation (2.5) imply $$\log_2(W+1)=O(L+\log(n+1)),\qquad
  d_0=O(L+\log(n+1)).$$ Since $\rho=32/25$ is a fixed constant greater than one, $$B_0=1+\lfloor\log_{\rho}(n^2)\rfloor
                           =O(1+\log(n+1)).$$ Thus $H$ and $s$ are polynomial in $L+1$, and $B_0=O(\log(L+2))$. Taking logarithms in the call bound gives $$\begin{equation}
  \begin{split}
@@ -374,7 +374,7 @@ The explicit encoding bounds both $n$ and $m=|E|$ polynomially in $L+1$, and eac
                          +B_0\log_2(1+Hs)\\
  &=O((\log_2(L+2))^2).
  \end{split}
- \label{eq:quasipoly-calls}
+ \tag{6.3}
 \end{equation}$$ This includes $n=1$, for which $B_0=1$.
 
 ### Exact representations
@@ -383,7 +383,7 @@ The nested-box property keeps every endpoint and pivot of the main computation i
 
 Represent a mass by a positive numerator and a positive denominator; reducing fractions is unnecessary. Starting from $1/n$, a mass is multiplied along any path only by numbers in $$\{1,4/3,4/5,8/5\}.$$ Only budget-decreasing edges change the masses, and a path contains at most $B_0$ such edges. Thus each numerator and denominator has $O(B_0+\log(n+1))$ bits. Children receive their own copies of the input masses. In particular, completing one sibling does not multiply the parent masses before another sibling starts. Testing $a_i b_i>1$ uses integer cross-multiplication, and testing $b_i>1$ or applying a constant multiplier also uses numbers of polynomial length. All mass arithmetic is exact.
 
-The proof quantities $B$ and $\mu$, and the peaks, gaps, supports, and witness vectors, need not be stored or computed. The algorithm uses neither a logarithm evaluation for its rank nor an oracle for the existence of a witness. The procedure evaluates $F$ only inside $\ensuremath{\mathsf{Basic}}$, by explicit max/min scans of the edge list.
+The proof quantities $B$ and $\mu$, and the peaks, gaps, supports, and witness vectors, need not be stored or computed. The algorithm uses neither a logarithm evaluation for its rank nor an oracle for the existence of a witness. The procedure evaluates $F$ only inside $\mathsf{Basic}$, by explicit max/min scans of the edge list.
 
 ### Local cost and uniform implementation
 
@@ -391,14 +391,14 @@ Each call has polynomial nonrecursive work. The mass and width tests are finite 
 
 In a nonbase call, the constants defining the pivot are obtained by exact divisions by powers of two. Each pass has $O(n+1)$ iterations apart from its children’s work. A scan of the $n$ coordinates performs one simultaneous update and tests whether it changed anything. Preparing child inputs and receiving their labels, forming $I_-$ and $I_+$, reweighting, and applying the final overrides likewise use polynomially many operations on polynomial-length integers. Schoolbook arithmetic suffices throughout.
 
-A depth-first implementation runs children sequentially and retains one record per active call. The record holds the parent masses, endpoints, pivot, labels, and current loop position. There are at most $H+1$ active records, each of polynomial size. Stack management is therefore included in the same polynomial local bound. Preprocessing the transformed weights, finding the least power of two in Equation (eq:initial-width), and creating masses $1/n$ take polynomial time. Reading the input and producing the $n$ final labels also do so.
+A depth-first implementation runs children sequentially and retains one record per active call. The record holds the parent masses, endpoints, pivot, labels, and current loop position. There are at most $H+1$ active records, each of polynomial size. Stack management is therefore included in the same polynomial local bound. Preprocessing the transformed weights, finding the least power of two in Equation (2.5), and creating masses $1/n$ take polynomial time. Reading the input and producing the $n$ final labels also do so.
 
-Multiply this polynomial per-call cost by the call count bounded in Equation (eq:quasipoly-calls), and include preprocessing and output. For an absolute constant $C>0$, the complete bound is $$\begin{equation}
+Multiply this polynomial per-call cost by the call count bounded in Equation (6.3), and include preprocessing and output. For an absolute constant $C>0$, the complete bound is $$\begin{equation}
                             2^{C(\log_2(L+2))^2}.
- \label{eq:final-bit-bound}
+ \tag{6.4}
 \end{equation}$$ The constants in the procedure are fixed independently of the game, and every arithmetic and control operation has been specified. This gives a uniform deterministic bit algorithm.
 
-*Proof of Theorem 1.1.* Compute Equation (eq:main-call), run $\ensuremath{\mathsf{Label}}$, and output the positively labelled vertices. Theorem 2.4 guarantees the labels required by every witness. In the initial box, the box solution is a witness of both types, and the argument after Equation (eq:main-call) identifies all its required labels with the bands of Proposition 2.2. The positive band is exactly the zero-threshold winning set, including against every history-dependent opponent. Equation (eq:final-bit-bound) bounds the entire computation. Signed binary weights, self-loops, and separately listed parallel edges are all covered by the construction and accounting above. ◻
+*Proof of Theorem 1.1.* Compute Equation (2.9), run $\mathsf{Label}$, and output the positively labelled vertices. Theorem 2.4 guarantees the labels required by every witness. In the initial box, the box solution is a witness of both types, and the argument after Equation (2.9) identifies all its required labels with the bands of Proposition 2.2. The positive band is exactly the zero-threshold winning set, including against every history-dependent opponent. Equation (6.4) bounds the entire computation. Signed binary weights, self-loops, and separately listed parallel edges are all covered by the construction and accounting above. ◻
 
 ## Exact values and optimal positional strategies
 
@@ -426,28 +426,28 @@ At the end, Max has one allowed edge at every owned vertex, whereas all of Min�
 
 **Call and bit bounds.** Put $m=|E|$. At a vertex, at most its original outdegree many trials are tested, so the two self-reductions together use at most $m$ trial value-vector computations. Including the original computation, there are at most $$\begin{equation}
  Q=nK(1+m)
- \label{eq:threshold-call-bound}
+ \tag{7.1}
 \end{equation}$$ threshold calls. Every midpoint has denominator dividing $2^K$ and a numerator of $O(\log(W_{\mathrm{in}}+1)+K)$ bits. Each transformed weight has the same order of bit length. Since $K=O(L+\log(n+1))$, the full encoding length of every queried game is $O(L+mK)$, polynomial in $L+1$. Reconstruction, reduced-rational comparison, and copying restricted edge lists also have polynomial bit cost. The explicit encoding bounds $n,m$ polynomially in $L+1$, so $Q$ is polynomial. Applying Theorem 1.1 to these polynomial-length games and multiplying by $Q$ gives $2^{O((\log_2(L+2))^2)}$ bit operations, including the polynomial-size value and strategy output. ◻
 
 The preceding reduction also applies to the companion algorithm. Here the additional issue is that threshold queries depend on earlier answers, so the winning-set error must be controlled at each query.
 
 **Corollary 7.2** (Randomized full game solution). *For the game model of Theorem 1.1, a uniform randomized algorithm returns all exact values and both globally optimal positional strategies specified in Corollary 7.1 with probability at least $7/8$ for the entire output. Its running time is $2^{O((\log_2(L+2))^2)}$ bit operations on every random tape.*
 
-*Proof.* The companion’s Theorem 1.1 (OpenAI 2026) returns the whole winning set correctly with probability at least $7/8$ and has the quasipolynomial bit bound on every tape. Use the reduction above, whose number of threshold queries is bounded by the polynomial $Q$ in Equation (eq:threshold-call-bound). For each query, take $r=2\lceil\log_2(8Q)\rceil+1$ independent fresh runs and use the coordinatewise majority of their winning sets. Conditional on the previous history, the current query is fixed. The amplified set is correct whenever more than half of the runs return the whole correct set, and its conditional failure probability is at most $$\sum_{j=\lceil r/2\rceil}^{r}\binom rj(1/8)^j
+*Proof.* The companion’s Theorem 1.1 (OpenAI 2026) returns the whole winning set correctly with probability at least $7/8$ and has the quasipolynomial bit bound on every tape. Use the reduction above, whose number of threshold queries is bounded by the polynomial $Q$ in Equation (7.1). For each query, take $r=2\lceil\log_2(8Q)\rceil+1$ independent fresh runs and use the coordinatewise majority of their winning sets. Conditional on the previous history, the current query is fixed. The amplified set is correct whenever more than half of the runs return the whole correct set, and its conditional failure probability is at most $$\sum_{j=\lceil r/2\rceil}^{r}\binom rj(1/8)^j
  \le 2^r(1/8)^{r/2}=2^{-r/2}<\frac1{8Q}.$$ A first-error union bound over the adaptive queries makes every threshold answer correct with probability at least $7/8$. On this event the preceding deterministic argument gives all exact values and both globally optimal strategies. On other tapes, if reconstruction does not yield a unique rational or no value-preserving trial is found, the reduction stops with zero at every value coordinate and the first listed outgoing edge at every owned vertex. All loops have the stated caps even then. Since $r=O(\log(L+2))$ and all queried encodings retain their polynomial bound on every tape, the total bit bound remains quasipolynomial on every tape, including random-bit generation. This transfer uses only the winning-set interface. ◻
 
 ## Fixed- and minimum-credit energy games
 
 The preceding algorithms also compute the initial credits needed in one-resource energy games. Retain the game model of Theorem 1.1. For a start $v\in V$ and an integer credit $c\ge0$, call $(v,c)$ *energy-winning* if Max has a strategy such that, against every history-dependent Min strategy, the induced play satisfies $$\begin{equation}
  c+\sum_{t=0}^{j-1}w(e_t)\ge0\qquad\text{for every }j\ge0.
- \label{eq:energy-objective}
+ \tag{8.1}
 \end{equation}$$ There is one accumulated resource and no upper bound or saturation. Write $c_{\min}(v)$ for the least nonnegative integer credit for which $(v,c)$ is energy-winning, and put $c_{\min}(v)=\infty$ if there is none. A positional Max policy specifies one labelled outgoing edge at each Max vertex.
 
 The reductions connecting these problems to mean-payoff games are classical. Bouyer, Fahrenberg, Larsen, Markey, and Srba formulate the fixed-credit lower-bound problem and reduce it to mean payoff using adversary-controlled returns to the start (Bouyer et al. 2008, sec. 2.1 and Proposition 12). Our construction places the initial credit on each return edge. Brim, Chaloupka, Doyen, Gentilini, and Raskin distinguish the unknown-credit and minimum-credit problems, record the unknown-credit/mean-payoff equivalence, and characterize minimum credits by an energy progress measure (Brim et al. 2011, sec. 2 and Theorems 3 and 5). The reset construction below lets us apply Corollary 7.1 to a prescribed-credit instance, recovering a policy when that instance is winning. A bound on finite minimum credits then permits exact binary search.
 
 **Corollary 8.1** (Fixed and minimum energy credits). *Uniform deterministic algorithms have the following guarantees.*
 
-1.  *Given $v$ and a nonnegative binary integer $c$, decide whether $(v,c)$ is energy-winning. On a positive answer, return a positional Max policy satisfying Equation (eq:energy-objective) from that start and credit against every history-dependent Min strategy.*
+1.  *Given $v$ and a nonnegative binary integer $c$, decide whether $(v,c)$ is energy-winning. On a positive answer, return a positional Max policy satisfying Equation (8.1) from that start and credit against every history-dependent Min strategy.*
 
 2.  *Given $v$, return the exact $c_{\min}(v)$, including the possible answer $\infty$. On a finite answer, return a positional Max policy winning from $v$ at credit $c_{\min}(v)$.*
 
@@ -460,7 +460,7 @@ The reductions connecting these problems to mean-payoff games are classical. Bou
  u_{\mathrm{in}}\xrightarrow{0}u_{\mathrm{out}},$$ and replace each labelled original edge $e:u\to z$ by its own edge $$u_{\mathrm{out}}\xrightarrow{w(e)}z_{\mathrm{in}}.$$ Start at $v_{\mathrm{in}}$. The game is total and has $2n$ vertices and $m+2n$ edges, where $m=|E|$. The reset at $u=v$ is a nonnegative self-loop, including when $c=0$, and distinct original parallel edges remain distinct. If $U(R_{v,c})$ denotes its zero-threshold winning set, then $$\begin{equation}
  (v,c)\text{ is energy-winning in }G
  \quad\Longleftrightarrow\quad v_{\mathrm{in}}\in U(R_{v,c}).
- \label{eq:energy-reset-equivalence}
+ \tag{8.2}
 \end{equation}$$
 
 For the forward implication, use an energy-winning strategy from $(v,c)$ and restart its history after each reset. In any transformed prefix, every completed segment has original-edge sum at least $-c$ and then receives the reset weight $+c$. Its total is therefore nonnegative. The unfinished segment has sum at least $-c$; the intervening zero edges do not change this bound. Every transformed prefix sum is consequently at least $-c$. Dividing by its length shows that the lower limiting average is nonnegative. This argument also covers no resets and infinitely many resets, and does not assume that the original energy strategy is positional.
@@ -470,15 +470,15 @@ Conversely, if $v_{\mathrm{in}}\in U(R_{v,c})$, Corollary 7.1 returns a positio
 **A finite credit bound and exact search.** For the original weights put $$\begin{equation}
  W_{\mathrm{in}}=\max_{e\in E}|w(e)|,
  \qquad H=(n-1)W_{\mathrm{in}}.
- \label{eq:energy-credit-bound}
+ \tag{8.3}
 \end{equation}$$ In particular $W_{\mathrm{in}}$ and $H$ may be zero. An energy winner with any finite credit is an original zero-threshold mean-payoff winner, since its prefix sums are bounded below. Conversely, the cycle-deletion estimate in the proof of Proposition 2.2 gives a positional Max policy on the original winning region for which every consistent prefix has weight at least $-H$. Indeed, its permitted simple cycles have nonnegative original sum, and deleting such cycles from a prefix leaves at most $n-1$ edges, each of weight at least $-W_{\mathrm{in}}$. Consequently, for the original winning set $U(G)$, $$\begin{equation}
  c_{\min}(v)<\infty\quad\Longleftrightarrow\quad v\in U(G),
  \qquad
  v\in U(G)\quad\Longrightarrow\quad 0\le c_{\min}(v)\le H.
- \label{eq:energy-finite-equivalence}
+ \tag{8.4}
 \end{equation}$$ The algorithm uses this existence bound as a known winning endpoint; it need not compute the potential used in that proposition.
 
-Compute $U(G)$ once by Theorem 1.1 and output $\infty$ for starts outside it. For a winning start, the fixed-credit predicate is monotone: a strategy that wins at $c$ still wins at every larger credit. Binary search with a formal losing lower endpoint $\ell=-1$ and the known winning upper endpoint $h=H$. While $h-\ell>1$, query $\lfloor(\ell+h)/2\rfloor$ by Equation (eq:energy-reset-equivalence) and replace the endpoint having the same answer. The sentinel itself is never queried. This takes at most $\lceil\log_2(H+1)\rceil$ fixed-credit decisions and returns the exact least winning integer. When $H=0$ the initial gap is one, so no search query is made and the answer is zero. This includes both $n=1$ and all-zero weights; any start without a finite credit has already been excluded by $U(G)$. To return a policy at the minimum, apply Corollary 7.1 to $R_{v,c_{\min}(v)}$ and restrict its Max choices as above.
+Compute $U(G)$ once by Theorem 1.1 and output $\infty$ for starts outside it. For a winning start, the fixed-credit predicate is monotone: a strategy that wins at $c$ still wins at every larger credit. Binary search with a formal losing lower endpoint $\ell=-1$ and the known winning upper endpoint $h=H$. While $h-\ell>1$, query $\lfloor(\ell+h)/2\rfloor$ by Equation (8.2) and replace the endpoint having the same answer. The sentinel itself is never queried. This takes at most $\lceil\log_2(H+1)\rceil$ fixed-credit decisions and returns the exact least winning integer. When $H=0$ the initial gap is one, so no search query is made and the answer is zero. This includes both $n=1$ and all-zero weights; any start without a finite credit has already been excluded by $U(G)$. To return a policy at the minimum, apply Corollary 7.1 to $R_{v,c_{\min}(v)}$ and restrict its Max choices as above.
 
 **Bit complexity and output size.** Let $b_c$ be the binary length of the supplied nonnegative credit, so $b_c=O(1+\log_2(c+1))$. The explicit reset game has encoding length $$O\bigl(L+n(b_c+\log_2(n+1))\bigr),$$ which is polynomial in $L_c$. The credit is copied into only $n$ edge records; no array indexed by its numerical value is constructed. Theorem 1.1 decides membership in its winning set, and a single application of Corollary 7.1 on a positive answer supplies the policy, within the fixed-credit bound claimed.
 
@@ -499,7 +499,7 @@ Akian, Gaubert, and Guterman identify the coordinates that can be finite in a so
 Consider first a homogeneous system $$\begin{equation}
  \max_j(C_{ij}+z_j)\leq\max_j(D_{ij}+z_j)
  \qquad\text{for every }i.
- \label{eq:tropical-homogeneous}
+ \tag{9.1}
 \end{equation}$$ The support of $z$ is $\{j:z_j\ne-\infty\}$. To obtain a total game, apply the preprocessing of (Akian et al. 2012, sec. 2.1). Discard a row whose left side is identically $-\infty$. If a right side is identically $-\infty$, every variable with a finite coefficient on that row’s left side must equal $-\infty$. Record these coordinates, substitute $-\infty$ for them throughout the system, and repeat. Each step removes a row or a variable, so this takes polynomial time. If no variables remain, the maximal support is empty. Otherwise add the tautologies $z_j\leq z_j$ for the remaining variables.
 
 The resulting bipartite game has a Min vertex for each remaining column and a Max vertex for each row. A finite $C_{ij}$ gives an edge from column $j$ to row $i$ of weight $-C_{ij}$; a finite $D_{ij}$ gives an edge from row $i$ to column $j$ of weight $D_{ij}$. Every vertex has an outgoing edge. Theorem 3.2 of (Akian et al. 2012) identifies its winning column vertices with the maximal support of a solution. The recorded deleted coordinates belong to no support. The union of all supports is attained, because coordinatewise maxima of finitely many solutions are again solutions; the identically $-\infty$ solution realizes the empty case.
@@ -514,7 +514,7 @@ A max-atom $z\leq\max(x,y)+a$ is a homogeneous row with one term on the left and
 **Fixed corank.** If $n\leq k$, the rank threshold is nonpositive and the answer is yes. Otherwise set $r=n-k$. The rank criterion of (Akian et al. 2012, Corollaries 4.16–4.17) says that the rank is at least $r$ exactly when some set of $r$ columns is tropically independent. For each such set let $M$ be the resulting $m\times r$ matrix. Its columns are dependent precisely when there is a vector $z\not\equiv-\infty$ such that every row maximum is attained at least twice or equals $-\infty$. Equivalently, $z$ satisfies the homogeneous system $$\begin{equation}
  M_{ij}+z_j\leq\max_{\ell\ne j}(M_{i\ell}+z_\ell)
  \qquad(1\leq i\leq m,\ 1\leq j\leq r).
- \label{eq:tropical-dependence}
+ \tag{9.2}
 \end{equation}$$ Its maximal support is therefore empty exactly when the selected columns are independent. This is the inequality form of the game reduction in (Akian et al. 2012, Theorem 4.9). The row index $(i,j)$ retains the column excluded from Max’s next choice. Empty right sides and all-$-\infty$ columns are covered by the support computation above, including when $r=1$.
 
 There are at most $mr$ inequalities, with $r$ coefficients on each side, so each test has polynomial encoding length. There are $\binom nr=\binom nk\leq n^k$ tests. For fixed $k$, their total bit cost is $2^{O_k((\log(L+2))^2)}$, as claimed. ◻
