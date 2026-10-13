@@ -15,7 +15,7 @@
     "notice": "LICENSE and NOTICE are retained unchanged; NOTICE names Advameg, Inc., 2026."
   },
   "archive": {
-    "file": "proofatlas_checked_source_ca3dd0d63920.tar.gz",
+    "file": "proofatlas_checked_source.tar.gz",
     "tar_format": "POSIX ustar",
     "member_paths": "Relative to the extracted distribution root, with no enclosing directory; all 605 regular files, ordered by UTF-8 path bytes. No directory, symlink or other special members.",
     "member_metadata": {

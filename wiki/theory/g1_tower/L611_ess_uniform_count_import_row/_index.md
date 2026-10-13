@@ -245,8 +245,10 @@ grader is the parent of the author's node; it did not author the claim,
 did not commission the reviewer, and did not write the report) is
 retained as the earlier non-author confirmation, filed as
 `countersign.md`; the row read tier 1 on that booking and that
-countersign until it was lowered to tier 0 for want of a retained
-record, and returns to tier 1 at this filing on the grade.  The reviewed text is the card then under `math/`; the `statement:` field is
+countersign through 2026-09-18T00:26:09Z, was lowered to tier 0 on
+2026-09-18T01:58:31Z for want of a retained record, and returns to tier 1
+at this filing on the grade.  The reviewed text is the card as of
+2026-07-30T23:11:06Z, then under `math/`; the `statement:` field is
 byte-identical to it.  Card prose outside the statement changed after the
 review: the source pins became library-card links, `evidence/main.py` was
 reduced when its digest checks moved to the library cards' provenance
@@ -281,6 +283,11 @@ evidence line, with no orphan claims.
 The source bytes and finite specializations are checked; the published
 theorem is consumed as published and has not been independently proved
 in this corpus.
+
+Correction (2026-10-07): the scope section formerly called Rémond's
+carried bound sharper and said it would replace \(B_W\) by a smaller
+constant; its exponent exceeds the ESS exponent at every \(n\ge3\), so it
+does not, and the statement field is unaffected.
 
 ## Roadmap
 

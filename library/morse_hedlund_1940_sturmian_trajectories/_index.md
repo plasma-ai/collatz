@@ -78,7 +78,7 @@ carries an OCR text layer that garbles formulas and Greek letters; the
 statements below were read on the page images except where the digest
 records a text-layer reading. The pages read carry no printed usage notice.
 The Crossref record carries no license field, and the publisher's
-page was not read (DOI 10.2307/2371431); the term is unstated.
+page could not be read (DOI 10.2307/2371431); the term is unstated.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

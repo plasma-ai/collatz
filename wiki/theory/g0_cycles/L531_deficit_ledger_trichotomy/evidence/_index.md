@@ -4,7 +4,7 @@ desc: |
   Machine evidence for L531, exact where the clause is exact: the
   corner ladder re-derived from an exact log2 3 enclosure, the exact
   binomial censuses behind Def_word(92) = 11255.667 and the +121.14
-  increment, the envelope constant and W(500), the crossover model's
+  increment, the envelope constant and W(500), the corner ladder's
   entry rungs and per-rung threshold monotonicity, exact Lemma T
   fits, the trichotomy scan, freshly constructed all-survive
   families at p = 13 and 17218217 with perturbation controls, and
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py --quick` for the fast pass (43 checks, ~10 s) or
+Run `python3 main.py --quick` for the fast pass (40 checks, ~10 s) or
 `python3 main.py` for the full run (the per-rung m = 92..500 threshold
 monotonicity sweep and the larger Lemma T and trichotomy scans; ~1
 min). Exact integer and Fraction arithmetic wherever the clause is

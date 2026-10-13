@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-10-08T03:16:26Z
+updated: 2026-10-13T13:10:24Z
 ---
 
 # theory/g0_cycles
@@ -387,8 +387,8 @@ shortcut T.
 [[theory/g0_cycles/L531_deficit_ledger_trichotomy/_index|L531_deficit_ledger_trichotomy/]]: L531 (deficit ledger + survivor trichotomy): the word-side
 determinant deficit at the corner is exactly 11255.667 bits at
 rung 92, +121.14 bits/rung in generation 1, quadratic envelope
-2·log2(log2 3)·m^2; procurement crossover m* = 102 as a
-calibrated-model verdict; and LEMMA T — every two-block translate
+2·log2(log2 3)·m^2; the level-45 corner's entry at rung 102 with
+threshold 2^81.0514; and LEMMA T — every two-block translate
 family's mod-p survivor set is empty, everything, or one class mod
 ord_p(2/3) — with the all-survive branch realized at p = 7, p = 13,
 and the corner prime 17218217. Proved; map: Syr.
@@ -824,8 +824,8 @@ the first known prime of the fence-cell conductor
 ([[theory/g0_cycles/L372_area1_shell/_index|L372]]). The word-side
 determinant deficit at the corner is exactly 11,255.667 bits at
 rung 92, growing +121.14 bits per rung in generation 1 with
-quadratic envelope 2·log2(log2 3)·m², a pricing model placing the
-procurement crossover at m* = 102 as a calibrated-model verdict —
+quadratic envelope 2·log2(log2 3)·m², and the level-45 corner enters
+at rung 102 with threshold 2^81.0514 —
 and the true census law is a trichotomy (Lemma T): every two-block
 translate family's mod-p survivor set is empty, everything, or
 exactly one class mod ord_p(2/3), with the everything-survives
@@ -892,8 +892,8 @@ L167, the obstruction map) prove that whole families of known
 methods never will. Concretely open: the named residue M92+ — whose statement of record
 is L573 (the sparse-comb family excluded whole, tier 0, zero
 integer measure), fenced by L575 and priced against the measured
-sweep bar — and any genuinely new arithmetic consuming Delta > 0; the priced floor
-raise to X*, a computation owned by the operator, not this tree;
+sweep bar — and any genuinely new arithmetic consuming Delta > 0; the floor
+raise to X*, an external computation;
 the band-scale verification gaps above m = 92 (odd-index champion
 checks and witness floor-provenance), checkable computations rather
 than conceptual doors; and the wild primes p >= 5, where the word
@@ -951,10 +951,9 @@ at every m. The five-identity transfer calculus and its (inf,3)
 winding completion have no consumer here, and the flag-free
 corner-exclusion composition was composed over inputs not filed
 here — the rebuilt corner exclusions stand on their own
-certificates. One uncommissioned warrant is flagged upward: an
-AM-SUB threshold-law re-mint on the rebuilt base of
+certificates. No AM-SUB threshold-law re-mint on the rebuilt base of
 [[theory/g0_cycles/L371_t_equals_f/_index|L371]] (author-recorded,
-tier 0) was asked for, and no such mint exists in this tree.
+tier 0) exists in this tree.
 
 **Unexecuted reopenings.** Two specced reopening programs targeting this area
 were never run and are recorded as explicit dispositions. **The fork-B

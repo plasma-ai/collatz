@@ -21,14 +21,12 @@ updated: 2026-10-13T05:32:04Z
 Benjamin Kraft and Keenan Monks, *On conjugacies of the 3x+1 map induced by
 continuous endomorphisms of the shift dynamical system*, Discrete Mathematics
 **310** (2010), 1875–1883. [DOI](https://doi.org/10.1016/j.disc.2010.02.009).
-The text read is the [author
-manuscript](https://monks.scranton.edu/files/pubs/KraftMonks.pdf). All page
-references use its pagination. No explicit redistribution license was
-established. The copy read was
-`kraft_monks_2010_shift_endomorphisms.pdf`
-(172,065 bytes). The file prints no notice; the hosting site's only rights
-statement is its footer "Copyright © Kenneth G. Monks", with no grant
-(https://monks.scranton.edu/).
+The text read is the [author manuscript dated February 10,
+2010](https://monks.scranton.edu/files/pubs/KraftMonks.pdf). All page references
+use its pagination. No explicit redistribution license was established. The copy
+read was `kraft_monks_2010_shift_endomorphisms.pdf` (172,065 bytes). The file
+prints no notice; the hosting site's only rights statement is its footer
+"Copyright © Kenneth G. Monks", with no grant (https://monks.scranton.edu/).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

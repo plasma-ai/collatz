@@ -38,42 +38,52 @@ and the card cites the edition it names above.
 
 ## Digest and reading status
 
-Tian Qin Wang, *p-adic Transcendence and p-adic Transcendence Measures for
-the Values of Mahler Type Functions*, Acta Math. Sin. (Engl. Ser.) 22
-(2006), no. 1, 187-194 (publisher PDF; Zbl 1110.11022, MR2200775, DOI
-10.1007/s10114-005-0534-4). Sole author; a DISTINCT paper from the Wang-Xu
-paper that the Bugeaud-Yao card linked below cites as [WX06] — two papers,
-two debts, never conflated. Setting (pp. 187-188): `p` a fixed prime,
-`C_p` the completion of the algebraic closure of `Q_p`, `K ⊆ C_p` an
-algebraic number field, `f` holomorphic near 0 and transcendental over
-`C_p(z)` with coefficients in `K` and radius of convergence `R`.
-Theorem 1 (p. 188): if `f` satisfies `Q_0(z, f(z))·f(z^ρ)^{n_0} +
-Q_1(z, f(z))·f(z^ρ)^{n_0 - 1} + … + Q_{n_0}(z, f(z)) = 0` with
-`Q_i ∈ K[z, u]` relatively prime, `Q_0 ≢ 0`, `n_0 ≥ 1`, integer `ρ ≥ 2`,
-`m_0 = max deg_u Q_i`, `M_0 = max{ρ, m_0}`, and `M_0 · n_0^2 < ρ^2`, then
-for every algebraic `α` with `0 < |α|_p < min{1, R}` and `g(α^{ρ^k}) ≠ 0`
-for all `k ≥ 0` (where `g ∈ K[z]`, `g ≢ 0`, lies in the ideal the `Q_i`
-generate), `f(α)` is transcendental. Theorem 2 (p. 188) gives transcendence
-measures for the first-order rational case
-`f(z^ρ) = Q_1(z, f(z)) / Q_2(z, f(z))`. Consumed by [[bugeaud_yao_2017_padic_irrationality_exponents/_index|the Bugeaud–Yao card]] as a proposed independent cover of its Remark's transcendence clause, which Bugeaud-Yao rest on Wang-Xu [WX06, p. 464]: the step
-`f(z) = A/B + (C/D)·f(z^d)` at `b = p^w` (or `r p^w / s`) is the `n_0 = 1`,
-`ρ = d` case of Theorem 1 — `Q_0 = B·C`, `Q_1 = A·D − B·D·u`, `m_0 = 1`,
-`M_0 = d < d^2`; integer coefficients give `R ≥ 1`; `g = B·C`, so the
-nonvanishing condition is `B(b^{d^k})·C(b^{d^k}) ≠ 0` for all `k`, weaker
-than the `B·C·D ≠ 0` Bugeaud-Yao assume along the orbit — with two
-hypotheses to carry: `Q_0` and `Q_1` relatively prime, which holds when
-`A/B` and `C/D` are in lowest terms and `B` and `D` are coprime (a common
-factor of `B` and `D` divides both `Q_i` and is cancelled first, dividing
-`g` by it), and `f` transcendental over `C_p(z)`.
-Author-recorded source use: [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle §7.3 proposes Theorem 1's n_0 = 1 case as a second cover of its transcendence leg]]. This application and its claimed independence remain unverified. The [[wang_2006_padic_transcendence_mahler_values/evidence/verify/theorem_1/_index|original scoped FAIL]] concerns the selected source transcription, not an application verdict.
+Tian Qin Wang, *p-adic Transcendence and p-adic Transcendence Measures for the
+Values of Mahler Type Functions*, Acta Math. Sin. (Engl. Ser.) 22 (2006), no. 1,
+187-194 (publisher PDF; Zbl 1110.11022, MR2200775, DOI
+10.1007/s10114-005-0534-4). Sole author; a DISTINCT paper from the Wang-Xu paper
+that the Bugeaud-Yao card linked below cites as [WX06] — two papers, two debts,
+never conflated. Setting (pp. 187-188): `p` a fixed prime, `C_p` the completion
+of the algebraic closure of `Q_p`, `K ⊆ C_p` an algebraic number field, `f`
+holomorphic near 0 and transcendental over `C_p(z)` with coefficients in `K` and
+radius of convergence `R`. Theorem 1 (p. 188): if `f` satisfies `Q_0(z,
+f(z))·f(z^ρ)^{n_0} + Q_1(z, f(z))·f(z^ρ)^{n_0 - 1} + … + Q_{n_0}(z, f(z)) = 0`
+with `Q_i ∈ K[z, u]` relatively prime, `Q_0 ≢ 0`, `n_0 ≥ 1`, integer `ρ ≥ 2`,
+`m_0 = max deg_u Q_i`, `M_0 = max{ρ, m_0}`, and `M_0 · n_0^2 < ρ^2`, then for
+every algebraic `α` with `0 < |α|_p < min{1, R}` and `g(α^{ρ^k}) ≠ 0` for all `k
+≥ 0` (where `g ∈ K[z]`, `g ≢ 0`, lies in the ideal the `Q_i` generate), `f(α)`
+is transcendental. Theorem 2 (p. 188) gives transcendence measures for the
+first-order rational case `f(z^ρ) = Q_1(z, f(z)) / Q_2(z, f(z))`. Consumed by
+[[bugeaud_yao_2017_padic_irrationality_exponents/_index|the Bugeaud–Yao card]]
+as a proposed independent cover of its Remark's transcendence clause, which
+Bugeaud-Yao rest on Wang-Xu [WX06, p. 464]: the step `f(z) = A/B + (C/D)·f(z^d)`
+at `b = p^w` (or `r p^w / s`) is the `n_0 = 1`, `ρ = d` case of Theorem 1 — `Q_0
+= B·C`, `Q_1 = A·D − B·D·u`, `m_0 = 1`, `M_0 = d < d^2`; integer coefficients
+give `R ≥ 1`; `g = B·C`, so the nonvanishing condition is `B(b^{d^k})·C(b^{d^k})
+≠ 0` for all `k`, weaker than the `B·C·D ≠ 0` Bugeaud-Yao assume along the orbit
+— with two hypotheses to carry: `Q_0` and `Q_1` relatively prime, which holds
+when `A/B` and `C/D` are in lowest terms and `B` and `D` are coprime (a common
+factor of `B` and `D` divides both `Q_i` and is cancelled first, dividing `g` by
+it), and `f` transcendental over `C_p(z)`. Author-recorded source use:
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle
+§7.3 proposes Theorem 1's n_0 = 1 case as a second cover of its transcendence
+leg]]. This application and its claimed independence remain unverified. The
+[[wang_2006_padic_transcendence_mahler_values/evidence/verify/theorem_1/_index|original
+scoped FAIL]] concerns the selected source transcription, not an application
+verdict.
 
 Author-recorded read status: **claims checked**, limited to the setting and
 Theorem 1 as transcribed above, on the strength of the clause-by-clause
 comparison in the
-[[wang_2006_padic_transcendence_mahler_values/evidence/verify/theorem_1/_index|original scoped FAIL report]];
-the rest of the paper is unread. The explicit integer qualification for `ρ`
-is the author-recorded repair that report prompted, adopted in this
-transcription. That finding remains FAIL for its frozen subject. This repair
-has no fresh source-fidelity verdict; the `n_0 = 1` reduction and
-second-cover application remain unverified, and source proofs are not
-verified.
+[[wang_2006_padic_transcendence_mahler_values/evidence/verify/theorem_1/_index|original
+scoped FAIL report]]; the rest of the paper is unread. The explicit integer
+qualification for `ρ` is the author-recorded repair that report prompted,
+adopted in this transcription. That finding remains FAIL for its frozen subject.
+This repair has no fresh source-fidelity verdict; the `n_0 = 1` reduction and
+second-cover application remain unverified, and source proofs are not verified.
+Disclosure: on 2026-10-07 the desc and digest were corrected to present Theorem
+1 as a proposed second cover of the Bugeaud-Yao step, which Bugeaud-Yao rest on
+Wang-Xu, not as the theorem under it, and the reduction's hypotheses to carry
+were extended from the coprimality of `A/B` and `C/D` alone to the relative
+primality of `Q_0` and `Q_1` (which also needs `B` and `D` coprime) and the
+transcendence of `f` over `C_p(z)`.

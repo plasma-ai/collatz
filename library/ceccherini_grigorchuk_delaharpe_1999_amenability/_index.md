@@ -42,7 +42,7 @@ it; a Crossref search returned no DOI, and the Russian original in Trudy
 Matematicheskogo Instituta imeni V. A. Steklova 224 was not located, so its
 pagination is omitted. The inspected copy is the arXiv post
 (`https://arxiv.org/pdf/1603.04212v1`, stamped "arXiv:1603.04212v1 [math.GR] 14
-Mar 2016", on its first page). The copy read was
+Mar 2016", dated March 15, 2016 on its first page). The copy read was
 `ceccherini_grigorchuk_delaharpe_1999_amenability.pdf`
 (504,375 bytes). The arXiv record names arXiv's non-exclusive distribution
 license (arXiv:1603.04212), every other right reserved. It has 52 pages with a

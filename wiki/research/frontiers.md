@@ -116,7 +116,7 @@ upper bounds and a proved recurrence bootstrap.
 These conclusions retain author standing; the inherited L47/L492/L497
 certificates confer no independent verification on them. L47 and L497 read
 tier 1 by the acceptance records under their cards'
-`evidence/verify/refutation_review/` (L497 also read tier 1); L492 is author-recorded at tier 0.
+`evidence/verify/refutation_review/`; L492 is author-recorded at tier 0.
 
 The
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/arithmetic|affine interface]]

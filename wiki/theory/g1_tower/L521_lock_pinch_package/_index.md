@@ -193,10 +193,10 @@ failed on the planted defects. The grade is **PASS** with tier 1
 asserted, in the grader's words: "a PASS grade on a refutation-charge
 whole-claim review whose verdict is refutation-failed is the tier-1
 acceptance. This grade is that acceptance for the statement bytes of
-L521. The card records tier 1 citing this grade and
+L521 as of 2026-09-18. The card records tier 1 citing this grade and
 asserts none of its own." The card asserts no tier of its
 own and the filing supplied none; the acceptance covers the statement
-bytes which are the current bytes -- the
+bytes as of 2026-09-18T23:06:10Z, which are the current bytes -- the
 statement field, `_proof.md`, `evidence/_index.md` (outside its
 `verify/` row) and `evidence/main.py` are the reviewed text. No tier 2
 is asserted: L521 has no Lean declaration. The record was filed by an
@@ -312,9 +312,11 @@ direct corollary of (b). Both consumed rows stand in the wall area
 ([[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]] and
 [[theory/wall/drift/L63_quantified_drift_floor/_index|L63]]; both read
 proved, tier 1 with no stale mark in the live ledger at the filing of
-the `refutation_review_2/` record (`wiki/standing.md` the tip that filing builds on, and as
-regenerated at that landing), as that record read them and its grader on 2026-09-19T00:15:11Z, and as
-the earlier record read them; each on the
+the `refutation_review_2/` record (`wiki/standing.md` as of
+2026-09-19T01:21:48Z, the tip that filing builds on, and as
+regenerated at that landing), as that record read them on
+2026-09-18T23:06:10Z and its grader on 2026-09-19T00:15:11Z, and as
+the earlier record read them on 2026-09-18T14:25:53Z; each on the
 refutation review filed under its own `evidence/verify/`), so the
 depends_on edges resolve in-tree; the consumption is also carried
 inline in the statement so clause (b) reads self-contained; the L29(i)

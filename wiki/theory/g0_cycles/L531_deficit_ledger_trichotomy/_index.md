@@ -4,8 +4,8 @@ desc: |
   L531 (deficit ledger + survivor trichotomy): the word-side
   determinant deficit at the corner is exactly 11255.667 bits at
   rung 92, +121.14 bits/rung in generation 1, quadratic envelope
-  2·log2(log2 3)·m^2; procurement crossover m* = 102 as a
-  calibrated-model verdict; and LEMMA T — every two-block translate
+  2·log2(log2 3)·m^2; the level-45 corner's entry at rung 102 with
+  threshold 2^81.0514; and LEMMA T — every two-block translate
   family's mod-p survivor set is empty, everything, or one class mod
   ord_p(2/3) — with the all-survive branch realized at p = 7, p = 13,
   and the corner prime 17218217. Proved; map: Syr.
@@ -29,15 +29,12 @@ statement: |
   bits/rung within generation 1. (iii) Quadratic envelope: under the
   pinned ceiling model, W(m) = 2·log2(log2 3)·m^2·(1 + o(1)) —
   the 1.3288·m^2 envelope as printed (truncation; the five-digit
-  constant is 1.32890), measured 332284.1 at m = 500. (iv) Procurement crossover m* = 102, a calibrated-model
-  VERDICT, not a bound: the level-45 corner
+  constant is 1.32890), measured 332284.1 at m = 500. (iv) Under the
+  pinned ceiling model the level-45 corner
   (31150961018190238869556, 49373105075258054570781) enters at rung
   102 with threshold T = 3^K/Delta = 2.505629422e24 = 2^81.0514, and
-  under the banded 2x/bit calibration anchored at the certified
-  $7K/2^74 edge its floor price is $0.93M — 9.3x the $100K gate —
-  permanent within the declared model (corner thresholds
-  nondecreasing, verified per-rung 92..500); the certified floor is
-  the $7K anchor alone. (v) LEMMA T (two-block translate rigidity):
+  the corner thresholds are nondecreasing in m, verified per rung for
+  92..500. (v) LEMMA T (two-block translate rigidity):
   for any cell, any m-block skeleton, any transfer pair i < j, the
   translate family w_s (k_i + s, k_j - s) satisfies
   S(w_s) = C0 + C1·(2/3)^s exactly with s-free rationals C0, C1;
@@ -62,7 +59,7 @@ status: proved
 tier: 0
 depends_on: [L371]
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T20:13:12Z
+updated: 2026-10-13T13:10:24Z
 ---
 
 # theory/g0_cycles/L531_deficit_ledger_trichotomy
@@ -74,13 +71,13 @@ carry sum, Lemma T and the survivor trichotomy, the realized
 all-survive certificates at p = 7, p = 13, and the corner prime
 17218217, the flicker family's closed forms and the emptiness of
 its all-survive branch, the exact deficit arithmetic, the
-quadratic envelope, and the crossover model with its declared
-calibration and honesty riders.
+quadratic envelope, and the corner ladder past rung 92 with its
+declared calibration and honesty riders.
 
 [[theory/g0_cycles/L531_deficit_ledger_trichotomy/evidence/_index|evidence/]]: Machine evidence for L531, exact where the clause is exact: the
 corner ladder re-derived from an exact log2 3 enclosure, the exact
 binomial censuses behind Def_word(92) = 11255.667 and the +121.14
-increment, the envelope constant and W(500), the crossover model's
+increment, the envelope constant and W(500), the corner ladder's
 entry rungs and per-rung threshold monotonicity, exact Lemma T
 fits, the trichotomy scan, freshly constructed all-survive
 families at p = 13 and 17218217 with perturbation controls, and
@@ -90,16 +87,15 @@ the flicker family's strata.
 
 **Significance.** Two facts govern the congruence route at the corner:
 what the determinant demands, and what the ledger can collect. This
-claim prices both exactly. The demand side is the deficit: at the
+claim measures both exactly. The demand side is the deficit: at the
 rung-92 corner cell the word census is 11279.7041 bits against a
 ledger of one 24-bit prime — Def_word(92) = 11255.667 bits, growing
 +121.14 bits per rung while the corner cell holds and quadratically
 (2·log2(log2 3)·m^2) across generations, against a supply of roughly
-one bit per doubling of sweep spend. The economics side is the
-crossover: under the declared calibration the first rung whose floor
-price exceeds the whole $100K gate is m* = 102, the level-45
-corner's entry rung — and the crossing is permanent within the model,
-so procurement's total reach ends at the level-43 fan. The supply
+one bit per doubling of sweep work. The threshold side: the level-45
+corner enters at rung 102 with threshold 2^81.0514, and the corner
+thresholds never decrease from rung 92 on, so every rung past the
+level-43 fan sits at or above that threshold. The supply
 side is LEMMA T: the exact rigidity S(w_s) = C0 + C1·(2/3)^s makes
 every two-block translate family's mod-p survivor set a trichotomy —
 empty, everything, or one class mod ord_p(2/3) — so a ledger prime's
@@ -119,27 +115,25 @@ a (1 - 1/ord) fraction of every family at every rung"; that
 statement is false (the all-survive branch above) and was refuted
 as worded — see the disclosure in the
 [[theory/g0_cycles/_index|chapter digest]]. This claim carries the surviving
-arithmetic with the census law stated correctly, in trichotomy form,
-and the price relabeled from an asserted bound to a calibrated-model
-verdict. Nothing here restates the sub-threshold emptiness or strip
+arithmetic with the census law stated correctly, in trichotomy form;
+the cost model that ledger carried is not part of this claim. Nothing
+here restates the sub-threshold emptiness or strip
 machinery: the threshold identities, strip closure, and corner
 certificates live on [[theory/g0_cycles/L371_t_equals_f/_index|L371]]
 (depended on for T = 3^K/Delta and as the strip-side companion; the
 flicker analysis reuses L371's g = 0 certificate residue 10992628 in
 its second role). The corner prime's kill-instrument role is L371's;
 its conductor role is [[theory/g0_cycles/L372_area1_shell/_index|L372]]'s;
-its ledger-pricing role lives here.
+its ledger role lives here.
 
 **Scope and honesty.** Clauses (i), (ii), and (v) are exact: integer
 censuses, an exact rational rigidity identity, and machine-realized
-branch certificates. Clause (iii) is an asymptotic law whose corner
-selection consumes the pinned ceiling model. Clause (iv) is declared
-in-statement as a calibrated-model verdict: the calibration bounds
-cost growth from above, so no artifact certifies a growth lower
-bound — the certified floor is the $7K anchor, and the crossover
-survives as an economics estimate needing a true per-bit factor
->= 1.458 over the 7.05 bits from anchor to threshold. The trichotomy
-weakens uniform ledger pricing in principle, not just at contrived
+branch certificates. Clauses (iii) and (iv) consume the pinned
+ceiling model for their corner selection; clause (iv)'s threshold and
+per-rung monotonicity are computed, not modeled, at the cells the model
+selects. The
+trichotomy weakens uniform ledger accounting in principle, not just at
+contrived
 inputs: the random small-cell scan realizes all three branches. The
 all-survive counterexample families are not flicker families; the
 flicker family's own degenerate classification (empty, never
@@ -150,7 +144,7 @@ carry-sum definition: the D1 block identity, Lemma T and the
 trichotomy, the construction recipe for all-survive families
 (separator = ord_p(2) kills C1; one discrete log kills C0), the
 flicker closed forms, the census formula, the envelope asymptotics,
-and the crossover model with its riders. `evidence/main.py`
+and the corner ladder with its riders. `evidence/main.py`
 re-verifies every number from scratch — the corner ladder from an
 exact log2 3 enclosure, exact binomial censuses, the ledger prime's
 orders, entry rungs and per-rung threshold monotonicity, exact
@@ -185,10 +179,6 @@ C1 = 3^{K - k_i} 2^{k_i} (2^{l_i} - 1) is right only for the pair
   scratch.
 - [ ] Independent fresh-context adversarial verification (tier
   0 -> 1).
-- [ ] The crossover clause (iv) remains a calibrated-model verdict:
-  a true per-bit cost growth factor >= 1.458 over the 7.05 bits from
-  anchor to threshold would upgrade it from estimate toward bound —
-  the certified floor is the $7K anchor alone.
 
 **Next:**
 

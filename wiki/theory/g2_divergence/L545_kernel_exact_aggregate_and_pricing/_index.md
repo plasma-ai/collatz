@@ -31,7 +31,7 @@ statement: |
   is set against the proved 0.631 exponent, and the extremes are
   one-shot aperiodic.  The Fourier,
   moment, and completion detours are quantitatively closed: this
-  aggregate calculus cannot reach pointwise minima.  The fundable
+  aggregate calculus cannot reach pointwise minima.  The
   residual is a lower bound on the windowed coset minima of L568's
   conditional reduction.
   (d) POINTWISE FENCE.  Nothing in (a)--(c) bounds a pointwise or
@@ -66,8 +66,8 @@ quantitative-closure objects are not machine-checked.
 as stated and re-scoped, name L545 only as a bare id in their defect records,
 as read context and not consumption.  Its conclusion
 is negative but sharp: exact pseudorandomness and the Archimedean counting law
-do not buy the pointwise minima needed at the center gate, so repeating
-Fourier, moment, or completion aggregate calculus is not a funded route.
+do not yield the pointwise minima needed at the center gate, so repeating
+Fourier, moment, or completion aggregate calculus cannot close it.
 
 **Exact arithmetic carried in-tree.** The exponent display is certified
 without logarithmic floating point:
@@ -133,7 +133,7 @@ or completion objects.
 **What this claim does not assert.** It does not define or reconstruct the
 quoted kernel, prove the counting law, adopt the pointwise strata floors as
 originally worded, or establish any pointwise/windowed minimum.  It also
-claims no proof: the row is open.  The only fundable residual
+claims no proof: the row is open.  The only residual
 named here is the lower bound on windowed coset minima that L568's
 conditional reduction leaves missing.
 

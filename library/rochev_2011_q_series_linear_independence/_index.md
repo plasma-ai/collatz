@@ -30,23 +30,20 @@ exp(-(C_0 + eps)(log H)^{3/2}).
 
 ## Source and access
 
-I. P. Rochev, *On linear independence of values of certain q-series*,
-Izvestiya: Mathematics **75** (2011), no. 1, 177–221, DOI
+I. P. Rochev, *On linear independence of values of certain q-series*, Izvestiya:
+Mathematics **75** (2011), no. 1, 177–221, DOI
 [10.1070/IM2011v075n01ABEH002531](https://doi.org/10.1070/IM2011v075n01ABEH002531);
-English translation of *О линейной независимости значений некоторых
-q-рядов*, Izvestiya Rossiiskoi Akademii Nauk, Seriya Matematicheskaya
-**75** (2011), no. 1, 181–224, DOI
-[10.4213/im4062](https://doi.org/10.4213/im4062). Received 26 November
-2008, revised 22 October 2009 (Math-Net.Ru record); UDC 511; MSC 11J72,
+English translation of *О линейной независимости значений некоторых q-рядов*,
+Izvestiya Rossiiskoi Akademii Nauk, Seriya Matematicheskaya **75** (2011), no.
+1, 181–224, DOI [10.4213/im4062](https://doi.org/10.4213/im4062). Received 26
+November 2008, revised 22 October 2009 (Math-Net.Ru record); UDC 511; MSC 11J72,
 11J82.
 
-Both versions are free at Math-Net.Ru, reached from the
-[record page](https://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=im&paperid=4062&option_lang=eng).
-The inspected copies were:
-English translation and
-Russian original.
-No redistribution license has been verified; neither copy carries a printed
-usage notice on the pages read.
+Both versions are free at Math-Net.Ru, reached from the [record
+page](https://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=im&paperid=4062&option_lang=eng).
+The inspected copies were: English translation and Russian original. No
+redistribution license has been verified; neither copy carries a printed usage
+notice on the pages read.
 
 - English translation
   (`https://www.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=4062&what=fullteng&option_lang=eng`).
@@ -68,19 +65,19 @@ usage notice on the pages read.
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
 
-**This paper has no arXiv version.** The arXiv id 1006.5413, which the
-corpus cites on two route pages, vw_measure_dividend and
-measure_extraction_endgame, that never name this paper, is I. Rochev,
-*New linear independence measures for values of q-hypergeometric series*
-(28 June 2010, 8 pages), a distinct paper carded at
+**This paper has no arXiv version.** The arXiv id 1006.5413, which the corpus
+cites on two route pages, vw_measure_dividend and measure_extraction_endgame,
+that never name this paper, is I. Rochev, *New linear independence measures for
+values of q-hypergeometric series* (28 June 2010, 8 pages), a distinct paper
+carded at
 [[rochev_2010_q_hypergeometric_measures/_index|rochev_2010_q_hypergeometric_measures]]
-so that the two are not read as one: this paper's reference [17] cites
-that note as "arXiv: math/1006.5413v1", and the note's reference [3]
-cites this paper as "accepted for publication in Izv. RAN. Ser. Mat.";
-the note has one theorem ("Theorem 1") and displays (1.1)–(1.4), so the
-corpus's "Theorem 1.1", "(1.7)–(1.13)", "Remark 1.1/1.2" and
-"Corollary 1.1", cited on pages that never write the id, are this
-paper's. The arXiv author listing for Igor Rochev holds 0811.1547, 0812.2921 (with Krattenthaler,
+so that the two are not read as one: this paper's reference [17] cites that note
+as "arXiv: math/1006.5413v1", and the note's reference [3] cites this paper as
+"accepted for publication in Izv. RAN. Ser. Mat."; the note has one theorem
+("Theorem 1") and displays (1.1)–(1.4), so the corpus's "Theorem 1.1",
+"(1.7)–(1.13)", "Remark 1.1/1.2" and "Corollary 1.1", cited on pages that never
+write the id, are this paper's. The arXiv author listing for Igor Rochev
+(checked 9 September 2026) holds 0811.1547, 0812.2921 (with Krattenthaler,
 Väänänen and Zudilin), 1006.5413 and 1102.2014 only.
 
 ## Digest and reading status
@@ -131,40 +128,37 @@ with the estimate of the form exp(−C(log H)^{3/2})". It is carded at
 [[rochev_2010_q_hypergeometric_measures/theorem_1|Theorem 1 of
 the 2010 note]].
 
-The corpus consumes Theorem 1.1 as a located print, never re-proved,
-always fenced as an unverified import: the route
+The corpus consumes Theorem 1.1 as a located print, never re-proved, always
+fenced as an unverified import: the route
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|cyclotomic_hankel_2adic_window]]
-applies it at K = Q, w = 2, P(y) = y, Q = 1, m = 2, s_1 = s_2 = 1
-(α = 5/24, β = 7/54, γ = 7/54 + Z(4, 3) + Z(4, 4), threshold
-(7/8)/(2/3 − γ)), checks (i)–(ii) for its two points, records the
-measure shape and reproduces Corollary 1.1 and Remark 1.2 as checks of
-its transcription; the lead
+applies it at K = Q, w = 2, P(y) = y, Q = 1, m = 2, s_1 = s_2 = 1 (α = 5/24, β =
+7/54, γ = 7/54 + Z(4, 3) + Z(4, 4), threshold (7/8)/(2/3 − γ)), checks (i)–(ii)
+for its two points, records the measure shape and reproduces Corollary 1.1 and
+Remark 1.2 as checks of its transcription; the lead
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/hankel_window_period_perimeter/_index|hankel_window_period_perimeter]]
-measures the (m, s) perimeter of (1.13) from (1.9)–(1.11) and uses
-Remark 1.1's re-encoding and Remark 1.2's scope (P1–P4, P7); the
-derivation package of
+measures the (m, s) perimeter of (1.13) from (1.9)–(1.11) and uses Remark 1.1's
+re-encoding and Remark 1.2's scope (P1–P4, P7); the derivation package of
 [[../wiki/theory/g1_tower/L602_quasi_affine_reach_package/derivation/_index|L602]]
-names the theorem as the strongest located print on its threshold
-currency (the L602 card itself asserts no irrationality);
+names the theorem as the strongest located print on its threshold currency (the
+L602 card itself asserts no irrationality);
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/tape_path_map/_index|tape_path_map]],
 [[../wiki/research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]
-(the (log H)^{3/2} measure shape against the polynomial VW measure) and
-the retrieval census of
+(the (log H)^{3/2} measure shape against the polynomial VW measure) and the
+retrieval census of
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]
-cite it at the same standing. The two pages that write
-"arXiv:1006.5413" —
+cite it at the same standing. The two pages that write "arXiv:1006.5413" —
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
 (the M-formula and the lane identity μ = (M − 1)/(1 − Mγ)) and
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/measure_extraction_endgame/_index|measure_extraction_endgame]]
-(the integer-forms endgame) — consume the 2010 note, carded apart, not
-this theorem. The
+(the integer-forms endgame) — consume the 2010 note, carded apart, not this
+theorem. The
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/sparse_twist_minimal_fold/_index|sparse_twist_minimal_fold]]
-lead names "the Rochev-type construction" without consuming a
-statement. Rochev's later note arXiv:1102.2014 — listed on the ramp
-lead among the instruments whose q-hypothesis forces |q|_∞ ≤ 1 and as
-the burn-guard that fires at w = 2 on h/c > log₂3 − 1 words, and read
-on vw_measure_dividend as "Rochev's own printed finite-place endgame"
-(proof of its Theorem 1) — is neither of these papers; it is carded at
+lead names "the Rochev-type construction" without consuming a statement.
+Rochev's later note arXiv:1102.2014 — listed on the ramp lead among the
+instruments whose q-hypothesis forces |q|_∞ ≤ 1 and as the burn-guard that fires
+at w = 2 on h/c > log₂3 − 1 words, and read on vw_measure_dividend as "Rochev's
+own printed finite-place endgame" (proof of its Theorem 1) — is neither of these
+papers; it is carded at
 [[rochev_2011_finite_place_measures/_index|rochev_2011_finite_place_measures]]
 (claims checked; proof not verified).
 

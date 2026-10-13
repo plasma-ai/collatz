@@ -14,12 +14,12 @@ updated: 2026-10-07T19:57:25Z
 
 ***
 
-Pascal Alessandri and Valérie Berthé, *Three distance theorems and
-combinatorics on words*, Theorem 10, printed author-copy page 16 (one-based
-PDF file page 16; zero-based PDF index 15). The
-[[alessandri_berthe_1998_three_distance_theorems/_index|source digest records the copy read and its restricted reading coverage]].
-The PDF read is
-the author copy.
+Pascal Alessandri and Valérie Berthé, *Three distance theorems and combinatorics
+on words*, Theorem 10, printed author-copy page 16 (one-based PDF file page 16;
+zero-based PDF index 15). The
+[[alessandri_berthe_1998_three_distance_theorems/_index|source digest records
+the copy read and its restricted reading coverage]]. The PDF read is the author
+copy.
 
 **Read status: claims checked** for the statement of Theorem 10, its coding,
 factor-complexity and connectedness-index definitions, its first
@@ -148,20 +148,21 @@ ultimately equal. The concluding sentence on printed page 7 states that a
 Sturmian sequence has $p(n)=n+1$ for every length $n$. That conclusion
 was inspected; its preceding argument was not.
 
-The page 15 lead-in describes the eventual form as $p(n)=an+b$ with
-$a\leq p$. Theorem 10 is an eventual-affine statement with an explicit
-threshold. It is not a literal assertion that every two-interval rotation coding has complexity
-$2n$ at every length. Printed page 8 separately mentions Rote's work on
-sequences with $p(n)=2n$ for every $n$; that bibliographic mention is
-not an extracted theorem about the present consumer's coding.
+The page 15 lead-in describes the eventual form as $p(n)=an+b$ with $a\leq p$.
+Theorem 10 is an eventual-affine statement with an explicit threshold. It is not
+a literal assertion that every two-interval rotation coding has complexity $2n$
+at every length. Printed page 8 separately mentions Rote's work on sequences
+with $p(n)=2n$ for every $n$; that bibliographic mention is not an extracted
+theorem about the present consumer's coding.
 
 ## Convention seam at L346
 
-[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346's J7 setting credits this source with a rotation-word complexity of 2n]].
-The compared consumer text is restricted to that page's two-boundary setting
-(lines 47–57) and literature-import passage (lines 130–134) as the page stood
-on 2026-09-10. The table records what those passages specify, without filling
-gaps from the consumer's proof or surrounding conventions.
+[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346's J7
+setting credits this source with a rotation-word complexity of 2n]]. The
+compared consumer text is restricted to that page's two-boundary setting (lines
+47–57) and literature-import passage (lines 130–134) as the page stood on
+2026-09-10. The table records what those passages specify, without filling gaps
+from the consumer's proof or surrounding conventions.
 
 | Convention or condition | Inspected source | Inspected L346 passages and unresolved match |
 | --- | --- | --- |
@@ -179,7 +180,7 @@ been located as a separately printed clause in the inspected packet. This
 page does not derive a binary specialization, prove an application to L346,
 or decide whether its argument needs an all-length complexity assertion.
 Those unresolved identifications do not alter L346's recorded standing.
-L346's literature-import passage states the source's threshold
+Since 2026-10-07 L346's literature-import passage states the source's threshold
 $\max(n^{(1)},n^{(2)})$ and the rational-independence remark beside its
 `2n` citation; the identifications in the table remain unresolved.
 
@@ -221,12 +222,14 @@ pagination, without an assumed journal-page offset.
 
 ## Retained focused examination
 
-The [[alessandri_berthe_1998_three_distance_theorems/evidence/verify/theorem_10/_index|frozen source-statement record preserves the exact examined pages, report and map]].
+The
+[[alessandri_berthe_1998_three_distance_theorems/evidence/verify/theorem_10/_index|frozen
+source-statement record preserves the exact examined pages, report and map]].
 Its reported PASS concerns the selected literal statement, explicit definitions
 and source-facing qualifications. The consumer comparison is limited to the
 exact archived snapshot and its 376-byte fragment; L346 at its normal corpus
-path is neither changed nor accepted by that review. The direct binary-2n
-import remains **PARTIAL**, with only a bounded unlocated-statement finding.
-The author-reading record and convention table above are preserved. The later
+path is neither changed nor accepted by that review. The direct binary-2n import
+remains **PARTIAL**, with only a bounded unlocated-statement finding. The
+author-reading record and convention table above are preserved. The later
 examiner's full-page context readings are recorded separately and grant no
 proof, parameter or length bridge, consumer application or tier.

@@ -27,15 +27,15 @@ modulus hypotheses, and the immediate definitions in the v2 read.
 ## Source
 
 The PDF read identifies James Maynard, *Primes with restricted digits*,
-arXiv:1604.01041v2 [math.NT], in its first-page margin. The folder's 2016
-identifier does not date this revision. The earlier holding record reports
-70 PDF pages. The copy read was
-`maynard_2016_primes_restricted_digits.pdf`
-(693,499 bytes). The arXiv record names arXiv's non-exclusive distribution
-license (arXiv:1604.01041), every other right reserved. The earlier record also
-reports preservation of its original filename and bytes. That history, the total
-page count, publication and provenance metadata, and redistribution terms were
-not verified by the scoped examination below.
+arXiv:1604.01041v2 [math.NT], dated 28 October 2019 in its first-page margin.
+The folder's 2016 identifier does not date this revision. The earlier holding
+record reports 70 PDF pages. The copy read was
+`maynard_2016_primes_restricted_digits.pdf` (693,499 bytes). The arXiv record
+names arXiv's non-exclusive distribution license (arXiv:1604.01041), every other
+right reserved. The earlier record also reports preservation of its original
+filename and bytes. That history, the total page count, publication and
+provenance metadata, and redistribution terms were not verified by the scoped
+examination below.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
@@ -51,15 +51,15 @@ coverage; the independent reviewer's later context reading is recorded below.
 ## Digest and reading status
 
 James Maynard, *Primes with restricted digits*, arXiv:1604.01041v2 (revision
-read; publication recorded here as Invent. Math. 217 (2019) 127-218; 70 pp.).
-Proves there are infinitely many primes with no digit a0 in their decimal
-expansion: Theorem 1.1 (printed page 2) gives #{p in A} ≍ #A/log X ≍ X^{log
-9/log 10}/log X for the set A of numbers below X with no digit a0 (X ≥ 4), an
-order of magnitude with absolute constants rather than an asymptotic -- by the
-Hardy-Littlewood circle method driven by the Fourier structure of
-digit-restricted sets. The strongest supply-not-packing template for far-band
-counting of digit-constrained survivors at density x^c: the theorem shape wanted
-by three obligations of the g2 front --
+read, dated 28 October 2019; publication recorded here as Invent. Math. 217
+(2019) 127-218; 70 pp.). Proves there are infinitely many primes with no digit
+a0 in their decimal expansion: Theorem 1.1 (printed page 2) gives #{p in A} ≍
+#A/log X ≍ X^{log 9/log 10}/log X for the set A of numbers below X with no digit
+a0 (X ≥ 4), an order of magnitude with absolute constants rather than an
+asymptotic -- by the Hardy-Littlewood circle method driven by the Fourier
+structure of digit-restricted sets. The strongest supply-not-packing template
+for far-band counting of digit-constrained survivors at density x^c: the theorem
+shape wanted by three obligations of the g2 front --
 [[../wiki/research/g2_divergence/exact_factorization_l393/doors/two_band_residual/_index|L393's
 two-band-residual door, whose obstruction O1 is a far-band supply theorem at any
 exponent c < 1 -- beaten below capacity by supply, not per-block packing]],
@@ -75,23 +75,27 @@ template, and nothing yet consumes an estimate from the paper.
 
 Read status: **claims checked for Lemma 10.1 and its immediate definitions
 only** — no estimate consumed. The
-[[maynard_2016_primes_restricted_digits/lemma_10_1|author-recorded Lemma 10.1 extraction]]
-reports statement and definition reading on printed pages 1, 5, 6 and 33
-(PDF indices 0, 4, 5 and 32). That earlier record describes author reading,
-not independent verification, and reports the proof and cited Lemma 8.2
-unread. It reports other results in the prospective overview above unread
-at statement level. Those historical activity claims are not independently
-certified.
+[[maynard_2016_primes_restricted_digits/lemma_10_1|author-recorded Lemma 10.1
+extraction]] reports statement and definition reading on printed pages 1, 5, 6
+and 33 (PDF indices 0, 4, 5 and 32). That earlier record describes author
+reading, not independent verification, and reports the proof and cited Lemma 8.2
+unread. It reports other results in the prospective overview above unread at
+statement level. Those historical activity claims are not independently
+certified. On 2026-10-07 the digest's account of Theorem 1.1 was corrected from
+a prime count with power savings to the printed order-of-magnitude bound, read
+on printed page 2.
 
-The [[maynard_2016_primes_restricted_digits/evidence/verify/lemma_10_1/_index|retained independent review reports a scoped source-statement PASS]]
-for literal Lemma 10.1, its necessary explicit definitions and conventions,
-supported source locators, and only the selected consumer citation and reading
-notice. The reviewer rendered, displayed and read full PDF pages 1, 5, 6 and 33
-as context, including the opening proof paragraph and Taylor inequality chain
-on page 33. That proof text was not verified, algebraically compared or used
-to supply a missing assessed premise. The record keeps implicit-domain
-interpretations distinct from explicit source hypotheses. It verifies no source
-proof, main prime theorem, other result, consumer application, exclusion,
+The
+[[maynard_2016_primes_restricted_digits/evidence/verify/lemma_10_1/_index|retained
+independent review reports a scoped source-statement PASS]] for literal Lemma
+10.1, its necessary explicit definitions and conventions, supported source
+locators, and only the selected consumer citation and reading notice. The
+reviewer rendered, displayed and read full PDF pages 1, 5, 6 and 33 as context,
+including the opening proof paragraph and Taylor inequality chain on page 33.
+That proof text was not verified, algebraically compared or used to supply a
+missing assessed premise. The record keeps implicit-domain interpretations
+distinct from explicit source hypotheses. It verifies no source proof, main
+prime theorem, other result, consumer application, exclusion,
 decimal-to-other-base or fiber transfer, formal domain closure, or tier.
 
 The paper remains a template, with no estimate imported: L568's

@@ -7,8 +7,8 @@ desc: |
   all-survive certificates at p = 7, p = 13, and the corner prime
   17218217, the flicker family's closed forms and the emptiness of
   its all-survive branch, the exact deficit arithmetic, the
-  quadratic envelope, and the crossover model with its declared
-  calibration and honesty riders.
+  quadratic envelope, and the corner ladder past rung 92 with its
+  declared calibration and honesty riders.
 tags: []
 sources: []
 created: 2026-07-24T11:38:46Z
@@ -23,8 +23,8 @@ The complete derivations behind L531: the block form of the carry
 sum, LEMMA T and the survivor trichotomy, the realized branch
 certificates at p = 7, p = 13, and the corner prime 17218217, the
 emptiness of the flicker family's all-survive branch, the exact
-deficit arithmetic, the quadratic envelope, and the crossover model
-with its declared calibration. Everything here is re-derived from the
+deficit arithmetic, the quadratic envelope, and the corner ladder past
+rung 92 with its declared calibration. Everything here is re-derived from the
 definitions; the evidence leg re-verifies every number from scratch.
 
 ## 1. Setting
@@ -118,7 +118,7 @@ all-survive branch (C0 == C1 == 0 mod p) is realized in nature —
 section 3 exhibits it at a tiny natural cell and section 4 constructs
 it at both corner cells, at the ledger primes themselves, at an
 in-generation-1 rung. Any deficit accounting built on this claim must
-price the trichotomy, not the compression.
+count with the trichotomy, not the compression.
 
 ## 3. The realized all-survive branch at p = 7
 
@@ -264,7 +264,7 @@ calibrated-model law: it consumes the ceiling model's corner
 selection, while each W(m) value itself is an exact census at its
 cell.
 
-## 7. The crossover model (calibrated, declared)
+## 7. The corner ladder past rung 92 (calibrated, declared)
 
 **The ceiling model.** corner(m) = the deepest ladder cell with
 q <= ceiling(m), ceiling(m) = 1.4784·m·(log2 3)^m — the SdW band
@@ -273,30 +273,14 @@ shape with its constant pinned by calibration. Under it the level
 m = 92..101 pass through the level-43 corner and its semiconvergent
 fan cells (fan indices 1 and 3 at m = 99 and m = 101).
 
-**The price curve.** The procurement (floor-verification) price of
-rung m is modeled as
+**The level-45 threshold.** The threshold at the level-45 corner is
+T = 3^K/Delta = 2.505629422e24 = 2^81.0514, and that corner enters at
+rung 102. Corner thresholds are nondecreasing in m (verified per rung
+92..500), so every rung from 102 on sits at or above it.
 
-    LB(m) = $7000 · 2^{log2 T_corner(m) - 74}
-
-— the banded 2x/bit calibration anchored at the certified $7K/2^74
-edge. The threshold at the level-45 corner is
-T = 3^K/Delta = 2.505629422e24 = 2^81.0514, so
-
-    LB(102) = $7000·2^{7.0514} = $928,528 ~ 9.3x the $100K gate,
-
-while LB(101) = $16.4K sits below it: **m* = 102 is the first rung
-whose modeled floor price exceeds the gate**. Corner thresholds are
-nondecreasing in m (verified per-rung 92..500), so the crossing is
-permanent within the model.
-
-**Honesty riders (binding).** (i) The price is a MODEL price, not a
-bound: the calibration bounds cost growth from above, so no artifact
-certifies a growth lower bound — the certified floor is the $7K
-anchor alone, and the crossover survives as an economics estimate
-needing a true per-bit factor >= 1.458 over the 7.05 bits from the
-anchor to the level-45 threshold. (ii) Corner-window liveness past
-the certified range and the ceiling constant are model inputs, not
-theorems. (iii) The trichotomy weakens the ledger's pricing power in
+**Honesty riders (binding).** (i) Corner-window liveness past the
+certified range and the ceiling constant are model inputs, not
+theorems. (ii) The trichotomy weakens the ledger's accounting power in
 principle: all-survive families exist in nature (sections 3-4), so
 per-prime supply accounting must be per-family, not uniform.
 
@@ -305,7 +289,7 @@ per-prime supply accounting must be per-family, not uniform.
 `evidence/main.py` re-verifies every clause from scratch: the ladder
 from an exact enclosure, the ledger prime and its orders, the exact
 binomial census values, the envelope constant and W(500), the entry
-rungs and the crossover with per-rung threshold monotonicity, the D1
+rungs and the level-45 threshold with per-rung threshold monotonicity, the D1
 identity and Lemma T exactly on random skeletons, the trichotomy scan
 with branch counts, the p = 7 family exactly, both corner-cell
 all-survive constructions with perturbation controls, and the flicker

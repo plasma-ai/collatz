@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate and execute the complete well-formed typed P-3 SRS handoff."""
 from __future__ import annotations
-import argparse,hashlib,json,time
+import argparse,json,time
 from pathlib import Path
 p=argparse.ArgumentParser();p.add_argument('--rows',type=Path,required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--rules',type=Path,required=True);a=p.parse_args();started=time.monotonic()
 def digits3(n,L):
@@ -89,7 +89,7 @@ for row in rows:
  else:
   assert z['kind']=='stuck' and f'A{delta}0' in z['tokens'];even+=1
  if len(first)<8:first.append({'word_index':row['word_index'],'transition_index':row['transition_index'],'parity':parity,'delta':delta,'kind':z['kind'],'steps':z['steps']})
-raw=json.dumps(RULES,sort_keys=True,separators=(',',':')).encode();a.rules.write_text(json.dumps({'count':len(RULES),'sha256':hashlib.sha256(raw).hexdigest(),'rules':RULES},indent=2)+'\n')
+a.rules.write_text(json.dumps({'count':len(RULES),'rules':RULES},indent=2)+'\n')
 fam={}
 for r in RULES:fam[r['family']]=fam.get(r['family'],0)+1
 rec={'verdict':'TYPED-HANDOFF-SMOKE-PASS','rows_checked':len(rows),'odd_boundaries_recreated':odd,'even_fire_terminals':even,

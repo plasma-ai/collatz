@@ -20,8 +20,8 @@ John L. Simons, *On the nonexistence of 2-cycles for the 3x+1 problem*,
 Mathematics of Computation **74**(251) (2005), 1565–1572. DOI:
 [10.1090/S0025-5718-04-01728-4](https://doi.org/10.1090/S0025-5718-04-01728-4).
 The journal header states first electronic publication December 8, 2004; the
-volume year is 2005. An author-uploaded copy is on its hosting page; that upload
-is not a new mathematical revision.
+volume year is 2005. An author-uploaded copy is dated July 25, 2016 on its
+hosting page; that upload is not a new mathematical revision.
 
 **Read status: claims checked** for the map and cycle conventions of Section 1
 (printed page 1565, PDF page 1; a printed page p sits on PDF page p − 1564

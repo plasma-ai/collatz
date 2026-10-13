@@ -23,5 +23,5 @@ each verdict, rules on the corrections and states the outcome.
 
 Evidence attached to the ghost_model_strength_ladder lead. The lead has no
 evidence programs, assets or outputs; this tree holds the records of its
-first blind review,, under `verify/`: the independent
+first blind review, dated 2026-10-03, under `verify/`: the independent
 reviewer's record and the distinct grader's grade.

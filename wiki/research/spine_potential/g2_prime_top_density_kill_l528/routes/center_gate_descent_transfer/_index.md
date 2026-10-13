@@ -38,7 +38,7 @@ recorded exact checks, no claim of record. One route, three mechanism
 candidates: they pose the same per-rung object and are recorded together
 so the sharpest survivor absorbs the rest.**
 
-**Consumer status ().** The
+**Consumer status.** The
 door this route feeds,
 [[research/g2_divergence/div/supercritical_count_escape_l581/doors/h2_cap_div/_index|h2_cap_div]],
 is retired to insurance post-FLOOR: by

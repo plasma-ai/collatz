@@ -151,7 +151,7 @@ any separated pair of internal basic dyadic intervals affinely onto any
 other such pair -- has no stated analogue for the Collatz germs, whose
 domains are residue classes and whose compositions parity constrains, so
 this is a shape, not a route. The CGH source records F's
-amenability as unknown on its page 13; the dated note on
+amenability as unknown on its page 13; the note on
 [[../library/ceccherini_grigorchuk_delaharpe_1999_amenability/_index|its card]]
 points to the manuscript. Context for step (iii) only; the verdict stays
 sign-blind by the flip above, and nothing here moves.

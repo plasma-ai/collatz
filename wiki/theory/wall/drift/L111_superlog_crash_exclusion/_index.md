@@ -131,12 +131,14 @@ computational content to certify; the evidence page says exactly
 what is and is not machine-checked.
 Tier 1 on a filed record: the statement field in its bounded-offset fence
 form, the body's Conventions and Fence paragraphs, `_proof.md`,
-`evidence/_index.md` and `evidence/main.py` survived an independent fresh-context refutation-charge whole-claim review
+`evidence/_index.md` and `evidence/main.py` as of 2026-09-18T23:06:10Z
+survived an independent fresh-context refutation-charge whole-claim review
 (reviewer: fresh-context session, Claude Fable 5.1; `report.md`; verdict
 **refutation-failed**; fifteen attacks, eight findings, none load-bearing),
 graded **PASS** by a separately spawned fresh-context grader (Claude Fable
 5.1; `grade.md`), distinct from author and reviewer, whose grade states:
-"This grade is that acceptance for the frozen statement of L111: the `statement:` field in its bounded-offset fence
+"This grade is that acceptance for the frozen statement of L111 as of
+2026-09-18T23:06:10Z: the `statement:` field in its bounded-offset fence
 form, the Conventions and Fence paragraphs, `_proof.md`,
 `evidence/_index.md` and `evidence/main.py` as read. The card records tier 1
 citing this grade and the report, names the reviewer and grader by role and
@@ -176,7 +178,7 @@ and 1/6 (Finding 6); the evidence's `tools` import needs `typer`
 (Finding 8). The current statement field, Conventions and Fence paragraphs,
 `_proof.md`, `evidence/_index.md` (outside its `verify/` row) and
 `evidence/main.py` are the reviewed text of 2026-09-18T23:06:10Z,
-byte-identical: since that date this folder has
+byte-identical (still so on 2026-10-03): since that date this folder has
 changed only in this card's `tier:` line, `updated:` stamp, Standing and
 Roadmap; the description, standing prose, two record link rows and
 `updated:` stamp of `evidence/verify/_index.md`; the `verify/` row and
@@ -188,7 +190,7 @@ is a new frozen statement that record does not warrant, disclosed here when
 made (the grade's condition 3). The acceptance rests on L63, consumed as the
 record reads it (clauses (i), (ii) with its distinctness parenthetical, and
 (iv)), at tier 1 with no stale mark in the live ledger at this landing (the
-ledger the tip this filing builds on, regenerated at this
+ledger as of 2026-09-19, the tip this filing builds on, regenerated at this
 landing), as on 2026-09-18T23:06:10Z; the grade is written conditional on
 that tier (its condition 1), and under `docs/verification.md` "Grading and
 claim standing" a grade written conditional on a premise's tier is governed
@@ -200,7 +202,8 @@ L29 is cited in the proof's (iv) as terrain and consumed by no step;
 disclosed no exposure; the grade rules "independence holds; no exposure to
 rule on". The earlier graded review of the text before the (iv) fence
 repair is retained under
-[[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:(the statement field with the body's
+[[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
+as of 2026-09-18T14:25:53Z (the statement field with the body's
 Conventions paragraph, `_proof.md`, `evidence/_index.md` and
 `evidence/main.py`, with the statement fields of L63 and the proof-cited L29
 and the L63 standing row) the reviewer (fresh-context session, Claude Fable
@@ -234,7 +237,8 @@ differs from that text by exactly the matching repair of its (iv) fence
 paragraph, whose conclusion "no word-intrinsic contradiction arises at
 liminf exactly -1/(6 log 6) from this bound alone" carries the same
 bounded-offset scope, with (i)-(iii) and the (iv) extension as reviewed
-there. The universal reading of the sentence reviewed is false: the golden-mean word with k_p = floor(alpha p -
+there. The universal reading of the sentence reviewed on
+2026-09-18T14:25:53Z is false: the golden-mean word with k_p = floor(alpha p -
 T log(p + 10) - sqrt(log(p + 10)) + 2), T = 1/(6 log 6), has liminf
 D_p(w)/log p exactly -T, yet D_p(w) + T log p <= 2 - sqrt(log(p + 10)) ->
 -inf, so (i) excludes it for every n_0 (that report's Finding 1, confirmed
@@ -244,7 +248,8 @@ at p = 10^7). Under the frozen-statement rule (`docs/verification.md`,
 Grading and claim standing) that record warranted no tier for the repaired
 statement: its tier-1 assertion was recorded on that record page and not
 adopted, and the card stayed author-recorded until the fresh blind review of
-the repaired statement (`refutation_review_2/`, subject), which supplies the tier. The earlier review's
+the repaired statement (`refutation_review_2/`, subject as of
+2026-09-18T23:06:10Z), which supplies the tier. The earlier review's
 Findings 2-6 (the (iv) extension vacuous as an enlargement; L29 cited as
 terrain and not consumed, `depends_on: [L63]` accurate; (iii)'s "every
 word" and the c > 0 of the -c p example; the data legs not exercising the

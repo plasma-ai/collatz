@@ -54,22 +54,22 @@ P are not finitely generated.
 
 ## Source and access
 
-Stefan Kohl, *The Collatz conjecture in a group theoretic context*,
-Journal of Group Theory **20** (2017), no. 5, 1025–1030, DOI
-[10.1515/jgth-2017-0012](https://doi.org/10.1515/jgth-2017-0012)
-(Crossref: published online 8 April 2017; the author's publication list
-adds MR3692062 and Zbl 1400.20022). The inspected copy is the author's
-preprint, linked from that list as the article's download and cited by
-the corpus at this address
+Stefan Kohl, *The Collatz conjecture in a group theoretic context*, Journal of
+Group Theory **20** (2017), no. 5, 1025–1030, DOI
+[10.1515/jgth-2017-0012](https://doi.org/10.1515/jgth-2017-0012) (Crossref:
+published online 8 April 2017; the author's publication list adds MR3692062 and
+Zbl 1400.20022). The inspected copy is the author's preprint, linked from that
+list as the article's download and cited by the corpus at this address
 (`https://stefan-kohl.github.io/articles/collatzgroups.pdf`). The copy read was
-`kohl_2017_collatz_groups.pdf` (181,728 bytes). It has 5 pages, pdfTeX, same
-title, no journal header, a 2010 Mathematics Subject Classification footnote
-(20B22, 11B99). The journal version (6 printed pages) was not inspected; its
-statement numbering and pagination are not verified against the preprint, whose
-page numbers are used below. It prints no usage notice, and as an author copy
-it has no publisher page; the term is unstated. The paper's reference [5]
-is [[kohl_2010_residue_class_simple_group/_index|Kohl's Math. Z.
-264 (2010) paper]], carded separately.
+`kohl_2017_collatz_groups.pdf` (181,728 bytes). It has 5 pages, pdfTeX dated 24
+March 2017, same title, no journal header, a 2010 Mathematics Subject
+Classification footnote (20B22, 11B99). The journal version (6 printed pages)
+was not inspected; its statement numbering and pagination are not verified
+against the preprint, whose page numbers are used below. It prints no usage
+notice, and as an author copy it has no publisher page; the term is unstated.
+The paper's reference [5] is
+[[kohl_2010_residue_class_simple_group/_index|Kohl's Math. Z. 264 (2010)
+paper]], carded separately.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

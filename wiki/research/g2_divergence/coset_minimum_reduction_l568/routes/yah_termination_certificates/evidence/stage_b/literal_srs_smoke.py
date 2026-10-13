@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Execute the P-3 arithmetic schema as literal bounded-context token rewrites."""
 from __future__ import annotations
-import argparse,hashlib,json,time
+import argparse,json,time
 from pathlib import Path
 p=argparse.ArgumentParser();p.add_argument('--rows',type=Path,required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--rules',type=Path,required=True);a=p.parse_args()
 started=time.monotonic()
@@ -101,7 +101,7 @@ c=0;parts=[]
 for delta in (2,2,2,1):
  c=inc(c) if delta==2 else dec(c);assert c is not None;parts.append(c)
 assert parts==[581,1162,1743,324]
-encoded=json.dumps(RULES,sort_keys=True,separators=(',',':')).encode();a.rules.write_text(json.dumps({'rule_count':len(RULES),'sha256':hashlib.sha256(encoded).hexdigest(),'rules':RULES},indent=2)+'\n')
+a.rules.write_text(json.dumps({'rule_count':len(RULES),'rules':RULES},indent=2)+'\n')
 family={}
 for r in RULES:family[r['family']]=family.get(r['family'],0)+1
 record={'verdict':'LITERAL-LOCAL-SMOKE-PASS','rows_checked':complete,'failed_carry_branches_terminate':failed_branches,

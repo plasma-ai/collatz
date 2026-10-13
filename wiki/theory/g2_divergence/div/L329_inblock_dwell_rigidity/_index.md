@@ -192,7 +192,8 @@ form of the pin, which implies the record's same-word form, and the
 kept-as-stated per-class count) named in the statement notes. Tier 1,
 citing the grade of the independent refutation-charge whole-claim
 review retained under
-[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:(the statement field, `_proof.md`,
+[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
+as of 2026-09-18 (the statement field, `_proof.md`,
 `evidence/_index.md` and `evidence/main.py`, with L325's statement
 field and the L325 and L329 standing rows) the reviewer
 (fresh-context session, Claude Fable 5.1; `report.md`) ran twelve
@@ -222,7 +223,7 @@ real interval inside (b_j, c_j) maps below 2^j (witness j = 2:
 argument (split at c_j; f_1[2^j, c_j) and f_2[c_j, 2^{j+1}) both land
 in [2^j, 2^{j+1})), verified it exactly (Legs E1-E5), and the grade
 re-derived it. Per the grade's first condition the current (f) text
-of `_proof.md` differs from the reviewed text by
+of `_proof.md` differs from the reviewed text as of 2026-09-18 by
 exactly this correction, and by nothing else; the statement field,
 `evidence/_index.md`, `evidence/main.py` and the rest of `_proof.md`
 are the reviewed bytes. The wording repairs the grade recommends but
@@ -242,7 +243,8 @@ standing rests on the proof, the evidence, and the filed record.
 
 ## Roadmap
 
-- [x] Tier 1: the independent fresh-context refutation-charge review with its report (subject date, paths, scope, verdict,
+- [x] Tier 1: the independent fresh-context refutation-charge review as of
+  2026-09-18, with its report (subject date, paths, scope, verdict,
   independence section, parts (a)-(e)) and the distinct
   grader's grade (PASS, tier 1), is retained under
   `evidence/verify/refutation_review/` with the reviewer's legs,

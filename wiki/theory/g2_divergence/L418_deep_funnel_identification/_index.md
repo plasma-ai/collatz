@@ -37,12 +37,12 @@ statement: |
   (PRICING, recorded): every Fourier/moment/completion
   detour is quantitatively closed (exact two-sided
   pseudorandomness at every 3-adic scale; the counting law
-  N_tau(Y) <= 2 Y^{log_3 2}), and the fundable residual is named:
+  N_tau(Y) <= 2 Y^{log_3 2}), and the remaining residual is named:
   coset-segment minima at ladder conductors -- L419's family.
   (CONSEQUENCE): one windowed coset-minimum increment advances
   the deep-horn program, the kernel-pointwise program, and this
-  funnel simultaneously -- L419's missing bound is the gate; do
-  not fund the same lane twice. (RIDER): the pointwise strata
+  funnel simultaneously -- L419's missing bound is the gate for
+  all three. (RIDER): the pointwise strata
   floors' certified repaired wording is filed as
   [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]].
   Its F1 leg identifies the kernel-pointwise object on f=1 with
@@ -97,8 +97,9 @@ depth-mantissa identity, the conductor/subgroup obstruction and a conditional
 transfer, author-recorded at tier 0; it does not carry L418's identification,
 and no standing transfers from the quoted inputs. The statement
 text was reworded to remove predecessor identifiers and stale standing
-glosses; its mathematical content is unchanged; there is no verification record to update because the
-claim has had no independent verification.
+glosses, and on 2026-10-13 to drop two funding phrases; its mathematical
+content is unchanged, and there is no verification record to update
+because the claim has had no independent verification.
 
 **Artifact record.** The original statement and argument below are retained as
 the artifact of record. Their old standing and roadmap language is historical,
@@ -125,8 +126,8 @@ branch isolates, the 3-adic kernel's pointwise gap, and the
 windowed coset-minimum target of
 [[theory/g2_divergence/L419_coset_minimum_reduction/_index|L419]] are
 identified as one object -- so a single increment on L419's
-missing bound pays three programs at once, and conversely no
-program of the three should be funded as its own lane. The three
+missing bound advances three programs at once, and conversely no
+program of the three is a separate route. The three
 witnesses are independent in mechanism (2-adic expulsion, 3-adic
 canonicalization, density pricing), which is what earns the word
 "funnel" rather than "analogy".
@@ -200,9 +201,9 @@ here touches the SAT branch or kill(DIV).
 
 **Next:**
 
-1. Fund the gate once: the windowed coset-minimum bound, L419's
+1. The gate, once: the windowed coset-minimum bound, L419's
    missing clause -- the identified object itself; by the
-   CONSEQUENCE clause one increment there pays the deep-horn,
+   CONSEQUENCE clause one increment there advances the deep-horn,
    kernel-pointwise, and funnel programs simultaneously.
 2. identity_weld -- bridge
    [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]'s

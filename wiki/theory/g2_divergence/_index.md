@@ -849,18 +849,18 @@ registry relocations.  [[theory/g2_divergence/L557_any_defect_pointwise_identity
 is likewise a new follow-up derivation.  None of these new claims changes the
 explicit STAY or BLOCKED decisions above.
 
-**Never-built instruments and banked byproducts.** Two graded
-instrument proposals targeting this area were never built; their
-build recipes and banked consumables are recorded here so a future
-push starts warm. **The backward-tree equidistribution tool**
-(promise grade A at proposal; never funded): a certified counting
+**Unbuilt instruments and retained byproducts.** Two instruments
+targeting this area were specified and never built; their build
+recipes and retained inputs are recorded here so that a later attempt
+can start from them. **The backward-tree equidistribution tool**
+(specified, not built): a certified counting
 exponent 1 - eps for every eps > 0 on the backward tree — strictly
 above the classical 0.84, explicitly NOT density one and not
 no-divergence. (An ineffective exponent 1 for every target not
 divisible by 3 is claimed in
 [[../library/mazur_2026_positive_lower_density_predecessors/theorem_1_1|Mazur's
 unrefereed predecessor-density note]]; the tool's object stays the
-certified exponent.) Priced first increment: the j <= 12 certified gap
+certified exponent.) First increment: the j <= 12 certified gap
 pipeline plus the counting LP re-run on certified occupation
 inputs, under a binding reading — the certified object is uniform
 k-step character-sum contraction restricted to conductors up to
@@ -869,19 +869,19 @@ canonical operator. Standing kill tests, none fired: certified gap
 decay toward 0; LP exponent plateau below 1; a formulation kill on
 the distributional re-derivation — with the rider that a
 slowly-decaying certified contraction profile is a NEW variant,
-not a fired kill. Banked and carried: the interchange format for
+not a fired kill. Retained: the interchange format for
 its LP inputs (exact integer occupation counts over the accessible
 coset mod 3^j) and the measured landscape verdict that no generic
 gap collapse occurs, which leaves the tool's premise unkilled. Its
 named reopen condition — a spectral gap uniform in the 3-adic
 level with power saving — is the same object as the joint transfer
 operator lead on the top-density shell's backlog door. **The
-linear-depth cocycle equidistribution ladder** (registry stub;
-kill-first items unrun): its honest ceiling is
-no-divergence-with-nondegenerate-coding, and the fundable-now
+linear-depth cocycle equidistribution ladder** (specified only;
+its kill-first items are unrun): its honest ceiling is
+no-divergence-with-nondegenerate-coding, and its first buildable
 increment is the finite-memory Markov rung with explicit gap
-constants — publishable, zero problem-specific content, and the
-honest ceiling of every p-blind mechanism. Banked and carried: the
+constants — with zero problem-specific content, the honest ceiling
+of every p-blind mechanism. Retained: the
 certified near-climb band edge s* in
 [1476851457/1342177280, 73842573/67108864] (bracket width below
 2.3e-9), with two binding riders — the divergence-conditional

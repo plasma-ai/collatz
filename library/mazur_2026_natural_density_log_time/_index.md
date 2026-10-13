@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-09-09T23:13:06Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-13T13:06:47Z
 ---
 
 # Mazur (2026): natural-density almost-bounded orbits in logarithmic time
@@ -35,7 +35,7 @@ existential prefactors, pointwise clause outside the recorded statement),
 the two distinct commits, and the publisher's evidence kept apart from any
 corpus check. Not an independent fidelity audit.
 
-[[mazur_2026_natural_density_log_time/proofatlas_checked_source_ca3dd0d63920.tar.gz|proofatlas_checked_source_ca3dd0d63920.tar.gz]]: ...
+[[mazur_2026_natural_density_log_time/proofatlas_checked_source.tar.gz|proofatlas_checked_source.tar.gz]]: ...
 
 [[mazur_2026_natural_density_log_time/proposition_3_2|proposition_3_2]]: There is c in (0, 1] with ||q log_2 3||_(R/Z) >= c q^(-133/10) for every
 integer q >= 1, i.e. the phase estimate (14) with kappa = 143/10, deduced
@@ -92,7 +92,7 @@ recorded on the
 all 605 files of the held checked-source distribution are retained in a
 deterministic corpus packaging of the extracted release, not the original
 publisher ZIP. Held as
-[proofatlas_checked_source_ca3dd0d63920.tar.gz](proofatlas_checked_source_ca3dd0d63920.tar.gz):
+[proofatlas_checked_source.tar.gz](proofatlas_checked_source.tar.gz):
 1,550,748 bytes. The archive's LICENSE file and the provenance record state
 Apache-2.0 for the distribution; the paper itself prints no terms, so its term
 is unstated. [source_provenance.json](source_provenance.json) records its

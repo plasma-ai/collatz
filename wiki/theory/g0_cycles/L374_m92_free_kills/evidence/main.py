@@ -300,7 +300,7 @@ checker.check(
 checker.check(
     'job window: X*_2(92) = floor(T_2)//2 + 1 == 3 (mod 4), and '
     f'#([X*_2(92), X*_2(93)] cap 3 mod 4) = {JOB_WINDOW_COUNT} '
-    '(the one fundable enumeration the ladder then closes at $0)',
+    '(the one enumeration job, which the ladder closes with no enumeration)',
     XS[(2, 92)] == TOWER_FLOORS[1] // 2 + 1 and XS[(2, 92)] % 4 == 3
     and count_congruent(XS[(2, 92)] - 1, XS[(2, 93)], 4, 3)
     == JOB_WINDOW_COUNT)
@@ -438,7 +438,7 @@ checker.check(
 checker.check(
     'LIFO root-cut identity: the measured LIFO certified fraction '
     '0.4721152069643317 is exactly the sub-duty mass (raw - duty)/raw '
-    '-- LIFO at equal budget certifies nothing beyond the root cut',
+    '-- LIFO at equal work certifies nothing beyond the root cut',
     (root_cut * 10 ** 16 + Fraction(1, 2)).__floor__()
     == 4721152069643317)
 

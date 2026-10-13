@@ -61,7 +61,7 @@ files: 599 Lean files under `Erdos1135/` and `FormalConjectures/`, `LICENSE`
 `proofatlas-continuation.json`, `proofatlas-source-manifest.json` and two
 evidence records under `proofatlas-evidence/`; the 604 files listed by the
 manifest total 8,441,407 bytes. The retained
-[corpus archive](proofatlas_checked_source_ca3dd0d63920.tar.gz) contains all
+[corpus archive](proofatlas_checked_source.tar.gz) contains all
 605 files unchanged, totaling 8,713,038 bytes including the manifest. This is
 a corpus packaging of the extracted release, not the original publisher
 ZIP. [source_provenance.json](source_provenance.json) records its packaging

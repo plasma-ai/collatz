@@ -15,11 +15,10 @@ and in the declared calibrated-model curves):
 4. The quadratic envelope: 2*log2(log2 3) = 1.32890 by enclosure;
    corner(500) = the index-209 convergent under the pinned ceiling
    model and W(500) = 332284.1.
-5. The crossover model: entry rungs 91/102/111/120 for the level
-   43/45/47/49 corners; T(conv45) = 2.505629422e24 = 2^81.0514; the
-   banded price crosses the $100K gate first at m* = 102 with
-   LB $928,528; corner thresholds nondecreasing (permanence within
-   the model), m = 92..140 in --quick, every rung 92..500 in full.
+5. The corner ladder: entry rungs 91/102/111/120 for the level
+   43/45/47/49 corners; T(conv45) = 2.505629422e24 = 2^81.0514;
+   corner thresholds nondecreasing, m = 92..140 in --quick, every
+   rung 92..500 in full.
 6. LEMMA T: the D1 block identity against the letter-level carry sum
    on random skeletons; S(w_s) = C0 + C1*(2/3)^s fitted from s = 0, 1
    and verified exactly at every family member (exact Fractions).
@@ -365,7 +364,7 @@ def main():
     checker.check('W(500) tracks the envelope within 0.1 pct',
                   abs(w500 / (env * 500 ** 2) - 1) < 1e-3)
 
-    # part 4: the crossover model
+    # part 4: the corner ladder
     for level, expect in ((43, 91), (45, 102), (47, 111), (49, 120)):
         m = 1
         while ceiling(m) < k[level]:
@@ -383,10 +382,6 @@ def main():
                   f'{t45:.9e}' == '2.505629422e+24'
                   and f'{t45_bits:.4f}' == '81.0514')
 
-    def price(bits):
-        return 7000 * 2 ** (bits - 74)
-
-    m_star = None
     prev_bits = 0.0
     monotone = True
     top = 500 if not args.quick else 140
@@ -397,18 +392,8 @@ def main():
         if bits < prev_bits - 1e-9:
             monotone = False
         prev_bits = bits
-        if m_star is None and price(bits) > 100000:
-            m_star = m
-    checker.check('corner thresholds nondecreasing (model permanence), '
+    checker.check('corner thresholds nondecreasing, '
                   f'm = 92..{top}', monotone)
-    checker.check('crossover m* = 102 (first rung with LB > $100K)',
-                  m_star == 102)
-    lb102 = price(log2_threshold(*corner(102)[:2]))
-    checker.check('LB(102) = $928,528 = 9.3x the gate',
-                  abs(lb102 - 928528) < 2 and 9.28 < lb102 / 100000 < 9.29)
-    lb101 = price(log2_threshold(*corner(101)[:2]))
-    checker.check('LB(101) below the gate ($16.4K)',
-                  15000 < lb101 < 18000 and lb101 < 100000)
 
     # part 5: Lemma T - D1 identity and translate rigidity, exact
     n_ident = 200 if args.quick else 600
