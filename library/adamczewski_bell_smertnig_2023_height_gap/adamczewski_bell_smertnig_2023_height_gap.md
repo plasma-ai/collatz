@@ -14,7 +14,7 @@ Received March 31, 2020
 
 The study of power series solutions to linear differential equations with coefficients in $\overline{\mathbb{Q}}[z]$ provides a deep interplay between various fields of mathematics and physics, including combinatorics and number theory. For instance, the study of generating series in enumerative combinatorics benefits from the useful dictionary between asymptotics of coefficients of $D$-finite power series and the type of singularities of the corresponding differential equation (see [27]). More surprisingly, prescribing some kind of arithmetic behavior for coefficients gives rise to powerful number-theoretical consequences, as first perceived by Siegel [44] when introducing $E$- and $G$-functions, and pursued more recently by André [11, 12] in his study of arithmetic Gevrey series.
 
-This paper deals with the arithmetic behavior of coefficients of *Mahler functions*, or *$M$-functions*, which are power series of a very different kind. Unless it is rational, an \(M\)-function never satisfies a linear or even an algebraic differential equation [3]. Instead, \(M\)-functions are solutions to linear difference equations with coefficients in \(\overline{\mathbb{Q}}[z]\) associated with the Mahler operator \(z \mapsto z^k\), where \(k \geq 2\) is a natural number. Precisely, a power series \(f(z) \in \overline{\mathbb{Q}}[[z]]\) is a \(k\)-Mahler function, or for short is \(k\)-Mahler, if it satisfies an equation of the form
+This paper deals with the arithmetic behavior of coefficients of *Mahler functions*, or *$M$-functions*, which are power series of a very different kind. Unless it is rational, an $M$-function never satisfies a linear or even an algebraic differential equation [3]. Instead, $M$-functions are solutions to linear difference equations with coefficients in $\overline{\mathbb{Q}}[z]$ associated with the Mahler operator $z \mapsto z^k$, where $k \geq 2$ is a natural number. Precisely, a power series $f(z) \in \overline{\mathbb{Q}}[[z]]$ is a $k$-Mahler function, or for short is $k$-Mahler, if it satisfies an equation of the form
 
 ---
 
@@ -30,17 +30,17 @@ $$
 p_0(z)f(z) + \cdots + p_d(z)f(z^{k^d}) = 0 \tag{1.1}
 $$
 
-with \(p_0(z),\ldots,p_d(z) \in \overline{\mathbb{Q}}[z]\) and \(p_0(z)p_d(z) \ne 0\). A power series is an \(M\)-function if it is a \(k\)-Mahler function for some \(k\). The study of \(M\)-functions and their values was initiated at the end of the 1920s by Mahler [31–33], who developed a new direction in transcendental number theory, nowadays known as Mahler’s method. In fact, Mahler only considered order one equations, but possibly inhomogeneous and also non-linear ones. The interest for \(M\)-functions of arbitrary order really took on a new significance at the beginning of the 1980s after Mendès France popularized among number theorists a result of Cobham [22] stating that *automatic power series* are \(M\)-functions. After recent results [5,42], the transcendence theory of \(M\)-functions mirrors exactly the one of \(E\)-functions. Beyond Mahler’s method and automata theory, it is worth mentioning that \(M\)-functions naturally occur as generating functions in various other topics such as combinatorics of partitions, numeration, and analysis of algorithms. In particular, the *regular power series* introduced by Allouche and Shallit [9] form a distinguished class of \(M\)-functions. There is also a mysterious interplay between \(G\)-functions and \(M\)-functions that deserves more attention. Indeed, for some \(G\)-functions \(\sum_{n=0}^{\infty} a_n z^n \in \mathbb{Q}[[z]]\), the power series \(\sum_{n=0}^{\infty} v_p(a_n)z^n\), where \(v_p(a_n)\) is the \(p\)-adic valuation of \(a_n\), turns out to be \(p\)-Mahler. This is likely related to the fact that Picard–Fuchs differential equations have a strong Frobenius structure for almost all primes. In recent years, there is renewed interest in \(M\)-functions, as evidenced by the flourishing literature on this topic. The latter includes discussions on various perspectives such as transcendence and algebraic independence, combinatorics and theoretical computer science, the study of Mahler’s equations and associated Galois theories, and computational aspects. A number of references can be found in the survey [1]. See also [3,4,7,16] for more recent ones.
+with $p_0(z),\ldots,p_d(z) \in \overline{\mathbb{Q}}[z]$ and $p_0(z)p_d(z) \ne 0$. A power series is an $M$-function if it is a $k$-Mahler function for some $k$. The study of $M$-functions and their values was initiated at the end of the 1920s by Mahler [31–33], who developed a new direction in transcendental number theory, nowadays known as Mahler’s method. In fact, Mahler only considered order one equations, but possibly inhomogeneous and also non-linear ones. The interest for $M$-functions of arbitrary order really took on a new significance at the beginning of the 1980s after Mendès France popularized among number theorists a result of Cobham [22] stating that *automatic power series* are $M$-functions. After recent results [5,42], the transcendence theory of $M$-functions mirrors exactly the one of $E$-functions. Beyond Mahler’s method and automata theory, it is worth mentioning that $M$-functions naturally occur as generating functions in various other topics such as combinatorics of partitions, numeration, and analysis of algorithms. In particular, the *regular power series* introduced by Allouche and Shallit [9] form a distinguished class of $M$-functions. There is also a mysterious interplay between $G$-functions and $M$-functions that deserves more attention. Indeed, for some $G$-functions $\sum_{n=0}^{\infty} a_n z^n \in \mathbb{Q}[[z]]$, the power series $\sum_{n=0}^{\infty} v_p(a_n)z^n$, where $v_p(a_n)$ is the $p$-adic valuation of $a_n$, turns out to be $p$-Mahler. This is likely related to the fact that Picard–Fuchs differential equations have a strong Frobenius structure for almost all primes. In recent years, there is renewed interest in $M$-functions, as evidenced by the flourishing literature on this topic. The latter includes discussions on various perspectives such as transcendence and algebraic independence, combinatorics and theoretical computer science, the study of Mahler’s equations and associated Galois theories, and computational aspects. A number of references can be found in the survey [1]. See also [3,4,7,16] for more recent ones.
 
 ### 1.1. The Height Gap Theorem
 
-Let us first recall that the coefficients of a \(k\)-Mahler function \(\sum_{n=0}^{\infty} a_n z^n \in \overline{\mathbb{Q}}[[z]]\) satisfy some recurrence relation of the form
+Let us first recall that the coefficients of a $k$-Mahler function $\sum_{n=0}^{\infty} a_n z^n \in \overline{\mathbb{Q}}[[z]]$ satisfy some recurrence relation of the form
 
 $$
 a_n = \sum_{j=1}^{s} -\alpha_j a_{n-j} + \sum_{i=1}^{d} \sum_{j=0}^{s} \beta_{i,j} a_{\frac{n-j}{k^i}},
 $$
 
-where \(\alpha_j\) and \(\beta_{i,j}\) are algebraic numbers, and \(n\) is large enough (see (5.1) and Lemma 3.1). It follows that the field extension of \(\mathbb{Q}\) generated by all coefficients \(a_n\) is a number field. In what follows, we will measure the coefficients of an \(M\)-function by their logarithmic Weil height.
+where $\alpha_j$ and $\beta_{i,j}$ are algebraic numbers, and $n$ is large enough (see (5.1) and Lemma 3.1). It follows that the field extension of $\mathbb{Q}$ generated by all coefficients $a_n$ is a number field. In what follows, we will measure the coefficients of an $M$-function by their logarithmic Weil height.
 
 *1.1.1. The logarithmic Weil height.* For a number field, we normalize the non-trivial absolute values as in [20]. Thus, for $\mathbb{Q}$ and $p$ a prime we let $|p|_p = 1/p$; for the archimedean place of $\mathbb{Q}$ we use the usual absolute value. For $K$ a number field and a place $w$ of $K$ extending a place $v$ of $\mathbb{Q}$, let
 
@@ -1336,41 +1336,41 @@ $$
 
 The $(1,2)$ entry of $B^{-1}A^nB$ is $n\zeta^{n-1}$. Hence $h(e_1^TB^{-1}A^nBe_2)=h(n\zeta^{n-1})\geq\log n$.
 
-Using the minimality of the linear representation, we can write \(e_1^T B^{-1} = \sum_{i=1}^d \lambda_i u\mu(w_i)\) and \(B e_2 = \sum_{i=1}^d \tau_i\mu(w_i')v\) with suitable \(\lambda_i,\tau_i \in \mathbb{Q}\) and \(w_i,w_i' \in \Sigma_k^*\). It follows that
+Using the minimality of the linear representation, we can write $e_1^T B^{-1} = \sum_{i=1}^d \lambda_i u\mu(w_i)$ and $B e_2 = \sum_{i=1}^d \tau_i\mu(w_i')v$ with suitable $\lambda_i,\tau_i \in \mathbb{Q}$ and $w_i,w_i' \in \Sigma_k^*$. It follows that
 
 $$
 h\left(\sum_{i,j=1}^d \lambda_i\tau_j u\mu(w_iw^n w_j')v\right) \geq \log n.
 $$
 
-Hence there exist \(i,j \in \{1,\ldots,d\}\) and \(c \in \mathbb{R}_{>0}\) such that
+Hence there exist $i,j \in \{1,\ldots,d\}$ and $c \in \mathbb{R}_{>0}$ such that
 
 $$
 h(u\mu(w_iw^n w_j')v) > c\log n \quad \text{for infinitely many } n.
 $$
 
-This contradicts \(h(u\mu(w_iw^n w_j')v) \in o(\log n)\). ■
+This contradicts $h(u\mu(w_iw^n w_j')v) \in o(\log n)$. ■
 
-*Proof of Theorem 9.1.* Let \(f(z) = \sum_{n=0}^{\infty} a_n z^n \in \overline{\mathbb{Q}}[[z]]\) be a \(k\)-Mahler function.
+*Proof of Theorem 9.1.* Let $f(z) = \sum_{n=0}^{\infty} a_n z^n \in \overline{\mathbb{Q}}[[z]]$ be a $k$-Mahler function.
 
-\((a)\Rightarrow(b)\) Let \(h(a_n) \in o(\log\log n)\). Then \((a_n)_{n\geq 0}\) is \(k\)-regular by Theorem 7.1, with a minimal linear representation \((u,\mu,v)\). By Lemma 9.2 the semigroup \(\mu(\Sigma_k^*)\) is finite.
+$(a)\Rightarrow(b)$ Let $h(a_n) \in o(\log\log n)$. Then $(a_n)_{n\geq 0}$ is $k$-regular by Theorem 7.1, with a minimal linear representation $(u,\mu,v)$. By Lemma 9.2 the semigroup $\mu(\Sigma_k^*)$ is finite.
 
-\((b)\Rightarrow(c)\) Let \((u,\mu,v)\) be a minimal linear representation of the regular sequence \((a_n)_{n\geq 0}\). Suppose \(\mu(\Sigma_k^*)\) is finite. Then \((a_n)_{n\geq 0}\) takes only finitely many values, and \(k\)-regular sequences taking finitely many values are automatic ([8, Theorem 16.1.5] or [19, Proposition 5.3.3]).
+$(b)\Rightarrow(c)$ Let $(u,\mu,v)$ be a minimal linear representation of the regular sequence $(a_n)_{n\geq 0}$. Suppose $\mu(\Sigma_k^*)$ is finite. Then $(a_n)_{n\geq 0}$ takes only finitely many values, and $k$-regular sequences taking finitely many values are automatic ([8, Theorem 16.1.5] or [19, Proposition 5.3.3]).
 
-\((c)\Rightarrow(d)\) Let \((a_n)_{n\geq 0}\) be \(k\)-automatic. Then the sequence only takes finitely many values by definition.
+$(c)\Rightarrow(d)$ Let $(a_n)_{n\geq 0}$ be $k$-automatic. Then the sequence only takes finitely many values by definition.
 
-\((d)\Rightarrow(a)\) Clearly, if \(\{a_n:n\geq 0\}\) is finite, then \(h(a_n) \in o(\log\log n)\). ■
+$(d)\Rightarrow(a)$ Clearly, if $\{a_n:n\geq 0\}$ is finite, then $h(a_n) \in o(\log\log n)$. ■
 
 ## 10. Comments on Becker’s conjecture
 
-Every \(k\)-regular power series is \(k\)-Mahler, and as a partial converse Becker showed that a \(k\)-Becker power series is \(k\)-regular. He also conjectured a full description of \(k\)-regular power series in terms of \(k\)-Becker power series. This conjecture was recently proven by Bell, Chyzak, Coons, and Dumas [16]. The proof in [16] is stated for \(K = \mathbb{C}\), but the same arguments apply equally well to arbitrary fields of characteristic 0.
+Every $k$-regular power series is $k$-Mahler, and as a partial converse Becker showed that a $k$-Becker power series is $k$-regular. He also conjectured a full description of $k$-regular power series in terms of $k$-Becker power series. This conjecture was recently proven by Bell, Chyzak, Coons, and Dumas [16]. The proof in [16] is stated for $K = \mathbb{C}$, but the same arguments apply equally well to arbitrary fields of characteristic 0.
 
-**Theorem 10.1** ([16, Theorem 1]). *Let \(K\) be a field of characteristic 0. If \(f(z) \in K[[z]]\) is \(k\)-regular, then there exist \(q(z) \in K[z]\) with \(q(0) = 1\) such that \(1/q(z)\) is \(k\)-regular and a non-negative integer \(\gamma\) such \(f(z)/z^\gamma q(z)\) is a \(k\)-Becker Laurent series.*
+**Theorem 10.1** ([16, Theorem 1]). *Let $K$ be a field of characteristic 0. If $f(z) \in K[[z]]$ is $k$-regular, then there exist $q(z) \in K[z]$ with $q(0) = 1$ such that $1/q(z)$ is $k$-regular and a non-negative integer $\gamma$ such $f(z)/z^\gamma q(z)$ is a $k$-Becker Laurent series.*
 
-By a \(k\)-Becker Laurent series, we of course mean a Laurent series satisfying a functional equation as in Definition 3.6. We stress that it is not always possible to obtain a \(k\)-Becker power series of the form \(f(z)r(z)\) with \(r(z)\) a rational function [16, Theorem 14].
+By a $k$-Becker Laurent series, we of course mean a Laurent series satisfying a functional equation as in Definition 3.6. We stress that it is not always possible to obtain a $k$-Becker power series of the form $f(z)r(z)$ with $r(z)$ a rational function [16, Theorem 14].
 
 The proof of Bell, Chyzak, Coons, and Dumas breaks down into two steps:
 
-(I) First they show that a \(k\)-regular \(f(z) \in K[[z]]\) satisfies a \(k\)-Mahler equation
+(I) First they show that a $k$-regular $f(z) \in K[[z]]$ satisfies a $k$-Mahler equation
 
 $$
 p_0(z)f(z)+p_1(z)f(z^k)+\dots+p_d(z)f(z^{k^d})=0,
@@ -1546,29 +1546,29 @@ A $k$-Mahler function can be uniquely specified by the finite data consisting of
 
 **Theorem 12.1.** *Let $f(z)=\sum_{n=0}^{\infty}a_nz^n\in\overline{\mathbb{Q}}[[z]]$ be a $k$-Mahler function (specified by a $k$-Mahler equation and sufficiently many initial coefficients). Then it is decidable which of the five growth classes in Theorem 1.1 the function $f$ falls into.*
 
-Let \(f(z)=\sum_{n=0}^{\infty}a_nz^n\in\overline{\mathbb{Q}}[[z]]\) be \(k\)-Mahler. As Theorems 6.1 and 7.1 show, the minimal denominator \(\delta(z)\in\overline{\mathbb{Q}}[z]\) of \(f(z)\) plays a crucial role in determining the growth class that \(f(z)\) falls into: the growth depends on whether \(\delta(z)\) has roots outside \(\{0\}\cup\mathcal{U}\), respectively outside \(\{0\}\cup\mathcal{U}_k\). This raises the question whether there is an effective way of deciding which of the three cases occurs. Along similar lines, if \(f(z)\) is \(k\)-regular, the question arises whether it is decidable into which of the three cases (\(k\)-regular, \(\overline{\mathbb{Q}}\)-linear combination of word-convolution products of \(k\)-automatic sequences, and \(k\)-automatic) the coefficients of \(f(z)\) fall. In this section, we establish that all these properties are decidable.
+Let $f(z)=\sum_{n=0}^{\infty}a_nz^n\in\overline{\mathbb{Q}}[[z]]$ be $k$-Mahler. As Theorems 6.1 and 7.1 show, the minimal denominator $\delta(z)\in\overline{\mathbb{Q}}[z]$ of $f(z)$ plays a crucial role in determining the growth class that $f(z)$ falls into: the growth depends on whether $\delta(z)$ has roots outside $\{0\}\cup\mathcal{U}$, respectively outside $\{0\}\cup\mathcal{U}_k$. This raises the question whether there is an effective way of deciding which of the three cases occurs. Along similar lines, if $f(z)$ is $k$-regular, the question arises whether it is decidable into which of the three cases ($k$-regular, $\overline{\mathbb{Q}}$-linear combination of word-convolution products of $k$-automatic sequences, and $k$-automatic) the coefficients of $f(z)$ fall. In this section, we establish that all these properties are decidable.
 
-Suppose \(f(z)\) is specified by a \(k\)-Mahler equation and sufficiently many initial coefficients to determine the solution uniquely. Then we can compute any finite number of initial coefficients by recursion. By work of Adamczewski and Faverjon [6] it is possible to find a *minimal* (homogeneous) \(k\)-Mahler equation, that is, polynomials \(p_0(z),p_1(z),\ldots,p_d(z)\in K[z]\), where \(K\) is a number field,
+Suppose $f(z)$ is specified by a $k$-Mahler equation and sufficiently many initial coefficients to determine the solution uniquely. Then we can compute any finite number of initial coefficients by recursion. By work of Adamczewski and Faverjon [6] it is possible to find a *minimal* (homogeneous) $k$-Mahler equation, that is, polynomials $p_0(z),p_1(z),\ldots,p_d(z)\in K[z]$, where $K$ is a number field,
 
 $$
 p_0(z)f(z)+p_1(z)f(z^k)+\cdots+p_d(z)f(z^{k^d})=0, \tag{12.1}
 $$
 
-where \(d\) is minimal and \(p_0(z),\ldots,p_d(z)\) are coprime.
+where $d$ is minimal and $p_0(z),\ldots,p_d(z)$ are coprime.
 
-By definition \(\delta(z)\) divides \(p_0(z)\). It is tempting to hope that, to determine the types of roots of \(\delta(z)\), it suffices to consider those of \(p_0(z)\). Unfortunately, this hope is thwarted by Example 3.10. We can however still determine the types of roots of \(\delta(z)\).
+By definition $\delta(z)$ divides $p_0(z)$. It is tempting to hope that, to determine the types of roots of $\delta(z)$, it suffices to consider those of $p_0(z)$. Unfortunately, this hope is thwarted by Example 3.10. We can however still determine the types of roots of $\delta(z)$.
 
-**Proposition 12.2.** *There exists an algorithm to determine whether the \(k\)-Mahler denominator \(\delta(z)\) of a \(k\)-Mahler function \(f(z)\) has a root outside \(\{0\}\cup\mathcal{U}\).*
+**Proposition 12.2.** *There exists an algorithm to determine whether the $k$-Mahler denominator $\delta(z)$ of a $k$-Mahler function $f(z)$ has a root outside $\{0\}\cup\mathcal{U}$.*
 
-*Moreover, if all roots of \(\delta(z)\) are contained in \(\{0\}\cup\mathcal{U}\), then we can find an explicit \(k\)-Mahler equation*
+*Moreover, if all roots of $\delta(z)$ are contained in $\{0\}\cup\mathcal{U}$, then we can find an explicit $k$-Mahler equation*
 
 $$
 q_0(z)f(z)=q_1(z)f(z^{k^{n_0}})+\cdots+q_d(z)f(z^{k^{n_0+d-1}})
 $$
 
-*with \(n_0\geq 1\), with \(q_0(z),\ldots,q_d(z)\in\overline{\mathbb{Q}}[z]\) and all roots of \(q_0(z)\) contained in \(\{0\}\cup\mathcal{U}\).*
+*with $n_0\geq 1$, with $q_0(z),\ldots,q_d(z)\in\overline{\mathbb{Q}}[z]$ and all roots of $q_0(z)$ contained in $\{0\}\cup\mathcal{U}$.*
 
-*Proof.* Let us consider the minimal equation (12.1). By [6], this equation can be explicitly determined (this is a variation of [6, Algorithme 1.3]). We may assume that the number field \(K\) contains all coefficients and roots of \(p_0(z),\ldots,p_d(z)\). Set
+*Proof.* Let us consider the minimal equation (12.1). By [6], this equation can be explicitly determined (this is a variation of [6, Algorithme 1.3]). We may assume that the number field $K$ contains all coefficients and roots of $p_0(z),\ldots,p_d(z)$. Set
 
 $$
 \mathcal{S}:=\{\lambda:p_0(\lambda)p_d(\lambda)=0\}
@@ -1580,19 +1580,19 @@ $$
 \rho=\min_{v\in\mathcal{M}_K}\{\min\{|\lambda|_v:p_0(\lambda)p_d(\lambda)=0\}\}.
 $$
 
-Now, let \(n_0\) be the minimal positive integer such that \(|\lambda^{k^{n_0}}|_v<\rho\) for all \(\lambda\) in \(\mathcal{S}\) and all places \(v\) such that \(|\lambda|_v<1\) (there are only a finite number of such places). The integer \(n_0\) can be explicitly determined. By repeated substitution, we can explicitly determine an equation
+Now, let $n_0$ be the minimal positive integer such that $|\lambda^{k^{n_0}}|_v<\rho$ for all $\lambda$ in $\mathcal{S}$ and all places $v$ such that $|\lambda|_v<1$ (there are only a finite number of such places). The integer $n_0$ can be explicitly determined. By repeated substitution, we can explicitly determine an equation
 
 $$
 q_0(z)f(z)=q_1(z)f(z^{k^{n_0}})+\cdots+q_d(z)f(z^{k^{n_0+d-1}}) \tag{12.2}
 $$
 
-for \(f(z)\). Suppose first that \(q_0(z)\) does *not* have a non-zero root \(\lambda\) that is not a root of unity. Then neither does \(\mathfrak{d}(z)\), because \(\mathfrak{d}(z)\) divides \(q_0(z)\).
+for $f(z)$. Suppose first that $q_0(z)$ does *not* have a non-zero root $\lambda$ that is not a root of unity. Then neither does $\mathfrak{d}(z)$, because $\mathfrak{d}(z)$ divides $q_0(z)$.
 
-Suppose now \(q_0(z)\) has a non-zero root \(\lambda\) that is not a root of unity. By Kronecker's theorem, there exists a place \(v\) such that \(0 < |\lambda|_v < 1\). Arguing exactly as in the proof of Proposition 6.4, we see that \(\lambda\) is a pole of \(f(z)\). Thus \(f(z)\) has a radius of convergence strictly less than 1 with respect to \(|\cdot|_v\). By Theorem 6.1 also \(\mathfrak{d}(z)\) must have a non-zero root that is not a root of unity. \(\blacksquare\)
+Suppose now $q_0(z)$ has a non-zero root $\lambda$ that is not a root of unity. By Kronecker's theorem, there exists a place $v$ such that $0 < |\lambda|_v < 1$. Arguing exactly as in the proof of Proposition 6.4, we see that $\lambda$ is a pole of $f(z)$. Thus $f(z)$ has a radius of convergence strictly less than 1 with respect to $|\cdot|_v$. By Theorem 6.1 also $\mathfrak{d}(z)$ must have a non-zero root that is not a root of unity. $\blacksquare$
 
-Assuming \(\mathfrak{d}(z)\) does not have a root outside of \(\{0\} \cup \mathcal{U}\), we now want to determine if it has a root in \(\mathcal{U} \setminus \mathcal{U}_k\).
+Assuming $\mathfrak{d}(z)$ does not have a root outside of $\{0\} \cup \mathcal{U}$, we now want to determine if it has a root in $\mathcal{U} \setminus \mathcal{U}_k$.
 
-**Lemma 12.3.** *Let \(d \in \mathbb{Z}_{>0}\), let \(\zeta \in \mathbb{C} \setminus \{0\}\) be such that \(\zeta^k = \zeta\), and let \(A(z) \in \overline{\mathbb{Q}}(z)^{d \times d}\). Assume that \(w(z) \in \mathbb{C}[[z]]^d\) satisfies the equation*
+**Lemma 12.3.** *Let $d \in \mathbb{Z}_{>0}$, let $\zeta \in \mathbb{C} \setminus \{0\}$ be such that $\zeta^k = \zeta$, and let $A(z) \in \overline{\mathbb{Q}}(z)^{d \times d}$. Assume that $w(z) \in \mathbb{C}[[z]]^d$ satisfies the equation*
 
 $$
 w(z) = A(z)w(z^k).
@@ -1600,19 +1600,19 @@ $$
 
 *Assume also that the following properties hold.*
 
-(i) *The coordinates of \(A(z)\) have no poles at \(\zeta\) and no poles in \(B(0,1)\).*
+(i) *The coordinates of $A(z)$ have no poles at $\zeta$ and no poles in $B(0,1)$.*
 
-(ii) *The coordinates of \(w(z)\) are continuous in \(B(0,1)\).*
+(ii) *The coordinates of $w(z)$ are continuous in $B(0,1)$.*
 
-*Then there exists \(c \in \mathbb{R}_{>0}\) such that*
+*Then there exists $c \in \mathbb{R}_{>0}$ such that*
 
 $$
 \|w(t\zeta)\| < |1-t|^{-c} \quad \text{for all } t \in (0,1).
 $$
 
-*Proof.* Since the map \([0,1] \longrightarrow \mathbb{C}^{d \times d}\), \(t \mapsto A(t\zeta)\), is continuous, there exists \(c_0 \geq 1\) such that \(\|A(t\zeta)\| \leq c_0\) for all \(t \in [0,1]\). Let \(\varepsilon \in (0,1)\) and \(c_1 = \max\{\|w(t\zeta)\| : t \in [0,\varepsilon]\}\).
+*Proof.* Since the map $[0,1] \longrightarrow \mathbb{C}^{d \times d}$, $t \mapsto A(t\zeta)$, is continuous, there exists $c_0 \geq 1$ such that $\|A(t\zeta)\| \leq c_0$ for all $t \in [0,1]$. Let $\varepsilon \in (0,1)$ and $c_1 = \max\{\|w(t\zeta)\| : t \in [0,\varepsilon]\}$.
 
-Let \(t \in [0,1)\), and let \(n \in \mathbb{Z}_{\geq 0}\) be minimal such that \(t^{k^n} \leq \varepsilon\). We can obtain an upper bound on \(n\) as follows. The inequality \(t^{k^n} \leq \varepsilon\) is equivalent to \(k^n \log t \leq \log \varepsilon\), which is equivalent to \(k^n(-\log t) \geq -\log \varepsilon\). In turn, this is equivalent to \(n + \log_k(-\log t) \geq \log_k(-\log \varepsilon)\). So
+Let $t \in [0,1)$, and let $n \in \mathbb{Z}_{\geq 0}$ be minimal such that $t^{k^n} \leq \varepsilon$. We can obtain an upper bound on $n$ as follows. The inequality $t^{k^n} \leq \varepsilon$ is equivalent to $k^n \log t \leq \log \varepsilon$, which is equivalent to $k^n(-\log t) \geq -\log \varepsilon$. In turn, this is equivalent to $n + \log_k(-\log t) \geq \log_k(-\log \varepsilon)$. So
 
 $$
 n = \lceil \log_k(-\log \varepsilon) - \log_k(-\log t) \rceil.
@@ -1630,19 +1630,19 @@ $$
 k^n \leq k^{c_2} k^{-\log_k(-\log t)} \leq k^{c_2} \frac{1}{-\log t} \leq k^{c_2} \frac{1}{1-t},
 $$
 
-where we use \(\log t \leq t - 1\) for the last inequality. We have
+where we use $\log t \leq t - 1$ for the last inequality. We have
 
 $$
 w(t\zeta) = A(t\zeta)A(t^k\zeta) \cdots A(t^{k^{n-1}}\zeta)w(t^{k^n}\zeta),
 $$
 
-and thus \(\|w(t\zeta)\| \leq c_0^n c_1\). Now
+and thus $\|w(t\zeta)\| \leq c_0^n c_1$. Now
 
 $$
 c_0^n c_1 = c_1 k^{n\log_k c_0} \leq c_1 k^{c_2 \log_k c_0}(1-t)^{-\log_k c_0}.
 $$
 
-The constant may be absorbed by replacing the exponent by a bigger one. \(\blacksquare\)
+The constant may be absorbed by replacing the exponent by a bigger one. $\blacksquare$
 
 **Proposition 12.4.** Let $f(z) \in \overline{\mathbb{Q}}[[z]]$ be $k$-Mahler with $k$-Mahler denominator $\mathfrak{d}(z)$. Suppose all roots of $\mathfrak{d}(z)$ are contained in $\{0\} \cup \mathcal{U}$. There exists an algorithm to decide whether $\mathfrak{d}(z)$ has a root in $\mathcal{U} \setminus \mathcal{U}_k$.
 

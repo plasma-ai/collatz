@@ -5048,7 +5048,7 @@ $$
 $$
 
 Now the first assertion follows from the arithmetic Hilbert–Samuel formula (7.3.4).  
-The second assertion follows from the first one by (7.2.4)). \(\square\)
+The second assertion follows from the first one by (7.2.4)). $\square$
 
 **Remark 8.2.7.** A proof of this calculation is also a consequence of the general arithmetic Hilbert–Samuel formula in Krull dimension $d+1$. In [Zha95, Theorem 1.4], the Hilbert–Samuel formula is proven for an arithmetic variety of any dimension and an ample Hermitian line bundle with smooth metric of pointwise non-negative Chern form. Using the idea in [Bos99, §5] and [BC22, §§3–4], the same formula continues to hold for an ample line bundle with a $\mathcal{C}^{\mathrm{b}\Delta}$ Hermitian metric of pointwise non-negative Chern form over an arithmetic variety of any dimension. Thus we may also deduce Lemma 8.2.5 directly from the arithmetic Hilbert–Samuel formula for $(\mathcal{X},\overline{\mathcal{L}})$:
 
@@ -5062,7 +5062,7 @@ $$
 \overline{\mathcal{L}}^{d+1}=d\binom{d+1}{2}(d-1)!\left(\overline{\mathcal{O}(1)}\cdot\overline{\mathcal{O}(1)}\right),
 $$
 
-and we recover Lemma 8.2.5 by this perspective also. \(\triangle\)
+and we recover Lemma 8.2.5 by this perspective also. $\triangle$
 
 8.2.8. *Evaluation filtration.* Writing $X := \mathcal{X}_{\mathbf{Q}}$, we can identify $\operatorname{Spf}\,\mathbf{Q}\llbracket\mathbf{x}\rrbracket=\widehat{X}_{\mathbf{0}}$, giving in particular elements
 

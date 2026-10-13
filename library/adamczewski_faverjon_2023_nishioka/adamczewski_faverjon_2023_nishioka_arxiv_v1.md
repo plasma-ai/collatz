@@ -162,7 +162,7 @@ $$
 \dim\mathcal{I}^{\perp}(\delta_1,\delta_2)\sim c(\delta_1)\delta_2,\quad\text{as }\delta_2\text{ tends to infinity},
 $$
 
-as wanted. A more detailed argument is provided in Section A.1. \(\square\)
+as wanted. A more detailed argument is provided in Section A.1. $\square$
 
 **Lemma 2.3.** *For every pair of non-negative integers $(\delta_1,\delta_2)$, one has*
 
@@ -183,7 +183,7 @@ $$
 \left(\overline{\mathbb{Q}}[\boldsymbol{Y},z]_{\delta_1,\delta_2}/\mathcal{I}(\delta_1,\delta_2)\right)^{2^{m^2}}\mapsto\overline{\mathbb{Q}}[\boldsymbol{Y},z]_{2\delta_1,\delta_2}/\mathcal{I}(2\delta_1,\delta_2)
 $$
 
-that is surjective. The result follows. \(\square\)
+that is surjective. The result follows. $\square$
 
 #### 2.2.2. Nullstellensatz and relation matrices.
 
@@ -1176,7 +1176,7 @@ $$
 h(a_{i,j}^{(k)}(\alpha))\leq(\gamma_4+\gamma_5)q^k
 $$
 
-and the lemma holds with $\gamma:=\gamma_4+\gamma_5$. \(\square\)
+and the lemma holds with $\gamma:=\gamma_4+\gamma_5$. $\square$
 
 **A.3. Kronecker product.** For the sake of completeness, we provide a proof of the basic properties that we used about Kronecker product in Section 3.
 

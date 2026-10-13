@@ -2485,7 +2485,7 @@ $$
 \end{aligned}
 $$
 
-Proof of (3.26). By (3.38), (0.2) and \(c_2\geq 8/3\) (see (3.5)), \(q\geq3\) (see (0.1)), we have
+Proof of (3.26). By (3.38), (0.2) and $c_2\geq 8/3$ (see (3.5)), $q\geq3$ (see (0.1)), we have
 
 $$
 \frac{L_j}{T}\leq\frac{1}{c_2n(n-1)q}\leq\frac{1}{8n(n-1)}
@@ -2500,7 +2500,7 @@ $$
 
 This proves (3.26).
 
-Proof of (3.27). By (3.13) and the facts that \(\theta\leq1\) (see (1.7)), \(c_3\geq2^5\), \(h_1>2\) (see (3.4), (3.5)), we have
+Proof of (3.27). By (3.13) and the facts that $\theta\leq1$ (see (1.7)), $c_3\geq2^5$, $h_1>2$ (see (3.4), (3.5)), we have
 
 $$
 \frac{1}{4}ST>\frac{1}{q^{n-1}\theta}\cdot\frac{1}{4}\cdot\left(n-\frac{1}{c_3}\right)\left(1-\frac{1}{h_1}\right)\frac{1}{c_1}U
@@ -2511,7 +2511,7 @@ $$
 =\frac{U}{8q^{n-1}c_1}.
 $$
 
-On the other hand, by (3.39), (3.28) and the facts that \(h_4\geq1\) (see (3.46)), \(c_4\geq2^5\) (see (3.5)), \(q\geq3\) (see (0.1)), we obtain
+On the other hand, by (3.39), (3.28) and the facts that $h_4\geq1$ (see (3.46)), $c_4\geq2^5$ (see (3.5)), $q\geq3$ (see (0.1)), we obtain
 
 $$
 (L_{-1}+1)(L_0+1)\leq\frac{2}{c_1c_4}\cdot\frac{1}{\log V_{n-1}^*}\cdot\frac{Ue_pf_p\log p}{q^nD}
@@ -2523,14 +2523,14 @@ $$
 
 Now (3.27) follows from the above two inequalities.
 
-So far we have established the inequalities (3.12)–(3.27). Now we introduce more notation. For \((J,\lambda_{-1},\ldots,\lambda_n,\tau_0,\ldots,\tau_{n-1})\in N^{2n+3}\) set
+So far we have established the inequalities (3.12)–(3.27). Now we introduce more notation. For $(J,\lambda_{-1},\ldots,\lambda_n,\tau_0,\ldots,\tau_{n-1})\in N^{2n+3}$ set
 
 $$
 \tag{3.54}
 A_J(z,\tau)=\Delta(q^{-J}z+\lambda_{-1};L_{-1}+1,\lambda_0+1,\tau_0)\prod_{j=1}^{n-1}\Delta(b_n\lambda_j-b_j\lambda_n;\tau_j),
 $$
 
-where \(\Delta(z;k)\) and \(\Delta(z;k,l,m)\) are defined by (2.11) and (2.12). In the sequel of this chapter, we abbreviate \((\lambda_{-1},\ldots,\lambda_n)\) as \(\lambda\), \((\tau_0,\ldots,\tau_{n-1})\) as \(\tau\) and write \(|\tau|=\tau_0+\cdots+\tau_{n-1}\). Using a remark from Mignotte and Waldschmidt [24], § 4.2, we can fix a basis \(\xi_1,\ldots,\xi_D\) of \(K=Q(\alpha_1,\ldots,\alpha_n)\) over \(Q\) of the shape
+where $\Delta(z;k)$ and $\Delta(z;k,l,m)$ are defined by (2.11) and (2.12). In the sequel of this chapter, we abbreviate $(\lambda_{-1},\ldots,\lambda_n)$ as $\lambda$, $(\tau_0,\ldots,\tau_{n-1})$ as $\tau$ and write $|\tau|=\tau_0+\cdots+\tau_{n-1}$. Using a remark from Mignotte and Waldschmidt [24], § 4.2, we can fix a basis $\xi_1,\ldots,\xi_D$ of $K=Q(\alpha_1,\ldots,\alpha_n)$ over $Q$ of the shape
 
 $$
 \tag{3.55}
@@ -2546,9 +2546,9 @@ $$
 \qquad(1\leq d\leq D).
 $$
 
-**3.3. Construction of the rational integers \(p_d(\lambda)\).** We recall that \(r_1,\ldots,r_n\) are the rational integers introduced in the beginning of this chapter, \(G=p^{f_p}-1\), \(X_0\) is defined in (3.11).
+**3.3. Construction of the rational integers $p_d(\lambda)$.** We recall that $r_1,\ldots,r_n$ are the rational integers introduced in the beginning of this chapter, $G=p^{f_p}-1$, $X_0$ is defined in (3.11).
 
-**LEMMA 3.1.** For \(d=1,\ldots,D\) and \(\lambda=(\lambda_{-1},\ldots,\lambda_n)\) in the range
+**LEMMA 3.1.** For $d=1,\ldots,D$ and $\lambda=(\lambda_{-1},\ldots,\lambda_n)$ in the range
 
 $$
 \tag{3.56}
@@ -2556,7 +2556,7 @@ $$
 r_1\lambda_1+\cdots+r_n\lambda_n\equiv0\pmod G
 $$
 
-there exist rational integers \(p_d(\lambda)\) with
+there exist rational integers $p_d(\lambda)$ with
 
 $$
 0<\max_{d,\lambda}|p_d(\lambda)|\leq X_0^{1/(c_0-1)}
@@ -2570,15 +2570,15 @@ $$
 \prod_{j=1}^{n}(\alpha_j^{p^*}\zeta^{r_j})^{\lambda_js}=0
 $$
 
-for all \((s,\tau_0,\ldots,\tau_{n-1})\in N^{n+1}\) satisfying
+for all $(s,\tau_0,\ldots,\tau_{n-1})\in N^{n+1}$ satisfying
 
 $$
 1\leq s\leq S,\qquad(s,q)=1,\qquad|\tau|\leq T,
 $$
 
-where \(\sum_\lambda\) ranges over (3.56).
+where $\sum_\lambda$ ranges over (3.56).
 
-*Remark.* In the rest of this chapter \(s\) always denotes a rational integer and \(\tau\) a point \((\tau_0,\ldots,\tau_{n-1})\in N^n\). The expression “for \((s,\tau_0,\ldots,\tau_{n-1})\in N^{n+1}\)” will be omitted.
+*Remark.* In the rest of this chapter $s$ always denotes a rational integer and $\tau$ a point $(\tau_0,\ldots,\tau_{n-1})\in N^n$. The expression “for $(s,\tau_0,\ldots,\tau_{n-1})\in N^{n+1}$” will be omitted.
 
 *Proof.* Write
 
@@ -2592,7 +2592,7 @@ P_{d,\lambda;s,\tau}(x_1,\ldots,x_n)
 \end{aligned}
 $$
 
-for \(d,\lambda,s,\tau\) with \(1\leq d\leq D\), \(\lambda\) in the range (3.56), \(1\leq s\leq S\), \((s,q)=1\) and \(|\tau|\leq T\). By Lemmas 2.3 and 2.4 we see that each \(P_{d,\lambda;s,\tau}\) is a monomial in \(x_1,\ldots,x_n\) with rational integer coefficient, whose absolute value is at most
+for $d,\lambda,s,\tau$ with $1\leq d\leq D$, $\lambda$ in the range (3.56), $1\leq s\leq S$, $(s,q)=1$ and $|\tau|\leq T$. By Lemmas 2.3 and 2.4 we see that each $P_{d,\lambda;s,\tau}$ is a monomial in $x_1,\ldots,x_n$ with rational integer coefficient, whose absolute value is at most
 
 $$
 \begin{aligned}

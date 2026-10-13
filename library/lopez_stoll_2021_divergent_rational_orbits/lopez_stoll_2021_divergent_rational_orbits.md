@@ -920,7 +920,7 @@ Figure 14: Proof of Lemma 22
 
 By joining the points of $G(v)$ by a polygonal line $L_v$ and those of $G(1c_{\alpha})$ by $L_{1c_{\alpha}}$, the area between $L_v$ and $L_{1c_{\alpha}}$ can be subdivided into small rhomboids, each of them with two horizontal sides representing $0$’s, and the other two sides representing $1$’s in a 45 degree angle with the axis $\ell$. Each rhomboid represents a replacement $01\to 10$. If there are 2 or more rhomboids at the same level, the replacements are done from right to left. For instance, $0001\to 0010\to 0100\to 1000$.
 
-The number of rhomboids from one level to the next one increases or decreases at most 1. The first replacement $01\to 10$ corresponds to the rightmost rhomboid at the bottom. \(\Box\)
+The number of rhomboids from one level to the next one increases or decreases at most 1. The first replacement $01\to 10$ corresponds to the rightmost rhomboid at the bottom. $\Box$
 
 **Lemma 23** *Let $v$ be an aperiodic word.*
 
