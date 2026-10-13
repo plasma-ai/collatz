@@ -224,7 +224,7 @@ The shelf folder is
   `O(log p)` crossings on every computed prime (`10^2` to `10^6`), and the
   uniform-spectral-gap question is open.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/_index|tail_cap_discrepancy_reduction]]:
-  The moving-tail cap bridge (TC) — the localization the tier-1 universal-prefix
+  The moving-tail cap bridge (TC) — the localization the reviewed universal-prefix
   lemma needs on an MCLD residual cell — reduces via the exact split identity to
   a one-sided discrepancy bound inside the band-forced strip.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/three_gap_rotation_port/_index|three_gap_rotation_port]]:
@@ -1428,8 +1428,8 @@ its shelf folder is
 
 - [[research/g1_tower/rhin87_effective_measure_l328/leads/holonomy_icm_installment/_index|holonomy_icm_installment]]:
   Open lead: the Calegari-Dimitrov-Tang ICM proceedings installment (doi
-  10.1137/25M1806776), the published form of the held survey, shows
-  polynomial-shape effectivity with printed exponents ...
+  10.1137/25M1806776, unchecked here), the published form of the held survey,
+  shows polynomial-shape effectivity with printed exponents ...
 
 ### shared_break_ledger_l428
 
@@ -2571,9 +2571,9 @@ its shelf folder is
 
 - [[research/wall/wallb/d2_d3/four_family_farkas_l196/leads/one_pass_estate_discharge/_index|one_pass_estate_discharge]]:
   Four obligations across the d2_d3 schedule-kill claims share one hinge — the
-  unproved re-basing lemma plus L199's tier-1 window bijection — above the
-  author-recorded root pair L196 and L200 that every schedule-kill lift past
-  L559 consumes.
+  unproved re-basing lemma plus L199's tier-0 window bijection — above the
+  author-recorded root pair L196 and L200 that L198, L247 and L248 declare and
+  L558 reaches through L198.
 - [[research/wall/wallb/d2_d3/four_family_farkas_l196/leads/rebasing_proviso_bridge/_index|rebasing_proviso_bridge]]:
   Lead: one unproved lemma is the same missing object on three cards.
 

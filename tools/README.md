@@ -154,12 +154,14 @@ finding with `--settled`), the evidence order, the shape of `links`, the
 **Covers.** and **Depends on.** paragraphs, the dependency rule, the `parts` and
 `settles` labels of a multi-part problem and the derivation of each problem's
 `status` and `claim`, and prints one note per dependence on a library result
-page with the page's read status. A problem without a claim page keeps its
-provisional standing and is counted in the leg's detail; `--settled` makes each
-such problem a finding. `collatz problem-claims` runs the check standalone,
-`--write` sets the derived values first, and repeatable `--problem <slug>`
-options scope both to the named folders. Exit 0 means no findings, 1 findings, 2
-a command or usage error.
+page with the page's read status. A problem without a claim page that stands
+`open` with claim `none` has the standing zero claims derive and is neither
+counted nor a finding. Any other standing without a claim page is provisional
+and is counted in the leg's detail; `--settled` makes each such problem a
+finding. `collatz problem-claims` runs the check standalone, `--write` sets the
+derived values first, and repeatable `--problem <slug>` options scope both to
+the named folders. Exit 0 means no findings, 1 findings, 2 a command or usage
+error.
 
 Lean's build, universal audit, and self-test stamp validation are visibly
 skipped by default. `--lean` runs `lean/scripts/gate.sh` and, when it passes,

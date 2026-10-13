@@ -38,7 +38,7 @@ exclusion ladder by the number m of local minima, the descent blocks of a
 cycle: [[problems/collatz/no_nontrivial_cycles/claims/2005_07_01_simons|Simons
 2005 excludes every nontrivial 2-cycle]],
 [[problems/collatz/no_nontrivial_cycles/claims/2005_01_01_simons_de_weger|no
-nontrivial m-cycle with m ≤ 67 exists by Simons and de Weger 2005 as the
+nontrivial m-cycle with m ≤ 68 exists by Simons and de Weger 2005 as the
 refereed edition is reported, m ≤ 75 in the 2010 revision read, which also
 bounds K, L and the least element beyond]] and
 [[problems/collatz/no_nontrivial_cycles/claims/2022_01_02_hercher|Hercher

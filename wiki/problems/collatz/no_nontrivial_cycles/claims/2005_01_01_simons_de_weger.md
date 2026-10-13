@@ -3,7 +3,7 @@ name: problems/collatz/no_nontrivial_cycles/claims/2005_01_01_simons_de_weger
 title: Simons and de Weger, no nontrivial m-cycle with few local minima
 desc: |
   Simons and de Weger's Theorem 3: no nontrivial m-cycle of the shortcut map
-  for m ≤ 67 in the refereed edition (Acta Arith. 2005) as reported, m ≤ 75 in
+  for m ≤ 68 in the refereed edition (Acta Arith. 2005) as reported, m ≤ 75 in
   the 2010 revision read, with bounds on K, L and the least element beyond.
 authors:
 - John Simons
@@ -30,9 +30,9 @@ count the odd and even members, x_min is the least member,
 δ = log 3 / log 2, and the m-fold repetition of {1, 2} is the trivial
 m-cycle; an m-cycle containing a number greater than 2 is nontrivial.
 The refereed evidence this page lists covers the published edition, which
-Hercher's introduction reports as excluding every nontrivial m-cycle with
-m ≤ 67 (Covers below); the wider range the revision prints rests on the
-authors' later unrefereed update.
+Lagarias's annotated bibliography reports as excluding every nontrivial
+m-cycle with m ≤ 68 (Covers below); the wider range the revision prints rests
+on the authors' later unrefereed update.
 Theorem 3 (Main Theorem, page 5 of version 1.44) states: (a) for
 every m there are only finitely many m-cycles, which the paper credits to
 Brox; (b) for 1 ≤ m ≤ 75 there is no nontrivial m-cycle; (c) for m = 76
@@ -60,14 +60,21 @@ reproved here from m = 2 on (Lemmas 15, 17 and 18(a) cover 2 ≤ m ≤ 63,
 2 ≤ m ≤ 68 and 69 ≤ m ≤ 75). The refereed range is narrower than the
 statement read: the file is the authors' version 1.44 of August 2010,
 whose footnote says that version 1.3 is the one published in Acta
-Arithmetica, and Hercher's introduction (held arXiv v3, pages 2–3) reports
-the published edition as proving m ≥ 68 and the 2010 update as proving
-m ≥ 76 with the larger X_0 then known; the paper's own Section 8 says the border
-75/76 is set directly by X_0. The journal edition is not held, so the range
-its Theorem 3(b) prints was not read here, and the rungs of version 1.44
-above the published range, through m = 75, rest on the authors' unrefereed
-update and on the 2010 verified range. Parts (c) and (d) bound but do not
-exclude m ≥ 76. Nothing on divergent trajectories or on negative integers.
+Arithmetica.
+[[../library/lagarias_2006_annotated_bibliography_2/_index|Lagarias's
+annotated bibliography]] (arXiv:math/0608208v6, entry 101) summarises the
+published paper as excluding nontrivial m-cycles for 1 ≤ m ≤ 68, matching
+version 1.44's Lemma 17 (2 ≤ m ≤ 68). Hercher's
+introduction (held arXiv v3, pages 2–3) reports the published edition as
+proving m ≥ 68 and the 2010 update as proving m ≥ 76 with the larger X_0
+then known; under his own convention for the update, where m ≥ 76 means
+that m ≤ 75 is excluded, his m ≥ 68 is off by one. The paper's own
+Section 8 says the border 75/76 is set directly by X_0. The journal edition
+is not held, so the range its Theorem 3(b) prints was not read here, and
+the rungs of version 1.44 above the published range, m = 69 through 75,
+rest on the authors' unrefereed update and on the 2010 verified range.
+Parts (c) and (d) bound but do not exclude m ≥ 76. Nothing on divergent
+trajectories or on negative integers.
 
 **Depends on.** Nothing in this wiki; the result is the paper's own
 theorem for 2 ≤ m ≤ 75, with Steiner's 1977 theorem (not held) cited for

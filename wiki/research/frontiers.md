@@ -370,10 +370,10 @@ The DIV face is closed by the recorded
 L683 (tier 0) with L325(e) (tier 1) gives that every divergent orbit is
 never-cofinally-tame. This composition still lacks its own claim card. Its
 mathematics supersedes the KS-mass approach as a way to close that face while
-preserving the latter's results. L393(a)+(b) already carry a tier-1 fragment
-warrant, although the entire L393 row remains tier 0 because (c)+(d) have no
-independent verification. L683 with L393(a)'s factorization also yields
-`kill(FD)`: the divergent-reciprocal-sum cell is excluded. No whole-row tier
+preserving the latter's results. L393(a)+(b) survived two ungraded
+refutation-failed cycles and carry no tier; the whole L393 row is tier 0, and
+(c)+(d) have no independent verification. L683 with L393(a)'s factorization
+also yields `kill(FD)`: the divergent-reciprocal-sum cell is excluded. No tier
 is inferred from that fragment.
 
 The residual consists of never-cofinally-tame orbits with cofinal bounded-depth

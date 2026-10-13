@@ -56,5 +56,6 @@ Read status: unread — no theorem of this survey is consumed; the
 corpus consumes the paper only as a named candidate source on L328's
 holonomy row (arXiv id and genre), excluded for want of a named
 (mu, kappa, q0) in the (ln 2, ln 3) plane, and the holonomy ICM lead
-records that re-check as an open reading task against the held texts —
-an open prior-art debt named as such; proofs not verified.
+records that the re-check waits on the effective development this
+survey defers to future work — an open prior-art debt named as such;
+proofs not verified.

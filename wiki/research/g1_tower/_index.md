@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-13T12:47:47Z
 ---
 
 # research/g1_tower
@@ -89,10 +89,10 @@ the demand law's currency.
 |log2(3) - p/q| > 1/(360 q^14.3) that L328 derives from Rhin's 1987
 Proposition; a smaller exponent would lower the u = 1 kill threshold
 below 2^295. The one lead watches the Calegari-Dimitrov-Tang
-holonomy program: its published ICM installment gives
-polynomial-shape effective measures with printed exponents but no
-(mu, kappa, q0) for the (ln 2, ln 3) plane, so the re-check of the
-held full development for such a triple stays open.
+holonomy program: its ICM installment gives polynomial-shape
+effective measures but no (mu, kappa, q0) for the (ln 2, ln 3)
+plane, and its full effective development is deferred, so the
+re-check stays open.
 
 [[research/g1_tower/shared_break_ledger_l428/_index|shared_break_ledger_l428/]]: Approaches to L428's shared G0/G1 break ledger: on the tower horn H1
 a divergent orbit's anchor stream (m_k, d_k) self-tunes into deeper

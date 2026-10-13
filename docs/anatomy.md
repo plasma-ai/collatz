@@ -509,8 +509,9 @@ as `independent`, and with one of them pending it is `claimed`. `tags` lists the
 problem's tag strings exactly as its catalog states them; the
 repository-specific section names the catalog or the closed vocabulary. The
 problem page never carries a hand-set standing: a problem without a claim page
-keeps a provisional standing, which the schema check counts as transition debt
-and, in its settled mode, fails.
+stands `open` with claim `none`, the standing zero claims derive. Any other
+standing on a problem without a claim page is provisional; the schema check
+counts it as transition debt and, in its settled mode, fails it.
 
 A claim page carries `authors`, `status` (`claimed`, `accepted`, `rejected` or
 `withdrawn`), `claim` (the problem values without `none` and `contested`, plus

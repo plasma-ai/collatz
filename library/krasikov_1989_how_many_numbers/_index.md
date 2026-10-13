@@ -54,7 +54,16 @@ Internat. J. Math. Math. Sci. 12 (1989) 791-796
 printed pages 791–796 (file page = printed page − 790); page numbers below
 are printed ones. The text layer drops subscripts, superscripts and the
 relation signs, so every statement below was read from page images
-rendered from the held file.
+rendered from the held file. The transcription beside the PDF is the
+converter's canonical output, which the repository keeps byte-exact as the
+converter wrote it, and it renders every non-strict relation of the print
+as strict: it contains no ≤ or ≥. On page 792 alone it misreads nine: θ's
+definition (k > 0 and u < x for the print's k ≥ 0 and u ≤ x), the
+displayed bound (x > 1, n < vx, k > 1 and > c_0 x^{3/7} for x ≥ 1,
+n ≤ vx, k ≥ 1 and ≥ c_0 x^{3/7}) and the definition of G(v, x)
+(T^i(n) < x for 0 < i < k, where the print has T^i(n) ≤ x for
+0 ≤ i ≤ k). The PDF governs these readings, as it does the statements
+below.
 
 **What the paper proves.** The map is the shortcut map T of display (1.1)
 on page 791: T(a) = (3a + 1)/2 for odd a and a/2 for even a on the positive

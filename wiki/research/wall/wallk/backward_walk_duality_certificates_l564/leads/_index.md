@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T14:31:14Z
-updated: 2026-10-07T21:38:02Z
+updated: 2026-10-13T12:44:34Z
 ---
 
 # research/wall/wallk/backward_walk_duality_certificates_l564/leads
@@ -35,7 +35,7 @@ is letter-for-letter L557's kernel object, so clause (4) floors
 every defect word (all off-stem) and clauses (2)/(4)/(5)
 restate as the coset-segment-minimum floors L548 and L557 fence
 as absent; the pruned census re-aims at fixed conductor 3^{2k_1}
-over offset windows in k_2; re-basing L543 (d)/(e) on tier-1
+over offset windows in k_2; re-basing L543 (d)/(e) on tier-0
 L199 replaces a quoted, author-recorded realizer-supply link.
 
 [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_prior_art_docket/_index|walk_prior_art_docket/]]: Open lead: the prior-art record for the census clauses, read at
