@@ -29,11 +29,12 @@ consumed by a claim, and nothing moves standing.
 Map on Sturmian Words", version 2, Zenodo record
 [10.5281/zenodo.23241415](https://doi.org/10.5281/zenodo.23241415)
 (concept DOI 10.5281/zenodo.23210794), published 2026-10-08, CC BY
-4.0, 27 pages, read 2026-10-13. It is unrefereed. The note reports
-Theorem 1.3 and Corollary 1.4 machine-checked in Lean at the author's
-repository with one axiom, Ridout's theorem; that development was not
-built here. Its Appendix C calls version 1 the record at the concept
-DOI, but the concept lists only this version.
+4.0, 27 pages. It is unrefereed. Version 1 is Zenodo record
+10.5281/zenodo.23210795 of 2026-10-07, and the note's Appendix C says
+version 2 changes nothing mathematical. The note reports Theorem 1.3
+and Corollary 1.4 machine-checked in Lean at the author's repository
+with one axiom, Ridout's theorem; that development was not built
+here.
 
 **The claim.** Let Φ be the Bernstein–Lagarias conjugacy, which
 [[research/spine_potential/g1_tower_kill_l527/leads/phi_conjugacy_dictionary/_index|the
@@ -41,7 +42,7 @@ DOI, but the concept lists only this version.
 and c_γ the characteristic Sturmian word of irrational slope γ in
 (0, 1). Corollary 1.4 states that Φ(c_γ), Φ(1c_γ), Φ(0c_γ) and the
 values of every shift of these words are transcendental whenever
-γ < γ* = (3 + √5)/(4 log2 3), about 0.82590 (page 2). Theorem 1.3
+γ < γ* = (3 + √5)/(4 log2 3), about 0.82590 (page 3). Theorem 1.3
 gives the same conclusion for larger γ under the hypothesis
 ice(c_γ) > 2A(γ), where ice is the initial critical exponent and
 A(γ) = max(1, γ log2 3). The note disclaims (§1.4) any statement on
@@ -57,20 +58,21 @@ word into 2-adic approximation depth. (3) Repetition: the prefix of
 c_γ of convergent length q_k agrees with its periodic extension for
 q_(k+1) + q_k − 2 letters (Berthé–Holton–Zamboni, the agreement length
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
-proves as its Lemma P at the canonical slope), and
+proves as its Lemma P at the canonical slope's supercritical rungs), and
 ice(c_γ) ≥ 1 + φ for every irrational γ, which follows from what the
 corpus's
 [[../library/berthe_holton_zamboni_2006_initial_powers/theorem_1_2|Berthé–Holton–Zamboni
 page]] records: ice is at most 3 only when it equals 1 + φ. (4) Height
 control, below. (5) Ridout's p-adic Roth
 theorem at the place 2: rational approximations with exponent above 2
-in the height force transcendence. The approximation exponent along
-the convergents tends to ice(c_γ)/A(γ), so ice(c_γ) > 2A(γ) suffices,
+in the height force transcendence. Along the convergents the
+approximation exponent has limsup at least ice(c_γ)/A(γ), so
+ice(c_γ) > 2A(γ) suffices,
 and the floor 1 + φ gives it whenever 2A(γ) < 1 + φ, that is,
 γ < γ*.
 
-**The height control, checked.** A read of the note on 2026-10-13
-re-derived the bound from balance alone. For a prefix W of c_γ of
+**The height control, checked.** The bound re-derives from balance
+alone. For a prefix W of c_γ of
 length ℓ with k ones, the count of ones satisfies
 |k_(i+1) − (i+1)k/ℓ| < 1, so k − k_(i+1) < k(ℓ − 1 − i)/ℓ + 1. Each
 term 3^(k − k_(i+1)) 2^i of the numerator is then at most three times a
@@ -104,8 +106,17 @@ the Periodicity Conjecture beyond density floors and cycle exclusions,
 and the
 [[research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/_index|eventually-periodic
 record]] leaves that half, rational seed to eventually periodic word,
-open. On the Sturmian words this note covers, an unrefereed result
-settles it, since a transcendental seed is not rational. The
+open. On the Sturmian family, Monks–Yazinski's density floor already
+excludes a rational seed at every slope below log3 2, though not at the
+canonical slope itself. The genre's first entries on the whole family
+are three unrefereed 2026 notes, unread here, that claim irrationality
+of Φ at every slope and intercept: Pham's of 22 July, Cassidy's of
+September, posted first, and the same author's earlier note
+(10.5281/zenodo.23108370); if they hold, they settle the open half on
+the Sturmian family. This note credits Cassidy with first proposing
+transcendence, and its new content is transcendence on the shift
+orbits of c_γ, 0c_γ and 1c_γ for γ < γ*, a stronger conclusion on that
+sub-family. The
 dictionary's first nearest-miss item, a statement reading the binary
 digits of Φ against word structure, stays empty, as does the same
 entry among the
@@ -114,14 +125,14 @@ census's]] standing empties: the note's digit-complexity table for
 Φ(c_(log3 2)) (§1.6) is a computation, not a theorem. The note bears
 nothing on the kill target: Sturmian words have bounded runs, so none
 satisfies H1, and the method does not transfer as it stands to
-growing-run words, whose height exponents are larger while their
-prefix powers stay near 2.
+growing-run words, whose height exponents are larger.
 
 **What would upgrade it.** Card the note, whose license is open, with
 its transcription; read Ridout's theorem in the form the note quotes
 (Bugeaud–Kekeç 2018, Theorem 1.3) against the original; build the
-Lean development. The same author's earlier irrationality note, which
-the deposit cites for every slope and intercept, was not read.
+Lean development. The same author's earlier irrationality note
+(10.5281/zenodo.23108370), which the deposit cites for every slope and
+intercept, was not read.
 
 **Fence.** Literature is tier-0 context: this lead verifies no claim,
 asserts no tier and moves no frontier.

@@ -48,7 +48,8 @@ Eliahou 1993's cycle-length lower bound is not held, and the held
 Eliahou–Verger-Gaugry 2025 note is a base-3/2 reformulation, not a cycle
 result; Lagarias 1990's rational cycles place the problem among the 3x + d
 maps and settle nothing about the 3x + 1 cycles themselves, nor do two 2026
-Zenodo works on other maps of the family, Shimizu's computation that
+Zenodo works on other maps of the family, read only at their abstracts,
+Shimizu's computation that
 for each prime q from 5 to 97 every start below 2^48 reaches a known
 cycle of the 3x + q map, and Smarandache and Leyva Vázquez's corrected
 cycle table for the 3n ± p maps with a Lean formalization of their

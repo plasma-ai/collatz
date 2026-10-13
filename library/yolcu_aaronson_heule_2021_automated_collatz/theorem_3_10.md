@@ -83,10 +83,13 @@ and
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/termination_certificate_reading/_index|L527's termination_certificate_reading lead]]
 reads it as the published exclusion of natural matrix interpretations
 for Z and its reversal, with nonexistence for T left open, as printed.
-An unrefereed 2026 preprint by Hiroyuki Nashida (Zenodo, DOI
-10.5281/zenodo.23147025) claims part of that open question for T:
-natural matrix interpretations with every top-left entry at least 1,
-and arctic interpretations over the naturals with finite top-left
-entries, that weakly orient all eleven rules strictly orient none, in
-any dimension. The route page above records how far this reaches the
-route's own rewriting system.
+An unrefereed 2026 preprint by Hiroyuki Nashida (Zenodo, version DOI
+10.5281/zenodo.23147026, revision r3) claims part of that open question for T. Its
+Theorem 9.2(iii), the direct counterpart of Theorem 3.10, says that on
+the essential component of T's dependency pairs no natural matrix
+interpretation of the Endrullis–Waldmann–Zantema form strictly orients
+a pair, in any dimension; its Theorems 9.2(i) and 3.1 say that such
+interpretations with every top-left entry at least 1, and arctic
+interpretations over the naturals with finite top-left entries, that
+weakly orient all eleven rules strictly orient none. The route page
+above records how far this reaches the route's own rewriting system.
