@@ -33,11 +33,10 @@ a seven-mutation scratch-copy audit.
 
 **Status: open; tier 0 throughout.** Nothing on this page asserts a tier
 the tree can warrant beyond author-recorded standing. It records an
-obstruction with its kill tests, not a promotion. On 2026-10-07 clause (f)
-and the band-vacuity section were corrected from calling the FLOOR branch
-dead to its scoped obstruction record, which leaves that branch open, and
-the first ruling's paragraph was corrected to attribute the preserved
-`evidence/verify/` legs to the second verification.
+obstruction with its kill tests, not a promotion. Since the reviews,
+clause (f) and the band-vacuity section have been corrected from calling
+the FLOOR branch dead to its scoped obstruction record, which leaves
+that branch open.
 
 ## Independent verification record
 

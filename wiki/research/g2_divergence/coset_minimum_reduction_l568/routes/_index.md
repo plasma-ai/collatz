@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T12:30:53Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-13T20:24:43Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes
@@ -102,7 +102,7 @@ two lines, whose nondegenerate solutions fall under a uniform
 finite count, and whose corollaries -- gap self-improvement past
 v+1, translated-window coverage, and the universality split of
 the windowed minimum -- are the route's product.  The base-event
-catalog is corrected to five events.
+catalog has exactly five events.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/residual_constructibility_f4/_index|residual_constructibility_f4/]]: Open route (lead): the [PH]-residual's arithmetic half is
 constructible — covering-tradition CRT/lattice stacking

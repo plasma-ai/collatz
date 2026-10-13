@@ -191,7 +191,7 @@ $$Q_0^*=\max(Q_0,16).$$
 **COROLLARY 2.** *Let $t>0$. If $x_1$, $x_2$, $x_3\in O_S^*$ satisfy (1.b), then there exist $\sigma\in O_S^*$ and $\varrho_1,\varrho_2,\varrho_3\in\mathcal{S}$ such that $x_k=\sigma\varrho_k$ ($1\leq k\leq 3$) and*
 
 $$(9)\quad \max_{1\leq k\leq 3}h(\varrho_k)\leq c_6|D|^{3/2}(\log^*|D|)^{3d-1}\frac{P}{\log^*P}
-\times Q_0^{d(c_7\log^*|D|+19.2\log_3Q_0^*)/\log_2Q_0^*}H,$$$
+\times Q_0^{d(c_7\log^*|D|+19.2\log_3Q_0^*)/\log_2Q_0^*}H,$$
 
 *where*
 

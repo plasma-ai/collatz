@@ -183,7 +183,7 @@ cyclic runs -- giving (97(m-m2)+73)/(54 X0) for
 1 <= m2 <= m-2. For m2 = m-1 the complement is the single minimum n_1
 with T(n_1) < 3/X0 (Remark 7 + floor); for m2 = m it is empty. Adding
 the two bounds and inserting into [H] Theorem 16 (delta < (K+L)/K <
-delta + sum_i T(n_i)/(3 K ln 2); AM-GM argument, re-read sound)
+delta + sum_i T(n_i)/(3 K ln 2); AM-GM argument, read sound)
 yields the claim. QED.
 
 **Remarks.**
@@ -204,7 +204,7 @@ yields the claim. QED.
    The repair costs nothing at every calibration point.
 3. *Inventory (honest conditionality).* Theorem 21' still consumes
    [H] Lemma 8, Lemma 20, Remark 7, Theorem 14 (with the printed
-   arc-validity note), and Theorem 16 -- each re-read at proof level
+   arc-validity note), and Theorem 16 -- each read at proof level
    (Lemma 20's printed proof sound and self-contained given Lemma 8;
    Theorem 14's arc validity inherited from the note closing Lemma
    12's proof, p. 7; Theorem 16's AM-GM

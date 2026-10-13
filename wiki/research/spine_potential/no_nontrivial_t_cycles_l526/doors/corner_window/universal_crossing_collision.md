@@ -203,8 +203,7 @@ populations support with room; (b) the program requires a mean crossing-run
 length `λ ≲ 3.7` (treating `log_2 r ≤ 66.5` as fixed) up to `λ ≲ 5.1` (with the
 exact coupling `r = K/λ`); the corner's word statistics give `λ ≈ 2`, so it
 holds — but it is a stated hypothesis of the program, not an unexamined
-assumption. (The two crossovers and the 3.7 were corrected on 2026-10-07
-from 68.4, 65.9 and 3.9, which used `log_2 t_0 ≈ 73.4` in place of `73.25`.)
+assumption.
 
 (v) *The crux.* MCLD needs (a) the completion-side multiplicity bound and (b) a
 moment bound `E_x[1/L_r(x)] ≤ Cθ^r` — an upper bound of Mertens strength on the

@@ -232,11 +232,11 @@ record surfaces (keeper currentness; the `j = 22` sentence), with no
 counterexample; its disjoint integer-only leg reproduced all 922 wrap rows
 (the 464 odd-wrap rows against the exact W0/W1 bound); see
 [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/verification_record|verification_record]].
-On 2026-10-07 the `j = 22` sentence was qualified to what the retained cover
-driver checks, and the exhaustive-runs sentence was corrected to the cover's
-sparse magnitude ladder; the keeper-currentness repair remains owed.
-On 2026-10-07 the proof's H-low bound was corrected from
-`(mu[delta<0] - 0.83)/alpha` to `(mu[delta<0] - 0.81)/alpha`, since (V*)
+Since the third cycle, the `j = 22` sentence has been qualified to what the
+retained cover driver checks, and the exhaustive-runs sentence corrected to the
+cover's sparse magnitude ladder; the keeper-currentness repair remains owed.
+Since the third cycle, the proof's H-low bound has also been corrected from
+`(mu[delta<0] - 0.83)/alpha` to `(mu[delta<0] - 0.81)/alpha`, as (V*)
 with `theta' < 1/12` gives `-0.9 + 1/12 > -0.82`; the end bound
 `q' + K + 1.2` is unchanged (`_proof.md` section 5, H-low).
 Proof: `_proof.md`. Exact
@@ -285,8 +285,8 @@ the twin/loophole fixtures).
 - [ ] Execute the recorded repair shapes at the owner's pen: make the
   keeper tree explicitly historical and pin-scoped, add a page-coupled
   current-repair leg, and delete/qualify the j = 22 sentence or
-  preserve its actual exact engine (the j = 22 sentence was qualified
-  on 2026-10-07; the keeper repairs remain).
+  preserve its actual exact engine (the j = 22 sentence has since been
+  qualified; the keeper repairs remain).
 - [ ] The sharp magnitude constant mu_max(j) (NOT claimed; the proved bound
   stands at (q_j - q_{j-1} - 2Q_j - 7)/(2 log_3 2)).
 

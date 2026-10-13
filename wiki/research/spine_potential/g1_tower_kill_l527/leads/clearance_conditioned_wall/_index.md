@@ -48,8 +48,7 @@ warrant. [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]
 [[theory/g1_tower/L600_post_tape_universality/_index|L600]] and
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (tier 0) are
 consumed at their ledger standing, read live; every statement depending on
-the tier-0 rows carries that conditionality. (Corrected 2026-10-07: this
-paragraph formerly read all four rows as tier 0.) The non-author
+the tier-0 rows carries that conditionality. The non-author
 [[research/spine_potential/g1_tower_kill_l527/leads/clearance_conditioned_wall/verification_record|verification record]]
 returned refuted-as-stated on the dependency leg alone, for this
 consumption of the tier-0 L600 and L601 rows; the theorem, both lemmas, the

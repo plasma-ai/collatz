@@ -337,18 +337,7 @@ F3 (3)). Cited in prose, outside this cluster: L234 (the open-face
 statement of record), L253 (the append law and the E-shifts), L206 (the
 door conventions), the BS-3 atlas fence; the program page
 [[theory/wall/wallb/d4_d5/L258_flip_atom_face_obituary/_index|L258]]
-carries the shared preamble. On 2026-10-07 the statement's f3-f glosses
-were corrected: the general-q append law is cited as L253's proved law
-(it had been called tandem-verified execution), and the leg-(iv)
-E-pacing discharge, formerly attributed to L253, is this row's own
-classification; the L234 locator, given as sec 7, was corrected the
-same day to _proof sec 8, where the open-face sentence stands. On
-2026-10-07 the statement's F3-W range was corrected from r >= 2 to
-2 <= r <= 6, and the fence's uncapped lemmas from F3-P/M/T/W to
-F3-P/M/T, since the F3-W proof's step rho' = rho consumes the C2'b
-identity, a theorem only for r <= 6 (L245 clause (A) for r <= 5,
-L224 clause (A6) at r = 6); the proof's range was restricted to
-match.
+carries the shared preamble.
 
 ## Roadmap
 

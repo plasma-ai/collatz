@@ -201,16 +201,7 @@ and with nothing else; L99 enters only through the scope note's
 identification of the structural unit sets. Corollary 3 is conditional
 solely on
 [[theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_index|L52]], cited at
-its standing, never consumed unconditionally. On 2026-10-07 the
-statement's Corollary 1 was corrected from Theta_A read through a
-class-A member's KL(theta, c), unqualified, to Theta_A and Theta_gen
-read in the one form F0, the member's KL taken in its F0-presentation
-(for F0 = C the C-presentation, not the member's own shortcut map), and
-Corollary 2's "holds verbatim in the witness" to "in the witness's
-F0-presentation": the Theorem delivers the floors only in S_W(m)'s
-F0-presentation, and L49's class-A members are shortcut-form
-(`_proof.md`, Setting and Part 3; L49's statement); the same
-correction was made to Corollary 1 in `_proof.md`.
+its standing, never consumed unconditionally.
 
 ## Roadmap
 

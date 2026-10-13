@@ -171,8 +171,7 @@ this page, and the computations re-implemented fresh. Consumes
 [[theory/g2_divergence/bx/L97_backward_tree_floor/_index|L97]] (engine
 floor), and L99 (S_W compliance and labels), each of which reads
 author-recorded at tier 0 on its own card; references
-L40 for grade calibration only. On 2026-10-07 `depends_on` was completed
-from [L96, L97, L99] to [L49, L96, L97, L99]: the proof consumes
+L40 for grade calibration only. The proof also consumes
 [[theory/g2_divergence/b2/L49_two_track_witness/_index|L49]]'s Ax1-Ax3
 compliance and bad-set lower density >= 1/5 in the verdict and its
 two-track displacement bound |4 g(n) - 5n| <= 4 in the G-track

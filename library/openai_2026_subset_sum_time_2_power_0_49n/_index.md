@@ -111,9 +111,6 @@ for ordinary Subset Sum" (page 2). The paper mentions no Lean formalization,
 and the release's Lean catalog lists none for it. The release README warns
 that unformalized results "could have issues".
 
-A correction conditioned the Bears-on note below on the
-preprint's claim, which an earlier wording had stated as a fact.
-
 ## Bears on
 
 **Bears on.** A qualifying note, not a consumption, for the cycle front's

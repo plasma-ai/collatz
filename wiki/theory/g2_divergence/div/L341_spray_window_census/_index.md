@@ -147,9 +147,8 @@ this corpus author-recorded at tier 0; its finite-hover-mass antecedent is
 unconditionally satisfied on distinct-values orbits by
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](a)-(b), also
 author-recorded at tier 0. The statement's gloss "at their tier-0 standing"
-on L533 and L534 records the standing as of 2026-07-26; both read tier 1 from
-2026-07-28 through 2026-09-17, read tier 0 again in the live ledger (lowered,
-with L343, for want of a retained report and distinct grade), and are
+on L533 and L534 matches the live ledger, where both read tier 0, with
+L343, for want of a retained report and distinct grade; both are
 consumed at the standing on their own cards. What the tree cannot warrant
 has narrowed to this claim's own analytic clauses (v)-(vii), which remain
 at their recorded standing.
@@ -175,11 +174,11 @@ verifications THERE -- standing this tree records but cannot
 warrant. Recorded by the filing author (tier 0); the reading of
 (viii) is expressed through the in-tree claims L533/L534 and
 carries no warrant beyond their in-tree standing and this claim's
-own source-recorded clauses (v)-(vii). On 2026-10-07 the
-statement's clause (v) first-term decay coefficient was corrected
-from 0.07839 to 0.07838, a weakening: 0.07839 exceeds the certified
-drift log2 3 - 1.50658 in [0.07838, 0.07839) that the clause itself
-names (the constants leg L8 of
+own source-recorded clauses (v)-(vii). Since the review described
+below, the statement's clause (v) first-term decay coefficient was
+corrected from 0.07839 to 0.07838, a weakening: 0.07839 exceeds
+the certified drift log2 3 - 1.50658 in [0.07838, 0.07839) that
+the clause itself names (the constants leg L8 of
 [evidence/verify/main.py](evidence/verify/main.py)).
 
 **Independent grading record (report pass; promotion blocked).**
@@ -209,7 +208,7 @@ that clause (v)'s first-term coefficient 0.07839 exceeds the
 certified drift bracket [0.07838, 0.07839), which the row's own
 `>= 0.07838` assertion survives.  Third, clause (viii)'s reading
 consumes L533/L534, promoted ahead of this record in the same
-filing but tier 0 when this verdict filed, and tier 0 again in the
+filing but tier 0 when this verdict filed, and tier 0 in the
 live ledger.  The first two grounds outlive any dependency motion: a
 fresh pass over the repaired census core, and either re-deriving
 (v)--(viii) in-tree or splitting them off, are what a promotion of
@@ -228,8 +227,7 @@ this row needs.
   prerequisites for a promotion.
 - [x] The corset-pivot inputs of (viii) stand in-tree as L533/L534,
   and the finite-hover-mass antecedent is discharged by L343(a)-(b);
-  all three read tier 0 in the live ledger (author-recorded; L533
-  and L534 read tier 1 from 2026-07-28 through 2026-09-17), so the
+  all three read tier 0 in the live ledger (author-recorded), so the
   reading of (viii) carries their tier-0 standing, and what remains
   open above is this page's own argument, not location.
 

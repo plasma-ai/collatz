@@ -81,9 +81,10 @@ and 33 (PDF indices 0, 4, 5 and 32). That earlier record describes author
 reading, not independent verification, and reports the proof and cited Lemma 8.2
 unread. It reports other results in the prospective overview above unread at
 statement level. Those historical activity claims are not independently
-certified. On 2026-10-07 the digest's account of Theorem 1.1 was corrected from
-a prime count with power savings to the printed order-of-magnitude bound, read
-on printed page 2.
+certified. Since the review, the digest's account of Theorem 1.1 has been
+corrected from a prime count with power savings to the printed
+order-of-magnitude bound, read on printed page 2; it touches none of the
+clauses the review assessed.
 
 The
 [[maynard_2016_primes_restricted_digits/evidence/verify/lemma_10_1/_index|retained

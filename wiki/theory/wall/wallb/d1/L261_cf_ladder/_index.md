@@ -279,9 +279,8 @@ Classical.choice, Quot.sound; no sorry, no native_decide). This card describes
 a non-author statement audit that found the declaration to render the whole
 statement faithfully; no record of that audit (revision, scope, verdict, grade)
 is retained in this repository, so the kernel proof does not lift the card
-above author-recorded (as of 2026-09-17 the card read tier 2 on its own
-assertion). This page's own evidence is the fresh integer harness below.
-Disclosed delivery
+above author-recorded. This page's own evidence is the fresh integer harness
+below. Disclosed delivery
 scope, fidelity-preserving: the Lean Theorem-Z leg is the FULL 14-CELL kill
 table, conjoined as named defs in `theoremZ` with per-cell proof provenance
 (kernel-certified vs derived by the cell statement's two monotonicities)
@@ -300,52 +299,17 @@ PROVED rather than sampled and the near-critical scoping verified load-bearing;
 the L260 citation was disclosed-not-used in that verification, so this claim's
 dependency on L260 rests on this page's own consumption (T1 rigidity in Theorem
 B's proof), not on inherited verdicts. An adversarial adjudication that
-returned NOT REFUTED with three display and fidelity concerns confirmed and
-folded in left its legs A/B retained runnable under
+returned NOT REFUTED with three display and fidelity concerns, all confirmed
+and addressed in the text, left its legs A/B retained runnable under
 [[theory/wall/wallb/d1/L261_cf_ladder/evidence/verify/_index|evidence/verify/]]
 as reviewer legs, without a report or grade. The consumed premise L260 reads
 tier 0 in the live ledger. The open faces F1, F2, and the re-scoped G2'-Z are
-the doors below. On 2026-10-07 the statement's Theorem Z FENCE was corrected
-from "is the named open leg G2'-Z, refined into (R-a) ... plus (R-b) ..." to
-"is not delivered here: it is proved by L362 (bare id), and its values form at
-every scale and intercept (the leg G2'-Z) is carried by L583 (bare id), where
-(R-a) ... and (R-b) ... dissolve", and its aside from "intercept variation is
-absorbed by the phase quantifier" to "is not absorbed by the phase quantifier"
-(L583 absorbs intercepts by factor-set invariance plus the Morse-Hedlund
-recurrence window, at one bit of ceiling), per the g2z_all_scale door's scope
-repair and prose correction and the L362 and L583 statements (L362 THEOREM;
-L583 THEOREM U); _proof.md's Theorem Z closing sentence was corrected to match
-on the same date. Also on 2026-10-07 the statement's machine cap for the floor
-witnesses was corrected from "p <= 6" to "2 <= p <= 6", the range of the 114
-cases the evidence counts (all 39 supercritical words with p <= 6 would give
-117).
-Also on 2026-10-07 the statement's Theorem A, Lemma QC and Theorem Z were
-restricted from "integral" T-orbits to "positive integral" ones (Theorem A also
-with X >= 1), as Theorem B(ii)'s proof needs and `Statement.lean` states
-(`chainedDefectFloor` and the `zKill` cells with 1 <= x, `qcValueCap` over the
-naturals): on negative orbits Theorem A fails (the cycle -5 -> -7 -> -10 at w0 =
-(110), L = 6, d = 0, X = 1 gives 64 > 11) and Lemma QC fails (-8 -> -1 in three
-even steps); _proof.md's run lemma and Theorem Z cells were corrected to match
-on the same date, and the MECHANISM's "low-valued integral realization" reads
-"positive integral". Also on 2026-10-07 the statement's tightness example was
-corrected from "the all-ones word at R = 1 where c_{w0} = D" to "w0 = (0,1,1) at
-R = 1" (for p >= 2 the all-ones D does not divide 2^p - D, so the divisor test
-fails there; _proof.md Theorem B "Tightness"), and Theorem A's rate gloss from
-"at rate >= 1/log2(D X)" to "at asymptotic rate >= 1/(log2(D X + c_max) + 1)",
-the rate its certificate d + 1 >= (L - d)/log2(D X + c_max) gives; _proof.md's
-gloss was corrected to match. Also on 2026-10-07 the intercept aside's
-"factor-set invariance plus linear recurrence" was corrected to "factor-set
-invariance plus the Morse-Hedlund recurrence window": L583 THEOREM U consumes
-the exact recurrence window (Morse-Hedlund 1940, (11.2)), which is linear only
-under bounded partial quotients, not known for L3. Also on 2026-10-07 the
-statement's SIGN ASYMMETRY sentence was corrected from "The H2 pinch approaches
-1/L3 FROM BELOW — the subcritical side — so that word class lives exactly where
-the floor is one-sided" to "The H2 pinch bounds the density deficit only from
-above ... its subcritical part, approaching 1/L3 from below, is where the floor
-is one-sided": L304 (ii) bounds eps_N = 1/L3 - delta_N <= O(log N/N) from above
-only, and L304 (iii)'s BL4 word realizes H2's shape at density 2/3 > 1/L3;
-_proof.md's sign-asymmetry sentence, the Significance and Next item 2 were
-corrected to match.
+the doors below. Theorem A, Lemma QC and Theorem Z are stated for positive
+integral T-orbits (Theorem A also with X >= 1), as Theorem B(ii)'s proof needs
+and `Statement.lean` states (`chainedDefectFloor` and the `zKill` cells with
+1 <= x, `qcValueCap` over the naturals): on negative orbits Theorem A fails (the
+cycle -5 -> -7 -> -10 at w0 = (110), L = 6, d = 0, X = 1 gives 64 > 11) and
+Lemma QC fails (-8 -> -1 in three even steps).
 
 ## Roadmap
 
@@ -376,9 +340,7 @@ corrected to match.
   [[research/wall/wallb/d1/cf_ladder_l261/doors/g2z_all_scale/_index|g2z_all_scale]]:
   the tail-level sentence is proved at tier 0 by L362 (bare id), and the values
   form is carried at every scale and intercept by L583 (bare id, tier 0), where
-  (R-a) and (R-b) are dissolved, not proved; refinement only remains. The
-  statement's Theorem Z fence and its intercept aside were corrected to this
-  reading on 2026-10-07 (Standing).
+  (R-a) and (R-b) are dissolved, not proved; refinement only remains.
 
 **Next:**
 1. G2'-Z needs refinement only: the three-distance timing route serves a

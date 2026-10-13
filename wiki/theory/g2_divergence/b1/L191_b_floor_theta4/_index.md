@@ -161,9 +161,8 @@ bridge is consumed verbatim from L81, the counting rung from
 [[theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149]] at its stated
 interface, and the join is L104's two-line Step 4', which L81's
 floor-agnostic bridge (L81 _proof.md, Remark 1) admits for every rung
-with the same quantifiers; on 2026-10-07 that attribution was
-corrected from L104's Remark 1, which compares L104 with L81 and
-licenses no further rung. Author-recorded
+with the same quantifiers; L104's Remark 1 compares L104 with L81
+and licenses no further rung. Author-recorded
 (tier 0): no independent verification record (subject revision,
 paths, verdict, grade) is retained under `evidence/verify/`; what is
 retained there is the reviewer's harness, described below. This card

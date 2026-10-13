@@ -661,8 +661,8 @@ Let
 $$
 \begin{aligned}
 \text{(9.10)}\quad h
-&=\max\left\{\log\left(\frac{f_{\mathfrak{p}}\log p}{2d}\max_{1\leq j<n}\left(\frac{|b_n|}{h'(\alpha_j)}+\frac{|b_j|}{h'(\alpha_n)}\right)\right),\\
-&\qquad\log B^\circ,g_0,2f_{\mathfrak{p}}\log p\right\},
+&=\max\Biggl\{\log\left(\frac{f_{\mathfrak{p}}\log p}{2d}\max_{1\leq j<n}\left(\frac{|b_n|}{h'(\alpha_j)}+\frac{|b_j|}{h'(\alpha_n)}\right)\right),\\
+&\qquad\log B^\circ,g_0,2f_{\mathfrak{p}}\log p\Biggr\},
 \end{aligned}
 $$
 
@@ -1602,14 +1602,14 @@ $$
 
 Hence by (9.36), (11.42) contradicts (11.32). This contradiction proves (11.21) for $J=k+1$. Thus the induction on $J$ is complete and Lemma 11.2 follows at once.
 
-\textsc{Lemma 11.3.} \emph{For every $I$ as in Lemma 11.2 we have}
+LEMMA 11.3. *For every $I$ as in Lemma 11.2 we have*
 
 $$
 \varphi_b^{(I)}(s/q;t)=0
 \tag{11.43}
 $$
 
-\emph{for all} $b\in\mathcal{B}^{(I)}$, $|s|\leq q([S^{(I+1)}]+1)$, $|t|\leq T^{(I+1)}$.
+*for all* $b\in\mathcal{B}^{(I)}$, $|s|\leq q([S^{(I+1)}]+1)$, $|t|\leq T^{(I+1)}$.
 
 Proof. Note that $T^{(I+1)}=\eta^{r+1}T^{(I)}$ and by (9.9) we have (11.44) := (11.44)$^{\clubsuit}$, whence (11.43) for $s$ with $q\mid s$ follows from Lemma 11.2 with $J=1$. Now we consider $s$ with $(s,q)=1$. For any fixed $b\in\mathcal{B}^{(I)}$, we may assume that $\rho^{(I)}(\lambda)$, $\lambda\in\Lambda_b^{(I)}$, are not all zero. Now, by (11.32) with $k=r$ we have, for $s \in \mathbb{Z}$, $\lvert t\rvert \leq T^{(I+1)}$,
 
@@ -1721,8 +1721,8 @@ Also $(11.54):=(11.54)^{\clubsuit}$ is valid. Observe that by (8.3) we have $[K'
 $$
 \begin{aligned}
 &\sum_{j=1}^{q^{r_1}}\operatorname{ord}_p^{(j)}\varphi_b^{(I)}\left(\frac{s}{q};t\right)+q^{r_1}(D_{-1}+1)(D_0+1)\left(\mathfrak{N}+\frac{1}{p-1}\right)-q^{r_1}\Delta_b^{(I)}\\
-&\leq\frac{U}{q^{r+1-r_1}c_1}\left\{c_1\left[g_{12}+\left(1+\frac{1}{2(c_0-1)}\right)g_9\right]\right.\\
-&\qquad\left.+\left[\frac{q}{(q\eta^{r+1})^I}+\frac{1}{2(c_0-1)}\left(1+\frac{1}{2g_2+1}\right)\right]\frac{2}{c_2}
+&\leq\frac{U}{q^{r+1-r_1}c_1}\Biggl\{c_1\left[g_{12}+\left(1+\frac{1}{2(c_0-1)}\right)g_9\right]\\
+&\qquad+\left[\frac{q}{(q\eta^{r+1})^I}+\frac{1}{2(c_0-1)}\left(1+\frac{1}{2g_2+1}\right)\right]\frac{2}{c_2}
 \end{aligned}
 \tag{11.55}
 $$
@@ -1730,7 +1730,7 @@ $$
 $$
 \begin{aligned}
 &+\left[\frac{107}{103}\frac{1}{e_{\mathfrak p}\mathfrak N}\left(\eta^{r+1}+\frac{1}{c_0-1}\right)+\left(1+\frac{1}{c_0-1}\right)g_{10}\right]\frac{1}{c_3}+\left(1+\frac{1}{g_6}\right)\\
-&\times\left[1+\frac{1}{c_0-1}+\frac{\left(I+\frac{q}{q-1}\right)\log q}{\max(f_{\mathfrak p}\log p,g_1)}+\left(\mathfrak N+\frac{1}{p-1}\right)\frac{1}{f_{\mathfrak p}}\right]\frac{1}{c_4(\mathfrak N/\vartheta)}\right\}.
+&\times\left[1+\frac{1}{c_0-1}+\frac{\left(I+\frac{q}{q-1}\right)\log q}{\max(f_{\mathfrak p}\log p,g_1)}+\left(\mathfrak N+\frac{1}{p-1}\right)\frac{1}{f_{\mathfrak p}}\right]\frac{1}{c_4(\mathfrak N/\vartheta)}\Biggr\}.
 \end{aligned}
 $$
 
@@ -1976,8 +1976,8 @@ where
 
 $$
 \begin{aligned}
-\text{(11.76)}\quad \varphi'''={}&\sum_{\lambda\in\Lambda_b^{(I+1)}}\rho^{(I+1)}(\lambda)\left(q^{\delta_I(D_0+1)\{(D_{-1}+1)I+\operatorname{ord}_q((D_{-1}+1)!)\}}\\
-&\quad\times\Theta(q^{-(I+1)}s;t)\Pi^{(I+1)}(t)\right)\alpha_0^{sw^{(I+1)}(\lambda)}
+\text{(11.76)}\quad \varphi'''={}&\sum_{\lambda\in\Lambda_b^{(I+1)}}\rho^{(I+1)}(\lambda)(q^{\delta_I(D_0+1)\{(D_{-1}+1)I+\operatorname{ord}_q((D_{-1}+1)!)\}}\\
+&\quad\times\Theta(q^{-(I+1)}s;t)\Pi^{(I+1)}(t))\alpha_0^{sw^{(I+1)}(\lambda)}
 \prod_{i=1}^r\alpha'_i{}^{p^{\kappa_s(\lambda_i-\lambda_i^{(I+1)}+D_i^{(I+1)})}}
 \end{aligned}
 $$
@@ -2238,7 +2238,7 @@ $$
 \mathcal{S}_0(\mathcal{T}_0+1)>\mathcal{D}_0.
 $$
 
-This and (13.10) establish $(6.1)^{\clubsuit}$ with $m=0.
+This and (13.10) establish $(6.1)^{\clubsuit}$ with $m=0$.
 
 (ii) $1\leq m<r$. By (13.7), (13.4), (11.15), (9.18), (9.19), we have
 
@@ -2270,7 +2270,7 @@ $$
 (q\eta^{r+1})^{Im}>(e^4(r+1)d)^{5m}\quad(\text{see (9.8), (9.1)}),
 $$
 
-we obtain $(6.1)^{\clubsuit}$ for $1\leq m<r.
+we obtain $(6.1)^{\clubsuit}$ for $1\leq m<r$.
 
 (iii) $m = r$. We have, similarly to (13.12),
 

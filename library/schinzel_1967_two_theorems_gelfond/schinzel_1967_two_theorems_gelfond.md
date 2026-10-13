@@ -5,17 +5,17 @@ by
 
 A. SCHINZEL (Warszawa)
 
-**§ 1. Introduction.** The theorems mentioned in the title are concerned with the ordinary and $p$-adic measure of irrationality of the ratio of two logarithms of algebraic numbers. A. O. Gelfond, having estimated this measure [9], [10] was able in 1940 to deduce [10] for two elements $\alpha,\beta$ of an algebraic number field $R$ and a prime ideal $p$ of $R$ the inequalities
+**§ 1. Introduction.** The theorems mentioned in the title are concerned with the ordinary and $\mathfrak p$-adic measure of irrationality of the ratio of two logarithms of algebraic numbers. A. O. Gelfond, having estimated this measure [9], [10] was able in 1940 to deduce [10] for two elements $\alpha,\beta$ of an algebraic number field $R$ and a prime ideal $\mathfrak p$ of $R$ the inequalities
 
 $$G_0=\log|\alpha^n-\beta^m|-\max\{n\log|\alpha|,m\log|\beta|\}>-\log^{3+\varepsilon}\max\{|n|,|m|\},$$
 
-$$G_p=\operatorname{ord}_p(\alpha^n-\beta^m)<\log^{3+\varepsilon}\max\{|n|,|m|\},$$
+$$G_{\mathfrak p}=\operatorname{ord}_{\mathfrak p}(\alpha^n-\beta^m)<\log^{3+\varepsilon}\max\{|n|,|m|\},$$
 
-provided $\log|\alpha|/\log|\beta|$ is irrational and $n>n_0(\varepsilon,\alpha,\beta)$ or $\alpha^u\beta^v\ne1$ for all integer pairs $(u,v)\ne(0,0)$, $\alpha,\beta$ are $p$-adic units and $n>n_p(\varepsilon,\alpha,\beta)$, respectively.
+provided $\log|\alpha|/\log|\beta|$ is irrational and $n>n_0(\varepsilon,\alpha,\beta)$ or $\alpha^u\beta^v\ne1$ for all integer pairs $(u,v)\ne(0,0)$, $\alpha,\beta$ are $\mathfrak p$-adic units and $n>n_{\mathfrak p}(\varepsilon,\alpha,\beta)$, respectively.
 
-In his book [11] published first in 1952 Gelfond has improved the estimates for the measure of irrationality of $\log\alpha_2/\log\alpha_1$ in a manner which permits to replace exponent $3+\varepsilon$ by $2+\varepsilon$ in the inequality for $G_0$. The same new method works *mutatis mutandis* in the $p$-adic case. It has also the advantage of being applicable if $\log\alpha_2/\log\alpha_1$ is irrational but $\alpha_1^u\alpha_2^v=1$ for some integer $(u,v)\ne(0,0)$, while the earlier method failed in this case as pointed out by V. Jarnik [13]. Therefore, the estimation for $G_0$ is true not only if $\log|\alpha|/\log|\beta|$ is irrational but as originally asserted by Gelfond in [10] if $\alpha^n-\beta^m\ne0$ and the case $|\alpha|=|\beta|=1$, $\alpha^u\beta^v\ne1$ for all integer pairs $(u,v)\ne(0,0)$ is excepted.
+In his book [11] published first in 1952 Gelfond has improved the estimates for the measure of irrationality of $\log\alpha_2/\log\alpha_1$ in a manner which permits to replace exponent $3+\varepsilon$ by $2+\varepsilon$ in the inequality for $G_0$. The same new method works *mutatis mutandis* in the $\mathfrak p$-adic case. It has also the advantage of being applicable if $\log\alpha_2/\log\alpha_1$ is irrational but $\alpha_1^u\alpha_2^v=1$ for some integer $(u,v)\ne(0,0)$, while the earlier method failed in this case as pointed out by V. Jarnik [13]. Therefore, the estimation for $G_0$ is true not only if $\log|\alpha|/\log|\beta|$ is irrational but as originally asserted by Gelfond in [10] if $\alpha^n-\beta^m\ne0$ and the case $|\alpha|=|\beta|=1$, $\alpha^u\beta^v\ne1$ for all integer pairs $(u,v)\ne(0,0)$ is excepted.
 
-The applications I have in view require estimates for $G_0$ and $G_p$ that are explicit, i.e. do not involve the unspecified functions $n_0$ and $n_p$. For the purpose of finding such estimates earlier Gelfond's method is much more suitable than the very involved method of 1952. Therefore in § 2 I reproduce the arguments of [9] and [10] with such modifications as to replace $\log^{3+\varepsilon}\max\{|n|,|m|\}$ by $C(\alpha,\beta)(\log\max\{|n|,|m|\}+C'(\alpha,\beta))^3$ or $C(\alpha,\beta,p)(\log\max\{|n|,|m|\}+C'(\alpha,\beta,p))^3$ in the inequality for $G_0$ or $G_p$, respectively. $C(\alpha,\beta)$, $C'(\alpha,\beta)$, $C(\alpha,\beta,p)$, $C'(\alpha,\beta,p)$ are constants written out explicitly in Theorems 1 and 2. Moreover if $\log|\alpha|/\log|\beta|$ is rational I obtain
+The applications I have in view require estimates for $G_0$ and $G_{\mathfrak p}$ that are explicit, i.e. do not involve the unspecified functions $n_0$ and $n_{\mathfrak p}$. For the purpose of finding such estimates earlier Gelfond's method is much more suitable than the very involved method of 1952. Therefore in § 2 I reproduce the arguments of [9] and [10] with such modifications as to replace $\log^{3+\varepsilon}\max\{|n|,|m|\}$ by $C(\alpha,\beta)(\log\max\{|n|,|m|\}+C'(\alpha,\beta))^3$ or $C(\alpha,\beta,\mathfrak p)(\log\max\{|n|,|m|\}+C'(\alpha,\beta,\mathfrak p))^3$ in the inequality for $G_0$ or $G_{\mathfrak p}$, respectively. $C(\alpha,\beta)$, $C'(\alpha,\beta)$, $C(\alpha,\beta,\mathfrak p)$, $C'(\alpha,\beta,\mathfrak p)$ are constants written out explicitly in Theorems 1 and 2. Moreover if $\log|\alpha|/\log|\beta|$ is rational I obtain
 
 $$
 G_0>-C(\alpha,\beta)(\log\max\{|n|,|m|\}+C'(\alpha,\beta))^2.
@@ -25,13 +25,13 @@ This is the only result of the present paper which can be considered as an impro
 
 § 3 is devoted to the study of linear recurrences of the second order. If the companion polynomial of such a recurrence $\{u_n\}$ has real roots, the order of magnitude of $|u_n|$ can be found easily. If the roots are not real, Thue-Siegel theorem implies that $\log|u_n|$ is of order $n$, it does not permit however to find for a given $c$ a number $n_0(c)$ such that $|u_n|\ne c$ for $n>n_0(c)$. For special recurring sequences $n_0(c)$ was given explicitly by P. Chowla, S. Chowla, M. Dunton, D. J. Lewis [8], S. B. Townes [24] and A. Schinzel [21]. Theorems 3 and 4 contain explicit estimates for $u_n$ which comprise all the above results. One of these estimates is applied next to the study of the equation $x^2-d=2^n$ ($d$ negative), investigated by many authors (cf. H. Hasse [12]). J. Browkin and I conjectured [5] that for $d\ne1-2^k,-23$ the equation has at most one solution in positive integers $x,n$. Townes has proved that this is the case for $d=-7y^2$ and R. Apéry [1] has proved that for $d\ne-7$ there exist at most two solutions. Theorem 5 shows that our original conjecture can be decided by a finite although large amount of computations and Theorem 6 generalizes this result to the equation $x^2-d=p^n$ ($p$ prime). Finally, Theorems 7 and 8 contain estimates of the greatest prime factor of $u_n$ denoted by $q(u_n)$.
 
-§ 4 is concerned with the expression $x^v\pm P_1^{n_1}P_2^{n_2}\ldots P_k^{n_k}$ where $v=2$ or 3 and $P_1,\ldots,P_k$ are positive integers. I estimate the order of magnitude of this expression (Theorem 9) and for $k\le3$ and $P_i$ suitably restricted its greatest prime factor (Theorem 10). As a Corollary 5 to Theorem 9 I obtain for any quadratic irrationality $\xi$ and any basis of notation $g$ an effective estimate for $\|\xi g^n\|$ which says a little more than Liouville's theorem. On the other hand, Theorem 10 permits to solve effectively all Diophantine equations of the form
+§ 4 is concerned with the expression $x^\nu\pm P_1^{n_1}P_2^{n_2}\ldots P_k^{n_k}$ where $\nu=2$ or 3 and $P_1,\ldots,P_k$ are positive integers. I estimate the order of magnitude of this expression (Theorem 9) and for $k\le3$ and $P_i$ suitably restricted its greatest prime factor (Theorem 10). As a Corollary 5 to Theorem 9 I obtain for any quadratic irrationality $\xi$ and any basis of notation $g$ an effective estimate for $\|\xi g^n\|$ which says a little more than Liouville's theorem. On the other hand, Theorem 10 permits to solve effectively all Diophantine equations of the form
 
 $$
-q_1^{n_1}q_2^{n_2}\ldots q_k^{n_k}\pm r_1^{n_1}r_2^{n_2}\ldots r_k^{n_k}=s^n,
+q_1^{y_1}q_2^{y_2}\ldots q_i^{y_i}\pm r_1^{z_1}r_2^{z_2}\ldots r_j^{z_j}=s^x,
 $$
 
-where $q_1,\ldots,q_k,r_1,\ldots,r_k$ are distinct primes and $s$ is a positive integer, not divisible by 6 if the sign is lower. This result included in Corollary 6 generalizes the results of H. Rumsey, Jr. and E. C. Posner [20] and partly those of J. W. S. Cassels [7], who was first to use Gelfond's estimates in that connection.
+where $q_1,\ldots,q_i,r_1,\ldots,r_j$ are distinct primes and $s$ is a positive integer, not divisible by 6 if the sign is lower. This result included in Corollary 6 generalizes the results of H. Rumsey, Jr. and E. C. Posner [20] and partly those of J. W. S. Cassels [7], who was first to use Gelfond's estimates in that connection.
 
 § 5 is devoted to the study of the greatest prime factor of a quadratic or cubic polynomial. K. Mahler [16] and T. Nagell [18], [19] proved that for binomials $Ax^2\pm1,\pm2,\pm4$ and $Ax^3\pm1,\pm3$ the greatest prime factor exceeds $c\log\log x$, where $c$ is a positive constant. These results are improved (as to the value of $c$) in Theorem 12 and generalized to arbitrary quadratic and cubic binomials in Theorem 11. Next, the question is considered how small the greatest prime factor of an arbitrary polynomial $f(x)$ can be for a suitable $x$ (Theorems 13-15). The proofs are given for the results in this direction I announced in Stockholm [22]. An open problem closes the paper.
 
@@ -48,10 +48,10 @@ $$
 where $\alpha',\alpha'',\beta',\beta''$ are integers of $R$,
 
 $$
-a=\log\max\{|eD|^{1/\nu^2},|\alpha'\beta'|,|\alpha'\beta''|,|\alpha''\beta'|,|\alpha''\beta''|\},
+a=\log\max\{|eD|^{1/\nu^2},\overline{|\alpha'\beta'|},\overline{|\alpha'\beta''|},\overline{|\alpha''\beta'|},\overline{|\alpha''\beta''|}\},
 $$
 
-where $|\bar{\gamma}|$ is the maximal absolute value of the conjugates of $\gamma$.
+where $\overline{|\gamma|}$ is the maximal absolute value of the conjugates of $\gamma$.
 
 $\mathfrak p$ is a prime ideal of $R$ with the norm $p^\varrho$ where $p$ is a rational prime, $R_{\mathfrak p}$ is the $\mathfrak p$-adic completion of $R$,
 
@@ -68,7 +68,7 @@ $$
 where $\alpha_0',\alpha_0'',\beta_0',\beta_0''$ are integers of $R_0$;
 
 $$
-a_0=\log\max\{|eD_0|^{1/\nu_0^2},|\alpha_0'\beta_0'|,|\alpha_0'\beta_0''|,|\alpha_0''\beta_0'|,|\alpha_0''\beta_0''|\},
+a_0=\log\max\{|eD_0|^{1/\nu_0^2},\overline{|\alpha_0'\beta_0'|},\overline{|\alpha_0'\beta_0''|},\overline{|\alpha_0''\beta_0'|},\overline{|\alpha_0''\beta_0''|}\},
 $$
 
 $$
@@ -80,8 +80,8 @@ If $|\alpha|\ne1$ or $|\beta|\ne1$ and $|\alpha|^{u_0}=|\beta|^{v_0}$, $(u_0,v_0
 $$
 a_2=
 \begin{cases}
-\displaystyle\max\left\{\frac{2\pi}{\nu},\frac{\log|eD|}{\nu^2},\log|\alpha'^{|u_0|}\beta'^{|v_0|}|,\log|\alpha''^{|u_0|}\beta''^{|v_0|}|\right\}&\text{if }u_0v_0\le0,\\[6pt]
-\displaystyle\max\left\{\frac{2\pi}{\nu},\frac{\log|eD|}{\nu^2},\log|\alpha'^{|u_0|}\beta''^{|v_0|}|,\log|\alpha''^{|u_0|}\beta'^{|v_0|}|\right\}&\text{if }u_0v_0>0.
+\displaystyle\max\left\{\frac{2\pi}{\nu},\frac{\log|eD|}{\nu^2},\log\overline{|\alpha'^{|u_0|}\beta'^{|v_0|}|},\log\overline{|\alpha''^{|u_0|}\beta''^{|v_0|}|}\right\}&\text{if }u_0v_0\le0,\\[6pt]
+\displaystyle\max\left\{\frac{2\pi}{\nu},\frac{\log|eD|}{\nu^2},\log\overline{|\alpha'^{|u_0|}\beta''^{|v_0|}|},\log\overline{|\alpha''^{|u_0|}\beta'^{|v_0|}|}\right\}&\text{if }u_0v_0>0.
 \end{cases}
 $$
 
@@ -89,7 +89,7 @@ $m, n$ and $n_1,n_2$ are rational integers, $n_1\ne0$, $N=\max\{|m|,|n|\}>0$,
 
 $H=\max\{|n_1|,|n_2|\}$.
 
-THEOREM 1. If $\alpha$ or $\beta$ is a $p$-adic unit and $\alpha^n-\beta^m\ne0$, then
+THEOREM 1. If $\alpha$ or $\beta$ is a $\mathfrak p$-adic unit and $\alpha^n-\beta^m\ne0$, then
 
 $$
 \operatorname{ord}_{\mathfrak p}(\alpha^n-\beta^m)
@@ -105,9 +105,9 @@ $$
 \begin{cases}
 -10^5\nu^5a_1(\log N+\nu)^2
 & \text{if }|\alpha|=|\beta|=1\text{ and }\alpha,\beta\text{ are multiplicatively dependent},\\
--\max\{10^5\nu_0^5a_2^3(\log N+\nu)^2,\nu_0(2a_0+5)\}
+-\max\{10^5\nu^5a_2^3(\log N+\nu)^2,\nu_0(2a_0+5)\}
 & \text{if }|\alpha|\ne1\text{ or }|\beta|\ne1\text{ and }|\alpha|,|\beta|\text{ are multiplicatively dependent},\\
--5\cdot10^6\nu_0^2a_0^4(\log N+a_0+1+a_0^{-1})^3
+-5\cdot10^6\nu_0^7a_0^4(\log N+a_0+1+a_0^{-1})^3
 & \text{if }|\alpha|,|\beta|\text{ are multiplicatively independent.}
 \end{cases}
 $$
@@ -210,7 +210,7 @@ e(\gamma,R)\le
 \begin{cases}
 (2^{\nu+4}+1)\log\overline{|\gamma|}
 & \text{if }\gamma\text{ is an integer of }R,\\
-\nu\dfrac{\log|\gamma'|}{\log2}
+\nu\dfrac{\log\overline{|\gamma'|}}{\log2}
 & \text{if }\gamma\text{ is not an integer of }R\text{ but }\gamma'\text{ and }\gamma\gamma'\text{ are.}
 \end{cases}
 $$
@@ -248,7 +248,7 @@ Similarly
 
 $$
 \tag{7}
-e(a\beta^{-1},R)\leq \nu a(2^{\nu+4}+1)
+e(\alpha\beta^{-1},R)\leq \nu a(2^{\nu+4}+1)
 $$
 
 and the lemma follows from (5), (6) and (7).
@@ -334,11 +334,11 @@ $$
 \begin{vmatrix}
 w_1^{(1)}\ \cdots\ w_{r-1}^{(1)}&
 w_h^{(1)}a_{ks}^{(1)}&
-w_{r+1}^{(1)}\ \cdots\ w_\nu^{(1)}\\
+w_{r+1}^{(1)}\ w_\nu^{(1)}\\
 \cdots&\cdots&\cdots\\
 w_1^{(\nu)}\ \cdots\ w_{r-1}^{(\nu)}&
 w_h^{(\nu)}a_{ks}^{(\nu)}&
-w_{r+1}^{(\nu)}\ \cdots\ w_\nu^{(\nu)}
+w_{r+1}^{(\nu)}\ w_\nu^{(\nu)}
 \end{vmatrix}
 \right|\\
 &\leq\frac{1}{\sqrt{|D|}}
@@ -391,20 +391,20 @@ $$
 
 Since for $\nu>1$, $C<\sqrt{\nu^{5\nu}|D|}$, the lemma follows.
 
-LEMMA 4. Let $f(z)$ be a normal function on $R_p$, $s_0$, $r_1$, $s_1$ be rational integers, $r_1\geq1$, $s_0\geq1$, $s_1\geq0$,
+LEMMA 4. Let $f(z)$ be a normal function on $R_{\mathfrak p}$, $s_0$, $r_1$, $s_1$ be rational integers, $r_1\geq1$, $s_0\geq1$, $s_1\geq0$,
 
 $$
 \tag{15}
-\omega=\min_{\substack{0\leq r<r_1\\0\leq s<s_0}}\operatorname{ord}_p f^{(s)}(pr).
+\omega=\min_{\substack{0\leq r<r_1\\0\leq s<s_0}}\operatorname{ord}_{\mathfrak p} f^{(s)}(pr).
 $$
 
 Then
 
 $$
-\operatorname{ord}_p f^{(s_1)}(pr_1)\geq\min\left\{\varphi(r_1s_0-s_1),-\varphi(s_0+s_1)\frac{\log pr_1}{\log p}+\omega\right\}.
+\operatorname{ord}_{\mathfrak p} f^{(s_1)}(pr_1)\geq\min\left\{\varphi(r_1s_0-s_1),-\varphi(s_0+s_1)\frac{\log pr_1}{\log p}+\omega\right\}.
 $$
 
-(we assume $\operatorname{ord}_p0=\infty$).
+(we assume $\operatorname{ord}_{\mathfrak p}0=\infty$).
 
 Proof. The lemma follows directly (apart from the case $s_0=1$ or $r_1=1$) from Lemma III of [10], by the substitution $y=r_2$ and a permutation of letters. The proof of that lemma although valid in principle contains a number of mistakes, therefore we reproduce it with the corrections and with some simplifications taken from [11], pp. 121-122.
 
@@ -412,7 +412,7 @@ Consider an interpolation polynomial $P(z)$ of degree $r_1s_0-1$ defined by the 
 
 $$
 \tag{16}
-P^{(s)}(pr)=f^{(s)}(pr),\qquad 0\leq r<r_1,\quad 0\leq s<s_0.
+P^{(s)}(pr)=f^{(s)}(pr),\qquad 0\leq r<r_s,\quad 0\leq s<s_0.
 $$
 
 By Hermite's interpolation formula
@@ -450,17 +450,17 @@ $$
 h_0+h_1+\cdots+h_{r_1-1}=s_0-s-h-1,\qquad h_r=0.
 $$
 
-Since $\operatorname{ord}_p s!<\varphi s$ and for $k\neq r$, $0\leq k<r_1$,
+Since $\operatorname{ord}_{\mathfrak p} s!<\varphi s$ and for $k\neq r$, $0\leq k<r_1$,
 
 $$
-\operatorname{ord}_p(r-k)\leq\operatorname{ord}_p r_1<\varphi\frac{\log r_1}{\log p}
+\operatorname{ord}_{\mathfrak p}(r-k)\leq\operatorname{ord}_{\mathfrak p} r_1<\varphi\frac{\log r_1}{\log p}
 $$
 
 we get
 
 $$
 \tag{18}
-\operatorname{ord}_p A_{rsh}\geq\varphi(-r_1s_0+h+1)-s_0\operatorname{ord}_p\left(r!(r_1-r-1)!\right)-\varphi s_0\frac{\log r_1}{\log p}.
+\operatorname{ord}_{\mathfrak p} A_{rsh}\geq\varphi(-r_1s_0+h+1)-s_0\operatorname{ord}_{\mathfrak p}\left(r!(r_1-r-1)!\right)-\varphi s_0\frac{\log r_1}{\log p}.
 $$
 
 Similarly, differentiating $Q_{rh}(z)$ we obtain
@@ -479,20 +479,20 @@ Hence
 
 $$
 \tag{19}
-\operatorname{ord}_p Q_{rh}^{(s_1)}(pr_1)\geq\varphi(r_1s_0-h-s_1-1)+s_0\operatorname{ord}_p\left(\frac{r_1!}{r_1-r}\right)-\varphi s_1\frac{\log r_1}{\log p}.
+\operatorname{ord}_{\mathfrak p} Q_{rh}^{(s_1)}(pr_1)\geq\varphi(r_1s_0-h-s_1-1)+s_0\operatorname{ord}_{\mathfrak p}\left(\frac{r_1!}{r_1-r}\right)-\varphi s_1\frac{\log r_1}{\log p}.
 $$
 
 It follows from (15), (17), (18) and (19) that
 
 $$
 \tag{20}
-\operatorname{ord}_p P^{(s_1)}(pr_1)\geq-\varphi(s_0+s_1)\frac{\log pr_1}{\log p}+\omega.
+\operatorname{ord}_{\mathfrak p} P^{(s_1)}(pr_1)\geq-\varphi(s_0+s_1)\frac{\log pr_1}{\log p}+\omega.
 $$
 
 On the other hand, by Newton's interpolation formula
 
 $$
-P(z)=\sum_{r=0}^{r_1-1}\sum_{s=0}^{s_0-1}A_{rs}\bigl(z(z-p)\cdots(z-pr+p)\bigr)^{s_0}(z-pr)^s,
+P(z)=\sum_{r=0}^{r_1-1}\sum_{s=0}^{s_0-1}A_{rs}\bigl(z(z-p)(z-pr+p)\bigr)^{s_0}(z-pr)^s,
 $$
 
 where
@@ -510,10 +510,10 @@ $$
 $B_{rs}^{(i)}$ is a rational integer and since by the definition of a normal function
 
 $$
-\operatorname{ord}_p\frac{f^{(i)}(0)}{i!}\geq0,\qquad \lim_{i=\infty}\operatorname{ord}_p\frac{f^{(i)}(0)}{i!}=\infty,
+\operatorname{ord}_{\mathfrak p}\frac{f^{(i)}(0)}{i!}\geq0,\qquad \lim_{i=\infty}\operatorname{ord}_{\mathfrak p}\frac{f^{(i)}(0)}{i!}=\infty,
 $$
 
-$A_{rs}$ is well defined, $\operatorname{ord}_p A_{rs}\geq0$ and $P(z)$ is a normal function.
+$A_{rs}$ is well defined, $\operatorname{ord}_{\mathfrak p} A_{rs}\geq0$ and $P(z)$ is a normal function.
 
 It follows that the function $F(z)=f(z)-P(z)$ is also normal and by (16)
 
@@ -525,19 +525,19 @@ where $F_1(z)$ is a normal function. Thus
 
 $$
 \tag{21}
-\operatorname{ord}_p F^{(s_1)}(pr_1)\geq
-\operatorname{ord}_p\left.\frac{d^{s_1}}{dz^{s_1}}
+\operatorname{ord}_{\mathfrak p} F^{(s_1)}(pr_1)\geq
+\operatorname{ord}_{\mathfrak p}\left.\frac{d^{s_1}}{dz^{s_1}}
 \left(z(z-p)\cdots(z-pr_1+p)\right)^{s_0}\right|_{z=pr_1}
 \geq \varphi(r_1s_0-s_1).
 $$
 
 Since $f^{(s_1)}(pr_1)=F^{(s_1)}(pr_1)+P^{(s_1)}(pr_1)$ the lemma follows from (20) and (21).
 
-LEMMA 5. If $\gamma\in R$, $\gamma\neq1$, $\operatorname{ord}_p(\gamma-1)>\varphi/(p-1)$ and $\eta$ is the $p$-adic logarithm of $\gamma$, then $e(\eta z)$ is a normal function on $R_p$ which for rational integers $z$ coincides with $\gamma^z$ and
+LEMMA 5. If $\gamma\in R$, $\gamma\neq1$, $\operatorname{ord}_{\mathfrak p}(\gamma-1)>\varphi/(p-1)$ and $\eta$ is the $\mathfrak p$-adic logarithm of $\gamma$, then $e(\eta z)$ is a normal function on $R_{\mathfrak p}$ which for rational integers $z$ coincides with $\gamma^z$ and
 
 $$
 \tag{22}
-\operatorname{ord}_p\eta=\operatorname{ord}_p(\gamma-1).
+\operatorname{ord}_{\mathfrak p}\eta=\operatorname{ord}_{\mathfrak p}(\gamma-1).
 $$
 
 Remark. We write $e(z)$ instead of $\exp z$, reserving the notation $\exp z$ to its ordinary use.
@@ -546,15 +546,15 @@ Proof. By Theorem 3, Chapter VI of [4], we have
 
 $$
 \tag{23}
-\operatorname{ord}_p\eta>\frac{\varphi}{p-1}.
+\operatorname{ord}_{\mathfrak p}\eta>\frac{\varphi}{p-1}.
 $$
 
-Since for $k\geq1$, $\operatorname{ord}_p k!\leq\varphi\frac{k-1}{p-1}$, we get
+Since for $k\geq1$, $\operatorname{ord}_{\mathfrak p} k!\leq\varphi\frac{k-1}{p-1}$, we get
 
 $$
 \tag{24}
-\operatorname{ord}_p\frac{\eta^k}{k!}\geq
-\operatorname{ord}_p\eta+(k-1)\left(\operatorname{ord}_p\eta-\frac{\varphi}{p-1}\right)
+\operatorname{ord}_{\mathfrak p}\frac{n^k}{k!}\geq
+\operatorname{ord}_{\mathfrak p}\eta+(k-1)\left(\operatorname{ord}_{\mathfrak p}\eta-\frac{\varphi}{p-1}\right)
 \qquad(k\geq1)
 $$
 
@@ -582,27 +582,27 @@ $$
 Since by (23) and (24)
 
 $$
-\operatorname{ord}_p\sum_{k=2}^{\infty}\frac{\eta^k}{k!}>
-\operatorname{ord}_p\eta
+\operatorname{ord}_{\mathfrak p}\sum_{k=2}^{\infty}\frac{\eta^k}{k!}>
+\operatorname{ord}_{\mathfrak p}\eta
 $$
 
 (22) follows.
 
-LEMMA 6. Let $a_1,a_2\in R$, $a_i=a_i''/a_i'$, where $a_i',a_i''$ are integers of $R$,
+LEMMA 6. Let $\alpha_1,\alpha_2\in R$, $\alpha_i=\alpha_i''/\alpha_i'$, where $\alpha_i',\alpha_i''$ are integers of $R$,
 
 $$
 b=\max\left\{\frac{\varphi}{\mu p},
-\log\max\left\{|a_1'a_2'|,\ |a_1'a_2''|,\ |a_2'a_1''|,\ |a_1''a_2''|\right\}\right\}.
+\log\max\left\{\overline{|\alpha_1'\alpha_2'|},\ \overline{|\alpha_1'\alpha_2''|},\ \overline{|\alpha_2'\alpha_1''|},\ \overline{|\alpha_1''\alpha_2''|}\right\}\right\}.
 $$
 
-Suppose that $a_1\neq1$, $\operatorname{ord}_p(a_2-1)\geq\operatorname{ord}_p(a_1-1)>\varphi/(p-1)$, $\eta_i$ is the $p$-adic logarithm of $a_i$ and $\eta_2/\eta_1$ is irrational.
+Suppose that $\alpha_1\neq1$, $\operatorname{ord}_{\mathfrak p}(\alpha_2-1)\geq\operatorname{ord}_{\mathfrak p}(\alpha_1-1)>\varphi/(p-1)$, $\eta_i$ is the $\mathfrak p$-adic logarithm of $\alpha_i$ and $\eta_2/\eta_1$ is irrational.
 
 If a positive integer $q$ satisfies the inequality
 
 $$
 \tag{25}
 q^2-27\mu\varphi^{-2}bpq
-\left(\mu\log 2Hq+\frac{2}{3}\operatorname{ord}_p\eta_1
+\left(\mu\log 2Hq+\frac{2}{3}\operatorname{ord}_{\mathfrak p}\eta_1
 +\frac{2}{3}\mu+\frac{83}{81}\varphi\right)
 -9\mu\varphi^{-1}\log C>0,
 $$
@@ -610,7 +610,7 @@ $$
 where $C$ is the constant of Lemma 3, then
 
 $$
-\operatorname{ord}_p\left(\frac{\eta_2}{\eta_1}-\frac{n_2}{n_1}\right)
+\operatorname{ord}_{\mathfrak p}\left(\frac{\eta_2}{\eta_1}-\frac{n_2}{n_1}\right)
 <\mu bp(q+1)^3.
 $$
 
@@ -627,24 +627,24 @@ $$
 L_{rs}([x_{q_1q_2}])=
 \sum_{q_1=0}^{q}\sum_{q_2=0}^{q}
 x_{q_1q_2}(n_1q_1+n_2q_2)^s
-(a_1'a_2')^{pqr}a_1^{pq_1r}a_2^{pq_2r}
+(\alpha_1'\alpha_2')^{pqr}\alpha_1^{pq_1r}\alpha_2^{pq_2r}
 \qquad(0\leq r<r_0,\ 0\leq s<s_0).
 $$
 
 Since $\mu\varphi^{-1}bp\geq1$ and by (25) $q\geq9\mu\varphi^{-1}bp$ we have $r_0\geq1$, $s_0\geq1$. Since
 
 $$
-(a_1'a_2')^q a_1^{q_1}a_2^{q_2}
-=(a_1'a_2')^{q-\max\{q_1,q_2\}}
-(a_1''a_2'')^{\min\{q_1,q_2\}}
+(\alpha_1'\alpha_2')^q \alpha_1^{q_1}\alpha_2^{q_2}
+=(\alpha_1'\alpha_2')^{q-\max\{q_1,q_2\}}
+(\alpha_1''\alpha_2'')^{\min\{q_1,q_2\}}
 \gamma^{|q_2-q_1|},
 $$
 
-where $\gamma=a_1'a_2''$ or $a_1''a_2'$, we have for all $q_1,q_2\leq q$, $r<r_0$, $s<s_0$
+where $\gamma=\alpha_1'\alpha_2''$ or $\alpha_1''\alpha_2'$, we have for all $q_1,q_2\leq q$, $r<r_0$, $s<s_0$
 
 $$
-\left|(n_1q_1+n_2q_2)^s
-(a_1'a_2')^{pqr}a_1^{pq_1r}a_2^{pq_2r}\right|
+\overline{\left|(n_1q_1+n_2q_2)^s
+(\alpha_1'\alpha_2')^{pqr}\alpha_1^{pq_1r}\alpha_2^{pq_2r}\right|}
 \leq\exp(s_0\log 2Hq+bpqr_0).
 $$
 
@@ -660,7 +660,7 @@ and
 
 $$
 \tag{27}
-0<\max_{q_1,q_2}|B_{q_1q_2}|
+0<\max_{q_1,q_2}\overline{|B_{q_1q_2}|}
 <C^{3/2}(q+1)\exp\left(\frac{1}{2}s_0\log 2Hq+\frac{1}{2}bpqr_0\right).
 $$
 
@@ -669,7 +669,7 @@ Setting
 $$
 Q(r,s)=\sum_{q_1=0}^{q}\sum_{q_2=0}^{q}
 B_{q_1q_2}(n_1q_1+n_2q_2)^s
-a_1^{pq_1r}a_2^{pq_2r}
+\alpha_1^{pq_1r}\alpha_2^{pq_2r}
 \qquad(r,s\text{ integers }\geq0)
 $$
 
@@ -689,7 +689,7 @@ $$Q(r,0)=0 \quad(0\le r<(q+1)^2)$$
 
 has the determinant
 
-$$\det\left[a_1^{pq_1r}a_2^{pq_2r}\right]=\prod_{\langle q_1,q_2\rangle\ne\langle q'_1,q'_2\rangle}\left(a_1^{pq_1}a_2^{pq_2}-a_1^{pq'_1}a_2^{pq'_2}\right),$$
+$$\det\left[\alpha_1^{pq_1r}\alpha_2^{pq_2r}\right]=\prod_{\langle q'_1,q'_2\rangle\ne\langle q_1,q_2\rangle}\left(\alpha_1^{pq_1}\alpha_2^{pq_2}-\alpha_1^{pq'_1}\alpha_2^{pq'_2}\right),$$
 
 which does not vanish as a consequence of the irrationality of $\eta_2/\eta_1$.
 
@@ -702,55 +702,55 @@ $$Q(r_1,s_1)\ne0,\quad\text{where}\quad r_0\le r_1<(q+1)^2,\quad 0\le s_1<s_0. \
 By (27) we find
 
 $$\begin{aligned}
-\left|(a'_1a'_2)^{pqr_1}Q(r_1,s_1)\right|
+\overline{\left|(\alpha'_1\alpha'_2)^{pqr_1}Q(r_1,s_1)\right|}
 &<C^{3/2}(q+1)^3\exp\left(\frac{1}{2}s_0\log 2Hq+\frac{1}{2}bpqr_0\right)\\
-&\quad\times\max_{q_1,q_2}\left|(n_1q_1+n_2q_2)^{s_1}(a'_1a'_2)^{pqr_1}a_1^{pq_1r_1}a_2^{pq_2r_1}\right|\\
+&\quad\times\max_{q_1,q_2}\overline{\left|(n_1q_1+n_2q_2)^{s_1}(\alpha'_1\alpha'_2)^{pqr_1}\alpha_1^{pq_1r_1}\alpha_2^{pq_2r_1}\right|}\\
 &\le C^{3/2}(q+1)^3\exp\left(\frac{3}{2}s_0\log 2Hq+bpq\frac{r_0+2r_1}{2}\right).
 \end{aligned}$$
 
 This inequality together with (29) gives by Lemma 1
 
-$$\operatorname{ord}_p\left((a'_1a'_2)^{pqr_1}Q(r_1,s_1)\right)<\mu\left(\frac{3}{2}\log C(q+1)^2+\frac{3}{2}s_0\log 2Hq+bpq\frac{r_0+2r_1}{2}\right). \tag{30}$$
+$$\operatorname{ord}_{\mathfrak p}\left((\alpha'_1\alpha'_2)^{pqr_1}Q(r_1,s_1)\right)<\mu\left(\frac{3}{2}\log C(q+1)^2+\frac{3}{2}s_0\log 2Hq+bpq\frac{r_0+2r_1}{2}\right). \tag{30}$$
 
 Put now
 
-$$\omega_0=\operatorname{ord}_p\left(\frac{\eta_2}{\eta_1}-\frac{n_2}{n_1}\right),$$
+$$\omega_0=\operatorname{ord}_{\mathfrak p}\left(\frac{\eta_2}{\eta_1}-\frac{n_2}{n_1}\right),$$
 
 $$f_0(z)=\sum_{q_1=0}^q\sum_{q_2=0}^q B_{q_1q_2}e(q_1\eta_1z+q_2\eta_2z).$$
 
-By Lemma 5, $f_0(z)$ is a normal function on $R_p$ and for all integers $r,s\ge0$
+By Lemma 5, $f_0(z)$ is a normal function on $R_{\mathfrak p}$ and for all integers $r,s\ge0$
 
-$$f_0^{(s)}(pr)=\sum_{q_1=0}^q\sum_{q_2=0}^q B_{q_1q_2}(q_1\eta_1+q_2\eta_2)^s a_1^{pq_1r}a_2^{pq_2r}.$$
+$$f_0^{(s)}(pr)=\sum_{q_1=0}^q\sum_{q_2=0}^q B_{q_1q_2}(q_1\eta_1+q_2\eta_2)^s \alpha_1^{pq_1r}\alpha_2^{pq_2r}.$$
 
 Hence
 
 $$\begin{aligned}
-\operatorname{ord}_p\left(\eta_1^{-s}f_0^{(s)}(pr)-n_1^{-s}Q(r,s)\right)
-&=\operatorname{ord}_p\sum_{q_1=0}^q\sum_{q_2=0}^q B_{q_1q_2}\\
+\operatorname{ord}_{\mathfrak p}\left(\eta_1^{-s}f_0^{(s)}(pr)-n_1^{-s}Q(r,s)\right)
+&=\operatorname{ord}_{\mathfrak p}\sum_{q_1=0}^q\sum_{q_2=0}^q B_{q_1q_2}\\
 &\quad\times\left\{\left(q_1+\frac{\eta_2}{\eta_1}q_2\right)^s-\left(q_1+\frac{n_2}{n_1}q_2\right)^s\right\}\\
-&\quad\times a_1^{pq_1r}a_2^{pq_2r}.
+&\quad\times \alpha_1^{pq_1r}\alpha_2^{pq_2r}.
 \end{aligned}$$
 
-If $\operatorname{ord}_p(n_2/n_1)<0$, we have $\omega_0<0$, whence the assertion of the lemma follows. If $\operatorname{ord}_p(n_2/n_1)\ge0$ we get for all $r,s\ge0$
+If $\operatorname{ord}_{\mathfrak p}(n_2/n_1)<0$, we have $\omega_0<0$, whence the assertion of the lemma follows. If $\operatorname{ord}_{\mathfrak p}(n_2/n_1)\ge0$ we get for all $r,s\ge0$
 
-$$\operatorname{ord}_p\left(f_0^{(s)}(pr)-\frac{\eta_1^s}{n_1^s}Q(r,s)\right)\ge\omega_0. \tag{31}$$
+$$\operatorname{ord}_{\mathfrak p}\left(f_0^{(s)}(pr)-\frac{\eta_1^s}{n_1^s}Q(r,s)\right)\ge\omega_0. \tag{31}$$
 
-It follows by (28) that $\operatorname{ord}_p f_0^{(s)}(pr)\ge\omega_0$ $(0\le r<r_1,\ 0\le s<s_0)$ and by Lemma 4
+It follows by (28) that $\operatorname{ord}_{\mathfrak p} f^{(s)}(pr)\ge\omega_0$ $(0\le r<r_1,\ 0\le s<s_0)$ and by Lemma 4
 
-$$\operatorname{ord}_p f_0^{(s_1)}(pr_1)\ge\min\left\{\varphi(r_1s_0-s_1),-\varphi(s_0+s_1)\frac{\log pr_1}{\log p}+\omega_0\right\}.$$
+$$\operatorname{ord}_{\mathfrak p} f^{(s_1)}(pr_1)\ge\min\left\{\varphi(r_1s_0-s_1),-\varphi(s_0+s_1)\frac{\log pr_1}{\log p}+\omega_0\right\}.$$
 
 Applying (31) for $r=r_1$, $s=s_1$, we get
 
-$$\operatorname{ord}_p\frac{\eta_1^{s_1}}{n_1^{s_1}}Q(r_1,s_1)\ge\min\left\{\varphi(r_1s_0-s_1),-\varphi(s_0+s_1)\frac{\log pr_1}{\log p}+\omega_0\right\}$$
+$$\operatorname{ord}_{\mathfrak p}\frac{\eta_1^{s_1}}{n_1^{s_1}}Q(r_1,s_1)\ge\min\left\{\varphi(r_1s_0-s_1),-\varphi(s_0+s_1)\frac{\log pr_1}{\log p}+\omega_0\right\}$$
 
-and since $s_1<s_0$, $\operatorname{ord}_p n_1\ge0$, $\operatorname{ord}_p a'_1a'_2\ge0$
+and since $s_1<s_0$, $\operatorname{ord}_{\mathfrak p} n_1\ge0$, $\operatorname{ord}_{\mathfrak p} \alpha'_1\alpha'_2\ge0$
 
-$$\operatorname{ord}_p\left((a'_1a'_2)^{pqr_1}Q(r_1,s_1)\right)\ge-s_0\operatorname{ord}_p\eta_1+\min\left\{\varphi s_0(r_1-1),-2\varphi s_0\frac{\log pr_1}{\log p}+\omega_0\right\}.$$
+$$\operatorname{ord}_{\mathfrak p}\left((\alpha'_1\alpha'_2)^{pqr_1}Q(r_1,s_1)\right)\ge-s_0\operatorname{ord}_{\mathfrak p}\eta_1+\min\left\{\varphi s_0(r_1-1),-2\varphi s_0\frac{\log pr_1}{\log p}+\omega_0\right\}.$$
 
 The comparison of this inequality with (30) gives
 
 $$\begin{aligned}
--s_0\operatorname{ord}_p\eta_1
+-s_0\operatorname{ord}_{\mathfrak p}\eta_1
 +\min\left\{\varphi s_0(r_1-1),-2\varphi s_0\frac{\log pr_1}{\log p}+\omega_0\right\}\\
 \le\mu\left(\frac{3}{2}\log C(q+1)^2+\frac{3}{2}s_0\log 2Hq+bpq\frac{r_0+2r_1}{2}\right).
 \end{aligned}$$
@@ -765,7 +765,7 @@ $$-\mu bpqr_1-2\varphi s_0\frac{\log pr_1}{\log p}+\omega_0-E\le0, \tag{33}$$
 
 where
 
-$$E=s_0\operatorname{ord}_p\eta_1+\frac{1}{2}\mu\left(3\log C(q+1)^2+3s_0\log 2Hq+bpqr_0\right).$$
+$$E=s_0\operatorname{ord}_{\mathfrak p}\eta_1+\frac{1}{2}\mu\left(3\log C(q+1)^2+3s_0\log 2Hq+bpqr_0\right).$$
 
 We prove that (32) is impossible by showing that
 
@@ -785,7 +785,7 @@ $$
 \begin{aligned}
 &(\varphi s_0-\mu bpq)r_0-\varphi s_0-E\\
 &=(\varphi s_0-\tfrac32\mu bpq)r_0
--\left(\operatorname{ord}_{\mathfrak p}\eta_1+\tfrac32\mu\log 2Hq+\varphi\right)s_0
+-\left(\operatorname{ord}_{\mathfrak p}\eta_1+\tfrac32\log 2Hq+\varphi\right)s_0
 -\tfrac32\mu\log C(q+1)^2\\
 &>\left(\tfrac32\mu bpq-\varphi\right)
 \left(\frac{\varphi q}{9\mu bp}-1\right)\\
@@ -818,25 +818,25 @@ $$
 is an integer of $R$. Further
 
 $$
-|\overline F|\leq\max\{|\alpha'\beta'|,|\alpha''\beta'|\}^N+\max\{|\alpha'\beta'|,|\alpha'\beta''|\}^N<2\exp aN
+\overline{|F|}\leq\max\{\overline{|\alpha'\beta'|},\overline{|\alpha''\beta'|}\}^N+\max\{\overline{|\alpha'\beta'|},\overline{|\alpha'\beta''|}\}^N<2\exp aN
 $$
 
 and by Lemma 1
 
 $$
-\operatorname{ord}_{\mathfrak p}(\alpha^n-\beta^m)\leq\operatorname{ord}_{\mathfrak p}F\leq\mu\log|\overline F|<\mu aN+\mu\log2.
+\operatorname{ord}_{\mathfrak p}(\alpha^n-\beta^m)\leq\operatorname{ord}_{\mathfrak p}F\leq\mu\log\overline{|F|}<\mu aN+\mu\log2.
 $$
 
 Thus the theorem certainly holds if
 
 $$
-\mu aN+\mu\log2\leq10^6\mu^7\varphi^{-2}a^4p^{4e+4}(\log N+\varphi ap^e+2a^{-1})
+\mu aN+\mu\log2\leq10^6\mu^7\varphi^{-2}a^4p^{4\varrho+4}(\log N+\varphi ap^\varrho+2a^{-1})
 $$
 
 and we can assume that
 
 $$
-N>10^6\mu^6\varphi^{-2}a^3p^{4e+4}(\log N+\varphi ap^e+2a^{-1})^3-a^{-1}\log2.
+N>10^6\mu^6\varphi^{-2}a^3p^{4\varrho+4}(\log N+\varphi ap^\varrho+2a^{-1})^3-a^{-1}\log2.
 $$
 
 Now by Minkowski's estimation for $|D|$
@@ -849,25 +849,25 @@ $$
 On the other hand,
 
 $$
-\frac{p^{7e+4}}{(\varrho\log p)^6}\geq\frac{2^{11}}{(\log2)^6}\geq\exp9.
+\frac{p^{7\varrho+4}}{(\varrho\log p)^6}\geq\frac{2^{11}}{(\log2)^6}\geq\exp9.
 $$
 
 Hence
 
 $$
-N>10^6(\nu a)^6\frac{p^{7e+4}}{(\varrho\log p)^6}>\exp23,
+N>10^6(\nu a)^6\frac{p^{7\varrho+4}}{(\varrho\log p)^6}>\exp23,
 $$
 
 $$
-N>10^6\frac{p^{4e+4}}{(\varrho\log p)^6}
-\left(\frac{\nu}{\varphi}\log N+p^e\right)^3
+N>10^6\frac{p^{4\varrho+4}}{(\varrho\log p)^6}
+\left(\frac{\nu}{\varphi}\log N+p^\varrho\right)^3
 >10^6\frac{2^8}{(\log2)^6}\cdot25^3>\exp30,
 $$
 
 $$
 \tag{37}
-\frac{\log N+\varphi ap^e+2a^{-1}}
-{\log(\log N+\varphi ap^e+2a^{-1})}>9.
+\frac{\log N+\varphi ap^\varrho+2a^{-1}}
+{\log(\log N+\varphi ap^\varrho+2a^{-1})}>9.
 $$
 
 If $\alpha^n/\beta^m$ is a root of unity, the theorem follows at once since then by Lemma 1
@@ -877,18 +877,18 @@ $$
 =\operatorname{ord}_{\mathfrak p}(\alpha^n/\beta^m-1)\leq\mu\log2.
 $$
 
-The same inequality holds if only one of $\alpha,\beta$ is a $p$-adic unit. If $\alpha^n/\beta^m$ is not a root of unity and $\alpha,\beta$ are both $p$-adic units, let $\sigma$ be the least non-negative integer such that
+The same inequality holds if only one of $\alpha,\beta$ is a $\mathfrak p$-adic unit. If $\alpha^n/\beta^m$ is not a root of unity and $\alpha,\beta$ are both $\mathfrak p$-adic units, let $\sigma$ be the least non-negative integer such that
 
 $$
-p^\sigma\min\{\operatorname{ord}_{\mathfrak p}(\alpha^{p^\sigma-1}-1),\operatorname{ord}_{\mathfrak p}(\beta^{p^\sigma-1}-1)\}>\frac{\varphi}{p-1}.
+p^\sigma\min\{\operatorname{ord}_{\mathfrak p}(\alpha^{p^\varrho-1}-1),\operatorname{ord}_{\mathfrak p}(\beta^{p^\varrho-1}-1)\}>\frac{\varphi}{p-1}.
 $$
 
 (Such integers exist, since in virtue of Fermat theorem
 
 $$
-x=\operatorname{ord}_{\mathfrak p}(\alpha^{p^\sigma-1}-1)>0
+\kappa=\operatorname{ord}_{\mathfrak p}(\alpha^{p^\varrho-1}-1)>0
 \qquad\text{and}\qquad
-\operatorname{ord}_{\mathfrak p}(\beta^{p^\sigma-1}-1)>0.
+\operatorname{ord}_{\mathfrak p}(\beta^{p^\varrho-1}-1)>0.
 $$
 
 )
@@ -897,52 +897,52 @@ We may assume without loss of generality that
 
 $$
 \tag{38}
-\operatorname{ord}_{\mathfrak p}(\beta^{p^\sigma(p^\sigma-1)}-1)
-\geq\operatorname{ord}_{\mathfrak p}(\alpha^{p^\sigma(p^\sigma-1)}-1)
+\operatorname{ord}_{\mathfrak p}(\beta^{p^\sigma(p^\varrho-1)}-1)
+\geq\operatorname{ord}_{\mathfrak p}(\alpha^{p^\sigma(p^\varrho-1)}-1)
 $$
 
 and set
 
 $$
 \tag{39}
-a_1=\alpha^{p^\sigma(p^\sigma-1)},\qquad
-a_2=\beta^{p^\sigma(p^\sigma-1)}.
+\alpha_1=\alpha^{p^\sigma(p^\varrho-1)},\qquad
+\alpha_2=\beta^{p^\sigma(p^\varrho-1)}.
 $$
 
 We have
 
 $$
-\frac{a_1-1}{\alpha^{p^\sigma-1}-1}
-\equiv(\alpha^{p^\sigma-1}-1)^{p^\sigma-1}\mod p,
+\frac{\alpha_1-1}{\alpha^{p^\varrho-1}-1}
+\equiv(\alpha^{p^\varrho-1}-1)^{p^\sigma-1}\mod p,
 $$
 
 thus by the choice of $\sigma$ and (38)
 
 $$
-\operatorname{ord}_p(a_2-1)\geq\operatorname{ord}_p(a_1-1)\geq
-\min\{p^\sigma\kappa,\varphi+\kappa\}>\frac{\varphi}{p-1}.
+\operatorname{ord}_{\mathfrak p}(\alpha_2-1)\geq\operatorname{ord}_{\mathfrak p}(\alpha_1-1)\geq
+\min\{p^\sigma\kappa,\varphi+\kappa)>\frac{\varphi}{p-1}.
 \tag{40}
 $$
 
-Let $\eta_i$ be the $p$-adic logarithm of $a_i$, $\eta$ the $p$-adic logarithm of $a_1^n a_2^{-m}$. Since $a_1^n/a_2^m$ is not a root of unity we have $\eta\neq0$ and by (40) $\eta_1\neq0$, hence by Lemma 5
+Let $\eta_i$ be the $\mathfrak p$-adic logarithm of $\alpha_i$, $\eta$ the $\mathfrak p$-adic logarithm of $\alpha_1^n \alpha_2^{-m}$. Since $\alpha^n/\beta^m$ is not a root of unity we have $\eta\neq0$ and by (40) $\eta_1\neq0$, hence by Lemma 5
 
 $$
 \begin{aligned}
-\operatorname{ord}_p(\alpha^n-\beta^m)
-&\leq\operatorname{ord}_p(a_1^n-a_2^m)
-=\operatorname{ord}_p(a_1^n a_2^{-m}-1)\\
-&=\operatorname{ord}_p\eta
-=\operatorname{ord}_p(n\eta_1-m\eta_2)
-=\operatorname{ord}_p\eta_1+
-\operatorname{ord}_p\left(n-m\frac{\eta_2}{\eta_1}\right).
+\operatorname{ord}_{\mathfrak p}(\alpha^n-\beta^m)
+&\leq\operatorname{ord}_{\mathfrak p}(\alpha_1^n-\alpha_2^m)
+=\operatorname{ord}_{\mathfrak p}(\alpha_1^n \alpha_2^{-m}-1)\\
+&=\operatorname{ord}_{\mathfrak p}\eta
+=\operatorname{ord}_{\mathfrak p}(n\eta_1-m\eta_2)
+=\operatorname{ord}_{\mathfrak p}\eta_1+
+\operatorname{ord}_{\mathfrak p}\left(n-m\frac{\eta_2}{\eta_1}\right).
 \end{aligned}
 \tag{41}
 $$
 
-In order to estimate $\operatorname{ord}_p\eta_1$ we notice that
+In order to estimate $\operatorname{ord}_{\mathfrak p}\eta_1$ we notice that
 
 $$
-a_1=\frac{a_1''}{a_1'},\qquad a_2=\frac{a_2''}{a_2'}.
+\alpha_1=\frac{\alpha_1''}{\alpha_1'},\qquad \alpha_2=\frac{\alpha_2''}{\alpha_2'}.
 \tag{42}
 $$
 
@@ -950,10 +950,10 @@ where
 
 $$
 \begin{aligned}
-a_1'&=\alpha'^{p^\sigma(p^\sigma-1)},&
-a_1''&=\alpha''^{p^\sigma(p^\sigma-1)},\\
-a_2'&=\beta'^{p^\sigma(p^\sigma-1)},&
-a_2''&=\beta''^{p^\sigma(p^\sigma-1)}.
+\alpha_1'&=\alpha'^{p^\sigma(p^\varrho-1)},&
+\alpha_1''&=\alpha''^{p^\sigma(p^\varrho-1)},\\
+\alpha_2'&=\beta'^{p^\sigma(p^\varrho-1)},&
+\alpha_2''&=\beta''^{p^\sigma(p^\varrho-1)}.
 \end{aligned}
 \tag{43}
 $$
@@ -961,8 +961,8 @@ $$
 are integers of $R$. We have
 
 $$
-b=\log\max\{|eD|^{1/\nu^2},|a_1'a_2'|,|a_1'a_2''|,|a_1''a_2'|,|a_1''a_2''|\}
-\leq p^\sigma(p^\sigma-1)a
+b=\log\max\{|eD|^{1/\nu^2},\overline{|\alpha_1'\alpha_2'|},\overline{|\alpha_1'\alpha_2''|},\overline{|\alpha_1''\alpha_2'|},\overline{|\alpha_1''\alpha_2''|}\}
+\leq p^\sigma(p^\varrho-1)a
 $$
 
 and since by the choice of $\sigma$
@@ -974,32 +974,32 @@ $$
 it follows that
 
 $$
-b\leq2\varphi(p^\sigma-1)a.
+b\leq2\varphi(p^\varrho-1)a.
 \tag{44}
 $$
 
-If $a_2=1$ we have by Lemma 5, Lemma 1, (42) and (43)
+If $\alpha_2=1$ we have by Lemma 5, Lemma 1, (42) and (43)
 
 $$
 \begin{aligned}
-\operatorname{ord}_p\eta_1
-&=\operatorname{ord}_p(a_1-1)
-\leq\operatorname{ord}_p(a_1''-a_1')a_2'\\
-&\leq\mu\log|(a_1''-a_1')a_2'|
+\operatorname{ord}_{\mathfrak p}\eta_1
+&=\operatorname{ord}_{\mathfrak p}(\alpha_1-1)
+\leq\operatorname{ord}_{\mathfrak p}(\alpha_1''-\alpha_1')\alpha_2'\\
+&\leq\mu\log\overline{|(\alpha_1''-\alpha_1')\alpha_2'|}
 \leq\mu\log2+\mu b.
 \end{aligned}
 \tag{45}
 $$
 
-If $a_2\neq1$ we have similarly
+If $\alpha_2\neq1$ we have similarly
 
 $$
 \begin{aligned}
-\operatorname{ord}_p\eta_1
-&\leq\frac12\operatorname{ord}_p\eta_1\eta_2
-=\frac12\operatorname{ord}_p(a_1-1)(a_2-1)\\
-&\leq\frac12\operatorname{ord}_p(a_1''-a_1')(a_2''-a_2')
-\leq\frac12\mu\log|(a_1''-a_1')(a_2''-a_2')|\\
+\operatorname{ord}_{\mathfrak p}\eta_1
+&\leq\frac12\operatorname{ord}_{\mathfrak p}\eta_1\eta_2
+=\frac12\operatorname{ord}_{\mathfrak p}(\alpha_1-1)(\alpha_2-1)\\
+&\leq\frac12\operatorname{ord}_{\mathfrak p}(\alpha_1''-\alpha_1')(\alpha_2''-\alpha_2')
+\leq\frac12\mu\log\overline{|(\alpha_1''-\alpha_1')(\alpha_1''-\alpha_2')|}\\
 &\leq\mu\log2+\frac12\mu b.
 \end{aligned}
 \tag{46}
@@ -1008,15 +1008,15 @@ $$
 It follows from (44), (45) and (46) that
 
 $$
-\operatorname{ord}_p\eta_1\leq
+\operatorname{ord}_{\mathfrak p}\eta_1\leq
 \begin{cases}
-\mu\log2+2\mu\varphi(p^\sigma-1)a&\text{if }a_2=1,\\
-\mu\log2+\mu\varphi(p^\sigma-1)a&\text{if }a_2\neq1.
+\mu\log2+2\mu\varphi(p^\varrho-1)a&\text{if }\alpha_2=1,\\
+\mu\log2+\mu\varphi(p^\varrho-1)a&\text{if }\alpha_2\neq1.
 \end{cases}
 \tag{47}
 $$
 
-In order to estimate $\operatorname{ord}_p\left(n-m\frac{\eta_2}{\eta_1}\right)$ and to complete the proof we distinguish two cases:
+In order to estimate $\operatorname{ord}_{\mathfrak p}\left(n-m\frac{\eta_2}{\eta_1}\right)$ and to complete the proof we distinguish two cases:
 
 I. $m\eta_2/\eta_1$ is rational,
 
@@ -1025,22 +1025,22 @@ II. $m\eta_2/\eta_1$ is irrational.
 I. If $m\eta_2=0$ we have
 
 $$
-\operatorname{ord}_p\left(n-m\frac{\eta_2}{\eta_1}\right)
-=\operatorname{ord}_p n\leq\mu\log N.
+\operatorname{ord}_{\mathfrak p}\left(n-m\frac{\eta_2}{\eta_1}\right)
+=\operatorname{ord}_{\mathfrak p} n\leq\mu\log N.
 \tag{48}
 $$
 
 If $m\eta_2\neq0$, let $\eta_2/\eta_1=u_2/u_1$, where $u_1,u_2$ are rational integers and $(u_1,u_2)=1$. By Lemma 5 we have
 
 $$
-a_1^{u_2}=e(u_2\eta_1)=e(u_1\eta_2)=a_2^{u_1},
+\alpha_1^{u_2}=e(u_2\eta_1)=e(u_1\eta_2)=\alpha_2^{u_1},
 $$
 
 hence by (39)
 
 $$
-\alpha^{p^\sigma(p^\sigma-1)u_2}
-=\beta^{p^\sigma(p^\sigma-1)u_1}.
+\alpha^{p^\sigma(p^\varrho-1)u_2}
+=\beta^{p^\sigma(p^\varrho-1)u_1}.
 \tag{49}
 $$
 
@@ -1054,10 +1054,10 @@ Hence by Lemma 1
 
 $$
 \begin{aligned}
-\operatorname{ord}_p\left(n-m\frac{\eta_2}{\eta_1}\right)
-&=\operatorname{ord}_p\left(n-m\frac{u_2}{u_1}\right)
-\leq\operatorname{ord}_p(nu_1-mu_2)\\
-&\leq\mu\log|nu_1-mu_2|
+\operatorname{ord}_{\mathfrak p}\left(n-m\frac{\eta_2}{\eta_1}\right)
+&=\operatorname{ord}_{\mathfrak p}\left(n-m\frac{u_2}{u_1}\right)
+\leq\operatorname{ord}_{\mathfrak p}(nu_1-mu_2)\\
+&\leq\mu\log\overline{|nu_1-mu_2|}
 \leq\mu\log N+\mu\log\nu a(2^{\nu+4}+1)\\
 &\leq\mu\log N+\mu\log\nu a+\mu(\nu+3).
 \end{aligned}
@@ -1067,8 +1067,8 @@ $$
 It follows from (41), (47), (48) and (50) that in the present case
 
 $$
-\operatorname{ord}_p(\alpha^n-\beta^m)
-\leq\mu\log2+2\mu\varphi(p^\sigma-1)a+\mu\log N+\mu\log\nu a+\mu(\nu+3).
+\operatorname{ord}_{\mathfrak p}(\alpha^n-\beta^m)
+\leq\mu\log2+2\mu\varphi(p^\varrho-1)a+\mu\log N+\mu\log\nu a+\mu(\nu+3).
 $$
 
 This implies the theorem in view of (36).
@@ -1076,50 +1076,50 @@ This implies the theorem in view of (36).
 II. Since $m\neq0$ we have
 
 $$
-\operatorname{ord}_p\left(n-m\frac{\eta_2}{\eta_1}\right)
-=\operatorname{ord}_p\left(\frac{\eta_2}{\eta_1}-\frac{n}{m}\right)
-+\operatorname{ord}_p m.
+\operatorname{ord}_{\mathfrak p}\left(n-m\frac{\eta_2}{\eta_1}\right)
+=\operatorname{ord}_{\mathfrak p}\left(\frac{\eta_2}{\eta_1}-\frac{n}{m}\right)
++\operatorname{ord}_{\mathfrak p} m.
 \tag{51}
 $$
 
-$a_1$ and $a_2$ satisfy the assumptions of Lemma 6 and we can apply that lemma with $n_1=m$, $n_2=n$, $H=N$. We set
+$\alpha_1$ and $\alpha_2$ satisfy the assumptions of Lemma 6 and we can apply that lemma with $n_1=m$, $n_2=n$, $H=N$. We set
 
 $$
-q=\left[78\mu^2\varphi^{-1}ap^{e+1}
-\left(\log N+\varphi ap^e+2a^{-1}\right)\right]+1
->156\mu^2\varphi^{-1}p^{e+1}.
+q=\left[78\mu^2\varphi^{-1}ap^{\varrho+1}
+\left(\log N+\varphi ap^\varrho+2a^{-1}\right)\right]+1
+>156\mu^2\varphi^{-1}p^{\varrho+1}.
 \tag{52}
 $$
 
 To show that $q$ satisfies inequality (25) we proceed as follows. By (47) we have
 
 $$
-\mu\log 2+\frac{2}{3}\operatorname{ord}_p\eta_1+\frac{83}{81}\varphi+\frac{2}{3}\mu
-<\frac{5}{3}\mu\log 2+\frac{2}{3}\mu\varphi(p^e-1)a+\frac{83}{81}\varphi+\frac{2}{3}\mu
-\leq\mu(\varphi ap^e+2a^{-1}).
+\mu\log 2+\frac{2}{3}\operatorname{ord}_{\mathfrak p}\eta_1+\frac{83}{81}\varphi+\frac{2}{3}\mu
+<\frac{5}{3}\mu\log 2+\frac{2}{3}\mu\varphi(p^\varrho-1)a+\frac{83}{81}\varphi+\frac{2}{3}\mu
+\leq\mu(\varphi ap^\varrho+2a^{-1}).
 $$
 
 Hence by (44)
 
 $$
 \begin{aligned}
-q-27\mu\varphi^{-2}bp\left(\mu\log 2Nq+\frac{2}{3}\operatorname{ord}_p\eta_1+\frac{83}{81}\varphi+\frac{2}{3}\mu\right)
-&\geq q-54\mu^2\varphi^{-1}ap^{e+1}(\log N+\varphi ap^e+2a^{-1})\\
-&\quad-54\mu^2\varphi^{-1}ap^{e+1}\log q.
+q-27\mu\varphi^{-2}bp\left(\mu\log 2N+\frac{2}{3}\operatorname{ord}_{\mathfrak p}\eta_1+\frac{83}{81}\varphi+\frac{2}{3}\mu\right)
+&\geq q-54\mu^2\varphi^{-1}ap^{\varrho+1}(\log N+\varphi ap^\varrho+2a^{-1})\\
+&\quad-54\mu^2\varphi^{-1}ap^{\varrho+1}\log q.
 \end{aligned}\tag{53}
 $$
 
-Since $x-t\log x$ is an increasing function for $x>t$ and $q>54\mu^2\varphi^{-1}ap^{e+1}$ we have by (37)
+Since $x-t\log x$ is an increasing function for $x>t$ and $q>54\mu^2\varphi^{-1}ap^{\varrho+1}$ we have by (37)
 
 $$
 \begin{aligned}
-\frac{q}{\mu^2\varphi^{-1}ap^{e+1}}-54(\log N+\varphi ap^e+2a^{-1})-54\log q
-&>78(\log N+\varphi ap^e+2a^{-1})-54(\log N+\varphi ap^e+2a^{-1})\\
-&\quad-54\log78\mu^2\varphi^{-1}ap^{e+1}-54\log(\log N+\varphi ap^e+2a^{-1})\\
-&>24(\log N+\varphi ap^e+2a^{-1})-54\log78\mu^2\varphi^{-1}ap^{e+1}\\
-&\quad-\frac{54}{9}(\log N+\varphi ap^e+2a^{-1})\\
-&>18\log N+36a^{-1}-54\log78\mu^2\varphi^{-1}ap^{e+1}\\
-&>18\log\frac{N}{(78\mu^2\varphi^{-1}ap^{e+1})^3}+36a^{-1}>18a^{-1}(a+2).
+\frac{q}{\mu^2\varphi^{-1}ap^{\varrho+1}}-54(\log N+\varphi ap^\varrho+2a^{-1})-54\log q
+&>78(\log N+\varphi ap^\varrho+2a^{-1})-54(\log N+\varphi ap^\varrho+2a^{-1})\\
+&\quad-54\log78\mu^2\varphi^{-1}ap^{\varrho+1}-54\log(\log N+\varphi ap^\varrho+2a^{-1})\\
+&>24(\log N+\varphi ap^\varrho+2a^{-1})-54\log78\mu^2\varphi^{-1}ap^{\varrho+1}\\
+&\quad-\frac{54}{9}(\log N+\varphi ap^\varrho+2a^{-1})\\
+&>18\log N+36a^{-1}-54\log78\mu^2\varphi^{-1}ap^{\varrho+1}\\
+&>18\log\frac{N}{(78\mu^2\varphi^{-1}ap^{\varrho+1})^3}+36a^{-1}>18a^{-1}(a+2).
 \end{aligned}\tag{54}
 $$
 
@@ -1127,7 +1127,7 @@ On the other hand, by Lemma 3
 
 $$
 \log C<\frac{5}{2}\nu\log\nu+\frac{1}{2}\log|D|
-\leq\frac{5}{3}\nu\log\nu+\frac{1}{2}\nu^2a
+\leq\frac{5}{2}\nu\log\nu+\frac{1}{2}\nu^2a
 \leq\frac{1}{2}\nu^2(a+2).\tag{55}
 $$
 
@@ -1135,36 +1135,36 @@ It follows from (51), (52), (53) and (54) that
 
 $$
 \begin{aligned}
-q^2-27\mu\varphi^{-2}bpq\left(\mu\log 2Nq+\frac{2}{3}\operatorname{ord}_p\eta_1+\frac{83}{81}\varphi+\frac{2}{3}\mu\right)-9\mu\varphi^{-1}\log C
-&>156\mu^2\varphi^{-1}p^{e+1}\cdot18\mu^2\varphi^{-1}p^{e+1}(a+2)\\
+q^2-27\mu\varphi^{-2}bpq\left(\mu\log 2Nq+\frac{2}{3}\operatorname{ord}_{\mathfrak p}\eta_1+\frac{83}{81}\varphi+\frac{2}{3}\mu\right)-9\mu\varphi^{-1}\log C
+&>156\mu^2\varphi^{-1}p^{\varrho+1}\cdot18\mu^2\varphi^{-1}p^{\varrho+1}(a+2)\\
 &\quad-9\mu\varphi^{-1}\cdot\frac{1}{2}\nu^2(a+2)\\
-&=\frac{9}{2}\mu\varphi^{-1}(a+2)(624\mu^3\varphi^{-1}p^{2e+2}-\nu^2)\\
+&=\frac{9}{2}\mu\varphi^{-1}(a+2)(624\mu^3\varphi^{-1}p^{2\varrho+2}-\nu^2)\\
 &=\frac{9}{2}\mu\varphi^{-1}(a+2)\nu^2
-\left(624\nu\varphi^{-1}\frac{p^{2e+2}}{(\varrho\log p)^3}-1\right)>0.
+\left(624\nu\varphi^{-1}\frac{p^{2\varrho+2}}{(\varrho\log p)^3}-1\right)>0.
 \end{aligned}
 $$
 
 Since the inequality (25) is satisfied we infer by Lemma 6 and (44) that
 
 $$
-\operatorname{ord}_p\left(\frac{\eta_2}{\eta_1}-\frac{n}{m}\right)
-\leq\mu bp(q+1)^3\leq2\mu\varphi ap^{e+1}(q+1)^3.\tag{56}
+\operatorname{ord}_{\mathfrak p}\left(\frac{\eta_2}{\eta_1}-\frac{n}{m}\right)
+\leq\mu bp(q+1)^3\leq2\mu\varphi ap^{\varrho+1}(q+1)^3.\tag{56}
 $$
 
 However clearly
 
 $$
-q+1\leq79\mu^2\varphi^{-1}ap^{e+1}(\log N+\varphi ap^e+2a^{-1}).\tag{57}
+q+1\leq79\mu^2\varphi^{-1}ap^{\varrho+1}(\log N+\varphi ap^\varrho+2a^{-1}).\tag{57}
 $$
 
 and it follows from (41), (47), (51), (56) and (57) that
 
 $$
 \begin{aligned}
-\operatorname{ord}_p(a^n-\beta^m)
-&\leq\mu\log2+\mu\varphi p^ea+\log N\\
-&\quad+2\cdot79^3\mu^7\varphi^{-2}a^4p^{4e+4}(\log N+\varphi ap^e+2a^{-1})^3\\
-&<10^6\mu^7\varphi^{-2}a^4p^{4e+4}(\log N+\varphi ap^e+2a^{-1})^3.
+\operatorname{ord}_{\mathfrak p}(\alpha^n-\beta^m)
+&\leq\mu\log2+\mu\varphi p^\varrho a+\log N\\
+&\quad+2\cdot79^3\mu^7\varphi^{-2}a^4p^{4\varrho+4}(\log N+\varphi ap^\varrho+2a^{-1})^3\\
+&<10^6\mu^7\varphi^{-2}a^4p^{4\varrho+4}(\log N+\varphi ap^\varrho+2a^{-1})^3.
 \end{aligned}
 $$
 
@@ -1187,7 +1187,7 @@ then
 $$
 |f^{(s_1)}(r_1)|\leq e^{r_1s_0+s_1\log s_1}
 \left(\frac{e^{\lambda_1}}{\lambda_0}
-\left(\frac{\lambda_0}{s_0}\right)^{r_1s_0}r_1^{s_0}+M\right).
+\left(\frac{\lambda_0}{s_0}\right)^{r_1s_0}r_1^{2s_0}+M\right).
 $$
 
 Proof. We have in virtue of Lagrange's interpolation formula
@@ -1195,7 +1195,7 @@ Proof. We have in virtue of Lagrange's interpolation formula
 $$
 \begin{aligned}
 f(z)&=\frac{1}{2\pi i}\int_{\Gamma_0}\frac{f(\xi)}{\xi-z}
-\left(\frac{z(z-1)\cdots(z-r_1+1)}{\xi(\xi-1)\cdots(\xi-r_1+1)}\right)^{s_0}\,d\xi-\\
+\left(\frac{z(z-1)\cdots(z-r_1+1)}{\xi(\xi-1)\cdots(\xi-r_1+1)}\right)^{s_0}\,d\xi\\
 &\quad-\sum_{r=0}^{r_1-1}\sum_{s=0}^{s_0-1}\frac{f^{(s)}(r)}{s!\,2\pi i}
 \int_{\Gamma_{r+1}}\frac{(\xi-r)^s}{\xi-z}
 \left(\frac{z(z-1)\cdots(z-r_1+1)}{\xi(\xi-1)\cdots(\xi-r_1+1)}\right)^{s_0}\,d\xi,
@@ -1311,10 +1311,10 @@ $$
 |f^{(s_1)}(r_1)|\leq2^{s_1}s_1!\max_{z\in\Delta}|f(z)|\leq e^{r_1s_0+s_1\log s_1}\left(\frac{e^{\lambda_1}}{\lambda_0}\left(\frac{\lambda_0}{s_0}\right)^{r_1s_0}r_1^{2s_0}+M\right),\quad\text{q.e.d.}
 $$
 
-LEMMA 8. Let $a_1,a_2\in R$, $a_i=a_i''/a_i'$, where $a_i',a_i''$ are integers of $R$, $a_1a_2\neq0$, $\eta_i$ be any complex logarithm of $a_i$ such that $0<|\eta_1|\geq|\eta_2|$ and
+LEMMA 8. Let $\alpha_1,\alpha_2\in R$, $\alpha_i=\alpha_i''/\alpha_i'$, where $\alpha_i',\alpha_i''$ are integers of $R$, $\alpha_1\alpha_2\neq0$, $\eta_i$ be any complex logarithm of $\alpha_i$ such that $0<|\eta_1|\geq|\eta_2|$ and
 
 $$
-c=\max\left\{\frac{1}{\nu},\frac{|\eta_1|}{\nu},\frac{|\eta_1+\eta_2|}{\nu},\log\max\left\{|a_1'a_2'|,|a_1'a_2''|,|a_1''a_2'|,|a_1''a_2''|\right\}\right\}.
+c=\max\left\{\frac{1}{\nu},\frac{|\eta_1|}{\nu},\frac{|\eta_1+\eta_2|}{\nu},\log\max\left\{\overline{|\alpha_1'\alpha_2'|},\overline{|\alpha_1'\alpha_2''|},\overline{|\alpha_1''\alpha_2'|},\overline{|\alpha_1''\alpha_2''|}\right\}\right\}.
 $$
 
 Suppose that $\eta_1=2\pi i$, $\eta_2/\eta_1$ is irrational or $\eta_1,\eta_2,2\pi i$ are rationally independent. If $H>|\eta_1|$ and a positive integer $q$ satisfies the inequalities
@@ -1349,7 +1349,7 @@ $$
 and since $0<r_0s_0\leq\frac{1}{3}q^2$ we find, like in the proof of Lemma 6, integers $C_{q_1q_2}$ of $R$ ($0\leq q_1\leq q$, $0\leq q_2\leq q$) such that
 
 $$
-0<\max_{q_1,q_2}|C_{q_1q_2}|<C^{3/2}(q+1)\exp\left(\frac{1}{2}s_0\log 2Hq+\frac{1}{2}cqr_0\right)
+0<\max_{q_1,q_2}\overline{|C_{q_1q_2}|}<C^{3/2}(q+1)\exp\left(\frac{1}{2}s_0\log 2Hq+\frac{1}{2}cqr_0\right)
 \tag{61}
 $$
 
@@ -1362,10 +1362,10 @@ $$
 where for all $r,s\geq0$
 
 $$
-P(r,s)=\sum_{q_1=0}^q\sum_{q_2=0}^q C_{q_1q_2}(n_1q_1+n_2q_2)^s a_1^{q_1r}a_2^{q_2r}.
+P(r,s)=\sum_{q_1=0}^q\sum_{q_2=0}^q C_{q_1q_2}(n_1q_1+n_2q_2)^s \alpha_1^{q_1r}\alpha_2^{q_2r}.
 $$
 
-Consider first the case $\eta_1=2\pi i$; $a_1=1$. It is impossible that
+Consider first the case $\eta_1=2\pi i$; $\alpha_1=1$. It is impossible that
 
 $$
 P(r,s)=0\quad\text{for}\quad 0\leq r\leq q,\quad 0\leq s<s_0.
@@ -1374,8 +1374,8 @@ $$
 since $q < s_0$ and already the system of $(q+1)^2$ linear equations for $C_{q_1q_2}: P(r,s)=0$ for $0 \leq r \leq q$, $0 \leq s \leq q$ has the determinant
 
 $$
-\det[(n_1q_1+n_2q_2)^s a_2^{q_2r}]
-= \prod_{q_2\ne q'_2}(a_2^{q_2}-a_2^{q'_2})
+\det[(n_1q_1+n_2q_2)^s \alpha_2^{q_2r}]
+= \prod_{q_2\ne q'_2}(\alpha_2^{q_2}-\alpha_2^{q'_2})
 \prod_{q_2=0}^{q}\prod_{q_1\ne q'_1}(n_1q_1-n_1q'_1),
 $$
 
@@ -1418,9 +1418,9 @@ By (61) we get
 
 $$
 \begin{aligned}
-\left|(a'_1a'_2)^{qr_1}P(r_1,s_1)\right|
+\overline{\left|(\alpha'_1\alpha'_2)^{qr_1}P(r_1,s_1)\right|}
 &\leq e^{\lambda_1}\max_{q_1,q_2}
-\left|(n_1q_1+n_2q_2)^{s_1}(a'_1a'_2)^{qr_1}a_1^{q_1r_1}a_2^{q_2r_1}\right|\\
+\overline{\left|(n_1q_1+n_2q_2)^{s_1}(\alpha'_1\alpha'_2)^{qr_1}\alpha_1^{q_1r_1}\alpha_2^{q_2r_1}\right|}\\
 &\leq \exp(\lambda_1+s_0\log 2Hq+cqr_1).
 \end{aligned}
 $$
@@ -1428,7 +1428,7 @@ $$
 Hence by (63) and Lemma 1
 
 $$
-\log\left|(a'_1a'_2)^{qr_1}P(r_1,s_1)\right|
+\log\left|(\alpha'_1\alpha'_2)^{qr_1}P(r_1,s_1)\right|
 >-(\nu-1)(\lambda_1+s_0\log 2Hq+cqr_1).
 \tag{67}
 $$
@@ -1464,9 +1464,9 @@ $$
 \eta_1^{-s}f_1^{(s)}(r)-n_1^{-s}P(r,s)
 &=e^{-\omega_1}\frac{d}{dx}
 \left(\sum_{q_1=0}^{q}\sum_{q_2=0}^{q}
-C_{q_1q_2}(q_1+xq_2)^s a_1^{q_1r}a_2^{q_2r}\right)\bigg|_{x=x_{rs}}\\
+C_{q_1q_2}(q_1+xq_2)^s \alpha_1^{q_1r}\alpha_2^{q_2r}\right)\bigg|_{x=x_{rs}}\\
 &=e^{-\omega_1}\sum_{q_1=0}^{q}\sum_{q_2=0}^{q}
-C_{q_1q_2}s q_2(q_1+x_{rs}q_2)^{s-1}a_1^{q_1r}a_2^{q_2r}.
+C_{q_1q_2}s q_2(q_1+x_{rs}q_2)^{s-1}\alpha_1^{q_1r}\alpha_2^{q_2r}.
 \end{aligned}
 $$
 
@@ -1475,7 +1475,7 @@ If $|x_{rs}|>1$ we get
 $$
 |n_2/n_1|>1\geq|\eta_2/\eta_1|
 \quad\text{and}\quad
-|\eta_2/\eta_1-n_2/n_1|>1/|\eta_1|\geq1/H,
+|\eta_2/\eta_1-n_2/n_1|>1/|n_1|\geq1/H,
 $$
 
 whence (60) follows in view of (58) and (59).
@@ -1484,7 +1484,7 @@ If $|x_{rs}|\leq1$ we get by (61) and (66)
 
 $$
 \left|f_1^{(s)}(r)-\frac{\eta_1^s}{n_1^s}P(r,s)\right|
-\leq \exp(\nu cs-\omega_1+\lambda_1+s\log eq+qr(c-\log|a'_1a'_2|)).
+\leq \exp(\nu cs-\omega_1+\lambda_1+s\log eq+qr(c-\log|\alpha'_1\alpha'_2|)).
 \tag{68}
 $$
 
@@ -1492,7 +1492,7 @@ It follows from (62) and (68) that for all $r<r_1$ and $s<s_0$
 
 $$
 |f_1^{(s)}(r)|
-\leq \exp(-\omega_1+\lambda_1+s_0(\log eq+\nu c)+qr_1(c-\log|a'_1a'_2|)).
+\leq \exp(-\omega_1+\lambda_1+s_0(\log eq+\nu c)+qr_1(c-\log|\alpha'_1\alpha'_2|)).
 $$
 
 The numbers $r_1$ and $s_0$ satisfy the assumptions of Lemma 7 since by (58)
@@ -1509,7 +1509,7 @@ $$
 \leq{}&\exp(r_1s_0+s_1\log s_1)\left(
 \frac{\exp\lambda_1}{\nu cq}
 \left(\frac{\nu cq}{s_0}\right)^{r_1s_0}r_1^{2s_0}\right.\\
-&\left.\qquad+\exp(-\omega_1+\lambda_1+s_0(\log eq+\nu c)+qr_1(c-\log|a'_1a'_2|))\right).
+&\left.\qquad+\exp(-\omega_1+\lambda_1+s_0(\log eq+\nu c)+qr_1(c-\log|\alpha'_1\alpha'_2|))\right).
 \end{aligned}
 $$
 
@@ -1521,9 +1521,9 @@ $$
 \leq{}&3\exp\max\Bigg\{
 r_1s_0+s_1\log s_1+\lambda_1+r_1s_0\log\frac{\nu cq}{s_0}+2s_0\log r_1,\\
 & r_1s_0+s_1\log s_1+\omega_1+\lambda_1+s_0(\log eq+\nu c)
-+qr_1(c-\log|a'_1a'_2|),\\
++qr_1(c-\log|\alpha'_1\alpha'_2|),\\
 & \nu cs_1-\omega_1+\lambda_1+s_1\log eq
-+qr_1(c-\log|a'_1a'_2|)
++qr_1(c-\log|\alpha'_1\alpha'_2|)
 \Bigg\}.
 \end{aligned}
 \tag{69}
@@ -1542,13 +1542,13 @@ It follows from (69) and (70) that
 
 $$
 \begin{aligned}
-\log |(a'_1a'_2)^{q r_1}P(r_1,s_1)|
-&<q r_1\log |a'_1a'_2|+s_0\log\frac{H}{|\eta_1|}+\log3+r_1s_0+s_0\log s_0+\lambda_1\\
-&\quad+\max\left\{s_0\left(r_1\log\frac{\nu c q}{s_0}+2\log r_1\right),-\omega_1+q r_1(c-\log|a'_1a'_2|)+s_0(\log e q+\nu c)\right\}.
+\log |(\alpha'_1\alpha'_2)^{q r_1}P(r_1,s_1)|
+&<q r_1\log |\alpha'_1\alpha'_2|+s_0\log\frac{H}{|\eta_1|}+\log3+r_1s_0+s_0\log s_0+\lambda_1\\
+&\quad+\max\left\{s_0\left(r_1\log\frac{\nu c q}{s_0}+2\log r_1\right),-\omega_1+q r_1(c-\log|\alpha'_1\alpha'_2|)+s_0(\log e q+\nu c)\right\}.
 \end{aligned}
 $$
 
-Since $\log|a'_1a'_2|<c$, the comparison of this inequality with (67) gives
+Since $\log|\alpha'_1\alpha'_2|<c$, the comparison of this inequality with (67) gives
 
 $$
 \begin{aligned}
@@ -1611,8 +1611,8 @@ $$
 &\quad+s_0\left(\frac{3}{2}\nu\log2Hq+\log\frac{s_0r_0^2}{2|\eta_1|q}\right)+\frac{3}{2}\nu\log C(q+1)^2+\log3\\
 &<\left(\frac{q}{24\nu c}-1\right)\left(\frac{3}{2}\nu c q-(8\nu c q-1)\left(\log8-1-\frac{1}{8\nu c q-1}\right)\right)\\
 &\quad+8\nu c q\left(\frac{3}{2}\nu\log2Hq+\log\frac{q^2}{144|\eta_1|\nu c}+\frac{3}{8}\nu\right)+\frac{3}{2}\nu\log C+\log3\\
-&\leq-\frac{81\log8-9,5}{24}q^2+\nu c q(12\nu\log2Hq-8\log|\eta_1|+16\log q+3\nu)+\frac{3}{2}\nu\log C\\
-&=-\frac{81\log8-9,5}{24}\left(q^2-40,4\nu c q\left(\nu\log2Hq-\frac{2}{3}\log|\eta_1|+\frac{4}{3}\log q+\frac{1}{4}\nu\right)-6\nu\log C\right).
+&\leq-\frac{8\log8-9,5}{24}q^2+\nu c q(12\nu\log2Hq-8\log|\eta_1|+16\log q+3\nu)+\frac{3}{2}\nu\log C\\
+&=-\frac{8\log8-9,5}{24}\left(q^2-40,4\nu c q\left(\nu\log2Hq-\frac{2}{3}\log|\eta_1|+\frac{4}{3}\log q+\frac{1}{4}\nu\right)-6\nu\log C\right).
 \end{aligned}
 $$
 
@@ -1645,35 +1645,35 @@ $$
 
 where $c(\gamma)$ is independent of $n_1,n_2$.
 
-Proof. This follows from Lemma 8 on taking $a_1=1$, $\eta_1=2\pi i$, $a_2=\gamma/|\gamma|$, $\eta_2=i\arg\gamma$ and $q=c_1(\gamma)\log H$, where $c_1(\gamma)$ is a sufficiently large constant.
+Proof. This follows from Lemma 8 on taking $\alpha_1=1$, $\eta_1=2\pi i$, $\alpha_2=\gamma/|\gamma|$, $\eta_2=i\arg\gamma$ and $q=c_1(\gamma)\log H$, where $c_1(\gamma)$ is a sufficiently large constant.
 
-Proof of Theorem 2. We can assume like in the proof of Theorem 1 that $n\geq0$, $m\geq0$. If $a^n/\beta^m$ is a root of unity the theorem follows at once since then by Lemma 1
+Proof of Theorem 2. We can assume like in the proof of Theorem 1 that $n\geq0$, $m\geq0$. If $\alpha^n/\beta^m$ is a root of unity the theorem follows at once since then by Lemma 1
 
 $$
-\log|a^n-\beta^m|-\max\{n\log|a|,m\log|\beta|\}
-=\log|a^n/\beta^m-1|
+\log|\alpha^n-\beta^m|-\max\{n\log|\alpha|,m\log|\beta|\}
+=\log|\alpha^n/\beta^m-1|
 \geq-(\nu-1)\log2.
 $$
 
-If $a^n/\beta^m$ is not a root of unity, we consider separately three cases:
+If $\alpha^n/\beta^m$ is not a root of unity, we consider separately three cases:
 
-I. $|a|=|\beta|=1$ and $a^u=\beta^v$ for some integers $u,v$ not both $0$,
+I. $|\alpha|=|\beta|=1$ and $\alpha^u=\beta^v$ for some integers $u,v$ not both $0$,
 
-II. $|a|\neq1$ or $|\beta|\neq1$ and $u_0\log|a|-v_0\log|\beta|=0$, where $(u_0,v_0)=1$, $u_0\geq0$,
+II. $|\alpha|\neq1$ or $|\beta|\neq1$ and $u_0\log|\alpha|-v_0\log|\beta|=0$, where $(u_0,v_0)=1$, $u_0\geq0$,
 
-III. $|a|^u\neq|\beta|^v$ for all integers $u,v$ not both $0$.
+III. $|\alpha|^u\neq|\beta|^v$ for all integers $u,v$ not both $0$.
 
 I. Here $\nu\geq2$. The number
 
 $$
-I=(a'\beta')^N(a^n-\beta^m)\neq0
+I=(\alpha'\beta')^N(\alpha^n-\beta^m)\neq0
 $$
 
-is an integer of $R$, $|I|<2\exp aN$ and by Lemma 1
+is an integer of $R$, $\overline{|I|}<2\exp aN$ and by Lemma 1
 
 $$
-\log|a^n-\beta^m|
-\geq-\log|a'\beta'|^N-(\nu-1)\log2-(\nu-1)aN
+\log|\alpha^n-\beta^m|
+\geq-\log|\alpha'\beta'|^N-(\nu-1)\log2-(\nu-1)aN
 >-\nu aN-\nu\log2.
 $$
 
@@ -1703,17 +1703,17 @@ $$
 N>10^4e^4\nu^4a_1^2. \tag{75}
 $$
 
-We set in Lemma 8: $a_1=1$, $a_2=a\beta^{\pm1}$, where the sign is chosen so that $|v\pm u|=|u|+|v|$, $a'_1=a''_1=1$,
+We set in Lemma 8: $\alpha_1=1$, $\alpha_2=\alpha\beta^{\pm1}$, where the sign is chosen so that $|v\pm u|=|u|+|v|$, $\alpha'_1=\alpha''_1=1$,
 
 $$
-\langle a'_2,a''_2\rangle=
+\langle \alpha'_2,\alpha''_2\rangle=
 \begin{cases}
-\langle a'\beta',a''\beta''\rangle & \text{for the upper sign,}\\
-\langle a'\beta'',a''\beta'\rangle & \text{for the lower sign,}
+\langle \alpha'\beta',\alpha''\beta''\rangle & \text{for the upper sign,}\\
+\langle \alpha'\beta'',\alpha''\beta'\rangle & \text{for the lower sign,}
 \end{cases}
 $$
 
-$\eta_1=2\pi i$, $\eta_2=i\arg a_2-2\pi i$. The quotient $\eta_2/\eta_1$ is irrational, since otherwise $a\beta^{\pm1}$ would be a root of unity, and since $(a\beta^{\pm1})^v=a^{v\pm u}$, $a,\beta$ and $a^n/\beta^m$ would be such roots.
+$\eta_1=2\pi i$, $\eta_2=i\arg \alpha_2-2\pi i$. The quotient $\eta_2/\eta_1$ is irrational, since otherwise $\alpha\beta^{\pm1}$ would be a root of unity, and since $(\alpha\beta^{\pm1})^v=\alpha^{v\pm u}$, $\alpha,\beta$ and $\alpha^n/\beta^m$ would be such roots.
 
 Since $|\eta_1+\eta_2|\leq|\eta_1|=2\pi$, we have
 
@@ -1721,7 +1721,7 @@ $$
 c\leq\max\left\{\frac{2\pi}{\nu},a\right\}=a_1. \tag{76}
 $$
 
-On the other hand, since $a^u=\beta^v$ we have by Lemma 2
+On the other hand, since $\alpha^u=\beta^v$ we have by Lemma 2
 
 $$
 \frac{|u|+|v|}{(u,v)}\leq\nu a(2^{\nu+4}+1). \tag{77}
@@ -1730,10 +1730,10 @@ $$
 Let $k$ be the least positive integer such that
 
 $$
-a^{\frac{u}{(u,v)}k}=\beta^{\frac{v}{(u,v)}k}.
+\alpha^{\frac{u}{(u,v)}k}=\beta^{\frac{v}{(u,v)}k}.
 $$
 
-Clearly $k$ does not exceed the number $\nu$ of roots of unity contained in $R$ and since $\varphi(w)\leq\nu$ we have
+Clearly $k$ does not exceed the number $w$ of roots of unity contained in $R$ and since $\varphi(w)\leq\nu$ we have
 
 $$
 k\leq w\leq2\nu^2. \tag{78}
@@ -1743,14 +1743,14 @@ We set in Lemma 8
 
 $$
 n_1=7k\frac{nv-mu}{(u,v)},\qquad
-n_2=\left[\frac{n_1}{7}\cdot\frac{\eta_2}{\eta_1}+\frac12\right],
+n_2=7\left[\frac{n_1}{7}\cdot\frac{\eta_2}{\eta_1}+\frac12\right],
 $$
 
 $$
 q=[99\nu^2a_1(\log N+\nu)]+1.
 $$
 
-Since $a^n/\beta^m$ is not a root of unity, we have $nv-mu\neq0$, thus
+Since $\alpha^n/\beta^m$ is not a root of unity, we have $nv-mu\neq0$, thus
 
 $$
 H\geq|n_1|\geq7>|\eta_1|.
@@ -1888,7 +1888,7 @@ On the other hand by the choice of sign
 
 $$
 |\log|\alpha\beta^{\pm1}||
-=\max_{i,j=\pm1}|\log|\alpha^i\beta^j||
+=\max_{i,j=\pm1}\log|\alpha^i\beta^j|
 \geq1-\min_{i,j=\pm1}|\alpha^i\beta^j|.
 \tag{85}
 $$
@@ -1899,8 +1899,8 @@ $$
 \begin{aligned}
 \log|1-|\alpha\beta||
 &=\log|\alpha'_0\beta'_0-\alpha''_0\beta''_0|-\log|\alpha'_0\beta'_0|\\
-&\geq-(\nu_0-1)\log|\alpha'_0\beta'_0-\alpha''_0\beta''_0|
--\log|\alpha'_0\beta'_0|\\
+&\geq-(\nu_0-1)\log\overline{|\alpha'_0\beta'_0-\alpha''_0\beta''_0|}
+-\log\overline{|\alpha'_0\beta'_0|}\\
 &\geq-\nu_0a_0-(\nu_0-1)\log2.
 \end{aligned}
 $$
@@ -1934,7 +1934,7 @@ The number
 
 $$J=(\alpha'_0\beta''_0)^N(|\alpha|^n|\beta|^{-m}-1)\ne0$$
 
-is an integer of $R_0$, $|J|<2\exp a_0N$ and by Lemma 1
+is an integer of $R_0$, $\overline{|J|}<2\exp a_0N$ and by Lemma 1
 
 $$\log\bigl||\alpha|^n|\beta|^{-m}-1\bigr|\ge-\log|\alpha'_0\beta''_0|^N-(\nu_0-1)\log2-(\nu_0-1)a_0N$$
 
@@ -1971,14 +1971,14 @@ $$\tag{89}\log(\log N+a_0+1+a_0^{-1})<1+\frac{\log N+a_0+1+a_0^{-1}}{10}.$$
 We apply Lemma 8 with $R_0$ instead of $R$ and we set
 
 $$\begin{aligned}
-a_1&=|\alpha|,\qquad a_2=|\beta|,\\
+\alpha_1&=|\alpha|,\qquad \alpha_2=|\beta|,\\
 \alpha'_1&=\alpha'_0,\qquad \alpha''_1=\alpha''_0,\qquad \alpha'_2=\beta'_0,\qquad \alpha''_2=\beta''_0,\qquad \eta_1=\log|\alpha|,\qquad \eta_2=\log|\beta|,\\
 n_1&=m,\qquad n_2=n,\qquad q=[82\nu_0^2a_0(\log N+a_0+1+a_0^{-1})]+1.
 \end{aligned}$$
 
 We have
 
-$$|\eta_1|+|\eta_2|=\log\max_{i,j=\pm1}|\alpha^i||\beta^j|$$
+$$|\eta_1|+|\eta_2|=\log\max_{i,j=\pm1}|\alpha|^i|\beta|^j$$
 
 and by Lemma 1:
 
@@ -2005,7 +2005,7 @@ thus the inequality (58) is satisfied. To show that $q$ satisfies (59) we notice
 $$\begin{aligned}
 \log\bigl||\alpha|-1\bigr|
 &=\log|\alpha''_0\beta'_0-\alpha'_0\beta'_0|-\log|\alpha'_0\beta'_0|\\
-&>-(\nu_0-1)\log|\alpha''_0\beta'_0-\alpha'_0\beta'_0|-\log|\alpha'_0\beta'_0|\\
+&>-(\nu_0-1)\log\overline{|\alpha''_0\beta'_0-\alpha'_0\beta'_0|}-\log\overline{|\alpha'_0\beta'_0|}\\
 &>-\nu_0a_0-(\nu_0-1)\log2.
 \end{aligned}$$
 
@@ -2017,37 +2017,37 @@ thus
 
 $$\tag{92}\begin{aligned}
 \log|\eta_1|=\log|\log|\alpha||&>\min\{\log\bigl||\alpha|-1\bigr|-\log2,\log\log2\}\\
-&>\min\{-\nu_0a_0-\nu_0\log2,\log\log2\}=-\nu_0a_0-\nu_0\log2
+&>\min(-\nu_0a_0-\nu_0\log2,\log\log2\}=-\nu_0a_0-\nu_0\log2
 \end{aligned}$$
 
 and
 
 $$
-v_0\log 2-\frac{2}{3}\log|\eta_1|+\frac{1}{4}v_0
-\leq \frac{5}{3}v_0\log 2+\frac{2}{3}v_0a_0+\frac{1}{4}v_0
-< v_0(a_0+1+a_0^{-1}).
+\nu_0\log 2-\frac{2}{3}\log|\eta_1|+\frac{1}{4}\nu_0
+\leq \frac{5}{3}\nu_0\log 2+\frac{2}{3}\nu_0a_0+\frac{1}{4}\nu_0
+< \nu_0(a_0+1+a_0^{-1}).
 $$
 
 It follows by (90) that
 
 $$
 \begin{aligned}
-q-40,4v_0c\left(v_0\log 2Hq-\frac{2}{3}\log|\eta_1|+\frac{4}{3}\log q+\frac{1}{4}v_0\right)\\
->q-40,4v_0^2a_0(\log N+a_0+1+a_0^{-1})-94,3v_0^2a_0\log q.
+q-40,4\nu_0c\left(\nu_0\log 2Hq-\frac{2}{3}\log|\eta_1|+\frac{4}{3}\log q+\frac{1}{4}\nu_0\right)\\
+>q-40,4\nu_0^2a_0(\log N+a_0+1+a_0^{-1})-94,3\nu_0^2a_0\log q.
 \end{aligned}
 \tag{93}
 $$
 
-Since $x-t\log x$ is an increasing function for $x>t$ and by (91), $q>94,3v_0^2a_0$ we have by (89)
+Since $x-t\log x$ is an increasing function for $x>t$ and by (91), $q>94,3\nu_0^2a^0$ we have by (89)
 
 $$
 \begin{aligned}
-\frac{q}{v_0^2a_0}-40,4(\log N+a_0+1+a_0^{-1})-94,3\log q\\
+\frac{q}{\nu_0^2a_0}-40,4(\log N+a_0+1+a_0^{-1})-94,3\log q\\
 >82(\log N+a_0+1+a_0^{-1})-40,4(\log N+a_0+1+a_0^{-1})\\
-{}-94,3\log 82ev_0^2a_0-94,3\log(\log N+a_0+1+a_0^{-1})\\
->41,6(\log N+a_0+1+a_0^{-1})-94,3\log 82ev_0^2a_0\\
+{}-94,3\log 82\nu_0^2a_0-94,3\log(\log N+a_0+1+a_0^{-1})\\
+>41,6(\log N+a_0+1+a_0^{-1})-94,3\log 82e\nu_0^2a_0\\
 {}-\frac{94,3}{10}(\log N+a_0+1+a_0^{-1})\\
->31,5\log\frac{N}{(82ev_0^2a_0)^3}+31,5(a_0+1)>30(a_0+2).
+>31,5\log\frac{N}{(82e\nu_0^2a_0)^3}+31,5(a_0+1)>30(a_0+2).
 \end{aligned}
 \tag{94}
 $$
@@ -2055,9 +2055,9 @@ $$
 On the other hand, by Lemma 3
 
 $$
-\log C<\frac{5}{2}v_0\log v_0+\frac{1}{2}\log|D_0|
-<\frac{5}{2}v_0\log v_0+\frac{1}{2}v_0^2a_0
-\leq\frac{1}{2}v_0^2(a_0+2).
+\log C<\frac{5}{2}\nu_0\log \nu_0+\frac{1}{2}\log|D_0|
+<\frac{5}{2}\nu_0\log \nu_0+\frac{1}{2}\nu_0^2a_0
+\leq\frac{1}{2}\nu_0^2(a_0+2).
 \tag{95}
 $$
 
@@ -2065,23 +2065,23 @@ It follows from (88), (90), (92), (93), (94) and (95) that
 
 $$
 \begin{aligned}
-q^2-40,4v_0cq\left(v_0\log 2Hq-\frac{2}{3}\log|\eta_1|+\frac{4}{3}\log q+\frac{1}{4}v_0\right)-9v_0\log C\\
->82v_0^2\cdot30v_0^2a_0(a_0+2)-5v_0^3(a_0+2)\\
-=5v_0^3(a_0+2)(486v_0a_0-1)>0.
+q^2-40,4\nu_0cq\left(\nu_0\log 2Hq-\frac{2}{3}\log|\eta_1|+\frac{4}{3}\log q+\frac{1}{4}\nu_0\right)-9\nu_0\log C\\
+>82\nu_0^2\cdot30\nu_0^2a_0(a_0+2)-5\nu_0^3(a_0+2)\\
+=5\nu_0^3(a_0+2)(486\nu_0a_0-1)>0.
 \end{aligned}
 $$
 
 The assumptions of Lemma 8 being satisfied, we have by (90)
 
 $$
-\log\left|\frac{\eta_2}{\eta_1}-\frac{n_2}{n_1}\right|>-9v_0a_0(q+1)^3.
+\log\left|\frac{\eta_2}{\eta_1}-\frac{n_2}{n_1}\right|>-9\nu_0a_0(q+1)^3.
 \tag{96}
 $$
 
 However clearly
 
 $$
-q+1\leq82,3v_0^2a_0(\log N+a_0+1+a_0^{-1}).
+q+1\leq82,3\nu_0^2a_0(\log N+a_0+1+a_0^{-1}).
 \tag{97}
 $$
 
@@ -2091,8 +2091,8 @@ $$
 \begin{aligned}
 \log|\alpha^n-\beta^m|-\max\{n\log|\alpha|,m\log|\beta|\}\\
 \geq\min\{0,\log|n\log|\alpha|-m\log|\beta||\}+\log(1-1/e)\\
-\geq\min\{0,-9v_0a_0(q+1)^3+\log n_1|\eta_1|\}+\log(1-1/e)\\
->-5\cdot10^6v_0^7a_0^4(\log N+a_0+1+a_0^{-1})^3,\quad\text{q. e. d.}
+\geq\min\{0,-9\nu_0a_0(q+1)^3+\log n_1|\eta_1|\}+\log(1-1/e)\\
+>-5\cdot10^6\nu_0^7a_0^4(\log N+a_0+1+a_0^{-1})^3,\quad\text{q. e. d.}
 \end{aligned}
 $$
 
@@ -2151,7 +2151,7 @@ where $q$ is any prime factor of $Q/(P^2,Q)$.
 Proof. Consider the field $R$ generated by $\sqrt{\Delta}$ and its prime ideal
 
 $$
-q=(q,\omega q^{-\operatorname{ord}_qP}).
+\mathfrak q=(q,\omega q^{-\operatorname{ord}_qP}).
 $$
 
 Since
@@ -2163,13 +2163,13 @@ $$
 we have
 
 $$
-\operatorname{norm}q=q,\qquad \operatorname{ord}_q q=1.
+\operatorname{norm}\mathfrak q=q,\qquad \operatorname{ord}_{\mathfrak q} q=1.
 $$
 
 Since $\operatorname{norm}(u_1-u_0\omega)=u_1^2-Pu_1u_0+Qu_0^2,$
 
 $$
-\operatorname{ord}_q(u_1-u_0\omega)
+\operatorname{ord}_{\mathfrak q}(u_1-u_0\omega)
 \leq\frac{\log(u_1^2-Pu_1u_0+Qu_0^2)}{\log q}
 <\frac{1}{7}n.
 $$
@@ -2178,28 +2178,28 @@ We get
 
 $$
 \begin{aligned}
-\operatorname{ord}_q\left(\left(\frac{\omega'^2}{(P^2,Q)}\right)^{[n/2]}-\frac{u_n(P^2,Q)^{-[n/2]}}{\omega'^{2[n/2]}\Omega'}\right)
-&=\operatorname{ord}_q\left(\frac{\Omega\omega^n}{\Omega'(P^2,Q)^{[n/2]}\omega'^{2[n/2]}}\right)\\
-&\geq n-\operatorname{ord}_q(u_1-u_0\omega)>\frac{6}{7}n.
+\operatorname{ord}_{\mathfrak q}\left(\left(\frac{\omega'^2}{(P^2,Q)}\right)^{[n/2]}-\frac{u_n(P^2,Q)^{-[n/2]}}{\omega'^{2\{n/2\}}\Omega'}\right)
+&=\operatorname{ord}_{\mathfrak q}\left(\frac{\Omega\omega^n}{\Omega'(P^2,Q)^{[n/2]}\omega'^{2\{n/2\}}}\right)\\
+&\geq n-\operatorname{ord}_{\mathfrak q}(u_1-u_0\omega)>\frac{6}{7}n.
 \end{aligned}
 \tag{101}
 $$
 
-Since $\operatorname{ord}_q\frac{\omega'^2}{(P^2,Q)}=0$ it follows that
+Since $\operatorname{ord}_{\mathfrak q}\frac{\omega'^2}{(P^2,Q)}=0$ it follows that
 
 $$
-\frac{u_n(P^2,Q)^{-[n/2]}}{\omega'^{2[n/2]}\Omega'}
+\frac{u_n(P^2,Q)^{-[n/2]}}{\omega'^{2\{n/2\}}\Omega'}
 $$
 
-is a $q$-adic unit. We set in Theorem 1
+is a $\mathfrak q$-adic unit. We set in Theorem 1
 
 $$
-p=q,\quad \alpha=\alpha''=\frac{\omega'^2}{(P^2,Q)},\quad
-\beta=\frac{u_n(P^2,Q)^{-[n/2]}}{\omega'^{2[n/2]}\Omega'},
+\mathfrak p=\mathfrak q,\quad \alpha=\alpha''=\frac{\omega'^2}{(P^2,Q)},\quad
+\beta=\frac{u_n(P^2,Q)^{-[n/2]}}{\omega'^{2\{n/2\}}\Omega'},
 $$
 
 $$
-\alpha'=1,\quad \beta'=\omega'^{2[n/2]}(u_1-u_0\omega),\quad
+\alpha'=1,\quad \beta'=\omega'^{2\{n/2\}}(u_1-u_0\omega),\quad
 \beta''=u_n(P^2,Q)^{-[n/2]}(\omega'-\omega).
 $$
 
@@ -2212,10 +2212,10 @@ $$
 
 $$
 \begin{aligned}
-a={}&\log\max\big\{|eD|^{1/4},\,|\omega'^{2[n/2]}(u_1-u_0\omega)|,\,|u_n(P^2,Q)^{-[n/2]}(\omega'-\omega)|,\\
-&|\omega'^2(P^2,Q)^{-1}\omega'^{2[n/2]}(u_1-u_0\omega)|,\,
-|\omega'^2(P^2,Q)^{-1}u_n(P^2,Q)^{-[n/2]}(\omega'-\omega)|\big\}\\
-={}&\log\max\big\{Q^{1+[n/2]}(P^2,Q)^{-1}(u_1^2-Pu_1u_0+Qu_0^2)^{1/2},\\
+a={}&\log\max\big\{|eD|^{1/4},\,\overline{|\omega'^{2\{n/2\}}(u_1-u_0\omega)|},\,\overline{|u_n(P^2,Q)^{-[n/2]}(\omega'-\omega)|},\\
+&\overline{|\omega'^2(P^2,Q)^{-1}\omega'^{2\{n/2\}}(u_1-u_0\omega)|},\,
+\overline{|\omega'^2(P^2,Q)^{-1}u_n(P^2,Q)^{-[n/2]}(\omega'-\omega)|}\big\}\\
+={}&\log\max\big\{Q^{1+\{n/2\}}(P^2,Q)^{-1}(u_1^2-Pu_1u_0+Qu_0^2)^{1/2},\\
 &\qquad Q|u_n|(P^2,Q)^{-[n/2]-1}|\Delta|^{1/2}\big\}.
 \end{aligned}
 \tag{102}
@@ -2224,7 +2224,7 @@ $$
 Theorem 1 gives
 
 $$
-\operatorname{ord}_q\left(\left(\frac{\omega'^2}{(P^2,Q)}\right)^{[n/2]}-\frac{u_n(P^2,Q)^{-[n/2]}}{\omega'^{2[n/2]}\Omega'}\right)
+\operatorname{ord}_{\mathfrak q}\left(\left(\frac{\omega'^2}{(P^2,Q)}\right)^{[n/2]}-\frac{u_n(P^2,Q)^{-[n/2]}}{\omega'^{2\{n/2\}}\Omega'}\right)
 <1{,}7\cdot10^9a^4q^8\left(\log\frac{n}{2}+qa+2a^{-1}\right)^3.
 \tag{103}
 $$
@@ -2261,7 +2261,7 @@ $$
 and by (102) either
 
 $$
-\log\frac{Q^{1+[n/2]}}{(P^2,Q)}(u_1^2-Pu_1u_0+Qu_0^2)^{1/2}
+\log\frac{Q^{1+\{n/2\}}}{(P^2,Q)}(u_1^2-Pu_1u_0+Qu_0^2)^{1/2}
 >\frac{1}{30}\sqrt[7]{\frac{n}{q^{11}}}
 $$
 
@@ -2355,7 +2355,7 @@ Proof of Theorem 5. It is known (cf. [12]) that if
 
 $$
 \tag{106}
-\xi^2-d=2^{q+2}
+\xi^2-d=2^{g+2}
 $$
 
 is the solution of the equation (104) in the least positive integers, then for any solution
@@ -2364,7 +2364,7 @@ $$
 m=gn+2,\qquad |u_n|=1,
 $$
 
-where $u_0=0$, $u_1=1$, $u_{k+1}=\xi u_k-2^q u_{k-1}$.
+where $u_0=0$, $u_1=1$, $u_{k+1}=\xi u_k-2^g u_{k-1}$.
 
 Moreover, it is known (ibid. p. 89) that if
 
@@ -2377,19 +2377,19 @@ then
 
 $$
 \tag{108}
-n\equiv1\pmod{2^{q-a+1}}.
+n\equiv1\pmod{2^{g-a+1}}.
 $$
 
 Now it follows from (106) that
 
 $$
-\xi^2-1=2^a(2^{q-a+2}-A)\neq0,
+\xi^2-1=2^a(2^{g-a+2}-A)\neq0,
 $$
 
 thus
 
 $$
-2^{a-1}\leq\xi+1\leq2(2^{q-a+2}-A+1)<2^{q-a+3};
+2^{a-1}\leq\xi+1\leq2(2^{g-a+2}-A+1)<2^{g-a+3};
 \qquad a\leq\frac{g+3}{2}.
 $$
 
@@ -2397,10 +2397,10 @@ We obtain from (108) that either $n=1$ or
 
 $$
 \tag{109}
-n>2^{(q-1)/2}.
+n>2^{(g-1)/2}.
 $$
 
-We apply Theorem 4 to the sequence $u_n$ setting $P=\xi$, $Q=2^q$. We have either
+We apply Theorem 4 to the sequence $u_n$ setting $P=\xi$, $Q=2^g$. We have either
 
 $$
 g<\frac{2\pi}{\log2}<10
@@ -2424,15 +2424,15 @@ $$
 It is easy to verify that $f(n)>0$ implies $f'(n)>0$, thus it follows from (109) and (110) that
 
 $$
-f\left(2^{(q-1)/2}\right)<0
+f\left(2^{(g-1)/2}\right)<0
 $$
 
-and as the computation shows, $q\leq78$. Therefore, if the equation (104) has at least two solutions, it has a solution with $m\leq80$. However by the theorem of Apéry [1], the equation (104) has at most two solutions. Hence Theorem 5 follows.
+and as the computation shows, $g\leq78$. Therefore, if the equation (104) has at least two solutions, it has a solution with $m\leq80$. However by the theorem of Apéry [1], the equation (104) has at most two solutions. Hence Theorem 5 follows.
 
 Proof of Theorem 6. If $d=-1$ or $-3$, the equation (105) has no solutions with $m>2$ (cf. [17] and [19]). If $d\neq-1,-3$ the ring generated by $\sqrt d$ has only two units: $\pm1$. It follows hence like for the equation (104) that if
 
 $$
-\xi^2-d=p^q
+\xi^2-d=p^g
 $$
 
 is the solution of (105) in the least positive integers, then for other solutions
@@ -2441,20 +2441,20 @@ $$
 m=ng,\qquad |u_n|=1,
 $$
 
-where $u_0=0$, $u_1=1$, $u_{k+1}=2\xi u_k-p^q u_{k-1}$.
+where $u_0=0$, $u_1=1$, $u_{k+1}=2\xi u_k-p^g u_{k-1}$.
 
 Since for $n$ even $u_n$ is even, $n$ must be odd and
 
 $$
 \tag{111}
-u_n\equiv(2\xi)^{n-1}\equiv(4\xi^2)^{(n-1)/2}\pmod{p^q}.
+u_n\equiv(2\xi)^{n-1}\equiv(4\xi^2)^{(n-1)/2}\pmod{p^g}.
 $$
 
 However by the assumption
 
 $$
 \tag{112}
-4\xi^2=4p^q+4d\equiv1\pmod p,
+4\xi^2=4p^g+4d\equiv1\pmod p,
 $$
 
 thus $u_n\equiv1\mod p$ and
@@ -2466,28 +2466,28 @@ $$
 Let $4d=1-p^aA$, where $(A,p)=1$. It follows from (112) that
 
 $$
-4\xi^2-1=p^a(4p^{q-a}-A), \tag{114}
+4\xi^2-1=p^a(4p^{g-a}-A), \tag{114}
 $$
 
 thus
 
 $$
-p^a\leq2\xi+1\leq4p^{q-a}-A+2<p^{q-a+2};\qquad a\leq\frac{g+1}{2}.
+p^a\leq2\xi+1\leq4p^{g-2}-A+2<p^{g-a+2};\qquad a\leq\frac{g+1}{2}.
 $$
 
 On the other hand by (111), (113), (114)
 
 $$
-\frac{n-1}{2}\equiv0\mod p^{q-a},
+\frac{n-1}{2}\equiv0\mod p^{g-a},
 $$
 
 hence either $n=1$ or
 
 $$
-n>2p^{(q-1)/2}. \tag{115}
+n>2p^{(g-1)/2}. \tag{115}
 $$
 
-We apply Theorem 4 to the sequence $u_n$ setting $P=2\xi$, $Q=p^q$.
+We apply Theorem 4 to the sequence $u_n$ setting $P=2\xi$, $Q=p^g$.
 We have either
 
 $$
@@ -2579,7 +2579,7 @@ $$
 +p^{4\nu+4}(\log p)^{-7}O(\log^3n+p^{3\nu}). \tag{118}
 $$
 
-uniformly in $\mathfrak p$.
+uniformly in $p$.
 
 If $\omega/\omega'$ is not a $\mathfrak p$-adic unit and say $\operatorname{ord}_{\mathfrak p}\omega>\operatorname{ord}_{\mathfrak p}\omega'$, we have
 
@@ -2604,19 +2604,19 @@ $$
 Hence
 
 $$
-\operatorname{ord}_p u_n=\frac{n}{2}\operatorname{ord}_p(P^2,Q)+O(1).
+\operatorname{ord}_{\mathfrak p} u_n=\frac{n}{2}\operatorname{ord}_{\mathfrak p}(P^2,Q)+O(1).
 $$
 
-If $\omega/\omega'$ is a $p$-adic unit, we have
+If $\omega/\omega'$ is a $\mathfrak p$-adic unit, we have
 
 $$
-\operatorname{ord}_p\left(\frac{\omega'^2}{(P^2,Q)}\right)=0
+\operatorname{ord}_{\mathfrak p}\left(\frac{\omega'^2}{(P^2,Q)}\right)=0
 $$
 
 and
 
 $$
-\operatorname{ord}_p u_n=\frac{n}{2}\operatorname{ord}_p(P^2,Q)+\operatorname{ord}_p\Omega+\operatorname{ord}_p\left(\frac{\omega^n}{\omega'^n}+\frac{\Omega'}{\Omega}\right).
+\operatorname{ord}_{\mathfrak p} u_n=\frac{n}{2}\operatorname{ord}_{\mathfrak p}(P^2,Q)+\operatorname{ord}_{\mathfrak p}\Omega+\operatorname{ord}_{\mathfrak p}\left(\frac{\omega^n}{\omega'^n}+\frac{\Omega'}{\Omega}\right).
 $$
 
 Since $u_n\ne0$ we have $\frac{\omega^n}{\omega'^n}+\frac{\Omega'}{\Omega}\ne0$ and we can apply Theorem 1.
@@ -2624,7 +2624,7 @@ Since $u_n\ne0$ we have $\frac{\omega^n}{\omega'^n}+\frac{\Omega'}{\Omega}\ne0$ 
 We get
 
 $$
-\operatorname{ord}_p\left(\frac{\omega^n}{\omega'^n}+\frac{\Omega'}{\Omega}\right)\leq10^6\left(\frac{\nu}{\log p}\right)^7a^4p^{4\nu+4}(\log n+\nu ap^\nu+2a^{-1})^3
+\operatorname{ord}_{\mathfrak p}\left(\frac{\omega^n}{\omega'^n}+\frac{\Omega'}{\Omega}\right)\leq10^6\left(\frac{\nu}{\log p}\right)^7a^4p^{4\nu+4}(\log n+\nu ap^\nu+2a^{-1})^3
 $$
 
 where $a$ is a constant depending only on $\omega/\omega'$ and $\Omega'/\Omega$. The formula (118) follows and we infer that
@@ -2791,7 +2791,7 @@ $$
 \alpha^{v/\sigma}-\varepsilon\varepsilon'\beta^{v/\sigma}
 $$
 
-divides $\alpha^2-\beta^2$. Thus, the primitive prime factor $p$ of $\alpha^{(nv+u)/\sigma}-\eta\eta'(\varepsilon\varepsilon')^n\times\times\beta^{(nv+u)/\sigma}$ is relatively prime to $\alpha^{v/\sigma}-\varepsilon\varepsilon'\beta^{v/\sigma}$, we have $p\mid u_n$ and
+divides $\alpha^2-\beta^2$. Thus, the primitive prime factor $p$ of $\alpha^{(nv+u)/\sigma}-\eta\eta'(\varepsilon\varepsilon')^n\times\beta^{(nv+u)/\sigma}$ is relatively prime to $\alpha^{v/\sigma}-\varepsilon\varepsilon'\beta^{v/\sigma}$, we have $p\mid u_n$ and
 
 $$
 q(u_n)\geq p\geq nv+u-1,
@@ -2821,33 +2821,33 @@ and $(nv+u)/2$ is odd. The prime $p$ being of the form $(nv+u)t/2\pm1$ must be a
 
 Remark. An analysis a little more detailed proves that the theorem remains true if $nv+u>12$. The last inequality is best possible as the example of Fibonacci sequence shows.
 
-§ 4. Properties of the difference $x^v-\varepsilon P_1^{n_1}P_2^{n_2}\dots P_k^{n_k}$ ($v=2$ or $3$).
+§ 4. Properties of the difference $x^\nu-\varepsilon P_1^{n_1}P_2^{n_2}\dots P_k^{n_k}$ ($\nu=2$ or $3$).
 
-In this section we consider the absolute value and the greatest prime factor of the difference $x^v-\varepsilon P_1^{n_1}P_2^{n_2}\dots P_k^{n_k}$, where $v=2$ or $3$, $\varepsilon=\pm1$ and $P_1,P_2,\dots,P_k$ are positive integers.
+In this section we consider the absolute value and the greatest prime factor of the difference $x^\nu-\varepsilon P_1^{n_1}P_2^{n_2}\dots P_k^{n_k}$, where $\nu=2$ or $3$, $\varepsilon=\pm1$ and $P_1,P_2,\dots,P_k$ are positive integers.
 
-THEOREM 9. If $x$ and $n_1,n_2,\dots,n_k$ are positive integers and $x^v--P_1^{n_1}P_2^{n_2}\dots P_k^{n_k}\ne0$, then
+THEOREM 9. If $x$ and $n_1,n_2,\dots,n_k$ are positive integers and $x^\nu-P_1^{n_1}P_2^{n_2}\dots P_k^{n_k}\ne0$, then
 
 $$
-\left|x^v-P_1^{n_1}P_2^{n_2}\dots P_k^{n_k}\right|
+\left|x^\nu-P_1^{n_1}P_2^{n_2}\dots P_k^{n_k}\right|
 >
-\exp\left(c_4\left(\log\max\{x^v,P_1^{n_1}P_2^{n_2}\dots P_k^{n_k}\}\right)^{1/v}\right),
+\exp\left(c_4\left(\log\max\{x^\nu,P_1^{n_1}P_2^{n_2}\dots P_k^{n_k}\}\right)^{1/7}\right),
 \tag{124}
 $$
 
-where $c_4$ is a positive computable constant depending only on $v,P_1,P_2,\dots,P_k$.
+where $c_4$ is a positive computable constant depending only on $\nu,P_1,P_2,\dots,P_k$.
 
-Proof. We may assume without loss of generality that $P_1,P_2,\dots,P_k$ are distinct primes. If the quotients $n_i/v$ are integers for $i=1,2,\dots,k$ the inequality (124) holds with $c_4=(v-1)/v$. If at least one $n_i/v$ is fractional, we consider the field $R$ generated by $\vartheta=P_1^{[n_1/v]}P_2^{[n_2/v]}\dots P_k^{[n_k/v]}$. Set
+Proof. We may assume without loss of generality that $P_1,P_2,\dots,P_k$ are distinct primes. If the quotients $n_i/\nu$ are integers for $i=1,2,\dots,k$ the inequality (124) holds with $c_4=(\nu-1)/\nu$. If at least one $n_i/\nu$ is fractional, we consider the field $R$ generated by $\vartheta=P_1^{\{n_1/\nu\}}P_2^{\{n_2/\nu\}}\dots P_k^{\{n_k/\nu\}}$. Set
 
 $$
-\sigma=(x,P_1^{[n_1/v]}\dots P_k^{[n_k/v]}),\qquad
+\sigma=(x,P_1^{[n_1/\nu]}\dots P_k^{[n_k/\nu]}),\qquad
 x=\sigma y,\qquad
-P_1^{[n_1/v]}\dots P_k^{[n_k/v]}=\sigma P_1^{m_1}P_2^{m_2}\dots P_k^{m_k}.
+P_1^{[n_1/\nu]}\dots P_k^{[n_k/\nu]}=\sigma P_1^{m_1}P_2^{m_2}\dots P_k^{m_k}.
 $$
 
 The equation
 
 $$
-x^v-P_1^{m_1}\dots P_k^{m_k}=d
+x^\nu-P_1^{n_1}\dots P_k^{n_k}=d
 $$
 
 can be rewritten in the form
@@ -2857,10 +2857,10 @@ y-P_1^{m_1}\dots P_k^{m_k}\vartheta=\delta\eta^n,
 \tag{125}
 $$
 
-where $\eta>1$ is the fundamental unit of $K$ and $\delta$ is a factor of $d\sigma^{-v}$ in $K$ chosen so that
+where $\eta>1$ is the fundamental unit of $K$ and $\delta$ is a factor of $d\sigma^{-\nu}$ in $K$ chosen so that
 
 $$
-|d\eta|^{1/v}\sigma^{-1}\eta^{-1}<|\delta|\leq |d\eta|^{1/v}\sigma^{-1}.
+|d\eta|^{1/\nu}\sigma^{-1}\eta^{-1}<|\delta|\leq |d\eta|^{1/\nu}\sigma^{-1}.
 \tag{126}
 $$
 
@@ -2870,7 +2870,7 @@ $$
 \left|y-P_1^{m_1}\dots P_k^{m_k}\vartheta\right|\geq1
 $$
 
-the inequality (124) holds with $c_4=(v-1)/v$. If
+the inequality (124) holds with $c_4=(\nu-1)/\nu$. If
 
 $$
 \left|y-P_1^{m_1}\dots P_k^{m_k}\vartheta\right|<1
@@ -2879,8 +2879,8 @@ $$
 we have
 
 $$
-M=\log\max\{x^v,P_1^{n_1}\dots P_k^{n_k}\}
-\leq v\log\sigma+c_5\max_{1\leq i\leq k}m_i,
+M=\log\max\{x^\nu,P_1^{n_1}\dots P_k^{n_k}\}
+\leq \nu\log\sigma+c_5\max_{1\leq i\leq k}m_i,
 \tag{127}
 $$
 
@@ -2888,8 +2888,8 @@ where $c_5$ like the subsequent constants depends only on $\nu,P_1,\ldots,P_k$ a
 
 $$
 \begin{aligned}
-P_1^{m_1}\ldots P_k^{m_k}\bigl|y^\nu-P_1^{m_1\nu}\ldots P_k^{m_k\nu}\vartheta^\nu
--(y-P_1^{m_1}\ldots P_k^{m_k}\vartheta)^\nu\bigr|\\
+P_1^{m_1}\ldots P_k^{m_k}\mid y^\nu-P_1^{m_1\nu}\ldots P_k^{m_k\nu}\vartheta^\nu
+-(y-P_1^{m_1}\ldots P_k^{m_k}\vartheta)^\nu\\
 =d\sigma^{-\nu}-\delta^\nu\eta^{\nu n}
 =\delta^\nu(d\sigma^{-\nu}\delta^{-\nu}-\eta^{\nu n})\ne0.
 \end{aligned}
@@ -2899,22 +2899,22 @@ $$
 Since $\eta$ is a unit we can apply Theorem 1 and we get
 
 $$
-\operatorname{ord}_p(d\sigma^{-\nu}\delta^{-\nu}-\eta^{\nu n})
+\operatorname{ord}_{\mathfrak p}(d\sigma^{-\nu}\delta^{-\nu}-\eta^{\nu n})
 \leq c_6a^4(\log^3|\nu n|+a^3),
 \tag{129}
 $$
 
 $$
-0<a\leq c_7\log\max\{d\sigma^{-\nu},|\delta|^\nu\}.
+0<a\leq c_7\log\max\{d\sigma^{-\nu},\overline{|\delta|}^\nu\}.
 \tag{130}
 $$
 
-for any prime ideal $p$ of $R$ dividing $P_1\ldots P_k$.
+for any prime ideal $\mathfrak p$ of $R$ dividing $P_1\ldots P_k$.
 
 Since the norm of $\delta$ equals $d\sigma^{-\nu}$ it follows from (126) that
 
 $$
-|d\eta|^{1/\nu}\sigma^{-1}\eta^{-1}\leq|\overline{\delta}|
+|d\eta|^{1/\nu}\sigma^{-1}\eta^{-1}\leq\overline{|\delta|}
 \leq|d\eta|^{1/\nu}\sigma^{-1},
 $$
 
@@ -2933,7 +2933,7 @@ a\leq c_9(\log c_{10}d-\nu\log\sigma).
 \tag{132}
 $$
 
-Further by the choice of $\sigma$, if $m_i>0$ and $p\mid P_i$ then $\operatorname{ord}_p\delta=0$. Therefore, by (128), (129), (131), and (132)
+Further by the choice of $\sigma$, if $m_i>0$ and $\mathfrak p\mid P_i$ then $\operatorname{ord}_{\mathfrak p}\delta=0$. Therefore, by (128), (129), (131), and (132)
 
 $$
 \max_{1\leq i\leq k}m_i
@@ -3021,7 +3021,7 @@ $$
 $$
 
 $$
-\log\max\{|\overline{\alpha'}|,|\overline{\alpha''}|,|\overline{\beta'}|,|\overline{\beta''}|\}
+\log\max\{\overline{|\alpha'|},\overline{|\alpha''|},\overline{|\beta'|},\overline{|\beta''|}\}
 <c_{14}\sqrt{|D|}\log^{\nu-1}|eD|,
 \tag{136}
 $$
@@ -3050,17 +3050,17 @@ Hence
 
 $$
 \tag{139}
-\frac{(x-\sqrt d)^2}{(P_3)}=a_1^{2n_1}a_2^{2n_2},
+\frac{(x-\sqrt d)^2}{(P_3)}=\mathfrak a_1^{2n_1}\mathfrak a_2^{2n_2},
 $$
 
-where $a_1,a_2$ are ideals of $R$ such that
+where $\mathfrak a_1,\mathfrak a_2$ are ideals of $R$ such that
 
 $$
 \tag{140}
-Na_1=P_1,\qquad Na_2=P_2\qquad (N\text{ denotes the absolute norm in }R).
+N\mathfrak a_1=P_1,\qquad N\mathfrak a_2=P_2\qquad (N\text{ denotes the absolute norm in }R).
 $$
 
-Integral vectors $[u,v]$ such that $a_1^{2u}a_2^{2v}$ is a principal ideal (integral or fractional) form a lattice.
+Integral vectors $[u,v]$ such that $\mathfrak a_1^{2u}\mathfrak a_2^{2v}$ is a principal ideal (integral or fractional) form a lattice.
 
 We choose a basis of this lattice in the form $[g_1,g_2],[0,g_3]$, where
 
@@ -3069,14 +3069,14 @@ $$
 0<g_1\leq h(R),\qquad 0\leq g_2<g_3\leq h(R).
 $$
 
-($h(R)$ is the class number of $R$) and we take as $\alpha'',\beta'$ any generators of $a_1^{2g_1}a_2^{2g_2}$ and $a_2^{2g_3}$, respectively. We set further
+($h(R)$ is the class number of $R$) and we take as $\alpha'',\beta'$ any generators of $\mathfrak a_1^{2g_1}\mathfrak a_2^{2g_2}$ and $\mathfrak a_2^{2g_3}$, respectively. We set further
 
 $$
 \tag{142}
 \alpha'=P_1^{g_1}P_2^{g_2},\qquad \beta''=P_2^{g_3}.
 $$
 
-Since by (139) $a_1^{2n_1}a_2^{2n_2}$ is a principal ideal there exist integers $n,m$ such that
+Since by (139) $\mathfrak a_1^{2n_1}\mathfrak a_2^{2n_2}$ is a principal ideal there exist integers $n,m$ such that
 
 $$
 \tag{143}
@@ -3100,17 +3100,17 @@ $$
 thus the divisibility (134) follows. Since $(P_1P_2P_3,d)=(P_3,d)$, (135) follows also. Further, by (140)
 
 $$
-N\alpha''=(Na_1)^{2g_1}(Na_2)^{2g_2}=P_1^{2g_1}P_2^{2g_2}=N\alpha',
+N\alpha''=(N\mathfrak a_1)^{2g_1}(N\mathfrak a_2)^{2g_2}=P_1^{2g_1}P_2^{2g_2}=N\alpha',
 $$
 
 $$
-N\beta'=(Na_2)^{2g_3}=P_2^{2g_3}=N\beta''.
+N\beta'=(N\mathfrak a_2)^{2g_3}=P_2^{2g_3}=N\beta''.
 $$
 
-Since $|\alpha'|=\sqrt{N\alpha'}$, etc., we get from (141)
+Since $\overline{|\alpha'|}=\sqrt{N\alpha'}$, etc., we get from (141)
 
 $$
-\log\max\{|\alpha'|,|\alpha''|,|\beta'|,|\beta''|\}\leq h(R)\log P_1P_2,
+\log\max\{\overline{|\alpha'|},\overline{|\alpha''|},\overline{|\beta'|},\overline{|\beta''|}\}\leq h(R)\log P_1P_2,
 $$
 
 whence (136) follows in view of the estimation [15] ($|R|$ is the degree of $R$)
@@ -3133,17 +3133,17 @@ and the assumption $(x,P_1)=1$ that $(x-\sqrt d,x+\sqrt d)^2\mid4P_2$, whence
 
 $$
 \tag{146}
-(x-\sqrt d)=2a_1^{n_1}a_2a_3^{-1},
+(x-\sqrt d)=2\mathfrak a_1^{n_1}\mathfrak a_2\mathfrak a_3^{-1},
 $$
 
-where $a_1,a_2,a_3$ are ideals of $R$ such that $2a_1a_2a_3^{-1}$ is integral and
+where $\mathfrak a_1,\mathfrak a_2,\mathfrak a_3$ are ideals of $R$ such that $2\mathfrak a_1\mathfrak a_2\mathfrak a_3^{-1}$ is integral and
 
 $$
 \tag{147}
-Na_1=P_1,\qquad Na_2=P_2,\qquad Na_3=4.
+N\mathfrak a_1=P_1,\qquad N\mathfrak a_2=P_2,\qquad N\mathfrak a_3=4.
 $$
 
-Let $g$ be the least positive exponent such that $a_1^{2g}$ is a principal ideal and let
+Let $g$ be the least positive exponent such that $\mathfrak a_1^{2g}$ is a principal ideal and let
 
 $$
 \tag{148}
@@ -3157,7 +3157,7 @@ $$
 g\leq h(R)
 $$
 
-and $(2a_1^r a_2a_3^{-1})^2$ is a principal ideal. We take as $\alpha'',\beta'$ any generators of $(2a_1^r a_2a_3^{-1})^2$ and $a_1^{2g}$, respectively and set
+and $(2\mathfrak a_1^r \mathfrak a_2\mathfrak a_3^{-1})^2$ is a principal ideal. We take as $\alpha'',\beta'$ any generators of $(2\mathfrak a_1^r \mathfrak a_2\mathfrak a_3^{-1})^2$ and $\mathfrak a_1^{2g}$, respectively and set
 
 $$
 \tag{150}
@@ -3167,7 +3167,7 @@ $$
 Since $R$ has no non-trivial units we get from (146)
 
 $$
-(x-\sqrt d)^2=\zeta\alpha''\beta'^m,
+(x-\sqrt d)^2=\zeta\alpha''^n\beta'^m,
 $$
 
 where $\zeta$ is a root of unity contained in $R$. On the other hand, by (145), (148), (150)
@@ -3179,14 +3179,14 @@ $$
 thus the divisibility (134) follows. Since $(P_1,d)=1$, (135) follows also. Further, by (147)
 
 $$
-N\alpha''=16(Na_1)^{2r}(Na_2)^2(Na_3)^{-2}=P_1^{2r}P_2^2=N\alpha',
+N\alpha''=16(N\mathfrak a_1)^{2r}(N\mathfrak a_2)^2(N\mathfrak a_3)^{-2}=P_1^{2r}P_2^2=N\alpha',
 $$
 
 $$
-N\beta'=(Na_1)^{2g}=P_1^{2g}=N\beta''.
+N\beta'=(N\mathfrak a_1)^{2g}=P_1^{2g}=N\beta''.
 $$
 
-Since $|\alpha'|=\sqrt{N\alpha'}$, etc. we get (136) from (148), (149) and (144). Finally (148) and (150) imply (137).
+Since $\overline{|\alpha'|}=\sqrt{N\alpha'}$, etc. we get (136) from (148), (149) and (144). Finally (148) and (150) imply (137).
 
 (iii)-(iv) It follows from the equation
 
@@ -3221,17 +3221,17 @@ Assume now that $d^{1/\nu}$ is irrational. The case $\nu=2$, $d<0$ is obtained f
 
 $$
 \tag{152}
-\frac{(x-d^{1/\nu})^\nu}{(P_2)}=a^{\nu n_1},
+\frac{(x-d^{1/\nu})^\nu}{(P_2)}=\mathfrak a^{\nu n_1},
 $$
 
-where $a$ is an ideal of $R$ such that $Na=P_1$. Let $g$ be the least positive exponent such that $a^{\nu g}$ is a principal ideal. Clearly $n_1=gn$ with $n$ integer and
+where $\mathfrak a$ is an ideal of $R$ such that $N\mathfrak a=P_1$. Let $g$ be the least positive exponent such that $\mathfrak a^{\nu g}$ is a principal ideal. Clearly $n_1=gn$ with $n$ integer and
 
 $$
 \tag{153}
 g\leq h(R).
 $$
 
-We choose for $a^{\nu g}$ a generator $\alpha''$ such that
+We choose for $\mathfrak a^{\nu g}$ a generator $\alpha''$ such that
 
 $$
 \tag{154}
@@ -3261,17 +3261,17 @@ $$
 
 Now (134) and (135) follow from (155) and the equality $(P_1P_2,d)=(P_k,d)$.
 
-We notice further that $N\alpha'' = N\alpha^{vg} = P_1^{vg}$ and in the case $v = 3$ the two conjugates of $\alpha$ have the same absolute value. Hence, (154) implies
+We notice further that $N\alpha'' = N\mathfrak a^{\nu g} = P_1^{\nu g}$ and in the case $\nu = 3$ the two conjugates of $\alpha$ have the same absolute value. Hence, (154) implies
 
 $$
-\left|\overline{\alpha''}\right| \leq P_1^g\eta^{1/v} = P_1^{n_1/v}\eta^{1/v}.
+\overline{|\alpha''|} \leq P_1^g\eta^{1/\nu} = P_1^{n_1/n}\eta^{1/\nu}.
 \tag{156}
 $$
 
 By the theorem of Landau [15]
 
 $$
-0 < c_{17} < \log|\eta| \leq c_{18}\sqrt{|D|}\log^{v-1}|D|,
+0 < c_{17} < \log|\eta| \leq c_{18}\sqrt{|D|}\log^{\nu-1}|D|,
 \tag{157}
 $$
 
@@ -3280,8 +3280,8 @@ and (136) follows by (144) and (153).
 Since $0 \leq n \leq n_1$, it remains to estimate $|m|$. We have by (155)
 
 $$
-|m| \leq \frac{n\left|\log|\overline{\alpha''}|\right| + v\log|x-d^{1/v}|}{\log\eta}
-\leq \frac{nv\log|\overline{\alpha''}| + c_{19}\log\max\{x,P_1^{n_1}\}}{\log\eta}
+|m| \leq \frac{n\left|\log|\alpha''|\right| + \nu\log|x-d^{1/\nu}|}{\log\eta}
+\leq \frac{n\nu\log\overline{|\alpha''|} + c_{19}\log\max\{x,P_1^{n_1}\}}{\log\eta}
 $$
 
 and (137) follows by (156) and (157).
@@ -3289,10 +3289,10 @@ and (137) follows by (156) and (157).
 Proof of Theorem 10. Let $d$, $R$, $D$ have the meaning of Lemma 9. We get from the well known formulae for the discriminant of a quadratic or purely cubic field
 
 $$
-|D| \leq v^v\left(\prod_{p\mid d}p\right)^{v-1}.
+|D| \leq \nu^\nu\left(\prod_{p\mid d}p\right)^{\nu-1}.
 $$
 
-The primes $p$ dividing $d$ have the property that $\prod_{i=1}^k P_i^{v\{n_i/v\}}$ is mod $p$ a $v$th power residue. The density of primes for which a given integer, not a $v$th power, is a $v$th power residue is $(v-1)/v$ for $v = 2$ or 3.
+The primes $p$ dividing $d$ have the property that $\prod_{i=1}^k P_i^{\nu\{n_i/\nu\}}$ is mod $p$ a $\nu$th power residue. The density of primes for which a given integer, not a $\nu$th power, is a $\nu$th power residue is $(\nu-1)/\nu$ for $\nu = 2$ or 3.
 
 Since by the prime number theorem
 
@@ -3300,7 +3300,7 @@ $$
 \prod_{p\leq q(d)}p \leq \exp\{q(d)+o(q(d))\}
 $$
 
-and for fixed $\varepsilon$ and $P_i$'s there exist only $v^k$ possible values for $\varepsilon\prod_{i=1}^k P_i^{v\{n_i/v\}}$, we get
+and for fixed $\varepsilon$ and $P_i$'s there exist only $\nu^k$ possible values for $\varepsilon\prod_{i=1}^k P_i^{\nu\{n_i/\nu\}}$, we get
 
 $$
 \prod_{p\mid d}p \leq \exp\{\delta_1q(d)+o(q(d))\},
@@ -3311,15 +3311,15 @@ where
 $$
 \delta_1 =
 \begin{cases}
-1 & \text{if }\varepsilon\prod_{i=1}^k P_i^{n_i}\text{ is a }v\text{th power},\\
-\dfrac{v-1}{v} & \text{otherwise}
+1 & \text{if }\varepsilon\prod_{i=1}^k P_i^{n_i}\text{ is a }\nu\text{th power},\\
+\dfrac{\nu-1}{\nu} & \text{otherwise}
 \end{cases}
 $$
 
 and $o(q(d))$ can be effectively computed. Hence
 
 $$
-|D| \leq \exp\{(v-1)\delta_1q(d)+o(q(d))\}.
+|D| \leq \exp\{(\nu-1)\delta_1q(d)+o(q(d))\}.
 \tag{158}
 $$
 
@@ -3327,27 +3327,27 @@ Now, let $p$ be any rational prime dividing $d/(P_k,d)$ and $\mathfrak p$ any pr
 
 $$
 \begin{aligned}
-\operatorname{ord}_{\mathfrak p}d^{1/v}
-&\leq \operatorname{ord}_{\mathfrak p}P_k\left(a'^n\beta''^m-\zeta a''^n\beta'^m\right)\\
+\operatorname{ord}_{\mathfrak p}d^{1/\nu}
+&\leq \operatorname{ord}_{\mathfrak p}P_k\left(\alpha'^n\beta''^m-\zeta \alpha''^n\beta'^m\right)\\
 &\leq 2\operatorname{ord}_{\mathfrak p}P_k+
-\operatorname{ord}_{\mathfrak p}\left(\frac{a''^n}{a'^n}-\zeta^{-1}\frac{\beta''^m}{\beta'^m}\right).
+\operatorname{ord}_{\mathfrak p}\left(\frac{\alpha''^n}{\alpha'^n}-\zeta^{-1}\frac{\beta''^m}{\beta'^m}\right).
 \end{aligned}
 \tag{159}
 $$
 
-where $a'$, $a''$, $\beta'$, $\beta''$, $\zeta$ and $n,m$ are described in Lemma 9. Since $\zeta$ is contained in $R$ and $R$ is of degree $\leq 3$ we have $\zeta^6=1$.
+where $\alpha'$, $\alpha''$, $\beta'$, $\beta''$, $\zeta$ and $n,m$ are described in Lemma 9. Since $\zeta$ is contained in $R$ and $R$ is of degree $\leq 3$ we have $\zeta^6=1$.
 
 If
 
 $$
-\frac{a''^{6n}}{a'^{6n}}-\frac{\beta''^{6m}}{\beta'^{6m}}=0,
+\frac{\alpha''^{6n}}{\alpha'^{6n}}-\frac{\beta''^{6n}}{\beta'^{6n}}=0,
 $$
 
 it follows by Lemma 1
 
 $$
-\operatorname{ord}_{\mathfrak p}\left(\frac{a''^n}{a'^n}-\zeta^{-1}\frac{\beta''^m}{\beta'^m}\right)
-=\operatorname{ord}_{\mathfrak p}\left(\zeta\frac{a''^{6n}\beta'^{6m}}{a'^{6n}\beta''^{6m}}-1\right)
+\operatorname{ord}_{\mathfrak p}\left(\frac{\alpha''^n}{\alpha'^n}-\zeta^{-1}\frac{\beta''^m}{\beta'^m}\right)
+=\operatorname{ord}_{\mathfrak p}\left(\zeta\frac{\alpha''^n\beta'^m}{\alpha'^n\beta''^m}-1\right)
 \leq \frac{\nu\log 2}{\log p}<c_{20}.
 \tag{160}
 $$
@@ -3355,15 +3355,15 @@ $$
 If
 
 $$
-\frac{a''^{6n}}{a'^{6n}}-\frac{\beta''^{6m}}{\beta'^{6m}}\neq 0,
+\frac{\alpha''^{6n}}{\alpha'^{6n}}-\frac{\beta''^{6m}}{\beta'^{6m}}\neq 0,
 $$
 
-since $\beta''/\beta'$ is a $p$-adic unit we have by Theorem 1
+since $\beta''/\beta'$ is a $\mathfrak p$-adic unit we have by Theorem 1
 
 $$
 \begin{aligned}
-\operatorname{ord}_{\mathfrak p}\left(\frac{a''^n}{a'^n}-\zeta^{-1}\frac{\beta''^m}{\beta'^m}\right)
-&\leq \operatorname{ord}_{\mathfrak p}\left(\frac{a''^{6n}}{a'^{6n}}-\frac{\beta''^{6m}}{\beta'^{6m}}\right)\\
+\operatorname{ord}_{\mathfrak p}\left(\frac{\alpha''^n}{\alpha'^n}-\zeta^{-1}\frac{\beta''^m}{\beta'^m}\right)
+&\leq \operatorname{ord}_{\mathfrak p}\left(\frac{\alpha''^{6n}}{\alpha'^{6n}}-\frac{\beta''^{6m}}{\beta'^{6m}}\right)\\
 &<c_{21}a^4p^{16}\left(\log^3\max(6|n|,6|m|)+p^9a^3\right).
 \end{aligned}
 \tag{161}
@@ -3372,7 +3372,7 @@ $$
 where
 
 $$
-a\leq\log\max\{|eD|,|a'\beta'|,|a'\beta''|,|a''\beta'|,|a''\beta''|\}.
+a\leq\log\max\{|eD|,\overline{|\alpha'\beta'|},\overline{|\alpha'\beta''|},\overline{|\alpha''\beta'|},\overline{|\alpha''\beta''|}\}.
 $$
 
 It follows by (136) and (158)
@@ -3386,7 +3386,7 @@ Further, by (137) and Theorem 9 we have
 
 $$
 \log\max(6|n|,6|m|)
-\leq c_{22}+\log\log\max\left\{x^v,\prod_{i=1}^{k}P_i^{n_i}\right\}
+\leq c_{22}+\log\log\max\left\{x^\nu,\prod_{i=1}^{k}P_i^{n_i}\right\}
 \leq c_{23}\log\log|d|.
 \tag{163}
 $$
@@ -3395,8 +3395,8 @@ It follows from (159)--(163) that for each prime $p\mid d/(P_k,d)$
 
 $$
 \begin{aligned}
-\operatorname{ord}_{\mathfrak p}d
-&\leq v\operatorname{ord}_{\mathfrak p}d^{1/v}\\
+\operatorname{ord}_p d
+&\leq \nu\operatorname{ord}_{\mathfrak p}d^{1/\nu}\\
 &\leq p^{16}\exp\{4\delta^{-1}q(d)+o(q(d))\}
 \left(\log^3\log|d|+p^9\exp\{3\delta^{-1}q(d)\}\right)\\
 &\leq \exp\{4\delta^{-1}q(d)+o(q(d))\}
@@ -3409,7 +3409,7 @@ Hence
 $$
 \begin{aligned}
 \log|d|
-&\leq \log P_k+\sum_{p\mid d/(P_k,d)}\log p\operatorname{ord}_{\mathfrak p}d\\
+&\leq \log P_k+\sum_{p\mid d/(P_k,d)}\log p\operatorname{ord}_p d\\
 &\leq \exp\{4\delta^{-1}q(d)+o(q(d))\}
 \left(\log^3\log|d|+\exp\{3\delta^{-1}q(d)\}\right).
 \end{aligned}
@@ -3418,10 +3418,10 @@ $$
 Solving this inequality with respect to $q(d)$ we obtain
 
 $$
-q(d)\geq\left(\frac{1}{6}\delta+o(1)\right)\log\log|d|,
+q(d)\geq\left(\frac{1}{7}\delta+o(1)\right)\log\log|d|,
 $$
 
-where $o(1)$ can be effectively computed and by Theorem 9 tends to zero when $\max\left\{x^v,\prod_{i=1}^{k}P_i^{n_i}\right\}$ tends to infinity, q.e.d.
+where $o(1)$ can be effectively computed and by Theorem 9 tends to zero when $\max\left\{x^\nu,\prod_{i=1}^{k}P_i^{n_i}\right\}$ tends to infinity, q.e.d.
 
 COROLLARY 6. If $q_1,\ldots,q_i,r_1,\ldots,r_j$ are distinct primes and $S_1,S_2$ positive integers, each of the following Diophantine equations
 
@@ -3429,7 +3429,7 @@ $$
 q_1^{y_1}q_2^{y_2}\dots q_i^{y_i}+r_1^{z_1}r_2^{z_2}\dots r_j^{z_j}
 =
 \begin{cases}
-\pm4S_1^{x_1}S_2^{x_2},\\
+4S_1^{x_1}S_2^{x_2},\\
 2S_1^{x_1}S_2^{x_2},& S_1S_2\ \text{odd},\\
 S_1^{x_1}S_2^{x_2},& S_1S_2\ \text{odd or }x_2=1,
 \end{cases}
@@ -3439,7 +3439,7 @@ $$
 q_1^{y_1}q_2^{y_2}\dots q_i^{y_i}-r_1^{z_1}r_2^{z_2}\dots r_j^{z_j}
 =
 \begin{cases}
-\pm4S_1^{x_1},\\
+4S_1^{x_1},\\
 3S_1^{x_1},& S_1\not\equiv0\pmod{3},\\
 2S_1^{x_1},& S_1\not\equiv0\pmod{2},\\
 S_1^{x_1},& S_1\not\equiv0\pmod{6}\text{ or }x_1=1
@@ -3468,11 +3468,11 @@ $$
 4y(S_1^{x_1}S_2+y)=(S_1^{x_1}S_2+y)^2-S_1^{2x_1}S_2^2
 $$
 
-and from Theorem 10 case (iii) and (iv) with $v=2$ that if $y>0$, $(y,S_1S_2)=1$ and either $(4,S_1S_2)=S_2$ or $S_2=x_1=1$, then
+and from Theorem 10 case (iii) and (iv) with $\nu=2$ that if $y>0$, $(y,S_1S_2)=1$ and either $(4,S_1S_2)=S_2$ or $S_2=x_1=1$, then
 
 $$
 q(y)+q(S_1^{x_1}S_2+y)
->\left(\frac{2}{7}+o(1)\right)\log\log(S_1^{x_1}S_2+y).
+>\left(\frac{2}{7}+o(1)\right)\log\log(S_1^{x_1}S_2^{x_2}+y).
 $$
 
 In both cases $o(1)$ can be effectively computed, which implies the corollary except for the equations
@@ -3485,7 +3485,7 @@ $$
 In order to solve these equations we apply Theorem 10 case (iii) with
 
 $$
-v=3,\quad \varepsilon=-1,\quad P_1=S_1,\quad P_2=E\prod_{\mu=1}^{j}r_\mu^{3-3\{z_\mu/3\}},\quad w=\prod_{\mu=1}^{j}r_\mu^{[z_\mu/3]+1}.
+\nu=3,\quad \varepsilon=-1,\quad P_1=S_1,\quad P_2=E\prod_{\mu=1}^{j}r_\mu^{3-3\{z_\mu/3\}},\quad x=\prod_{\mu=1}^{j}r_\mu^{[z_\mu/3]+1}.
 $$
 
 We get
@@ -3494,7 +3494,7 @@ $$
 \begin{aligned}
 \max\{q_1,\ldots,q_i,r_1,\ldots,r_j\}
 &=q(x^3+P_1^{x_1}P_2)\\
-&\geq \left(\frac{1}{7}+o(1)\right)\log\log|x^3+P_1^{x_1}P_2|\\
+&> \left(\frac{1}{7}+o(1)\right)\log\log|x^3+P_1^{x_1}P_2|\\
 &>\left(\frac{1}{7}+o(1)\right)\log\log q_1^{y_1}\cdots q_r^{y_r},
 \end{aligned}
 $$
@@ -3505,19 +3505,19 @@ which permits to calculate $y_1,\ldots,y_r$ since $o(1)$ is effectively computab
 
 One of the consequences of Theorem 10 merits to be stated as a separate theorem.
 
-**THEOREM 11.** If $v=2$ or $3$, $A$ and $E$ are non-zero integers then
+**THEOREM 11.** If $\nu=2$ or $3$, $A$ and $E$ are non-zero integers then
 
 $$
-\lim_{x\to\infty}\frac{q(Ax^v-E)}{\log\log x}\geq
+\varliminf_{x=\infty}\frac{q(Ax^\nu-E)}{\log\log x}\geq
 \begin{cases}
-\frac{4}{7} & \text{if $v=2$ and $AE$ is not a perfect square}\\
-&\text{or $v=3$ and $A^2E$ is a perfect cube,}\\
-\frac{2}{7} & \text{if $v=2$ and $AE$ is a perfect square,}\\
-\frac{3}{14} & \text{if $v=3$ and $A^2E$ is not a perfect cube.}
+\frac{4}{7} & \text{if $\nu=2$ and $AE$ is not a perfect square}\\
+&\text{or $\nu=3$ and $A^2E$ is a perfect cube,}\\
+\frac{2}{7} & \text{if $\nu=2$ and $AE$ is a perfect square,}\\
+\frac{3}{14} & \text{if $\nu=3$ and $A^2E$ is not a perfect cube.}
 \end{cases}
 $$
 
-Proof. Since $Ax^v-E=A^{1-v}((Ax)^v-A^{v-1}E)$ we apply Theorem 10 case (iv) with $\varepsilon P_1=A^{v-1}E$ and obtain the assertion except in the case $A^2E$ being a perfect cube. In this case we set $A^2E=F^3$ and since
+Proof. Since $Ax^\nu-E=A^{1-\nu}((Ax)^\nu-A^{\nu-1}E)$ we apply Theorem 10 case (iv) with $\varepsilon P_1=A^{\nu-1}E$ and obtain the assertion except in the case $A^2E$ being a perfect cube. In this case we set $A^2E=F^3$ and since
 
 $$
 q(y^3-A^2E)\geq q(y^2+Fy+F^2)=q((2y+F)^2+3F^2)
@@ -3528,21 +3528,21 @@ we apply Theorem 10 case (iv) with $\varepsilon P_1=-3F^2$.
 **COROLLARY 7.** If $f(x)$ is any quadratic polynomial without a double root, then
 
 $$
-\lim_{x\to\infty}\frac{q(f(x))}{\log\log x}\geq
+\varliminf_{x=\infty}\frac{q(f(x))}{\log\log x}\geq
 \begin{cases}
 \frac{4}{7} & \text{if $f$ is irreducible,}\\
-\frac{3}{7} & \text{if $f$ is reducible.}
+\frac{2}{7} & \text{if $f$ is reducible.}
 \end{cases}
 $$
 
 Proof is obtained by reducing $f(x)$ to the canonical form.
 
-Theorem 11 can be improved if $v=2$, $E\mid 4$ or $v=3$, $E\mid 3$. The latter case was done by Nagell [18], cf. [19]. We prove
+Theorem 11 can be improved if $\nu=2$, $E\mid 4$ or $\nu=3$, $E\mid 3$. The latter case was done by Nagell [18], cf. [19]. We prove
 
 **THEOREM 12.** If $A\neq0$ is an integer and $E\mid4$, then
 
 $$
-\lim_{x\to\infty}\frac{q(Ax^2-E)}{\log\log x}\geq
+\varliminf_{x=\infty}\frac{q(Ax^2-E)}{\log\log x}\geq
 \begin{cases}
 4 & \text{if $AE$ is not a perfect square,}\\
 2 & \text{if $AE$ is a perfect square.}
@@ -3638,16 +3638,16 @@ Solving this inequality with respect to $q(d)$ we obtain the theorem.
 
 The theorems which follow go in the direction opposite to that of Theorems 11 and 12.
 
-THEOREM 13. If $v$, $A$, $E$ are non-zero integers, $v\geq2$, then
+THEOREM 13. If $\nu$, $A$, $E$ are non-zero integers, $\nu\geq2$, then
 
 $$
-\lim_{x=\infty}\frac{\log q(Ax^v-E)\log\log\log x}{\log|Ax^v-E|}
+\varliminf_{x=\infty}\frac{\log q(Ax^\nu-E)\log\log\log x}{\log|Ax^\nu-E|}
 \leq
 \begin{cases}
-e^{-\gamma}\dfrac{2v}{\varphi(2v)}&\text{if }AE<-1,\\
+e^{-\gamma}\dfrac{2\nu}{\varphi(2\nu)}&\text{if }AE<-1,\\
 2e^{-\gamma}&\text{if }AE=-1,\\
 e^{-\gamma}&\text{if }AE=1,\\
-e^{-\gamma}\dfrac{v}{\varphi(v)}&\text{if }AE>1,
+e^{-\gamma}\dfrac{\nu}{\varphi(\nu)}&\text{if }AE>1,
 \end{cases}
 $$
 
@@ -3658,10 +3658,10 @@ Proof. We assume without loss of generality $A>0$, set for positive integers $n$
 $$
 x_n=
 \begin{cases}
-A^{-1}(A^{v-1}E)^{2n}&\text{if }AE<-1,\\
+A^{-1}(A^{\nu-1}E)^{2n}&\text{if }AE<-1,\\
 2^{2n-1}&\text{if }AE=-1,\\
 2^n&\text{if }AE=1,\\
-A^{-1}(A^{v-1}E)^n&\text{if }AE>1
+A^{-1}(A^{\nu-1}E)^n&\text{if }AE>1
 \end{cases}
 $$
 
@@ -3674,12 +3674,12 @@ $$
 On the other hand,
 
 $$
-Ax_n^v-E=E\times
+Ax_n^\nu-E=E\times
 \begin{cases}
-(A^{v-1}E)^{2vn-1}&\text{if }AE<-1,\\
-(-2^v)^{2n-1}-1&\text{if }AE=-1,\\
-2^{vn}-1&\text{if }AE=1,\\
-(A^{v-1}E)^{vn-1}-1&\text{if }AE>1.
+(A^{\nu-1}E)^{2\nu n-1}&\text{if }AE<-1,\\
+(-2^\nu)^{2n-1}-1&\text{if }AE=-1,\\
+2^{\nu n}-1&\text{if }AE=1,\\
+(A^{\nu-1}E)^{\nu n-1}-1&\text{if }AE>1.
 \end{cases}
 $$
 
@@ -3700,17 +3700,17 @@ $$
 It follows that
 
 $$
-\lim_{n=\infty}\frac{\log q(Ax_n^v-E)\log\log\log x_n}{\log|Ax_n^v-E|}
+\varliminf_{n=\infty}\frac{\log q(Ax_n^\nu-E)\log\log\log x_n}{\log|Ax_n^\nu-E|}
 \leq
-\lim_{n=\infty}\frac{(\varphi(kn-1)+d(kn-1))\log\log n}{kn},
+\varliminf_{n=\infty}\frac{(\varphi(kn-1)+d(kn-1))\log\log n}{kn},
 $$
 
-where $k=2v$ if $AE<-1$, $k=2$ if $AE=-1$, $k=1$ if $AE=1$ and $k=v$ if $AE>1$.
+where $k=2\nu$ if $AE<-1$, $k=2$ if $AE=-1$, $k=1$ if $AE=1$ and $k=\nu$ if $AE>1$.
 
 Now, a standard argument (cf. [14], § 59) shows that
 
 $$
-\lim_{n=\infty}\frac{\varphi(kn-1)\log\log n}{kn}
+\varliminf_{n=\infty}\frac{\varphi(kn-1)\log\log n}{kn}
 =e^{-\gamma}\frac{k}{\varphi(k)}.
 $$
 
@@ -3722,12 +3722,12 @@ $$
 
 the theorem follows.
 
-If $v=2$, $E|4$ Theorem 13 can be improved to the following
+If $\nu=2$, $E|4$ Theorem 13 can be improved to the following
 
 THEOREM 14. If $A$, $E$, $r$, $s$ are integers, $Ar\neq0$, $E|4$, then
 
 $$
-\lim_{x=\infty}\frac{\log q(A(rx+s)^2-E)\log\log\log x}{\log|A(rx+s)^2-E|}<\infty.
+\varliminf_{x=\infty}\frac{\log q(A(rx+s)^2-E)\log\log\log x}{\log|A(rx+s)^2-E|}<\infty.
 $$
 
 Proof. We assume without loss of generality that $A>0$, $r>0$, $s>|E|$ and set
@@ -3803,8 +3803,8 @@ $$
 It follows like in the proof of Theorem 13:
 
 $$
-\lim_{x\to\infty}\frac{\log q(A(rx_n+s)^2-E)\log\log\log x_n}{\log(A(rx_n+s)^2-E)}
-\leq\lim_{n\to\infty}\frac{(\varphi(2ln+1)+d(2ln+1))\log\log n}{2ln}
+\varliminf_{n=\infty}\frac{\log q(A(rx_n+s)^2-E)\log\log\log x_n}{\log(A(rx_n+s)^2-E)}
+\leq\varliminf_{n=\infty}\frac{(\varphi(2ln+1)+d(2ln+1))\log\log n}{2ln}
 =e^{-\gamma}\frac{2l}{\varphi(2l)}<\infty,
 $$
 
@@ -3815,7 +3815,7 @@ Theorems 13 and 14 do not say anything about $q(f(x))$ for a general quadratic p
 THEOREM 15. If $f(x)$ is any polynomial of degree $\nu>1$ with integer coefficients, then
 
 $$
-\lim_{x\to\infty}\frac{\log q(f(x))}{\log|f(x)|}\leq
+\varliminf_{x=\infty}\frac{\log q(f(x))}{\log|f(x)|}\leq
 \begin{cases}
 \frac{1}{2}P(4)&\text{for }\nu=2,\\
 \frac{1}{2}P(6)&\text{for }\nu=3,\\
@@ -3896,9 +3896,9 @@ By Gauss's Lemma we can assume that in Lemma 11 both polynomials $g_n(x)$ and $f
 
 $$
 \begin{aligned}
-\lim_{x=\infty}\frac{\log q(f(x))}{\log|f(x)|}
-&\leq\lim_{x=\infty}\frac{\log q(f(h_n(x)))}{\log|f(h_n(x))|}\\
-&\leq\lim_{x=\infty}
+\varliminf_{x=\infty}\frac{\log q(f(x))}{\log|f(x)|}
+&\leq\varliminf_{x=\infty}\frac{\log q(f(h_n(x)))}{\log|f(h_n(x))|}\\
+&\leq\varliminf_{x=\infty}
 \frac{\log\max\{|g_n(x)|,\left|f(h_n(x))/g_n(x)\right|\}}{\log|f(h_n(x))|}\\
 &=\frac{\max\{u_{n+1}+1,\nu u_1\cdots u_n-u_{n+1}-1\}}{\nu u_1\cdots u_n}
 =\frac{u_{n+1}+1}{\nu u_1\cdots u_n}.
@@ -3908,7 +3908,7 @@ $$
 Since the last inequality holds for every $n$, we get
 
 $$
-\lim_{x=\infty}\frac{\log q(f(x))}{\log|f(x)|}\leq P(\nu)\qquad(\nu>3).
+\varliminf_{x=\infty}\frac{\log q(f(x))}{\log|f(x)|}\leq P(\nu)\qquad(\nu>3).
 $$
 
 It remains to consider $\nu=2$ and $\nu=3$. If $\nu=2$ we have
@@ -3920,18 +3920,18 @@ $$
 where $f_1(x)$ is a quartic polynomial with integer coefficients. It follows by the already proved part of the theorem
 
 $$
-\lim_{x=\infty}\frac{\log q(f_1(x))}{\log|f_1(x)|}\leq P(4)
+\varliminf_{x=\infty}\frac{\log q(f_1(x))}{\log|f_1(x)|}\leq P(4)
 $$
 
 and
 
 $$
 \begin{aligned}
-\lim_{x=\infty}\frac{\log q(f(x))}{\log|f(x)|}
-&\leq\lim_{x=\infty}
+\varliminf_{x=\infty}\frac{\log q(f(x))}{\log|f(x)|}
+&\leq\varliminf_{x=\infty}
 \frac{\log\max\{|f(x)|,\left|1+f'(x)+\frac12f''(x)f(x)\right|,q(f_1(x))\}}
 {\log|f(x+f(x)+f(x+f(x)))|}\\
-&\leq\max\left\{\frac12,\frac14,\frac12P(4)\right\}
+&\leq\max\left\{\frac14,\frac14,\frac12P(4)\right\}
 =\frac12P(4).
 \end{aligned}
 $$
@@ -3945,15 +3945,15 @@ $$
 where $G_1,G_2$ are cubic polynomials with integer coefficients. Applying again Lemma 10 with $F(x)=\pm G_1(x)$ we find a polynomial $H_1(x)\in S$ such that $G_1(H_1(x))=G_3(x)G_4(x)$, where $G_3,G_4$ are cubic polynomials with integer coefficients. It follows by the already proved part of the theorem
 
 $$
-\lim_{x=\infty}\frac{\log q(G_2(H_1(x)))}{\log|G_2(H_1(x))|}\leq P(6)
+\varliminf_{x=\infty}\frac{\log q(G_2(H_1(x)))}{\log|G_2(H_1(x))|}\leq P(6)
 $$
 
 and since $f(H(H_1(x)))=G_2(H_1(x))G_3(x)G_4(x)$
 
 $$
 \begin{aligned}
-\lim_{x=\infty}\frac{\log q(f(x))}{\log|f(x)|}
-&\leq\lim_{x=\infty}
+\varliminf_{x=\infty}\frac{\log q(f(x))}{\log|f(x)|}
+&\leq\varliminf_{x=\infty}
 \frac{\log\max\{q(G_2(H_1(x))),|G_3(x)|,|G_4(x)|\}}
 {\log|f(H(H_1(x)))|}\\
 &\leq\max\left\{\frac12P(6),\frac14,\frac14\right\}
@@ -3967,11 +3967,11 @@ The above proof of Theorem 15 suggests the following
 
 PROBLEM. Does there exist for any polynomial $f(x)\in S$ and any $\varepsilon>0$ a polynomial $h(x)\in S$ of degree $d$ such that the degree of each irreducible factor of $f(h(x))$ is less than $\varepsilon d$?
 
-I do not know the answer to this problem even for $f(x)=4x^2+ +4x+9$, $\varepsilon=\frac12$.
+I do not know the answer to this problem even for $f(x)=4x^2+4x+9$, $\varepsilon=\frac12$.
 
-Added in proof. 1. The proof of Theorem 5 furnishes an effective bound for the size of all solutions of (104). Indeed, taking into account that $g<h(d)$ (the class-number of the ring generated by $\sqrt d$) and solving (110) for $g=78$ we get $m<\max\{2\cdot10^{13},h(d)+2\}$. A similar remarks applies to Theorem 6.
+Added in proof. 1. The proof of Theorem 5 furnishes an effective bound for the size of all solutions of (104). Indeed, taking into account that $g\leq h(d)$ (the class-number of the ring generated by $\sqrt d$) and solving (110) for $g=78$ we get $m\leq\max\{2\cdot10^{13},h(d)+2\}$. A similar remarks applies to Theorem 6.
 
-2. The argument used in the proof of Theorem 10 shows also that in the case (i) and (iii) if $P_1=1$ then $q(d)>(\delta+o(1))\log\log|d|$. For (iii), $\nu=2$ it is shown by a different method as Theorem 12.
+2. The argument used in the proof of Theorem 10 shows also that in the case (i) and (iii) if $P_1=1$ then $q(d)\geq(\delta+o(1))\log\log|d|$. For (iii), $\nu=2$ it is shown by a different method as Theorem 12.
 
 References
 
@@ -3991,7 +3991,7 @@ References
 
 [8] P. Chowla, S. Chowla, M. Dunton, D. J. Lewis, *Diophantine equations in quadratic number fields*, Calcutta Math. Soc. Golden Jubilee Commemoration Vol. (1958/59), Part II, pp. 317-322.
 
-[9] A. O. Gelfond, *Sur l'approximation du rapport de deux nombres algébriques au moyen de nombres algébriques* (Russian), Izv. Akad. Nauk USSR (1939), pp. 509-518.
+[9] A. O. Gelfond, *Sur l'approximation du rapport de deux nombres algébriques au moyen de nombres algébriques* (Russian), Izv. Akad. Nauk SSSR (1939), pp. 509-518.
 
 [10] — *Sur la divisibilité de la différence des puissances de deux nombres entiers par une puissance d'un idéal premier*, Mat. Sb. 7 (1949), pp. 7-25.
 
@@ -4003,17 +4003,17 @@ References
 
 [14] E. Landau, *Handbuch der Lehre von der Verteilung der Primzahlen*, New York 1953.
 
-[15] — *Abschätzungen von Charaktersummen, Einheiten und Klassenzahlen*, Nachr. Göttingen (1918), pp. 79-97.
+[15] — *Abschatzungen von Charaktersummen, Einheiten und Klassenzahlen*, Nachr. Göttingen (1918), pp. 79-97.
 
 [16] K. Mahler, *Über den grössten Primteiler spezieller Polynome zweiten Grades*, Archiv. for math. naturvid. 41 Nr 6 (1935).
 
-[17] T. Nagell, *Sur l'impossibilité de quelques équations à deux indéterminées*, Norsk Mat. Forenings Skrifter 1 Nr 13 (1923).
+[17] T. Nagell, *Sur l'impossibilité de quelques équations à deux indeterminées*, Norsk Mat. Forenings Skrifter 1 Nr 13 (1923).
 
 [18] — *Über den grössten Primteiler gewisser Polynome dritten Grades*, Math. Ann. 114 (1937), pp. 284-292.
 
 [19] — *Contributions to the theory of a category of Diophantine equations of the second degree with two unknowns*, Nova Acta Regiae Soc. Sc. Upsaliensis (4) 16 Nr 2 (1955).
 
-[20] H. Rumsey Jr. and E. C. Posner, *On a class of exponential equations*, Proc. Amer. Math. Soc. 15 (1964), pp. 974-978.
+[20] H. Rumsey Jr. and E. C. Posner, *On a class of exponential equations*, Proc. Amer. Math. Soc. 15 (1964), pp. 974-978).
 
 [21] A. Schinzel, *The intrinsic divisors of Lehmer numbers in the case of negative discriminant*, Ark. Mat. 4 (1962), pp. 413-416.
 
@@ -4023,7 +4023,7 @@ References
 
 [24] S. B. Townes, *Notes on the Diophantine equation $x^2+7y^2=2^{n+2}$*, Proc. Amer. Math. Soc. 13 (1962), pp. 864-869.
 
-[25] M. M. Ward, *The intrinsic divisors of Lehmer numbers*, Ann. of Math. (2) 62 (1955), pp. 230-236.
+[25] M. Ward, *The intrinsic divisors of Lehmer numbers*, Ann. of Math. (2) 62 (1955), pp. 230-236.
 
 [26] J. Wójcik, *Diophantine equations involving primes*, Ann. Polon. Math. 18 (1966), pp. 315-321.
 

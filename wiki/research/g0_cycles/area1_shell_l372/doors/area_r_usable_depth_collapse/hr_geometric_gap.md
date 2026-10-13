@@ -412,7 +412,7 @@ every index `j` with `a_j <= 2` there is a digit `>= 3` in
 an equivalence: (A'') is ladder-aware, no reverse implication is
 supplied, and an abstract CF with a huge digit at index 20 and all
 later digits 1 has HR at `j = 100` with no digit `>= 3` in the stated
-window (the verification pass's correction of the earlier "is exactly").
+window.
 Checker: `evidence/depth_free/cond3_scope.py` (control `assume_all_levels` must
 exit nonzero).
 

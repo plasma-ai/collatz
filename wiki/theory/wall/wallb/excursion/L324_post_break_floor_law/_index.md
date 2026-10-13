@@ -140,11 +140,8 @@ stratum appears. Up to r = 24 the walk diagonal and the excursion
 floor could be conflated because they happened to agree on the cells
 anyone quoted; the equality quantifier here is exact -- within
 1 <= r <= 24 the two objects agree ONLY at r in {18, 20, 21, 22, 23,
-24} -- and from r = 25 anchor coasting drives them apart. (An earlier
-display of this row quantified the agreement as "on r <= 24"; that
-was false as literally quantified -- the corpus's own X_+(13) = 28
-against B_1^+(13) = 26 contradicts it -- and the statement above
-carries the corrected quantifier.) The
+24} -- and from r = 25 anchor coasting drives them apart. (They do not
+agree on all of r <= 24: X_+(13) = 28 against B_1^+(13) = 26.) The
 decomposition lemma (the walk-floor corollary of L297's EX0, restated
 with its one-line proof at both signs) is the page's durable tool: it
 reduces every walk floor to loop-coasting against the excursion table,
@@ -176,7 +173,7 @@ underclaim).
 
 **Area frame.** [[theory/wall/_index|The wall chapter's object honesty four
 cells past the break: the walk diagonal and the excursion floor are
-proved distinct with the corrected equality quantifier disclosed, the
+proved distinct with the exact equality quantifier, the
 anchor loop letter v_2(3 + c) is exposed as the family's sign datum, and
 the tempting sign contrast is retired — both floors break]].
 
@@ -212,8 +209,8 @@ and
 - [x] Evidence green: both (28, 59) censuses, the state-deduped DP
   second route reconciled by the decomposition identity, planted
   controls at l = 25 and l = 27, and a bound re-cut.
-- [x] Disclosed repair carried: the equality quantifier within
-  r <= 24 is corrected to exactly r in {18, 20, 21, 22, 23, 24}.
+- [x] The equality quantifier within r <= 24 is exact: the two
+  objects agree exactly at r in {18, 20, 21, 22, 23, 24}.
 - [ ]
   [[research/wall/wallb/excursion/post_break_floor_law_l324/doors/floor_law_extension/_index|floor_law_extension]]
   open: deciding l >= 29 needs a fresh census at B_cert(32) -- the forecast

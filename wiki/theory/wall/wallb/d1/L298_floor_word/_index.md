@@ -188,22 +188,7 @@ ENTAILED by the segment-definition walls (a non-pd prefix forces
 D3(x_1) = 3v(p) - 2(p - 1) in (0, 2], pinning v(p) = floor(2p/3);
 runs <= 2 cap pd-free gaps at 3) -- the walls are mutually
 consistent, and the pin/gap checks are data fidelity rather than
-independent cuts at this depth cap. On 2026-10-07 the Scope paragraph
-was corrected to report L295's five realized witnesses at (19, 30).
-On 2026-10-07 the statement's not-claimed realization clause was
-corrected from "whether any integral orbit realizes a funded floor
-segment is OPEN" to five engineered integers realizing one at the tight
-cell (19, 30) on W*(19), natural batteries realizing none, and only
-whether a divergent tail can walk the funded M = 2 corridor OPEN (L295,
-"Realized witnesses" addendum and not-claimed items (1) and (4)). On
-2026-10-07 the (19, 30) brute count was corrected from 10,015,005 to
-C(29, 19) = 20,030,010, the number of words the evidence enumerates, and
-the W2(i) recursion was attributed to L241 rather than L304. On
-2026-10-07 the same count was corrected from 10,015,005 to 20,030,010 at
-its remaining sites, the evidence page's summary (which the evidence row
-above repeats) and run note and the evidence script's docstring and
-check label, as the script's enumeration over
-combinations(range(29), 19) fixes; the script's checks are unchanged.
+independent cuts at this depth cap.
 
 ## Roadmap
 

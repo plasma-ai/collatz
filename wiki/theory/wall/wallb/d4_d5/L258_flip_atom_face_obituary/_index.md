@@ -350,15 +350,7 @@ conventions),
 M0 identity behind W-DET's aggregate recovery). Cited in prose,
 outside this cluster: L234 (the open-face statement of record),
 L206 (the door conventions), L245 and L224 (the C2'b theorem of
-record, via L257), the BS-3 atlas fence. The L234 locator, given
-as sec 7 before 2026-10-07, was corrected that day to _proof sec 8,
-where the open-face sentence stands (sec 7 is twin transport). On
-2026-10-07 the statement's wall clause was corrected from "Every
-kill is an instance of one of SEVEN STRUCTURAL WALLS" to every kill
-but the two T1 chart-label deaths (f1-f's cell selection, L256
-_proof sec 5; f3-f's pacing read, L257 _proof sec 6), which die by
-definition at leg (i) and land on no wall; _proof sec 2 and sec 5
-were restricted to match, and f1-f was removed from W-ONE's genre.
+record, via L257), the BS-3 atlas fence.
 
 ## Roadmap
 

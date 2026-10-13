@@ -6,11 +6,11 @@
 
 [8] R. Paley and N. Wiener, *Fourier Transforms in the complex domain*, AMS Colloq. Publ. XIX, 1934.
 
-[9] G. Pólya und G. Szegő, *Aufgaben und Lehrsätze aus der Analysis*, Vol. 2, 2. Aufl., Springer, Berlin 1954.
+[9] G. Pólya und G. Szegö, *Aufgaben und Lehrsätze aus der Analysis*, Vol. 2, 2. Aufl., Springer, Berlin 1954.
 
 [10] E. C. Titchmarsh, *The theory of the Riemann zeta-function*, Clarendon Press, Oxford 1951.
 
-[11] S. Voronin, *On the distribution of non-zero values of the Riemann zeta-function*, Proc. Steklov Inst. Math. 128 (1972), pp. 163–175.
+[11] S. Voronin, *On the distribution of non-zero values of the Riemann zeta-function*, Proc. Steklov Inst. Math. 128 (1972), pp. 153–175.
 
 [12] — *Theorem on the universality of the Riemann zeta-function*, Math. USSR Izv. 9 (1975), pp. 443–453.
 
@@ -33,7 +33,7 @@ In 1960 Apéry [1] proved that the equation $x^2-D=2^n$ ($D<0$, $D\neq-7$) has a
 
 Theorems 3 and 4 deal with the equation $x^2-D=2^n$ ($D>0$). In Theorem 4 we prove that this equation has at most four solutions. Surprisingly it turns out to be possible to construct infinitely many equations each one admitting precisely four solutions. In Theorem 3 a complete classification is given for those equations with $0<D<10^{12}$ having exactly three or four solutions. I have not found any reference to the case $D>0$ except for a remark by Hasse ([6], p. 100) and a few congruence considerations by Browkin, Schinzel ([4], p. 311).
 
-Theorems 2, 3 and 4 depend on Corollary 1 of Theorem 1 which states that $n<435+10(\log|D|/\log2)$ for any solution $(x,n)$. This result makes it possible to solve a given equation $x^2-D=2^n$ in finitely many steps. Theorem 1 gives a good lower bound for the approximation to $\sqrt{2}$ by rational numbers whose denominators are a power of two. The proof of this theorem uses so-called hypergeometric functions. In 1937 Siegel [8] introduced these functions in the theory of diophantine approximations. By refining Siegel's method Baker [2] succeeded in giving a good lower bound for the rational approximations to $\sqrt{2}$. The proof of Theorem 1 is in fact an adaptation of Siegel's method.
+Theorems 2, 3 and 4 depend on Corollary 1 of Theorem 1 which states that $n<435+10(\log|D|/\log2)$ for any solution $(x,n)$. This result makes it possible to solve a given equation $x^2-D=2^n$ in finitely many steps. Theorem 1 gives a good lower bound for the approximation to $\sqrt{2}$ by rational numbers whose denominators are a power of two. The proof of this theorem uses so-called hypergeometric functions. In 1937 Siegel [8] introduced these functions in the theory of diophantine approximations. By refining Siegel's method Baker [2] succeeded in giving a good lower bound for the rational approximations to $\sqrt[3]{2}$. The proof of Theorem 1 is in fact an adaptation of Siegel's method.
 
 Theorem 5 is an analogue of Theorem 1 for some integers other than two. We do not work out the applications of this theorem here. The appendix of this paper contains a list of all equations $x^2-D=2^n$ with $|D|<1000$ which have two or more solutions, together with their solutions.
 
@@ -378,15 +378,15 @@ $$
 n<18+2\log|D|/\log2.
 $$
 
-Proof. We may assume that $n$ is odd. If $|D|<2^{96}$ then $n<1395$ according to Corollary 1. Let $\sqrt{2}=\sum_{k=0}^{\infty}a_k2^{-k}$ with $a_k\in\{0,1\}$ for all $k. The values of $a_k$ for $k\leq700$ are given in the appendix. It follows from Table III that $|x-2^{n/2}|\geq2^{-9}$ for $n<1395$. Combining this estimate with $|x-2^{n/2}|<|D|/2^{n/2}$ we find $n<18+2\log|D|/\log2$.
+Proof. We may assume that $n$ is odd. If $|D|<2^{96}$ then $n<1395$ according to Corollary 1. Let $\sqrt{2}=\sum_{k=0}^{\infty}\alpha_k2^{-k}$ with $\alpha_k\in\{0,1\}$ for all $k$. The values of $\alpha_k$ for $k\leq700$ are given in the appendix. It follows from Table III that $|x-2^{n/2}|\geq2^{-9}$ for $n<1395$. Combining this estimate with $|x-2^{n/2}|<|D|/2^{n/2}$ we find $n<18+2\log|D|/\log2$.
 
 **4. THEOREM 2.** Let $D\in\mathbb{N}$ be odd. The equation $x^2+D=2^n$ has two or more solutions in positive integers $x,n$ if and only if $D=7$, $23$ or $2^k-1$ for some $k\geq4$. The solutions in these exceptional cases are given by
 
-(a) $D=7$, \qquad $(x,n)=(1,3)$, $(3,4)$, $(5,5)$, $(11,7)$, $(181,15)$,
+(a) $D=7$, $(x,n)=(1,3)$, $(3,4)$, $(5,5)$, $(11,7)$, $(181,15)$,
 
-(b) $D=23$, \qquad $(x,n)=(3,5)$, $(45,11)$,
+(b) $D=23$, $(x,n)=(3,5)$, $(45,11)$,
 
-(c) $D=2^k-1$ $(k\geq4)$, \qquad $(x,n)=(1,k)$, $(2^{k-1}-1,2k-2)$.
+(c) $D=2^k-1$ $(k\geq4)$, $(x,n)=(1,k)$, $(2^{k-1}-1,2k-2)$.
 
 Proof. We first treat the case $D\not\equiv-1\pmod 8$. Suppose there exist two solutions $(y,l)$ and $(z,m)$ say. Since $y$ and $z$ are odd, we have $1+D\equiv2^l\pmod 8$ and $1+D\equiv2^m\pmod 8$. Furthermore, $D\not\equiv-1\pmod 8$ and hence $l,m<3$. This implies $1+D\equiv2^l\not\equiv2^m\equiv D+1\pmod 8$, which is a contradiction.
 
@@ -396,7 +396,7 @@ Assume $|a_m|=1$ and $m\cdot e$ is even. This implies $x^2+D=2^{2+me}$ for some 
 
 Assume $|a_m|=1$ and $m\cdot e$ is odd. This implies $x^2+D=2^{2+me}$ for some $x\in\mathbb{N}$. We distinguish two cases depending on whether $D$ exceeds $2^{96}$ or not.
 
-(I) $D<2^{96}$. From Corollary 2 of Theorem 1 it follows that $2+me<18+2\log D/\log2$. Further $2^{2+e}=M^2+D$ implies $e>(\log D/\log2)-2$. Hence, by $D\geq7$,
+(I) $D<2^{96}$. From Corollary 2 of Theorem 1 it follows that $2+me<18+2\log D/\log2$. Further $2^{2+e}=M^2+D$ implies $e\geq(\log D/\log2)-2$. Hence, by $D\geq7$,
 
 $$
 m<20\frac{\log2}{\log(D/4)}+2<27.
@@ -412,7 +412,7 @@ $$
 m<20\frac{\log2}{\log(D/4)}+2<9
 $$
 
-and hence $m\leq7$. Since $m$ is odd, we observe that $a_m\equiv1\pmod4$. So $|a_m|=1$ implies $a_m=1$. We must check whether $a_3=1$, $a_5=1$ or $a_7=1$ is possible. $a_3=1$ implies $M^2-2^e=1$. Hence $M=3$, $e=3$, contradicting $e\geq5$. $a_5=1$ implies $M^4-3M^2\cdot2^e+2^{2e}=1$ or equivalently,
+and hence $m\leq7$. Since $m$ is odd, we observe that $a_m\equiv1\pmod4$. So $|a_m|=1$ implies $a_m=1$. We must check whether $a_3=1$, $a_5=1$ or $a_7=1$ is possible. $a_3=1$ implies $M^2-2^e=1$. Hence $M=3$, $e=3$, contradicting $e\geq5$. $a_3=1$ implies $M^2-2^e=1$. Hence $M=3$, $e=3$, contradicting $e\geq5$. $a_5=1$ implies $M^4-3M^2 2^e+2^{2e}=1$ or equivalently,
 
 $$
 (M^2-3\cdot2^{e-1})^2=1+5\cdot2^{2e-2}.
@@ -420,15 +420,15 @@ $$
 
 A number of the shape $1+5\cdot2^{2e-2}$ can only be a square if $2e-2=4$, i.e. $e=3$, contradicting $e\geq5$. $a_7=1$ implies $M^6-5M^4\cdot2^e+6M^2\cdot2^{2e}-2^{3e}=1$, hence $M^6\equiv1\pmod{2^e}$. This implies $M^2\equiv1\pmod{2^e}$. Since $M^2+D=2^{2+e}$, it also follows that $M^2<4\cdot2^e$. Hence $M^2=1+\mu2^e$ for some $0\leq\mu\leq3$. This can only occur if $\mu=1$, $e=3$ or $\mu=3$, $e=4$ both contradicting $e\geq5$, and if $\mu=0$, i.e. $M=1$. If $M=1$, however, $1-5\cdot2^e+6\cdot2^{2e}-2^{3e}=1$ must have a solution, which is impossible.
 
-(II) $D>2^{96}$. From Corollary 1 of Theorem 1 it follows that $2+me<435+10\log D/\log2$. Together with $e>(\log D/\log2)-2$ this implies
+(II) $D>2^{96}$. From Corollary 1 of Theorem 1 it follows that $2+me<435+10\log D/\log2$. Together with $e\geq(\log D/\log2)-2$ this implies
 
 $$
 m<\frac{455}{\log(D/4)}\log2+10<15.
 $$
 
-Notice that $e>(\log D/\log2)-2>94$.
+Notice that $e\geq(\log D/\log2)-2>94$.
 
-It is obvious from the formula $a_m=Ma_{m-1}-2^ea_{m-2}$ that $a_m\equiv M^{m-1}\pmod{2^e}$. Hence $a_m=1$ implies $M^{m-1}\equiv1\pmod{2^e}$. Put $m=1+2^{t-1}a$ for some odd $a$. Since $m<15$ we may assume $t\leq2$. By $M^{m-1}\equiv1\pmod{2^e}$ we have $M^2\equiv1\pmod{2^{e-t}}$. Since $M^2<2^{2+e}$ we observe that $M^2=1+2^{e-t}\mu$ for some $0\leq\mu<2^{2+t}\leq16$. Suppose $M=1$. We can show by induction on $m$, that $a_m\equiv1-(m-2)2^e\pmod{2^{2e}}$ for all $m\geq2$. So $a_m=1$ implies $m-2\equiv0\pmod{2^e}$, which contradicts the fact that $m$ is odd. Hence we must assume $M>1$. Put $M=\pm1+\varrho\cdot2^k$ for some $k\geq2$, $\varrho$ odd. Then $1\pm\varrho\cdot2^{k+1}+\varrho^2 2^{2k}=1+\mu\cdot2^{e-t}$ or equivalently $\varrho\cdot2^{k+1}(\varrho\cdot2^{k-1}\pm1)=\mu\cdot2^{e-t}$. We divide this equality by $2^{e-t}$ and obtain $\varrho(\varrho\cdot2^{k-1}\pm1)\leq\mu$. By $2^{e-t}\mid2^{k+1}$, we have $k+1\geq e-t>92$. Since $\mu<16$ and $k\geq92$, we find $2^{91}-1\leq\varrho(\varrho\cdot2^{k-1}\pm1)\leq\mu\leq16$ which is impossible.
+It is obvious from the formula $a_m=Ma_{m-1}-2^ea_{m-2}$ that $a_m\equiv M^{m-1}\pmod{2^e}$. Hence $a_m=1$ implies $M^{m-1}\equiv1\pmod{2^e}$. Put $m=1+2^{t+1}\alpha$ for some odd $\alpha$. Since $m<15$ we may assume $t\leq2$. By $M^{m-1}\equiv1\pmod{2^e}$ we have $M^2\equiv1\pmod{2^{e-t}}$. Since $M^2<2^{2+e}$ we observe that $M^2=1+2^{e-t}\mu$ for some $0\leq\mu<2^{2+t}\leq16$. Suppose $M=1$. We can show by induction on $m$, that $a_m\equiv1-(m-2)2^e\pmod{2^{2e}}$ for all $m\geq2$. So $a_m=1$ implies $m-2\equiv0\pmod{2^e}$, which contradicts the fact that $m$ is odd. Hence we must assume $M>1$. Put $M=\pm1+\varrho\cdot2^k$ for some $k\geq2$, $\varrho$ odd. Then $1\pm\varrho\cdot2^{k+1}+\varrho^2 2^{2k}=1+\mu\cdot2^{e-t}$ or equivalently $\varrho\cdot2^{k+1}(\varrho\cdot2^{k-1}\pm1)=\mu\cdot2^{e-t}$. We divide this equality by $2^{e-t}$ and obtain $\varrho(\varrho\cdot2^{k-1}\pm1)\leq\mu$. By $2^{e-t}\mid2^{k+1}$, we have $k+1\geq e-t>92$. Since $\mu<16$ and $k\geq92$, we find $2^{91}-1\leq\varrho(\varrho\cdot2^{k-1}\pm1)\leq\mu\leq16$ which is impossible.
 
 Collecting all solutions that we have found we obtain the assertion of Theorem 2.
 
@@ -446,7 +446,7 @@ or
 
 (b) $m-2l\geq51$.
 
-Proof. We may assume that $k\geq3$. Notice that $2^l\geq y^2-x^2+8\geq12x+44>12\sqrt{8+D}+44$ and since $D\geq17$, this implies $l\geq7$. Suppose $l=7$. Then it follows from $2^l>12\sqrt{8+D}+44$ that $D\leq41$. The only value of $D$ such that $D\equiv1\pmod8$, $D\leq41$ and $D+2^l$ is a square, is $D=41$. It is easily checked by Tables II and III that $z^2-41=2^m$ with $7<m<65$ has no solutions. From now on we may assume that $l\geq8$.
+Proof. We may assume that $k\geq3$. Notice that $2^l\geq y^2-x^2+8\geq12x+44>12\sqrt{8+D}+44$ and since $D\geq17$, this implies $l\geq7$. Suppose $l=7$. Then it follows from $2^l>12\sqrt{8+D}+44$ that $D\leq41$. The only value of $D$ such that $D\equiv1\pmod8$, $D\leq41$ and $D+2^7$ is a square, is $D=41$. It is easily checked by Tables II and III that $z^2-41=2^m$ with $7<m<65$ has no solutions. From now on we may assume that $l\geq8$.
 
 Note that $x,y$ and $z$ are odd and that
 
@@ -464,55 +464,55 @@ uv=2^{l-2}-2^{k-2}
 \alpha(\alpha\cdot2^{l-2}+\varepsilon(u+v))=2^{m-l}-1,
 $$
 
-where $\varepsilon\in\{-1,1\}$ is determined by $z\equiv\varepsilon y\pmod4$. Notice that $(u-3)(v-3)\geq0$, since $v>u\geq3$ and hence $u+v\leq\frac{1}{2}uv+3=\frac{1}{2}(2^{l-2}-2^{k-2})+3\leq\frac{1}{2}(2^{l-2}+7)$. It follows from (4) that $a$ is odd and
+where $\varepsilon\in\{-1,1\}$ is determined by $z\equiv\varepsilon y\pmod4$. Notice that $(u-3)(v-3)\geq0$, since $v>u\geq3$ and hence $u+v\leq\frac{1}{3}uv+3=\frac{1}{3}(2^{l-2}-2^{k-2})+3\leq\frac{1}{3}(2^{l-2}+7)$. It follows from (4) that $\alpha$ is odd and
 
 $$
 \tag{5}
-\varepsilon(u+v)=\frac{2^r-1}{a}-a\cdot2^{l-2}=\frac{(2^r-a^2)2^{l-2}-1}{a},
+\varepsilon(u+v)=\frac{2^{m-l}-1}{\alpha}-\alpha\cdot2^{l-2}=\frac{(2^r-\alpha^2)2^{l-2}-1}{\alpha},
 $$
 
-where we have put $r=m-2l+2$. Using $u+v\leq\frac{1}{2}(2^{l-2}+7)$ it follows from (5) that
+where we have put $r=m-2l+2$. Using $u+v\leq\frac{1}{3}(2^{l-2}+7)$ it follows from (5) that
 
 $$
-|a^2-2^r|\leq\frac{a}{3}(1+7\cdot2^{2-l})+2^{2-l}\leq\frac{a}{3}\left(1+\frac{7}{64}\right)+\frac{1}{64}.
+|\alpha^2-2^r|\leq\frac{\alpha}{3}(1+7\cdot2^{2-l})+2^{2-l}\leq\frac{\alpha}{3}\left(1+\frac{7}{64}\right)+\frac{1}{64}.
 $$
 
-It is easily seen that $r>0$ and $|a-2^{r/2}|<\frac{1}{2}$. Hence $a$ is uniquely determined by $r$ and $r$ must be odd. Furthermore we find, on using $l\geq8$, that
+It is easily seen that $r>0$ and $|\alpha-2^{r/2}|<\frac{1}{2}$. Hence $\alpha$ is uniquely determined by $r$ and $r$ must be odd. Furthermore we find, on using $l\geq8$, that
 
 $$
 \tag{6}
-\left|\frac{a^2-2^r}{a}\right|<0.373\quad\text{if }a\geq5.
+\left|\frac{\alpha^2-2^r}{\alpha}\right|<0.373\quad\text{if }\alpha\geq5.
 $$
 
-Suppose $r=1$. Then $a=1$ and $u+v=2^{l-2}-1$. Together with $uv=2^{l-2}-2^{k-2}$ this implies $u=1$, $v=2^{l-2}-2$ which contradicts the assumption $u\geq3$. Suppose $r=3$. Then $a=3$ and $u+v=(2^{l-2}+1)/3$. Together with $uv=2^{l-2}-2^{k-2}$ this implies $(u-3)(v-3)=-2^{k-2}+8$. Since $v>u\geq3$ and $l\geq8$ it easily follows from these equations that $u=3$, $v=(2^{l-2}-8)/3$, $k=5$. Hence $x=v-u=(2^{l-2}-17)/3$, $y=u+v=(2^{l-2}+1)/3$ and finally $z=(17\cdot2^{l-2}-1)/3$. This is precisely case (a).
+Suppose $r=1$. Then $\alpha=1$ and $u+v=2^{l-2}-1$. Together with $uv=2^{l-2}-2^{k-2}$ this implies $u=1$, $v=2^{l-2}-2$ which contradicts the assumption $u\geq3$. Suppose $r=3$. Then $\alpha=3$ and $u+v=(2^{l-2}+1)/3$. Together with $uv=2^{l-2}-2^{k-2}$ this implies $(u-3)(v-3)=-2^{k-2}+8$. Since $v>u\geq3$ and $l\geq8$ it easily follows from these equations that $u=3$, $v=(2^{l-2}-8)/3$, $k=5$. Hence $x=v-u=(2^{l-2}-17)/3$, $y=u+v=(2^{l-2}+1)/3$ and finally $z=(17\cdot2^{l-2}-1)/3$. This is precisely case (a).
 
-Assume $r\geq5$. Then $a\geq5$ and inequality (6) holds. An inspection of Table II shows that (6) implies $r=15$ or $31$ or $r\geq53$. Next we prove that $r\neq15,31$. Since $v>u$ we find that $u(u+v)<2uv\leq2(2^{l-2}-2)$. Combining this with
+Assume $r\geq5$. Then $\alpha\geq5$ and inequality (6) holds. An inspection of Table II shows that (6) implies $r=15$ or $31$ or $r\geq53$. Next we prove that $r\neq15,31$. Since $v>u$ we find that $u(u+v)<2uv\leq2(2^{l-2}-2)$. Combining this with
 
 $$
-|u+v|=\frac{|(2^r-a^2)2^{l-2}-1|}{a}\geq\frac{|2^r-a^2|2^{l-2}-1}{a}
+|u+v|=\frac{|(2^r-\alpha^2)2^{l-2}-1|}{\alpha}\geq\frac{|2^r-\alpha^2|2^{l-2}-1}{\alpha}
 $$
 
 we conclude that
 
 $$
 \tag{7}
-u\leq\frac{2(2^{l-2}-2)}{|2^r-a^2|2^{l-2}-1}\,a<\frac{2a}{|2^r-a^2|}.
+u\leq\frac{2(2^{l-2}-2)}{|2^r-\alpha^2|2^{l-2}-1}\,\alpha<\frac{2\alpha}{|2^r-\alpha^2|}.
 $$
 
 Eliminate $v$ from (4) and (5). Then we find after rearranging terms that
 
 $$
-\bigl(\varepsilon(2^r-a^2)u-a\bigr)2^{l-2}=u(au+\varepsilon)-a\cdot2^{k-2},
+\bigl(\varepsilon(2^r-\alpha^2)u-\alpha\bigr)2^{l-2}=u(\alpha u+\varepsilon)-\alpha\cdot2^{k-2},
 $$
 
-Notice that $2^{k-2}$ divides either $u$ or $au+\varepsilon$ and hence $2^{k-2}\leq au+1$. Thus we find
+Notice that $2^{k-2}$ divides either $u$ or $\alpha u+\varepsilon$ and hence $2^{k-2}\leq\alpha u+1$. Thus we find
 
 $$
 \tag{8}
-|\varepsilon(2^r-a^2)u-a|2^{l-2}\leq\max\{u(au+\varepsilon),a\cdot2^{k-2}\}\leq(au+1)\max(a,u).
+|\varepsilon(2^r-\alpha^2)u-\alpha|2^{l-2}\leq\max(u(\alpha u+\varepsilon),\alpha\cdot2^{k-2})\leq(\alpha u+1)\max(\alpha,u).
 $$
 
-Suppose $r=15$. Then $a=181$, $|a^2-2^r|=7$. By (7) we find $u<52$ and by (8) $2^{l-2}<2^{21}$. Hence $l\leq22$. From (5) we see that $a$ divides $2^{m-l}-1=2^{l+13}-1$ and this is impossible if $l\leq22$. Suppose $r=31$. Then $a=46341$, $|a^2-2^r|=4633$. By (7) we find $u<21$ and by (8) $2^{l-2}<2^{36}$. Hence $l\leq37$. From (5) we see that $46341$ divides $2^{l+29}-1$ and this is impossible if $l\leq37$. We have shown that the assumption $r\geq5$ leads to $r\geq53$, as asserted.
+Suppose $r=15$. Then $\alpha=181$, $|\alpha^2-2^r|=7$. By (7) we find $u<52$ and by (8) $2^{l-2}<2^{2l}$. Hence $l\leq22$. From (5) we see that $\alpha$ divides $2^{m-l}-1=2^{l+13}-1$ and this is impossible if $l\leq22$. Suppose $r=31$. Then $\alpha=46341$, $|\alpha^2-2^r|=4633$. By (7) we find $u<21$ and by (8) $2^{l-2}<2^{36}$. Hence $l\leq37$. From (5) we see that $46341$ divides $2^{l+29}-1$ and this is impossible if $l\leq37$. We have shown that the assumption $r\geq5$ leads to $r\geq53$, as asserted.
 
 LEMMA 7. Let $\bar d\in\mathbb{N}$ be square-free and $\bar d\equiv1\pmod{8}$, $\bar d>1$. Suppose there exist integers $\alpha,A,B,p,q\neq0$ such that
 
@@ -544,43 +544,43 @@ $$
 
 Hence $\left(\frac{A+B\sqrt{\bar d}}{2}\right)=\mathfrak a^{n-2}$ for some ideal $\mathfrak a$ dividing 2. According to the theory of algebraic integers it is possible to find a positive integer $e$ such that
 
-1) $\mathfrak a^e=\left(\frac{a+\beta\sqrt{\bar d}}{2}\right)$ for some $a,\beta\in\mathbb{Z}$ with $B\mid\beta$,
+1) $\mathfrak a^e=\left(\frac{\alpha+\beta\sqrt{\bar d}}{2}\right)$ for some $\alpha,\beta\in\mathbb{Z}$ with $B\mid\beta$,
 
 2) if $\mathfrak a^k=\left(\frac{\gamma+\delta\sqrt{\bar d}}{2}\right)$ with $B\mid\delta$, then $e\mid k$.
 
-This implies $\left(\frac{A+B\sqrt{\bar d}}{2}\right)=\left(\frac{a+\beta\sqrt{\bar d}}{2}\right)^{(n-2)/e}$ in ideal notation. Hence $(A+B\sqrt{\bar d})/2=\pm\varepsilon\sigma^{(n-2)/e}$ where $\varepsilon$ is a unit in $Q(\sqrt{\bar d})$ and $\sigma=(a+\beta\sqrt{\bar d})/2$. Notice that $\varepsilon$ can be written in the shape $\varepsilon=(\varepsilon_1+\varepsilon_2\sqrt{\bar d})/2$ with $B\mid\varepsilon_2$. Units which can be written in this shape form a cyclic group (mod $\pm$ sign) with generator $v$ say.
+This implies $\left(\frac{A+B\sqrt{\bar d}}{2}\right)=\left(\frac{\alpha+\beta\sqrt{\bar d}}{2}\right)^{(n-2)/e}$ in ideal notation. Hence $(A+B\sqrt{\bar d})/2=\pm\varepsilon\sigma^{(n-2)/e}$ where $\varepsilon$ is a unit in $Q(\sqrt{\bar d})$ and $\sigma=(\alpha+\beta\sqrt{\bar d})/2$. Notice that $\varepsilon$ can be written in the shape $\varepsilon=(\varepsilon_1+\varepsilon_2\sqrt{\bar d})/2$ with $B\mid\varepsilon_2$. Units which can be written in this shape form a cyclic group (mod $\pm$ sign) with generator $\nu$ say.
 
 Hence
 
 $$
 \tag{9}
-\frac{A+B\sqrt{\bar d}}{2}=\pm v^r\sigma^{(n-2)/e}
+\frac{A+B\sqrt{\bar d}}{2}=\pm\nu^r\sigma^{(n-2)/e}
 \quad\text{for some }r\in\mathbb{Z}.
 $$
 
-Let $\tilde v,\tilde\sigma$ be the conjugate of $v,\sigma$, respectively. Then (9) implies
+Let $\tilde\nu,\tilde\sigma$ be the conjugate of $\nu,\sigma$, respectively. Then (9) implies
 
 $$
 \tag{10}
 |B\sqrt{\bar d}|=|\sqrt D|
-=\left|v^r\sigma^{(n-2)/e}-\tilde v^r\tilde\sigma^{(n-2)/e}\right|.
+=\left|\nu^r\sigma^{(n-2)/e}-\tilde\nu^r\tilde\sigma^{(n-2)/e}\right|.
 $$
 
 Furthermore,
 
 $$
-\left|v^r\sigma^{(n-2)/e}\right|
+\left|\nu^r\sigma^{(n-2)/e}\right|
 =\frac{|A+B\sqrt{\bar d}|}{2}
 =\frac{|A|}{2}\pm\frac{\sqrt D}{2}
 =\frac{1}{2}\left(\sqrt{D+2^n}\pm\sqrt D\right)
->\frac{1}{2}2^{n/2}.
+>\frac{3}{7}\cdot2^{n/2}.
 $$
 
-Divide expression (10) by $\left|v^r\sigma^{(n-2)/e}\right|$, then
+Divide expression (10) by $\left|\nu^r\sigma^{(n-2)/e}\right|$, then
 
 $$
 \frac{7}{3}\left(\frac{D}{2^n}\right)^{1/2}>
-\left|\left(\frac{\tilde v}{v}\right)^r
+\left|\left(\frac{\tilde\nu}{\nu}\right)^r
 \left(\frac{\tilde\sigma}{\sigma}\right)^{(n-2)/e}-1\right|.
 $$
 
@@ -588,7 +588,7 @@ It is easy to see that if $|x-1|<\delta<\frac{1}{3}$ then $|\log x|<1.22\,\delta
 
 $$
 \tag{11}
-\left|-r\log\left|\frac{v}{\tilde v}\right|
+\left|-r\log\left|\frac{\nu}{\tilde\nu}\right|
 +\frac{n-2}{e}\log\left|\frac{\tilde\sigma}{\sigma}\right|\right|
 <2.85\left(\frac{D}{2^n}\right)^{1/2}.
 $$
@@ -597,12 +597,12 @@ In a completely analogous way we find that $A'^2-D=2^{n'}$ implies the existence
 
 $$
 \tag{12}
-\left|-r'\log\left|\frac{v}{\tilde v}\right|
+\left|-r'\log\left|\frac{\nu}{\tilde\nu}\right|
 +\frac{n'-2}{e}\log\left|\frac{\tilde\sigma}{\sigma}\right|\right|
 <2.85\left(\frac{D}{2^{n'}}\right)^{1/2}.
 $$
 
-Suppose $r/(n-2)=r'/(n'-2)$. Let $\alpha=(r',(n'-2)/e)$, $\beta=(r,(n-2)/e)$ where $(a,b)$ denotes the largest common divisor of $a$ and $b$. Suppose $\beta>2$. Using (9) we find that there exist integers $p,q$ such that
+Suppose $r/(n-2)=r'/(n'-2)$. Let $\alpha=(r',n'-2/e)$, $\beta=(r,n-2/e)$ where $(a,b)$ denotes the largest common divisor of $a$ and $b$. Suppose $\beta>2$. Using (9) we find that there exist integers $p,q$ such that
 
 $$
 \frac{A+B\sqrt{\bar d}}{2}
@@ -616,14 +616,14 @@ $$
 =\pm\left(\frac{A+B\sqrt{\bar d}}{2}\right)^2
 $$
 
-and this implies $A=\pm1$ by Lemma 7, which is impossible. We conclude that $r/(n-2)\ne r'/(n'-2)$. Eliminate $\log|\tilde\sigma/\sigma|$ from the inequalities (11) and (12). Let $u=|\log|\tilde v/v||$, then we obtain
+and this implies $A=\pm1$ by Lemma 7, which is impossible. We conclude that $r/(n-2)\ne r'/(n'-2)$. Eliminate $\log|\tilde\sigma/\sigma|$ from the inequalities (11) and (12). Let $u=|\log|\tilde\nu/\nu||$, then we obtain
 
 $$
 \frac{1}{(n-2)(n'-2)}
 \leq\left|\frac{r'}{n'-2}-\frac{r}{n-2}\right|
 <\frac{2.85}{u}\left(\frac{1}{n-2}\left(\frac{D}{2^n}\right)^{1/2}
 +\frac{1}{n'-2}\left(\frac{D}{2^{n'}}\right)^{1/2}\right)
-<\frac{5.7}{n'-2}\frac{1}{u}\left(\frac{D}{2^n}\right)^{1/2}.
+<\frac{5.7}{n'-2}\frac{1}{u}\left(\frac{D}{2^{n'}}\right)^{1/2}.
 $$
 
 Hence
@@ -633,7 +633,7 @@ n-2>\frac{u}{5.7}\left(\frac{2^{n'}}{D}\right)^{1/2}
 >\frac{1}{8.35}\frac{u}{\log 2}\left(\frac{2^{n'}}{D}\right)^{1/2}.
 $$
 
-We determine a lower bound for $u$ as follows. Let $v=(\xi+\eta\sqrt{\bar d})/2$ with $B\mid\eta$. Since $v$ is a unit, we have $\xi^2-\eta^2\bar d=\pm4$. By separating the cases $\xi\eta>0$ and $\xi\eta<0$ we easily calculate that $u=|\log|v/\tilde v||=2\log\left(\frac{1}{2}(|\xi|+|\eta|\sqrt{\bar d})\right)$. Using the facts $|\xi|=\sqrt{\eta^2\bar d\pm4}$ and that $\log(\frac{1}{2}(x+\sqrt{x^2-4}))/\log x$ is monotonically increasing for $x>2$ and that $D\geq17$, we find that
+We determine a lower bound for $u$ as follows. Let $\nu=(\xi+\eta\sqrt{\bar d})/2$ with $B\mid\eta$. Since $\nu$ is a unit, we have $\xi^2-\eta^2\bar d=\pm4$. By separating the cases $\xi\eta>0$ and $\xi\eta<0$ we easily calculate that $u=|\log|\nu/\tilde\nu||=2\log\left(\frac{1}{2}(|\xi|+|\eta|\sqrt{\bar d})\right)$. Using the facts $|\xi|=\sqrt{\eta^2\bar d\pm4}$ and that $\log(\frac{1}{2}(x+\sqrt{x^2-4}))/\log x$ is monotonically increasing for $x>2$ and that $D\geq17$, we find that
 
 $$
 \begin{aligned}
@@ -651,7 +651,7 @@ Together with the lower bound for $n$ this estimate for $u$ yields our lemma.
 
 (I) If $D=2^{2k}-3\cdot2^{k+1}+1$ for some $k\geq3$ then $(x,n)=(2^k-3,3)$, $(2^k-1,k+2)$, $(2^k+1,k+3)$, $(3\cdot2^k-1,2k+3)$ are solutions of the equation $x^2-D=2^n$.
 
-(II) If $D=2^{2l}+2^{2k}-2^{k+l+1}-2^{k+1}-2^{l+1}+1$ for some $k>1$, $l>k+1$, then $(x,n)=(2^l-2^k-1,k+2)$, $(2^l-2^k+1,l+2)$, $(2^k+2^l-1,k+l+2)$ are solutions of $x^2-D=2^n$.
+(II) If $D=2^{2l}+2^{2k}-2^{k+l}-2^{k+1}-2^{l+1}+1$ for some $k>1$, $l>k+1$, then $(x,n)=(2^l-2^k-1,k+2)$, $(2^l-2^k+1,l+2)$, $(2^k+2^l-1,k+l+2)$ are solutions of $x^2-D=2^n$.
 
 (III) If $D=\left(\frac{2^{l-2}-17}{3}\right)^2-32$ for some odd $l\geq9$, then $(x,n)=\left(\frac{2^{l-2}-17}{3},5\right)$, $\left(\frac{2^{l-2}+1}{3},l\right)$ and $\left(\frac{17\cdot2^{l-2}-1}{3},2l+1\right)$ are solutions of $x^2-D=2^n$.
 
@@ -659,7 +659,7 @@ We shall refer to these equations as type I, II or III equations respectively. I
 
 **THEOREM 3.** Let $D \in N$ be odd. Consider the equation $x^2-D=2^n$ in positive integers. Then a type I, II, III equation has at most 5, 4, 4 solutions respectively. All other equations have at most 3 solutions. If $D<10^{12}$ then a type I, II, III equation has exactly 4, 3, 3 solutions respectively. All other equations with $D<10^{12}$ have at most 2 solutions.
 
-Proof. We first deal with the cases $D$ a square and $D\not\equiv1\pmod{8}$. Suppose $D=d^2$ for some $d\in N$. Then $x^2-d^2=2^n$ implies $\frac{1}{2}(x-d)\frac{1}{2}(x+d)=2^{n-2}$. Since $(x-d)/2$ and $(x+d)/2$ are relatively prime we conclude $(x-d)/2=1$, $(x+d)/2=2^{n-2}$ and hence $d=2^{n-2}-1$. It follows that there is at most one solution. Suppose $D\not\equiv1\ (8)$. Since $x$ is odd, we have $x^2\equiv1\pmod{8}$. Hence $2^n\equiv1-D\not\equiv0\pmod{8}$ and $n\leq2$. One easily observes that the equation $x^2-D=2^n$ cannot have two solutions with $n\leq2$.
+Proof. We first deal with the cases $D$ a square and $D\not\equiv1\pmod{8}$. Suppose $D=d^2$ for some $d\in N$. Then $x^2-d^2=2^n$ implies $\frac{1}{2}(x-d)\frac{1}{2}(x+d)=2^{n-2}$. Since $(x-d)/2$ and $(x+d)/2$ are relatively prime we conclude $(x-d)/2=1$, $(x+d)/2=2^{n-2}$ and hence $d=2^{n-2}-1$. It follows that there is at most one solution. Suppose $D\not\equiv1\ (8)$. Since $x$ is odd, we have $x^2\equiv1\pmod{8}$. Hence $2^n=1-D\not\equiv0\pmod{8}$ and $n\leq2$. One easily observes that the equation $x^2-D=2^n$ cannot have two solutions with $n\leq2$.
 
 From now on we assume that $D$ is not a square and $D\equiv1\pmod{8}$. Let $x,n$ be the largest solution and $x',n'$ the second largest. According to Corollary 1 of Theorem 1 we have $n<435+10\log D/\log2$. If $2^{n'}>49D$ we can apply Lemma 8 to obtain an upper bound for $n'$,
 
@@ -709,7 +709,7 @@ We therefore conclude that $y-x\geq6$. Applying Lemma 6 we find that $m\geq51+2l
 
 If $D<10^{12}$ then it follows from (14) that the solution $(z,m)$ cannot exist.
 
-**THEOREM 4.** Let $D\in N$ be odd. The equation $x^2-D=2^n$ has at most four solutions in positive integers $x,n.
+**THEOREM 4.** Let $D\in N$ be odd. The equation $x^2-D=2^n$ has at most four solutions in positive integers $x,n$.
 
 Proof. By Theorem 3 it suffices to prove that a type I equation has at most four solutions. Assume $D=1-3\cdot2^{k+1}+2^{2k}$ for some $k\geq3$. The functions $\sqrt{1+z^2-6z}$ can be written as a power series in $z$ with integer coefficients. This can be seen as follows. Write
 
@@ -723,7 +723,7 @@ $$
 a_r=\frac{1}{2\pi i}\int_{|z|=\varrho}\frac{\sqrt{1+z^2-6z}}{z^{r+1}}\,dz.
 $$
 
-Write this integral as the sum of an integral over $|z|=M$, $M\geq3$, $M\to\infty$ and an integral over a contour surrounding the cut $[3-2\sqrt{2},3+2\sqrt{2}]$. If $r\geq2$, the contribution of the integral over $|z|=M$ is zero as we[[unclear: see]] by letting $M$ tend to infinity. By substituting $t=z-3$ we obtain
+Write this integral as the sum of an integral over $|z|=M$, $M>3+2$[[unclear: $\sqrt{2}$]] and an integral over a contour surrounding the cut $[3-2\sqrt{2},3+2\sqrt{2}]$. If $r\geq2$, the contribution of the integral over $|z|=M$ is zero as we[[unclear: see]] by letting $M$ tend to infinity. By substituting $t=z-3$ we obtain
 
 $$
 a_r=\frac{1}{\pi}\int_{-2\sqrt{2}}^{2\sqrt{2}}\frac{dt}{(t+3)^{r+1}}\sqrt{8-t^2}\quad(r\geq2).
@@ -737,10 +737,10 @@ $$
 0<|a_r|<\frac{2\sqrt{2}}{\pi}\int_{-2\sqrt{2}}^{2\sqrt{2}}\frac{dt}{(t+3)^{r+1}}<\frac{2\sqrt{2}}{\pi}\frac{1}{r}\left(\frac{1}{3-2\sqrt{2}}\right)^r<\frac{6^r}{r}\leq\frac{1}{2}\cdot6^r\quad(r\geq2).
 $$
 
-Since $D=1-3\cdot2^{k+1}+2^{2k}$, $\sqrt{D}$ can be written as the 2-adic series $V$
+Since $D=1-3\cdot2^{k+1}+2^{2k}$, $\sqrt{D}$ can be written as the 2-adic series $\sqrt{[[unclear: D]]}$
 
 $$
-V=\sum_{r=0}^{\infty}a_r2^{rk}.
+=\sum_{r=0}^{\infty}a_r2^{rk}.
 $$
 
 We know that the equation $x^2-D=2^n$ has at least fo[[unclear: ur]] solutions. Suppose there is a fifth solution $(x,n)$. By Lemma 6 we have $n\geq51+2(2k+3)=4k+57$. Choose the sign of $x$ such that $x\equiv1\pmod{[[unclear: 4]]}$. Then $x^2-D=2^n$ implies $x\equiv\sqrt{D}\pmod{2^{n-1}}$ and hence
@@ -751,7 +751,7 @@ $$
 x\equiv\sum_{r=0}^{\infty}a_r2^{kr}\pmod{2^{n-1}}.
 $$
 
-Furthermore, $x^2-D=2^n$ implies $|x|<2^{(n+1)/2}$ since $n\geq4k+57$. Suppose $n\leq6k$. Since $a_1=-3$, $a_2=-4$, $a_3=-12$ we find that $x\equiv1-3\cdot2^k-4\cdot2^{2k}\pmod{2^{3k+2}}$. Since $|x|<2^{(n-1)/2}\leq2^{3k+1}$ and $|1-3\cdot2^k-4\cdot2^{2k}|<2^{2k+3}$ the latter congruence implies $x=1-3\cdot2^k-4\cdot2^{2k}$. This is impossible because $x^2-D$ cannot be a power of $2$ for this value of $x$. We now assume $n\geq6k+1$. Put $R=[(n+1)/2k]+1$. Observe that $(R+2)k<(n+1)/2+3k\leq n$. It follows from congruence (16) that
+Furthermore, $x^2-D=2^n$ implies $|x|<2^{(n+1)/2}$ since $n\geq4k+57$. Suppose $n\leq6k$. Since $a_1=-3$, $a_2=-4$, $a_3=-12$ we find that $x\equiv1-3\cdot2^k-4\cdot2^{2k}\pmod{2^{3k+2}}$. Since $|x|<2^{(n+1)/2}\leq2^{3k+1}$ and $|1-3\cdot2^k-4\cdot2^{2k}|<2^{2k+3}$ the latter congruence implies $x=1-3\cdot2^k-4\cdot2^{2k}$. This is impossible because $x^2-D$ cannot be a power of $2$ for this value of $x$. We now assume $n\geq6k+1$. Put $R=[(n+1)/2k]+1$. Observe that $(R+2)k<(n+1)/2+3k\leq n$. It follows from congruence (16) that
 
 (17)
 
@@ -759,7 +759,7 @@ $$
 x\equiv\sum_{r=0}^{R}a_r2^{rk}\pmod{2^{(R+1)k}}.
 $$
 
-Suppose $6^R<2^{k-2}$. By (15) we have $|a_r|<\frac{1}{2}\cdot6^r$ and hence
+Suppose $6^R<2^{k-2}$. By (15) we have $|a_r|\leq\frac{1}{2}\cdot6^r$ and hence
 
 $$
 \left|\sum_{r=0}^{R}a_r2^{rk}\right|<1+\frac{1}{2}\sum_{r=1}^{R}(6\cdot2^k)^r<(6\cdot2^k)^R<\frac{1}{2}\cdot2^{k(R+1)}.
@@ -773,17 +773,17 @@ $$
 
 Together with $x=\sum_{r=0}^{R}a_r2^{rk}$ this congruence implies $2^k\mid a_{R+1}$. Since $a_{R+1}\neq0$ and $|a_{R+1}|<\frac{1}{2}\cdot6^{R+1}$ by (15), we observe that $\frac{1}{2}\cdot6^{R+1}>|a_{R+1}|\geq2^k$, contradicting $6^R<2^{k-2}$.
 
-We therefore conclude that $6^R>2^{k-2}$ and hence $k-2<R\log6/\log2<2.6(1+(n+1)/2k)$. From Corollary 1 of Theorem 1 it follows that $n<435+10\log D/\log2<435+20k$ and hence
+We therefore conclude that $6^R\geq2^{k-2}$ and hence $k-2\leq R\log6/\log2<2.6(1+(n+1)/2k)$. From Corollary 1 of Theorem 1 it follows that $n<435+10\log D/\log2<435+20k$ and hence
 
 $$
-k-2<\left(10+1+\frac{218}{k}\right)(2.6)<29+\frac{567}{k},
+k-2<\left(10+1+\frac{218}{k}\right)\cdot(2.6)<29+\frac{567}{k},
 $$
 
 which implies $k\leq45$ and hence $D<2^{90}$. Application of Corollary 2 of Theorem 1 yields $n<18+2\log D/\log2<18+4k$, which contradicts $n\geq4k+57$. Hence there exists no fifth solution.
 
 7. All previous results depend on Theorem 1. It is possible to give an analogue of Theorem 1 for other powers than binary powers.
 
-THEOREM 5. Let $N$ be some positive integer which is not a square. Suppose we can find an integer $\Delta$ and an odd power $w$ of $N$ such that $x^2+\Delta=w$ for some $x\in N$ and $w>\max(2^{\frac{5}{2}(2-e)}|\Delta|^{\frac{7}{2}},2^{17-5e})$, where $e=0$ if $\Delta$ is odd, $e=1$ if $2\parallel\Delta$, $e=2$ if $4\parallel\Delta$. Put
+THEOREM 5. Let $N$ be some positive integer which is not a square. Suppose we can find an integer $\Delta$ and an odd power $w$ of $N$ such that $x^2+\Delta=w$ for some $x\in N$ and $w>\max(2^{\frac{5}{2}(2-e)}|\Delta|^{\frac{7}{2}},2^{17-5e})$, where $e=0$ if $\Delta$ is odd, $e=1$ if $2\parallel\Delta$, $e=2$ if $4\mid\Delta$. Put
 
 $$
 \nu=\frac{5}{6}+\frac{1}{6}(17-5e)\frac{\log2}{\log w}.
@@ -883,7 +883,7 @@ $$
 <\frac{1}{4}.
 $$
 
-Since $n=2n_1+\lambda$, $n_1\leq\frac{2}{3}\lambda+\frac{4}{3}$ and $\lambda\geq9$, we see that $n>3n_1$. So Lemma 5 can be applied, which yields $\binom{n}{n_1}<\frac{1}{2}\cdot 2^{0.92n}$. From $w>\max\{|\Delta|^{7/2},2^7\}$ it follows that $|\Delta/w|<\min\{|\Delta|^{-5/2},|\Delta|2^{-7}\}\leq2^{-5}$. Combining these estimates we find $\binom{n}{n_1}(1+|\Delta/2w|)^{n_2+1}<2^{n-1}$ and by inequality (20),
+Since $n=2n_1+\lambda$, $n_1\leq\frac{2}{3}\lambda+\frac{4}{3}$ and $\lambda\geq9$, we see that $n>3n_1$. So Lemma 5 can be applied, which yields $\binom{n}{n_1}<\frac{1}{2}\cdot 2^{0,92n}$. From $w>\max\{|\Delta|^{7/2},2^7\}$ it follows that $|\Delta/w|<\min\{|\Delta|^{-5/2},|\Delta|2^{-7}\}\leq2^{-5}$. Combining these estimates we find $\binom{n}{n_1}(1+|\Delta/2w|)^{n_2+1}<2^{n-1}$ and by inequality (20),
 
 $$
 |A|<(2^{2-e}w)^{n_1}2^{n-1}.
@@ -893,7 +893,7 @@ The first term on the right-hand side of (23) can now be estimated as follows,
 
 $$
 \varepsilon|A|w^{1/2}(2^{2-e}w)^{n_2-n_1}
-<\frac{\varepsilon}{2}2^{n_2}w^{1/2}(2^{2-e}w)^{n_2}.
+<\frac{\varepsilon}{2}2^{n}w^{1/2}(2^{2-e}w)^{n_2}.
 $$
 
 Since $n_1\geq\frac{2}{3}\lambda+\frac{4}{3}$, we find
@@ -1048,7 +1048,7 @@ References
 
 [5] A. R. Forsyth, *Lehrbuch der Differentialgleichungen*, 2 Auflage, Vieweg Verlag, Braunschweig 1912, 213 pp.
 
-[6] H. Hasse, *Über eine diophantische Gleichung von Ramanujan-Nagell und ihre Verallgemeinerung*, Nagoya Math.-J. 27 (1966), pp. 77–102.
+[6] H. Hasse, *Über eine diphantische Gleichung von Ramanujan-Nagell und ihre Verallgemeinerung*, Nygoya Math.-I. 27 (1966), pp. 77–102.
 
 [7] A. Schinzel, *On two theorems of Gelfond and some of their applications*, Acta Arith. 13 (1967), pp. 177–236.
 

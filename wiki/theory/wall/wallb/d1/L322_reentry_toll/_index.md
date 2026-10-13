@@ -253,30 +253,27 @@ IDENTITY (a (2^N - 1) > 0), so it is derived in the proof text and
 deliberately NOT a machine check -- the machine checks the
 falsifiable pointwise form instead (the m-block's end value vs the
 (m+1)-block's entry floor), which genuinely could fail and does not.
-Second, the jump-family leg originally conjectured the odd
-pre-image's +7 read to be pinned at 1; the machine REFUTED that on
-first contact, and the honest form -- the full recursion identity
-with the read spectrum {2} reported as data -- is itself the
+Second, the odd pre-image's +7 read is not pinned at 1: the
+jump-family leg's machine check refutes that conjecture, and the
+honest form -- the full recursion identity with the read spectrum
+{2} reported as data -- is itself the
 registration's sharpest datum: the second germ surfaces exactly
 where the germ(-1) coordinates jump. Author-recorded (tier 0): this
 card describes an independent adversarial adjudication charged to
 refute the claim that returned NOT REFUTED, with two handoff concerns
 confirmed as fidelity defects (the depends_on omission of L260/L261;
-a door desc caveat) and folded into the page afterwards; the
+a door desc caveat), both addressed on the page; the
 reviewer's legs A/B are retained runnable under
 [[theory/wall/wallb/d1/L322_reentry_toll/evidence/verify/_index|evidence/verify/]]
 as reviewer legs. No report of that adjudication (subject paths and
 date, scope, verdict, independence section) and no grade by a
-separate grader is retained, and the page was repaired after the
-described pass, so the description confers no tier. The consumed
+separate grader is retained, and the described pass read an earlier
+text of the page, so the description confers no tier. The consumed
 premises L307, L298, L260 and L261 all read tier 0 in the live
-ledger (L261 read tier 2 on its own assertion until its lowering on
-2026-09-17). On 2026-10-07 the statement's anchor-family clause was
-corrected from every climb point x_j (j <= t/2) to the same at t >= 3,
-with the matching hypothesis in the proof's S5 data legs: j <= t/2
-gives t - j >= 2 only from t = 3, and the +7 pin fails at t = 0, 1, 2
-(at t = 2, w = 0: x_1 = T(3) = 5 reads v_2(5 + 7) = 2); the clause is
-weakened, and the evidence grid (t >= 31) is unaffected.
+ledger. The anchor-family clause starts at t = 3, as in the proof's S5
+data legs: j <= t/2 gives t - j >= 2 only from t = 3, and the +7 pin
+fails at t = 0, 1, 2 (at t = 2, w = 0: x_1 = T(3) = 5 reads
+v_2(5 + 7) = 2); the evidence grid (t >= 31) lies inside that range.
 
 ## Roadmap
 

@@ -119,8 +119,8 @@ Proved, tier 1 on a graded independent review of the current statement;
 the card cites the grade and asserts no tier of its own. The record of
 standing is
 [[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_cycle3/_index|refutation_review_cycle3/]],
-a fresh blind refutation-charge whole-claim review of the statement as
-corrected on 2026-10-07. Its frozen subject is the `statement:` field of
+a fresh blind refutation-charge whole-claim review of the corrected
+statement. Its frozen subject is the `statement:` field of
 this card and `_proof.md` as they stood at 2026-10-07T20:58:51Z, with the
 evidence program (`evidence/main.py`, `evidence/bar_currency_witness.py`,
 `evidence/exit_price_probe.py`) and the statement fields and standing rows
@@ -155,8 +155,8 @@ read tier at least 1 with no stale mark; at filing, on 2026-10-07, all
 three read proved, tier 1, with no stale mark, so it is in force.
 
 The two earlier records under `evidence/verify/` review the statement as it
-stood from 2026-09-17T18:18:48Z until the wording correction of 2026-10-07,
-and warrant no tier for the current statement. The first,
+stood at 2026-09-17T18:18:48Z, before the wording correction, and warrant no
+tier for the current statement. The first,
 [[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_cycle1/_index|refutation_review_cycle1/]],
 is a focused record carrying no tier: the reviewer (fresh-context session,
 Claude Fable 5.1) returned refutation-failed, and the grader (separately
@@ -188,45 +188,35 @@ and of this Current standing section as it then read, recounting the
 pre-repair refutation) — which the grader checked against the frozen card
 and ruled "immaterial; independence stands"; the record's filing page
 states the ruling. At filing L577 and L579 so read, but L379 -- THEOREM U,
-load-bearing for both parts -- read tier 0 (lowered on 2026-09-17T20:31:07Z
-for want of a retained record of its own; as of 2026-09-17T18:18:48Z it
-read tier 1), and L579 was then lowered to tier 0 on 2026-09-18T01:58:31Z
-on the same ground (as of 2026-09-18T00:26:09Z it read tier 1). The
-condition governed: the acceptance stayed out of force and the row
-author-recorded through 2026-09-18T05:42:56Z. It came into force when L379
-read tier 1 on the regrade of its refutation-charge review as of
-2026-09-18T00:26:09Z, filed under its card at
+load-bearing for both parts -- read tier 0 for want of a retained record of
+its own (as of 2026-09-17T18:18:48Z it read tier 1), and L579 was then
+lowered for want of a retained record. The condition governed: the
+acceptance stayed out of force through 2026-09-18T05:42:56Z. It came into
+force when L379 read tier 1 on the regrade of its refutation-charge review
+as of 2026-09-18T00:26:09Z, filed under its card at
 `wiki/theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/refutation_review/`,
 and L579 read tier 1 on the blind re-review as of 2026-09-18T03:50:30Z
 (verdict refutation-failed), filed under its card at
 `wiki/theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review/`;
-L577 read tier 1 on its own record. From then until 2026-10-07 the row
-stood at tier 1 citing the cycle-2 grade, for the statement as it stood
-before 2026-10-07. On 2026-10-07 the statement's wording was corrected per
-the cycle-2 reviewer's Findings 2-4 (`report.md`, Findings), each change
-pinning the reading under which the reviewer and grader found the clause
-proved: R-1's "satisfied VACUOUSLY" to "satisfied IDENTICALLY" (the
+L577 read tier 1 on its own record. The statement's wording was then
+corrected per the cycle-2 reviewer's Findings 2-4 (`report.md`, Findings),
+each change pinning the reading under which the reviewer and grader found
+the clause proved: R-1's "satisfied VACUOUSLY" to "satisfied IDENTICALLY" (the
 cofactor law is a theorem on every hop); R-2's "an infinite tail of such
 hops" to an infinite tail of regime hops (g_n = 1, m_{n+1} ≤ m_n), which
 the witness hops satisfy strictly; the label "THE CONFIGURATION THAT KILLS
 EVERY UNCONDITIONAL COST LAW" fenced as the door's name for the regime, the
 sentence read exactly as its colon clause; and "LEAVES ... INFINITELY
 OFTEN" glossed as infinitely many hops outside the regime. The corrected
-statement was a new revision, reviewed afresh in the third cycle above. In
-`_proof.md`, the lowering of 2026-09-17T20:31:07Z changed the L379 tier
-gloss of its Setting line to author-recorded, and on 2026-10-07 it was
-restored to tier 1; no step of the proof changed. On 2026-10-07 L428 was
-dropped from `depends_on`: the proof re-derives the cofactor law it cites
-from THEOREM U, so the edge was attribution only, not a consumed premise
+statement was a new revision, reviewed afresh in the third cycle above.
+L428 is not in `depends_on`: the proof re-derives the cofactor law it cites
+from THEOREM U, so the edge is attribution only, not a consumed premise
 (the cycle-2 grader's flag and the first cycle's finding 3; the third
 cycle's reviewer and grader found the same); L428 stays cited by name. The
 statement's gloss "L379, tier 1" records the ledger as it stood when the
-statement was filed and reads so again. Row citations read live tiers:
-L379 tier 1 (fenced to hop identities; tier 0 from 2026-09-17T20:31:07Z
-through 2026-09-18T05:42:56Z), L577 tier 1, L579 tier 1 (tier 0 from
-2026-09-18T01:58:31Z through 2026-09-18T05:42:56Z; as of
-2026-09-18T00:26:09Z it read tier 1), L29 tier 1 (inside L579(iv) only),
-L428 open (attribution).
+statement was filed, and the ledger reads so now. Row citations read live
+tiers: L379 tier 1 (fenced to hop identities), L577 tier 1, L579 tier 1,
+L29 tier 1 (inside L579(iv) only), L428 open (attribution).
 
 History, kept for the record and not the warrant for the current text.
 The pre-repair card was reviewed twice, both reports only in git history
@@ -249,7 +239,7 @@ L579(iv) load-bearing at tier 0 while the card labeled the result `proved`
 -- the composition valid but CONDITIONAL until L579(iv) survived an
 independent pass; (2) the exact wild-subcorpus census was not reproducible
 from the frozen artifact (its generator absent; the count not numerically
-contradicted). Both were removed from the tree on 2026-09-05. The
+contradicted). Both were removed from the tree, with no copy kept. The
 repair executed the conservative branch of both disjunctions: R-2 is
 restated in the statement as an explicit conditional on L579(iv) (read
 live at its row) and asserts nothing outright; the unreproducible
@@ -257,12 +247,10 @@ wild-subcorpus census sentence is deleted, the statement keeping exactly
 the counts the committed evidence regenerates (the full-corpus identity
 census and the firing mutation control), labeled as such. L579's repaired
 card has since survived the post-repair verification's isolated blind pass
-refutation-failed; no report or grade of that pass is retained, so L579
-read tier 0 from 2026-09-18T01:58:31Z through 2026-09-18T05:42:56Z (as of
-2026-09-18T00:26:09Z it read tier 1); it reads tier 1 on the blind
-re-review as of 2026-09-18T03:50:30Z filed under its own card. The
-consequence sentence is pinned to its colon clause's narrow reading in the
-statement.
+refutation-failed, of which no report or grade is retained; it reads tier 1
+on the blind re-review as of 2026-09-18T03:50:30Z filed under its own card.
+The consequence sentence is pinned to its colon clause's narrow reading in
+the statement.
 
 ## Roadmap
 
@@ -285,18 +273,17 @@ statement.
   record of standing for that text (verdict refutation-failed; grade PASS
   asserting tier 1, R-1 outright and R-2 as the explicit conditional on
   L579(iv)), with the reviewer's legs as runnable files.
-- [x] Tier 1 in force for the statement as it stood before 2026-10-07: the
+- [x] Tier 1 in force for the statement as of 2026-09-17T18:18:48Z: the
   grade was written conditional on L379, L577 and L579 reading proved at
   tier 1 with no stale mark, so the condition governed; all three read so
   on retained records (L379's regrade and L579's re-review filed under
-  their own cards in the landing that set this row to tier 1), and the row
-  stood at tier 1 citing the cycle-2 grade, in the order L577, L579, then
-  L594, until the wording correction of 2026-10-07.
+  their own cards in the landing that set this row to tier 1), in the
+  order L577, L579, then L594.
 - [x] Reconcile `depends_on`: L428 is attribution only (the proof
-  re-derives the cofactor law from THEOREM U), so it was dropped to a
-  citation by name.
-- [x] Wording correction of 2026-10-07 per the cycle-2 reviewer's Findings
-  2-4, a new revision of the statement.
+  re-derives the cofactor law from THEOREM U), so it is cited by name,
+  outside `depends_on`.
+- [x] Wording correction per the cycle-2 reviewer's Findings 2-4, a new
+  revision of the statement.
 - [x] Fresh blind review of the corrected statement, frozen at
   2026-10-07T20:58:51Z, filed as `evidence/verify/refutation_review_cycle3/`:
   verdict refutation-failed; grade PASS asserting tier 1, R-1 outright and

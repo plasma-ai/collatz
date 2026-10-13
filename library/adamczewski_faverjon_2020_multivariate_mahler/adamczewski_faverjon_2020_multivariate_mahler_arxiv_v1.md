@@ -51,7 +51,7 @@ Let us point out the four main difficulties we have to face when trying to prove
 
 (i) We have to consider a bunch of *arbitrary $M$-functions*. In contrast, many results in the past where restricted to inhomogeneous
 
-\textsuperscript{1}This result was first proved by Bugeaud and the first author [4] by means of the subspace theorem.
+<sup>1</sup>This result was first proved by Bugeaud and the first author [4] by means of the subspace theorem.
 
 order one equations (see Section 2). That is, equations of the form $p_{-1}(z)+p_0(z)f(z)+p_1(z)f(z^q)=0$. Being able to deal with arbitrary equations becomes essential for applications involving automata.
 
@@ -95,7 +95,7 @@ f_m(\boldsymbol{z})\end{array}\right)\,,\tag{2.2}$$
 
 where $A(\boldsymbol{z})\in\mathrm{GL}_m(\overline{\mathbb{Q}}(\boldsymbol{z}))$. A *Mahler function* $f(\boldsymbol{z})\in\overline{\mathbb{Q}}\{\boldsymbol{z}\}$ is a coordinate of a vector representing a solution to a linear Mahler system.
 
-**Definition 2.2.** A point $\boldsymbol{\alpha}\in(\overline{\mathbb{Q}}^\star)^n$ is said to be *regular* with respect to the Mahler system (2.2) if the matrix $A(\boldsymbol{z})$ is well-defined and invertible at $T^k\boldsymbol{\alpha}$ for all nonnegative integers $k.
+**Definition 2.2.** A point $\boldsymbol{\alpha}\in(\overline{\mathbb{Q}}^\star)^n$ is said to be *regular* with respect to the Mahler system (2.2) if the matrix $A(\boldsymbol{z})$ is well-defined and invertible at $T^k\boldsymbol{\alpha}$ for all nonnegative integers $k$.
 
 **Warning.** Independently of the choice of the Mahler system (2.2), there are some unavoidable restrictions that one has to impose on the matrix transformation $T$ and on the algebraic point $\alpha$. When these conditions are fulfilled, the pair $(T,\alpha)$ is said to be *admissible*. We postpone the definition of an admissible pair to Section 4, but let us just already say that, in this respect, our results are as general as possible. With this formalism, all our results are concerned with values at some algebraic point $\alpha$ of some Mahler functions $f_1(z),\ldots,f_m(z)$ related by a system of the form (2.2) under the assumption that:
 
@@ -1140,7 +1140,7 @@ as wanted. $\square$
 
 We first prove the following lemma.
 
-**Lemma 7.3.** *The set $\mathcal{I}$ is a radical ideal of $\overline{\mathbb{Q}}(\boldsymbol{z})[\boldsymbol{Y}].*
+**Lemma 7.3.** *The set $\mathcal{I}$ is a radical ideal of $\overline{\mathbb{Q}}(\boldsymbol{z})[\boldsymbol{Y}]$.*
 
 *Proof.* Checking that $\mathcal{I}$ is an ideal of $\overline{\mathbb{Q}}(\boldsymbol{z})[\boldsymbol{Y}]$ is not difficult. If $P_1,P_2\in\mathcal{I}$, and if $\mathcal{Z}_1$ (resp. $\mathcal{Z}_2$) are full sets of nonnegative integers $l$ for which $P_1(\boldsymbol{R}_{\boldsymbol{k}_l}(\boldsymbol{\alpha}),T_{\boldsymbol{k}_l}\boldsymbol{\alpha})=0$ (resp. $P_2(\boldsymbol{R}_{\boldsymbol{k}_l}(\boldsymbol{\alpha}),T_{\boldsymbol{k}_l}\boldsymbol{\alpha})=0$), then $P_1+P_2$ vanishes at the points $(\boldsymbol{R}_{\boldsymbol{k}_l}(\boldsymbol{\alpha}),T_{\boldsymbol{k}_l}\boldsymbol{\alpha})$ for all $l\in\mathcal{Z}_1\cap\mathcal{Z}_2$. By Lemma 5.3, this set is full. Hence $P_1+P_2\in\mathcal{I}$.
 
@@ -1219,7 +1219,7 @@ By Lemma 5.2, at least one of the sets $\mathcal{Z}_0(\boldsymbol{k})$, $\boldsy
 Now, let
 
 $$
-\mathcal{K}:=\{\boldsymbol{k}\in V_{+}^{\perp}:\ \mathcal{Z}_0(\boldsymbol{k})\ \mbox{is piecewise syndetic}\}
+\mathcal{K}:=\{\boldsymbol{k}\in V_{+}^{\perp}:\ \mathcal{Z}_0(\boldsymbol{k})\ \text{is piecewise syndetic}\}
 $$
 
 denote this infinite set.
@@ -1586,7 +1586,7 @@ $$
 (P_0(\boldsymbol{Y},\boldsymbol{z}),\ldots,P_{\delta_1}(\boldsymbol{Y},\boldsymbol{z}))\mapsto E'_p(\boldsymbol{Y},\boldsymbol{z})\mod\mathcal{J}(2\delta_1,p-1)
 $$
 
-has a nontrivial kernel. We deduce the existence of polynomials $P_0,\ldots,P_{\delta_1}$ in $\mathcal{I}^{\perp}(\delta_1,\delta_2)$, not all zero, such that $E'_p\in\mathcal{J}(2\delta_1,p-1)$. By (8.9), we obtain that $E'_p(\boldsymbol{\Theta}_l(\boldsymbol{z}),T_{\boldsymbol{k}_l-\boldsymbol{k}_{l_0}}\boldsymbol{z})=0$ for all $l\geq l_0$. This ends the proof. \hfill $\square$
+has a nontrivial kernel. We deduce the existence of polynomials $P_0,\ldots,P_{\delta_1}$ in $\mathcal{I}^{\perp}(\delta_1,\delta_2)$, not all zero, such that $E'_p\in\mathcal{J}(2\delta_1,p-1)$. By (8.9), we obtain that $E'_p(\boldsymbol{\Theta}_l(\boldsymbol{z}),T_{\boldsymbol{k}_l-\boldsymbol{k}_{l_0}}\boldsymbol{z})=0$ for all $l\geq l_0$. This ends the proof. $\square$
 
 Let $E'$ be a formal power series satisfying the properties of Lemma 8.4 and let $v_0$ be the smallest index such that the polynomial $P_{v_0}$ is nonzero. Then the formal power series
 

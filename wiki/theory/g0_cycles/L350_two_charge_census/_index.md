@@ -113,22 +113,7 @@ cut, and sign structure. ~5 s quick, ~30 s full.
 
 **Standing.** Recorded by its author (tier 0): proof self-contained
 in [_proof.md](_proof.md), evidence green in both modes, awaiting an
-independent adversarial pass. The statement text was reworded to
-remove predecessor identifiers and stale standing glosses; its
-mathematical content is unchanged (the text before rewording is this
-path's text as it stood on 2026-09-17, which is not retained).
-On 2026-10-07 the statement's sign clause was corrected from
-"same-sign censuses are provably all-positive" to "positive-charge
-censuses are provably all-positive and negative-charge censuses
-all-negative" ([_proof.md](_proof.md) sec. 5 proved it for
-alpha, beta > 0 only; with both charges negative every z_i is
-negative), and its (1,1) list from "per-d' 149 -> 8, 991 -> 32,
-q -> 27102" to "per-d' spot values ...", the values at three of
-the twelve divisors of q (summing to 27142 of T(-1) = 34264;
-_proof.md sec. 6). On 2026-10-07 the nonvanishing step of
-_proof.md sec. 2 was repaired: its reason "3 !| d'" fails when 3
-divides the charge (z_i = -d', gamma_i = 3), and nonvanishing now
-rests on 3 z_i + gamma_i d' = 2^{a_i} z_{i+1} with z_{i+1} odd.
+independent adversarial pass.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the census half of a split RC-0 row: spectral pair

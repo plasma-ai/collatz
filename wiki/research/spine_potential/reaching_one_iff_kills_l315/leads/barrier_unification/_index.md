@@ -70,13 +70,13 @@ repairs; later bytes inherit neither verdict and no promotion is asserted.
 The second-cycle report (`evidence/verify/report.md`) read L101's proof page
 when its verdict table recorded the literal basin form (finite K and
 K = infinity) as OPEN; that table now records WITNESS via L716, and L101's
-Parts (a), (b) and 5 cite L716 (changed 2026-09-07). This page's section 2c
+Parts (a), (b) and 5 cite L716. This page's section 2c
 closing paragraph and the roadmap's next-increment item record the same L716
-witness where the reviewed text named the routing problem as the open cell
-(changed 2026-09-07). The evidence's live-row fidelity leg asserts fifteen
+witness where the reviewed text named the routing problem as the open cell.
+The evidence's live-row fidelity leg asserts fifteen
 carrying and ten quoted rows present and proved with no tier pinned, and kill
 test 7 in section 6 fails it only when a cited row is refuted or disappears;
-the reviewed leg pinned the carrying rows' tiers (changed 2026-10-02).
+the reviewed leg pinned the carrying rows' tiers.
 
 **Dependency fence.** L568 and L580 are condition-setting rows only. The core
 direction-law correction, five-row classification, and Type-M derivation do

@@ -96,7 +96,7 @@ as the filed Blind_F ownership, its disposition carried on this card:
 in-tree proof for the valuation law, author-recorded standing for the
 model closure and the smuggling discharge]].
 
-**Standing.** Open: on 2026-10-07 the row was set to open, because
+**Standing.** Open, because
 the tree holds its statement and no proof of clauses (i) and (ii):
 the three deviant-exponential model constructions and the 26-row
 discharge table are author-recorded and not held in this
@@ -108,27 +108,7 @@ not this row's own content. The closure this row records remains
 the named gap of the prop3_below_induction door, and L159's A0
 verdict-table row stays conditional until the constructions and the
 table are held and checked here. Recorded by the filing author;
-never promoted by its own filer. The statement text was reworded to
-remove predecessor identifiers and stale standing glosses; its
-mathematical content is unchanged (the text before rewording is the
-text of this path as it stood on 2026-09-17; it is not retained).
-On 2026-10-07 the
-statement's A0 gloss was corrected from the exponent quantifier
-attributed to L159 to L159's A0 extended by the exponent quantifier
-as the prop3_below_induction door reads it (L159's statement,
-REFERENCE FRAGMENTS, has no quantifier over exponents), and its map was
-corrected from families and port packages per L159's statement to
-the families as pinned in
-[[theory/wall/wallk/L158_two_adic_datum_entailed/_index|L158]] (V3)
-and Blind_F and port packages per
-[[theory/wall/sign_datum/L146_additive_sign_datum/_index|L146]]
-clause (III). On 2026-10-07 the statement's A0 gloss was corrected
-again, from L159's A0 extended by the exponent quantifier as the
-prop3_below_induction door reads it to L159's A0 itself, with no
-exponent quantifier and no exponent-inventory induction, as L159's
-statement (REFERENCE FRAGMENTS) and the door's desc and proposition
-paragraph state it; clause (i) so read is no stronger than before,
-since a model of the extended A0 is a model of L159's A0.
+never promoted by its own filer.
 
 ## Roadmap
 

@@ -32,9 +32,7 @@ nothing about class membership: the inference is unsound in exactly the
 direction it needs.
 
 The wall is prose judgment, not a theorem: the route's defect is
-logical shape, not a refutable statement. The first written form of
-this claim's exit argument took this route and was corrected before
-any external consumption; the corrected exit — recorded in
+logical shape, not a refutable statement. This claim's exit — recorded in
 [_proof.md](../../../../../../../theory/wall/wallb/d1/L194_ra1_admission_bar/_proof.md) — runs through the
 increment-vector-constancy hypothesis directly, by the same-(K, t)
 witness pair with identical probed increments and different responses,

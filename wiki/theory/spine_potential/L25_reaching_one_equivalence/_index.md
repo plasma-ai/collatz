@@ -95,7 +95,7 @@ standing rules. L24 is load-bearing for the corollary alone -- the three
 equivalences cite no claim -- but the statement field is one claim and
 takes no partial tier. Apart from the one proof edit disclosed below, the
 reviewed text is the current text: the statement field, [_proof.md](_proof.md), `evidence/_index.md` and `evidence/main.py`
-are unchanged since 2026-09-18 (still so on 2026-10-02);
+are unchanged since 2026-09-18;
 this filing changed the `tier:` line and the body from **Standing** onward
 and added the `evidence/verify/` pages, whose generated link row and
 `updated:` stamp are the only later change to `evidence/_index.md`. The

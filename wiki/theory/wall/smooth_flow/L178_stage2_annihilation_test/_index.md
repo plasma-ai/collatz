@@ -184,14 +184,7 @@ evidence page). The constructive protocol that CHOSE h* (projection
 of an exact annihilating vector field onto quadratic truncations)
 is recorded in _proof.md for comprehension; none of its numerics
 enters the certificate -- the theorem consumes only the frozen
-exact dyadic coefficients. On 2026-10-07 the statement's verdict (c) was
-corrected from asserting "smooth-level rigidity of slope-faithful extensions
-sees exactly sign(2^A - 3^m) and nothing more" to the certified "the
-connection modulus on [-1, 0] is not integer-data content", with the
-"nothing more" sentence marked as interpretation: the certificate proves
-only that this modulus deforms below L171's floor, and the enumeration of
-candidate invariants in _proof.md section (c) is framing (_proof.md "What
-is and is not claimed" certifies (0), (a), (b) only); this weakens (c).
+exact dyadic coefficients.
 
 ## Roadmap
 

@@ -165,13 +165,11 @@ formula — integrality, exact letters, both numerators, the Phi
 transport, the gap, the germ coordinates, the staircase, the W2(i)
 identity, the negative span response — is machine-checked at every
 replayed t by this claim folder's evidence (167 executed checks full,
-92 quick, exit 0 both). One honest-repair record is part of the row's
-surface, kept with credit: the first draft claimed "D3 = O(1) on the
-whole orbit window" and the machine refuted it — the continuation's
-own small-value depths back-propagate through the identity — so the
-claim was repaired before any circulation to the span-structural form
-(back-propagation-only D3, the max(6, D3(bottom) - 2 jend) identity),
-which is what stands. Verification channel (stated so successors can
+92 quick, exit 0 both). D3 is not O(1) on the whole orbit window: the
+machine refutes that, since the continuation's own small-value depths
+back-propagate through the identity. The claim is the span-structural
+form (back-propagation-only D3, the max(6, D3(bottom) - 2 jend)
+identity). Verification channel (stated so successors can
 price it): the card is recorded by its author (tier 0), and no
 independent adversarial verification is retained. A fresh-context
 re-verification that re-derived every formula by hand and re-ran the

@@ -100,15 +100,14 @@ not transport (L16), and anchoring the class of 1 transports exactly down to
 
 ## The entailment lesson
 
-An earlier form of this claim stated the strengthening as an
-UNQUANTIFIED "class-seeing effective anchor": the counting data
-contains an element of the class of 1 at some effective size. That
-form is vacuous: the class of 1 mod 3^k is a unit class, so the
-anchor axiom (vii) of L15 already entails an effective anchor
-there, and the unquantified extension adds no models and no power.
-The repair is the threshold quantification (vii''_{k,A}) above,
-whose floor lemma the earlier form had already proved. The
-program-level lesson is recorded because it recurs: classifying
+Stated UNQUANTIFIED, as a "class-seeing effective anchor" (the
+counting data contains an element of the class of 1 at some
+effective size), the strengthening is vacuous: the class of 1 mod
+3^k is a unit class, so the anchor axiom (vii) of L15 already
+entails an effective anchor there, and the unquantified extension
+adds no models and no power. The threshold quantification
+(vii''_{k,A}) above is what carries content. The program-level
+lesson is recorded because it recurs: classifying
 anchor axioms by whether their SYNTACTIC FORM transports under the
 negation map N is the wrong test -- an axiom whose form does not
 transport can still be entailed by transportable axioms and then
@@ -116,14 +115,14 @@ adds nothing. The criterion that matters is transport of the MODEL
 CLASS; the threshold quantification is what that criterion looks
 like in practice.
 
-## The k = 1 below-floor scope repair
+## The k = 1 below-floor scope
 
-A superseded reading of this claim recorded the below-floor question at k = 1 as
-settled, on the grounds that the synthetic shunt-ray model of
-[[theory/g2_divergence/realization/L88_shunt_ray_realization/_index|L88]] (the sibling
-whose root-size-8 model this claim consumes as its k = 1 below-floor witness)
-could be rescaled to value-pin below the floor with polylog count. That reading
-is unsound and is not part of this claim: L88 proves modelhood and the cap axiom
+The below-floor question at k = 1 is not settled by rescaling the
+synthetic shunt-ray model of
+[[theory/g2_divergence/realization/L88_shunt_ray_realization/_index|L88]] (the
+sibling whose root-size-8 model this claim consumes as its k = 1 below-floor
+witness) to value-pin below the floor with polylog count. That reading is
+unsound and is not part of this claim: L88 proves modelhood and the cap axiom
 only at root size 8, so the caveat witnesses thresholds A >= 8 only; the
 eps = -1 rescale is provably impossible (root class 1 forces two elements at
 sub-2 scale, the same mechanism as Lemma 8); and an eps = +1 rescale with root
@@ -156,7 +155,7 @@ of the class of 1 transports into counter-models exactly down to
 ## Standing
 
 **Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md), with the k = 1 below-floor scope repair
+[_proof.md](_proof.md), with the k = 1 below-floor scope
 declared above and faithful to the dated retraction of record. The
 claim is recorded by its author (tier 0). This card describes a
 fresh-context refutation review -- the statement matched
@@ -189,16 +188,7 @@ The review's harness is retained verbatim under
 [[theory/g2_divergence/c2/L57_quantified_anchor_barrier/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg; no report, grade or other record of the review
 (subject paths and date, scope, verdict) is retained there, so it
-confers no tier. On 2026-10-07 the statement's (d) qualifier was
-corrected from "A in [2, 8) at k = 1 is unwitnessed" to "has no
-polylog-count witness", since the k = 1 floor is 3 - 1 = 2 and
-Theorem 2 ([_proof.md](_proof.md) sec 3) witnesses every A >= 2;
-the same correction is made in the scope repair above and in
-[_proof.md](_proof.md) sec 7. On 2026-10-07 the statement's figure for
-gamma-hat was corrected from "this corpus certifies 1093/2500" to 1093/2500
-at fixed composition (L15) and 6887/10000 windowed (L58), matching L16's
-statement and L58's (6887/10000 at k = 9, sign-uniform for every base
-prime to 3, so for the -1 trees of 1, 5 and 17).
+confers no tier.
 
 ## Roadmap
 

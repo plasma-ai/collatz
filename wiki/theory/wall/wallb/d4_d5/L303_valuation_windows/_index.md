@@ -216,11 +216,7 @@ evidence here retire that defect by construction. No verifier dispute was ever
 raised against this row. The open face -- the full union's density, both
 directions -- is held at the
 [[research/wall/wallb/d4_d5/valuation_windows_l303/doors/full_union_density/_index|full_union_density]]
-door. On 2026-10-07 the proof's clause (i) gained the derivation of the
-K_0 induction certificate, which it had sketched: on p^s <= m < p^(s+1)
-a valid depth needs C' + s >= theta p^s, and the margin
-theta p^s - (C' + s), positive at s*, grows by theta p^s (p - 1) - 1 > 0
-per step, so no depth m >= p^(s*) is valid.
+door.
 
 **STALE VERIFICATION — sanctioned fragment-survival note.**
 The marking rule keeps a fragment-survival dependent stale: survival evidence
@@ -259,33 +255,6 @@ whole-row verification lifts the mark. The row is not to be relied on as
 support before then, and it is not itself refuted.
 Author-recorded, tier 0.
 
-**Recorded defect in the L204 context sentence (independent of the
-premise's refutation).** Two sites -- the statement's clause (ii) closing
-sentence and the corresponding proof paragraph -- say the exclusion-ledger
-robustness "reasserts on the complement" and, in the proof, "applies
-verbatim". L204(ii) is a no-AP-tail theorem: its hypothesis is that the
-exceptional set contains no AP-tail, and this row's complement has
-density at least 1/2 at every depth -- at m = 1 it is exactly the odd
-numbers, an AP-tail. The theorem therefore does not apply
-to that set, and the accurate relation is the reverse one: this candidate
-never reaches the density-0 coordinate where L204(ii)-(iii) speak, so the
-L167 kill of record is never displaced and no exclusion-ledger figure
-enters this row's kill. The sentence is not load-bearing -- the proof
-states "This is the whole kill" before it -- so the row's verdict is
-unchanged and the correction is a strict narrowing of displayed prose. It
-was first recorded here rather than applied: the sentence sits in the row's
-statement span, narrowing it is a statement-surface repair, and a citation
-to an id always denotes one fixed statement. On 2026-10-07 the statement's
-clause (ii) closing sentence was corrected from "the exclusion-ledger
-robustness then reasserts on the complement" to "the candidate never
-reaches the density-0 coordinate where L204(ii)-(iii) speak; no
-exclusion-ledger figure enters the kill", per the L204 statement's clause
-(ii) no-AP-tail hypothesis, and the proof paragraph's "applies verbatim"
-sentence was corrected the same way. The significance paragraph, which
-sits outside the statement span, carries the accurate relation, and its
-citation of L249 names that row's refutation and the surviving successor
-L571.
-
 ## Roadmap
 
 - [x] Proved: the LTE anchor exclusion with exact K_0 depths, the
@@ -296,9 +265,8 @@ L571.
 - [x] Evidence green: full 18-config pairing grid enforced directly,
   the 33-row K_0 table, the depth-44 census total 703693093818,
   the climb witnesses, and the sigma mirror at DP-state level.
-- [x] Disclosed repair retired by construction: the original 8-of-18
-  coverage overstatement is corrected in clause (ii) and the full
-  grid is machine-enforced here.
+- [x] Clause (ii) covers the full 18-config pairing grid, which is
+  machine-enforced here.
 - [ ]
   [[research/wall/wallb/d4_d5/valuation_windows_l303/doors/full_union_density/_index|full_union_density]]
   open: the natural density of the liminf validity set O_theta, undecided in

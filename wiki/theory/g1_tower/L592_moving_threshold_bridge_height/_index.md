@@ -271,9 +271,8 @@ and the evidence's `H_0^M` search helper fails loudly on cap exhaustion
 instead of returning the cap. Tier stays 0: the batch dependency-ordered
 pass over the consumed rows has run, but of those rows only L577 and L579
 hold tier 1 (read live; L579 on the retained review of its card as of
-2026-09-18T03:50:30Z, having read tier 0 as of 2026-09-18T05:42:56Z); L578 and
-L580 read tier 0 for want of a retained record of their own (as of
-2026-09-18T00:26:09Z they read tier 1), and this row's own tier gate — the
+2026-09-18T03:50:30Z); L578 and L580 read tier 0 for want of a retained
+record of their own, and this row's own tier gate — the
 roadmap's tier-assertion item: the consumed-row leg plus the L591 interface —
 is not adjudicated for this card, and the `u ≠ 1` face stays
 import-conditional (L591's interface C1). No novelty assertion of any kind is

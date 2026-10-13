@@ -86,11 +86,7 @@ was a reduction proposal that survived one repair round (telescope
 boundary term patched, survivor-uniqueness refuted and restated,
 census corrected at sigma = 6); (F2), (F3), the survivor-class
 reading and D(6) = 6 have no argument in this tree and stand in the
-statement's OPEN part, never as conclusions. On 2026-10-07 the
-statement was re-scoped to what the tree proves, the depth split and
-(F1), moving the rest to its open part; the same day the companions
-clause, which named two clusters without a checkable statement, moved
-from the open part to the Roadmap.
+statement's OPEN part, never as conclusions.
 
 **Doors.**
 [[research/g2_divergence/carry_deep_sat_reduction_l396/doors/forced_structure_pass/_index|forced_structure_pass]]

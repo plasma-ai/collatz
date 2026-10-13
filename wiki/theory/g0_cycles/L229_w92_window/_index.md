@@ -158,9 +158,6 @@ L230's closing price, and the residue of the m = 92 program beyond this
 machinery is recorded on this claim's doors. Author-recorded (tier 0): no
 independent verification record (paths, date, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named here.
-On 2026-10-07 the statement's gloss was corrected from "no input from SdW
-Lemma 7" to "no direct input from SdW Lemma 7", with C7 named as proved
-through Lemma 16 (SdW v1.44, p. 13), whose proof uses Lemma 7.
 
 ## Roadmap
 

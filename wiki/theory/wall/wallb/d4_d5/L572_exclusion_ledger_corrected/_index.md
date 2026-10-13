@@ -74,14 +74,7 @@ MARF R" quantifier lacks the anchor-set fence (L167's kill on its
 primary and scale-independent anchor sets) that L204 states only in
 its Conventions prose, so the self-contained restatement must carry
 that fence; L571's clause (v) already confines its verdict to the
-witnessed inventory. On 2026-10-07 the statement's gloss on the
-corrected sub-ledger was corrected to cite L571 (proved, tier 0), not
-the refuted-as-stated L560. On 2026-10-07 the statement's carry of
-clause (ii) was corrected from unchanged ("no MARF R", one amendment)
-to fenced to MARF readers on L167's U_PRIMARY or scale-independent
-anchor sets (two amendments), which narrows this row, per finding F2
-of the L204 review report (L204's evidence/verify/report.txt,
-"Secondary statement-level finding" and "Findings roster").
+witnessed inventory.
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167]] and
 [[theory/wall/wallb/d4_d5/L205_terras_instrument/_index|L205]] (both
 proved, tier 0) are in `depends_on`: the carried clause (ii)

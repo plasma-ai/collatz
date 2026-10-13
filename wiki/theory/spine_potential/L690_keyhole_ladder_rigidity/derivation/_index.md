@@ -32,11 +32,12 @@ ladder optimum with its single unavoidable fiber.
 through one independent fresh-context adversarial verification cycle (record at
 `evidence/verify/`): six refutation-failed, and C4 (Corollary 3's closing
 sentence) and C7 (the evidence coverage of (v)) were refuted as stated and
-repaired by the author; the L690/L691 card pairings await their own audit. On
-2026-10-07 the (LC) margin sentence was corrected (deeper pairs compare numbers
-below \(600\), not three-digit numbers), the asymptotic (LC) remark was marked
-as resting on an uncited irrationality-measure bound, and the display of the
-pinned spine in (v) was completed with \((27,17)\), \((46,29)\) and
+repaired by the author; the L690/L691 card pairings await their own audit.
+Since the review, the (LC) margin sentence has been corrected (deeper pairs
+compare numbers below \(600\), not three-digit numbers), the asymptotic (LC)
+remark has been marked as resting on an uncited irrationality-measure bound,
+and the display of the pinned spine in (v) has been completed with
+\((27,17)\), \((46,29)\) and
 \((149,94)\). It does not contradict the keyhole information ledger; it makes
 the ledger's central negative arrow quantitative and thereby replaces its
 design ruling with a strictly stronger one. It is a coordinate ledger, not a
@@ -438,7 +439,7 @@ is claimed for them, nor for the interval-pigeonhole method, which is
 elementary. The corpus-local content is the exact statement on this surface
 (canonical bridge numerators at S-unit conductors \(\lvert2^A-3^K\rvert\)) and
 its consequence for statement design. The rung list and its alternating signs
-are read from L261 (tier 0; as of 2026-09-17 it read tier 2); L315 (tier 2)
+are read from L261 (tier 0); L315 (tier 2)
 supplies the north-star context.
 The keyhole information ledger is the companion entry this sharpens; every fact
 load-bearing here — the prefix bijection, the lift-count law, the

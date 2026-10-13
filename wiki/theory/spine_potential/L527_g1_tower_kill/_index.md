@@ -74,11 +74,7 @@ consumed by nothing.
 the `lean:` field; it passes the axiom audit, and no tier rides a
 statement shell. The mathematics of this front lives in the
 [[theory/g1_tower/_index|g1_tower area chapter]] -- the tower-descent corpus
-this shell names as its target. On 2026-10-07 the statement's closing gloss
-was corrected from "for no divergent orbit" (its n unbound) to "for no n >= 1
-with a divergent T-orbit", binding the n of v2(T^k(n)+1) as
-`Collatz.L527.statement` binds it
-(`lean/Collatz/SpinePotential/L527_G1TowerKill/Statement.lean`).
+this shell names as its target.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the decomposition's tower front (G1): a kill

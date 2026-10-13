@@ -244,10 +244,7 @@ section the countersign was appended to, as its filing records; that
 grader is the parent of the author's node; it did not author the claim,
 did not commission the reviewer, and did not write the report) is
 retained as the earlier non-author confirmation, filed as
-`countersign.md`; the row read tier 1 on that booking and that
-countersign through 2026-09-18T00:26:09Z, was lowered to tier 0 on
-2026-09-18T01:58:31Z for want of a retained record, and returns to tier 1
-at this filing on the grade.  The reviewed text is the card as of
+`countersign.md`.  The reviewed text is the card as of
 2026-07-30T23:11:06Z, then under `math/`; the `statement:` field is
 byte-identical to it.  Card prose outside the statement changed after the
 review: the source pins became library-card links, `evidence/main.py` was
@@ -284,7 +281,7 @@ The source bytes and finite specializations are checked; the published
 theorem is consumed as published and has not been independently proved
 in this corpus.
 
-Correction (2026-10-07): the scope section formerly called Rémond's
+Correction since the review: the scope section formerly called Rémond's
 carried bound sharper and said it would replace \(B_W\) by a smaller
 constant; its exponent exceeds the ESS exponent at every \(n\ge3\), so it
 does not, and the statement field is unaffected.
@@ -304,7 +301,7 @@ does not, and the statement field is unaffected.
   gated the filing); the report, the reviewer's leg with its run sheet,
   the grade, and a non-author grader's countersign of the earlier booking
   are retained under `evidence/verify/refutation_review/`. The leg's three
-  text inputs left the tree on 2026-10-13 with the papers they extract,
+  text inputs left the tree with the papers they extract,
   so the leg is marked historical as of 2026-09-18; the grade's third
   refiling condition, a leg runnable from the repository, was met when the
   record was filed.

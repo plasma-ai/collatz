@@ -295,16 +295,7 @@ re-run green in both modes, not independently reimplemented; the three legs
 above plus full statement-and-proof re-derivation ground the review's verdict.
 No record of that review (revision, scope, verdict, grade) is retained; the
 second and third legs survive only in this description, and the harness page
-names no audited revision. On 2026-09-17 the statement text was reworded to
-remove predecessor identifiers and stale standing glosses; its mathematical
-content is unchanged (see the rewording note on the
-[[theory/wall/sign_datum/L154_signed_term_stress_test/evidence/verify/_index|evidence/verify/]]
-page). On 2026-10-07 the calibration paragraph and the proof's
-section 6 were corrected to name the ~0.17 baseline as L160's
-C1 = 0 windowed control grade, not a one-step grade. On
-2026-10-07 the statement's calibration clause was corrected from
-"the C1-free one-step grade" to "the C1 = 0 windowed control grade
-(L160)", per L160 statement (iii) and L175 consequence (ii). Door:
+names no audited revision. Door:
 [[research/wall/sign_datum/signed_term_stress_test_l154/doors/open_input_families/_index|open_input_families]]
 (open).
 

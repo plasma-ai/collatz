@@ -189,9 +189,7 @@ ceiling, the exact chain halvings, and the unconditional
 telescope are verified in vivo on every 41-fenced segment of the
 documented battery; and the convergent controls aggregate the
 battery's realized lag stream to a NEGATIVE reader pair, far
-under the line. On 2026-10-07 the statement's display value of tau
-was corrected from 24.76 to 24.78 (tau = 24.781...); the exact
-threshold and every compare are unchanged. Step 1 of the proof consumes
+under the line. Step 1 of the proof consumes
 L296's ramp 3O <= 2N - 3 (Theorem RC1, segments with N >= 2 and 1-runs of
 length at most 2) verbatim, and L296 stands proved at tier 0, as this card
 does.

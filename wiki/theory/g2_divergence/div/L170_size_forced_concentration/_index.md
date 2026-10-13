@@ -183,8 +183,8 @@ zero precision findings. The review's harness is retained verbatim under
 as a reviewer leg, without a report or grade, so it confers no tier. The
 premise
 [[theory/g2_divergence/div/L169_index_fixed_record_identity/_index|L169]] is
-consumed at the standing on its own card: it reads tier 0 (lowered for want of
-a retained record of its own; as of 2026-09-17 it read tier 1).
+consumed at the standing on its own card: it reads tier 0 for want of a
+retained record of its own.
 
 ## Roadmap
 

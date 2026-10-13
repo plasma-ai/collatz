@@ -178,7 +178,7 @@ and 1/6 (Finding 6); the evidence's `tools` import needs `typer`
 (Finding 8). The current statement field, Conventions and Fence paragraphs,
 `_proof.md`, `evidence/_index.md` (outside its `verify/` row) and
 `evidence/main.py` are the reviewed text of 2026-09-18T23:06:10Z,
-byte-identical (still so on 2026-10-03): since that date this folder has
+byte-identical: apart from path moves, since that date this folder has
 changed only in this card's `tier:` line, `updated:` stamp, Standing and
 Roadmap; the description, standing prose, two record link rows and
 `updated:` stamp of `evidence/verify/_index.md`; the `verify/` row and
@@ -223,9 +223,8 @@ evidence modes, the reviewer's checks and the five planted controls, graded
 the report **PASS**, and asserted tier 1 for the reviewed text, to be
 recorded on the card only under its condition 1: the fence sentence
 repaired to its bounded-offset form at filing and the difference disclosed
-here. The repair was made at that filing, on 2026-09-18, the day that
-record was filed; the earlier record read the unrepaired text. The
-statement field differs from
+here. The repair was made at that filing; the earlier record read the
+unrepaired text. The statement field differs from
 the text reviewed on 2026-09-18T14:25:53Z by exactly the (iv) fence
 sentence, which read "a word with liminf exactly -1/(6 log 6) is NOT
 excluded (the n_0-dependent constant absorbs any fixed offset)" and since
@@ -247,9 +246,9 @@ by that grade's independent derivation and again by the grader of
 at p = 10^7). Under the frozen-statement rule (`docs/verification.md`,
 Grading and claim standing) that record warranted no tier for the repaired
 statement: its tier-1 assertion was recorded on that record page and not
-adopted, and the card stayed author-recorded until the fresh blind review of
-the repaired statement (`refutation_review_2/`, subject as of
-2026-09-18T23:06:10Z), which supplies the tier. The earlier review's
+adopted, and the tier comes from the fresh blind review of the repaired
+statement (`refutation_review_2/`, subject as of
+2026-09-18T23:06:10Z). The earlier review's
 Findings 2-6 (the (iv) extension vacuous as an enlargement; L29 cited as
 terrain and not consumed, `depends_on: [L63]` accurate; (iii)'s "every
 word" and the c > 0 of the -c p example; the data legs not exercising the

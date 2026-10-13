@@ -7,7 +7,7 @@ desc: |
   generators, byte-identical, convention pins audited, mutation
   controls firing). Residual: the anchored-window reading's five
   disclosed convention choices are the ruled ones; consumers cite
-  the leg, not the table as originally recorded.
+  the leg, not the table.
 tags: []
 sources: []
 status: open

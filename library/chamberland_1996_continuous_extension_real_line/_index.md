@@ -86,10 +86,11 @@ for part 1 of Lemma 2.2 (page 7) and Theorems 3.1–3.3 (pages 8–9) as the dig
 states them. Section 1 calls its function f entire; the second line of its
 unnumbered defining display agrees literally with the f_C formula quoted above,
 apart from the function name. No proof is verified. No attracting-cycle theorem
-or other dynamics result has been extracted. Correction of 2026-10-07: the
-digest's dynamics sentence, which had placed the two attracting cycles on the
-whole positive axis, was rewritten against the printed statements of Theorems
-3.1-3.3 (pages 8-9), read at statement level only.
+or other dynamics result has been extracted. Since the review, the digest's
+dynamics sentence, which had placed the two attracting cycles on the whole
+positive axis, has been rewritten against the printed statements of Theorems
+3.1-3.3 (pages 8-9), read at statement level only; it touches none of the
+clauses the review assessed.
 
 The
 [[chamberland_1996_continuous_extension_real_line/extension_definition|canonical

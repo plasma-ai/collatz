@@ -157,11 +157,7 @@ per-cell claim is made there. The minus floor statement is range-fenced:
 [[theory/wall/wallb/excursion/L324_post_break_floor_law/_index|L324]]'s (28, 59)
 census finds the minus excursion floor breaking first at l = 26
 (X_-(26) = 51 < 52), so the sign reads that outlive the range are the
-walk-level contrast B_1^-(r) = r and the fixed point x* = -c. On 2026-10-07 the
-statement's {5, 7} clause was corrected from "T_{-1} 2-cycle" to "U_{-1}
-2-cycle": the setting reserves T for the shortcut map, under which the cycle
-reads 5 -> 7 -> 10 -> 5, while the full-extraction map gives U_{-1}(5) = 7 and
-U_{-1}(7) = 5 (the proof page's section 5; L272's q = 3 cycle inventory). This
+walk-level contrast B_1^-(r) = r and the fixed point x* = -c. This
 page resolves the named open of L272 negatively at c = +1; L272 and the minus
 baseline L284 are cited as context, not consumed. The mechanism's portability to
 anchors other than 1 is the open face recorded at

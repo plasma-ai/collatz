@@ -255,12 +255,7 @@ closed the review: the open converse stays routed to L159's door and is
 consumed nowhere; faces (iii)/(iv) stay conjectured and unconsumed; the mirror
 leg's double fence holds (the c = -1 material never borrows the c = +1
 transition machinery). No record of that review (revision, scope, verdict,
-grade) is retained. On 2026-10-07 the statement's locator for the
-unbounded-depth cut family was corrected from L133(b)/(d)(3) to L133(b), the
-filtration-growth clause; L133 has no clause (d). On 2026-10-07 the
-statement's leg (iii) was corrected from "the v2(n + 1) valuation ladder
-(L157 context)" to "the v2(n + 1) valuation ladder", dropping the locator:
-L157's card, proof and evidence carry no v2(n + 1) ladder. The main suite's mutation
+grade) is retained. The main suite's mutation
 coverage is witness-only -- see the detectability disclosure on the evidence
 page; the retained reviewer
 harness's grid sweep is what covers the tower-inflation mutant.

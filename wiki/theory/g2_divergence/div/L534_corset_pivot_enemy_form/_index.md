@@ -112,9 +112,8 @@ proposition was extracted from a source-registry row whose independent audit
 is not carried here: the claim's source-recorded warrant lives OUTSIDE the
 tree.  The proof on this page is freshly derived from L533 and L343, and the
 finite boundary arithmetic is freshly executable.  L533 and L343 both read
-tier 0 in the ledger (they stood at tier 1 when this row was filed and were
-lowered, like this row, for want of a retained report and distinct grade)
-and are consumed at the standing on their own cards.
+tier 0 in the ledger, like this row, for want of a retained report and
+distinct grade, and are consumed at the standing on their own cards.
 
 **Standing addendum (verification pass).**  The commissioning manager graded
 the contract-complete report of the isolated fresh-context verifier against
@@ -139,7 +138,7 @@ not retained, and the grader is named only by the commissioning role while
 the reviewed card reads "Recorded by the filing author", so no grade distinct
 from the author is shown; the description therefore confers no tier, and the
 row is author-recorded at tier 0.  L343 and L533 read tier 0 in the ledger
-(lowered from their tier 1 at filing) and are consumed at the standing on
+and are consumed at the standing on
 their own cards.
 
 ## Roadmap

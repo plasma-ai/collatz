@@ -161,7 +161,7 @@ m^c for some constant c, then K = O(m log m). *Proof.* The theorem
 gives K < m (c log_2 m + 14.3 log_2 K + c*). It remains to bound
 log_2 K by O(log m), for which any crude a-priori ceiling K <
 2^{2m} suffices -- and one holds in every Theorem 3(d) range, using
-the corrected range split: for 91 <= m <= 515619 the printed
+the range split: for 91 <= m <= 515619 the printed
 ceiling is K < 1.4784 m delta^m, and 1.4784 m delta^m < 2^{2m}
 there (at m = 91 both sides are explicit integers-scale quantities
 and (2^{2-delta})^m / (1.4784 m) -- a lower bound for the ratio
@@ -173,10 +173,9 @@ m = 515620 upward; for 78 <= m <= 90 the lattice ceiling
 1.3993 m delta^m is smaller still; and below m = 78 the printed
 Theorem 3(b) eliminates m <= 75 while 3(c) leaves only four
 explicit candidate (K, L) pairs at m = 76-77, with K between
-1.18e17 and 2.55e17 -- far below 2^{2m} >= 2^152. (The bootstrap as first
-written cited the 1.4784 constant for all m >= 91; the printed
-range of that constant ends at 515619, and the split above repairs
-the citation without changing the conclusion.) So log_2 K < 2m --
+1.18e17 and 2.55e17 -- far below 2^{2m} >= 2^152. (The split is
+needed because the printed range of the 1.4784 constant ends at
+515619.) So log_2 K < 2m --
 already enough for K = O(m^2) -- and feeding K < m (c log_2 m +
 28.6 m + c*) back through the theorem once more: log_2 K <=
 log_2 m + log_2(c log_2 m + 28.6 m + c*) = O(log m), whence K <

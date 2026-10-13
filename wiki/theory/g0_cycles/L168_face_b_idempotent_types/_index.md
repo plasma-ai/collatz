@@ -135,23 +135,19 @@ would move the verdict) and the
 independent verification record (paths, date, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named here.
 
-**Statement provenance and reconciliation.** The registry row and
-the proof page agree on the claim; one correction from the source's
-history is folded into the standing text rather than carried as an
-erratum: the anchor lemma, its type epsilon_kappa, and the
-corollary were originally quantified over kappa >= 3 and were
-rescoped to kappa >= 4 — at kappa = 3 the anchor length
-2^{kappa-2} = 2 lies below the type domain's L >= kappa floor and
-the claim fails in substance (the length-2 all-odd word satisfies
-the divisibility predicate yet type_3(w) = (3, 1, 0, +) differs
-from type_3(ww) = (7, 1, 0, +)); this page states the kappa >= 4
-scope from the start and the evidence exhibits the boundary
-witness. The measured-equality, null-consistency, and
-squaring-stability figures are measurements on stated finite
-samples (window lengths capped at 40 and 104), descriptive beyond
-the proved bounds. No inherited label binds here — tiers are warranted
-by this tree alone, and this page is author-recorded (tier 0): its
-standing rests on its own re-derivation and green evidence.
+**Statement provenance and reconciliation.** The registry row and the
+proof page agree on the claim. The anchor lemma, its type
+epsilon_kappa, and the corollary hold for kappa >= 4 and fail in
+substance at kappa = 3: there the anchor length 2^{kappa-2} = 2 lies
+below the type domain's L >= kappa floor, and the length-2 all-odd
+word satisfies the divisibility predicate yet type_3(w) = (3, 1, 0, +)
+differs from type_3(ww) = (7, 1, 0, +); the evidence exhibits this
+boundary witness. The measured-equality, null-consistency, and
+squaring-stability figures are measurements on stated finite samples
+(window lengths capped at 40 and 104), descriptive beyond the proved
+bounds. No inherited label binds here — tiers are warranted by this
+tree alone, and this page is author-recorded (tier 0): its standing
+rests on its own re-derivation and green evidence.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim beside the MARF fence: the Face-B idempotent run-types, whose

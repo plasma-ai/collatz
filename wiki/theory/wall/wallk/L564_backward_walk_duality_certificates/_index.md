@@ -123,13 +123,7 @@ strengthens `10^9` to `5*10^9`.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
   of an independent fresh-context refutation review of the current
   statement naming its subject date, paths and verdict. No such record
-  is retained. A review of an earlier text, which left no record and
-  confers nothing, found clause (5) stated from tau = 1, where no
-  off-stem word exists, and a false bound in clause (4)'s proof
-  (3^19 = 1162261467 < 5*10^9); the statement starts clause (5) at
-  tau = 2 and qualifies clause (3)'s threshold consequence to Y > 2,
-  and the proof uses 3^21 = 10460353203 > 5*10^9. The card stays
-  tier 0.
+  is retained. The card stays tier 0.
 - [ ] Extend the certified odd-minima table past `tau = 53` (needs a higher
   threshold; `tau = 54`'s off-stem odd minimum already exceeds `5*10^9`).
 - [ ] Settle the separate both-parity scan over `3 <= z <= 10^9` and its

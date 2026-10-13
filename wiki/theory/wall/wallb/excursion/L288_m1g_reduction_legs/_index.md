@@ -171,15 +171,7 @@ both signs, the tower battery with its sharpness control, and the
 self-loop legs with the exclusivity control, in exact integer
 arithmetic. The excursion reduction's certification story continues
 on [[theory/wall/wallb/excursion/L297_excursion_ledger/_index|L297]] and
-its successors in this stratum. On 2026-10-07 the statement's RX3 clause
-was corrected from "any proof must consume magnitude data" to "any all-r
-proof would have had to consume magnitude data (moot: the all-r reading
-is refuted from r = 22, L314)", since
-[[theory/wall/wallb/excursion/L314_diagonal_break/_index|L314]] (THEOREM
-(the break)) refutes the all-r reading the clause presupposed open. On 2026-10-07 the
-FENCES gloss "untested, unclaimed" for the c = -1 mirrors was corrected to
-"unclaimed", the RX2 mirror run being probe data only (L <= 8, on the
-evidence suite of L297).
+its successors in this stratum.
 
 ## Roadmap
 

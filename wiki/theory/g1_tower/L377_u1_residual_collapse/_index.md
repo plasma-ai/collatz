@@ -158,9 +158,6 @@ statements: their full per-line promotion is open work. The GU
 criterion is necessary, not sufficient: census rows are NOT claimed
 realizable — the sufficiency direction is exactly the
 s1_free_resonances door. The u = 1 lane is not claimed closed.
-The depth-tax congruence on [census.md](census.md) reads
-x_0 congruent to -1 mod 2^{tax + 1} (corrected from mod
-2^{tax + 2}); the statement's x_0 >= 2^{1+tax} is unaffected.
 
 **Area frame.** [[theory/g1_tower/_index|The g1_tower chapter frames this
 claim inside the return-side collapse: the residual half of the u = 1

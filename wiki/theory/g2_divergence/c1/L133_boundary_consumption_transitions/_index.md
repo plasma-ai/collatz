@@ -201,12 +201,12 @@ forward-built census with its own keys and scales that reproduces the entire
 ladder independently -- 1,167,024 nodes, 36/36, the exact ten straggler groups,
 T6 pinned at 257/288, zero sigma_1 collisions, plus a per-node kappa-identity
 check -- and the old-convention recount that settles the T6 provenance recorded
-in Honesty above) -- that failed to refute the claim. Two findings were folded
-in: the (a3) display in _proof.md shows the correct halved shape-form (the
-affine claim was never at risk; the evidence checks the 6N form, which is a
-correct equivalence), and the census harness's straggler-group constant was
-renamed to say what it is. The review's forward census is retained verbatim as
-the second-route harness under
+in Honesty above) -- that failed to refute the claim. The review's two findings
+are folded in: the (a3) display in _proof.md shows the correct halved
+shape-form (the affine claim was never at risk; the evidence checks the 6N
+form, which is a correct equivalence), and the census harness's straggler-group
+constant is named for what it is. The review's forward census is retained
+verbatim as the second-route harness under
 [[theory/g2_divergence/c1/L133_boundary_consumption_transitions/evidence/verify/_index|evidence/verify/]],
 a reviewer leg without a report or grade, so it confers no tier.
 

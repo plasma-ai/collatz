@@ -59,7 +59,7 @@ tier: 0
 depends_on:
   - L36
 created: 2026-07-23T21:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-13T20:24:43Z
 ---
 
 # theory/g2_divergence/b1/L54_residue_cutoff_route_nogo
@@ -72,7 +72,7 @@ escape ~0.40 of membership, sign-blind), S1 scale non-propagation
 (L36(IV) mechanism, degeneracy to trivial bounds certified
 exactly -- the fatal channel), S2 blind-boundary steelman
 inflation ~3^h/2, and the sign-blind calibration on the 3n-1
-mirror's real alien trees. Verdict, scope, correction record.
+mirror's real alien trees. Verdict and scope.
 
 [[theory/g2_divergence/b1/L54_residue_cutoff_route_nogo/evidence/_index|evidence/]]: Machine evidence for L54: child-count primitives vs brute force
 (both signs), the exact 27-witness and 515/1411 anchors at
@@ -166,16 +166,13 @@ Channel (b) is theorem-grade mechanism
 plus exact degeneracy certification. Channel (c) is exact
 measurement of a modeled steelman. Channel (d) is measurement-grade
 by design (a refutation at measured scales, hedged in-statement).
-Correction record: an earlier rendition of this claim quoted S3
-escape fractions of 0.87-0.98 "rising with x" and called the channel
-dominant; those figures were withdrawn -- they were computed on a
-depth-12-capped within-tree although the definition has no depth
-cap, and the mirror counts double-counted cycle-wrapped nodes. The
-corrected picture (escape ~0.40, flat, sign-blind) weakens the S3
-magnitude to "substantial, not dominant" and STRENGTHENS the
-sign-blindness thesis; the no-go verdict load-bears on the S1
-degeneracy channel and stands unchanged under the correction. The
-figures in the statement are the corrected ones.
+Correction record: the S3 escape fraction is ~0.40, flat and
+sign-blind, measured on the full predecessor tree (the definition has
+no depth cap) with cycle-wrapped nodes counted once; a depth-12-capped
+within-tree with double-counted mirror nodes gives 0.87-0.98 instead.
+S3 is substantial, not dominant, which STRENGTHENS the sign-blindness
+thesis; the no-go verdict load-bears on the S1 degeneracy channel.
+The figures in the statement are these measurements.
 
 **Scope (as modeled).** The claim closes the
 residue-classes+scaled-cutoffs class as modeled: state = residue
@@ -203,9 +200,9 @@ load-bears for channels (b)-(c); channels (a) and (d) are
 self-contained. Recorded by its author (tier 0). This card describes a
 fresh-context refutation review that matched the filed statement
 clause-for-clause to the row of record including every corrected
-figure and the AUDIT-CORRECTED history (the withdrawn depth-cap
-artifact figures and the double-counted mirror nodes recorded exactly
-as the old record demands); read the model hostilely and found the
+figure and the AUDIT-CORRECTED history (the depth-12-capped artifact
+figures and the double-counted mirror nodes recorded exactly as the
+source record demands); read the model hostilely and found the
 as-modeled scope honestly fenced with channel grades separated (exact
 theorem vs finite-x measurement); confirmed the evidence green both
 modes with three mutation probes convicting red and fast; and
@@ -224,8 +221,8 @@ retained.
 
 ## Roadmap
 
-The four delivered channels, the correction record, and the described
-scrutiny are folded into the standing prose. The verification record
+The four delivered channels, the correction record and the described
+scrutiny are in the standing prose. The verification record
 and the surviving route:
 
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a

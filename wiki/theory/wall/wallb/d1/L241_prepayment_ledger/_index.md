@@ -187,33 +187,17 @@ constant and inequality is exercised by the evidence in exact integer
 arithmetic (the certificates 3^3 < 2^5, 10^4 < 3^4 2^7, 372 < 410,
 123 < 124, 124^24 < 41^24 2^39; the recurrence, OL0-OL4 and OL7 on
 fresh scans; the saturation and ladder witnesses; the 3 -> 5 necessity
-hop). The dichotomy OL7 was not part of the first written form of this
-theory: the original bridge from funded windows to tail-loud climbs
-rested on a false intermediate ("every funding window's odd steps are
-tail-loud"), refuted by machine check with the ladder witness
-121 -> 182 -> 91 before circulation; the two-channel dichotomy that
-replaced it is the mathematically correct sorting and is instructive —
-ladder-mode hops fund depth through a strictly-pd start, not through
-tail-loud approach, so any tower-closure argument must handle both
-channels (the repair record lives with
-[[theory/wall/wallb/d1/L242_cascade_or_descend/_index|L242]], whose horn (3)
-consumed the bridge). The unresolved faces are doors: the
+hop). A bridge from funded windows to tail-loud climbs cannot rest on
+the intermediate "every funding window's odd steps are tail-loud",
+which is false (machine check, ladder witness 121 -> 182 -> 91); the
+two-channel dichotomy OL7 is the mathematically correct sorting and is
+instructive — ladder-mode hops fund depth through a strictly-pd start,
+not through tail-loud approach, so any tower-closure argument must
+handle both channels
+([[theory/wall/wallb/d1/L242_cascade_or_descend/_index|L242]]'s horn (3)
+consumes the bridge). The unresolved faces are doors: the
 checkpoint-depth tower (the L65(iii) named gap) and the density band
-above delta*_B. On 2026-10-07 the statement's OL7 floor clause was
-corrected from "the >= 41 hypothesis is NECESSARY" to "some floor is
-NECESSARY", with the certificate closing from odd points >= 13: the
-3 -> 5 hop shows only that some floor is needed, and the payment
-inequality (3B + 1)^24 < B^24 2^39 holds from B = 12 (see _proof.md,
-"Why the floors are where they are"). On 2026-10-07 the statement's
-locator for the tower's named gap was corrected from e2_8(iii), a label
-no page of this tree defines, to L65(iii), the entry-tracking gap of
-[[theory/wall/foundations/L65_shadow_episode_structure/_index|L65]]
-(clause (iii): unboundedly deep arrivals v_2(n - x_w) at an expanding
-germ, here x_w = -1). On 2026-10-07 the proof's attainment bound was
-corrected from v_2(x_k+1) <= k L3 + log2(x+1) to
-v_2(x_k+1) <= k (L3 - 1) + log2(x+1), the form that
-2^k (x_k + 1) <= 3^k (x + 1) gives and the decay bound
-3 log2(x+1) - k(5 - 3 L3) needs.
+above delta*_B.
 
 **Downstream consumption exposure (from a batch fresh-context verification).**
 The

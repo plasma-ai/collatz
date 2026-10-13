@@ -278,4 +278,4 @@ bound \(0.955733\ldots\) or the 1,729/1,730, 3,091/3,092 and 0.4588 thresholds
 counts, the mean 6.44 or the 4,000-frequency table. The evidence folder's
 description and `main.py`'s docstring list the same exclusions; the verified
 text of both claimed whole-page coverage, an overstatement the verification
-report records under Subject 3; both were corrected on 2026-10-07.
+report records under Subject 3; both have since been corrected.

@@ -237,14 +237,12 @@ the corollary.
 
 Proved, tier 0 — author-recorded; candidate proof throughout, with the
 telescope identity, the one-period collapse and Lemma A proved by exact
-algebra and machine-checked. On 2026-10-07 the statement's Lemma C
-clearance was corrected to `Q = max(0, σ*(s) n + τ*(s))`, the floor at
-0 of L577(B)'s closed anchor form, which both Roadmap witnesses fit
-exactly; the row was kept proved at tier 0 on the condition that the
-derivation's proof establishes the corrected lemma, which it does: its
-argument starts from L577(B)'s floored form
-`Q = max(0, max_ρ [2e + B_ρ])` and uses nothing beyond that floor, and
-R.2's criterion is unchanged. The batch adversarial verification that
+algebra and machine-checked. The statement's Lemma C clearance
+`Q = max(0, σ*(s) n + τ*(s))` is the floor at 0 of L577(B)'s closed
+anchor form, which both Roadmap witnesses fit exactly; the derivation's
+proof establishes it, since its argument starts from L577(B)'s floored
+form `Q = max(0, max_ρ [2e + B_ρ])` and uses nothing beyond that floor.
+The batch adversarial verification that
 graded the earlier statement refuted as stated is recorded; the
 corrected statement is a new author-recorded subject, and its defects
 (ii)–(v), on evidence and card surfaces, stay listed in the Roadmap
@@ -270,7 +268,7 @@ until repaired. Independent fresh-context verification is owed.
 - [ ] Outstanding repairs: a batch independent adversarial verification
   graded this card refuted-as-stated on five evidence/card surfaces.
   These defects prevent treating the affected surfaces as established.
-  The exact defect shapes: (i) REPAIRED 2026-10-07 — LEMMA C's
+  The exact defect shapes: (i) REPAIRED — LEMMA C's
   displayed clearance coefficient was false — on the period-one
   schedule `(a,c,b,e) = (1,2,1,1)` every anchor is pd with exact
   clearance `Q_i = max(0, 4 − i)`, eventually zero, while the

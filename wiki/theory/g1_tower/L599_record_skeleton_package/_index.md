@@ -165,12 +165,12 @@ ONLY fence; (2) the load-bearing imports — L577(A),(B),(D),(E),
 L578(a)–(d), L579(vi) — then stood below independent verification,
 so parts (b), (c) and (d) inherited provisional standing (the
 propagation rule, disclosed loud; promotion is not this card's to
-make); L577 reads tier 1 in the live ledger, and L579 has since
-returned to tier 1 on the record filed under its
+make); L577 reads tier 1 in the live ledger, and L579 reads tier 1
+on the record filed under its
 `evidence/verify/refutation_review/`, while L578 reads
-tier 0 (author-recorded, for want of a retained record of its own;
-as of 2026-09-18 it read tier 1), so part (c) still inherits
-provisional standing from it. The plus-lane package (a)–(h) itself —
+tier 0 (author-recorded, for want of a retained record of its own),
+so part (c) still inherits provisional standing from it. The plus-lane
+package (a)–(h) itself —
 the `Q = 0` fence, the seed-27 tie, the all-anchor predecessor
 convention, and the exact score/bank algebra included — survived the
 pass's attacks at full strength. The repaired statement is
@@ -205,12 +205,12 @@ chain with zero gaps; nothing here promotes.
 - [ ] Fresh-context re-verification of the repaired statement.
 - [ ] The L577/L578/L579 foundations at independent verification: all
   three went through the batch pass; L577 reads tier 1 in the live
-  ledger, so part (b) no longer inherits provisional standing from it,
+  ledger, so part (b) does not inherit provisional standing from it,
   and L579 reads tier 1 on the record filed under its
-  `evidence/verify/refutation_review/`, so part (d) no longer
-  inherits provisional standing from it either, while L578 reads tier 0
+  `evidence/verify/refutation_review/`, so part (d) does not
+  inherit provisional standing from it either, while L578 reads tier 0
   (no report or grade of that pass is retained under its
-  `evidence/verify/`; as of 2026-09-18 it read tier 1), so part (c)
+  `evidence/verify/`), so part (c)
   inherits provisional standing from it until its record is retained.
 
 **Next:**

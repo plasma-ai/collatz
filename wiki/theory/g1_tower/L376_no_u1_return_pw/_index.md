@@ -37,7 +37,7 @@ status: proved
 tier: 1
 depends_on: [L328]
 created: 2026-07-23T20:40:00Z
-updated: 2026-10-07T20:24:53Z
+updated: 2026-10-13T18:54:03Z
 ---
 
 # theory/g1_tower/L376_no_u1_return_pw
@@ -56,7 +56,7 @@ hyperbola slice tables (the floor, not the fence, is binding —
 coverage grows as sqrt(2^F)), the scaling-free refutation of the
 inflated coverage claim, the kappa staircase with the worst-slot
 and two-worst-slots facts, the reduction-collapse table, and the
-correction history the mint carried.
+fence-degradation ladder with its pinned displayed values.
 
 [[theory/g1_tower/L376_no_u1_return_pw/evidence/_index|evidence/]]: Machine evidence for L376: the certified CF of log2(3) with the
 fence facts, the exhaustive fenced-measure sweep below q_14, the
@@ -97,7 +97,7 @@ facts, and the kappa-optimality certificate.
 [coverage.md](coverage.md) carries the exact coverage law and its
 slice tables, the kappa staircase (the O-adaptive sharpening and the
 worst-slot honesty), the reduction-collapse table, and the
-correction history the mint carried.
+fence-degradation ladder with its pinned displayed values.
 
 **How to verify.** The proof is two elementary lemmas and five lines
 of algebra; the load is in the certified computation.
@@ -151,22 +151,19 @@ cites the grade and asserts no tier of its own. Clause (a) is
 elementary end-to-end; clause (b) consumes exactly L328's statement
 field (the two-sided strict measure applied once at (N', O)), and any
 caveat riding that claim's source measure rides here too. The
-two-worst-slots fact, the repaired refutation scope, the corrected
-fence-degradation ladder, and the scaling-free coverage refutation
-are stated in [coverage.md](coverage.md) as standing fact. The
+two-worst-slots fact, the refutation scope, the fence-degradation
+ladder, and the scaling-free coverage refutation are stated in
+[coverage.md](coverage.md) as standing fact. The
 reviewed text is the current text of the statement and of the
 evidence; [_proof.md](_proof.md) and [coverage.md](coverage.md)
-differ from it only by the grade's fifth condition: the lists of
-partial quotients exceeding 55 in _proof.md section 1 and
-coverage.md section 4 are completed with a_267 = 75 (the review's
-Finding 2; the coverage.md half on 2026-10-07), and coverage.md
-section 3 labels the ~4.25e9 reach as the (N+2)-form
-return-natural slice rather than "at natural E" (Finding 4,
-2026-10-07). Neither is load-bearing, and no ladder constant or
-table value moves. Statement hygiene
-inherited from the draft of record: the X_f >= N hypothesis of the
-earlier charter form is unnecessary and dropped; E >= 1 is a
-consequence, not a hypothesis.
+differ from it, apart from mechanical maintenance, only by the grade's
+fifth condition: the lists of partial quotients exceeding 55 in
+_proof.md section 1 and coverage.md section 4 are completed with
+a_267 = 75 (the review's Finding 2), and coverage.md section 3 labels
+the ~4.25e9 reach as the (N+2)-form return-natural slice rather than
+"at natural E" (Finding 4). Neither is load-bearing, and no ladder
+constant or table value moves. Statement hygiene: the statement needs
+no X_f >= N hypothesis, and E >= 1 is a consequence, not a hypothesis.
 
 **A prospective consumer of the fence facts.** The exact
 continued-fraction inventory certified here below the fence -- max
@@ -212,8 +209,8 @@ residual collapse and the sqrt-height cost law]].
   (N+2)-form return-natural slice, not the E-form natural-E reach
   (Finding 4); neither alters the frozen statement or the grade.
 - [x] Coverage honesty filed: the floor, not the fence, is binding —
-  coverage grows as sqrt(2^F); the correction history stands as fact
-  on [coverage.md](coverage.md).
+  coverage grows as sqrt(2^F); the fence ladder and the refutation
+  facts stand on [coverage.md](coverage.md).
 - [x] The live residuals are exported, not hidden: the
   above-hyperbola region is collapsed by
   [[theory/g1_tower/L377_u1_residual_collapse/_index|L377]]; the u >= 2 face

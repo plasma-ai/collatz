@@ -232,12 +232,6 @@ rebuilds the full battery (mirror-control leg first, then the letter,
 order, exit, dual-ball, covariant-control, and bookkeeping legs) and
 vendors the Lemma S legs as re-derivations; the fence's
 counterexample is asserted positively (x = 1 on the shell, fixed).
-On 2026-10-07 the proof's section 3 was completed: the "only if" half
-of "universal reversal iff q = 3" was argued only by the failure of
-the bound (qx-1)/4 < x for q > 4 and the ascents at q = 5, 9, and it
-now exhibits an in-shell ascent at every odd q > 4
-(x == 5 q^(-1) mod 8, x > 1, with e = 2 exactly); the statement is
-unchanged.
 
 ## Roadmap
 

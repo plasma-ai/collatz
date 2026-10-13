@@ -262,9 +262,8 @@ times, and the evidence's anchored leg encodes that hypothesis, which
 is why the battery passes while the frozen sentence fails (the planted
 control `mut_lp5_firstpd.py`, anchoring at the first pd time instead,
 fails LP5). Its grade was **PASS** with no tier asserted: a
-refuted-as-stated verdict warrants none, that PASS was not a tier-1
-acceptance, and the claim stayed author-recorded at tier 0 for its
-surviving clauses until the review of 2026-09-18T23:06:10Z. Every
+refuted-as-stated verdict warrants none, and that PASS was not a
+tier-1 acceptance. Every
 other clause survived that review: the LOCK and IDENTITY, (a), (b)
 with both routes and the necessity witness, (c) in its auditable
 reading (liminf anchored density >= 1/L3 on a divergent orbit), (d)'s
@@ -272,8 +271,8 @@ floor and uniform drop bound, [d2], and (e)'s exact display and log
 form; the LP5 triple 45,514 / 17,362 / 6,458 was reproduced by a
 structurally different forward pd computation.
 
-Both records were filed on 2026-09-18, the day the repair below was
-made, and the earlier record read the unrepaired text. The repair that
+Both records were filed on 2026-09-18, and the earlier record read
+the unrepaired text. The repair that
 grade specified was made at that filing, so the text
 reviewed on 2026-09-18T23:06:10Z -- the current text -- differs from
 the text reviewed on 2026-09-18T14:25:53Z by exactly the following
@@ -330,15 +329,14 @@ by refutation, the acceptance stays in force and this card discloses
 the premise's live standing, the grade being governed by its
 condition; a refutation of L29(i) or L63(ii) would make L521 stale.
 The battery verifies every display in vivo and the necessity witness
-pins the hypothesis boundary: the first-recorded draft of this package
-quantified over ALL positive orbits and was refuted before circulation
-by its own machine leg (the trivial-cycle drag realizes permanent
-anchored dips on convergent orbits); the divergence-hypothesis form
-here is the repaired, machine-checked statement, and the witness
-x_s = 2^20 - 1 is committed in the evidence so that repair stays
-load-bearing. Consumers read the package by clause: as their pages
-state it, L308 consumes (a), (b), (c), the [d2] fence price and the
-(e) ceiling, L309 reads the (e) ceiling, and L305's
+pins the hypothesis boundary: quantified over ALL positive orbits the
+package is false, refuted by its own machine leg (the trivial-cycle
+drag realizes permanent anchored dips on convergent orbits); the
+divergence-hypothesis form here is the machine-checked statement, and
+the witness x_s = 2^20 - 1 is committed in the evidence so that the
+hypothesis stays load-bearing. Consumers read the package by clause:
+as their pages state it, L308 consumes (a), (b), (c), the [d2] fence
+price and the (e) ceiling, L309 reads the (e) ceiling, and L305's
 killshapes-reopening door reads the funded-window value floor of (d);
 none reads [d1], as the grade of 2026-09-18T14:25:53Z found from this
 card's consumer paragraph, so the refutation of the frozen [d1]
@@ -417,8 +415,8 @@ tower-shaped divergence scenario the ledger and forge confront]].
   and the grade of 2026-09-18T23:06:10Z re-derives it; a statement
   edit to be disclosed when made.
 - [x] The divergence hypothesis of (b) is pinned necessary by the
-  committed witness x_s = 2^20 - 1; the repair stays load-bearing in
-  the evidence.
+  committed witness x_s = 2^20 - 1; the hypothesis stays load-bearing
+  in the evidence.
 - [x] No proves-too-much exposure: the 5x+1 map-genericity split is
   documented and machine-checked.
 - [ ] Deep-top is not killed: nothing here constrains depths

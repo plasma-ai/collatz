@@ -151,14 +151,13 @@ author-time hostile certification verified Lemma A + Lemma B +
 sharpness + r* = h- at every supercritical rung through
 (16785921, 10590737) -- exhaustive in r for h <= 1054, sampled plus
 special rotations beyond -- plus 131 distinct random coprime
-non-convergent pairs exhaustively (200 draws, non-coprime skipped;
-the recorded row's "200 random coprime pairs" wording is corrected
-to this count), with the c-level strict-margin form checked in
-exact integers up to 16.4-million-bit operands at the mega rung.
-Four independent fresh-context adversarial passes re-derived every
-clause by hand and re-certified on disjoint implementations, zero
-mathematical defects; that history is recorded here as provenance
-only and warrants nothing, as does the later review described under
+non-convergent pairs exhaustively (200 draws, non-coprime skipped),
+with the c-level strict-margin form checked in exact integers up to
+16.4-million-bit operands at the mega rung. Four independent
+fresh-context adversarial passes re-derived every clause by hand
+and re-certified on disjoint implementations, zero mathematical
+defects; that history is recorded here as provenance only and
+warrants nothing, as does the later review described under
 Standing, of which only the harness is retained -- the row is
 author-recorded.
 
@@ -199,11 +198,9 @@ A = 3 strict via the exact deviation-multiset closed form]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); machine evidence green in
 quick and full modes, exact integer arithmetic throughout, floats nowhere. The
-recorded statement supersedes the earlier draft-stage discharge of the same
-budget (not filed as a claim in this corpus: a one-position-equidistribution
-reduction with A = 4 certificate-only at two rungs) -- the closed form here
-delivers A = 3 strictly at every rung with the draft's brackets as
-corollaries. With M2 discharged, the composed per-scale
+closed form here delivers A = 3 strictly at every rung, and the weaker
+brackets of a one-position-equidistribution reduction (A = 4, certified only
+at two rungs) follow as corollaries. With M2 discharged, the composed per-scale
 closure of the canonical core is conditional on M1 alone (see the
 [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pair_debt/_index|m1_general_pair_debt]]
 door for exactly what M1 states and where its proofs already live); the

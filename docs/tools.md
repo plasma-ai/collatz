@@ -162,15 +162,14 @@ that schedules it records exit 1 as failures reported and keeps going.
 - **Declarations.** The runner reads one optional `# evidence:` line among the
   leading comment lines, after any shebang and before the docstring: `full`
   (runs only in the full run), `manual` (never started; its page states the
-  procedure), `historical <YYYY-MM-DD>` (never started; listed with the date of
-  the text it read), `lean` (runs only with `--lean`), `entry` (enrolls a
-  program not named `main.py`) and `args <argv>` (the documented full-check
-  arguments, where `{output}` names a private output directory the runner
-  supplies). An unknown word, two mode words, `historical` without its date, a
-  second line, or a declaration on a program that is neither `main.py` nor
-  `entry` fails the program without running it. Whether a program takes
-  `--quick` or `--stop-file` is read from its source: the flag as a string
-  literal, or for `--quick` a call of `evidence_parser(...)` without
+  procedure), `historical` (never started; its page dates the text it read),
+  `lean` (runs only with `--lean`), `entry` (enrolls a program not named
+  `main.py`) and `args <argv>` (the documented full-check arguments, where
+  `{output}` names a private output directory the runner supplies). An unknown
+  word, two mode words, a second line, or a declaration on a program that is
+  neither `main.py` nor `entry` fails the program without running it. Whether a
+  program takes `--quick` or `--stop-file` is read from its source: the flag as
+  a string literal, or for `--quick` a call of `evidence_parser(...)` without
   `quick=False`.
 - **Modes.** The full run (the default) starts every entry point not declared
   `manual` or `historical` with its declared arguments and no time limit.
@@ -498,14 +497,14 @@ on findings (`path:line: message` on stdout, advisory notes on stderr):
    page. The `.fractal/` and `.worktrees/` trees are themselves exempt, with a
    note on stderr. Private runtime data must not appear in the publication tree.
    Outside a Git checkout the machine-local sweep is skipped with a note.
-8. Retired conventions paths (the swap guard of 2026-10-05): every tracked or
-   non-ignored untracked text file, swept UNMASKED like surface 7, is free of
-   the thirteen conventions page names and the `nodes/` folder under `wiki/`,
-   the folder the conventions left that day (now the mathematics wiki) -- in a
-   plain path ending at `.md` (or at the folder's slash), in a relative link
-   that climbs to that folder, and in a wikilink whose target ends at the name,
-   its label or its fragment; a longer target behind the same climb is a folder
-   of the mathematics wiki and passes. The names are reserved as well: a
+8. Retired conventions paths (the swap guard): every tracked or non-ignored
+   untracked text file, swept UNMASKED like surface 7, is free of the thirteen
+   conventions page names and the `nodes/` folder under `wiki/`, the folder the
+   conventions left at the folder swap (now the mathematics wiki) -- in a plain
+   path ending at `.md` (or at the folder's slash), in a relative link that
+   climbs to that folder, and in a wikilink whose target ends at the name, its
+   label or its fragment; a longer target behind the same climb is a folder of
+   the mathematics wiki and passes. The names are reserved as well: a
    `<name>.md` page or a `nodes/` folder at the top of the mathematics wiki is a
    finding, reported by its path with no line. Retained copies and the filed
    records the linter lists by path (the records that kept a retired path as
@@ -673,3 +672,10 @@ overwritten. A linked worktree shares the clone's common Git hooks, so
 installation affects every checkout in that clone. Consult `tools/README.md` for
 the supported publication policy and invocation; a local hook complements review
 and does not make ordinary documentation timeless by itself.
+
+### Historical declarations
+
+The runner here reads the date of a historical program's text from its
+declaration: `historical <YYYY-MM-DD>` lists the program with that date, and
+`historical` without its date fails the program without running it. This governs
+here.

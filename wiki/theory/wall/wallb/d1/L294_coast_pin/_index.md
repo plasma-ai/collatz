@@ -202,16 +202,7 @@ chain, the engineered zero-storage zones and planted-deep mirrors, the
 general cone with its off-coast negative control, and the (III)
 classification datum under its convergent-data fence. The open face is
 the door: bounded-storage coasting, the (III) residual that CP4 leaves
-standing and the chain's later rounds narrow. On 2026-10-07 the
-statement's citation of the W2 recursion was corrected from L304 to
-L241's (W2i), where that recursion is stated; L304 supplies M1 only.
-On 2026-10-07 the proof's mirror-identity evaluation was corrected from
-a three-case split on a mod 3 to a two-case split on the parity of a,
-which is what ceil(3a/2) depends on (_proof.md, CP3). On 2026-10-07 the
-proof's strictness step for y not pd was corrected from bare floor
-monotonicity, which gives only floor(2k/3) >= floor(2m/3), to the fd
-stretch identity 3 v(x_p) = D3(y) + 2(k - m) >= 2m + 1 from the W2
-recursion, which gives v(x_p) >= floor(2m/3) + 1 (_proof.md, CP3).
+standing and the chain's later rounds narrow.
 
 ## Roadmap
 

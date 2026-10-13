@@ -141,13 +141,12 @@ fixed-coset counterfamily the statement now records as its witness
 (checked through `D = 500`; at `D = 2`, `(t, m, m') = (3, 79, 15)`). The
 wall clause is narrowed accordingly; the construction bullets stand
 verbatim. No report of either pass is retained in this tree, so the
-standing rests on the proof and evidence named here. Tier stays 0. On
-2026-10-07 the proof page gained the verification of the statement's
-recorded counterfamily (gap 2, landing depth `D`, gcd 1, novelty 3 at
-reset entry `3D - 4`, and the `D = 2` tuple), which it had lacked and
-which neither evidence driver checks. L428 is not in `depends_on`: the
-proof cites it only as the name of the cofactor law and derives the one
-fact it uses, `gcd(m, m') | 2^g - 1`, from THEOREM U.
+standing rests on the proof and evidence named here. Tier stays 0. The
+proof page verifies the statement's recorded counterfamily (gap 2,
+landing depth `D`, gcd 1, novelty 3 at reset entry `3D - 4`, and the
+`D = 2` tuple), which neither evidence driver checks. L428 is not in
+`depends_on`: the proof cites it only as the name of the cofactor law and
+derives the one fact it uses, `gcd(m, m') | 2^g - 1`, from THEOREM U.
 
 ## Roadmap
 

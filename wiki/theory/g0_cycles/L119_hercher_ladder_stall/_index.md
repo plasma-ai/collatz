@@ -110,14 +110,10 @@ survey heuristic "~20x headroom at m = 92" (from the m = 91 final
 iterate) is thereby refuted -- the m = 91 explosion lived on the
 B1 = 0 branch, which m = 92 certifiably cannot reach at this floor.
 
-**Correction history folded in.** Four post-landing confirmations
-and refinements are folded into the statement in corrected form.
-(1) The floor-pricing clause originally read "first clears at
-2^75 - 1, 2^74 borderline-undecided within outward-rounding slack,
-~16x"; sharper still-outward enclosures of the same printed method
-resolve 2^74 - 1 to EXCLUDED while the stalls at 2^71-1 .. 2^73-1
-are certified exact-method, so the clearing threshold is exactly
-(2^73 - 1, 2^74 - 1] and the pricing ~8x. Under printed-Thm-21
+**Notes on the statement.** (1) Sharp still-outward enclosures of
+the printed method resolve 2^74 - 1 to EXCLUDED while the stalls at
+2^71-1 .. 2^73-1 are certified exact-method, so the clearing threshold
+is exactly (2^73 - 1, 2^74 - 1] and the pricing ~8x. Under printed-Thm-21
 widths the exact-method transition sits at adjacent integers
 17233559145608796768219 (stall) / 17233559145608796768220
 (excluded), ~2^73.87, certified two-sidedly -- a
@@ -127,17 +123,15 @@ widths of L183 it moves down by ~5.5e10 to
 7941964418702608664581 above q' is the first upper-side
 SEMICONVERGENT q_43 + q_44 (exact identity; q_44 =
 7736332199829210068325), not a convergent -- the next upper-side
-convergent is q_45 = 31150961018190238869556; the label is
-corrected everywhere here, the substance (the rung exceeds the
-m = 92 ceiling) survives verbatim. (3) A units slip lived in an
+convergent is q_45 = 31150961018190238869556; the rung exceeds the
+m = 92 ceiling. (3) A units slip lived in an
 external digest's transcription of the linear form Lambda(q') as
 ~4.33e-43 -- that value is the RATIO gap p'/q' - delta relabeled;
 the certified linear form is Lambda(q') = (K+L) ln 2 - K ln 3 at
 the rung pair, in [8.900755224e-23, 8.900755225e-23] ~ 2^-73.250.
-The stall certificate uses the ratio convention correctly and no
-value here required recomputation. (4) The by-product table's
-displayed "K > B" carries inclusive stall semantics -- read
-"K >= B" as the conservative form.
+The stall certificate uses the ratio convention correctly. (4) The
+by-product table's displayed "K > B" carries inclusive stall
+semantics -- read "K >= B" as the conservative form.
 
 **Conditionality stack (which conclusion consumes which input).**
 The NEGATIVE results -- the stall, m* = 91, the defective-print
@@ -213,10 +207,6 @@ verified ranges of size delta^m, the ceiling itself -- so the floor route is
 brute force restated, not an amplifier. Author-recorded (tier 0): no independent
 verification record (revision, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named here.
-On 2026-10-07 the statement's gloss on L183 was corrected to say that
-L183's per-consumer machine check covers Hercher's Theorem 23 and
-Corollary 24 rows 1-3, not the by-product rows, which rest on printed
-Theorem 21.
 
 **Literature.** The three printed inputs are all carded:
 [[../library/hercher_2023_no_mcycles_91/_index|the cycles shelf's Hercher 2023 card

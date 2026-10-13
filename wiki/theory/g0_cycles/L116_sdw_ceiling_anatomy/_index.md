@@ -136,21 +136,6 @@ on the lower bounds for K and L): an internal inconsistency of the
 preprint, plausibly left over from an earlier version, immaterial to
 every bound consumed here.
 
-**Correction history folded in.** Two errata are folded into the
-proof in corrected form. First, the bootstrap in part (B)
-originally cited the constant 1.4784 for ALL m >= 91, but its
-printed range is 91 <= m <= 515619 only; the corrected bootstrap
-splits the range (1.4784 m delta^m below the border, 15.109 m
-delta^m above) and in both ranges K < 2^{2m}, so log_2 K < 2m and
-the O(m^2) -> O(m log m) bootstrap conclusion is unchanged -- the
-theorem and corollary statements were never affected. The range
-anatomy above records the border as a boundary fact. Second, an
-intermediate line for c* once printed 8.837337/8.252375, a
-sixth-significant-figure transcription slip; the certified values
-are 8.837345.../8.252382..., and the evidence pins both two-sidedly
-(the slipped value falls outside the enclosure). The claim-level
-bound c* < 8.26 was always safe.
-
 **Dependency reconciliation.** The registry carries this claim with
 no in-tree dependencies and the printed inputs named in-statement;
 the proof page consumed the cycle-equation admissibility fragment

@@ -166,8 +166,8 @@ grade (`grade.md`) and the report (`report.md`) and asserts no tier of its
 own. It applies to the statement field, [_proof.md](_proof.md) and
 `evidence/main.py` as they stood on 2026-09-18T04:19:12Z; the wording
 repairs the review recommends are Roadmap items, each an edit to a reviewed
-byte disclosed here when made. On 2026-10-07 the Finding 1 repair was made in
-[_proof.md](_proof.md): Step 1 states that log_m 2 is irrational, and the
+byte disclosed here when made. Since the review, the Finding 1 repair was made
+in [_proof.md](_proof.md): Step 1 states that log_m 2 is irrational, and the
 closing Remark is narrowed to (ii)-(iv); no other step changed. This claim is
 promoted first in the order L47, L48, L498, L497, L115: the acceptances of the
 four claims that consume it are conditioned on this claim standing at tier 1,
@@ -213,7 +213,7 @@ for this claim in this tree.
 - [ ] The review's non-blocking repairs, each an edit to a reviewed byte to
   be disclosed on the standing line when made (Finding 1's repair, the
   irrationality of log_m 2 in Step 1 and the closing Remark narrowed to
-  (ii)-(iv), was made on 2026-10-07): leg D of `evidence/main.py` could
+  (ii)-(iv), was made): leg D of `evidence/main.py` could
   assert distinctness of the 2^KSEM words, and "against the actual maps" in `evidence/_index.md` and
   the docstring overstates what it discriminates (Finding 2);
   `evidence/_index.md` lists the legs in an order the program does not run

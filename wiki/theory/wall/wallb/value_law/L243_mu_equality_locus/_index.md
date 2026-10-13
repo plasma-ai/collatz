@@ -197,14 +197,13 @@ and the general-q dichotomy -- all in exact integer arithmetic.
 Author-recorded (tier 0): this card describes an independent adversarial
 adjudication charged to refute the claim that returned NOT REFUTED,
 delivered the owed legs B/C and dispositioned three menu concerns whose
-fixes were folded into the page; the reviewer's legs A/B/C are retained
+fixes the page carries; the reviewer's legs A/B/C are retained
 runnable under
 [[theory/wall/wallb/value_law/L243_mu_equality_locus/evidence/verify/_index|evidence/verify/]]
 as reviewer legs. No report of that adjudication (subject revision,
 paths, scope, verdict, independence section) and no grade by a separate
 grader is retained, so the description confers no tier. The consumed
-premise L253 reads tier 0 in the live ledger (as of 2026-09-17 it read
-tier 1).
+premise L253 reads tier 0 in the live ledger.
 
 ## Roadmap
 

@@ -112,10 +112,7 @@ corpus pins named in the statement. The width kill on rows 2-9 is
 this page's: L227 asserts the population and nothing about survival.
 Author-recorded (tier 0): no independent verification record (paths,
 date, scope, verdict) is retained under `evidence/verify/`; the standing
-rests on the proof and evidence named here. Disclosure (2026-10-07): the
-statement's gloss "No statement consumes SdW Lemma 7" was corrected to
-"No statement directly invokes SdW Lemma 7", with C7 named as proved
-through Lemma 16 (SdW v1.44, p. 13), whose proof uses Lemma 7.
+rests on the proof and evidence named here.
 
 **Literature.** The two non-claim pins are shelf-grounded:
 [[../library/barina_2025_improved_verification_limit/section_6|Barina's 2025

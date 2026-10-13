@@ -166,12 +166,11 @@ author and reviewer, so they warrant no tier; clauses (c) and (d) have
 no independent verification. Clause (d)'s
 standing is also conditional and stated so: its cone includes the
 corridor weld
-[[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]], open since
-2026-10-07 because the tree holds its statement and no proof, and the
-window-count row
+[[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]], open because
+the tree holds its statement and no proof, and the window-count row
 [[theory/g2_divergence/div/L341_spray_window_census/_index|L341]]; clause (d)
-is a reduction conditional on L535, and on 2026-10-07 the statement's gloss
-on L535 was corrected from "filed at tier 0" to that condition. The
+is a reduction conditional on L535, and since the reviews the statement's
+gloss on L535 was corrected from "filed at tier 0" to that condition. The
 factorization, emptiness, and fence stand on
 filed claims alone. Two reading caveats are part of the claim's
 citable form and are folded into (c)'s wording: the Z_2 fence is
@@ -183,40 +182,37 @@ closes at that layer by ledger positivity; other layers of the twin
 comparison are not claimed). No integer divergent orbit is asserted
 anywhere: every witness object behind (c) is a profile or a
 residue-class family, and the fence itself is what blocks promoting
-them to integers. On 2026-09-17 the statement text was reworded to
+them to integers. Since the reviews, the statement text was reworded to
 remove predecessor identifiers and stale standing glosses; its
 mathematical content is unchanged (see the verification record).
 
-Three later changes are disclosed here. On 2026-09-05 the Significance
+Three changes made since the reviews are disclosed here. The Significance
 and 'Scope and later progress' paragraphs of L325's card body, which
 both records under `evidence/verify/` read as the sole substantive
 premise of (a)+(b), were rewritten to record that L683 supplies the
 reciprocal-sum floor and that L325(e) composes with it to exclude the
 tame face; L325's statement, proof, evidence and tier were unchanged by
-that rewrite. On 2026-09-17 the Significance paragraph was rewritten
-to read clause (d) as a second route to the floor beside L683, and the
-post-L683 reading and the scope paragraph to record that L683 with
-L325(e) and clause (a) empties both factorization cells, a contextual
-consequence that takes no tier from this row; none of those edits
-touched the statement or the proof. On 2026-10-07 the body's descriptions
-of L565 were corrected from a financing of the two bands, and the proof's
-closing pointer to it in (d) from the band-closure target, to the re-scoped
-conditional cashing lemma its card carries; the statement and the proof's
-mathematics are unchanged.
+that rewrite. This card's Significance paragraph was rewritten to read
+clause (d) as a second route to the floor beside L683, and the post-L683
+reading and the scope paragraph to record that L683 with L325(e) and clause
+(a) empties both factorization cells, a contextual consequence that takes
+no tier from this row; none of those edits touched the statement or the
+proof. The body's descriptions of L565 were corrected from a financing of
+the two bands, and the proof's closing pointer to it in (d) from the
+band-closure target, to the re-scoped conditional cashing lemma its card
+carries; the statement and the proof's mathematics are unchanged.
 
 **Post-L683 reading.** [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]]
 (tier 0, kernel-checked) gives the reciprocal-sum floor on every
 divergent positive orbit. Combining that theorem with
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
 (tier 1 in the live ledger on the refutation review filed under its
-`evidence/verify/`; it was lowered to tier 0 on 2026-09-18 for want of a
-retained record and returned to tier 1 on that review)
-empties the whole cofinally-tame side. Hence both the narrow cell reading of
-kill(DIV) used in (a) and the whole-side reading identified by (b) hold
-on that chain of one kernel-checked tier-0 row and one tier-1 row. L683
-read through the factorization (a) also yields kill(FD): the
-(R_p -> infinity, divergent-sum) cell is empty. That reading rests on
-L683 (tier 0, kernel-checked) and clause (a)'s partition logic, an
+`evidence/verify/`) empties the whole cofinally-tame side. Hence both the
+narrow cell reading of kill(DIV) used in (a) and the whole-side reading
+identified by (b) hold on that chain of one kernel-checked tier-0 row and
+one tier-1 row. L683 read through the factorization (a) also yields
+kill(FD): the (R_p -> infinity, divergent-sum) cell is empty. That reading
+rests on L683 (tier 0, kernel-checked) and clause (a)'s partition logic, an
 author-recorded step (see the verification record); it takes no tier from this row and, like the
 DIV-face composition recorded on the research side
 ([[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]),

@@ -110,23 +110,24 @@ warrant is bound to the clean gate over the default branch's Lean tree as it
 stood on 2026-09-17T20:31:07Z, keyed to the Lean build inputs, and carries
 forward over later changes to them while the ordinary gate passes and the
 statement is unchanged in meaning (`docs/verification.md` "Exact subjects and
-durable evidence", the carry-forward rule of 2026-10-04, which overrides the
-grade's own wording); a change to the statement's meaning ends coverage of the
-new tree until the claim is re-graded. From 2026-09-19 to 2026-10-01 `lean/`
-changed only in the audit program, the gate and self-test
-scripts, the refusal fixtures and stamp, the manifest's compiler fields and
-one README under `lean/Collatz/G0Cycles`, none of them this claim's statement
-surface or import closure. On 2026-10-04 a non-author ran the clean-checkout gate
+durable evidence", the carry-forward rule, which overrides the
+grade's own wording); a change to the statement's meaning ends coverage
+of the new tree until the claim is re-graded. Between the filing gate
+and the confirming run, `lean/` changed only in the audit program, the
+gate and self-test scripts, the refusal fixtures and stamp, the
+manifest's compiler fields, `lean/README.md` and one README under
+`lean/Collatz/G0Cycles`, none of them this claim's statement surface or
+import closure. On 2026-10-04 a non-author ran the clean-checkout gate
 over the default branch's Lean tree as it stood on 2026-10-04T22:49:57Z
 (`bash scripts/gate.sh --clean`, exit 0; `Build completed successfully (9211
 jobs).`, `audited 11323 constants in 556 modules, 32 claims, 0 compiler axioms: AUDIT PASS`, `Lean gate passed.`), a confirming run over that tree. Checked by
 `scripts/claim_carry_forward.py` on 2026-10-05 from the bound revision to the
 tree of 2026-10-05: clause (b) holds on both legs. The statement text is
-unchanged since the reviewed revision; the lowering change of
-2026-09-17T20:31:07Z changed only standing prose.
+unchanged since the reviewed revision; the change that lowered the row
+changed only standing prose.
 Dependency reading at filing: L25, consumed only through its kernel
 declaration `Collatz.L25.claim` in the proof, read proved, tier 0 at
-filing (lowered on 2026-09-17T20:31:07Z for want of its own retained fidelity
+filing (for want of its own retained fidelity
 record) and reads proved, tier 1 in the live ledger on its filed refutation
 review, its own fidelity record still owed; the same gate kernel-checks that
 declaration, and the tier-2 tree rests on the kernel proof and the fidelity
@@ -149,7 +150,7 @@ chapter's three kill shells, which stay open by design]].
   report (refutation-failed), the separate grader's grade (PASS, tier 2
   asserted) and the non-author clean-checkout Lean gate at filing -- is
   filed under `evidence/verify/statement_fidelity/`.
-- [x] Coverage of later Lean trees. Under the carry-forward rule of 2026-10-04
+- [x] Coverage of later Lean trees. Under the carry-forward rule
   (`docs/verification.md` "Exact subjects and durable evidence") no fresh
   non-author clean gate is owed after a later change under `lean/`: the
   warrant carries forward from the original gate while the ordinary gate

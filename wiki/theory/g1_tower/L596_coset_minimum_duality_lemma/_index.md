@@ -168,9 +168,7 @@ premises read live (L379 THEOREM U at tier 1 on its own filed record,
 L561(e) and L557(c) author-recorded at tier 0); L568 and L579 are
 terminology/identification-target citations only, not validity premises.
 The statement's tier glosses on L379, L561(e) and L557(c) read the live
-ledger; the glosses on L561(e) and L557(c) were brought to tier 0 on
-2026-10-07, after the retained records below examined the statement with
-them at tier 1. Adoption history: adopted onto L428's ladder after a
+ledger. Adoption history: adopted onto L428's ladder after a
 challenge pass of record (the identity machine-walked, both exhibits
 verified, two-sign completeness held), same-chain.
 

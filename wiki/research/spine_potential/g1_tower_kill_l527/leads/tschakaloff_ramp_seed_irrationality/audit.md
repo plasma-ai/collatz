@@ -21,11 +21,9 @@ updated: 2026-10-07T21:31:06Z
 Standing: candidate proof, tier 0. The audit below found no fatal gap, but it
 is still an author-chain audit rather than an independent fresh-context review.
 
-One non-load-bearing overstatement was corrected: an earlier draft
-said that the real tail was at most twice its first *summand*.  For
-\(q=9/4\), the limiting product in that summand is below \(1/2\), so that
-particular constant need not hold.  `derivation.md` now uses the valid bound
-by twice the raw leading scale
+The real tail need not be at most twice its first *summand*: for
+\(q=9/4\), the limiting product in that summand is below \(1/2\).
+`derivation.md` uses the valid bound by twice the raw leading scale
 \(z^{n+m+1}q^{-(n+m)(n+m+1)/2}\).  This has the same \(n^2\)-coefficient
 and is all the height argument needs.
 
@@ -202,7 +200,6 @@ All three scripts exit nonzero on a failed integrity assertion;
    theorems — Väänänen–Wallisser (1991), Theorem 1 at \(D=1\), and the
    Väänänen–Wallisser (1989) SATZ at \(\ell=1\) (see `literature.md`
    and the lead's proof-route section) — so no novelty attaches to it.
-   (Corrected 2026-10-07 from "novelty is unresolved".)
 3. The theorem covers eventual AP run schedules only. There is no transfer
    from arbitrary DIV\(*\)-and-H1 words to this family.
 

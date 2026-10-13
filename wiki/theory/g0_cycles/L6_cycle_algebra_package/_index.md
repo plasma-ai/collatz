@@ -114,18 +114,7 @@ per-rung deadness propagates — graduated to its own claim,
 [[theory/g0_cycles/L46_records_are_rungs/_index|L46]], records are rungs.
 Author-recorded (tier 0): no independent verification record (subject paths,
 date, scope, verdict) is retained under `evidence/verify/`; the standing rests
-on the proof and evidence named here. On 2026-10-07 the statement's (vi) clause
-was corrected from "excludes the (n, k) class" to "excludes every nontrivial
-positive integer T_{+1}-cycle with n steps and k odd steps", the claim
-[_proof.md](_proof.md) (vi) proves (the trivial cycle at (2, 1) passes the test
-for every V >= 1). On 2026-10-07 the integrality step of
-[_proof.md](_proof.md) (iv) was corrected from "numerators d·rho(σ^j s) over
-the same odd denominator" to "T_d-iterates of the integer x_0(s, d), and T_d
-maps integers to integers", since a common denominator does not give each
-rotation's divisibility. On 2026-10-07 the equality case of
-[_proof.md](_proof.md) (v) was corrected from "for its even run a" to "a the
-number of halvings from that odd element to the next (the odd step's own
-included)", since the trivial cycle's even run is 1 while a = 2.
+on the proof and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the foundation's package page: parity-vector composition,

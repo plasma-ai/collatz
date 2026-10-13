@@ -7,15 +7,15 @@ desc: |
   8*3^{-M} + 2K with an exact capital formula; and a THEOREM lands: no
   all-odd tail is eventually constant depth 2 (-1 in <8> mod 3^v kills
   the digit window). The capital ledger toward (H) is dead as stated;
-  the periodic bridge is corrected to the reduced conductor M_pi and
-  handed to the sibling lead.
+  the periodic bridge uses the reduced conductor M_pi and belongs to
+  the sibling lead.
 tags: []
 sources: []
 research_state: closed
 review_status: reviewed
 last_reviewed: 2026-10-02
 created: 2026-07-30T22:00:59Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-10-13T20:24:43Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill
@@ -34,7 +34,7 @@ constant-2 kill (frozen sections 1-3): REFUTED-AS-STATED on the
 twin-coordinate display alone — the plus-lane core (shift coordinate, renewal, exact
 sustaining set, capital formula, and the theorem excluding
 eventually constant depth 2) survived every refutation attempt.
-No tier is asserted; the lead stayed tier 0.
+No tier is asserted, and the record makes no tier move.
 
 ***
 
@@ -385,8 +385,7 @@ core (the shift coordinate and its renewal, the exact sustaining set, the
 capital formula and the theorem excluding eventually constant depth 2)
 survived every attack; the corrected twin coordinate `u^- = -1 - u` and
 its mod-2 witness are carried in the Fences above; that record asserted no
-tier, and until the review below the page recorded itself as tier 0,
-author-recorded, with named attack points awaiting a fresh audit.
+tier.
 
 The page as it stood on 2026-10-02 was re-reviewed blind, from an extraction
 of this page and its evidence index kept outside the repository, by an

@@ -151,11 +151,11 @@ observed that the proof of (iv) yields strictly more than the stated
 linear-decay exclusion; by the discipline that statements never grow in place,
 that strengthening is a separate claim (the
 [[research/wall/drift/quantified_drift_floor_l63/doors/sharpen_the_squeeze/_index|sharpen_the_squeeze]]
-door records the continuation). The mirror boundary in (v) is stated in its
-corrected form above: an earlier phrasing asserted P_p^- < 1 unqualified, which
-fails at pure-halving cuts (empty product; witness n_0 = 8 with M_3 = 1/n_0
-exactly) -- the corrected boundary is the honest one, and the ledger sentence
-"the -1 system cannot dip at all" is the non-strict form, unaffected.
+door records the continuation). The mirror boundary in (v) is qualified as
+stated above: P_p^- < 1 does not hold unqualified, since it fails at
+pure-halving cuts (empty product; witness n_0 = 8 with M_3 = 1/n_0 exactly),
+and the ledger sentence "the -1 system cannot dip at all" is the non-strict
+form and holds.
 
 **Area frame.** [[theory/wall/_index|The wall chapter frames the drift floor
 as the drift family's quantitative anchor: the packing brick under
@@ -202,7 +202,7 @@ tier 2 is not in question.
 
 **Earlier record.** The record
 [[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]
-warranted the statement as it stood before 2026-10-07: the whole statement
+warranted the statement as it stood before its repair: the whole statement
 survived an independent fresh-context refutation-charge review as of 2026-09-18
 (reviewer: fresh-context session, Claude Fable 5.1; verdict
 **refutation-failed**), graded **PASS** by a separately spawned fresh-context
@@ -231,7 +231,7 @@ test the constant 1/2, which the proof warrants (Finding 2, low); the
 Conventions sentence on certificate forms overreaches for H_m <= 1 + log m, and
 "exact integer certificate" names a display containing e^3 decided by a
 rational lower bound (Finding 3, low, wording); the o(1) in the (iv) slope
-constant of the proof is not needed (Finding 4, trivial). On 2026-10-07 the
+constant of the proof is not needed (Finding 4, trivial). The
 statement's last sentence of (v) was corrected from "The +1 system may dip below 1/n_0 by at
 most the logarithmic budget of (ii)" to "The +1 system may dip below 1/n_0, on
 windows with distinct odd values, by at most the logarithmic budget of (ii)"
@@ -258,7 +258,7 @@ paragraph.
   verdict refutation-failed, the reviewer's programs and two planted
   controls with their transcripts, the grader's spot-check, and the grade
   PASS by a grader distinct from author and reviewer. It does not warrant
-  the statement repaired on 2026-10-07.
+  the repaired statement.
 - [ ] The second review's optional repairs, permitted by its grade exactly
   as worded and each to be disclosed on the standing line when made: in the
   `evidence/main.py` docstring, replace "so the unconditional cap is
@@ -274,7 +274,7 @@ paragraph.
   (iv) slope constant in `_proof.md` (Finding 4).
 - [x] Machine evidence green in quick and full modes; the cap (ii) is
   tight (the orbit of 3 attains C(3) = 128/81 exactly), and the mirror
-  boundary (v) stands in its corrected form.
+  boundary (v) stands as qualified.
 - [x] The super-logarithmic strengthening the proof already buys is
   landed as [[theory/wall/drift/L111_superlog_crash_exclusion/_index|L111]].
 - [ ]

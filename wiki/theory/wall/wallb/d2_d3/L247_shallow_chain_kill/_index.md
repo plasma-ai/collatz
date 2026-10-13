@@ -208,20 +208,19 @@ The mathematical verdict is **refutation-failed**. It verifies the displayed
 implication \(H_{\rm Fa}\Rightarrow\) "no s1 \(c=1\) member"; it does not
 prove \(H_{\rm Fa}\). Clause (e) is filed under both readings for L196, L200,
 and L558; their current tier-0 readings fail and therefore warrant no tier
-promotion. L559 read tier 1 at that grade and reads tier 0 on its live card
-(lowered for want of a retained record of its own; as of 2026-09-18 it read
-tier 1). The old L301/L246 invalidation has been replaced by live L558/L559
-edges, so the commissioning grade removes the obsolete `standing: stale`
-marker while retaining tier 0. On 2026-10-07 the statement's "only
+promotion. L559 read tier 1 at that grade and reads tier 0 on its live card,
+for want of a retained record of its own. This row's edges run to the live
+L558/L559, not the refuted L301/L246, so it carries no `standing: stale`
+marker; the commissioning grade retains tier 0. The statement's "only
 bar-passing schedule" parenthetical was corrected from "c > 1 is vacuous,
 L200" to "c > 1 is parked by L200: at c = 2 verification through
 guaranteed-population residue classes is vacuous, no kill claimed", per the
-L200 statement's CLAIM (c = 2), VERDICT and NOT-claimed clauses. On
-2026-10-07 the proof's Landing paragraph gained the derivation of its
+L200 statement's CLAIM (c = 2), VERDICT and NOT-claimed clauses. The
+proof's Landing paragraph gained the derivation of its
 three-in-a-row step, which it had asserted with its reason only: missing
 the bumped levels 0, -2 and -4 forces deep backsteps out of levels 1, -1
 and -3, three in a row on the l = 2 path, which the no-3-deep lemma forbids.
-On 2026-10-07 fence F-a's "none observed" was qualified to the
+Fence F-a's "none observed" was qualified to the
 constructor's own runs, since the `margin_events` door records in-window
 l = 2 events at every scale on the raw unit-head state space, and the
 desc's unconditional exhibits were limited to their L559 validity-point

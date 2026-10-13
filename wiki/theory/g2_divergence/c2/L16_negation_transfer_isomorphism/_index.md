@@ -184,12 +184,7 @@ claims) and
 [[research/g2_divergence/c2/negation_transfer_isomorphism_l16/doors/mixed_moduli_growth_anchor/_index|the
 mixed-anchor door]] (restate the anchor so growth soundness extends to mixed
 moduli). No record of that review (revision, scope, verdict, grade) is retained
-under `evidence/verify/`, so it confers no tier. On 2026-10-07 the statement's
-figure for gamma-hat was corrected from "this corpus certifies 1093/2500" to
-1093/2500 at fixed composition (L15) and 6887/10000 windowed (L58), since L58's
-statement certifies 6887/10000 at k = 9 inside L15's class for every base prime
-to 3, both signs, and Lemma E and Theorem F of [_proof.md](_proof.md) take any
-certified exponent.
+under `evidence/verify/`, so it confers no tier.
 
 ## Roadmap
 

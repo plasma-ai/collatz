@@ -90,7 +90,7 @@ The card's Standing records the refutation of the displayed figures;
 the corrected member price is proved in clause (ii) of
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]].
 The one-class-per-depth AP structure the clauses below use is
-unaffected. (Note added 2026-10-07.)
+unaffected.
 
 ## (ii) The robustness theorem
 

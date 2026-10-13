@@ -244,7 +244,7 @@ $$
 
 For a general map $G : X \to X$ one prescribes a symbolic dynamics by an auxiliary map $S : X \to \Sigma$ onto a *symbol space* $\Sigma$. Letting $G^{(k)}(x)$ denote
 
-<sup>(2)</sup> Boyd shows that, for all integers $m \geq 3$, each interval $[m,m+1)$ contains uncountably many $\theta$ for which there exists a $\xi$ such that $\|\xi\theta^n\| \leq (2e\theta(\theta+1)(1+\log \xi))^{-1}$ for $n=0,1,2,\ldots
+<sup>(2)</sup> Boyd shows that, for all integers $m \geq 3$, each interval $[m,m+1)$ contains uncountably many $\theta$ for which there exists a $\xi$ such that $\|\xi\theta^n\| \leq (2e\theta(\theta+1)(1+\log \xi))^{-1}$ for $n=0,1,2,\ldots$
 
 the $k$th iterate of $G(x)$, one associates to $x$ the *itinerary*
 
@@ -763,7 +763,7 @@ $$
 
 LEMMA 3.2. The sets $\{I_k:0\leq k\leq N-1\}$, $\{L_k:k\geq 0\}$ and $\{R_k:k\geq 0\}$ are all mutually disjoint intervals. The $R_k$'s are nonempty. The $L_k$'s are all nonempty unless $L_{-1}=\emptyset$, in which case all $L_k$'s are empty.
 
-Proof. Since $I_{N-1}=L_{-1}\cup R_{-1}$, a disjoint union, $I_{N+n}=L_n\cup R_n$ for all $n\geq 0 is also a disjoint union. The property that each $L_n$ and $R_n is an interval is proved by induction on $n$. It is true for $n = 0$ because the intervals $L_{-1}$ and $R_{-1}$ do not cross over the discontinuity point of $f^{-1}$. Since $\alpha \in I_{N-1}$, Lemma 3.1 gives $\alpha \notin I_{N+n} = L_n \cup R_n$. Thus the induction step is completed by observing that no $L_n$ or $R_n$ contains the discontinuity point $\alpha$. The assertions that all $R_k$ are nonempty and that all $L_k$ are nonempty if and only if $L_{-1}$ is nonempty, follow from $f^{-1}$ having domain $[0,1)$. $\blacksquare$
+Proof. Since $I_{N-1}=L_{-1}\cup R_{-1}$, a disjoint union, $I_{N+n}=L_n\cup R_n$ for all $n\geq 0$ is also a disjoint union. The property that each $L_n$ and $R_n$ is an interval is proved by induction on $n$. It is true for $n = 0$ because the intervals $L_{-1}$ and $R_{-1}$ do not cross over the discontinuity point of $f^{-1}$. Since $\alpha \in I_{N-1}$, Lemma 3.1 gives $\alpha \notin I_{N+n} = L_n \cup R_n$. Thus the induction step is completed by observing that no $L_n$ or $R_n$ contains the discontinuity point $\alpha$. The assertions that all $R_k$ are nonempty and that all $L_k$ are nonempty if and only if $L_{-1}$ is nonempty, follow from $f^{-1}$ having domain $[0,1)$. $\blacksquare$
 
 We now come to the main Lemma 3.3, which describes the precise way the intervals $I_k$, $L_k$, and $R_k$’s interlace. Roughly speaking $L_k,L_{k+N},L_{k+2N},\ldots$ line up contiguously to the left of $I_k$ while $R_k,R_{k+N},R_{k+2N},\ldots$ line up contiguously to its right. Here $R_0,R_N,\ldots$ are contiguous to 0 and are viewed as sitting to the right of $I_0$ under the $(\mathop{\rm mod} 1)$ interpretation. The content of Lemma 3.3 is pictured in Figure 3.2.
 

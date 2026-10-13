@@ -163,11 +163,7 @@ pins, the gamma_3 and gamma_5 power comparisons, the strict-rise
 integers, and the exact two-sided certification of the friendliest
 level-3 selection. Evidence green in quick and default modes, exact
 arithmetic in every check; floats appear only in the searches that
-produce candidate vectors, never in a check. On 2026-10-07 Lemma 1's
-closing parenthesis on the proof page was corrected from "so the max
-is well-defined" to "so the supremum is finite", since a nonempty set
-bounded above need not attain its supremum; every clause uses rho*
-only through the supremum bounds of Lemmas 1 and 2.
+produce candidate vectors, never in a check.
 
 ## Roadmap
 

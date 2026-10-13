@@ -220,11 +220,9 @@ description therefore confers no tier, and the row is
 author-recorded at tier 0.  L325, L329, L330 and L335 read tier 1 in
 the live ledger on the refutation reviews filed under their
 `evidence/verify/` (L325 on `refutation_review_2/`, L330 and L335 on
-`refutation_review_3/`; L335 read tier 0 from 2026-09-18 for want of a
-retained record of its own until `refutation_review_2/` was filed; all
-four read tier 1); the four are consumed at
-the standing on their own cards. Two proof-page overstatements the
-verifier isolated are repaired in
+`refutation_review_3/`; all four read tier 1); the four are consumed
+at the standing on their own cards. Two proof-page overstatements
+the verifier isolated are repaired in
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_proof|_proof]] rather
 than carried: the infinite-branch equivalence is stated in the
 direction the argument proves, and letter-word realization carries
@@ -249,10 +247,10 @@ clause.
 1. Six in-tree consumers stand proved at tier 0 -- L341, L393, L413,
    L535, L540, L565 cite this row -- and each still carries its
    own verification burden; a dependency audit of this row in any of
-   them reads it at tier 0 (as of 2026-09-17 it read tier 1). The
+   them reads it at tier 0. The
    remaining citing rows either read tier 0 as well on described
    fresh-context passes whose reports are not retained (L533, L534,
-   L547, the corset chain; as of 2026-09-17 they read tier 1), or are
+   L547, the corset chain), or are
    refuted (L416, L417) with no burden left to carry.
 2. Attack the spray residual where it lives: the
    [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]

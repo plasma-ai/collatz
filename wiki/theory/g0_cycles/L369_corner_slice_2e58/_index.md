@@ -140,10 +140,7 @@ candidates, zero survivors, max depth 251) is a pinned machine record,
 re-derived in discipline but not re-executed, and the page's boundary language
 keeps 2^60 unpromoted. Author-recorded (tier 0): no independent verification
 record (revision, scope, verdict) is retained under `evidence/verify/`; the
-standing rests on the proof and evidence named here. On 2026-10-07 the
-proof's section 9 was corrected to match this paragraph (it had called the
-2^60 remainder's accounting exact, put the gap at order 10^-7 of the slice
-and the census growth at H^2); the 2^58 proof is unchanged.
+standing rests on the proof and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the exclusion front at the corner cell itself: the

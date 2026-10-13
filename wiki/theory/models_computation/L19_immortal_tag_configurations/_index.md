@@ -101,12 +101,12 @@ k <= 29.
 
 **Fidelity note on (iv).** The two-pattern criterion in the
 statement (internal a-block, or a-blocks at both ends with b/c
-between) is the corrected form: an earlier justification -- "each
-loop word has an a-block strictly between b/c letters" -- is FALSE
+between) is needed: the single pattern "each loop word has an
+a-block strictly between b/c letters" is FALSE
 for 9 of the 40 words on the period-40 cycle, including v itself,
 whose a-blocks touch the word ends. The mechanical conclusion (all
-44 words outside R) was never in doubt; the repaired criterion is
-what a correct hand-check needs, and the evidence checks the
+44 words outside R) does not depend on it; the two-pattern criterion
+is what a correct hand-check needs, and the evidence checks the
 patterns and the non-membership independently.
 
 **Scope remark: a third cycle beyond the census horizon.** The

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-10-13T13:10:24Z
+updated: 2026-10-13T19:53:10Z
 ---
 
 # theory/g0_cycles
@@ -362,10 +362,10 @@ on the negative cycles. Proved; map: shortcut T.
 same-sign Farey-adjacent pair of lower Christoffel words u, v with
 |D(u) D(v)| >= 2 and all m, n >= 1, gcd(rho(u^m v^n),
 D(u^m v^n)) <= |D|/2 -- no rotation of u^m v^n is an integer
-cycle word, both maps 3x +- 1. Proof absent, statement unresolved:
-refuted-as-stated as of 2026-09-18 on its escape sentence (the
-T_{-1} 17-cycle has |D| = 139), not disproved; the small-slope
-grid is base-case coverage. Map: T, both signs.
+cycle word, both maps 3x +- 1. No proof; statement unresolved:
+its review of 2026-09-18 refuted an escape sentence absent from the
+statement (the T_{-1} 17-cycle has |D| = 139); not disproved. The
+small-slope grid covers base cases. Map: T, both signs.
 
 [[theory/g0_cycles/L46_records_are_rungs/_index|L46_records_are_rungs/]]: L46 (records are rungs): the record set of the log2(3) near-miss
 margin delta(k) is exactly the above-side convergent/semiconvergent
@@ -817,10 +817,10 @@ corner identities T = 3^K/Delta and F = T(1 - (2/3)^K) are never
 equal, the strip [F, T] is closed at the integer level three ways,
 and a three-residue certificate kills the corner up to T + 2^29.96
 ([[theory/g0_cycles/L371_t_equals_f/_index|L371]]). The area-1 shell
-theorem holds necklace-closed at every convergent level, retiring
-the per-prime obstruction that once framed the frontier — the true
-frontier is a two-defect four-term S-unit family — and 17218217 is
-the first known prime of the fence-cell conductor
+theorem holds necklace-closed at every convergent level and retires
+the per-prime obstruction — the mechanism's true boundary is the
+two-defect corner/straddle family, a three-monomial integer — and
+17218217 is the first known prime of the fence-cell conductor
 ([[theory/g0_cycles/L372_area1_shell/_index|L372]]). The word-side
 determinant deficit at the corner is exactly 11,255.667 bits at
 rung 92, growing +121.14 bits per rung in generation 1 with

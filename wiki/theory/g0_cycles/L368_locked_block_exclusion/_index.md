@@ -135,13 +135,7 @@ D positive, the letter sum, and in-blockness with matching letters at x_0 and
 sixteen sampled rotations; no step-by-step closure). Author-recorded (tier 0):
 no independent verification record (paths, date, scope, verdict) is retained
 under `evidence/verify/`; the standing rests on the proof and evidence named
-here. On 2026-10-07 the statement's item (vii) was corrected from exact-grade
-locks j = 18, 20, 23 to j = 17, 18, 19, 20, 23, adding j = 17 (q = 314,323) and
-j = 19 (q = 739,597) per [_proof.md](_proof.md) sec 12 and the evidence's
-FRONTIER table. On 2026-10-07 the proof's sec 4(d) was corrected to read that
-l divides 3^{q-2} 2^{E_0 + 1} = 2 * 3^{q-2} (step (c) at k = 0) in place of
-3^{q-2} 2^{E_1 + 1}; the conclusion l in {2, 3} is unchanged. The death
-depth kd of item (iv) and the recorded frontier index k* of
+here. The death depth kd of item (iv) and the recorded frontier index k* of
 [_proof.md](_proof.md) sec 12 differ by one: k* = kd + 1, so the period is
 q = kd + 2 = k* + 1 (the convention of the evidence's lock table).
 

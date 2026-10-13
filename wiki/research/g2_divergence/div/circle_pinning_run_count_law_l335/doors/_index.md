@@ -5,12 +5,12 @@ desc: |
   (f) from the depth dial, and two dormant halves of one
   integer-realizability attack -- the EIM-direct hover cap
   (archimedean-2-adic shape mismatch, waiting on a coupling lemma)
-  and the miss-rate probe (demoted to sharpening-only after the
-  tier-0 dwell-cap theorem L343 closed the hover target).
+  and the miss-rate probe (sharpening-only, since the tier-0
+  dwell-cap theorem L343 closes the hover target).
 tags: []
 sources: []
 created: 2026-07-24T00:17:02Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-13T19:55:44Z
 ---
 
 # research/g2_divergence/div/circle_pinning_run_count_law_l335/doors
@@ -24,13 +24,13 @@ hover obstruction is 2-adic (does a residue representative land
 in its arc?); no coupling statement exists. Reopens on an
 archimedean-2-adic coupling lemma at depth E ~ (3/2)L.
 
-[[research/g2_divergence/div/circle_pinning_run_count_law_l335/doors/realizability_miss_rate/_index|realizability_miss_rate/]]: Dormant (demoted to sharpening-only): the integer-realizability
+[[research/g2_divergence/div/circle_pinning_run_count_law_l335/doors/realizability_miss_rate/_index|realizability_miss_rate/]]: Dormant (sharpening-only): the integer-realizability
 miss-rate probe -- for a word class w at level m ~ L*(j), does
 the unique residue representative mod 2^{E_w} land in arc(w)?
 Each miss kills a hover candidate; any polylog miss rate closes
-hover via (f). The hover target was since closed by the
-dwell-cap theorem L343, so this door survives only as a
-sharpening/independent-route probe.
+hover via (f). L343, the dwell-cap theorem, closes the hover
+target, so this door is a sharpening and independent-route
+probe only.
 
 [[research/g2_divergence/div/circle_pinning_run_count_law_l335/doors/saturation_occupancy_route/_index|saturation_occupancy_route/]]: Open door: close L335's hover/occupancy channel from the depth
 dial -- the per-step carry ledger, the two-gauge saturation

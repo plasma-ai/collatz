@@ -220,50 +220,46 @@ takes effect once this claim stands at tier 1, with no new review of
 L376. The reviewed text is the current mathematical text: the
 statement field and `evidence/main.py` are unchanged since the
 review's subject revision of 2026-09-17, `_proof.md` differs from it
-by a separator line added below its heading (no words changed), by
-the source glosses of 2026-10-07 and by the wording of 2026-10-13
-recorded below, and the filing of 2026-09-18 changed
-this card's body, `evidence/_index.md` and the `evidence/verify/`
-pages only. Two companion pages the review read
+by a separator line added below its heading (no words changed), by the
+source glosses and by the wording recorded below, and the filing of
+2026-09-18 changed this card's body, `evidence/_index.md` and the
+`evidence/verify/` pages only. Two companion pages the review read
 changed afterwards, outside the statement, the proof and
-`evidence/main.py`: on 2026-09-23 the Rhin proposition page's
-asymptotic companion (8) was corrected to the print's `H >= H_0` (the
-bound (7) this claim imports is unchanged, and the record's attack A1
-says the proof never uses (8)), and on 2026-09-23 the
-excluded-families entry of `sources_and_sharpening.md` was corrected
-to read Matveev's Corollary 2.3 (display (2.6), p. 1219) as a
-polynomial measure excluded by constants, not shape; and on 2026-10-07
-the same page's "Candidate families examined and excluded" list gained
-a non-source entry for the release manuscript on the irrationality
-exponent of pi, and that examined text changed in three more
-places: the Rhin proposition page's read status records that
-the chapter prints no proof of (7), only the computation it rests on
-(the best simultaneous approximations of ln 2 and ln 3 for
-q <= 7.32 * 10^12, p. 160) -- the Proposition's statement and this
-claim's derivation are unchanged, and the tier never certified Rhin's
-proof; the Simons-de Weger corroboration in
+`evidence/main.py`: the Rhin proposition page's asymptotic companion
+(8) was corrected to the print's `H >= H_0` (the bound (7) this claim
+imports is unchanged, and the record's attack A1 says the proof never
+uses (8)), and the excluded-families entry of
+`sources_and_sharpening.md` was corrected to read Matveev's
+Corollary 2.3 (display (2.6), p. 1219) as a polynomial measure
+excluded by constants, not shape; and the same page's "Candidate
+families examined and excluded" list gained a non-source entry for the
+release manuscript on the irrationality exponent of pi, and that
+examined text changed in three more places: the Rhin proposition
+page's read status records that the chapter prints no proof of (7),
+only the computation it rests on (the best simultaneous approximations
+of ln 2 and ln 3 for q <= 7.32 * 10^12, p. 160) -- the Proposition's
+statement and this claim's derivation are unchanged, and the tier
+never certified Rhin's proof; the Simons-de Weger corroboration in
 `sources_and_sharpening.md` cites p. 11 (the proof of Lemma 12) and
 the authors' later revision, which was not compared with the published
-text; and its Waldschmidt citation names IMSc Report 116. On 2026-10-07
-the `desc` also regained the "under the u=1 depth-reduction formula"
-qualifier (the grade's Finding 2). On 2026-10-07 `_proof.md`
-section 2 was corrected to the print's `H >= H_0` for companion (8),
-to place the integrals over [2, 3] and [3, 4] in Rhin's Appendix
-(p. 162) as the route to (8), not (7), and to drop a sentence saying
-the evidence run checks a hash of the Wu page image, which it does
-not; section 4.2 now says Simons-de Weger's u0 = 0 application is read
-in the authors' 2010 revision. On 2026-10-08 and 2026-10-13
-`sources_and_sharpening.md` was reworded in its citation glosses (a
-source's status and version, its holding wording, and the holonomy
-row's description), and on 2026-10-13 `_proof.md` and the Rhin
-proposition page were reworded where they called the papers held.
-None of these changes touches the statement, a step of the derivation
-or `evidence/main.py`, so the record stays in force. The Rhin 1987 PDF whose printed pages 159-161
-the record examined has not been held in the repository since
-2026-10-13, so the page images it cites are no longer reproducible
+text; and its Waldschmidt citation names IMSc Report 116. The `desc`
+also regained the "under the u=1 depth-reduction formula" qualifier
+(the grade's Finding 2). Section 2 of `_proof.md` was corrected to the
+print's `H >= H_0` for companion (8), to place the integrals over
+[2, 3] and [3, 4] in Rhin's Appendix (p. 162) as the route to (8), not
+(7), and to drop a sentence saying the evidence run checks a hash of
+the Wu page image, which it does not; section 4.2 now says
+Simons-de Weger's u0 = 0 application is read in the authors' 2010
+revision. The citation glosses of `sources_and_sharpening.md` were
+reworded (a source's status and version, its holding wording, and the
+holonomy row's description), and `_proof.md` and the Rhin proposition
+page were reworded where they called the papers held. None of these
+changes touches the statement, a step of the derivation or
+`evidence/main.py`, so the record stays in force. The Rhin 1987 PDF
+whose printed pages 159-161 the record examined is no longer held in
+the repository, so the page images it cites are no longer reproducible
 from the tree; the record stands as examined. Promotion to tier 2
-would run only
-through the kernel.
+would run only through the kernel.
 The known sharpening (an asymptotic exponent 7.6155 with no printed
 validity threshold, expected kill gain to roughly 2^173 if a
 threshold were ever computed) is a bench note, not a defect:

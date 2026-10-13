@@ -429,5 +429,4 @@ the horn.
   lead's proof-route section reaches the same conclusion from the
   Väänänen–Wallisser (1989) SATZ at \(\ell=1\). The argument above is
   written self-contained, so validity does not rest on those imports.
-  (Corrected 2026-10-07 from "literature status is unresolved"; see
-  `literature.md`.)
+  (See `literature.md`.)

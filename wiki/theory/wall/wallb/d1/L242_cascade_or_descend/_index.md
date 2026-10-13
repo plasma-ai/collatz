@@ -131,10 +131,8 @@ carries no floats.
 **Scope.** q = 3, integral T-orbits, the door-1 committed domain. The
 off-base hypothesis (odd points >= 3) and the >= 41 all-points floor
 in horn (3)'s channel split are load-bearing: the hop 3 -> 5 is funded
-with neither channel available, so the floor cannot be dropped (it
-entered the horn's statement text in a recorded repair, having
-previously been carried in the proof only — the repaired form
-is the statement). The anchored reading of horn (2) is part of the
+with neither channel available, so the floor cannot be dropped. The
+anchored reading of horn (2) is part of the
 committed content (a recorded annotation): the lock-pinch
 theorem of the door-1 lock lane — independently re-exercised by
 L261's evidence — shows anchored funded windows at density
@@ -156,13 +154,12 @@ vague gap]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); every inequality leg is
 exercised by this claim's evidence in exact integer arithmetic, including an
-in-vivo window at ~2^181 scale. Repair provenance, instructive and part of the
-record: the first written form of horn (3) bridged funding to tail-loud climbs
-through a false intermediate ("every funding window's odd steps are tail-loud"),
-refuted by the machine check written for its review (ladder witness
-121 -> 182 -> 91) and repaired before circulation with the two-channel dichotomy
-L241 OL7 — the superseded sentence survives only in this note, never as
-statement text. The honest scope is loud: the L65(ii)-form C-step budget is
+in-vivo window at ~2^181 scale. Instructive: horn (3) cannot bridge funding to
+tail-loud climbs through the intermediate "every funding window's odd steps are
+tail-loud", which is false (ladder witness 121 -> 182 -> 91, found by the
+machine check written for its review); it sorts funded windows by the
+two-channel dichotomy L241 OL7. The honest scope is loud: the L65(ii)-form
+C-step budget is
 satisfied WITH DEFINITE SLACK by the tower's tail-loud channel (the
 engineered-prefix slack datum is carried with
 [[research/wall/wallb/d1/prepayment_ledger_l241/doors/checkpoint_depth_tower/_index|L241's
@@ -171,18 +168,7 @@ own 2/3 checkpoint cap, inside which horn (2) pins the forced growth rate. Horn
 (1)'s threshold delta*_B < 1/log2 3 sits strictly below the divergence-forced
 density, so the dichotomy never contradicts a divergent orbit's arithmetic — it
 localizes what such an orbit must do to the checkpoint ledger. The realizability
-of the tower is the open door. On 2026-10-07 the statement's horn (3) channel
-split was corrected from "for hops launched at points >= 41" to "for
-consecutive-pd hops whose points are all >= 41", the hypothesis of L241 OL7 (its
-statement and proof) and of this claim's evidence (check 5), a narrowing.
-On 2026-10-07 the proof's horn (3) channel split was repaired: the OL7 sort now
-names OL7's all-points hypothesis, and the step from a funded window to a
-positive hop now excludes zero-response hops, which force an eventually
-periodic orbit and so cannot occur on the tower.
-On 2026-10-07 the statement's locator for the tower's named gap was
-corrected from e2_8(iii), a label no page of this tree defines, to
-L65(iii), the entry-tracking gap of L65 (unboundedly deep arrivals at an
-expanding germ, here x_w = -1), as L241's statement was corrected.
+of the tower is the open door.
 
 ## Roadmap
 

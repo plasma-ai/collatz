@@ -48,9 +48,8 @@ author-recorded, no tier.**
    door (promoted from the area_r_staircase_cover lead; the exact depth-m
    determinant is L618, and the whole open content is Archimedean — the gcd
    clause is exactly cross-conductor coprimality).
-   (The earlier classification of `r >= 3` as "the four-term S-unit frontier
-   that L372 clause (ii) names" is corrected by that door's derivation plus a
-   37,458,880-configuration direct exhaustion at `j = 7`.) The mixed
+   (That door's derivation and a direct exhaustion of 37,458,880
+   configurations at `j = 7` establish this.) The mixed
    magnitude-2 + unit partition of area 3 — whose non-vacuity this lead first
    exhibited — has its exact classification on that door (Lemma M21: only
    cyclically adjacent seams at the `(2,2)`-letter sites, exactly two sign
@@ -102,8 +101,8 @@ defect monomials under the conductor simultaneously. At `j = 7` that is 2 772
 configurations of 186 660, with 2 514 resisting; plus a 7.3% tail of `all_small`.
 The class is explicitly enumerable at every level, it shrinks as a fraction as
 `q_j - q_{j-1}` grows (19.9% at `j=5`, 3.9% at `j=7`), and it is exactly where the
-two-defect wall bites (L372 clause (ii)'s "4-term S-unit" frontier, a misnomer
-the L372 card discloses: the collapsed object is three monomials) — a
+two-defect wall bites (L372 clause (ii)'s two-defect corner/straddle family:
+the collapsed object is three monomials) — a
 claim-sized, spawn-shaped target with a checkable bar ("close every straddle
 configuration at every level with a non-empty window; state the empty-window
 levels separately").

@@ -156,11 +156,10 @@ display (its other finding was that the citation of L577 could not stand
 while L577's own pre-repair row read refuted-as-stated in the same pass),
 and the later batch pass refuted the pre-repair evidence on its decorative
 eq21 leg. No report, grade or decision record for the repaired statement
-is retained anywhere in the tree. This row read tier 1 as of
-2026-09-18T00:26:09Z; that standing rested on the post-repair batch
-verification (L600, L601, L599, L428, then L578, L579, L580), an isolated
+is retained anywhere in the tree. The post-repair batch verification
+(L600, L601, L599, L428, then L578, L579, L580), an isolated
 fresh-context pass reading only bytes at the pin of 2026-07-30T19:37:09Z,
-which filed this row refutation-failed — the repaired eq21 leg is the
+filed this row refutation-failed — the repaired eq21 leg is the
 actual clause-(c) consequence, has no bypass, and is exit-determining; the
 mathematical package and the O = 0 fence survived. That report survives
 only in git history, as the post-repair batch report: the tracked
@@ -172,11 +171,10 @@ as a grade, and a later booking-fidelity countersign of the L578/L579/L580
 bookings (tracked `REPORT.md` as it stood on 2026-07-31) returned
 countersign-defect on this card and made no tier move. Independently of the
 record, the four declared premises L577, L521, L134 and L29 read tier 1 in
-the live ledger: the load-bearing premise L521 reads tier 1 again on the
+the live ledger: the load-bearing premise L521 reads tier 1 on the
 refutation review filed under its card at
-`evidence/verify/refutation_review_2/` (lowered to tier 0 on 2026-09-17 for
-want of a retained record of its own; at the pin it read
-tier 1), and L134 and L29, lowered with it, read tier 1 again, their review
+`evidence/verify/refutation_review_2/` (at the pin it read tier 1), and
+L134 and L29 read tier 1, their review
 records filed under their cards at
 `evidence/verify/refutation_review/` and
 `evidence/verify/refutation_review/`; what keeps this row
@@ -184,8 +182,8 @@ author-recorded is the absence of a retained record of its own, not a
 premise's standing. The card directory was
 byte-identical to that pin at booking; the statement field now differs from
 the pinned text by one spelling change only (the American spelling of
-"realizing"). On 2026-10-07 the proof's (b) charging-ratio step was
-corrected from `5/c < 21` alone to `20 < 5/c < 21` with the lower
+"realizing"). Since the pin, the proof's (b) charging-ratio step has
+been corrected from `5/c < 21` alone to `20 < 5/c < 21` with the lower
 certificate `3^12 = 531441 > 524288 = 2^19` (`c < 1/4`), which the
 statement's "a ratio above 20" consumes; the statement is unchanged.
 
@@ -251,9 +249,7 @@ second bound. Both facts live as bar rationale on the rank-1 door.
   an independent fresh-context refutation review of the repaired statement
   naming its subject date, paths and verdict, graded PASS by a separate
   grader, with the premises L577, L521, L134 and L29 reading tier at least
-  1 at filing (L521 read tier 0 in the live ledger from 2026-09-17 until
-  the refutation review of 2026-09-18T23:06:10Z was filed under its card;
-  all four read tier 1 in the live ledger).
+  1 at filing (all four read tier 1 in the live ledger).
 - [ ] Spend the budget against the surviving face: the density-adequate
   g ≡ 1 regime, where E_n = 1 meets the budget with room and the residual
   obstruction is the coset demand (L428's object) — the door's gap, not this

@@ -36,9 +36,9 @@ candidate proofs awaiting adversarial audit; every exclusion statement is
 CONDITIONAL on the filed exclusion law's own tier-0 rung (its carrier
 is the demand-law flank of
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]],
-into which the
+which holds the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/height_complexity_collision/_index|height_complexity_collision]]
-filing was folded — not that lead's transfer identity, a different
+filing — not that lead's transfer identity, a different
 instrument; the flank's firing condition and exclusion law are
 refutation-failed on that lead's independent re-review of 2026-10-02,
 which assigns no tier).** [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]

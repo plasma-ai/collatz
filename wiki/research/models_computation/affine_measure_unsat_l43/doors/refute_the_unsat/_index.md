@@ -5,8 +5,8 @@ desc: |
   existence attack (any exact SAT witness refutes outright),
   independent re-encoding with own Farkas duals, core minimality
   points, the D' core re-derived from scratch — plus the
-  demotion-grade label-translation catch: the core as first printed
-  (T1/T7 at i even) is jointly SAT, kept falsifiable by an exact
+  demotion-grade label-translation catch: the core read with T1/T7
+  at i even is jointly SAT, kept falsifiable by an exact
   witness leg. Walled by the verified duals and the hand-checkable
   core chain.
 tags: []
@@ -50,16 +50,14 @@ or does not.
 sub-rows by cone-variable parity while the statement speaks a-count
 parity, and the two differ by the rows' offsets (T1 has i = u + 3
 and T7 has i = u + 1, so u even means i ODD there, while T6 has
-i = u). The core as FIRST printed translated the T1/T7 labels as "i
-even" — and that set of seven constraints is jointly SATISFIABLE,
-so the printed core was refutable as stated: a demotion-grade
-defect, caught by audit and repaired to the corrected core of the
-statement. The claim's
-evidence keeps the catch permanently falsifiable: it produces an
-exact SAT witness for the mistranslated set and verifies the
-corrected set UNSAT side by side. Sub-rows on the claim's pages are
-labeled by a-count parity directly, so the translation step that
-caused the slip no longer exists in the committed encoding.
+i = u). With the T1/T7 labels translated as "i even", the seven
+constraints are jointly SATISFIABLE, so a core printed with that
+translation is refutable as stated — a demotion-grade defect. The
+claim's evidence keeps the catch permanently falsifiable: it
+produces an exact SAT witness for the mistranslated set and
+verifies the correctly translated set UNSAT side by side. Sub-rows
+on the claim's pages are labeled by a-count parity directly, so the
+committed encoding has no translation step.
 
 **Why it is walled.** Every prong of the program is absorbed as a
 permanent evidence leg: table-vs-simulator validation, both

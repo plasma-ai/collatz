@@ -9,9 +9,9 @@ desc: |
   force a low bank on those realizations; route (i) of L600's
   trichotomy, consumed only as positional truth of the word, is
   insufficient there. A no-go; bounds nothing, kills a proof class. The
-  corollaries were restated in this finite-prefix reading on 2026-10-07,
-  after an ungraded reviewer verdict found them refuted as first stated;
-  (a)-(e) survive. Map: T.
+  corollaries are stated in this finite-prefix reading, since an ungraded
+  reviewer verdict found the unrestricted reading refuted; (a)-(e)
+  survive. Map: T.
 tags: []
 sources: []
 id: L614
@@ -288,25 +288,24 @@ the strategy — a 2-adic word satisfying every necessary condition, so that
 only integrality is missing — is the classical Z_2 shift obstruction the
 Bernstein–Lagarias conjugacy already carries. The prior-art
 sweep (Steiner / Simons–de Weger) remains owed. The statement's gloss
-"L379, tier 1" records the standing L379 held until it was lowered on
-2026-09-17; L379 has since returned to tier 1 on the record filed under its
-`evidence/verify/refutation_review/`. On 2026-10-07 the statement's gloss
-on L598, which called its evidence warrant defective, was corrected to name
-the evidence-coverage defects that L598's card records as repaired. On
-2026-10-07 the statement's (a) note on the two clearance routes, and the
-proof's matching phrase, were corrected from "independent" to "a
-consistency check", since L578(b)'s identity is L577(B)'s closed form read
-at its attaining anchor (L578's proof, (b)), and the statement's (c)
-endpoint product was corrected from an undefined `N_i` with `prod_{j<i}`
-to the endpoint `N_i = r_{i+1}` of block `i` with `prod_{j<=i}`, as L601's
-`P_N = 3^{O_N}/2^N` and this card's proof (c) give. On 2026-10-07, on
-the owner's review ruling, COROLLARY 1 and 2 were restated in the
-finite-prefix reading that clauses (d) and (e) prove — no instrument whose
-bank conclusion at a fixed index is fixed by the word's positional data
-and the truth of its tail predicates alone can force a low bank, and route
-(i), consumed only as positional truth of the word, is insufficient for
-bank-level conclusions on finite-prefix realizations — with the matching
-repair to the corollaries' proofs; the row stays proved at tier 0.
+"L379, tier 1" matches the live ledger: L379 stands at tier 1 on the record
+filed under its `evidence/verify/refutation_review/`. Since the reviewer's
+verdict of 2026-08-01, the statement's gloss on L598, which called its
+evidence warrant defective, was corrected to name the evidence-coverage
+defects that L598's card records as repaired. The statement's (a) note on the
+two clearance routes, and the proof's matching phrase, were corrected from
+"independent" to "a consistency check", since L578(b)'s identity is L577(B)'s
+closed form read at its attaining anchor (L578's proof, (b)), and the
+statement's (c) endpoint product was corrected from an undefined `N_i` with
+`prod_{j<i}` to the endpoint `N_i = r_{i+1}` of block `i` with `prod_{j<=i}`,
+as L601's `P_N = 3^{O_N}/2^N` and this card's proof (c) give. On the owner's
+review ruling, COROLLARY 1 and 2 were restated in the finite-prefix reading
+that clauses (d) and (e) prove — no instrument whose bank conclusion at a
+fixed index is fixed by the word's positional data and the truth of its tail
+predicates alone can force a low bank, and route (i), consumed only as
+positional truth of the word, is insufficient for bank-level conclusions on
+finite-prefix realizations — with the matching repair to the corollaries'
+proofs; the row stays proved at tier 0.
 
 ## Known consumers
 

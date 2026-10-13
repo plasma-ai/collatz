@@ -2621,9 +2621,9 @@ COVER names the aperiodic bulk's finite-support condition and kills nothing.
 ### RATE-OCC — WINDOW-FLOOR in return coordinates
 
 **Ladder rung: candidate proof awaiting adversarial audit (tier 0;
-conditional as originally posed on `window_floor_strip_kill`'s cap over the
-L683 dossier — see the upstream-subsumption note below for the condition's
-current standing).**  On a hypothetical positive realizer put
+conditional on `window_floor_strip_kill`'s cap over the L683 dossier — see
+the upstream-subsumption note below for the condition's standing).**  On a
+hypothetical positive realizer put
 `B = z_0 + S_infinity`, `H = ceil(log2 B)`, `a = 199/200`.  For every
 integer `J >= 29`,
 
@@ -3156,9 +3156,8 @@ nothing.
 The door status and bar are unchanged.
 
 **Proposal (event-cylinder carrier; proposal only, no closure claim;
-changes no door verdict, mints nothing, discharges no bar clause).**  An
-earlier version calling the carrier a "carrier reduction" is SUPERSEDED
-and must not be adjudicated: verification
+changes no door verdict, mints nothing, discharges no bar clause).**  The
+carrier is not a "carrier reduction": verification
 found that characterization unsupported (the target of the equivalence IS
 GAP A's corner obligation on the `B = 1` face, and four independent legs out
 of the carrier all return to an already-walled object — dead-route census

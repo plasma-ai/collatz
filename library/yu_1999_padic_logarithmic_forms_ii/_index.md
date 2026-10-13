@@ -240,7 +240,7 @@ parenthetical read status that matches this card's.
 Prospective: no page consumes a statement of this paper.
 
 **Read status: claims checked.** Pages 337–344 and 377–378 were read on the
-page images, with (1.10), (7.4) and the page-339 comparison remark re-read
+page images, with (1.10), (7.4) and the page-339 comparison remark read
 on 400–600 dpi crops; pages 345–376 were located through the text layer's
 headings and result labels only, apart from the display (10.14) on page
 353, read on the page image. Read clause by clause: the setting

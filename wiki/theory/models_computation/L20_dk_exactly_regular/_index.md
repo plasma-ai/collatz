@@ -138,7 +138,7 @@ of every class at k = 16, 18 — together closing the large-n comparator regime
 where exhaustion alone stops at 2^18), exact minimal counts at all nine even
 k, the M_c in {0, 1} census, and mutation probes (a bumped class threshold and
 a flipped comparator acceptance are both caught). The whole statement as
-frozen on 2026-10-07, after its repair that day, survived a second
+frozen on 2026-10-07, after its repair, survived a second
 independent fresh-context refutation-charge whole-claim review (reviewer:
 fresh-context session, Opus 5.5; verdict **refutation-failed**), graded
 **PASS** by a separately spawned fresh-context grader (Opus 5.5), distinct
@@ -195,7 +195,7 @@ graded **PASS** by a separately spawned fresh-context grader (Claude Fable
 5.1); its filing page names the subject by date and paths, the reviewer and
 the grader by role and model, the legs with their rerun lines and the
 dependency reading. Its PASS was the tier-1 acceptance of the statement as it
-stood before the 2026-10-07 repair, and it warrants no tier for the current
+stood on 2026-09-18, and it warrants no tier for the current
 statement. That review re-derived every proof step by hand (the Terras
 bijection, the threshold form, the exact union and the per-class collapse)
 and the k = 2 machine by a hand Myhill-Nerode computation, reran the author
@@ -229,12 +229,12 @@ acceptance covered the statement field, the Conventions and Scope
 paragraphs, [_proof.md](_proof.md), `evidence/_index.md` less its `verify/`
 row, `evidence/main.py` and `evidence/util/dk_dfa.py` as they stood on
 2026-09-18. Between that date and the freeze of 2026-10-07 the reviewed text
-changed, apart from the leaf-page delimiter carried into `_proof.md` on
-2026-10-01, only by three of that review's wording repairs: Step 0's Terras
+changed, apart from the leaf-page delimiter carried into `_proof.md`, only by
+three of that review's wording repairs: Step 0's Terras
 sentence in [_proof.md](_proof.md) reads v_j = T^j(n) mod 2 for
 v_0 = n mod 2 and says T^j(n) moves by the odd number 3^a where it called
 3^a 2^j odd (F1), the Scope paragraph reads "Step 1" for "step 2" (F2);
-and on 2026-10-07 the statement's census clause was corrected from "every
+and the statement's census clause was corrected from "every
 class c, M_c is 0 or 1" to "every class c with a dip level, M_c is 0 or 1",
 with dip level and N_c now defined in the statement by pointer to
 [_proof.md](_proof.md) Steps 1 and 3 (F3); the second review is of that
@@ -280,15 +280,14 @@ door. No Lean declaration exists for this claim in this tree.
   fresh-context reviewer's report with its restatement, attacks and verdict
   refutation-failed, the reviewer's legs and planted controls with recorded
   outputs, the grader's check, and the grade PASS by a grader distinct from
-  author and reviewer. It warrants no tier for the statement repaired on
-  2026-10-07.
+  author and reviewer. It warrants no tier for the repaired statement.
 - [x] The 2026-09-18 review's recommended wording repairs, each an edit to a
   reviewed byte disclosed on the standing line when made: the proof's Step 0
   Terras sentence reads v_j for v_0 and says the quotient T^j(n) moves by the
-  odd 3^a (F1, made 2026-10-07); the Scope paragraph's "step 2" reads Step 1
-  (F2, made 2026-10-07); the statement's census sentence should say "every
+  odd 3^a (F1, made); the Scope paragraph's "step 2" reads Step 1
+  (F2, made); the statement's census sentence should say "every
   class with a dip level" and define dip level and N_c, or point to the proof
-  for them (F3, made 2026-10-07). None affects the verdict.
+  for them (F3, made). None affects the verdict.
 - [x] An earlier fresh-context round rebuilt the DFA with a third comparator
   semantics and its own minimization, retained as the reviewer harness under
   `evidence/verify/`, and closed the one thin regime (deep high-part members

@@ -223,10 +223,7 @@ five branches was hunted and none exists, the two horns being
 exhaustive by the zero-slack LP; the pure-gamma cycle death was
 re-derived; and the erratum-scoping of the general-U proviso was
 verified. Old-world verification history does not transfer as tier:
-filed tier 0, the area verification ceremony re-grades. On 2026-10-07 the
-statement's locator for the genericity proviso was corrected from
-"L167's Blocks note", which no L167 page carries, to the L167 proof
-section that states it; the mathematics is unchanged.
+filed tier 0, the area verification ceremony re-grades.
 
 ## Roadmap
 

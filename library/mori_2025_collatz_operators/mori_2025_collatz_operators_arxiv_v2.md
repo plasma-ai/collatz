@@ -35,7 +35,7 @@ In this section, we consider the iteration of the Collatz map and describe the C
 Let $X$ be a set and $f:X\to X$ be a map on $X$. Let us denote $f^n$ as the $n$-th iterate of $f$, where $n\in\{0\}\cup\mathbb{N}$, that is,
 
 $$
-f^0=\id_X
+f^0=\operatorname{id}_X
 $$
 
 and
@@ -46,10 +46,10 @@ $$
 
 Let us recall the notion of orbits and first-return maps.
 
-**Definition 2.1.1** (Orbits). For $x\in X$, the (forward) orbit of $x$, denoted by $\orb(x;f)$, is defined as
+**Definition 2.1.1** (Orbits). For $x\in X$, the (forward) orbit of $x$, denoted by $\operatorname{orb}(x;f)$, is defined as
 
 $$
-\orb(x;f)=\{f^n(x)\mid n\in\{0\}\cup\mathbb{N}\}.
+\operatorname{orb}(x;f)=\{f^n(x)\mid n\in\{0\}\cup\mathbb{N}\}.
 $$
 
 **Definition 2.1.2** (First-return maps). Let $\Sigma$ $(\neq\emptyset)\subseteq X$ and $x\in\Sigma$. If there exists $n\in\mathbb{N}$ such that $f^n(x)\in\Sigma$, then we will let $\tau(x)$ denote the minimum positive integer as such. We will let $\Sigma^{\prime}$ denote the set of all $x\in X$ such that there exists the $\tau(x)$. Then, the first return map (or Poincaré map) for $f$ on $\Sigma$ is the map $P:\Sigma^{\prime}\to\Sigma$ defined by:
@@ -71,7 +71,7 @@ $$
 
 For the Collatz map $f$, the following statement is well-known as the Collatz conjecture or the $3n+1$-problem.
 
-**Conjecture 2.2.2** (The Collatz conjecture). For every $n\in\mathbb{N}$, there is $m\in\{0\}\cup\mathbb{N}$ such that $f^m(n)=1$, that is, $1\in\orb(n;f)$ for every $n\in\mathbb{N}$.
+**Conjecture 2.2.2** (The Collatz conjecture). For every $n\in\mathbb{N}$, there is $m\in\{0\}\cup\mathbb{N}$ such that $f^m(n)=1$, that is, $1\in\operatorname{orb}(n;f)$ for every $n\in\mathbb{N}$.
 
 ### 2.3 Equivalence relations
 
@@ -80,7 +80,7 @@ Let $X$ be a set and $f:X\to X$ be a map. We define an equivalence relation on $
 **Definition 2.3.1.** We define a binary relation on $X$ which is called the orbit equivalence relation by $f$ as follows: For $x,y\in X$,
 
 $$
-x\sim y\iff\orb(x;f)\cap\orb(y;f)\neq\emptyset,
+x\sim y\iff\operatorname{orb}(x;f)\cap\operatorname{orb}(y;f)\neq\emptyset,
 $$
 
 in other words, there exist $n,m\in\{0\}\cup\mathbb{N}$ such that $f^{n+k}(x)=f^{m+k}(y)$ for all $k\in\{0\}\cup\mathbb{N}$.
@@ -651,9 +651,9 @@ Notice that $N_1=\{n\in\mathbb{N}\mid n\equiv 1,5\pmod{6}\}=\{n\in\mathbb{N}\mid
 
 From the above, we can obtain the conclusion. $\square$
 
-**Proposition 4.3.3** (Transformation of the Collatz conjecture). *The Collatz conjecture holds if and only if $1 \in \orb(n;P)$ for every $n \in N_1 \cup N_2$.*
+**Proposition 4.3.3** (Transformation of the Collatz conjecture). *The Collatz conjecture holds if and only if $1 \in \operatorname{orb}(n;P)$ for every $n \in N_1 \cup N_2$.*
 
-*Proof.* Assume that the Collatz conjecture holds. For every $n \in N_1 \cup N_2$, $1 \in \orb(n;f)$ and $\orb(n;f)$ is a finite set. Since $\orb(n;P) \subseteq \orb(n;f)$, it follows that $\orb(n;P)$ is finite. Then, there are integers $l<m\in\mathbb{N}$ such that
+*Proof.* Assume that the Collatz conjecture holds. For every $n \in N_1 \cup N_2$, $1 \in \operatorname{orb}(n;f)$ and $\operatorname{orb}(n;f)$ is a finite set. Since $\operatorname{orb}(n;P) \subseteq \operatorname{orb}(n;f)$, it follows that $\operatorname{orb}(n;P)$ is finite. Then, there are integers $l<m\in\mathbb{N}$ such that
 
 $$
 P^l(n)=P^m(n).
@@ -665,9 +665,9 @@ $$
 k=P^{m-l}(k)=P^{2(m-l)}(k)=\cdots=P^{N(m-l)}(k)\in\{1,2,4\}.
 $$
 
-Because $k$ is in $N_1\cup N_2$, $k\neq2$. Since $P(4)=1$, $1\in\orb(n;P)$.
+Because $k$ is in $N_1\cup N_2$, $k\neq2$. Since $P(4)=1$, $1\in\operatorname{orb}(n;P)$.
 
-Let us prove the converse. For every $n\in\mathbb{N}$, there is a positive integer $m\in\mathbb{N}$ such that $f^m(n)\in N_1$. By assumption, $1\in\orb(f^m(n);P)$ and $\orb(f^m(n);P)\subseteq\orb(n;f)$ implies that the Collatz conjecture holds. $\square$
+Let us prove the converse. For every $n\in\mathbb{N}$, there is a positive integer $m\in\mathbb{N}$ such that $f^m(n)\in N_1$. By assumption, $1\in\operatorname{orb}(f^m(n);P)$ and $\operatorname{orb}(f^m(n);P)\subseteq\operatorname{orb}(n;f)$ implies that the Collatz conjecture holds. $\square$
 
 Consider the Hilbert space $\mathcal{H}$ whose C.O.N.S. is $\{e_n\}_{n\in N_1\cup N_2}$. We define $T_1,T_2\in\mathcal{B}(\mathcal{H})$ by:
 
@@ -870,7 +870,7 @@ Hereinafter, we will assume that $f$ satisfies the bounded condition. Now, we ge
 
 **Problem 5.1.3.** For given $X$ and $f$, does it hold that $x\sim y$ for every $x,y\in X$?
 
-It is easy to see that this problem does not have an affirmative answer for every $f$ satisfying the bounded condition. When $f=\id_X$, $f$ satisfies the bounded condition and $x\sim y$ implies $x=y$. This gives a counterexample. Thus, our interests are when the statement of the problem is true for $f$ and how we can verify the statement is true or false for $f$.
+It is easy to see that this problem does not have an affirmative answer for every $f$ satisfying the bounded condition. When $f=\operatorname{id}_X$, $f$ satisfies the bounded condition and $x\sim y$ implies $x=y$. This gives a counterexample. Thus, our interests are when the statement of the problem is true for $f$ and how we can verify the statement is true or false for $f$.
 
 In order to formulate this problem by operator theory, let $\mathcal{H}$ be a Hilbert space on $\mathbb{C}$ with $\dim\mathcal{H}=\aleph_0$ and $\{e_x\}_{x\in X}$ be a C.O.N.S. for $\mathcal{H}$. We define $T:\mathcal{H}\to\mathcal{H}$ by:
 
@@ -936,7 +936,7 @@ When $w\in f^{-1}(z)$, it holds that $w\sim z$. This implies that $w\sim x$ and 
 *Proof.* When $e_x$ is a cyclic vector for $C^{*}(T)$,
 
 $$
-\mathcal{H}=\overline{C^{*}(T)e_{x}}\subseteq\overline{\Span\{e_{y}\mid y\in X,y\sim x\}}
+\mathcal{H}=\overline{C^{*}(T)e_{x}}\subseteq\overline{\operatorname{span}\{e_{y}\mid y\in X,y\sim x\}}
 $$
 
 by Lemma 5.1.4. It follows that $y\sim x$ for every $y\in X$. Pick any $y,z\in X$. Since $y\sim x$ and $z\sim x$, it holds that $y\sim z$. ∎
@@ -959,7 +959,7 @@ where $1\leq i\leq k$. This setting induces the following relations.
 **Lemma 5.1.7.** For every $x\in X$,
 
 $$
-\overline{C^{*}(T_{1},T_{2},\cdots,T_{k})e_{x}}=\overline{\Span\{e_{y}\mid y\in X,y\sim x\}}.
+\overline{C^{*}(T_{1},T_{2},\cdots,T_{k})e_{x}}=\overline{\operatorname{span}\{e_{y}\mid y\in X,y\sim x\}}.
 $$
 
 *Proof.* The proof of $\subseteq$ is the same as Lemma 5.1.4.
@@ -1033,11 +1033,11 @@ $$
 \overline{C^*(T_1,T_2,\cdots,T_k)e_x}=\overline{\operatorname{span}\{e_y\mid y\in X,y\sim x\}}=\overline{\operatorname{span}\{e_y\mid y\in X\}}=\mathcal{H}.
 $$
 
-Thus, $e_x$ is a cyclic vector for $C^*(T_1,T_2,\cdots,T_k)$. \hfill$\square$
+Thus, $e_x$ is a cyclic vector for $C^*(T_1,T_2,\cdots,T_k)$. $\square$
 
 **Corollary 5.1.9 (Sufficient condition).** *If $C^*(T_1,T_2,\cdots,T_k)$ has no non-trivial reducing subspaces, then $x\sim y$ for every $x,y\in X$.*
 
-*Proof.* If $C^*(T_1,T_2,\cdots,T_k)$ has no non-trivial reducing subspaces, then $e_x$ is a cyclic vector for every $x\in X$. Then $x\sim y$ for every $x,y\in X$ by Theorem 5.1.8. \hfill$\square$
+*Proof.* If $C^*(T_1,T_2,\cdots,T_k)$ has no non-trivial reducing subspaces, then $e_x$ is a cyclic vector for every $x\in X$. Then $x\sim y$ for every $x,y\in X$ by Theorem 5.1.8. $\square$
 
 ### 5.2 Separating condition
 

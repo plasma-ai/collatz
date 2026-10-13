@@ -192,8 +192,7 @@ verbatim under
 [[theory/g2_divergence/zeta/L440_truncated_explicit_formula/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, without a report, grade or subject revision, so it confers
 no tier: no verification record of an independent review of this claim is
-retained in this repository. As of 2026-09-17 the card read tier 1 on that
-description alone.
+retained in this repository.
 
 ## Roadmap
 

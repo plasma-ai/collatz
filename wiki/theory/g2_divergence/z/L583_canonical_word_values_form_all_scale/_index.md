@@ -241,10 +241,10 @@ for the word side; the all-phase endpoint exactness is scoped to the
 machine-swept rungs, and novelty is claimed ONLY for the swept-rung
 phase/defect endpoints and the +1-sensitive composition with
 L261/L363/L346's occurrence input). The statement's tier glosses on L261,
-L362 and L363 read the live ledger (all three tier 0: L261 lowered for want
-of a retained whole-statement fidelity audit beside its kernel proof, L362
-and L363 for want of a retained record of their own); they were brought to
-the ledger's tiers on 2026-10-07, after the retained report below examined
+L362 and L363 read the live ledger (all three tier 0: L261 for want of a
+retained whole-statement fidelity audit beside its kernel proof, L362 and
+L363 for want of a retained record of their own); they were brought to the
+ledger's tiers after the retained report below examined
 the statement with its earlier glosses, and the three rows are consumed at
 the standing on their own cards. The retained
 report's dependency clause (e) read L261 at tier 2 and L362, L363 and
@@ -253,16 +253,15 @@ all four rows read tier 0 in the live ledger. On 2026-09-09 the source
 reading in the adjudication record below recorded that the statement's
 phrase "linearly recurrent" overstates Morse-Hedlund 1940 (R(n, alpha)/n is
 bounded only for bounded partial quotients), while the exact recurrence
-window the proof consumes holds for every irrational alpha; the statement
-field was left as it stood, and the repair of that phrase was left open.
-On 2026-10-07 the statement's occurrence clause was corrected from "share
+window the proof consumes holds for every irrational alpha.
+Since then the statement's occurrence clause was corrected from "share
 one factor set and are linearly recurrent" to "share one factor set and
 are recurrent", with the window cited as "(Morse-Hedlund 1940 recurrence
 function, (11.2))": on page 33 of Morse-Hedlund 1940, (11.2) gives the
 exact window for every irrational alpha, while (11.3) bounds R(n, alpha)/n
 only when the partial quotients are bounded, so the correction drops an
-unsupported clause the proof never consumed. On 2026-10-07 Theorem U's
-window-price display was corrected from "against 83 / 568 / 25780" (the
+unsupported clause the proof never consumed. Theorem U's window-price
+display was also corrected from "against 83 / 568 / 25780" (the
 plateau lengths L*) to "against 82 / 567 / 25779", the windows
 N = h + h' - 2 that the factor Lambda/N names, recomputed from the
 statement's definitions at the rungs (19,12), (84,53) and (1054,665)
@@ -337,8 +336,8 @@ python3 wiki/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/ev
   reading of 2026-09-09 in the adjudication record below found to
   overstate Morse-Hedlund 1940 (R(n, alpha)/n is bounded only for
   bounded partial quotients), to the exact recurrence window the proof
-  consumes, which holds for every irrational alpha (repaired on
-  2026-10-07, as the standing paragraph above records).
+  consumes, which holds for every irrational alpha (repaired, as the
+  standing paragraph above records).
 
 ## Remint provenance (of record)
 

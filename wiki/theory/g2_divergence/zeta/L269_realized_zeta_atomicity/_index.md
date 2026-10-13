@@ -169,12 +169,7 @@ is preserved verbatim under
 [[theory/g2_divergence/zeta/L269_realized_zeta_atomicity/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, without a report, grade or subject revision, so it confers
 no tier: no verification record of an independent review of this claim is
-retained in this repository. As of 2026-09-17 the card read tier 1 on that
-description alone. On 2026-10-07 the proof's Route 1 cycle-block step was
-corrected from a two-permutation Leibniz expansion at every block length to that
-expansion for blocks of length n >= 2, with the length-1 block (a self-loop on
-the diagonal, as for the atoms (1), (2) and (3)) argued separately as
-det(1 - w_1) = 1 - w_1; the conclusion of part (d) is unchanged.
+retained in this repository.
 
 ## Roadmap
 

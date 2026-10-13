@@ -195,18 +195,7 @@ empty at periodic words; Proposition U exactly false on 3n-1). The
 A-condition hypothesis travels with Proposition U in any
 restatement; J7's drift endpoint is the exact root s_3*, never its
 rounding. Recorded by its author (tier 0); awaiting independent
-verification. On 2026-10-07 the proof page's u_1 = beta regime bound
-was corrected from 0.32943 to 0.32910, the root of
-nu s^2 + s - nu = 0 (s_3* lies below both, so J7 is unaffected), its
-J7 setting was corrected to say that c in Z + alpha Z other than alpha
-and 1 - alpha is covered by neither J6 nor J7, and its 2n citation now
-carries Alessandri-Berthé's threshold; the statement is unchanged. On
-2026-10-07 the BK-2 proof gained the step its statement names: a
-Sturmian word is a lower or upper mechanical word (Morse-Hedlund
-Theorem 5.3, Lothaire Theorem 2.1.13), and an upper word agrees with
-the lower word of the same slope and intercept past its single
-boundary hit, so the orbit shifted past that hit has a lower
-mechanical parity word; the statement is unchanged.
+verification.
 
 ## Roadmap
 

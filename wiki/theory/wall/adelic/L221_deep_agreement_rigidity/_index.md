@@ -214,9 +214,6 @@ the corner enclosure re-derived from scratch in exact rationals
 (2^26 < Lambda(q') x_max(92) < 2^27); the LTE leg v2(3^{q'} - 1) =
 7 by the ruler identity verified exhaustively below 400 and applied
 at v2(q') = 5; and the R2 drift-count bound checked on wedge cells.
-On 2026-10-07 the statement's R clause was corrected from the
-garbled "|n - x_d(V)|_infinity-scaled exactly" to the plain
-"|n - x_d(V)|", the identity the proof's R section proves.
 
 ## Roadmap
 

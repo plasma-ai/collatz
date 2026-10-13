@@ -201,10 +201,9 @@ content and re-homed into this folder — the original record
 additionally cross-checked its window primitives against an external
 canonical checker verdict-for-verdict (88/88); the rebuilt leg is
 self-contained and re-establishes the same window verdicts from its
-own primitives. Two display repairs are folded into the statement
-above and disclosed here: a headline decimal corrected to ~19, and the
-665/1054 slope relabeled supercritical with side certificates added
-to the battery (instructive: 665/1054 is an upper convergent of
+own primitives. Two display points: the headline decimal is ~19, and
+the 665/1054 slope is supercritical, with side certificates in the
+battery (instructive: 665/1054 is an upper convergent of
 1/L3 — supercritical by about 4e-8 — and the run-cap calibration is
 side-independent, so the battery deliberately brackets the wall). A
 verification of this claim is described as re-deriving AF(i) from

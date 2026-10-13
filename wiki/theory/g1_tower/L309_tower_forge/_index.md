@@ -130,15 +130,13 @@ anatomy folded here from the scale ledger (see
 L308) gives the F1 face its exact local arithmetic: depth parity
 constant along fully saturated chains, drain >= g/15 bits per
 stage, and the m = 1 endpoint the pure germ point 2^t - 1 with
-LTE-readable coast. On 2026-10-07 the statement's even-gap
-congruence was corrected from "e_i == -t_i (mod 3)" to the same
-congruence with "t_i the i-th entry depth" (read with the entry
-times it fails at the first gap, 1 against time 0; evidence/main.py
-F1_T, F1_E), and its
-LOCK-mortality figure from "117 << 3,030" to "117 << 3,045": the
-bound 15 (n + 1) at n = 202, the member r + 2^201's bit length
-(evidence/main.py Planter.member), where 3,030 evaluated it at the
-201 pinned bits, as the evidence's FG5 line still prints.
+LTE-readable coast. The statement's even-gap congruence takes t_i to
+be the i-th entry depth (read with the entry times it fails at the
+first gap, 1 against time 0; evidence/main.py F1_T, F1_E), and its
+LOCK-mortality figure 3,045 is the bound 15 (n + 1) at n = 202, the
+member r + 2^201's bit length (evidence/main.py Planter.member); the
+evidence's FG5 line prints 3,030, the bound evaluated at the 201
+pinned bits.
 
 **Dependency roles.**
 [[theory/g1_tower/L305_arrival_depth_atlas_ii/_index|L305 supplies the D3

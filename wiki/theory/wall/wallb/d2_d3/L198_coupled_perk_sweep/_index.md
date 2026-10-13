@@ -113,11 +113,10 @@ means the fixed-K climb response of L167's kill (o = K,
 D_{x+1} = -K, all other reads 0, gamma classes equal). LTE denotes
 the standard lifting-the-exponent identities nu2(3^j - 1) = 1 for j
 odd and 2 + nu2(j) for j even, nu2(3^j + 1) = 2 for j odd and 1 for
-j even. An earlier form of this row led with the vacuous
-"delta-valid above n0" reading; it is superseded by the coupled
-form, and the fiber tables it produced are retained as supporting
-data only — the exclusion of that subsection from the statement is
-part of the statement.
+j even. The "delta-valid above n0" reading is vacuous; the
+statement uses the coupled form, and the fiber tables computed under
+that reading are supporting data only — their exclusion from the
+statement is part of the statement.
 
 **Scope.** The survival side at c = 1 is a satisfiability claim
 about the coupled constraint system inside the forced alpha = 0 cone
@@ -168,13 +167,13 @@ and its audit files the c = 1/2 consumption of L196 (tier 0) as the
 edge on which the row's (e) audit does not pass at the current
 ledger, and files the "(L301)" citation as a second such edge under
 the stricter reading. No promotion ceremony was executed for
-this row; tier is 0 as filed: authored here. On 2026-10-07 the
+this row; tier is 0 as filed: authored here. The
 statement's "(L301)" gloss was marked refuted as stated and pointed
 to its successor L558's part (ii), and its F-D2-1 provenance gloss
 was corrected to say the ruling's text is not held; the mathematics
 of the reviewed statement is unchanged. The proof page carries the
-F-3 correction of the c = 1/2 anchor formula to floor((t - 1)/2). On
-2026-10-07 the statement's supporting-data bound was corrected from
+F-3 correction of the c = 1/2 anchor formula to floor((t - 1)/2). The
+statement's supporting-data bound was corrected from
 x_max(K) < 2^((K+1)q/p) to x_max(K) < 2^((K+1)q'/p') for c = p'/q', the
 whole-row report's F-5 (the bare q collided with q = 3; L195 names the rate
 p'/q', as the proof page's supporting-data section already does).

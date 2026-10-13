@@ -22,13 +22,13 @@ updated: 2026-10-07T22:37:34Z
 ***
 
 **Observation (tier 0; awaiting a filing and standing decision).** L198's
-statement, in its `c = 1` clause, read: "SURVIVAL holds along the coupled
-sequence inside the forced alpha = 0 cone (L301): the survival side is an
+statement, in its `c = 1` clause, reads: "SURVIVAL holds along the coupled
+sequence inside the forced alpha = 0 cone (L301, refuted as stated; the
+forcing is part (ii) of its successor L558): the survival side is an
 EXISTENCE (satisfiability) claim, not a validity theorem". The pointed-at row
-L301 is `refuted`. On 2026-10-07 that gloss was amended on
-[[theory/wall/wallb/d2_d3/L198_coupled_perk_sweep/_index|L198]] to "(L301,
-refuted as stated; the forcing is part (ii) of its successor L558)", and its
-Scope paragraph says the same. The sibling kill row
+L301 is `refuted`, as that gloss and the Scope paragraph of
+[[theory/wall/wallb/d2_d3/L198_coupled_perk_sweep/_index|L198]] both record.
+The sibling kill row
 [[theory/wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247]], whose
 consumption rides `depends_on` edges to the live L558/L559
 re-derivations rather than to L301, carries no `standing:` mark;
@@ -59,8 +59,8 @@ for a prover:
    question for the maintainers, not this lead's.
 2. If the answer is no, is the citation still worth redirecting to a live row
    that carries the same cone, so that a reader of L198 alone is not sent to a
-   refuted card? The 2026-10-07 amendment answers this: the gloss now marks
-   L301 refuted as stated and names L558's part (ii) as the forcing.
+   refuted card? L198's gloss answers this: it marks L301 refuted as stated
+   and names L558's part (ii) as the forcing.
 
 **Scope.** This lead asserts nothing about L198's mathematical content, which
 this observation does not touch, and it proposes no `standing:` change: the

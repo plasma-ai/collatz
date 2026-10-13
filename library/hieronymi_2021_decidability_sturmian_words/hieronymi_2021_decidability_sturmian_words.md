@@ -819,7 +819,7 @@ $$
 
 Since $O_v(t) - i\alpha(v) \in I_{\alpha(v)}$, we know that $O_v(s) = O_v(t) - i\alpha(v) \leq 0$.
 
-Therefore $O_v(s) \preceq \mathbf{0}_v$. \hfill $\square$
+Therefore $O_v(s) \preceq \mathbf{0}_v$. $\square$
 
 *Proof of Lemma 5.2.* Define $B \subseteq A^{\mathrm{fin}}$ to be $\{(v,s) \in A^{\mathrm{fin}} : s \preceq_v \mathbf{0}_v\}$. Clearly, $B$ is $\omega$-regular. We now define $\prec^B$ and $\oplus^B$ such that for each $v \in R$, the structure $(B_v,\prec_v^B,\oplus_v^B)$ is isomorphic to $(\mathbb{N},<,+)$ under the map $g_v$ defined as $g_v(s) = \alpha(v)Z_v(s)-O_v(s)$.
 

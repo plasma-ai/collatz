@@ -96,10 +96,10 @@ permitted-page context exposure is recorded separately and does not rewrite the
 author account above. It verifies neither the computation nor an inclusive
 endpoint or convention bridge, consumer application, later-source assertion or
 tier. This filing and its new status links are outside the reviewed pin and
-receive no new verdict. On 2026-10-07 the consumer paragraph closing this card
-was rewritten to name the W92* cards, L9 and L83 directly, and the 2025
-article's citation of this paper was added under the source record; the source
-clauses the review compared are unchanged.
+receive no new verdict. Since the review, the consumer paragraph closing this
+card has been rewritten to name the W92* cards, L9 and L83 directly, and the
+2025 article's citation of this paper has been added under the source record;
+the source clauses the review compared are unchanged.
 
 ## Consumer scope and the distinct later publication
 

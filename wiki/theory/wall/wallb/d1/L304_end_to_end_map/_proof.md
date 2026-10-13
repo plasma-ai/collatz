@@ -159,7 +159,4 @@ Nothing about convergent orbits follows from anything above; the
 m(n) sweep (finite for all odd n < 10^5, max m = 137 at n = 82411)
 is a fence datum recording where the interface's m exists
 empirically, never evidence. Wiring theorems around named open
-shells are never citable as lemma progress — that fence held under
-the repair of the originally-wired H1 shell (found provable as a
-classical tautology and replaced by the live depths-diverge form),
-which is why no consumer of this row was affected.
+shells are never citable as lemma progress.

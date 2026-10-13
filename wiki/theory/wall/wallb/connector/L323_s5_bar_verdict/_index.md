@@ -210,21 +210,7 @@ certified evaluator with its executed falsifier, the exhaustion closed form with
 shift-5 and perturbation controls, both faces on the full grids, the class-exit
 pair probe-for-probe, the jump pins with the refuted draft pin exhibited
 failing, the absorption signs at exponent 816 double-routed, and the kill-only
-budget. On 2026-10-07 the statement's TQ7(c) was corrected from identical reads
-on every fixed linear nu_2-form (both members == -1 mod 2^t at both endpoints)
-to identical reads on the forms c x + a with a = c or v_2(a - c) < t - K, since
-x_K is == -1 mod 2^{t-K} only and x + 1 + 2^296 reads 298 versus 299 at x_K,
-with its no-fixed-finite-U consequence, the verdict's menu clause, this page's
-Scope sentence and _proof.md's TQ7(c) restricted to such forms (source:
-_proof.md TQ7(c) item 1). On 2026-10-07 the statement's Lemma AB deep-face
-bound was corrected from <= K (L3 - 27/17) < 0 to <= K (L3 - 27/17) + eps with
-the per-member correction eps = log2(1 + (1 - (2/3)^K)/x_0) > 0, its sign
-resting on the per-member exponent-816 certificates (source: _proof.md Lemma
-AB). On 2026-10-07 _proof.md's preliminaries were corrected from D3_s never
-falling faster than 2 per step to the one-sided bound
-D3_s(x_K) <= D3_s(x_0) + 2K, the anchor family's lower bound
-Delta D3_7 >= 0 coming from the response formula, and the kill-only budget's
-citation likewise (source: the one-step recursion).
+budget.
 
 ## Roadmap
 

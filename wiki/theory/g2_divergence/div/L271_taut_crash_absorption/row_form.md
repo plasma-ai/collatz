@@ -149,8 +149,8 @@ max_{j<p} R_j >= (max x_j)/x_start >= (2p - 1)/x_start.
 
 (iii) **Vacuity in occupation coordinates -- PARAMETRIC, not structural.** The
 demand divides by x_start, and basin-avoidance bounds x_start only from below.
-An earlier reading of this clause -- "identically vacuous; windows cannot see
-the origin" -- was WRONG and is repaired here: the LP's window class is
+The reading of this clause as "identically vacuous; windows cannot see the
+origin" is WRONG: the LP's window class is
 min-anchored (Lemma S (ii)), and on a min-anchored window x_start is at most
 every in-window block image, so x_start < V 2^{s_min + 1} with s_min the least
 OCCUPIED stratum -- an upper bound that occupation coordinates DO see. A sound

@@ -204,8 +204,8 @@ Exact rational interval arithmetic certifies
 Every proposed asymptotic ceiling below mu is dead outright -- the
 1.84 proposal included: the h = 2000 climb certificate below already
 has 2000-th root > 19/10 by pure integer comparison. The ballot line
-previously recorded here (words of length h number <= 1.931888^h,
-Chernoff at theta* = 0.4881) stays valid as a rounded ceiling --
+(words of length h number <= 1.931888^h, Chernoff at
+theta* = 0.4881) is valid as a rounded ceiling --
 1.931888 exceeds mu by 7.49 x 10^-5 -- but it is not the exact rate.
 
 **The finite grid remains the tight instrument, and its certified

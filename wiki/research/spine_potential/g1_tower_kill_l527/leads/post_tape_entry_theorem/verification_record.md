@@ -53,11 +53,10 @@ the post-tape realization used by COROLLARY C, and its tape dictionary
 is part of the setting. The refutation is exactly that consumption, not
 any local mathematical defect; it stands until the L600 row's standing
 changes or the filed package stops consuming it. The rows above are the
-ledger at the verdict: as of 2026-10-07 L30, L34, L379 and L577 read
-`proved|1`, L600 still reads `proved|0`, and L578 also reads
-`proved|0` (it read tier 1 as of 2026-09-18 and was later lowered for
-want of a retained record of its own); since COROLLARY C consumes
-L578(b)'s ceiling, the same dependency leg run on that date would fail
+ledger at the verdict: the live ledger reads L30, L34, L379 and L577
+`proved|1`, L600 still `proved|0`, and L578 also `proved|0` (for want
+of a retained record of its own); since COROLLARY C consumes L578(b)'s
+ceiling, the same dependency leg run on the live ledger would fail
 on L578 as well as on L600.
 
 No tier is asserted: the lead remains tier 0, author-recorded, and this

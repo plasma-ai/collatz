@@ -2,9 +2,8 @@
 name: theory/wall/wallb/d4_d5/L302_tao_mechanism
 desc: |
   STALE VERIFICATION — supply repointed onto tier-0 L571 (i); the repointed
-  row was adjudicated refuted-as-stated (2026-07-31) and re-scoped
-  in place (2026-10-07): M3's drift is stated as a mean, and
-  sigma-blindness is stated as not proved, awaiting a
+  row was adjudicated refuted-as-stated (2026-07-31); the row states
+  M3's drift as a mean, and sigma-blindness as not proved, awaiting a
   joint-invariance bridge. Proved: M2, M5, partial-sum identity,
   multiplier sign. L302 (Tao-2019 mechanism classification): the
   strongest known measure-relaxed decrease, reconstructed as M1-M5;
@@ -212,7 +211,7 @@ remains author-recorded at status `proved`, tier 0, and may not be newly
 cited until that pass lands.  Stale does not by itself assert that the
 proposition is false; the later adjudication of the repointed row as
 refuted-as-stated, and what survives it, is under Verification record below.
-On 2026-10-07 the statement was re-scoped in place on the owner's review
+The statement was re-scoped in place on the owner's review
 ruling: M3's drift is stated as the mean L_q - 2 of the
 multiplier-and-valuation part of log2(Syr(n)/n), with no limiting drift
 equality claimed, and the sigma leg's mechanism-level blindness, its
@@ -242,8 +241,8 @@ fence, finite depth with explicit windows and no infinite-horizon
 density claim, covers exactly what this row consumes. No proof site on
 this row consumes
 [[theory/wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204]]'s false
-compound-member price — its former `depends_on` edge was decorative,
-which the corpus law forbids, and is dropped — so this row does not
+compound-member price, and L204 is not in `depends_on` (the corpus law
+forbids a decorative edge), so this row does not
 inherit that defect. The
 predecessors [[theory/wall/wallb/d4_d5/L249_affine_collapse/_index|L249]] and
 [[theory/wall/wallb/d4_d5/L560_affine_collapse_repair/_index|L560]] remain

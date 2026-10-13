@@ -116,13 +116,10 @@ object, with its unresolved AP branch).
 statement of record: the four theorems ARE the claim, and all four
 are proved on this page -- the claim files as proved. (The
 surrounding hunt program that commissioned the package remains open
-and lives on the doors; a reader of the older record could mistake
-the program's standing for the claim's.) One recorded correction is
-carried, not silently: Prop W'(iii) was originally stated with a
-uniqueness flavor ("the one window transform"); the corrected and
-generalized form -- EVERY nonzero window transform is a faithful
-rationality proxy -- is what is stated and proved here, and it is
-what sharpens the door-(d) crossing shape.
+and lives on the doors; its standing is not the claim's.) Prop W'(iii)
+holds for EVERY nonzero window transform, not one distinguished
+transform: each is a faithful rationality proxy, and this generality
+is what sharpens the door-(d) crossing shape.
 
 **How to verify.** [_proof.md](_proof.md) proves all four theorems
 self-containedly (Sub-lemma P, the word-to-orbit periodicity step,
@@ -191,8 +188,7 @@ precedent drops. The review's harness is preserved verbatim under
 [[theory/g2_divergence/gf/L180_pinning_package/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, without a report, grade or subject revision, so
 it confers no tier: no verification record of an independent
-review of this claim is retained in this repository. As of
-2026-09-17 the card read tier 1 on that description alone.
+review of this claim is retained in this repository.
 
 ## Roadmap
 

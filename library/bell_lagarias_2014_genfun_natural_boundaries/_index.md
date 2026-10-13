@@ -97,6 +97,6 @@ and quoted verbatim in L172's _proof.md (C3), author-recorded (the novelty
 scan in L172's _proof.md records "a direct read of section 7 from the paper
 PDF"); the fresh-context refutation review described on L172's card, whose
 harness is retained without a report and so is no verification record, flagged
-the family scope k == +-1 (mod 6) from the quoted passage, with no re-read of
+the family scope k == +-1 (mod 6) from the quoted passage, with no reading of
 the PDF recorded on its part. Proofs not verified (there is no proof to check
 behind an open problem; C3 supplies the missing implication itself).

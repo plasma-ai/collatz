@@ -307,13 +307,6 @@ text layer only; Theorem 11.5, Corollaries 11.1–11.2 and Theorem 11.6
 statements only; §§ 11–12 beyond these were not read. No proof is
 verified.
 
-Disclosure: two card-side readings were corrected, the
-digest's account of (8.6), which now makes the trajectory of frequency
-γ = α(1 + α)^{−1} the one whose derived trajectory has frequency α, and
-the Theorem 5.3 page's correspondence, which now pairs the upper
-mechanical word with T(c, α) and the lower with T′(c, α); a consumer's
-reading of either can be revisited.
-
 ## Extracted results
 
 - [[morse_hedlund_1940_sturmian_trajectories/theorem_3_3|Theorem 3.3: the structure of a skew Sturmian series]].

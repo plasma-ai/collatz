@@ -180,11 +180,8 @@ character_sum_import/), each stated exactly. The source quantifiers of
 [IMPORT-CS] are pinned at Proposition 1.17 of the v7 (see
 Significance), so what remains of that import is the identification of
 the class Syracuse variable with the source law and the beta transfer.
-On 2026-10-07 the statement's gap clause was corrected from "the
-unpinned quantifiers of [IMPORT-CS]" to the class identification and
-beta transfer of [IMPORT-CS], its source quantifiers pinned at Tao's
-Proposition 1.17 (arXiv:1909.03562v7, printed/file page 12). Any future attack
-on [GAP-FP] should settle that import first. Nothing on this page asserts anything about the genuine bad
+Any future attack on [GAP-FP] should settle that import first.
+Nothing on this page asserts anything about the genuine bad
 set; class and model statements only. Author-recorded (tier 0): no
 report, grade or verification record of an independent review of
 this claim is retained in this repository, so no tier is warranted;
@@ -216,10 +213,7 @@ identity harness, retained verbatim under
 as a reviewer leg without a report or grade; it confers no tier. The
 review's two precision findings are folded in: the exact 29/63 value
 is pinned in the evidence beside the truncated table, and the
-harness stands as second-route evidence. On 2026-10-13 the statement's
-source pin was corrected from "held arXiv:1909.03562v7" to
-"arXiv:1909.03562v7", when the library stopped holding the preprint's
-file, since no license on record permits its redistribution.
+harness stands as second-route evidence.
 
 ## Roadmap
 

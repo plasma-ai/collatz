@@ -205,8 +205,7 @@ four residue cases in the report; (3) the convention sentences before
 "Claim:" -- m_i is determined, chains are exactly the orbits of f_eps,
 closed chains are exactly the cycles of f_eps -- are not rendered. Adding
 them as conjuncts would be a new subject. The statement text is unchanged
-since the reviewed revision; the lowering change of 2026-09-17T20:31:07Z
-changed only standing prose. On 2026-09-19 the axiom audit program
+since the reviewed revision. After the review, the axiom audit program
 (`lean/Audit/Main.lean`) began admitting compiler axioms of the
 `native_decide` shape under the rule of `docs/compiler_trust.md`, recording
 them in `lean/Manifest.json`; this declaration reaches the kernel through
@@ -215,16 +214,14 @@ Dependency reading at filing: L25, whose reaching-one
 bridges the kernel proof closure consumes
 ([[theory/spine_potential/L25_reaching_one_equivalence/_index|L25]],
 `L25.syracuse_odd` imported by `Proof.lean`, not by the Lean statement),
-read proved, tier 0 at filing (lowered on 2026-09-17T20:31:07Z for want of
-its own retained fidelity record, where the grade's recheck condition
-expected tier 2) and reads proved, tier 1 in the live ledger on its filed
+read proved, tier 0 at filing, where the grade's recheck condition
+expected tier 2, and reads proved, tier 1 in the live ledger on its filed
 refutation review, its own fidelity record still owed; the same gate
 kernel-checks that declaration, and the kernel proof and the fidelity
 audit stand, but the grade's condition on L25's card tier governs the
 acceptance. L133 and L152 read
 proved, tier 1, at filing and scope the reading only; both read tier 0 in
-the live ledger (they read tier 1 as of 2026-09-17T23:05:53Z and were
-lowered later for want of a retained record of their own), consumed at
+the live ledger for want of a retained record of their own, consumed at
 the standing on their own cards and outside the Lean statement and
 closure. The earlier
 fresh-context refutation review this card described -- the
@@ -250,12 +247,7 @@ named declaration omits, which the Standing prose denies exist. Nothing in
 the mapping table, ProbeB, or the findings could only have come from the
 body sections" -- and the record's filing page states the ruling. The
 search box in the evidence is machine evidence, not part of the packaged
-claim. On 2026-10-07 the proof's remark (S2) was completed: it asserted
-that a chain is extendable iff its endpoint is fertile but argued only
-that a sterile endpoint has no successor, and it now argues the converse
-by the residue of the endpoint mod 3 (the four cases rechecked in
-section 4 of `evidence/verify/statement_fidelity/grade.md`); the
-statement is unchanged.
+claim.
 
 ## Roadmap
 

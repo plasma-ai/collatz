@@ -107,8 +107,9 @@ hence to the trigonometric sums S(P) = Σ_{x=0}^{P−1} e^{2πi a q^x/m},
 P ≤ τ (5); the choice is made in the proof of Theorem 1 (657–658 /
 662–664), where 0.δ_1 ⋯ δ_n = t/q^n, h_1 = [tm/q^n], h_2 = [(t + 1)m/q^n]
 and the identity is display (14). Section 1 (656–662 / 661–667): for
-m = p_1^{α_1} ⋯ p_s^{α_s}, m_0 = p_1 ⋯ p_s and τ_0 the exponent of q modulo
-m_0, the exponents β_1, …, β_s are defined by
+m = p_1^{α_1} ⋯ p_s^{α_s} (printed p_1^{α_1} ⋯ p_1^{α_s} on English p. 661,
+a misprint), m_0 = p_1 ⋯ p_s and τ_0 the exponent of q modulo m_0, the
+exponents β_1, …, β_s are defined by
 q^{(μ+1)τ_0} − 1 = u_0 p_1^{β_1} ⋯ p_s^{β_s}, (u_0, p_1 ⋯ p_s) = 1 (7),
 with μ = 1 if m ≡ 0 (2), τ_0 ≡ 1 (2) and q ≡ 3 (4), and μ = 0 otherwise;
 m′ = p_1^{β_1} ⋯ p_r^{β_r} p_{r+1}^{α_{r+1}} ⋯ p_s^{α_s} (8) keeps the

@@ -112,8 +112,8 @@ holds with <= on the left. Neither the equivalence (1) <=> (5) nor
 the contrapositive in (e) uses the strictness. This is Finding 1 of
 the refutation-charge review filed under
 `evidence/verify/refutation_review/`, confirmed by its
-grader; on 2026-10-07 the statement's display was corrected to
-<= on the left, strict when sum_j 1/x_j < inf.
+grader; the statement's display has <= on the left, strict when
+sum_j 1/x_j < inf.
 
 ## (e) DIV-CLOSE, self-contained form
 

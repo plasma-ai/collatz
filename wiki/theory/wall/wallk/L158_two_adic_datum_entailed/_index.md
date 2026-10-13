@@ -173,15 +173,10 @@ closure equality at every level k in range, the exclusion of -1, the
 cap and ruler with their exact parity laws over an exponent sweep,
 the Catalan-face cell inventory, and the no-port-axioms marker (the
 evidence consumes no chain, cycle, or orbit data anywhere). Both
-doors are open; neither kill route has been exhibited. On 2026-10-07
-the Catalan-face reading here and on [_proof.md](_proof.md) was scoped
-to the |D| = 1 cells: L157's witness cell (7, 11) and the lap
+doors are open; neither kill route has been exhibited. The
+Catalan-face reading here and on [_proof.md](_proof.md) covers the
+|D| = 1 cells only: L157's witness cell (7, 11) and the lap
 multiples lie off that face, so the cap does not decide them.
-On 2026-10-07 the statement's Catalan-face match was corrected from
-"the witness-versus-witness-free cell data of L157" to that data
-"on the |D| = 1 cells", per L157's witness-cell list ((7, 11),
-D = -139, and the lap multiples lie off the face) and the proof's
-"The faces are port faces" paragraph.
 
 ## Roadmap
 

@@ -233,11 +233,11 @@ first at seed 27, time 45, value 4616, depth 0 — verified a genuine pd
 point under the untruncated D3; scope: the displayed coefficient-5 ansatz
 only. MIN-GAP (limsup_tame A(N)/min_{odd j<N} A(j) = inf) is sufficient
 for clause (ii) but NOT necessary (the critical mechanical word fires
-clause (ii) with ratio < 9 bounded), and a previously drafted equivalence
-claim was a direction slip — with L581 in hand the question is off the
-door's critical path entirely; it remains a well-posed open question about
-divergent germs with a probe on record (running max grows on every tested
-seed). Ceiling (author-recorded, exact): A(N)/min_{odd j<N} A(j) <= x_N
+clause (ii) with ratio < 9 bounded); with L581 in hand the MIN-GAP
+question is off the door's critical path entirely; it remains a well-posed
+open question about divergent germs with a probe on record (running max
+grows on every tested seed). Ceiling (author-recorded, exact):
+A(N)/min_{odd j<N} A(j) <= x_N
 on every positive integer germ — x_j = A(j) x_r P(j) >= 1 with P
 nondecreasing gives A(j) >= 1/(x_r P(N)) for j < N. With F-B this caps
 MIN-GAP's growth at W-tame times by O(x_r p^{1/9}): the ratio can

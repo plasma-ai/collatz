@@ -208,13 +208,6 @@ exact near-miss margins, and the exactness of the three-unit constant
 (a planted 2N - 4 ramp breaks at every tight cell). The open faces
 are doors: the M >= 3 ramps (unpriced, per-M gauge expected) and the
 corridor floor cell (17, 27), which survives this claim's arithmetic.
-On 2026-10-07 the statement's citation "M1/W2 certified stopping (L304)"
-was corrected to name W2's owner: plank M1 is L304's, and the W2(i)
-recursion is L241's; no mathematics changed. On 2026-10-07 the
-statement's RC0(a) identification of a coast was corrected from "the
-offset-0 instance" (offset here is the step offset k, whose k = 0
-instance is trivial) to "the v(x_p) = 0 instance", the cone anchored
-at height zero, as _proof.md RC0(a) states.
 
 ## Roadmap
 

@@ -144,23 +144,9 @@ asserted. Machine evidence green (~1 s, exact integers in every
 verdict path): the probe battery re-verifies the rank collapse on
 periodic controls, the bounded valuations and coranks on the K1
 control and the 27-transient, the climb-window vanishing, and the
-sparsification mechanics. On 2026-10-07 the statement's (iii) clause
-on determinant 2-divisibility was corrected, with the matching
-sentence of (iii) in [_proof.md](_proof.md), from "only from
-permutation-sum cancellation, never from entry divisibility" to
-"only from permutation-sum cancellation or from the kept column
-c_{m-1} (raw orbit values), never from entry divisibility in
-d_0..d_{m-2}", since the kept column holds unreduced orbit values
-(the 3x+1 T-norm window 85, 128, 64 at m = 2 has v_2(D) = 6 from
-its kept-column entry alone; _proof.md (iii)). On 2026-10-07 the
-statement's (iv) climb identity and climb length were corrected, with
-the proof's (iv) repaired to match, from the 3x+1 forms
-"a_s + 1 = c (3/2)^s" and "v_2(a + 1)" stated for every map to the
-per-map forms "a_s + 1 = c (3/2)^s, a_s - 1 = c (3/2)^s,
-3 a_s + 1 = c (5/2)^s" and "v_2(a + 1), v_2(a - 1), v_2(3a + 1)"
-for 3x+1, 3x-1, 5x+1, with infinite climbs excluded off the 3x-1
-fixed point 1, recomputed from the map convention (_proof.md (iv));
-the rank-<= 2 conclusion is unchanged.
+sparsification mechanics. The kept column of (iii) holds unreduced
+orbit values: the 3x+1 T-norm window 85, 128, 64 at m = 2 has
+v_2(D) = 6 from its kept-column entry alone.
 
 ## Roadmap
 

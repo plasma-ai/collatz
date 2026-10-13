@@ -449,7 +449,7 @@ $$
 \begin{aligned}
 \sum_{\underline{n}}'|\Delta_{\underline{n}}|
 &\leq \Omega\varrho^{-\binom{N}{2}}\\
-&\quad+\Omega\sum_{\ell=2}^N\left\{
+&\quad+\Omega\sum_{\ell=2}^N\Biggl\{
 \sum_{\substack{\nu_1+\cdots+\nu_\ell=N\\ \nu_1\geq1,\ldots,\nu_\ell\geq1}}
 \left(
 \frac{\binom{N}{\nu_1,\ldots,\nu_\ell}\varrho^{-\sum_{k=1}^{\ell}\binom{\nu_k}{2}}\left(LS|\Lambda|/2b_2\right)^{\sum_{k=2}^{\ell}(k-1)\nu_k}}
@@ -460,7 +460,7 @@ $$
 \frac{\left(LS|\Lambda|/2b_2\right)^{\sum_{k=2}^{\ell}m'_k\nu_k}}
 {\prod_{k=2}^{\ell}(m'_k!)^{\nu_k}}
 \right)
-\right\}.
+\Biggr\}.
 \end{aligned}
 $$
 
@@ -837,7 +837,7 @@ From the definition of $K$, we obviously obtain $KL \leq L + kL^2a_1a_2$, and we
 
 Using the definitions of $\sqrt{k}$, $V$ and $W$, we can write
 
-$$(18)\quad \sqrt{k}L = \frac{L^2}{6U} + \frac{1}{2}\sqrt{\left(\frac{L^2}{3U}\right)^2 + \frac{8}{3}\frac{1}{\sqrt{a_1a_2}}\frac{L^{5/2}}{U} + \frac{4}{3}\left(\frac{1}{a_1}+\frac{1}{a_2}\right)\frac{L^2}{U}.$$
+$$(18)\quad \sqrt{k}L = \frac{L^2}{6U} + \frac{1}{2}\sqrt{\left(\frac{L^2}{3U}\right)^2 + \frac{8}{3}\frac{1}{\sqrt{a_1a_2}}\frac{L^{5/2}}{U} + \frac{4}{3}\left(\frac{1}{a_1}+\frac{1}{a_2}\right)\frac{L^2}{U}}.$$
 
 Then, putting $U = \lambda(L-H)$ and using the upper bounds provided by (10) and (11), we find
 

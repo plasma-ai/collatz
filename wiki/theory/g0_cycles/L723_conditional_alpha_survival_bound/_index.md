@@ -45,11 +45,7 @@ is an implication from the independence hypothesis stated above; it does
 not establish that hypothesis. The [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/phase_scope|phase-scope argument]]
 explains the finite-coverage gap. L620's repaired-statement examination is
 separate evidence with its own exact subject and verdict; this theorem
-does not change that standing. On 2026-10-07 the statement's premise
-was corrected from L620(C)'s law "for all h_i, i>=0" to that law read
-with h_0=1+g for L620's delay g, the identification L620's proof
-makes (E_1 = 1+g, E_(nu+1) = E_nu + h_nu; L620's proof page, notation
-paragraph and Lemma C), since L620(C) states the law of g, not of h_0.
+does not change that standing.
 
 The [proof](_proof.md) fixes the definitions and implication scope.
 

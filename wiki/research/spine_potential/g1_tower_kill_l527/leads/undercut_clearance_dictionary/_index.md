@@ -36,9 +36,12 @@ print.
 **Status: open (tier 0, author-recorded throughout). No tier is asserted.
 Blocks (A), (B), (D) are exact identities or reformulations given the
 stated hypotheses; (C) consumes divergence exactly once, through L683;
-the page carries a verifier-filed, ungraded refuted-as-stated record under evidence/verify/ (blocks (A)-(D) and pd-chain clauses (i)-(v) survived; the pd-chain mutation-tally repair is owed).** On 2026-10-07 clause (D)'s
-SIGN TRAP paragraph withdrew its claim that `δ_13` is tight at
-`x_{r_t} = 13, J_t = 1`, a tuple that record found impossible on the
+the page carries a verifier-filed, ungraded refuted-as-stated record
+under evidence/verify/ (blocks (A)-(D) and pd-chain clauses (i)-(v)
+survived; the pd-chain mutation-tally repair is owed).** Since that
+record was filed, clause (D)'s SIGN TRAP paragraph has withdrawn its
+claim that `δ_13` is tight at `x_{r_t} = 13, J_t = 1`, a tuple the
+record found impossible on the
 `Q_t > 0` terrain; the `δ_13` bound itself is unchanged. The pd-chain check
 prints its four mutation-control tallies but does not assert them, so
 the firing counts quoted below are reported, not enforced.
@@ -268,8 +271,7 @@ the fence and the eventually-always quantifier verbatim.
   independent verification pass, and each used clause is additionally
   re-derived from the run law inside the proof, so the dependence is
   nominal.
-- L578 (tier 0; as of 2026-09-18T00:26:09Z it read tier 1), L579 (tier
-  1; as of 2026-09-18T05:42:56Z it read tier 0): their cards' earlier
+- L578 (tier 0), L579 (tier 1): their cards' earlier
   independent verification pass returned refuted-as-stated on
   evidence/card-surface defects, with the underlying mathematics
   surviving its route; no report or grade of a review of the repaired

@@ -306,8 +306,8 @@ collision firing boundary
 ([[research/spine_potential/g1_tower_kill_l527/leads/collision_firing_boundary/_index|collision_firing_boundary]],
 candidate proofs, exclusions conditional on the filed exclusion law's
 rung) holds an UNCOUNTABLE proved-TIF\* family inside DIV\*∧H1
-covering every height row `θ ∈ (0, 1]` — where this gap list previously
-held one word — together with the exact ceiling: positive-entropy
+covering every height row `θ ∈ (0, 1]`, together with the
+exact ceiling: positive-entropy
 words defeat universal exclusion at every row, so the residual
 between the collision instrument and the class-uniform demand is the
 positive-entropy stratum plus the localized pivot. The remaining

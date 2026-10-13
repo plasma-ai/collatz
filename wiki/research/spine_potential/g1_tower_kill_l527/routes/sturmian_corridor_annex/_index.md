@@ -7,7 +7,7 @@ desc: |
   system; B2 2-adic admissibility + P-5 check (p-adic Mahler print
   status verification-owed); B3 H1-cell nonemptiness via L577(E),
   with a tier-0 candidate witness cell held, independent
-  verification owed. Retargeted to the DRIFTED critical class
+  verification owed. Its target is the DRIFTED critical class
   (pure balanced Sturmian is dichotomy-dead). Tier 0.
 tags: []
 sources: []
@@ -92,10 +92,9 @@ not apply here. Library check precedes any web fetch
   this witness provisionally, retaining that standing. Commission review only
   when pivotal uncertainty threatens substantial wasted effort on a meaningful
   proof route.
-  The retarget clause is CORRECTED (see the drifted-class
-  section below): if the candidate fails audit and no cell holds H1,
-  the retarget target is the DRIFTED critical class, never the pure
-  balanced Sturmian words.
+  The retarget clause (see the drifted-class section below): if the
+  candidate fails audit and no cell holds H1, the retarget target is
+  the DRIFTED critical class, never the pure balanced Sturmian words.
 - **B2.** 2-adic admissibility of the system at the schedule's point
   (convergence domain, regularity), and the recorded P-5 obstruction
   datum checked against any Mahler-method variant before use.
@@ -164,14 +163,14 @@ DISCHARGED-CANDIDATE and same-chain-only: no consumer outside this
 route's own chain treats B3 as met, and the route's consumer clause
 stays gated exactly as posed above.
 
-## The drifted-class correction (retarget clause, corrected)
+## The drifted critical class (retarget target)
 
 The pure balanced Sturmian critical words — placements
-a_i = floor(i lambda), the retarget clause's original target — are
-DICHOTOMY-DEAD as enemies: their theta_i = i lambda - a_i lies in
-[0, 1) forever (bounded, not tending to infinity) and every deficit
-term 2^{-theta_i} exceeds 1/2, so the deficit sum diverges linearly —
-outside the summable-escape class E entirely. The live critical enemy
+a_i = floor(i lambda) — are DICHOTOMY-DEAD as enemies: their
+theta_i = i lambda - a_i lies in [0, 1) forever (bounded,
+not tending to infinity) and every deficit term 2^{-theta_i}
+exceeds 1/2, so the deficit sum diverges linearly — outside
+the summable-escape class E entirely. The live critical enemy
 is the DRIFTED class only: a_i = floor(i lambda) - delta_i with
 delta_i -> infinity, summable 2^{-delta_i}, delta = o(i). An explicit
 admissible drifted word exists in closed form (the ascent-law greedy
