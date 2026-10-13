@@ -64,7 +64,7 @@ Arithmetica.
 [[../library/lagarias_2006_annotated_bibliography_2/_index|Lagarias's
 annotated bibliography]] (arXiv:math/0608208v6, entry 101) summarises the
 published paper as excluding nontrivial m-cycles for 1 ≤ m ≤ 68, matching
-version 1.44's Lemma 17 (2 ≤ m ≤ 68), which does not depend on X_0. Hercher's
+version 1.44's Lemma 17 (2 ≤ m ≤ 68). Hercher's
 introduction (held arXiv v3, pages 2–3) reports the published edition as
 proving m ≥ 68 and the 2010 update as proving m ≥ 76 with the larger X_0
 then known; under his own convention for the update, where m ≥ 76 means

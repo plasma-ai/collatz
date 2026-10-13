@@ -44,8 +44,9 @@ The intended two-band closure through
 also targets kill(FD), through clause (d), which has no independent
 verification. kill(FD) read from L683 through L393(a) is dependency-held at
 L393(a) and has no claim card, as the L683 card and L528 roadmap specify:
-the L393 row is tier 0, and clauses (a)+(b) carry a tier-1 fragment
-warrant. The tame-face exclusion does not change that standing.
+L393(a)+(b) survived two ungraded refutation-failed cycles and carry no
+tier, and the whole L393 row is tier 0. The tame-face exclusion does not
+change that standing.
 
 **Standing caution.** L565 retains its tier-0 conditional schema after
 the earlier unconditional composite was refuted as stated. Its five
