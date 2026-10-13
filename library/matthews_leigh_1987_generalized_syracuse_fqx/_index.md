@@ -9,20 +9,18 @@ desc: |
   a block pattern with no frequency limit, the second also with
   periodic trajectories T^{2^n}(g_n) = g_n for every n ≥ 1 (least period
   2^n by its (2.22), a consequence the note does not state); L30's
-  matthews_cousin_falsifiers lead pins. PDF held; claims checked, proofs
+  matthews_cousin_falsifiers lead pins. PDF read; claims checked, proofs
   unverified.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-22T11:41:29Z
-updated: 2026-10-07T19:37:08Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Matthews–Leigh (1987): a generalization of the Syracuse algorithm in F_q[x]
 
 [[_index|..]]
-
-[[matthews_leigh_1987_generalized_syracuse_fqx/matthews_leigh_1987_generalized_syracuse_fqx.pdf|matthews_leigh_1987_generalized_syracuse_fqx.pdf]]: ...
 
 ***
 
@@ -35,16 +33,19 @@ The running head reads "JOURNAL OF NUMBER THEORY 25, 274-278 (1987)" and the
 printed title "A Generalization of the Syracuse Algorithm in F_q[x]"; the first
 page gives the authors' affiliation as the Department of Mathematics, University
 of Queensland, St. Lucia, Brisbane, and records "Communicated by E. Bombieri"
-and "Received February 1, 1985". The held file is the publisher's PDF, fetched
+and "Received February 1, 1985". The copy read is the publisher's PDF, fetched
 from `https://www.sciencedirect.com/science/article/pii/0022314X87900321/pdf`
 (the article's open-archive PDF link on ScienceDirect, whose per-request query
 string is not recorded). It has 5 PDF pages carrying the printed pages 274–278,
 a 2003 Acrobat Capture scan with an OCR text layer that garbles the displays and
 the subscripts, so statements must be read on the page images; the first page
 prints "Copyright © 1987 by Academic Press, Inc. All rights of reproduction in
-any form reserved." and no license notice. Held as
-[matthews_leigh_1987_generalized_syracuse_fqx.pdf](matthews_leigh_1987_generalized_syracuse_fqx.pdf):
-205,832 bytes.
+any form reserved." and no license notice. The copy read was
+`matthews_leigh_1987_generalized_syracuse_fqx.pdf`
+(205,832 bytes).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 The paper's one reference is the Matthews–Watts paper carded at
 [[matthews_watts_1984_generalized_syracuse/_index|Matthews–Watts (1984)]],

@@ -41,7 +41,7 @@ partial claim names under `settles`.
 
 **Standing.** Open. No claim page is recorded, so the frontmatter carries
 the provisional values `status: open`, `claim: none`. The entry carries no
-comment or solution in the notebook's v47 (held) or v48 (read in its
+comment or solution in the notebook's v47 (the copy read) or v48 (read in its
 source), and the corpus holds no prior work that settles (b) or (c). Under
 the finite-partition reading, (a) is Σ^0_1, (b) is Π^0_2 and (c) is Π^0_1,
 the corpus's own analysis. Both answers to (b) and (c)
@@ -68,8 +68,7 @@ No project claim card concerns the problem.
 
 ## Sources
 
-[[../library/kourovka_2026_notebook_unsolved_problems_group_theory/_index|The
-notebook card (arXiv v47 held)]];
+[[../library/kourovka_2026_notebook_unsolved_problems_group_theory/_index|The notebook card (arXiv v47 read)]];
 [[../library/kohl_2010_residue_class_simple_group/_index|Kohl 2010 (CT(Z)
 simple, not finitely generated)]] and
 [[../library/kohl_2017_collatz_groups/_index|Kohl 2017 (CT_P(Z) finitely

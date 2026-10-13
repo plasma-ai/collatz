@@ -104,7 +104,7 @@ mathematics.
 
 **The VW 1991 obligation compresses to one bit — the surcharge
 question.** Triangulating the 1989 Satz, Rochev's primary
-(arXiv:1006.5413, in hand, self-contained), and the zbMATH review of
+(arXiv:1006.5413, carded, self-contained), and the zbMATH review of
 Sankilampi–Väänänen 2007 through the lane identity `θ = (M−1)/(1−Mγ)` with
 `M = 1/Γ(D,0)`: the whole remaining D-point debt is whether the
 finite-place exponent carries the structural `δ(p) = 1` surcharge.
@@ -112,10 +112,10 @@ If YES, μ ≈ 5.714 at the corridor flagship (θ enclosure (4.7143,
 4.7144), the certified row above) and the 0.825K ceiling stands —
 the review-level reading closes confirmatory. If NO, μ = θ ≈ 4.7143
 and the ceiling SHARPENS to `δ₂ ≤ 0.7879K + O(1)` — 3.7 points. The
-bit was posed as settleable without the 1991 text (since held; see the
+bit was posed as settleable without the 1991 text (since carded; see the
 caution closing this paragraph): a day-sized
 refutation-charged derivation audit of Rochev 2010 at w = 2, or a
-page read of the Result. Math. 50 (2007) 141–153 print, held on
+page read of the Result. Math. 50 (2007) 141–153 print, carded on
 [[../library/sankilampi_vaananen_2007_heine_series_algebraic_points/_index|its card]]
 and claims checked there for Theorem 1 with (5)–(8) and θ, proof unread
 (a read target superseding the J. Number Theory 39 (1991) 225–236
@@ -123,14 +123,14 @@ scan).
 Import-target repoint, same school, superseding: SV 2007 states
 general K AND general place with the measure included, so the
 obligation points there rather than at VW 1991 (both prints are
-held on their cards; see the caution closing this paragraph); the
-bridge is a hypothesis-fidelity check against the held print, zero
+carded on their cards; see the caution closing this paragraph); the
+bridge is a hypothesis-fidelity check against the print read, zero
 new mathematics.
-Fetch status — MET at holding level, the card's reading at
+Fetch status — MET at card level, the card's reading at
 claims-checked grade: SV 2007 is pinned exactly (O. Sankilampi, K.
 Väänänen, "On the values of Heine series at algebraic points", Result.
 Math. 50 (2007), 141–153, DOI 10.1007/s00025-006-0240-2; the
-publisher's PDF is held on its card, claims checked there for Theorem 1
+publisher's PDF is recorded on its card, claims checked there for Theorem 1
 with its window (5), M from (6)–(7), the measure (8) and θ on page 142,
 proof unread), and
 the zbMATH review's transcribed M-formula anchors the triangulation:
@@ -152,7 +152,7 @@ at `D = 1` (as
 and that transcription's exponent `θ = 1 + (1+√5)/(2 − γ(3+√5))`
 already contains the "+1" the surcharge question asks about — a
 comparison of records, not a reading of the print. The 1991 paper's
-open-archive PDF is held on
+open-archive PDF is carded on
 [[../library/vaananen_wallisser_1991_jnt/_index|its card]], claims
 checked there for Theorem 1 (page 226; proof unread), with the printed
 exponent `θ(γ, D) = 1 + θ_1989(D, 0, γ)` recorded in the card's digest

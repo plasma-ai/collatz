@@ -12,14 +12,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T18:00:49Z
-updated: 2026-10-07T19:25:34Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Ddamulira–Luca–Rakotomalala (2017): Pillai's problem for F_n − 2^m
 
 [[_index|..]]
-
-[[ddamulira_luca_rakotomalala_2017_matveev_carrier/ddamulira_luca_rakotomalala_2017_matveev_carrier.pdf|ddamulira_luca_rakotomalala_2017_matveev_carrier.pdf]]: ...
 
 [[ddamulira_luca_rakotomalala_2017_matveev_carrier/theorem_2|theorem_2]]: As printed on page 2 of arXiv:1707.07229v1 and attributed to Matveev: for
 η_1, ..., η_l in a real algebraic number field L of degree d_L, not 0 or 1,
@@ -44,13 +42,17 @@ Academy of Sciences) **127** (2017), no. 3, 411–421, published online 10 May
 referee and J. J. Bravo in its acknowledgments.
 
 The inspected copy is the arXiv v1 PDF (`https://arxiv.org/pdf/1707.07229v1`).
-Held as
-[ddamulira_luca_rakotomalala_2017_matveev_carrier.pdf](ddamulira_luca_rakotomalala_2017_matveev_carrier.pdf):
-145,455 bytes. The arXiv record names arXiv's non-exclusive distribution license
-(arXiv:1707.07229), every other right reserved. It has 9 pages, and its first
-page carries the stamp "arXiv:1707.07229v1 [math.NT] 22 Jul 2017". It is the
-copy L591's card reads. The file is LaTeX-produced with a reliable text layer;
-Theorem 2 was read on the page image as well. The file prints no usage notice.
+The copy read was
+`ddamulira_luca_rakotomalala_2017_matveev_carrier.pdf`
+(145,455 bytes). The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:1707.07229), every other right reserved. It has 9 pages, and its
+first page carries the stamp "arXiv:1707.07229v1 [math.NT] 22 Jul 2017". It is
+the copy L591's card reads. The file is LaTeX-produced with a reliable text
+layer; Theorem 2 was read on the page image as well. The file prints no usage
+notice.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -74,7 +76,7 @@ A_j ≥ h'(η_j) := max{d_L h(η_j), |log η_j|, 0.16},
 ("due to Matveev [5]"): if Λ ≠ 0 and L ⊂ R then
 log|Λ| > −1.4·30^{l+3} l^{4.5} d_L² (1 + log d_L)(1 + log D) A_1 A_2 ··· A_l.
 Reference [5] is Matveev's Izvestiya paper of 2000 (Izv. Ross. Akad. Nauk
-Ser. Mat. 64, 125–180; Izv. Math. 64, 1217–1269), held on
+Ser. Mat. 64, 125–180; Izv. Math. 64, 1217–1269), carded on
 [[matveev_2000_linear_forms/_index|the Matveev card]], claims
 checked there (printed pages 1217–1220 and 1225–1226). §3 (pages 2–9)
 proves Theorem 1: Binet's formula and α^{k−2} ≤ F_k ≤ α^{k−1} give
@@ -92,9 +94,9 @@ on pages 6–9 with Legendre's criterion for the exceptional cases, forces
 n < 400. The paper's own theorem has no corpus consumer; the corpus uses
 page 2 as a quotation carrier for Matveev's bound.
 
-[[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591's linear-forms
-import row]] is the consumer: its archimedean source statement A quotes
-Theorem 2 from this copy ("PDF p. 2"), writing D_0 for D and Delta for Λ,
+[[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591's
+linear-forms import row]] is the consumer: its archimedean source statement A
+quotes Theorem 2 from this copy ("PDF p. 2"), writing D_0 for D and Delta for Λ,
 records that the carrier "literally calls the A_j 'positive integers'" while
 its own application chooses non-integral A_j such as log α, keeps every
 corollary valid under the statement as printed by using integer A_j, and
@@ -106,7 +108,7 @@ pillai_source_pass lead]] lists "Matveev (verbatim in arXiv 1707.07229 §2)"
 among the engines with all constants; and
 [[../wiki/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the
 bounded-type hop-ceiling route]] names the same carrier in its first bridge
-requirement. The other legs of L591 are held on
+requirement. The other legs of L591 are carded on
 [[de_weger_1989_algorithms_diophantine_equations/_index|the de Weger
 card]] and
 [[bugeaud_laurent_1996_padic_distance_powers/_index|the

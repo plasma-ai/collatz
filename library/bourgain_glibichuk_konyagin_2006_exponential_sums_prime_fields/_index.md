@@ -5,7 +5,7 @@ desc: |
   Bourgain-Glibichuk-Konyagin (2006; J. London Math. Soc. (2) 73, 380-398):
   a sum-product theorem in F_p and the derived exponential-sum bounds over
   multiplicative subgroups of order at least p^delta. No file held (not open
-  access); an expository account of the proof is held as Kowalski (2024).
+  access); an expository account of the proof is carded as Kowalski (2024).
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
@@ -32,7 +32,7 @@ version is not open access and no arXiv or author-page copy exists (the
 copies floating on academia.edu/ResearchGate are not legitimate
 open-access sources). The primary text: a sum-product theorem in F_p
 and the derived exponential-sum bounds over subgroups of order at
-least p^delta. An expository account of the proof is held as
+least p^delta. An expository account of the proof is carded as
 [[kowalski_2024_exponential_sums_small_subgroups/_index|Kowalski (2024)]],
 which proves a version of the Balog-Szemeredi-Gowers theorem and quotes the
 Bourgain-Katz-Tao sum-product theorem without proof. That card records the

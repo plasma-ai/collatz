@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin
 desc: |-
-  Open literature lead: canonical statements in held Tao arXiv v7
+  Open literature lead: canonical statements in Tao arXiv v7
   pin primitive-frequency decay and fine-scale mixing. Source clauses
   are author claims checked; class adoption, restart and inhomogeneous
   offset-word use remain separate obligations.
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import/_index|the character_sum_import door]].
 The [[../library/tao_2019_almost_all_orbits/character_sum_scope|canonical scope map]]
 separates the inspected source statements from their proposed class use.
-The held object is arXiv:1909.03562v7,; it has not
+The object read is arXiv:1909.03562v7; it has not
 been compared with the publisher's 2022 edition.
 
 **The source pin.**

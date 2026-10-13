@@ -16,7 +16,7 @@ updated: 2026-10-05T06:03:24Z
 David Applegate and Jeffrey C. Lagarias, *Density Bounds for the 3x+1
 Problem. I. Tree-Search Method*, *Mathematics of Computation* **64**, no. 209
 (January 1995), pp. 411–426. The
-[[applegate_lagarias_1995_density_bounds_1/_index|source card records the held journal version and reading coverage]].
+[[applegate_lagarias_1995_density_bounds_1/_index|source card records the journal version read and reading coverage]].
 Theorem 1.2 and its display (1.8) occur on printed p. 413, PDF page 3
 (zero-based index 2). Its definitions (1.1)–(1.2) occur on printed p. 411,
 PDF page 1 (zero-based index 0).
@@ -103,7 +103,7 @@ of neighboring material.
 Read status: **claims checked**, limited to Theorem 1.2 and definitions
 (1.1)–(1.2). Their domains, map branches, counted set, iteration range,
 target restriction, constant quantifier, exponent, and threshold were read
-clause by clause against the held page images. The source locations were
+clause by clause against the page images. The source locations were
 checked against those images as well. This is an author comparison, not
 independent acceptance or proof verification.
 

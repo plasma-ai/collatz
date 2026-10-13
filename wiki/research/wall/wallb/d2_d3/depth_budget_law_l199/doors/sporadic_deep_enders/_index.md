@@ -39,7 +39,7 @@ deep-enders re-arm L167's jump recession directions at c = 1 is L199's open
 face. Existence at unbounded scale is proved on L199 without the backward-tree
 count in the Krasikov-Lagarias style
 ([[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|the
-analytic shelf's held Krasikov-Lagarias card is that count's source —
+analytic shelf's Krasikov-Lagarias card is that count's source —
 reference-only; nothing here consumes its bounds]]) that this door named as
 its attack. This is the named attack front on the horizon non-closure
 statement, whose live row is L558 (the repair of L301, refuted as stated); L558

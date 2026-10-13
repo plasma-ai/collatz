@@ -37,7 +37,7 @@ Problem 7 is undecidable.
 ## Proof and role
 
 **Read status: claims checked; proof not verified.** The statement and its
-proof were read on pages 599–600 of the held PDF. The proof
+proof were read on pages 599–600 of the PDF. The proof
 defines f in four cases. (1) On the code of an unfinished computation, f
 appends the next ternary digit, as in Theorem 6. (2) On the code
 C(M # w_0 # ... # w_l #) of a halted computation, f(n) is the code of the

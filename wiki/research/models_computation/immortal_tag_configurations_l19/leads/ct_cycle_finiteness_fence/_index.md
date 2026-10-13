@@ -5,7 +5,7 @@ desc: |
   if an element of Kohl's class-transposition group CT(Z) has only finite
   cycles or none, as the bijective analogue of the Conway and Kurtz-Simon
   fences. Route for (b): reversible two-counter machine periodicity
-  (Kari-Ollinger 2008, Theorem 3, held and pinned) through a base-point
+  (Kari-Ollinger 2008, Theorem 3, carded and pinned) through a base-point
   residue encoding and a doubling lemma into CT_{2,3}(Z), the group holding
   G_T and Collatz's 1932 permutation; (c) only through an unbuilt
   construction in CT_{2,3,7}(Z). Prior art checked; two premises unproved;
@@ -35,7 +35,7 @@ proved.
 route one level above the Conway-programmable family: the generalized Collatz
 functions are many-to-one maps, and the published fences for them
 ([[../library/kurtz_simon_2007_generalized_collatz_undecidability/_index|Conway
-1972 with Kurtz-Simon 2007, held in the authors' draft, claims checked, the
+1972 with Kurtz-Simon 2007, read in the authors' draft, claims checked, the
 Π^0_2-completeness of "every input reaches 1" for the affine residue-branch
 family]]) say nothing about permutations. Kourovka Notebook problem 21.74 asks
 the permutation question for Kohl's class-transposition group CT(Z); the
@@ -44,10 +44,10 @@ counter-machine periodicity, and its part (c) only through the unbuilt
 halting construction of gap G2, which as planned lands in CT_{2,3,7}(Z).
 Everything here is author-recorded: the
 doubling lemma and the encoding are provisional premises checked on finite
-windows and not proved, the source theorem is held and claims checked but its
-proof is not verified, and nothing moves the standing of any claim. Its two
+windows and not proved, the source theorem is carded and claims checked but
+its proof is not verified, and nothing moves the standing of any claim. Its two
 prerequisites are met: the exact statement of the Kari-Ollinger counter-machine
-periodicity theorem is held and pinned on its card (G1 below), and the
+periodicity theorem is carded and pinned on its card (G1 below), and the
 prior-art check that must precede any write-up (first step 1) found
 nothing that settles 21.74 (b) or (c). It is a candidate, not ready:
 its next investigations, proving P1 and P2, have their inputs, but neither
@@ -55,9 +55,9 @@ premise is proved.
 
 ## Target
 
-Kourovka Notebook problem 21.74 (S. Kohl, 21st issue, 2026), as posed in the
-held v47 of the notebook (page 188; TeX source `21tkt.tex`, lines 14469-14477,
-in the card's `.tex/` sidecar) and carded at
+Kourovka Notebook problem 21.74 (S. Kohl, 21st issue, 2026), as posed in
+v47 of the notebook (page 188; TeX source `21tkt.tex`, lines 14469-14477,
+read from arXiv and not held) and carded at
 [[../library/kourovka_2026_notebook_unsolved_problems_group_theory/problem_21_74|the
 problem page, which states it with its definitions and the finite-partition
 caveat]]: "Is it algorithmically decidable whether a given element g ∈ CT(Z)
@@ -86,7 +86,7 @@ it]].
 Kohl's own computations, tabulated in
 [[../library/kohl_2011_cycle_structure_products_two_class_transpositions/_index|Kohl's
 preprint on the cycle structure of products of two class transpositions
-(2009, revised 2011; held, claims checked, the RCWA computation not
+(2009, revised 2011; carded, claims checked, the RCWA computation not
 reproduced)]], say that both answers to (b) and (c) occur among products of
 two class transpositions: τ_{0(2),1(6)} · τ_{1(4),2(6)} (the table's
 (1,3,3,4) row, cycle type (N, 0)) has infinite order and only finite cycles,
@@ -136,19 +136,19 @@ the hooks are prospective.
 
 ## Route
 
-Held context, provisional premises and gaps are kept apart. Compositions
+Carded context, provisional premises and gaps are kept apart. Compositions
 apply the left factor first (the GAP convention Kohl's papers use), and
 ν = τ_{0(2),1(2)}.
 
-**Held context (not load-bearing).**
+**Carded context (not load-bearing).**
 [[../library/belk_bleak_2017_undecidability_torsion_brin_thompson_2v/theorem_1_1|Belk-Bleak's
 Theorem 1.1, the torsion problem in the Brin-Thompson group 2V is
-undecidable]] (arXiv v1 held; claims checked, proof not verified) is the
+undecidable]] (arXiv v1 read; claims checked, proof not verified) is the
 compact model of the route: a complete reversible Turing machine is
 conjugated to an element of 2V, and uniform periodicity of the machine becomes
 finite order of the element. On the compact configuration space pointwise
 periodicity of every configuration is uniform (Kari-Ollinger's Lemma 1, page
-7 of the held preprint: "a periodic DTM is uniformly periodic"; Belk-Bleak
+7 of the preprint read: "a periodic DTM is uniformly periodic"; Belk-Bleak
 define only uniform periodicity; the drift and clopen sketch on the theorem
 page is the corpus's own proof, author-recorded, restricting the open cover
 to zero net head displacement: under Lemma 1's hypothesis that every
@@ -159,7 +159,7 @@ analogue there; on Z it is not, and 21.74 (b) is the non-compact, pointwise
 analogue. The source theorem they consume is Kari-Ollinger's Turing-machine
 theorem, restated as their Theorem 2.4;
 [[../library/kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_8|Kari-Ollinger's
-Theorem 8, held in the HAL preprint and claims checked, periodicity of
+Theorem 8, read in the HAL preprint and claims checked, periodicity of
 complete reversible Turing machines, which is uniform periodicity on that
 compact space by their Lemma 1]]. The simplicity of CT(Z) (Kohl 2010, Theorem 3.4) and of every
 CT_P(Z) with 2 ∈ P
@@ -252,7 +252,7 @@ direction.
 **G1 (the source theorem), pinned.** The source theorem is
 [[../library/kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_3|Kari-Ollinger's
 Theorem 3: it is undecidable whether a given reversible two-counter machine
-is periodic (page 5 of the held HAL preprint; claims checked, proof not
+is periodic (page 5 of the HAL preprint; claims checked, proof not
 verified)]], and the three things this gap asked of the body are read on its
 card. (i) Periodicity there is pointwise over the whole configuration space
 S × N^k, N including 0, and is defined for complete machines; uniform
@@ -282,7 +282,7 @@ is the decidable question there.
 **Gap G2 (problem (c)).** This needs Σ^0_1-hardness of "has a periodic
 configuration" for complete bijective reversible counter machines.
 [[../library/kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_6|Kari-Ollinger's
-Theorem 6 (pages 5–6 of the held preprint; claims checked, proof not
+Theorem 6 (pages 5–6 of the preprint; claims checked, proof not
 verified)]] states undecidability for complete reversible three-counter
 machines; as its proof reads (the corpus's reading, author-recorded on the
 card), a periodic configuration exists iff one marked state reaches another,
@@ -348,21 +348,20 @@ did not reach, so the check is repeated before any write-up.
 
 1. Prior-art check; nothing found settles (b) or (c).
    [[../library/lehtonen_2008_two_undecidable_variants_collatz_problems/theorem_8|Lehtonen
-   2008, Theorem 8 (TCS 407, held, claims checked): a fixed recursive
+   2008, Theorem 8 (TCS 407, claims checked): a fixed recursive
    bijection of N for which "is n on a finite cycle" is undecidable]]: the
    input is the point, not the permutation, and the bijection is defined
    through a coding of computations, not residue-class-wise affine,
    so P1 does not apply to it and it says nothing about elements of CT(Z);
    its Theorem 6 is a Conway-type fence with recursive branch sets.
    [[../library/lehtonen_2009_undecidable_permutation_natural_numbers/theorem_1|Lehtonen
-   2009, Theorem 1 (RP 2009, held as page captures, claims checked): five
+   2009, Theorem 1 (RP 2009, read as page captures, claims checked): five
    affine pieces, slopes 1/2 and 2, on recursive sets partitioning N, with
    the same pointwise question undecidable]], the closest print to the
    target, again for a fixed permutation outside CT(Z). The Kourovka
-   Notebook's arXiv version 48 (the held card is v47): the 21.74 entry is unchanged and carries no comment or solution.
+   Notebook's arXiv version 48 (the card reads v47): the 21.74 entry is unchanged and carries no comment or solution.
    [[../library/kohl_2011_cycle_structure_products_two_class_transpositions/_index|Kohl's
-   preprint on the cycle structure of products of two class transpositions
-   (2009, revised 2011), held]], which pins the two rows above and poses
+   preprint on the cycle structure of products of two class transpositions (2009, revised 2011)]], which pins the two rows above and poses
    no decidability question. The RCWA manual, chapters 2 and 3: the
    membership problem for rcwa groups is unsolvable in general (Kohl 2010,
    Corollary 4.5); nothing on cycle finiteness. arXiv: Boege, "On
@@ -377,7 +376,7 @@ did not reach, so the check is repeated before any write-up.
    2026), whose class-transposition item determines the group generated by
    the class transpositions of moduli at most k and does not touch 21.74. To
    repeat against the notebook's later versions and arXiv before a write-up.
-2. The source theorem is held and pinned (G1); the card's answers (i)-(iii)
+2. The source theorem is carded and pinned (G1); the card's answers (i)-(iii)
    are the record for G1, its answer (iv) the census record, and the
    Kari-Ollinger acquisition row on
    [[research/models_computation/immortal_tag_configurations_l19/leads/immortality_tradition_citations/_index|the
@@ -387,7 +386,7 @@ did not reach, so the check is repeated before any write-up.
 4. Write the base-point offset compiler for complete bijective reversible
    two-counter machines and prove the cycle correspondence of P2, with the
    syntactic completeness and surjectivity check on the rule table.
-5. Compose (b) with the held context, P1 and P2 proved and the pinned source
+5. Compose (b) with the carded context, P1 and P2 proved and the pinned source
    theorem; then attempt (c) through G2, with P3 proved for the filler.
 6. Neighbour pages. Three carry notes that point here, and
    two are untouched.
@@ -400,8 +399,8 @@ did not reach, so the check is repeated before any write-up.
    [[research/models_computation/threshold_boundary_resolved_l141/leads/tame_wild_dichotomy/_index|L141's
    tame_wild_dichotomy lead]] carries a note deducing that an element of
    infinite order with only finite cycles is wild, so that, on the (1,3,3,4)
-   row of Kohl's held preprint, tameness does not decide (b); that note
-   rests on the held row and not on Kohl's 2008 Example 6.7 (recalled,
+   row of Kohl's carded preprint, tameness does not decide (b); that note
+   rests on the carded row and not on Kohl's 2008 Example 6.7 (recalled,
    transcription unverified, as a wild element with cycles of every length
    ≡ 1 mod 3; on the probe's window every one of its orbits closes), which
    remains to be pinned for this lead's probe from its source, Kohl,

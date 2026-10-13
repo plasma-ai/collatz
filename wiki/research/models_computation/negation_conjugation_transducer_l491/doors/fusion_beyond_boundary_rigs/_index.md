@@ -49,8 +49,8 @@ pairing would force equal counts).
 
 **A published automatic-class boundary.** For the automatic-class
 candidate the exact boundary is already on the shelves:
-[[../library/anashin_2011_van_der_put_automata/_index|the p-adic dynamics shelf holds
-Anashin's automata-finiteness criterion, characterizing when a
+[[../library/anashin_2011_van_der_put_automata/_index|Anashin's automata-finiteness criterion,
+carded on the p-adic dynamics shelf, characterizing when a
 1-Lipschitz map Z_p -> Z_p is the function of a finite automaton
 purely by its van der Put coefficients]] -- a machine-independent
 state notion on precisely the LSB-first 1-Lipschitz transducer

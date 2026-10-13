@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-13T07:26:33Z
 ---
 
 # research/g2_divergence/b2
@@ -66,7 +66,7 @@ extend Tao's mechanism to mixed-offset Level-M systems.
 consumption map: the first-passage/restart implication ([GAP-FP]),
 with no class-level proof, and the character-sum decay import
 ([IMPORT-CS]), whose source quantifiers are pinned at Tao's
-Proposition 1.17 in the held arXiv v7 while the class identification
+Proposition 1.17 in arXiv v7 while the class identification
 and beta transfer remain open. Two literature leads bear on the
 import: that Proposition 1.17 pin, which carries no digit-block
 hypothesis, and Wegner's constant-offset 3x+k relation, reported from

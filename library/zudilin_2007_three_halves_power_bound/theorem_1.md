@@ -17,9 +17,8 @@ Wadim Zudilin, *A new lower bound for ‖(3/2)^k‖*, *Journal de Théorie des
 Nombres de Bordeaux* **19**, no. 1 (2007), 311–323, Theorem 1, printed
 p. 312 (PDF page 3, zero-based index 2). The
 [[zudilin_2007_three_halves_power_bound/_index|source digest]]
-records the journal/CEDRAM version and holding identity; the statement is
-read from the held
-[[zudilin_2007_three_halves_power_bound/zudilin_2007_three_halves_power_bound.pdf|journal PDF]].
+records the journal/CEDRAM version and the copy's identity; the statement is
+read from the journal PDF.
 
 ## Source statement
 

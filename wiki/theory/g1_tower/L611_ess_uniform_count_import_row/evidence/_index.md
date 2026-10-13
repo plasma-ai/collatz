@@ -29,6 +29,6 @@ record.
 
 The driver uses only the Python standard library and exact integer or
 `fractions.Fraction` arithmetic.  It does not prove the imported
-theorems.  The source PDFs are held on their library cards and are not
+theorems.  The sources are carded in the library and are not
 read by the driver.  `--output` changes the destination, which otherwise
 defaults to `output/results.json` under the driver's directory.

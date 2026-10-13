@@ -131,8 +131,8 @@ that change of variable. Proposition J7's rotation-word setting
 flags two more -- eventual factor complexity 2n under rational
 independence (Alessandri-Berthé) and the
 bounded-remainder characterization placing its words outside the
-balanced stratum (Kesten) -- both held on
-the symbolic shelf, whose [[../library/alessandri_berthe_1998_three_distance_theorems/_index|Alessandri-Berthé]] and [[../library/kesten_1966_bounded_remainder/theorem_4|Kesten Theorem 4]] pages record these source imports.
+balanced stratum (Kesten) -- Alessandri-Berthé carded and Kesten held
+on the symbolic shelf, whose [[../library/alessandri_berthe_1998_three_distance_theorems/_index|Alessandri-Berthé]] and [[../library/kesten_1966_bounded_remainder/theorem_4|Kesten Theorem 4]] pages record these source imports.
 Alessandri-Berthé's Theorem 10 (author-copy p. 16) is claims checked on its
 card for its statement, definitions and first remark, proof unread: an
 irrational rotation's interval coding on p arcs has p(n) = an + b for every

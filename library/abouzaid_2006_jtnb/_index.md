@@ -12,14 +12,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:24:11Z
-updated: 2026-10-07T19:21:43Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Abouzaid (2006): Lucas and Lehmer numbers without primitive divisor
 
 [[_index|..]]
-
-[[abouzaid_2006_jtnb/abouzaid_2006_jtnb.pdf|abouzaid_2006_jtnb.pdf]]: ...
 
 [[abouzaid_2006_jtnb/theoreme_4_1|theoreme_4_1]]: Théorème 4.1 (pages 312–313): every Lucas pair is 1-defective and
 every Lehmer pair 1- and 2-defective; up to equivalence the n-defective
@@ -38,8 +36,8 @@ print's header reads "Journal de Théorie des Nombres de Bordeaux 18
 Numdam item is JTNB_2006__18_2_299_0). The inspected copy is the
 journal's file at the Centre Mersenne
 (`https://jtnb.centre-mersenne.org/item/10.5802/jtnb.545.pdf`, the link
-Crossref records for the DOI). Held as
-[abouzaid_2006_jtnb.pdf](abouzaid_2006_jtnb.pdf): 556,620 bytes. It
+Crossref records for the DOI). The copy read was
+`abouzaid_2006_jtnb.pdf` (556,620 bytes). It
 has 16 PDF pages (a cedram cover sheet, then pages 299–313; printed page
 n is PDF page n − 297), produced by NUMDAM from the author's TeX with a
 reliable text layer. The statements below were read on the page images,
@@ -59,6 +57,9 @@ of this article, in any form and for any use other than the strictly
 personal use of the copier, is a criminal offence. Every copy or
 printout of this file must carry this copyright notice.) The card
 records the notice as printed and infers no license from it.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

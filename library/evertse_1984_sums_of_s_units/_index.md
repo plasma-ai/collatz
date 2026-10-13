@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:11:17Z
-updated: 2026-10-07T19:29:23Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Evertse (1984): sums of S-units and linear recurrences
@@ -21,8 +21,6 @@ updated: 2026-10-07T19:29:23Z
 many integer tuples have vanishing sum, no vanishing proper subsum, gcd 1,
 and prod_k |x_k| prod_{p in S_0} |x_k|_p <= c ||x||^d; tuples composed of
 the primes in S_0 are the case where that left side is 1.
-
-[[evertse_1984_sums_of_s_units/evertse_1984_sums_of_s_units.pdf|evertse_1984_sums_of_s_units.pdf]]: ...
 
 [[evertse_1984_sums_of_s_units/theorem_1|theorem_1]]: Over a number field K with a finite place set S containing the infinite
 places, and for c > 0, 0 <= d < 1, only finitely many (c, d, S)-admissible
@@ -45,11 +43,11 @@ record carries none.
 The inspected copy is the Numdam digitization (21 PDF pages: the repository
 cover and journal pages 225–244), reached from the
 [catalog record](https://www.numdam.org/item/CM_1984__53_2_225_0/) through its
-PDF link (`https://www.numdam.org/item/CM_1984__53_2_225_0.pdf`). Held as
-[evertse_1984_sums_of_s_units.pdf](evertse_1984_sums_of_s_units.pdf): 1,228,674
-bytes. It is the copy L580's evertse_primary_pass lead read. Its cover carries
-this notice, quoted verbatim: "© Foundation Compositio Mathematica, 1984, tous
-droits réservés. L’accès aux archives de la revue « Compositio Mathematica »
+PDF link (`https://www.numdam.org/item/CM_1984__53_2_225_0.pdf`). The copy read
+was `evertse_1984_sums_of_s_units.pdf` (1,228,674 bytes). It is the copy L580's
+evertse_primary_pass lead read. Its cover carries this notice, quoted verbatim:
+"© Foundation Compositio Mathematica, 1984, tous droits réservés. L’accès aux
+archives de la revue « Compositio Mathematica »
 (http://http://www.compositio.nl/) implique l’accord avec les conditions
 générales d’utilisation (http://www.numdam.org/conditions). Toute utilisation
 commerciale ou impression systématique est constitutive d’une infraction pénale.
@@ -61,6 +59,9 @@ constitutes a criminal offence. Every copy or printout of this file must carry
 this copyright notice.) The card records the notice as printed and infers no
 license from it. The embedded text layer drops every display, so the statements
 below were read on the page images.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -104,8 +105,8 @@ method, though the paper prints no effectivity remark. Part of the results
 were obtained independently by van der Poorten and Schlickewei (page 225).
 
 The corpus consumes Theorem 1 in its S-unit case only, as published and never
-re-proved. [[../wiki/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580's
-bounded-bank S-unit exclusions]] name it as their conditionality: finitely
+re-proved.
+[[../wiki/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580's bounded-bank S-unit exclusions]] name it as their conditionality: finitely
 many projective S-unit solutions of x_0 + ... + x_n = 0 with no vanishing
 proper subsum, applied to THEOREM U's four-term hop sum and to the
 endpoint-only bridge sum, with Corollary 1 co-cited by locator only and the
@@ -114,10 +115,10 @@ ineffectivity fence stated;
 carries the quotation and the hypothesis audit and pins the projective
 scaling by the constant coordinate −1. Two rows position against the
 import without consuming it:
-[[../wiki/theory/g1_tower/L610_two_run_hop_ceiling/_index|L610]] names L580(a) as
-qualitative and ineffective by this import, and
-[[../wiki/theory/g1_tower/L612_low_low_hop_census/_index|L612]] records that the paper
-gives neither a cardinality nor a height bound. On the research side,
+[[../wiki/theory/g1_tower/L610_two_run_hop_ceiling/_index|L610]] names L580(a)
+as qualitative and ineffective by this import, and
+[[../wiki/theory/g1_tower/L612_low_low_hop_census/_index|L612]] records that the
+paper gives neither a cardinality nor a height bound. On the research side,
 [[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/evertse_primary_pass/_index|the
 evertse_primary_pass lead]] is the verbatim transcription and five-seam import
 audit this card corroborates, and the page that licenses Corollary 1 as a
@@ -133,7 +134,7 @@ cycle-lineage prior pass]] and
 coset-minimum duality route]] sweep its reverse citation graph; and
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/_index|the
 reset-toll ceiling lead]] names it as an external input it has not checked.
-The coefficient-uniform count successors are held on their own cards,
+The coefficient-uniform count successors have their own cards,
 [[evertse_gyory_1988_weighted_unit_equations/_index|Evertse–Győry
 1988]] and
 [[evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|Evertse–Schlickewei–Schmidt

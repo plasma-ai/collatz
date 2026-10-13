@@ -33,7 +33,7 @@ Then uv^k belongs to L_{p/q} only if q^{(k−1)|v|} divides π(w) − π(u).
 ## Proof and use
 
 **Read status: claims checked; proof not verified.** Read on the page
-image of page 65 of the held copy. The printed proof, read on the same image but
+image of page 65 of the copy read. The printed proof, read on the same image but
 not verified, telescopes π(uv^k) − π(uv^{k−1}) = (p/q)^{(k−1)|v|} (π(uv) − π(u))
 and observes that this must be an integer. The paper uses the lemma for
 Corollary 9 ([[akiyama_frougny_sakarovitch_2008/corollary_9|L_{p/q} is

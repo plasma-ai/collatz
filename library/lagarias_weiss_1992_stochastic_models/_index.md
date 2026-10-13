@@ -7,20 +7,36 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-08T00:02:58Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Lagarias–Weiss (1992): two stochastic models
 
 [[_index|..]]
 
-[[lagarias_weiss_1992_stochastic_models/lagarias_weiss_1992_stochastic_models.pdf|lagarias_weiss_1992_stochastic_models.pdf]]: ...
-
 ***
 
 Jeffrey C. Lagarias and Alan Weiss, *The 3x+1 Problem: Two Stochastic Models*, The Annals of Applied Probability **2**(1) (February 1992), 229–261. The [author's publication list](https://websites.umich.edu/~lagarias/PUBLICATIONS/papers.html) identifies the article; the [journal issue record](https://www.jstor.org/stable/i348835) identifies the issue. Deposit or revision dates are not asserted without verified primary metadata; the DOI below is Project Euclid's record.
 
-**Read status: claims checked** for Theorems 2.1–2.4 (printed pp. 234, 237, 238 and 240) with the random-walk model's definitions and its stopping and excursion functionals (pp. 233–234), the moment generating function (2.12) and the rate function of Lemma 2.2 (pp. 235–236) and the unnumbered two-segment passage (p. 239), for Theorem 3.1 (p. 243) with the tree and pruning definitions and Lemma 3.1 (pp. 240–242), and for the Section 1 definitions (1.1)–(1.3) and ρ, the bounds (1.4)–(1.6) with δ ≤ log 2 and σ∞(n) ≥ log n/log 2, the O(log n) heuristic sentence, the identity (1.7), Conjectures 1–3 and the disclaimer quoted below (pp. 229–232). Everything was read on page images rendered from the held scan, which has no text layer; file page = printed page − 228. No proof was verified: the proofs of Theorems 2.1 and 2.2 (pp. 234–237) were paged through only to locate their Chernoff and Borel–Cantelli steps, the print gives Theorem 2.3 a sketch and omits Theorem 2.4's proof. Theorems 3.2–3.4, Corollary 3.1, Theorems 4.1, 4.2 and 6.1, the numerical tables and the Section 5 comparison with computed records were paged through to frame this digest, not checked clause by clause; no consumer relies on them and they stand unread in the anatomy's grades. Nothing is imported into theory; every constant below is either a model constant or a deterministic bound about the shortcut map, as marked.
+**Read status: claims checked** for Theorems 2.1–2.4 (printed pp. 234, 237, 238
+and 240) with the random-walk model's definitions and its stopping and excursion
+functionals (pp. 233–234), the moment generating function (2.12) and the rate
+function of Lemma 2.2 (pp. 235–236) and the unnumbered two-segment passage (p.
+239), for Theorem 3.1 (p. 243) with the tree and pruning definitions and Lemma
+3.1 (pp. 240–242), and for the Section 1 definitions (1.1)–(1.3) and ρ, the
+bounds (1.4)–(1.6) with δ ≤ log 2 and σ∞(n) ≥ log n/log 2, the O(log n)
+heuristic sentence, the identity (1.7), Conjectures 1–3 and the disclaimer
+quoted below (pp. 229–232). Everything was read on page images rendered from the
+scan, which has no text layer; file page = printed page − 228. No proof was
+verified: the proofs of Theorems 2.1 and 2.2 (pp. 234–237) were paged through
+only to locate their Chernoff and Borel–Cantelli steps, the print gives Theorem
+2.3 a sketch and omits Theorem 2.4's proof. Theorems 3.2–3.4, Corollary 3.1,
+Theorems 4.1, 4.2 and 6.1, the numerical tables and the Section 5 comparison
+with computed records were paged through to frame this digest, not checked
+clause by clause; no consumer relies on them and they stand unread in the
+anatomy's grades. Nothing is imported into theory; every constant below is
+either a model constant or a deterministic bound about the shortcut map, as
+marked.
 
 **What the paper does.** The map is the shortcut function T of display (1.1), p. 229: n/2 at even n and (3n+1)/2 at odd n, on the positive integers. The total stopping time σ∞(n) is the least k ≥ 0 with T^(k)(n) = 1, infinite when there is none, and the maximum excursion t(n) is the largest iterate, infinite for an unbounded trajectory. Logarithms carry no base in the print; the printed decimals are those of the natural logarithm. Three deterministic constants organize the paper (p. 230): the stopping constant γ, the upper limit of σ∞(n)/log n over the n with finite stopping time (1.2); the growth constant δ, the upper limit of (log N_k)/k where N_k counts the n with σ∞(n) = k (1.3); and the maximum excursion constant ρ, the upper limit of log t(n)/log n, finite only if no trajectory diverges. The paper's rigorous statements about the map itself are few: γ ≥ (log 2 + log 3)/(log 2)^2 ≐ 3.72931 (1.4) and ρ ≥ log 3/log 2 ≐ 1.58496 (1.5) from the trajectories of 2^k − 1, δ ≤ log 2 from the two-preimage bound, and ¼ log 2 ≤ δ ≤ ½ log 3 ((1.6), proved as (3.7) on p. 243); the Terras–Everett parity-vector periodicity (Proposition 2.1, p. 233); Lemma 3.1 (p. 242) comparing the pruned and unpruned backward trees; and the exact leaf count of Theorem 3.1 (p. 243). Everything else is a theorem about one of two stochastic processes: independent random walks imitating T modulo powers of 2 (Section 2), and multitype branching random walks imitating the inverse map modulo powers of 3 (Section 3). Section 4 proves that the two models share their stopping constant, γ_RW = γ_BP ≐ 41.677647 ((1.7), p. 231; Theorem 4.1, p. 251). The paper's own conjectures for the map are Conjecture 1, γ = γ_RW = γ_BP (p. 231); Conjecture 2, (log N_k)/k → log(4/3) (p. 232); and Conjecture 3, ρ = 2 (p. 232). The print says of its models that they "prove nothing about the behavior of iterates of the 3x + 1 function" (p. 231); the corpus reads every model law below under that sentence. Section 5 (pp. 253–256) compares the predictions with the record tables of Leavens (1989) for n ≤ 10^11, and Section 6 (pp. 256–260) studies greedy backward searches for large σ∞(n)/log n together with their branching-process models.
 
@@ -40,7 +56,7 @@ Jeffrey C. Lagarias and Alan Weiss, *The 3x+1 Problem: Two Stochastic Models*, T
 - [[../wiki/research/wall/wallb/d1/bs4_corridor_bar_l225/leads/rrw_band_pricing/_index|L225's rrw_band_pricing lead]] prices the corridor band with Theorem 2.2 through the survey's Theorem 4.2, written as a two-sided count x^{1 − αg(1/α) + o(1)} on the range (½ log 4/3)^{-1} < α < γ_RW, with g and M as in (2.5) and (2.12). The print agrees on range, rate function and moment generating function; the o(1) compresses (2.18)'s constant factor (1 − αg(1/α))^{-1} and (2.19)'s x^{−ε} for x ≥ x_0(ε). Its per-seed window cost e^{−g(a)L} is Chernoff's bound (2.9), valid for a ≥ ½ log(4/3), with the reverse inequality only at exponent g(a) + ε.
 - [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|L19's hardness-frontier register]] names the believed stopping-time witness as of order log n and takes its page pins from this card: the O(log n) heuristic in an averaged sense (p. 230), the deterministic floor σ∞(n) ≥ log n/log 2 (p. 230), Conjecture 1 with γ_RW ≐ 41.677647 ((1.7), p. 231; Theorem 2.1, p. 234), and the maximum excursion t(n) as a quantity distinct from the stopping time, whose model law is the power n^2 (Theorem 2.3, p. 238; Conjecture 3, p. 232). The print agrees with each pin and states no Θ(log n); its expected crossing 6.95212 log n (2.2) is the model's heuristic for a typical σ∞, not a statement about the map.
 - [[applegate_lagarias_1995_tree_distribution/theorem_6_1|The Applegate–Lagarias Theorem 6.1 page]] credits its unconditional mean identity to this paper; that identity is Theorem 3.1 in the form (4/3)^k per residue class, and the two records agree.
-- [[kontorovich_lagarias_2009_stochastic_models/rrw_statement_locators|The Kontorovich–Lagarias statement locators]] record the survey's attribution of its Theorems 4.1–4.4 to this paper's Theorems 2.1–2.4. The correspondence holds statement by statement, with three differences of form: the survey's Theorem 4.3 includes the almost-sure finiteness of every t(n; ω), which the print states on p. 234 outside Theorem 2.3; its Theorem 4.4 has 0 < α < 1 and x^{α(1−o(1))} where the print has 0 ≤ α < 1 and x^{α(1+o(1))}; and its two-segment slopes and vertices reproduce the print's decimals, tension included. The [[kontorovich_lagarias_2009_stochastic_models/_index|survey card's read status]] records this paper as held and claims checked on this card.
+- [[kontorovich_lagarias_2009_stochastic_models/rrw_statement_locators|The Kontorovich–Lagarias statement locators]] record the survey's attribution of its Theorems 4.1–4.4 to this paper's Theorems 2.1–2.4. The correspondence holds statement by statement, with three differences of form: the survey's Theorem 4.3 includes the almost-sure finiteness of every t(n; ω), which the print states on p. 234 outside Theorem 2.3; its Theorem 4.4 has 0 < α < 1 and x^{α(1−o(1))} where the print has 0 ≤ α < 1 and x^{α(1+o(1))}; and its two-segment slopes and vertices reproduce the print's decimals, tension included. The [[kontorovich_lagarias_2009_stochastic_models/_index|survey card's read status]] records this paper as claims checked on this card.
 - [[barina_2025_improved_verification_limit/_index|Barina's 2025 report]] cites the paper for the prediction that the peak of a path-record trajectory grows like n^2; that is Theorem 2.3 read through Conjecture 3, and Table 3 (p. 254) is the paper's own comparison with the records then known.
 
 This original model paper belongs beside the later surveys of probabilistic Collatz heuristics. Its value is in locating which predictions come from specified random processes, allowing a reader to distinguish the modeling assumptions from properties of the actual integer map. It also provides the historical source cited for path-record heuristics in [[barina_2025_improved_verification_limit/_index|Barina's 2025 computational report]]. Agreement with a finite list of records is evidence about that comparison, not proof that the random process represents every trajectory.
@@ -55,12 +71,16 @@ the IMS/JSTOR digitization scan, fetched from
 `https://projecteuclid.org/journalArticle/Download?urlid=10.1214%2Faoap%2F1177005779`:
 33 PDF pages carrying the printed pages 229–261, with JSTOR's digitization
 notice at the foot of the first page and no text layer on the scanned pages. No
-explicit redistribution grant was verified. Held as
-[lagarias_weiss_1992_stochastic_models.pdf](lagarias_weiss_1992_stochastic_models.pdf):
-2,518,409 bytes. The publisher's edition prints no notice, the Crossref record
+explicit redistribution grant was verified. The copy read was
+`lagarias_weiss_1992_stochastic_models.pdf`
+(2,518,409 bytes). The publisher's edition prints no notice, the Crossref record
 carries no license field, and the publisher's page could not be read on
-2026-10-02 (DOI 10.1214/aoap/1177005779); the term is unstated. The held scan is
+2026-10-02 (DOI 10.1214/aoap/1177005779); the term is unstated. The scan is
 the copy read for this card, on page images rendered from it. An
 [author-uploaded full-text
 location](https://www.researchgate.net/profile/Jeffrey-Lagarias/publication/265672392_The_3x_1_Problem_Two_Stochastic_Models/links/554a229a0cf29752ee7b4b9a/The-3x-1-Problem-Two-Stochastic-Models.pdf)
 remains a second reading lead.
+
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.

@@ -37,7 +37,7 @@ its odd-order convergents.
 ## Proof and use
 
 **Read status: claims checked; proof not read.** Read on the page images
-of pages 6 and 9 of the held 1964 Chicago copy (identified on the source
+of pages 6 and 9 of the 1964 Chicago copy (identified on the source
 digest); the print derives Theorem 8 "directly from Theorem 4 of the preceding
 section".
 

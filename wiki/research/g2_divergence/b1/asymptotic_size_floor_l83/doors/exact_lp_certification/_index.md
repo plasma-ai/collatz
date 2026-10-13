@@ -22,7 +22,7 @@ updated: 2026-10-07T22:29:16Z
 The gap this door addresses is exact support for part (c)'s numerical LP
 input: [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2|Table 2's k = 11 data]],
 lambda = 1.7922310 and C_max = 98.4009647, attributed to D. Applegate in
-the held arXiv:math/0205002v1 preprint (printed/file page 16). The table
+the arXiv:math/0205002v1 preprint (printed/file page 16). The table
 entries are claims checked, but supply no exact feasible-vector or
 rounding-error certificate. The claim consumes them at numeric-LP grade;
 this source extraction does not remove that qualification.

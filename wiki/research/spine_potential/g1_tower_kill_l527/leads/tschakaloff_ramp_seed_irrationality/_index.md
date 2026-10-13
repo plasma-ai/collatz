@@ -15,7 +15,7 @@ research_state: blocked
 review_status: reviewed
 last_reviewed: 2026-10-02
 created: 2026-07-30T10:25:06Z
-updated: 2026-10-07T22:36:49Z
+updated: 2026-10-13T07:28:26Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality
@@ -43,11 +43,10 @@ the 64-case collapse grid, 28 integer-form valuations and the beta=0
 mutation, the direct-I_n seam check, the AMV window check, and the
 growing-gap two-value battery (R1 identity, VW certificates,
 membership, boundary, silence); main.py aggregates (exit 0 = green).
-Assets preserve the fetched Zudilin source; the Väänänen survey is
-held on its library card.
+The Zudilin TeX source is not held; the Väänänen survey is carded.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/literature|literature]]: What the candidate proof imports (Zudilin's finite polynomial algebra,
-preserved in assets), why the imported paper's own theorem does not
+its TeX source not held), why the imported paper's own theorem does not
 cover the ramp value, the p-adic Tschakaloff literature located
 (Vaananen survey, AMV Acta Arith. 127 window check), and the standing:
 the 2-adic lemma is a special case of Vaananen-Wallisser 1991 Theorem 1.
@@ -604,13 +603,12 @@ census of record.**
   [[../library/vaananen_2009_arithmetic_properties_qseries/_index|Väänänen (2009)]],
   page 49, in the letter `Q`, not from an AMV remark; the held AMV
   print has no Remark 3). Primary trails standing (VW 1991, SV 2007 and
-  Rochev's Izvestiya paper held and claims checked on their cards,
-  no proof verified; AK I/II and KSV 2006 unobtained): AK I/II, VW 1991
-  full text (held on its card, claims checked there for Theorem 1,
-  proof unread), KSV 2006, SV 2007 (held on
-  [[../library/sankilampi_vaananen_2007_heine_series_algebraic_points/_index|its card]],
-  claims checked there for Theorem 1, proof unread), Rochev's
-  Izvestiya paper (held on
+  Rochev's Izvestiya paper carded and claims checked on their cards,
+  no proof verified; AK I/II and KSV 2006 unobtained): AK I/II, VW 1991 full
+  text (carded, claims checked there for Theorem 1, proof unread), KSV 2006, SV
+  2007 (carded on
+  [[../library/sankilampi_vaananen_2007_heine_series_algebraic_points/_index|its card]], claims checked there for Theorem 1, proof unread), Rochev's
+  Izvestiya paper (carded on
   [[../library/rochev_2011_q_series_linear_independence/_index|its card]],
   claims checked there for Theorem 1.1, proof not verified).
 - **The school's own frontier marks the corridor regime conjectural.**
@@ -698,14 +696,13 @@ print: `Γ(2) = (5−√17)/4 = 0.2192 < γ` — no `D ≥ 2` form at this pair.
 
 The paper is carded at
 [[../library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]],
-claims checked there: the publisher's open-archive PDF is held and
-Theorem 1 was read clause by clause on its page 226 against this lead's
-`D = 1` transcription above and the zbMATH review's general-`D` window
-on its [[../library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]]
-page, and the transcription agrees with the print, so the constants
-above rest on the checked transcription; the card locates the
-per-`γ_1` constants, Hilfssatz 4 and the Ω-denominator on pages 226 and
-229, and
+claims checked there: Theorem 1 was read clause by clause on its page 226
+against this lead's `D = 1` transcription above and the zbMATH review's
+general-`D` window on its
+[[../library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]] page, and the
+transcription agrees with the print, so the constants above rest on the checked
+transcription; the card locates the per-`γ_1` constants, Hilfssatz 4 and the
+Ω-denominator on pages 226 and 229, and
 leaves effectivity and the polynomial `γ_1`-dependence as unchecked
 proof-level claims. Cautions carried from the card: the `H` in the
 measure `H^{−θ−ε}` is undefined in the transcription above, and the
@@ -741,7 +738,7 @@ proof's all-of-`M` vanishing hypothesis, `M = {∞, 2}` at this `q`)
 carries a flagged reading debt. Windows remaining on the shelf,
 SV 2007 opened on its card and the other two not, named with
 their deciding quantities: Sankilampi–Väänänen,
-Results Math. 50 (2007), 141–153 (held on
+Results Math. 50 (2007), 141–153 (carded on
 [[../library/sankilampi_vaananen_2007_heine_series_algebraic_points/_index|its card]],
 claims checked there for Theorem 1 with its window (5) on page 142,
 proof unread; window `γ < M/(M−1)`; the print pins the minimal case
@@ -814,7 +811,7 @@ refutation-failed, and R1(b) is refutation-failed conditional on the
 imported SATZ at `ℓ = 2`, whose proof is unread on its card. Five
 sentences were refuted as stated by the review and now carry the
 grade's text: the three coverage sentences naming the escape strip
-open — Rochev (2011), Theorem 1.1 covers it from its held card,
+open — Rochev (2011), Theorem 1.1 covers it from its card,
 conditional on that paper's proof; the L600 route label in chain item
 2 — the integrality branch is L600's route (ii), the one L614's
 COROLLARY 2 names; and, with the evidence index, the assets sentence —

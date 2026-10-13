@@ -148,10 +148,9 @@ decomposition. One estimate, obtained once, used three times; the
 statement is self-contained and independent of every Collatz fence.
 
 **The literature home.** Identification by titles and abstracts only
-— none of the papers below is consumed, and none is held except the
-Maynard entry and, since its filing, the Erdos–Mauduit–Sarkozy paper:
+— none of the papers below is consumed, and none is held; the Maynard entry and, since its filing, the Erdos–Mauduit–Sarkozy paper are carded:
 Erdos–Mauduit–Sarkozy, *On arithmetic properties of integers with
-missing digits I: distribution in residue classes* (1998), held on
+missing digits I: distribution in residue classes* (1998), carded on
 [[../library/erdos_mauduit_sarkozy_1998_missing_digits_residue_classes/_index|its
 card]] (publisher's open-archive PDF, claims checked there for Theorems
 1–5; Theorem 1 on page 102) — the foundational missing-digit equidistribution result;
@@ -159,7 +158,7 @@ card]] (publisher's open-archive PDF, claims checked there for Theorems
 *Distribution of integers with digit restrictions via Markov chains*
 (arXiv:2411.07418) — Markov-chain rather than Fourier conditions,
 covering all missing-digit sets; and Maynard, *Primes with restricted
-digits* (2016), held at
+digits* (2016), carded at
 [[../library/number_theory_exponential_sums|the exponential-sums
 shelf]]. **The degeneracy caveat.** The modulus `2^{kS}` is a power
 of the digit base, so the residue-class version of the question is
@@ -350,6 +349,6 @@ uniformity failure at this family). Source-visible degeneracy note:
 Maynard's [[../library/maynard_2016_primes_restricted_digits/lemma_10_1|Lemma 10.1]] hypothesis (`q_1 > 1`, `(q_1, 10) = 1`) is empty
 at base-power moduli. The four verdicts above stand untouched.
 
-The linked extraction covers the held v2 statement and its immediate definitions
+The linked extraction covers the v2 statement and its immediate definitions
 (printed p. 33; definitions pp. 1, 5–6), with claims checked and proof unread.
 It does not assess the exclusion recorded here.

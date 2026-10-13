@@ -1,5 +1,0 @@
-# Supply the actual commission through a private values file. The one default
-# is real: the ceiling on the substantive steps, lowered at launch with
-# --set 'work_timeout="4h"' for a smaller commission.
-[values]
-work_timeout = "6h"

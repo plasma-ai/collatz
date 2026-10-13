@@ -2,7 +2,7 @@
 name: garaev_2018_steklov
 title: "Garaev (2018): subgroup elements in arithmetic progressions mod p"
 desc: |
-  Garaev (2018), Trudy MIAN 303, 59-66 (Russian original, held; English
+  Garaev (2018), Trudy MIAN 303, 59-66 (Russian original, read; English
   translation Proc. Steklov Inst. Math. 303, 50-57, not held): Theorem 1,
   for a large prime p, a subgroup G of F_p^*, an interval I mod p with
   |I| < p and any x_0, |x_0 G ∩ I| = (1 + O(p^{-eps/2})) |G||I|/p + O(R)
@@ -13,14 +13,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:44:20Z
-updated: 2026-10-07T22:29:15Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Garaev (2018): subgroup elements in arithmetic progressions mod p
 
 [[_index|..]]
-
-[[garaev_2018_steklov/garaev_2018_steklov.pdf|garaev_2018_steklov.pdf]]: ...
 
 [[garaev_2018_steklov/theorem_1|theorem_1]]: Theorem 1 (page 60 of the Russian original): for a large prime p, a
 subgroup G of F_p^*, an interval I = {L + 1, ..., L + N} mod p with N < p,
@@ -53,14 +51,17 @@ Autónoma de México, Morelia.
 The inspected copy is the Russian original as distributed by Math-Net.Ru
 ([record](https://www.mathnet.ru/eng/tm3942), file
 `https://www.mathnet.ru/php/getFT.phtml?jrnid=tm&paperid=3942&what=fullt&option_lang=rus`).
-Held as [garaev_2018_steklov.pdf](garaev_2018_steklov.pdf): 189,168
-bytes. It has 8 pages, running head "ТРУДЫ МАТЕМАТИЧЕСКОГО ИНСТИТУТА ИМ. В.А.
-СТЕКЛОВА, 2018, т. 303, с. 59–66", first page marked "© М.З. Гараев, 2018"; a
-dvips/Distiller file with a reliable text layer, the consumed statements
-also read on the page images of pages 59–60. The pages read carry no
-usage notice beyond that copyright line. The English translation was not
-inspected: its wording and the page placement of each statement are not
-recorded here, and every locator below is the Russian original's.
+The copy read was `garaev_2018_steklov.pdf` (189,168 bytes). It has 8 pages,
+running head "ТРУДЫ МАТЕМАТИЧЕСКОГО ИНСТИТУТА ИМ. В.А. СТЕКЛОВА, 2018, т. 303,
+с. 59–66", first page marked "© М.З. Гараев, 2018"; a dvips/Distiller file with
+a reliable text layer, the consumed statements also read on the page images of
+pages 59–60. The pages read carry no usage notice beyond that copyright line.
+The English translation was not inspected: its wording and the page placement of
+each statement are not recorded here, and every locator below is the Russian
+original's.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -131,7 +132,7 @@ stated for the coset x_0 G and an interval I of fewer than p elements,
 with the error written (1 + O(p^{-ε/2})) and O(R) for a fixed ε > 0, so
 the coset and interval reading the lead derives is already the printed
 hypothesis, and the implied constants depend on ε with no stated
-threshold for p, as the lead says. The related held cards are
+threshold for p, as the lead says. The related cards are
 [[bourgain_konyagin_shparlinski_2012_cosets_small_subgroups/_index|Bourgain-Konyagin-Shparlinski
 (2012)]] and
 [[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain-Glibichuk-Konyagin

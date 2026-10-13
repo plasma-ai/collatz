@@ -201,7 +201,7 @@ a(z) a product of t < s linear factors 1 − b_i z with b_i ∈ 𝕂*,
 Corollary 5.2 is already a consequence of Theorem 1 of [SV]; that
 theorem proceeds by explicit Padé approximation and obtains a better
 dependence on H than the general result here; [SV] is listed as "to
-appear" in Results Math. and is the paper held on the
+appear" in Results Math. and is the paper carded on the
 [[sankilampi_vaananen_2007_heine_series_algebraic_points/_index|Sankilampi–Väänänen (2007)]]
 card, which the print says generalizes Stihl [Sti] and Katsurada [Kat].
 

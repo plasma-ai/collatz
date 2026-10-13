@@ -23,8 +23,6 @@ def main() -> int:
     source_rows = identities["source_objects"] if dm else identities["source_accounts"] + [identities["primary_holding"]]
     for row in source_rows:
         if row["path"].endswith(".pdf"):
-            p = shelf / Path(row["path"]).name
-            checker.check("held primary: " + row["path"], p.is_file() and not p.is_symlink())
             continue
         p = assets / "artifacts" / subdir / row["path"]
         safe = p.resolve().is_relative_to(assets) and p.is_file() and not p.is_symlink()

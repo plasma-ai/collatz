@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T18:13:31Z
-updated: 2026-10-07T19:45:55Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Ying–Zheng (2022): one-sided boundedness of the local discrepancy
@@ -26,8 +26,6 @@ D_n(alpha, c) = sum_{j <= n} 1_{{j alpha} < c} - cn is bounded above
 (resp. below) iff some even (resp. odd) m >= -1 has k | q_{m+2n} for
 all n >= 0, iff some even (resp. odd) m >= -1 has (a_0, ..., a_m) of
 type-k and k | a_{m+2n} for all n >= 1.
-
-[[ying_zheng_2022_bounded_remainder/ying_zheng_2022_bounded_remainder.pdf|ying_zheng_2022_bounded_remainder.pdf]]: ...
 
 ***
 
@@ -42,11 +40,14 @@ Acta Arithmetica **206** (2022), 97–114, DOI
 confirms (title, journal, volume, pages, year); the journal version was not
 inspected, and page numbers below refer to the arXiv PDF. Inspected copy:
 `https://arxiv.org/pdf/2210.08441v1`, stamp "arXiv:2210.08441v1 [math.NT]
-16 Oct 2022". Held as
-[ying_zheng_2022_bounded_remainder.pdf](ying_zheng_2022_bounded_remainder.pdf):
-234,405 bytes. The arXiv record names arXiv's non-exclusive distribution license
-(arXiv:2210.08441), every other right reserved. The copy carries no printed
-usage notice.
+16 Oct 2022". The copy read was
+`ying_zheng_2022_bounded_remainder.pdf`
+(234,405 bytes). The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:2210.08441), every other right reserved. The copy carries no
+printed usage notice.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

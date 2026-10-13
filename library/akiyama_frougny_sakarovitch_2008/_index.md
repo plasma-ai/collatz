@@ -13,14 +13,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:37:38Z
-updated: 2026-10-07T19:57:25Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Akiyama–Frougny–Sakarovitch (2008): rational base number systems
 
 [[_index|..]]
-
-[[akiyama_frougny_sakarovitch_2008/akiyama_frougny_sakarovitch_2008.pdf|akiyama_frougny_sakarovitch_2008.pdf]]: ...
 
 [[akiyama_frougny_sakarovitch_2008/corollary_9|corollary_9]]: If q ≠ 1, the set L_{p/q} of p/q-expansions of the non-negative
 integers is not a context-free language (Israel J. Math. 168 (2008), page
@@ -62,9 +60,9 @@ CNRS/JSPS contract 13 569, and by the 'ACI Nouvelles Interfaces des
 Mathématiques', contract 04 312. April 7, 2006 and in revised form January
 7, 2007". The inspected copy is the file linked from Christiane
 Frougny's publication list at IRIF
-(`https://www.irif.fr/~cf/publications/IJM.pdf`). Held as
-[akiyama_frougny_sakarovitch_2008.pdf](akiyama_frougny_sakarovitch_2008.pdf):
-332,237 bytes. The publisher's article page shows "© Hebrew University Magnes
+(`https://www.irif.fr/~cf/publications/IJM.pdf`). The copy read was
+`akiyama_frougny_sakarovitch_2008.pdf`
+(332,237 bytes). The publisher's article page shows "© Hebrew University Magnes
 Press 2008" and names no license
 (https://link.springer.com/article/10.1007/s11856-008-1056-4, read
 2026-10-02). It has 39 pages carrying the journal's running heads and
@@ -72,6 +70,9 @@ printed page numbers 53–91 (PDF page n is printed page n + 52),
 dvips/Ghostscript output with a reliable text layer. The publisher's file
 was not inspected. The copy carries no printed usage notice on the pages
 read.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

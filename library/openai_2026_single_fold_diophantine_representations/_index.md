@@ -30,8 +30,7 @@ September 24, 2026. Released under the Apache License 2.0 at
 `preprints/Single-fold-Diophantine-representations-September-24-2026`; the held
 PDF, `paper.pdf` in the release, is retained as
 [openai_2026_single_fold_diophantine_representations.pdf](openai_2026_single_fold_diophantine_representations.pdf),
-and the release's TeX bundle sits beside it as the
-`.tex/openai_2026_single_fold_diophantine_representations/` sidecar. The term
+and the release's TeX bundle is not held. The term
 was read in the release's root LICENSE file (Apache License 2.0) on 2026-10-06;
 the PDF prints no license notice; the PDF and the TeX bundle were copied from
 the release at that revision.
@@ -155,5 +154,5 @@ on Kourovka 21.74 (whether it is decidable if a given element of Kohl's group
 CT(Z) has only finite cycles, or no finite cycles), names this paper as at most
 a method source, a
 promise-unique undecidable set for a construction its route as drafted does
-not need; nothing is consumed and no reduction is claimed. The shelf's held problem-side fence is
+not need; nothing is consumed and no reduction is claimed. The shelf's problem-side fence is
 [[kurtz_simon_2007_generalized_collatz_undecidability/_index|Kurtz–Simon (2007)]].

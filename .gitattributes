@@ -53,7 +53,6 @@
 **/.convert/** -text
 
 # Data assets over 1 MB
-library/kourovka_2026_notebook_unsolved_problems_group_theory/.tex/kourovka_2026_notebook_unsolved_problems_group_theory/21tkt.tex filter=lfs diff=lfs merge=lfs -text
 library/mazur_2026_natural_density_log_time/proofatlas_checked_source_ca3dd0d63920.tar.gz filter=lfs diff=lfs merge=lfs -text
 wiki/research/g0_cycles/corner_slice_2e58_l369/doors/full_window/leads/finite_band_depth3/evidence/assets/band20_depth3.json.gz filter=lfs diff=lfs merge=lfs -text
 wiki/research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/clipped_partitions/evidence/assets/clipped_2e54.json filter=lfs diff=lfs merge=lfs -text

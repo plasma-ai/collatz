@@ -9,28 +9,27 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Konstadinidis (2006): The Real 3x+1 Problem
 
 [[_index|..]]
 
-[[konstadinidis_2006_real_3x1/konstadinidis_2006_real_3x1.pdf|konstadinidis_2006_real_3x1.pdf]]: ...
-
 ***
 
 ## Source
 
-[[konstadinidis_2006_real_3x1/konstadinidis_2006_real_3x1.pdf|konstadinidis_2006_real_3x1.pdf]] is the canonical source.
-
 The first page's arXiv stamp reads `arXiv:math/0410481v3 [math.DS] 26 Oct 2004`,
 so the file is arXiv's PDF of v3 (`https://arxiv.org/pdf/math/0410481v3`); the
-copy's retrieval date was not recorded. Held as
-[konstadinidis_2006_real_3x1.pdf](konstadinidis_2006_real_3x1.pdf):
-156,058 bytes. The arXiv abstract page reads "assumed 1991-2003 license"
+copy's retrieval date was not recorded. The copy read was
+`konstadinidis_2006_real_3x1.pdf`
+(156,058 bytes). The arXiv abstract page reads "assumed 1991-2003 license"
 (https://arxiv.org/abs/math/0410481v3, read 2026-10-02): arXiv's
 assumed license, every other right reserved.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

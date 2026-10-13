@@ -97,10 +97,7 @@ below) and the one-off audits are not gate legs: nothing in the gate, the hooks,
 or the merge path runs them.
 
 Root pytest discovery is limited to `tests/` and `tools/`, including package
-doctests; it does not collect mathematical evidence or campaign scripts. The
-station deployment validator, `campaign/scripts/validate_stations.py`, runs
-separately under the campaign instructions. Neither pytest nor the repository
-gate executes it.
+doctests; it does not collect mathematical evidence.
 
 - `--lean` always runs the complete Lean gate and, when it passes, refreshes the
   validated-tree receipt.
@@ -431,10 +428,10 @@ on findings (`path:line: message` on stdout, advisory notes on stderr):
    including plain cross-root links between `wiki/` and `docs/`. External URLs,
    anchors, and code-masked text are out of scope; absolute paths are findings.
    Wikilinks belong to the wikilink sweep.
-2. Every wikilink under the four wiki roots (`wiki/`, `library/`, `docs/` and
-   `campaign/guides/`) resolves to a page or asset -- `wiki lint` is blind to
-   directory-form targets that never arrive, so this sweep owns them;
-   code-masked and placeholder targets never count.
+2. Every wikilink under the three wiki roots (`wiki/`, `library/` and `docs/`)
+   resolves to a page or asset -- `wiki lint` is blind to directory-form targets
+   that never arrive, so this sweep owns them; code-masked and placeholder
+   targets never count.
 3. Generated files regenerate to an empty diff: the ledger and the standing
    view, each reported as missing or stale by name. The ledger scan's own
    findings surface here too: malformed claim frontmatter and, inside
@@ -577,7 +574,7 @@ available to read-only reference/display inspection. The native gate covers the
 accepted native closure, compiler-assumed proofs included: the audit
 re-evaluates every compiler axiom on each run under [[compiler_trust]].
 
-The four wiki roots validate page names by the same rules, `ascii` and
+The three wiki roots validate page names by the same rules, `ascii` and
 `identifier` in each root's `.wiki/settings.json` naming block. The mathematics
 and library roots allow `.` in a name, because the wiki tool validates a
 non-Markdown page (a held PDF, an evidence program) by its full file name,
@@ -672,7 +669,4 @@ it after `git lfs install`; any other hook it does not own is refused, never
 overwritten. A linked worktree shares the clone's common Git hooks, so
 installation affects every checkout in that clone. Consult `tools/README.md` for
 the supported publication policy and invocation; a local hook complements review
-and does not make ordinary documentation timeless by itself. The one tracked
-file directly under `.fractal/`, the project's settings file
-`.fractal/.settings.json` (the shared project-wiki folder, `docs`), passes the
-guard; every other path directly under `.fractal/` is a runtime record.
+and does not make ordinary documentation timeless by itself.

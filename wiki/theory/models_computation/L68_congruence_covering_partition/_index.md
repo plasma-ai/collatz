@@ -452,7 +452,7 @@ affine step identity (see [_proof.md](_proof.md)); the per-k automaton and
 threshold content is finite machine data, not a theorem quantified over
 k. No closed form is known for the |ND_k|min growth (see the
 [[research/models_computation/congruence_covering_partition_l68/doors/ndk_growth_law/_index|ndk_growth_law]]
-door); the symbolic shelf holds the Ostrowski-automata line — [[../library/hieronymi_terry_2014_ostrowski_addition_automata/_index|the Hieronymi-Terry adder]] and [[../library/hieronymi_2021_decidability_sturmian_words/_index|the Sturmian decidability layer]] — as held inputs for that door, not grounding consumed by
+door); the symbolic shelf lists the Ostrowski-automata line — [[../library/hieronymi_terry_2014_ostrowski_addition_automata/_index|the Hieronymi-Terry adder]] (carded) and [[../library/hieronymi_2021_decidability_sturmian_words/_index|the Sturmian decidability layer]] (held) — as inputs for that door, not grounding consumed by
 this page. No Lean declaration exists for this claim in this tree.
 
 ## Roadmap

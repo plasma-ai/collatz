@@ -86,9 +86,9 @@ rigidity holds the back half's rigidity object at tier 0 on the 3n+1
 diagonal, independent of any citation check]].
 
 **Consistency and the sweep.** Two checks agree.
-[[../library/bell_lagarias_2014_genfun_natural_boundaries/bell_lagarias_2014_genfun_natural_boundaries.pdf|Bell-Lagarias
-2015 (held arXiv v1) cite Lagarias 1990 (their ref. 14) and still state the
-section-7 forward-orbit rationality problem as open]] -- consistent
+Bell-Lagarias
+2015 (arXiv v1) cite Lagarias 1990 (their ref. 14) and still state the
+section-7 forward-orbit rationality problem as open -- consistent
 with the prior art stopping short of the front half. And the door's
 second task, the post-2015 novelty sweep for a section-7 resolution,
 stands re-run and negative: no theorem-grade published resolution of
@@ -107,7 +107,7 @@ any external claim of the resolution.
 two recorded tasks and its fence (no outcome demotes the claim);
 [_proof.md](../../../../../../theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof.md)'s attribution section with its
 pre-declared novelty line; the claim statement's uniform
-(a, k, sigma) scope; the Bell-Lagarias shelf copy for the consistency
+(a, k, sigma) scope; the Bell-Lagarias copy read for the consistency
 check. Lagarias 1990 itself is tier-0 literature context -- read
 from the held journal scan on its library card, whose claims-checked
 read covers Theorem 2.1, the p. 37 dichotomy and Cor. 2.1b with its

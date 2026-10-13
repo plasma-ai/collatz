@@ -8,20 +8,18 @@ desc: |
   the continued fraction in parallel (Theorem 2.2), a Walnut
   implementation for quadratic irrationals, and applications to
   repetition thresholds, rich words, antisquares and Lucas words; the
-  thesis behind the held slide deck and the 2021 paper. UWSpace PDF held;
+  thesis behind the slide deck and the 2021 paper. UWSpace PDF read;
   Theorem 1.3 and Chapter 2 claims checked.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-22T07:21:13Z
-updated: 2026-10-07T10:34:23Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Baranwal (2020): Decision Algorithms for Ostrowski-Automatic Sequences (thesis)
 
 [[_index|..]]
-
-[[baranwal_2020_ostrowski_decision_algorithms_thesis/baranwal_2020_ostrowski_decision_algorithms_thesis.pdf|baranwal_2020_ostrowski_decision_algorithms_thesis.pdf]]: ...
 
 ***
 
@@ -34,7 +32,7 @@ name Jeffrey Shallit as supervisor and Jason Bell and Eric Blais as readers. The
 thesis is deposited in UWSpace, the University of Waterloo's repository, as item
 `9b25240e-3e35-4074-8bcf-08a9d7e7c048`, handle
 [10012/15845](https://hdl.handle.net/10012/15845), date issued 13 May 2020. The
-held file is the repository's PDF, fetched from
+file read is the repository's PDF, fetched from
 `https://uwspace.uwaterloo.ca/bitstreams/309ba7a9-9627-417e-99f5-413eb30a0fa9/download`:
 65 letter-size PDF pages with a text layer, pdfTeX. Pages i–ix carry the title
 page, the author's declaration, the abstract, the acknowledgements, the
@@ -42,9 +40,12 @@ dedication, the table of contents and the lists of figures and tables; pages
 1–56 carry the five chapters (1 Introduction, page 1; 2 Theoretical Framework,
 9; 3 Implementation Details, 17; 4 Applications, 22; 5 Open Problems, 45) and
 the references [1]–[59] (52–56). The title page prints "© Aseem Raj Baranwal
-2020"; no license notice is printed. Held as
-[baranwal_2020_ostrowski_decision_algorithms_thesis.pdf](baranwal_2020_ostrowski_decision_algorithms_thesis.pdf):
-1,369,987 bytes.
+2020"; no license notice is printed. The copy read was
+`baranwal_2020_ostrowski_decision_algorithms_thesis.pdf`
+(1,369,987 bytes).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -226,8 +227,7 @@ or the paper for any statement, recording that the deck's statements have
 not been matched to the thesis's numbered theorems; the thesis's own
 statements on the adder and the decision procedure are the ones digested
 above. The bundle hooks are unchanged and prospective: the same L229 and
-L68 doors that the held
-[[hieronymi_terry_2014_ostrowski_addition_automata/_index|Hieronymi–Terry (2015)]]
+L68 doors that the [[hieronymi_terry_2014_ostrowski_addition_automata/_index|Hieronymi–Terry (2015)]]
 and [[hieronymi_2021_decidability_sturmian_words/_index|Hieronymi et al. (2024)]]
 cards link, with no page consuming any member of the bundle; the thesis
 cites Hieronymi and Terry (its [31], page 10) for the recognizability of
@@ -237,8 +237,7 @@ addition when α is quadratic, the case its Chapter 3 implements.
 its two conventions and Examples 2.1 and 2.2 (pages 9–10); Theorem 2.1
 with Figure 2.1 (page 11); the adder's input convention, state set and
 invariant (2.1) (page 12); and Theorem 2.2 with Figure 2.2 (page 13) were
-read clause by clause on the page images and in the text layer of the held
-file. The transition law (2.3), the state elimination and Figure 2.3
+read clause by clause on the page images and in the text layer of the file. The transition law (2.3), the state elimination and Figure 2.3
 (pages 15–16) and the implementation's restriction to quadratic α (pages
 17–18) were read the same way, as the exposition those statements' use
 depends on; the recurrences (1.1)–(1.2) (page 4), Definitions 1.1–1.4 and

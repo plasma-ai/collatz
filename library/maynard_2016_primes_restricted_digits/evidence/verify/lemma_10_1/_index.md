@@ -41,8 +41,8 @@ from the held PDF's digest, dropped from the source card's provenance line:
   lines 341–347, as `_index.md.lines-341-347.txt`: the assessed surfaces are
   the 71-byte citation within line 342 and the notice at lines 345–347.
 
-The primary is the [held
-PDF](../../../maynard_2016_primes_restricted_digits.pdf) on the [source
+The primary is the held
+PDF on the [source
 card](../../../_index.md); the reviewer rendered and read only its PDF pages 1,
 5, 6 and 33. The reviewer also read holding-policy lines 971–1014 of
 `library/_index.md` and the repository's operating and policy pages at

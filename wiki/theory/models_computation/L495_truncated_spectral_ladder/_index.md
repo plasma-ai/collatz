@@ -237,7 +237,8 @@ claim in this tree.
   Standing left only its checker and engine there.
 - [ ] Identify sup_E r_E --
   [[research/models_computation/truncated_spectral_ladder_l495/doors/close_the_sup/_index|close_the_sup]]
-  (dormant); the matrix-cocycles shelf holds [[../library/hare_morris_sidorov_theys_2011_finiteness_counterexample/_index|the JSR finiteness counterexample]] and [[../library/morris_2011_mather_sets_jsr/_index|the Mather-set structure theory]] as held inputs for that program, unconsumed here.
+  (dormant); the matrix-cocycles shelf lists
+  [[../library/hare_morris_sidorov_theys_2011_finiteness_counterexample/_index|the JSR finiteness counterexample]] and [[../library/morris_2011_mather_sets_jsr/_index|the Mather-set structure theory]] as carded inputs for that program, unconsumed here.
 - [ ] Carry the per-rung gap to the true aperiodic words --
   [[research/models_computation/truncated_spectral_ladder_l495/doors/transfer_the_gap/_index|transfer_the_gap]]
   (dormant).

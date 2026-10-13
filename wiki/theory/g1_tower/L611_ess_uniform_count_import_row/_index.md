@@ -4,14 +4,15 @@ desc: |
   L611 (the ESS/Evertse-Győry uniform-count import row): the
   coefficient-uniform bound for nondegenerate solutions of a linear
   equation in a finite-rank multiplicative group, with the exact
-  exp((6n)^(3n)(r+1)) constant, held library sources, a primary-source
-  transcription, and the bridge-count specialization constants.
-  Imported as published; no height or location bound. Map: none.
+  exp((6n)^(3n)(r+1)) constant, carded library sources, a
+  primary-source transcription, and the bridge-count specialization
+  constants. Imported as published; no height or location bound.
+  Map: none.
 tags: []
 sources:
-  - "J.-H. Evertse, H. P. Schlickewei, W. M. Schmidt, Linear equations in variables which lie in a multiplicative group, Annals of Mathematics 155 (2002), 807-836, Theorem 1.1; held on the library card evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group"
-  - "J.-H. Evertse, K. Gyory, On the numbers of solutions of weighted unit equations, Compositio Mathematica 66 (1988), 329-354, Theorem 1 for G^n with G a finitely generated subgroup of F^*; held on the library card evertse_gyory_1988_weighted_unit_equations"
-  - "J.-H. Evertse, Linear equations with unknowns from a multiplicative group whose solutions lie in a small number of subspaces, arXiv:math/0312235v1, p. 2; self-citation carrier held on the library card evertse_2004_multiplicative_group_subspaces"
+  - "J.-H. Evertse, H. P. Schlickewei, W. M. Schmidt, Linear equations in variables which lie in a multiplicative group, Annals of Mathematics 155 (2002), 807-836, Theorem 1.1; carded on the library card evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group"
+  - "J.-H. Evertse, K. Gyory, On the numbers of solutions of weighted unit equations, Compositio Mathematica 66 (1988), 329-354, Theorem 1 for G^n with G a finitely generated subgroup of F^*; carded on the library card evertse_gyory_1988_weighted_unit_equations"
+  - "J.-H. Evertse, Linear equations with unknowns from a multiplicative group whose solutions lie in a small number of subspaces, arXiv:math/0312235v1, p. 2; self-citation carrier carded on the library card evertse_2004_multiplicative_group_subspaces"
 id: L611
 statement: |
   THE ESS/E-G UNIFORM-COUNT IMPORT. Let `K` be an algebraically closed
@@ -62,12 +63,11 @@ and planted wrong-sign/rank controls.
 
 ## Primary transcription and seam audit
 
-The held PDF is
+The PDF read was
 `library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf`,
-the authors' preprint of the Annals paper, paginated 1–33 and carrying
-no journal pagination, held with its provenance line on
-[[../library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|its library card]].
-On its page 2 (PDF page 2), Theorem 1.1 reads:
+the authors' preprint of the Annals paper, paginated 1–33 and carrying no
+journal pagination, carded with its provenance line on
+[[../library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|its library card]]. On its page 2 (PDF page 2), Theorem 1.1 reads:
 
 > “Suppose Γ has finite rank r. Then the number A(a₁,…,aₙ;Γ) of
 > non-degenerate solutions x∈Γ of equation (1.1) satisfies the estimate”
@@ -123,16 +123,16 @@ them from L580(b)'s bridge identity, rather than hidden in the import.
 
 ## Sources and provenance
 
-All three sources are held on their library cards, each with its
-provenance line:
+All three sources are carded in the library, each with its provenance line:
 [[../library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|Evertse–Schlickewei–Schmidt 2002]],
 [[../library/evertse_gyory_1988_weighted_unit_equations/_index|Evertse–Győry 1988]],
-and [[../library/evertse_2004_multiplicative_group_subspaces/_index|Evertse 2004]]
+and
+[[../library/evertse_2004_multiplicative_group_subspaces/_index|Evertse 2004]]
 (the self-citation carrier).  `evidence/main.py` does not read the PDFs.
 
 L591 is a discipline model only, not a mathematical dependency.  Its
 non-author audit adjudicated that row refuted as stated while preserving
-the held-source and specialization-checking clauses copied here; none of
+the source and specialization-checking clauses copied here; none of
 L591's mathematical assertions is consumed.
 
 The imported theorems themselves are not proved or numerically tested by
@@ -225,7 +225,7 @@ its run sheet are filed there. The tier rests on the grade of that report
 by a separately spawned fresh-context grader (Claude Fable 5.1;
 `grade.md`), distinct from the author and the reviewer: PASS, asserting
 tier 1 after re-deriving the transcription, the carrier seam and the
-`B_W` substitution against the held sources and rerunning every leg, in
+`B_W` substitution against the sources and rerunning every leg, in
 force under five refiling conditions that this filing meets; the
 reviewer's model is not disclosed.  The commission gave the reviewer the
 whole card at the pin, so its Current standing, Roadmap and How-to-verify
@@ -286,7 +286,7 @@ in this corpus.
 
 ## Roadmap
 
-- [x] Primary ESS transcription, carrier reconciliation, held sources,
+- [x] Primary ESS transcription, carrier reconciliation, carded sources,
   specialization constants, and runnable seam checks assembled.
 - [x] Statement repair per the batch verification verdict (by the owner):
   the carrier's eq (1.3) index-set seam disclosed in place of the false
@@ -296,17 +296,20 @@ in this corpus.
   refutation-failed under the batch dependency-ordered post-repair pass
   at the pin of 2026-07-30T23:11:06Z, graded PASS with tier 1 asserted by
   a separately spawned grader (`depends_on` is empty, so no premise tier
-  gated the filing); the report, the reviewer's leg with its run sheet
-  and inputs, the grade, and a non-author grader's countersign of the
-  earlier booking are retained under
-  `evidence/verify/refutation_review/`.
+  gated the filing); the report, the reviewer's leg with its run sheet,
+  the grade, and a non-author grader's countersign of the earlier booking
+  are retained under `evidence/verify/refutation_review/`. The leg's three
+  text inputs left the tree on 2026-10-13 with the papers they extract,
+  so the leg is marked historical as of 2026-09-18; the grade's third
+  refiling condition, a leg runnable from the repository, was met when the
+  record was filed.
 - [ ] A further review cycle itemizes the four checklist patterns added
   to `docs/verification.md` after the pin (extremal claims in the
   claim's own units, a composition inherits its unproved premises,
   verifier quotations are claims, a cache-reading gate is defective),
   which the grade checked itself and names as an observation, not a
   condition.
-- [x] The Evertse–Győry and Evertse 2004 sources are held on their
+- [x] The Evertse–Győry and Evertse 2004 sources are carded on their
   library cards beside the ESS primary.
 
 **Next:**

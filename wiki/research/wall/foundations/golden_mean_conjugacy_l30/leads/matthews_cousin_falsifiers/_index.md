@@ -2,7 +2,7 @@
 name: research/wall/foundations/golden_mean_conjugacy_l30/leads/matthews_cousin_falsifiers
 desc: |
   Open lead: the cousin falsifiers pin to citations checked against
-  the bibliography and the held PDFs (tier-0 context, not corpus-grade
+  the bibliography and the PDFs read (tier-0 context, not corpus-grade
   verification) -- Matthews-Watts 1984 (Acta Arith. 43: the a.e.
   model, strong mixing on Z_d, conditional growth under uniform
   distribution mod d) and Matthews-Leigh 1987 (J. Number Theory 25:
@@ -10,8 +10,8 @@ desc: |
   similar for Example 2, whose regular behavior violates the
   expected uniformity) -- a theorem-grade falsifier of
   a.e.-to-pointwise transfer, sharper than the conjectural 5x+1
-  display. Both papers are held on their cards (both claims
-  checked).
+  display. Both papers are carded (both claims checked); the
+  Matthews-Watts PDF is held.
 tags: []
 sources: []
 research_state: candidate
@@ -32,7 +32,7 @@ updated: 2026-10-07T22:38:15Z
 almost-everywhere-to-pointwise transfer is FALSE at cousins, and
 provably so. The two assertions pin to distinct sources, each
 checked against the annotated bibliography on the corpus shelf and
-the publisher's abstract, and both papers are read on their held
+the publisher's abstract, and both papers are read on their
 PDFs (Matthews-Leigh claims checked, Matthews-Watts claims checked
 for Theorem 3, proofs unverified) -- tier-0 context, not
 corpus-grade verification: Matthews-Watts supply the a.e. model,
@@ -61,9 +61,9 @@ of the conjectural 5x+1 display. Supporting Markov-chain frame:
 G. M. Leigh, "A Markov process underlying the generalized Syracuse
 algorithm", Acta Arithmetica 46 (1986), 125-143 (MR 87i:11099). All
 three pin against
-[[../library/lagarias_2003_annotated_bibliography_1/lagarias_2003_annotated_bibliography_1.pdf|the
+the
 shelf's Lagarias annotated bibliography, part I -- entries 123, 122,
-and 114 respectively]].
+and 114 respectively.
 
 **What this upgrades.** The corpus's other falsifier for
 a.e.-transfer instruments is conjectural: the believed-divergent
@@ -98,9 +98,9 @@ ergodicity on
 [[../library/matthews_watts_1984_generalized_syracuse/_index|its card]]
 (claims checked for Theorem 3), cataloged under 2-adic and symbolic
 dynamics with the caution that integers are Haar-null
-([[../library/collatz|the Collatz catalog]]), the annotated
-bibliography that pins the entries above, and the Matthews-Leigh
-paper on
+([[../library/collatz|the Collatz catalog]]); the annotated
+bibliography that pins the entries above and the Matthews-Leigh
+paper are carded, the latter on
 [[../library/matthews_leigh_1987_generalized_syracuse_fqx/_index|its
 card]] (publisher's open-archive PDF, claims checked there on pages
 274-278, proofs unverified; the divergent trajectories are its
@@ -110,8 +110,9 @@ similar); Leigh's Acta Arithmetica 46 (1986) paper is not held.
 
 **Upgrade condition.** Verify the two Matthews sources at corpus
 grade -- the pinned citations locate them but do not meet this bar:
-both PDFs are held on their cards; read the divergent-trajectory
-constructions (Matthews-Leigh, Examples 1 and 2, pages 275-278).
+both papers are carded and the Matthews-Watts PDF is held; read the
+divergent-trajectory constructions (Matthews-Leigh, Examples 1
+and 2, pages 275-278).
 Then file with a falsifier table -- each in-corpus a.e.-grade
 instrument against whether it distinguishes the cousins. Kill
 condition: if the cousins' non-convergent residue frequency depends

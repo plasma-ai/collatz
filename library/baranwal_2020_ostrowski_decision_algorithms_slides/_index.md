@@ -6,27 +6,25 @@ desc: |
   a 47-frame slide deck (University of Waterloo, supervised by Jeffrey
   Shallit; PDF dated 30 July 2020) on the project published as
   Baranwal–Schaeffer–Shallit (2021) and as Baranwal's MMath thesis of the
-  same title, held and carded separately; the paper is not held. States
+  same title, carded separately; the paper is not held. States
   the nine-state Ostrowski adder and three word-combinatorics applications.
-  Author's file held; claims checked, proofs not verified.
+  Author's file read; claims checked, proofs not verified.
 tags: []
 sources: []
 license: unstated
 created: 2026-09-22T05:58:28Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Baranwal (2020): Decision Algorithms for Ostrowski-Automatic Sequences (slides)
 
 [[_index|..]]
 
-[[baranwal_2020_ostrowski_decision_algorithms_slides/baranwal_2020_ostrowski_decision_algorithms_slides.pdf|baranwal_2020_ostrowski_decision_algorithms_slides.pdf]]: ...
-
 ***
 
 ## Source and access
 
-The held file is the slide deck posted at
+The copy read is the slide deck posted at
 `https://aseemrb.me/assets/pdf/Ostrowski-Decision-Algorithms.pdf` on the
 author's page, fetched: 123 PDF pages in slide format (128 mm by
 96 mm), the overlays of 47 numbered frames ("1/47" to "47/47"), with a text
@@ -34,19 +32,21 @@ layer. The title frame reads "Decision Algorithms for Ostrowski-Automatic
 Sequences, Aseem Baranwal, Supervised by Jeffrey Shallit, School of Computer
 Science, University of Waterloo", and the PDF's creation date is 30 July
 2020. It is not Baranwal's MMath thesis of the same title (University of
-Waterloo, 2020), which is held and carded at
+Waterloo, 2020), which is carded at
 [[baranwal_2020_ostrowski_decision_algorithms_thesis/_index|Baranwal (2020, thesis)]],
 and not the Theoretical Computer Science paper. No license notice is
-printed. Held as
-[baranwal_2020_ostrowski_decision_algorithms_slides.pdf](baranwal_2020_ostrowski_decision_algorithms_slides.pdf):
-915,781 bytes. The slides have no publisher and no terms page; the term is
+printed. The copy read was
+`baranwal_2020_ostrowski_decision_algorithms_slides.pdf`
+(915,781 bytes). The slides have no publisher and no terms page; the term is
 unstated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
-The deck is the author's talk on the project of the held
-[[baranwal_2020_ostrowski_decision_algorithms_thesis/_index|Baranwal (2020, thesis)]]
-and of the unheld
+The deck is the author's talk on the project of the
+[[baranwal_2020_ostrowski_decision_algorithms_thesis/_index|Baranwal (2020, thesis)]] and of the unheld
 [[baranwal_schaeffer_shallit_2021_ostrowski_automatic/_index|Baranwal–Schaeffer–Shallit (2021)]]
 paper. Frames are cited below by their printed number, with the file page of
 the frame's complete overlay in parentheses: a frame built up in steps
@@ -196,8 +196,7 @@ is the paper's card, which names the thesis as its open surrogate, and
 [[baranwal_2020_ostrowski_decision_algorithms_thesis/_index|Baranwal (2020, thesis)]]
 is the thesis's card; this deck is a talk on the same project. Its hooks
 are the Ostrowski bundle's,
-prospective: the same L229 and L68 doors that the held
-[[hieronymi_terry_2014_ostrowski_addition_automata/_index|Hieronymi–Terry (2015)]]
+prospective: the same L229 and L68 doors that the [[hieronymi_terry_2014_ostrowski_addition_automata/_index|Hieronymi–Terry (2015)]]
 and [[hieronymi_2021_decidability_sturmian_words/_index|Hieronymi et al. (2024)]]
 cards link, with no page consuming any member of the bundle. What the deck
 adds to the bundle is the compact form of the general adder, nine states

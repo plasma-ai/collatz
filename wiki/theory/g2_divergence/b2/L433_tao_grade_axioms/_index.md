@@ -90,7 +90,7 @@ constraint atlas. The statistics-only interface of
 [[theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]] (Ax1 counting, Ax2
 branch geometry, Ax3 itinerary equidistribution) carries no 3-adic
 structure, and Tao's almost-bounded-values mechanism (arXiv 1909.03562;
-[[../library/tao_2019_almost_all_orbits/_index|the analytic shelf's held Tao card
+[[../library/tao_2019_almost_all_orbits/_index|the analytic shelf's Tao card
 grounds the mechanism this layer axiomatizes -- the method modeled,
 not a proof dependency]])
 consumes exactly such structure: Syracuse random variables are residues
@@ -108,7 +108,7 @@ verdicts, and the boundary consequences are the downstream claims of the
 cluster (filed beside this one in b2/).
 
 **Source-use scope.** The [[../library/tao_2019_almost_all_orbits/character_sum_scope|Tao character-sum scope map]]
-pins the held arXiv:1909.03562v7 statements and source-object definitions.
+pins the arXiv:1909.03562v7 statements and source-object definitions.
 Ax4/Ax5 remain this corpus's interface; they are not axioms stated by Tao.
 The source clauses are author claims checked, with proofs unverified. That
 reading does not verify the class consequences or the mechanism transfer.

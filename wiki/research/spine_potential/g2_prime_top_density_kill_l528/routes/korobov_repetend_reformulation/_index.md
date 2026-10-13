@@ -95,7 +95,7 @@ nothing by itself:
 
 - **Prime powers p^α** — Korobov (above): nontrivial only past
   exp((log m)^{2/3})-scale exponent windows, with the γ edition
-  discrepancy flagged (both held 1972 editions print γ = 1/(3·10⁶); see
+  discrepancy flagged (both 1972 editions print γ = 1/(3·10⁶); see
   the card check above).
 - **Smooth 2^a·3^b (and 3^α as the b-pure case)** — Vandehey
   (arXiv:1606.07911, read at source): the modulus-descent

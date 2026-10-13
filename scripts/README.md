@@ -38,7 +38,6 @@ uv run --no-sync pre-commit install
 uv run --no-sync wiki config --path wiki
 uv run --no-sync wiki config --path library
 uv run --no-sync wiki config --path docs
-uv run --no-sync wiki config --path campaign/guides
 uv run --no-sync collatz gate
 ```
 

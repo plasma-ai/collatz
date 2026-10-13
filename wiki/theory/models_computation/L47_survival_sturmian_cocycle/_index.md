@@ -194,7 +194,7 @@ in (i) does consume it, as the review's first finding records, and growth-rate
 and spectral consequences that need it live behind the
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/_index|exact_rate]]
 door and in the claims cited above; the
-matrix-cocycles shelf holds [[../library/hare_morris_sidorov_theys_2011_finiteness_counterexample/_index|the JSR finiteness counterexample]] and [[../library/morris_2011_mather_sets_jsr/_index|the Mather-set structure theory]] as held inputs for that door, not grounding consumed by this proof. No Lean declaration exists
+matrix-cocycles shelf lists [[../library/hare_morris_sidorov_theys_2011_finiteness_counterexample/_index|the JSR finiteness counterexample]] and [[../library/morris_2011_mather_sets_jsr/_index|the Mather-set structure theory]] as carded inputs for that door, not grounding consumed by this proof. No Lean declaration exists
 for this claim in this tree.
 
 ## Roadmap

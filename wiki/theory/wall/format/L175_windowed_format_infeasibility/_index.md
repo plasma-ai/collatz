@@ -107,8 +107,7 @@ operator T_q -- not about integer orbits, and inherits L160's calibration
 reading: nothing here claims a growth floor at exponent 0.61 for any object. The
 Krasikov-Lagarias comparison in consequence (iii) is arithmetic against the
 constant as printed, to seven decimal places, in the k = 3 row of their Table 2
-([[../library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2|the
-held Krasikov-Lagarias preprint's Table 2 page supplies the printed level-3
+([[../library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2|the Krasikov-Lagarias preprint's Table 2 page supplies the printed level-3
 gamma, a numerical lower bound that the paper takes for k <= 9 from earlier
 work]] — a comparison input, not a proof dependency); a tree-internal
 certified version of that separation would need a certified lower bound on the

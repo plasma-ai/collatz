@@ -13,14 +13,12 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-07T19:38:08Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Morse–Hedlund (1938): Symbolic dynamics
 
 [[_index|..]]
-
-[[morse_hedlund_1938_symbolic_dynamics/morse_hedlund_1938_symbolic_dynamics.pdf|morse_hedlund_1938_symbolic_dynamics.pdf]]: ...
 
 [[morse_hedlund_1938_symbolic_dynamics/theorem_7_4|theorem_7_4]]: Theorem 7.4 (page 830): a non-periodic trajectory involving mu
 generating symbols has P(n) >= n + mu - 1 for its number P(n) of
@@ -43,14 +41,17 @@ Internet Archive's microfilm digitization of the issue, item
 [sim_american-journal-of-mathematics_1938-10_60_4](https://archive.org/details/sim_american-journal-of-mathematics_1938-10_60_4)
 ("American Journal of Mathematics 1938-10: Vol 60 Iss 4"; the article is
 PDF pages 43–94 of the 187-page issue file). Those page objects were copied
-unchanged into a separate file of 52 pages. Held as
-[morse_hedlund_1938_symbolic_dynamics.pdf](morse_hedlund_1938_symbolic_dynamics.pdf):
-9,485,897 bytes. The issue file it was cut from is not held:
+unchanged into a separate file of 52 pages. The copy read was
+`morse_hedlund_1938_symbolic_dynamics.pdf`
+(9,485,897 bytes). The issue file it was cut from is not held:
 `sim_american-journal-of-mathematics_1938-10_60_4.pdf`, 33,836,163 bytes. The
 scan's OCR text layer garbles formulas; the statements below were read on the
 page images. The pages read carry no printed usage notice. The Crossref record
 carries no license field, and the publisher's page could not be read on
 2026-10-02 (DOI 10.2307/2371264); the term is unstated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 This card exists because the sequel
 [[morse_hedlund_1940_sturmian_trajectories/_index|Morse–Hedlund (1940)]]
@@ -155,8 +156,7 @@ and Greenfeld–Moreira–Zelmanov cite it as their [20] for a complexity
 function being either bounded or at least n + 1, as recorded on
 [[greenfeld_moreira_zelmanov_2024/_index|their card]]. The
 textbook form for one-sided words is Theorem 1.3.13 of Lothaire's
-chapter 1, cited and held, unread, on
-[[lothaire_2002_algebraic_combinatorics_words/_index|the Lothaire card]].
+chapter 1, cited, unread, on [[lothaire_2002_algebraic_combinatorics_words/_index|the Lothaire card]].
 
 **Read status: claims checked.** The definitions of § 2 (page 817), the
 recurrency function, Theorems 7.1–7.3, Lemma 7.1 and the Corollary

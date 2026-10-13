@@ -9,42 +9,36 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T22:30:46Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Kontorovich–Lagarias (2009): Stochastic Models for the 3x + 1 and 5x + 1 Problems
 
 [[_index|..]]
 
-[[kontorovich_lagarias_2009_stochastic_models/kontorovich_lagarias_2009_stochastic_models.pdf|kontorovich_lagarias_2009_stochastic_models.pdf]]: ...
-
-[[kontorovich_lagarias_2009_stochastic_models/rrw_statement_locators|rrw_statement_locators]]: Page locators for the Section 4 RRW statements in the held
-Kontorovich–Lagarias survey (Definitions 2.4–2.5, the RRW model,
-Theorems 4.1–4.4 and the two-segment prediction), each restated in the
-corpus's words with only its defining formula quoted, and the open
-construction and application dependencies.
+[[kontorovich_lagarias_2009_stochastic_models/rrw_statement_locators|rrw_statement_locators]]: Page locators for the Section 4 RRW statements in the Kontorovich–Lagarias
+survey (Definitions 2.4–2.5, the RRW model, Theorems 4.1–4.4 and the
+two-segment prediction), each restated in the corpus's words with only its
+defining formula quoted, and the open construction and application
+dependencies.
 
 ***
 
-## Source
+## Identity of the copy read and page locations
 
-[[kontorovich_lagarias_2009_stochastic_models/kontorovich_lagarias_2009_stochastic_models.pdf|kontorovich_lagarias_2009_stochastic_models.pdf]] is the canonical source.
+The title page of the copy read names Alex V. Kontorovich and Jeffrey C.
+Lagarias, *Stochastic Models for the 3x + 1 and 5x + 1 Problems*. Its arXiv
+strip reads `arXiv:0910.1944v1 [math.NT] 11 Oct 2009`; the document date is
+October 7, 2009. This version read is distinct from the AMS 2010 publication
+attribution retained below; equivalence of their pagination is not assumed.
 
-## Held-copy identity and page locations
-
-The held title page names Alex V. Kontorovich and Jeffrey C. Lagarias,
-*Stochastic Models for the 3x + 1 and 5x + 1 Problems*. Its arXiv strip reads
-`arXiv:0910.1944v1 [math.NT] 11 Oct 2009`; the document date is October 7,
-2009. This held version is distinct from the AMS 2010 publication attribution
-retained below; equivalence of their pagination is not assumed.
-
-The unchanged PDF has 66 file pages. The held file is the arXiv v1 PDF,
+The unchanged PDF has 66 file pages. The copy read is the arXiv v1 PDF,
 fetched from `https://arxiv.org/pdf/0910.1944v1`; the copy's retrieval date was
-not recorded. That URL served the identical bytes on 2026-09-23 (UTC). Held as
-[kontorovich_lagarias_2009_stochastic_models.pdf](kontorovich_lagarias_2009_stochastic_models.pdf):
-823,579 bytes. The arXiv copy carries no printed usage notice; the arXiv listing
-states arXiv's nonexclusive distribution license, and no broader redistribution
-grant was verified.
+not recorded. That URL served the identical bytes on 2026-09-23 (UTC). The copy
+read was `kontorovich_lagarias_2009_stochastic_models.pdf`
+(823,579 bytes). The arXiv copy carries no printed usage notice; the arXiv
+listing states arXiv's nonexclusive distribution license, and no broader
+redistribution grant was verified.
 The visible page labels agree with one-based file pages 1, 10, and 23–26 at the
 following selected locations:
 
@@ -94,25 +88,39 @@ rrw_extremal_shapes lead runs Theorems 4.1-4.4's excursion laws and the
 two-segment extremal shape, an unproved prediction, at the p^{5/6} bar]], and
 [[../wiki/research/g0_cycles/difference_lattice_autocorrelation_l135/leads/sinai_structure_source/_index|L135's
 sinai_structure_source lead reads sec. 5.1's Structure Theorem restatement
-(Theorems 5.1-5.2) at the run-start rider]]. Beyond those it is held as the
+(Theorems 5.1-5.2) at the run-start rider]]. Beyond those it is carded as the
 literature home of the believed-divergence of 5x+1 that the corpus wields
-pervasively as falsifier discipline: [[../wiki/theory/g1_tower/_index|the g1 area chapter's
-graded scope bound rejects on sight any tower proof whose premises hold at the
-5x+1 cousin]],
-[[../wiki/research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|L180's
-mt1 door attaches the 5x+1 kill test to its residual route (d)]],
-[[../wiki/theory/g2_divergence/_index|the g2 chapter's Z_5 transport test declares any
-mechanism working verbatim over Z_5 dead on arrival]],
-[[../wiki/theory/wall/foundations/L65_shadow_episode_structure/_index|L65(iii)'s binding
-falsifier constraint]] with
-[[../wiki/theory/wall/foundations/L94_entry_chaining_rigidity/_index|L94's map-genericity
-control]] on the wall, and
-[[../wiki/theory/spine_potential/L142_syracuse_wedge_price/_index|L142's lemma-grade 5x+1
-reversal on the spine]] (the 3n-1 leg is priced separately by L143 and is not
-this paper's subject). Prospective:
+pervasively as falsifier discipline: [[../wiki/theory/g1_tower/_index|the g1
+area chapter's graded scope bound rejects on sight any tower proof whose
+premises hold at the 5x+1 cousin]],
+[[../wiki/research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|L180's mt1 door attaches the 5x+1 kill test to its residual route (d)]],
+[[../wiki/theory/g2_divergence/_index|the g2 chapter's Z_5 transport test
+declares any mechanism working verbatim over Z_5 dead on arrival]],
+[[../wiki/theory/wall/foundations/L65_shadow_episode_structure/_index|L65(iii)'s
+binding falsifier constraint]] with
+[[../wiki/theory/wall/foundations/L94_entry_chaining_rigidity/_index|L94's
+map-genericity control]] on the wall, and
+[[../wiki/theory/spine_potential/L142_syracuse_wedge_price/_index|L142's
+lemma-grade 5x+1 reversal on the spine]] (the 3n-1 leg is priced separately by
+L143 and is not this paper's subject). Prospective:
 [[../wiki/research/g0_cycles/m92_free_kills_l374/doors/m94_wide_cells/_index|L374's
 m94_wide_cells door asks for return-time mathematics on the residual's orbit
-statistics]] -- prospective use of this paper's toolbox by that approach. Map-convention
-caution (T vs C vs Syr) applies to every quoted constant.
+statistics]] -- prospective use of this paper's toolbox by that approach.
+Map-convention caution (T vs C vs Syr) applies to every quoted constant.
 
-Read status: claims checked, at lead grade only — eqs. 4.3-4.7 and Theorem 4.2 (RRW rate function and scaled stopping-time distribution, alpha range included) read from the held copy at L225's rrw_band_pricing lead; Theorems 5.1(iii) and 5.2 (the Structure Theorem restatement, sec. 5.1, pp. 28-29) read at L135's sinai_structure_source lead; Theorems 4.1-4.4 and the two-segment extremal shape (an unproved prediction, p. 26, its printed descent slope a misprint the lead corrects to -0.1438) quoted at L192's rrw_extremal_shapes lead, the theorems without page pins. All three are open leads whose upgrade computations have not run; proofs not verified (the paper attributes them to Lagarias-Weiss, held and claims checked on its card, and Kontorovich-Sinai, not held); the pervasive 5x+1 falsifier discipline consumes the paper's heuristic divergence prediction as attribution only, no theorem; nothing is consumed at warranted grade.
+Read status: claims checked, at lead grade only — eqs. 4.3-4.7 and Theorem 4.2
+(RRW rate function and scaled stopping-time distribution, alpha range included)
+read from the copy at L225's rrw_band_pricing lead; Theorems 5.1(iii) and
+5.2 (the Structure Theorem restatement, sec. 5.1, pp. 28-29) read at L135's
+sinai_structure_source lead; Theorems 4.1-4.4 and the two-segment extremal shape
+(an unproved prediction, p. 26, its printed descent slope a misprint the lead
+corrects to -0.1438) quoted at L192's rrw_extremal_shapes lead, the theorems
+without page pins. All three are open leads whose upgrade computations have not
+run; proofs not verified (the paper attributes them to Lagarias-Weiss, claims
+checked on its card, and Kontorovich-Sinai, not held); the pervasive 5x+1
+falsifier discipline consumes the paper's heuristic divergence prediction as
+attribution only, no theorem; nothing is consumed at warranted grade.
+
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.

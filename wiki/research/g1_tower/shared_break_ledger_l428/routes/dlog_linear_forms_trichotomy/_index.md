@@ -193,15 +193,15 @@ with room.
 
 The two-log constants are carried by a claim:
 [[theory/g1_tower/L591_linear_forms_import_row/_index|L591]] (C.1)–(C.3) carries
-Bugeaud–Laurent 1996 Thm 3 as a held primary (the Pink–Ziegler
+Bugeaud–Laurent 1996 Thm 3 as a carded primary (the Pink–Ziegler
 transcription
 ([[../library/pink_ziegler_2018_monatsh/theorem_2|their Theorem 2, a quotation of Bugeaud–Laurent's Corollary 1]])
-— their preprint display ([[../library/pink_ziegler_2018_monatsh/equation_8|(8)]])
-is the log isometry `ν_p(log_p ξ) = ν_p(ξ − 1)` for
-`|ξ − 1|_p < p^{−1/(p−1)}` making the cap literally a pole-repulsion
-radius — remains the corroborating transcription). Card cautions on that
-transcription (Pink–Ziegler carded from the preprint only, claims
-checked): for `p = 2` the proviso reads `ξ ≡ 1 mod 4`, and at
+— their preprint display
+([[../library/pink_ziegler_2018_monatsh/equation_8|(8)]]) is the log isometry
+`ν_p(log_p ξ) = ν_p(ξ − 1)` for `|ξ − 1|_p < p^{−1/(p−1)}` making the cap
+literally a pole-repulsion radius — remains the corroborating transcription).
+Card cautions on that transcription (Pink–Ziegler carded from the preprint only,
+claims checked): for `p = 2` the proviso reads `ξ ≡ 1 mod 4`, and at
 `ν_2(ξ − 1) = 1` the print gives only `≥`; display (8) is a property
 Pink–Ziegler recall from the literature ("see e.g. [15, Chapter 5.1]"),
 not a result of theirs, and "(8)" is the preprint's number, the journal's
@@ -210,7 +210,7 @@ Corollary 1 (as their Theorem 2), not Theorem 3 — L591's (C.1) is
 Theorem 3 with `g`, and L591 records that Corollary 1 replaces `g` by
 `p^f − 1`, so the transcription corroborates the Corollary 1 form; and
 whether Pink–Ziegler's statement is verbatim to the Bugeaud–Laurent print
-was not checked (the Bugeaud–Laurent card holds the primary). All three
+was not checked (the Bugeaud–Laurent card cites the primary). All three
 working constants are CONFIRMED against (C.2) as printed, at certified
 brackets (widths < 10⁻¹⁸), and all three are razor-thin: the exact range
 coefficient is `R = b'* − 1/ln 3 = 21300.1669…` (21,300 is the largest
@@ -335,7 +335,7 @@ pays visibly (`Δ_n ≈ (L3−1)·n ≈ 0.195·Q_n`), as only integrality kills 
 
 1. **The import row: LANDED.**
    [[theory/g1_tower/L591_linear_forms_import_row/_index|L591]] (tier read
-   live) carries all three legs with held primary sources — Matveev
+   live) carries all three legs with carded primary sources — Matveev
    via DLR (A.1)–(A.4), Yu/de Weger CWI-65 (B.2)–(B.3),
    Bugeaud–Laurent 1996 Thm 3 (C.1)–(C.3) — with the degenerate-case
    ledger and this route's consumption surface named as interface C2
@@ -383,7 +383,7 @@ reconciled against L591's carriers).** The p-adic cap family this
 route consumes has direct-source citable statements, located and
 cross-checked: (i) the first consequence of Yu's 2007 Main Theorem
 (page 190;
-[[../library/yu_2007_padic_logarithmic_forms_iii/_index|Forum Math. 19, 187–280; card claims checked for Section 1, Theorems I–II and Lemma 13.1's statement, proofs unread; publisher's PDF held]])
+[[../library/yu_2007_padic_logarithmic_forms_iii/_index|Forum Math. 19, 187–280; card claims checked for Section 1, Theorems I–II and Lemma 13.1's statement, proofs unread; publisher's PDF read]])
 in rational form, with two carriers named for it —
 Palojärvi–Seppälä, Int. J. Number Theory 19 (2023), 261–291
 (arXiv:2107.00971), Theorem A.2, which in fact restates the second

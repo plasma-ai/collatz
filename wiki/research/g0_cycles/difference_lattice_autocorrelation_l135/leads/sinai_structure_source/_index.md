@@ -4,7 +4,7 @@ desc: |-
   Open lead: a candidate printed source for L135's Part B run-start
   separation in the ergodic line -- Sinai's Structure Theorem realizes
   each Syracuse valuation word by a SINGLE arithmetic progression,
-  printed as Theorems 5.1(iii) and 5.2 of the held
+  printed as Theorems 5.1(iii) and 5.2 of the
   Kontorovich-Lagarias restatement. Run-start separation would be the
   all-ones specialization; that specialization and the Pi-domain
   reconciliation are not yet checked at source grade. The print covers
@@ -57,12 +57,12 @@ arXiv:math/0201102); A. V. Kontorovich and J. C. Lagarias,
 "Stochastic models for the 3x+1 and 5x+1 problems",
 arXiv:0910.1944, Theorems 5.1-5.2; A. Kontorovich and Ya. G. Sinai,
 "Structure theorem for (d,g,h)-maps", Bull. Braz. Math. Soc. (N.S.)
-33 (2002), no. 2, 213-224. The library holds the restatement:
-[[../library/kontorovich_lagarias_2009_stochastic_models/kontorovich_lagarias_2009_stochastic_models.pdf|the
-held Kontorovich-Lagarias scan prints both theorems in sec. 5.1
-(pp. 28-29), attributing them to Sinai and Kontorovich-Sinai]], on
+33 (2002), no. 2, 213-224. The restatement is carded on
 [[../library/collatz_stochastic_models|the stochastic-models
-shelf]]; the Sinai and Kontorovich--Sinai primary texts are not
+shelf]]: the
+Kontorovich-Lagarias scan prints both theorems in sec. 5.1
+(pp. 28-29), attributing them to Sinai and Kontorovich-Sinai; the
+Sinai and Kontorovich--Sinai primary texts are not
 held. On the corpus side the realizer content is carried at
 warranted grade in Syr convention:
 [[theory/spine_potential/L93_entry_sequence_realizer/_index|L93's Lemma V
@@ -106,7 +106,7 @@ class at the all-ones word is -1 mod 2^k: the one-line 2-adic
 computation against the printed n_0 / q_m data, plus the Pi-domain
 reconciliation (at the word (1)^(k-1) the theorem's modulus is
 6 * 2^(k-1) per eps, and the two eps-classes glue by CRT to exactly
-{z == -1 mod 2^k} on Pi). The held Kontorovich--Lagarias scan
+{z == -1 mod 2^k} on Pi). The Kontorovich--Lagarias scan
 suffices for the printed statement; on success, file the citation
 on L135 for positive starts prime to 3, with the remaining starts
 kept on L135's own computation. The Sinai primary text is absent from

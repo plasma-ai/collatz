@@ -171,7 +171,7 @@ Author-recorded (tier 0): no independent verification record (subject
 paths, UTC date, scope, verdict) is retained under `evidence/verify/`; the
 standing rests on the proof and evidence named here.
 
-**Literature.** Part (B)'s one printed input is shelf-held:
+**Literature.** Part (B)'s one printed input is carded on the shelf:
 [[../library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms shelf's
 Simons-de Weger card grounds Lemma 12, consumed as printed -- the
 linear-forms bound whose input heights depend on K alone, the fact

@@ -40,7 +40,7 @@ of 2026-09-11, with `.txt` appended to the Markdown filenames:
   lines 455–470, as `_index.md.lines-455-470.txt`: the assessed source-facing
   prefix is lines 455–466 and lines 467–470 are unassessed context.
 
-The primary is the [held PDF](../../../stewart_2013_divisors_lucas_lehmer.pdf)
+The primary is the held PDF
 on the [source digest](../../../_index.md); the examiner rendered and read only
 its PDF pages 1–4. The examiner also read holding-policy lines 971–1014 of
 `library/_index.md` and the repository's operating and policy pages at

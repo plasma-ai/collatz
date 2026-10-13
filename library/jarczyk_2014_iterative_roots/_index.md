@@ -10,27 +10,26 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Jarczyk (2014): Recent results on iterative roots
 
 [[_index|..]]
 
-[[jarczyk_2014_iterative_roots/jarczyk_2014_iterative_roots.pdf|jarczyk_2014_iterative_roots.pdf]]: ...
-
 ***
 
 ## Source
 
-[[jarczyk_2014_iterative_roots/jarczyk_2014_iterative_roots.pdf|jarczyk_2014_iterative_roots.pdf]] is the canonical source.
-
 The first page prints the DOI `10.1051/proc/201446005`
 (`https://doi.org/10.1051/proc/201446005`); the copy's URL and retrieval date
-were not recorded. Held as
-[jarczyk_2014_iterative_roots.pdf](jarczyk_2014_iterative_roots.pdf):
-491,261 bytes. Page 1 prints "© EDP Sciences, SMAI 2014"; no license is
+were not recorded. The copy read was
+`jarczyk_2014_iterative_roots.pdf`
+(491,261 bytes). Page 1 prints "© EDP Sciences, SMAI 2014"; no license is
 stated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

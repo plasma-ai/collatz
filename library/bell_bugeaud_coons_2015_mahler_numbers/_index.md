@@ -7,27 +7,28 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T19:21:22Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Bell–Bugeaud–Coons (2015): Diophantine approximation of Mahler numbers
 
 [[_index|..]]
 
-[[bell_bugeaud_coons_2015_mahler_numbers/bell_bugeaud_coons_2015_mahler_numbers.pdf|bell_bugeaud_coons_2015_mahler_numbers.pdf]]: ...
-
 ***
 
 Jason P. Bell, Yann Bugeaud, and Michael Coons, *Diophantine approximation of
 Mahler numbers*, Proceedings of the London Mathematical Society (3) **110**
 (2015), 1157–1206. [DOI](https://doi.org/10.1112/plms/pdv016).
-The statement source inspected is [arXiv:1307.4123v2](https://arxiv.org/abs/1307.4123v2),
-19 March 2015, [PDF](https://arxiv.org/pdf/1307.4123v2), rather than an assumed
-identical pagination of the journal text. No explicit redistribution license
-was established. Held as
-[bell_bugeaud_coons_2015_mahler_numbers.pdf](bell_bugeaud_coons_2015_mahler_numbers.pdf):
-534,982 bytes. The arXiv record names arXiv's non-exclusive distribution license
-(arXiv:1307.4123), every other right reserved.
+The statement source inspected is
+[arXiv:1307.4123v2](https://arxiv.org/abs/1307.4123v2), 19 March 2015,
+[PDF](https://arxiv.org/pdf/1307.4123v2), rather than an assumed identical
+pagination of the journal text. No explicit redistribution license was
+established. The copy read was `bell_bugeaud_coons_2015_mahler_numbers.pdf`
+(534,982 bytes). The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:1307.4123), every other right reserved.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 Read status: **claims checked** for the introductory definition of a Mahler
 number and Theorem 1.1 on manuscript pp. 1–2, Theorems 1.2 and 1.3 (pages

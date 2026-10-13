@@ -47,7 +47,7 @@ the second kind; the transplant decomposes componentwise:
   three-letter renewal law, effectivized at `L3` by L328); the missing
   half was the 2-adic coset factor. Attribution caution: the three gap
   theorem is carded unread at [[../library/slater_1967_pcps/_index|Slater (1967)]],
-  recorded only as the held Alessandri–Berthé survey states it; that
+  recorded only as the Alessandri–Berthé survey states it; that
   survey cites Florek's 1951 Colloq. Math. note as another proof, and the
   joint attribution "Florek–Slater" is unverified against either print.
 - **QRI-2 (the cluster pigeonhole — the frequency law proper).** While

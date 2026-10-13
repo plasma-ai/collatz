@@ -4,12 +4,12 @@ title: "Palojärvi–Seppälä (2022): A p-adic lower bound for a linear form in
 desc: |
   Palojarvi-Seppala (2022): explicit lower bound for the p-adic absolute
   value of a linear form in p-adic logarithms of rational numbers, by Pade
-  approximation -- a held candidate for p-adic caps, consumed by no claim.
+  approximation -- a carded candidate for p-adic caps, consumed by no claim.
 tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T22:28:32Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Palojärvi–Seppälä (2022): A p-adic lower bound for a linear form in logarithms
@@ -20,23 +20,22 @@ updated: 2026-10-07T22:28:32Z
 and the printed determinant formula, with unresolved normalization
 and boundary conventions kept explicit.
 
-[[palojarvi_seppala_2022_padic_linear_form/palojarvi_seppala_2022_padic_linear_form.pdf|palojarvi_seppala_2022_padic_linear_form.pdf]]: ...
-
 ***
 
 ## Source
 
-[[palojarvi_seppala_2022_padic_linear_form/palojarvi_seppala_2022_padic_linear_form.pdf|palojarvi_seppala_2022_padic_linear_form.pdf]] is the canonical source.
-
-The held copy identifies Neea Palojärvi and Louna Seppälä as its authors
+The copy read identifies Neea Palojärvi and Louna Seppälä as its authors
 and prints **arXiv:2107.00971v2 [math.NT], 18 May 2022** on its first page.
-Its public version reference is [arXiv:2107.00971v2](https://arxiv.org/abs/2107.00971v2).
-The PDF has 30 file pages; the inspected printed page numbers agree with
-the one-based file pages. Held as
-[palojarvi_seppala_2022_padic_linear_form.pdf](palojarvi_seppala_2022_padic_linear_form.pdf):
-344,457 bytes. The arXiv record names arXiv's non-exclusive distribution license
-(arXiv:2107.00971), every other right reserved. No other edition or erratum has
-been inspected.
+Its public version reference is
+[arXiv:2107.00971v2](https://arxiv.org/abs/2107.00971v2). The PDF has 30 file
+pages; the inspected printed page numbers agree with the one-based file pages.
+The copy read was `palojarvi_seppala_2022_padic_linear_form.pdf`
+(344,457 bytes). The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:2107.00971), every other right reserved. No other edition or
+erratum has been inspected.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

@@ -25,7 +25,7 @@ updated: 2026-10-07T22:29:16Z
 ***
 
 **Status: open.** Author-recorded navigation, its load-bearing quotes
-read off the live corpus pages and the held source; the literature
+read off the live corpus pages and the source PDF; the literature
 values are tier-0 context, and nothing here asserts standing.
 
 **Where it points.** Three cards in two areas -- this claim and
@@ -106,8 +106,8 @@ inequalities", Acta Arith. 109 (2003) 237-258 (arXiv:math/0205002)
 attribution to D. Applegate's numeric computation, pages 3-5 for the
 program, the appendix (pages 18-20) for the k = 2 difference
 inequalities and the L_2^EL program
-([[../library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|the
-held source on the analytic shelf]]).
+(the
+source carded on the analytic shelf).
 
 **Chains toward.** G2' via the bad-set size-floor ladder: a
 nonempty-B size floor is density ammunition for the top-density

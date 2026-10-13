@@ -1007,8 +1007,8 @@ incompatible.
 The classical Krasikov--Lagarias difference system handles this digit loss
 by retaining a minimum over the three lifts modulo \(3^k\) of the class
 modulo \(3^{k-1}\) that survives: Proposition
-2.1, equations (2.3)--(2.6), in
-`library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf`.
+2.1, equations (2.3)--(2.6), of the paper carded at
+`library/krasikov_lagarias_2003_bounds_difference_inequalities/`.
 Their Theorem 2.2 turns a feasible linear-program solution into an
 exponential lower bound only after the advanced terms are eliminated.  A
 guarded adaptation must re-derive difference inequalities carrying both

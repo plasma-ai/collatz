@@ -108,7 +108,7 @@ T^k(n) < n^theta for some k >= 0, with the endpoint excluded
 (claims checked; proof not verified)); the content of this claim is the
 axiomatic sufficiency, not the constants, and the classical results are
 cited only as comparison, never consumed
-(the stochastic-models shelf's held [[../library/terras_1976_stopping_time_problem/_index|Terras 1976]] and [[../library/korec_1994_density_estimate/_index|Korec 1994]] cards ground the comparison -- consistency-only, not proof dependencies).
+(the stochastic-models shelf's held [[../library/terras_1976_stopping_time_problem/_index|Terras 1976]] and carded [[../library/korec_1994_density_estimate/_index|Korec 1994]] cards ground the comparison -- consistency-only, not proof dependencies).
 
 **How to verify.** [_proof.md](_proof.md) is the complete argument,
 self-contained: three non-rational inputs (3^200 < 2^317, e > 2,

@@ -8,14 +8,12 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Alessandri–Berthe (1998): Three distance theorems and combinatorics on words
 
 [[_index|..]]
-
-[[alessandri_berthe_1998_three_distance_theorems/alessandri_berthe_1998_three_distance_theorems.pdf|alessandri_berthe_1998_three_distance_theorems.pdf]]: ...
 
 [[alessandri_berthe_1998_three_distance_theorems/evidence/_index|evidence/]]: Preserved source-facing examination records and their exact examined inputs.
 
@@ -24,10 +22,6 @@ including boundary-return counts, the connectedness threshold, and the
 unresolved convention match to L346's 2n attribution.
 
 ***
-
-## Source
-
-[[alessandri_berthe_1998_three_distance_theorems/alessandri_berthe_1998_three_distance_theorems.pdf|alessandri_berthe_1998_three_distance_theorems.pdf]] is the canonical source.
 
 ## Digest and reading status
 
@@ -67,21 +61,24 @@ condition but is not matched to the source's hypotheses here; no all-length
 L441's uniform-intercept door, L261 and L217 remain shape-only citation base,
 consumed at no strength; proofs not verified.
 
-## Holding and inspected locations
+## Copy read and inspected locations
 
-The title and author names on the held copy's first page are *Three distance
+The title and author names on the copy read's first page are *Three distance
 theorems and combinatorics on words*, Pascal Alessandri and Valérie Berthé.
 The PDF has 30 file pages and uses its own printed pagination, 1–30. The
 journal citation above is retained bibliography: the inspected identity image
 does not display its journal imprint or establish a page-by-page correspondence
 with journal pages 103–132. Locations below refer to the author copy, not to an
 assumed journal-page offset. The existing author-copy URL is a provenance
-reference; the held bytes are the source used here.
+reference; the bytes read are the source used here.
 
-The copy's URL was not recorded. Held as
-[alessandri_berthe_1998_three_distance_theorems.pdf](alessandri_berthe_1998_three_distance_theorems.pdf):
-245,863 bytes. The file is a preprint typescript that prints no notice, and no
+The copy's URL was not recorded. The copy read was
+`alessandri_berthe_1998_three_distance_theorems.pdf`
+(245,863 bytes). The file is a preprint typescript that prints no notice, and no
 publisher edition is held; the term is unstated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 | Printed author page | File page (one-based) | PDF index (zero-based) | Inspected region and scope |
 | --- | --- | --- | --- |

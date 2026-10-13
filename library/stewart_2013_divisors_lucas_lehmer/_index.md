@@ -2,22 +2,21 @@
 name: stewart_2013_divisors_lucas_lehmer
 title: "Stewart (2013): On divisors of Lucas and Lehmer numbers"
 desc: |
-  Stewart (2013), held 2010 preprint: Theorem 1 bounds greatest prime factors
-  of homogeneous cyclotomic values, with an effective parameter-dependent threshold.
+  Stewart (2013), 2010 preprint: Theorem 1 bounds greatest prime factors
+  of homogeneous cyclotomic values, with an effective parameter-dependent
+  threshold.
 tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-07T22:28:32Z
+updated: 2026-10-13T07:26:35Z
 ---
 
 # Stewart (2013): On divisors of Lucas and Lehmer numbers
 
 [[_index|..]]
 
-[[stewart_2013_divisors_lucas_lehmer/evidence/_index|evidence/]]: Retained source-comparison records and inputs for the Stewart holding.
-
-[[stewart_2013_divisors_lucas_lehmer/stewart_2013_divisors_lucas_lehmer.pdf|stewart_2013_divisors_lucas_lehmer.pdf]]: ...
+[[stewart_2013_divisors_lucas_lehmer/evidence/_index|evidence/]]: Retained source-comparison records and inputs for the Stewart source.
 
 [[stewart_2013_divisors_lucas_lehmer/theorem_1|theorem_1]]: Stewart's Theorem 1: an effective greatest-prime-factor bound for homogeneous
 cyclotomic values, with its parameter hypotheses and threshold dependencies.
@@ -26,15 +25,16 @@ cyclotomic values, with its parameter hypotheses and threshold dependencies.
 
 ## Source
 
-[[stewart_2013_divisors_lucas_lehmer/stewart_2013_divisors_lucas_lehmer.pdf|stewart_2013_divisors_lucas_lehmer.pdf]] is the canonical source.
-
 The file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1008.1274v1`); the copy's
-retrieval date was not recorded. Held as
-[stewart_2013_divisors_lucas_lehmer.pdf](stewart_2013_divisors_lucas_lehmer.pdf):
-259,247 bytes. The arXiv record names arXiv's non-exclusive distribution license
-(arXiv:1008.1274), every other right reserved.
+retrieval date was not recorded. The copy read was
+`stewart_2013_divisors_lucas_lehmer.pdf`
+(259,247 bytes). The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:1008.1274), every other right reserved.
 
-The held document is C. L. Stewart, *On divisors of Lucas and Lehmer numbers*,
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
+
+The document read is C. L. Stewart, *On divisors of Lucas and Lehmer numbers*,
 with the printed version stamp **arXiv:1008.1274v1 [math.NT], 6 Aug 2010**.
 It has 18 PDF pages. Its title, author, and version stamp were inspected on the
 first page image. The journal citation below is the existing bibliographic
@@ -54,7 +54,7 @@ The proof heading and page number alone were inspected on manuscript p. 15
 ## Digest and reading status
 
 Bibliographic cross-reference retained from the source card: Acta Math. 211
-(2013), 291–314. The extraction uses the held 2010 preprint identified above.
+(2013), 291–314. The extraction uses the 2010 preprint read identified above.
 
 [[stewart_2013_divisors_lucas_lehmer/theorem_1|Theorem 1 gives the canonical cyclotomic greatest-prime-factor statement, complete parameter hypotheses, and effective-threshold dependencies]].
 Its hypotheses on the integer parameters do not impose the coprimality
@@ -64,7 +64,13 @@ threshold is asserted in terms of the number of distinct prime factors of
 alpha beta and the discriminant of Q(alpha/beta). No numerical threshold has
 been extracted, and no order estimate follows merely from recording this bound.
 
-Read status: claims checked — display (2) (Zsigmondy / Birkhoff–Vandiver as restated by Stewart: for integers a > b > 0 and n > 2, P(a^n - b^n) >= n + 1) read against the held copy at L75, which consumes it as one citable carrier of its primitive-divisor backbone and checks the (2, 1, 6) exception (P(63) = 7 = 6 + 1) against it; author-recorded; proofs not verified. This existing display (2) record is preserved without a new extraction or additional verification credit.
+Read status: claims checked — display (2) (Zsigmondy / Birkhoff–Vandiver as
+restated by Stewart: for integers a > b > 0 and n > 2, P(a^n - b^n) >= n + 1)
+read against the copy at L75, which consumes it as one citable carrier of
+its primitive-divisor backbone and checks the (2, 1, 6) exception (P(63) = 7 =
+6 + 1) against it; author-recorded; proofs not verified. This existing display
+(2) record is preserved without a new extraction or additional verification
+credit.
 
 Read status for **Theorem 1 / display (7): claims checked**, author-recorded.
 The statement, hypotheses, strict inequalities, constant 104, and threshold's

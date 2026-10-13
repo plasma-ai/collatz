@@ -3,7 +3,7 @@ name: research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_ir
 title: Novelty and dependency audit
 desc: |
   What the candidate proof imports (Zudilin's finite polynomial algebra,
-  preserved in assets), why the imported paper's own theorem does not
+  its TeX source not held), why the imported paper's own theorem does not
   cover the ramp value, the p-adic Tschakaloff literature located
   (Vaananen survey, AMV Acta Arith. 127 window check), and the standing:
   the 2-adic lemma is a special case of Vaananen-Wallisser 1991 Theorem 1.
@@ -26,7 +26,8 @@ Wadim Zudilin, *An elementary proof of the irrationality of Tschakaloff
 series*, arXiv:math/0506086:
 
 - landing page: `https://arxiv.org/abs/math/0506086`;
-- fetched TeX source: `evidence/assets/literature/zudilin_math0506086.tex`;
+- fetched TeX source: `evidence/assets/literature/zudilin_math0506086.tex`, not
+  held, since no license on record permits its redistribution;
 - source archive: `https://arxiv.org/e-print/math/0506086` (its only member is
   the TeX source above); the paper's library card is
   [[../library/zudilin_2005_tschakaloff_irrationality/_index|Zudilin (2005)]].
@@ -49,7 +50,7 @@ the place-specific estimates.
 Keijo Väänänen's survey on arithmetic properties of q-series was fetched
 from the Research Institute for Mathematical Sciences:
 
-- held on its library card,
+- carded on its library card,
   [[../library/vaananen_2009_arithmetic_properties_qseries/_index|Väänänen (2009)]];
 - source URL:
   `https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1665-08.pdf`.
@@ -64,12 +65,11 @@ index, but its full text was not available.
 
 The 1991 paper is carded at
 [[../library/vaananen_wallisser_1991_jnt/_index|Väänänen--Wallisser (1991)]],
-claims checked there: the publisher's open-archive PDF is held on the
-card and Theorem 1 was read clause by clause on its page 226 against
-the ramp lead's D = 1 transcription and the zbMATH review's statement
+claims checked there: Theorem 1 was read clause by clause on its page 226
+against the ramp lead's D = 1 transcription and the zbMATH review's statement
 on its [[../library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]]
 page, which agree with the print; the proof is unread there, and
-whether the lead's copy is the held file is not checked.
+whether the lead's copy is the file the card read is not checked.
 The survey prints the second author's name as "Walliser"; the card
 spells it "Wallisser". The ramp lead's main page records the 1991 paper
 as primary-read in full, a reading the card does not check beyond

@@ -42,7 +42,7 @@ this companion for the all-`H >= 2` bound.
 **Read status: claims checked; proof not verified.** The original label
 is the unnumbered **Proposition** on page 160, with the `13.3` bound in
 display (7) and the asymptotic companion in display (8). The
-[[rhin_1987_pade_effective_measures/rhin_1987_pade_effective_measures.pdf|held source]]
+source
 prints no proof of (7): page 160 says only that its proof uses the best
 simultaneous approximations `q ln 2 - p_1` and `q ln 3 - p_2` for
 `q <= 7.32 * 10^12`, a computer-algebra computation the page credits to

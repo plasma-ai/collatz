@@ -3,20 +3,18 @@ name: janssen_van_leeuwaarden_2017_spitzer_identity
 title: "Janssen–van Leeuwaarden (2017): Spitzer's identity for discrete random walks"
 desc: |
   Janssen and van Leeuwaarden, Spitzer's identity for discrete random walks:
-  held 2017 manuscript, selected transform statements checked. The survival
+  2017 manuscript, selected transform statements checked. The survival
   specialization is proved separately by a minimum factorization.
 tags: []
 sources: []
 license: unstated
 created: 2026-09-15T06:53:01Z
-updated: 2026-10-07T19:29:25Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Janssen–van Leeuwaarden (2017): Spitzer's identity for discrete random walks
 
 [[_index|..]]
-
-[[janssen_van_leeuwaarden_2017_spitzer_identity/janssen_van_leeuwaarden_2017_spitzer_identity.pdf|janssen_van_leeuwaarden_2017_spitzer_identity.pdf]]: ...
 
 [[janssen_van_leeuwaarden_2017_spitzer_identity/proposition_2|proposition_2]]: Discrete maximum-transform identity, its finite-support application scope, and a displayed sign defect.
 
@@ -24,10 +22,13 @@ updated: 2026-10-07T19:29:25Z
 
 A.J.E.M. Janssen and J.S.H. van Leeuwaarden, *Spitzer's identity for discrete
 random walks*, manuscript, ten pages. The inspected copy is the [author-hosted
-manuscript](https://nuhagphp.univie.ac.at/janssen/data/p230.pdf). Held as
-[janssen_van_leeuwaarden_2017_spitzer_identity.pdf](janssen_van_leeuwaarden_2017_spitzer_identity.pdf):
-116,447 bytes. The manuscript prints no notice, and no publisher page applies to
-it; the term is unstated.
+manuscript](https://nuhagphp.univie.ac.at/janssen/data/p230.pdf). The copy read
+was `janssen_van_leeuwaarden_2017_spitzer_identity.pdf`
+(116,447 bytes). The manuscript prints no notice, and no publisher page applies
+to it; the term is unstated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 **Read status: claims checked, selected scope.** Theorem 1, equation (1.2),
 on printed page 2 and Proposition 2, equation (1.4), on page 3 were compared

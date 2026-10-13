@@ -27,8 +27,8 @@ updated: 2026-10-07T22:38:15Z
 the certified C1 = 0 ceiling sits at least 0.001062 below
 gamma_3 = 0.6112620. The inequality is exact, but its right-hand
 side is the Krasikov-Lagarias level-3 value AS PUBLISHED -- a
-seven-decimal literature constant (the k = 3 row of Table 2 of the held
-Krasikov-Lagarias preprint, a numerical bound the paper takes from
+seven-decimal literature constant (the k = 3 row of Table 2 of the
+Krasikov-Lagarias preprint read, a numerical bound the paper takes from
 earlier work), not a certificate of this corpus.
 The statement is therefore arithmetic about a quoted number; it carries
 no warrant of its own, and the theorem it decorates is itself

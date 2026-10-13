@@ -9,14 +9,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:23:06Z
-updated: 2026-10-07T11:15:39Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Bilu–Hanrot–Voutier (2001): Lucas and Lehmer primitive divisors
 
 [[_index|..]]
-
-[[bilu_hanrot_voutier_2001_primitive_divisors/bilu_hanrot_voutier_2001_primitive_divisors.pdf|bilu_hanrot_voutier_2001_primitive_divisors.pdf]]: ...
 
 [[bilu_hanrot_voutier_2001_primitive_divisors/theorem_1_3|theorem_1_3]]: Every Lucas pair is 1-defective and every Lehmer pair 1- and 2-defective;
 the n-defective Lucas pairs for n in {2, 3, 4, 6} (Table 3) and Lehmer
@@ -50,14 +48,17 @@ The inspected copy is the authors' INRIA research report RR-3792
 1999, 41 pages), deposited in HAL as
 [inria-00072867](https://inria.hal.science/inria-00072867) (version 1,
 submitted 24 May 2006) and fetched from its file link
-(`https://inria.hal.science/inria-00072867/file/RR-3792.pdf`). Held as
-[bilu_hanrot_voutier_2001_primitive_divisors.pdf](bilu_hanrot_voutier_2001_primitive_divisors.pdf):
-815,492 bytes. It has 45 PDF pages (HAL cover sheet, INRIA cover, then the
+(`https://inria.hal.science/inria-00072867/file/RR-3792.pdf`). The copy read was
+`bilu_hanrot_voutier_2001_primitive_divisors.pdf`
+(815,492 bytes). It has 45 PDF pages (HAL cover sheet, INRIA cover, then the
 report, whose page n is PDF page n + 3). The report's fonts are bitmaps, so its
 text layer is unusable and every statement below was read on the page images.
 The HAL cover sheet carries HAL's standard deposit statement and no license
 line, and none is inferred. Theorem and table numbers are the report's; the
 published version's numbering and tables were not checked against it.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

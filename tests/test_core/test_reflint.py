@@ -33,7 +33,6 @@ __all__ = [
     'test_machine_local_references_are_findings_in_tracked_files',
     'test_unstaged_moves_and_new_pages_are_checked',
     'test_machine_local_sweep_exempts_estates_but_sweeps_guides',
-    'test_machine_local_sweep_checks_station_skills_and_steps',
     'test_revision_anchored_node_paths_are_still_findings',
     'test_generic_runtime_roots_are_portable_documentation',
     'test_depends_on_ids_must_name_existing_claims',
@@ -859,18 +858,14 @@ def test_unstaged_moves_and_new_pages_are_checked(repo: pathlib.Path) -> None:
     original.rename(moved)
     local = '/Use' + 'rs/someone/project'
     write_page(repo / 'scripts' / 'new.md', '# Helper', '', f'Read `{local}`.')
-    write_page(
-        repo / 'campaign' / 'guides' / 'guide.md', '# Guide', '', 'See [[absent]].'
-    )
+    write_page(repo / 'docs' / 'guide.md', '# Guide', '', 'See [[absent]].')
     # the scratch folders of the repository root and of the mathematics root
     ignored = '\n'.join(('tmp/', '/'.join((MATH_DIR, 'tmp', '')), ''))
     (repo / '.gitignore').write_text(ignored, encoding='utf-8')
     write_page(repo / 'tmp' / 'notes.md', '# Scratch', '', '[bad](absent.md)', local)
     report = lint_references(repo)
     assert any('scripts/new.md:3: machine-local home path' in i for i in report.issues)
-    assert any(
-        'campaign/guides/guide.md:3: dangling wikilink' in i for i in report.issues
-    )
+    assert any('docs/guide.md:3: dangling wikilink' in i for i in report.issues)
     assert any(
         'broken reference' in i and 'docs/anatomy.md' in i for i in report.issues
     )
@@ -883,7 +878,7 @@ def test_machine_local_sweep_exempts_estates_but_sweeps_guides(
     """Test that estate trees are exempt, with the note said, and the guides are not."""
     node = '.frac' + 'tal/main.example.other/memory/state.md'
     write_page(
-        repo / 'campaign' / 'guides' / 'operation.md',
+        repo / 'docs' / 'operation.md',
         '# chart',
         '',
         f'The estate rides {node}.',
@@ -920,31 +915,11 @@ def test_revision_anchored_node_paths_are_still_findings(
     assert any('report.md:6' in f for f in findings)
 
 
-def test_machine_local_sweep_checks_station_skills_and_steps(
-    repo: pathlib.Path,
-) -> None:
-    """Test that all retained station instructions must be self-contained."""
-    worktree = '.work' + 'trees/main.candidate'
-    mirror = (
-        repo / 'campaign' / 'stations' / 'scout' / 'skills' / 'fractal' / 'SKILL.md'
-    )
-    mirror.parent.mkdir(parents=True)
-    mirror.write_text(f'cd <child worktree>  # {worktree}\n', encoding='utf-8')
-    step = repo / 'campaign' / 'stations' / 'scout' / 'steps' / '00-PREPARE.md'
-    step.parent.mkdir(parents=True)
-    step.write_text(f'read the sibling at {worktree}\n', encoding='utf-8')
-    _init_git(repo)
-    report = lint_references(repo)
-    assert any('skills/fractal/SKILL.md' in i for i in report.issues)
-    assert any('00-PREPARE.md:1' in i and 'cross-world' in i for i in report.issues)
-    assert not any('package-skill mirrors' in n for n in report.notes)
-
-
 def test_generic_runtime_roots_are_portable_documentation(repo: pathlib.Path) -> None:
     """Bare runtime roots and bracketed or parameterized paths pass the sweep."""
     bracketed = '.frac' + 'tal/<main.example.verify>/REPORT.md'
     write_page(
-        repo / 'campaign' / 'guides' / 'runtime.md',
+        repo / 'docs' / 'runtime.md',
         '# Runtime paths',
         '',
         'The runtime roots are `.fractal/` and `.worktrees/`.',
@@ -1039,7 +1014,7 @@ def test_retired_conventions_paths_are_findings_outside_listed_records(
     index = 'wiki' + '/_index.md'
     bare = 'wiki' + '/'
     climb = '../' + 'wiki' + '/verification'
-    linked = f'../{climb}.md'
+    linked = f'{climb}.md'
     claim = repo / MATH_DIR / 'theory' / 'wall' / 'L1_first'
     # a page mentions one in prose, one in a code span, and the retired folder
     write_page(
@@ -1063,10 +1038,10 @@ def test_retired_conventions_paths_are_findings_outside_listed_records(
     )
     # a guide reaches one by an inline link; the mathematics index is not one
     write_page(
-        repo / 'campaign' / 'guides' / 'guide.md',
+        repo / 'docs' / 'guide.md',
         '# guide',
         '',
-        f'See [the law]({linked}) and [the index](../../{MATH_DIR}/_index.md).',
+        f'See [the law]({linked}) and [the index](../{MATH_DIR}/_index.md).',
     )
     # a listed record and two retained copies keep the old paths as history;
     # a record the list does not name is swept like any page
@@ -1095,7 +1070,7 @@ def test_retired_conventions_paths_are_findings_outside_listed_records(
     )
     report = lint_references(repo)
     findings = [i for i in report.issues if 'retired conventions path' in i]
-    guide = 'campaign/guides/guide.md'
+    guide = 'docs/guide.md'
     digest = 'library/paper/digest.md'
     review = f'{MATH_DIR}/theory/wall/L1_first/evidence/verify/review.md'
     where = f'{MATH_DIR}/theory/wall/L1_first/notes.md'
@@ -1168,11 +1143,11 @@ def test_reserved_conventions_names_at_the_mathematics_root_are_findings(
     assert reserved == [f'{page}: {taken} {moved}', f'{folder}: {taken} {moved}']
 
 
-@pytest.mark.parametrize('name', ['README.md', 'campaign/guides/guide.md'])
+@pytest.mark.parametrize('name', ['README.md', 'scripts/README.md'])
 def test_inline_markdown_links_are_checked_outside_the_wiki_roots(
     repo: pathlib.Path, name: str
 ) -> None:
-    """Test that a broken inline link is a finding in the root and campaign pages."""
+    """Test that a broken inline link is a finding in the root and scripts pages."""
     write_page(repo / name, '# page', '', 'See [missing](no_such_page.md).')
     report = lint_references(repo)
     assert f"{name}:3: broken reference 'no_such_page.md'" in report.issues

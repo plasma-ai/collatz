@@ -17,9 +17,9 @@ updated: 2026-10-07T19:57:25Z
 Pascal Alessandri and Valérie Berthé, *Three distance theorems and
 combinatorics on words*, Theorem 10, printed author-copy page 16 (one-based
 PDF file page 16; zero-based PDF index 15). The
-[[alessandri_berthe_1998_three_distance_theorems/_index|source digest records the held copy and its restricted reading coverage]].
-The held PDF is
-[the author copy](alessandri_berthe_1998_three_distance_theorems.pdf).
+[[alessandri_berthe_1998_three_distance_theorems/_index|source digest records the copy read and its restricted reading coverage]].
+The PDF read is
+the author copy.
 
 **Read status: claims checked** for the statement of Theorem 10, its coding,
 factor-complexity and connectedness-index definitions, its first
@@ -211,12 +211,12 @@ extracted.
 | 16 | 16 | 15 | Entire Theorem 10 statement and its first remark. |
 | 30 | 30 | 29 | Page numeral only, not bibliography content. |
 
-The held PDF has 30 file pages; its byte size is on the
+The PDF read has 30 file pages; its byte size is on the
 [source card](_index.md).
 The retained bibliographic citation is *Enseign. Math.* (2) 44 (1998),
 103–132. The inspected author-copy identity image does not display that
 journal imprint or establish a correspondence to its page numbers. All
-precise locations on this page therefore use the held copy's printed
+precise locations on this page therefore use the copy read's printed
 pagination, without an assumed journal-page offset.
 
 ## Retained focused examination

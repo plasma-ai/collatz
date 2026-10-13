@@ -338,7 +338,7 @@ NON-anchored upper bound N(E, r, D) on the number of monotone-exponent
 words with rho === 0 (mod D), asymptotically below the realized word
 count of the cell, through additive energy of <2> mod D --
 small-subgroup exponential-sum territory, replacing anchored Baker-genre
-counting entirely. The nearest held shelf material works modulo a prime
+counting entirely. The nearest shelf material works modulo a prime
 only: Bourgain-Konyagin-Shparlinski 2012 counts small-height elements of
 cosets of small subgroups mod p and treats neither composite moduli nor
 additive energy, and Kowalski 2024 treats exponential sums over small

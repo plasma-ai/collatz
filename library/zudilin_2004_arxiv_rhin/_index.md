@@ -8,14 +8,14 @@ desc: |
   (Rukhadze), pi (Hata) and log 3 (Rhin); its section 3.4, "Measure for log
   3", prints Rhin's polynomial H_n(z) with its six exponents and Theorem 3,
   mu(gamma) < 8.616 on Q log 2 + Q log 3 -- the digit-level cross-check of
-  L328's source ledger. Both versions held; statements checked.
+  L328's source ledger. Both versions read; statements checked.
 tags: []
 sources: []
 license:
   zudilin_2004_arxiv_rhin_arxiv_v1.pdf: reserved
   zudilin_2004_arxiv_rhin_arxiv_v2.pdf: reserved
 created: 2026-09-09T20:43:25Z
-updated: 2026-10-07T10:41:57Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Zudilin (2004): an essay on irrationality measures of logarithms
@@ -28,10 +28,6 @@ attributed to Rhin's construction with the polynomial H_n(z) whose six
 exponents 0.704324, 0.552418, 0.447582, 0.109072, 0.038934, 0.054368 are
 the data L328's source ledger cross-checks.
 
-[[zudilin_2004_arxiv_rhin/zudilin_2004_arxiv_rhin_arxiv_v1.pdf|zudilin_2004_arxiv_rhin_arxiv_v1.pdf]]: ...
-
-[[zudilin_2004_arxiv_rhin/zudilin_2004_arxiv_rhin_arxiv_v2.pdf|zudilin_2004_arxiv_rhin_arxiv_v2.pdf]]: ...
-
 ***
 
 ## Source and access
@@ -39,37 +35,39 @@ the data L328's source ledger cross-checks.
 Wadim Zudilin (Moscow), *An essay on irrationality measures of π and
 other logarithms*,
 [arXiv:math/0404523](https://arxiv.org/abs/math/0404523) [math.NT]; MSC
-11J82 (primary), 11J72, 33C05, 33C65 (secondary). Two versions exist and
-both are held; the arXiv record carries no journal reference.
+11J82 (primary), 11J72, 33C05, 33C65 (secondary). Two versions exist and both
+were read; the arXiv record carries no journal reference.
 
 - Version 1, submitted 29 April 2004 (stamp "arXiv:math/0404523v1
   [math.NT] 29 Apr 2004"; first-page lines "E-print math.NT/0404523" and
   "29 April 2004"; running head "AN ESSAY ON IRRATIONALITY MEASURES OF
   LOGARITHMS"), 14 pages, references cited by letter tags ([Rh2], [Wu]).
-  Held as
-  [zudilin_2004_arxiv_rhin_arxiv_v1.pdf](zudilin_2004_arxiv_rhin_arxiv_v1.pdf):
-  173,735 bytes.
+  The copy read was
+  `zudilin_2004_arxiv_rhin_arxiv_v1.pdf`
+  (173,735 bytes).
 - Version 2, submitted 27 May 2004 (stamp "arXiv:math/0404523v2 [math.NT]
   27 May 2004"; first-page date "14 May 2004"; dedicated "To my teacher
   and friend A. I. Galochkin on the occasion of his 60th birthday";
   running head "Irrationality measures of logarithms"), 16 pages,
   numbered references ([16], [20]) and a new Section 4, "Concluding
   improvisations".
-  Held as
-  [zudilin_2004_arxiv_rhin_arxiv_v2.pdf](zudilin_2004_arxiv_rhin_arxiv_v2.pdf):
-  167,684 bytes. The arXiv abstract pages of both versions read "assumed
+  The copy read was
+  `zudilin_2004_arxiv_rhin_arxiv_v2.pdf`
+  (167,684 bytes). The arXiv abstract pages of both versions read "assumed
   1991-2003 license" (https://arxiv.org/abs/math/0404523v1 and
   https://arxiv.org/abs/math/0404523v2, read 2026-10-02): arXiv's assumed
   license, every other right reserved.
 
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
+
 Both files are arXiv's dvips/Ghostscript renderings of the author's TeX
 with a reliable text layer; the consumed display and theorem were read on
 the page images (v1 page 13; v2 pages 13-14). Neither copy carries a
-usage notice. This is a different paper from the held
-[[zudilin_2005_tschakaloff_irrationality/_index|Zudilin (2005)]]
-and [[zudilin_2007_three_halves_power_bound/_index|Zudilin
-(2007)]] cards; the 2007 card records that "Zudilin" in corpus prose
-means this essay.
+usage notice. This is a different paper from the
+[[zudilin_2005_tschakaloff_irrationality/_index|Zudilin (2005)]] and
+[[zudilin_2007_three_halves_power_bound/_index|Zudilin (2007)]] cards; the 2007
+card records that "Zudilin" in corpus prose means this essay.
 
 ## Digest and reading status
 
@@ -102,9 +100,9 @@ page 13):
 irrationality exponent of (v2: any nonzero) gamma in Q log 2 + Q log 3
 satisfies mu(gamma) < 8.616. The construction and the theorem are
 attributed to Rhin's [Rh2] = [16], the Séminaire de Théorie des Nombres
-paper held as
+paper carded as
 [[rhin_1987_pade_effective_measures/_index|Rhin (1987)]], and
-the justification to [Wu] = [20], Math. Comp. 72 (2002), held as
+the justification to [Wu] = [20], Math. Comp. 72 (2002), carded as
 [[wu_2003_linear_independence_logs/_index|Wu (2003)]]. Theorems
 1 and 2, Propositions 1 and 2 (Hata's lemmas) and Section 4 were not
 read beyond their headings.

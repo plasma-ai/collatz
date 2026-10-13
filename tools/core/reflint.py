@@ -3,7 +3,7 @@
 Seven surfaces are checked across the repository: every relative path
 reference in markdown resolves on disk (including the plain relative
 links that cross the ``wiki/`` and ``docs/`` roots), every wikilink
-under the four wiki roots resolves to a page or asset, the generated
+under the three wiki roots resolves to a page or asset, the generated
 views (the ledger and the standing table) regenerate to an empty diff,
 every ``depends_on`` id names an existing claim, the claim surface and
 ``lean/Manifest.json`` join coherently when ``lean/`` exists (tier-2

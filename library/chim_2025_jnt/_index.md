@@ -14,14 +14,12 @@ tags: []
 sources: []
 license: CC-BY-NC-ND-4.0
 created: 2026-09-09T20:24:11Z
-updated: 2026-10-07T19:25:10Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Chim (2025): lower bounds for linear forms in two p-adic logarithms
 
 [[_index|..]]
-
-[[chim_2025_jnt/chim_2025_jnt.pdf|chim_2025_jnt.pdf]]: ...
 
 ***
 
@@ -38,7 +36,7 @@ Yu's 2007 theorem (see
 [[yu_2007_padic_logarithmic_forms_iii/_index|Yu (2007)]]) is a
 different document and is not this paper.
 
-The publisher's PDF is held: fetched from
+The copy read is the publisher's PDF, fetched from
 `https://www.sciencedirect.com/science/article/pii/S0022314X24001793/pdfft`
 (the article's PDF link on ScienceDirect, whose per-request query string
 is not recorded). It has 55 PDF pages carrying
@@ -50,8 +48,11 @@ in revised form 30 June 2024, Accepted 30 July 2024, Available online 21
 August 2024", "Communicated by L. Smajlovic", and "© 2024 The Author.
 Published by Elsevier Inc. This is an open access article under the CC
 BY-NC-ND license", the printed link
-http://creativecommons.org/licenses/by-nc-nd/4.0/ naming the version. Held
-as [chim_2025_jnt.pdf](chim_2025_jnt.pdf): 973,560 bytes.
+http://creativecommons.org/licenses/by-nc-nd/4.0/ naming the version. The copy
+read was `chim_2025_jnt.pdf` (973,560 bytes).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

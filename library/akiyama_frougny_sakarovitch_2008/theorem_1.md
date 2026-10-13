@@ -47,7 +47,7 @@ integer representation. It is the unique finite p/q-representation of N.
 ## Proof and use
 
 **Read status: claims checked; proof not verified.** The theorem was read
-on the page images of pages 55 and 63 of the held copy (identified on
+on the page images of pages 55 and 63 of the copy (identified on
 the source digest), the MD algorithm and the definition of the system on the
 page images of pages 62–63. The printed proof (pages 63–64), read but not
 verified, compares a second finite representation e_{ℓ−1} ⋯ e_0 . e_{−1} ⋯

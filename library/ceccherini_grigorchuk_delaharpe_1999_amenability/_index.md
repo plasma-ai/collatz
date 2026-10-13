@@ -13,14 +13,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:52:13Z
-updated: 2026-10-07T09:21:42Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Ceccherini-Silberstein–Grigorchuk–de la Harpe (1999): amenability
 
 [[_index|..]]
-
-[[ceccherini_grigorchuk_delaharpe_1999_amenability/ceccherini_grigorchuk_delaharpe_1999_amenability.pdf|ceccherini_grigorchuk_delaharpe_1999_amenability.pdf]]: ...
 
 [[ceccherini_grigorchuk_delaharpe_1999_amenability/theorem_25|theorem_25]]: Theorem 25 (arXiv page 15): a pseudogroup of transformations is amenable
 if and only if it satisfies the Følner condition of Definition 23 -- for
@@ -44,20 +42,23 @@ it; a Crossref search returned no DOI, and the Russian original in Trudy
 Matematicheskogo Instituta imeni V. A. Steklova 224 was not located, so its
 pagination is omitted. The inspected copy is the arXiv post
 (`https://arxiv.org/pdf/1603.04212v1`, stamped "arXiv:1603.04212v1 [math.GR] 14
-Mar 2016", on its first page). Held as
-[ceccherini_grigorchuk_delaharpe_1999_amenability.pdf](ceccherini_grigorchuk_delaharpe_1999_amenability.pdf):
-504,375 bytes. The arXiv record names arXiv's non-exclusive distribution license
-(arXiv:1603.04212), every other right reserved. It has 52 pages with a reliable
-text layer; the statements below were read on the page images, and page numbers
-are the arXiv copy's. Its footnote 1 (page 2) states: "This post on arXiv is the
-published version (Proc. Steklov Inst. Math. 224 (1999), 57–97) with the
-following changes: (i) the caution following Definition 28, (ii) the addition of
-a missing hypothesis in Proposition 38 (we are grateful to Volker Diekert for
-having pointed out this omission to us), (iii) the updating of some references,
-and (iv) the correction of a few minor typos. Moreover, we have collected
-comments on several items in a new Chapter VI, after the first list of
+Mar 2016", on its first page). The copy read was
+`ceccherini_grigorchuk_delaharpe_1999_amenability.pdf`
+(504,375 bytes). The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:1603.04212), every other right reserved. It has 52 pages with a
+reliable text layer; the statements below were read on the page images, and page
+numbers are the arXiv copy's. Its footnote 1 (page 2) states: "This post on
+arXiv is the published version (Proc. Steklov Inst. Math. 224 (1999), 57–97)
+with the following changes: (i) the caution following Definition 28, (ii) the
+addition of a missing hypothesis in Proposition 38 (we are grateful to Volker
+Diekert for having pointed out this omission to us), (iii) the updating of some
+references, and (iv) the correction of a few minor typos. Moreover, we have
+collected comments on several items in a new Chapter VI, after the first list of
 references." None of the changed items is consumed. The Steklov print was not
 inspected. The pages read carry no printed usage notice.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -145,8 +146,7 @@ read, and the Steklov print is unread. The lead's paraphrase of the two
 theorems agrees with the print; the pseudogroup closure noted above is a
 placement of hypotheses, not a discrepancy.
 
-**Thompson's group F.** Section II.4 of the held
-copy, on Tarski numbers of paradoxical group actions, in the paragraph on
+**Thompson's group F.** Section II.4 of the copy read, on Tarski numbers of paradoxical group actions, in the paragraph on
 how the Tarski number behaves under extensions and HNN-constructions
 (page 13), recalls that Thompson's group F has no
 non-abelian free subgroups, is an HNN-extension of itself, is

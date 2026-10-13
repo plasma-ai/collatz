@@ -1,7 +1,7 @@
 ---
 name: hieronymi_terry_2014_ostrowski_addition_automata/addition_recognizability_statement_account
 desc: |
-  Theorem B and selected explicit definitions in the held Hieronymi–Terry
+  Theorem B and selected explicit definitions in the Hieronymi–Terry
   arXiv v2 copy, with literal wording questions and unresolved prerequisites.
 tags: []
 sources: []
@@ -16,8 +16,8 @@ updated: 2026-10-07T19:29:45Z
 This is the canonical account of **Theorem B** in Philipp Hieronymi and Alonza
 Terry Jr., *Ostrowski numeration systems, addition and finite automata*. The
 [[hieronymi_terry_2014_ostrowski_addition_automata/_index|source card]]
-records the holding and the unexamined catalog context. The
-[[hieronymi_terry_2014_ostrowski_addition_automata/hieronymi_terry_2014_ostrowski_addition_automata.pdf|held primary PDF]]
+records the copy read and the unexamined catalog context. The
+primary PDF
 is the source of the statements below.
 
 The file/printed page 1 strip reads
@@ -25,7 +25,7 @@ The file/printed page 1 strip reads
 `Date: October 15, 2018.` The footer says that a version of the paper will
 appear in the *Notre Dame Journal of Formal Logic*. The source card's 2018
 journal citation identifies an unexamined edition: no identity of text or
-pagination is asserted. The held PDF has 17 file pages; its byte size is
+pagination is asserted. The PDF read has 17 file pages; its byte size is
 on the source card.
 
 ## Theorem B: literal statement, file/printed page 3
@@ -267,7 +267,7 @@ external literature, a remembered convention or a computation:
 
 The exact citation in
 [[../wiki/theory/models_computation/L68_congruence_covering_partition/_index|L68's prospective shelf context]]
-in the card body before its Roadmap section names this adder as a held input
+in the card body before its Roadmap section names this adder as a carded input
 for the named door, explicitly not grounding consumed by the page. Only that
 citation context was read. There is no consumer application, model bridge,
 consumer-proof assessment or change of standing here.
@@ -276,7 +276,7 @@ consumer-proof assessment or change of standing here.
 
 Read status: claims checked for the literal Theorem B and the explicit
 definition/notation clauses recorded above, by author clause comparison against
-the held primary images. The bibliographic facts and introductory wording were
+the primary images. The bibliographic facts and introductory wording were
 compared only in those roles; the page-10 opening was compared as notation
 setup only. The unresolved prerequisites remain as stated. This is not
 whole-source coverage, dependency completeness, proof verification, independent

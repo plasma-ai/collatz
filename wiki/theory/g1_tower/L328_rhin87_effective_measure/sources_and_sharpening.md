@@ -1,8 +1,8 @@
 ---
 name: theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening
 desc: |
-  The L328 source ledger: the held primary and its corroborating chain for
-  Rhin's 1987 Proposition (Wu 2000 thesis p. 82, Waldschmidt,
+  The L328 source ledger: the carded primary and its corroborating chain
+  for Rhin's 1987 Proposition (Wu 2000 thesis p. 82, Waldschmidt,
   Simons-de Weger, with Wu 2003 / Zudilin 2004 digit-level
   cross-checks), the candidate families examined and excluded with
   exact reasons (two-log Baker genre, Bryansk single-log school,
@@ -27,12 +27,10 @@ from, what was examined and excluded, and the one known sharpening.
 
 ## The provenance chain for Rhin's Proposition
 
-Primary (held in-tree at
-[[../library/rhin_1987_pade_effective_measures/rhin_1987_pade_effective_measures.pdf|rhin_1987_pade_effective_measures.pdf]]
-and read directly): G. Rhin, "Approximants de Padé et
-mesures effectives d'irrationalité", Séminaire de Théorie des
-Nombres, Paris 1985-86, Progress in Mathematics 71, Birkhäuser, 1987,
-pp. 155-164, Proposition on p. 160. MR 90k:11089.
+Primary (carded at rhin_1987_pade_effective_measures and read directly): G.
+Rhin, "Approximants de Padé et mesures effectives d'irrationalité", Séminaire de
+Théorie des Nombres, Paris 1985-86, Progress in Mathematics 71, Birkhäuser,
+1987, pp. 155-164, Proposition on p. 160. MR 90k:11089.
 
 Three independent restatements corroborate the statement:
 
@@ -48,24 +46,18 @@ Three independent restatements corroborate the statement:
    pages 155-164 of the primary. The page's proof sketch (integrals of
    H_n(x)/x^(n+1) over [2,3] and [3,4]) itself forces the natural-log
    convention, and the H0 restriction visibly attaches ONLY to the 7.616
-   companion. The page image is held at
-   `evidence/assets/wu2000_p82_prop_III_1_1.png` (a committed input under the
-   evidence law); the full thesis is held in-tree at
-   [[../library/wu_2000_linear_independence_thesis/wu_2000_linear_independence_thesis.pdf|wu_2000_linear_independence_thesis.pdf]]
-   and is openly hosted by the Université de Lorraine repository
+   companion. The page image `evidence/assets/wu2000_p82_prop_III_1_1.png` (a committed input under the evidence law) and the full thesis, carded at wu_2000_linear_independence_thesis, are not held, since no license on record permits their redistribution; the thesis is openly hosted by the Université de Lorraine repository
    (docnum.univ-lorraine.fr, record 2000METZ011S via theses.fr).
 2. **Waldschmidt** (lecture notes, "Linear independence of logarithms of
    algebraic numbers", The Institute of Mathematical Sciences, Madras,
-   IMSc Report 116 (1992), version; held in-tree at
-   [[../library/waldschmidt_2016_linear_independence_logs/waldschmidt_2016_linear_independence_logs.pdf|waldschmidt_2016_linear_independence_logs.pdf]]),
+   IMSc Report 116 (1992), version; carded at waldschmidt_2016_linear_independence_logs),
    ch. 12 p. 12-4: "for rational integers b0, b1, b2 with
    B = max{|b1|, |b2|} >= 2,
    |b0 + b1 log 2 + b2 log 3| >= B^(-13.3)", with 7.616 only "for
    sufficiently large B" (log = ln throughout the notes; the B >= 2
    validity condition explicit).
 3. **Simons-de Weger**, "Theoretical and computational bounds for m-cycles of
-   the 3n+1 problem", Acta Arith. 117 (2005) 51-70 (held in-tree at
-   [[../library/simons_de_weger_2010_mcycles_bounds/simons_de_weger_2010_mcycles_bounds.pdf|simons_de_weger_2010_mcycles_bounds.pdf]],
+   the 3n+1 problem", Acta Arith. 117 (2005) 51-70 (carded at simons_de_weger_2010_mcycles_bounds,
    the authors' v1.44 revision of August 31, 2010, whose first-page footnote
    records that version 1.3 is the published text), p. 11, proof of Lemma 12
    (statement p. 10): "We apply the Proposition on p. 160 of [Rh] with u0 = 0,
@@ -77,10 +69,9 @@ Three independent restatements corroborate the statement:
    consumes their cycle-specific Lemma 8; only the underlying Proposition is
    general.)
 
-Digit-level cross-checks: Wu 2003 (Math. Comp. 72, p. 902; held in-tree at
-[[../library/wu_2003_linear_independence_logs/wu_2003_linear_independence_logs.pdf|wu_2003_linear_independence_logs.pdf]])
-credits Rhin with the 7.616 linear independence measure for {1, ln 2, ln 3}
-under the same height convention;
+Digit-level cross-checks: Wu 2003 (Math. Comp. 72, p. 902; carded at
+wu_2003_linear_independence_logs) credits Rhin with the 7.616 linear
+independence measure for {1, ln 2, ln 3} under the same height convention;
 [[../library/zudilin_2004_arxiv_rhin/theorem_3|Zudilin 2004 (arXiv:math/0404523, Theorem 3 "after Rhin")]]
 lists Rhin's six polynomial exponents 0.552418, 0.704324,
 0.447582, 0.109072, 0.038934, 0.054368 -- digit-for-digit the list printed under
@@ -88,7 +79,7 @@ Proposition III-1.1 in Wu's thesis (and Zudilin's rescaled quadratics are the
 same polynomials: 17x^2 - 102x + 144 = 9(17z^2 - 34z + 16) under x = 3z). All
 five sources trace to one and the same Proposition (the first three restate (7);
 Wu 2003 and Zudilin reach it only through the 7.616 companion and the polynomial
-data), and the primary text itself is held on the linear-forms shelf and read
+data), and the primary text itself is carded on the linear-forms shelf and read
 directly: p. 160 confirms inequality (7) at H >= 2 with no threshold, the
 effectively calculable H0 attaching only to the asymptotic companion (8). The
 transcription question is
@@ -110,7 +101,7 @@ consumed digit (v2 adds "nonzero" and a Section 4).
   exp(-C (log B)^2) -- exp-quadratic, NOT the polynomial shape
   1/(kappa q^mu) the consumption needs; excluded by shape, not
   constants. Matveev's Corollary 2.3, display (2.6), page 1219 of the
-  [[../library/matveev_2000_linear_forms/_index|held print]], is first
+  [[../library/matveev_2000_linear_forms/_index|print]], is first
   power in ln(eB), a polynomial measure whose exponent
   C_1(n) D^2 Omega ln(eD) is far above Rhin's; excluded by constants,
   not shape. Simons-de

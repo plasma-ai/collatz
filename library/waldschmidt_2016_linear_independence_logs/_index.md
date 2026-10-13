@@ -9,25 +9,24 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T19:43:39Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Waldschmidt (2016): Linear Independence of Logarithms of Algebraic Numbers
 
 [[_index|..]]
 
-[[waldschmidt_2016_linear_independence_logs/waldschmidt_2016_linear_independence_logs.pdf|waldschmidt_2016_linear_independence_logs.pdf]]: ...
-
 ***
 
 ## Source
 
-[[waldschmidt_2016_linear_independence_logs/waldschmidt_2016_linear_independence_logs.pdf|waldschmidt_2016_linear_independence_logs.pdf]] is the canonical source.
-
-The copy's URL and retrieval date were not recorded. Held as
-[waldschmidt_2016_linear_independence_logs.pdf](waldschmidt_2016_linear_independence_logs.pdf):
-810,543 bytes. The file is a set of lecture notes dated 29 August 2016 that
+The copy's URL and retrieval date were not recorded. The copy read was
+`waldschmidt_2016_linear_independence_logs.pdf`
+(810,543 bytes). The file is a set of lecture notes dated 29 August 2016 that
 prints no copyright or license statement; the term is unstated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -42,4 +41,9 @@ source ledger as one of its three agreeing restatements of Rhin's
 Proposition]] (log = ln throughout the notes; the B >= 2 validity
 condition explicit), which links this PDF directly.
 
-Read status: claims checked — the ch. 12 (p. 12-4) restatement of Rhin's bound read against the held notes by L328's source ledger, hypotheses named: B = max{|b1|, |b2|} >= 2 explicit, 7.616 only "for sufficiently large B", log = ln throughout; consumed as one of three corroborating restatements of Rhin's Proposition, not as primary; proof not verified (the notes restate, they do not prove, the measure).
+Read status: claims checked — the ch. 12 (p. 12-4) restatement of Rhin's bound
+read against the notes read by L328's source ledger, hypotheses named: B =
+max{|b1|, |b2|} >= 2 explicit, 7.616 only "for sufficiently large B", log = ln
+throughout; consumed as one of three corroborating restatements of Rhin's
+Proposition, not as primary; proof not verified (the notes restate, they do not
+prove, the measure).

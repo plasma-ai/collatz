@@ -12,7 +12,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-13T07:26:33Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads
@@ -54,7 +54,7 @@ rational (van der Poorten-Shparlinski 1996, quoted as Thm 1.2 in
 Bell-Chen 2017); pi_n has {0,1} coefficients, so the probe
 door's iff chain gains a holonomic leg with no new gate, radius
 1 unless pi_n is a polynomial, no D2 split. Carlson 1921 scopes mt2's Rubel gate to
-the D2 stratum. Only van der Poorten-Shparlinski 1996 is held.
+the D2 stratum. Only van der Poorten-Shparlinski 1996 is carded.
 
 ***
 
@@ -128,7 +128,7 @@ dichotomy plus the finite-singularity property of holonomic functions
 discharges the mt2 target on the radius-1 stratum of F_n, scoping the
 Rubel gate to the D2 stratum only -- exactly where mt2's fence
 concedes no leverage. All four sources are tier-0 literature context;
-van der Poorten-Shparlinski 1996 is held on its card, and the other
+van der Poorten-Shparlinski 1996 is carded, and the other
 three are held nowhere on the shelves. The lead's recorded upgrade is
 the iff-chain mint with the holonomic leg, the shelf acquisition of
 the open PDFs, and the mt2 fence annotation.

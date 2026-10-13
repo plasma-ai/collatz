@@ -39,10 +39,6 @@ def main() -> int:
     for row in identities['snapshots']:
         p = assets / row['path']
         checker.check('examined snapshot present: ' + row['path'], p.is_file())
-    checker.check(
-        'held primary present',
-        (shelf / 'de_mol_2008_tag_systems_collatz.pdf').is_file(),
-    )
     consumer = identities['consumer']
     excerpt = (assets / 'artifacts/inputs/consumer_excerpt.txt').read_bytes()
     checker.check(

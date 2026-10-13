@@ -82,8 +82,7 @@ n <= 2^30 pass through 5), so the honest expectation for each fixed
 root is positive density, exponent 1. Nor is exponent-uniformity in
 the root novel: Krasikov-Lagarias 2003 (Bounds for the 3x+1 problem
 using difference inequalities, Acta Arith. 109; arXiv math/0205002;
-[[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|the analytic shelf's held
-Krasikov-Lagarias 2003 card grounds this comparison-and-transfer
+[[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|the analytic shelf's Krasikov-Lagarias 2003 card grounds this comparison-and-transfer
 citation -- not a proof dependency, the proof here is self-contained]])
 prove, for the shortcut map T(n) = n/2 (n even), (3n+1)/2 (n odd) and
 EVERY positive target a not == 0 (mod 3), that

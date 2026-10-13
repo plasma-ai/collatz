@@ -48,8 +48,7 @@ inequality.
 ## Proof and use
 
 **Read status: claims checked; proof not read.** The definition and the
-two theorems were read on the page images of pages 24-27 of the held
-1964 Chicago copy (identified on the source digest); the proofs (pages 25-28)
+two theorems were read on the page images of pages 24-27 of the 1964 Chicago copy (identified on the source digest); the proofs (pages 25-28)
 were not read for verification. In the corpus's notation Theorem 17 says: for a
 convergent p_n/q_n of alpha and integers c, d with 0 < d <= q_n and c/d !=
 p_n/q_n,

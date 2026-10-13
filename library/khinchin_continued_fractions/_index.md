@@ -8,20 +8,18 @@ desc: |
   determinant identity), Theorems 8, 9, 12 and 13 (position, error bounds
   and growth of the convergents), Theorem 17 (convergents are best
   approximations of the second kind) and Theorem 19 (Legendre's
-  criterion), read on the page images of the held 1964 copy; no proof
+  criterion), read on the page images of the 1964 copy; no proof
   verified.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:42:29Z
-updated: 2026-10-07T19:32:56Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Khinchin (1964): Continued Fractions
 
 [[_index|..]]
-
-[[khinchin_continued_fractions/khinchin_continued_fractions.pdf|khinchin_continued_fractions.pdf]]: ...
 
 [[khinchin_continued_fractions/theorem_12|theorem_12]]: Theorem 12 (page 13): for continued fractions with natural elements,
 q_k >= 2^{(k-1)/2} for arbitrary k >= 2, so the denominators of the
@@ -81,14 +79,17 @@ index on page 95).
 The inspected copy is an OCR-layered scan (FineReader) of the 1964 Phoenix
 paperback from the Internet Archive item
 [khinchin-continued-fractions](https://archive.org/details/khinchin-continued-fractions)
-(file "Khinchin - Continued Fractions.pdf"), 112 PDF pages. Held as
-[khinchin_continued_fractions.pdf](khinchin_continued_fractions.pdf):
-2,931,622 bytes. The body's printed page n sits on PDF page n + 14 (printed page
-3 on PDF page 17). The text layer garbles displayed formulas, so every statement
-below was read on the page image. The pages read carry no usage notice beyond
-the copyright line quoted above. The Dover reprint (1997) and the Russian
+(file "Khinchin - Continued Fractions.pdf"), 112 PDF pages. The copy read was
+`khinchin_continued_fractions.pdf`
+(2,931,622 bytes). The body's printed page n sits on PDF page n + 14 (printed
+page 3 on PDF page 17). The text layer garbles displayed formulas, so every
+statement below was read on the page image. The pages read carry no usage notice
+beyond the copyright line quoted above. The Dover reprint (1997) and the Russian
 editions were not inspected; every theorem number, section number and page here
 is the 1964 Chicago edition's.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -181,7 +182,7 @@ corollaries of section 2 (pages 4-6), Theorems 8 and 9 (page 9), Theorem
 12 (page 13), Theorem 13 (page 15), the definition of best approximations
 of the second kind with Theorems 16 and 17 (pages 24 and 26) and Theorems
 18 and 19 (pages 30-31) were read clause by clause on the page images of
-the held 1964 copy; the consumers' citations agree with the print as
+the 1964 copy; the consumers' citations agree with the print as
 recorded above, with the range caveat noted for L235 and the unnumbered
 strict decrease noted for L46. No proof was read for verification; the
 closing step of Theorem 17's proof (pages 27-28) was read only to locate

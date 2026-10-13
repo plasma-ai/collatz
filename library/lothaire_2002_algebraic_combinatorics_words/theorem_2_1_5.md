@@ -5,8 +5,7 @@ desc: |
   Theorem 2.1.5 (chapter file page 43): an infinite word x over {0, 1}
   is Sturmian (P(x, n) = n + 1 for all n) if and only if it is balanced
   and aperiodic; read as a dichotomy, a balanced infinite word is
-  Sturmian or eventually periodic. Uses chapter 1's Theorem 1.3.13,
-  held in the chapter 1 file, unread.
+  Sturmian or eventually periodic. Uses chapter 1's Theorem 1.3.13, printed in the chapter 1 file, unread.
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
@@ -55,8 +54,7 @@ is eventually periodic by Proposition 1.3.14 (chapter 1).
 **Read status: claims checked; proof read for its dependencies, not
 verified.** The definitions, Propositions 2.1.2–2.1.3 and the theorem
 with its proof were read on the page images of chapter file pages
-42–44. The proof depends on Theorem 1.3.13 and Proposition 1.3.14 of
-chapter 1, held in the chapter 1 file but unread; the chapter's notes
+42–44. The proof depends on Theorem 1.3.13 and Proposition 1.3.14 of chapter 1, printed in the chapter 1 file but unread; the chapter's notes
 (page 96) attribute the property of balance and Theorem 2.1.5 to Morse and Hedlund (1940),
 with an exposition after Coven and Hedlund (1973).
 
@@ -75,7 +73,6 @@ in Proposition 2.1.11 (page 46), and the balanced non-mechanical word
 [[morse_hedlund_1940_sturmian_trajectories/theorem_3_3|the 1940 card]]).
 Cautions: Lothaire's "Sturmian" is the modern aperiodic sense, whereas
 Morse–Hedlund's "Sturmian" is balanced; the theorem is for one-sided
-infinite words; the direction (ii) ⇒ (i) rests on Theorem 1.3.13, held
-in the chapter 1 file and unread, the complexity theorem whose primary
-form is Theorem 7.4 on
-[[morse_hedlund_1938_symbolic_dynamics/theorem_7_4|the 1938 card]].
+infinite words; the direction (ii) ⇒ (i) rests on Theorem 1.3.13, printed in the
+chapter 1 file and unread, the complexity theorem whose primary form is Theorem
+7.4 on [[morse_hedlund_1938_symbolic_dynamics/theorem_7_4|the 1938 card]].

@@ -12,14 +12,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T18:09:37Z
-updated: 2026-10-08T03:40:38Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Rochev (2011): measures for generalized q-series
 
 [[_index|..]]
-
-[[rochev_2011_finite_place_measures/rochev_2011_finite_place_measures.pdf|rochev_2011_finite_place_measures.pdf]]: ...
 
 [[rochev_2011_finite_place_measures/theorem_1|theorem_1]]: Theorem 1 (pages 2-3): for q in K with |q|_w > 1 and |q|_v <= 1 at
 every other place, P(x, y) and Q(x) under (a) or (b), and points
@@ -37,11 +35,14 @@ I. Rochev, *Linear independence measures for values of certain q-series*,
 February 2011, 11 pages, the only version; the footnote on page 1 records
 support by RFBR grant 09-01-00371a. Inspected copy: the arXiv PDF
 (`https://arxiv.org/pdf/1102.2014v1`, stamp "arXiv:1102.2014v1 [math.NT]
-10 Feb 2011"); page numbers below refer to it. Held as
-[rochev_2011_finite_place_measures.pdf](rochev_2011_finite_place_measures.pdf):
-154,040 bytes. The arXiv record names arXiv's non-exclusive distribution
+10 Feb 2011"); page numbers below refer to it. The copy read was
+`rochev_2011_finite_place_measures.pdf`
+(154,040 bytes). The arXiv record names arXiv's non-exclusive distribution
 license (arXiv:1102.2014), every other right reserved. The copy carries no
 printed usage notice.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 **A third Rochev paper.** The arXiv record's DOI field carries
 10.1070/IM2011v075n01ABEH002531, the DOI of the English translation of

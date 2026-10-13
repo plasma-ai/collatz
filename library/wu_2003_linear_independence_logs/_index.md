@@ -8,25 +8,24 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T19:43:22Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Wu (2003): On the linear independence measure of logarithms of rational numbers
 
 [[_index|..]]
 
-[[wu_2003_linear_independence_logs/wu_2003_linear_independence_logs.pdf|wu_2003_linear_independence_logs.pdf]]: ...
-
 ***
 
 ## Source
 
-[[wu_2003_linear_independence_logs/wu_2003_linear_independence_logs.pdf|wu_2003_linear_independence_logs.pdf]] is the canonical source.
-
-The copy's URL and retrieval date were not recorded. Held as
-[wu_2003_linear_independence_logs.pdf](wu_2003_linear_independence_logs.pdf):
-385,807 bytes. Page 1 prints "© 2002 American Mathematical Society"; no
+The copy's URL and retrieval date were not recorded. The copy read was
+`wu_2003_linear_independence_logs.pdf`
+(385,807 bytes). Page 1 prints "© 2002 American Mathematical Society"; no
 license is stated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -45,4 +44,12 @@ height convention; p. 911's 7.6155 asymptotic record is the ledger's
 sharpening bench, with no printed validity threshold)]], which links
 this PDF directly.
 
-Read status: claims checked — the statements the corpus consumes are digit-level cross-checks, read against the held print by L328's source ledger and L372's demand_set_published_frontier citation ledger: p. 902 (Rhin's 7.616 measure credited under the same height convention), p. 907 (the Rhin-Toffin measure superseded by Corollary 6), and p. 911 (nu(1, ln 2, ln 3) <= 7.6155 asymptotic, printed with the letter mu for the measure the introduction denotes nu, with the read's point being the hypothesis it lacks — no printed validity threshold, so it is never substituted for L328's constants); proofs not verified; author-recorded.
+Read status: claims checked — the statements the corpus consumes are digit-level
+cross-checks, read against the print read by L328's source ledger and L372's
+demand_set_published_frontier citation ledger: p. 902 (Rhin's 7.616 measure
+credited under the same height convention), p. 907 (the Rhin-Toffin measure
+superseded by Corollary 6), and p. 911 (nu(1, ln 2, ln 3) <= 7.6155 asymptotic,
+printed with the letter mu for the measure the introduction denotes nu, with the
+read's point being the hypothesis it lacks — no printed validity threshold, so
+it is never substituted for L328's constants); proofs not verified;
+author-recorded.

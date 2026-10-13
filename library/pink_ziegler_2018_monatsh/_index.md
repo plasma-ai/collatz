@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:24:11Z
-updated: 2026-10-07T10:01:41Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Pink–Ziegler (2018): u_n + u_m = w p_1^z_1 ⋯ p_s^z_s, effective bounds
@@ -25,8 +25,6 @@ updated: 2026-10-07T10:01:41Z
 ν_p(log_p(ξ)) = ν_p(ξ − 1) (8); at |ξ − 1|_p = p^(−1/(p−1)) the
 equalities become ≤ in (7) and ≥ in (8). A recalled property of the
 p-adic logarithm, not a result of the paper.
-
-[[pink_ziegler_2018_monatsh/pink_ziegler_2018_monatsh.pdf|pink_ziegler_2018_monatsh.pdf]]: ...
 
 [[pink_ziegler_2018_monatsh/theorem_2|theorem_2]]: Bugeaud–Laurent's Corollary 1 as Pink–Ziegler state it (preprint page
 8): for positive integers b_1, b_2 and multiplicatively independent
@@ -46,16 +44,18 @@ für Mathematik **185** (2018), no. 1, 103–131. DOI
 (Crossref, whose issued date is 20 October 2017). The preprint is
 arXiv:1604.04720v1 [math.NT], submitted 16 April 2016, the only version
 on arXiv. The inspected copy is the preprint's arXiv file
-(`https://arxiv.org/pdf/1604.04720v1`). Held as
-[pink_ziegler_2018_monatsh.pdf](pink_ziegler_2018_monatsh.pdf): 327,074
-bytes. The arXiv record names arXiv's non-exclusive distribution license
-(arXiv:1604.04720), every other right reserved. It has 25 pages stamped
-"arXiv:1604.04720v1 [math.NT] 16 Apr 2016" on page 1, a LaTeX file with a
-reliable text layer; the statements below were read on the page image of
-preprint page 8. The journal version was not inspected: every page, section,
-display and theorem number on this card is the preprint's, and the corpus's
-"eq. (8)" is matched against the preprint only. The pages read print no usage
-notice.
+(`https://arxiv.org/pdf/1604.04720v1`). The copy read was
+`pink_ziegler_2018_monatsh.pdf` (327,074 bytes). The arXiv record names arXiv's
+non-exclusive distribution license (arXiv:1604.04720), every other right
+reserved. It has 25 pages stamped "arXiv:1604.04720v1 [math.NT] 16 Apr 2016" on
+page 1, a LaTeX file with a reliable text layer; the statements below were read
+on the page image of preprint page 8. The journal version was not inspected:
+every page, section, display and theorem number on this card is the preprint's,
+and the corpus's "eq. (8)" is matched against the preprint only. The pages read
+print no usage notice.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -106,15 +106,14 @@ The corpus names the paper on one research page, twice.
 [[../wiki/research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|The
 dlog_linear_forms_trichotomy route]] describes
 [[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591]]
-(C.1)–(C.3) as carrying Bugeaud–Laurent 1996 Theorem 3 as a held
-primary, with Pink–Ziegler's Theorem 2 as a corroborating transcription
-of Corollary 1. It cites preprint display (8)'s log isometry with its
-proviso, and later cites "Bugeaud–Laurent, J. Number Theory 61 (1996), 311–342,
-Corollaries 1/2 (via the agreeing transcriptions in Pink–Ziegler,
-Monatsh. Math. 185 (2018), arXiv:1604.04720v1, Theorem 2 and the same thesis):
-constant 48/(log 2)⁴ = 207.95 at p = 2 on rationals, cap ≤
-207.95·h′(α₁)h′(α₂)·H² (κ = 2, smallest constants at n = 2)". Against
-the preprint: display (8) holds under the proviso
+(C.1)–(C.3) as carrying Bugeaud–Laurent 1996 Theorem 3 as a carded primary, with
+Pink–Ziegler's Theorem 2 as a corroborating transcription of Corollary 1. It
+cites preprint display (8)'s log isometry with its proviso, and later cites
+"Bugeaud–Laurent, J. Number Theory 61 (1996), 311–342, Corollaries 1/2 (via the
+agreeing transcriptions in Pink–Ziegler, Monatsh. Math. 185 (2018),
+arXiv:1604.04720v1, Theorem 2 and the same thesis): constant 48/(log 2)⁴ =
+207.95 at p = 2 on rationals, cap ≤ 207.95·h′(α₁)h′(α₂)·H² (κ = 2, smallest
+constants at n = 2)". Against the preprint: display (8) holds under the proviso
 |ξ − 1|_p < p^{−1/(p−1)} (for p = 2, ξ ≡ 1 mod 4), and it is a
 property of the p-adic logarithm
 recalled from the literature (the preprint cites its [15, Chapter 5.1]),
@@ -129,7 +128,7 @@ p^f − 1", so the preprint corroborates the Corollary 1 form of L591's
 constants; whether the authors' statement is verbatim to
 Bugeaud–Laurent's print is a question for the
 [[bugeaud_laurent_1996_padic_distance_powers/_index|Bugeaud–Laurent
-card]], which holds the primary; and "the same thesis" is the Chim
+card]], which records the primary; and "the same thesis" is the Chim
 thesis, not held. No claim consumes this paper.
 
 **Read status: claims checked, preprint only.** Displays (7) and (8) with

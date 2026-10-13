@@ -7,7 +7,7 @@ desc: |
   conductor-free, and what stays open for proper segments is the
   order of visitation, never which values occur; and the
   long-window character-sum law at q = 3^n (cited to the
-  Konyagin-Shparlinski tract, not held; Korobov 1972 is the held
+  Konyagin-Shparlinski tract, not held; Korobov 1972 is the carded
   source), the literature cap on where a proper-segment floor can
   live.  Tier-0 by construction; one directory per idea.
 tags: []
@@ -59,7 +59,7 @@ ground shrinks to short windows.  The lead cites these bounds to the
 Konyagin-Shparlinski tract, which is not held and whose inventory L568's
 prime-power frontier lead records as prime and almost-all composite moduli,
 with no pointwise short-window statement at fixed prime-power conductors;
-the held source for this regime is
+the carded source for this regime is
 Korobov (1972), Theorems 4 and 5 (sums of e(a q^x/p^alpha) over x < P, and
 block counts, modulo p^alpha).  What would upgrade it is recomputing the
 bound's exponents at q = 3^n and stating the crossover against the

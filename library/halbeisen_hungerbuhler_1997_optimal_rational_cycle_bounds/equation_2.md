@@ -15,10 +15,10 @@ updated: 2026-10-05T06:03:24Z
 
 The [source digest](_index.md) identifies Halbeisen and Hungerbühler,
 *Optimal bounds for the length of rational Collatz cycles*, Acta Arith.
-78 (1997), 227–239. This extraction uses only its held 13-page author copy,
+78 (1997), 227–239. This extraction uses only its 13-page author copy,
 identified on the source digest. The recursion is **display (2)** in Section
 2, “Auxiliary results,” on printed author-copy page 2:
-[PDF page 2](halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf#page=2),
+PDF page 2,
 zero-based PDF index 1. There is no separate numbered Definition heading.
 The author copy prints local page numbers; an exact correspondence to individual
 journal pages in 227–239 has not been verified.

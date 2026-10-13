@@ -159,7 +159,7 @@ edit characterization of division by two on `L_{3/2}`; Frougny–Klouda
 systems, and the capped-withholding determinization technique is
 standard transducer theory (AFS print the odometer's sequentiality — as
 a prose construction in §3.2.3 with Figure 3, not a numbered statement).
-Subject to independent literature audit (AFS is held on the card
+Subject to independent literature audit (AFS is carded on the card
 above; Frougny–Klouda is not held in `library/`), the new package
 here is the inverse terminal relation, uniqueness of the accepting
 split, odd-input exclusion after external restriction, the exact

@@ -10,7 +10,7 @@ desc: |
   door's F-ledger complement narrows to the unbounded bank. Map: T.
 tags: []
 sources:
-  - "J.-H. Evertse, On sums of S-units and linear recurrences, Compositio Mathematica 53 (1984), 225-244, Theorem 1 / Corollary 1. https://www.numdam.org/item/CM_1984__53_2_225_0.pdf (held on the library card evertse_1984_sums_of_s_units; the import is cited by locator only — the primary-source FIDELITY verification landed (the five-seam primary-source pass of record: licensed as printed; its lead page is this claim's leads/evertse_primary_pass); the NOVELTY check is delivered (the divergent-side literature sweep of record: all three objects not found in print; contacts named below))"
+  - "J.-H. Evertse, On sums of S-units and linear recurrences, Compositio Mathematica 53 (1984), 225-244, Theorem 1 / Corollary 1. https://www.numdam.org/item/CM_1984__53_2_225_0.pdf (carded on the library card evertse_1984_sums_of_s_units; the import is cited by locator only — the primary-source FIDELITY verification landed (the five-seam primary-source pass of record: licensed as printed; its lead page is this claim's leads/evertse_primary_pass); the NOVELTY check is delivered (the divergent-side literature sweep of record: all three objects not found in print; contacts named below))"
   - "J.-H. Evertse, K. Gyory, On the numbers of solutions of weighted unit equations, Compositio Mathematica 66 (1988), 329-354. https://www.numdam.org/item/CM_1988__66_3_329_0.pdf (cross-check of the weighted formulation)"
 id: L580
 statement: |
@@ -20,7 +20,7 @@ statement: |
   hop by THEOREM U: m'·2^{d'+g} = 3^d·m + (2^g − 1), gap
   g = v_2(3^d·m − 1) >= 1); divergence consumed exactly where named
   (L29(i): values -> infinity, pairwise distinct). IMPORTED THEOREM
-  (cited by locator only, held on the library card evertse_1984_sums_of_s_units,
+  (cited by locator only, carded on the library card evertse_1984_sums_of_s_units,
   never re-proved; qualitative finiteness only, NO effectivity available):
   Evertse 1984 (Compositio Math. 53, 225-244,
   Theorem 1 / Corollary 1) — in a fixed number field with fixed finite
@@ -168,13 +168,16 @@ L577 and warrant nothing here. No report of the post-repair pass, and no
 grade or decision record of a tier for this claim, is retained in this
 repository. On 2026-10-07 the statement's IMPORTED THEOREM parenthetical was
 corrected from "no frozen copy carried" to "held on the library card
-evertse_1984_sums_of_s_units", the card that holds the Numdam copy of the paper
-with Theorem 1 and Corollary 1 carded (page 227), with the sources line changed
-to match. On 2026-10-07 the statement's clause (c) was corrected from "X_f <
-82.2·O·E" to "X_f < 57·O·E/ln 2", the bound L376's _proof.md derives below its
-fence (THEOREM NO-U1-RETURN-PW at (mu, kappa) = (2, 57): X_f + 1 < 57·O·E/ln 2,
-the E-form of its coverage clause); 57/ln 2 is about 82.23, so 82.2 stated a
-slightly stronger bound than L376 proves. On 2026-10-07 the statement's
+evertse_1984_sums_of_s_units", the card that records the Numdam copy of the
+paper with Theorem 1 and Corollary 1 carded (page 227), with the sources line
+changed to match; on 2026-10-13 both came to read "carded on" in place of
+"held on", when the library stopped holding the paper's file, since no license
+on record permits its redistribution. On 2026-10-07 the statement's clause (c)
+was corrected from
+"X_f < 82.2·O·E" to "X_f < 57·O·E/ln 2", the bound L376's _proof.md derives
+below its fence (THEOREM NO-U1-RETURN-PW at (mu, kappa) = (2, 57): X_f + 1 <
+57·O·E/ln 2, the E-form of its coverage clause); 57/ln 2 is about 82.23, so 82.2
+stated a slightly stronger bound than L376 proves. On 2026-10-07 the statement's
 IMPORTED THEOREM paraphrase was corrected from "fixed finite place set" to
 "fixed finite place set containing the infinite places", the hypothesis
 Theorem 1 prints ("a finite set of primes on K enclosing S_∞", Evertse 1984,

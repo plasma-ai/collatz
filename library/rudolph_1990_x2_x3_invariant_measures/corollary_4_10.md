@@ -17,14 +17,14 @@ updated: 2026-10-05T06:03:24Z
 ***
 
 Corollary 4.10 and its proof are on **printed page 405 / PDF page 11** of the
-[[rudolph_1990_x2_x3_invariant_measures/_index|held journal edition]].
+[[rudolph_1990_x2_x3_invariant_measures/_index|journal edition]].
 This extraction fixes **p=2, q=3**, retaining the coprimality assumption of
 the preceding [[rudolph_1990_x2_x3_invariant_measures/theorem_4_9|Theorem 4.9]].
 The corollary does not repeat that assumption in its printed line.
 
 ## Printed statement and notation ambiguity
 
-The held page reads
+The page reads
 
 \[
  \mu\in\widehat{\mathcal M}_0,\qquad \mu\ne m
@@ -35,9 +35,9 @@ The held page reads
 The hat on \(\mathcal M_0\) is visible in the source image. It is retained
 here as printed, although \(\widehat{\mathcal M}_0\) was defined for the
 symbolic lift, while the measure \(\mu\), \(m\), and original maps
-\(T_0,S_0\) use circle notation. This is a notation ambiguity in the held
-text. Writing \(\mu\in\mathcal M_0\) instead would be an interpretation,
-not a verbatim transcription or a checked erratum.
+\(T_0,S_0\) use circle notation. This is a notation ambiguity in the text read.
+Writing \(\mu\in\mathcal M_0\) instead would be an interpretation, not a
+verbatim transcription or a checked erratum.
 
 ## Circle interpretation
 

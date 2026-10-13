@@ -113,7 +113,7 @@ precision (J saturation is complete at k = 4); delta lag ~2.2e-3 at delta = 1/32
 lag parameter is load-bearing for this rung's headline); and the dominant term,
 advanced-term truncation ~0.0444, up to the untruncated k = 4 supremum
 ~0.689109. The printed gamma_4 entry in [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2|Krasikov-Lagarias Table 2]]
-(held arXiv:math/0205002v1, printed/file page 16) is 0.6891080. Those
+(arXiv:math/0205002v1, printed/file page 16) is 0.6891080. Those
 displayed strings differ in the sixth decimal place; they do not support
 agreement at all six places. The k = 2 comparison is 0.4365884 versus
 0.4365880, and the k = 3 comparison is 0.611262 versus 0.6112620. These

@@ -182,7 +182,7 @@ against the effective irrationality measure |L3 - h/q| > 1/(360
 q^{143/10})
 ([[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]], tier 1,
 filed with exactly this bound as EIM(14.3, 360, 1); its provenance grade
--- primary-confirmed against the held Rhin 1987 Proposition (p. 160;
+-- primary-confirmed against the Rhin 1987 Proposition (p. 160;
 claims checked, proof not verified) -- is stated on its page and travels
 with any consumption). What the bound is for: it tames monster partial
 quotients, keeping the log2(3q_k) correction in the availability

@@ -2,7 +2,7 @@
 name: lehtonen_2009_undecidable_permutation_natural_numbers
 title: "Lehtonen (2009): an undecidable permutation of the natural numbers"
 desc: |
-  Lehtonen, RP 2009, LNCS 5797, 120–126, held as a PDF assembled from page
+  Lehtonen, RP 2009, LNCS 5797, 120–126, read as a PDF assembled from page
   captures of the publisher's chapter (term reserved). Theorem 1: recursive
   sets A_1, ..., A_5 partitioning N make f(n) = n/2 − 1/2, n/2, n/2 + 1/2,
   2n, 2n + 1 on A_1, ..., A_5 a permutation for which it is undecidable
@@ -12,16 +12,13 @@ desc: |
 tags: []
 sources: []
 license: reserved
-transcription: terms
 created: 2026-10-07T02:02:46Z
-updated: 2026-10-07T19:34:40Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Lehtonen (2009): an undecidable permutation of the natural numbers
 
 [[_index|..]]
-
-[[lehtonen_2009_undecidable_permutation_natural_numbers/lehtonen_2009_undecidable_permutation_natural_numbers.pdf|lehtonen_2009_undecidable_permutation_natural_numbers.pdf]]: ...
 
 [[lehtonen_2009_undecidable_permutation_natural_numbers/theorem_1|theorem_1]]: There are recursive sets A_1, ..., A_5 partitioning N such that the map
 n ↦ (1/2)n − 1/2, (1/2)n, (1/2)n + 1/2, 2n, 2n + 1 on A_1, ..., A_5 is a
@@ -36,23 +33,23 @@ by f and downward by f^{-1}, closes the orbit iff the machine halts. Page
 
 Eero Lehtonen, *An undecidable permutation of the natural numbers*, in
 Reachability Problems (RP 2009), O. Bournez and I. Potapov (eds.), Lecture
-Notes in Computer Science 5797, Springer, 2009, 120–126. Held as
-[lehtonen_2009_undecidable_permutation_natural_numbers.pdf](lehtonen_2009_undecidable_permutation_natural_numbers.pdf):
-a PDF assembled, without recompression, from four screen captures of the
-publisher's online chapter; PDF page 1 shows the chapter's pages 120–121,
-page 2 shows 122–123, page 3 shows
-124–125 and page 4 shows page 126, and every page cited below is the
-chapter's printed page. The publisher's PDF is not held, and the chapter's
-URL and DOI were not recorded when the captures were made. No transcription
-is kept beside the file, since the condition of provision below forbids
-copying its text. Terms: the chapter's first page prints
-"© Springer-Verlag Berlin Heidelberg 2009", so the term is `reserved`.
-Beyond that term, the captures are held under a condition of their
-provision: they stay in this repository and are not copied into any sibling
-corpus, and pages that draw on them paraphrase and do not quote. The paper
+Notes in Computer Science 5797, Springer, 2009, 120–126. The copy read was
+`lehtonen_2009_undecidable_permutation_natural_numbers.pdf`, a PDF assembled,
+without recompression, from four screen captures of the publisher's online
+chapter; PDF page 1 shows the chapter's pages 120–121, page 2 shows 122–123,
+page 3 shows 124–125 and page 4 shows page 126, and every page cited below is
+the chapter's printed page. The publisher's PDF is not held, and the chapter's
+URL and DOI were not recorded when the captures were made. No transcription was
+made, since the condition of provision below forbids copying its text. Terms:
+the chapter's first page prints "© Springer-Verlag Berlin Heidelberg 2009", so
+the term is `reserved`. Beyond that term, the captures were provided under a
+condition: that they stay in this repository and are not copied into any sibling
+corpus, and that pages drawing on them paraphrase and do not quote. The paper
 continues Section 3 of
-[[lehtonen_2008_two_undecidable_variants_collatz_problems/_index|the
-author's 2008 note]], its reference [1], with a binary coding.
+[[lehtonen_2008_two_undecidable_variants_collatz_problems/_index|the author's 2008 note]], its reference [1], with a binary coding.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

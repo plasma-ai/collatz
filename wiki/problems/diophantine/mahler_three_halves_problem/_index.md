@@ -26,7 +26,7 @@ Z-numbers, a partial claim on an open problem.
 
 **Statement.** A Z-number is a positive real number x such that for every
 integer n ≥ 0 the fractional part of x (3/2)^n lies in [0, 1/2) (Mahler 1968,
-definition (1), page 313 of the held paper). Mahler's problem asks whether any
+definition (1), page 313 of the paper). Mahler's problem asks whether any
 Z-number exists; the expected answer is that none does, a conjecture that
 Flatto, Lagarias and Pollington (1995, page 126) attribute to Mahler.
 
@@ -54,8 +54,7 @@ Collatz divergence problem, not back.
 
 ## Sources
 
-[[../library/mahler_1968_powers_three_halves/_index|Mahler 1968, held with a
-verified statement record]] and its
+[[../library/mahler_1968_powers_three_halves/_index|Mahler 1968, with a verified statement record]] and its
 [[../library/mahler_1968_powers_three_halves/statement_24|result (24)]];
 [[../library/flatto_lagarias_pollington_1995_fractional_parts/_index|Flatto–Lagarias–Pollington
 1995]] on the fractional parts of ξ (3/2)^n; the

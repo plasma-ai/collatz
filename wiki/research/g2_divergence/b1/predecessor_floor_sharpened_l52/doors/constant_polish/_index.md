@@ -66,7 +66,7 @@ independent of 1-3.
 — numerically ~0.4365884 in floats, against the shortcut-map gamma_2 = 0.4365880
 printed in
 [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2|Krasikov-Lagarias 2003 Table 2]]
-(held arXiv:math/0205002v1, page 16; the print takes its k <= 9 values from
+(arXiv:math/0205002v1, page 16; the print takes its k <= 9 values from
 Applegate-Lagarias): agreement to six decimal places of the seven printed, a
 consistency comparison rather than an identity (see the ladder rungs' pages for
 the identity conjecture). The float supremum is an estimate with no retained

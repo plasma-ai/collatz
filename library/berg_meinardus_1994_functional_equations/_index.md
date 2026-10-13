@@ -4,21 +4,19 @@ title: "Berg–Meinardus (1994): functional equations for Collatz"
 desc: |
   Berg–Meinardus (1994): forward-orbit generating functions and the linear
   functional equations equivalent to the Collatz conjecture. Publisher's
-  PDF held; the map t, Lemma 5, the series (13), (14) and (20), Theorems
+  PDF read; the map t, Lemma 5, the series (13), (14) and (20), Theorems
   2–5 and Conjectures 1–3 claims checked on the page images; no proof
   read.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-09T14:08:18Z
-updated: 2026-10-07T22:28:38Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Berg–Meinardus (1994): functional equations for Collatz
 
 [[_index|..]]
-
-[[berg_meinardus_1994_functional_equations/berg_meinardus_1994_functional_equations.pdf|berg_meinardus_1994_functional_equations.pdf]]: ...
 
 ***
 
@@ -36,16 +34,16 @@ Subject Classification: 11B37, 39B32" and the keywords "3n + 1 problem,
 Collatz Conjecture, generating functions"; the last page prints the
 authors' addresses (Fachbereich Mathematik, Universität Rostock; Fakultät
 für Mathematik und Informatik, Universität Mannheim) and "Eingegangen am
-1. Juni 1993". The held file is the publisher's PDF, Springer's
+1. Juni 1993". The copy read is the publisher's PDF, Springer's
 per-article download, fetched through
 `https://doi.org/10.1007/BF03323136` (the paper is not open access; the
 file prints no license notice, and this card claims no redistribution
 right). It has 12 PDF pages
 carrying the printed pages 1–12, a 2013 Acrobat Paper Capture scan with an
 OCR text layer that garbles the displays, so statements must be read on
-the page images; no download stamp or license notice is printed. Held as
-[berg_meinardus_1994_functional_equations.pdf](berg_meinardus_1994_functional_equations.pdf):
-910,631 bytes.
+the page images; no download stamp or license notice is printed. The copy read
+was `berg_meinardus_1994_functional_equations.pdf`
+(910,631 bytes).
 
 ## Digest and reading status
 
@@ -247,8 +245,12 @@ convergence remark and Theorem 2 (page 4); the degree of p_m, Conjecture 2 and
 Theorem 3 (page 5); F (20) with its polydisk, (21)–(23), H_3 and Theorem 4
 (page 6); (27), Corollary 2, (28) and (29) (page 7); (30)–(35) with Lemma 6
 (page 8); and (39), Conjecture 3 and Theorem 5 (page 9), each read clause by
-clause on the page images of the held print, whose text layer garbles the
+clause on the page images of the print, whose text layer garbles the
 displays. Everything else named above is **unread**. No proof grade is
 claimed, and no result page is extracted: the consumers take attribution and
 reformulations, and a page that later consumes a statement of the paper
 inherits this claims-checked standing and discloses it.
+
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.

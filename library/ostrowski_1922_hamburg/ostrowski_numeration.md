@@ -34,10 +34,9 @@ and agree with conditions (1) and (2) below, as the
 [[ostrowski_1922_hamburg/_index|source digest]] records. The
 paper states neither the uniqueness of the expansion nor the carry
 condition (3); those two clauses are read only in the carrier. The
-statement below is Theorem 3.9.1 of the held
-[[allouche_shallit_2003_automatic_sequences/_index|Allouche–Shallit
-(2003)]], page 106, whose notes on page 126 attribute the theorem to
-this paper.
+statement below is Theorem 3.9.1 of the
+[[allouche_shallit_2003_automatic_sequences/_index|Allouche–Shallit (2003)]],
+page 106, whose notes on page 126 attribute the theorem to this paper.
 
 Setting (page 106). Every irrational real number alpha has a unique
 infinite simple continued fraction alpha = [a_0, a_1, a_2, ...]; with
@@ -73,7 +72,7 @@ uses below.
 **Read status: claims checked** for the paper's expansion (1) (page 78) and
 digit bound (page 80), read clause by clause on the page images. The carrier
 statement, Theorem 3.9.1, was read clause by clause on the page image of page
-106 of the held Allouche–Shallit PDF with its proof and (3.33) on the text
+106 of the Allouche–Shallit PDF with its proof and (3.33) on the text
 layer of pages 106–107; the grade for that theorem is the
 [[allouche_shallit_2003_automatic_sequences/_index|Allouche–Shallit
 card]]'s, and this page records none against the paper for uniqueness and the

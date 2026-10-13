@@ -2,7 +2,7 @@
 name: slater_1967_pcps/three_gap_theorem
 title: "Three gap theorem as carried by Alessandri–Berthé"
 desc: |
-  The three gap (return-time) theorem as the held Alessandri-Berthe
+  The three gap (return-time) theorem as the Alessandri-Berthe
   survey states it in Slater's notation: for irrational alpha in (0, 1)
   and beta in (0, 1/2), the gaps between successive j with {j alpha} <
   beta take at most three values, one the sum of the other two, namely
@@ -23,7 +23,7 @@ updated: 2026-10-07T19:40:38Z
 
 ## Statement
 
-Carrier. Section 4, "The three gap theorem", of the held survey
+Carrier. Section 4, "The three gap theorem", of the survey
 [[alessandri_berthe_1998_three_distance_theorems/_index|Alessandri–Berthé (1998)]]
 (author-copy pages 13–14), which says "The formulation of the three gap
 theorem quoted below is due to Slater. Following the notation of [51]
@@ -72,7 +72,7 @@ cites Florek ([25]) and others for further proofs.
 
 **Read status: unread.** Slater's paper is not held and none of its
 text was read; the statement above is the survey's, read on the text
-layer of the held Alessandri–Berthé PDF. Whether Slater's print states
+layer of the Alessandri–Berthé PDF. Whether Slater's print states
 the theorem with the hypothesis β < 1/2, for one-sided or two-sided
 sequences, with the position-free form, or with these frequencies, is
 unverified. No proof is verified.

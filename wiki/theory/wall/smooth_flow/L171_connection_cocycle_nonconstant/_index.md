@@ -91,7 +91,7 @@ is annihilable by a slope-faithful deformation -- interpolation decoration, not
 integer-data content.
 
 **Literature.** [[../library/chamberland_1996_continuous_extension_real_line/extension_definition|Chamberland's
-unnumbered extension definition]] (held-copy printed/PDF pages 1–2) supplies
+unnumbered extension definition]] (-copy printed/PDF pages 1–2) supplies
 attribution for the formula f_C. The definition and map/domain conventions
 are claims checked; source proofs are not verified. The abstract uses
 T: Z -> Z, while the introduction explicitly states agreement on positive

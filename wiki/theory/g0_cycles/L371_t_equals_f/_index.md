@@ -142,7 +142,7 @@ exact cycle equation whose carry sums define F and T]], while
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328 supplies the
 effective irrationality measure]] used only to close the all-K tail
 of the strip classification. The
-[[../library/diophantine_linear_forms|linear-forms shelf holds
+[[../library/diophantine_linear_forms|linear-forms shelf lists
 Rhin's 1987 primary and the Wu, Waldschmidt, and Simons--de Weger
 chain corroborating L328's imported measure]].
 

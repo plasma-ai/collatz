@@ -29,7 +29,7 @@ functional of the gap tuple and the offset word (b_0, ..., b_(m-1))
 jointly. Tao's mechanism consumes decay of the Fourier coefficients
 of the residue law at 3-adically complex frequencies. The import
 [IMPORT-CS] (a door of the consumption-map claim) covers the
-constant-offset case only: Tao's Proposition 1.17 (held arXiv v7, an
+constant-offset case only: Tao's Proposition 1.17 (arXiv v7, an
 author claim checked, its proof unverified) states decay for the
 genuine Syracuse variables (offset +1), and L434's exact beta-scaling
 identity would carry that to any single unit beta once F_m^1(G) is

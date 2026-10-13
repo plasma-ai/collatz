@@ -42,7 +42,7 @@ commit is not in this repository's history. The exact source-card and
 `.txt` appended to the Markdown filenames, so this record does not rely on
 later source-page edits or on an available historical Git object. Line numbers
 in the original report and map refer to that frozen version. The primary is
-the [held PDF](../../../mahler_1968_powers_three_halves.pdf) on the
+the held PDF on the
 [source digest](../../../_index.md).
 
 The reviewer read both source pages completely. Assessment covers the literal

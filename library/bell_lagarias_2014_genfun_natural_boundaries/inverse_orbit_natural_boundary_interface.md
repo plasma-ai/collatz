@@ -22,10 +22,10 @@ value-set indicator records the hypotheses still needed to transfer them.
 
 Source: Jason P. Bell and Jeffrey C. Lagarias, *3x+1 Inverse Orbit Generating
 Functions Almost Always Have Natural Boundaries*,
-[held PDF](bell_lagarias_2014_genfun_natural_boundaries.pdf),
+PDF,
 [arXiv:1408.6884v1](https://arxiv.org/abs/1408.6884v1). The first-page strip
 is; the internal date line is 22 August 2014, v4.3.
-Both identify the same held file. It has 15 physical pages; all page numbers
+Both identify the same file. It has 15 physical pages; all page numbers
 below are one-based **file pages**, not journal pagination. Printed page
 number 1 is visible on the first page. The
 [source card](_index.md) retains the separate bibliographic and Section 7
@@ -33,7 +33,7 @@ coverage records.
 
 **Standing:** claims checked, author-recorded, for the statements and
 definitions expressly listed in the coverage table below. The account was
-compared clause by clause with the held page images. Source proofs have not
+compared clause by clause with the page images read. Source proofs have not
 been verified, and this is not an independent statement-fidelity assessment
 or a proof of a forward-orbit application.
 
@@ -277,7 +277,7 @@ paragraph, with their proof outside this account.
 
 ## Reading coverage and remaining source limits
 
-| Held location | Coverage |
+| File location | Coverage |
 | --- | --- |
 | File p. 1 | Title, version/date strip, (1.1), and the positive-integer Collatz condition read. Abstract is overview only. |
 | File p. 2 | (1.3), unnumbered forward/backward definitions, (1.5), admissible integer parameters, and positive-support convention checked. |

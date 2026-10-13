@@ -8,26 +8,25 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-08T00:02:58Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Erdos–Jabotinsky (1960): On analytic iteration
 
 [[_index|..]]
 
-[[erdos_jabotinsky_1960_analytic_iteration/erdos_jabotinsky_1960_analytic_iteration.pdf|erdos_jabotinsky_1960_analytic_iteration.pdf]]: ...
-
 ***
 
 ## Source
 
-[[erdos_jabotinsky_1960_analytic_iteration/erdos_jabotinsky_1960_analytic_iteration.pdf|erdos_jabotinsky_1960_analytic_iteration.pdf]] is the canonical source.
-
-The copy's URL and retrieval date were not recorded. Held as
-[erdos_jabotinsky_1960_analytic_iteration.pdf](erdos_jabotinsky_1960_analytic_iteration.pdf):
-2,440,357 bytes. No notice is printed; the publisher's article page shows "©
+The copy's URL and retrieval date were not recorded. The copy read was
+`erdos_jabotinsky_1960_analytic_iteration.pdf`
+(2,440,357 bytes). No notice is printed; the publisher's article page shows "©
 Hebrew University of Jerusalem" and names no license
 (https://doi.org/10.1007/BF02786856, read 2026-10-02).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

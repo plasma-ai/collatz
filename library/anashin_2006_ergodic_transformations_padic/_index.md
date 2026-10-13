@@ -9,28 +9,26 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-07T19:21:58Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Anashin (2006): Ergodic transformations in the space of p-adic integers
 
 [[_index|..]]
 
-[[anashin_2006_ergodic_transformations_padic/anashin_2006_ergodic_transformations_padic.pdf|anashin_2006_ergodic_transformations_padic.pdf]]: ...
-
 ***
 
 ## Source
 
-[[anashin_2006_ergodic_transformations_padic/anashin_2006_ergodic_transformations_padic.pdf|anashin_2006_ergodic_transformations_padic.pdf]] is the canonical source.
-
 The first page's arXiv stamp reads `arXiv:math/0602083v1 [math.DS] 5 Feb 2006`,
-so the file is arXiv's PDF of v1 (`https://arxiv.org/pdf/math/0602083v1`). Held
-as
-[anashin_2006_ergodic_transformations_padic.pdf](anashin_2006_ergodic_transformations_padic.pdf):
-309,941 bytes. The arXiv abstract page reads "assumed 1991-2003 license"
+so the file is arXiv's PDF of v1 (`https://arxiv.org/pdf/math/0602083v1`). The
+copy read was `anashin_2006_ergodic_transformations_padic.pdf`
+(309,941 bytes). The arXiv abstract page reads "assumed 1991-2003 license"
 (https://arxiv.org/abs/math/0602083v1, read 2026-10-02): arXiv's assumed
 license, every other right reserved.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -64,4 +62,4 @@ dormant transfer-operator-variant door]], and
 [[../wiki/research/wall/foundations/mahler_windows_level_blind_l290/doors/tail_functional_survivors/_index|L290's
 tail-functional-survivors door]].
 
-Read status: unread — no consumer; the measure-preservation and ergodicity criteria are held as prospective tooling (the L289/L290 hooks above and L290's tail-functional-survivors door are reference-only edges consuming nothing), so no consumed statement has been read against the text; an open prior-art debt only if a consumer arrives.
+Read status: unread — no consumer; the measure-preservation and ergodicity criteria are carded as prospective tooling (the L289/L290 hooks above and L290's tail-functional-survivors door are reference-only edges consuming nothing), so no consumed statement has been read against the text; an open prior-art debt only if a consumer arrives.

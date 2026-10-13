@@ -10,26 +10,25 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T19:24:25Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Chamberland (2015): Averaging Structure in the 3x+1 Problem
 
 [[_index|..]]
 
-[[chamberland_2015_averaging_structure/chamberland_2015_averaging_structure.pdf|chamberland_2015_averaging_structure.pdf]]: ...
-
 ***
 
 ## Source
 
-[[chamberland_2015_averaging_structure/chamberland_2015_averaging_structure.pdf|chamberland_2015_averaging_structure.pdf]] is the canonical source.
+The copy's URL and retrieval date were not recorded. The copy read was
+`chamberland_2015_averaging_structure.pdf`
+(133,022 bytes). The file is the author's 2014 manuscript from the author's own
+site, not the journal edition, and prints no notice; no publisher page applies,
+and the term is unstated.
 
-The copy's URL and retrieval date were not recorded. Held as
-[chamberland_2015_averaging_structure.pdf](chamberland_2015_averaging_structure.pdf):
-133,022 bytes. The file is the author's 2014 manuscript from the author's own site, not
-the journal edition, and prints no notice; no publisher page applies, and the
-term is unstated.
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

@@ -8,7 +8,7 @@ desc: |
   iff balanced aperiodic), mechanical words, Theorem 2.1.13 (Sturmian
   iff balanced aperiodic iff irrational mechanical) with Lemmas
   2.1.14-2.1.15, Proposition 2.1.18 (one factor set per slope). The
-  complexity theorem is chapter 1's Theorem 1.3.13, held beside it, unread;
+  complexity theorem is chapter 1's Theorem 1.3.13, unread;
   no recurrence function here.
 tags: []
 sources: []
@@ -16,7 +16,7 @@ license:
   lothaire_2002_algebraic_combinatorics_words.pdf: reserved
   lothaire_2002_algebraic_combinatorics_words_chapter_1.pdf: unstated
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-07T20:08:07Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Lothaire (2002), chapter 2: Sturmian words
@@ -29,10 +29,6 @@ and aperiodic if alpha is irrational, for every intercept rho and for
 lower and upper words alike; with Theorem 2.1.5 it gives that a lower
 mechanical word of irrational slope is Sturmian at every intercept.
 
-[[lothaire_2002_algebraic_combinatorics_words/lothaire_2002_algebraic_combinatorics_words.pdf|lothaire_2002_algebraic_combinatorics_words.pdf]]: ...
-
-[[lothaire_2002_algebraic_combinatorics_words/lothaire_2002_algebraic_combinatorics_words_chapter_1.pdf|lothaire_2002_algebraic_combinatorics_words_chapter_1.pdf]]: ...
-
 [[lothaire_2002_algebraic_combinatorics_words/theorem_2_1_13|theorem_2_1_13]]: Theorem 2.1.13 (chapter file page 51): for an infinite word s over
 {0, 1}, (i) s is Sturmian, (ii) s is balanced and aperiodic, (iii) s is
 irrational mechanical are equivalent; proved from Theorem 2.1.5 and
@@ -42,8 +38,7 @@ and Hedlund (1940).
 [[lothaire_2002_algebraic_combinatorics_words/theorem_2_1_5|theorem_2_1_5]]: Theorem 2.1.5 (chapter file page 43): an infinite word x over {0, 1}
 is Sturmian (P(x, n) = n + 1 for all n) if and only if it is balanced
 and aperiodic; read as a dichotomy, a balanced infinite word is
-Sturmian or eventually periodic. Uses chapter 1's Theorem 1.3.13,
-held in the chapter 1 file, unread.
+Sturmian or eventually periodic. Uses chapter 1's Theorem 1.3.13, printed in the chapter 1 file, unread.
 
 ***
 
@@ -63,9 +58,9 @@ the book itself is authored as "M. Lothaire".
 Inspected copy: the chapter file posted on that page,
 `http://www-igm.univ-mlv.fr/~berstel/Lothaire/ChapitresACW/C2.ps`
 (PostScript produced by dvips(k) 5.86 from the book's TeX source
-`livre.dvi`), converted to PDF with Ghostscript 10.07.1. Held as
-[lothaire_2002_algebraic_combinatorics_words.pdf](lothaire_2002_algebraic_combinatorics_words.pdf):
-439,435 bytes. The PostScript container it was converted from is not held:
+`livre.dvi`), converted to PDF with Ghostscript 10.07.1. The copy read was
+`lothaire_2002_algebraic_combinatorics_words.pdf`
+(439,435 bytes). The PostScript container it was converted from is not held:
 `C2.ps`, 734,152 bytes. The PDF has 58 pages. The file is the typeset
 chapter, paginated 40–97 with running heads "Sturmian Words" and the section
 titles, without a date or version stamp; its pagination is that of the source
@@ -76,16 +71,15 @@ are the book's chapter-section-item numbers. The PDF text layer drops the letter
 printed usage notice appears in the chapter file.
 
 Chapter 1, "Finite and Infinite Words", whose Theorem 1.3.13 chapter 2 relies
-on, is held beside it in the same form: the chapter file
+on, was obtained beside it in the same form: the chapter file
 `http://www-igm.univ-mlv.fr/~berstel/Lothaire/ChapitresACW/C1.ps` from the same
 page, fetched and converted to PDF with Ghostscript 10.07.1; the PostScript
-container is not held. Held as
-[lothaire_2002_algebraic_combinatorics_words_chapter_1.pdf](lothaire_2002_algebraic_combinatorics_words_chapter_1.pdf):
-345,051 bytes. For the chapter 2 file, the publisher's book page shows "©
-Cambridge University Press 2002" and names no license
-(https://doi.org/10.1017/CBO9781107326019, read 2026-10-02), so its term is
-reserved; the chapter 1 file is a pre-publication rendering with no title or
-copyright page, and the hosting page states no terms
+container is not held. The copy obtained was
+`lothaire_2002_algebraic_combinatorics_words_chapter_1.pdf` (345,051 bytes). For
+the chapter 2 file, the publisher's book page shows "© Cambridge University
+Press 2002" and names no license (https://doi.org/10.1017/CBO9781107326019, read
+2026-10-02), so its term is reserved; the chapter 1 file is a pre-publication
+rendering with no title or copyright page, and the hosting page states no terms
 (http://www-igm.univ-mlv.fr/~berstel/Lothaire/, read 2026-10-02), so its term is
 unstated. The PDF has 39 pages, paginated 1–39, with the same defective text
 layer as the chapter 2 file (the letter "c" and the fi and fl ligatures are
@@ -93,7 +87,10 @@ dropped, the fonts being dvips bitmaps), so it must be read on the page images.
 Theorem 1.3.13 and Proposition 1.3.14 sit on chapter file page 19, and the notes
 on page 38 attribute Theorem 1.3.13 to Coven and Hedlund (1973); these locators
 were found in the text layer when the file was filed, and nothing of the chapter
-has been read: chapter 1 is unread. No other chapter of the book is held.
+has been read: chapter 1 is unread. No chapter of the book is held.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -198,8 +195,7 @@ to Morse–Hedlund alone, as the chapter's notes do. The primary source
 of these statements is carded at
 [[morse_hedlund_1940_sturmian_trajectories/_index|Morse–Hedlund (1940)]],
 whose "Sturmian" means balanced; the chapter's "Sturmian" is the modern
-complexity-n + 1 sense the corpus uses. Related held cards on the
-shelf:
+complexity-n + 1 sense the corpus uses. Related cards on the shelf:
 [[hieronymi_2021_decidability_sturmian_words/_index|Hieronymi et al. (2021)]],
 [[lopez_stoll_2009_sturmian_conjugacy/_index|Lopez–Stoll (2009)]],
 [[berthe_holton_zamboni_2006_initial_powers/_index|Berthé–Holton–Zamboni (2006)]]

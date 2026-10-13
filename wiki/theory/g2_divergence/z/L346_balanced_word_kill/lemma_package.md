@@ -402,7 +402,7 @@ window), inter-pair gaps EXACTLY {q_{m+1}, q_{m+1} + q_m} (rho = 0
 shows a -1 boundary artifact from the sampling window, disclosed).
 (Classical context:
 [[../library/slater_1967_pcps/three_gap_theorem|Slater's three-gap return-time theorem]]
-— carded unread, in the held Alessandri-Berthé survey's form, which states
+— carded unread, in the Alessandri-Berthé survey's form, which states
 it for interval length beta in ]0, 1/2[ and reaches "any interval" by a
 density remark — gives <= 3
 values for any interval; the special length eta_m degenerates it to 2

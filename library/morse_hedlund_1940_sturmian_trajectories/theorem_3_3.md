@@ -58,7 +58,7 @@ the symbol sequences satisfying Condition S.
 
 **Read status: claims checked; proof not read.** The definitions and
 Theorem 3.3 were read on the page images of pages 3, 4, 7, 8 and 9 of
-the held archive.org copy, and Theorems 6.3 and 7.1 on pages 20 and 22.
+the archive.org copy, and Theorems 6.3 and 7.1 on pages 20 and 22.
 The proof (page 9, from Lemma 3.1 on page 6 read on the text layer) was
 not verified.
 

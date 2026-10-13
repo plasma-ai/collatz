@@ -47,7 +47,7 @@ verdicts -- is complete without it.
 
 **Order of attack.** Any future attempt on this door should FIRST
 check [IMPORT-CS]'s quantifiers against the scales it needs: the
-source quantifiers are pinned at Proposition 1.17 of the held
+source quantifiers are pinned at Proposition 1.17 of
 arXiv:1909.03562v7 (see the character_sum_import door), while their
 adoption for the class variables -- the identification of F_m^1(G)
 with the source law and the beta transfer -- stays open. The

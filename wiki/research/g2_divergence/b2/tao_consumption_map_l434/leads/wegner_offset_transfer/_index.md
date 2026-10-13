@@ -48,8 +48,8 @@ quantity Tao's mechanism consumes does not depend on k, so that
 piece of the proof of Tao's almost-bounded-values theorem -- T.
 Tao, "Almost all orbits of the Collatz map attain almost bounded
 values", Forum of Mathematics, Pi 10 (2022), e12 (arXiv:1909.03562;
-[[../library/tao_2019_almost_all_orbits/_index|the library holds Tao's
-arXiv:1909.03562v7 (tao_2019_almost_all_orbits.pdf), not the
+[[../library/tao_2019_almost_all_orbits/_index|the library card
+records Tao's arXiv:1909.03562v7, not the
 publisher edition; Wegner's preprint is not held]]) -- holds for all
 such 3x+k. Wegner transfers the oscillation/decay piece of the proof,
 not the full theorem. That would be a stated transfer of the decay
@@ -97,7 +97,7 @@ the divergence face]].
 page's proved beta-scaling identity and the T4 inventory row naming
 [IMPORT-CS] ([_proof.md](../../../../../../theory/g2_divergence/b2/L434_tao_consumption_map/_proof.md)); the Wegner citation in
 prose above, tier-0 literature context cited in full and consumed
-by nothing in-tree; the held Tao arXiv v7 as the text whose
+by nothing in-tree; the Tao arXiv v7 as the text whose
 mechanism Wegner generalizes.
 
 **What would upgrade it.** Pin Wegner's distribution relation at

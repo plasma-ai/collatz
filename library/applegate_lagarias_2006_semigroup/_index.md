@@ -7,14 +7,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-08T03:40:38Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Applegate–Lagarias (2006): The 3x+1 Semigroup
 
 [[_index|..]]
-
-[[applegate_lagarias_2006_semigroup/applegate_lagarias_2006_semigroup.pdf|applegate_lagarias_2006_semigroup.pdf]]: ...
 
 [[applegate_lagarias_2006_semigroup/theorem_1_1|theorem_1_1]]: Exact characterization by absence of a factor 3 in the reduced denominator.
 
@@ -29,9 +27,12 @@ The inspected [primary full text](https://arxiv.org/pdf/math/0411140v2) is
 prepublication version. A general redistribution grant was not verified under
 its legacy arXiv license: the abstract page reads "assumed 1991-2003 license"
 (https://arxiv.org/abs/math/0411140v2, read 2026-10-02), every other right
-reserved. Held as
-[applegate_lagarias_2006_semigroup.pdf](applegate_lagarias_2006_semigroup.pdf):
-183,248 bytes.
+reserved. The copy read was
+`applegate_lagarias_2006_semigroup.pdf`
+(183,248 bytes).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 **Read status: claims checked for Theorem 1.1, preprint p. 2**, including the
 semigroup generators on p. 1 and the direction of implication from Collatz.

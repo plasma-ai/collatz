@@ -58,7 +58,7 @@ introduction (Russian 656 / English 661) states the same threshold as
 **Read status: claims checked; proof not verified.** The statement, the
 standing assumptions and the remarks were read on the page images of
 Russian pages 656, 666 and 669 and English pages 661, 671–672 and 674–675 of
-the held copies (identified on the source digest); both editions print γ =
+the copies (identified on the source digest); both editions print γ =
 1/(3·10⁶) in the statement and the final display of the proof as |Σ| ≤ 2P
 p^{−s/(5350 n²)} + P^{3/4} < 3P^{1 − 1/(3·10⁶ r²)} (Russian 669 / English 674).
 The proof (Russian 666–669 / English 672–674), which chooses integers s and n
@@ -74,10 +74,9 @@ korobov_repetend_reformulation route]] records the bound as its ceiling,
 from P ≈ e^{M(ln τ)^{2/3}}, M ≤ 165", and the P > τ^ε remark as
 "3P^{1−γ₁ε²}"; the conclusion, the remarks and the hypotheses α > 12β,
 1.5 < r < α/(8β) and the coprimality conditions match the print, and the
-route's "edition caveat" of a γ = 1/(2·10⁶) edition matches neither 1972
-edition held.
-[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|L527's
-deficit_correlation_closure route]] reads the theorem at p = 3, q = 2
+route's "edition caveat" of a γ = 1/(2·10⁶) edition matches neither 1972 edition
+read.
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/_index|L527's deficit_correlation_closure route]] reads the theorem at p = 3, q = 2
 (where (7) gives β = 1, since 2² − 1 = 3) as power-saving cancellation for
 {a · 2^j mod 3^k} once N ≥ exp(c (k log 3)^{2/3}); that is a derived
 reading of the bound and the threshold remark, not a printed statement.

@@ -112,7 +112,6 @@ def _repository(root: pathlib.Path) -> None:
         '**Statement.** A synthetic question.',
     )
     write_page(root / 'docs' / '_index.md', '# docs')
-    write_page(root / 'campaign' / 'guides' / '_index.md', '# guides')
     write_page(root / 'library' / '_index.md', '# library')
     write_page(root / 'tests' / 'test_root.py', 'def test_root():', '    assert True')
     write_page(root / 'tools' / '__init__.py', '"""A fixture package."""')
@@ -220,7 +219,6 @@ def test_gate_passes_a_healthy_tree_with_visible_skips(
     assert by_name['wiki wiki'].state == 'PASS'
     assert by_name['wiki library'].state == 'PASS'
     assert by_name['wiki docs'].state == 'PASS'
-    assert by_name['wiki campaign/guides'].state == 'PASS'
     assert by_name['reflint'].state == 'PASS'
     assert by_name['display-gate'].state == 'PASS'
     assert by_name['pytest'].state == 'PASS'
@@ -228,7 +226,7 @@ def test_gate_passes_a_healthy_tree_with_visible_skips(
     assert by_name['lean build+audit+stamp'].state == 'SKIPPED'
     assert not any(leg.failed for leg in legs)
     # the wiki legs ran update --check then lint, per root
-    assert stub_binaries['wiki'] == 8
+    assert stub_binaries['wiki'] == 6
 
 
 def test_wiki_lint_failure_reports_issues_before_advisory_notes(
@@ -411,23 +409,20 @@ def test_missing_required_roots_fail_their_legs_by_name(
     """Test that an absent corpus or wiki root fails its leg instead of skipping."""
     _repository(tmp_path)
     shutil.rmtree(tmp_path / 'wiki')
-    shutil.rmtree(tmp_path / 'campaign')
+    shutil.rmtree(tmp_path / 'docs')
     legs = run_gate(tmp_path, precommit=False, strict=strict)
     by_name = {leg.name: leg for leg in legs}
     assert by_name['ledger --check'].state == 'FAIL'
     assert by_name['ledger --check'].detail == 'missing required wiki/ root'
     assert by_name['wiki wiki'].state == 'FAIL'
     assert by_name['wiki wiki'].detail == 'missing required wiki/ root'
-    assert by_name['wiki campaign/guides'].state == 'FAIL'
-    assert by_name['wiki campaign/guides'].detail == (
-        'missing required campaign/guides/ root'
-    )
+    assert by_name['wiki docs'].state == 'FAIL'
+    assert by_name['wiki docs'].detail == 'missing required docs/ root'
     assert by_name['wiki library'].state == 'PASS'
-    assert by_name['wiki docs'].state == 'PASS'
     # a missing input is a failure of the request, never an unavailable tool
     assert not any(leg.unavailable for leg in legs)
     # only the present roots reached the wiki tool
-    assert stub_binaries['wiki'] == 4
+    assert stub_binaries['wiki'] == 2
 
 
 def test_lean_legs_skip_by_default_and_never_silently_certify(
@@ -938,7 +933,6 @@ def test_strict_fails_unavailable_tools_and_keeps_deliberate_skips(
     """Test that missing wiki and pre-commit skip visibly until --strict fails them."""
     green = tools.core.gate._run_binary
     write_page(lean_repo / 'docs' / '_index.md', '# docs')
-    write_page(lean_repo / 'campaign' / 'guides' / '_index.md', '# guides')
     write_page(lean_repo / 'library' / '_index.md', '# library')
     write_page(lean_repo / '.pre-commit-config.yaml', 'repos: []')
 
@@ -962,7 +956,6 @@ def test_strict_fails_unavailable_tools_and_keeps_deliberate_skips(
             'wiki wiki',
             'wiki library',
             'wiki docs',
-            'wiki campaign/guides',
             'pre-commit',
         ):
             leg = by_name[name]

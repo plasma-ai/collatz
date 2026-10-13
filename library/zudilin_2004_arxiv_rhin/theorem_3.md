@@ -51,7 +51,7 @@ in Q log 2 + Q log 3 satisfies the inequality mu(gamma) < 8.616.
 
 **Read status: claims checked; proof not read.** The display and the
 theorem were read on the page images of v1 page 13 and v2 pages 13-14 of
-the held arXiv copies (identified on the source digest); the two versions print
+the arXiv copies (identified on the source digest); the two versions print
 the same polynomial, and v2 adds "any nonzero". The essay gives no proof and
 attributes the construction and the theorem to Rhin's
 [[rhin_1987_pade_effective_measures/_index|1987 Séminaire paper]] ([Rh2]

@@ -6,22 +6,19 @@ desc: |
   finding all solutions of 0 < x − y < y^δ (Section 4: Theorems 4.1, 4.3
   and 4.6) and of x + y = z (Section 5: Theorems 5.1, 5.3 and 5.4) in
   integers composed of fixed primes, from Gelfond–Baker bounds reduced by
-  the L³ lattice basis reduction algorithm; the paper in which the held
-  1989 tract says its Chapter 5 and Chapter 6 results were published.
-  Publisher's PDF held; claims checked for the six theorems and Lemmas
-  2.1–2.3, no proof read.
+  the L³ lattice basis reduction algorithm; the paper in which the 1989 tract
+  says its Chapter 5 and Chapter 6 results were published. Publisher's PDF read;
+  claims checked for the six theorems and Lemmas 2.1–2.3, no proof read.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-22T09:30:58Z
-updated: 2026-10-07T19:28:02Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # de Weger (1987): solving exponential Diophantine equations using lattice basis reduction algorithms
 
 [[_index|..]]
-
-[[de_weger_1987_exponential_diophantine_lattice_reduction/de_weger_1987_exponential_diophantine_lattice_reduction.pdf|de_weger_1987_exponential_diophantine_lattice_reduction.pdf]]: ...
 
 ***
 
@@ -35,7 +32,7 @@ The running head reads "JOURNAL OF NUMBER THEORY 26, 325-367 (1987)"; the first
 page gives the author's affiliation as the Mathematisch Instituut,
 Rijksuniversiteit Leiden, with a footnote naming a present address at the
 Department of Applied Mathematics, University of Twente, and records
-"Communicated by M. Waldschmidt" and "Received June 5, 1986". The held file is
+"Communicated by M. Waldschmidt" and "Received June 5, 1986". The copy read is
 the publisher's PDF, fetched from
 `https://www.sciencedirect.com/science/article/pii/0022314X87900886/pdf` (the
 article's open-archive PDF link on ScienceDirect, whose per-request query string
@@ -43,11 +40,14 @@ is not recorded). It has 43 PDF pages carrying the printed pages 325–367, a 20
 Acrobat Capture scan with an OCR text layer that garbles the displays and some
 letters, so statements must be read on the page images; the first page prints
 "Copyright © 1987 by Academic Press, Inc. All rights of reproduction in any form
-reserved." and no license notice. Held as
-[de_weger_1987_exponential_diophantine_lattice_reduction.pdf](de_weger_1987_exponential_diophantine_lattice_reduction.pdf):
-1,811,806 bytes.
+reserved." and no license notice. The copy read was
+`de_weger_1987_exponential_diophantine_lattice_reduction.pdf`
+(1,811,806 bytes).
 
-The held tract carded at
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
+
+The tract carded at
 [[de_weger_1989_algorithms_diophantine_equations/_index|de Weger (1989)]]
 opens both its Chapter 5 (page 102) and its Chapter 6 (page 115) with
 "The results of this chapter have been published in de Weger [1987]." It

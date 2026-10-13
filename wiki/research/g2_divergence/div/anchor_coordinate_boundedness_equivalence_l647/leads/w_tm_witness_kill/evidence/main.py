@@ -17,17 +17,10 @@ markers=[
  'one countable explicit word',
 ]
 for m in markers: assert m in audit,m
-shelf='library/bugeaud_yao_2017_padic_irrationality_exponents/bugeaud_yao_2017_padic_irrationality_exponents.pdf'
-REPO_ROOT = next(
-    parent for parent in Path(__file__).resolve().parents
-    if (parent / "wiki").is_dir() and (parent / "tools").is_dir()
-)
-pdf=REPO_ROOT/shelf  # repository root; the library card holds the paper
-assert pdf.is_file(),shelf
 p=subprocess.run([sys.executable,str(E/'util/wtm_battery.py')],capture_output=True,text=True)
 (O/'wtm_breadth.txt').write_text(p.stdout+p.stderr)
 if p.returncode:
     print((O/'wtm_breadth.txt').read_text(),file=sys.stderr);raise SystemExit(p.returncode)
 print(p.stdout.strip())
-print('PASS audit scope markers present and shelf PDF held at the library path')
+print('PASS audit scope markers present')
 print('ALL EVIDENCE LEGS PASS')

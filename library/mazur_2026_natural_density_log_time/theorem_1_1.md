@@ -69,7 +69,7 @@ log_2 N the coefficients become 501501/5000 = 100.3002 and
 
 **Read status: claims checked; proof read, not verified.** The statement, its
 conventions and the remarks above were read clause by clause on the page
-images of the held copy (pages 1–3, 4–5 and 15). The proof rests on
+images of the copy (pages 1–3, 4–5 and 15). The proof rests on
 [[mazur_2026_natural_density_log_time/theorem_1_2|Theorem 1.2]]:
 part (i) is Section 5 (page 14), which fixes any d in (0, 5/143), chooses a
 target K with C_d (log K)^{-d} < η/2, discards the finitely many odd N below

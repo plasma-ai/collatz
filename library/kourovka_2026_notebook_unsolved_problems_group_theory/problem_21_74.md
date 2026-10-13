@@ -65,8 +65,7 @@ notebook states none of this.
 ## Proof and role
 
 **Read status: claims checked; a problem entry, so no proof applies.** The
-entry was read clause by clause on the page image of page 188 of the held
-arXiv v47 and in the TeX source (`21tkt.tex`, lines 14469–14477), and the
+entry was read clause by clause on the page image of page 188 of the arXiv v47 and in the TeX source (`21tkt.tex`, lines 14469–14477), and the
 definitions on page 118 (lines 9911–9932). The caveat, the classification,
 the input convention (an element given as a word in class transpositions) and
 the remark that every element of CT(Z) fixes N_0 setwise are the corpus's own
@@ -82,8 +81,7 @@ inside CT_{2,3}(Z) by reducing from reversible counter-machine periodicity
 through a doubling lemma, and (c) only through an unbuilt halting
 construction that as planned lands in CT_{2,3,7}(Z), and which has no route
 to (a)]]. The lead records, on the computed table of
-[[kohl_2011_cycle_structure_products_two_class_transpositions/_index|Kohl's
-held preprint on products of two class transpositions]] and on window
+[[kohl_2011_cycle_structure_products_two_class_transpositions/_index|Kohl's preprint on products of two class transpositions]] and on window
 checks, that both answers to (b) and (c) occur among products
 of two class transpositions, so (b) is not the torsion problem and (c) has
 yes-instances (h, the lead's filler); and that for Collatz's 1932 permutation

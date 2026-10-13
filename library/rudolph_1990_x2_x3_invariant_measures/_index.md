@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T19:41:26Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Rudolph (1990): ×2 and ×3 invariant measures and entropy
@@ -22,33 +22,34 @@ the printed hatted-measure-space notation ambiguity.
 
 [[rudolph_1990_x2_x3_invariant_measures/evidence/_index|evidence/]]: Retained source-comparison inputs, focused review and scope-check entry point.
 
-[[rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf|rudolph_1990_x2_x3_invariant_measures.pdf]]: ...
-
 [[rudolph_1990_x2_x3_invariant_measures/theorem_4_9|theorem_4_9]]: Rudolph's Theorem 4.9 for p=2, q=3: zero partition entropy for
 non-Lebesgue ergodic lifted measures, with the separately stated
 circle dichotomy, coding conventions, and entropy-hypothesis limits.
 
 ***
 
-## Source and holding
+## Source and access
 
 Daniel J. Rudolph, *×2 and ×3 invariant measures and entropy*,
 *Ergodic Theory and Dynamical Systems* **10** (1990), 395–406.
-The held journal PDF identifies receipt on 8 September 1987 and revision on
+The journal PDF read identifies receipt on 8 September 1987 and revision on
 22 October 1989. Its stable reference is
 [doi:10.1017/S0143385700005629](https://doi.org/10.1017/S0143385700005629),
 printed in the Cambridge University Press footer.
 
-The canonical holding is
-[[rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf|the journal PDF]],
-12 PDF pages. Held as
-[rudolph_1990_x2_x3_invariant_measures.pdf](rudolph_1990_x2_x3_invariant_measures.pdf):
-463,520 bytes. The file carries only the publisher's download stamp and no
+The canonical edition is
+the journal PDF,
+12 PDF pages. The copy read was
+`rudolph_1990_x2_x3_invariant_measures.pdf`
+(463,520 bytes). The file carries only the publisher's download stamp and no
 copyright line; the publisher's article page shows "Copyright © Cambridge
 University Press 1990" and names no license
 (https://doi.org/10.1017/S0143385700005629, read 2026-10-02). The file is
-readable and unencrypted. This account uses these held bytes; it does not
+readable and unencrypted. This account uses the bytes read; it does not
 combine another edition, erratum, or later generalization.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Reading coverage
 
@@ -119,4 +120,4 @@ and
 [[../wiki/theory/wall/foundations/L66_no_affine_linearization/_index|L66's no-affine-linearization discussion]].
 These are prospective context, not applications established by this source
 account. No conclusion about Collatz, affine rigidity, or a corpus claim's
-verification standing follows from this holding or reading record.
+verification standing follows from this source or reading record.

@@ -165,7 +165,7 @@ the plus side; (4) the constant is not claimed sharp (census truth
 in range: max finite twin dwell <= L*(j), saturating exactly at
 j in {4, 10} -- x = 21 in B_4, x = 1029 in B_10); (5) for j >= 4500
 the claim rides L328's leg alone, and L328's provenance grade
-(load-bearing, primary-confirmed: Rhin 1987 held in tree and read
+(load-bearing, primary-confirmed: Rhin 1987 carded and read
 direct) travels with every such consumption; (6) whether any in-block twin
 cycle exists for j >= 3 is not settled by this claim's own tree
 (census-clean to j = 18 in this corpus's evidence; the sparsity

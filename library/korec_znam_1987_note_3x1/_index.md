@@ -6,20 +6,18 @@ desc: |
   every residue class a mod p^n with p not dividing a and n >= 1 is a
   sufficient set (every orbit meets an orbit from the class), of density
   p^{-n}; the closing remark announces 1 mod 4 and a density-zero set
-  without proof. JSTOR's PDF held, claims checked; Chamberland (a primitive
+  without proof. JSTOR's PDF read, claims checked; Chamberland (a primitive
   modulo p^2) and Lagarias (2 primitive modulo p) differ from the print.
 tags: []
 sources: []
 license: unstated
 created: 2026-09-09T14:08:18Z
-updated: 2026-10-07T19:30:59Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Korec–Znám (1987): sufficient residue classes
 
 [[_index|..]]
-
-[[korec_znam_1987_note_3x1/korec_znam_1987_note_3x1.pdf|korec_znam_1987_note_3x1.pdf]]: ...
 
 ***
 
@@ -34,7 +32,7 @@ running heads print the year and the page numbers, and page 772's the
 authors' names. JSTOR's cover sheet dates the issue October 1987; the DOI
 is printed nowhere in the file.
 
-The held file is JSTOR's download, fetched from
+The copy read is JSTOR's download, fetched from
 `https://www.jstor.org/stable/2323419` (the paper is not open access; the
 cover sheet prints JSTOR's terms notice, and this card claims no
 redistribution right). It has 3 PDF pages: JSTOR's cover sheet (the
@@ -47,12 +45,14 @@ page carries JSTOR's download footer with the access date and the terms
 URL. Page 771 opens with the end of the preceding note (a Corollary on
 primes in a residue class and six references) and, below a rule, this
 note's title, byline and definitions; page 772 carries the Theorem, its
-proof, the Remark and the two references. Held as
-[korec_znam_1987_note_3x1.pdf](korec_znam_1987_note_3x1.pdf): 277,149
-bytes. The article pages print no notice (the cover sheet's terms are
-JSTOR's platform terms), the Crossref record carries no license field, and
-the publisher's page could not be read on 2026-10-02 (DOI
-10.1080/00029890.1987.12000716); the term is unstated.
+proof, the Remark and the two references. The copy read was
+`korec_znam_1987_note_3x1.pdf` (277,149 bytes). The article pages print no
+notice (the cover sheet's terms are JSTOR's platform terms), the Crossref record
+carries no license field, and the publisher's page could not be read on
+2026-10-02 (DOI 10.1080/00029890.1987.12000716); the term is unstated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -87,18 +87,16 @@ of asymptotic density 0 with the same property has been constructed; the
 note gives none of these three a proof, so this card records them as
 announcements.
 
-The two held secondary sources report the Theorem in forms that each
-differ from the print in one clause (read in the held copies' text
-layers): the
-[[lagarias_2003_annotated_bibliography_1/_index|Lagarias
+The two carded secondary sources report the Theorem in forms that each
+differ from the print in one clause (read in the text layers of the copies): the [[lagarias_2003_annotated_bibliography_1/_index|Lagarias
 annotated bibliography]] (entry 104, page 41) puts the primitive-root
 condition on 2 modulo p, not p², with (a, p) = 1 and density p^{-n}; the
 [[chamberland_2003_update_survey/_index|Chamberland (2003)
 survey]] (page 14) puts it on a modulo p², with p not dividing a, and
 records the density-zero set as claimed without details. The print's
-form is the one adopted here. The note is a different paper from the held
-[[korec_1994_density_estimate/_index|Korec (1994) density
-estimate]] card, by the same Ivan Korec.
+form is the one adopted here. The note is a different paper from the
+[[korec_1994_density_estimate/_index|Korec (1994) density estimate]] card, by
+the same Ivan Korec.
 
 The corpus uses the statement only as the published sufficiency frontier
 before [[monks_2006_ap_sufficiency/_index|Monks (2006)]], which
@@ -125,7 +123,7 @@ Monks (2006), Theorem 1.1, and lists the note among the sources of its
 comparison. The frontier map transcribes nothing.
 
 **Read status: claims checked.** The whole note (pages 771–772) was read
-on the page images of the held file; the definitions of f, of X < Y and
+on the page images of the file; the definitions of f, of X < Y and
 of a (mod m) (page 771) and the Theorem with its density sentence and
 its list of primes (page 772) were read clause by clause. The proof
 (page 772) was read and is not verified here; the Remark's three

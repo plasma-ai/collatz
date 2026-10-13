@@ -37,7 +37,7 @@ eventually periodic. (Page 75.)
 ## Proof and use
 
 **Read status: claims checked; proof not verified.** Read on the page
-image of page 75 of the held copy, with Notation 25 on the page image of page 74
+image of page 75 of the copy read, with Notation 25 on the page image of page 74
 and Definition 33 on the text layer of page 79. The print gives no separate
 proof: the sentence before the proposition calls it "a direct consequence of
 [[akiyama_frougny_sakarovitch_2008/lemma_8|Lemma 8]]". The introduction

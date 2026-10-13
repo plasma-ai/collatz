@@ -402,19 +402,17 @@ def run_screen(
         # ---- C6 gate battery: synced to the binding convention-6 gates -------
         # wiki lint per touched root, reflint, and display-gate always; the
         # pytest runs on tools/, tests/, or root Python configuration changes;
-        # pre-commit runs on any touch its configuration covers (the node
-        # seeds, the converter's sidecars and canonicals, the evidence records
-        # and lean/ apart from its README and gate scripts stay out); a
-        # lean/ touch is flagged — the Lean build, audit, and self-test stamp
-        # checks are too heavy to run per-merge and never silently certified.
+        # pre-commit runs on any touch its configuration covers (the
+        # converter's sidecars and canonicals, the evidence records and lean/
+        # apart from its README and gate scripts stay out); a lean/ touch is
+        # flagged — the Lean build, audit, and self-test stamp checks are too
+        # heavy to run per-merge and never silently certified.
         roots = {MATH_DIR}
         for _, p in changed:
             if p.startswith(f'{LIBRARY_DIR}/'):
                 roots.add(LIBRARY_DIR)
             if p.startswith(f'{DOCS_DIR}/'):
                 roots.add(DOCS_DIR)
-            if p.startswith('campaign/guides/'):
-                roots.add('campaign/guides')
         c6_fail, c6_flags = [], []
         for root_name in sorted(roots):
             r1 = _run_tool('wiki', 'lint', '--path', root_name, cwd=wt)

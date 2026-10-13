@@ -130,11 +130,10 @@ Berlin (1922), 88-91), Carlson 1921, van der Poorten-Shparlinski
 readings on the sibling leads.
 [[../library/lagarias_1990_rational_cycles/_index|Lagarias 1990 is held
 with its journal scan]];
-van der Poorten-Shparlinski 1996 is held
-([[../library/vdp_shparlinski_1996_glasgow/_index|card]]). Szego 1922,
+van der Poorten-Shparlinski 1996 is carded ([[../library/vdp_shparlinski_1996_glasgow/_index|card]]). Szego 1922,
 Carlson 1921 and Bell-Chen 2017 remain unheld.
-[[../library/bell_lagarias_2014_genfun_natural_boundaries/bell_lagarias_2014_genfun_natural_boundaries.pdf|The
-Bell-Lagarias shelf copy]] serves as the prior-art reading's
+The
+Bell-Lagarias copy read serves as the prior-art reading's
 consistency check.
 
 **What would upgrade it.** The three absorptions the component leads

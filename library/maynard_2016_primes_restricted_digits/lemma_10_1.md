@@ -2,7 +2,7 @@
 name: maynard_2016_primes_restricted_digits/lemma_10_1
 desc: |
   Maynard's Lemma 10.1: the decimal normalized Fourier bound, its exact
-  modulus hypotheses, and the immediate definitions in the held v2.
+  modulus hypotheses, and the immediate definitions in the v2 read.
 tags: []
 sources: []
 created: 2026-09-11T03:43:34Z
@@ -13,10 +13,10 @@ updated: 2026-10-05T06:03:24Z
 
 ***
 
-James Maynard, *Primes with restricted digits*, arXiv:1604.01041v2 [math.NT], in the held PDF. The statement is on printed page 33,
-PDF index 32 (zero-based), file page 33. The
-[[maynard_2016_primes_restricted_digits/_index|source card records the held version and its reading limits]];
-the [held PDF](maynard_2016_primes_restricted_digits.pdf) is the primary text.
+James Maynard, *Primes with restricted digits*, arXiv:1604.01041v2 [math.NT], in
+the PDF read. The statement is on printed page 33, PDF index 32 (zero-based),
+file page 33. The
+[[maynard_2016_primes_restricted_digits/_index|source card records the version read and its reading limits]]; the PDF is the primary text.
 
 Read status: **claims checked**, limited to the complete printed Lemma 10.1
 statement and immediate definitions below. The earlier record describes an
@@ -105,7 +105,7 @@ between zero and $q-1$.
 ## Author-recorded coverage
 
 The author reports inspecting the following statement/definition regions in
-page images. The locations refer to the held v2. The earlier 70-page total
+page images. The locations refer to the v2 read. The earlier 70-page total
 remains unverified by the selected independent examination.
 
 | Printed page | PDF index (zero-based) | File page | Inspected region |

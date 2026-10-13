@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-13T07:26:33Z
 ---
 
 # research/g2_divergence/b1/bad_set_structure_l9
@@ -30,7 +30,7 @@ never-dip skeleton (the coefficient-vs-threshold split), the
 Furstenberg slicing import (the proved instance of the required
 statement shape), the Erdos-ternary pre-test (the banked table's
 consumer), and the open alien-tree majorant (the density-zero
-door's former no-upper-bound premise contradicted by the held
+door's former no-upper-bound premise contradicted by the
 Applegate-Lagarias majorant half; S3 wall untouched).
 
 [[research/g2_divergence/b1/bad_set_structure_l9/routes/_index|routes/]]: Routes of L9: the dead annealed Kesten tree bound -- the killed

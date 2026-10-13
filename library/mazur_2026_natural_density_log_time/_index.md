@@ -11,11 +11,9 @@ desc: |
   package is published externally and is not audited here.
 tags: []
 sources: []
-license:
-  mazur_2026_natural_density_log_time.pdf: unstated
-  proofatlas_checked_source_ca3dd0d63920.tar.gz: Apache-2.0
+license: Apache-2.0
 created: 2026-09-09T23:13:06Z
-updated: 2026-10-07T11:57:05Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Mazur (2026): natural-density almost-bounded orbits in logarithmic time
@@ -36,8 +34,6 @@ found (fixed d = 6993/200000, never-hit versus scheduled clause,
 existential prefactors, pointwise clause outside the recorded statement),
 the two distinct commits, and the publisher's evidence kept apart from any
 corpus check. Not an independent fidelity audit.
-
-[[mazur_2026_natural_density_log_time/mazur_2026_natural_density_log_time.pdf|mazur_2026_natural_density_log_time.pdf]]: ...
 
 [[mazur_2026_natural_density_log_time/proofatlas_checked_source_ca3dd0d63920.tar.gz|proofatlas_checked_source_ca3dd0d63920.tar.gz]]: ...
 
@@ -76,9 +72,9 @@ checked; proof not read; the threshold x_0 is existential.
 Lech Mazur, *Natural-Density Almost-Bounded Collatz Orbits in Logarithmic
 Time*, version 2, July 21, 2026, published by ProofAtlas, 27 pages. The first
 page carries the stamp "Version 2, July 21, 2026" and the 2020 MSC classes
-11B83 (primary), 11J82, 37P99, 68V20 (secondary). Held as
-[mazur_2026_natural_density_log_time.pdf](mazur_2026_natural_density_log_time.pdf):
-253,981 bytes. The held copy has 27 A4 pages numbered 1–27, produced by
+11B83 (primary), 11J82, 37P99, 68V20 (secondary). The copy read was
+`mazur_2026_natural_density_log_time.pdf`
+(253,981 bytes). The copy read has 27 A4 pages numbered 1–27, produced by
 xdvipdfmx from the author's TeX, with a text layer reliable for prose but not
 for displayed formulas; the statements recorded here were read on the page
 images. Its origin is the publisher's formalization page
@@ -103,6 +99,10 @@ is unstated. [source_provenance.json](source_provenance.json) records its
 packaging and the static boundary for native adaptation. The formalization page
 gives the remaining build and adaptation limits; retaining these bytes does not
 constitute kernel replay or proof verification.
+
+Only the checked source bundle, under its open license, is held; the paper's PDF
+is not, since no license on record permits its redistribution, and the card
+cites the edition it names above.
 
 This is a different paper from the same author's
 [[mazur_2026_positive_density_log_time/_index|positive-density convergence paper]]
@@ -220,7 +220,7 @@ distinguishes its growing-threshold conclusion from the sibling paper's
 positive-density convergence to 1.
 
 **Read status: claims checked.** Read clause by clause on the page images of
-the held copy: the abstract and the frozen-commit box (page 1); the
+the copy read: the abstract and the frozen-commit box (page 1); the
 introduction's statement of Tao's theorem and the quantifier-order remark
 (page 2); the map, counting and density conventions with the Syracuse
 totalization remark, first passage, α, B_y, U_y, L_y and the ℓ^1 convention

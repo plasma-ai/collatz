@@ -498,7 +498,7 @@ real x >= m. QED
    delta lag; +2.68e-2 advanced-term truncation, to the untruncated
    k = 3 supremum ~0.611262. The printed gamma_3 entry is
    0.6112620 in [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2|Krasikov-Lagarias Table 2]]
-   (held arXiv:math/0205002v1, printed/file page 16). This is a
+   (arXiv:math/0205002v1, printed/file page 16). This is a
    consistency comparison with claims-checked numerical data, not
    a proof dependency or a certified supremum identity; the analogous
    k = 2 comparison also leaves the identity question separate.

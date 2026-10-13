@@ -14,14 +14,12 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-07T22:28:32Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Morse–Hedlund (1940): Sturmian trajectories
 
 [[_index|..]]
-
-[[morse_hedlund_1940_sturmian_trajectories/morse_hedlund_1940_sturmian_trajectories.pdf|morse_hedlund_1940_sturmian_trajectories.pdf]]: ...
 
 [[morse_hedlund_1940_sturmian_trajectories/theorem_10_1|theorem_10_1]]: Theorem 10.1 (page 32) with (10.15) and (11.2) (page 33): for
 irrational frequency alpha, with D_nu the convergent denominators of
@@ -72,15 +70,18 @@ Internet Archive's microfilm digitization of the whole volume, item
 ("American Journal of Mathematics 1940: Vol 62", Johns Hopkins
 University Press; the article is PDF pages 3–44 of the 923-page volume
 file). Those page objects were copied unchanged into a separate file of 42
-pages. Held as
-[morse_hedlund_1940_sturmian_trajectories.pdf](morse_hedlund_1940_sturmian_trajectories.pdf):
-6,751,445 bytes. The volume file it was cut from is not held:
+pages. The copy read was
+`morse_hedlund_1940_sturmian_trajectories.pdf`
+(6,751,445 bytes). The volume file it was cut from is not held:
 `sim_american-journal-of-mathematics_1940_62.pdf`, 147,303,911 bytes. The scan
 carries an OCR text layer that garbles formulas and Greek letters; the
 statements below were read on the page images except where the digest
 records a text-layer reading. The pages read carry no printed usage notice.
 The Crossref record carries no license field, and the publisher's
 page was not read (DOI 10.2307/2371431); the term is unstated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 Distinct from the companion paper
 [[morse_hedlund_1938_symbolic_dynamics/_index|Morse–Hedlund (1938), Symbolic Dynamics]],
@@ -285,9 +286,7 @@ for aperiodic words consume the 1938 paper's Theorem 7.4, carded at
 [[morse_hedlund_1938_symbolic_dynamics/_index|the SD card]];
 this paper only invokes that theorem (pages 11–12). The recurrence
 formula is also stated, as a known result of Morse and Hedlund with a
-proof from the three distance and three gap theorems, as Theorem 11 of
-the held survey
-[[alessandri_berthe_1998_three_distance_theorems/_index|Alessandri–Berthé (1998)]]
+proof from the three distance and three gap theorems, as Theorem 11 of the survey [[alessandri_berthe_1998_three_distance_theorems/_index|Alessandri–Berthé (1998)]]
 (author-copy pages 17–18: φ(n) = n − 1 + q_k + q_{k−1} for
 q_{k−1} ≤ n < q_k).
 

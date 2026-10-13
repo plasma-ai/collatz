@@ -346,8 +346,7 @@ off-fiber selection and no per-hop error accounting is used.
 
 ## Sources and provenance
 
-The three source files are held on their library cards, each with its
-provenance line:
+The three sources are carded in the library, each with its provenance line:
 [[../library/ddamulira_luca_rakotomalala_2017_matveev_carrier/_index|Ddamulira–Luca–Rakotomalala 2017]]
 (arXiv 1707.07229v1),
 [[../library/de_weger_1989_algorithms_diophantine_equations/_index|de Weger 1989]]
@@ -357,11 +356,11 @@ provenance line:
 wiki/theory/g1_tower/L591_linear_forms_import_row/evidence/) runs every
 display/degeneracy/bracket check.
 
-- Matveev leg: load-bearing quotation carrier held; its integer/real
+- Matveev leg: load-bearing quotation carrier read; its integer/real
   wording seam is neutralized by integer parameters.
-- Yu leg: load-bearing primary carrier held, including both printed pages
+- Yu leg: load-bearing primary carrier read, including both printed pages
   and the full constant table.
-- Bugeaud–Laurent leg: load-bearing primary author copy held.
+- Bugeaud–Laurent leg: load-bearing primary author copy read.
 - Mignotte–Voutier (2022/23) is the three-log sharpening bench;
   Palojärvi–Seppälä is the modern Yu-line bench.  Neither is silently
   substituted for the statements above.
@@ -374,7 +373,7 @@ algebra, exact finite witnesses, and negative controls only.
 ## What remains before review
 
 L591's card describes an independent quantifier-by-quantifier fidelity
-audit against the three held PDFs, which the imports, specializations
+audit against the three PDFs read, which the imports, specializations
 and interfaces survived and which refuted only the former
 degenerate-ledger item-5 consequence, repaired as item 5 reads above;
 no report or grade of it is retained, so it confers no tier.  Tier 1

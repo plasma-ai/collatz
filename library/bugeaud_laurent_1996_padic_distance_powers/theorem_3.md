@@ -49,9 +49,9 @@ Then
 ## Proof and read status
 
 **Read status: claims checked; proof not verified.** The statement was
-read on page 4 of the held copy, with its setting on pages 2–4. The
+read on page 4 of the copy, with its setting on pages 2–4. The
 published proof of Theorem 3 is in the
-[[bugeaud_laurent_1996_padic_distance_powers/bugeaud_laurent_1996_padic_distance_powers.pdf|held primary author copy]].
+primary author copy.
 [[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591, section
 C]] records its source pin, hypothesis-by-hypothesis transcription, and
 the general bound as display (C.1). The finite evidence checks source

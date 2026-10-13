@@ -157,7 +157,7 @@ mutations fired. These instance runs are not retained in this page's
   `liminf p_w(N)/N ≥ κ` on realized divergent words should cite the
   in-tree candidate derivation (Corollary A1 on
   escape_time_complexity_floor) and give the published source only once
-  a held copy confirms it; this page's own content is the transfer and
+  a read of the print confirms it; this page's own content is the transfer and
   the stratum organization.
 - **The vacuity question is answered on one shape class, at
   candidate-proof rung**:

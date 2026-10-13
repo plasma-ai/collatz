@@ -45,7 +45,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-07T20:21:14Z
+updated: 2026-10-13T07:26:33Z
 ---
 
 # theory/g1_tower/L328_rhin87_effective_measure
@@ -68,8 +68,8 @@ battery, both planted negative controls, the CF-denominator
 control form, and the consumption threshold by two unrelated
 routes.
 
-[[theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|sources_and_sharpening]]: The L328 source ledger: the held primary and its corroborating chain for
-Rhin's 1987 Proposition (Wu 2000 thesis p. 82, Waldschmidt,
+[[theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|sources_and_sharpening]]: The L328 source ledger: the carded primary and its corroborating chain
+for Rhin's 1987 Proposition (Wu 2000 thesis p. 82, Waldschmidt,
 Simons-de Weger, with Wu 2003 / Zudilin 2004 digit-level
 cross-checks), the candidate families examined and excluded with
 exact reasons (two-log Baker genre, Bryansk single-log school,
@@ -117,16 +117,14 @@ elementary transfer) -- prospective consumption gated behind those
 doors' own riders, not a dependency in either direction.
 
 **Provenance grade (load-bearing, primary-confirmed).** The primary
-Rhin 1987 text is held as [[../library/rhin_1987_pade_effective_measures/proposition|the Rhin card's Proposition page (p. 160; claims checked, proof not verified)]] and read directly: the Proposition (p. 160) states, for integers u0,
+Rhin 1987 text is carded as [[../library/rhin_1987_pade_effective_measures/proposition|the Rhin card's Proposition page (p. 160; claims checked, proof not verified)]] and read directly: the Proposition (p. 160) states, for integers u0,
 u1, u2 with H = max(|u1|, |u2|) >= 2, inequality (7)
 |u0 + u1 log 2 + u2 log 3| >= H^(-13.3) with no threshold, the
 effectively calculable H0 attaching only to the asymptotic companion
 (8) at exponent 7.616 -- exactly the form this claim consumes, on
 exactly the seam the fresh-context pass attacked. Three independent
 published restatements corroborate -- Wu's 2000 Metz doctoral thesis,
-directed by Rhin, p. 82 Proposition III-1.1 (the page image
-is held at `evidence/assets/wu2000_p82_prop_III_1_1.png` as a
-committed input), Waldschmidt's lecture notes (IMSc Report 116, ch. 12),
+directed by Rhin, p. 82 Proposition III-1.1 (the page image, `evidence/assets/wu2000_p82_prop_III_1_1.png`, was a committed input and is not held, since no license on record permits its redistribution), Waldschmidt's lecture notes (IMSc Report 116, ch. 12),
 and Simons-de Weger's Lemma 12 proof as the authors' later revision prints
 it -- plus two digit-level cross-checks (Wu 2003, crediting Rhin with the
 7.616 measure under the same height convention;
@@ -135,7 +133,7 @@ six polynomial exponents digit for digit as Wu's thesis lists them;
 Zudilin's Theorem 3 bounds an irrationality exponent and is not the
 effective inequality (7) consumed here). With the primary confirmed by direct
 read, the residual transcription risk is closed; every named source
-is held at the shelf. Full chain:
+is carded at the shelf. Full chain:
 [_proof.md](_proof.md) and
 [sources_and_sharpening.md](sources_and_sharpening.md).
 
@@ -192,7 +190,7 @@ refutation-charge whole-claim review retained under
 [[theory/g1_tower/L328_rhin87_effective_measure/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
 the reviewer (fresh-context session,
 Claude Fable 5.1; `report.md`) attacked the transcription of Rhin's
-(7) against the held primary's p. 160 and the pinned Wu page, the
+(7) against the primary's p. 160 and the pinned Wu page, the
 H = p >= 2 hypothesis seam, the kappa bracket two-sidedly with its
 own bracket of ln 2, the window floors as exact integer comparisons,
 the CF control, the consumption arithmetic by a third route and the
@@ -290,7 +288,7 @@ stack every return-side kill is priced against]].
   consumed as published under the primary-plus-corroboration chain
   with two digit-level cross-checks; residual transcription risk
   closed by the direct primary read.
-- [x] The primary Rhin 1987 text is held on the linear-forms shelf
+- [x] The primary Rhin 1987 text is carded on the linear-forms shelf
   and read directly: Proposition p. 160 confirms (7) at H >= 2 with
   no threshold, H0 attaching only to companion (8) -- the provenance
   chain rests on the primary beside both cross-checks.

@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Tijdeman–Wang (1988): Sums of products of powers of given prime numbers
@@ -17,19 +17,33 @@ updated: 2026-10-07T13:04:15Z
 [[tijdeman_wang_1988_sums_products_prime_powers/theorem_4|theorem_4]]: Theorem 4: exceptional shape and four decompositions for large rational
 numbers with more than three prime-power representations.
 
-[[tijdeman_wang_1988_sums_products_prime_powers/tijdeman_wang_1988_sums_products_prime_powers.pdf|tijdeman_wang_1988_sums_products_prime_powers.pdf]]: ...
-
 ***
 
 ## Source and version
 
 R. Tijdeman and Lianxiang Wang, *Sums of products of powers of given prime numbers*, Pacific Journal of Mathematics 132(1) (1988), 177–193.
 
-[Public bibliographic record](https://msp.org/pjm/1988/132-1/p10.xhtml). Journal PDF, including publisher cover and back matter; journal year verified on the printed title page. Held as [tijdeman_wang_1988_sums_products_prime_powers.pdf](tijdeman_wang_1988_sums_products_prime_powers.pdf): 1,500,476 bytes. No notice is printed; the publisher's article page shows "© Copyright 1988 Pacific Journal of Mathematics. All rights reserved." and names no license (https://msp.org/pjm/1988/132-1/p10.xhtml, read 2026-10-02). The inspected PDF is retained unchanged. Page references use printed journal pagination.
+[Public bibliographic record](https://msp.org/pjm/1988/132-1/p10.xhtml). Journal
+PDF, including publisher cover and back matter; journal year verified on the
+printed title page. The copy read was
+`tijdeman_wang_1988_sums_products_prime_powers.pdf` (1,500,476 bytes). No notice
+is printed; the publisher's article page shows "© Copyright 1988 Pacific Journal
+of Mathematics. All rights reserved." and names no license
+(https://msp.org/pjm/1988/132-1/p10.xhtml, read 2026-10-02). Page references
+use printed journal pagination.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
-Read status: **claims checked** for Theorem 4, including the integer-exponent and unordered-summand conventions on pp. 177 and 185. Its statement on p. 186 was inspected visually. The abstract, introduction, and statements of Theorems 1–3 were read as context; their solution lists have not been independently checked. No proof is verified. The held file's 21 PDF pages carry the journal cover, the printed pages 177–193 (PDF page = printed page − 175), a blank page and the issue's editorial and contents pages.
+Read status: **claims checked** for Theorem 4, including the integer-exponent
+and unordered-summand conventions on pp. 177 and 185. Its statement on p. 186
+was inspected visually. The abstract, introduction, and statements of Theorems
+1–3 were read as context; their solution lists have not been independently
+checked. No proof is verified. The 21 PDF pages of the file read carry the
+journal cover, the printed pages 177–193 (PDF page = printed page − 175), a
+blank page and the issue's editorial and contents pages.
 
 This paper studies coincidences among sums made from powers of specified primes. Its opening equations use both 2 and 3, with integer exponents rather than only nonnegative exponents. Consequently its ambient arithmetic includes rational numbers. Section 1 classifies several four-term equations; section 2 uses these classifications together with an S-unit finiteness theorem to control representations with one mixed term and two pure powers. The distinction between an exponent tuple and an unordered collection of summands is essential: permuting equal numerical summands does not produce a new representation.
 

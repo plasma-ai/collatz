@@ -49,8 +49,7 @@ least-representative stall phenomenon — "The values min I_0(j, q) and
 min I_0(j + 1, q) are often equal, and thus, correlated. For example,
 min I_0(50, 30) = min I_0(51, 30) = 103" — an observation on Rozier's random
 model, no theorem, no rate, no sub-automaton restriction (source
-status: page 20 of the journal print, held with the open arXiv v4 and
-read clause by clause on
+status: page 20 of the journal print, read with the arXiv v4 and clause by clause on
 [[../library/rozier_2017_lower_bound_hypothesis/_index|the Rozier card]]);
 any filing touching stall/waiting-time structure cites it as the
 published trace.
@@ -60,7 +59,7 @@ their named homes on the mirror package's published-rebase route —
 while clause (2) came back unpublished there too. Of the three
 completeness-neighbor checks once owed, two are done from
 primary text (both papers' full texts read at theorem level; the
-corpus library holds the A–L PDFs): **A–L MC64-I** contains
+A–L papers are carded in the corpus library): **A–L MC64-I** contains
 tree-leaf counting with Chernoff bounds (Theorems 1.1/1.2/2.1,
 Conjectures A/B/C) and no threshold-pruning or least-element
 monotonicity statement; **arXiv:1204.3904** (Monks–Monks–Monks–Monks)
@@ -70,7 +69,7 @@ contains the back-tracing uniqueness/trichotomy rows (Theorems
 — adjacent back-walk species, no pruning-completeness or minima
 monotonicity. The one still-owed check is **Wirsching DM148**
 ("small sequences", the fiber counts, the feasible-vector residue
-lemma): the paper is held on
+lemma): the paper is carded on
 [[../library/wirsching_1996_predecessor_sets_combinatorial_structure/_index|the
 Wirsching (1996) card]] (publisher's open-archive PDF, claims checked
 there; its small-sequences section is Section 2, pages 272–278, with
@@ -90,7 +89,7 @@ hedge). The walk-death question is therefore prior art AS A QUESTION;
 the correction is folded into the neighboring
 [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_survival_reformulation/_index|walk_survival_reformulation]]
 lead, whose survival-census identity, basin framing, and equivalence
-packaging remain unfound in print. Banerji's primary text is held on
+packaging remain unfound in print. Banerji's primary text is carded on
 [[../library/banerji_1996_some_properties_3n1_function/_index|its card]],
 claims checked there (pages 473–483): the walk map is the page-480
 residue formulas, the death conjecture the unlabelled page-483
@@ -109,14 +108,14 @@ the walk's class transfer — a structural cite; a quenched-vs-annealed
 counting bridge is the named upgrade that would make it an instrument).
 Beside these: Lagarias's Mahler Z-number gloss on Banerji supplies the
 published name for the one-prescribed-orbit wall this chapter keeps
-meeting (Mahler 1968, held on the corpus's diophantine shelf), and the
-Bernstein–Lagarias sentence that their results "are not related to the
-3x+1 Conjecture in any immediate way" is a quotable fence for
+meeting (Mahler 1968, carded on the corpus's diophantine shelf), and
+the Bernstein–Lagarias sentence that their results "are not related to
+the 3x+1 Conjecture in any immediate way" is a quotable fence for
 weighing conjugacy-flavored attacks.
 
 **What would sharpen it.** A proof-level read of the Banerji primary,
-held on its card and claims checked there (pages 473–483); the
-Wirsching DM148 check on the held copy (the
+carded, with claims checked on its card (pages 473–483); the
+Wirsching DM148 check (the
 one completeness-neighbor check still owed above); and source
 confirmation of the far-side attribution details carried at hedge
 (Crandall 1978's endpoint-1 display — cite no theorem number until read

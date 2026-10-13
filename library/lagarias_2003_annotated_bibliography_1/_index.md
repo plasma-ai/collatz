@@ -8,28 +8,27 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T19:32:29Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Lagarias (2003): The 3x+1 Problem: An Annotated Bibliography (1963-1999)
 
 [[_index|..]]
 
-[[lagarias_2003_annotated_bibliography_1/lagarias_2003_annotated_bibliography_1.pdf|lagarias_2003_annotated_bibliography_1.pdf]]: ...
-
 ***
 
 ## Source
 
-[[lagarias_2003_annotated_bibliography_1/lagarias_2003_annotated_bibliography_1.pdf|lagarias_2003_annotated_bibliography_1.pdf]] is the canonical source.
-
-The held file is arXiv's PDF of version 13, whose first page carries the
+The copy read is arXiv's PDF of version 13, whose first page carries the
 stamp "arXiv:math/0309224v13 [math.NT] 11 Jan 2011", fetched from
-`https://arxiv.org/pdf/math/0309224v13`. Held as
-[lagarias_2003_annotated_bibliography_1.pdf](lagarias_2003_annotated_bibliography_1.pdf):
-590,093 bytes. The file prints no usage notice; the arXiv record states arXiv's
-nonexclusive distribution license (nonexclusive-distrib/1.0), and no broader
-redistribution grant was verified.
+`https://arxiv.org/pdf/math/0309224v13`. The copy read was
+`lagarias_2003_annotated_bibliography_1.pdf`
+(590,093 bytes). The file prints no usage notice; the arXiv record states
+arXiv's nonexclusive distribution license (nonexclusive-distrib/1.0), and no
+broader redistribution grant was verified.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

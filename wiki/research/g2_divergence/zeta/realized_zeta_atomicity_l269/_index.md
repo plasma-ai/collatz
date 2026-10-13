@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-13T07:26:33Z
 ---
 
 # research/g2_divergence/zeta/realized_zeta_atomicity_l269
@@ -25,7 +25,7 @@ named checkable revival conditions).
 
 [[research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads/_index|leads/]]: Leads of L269: one open observation -- the audit obligation on
 the published operator-index bound for cycle count (Neklyudov's
-Theorem 4.4, in-library: the index of Id - T on the Hardy space;
+Theorem 4.4, carded: the index of Id - T on the Hardy space;
 T's adjoint is the operator of a Berg-Meinardus functional
 equation), with the twin as the acceptance test: any sound
 reading must output at least 3 on 3n-1, and a mechanism blind to

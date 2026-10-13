@@ -30,8 +30,7 @@ at <https://github.com/openai/math> (revision adc7f1241), folder
 `preprints/A-Fixed-Particle-Test-for-Computation-in-a-Forced-Viscous-Flow-September-27-2026`;
 the held PDF, `manuscript.pdf` in the release, is retained as
 [openai_2026_fixed_particle_test_computation_forced_viscous_flow.pdf](openai_2026_fixed_particle_test_computation_forced_viscous_flow.pdf),
-and the release's TeX bundle sits beside it as the
-`.tex/openai_2026_fixed_particle_test_computation_forced_viscous_flow/` sidecar.
+and the release's TeX bundle is not held.
 The term was read in the release's root LICENSE file (Apache License 2.0) on
 2026-10-06; the PDF prints no license notice; the PDF and the TeX bundle were
 copied from the release at that revision.
@@ -142,5 +141,5 @@ the companions are
 [[openai_2026_prefix_instructions_incompressible_flows/_index|Prefix Instructions and Incompressible Flows]]
 and
 [[openai_2026_incompressible_box_transport_finite_computation/_index|Incompressible Box Transport and Finite Computation]];
-the shelf's held problem-side fence is
+the shelf's problem-side fence is
 [[kurtz_simon_2007_generalized_collatz_undecidability/_index|Kurtz–Simon (2007)]].

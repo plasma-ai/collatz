@@ -1,1 +1,0 @@
-puissance de 2 est 2-automatique. Enfin un critère valable dans un corps algébriquement clos permet d’étudier des récurrences *diviser pour régner* ou des suites liées aux problèmes de numération, qui ne ressortissent pas au cas facile, que nous avons d’abord signalé.

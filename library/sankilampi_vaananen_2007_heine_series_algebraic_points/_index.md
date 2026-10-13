@@ -8,20 +8,18 @@ desc: |
   at algebraic α_t are linearly independent over K, with a measure (8)
   of exponent θ = (s/s_v) M/(M − γ(M − 1)) under the window
   γ < M/(M − 1) (5), M from (6)–(7) (Theorem 1, page 142); the SV 2007
-  print of L527's vw_measure_dividend route. PDF held; Theorem 1 claims
+  print of L527's vw_measure_dividend route. PDF read; Theorem 1 claims
   checked, proof unread.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-22T19:22:22Z
-updated: 2026-10-07T19:41:26Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Sankilampi–Väänänen (2007): values of Heine series at algebraic points
 
 [[_index|..]]
-
-[[sankilampi_vaananen_2007_heine_series_algebraic_points/sankilampi_vaananen_2007_heine_series_algebraic_points.pdf|sankilampi_vaananen_2007_heine_series_algebraic_points.pdf]]: ...
 
 ***
 
@@ -37,7 +35,7 @@ title, the authors, the abstract, "Mathematics Subject Classification
 (2000). Primary 11J72; Secondary 11J82" and the keywords "Heine series,
 measure of linear independence"; the last page gives the authors'
 address (Department of Mathematical Sciences, University of Oulu). The
-held file is the publisher's PDF, Springer's per-article download,
+file read is the publisher's PDF, Springer's per-article download,
 fetched through
 `https://doi.org/10.1007/s00025-006-0240-2` (the paper is not open
 access; the file prints no license notice, and this card claims no
@@ -45,9 +43,12 @@ redistribution right). It has 13 PDF pages carrying the printed pages
 141–153, the publisher's typeset file (dvips and Acrobat Distiller,
 2007) with a text layer that drops the blackboard-bold letters and some
 symbols, so displays must be read on the page images; no download stamp
-or license notice is printed. Held as
-[sankilampi_vaananen_2007_heine_series_algebraic_points.pdf](sankilampi_vaananen_2007_heine_series_algebraic_points.pdf):
-185,685 bytes.
+or license notice is printed. The copy read was
+`sankilampi_vaananen_2007_heine_series_algebraic_points.pdf`
+(185,685 bytes).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 The paper's reference [12] is the paper carded at
 [[vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]];
@@ -185,7 +186,7 @@ coefficient vectors, the shape the route's own derivation-audit answer
 corridor flagship is this g, and its numerical enclosures, were not
 checked here.
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's tschakaloff_ramp_seed_irrationality lead]]
-lists the paper among its primary trails as held and claims checked;
+lists the paper among its primary trails as carded and claims checked;
 cites the
 window constant M̃ = 17 with threshold (√17 + 1)/4, the D = 2
 specialization above, whose value 1.28077640… lies in the lead's

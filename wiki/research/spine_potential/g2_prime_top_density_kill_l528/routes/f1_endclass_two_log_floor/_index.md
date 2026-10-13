@@ -113,7 +113,7 @@ consumer coverage.
 
 **Not walked, stated exactly.** The quoted (p; 2, m) = (3; 2, m)
 Corollary-1 source specialization was not proof-walked in any review
-pass (the corpus holds the 1996 primary PDF and has separately
+pass (the 1996 primary is carded, and the corpus has separately
 audited other specializations, but not this one), nor was the claimed
 2025 Chim sharpening — both stay owed and named. The posed finite
 plant scan and demand-curve census have not run. This placement

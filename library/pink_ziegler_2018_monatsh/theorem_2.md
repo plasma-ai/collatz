@@ -67,7 +67,7 @@ Legendre symbol (Δ_0/p) is −1.
 Theorem 2 with (9)–(11) and Corollary 1 with its short proof were read on
 the page image of preprint page 8 (identified on the source digest). Theorem 2
 is quoted from Bugeaud–Laurent [6], J. Number Theory 61 (1996), 311–342, whose
-print is held on the
+print is carded on the
 [[bugeaud_laurent_1996_padic_distance_powers/_index|Bugeaud–Laurent
 card]]; whether the quotation is verbatim to that print was not checked here,
 and the journal version's numbering was not checked.

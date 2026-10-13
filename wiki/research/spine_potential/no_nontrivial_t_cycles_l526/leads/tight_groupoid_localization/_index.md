@@ -66,8 +66,8 @@ boundary the domain filters actually fill. The germs enter as germs,
 affine maps carried with their domains, so the +1 survives as the
 translation part of the groupoid element, never normalized away.
 Tier-0 context throughout; of the three sources only the
-Ceccherini-Silberstein--Grigorchuk--de la Harpe paper is held on the
-shelves (carded, see below).
+Ceccherini-Silberstein--Grigorchuk--de la Harpe paper is carded on
+the shelves (see below).
 
 **The amenability layer at the same grade.** T. Ceccherini-Silberstein,
 R. I. Grigorchuk and P. de la Harpe, "Amenability and paradoxical
@@ -150,7 +150,7 @@ F ⊂ Z, with no free subgroup and no ping-pong. The manuscript's transport inpu
 any separated pair of internal basic dyadic intervals affinely onto any
 other such pair -- has no stated analogue for the Collatz germs, whose
 domains are residue classes and whose compositions parity constrains, so
-this is a shape, not a route. The held CGH source records F's
+this is a shape, not a route. The CGH source records F's
 amenability as unknown on its page 13; the dated note on
 [[../library/ceccherini_grigorchuk_delaharpe_1999_amenability/_index|its card]]
 points to the manuscript. Context for step (iii) only; the verdict stays

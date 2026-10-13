@@ -129,7 +129,7 @@ QED.
 ## Remarks
 
 **Remark 1 (attribution).** The simulation is De Mol's (2008,
-section 2.1 of the held manuscript, PDF pp. 7-8): the three-symbol
+section 2.1 of the manuscript read, PDF pp. 7-8): the three-symbol
 system T_C (alpha -> cy, c -> alpha, y -> alpha alpha alpha; renamed
 a, b, c here), the unary encoding alpha^n, the two parity displays
 ending at alpha^(n/2) and alpha^(3m+2), and the printed counts of n

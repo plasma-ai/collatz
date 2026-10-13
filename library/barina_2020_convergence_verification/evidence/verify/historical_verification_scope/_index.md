@@ -104,7 +104,7 @@ warrant or changes a claim tier.
 ## Held primary identity and complete exposure
 
 The primary is David Barina, *Convergence verification of the Collatz problem*,
-the [held PDF](../../../barina_2020_convergence_verification.pdf) on the source
+the held PDF on the source
 card. The reviewer reports seeing the title, author, Journal of Supercomputing
 manuscript heading, manuscript-number and received/accepted placeholders, and
 FIT/Brno affiliation. The first page has no printed numeral; the other

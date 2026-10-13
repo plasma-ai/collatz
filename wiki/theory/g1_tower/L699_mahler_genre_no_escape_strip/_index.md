@@ -134,14 +134,14 @@ record those fences anticipate. Nothing below changes any standing.
 - **Nearest published neighbor (adjacent technique, same shape; its
   Remark reaches this row's point).** Bugeaud and Yao, *Hankel determinants, Pade
   approximations, and irrationality exponents for p-adic numbers*, Ann.
-  Mat. Pura Appl. 196 (2017) 929-946 (held at
+  Mat. Pura Appl. 196 (2017) 929-946 (carded at
   [[../library/bugeaud_yao_2017_padic_irrationality_exponents/_index|the Bugeaud–Yao card]]) treats this theorem's grammar
   generalized -- integer-coefficient `f(z)=A(z)/B(z)+(C(z)/D(z))f(z^d)`,
   of which `H=P+cH(x^s)` is the constant-coefficient case -- evaluated
   p-adically through Pade pinches, with stronger conclusions
   (transcendence, irrationality exponent 2 when `rho=1`), stated in their
   Theorem 3.1 at points `b=p^w`. The Remark after its proof (p. 13 of the
-  held manuscript) extends the transcendence conclusion, through
+  manuscript read) extends the transcendence conclusion, through
   [WX06, p. 464], to rational points `b=rp^w/s` with `p` dividing neither
   `r` nor `s`, `q=2^D/3^D` among them, and states an irrationality-exponent
   bound under `max{rp^w,s}<p^{2w}`, which at `q` reads `3^D<4^D`, the
@@ -176,16 +176,15 @@ record those fences anticipate. Nothing below changes any standing.
   Wang Tian-qin and Xu Guang-shan, *p-adic transcendence measures for the
   values of functions satisfying algebraic functional equation of Mahler
   type*, Adv. Math. (China) 35 (2006) 463-475, the source Bugeaud-Yao cite
-  ([WX06, p. 464]), is held (library card
+  ([WX06, p. 464]), is carded (library card
   `wang_xu_2006_padic_transcendence_measures_mahler`), as is Wang 2006
-  (`wang_2006_padic_transcendence_mahler_values`). Read against NT: the
-  equation `H(x) = P(x) + c H(x^s)` is `F(z, y, u) = y - P(z) - c u` in
-  `K[z, y, u]` with `K = Q`, `d = s >= 2`, `m = deg_u F = 1` and
-  `deg_y F = 1`, so WX06's conditions (2), `d^2 > m^2 max{d, deg_y F}` and
-  `d > m deg_y F`, read `s^2 > s` and `s > 1`; `H` has integer coefficients,
-  so it converges on the open 2-adic unit disc `U = {|z|_2 < 1}` with
-  coefficients in `K`; the point `alpha = q = (2/3)^D` lies in `K ∩ U \ {0}`
-  because `|q|_2 = 2^(-D)`; and
+  (`wang_2006_padic_transcendence_mahler_values`). Read against NT: the equation
+  `H(x) = P(x) + c H(x^s)` is `F(z, y, u) = y - P(z) - c u` in `K[z, y, u]` with
+  `K = Q`, `d = s >= 2`, `m = deg_u F = 1` and `deg_y F = 1`, so WX06's
+  conditions (2), `d^2 > m^2 max{d, deg_y F}` and `d > m deg_y F`, read
+  `s^2 > s` and `s > 1`; `H` has integer coefficients, so it converges on the
+  open 2-adic unit disc `U = {|z|_2 < 1}` with coefficients in `K`; the point
+  `alpha = q = (2/3)^D` lies in `K ∩ U \ {0}` because `|q|_2 = 2^(-D)`; and
   `F(alpha^(s^k), H(alpha^(s^k)), u) = H(alpha^(s^k)) - P(alpha^(s^k)) - c u`
   has `u`-coefficient `-c != 0`, so it is never the zero polynomial. The one
   WX06 hypothesis NT does not assume is transcendence of `H` over `C_2(z)`; NT
@@ -215,14 +214,15 @@ record those fences anticipate. Nothing below changes any standing.
   transcendental over `C_2(z)`. So under WX06, `H(q)` is transcendental in
   `C_2` (WX06 prints a transcendence measure, from which its card reads
   transcendence as an inference), and NT's value conclusion, the
-  irrationality of `H(q)`, is a weak special case of a published theorem. Standing: this verdict rests on WX06's
-  proof, which its card records as claims checked and proofs not verified, and
-  on the dichotomy as read in the two cited published sources (claims checked,
-  proofs not verified); it is not an exhaustive novelty audit of every
-  quantitative consequence of WX06. L699's retained content is this particular
-  constructive approximation certificate (the auxiliary-degree bound and the
-  two-completion pinch), not supplied here by invoking the value theorem. No
-  novelty language attaches to NT's value conclusion.
+  irrationality of `H(q)`, is a weak special case of a published theorem.
+  Standing: this verdict rests on WX06's proof, which its card records as claims
+  checked and proofs not verified, and on the dichotomy as read in the two cited
+  published sources (claims checked, proofs not verified); it is not an
+  exhaustive novelty audit of every quantitative consequence of WX06. L699's
+  retained content is this particular constructive approximation certificate
+  (the auxiliary-degree bound and the two-completion pinch), not supplied here
+  by invoking the value theorem. No novelty language attaches to NT's value
+  conclusion.
 
 - **Misattribution guard.** Mahler, *Uber transzendente P-adische
   Zahlen*, Compositio Math. 2 (1935) 259-275 -- the obvious citation
@@ -267,7 +267,7 @@ record those fences anticipate. Nothing below changes any standing.
   Collatz/Mahler-value crossover is located anywhere swept. Not
   inspectable through those channels: zbMATH review pages, MathSciNet,
   and Nishioka LNM 1631 beyond its table of contents; both Wang texts
-  are held (see the coverage note above).
+  are carded (see the coverage note above).
 
 ## Threshold sharpness (the sub-threshold witness)
 

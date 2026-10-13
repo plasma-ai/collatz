@@ -2,8 +2,8 @@
 name: research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/source_notes
 title: Source audit for the conditional-routes market
 desc: |
-  The source audit: held primary sources with digests, what each
-  verdict consumed from each, and the held-source scoping for the
+  The source audit: primary sources with digests, what each
+  verdict consumed from each, and the source scoping for the
   Simons-de Weger cycle-exclusion figure.
 tags: []
 sources: []
@@ -26,8 +26,7 @@ theorem.
   \(p\)-adique entre puissances de nombres algébriques*, Journal of Number
   Theory 61 (1996), 311--342, DOI
   `10.1006/jnth.1996.0152`.
-- Held primary:
-  `library/bugeaud_laurent_1996_padic_distance_powers/bugeaud_laurent_1996_padic_distance_powers.pdf`.
+- Primary, carded at `library/bugeaud_laurent_1996_padic_distance_powers/`.
 
 Theorem 3 says, in its notation and for multiplicatively independent
 \(\alpha _1,\alpha _2\),
@@ -67,8 +66,7 @@ by the odd unit \(m\) does not change its \(2\)-adic valuation.
 - J.-H. Evertse, H. P. Schlickewei, and W. M. Schmidt, *Linear equations in
   variables which lie in a multiplicative group*, Annals of Mathematics
   155 (2002), 807--836.
-- Held primary:
-  `library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf`.
+- Primary, carded at `library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/`.
 
 Theorem 1.1: if \(K\) is an algebraically closed field of characteristic
 \(0\), \(\Gamma\leq (K^\times)^n\) has finite rank \(r\) and the
@@ -93,9 +91,8 @@ solutions, is what `market_proofs.md` consumes.
 
 - J. Simons and B. de Weger, *Theoretical and computational bounds for
   \(m\)-cycles of the \(3n+1\) problem*, Acta Arithmetica 117 (2005),
-  51--70; held 2010 update, version 1.44.
-- Held primary:
-  `library/simons_de_weger_2010_mcycles_bounds/simons_de_weger_2010_mcycles_bounds.pdf`.
+  51--70; the 2010 update read, version 1.44.
+- Primary, carded at `library/simons_de_weger_2010_mcycles_bounds/`.
 
 The abstract states that nontrivial \(m\)-cycles are excluded for
 \(1\leq m\leq75\).  The introduction explicitly describes the mechanism:
@@ -103,10 +100,9 @@ an Archimedean upper bound for
 \(\Lambda=(K+L)\log2-K\log3\), a transcendence-theoretic lower bound, and
 computational Diophantine approximation.  This is recorded to prevent the
 market's uniform-wedge worthlessness verdict from being misread as saying
-that Archimedean forms achieved nothing.  The figure \(75\) is the held
-source's, cited as such; the published \(m\)-cycle exclusion range has moved
-since that update, and no statement here depends on which figure is
-current.
+that Archimedean forms achieved nothing.  The figure \(75\) is the source's,
+cited as such; the published \(m\)-cycle exclusion range has moved since that
+update, and no statement here depends on which figure is current.
 
 ## Hooley, conditional Artin density
 
@@ -134,7 +130,7 @@ there.
   Release preprint, October 4, 2026; unrefereed.
 - Held primary:
   [[../library/openai_2026_primitive_roots_every_admissible_integer_base/_index|the library card]],
-  whose folder holds the release PDF and TeX bundle; the extracted result
+  whose folder holds the release PDF; the extracted result
   is
   [[../library/openai_2026_primitive_roots_every_admissible_integer_base/theorem_1_1|Theorem 1.1]].
 
@@ -192,8 +188,7 @@ bound row 1's deliverable names and does not bear on the row's verdict.
 - J. Bourgain, E. Lindenstrauss, P. Michel, and A. Venkatesh,
   *Some effective results for \(\times a,\times b\)*, Ergodic Theory and
   Dynamical Systems 29 (2009), 1705--1722.
-- Held primary:
-  `library/bourgain_lindenstrauss_michel_venkatesh_2009_effective_xaxb/bourgain_lindenstrauss_michel_venkatesh_2009_effective_xaxb.pdf`.
+- Primary, carded at `library/bourgain_lindenstrauss_michel_venkatesh_2009_effective_xaxb/`.
 
 Theorem 1.10 states that, for multiplicatively independent \(a,b\),
 \((ab,N)=1\), and \(m\in(\mathbb Z/N\mathbb Z)^\times\), the two-parameter

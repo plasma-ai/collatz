@@ -7,20 +7,18 @@ desc: |
   AB + BA = 0 (Theorem 2.1); the index of a Fredholm pair of projections
   (Section 3); and tr((P − Q)^{2n+1}) = index(P, Q), an integer, for
   P − Q in the trace ideal I_{2n+1} (Theorem 4.1), the "ASS relative
-  index" L66's aadic_duality_orbit_transport lead names. Scan held, no
+  index" L66's aadic_duality_orbit_transport lead names. Scan read, no
   text layer; pair index and Theorem 4.1 claims checked, proofs not read.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-22T11:41:29Z
-updated: 2026-10-07T19:21:23Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Avron–Seiler–Simon (1994): the index of a pair of projections
 
 [[_index|..]]
-
-[[avron_seiler_simon_1994_index_pair_projections/avron_seiler_simon_1994_index_pair_projections.pdf|avron_seiler_simon_1994_index_pair_projections.pdf]]: ...
 
 ***
 
@@ -34,7 +32,7 @@ gives the authors' affiliations as the Department of Physics, Technion, Haifa
 (Avron), the Fachbereich Mathematik, Technische Universität Berlin (Seiler) and
 the Division of Physics, Mathematics and Astronomy, California Institute of
 Technology (Simon), and records "Communicated by L. Gross" and "Received March
-1, 1993". The held file is the publisher's PDF, fetched from
+1, 1993". The copy read is the publisher's PDF, fetched from
 `https://www.sciencedirect.com/science/article/pii/S0022123684710317/pdf` (the
 article's open-archive PDF link on ScienceDirect, whose per-request query string
 is not recorded). It has 18 PDF pages carrying the printed pages 220–237, a 1999
@@ -42,9 +40,12 @@ scan (Acrobat PDFWriter) with no text layer: no page yields any extractable
 text, so the file was identified on the image of its first page and every
 statement must be read on the page images. The first page prints "Copyright ©
 1994 by Academic Press, Inc. All rights of reproduction in any form reserved."
-and no license notice. Held as
-[avron_seiler_simon_1994_index_pair_projections.pdf](avron_seiler_simon_1994_index_pair_projections.pdf):
-497,873 bytes.
+and no license notice. The copy read was
+`avron_seiler_simon_1994_index_pair_projections.pdf`
+(497,873 bytes).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

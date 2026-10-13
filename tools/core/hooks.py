@@ -3,14 +3,7 @@
 One hook is managed: a ``pre-push`` guard that rejects runtime records
 in the tree of each pushed tip and then hands the same ref list to Git
 LFS, which uploads the objects behind the PDF pointers being pushed.
-``.worktrees/``, ``tmp/``, and ``wiki/tmp/`` are rejected whole; under
-``.fractal/`` the guard mirrors Fractal's own law, rejecting the names its
-exclude template hides (``fractal/_assets/git/exclude``, in lockstep with
-the loop markers in ``fractal/constants.py``) and every estate path
-outside its commit pipeline's record allowlist (``fractal/core/commit.py``),
-so a tracked node seed and the project's settings file
-(``.fractal/.settings.json``, the shared project-wiki folder) may be
-published while runtime state may not.
+``.worktrees/``, ``tmp/``, and ``wiki/tmp/`` are rejected whole.
 Clean contribution branches and main may be pushed, even when earlier
 commits contain runtime records. The installer recognizes its own
 marker, replaces Git LFS's own pre-push stub (whose upload the hook
@@ -42,64 +35,12 @@ _PRE_PUSH_HOOK = (
     f"""#!/bin/sh
 {_MARKER}
 """
-    + r"""# Return success when a pushed tree path is a runtime record: a private
-# prefix, a name Fractal's exclude template hides under .fractal/, or
-# estate content outside Fractal's commit pipeline record allowlist.
+    + r"""# Return success when a pushed tree path is a runtime record: a private prefix.
 runtime_record() {
     case "$1" in
         .worktrees|.worktrees/*|tmp|tmp/*|wiki/tmp|wiki/tmp/*) return 0 ;;
-        .fractal/*) ;;
-        *) return 1 ;;
     esac
-    # fractal/_assets/git/exclude, mirroring fractal/constants.py: the
-    # database and its sidecars, loop markers and process handles, the
-    # config write lock, logs, agent stderr, and write-atomic temps ...
-    case "${1##*/}" in
-        .db|.db-*|registry.db|registry.db-*) return 0 ;;
-        .status|.paused|.pause_abort|.headless|.pgid|.step_pgid|.pgid.lock) return 0 ;;
-        .socket|.session|config.json.lock|headless.log|setup.log) return 0 ;;
-        claude.err|codex.err|grok.err|opencode.err|omp.err|.*-*.tmp) return 0 ;;
-    esac
-    # ... and its directories (with the commit pipeline's stage excludes):
-    # scratch, agent config, engine-materialized system skills, the wiki
-    # tool's cache, editor state, bytecode, and virtualenvs
-    case "/$1/" in
-        */tmp/*|*/.agents/*|*/.claude/*|*/.codex/*|*/.grok/*) return 0 ;;
-        */.opencode/*|*/.omp/*|*/skills/.system/*|*/.wiki/cache/*) return 0 ;;
-        */.obsidian/*|*/__pycache__/*|*/.venv/*) return 0 ;;
-    esac
-    # the project's settings file (the shared project-wiki folder, read
-    # once at init) is the one tracked record directly under .fractal/;
-    # fractal/core/commit.py record allowlist: an estate .fractal/<branch>/
-    # holds NODE.md, config.json and _template.toml at its root and text
-    # records under memory/, plans/, scripts/, skills/ and steps/, where
-    # .wiki/ and .gitkeep are the only dot-named entries
-    case "$1" in
-        .fractal/.settings.json) return 1 ;;
-        .fractal/*/*) ;;
-        *) return 0 ;;
-    esac
-    inside=${1#.fractal/*/}
-    case "$inside" in
-        NODE.md|config.json|_template.toml) return 1 ;;
-        memory/*|plans/*|scripts/*|skills/*|steps/*) ;;
-        *) return 0 ;;
-    esac
-    rest=${inside#*/}
-    while [ "$rest" != "${rest#*/}" ]
-    do
-        case "${rest%%/*}" in
-            .wiki) ;;
-            .*) return 0 ;;
-        esac
-        rest=${rest#*/}
-    done
-    case "$rest" in
-        .gitkeep) return 1 ;;
-        .*) return 0 ;;
-        *.csv|*.json|*.md|*.sh|*.toml|*.tsv|*.txt|*.yaml|*.yml) return 1 ;;
-    esac
-    return 0
+    return 1
 }
 refs=$(cat)
 printf '%s\n' "$refs" | while read -r local_ref local_oid remote_ref remote_oid
@@ -111,7 +52,7 @@ do
         *) continue ;;
     esac
     if ! paths=$(git ls-tree -r --name-only "$local_oid" -- \
-        .fractal .worktrees tmp wiki/tmp)
+        .worktrees tmp wiki/tmp)
     then
         echo "pre-push hook: cannot inspect pushed tip $local_ref" >&2
         exit 1

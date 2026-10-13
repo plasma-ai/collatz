@@ -38,8 +38,8 @@ Inputs consumed:
   divergent T-orbits are unbounded), and (d) (every B-orbit passes
   through a minimum which lies in S_V; in particular B nonempty
   implies S_V nonempty).
-- [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|Krasikov-Lagarias
-  2003]] (Acta Arith. 109; arXiv math/0205002; map T throughout): Thm 6.1
+- Krasikov-Lagarias
+  2003 (Acta Arith. 109; arXiv math/0205002; map T throughout): Thm 6.1
   (general-target ineffective floor) for part (b); Thm 2.2 (scale-free LP form)
   plus the Table 2 k = 11 feasible point for part (c), with the numeric-LP
   provenance flag stated in the claim.
@@ -109,7 +109,7 @@ needs no word/substitution machinery.
 ## Step 4: consume Thm 6.1 (general B -- part (b))
 
 [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_6_1|Krasikov-Lagarias
-Theorem 6.1]] (held arXiv:math/0205002v1, printed/file page 16;
+Theorem 6.1]] (arXiv:math/0205002v1, printed/file page 16;
 statement claims checked, source proof not verified), general-target
 form: for each positive a with 3 not dividing a,
 
@@ -140,7 +140,7 @@ subsequence of C-orbit values, unbounded by L9(c) -- is injective and
 unbounded: m'' lies in NO T-cycle.
 
 [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_2_2|Theorem 2.2 and its phi/LP definitions]]
-are in the held arXiv:math/0205002v1, printed/file pages 3-5. The
+are in the arXiv:math/0205002v1, printed/file pages 3-5. The
 system is introduced for k >= 2, with 1 <= lambda <= 2, and the theorem
 ranges over m in [3^k], meaning m == 2 (mod 3). Its direct statement is
 phi_k^m(y) >= Delta_1 c_k^m lambda^y for all y >= 0, where

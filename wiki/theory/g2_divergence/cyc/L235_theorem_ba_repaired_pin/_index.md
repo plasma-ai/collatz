@@ -130,8 +130,9 @@ band-blind version of the claim would be false.
 C2-floor: x_min > X; at the headline X_0 = 2^71 - 1 the provenance is
 the Barina convergence-verification lineage (D. Barina, J.
 Supercomputing 77 (2021) 2681-2688 published 2^68,
-[[../library/barina_2020_convergence_verification/_index|the cycles shelf holds the Barina
-convergence-verification paper this floor lineage starts from]]; the 2^71
+[[../library/barina_2020_convergence_verification/_index|the Barina
+convergence-verification paper this floor lineage starts from is carded
+on the cycles shelf]]; the 2^71
 floor is D. Barina, J. Supercomputing 81 (2025), art. 810, Section 6 and
 Table 10: every positive integer below 2^71 converges,[[../library/barina_2025_improved_verification_limit/_index|the shelf's
 2025 card holding that published coverage]] -- the floor is a PARAMETER

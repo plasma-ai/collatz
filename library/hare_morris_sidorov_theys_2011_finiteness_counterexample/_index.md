@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Hare–Morris–Sidorov–Theys (2011): An explicit counterexample to the Lagarias-Wang finiteness conjecture
@@ -18,31 +18,33 @@ updated: 2026-10-07T13:04:15Z
 [[hare_morris_sidorov_theys_2011_finiteness_counterexample/finiteness_counterexample_statement_account|finiteness_counterexample_statement_account]]: Theorem 1.1: the exact HMST matrix family, unevaluated parameter definition,
 and finiteness nonattainment, with selected Theorem 2.3 extremal-word clauses.
 
-[[hare_morris_sidorov_theys_2011_finiteness_counterexample/hare_morris_sidorov_theys_2011_finiteness_counterexample.pdf|hare_morris_sidorov_theys_2011_finiteness_counterexample.pdf]]: ...
-
 ***
 
 ## Source
 
-[[hare_morris_sidorov_theys_2011_finiteness_counterexample/hare_morris_sidorov_theys_2011_finiteness_counterexample.pdf|The held PDF]] is the canonical source for this account.
+The PDF read is the canonical source for this account.
 
-Held as
-[hare_morris_sidorov_theys_2011_finiteness_counterexample.pdf](hare_morris_sidorov_theys_2011_finiteness_counterexample.pdf):
-426,018 bytes. The arXiv record names arXiv's non-exclusive distribution license
-(arXiv:1006.2117), every other right reserved.
+The copy read was
+`hare_morris_sidorov_theys_2011_finiteness_counterexample.pdf`
+(426,018 bytes). The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:1006.2117), every other right reserved.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 Kevin G. Hare, Ian D. Morris, Nikita Sidorov, and Jacques Theys, *An explicit
-counterexample to the Lagarias-Wang finiteness conjecture*. The held file has
-27 pages. Its first page bears the strip `arXiv:1006.2117v2 [math.OC] 11 Nov 2010`
-and, separately, the printed date `October 30, 2018`. Both are visible features
-of this holding; the differing dates are not resolved by assuming another
-edition. The stable version reference is [arXiv:1006.2117v2](https://arxiv.org/abs/1006.2117v2).
+counterexample to the Lagarias-Wang finiteness conjecture*. The file read has
+27 pages. Its first page bears the strip
+`arXiv:1006.2117v2 [math.OC] 11 Nov 2010` and, separately, the printed date
+`October 30, 2018`. Both are visible features of the file read; the differing
+dates are not resolved by assuming another edition. The stable version reference
+is [arXiv:1006.2117v2](https://arxiv.org/abs/1006.2117v2).
 
 The existing catalog records publication in *Advances in Mathematics* 226
 (2011), 4667–4701. That journal citation is retained as catalog information;
-the held object is not identified here as the journal pagination. In the
+the object read is not identified here as the journal pagination. In the
 inspected opening pages, file pages 1–5 are printed pages 1–5. All source
-locators below refer to this holding, not to journal pages.
+locators below refer to the file read, not to journal pages.
 
 ## Digest and reading status
 

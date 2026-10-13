@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T19:44:20Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Wang–Xu (2006): p-adic Transcendence Measures for the Values of Functions Satisfying Algebraic Functional Equation of Mahler Type
@@ -21,19 +21,18 @@ updated: 2026-10-07T19:44:20Z
 
 [[wang_xu_2006_padic_transcendence_measures_mahler/evidence/_index|evidence/]]: Retained source-statement records and their exact subjects.
 
-[[wang_xu_2006_padic_transcendence_measures_mahler/wang_xu_2006_padic_transcendence_measures_mahler.pdf|wang_xu_2006_padic_transcendence_measures_mahler.pdf]]: ...
-
 ***
 
 ## Source
 
-[[wang_xu_2006_padic_transcendence_measures_mahler/wang_xu_2006_padic_transcendence_measures_mahler.pdf|wang_xu_2006_padic_transcendence_measures_mahler.pdf]] is the canonical source.
-
-The copy's URL and retrieval date were not recorded. Held as
-[wang_xu_2006_padic_transcendence_measures_mahler.pdf](wang_xu_2006_padic_transcendence_measures_mahler.pdf):
-431,083 bytes. The publisher's edition prints no notice, no Crossref record
+The copy's URL and retrieval date were not recorded. The copy read was
+`wang_xu_2006_padic_transcendence_measures_mahler.pdf`
+(431,083 bytes). The publisher's edition prints no notice, no Crossref record
 exists for it (title search 2026-10-02), and the journal's site could not be
 read (advmath.pku.edu.cn refused the connection); the term is unstated.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -43,23 +42,23 @@ Type*, Adv. Math. (China) 35 (2006), no. 4, 463-475 (publisher PDF, 13
 pages; Zbl 1482.11142, MR2289669, ISSN 1000-0917, article ID
 1000-0917(2006)04-0463-13; no DOI). The source Bugeaud-Yao cite as [WX06,
 p. 464]: the p-adic analog of Topfer's transcendence measures for
-Mahler-type functional equations. Field and height setting (held PDF
-page 1): `p` a fixed prime, `C_p` the completion of the algebraic closure
-of `Q_p`, `K ⊆ C_p` a number field. The house of an algebraic number is
-the maximum absolute value of its conjugates; polynomial height is the
-maximum of the houses of its coefficients. Analytic setting (printed
-p. 464): `f : U → C_p` holomorphic on a neighborhood `U ⊆ {|z|_p < 1}` of
-`0`, transcendental over `C_p(z)`, with expansion coefficients in `K`. The
-Theorem (p. 464): if `f` satisfies `P(z, f(z), f(z^d)) = 0` with
-`P ∈ K[z, y, u]`, `deg_u P = m ≥ 1`, fixed positive integer `d ≥ 2`, and
-the conditions (2) `d^2 > m^2 · max{d, deg_y P}` and `d > m · deg_y P`,
-then for every `α ∈ K ∩ U \ {0}` with `P(α^{d^k}, f(α^{d^k}), u) ≢ 0` for
-all `k ≥ 0` (the print writes `≠ 0` for this polynomial in `u`), and, for
-positive numbers `D, H` and every sufficiently small positive `ε`, for all
-polynomials `Q ∈ Z[y] \ {0}` with `deg Q ≤ D`, `H(Q) ≤ H`,
-`|Q(f(α))|_p ≥ exp(−c D^2 (D^{μ_1} + log H / D)^{μ_2})` with positive real
-`c` depending on `f, α, ε, K`. The printed exponent definitions recorded in
-the original report are:
+Mahler-type functional equations. Field and height setting (PDF page 1 of the
+copy read): `p` a fixed prime, `C_p` the completion of the algebraic closure of
+`Q_p`, `K ⊆ C_p` a number field. The house of an algebraic number is the maximum
+absolute value of its conjugates; polynomial height is the maximum of the houses
+of its coefficients. Analytic setting (printed p. 464): `f : U → C_p`
+holomorphic on a neighborhood `U ⊆ {|z|_p < 1}` of `0`, transcendental over
+`C_p(z)`, with expansion coefficients in `K`. The Theorem (p. 464): if `f`
+satisfies `P(z, f(z), f(z^d)) = 0` with `P ∈ K[z, y, u]`, `deg_u P = m ≥ 1`,
+fixed positive integer `d ≥ 2`, and the conditions (2)
+`d^2 > m^2 · max{d, deg_y P}` and `d > m · deg_y P`, then for every
+`α ∈ K ∩ U \ {0}` with `P(α^{d^k}, f(α^{d^k}), u) ≢ 0` for all `k ≥ 0` (the
+print writes `≠ 0` for this polynomial in `u`), and, for positive numbers `D, H`
+and every sufficiently small positive `ε`, for all polynomials `Q ∈ Z[y] \ {0}`
+with `deg Q ≤ D`, `H(Q) ≤ H`,
+`|Q(f(α))|_p ≥ exp(−c D^2 (D^{μ_1} + log H / D)^{μ_2})` with positive real `c`
+depending on `f, α, ε, K`. The printed exponent definitions recorded in the
+original report are:
 
 $$
 \sigma=\frac{2\log(md)}{\log d},
@@ -82,7 +81,7 @@ unverified; not a separately printed theorem conclusion) (a `Q`
 vanishing at `f(α)` would violate the bound). Remark 1 (p. 464) states that
 Molchanov's result with `s = 1` is a special case of the Theorem, the case
 `deg_y P = deg_u P = 1`; Remark 2 (p. 464) states that Theorem 2 of its
-reference [6], Wang's Acta Math. Sinica paper (the held Wang 2006 paper),
+reference [6], Wang's Acta Math. Sinica paper (the carded Wang 2006 paper),
 is a corollary of the Theorem apart from an additional factor `D^ε`, the
 case `m = 1`. Remark 2 concerns that Theorem 2 alone: the Wang 2006
 paper's Theorem 1, which admits every algebraic `α` and does not impose
@@ -108,10 +107,10 @@ the Theorem (p. 464) as transcribed above, on the strength of the
 clause-by-clause comparison in the
 [[wang_xu_2006_padic_transcendence_measures_mahler/evidence/verify/page_464_theorem/_index|original scoped FAIL report]],
 whose explicit corrections this transcription adopts, and of a
-clause-by-clause reading of the transcription against the Theorem on the held
-print's page image (PDF page 2, printed p. 464) and the notation paragraph on
-PDF page 1 (the opening page, which prints no folio). Remarks 1 and 2
-(p. 464) were read for the digest's sentence on them; the rest of the paper
-is unread. The original finding remains FAIL for its frozen subject; this
-repaired transcription has no fresh source-fidelity verdict. The consequence
-and application remain unverified, and source proofs are not verified.
+clause-by-clause reading of the transcription against the Theorem on the page
+image of the print read (PDF page 2, printed p. 464) and the notation paragraph
+on PDF page 1 (the opening page, which prints no folio). Remarks 1 and 2
+(p. 464) were read for the digest's sentence on them; the rest of the paper is
+unread. The original finding remains FAIL for its frozen subject; this repaired
+transcription has no fresh source-fidelity verdict. The consequence and
+application remain unverified, and source proofs are not verified.

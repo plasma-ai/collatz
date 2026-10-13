@@ -775,12 +775,7 @@ def install_hooks(app: typer.Typer) -> typer.Typer:
 
         Writes `.git/hooks/pre-push` to reject pushed tips containing
         runtime records: `.worktrees/`, `tmp/`, and `wiki/tmp/`
-        whole, and under `.fractal/` the names Fractal's exclude
-        template hides plus every estate path outside its commit
-        pipeline's record allowlist (the project's settings file
-        `.fractal/.settings.json` is the one record directly under
-        it), so tracked node seeds publish while runtime state
-        cannot. Clean contribution branches may be pushed. The guard checks each tip's tree, not its history.
+        whole. Clean contribution branches may be pushed. The guard checks each tip's tree, not its history.
         The hook then hands the pushed refs to `git lfs pre-push`,
         which uploads the objects behind the PDF pointers, and fails
         the push with exit 2 when git-lfs is not installed.

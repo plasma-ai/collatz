@@ -7,8 +7,7 @@ desc: |
   mutation, the direct-I_n seam check, the AMV window check, and the
   growing-gap two-value battery (R1 identity, VW certificates,
   membership, boundary, silence); main.py aggregates (exit 0 = green).
-  Assets preserve the fetched Zudilin source; the Väänänen survey is
-  held on its library card.
+  The Zudilin TeX source is not held; the Väänänen survey is carded.
 tags: []
 sources: []
 created: 2026-07-30T10:37:49Z
@@ -40,8 +39,9 @@ tail-transport battery, the collapse grid with its integer-form
 valuations, the direct-I_n seam check, the AMV window instance check,
 and the growing-gap two-value theta battery carried by
 growing_gap_theta_check.py. The independently coded legs live under
-util/, the fetched Zudilin source under assets/ (the Väänänen survey is
-held on its library card), and the verify/ lane keeps the second
-independent cycle's survival record with the verifier's retained
-runnable instrument, beside the blind re-review of 2026-10-02 and its
-grade.
+util/, and the verify/ lane keeps the second independent cycle's
+survival record with the verifier's retained runnable instrument,
+beside the blind re-review of 2026-10-02 and its grade. The Zudilin
+TeX source (arXiv math/0506086) was read from arXiv and is not held,
+since no license on record permits its redistribution, and the
+Väänänen survey is carded on its library card.

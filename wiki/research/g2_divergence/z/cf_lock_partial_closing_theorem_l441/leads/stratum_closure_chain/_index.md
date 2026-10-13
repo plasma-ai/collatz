@@ -88,7 +88,7 @@ literature context, carded unread at
 position-uniform form is the survey's density remark on a theorem stated
 for beta in ]0, 1/2[, unverified against Slater's print) carries the
 every-gamma uniformity the door demands, with the
-[[../library/alessandri_berthe_1998_three_distance_theorems/_index|Alessandri-Berthe survey held on the
+[[../library/alessandri_berthe_1998_three_distance_theorems/_index|Alessandri-Berthe survey carded on the
 symbolic-dynamics shelf — Pascal Alessandri and Valerie Berthe, "Three
 distance theorems and combinatorics on words", Enseign. Math. (2) 44 (1998)
 103-132 — as the three-distance citation base]]. And the Ostrowski margin

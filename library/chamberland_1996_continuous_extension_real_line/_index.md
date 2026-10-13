@@ -9,14 +9,12 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T19:25:14Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Chamberland (1996): A continuous extension of the 3x+1 problem to the real line
 
 [[_index|..]]
-
-[[chamberland_1996_continuous_extension_real_line/chamberland_1996_continuous_extension_real_line.pdf|chamberland_1996_continuous_extension_real_line.pdf]]: ...
 
 [[chamberland_1996_continuous_extension_real_line/evidence/_index|evidence/]]: Retained source-review records for Chamberland’s unnumbered extension definition.
 
@@ -28,22 +26,23 @@ attribution boundary for L171.
 
 ## Source
 
-[[chamberland_1996_continuous_extension_real_line/chamberland_1996_continuous_extension_real_line.pdf|chamberland_1996_continuous_extension_real_line.pdf]] is the canonical source.
-
-The inherited catalog records 18 PDF pages, which the held file has; that
+The inherited catalog records 18 PDF pages, which the file read has; that
 page count was not independently checked by the scoped review below. The
-copy's URL and retrieval date were not recorded. Held as
-[chamberland_1996_continuous_extension_real_line.pdf](chamberland_1996_continuous_extension_real_line.pdf):
-162,368 bytes. The author preprint prints no notice, and the journal edition is
-not the held file, so no publisher page applies; the term is unstated. Its first
-page identifies Marc Chamberland and the title below. The definition is an
+copy's URL and retrieval date were not recorded. The copy read was
+`chamberland_1996_continuous_extension_real_line.pdf`
+(162,368 bytes). The author preprint prints no notice, and the journal edition
+is not the file read, so no publisher page applies; the term is unstated. Its
+first page identifies Marc Chamberland and the title below. The definition is an
 unnumbered display in Section 1 on printed page 2, PDF page 2 (zero-based index
 1). The abstract and initial map convention are on printed page 1, PDF page 1
-(index 0). These held-copy page numbers are distinct from the journal pagination
-in the bibliographic citation; their correspondence has not been established.
-The author-hosted provenance and journal citation below are inherited catalog
-information, not publication details confirmed by the two inspected page
-images.
+(index 0). These page numbers of the copy read are distinct from the journal
+pagination in the bibliographic citation; their correspondence has not been
+established. The author-hosted provenance and journal citation below are
+inherited catalog information, not publication details confirmed by the two
+inspected page images.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -106,11 +105,11 @@ reading does not verify that derivation or extend the introduction's clause.
 
 ## Retained source-statement review
 
-The [[chamberland_1996_continuous_extension_real_line/evidence/verify/extension_definition/_index|retained
-independent review]] returned **PASS (refutation-failed)** for the commissioned
+The
+[[chamberland_1996_continuous_extension_real_line/evidence/verify/extension_definition/_index|retained independent review]] returned **PASS (refutation-failed)** for the commissioned
 literal definition, necessary explicit shortcut-map/domain conventions,
-held-copy identity/locators, and exact source-facing L171 qualifications. Its [original
-report](evidence/verify/extension_definition/assets/REPORT.md.txt)
+copy identity/locators, and exact source-facing L171 qualifications. Its
+[original report](evidence/verify/extension_definition/assets/REPORT.md.txt)
 and [source map](evidence/verify/extension_definition/assets/SOURCE_MAP.md.txt)
 identify the exact assessed inputs and four distinct coverage axes.
 

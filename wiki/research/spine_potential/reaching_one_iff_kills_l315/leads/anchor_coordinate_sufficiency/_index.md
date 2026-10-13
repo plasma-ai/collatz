@@ -359,7 +359,7 @@ and conductors.
 [[../library/bohm_sontacchi_1978_cycles_given_length/proposition_5|Böhm--Sontacchi, Atti Accad. Naz. Lincei, Rend. 64
 (1978), 260--264 (card claims checked)]], give the
 cycle equation that is exactly the classical source shape behind (4) and
-CERT-E; no novelty is claimed for \(K_C\). [[../library/simons_de_weger_2010_mcycles_bounds/_index|Simons--de Weger, Acta Arith. 117 (2005), 51--70 (the held 2010 update; card claims checked), exclude finite m-cycle ranges -- cited as the finite-cycle frontier, not consumed]]
+CERT-E; no novelty is claimed for \(K_C\). [[../library/simons_de_weger_2010_mcycles_bounds/_index|Simons--de Weger, Acta Arith. 117 (2005), 51--70 (the 2010 update read; card claims checked), exclude finite m-cycle ranges -- cited as the finite-cycle frontier, not consumed]]
 using linear forms and Diophantine approximation; the library records
 Hercher's 2023 extension through \(m\le91\). Those are
 finite-cycle frontier results; \(K_C\) is the still-open all-word divisibility

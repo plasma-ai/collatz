@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T19:44:20Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Wang (2006): p-adic Transcendence and p-adic Transcendence Measures for the Values of Mahler Type Functions
@@ -21,21 +21,20 @@ updated: 2026-10-07T19:44:20Z
 
 [[wang_2006_padic_transcendence_mahler_values/evidence/_index|evidence/]]: Retained source-statement records and their exact subjects.
 
-[[wang_2006_padic_transcendence_mahler_values/wang_2006_padic_transcendence_mahler_values.pdf|wang_2006_padic_transcendence_mahler_values.pdf]]: ...
-
 ***
 
 ## Source
 
-[[wang_2006_padic_transcendence_mahler_values/wang_2006_padic_transcendence_mahler_values.pdf|wang_2006_padic_transcendence_mahler_values.pdf]] is the canonical source.
-
-The copy's URL and retrieval date were not recorded. Held as
-[wang_2006_padic_transcendence_mahler_values.pdf](wang_2006_padic_transcendence_mahler_values.pdf):
-189,744 bytes. No notice is printed; the publisher's article page records the
+The copy's URL and retrieval date were not recorded. The copy read was
+`wang_2006_padic_transcendence_mahler_values.pdf`
+(189,744 bytes). No notice is printed; the publisher's article page records the
 copyright "2005 Springer-Verlag Berlin Heidelberg" in its metadata, marks the
 article as not open access and names no license
 (https://link.springer.com/article/10.1007/s10114-005-0534-4, read
 2026-10-02).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

@@ -2,7 +2,7 @@
 name: theory/g2_divergence/L715_explicit_positive_density_log_time/evidence/mazur_v2_1_comparison
 title: Mazur version 2.1 against the recorded version 2 statements
 desc: |
-  Author-recorded comparison of the held version 2.1 (September 6,
+  Author-recorded comparison of version 2.1 (September 6,
   2026) of Mazur's positive-density paper with every statement the
   source card, its result pages, the L715 claim card and the fidelity
   record attribute to version 2: theorem numbers, constants,
@@ -26,10 +26,10 @@ version 2 statement, and this page changes nothing they say.
 
 ## Subject and method
 
-The file read is the held
-[[../library/mazur_2026_positive_density_log_time/_index|source card]]'s
+The file read is
 `mazur_2026_positive_density_log_time_v2_1.pdf` (13 pages; the first
-page prints "Date: September 6, 2026; version 2.1"; the card carries its
+page prints "Date: September 6, 2026; version 2.1"; the
+[[../library/mazur_2026_positive_density_log_time/_index|source card]] carries its
 provenance line). The version 2 bytes the card and the record read are
 not held, so the comparison is of 2.1 against the statements the corpus
 recorded from version 2, not of two texts against each other. The
@@ -57,7 +57,7 @@ the recorded ones.
 
 | statement | where recorded | version 2 wording, as recorded | version 2.1 page and wording | verdict |
 | --- | --- | --- | --- | --- |
-| paper identity | `paper-identity.json`; card frontmatter and body | version 2, September 5, 2026, 13 pages, the `_v2.pdf` URL | page 1: "Date: September 6, 2026; version 2.1"; same title and author; 13 pages; the card's held file | new version, as the card already records; title, author and page count the same |
+| paper identity | `paper-identity.json`; card frontmatter and body | version 2, September 5, 2026, 13 pages, the `_v2.pdf` URL | page 1: "Date: September 6, 2026; version 2.1"; same title and author; 13 pages; the copy named on the card | new version, as the card already records; title, author and page count the same |
 | required mathematical scope | `paper-identity.json` | Theorem 1.1 and Corollary 1.2 on page 1; the finite arithmetic recipe in Section 8, pages 10–13 | Theorem 1.1 and Corollary 1.2 on page 1; Section 8 on pages 10–13 | unchanged |
 | the map and the clock | Theorem 1.1 page; L715 `statement`; the specification | T(n) = n/2 for even n, 3n + 1 for odd n; τ(n) the least t ≥ 0 with T^t(n) = 1, ∞ otherwise, τ(1) = 0; natural logarithm; every application of T counts one step | page 1, display (1.1) and the paragraph after it: the same map, τ(n) = min{t ≥ 0 : T^t(n) = 1}, τ(1) = 0, "log denotes the natural logarithm", "We count every application of (1.1)" | unchanged |
 | Theorem 1.1 | Theorem 1.1 page; L715 `statement`; graded clause 3; the specification | for the positive rational c and positive integer X0 of Section 8, every integer X ≥ X0 has #{n : 1 ≤ n < X, τ(n) ≤ (523/50) log n} ≥ cX | page 1: "The rational c and integer X0 defined in Section 8 are positive. For every integer X ≥ X0, (1.2) #{n ∈ N : 1 ≤ n < X, τ(n) ≤ (523/50) log n} ≥ cX." | unchanged |

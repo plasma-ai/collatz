@@ -4,7 +4,7 @@ title: "Bingham–Goldie–Teugels (1987): Regular Variation"
 desc: |
   Bingham-Goldie-Teugels, Regular Variation (Encyclopedia of Mathematics
   and its Applications 27, CUP 1987; paperback with additions 1989):
-  only the publisher preview is held (front matter and pages 1-30 of
+  only the publisher preview was read (front matter and pages 1-30 of
   Chapter 1), which contains the two statements the corpus consumes,
   Theorem 1.2.1 (the Uniform Convergence Theorem for slowly varying
   functions, page 6) and Theorem 1.5.6 (Potter's Theorem, page 25), both
@@ -13,14 +13,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-08T03:40:38Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Bingham–Goldie–Teugels (1987): Regular Variation
 
 [[_index|..]]
-
-[[bingham_goldie_teugels_regular_variation/bingham_goldie_teugels_regular_variation_preview.pdf|bingham_goldie_teugels_regular_variation_preview.pdf]]: ...
 
 [[bingham_goldie_teugels_regular_variation/theorem_1_2_1|theorem_1_2_1]]: Theorem 1.2.1 (page 6), the Uniform Convergence Theorem: if l is
 slowly varying (positive, measurable on a neighborhood of infinity,
@@ -43,7 +41,7 @@ N. H. Bingham, C. M. Goldie and J. L. Teugels, *Regular Variation*,
 Encyclopedia of Mathematics and its Applications **27**, Cambridge
 University Press, Cambridge, 1987; first paperback edition (with
 additions) 1989. ISBN 0 521 30787 2 (hard covers), 0 521 37943 1
-(paperback), as printed on the copyright page of the held copy, which
+(paperback), as printed on the copyright page of the copy read, which
 also reads "© Cambridge University Press 1987 / First published 1987 /
 First paperback edition (with additions) 1989 / ... / Transferred to
 digital printing 2001". The online edition is DOI
@@ -54,9 +52,9 @@ corpus's `sources:` lists carry.
 
 Inspected copy: the publisher's preview file
 `https://api.pageplace.de/preview/DT0400.9781107107939_A23693114/preview-9781107107939_A23693114.pdf`,
-the same file the L585 verification report cites. Held as
-[bingham_goldie_teugels_regular_variation_preview.pdf](bingham_goldie_teugels_regular_variation_preview.pdf):
-2,475,744 bytes. It has 52 PDF pages. It is a scanned image PDF (an Acrobat
+the same file the L585 verification report cites. The copy read was
+`bingham_goldie_teugels_regular_variation_preview.pdf`
+(2,475,744 bytes). It has 52 PDF pages. It is a scanned image PDF (an Acrobat
 "Paper Capture" OCR layer that garbles the mathematics) of the digital printing
 of the paperback edition: title pages, copyright page and dedication, the
 contents (pages vii–xv), the preface and the preface to the paperback edition
@@ -66,9 +64,12 @@ through the first page of § 1.6). PDF page n carries printed page n − 22 for 
 the book (pages 31–491, including § 1.9 on sequences and the appendices) is not
 held. The preface to the paperback edition (page xix) names its additions:
 corrections, brief addenda at the ends of Chapters 3 and 4 and of Appendices 1
-and 4, and a supplementary bibliography, none of them within the held pages.
+and 4, and a supplementary bibliography, none of them within the pages read.
 The preview carries no printed usage notice beyond the copyright page quoted
 above.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -96,7 +97,7 @@ variation: representation (1.5.1)–(1.5.2) and uniform convergence
 Karamata's Theorem (direct half, pages 26–28) and asymptotic inversion
 (pages 28–29). Only the two consumed theorems, the definition of slow
 variation and the copyright and contents pages were read clause by
-clause; the rest of the held pages was skimmed for orientation.
+clause; the rest of the pages read was skimmed for orientation.
 
 **Hooks.** The corpus consumes Theorems 1.2.1 and 1.5.6(i) at one place,
 the regular-variation floor of

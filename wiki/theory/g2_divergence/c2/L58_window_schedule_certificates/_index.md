@@ -72,7 +72,7 @@ and Lagarias (2003), Theorem 6.1]] prove #tree(x) >= x^0.84 for all
 sufficiently large x from functional difference inequalities on predecessor
 counts over residue classes mod 3^k, through a computer-found feasible solution
 of their linear-program family at k = 11 (the search for the largest feasible
-parameter being a nonlinear programming problem; held preprint, printed pages 2
+parameter being a nonlinear programming problem; preprint read, printed pages 2
 and 16). This claim reads that schema as variable-depth words with size windows
 and formalizes it inside the certificate class of
 [[theory/g2_divergence/c2/L15_congruence_counting_class/_index|L15]] (the parent class

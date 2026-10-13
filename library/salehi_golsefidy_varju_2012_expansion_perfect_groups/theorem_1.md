@@ -15,11 +15,11 @@ updated: 2026-10-05T06:03:24Z
 ***
 
 Alireza Salehi Golsefidy and Péter P. Varjú, *Expansion in perfect groups*,
-[held primary](salehi_golsefidy_varju_2012_expansion_perfect_groups.pdf),
+primary,
 Theorem 1, printed p. 2 (zero-based PDF index 1). The first page bears
 `arXiv:1108.4900v3 [math.GR], 20 Aug 2012` and the title date November 12, 2018.
-Both identify features of this same holding; no explanation of the date
-difference is asserted. The [source digest](_index.md) records the holding
+Both identify features of this same copy; no explanation of the date
+difference is asserted. The [source digest](_index.md) records the copy read
 and its limited corpus use.
 
 ## Statement as printed

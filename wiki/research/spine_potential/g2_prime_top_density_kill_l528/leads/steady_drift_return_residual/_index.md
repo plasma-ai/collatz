@@ -1297,8 +1297,9 @@ explicit PB4 instance. No new numerical bound on `E(d*)` is asserted.
 Tschakaloff–Szász construction (Tschakaloff, Math. Ann. 84 (1921);
 re-proved in [Zudilin, math.NT/0506086](https://arxiv.org/abs/math/0506086),
 equations (7)–(10): set the auxiliary shift to zero, invert the base, and
-normalize its coefficient of `T` to obtain `Q_n`; the TeX is held under
-the ramp lead's evidence assets). The
+normalize its coefficient of `T` to obtain `Q_n`; the TeX source was read
+from arXiv and is not held, since no license on record permits its
+redistribution). The
 2-adic instance is also covered by the published theorem recorded as
 primary-read on the ramp lead:
 Väänänen–Wallisser, [*A linear independence measure for certain p-adic
@@ -1307,7 +1308,7 @@ numbers*](https://doi.org/10.1016/0022-314X(91)90045-D), J. Number Theory 39
 [[../library/vaananen_wallisser_1991_jnt/theorem_1|the card's Theorem 1 page]],
 which carries the ramp lead's transcription and the zbMATH review's
 statement; numbering, page and constants are checked against page 226
-of the print on the card, the proof unread), as
+of the print read on the card, the proof unread), as
 transcribed on the ramp lead — `q = s/r = 128/243`, `(s,r) = 1`, `r > 0`,
 `|s| > 1`, `2 | s`, `f(z) = Σ q^{n(n−1)/2} z^n = T(z)`, window
 `γ = 1 + log|s|₂/log max{|s|, r} = 1 − 7/(5·log₂3) = 0.1167… <

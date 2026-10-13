@@ -59,8 +59,7 @@ so the recurrency function of Ω is that of T(0, α).
 ## Proof and use
 
 **Read status: claims checked; proof read for its dependencies, not
-verified.** Pages 22–24 were read on the page images of the held
-archive.org copy. The argument rests on Theorem 3.7 of this paper and
+verified.** Pages 22–24 were read on the page images of the archive.org copy. The argument rests on Theorem 3.7 of this paper and
 on SD's Theorem 7.2 (recurrent iff minimal, page 828 of the 1938
 paper, on
 [[morse_hedlund_1938_symbolic_dynamics/_index|the SD card]]);

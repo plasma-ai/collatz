@@ -229,11 +229,12 @@ confers nothing; the review of record is the one filed above.
   [[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival author argument]]
   already proves the limit exists and equals 2^{H(log_3 2)}, at author
   standing by generating identities, unconsumed here; the
-  [[../library/damanik_lenz_2004_uniform_ergodic_theorem/_index|matrix-cocycles shelf
-  holds the Damanik-Lenz uniform ergodic theorem, for locally constant
-  SL(2,R) cocycles over minimal subshifts with Boshernitzan's condition,
-  as that door's prospective motivation; its identification with the
-  counting cocycle is unresolved]], unconsumed here.
+  [[../library/damanik_lenz_2004_uniform_ergodic_theorem/_index|Damanik-Lenz
+  uniform ergodic theorem, for locally constant SL(2,R) cocycles over
+  minimal subshifts with Boshernitzan's condition, is carded on the
+  matrix-cocycles shelf as that door's prospective motivation; its
+  identification with the counting cocycle is unresolved]],
+  unconsumed here.
 
 **Next:**
 

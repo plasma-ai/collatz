@@ -50,15 +50,15 @@ the archimedean window]].
 
 **The published instrument.** Kwok Chi Chim, *Lower bounds for
 linear forms in two p-adic logarithms*
-([[../library/chim_2025_jnt/_index|carded, its open-access PDF held, claims checked for Theorem 2.1]]), Journal
+([[../library/chim_2025_jnt/_index|carded, its open-access PDF read, claims checked for Theorem 2.1]]), Journal
 of Number Theory 266 (2025), 295-349, doi 10.1016/j.jnt.2024.07.012,
 bounds exactly the object these windows name: v_p(alpha1^{b1} - alpha2^{b2})
 for fixed algebraic alpha1, alpha2, with explicit constants of
 "reasonable size" and -- per the published abstract -- dependence
 log B on the exponent height in place of the (log B)^2 of
-[[../library/bugeaud_laurent_1996_padic_distance_powers/bugeaud_laurent_1996_padic_distance_powers.pdf|the
-held Bugeaud-Laurent 1996, the linear-forms shelf's specialized
-two-variable p-adic instrument]]. Specialized at the pair (2, 3) it
+the
+Bugeaud-Laurent 1996, the linear-forms shelf's specialized
+two-variable p-adic instrument. Specialized at the pair (2, 3) it
 reads as an effective per-prime cap v_p(2^A - 3^K) <=
 C(p) log max(A, K) for every wild prime p >= 5. (That shape is this
 lead's reading of the abstract: mixed_exponent_prime_frontier reads
@@ -82,9 +82,7 @@ works in Bugeaud-Laurent's specialized two-logarithm genre and
 reaches the log B dependence Yu's general bound already prints; its
 gain over Bugeaud-Laurent is that dependence, not the constant, which
 the print's own comparison (page 299) calls much larger than
-Bugeaud-Laurent's. The copy is held:
-[[../library/chim_2025_jnt/_index|the linear-forms shelf's Chim card holds
-the publisher's open-access PDF, claims checked for Theorem 2.1, pages
+Bugeaud-Laurent's. The copy is carded: [[../library/chim_2025_jnt/_index|the linear-forms shelf's Chim card records the publisher's open-access PDF, claims checked for Theorem 2.1, pages
 298–299]]; its
 abstract (page 295) and introduction (page 297) state the log B
 dependence in place of the (log B)^2 of Bugeaud-Laurent, and its main

@@ -9,14 +9,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:23:06Z
-updated: 2026-10-07T19:28:02Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # de Weger (1989): Algorithms for Diophantine Equations
 
 [[_index|..]]
-
-[[de_weger_1989_algorithms_diophantine_equations/de_weger_1989_algorithms_diophantine_equations.pdf|de_weger_1989_algorithms_diophantine_equations.pdf]]: ...
 
 [[de_weger_1989_algorithms_diophantine_equations/lemma_2_6|lemma_2_6]]: Yu's explicit upper bound on the p-adic valuation
 ord_P(alpha_1^b_1 ... alpha_n^b_n - 1) under a Kummer independence condition,
@@ -40,7 +38,7 @@ both Chapter 5 (page 102) and Chapter 6 (page 115), and the bibliography
 (page 212) lists an erratum to that paper in J. Number Theory 31 (1989),
 88–89. No DOI is recorded, and a Crossref bibliographic
 query returned nothing usable. The paper of de Weger [1987], J. Number
-Theory 26 (1987) 325–367, is held and carded at
+Theory 26 (1987) 325–367, is carded at
 [[de_weger_1987_exponential_diophantine_lattice_reduction/_index|de Weger (1987)]],
 claims checked there for its six theorems and Lemmas 2.1–2.3; by position
 and role its Theorem 4.3 (parts (a) and (b) on printed page 342, invoked
@@ -49,11 +47,11 @@ Theorem 5.2, whose own text stays unread with printed pages 104–105.
 
 The inspected copy is the CWI repository scan reached from the
 [record](https://ir.cwi.nl/pub/13190) through its PDF link
-(`https://ir.cwi.nl/pub/13190/13190D.pdf`). Held as
-[de_weger_1989_algorithms_diophantine_equations.pdf](de_weger_1989_algorithms_diophantine_equations.pdf):
-14,251,605 bytes. It has 216 PDF pages. The scan is not complete: seven pages of
-front matter are followed by printed pages 1–103 (PDF pages 8–110), 106–203 (PDF
-pages 111–208) and 205–212 (PDF pages 209–216). Printed pages 104–105, the
+(`https://ir.cwi.nl/pub/13190/13190D.pdf`). The copy read was
+`de_weger_1989_algorithms_diophantine_equations.pdf`
+(14,251,605 bytes). It has 216 PDF pages. The scan is not complete: seven pages
+of front matter are followed by printed pages 1–103 (PDF pages 8–110), 106–203
+(PDF pages 111–208) and 205–212 (PDF pages 209–216). Printed pages 104–105, the
 start of Section 5.3 with the end of Theorem 5.1's proof and the
 statement of Theorem 5.2, are absent; so is printed page 204, which
 falls between the end of Chapter 8 (page 203) and the References (page
@@ -62,9 +60,13 @@ page 31, printed pages 31–32 are PDF pages 38–39 and printed page 102
 is PDF page 109. Its text layer is a February 2022 Acrobat OCR pass over
 the 2012 scan that garbles the displays, so the statements below were
 read on the page images. The same copy is the source
-[[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591]] reads for its
-import row. The imprint page prints "Copyright © 1989, Stichting Mathematisch
-Centrum, Amsterdam. Printed in the Netherlands"; no license is inferred from it.
+[[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591]] reads for
+its import row. The imprint page prints "Copyright © 1989, Stichting
+Mathematisch Centrum, Amsterdam. Printed in the Netherlands"; no license is
+inferred from it.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

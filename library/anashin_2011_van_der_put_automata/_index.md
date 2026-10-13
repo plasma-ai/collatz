@@ -9,14 +9,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Anashin (2011): Automata finiteness criterion in terms of van der Put series of automata functions
 
 [[_index|..]]
-
-[[anashin_2011_van_der_put_automata/anashin_2011_van_der_put_automata.pdf|anashin_2011_van_der_put_automata.pdf]]: ...
 
 [[anashin_2011_van_der_put_automata/evidence/_index|evidence/]]: Retained source-statement examination record for Anashin (2011), Theorem 4.2,
 and its exact examined inputs.
@@ -29,23 +27,24 @@ a finite rational p-adic set and have finite p-kernel.
 
 ## Source
 
-[[anashin_2011_van_der_put_automata/anashin_2011_van_der_put_automata.pdf|anashin_2011_van_der_put_automata.pdf]] is the canonical source.
-
-The held manuscript identifies itself on page 1 as arXiv:1112.5089v1
+The manuscript read identifies itself on page 1 as arXiv:1112.5089v1
 [cs.FL], 21 December 2011. Its title and author agree with the citation below.
 The PDF has eleven
 file pages. Inspected manuscript pages 1–4 and 6–7 have the same one-based
 PDF page numbers (zero-based PDF indices 0–3 and 5–6). The journal version
 mentioned below has not been inspected; its pagination is not used here.
 
-Held as
-[anashin_2011_van_der_put_automata.pdf](anashin_2011_van_der_put_automata.pdf):
-192,921 bytes. The arXiv record names arXiv's non-exclusive distribution license
-(arXiv:1112.5089), every other right reserved. The finiteness criterion is
-**Theorem 4.2 (Automata finiteness criterion)**, manuscript page 7, PDF page 7
-(index 6). The [[anashin_2011_van_der_put_automata/theorem_4_2|canonical
+The copy read was
+`anashin_2011_van_der_put_automata.pdf`
+(192,921 bytes). The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:1112.5089), every other right reserved. The finiteness criterion
+is **Theorem 4.2 (Automata finiteness criterion)**, manuscript page 7, PDF page
+7 (index 6). The [[anashin_2011_van_der_put_automata/theorem_4_2|canonical
 extraction records both directions, the coefficient conditions and the source
 conventions]].
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -53,13 +52,13 @@ Vladimir Anashin, *Automata finiteness criterion in terms of van der Put series
 of automata functions*, arXiv:1112.5089v1 (2011; published p-Adic Numbers
 Ultrametric Anal. Appl. 4 (2012) 151-160; 11 pp.). Characterizes when a
 1-Lipschitz map Z_p -> Z_p is the function of a finite automaton, purely in
-terms of its van der Put coefficients. Held as the bundle companion to the 2006
-ergodicity criteria, on the same prospective hooks: the van der Put functional
-language that [[../wiki/theory/wall/foundations/L289_exact_mahler_data/_index|L289's exact
-Mahler data]] and
-[[../wiki/theory/wall/foundations/L290_mahler_windows_level_blind/_index|L290's level-blind
-Mahler windows]] need for tail functionals beyond finite level, and raw material
-for
+terms of its van der Put coefficients. Carded as the bundle companion to the
+2006 ergodicity criteria, on the same prospective hooks: the van der Put
+functional language that
+[[../wiki/theory/wall/foundations/L289_exact_mahler_data/_index|L289's exact Mahler data]] and
+[[../wiki/theory/wall/foundations/L290_mahler_windows_level_blind/_index|L290's
+level-blind Mahler windows]] need for tail functionals beyond finite level, and
+raw material for
 [[../wiki/research/wall/foundations/exact_mahler_data_l289/doors/transfer_operator_variant/_index|L289's
 dormant transfer-operator-variant door]]. On the models_computation side the
 hooks are likewise prospective, at the sign/state layer's open doors:

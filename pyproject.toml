@@ -63,8 +63,8 @@ default-groups = ["evidence"]
 [tool.ruff]
 # https://docs.astral.sh/ruff
 line-length = 88
-# Keep mathematical evidence, the campaign programs outside ops/, and standalone scripts separate.
-include = ["tools/**/*.py", "tests/**/*.py", "campaign/scripts/ops/**/*.py", "pyproject.toml"]
+# Keep mathematical evidence and standalone scripts separate.
+include = ["tools/**/*.py", "tests/**/*.py", "pyproject.toml"]
 extend-exclude = ["*.pyi"]
 
 [tool.ruff.format]
@@ -199,17 +199,6 @@ ignore = [
     "ANN204",
     "F401",
     "I002",
-]
-"campaign/scripts/ops/**" = [
-    "ANN001",
-    "ANN201",
-    "D103",
-    "D205",
-    "I002",
-    "S404",
-    "S603",
-    "S607",
-    "UP031",
 ]
 "tests/**" = [
     "F811",

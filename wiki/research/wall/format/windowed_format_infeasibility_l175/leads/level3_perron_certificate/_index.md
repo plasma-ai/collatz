@@ -25,7 +25,7 @@ updated: 2026-10-07T22:38:15Z
 ***
 
 **Status: open.** Author-recorded navigation; every load-bearing quote
-is read off the live corpus pages and the held source; the literature
+is read off the live corpus pages and the source; the literature
 values are tier-0 context, and nothing here asserts standing.
 
 **Where it points.** Three doors in two areas name the same missing
@@ -72,11 +72,11 @@ pages 18-20) writes out the k = 2 inequalities and the derived
 program L_2^EL(lambda) of the proof, not the L_k^NT system that
 Table 2 reports. The source is I. Krasikov and J. C. Lagarias,
 "Bounds for the 3x+1 problem using difference inequalities", Acta
-Arith. 109 (2003) 237-258, whose held copy is the
+Arith. 109 (2003) 237-258, whose copy read is the
 arXiv:math/0205002v1 preprint -- tier-0 context, on the analytic shelf
-([[../library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|the
-held source whose Table 2 (printed page 16) carries the untruncated
-gamma_k ladder]]). The corpus's
+(the
+source whose Table 2 (printed page 16) carries the untruncated
+gamma_k ladder). The corpus's
 exact-rational certificate harnesses are built for exactly this
 format:
 [[theory/g2_divergence/c2/L58_window_schedule_certificates/_index|L58

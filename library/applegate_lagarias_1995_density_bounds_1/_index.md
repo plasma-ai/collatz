@@ -8,14 +8,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T19:20:49Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Applegate–Lagarias (1995): Density Bounds for the 3x+1 Problem. I. Tree-Search Method
 
 [[_index|..]]
-
-[[applegate_lagarias_1995_density_bounds_1/applegate_lagarias_1995_density_bounds_1.pdf|applegate_lagarias_1995_density_bounds_1.pdf]]: ...
 
 [[applegate_lagarias_1995_density_bounds_1/evidence/_index|evidence/]]: Retained source-statement review records for Applegate-Lagarias part I.
 
@@ -24,25 +22,24 @@ with the map, cutoff, target restrictions, and constant convention explicit.
 
 ***
 
-## Source
-
-[[applegate_lagarias_1995_density_bounds_1/applegate_lagarias_1995_density_bounds_1.pdf|applegate_lagarias_1995_density_bounds_1.pdf]] is the canonical source.
-
-## Citation and holding
+## Citation and access
 
 David Applegate and Jeffrey C. Lagarias, *Density Bounds for the 3x+1
 Problem. I. Tree-Search Method*, *Mathematics of Computation* **64**, no. 209
 (January 1995), pp. 411–426. These bibliographic details are visible in the
-held article's first-page image. The catalog identifier is
+first-page image of the article read. The catalog identifier is
 `S0025-5718-1995-1270612-0`; its external bibliographic record has not been
 checked as part of this reading.
 
-The canonical PDF is the held journal version, with 16 file pages. The copy's
-URL and retrieval date were not recorded. Held as
-[applegate_lagarias_1995_density_bounds_1.pdf](applegate_lagarias_1995_density_bounds_1.pdf):
-1,344,584 bytes. Page 1 prints "©1995 American Mathematical Society", quoted as
-printed; the card infers no license from it. No alternate edition or erratum
+The canonical PDF is the journal version read, with 16 file pages. The copy's
+URL and retrieval date were not recorded. The copy read was
+`applegate_lagarias_1995_density_bounds_1.pdf`
+(1,344,584 bytes). Page 1 prints "©1995 American Mathematical Society", quoted
+as printed; the card infers no license from it. No alternate edition or erratum
 comparison is recorded.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Extracted result and use
 
@@ -82,7 +79,7 @@ of neighboring material.
 ## Reading status and limits
 
 Read status: **claims checked for Theorem 1.2 and definitions (1.1)–(1.2)
-only**. The author compared their clauses to the held page images; proofs
+only**. The author compared their clauses to the page images read; proofs
 are not verified and no independent statement-fidelity acceptance is asserted.
 
 | Inspected material | Printed page | PDF page (one-based) | PDF index (zero-based) |

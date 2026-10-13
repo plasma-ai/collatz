@@ -63,7 +63,7 @@ held PDF with the page-limited commands the report gives.
 ## Primary and actual exposure
 
 The primary is the
-[held source PDF](../../../tao_2019_almost_all_orbits.pdf) on the
+held source PDF on the
 [source card](../../../_index.md). The reviewer reports
 its title-page arXiv v7 identity dated 16 July 2026. The 2022 journal edition,
 independent journal bibliography and the stated total page count were not checked.

@@ -79,10 +79,10 @@ dictionary explicitly.
 **Literature.** Ilia Krasikov and Jeffrey C. Lagarias, *Bounds for
 the 3x+1 Problem using Difference Inequalities*, Acta Arithmetica 109
 (2003) 237-258, is the source of the style; the journal edition is
-not held, and the 2002 preprint arXiv:math/0205002v1 is held as
-[[../library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|the
+not held, and the 2002 preprint arXiv:math/0205002v1 is carded as
+the
 analytic shelf's Krasikov-Lagarias card — reference-only here: this
-entry uses the corpus rungs, not the paper's printed bounds]].
+entry uses the corpus rungs, not the paper's printed bounds.
 Context only; it verifies nothing.
 
 **Chains toward.** The sporadic face is the one open flank of the

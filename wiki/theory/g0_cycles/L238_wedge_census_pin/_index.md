@@ -168,8 +168,7 @@ spine exponent pairs of this census). The
 g2_divergence chapter's counting-door narrative frames this same
 content; the framing informs, this row supports.
 
-**Literature.** Three shelf-held sources sit among the graded
-inputs: [[../library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms
+**Literature.** Three carded sources sit among the graded inputs: [[../library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms
 shelf's Simons-de Weger card grounds the Lemma-7 bands c_m, r_m and
 the printed ceiling -- consumed as printed formulas evaluated as
 certified intervals]] (this census, unlike the W92* chain, does

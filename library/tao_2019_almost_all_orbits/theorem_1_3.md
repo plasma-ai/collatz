@@ -15,7 +15,7 @@ updated: 2026-10-05T06:03:24Z
 
 Source: Terence Tao, *Almost all orbits of the Collatz map attain almost
 bounded values*, arXiv:1909.03562v7, 16 July 2026. The
-[held PDF](tao_2019_almost_all_orbits.pdf) is identified byte-for-byte on the
+PDF is identified byte-for-byte on the
 [source card](_index.md). All page numbers below are both printed and
 one-based file pages. The 2022 publisher edition has not been compared.
 
@@ -106,8 +106,7 @@ almost-all conclusion.
 ## Reading coverage and proof pointer
 
 **Read status: claims checked; proof not verified.** The statement on page 3
-and the definitions on pages 1–2 were compared clause by clause with the held
-page images, including the domains, quantifier order, strict inequality,
+and the definitions on pages 1–2 were compared clause by clause with the page images read, including the domains, quantifier order, strict inequality,
 time zero and exact harmonic normalization. The source-stated shortcut
 comparison on page 3 was also checked as a statement. This is author
 statement checking, not independent acceptance.

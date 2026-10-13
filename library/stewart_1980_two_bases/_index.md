@@ -10,14 +10,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T14:08:18Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Stewart (1980): digits of an integer in two bases
 
 [[_index|..]]
-
-[[stewart_1980_two_bases/stewart_1980_two_bases.pdf|stewart_1980_two_bases.pdf]]: ...
 
 [[stewart_1980_two_bases/theorem_1|theorem_1]]: If log a / log b is irrational then the number of digits of n differing
 from fixed digits alpha, beta in bases a and b exceeds
@@ -37,12 +35,15 @@ subscription access. Inspected copy: the open author-institution scan
 served by the
 [University of Waterloo](https://uwaterloo.ca/pure-mathematics/sites/default/files/uploads/documents/j-reine-ange-math-1980.pdf)
 (10 page images, no text layer; OEIS A004090 links the same file). Public
-access is not a redistribution license. Held as
-[stewart_1980_two_bases.pdf](stewart_1980_two_bases.pdf): 567,539 bytes. Page 1
+access is not a redistribution license. The copy read was
+`stewart_1980_two_bases.pdf` (567,539 bytes). Page 1
 prints "Copyright by Walter de Gruyter & Co." with the journal's fee code;
-no license is stated. Distinct from the held
+no license is stated. Distinct from the
 [[stewart_1975_greatest_prime_factor/_index|Stewart (1975)]] and
 [[stewart_2013_divisors_lucas_lehmer/_index|Stewart (2013)]] cards.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

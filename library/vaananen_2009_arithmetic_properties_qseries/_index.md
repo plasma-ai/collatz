@@ -5,7 +5,7 @@ desc: |
   Väänänen (2009): a thirteen-page survey of irrationality, linear
   independence and transcendence results for values of q-series
   (Tschakaloff function, Siegel-method and Bézivin-method results, other
-  functions), held as the RIMS Kôkyûroku copy; consumed as the
+  functions), read as the RIMS Kôkyûroku copy; consumed as the
   bibliographic locator of the p-adic Tschakaloff literature and for its
   page-49 remark that the nearly-an-integer hypothesis should not be
   needed, unread.
@@ -13,14 +13,12 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-17T15:02:42Z
-updated: 2026-10-07T19:44:52Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Väänänen (2009): on arithmetic properties of q-series
 
 [[_index|..]]
-
-[[vaananen_2009_arithmetic_properties_qseries/vaananen_2009_arithmetic_properties_qseries.pdf|vaananen_2009_arithmetic_properties_qseries.pdf]]: ...
 
 ***
 
@@ -34,14 +32,17 @@ for Mathematical Sciences repository file
 (13 file pages carrying the volume pagination 47–59; page scans, one
 bitmap per page, with an OCR text layer that garbles the mathematics and
 some reference labels, wrapped by dvipdfm with metadata dated February
-2011). Held as
-[vaananen_2009_arithmetic_properties_qseries.pdf](vaananen_2009_arithmetic_properties_qseries.pdf):
-1,117,661 bytes. The repository record gives only the access right "open access"
-and no license or copyright field (https://hdl.handle.net/2433/141054, read
-2026-10-02), and the volume's contents pages state no terms; the term is
+2011). The copy read was
+`vaananen_2009_arithmetic_properties_qseries.pdf`
+(1,117,661 bytes). The repository record gives only the access right "open
+access" and no license or copyright field (https://hdl.handle.net/2433/141054,
+read 2026-10-02), and the volume's contents pages state no terms; the term is
 unstated. The copy carries no printed usage notice, and no redistribution
-license has been verified; a text extraction is regenerable from the held PDF
+license has been verified; a text extraction is regenerable from the PDF read
 and is not held separately.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -93,11 +94,11 @@ says that the condition −Λ < λ ≤ −1 corresponds to the condition
 "Q is nearly an integer" of the rational case and that removing it would
 be an important improvement. That remark is the survey's, not the AMV
 print's. The page 49 sentence and the page 52 remark were read on the
-page images of the held copy; no theorem is consumed through them.
+page images of the copy; no theorem is consumed through them.
 
 **Read status: unread.** No theorem of the survey is consumed, so none has
 been checked against the text. The two page 49 sentences, the page 52
 remark and the four reference entries above ([VW1], [VW2], [KSV] and
-[AMV]) were read on the page images of the held copy for this card (the
+[AMV]) were read on the page images of the copy read for this card (the
 OCR layer garbles the [VW1] label); that is a bibliographic check and a
 check of quoted remarks, not statement coverage.

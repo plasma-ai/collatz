@@ -160,8 +160,8 @@ boundary of validity.
 **Scope and what is NOT claimed.** The source fence is part of the claim: the
 classification binds to the reconstruction M1-M5, not to the published text, and
 no line-by-line audit of the paper is claimed
-([[../library/tao_2019_almost_all_orbits/tao_2019_almost_all_orbits.pdf|the analytic shelf
-holds the Tao 2019 primary text, the binding source for retiring this fence]] --
+(the Tao 2019 primary text, the binding source for retiring this fence, is
+carded on the analytic shelf --
 reference-only; nothing from the paper is consumed). The paper's map Col
 (3N + 1 on odd N, N/2 on even N) is the corpus's charter map, not this card's
 shortcut T_{q,c} and its Syracuse aggregation. The

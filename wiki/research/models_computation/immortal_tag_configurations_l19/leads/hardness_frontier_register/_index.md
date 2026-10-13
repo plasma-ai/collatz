@@ -85,7 +85,7 @@ their shells; nothing here kills a word or asserts a tier.
   and is not duplicated here.
 - **Recursive-set and pointwise variants (Lehtonen 2008, 2009).** Two
   published undecidability results one step off the residue-class
-  family, held and claims checked, proofs not verified.
+  family, carded and claims checked, proofs not verified.
   [[../library/lehtonen_2008_two_undecidable_variants_collatz_problems/theorem_6|Lehtonen
   2008, Theorem 6]] makes "some iterate reaches 1" undecidable for
   f(n) = 3n + t, |t| ≤ 9, on recursive sets A_t partitioning the odd
@@ -119,7 +119,7 @@ their shells; nothing here kills a word or asserts a tier.
   Littlewood–Offord reduction, same channel, two ends; the datum
   belongs on L371's page when that page is next touched.
   Kurtz–Simon's exact branch-form hypotheses are pinned to Definition
-  1.2 of the held author's copy
+  1.2 of the author's copy
   ([[../library/kurtz_simon_2007_generalized_collatz_undecidability/_index|Kurtz–Simon
   (2007)]], claims checked), not to the LNCS print — pin against the
   print before any corpus row consumes them. The Applegate–Lagarias constant (~6.14) is
@@ -167,8 +167,8 @@ their shells; nothing here kills a word or asserts a tier.
   undecidability route through Kari-Ollinger's reversible counter
   machines, inside the group that contains Kohl's Collatz group; a fence
   on permutations rather than on the non-injective Conway family, a
-  candidate lead (its source theorem, Kari-Ollinger's Theorem 3, is held
-  and pinned on its card, and its prior-art check found nothing that
+  candidate lead (its source theorem, Kari-Ollinger's Theorem 3, is
+  pinned on its card, and its prior-art check found nothing that
   settles the problem) with nothing verified, recorded here so that the
   "no published decidable fragment" line above is read beside it.
 

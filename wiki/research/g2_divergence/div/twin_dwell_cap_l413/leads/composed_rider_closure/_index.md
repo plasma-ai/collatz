@@ -73,7 +73,7 @@ supplier for j >= 4500, whose provenance grade travels with every such
 consumption]]. The remaining 3001 < q < q0 strip would close by best
 approximation over
 [[theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188's exact
-certified 202-term CF ladder of log2 3]]. Gouillon 2006 is held on
+certified 202-term CF ladder of log2 3]]. Gouillon 2006 is carded on
 [[../library/gouillon_2006_two_logarithms/_index|its library card]], whose
 page-image reading of Corollary 2.3 matches the (2, 3) specialization; the
 Laurent-Mignotte-Nesterenko text is not held, and the nearest cards on the
@@ -143,7 +143,7 @@ clause (d) at its recorded tier; L565's and L393's declared dwell-cap
 consumption; and the three filed candidate entries linked above. The
 Gouillon and Laurent-Mignotte-Nesterenko texts are tier-0 literature
 context -- cited in prose above, consumed by nothing; Gouillon 2006 is
-held on its library card, LMN 1995 is not.
+carded on its library card, LMN 1995 is not.
 
 **What would upgrade it.** One recorded upgrade per candidate, no joint
 step beyond the third: wire L368(vi) into (c)/(d) where consumers read

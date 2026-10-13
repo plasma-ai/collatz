@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T19:46:11Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Zudilin (2007): A new lower bound for ‖(3/2)^k‖
@@ -20,29 +20,29 @@ updated: 2026-10-07T19:46:11Z
 [[zudilin_2007_three_halves_power_bound/theorem_1|theorem_1]]: Zudilin's Theorem 1: a strict lower bound for the distance of (3/2)^k
 to the nearest integer, for integer k at or above an effective constant K.
 
-[[zudilin_2007_three_halves_power_bound/zudilin_2007_three_halves_power_bound.pdf|zudilin_2007_three_halves_power_bound.pdf]]: ...
-
 ***
 
 ## Source
 
 Wadim Zudilin, *A new lower bound for ‖(3/2)^k‖*, *Journal de Théorie des
-Nombres de Bordeaux* **19**, no. 1 (2007), 311–323. The held
-[[zudilin_2007_three_halves_power_bound/zudilin_2007_three_halves_power_bound.pdf|journal PDF]]
+Nombres de Bordeaux* **19**, no. 1 (2007), 311–323. The journal PDF
 is the canonical source. Its CEDRAM cover prints the
 [article reference](http://jtnb.cedram.org/item?id=JTNB_2007__19_1_311_0);
 that address has not been separately accessed.
 
-The held PDF has 14 pages: the CEDRAM cover and the printed pages
-311–323. Held as
-[zudilin_2007_three_halves_power_bound.pdf](zudilin_2007_three_halves_power_bound.pdf):
-539,502 bytes. PDF page 1, the CEDRAM cover, prints "© Université Bordeaux 1,
+The PDF read has 14 pages: the CEDRAM cover and the printed pages
+311–323. The copy read was
+`zudilin_2007_three_halves_power_bound.pdf`
+(539,502 bytes). PDF page 1, the CEDRAM cover, prints "© Université Bordeaux 1,
 2007, tous droits réservés." and the journal's usage notice, which requires
 every copy to carry that copyright line, quoted as printed; the card infers no
 license from them. PDF page 1 (index 0) is an unnumbered cover. PDF page 2
 (index 1) is the article opening: its journal header prints the range 311–323,
 rather than a standalone 311 folio. PDF pages 3 and 4 (indices 2 and 3) visibly
 carry printed labels 312 and 313. No alternate edition or erratum was inspected.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 

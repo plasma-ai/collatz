@@ -35,7 +35,7 @@ Section 3.2.2, "Suffixes".)
 ## Proof and use
 
 **Read status: claims checked; proof not verified.** Read on the page
-image of page 65 of the held copy, the proof and footnote on the page image of
+image of page 65 of the copy read, the proof and footnote on the page image of
 page 66. The printed proof iterates the division k times,
 q^k n_0 = p^k n_k + q^k π(a_{k−1} ⋯ a_0) (display (4) on page 66), subtracts
 the same relation for m, and uses Lemma 5 to get n ≡ m (mod p^k) iff the two

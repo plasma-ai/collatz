@@ -2,7 +2,7 @@
 name: de_mol_2008_tag_systems_collatz
 title: "De Mol (2008): Tag systems and Collatz-like functions"
 desc: |
-  De Mol (2008), held 22 October 2007 manuscript: Theorem 2.1's three-symbol
+  De Mol (2008), 22 October 2007 manuscript: Theorem 2.1's three-symbol
   tag construction, shortcut-valued displays, step counts and reachability
   target. Printed map names are distinguished from the account's interpretation;
   focused source comparison retained, source proofs unverified.
@@ -10,18 +10,16 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-25T02:33:00Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # De Mol (2008): Tag systems and Collatz-like functions
 
 [[_index|..]]
 
-[[de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf|de_mol_2008_tag_systems_collatz.pdf]]: ...
-
 [[de_mol_2008_tag_systems_collatz/evidence/_index|evidence/]]: Retained source-comparison inputs, focused review and scope-check entry point.
 
-[[de_mol_2008_tag_systems_collatz/theorem_2_1|theorem_2_1]]: Theorem 2.1 in the held 2007 manuscript: the three-symbol tag construction,
+[[de_mol_2008_tag_systems_collatz/theorem_2_1|theorem_2_1]]: Theorem 2.1 in the 2007 manuscript read: the three-symbol tag construction,
 its parity displays and counts, with printed map names distinguished from
 the account's shortcut-map and halt-endpoint interpretations.
 
@@ -30,26 +28,28 @@ the account's shortcut-map and halt-endpoint interpretations.
 ## Source and version
 
 Liesbeth De Mol, *Tag systems and Collatz-like functions*, Theoret.
-Comput. Sci. 390 (2008), 92-101. The bibliographic pointer recorded for this
-holding is the Ghent University academic bibliography, biblio.ugent.be
+Comput. Sci. 390 (2008), 92-101. The bibliographic pointer recorded for the
+copy read is the Ghent University academic bibliography, biblio.ugent.be
 record 436211.
 
-The [[de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf|held PDF]]
-is the canonical text for this account: a 17-page manuscript whose first-page
-footer says it was submitted to *Theoretical Computer Science* on 22 October
-2007. The journal page range above identifies the publication; it is **not**
-the pagination of this file. References here use one-based PDF page numbers.
-The visible page numbers on the inspected PDF pages 2, 5, 6, 7 and 8 agree
-with those file-page numbers; the title page is PDF page 1.
+The PDF read is the canonical text for this account: a 17-page manuscript whose
+first-page footer says it was submitted to *Theoretical Computer Science* on 22
+October 2007. The journal page range above identifies the publication; it is
+**not** the pagination of this file. References here use one-based PDF page
+numbers. The visible page numbers on the inspected PDF pages 2, 5, 6, 7 and 8
+agree with those file-page numbers; the title page is PDF page 1.
 
-The copy's URL and retrieval date were not recorded. Held as
-[de_mol_2008_tag_systems_collatz.pdf](de_mol_2008_tag_systems_collatz.pdf):
-196,655 bytes. The manuscript prints no copyright or license statement, and
-no publisher page applies to it; the term is unstated. It is readable without
-a password and is held under its original filename. The published journal
-layout has not been inspected or collated with this manuscript; journal
-pagination and theorem wording are not substituted for the held text. No
-separate erratum or revised edition is part of this account.
+The copy's URL and retrieval date were not recorded. The copy read was
+`de_mol_2008_tag_systems_collatz.pdf`
+(196,655 bytes). The manuscript prints no copyright or license statement, and
+no publisher page applies to it; the term is unstated. It was readable without a
+password and kept its original filename. The published journal layout has not
+been inspected or collated with this manuscript; journal pagination and theorem
+wording are not substituted for the text read. No separate erratum or revised
+edition is part of this account.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -67,7 +67,7 @@ definition in section 1.1 (PDF p. 2), the definitions of C and C-prime in the
 opening of section 2 (PDF pp. 5-6), and Theorem 2.1 with its alphabet, production
 rules, unary encoding, two parity displays, stated step counts and final
 reachability paragraph (section 2.1, PDF pp. 7-8, ending before section 2.2).
-These statements and conventions were read against the held page images, using
+These statements and conventions were read against the page images, using
 text extraction as an aid. This records the author's statement reading, not
 proof verification. A separate
 [[de_mol_2008_tag_systems_collatz/evidence/verify/source_fidelity/_index|focused source-fidelity examination]]

@@ -24,8 +24,8 @@ reported as bounded-search results, never as proofs that no paper exists.
 
 - G. Rhin, *Approximants de Padé et mesures effectives
   d'irrationalité*, Séminaire de Théorie des Nombres, Paris 1985–86,
-  Progress in Mathematics 71 (1987), 155–164, Proposition p. 160.  The primary is held
-  in-tree at `library/rhin_1987_pade_effective_measures/rhin_1987_pade_effective_measures.pdf`;
+  Progress in Mathematics 71 (1987), 155–164, Proposition p. 160.  The primary is
+  carded in-tree at `library/rhin_1987_pade_effective_measures/`, its PDF not held;
   L328's live ledger statement derives the explicit all-\(q\) measure
   \[
   |\log_2 3-p/q|>1/(360q^{14.3})
@@ -34,8 +34,8 @@ reported as bounded-search results, never as proofs that no paper exists.
   not a lower-growth theorem.
 - Q. Wu, *On the linear independence measure of logarithms of rational
   numbers*, Math. Comp. 72 (2003), 901–911,
-  S 0025-5718(02)01442-4; the primary PDF is held at
-  `library/wu_2003_linear_independence_logs/wu_2003_linear_independence_logs.pdf`.
+  S 0025-5718(02)01442-4; the primary is carded at
+  `library/wu_2003_linear_independence_logs/`, its PDF not held.
   Page 911 gives the asymptotic record
   \(\nu(1,\log2,\log3)\le7.6155\).  The source does not print a validity
   threshold, so this proved asymptotic row is not substituted for L328's

@@ -37,8 +37,7 @@ September 23, 2026. Released under the Apache License 2.0 at
 `preprints/Thompsons-group-F-is-nonamenable-September-23-2026`; the held PDF,
 `paper.pdf` in the release, is retained as
 [openai_2026_thompsons_group_f_nonamenable.pdf](openai_2026_thompsons_group_f_nonamenable.pdf),
-and the release's TeX bundle sits beside it as the
-`.tex/openai_2026_thompsons_group_f_nonamenable/` sidecar. The term was read in
+and the release's TeX bundle is not held. The term was read in
 the release's root LICENSE file (Apache License 2.0) on 2026-10-06; the PDF
 prints no license notice; the PDF and the TeX bundle were copied from the
 release at that revision.
@@ -154,7 +153,7 @@ boundary.
 [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/tight_groupoid_localization/_index|The tight groupoid localization lead]]
 cites the pseudogroup Følner/Tarski frame of
 [[ceccherini_grigorchuk_delaharpe_1999_amenability/_index|Ceccherini-Silberstein–Grigorchuk–de la Harpe (1999)]],
-whose held copy records F's amenability as unknown on its page 13 and
+whose copy records F's amenability as unknown on its page 13 and
 carries a dated note pointing here; Proposition 2.3 is the negation of a
 Følner condition for one fixed finite set, the shape a verdict at
 pseudogroup grade would take.

@@ -18,13 +18,13 @@ updated: 2026-10-07T19:25:14Z
 
 Marc Chamberland, *A continuous extension of the 3x+1 problem to the real
 line*, Section 1, unnumbered defining display on printed page 2 of the
-[held PDF](chamberland_1996_continuous_extension_real_line.pdf), PDF page 2
+PDF, PDF page 2
 (zero-based index 1). The abstract and initial definition of T are on
 printed/PDF page 1 (index 0). The display has no printed equation or definition
 number; the descriptive filename records this unnumbered definition.
 
 The [source digest](_index.md) records the inherited 1996 journal citation
-and the held version's identity. Its inherited 18-page count was not
+and the version's identity. Its inherited 18-page count was not
 independently checked by the scoped review below.
 The inspected pages carry the numbers 1 and 2; a correspondence to the
 journal's pages 495–509 has not been established.
@@ -115,7 +115,7 @@ two PDF pages. Rendered, displayed, actually read and assessed coverage are
 recorded separately; the author's narrower account above remains historical.
 
 The decision is limited to the unnumbered definition, necessary explicit
-shortcut-map/domain conventions, held-copy identity/locators, explicit
+shortcut-map/domain conventions, -copy identity/locators, explicit
 definition closure, and source-facing reading/attribution qualifications.
 It keeps the abstract's integer domain, the introduction's positive-integer
 agreement and the real study domain including zero distinct. Entire is source

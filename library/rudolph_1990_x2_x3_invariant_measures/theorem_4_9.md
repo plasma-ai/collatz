@@ -17,7 +17,7 @@ updated: 2026-10-07T19:41:26Z
 ***
 
 Theorem 4.9 is on **printed page 405 / PDF page 11** of the
-[[rudolph_1990_x2_x3_invariant_measures/_index|held journal edition]].
+[[rudolph_1990_x2_x3_invariant_measures/_index|journal edition]].
 This extraction fixes **p=2, q=3**. The printed theorem explicitly assumes
 \(\gcd(p,q)=1\); this is satisfied by the fixed pair. The circle formulation
 below is stated in the abstract and introduction, whereas the numbered theorem
@@ -185,7 +185,7 @@ condition. Those mathematical obligations remain on the consumer page.
 
 Read status: **claims checked** for the fixed-pair statements and definitions
 above, with the printed projection-notation issue disclosed. The canonical
-holding and full coverage table are on the
+edition and full coverage table are on the
 [[rudolph_1990_x2_x3_invariant_measures/_index|source card]].
 Theorem 4.9 and its hypotheses were read against the image of **405 / PDF 11**;
 the circle wording against **395 / PDF 1**; the required definitions against

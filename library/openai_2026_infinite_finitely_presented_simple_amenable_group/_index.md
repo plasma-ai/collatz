@@ -30,8 +30,7 @@ Release preprint, September 23, 2026. Released under the Apache License 2.0 at
 `preprints/An-Infinite-Finitely-Presented-Simple-Amenable-Group-September-23-2026`;
 the held PDF, `paper.pdf` in the release, is retained as
 [openai_2026_infinite_finitely_presented_simple_amenable_group.pdf](openai_2026_infinite_finitely_presented_simple_amenable_group.pdf),
-and the release's TeX bundle sits beside it as the
-`.tex/openai_2026_infinite_finitely_presented_simple_amenable_group/` sidecar.
+and the release's TeX bundle is not held.
 The term was read in the release's root LICENSE file (Apache License 2.0) on
 2026-10-06; the PDF prints no license notice; the PDF and the TeX bundle were
 copied from the release at that revision.
@@ -113,7 +112,7 @@ these with Theorems 3.3 and 4.1.
 Attribution and limits. The paper says the finite-presentation existence
 question is recorded by Button (2010), raised again by Juschenko and
 Monod on page 776 of their Annals paper, and listed in Zaremsky's July
-2026 problem list (Section 1.1, pages 1–2); the held arXiv copy of
+2026 problem list (Section 1.1, pages 1–2); the arXiv copy of
 Juschenko–Monod does not print it, as the dated note on
 [[juschenko_monod_2013_cantor_systems_amenable/_index|that card]]
 records. It claims no bound on m, on the number of generators or on the

@@ -8,7 +8,7 @@ desc: |
   integer linear forms L in f(0) and the derivatives f^(tau)(alpha_j),
   tau <= sigma, under the window
   gamma = delta(p) + log|s|_p / log h < Gamma(l, sigma). Hypotheses
-  read on page 200 and the conclusion on page 201 of the held scan,
+  read on page 200 and the conclusion on page 201 of the scan,
   clause by clause; proof not read.
 tags: []
 sources: []
@@ -38,7 +38,7 @@ p = ∞ and
     (2)  γ = δ(p) + (log |s|_p)/(log h) < Γ = Γ(l, σ)
             = (2l(σ + 1) + 1 − √(1 + 4l²(σ + 1)²)) / (2l(σ + 1)).
 
-The statement continues on page 201 (PDF page 4 of the held scan),
+The statement continues on page 201 (PDF page 4 of the scan read),
 read there clause by clause on the page image (translated):
 
     with δ(∞) = 0 and δ(p) = 1 for p prime. Let
@@ -81,8 +81,7 @@ uses.
 
 **Read status: claims checked; proof not read.** The hypotheses were
 checked on the page image of page 200 and the conclusion, with δ(p),
-(3), Λ, θ and H, on the page image of page 201 (PDF page 4 of the held
-scan). The proof occupies pages 201–212 of the held scan and was not
+(3), Λ, θ and H, on the page image of page 201 (PDF page 4 of the scan read). The proof occupies pages 201–212 of the scan and was not
 read.
 
 The corpus uses the SATZ at σ = 0 (values only) and p = 2 with

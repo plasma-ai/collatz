@@ -5,10 +5,7 @@ A campaign against the Collatz Conjecture.
 A research repository working toward a proof or disproof of the Collatz
 Conjecture: precise claims, proofs, refutations, research directions, and the
 evidence needed to check them. Humans and agents can contribute using their
-preferred tools. [Campaign](campaign/README.md) provides optional stations and
-guides for agent campaigns using
-[Fractal](https://github.com/plasma-ai/fractal), an agent-orchestration harness
-installed separately.
+preferred tools.
 
 **The conjecture remains open.** The corpus includes a Lean-proved reduction of
 the conjecture to three named mathematical targets. Its other claims carry
@@ -66,8 +63,6 @@ to read, contribute to, and verify the corpus.
 - `scripts/` — standalone maintenance programs run from the repository root,
   such as the tier-2 carry-forward check; start with
   [scripts/README.md](scripts/README.md)
-- `campaign/` — optional templates and the reference wiki in `campaign/guides/`;
-  start with [campaign/README.md](campaign/README.md)
 - `pyproject.toml` and `uv.lock` — the single Python project configuration and
   retained dependency lockfile
 
@@ -91,7 +86,6 @@ uv run --no-sync pre-commit install
 uv run --no-sync wiki config --path wiki
 uv run --no-sync wiki config --path library
 uv run --no-sync wiki config --path docs
-uv run --no-sync wiki config --path campaign/guides
 uv run --no-sync collatz gate
 ```
 

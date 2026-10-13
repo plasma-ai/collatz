@@ -5,23 +5,16 @@ desc: |
   Multivariate Mahler methods with an explicit main-paper/addendum version seam.
 tags: []
 sources: []
-license:
-  adamczewski_faverjon_2020_multivariate_mahler_addendum.pdf: unstated
-  adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf: CC-BY-4.0
-  adamczewski_faverjon_2020_multivariate_mahler_final_main.pdf: unstated
+license: CC-BY-4.0
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T19:20:08Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Adamczewski–Faverjon (2020): Mahler’s method in several variables and finite automata
 
 [[_index|..]]
 
-[[adamczewski_faverjon_2020_multivariate_mahler/adamczewski_faverjon_2020_multivariate_mahler_addendum.pdf|adamczewski_faverjon_2020_multivariate_mahler_addendum.pdf]]: ...
-
 [[adamczewski_faverjon_2020_multivariate_mahler/adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf|adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf]]: ...
-
-[[adamczewski_faverjon_2020_multivariate_mahler/adamczewski_faverjon_2020_multivariate_mahler_final_main.pdf|adamczewski_faverjon_2020_multivariate_mahler_final_main.pdf]]: ...
 
 ***
 
@@ -39,11 +32,11 @@ text](https://adamczewski.perso.math.cnrs.fr/MahlerFiniteAutomata_Final.pdf) and
 [separate
 addendum](https://adamczewski.perso.math.cnrs.fr/MahlerFiniteAutomata_Addendum.pdf)
 for further extraction. Redistribution rights for those files were not
-established. The final main text has 68 pages and is internally. Held as
-[adamczewski_faverjon_2020_multivariate_mahler_final_main.pdf](adamczewski_faverjon_2020_multivariate_mahler_final_main.pdf):
-894,739 bytes. The addendum has 7 pages. Held as
-[adamczewski_faverjon_2020_multivariate_mahler_addendum.pdf](adamczewski_faverjon_2020_multivariate_mahler_addendum.pdf):
-404,374 bytes. Neither the final main text nor the addendum prints a copyright
+established. The final main text has 68 pages and is internally. The copy read
+was `adamczewski_faverjon_2020_multivariate_mahler_final_main.pdf`
+(894,739 bytes). The addendum has 7 pages. The copy read was
+`adamczewski_faverjon_2020_multivariate_mahler_addendum.pdf`
+(404,374 bytes). Neither the final main text nor the addendum prints a copyright
 or license statement, and the author's page states no terms
 (https://boris-adamczewski.perso.math.cnrs.fr/?page_id=45, read 2026-10-02); as
 author copies, not the journal edition, their terms are unstated. The historical
@@ -52,6 +45,10 @@ retained unchanged under its [CC BY 4.0
 license](https://creativecommons.org/licenses/by/4.0/). Held as
 [adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf](adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf):
 658,301 bytes. **That preprint is not the final main article or the addendum.**
+
+Only the edition under an open license is held; the source's other editions are
+not, since no license on record permits their redistribution, and the card cites
+the edition it names above.
 
 Read status: **unread** for main theorem consumption. The final abstract,
 contents, and addendum opening page were inspected; no multivariate theorem

@@ -14,14 +14,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:57:39Z
-updated: 2026-10-07T19:27:54Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Evertse–Győry–Stewart–Tijdeman (1988): S-unit equations in two unknowns
 
 [[_index|..]]
-
-[[evertse_gyory_stewart_tijdeman_1988_s_unit_equations/evertse_gyory_stewart_tijdeman_1988_s_unit_equations.pdf|evertse_gyory_stewart_tijdeman_1988_s_unit_equations.pdf]]: ...
 
 [[evertse_gyory_stewart_tijdeman_1988_s_unit_equations/section_5|section_5]]: For K = Q and every sufficiently large s there are a set S of s places and
 infinitely many pairwise S-inequivalent (n + 1)-tuples for which
@@ -64,11 +62,10 @@ The publisher's copy is subscription access and was not inspected.
 The inspected copy is the Göttingen digitization (GDZ) of the volume, article
 log id LOG_0028 of work PPN356556735_0092
 (`https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0092/LOG_0028.pdf`;
-PURL `http://resolver.sub.uni-goettingen.de/purl?PPN356556735_0092`). Held
-as
-[evertse_gyory_stewart_tijdeman_1988_s_unit_equations.pdf](evertse_gyory_stewart_tijdeman_1988_s_unit_equations.pdf):
-1,531,118 bytes. It has 19 PDF pages (a GDZ title-and-terms sheet, journal pages
-461–477 on PDF pages 2–18, and a blank page) and is the copy the
+PURL `http://resolver.sub.uni-goettingen.de/purl?PPN356556735_0092`). The copy
+read was `evertse_gyory_stewart_tijdeman_1988_s_unit_equations.pdf`
+(1,531,118 bytes). It has 19 PDF pages (a GDZ title-and-terms sheet, journal
+pages 461–477 on PDF pages 2–18, and a blank page) and is the copy the
 est_uniform_count_check lead read. The article pages carry no text layer, so
 every statement below was read on the page images. Its first sheet prints these
 terms, quoted verbatim: "The Goettingen State and University Library provides
@@ -101,7 +98,7 @@ Triples (α_1, α_2, α_3) and (β_1, β_2, β_3) in (K*)³ are S-equivalent whe
 (2) β_i = λ ε_i α_{σ(i)} for a permutation σ of (1, 2, 3), some λ ∈ K* and
 S-units ε_i; ν_S is invariant under S-equivalence. Evertse's bound
 ν_S ≤ 3 × 7^{d+2s}, s = |S|, is recalled, and pages 461–462 note that no
-bound polynomial in s exists, since the Erdős–Stewart–Tijdeman paper, held on
+bound polynomial in s exists, since the Erdős–Stewart–Tijdeman paper, carded on
 [[erdos_stewart_tijdeman_1988_many_solutions/_index|its own card]],
 gives for K = Q sets S of arbitrarily large cardinality with
 ν_S(1, 1, 1) > exp(C(s/log s)^{1/2}); Győry's bound s + 3t under Győry's
@@ -139,7 +136,7 @@ S of cardinality s and infinitely many pairwise S-inequivalent
 (n + 1)-tuples for which (7) has at least exp((4 + o(1))(s/log s)^{1/2})
 non-degenerate solutions, so the constants two and s + 1 of Theorems 1–2
 have no analog in more than two unknowns; and it cites the Evertse–Győry
-bound of 2^{(n+1)!} proper linear subspaces, held on
+bound of 2^{(n+1)!} proper linear subspaces, carded on
 [[evertse_gyory_1988_weighted_unit_equations/_index|the Evertse–Győry
 card]], whose Theorem 4 generalizes Theorem 1 here (at n = 2, the print
 notes, with the weaker bound 2^6 in place of 2). §1 (pages 464–466)
@@ -191,9 +188,9 @@ reading of L580's sums, with Theorem 1's proof pattern (a vanishing S-unit
 sum from hypothetical solutions, a proper-subsum census, Evertse 1984 face
 by face) named as a novelty contact and page 462's ineffectivity sentence
 confirmed. No theory page cites this print:
-[[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's uniform-count
-import row]] records the §5 lower bound as its coefficient-class fence in
-the form carried by Evertse 2004, held on
+[[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's
+uniform-count import row]] records the §5 lower bound as its coefficient-class
+fence in the form carried by Evertse 2004, carded on
 [[evertse_2004_multiplicative_group_subspaces/carried_count_bounds|that
 card's carried-count page]] under the name Győry–Stewart–Tijdeman–Evertse,
 and the
@@ -215,12 +212,15 @@ relates no such Γ to s: its only rank statement is that U_S has rank s − 1
 U_S × U_S × {1}^{n−2}, of rank 2(s − 1); reading r = 2(s − 1), this card's
 identification and not the print's, turns the print's constant into
 2√2 + o(1) in r, so the carrier's form is weaker than the print for large r
-and does not contradict it. This paper is distinct from the held
-[[tijdeman_wang_1988_sums_products_prime_powers/_index|Tijdeman–Wang
-(1988)]] card, which the hop-ceiling route names separately as a count bound
-composing with its size displays, and from the Stewart cards
+and does not contradict it. This paper is distinct from the
+[[tijdeman_wang_1988_sums_products_prime_powers/_index|Tijdeman–Wang (1988)]]
+card, which the hop-ceiling route names separately as a count bound composing
+with its size displays, and from the Stewart cards
 [[stewart_1975_greatest_prime_factor/_index|(1975)]] and
 [[stewart_1980_two_bases/_index|(1980)]].
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 **Read status: claims checked.** §0 (pages 461–464) with Theorems 1–3, the
 definitions (1)–(5) and the announcement of the §5 result, §1 through

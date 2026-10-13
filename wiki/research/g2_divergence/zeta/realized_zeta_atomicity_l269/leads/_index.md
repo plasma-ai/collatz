@@ -3,7 +3,7 @@ name: research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads
 desc: |
   Leads of L269: one open observation -- the audit obligation on
   the published operator-index bound for cycle count (Neklyudov's
-  Theorem 4.4, in-library: the index of Id - T on the Hardy space;
+  Theorem 4.4, carded: the index of Id - T on the Hardy space;
   T's adjoint is the operator of a Berg-Meinardus functional
   equation), with the twin as the acceptance test: any sound
   reading must output at least 3 on 3n-1, and a mechanism blind to
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-13T07:26:33Z
 ---
 
 # research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads
@@ -19,7 +19,7 @@ updated: 2026-10-07T22:47:23Z
 [[research/g2_divergence/zeta/realized_zeta_atomicity_l269/_index|..]]
 
 [[research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads/neklyudov_index_twin_audit/_index|neklyudov_index_twin_audit/]]: Open lead: the published operator-index bound on cycle count
-(Neklyudov's Theorem 4.4, in-library: the index of Id - T on the
+(Neklyudov's Theorem 4.4, carded: the index of Id - T on the
 Hardy space; T's adjoint is the operator of a Berg-Meinardus
 functional equation, whose 1994 print has no such bound) sits
 unaudited -- cycle finiteness is open, so the claim is
@@ -34,8 +34,8 @@ priori.
 
 One lead stands on this claim, open: the twin-calibrated audit of the
 published operator-index bound on cycle count -- a quantitative
-operator-theoretic claim adjacent to G0, held in the corpus library and
-consumed nowhere. It sits beside the operator-Fredholm promotion door,
-which prices the operator program but carries no audit of this bound;
-either audit outcome is corpus fuel, an attack point or a recorded
-vacuity.
+operator-theoretic claim adjacent to G0, carded in the corpus library
+and consumed nowhere. It sits beside the operator-Fredholm promotion
+door, which prices the operator program but carries no audit of this
+bound; either audit outcome is corpus fuel, an attack point or a
+recorded vacuity.

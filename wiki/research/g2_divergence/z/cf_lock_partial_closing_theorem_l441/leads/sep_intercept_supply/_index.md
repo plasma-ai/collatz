@@ -95,7 +95,7 @@ sharper single-window statement, pursued with that goal named.
 neither this one. The
 [[../library/alessandri_berthe_1998_three_distance_theorems/_index|symbolic-dynamics shelf's Alessandri-Berthe
 card — Pascal Alessandri and Valerie Berthe, "Three distance theorems and
-combinatorics on words", Enseign. Math. (2) 44 (1998) 103-132, held on the
+combinatorics on words", Enseign. Math. (2) 44 (1998) 103-132, carded on the
 shelf — names the external three-distance literature as this door's missing
 citation base]]; that is tier-0 context, and this lead asserts the in-tree
 supply instead. And the sibling

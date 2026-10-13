@@ -24,10 +24,11 @@ it would take,” through the words “and should expect” (lines 41–47); the
 continuation and the rest of the door are not assessed.
 
 **Source and standing.** This account uses the
-[held PDF](jenkinson_2019_ergodic_optimization.pdf): Oliver Jenkinson,
+PDF: Oliver Jenkinson,
 *Ergodic Optimization in Dynamical Systems*, arXiv:1712.02307v1 [math.DS],
 6 December 2017. Page references below are both printed and physical PDF page
-numbers on the inspected pages. The [source card](_index.md) records the holding.
+numbers on the inspected pages. The [source card](_index.md) records the copy
+read.
 Definitions 2.1, 5.1–5.2 and Propositions 2.2–2.3, 5.3, with their explicit
 surrounding definitions and qualifications below, are **claims checked** by the
 author against the page images. This is statement reading, not proof
@@ -361,6 +362,6 @@ qualifications are stated explicitly above.
 
 Full page context was available for these twelve pages, of which seven contain
 the selected substantive clauses and five the selected bibliography entries.
-Keyword navigation through the 26-page holding is not reading coverage of its
+Keyword navigation through the 26-page copy is not reading coverage of its
 other statements. Neither source reading nor the prospective consumer link
 establishes an invariant-measure model for Collatz or closes the L143 bridge.

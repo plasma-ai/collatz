@@ -76,10 +76,10 @@ no. 1, 125-146, doi 10.5802/jtnb.537 -- open access at the journal;
 main result Theorem 2.1, real-pair specialization Corollary 2.3,
 proved by interpolation determinants in Schneider's method: no Pade
 approximants, no shared author, no shared primary with the
-Rhin 1987 / Wu 2000 chain. Gouillon 2006 is held on
+Rhin 1987 / Wu 2000 chain. Gouillon 2006 is carded on
 [[../library/gouillon_2006_two_logarithms/_index|its library card,
 which reads Corollary 2.3 on the page images of page 128]]; LMN 1995
-is not held. The other nearest held texts sit on
+is not held. The other nearest cards sit on
 [[../library/diophantine_linear_forms|the
 linear-forms shelf -- Yamada 2025 deduces from Laurent's two-log
 bound a bound for the unit-circle form b2 log alpha - b1 pi i / 2,
@@ -109,7 +109,7 @@ computed q0, is the upgrade below.
 
 **Single-chain rider, stated exactly.** The claim's standing carries
 L328's provenance grade with every j >= 4500 consumption. L328's own
-page records the primary Rhin 1987 text held on the shelf and read
+page records the primary Rhin 1987 text carded on the shelf and read
 directly, so the transcription risk the grade once named is closed
 there; what the leg still rides is a single chain -- one method
 (Pade approximants), one primary, one derivation. The claim's
@@ -160,7 +160,7 @@ best-approximation floor the upgrade welds across the strip the
 table does not cover]]; the linear-forms shelf cards read for what
 is held and what is not. The LMN 1995 and Gouillon 2006 bounds
 themselves are tier-0 literature context -- cited in prose above,
-consumed by nothing; Gouillon 2006 is held on its card, LMN 1995
+consumed by nothing; Gouillon 2006 is carded, LMN 1995
 nowhere.
 
 **What would upgrade it.** Derive the certified (2, 3)
@@ -179,7 +179,7 @@ integer table to q = 3001, CF-ladder floor to q0, Gouillon constant
 floor beyond -- files as its own claim beside L328 with its own
 provenance chain and wires into this claim as the leg's second supplier, turning the single-source rider
 into a two-chain conjunction; fresh-context verification of that
-derivation upgrades the leg. Its source, Gouillon 2006, is held on
+derivation upgrades the leg. Its source, Gouillon 2006, is carded on
 the linear-forms shelf beside Rhin 1987; LMN 1995 is not held.
 
 **Fence.** Navigation and possibility only: literature is tier-0

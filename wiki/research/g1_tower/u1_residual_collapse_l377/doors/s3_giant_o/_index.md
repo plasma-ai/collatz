@@ -39,7 +39,7 @@ exponent 14.3 is the depth law's. Progress here means a genuinely
 new uniform mechanism against large-O drift — an aperiodic-address
 war, not a constant hunt. The bounded-remainder-set theory that
 would price such a war — Kesten's one-dimensional characterization
-and the Grepstad-Lev d-torus theory — is held on
+and the Grepstad-Lev d-torus theory — is carded on
 [[../library/dynamics_symbolic|the dynamics/symbolic shelf]] as
 a prospective instrument; no proof path here consumes it yet.
 

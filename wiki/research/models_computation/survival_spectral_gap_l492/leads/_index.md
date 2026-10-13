@@ -33,7 +33,7 @@ identification is an unfiled bridge note.
 
 One lead stands on this claim, open: the Tao diagonal-decay shadow
 reads the reopened spectral program's live-tree sub-Markov operator
-as the Lemma 1.12 recursion of a published paper held on the
+as the Lemma 1.12 recursion of a published paper carded on the
 analytic shelf, restricted to the live tree (Tao's recursion itself
 conserves mass; the identification awaits the lead's bridge note),
 so both branches of the door's gap(j) kill test read against a

@@ -51,7 +51,7 @@ L and R of the print are set in plain type):
 statement were read on the page image of page 2 and in the text layer. The
 paper gives no proof and cites Matveev's Izvestiya paper of 2000 as [5]
 (Izv. Ross. Akad. Nauk Ser. Mat. 64, 125–180; Izv. Math. 64, 1217–1269),
-held on [[matveev_2000_linear_forms/_index|the Matveev card]],
+carded on [[matveev_2000_linear_forms/_index|the Matveev card]],
 claims checked there: that card records the print's A_j as real numbers
 bounded below by (2.1)/(2.4) (printed page 1219), so the "positive
 integers" wording is the carrier's alone, h as the absolute logarithmic

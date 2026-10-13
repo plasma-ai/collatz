@@ -77,7 +77,7 @@ consumer reasoning.
 The held source is Pietro Corvaja and Umberto Zannier, *A lower bound for the
 height of a rational function at S-unit points*, arXiv `math/0311030v2`, with
 the displayed date 22 April 2004. The primary is the
-[held PDF](../../../corvaja_zannier_2005_height_sunit_points.pdf) on the source
+held PDF on the source
 card.
 The inherited *Monatsh. Math.* 144 (2005), 203–224 publication citation was not
 independently checked against a journal edition. Printed pages 1–4 match the

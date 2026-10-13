@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:49:18Z
-updated: 2026-10-07T21:23:48Z
+updated: 2026-10-13T07:26:33Z
 ---
 
 # research/g2_divergence/b2/tao_consumption_map_l434/doors
@@ -17,7 +17,7 @@ updated: 2026-10-07T21:23:48Z
 [[research/g2_divergence/b2/tao_consumption_map_l434/_index|..]]
 
 [[research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import/_index|character_sum_import/]]: Open door [IMPORT-CS]: the source quantifiers are pinned at Tao's
-Proposition 1.17 in the held arXiv v7. Explicit class-object matching
+Proposition 1.17 in arXiv v7. Explicit class-object matching
 and adoption through the retained beta-scaling argument remain open;
 source statement reading does not verify the class import.
 
@@ -36,7 +36,7 @@ map records between the axioms and TaoCC: close [GAP-FP]
 (character_sum_import/), and Tao's epoch iteration would run at
 class level. Neither is attempted on the claim page; both are stated
 exactly. The source quantifiers of [IMPORT-CS] are pinned at Tao's
-Proposition 1.17 in the held arXiv v7; identifying the class law
+Proposition 1.17 in arXiv v7; identifying the class law
 with the source object and recording the beta transfer remain open,
 and the recommended order is to finish that import before attacking
 [GAP-FP].

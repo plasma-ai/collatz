@@ -29,7 +29,7 @@ updated: 2026-09-05T00:54:50Z
   S = {7}: 1,924, S = {5,7}: 1,927 (seven distinct ESS tuples),
   S = {3,5}: 7,052.
 - The Evertse-Schlickewei-Schmidt primary (Annals of Mathematics 155
-  (2002) 807–836) is held on
+  (2002) 807–836) is carded on
   [[../library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|its library card]];
   Theorem 1.1 is the coefficient-uniform count
   `A(n, r) ≤ exp((6n)^{3n}(r+1))` the route's (A-count) consumes.

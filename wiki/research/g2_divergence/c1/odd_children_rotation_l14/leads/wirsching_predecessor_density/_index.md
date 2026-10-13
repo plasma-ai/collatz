@@ -26,8 +26,8 @@ updated: 2026-10-07T20:47:27Z
 **Status: open.** A literature lead: the one concrete recipe recorded on
 the claim's only open door has a worked, published instance --
 Wirsching's predecessor-density program -- connected to the door
-nowhere, its two sources held nowhere (the analytic shelf holds only Wirsching's
-earlier 1996 paper).
+nowhere, its two sources held nowhere (the analytic shelf records only
+Wirsching's earlier 1996 paper).
 Literature is tier-0 context throughout; nothing below asserts standing.
 
 **The observation.** The
@@ -87,7 +87,7 @@ records that backward lower counts such as the difference inequalities
 constrain a prescribed start only through an extra uniformity or
 covering statement]], and Wirsching's backward densities sit under the same
 caveat. [[../library/wirsching_1996_predecessor_sets_combinatorial_structure/_index|The
-analytic shelf holds Wirsching's 1996 Discrete Math. 148 paper, whose
+analytic shelf records Wirsching's 1996 Discrete Math. 148 paper, whose
 page 279 states the class-function property for the small-sequence
 counts g_a(k, mu) as a consequence of its Corollary 1.7]] -- the
 antecedent of the e_l descent read here, not the program itself.

@@ -2,7 +2,7 @@
 name: krasikov_lagarias_2003_bounds_difference_inequalities/table_2
 title: 'Table 2: numerical lower bounds without truncation'
 desc: |
-  Table 2 of the held 2002 preprint: the k = 11 numerical data and
+  Table 2 of the 2002 preprint read: the k = 11 numerical data and
   printed gamma ladder used by L83, L148 and L149. Computation
   attribution and supremum notation are explicit; the decimals
   are not exact feasible-point or optimality certificates.

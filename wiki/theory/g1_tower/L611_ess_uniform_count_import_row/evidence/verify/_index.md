@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T19:22:50Z
-updated: 2026-10-03T01:43:10Z
+updated: 2026-10-13T11:14:55Z
 ---
 
 # theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify
@@ -23,9 +23,9 @@ updated: 2026-10-03T01:43:10Z
 
 [[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/_index|refutation_review/]]: The retained record of L611's independent post-repair verification as of
 2026-07-30, from git history: the reviewer's report on the five-row batch
-(L611 third; verdict refutation-failed) with its disjoint L611 leg, run
-sheet and inputs, and the separately spawned grader's grade (PASS, tier
-1 under five refiling conditions, met here); the author's node's earlier
+(L611 third; verdict refutation-failed) with its run sheet and disjoint
+L611 leg, and the separately spawned grader's grade (PASS, tier 1 under
+five refiling conditions, met at filing); the author's node's earlier
 booking recorded as void, the parent node's non-author countersign
 retained; a fresh grader ruled the read-set exposure immaterial.
 

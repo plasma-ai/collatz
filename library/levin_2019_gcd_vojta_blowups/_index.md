@@ -13,20 +13,18 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-07T19:34:40Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Levin (2019): Greatest common divisors and Vojta's conjecture for blowups of algebraic tori
 
 [[_index|..]]
 
-[[levin_2019_gcd_vojta_blowups/levin_2019_gcd_vojta_blowups.pdf|levin_2019_gcd_vojta_blowups.pdf]]: ...
-
 ***
 
 ## Source
 
-The publisher's PDF is held: Springer's per-article download,
+The copy read is the publisher's PDF, Springer's per-article download,
 fetched through
 `https://doi.org/10.1007/s00222-018-0831-z` (the paper is not open
 access and was never posted to arXiv; the author's Michigan State page
@@ -40,14 +38,17 @@ online: 4 October 2018", "© Springer-Verlag GmbH Germany, part of
 Springer Nature 2018", the abstract, "Mathematics Subject Classification
 Primary 11J25; Secondary 11G35 · 11B37", the NSF grant footnote and the
 Michigan State address; no download stamp or license notice is printed.
-Held as [levin_2019_gcd_vojta_blowups.pdf](levin_2019_gcd_vojta_blowups.pdf):
-661,286 bytes.
+The copy read was `levin_2019_gcd_vojta_blowups.pdf`
+(661,286 bytes).
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
 Aaron Levin, *Greatest common divisors and Vojta's conjecture for
 blowups of algebraic tori*, Invent. Math. 215 (2019) 493–533 (doi
-10.1007/s00222-018-0831-z). The publisher's PDF is held (see Source): 41
+10.1007/s00222-018-0831-z). The publisher's PDF was read (see Source): 41
 file pages carrying the printed pages 493–533, so a file page is the
 printed page minus 492; the text layer is reliable for prose but drops
 the letter Γ and the bar of Q̄, so the statements below were read on the
@@ -136,8 +137,7 @@ carry no O(1) term, Theorem 1.1 among them, and never independence from
 is given for Theorem 1.1.
 
 **Prior results as restated.** Theorem 1.2 (page 495) is
-Bugeaud–Corvaja–Zannier's theorem, held on its own card as
-[[bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|the Math.
+Bugeaud–Corvaja–Zannier's theorem, recorded on its own card as [[bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|the Math.
 Z. 2003 gcd bound]]: for multiplicatively independent integers a, b and
 every ε > 0, log gcd(a^n − 1, b^n − 1) ≤ ε n for all but finitely many
 n. The print writes this bound with ≤ where that card's transcription of
@@ -152,7 +152,7 @@ Hernández–Luca: for S = {∞, p_1, …, p_t} and every ε > 0, log gcd(u − 
 v − 1) ≤ ε max{log |u|, log |v|} for all but finitely many pairs of
 multiplicatively independent S-unit integers u, v. Theorem 1.5 (page
 497) is the n = 2 case of Theorem 1.1 and Theorem 1.6 (page 497) the n =
-2 case of Theorem 3.2, both from the Corvaja–Zannier paper held as
+2 case of Theorem 3.2, both from the Corvaja–Zannier paper carded as
 [[corvaja_zannier_2005_height_sunit_points/_index|the
 Monatshefte height paper]]; page 497 also records their remark that
 Theorem 1.3's multiplicative independence can be weakened to avoiding

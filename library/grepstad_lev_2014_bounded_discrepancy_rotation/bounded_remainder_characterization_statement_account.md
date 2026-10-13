@@ -15,11 +15,11 @@ updated: 2026-10-07T10:27:34Z
 ***
 
 Sigrid Grepstad and Nir Lev, *Sets of bounded discrepancy for multi-dimensional
-irrational rotation*, [held primary
-PDF](grepstad_lev_2014_bounded_discrepancy_rotation.pdf), arXiv:1404.0165v2
+irrational rotation*, primary
+PDF, arXiv:1404.0165v2
 [math.DS]. The first-page margin stamp is dated 22 October 2014; the internal
-date is 21 October 2014. The
-holding has 39 file pages. Corollary 3 is in §1.3, file page 3, printed page 3,
+date is 21 October 2014. The copy read
+has 39 file pages. Corollary 3 is in §1.3, file page 3, printed page 3,
 at the bottom of the page. All page locators below use this preprint. The
 inspected file pages 1–3, 6, 7 and 19 have the same printed numbers. No
 journal-edition pagination or later version is being substituted.
@@ -146,7 +146,7 @@ unresolved here.
 ## Reading coverage and prospective use
 
 The author compared the quoted statement and the displayed definitions with
-the held page images: Corollary 3 and its §1.3 context (page 3), the rotation
+the page images read: Corollary 3 and its §1.3 context (page 3), the rotation
 and discrepancy conventions (§1.1, pages 1–2; §2.1 and (2.1), page 6), the
 Riemann-measurable definition (page 7), the parallelepiped definition after
 Theorem 1 (page 2), and the equidecomposition definition in §4.1 (page 19).

@@ -23,10 +23,10 @@ forward-orbit coefficient ratios.
 
 **Source and standing.** This is an author-recorded, claims-checked statement
 extraction from the
-[[bell_miles_ward_2013_polya_carlson_dichotomy/bell_miles_ward_2013_polya_carlson_dichotomy.pdf|held primary PDF]],
+primary PDF,
 *Towards a Pólya–Carlson dichotomy for algebraic dynamics*. Its first-page strip
 is `arXiv:1307.2369v1 [math.DS] 9 Jul 2013`; the same page carries an
-“August 18, 2021” preprint footer. This account uses those exact held bytes,
+“August 18, 2021” preprint footer. This account uses those exact bytes,
 not a comparison with the published edition. There are 19 file pages; page 1
 is unnumbered, and the selected numbered page images agree with file pagination.
 Locations below use those printed/file page numbers. Proofs are not verified;
@@ -378,7 +378,7 @@ consumer's below-radius-one criterion.
 
 ## Read map, dependencies, and unresolved source details
 
-The following locations were compared with the held page images for the
+The following locations were compared with the page images read for the
 selected statements and their explicit definitions. “Proof location” identifies
 the source argument without claiming proof verification.
 

@@ -437,18 +437,18 @@ such a structured window-projection estimate.
 
 - **Bugeaud–Corvaja–Zannier**, *An upper bound for the G.C.D. of
   `a^n - 1` and `b^n - 1`*, Math. Z. 243 (2003)
-  ([[../library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf|held copy]]):
+  (copy read):
   for fixed multiplicatively independent integers `a, b ≥ 2` and
   every `ε > 0`, `gcd(a^n - 1, b^n - 1) < exp(εn)` for all
   sufficiently large `n`. Their Remark 5 says their method does not
   compute the threshold; the retained
   [[../library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/evidence/verify/theorem_remark_5_source_fidelity/_index|source-fidelity review]]
-  accepts this method-relative qualification only. Fixed bases, one common exponent: it does not
-  directly cover `(3^Δ - 2^S)/G | 2^m - 1` with the three exponents
-  `Δ, S, m` varying independently.
+  accepts this method-relative qualification only. Fixed bases, one common
+  exponent: it does not directly cover `(3^Δ - 2^S)/G | 2^m - 1` with the three
+  exponents `Δ, S, m` varying independently.
 - **Corvaja–Zannier**, *A lower bound for the height of a rational
   function at S-unit points*, Monatsh. Math. 144 (2005)
-  ([[../library/corvaja_zannier_2005_height_sunit_points/corvaja_zannier_2005_height_sunit_points.pdf|held copy]]):
+  (copy read):
   the cited statement is **Corollary 1 — the height form, for
   multiplicatively independent pairs in a finitely generated subgroup
   `Γ ⊂ G_m^2(Q̄)`**, where `Q̄` denotes the algebraic closure of `Q`.
@@ -457,12 +457,12 @@ such a structured window-projection estimate.
   reports this domain correction; its overall result remains INCOMPLETE
   because explicit definition closure was not established in the selected
   pages. The claimed absence of exceptional translates for independent
-  pairs is unverified consumer reasoning, not a clause of Corollary 1. This is the nearest matching shape; what it yields here is
-  the reachable substatement below, nothing stronger.
+  pairs is unverified consumer reasoning, not a clause of Corollary 1. This is
+  the nearest matching shape; what it yields here is the reachable substatement
+  below, nothing stronger.
 - **Stewart**, *On divisors of Lucas and Lehmer numbers*, Acta Math.
-  211 (2013); held text arXiv:1008.1274v1 (6 Aug 2010)
-  ([[../library/stewart_2013_divisors_lucas_lehmer/theorem_1|Theorem 1, display (7), preprint p. 3]];
-  [[../library/stewart_2013_divisors_lucas_lehmer/stewart_2013_divisors_lucas_lehmer.pdf|held copy]]):
+  211 (2013); read as arXiv:1008.1274v1 (6 Aug 2010)
+  ([[../library/stewart_2013_divisors_lucas_lehmer/theorem_1|Theorem 1, display (7), preprint p. 3]]):
   claims checked (author-recorded); source proof not verified.
   For complex `α,β` with `(α+β)^2` and `αβ` nonzero integers and `α/β`
   not a root of unity, the theorem bounds `P(Φ_n(α,β))` from below by

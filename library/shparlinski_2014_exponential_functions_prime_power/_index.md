@@ -8,20 +8,18 @@ desc: |
   MN < q^{3/2} (Theorem 1, page 226) and M^{1−γ/(4η²)} log N, M^η = N
   (Theorem 2), from Korobov's 1972 bounds, applied to the exponential
   pseudorandom generator; reconstructed by L528's
-  korobov_repetend_reformulation route. PDF held; Theorems 1–4 and
+  korobov_repetend_reformulation route. PDF read; Theorems 1–4 and
   Corollary 5 claims checked; proofs unread.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-22T11:41:29Z
-updated: 2026-10-07T19:40:48Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Shparlinski (2014): distribution of exponential functions modulo a prime power
 
 [[_index|..]]
-
-[[shparlinski_2014_exponential_functions_prime_power/shparlinski_2014_exponential_functions_prime_power.pdf|shparlinski_2014_exponential_functions_prime_power.pdf]]: ...
 
 ***
 
@@ -35,15 +33,14 @@ gives the author's affiliation as the Department of Pure Mathematics, University
 of New South Wales, Sydney, records "Received 11 December 2013; Received in
 revised form 12 April 2014; Accepted 12 April 2014; Available online 5 June
 2014; Communicated by David Goss", and carries the classification "MSC: 11A07,
-11B50, 11K45" and the keywords "Exponential function; Prime power". The held
-file is the publisher's PDF, fetched from
+11B50, 11K45" and the keywords "Exponential function; Prime power". The file
+read is the publisher's PDF, fetched from
 `https://www.sciencedirect.com/science/article/pii/S0022314X14001498/pdfft` (the
 article's PDF link on ScienceDirect, whose per-request query string is not
 recorded). It has 8 PDF pages carrying the printed pages 224–231, the
 publisher's typeset file with a reliable text layer; the first page prints "©
-2014 Elsevier Inc. All rights reserved." and no license notice. Held as
-[shparlinski_2014_exponential_functions_prime_power.pdf](shparlinski_2014_exponential_functions_prime_power.pdf):
-284,592 bytes.
+2014 Elsevier Inc. All rights reserved." and no license notice. The copy read
+was `shparlinski_2014_exponential_functions_prime_power.pdf` (284,592 bytes).
 
 The paper's inputs (2) and (3) are Theorems 3 and 5 of Korobov's
 Mat. Sb. 89 (1972) paper, its reference [7], carded at
@@ -59,13 +56,15 @@ consumers record that no preprint of the paper was found.
 ## Digest and reading status
 
 Igor E. Shparlinski, *Distribution of exponential functions modulo a
-prime power*, J. Number Theory 143 (2014) 224–231. The held file's eight
-PDF pages carry the printed pages 224–231 (file page = printed page −
-223); page numbers below are printed ones. The text layer keeps the
-prose but flattens the displays (exponents, fraction bars and case
-braces run together), so every statement below was read on page images
-rendered from the held file; only the reference list (page 231) was
-read in the text layer.
+prime power*, J. Number Theory 143 (2014) 224–231. The eight PDF pages of the
+file read carry the printed pages 224–231 (file page = printed page − 223); page
+numbers below are printed ones. The text layer keeps the prose but flattens the
+displays (exponents, fraction bars and case braces run together), so every
+statement below was read on page images rendered from the file; only the
+reference list (page 231) was read in the text layer.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 **The counted object (page 224).** For integers u, v, M, N the paper
 writes I = [u + 1, u + M] and J = [v + 1, v + N] (display (1)), and for

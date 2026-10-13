@@ -27,9 +27,11 @@ theorem, and what the executable checks in main.py cover.
 ***
 
 The W_TM battery: main.py reruns every weld, identity, and
-hypothesis check, exiting 0 only when the finite arithmetic passes,
-the preserved audit states the single-word tier-0 scope, and the
-primary source is held at its library card path. The transcendence
+hypothesis check, exiting 0 only when the finite arithmetic passes
+and the preserved audit states the single-word tier-0 scope. The
+primary source, the Bugeaud–Yao manuscript, is no longer held, since
+no license on record permits its redistribution, and main.py no longer
+checks its path. The transcendence
 theorem itself is consumed through the preserved audit, never
 machine-reproved. The audit record is the auditor's document, edited in
 place under convention 9: one word of its inventory paragraph was replaced so

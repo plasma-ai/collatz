@@ -233,9 +233,9 @@ verification unsupported by any frozen report in this tree, and this
 standing does not lean on it. Recorded by the filing author; never
 promoted by its own filer.
 
-**Literature.** The owed pass's two legs are shelf-held, awaiting
+**Literature.** The owed pass's two legs are carded, awaiting
 execution rather than consumed:
-the cycles shelf holds [[../library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/_index|Halbeisen-Hungerbuhler 1997 (the Lemma 9 neighborhood)]] and [[../library/knight_2026_high_cycles/_index|Knight 2026]] -- the declared prior art this claim's binding literature pass must search before any mint-grade consumption; the hook is
+the cycles shelf lists [[../library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/_index|Halbeisen-Hungerbuhler 1997 (the Lemma 9 neighborhood)]] and [[../library/knight_2026_high_cycles/_index|Knight 2026]] -- the declared prior art this claim's binding literature pass must search before any mint-grade consumption; the hook is
 prospective until that pass runs.
 [[../library/rhin_1987_pade_effective_measures/_index|The Rhin 1987 card (claims checked on L328's direct read; proof not verified) documents the source chain behind UK-2's declared-unverified Rhin import (22x slack)]] -- a recorded
 import, not coverage of record.

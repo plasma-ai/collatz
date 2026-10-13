@@ -8,19 +8,17 @@ desc: |
   integer greedily in the convergent denominators of a positive irrational
   (display (1), page 78), each digit at most a_{i+1} (page 80); uniqueness
   and the carry rule are stated only in the carrier, Allouche-Shallit's
-  Theorem 3.9.1. PDF held; expansion and digit bound claims checked.
+  Theorem 3.9.1. PDF read; expansion and digit bound claims checked.
 tags: []
 sources: []
 license: unstated
 created: 2026-09-09T20:48:36Z
-updated: 2026-10-07T19:40:17Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Ostrowski (1922): remarks on the theory of Diophantine approximation
 
 [[_index|..]]
-
-[[ostrowski_1922_hamburg/ostrowski_1922_hamburg.pdf|ostrowski_1922_hamburg.pdf]]: ...
 
 [[ostrowski_1922_hamburg/ostrowski_numeration|ostrowski_numeration]]: Ostrowski's numeration in its carrier form, Theorem 3.9.1 of
 Allouche-Shallit (page 106): for an irrational alpha with convergent
@@ -54,7 +52,7 @@ Papers*, vol. 3, Birkhäuser, 1984, pages 57–78 and 79–80 (Crossref DOIs
 10.1007/978-3-0348-9339-8_6 and 10.1007/978-3-0348-9339-8_7; the
 Allouche–Shallit entry gives "pp. 57–80").
 
-The held file is the publisher's PDF of the paper, Springer's
+The copy read is the publisher's PDF of the paper, Springer's
 per-article download, fetched through
 `https://doi.org/10.1007/BF02940581` (the paper is not open access; the
 file prints no license notice, and this card claims no redistribution
@@ -66,21 +64,23 @@ page images; the first page prints the title, "Von Alexander Ostrowski
 in Hamburg. (Aus Mitteilungen an Herrn E. Hecke.)" and the section mark
 I, the last page "Hamburg, Juli 1921. Mathematisches Seminar der
 Universität"; no running head names the journal or the year, and no
-download stamp or license notice is printed. Held as
-[ostrowski_1922_hamburg.pdf](ostrowski_1922_hamburg.pdf): 798,583
-bytes. The scan prints no notice, and the publisher's page for the article,
-read on 2026-10-02, shows no copyright line or license
-(https://link.springer.com/article/10.1007/BF02940581); the term is unstated.
-The note and the reprint are not held. The consumed statement is read in its
-carrier, section 3.9 of the held
-[[allouche_shallit_2003_automatic_sequences/_index|Allouche–Shallit
-(2003)]] (Theorem 3.9.1 on page 106 with its proof on pages 106–107, the
-notes on page 126 and the bibliography entry on page 536 of that book), which
-attributes the theorem to this paper; the paper's own form of the expansion
-is located below. The other carriers the consumers name, Rockett and Szüsz,
-*Continued Fractions* (World Scientific, 1992), and V. Berthé, *Autour du
-système de numération d'Ostrowski* (Bull. Belg. Math. Soc., 2001), both
-listed in Allouche–Shallit's bibliography, are neither held nor carded.
+download stamp or license notice is printed. The copy read was
+`ostrowski_1922_hamburg.pdf` (798,583 bytes). The scan prints no notice, and the
+publisher's page for the article, read on 2026-10-02, shows no copyright line or
+license (https://link.springer.com/article/10.1007/BF02940581); the term is
+unstated. The note and the reprint are not held. The consumed statement is read
+in its carrier, section 3.9 of the
+[[allouche_shallit_2003_automatic_sequences/_index|Allouche–Shallit (2003)]]
+(Theorem 3.9.1 on page 106 with its proof on pages 106–107, the notes on page
+126 and the bibliography entry on page 536 of that book), which attributes the
+theorem to this paper; the paper's own form of the expansion is located below.
+The other carriers the consumers name, Rockett and Szüsz, *Continued Fractions*
+(World Scientific, 1992), and V. Berthé, *Autour du système de numération
+d'Ostrowski* (Bull. Belg. Math. Soc., 2001), both listed in Allouche–Shallit's
+bibliography, are neither held nor carded.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -186,8 +186,7 @@ b theta - sum_j c_j p_j that L187 states are not in the paper, which
 prints only the q-recurrence (page 77) and the
 single-digit identity just named.
 
-**Carrier.** The statement the corpus cites is Theorem 3.9.1 of the held
-[[allouche_shallit_2003_automatic_sequences/_index|Allouche–Shallit
+**Carrier.** The statement the corpus cites is Theorem 3.9.1 of the [[allouche_shallit_2003_automatic_sequences/_index|Allouche–Shallit
 (2003)]], page 106, restated: for an irrational real alpha with continued
 fraction [a_0, a_1, a_2, ...] and convergent denominators (q_n)_{n >= 0},
 where p_{-2} = 0, p_{-1} = 1, q_{-2} = 1, q_{-1} = 0 and
@@ -201,8 +200,7 @@ inequality b_0 q_0 + b_1 q_1 + ... + b_i q_i < q_{i+1} (3.33) for every i.
 The notes (page 126) attribute Theorem 3.9.1 to this paper, point to
 Fraenkel (1985, Theorem 3) and Berthé (2001), and name Dupain (1979) and
 Ramshaw (1981) as applications to the discrepancy of (k theta)_{k >= 0}.
-Theorem 3.9.1 was read clause by clause on the page image of page 106 of
-the held Allouche–Shallit PDF, its proof and the inequality (3.33) on the
+Theorem 3.9.1 was read clause by clause on the page image of page 106 of the Allouche–Shallit PDF, its proof and the inequality (3.33) on the
 text layer of pages 106–107, and the notes (page 126) and the bibliography
 entry (page 536) on the text layer; the carrier's positive-digit
 expansion, read against display (1), is the paper's scheme with zero
@@ -265,7 +263,7 @@ and remainder conditions on page 78, the digit bound on page 80 and the
 sign rule on page 87, each read clause by clause on the page images.
 Uniqueness and the carry rule are not statements of the paper; for them
 this card records no grade against the paper. They are clauses of the
-carrier, Theorem 3.9.1 on page 106 of the held Allouche–Shallit PDF, read
+carrier, Theorem 3.9.1 on page 106 of the Allouche–Shallit PDF, read
 clause by clause as recorded above, and the
 [[allouche_shallit_2003_automatic_sequences/_index|Allouche–Shallit
 card]]'s claims-checked grade for that theorem covers them. Everything

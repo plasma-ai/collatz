@@ -7,14 +7,12 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T13:04:15Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Bell–Coons (2017): Transcendence tests for Mahler functions
 
 [[_index|..]]
-
-[[bell_coons_2017_transcendence_tests/bell_coons_2017_transcendence_tests.pdf|bell_coons_2017_transcendence_tests.pdf]]: ...
 
 ***
 
@@ -25,10 +23,13 @@ The working text is [arXiv:1511.07530v1](https://arxiv.org/abs/1511.07530v1),
 24 November 2015. Its first page also prints “Date: April 17, 2018”; these two
 labels are retained as a version discrepancy, not silently reconciled. A DOI
 and identity with the published text have not been checked. No explicit
-redistribution license was established. Held as
-[bell_coons_2017_transcendence_tests.pdf](bell_coons_2017_transcendence_tests.pdf):
-165,145 bytes. The arXiv record names arXiv's non-exclusive distribution license
-(arXiv:1511.07530), every other right reserved.
+redistribution license was established. The copy read was
+`bell_coons_2017_transcendence_tests.pdf`
+(165,145 bytes). The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:1511.07530), every other right reserved.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 Read status: **unread** at theorem-consumption depth. The abstract, setup, and
 Figures 1–2 on manuscript pp. 1–2 were inspected for orientation. No test is

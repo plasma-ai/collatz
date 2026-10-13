@@ -27,7 +27,7 @@ updated: 2026-10-07T22:33:21Z
 [[../library/garaev_2018_steklov/_index|Garaev]] and Cilleruelo-Garaev subgroup-interval estimates,
 Bourgain-Konyagin-Shparlinski multiplicative translates in residue
 rings (their 2008 IMRN paper, Art. ID rnn 090, which no library card
-holds; not the held 2012 mod-p
+holds; not the 2012 mod-p
 [[../library/bourgain_konyagin_shparlinski_2012_cosets_small_subgroups/_index|cosets paper]]),
 Heath-Brown-Konyagin via Stepanov's method, Shkredov energy
 refinements -- upper bounds on the number of coset elements below y,

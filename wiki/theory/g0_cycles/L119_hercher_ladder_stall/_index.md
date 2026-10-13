@@ -214,7 +214,7 @@ brute force restated, not an amplifier. Author-recorded (tier 0): no independent
 verification record (revision, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named here.
 
-**Literature.** The three printed inputs are all shelf-held:
+**Literature.** The three printed inputs are all carded:
 [[../library/hercher_2023_no_mcycles_91/_index|the cycles shelf's Hercher 2023 card
 grounds Theorem 21 + Lemma 22, consumed as printed statements at the
 conditionality stack's exact strength]] (the printed proof gap and its
@@ -228,7 +228,7 @@ the verified-floor input: Section 6 reports convergence for every start
 below 2^71]], consumed here as the named conditional input
 X_0 = 2^71 - 1, while
 [[../library/barina_2020_convergence_verification/_index|the Barina 2020 card]]
-holds the earlier report below 2^68 and supplies no 2^71 floor.
+records the earlier report below 2^68 and supplies no 2^71 floor.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames the
 ladder-anatomy stratum whose m = 92 stall this claim certifies -- the

@@ -38,7 +38,7 @@ any n-digit number δ_1 ⋯ δ_n we have
 
 **Read status: claims checked; proof not verified.** The statement was
 read on the page images of Russian page 669 and English page 675 of the
-held copies (identified on the source digest); both editions print γ =
+copies (identified on the source digest); both editions print γ =
 1/(3·10⁶). The printed proof (Russian 669–670 / English 675–676), read only in
 its opening lines, defines t, h_1 and h_2 as in the proof of Theorem 3 (display
 (36): 0.δ_1 ⋯ δ_n = t/q^n, h_1 = [t p^α/q^n], h_2 = [(t + 1) p^α/q^n]), writes

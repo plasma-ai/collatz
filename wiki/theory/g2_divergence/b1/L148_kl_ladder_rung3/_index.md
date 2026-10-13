@@ -101,7 +101,7 @@ deeper blocks buy almost nothing at k = 3, unlike at k = 2 -- the lift budget
 lives in residue depth, not window depth); delta lag ~1.2e-3; and the dominant
 term, advanced-term truncation ~0.0268, up to the untruncated k = 3 supremum
 ~0.611262. For comparison, [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2|Krasikov-Lagarias Table 2]]
-(held arXiv:math/0205002v1, printed/file page 16) reports gamma_3 =
+(arXiv:math/0205002v1, printed/file page 16) reports gamma_3 =
 0.6112620. The reported values are consistent at the displayed six-place
 precision; at k = 2 the comparison is 0.4365884 versus the printed gamma_2
 entry 0.4365880. These are comparisons with claims-checked numerical data,

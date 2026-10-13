@@ -7,13 +7,13 @@ desc: |
   2-adic bound (de Weger, CWI Tract 65), and Bugeaud–Laurent's
   sharper two-log 2-adic bound — with source-literal specializations,
   three consumer interfaces (C1–C3), the degenerate-case ledger, and
-  the held library sources. Consumed as published; single-source import
-  on each leg. Map: none consumed.
+  the carded library sources. Consumed as published; single-source
+  import on each leg. Map: none consumed.
 tags: []
 sources:
-  - "M. Ddamulira, F. Luca, M. Rakotomalala, arXiv 1707.07229v1, §2, Theorem 2 (the Matveev-lineage quotation carrier; held on the library card ddamulira_luca_rakotomalala_2017_matveev_carrier)"
-  - "B. M. M. de Weger, Algorithms for Diophantine Equations, CWI Tract 65 (1989), Lemma 2.6, printed pp. 31–32 (the Yu-lineage primary carrier, including the full constant table; held on the library card de_weger_1989_algorithms_diophantine_equations)"
-  - "Y. Bugeaud, M. Laurent, J. Number Theory 61 (1996), Theorem 3 (the sharper two-log 2-adic source; the author copy is held on the library card bugeaud_laurent_1996_padic_distance_powers)"
+  - "M. Ddamulira, F. Luca, M. Rakotomalala, arXiv 1707.07229v1, §2, Theorem 2 (the Matveev-lineage quotation carrier; carded on the library card ddamulira_luca_rakotomalala_2017_matveev_carrier)"
+  - "B. M. M. de Weger, Algorithms for Diophantine Equations, CWI Tract 65 (1989), Lemma 2.6, printed pp. 31–32 (the Yu-lineage primary carrier, including the full constant table; carded on the library card de_weger_1989_algorithms_diophantine_equations)"
+  - "Y. Bugeaud, M. Laurent, J. Number Theory 61 (1996), Theorem 3 (the sharper two-log 2-adic source; the author copy is carded on the library card bugeaud_laurent_1996_padic_distance_powers)"
 id: L591
 statement: |
   Throughout, `log` means the real natural logarithm and `h` is the absolute
@@ -329,18 +329,18 @@ statement: |
 
   ## Sources and provenance
 
-  The three source files are held on their library cards, each with its
-  provenance line: `ddamulira_luca_rakotomalala_2017_matveev_carrier`
+  The three sources are carded in the library, each with its provenance
+  line: `ddamulira_luca_rakotomalala_2017_matveev_carrier`
   (arXiv 1707.07229v1), `de_weger_1989_algorithms_diophantine_equations`
   (CWI Tract 65), and `bugeaud_laurent_1996_padic_distance_powers` (the
   author copy).  `python3 evidence/main.py` runs every
   display/degeneracy/bracket check.
 
-  - Matveev leg: load-bearing quotation carrier held; its integer/real
+  - Matveev leg: load-bearing quotation carrier read; its integer/real
     wording seam is neutralized by integer parameters.
-  - Yu leg: load-bearing primary carrier held, including both printed
+  - Yu leg: load-bearing primary carrier read, including both printed
     pages and the full constant table.
-  - Bugeaud–Laurent leg: load-bearing primary author copy held.
+  - Bugeaud–Laurent leg: load-bearing primary author copy read.
   - Mignotte–Voutier (2022/23) is the three-log sharpening bench;
     Palojärvi–Seppälä is a modern p-adic bench (Padé-approximation
     bounds, compared with Yu's in its Appendix A.2).  Neither is
@@ -397,7 +397,7 @@ via C1 with `C_M`. The row's corpus consumption is exactly its
 consumed in degenerate-ledger item 3, and
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]'s equal-ratio
 `u = 1` slice, cited in degenerate-ledger item 1; otherwise it is the
-import, and its "proof" is the frozen sources.
+import, and its "proof" is the cited sources.
 
 ## How to verify
 
@@ -406,7 +406,7 @@ are consumed as published and are NOT verified by the finite evidence. What
 is checkable is checked: `evidence/main.py` runs every display, degeneracy,
 and bracket check in exact integers or `fractions.Fraction` (specialization
 algebra, certified near-convergent brackets, planted false bounds as
-negative controls). The source PDFs are held on their library cards.
+negative controls). The sources are carded on their library cards.
 
 Shelf pointers for two of the legs. The archimedean quotation carrier's
 Theorem 2 is carded at
@@ -453,7 +453,12 @@ L381's carry ledger (`_proof.md`, Lemma D2(iv)) makes `c'` a sum of
 2026-10-07 the statement's provenance list was corrected from calling
 Palojärvi–Seppälä "the modern Yu-line bench" to a p-adic bench by Padé
 approximation compared with Yu's bounds, as the paper's abstract and
-Appendix A.2 (page 30) state and its library card records.
+Appendix A.2 (page 30) state and its library card records. On 2026-10-13 the
+statement's sources paragraph was corrected from "The three source files are
+held on their library cards" to "The three sources are carded in the
+library", and its three legs from calling their carriers "held" to "read",
+when the library stopped holding the three papers' files, since no license on
+record permits their redistribution.
 
 ## Roadmap
 
@@ -463,7 +468,7 @@ Appendix A.2 (page 30) state and its library card records.
   the frozen shelf described (at the pin above; sources, specializations,
   interfaces, and annotations survived; the degenerate-ledger item-5
   consequence refuted and repaired in place); no record retained.
-- [x] The three source PDFs held on their library cards.
+- [x] The three sources carded on their library cards.
 - [ ] Tier 1: needs a record filed under `evidence/verify/` -- an
   independent fidelity audit's report naming its subject by date and
   paths, and a grade by a grader distinct from author and reviewer.

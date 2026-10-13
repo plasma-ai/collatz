@@ -11,7 +11,7 @@ license:
   gouillon_2006_two_logarithms_cedram.pdf: reserved
   gouillon_2006_two_logarithms_numdam.pdf: reserved
 created: 2026-09-09T15:23:06Z
-updated: 2026-10-07T22:29:38Z
+updated: 2026-10-13T05:32:04Z
 ---
 
 # Gouillon (2006): explicit lower bounds in two logarithms
@@ -22,10 +22,6 @@ updated: 2026-10-07T22:29:38Z
 non-zero integers b_1, b_2, log|b_1 log alpha_1 - b_2 log alpha_2| >= -7200
 (3.409 + 1.705/D + 0.946 log D) D^4 h log A_1 log A_2, with the printed h,
 b and A_i.
-
-[[gouillon_2006_two_logarithms/gouillon_2006_two_logarithms_cedram.pdf|gouillon_2006_two_logarithms_cedram.pdf]]: ...
-
-[[gouillon_2006_two_logarithms/gouillon_2006_two_logarithms_numdam.pdf|gouillon_2006_two_logarithms_numdam.pdf]]: ...
 
 ***
 
@@ -39,16 +35,16 @@ print's own header reads "Journal de Théorie des Nombres de Bordeaux 18
 (2006), 125-146", manuscript received 11 March 2004). The inspected copy
 is the journal's open-access file at the Centre Mersenne
 (`https://jtnb.centre-mersenne.org/item/10.5802/jtnb.537.pdf`, the link
-Crossref records for the DOI). Held as
-[gouillon_2006_two_logarithms_cedram.pdf](gouillon_2006_two_logarithms_cedram.pdf):
-602,777 bytes. It has 23 PDF pages (a cedram cover sheet, then pages 125–146;
+Crossref records for the DOI). The copy read was
+`gouillon_2006_two_logarithms_cedram.pdf`
+(602,777 bytes). It has 23 PDF pages (a cedram cover sheet, then pages 125–146;
 printed page n is PDF page n − 123), produced by NUMDAM from the author's TeX
 with a reliable text layer; the statements below were nevertheless read on the
 page images. A second copy at Numdam
 (`https://www.numdam.org/item/JTNB_2006__18_1_125_0.pdf`) has the same
-cover text and was not read page by page. Held as
-[gouillon_2006_two_logarithms_numdam.pdf](gouillon_2006_two_logarithms_numdam.pdf):
-607,880 bytes. The inspected cedram copy's cover sheet prints this notice,
+cover text and was not read page by page. The copy read was
+`gouillon_2006_two_logarithms_numdam.pdf`
+(607,880 bytes). The inspected cedram copy's cover sheet prints this notice,
 quoted verbatim: "© Université Bordeaux 1, 2006, tous droits réservés. L'accès
 aux articles de la revue « Journal de Théorie des Nombres de Bordeaux »
 (http://jtnb.cedram.org/), implique l'accord avec les conditions
@@ -64,6 +60,9 @@ for any use other than the strictly personal use of the copier, is a
 criminal offence. Every copy or printout of this file must carry this
 copyright notice.) The card records the notice as printed and infers no
 license from it.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Digest and reading status
 
@@ -115,14 +114,14 @@ supplies; the
 and
 [[../wiki/research/g2_divergence/div/twin_dwell_cap_l413/leads/board_supply_hardening/_index|board_supply_hardening]]
 leads cite the same reading. All three record the bound as tier-0
-literature context, consumed by nothing, and cite this card as its
-holding; their recorded upgrade is a certified (2, 3) specialization
+literature context, consumed by nothing, and cite this card for it;
+their recorded upgrade is a certified (2, 3) specialization
 with a computed crossover, filed as its own claim. That specialization
 does not exist yet, so the hook to L413 is prospective. On the
 linear-forms shelf, [[diophantine_linear_forms|the shelf guide]]
 places the two-logarithm genre beside
 [[yamada_2025_argument_algebraic_power/_index|Yamada 2025]],
-which the two-log lead names among the other nearest held texts.
+which the two-log lead names among the other nearest carded texts.
 
 **Read status: claims checked.** The setup of Section 2 (Λ, h, D), the
 corollaries' common preamble (b, A_i) and Corollaries 2.2 and 2.3 were

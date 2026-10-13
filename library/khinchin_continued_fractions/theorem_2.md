@@ -42,7 +42,7 @@ consumes neither.
 ## Proof and use
 
 **Read status: claims checked; proof not read.** Read on the page images
-of pages 4-6 of the held 1964 Chicago copy (identified on the source
+of pages 4-6 of the 1964 Chicago copy (identified on the source
 digest). The printed proof multiplies the two formulas of (7) crosswise and
 descends to q_0 p_{-1} - p_0 q_{-1} = 1. The identity is algebraic in the
 elements; once the elements are integers (section 4) it makes every convergent

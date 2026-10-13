@@ -1,17 +1,15 @@
 # https://pre-commit.com
 
-# Nothing a hook may rewrite: the deployed Fractal node seeds, the conversion
-# sidecars and the converter's records beside each library PDF, the canonical
-# conversions (the converter's bytes, one line per slot shape), the evidence
-# records (inputs, certificates, gold files, logs, patches, excerpts and
-# runnable checks; the hand-written report pages under verify/ keep the
-# fixers), and the Lean project apart from its README and the three gate
-# scripts. The gate and the screen read this exclude and the hooks' own
-# filters from this file.
+# Nothing a hook may rewrite: the conversion sidecars and the converter's
+# records beside each library PDF, the canonical conversions (the converter's
+# bytes, one line per slot shape), the evidence records (inputs, certificates,
+# gold files, logs, patches, excerpts and runnable checks; the hand-written
+# report pages under verify/ keep the fixers), and the Lean project apart from
+# its README and the three gate scripts. The gate and the screen read this
+# exclude and the hooks' own filters from this file.
 exclude: |
   (?x)
-  ^\.fractal/
-  |(^|/)\.(tex|html|arxiv|convert)/
+  (^|/)\.(tex|html|arxiv|convert)/
   |^library/(?P<slug>[^/]+)/(?P=slug)[^/]*\.md$
   |^library/garcia_tal_1999_dossier/official\.md$
   |(^|/)evidence/(.+/)?assets/
@@ -33,9 +31,7 @@ repos:
       - id: check-toml
       - id: check-yaml
       - id: trailing-whitespace
-        exclude: ^campaign/stations/
       - id: end-of-file-fixer
-        exclude: ^campaign/stations/
       - id: check-merge-conflict
       - id: debug-statements
         exclude: ^(?!(tools|tests)/)
@@ -44,11 +40,11 @@ repos:
     rev: v0.16.8
     hooks:
       - id: ruff-check
-        exclude: ^(?!(tools|tests|campaign/scripts/ops)/)
+        exclude: ^(?!(tools|tests)/)
         args:
           - --fix
       - id: ruff-format
-        exclude: ^(?!(tools|tests|campaign/scripts/ops)/)
+        exclude: ^(?!(tools|tests)/)
   - repo: https://github.com/scop/pre-commit-shfmt
     rev: v3.13.1-1
     hooks:
@@ -68,9 +64,8 @@ repos:
       - id: mdformat
         # the problem, library, research and theory pages carry LaTeX that
         # mdformat escapes into nonsense; the generated claim views repeat the
-        # theory statements verbatim and must regenerate to an empty diff;
-        # station prompts and literal recipe tables are deployment inputs
-        exclude: ^(wiki/(problems/[^/]+/[^/]+/|research/|theory/|lemmas\.md|standing\.md)|library/|campaign/stations/)
+        # theory statements verbatim and must regenerate to an empty diff
+        exclude: ^(wiki/(problems/[^/]+/[^/]+/|research/|theory/|lemmas\.md|standing\.md)|library/)
         additional_dependencies:
           - mdformat-gfm
           - mdformat-gfm-alerts
