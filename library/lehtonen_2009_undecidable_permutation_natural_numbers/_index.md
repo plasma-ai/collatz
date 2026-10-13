@@ -12,6 +12,7 @@ desc: |
 tags: []
 sources: []
 license: reserved
+transcription: terms
 created: 2026-10-07T02:02:46Z
 updated: 2026-10-07T19:34:40Z
 ---
@@ -41,9 +42,10 @@ a PDF assembled, without recompression, from four screen captures of the
 publisher's online chapter; PDF page 1 shows the chapter's pages 120–121,
 page 2 shows 122–123, page 3 shows
 124–125 and page 4 shows page 126, and every page cited below is the
-chapter's printed page. The publisher's PDF is not held, no reading copy is
-kept beside the file, and the chapter's URL and DOI were not recorded when
-the captures were made. Terms: the chapter's first page prints
+chapter's printed page. The publisher's PDF is not held, and the chapter's
+URL and DOI were not recorded when the captures were made. No transcription
+is kept beside the file, since the condition of provision below forbids
+copying its text. Terms: the chapter's first page prints
 "© Springer-Verlag Berlin Heidelberg 2009", so the term is `reserved`.
 Beyond that term, the captures are held under a condition of their
 provision: they stay in this repository and are not copied into any sibling

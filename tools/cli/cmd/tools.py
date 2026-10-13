@@ -552,7 +552,10 @@ def license_audit(app: typer.Typer) -> typer.Typer:
         held file or sidecar under a term that is not an open license
         when the holding policy is enforced, the term of a PDF
         disagreeing with its arXiv record, a record naming a license URL
-        with no mapping, or frontmatter that is missing or invalid.
+        with no mapping, a held PDF with neither its transcription
+        (`<stem>.md` beside it) nor a reason in the card's
+        `transcription` key (`book`, `terms` or `unreadable`), a reason
+        that does not fit, or frontmatter that is missing or invalid.
         `reserved` terms whose arXiv record maps differently are notes,
         as is a missing `library/`. Nothing is written.
 

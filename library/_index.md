@@ -1425,9 +1425,10 @@ numbers refer to and where the editions differ in the statements consumed. A
 file filed under another name says so on its card. Where a PDF is held it is
 canonical: result pages, digests and hook sentences cite it by page and theorem
 number, provenance-grade locations (page, display, equation number) are read on
-its page images, and a text layer never overrules it. A markdown transcription
-may sit beside the PDF as `author_year_slug.md` as a reading aid; when the two
-disagree, the PDF wins, and a folder is complete without one. When no PDF is
+its page images, and a text layer never overrules it. Each held PDF has its
+markdown transcription beside it as `author_year_slug.md`, a reading aid, unless
+the card's `transcription` key records why not; where the two disagree, the PDF
+wins. When no PDF is
 held (a book consulted but not held, a preprint served only through a
 publication record) the card gives the public bibliographic or full-text
 reference explicitly, with the URL, version and date it saw; a web source that
@@ -1473,7 +1474,8 @@ read -- the notice the file prints, quoted as printed; the publisher's or
 repository's record, with its URL and the date it was read; or an archive's own
 license file -- infers nothing beyond it, and claims no redistribution right the
 record does not establish. `collatz license-audit` checks the key against the
-held files and the arXiv records (`docs/tools.md` "License audit contract").
+held files and the arXiv records, and each held PDF for its transcription or the
+reason its card records (`docs/tools.md` "License audit contract").
 Acquisition logs stay outside the tracked corpus, and digests and extracted
 results remain readable without those private records: a card records what its
 file is, where it was fetched from and what terms it carries, not who obtained
