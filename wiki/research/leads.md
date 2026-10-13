@@ -508,6 +508,10 @@ The shelf folder is
   Lead: the minimal q-Pade vanishing demand of the drift tower's first rung --
   2-adic irrationality of the twisted ramp series F_S for every infinite
   density-zero insertion set S -- kills the family through L601's iff.
+- [[research/spine_potential/g1_tower_kill_l527/leads/sturmian_conjugacy_transcendence/_index|sturmian_conjugacy_transcendence]]:
+  Open literature lead: De Jesús's unrefereed 2026 Zenodo note claims that the
+  conjugacy values of the characteristic Sturmian word, its 0- and 1-prefixed
+  forms and their shifts are transcendental ...
 - [[research/spine_potential/g1_tower_kill_l527/leads/sub_kappa_stratum_kill/_index|sub_kappa_stratum_kill]]:
   Lead: for every binary word satisfying DIV*, liminf p_w(N)/N < kappa =
   1/(log2(3)-1) forces the 2-adic seed nu(w) to have infinitely many nonzero

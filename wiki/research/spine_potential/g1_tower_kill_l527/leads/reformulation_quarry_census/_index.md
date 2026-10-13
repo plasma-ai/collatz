@@ -129,7 +129,13 @@ reopens only under its stated condition.**
   and integrality of χ₃ at irrational addresses is dynamics-blind
   (backward-tree membership is 3-coprimality). Embed scoping: the
   anchor stream does not embed as domain points; values and
-  word-as-one-point do. Author of record: Maxwell Charles Siegel.
+  word-as-one-point do. Author of record: Maxwell Charles Siegel. A
+  later preprint with Rory O'Dwyer (arXiv:2609.33018, read at its
+  abstract only) claims Tao's almost-boundedness for Siegel's
+  p-Hydra maps on rings of integers of number fields under a
+  dimension constraint, by archimedean estimates without Fourier
+  decay; it concerns the generalized maps' ensemble behavior, not the
+  frame's import direction.
 - **Standing empties, re-confirmed**: no printed statement reading
   Φ-digits against a word class (the nearest print computes examples on Sturmian
   words without a theorem); no iterated-ceiling theory at a

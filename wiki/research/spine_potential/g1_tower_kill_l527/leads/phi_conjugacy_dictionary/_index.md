@@ -135,4 +135,11 @@ primaries above at its next revision. Beyond that: any
 published movement on the open half of the Periodicity Conjecture, or
 any digit-reading statement for solenoidal isometries of Z_2, changes
 this lead's assessment — the standing literature watch names those two
-genres.
+genres. The first genre has unrefereed 2026 entries on the Sturmian
+family, recorded on
+[[research/spine_potential/g1_tower_kill_l527/leads/sturmian_conjugacy_transcendence/_index|the
+Sturmian transcendence lead]]: three notes claim that Φ is irrational
+on every Sturmian word, which would settle the open half there, and a
+fourth claims transcendence on the characteristic words of slope below
+about 0.8259, their 0- and 1-prefixed forms and all their shifts. The
+second genre stays empty.
