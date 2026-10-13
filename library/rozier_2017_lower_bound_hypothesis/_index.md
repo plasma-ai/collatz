@@ -70,7 +70,7 @@ read was `rozier_2017_lower_bound_hypothesis_journal.pdf`
 (554,430 bytes). The preprint
 [arXiv:1510.01610](https://arxiv.org/abs/1510.01610) (v1 6 October 2015 to v4 17
 November 2016, "to appear in Functiones et Approximatio") was also fetched
-(`https://arxiv.org/pdf/1510.01610`, served as v4): 18 pages, stamp
+(`https://arxiv.org/pdf/1510.01610v4`): 18 pages, stamp
 "arXiv:1510.01610v4 [math.NT] 17 Nov 2016". The copy read was
 `rozier_2017_lower_bound_hypothesis_arxiv_v4.pdf` (211,826 bytes). For the
 journal file, Project Euclid's article page shows "Rights: Copyright © 2017 Adam

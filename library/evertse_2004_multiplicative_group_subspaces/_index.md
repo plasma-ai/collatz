@@ -33,7 +33,7 @@ Mathematicae (N.S.) **15** (2004), no. 3, 347–355, DOI
 The venue, volume, pages and DOI come from the Crossref record and from the
 arXiv journal reference "Indag. Math. (NS) 15 (3) (2004), 347-355"; the
 version of record was not inspected. Preprint:
-[arXiv:math/0312235](https://arxiv.org/abs/math/0312235) [math.NT], version 1
+[arXiv:math/0312235](https://arxiv.org/abs/math/0312235v1) [math.NT], version 1
 submitted 11 December 2003 and the only arXiv version, listed as "12 pages,
 latex file".
 

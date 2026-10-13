@@ -33,7 +33,7 @@ type-k and k | a_{m+2n} for all n >= 1.
 
 Jiangang Ying and Yushu Zheng, *On the one-sided boundedness of the local
 discrepancy of {nα}-sequences*,
-[arXiv:2210.08441v1](https://arxiv.org/abs/2210.08441) [math.NT], 16 October
+[arXiv:2210.08441v1](https://arxiv.org/abs/2210.08441v1) [math.NT], 16 October
 2022, 15 pages, the only version. The arXiv record gives the journal reference
 Acta Arithmetica **206** (2022), 97–114, DOI
 [10.4064/aa211015-12-11](https://doi.org/10.4064/aa211015-12-11), which Crossref

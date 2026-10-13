@@ -31,7 +31,7 @@ proof's product-formula display carries (H_w(L) H(A))^{-1}.
 ## Source and access
 
 I. Rochev, *Linear independence measures for values of certain q-series*,
-[arXiv:1102.2014v1](https://arxiv.org/abs/1102.2014) [math.NT], submitted 10
+[arXiv:1102.2014v1](https://arxiv.org/abs/1102.2014v1) [math.NT], submitted 10
 February 2011, 11 pages, the only version; the footnote on page 1 records
 support by RFBR grant 09-01-00371a. Inspected copy: the arXiv PDF
 (`https://arxiv.org/pdf/1102.2014v1`, stamp "arXiv:1102.2014v1 [math.NT]
