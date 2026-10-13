@@ -33,14 +33,13 @@ October 7, 2009. This version read is distinct from the AMS 2010 publication
 attribution retained below; equivalence of their pagination is not assumed.
 
 The unchanged PDF has 66 file pages. The copy read is the arXiv v1 PDF,
-fetched from `https://arxiv.org/pdf/0910.1944v1`; the copy's retrieval date was
-not recorded. That URL served the identical bytes on 2026-09-23 (UTC). The copy
-read was `kontorovich_lagarias_2009_stochastic_models.pdf`
-(823,579 bytes). The arXiv copy carries no printed usage notice; the arXiv
-listing states arXiv's nonexclusive distribution license, and no broader
-redistribution grant was verified.
-The visible page labels agree with one-based file pages 1, 10, and 23–26 at the
-following selected locations:
+fetched from `https://arxiv.org/pdf/0910.1944v1`. That URL served the identical
+bytes on 2026-09-23 (UTC). The copy read was
+`kontorovich_lagarias_2009_stochastic_models.pdf` (823,579 bytes). The arXiv
+copy carries no printed usage notice; the arXiv listing states arXiv's
+nonexclusive distribution license, and no broader redistribution grant was
+verified. The visible page labels agree with one-based file pages 1, 10, and
+23–26 at the following selected locations:
 
 | File and visible page | Selected source locations |
 | --- | --- |

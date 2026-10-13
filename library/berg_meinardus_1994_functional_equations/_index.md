@@ -35,7 +35,7 @@ Collatz Conjecture, generating functions"; the last page prints the
 authors' addresses (Fachbereich Mathematik, Universität Rostock; Fakultät
 für Mathematik und Informatik, Universität Mannheim) and "Eingegangen am
 1. Juni 1993". The copy read is the publisher's PDF, Springer's
-per-article download, fetched through
+per-article download, fetched 2026-09-22 through
 `https://doi.org/10.1007/BF03323136` (the paper is not open access; the
 file prints no license notice, and this card claims no redistribution
 right). It has 12 PDF pages

@@ -42,13 +42,12 @@ of infinite words whose complexity function grows faster than any
 polynomial and slower than any exponential, the first simple but not
 uniformly recurrent, the second uniformly recurrent with the growth of
 the complexity function chosen in a large family. The copy read is the
-publisher's PDF, Springer's per-chapter download through
-`https://doi.org/10.1007/3-540-45005-X_15` (read 2026-09-22, the
-chapter is not open access; the file prints no license notice, and this
-card claims no redistribution right). It has 12 PDF pages carrying the
-printed pages 173–184, the
-publisher's typeset file with a reliable text layer; no download stamp
-or license notice is printed. The copy read was
+publisher's PDF, Springer's per-chapter download, fetched 2026-09-22
+through `https://doi.org/10.1007/3-540-45005-X_15` (the chapter is not
+open access; the file prints no license notice, and this card claims no
+redistribution right). It has 12 PDF pages carrying the printed pages
+173–184, the publisher's typeset file with a reliable text layer; no
+download stamp or license notice is printed. The copy read was
 `cassaigne_2002_intermediate_complexity.pdf`
 (248,822 bytes).
 

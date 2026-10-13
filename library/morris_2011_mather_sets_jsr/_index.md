@@ -65,12 +65,11 @@ periodic-versus-aperiodic comparison. It supplies no comparison inequality.
 The first page identifies Ian D. Morris, *Mather sets for sequences of matrices
 and applications to the study of joint spectral radii*, with the strip
 `arXiv:1109.4615v1 [math.DS] 21 Sep 2011`. The copy read has 31 physical
-file pages. The file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1109.4615v1`);
-the copy's retrieval date was not recorded. The copy read was
-`morris_2011_mather_sets_jsr.pdf` (432,947 bytes). The arXiv record names
-arXiv's non-exclusive distribution license (arXiv:1109.4615), every other right
-reserved. The bibliographic 2013 publication recorded above is a separate
-edition whose equality with this v1 read has not been checked.
+file pages. The file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1109.4615v1`).
+The copy read was `morris_2011_mather_sets_jsr.pdf` (432,947 bytes). The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:1109.4615), every
+other right reserved. The bibliographic 2013 publication recorded above is a
+separate edition whose equality with this v1 read has not been checked.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

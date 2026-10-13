@@ -29,7 +29,8 @@ The copy's URL and retrieval date were not recorded. The copy read was
 `wang_xu_2006_padic_transcendence_measures_mahler.pdf`
 (431,083 bytes). The publisher's edition prints no notice, no Crossref record
 exists for it (title search 2026-10-02), and the journal's site could not be
-read (advmath.pku.edu.cn refused the connection); the term is unstated.
+read on 2026-10-02 (advmath.pku.edu.cn refused the connection); the term is
+unstated.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

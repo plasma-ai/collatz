@@ -35,7 +35,7 @@ Institute of the Hungarian Academy of Science, Budapest (Erdős), the Institut d
 Mathématiques de Luminy, Marseille (Mauduit) and the Department of Algebra and
 Number Theory, Eötvös Loránd University, Budapest (Sárközy), and records
 "Communicated by Alan C. Woods" and "Received July 18, 1996". The copy read is
-the publisher's PDF, fetched from
+the publisher's PDF, fetched 2026-09-22 from
 `https://www.sciencedirect.com/science/article/pii/S0022314X98922296/pdf` (the
 article's open-archive PDF link on ScienceDirect, whose per-request query string
 is not recorded). It has 22 PDF pages carrying the printed pages 99–120, the

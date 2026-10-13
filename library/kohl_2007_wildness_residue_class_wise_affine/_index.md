@@ -34,7 +34,7 @@ Topologie, Universität Stuttgart, records "Received 15 February 2006; accepted 
 August 2006" and "Available online 17 October 2006", and carries the
 classification "MSC: 11B99; 54H99" and the keywords "3n + 1 Conjecture;
 Residue-class-wise affine mapping; Wildness criterion; Furstenberg topology".
-The copy read is the publisher's PDF, fetched from
+The copy read is the publisher's PDF, fetched 2026-09-22 from
 `https://www.sciencedirect.com/science/article/pii/S0196885806001230/pdf` (the
 article's open-archive PDF link on ScienceDirect, whose per-request query string
 is not recorded). It has 7 PDF pages carrying the printed pages 322–328, the

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-10-13T21:43:15Z
 ---
 
 # research/wall/wallb/d1/cf_ladder_l261
@@ -22,9 +22,9 @@ updated: 2026-10-07T21:49:57Z
 [[research/wall/wallb/d1/cf_ladder_l261/doors/_index|doors/]]: Doors of L261: the three named faces of G2' left by the CF-ladder
 round and one walled route — F1 the subcritical sign-asymmetry face
 and F2 the positive-entropy supercritical bulk, both open; F3 =
-G2'-Z, re-scoped to the values form, which L583 carries at every
-scale and intercept with (R-a) and (R-b) dissolved, open for
-refinement only; and the walled incompressibility/Kraft route.
+G2'-Z in the values form, which L583 carries at every scale and
+intercept with (R-a) and (R-b) dissolved, open for refinement only;
+and the walled incompressibility/Kraft route.
 
 ***
 

@@ -25,11 +25,10 @@ cyclotomic values, with its parameter hypotheses and threshold dependencies.
 
 ## Source
 
-The file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1008.1274v1`); the copy's
-retrieval date was not recorded. The copy read was
-`stewart_2013_divisors_lucas_lehmer.pdf`
-(259,247 bytes). The arXiv record names arXiv's non-exclusive distribution
-license (arXiv:1008.1274), every other right reserved.
+The file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1008.1274v1`). The copy
+read was `stewart_2013_divisors_lucas_lehmer.pdf` (259,247 bytes). The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:1008.1274), every
+other right reserved.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

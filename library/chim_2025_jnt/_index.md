@@ -36,7 +36,7 @@ Yu's 2007 theorem (see
 [[yu_2007_padic_logarithmic_forms_iii/_index|Yu (2007)]]) is a
 different document and is not this paper.
 
-The copy read is the publisher's PDF, fetched from
+The copy read is the publisher's PDF, fetched 2026-09-22 from
 `https://www.sciencedirect.com/science/article/pii/S0022314X24001793/pdfft`
 (the article's PDF link on ScienceDirect, whose per-request query string
 is not recorded). It has 55 PDF pages carrying

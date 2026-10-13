@@ -30,4 +30,4 @@ The mathematical limitation is decisive: a finite initial interval leaves all la
 
 The unchanged [publisher PDF](barina_2025_improved_verification_limit.pdf) is redistributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), expressly stated in the article's Open Access notice. Original author and publisher attribution are retained.
 
-The copy's URL and retrieval date were not recorded. Held as [barina_2025_improved_verification_limit.pdf](barina_2025_improved_verification_limit.pdf): 862,781 bytes.
+The copy's URL was not recorded. Held as [barina_2025_improved_verification_limit.pdf](barina_2025_improved_verification_limit.pdf): 862,781 bytes.

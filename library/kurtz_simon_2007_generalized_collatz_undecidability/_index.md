@@ -29,15 +29,14 @@ Problem*, in Theory and Applications of Models of Computation (TAMC 2007),
 Lecture Notes in Computer Science **4484**, Springer, 2007, 542–553. DOI
 [10.1007/978-3-540-72504-6_49](https://doi.org/10.1007/978-3-540-72504-6_49).
 The copy read is the authors' copy from the second author's university page,
-`https://people.cs.uchicago.edu/~simon/RES/collatz.pdf`, fetched: 6 letter-size
-PDF pages with a text layer, dated "December 26, 2006" on the first page, giving
-both authors' affiliation as the Department of Computer Science, The University
-of Chicago, and carrying neither the LNCS pagination nor the volume's front
-matter; the published chapter's text and numbering were not compared with it. No
-license notice is printed, and no publisher page applies to the authors' copy;
-the term is unstated. The copy read was
-`kurtz_simon_2007_generalized_collatz_undecidability.pdf`
-(69,284 bytes).
+`https://people.cs.uchicago.edu/~simon/RES/collatz.pdf`, fetched 2026-09-21: 6
+letter-size PDF pages with a text layer, dated "December 26, 2006" on the first
+page, giving both authors' affiliation as the Department of Computer Science,
+The University of Chicago, and carrying neither the LNCS pagination nor the
+volume's front matter; the published chapter's text and numbering were not
+compared with it. No license notice is printed, and no publisher page applies to
+the authors' copy; the term is unstated. The copy read was
+`kurtz_simon_2007_generalized_collatz_undecidability.pdf` (69,284 bytes).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

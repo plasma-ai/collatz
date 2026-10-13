@@ -33,7 +33,7 @@ page gives the author's affiliation as the Mathematisch Instituut,
 Rijksuniversiteit Leiden, with a footnote naming a present address at the
 Department of Applied Mathematics, University of Twente, and records
 "Communicated by M. Waldschmidt" and "Received June 5, 1986". The copy read is
-the publisher's PDF, fetched from
+the publisher's PDF, fetched 2026-09-22 from
 `https://www.sciencedirect.com/science/article/pii/0022314X87900886/pdf` (the
 article's open-archive PDF link on ScienceDirect, whose per-request query string
 is not recorded). It has 43 PDF pages carrying the printed pages 325–367, a 2003

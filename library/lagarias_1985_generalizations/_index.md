@@ -26,16 +26,16 @@ dated January 16, 1996. Its revision is not interchangeable with the original
 journal pagination or historical cutoff. The [author's
 bibliography](https://websites.umich.edu/~lagarias/3x%2B1.html) identifies the
 later reprint in CMS Conference Proceedings **20** (1997), 305–331. The journal
-print was read as JSTOR's PDF of the article, downloaded from the stable URL
-`https://www.jstor.org/stable/2322189` (the article is not open access): the
-file opens with JSTOR's cover page, which carries its terms-of-use notice and
-the download stamp, followed by 21 PDF pages carrying the printed pages 3–23,
-with a text layer. This card claims no redistribution right. The copy read was
-`lagarias_1985_generalizations.pdf` (1,008,519 bytes). The article pages print
-no notice (the cover's terms are JSTOR's platform terms), the Crossref record
-carries no license field, and the publisher's page could not be read on
-2026-10-02 (DOIs 10.2307/2322189 and 10.1080/00029890.1985.11971528); the term
-is unstated.
+print was read as JSTOR's PDF of the article, downloaded on 2026-09-22 (UTC)
+from the stable URL `https://www.jstor.org/stable/2322189` (the article is not
+open access): the file opens with JSTOR's cover page, which carries its
+terms-of-use notice and the download stamp, followed by 21 PDF pages carrying
+the printed pages 3–23, with a text layer. This card claims no redistribution
+right. The copy read was `lagarias_1985_generalizations.pdf` (1,008,519 bytes).
+The article pages print no notice (the cover's terms are JSTOR's platform
+terms), the Crossref record carries no license field, and the publisher's page
+could not be read on 2026-10-02 (DOIs 10.2307/2322189 and
+10.1080/00029890.1985.11971528); the term is unstated.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

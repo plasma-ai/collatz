@@ -20,11 +20,10 @@ updated: 2026-10-13T05:32:04Z
 ## Source
 
 The first page's arXiv stamp reads `arXiv:math/0608208v6 [math.NT] 12 Feb 2012`,
-so the file is arXiv's PDF of v6 (`https://arxiv.org/pdf/math/0608208v6`); the
-copy's retrieval date was not recorded. The copy read was
-`lagarias_2006_annotated_bibliography_2.pdf`
-(375,712 bytes). The arXiv record names arXiv's non-exclusive distribution
-license (arXiv:math/0608208), every other right reserved.
+so the file is arXiv's PDF of v6 (`https://arxiv.org/pdf/math/0608208v6`). The
+copy read was `lagarias_2006_annotated_bibliography_2.pdf` (375,712 bytes). The
+arXiv record names arXiv's non-exclusive distribution license
+(arXiv:math/0608208), every other right reserved.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

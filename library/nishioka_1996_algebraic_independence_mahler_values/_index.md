@@ -31,7 +31,7 @@ Tôhoku Mathematical Journal **48** (1996), no. 1, 51–70. DOI
 prints the running head "Tôhoku Math. J. 48 (1996), 51–70", the dates "Received
 September 21, 1994, revised March 9, 1995" and the abstract; the last page gives
 the author's address at Keio University, Yokohama. The copy read is the
-publisher's PDF on Project Euclid, fetched from
+publisher's PDF on Project Euclid, fetched 2026-09-22 from
 `https://projecteuclid.org/journalArticle/Download?urlid=10.2748%2Ftmj%2F1178225412`:
 20 PDF pages carrying the printed pages 51–70, a digitization (PDF dated January
 2007) whose OCR text layer renders the prose but garbles the mathematics, so
@@ -39,8 +39,8 @@ displays and symbols must be read on the page images. No usage notice is printed
 on the pages. The copy read was
 `nishioka_1996_algebraic_independence_mahler_values.pdf`
 (1,210,842 bytes). The Crossref record carries no license field, and the
-publisher's page could not be read (DOI 10.2748/tmj/1178225412); the term is
-unstated.
+publisher's page could not be read on 2026-10-02 (DOI 10.2748/tmj/1178225412);
+the term is unstated.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

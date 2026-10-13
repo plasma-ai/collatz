@@ -34,7 +34,7 @@ of New South Wales, Sydney, records "Received 11 December 2013; Received in
 revised form 12 April 2014; Accepted 12 April 2014; Available online 5 June
 2014; Communicated by David Goss", and carries the classification "MSC: 11A07,
 11B50, 11K45" and the keywords "Exponential function; Prime power". The file
-read is the publisher's PDF, fetched from
+read is the publisher's PDF, fetched 2026-09-22 from
 `https://www.sciencedirect.com/science/article/pii/S0022314X14001498/pdfft` (the
 article's PDF link on ScienceDirect, whose per-request query string is not
 recorded). It has 8 PDF pages carrying the printed pages 224–231, the

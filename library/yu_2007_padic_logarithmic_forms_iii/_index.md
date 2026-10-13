@@ -40,8 +40,8 @@ issue date of 20 January 2007; the page range 187–280 of the HKUST
 institutional repository record for the DOI
 (`https://hdl.handle.net/1783.1/34013`, "Forum Mathematicum, v. 19, (2),
 p. 187-280") and of the corpus's own citation is the print's. The file read is
-the publisher's PDF, De Gruyter's per-article download, fetched through
-`https://doi.org/10.1515/FORUM.2007.009` (the paper is not open access;
+the publisher's PDF, De Gruyter's per-article download, fetched 2026-09-22
+through `https://doi.org/10.1515/FORUM.2007.009` (the paper is not open access;
 the file prints no license notice, and this card claims no
 redistribution right). It has 94 PDF pages carrying the printed pages
 187–280, the publisher's typeset file (a 2006 Acrobat Distiller file)

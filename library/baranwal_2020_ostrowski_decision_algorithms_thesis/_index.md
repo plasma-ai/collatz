@@ -32,7 +32,7 @@ name Jeffrey Shallit as supervisor and Jason Bell and Eric Blais as readers. The
 thesis is deposited in UWSpace, the University of Waterloo's repository, as item
 `9b25240e-3e35-4074-8bcf-08a9d7e7c048`, handle
 [10012/15845](https://hdl.handle.net/10012/15845), date issued 13 May 2020. The
-file read is the repository's PDF, fetched from
+file read is the repository's PDF, fetched 2026-09-22 from
 `https://uwspace.uwaterloo.ca/bitstreams/309ba7a9-9627-417e-99f5-413eb30a0fa9/download`:
 65 letter-size PDF pages with a text layer, pdfTeX dated 13 May 2020. Pages i–ix
 carry the title page, the author's declaration, the abstract, the
