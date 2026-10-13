@@ -120,17 +120,18 @@ like in practice.
 The below-floor question at k = 1 is not settled by rescaling the
 synthetic shunt-ray model of
 [[theory/g2_divergence/realization/L88_shunt_ray_realization/_index|L88]] (the
-sibling whose root-size-8 model this claim consumes as its k = 1 below-floor
-witness) to value-pin below the floor with polylog count. The rescaling argument
-is unsound and is not part of this claim: L88 proves modelhood and the cap axiom
-only at root size 8, so the caveat witnesses thresholds A >= 8 only; the
-eps = -1 rescale is provably impossible (root class 1 forces two elements at
-sub-2 scale, the same mechanism as Lemma 8); and an eps = +1 rescale with root
-size in [7/4, 2) is unproved. What stands at k = 1: value-pinning at A >= 8
-certifies nothing polynomial (the synthetic model has Theta((log x)^2) count),
-thresholds A in [2, 8) -- at or above the k = 1 floor 3 - 1 = 2, so covered by
-Theorem 2 -- have no polylog-count witness, and the below-floor boundary is open
-at k = 1 exactly as at every other level. The
+sibling whose root-size-8 model this claim consumes as its k = 1
+polylog-count witness at A >= 8) to value-pin below the floor with polylog
+count. The rescaling argument is unsound and is not part of this claim:
+L88 proves modelhood and the cap axiom only at root size 8, so the caveat
+witnesses thresholds A >= 8 only; the eps = -1 rescale is provably
+impossible (root class 1 forces two elements at sub-2 scale, the same
+mechanism as Lemma 8); and an eps = +1 rescale with root size in [7/4, 2)
+is unproved. What stands at k = 1: value-pinning at A >= 8 certifies
+nothing polynomial (the synthetic model has Theta((log x)^2) count),
+thresholds A in [2, 8) -- at or above the k = 1 floor 3 - 1 = 2, so
+covered by Theorem 2 -- have no polylog-count witness, and the below-floor
+boundary is open at k = 1 exactly as at every other level. The
 [[research/g2_divergence/c2/quantified_anchor_barrier_l57/doors/below_floor_boundary/_index|below_floor_boundary
 door]] (the open boundary this claim leaves) records the three open fronts.
 
