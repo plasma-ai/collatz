@@ -550,52 +550,54 @@ If $a\le1$, including the boundary $a=1$, then $|\sin n|\le1$ compares the serie
 
 ## References
 
-**[1]** Max A. Alekseyev. On convergence of the Flint Hills series. arXiv:1104.5100v1 \[math.CA\], 2011. URL `https://arxiv.org/abs/1104.5100v1`.
+**[1]** Max A. Alekseyev. On convergence of the Flint Hills series. arXiv:1104.5100v1 \[math.CA\], 2011. URL <https://arxiv.org/abs/1104.5100v1>.
 
-**[2]** Yufei Bai. The irrationality measure of $\pi$ is at most $7.101862832357$. arXiv:2609.11276v2 \[math.NT\], 2026. URL `https://arxiv.org/abs/2609.11276v2`. Version 2, September 11, 2026.
+**[2]** Yufei Bai. The irrationality measure of $\pi$ is at most $7.101862832357$. arXiv:2609.11276v2 \[math.NT\], 2026. URL <https://arxiv.org/abs/2609.11276v2>. Version 2, September 11, 2026.
 
-**[3]** N. A. Carella. Irrationality measure of Pi. arXiv:1902.08817v10 \[math.GM\], 2022. URL `https://arxiv.org/abs/1902.08817v10`. Version 10, May 12, 2022.
+**[3]** N. A. Carella. Irrationality measure of Pi. arXiv:1902.08817v10 \[math.GM\], 2022. URL <https://arxiv.org/abs/1902.08817v10>. Version 10, May 12, 2022.
 
-**[4]** G. V. Chudnovsky. Hermite–Padé approximations to exponential functions and elementary estimates of the measure of irrationality of $\pi$. In D. V. Chudnovsky and G. V. Chudnovsky, editors, *The Riemann Problem, Complete Integrability and Arithmetic Applications*, volume 925 of *Lecture Notes in Mathematics*, pages 299–322. Springer, Berlin–Heidelberg, 1982. doi: 10.1007/BFb0093516. URL `https://link.springer.com/chapter/10.1007/BFb0093516`.
+**[4]** G. V. Chudnovsky. Hermite–Padé approximations to exponential functions and elementary estimates of the measure of irrationality of $\pi$. In D. V. Chudnovsky and G. V. Chudnovsky, editors, *The Riemann Problem, Complete Integrability and Arithmetic Applications*, volume 925 of *Lecture Notes in Mathematics*, pages 299–322. Springer, Berlin–Heidelberg, 1982. doi: 10.1007/BFb0093516. URL <https://link.springer.com/chapter/10.1007/BFb0093516>.
 
-**[5]** Yuya Dan. Critical convergence and Hausdorff measures for generalized Flint Hills series. arXiv:2609.12338v1 \[math.NT\], 2026. URL `https://arxiv.org/abs/2609.12338v1`. Version 1, September 11, 2026.
+**[5]** Yuya Dan. Critical convergence and Hausdorff measures for generalized Flint Hills series. arXiv:2609.12338v1 \[math.NT\], 2026. URL <https://arxiv.org/abs/2609.12338v1>. Version 1, September 11, 2026.
 
-**[6]** Jean-Pierre Demailly. Singular hermitian metrics on positive line bundles. In Klaus Hulek, Thomas Peternell, Michael Schneider, and Frank-Olaf Schreyer, editors, *Complex Algebraic Varieties*, volume 1507 of *Lecture Notes in Mathematics*, pages 87–104. Springer, Berlin, 1992. doi: 10.1007/BFb0094512. URL `https://www-fourier.univ-grenoble-alpes.fr/ demailly/manuscripts/bayreuth.pdf`.
+**[6]** Jean-Pierre Demailly. Singular hermitian metrics on positive line bundles. In Klaus Hulek, Thomas Peternell, Michael Schneider, and Frank-Olaf Schreyer, editors, *Complex Algebraic Varieties*, volume 1507 of *Lecture Notes in Mathematics*, pages 87–104. Springer, Berlin, 1992. doi: 10.1007/BFb0094512. URL <https://www-fourier.univ-grenoble-alpes.fr/~demailly/manuscripts/bayreuth.pdf>.
 
-**[7]** Bakir Farhi. Un lemme de Roth sur les groupes algébriques commutatifs. arXiv:math/0603257v1 \[math.NT\], 2006. URL `https://arxiv.org/abs/math/0603257v1`.
+**[7]** Bakir Farhi. Un lemme de Roth sur les groupes algébriques commutatifs. arXiv:math/0603257v1 \[math.NT\], 2006. URL <https://arxiv.org/abs/math/0603257v1>.
 
-**[8]** Masayoshi Hata. Rational approximations to $\pi$ and some other numbers. *Acta Arithmetica*, 63 (4): 335–349, 1993. doi: 10.4064/aa-63-4-335-349. URL `https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/63/4/107787/rational-approximations-to-and-some-other-numbers`.
+**[8]** Masayoshi Hata. Rational approximations to $\pi$ and some other numbers. *Acta Arithmetica*, 63(4):335–349, 1993. doi: 10.4064/aa-63-4-335-349. URL <https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/63/4/107787/rational-approximations-to-and-some-other-numbers>.
 
-**[9]** Michel Laurent. Sur quelques résultats récents de transcendance. *Astérisque*, 198-199-200: 209–230, 1991. URL `https://www.numdam.org/item/AST_1991__198-199-200__209_0/`.
+**[9]** Michel Laurent. Sur quelques résultats récents de transcendance. *Astérisque*, 198-199-200:209–230, 1991. URL <https://www.numdam.org/item/AST_1991__198-199-200__209_0/>.
 
-**[10]** Michel Laurent. Interpolation determinants of exponential polynomials. *Publicationes Mathematicae Debrecen*, 56 (3-4): 457–473, 2000. doi: 10.5486/PMD.2000.2310. URL `https://publi.math.unideb.hu/paper/599`.
+**[10]** Michel Laurent. Interpolation determinants of exponential polynomials. *Publicationes Mathematicae Debrecen*, 56(3-4):457–473, 2000. doi: 10.5486/PMD.2000.2310. URL <https://publi.math.unideb.hu/paper/599>.
 
-**[11]** Robert Lazarsfeld. *Positivity in Algebraic Geometry I: Classical Setting: Line Bundles and Linear Series*, volume 48 of *Ergebnisse der Mathematik und ihrer Grenzgebiete, 3. Folge*. Springer-Verlag, Berlin, 2004. doi: 10.1007/978-3-642-18808-4. URL `https://link.springer.com/book/10.1007/978-3-642-18808-4`.
+**[11]** Robert Lazarsfeld. *Positivity in Algebraic Geometry I: Classical Setting: Line Bundles and Linear Series*, volume 48 of *Ergebnisse der Mathematik und ihrer Grenzgebiete, 3. Folge*. Springer-Verlag, Berlin, 2004. doi: 10.1007/978-3-642-18808-4. URL <https://link.springer.com/book/10.1007/978-3-642-18808-4>.
 
-**[12]** Carlos H. López Zapata. A continued-fraction criterion for the Flint Hills series, and the integer sequences it generates. arXiv:2603.09719v5 \[math.GM\], 2026. URL `https://arxiv.org/abs/2603.09719v5`. Version 5, September 13, 2026.
+**[12]** Carlos H. López Zapata. A continued-fraction criterion for the Flint Hills series, and the integer sequences it generates. arXiv:2603.09719v5 \[math.GM\], 2026. URL <https://arxiv.org/abs/2603.09719v5>. Version 5, September 13, 2026.
 
-**[13]** Kurt Mahler. On the approximation of $\pi$. *Proceedings of the Koninklijke Nederlandse Akademie van Wetenschappen, Series A*, 56: 30–42, 1953. URL `https://ems.press/books/dms/252/4986`. Also Indagationes Mathematicae 15, 30–42.
+**[13]** Kurt Mahler. On the approximation of $\pi$. *Proceedings of the Koninklijke Nederlandse Akademie van Wetenschappen, Series A*, 56:30–42, 1953. URL <https://ems.press/books/dms/252/4986>. Also Indagationes Mathematicae 15, 30–42.
 
-**[14]** Nikos Mantzakouras and Carlos López Zapata. Diophantine FLINT-HILLS series. arXiv:2502.03474v2 \[math.GM\], 2025. URL `https://arxiv.org/abs/2502.03474v2`. Withdrawn in version 2, September 14, 2026.
+**[14]** Nikos Mantzakouras and Carlos López Zapata. Diophantine FLINT-HILLS series. arXiv:2502.03474v2 \[math.GM\], 2025. URL <https://arxiv.org/abs/2502.03474v2>. Withdrawn in version 2, September 14, 2026.
 
-**[15]** Alex Meiburg. Bounds on irrationality measures and the Flint-Hills series. arXiv:2208.13356v1 \[math.NT\], 2022. URL `https://arxiv.org/abs/2208.13356v1`.
+**[15]** Alex Meiburg. Bounds on irrationality measures and the Flint-Hills series. arXiv:2208.13356v1 \[math.NT\], 2022. URL <https://arxiv.org/abs/2208.13356v1>.
 
-**[16]** Maurice Mignotte. Approximations rationnelles de $\pi$ et quelques autres nombres. In *Journées arithmétiques (Grenoble, 1973)*, number 37 in Bulletin de la Société mathématique de France. Mémoire, pages 121–132. Société mathématique de France, 1974. doi: 10.24033/msmf.139. URL `https://www.numdam.org/articles/10.24033/msmf.139/`.
+**[16]** Maurice Mignotte. Approximations rationnelles de $\pi$ et quelques autres nombres. In *Journées arithmétiques (Grenoble, 1973)*, number 37 in Bulletin de la Société mathématique de France. Mémoire, pages 121–132. Société mathématique de France, 1974. doi: 10.24033/msmf.139. URL <https://www.numdam.org/articles/10.24033/msmf.139/>.
 
-**[17]** Pinaki Mondal. How many zeroes? counting the number of solutions of systems of polynomials via geometry at infinity (Draft III). arXiv:1806.05346v5 \[math.AG\], 2021. URL `https://arxiv.org/abs/1806.05346v5`. Version 5, November 5, 2021.
+**[17]** Pinaki Mondal. How many zeroes? counting the number of solutions of systems of polynomials via geometry at infinity (Draft III). arXiv:1806.05346v5 \[math.AG\], 2021. URL <https://arxiv.org/abs/1806.05346v5>. Version 5, November 5, 2021.
 
-**[18]** Patrice Philippon. Lemmes de zéros dans les groupes algébriques commutatifs. *Bulletin de la Société Mathématique de France*, 114: 355–383, 1986. doi: 10.24033/bsmf.2060. URL `https://www.numdam.org/articles/10.24033/bsmf.2060/`. Errata et addenda, ibid. 115 (1987), 397–398, doi:10.24033/bsmf.2084.
+**[18]** Patrice Philippon. Lemmes de zéros dans les groupes algébriques commutatifs. *Bulletin de la Société Mathématique de France*, 114:355–383, 1986. doi: 10.24033/bsmf.2060. URL <https://www.numdam.org/articles/10.24033/bsmf.2060/>. Errata et addenda, ibid. 115 (1987), 397–398, doi:10.24033/bsmf.2084.
 
-**[19]** K. F. Roth. Rational approximations to algebraic numbers. In J. A. Todd, editor, *Proceedings of the International Congress of Mathematicians 1958*, pages 203–210, Cambridge, 1960. Cambridge University Press. URL `https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf`.
+**[19]** K. F. Roth. Rational approximations to algebraic numbers. In J. A. Todd, editor, *Proceedings of the International Congress of Mathematicians 1958*, pages 203–210, Cambridge, 1960. Cambridge University Press. URL <https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf>.
 
-**[20]** V. Kh. Salikhov. On the irrationality measure of $\pi$. *Russian Mathematical Surveys*, 63 (3): 570–572, 2008. doi: 10.1070/RM2008v063n03ABEH004543. URL `https://www.mathnet.ru/eng/rm9175`.
+**[20]** V. Kh. Salikhov. On the irrationality measure of $\pi$. *Russian Mathematical Surveys*, 63(3):570–572, 2008. doi: 10.1070/RM2008v063n03ABEH004543. URL <https://www.mathnet.ru/eng/rm9175>.
 
-**[21]** V. Kh. Salikhov. On the measure of irrationality of the number $\pi$. *Mathematical Notes*, 88 (4): 563–573, 2010. doi: 10.1134/S0001434610090294. URL `https://www.mathnet.ru/eng/mzm8688`.
+**[21]** V. Kh. Salikhov. On the measure of irrationality of the number $\pi$. *Mathematical Notes*, 88(4):563–573, 2010. doi: 10.1134/S0001434610090294. URL <https://www.mathnet.ru/eng/mzm8688>.
 
-**[22]** The Stacks Project Authors. The Stacks Project, 2026. URL `https://stacks.math.columbia.edu`. Tags 02OS, 02ND, 02NS, 0AG6, 0AG7, 0B5U, 0BXX, and 0BXR; accessed September 2026.
+**[22]** The Stacks Project Authors. The Stacks Project, 2026. URL <https://stacks.math.columbia.edu>. Tags 02OS, 02ND, 02NS, 0AG6, 0AG7, 0B5U, 0BXX, and 0BXR; accessed September 2026.
 
-**[23]** Michel Waldschmidt. Open Diophantine problems. *Moscow Mathematical Journal*, 4 (1): 245–305, 2004. URL `https://webusers.imj-prg.fr/ michel.waldschmidt/articles/pdf/odp.pdf`.
+**[23]** Michel Waldschmidt. Open Diophantine problems. *Moscow Mathematical Journal*, 4(1):245–305, 2004. URL <https://webusers.imj-prg.fr/~michel.waldschmidt/articles/pdf/odp.pdf>.
 
-**[24]** Doron Zeilberger and Wadim Zudilin. The irrationality measure of $\pi$ is at most 7.103205334137…. *Moscow Journal of Combinatorics and Number Theory*, 9 (4): 407–419, 2020. doi: 10.2140/moscow.2020.9.407. URL `https://arxiv.org/abs/1912.06345`.
+**[24]** Doron Zeilberger and Wadim Zudilin. The irrationality measure of $\pi$ is at most 7.103205334137…. *Moscow Journal of Combinatorics and Number Theory*, 9(4):407–419, 2020. doi: 10.2140/moscow.2020.9.407. URL <https://arxiv.org/abs/1912.06345>.
 
-**[25]** Wadim Zudilin. An essay on irrationality measures of $\pi$ and other logarithms. arXiv:math/0404523 \[math.NT\], 2004. URL `https://arxiv.org/abs/math/0404523`.
+**[25]** Wadim Zudilin. An essay on irrationality measures of $\pi$ and other logarithms. arXiv:math/0404523 \[math.NT\], 2004. URL <https://arxiv.org/abs/math/0404523>.
+
+[^1]: In the notation of [3, Theorem 8.1, Equations (52) and (55)], let $C=p_{n+1}-\pi q_{n+1}-1/q_n$. The convergent estimate $\lvert p_{n+1}-\pi q_{n+1}\rvert<1/q_{n+2}<1/q_n$ gives $-2/q_n<C<0$. Thus $\sin C<0$ for large $n$, contrary to the positive lower bound in that argument. This objection concerns the displayed proof of the stronger assertion; it does not decide the exponent-two claim or the truth of the stronger conclusion.

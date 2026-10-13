@@ -622,22 +622,22 @@ We finally descend the exact tiling (7.6) to the quotient. Fix $\gamma\in\Gamma$
 
 ## References
 
-**[1]** Siddhartha Bhattacharya. Periodicity and decidability of tilings of $\mathbb{Z}^2$. *American Journal of Mathematics*, 142 (1): 255–266, 2020. doi: 10.1353/ajm.2020.0006. URL `https://arxiv.org/abs/1602.05738v1`. Numbered locators refer to arXiv:1602.05738v1.
+**[1]** Siddhartha Bhattacharya. Periodicity and decidability of tilings of $\mathbb{Z}^2$. *American Journal of Mathematics*, 142(1):255–266, 2020. doi: 10.1353/ajm.2020.0006. URL <https://arxiv.org/abs/1602.05738v1>. Numbered locators refer to arXiv:1602.05738v1.
 
-**[2]** Jaume de Dios Pont, Jan Grebík, Rachel Greenfeld, and José Madrid. Periodicity and decidability of translational tilings by rational polygonal sets. *Expositiones Mathematicae*, 44 (1): 125620, 2026. doi: 10.1016/j.exmath.2024.125620. URL `https://arxiv.org/abs/2408.02151v2`. Numbered locators refer to arXiv:2408.02151v2.
+**[2]** Jaume de Dios Pont, Jan Grebík, Rachel Greenfeld, and José Madrid. Periodicity and decidability of translational tilings by rational polygonal sets. *Expositiones Mathematicae*, 44(1):125620, 2026. doi: 10.1016/j.exmath.2024.125620. URL <https://arxiv.org/abs/2408.02151v2>. Numbered locators refer to arXiv:2408.02151v2.
 
-**[3]** Rachel Greenfeld and Terence Tao. The structure of translational tilings in $\mathbb{Z}^d$. *Discrete Analysis*, 2021. doi: 10.19086/da.28324. URL `https://arxiv.org/abs/2010.03254v3`. Paper No. 16, 28 pp. Numbered locators refer to arXiv:2010.03254v3.
+**[3]** Rachel Greenfeld and Terence Tao. The structure of translational tilings in $\mathbb{Z}^d$. *Discrete Analysis*, 2021. doi: 10.19086/da.28324. URL <https://arxiv.org/abs/2010.03254v3>. Paper No. 16, 28 pp. Numbered locators refer to arXiv:2010.03254v3.
 
-**[4]** Rachel Greenfeld and Terence Tao. Undecidable translational tilings with only two tiles, or one nonabelian tile. *Discrete & Computational Geometry*, 70 (4): 1652–1706, 2023. doi: 10.1007/s00454-022-00426-4. URL `https://arxiv.org/abs/2108.07902v3`. Numbered locators refer to arXiv:2108.07902v3.
+**[4]** Rachel Greenfeld and Terence Tao. Undecidable translational tilings with only two tiles, or one nonabelian tile. *Discrete & Computational Geometry*, 70(4):1652–1706, 2023. doi: 10.1007/s00454-022-00426-4. URL <https://arxiv.org/abs/2108.07902v3>. Numbered locators refer to arXiv:2108.07902v3.
 
-**[5]** Rachel Greenfeld and Terence Tao. A counterexample to the periodic tiling conjecture. *Annals of Mathematics*, 200 (1): 301–363, 2024. doi: 10.4007/annals.2024.200.1.5. URL `https://arxiv.org/abs/2211.15847v3`. Numbered locators refer to arXiv:2211.15847v3.
+**[5]** Rachel Greenfeld and Terence Tao. A counterexample to the periodic tiling conjecture. *Annals of Mathematics*, 200(1):301–363, 2024. doi: 10.4007/annals.2024.200.1.5. URL <https://arxiv.org/abs/2211.15847v3>. Numbered locators refer to arXiv:2211.15847v3.
 
-**[6]** Rachel Greenfeld and Terence Tao. Undecidability of translational monotilings. *Journal of the European Mathematical Society*, 2025. doi: 10.4171/JEMS/1673. URL `https://arxiv.org/abs/2309.09504v2`. Published online first. Numbered locators refer to arXiv:2309.09504v2.
+**[6]** Rachel Greenfeld and Terence Tao. Undecidability of translational monotilings. *Journal of the European Mathematical Society*, 2025. doi: 10.4171/JEMS/1673. URL <https://arxiv.org/abs/2309.09504v2>. Published online first. Numbered locators refer to arXiv:2309.09504v2.
 
-**[7]** Jeffrey C. Lagarias and Yang Wang. Tiling the line with translates of one tile. *Inventiones Mathematicae*, 124: 341–365, 1996. doi: 10.1007/s002220050056.
+**[7]** Jeffrey C. Lagarias and Yang Wang. Tiling the line with translates of one tile. *Inventiones Mathematicae*, 124:341–365, 1996. doi: 10.1007/s002220050056.
 
-**[8]** Tom Meyerovitch, Shrey Sanadhya, and Yaar Solomon. A note on reduction of tiling problems. *Israel Journal of Mathematics*, 267: 421–435, 2025. doi: 10.1007/s11856-025-2716-3. URL `https://arxiv.org/abs/2211.07140v1`. Numbered locators refer to arXiv:2211.07140v1.
+**[8]** Tom Meyerovitch, Shrey Sanadhya, and Yaar Solomon. A note on reduction of tiling problems. *Israel Journal of Mathematics*, 267:421–435, 2025. doi: 10.1007/s11856-025-2716-3. URL <https://arxiv.org/abs/2211.07140v1>. Numbered locators refer to arXiv:2211.07140v1.
 
-**[9]** Donald J. Newman. Tesselation of integers. *Journal of Number Theory*, 9 (1): 107–111, 1977. doi: 10.1016/0022-314X(77)90054-3.
+**[9]** Donald J. Newman. Tesselation of integers. *Journal of Number Theory*, 9(1):107–111, 1977. doi: 10.1016/0022-314X(77)90054-3.
 
-**[10]** H. A. G. Wijshoff and J. van Leeuwen. Arbitrary versus periodic storage schemes and tessellations of the plane using one type of polyomino. *Information and Control*, 62 (1): 1–25, 1984. doi: 10.1016/S0019-9958(84)80007-8.
+**[10]** H. A. G. Wijshoff and J. van Leeuwen. Arbitrary versus periodic storage schemes and tessellations of the plane using one type of polyomino. *Information and Control*, 62(1):1–25, 1984. doi: 10.1016/S0019-9958(84)80007-8.

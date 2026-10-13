@@ -1598,7 +1598,7 @@ Apply this construction to both coarse maps. Bounded perturbations preserve the 
 
 **[23]** Xin Li. Dynamic characterizations of quasi-isometry and applications to cohomology. *Algebraic & Geometric Topology*, 18(6):3477–3535, 2018. [doi:10.2140/agt.2018.18.3477](https://doi.org/10.2140/agt.2018.18.3477).
 
-**[24]** Pierre Pansu. Croissance des boules et des géodésiques fermées dans les nilvariétés. *Ergodic Theory and Dynamical Systems*, 3(3):415–445, 1983. [doi:10.1017/ S0143385700002054](https://doi.org/10.1017/S0143385700002054).
+**[24]** Pierre Pansu. Croissance des boules et des géodésiques fermées dans les nilvariétés. *Ergodic Theory and Dynamical Systems*, 3(3):415–445, 1983. [doi:10.1017/S0143385700002054](https://doi.org/10.1017/S0143385700002054).
 
 **[25]** Irine Peng. Coarse differentiation and quasi-isometries of a class of solvable Lie groups I. *Geometry & Topology*, 15(4):1883–1925, 2011. [doi:10.2140/gt.2011.15.1883](https://doi.org/10.2140/gt.2011.15.1883).
 

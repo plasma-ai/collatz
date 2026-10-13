@@ -1023,38 +1023,38 @@ Finally sum these bounds with the absolute row weights. Using (A.19), (A.22), an
 
 ## References
 
-**[1]** Simon Baker, Henna Koivusalo, Sascha Troscheit, and Xintian Zhang. On the Fourier transform of random Bernoulli convolutions. *Journal of the London Mathematical Society*, 113 (4): e70515, 2026. doi: 10.1112/jlms.70515.
+**[1]** Simon Baker, Henna Koivusalo, Sascha Troscheit, and Xintian Zhang. On the Fourier transform of random Bernoulli convolutions. *Journal of the London Mathematical Society*, 113(4):e70515, 2026. doi: 10.1112/jlms.70515.
 
-**[2]** Emmanuel Breuillard and Péter P. Varjú. On the dimension of Bernoulli convolutions. *The Annals of Probability*, 47 (4): 2582–2617, 2019. doi: 10.1214/18-AOP1324.
+**[2]** Emmanuel Breuillard and Péter P. Varjú. On the dimension of Bernoulli convolutions. *The Annals of Probability*, 47(4):2582–2617, 2019. doi: 10.1214/18-AOP1324.
 
-**[3]** Paul Erdős. On a family of symmetric Bernoulli convolutions. *American Journal of Mathematics*, 61 (4): 974–976, 1939. doi: 10.2307/2371641.
+**[3]** Paul Erdős. On a family of symmetric Bernoulli convolutions. *American Journal of Mathematics*, 61(4):974–976, 1939. doi: 10.2307/2371641.
 
-**[4]** Adriano Mario Garsia. Arithmetic properties of Bernoulli convolutions. *Transactions of the American Mathematical Society*, 102 (3): 409–432, 1962. doi: 10.1090/S0002-9947-1962-0137961-5.
+**[4]** Adriano Mario Garsia. Arithmetic properties of Bernoulli convolutions. *Transactions of the American Mathematical Society*, 102(3):409–432, 1962. doi: 10.1090/S0002-9947-1962-0137961-5.
 
-**[5]** Adriano Mario Garsia. Entropy and singularity of infinite convolutions. *Pacific Journal of Mathematics*, 13 (4): 1159–1169, 1963. URL `https://msp.org/pjm/1963/13-4/pjm-v13-n4-p09-p.pdf`.
+**[5]** Adriano Mario Garsia. Entropy and singularity of infinite convolutions. *Pacific Journal of Mathematics*, 13(4):1159–1169, 1963. URL <https://msp.org/pjm/1963/13-4/pjm-v13-n4-p09-p.pdf>.
 
-**[6]** Ofir Gorodetsky and Valeriya Kovaleva. Equidistribution of high traces of random matrices over finite fields and cancellation in character sums of high conductor. *Bulletin of the London Mathematical Society*, 56 (7): 2315–2337, 2024. doi: 10.1112/blms.13057.
+**[6]** Ofir Gorodetsky and Valeriya Kovaleva. Equidistribution of high traces of random matrices over finite fields and cancellation in character sums of high conductor. *Bulletin of the London Mathematical Society*, 56(7):2315–2337, 2024. doi: 10.1112/blms.13057.
 
-**[7]** Michael Hochman. On self-similar sets with overlaps and inverse theorems for entropy. *Annals of Mathematics*, 180 (2): 773–822, 2014. doi: 10.4007/annals.2014.180.2.7.
+**[7]** Michael Hochman. On self-similar sets with overlaps and inverse theorems for entropy. *Annals of Mathematics*, 180(2):773–822, 2014. doi: 10.4007/annals.2014.180.2.7.
 
-**[8]** Børge Jessen and Aurel Wintner. Distribution functions and the Riemann zeta function. *Transactions of the American Mathematical Society*, 38 (1): 48–88, 1935. doi: 10.1090/S0002-9947-1935-1501802-5.
+**[8]** Børge Jessen and Aurel Wintner. Distribution functions and the Riemann zeta function. *Transactions of the American Mathematical Society*, 38(1):48–88, 1935. doi: 10.1090/S0002-9947-1935-1501802-5.
 
-**[9]** Peter Kern and Alef Sterk. Max-semistable extremal behavior of AR(1)-processes connected with Bernoulli convolutions. arXiv:2608.14155, 2026. URL `https://arxiv.org/abs/2608.14155`.
+**[9]** Peter Kern and Alef Sterk. Max-semistable extremal behavior of AR(1)-processes connected with Bernoulli convolutions. arXiv:2608.14155, 2026. URL <https://arxiv.org/abs/2608.14155>.
 
-**[10]** Douglas Lind and Klaus Schmidt. Homoclinic points of algebraic $\mathbb{Z}^d$-actions. *Journal of the American Mathematical Society*, 12 (4): 953–980, 1999. doi: 10.1090/S0894-0347-99-00306-9.
+**[10]** Douglas Lind and Klaus Schmidt. Homoclinic points of algebraic $\mathbb{Z}^d$-actions. *Journal of the American Mathematical Society*, 12(4):953–980, 1999. doi: 10.1090/S0894-0347-99-00306-9.
 
-**[11]** Juan Marshall-Maldonado and Boris Solomyak. Quantitative weak mixing for typical Salem substitution suspension flows. arXiv:2601.15035, 2026. URL `https://arxiv.org/abs/2601.15035`.
+**[11]** Juan Marshall-Maldonado and Boris Solomyak. Quantitative weak mixing for typical Salem substitution suspension flows. arXiv:2601.15035, 2026. URL <https://arxiv.org/abs/2601.15035>.
 
 **[12]** Yuval Peres, Wilhelm Schlag, and Boris Solomyak. Sixty years of Bernoulli convolutions. In Christoph Bandt, Siegfried Graf, and Martina Zähle, editors, *Fractal Geometry and Stochastics II*, volume 46 of *Progress in Probability*, pages 39–65. Birkhäuser, Basel, 2000. doi: 10.1007/978-3-0348-8380-1_2.
 
-**[13]** Jacques Peyrière. Étude de quelques propriétés des produits de Riesz. *Annales de l’Institut Fourier*, 25 (2): 127–169, 1975. doi: 10.5802/aif.557.
+**[13]** Jacques Peyrière. Étude de quelques propriétés des produits de Riesz. *Annales de l’Institut Fourier*, 25(2):127–169, 1975. doi: 10.5802/aif.557.
 
-**[14]** Raphaël Salem. Sets of uniqueness and sets of multiplicity. *Transactions of the American Mathematical Society*, 54 (2): 218–228, 1943. doi: 10.1090/S0002-9947-1943-0008428-8.
+**[14]** Raphaël Salem. Sets of uniqueness and sets of multiplicity. *Transactions of the American Mathematical Society*, 54(2):218–228, 1943. doi: 10.1090/S0002-9947-1943-0008428-8.
 
 **[15]** Raphaël Salem. *Algebraic Numbers and Fourier Analysis*. Heath Mathematical Monographs. D. C. Heath and Company, Boston, 1963.
 
-**[16]** Pablo Shmerkin. On the exceptional set for absolute continuity of Bernoulli convolutions. *Geometric and Functional Analysis*, 24 (3): 946–958, 2014. doi: 10.1007/s00039-014-0285-4.
+**[16]** Pablo Shmerkin. On the exceptional set for absolute continuity of Bernoulli convolutions. *Geometric and Functional Analysis*, 24(3):946–958, 2014. doi: 10.1007/s00039-014-0285-4.
 
-**[17]** Boris Solomyak. On the random series $\sum \pm \lambda^n$ (an Erdős problem). *Annals of Mathematics*, 142 (3): 611–625, 1995. doi: 10.2307/2118556.
+**[17]** Boris Solomyak. On the random series $\sum \pm \lambda^n$ (an Erdős problem). *Annals of Mathematics*, 142(3):611–625, 1995. doi: 10.2307/2118556.
 
-**[18]** Péter P. Varjú. On the dimension of Bernoulli convolutions for all transcendental parameters. *Annals of Mathematics*, 189 (3): 1001–1011, 2019. doi: 10.4007/annals.2019.189.3.9.
+**[18]** Péter P. Varjú. On the dimension of Bernoulli convolutions for all transcendental parameters. *Annals of Mathematics*, 189(3):1001–1011, 2019. doi: 10.4007/annals.2019.189.3.9.
