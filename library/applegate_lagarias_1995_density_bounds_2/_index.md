@@ -29,9 +29,8 @@ II. Krasikov inequalities*, *Mathematics of Computation* **64**, no. 209
 (January 1995), 427–438. The existing bibliographic identifier is
 AMS S0025-5718-1995-1270613-2.
 
-The journal PDF read
-is the canonical source. Its first page prints the journal identity, title,
-authors, and page range. The file has twelve pages, with printed p. 427 at
+The copy read is the journal PDF. Its first page prints the journal identity,
+title, authors, and page range. The file has twelve pages, with printed p. 427 at
 PDF page 1 (zero-based index 0). The copy's URL and retrieval date were not
 recorded. The copy read was
 `applegate_lagarias_1995_density_bounds_2.pdf`

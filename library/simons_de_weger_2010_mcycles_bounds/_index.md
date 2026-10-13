@@ -44,8 +44,8 @@ proposition's constant term u0 is set to 0 and its height runs over
 (u1, u2) -- an application in a refereed paper, read here in the authors' later
 revision, consumed by
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's source ledger as its third agreeing source, confirming the page
-number and height convention of Rhin's measure]], which links this
-PDF directly. In g0 it is a consumed input, not
+number and height convention of Rhin's measure]], which cites this
+card. In g0 it is a consumed input, not
 only a chain witness:
 [[../wiki/theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116's ceiling
 anatomy dissects the printed chain -- Lemma 4/Corollary 5, Lemmas 6, 7, and

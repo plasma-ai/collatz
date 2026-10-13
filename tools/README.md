@@ -34,6 +34,8 @@ primitives instead of restating them:
 - `tools.core.files` -- the working files and prospective tree ids the gate and
   the screen read, as a commit made now would see them.
 - `tools.core.gate` -- the convention-6 gate battery behind `collatz gate`.
+- `tools.core.problem_claims` -- the claims-schema check behind the gate's
+  `problem claims` leg and `collatz problem-claims`.
 - `tools.core.evidence` -- the report-only evidence runner behind
   `collatz evidence`.
 - `tools.core.audits` -- the report-only lead and license audits behind
@@ -120,19 +122,19 @@ the reference lint (`collatz reflint`, below), the display gate
 pre-commit on every existing regular tracked or non-ignored untracked working
 file the pre-commit configuration's own top-level `files` and `exclude` patterns
 cover, read from `.pre-commit-config.yaml` and applied as pre-commit applies
-them, so the deployed node seeds, the converter's sidecars and canonicals, the
-evidence records apart from the Markdown report pages, and the Lean project
-apart from its README and gate scripts stay out of the hooks by the one rule the
-hooks follow. Git's ignore policy omits untracked disposable evidence `output/`;
-an intentionally tracked output remains covered. Deleted paths, symlinks, and
-paths below symlinked directories are omitted, so hooks never follow a link to
-an internal or external target. This coverage leg requires a Git checkout;
-missing Git, a non-checkout root, or an enumeration error fails the leg, even
-without `--strict`; it never substitutes a filesystem walk. The read-only
-reference and display checks fall back to a filesystem walk outside Git and then
-do not establish complete Git publication coverage. A missing `wiki` or
-`pre-commit` binary skips its leg visibly and marks it unavailable; `--strict`
-fails it instead. `--no-precommit` is an explicit visible skip.
+them, so the converter's sidecars and canonicals, the evidence records apart
+from the Markdown report pages, and the Lean project apart from its README and
+gate scripts stay out of the hooks by the one rule the hooks follow. Git's
+ignore policy omits untracked disposable evidence `output/`; an intentionally
+tracked output remains covered. Deleted paths, symlinks, and paths below
+symlinked directories are omitted, so hooks never follow a link to an internal
+or external target. This coverage leg requires a Git checkout; missing Git, a
+non-checkout root, or an enumeration error fails the leg, even without
+`--strict`; it never substitutes a filesystem walk. The read-only reference and
+display checks fall back to a filesystem walk outside Git and then do not
+establish complete Git publication coverage. A missing `wiki` or `pre-commit`
+binary skips its leg visibly and marks it unavailable; `--strict` fails it
+instead. `--no-precommit` is an explicit visible skip.
 
 The gate exits 0 when its requested checks pass, 1 when a check fails, and 2
 when the command itself cannot run (for example, an invalid repository path).

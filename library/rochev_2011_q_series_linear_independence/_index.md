@@ -42,7 +42,7 @@ q-рядов*, Izvestiya Rossiiskoi Akademii Nauk, Seriya Matematicheskaya
 
 Both versions are free at Math-Net.Ru, reached from the
 [record page](https://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=im&paperid=4062&option_lang=eng).
-The inspected copies are bundled:
+The inspected copies were:
 English translation and
 Russian original.
 No redistribution license has been verified; neither copy carries a printed

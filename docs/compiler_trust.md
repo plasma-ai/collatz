@@ -16,20 +16,18 @@ updated: 2026-09-18T23:36:34Z
 
 ## The policy
 
-The owner ruled: "Proofs using the compiler are fine. Only if we close a full
-problem will we try to make it bullet-proof and get rid of native_decide." A
-Lean proof in the accepted closure `lean/Collatz/` that uses `native_decide` is
-an accepted proof, and the compiler it relies on is recorded as an assumption in
-the three places a reader looks: the claim's row of `lean/Manifest.json`, the
+A Lean proof in the accepted closure `lean/Collatz/` that uses `native_decide`
+is an accepted proof, and the compiler it relies on is recorded as an assumption
+in the three places a reader looks: the claim's row of `lean/Manifest.json`, the
 claim card, and both generated views. The pass that removes `native_decide` is
 owed only when a full problem is closed on such a proof; until then it is a
 recorded obligation, not a gate.
 
 Prefer kernel evaluation; use `native_decide` where, in the author's judgment,
 it saves substantial time or effort. That preference is the author's judgment,
-disclosed on the card in the clause that follows the compiler sentence (section
-6), not a condition a grader applies: no leg of the tier contract grades it, and
-the card states no kernel-route cost and no threshold.
+disclosed on the card in the clause that follows the compiler sentence (see "The
+claim card and the views"), not a condition a grader applies: no leg of the tier
+contract grades it, and the card states no kernel-route cost and no threshold.
 
 Where the law says "kernel proof" of an accepted claim it names the Lean proof
 in the accepted closure; a compiler-assumed proof is one whose card carries
@@ -62,8 +60,8 @@ Facts of the pinned toolchain, recorded as observations and never as criteria:
 - `@[csimp]` theorems change what compiled code computes without appearing in
   the logical dependency graph. A corpus `@[csimp]` theorem proved with a
   compiler axiom would make that axiom's re-evaluation circular, so the audit
-  refuses `@[csimp]` on corpus constants (section 4). Imported `csimp` theorems
-  are trusted with the rest of the compiler, not audited.
+  refuses `@[csimp]` on corpus constants (see "The audit rule"). Imported
+  `csimp` theorems are trusted with the rest of the compiler, not audited.
 
 ## What is trusted
 
@@ -201,8 +199,8 @@ never read as an empty list.
 Consumers inherit automatically in Lean: a claim whose proof consumes a
 compiler-assumed claim reaches the same axioms, its row lists them, and the join
 requires the key on its card too. An informal consumer records the premise in
-its Premises section as for any premise; the closure walk of section 7 finds it
-through `depends_on`.
+its Premises section as for any premise; the closure walk under "Problem closure
+and the pass" finds it through `depends_on`.
 
 ## Problem closure and the pass
 
@@ -274,7 +272,17 @@ the replay, and a false evaluation fails it. A kernel-only proof of the same
 declaration removes the assumption by dropping the key and the compiler sentence
 in the commit that lands it.
 
-## A candidate consumer
+## Collatz-specific
+
+The rules below are specific to this repository and hold in addition to the
+shared text above; a sentence that differs from the shared text says that it
+governs here.
+
+The policy rests on the owner's ruling: "Proofs using the compiler are fine.
+Only if we close a full problem will we try to make it bullet-proof and get rid
+of native_decide."
+
+### A candidate consumer
 
 The first candidate consumer is L369's certified census of 1,042,488,102
 candidates ([L369](../wiki/theory/g0_cycles/L369_corner_slice_2e58/_index.md),

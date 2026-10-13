@@ -15,7 +15,7 @@ updated: 2026-10-05T06:03:24Z
 
 Source: Terence Tao, *Almost all orbits of the Collatz map attain almost
 bounded values*, arXiv:1909.03562v7, 16 July 2026. The
-PDF is identified byte-for-byte on the
+copy read is identified on the
 [source card](_index.md). All page numbers below are both printed and
 one-based file pages. The 2022 publisher edition has not been compared.
 

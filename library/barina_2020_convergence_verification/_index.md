@@ -30,7 +30,7 @@ J. Supercomput. 77 (2021), 2681–2688; online 2020. This is the inherited
 bibliographic citation for the eight-page author manuscript/postprint fetched
 from the Brno University of Technology FIT publication repository.
 
-The PDF read, unchanged, is the canonical primary text. Its first page confirms
+The copy read is that manuscript, unchanged. Its first page confirms
 the title, author, Journal of Supercomputing manuscript heading and FIT
 affiliation. The manuscript number and received/accepted dates are placeholders.
 The final volume, journal pagination and online-publication date above are

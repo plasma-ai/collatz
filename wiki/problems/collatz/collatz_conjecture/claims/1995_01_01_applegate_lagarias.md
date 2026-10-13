@@ -67,7 +67,7 @@ targets]].
 **Depends on.** Nothing in this wiki; the result is the paper's own theorem.
 
 **Dating.** Both cards record the issue the articles print, Math. Comp. 64,
-no. 209, January 1995; the Crossref records of both DOIs,
+no. 209, January 1995; the Crossref records of both DOIs
 give only the year 1995. The page is dated by the printed issue month, the
 day in the page name is a placeholder, and one page covers both papers
 because they appear in the same issue by the same authors.
