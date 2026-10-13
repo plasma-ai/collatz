@@ -38,10 +38,11 @@ infinitely many S-inequivalent (n + 1)-tuples (α_1, ..., α_{n+1}) ∈
 (Q*)^{n+1} for which the number of non-degenerate solutions of (7) is at
 least exp((4 + o(1))(s/log s)^{1/2}) as s → ∞. "Thus the constant two in
 Theorem 1 and the number s + 1 in Theorem 2 must be replaced by a number at
-least as large as exp((4 + o(1))(s/log s)^{1/2}) as s → ∞." Page 464 sets
-against this the Evertse–Győry result that, apart from finitely many
-S-inequivalent tuples, the solutions of (7) lie in at most 2^{(n+1)!}
-proper linear subspaces of K^n.
+least as large as exp((4 + o(1))(s/log s)^{1/2}) as s → ∞." The print
+leaves the parenthesis after exp unclosed in that sentence; the quotation
+closes it. Page 464 sets against this the Evertse–Győry result that, apart
+from finitely many S-inequivalent tuples, the solutions of (7) lie in at
+most 2^{(n+1)!} proper linear subspaces of K^n.
 
 ## Proof and use
 
