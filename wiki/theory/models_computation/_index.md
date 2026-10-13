@@ -498,11 +498,13 @@ shows the searcher could have found something.
 
 **What stands.** Forty-two claims, every one carried by a statement of
 record with its exact class boundary, a self-contained proof page,
-and deterministic exact-arithmetic evidence that exits zero. Ten
+and deterministic exact-arithmetic evidence that exits zero. Nine
 read tier 1 in the live ledger on refutation reviews filed under
-their `evidence/verify/` (L20, L21, L22, L47, L48, L68, L115, L496,
-L497 and L498; L68's is `refutation_review_2/`, the fresh
-blind review of its repaired statement) and thirty-two read tier 0.
+their `evidence/verify/` (L20, L21, L22, L47, L48, L68, L496, L497
+and L498; L68's is `refutation_review_2/`, the fresh blind review of
+its repaired statement) and thirty-three read tier 0; L115 returned
+to tier 0 on 2026-10-07, when its statement was corrected and its
+fourth review's grade asserted no tier.
 Forty once held tier 1, and the cards whose retained evidence did
 not warrant it were lowered; eight more (L20, L68, L69, L114, L129,
 L137, L493 and L496) read tier 1 and were lowered for want
@@ -531,7 +533,7 @@ committed objects, and adversarial legs that in several reviews
 pushed past the committed horizons (deeper windows, wider rigs,
 composite multipliers) — descriptions that confer no tier, since no
 report or grade of any of those passes is retained in this area (the
-ten tier-1 rows stand on the later refutation reviews named above).
+nine tier-1 rows stand on the later refutation reviews named above).
 One refutation was found by such a review and repaired; the repaired
 claim's Standing describes that full ledger as card prose, not a
 retained record

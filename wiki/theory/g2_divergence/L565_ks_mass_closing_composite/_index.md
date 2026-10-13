@@ -124,7 +124,7 @@ functions Theta_eps(j) and r(j) + 1; and the conditional cashing through
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]](a):
 L343 reads tier 0 in the live ledger (author-recorded for want of a retained
 record of its own; it read tier 1), and L330 reads tier 1 on
-the refutation review filed under its `evidence/verify/refutation_review_2/`,
+the refutation review filed under its `evidence/verify/refutation_review_3/`,
 with L343 already discharging the hover channel. No unconditional bound on
 the actual lifetime counts N^bT_j, no exhaustive partition of actual runs, and
 no DIV closure survives. The exact-arithmetic author leg (`evidence/main.py`,

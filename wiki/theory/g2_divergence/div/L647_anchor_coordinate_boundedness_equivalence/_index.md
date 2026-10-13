@@ -7,7 +7,8 @@ desc: |
   bounded along a subsequence": Phi_j <= B infinitely often stabilizes the
   cylinder-minimum ladder to one positive realizer, which NT drives
   divergent; conversely B1 pins Phi_j on every realized divergent orbit.
-  Proved; tier 0: the graded acceptance is out of force while L683 reads 0.
+  Proved; tier 0: graded acceptance out of force while L683 and L115
+  read 0.
 tags: []
 sources: []
 id: L647
@@ -110,7 +111,7 @@ only; exit 0 = green.
 
 **Standing.** Proved (see [_proof.md](_proof.md)); author-recorded
 (tier 0): the graded independent review's acceptance, written conditional
-on its premises' tiers, is out of force while L683 reads tier 0; the card
+on its premises' tiers, is out of force while L683 and L115 read tier 0; the card
 cites the grade and asserts no tier of its own. The record is retained under
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
 the reviewer (fresh-context session, Claude
@@ -152,9 +153,11 @@ L10, L115, L325, L379, L577, L683, then L647 -- and the row stood at tier 1
 citing `grade.md`. L683 reads tier 0 in the live ledger, kernel-checked and
 author-recorded: its non-author fidelity audit is ungraded, with no
 non-author clean gate and no grader or decider asserting a tier, and the
-six-rung review and grade its card describes are not retained. The same
-condition therefore takes the acceptance out of force, and this row stands
-at tier 0, asserting nothing of its own, until L683 reads tier at least 1
+six-rung review and grade its card describes are not retained. On 2026-10-07
+L115 also returned to tier 0: its statement was corrected that day, and its
+fourth review's governing grade asserts no tier. The same condition
+therefore takes the acceptance out of force, and this row stands at tier 0,
+asserting nothing of its own, until L683 and L115 both read tier at least 1
 again with no stale mark.
 The statement's mathematics is unchanged since the reviewed revision (the
 lowering of 2026-09-17T20:31:07Z changed only standing prose); its text
@@ -255,9 +258,9 @@ exact plus integrality at every hop.
   its graded review was filed under its card; all six read tier at least
   1 with no stale mark when that review landed, and the row stood at tier 1 citing the grade, in the order
   L10, L115, L325, L379, L577, L683, then L647. L683 reads tier 0 for
-  want of a graded record of its own, so the acceptance is out of force and
-  the row is author-recorded until L683 reads tier at least 1 again with no
-  stale mark. The open mathematical gap remains repulsion/unboundedness of
+  want of a graded record of its own, and L115 again reads tier 0, so the
+  acceptance is out of force and the row is author-recorded until L683 and
+  L115 both read tier at least 1 again with no stale mark. The open mathematical gap remains repulsion/unboundedness of
   Phi on every corner word, not verification of this equivalence.
 
 ## Research

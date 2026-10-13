@@ -282,10 +282,10 @@ from the pinned revision into a fresh directory:
     repo=$(git rev-parse --show-toplevel)
     subject_dir=$(mktemp -d)
     git -C "$repo" archive <the tree as it stood on 2026-09-12> \
-      math/theory/g0_cycles/L620_corner_crossing_survival_density \
-      math/theory/g0_cycles/L2_cycle_equation_admissibility/_index.md \
-      math/theory/g0_cycles/L2_cycle_equation_admissibility/_proof.md \
-      math/theory/g0_cycles/L369_corner_slice_2e58/_index.md \
-      math/theory/g0_cycles/L369_corner_slice_2e58/_proof.md \
-      math/theory/g0_cycles/L369_corner_slice_2e58/evidence/_index.md | tar -x -C "$subject_dir"
-    python3 "$subject_dir/wiki/theory/g0_cycles/L620_corner_crossing_survival_density/evidence/main.py"
+      collatz/theory/g0_cycles/L620_corner_crossing_survival_density \
+      collatz/theory/g0_cycles/L2_cycle_equation_admissibility/_index.md \
+      collatz/theory/g0_cycles/L2_cycle_equation_admissibility/_proof.md \
+      collatz/theory/g0_cycles/L369_corner_slice_2e58/_index.md \
+      collatz/theory/g0_cycles/L369_corner_slice_2e58/_proof.md \
+      collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/_index.md | tar -x -C "$subject_dir"
+    python3 "$subject_dir/collatz/theory/g0_cycles/L620_corner_crossing_survival_density/evidence/main.py"

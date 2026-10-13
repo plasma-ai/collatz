@@ -289,10 +289,12 @@ context, not consumption.
   SERVICE: a reading-only cross-rung lift filter (E_{J+1} = top-rung
   lifts filtered by reduction into E_J, exact seed fibers on any (LC)
   spine, machine-certified exhaustively to 2^19 on the transport
-  prefix and on twenty fresh ladders -- the port lane's
-  bare_spine_composition lead on L315's ladder, recorded there at
-  tier 0 and not present in this tree) supplies exactly the
-  lift-carrying step the
+  prefix and on twenty fresh ladders -- filed in this tree as
+  [[theory/spine_potential/L693_bare_spine_fiber_enumeration/_index|L693]],
+  with the composition on L315's ladder as
+  [[theory/spine_potential/L694_bare_spine_composition/_index|L694]],
+  both proved at tier 0, informing this hypothesis but not supporting
+  it) supplies exactly the lift-carrying step the
   [[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/_index|rung_transfer_break]]
   lead records the period-reduced transfer as losing. NOT supplied,
   and unchanged as this hypothesis's obligations: window-anchor

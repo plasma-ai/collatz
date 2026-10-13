@@ -249,10 +249,12 @@ positivity bit into an exclusion.
 The divergence collection gathers the research approaches to divergence (no
 positive orbit diverges, the open statement of
 [[theory/spine_potential/L529_no_divergent_orbit/_index|L529]]) and the floors
-that a divergent orbit would have to defeat. Its live work is the DIV/CARRY
-split of the G2' kill: the DIV face in the div family and the collections around
-L393 and L565, the CARRY face in the collections around L396, L566, L567 and
-L568, and the z family's G2'-Z lane on the same top-density horn. The
+that a divergent orbit would have to defeat. The DIV/CARRY split of the G2'
+kill organizes it: the DIV face, worked in the div family and the collections
+around L393 and L565, is recorded as closed by L683 with L325(e), a composition
+with no claim card yet, so the live work is the CARRY face in the collections
+around L396, L566, L567 and L568, the post-floor residual, and the z family's
+G2'-Z lane on the same top-density horn. The
 statistical (b2) and backward-tree (bx, c1) families record what counting alone
 cannot certify.
 

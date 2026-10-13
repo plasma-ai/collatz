@@ -147,7 +147,7 @@ tier. Freshly
 derived here from in-tree claims only — no external warrant is spent or
 inherited. L329, L330 and L335 read tier 1 in the live ledger on the
 refutation reviews filed under their `evidence/verify/` (L335 on
-`refutation_review_2/`); L343 reads tier 0 (lowered for want of a
+`refutation_review_3/`); L343 reads tier 0 (lowered for want of a
 retained record of its own; all four read tier 1); the four
 are consumed at the standing on their own cards. On 2026-10-07 the
 proof's §7 per-group bound was corrected from \(k^{-(1+\varepsilon)}\) to

@@ -78,10 +78,12 @@ the record warrants no tier 2. On 2026-09-17, after
 the audit, the statement text was reworded to remove predecessor
 identifiers and stale standing glosses and its parenthetical on L393(a)'s
 standing was restated from the row-level reading to a clause-level one,
-and the Scope section below was expanded to match; the mathematical content is unchanged (see the
-verification record), the fidelity record of 2026-07-31 audited the
-earlier text, and any raise of this claim's tier audits the current
-statement text.
+and the Scope section below was expanded to match. On 2026-10-07 the
+statement changed again: the clause-level reading was withdrawn, and the
+parenthetical now reads only that the L393 row is tier 0. The mathematical
+content is unchanged by either change (see the verification record), the
+fidelity record of 2026-07-31 audited the earlier text, and any raise of
+this claim's tier audits the current statement text.
 (iii) The adversarial history beneath it: an independent, sealed,
 fresh-context six-rung verification (verdict refutation-failed,
 sixteen-item checklist closed) on a custody-frozen dossier, followed by
@@ -106,9 +108,10 @@ but neither cycle was graded, so they warrant no tier, and the L393 row is
 tier 0. The parenthetical in the statement records exactly this standing. It
 once credited clauses (a)+(b) with a tier-1 fragment warrant, a reading no
 grade supports, and now reads only that the L393 row is tier 0; the
-mathematical content is unchanged, and the `statement:` field remains the
-audited object of this claim's fidelity record (see the verification
-record). The consequence sentence itself remains outside this
+mathematical content is unchanged. The fidelity record of 2026-07-31
+audited earlier text, and any raise of this claim's tier audits the current
+`statement:` field (see the verification record). The consequence sentence
+itself remains outside this
 claim and is no
 claim card's statement: the DIV-face composition it names has no claim card
 of its own and is recorded on the research side
