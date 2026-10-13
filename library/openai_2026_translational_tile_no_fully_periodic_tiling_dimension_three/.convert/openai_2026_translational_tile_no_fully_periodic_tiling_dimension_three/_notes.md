@@ -1,4 +1,4 @@
-## 2026-10-13T02:45Z render repair from the paper's TeX: 32 equation labels, 35 equation references and 19 cross-references now read as printed; 20 macro uses expanded
+## 2026-10-13T02:55Z render repair from the paper's TeX: 32 equation labels, 35 equation references, 19 cross-references and 49 bare cross-reference numbers now read as printed; 20 macro uses expanded
 
 - Pages 7-25, display math: the 32 equation labels pandoc left inside display
   math, such as `\label{word:line-maps}`, became the numbers the PDF prints
@@ -9,6 +9,11 @@
 - Pages 2-25, prose: the 19 cross-references left as bracketed label keys, such
   as "[sec:stacking,sec:geometry]", now read as printed, such as "Sections 6 and
   7".
+- Pages 2-25, prose: the 49 cross-references that pandoc resolved itself kept
+  only the number, without the name the PDF prints, such as "of 1.1"; they now
+  read as printed, such as "of Theorem 1.1". The four such references inside a
+  figure's drawing, which the transcription does not carry, have nothing to
+  repair.
 - Pages 7-23, math: the paper's own macros that pandoc left unexpanded, which
   KaTeX does not know, are expanded as the paper's preamble defines them:
   `\abs{x}` as `\lvert x\rvert` (12 uses); `\norm{x}` as `\lVert x\rVert` (eight

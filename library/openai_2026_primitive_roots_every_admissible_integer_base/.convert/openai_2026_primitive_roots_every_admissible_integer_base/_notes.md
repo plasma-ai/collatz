@@ -1,4 +1,4 @@
-## 2026-10-13T02:45Z render repair from the paper's TeX: 225 equation labels, 119 equation references, 182 cross-references, 97 citations and 30 reference-list labels now read as printed; four broken inline formulas rejoined
+## 2026-10-13T02:55Z render repair from the paper's TeX: 225 equation labels, 119 equation references, 182 cross-references, 71 bare cross-reference numbers, 97 citations and 30 reference-list labels now read as printed; four broken inline formulas rejoined
 
 - Pages 5-90, display math: the 225 equation labels pandoc left inside display
   math, such as `\label{alg:progression-conditions}`, became the numbers the PDF
@@ -9,6 +9,9 @@
 - Pages 6-70, prose: the 182 cross-references left as bracketed label keys, such
   as "[sec:theta,sec:reflection]", now read as printed, such as "Sections 5 and
   6".
+- Pages 8-86, prose: the 71 cross-references that pandoc resolved itself kept
+  only the number, without the name the PDF prints, such as "in 5.1"; they now
+  read as printed, such as "in Theorem 5.1".
 - Pages 2-90, prose: the 97 citations left as bracketed BibTeX keys, such as
   "[ArtinHasse08, Section 17.2]", now read as printed, such as "[1,
   Section 17.2]".

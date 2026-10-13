@@ -14,7 +14,7 @@ Bernoulli bond percolation on an infinite graph can have two distinct transition
 
 Let $G=(V,E)$ be an infinite connected locally finite undirected graph. It is *quasi-transitive* if its automorphism group $\mathop{\mathrm{Aut}}(G)$ has finitely many orbits on $V$. In particular its vertex degrees are uniformly bounded. For a finite nonempty set $A\subset V$, write $$\partial_V A=\{v\in V\setminus A:v\sim a\text{ for some }a\in A\},
  \qquad
- h_V(G)=\inf_{0<|A|<\infty}\frac{|\partial_V A|}{|A|}.$$ The graph is *nonamenable* if $h_V(G)>0$. For a bounded-degree graph this is equivalent to positivity of the edge isoperimetric constant. Loops and multiple edges may be allowed; a subdivision reduction in 2.1 permits the main proof to use a simple graph.
+ h_V(G)=\inf_{0<|A|<\infty}\frac{|\partial_V A|}{|A|}.$$ The graph is *nonamenable* if $h_V(G)>0$. For a bounded-degree graph this is equivalent to positivity of the edge isoperimetric constant. Loops and multiple edges may be allowed; a subdivision reduction in Lemma 2.1 permits the main proof to use a simple graph.
 
 Under $\mathbb P_p$, every unordered edge is independently open with probability $p$. Write $C_x$ for the open cluster of $x$, and $x\leftrightarrow y$ for connection by a finite open path. Paths of length zero are allowed. If $N_\infty(p)$ is the number of infinite open clusters, define $$\begin{align*}
  {p_c}(G)&=\inf\{p\in[0,1]:\mathbb P_p(N_\infty(p)\ge1)>0\},\\
@@ -28,34 +28,34 @@ Under $\mathbb P_p$, every unordered edge is independently open with probability
 
 The theorem resolves the bond-percolation nonuniqueness conjecture of Benjamini and Schramm positively, and proves Hutchcroft’s stronger operator-threshold conjecture in the same graph class. The bounds and the interval may depend on $G$. The simultaneous conclusion is a consequence of the strict gap, in accordance with the simultaneous phase theorem of Häggström, Peres, and Schonmann (Häggström et al. 1999, Theorem 1.3). We include a direct proof for the compact interval asserted here.
 
-**Corollary 1.2** (Arbitrary Cayley graphs). *Let $\Lambda$ be a nonamenable finitely generated group, and let $S$ be any finite symmetric generating set with the identity removed. For Bernoulli bond percolation on the simple undirected Cayley graph with edges $\{x,xs\}$, $x\in\Lambda$, $s\in S$, the critical connection operator is bounded on counting-measure $\ell^2(\Lambda)$ and $${p_c}<{p_{2\to 2}}\le{p_u}.$$ The simultaneous nonuniqueness interval in 1.1 exists for every such fixed generating set. At every fixed $p\in({p_c},{p_u})$, there are almost surely infinitely many infinite open clusters.*
+**Corollary 1.2** (Arbitrary Cayley graphs). *Let $\Lambda$ be a nonamenable finitely generated group, and let $S$ be any finite symmetric generating set with the identity removed. For Bernoulli bond percolation on the simple undirected Cayley graph with edges $\{x,xs\}$, $x\in\Lambda$, $s\in S$, the critical connection operator is bounded on counting-measure $\ell^2(\Lambda)$ and $${p_c}<{p_{2\to 2}}\le{p_u}.$$ The simultaneous nonuniqueness interval in Theorem 1.1 exists for every such fixed generating set. At every fixed $p\in({p_c},{p_u})$, there are almost surely infinitely many infinite open clusters.*
 
-*Proof.* Left translations act transitively on this locally finite graph. The graph form of the Følner criterion gives positive isoperimetric constant for every fixed finite generating set of a nonamenable group. Apply 1.1. The final assertion follows from the phase theorem (Häggström et al. 1999, Theorem 1.3). ◻
+*Proof.* Left translations act transitively on this locally finite graph. The graph form of the Følner criterion gives positive isoperimetric constant for every fixed finite generating set of a nonamenable group. Apply Theorem 1.1. The final assertion follows from the phase theorem (Häggström et al. 1999, Theorem 1.3). ◻
 
 ### Proof strategy
 
 For $p\in[0,1]$, write $$\chi_x(p)=\mathbb E_p|C_x|=\sum_yT_p(x,y),\qquad
- \chi_{\max}(p)=\sup_x\chi_x(p),$$ for the susceptibility and its supremum over vertices. These quantities are finite for $p<{p_c}$ by sharpness (2.10). The row sums bound the operator norm, but that bound need not remain finite as $p\uparrow{p_c}$. Our task is to control $\lVert T_{p_c}\rVert_{2\to2}$ independently of these row sums. The proof first bounds their near-critical growth and then constructs a deformation that reduces row sums while retaining a large operator norm. The nonunimodular case follows from Hutchcroft’s established operator theorem. After the reductions in 2, the new argument therefore concerns a simple graph with a unimodular automorphism group. Its critical clusters are finite by the critical-nonpercolation theorem recalled there.
+ \chi_{\max}(p)=\sup_x\chi_x(p),$$ for the susceptibility and its supremum over vertices. These quantities are finite for $p<{p_c}$ by sharpness (Lemma 2.10). The row sums bound the operator norm, but that bound need not remain finite as $p\uparrow{p_c}$. Our task is to control $\lVert T_{p_c}\rVert_{2\to2}$ independently of these row sums. The proof first bounds their near-critical growth and then constructs a deformation that reduces row sums while retaining a large operator norm. The nonunimodular case follows from Hutchcroft’s established operator theorem. After the reductions in Section 2, the new argument therefore concerns a simple graph with a unimodular automorphism group. Its critical clusters are finite by the critical-nonpercolation theorem recalled there.
 
 ##### From local endpoint maps to critical moments.
 
-A local endpoint map is a randomized rule that either fails or selects a vertex in the root’s critical open cluster, with a fixed cap $M$ on that whole cluster. The roots and selected vertices lie in one vertex orbit. Let $u$ be its success probability, and let $K(x,y)$ be the probability of selecting $y$ conditional on success at $x$. If some critical moment of order $0<\alpha<1/2$ were infinite, 4 would construct such maps with $0<\lVert K\rVert<1$ and $$\frac{\log(1/u)+\log M}{\log(1/\lVert K\rVert)}\longrightarrow0.$$ Thus the endpoint kernel becomes dispersive much faster than the success probability deteriorates or the cap grows.
+A local endpoint map is a randomized rule that either fails or selects a vertex in the root’s critical open cluster, with a fixed cap $M$ on that whole cluster. The roots and selected vertices lie in one vertex orbit. Let $u$ be its success probability, and let $K(x,y)$ be the probability of selecting $y$ conditional on success at $x$. If some critical moment of order $0<\alpha<1/2$ were infinite, Section 4 would construct such maps with $0<\lVert K\rVert<1$ and $$\frac{\log(1/u)+\log M}{\log(1/\lVert K\rVert)}\longrightarrow0.$$ Thus the endpoint kernel becomes dispersive much faster than the success probability deteriorates or the cap grows.
 
-The construction exchanges finite pieces between independent percolation fields. The geometric input, proved in 3, holds outside a stretched-exponentially small event: after any vertex deletion from a capped critical cluster, it bounds the number of bridges separating two vertices in each remaining component that has an open contact with the deleted set, in terms of its number of contacts. An inverse comparison and a joint second-moment bound in 4 control the multiplicity of the exchanges and keep the output mass from concentrating on rare fields. In 5, each fixed map is run just below ${p_c}$. Its small operator norm forces its iterates to send substantial endpoint mass outside an independently sampled cluster whose law is weighted by its size. Comparing the susceptibility in that deleted domain with the full susceptibility gives a differential inequality. A finite-exploration comparison with critical percolation then contradicts the assumed divergent moment. This proves $$\sup_x\mathbb E_{p_c}|C_x|^\alpha<\infty\quad(0<\alpha<1/2).$$ A separate decision-tree argument in the same section converts these moments into $$\chi_{\max}(p)\le C_\eta({p_c}-p)^{-1-\eta}
+The construction exchanges finite pieces between independent percolation fields. The geometric input, proved in Section 3, holds outside a stretched-exponentially small event: after any vertex deletion from a capped critical cluster, it bounds the number of bridges separating two vertices in each remaining component that has an open contact with the deleted set, in terms of its number of contacts. An inverse comparison and a joint second-moment bound in Section 4 control the multiplicity of the exchanges and keep the output mass from concentrating on rare fields. In Section 5, each fixed map is run just below ${p_c}$. Its small operator norm forces its iterates to send substantial endpoint mass outside an independently sampled cluster whose law is weighted by its size. Comparing the susceptibility in that deleted domain with the full susceptibility gives a differential inequality. A finite-exploration comparison with critical percolation then contradicts the assumed divergent moment. This proves $$\sup_x\mathbb E_{p_c}|C_x|^\alpha<\infty\quad(0<\alpha<1/2).$$ A separate decision-tree argument in the same section converts these moments into $$\chi_{\max}(p)\le C_\eta({p_c}-p)^{-1-\eta}
  \qquad\text{for every }\eta>0.$$
 
 ##### A subpower triangle bound.
 
-The next quantity is the triangle diagram $$\nabla_p(x)=\sum_{y,z}T_p(x,y)T_p(y,z)T_p(z,x).$$ 6 compares two explorations of a cluster, one in the full graph and one after another cluster has been removed. The difference of their centered edge scores—sums of tested edge bits after subtracting their means—counts the closed contacts between the clusters. Concentration of the scores and the fractional moments above bound those contacts. A differential inequality for the type average of the triangle diagram then yields $$\sup_x\nabla_p(x)\le C_\eta({p_c}-p)^{-\eta}
+The next quantity is the triangle diagram $$\nabla_p(x)=\sum_{y,z}T_p(x,y)T_p(y,z)T_p(z,x).$$ Section 6 compares two explorations of a cluster, one in the full graph and one after another cluster has been removed. The difference of their centered edge scores—sums of tested edge bits after subtracting their means—counts the closed contacts between the clusters. Concentration of the scores and the fractional moments above bound those contacts. A differential inequality for the type average of the triangle diagram then yields $$\sup_x\nabla_p(x)\le C_\eta({p_c}-p)^{-\eta}
  \qquad\text{for every }\eta>0.$$ The supremum and type-average forms are equivalent up to fixed constants because there are finitely many vertex types. This subpower bound is the remaining input to the deformation argument.
 
 ##### Corridor deformation and the spectral contradiction.
 
-A corridor is a simple open path whose internal vertices have no other open incident edges. For fixed $p<{p_c}$, 7 penalizes a connection for each specified corridor all of whose edges are pivotal for it. Raw paths of length $k$ from a symmetric lazy walk specify these corridors by loop erasure; the penalty weights cancel the probabilities of forcing their open edges and closed boundaries.
+A corridor is a simple open path whose internal vertices have no other open incident edges. For fixed $p<{p_c}$, Section 7 penalizes a connection for each specified corridor all of whose edges are pivotal for it. Raw paths of length $k$ from a symmetric lazy walk specify these corridors by loop erasure; the penalty weights cancel the probabilities of forcing their open edges and closed boundaries.
 
-Nonamenability gives the walk an $\ell^2$ norm $\rho<1$. After deformation time $t$, the norm of the connection kernel loses at most $2t\rho^k\lVert T_p\rVert^2$. Up to an explicit time-dependent factor, the rate of decrease of its averaged row sum is bounded below by an average of products of the deformed susceptibilities, or weighted row sums, at the two corridor endpoints in the graph with the corridor interior deleted, apart from an error bounded by a constant times $\chi_{\max}(p)^2\rho^k\sup_x\nabla_p(x)$. 8 finds a positive proportion of raw paths for which both endpoint row sums remain substantial. Geodesic segments at the two ends provide escapes from the raw path, and random-walk smoothing makes the effect of deleting the corridor small at the escape endpoints.
+Nonamenability gives the walk an $\ell^2$ norm $\rho<1$. After deformation time $t$, the norm of the connection kernel loses at most $2t\rho^k\lVert T_p\rVert^2$. Up to an explicit time-dependent factor, the rate of decrease of its averaged row sum is bounded below by an average of products of the deformed susceptibilities, or weighted row sums, at the two corridor endpoints in the graph with the corridor interior deleted, apart from an error bounded by a constant times $\chi_{\max}(p)^2\rho^k\sup_x\nabla_p(x)$. Section 8 finds a positive proportion of raw paths for which both endpoint row sums remain substantial. Geodesic segments at the two ends provide escapes from the raw path, and random-walk smoothing makes the effect of deleting the corridor small at the escape endpoints.
 
-If $T_{p_c}$ were unbounded, sprinkling would imply $\lVert T_p\rVert\ge c({p_c}-p)^{-1}$. The preceding susceptibility bound would make $\chi_{\max}(p)/\lVert T_p\rVert$ subpower as well. In 9, these estimates permit a length $k=o(\log(1/({p_c}-p)))$ for which the norm stays large while the averaged row sum decreases quadratically in its own size. The row sum would become too small to bound the surviving operator norm. This contradiction proves critical boundedness. Sprinkling then gives ${p_c}<{p_{2\to 2}}$, the uniqueness comparison gives ${p_{2\to 2}}\le{p_u}$, and a finite-modification argument supplies the simultaneous interval in 1.1.
+If $T_{p_c}$ were unbounded, sprinkling would imply $\lVert T_p\rVert\ge c({p_c}-p)^{-1}$. The preceding susceptibility bound would make $\chi_{\max}(p)/\lVert T_p\rVert$ subpower as well. In Section 9, these estimates permit a length $k=o(\log(1/({p_c}-p)))$ for which the norm stays large while the averaged row sum decreases quadratically in its own size. The row sum would become too small to bound the surviving operator norm. This contradiction proves critical boundedness. Sprinkling then gives ${p_c}<{p_{2\to 2}}$, the uniqueness comparison gives ${p_{2\to 2}}\le{p_u}$, and a finite-modification argument supplies the simultaneous interval in Theorem 1.1.
 
 ### Critical behavior and exponential connectivity
 
@@ -88,7 +88,7 @@ Say that connection probabilities at $p$ decay exponentially if there are consta
  \qquad\text{for every }x,y\in V.
 \end{equation}$$*
 
-The triangle-condition assertion and the strict inequality ${p_c}<{p_{\exp}}$ verify Conjectures 1.2 and 2.1 of (Hutchcroft 2020d). In particular, exponential connectivity persists at ${p_c}$ and throughout the nonempty interval $({p_c},{p_{2\to 2}})$, even though infinite clusters already exist there. The power laws are applications of earlier conditional theorems: the new input is that the operator condition holds on every graph in the stated class. We give the deduction, including the graph conventions and the distinction between intrinsic and extrinsic radius, in 10.
+The triangle-condition assertion and the strict inequality ${p_c}<{p_{\exp}}$ verify Conjectures 1.2 and 2.1 of (Hutchcroft 2020d). In particular, exponential connectivity persists at ${p_c}$ and throughout the nonempty interval $({p_c},{p_{2\to 2}})$, even though infinite clusters already exist there. The power laws are applications of earlier conditional theorems: the new input is that the operator condition holds on every graph in the stated class. We give the deduction, including the graph conventions and the distinction between intrinsic and extrinsic radius, in Section 10.
 
 ### Historical context and the methods used here
 
@@ -98,7 +98,7 @@ Several earlier results identify additional geometry that guarantees nonuniquene
 
 A different approach uses harmonic functions of finite Dirichlet energy. Gaboriau proved ${p_c}<{p_u}$ for unimodular transitive graphs admitting a nonconstant harmonic Dirichlet function, using $\ell^2$ Betti numbers, and extended the argument to quasi-transitive graphs (Gaboriau 2005, Theorem 0.6 and Section 5). This supplies a further class in which nonuniqueness follows from a hypothesis stronger than nonamenability alone.
 
-For Cayley graphs, the quantifier over generating sets is significant. Pak and Smirnova-Nagnibeda proved nonuniqueness for a suitable generating multiset (Pak and Smirnova-Nagnibeda 2000). Thom proved that a suitable ordinary finite symmetric generating set exists (Thom 2015, Corollary 8). These results permit a choice of generators; 1.2 treats an arbitrary prescribed generating set. The quasi-transitive theorem also permits several vertex orbits and nontrivial vertex stabilizers, for which group coordinates are not available.
+For Cayley graphs, the quantifier over generating sets is significant. Pak and Smirnova-Nagnibeda proved nonuniqueness for a suitable generating multiset (Pak and Smirnova-Nagnibeda 2000). Thom proved that a suitable ordinary finite symmetric generating set exists (Thom 2015, Corollary 8). These results permit a choice of generators; Corollary 1.2 treats an arbitrary prescribed generating set. The quasi-transitive theorem also permits several vertex orbits and nontrivial vertex stabilizers, for which group coordinates are not available.
 
 Critical nonpercolation is a separate established input. Benjamini, Lyons, Peres, and Schramm proved that critical percolation on every nonamenable Cayley graph has no infinite clusters, and explained the extension to unimodular quasi-transitive graphs (Benjamini et al. 1999a, Theorem 1.1 and Section 2). Hutchcroft established this conclusion on every connected locally finite quasi-transitive graph of exponential growth (Hutchcroft 2016, Theorem 1.2). Positive isoperimetry implies exponential growth, so the latter theorem gives the finite critical clusters on which our local constructions operate.
 
@@ -106,7 +106,7 @@ The behavior of infinite clusters in a common coupling has its own history. Häg
 
 Hutchcroft introduced and developed the operator-threshold framework used here, proved ${p_c}<{p_{2\to 2}}$ for nonamenable Gromov hyperbolic quasi-transitive graphs, and proved it for graphs admitting a quasi-transitive nonunimodular automorphism group (Hutchcroft 2019, sec. 2 and Theorems 2.1 and 2.9). The nonunimodular result builds on his tilted approach to nonuniqueness and mean-field criticality (Hutchcroft 2020c, Theorem 1.2); the stronger operator form used here is Theorem 2.9 of (Hutchcroft 2019). Choi and Seo subsequently obtained nonuniqueness and the triangle condition for every Cayley graph of a finitely generated acylindrically hyperbolic group by extending Hutchcroft’s geometric criteria (Choi and Seo 2025, Theorems A and B). The nonunimodular theorem is used directly in our reduction. The new argument therefore concerns a unimodular action. Its averaging over vertex types uses the inverse stabilizer-volume weights from the mass-transport theory of Benjamini, Lyons, Peres, and Schramm (Benjamini et al. 1999b, Corollary 3.5). The corresponding root law and operator trace fit the general framework of Aldous and Lyons (Aldous and Lyons 2007, Theorem 3.1 and Section 5). We prove the specific transport and trace identities needed below.
 
-Hutchcroft developed the critical and supercritical consequences of the operator condition in (Hutchcroft 2020d). His Theorem 2.2 compares the operator and exponential-connectivity thresholds, and his Theorem 3.1 gives the critical extrinsic-radius law under the strict operator gap. The critical intrinsic-radius upper bound has its origin in the lattice theorem of Kozma and Nachmias (Kozma and Nachmias 2009, Theorem 1.2(ii)). Hutchcroft’s later finite-cluster theorem supplies both radius estimates in the quasi-transitive setting under the operator condition (Hutchcroft 2022b, Theorem 1.2). These are the conditional geometric results applied in 10. The upper comparison ${p_{2\to 2}}\le{p_u}$ can be an equality. Hutchcroft and Pan proved ${p_{2\to 2}}={p_u}$ for the Cartesian product of a regular tree of degree at least three with an infinite amenable Cayley graph (Hutchcroft and Pan 2024, Theorem 1.2). Thus the strict lower comparison established here is compatible with a sharp upper endpoint.
+Hutchcroft developed the critical and supercritical consequences of the operator condition in (Hutchcroft 2020d). His Theorem 2.2 compares the operator and exponential-connectivity thresholds, and his Theorem 3.1 gives the critical extrinsic-radius law under the strict operator gap. The critical intrinsic-radius upper bound has its origin in the lattice theorem of Kozma and Nachmias (Kozma and Nachmias 2009, Theorem 1.2(ii)). Hutchcroft’s later finite-cluster theorem supplies both radius estimates in the quasi-transitive setting under the operator condition (Hutchcroft 2022b, Theorem 1.2). These are the conditional geometric results applied in Section 10. The upper comparison ${p_{2\to 2}}\le{p_u}$ can be an equality. Hutchcroft and Pan proved ${p_{2\to 2}}={p_u}$ for the Cartesian product of a regular tree of degree at least three with an infinite amenable Cayley graph (Hutchcroft and Pan 2024, Theorem 1.2). Thus the strict lower comparison established here is compatible with a sharp upper endpoint.
 
 Our probabilistic estimates use Harris’s association inequality and the van den Berg–Kesten inequality for disjoint open witnesses (Harris 1960; Berg and Kesten 1985). Subcritical susceptibility finiteness is obtained by adapting the finite-set sharpness argument of Duminil-Copin and Tassion (Duminil-Copin and Tassion 2016, sec. 1) to finitely many vertex types. Sharpness originates in the independent work of Aizenman–Barsky and Menshikov (Aizenman and Barsky 1987; Menshikov 1986); Antunović and Veselić proved the full quasi-transitive susceptibility and exponential-tail statements (Antunović and Veselić 2008). The subsequent conversion of critical cluster-size estimates into near-critical susceptibility estimates uses independent vertex marks and a decision-tree covariance inequality of O’Donnell, Saks, Schramm, and Servedio (O’Donnell et al. 2005, sec. 3.3, Equation (6)). This is the same critical-tail-to-susceptibility principle developed by Hutchcroft (Hutchcroft 2020b, Theorem 1.1); we give the needed proof uniformly over vertex types and induced domains. The sprinkling comparison that finally opens an interval above ${p_c}$ is the connection-operator expansion of (Hutchcroft 2019, Lemma 2.4), also proved here.
 
@@ -121,7 +121,7 @@ Throughout the proof, all operator norms refer to counting-measure $\ell^2(V)$. 
 
 ### Graph reductions and the two established inputs
 
-**Lemma 2.1** (Reduction to simple graphs). *It suffices to prove the operator gap and the infinite-cluster conclusion for simple graphs satisfying the hypotheses of 1.1.*
+**Lemma 2.1** (Reduction to simple graphs). *It suffices to prove the operator gap and the infinite-cluster conclusion for simple graphs satisfying the hypotheses of Theorem 1.1.*
 
 *Proof.* Loops never affect connectivity and may be removed. Replace each remaining edge of $G$, including each copy of a multiple edge, by a two-edge path through its own new vertex, obtaining a simple graph $\widetilde G$. Quasi-transitivity and local finiteness give a finite degree bound $d_0$ and finitely many edge orbits in $G$. The lifted automorphisms consequently have finitely many vertex orbits in $\widetilde G$.
 
@@ -164,9 +164,9 @@ The tree bound is the three-terminal instance of the tree-diagram method of Aize
 
 **Proposition 2.5** (Reduction to a unimodular action). *If $\mathop{\mathrm{Aut}}(G)$ is nonunimodular, then ${p_c}<{p_{2\to 2}}\le{p_u}$ and $T_{p_c}$ is bounded. For the proof of the operator gap it therefore remains to treat the case in which $\Gamma=\mathop{\mathrm{Aut}}(G)$ is unimodular.*
 
-*Proof.* Give $\mathop{\mathrm{Aut}}(G)$ the topology of pointwise convergence on vertices. Vertex stabilizers are open and compact: restrictions to successive finite balls give the usual diagonal compactness argument. Thus $\mathop{\mathrm{Aut}}(G)$ is a locally compact group. If it is nonunimodular, its quasi-transitive action satisfies the hypotheses of (Hutchcroft 2019, Theorem 2.9), which gives ${p_c}<p_{q\to q}$ for every $1<q<\infty$. Take $q=2$ and apply 2.4. A bounded kernel at any parameter strictly between ${p_c}$ and ${p_{2\to 2}}$ dominates $T_{p_c}$, proving its boundedness. This cited theorem requires a quasi-transitive nonunimodular automorphism subgroup; hyperbolicity is not among its hypotheses. ◻
+*Proof.* Give $\mathop{\mathrm{Aut}}(G)$ the topology of pointwise convergence on vertices. Vertex stabilizers are open and compact: restrictions to successive finite balls give the usual diagonal compactness argument. Thus $\mathop{\mathrm{Aut}}(G)$ is a locally compact group. If it is nonunimodular, its quasi-transitive action satisfies the hypotheses of (Hutchcroft 2019, Theorem 2.9), which gives ${p_c}<p_{q\to q}$ for every $1<q<\infty$. Take $q=2$ and apply Lemma 2.4. A bounded kernel at any parameter strictly between ${p_c}$ and ${p_{2\to 2}}$ dominates $T_{p_c}$, proving its boundedness. This cited theorem requires a quasi-transitive nonunimodular automorphism subgroup; hyperbolicity is not among its hypotheses. ◻
 
-The remaining assertion, proved in 9, is the principal new estimate.
+The remaining assertion, proved in Section 9, is the principal new estimate.
 
 **Theorem 2.6** (Critical boundedness for a unimodular action). *Let $G$ be an infinite connected locally finite simple quasi-transitive graph with $h_V(G)>0$. If $\mathop{\mathrm{Aut}}(G)$ is unimodular, then $\lVert T_{{p_c}}\rVert_{2\to2}<\infty$.*
 
@@ -295,7 +295,7 @@ We prove the proposition through a marked-cluster estimate. Independent vertex m
  \end{aligned}
 \end{equation}$$*
 
-*Proof.* *The first moment.* Explore the cluster in a fixed mark-independent order, testing the mark of each newly discovered vertex immediately and stopping at the first mark or when the cluster is exhausted. No edge is queried twice. Critical finiteness from 2.2 makes this a terminating decision procedure, even in an infinite domain. Let $T$ be its number of edge queries. Conditional on the complete percolation configuration, the discovery order is fixed. The first mark index is geometric with parameter $h$, stopped at $|C_x^D|$; conditional on success, it is that geometric variable conditioned to be at most $|C_x^D|$. In both cases its mean is at most $1/h$. There are at most $d$ edge queries per discovered vertex, so $$\mathbb ET\le d/h,\qquad \mathbb E[T\mid E]\le d/h.$$
+*Proof.* *The first moment.* Explore the cluster in a fixed mark-independent order, testing the mark of each newly discovered vertex immediately and stopping at the first mark or when the cluster is exhausted. No edge is queried twice. Critical finiteness from Lemma 2.2 makes this a terminating decision procedure, even in an infinite domain. Let $T$ be its number of edge queries. Conditional on the complete percolation configuration, the discovery order is fixed. The first mark index is geometric with parameter $h$, stopped at $|C_x^D|$; conditional on success, it is that geometric variable conditioned to be at most $|C_x^D|$. In both cases its mean is at most $1/h$. There are at most $d$ edge queries per discovered vertex, so $$\mathbb ET\le d/h,\qquad \mathbb E[T\mid E]\le d/h.$$
 
 Let $Z=\sum_{e\text{ queried}}(\omega_e-{p_c})$. The indicator $Q_e$ that edge $e$ is queried is measurable without its own bit, and every pivotal edge must be queried by a procedure deciding $E$. Conditioning on all other edge bits and marks, and then averaging, gives $$\mathbb E[(\omega_e-{p_c})Q_e\mathbf 1_E]
  ={p_c}(1-{p_c})\mathbb P(e\text{ is pivotal}).$$ The identity remains valid after summation, since $\mathbb ET<\infty$. An open pivotal contributes to $D_p\mathbf 1_E$, and its bit is independent of its pivotality. Therefore $$\begin{equation}
@@ -333,7 +333,7 @@ Uniform induction in $D,x$ now gives $$b_i(D,x)\le A_h^{i-1}b_1(D,x)\le A_h^ib_0
  h=\frac{X}{bM}
    =\frac{K^2M^{-1+2\epsilon}}{b\log M},$$ where $b$ will be a sufficiently large fixed constant. The allowed range of $K$ gives $h\le1/(b\log M)\le1/2$. For all sufficiently large $M$, uniformly in that range, $\log(1/h)\le2\log M$ and $$\frac{R}{4A_h}\ge\frac{X}{8C\sqrt{2b}}.$$ Using $-\log(1-h)\le2h$, the logarithm of the preceding probability bound is therefore at most $$O(\log M)+\frac{2X}{b}-\frac{X}{8C\sqrt{2b}}.$$ First choose $b$ large enough that the last two terms have a negative sum bounded above by $-c_1X$. Then increase $M$: the minimum possible $X$ is $M^{2\epsilon}/\log M$, which dominates $\log M$. This proves (3.5) with a fixed positive $c$. ◻
 
-*Proof of 3.2.* Given a capped cluster violating goodness, choose a deleted set $A$ and a remaining component $B$ witnessing the violation, by a fixed finite ordering. Let $K\ge1$ be the number of original open edges from $B$ to $A$. Since $\operatorname{diam}_{\mathrm{piv}}(B)\le|B|-1<M$, a violation has $K\le M^{1-s}$.
+*Proof of Proposition 3.2.* Given a capped cluster violating goodness, choose a deleted set $A$ and a remaining component $B$ witnessing the violation, by a fixed finite ordering. Let $K\ge1$ be the number of original open edges from $B$ to $A$. Since $\operatorname{diam}_{\mathrm{piv}}(B)\le|B|-1<M$, a violation has $K\le M^{1-s}$.
 
 Close its $K$ open contacts, except for one retained contact if $x\notin B$: in that case take a simple open path from $x$ to $B$ and retain its first edge entering $B$. The path before that contact does not use any edge being closed, so the modified root cluster $C'_x$ still contains $B$. If $x\in B$, then $C'_x=B$. In either case $B$ has at most one open attachment to the rest of $C'_x$. An internal bridge of $B$ cannot be bypassed outside $B$, because such a bypass would need two attachments. Thus its bridge tree embeds into the bridge tree of $C'_x$ with its distances preserved. The triangle inequality shows that at least one endpoint of a diameter of $B$ is at pivotal distance greater than $KM^s/2$ from $x$. Also $|C'_x|\le|C_x|\le M$. Hence the modified configuration belongs to the event in (3.5).
 
@@ -386,7 +386,7 @@ Write $u>0$ for its success probability and $$\begin{gathered}
 
 Invariance makes $u$ independent of $x\in O$. The kernel $K$ has row sums one; transport restricted to $O\times O$ gives column sums one as well. Thus $0<r\le1$ by the row and column sum bound. Symmetry of $K$ is neither assumed nor needed.
 
-**Proposition 4.3** (Efficient endpoint maps). *Under (4.1), for every $\eta>0$ there is a local endpoint map on the orbit $O$ of 4.1, with $M\ge2$ and $H>1$, such that $$\frac{U+m}{H}<\eta.$$ Moreover the maps can be chosen so that $H$ tends to infinity. Their radii are finite, but need not be bounded uniformly over the construction.*
+**Proposition 4.3** (Efficient endpoint maps). *Under (4.1), for every $\eta>0$ there is a local endpoint map on the orbit $O$ of Lemma 4.1, with $M\ge2$ and $H>1$, such that $$\frac{U+m}{H}<\eta.$$ Moreover the maps can be chosen so that $H$ tends to infinity. Their radii are finite, but need not be bounded uniformly over the construction.*
 
 We prove the proposition by constructing a starting map, establishing one amplification step, and then specifying the order of all parameters.
 
@@ -419,7 +419,7 @@ Before the exchange, all $D$-edges leaving $S$ are closed. The exchange imports 
 
 Every index larger than the selected $i$ missed the entire pre-switch $S$. Consequently the next selected cluster can contact the enlarged root cluster only through $B_i$. Applying this observation at each step shows that later pieces attach to their immediate predecessors and do not acquire open contacts with earlier pieces. Thus all the seams remain bridges, and, when the procedure stops, separate $x$ from $z$ in their natural order. There are at most $k$ inserted pieces, each of size at most $M$, proving (4.3). ◻
 
-1 illustrates the chain of inserted pieces. The separating seams will let us recover the original fields from the switched fields once the seam locations have been recorded.
+Figure 1 illustrates the chain of inserted pieces. The separating seams will let us recover the original fields from the switched fields once the seam locations have been recorded.
 
 **Figure 1:** The chain produced by the switching procedure. Cutting the selected seams recovers the inserted pieces and the initial cluster $A$. The drawing shows vertex sets and selected open seams, with internal edges and other incident edges omitted.
 
@@ -432,7 +432,7 @@ Every index larger than the selected $i$ missed the entire pre-switch $S$. Conse
        \le C M^s\log M.
 \end{equation}$$*
 
-*Proof.* List the selected indices in decreasing order, hence their seams in the order encountered from $z$ toward $x$. The code records the number of separating bridges up to each next seam, counting that seam. Cutting the indicated seams in the final root cluster recovers the inserted pieces and $A$, since 4.5 gives exactly a chain of singly attached connected pieces. Thus it determines every pre-switch set $S$, every $B_i$, and every exchange mask. Undo these masks in reverse chronological order. The candidate input tuple is now fixed, and the old rules can be replayed from $z$ to check all their successes, their endpoints, and the prescribed selection rule. An invalid code is simply discarded.
+*Proof.* List the selected indices in decreasing order, hence their seams in the order encountered from $z$ toward $x$. The code records the number of separating bridges up to each next seam, counting that seam. Cutting the indicated seams in the final root cluster recovers the inserted pieces and $A$, since Lemma 4.5 gives exactly a chain of singly attached connected pieces. Thus it determines every pre-switch set $S$, every $B_i$, and every exchange mask. Undo these masks in reverse chronological order. The candidate input tuple is now fixed, and the old rules can be replayed from $z$ to check all their successes, their endpoints, and the prescribed selection rule. An invalid code is simply discarded.
 
 Let $l_i$ be the gap ending at seam $e_i$. Other than that seam, its bridges lie inside $B_i$, between the attachment point toward $z$ and the attachment point toward $x$. Therefore $l_i\le|B_i|\le M$. Deleting the pre-switch set $S$ from the original good cluster $C_i$ leaves $B_i$ with $K_i$ original open contacts. Goodness bounds its pivotal diameter by $K_iM^s$. Since no later piece supplies a bypass, $$l_i\le1+K_iM^s,
  \qquad
@@ -477,11 +477,11 @@ Let $L_0$ be the integrated part of $L$ with no switch. In this case $A=C_x(D')$
 
 ##### The two hanging components are nested or adjacent.
 
-For a nonempty switching inverse, let $B$ be the component beyond its first seam, viewed from $x$ in $C_x(D')$. By 4.5, $B$ is exactly the union of the inserted pieces, contains its endpoint $z$, and has at most $v$ vertices. Two such hanging components in the same rooted bridge tree are either nested or disjoint.
+For a nonempty switching inverse, let $B$ be the component beyond its first seam, viewed from $x$ in $C_x(D')$. By Lemma 4.5, $B$ is exactly the union of the inserted pieces, contains its endpoint $z$, and has at most $v$ vertices. Two such hanging components in the same rooted bridge tree are either nested or disjoint.
 
 Fix the first inverse and its $B^1,z_1$. There are at most $$N_v=v+v^2+dv^3$$ possible second endpoints among pairs for which the hanging components are nested or joined by an underlying graph edge. Indeed, if $B^2\subseteq B^1$, there are at most $v$ endpoints. If $B^1\subseteq B^2$, the first seam of $B^2$ is one of the last $v$ separating bridges on the route from $x$ to $z_1$. Each seam determines one hanging component and supplies at most $v$ endpoints when that component is small enough. This gives $v^2$. Finally, for disjoint adjacent components, choose a vertex of $B^2$ neighboring $B^1$ in at most $dv$ ways; its seam is among the last $v$ separating bridges on the route to that vertex, and each resulting component contains at most $v$ possible endpoints. This gives $dv^3$.
 
-For each endpoint, 4.6 bounds the integrated second inverse mass by $W^k/n$. Integrating the first inverse therefore bounds this class by $$b_0N_v\frac{W^k}{n}\le C N_v\pi u^{2k},$$ using $n\ge(W/u)^k$.
+For each endpoint, Lemma 4.6 bounds the integrated second inverse mass by $W^k/n$. Integrating the first inverse therefore bounds this class by $$b_0N_v\frac{W^k}{n}\le C N_v\pi u^{2k},$$ using $n\ge(W/u)^k$.
 
 ##### The hanging components are disjoint and graph-nonadjacent.
 
@@ -491,7 +491,7 @@ Now suppose $B^1$ and $B^2$ are disjoint and no edge of the underlying graph joi
  \qquad n-v\le|A_{00}|<2n.
 \end{equation}$$ To verify the first assertion, removing two disjoint hanging components leaves a connected set containing $x$. Its contacts with each removed component are closed by that inverse, and are untouched by the other inverse. Its other boundary edges remain closed. For the size bound, either single inverse starts from $A^a=C_x(D')\setminus B^a$ of size in $[n,2n)$, and removing the other component loses at most $v$ vertices.
 
-The geometry of this joint restoration is shown in 2.
+The geometry of this joint restoration is shown in Figure 2.
 
 **Figure 2:** Two hanging components in a common switched root cluster. Undoing both insertions leaves $A_{00}$. Graph nonadjacency makes the two collections of exchange masks disjoint. The proof recovers each insertion from the jointly restored fields. The open seams shown belong to the switched configuration; internal and other incident edges are omitted.
 
@@ -528,7 +528,7 @@ Conditional on the reference root cluster $A$, the summed contribution of both c
 On a retained field output $z$ with probability $L_x(z,D')/b$, and fail with the remaining probability. This is legitimate because $L\le b$. It is local and covariant, and every successful input has its endpoint in a good root cluster of size at most $M'$. If $F'$ is the retained, unnormalized endpoint mass kernel, its row sum $b_0'$ satisfies $b_0'\ge b_0/2$, and $0\le F'\le F$ entrywise. Hence $$u'=b_0'/b\ge c'\pi/Q(k,M),\qquad
  r'=\lVert F'/b_0'\rVert\le2\lVert F/b_0\rVert\le2r^k.$$ The probabilities defining this rule are now fixed numbers. They can later be applied to percolation at another parameter without changing the rule, and its stated physical success conditions still hold. ◻
 
-*Proof of 4.3.* Choose $\xi>0$ so small that $$c_\xi=\frac{\beta+\xi+(s+\xi)(1+\xi)}{1-\xi}<1;$$ this is possible because $\beta+s<1$. By 4.4, start with $H>1$ and $M$ sufficiently large for the estimates below. For any fixed old map set $$t=U+(s+\xi)m,
+*Proof of Proposition 4.3.* Choose $\xi>0$ so small that $$c_\xi=\frac{\beta+\xi+(s+\xi)(1+\xi)}{1-\xi}<1;$$ this is possible because $\beta+s<1$. By Lemma 4.4, start with $H>1$ and $M$ sufficiently large for the estimates below. For any fixed old map set $$t=U+(s+\xi)m,
  \qquad a=\left\lceil C M^s\log M/u\right\rceil.$$ Choose $C$ large enough that $a\ge\max\{2,W/u\}$. For all sufficiently large $M$, uniformly in $0<u\le1$, the logarithmic factor and the rounding cost are absorbed by $\xi\log M$, giving $\log a\le t$.
 
 Only after fixing this old map and $a$ choose $n\in\mathcal N$ large, and put $k=\lfloor\log n/\log a\rfloor$. Then $k\to\infty$, $k=O(\log n)$, and $n\ge a^k\ge(W/u)^k$. The condition $kM\le n/2$ and all goodness and truncation thresholds eventually hold. Also $$k\log a\le\log n<(k+1)\log a\le(k+1)t.$$ By (4.9), $\pi\ge n^{-\beta}$, and the polynomial dependence of $Q(k,M)$ on $k$ for fixed $M$, we can make $n$ large enough that $$U'\le k(\beta+\xi)t,\qquad
@@ -537,7 +537,7 @@ Only after fixing this old map and $a$ choose $n\in\mathcal N$ large, and put $k
 
 ## Critical moments and susceptibility
 
-We first turn the local maps into a lower bound on the rate of growth of the susceptibility. Under the temporary assumption (4.1), 4.3 supplies maps on a fixed orbit $O$ with $$U=\log(1/u),\qquad m=\log M,\qquad H=\log(1/\lVert K\rVert),
+We first turn the local maps into a lower bound on the rate of growth of the susceptibility. Under the temporary assumption (4.1), Proposition 4.3 supplies maps on a fixed orbit $O$ with $$U=\log(1/u),\qquad m=\log M,\qquad H=\log(1/\lVert K\rVert),
  \qquad \frac{U+m}{H}\longrightarrow0.$$ The calculations with susceptibilities and second moments take place at $p<{p_c}$, where the preliminary estimates ensure their finiteness.
 
 **Lemma 5.1** (Maximal susceptibility in an intrinsic ball). *For a deterministic induced domain $D$, put $f_D(v)=\mathbb E_p\lvert C_v^D\rvert$ for $v\in D$, and $f_D(v)=0$ otherwise. Let $\mathcal B^D(v,M)$ be the vertices reachable from $v$ by an open path in $D$ of length at most the nonnegative integer $M$. If $v\in D$ and $0<p<{p_c}$, then $$\begin{equation}
@@ -562,7 +562,7 @@ If $v\notin B$ and $Z\in B$, take the first edge entering $B$ along a simple $\w
 
 *Proof.* The unconditional endpoint kernel has finite range and continuous entries as a function of $p$: its rule queries only finitely many edge bits, and its auxiliary randomization has a fixed law. Covariance makes its row sums constant on $O$. The absolute difference of two such kernels is invariant on $O\times O$, so (2.2) gives equal row and column sums. The finite range and the row–column norm bound therefore give operator-norm continuity. Dividing by the positive scalar $u_p\to u$ proves the assertions after shortening the interval. The kernel $K_p$ is stochastic and invariant, and hence has column sums one, although it need not be symmetric. The cap and connection conditions are properties of the accepted local patterns, so every success at $p$ still has a simple open path of length at most $M$ to its endpoint.
 
-Choose such a path on each success. If it avoids $A$, its endpoint lies in the intrinsic $M$-ball in $V\setminus A$. Thus 5.1 bounds its unconditional contribution to the endpoint potential by $\bigl(1+(1-p)M/p\bigr)F_A(v)$; this case is empty if $v\in A$. Endpoints in $A$ contribute zero. In the remaining case let $a\sim b$ be the last exit of the chosen path from $A$. Its terminal segment from $b$ to the endpoint $y$ lies in $V\setminus A$ and has length $l\le M$. Positive association with the event that this deterministic segment is open yields $$f_{V\setminus A}(b)
+Choose such a path on each success. If it avoids $A$, its endpoint lies in the intrinsic $M$-ball in $V\setminus A$. Thus Lemma 5.1 bounds its unconditional contribution to the endpoint potential by $\bigl(1+(1-p)M/p\bigr)F_A(v)$; this case is empty if $v\in A$. Endpoints in $A$ contribute zero. In the remaining case let $a\sim b$ be the last exit of the chosen path from $A$. Its terminal segment from $b$ to the endpoint $y$ lies in $V\setminus A$ and has length $l\le M$. Positive association with the event that this deterministic segment is open yields $$f_{V\setminus A}(b)
  \ge \mathbb E_p\bigl[\lvert C_y^{V\setminus A}\rvert;
                        \text{the segment is open}\bigr]
  \ge p^l f_{V\setminus A}(y).$$ Therefore $F_A(y)\le p^{-M}F_A(b)$. Since $\mathop{\mathrm{dist}}(v,a)\le M$, summing over all possible last exits bounds this contribution by $p^{-M}h_A(v)$. Divide the two bounds by $u_p$. Because $p\ge{p_c}/2$ and $u_p\ge u/2$, the first coefficient can be enlarged to a constant $Z\in[2,CM/u]$, and the second to a finite constant depending on the fixed map. This proves (5.2). ◻
@@ -575,7 +575,7 @@ Choose such a path on each success. If it avoids $A$, its endpoint lies in the i
 *Proof.* Assume (4.1), and define $$D(p)=\chi^{-2}\left[
        \sum_{b\sim o}\mathbb E_p(s_os_b;\ C_o\ne C_b)\right].$$ By (2.4), $(1-p)\chi'=\chi^2D(p)$. Our first goal is to prove, for every $\gamma>0$, that $D(p)\ge c_\gamma\chi^{-\gamma}$ when $p$ is sufficiently close to ${p_c}$. We will compare two bounds on the exterior potential reached by repeated endpoint-map steps: (5.2) bounds it above in terms of $D(p)$, while the small norm of $K_p$ bounds the contribution of endpoints in the root’s own cluster and hence leaves a positive exterior contribution.
 
-Fix a map and its interval as in 5.2. For $x\in O$, expose $A=C_x$ in an independent $p$-field, and use the possibly unnormalized expectation $$\widehat{\mathbb E}[G(A)]=\mathbb E_p\left[\frac{s_x}{\chi}G(C_x)\right].$$ For each fixed vertex $a$, exposure of the exact cluster $C_a$ leaves fresh exterior edges and hence gives $$\begin{align*}
+Fix a map and its interval as in Lemma 5.2. For $x\in O$, expose $A=C_x$ in an independent $p$-field, and use the possibly unnormalized expectation $$\widehat{\mathbb E}[G(A)]=\mathbb E_p\left[\frac{s_x}{\chi}G(C_x)\right].$$ For each fixed vertex $a$, exposure of the exact cluster $C_a$ leaves fresh exterior edges and hence gives $$\begin{align*}
  \widehat{\mathbb E}\left[\mathbf 1_{\{a\in A\}}
                          \sum_{b\sim a}F_A(b)\right]
  &=\chi^{-2}\sum_{b\sim a}
@@ -638,9 +638,9 @@ The next argument uses these moments without the temporary divergence assumption
  \tag{5.10}
 \end{equation}$$*
 
-*Proof.* Fix $0<a<1/2$. In a finite induced domain, fix a vertex $v$ and an integer $n\ge2$. Let $f$ indicate $\lvert C_v\rvert\ge n$. Independently mark every vertex with probability $1/n$, and let $g$ indicate that $C_v$ contains a mark. An algorithm deciding $g$ first reveals all marks and then explores the clusters of marked vertices. It queries an edge only if at least one endpoint belongs to a cluster containing a mark. By 5.3, restriction coupling, and monotonicity in $p\le{p_c}$, each vertex has this property with probability at most $$\mathbb E_p[1-(1-1/n)^{s_v}]
+*Proof.* Fix $0<a<1/2$. In a finite induced domain, fix a vertex $v$ and an integer $n\ge2$. Let $f$ indicate $\lvert C_v\rvert\ge n$. Independently mark every vertex with probability $1/n$, and let $g$ indicate that $C_v$ contains a mark. An algorithm deciding $g$ first reveals all marks and then explores the clusters of marked vertices. It queries an edge only if at least one endpoint belongs to a cluster containing a mark. By Proposition 5.3, restriction coupling, and monotonicity in $p\le{p_c}$, each vertex has this property with probability at most $$\mathbb E_p[1-(1-1/n)^{s_v}]
  \le\mathbb E_p\min(1,s_v/n)
- \le n^{-a}\mathbb E_p s_v^a\le C_a n^{-a}.$$ Thus every edge has revealment at most $2C_a n^{-a}$, uniformly in the domain, the root, and $p\le{p_c}$. Mark coordinates have zero influence on $f$. For an increasing Boolean edge function, its absolute resampling influence is exactly $2p(1-p)$ times the probability that the edge is pivotal. Writing $F(p)=\mathbb P_p(s_v\ge n)$, finite-product differentiation and 5.4 give $$\mathop{\mathrm{Cov}}(f,g)\le C_a n^{-a}\,2p(1-p)F'(p).$$ On the other hand, conditioning on the percolation configuration gives $$\mathop{\mathrm{Cov}}(f,g)
+ \le n^{-a}\mathbb E_p s_v^a\le C_a n^{-a}.$$ Thus every edge has revealment at most $2C_a n^{-a}$, uniformly in the domain, the root, and $p\le{p_c}$. Mark coordinates have zero influence on $f$. For an increasing Boolean edge function, its absolute resampling influence is exactly $2p(1-p)$ times the probability that the edge is pivotal. Writing $F(p)=\mathbb P_p(s_v\ge n)$, finite-product differentiation and Lemma 5.4 give $$\mathop{\mathrm{Cov}}(f,g)\le C_a n^{-a}\,2p(1-p)F'(p).$$ On the other hand, conditioning on the percolation configuration gives $$\mathop{\mathrm{Cov}}(f,g)
  \ge\bigl(1-(1-1/n)^n-C_a n^{-a}\bigr)F(p).$$ For all sufficiently large $n$, the factor in parentheses is bounded below by a positive constant. Since $2p(1-p)\le1/2$, we obtain $F'(p)\ge c_a n^a F(p)$ for $0<p\le{p_c}$. Multiplying by $\exp(-c_an^ap)$ shows that $\exp(-c_an^ap)F(p)$ is nondecreasing. Integrating up to ${p_c}$ therefore gives, including the case $F\equiv0$, $$\begin{equation}
  \mathbb P_p(s_v\ge n)
  \le C_a n^{-a}\exp\{-c_a({p_c}-p)n^a\}.
@@ -711,7 +711,7 @@ We will use the following square bound: $$\begin{equation}
    \mathbb P_p(o\leftrightarrow x',\ v\leftrightarrow y',\
                                       C_o\ne C_v)\right].$$ The two connections on this event have disjoint open witnesses, so BK bounds their probability by $T(o,x')T(v,y')$. Symmetry of $J$ and $T$ identifies the resulting sum with $\mathop{\mathrm{tr}}(JTJT)$. Because $J=T^2$, this is $a_6$. Finally, positivity of $T$ gives $T^6\le m_p^3T^3$ in quadratic-form order, which proves the remaining inequality after taking the trace.
 
-Choose $\alpha$ and $\epsilon_1$ as in 6.1. Split (6.5) according to whether the smaller terminal cluster has size less than $L$. For the part where $A$ is small, reroot one contact and expose $A=C_o$ with its internal bits and boundary. If $v\notin A$, its exterior cluster is fresh, so $$\mathbb E_p[k_J(A,C_v)\mid A\text{ and its exposure}]
+Choose $\alpha$ and $\epsilon_1$ as in Lemma 6.1. Split (6.5) according to whether the smaller terminal cluster has size less than $L$. For the part where $A$ is small, reroot one contact and expose $A=C_o$ with its internal bits and boundary. If $v\notin A$, its exterior cluster is fresh, so $$\mathbb E_p[k_J(A,C_v)\mid A\text{ and its exposure}]
  \le\sum_{y\in A}\sum_z J(y,z)T(v,z)
  =\sum_{y\in A}(T^3)(y,v).$$ The positive operator $T^3$ satisfies $$\lvert(T^3)(y,v)\rvert
  \le\sqrt{(T^3)(y,y)(T^3)(v,v)}\le c_\sigma a_3,$$ since every diagonal entry is bounded by $a_3/\min_i\sigma_i$. Consequently $$\mathcal D(k_e k_J\mathbf 1_{\{\lvert A\rvert<L\}})
@@ -784,7 +784,7 @@ Symmetry in the terminals follows directly from the pivotal condition; it does n
                 C_u^{D_w}\ne C_v^{D_w}.
  \end{split}$$ In particular, neither terminal belongs to $I_w$.*
 
-*Proof.* All bits specified by $Q_w$ are incident to $I_w$, and there are exactly $\ell_w$ specified open edges and $b_w$ specified closed edges. This proves independence and (7.3). On $Q_w$ each internal vertex has exactly the two corridor edges open. The resulting geometry is shown in 3. A simple connection using every corridor edge must traverse the whole corridor consecutively, with both terminals outside its interior. If the two exterior endpoint clusters coincide, there is an exterior bypass, so the corridor edges cannot all be pivotal. If the exterior clusters are distinct, the corridor is their only open link, so all of its edges are pivotal for every terminal pair in either displayed orientation. ◻
+*Proof.* All bits specified by $Q_w$ are incident to $I_w$, and there are exactly $\ell_w$ specified open edges and $b_w$ specified closed edges. This proves independence and (7.3). On $Q_w$ each internal vertex has exactly the two corridor edges open. The resulting geometry is shown in Figure 3. A simple connection using every corridor edge must traverse the whole corridor consecutively, with both terminals outside its interior. If the two exterior endpoint clusters coincide, there is an exterior bypass, so the corridor edges cannot all be pivotal. If the exterior clusters are distinct, the corridor is their only open link, so all of its edges are pivotal for every terminal pair in either displayed orientation. ◻
 
 **Figure 3:** A forced corridor and its two exterior legs. On the event that the entire corridor is pivotal for $x\leftrightarrow y$, its endpoints belong to distinct clusters in $D_w=V\setminus I_w$. The event $Q_w$ fixes only bits incident to $I_w$ and is independent of the exterior percolation. Dashed stubs represent closed blocker edges; they are schematic.
 
@@ -794,7 +794,7 @@ Symmetry in the terminals follows directly from the pivotal condition; it does n
  m_t\ge m_0-2t\rho^km_0^2.
 \end{equation}$$*
 
-*Proof.* Expand $-\partial_tT_t(x,y)$ as a nonnegative sum over templates and discard the factor $e^{-tN^V_{xy}}\le1$. By 7.3, the term for $w$ is at most $$\mu_u(w)\bigl(T_0(x,u)T_0(v,y)+T_0(x,v)T_0(u,y)\bigr).$$ Indeed the two exterior connections in each orientation belong to distinct clusters, so BK bounds their joint probability by the product of the corresponding full-graph connection probabilities. Add the discarded raw paths to this upper bound and sum over bases and endpoints. Each orientation gives $T_0P^kT_0$, since $P^k$ is symmetric. Integration from zero to $t$ proves the entrywise assertion. Domination by a nonnegative kernel gives $$\lVert T_0-T_t\rVert\le 2t\lVert T_0P^kT_0\rVert
+*Proof.* Expand $-\partial_tT_t(x,y)$ as a nonnegative sum over templates and discard the factor $e^{-tN^V_{xy}}\le1$. By Lemma 7.3, the term for $w$ is at most $$\mu_u(w)\bigl(T_0(x,u)T_0(v,y)+T_0(x,v)T_0(u,y)\bigr).$$ Indeed the two exterior connections in each orientation belong to distinct clusters, so BK bounds their joint probability by the product of the corresponding full-graph connection probabilities. Add the discarded raw paths to this upper bound and sum over bases and endpoints. Each orientation gives $T_0P^kT_0$, since $P^k$ is symmetric. Integration from zero to $t$ proves the entrywise assertion. Domination by a nonnegative kernel gives $$\lVert T_0-T_t\rVert\le 2t\lVert T_0P^kT_0\rVert
                   \le2t\rho^km_0^2.$$ The triangle inequality proves the norm assertion. In particular, no positive-semidefiniteness assertion for $T_t$ is used. ◻
 
 The norm estimate is one half of the comparison. We now state the corresponding lower bound on the rate at which the averaged row sum decreases. Let $\mathbb E_{\rm path}$ denote averaging over the type-weighted root $u=o$ and a length-$k$ $P$-path from $u$. Denote its endpoint by $v$, whether or not the path is retained as a template, and put $a_3=\mathop{\mathrm{tr}}(T_0^3)$.
@@ -836,7 +836,7 @@ For terminals in a cluster outside $A$, weighted connections before and after de
 \tag{7.8}
  \mathbb E_p\bigl(X_t^D(u)X_t^D(v);\ C_u^D\ne C_v^D\bigr)
  =\mathbb E_p\bigl[X_t^D(u)s_t^{D\setminus A}(v)\bigr].
-\end{equation}$$ Apply 7.6 inside this expectation and use $X_t^D(u)\le |A|$. For adjacent $a,z$, positive association with the event that their edge is open gives $pT_0(v,z)\le T_0(v,a)$. Hence $$\sum_{z\in\mathop{\mathrm{Nb}}[A]}T_0(v,z)
+\end{equation}$$ Apply Lemma 7.6 inside this expectation and use $X_t^D(u)\le |A|$. For adjacent $a,z$, positive association with the event that their edge is open gives $pT_0(v,z)\le T_0(v,a)$. Hence $$\sum_{z\in\mathop{\mathrm{Nb}}[A]}T_0(v,z)
  \le(1+d/p)\sum_{a\in A}T_0(v,a).$$ The three-arm estimate (2.1), summed over a third terminal, gives $$\begin{split}
  \mathbb E_p\bigl(|A|\mathbf 1_{\{a\in A\}}\bigr)
  &=\sum_y\mathbb P_p(u\leftrightarrow a,\ u\leftrightarrow y\text{ in }D)\\
@@ -853,13 +853,13 @@ For terminals in a cluster outside $A$, weighted connections before and after de
 
 If it lies in the $u$ cluster, every one of its edges is pivotal for the exterior connection $x\leftrightarrow u$. Otherwise an exterior $x$–$u$ path avoiding that edge, followed by the corridor and an exterior $v$–$y$ path, would give a global $x$–$y$ connection avoiding it. Its blockers remain closed or absent on restriction to $D_w$. Thus it is counted, with the same weight, in $N^{D_w}_{xu}$. The $v$ cluster gives $N^{D_w}_{vy}$ in the same way. This proves the bound. ◻
 
-*Proof of 7.5.* Expand the negative derivative of $\chi_t$ as the sum over the starting terminal, the other terminal, and all counted templates. Use the mass-transport identity (2.2) to move the root from the starting terminal to the template base. All terms are nonnegative, so this rearrangement is justified by Tonelli’s theorem. For each template retain only the orientation $x\in C_u^{D_w}$, $y\in C_v^{D_w}$. On $Q_w$ and this exterior event, 7.8 implies $$W_t^V(x,y)\ge
+*Proof of Proposition 7.5.* Expand the negative derivative of $\chi_t$ as the sum over the starting terminal, the other terminal, and all counted templates. Use the mass-transport identity (2.2) to move the root from the starting terminal to the template base. All terms are nonnegative, so this rearrangement is justified by Tonelli’s theorem. For each template retain only the orientation $x\in C_u^{D_w}$, $y\in C_v^{D_w}$. On $Q_w$ and this exterior event, Lemma 7.8 implies $$W_t^V(x,y)\ge
  e^{-tc_k}W_t^{D_w}(x,u)W_t^{D_w}(v,y).$$ Independence of $Q_w$ from the exterior and (7.3) replace its factor $c(w)$ by $\mu_u(w)$. After summing over $x,y$, we obtain $$-\chi_t'\ge e^{-tc_k}\mathbb E_{\rm path}\left[
  \mathbf 1_{\{\ell_w\ge3\}}
  \mathbb E_p\bigl(X_t^{D_w}(u)X_t^{D_w}(v);
-           C_u^{D_w}\ne C_v^{D_w}\bigr)\right].$$ Apply 7.7. For its nonnegative error kernel, adding discarded paths only increases the average, and $$\mathbb E_{\rm path}T_0^3(u,v)
+           C_u^{D_w}\ne C_v^{D_w}\bigr)\right].$$ Apply Lemma 7.7. For its nonnegative error kernel, adding discarded paths only increases the average, and $$\mathbb E_{\rm path}T_0^3(u,v)
  =[\sum_v P^k(o,v)T_0^3(v,o)]
- =\mathop{\mathrm{tr}}(P^kT_0^3)\le\rho^k\mathop{\mathrm{tr}}(T_0^3).$$ The last inequality uses the positive operator $T_0^3$ and the positive trace inequality of 2.8 for the self-adjoint operator $P^k$. It requires no commutation of $P$ with $T_0$. This proves (7.5). ◻
+ =\mathop{\mathrm{tr}}(P^kT_0^3)\le\rho^k\mathop{\mathrm{tr}}(T_0^3).$$ The last inequality uses the positive operator $T_0^3$ and the positive trace inequality of Lemma 2.8 for the self-adjoint operator $P^k$. It requires no commutation of $P$ with $T_0$. This proves (7.5). ◻
 
 The deletion error can be smaller at a vertex near a corridor endpoint than at the endpoint itself. The following comparison transfers the potential from that vertex back along a fixed path.
 
@@ -868,7 +868,7 @@ The deletion error can be smaller at a vertex near a corridor endpoint than at t
  s_t^D(b)\ge e^{-tlc_k}p^l s_t^D(z).
 \end{equation}$$*
 
-*Proof.* Let $F$ be the event that this fixed path is open. On $F$ and on a connection from $z$ to $y$, there is also a connection from $b$ to $y$. Templates counted for the latter connection whose retained paths use an edge of the fixed path have total weight at most $lc_k$, by (7.1). For any other counted template, every retained edge is pivotal for $z\leftrightarrow y$: a $z$–$y$ bypass, concatenated with the fixed $b$–$z$ path, would otherwise give a $b$–$y$ bypass. Its blocker condition is unchanged. Thus, on $F$, $$W_t^D(b,y)\ge e^{-tlc_k}W_t^D(z,y).$$ Both $\mathbf 1_F$ and $W_t^D(z,y)$ are increasing functions of the percolation bits, by 7.2. Positive association and $\mathbb P_p(F)=p^l$ give $$\mathbb E_pW_t^D(b,y)
+*Proof.* Let $F$ be the event that this fixed path is open. On $F$ and on a connection from $z$ to $y$, there is also a connection from $b$ to $y$. Templates counted for the latter connection whose retained paths use an edge of the fixed path have total weight at most $lc_k$, by (7.1). For any other counted template, every retained edge is pivotal for $z\leftrightarrow y$: a $z$–$y$ bypass, concatenated with the fixed $b$–$z$ path, would otherwise give a $b$–$y$ bypass. Its blocker condition is unchanged. Thus, on $F$, $$W_t^D(b,y)\ge e^{-tlc_k}W_t^D(z,y).$$ Both $\mathbf 1_F$ and $W_t^D(z,y)$ are increasing functions of the percolation bits, by Lemma 7.2. Positive association and $\mathbb P_p(F)=p^l$ give $$\mathbb E_pW_t^D(b,y)
  \ge e^{-tlc_k}\mathbb E_p[\mathbf 1_FW_t^D(z,y)]
  \ge e^{-tlc_k}p^l\mathbb E_pW_t^D(z,y).$$ Summation over $y$ proves (7.10). ◻
 
@@ -896,7 +896,7 @@ We first record a smoothing bound which does not involve $\lVert T_0\rVert$. It 
  \le c_\sigma\lVert P^{2l}\rVert\mathop{\mathrm{tr}}(T_0)
  =c_\sigma\rho^{2l}.$$ This argument uses no commutation between $P$ and $T_0$. ◻
 
-*Proof of 8.1.* Let $L_{\mathrm{type}}$ and $c_*>0$ be such that every transition probability of the finite type chain at every time $L\ge L_{\mathrm{type}}$ is at least $c_*$. The same $c_*$ works for all types and will therefore remain fixed as $J$ varies.
+*Proof of Lemma 8.1.* Let $L_{\mathrm{type}}$ and $c_*>0$ be such that every transition probability of the finite type chain at every time $L\ge L_{\mathrm{type}}$ is at least $c_*$. The same $c_*$ works for all types and will therefore remain fixed as $J$ varies.
 
 ##### The labeled experiment.
 
@@ -904,7 +904,7 @@ For an integer $J$ to be chosen, take a geodesic segment $\gamma=(\gamma_{-J},\l
 
 Fix $u\in O_0$ and put $L=k-2J\ge L_{\mathrm{type}}$. Sample $g$ uniformly among segments with $g_0=u$. Follow its positive half from $u$ to $g_J$, then run a middle $P$-walk $\eta$ of length $L$ conditioned to end in $O_J$. Its conditioning probability $$q_L=P^L(a,O_J),\qquad a\in O_J,$$ is constant on $O_J$ and is at least $c_*$. Given $\eta$, sample $h$ uniformly among segments with $h_J=\eta_L$, and follow $(h_J,h_{J-1},\ldots,h_0)$ to $v=h_0$. The resulting raw path $w$ has length $k$.
 
-Independently, after these choices, take ordinary $P$-walks $\alpha$ and $\beta$ of a common length $m$ from $g_{-J}$ and $h_{-J}$. Prepend the corresponding negative segment to each walk. These are the two candidate escapes, of length $J+m$; see 4.
+Independently, after these choices, take ordinary $P$-walks $\alpha$ and $\beta$ of a common length $m$ from $g_{-J}$ and $h_{-J}$. Prepend the corresponding negative segment to each walk. These are the two candidate escapes, of length $J+m$; see Figure 4.
 
 **Figure 4:** The anchored path experiment. The blue raw path has a prescribed prefix, a reversible middle walk, and a prescribed suffix. The two orange escapes use the opposite halves of the same geodesic segments and walk tails that, conditional on $g,\eta,h$, are independent ordinary $P$-walks before avoidance is imposed. Reversing the middle walk and exchanging the two segments and escape tails gives the reversed raw-path law after transport on the center orbit. Avoidance is tested against the raw path; the escapes may intersect each other. Loop-erasing either escape keeps it outside the corridor interior.
 
@@ -963,11 +963,11 @@ Conditional on $g$, the first escape is independent of the middle and $h$. Its d
 
 Choose $J$ so large that $2E_J\le1/8$, and then choose $L_0\ge L_{\mathrm{type}}$ so large that $(2F_J+C_0)\rho^{L_0}\le1/8$. For every $L\ge L_0$ and every $m$, with probability at least $3/4$ both candidate escapes avoid every raw path vertex other than their respective starting vertices, and $\mathop{\mathrm{dist}}(u,v)\ge3$. The escapes need not avoid each other. This choice order is valid because no anchor-count factor occurs in (8.6).
 
-Avoidance will keep the escape paths inside $D_w$. It remains to choose their endpoints so that the deletion error in 7.6 is small. For this we use the smoothing bound before imposing avoidance.
+Avoidance will keep the escape paths inside $D_w$. It remains to choose their endpoints so that the deletion error in Lemma 7.6 is small. For this we use the smoothing bound before imposing avoidance.
 
 ##### Testing the potentials.
 
-Set $\lambda=-\log\rho>0$, choose $C_1$ with $\lambda C_1>1$, and put $m=\lceil C_1\log((k+1)R)\rceil$. Conditional on $g,\eta,h$, and *before imposing any avoidance event*, the two tails are independent ordinary $P$-walks. Their terminal vertices $Z_1,Z_2$ therefore satisfy, by 8.2 and $\lvert\mathop{\mathrm{Nb}}[I_w]\rvert\le(d+1)(k+1)$, $$\mathbb E\left[\sum_{b\in\mathop{\mathrm{Nb}}[I_w]}T_0(Z_i,b)\,\middle|\,g,\eta,h\right]
+Set $\lambda=-\log\rho>0$, choose $C_1$ with $\lambda C_1>1$, and put $m=\lceil C_1\log((k+1)R)\rceil$. Conditional on $g,\eta,h$, and *before imposing any avoidance event*, the two tails are independent ordinary $P$-walks. Their terminal vertices $Z_1,Z_2$ therefore satisfy, by Lemma 8.2 and $\lvert\mathop{\mathrm{Nb}}[I_w]\rvert\le(d+1)(k+1)$, $$\mathbb E\left[\sum_{b\in\mathop{\mathrm{Nb}}[I_w]}T_0(Z_i,b)\,\middle|\,g,\eta,h\right]
  \le C(k+1)\rho^m,\qquad i=1,2.$$ Here the loop-erased interior is defined whether or not its length is at least three. Markov’s inequality bounds the sum of the two potential failure probabilities by $$\begin{equation}
  2C\tau^{-1}R(k+1)\rho^m
  \le 2C\tau^{-1}((k+1)R)^{1-\lambda C_1}.
@@ -982,7 +982,7 @@ Project this successful event onto raw paths admitting these witnesses. By (8.5)
 
 We combine the preceding estimates to prove the critical operator bound. The argument fixes all path constants before choosing the subcritical parameter and the deformation time. We then transfer the bound to an interval above criticality and prove the simultaneous cluster assertion.
 
-*Proof of 2.6.* Suppose that the critical connection kernel $T_{{p_c}}$ is unbounded. Put $p_0={p_c}/2$. For $p_0\le p<{p_c}$, use the corridor notation $$\delta={p_c}-p,\qquad S=\log(1/\delta),\qquad
+*Proof of Theorem 2.6.* Suppose that the critical connection kernel $T_{{p_c}}$ is unbounded. Put $p_0={p_c}/2$. For $p_0\le p<{p_c}$, use the corridor notation $$\delta={p_c}-p,\qquad S=\log(1/\delta),\qquad
  m_0=\lVert T_p\rVert,\qquad R=\frac{\chi_0^+}{m_0}\ge1,
  \qquad a_3=\mathop{\mathrm{tr}}(T_p^3).$$ Sprinkling (2.5) with $a=\delta/(1-p)$ would bound $T_{{p_c}}$ if $ad m_0<1$. The assumed unboundedness, together with (5.10) and (6.4), therefore gives $$\begin{equation}
  m_0\ge\frac{1-p}{d\delta},\qquad
@@ -1000,7 +1000,7 @@ We combine the preceding estimates to prove the critical operator bound. The arg
 *Proof.* Connectedness and the finite number of vertex types give an integer $L_f$ such that every vertex is within distance $L_f$ of every vertex orbit. For fixed $t$, choose an orbit on which $s_t^V$ is maximal and a simple path of length at most $L_f$ from $z$ to that orbit. Equation (7.10), with $p\ge p_0$, gives $$s_t^V(z)\ge e^{-L_f}p_0^{L_f}\max_x s_t^V(x)
  \ge e^{-L_f}p_0^{L_f}\chi_t.$$ Thus $c_f=e^{-L_f}p_0^{L_f}$ is admissible. ◻
 
-Fix $0<\tau<c_f/(4c_\sigma)$ and the constants of 8.1 for this value of $\tau$. They are now fixed throughout the limit $p\uparrow{p_c}$. Since $j\le J+1+C_1\log((k+1)R)$, there are fixed constants $c>0$ and $C_2>0$ such that $$\begin{equation}
+Fix $0<\tau<c_f/(4c_\sigma)$ and the constants of Lemma 8.1 for this value of $\tau$. They are now fixed throughout the limit $p\uparrow{p_c}$. Since $j\le J+1+C_1\log((k+1)R)$, there are fixed constants $c>0$ and $C_2>0$ such that $$\begin{equation}
  p^{2j}\ge c(kR)^{-C_2}\qquad(k\ge k_0,\ R\ge1).
  \tag{9.3}
 \end{equation}$$ For example, one may take $C_2=2C_1\log(1/p_0)$ and $c=p_0^{2(J+1)}2^{-C_2}$.
@@ -1025,7 +1025,7 @@ Consider the deformation with these values of $p,k$, on $0\le t\le t_*$. Equatio
  \tag{9.5}
 \end{equation}$$ The second inequality uses the row-sum bound $m_t\le c_\sigma\chi_t$; it requires no positivity of $T_t$ as an operator.
 
-For a selected raw path in 8.1, let $z$ be either of its two escape endpoints. By (7.6), (8.1), (9.2), and (9.5), $$\begin{split}
+For a selected raw path in Lemma 8.1, let $z$ be either of its two escape endpoints. By (7.6), (8.1), (9.2), and (9.5), $$\begin{split}
  s_t^{D_w}(z)
  &\ge c_f\chi_t-\chi_0^+\frac{\tau}{R}
   =c_f\chi_t-\tau m_0\\
@@ -1046,9 +1046,9 @@ For a selected raw path in 8.1, let $z$ be either of its two escape endpoints. B
  \tag{9.7}
 \end{equation}$$ The differentiability and domination established for the deformation justify integration. Since $\chi_t>0$, it yields $$\frac1{\chi_{t_*}}
  \ge c_2(kR)^{-C_2}t_*
- =\frac{c_2(kR)^2}{m_0}.$$ But (9.5) gives $1/\chi_{t_*}\le2c_\sigma/m_0$. These inequalities are incompatible with $kR\to\infty$. Thus $T_{{p_c}}$ is bounded, proving 2.6. ◻
+ =\frac{c_2(kR)^2}{m_0}.$$ But (9.5) gives $1/\chi_{t_*}\le2c_\sigma/m_0$. These inequalities are incompatible with $kR\to\infty$. Thus $T_{{p_c}}$ is bounded, proving Theorem 2.6. ◻
 
-The next elementary endpoint lemma records the equivalence between critical boundedness and the uniform subcritical formulation in 1.1.
+The next elementary endpoint lemma records the equivalence between critical boundedness and the uniform subcritical formulation in Theorem 1.1.
 
 **Lemma 9.2** (Monotone passage to an endpoint). *Let $G$ be an infinite locally finite graph, let $p_*\in(0,1]$, and let $T_p(x,y)=\mathbb P_p(x\leftrightarrow y)$ be its Bernoulli bond connection kernels. Then $T_{p_*}$ is bounded on counting-measure $\ell^2(V)$ if and only if $\sup_{0\le p<p_*}\lVert T_p\rVert_{2\to2}<\infty$. In that case the supremum equals $\lVert T_{p_*}\rVert_{2\to2}$.*
 
@@ -1071,19 +1071,19 @@ Every infinite $p_1$-cluster after the modification contains an infinite $p_1$-c
 
 On this single event, choose an infinite $p_1$-cluster in each of infinitely many distinct counted $p_2$-clusters. For every $p\in[p_1,p_2]$, their containing $p$-clusters are infinite and remain distinct because their $p_2$-clusters are distinct. This proves the simultaneous assertion. ◻
 
-*Proof of 1.1.* First suppose $G$ is simple. If $\mathop{\mathrm{Aut}}(G)$ is unimodular, 2.6 gives $\lVert T_{{p_c}}\rVert<\infty$. Since ${p_c}<1$, sprinkling (2.5) at $p={p_c}$ with any sufficiently small $a>0$ gives a bounded connection kernel at ${p_c}+(1-{p_c})a>{p_c}$. Thus ${p_c}<{p_{2\to 2}}$.
+*Proof of Theorem 1.1.* First suppose $G$ is simple. If $\mathop{\mathrm{Aut}}(G)$ is unimodular, Theorem 2.6 gives $\lVert T_{{p_c}}\rVert<\infty$. Since ${p_c}<1$, sprinkling (2.5) at $p={p_c}$ with any sufficiently small $a>0$ gives a bounded connection kernel at ${p_c}+(1-{p_c})a>{p_c}$. Thus ${p_c}<{p_{2\to 2}}$.
 
-If $\mathop{\mathrm{Aut}}(G)$ is nonunimodular, 2.5 supplies both critical boundedness and the strict operator gap. In either case, 2.4 yields ${p_c}<{p_{2\to 2}}\le{p_u}$.
+If $\mathop{\mathrm{Aut}}(G)$ is nonunimodular, Proposition 2.5 supplies both critical boundedness and the strict operator gap. In either case, Lemma 2.4 yields ${p_c}<{p_{2\to 2}}\le{p_u}$.
 
-If loops or parallel edges are allowed, use the simple subdivision $H$ from 2.1. Infinite-cluster counts in $H$ at parameter $t$ agree with those in $G$ at parameter $t^2$, so ${p_c}(H)^2={p_c}(G)$. Moreover, on the old vertex set, $$T^H_t\big|_{V(G)\times V(G)}=T^G_{t^2}.$$ Compression of a bounded operator to this coordinate subspace is bounded. Applying the simple-graph result to $H$ therefore gives boundedness of $T^G_{{p_c}(G)}$ and of $T^G_p$ at some $p>{p_c}(G)$. The inequality ${p_{2\to 2}}(G)\le{p_u}(G)$ again follows from 2.4. This covers the full graph class in the statement.
+If loops or parallel edges are allowed, use the simple subdivision $H$ from Lemma 2.1. Infinite-cluster counts in $H$ at parameter $t$ agree with those in $G$ at parameter $t^2$, so ${p_c}(H)^2={p_c}(G)$. Moreover, on the old vertex set, $$T^H_t\big|_{V(G)\times V(G)}=T^G_{t^2}.$$ Compression of a bounded operator to this coordinate subspace is bounded. Applying the simple-graph result to $H$ therefore gives boundedness of $T^G_{{p_c}(G)}$ and of $T^G_p$ at some $p>{p_c}(G)$. The inequality ${p_{2\to 2}}(G)\le{p_u}(G)$ again follows from Lemma 2.4. This covers the full graph class in the statement.
 
-Finally choose ${p_c}<p_1<p_2<1$ with $T_{p_2}$ bounded, which the strict operator gap permits. 9.3 supplies the claimed simultaneous nonempty interval of infinitely many infinite clusters. The equality of the uniform subcritical and critical norms is 9.2, completing the proof. ◻
+Finally choose ${p_c}<p_1<p_2<1$ with $T_{p_2}$ bounded, which the strict operator gap permits. Proposition 9.3 supplies the claimed simultaneous nonempty interval of infinitely many infinite clusters. The equality of the uniform subcritical and critical norms is Lemma 9.2, completing the proof. ◻
 
 ## Consequences of the operator theorem
 
 We now prove Corollary 1.3. The two parts of the connection-operator conclusion play related but distinct roles. Boundedness at criticality makes the triangle diagram finite, bringing the standard mean-field theory into play. The strict interval of operator boundedness above ${p_c}$ gives exponential two-point decay there and supplies the stronger input used for the extrinsic-radius law.
 
-*Proof of Corollary 1.3.* For every graph in the corollary, 1.1 makes $T_{{p_c}}$ a bounded operator on counting-measure $\ell^2(V)$. Tonelli’s theorem identifies its nonnegative matrix product with the triangle sum. If $\delta_v$ is the unit vector at $v$, then $$\nabla_{{p_c}}(v)
+*Proof of Corollary 1.3.* For every graph in the corollary, Theorem 1.1 makes $T_{{p_c}}$ a bounded operator on counting-measure $\ell^2(V)$. Tonelli’s theorem identifies its nonnegative matrix product with the triangle sum. If $\delta_v$ is the unit vector at $v$, then $$\nabla_{{p_c}}(v)
  =\langle\delta_v,T_{{p_c}}^{3}\delta_v\rangle
  \le\lVert T_{{p_c}}^{3}\rVert_{2\to2}
  \le\lVert T_{{p_c}}\rVert_{2\to2}^{3}.$$ This proves (1.1). The same implication is recorded in (Hutchcroft 2020d, sec. 1).
@@ -1105,7 +1105,7 @@ The definition of ${p_{\exp}}$ above is equivalent to that in (Hutchcroft 2020d,
  2\lVert T_p\rVert_{2\to2}
  \exp\left(-\frac{\mathop{\mathrm{dist}}_G(x,y)}
                  {e\lVert T_p\rVert_{2\to2}}\right)
- \qquad(x,y\in V).$$ At $p=0$ the off-diagonal connection probabilities vanish. Together with ${p_c}<{p_{2\to 2}}$ from 1.1, this proves (1.7) and (1.8) for simple graphs.
+ \qquad(x,y\in V).$$ At $p=0$ the off-diagonal connection probabilities vanish. Together with ${p_c}<{p_{2\to 2}}$ from Theorem 1.1, this proves (1.7) and (1.8) for simple graphs.
 
 ##### Subdivision and transfer of the laws.
 
