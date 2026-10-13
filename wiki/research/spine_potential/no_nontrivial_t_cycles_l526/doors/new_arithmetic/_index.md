@@ -5,8 +5,8 @@ desc: |
   prove whole method families can never exclude a nontrivial
   cycle -- what remains must consume Delta > 0; the named next
   stratum is the two-defect corner/straddle word family above the
-  closed area-1 shell (historically misnamed "four-term S-unit"; the
-  collapsed object is three monomials), which L576's open row
+  closed area-1 shell (the collapsed object is three monomials, not a
+  four-term S-unit equation), which L576's open row
   proposes to close at candidate.
 tags: []
 sources: []
@@ -42,9 +42,9 @@ locked-block exclusion
 ([[theory/g0_cycles/L368_locked_block_exclusion/_index|L368]]) and the
 area-1 shell at every convergent level
 ([[theory/g0_cycles/L372_area1_shell/_index|L372]]) -- the next word
-stratum is the two-defect corner/straddle family (L372's clause (ii)
-calls it "4-term S-unit", a historical misnomer: the collapsed object
-is three monomials, five with the unit conductor expanded). Its
+stratum is the two-defect corner/straddle family of L372's clause (ii)
+(the collapsed object is three monomials, five with the unit conductor
+expanded, not a four-term S-unit equation). Its
 two-distinct-unit-defect component carries a repaired
 candidate proof at every convergent level j >= 4 on
 [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]]'s

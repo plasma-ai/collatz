@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-13T19:20:38Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors
@@ -34,8 +34,8 @@ battery, all exact at toy scale.
 prove whole method families can never exclude a nontrivial
 cycle -- what remains must consume Delta > 0; the named next
 stratum is the two-defect corner/straddle word family above the
-closed area-1 shell (historically misnamed "four-term S-unit"; the
-collapsed object is three monomials), which L576's open row
+closed area-1 shell (the collapsed object is three monomials, not a
+four-term S-unit equation), which L576's open row
 proposes to close at candidate.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/recorded_ideation_kills_corner/_index|recorded_ideation_kills_corner/]]: Walled door: recorded ideation kills targeting the cycle corner --
