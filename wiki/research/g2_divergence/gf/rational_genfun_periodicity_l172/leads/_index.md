@@ -128,7 +128,7 @@ dichotomy plus the finite-singularity property of holonomic functions
 discharges the mt2 target on the radius-1 stratum of F_n, scoping the
 Rubel gate to the D2 stratum only -- exactly where mt2's fence
 concedes no leverage. All four sources are tier-0 literature context;
-van der Poorten-Shparlinski 1996 is carded on its card, and the other
+van der Poorten-Shparlinski 1996 is carded, and the other
 three are held nowhere on the shelves. The lead's recorded upgrade is
 the iff-chain mint with the holonomic leg, the shelf acquisition of
 the open PDFs, and the mt2 fence annotation.

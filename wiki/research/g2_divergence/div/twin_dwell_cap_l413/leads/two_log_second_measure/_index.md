@@ -160,7 +160,7 @@ best-approximation floor the upgrade welds across the strip the
 table does not cover]]; the linear-forms shelf cards read for what
 is held and what is not. The LMN 1995 and Gouillon 2006 bounds
 themselves are tier-0 literature context -- cited in prose above,
-consumed by nothing; Gouillon 2006 is carded on its card, LMN 1995
+consumed by nothing; Gouillon 2006 is carded, LMN 1995
 nowhere.
 
 **What would upgrade it.** Derive the certified (2, 3)

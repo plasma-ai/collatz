@@ -3,7 +3,7 @@ name: research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_cond
 desc: |
   Source-level frontier at prime-power conductors, corrected at
   inventory level: the Shparlinski 2014 prime-power paper exists and
-  is carded on its card, claims checked; the 1999 Konyagin-Shparlinski
+  is carded, claims checked; the 1999 Konyagin-Shparlinski
   book carries no pointwise short-window
   prime-power statement; the p = 3, k growing, full-index regime is
   Korobov's, all equidistribution (enemy direction). The one pointwise
@@ -73,7 +73,7 @@ by lifting-the-exponent; Chim (J. Number Theory 266 (2025), 295–349;
 toward B (Theorem 2.1, page 299, states H where Bugeaud–Laurent have
 H², so with this display's B the gain is to the size of B, not to
 log B), extending the floor's reach past the Korobov ceiling. (Caution:
-the copy was read on the card (the publisher's open-access PDF, claims
+the paper is carded (its card records the publisher's open-access PDF, claims
 checked there for Theorem 2.1, pages 298–299), and the consumers
 disagree on the cap's shape — C(p) log max(A, K) on L219's
 chim_wild_prime_cap lead against C(p) log A log K on

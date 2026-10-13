@@ -133,7 +133,7 @@ claim's Lemma A and growth-free steps
 ([_proof.md](../../../../../../theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof.md)); L180's wall theorems at their
 recorded standing. The four literature sources are tier-0 context --
 cited in prose above, consumed by nothing; van der Poorten-Shparlinski
-1996 is carded on its card, the other three are held nowhere.
+1996 is carded, the other three are held nowhere.
 
 **What would upgrade it.** Mint the parity-series iff-chain row --
 the probe door's named first increment -- with the holonomic leg

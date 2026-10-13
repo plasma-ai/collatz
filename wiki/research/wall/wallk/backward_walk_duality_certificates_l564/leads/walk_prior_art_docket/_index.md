@@ -114,7 +114,7 @@ the 3x+1 Conjecture in any immediate way" is a quotable fence for
 weighing conjugacy-flavored attacks.
 
 **What would sharpen it.** A proof-level read of the Banerji primary,
-carded on its card and claims checked there (pages 473–483); the
+carded, with claims checked on its card (pages 473–483); the
 Wirsching DM148 check (the
 one completeness-neighbor check still owed above); and source
 confirmation of the far-side attribution details carried at hedge

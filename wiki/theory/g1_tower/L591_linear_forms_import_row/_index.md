@@ -329,7 +329,8 @@ statement: |
 
   ## Sources and provenance
 
-  The three sources are carded in the library, each with its provenance line: `ddamulira_luca_rakotomalala_2017_matveev_carrier`
+  The three sources are carded in the library, each with its provenance
+  line: `ddamulira_luca_rakotomalala_2017_matveev_carrier`
   (arXiv 1707.07229v1), `de_weger_1989_algorithms_diophantine_equations`
   (CWI Tract 65), and `bugeaud_laurent_1996_padic_distance_powers` (the
   author copy).  `python3 evidence/main.py` runs every
@@ -453,9 +454,11 @@ L381's carry ledger (`_proof.md`, Lemma D2(iv)) makes `c'` a sum of
 Palojärvi–Seppälä "the modern Yu-line bench" to a p-adic bench by Padé
 approximation compared with Yu's bounds, as the paper's abstract and
 Appendix A.2 (page 30) state and its library card records. On 2026-10-13 the
-statement's three legs were corrected from calling their carriers "held" to
-"read", when the library stopped holding the three papers' files, since no
-license on record permits their redistribution.
+statement's sources paragraph was corrected from "The three source files are
+held on their library cards" to "The three sources are carded in the
+library", and its three legs from calling their carriers "held" to "read",
+when the library stopped holding the three papers' files, since no license on
+record permits their redistribution.
 
 ## Roadmap
 

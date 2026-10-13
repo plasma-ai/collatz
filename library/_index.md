@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-13T07:26:35Z
+updated: 2026-10-13T11:13:58Z
 ---
 
 # library
@@ -829,7 +829,7 @@ chapter file paginated 40-97: balanced words, Theorem 2.1.5 (Sturmian
 iff balanced aperiodic), mechanical words, Theorem 2.1.13 (Sturmian
 iff balanced aperiodic iff irrational mechanical) with Lemmas
 2.1.14-2.1.15, Proposition 2.1.18 (one factor set per slope). The
-complexity theorem is chapter 1's Theorem 1.3.13, carried beside it, unread;
+complexity theorem is chapter 1's Theorem 1.3.13, unread;
 no recurrence function here.
 
 [[lyons_peres_2016_probability_trees_networks/_index|lyons_peres_2016_probability_trees_networks/]]: Lyons and Peres: branching, cutsets, electrical networks, and random walks on trees.

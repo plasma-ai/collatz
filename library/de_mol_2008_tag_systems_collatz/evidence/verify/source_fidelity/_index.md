@@ -52,8 +52,8 @@ Only PDF file pages **1, 2, 5, 6, 7 and 8** were admitted. The
 displayed, actually read and assessed. The reviewer read both source accounts
 and the entire slice, generated its own page images and page-limited text aids,
 and used the images for decisive symbols and layout. Those images and text aids
-are not retained; they are reproducible from the held PDF with the recorded
-commands. Full-page context reading does not verify the proofs or other
+are not retained; they are reproducible with the recorded commands from a copy
+of the PDF, which the library no longer holds. Full-page context reading does not verify the proofs or other
 results appearing on those pages.
 
 ## Findings and disposition
@@ -117,8 +117,9 @@ uv run --no-sync python library/de_mol_2008_tag_systems_collatz/evidence/main.py
 
 This checks that the retained files are present and that the scope metadata
 agree across records. It performs no mathematical verification. For a fresh
-literal comparison, use the held PDF and the clause locators. The report gives
+literal comparison, use a copy of the PDF, which the library no longer holds,
+and the clause locators. The report gives
 Poppler 26.07.0 commands for one selected page at a time; direct their outputs
 to a directory outside the repository. Those commands name the PDF at its
-delivered input path, which is not retained; substitute the held PDF on the
-source card.
+delivered input path, which is not retained; substitute the path of that
+copy.

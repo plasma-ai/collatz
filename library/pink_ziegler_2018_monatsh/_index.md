@@ -128,7 +128,7 @@ p^f − 1", so the preprint corroborates the Corollary 1 form of L591's
 constants; whether the authors' statement is verbatim to
 Bugeaud–Laurent's print is a question for the
 [[bugeaud_laurent_1996_padic_distance_powers/_index|Bugeaud–Laurent
-card]], which holds the primary; and "the same thesis" is the Chim
+card]], which records the primary; and "the same thesis" is the Chim
 thesis, not held. No claim consumes this paper.
 
 **Read status: claims checked, preprint only.** Displays (7) and (8) with

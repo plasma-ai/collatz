@@ -78,8 +78,8 @@ counting law with tiny constants, independent of Leg 1's import.
 - Pure-3-power types (`m = 3^σ, m' = 3^τ`) die from certified
   linear-form measures alone, by either of two displays with their
   sources kept honest: Rhin's raw Proposition
-  `|u0 + u1·ln2 + u2·ln3| >= H^{−13.3}` — the shelf primary
-  `library/rhin_1987_pade_effective_measures/rhin_1987_pade_effective_measures.pdf`;
+  `|u0 + u1·ln2 + u2·ln3| >= H^{−13.3}` — the shelf primary on
+  [[../library/rhin_1987_pade_effective_measures/_index|the Rhin card]];
   the raw form is provenance on
   [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]'s page, not its
   claim statement, and past `D ≈ 163` (certified between 55 and 300) the

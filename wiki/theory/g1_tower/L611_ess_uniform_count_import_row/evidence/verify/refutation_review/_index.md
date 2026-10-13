@@ -3,9 +3,9 @@ name: theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutati
 desc: |
   The retained record of L611's independent post-repair verification as of
   2026-07-30, from git history: the reviewer's report on the five-row batch
-  (L611 third; verdict refutation-failed) with its disjoint L611 leg, run
-  sheet and inputs, and the separately spawned grader's grade (PASS, tier
-  1 under five refiling conditions, met here); the author's node's earlier
+  (L611 third; verdict refutation-failed) with its run sheet and disjoint
+  L611 leg, and the separately spawned grader's grade (PASS, tier 1 under
+  five refiling conditions, met at filing); the author's node's earlier
   booking recorded as void, the parent node's non-author countersign
   retained; a fresh grader ruled the read-set exposure immaterial.
 tags: []
@@ -240,7 +240,9 @@ three PDFs nor the three extractions are held any longer, since no license on
 record permits the redistribution of the three papers; a rerun first extracts
 each paper's text the same way from a copy of its PDF, into this folder under
 those names or at paths passed with `--ess-text`, `--carrier-text` and
-`--eg-text`. From the repository root:
+`--eg-text`. On 2026-10-13 a declaration marking the leg historical, as of the
+text of 2026-09-18, was added to its provenance block, since its inputs are no
+longer in the tree. From the repository root:
 
 ```sh
 python3 wiki/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/verify_l611_repair.py

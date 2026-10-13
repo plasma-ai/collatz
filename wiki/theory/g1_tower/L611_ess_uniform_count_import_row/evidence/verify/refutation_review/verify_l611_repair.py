@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-09-18
 # Provenance: copied whole from
 # .fractal/<the reviewer's node>/harness/verify_l611_repair.py as it stood
 # on 2026-07-31 (a runtime record no longer in the tree), the reviewer's
@@ -7,11 +8,14 @@
 # and the DEFAULTS table, which resolved the reviewer's runtime folder
 # relative to the current directory and now resolves the repository root
 # from this file's own location: the card is read from the repository and
-# the `pdftotext -layout` extractions of the three held PDFs are read from
-# this folder, where they are filed. On 2026-10-03 the digest comparison of
-# the three PDFs (three `*_pdf_digest` checks against copied values) was
-# removed: the library cards hold the PDFs by path and Git LFS guarantees
-# their bytes. The six text and arithmetic checks are unchanged.
+# the `pdftotext -layout` extractions of the three PDFs from this folder,
+# where they were filed until 2026-10-13, when they left the tree with the
+# PDFs, since no license on record permits the papers' redistribution; the
+# leg is therefore historical, and a rerun first extracts them again. On
+# 2026-10-03 the digest comparison of the three PDFs (three `*_pdf_digest`
+# checks against copied values) was removed: the library cards then held the
+# PDFs by path and Git LFS guaranteed their bytes. The six text and
+# arithmetic checks are unchanged.
 # Rerun from the repository root:
 #   python3 wiki/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/verify_l611_repair.py
 # Green prints `checks: 9/9` and `RESULT PASS` with exit code 0;

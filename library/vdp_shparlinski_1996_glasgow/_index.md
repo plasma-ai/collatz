@@ -111,7 +111,7 @@ it as "quoted as Theorem 1.2 in Bell–Chen 2017" — Bell and Chen's
 numbering, not this paper's, which prints the statement as Lemma 1 and
 its main result as an unnumbered THEOREM; the lead's upgrade condition
 asks for "the Glasgow paper's internal statement number pinned against
-the PDF read", which this card supplies. The
+the PDF", which this card supplies. The
 [[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lane_hardening_pass/_index|lane_hardening_pass
 lead]] composes the same reading into its holonomic leg, and the folder
 pages

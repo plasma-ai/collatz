@@ -38,11 +38,11 @@ The journal version is not held; its pagination and theorem numbering were not
 compared with the file read. The copy read is the arXiv preprint
 [arXiv:1405.0982v1](https://arxiv.org/abs/1405.0982v1) [math.GR], deposited 5
 May 2014, 16 pages, fetched from https://arxiv.org/pdf/1405.0982v1 with its
-arXiv record, TeX source and rendered HTML, and the converter's canonical
-reading copy beside it. The copy read was
+arXiv record, TeX source and rendered HTML, with the converter's canonical
+reading copy made beside it. The copy read was
 `belk_bleak_2017_undecidability_torsion_brin_thompson_2v.pdf` (428,400 bytes);
 its printed page numbers equal its file pages. Result numbering here is pinned
-to arXiv v1 and read on the page images; the canonical reading copy prints the
+to arXiv v1 and read on the page images; the canonical reading copy printed the
 same labels. The arXiv record (https://arxiv.org/abs/1405.0982v1, read
 2026-10-06) names arXiv's non-exclusive distribution license, every other right
 reserved, so the term is `reserved`.

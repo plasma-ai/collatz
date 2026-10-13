@@ -55,8 +55,8 @@ reviewer is named by role and model. The reviewer also read holding-policy lines
 policy pages at that commit. The source map's policy table names those pages by
 path alongside the mathematical inputs. The report describes the return the
 reviewer delivered (its input snapshots, page images and helper scripts); that
-return is not kept, and the subject pages above and the [held
-PDF](../../../zudilin_2007_three_halves_power_bound.pdf) on the source digest
+return is not kept, and the subject pages above and the held
+PDF on the source digest
 are what remain of it.
 
 The original review read only primary PDF pages 1–4, both full source pages,

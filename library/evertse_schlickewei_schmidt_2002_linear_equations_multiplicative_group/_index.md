@@ -25,9 +25,6 @@ locations is asserted.
 
 ## Source
 
-evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf is
-the canonical source.
-
 The copy's URL and retrieval date were not recorded. The copy read was
 `evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf`
 (260,884 bytes). The file is the authors' preprint with no journal header or

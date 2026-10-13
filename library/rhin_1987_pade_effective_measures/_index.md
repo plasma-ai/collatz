@@ -59,9 +59,9 @@ L411 declares its UK-2 import unverified against this French original
 [[../wiki/theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116's two-log
 exponent constant 13.3 is Rhin's measure, carried at printed strength]].
 The carded secondary chain remains beside it:
-wu_2000_linear_independence_thesis.pdf (p. 82, Prop. III-1.1),
-waldschmidt_2016_linear_independence_logs.pdf (ch. 12), and
-simons_de_weger_2010_mcycles_bounds.pdf (Lemma 12).
+[[wu_2000_linear_independence_thesis/_index|Wu's thesis]] (p. 82, Prop. III-1.1),
+[[waldschmidt_2016_linear_independence_logs/_index|Waldschmidt's notes]] (ch. 12),
+and [[simons_de_weger_2010_mcycles_bounds/_index|Simons–de Weger]] (Lemma 12).
 [[mazur_2026_natural_density_log_time/proposition_3_2|Mazur's Proposition 3.2]]
 consumes the same Proposition in the special case (u0, u1, u2) = (0, -p, q)
 as an existential phase gap ||q log2 3|| >= c q^(-13.3), c in (0, 1]

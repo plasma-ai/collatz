@@ -296,10 +296,13 @@ in this corpus.
   refutation-failed under the batch dependency-ordered post-repair pass
   at the pin of 2026-07-30T23:11:06Z, graded PASS with tier 1 asserted by
   a separately spawned grader (`depends_on` is empty, so no premise tier
-  gated the filing); the report, the reviewer's leg with its run sheet
-  and inputs, the grade, and a non-author grader's countersign of the
-  earlier booking are retained under
-  `evidence/verify/refutation_review/`.
+  gated the filing); the report, the reviewer's leg with its run sheet,
+  the grade, and a non-author grader's countersign of the earlier booking
+  are retained under `evidence/verify/refutation_review/`. The leg's three
+  text inputs left the tree on 2026-10-13 with the papers they extract,
+  so the leg is marked historical as of 2026-09-18; the grade's third
+  refiling condition, a leg runnable from the repository, was met when the
+  record was filed.
 - [ ] A further review cycle itemizes the four checklist patterns added
   to `docs/verification.md` after the pin (extremal claims in the
   claim's own units, a composition inherits its unproved premises,

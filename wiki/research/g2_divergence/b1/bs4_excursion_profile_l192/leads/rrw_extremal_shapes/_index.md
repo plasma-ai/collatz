@@ -94,7 +94,7 @@ for the 5x+1 twin, predict divergence — the
 negative-control reading the
 [[../library/collatz_stochastic_models|stochastic_models shelf]]
 card records for the Kontorovich-Lagarias survey
-(kontorovich_lagarias_2009_stochastic_models.pdf) — so a model profile
+([[../library/kontorovich_lagarias_2009_stochastic_models/_index|its card]]) — so a model profile
 satisfying the demand admits nothing, exactly the necessary-only rider.
 Nothing here asserts standing: a model trajectory is not a Syracuse
 orbit, and a finite described profile neither satisfies nor violates a

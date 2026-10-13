@@ -8,7 +8,7 @@ desc: |
   iff balanced aperiodic), mechanical words, Theorem 2.1.13 (Sturmian
   iff balanced aperiodic iff irrational mechanical) with Lemmas
   2.1.14-2.1.15, Proposition 2.1.18 (one factor set per slope). The
-  complexity theorem is chapter 1's Theorem 1.3.13, carried beside it, unread;
+  complexity theorem is chapter 1's Theorem 1.3.13, unread;
   no recurrence function here.
 tags: []
 sources: []
