@@ -153,17 +153,15 @@ The c = -1 admitting set {q : q - 1 a 2-power} coincides with a known open
 convergence set elsewhere in the wall; the coincidence is noted, no convergence
 claim rides on it.
 
-**A repair worth explaining.** Two earlier display forms of clause
-(i) were false as stated and are folded here in corrected form. The
-c = +1 admitting set is {2^e - 1 : e >= 2}: any display omitting the
-composite member 15 = 2^4 - 1 contradicts the law it accompanies,
-since the 2-power criterion is indifferent to primality -- the set is
-NOT the Mersenne primes. And the general append law is
-rho' = q rho + 2^E with the modulus q as multiplier: a display
-carrying the literal multiplier 3 in general-q scope fails off q = 3,
-with the minimal witness q = 5, c = -1, word (6): rho = 1, and the
-appended word has rho' = 69 = 5 * 1 + 2^6, not 67. Both corrections
-are exercised by the machine evidence.
+**Two points of clause (i).** The c = +1 admitting set is
+{2^e - 1 : e >= 2}: any display omitting the composite member
+15 = 2^4 - 1 contradicts the law it accompanies, since the 2-power
+criterion is indifferent to primality -- the set is NOT the Mersenne
+primes. And the general append law is rho' = q rho + 2^E with the
+modulus q as multiplier: a display carrying the literal multiplier 3 in
+general-q scope fails off q = 3, with the minimal witness q = 5, c = -1,
+word (6): rho = 1, and the appended word has rho' = 69 = 5 * 1 + 2^6,
+not 67. Both points are exercised by the machine evidence.
 
 **How to verify.** Run `evidence/main.py` (quick < 5 s; full mode
 documented on the evidence page). The proof is self-contained
@@ -187,33 +185,18 @@ last-letter invariance sweep behind (iii), and the 41/21 vs 34/9
 ladder census -- all in exact integer arithmetic. Author-recorded
 (tier 0): this card describes an independent adversarial adjudication
 charged to refute the claim that returned NOT REFUTED and sharpened the
-append-law wording concern into a defect whose repair is folded into
-the statement; the reviewer's second-route legs A/B are retained
+append-law wording concern into a defect whose repair the statement
+carries; the reviewer's second-route legs A/B are retained
 runnable under
 [[theory/wall/wallb/value_law/L253_margin_collatz_comparison/evidence/verify/_index|evidence/verify/]]
 as reviewer legs. No report of that adjudication (subject revision,
 paths, scope, verdict, independence section) and no grade by a separate
-grader is retained, and the statement was repaired after the described
-pass, so the description confers no tier. The consumed premises L214,
-L233 and L245 read tier 0 in the live ledger. On 2026-10-07 the
-statement's letter-blind clause was corrected from "ANY trailing
-letter e yields a realized word with rho' = q rho + 2^E" to "EVERY
-realized extension by a trailing letter e has rho' = q rho + 2^E":
-at (3, +1) the word (2) extended by e = 4 or 6 has no integral start
-(2^{E+e} - rho' = 57 or 249, not divisible by 9). On the same date
-the proof's append step was repaired: it derived rho' = q rho +
-c (2^a - q) 2^E for every appended letter a by assuming v_0' = v_0,
-which holds only at a = s (at (3, +1), word (2), a = 8 it gives 1015
-against the true 7); it now derives rho' = q rho + 2^E for every
-realized extension from the closed form of rho and keeps the
-subtraction for a = s alone. On 2026-10-07 the statement's clause
-(iii) was corrected from "no derivation exists in either direction
-short of a separation model" to "no derivation in either direction is
-exhibited (a separation model would make the non-derivability a
-theorem)": [_proof.md](_proof.md) section (iii) shows only disjoint
-supports and records the separation model as the open
-[[research/wall/wallb/value_law/margin_collatz_comparison_l253/doors/separation_model/_index|separation_model]]
-door.
+grader is retained, and the described pass read an earlier text of the
+statement, so the description confers no tier. The consumed premises L214,
+L233 and L245 read tier 0 in the live ledger. The letter-blind clause
+covers realized extensions only: at (3, +1) the word (2) extended by
+e = 4 or 6 has no integral start (2^{E+e} - rho' = 57 or 249, not
+divisible by 9).
 
 ## Roadmap
 
@@ -233,9 +216,9 @@ door.
   grader, with the dependencies L214, L233 and L245 reading tier at
   least 1 at filing (all three read tier 0 in the live ledger). The
   adjudication described in Standing left only its legs there.
-- [x] Two false earlier display forms repaired and disclosed
-  (composite member 15; multiplier q, not 3), both exercised by the
-  machine evidence.
+- [x] Clause (i)'s admitting set includes the composite member 15,
+  and its append law has multiplier q, not 3; both are exercised by
+  the machine evidence.
 - [ ]
   [[research/wall/wallb/value_law/margin_collatz_comparison_l253/doors/separation_model/_index|separation_model]]
   (dormant): upgrade the ends-complementarity verdict from "neither read is

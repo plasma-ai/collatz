@@ -221,20 +221,23 @@ certified). THEOREM U, A-dagger, S-dagger, K-dagger with its census,
 L-dagger and R-dagger consume nothing beyond elementary arithmetic.
 The reviewed text is the current text of the statement field, of
 [_proof.md](_proof.md), of [break_ledger.md](break_ledger.md) and of
-the evidence, except for one citation repair: since 2026-09-18 this
-folder has changed only in this card's tier line and body, the
-`verify/` index row in `evidence/_index.md`, the added
-`evidence/verify/` record, and, on 2026-10-07, the proof's section 0
-consumed-inequality item, which now also cites LEMMA PW in L376's
-`_proof.md` section 1 for the fenced measure (the regrade's fifth
-condition; no mathematics changed).
-Earlier passes on this row left no retained record and
-carry no standing. The review's non-blocking repairs
+the evidence, except for two edits to the proof. Its section 0
+consumed-inequality item now also cites LEMMA PW in L376's `_proof.md`
+section 1 for the fenced measure (the regrade's fifth condition; no
+mathematics changed). Its closing scope note now limits the
+unconditional full-stratum death to deep-top all-tight cycles
+(S-dagger (a)) and says that all-tight cycles with a depth-1 hop, the
+trivial cycle among them, are not excluded; this narrows examined
+proof text. Apart from path moves and `updated:` stamps, since the
+review the folder has also changed in this card's tier line and body,
+the `verify/` index row in `evidence/_index.md` and the added
+`evidence/verify/` record. Earlier passes on this row left no retained
+record and carry no standing. The review's non-blocking repairs
 (Findings 3 to 7) are open Roadmap items; each is an edit to a
-reviewed byte and is disclosed here when made. The statement's scope discipline is
-deliberate: S/K-dagger, the thresholds, and E1/E2/E3 are cycle or
-mantissa-return statements — no claim about divergent orbits rides
-this row.
+reviewed byte and is disclosed here when made. The statement's scope
+discipline is deliberate: S/K-dagger, the thresholds, and E1/E2/E3 are
+cycle or mantissa-return statements — no claim about divergent orbits
+rides this row.
 
 **Area frame.** [[theory/g1_tower/_index|The g1_tower chapter frames this
 claim as the depth side's identity theorem: what depth production is

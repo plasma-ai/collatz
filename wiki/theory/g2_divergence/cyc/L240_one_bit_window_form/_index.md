@@ -173,12 +173,7 @@ retained verbatim under
 as a reviewer leg, without a report or grade (no examined paths, date,
 verdict or grader are retained), so it confers no tier.
 [[theory/g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239]],
-its one dependency, reads tier 0 on the same ground. On 2026-10-07
-the statement's C7 gloss was corrected from the 2005 printing to
-Simons-de Weger v1.44 (2010), whose Theorem 3(d) prints the consumed
-band 91 <= m <= 515619 and constant 1.4784, and _proof.md section 2
-gained the 2025 Barina paper that publishes the 2^71 floor; the
-statement's mathematics is unchanged.
+its one dependency, reads tier 0 on the same ground.
 
 ## Roadmap
 

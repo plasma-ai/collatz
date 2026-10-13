@@ -133,10 +133,8 @@ residue-verifier pass charged to refute it is described here as having left
 all three clauses standing (3/3 not refuted, zero findings); no report, grade
 or verification record of that pass is retained in this repository, so it
 warrants no tier, and the claim stands as author-recorded until a record is
-filed under `evidence/verify/`. On 2026-10-07 the statement's (K2') gloss
-on L51 was corrected from "independently verified" to L51's recorded
-standing, author-recorded at tier 0; the mathematics is unchanged. No Lean
-declaration is planned for this claim. The statement's class
+filed under `evidence/verify/`. No Lean declaration is planned for this
+claim. The statement's class
 boundary is exact: one fixed modulus M, finitely many residue classes,
 polynomial pieces of bounded degree, values factoring through Q_{>=0}.
 Everything outside that boundary — non-integer growth exponents,

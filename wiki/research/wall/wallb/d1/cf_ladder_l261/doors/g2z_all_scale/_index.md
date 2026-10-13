@@ -1,14 +1,13 @@
 ---
 name: research/wall/wallb/d1/cf_ladder_l261/doors/g2z_all_scale
 desc: |
-  G2'-Z, re-scoped to the values form: the tail-level SENTENCE (no
-  integral orbit tail realizes any slope-1/L3 mechanical word) is
-  proved at tier 0 by L362; the door's live content was the
-  finite-window values form with effective per-rung ceilings, and
-  L583 carries it at every scale and every intercept -- (R-a)
-  and (R-b) both dissolved, not proved. What remains open here is
-  refinement only; the enemy-space frontier moved to the band-wide
-  half (h2_cap_div) and the entropic bulk.
+  G2'-Z in the values form: the tail-level SENTENCE (no integral
+  orbit tail realizes any slope-1/L3 mechanical word) is proved at
+  tier 0 by L362, and L583 carries the finite-window values form
+  with effective per-rung ceilings at every scale and every
+  intercept -- (R-a) and (R-b) both dissolved, not proved. What
+  remains open here is refinement only; the enemy-space frontier is
+  the band-wide half (h2_cap_div) and the entropic bulk.
 tags: []
 sources: []
 status: open
@@ -22,24 +21,18 @@ updated: 2026-10-07T22:37:15Z
 
 ***
 
-**Scope repair (this door's headline was stale at the sentence
-level).** The ALL-SCALE tail-level sentence — no integral T-orbit tail
+**Scope repair.** The ALL-SCALE tail-level sentence — no integral T-orbit tail
 realizes any slope-1/L3 mechanical word — is proved at tier 0 by
 [[theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362]] (CLAIM ZK+−, for
 every intercept, sign-blind); it was never this door's live content.
 The live content is the **values form**: finite windows, effective
 per-rung ceilings, value-scale quantifiers — exactly what L362's scope
 note disclaims ("no per-scale values-form kills, no finite windows, no
-effective floors"). The same stale sentence-level fence sat verbatim
-in L261's own Theorem Z fence text and sits in L441's (R-b) gloss ("all
-intercepts, hence all orbit tails"); both rows were tier-protected when
-the repair was recorded (as of 2026-09-17 L261 read tier 2 and L441 tier 1;
-both read tier 0 on their live cards, lowered for want of a retained
-record of their own), so the repair was recorded HERE. On 2026-10-07
-L261's statement fence was corrected to cite L362 for the sentence and
-L583 for the values form (its card's standing paragraph records the
-edit); L441's `statement:` field still carries the stale gloss, and its
-fence text carries the repair by this cross-reference.
+effective floors"). A stale sentence-level fence sits in L441's (R-b)
+gloss ("all intercepts, hence all orbit tails"): L441's `statement:`
+field still carries it, and its fence text carries the repair by this
+cross-reference. L261's statement fence cites L362 for the sentence and
+L583 for the values form.
 
 **The values form is carried by
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
@@ -76,27 +69,25 @@ cell fires at every value scale B ≤ B_safe = ⌊log2(q'(2^{h'−2}−2q)−1)�
   carries the corrected exact form and the (3,2) brick: the advertised
   closed form ⌊L*′ − log2 D⌋ fails exactly at the two D = 1 rungs).
 
-**Prose correction (recorded, replaces the old aside).** "Intercept
-variation is absorbed by the phase quantifier inside Theorem Z" was
-imprecise: the phase quantifier runs over profile rotations, and
-intercepts outside {sβ mod 1} give words that are not translates of the
-canonical word. What absorbs the intercept is factor-set invariance
-plus the Morse–Hedlund recurrence window, and it is not free — measured
-price one bit of ceiling and a window longer by Λ/N ≈ 2.8–3.9 at the
-checked rungs (Λ = 230 / 2105 / 101013 against N = 82 / 567 / 25779 at
-(19,12) / (84,53) / (1054,665); the earlier figure 3.8–4.9 was
-(Λ + N)/N, the window-price display L583's verification refuted).
+**Intercepts.** The phase quantifier inside Theorem Z runs over profile
+rotations, so it does not absorb intercept variation: intercepts outside
+{sβ mod 1} give words that are not translates of the canonical word.
+What absorbs the intercept is factor-set invariance plus the
+Morse–Hedlund recurrence window, and it is not free — measured price one
+bit of ceiling and a window longer by Λ/N ≈ 2.8–3.9 at the checked rungs
+(Λ = 230 / 2105 / 101013 against N = 82 / 567 / 25779 at
+(19,12) / (84,53) / (1054,665)). The ratio (Λ + N)/N ≈ 3.8–4.9 is not
+that price; L583's verification refuted it as the window-price display.
 
-**The irrationality-measure fence, re-scoped.** The old ban ("a measure
-bound serves availability, not the closing conditions") was scoped to
-(R-a)'s need for recurring LOWER bounds on rung gaps. Availability is
-dissolved, so that need is gone; a published effective measure for
-log2 3 serves only upper bounds on partial-quotient growth
+**The irrationality-measure fence.** A measure bound serves none of the
+closing conditions. With availability dissolved, (R-a) needs no
+recurring lower bounds on rung gaps, and a published effective measure
+for log2 3 serves only upper bounds on partial-quotient growth
 (a_{k+2} ≲ h'^{μ−1}-type), which sharpens Λ(k)'s growth in the
 deviation-rate fence but decides nothing alone. Cite a measure only in
 that role.
 
-**Where the frontier moved.** With the band-narrow half dead in the
+**Where the frontier stands.** With the band-narrow half dead in the
 values form at every scale and intercept, the surviving enemy space on
 clause (iii) is the band-wide half — recorded on
 [[research/g2_divergence/div/supercritical_count_escape_l581/doors/h2_cap_div/_index|h2_cap_div]]

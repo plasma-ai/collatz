@@ -178,7 +178,7 @@ program's obstruction]].
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md),
 with the three declared statement repairs (the crossing-count dichotomy; the
 landing-congruence sharpening; the (e) display in the proof's form) named in
-the statement notes and the four corrections of 2026-10-07 described below.
+the statement notes and the four corrections described below.
 Tier 1 on a filed record: the statement field, [_proof.md](_proof.md) and
 `evidence/main.py` as frozen on 2026-10-07, after that day's correction,
 survived an independent fresh-context refutation-charge review (reviewer:
@@ -233,8 +233,8 @@ L325 (its (a) distinct values and its (b) mod-3 lemma, with the term
 count cap, and its (f), cited in (e)'s fence). At grading, on
 2026-10-07T21:45Z, the ledger read both proved, tier 1, with no stale mark.
 L329's statement field is the text its tier-1 grade of 2026-09-18 reviewed.
-L325's statement field was corrected on 2026-10-07, so its grade of
-2026-09-18 warrants no tier for its current text, and its fresh review was
+L325's statement field was corrected after its grade of 2026-09-18, so that
+grade warrants no tier for its current text, and its fresh review was
 then ungraded; the grade therefore asserts L330's tier 1 only once L325
 stands at tier at least 1 with no stale mark on a filed PASS grade of a
 fresh review of its current statement, promoted first. That review's grade,
@@ -245,8 +245,8 @@ want of a retained record, this acceptance stays in force and this card
 discloses L325's live standing; if L325 or L329 is refuted, or its proof
 fails on a clause consumed here, L330 becomes stale. L343 is named in the
 proof as consumed nowhere, and the review and the grade confirmed it.
-On 2026-10-07 the statement field was corrected at Findings 1 to 4 of the
-earlier review's `report.md` under `evidence/verify/refutation_review_2/`:
+After the earlier review, the statement field was corrected at Findings 1 to
+4 of its `report.md` under `evidence/verify/refutation_review_2/`:
 (a)'s left inequality from "<" to "<=", strict when the run mass is finite
 ([_proof.md](_proof.md) (a) derives strictness termwise, which survives a
 finite run mass and fails when both totals are infinite); (b)'s gloss from
@@ -271,7 +271,7 @@ and `evidence/main.py`), and its filing page names the subject by date and
 paths, the reviewer and the grader by role and model, the grade's five
 conditions and the dependency rows as read and as live. Under the
 frozen-statement rule (`docs/verification.md`, Grading and claim standing)
-that record warranted the statement as it stood before 2026-10-07 and
+that record warranted the statement as it then stood and
 warrants no tier for the corrected statement. The review ran fourteen
 attacks -- the run mass by block histogram and the bracket on 200 random
 seeds, the infinite-total edge of (a), the up-entry inequalities in closed
@@ -294,24 +294,25 @@ its odd integers; the bound and the "half" ratio are correct); (c)'s
 "< (3x+1)/2" should be "<=" (equality at v = 1; the conclusion
 x_1 < 2^{j+1} survives); and (c) left "crossing" undefined (the
 consecutive-odd-point reading is the one consistent reading) and misplaced
-"up to the initial position" (the correction relates #excursions and U_j to
-#downward crossings); they are the corrections of 2026-10-07 above. Finding
+"up to the initial position" (the correction relates #excursions and U_j
+to #downward crossings); they are the corrections above. Finding
 5 is informational ((b)'s "+1 for a multiple of 3" is never needed, an
 entry-from-below being == 2 (mod 3)), and Findings 6 and 7 concern the
 evidence (two assertions that cannot fail; the `evidence/_index.md` rerun
 line assuming the repository environment). That acceptance covered the
 statement field, [_proof.md](_proof.md), `evidence/_index.md` and
 `evidence/main.py` as they stood on 2026-09-18T14:25:53Z, which were the
-current bytes until 2026-10-07: until then this folder changed only in this
-card's `tier:` line, `updated:` stamp, Standing and Roadmap, the description
-and standing prose of `evidence/verify/_index.md`, the generated `verify/`
-row and `updated:` stamp of `evidence/_index.md`, the added record and the
-leaf-page delimiter carried into `_proof.md` on 2026-10-01. Its grade's
-condition 2 read L325 and L329, consumed as that record reads them, at tier
-1 with no stale mark at its landing, as on 2026-09-18T14:25:53Z, in the order
-L325, L329, then L330. Its reviewer disclosed one exposure: after every
-attack and finding was fixed, a diff of the extraction's `evidence/_index.md`
-against the frozen file printed the cut `evidence/verify/` paragraph, which
+current bytes until the correction above: until then this folder changed only
+in this card's `tier:` line, `updated:` stamp, Standing and Roadmap, the
+description and standing prose of `evidence/verify/_index.md`, the generated
+`verify/` row and `updated:` stamp of `evidence/_index.md`, the added record
+and the leaf-page delimiter carried into `_proof.md`. Its
+grade's condition 2 read L325 and L329, consumed as that record reads them,
+at tier 1 with no stale mark at its landing, as on 2026-09-18T14:25:53Z, in
+the order L325, L329, then L330. Its reviewer disclosed one exposure: after
+every attack and finding was fixed, a diff of the extraction's
+`evidence/_index.md` against the frozen file printed the cut
+`evidence/verify/` paragraph, which
 recounts the earlier harness leg and the graded review as of
 2026-09-18T12:20:51Z with its verdict and grade words and its tier remark;
 the grade ruled it immaterial by the content test (nothing in the report
@@ -322,10 +323,10 @@ of the text before the (e) display repair, is retained under
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]
 (subject as of 2026-09-18T12:20:51Z; verdict refutation-failed; grade PASS
 with tier 1 asserted for the reviewed text conditional on the display repair,
-which was made at the landing of 2026-09-18T14:25:53Z and is declared in the
-statement notes); under the frozen-statement rule that record left this card
-author-recorded until the repaired statement was reviewed afresh, which
-`refutation_review_2/` did. The earlier fresh-context harness retained under
+which is declared in the statement notes); under the frozen-statement rule
+that record left this card author-recorded until the repaired statement was
+reviewed afresh, which `refutation_review_2/` did. The earlier fresh-context
+harness retained under
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/_index|evidence/verify/]]
 (`main.py`) is a leg without a report and confers no tier. No Lean
 declaration exists for this claim in this tree; tier 2 is not in question.
@@ -333,7 +334,7 @@ declaration exists for this claim in this tree; tier 2 is not in question.
 ## Roadmap
 
 - [x] Tier 1: filed at `evidence/verify/refutation_review_3/` -- the
-  subject by date and paths (the statement field as corrected on
+  subject by date and paths (the statement field as frozen on
   2026-10-07, `_proof.md` and `evidence/main.py`), the fresh-context
   reviewer's report with its restatement, attacks and verdict
   refutation-failed, the reviewer's legs with their output, the grader's
@@ -341,8 +342,8 @@ declaration exists for this claim in this tree; tier 2 is not in question.
   distinct from author and reviewer, asserting tier 1 in force once L325
   is promoted on its own fresh grade, in the order L325, then L330. The
   graded review under `evidence/verify/refutation_review_2/` covers the
-  statement as it stood on 2026-09-18T14:25:53Z, before the correction of
-  2026-10-07; the one under `evidence/verify/refutation_review/` covers
+  statement as it stood on 2026-09-18T14:25:53Z, before the correction;
+  the one under `evidence/verify/refutation_review/` covers
   the text before the (e) display repair; the retained reviewer harness
   under `evidence/verify/` is a leg, not a report.
 - [ ] The third review's open findings: F5, the optional correction of
@@ -356,7 +357,7 @@ declaration exists for this claim in this tree; tier 2 is not in question.
   (about 2^{j-1}/6) is unclaimed; Findings 6 and 7 (two evidence
   assertions that cannot fail; the `evidence/_index.md` rerun line) are
   evidence notes. None affects the verdict. Its wording Findings 1 to 4
-  were applied to the statement field on 2026-10-07 (Standing).
+  were applied to the statement field (Standing).
 - [ ] Mint both bands' entry caps: the walled LP door's positive
   residue is a harness that closes the moment BOTH are minted
   (either band alone leaves the LP unbounded).

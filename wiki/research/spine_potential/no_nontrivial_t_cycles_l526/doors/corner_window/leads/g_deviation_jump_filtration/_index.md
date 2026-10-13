@@ -274,8 +274,7 @@ first site is `>= alpha`, the following short holds the level, giving two sites
 at level `-1` and mass at least `3/2 - 2^-r`. Every other valley arc has mass
 at least `1/2`, so `V >= 11/8 - 2^-75 + (B-1)/2` for `B` crown runs. □
 (The arc-start bound `m0 >= beta` is load-bearing: with only `m0 >= 0` the
-argument yields `19/16`, not `11/8` — an earlier draft of this proof carried
-exactly that gap, caught and repaired in-chain.)
+argument yields `19/16`, not `11/8`.)
 
 **Theorem (six signatures).** Every corridor vector has `E <= 4`, every crown
 level is `0` or `1`, and `(n_0, n_1) = (#{d=0}, #{d=1})` is one of
@@ -488,8 +487,7 @@ shrink; valid for arcs of at least 400 sites) and `w(m) >= 3/4`,
 * **Two-run crowns with both arcs of >= 400 sites are excluded:**
   `1.75 + 2 WAF = 4.7468 > 4.6018`. Two-run crowns with a SHORT gap are
   **not** excluded — assigning every arc the floor `WAF` is invalid for a short arc
-  (truncation lowers a positive sum), and an earlier version of this census
-  did exactly that and missed the fourth crown below. The corrected
+  (truncation lowers a positive sum). The
   enumeration bounds short arcs exactly, per configuration, in both
   orientations.
 * **The complete census — FOUR crowns survive the exact ceiling:**
@@ -1274,7 +1272,7 @@ the single class `q3^{-h_m}`: the sector **adds no information beyond the
 staircase** — it is the truncated-rise datum itself.
 
 With `underline_tau_m = v + m <= tau_m`: if `g_m <= underline_tau_m` the
-congruence is vacuous as posed, and the formerly unresolved rows
+congruence is vacuous as posed, and the rows
 `underline_tau_m < g_m <= tau_m` are vacuous for the same reason once `tau_m`
 is read — by `(Qloc)` both terms are divisible by `2^{g_m}`. They are "neither"
 only for the coarse lower envelope, not a third arithmetic branch.
@@ -1561,7 +1559,7 @@ internal quotient is even (rung 16(b)). The demand that remains is exactly:
 > `j_(m+1) < 74 + j_m log_2 3 + O(1)` at every step, and `2 | x_m` at every
 > internal cut.
 
-**The forced-`x_m = 1` candidate — formerly listed here as candidate (1) — is
+**The forced-`x_m = 1` candidate is
 DEAD.** Consecutive m-cuts obey the exact oriented transfer `(T)` (rung 16(a));
 since all four crown coefficients `b = 2/8/4/16` are even, reduction modulo two
 forces `2 | x_m` for every internal cut. Hence no internal equation
@@ -1663,9 +1661,7 @@ it to `75`), contradicting the floor. So **the bottom 233,899 integers of
 the demand window carry no corner-window closure** — a composition of rungs
 13(e), 14(a) and 15: the demand window shrinks from `(t_0, X*]` to
 `(Y, X*]`. (There is no sub-`T` integer stratum at all: `floor(T) = t_0`
-exactly, so `(t_0, T]` is integer-free — `evidence/q_enclosure.py`; an
-earlier reading of this corollary as removing "integers below `floor(T)`"
-rode the refuted rung-8 enclosure.)
+exactly, so `(t_0, T]` is integer-free — `evidence/q_enclosure.py`.)
 
 The vertex rows are no longer open base points: rung 13(g)'s annotations are
 resolved by rungs 14(a)-(b).

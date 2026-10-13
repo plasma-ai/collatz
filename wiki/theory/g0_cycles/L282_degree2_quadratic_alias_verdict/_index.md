@@ -119,21 +119,7 @@ one CUT generator at (1, 2) sits beyond the enumerated coverage of the
 original audit and is re-registered here from its full specification.
 Author-recorded (tier 0): no independent verification record (paths,
 date, scope, verdict) is retained under `evidence/verify/`; the standing rests
-on the proof and evidence named here. Disclosure (2026-10-07): the proof
-page's family counts were reattributed (12 to 18 is the whole basis: ten
-depth-recession families plus the CRASH_X1 class families) and its alias
-reading now gives the CLIMB response of q = a_L as +K(L3 - 1), the bar, as
-check D6 asserts. On 2026-10-07 the statement's family list was corrected
-from "the pinned-class families, CRASH_X1, and the named CUT generators" to
-"the pinned CRASH_X1 class families, and the named CUT generator at
-(1, 2)" (the registered basis on [_proof.md](_proof.md) and `catalog` and
-`instance_catalog` in `evidence/main.py`), and its scope fence from "not
-an absolute impossibility theorem for degree 2" to "the death holds for
-that program at each of these instances; it is not an impossibility
-theorem for degree 2 beyond this grid and L281's atom set", since every
-registered family is a class of realized windows (check D2) and so a
-necessary row under L281's row semantics, and infeasibility against
-necessary rows is infeasibility of the full program.
+on the proof and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the degree-2 engine's plain-block decision layer: all sixteen

@@ -173,7 +173,7 @@ residual there and this map's gap g2 is one instrument menu for it.
    cannot (the binomial cap is sharp on the full language), so any
    improvement must consume realization data. Three named arms, none held:
    **Arm D-fire (firing condition).** The firing condition
-   `2^K + 2 ≤ Φ(p_w(K))` — carried since the transfer split by
+   `2^K + 2 ≤ Φ(p_w(K))` — carried by
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/height_complexity_collision/_index|height_complexity_collision]]
    (the digit/coset card
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]
@@ -236,8 +236,8 @@ residual there and this map's gap g2 is one instrument menu for it.
    draft with three named gaps, plus one reusable dictionary any
    revived frame must answer to (the receiver's cusp coordinate
    equals the Diophantine quality of x_k mod 3^{a_k}). This arm's
-   entropy-floor transport observation is untouched by that death —
-   only the frame pointer was stale. Creature-safe by
+   entropy-floor transport observation is untouched by that
+   death. Creature-safe by
    the face's own entropy floor (bounded integer orbits are periodic,
    hence zero-entropy).
    **Subclass kill (tier-0 candidate, conditional below its

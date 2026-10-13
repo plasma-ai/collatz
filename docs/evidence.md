@@ -173,12 +173,11 @@ runs them in its reports, which gate nothing; [[tools]] "Evidence command
 contract" states the runner's rules. An entry point may carry one `# evidence:`
 line among its leading comments, after any shebang and before the docstring:
 `full` for a program whose quick mode still exceeds a quick run, `manual` for
-one that needs external supervision or dedicated machine time,
-`historical <YYYY-MM-DD>` for one that read text of that date and is never
-started, `lean` for one that needs the built Lean project, `entry` to enroll a
-program not named `main.py`, and `args <argv>` for documented full-check
-arguments. Without a line the program runs in both modes and needs only the
-repository environment.
+one that needs external supervision or dedicated machine time, `historical` for
+one that read an earlier text, which its page dates, and is never run, `lean`
+for one that needs the built Lean project, `entry` to enroll a program not named
+`main.py`, and `args <argv>` for documented full-check arguments. Without a line
+the program runs in both modes and needs only the repository environment.
 
 Checks must test the stated property and have meaningful failure cases. A bound
 or enclosure routine must fail on exhausted limits rather than returning an
@@ -268,3 +267,7 @@ an open prior-art debt.
 register. It can index the dependency relationships above, but must not be their
 only explanation; the owning pages hold the exact target statements and their
 standing.
+
+A historical program here also carries the date of the text it read in its own
+declaration, `historical <YYYY-MM-DD>`, beside the date its page names. This
+governs here.

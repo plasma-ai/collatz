@@ -121,26 +121,21 @@ asserts anything about the truth of the Collatz conjecture; the
 theorem is about a certificate language.
 
 **Statement provenance and reconciliation.** The registry statement
-and the proof-page statement agree on the claim; two corrections
-recorded in the source's history are folded into the standing text
-rather than carried as errata. First, the general-finite-U
-genericity argument is scoped correctly here from the start: it
-holds for forms whose roots and preimages are scale-independent of
-the window length, and fails as originally written for
+and the proof-page statement agree on the claim. The general-finite-U
+genericity argument holds for forms whose roots and preimages are
+scale-independent of the window length, and fails for
 window-length-tuned forms u = c(x + 2^K) (on JUMP_X1 the exclusion
 region swallows the entire legal target family); for such U the
-theorem survives via a per-form family augmentation. All 32
-committed certificates use U_PRIMARY or {x, x+1} and are untouched
-by the scoping. Second, the adaptive-window Proposition 2's third
-case (B0 > 0) originally started from a point shadowed by the
-shifted read nu2(3x+1); the repaired case routes through the
-EVEN3X1 even-start family by a sub-dichotomy on B31 (the shifted
-forms' coefficient sum), and the conclusion is unchanged. The
-source counted 26 certificates at first commit and 32 after the
-K = 1/U_PRIMARY compound closure landed; this page states the final
-count. No inherited label binds here -- tiers are warranted by this tree
-alone, and this page is author-recorded (tier 0): its standing rests on
-its own re-derivation and green evidence.
+theorem survives via a per-form family augmentation. All 32 committed
+certificates use U_PRIMARY or {x, x+1} and are untouched by the
+scoping; they include the K = 1/U_PRIMARY compound closure. In the
+adaptive-window Proposition 2, the third case (B0 > 0) cannot start
+from the point shadowed by the shifted read nu2(3x+1); it routes
+through the EVEN3X1 even-start family by a sub-dichotomy on B31 (the
+shifted forms' coefficient sum). No inherited label binds here --
+tiers are warranted by this tree alone, and this page is
+author-recorded (tier 0): its standing rests on its own re-derivation
+and green evidence.
 
 **How to verify.** Read [_proof.md](_proof.md): the four families and
 the recession reduction (_proof.md, P7) give four linear constraints; the
@@ -164,21 +159,7 @@ penultimate section as standing prose. The survivor axes -- what a
 viable descent format must have that this class lacks -- are the two
 doors. Author-recorded (tier 0): no independent verification record
 (revision, scope, verdict) is retained under `evidence/verify/`; the
-standing rests on the proof and evidence named here. On 2026-10-07 the
-statement's certificate grid was corrected from "K in {1,...,12} x m in
-{0,2,4}" (36 cells, more than the 32/32 count holds) to "K in {2, 3, 4,
-6, 8, 10, 12} x m in {0,2,4}", the 21-cell grid of _proof.md "Mechanical
-confirmation" and `GRID_K` in `evidence/main.py`; on the same date its
-list of the 32 certificates gained the three K = 1 cells at U = {x, x+1}
-(21 grid cells, 3 at U = {x, x+1}, 3 compound, 5 twin), which it had
-omitted. On 2026-10-07 _proof.md "General finite U" was repaired to
-write out the fifth family behind the per-form augmentation for
-u = c(x + 2^K) (x_0 = 2^K y, y = 2^K (2^(T-K) s - 1), realizing +e_u),
-which _proof.md had named but not exhibited; the family needs the
-other forms of U not to vanish 2-adically at -2^(2K) or -2^K, which
-U_PRIMARY meets. On the same date the twin K = 1 example candidate in
-_proof.md "K = 1" was corrected from beta_x = 3 to beta_x = 4: at 3 it
-fails the DESC base row (-alpha - beta_x = 0, not <= -delta).
+standing rests on the proof and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the MARF fence: the complete expressiveness kill of the

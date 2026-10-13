@@ -325,7 +325,7 @@ exactly there.
 
 **Rung: candidate proof plus exhaustive computational evidence** (closes the
 residual risk "check that the named class matches the intended scope of the
-⟨G⟩-orbit/cocycle class" — previously prose judgment).
+⟨G⟩-orbit/cocycle class").
 
 The intended instrument's objects are: the common ratio \(G\), the
 \(\langle G\rangle\)-orbit partition of the nonzero frequencies, the orbit sums
@@ -387,7 +387,7 @@ Relation to in-tree prior art: L59 (proved, tier 0) already records that its
 unipotent transfer identity "holds for arbitrary weights … and excludes nothing
 by itself". R4 extends that recorded judgment from the within-block identity to
 the composed 92-block oriented comparison and supplies the cousin-rig
-counter-model, which this door did not previously carry (its recorded
+counter-model, absent from this door's own record (its recorded
 transportability form is the twin form; the cousin family \(T_{m,b}\) lives at
 L47).
 

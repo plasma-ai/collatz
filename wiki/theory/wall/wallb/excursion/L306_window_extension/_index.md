@@ -136,15 +136,7 @@ was relied on.
 [[theory/wall/wallb/excursion/L314_diagonal_break/_index|L314]], which
 consumes this page's census machinery and margin watch, extends the
 certification one cell to r <= 21 and refutes B_1^+(r) = 2r from
-r = 22; the finite cells certified here are unaffected. On 2026-10-07
-the statement's flooring display was corrected from 3.28 to 3.29 at
-l = 17 (219 * 2 * 3^17 / 4^17 = 28281695697/8589934592 ~ 3.2924,
-recomputed from the stated deep 219; evidence leg W6), and the
-proof's branch (ii) step was repaired to derive m(l) >= t(l) from
-VF2's budget bound (an excursion with deep end < t(l) has
-E <= B_cert(l), so none lies outside the window;
-[[theory/wall/wallb/excursion/L297_excursion_ledger/_index|L297]] VF2
-(ii)) in place of the irrelevant E > B_cert(l) >= 2l.
+r = 22; the finite cells certified here are unaffected.
 
 ## Roadmap
 

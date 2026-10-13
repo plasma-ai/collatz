@@ -101,8 +101,8 @@ are) and whose grade, PASS, asserts no tier; no graded refutation review
 is on file. The map bracket was reworded once to drop the stale tier gloss
 on that citation ("L260(T1), tier 2" became "L260(T1)"); the statement's
 mathematical content is unchanged, the text this card's fidelity audit
-read, the statement as of 2026-07-31, is identical to the statement as of
-2026-09-17, the last before the rewording, and `Collatz.L582.claim` is
+read, the statement as of 2026-07-31, is identical to the statement just
+before the rewording, and `Collatz.L582.claim` is
 untouched. This card
 is author-recorded; its retained record (the kernel triple and an
 ungraded fidelity audit) does not meet the tier-2 law.
@@ -120,8 +120,8 @@ audit report is adopted at `evidence/verify/fidelity_report.md`, and the
 report itself says it is only the whole-statement correspondence half
 and does not move the ledger tier. No separate fresh-context grader
 graded it, no non-author clean-checkout gate is recorded, and no grader
-or decider asserted the tier; the tier law has required all three since
-2026-09-17, so the record warrants no tier 2. The statement was reworded
+or decider asserted the tier; the tier law requires all three, so the
+record warrants no tier 2. The statement was reworded
 once after the audit (see the dependency roles above), so a fresh audit
 should cover the current statement.
 (iii) The adversarial history beneath it: the whole statement survived

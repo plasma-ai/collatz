@@ -497,16 +497,16 @@ forces `m_d ≠ 0`, so `|m_d| ≥ 2^{v_2(m_d)}`; the size bound is the triangle
 inequality. ∎
 
 Two consequences recalibrate the formulation. **(i) Pointwise nonvanishing is a
-needed input and is now certified, not argued from rationality-of-`T`:** the
-paragraph's earlier form observed only that `B·T − A ≢ 0` as a series (else
-`T_{pf}` is a rational function, contradicting THEOREM W(a)) — which says
+needed input and is certified, not argued from rationality-of-`T`:** that
+`B·T − A ≢ 0` as a series (else `T_{pf}` is a rational function,
+contradicting THEOREM W(a)) says
 nothing at the point `α`; the `v_2(r_R) ≤ 6` certificate closes exactly that
 gap, degree by degree. **(ii) The bar is a two-parameter trade, and the
 stated corner is not binding:** `log_2` of the bound is
 `7R + v_2(r_R) − log_2(|a_d|+|b_d|)`, and `|a_d|+|b_d| ≤ 3^{5d}·S·(1 +
 243/115)` with `S = Σ_i |b_i|`, so the operative quantity is
-`7R − d·log_2 243 − log_2 S`. The previously stated bar —
-`ord/deg > log_2(243)/7 = 1.1321…` with heights `e^{o(d)}` — is exactly the
+`7R − d·log_2 243 − log_2 S`. The bar `ord/deg > log_2(243)/7 = 1.1321…`
+with heights `e^{o(d)}` is exactly the
 `o(d)`-height corner of this region; with the generic Padé order `R = 2d+1`
 the height budget is `log_2 S < (14 − log_2 243)·d = 6.0752…·d`, so heights
 may grow like `2^{cd}` for any `c < 6.0752` and the instance still closes.

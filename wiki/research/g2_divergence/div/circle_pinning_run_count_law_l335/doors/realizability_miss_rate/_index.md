@@ -1,13 +1,13 @@
 ---
 name: research/g2_divergence/div/circle_pinning_run_count_law_l335/doors/realizability_miss_rate
 desc: |
-  Dormant (demoted to sharpening-only): the integer-realizability
+  Dormant (sharpening-only): the integer-realizability
   miss-rate probe -- for a word class w at level m ~ L*(j), does
   the unique residue representative mod 2^{E_w} land in arc(w)?
   Each miss kills a hover candidate; any polylog miss rate closes
-  hover via (f). The hover target was since closed by the
-  dwell-cap theorem L343, so this door survives only as a
-  sharpening/independent-route probe.
+  hover via (f). L343, the dwell-cap theorem, closes the hover
+  target, so this door is a sharpening and independent-route
+  probe only.
 tags: []
 sources: []
 status: dormant
@@ -46,9 +46,9 @@ measure, don't assume.
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]] (dwell_j <= 2 L*(j) - 1
 on distinct-values orbits off eventual periodicity), which routes through
 residue/suffix composition and fires criterion (f) directly. With (H)
-discharged, this door demotes to sharpening-only: a miss-rate theorem would
+discharged, this door is sharpening-only: a miss-rate theorem would
 sharpen the dwell-cap constant and provide an independent second route to the
-same kill, but it no longer gates the program. The live program residual is the
+same kill, but it does not gate the program. The live program residual is the
 spray count, carried on
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]
 -- note (c) here is structurally blind to it (dwell-1 runs carry an empty word,

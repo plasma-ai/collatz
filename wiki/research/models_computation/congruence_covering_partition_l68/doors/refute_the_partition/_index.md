@@ -103,7 +103,7 @@ minimization k <= 22, sign extension to k = 16):
   permanent evidence leg.
 
 Neither wording defect was consumed downstream (the significance
-moral was restated at the counts level). Neither attack caught
+moral is stated at the counts level). Neither attack caught
 that the piece count never asked whether the interval [1, U] meets
 the class: the graded refutation-charge review of 2026-09-18,
 retained under L68's `evidence/verify/refutation_review/`, refuted

@@ -94,8 +94,7 @@ passes, row-for-row); the evidence re-verifies two of its rows
 exactly (the recorded minimal survivor passes the survivor
 condition, and the worked example above), and the full table,
 minimality included, is carried as history with that spot warrant.
-The congruence in sec 3 reads mod 2^{tax + 1} (corrected from mod
-2^{tax + 2}): the ledger forces d_A >= tax + d_B >= tax + 1
-and no more.
+The congruence in sec 3 is mod 2^{tax + 1}: the ledger forces
+d_A >= tax + d_B >= tax + 1 and no more.
 Equidistribution-style count predictions (e.g. 485 vs
 an expected 484.2) are heuristics and are not claims.

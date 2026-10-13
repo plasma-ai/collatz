@@ -161,8 +161,8 @@ downstream under the Theorem-21' width test at certified margins
 32.15x and 56.06x ([[theory/g0_cycles/L228_w92_width_kill/_index|L228]]). Rows
 carry only their (m, n)
 decomposition in the q_43/q_42 basis; convergent-multiple
-attributions of earlier drafts carry no mathematical weight and are
-not part of the statement.
+attributions carry no mathematical weight and are not part of the
+statement.
 
 The twin gate for this claim is the pinning leg: for the 3n-1 map the
 sign anchor mirrors (2^A < 3^K), pinning selects A = floor(K delta),

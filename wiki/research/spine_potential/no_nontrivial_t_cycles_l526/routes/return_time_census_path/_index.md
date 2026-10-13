@@ -154,7 +154,7 @@ stack is the pinning stack — and diverge at every gap.
    word-DP computations, no growth fit): 2^56.15 <= census cost <=
    2^64.44 in the bar's 3.5-per-exclusion currency (2^56.93 / 2^65.14
    at the measured 6-odd-steps-per-deep-survivor rate); the
-   previously projected interior 2^59.7–2^62.6 is INVALIDATED by the
+   flat-mean interior projection 2^59.7–2^62.6 is INVALIDATED by the
    adverse-selection correction (the census remainder is the
    low-budget ascending integers, whose amortized marginal sweep cost
    is 17.20 ± 0.05 odd steps at h = 70 — 4.92x the flat mean, at 250M
@@ -164,8 +164,7 @@ stack is the pinning stack — and diverge at every gap.
    horizon ~ h = 70, set by the window width 2^72.345 independently of
    the growth rate. Every remainder cost on this ground is stated
    conditionally on survival, never as flat-mean-times-count (the
-   corner_window door's second amendment carries the rule). The route's
-   previously recorded 2^62.3 T-steps sits inside the bracket.
+   corner_window door's second amendment carries the rule).
    Attribution: the rigorous ceiling uses prefix
    amortization of the plain descent census alone (the published
    recursion of V. Angeltveit, arXiv:2602.10466); the budget cut gains

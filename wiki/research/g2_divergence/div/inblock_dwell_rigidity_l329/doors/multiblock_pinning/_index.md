@@ -22,8 +22,7 @@ updated: 2026-10-07T20:41:54Z
 
 ***
 
-**Status: open** (a reopened route: originally killed, the kill
-reassessed as scope-bounded on review).
+**Status: open** (its entropy kill is scope-bounded).
 
 **The approach.** L329(c) pins entries per single-block word class.
 The multi-block extension tracks a window of D consecutive blocks

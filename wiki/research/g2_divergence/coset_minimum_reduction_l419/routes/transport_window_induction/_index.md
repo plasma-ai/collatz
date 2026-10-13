@@ -195,7 +195,7 @@ under the explicit hypotheses A > A_p >= 0, K > K_p >= 0; D, D_p > 1;
 gcd(D_p, 6) = 1; gcd(D, D_p) = gcd(e', D_p) = 1; and gcd(D, 6) = 1 (which
 the canonical section genuinely needs, automatic from A, K >= 1):
 
-1. **The 3^beta generalization** — formerly this card's named open item.
+1. **The 3^beta generalization.**
    With y_t = [sigma 3^beta D_p^{-1} 2^t]_D under the one-sided lift
    3^beta 2^t < D, and s_t = (y_t D_p - sigma 3^beta 2^t)/D, the
    congruence becomes s_t ≡ -sigma eps 3^{beta-K_p} (e')^{-1} 2^t
@@ -214,9 +214,8 @@ the canonical section genuinely needs, automatic from A, K >= 1):
 
 Runnable check (all four clauses plus the 228 + 228 spine cell census):
 `wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/main.py`
-(exit 0 = green). The previously recorded evidence discrepancy — the
-ladder omitting spine rung (5,3) — is closed by that census, which covers
-the (3,2)-(5,3) and (5,3)-(8,5) steps. The reported beta = 0 phases
+(exit 0 = green). That census covers the (3,2)-(5,3) and (5,3)-(8,5)
+steps. The reported beta = 0 phases
 (3, 11, 1686, 1001113, 9365962583, 1507584097278761,
 1146192361748037144726) are minimal because all seven periods are the
 exact multiplicative orders of 2. The runnable certificate is the sibling
@@ -537,18 +536,17 @@ two-sheet closed form: `evidence/floor_closed_form.py`
 (FLOOR_CLOSED_FORM_PASS).
 
 **Consolidated route obligations.** The route's residual obligations map onto
-already-filed objects, no longer one-for-one: (1) the generic-offset phase
+already-filed objects, not one-for-one: (1) the generic-offset phase
 repulsion — the whole remaining quantitative load — is DL-POSITION on
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/_index|dlog_avoidance_count]]
-(now lane-restricted by the (PRUNE) sieve recorded there, and carrying its
+(lane-restricted by the (PRUNE) sieve recorded there, and carrying its
 Fourier fence); (2) the turn-quotient closure condition is dissolved
 (false at the <2> level, unnecessary at the <2,3> level — the
 ladder_step_closure sharpening); (3) beta-index transport is discharged in
 closed form; (4) orientation attachment reduces to a parity count plus one
 anchor-side bit (below); (5) the consumer-window weld is NOT one theorem:
-the earlier reading here — that a single window-identification theorem
-discharges both the consumer weld and DL-ANCHOR — does not survive the
-rung-transfer break
+the reading that a single window-identification theorem discharges both
+the consumer weld and DL-ANCHOR does not survive the rung-transfer break
 ([[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/_index|rung_transfer_break]]).
 The consumer attachment owes five separate clauses, none deletable:
 

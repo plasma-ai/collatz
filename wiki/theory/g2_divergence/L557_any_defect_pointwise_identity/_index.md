@@ -165,7 +165,7 @@ inequality, not relocated registry prose and not an assertion of external
 warrant.  The proof supplies the quantified argument; `evidence/main.py`
 checks its finite shadows but does not itself promote the claim.  The
 statement field differs from the frozen 2026-07-27 text in one
-cross-reference only, disclosed 2026-10-07: its FENCES sentence names
+cross-reference only: its FENCES sentence names
 L567's identity-weld door where the frozen text named L418's (L418 is
 refuted as written, with L567 its qualified successor); the mathematics is
 unchanged.
@@ -200,7 +200,7 @@ wrap (\(R_w=3\)); the exact final-unit residue excludes it, and a
 structurally disjoint orbit-recovered-carry harness found no counterexample
 while five planted defects were detected.  The sole consumed premise is
 L548's Corollary DIV, which the same filing promoted to tier 1 on the
-preceding grade (as of 2026-09-17 it read tier 1; it reads tier 0 in the
+preceding grade (it reads tier 0 in the
 live ledger for want of a retained record of its own); the L548-before-L557
 order is part of this history.  The commissioner's verdict was
 **refutation-failed / contract met**, and the filing promoted L557 to tier

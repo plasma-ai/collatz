@@ -211,13 +211,7 @@ page and in [_proof.md](_proof.md) as they stand. The review's
 harness is retained verbatim under
 [[theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, without a report or grade (no examined paths, date,
-verdict or grader are retained), so it confers no tier. On 2026-10-07
-the 2^71 floor's citation was corrected from the 2020 Barina paper,
-which reports only below 2^68, to the 2025 paper that publishes it, in
-the External inputs paragraph and in [_proof.md](_proof.md) section 4,
-and the statement field's SdW glosses were corrected from the 2005
-printing to v1.44 (2010), whose text prints the consumed band and
-constant; the statement's mathematics is unchanged.
+verdict or grader are retained), so it confers no tier.
 
 ## Roadmap
 

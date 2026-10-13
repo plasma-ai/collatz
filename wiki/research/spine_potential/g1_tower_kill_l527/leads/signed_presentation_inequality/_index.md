@@ -122,7 +122,7 @@ For any nondecreasing `f` and the shape
 
 - `f = Ω(log₂ H*)` — clause 2 applies: without an independent height ceiling at
   the horizon the inequality cannot contradict the entropy bar, and for
-  `K ≥ K₀` it is weaker than `p_w(K) ≤ R_w(K)`. **The staged repair
+  `K ≥ K₀` it is weaker than `p_w(K) ≤ R_w(K)`. **The `R_w(K)`-growing repair
   `×(1+log₂(R_w(K)+2))` sits here**, and enlarging the RHS can only weaken the
   consequence.
 - `f = O(log₂ H*)` — clause 1's witness applies a fortiori (on it
@@ -178,9 +178,9 @@ efficient-presentation or local-window inequality that does not derive its
 hypothesis from H1 belongs to the **L529/TIF\*** lane on its stated word class,
 not to L527.
 
-### 6. Reopening condition — replacing the three originally staged
+### 6. Reopening condition
 
-The three conditions originally staged (derive efficient appearance from H1;
+Three candidate reopening conditions (derive efficient appearance from H1;
 localize past a charged H1 onset; add an `R_w(K)`-growing price) are **not
 sufficient**: none of them supplies a height ceiling, so clause 2 leaves the
 route inert with all three in hand. This entry reopens on **one** condition:
@@ -200,7 +200,7 @@ route inert with all three in hand. This entry reopens on **one** condition:
 Anyone producing that theorem reopens this entry; nobody should re-walk the
 inequality without it.
 
-**The reopening condition is now assessed from both sides, and the route stays
+**The reopening condition is assessed from both sides, and the route stays
 dead.** (i) It is **unmeetable as a universal theorem in every usable
 reading**: by COROLLARY C3 of `h1_appearance_floor` (Proved-rung carriers:
 F″ + the `W_{5/3}` lemmas), every denominator with
@@ -224,7 +224,7 @@ superpolynomial-complexity strata, and the **universal reopening condition
 is retired as unmeetable** in every reading that could have served SPI.
 
 **Successor state of the satisfiable sub-corridor.** The universal reopening
-remains dead by C3, but the class-local satisfiable stratum now reaches
+remains dead by C3, but the class-local satisfiable stratum reaches
 positive entropy: the balanced full-entropy corridor
 ([[research/spine_potential/g1_tower_kill_l527/leads/full_entropy_corridor/_index|full_entropy_corridor]],
 candidate proof) satisfies the arbitrary-polynomial cap with

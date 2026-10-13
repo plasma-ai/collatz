@@ -161,8 +161,8 @@ the maps are pairwise distinct — refuted as stated by independent fresh-contex
 verification, with every other clause surviving. This row is L560's one-clause
 narrowing: per-`(q, c)` bijectivity alone carries the family-uniform price
 sheet (a set of `N` words maps onto `N` classes under *any* bijection), so the
-narrowing costs the kill nothing. The kill itself, part (v), has been open
-since 2026-10-07 (see Standing).
+narrowing costs the kill nothing. The kill itself, part (v), is open (see
+Standing).
 
 **The sign-site.** The `+1` of `3x + 1` enters these budgets exactly twice: as
 the carry condition `v_2(x + 1) = t` that fixes the CLIMB residue `-1`, and as
@@ -219,7 +219,7 @@ distinct exactly from s = 4. Part (v) rests on L167 at tier 0 through a
 transfer of L167's closure off the exceptional set E that L167's statement
 does not assert, over reading sets U the statement does not fix; no
 counterexample is known. Parts (i), (iii) and the rest of (ii) and (iv)
-survived. The grade asserts no tier, so the row is tier 0. On 2026-10-07 the
+survived. The grade asserts no tier, so the row is tier 0. The
 two refuted sentences were corrected as the grade names, to the compound
 union at depth >= T in (ii) and to windows s >= 4 in (iv), and (v) moved
 unchanged into the statement's part headed "OPEN (not proved in this tree)";
@@ -245,16 +245,16 @@ this row narrows; every other clause of L560 survived its independent
 verification, and the adopted refutation harness beside L560's evidence re-runs
 against this row's subject matter unchanged. The surviving fragments of both are
 restated here with proof rather than cited. The statement's two glosses on L167
-read the live ledger; they were brought to tier 0 on 2026-10-07, after the
+read the live ledger; they were brought to tier 0 after the
 retained verification record examined the statement with them at tier 1.
-On 2026-10-07 the statement's AP-tail clause in (iii) was corrected from
+The statement's AP-tail clause in (iii) was corrected from
 "{x == a mod M, x >= x*}", which reused the odd label modulus M, to
 "{x == a mod N, x >= x*} of any modulus N >= 1" with density 1/N: the proof
 of Lemma 10 in _proof.md takes the tail `A n [x*, oo)` at the progression's
 own modulus, a power of two on the killer layers Theorem 12 applies it to.
 
 **Earlier verification (2026-07-30).** The whole statement as it stood
-before 2026-10-07 survived the independent batch
+before the corrections recorded in Standing survived the independent batch
 fresh-context adversarial verification (its L571 section of the report of
 2026-07-30T15:04:16Z, retained as
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|the
@@ -278,7 +278,7 @@ the attacks; the verdict is limited to the pinned statement's witnessed
 inventory and does not enlarge its explicit reader, multiplier, density, or
 finite-window fences. The commissioning grader graded that non-author
 record and adjudicated the move to tier 1 for that statement. The record
-warrants no tier for the statement as changed on 2026-10-07.
+warrants no tier for the changed statement.
 
 This grading record was itself adjudicated **refuted-as-stated** — record
 only, no finding on the mathematics and no tier move — on the report of
@@ -290,7 +290,7 @@ green from this tree), and the harness was described as unqualifiedly
 three-leg-disjoint where the census leg shares the author's
 complete-period predicate-scan primitive (the route relation above is now
 stated leg by leg). The record warrants exactly what it asserts. A card
-the batch report read, L325, changed after it: on 2026-09-05 the
+the batch report read, L325, changed after it: the
 Significance and 'Scope and later progress' paragraphs of its card body
 were rewritten to record that L683 supplies the reciprocal-sum floor and
 that L325(e) composes with it to exclude the tame face; L325's statement,
@@ -309,12 +309,13 @@ read the earlier text.
 - [x] Non-eating (exact `1/M` CRT shares), AP-tail survival, and the
       natural-density-zero corollary.
 - [ ] The s4/s4b BAR verdict with an explicit upper-natural-density-zero
-      quantifier, at `q = 3` and its twin: open since 2026-10-07. Name the
+      quantifier, at `q = 3` and its twin: open. Name the
       covered reading sets `U`, and prove here that L167's closure holds off
       `E` (or cite a premise at tier >= 1 that asserts it).
 - [x] Independent whole-statement verification: the batch
       fresh-context adversarial pass returned refutation-failed on the whole
-      displayed statement as it stood before 2026-10-07, fenced to the
+      displayed statement as it stood before the corrections recorded in
+      Standing, fenced to the
       witnessed inventory (the earlier-verification paragraph above).
 - [x] Grading record adjudicated refuted-as-stated — record only, no tier
       move — by the later batch fresh-context verification ([[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_batch_report|its retained report]]); repairs applied: the keeper legs adopted under
@@ -336,6 +337,6 @@ corrected statement. The F6 evidence repair and a `q = 5, 9` decrease kill are
 optional. Consumer-side, the terminal-stale row
 [[theory/wall/wallb/d4_d5/L302_tao_mechanism/_index|L302]] repoints its
 residue-closure supply onto this row's clause (i) and re-verifies whole behind
-its own recorded gates; this row no longer stands at tier 1. Any citation of
+its own recorded gates; this row stands at tier 0. Any citation of
 this row stays inside its fences: the verdict does not enlarge the explicit
 reader, multiplier, density, or finite-window fences.

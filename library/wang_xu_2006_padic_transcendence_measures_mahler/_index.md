@@ -111,7 +111,7 @@ paragraph on PDF page 1 (the opening page, which prints no folio). Remarks 1 and
 unread. The original finding remains FAIL for its frozen subject; this repaired
 transcription has no fresh source-fidelity verdict. The consequence and
 application remain unverified, and source proofs are not verified. Disclosure:
-on 2026-10-07 the digest's reading of Remark 2 was narrowed from a
+since the review, the digest's reading of Remark 2 has been narrowed from a
 general-theorem / special-case relation between the two papers to the Wang 2006
-paper's Theorem 2 alone, and transcendence of `f` over `C_p(z)` was added to the
-hypotheses the Bugeaud-Yao application carries.
+paper's Theorem 2 alone, and transcendence of `f` over `C_p(z)` has been added
+to the hypotheses the Bugeaud-Yao application carries.

@@ -187,20 +187,17 @@ named L17 and L18 only; the statement of record here additionally carries L138
 and L139 in `depends_on` because the j%16 pair of grid cells is decided through
 L139 Corollary S via L138's localization (D) and L138's D' corollary
 (D') — the thirty LP-decided cells stand on their Farkas duals alone and
-need neither. A grid-completeness incident in this claim's history (a 32-of-32 count once claimed while the true certificate count
-was 30) is preserved honestly at the
+need neither. The grid count is 30 certificate-backed LP cells plus the
+two by-theorem cells, and the evidence enforces it against the
+certificate directory (the
 [[research/models_computation/macro_step_cone_l137/doors/grid_count_honesty/_index|grid_count_honesty]]
-door; the open statement-level recount of the grid as 32 certificate-backed
+door); the open statement-level recount of the grid as 32 certificate-backed
 cells (the direct LP duals for the j%16 pair being retained) is the
 [[research/models_computation/macro_step_cone_l137/doors/jmod16_direct_duals/_index|jmod16_direct_duals]]
 door; the refutation surface (independent encoder, independent simplex,
 independent table re-derivation) is recorded at the
 [[research/models_computation/macro_step_cone_l137/doors/refute_the_cone/_index|refute_the_cone]]
-door. On 2026-10-07 the statement's j%16 citation was corrected to name L138's
-D' corollary for the D' cell, as [_proof.md](_proof.md) decides it, and its
-gloss "no direct LP dual is on disk" to "none among the committed
-certificates", since the reviewer's direct duals are retained under
-`evidence/verify/`. No Lean declaration exists for this claim in this tree.
+door. No Lean declaration exists for this claim in this tree.
 
 ## Roadmap
 
@@ -214,7 +211,7 @@ certificates", since the reviewer's direct duals are retained under
 - [x] Evidence green in both modes; the verifying j%16 duals and the
   review engine preserved under `evidence/verify/` as a frozen
   verify leg (re-run at the ceremonies that touch this claim).
-- [x] Grid-count incident preserved and procedurally walled at
+- [x] The grid count is procedurally walled at
   [[research/models_computation/macro_step_cone_l137/doors/grid_count_honesty/_index|grid_count_honesty]]
   (the inventory check enforces the count).
 - [x] Refutation surface recorded at

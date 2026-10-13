@@ -49,13 +49,13 @@ positive-integer nonclaim was respected. This candidate verdict attaches only
 to the frozen bytes and asserts no promotion. The integer-restricted successor
 remains open and inherits no conclusion from the positional witness.
 
-On 2026-09-14 the Rudolph passage under "The surviving repaired program and
-bridge price" was restated from the source (the p = 2, q = 3 circle statement
-for a Borel probability measure invariant under both multiplier maps and
-ergodic for their semigroup, with positive entropy for one generator), and the
-broader wording "positive entropy for a semigroup element" was marked as not
-supported by the inspected source; the WSTAR verification recorded under
-`evidence/verify/` (record of 2026-08-01) read the earlier text.
+Since the review, the Rudolph passage under "The surviving repaired program
+and bridge price" has been restated from the source (the p = 2, q = 3 circle
+statement for a Borel probability measure invariant under both multiplier maps
+and ergodic for their semigroup, with positive entropy for one generator), and
+the broader wording "positive entropy for a semigroup element" has been marked
+as not supported by the inspected source; the WSTAR verification recorded
+under `evidence/verify/` (record of 2026-08-01) read the earlier text.
 
 ## Would deliver
 

@@ -176,13 +176,7 @@ second-route harness preserved from the review (the full-range direct
 leg at l = 15..20 plus the fresh-m sweep), retained under
 [[theory/g2_divergence/c1/L106_deviation_cell_derivation/evidence/verify/_index|evidence/verify/]]
 with a one-line quick gate. That harness is a reviewer leg without a
-report or grade, so it confers no tier. On 2026-10-07 the
-chain-algebra reading's rotation action (framing only; no proof step
-consumes it, and the statement is unchanged) was corrected from the
-single shift i_r -> i_r + 2 to the suffix shift i_s -> i_s + 2 for
-every s > r with l -> l + 2, since v -> 4v + 1 inserts two even steps
-after the rotated odd step (T^3(4v + 1) = T(v) at m = 3), in _proof.md
-"The chain-algebra reading" and the Conventions paragraph above.
+report or grade, so it confers no tier.
 
 ## Roadmap
 

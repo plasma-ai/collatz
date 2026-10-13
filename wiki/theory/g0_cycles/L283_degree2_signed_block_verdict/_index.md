@@ -103,14 +103,7 @@ and the guard-inertness reading is made structural (identical pure-only counts
 at both signs) rather than a vertex diagnostic, which is pivot-path dependent.
 Author-recorded (tier 0): no independent verification record (subject paths,
 date, scope, verdict) is retained under `evidence/verify/`; the standing rests
-on the proof and evidence named here. On 2026-10-07 the statement's support
-clause was corrected from "its support is coboundary chain columns or gap x a_L"
-to the structural reading the proof and evidence assert (full-mode life
-chain-carried; identical pure-only counts at every guarded-only decision, both
-signs, resolved by plain-row re-adjunction at c = -1 and by L282's grid at
-c = +1), since the gap x a_L vertex support is pivot-path dependent and not
-asserted ([[theory/g0_cycles/L283_degree2_signed_block_verdict/_proof|_proof]]
-leg C, *Support read*; `evidence/main.py` leg C, check C2).
+on the proof and evidence named here.
 
 ## Roadmap
 

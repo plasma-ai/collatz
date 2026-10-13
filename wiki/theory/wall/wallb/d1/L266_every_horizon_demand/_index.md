@@ -210,16 +210,10 @@ proof chain, made because the lane's later rows cite MF1/MF2
 load-bearing (the dip ledger's DL2(ii) consumes MF1 directly), is
 described as having found no gap; no report, grade or verification
 record of it is retained in this repository, so it warrants no tier.
-On 2026-10-07 the proof's Step 2 telescope was corrected from
-O L3 - (n' - O) + err to O L3 - n' + err (odd steps give L3 - 1 +
-err, even steps -1); the next display already used the corrected
-form, so the chain is unchanged. The machine leg is self-contained
+The machine leg is self-contained
 in this folder. The open face is a door: the dip
 ledger itself (frequency via anchor-density control), the named
-residual this round defines and does not claim. On 2026-10-07 the
-statement's WHAT IS NOT CLAIMED (3) was corrected from "no divergent
-orbit exists to sample" to "no divergent orbit is known to sample":
-whether a divergent T-orbit exists is open.
+residual this round defines and does not claim.
 
 ## Roadmap
 

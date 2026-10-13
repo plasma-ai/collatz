@@ -157,15 +157,7 @@ the canonical evaluator from L167's evidence home at run time. Its
 window calculus is exact and its MT19937 corpus selector and
 conservative skip guard are disclosed above. Tier 0 as filed:
 authored here; independent verification of this narrowed whole
-statement remains to be done. On 2026-10-07 the statement's
-family-leg count was corrected from 192 kill-family windows to 192
-kill-family comparisons over 156 distinct windows (the jump-x member
-is built at one wt per t, independent of w), per the family-leg loop
-of evidence/main.py. On 2026-10-07 the proof's section 1 inductive
-step was corrected from tripling only the main term to cp_{j+1} =
-3 cp_j + 2^j, and its remark that cp >= 0 exactly when o is counted
-correctly was replaced by the uniqueness of o in the identity (an
-undercount leaves cp positive).
+statement remains to be done.
 
 ## Roadmap
 

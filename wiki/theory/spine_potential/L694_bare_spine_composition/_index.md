@@ -140,14 +140,7 @@ survived one independent hostile verification cycle on the mathematics,
 with its dependency check failing at the tier-0 rows the condition names
 (C4's overreach in the shared derivation was repaired by the author and is
 excluded from this row's statement); this card/statement pairing has not
-itself been audited.  On 2026-10-07 the statement's spine hypothesis was
-corrected from a cofinal admissible (LC) spine whose first-rung caps
-bound the fiber sizes to one with `Q_j >= 6` at every rung as well, as
-the shared derivation's "The bare-spine composition" and "The exact
-fibers and the H1 split witness" sections state it (the exact fiber
-`{-6,...,-1}` carrying the `-6/-5` witness needs `6 D_j < M_j` at every
-rung); this narrows the general-spine claim and leaves its `L(6)`
-content, where every `Q_i = 6`, unchanged.
+itself been audited.
 
 ## Roadmap
 

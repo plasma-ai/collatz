@@ -238,14 +238,13 @@ points; no known prime suffices" -- is therefore retired: the sweep
 points never needed prime-by-prime avoidance. What remains beyond
 the shell is the two-defect family: two +-1 defects at positions
 (m_1, m_2) reduce, by the same unit collapse, to a THREE-monomial
-integer (five signed 2-3-monomials with the unit conductor expanded
--- an earlier draft of this remark called it a "4-term S-unit
-equation", repaired as a miscount) whose corner/straddle
-configurations are not covered by any single-unit regime argument
+integer (five signed 2-3-monomials with the unit conductor expanded)
+whose corner/straddle configurations are not covered by any
+single-unit regime argument
 ([[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|door]]).
-An earlier count of the single-unit mechanism's partial coverage of
-the area-2 strata (92.8/76.0 percent at j = 7/8) carried no runnable
-derivation and is repaired as unsupported on the door; the family is
+The 92.8/76.0 percent figure for the single-unit mechanism's partial
+coverage of the area-2 strata at j = 7/8 has no runnable derivation and
+is unsupported (see the door); the family is
 attacked whole, at every convergent level j >= 4 and for letter-valid
 words at j = 3, by
 [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576]]'s

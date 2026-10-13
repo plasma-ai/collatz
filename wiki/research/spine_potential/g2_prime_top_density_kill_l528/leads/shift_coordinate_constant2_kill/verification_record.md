@@ -6,7 +6,7 @@ desc: |
   twin-coordinate display alone — the plus-lane core (shift coordinate, renewal, exact
   sustaining set, capital formula, and the theorem excluding
   eventually constant depth 2) survived every refutation attempt.
-  No tier is asserted; the lead stayed tier 0.
+  No tier is asserted, and the record makes no tier move.
 tags: []
 sources: []
 created: 2026-08-05T00:00:00Z

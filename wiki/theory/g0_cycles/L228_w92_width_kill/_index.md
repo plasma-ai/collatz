@@ -87,8 +87,7 @@ floor xbar = X0 in its m2 = m - 1 branch. Its premise is not assumed: it
 is certified at
 K = q' (1.9515e20 <= 2.0340e20, a 4.2% margin in K) and directly at
 each of the nine candidates. The margins of record are
-multiplicative factors -- Lambda_K / (W_rep/3) -- not bit counts; a
-historical unit slip in one frozen record was corrected to factors,
+multiplicative factors -- Lambda_K / (W_rep/3) -- not bit counts,
 and the factors are what this page's evidence re-derives.
 
 **How to verify.** Re-derive the statement against

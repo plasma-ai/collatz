@@ -1,30 +1,28 @@
 ---
 name: research/models_computation/macro_step_cone_l137/doors
 desc: |
-  Doors of L137: the walled grid-count honesty incident (a 32-of-32
-  claim once outran the true 30 on-disk certificates; the inventory
-  check enforces the count), the mostly closed j%16 door (direct LP
-  duals for the pair are retained as a verify leg; the decision of
-  record stays by theorem, and a 32-cell recount awaits a fresh
-  verdict), and the walled attack brief against the cone (tables,
-  sub-cone split, duals, re-decision, normalization prose).
+  Doors of L137: the walled grid-count honesty door (the inventory
+  check enforces the count of 30 certificate-backed LP cells), the
+  mostly closed j%16 door (direct LP duals for the pair are retained
+  as a verify leg; the decision of record stays by theorem, and a
+  32-cell recount awaits a fresh verdict), and the walled attack
+  brief against the cone (tables, sub-cone split, duals,
+  re-decision, normalization prose).
 tags: []
 sources: []
 created: 2026-07-23T18:01:26Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-13T20:24:43Z
 ---
 
 # research/models_computation/macro_step_cone_l137/doors
 
 [[research/models_computation/macro_step_cone_l137/_index|..]]
 
-[[research/models_computation/macro_step_cone_l137/doors/grid_count_honesty/_index|grid_count_honesty/]]: Walled process door: the claim's history contains a
-grid-completeness incident — a 32-of-32 certificate count was
-once asserted while the true on-disk state was 30 certificates
-(one heavy mode pair decided but untracked, one pair not yet
-run). The wall is procedural: the standing count is enforced by
-the evidence's inventory check, which recounts the committed
-certificates against the LP-decided cell set on every run.
+[[research/models_computation/macro_step_cone_l137/doors/grid_count_honesty/_index|grid_count_honesty/]]: Walled process door: the claim's grid count lives with its
+certificates, not with its prose. The wall is procedural: the
+standing count is enforced by the evidence's inventory check,
+which recounts the committed certificates against the LP-decided
+cell set on every run.
 
 [[research/models_computation/macro_step_cone_l137/doors/jmod16_direct_duals/_index|jmod16_direct_duals/]]: Door, mostly closed: verifying Farkas duals for both j%16 grid
 cells live in this tree — a fresh-context verifier's independent

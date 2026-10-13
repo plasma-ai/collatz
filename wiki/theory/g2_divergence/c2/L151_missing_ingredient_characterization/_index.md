@@ -206,18 +206,6 @@ Definition R1 name the objects Hypothesis MI quantifies over.
 Machine evidence green end to end.
 The open flanks -- MI-1 in the pinned grammar, the
 affine-refinement case, the cover half -- are doors, not claims.
-On 2026-10-07 the statement's (II)(c) gloss of L133 was corrected
-from "pin + unbounded-depth cuts + congruence base give exact
-self-propagation with zero discarded mass" to the +1-side
-one-generation determination by the affine state sigma_1 on a
-growing affine filtration, with no pin consumed (L133 statement
-(b) and its +1-side scope note); the sufficiency bookkeeping flank
-is weakened to the +1 side. On 2026-10-07 the statement's (II)(c)
-open affine-refinement case was corrected from the unqualified
-"affine-refinement case of (MI-b) necessity" to a finite family of
-affine cuts fixed independently of the node, since node-dependent
-families are decided on the +1 side by sigma_1 (L133 statement (b);
-the affine-refinement door's target).
 
 Recorded by its author (tier 0). This card describes a fresh-context
 refutation review -- fidelity checked against the old proof page's full

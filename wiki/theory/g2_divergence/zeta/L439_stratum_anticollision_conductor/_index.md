@@ -78,15 +78,13 @@ point), and the truncated explicit formula (L440, sibling claim of
 this theme) records it as the lane's conductor leg without consuming
 it in its proofs.
 
-**Scope honesty (repaired display).** The anti-collision input this
-sharpens is a *same-stratum* statement, and the sharpening A - 2
-lives strictly in that scope. The agreement-length ceiling A - 1
-for distinct equal-length periodized words is attained only by
-unequal-weight pairs -- and there the valuation-agreement equality
-itself fails (the A = 2 witness in the statement), so no part of
-this claim transports across strata. An earlier display of this
-material stated the cross-stratum reading carelessly; the statement
-above carries the scope fence explicitly.
+**Scope honesty.** The anti-collision input this sharpens is a
+*same-stratum* statement, and the sharpening A - 2 lives strictly in
+that scope. The agreement-length ceiling A - 1 for distinct
+equal-length periodized words is attained only by unequal-weight pairs
+-- and there the valuation-agreement equality itself fails (the A = 2
+witness in the statement), so no part of this claim transports across
+strata. The statement above carries this scope fence explicitly.
 
 **External-statement note.** The bound A - 1 that this claim
 sharpens to A - 2 coincides with the anti-collision input P3 of an
@@ -114,7 +112,7 @@ content was historically filed under the bare-slug
 anti-collision/conductor section), which carried no registry row of
 its own. The filed statement adds the explicit "fails mod 2^(A-2)"
 direction (equivalent to the source's attainment claim, no drift),
-and the source's F-4 cross-stratum scope repair is declared in the
+and the source's F-4 cross-stratum scope fence is stated in the
 page's own prose. Nothing on this page inherits external standing
 from the old record; the proof and evidence are self-contained.
 
@@ -146,8 +144,7 @@ preserved verbatim under
 [[theory/g2_divergence/zeta/L439_stratum_anticollision_conductor/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, without a report, grade or subject revision, so it confers
 no tier: no verification record of an independent review of this claim is
-retained in this repository. As of 2026-09-17 the card read tier 1 on that
-description alone.
+retained in this repository.
 
 ## Roadmap
 

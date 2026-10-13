@@ -63,7 +63,7 @@ permission with no general open-content license
 (https://www.proofatlas.ai/formalizations/positive-density-log-time-collatz/,
 read 2026-10-02), so every other right is reserved; the Apache-2.0 term there
 covers the Lean source only, which this card does not hold. The version 2 bytes
-that were read are not held; the extracted statements below were re-read against
+that were read are not held; the extracted statements below are read against
 version 2.1 (the "Version 2.1 read" paragraph below). The accompanying
 [formalization page](https://www.proofatlas.ai/formalizations/positive-density-log-time-collatz/) and [version 2 artifact
 page](https://www.proofatlas.ai/proofs/artifact.collatz.positive_density_log_time.lean-package.v002.html)

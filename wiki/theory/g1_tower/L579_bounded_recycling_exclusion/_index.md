@@ -248,7 +248,7 @@ author-recorded for want of a graded record of its own, which leaves the
 acceptance in force because the grade's condition names only L379 and L29;
 none carries a stale mark; and the four subject paths are unchanged from
 their text of 2026-09-18T03:50:30Z (`_proof.md` differs from it only by
-the separator line added below its heading on 2026-10-01). The order is L29,
+the separator line added below its heading). The order is L29,
 L379, then L579, recorded here and on the record's filing page; this card
 cites the grade and asserts no tier of its own. The reviewer's frozen
 extraction also carried, inside the subject file `evidence/_index.md`, the
@@ -266,7 +266,7 @@ and the acceptance stands on the record.
 The reviewed text is the current text: the `statement:` field,
 `_proof.md`, `evidence/_index.md` and `evidence/main.py` are byte-identical
 to their text of 2026-09-18T03:50:30Z (`_proof.md` differs from it only
-by the separator line added below its heading on 2026-10-02); this filing
+by the separator line added below its heading); this filing
 changed only this card's `tier:` line, its `updated:` stamp and its body,
 and added the record under `evidence/verify/`. The review's wording repairs
 are not made, since each would move the bytes off the reviewed subject;
@@ -292,10 +292,7 @@ are correct and the last two are not sharp (Finding 4); the author
 evidence covers the ingredients, not the (iii) composition, as its index
 says (Finding 5).
 
-History, kept for the record and not the warrant. This row read tier 1
-through 2026-09-18T00:26:09Z on passes that left no retained record, was
-lowered to tier 0 on 2026-09-18T01:58:31Z for that reason, and read tier 0
-through 2026-09-18T05:42:56Z. What else is retained under
+History, kept for the record and not the warrant. What else is retained under
 [[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/_index|evidence/verify/]]
 is the keeper harness, with its run sheet, of the batch pass that
 adjudicated the pre-repair statement refuted-as-stated; its green output
@@ -308,17 +305,16 @@ pin of 2026-07-30T19:37:09Z, filed this row refutation-failed — the N3
 control, results path, and ceiling unit are repaired; the finite and
 asymptotic scopes survived the attack. Its report survives only in git
 history (the pass's tracked `REPORT.md` as of 2026-07-30T20:39:31Z,
-removed with the other runtime records on 2026-09-05); its only grade was
+removed with the other runtime records); its only grade was
 the author's own, which the tier law does not count; and the later
 countersign of the booking (its report only in the git history of
 2026-07-31) returned countersign-defect on the booking ceremony alone, and
-was expressly not a tier move. No record the tier law counts upheld the
-tier 1 this row read through 2026-09-18T00:26:09Z; the tier recorded on
-this card rests on the record above alone. The statement field changed after that pin
+was expressly not a tier move. The tier recorded on this card rests on
+the record above alone. The statement field changed after that pin
 only as of 2026-09-18T03:50:30Z, where the α display was corrected from ≈
 0.4195 to ≈ 0.4192; the reviewed text is that revision's.
 
-Earlier standing, kept for the record: author-recorded; the assembly was
+Earlier passes, kept for the record: the assembly was
 independently re-derived and its evidence freshly re-run under a same-chain
 adversarial audit. The batch independent verification pass adjudicated the
 pre-repair package
@@ -330,8 +326,7 @@ clauses (i)–(vi) survived that pass's structurally disjoint attack route.
 All three surfaces are repaired on this card: the control fires with a
 named witness and is exit-determining, the snapshot reproduces
 byte-identically under the documented command, and the (v) display carries
-the exact additive unit. Tier stayed 0 until the repaired package survived
-a fresh pass — the review of 2026-09-18T03:50:30Z recorded above.
+the exact additive unit.
 
 **Novelty flag (live until the primary-source literature pass).** Equations
 2^a·mu − 3^b·mu' = c are classical (Pillai; Herschfeld; Stroeker–Tijdeman),

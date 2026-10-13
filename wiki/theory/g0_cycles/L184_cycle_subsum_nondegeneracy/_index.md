@@ -117,11 +117,10 @@ rather than to cycle-shaped data, since the latter admits the explicit
 degenerate families cataloged here. Author-recorded (tier 0): no
 independent verification record (subject paths, UTC date, scope,
 verdict) is retained under `evidence/verify/`; the standing rests on the
-proof and evidence named here. On 2026-10-07 the statement's part-B clause
-was corrected from "realized from k = 3 on" to "first realized at k = 3",
-with the witnessed ranges (T side every k = 3..8, twin k = 7, 9), since
-`_proof.md` section D and the evidence's candidate boxes exhibit witnesses
-only there and give no argument for every k >= 3.
+proof and evidence named here. The statement's part-B clause says "first
+realized at k = 3", with the witnessed ranges (T side every k = 3..8, twin
+k = 7, 9): `_proof.md` section D and the evidence's candidate boxes exhibit
+witnesses only there and give no argument for every k >= 3.
 
 **Literature.** [[../library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/theorem_1_1|The s-unit
 shelf's Evertse-Schlickewei-Schmidt card records the uniform counting

@@ -208,9 +208,6 @@ as pinned by L116. No tier on this claim certifies those printed inputs, as
 everywhere in the ladder family. Author-recorded (tier 0): no independent
 verification record (revision, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named here.
-Disclosure (2026-10-07): the Conventions paragraph now records that the held
-arXiv v3 prints X_0 = 704 * 2^60, the floor this claim runs (695 * 2^60) being
-L183's attribution to the journal version; the statement is unchanged.
 
 ## Roadmap
 

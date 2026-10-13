@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:09:53Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-13T20:24:43Z
 ---
 
 # research/models_computation/affine_measure_unsat_l43/doors
@@ -40,8 +40,8 @@ decision-ready shape.
 existence attack (any exact SAT witness refutes outright),
 independent re-encoding with own Farkas duals, core minimality
 points, the D' core re-derived from scratch — plus the
-demotion-grade label-translation catch: the core as first printed
-(T1/T7 at i even) is jointly SAT, kept falsifiable by an exact
+demotion-grade label-translation catch: the core read with T1/T7
+at i even is jointly SAT, kept falsifiable by an exact
 witness leg. Walled by the verified duals and the hand-checkable
 core chain.
 

@@ -165,7 +165,7 @@ Tier 0 — a composition of tier-0 objects, stated as such. Consumed
 at recorded rung: L609, tier 0, author-recorded (depends on
 L607/L608, both tier 0; the tier-1 gates are open, so the whole AFS
 package's verification debt applies to everything filed here); the
-annex's drifted-class correction, tier 0; the score dictionary,
+annex's drifted-class section, tier 0; the score dictionary,
 tier-0 lead material riding L683 (tier 0); the precedent
 RATE-OCC/SLOW-KILL, tier 0. Provisional standing propagates:
 everything here inherits L609's tier-0 foundation until its verify

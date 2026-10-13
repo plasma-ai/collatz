@@ -124,17 +124,7 @@ any mechanism pressing the lane's open gap must read where arrivals
 land, not how deep]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its
-author at tier 0. On 2026-10-07 the statement's floor (2) was corrected
-from the chain n_{t_i} >= (2^{d_i} - P_i)/q_i >= (2^{d_i} - B)/B, whose
-middle inequality fails when 2^{d_i} < P_i (B = 10, germ -9, n = 1,
-d = 1: -7 < -4/5), to the two floors n_{t_i} >= (2^{d_i} - P_i)/q_i
-and n_{t_i} >= (2^{d_i} - B)/B, each of which holds (L110(i)(b); the
-second directly when 2^{d_i} >= P_i and trivially otherwise), with the
-matching repair of the proof's section (1)-(2); and the proof's
-section (3) justification that the per-germ floor is <= 1 was
-corrected from "x_j > 1 makes r_j positive" (the germs x_j are
-negative: x_1 = -7, x_2 = -143/17) to the depth-value lock
-q_j + P_j >= 2^{2j + 1}.
+author at tier 0.
 
 ## Roadmap
 

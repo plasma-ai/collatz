@@ -224,10 +224,9 @@ L527's own definitions (`D3`, pd —
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]'s anchor
 setting, and
 [[theory/g2_divergence/div/L326_mod3_sieved_packing_cap/_index|L326]]
-(tier 0 in the live ledger — it read tier 1 until it was lowered on
-2026-09-18; consumed by the COROLLARY's item (iii): the archimedean
-input class is pre-killed through it). Classical, statement-level,
-untranscribed: the parity-vector
+(tier 0 in the live ledger; consumed by the COROLLARY's item (iii): the
+archimedean input class is pre-killed through it). Classical,
+statement-level, untranscribed: the parity-vector
 bijection (Terras/Everett; Lagarias's 2-adic conjugacy); lifting the
 exponent at 2. Nothing here consumes L305, L328, L378, L381 or L521.
 `evidence/main.py` composes the four checks and exits 0 — THEOREM 1
@@ -284,10 +283,9 @@ embargo; the components are classical and named as such — the
 parity-vector bijection Terras/Everett with Lagarias's 2-adic
 conjugacy, lifting the exponent at 2 — and the inverse-cylinder
 construction is published in substance). The statement's SETTING
-gloss "L379, tier 1" records the standing L379 held until it was
-lowered on 2026-09-17; L379 has since returned to tier 1 on the
-record filed under its `evidence/verify/refutation_review/`. On
-2026-10-07 the statement's THEOREM 1 Consequence was corrected from
+gloss "L379, tier 1" matches the live ledger: L379 stands at tier 1 on
+the record filed under its `evidence/verify/refutation_review/`. Since
+both passes, the statement's THEOREM 1 Consequence was corrected from
 "begins three steps after the seed's last nonzero inverse-cylinder
 bit" to "begins three steps after tape exhaustion (time `2q`), four
 after the seed's last nonzero inverse-cylinder bit `η_{2q−1}`": the

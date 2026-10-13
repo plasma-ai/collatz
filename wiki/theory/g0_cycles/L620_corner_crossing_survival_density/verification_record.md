@@ -43,7 +43,6 @@ retained in part (D), `sigma_1`/`sigma_2` re-presented as certified brackets
 with display-law corrections, the width annotation replaced by the exact safe
 allowance `5/2^51`, and `evidence/bracket_check.py` added as the brackets'
 real-enumeration leg (expected terminal line `RESULT: PASS (20/20 checks)`).
-The repaired statement was filed on 2026-08-01.
 
 ## Repaired-statement verification
 

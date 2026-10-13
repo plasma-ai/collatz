@@ -193,7 +193,7 @@ and Scope paragraphs, [_proof.md](_proof.md), `evidence/_index.md` and
 folder has changed only in this card's tier line, `updated:` stamp and body
 (Standing and Roadmap), the `verify/` row and `updated:` stamp in
 `evidence/_index.md`, the added `evidence/verify/` record, and two finding
-repairs made on 2026-10-07, each an edit to a reviewed byte that the filed
+repairs, each an edit to a reviewed byte that the filed
 report did not review: the Scope sentence on cycle-containing spans reads
 as Finding 1 proposes, and `_proof.md` (iv)(c) cites the one-line floor
 argument rather than (iii)'s conditional second bound (Finding 2); neither
@@ -236,8 +236,8 @@ tier 2 is not in question.
   entry" precise (cycle entry at index 109, the first repeated value at
   index 112) (Finding 3); keep the equality-case leg on the ride of 3, the
   leg that pins the cap's exact form (Finding 4). Findings 1 (Scope
-  wording) and 2 (`_proof.md` (iv)(c) citation) were repaired on
-  2026-10-07 and are disclosed on the standing line.
+  wording) and 2 (`_proof.md` (iv)(c) citation) were repaired and are
+  disclosed on the standing line.
 - [x] Machine evidence green in quick and full modes; the ledger
   display is attained with zero slack at every span, and the packing
   cap is attained exactly on the ride of 3.

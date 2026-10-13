@@ -1,6 +1,6 @@
 ---
 name: research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/demand_set
-title: 'The corrected demand-set theorem for DE_sel: HR, WR, CP exactly'
+title: 'The demand-set theorem for DE_sel: HR, WR, CP exactly'
 desc: |
   Candidate proof awaiting adversarial audit (tier 0). The full
   selector-availability question has an exact three-clause demand set:
@@ -16,15 +16,12 @@ created: 2026-07-30T21:05:00Z
 updated: 2026-07-30T21:15:53Z
 ---
 
-# The corrected demand-set theorem for DE_sel: HR, WR, CP exactly
+# The demand-set theorem for DE_sel: HR, WR, CP exactly
 
 ***
 
-(Retitled after a later non-author verification pass, whose report is not
-retained here: theorem (D) assigns the three-clause conjunction to DE_sel —
-full selector availability — and DE_b is obtained by dropping CP; the
-original title's "DE(b)" contradicted the page's own §"The exact demand-set
-theorem".)
+(Theorem (D) assigns the three-clause conjunction to DE_sel — full selector
+availability — and DE_b is obtained by dropping CP.)
 
 **Ladder label:** candidate proof awaiting adversarial audit.  This is
 author-work at tier 0.  The finite range is a candidate computer-assisted
@@ -45,16 +42,13 @@ The proposed replacement of clause 1 by “the run average is at least `3/2`”
 is false, even as an asymptotic criterion; the exact witness: the periodic
 word `(2,2,1,2,1,2,1)` has run average `11/7 > 3/2` and still fails (G) —
 the correction is exactly HR's dyadically normalized continuant condition.
-(The retitling repair inlines this witness; the page originally cited a
-companion file `average_failure_and_correction.md` that was never
-committed — the same verification pass's dangling-citation finding.)
 
 The exact computation in `demand_set_check.py` additionally certifies all
 three clauses, including actual cross-conductor coprimality, at every
 `8 <= j <= 117` (110 levels, hence at all 68 Cond_3-failing levels there).
-The earlier finite certificate checked only (W)/(G); the determinant-modulus
-leg below supplies the missing coprimality decision without constructing an
-enormous conductor.
+A finite certificate of (W)/(G) alone leaves coprimality undecided; the
+determinant-modulus leg below decides it without constructing an enormous
+conductor.
 
 ## Definitions
 

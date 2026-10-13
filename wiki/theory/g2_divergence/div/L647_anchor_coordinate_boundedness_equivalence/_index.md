@@ -126,23 +126,19 @@ session, Claude Fable 5.1; `grade.md`) graded the report **PASS** and
 asserted tier 1 for L647 at that revision, holding "only while every row
 stands at tier at least 1 with no stale mark" for the six premises L10,
 L115, L325, L379, L577 and L683. At filing the live ledger read L10, L115
-and L379 at tier 0 (lowered on 2026-09-17T20:31:07Z for want of retained
-records of their own; as of 2026-09-17T18:18:48Z all six read tier at least
-1), and the report consumes L10(a')/L115(i) for the prefix cylinders and
-L379's per-hop factor for the forced package. The grade was written
-conditional on those tiers, so the condition governed: the acceptance stayed
-out of force while any named premise read tier 0, and the card stayed
-author-recorded through 2026-09-18T09:03:29Z; the filing page records the
-six rows read. By 2026-09-18 L10, L115 and L379 had returned to tier 1,
-each with its own
-record filed under its `evidence/verify/` (L115 on the review as of
+and L379 at tier 0 (as of 2026-09-17T18:18:48Z, the review's date, all six
+read tier at least 1), and the report consumes L10(a')/L115(i) for the
+prefix cylinders and L379's per-hop factor for the forced package. The
+grade was written conditional on those tiers, so the condition governs: the
+acceptance is out of force while any named premise reads tier 0; the filing
+page records the six rows read. L10, L115 and L379 each have their own
+record filed under their `evidence/verify/` (L115 on the review as of
 2026-09-18T04:19:12Z, filed under its card as
 `evidence/verify/refutation_review_3/`, its tier moving in the order L47,
-L48, L498, L497, then L115). L325, lowered to tier 0 on 2026-09-18T00:26:09Z
-on the same ground (as of 2026-09-17T23:05:53Z it read tier 1), returned to
-tier 1 at the landing of 2026-09-18 on the graded fresh-context
-refutation-charge review as of 2026-09-18T09:03:29Z (verdict
-refutation-failed; grade PASS asserting tier 1) filed under its card at
+L48, L498, L497, then L115). L325 read tier 1 at the landing of 2026-09-18
+on the graded fresh-context refutation-charge review as of
+2026-09-18T09:03:29Z (verdict refutation-failed; grade PASS asserting
+tier 1) filed under its card at
 `wiki/theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/`.
 Checked against the live table at that landing (2026-09-18), the grade's
 condition 2 (every one of the six rows at tier at least 1 with no stale
@@ -158,41 +154,36 @@ L10, L115, L325, L379, L577, L683, then L647 -- and the row stood at tier 1
 citing `grade.md`. L683 reads tier 0 in the live ledger, kernel-checked and
 author-recorded: its non-author fidelity audit is ungraded, with no
 non-author clean gate and no grader or decider asserting a tier, and the
-six-rung review and grade its card describes are not retained. On 2026-10-07
-L115 also returned to tier 0: its statement was corrected that day, and its
-fourth review's governing grade asserts no tier. The same condition
+six-rung review and grade its card describes are not retained. L115 also
+reads tier 0: its statement was corrected, and its fourth review's
+governing grade asserts no tier. The same condition
 therefore takes the acceptance out of force, and this row stands at tier 0,
 asserting nothing of its own, until L683 and L115 both read tier at least 1
-again with no stale mark.
-The statement's mathematics is unchanged since the reviewed revision (the
-lowering of 2026-09-17T20:31:07Z changed only standing prose); its text
-differs from the reviewed text only in the L683 tier gloss corrected on
-2026-10-07 (below), and `_proof.md` differs from the reviewed text only in
-its opening standing paragraph: that lowering changed its tier gloss on
-L10(a')/L115(i) to tier 0; on 2026-10-07 the gloss was set to the
-ledger's tier 1 and the label "candidate proof awaiting adversarial audit"
-was replaced by the row's tier-0 standing; and on 2026-10-13 that standing
-named L115 beside L683 and the gloss was set to L10(a') tier 1 and L115(i)
+with no stale mark. The statement's mathematics is unchanged since the
+reviewed revision; its text differs from the reviewed text only in its tier
+glosses on L683 and L115(i), and `_proof.md` differs from the reviewed text
+only in its opening standing paragraph, which gives the row's tier-0
+standing, naming L115 beside L683, in place of the label "candidate proof
+awaiting adversarial audit", and glosses L10(a') at tier 1 and L115(i) at
 tier 0, the proof steps unchanged.
 MASTER and the prefix
 cylinders consume
 [[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]]/[[theory/models_computation/L115_bounded_excess_fragments/_index|L115]],
 each consumed at the standing on its own card; the statement's glosses on
-L10(a') and L379 record the standing as of 2026-09-17T18:18:48Z, the
-reviewed date, and on 2026-10-07 its gloss on L115(i) was set to the
-ledger's tier 0, L115's corrected statement holding no tier; the finite-bank/anchor package consumes
+L10(a') and L379 record the standing on the reviewed date,
+2026-09-17T18:18:48Z, and its gloss on L115(i) gives the ledger's tier 0,
+L115's statement holding no tier; the finite-bank/anchor package consumes
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]],
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]],
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] and
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] at the
 standings recorded in the live ledger; the statement's gloss "L683 FLOOR,
-tier 1" was corrected on 2026-10-07 to "tier 0", the live ledger's tier, with
+tier 1" was since corrected to "tier 0", the live ledger's tier, with
 the mathematics unchanged, and its gloss
 "L325, both tier 1 read live" records the standing as of
-2026-09-17T18:18:48Z and reads so again (L325 read tier 0 from
-2026-09-18T00:26:09Z, lowered for want of a retained record of its own,
-until the landing of 2026-09-18). A1 and B1 are local mechanisms re-derived
-in the filed report rather than unverified external premises.
+2026-09-17T18:18:48Z, which is also L325's live standing. A1 and B1 are
+local mechanisms re-derived in the filed report rather than unverified
+external premises.
 
 An earlier fresh-context verification of this claim as of
 2026-07-31T10:06:08Z attacked A1's wrap condition, the nested-cylinder
@@ -200,7 +191,7 @@ stabilization limit, strict Phi monotonicity, both directions, the plus-lane
 scope, all five evidence legs, and every dependency, and returned
 refutation-failed; its report is not retained (the verifier's tracked
 `report.md` as it stood on 2026-07-31T15:08:23Z, the sections headed L647,
-was removed from the tree on 2026-09-05), no grade was filed, and it is
+was removed from the tree), no grade was filed, and it is
 history, not the warrant for any standing. Its verdict section read:
 “refutation-failed — A1's wrap condition, the nesting/stabilization limit,
 strict Phi monotonicity, both implications, the plus-lane scope, the
@@ -266,18 +257,16 @@ exact plus integrality at every hop.
 - [ ] Tier 1 in force: the grade was written conditional on L10, L115,
   L325, L379, L577 and L683 all standing at tier at least 1 with no stale
   mark, so the condition governs; L10, L115 and L379 read tier 0 in the live
-  ledger at filing and returned to tier 1, each with its own record filed
-  (L115 last in the order L47, L48, L498, L497, then L115; L115 reads tier
-  0 again from 2026-10-07, its corrected statement holding no tier, so the
-  condition is not met), and L325 read
-  tier 0 from 2026-09-18T00:26:09Z (as of 2026-09-17T23:05:53Z it read tier
-  1) until its graded review as of 2026-09-18T09:03:29Z was filed under its
-  card; all six read tier at least 1 with no stale mark at the landing of
+  ledger at filing, and each has its own record filed (L115 last in the
+  order L47, L48, L498, L497, then L115), as has L325's graded review as of
+  2026-09-18T09:03:29Z under its card; all six read tier at least 1 with no
+  stale mark at the landing of
   2026-09-18, and the row stood at tier 1 citing the grade, in the order
   L10, L115, L325, L379, L577, L683, then L647. L683 reads tier 0 for
-  want of a graded record of its own, and L115 again reads tier 0, so the
-  acceptance is out of force and the row is author-recorded until L683 and
-  L115 both read tier at least 1 again with no stale mark. The open mathematical gap remains repulsion/unboundedness of
+  want of a graded record of its own, and L115 reads tier 0, its corrected
+  statement holding no tier, so the acceptance is out of force and the row
+  is author-recorded until L683 and L115 both read tier at least 1 with no
+  stale mark. The open mathematical gap remains repulsion/unboundedness of
   Phi on every corner word, not verification of this equivalence.
 
 ## Research

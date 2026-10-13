@@ -215,15 +215,7 @@ the
 [[research/g2_divergence/z/critical_line_residue_routing_l313/doors/schedule_switching/_index|schedule_switching]]
 door carries the folded interface theorem's consequence -- escaping corridor
 walks must switch tight-cell words cofinally, making the census multiplicity
-data load-bearing for the corridor endgame. On 2026-10-07 the
-statement's killed-complement clause was corrected from "the anchored
-discrepancy kill at the certified wall" (L265's RL3a, which is stated for
-the factor-wise cap, not the prefix cap defined here) to the exact value
-telescope of L304 Theorem AF(i) priced at L265's certified constants, which
-kills the prefix cap at the same wall and, with the vanishing collar, at
-every fixed rational subcritical slope; the conclusion is unchanged. On
-2026-10-07 the proof's sections 2.1, 5 and 8 were repaired to match: section
-5 now derives the kill from that telescope in place of citing RL3a.
+data load-bearing for the corridor endgame.
 
 **Standing addendum (verification pass).** Author-recorded (tier 0): no
 independent verification record (subject date, paths, verdict, grade) is
@@ -253,11 +245,10 @@ of this page. The review's harness is retained verbatim as
 evidence, a reviewer leg without a report or grade, so it confers no tier. A
 graded report alone could not put a tier-1 acceptance in force while a
 load-bearing wall supplier stands at tier 0: of the statement's plain-text
-pins, L261 (which read tier 2 until it was lowered on 2026-09-18), L260
-(realizer rigidity, the aperiodicity step), L265 (the anchored kill and collar),
-L304 (the anchor) and L295 (the M = 2 corridor cell) all stand at tier 0 in the
-live ledger, and a grader decides under the dependency check which of these
-are load-bearing citations and which definitional material.
+pins, L261, L260 (realizer rigidity, the aperiodicity step), L265 (the anchored
+kill and collar), L304 (the anchor) and L295 (the M = 2 corridor cell) all stand
+at tier 0 in the live ledger, and a grader decides under the dependency check
+which of these are load-bearing citations and which definitional material.
 
 ## Roadmap
 

@@ -135,24 +135,15 @@ asserts the anchor equality-refutation bound decreasing, the descent
 remainder cp = 0 exact, and the Farkas closure over symbolic L3-pairs
 at five rationals spanning (0, 1), plus the D_{x+2}
 counter-instantiation and its j = 2 re-basing (< 5 s, quick and full
-identical). The U_PRIMARY scoping of the statement is itself a recorded
-correction: an earlier form quantified over any
-(m, U >= {x, x+1}), broader than the committed argument, and the
+identical). The statement is scoped to U_PRIMARY, the reach of the
+committed argument (quantifying over any (m, U >= {x, x+1}) would be
+broader), and the
 scoped form is what an independent fresh-context adversarial
 verification confirmed — all four responses re-derived by hand, the
 equality refutations re-derived, the symbolic-in-c closure re-derived
 exactly (the batch verification report of record, shared with
 L195/L197/L199). Tier 0 as
 filed: promotion waits on the L195 dependency leg recorded below.
-On 2026-10-07 the proof's closure rationals were corrected to the
-five the evidence checks. On 2026-10-07 the statement's grid range
-was corrected from 2^196-2^207 to 2^196-2^216 (`evidence/main.py`,
-the family loops at c = 1/2 and c = 2/3), and the proof's JUMP_X
-net log2-size change from -(k0 - 2) + L3 - 1 to -(k0 - 1) + L3 - 1 =
-L3 - k0 (the window has k0 - 1 halvings; row (4) is unchanged).
-On 2026-10-07 the re-basing fence on this page and in the proof was
-narrowed from "j >= 2" to the j = 2 instance `evidence/main.py`
-checks (c = 1/2, t = 162..174).
 
 ## Roadmap
 

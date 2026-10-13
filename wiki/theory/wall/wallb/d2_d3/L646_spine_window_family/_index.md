@@ -118,17 +118,7 @@ objects and the envelope) inside
 (L247's F-a door), whose page carries the consequences: the m = -1
 class is killed on the l = 1 arm, floor-guarded avoidance is dead at
 every scale (the family), and the open l = 1 classes are m <= -5 and
-m > 0. On 2026-10-07 the statement's S1 ranges were corrected from
-"== 8 (mod 9) with gap 0, legal, for k <= t-1" to gap g_k = 0 for
-k <= t-2 and residue 8, legal, for 1 <= k <= t-1, with the gate gap
-g_{t-1} = V named in S2, by direct computation from the statement's
-own definitions (t = 4: z_0 = 47 == 2 (mod 9), g_3 = 1), as the
-spine inventory's S1 asserts already check. On 2026-10-07 the
-proof's S1 and S2 index slips were repaired (gap 0 for k <= t-2,
-residue 8 for k >= 1, gate legality as steer(z_t) = g_{t-1} = V
-decided by z_t == -2^(-V) (mod 9)), and its S3 step now computes
-zeta_j from the spine gaps (zeta_{t+1} = 1 - (2/3)^t/3 once the gate
-forces V = 1) and cites L645 T5 only for the requirement zeta_J > 1.
+m > 0.
 
 FRAGMENT-SURVIVAL NOTE. A batch fresh-context verification refuted
 old L645's all-epoch

@@ -325,8 +325,8 @@ step subtracts `beta + Delta_j < beta + alpha < 1`, so the error stays above
 
 **Scope repair of record (independent re-check, verdict
 refuted-as-stated on the unfenced form; mathematical core surviving).** The
-lemma as previously displayed omitted the initial-error fence and is FALSE
-without it — exact witness: `alpha = log_2(9/8)`, `J_0 = 10`,
+lemma is FALSE without the initial-error fence — exact
+witness: `alpha = log_2(9/8)`, `J_0 = 10`,
 `tau_j = 0` for `j <= 10` and `(j-10)alpha/2` beyond; the all-two prefix gives
 `rho_j = j*alpha`, so `J = J_0 = 10` and
 `|rho_J - tau_J| = 10*alpha > 1` by the integer certificate

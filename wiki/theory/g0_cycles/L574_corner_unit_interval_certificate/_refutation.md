@@ -76,6 +76,6 @@ refuted as stated with its caps surviving as a fragment — the strict
 batch rule makes that citation a defect the repair restates against
 L575's repaired successor.
 
-Correction of 2026-10-07: the counterexample's chain read
-"< 2^{102-44} / 2^{14} < 2^58", whose middle term 2^44 is not an
-upper bound; the stray "/ 2^{14}" is removed.
+Since the reviews, the counterexample's chain has been corrected: it
+read "< 2^{102-44} / 2^{14} < 2^58", whose middle term 2^44 is not an
+upper bound, and the stray "/ 2^{14}" is removed.

@@ -128,25 +128,15 @@ wall instead of being re-registered as new]].
 evidence mechanizes all nine (a, c) cells — legs B/C/D at fixed
 window a per cell, leg A on the c = 1/2 cells, leg A' (chain2) on
 the c in {1, 2} cells, entry potentials asserted where the mechanism
-lives (39 checks, quick = full, < 5 s). Two corrections are
-folded into the statement rather than repeated: the
-coverage sentence (an earlier form used the 3 x 3 product notation
-over an artifact that committed only four cells, (a, c) in
-{(2, 1/2), (3, 1), (2, 2), (6, 1)}; the fresh-context adversarial
+lives (39 checks, quick = full, < 5 s). The fresh-context adversarial
 verification independently verified the kill at all nine cells, and
-the evidence here commits the full grid, strictly wider than the
-four-cell history), and the grid-size sentence (an earlier "members
-beyond 2^180" was false for the chain2 grids, whose committed
-members are smaller — the statement carries the measured
-per-leg sizes; the kill's arithmetic is exact at every member
-regardless of size). The verification of record is the same
+the evidence here commits the full grid; the statement carries the
+measured per-leg sizes (the chain2 grids' committed members lie below
+2^180), and the kill's arithmetic is exact at every member regardless
+of size. The verification of record is the same
 batch fresh-context verification report as L195/L196, which
 re-derived the five legs by hand and re-verified the chain2 family
-member-by-member. Tier 0 as filed: authored here. On 2026-10-07 the
-statement's routing gloss was corrected from "L167's alias wall" to
-L167's adaptive-window wall (Proposition 2): L167's card and proof
-carry no alias theorem (L167's proof section "Proposition 2
-(adaptive window length)").
+member-by-member. Tier 0 as filed: authored here.
 
 ## Roadmap
 

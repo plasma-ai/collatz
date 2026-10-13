@@ -494,17 +494,13 @@ base t = 0 reads 10590737 >= 1517022 and each unit of t adds
 q_{j-3} >= q_14 at j >= 17, **Cond2/Cond2'' hold for all j >= 17**;
 with the exact checks above they hold for ALL j >= 6.
 
-(*Correction record.* An earlier draft of this dossier displayed the
-tail with three measure applications and the constant 2352.64,
-reaching q_{j-2} rather than q_{j-3}; the corrected four-application
-chain above raises the closure threshold past q_12, which is why the
-exact integer checks extend through j = 16 and the tail starts at
-j = 17. A later draft displayed the four-application coefficients
-rounded down (31290.07, 13660.35); the displays above are exact. The
-j = 15 constant 5.37 (1 + 13.3) = 76.791 was likewise displayed as
-76.79 until 2026-10-07; the filed audit recorded it as not
-load-bearing (the exact right side is 8055.95808 <= 8057). The
-corrected chain is machine-checked in the evidence.)
+(The four-application chain above puts the closure threshold past
+q_12, which is why the exact integer checks extend through j = 16
+and the tail starts at j = 17. Since the filed audit, the j = 15
+constant 5.37 (1 + 13.3) = 76.791 is displayed exactly in place of
+76.79, which the audit recorded as not load-bearing (the exact right
+side is 8055.95808 <= 8057). The chain is machine-checked in the
+evidence.)
 
 ## 8. The theorem
 

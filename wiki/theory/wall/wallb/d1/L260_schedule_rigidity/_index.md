@@ -263,25 +263,13 @@ the card statement are not conjuncts of the Lean statement: the whole
 statement is author-recorded. A future tier 2 needs those clauses packaged
 as conjuncts or the statement re-scoped, then a fresh fidelity audit at its
 own revision, graded by a separate grader, with the clean-checkout Lean
-gate run by a non-author at promotion. Until 2026-10-07 the statement text
-was unchanged since the reviewed revision (the lowering change of
-2026-09-17T20:31:07Z changed only standing prose). On 2026-10-07 the
+gate run by a non-author at promotion. The
 statement's per-window DEFECT COUNT limit was corrected from "tending to
 1/(alpha (L3 - 1))" to "tending to 1/(alpha (L3 - 1)) - 1", the limit of
 the displayed bound N/(log2(x_s + 1) + alpha N (L3 - 1) + log2(d + a) +
 1) - 1 itself (still positive, as alpha <= 1 < 1/(L3 - 1)), with
 _proof.md's per-window corollary corrected for the same slip, so the
-statement differs from the reviewed text in that clause alone. On
-2026-10-07 _proof.md's T1 realization step was corrected from an appeal
-to "the same induction" for the fixed point's parity consistency to a
-complete argument (the nested prefix classes of w^inf meet in one
-2-adic point y, T^p(y) = y by uniqueness, and T^p = A_w at y, so
-y = x_w); the statement and the Lean declaration are unchanged. On
-2026-09-19 the axiom audit program (`lean/Audit/Main.lean`) began
-admitting compiler axioms of the `native_decide` shape under the rule of
-`docs/compiler_trust.md`, recording them in `lean/Manifest.json`; the 23
-conjuncts the Lean statement renders reach the kernel through the three
-classical axioms only, so the audit's result for them is unchanged. This
+statement differs from the reviewed text in that clause alone. This
 page's own evidence is the fresh integer harness below. Four disclosed
 delivery nuances, all fidelity-preserving:
 (i) the packaged floor is the unreduced primary form 2^l <= (q^k - 2^p) x +

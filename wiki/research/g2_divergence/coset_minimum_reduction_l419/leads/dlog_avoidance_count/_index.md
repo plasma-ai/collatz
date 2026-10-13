@@ -29,9 +29,8 @@ primality labels. Exit 0 = green.
 
 ***
 
-**Status: open.** Published anchor (displayed statement transcribed
-from the publisher source; exponents no longer provisional): the
-directly consumable count is
+**Status: open.** Published anchor (displayed statement and exponents
+transcribed from the publisher source): the directly consumable count is
 [[../library/garaev_2018_steklov/theorem_1|M. Z. Garaev, "On Distribution of
 Elements of Subgroups in Arithmetic Progressions Modulo a Prime",
 Proc. Steklov Inst. Math. 303 (2018), 50-57, DOI

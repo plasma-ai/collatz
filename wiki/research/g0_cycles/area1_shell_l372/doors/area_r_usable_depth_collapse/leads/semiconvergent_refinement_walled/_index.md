@@ -27,7 +27,7 @@ updated: 2026-10-07T20:59:08Z
 **Standing:** candidate proof awaiting adversarial audit.
 
 **Verdict:** the precisely defined consecutive-refinement variant does not
-shrink the corrected demand set.  Refining the inner depth ladder adds no
+shrink the demand set.  Refining the inner depth ladder adds no
 W1-active depth on a \(\{1,2\}\)-run; extending the outer exclusion
 sign-uniformly to semiconvergent cells is false at the real \(3n-1\)
 17-cycle.  A surviving semiconvergent program must instead be

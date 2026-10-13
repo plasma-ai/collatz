@@ -213,8 +213,7 @@ this kill as its first gap in chain order is accurate.
    ([[research/g1_tower/shared_break_ledger_l428/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion]]:
    bounded-bank CONSECUTIVE pd pairs die past an explicit `δ*(M)`, giving
    under H1 the qualitative pair-max bank law
-   `max(log2 m_n, log2 m_{n+1}) → ∞` at density 1/2 (no explicit rate —
-   the rate display was withdrawn at L595's statement repair),
+   `max(log2 m_n, log2 m_{n+1}) → ∞` at density 1/2 (no explicit rate),
    minted as [[theory/g1_tower/L595_pd_pair_three_log_exclusion/_index|L595]],
    unverified) and the 2-adic per-hop route (this ladder's
    `dlog_linear_forms_trichotomy`, burst-gap residual) — the ONE
@@ -369,8 +368,8 @@ this map: it MANUFACTURES designed words whose clearances are exactly
 computed and tend to infinity (`Q_i = 3d_{i+1} − 2g_i`, matching
 L577(B)'s brute maximum at every measured exit and L577(C)'s
 recursion), with the positional H1 predicate in the TENDING form —
-enemy-class inhabitants with fully transparent clearance ledgers, where
-this map previously carried clearances measured only on realized orbits.
+enemy-class inhabitants with fully transparent clearance ledgers, beside
+the clearances this map measures on realized orbits.
 No entry of this map moves (the rate-law gap is a demand on REALIZED
 divergent orbits; L605's words have no realizer — that is its
 conclusion); the asset is calibration supply for any candidate upper

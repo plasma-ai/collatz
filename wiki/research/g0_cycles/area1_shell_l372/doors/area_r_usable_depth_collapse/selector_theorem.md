@@ -6,9 +6,9 @@ desc: |
   (thresholds (A,2A,3A)) makes the four-case frame rule satisfy all
   three UC_mS(j,3) clauses at every depth passing the exact ladder
   window (W), the coefficient gap (G), and cross-conductor coprimality
-  — (H4), the finite tie datum, is DELETED (h4_level_free). Uniform as
-  an implication over convergent levels j >= 8; existence of such a
-  depth at every level is not claimed.
+  — (H4), the finite tie datum, is not a hypothesis (h4_level_free).
+  Uniform as an implication over convergent levels j >= 8; existence
+  of such a depth at every level is not claimed.
 tags: []
 sources: []
 created: 2026-07-30T09:16:32Z
@@ -606,7 +606,7 @@ transporting a false exclusion.
 ## Exact horizon corollary
 
 The checker verifies the hypotheses, the full eleven-family table, the
-former (H4) data (now checked instances of h4_level_free's exact
+(H4) data (checked instances of h4_level_free's exact
 \(p_r\)/\(2p_r\) law), the determinant, and the unit-chain controls at
 the following pairs:
 
@@ -620,8 +620,8 @@ the following pairs:
 
 These are sufficient selector triples, not claimed to be exact extrema.
 They independently re-close the exact horizon already covered by the
-\(j=8\) and shared-threshold dossiers. The finite tie data — formerly
-\((H4)\) hypotheses, now checked instances of h4_level_free's exact
+\(j=8\) and shared-threshold dossiers. The finite tie data — checked
+instances of h4_level_free's exact
 law (\(w=p_r\), blocks \(2p_r\)) — are:
 
 - \(j=8\): \(u=b\) shape \((358,-1)\), block valuations \(84,168\),

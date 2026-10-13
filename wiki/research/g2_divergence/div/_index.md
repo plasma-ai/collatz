@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-13T21:16:40Z
 ---
 
 # research/g2_divergence/div
@@ -35,8 +35,8 @@ saturation/occupancy route seeks per-run dwell caps of the shape
 of an integer-realizability attack -- the
 effective-irrationality-measure hover cap, blocked on an
 archimedean-2-adic coupling lemma, and the residue miss-rate probe
--- survive only as sharpening routes since the tier-0 dwell-cap
-theorem L343 closed the hover channel.
+-- are sharpening routes only, since the tier-0 dwell-cap theorem
+L343 closes the hover channel.
 
 [[research/g2_divergence/div/corridor_entrance_band_package_l536/_index|corridor_entrance_band_package_l536/]]: Approaches to the two obligations L536's roadmap sets before any
 promotion: an independent recomputation of the n=1200 exact-rational

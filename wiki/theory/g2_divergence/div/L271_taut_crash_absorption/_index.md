@@ -192,11 +192,7 @@ the twin falsifier that keeps each row honest]].
 [_proof.md](_proof.md). The
 statement is parametric in V throughout -- nothing is claimed past
 the certified watermarks quoted above, and the c = -1 parameter
-V_- = 3 keeps the statement sign-honest. On 2026-10-07 the
-statement's clause (iv) was corrected from "V_- = 3 ... is maximal"
-to "V_- = 3 ... maximal among odd bounds (every V >= 5 fails)",
-since V = 4 certifies the same odd set {1, 3} under the card's own
-definition ([_proof.md](_proof.md), Part (iv)).
+V_- = 3 keeps the statement sign-honest.
 
 The claim is recorded by its author (tier 0). This card describes a
 fresh-context refutation review that ran a clause-by-clause silent-drift hunt

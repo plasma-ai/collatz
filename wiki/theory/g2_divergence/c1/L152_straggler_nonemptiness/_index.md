@@ -160,13 +160,9 @@ retained verbatim under
 [[theory/g2_divergence/c1/L152_straggler_nonemptiness/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, without a report or grade, so it confers no tier.
 Two review findings are folded in: the Selector paragraph's exclusion
-display in [_proof.md](_proof.md) is repaired (its inflated chain read
-10u < 8u; the un-inflated route closes), and the
-tautological-after-dedup distinctness checks are closed by the census
-that harness runs. On 2026-10-07 the proof's Remark 2 and the
-parenthetical above were corrected: the window-width condition forces
-K to grow with b, and linear growth K ~ b log2 3 suffices; it does
-not force linear growth.
+display in [_proof.md](_proof.md) takes the un-inflated route, which
+closes, and the tautological-after-dedup distinctness checks are
+closed by the census that harness runs.
 
 ## Roadmap
 

@@ -167,10 +167,7 @@ exactly 7/19 — the constant tracks the edge with zero conversion slack — and
 v = 3 variant forced strictly above the bound. The layering with L44 is acyclic
 from both ends: this proof consumes L44 nowhere. No record of that review
 (revision, scope, verdict, grade) is retained under `evidence/verify/`, so it
-confers no tier. On 2026-10-07 the statement's clause (iv) residue class was
-corrected from "-5 mod 2^{E+1}" with E undefined to the length-d prefix's class
-"-5 mod 2^{E+1}, E = zeros among the first d - 1 symbols", the definition the
-proof's (iv) uses.
+confers no tier.
 
 ## Roadmap
 

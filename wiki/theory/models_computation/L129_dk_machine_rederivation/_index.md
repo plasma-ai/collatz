@@ -178,15 +178,7 @@ the
 [[research/models_computation/dk_machine_rederivation_l129/doors/refute_the_rederivation/_index|refute_the_rederivation]]
 door; the algebra-free anchoring gap beyond small k is the open
 [[research/models_computation/dk_machine_rederivation_l129/doors/algebra_free_anchoring/_index|algebra_free_anchoring]]
-door. On 2026-10-07 the dual-construction range at (3, +1) in the desc,
-Standing and proof was corrected from k <= 18 to k <= 14 against
-`evidence/main.py`, the L20 locator from step 2 to Steps 1-2, and the
-Promotion rider's DP table to L20's even-k minimal-size table. On 2026-10-07
-the statement's clause (i) was corrected from equivalence at every k <= 18 and
-an exhaustive characterization identity per k to equivalence at k <= 14 (the
-fold-side legs alone at k = 15..18) and an identity exhaustive on finite bands,
-against `evidence/main.py` (`check_rig` and `main`). No Lean declaration exists
-for this claim in this tree.
+door. No Lean declaration exists for this claim in this tree.
 
 ## Roadmap
 

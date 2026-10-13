@@ -165,24 +165,18 @@ to bound straddling primes.
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames the
 divisor-lattice counting lane whose collinearity engine is L79]].
 
-**Standing.** Proved. Three reconciliations from the source corpus are
-recorded here. First, the registry row listed only L76 as a dependency;
-the page load-bearingly consumes L3 (the window cone is L3's
-positive-cycle bound (ii) at the floor B, and the ratio form is L3's
-approximation form (iii) at the same floor), L73 (the divisor-lattice
-dictionary behind every hit statement), L75 (window membership depends
-only on n/k, so W_B is a union of full rays), and L78 (the terminology
-rule, the relation shapes, and the sup-norm minimum behind (iv)(b)) --
-all five are listed; the short row line was a row defect, not a
-mathematical one. On 2026-10-07 the statement's citation of L3 was
-corrected from an unnamed "multiplicative window clause" and "ratio
-clause" to L3's named positive-cycle bound (ii) and approximation form
-(iii); the window W_B is unchanged. Second, this page is the unique
-statement of this lemma in this repository; no duplicate claim exists.
-Third, clause (ii) is complementary to L3's convergent window (iv) (each
-window ratio is a continued-fraction convergent of log_2 3): (ii) is a
-statement about the JOINT set of window pairs, proved independently by
-the determinant argument, and the two are consistent -- distinct
+**Standing.** Proved. Besides L76, the page load-bearingly consumes L3
+(the window cone is L3's positive-cycle bound (ii) at the floor B, and
+the ratio form is L3's approximation form (iii) at the same floor), L73
+(the divisor-lattice dictionary behind every hit statement), L75 (window
+membership depends only on n/k, so W_B is a union of full rays), and L78
+(the terminology rule, the relation shapes, and the sup-norm minimum
+behind (iv)(b)); all five are listed as dependencies. This page is the
+unique statement of this lemma in this repository; no duplicate claim
+exists. Clause (ii) is complementary to L3's convergent window (iv)
+(each window ratio is a continued-fraction convergent of log_2 3): (ii)
+is a statement about the JOINT set of window pairs, proved independently
+by the determinant argument, and the two are consistent -- distinct
 convergent directions are linearly independent, so (ii) forbids two of
 them from being window pairs below K0. Scope notes: the statement
 concerns the positive-side window only; the identical determinant

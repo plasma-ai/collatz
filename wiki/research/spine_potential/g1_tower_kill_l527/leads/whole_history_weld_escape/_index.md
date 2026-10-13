@@ -284,8 +284,7 @@ and dated 2026-08-05, is retained at
 refuted-as-stated on the mandatory dependency leg alone, because the filed
 proof consumes the live L600 dictionary row, while PROPOSITION Δ itself
 survived every direct attack, including the boundary and sample-space
-checks; that record asserted no tier, and until the review below the page
-recorded itself as tier 0 throughout, author-recorded.
+checks; that record asserted no tier.
 
 The page as it stood on 2026-10-02 was re-reviewed blind, from an extraction
 of this page and its evidence index kept outside the repository, by an

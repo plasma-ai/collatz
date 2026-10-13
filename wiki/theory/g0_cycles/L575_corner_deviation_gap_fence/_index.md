@@ -175,31 +175,28 @@ restated whole is the open act; no independent tier is asserted.
 **Paths the records name.** The batch verification report
 (`evidence/verify/report.md`) and the corner re-verification report
 (`evidence/verify/corner_rescope_report.md`) list the paths they read at
-their pins under the `math/` root that preceded the move of 2026-09-05.
+their pins under the `math/` root that preceded the current layout.
 Among them are evidence outputs that this repository treats as
 regenerate-on-demand and never commits (`evidence/output/`, under
 `docs/anatomy.md`, Claims), removed with no copy kept: L573's
 `evidence/output/base_floors.tsv`, `classes.tsv`, `classes.tsv.summary`
-and `probe.txt` (removed 2026-07-30), L574's
-`evidence/output/depth2_summary.txt` (removed 2026-09-05), L618's
-`evidence/output/_index.md` (removed 2026-08-05) and
-`evidence/output/report.json` and `python_version.txt` (removed
-2026-09-05), and L619's `evidence/output/result.json` (removed
-2026-08-05); the records name them, and no retained file answers to
+and `probe.txt`, L574's `evidence/output/depth2_summary.txt`, L618's
+`evidence/output/_index.md`, `evidence/output/report.json` and
+`python_version.txt`, and L619's `evidence/output/result.json`; the
+records name them, and no retained file answers to
 those paths. The re-verification report also names the mixed-rung door's
 `evidence/mixed_rung/output_independent/` and `output_kill/` folders:
 their `result.json` files are retained under the door's
 `evidence/assets/mixed_rung/independent/` and `kill/`, where the report
-points, while each folder's `_index.md` was dropped on 2026-08-05 and
-its `SHA256SUMS.txt`, renamed into `output/independent/` and
-`output/kill/` that day, on 2026-09-05, with no copy. It also names the
+points, while each folder's `_index.md` and `SHA256SUMS.txt` were removed
+with no copy kept. It also names the
 L618 size-law addendum's working tree
 (`leads/size_law_addendum_package/`, with its `evidence/size_law_135/`),
 which was never retained in this repository: the four basenames that
 exist under L618's `evidence/size_law_135/` (`_index.md`, `pairs.tsv`,
 `probe.py`, `result.json`) belong to the retained evidence and are not
 comparable with the files the report read, and no `SHA256SUMS.txt`
-exists there. Pages the records name that moved on 2026-09-05 are
+exists there. Pages the records name that have since moved are
 re-pointed in the records at their current homes.
 
 ## Roadmap

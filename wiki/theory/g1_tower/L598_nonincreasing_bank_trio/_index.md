@@ -179,18 +179,16 @@ for `E`; abstract strict/frozen ledgers for the run combinatorics) and
 refuted none of them — including the strict `E⁴(99)` ceiling boundary and
 the N1/N2 fence ruling; its two findings were evidence-coverage defects,
 repaired here: the census stream walk fails loudly when the step cap
-truncates any anchor stream (previously a truncated census was silently
-certified), and the exact iterate clause `E⁴(99) = 6,627,434,399` is
-gated, not just printed (previously a wrong iterate left the control
-green). NBT-Q's rung stays candidate-proof as the statement labels it.
+truncates any anchor stream, and the exact iterate clause
+`E⁴(99) = 6,627,434,399` is gated, not just printed. NBT-Q's rung stays
+candidate-proof as the statement labels it.
 Tier stays 0 throughout on this row's own gates (NBT-Q's candidate-proof
 rung; no fresh pass on the repaired card since the coverage repairs of
 the cycle pinned on 2026-07-30 landed); the consumed L577 row is read
 live at tier 1 (the batch dependency-ordered verify pass ran and booked
-it). The statement's gloss "L379, tier 1" records the standing L379 held
-until it was lowered on 2026-09-17; L379 has since returned to tier 1 on
-the record filed under its `evidence/verify/refutation_review/`. Nothing
-here promotes.
+it). The statement's gloss "L379, tier 1" matches the live ledger: L379
+stands at tier 1 on the record filed under its
+`evidence/verify/refutation_review/`. Nothing here promotes.
 
 ## Roadmap
 

@@ -417,7 +417,7 @@ therefore custody-conditional at the rung of those inputs; every displayed
 identity that survived is retained.  The door page's banked-ground paragraph
 carries the corresponding correction.
 
-On 2026-09-22 the literature coordinates recorded between (T14) and (T15)
+The literature coordinates recorded between (T14) and (T15)
 corrected the consequence attributed to Lagarias's Periodicity Conjecture
 from "no divergent trajectories at all" to the Divergent Trajectories
 Conjecture for integer trajectories, the consequence the print states (page

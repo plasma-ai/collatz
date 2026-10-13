@@ -184,7 +184,12 @@ at r <= 7, E <= 30; the c = +1 all-ones certification at r <= 10
 cross-note); the inventory at minima <= 10^5 with zero aborts;
 the on-cycle dB tables at their dual-certified windows. M1-G
 constrains only anchor-adjacent letters; it says nothing about
-deeper word structure.
+deeper word structure. Its predecessor set ranges over all odd
+integers, not over T_c's domain: it holds the q-divisible leaves
+21 at (3, +1) and 3 at (3, -1) listed on L264, and without them
+the anchor-adjacent letter set would be empty at Wieferich q
+such as (1093, +1), where c = +1 lies in <2> mod q but every
+predecessor of 1 is divisible by q.
 
 ## Cross-note: all-ones optimality is resolved negatively
 
@@ -219,20 +224,7 @@ no doors: the cycle-riding mechanism it was opened to test is
 closed by its own theorem (Consequence A), the spine-growth
 mechanism question lives on L264's door, and the general-r
 all-ones question is resolved (cross-note above). Machine
-evidence covers every load-bearing numeric. On 2026-10-07 the
-statement's M1-G was corrected from the T_c-predecessors of 1 to
-the M_{q,c}-predecessors on all odd integers (T_c is defined on odd
-u coprime to q, yet the set holds the q-divisible leaves 21 at
-(3, +1) and 3 at (3, -1) listed on
-[[theory/wall/wallb/value_law/L264_spine_growth_skeleton/_index|L264]];
-dropping them instead would break "nonempty iff c in <2>" at
-Wieferich q such as (1093, +1)), its FENCES gloss from "general
-admitting pairs" to "admitting pairs beyond q = 3", with the
-(3, +1) failure from r = 22
-([[theory/wall/wallb/excursion/L314_diagonal_break/_index|L314]])
-named, and the proof's r = 5 kill was repaired to exclude a = 0 by
-e_0 >= 1 and to read 211 as the least rho over all depth-5 words
-with letters >= 1, not a realized state.
+evidence covers every load-bearing numeric.
 
 ## Roadmap
 

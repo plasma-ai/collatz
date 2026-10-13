@@ -150,14 +150,7 @@ cascade at the corner-closing price]].
 faithful to what it prices: the all-upper word class per (X, m) under
 the pinned band form -- the strategic reading (floor currency, cascade
 procurement) adds no mathematical content beyond the table and the
-step-function structure. On 2026-10-07 the statement's gloss "below
-the current floor" was reworded "below X_0"; its mathematics is
-unchanged. On 2026-10-07 the proof's equality-unreachable convention
-(section 1) was corrected from "target(m) irrational because delta is
-irrational", which does not make delta^m irrational, to "delta is
-transcendental by Gelfond--Schneider, so delta^m is", and its
-X ln 2 / m clause was restricted to integer X; no step of the proof
-consumes the convention, and the statement is unchanged.
+step-function structure.
 
 Author-recorded (tier 0). This card describes a fresh-context refutation
 review -- the statement matched to the row of record (the closed form,

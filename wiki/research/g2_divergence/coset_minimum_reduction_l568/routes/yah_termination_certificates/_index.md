@@ -227,8 +227,8 @@ location (the quota-gap and door-bridge legs: zero false leaves; the
 encoding-lemma leg: the false leaves are exactly the pin-state artifact
 defects, preserved as the refutation record), but it pins the pre-repair
 commit and none of its reproducibility findings gates its exit -- it
-verifies the old-pin mathematical core, never the later repairs. On
-2026-10-13 the `sha256` field, a digest of the file's own `rules`
+verifies the old-pin mathematical core, never the later repairs. Since
+both passes, the `sha256` field, a digest of the file's own `rules`
 array, was removed from both committed rule JSONs
 (`compact_typed_rules.json` and `binary_counter_rules.json`); their
 `count` and `rules` are unchanged, so the rule sets both passes

@@ -8,12 +8,12 @@ desc: |
   finite count, and whose corollaries -- gap self-improvement past
   v+1, translated-window coverage, and the universality split of
   the windowed minimum -- are the route's product.  The base-event
-  catalog is corrected to five events.
+  catalog has exactly five events.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T09:20:00Z
-updated: 2026-10-07T21:06:25Z
+updated: 2026-10-13T20:24:43Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/omega_pair_lemma
@@ -21,7 +21,7 @@ updated: 2026-10-07T21:06:25Z
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/_index|..]]
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/omega_pair_lemma/evidence/_index|evidence/]]: One self-contained exact driver: the complete 91-pair base
-spectrum at (19,12) reproducing the corrected five-event wrap
+spectrum at (19,12) reproducing the five-event wrap
 catalog; the deep-half strata battery (breadth pairs plus the
 678-row c=4 deepening) re-runs from util/.  main.py pins the
 catalog.
@@ -52,7 +52,7 @@ ladder-uniform, cited at
 [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]]'s live
 rank-general row, never re-proved.
 
-**The corrected base catalog -- the calibration this route must cite.**
+**The base catalog -- the calibration this route must cite.**
 The pre-registered "exactly three base events" calibration was
 FALSIFIED by exact enumeration: the complete 91-pair spectrum of the
 recorded 14-member plus-hover census at the base rung (19,12) carries
@@ -62,8 +62,7 @@ exactly FIVE wraps <= 2^20:
     481 (105 -> 47, gap 15),     42805  (73 -> 27, gap 22),
     229857 (49 -> 47, gap 25),
 
-the last two being the events the earlier prefix enumeration missed
-(42805 = (73*2^22 - 27)/7153 and 229857 = (49*2^25 - 47)/7153, each
+the last two (42805 = (73*2^22 - 27)/7153 and 229857 = (49*2^25 - 47)/7153, each
 crosscheck-verified directly).  evidence/main.py recomputes the whole
 spectrum from scratch and exits 0 only on this catalog.  Any statement
 citing the base-event prefix cites these five events.

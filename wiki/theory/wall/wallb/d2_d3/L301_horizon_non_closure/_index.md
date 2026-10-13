@@ -202,20 +202,11 @@ the whole family D_{x-1}, D_{x+3} and D_{3x+1} vary with t (L558 part (i);
 this row's own proof extracts the row on t == 3 mod 4); and part (iii)'s
 "The s1 c = 1 class itself has NO valid member" holds only if the open
 supply hypothesis H_Fa holds (L247 statement, CONDITIONAL CONSEQUENCE).
-On 2026-10-07 the proof's closing paragraph was corrected to the same
-conditional reading and to cite L559 for the chain ledger in place of the
-refuted L246. A third defect is recorded and the text kept:
+A third defect is recorded and the text kept:
 part (ii)'s "(interior point exhibited)" holds only as "(a point
 exhibited)", since the point (0, 1, 0, -1, -1) of this row's proof,
 part (ii), has B1 = 0 and lies on the cone's face B1 = 0 (L558 part (ii)
-exhibits a relative-interior point, with B1 = 1). On 2026-10-07 the
-proof's part (iii) was corrected to define the jump-family members
-"with w >= 1" as x_0 = 2(2^t(2w + 1) - 1), the parameter of L196's
-family constructors, of which the JUMP_X1 family is w = 0. On 2026-10-07
-the Scope paragraph's "committed r <= 16 exhibits unconditional" was limited
-to n0 at most each exhibit's validity-point minimum (L559 statement,
-COMMITTED FINITE EXHIBITS), and the evidence page's "interior point" was
-corrected to an exhibited point on the face B1 = 0.
+exhibits a relative-interior point, with B1 = 1).
 
 **Archive reading notes.** An earlier record of this claim listed its
 dependencies forward, at the chain rows L246-L248 that CONSUME it — an

@@ -249,6 +249,6 @@ re-derived here.
    load-bearing comparison reduces to an integer inequality (8 > 6,
    8 < 10, 105 > 102, e < 3, 2^e vs 3^a).
 3. The finite verification enters only as the floor V through L9(b).
-4. The refuted infinite-realization wording of (a) is recorded on the
-   claim page (statement repairs); no proof step here ever used the
-   false direction, and (a') is the true realization statement.
+4. Infinite-word realization is false (the claim page's "Two clauses in
+   hardened form", item (1)); no proof step here uses the false
+   direction, and (a') is the true realization statement.

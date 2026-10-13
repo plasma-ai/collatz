@@ -60,7 +60,7 @@ status: proved
 tier: 0
 depends_on: [L119]
 created: 2026-07-24T07:13:07Z
-updated: 2026-10-07T22:39:44Z
+updated: 2026-10-13T18:54:03Z
 ---
 
 # theory/g0_cycles/L238_wedge_census_pin
@@ -71,7 +71,7 @@ updated: 2026-10-07T22:39:44Z
 certified-complete enumeration (proxy grid, D1 fuzz-budget and D2
 wraparound certificates, exact interval refilter); the
 re-certification record (independent implementations
-cell-for-cell, corner enclosures, T_flip(92) correction, gap
+cell-for-cell, corner enclosures, the certified T_flip(92), gap
 bars); the Lemma-4.5 n!-floor scoping with the padding remark;
 disclosures.
 
@@ -137,12 +137,7 @@ plus a range argument, while the 101..105 rows are printed-statement
 grade only; the SdW Lemma-7 bands and the ceiling are printed
 formulas evaluated as certified intervals. The ceiling uses the
 conservative upper endpoint, so the census is a superset near the
-ceiling — cells may die, none are missing. On 2026-10-07 the
-statement's m = 92 gloss was corrected from calling q_37, q_39,
-q_40, q_41 all upper-side denominators to naming q_37, q_39, q_41
-upper-side and q_40 lower-side, per the continued fraction of delta
-(p_40/q_40 = 79641170620168673833/50247984153525417450 < delta); the
-seven K values are unchanged.
+ceiling — cells may die, none are missing.
 
 The enumeration itself is certified-complete mathematics: the D1
 fuzz-budget certificate ties the proxy error to the spent window
@@ -156,9 +151,8 @@ is an exact-interval certification with the U-band gap bar
 implementations agree cell-for-cell on all 14 rows; the corner
 enclosures nest. Known warts are disclosed, not repaired:
 implementation #1's `min_k` recursion depth is crash-not-wrong on
-adversarial moduli it never meets on census inputs, and the frozen
-upstream display conventions (up-rounded m/X0, the corrected
-T_flip(92) parenthetical) are display-only. The Lemma-4.5 n!-floor
+adversarial moduli it never meets on census inputs, and its
+up-rounded display of m/X0 is display-only. The Lemma-4.5 n!-floor
 is honestly scoped: verbatim from ESS only at n = p-1, extended to
 all n >= 4 by the elementary padding remark in `_proof.md`.
 

@@ -84,7 +84,7 @@ measured tractability shape:
   (`evidence/j6_box_partition/`) closes this leg's box outright there:
   the unit-plus-magnitude-2 partition holds 11,024 configurations at
   `j = 6` and ZERO survive the D'/D'' union -- the 2,490-configuration
-  residual box formerly attributed to this leg belongs to the
+  residual box belongs to the
   three-units partition (187,408 total, 3,724 after the D'/D'' union,
   2,490 after the three-step system). The `j = 5` check
   (`evidence/j5_box_partition/`) lands the same way: the 2,560-row

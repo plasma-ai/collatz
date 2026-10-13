@@ -24,11 +24,11 @@ Everything on this page is tier 0 (author-recorded); each statement
 carries its own rung label. Every irrationality statement is conditional
 on the published Vaananen-Wallisser theorem (Manuscripta Math. 65 (1989)
 199-212, hypotheses checked at page level; the proof pp. 201-212 is NOT
-audited), imported verbatim and never re-proved. The coverage notes
-of the machine checks below were narrowed on 2026-10-07 to what the
-drivers compute (Lemma A at every anchor of each 400-block window but
-the last; Lemmas B-C at late anchors only), and Lemma C carries a note
-on the clearance's floor at 0. Section 3's 3-adic proofs of Result 1
+audited), imported verbatim and never re-proved. The coverage notes of
+the machine checks below state what the drivers compute (Lemma A at every
+anchor of each 400-block window but the last; Lemmas B-C at late anchors
+only), and Lemma C carries a note on the clearance's floor at 0.
+Section 3's 3-adic proofs of Result 1
 and the no-cancellation theorem are marked refuted in place; the
 theorem stands on the 2-adic proof carried by L603.
 
@@ -265,11 +265,11 @@ the period-three wall instance's pd residues).*
 
 *Defect recorded on the
 [[theory/g1_tower/L602_quasi_affine_reach_package/_index|L602]] card:*
-L577(B)'s clearance is floored at 0, so the eventual identity as first
-displayed, `Q = sigma*(s) n + tau*(s)`, failed when `sigma*(s) < 0`
+L577(B)'s clearance is floored at 0, so the eventual identity without
+the floor, `Q = sigma*(s) n + tau*(s)`, fails when `sigma*(s) < 0`
 (period one, `(a,c,b,e) = (1,2,1,1)`: every anchor is pd with
-`Q_i = max(0, 4 - i)` against `sigma*(0) = -1`); on 2026-10-07 the
-display was corrected to `Q = max(0, sigma*(s) n + tau*(s))`. R.2 below
+`Q_i = max(0, 4 - i)` against `sigma*(0) = -1`); the display above
+carries the floor. R.2 below
 uses only that `Q` is eventually bounded or floored at 0 when
 `sigma*(s) <= 0`.
 

@@ -49,11 +49,7 @@ constants.
 the `lean:` field; it passes the axiom audit, and no tier rides a
 statement shell. The mathematics of this front lives in the
 [[theory/g2_divergence/_index|g2_divergence area chapter]] -- the divergence
-corpus this shell names as its target. On 2026-10-07 the statement's closing
-gloss was corrected from "for no divergent orbit" (its n unbound) to "for no
-n >= 1 with a divergent T-orbit", binding the n of v2(T^k(n)+1) as
-`Collatz.L528.statement` binds it
-(`lean/Collatz/SpinePotential/L528_G2PrimeTopDensityKill/Statement.lean`).
+corpus this shell names as its target.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the decomposition's top-density front (G2'): a

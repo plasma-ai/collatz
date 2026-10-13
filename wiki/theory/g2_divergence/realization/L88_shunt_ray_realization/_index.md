@@ -201,16 +201,7 @@ independent census of the review's harness as the standing second route). That
 harness is retained under
 [[theory/g2_divergence/realization/L88_shunt_ray_realization/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg (one declared repair made on filing, everything else
-verbatim), without a report or grade, so it confers no tier. On 2026-10-07
-three proof steps of Theorem 1 in [_proof.md](_proof.md) were repaired: its
-growth clause (3)(a) was restricted from every constant C to C > 0 (for
-C <= 0 the bound holds trivially, and step (3) uses C > 0); step (3)'s
-co-completeness bound was corrected from x - C x^delta >= x/2 to
-x - C x^delta = (1 - C) x at delta = 1 (the x/2 bound fails for
-1/2 < C < 1); and the passage from events to real x in step (2) now applies
-the analytic bound directly for log2 x >= 28, using the machine-checked
-integer form only for 11 <= log2 x < 28, where it had consumed that form
-at events above the checked range 2^40.
+verbatim), without a report or grade, so it confers no tier.
 
 ## Roadmap
 

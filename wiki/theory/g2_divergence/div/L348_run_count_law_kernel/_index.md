@@ -139,14 +139,6 @@ on the word (each step contributes its letter's worth of 2-adic
 agreement), the balance from the two-sided window pinch, the
 complexity bound by the interval/gap/left-special chain, and the
 law by assembling per-word covers over at most p(L-1) <= L words.
-On 2026-10-07 the statement's part (c) clause was corrected from
-"realizer sets of in-window words are integer intervals" to
-"realizer sets of distinct in-window words of one length lie in
-pairwise disjoint integer intervals", since realization also imposes a
-congruence (at P = 64 the word (1) is realized by 67, 71, 75, 79, 83
-only, not by 69 or 73), and _proof.md section 3's word_convex step
-was repaired to match; the left-special argument needs only the
-disjoint intervals.
 
 **Kernel provenance (caveat).** The source records this claim as
 fully kernel-checked Lean 4 (core-only; axioms within {propext,
@@ -181,13 +173,7 @@ the prefactor L, and the L338(b) form is never larger than this
 cover there (2^{j-E_dyn(L)} < 2^{j+1}/3^{L-1}); the L335(c) form is
 at most this cover for every dyadic j <= 121 but not at every j --
 the first exception is j = 122, L = 78, where this cover gives
-78 (1 + 1) = 156 and L335(c) gives 2^7 + 78 = 206. On 2026-10-07
-the statement's supersession clause was corrected from "below L3(j)
-the L335(c) form (and its L338(b) E_dyn sharpening) remains smaller"
-to "below L3(j) the L338(b) E_dyn form remains smaller, while the
-L335(c) form is not smaller at every j", by exact comparison at
-this exception against L335(c) and L338(b), and _proof.md section 4
-was repaired to match; the law itself is unaffected.
+78 (1 + 1) = 156 and L335(c) gives 2^7 + 78 = 206.
 Three forms of one law stand -- L335(c), L338(b), and this cap --
 and consumers cite the pointwise minimum.
 

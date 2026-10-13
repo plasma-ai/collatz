@@ -233,8 +233,8 @@ level-independent below `q_{j-1}`; and the block valuations `1054 = p_8` and
 
 ## Controls run beside the proof
 
-`L618(i)` verified exactly at all four pairs `(8,10), (8,11), (8,12), (8,13)`
-(new: charted at these pairs, not previously checked). Roughly 150 letter-valid
+`L618(i)` verified exactly at all four pairs `(8,10), (8,11), (8,12), (8,13)`.
+Roughly 150 letter-valid
 configurations per level — case corners, threshold boundaries, the tie slice, and
 random rows — certified end-to-end with a full `rho(w')` rebuild and both
 congruence links; the local letter-validity rule cross-checked against full-word

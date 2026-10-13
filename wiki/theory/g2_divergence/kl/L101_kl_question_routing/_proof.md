@@ -322,7 +322,7 @@ update is not a new premise in the proofs in Parts 1-4.
 | form | status | where |
 | --- | --- | --- |
 | Exceptional-set form (second attractor + floored first attractor + positive-density bad set, all compliant) | FAILS TO EXCLUDE -- proved by instance | Part 1; L99; L49 |
-| Literal basin form, finite level K >= 2 | WITNESS -- author-recorded L716 under its L715 premise; the reduction and structural lemmas here keep their own standing, author-recorded at tier 0 in the live ledger (L101 read tier 1 until it was lowered on 2026-09-18) | L716; Parts 2-4 |
+| Literal basin form, finite level K >= 2 | WITNESS -- author-recorded L716 under its L715 premise; the reduction and structural lemmas here keep their own standing, author-recorded at tier 0 in the live ledger | L716; Parts 2-4 |
 | Literal basin form, K = infinity (the frozen wording) | WITNESS -- the same L716 consequence at the inverse-limit level | L716; Part 5 for the structural limitation |
 | K = 1 anomaly | The literal level-1 analog without a prescribed shape is witnessed by S_W, using L99(i) and L716 at its author-recorded standing under L715; full class-A realization of the all-live shape remains open and says nothing about K >= 2 | L99(i); L716; Corollary 2 |
 

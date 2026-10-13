@@ -101,7 +101,7 @@ entry's.
   slowest-divergence stratum, so any format ruling here prices that
   front's critical stratum too. Its live inhabitants are the drifted
   slices of the balanced Sturmian word at slope log_3 2, never that
-  word itself: per the annex's drifted-class correction the pure
+  word itself: per the annex's drifted-class section the pure
   balanced placements keep theta_i in [0, 1), so their deficit sum
   diverges and they lie outside the summable-escape class E.
 

@@ -190,13 +190,7 @@ grade. The source study's companion datum -- the realized funded
 battery cells at depths 4 and 5 -- is fence-bounded existence data
 of a committed orbit battery, not corridor mathematics, and is
 deliberately not carried: nothing here is an orbit realization of
-any corridor cell. On 2026-10-07 the statement's deficit display was
-corrected from the whole checked range to 4 <= N <= 60 at M = 4
-and 7 <= N <= 60 at M = 5: the exact DP of `evidence/main.py` puts
-N = 2, 3 above the line at both depths and N = 6 above it at M = 5
-(O_max^5(6) = 3, clause (f), gives 6*3 = 18 > 17), with the matching
-change in [_proof.md](_proof.md) section 1; the display is consumed
-nowhere.
+any corridor cell.
 
 ## Roadmap
 

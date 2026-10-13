@@ -185,10 +185,7 @@ mantissa convention is consumed from
 [[theory/wall/wallb/connector/L336_theorem_uc_undercut_ledger/_index|L336]], which
 stands at tier 0.  The parity-word reading in clause (a) is consumed from
 L135, which stands at tier 0 (author-recorded); citing it does not lift this
-claim above tier 0.  The statement text was reworded to remove predecessor
-identifiers and stale standing glosses; its mathematical content is unchanged;
-there is no verification record to update because the claim has had no
-independent verification.
+claim above tier 0.
 
 **How to verify.** Check the displayed elementary derivations, then run
 `evidence/main.py`.  Quick mode exhausts all distinct odd pairs below

@@ -173,19 +173,19 @@ Barina 2020 (pp. 6-7) and the two bridging steps -- which the review assumed and
 did not certify; the tier warrants that implication and does not certify
 Barina's computation, which no repository record re-runs. Parts (0) and (a), and
 the rest of (c) and (d), are unconditional. The review's six findings (F1 to F6)
-are editorial or harness defects, none refuting; the Roadmap lists them. On
-2026-10-07, after that grade, F1 was corrected in `_proof.md` as the grade
+are editorial or harness defects, none refuting; the Roadmap lists them. After
+that grade, F1 was corrected in `_proof.md` as the grade
 describes: Remark 2 says the floor enters directly only in (b), Remark 3 is
 narrowed to the content that does not mention V and no longer says
 "machine-checked", and the proof's preamble likewise says the floor is used
 directly only in (b) and names it as the statement's literature input with its
 two bridging steps. The Barina 2020 PDF and its transcription, which the
-`refutation_review_2/` record examined, have not been held in the repository
-since 2026-10-13, so the pages and file details the record cites are no longer
+`refutation_review_2/` record examined, are not held in the repository, so the
+pages and file details the record cites are no longer
 reproducible from the tree; the record stands as examined. Consumed rows: none (`depends_on: []`; L25 is a cross-filing,
 not a premise). The earlier record
 [[theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]
-warranted tier 1 for the statement as it stood before 2026-10-07 and warrants no
+warranted tier 1 for the statement as it stood on 2026-09-18 and warrants no
 tier for the corrected statement: as of 2026-09-18 the whole statement and the
 proof survived an independent fresh-context refutation-charge review (reviewer:
 fresh-context session, Claude Fable 5.1; `report.md`), which returned
@@ -227,8 +227,8 @@ it adds nothing beyond the card's own `status: proved`" -- while recording that
 unless deliberately supplied for a second cycle and require a fresh reviewer";
 that record's filing page states the ruling. The Honesty paragraph states the
 source's strict endpoint and descent semantics beside the floor hypothesis
-(that review's first finding). On 2026-10-07 the statement's floor
-attribution was corrected from "literature input, Barina 2020" for every
+(that review's first finding). After the 2026-09-18 review, the statement's
+floor attribution was corrected from "literature input, Barina 2020" for every
 n <= V to Barina 2020 reporting convergence for
 all n < 2^68 under descent semantics (pp. 6-7), with the two bridging steps to
 the unchanged n <= V hypothesis stated: strong induction below 2^68, and 68
@@ -245,7 +245,7 @@ remain:
   minima conjunct of the (0)(iii) evidence leg as implied by the
   interleaving, and the 3n+1 half of the closure leg as a sample (F5); made
   as the grade describes and disclosed here, it leaves the 2026-10-07
-  acceptance in force (F1 was corrected in `_proof.md` on 2026-10-07, as
+  acceptance in force (F1 was corrected in `_proof.md`, as
   Standing records). The other findings sit in
   the `statement:` field -- define "dips" (F2), say "whose periodic part is a
   nontrivial C-cycle" (F3), name the sieve's join certificates and the base

@@ -123,10 +123,7 @@ bookkeeping predicate alone. The mathematical core was carried forward as
 fresh-context verification refuted it as stated -- the four-gap
 exhaustiveness, the branch theorems and both design laws -- and re-scoped L566
 in place to a conditional branch template, author-recorded at tier 0; no
-standing transfers from the quoted inputs. The statement text was reworded
-to remove predecessor identifiers and stale standing glosses; its
-mathematical content is unchanged; there is no verification record to update
-because the claim has had no independent verification. The retained
+standing transfers from the quoted inputs. The retained
 statement's DEEP and RIDER clauses cite L418's deep-funnel object and L419's
 missing object as live warrants for the DEEP residual, although both cards
 are refuted as written and their successors L567 and L568 were refuted as

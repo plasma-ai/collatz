@@ -99,7 +99,7 @@ The honest conditionality is part of the claim: Theorem 21' consumes
 [H] Lemma 8, Lemma 20, Remark 7, Theorem 14 (its proof runs as Lemma
 12's, which ends with the printed note that the bound holds for all
 sums over consecutive local minima), and Theorem 16, plus the floor X0
-(provenance per artifact) -- each re-derived or re-read at proof level; see
+(provenance per artifact) -- each re-derived or read at proof level; see
 [[theory/g0_cycles/L183_hercher_thm21_repair/_proof|_proof]]. Downstream in
 the ladder sit Lemma 22 and the printed SdW Theorem 3(d) entry and
 ceiling bands. No claim here depends on the broken printed step.
@@ -158,23 +158,13 @@ is itself true remains open and unpursued; see the
 [[research/g0_cycles/hercher_thm21_repair_l183/doors/printed_statement_truth/_index|printed_statement_truth]]
 door. Author-recorded (tier 0): no independent verification record (paths,
 date, scope, verdict) is retained under `evidence/verify/`; the standing rests
-on the proof and evidence named here. On 2026-10-07 the statement's part (A)
-clause on the counter-configuration's later window terms was corrected from "at
-the generic 3/X0 rate" to "T = 1/(X0+1), at the generic order-1/X0 rate", the
-value the configuration gives (_proof.md section A, "Not derivable from the
-cited toolkit"; evidence/main.py check 3(b)). On 2026-10-07 the
-statement's citation gloss "(arXiv:2201.00406v3 = JIS 26 (2023) art.
-23.3.5)" was narrowed to say that Theorem 21 and its proof read
-identically in the two texts (_proof.md section A, "Where the printed
-proof breaks"), since L4's proof page records that the two texts
-differ elsewhere in load-bearing constants (its Definition 4 floor
-X_0 and Corollary 19).
+on the proof and evidence named here.
 
 **Literature.** [[../library/hercher_2023_no_mcycles_91/_index|The cycles shelf's
 Hercher 2023 card holds this claim's object text]]: part A is a
 finding about the printed proof of its Theorem 21, part B repairs it
 from the paper's own inventory ([H] Lemma 8, Lemma 20, Remark 7,
-Theorem 14, Theorem 16, each re-derived or re-read at proof level),
+Theorem 14, Theorem 16, each re-derived or read at proof level),
 so the source is consumed at printed strength throughout.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this

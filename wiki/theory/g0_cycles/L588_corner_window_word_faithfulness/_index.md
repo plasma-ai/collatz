@@ -328,12 +328,13 @@ and reruns green) — refuted-as-stated narrowly on three licensed scope
 surfaces (stale keeper README, absent current-statement first-descent
 leg, overstated j = 123 sentence), with the word-faithfulness mathematics
 and its certificates surviving by name; the open debt is executing the
-three recorded repair shapes at the owner's pen (roadmap). On 2026-10-07
-the statement's j = 123 sentence was corrected from "frame deletion past
-122 needs residue-class information" to "no bound built from those caps
-alone deletes the frame past 122", the third repair shape (verification
-record, "The j = 123 sentence"; `_proof.md` §8, which proves only the
-cap-family wall); item 4's body sentence was narrowed the same way.
+three recorded repair shapes at the owner's pen (roadmap). Since the third
+cycle, the statement's j = 123 sentence has been corrected from "frame
+deletion past 122 needs residue-class information" to "no bound built from
+those caps alone deletes the frame past 122", the third repair shape
+(verification record, "The j = 123 sentence"; `_proof.md` §8, which proves
+only the cap-family wall); item 4's body sentence has been narrowed the
+same way.
 Proof: `_proof.md`. Exact evidence: `evidence/main.py`; its default run
 certifies the log enclosures, the continued fraction through the corner
 convergent, the complete 44-stretch ladder with its partition property, the
@@ -400,8 +401,8 @@ lemma. It is off by default.
 - [ ] Execute the recorded repair shapes at the owner's pen: relabel
   the \(x=1\) leg as historical boundary regression and add a
   page-coupled current qualifier/first-descent leg (the j = 123 sentence
-  was narrowed to the proved chain/realizability-cap family on
-  2026-10-07).
+  has since been narrowed to the proved chain/realizability-cap
+  family).
 - [ ] Residual audit surfaces for any tier motion (any tier move
   is the auditor's). Highest-risk surfaces, named by the author chain: the
   headroom of the unrefined bound, which clears its cutoff by only \(0.017\%\),

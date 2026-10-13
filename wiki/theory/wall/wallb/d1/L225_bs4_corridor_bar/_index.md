@@ -186,20 +186,17 @@ enclosure certificate; parts (B)-(D) are exact machine exhibits on the
 committed profile, all re-derived and re-run by this claim folder's
 evidence (44 executed checks full, 42 quick, exit 0 both; the soundness
 sweep here covers 382 certified-descent windows, a superset of the
-historical artifact's 197-window sample). Two dated records are part of
-this row's surface. First, at its original filing the reference-profile
-source bytes were not yet in the tree: the profile-table comparison was
-deferred under a loud pending rider, and that rider was later
-discharged by the staircase-refinement companion's
-profile-table leg against verified bytes — the deferred comparison is
-closed, and the mark-wise reading hazard above is that record's other
-yield. Second, the verification channel (stated so successors can price
+historical artifact's 197-window sample). Two records are part of
+this row's surface. First, the profile-table comparison against the
+reference profile is closed by the staircase-refinement companion's
+profile-table leg against verified bytes, and the mark-wise reading
+hazard above is that record's other yield. Second, the verification
+channel (stated so successors can price
 it): this row was never subjected to an adversarial batch verification;
 its promotion rests on a fresh-context re-verification
 that re-derived the corridor inequality end-to-end from the cited
-inputs (L92, L29, L63(ii): tier 1 until 2026-09-17, when they were
-lowered to tier 0; L29 and L63 read tier 1 again on their own records
-filed 2026-09-18, L92 stays tier 0),
+inputs (L92, L29, L63(ii); L29 and L63 read tier 1 on their own records
+filed 2026-09-18, and L92 reads tier 0),
 re-derived the band constants and the truncation-kill mechanism, re-ran
 the machine leg exactly, and failed to refute the row; a second
 confirmation exists only as a recorded attestation with no separate
@@ -219,7 +216,7 @@ the corridor band.
   no separate artifact — no adversarial batch verification has run.
 - [x] The gate has teeth: every fixed-scale truncation D3M dies at
   an explicit decade while R_A1's unbounded-scale reading escapes;
-  the pending profile-table rider is discharged by the
+  the profile-table rider is discharged by the
   staircase-refinement companion.
 - [ ] The corridor band —
   [[research/wall/wallb/d1/bs4_corridor_bar_l225/doors/corridor_band/_index|corridor_band]]

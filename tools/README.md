@@ -282,8 +282,8 @@ or `.worktrees/` tree -- with those two trees themselves exempt and noted on
 stderr; and every tracked or non-ignored untracked text file outside the
 retained copies and the records the linter lists is free of retired conventions
 paths -- the thirteen conventions pages and the `nodes/` folder named under the
-folder that held them before 2026-10-05, now the mathematics root, in a plain
-path, a relative link or a wikilink -- with the dated note's marker block
+folder that held them before the folder swap, now the mathematics root, in a
+plain path, a relative link or a wikilink -- with the dated note's marker block
 skipped and no `<name>.md` page or `nodes/` folder at the top of that root
 taking one of the names. The two markdown surfaces skip a converter canonical --
 the `.md` at a held PDF's stem in its `library/<folder>/`, the paper's own words

@@ -118,10 +118,6 @@ python3, outputs under the package's gitignored output homes.
 Proved, tier 0 — author-recorded.  Clause content survived one independent
 hostile verification cycle (graded on the shared derivation package's
 verify surface); this card/statement pairing has not itself been audited.
-On 2026-10-07 the statement's `E_{j+1}` set-builder was corrected from
-`{... : reduction mod M_j in E_j}` to `{... : 0 <= t < l_{j+1}(r_{j+1}),
-reduction mod M_j in E_j}`, restoring the lift range the derivation's
-`U_{j+1}(t)` carries (derivation, "Reading-only reconstruction", (RF)).
 
 ## Roadmap
 

@@ -194,12 +194,6 @@ statement, "no finite set of Mahler coefficients constrains" the level, false,
 and L289 stands at tier 0; nothing here rests on that sentence, since this proof
 uses none of L289 and this card reads the (3) gloss only in its true form, that
 no finite set of coefficients determines the level.
-On 2026-10-07 the statement's clause (4c) was corrected from "Fourier
-coefficients of level <= 2^m" to "Fourier coefficients of order dividing 2^m",
-the characters of (2) that factor through Z/2^m, which is all the level-m data
-of [_proof.md](_proof.md) (2) and (4c) supports. The proof's (4a)
-count was corrected: the period-cover bound it gave only places the 1-count
-within 18/5 of 2L/5, and it now splits L = 5k + r to place it within 2.
 L289 is not in `depends_on`: the proof cites only L29,
 L30 and L31 and uses none of L289, which is a prose cross-reference.
 

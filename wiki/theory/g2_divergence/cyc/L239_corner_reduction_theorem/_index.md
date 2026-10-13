@@ -193,11 +193,7 @@ under
 as a reviewer leg, without a report or grade (no examined paths, date, verdict
 or grader are retained), so it confers no tier. Its one dependency,
 [[theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/_index|L235]], reads
-tier 0 on the same ground. On 2026-10-07 the proof's section 7 gained the
-short argument for the mirrored ceiling x_min < m/|Lambda'|, which it had
-stated without proof: a run of k odd 3n-1 steps needs n == 1 (mod 2^k), which
-keeps each mirrored ledger term below 1/n_i; Theorem E* does not consume the
-bound.
+tier 0 on the same ground.
 
 ## Roadmap
 

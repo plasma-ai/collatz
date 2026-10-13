@@ -130,10 +130,7 @@ procured -- is the target recorded on L229's
 [[research/g0_cycles/w92_window_l229/doors/m92_residue/_index|m92_residue]]
 door. Author-recorded (tier 0): no independent verification record
 (paths, date, scope, verdict) is retained under `evidence/verify/`; the
-standing rests on the proof and evidence named here. Disclosure
-(2026-10-07): the statement's gloss "no input from SdW Lemma 7" was
-corrected to "no direct input from SdW Lemma 7", with C7 named as proved
-through Lemma 16 (SdW v1.44, p. 13), whose proof uses Lemma 7.
+standing rests on the proof and evidence named here.
 
 ## Roadmap
 

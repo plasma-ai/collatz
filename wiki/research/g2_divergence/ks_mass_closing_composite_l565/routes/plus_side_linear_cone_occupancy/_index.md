@@ -30,9 +30,7 @@ ledger row).
 **Pre-probe copy.** This copy predates the route's first probe: the probed
 copy, with its evidence leg, lives under L416 at
 [[research/g2_divergence/ks_mass_closing_composite_l416/routes/plus_side_linear_cone_occupancy/_index|L416's copy]];
-consume the probed copy, never this one. Corrected on 2026-10-07 to match it:
-the forced occupancy is positive-fraction, not density-one, and the 106-step
-exhibit is a box-scoped maximum, not a champion.
+consume the probed copy, never this one.
 
 **The linear cone (author-recorded derivation, four displayed lines from
 L321(i) alone).** Let a T-orbit from x_0 have its parity word in STRIP(B)

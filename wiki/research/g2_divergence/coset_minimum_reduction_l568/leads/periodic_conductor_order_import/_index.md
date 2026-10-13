@@ -158,14 +158,12 @@ route's `evidence/`). No known infinite falsification family exists:
 on every family computed so far the failure set is finite and
 windowed — exactly the shape the two-clause re-pose addresses.
 
-**Twin-paragraph audit, resolved.** The
+**The twin fence.** When the twin's deposit is the bare flip, it gives
+`C^− = −C_π` exactly and leaves `gcd(C_π, F)` unchanged. The
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]]
-lead's twin bullet once stated the twin's deposit "can change
-`gcd(C_π, F)`" — false for the bare flip, which gives `C^− = −C_π`
-exactly with `gcd(C_π, F)` unchanged. The carrying lead states the
-corrected twin fence (same reduced conductor, coset constant flipped
-to `−c`, `−1 ∈ ⟨3⟩` failing at every tracked conductor); any gcd
-change must come from re-anchoring the window, not from the flip.
+lead states the twin fence (same reduced conductor, coset constant
+flipped to `−c`, `−1 ∈ ⟨3⟩` failing at every tracked conductor); any
+gcd change must come from re-anchoring the window, not from the flip.
 
 **Why the reduced conductor.** The reduction to the *full* conductor
 `|3^Δ - 2^S|` is false — the primitive supercritical pattern

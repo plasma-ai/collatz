@@ -216,9 +216,8 @@ face was also re-derived independently of MF2 in a verification whose
 record is not retained in this tree, so it warrants no tier. Two statement
 subtleties are instructive mathematics, not history: (1) DL2c's chain
 re-anchors AT the settlement point, not at the next pd time after it
-— the settlement point is itself a pd time, so the extra MF1 gap term
-a weaker draft carried (with its off-by-one gap certificate) is not
-merely repaired but eliminated, and the resulting constant
+— the settlement point is itself a pd time, so the chain carries no
+extra MF1 gap term, and the resulting constant
 P_C = m_B + floor(3C/2) + 1 is tight: the gap certificate
 floor(3C/2) + 1 is realized exactly in vivo. (2) The DL1 penalty is
 normalized with coefficient 1 in log2-Phi units — the settlement
@@ -227,23 +226,12 @@ double-counts it. The dependency set is the in-cluster edges L265
 and L266; L304, L241 and L29(i) are cited bare, as is the amortization
 interface shell, which has no claim of its own (see the conventions
 above), and the construction-lane rows are consumed as data. The machine
-leg is restated by content and re-homed into this folder,
+leg is stated by content and held in this folder,
 self-contained per the area's evidence law. The open face is a door:
 the dip dichotomy — bounded versus unbounded dip profiles, both sides
 open, the named head that
 [[theory/wall/wallb/d1/L292_three_roads/_index|L292]]'s trichotomy
-works pointwise. On 2026-10-07 the statement's DL2c sentence was corrected
-from "RL3a kills every infinite capped divergent tail, so the capped regime is
-finite there" to "whether a divergent tail can keep pd depths <= C forever is
-open", and WHAT IS NOT CLAIMED (4) from "its capped regime is finite on
-divergent tails" to "its capped regime is not claimed finite": L265's RL3a
-kills (alpha, D)-upper-capped words below the wall, a pd-depth cap gives only
-a run cap, and L304 (ii)-(iii) leave the bounded-depth H2 horn open, with
-BL4's (1,1,0)^R family at pd depths <= 2 and density 2/3. On 2026-10-07 the
-proof's "Consistency with RL3a" paragraph was repaired to match, dropping
-that inference. On 2026-10-07 the statement's WHAT IS NOT CLAIMED (5) was
-corrected from "no divergent orbit exists to sample" to "no divergent orbit is
-known to sample": whether a divergent T-orbit exists is open.
+works pointwise.
 
 ## Roadmap
 

@@ -75,8 +75,8 @@ c-free, L146 P3), den = 2^E - 3^r, eps = sgn(den), D = |den|.
 - As a corner-cell exclusion instrument this adds nothing beyond the
   known endpoint: reading the pivot mod 2^h IS the forward orbit, and
   h = E is the recorded wall's endpoint. The value is the exact
-  vocabulary bridge (deposit <-> bridge-numerator/residue/lift), which
-  neither the corner pages nor the keyhole pages previously spoke,
+  vocabulary bridge (deposit <-> bridge-numerator/residue/lift)
+  between the corner pages and the keyhole pages,
   plus the rung-uniform deficit framing.
 - **No early pruning exists (identity, not evidence).** Writing
   rho = low + 2^m high, the per-height congruence

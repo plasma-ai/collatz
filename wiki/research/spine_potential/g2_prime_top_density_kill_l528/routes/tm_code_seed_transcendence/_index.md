@@ -49,8 +49,7 @@ language throughout; every carrier is named at its live ledger tier.
    compute. (The product-form series `G(z) = Σ z^{2^k}·Π_{i<k}(1 −
    z^{2^i})`, satisfying `G = z + (1−z)·G(z²)`, is a DIFFERENT series:
    `G = 2F − z/(1−z)`, already differing at degree 3 — exact witness
-   `evidence/series_definition_check.py`; an earlier display here
-   conflated the two.) Verified at 2-adic precision
+   `evidence/series_definition_check.py`.) Verified at 2-adic precision
    2^700 against the true 220-block cylinder, with symbolic
    pair-coefficient re-derivation and three mutation teeth
    (`evidence/main.py`, 16 exact checks, exit 0). Frame carrier:
@@ -71,9 +70,7 @@ language throughout; every carrier is named at its live ledger tier.
      functional-equation shape, ρ² > n₀²·max{ρ, m₀} at (ρ, n₀, m₀) =
      (2, 1, 1), |λ|₂ = 2⁻⁷ < min{1, R}, eliminant nonvanishing along
      λ^{2^k}, transcendence of F over C₂(z). CAVEAT, stated hard: the
-     match was first made from Bundschuh's signed zbMATH review plus
-     the journal abstract; the paper is carded, and its Theorem 1
-     (p. 188) is transcribed on
+     paper is carded, and its Theorem 1 (p. 188) is transcribed on
      [[../library/wang_2006_padic_transcendence_mahler_values/_index|the Wang 2006 card]]
      (claims checked, author-recorded) with exactly the hypotheses
      listed here, but its proof is unverified — it rests on Lemma 1.5.4

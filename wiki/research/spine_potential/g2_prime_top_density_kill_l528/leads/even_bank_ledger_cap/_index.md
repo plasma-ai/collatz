@@ -442,9 +442,7 @@ witness did not (in the stated order its ledger series is below `108`, not
 divergent) and its evidence cross-paired two enclosure endpoints and promoted
 a 20,000-step adaptive check to an all-step statement. The formulation above
 keeps every surviving clause, retains the stage word as a refutation
-certificate, and replaces it by the proved adaptive-greedy witness; until the
-review below the page recorded itself as author-recorded and awaiting a fresh
-independent pass.
+certificate, and replaces it by the proved adaptive-greedy witness.
 
 The page as it stood on 2026-10-02 was re-reviewed blind, from an extraction
 of this page and its evidence index kept outside the repository, by an

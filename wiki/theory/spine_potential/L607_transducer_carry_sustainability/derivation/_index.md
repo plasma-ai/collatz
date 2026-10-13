@@ -327,7 +327,7 @@ intercept-Diophantine obligation by an `alpha`-Diophantine one; the
 conservation law N16 is expressly a restatement of N9, and the descent
 census is calibration only. The growth-rate reading of N21
 (`liminf (log x_t)/t = 0` on the drift arm) is, per the route's standing
-survey, not previously recorded on this route; no published-literature
+survey, not recorded elsewhere on this route; no published-literature
 novelty is asserted for it beyond that survey (the classical mean
 accounting of Terras/Everett is credited above and is consistent with
 both regimes).

@@ -59,11 +59,11 @@ fixed-q column must come back feasible with exactly
 s = alpha val + (beta - alpha) 2^{q-1}, and a planted polynomial's
 values must be accepted.
 
-One attack in this program drew blood historically: the Lemma E
-induction originally discarded identically-zero coefficients only
-implicitly, and the induction hypothesis could be invoked on a
-parameter count that no longer matched — repaired by the explicit
-pruning line in [_proof.md](../../../../../theory/models_computation/L109_all_degrees_annotation_kill/_proof.md) (an independent re-proof,
+One attack in this program drew blood: the Lemma E induction must
+discard identically-zero coefficients explicitly, as the pruning
+line in [_proof.md](../../../../../theory/models_computation/L109_all_degrees_annotation_kill/_proof.md) does, or the induction
+hypothesis can be invoked on a parameter count that no longer
+matches (an independent re-proof,
 of which no record is retained, found the lemma itself true;
 Corollary E' and the application were unaffected). The door is
 walled: every certificate is a finite integer identity, the engine

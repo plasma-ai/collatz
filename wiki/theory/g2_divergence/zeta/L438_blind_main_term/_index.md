@@ -138,9 +138,7 @@ verbatim under
 [[theory/g2_divergence/zeta/L438_blind_main_term/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, without a report, grade or subject date, so
 it confers no tier: no verification record of an independent
-review of this claim is retained in this repository. Until a
-correction dated 2026-09-17 the card read tier 1 on that description
-alone.
+review of this claim is retained in this repository.
 
 ## Roadmap
 

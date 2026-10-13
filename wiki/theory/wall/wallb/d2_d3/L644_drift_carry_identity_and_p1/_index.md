@@ -178,7 +178,7 @@ verification.
 CONSUMPTION-EXPOSURE NOTE. L645's T8'(iv) word-only quarter-cut
 and its stated negative-arm identity (T5) consume L644(I)
 LOAD-BEARING at this row's tier-0, author-recorded standing; (I) is
-not proved locally on L645. Since 2026-10-07 T8'(iv) is scoped to
+not proved locally on L645. T8'(iv) is scoped to
 run-opening rows on an agreed prefix (first events), the range on
 which (I) is filed, with later openers stated as swept-corpus
 evidence. T8'(iv) stands author-recorded: no audit of that clause is

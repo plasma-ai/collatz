@@ -277,7 +277,7 @@ The door's Haar-law comparisons that cite them inherit that standing;
 finite counts still require cylinder and endpoint accounting. They are
 reported bounds, not values, and the statement above does not assert them.
 
-Two later edits touched text the examiner records read. On 2026-09-17 the
+Later edits touched text the examiner records read. The
 proof's Lemma E was retitled from "the rigorous lower bounds" to "the
 lower-bound scheme" and its depth 3-20 figures re-described as
 author-recorded with no retained derivation, the proof's Scope gained
@@ -289,9 +289,9 @@ the count L720's proof computes (the frozen L369 card carries none), in
 whole-statement examination). The examinations of 2026-09-12 read the
 earlier text; neither is re-adjudicated by these edits, and the read-set
 ruling of 2026-09-18 rules only on the focused assessment's read set. The
-row stays at tier 0. On 2026-10-07 the Significance paragraph's account
-of the full_window door and the read-set ruling's date were corrected to
-match those pages. On 2026-10-07 the proof's Lemma B was corrected from
+row stays at tier 0. The Significance paragraph's account of the
+full_window door and the read-set ruling's date have since been corrected
+to match those pages. The proof's Lemma B has since been corrected from
 leaving `j_ν < K` unstated to stating that the threshold `H_ν` gives it,
 so that `P_ν` is a partial sum of L369's crossing-time expansion (the
 whole-statement examination's finding F4, its section (c) W1).

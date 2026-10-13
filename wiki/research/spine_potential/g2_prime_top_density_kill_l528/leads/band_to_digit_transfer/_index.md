@@ -38,16 +38,16 @@ mathematical rung stated in place — candidate proof unless marked
 otherwise — checked by two independent fresh-context
 re-implementations and an audit re-derivation (four implementations
 total), working hygiene rather than a tier. The cited rows are
-consumed at their live `wiki/lemmas.md` standing. Correction
-(2026-10-07): the demand-law flank's attribution of the `1.7095`
+consumed at their live `wiki/lemmas.md` standing. Since the
+re-review, the demand-law flank's attribution of the `1.7095`
 complexity slope to a published Dubickas bound is marked unchecked —
-L544(c) records the slope from quoted pages and names no author.
+L544(c) records the slope from quoted pages and names no author; it
+touches no examined statement, proof, code or input.
 
 **Reconciliation note (discharged by the fold).** The independent
-filing formerly at
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/height_complexity_collision/_index|height_complexity_collision]]
-lives whole in the demand-law flank section below, at its stated
-rungs, its evidence at
+filing lives whole in the demand-law flank section below, at its
+stated rungs, its evidence at
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/demand_law_flank/_index|evidence/demand_law_flank/]];
 that entry is a link-target stub. The flank's CAP comparison is
 the corrected cap law: under memberwise exponential complexity and
@@ -1106,10 +1106,8 @@ place, (B) to the scope `C > 0` with brick 6 and (D) to the best exponent
 `L_N`. The middle row's nonresonance hypothesis was re-checked independently,
 with the unrestricted real-θ sentence refuted by the witness `x = 100`,
 `a = 88` and the θ = 1/4 word and every retained certificate surviving; the
-adjudication and the scope repair were both recorded on this page on
-2026-07-31. Until the review below the page recorded itself as tier 0,
-author-recorded, with the exact layer awaiting adversarial audit and the
-demand-law flank through no independent pass.
+adjudication of 2026-07-31 and the scope repair are both recorded on this
+page.
 
 The page as it stood on 2026-10-02 was re-reviewed blind, from an extraction
 of this page and its evidence index kept outside the repository, by an
