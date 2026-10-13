@@ -23,7 +23,7 @@ The relevant entropy counts maps rather than addresses. Set $$G_n=\varphi_{I_1}\
  \chi=-\sum_i p_i\log|r_i|>0.
 \end{equation}$$ Indeed, a length-$(n+m)$ map is a function of two independent maps with laws $G_n,G_m$, so $H(G_{n+m})\le H(G_n)+H(G_m)$; subadditivity gives the displayed limit and infimum. Also $0\le h\le H(p):=-\sum_i p_i\log p_i$. The ratio $h/\chi$ is independent of the common logarithm base.
 
-We use the lower Hausdorff dimension of a measure: $$\dim_H\nu=\inf\{\dim_H E:E\subset\mathbb R\text{ Borel},\ \nu(E)>0\}.$$ Feng–Hu’s exact-dimensionality theorem (Feng and Hu 2009, Theorem 2.8) applies to finite self-similar systems without separation. Indeed, the maps preserve a sufficiently large compact interval, extend to contracting smooth diffeomorphisms, and have derivative norm and least singular value both equal to $|r_i|$. The system is therefore conformal, and its Bernoulli coding law is ergodic. These observations also cover negative ratios and repeated indexed maps. Thus, for the measure $\mu$ above, there is a constant $d$ such that $$\begin{equation}
+We use the lower Hausdorff dimension of a measure: $$\dim_H\nu=\inf\{\dim_H E:E\subset\mathbb R\text{ Borel},\ \nu(E)>0\}.$$ Feng–Hu’s exact-dimensionality theorem [7, Theorem 2.8] applies to finite self-similar systems without separation. Indeed, the maps preserve a sufficiently large compact interval, extend to contracting smooth diffeomorphisms, and have derivative norm and least singular value both equal to $|r_i|$. The system is therefore conformal, and its Bernoulli coding law is ergodic. These observations also cover negative ratios and repeated indexed maps. Thus, for the measure $\mu$ above, there is a constant $d$ such that $$\begin{equation}
 \tag{1.2}
  \lim_{s\downarrow0}\frac{\log\mu(B(x,s))}{\log s}=d
  \quad\text{for $\mu$-almost every $x$}.
@@ -32,25 +32,25 @@ We use the lower Hausdorff dimension of a measure: $$\dim_H\nu=\inf\{\dim_H E:E\
 **Theorem 1.1**. *For every finite nonempty indexed family $\varphi_i(x)=r_i x+t_i$ on $\mathbb R$ with $0<|r_i|<1$, and every strictly positive probability vector $p$, its self-similar measure satisfies $$\dim_H\mu_{\Phi,p}
  =\min\left\{1,\frac{h_{\mathrm{RW}}(\Phi,p)}{\chi(\Phi,p)}\right\}.$$ No separation assumption is required; exact overlaps and repeated generators are allowed.*
 
-This proves the entropy-rate dimension conjecture, formulated as Conjecture 3 in Varjú’s survey (Varjú 2026). When there are no exact overlaps, $H(G_n)=nH(p)$, and the theorem gives the usual entropy-to-Lyapunov formula. Section 6 records this case, the attractor formula, and the homogeneous all-weight consequence, including the three-map family $\{\lambda x,\lambda x+1,\lambda x+t\}$. The theorem includes critical and supercritical entropy rates. It asserts dimension, without an assertion of absolute continuity.
+This proves the entropy-rate dimension conjecture, formulated as Conjecture 3 in Varjú’s survey [22]. When there are no exact overlaps, $H(G_n)=nH(p)$, and the theorem gives the usual entropy-to-Lyapunov formula. Section 6 records this case, the attractor formula, and the homogeneous all-weight consequence, including the three-map family $\{\lambda x,\lambda x+1,\lambda x+t\}$. The theorem includes critical and supercritical entropy rates. It asserts dimension, without an assertion of absolute continuity.
 
 ### Background and proof strategy
 
-The dimension of a self-similar set is classical when its pieces are sufficiently separated. Moran’s construction (Moran 1946) and Hutchinson’s iterated-function-system framework (Hutchinson 1981) give the similarity-dimension formula under the open set condition. Hutchinson also established the invariant-measure construction used above (Hutchinson 1981, Theorem 4.4(1)). Removing separation leads to the exact-overlap problem: can dimension fall below its natural upper bound when distinct words never define the same map? The set version is associated with Simon (Simon 1996); see also the formulation and historical discussion in (Varjú 2026, sec. 1). The entropy-rate formulation addresses the additional loss of information when exact overlaps do occur.
+The dimension of a self-similar set is classical when its pieces are sufficiently separated. Moran’s construction [13] and Hutchinson’s iterated-function-system framework [11] give the similarity-dimension formula under the open set condition. Hutchinson also established the invariant-measure construction used above [11, Theorem 4.4(1)]. Removing separation leads to the exact-overlap problem: can dimension fall below its natural upper bound when distinct words never define the same map? The set version is associated with Simon [18]; see also the formulation and historical discussion in [22, Section 1]. The entropy-rate formulation addresses the additional loss of information when exact overlaps do occur.
 
-Bernoulli convolutions provide an early and influential model for this question. These are the laws of $\sum_{j\ge0}\varepsilon_j\lambda^j$, where $0<\lambda<1$ and the $\varepsilon_j$ are independent equiprobable signs. Erdős proved singularity for reciprocal Pisot parameters in $(1/2,1)$ (Erdős 1939). A Pisot number is a real algebraic integer greater than one whose other conjugates have modulus less than one. Solomyak proved absolute continuity with an $L^2$ density for almost every parameter in $(1/2,1)$ (Solomyak 1995); Peres–Solomyak later gave a simpler proof (Peres and Solomyak 1996). Garsia introduced the discrete entropy rate in this setting and related it to singularity (Garsia 1963, Theorem 1.2). These results illustrate the sensitivity to overlaps and arithmetic; absolute continuity and Hausdorff dimension are distinct questions.
+Bernoulli convolutions provide an early and influential model for this question. These are the laws of $\sum_{j\ge0}\varepsilon_j\lambda^j$, where $0<\lambda<1$ and the $\varepsilon_j$ are independent equiprobable signs. Erdős proved singularity for reciprocal Pisot parameters in $(1/2,1)$ [5]. A Pisot number is a real algebraic integer greater than one whose other conjugates have modulus less than one. Solomyak proved absolute continuity with an $L^2$ density for almost every parameter in $(1/2,1)$ [19]; Peres–Solomyak later gave a simpler proof [14]. Garsia introduced the discrete entropy rate in this setting and related it to singularity [9, Theorem 1.2]. These results illustrate the sensitivity to overlaps and arithmetic; absolute continuity and Hausdorff dimension are distinct questions.
 
-Hochman showed that $\dim_H\mu<\min\{1,H(p)/\chi\}$ forces superexponential concentration of cylinder maps (Hochman 2014, Theorem 1.1), using inverse theorems for entropy growth under convolution. For unequal ratios his entropy formulation already keeps track of the full affine map, including its slope (Hochman 2014, Theorem 1.4). The entropy-rate formula under weak exponential separation follows from his work; the version allowing exact collisions is proved in Bárány–Verma (Bárány and Verma 2026, Theorem 3.5). For Bernoulli convolutions, Breuillard–Varjú developed approximation by algebraic parameters with controlled entropy (Breuillard and Varjú 2019). Building on these and earlier entropy methods, Varjú proved full dimension for every transcendental parameter in $(1/2,1)$ (Varjú 2019b, Theorem 3). Rapaport proved the no-exact-overlap formula for algebraic contraction ratios and arbitrary real translations, allowing signed unequal ratios (Rapaport 2022, Theorem 2).
+Hochman showed that $\dim_H\mu<\min\{1,H(p)/\chi\}$ forces superexponential concentration of cylinder maps [10, Theorem 1.1], using inverse theorems for entropy growth under convolution. For unequal ratios his entropy formulation already keeps track of the full affine map, including its slope [10, Theorem 1.4]. The entropy-rate formula under weak exponential separation follows from his work; the version allowing exact collisions is proved in Bárány–Verma [3, Theorem 3.5]. For Bernoulli convolutions, Breuillard–Varjú developed approximation by algebraic parameters with controlled entropy [4]. Building on these and earlier entropy methods, Varjú proved full dimension for every transcendental parameter in $(1/2,1)$ [21, Theorem 3]. Rapaport proved the no-exact-overlap formula for algebraic contraction ratios and arbitrary real translations, allowing signed unequal ratios [15, Theorem 2].
 
-Rapaport–Varjú extended entropy and approximation methods to homogeneous three-map systems (Rapaport and Varjú 2024). For equal weights, their results include an exceptional parameter set of Hausdorff dimension zero and the no-overlap formula when $\lambda>2^{-2/3}$ (Rapaport and Varjú 2024, Corollary 1.4 and Theorem 1.8). Rapaport–Varjú proved the entropy-rate formula, including exact overlaps, for rational translations and a positive common ratio (Rapaport and Varjú 2024, Theorem A.1). Feng–Feng proved the no-exact-overlap formula for algebraic translations and a signed common ratio (Feng and Feng 2025, Theorem 1.2). The distinction in Theorem 1.1 is that the entropy rate of the full affine-map walk is sharp even when exact collisions occur, with no arithmetic or separation assumption.
+Rapaport–Varjú extended entropy and approximation methods to homogeneous three-map systems [16]. For equal weights, their results include an exceptional parameter set of Hausdorff dimension zero and the no-overlap formula when $\lambda>2^{-2/3}$ [16, Corollary 1.4 and Theorem 1.8]. Rapaport–Varjú proved the entropy-rate formula, including exact overlaps, for rational translations and a positive common ratio [16, Theorem A.1]. Feng–Feng proved the no-exact-overlap formula for algebraic translations and a signed common ratio [6, Theorem 1.2]. The distinction in Theorem 1.1 is that the entropy rate of the full affine-map walk is sharp even when exact collisions occur, with no arithmetic or separation assumption.
 
-Absence of exact overlaps does not itself supply a quantitative separation estimate. Baker (Baker 2021, Theorem 1.3) and, independently, Bárány–Käenmäki (Bárány and Käenmäki 2021, Theorem 2.1) constructed systems without exact overlaps whose distinct cylinders approach one another at arbitrarily prescribed superexponential rates. Thus the entropy carried by extremely close maps must be handled without bounding the smallest positive separation.
+Absence of exact overlaps does not itself supply a quantitative separation estimate. Baker [1, Theorem 1.3] and, independently, Bárány–Käenmäki [2, Theorem 2.1] constructed systems without exact overlaps whose distinct cylinders approach one another at arbitrarily prescribed superexponential rates. Thus the entropy carried by extremely close maps must be handled without bounding the smallest positive separation.
 
-Our proof combines the entropy retained by this map walk with a finite-law estimate that detects information across arbitrarily fine scales. It uses translation averaging, developed by Wang (Wang 2011, sec. 4.1), and the entropy calculus and fair-pair arguments of Varjú (Varjú 2019a, sec. 2.2, Propositions 20–21, and Lemma 22). Uniform nonsaturation has an antecedent for Bernoulli convolutions in Breuillard–Varjú (Breuillard and Varjú 2019, Lemma 13). We prove the required entropy estimates here; the only external dimension theorem used in the proof is exact dimensionality.
+Our proof combines the entropy retained by this map walk with a finite-law estimate that detects information across arbitrarily fine scales. It uses translation averaging, developed by Wang [23, Section 4.1], and the entropy calculus and fair-pair arguments of Varjú [20, Section 2.2, Propositions 20–21, and Lemma 22]. Uniform nonsaturation has an antecedent for Bernoulli convolutions in Breuillard–Varjú [4, Lemma 13]. We prove the required entropy estimates here; the only external dimension theorem used in the proof is exact dimensionality.
 
 The argument has three steps. First, for a finite real law $\nu$, compare its exact entropy with the entropy of its grid cell at a fixed scale. The difference is information hidden inside those cells. A bound for the sum of several independent copies forces this information to be witnessed by fair (equal-weight) two-point laws at smaller scales. The estimate is independent of the smallest distance between support points.
 
-Second, group the coding symbols into blocks and condition on their symbol counts. This is the block-type disintegration of Galicer–Saglietti–Shmerkin–Yavicoli (Galicer et al. 2016, sec. 6.4 and Lemma 6.6), also developed by Saglietti–Shmerkin–Solomyak (Saglietti et al. 2018, Lemma 6.2); Käenmäki–Orponen (Käenmäki and Orponen 2023, sec. 2.2) explicitly allow repeated indexed maps in this construction. Here the counts fix each block’s signed contraction. For a sequence of such blocks, its translation then identifies its complete composed map. Conditioning costs only the entropy of the counts, so the map-entropy rate gives a lower bound for the remaining translation entropy even when addresses collide. The same fixed contractions give a small sumset bound. A hypothetical dimension deficit therefore yields a linear amount of fair-pair mass across a finite band of very fine scales.
+Second, group the coding symbols into blocks and condition on their symbol counts. This is the block-type disintegration of Galicer–Saglietti–Shmerkin–Yavicoli [8, Section 6.4 and Lemma 6.6], also developed by Saglietti–Shmerkin–Solomyak [17, Lemma 6.2]; Käenmäki–Orponen [12, Section 2.2] explicitly allow repeated indexed maps in this construction. Here the counts fix each block’s signed contraction. For a sequence of such blocks, its translation then identifies its complete composed map. Conditioning costs only the entropy of the counts, so the map-entropy rate gives a lower bound for the remaining translation entropy even when addresses collide. The same fixed contractions give a small sumset bound. A hypothetical dimension deficit therefore yields a linear amount of fair-pair mass across a finite band of very fine scales.
 
 Third, each pair produces a positive entropy gain against the unobserved tail. The bands may end at arbitrarily large depths. We choose successive block lengths only after the preceding endpoints are known. At each observation scale their retained blocks are disjoint, so their gains telescope to a bounded total. Averaging over observation scales gives a fixed positive contribution from every band, a contradiction as the number of bands grows.
 
@@ -76,7 +76,7 @@ For a finite-valued variable $Z$, write $H(Z)=-\sum_z\mathbb P(Z=z)\log\mathbb P
  \mathcal H_s(X)=\int_0^1H(\lfloor X/s+u\rfloor)\,du.$$ We use the same notation for the law of $X$. For $s,t>0$, put $$G_{s,t}=\mathcal H_s-\mathcal H_t,
  \qquad \Delta_s=1-G_{s,2s}.$$ As throughout the paper, all logarithms and entropies are in base $2$. Write $h(f)=-\int f\log f$ for differential entropy and $V_s$ for an independent uniform random variable on $[0,s]$.
 
-The smoothing and nested-grid identities are the averaged-entropy calculus of (Varjú 2019a, sec. 2.2, Lemmas 5, 6, and 10); we include their proofs.
+The smoothing and nested-grid identities are the averaged-entropy calculus of [20, Section 2.2, Lemmas 5, 6, and 10]; we include their proofs.
 
 **Lemma 2.1** (Entropy calculus). *For every compactly supported real law, $$\begin{equation}
 \tag{2.1}
@@ -124,7 +124,7 @@ For any translated grid of length $s<2r_0$, choose one point of $E$ in each cell
        +\nu(E^c)\log(C/s)
  \le(d+2\eta)\log(1/s)+O_{\eta,\nu}(1).$$ This controls both the fixed grid and its average. Divide by $\log(1/s)$ and let $\eta\downarrow0$. ◻
 
-For Bernoulli convolutions, the following nonsaturation property appears in Breuillard–Varjú (Breuillard and Varjú 2019, Lemma 13). The stopping-time argument below extends it to unequal contractions of either sign.
+For Bernoulli convolutions, the following nonsaturation property appears in Breuillard–Varjú [4, Lemma 13]. The stopping-time argument below extends it to unequal contractions of either sign.
 
 **Lemma 2.3** (Uniform nonsaturation). *Let $\mu$ be a self-similar probability measure for a finite affine system $x\mapsto r_i x+t_i$ with $0<|r_i|<1$. If $\mu$ is exact dimensional with dimension $d<1$, then $$\begin{equation}
 \tag{2.7}
@@ -164,7 +164,7 @@ We next transfer this near-saturation to every smaller scale. Put $a_*:=\min_i|r
 Choose an integer $K$ with $(1-d)\log K>C_*+2$. Then choose one $v=v_n$ such that $G_{v,Kv}(\mu)>\log K-1$, using (2.11). For every $0<s<v$, $$G_{s,Ks}(\mu)>B:=\log K-C_*-1>d\log K.$$ At $s_m=vK^{-m}$, telescoping gives $$\mathcal H_{s_m}(\mu)-\mathcal H_v(\mu)
  =\sum_{j=1}^mG_{vK^{-j},vK^{-(j-1)}}(\mu)>mB.$$ Its entropy ratio has lower limit at least $B/\log K>d$, contradicting Lemma 2.2. This proves the lemma. ◻
 
-The next estimate explains how the deficit produces gain. Unlike the concavity statements, it does not require an integer ratio of scales. The fair-pair comparison follows the method of (Varjú 2019a, Proposition 20 and Lemma 22).
+The next estimate explains how the deficit produces gain. Unlike the concavity statements, it does not require an integer ratio of scales. The fair-pair comparison follows the method of [20, Proposition 20 and Lemma 22].
 
 **Lemma 2.4** (Two-point gain). *Let $X$ be bounded and $J$ an independent fair bit. For $0<s<v<t$, $$\begin{equation}
 \tag{2.13}
@@ -182,7 +182,7 @@ For the coarse-scale gain, adjoining $X$ to the observation yields $$D_t\le I(J;
 
 ## Pair mass below a fixed scale
 
-We next consider a finite probability law without any separation assumption. Its exact entropy may greatly exceed its entropy at a prescribed scale. The following lemma detects that excess through the mass that can be placed in fair pairs at smaller scales. An upper bound for a sumset will make the lemma useful for the block laws in the next section. Varjú’s scale-local decomposition into fair two-point submeasures (Varjú 2019a, Proposition 21) is a predecessor of this approach. Here the sumset term controls the total capacity over all finer bands; we prove the needed estimate by randomized nested partitions.
+We next consider a finite probability law without any separation assumption. Its exact entropy may greatly exceed its entropy at a prescribed scale. The following lemma detects that excess through the mass that can be placed in fair pairs at smaller scales. An upper bound for a sumset will make the lemma useful for the block laws in the next section. Varjú’s scale-local decomposition into fair two-point submeasures [20, Proposition 21] is a predecessor of this approach. Here the sumset term controls the total capacity over all finer bands; we prove the needed estimate by randomized nested partitions.
 
 **Definition 3.1** (Pair capacity). Let $\nu$ be a probability law with finite support $F\subset\mathbb R$. For $\ell\in\mathbb Z$, let $\mathcal E_\ell(F)$ be the set of unordered pairs $\{x,y\}\subset F$ satisfying $2^{-\ell}\le |x-y|<2^{1-\ell}$. Define $c_\ell(\nu)$ as the maximum of $$\sum_{e\in\mathcal E_\ell(F)}w_e
  \quad\text{subject to}\quad
@@ -273,7 +273,7 @@ Let $\Phi=(\varphi_i)_{i\in\Lambda}$ be a finite affine iterated function system
  \qquad \chi=-\sum_{i\in\Lambda}p_i\log|r_i|.
 \end{equation}$$ All logarithms have base $2$. We will find finite conditional coding laws whose exact entropy exceeds their entropy at a prescribed scale by a positive multiple of the number of blocks. Lemma 3.2 will then turn this deficit into pair mass across finite bands of arbitrarily fine scales.
 
-We condition on the number of occurrences of each symbol in a short block. These counts fix its signed contraction. Once all block contractions are fixed, the translation determines the complete composed map. The entropy cost of recording the counts is small, so the conditional translations retain almost all the map entropy. This argument allows distinct words to define the same map. The block-type disintegration is due to Galicer–Saglietti–Shmerkin–Yavicoli (Galicer et al. 2016, sec. 6.4, Lemma 6.6) and is developed further by Saglietti–Shmerkin–Solomyak (Saglietti et al. 2018, Lemma 6.2); Käenmäki–Orponen explicitly allow repeated indexed maps (Käenmäki and Orponen 2023, sec. 2.2, Proposition 2.8). We retain the signed contraction and estimate the entropy of the complete map after collisions have been combined.
+We condition on the number of occurrences of each symbol in a short block. These counts fix its signed contraction. Once all block contractions are fixed, the translation determines the complete composed map. The entropy cost of recording the counts is small, so the conditional translations retain almost all the map entropy. This argument allows distinct words to define the same map. The block-type disintegration is due to Galicer–Saglietti–Shmerkin–Yavicoli [8, Section 6.4, Lemma 6.6] and is developed further by Saglietti–Shmerkin–Solomyak [17, Lemma 6.2]; Käenmäki–Orponen explicitly allow repeated indexed maps [12, Section 2.2, Proposition 2.8]. We retain the signed contraction and estimate the entropy of the complete map after collisions have been combined.
 
 ### Parameters and conditional coding laws
 
@@ -503,7 +503,7 @@ Each band has at least $T/(2Dn_i)$ candidate starts, and each contributes expect
 
 ## Overlap conventions and dimension of the attractor
 
-We first reconcile the two usual word-length conventions for an exact overlap. The following observation also appears in (Hochman 2014, footnote 3). The nonzero contraction hypothesis is useful here as well as in the proof of the measure theorem.
+We first reconcile the two usual word-length conventions for an exact overlap. The following observation also appears in [10, footnote 3]. The nonzero contraction hypothesis is useful here as well as in the proof of the measure theorem.
 
 **Lemma 6.1**. *For a finite family of maps $x\mapsto r_i x+t_i$ with $0<|r_i|<1$, an equality of maps for two distinct nonempty words of arbitrary lengths implies such an equality for two distinct words of the same length.*
 
@@ -537,48 +537,48 @@ No claim of absolute continuity, effective separation, or a quantitative rate of
 
 ## References
 
-Baker, Simon. 2021. “Iterated Function Systems with Super-Exponentially Close Cylinders.” *Advances in Mathematics* 379: 107548. <https://doi.org/10.1016/j.aim.2020.107548>.
+**[1]** Simon Baker. Iterated function systems with super-exponentially close cylinders. *Advances in Mathematics*, 379:107548, 2021. [doi:10.1016/j.aim.2020.107548](https://doi.org/10.1016/j.aim.2020.107548).
 
-Bárány, Balázs, and Antti Käenmäki. 2021. “Super-Exponential Condensation Without Exact Overlaps.” *Advances in Mathematics* 379: 107549. <https://doi.org/10.1016/j.aim.2020.107549>.
+**[2]** Balázs Bárány and Antti Käenmäki. Super-exponential condensation without exact overlaps. *Advances in Mathematics*, 379:107549, 2021. [doi:10.1016/j.aim.2020.107549](https://doi.org/10.1016/j.aim.2020.107549).
 
-Bárány, Balázs, and Manuj Verma. 2026. *Hausdorff Dimension of Self-Similar Measures and Sets with Common Fixed Point Structure*. <https://arxiv.org/abs/2507.05835v2>.
+**[3]** Balázs Bárány and Manuj Verma. Hausdorff dimension of self-similar measures and sets with common fixed point structure, 2026. [arXiv:2507.05835v2](https://arxiv.org/abs/2507.05835v2).
 
-Breuillard, Emmanuel, and Péter P. Varjú. 2019. “On the Dimension of Bernoulli Convolutions.” *Annals of Probability* 47 (4): 2582–617. <https://doi.org/10.1214/18-AOP1324>.
+**[4]** Emmanuel Breuillard and Péter P. Varjú. On the dimension of Bernoulli convolutions. *Annals of Probability*, 47(4):2582–2617, 2019. [doi:10.1214/18-AOP1324](https://doi.org/10.1214/18-AOP1324).
 
-Erdős, Paul. 1939. “On a Family of Symmetric Bernoulli Convolutions.” *American Journal of Mathematics* 61: 974–76. <https://doi.org/10.2307/2371641>.
+**[5]** Paul Erdős. On a family of symmetric Bernoulli convolutions. *American Journal of Mathematics*, 61:974–976, 1939. [doi:10.2307/2371641](https://doi.org/10.2307/2371641).
 
-Feng, De-Jun, and Zhou Feng. 2025. “Dimension of Homogeneous Iterated Function Systems with Algebraic Translations.” *Journal of the London Mathematical Society* 112 (1): e70222. <https://doi.org/10.1112/jlms.70222>.
+**[6]** De-Jun Feng and Zhou Feng. Dimension of homogeneous iterated function systems with algebraic translations. *Journal of the London Mathematical Society*, 112(1):e70222, 2025. [doi:10.1112/jlms.70222](https://doi.org/10.1112/jlms.70222).
 
-Feng, De-Jun, and Huyi Hu. 2009. “Dimension Theory of Iterated Function Systems.” *Communications on Pure and Applied Mathematics* 62 (11): 1435–500. <https://doi.org/10.1002/cpa.20276>.
+**[7]** De-Jun Feng and Huyi Hu. Dimension theory of iterated function systems. *Communications on Pure and Applied Mathematics*, 62(11):1435–1500, 2009. [doi:10.1002/cpa.20276](https://doi.org/10.1002/cpa.20276).
 
-Galicer, Daniel, Santiago Saglietti, Pablo Shmerkin, and Alexia Yavicoli. 2016. “$L^q$ Dimensions and Projections of Random Measures.” *Nonlinearity* 29 (9): 2609–40. <https://doi.org/10.1088/0951-7715/29/9/2609>.
+**[8]** Daniel Galicer, Santiago Saglietti, Pablo Shmerkin, and Alexia Yavicoli. $L^q$ dimensions and projections of random measures. *Nonlinearity*, 29(9):2609–2640, 2016. [doi:10.1088/0951-7715/29/9/2609](https://doi.org/10.1088/0951-7715/29/9/2609).
 
-Garsia, Adriano M. 1963. “Entropy and Singularity of Infinite Convolutions.” *Pacific Journal of Mathematics* 13 (4): 1159–69. <https://msp.org/pjm/1963/13-4/pjm-v13-n4-p09-p.pdf>.
+**[9]** Adriano M. Garsia. Entropy and singularity of infinite convolutions. *Pacific Journal of Mathematics*, 13(4):1159–1169, 1963. [Online text](https://msp.org/pjm/1963/13-4/pjm-v13-n4-p09-p.pdf).
 
-Hochman, Michael. 2014. “On Self-Similar Sets with Overlaps and Inverse Theorems for Entropy.” *Annals of Mathematics*, 2nd series, vol. 180 (2): 773–822. <https://doi.org/10.4007/annals.2014.180.2.7>.
+**[10]** Michael Hochman. On self-similar sets with overlaps and inverse theorems for entropy. *Annals of Mathematics*, 180(2):773–822, 2014. [doi:10.4007/annals.2014.180.2.7](https://doi.org/10.4007/annals.2014.180.2.7).
 
-Hutchinson, John E. 1981. “Fractals and Self-Similarity.” *Indiana University Mathematics Journal* 30 (5): 713–47. <https://doi.org/10.1512/iumj.1981.30.30055>.
+**[11]** John E. Hutchinson. Fractals and self-similarity. *Indiana University Mathematics Journal*, 30(5):713–747, 1981. [doi:10.1512/iumj.1981.30.30055](https://doi.org/10.1512/iumj.1981.30.30055).
 
-Käenmäki, Antti, and Tuomas Orponen. 2023. “Absolute Continuity in Families of Parametrised Non-Homogeneous Self-Similar Measures.” *Journal of Fractal Geometry* 10 (1/2): 169–207. <https://doi.org/10.4171/JFG/127>.
+**[12]** Antti Käenmäki and Tuomas Orponen. Absolute continuity in families of parametrised non-homogeneous self-similar measures. *Journal of Fractal Geometry*, 10(1/2):169–207, 2023. [doi:10.4171/JFG/127](https://doi.org/10.4171/JFG/127).
 
-Moran, P. A. P. 1946. “Additive Functions of Intervals and Hausdorff Measure.” *Proceedings of the Cambridge Philosophical Society* 42 (1): 15–23. <https://doi.org/10.1017/S0305004100022684>.
+**[13]** P. A. P. Moran. Additive functions of intervals and Hausdorff measure. *Proceedings of the Cambridge Philosophical Society*, 42(1):15–23, 1946. [doi:10.1017/S0305004100022684](https://doi.org/10.1017/S0305004100022684).
 
-Peres, Yuval, and Boris Solomyak. 1996. “Absolute Continuity of Bernoulli Convolutions, a Simple Proof.” *Mathematical Research Letters* 3 (2): 231–39. <https://archive.intlpress.com/site/pub/files/_fulltext/journals/mrl/1996/0003/0002/MRL-1996-0003-0002-a008.pdf>.
+**[14]** Yuval Peres and Boris Solomyak. Absolute continuity of Bernoulli convolutions, a simple proof. *Mathematical Research Letters*, 3(2):231–239, 1996. [Online text](https://archive.intlpress.com/site/pub/files/_fulltext/journals/mrl/1996/0003/0002/MRL-1996-0003-0002-a008.pdf).
 
-Rapaport, Ariel. 2022. “Proof of the Exact Overlaps Conjecture for Systems with Algebraic Contractions.” *Annales Scientifiques de l’École Normale Supérieure*, 4th series, vol. 55 (5): 1357–77. <https://doi.org/10.24033/asens.2518>.
+**[15]** Ariel Rapaport. Proof of the exact overlaps conjecture for systems with algebraic contractions. *Annales Scientifiques de l’École Normale Supérieure*, 55(5):1357–1377, 2022. [doi:10.24033/asens.2518](https://doi.org/10.24033/asens.2518).
 
-Rapaport, Ariel, and Péter P. Varjú. 2024. “Self-Similar Measures Associated to a Homogeneous System of Three Maps.” *Duke Mathematical Journal* 173 (3): 513–602. <https://doi.org/10.1215/00127094-2023-0019>.
+**[16]** Ariel Rapaport and Péter P. Varjú. Self-similar measures associated to a homogeneous system of three maps. *Duke Mathematical Journal*, 173(3):513–602, 2024. [doi:10.1215/00127094-2023-0019](https://doi.org/10.1215/00127094-2023-0019).
 
-Saglietti, Santiago, Pablo Shmerkin, and Boris Solomyak. 2018. “Absolute Continuity of Non-Homogeneous Self-Similar Measures.” *Advances in Mathematics* 335: 60–110. <https://doi.org/10.1016/j.aim.2018.06.015>.
+**[17]** Santiago Saglietti, Pablo Shmerkin, and Boris Solomyak. Absolute continuity of non-homogeneous self-similar measures. *Advances in Mathematics*, 335:60–110, 2018. [doi:10.1016/j.aim.2018.06.015](https://doi.org/10.1016/j.aim.2018.06.015).
 
-Simon, Károly. 1996. “Overlapping Cylinders: The Size of a Dynamically Defined Cantor-Set.” In *Ergodic Theory and $\mathbb Z^d$ Actions*, vol. 228. London Mathematical Society Lecture Note Series. Cambridge University Press. <https://doi.org/10.1017/CBO9780511662812.009>.
+**[18]** Károly Simon. Overlapping cylinders: the size of a dynamically defined Cantor-set. In *Ergodic Theory and $\mathbb Z^d$ Actions*, volume 228 of *London Mathematical Society Lecture Note Series*, pages 259–272. Cambridge University Press, 1996. [doi:10.1017/CBO9780511662812.009](https://doi.org/10.1017/CBO9780511662812.009).
 
-Solomyak, Boris. 1995. “On the Random Series $\sum\pm\lambda^n$ (an Erdős Problem).” *Annals of Mathematics*, 2nd series, vol. 142 (3): 611–25. <https://doi.org/10.2307/2118556>.
+**[19]** Boris Solomyak. On the random series $\sum\pm\lambda^n$ (an Erdős problem). *Annals of Mathematics*, 142(3):611–625, 1995. [doi:10.2307/2118556](https://doi.org/10.2307/2118556).
 
-Varjú, Péter P. 2019a. “Absolute Continuity of Bernoulli Convolutions for Algebraic Parameters.” *Journal of the American Mathematical Society* 32 (2): 351–97. <https://doi.org/10.1090/jams/916>.
+**[20]** Péter P. Varjú. Absolute continuity of Bernoulli convolutions for algebraic parameters. *Journal of the American Mathematical Society*, 32(2):351–397, 2019. [doi:10.1090/jams/916](https://doi.org/10.1090/jams/916).
 
-Varjú, Péter P. 2019b. “On the Dimension of Bernoulli Convolutions for All Transcendental Parameters.” *Annals of Mathematics*, 2nd series, vol. 189 (3): 1001–11. <https://doi.org/10.4007/annals.2019.189.3.9>.
+**[21]** Péter P. Varjú. On the dimension of Bernoulli convolutions for all transcendental parameters. *Annals of Mathematics*, 189(3):1001–1011, 2019. [doi:10.4007/annals.2019.189.3.9](https://doi.org/10.4007/annals.2019.189.3.9).
 
-Varjú, Péter P. 2026. *Entropy Rates in the Dimension Theory of Self-Similar Measures*. <https://arxiv.org/abs/2509.22042v2>.
+**[22]** Péter P. Varjú. Entropy rates in the dimension theory of self-similar measures, 2026. [arXiv:2509.22042v2](https://arxiv.org/abs/2509.22042v2).
 
-Wang, Zhiren. 2011. “Quantitative Density Under Higher Rank Abelian Algebraic Toral Actions.” *International Mathematics Research Notices* 2011 (16): 3744–821. <https://doi.org/10.1093/imrn/rnq222>.
+**[23]** Zhiren Wang. Quantitative density under higher rank abelian algebraic toral actions. *International Mathematics Research Notices*, 2011(16):3744–3821, 2011. [doi:10.1093/imrn/rnq222](https://doi.org/10.1093/imrn/rnq222).

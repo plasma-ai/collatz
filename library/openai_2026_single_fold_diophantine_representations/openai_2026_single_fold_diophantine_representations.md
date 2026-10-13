@@ -13,13 +13,13 @@ Throughout, $\mathbb N=\{0,1,2,\ldots\}$. A set $S\subseteq\mathbb N^n$ is *recu
 **Theorem 1.1**. *For every integer $n\ge1$ and every recursively enumerable set $S\subseteq\mathbb N^n$, there are an integer $m\ge1$ and a polynomial $P\in\mathbb Z[A_1,\ldots,A_n,W_1,\ldots,W_m]$ such that, for every $a\in\mathbb N^n$, $$\#\{w\in\mathbb N^m:P(a,w)=0\}=
  \begin{cases}1,&a\in S,\\0,&a\notin S.\end{cases}$$*
 
-The Davis–Putnam–Robinson theorem established exponential Diophantine representations of recursively enumerable relations: the defining expressions may use exponentiation as well as addition and multiplication (Davis et al. 1961, sec. 1). Robinson had shown how suitable growth conditions yield an existential definition of exponentiation (Robinson 1952, sec. 3). Matiyasevich’s 1970 construction of an exponentially growing Diophantine relation completed this route to polynomial representations (Matiyasevich 1970, sec. 1 and 3). The resulting representation theorem implies the negative solution of Hilbert’s tenth problem, since a decision procedure for polynomial solvability would decide membership in every recursively enumerable set. It does not bound the number of witnesses.
+The Davis–Putnam–Robinson theorem established exponential Diophantine representations of recursively enumerable relations: the defining expressions may use exponentiation as well as addition and multiplication [3, Section 1]. Robinson had shown how suitable growth conditions yield an existential definition of exponentiation [13, Section 3]. Matiyasevich’s 1970 construction of an exponentially growing Diophantine relation completed this route to polynomial representations [8, Sections 1 and 3]. The resulting representation theorem implies the negative solution of Hilbert’s tenth problem, since a decision procedure for polynomial solvability would decide membership in every recursively enumerable set. It does not bound the number of witnesses.
 
-Matiyasevich obtained a different strengthening in 1974: every recursively enumerable relation has an exponential representation with a unique complete auxiliary tuple (Matiyasevich 1974, sec. 2, Main Theorem). The same paper already formulates the remaining problem of polynomial representations with this uniqueness and reduces it to single-fold binary exponentiation (Matiyasevich 1974, sec. 1). This is the single-fold conjecture; allowing finitely many witnesses gives the finite-fold conjecture (Matiyasevich 2010). Theorem 1.1 proves the single-fold assertion over $\mathbb N$. The witness domain matters: Miller and Shlapentokh obtain single-fold definitions of computably enumerable sets of rational integers using witnesses in characteristic-zero polynomial rings, and finite-fold definitions of computably enumerable relations in polynomial rings over rings of integers of totally real number fields (Miller and Shlapentokh 2022).
+Matiyasevich obtained a different strengthening in 1974: every recursively enumerable relation has an exponential representation with a unique complete auxiliary tuple [9, Section 2, Main Theorem]. The same paper already formulates the remaining problem of polynomial representations with this uniqueness and reduces it to single-fold binary exponentiation [9, Section 1]. This is the single-fold conjecture; allowing finitely many witnesses gives the finite-fold conjecture [7]. Theorem 1.1 proves the single-fold assertion over $\mathbb N$. The witness domain matters: Miller and Shlapentokh obtain single-fold definitions of computably enumerable sets of rational integers using witnesses in characteristic-zero polynomial rings, and finite-fold definitions of computably enumerable relations in polynomial rings over rings of integers of totally real number fields [10].
 
-Our arithmetic construction develops the classical strategy of recovering powers from Pell solutions and controlling their indices through growth bounds. Cantone, Cuzziol, and Omodeo give a recent account, including a paired-Pell representation and the problem of replacing its exponential cutoff (Cantone et al. 2024, sec. 6, Lemma 6.1 and Theorem 5; Section 7). We supply a cutoff using rational points on a rank-one elliptic curve. Poonen uses rank-one curves and denominator growth to obtain Diophantine definitions between rings of integers (Poonen 2002, Theorem 1 and Section 2.3, Lemma 8). Here the Néron–Tate height compares the full logarithmic x-coordinate height with a quadratic function of an integer index, with uniformly bounded additive error (Silverman 2009, VIII, Proposition 9.1 and Theorem 9.3). The bounded additive error makes the exact index selection below possible.
+Our arithmetic construction develops the classical strategy of recovering powers from Pell solutions and controlling their indices through growth bounds. Cantone, Cuzziol, and Omodeo give a recent account, including a paired-Pell representation and the problem of replacing its exponential cutoff [1, Section 6, Lemma 6.1 and Theorem 5; Section 7]. We supply a cutoff using rational points on a rank-one elliptic curve. Poonen uses rank-one curves and denominator growth to obtain Diophantine definitions between rings of integers [12, Theorem 1 and Section 2.3, Lemma 8]. Here the Néron–Tate height compares the full logarithmic x-coordinate height with a quadratic function of an integer index, with uniformly bounded additive error [15, Chapter VIII, Proposition 9.1 and Theorem 9.3]. The bounded additive error makes the exact index selection below possible.
 
-The computational construction uses the bit-masking method of Jones and Matiyasevich (Jones and Matiyasevich 1984, 1991). Large-base encodings turn a finite register-machine history into finitely many integers, and Lucas’s binomial congruence tests the permitted binary digits. Determining the base from the input and computation time already appears in Chaitin’s account (Chaitin 1987, sec. 2.3 and 2.6). We use a clock and a dyadic interval to select one base for the entire run. Throughout both constructions, uniqueness must include reduced rational coordinates, arithmetic quotients and slacks, and the variables of inactive cases. The proof keeps this complete-witness requirement through every substitution.
+The computational construction uses the bit-masking method of Jones and Matiyasevich [4, 5]. Large-base encodings turn a finite register-machine history into finitely many integers, and Lucas’s binomial congruence tests the permitted binary digits. Determining the base from the input and computation time already appears in Chaitin’s account [2, Sections 2.3 and 2.6]. We use a clock and a dyadic interval to select one base for the entire run. Throughout both constructions, uniqueness must include reduced rational coordinates, arithmetic quotients and slacks, and the variables of inactive cases. The proof keeps this complete-witness requirement through every substitution.
 
 The arithmetic constants in the proof are fixed once for all sets $S$ and all inputs. They include rational points and integers whose existence is established below, but whose numerical values are not specified. The theorem therefore gives existence of an integer polynomial without displaying its coefficients or a procedure for numerically choosing those constants.
 
@@ -50,7 +50,7 @@ This section fixes the meaning of the polynomial notation used in the proof. Its
 
 All unspecified variables in polynomial systems range over $\mathbb N$. Integer polynomials may have negative coefficients. In particular, a displayed inequality $F\ge G$ means $F-G=s$ with a new variable $s\in\mathbb N$, and $F>G$ means $F-G=1+s$. The slack is unique; the values of $F$ and $G$ need not separately be nonnegative. An integer $z$ is represented by its unique sign code $z=z^+-z^-$, where $z^+,z^-\in\mathbb N$ and $z^+z^-=0$. Its absolute value is $z^++z^-$. Whenever a polynomial expression is passed as a natural-number argument to a system, it can be replaced by a fresh variable equal to that expression. This introduces a unique variable and enforces the required nonnegativity.
 
-The following closure operations belong to the single-fold constructions of (Matiyasevich 1974, secs. 3.1–3.3). In particular, disjoint alternatives require fixing variables that are unused in the chosen case; see also (Cantone et al. 2024, sec. 2, pp. 590–591). We state the precise version needed here.
+The following closure operations belong to the single-fold constructions of [9, Sections 3.1–3.3]. In particular, disjoint alternatives require fixing variables that are unused in the chosen case; see also [1, Section 2, pp. 590–591]. We state the precise version needed here.
 
 **Lemma 2.2** (Composition and disjoint cases). *Finite conjunctions of single-fold polynomial systems, using separate auxiliary tuples for distinct calls, preserve uniqueness for fixed values of all their displayed arguments. Composition of single-fold graphs preserves uniqueness of outputs and complete auxiliary tuples. A finite union of single-fold relations also has a single-fold system if their displayed argument sets are pairwise disjoint.*
 
@@ -83,7 +83,7 @@ A complete two-isogeny descent proof is given in Appendix A. The construction b
 
 ### Unique codes for rational coordinates
 
-We must count all coordinates of a rational-point computation, including the witnesses for reducedness. Restricting a Bézout coefficient to one residue interval is a standard way to make coprimality witnesses unique; see (Cantone et al. 2024, sec. 2). The following shifted inverse identity also handles denominator one without a separate case. A rational number is represented by six natural numbers $(p,n,d,t,s,q)$ satisfying $$\begin{equation}
+We must count all coordinates of a rational-point computation, including the witnesses for reducedness. Restricting a Bézout coefficient to one residue interval is a standard way to make coprimality witnesses unique; see [1, Section 2]. The following shifted inverse identity also handles denominator one without a separate case. A rational number is represented by six natural numbers $(p,n,d,t,s,q)$ satisfying $$\begin{equation}
 \tag{2}
  pn=0,\qquad d=1+t+s,\qquad (p+n)t+d=1+qd.
 \end{equation}$$ Its value is $(p-n)/d$. The denominator is positive and $0\le t<d$; the last equation asserts that $t$ is an inverse of $p+n$ modulo $d$.
@@ -125,7 +125,7 @@ Fixed rational points may now be inserted by their fixed integer codes. We hence
 
 ## A uniquely represented function with intermediate growth
 
-We now use the curve to construct a total single-fold function whose growth is faster than every fixed power and slower than $u^u$. The group decomposition provides an integer index, but the polynomial systems will quantify only uniquely coded rational points. A height comparison will select both a point at a given scale and a second point whose index is the square of the first. Rank-one elliptic curves have been used in Diophantine definability; see Poonen (Poonen 2002). Here we use the full rational x-height: its bounded logarithmic error permits an exact comparison of integer indices. The construction below proves the required single-fold graph directly.
+We now use the curve to construct a total single-fold function whose growth is faster than every fixed power and slower than $u^u$. The group decomposition provides an integer index, but the polynomial systems will quantify only uniquely coded rational points. A height comparison will select both a point at a given scale and a second point whose index is the square of the first. Rank-one elliptic curves have been used in Diophantine definability; see Poonen [12]. Here we use the full rational x-height: its bounded logarithmic error permits an exact comparison of integer indices. The construction below proves the required single-fold graph directly.
 
 ### Uniform heights and representatives
 
@@ -134,7 +134,7 @@ For a reduced rational number $a/d$ with $d>0$, define $$H(a/d)=\max\{|a|,d\}.$$
 \tag{3}
  \bigl|\log H(x(Q))-2\widehat h(Q)\bigr|\le c_E
  \qquad(Q\in E(\mathbb Q),\ Q\ne O).
-\end{equation}$$ These are precisely the uniform comparison and quadraticity statements of (Silverman 2009, VIII, Proposition 9.1 and Theorem 9.3).
+\end{equation}$$ These are precisely the uniform comparison and quadraticity statements of [15, Chapter VIII, Proposition 9.1 and Theorem 9.3].
 
 We will compare a bounded height error with the gap between distinct integer indices. A fixed scalar multiplication enlarges the quadratic coefficient while leaving the uniform error bound unchanged. Choose an integer $\kappa>e^{6c_E}$, then choose a positive even integer $m_*$ so large that $a_E=2m_*^2\widehat h(P)$ satisfies $$\begin{equation}
 \tag{4}
@@ -218,7 +218,7 @@ The uniqueness assertion includes every intermediate point in every fixed scalar
 
 ## A power graph from a growth function
 
-We now turn the growth function into a single-fold definition of exponentiation. The two sides of its growth estimate serve different purposes. The upper bound limits the indices of solutions to two Pell equations, so that congruences determine those indices. The lower bound ensures that the intended Pell solutions satisfy the imposed limit. The use of Pell sequences to recover exponentiation belongs to the classical Diophantine representation method. The paired Pell equations, index congruences, and quotient used here adapt Matiyasevich’s exponential single-fold construction (Matiyasevich 1974, sec. 4), as presented in (Cantone et al. 2024, sec. 6, Lemma 6.1 and Theorem 5). Our cutoff is supplied by the complete single-fold polynomial graph of Proposition 4.2. We begin with the elementary facts about Pell equations needed for this argument.
+We now turn the growth function into a single-fold definition of exponentiation. The two sides of its growth estimate serve different purposes. The upper bound limits the indices of solutions to two Pell equations, so that congruences determine those indices. The lower bound ensures that the intended Pell solutions satisfy the imposed limit. The use of Pell sequences to recover exponentiation belongs to the classical Diophantine representation method. The paired Pell equations, index congruences, and quotient used here adapt Matiyasevich’s exponential single-fold construction [9, Section 4], as presented in [1, Section 6, Lemma 6.1 and Theorem 5]. Our cutoff is supplied by the complete single-fold polynomial graph of Proposition 4.2. We begin with the elementary facts about Pell equations needed for this argument.
 
 **Lemma 5.1**. *For an integer $a\ge2$, put $D=a^2-1$ and define integers $x_i(a),y_i(a)$ by $$(a+\sqrt D)^i=x_i(a)+y_i(a)\sqrt D\qquad(i\ge0).$$ Every solution in positive integers of $x^2-Dy^2=1$ is $(x_i(a),y_i(a))$ for exactly one $i\ge1$. Moreover, $$\begin{equation}
 \tag{11}
@@ -314,7 +314,7 @@ Applying Proposition 5.2 to the function supplied by Proposition 4.2 gives the
 ## Testing containment of binary digits
 
 For $x,y\in\mathbb N$, write $x\preccurlyeq y$ if every binary digit equal to one in $x$ is also equal to one in $y$. More explicitly, if $$x=\sum_{i\ge0}x_i2^i,\qquad y=\sum_{i\ge0}y_i2^i,
- \qquad x_i,y_i\in\{0,1\},$$ then $x\preccurlyeq y$ means $x_i\le y_i$ for every $i$. In particular, $x\preccurlyeq y$ implies $x\le y$. We will use this relation to restrict the permitted positions of nonzero digits in a computation code. Exponentiation lets us test it by extracting one digit from a binomial expansion. Large-base extraction of binomial coefficients goes back to Julia Robinson (Robinson 1952, sec. 5). Its combination with binomial parity gives the binary-masking method used by Jones and Matiyasevich (Jones and Matiyasevich 1991, sec. 3); the parity criterion is the case modulo two of Lucas’s theorem (Lucas 1878, sec. 3, p. 52). We give its short proof and retain all witnesses of the three power calls and two divisions.
+ \qquad x_i,y_i\in\{0,1\},$$ then $x\preccurlyeq y$ means $x_i\le y_i$ for every $i$. In particular, $x\preccurlyeq y$ implies $x\le y$. We will use this relation to restrict the permitted positions of nonzero digits in a computation code. Exponentiation lets us test it by extracting one digit from a binomial expansion. Large-base extraction of binomial coefficients goes back to Julia Robinson [13, Section 5]. Its combination with binomial parity gives the binary-masking method used by Jones and Matiyasevich [5, Section 3]; the parity criterion is the case modulo two of Lucas’s theorem [6, Section 3, p. 52]. We give its short proof and retain all witnesses of the three power calls and two divisions.
 
 **Proposition 6.1**. *The relation $x\preccurlyeq y$ on $\mathbb N^2$ has a complete single-fold Diophantine representation.*
 
@@ -335,7 +335,7 @@ For a true instance, the three outputs in (25) and all their auxiliary variables
 
 ## One witness for a halting computation
 
-Propositions 5.2 and 6.1 provide single-fold definitions of powers and binary containment. We now use these relations to encode an entire computation by finitely many natural numbers. Determinism will determine the computation, and a clock will determine the size of the blocks used to encode it. Both features are needed: a fixed computation admits many encodings if its block size is left free. The method of recording register computations in a large power-of-two base comes from Jones and Matiyasevich’s bit-masking construction (Jones and Matiyasevich 1984); see especially the exposition in (Jones and Matiyasevich 1991, sec. 4). Determining the base from the input and computation time already appears in Chaitin’s account (Chaitin 1987, sec. 2.3 and 2.6). Here a clock and a dyadic interval determine the base. We verify both the decoding of every solution and the uniqueness of its complete auxiliary tuple.
+Propositions 5.2 and 6.1 provide single-fold definitions of powers and binary containment. We now use these relations to encode an entire computation by finitely many natural numbers. Determinism will determine the computation, and a clock will determine the size of the blocks used to encode it. Both features are needed: a fixed computation admits many encodings if its block size is left free. The method of recording register computations in a large power-of-two base comes from Jones and Matiyasevich’s bit-masking construction [4]; see especially the exposition in [5, Section 4]. Determining the base from the input and computation time already appears in Chaitin’s account [2, Sections 2.3 and 2.6]. Here a clock and a dyadic interval determine the base. We verify both the decoding of every solution and the uniqueness of its complete auxiliary tuple.
 
 ### The machine model
 
@@ -345,7 +345,7 @@ A counter machine has a finite set of states, a distinguished initial state $q_*
 
 - $\operatorname{TESTDEC}(j)$: if counter $j$ is zero, leave it zero and go to a specified state; otherwise decrease it by one and go to a second specified state.
 
-The other counters remain unchanged. The halt state has no instruction. Thus every configuration outside $h$ has exactly one successor. Time counts individual instructions, including those used to implement a subroutine. This is the classical counter instruction set of Minsky (Minsky 1961, Theorem Ia); register-machine formulations were also developed by Shepherdson and Sturgis (Shepherdson and Sturgis 1963, sec. 10, Result 10.3). We include the simulation needed for the direct tuple inputs used here, so no encoded-input convention is imported into the lemma.
+The other counters remain unchanged. The halt state has no instruction. Thus every configuration outside $h$ has exactly one successor. Time counts individual instructions, including those used to implement a subroutine. This is the classical counter instruction set of Minsky [11, Theorem Ia]; register-machine formulations were also developed by Shepherdson and Sturgis [14, Section 10, Result 10.3]. We include the simulation needed for the direct tuple inputs used here, so no encoded-input convention is imported into the lemma.
 
 **Lemma 7.1**. *Let $n\geq 1$ and let $S\subseteq\mathbb N^n$ be recursively enumerable. There is a counter machine that, when its first $n$ counters are initialized to $a_1,\ldots,a_n$ and its remaining counters to zero, reaches its halt state if and only if $\mathbf a\in S$.*
 
@@ -467,7 +467,7 @@ The bounds in Corollary 1.2 are existential: no numerical values for them or fo
 
 ## The rank and torsion of the chosen curve
 
-*Proof of Proposition 3.1.* For $E:y^2=x^3-25x$, we first prove $[E(\mathbb Q):2E(\mathbb Q)]\le8$, which will force rank at most one. We then exhibit a nontorsion point and determine the full torsion subgroup. For the rank bound we use the standard two-isogeny descent (Silverman 2009, III, Example 4.5, and Chapter X, Section 4, Example 4.8 and Proposition 4.9), giving the kernel and index calculations explicitly. For rational $a,b$ with $b(a^2-4b)\ne0$, write $$E_{a,b}:y^2=x^3+ax^2+bx,\qquad
+*Proof of Proposition 3.1.* For $E:y^2=x^3-25x$, we first prove $[E(\mathbb Q):2E(\mathbb Q)]\le8$, which will force rank at most one. We then exhibit a nontorsion point and determine the full torsion subgroup. For the rank bound we use the standard two-isogeny descent [15, Chapter III, Example 4.5, and Chapter X, Section 4, Example 4.8 and Proposition 4.9], giving the kernel and index calculations explicitly. For rational $a,b$ with $b(a^2-4b)\ne0$, write $$E_{a,b}:y^2=x^3+ax^2+bx,\qquad
  b'=a^2-4b,\qquad E'=E_{-2a,b'}.$$ Both curves are nonsingular. The following maps, with the exceptional points $O$ and $(0,0)$ sent to $O$, are isogenies: $$\begin{align}
  \phi:E_{a,b}&\longrightarrow E',&
  \phi(x,y)&=\left(\frac{y^2}{x^2},
@@ -480,7 +480,7 @@ The bounds in Corollary 1.2 are existential: no numerical values for them or fo
 \end{align}$$ Here are the algebraic and geometric checks needed for this assertion. For the first map, put $X=x+a+b/x$. Substitution gives $$X\bigl((X-a)^2-4b\bigr)
      =y^2\left(1-\frac b{x^2}\right)^2,$$ which is the target equation. Applying the same formula to $E'$ gives $E_{4a,16b}$. The scaling $(x,y)\mapsto(4x,8y)$ is an isomorphism from $E_{a,b}$ to $E_{4a,16b}$; composing with its inverse gives (46).
 
-These rational formulas extend over the indicated exceptional points. At $(0,0)$, the equation $y^2=x(b+ax+x^2)$ shows that $y$ has order one and $x$ has order two. The target coordinates in (45) therefore have poles of orders two and three. Their ratios $X/Y$ and $1/Y$, which are coordinates in the target chart at infinity, are regular and vanish there. At $O$, the functions $x,y$ have poles of orders two and three, and the same argument applies. Away from these points the formulas are regular. The argument also applies to the map from $E'$, and scaling preserves regularity. Thus the two maps are nonconstant morphisms preserving the identity; they are group homomorphisms by the standard isogeny theorem (Silverman 2009, III, Theorem 4.8).
+These rational formulas extend over the indicated exceptional points. At $(0,0)$, the equation $y^2=x(b+ax+x^2)$ shows that $y$ has order one and $x$ has order two. The target coordinates in (45) therefore have poles of orders two and three. Their ratios $X/Y$ and $1/Y$, which are coordinates in the target chart at infinity, are regular and vanish there. At $O$, the functions $x,y$ have poles of orders two and three, and the same argument applies. Away from these points the formulas are regular. The argument also applies to the map from $E'$, and scaling preserves regularity. Thus the two maps are nonconstant morphisms preserving the identity; they are group homomorphisms by the standard isogeny theorem [15, Chapter III, Theorem 4.8].
 
 Write $[c]$ for the class of $c\in\mathbb Q^*$ in $\mathbb Q^*/\mathbb Q^{*2}$. Define $$\alpha:E_{a,b}(\mathbb Q)\longrightarrow\mathbb Q^*/\mathbb Q^{*2},\qquad
  \alpha(O)=[1],\quad \alpha((0,0))=[b],\quad
@@ -502,9 +502,9 @@ Let $\alpha'$ be the analogous squareclass homomorphism on $E'$. Applying the ke
 
 The descent has reduced the desired index bound to two squareclass computations. We now bound those images for our concrete curve; finite generation will then turn the index bound into a rank bound. We specialize to $a=0,b=-25$. For integral $a,b$, a point with $xy\ne0$ can have an odd valuation in its x-coordinate only at a prime dividing $b$. Write $v_p(x)$ for the exponent of the prime $p$ in the rational number $x$. To see the assertion, if $v_p(x)<0$, then $x^2$ is the unique term of smallest valuation in $x^2+ax+b$, so $2v_p(y)=3v_p(x)$. If $v_p(x)>0$ and $p\nmid b$, then $x^2+ax+b$ is a unit, so $2v_p(y)=v_p(x)$. In either situation $v_p(x)$ is even. Including the exceptional points, this gives $$\operatorname{im}\alpha\subseteq\{[1],[-1],[5],[-5]\}.$$ The second curve is $E':y^2=x^3+100x$. Every nonzero x-coordinate on it is positive, and the same valuation argument gives $$\operatorname{im}\alpha'\subseteq\{[1],[2],[5],[10]\}.$$ Its image does not contain $[2]$. Otherwise write $x=2m^2/e^2$, with nonzero coprime integers $m,e$. Substitution gives $$\left(\frac{ye^3}{2m}\right)^2=2m^4+50e^4=N^2$$ for an integer $N$, because a rational number with integral square is integral. Reduction modulo five first forces $5\mid m,N$. Writing $m=5m_1$, $N=5N_1$ then gives $$N_1^2=50m_1^4+2e^4,$$ which is again impossible modulo five, since $5\nmid e$. A subgroup of the four displayed squareclasses that omits $[2]$ has size at most two. Thus (48) gives $[E(\mathbb Q):2E(\mathbb Q)]\le8$.
 
-By the Mordell–Weil theorem, $E(\mathbb Q)$ is finitely generated (Silverman 2009, VIII, Theorem 4.1). If its rank is $r$ and its finite torsion subgroup is $\mathcal T$, then $$[E(\mathbb Q):2E(\mathbb Q)]
+By the Mordell–Weil theorem, $E(\mathbb Q)$ is finitely generated [15, Chapter VIII, Theorem 4.1]. If its rank is $r$ and its finite torsion subgroup is $\mathcal T$, then $$[E(\mathbb Q):2E(\mathbb Q)]
    =2^r|\mathcal T/2\mathcal T|
-   =2^r|\mathcal T[2]|=2^{r+2},$$ since its rational points of order dividing two are precisely $O,(0,0),(5,0),(-5,0)$. Hence $r\le1$. The point $(-4,6)$ is nontorsion: the Nagell–Lutz theorem for an integral short Weierstrass equation $y^2=x^3+Ax+B$ says that a nonidentity rational torsion point has integral coordinates and either $[2]Q=O$ or $y(Q)^2\mid4A^3+27B^2$ (Silverman 2009, VIII, Corollary 7.2). Here $36\nmid62500$, so the rank is one.
+   =2^r|\mathcal T[2]|=2^{r+2},$$ since its rational points of order dividing two are precisely $O,(0,0),(5,0),(-5,0)$. Hence $r\le1$. The point $(-4,6)$ is nontorsion: the Nagell–Lutz theorem for an integral short Weierstrass equation $y^2=x^3+Ax+B$ says that a nonidentity rational torsion point has integral coordinates and either $[2]Q=O$ or $y(Q)^2\mid4A^3+27B^2$ [15, Chapter VIII, Corollary 7.2]. Here $36\nmid62500$, so the rank is one.
 
 The same theorem determines the torsion completely. For integral coordinates on our curve, reduction modulo three gives $y^2\equiv x^3-x\equiv0$, so $3\mid y$. A torsion point with $y\ne0$ would also satisfy $y^2\mid62500$, a contradiction. Thus every affine torsion point has $y=0$, giving the claimed list. Finally choose a point $P$ whose image generates the infinite cyclic quotient $E(\mathbb Q)/\mathcal T$. Its cosets, and then the torsion translates within each coset, give the asserted unique expression. ◻
 
@@ -562,32 +562,32 @@ This is a finite recursive specification of the whole auxiliary tuple. Its lengt
 
 ## References
 
-Cantone, D., L. Cuzziol, and E. G. Omodeo. 2024. “On Diophantine Singlefold Specifications.” *Le Matematiche* 79 (2): 585–620. <https://doi.org/10.4418/2024.79.2.18>.
+**[1]** D. Cantone, L. Cuzziol, and E. G. Omodeo. On Diophantine singlefold specifications. *Le Matematiche*, 79(2):585–620, 2024.
 
-Chaitin, Gregory J. 1987. *Algorithmic Information Theory*. Vol. 1. Cambridge Tracts in Theoretical Computer Science. Cambridge University Press. <https://doi.org/10.1017/CBO9780511608858>.
+**[2]** Gregory J. Chaitin. *Algorithmic Information Theory*, volume 1 of *Cambridge Tracts in Theoretical Computer Science*. Cambridge University Press, 1987. Revised third printing, 1990.
 
-Davis, Martin, Hilary Putnam, and Julia Robinson. 1961. “The Decision Problem for Exponential Diophantine Equations.” *Annals of Mathematics*, 2nd series, vol. 74 (3): 425–36. <https://doi.org/10.2307/1970289>.
+**[3]** Martin Davis, Hilary Putnam, and Julia Robinson. The decision problem for exponential Diophantine equations. *Annals of Mathematics*, 74(3):425–436, 1961.
 
-Jones, J. P., and Yu. V. Matiyasevich. 1984. “Register Machine Proof of the Theorem on Exponential Diophantine Representation of Enumerable Sets.” *Journal of Symbolic Logic* 49 (3): 818–29. <https://doi.org/10.2307/2274135>.
+**[4]** J. P. Jones and Yu. V. Matiyasevich. Register machine proof of the theorem on exponential Diophantine representation of enumerable sets. *Journal of Symbolic Logic*, 49(3):818–829, 1984.
 
-Jones, J. P., and Yu. V. Matiyasevich. 1991. “Proof of Recursive Unsolvability of Hilbert’s Tenth Problem.” *American Mathematical Monthly* 98 (8): 689–709. <https://doi.org/10.2307/2324421>.
+**[5]** J. P. Jones and Yu. V. Matiyasevich. Proof of recursive unsolvability of Hilbert’s tenth problem. *American Mathematical Monthly*, 98(8):689–709, 1991.
 
-Lucas, Édouard. 1878. “Sur Les Congruences Des Nombres Eulériens Et Des Coefficients Différentiels Des Fonctions Trigonométriques Suivant Un Module Premier.” *Bulletin de La Société Mathématique de France* 6: 49–54. <https://doi.org/10.24033/bsmf.127>.
+**[6]** Édouard Lucas. Sur les congruences des nombres eulériens et des coefficients différentiels des fonctions trigonométriques suivant un module premier. *Bulletin de la Société Mathématique de France*, 6:49–54, 1878.
 
-Matiyasevich, Yu. 2010. “Towards Finite-Fold Diophantine Representations.” *Zapiski Nauchnykh Seminarov POMI* 377: 78–90. <https://www.mathnet.ru/eng/znsl3816>.
+**[7]** Yu. Matiyasevich. Towards finite-fold Diophantine representations. *Zapiski Nauchnykh Seminarov POMI*, 377:78–90, 2010.
 
-Matiyasevich, Yu. V. 1970. “The Diophantineness of Enumerable Sets.” *Doklady Akademii Nauk SSSR* 191 (2): 279–82. <https://www.mathnet.ru/eng/dan35274>.
+**[8]** Yu. V. Matiyasevich. The Diophantineness of enumerable sets. *Doklady Akademii Nauk SSSR*, 191(2):279–282, 1970. Russian original.
 
-Matiyasevich, Yu. V. 1974. “The Existence of Non-Effectivizable Estimates in the Theory of Exponential Diophantine Equations.” *Zapiski Nauchnykh Seminarov LOMI* 40: 77–93. <https://www.mathnet.ru/eng/znsl2683>.
+**[9]** Yu. V. Matiyasevich. The existence of non-effectivizable estimates in the theory of exponential Diophantine equations. *Zapiski Nauchnykh Seminarov LOMI*, 40:77–93, 1974. Russian original.
 
-Miller, Russell, and Alexandra Shlapentokh. 2022. “On Existential Definitions of c.e. Subsets of Rings of Functions of Characteristic 0.” *Annals of Pure and Applied Logic* 173 (4): 103076. <https://doi.org/10.1016/j.apal.2021.103076>.
+**[10]** Russell Miller and Alexandra Shlapentokh. On existential definitions of c.e. subsets of rings of functions of characteristic 0. *Annals of Pure and Applied Logic*, 173(4):103076, 2022.
 
-Minsky, Marvin L. 1961. “Recursive Unsolvability of Post’s Problem of ‘Tag’ and Other Topics in Theory of Turing Machines.” *Annals of Mathematics*, 2nd series, vol. 74 (3): 437–55. <https://doi.org/10.2307/1970290>.
+**[11]** Marvin L. Minsky. Recursive unsolvability of Post’s problem of “tag” and other topics in theory of Turing machines. *Annals of Mathematics*, 74(3):437–455, 1961.
 
-Poonen, Bjorn. 2002. “Using Elliptic Curves of Rank One Towards the Undecidability of Hilbert’s Tenth Problem over Rings of Algebraic Integers.” In *Algorithmic Number Theory*, edited by Claus Fieker and David R. Kohel, vol. 2369. Lecture Notes in Computer Science. Springer. <https://math.mit.edu/~poonen/papers/ants5.pdf>.
+**[12]** Bjorn Poonen. Using elliptic curves of rank one towards the undecidability of Hilbert’s tenth problem over rings of algebraic integers. In Claus Fieker and David R. Kohel, editors, *Algorithmic Number Theory*, volume 2369 of *Lecture Notes in Computer Science*, pages 33–42. Springer, 2002.
 
-Robinson, Julia. 1952. “Existential Definability in Arithmetic.” *Transactions of the American Mathematical Society* 72 (3): 437–49. <https://doi.org/10.1090/S0002-9947-1952-0048374-2>.
+**[13]** Julia Robinson. Existential definability in arithmetic. *Transactions of the American Mathematical Society*, 72(3):437–449, 1952.
 
-Shepherdson, J. C., and H. E. Sturgis. 1963. “Computability of Recursive Functions.” *Journal of the ACM* 10 (2): 217–55. <https://doi.org/10.1145/321160.321170>.
+**[14]** J. C. Shepherdson and H. E. Sturgis. Computability of recursive functions. *Journal of the ACM*, 10(2):217–255, 1963.
 
-Silverman, Joseph H. 2009. *The Arithmetic of Elliptic Curves*. Second. Vol. 106. Graduate Texts in Mathematics. Springer. <https://doi.org/10.1007/978-0-387-09494-6>.
+**[15]** Joseph H. Silverman. *The Arithmetic of Elliptic Curves*, volume 106 of *Graduate Texts in Mathematics*. Springer, second edition, 2009.
