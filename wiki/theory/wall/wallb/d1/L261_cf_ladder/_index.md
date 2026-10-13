@@ -303,8 +303,8 @@ returned NOT REFUTED with three display and fidelity concerns, all confirmed
 and addressed in the text, left its legs A/B retained runnable under
 [[theory/wall/wallb/d1/L261_cf_ladder/evidence/verify/_index|evidence/verify/]]
 as reviewer legs, without a report or grade. The consumed premise L260 reads
-tier 0 in the live ledger. The open faces F1, F2, and the re-scoped G2'-Z are
-the doors below. Theorem A, Lemma QC and Theorem Z are stated for positive
+tier 0 in the live ledger. The open faces F1, F2, and G2'-Z in the values form
+are the doors below. Theorem A, Lemma QC and Theorem Z are stated for positive
 integral T-orbits (Theorem A also with X >= 1), as Theorem B(ii)'s proof needs
 and `Statement.lean` states (`chainedDefectFloor` and the `zKill` cells with
 1 <= x, `qcValueCap` over the naturals): on negative orbits Theorem A fails (the
@@ -336,7 +336,7 @@ Lemma QC fails (-8 -> -1 in three even steps).
   unbounded-discrepancy words.
 - [ ] F2, the positive-entropy supercritical bulk —
   [[research/wall/wallb/d1/cf_ladder_l261/doors/entropic_bulk/_index|entropic_bulk]].
-- [ ] F3 = G2'-Z, re-scoped to the values form —
+- [ ] F3 = G2'-Z in the values form —
   [[research/wall/wallb/d1/cf_ladder_l261/doors/g2z_all_scale/_index|g2z_all_scale]]:
   the tail-level sentence is proved at tier 0 by L362 (bare id), and the values
   form is carried at every scale and intercept by L583 (bare id, tier 0), where
@@ -346,7 +346,8 @@ Lemma QC fails (-8 -> -1 in three even steps).
 1. G2'-Z needs refinement only: the three-distance timing route serves a
    sharper single-window statement, not the values form, and is pursued only
    with that goal named. An irrationality measure for L3 serves only upper
-   bounds on partial-quotient growth — the door records the re-scoped fence.
+   bounds on partial-quotient growth — the door records the
+   irrationality-measure fence.
 2. Attack F1 where the H2 pinch's subcritical part lives: price slow descent
    against the ledger a divergent orbit must balance, or read the critical line
    directly — this claim's floor contributes constants, not the mechanism.

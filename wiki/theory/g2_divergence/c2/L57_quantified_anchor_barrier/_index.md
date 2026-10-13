@@ -121,8 +121,8 @@ The below-floor question at k = 1 is not settled by rescaling the
 synthetic shunt-ray model of
 [[theory/g2_divergence/realization/L88_shunt_ray_realization/_index|L88]] (the
 sibling whose root-size-8 model this claim consumes as its k = 1 below-floor
-witness) to value-pin below the floor with polylog count. That reading is
-unsound and is not part of this claim: L88 proves modelhood and the cap axiom
+witness) to value-pin below the floor with polylog count. The rescaling argument
+is unsound and is not part of this claim: L88 proves modelhood and the cap axiom
 only at root size 8, so the caveat witnesses thresholds A >= 8 only; the
 eps = -1 rescale is provably impossible (root class 1 forces two elements at
 sub-2 scale, the same mechanism as Lemma 8); and an eps = +1 rescale with root
@@ -155,8 +155,8 @@ of the class of 1 transports into counter-models exactly down to
 ## Standing
 
 **Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md), with the k = 1 below-floor scope
-declared above and faithful to the dated retraction of record. The
+[_proof.md](_proof.md), with the k = 1 below-floor scope declared
+above, which leaves the below-floor question at k = 1 open. The
 claim is recorded by its author (tier 0). This card describes a
 fresh-context refutation review -- the statement matched
 clause-for-clause to the row of record including (d) dilation

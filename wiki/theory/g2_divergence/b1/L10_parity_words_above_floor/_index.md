@@ -235,8 +235,8 @@ maintenance, the `statement:` field, [_proof.md](_proof.md) and
 `evidence/main.py` are the reviewed text, byte-identical to their text of
 2026-09-18 except for the two corrections below; this card and the
 evidence index differ from that text in the prose, fields and generated
-rows that record the filing and in the Significance section's tier
-glosses. Since the review, two mechanical corrections were made in
+rows that record the filing and in the Significance section's glosses of other
+claims. Since the review, two mechanical corrections were made in
 [_proof.md](_proof.md), changing no step: the citation "L9(0)(i)" reads
 "L9(0)", the grade's citation-label repair, and Remark 2's integer
 inequality "111 > 102" reads "105 > 102", the comparison the Cap 2
