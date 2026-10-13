@@ -138,7 +138,7 @@ follow the proof's actual citations and deliberately diverge from the
 old registry row's dependency note, which named L14's window machinery:
 the counting identity here is elementary ray arithmetic and consumes no
 L14 content. Tier 1 on a filed record: the whole statement, proof and
-evidence survived an independent fresh-context
+evidence as of 2026-09-18 survived an independent fresh-context
 refutation-charge review (reviewer: fresh-context session, Claude Fable
 5.1; verdict **refutation-failed**), graded **PASS** with tier 1 asserted
 by a separately spawned fresh-context grader (Claude Fable 5.1), distinct
@@ -196,7 +196,7 @@ this folder has changed only in this card's tier line,
 `evidence/_index.md`, the record's row, lane paragraph, `desc:` field
 and `updated:` stamp in `evidence/verify/_index.md`, and the added
 record. Dependency reading: L12 and L13 proved, tier 1, no
-`standing: stale` mark in the live ledger and at this
+`standing: stale` mark in the live ledger as of 2026-09-18 and at this
 filing, the reading the grade's first condition requires, each on its
 own filed record (L12 at `refutation_review/`, L13 at
 `refutation_review/` under their cards' `evidence/verify/`);

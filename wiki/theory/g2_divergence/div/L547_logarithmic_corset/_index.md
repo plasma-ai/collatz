@@ -147,8 +147,10 @@ tier. Freshly
 derived here from in-tree claims only — no external warrant is spent or
 inherited. L329, L330 and L335 read tier 1 in the live ledger on the
 refutation reviews filed under their `evidence/verify/` (L330 and L335
-on `refutation_review_3/`); L343 reads tier 0 (lowered for want of a
-retained record of its own; on 2026-09-17 all four read tier 1); the four
+on `refutation_review_3/`; L335 read tier 0 from 2026-09-18 for want of a
+retained record of its own until `refutation_review_2/` was filed); L343
+reads tier 0 (lowered for want of a retained record of its own; on
+2026-09-17 all four read tier 1); the four
 are consumed at the standing on their own cards. On 2026-10-07 the
 proof's §7 per-group bound was corrected from \(k^{-(1+\varepsilon)}\) to
 \(Kk^{-(1+\varepsilon)}\), restoring the constant of the hypothesis on
@@ -178,7 +180,7 @@ is not retained, and the grader is named only by the commissioning role
 while the reviewed card reads "Recorded by the filing author", so no grade
 distinct from the author is shown; the description therefore confers no
 tier, and the row is author-recorded at tier 0.  L343 reads tier 0 in
-the live ledger (it read tier 1) and is consumed at the
+the live ledger (as of 2026-09-17 it read tier 1) and is consumed at the
 standing on its own card.
 
 ## Roadmap

@@ -254,10 +254,10 @@ the review's four external mutants proved its teeth, and its harness
 is retained (with a three-line quick gate added on filing) under
 [[theory/g2_divergence/b2/L437_tao_grade_boundary/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg without a report or grade; it confers no tier.
-The proof's (beta-1) preliminary was corrected from
+On 2026-10-07 the proof's (beta-1) preliminary was corrected from
 "multiplies the factors to 3^a/2^p <= the running product's bound" to
 "multiplies the factors to 3^a/2^p", the per-period bound unchanged;
-and the proof's (beta-2) S* floor was corrected from
+and on 2026-10-07 the proof's (beta-2) S* floor was corrected from
 citing L435 (e)'s count_G(N) >= (17/10) log2 N - 6 without its range
 to citing it for N >= 4 with N <= 3 trivial (negative right side),
 so the statement's (17/10) log2 N - 9 floor holds for all N >= 1.

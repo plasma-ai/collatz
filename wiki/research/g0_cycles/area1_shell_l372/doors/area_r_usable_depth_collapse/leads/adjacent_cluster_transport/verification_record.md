@@ -62,6 +62,9 @@ controls).
 
 No standing moves on this record: the width-three statement keeps its
 candidate standing and the walled wider-width witnesses of the Standing
-block keep their standing. Until the recorded repairs land, the
+block keep their standing. As read on 2026-10-07, the lead's frontmatter
+and observation section confine the verbatim transport to k = 2, but the
+spliced witness row, the evidence docstring's width-w closure sentence
+and the mixed_rung delegation are unrepaired; until those land, the
 spliced witness row and the arbitrary-width transport prose stand
 refuted as stated above.

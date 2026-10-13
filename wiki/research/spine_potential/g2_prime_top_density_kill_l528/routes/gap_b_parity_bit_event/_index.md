@@ -417,6 +417,13 @@ therefore custody-conditional at the rung of those inputs; every displayed
 identity that survived is retained.  The door page's banked-ground paragraph
 carries the corresponding correction.
 
+On 2026-09-22 the literature coordinates recorded between (T14) and (T15)
+corrected the consequence attributed to Lagarias's Periodicity Conjecture
+from "no divergent trajectories at all" to the Divergent Trajectories
+Conjecture for integer trajectories, the consequence the print states (page
+18); the batch verification legs retained under `evidence/verify/` predate
+that correction, which touches no theorem or evidence of this route.
+
 ## (T6b) The zero-gain family is domain-decoupled from the seed coordinate
 
 **Ladder rung: candidate proof awaiting adversarial audit** (a domain verdict).

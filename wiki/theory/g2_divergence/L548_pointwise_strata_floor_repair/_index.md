@@ -217,7 +217,7 @@ finite checks, are the warrant on this page.  The independent fresh-context
 adversarial pass described below left in this tree only its adopted harness
 and the commissioning filing's disposition note under `evidence/verify/`;
 the reviewer's report and a grade by a separate grader are retained nowhere,
-so the pass confers no tier.  The card read tier 1 on that
+so the pass confers no tier.  As of 2026-09-18 the card read tier 1 on that
 description alone.  The proposition repairs and re-authors a source-registry
 row whose prior audit is not carried into this corpus: that row's warrant
 lives OUTSIDE the tree, and this filing does not spend it.  The proof below
@@ -262,7 +262,8 @@ the tier law counts is absent and the row stands author-recorded.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
   independent fresh-context refutation review naming its subject date, paths
   and verdict, graded by a separate grader. The review described above
-  under **The described review**, which the whole row survived left only its adopted harness and the disposition note
+  under **The described review**, which the whole row survived as of
+  2026-07-27, left only its adopted harness and the disposition note
   under `evidence/verify/`.
 
 **Next:**
@@ -276,6 +277,6 @@ the tier law counts is absent and the row stands author-recorded.
 3. Composition along the chain (L343 → L533 → L534, L547,
    this row → L557): killer design on the CARRY face should couple to the
    realized-cycle exception inventory — where the sign already lives on
-   this proved row (tier 0; it read tier 1) — rather
+   this proved row (tier 0; as of 2026-09-18 it read tier 1) — rather
    than re-attempt the word-defined budgets the wall has priced dead (the
    wall-placement paragraph above carries both edges).

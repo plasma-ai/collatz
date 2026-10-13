@@ -121,3 +121,5 @@ printed theorem was verified here, and the 2006 primary is not held.
 No novelty attaches to the lemma; the collapse (3) to that single value
 and the DIV\(*\)-and-H1 membership are the lead's own composition, with
 no literature novelty asserted for them.
+This paragraph read "novelty is unresolved" until 2026-10-07, when it
+was corrected from the 1991 Theorem 1 as checked on its card.

@@ -359,7 +359,8 @@ did not reach, so the check is repeated before any write-up.
    affine pieces, slopes 1/2 and 2, on recursive sets partitioning N, with
    the same pointwise question undecidable]], the closest print to the
    target, again for a fixed permutation outside CT(Z). The Kourovka
-   Notebook's arXiv version 48 (the card reads v47): the 21.74 entry is unchanged and carries no comment or solution.
+   Notebook's arXiv version 48 (dated 2026-10-06; the card reads v47): the 21.74
+   entry is unchanged and carries no comment or solution.
    [[../library/kohl_2011_cycle_structure_products_two_class_transpositions/_index|Kohl's
    preprint on the cycle structure of products of two class transpositions (2009, revised 2011)]], which pins the two rows above and poses
    no decidability question. The RCWA manual, chapters 2 and 3: the

@@ -117,7 +117,8 @@ harvested from real T-orbits. Exact integer and Fraction arithmetic
 throughout; negative controls with teeth.
 
 **Current standing.** Proved at tier 1. The whole statement survived
-an independent fresh-context refutation-charge review(reviewer: fresh-context session, Claude Fable 5.1),
+an independent fresh-context refutation-charge review as of 2026-09-18
+(reviewer: fresh-context session, Claude Fable 5.1),
 graded **PASS** by a separately spawned fresh-context grader (Claude
 Fable 5.1); the record is retained under
 [[theory/g1_tower/L376_no_u1_return_pw/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],

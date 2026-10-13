@@ -186,7 +186,7 @@ reproducible from the tree; the record stands as examined. Consumed rows: none (
 not a premise). The earlier record
 [[theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]
 warranted tier 1 for the statement as it stood before 2026-10-07 and warrants no
-tier for the corrected statement: the whole statement and the
+tier for the corrected statement: as of 2026-09-18 the whole statement and the
 proof survived an independent fresh-context refutation-charge review (reviewer:
 fresh-context session, Claude Fable 5.1; `report.md`), which returned
 **refutation-failed** after thirteen attacks: clause-by-clause re-derivation of
@@ -195,8 +195,9 @@ not cut at 1 across 307 seeds, 300 random above 2^68 with floor-boundary and
 small values among them, the (d) equivalence and predecessor-tree union identity
 on the inhabited 3n-1 cousin, the evidence rerun in both modes, and ten planted
 mutants of `main.py`. A separately spawned fresh-context grader (Claude Fable
-5.1; `grade.md`) graded that report **PASS** and asserted tier 1 for L9. The statement, proof and `evidence/main.py` were unchanged from
-2026-09-18 until that correction (checked again), and that filing
+5.1; `grade.md`) graded that report **PASS** and asserted tier 1 for L9 as of
+2026-09-18. The statement, proof and `evidence/main.py` were unchanged from
+2026-09-18 until that correction (checked again on 2026-10-03), and that filing
 changed on this card only the `tier:` field, this paragraph and the Roadmap (the
 evidence index gained the `verify/` row). That review's four findings were
 precision items, none load-bearing: the floor clause "every n <= 2^68 reaches 1

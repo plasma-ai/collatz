@@ -90,12 +90,14 @@ stated grid; it does not replace the quantified proof.
 ## Current standing
 
 **Candidate proof awaiting adversarial audit**, author-recorded at tier 0 on
-the digit-forcing door's own chain. No novelty or priority claim is made. The
-statement's THEOREM R2 gloss follows the bridge lead
+the digit-forcing door's own chain. No novelty or priority claim is made. On
+2026-10-07 the statement's THEOREM R2 gloss was corrected from "records that
+the `k=1` super-critical side is already banked" to "banks every
+super-critical word, so the `k=1` side is banked once this proposition shows
+it super-critical" (the bridge lead
 [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/_index|digit_forcing_alignment_bridge]]'s
 THEOREM R2, which banks super-critical words in general and does not name the
-single-run ladder, so the `k=1` side is banked once this proposition shows it
-super-critical. Prior-art relations for the whole W/P1/K/NT package are
+single-run ladder). Prior-art relations for the whole W/P1/K/NT package are
 recorded in
 [[theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]'s prior-art
 section; growth-threshold comparisons of the `3^k`-versus-`2^(k+1)` flavor are

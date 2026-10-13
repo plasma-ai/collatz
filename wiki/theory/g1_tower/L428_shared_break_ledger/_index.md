@@ -152,8 +152,12 @@ evidence and consequence surfaces are repaired on L579's card, and
 L579's repaired card has since survived the post-repair verification's
 isolated blind pass refutation-failed, the event this row's provisional
 rider waited for, so the rider is discharged; no report or grade of
-that pass is retained, but a later fresh-context review of the card retained and graded under L579's
-`evidence/verify/refutation_review/`, warrants its tier 1), and the card's two
+that pass is retained, but a later fresh-context review of the card as
+of 2026-09-18T03:50:30Z, retained and graded under L579's
+`evidence/verify/refutation_review/`, warrants its tier 1 from
+2026-09-18T05:42:56Z, when its grade's conversion condition was met —
+it read tier 0, under the rider, through 2026-09-18T05:42:56Z, and an
+unrecorded tier 1 through 2026-09-18T00:26:09Z), and the card's two
 batch-pass rosters disagreed about L580 (they now agree: L577, L578,
 L579, L580, this row). The gap
 is quantitative on the divergent side: the NAMED MISSING OBJECT is the
@@ -184,7 +188,9 @@ may be read with H1 alone.
   is a shared G0/G1 object.
 - [x] First divergent-side fragment:
   [[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]] closes the
-  bounded-(g, m) corner fence-free (L579 tier 1, read live).
+  bounded-(g, m) corner fence-free (L579 tier 1, read live; tier 0
+  through 2026-09-18T05:42:56Z, an unrecorded tier 1 through
+  2026-09-18T00:26:09Z).
 - [ ]
   [[research/g1_tower/shared_break_ledger_l428/doors/demand_rate_law/_index|demand_rate_law]]
   — the named missing object on the surviving face: unbounded bank or
@@ -193,9 +199,10 @@ may be read with H1 alone.
   its L579 gate, survival of a verification pass by L579's repaired
   card, has cleared (the post-repair verification's isolated blind pass
   filed L579 refutation-failed with no report or grade of it retained;
-  the later review retained and graded on
-  L579's card, returned refutation-failed, and L579 reads tier 1),
-  leaving the clean full-package pass itself as
+  the later review as of 2026-09-18T03:50:30Z, retained and graded on
+  L579's card, returned refutation-failed, and L579 reads tier 1,
+  having read tier 0 through 2026-09-18T05:42:56Z and an unrecorded
+  tier 1 through 2026-09-18T00:26:09Z), leaving the clean full-package pass itself as
   the open act (the batch pass's grounds here, the L579 batch
   dependency and a batch-roster contradiction, are repaired; the
   equivalence as one statement survived that pass).

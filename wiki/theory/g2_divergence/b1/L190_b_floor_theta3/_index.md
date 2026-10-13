@@ -175,9 +175,9 @@ as a reviewer leg, certifies that threshold two-sided. That harness
 carries no report or grade; no record of the review (subject
 paths and date, verdict, grade) is retained, so it confers no
 tier. The L105 Cap-2 non-impact of record is carried in
-[_proof.md](_proof.md) Remark 3. The Step 4' substitution is
-authorized by L81's _proof.md Remark 1, where the floor-agnostic
-bridge is stated, not by L104's Remark 1.
+[_proof.md](_proof.md) Remark 3. On 2026-10-07 the authorization of the
+Step 4' substitution was re-cited from L104's Remark 1 to L81's
+_proof.md Remark 1, where the floor-agnostic bridge is stated.
 
 ## Roadmap
 

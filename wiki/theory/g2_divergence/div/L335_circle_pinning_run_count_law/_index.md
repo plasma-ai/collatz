@@ -187,7 +187,8 @@ are process records, not mathematics, and are not reproduced. The
 supersedes relations are by-improvement, never by-replacement: L329(c)
 and L330(e) remain true as stated, and at the seven named small
 (j, L) points L329(c) is still the sharper law -- consumers cite the
-minimum. One declared repair: the closing sentence of (f), which read "the capacity-order trivial cap gives linear
+minimum. One declared repair: the closing sentence of (f), which as of
+2026-09-18T14:25:53Z read "the capacity-order trivial cap gives linear
 divergence -- the hover residual gap is one factor of j^{1+eps} below
 capacity", now reads "terms growing linearly" and "j^{2+eps}", the
 repair the graded review's Finding 1 established and its grade
@@ -266,10 +267,10 @@ the conditions below." The record is retained under
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_3/_index|evidence/verify/refutation_review_3/]];
 this card records the tier citing that grade and report and asserts none of
 its own. The reviewer wrote the report during the blind cycle and returned it
-as text, and the commissioner filed it verbatim before the grade, which rules
-that this filing meets the contract. What the acceptance covers: clauses
-(a)-(f) as theorem content; the GUARD; the FENCES in their literal reading;
-and the SHARPNESS rider of (b) as a measured-range
+as text, and the commissioner filed it verbatim on 2026-10-07T21:38Z, before
+the grade, which rules that this filing meets the contract. What the
+acceptance covers: clauses (a)-(f) as theorem content; the GUARD; the FENCES
+in their literal reading; and the SHARPNESS rider of (b) as a measured-range
 datum, true on its stated range by the record's leg A rather than by
 `evidence/main.py`, whose check 2 cannot fail and which quotes the range
 instead of recomputing it (Findings F3 and F4). Clause (g) (ROUTE LEDGER,
@@ -310,10 +311,12 @@ of `wiki/standing.md` for the premises -- and the grade ruled both immaterial
 by the content test (nothing in the report could only have come from them,
 and the main attack F1 uses no evidence material); the record page carries
 the ruling. The current statement field, [_proof.md](_proof.md) and
-`evidence/main.py` are the reviewed text of 2026-10-07. The earlier graded
-review under
+`evidence/main.py` are the reviewed text of 2026-10-07; since the freeze this
+folder has changed only in this card's `updated:` stamp, Standing and
+Roadmap, the description and standing prose of `evidence/verify/_index.md`,
+and the added record. The earlier graded review under
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]]
-(subject; reviewer and grader fresh-context
+(subject as of 2026-09-18T23:06:10Z; reviewer and grader fresh-context
 sessions, Claude Fable 5.1; verdict refutation-failed; grade PASS, tier 1
 asserted, clause (g) uncertified; eight findings, none load-bearing, whose
 open items stand on the Roadmap) warranted the statement as it stood before
@@ -324,7 +327,7 @@ recurrence W(m) = W(m-2) + W(m-3), W grows like rho^m with rho ~ 1.3247 the
 real root of x^3 = x + 1, not like (4/3)^m; the comparison m + 1 < W(m) from
 m = 5 on is unchanged. The graded review under
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]
-(subject; twelve attacks; verdict
+(subject as of 2026-09-18T14:25:53Z; twelve attacks; verdict
 refuted-as-stated, narrowly, on the (f) closing sentence, whose exponent
 j^{1+eps} was false as worded; grade PASS, no tier) preceded the (f) repair
 declared in the statement notes -- the (f) closing sentence to "terms growing

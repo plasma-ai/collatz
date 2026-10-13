@@ -328,5 +328,6 @@ witness in §6; the Evidence sentence on what legs A and B re-derive; the
 one-anchor Mersenne prelude in Fence 5; the `V = 15` lower bound in §4; and
 a comment in `evidence/main.py` that the terminal anchor's reported
 clearance 0 is 1 in truth and immaterial for `V ≥ 1`. L577, L578 and L600
-are read live. No tier is assigned by this review, and no claim's status
+are read live; on 2026-10-02 L577 stands proved at tier 1 and L578 and L600
+proved at tier 0. No tier is assigned by this review, and no claim's status
 changes.

@@ -216,7 +216,7 @@ Roadmap). On 2026-10-07 the Conventions sentence on enclosure directions
 and the Scope sentence on value-space shadows were qualified, as the
 grade's fourth condition requires (its G3 and G4), without touching the
 statement field. Dependency reading: L63 proved, tier 1, no
-`standing: stale` mark in the live ledger at this filing, the
+`standing: stale` mark in the live ledger at this filing (2026-10-07), the
 reading the grade's first condition requires; L63 consumes nothing, so
 there is no cycle. An accepted review is read at its filing, and a grade
 written conditional on a premise's tier is governed by its condition:

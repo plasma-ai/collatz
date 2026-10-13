@@ -190,8 +190,9 @@ statement, proof, and evidence bytes are frozen apart from the dated tier-gloss
 correction below; the id stays refuted as
 stated, permanently, like its predecessor L249. Correction (2026-10-07): the
 statement's two glosses on L167 read "cited at tier 1", the standing recorded
-at the review, and now read "cited at tier 0", L167's ledger tier; the frozen
-copy under `evidence/assets/frozen_subject/` keeps the reviewed wording.
+as of 2026-09-17T18:18:48Z, and now read "cited at tier 0", L167's ledger tier
+since it was lowered on 2026-09-17T20:31:07Z; the frozen copy under
+`evidence/assets/frozen_subject/` keeps the reviewed wording.
 
 ## Roadmap
 

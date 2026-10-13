@@ -50,11 +50,11 @@ retains the threshold event, certified brackets, and safe width and remains
 proved at tier 0. Two examiner reports have read the repaired form without
 grading it. The
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate/_index|focused L620(B) assessment]]
-is refutation-failed for (B) under the stated L2 and
+as of 2026-09-12T01:20:11Z is refutation-failed for (B) under the stated L2 and
 L369 assumptions and does not examine (A), (C), (D), the Haar law, or the
 consumers. The
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/repaired_statement/_index|whole-statement examination]]
-is refutation-failed for (A)–(D), refuted-as-stated
+as of 2026-09-12T05:41:45Z is refutation-failed for (A)–(D), refuted-as-stated
 for the proof page's universal Scope gloss, and unverified for Lemma E's DP
 provenance. Neither carries an accepted grade; the open obligation is a
 whole-row standing decision that reconciles their scopes with the card.
@@ -279,7 +279,7 @@ candidacy is not an open literature target.
 
 | Product | Existing standing | Missing statement check |
 | --- | --- | --- |
-| L325 | Whole row tier 1 on the graded refutation review filed under its `evidence/verify/`(lowered to tier 0 earlier that day for want of a retained record, it returned to tier 1 on that review); Lean triple and claim pin present | Non-author whole-statement comparison with the card and correspondence record |
+| L325 | Whole row tier 1 on the graded refutation review filed under its `evidence/verify/` as of 2026-09-18 (lowered to tier 0 earlier that day for want of a retained record, it returned to tier 1 on that review); Lean triple and claim pin present | Non-author whole-statement comparison with the card and correspondence record |
 | L619 | Whole row tier 0; Lean triple and claim pin present | Non-author whole-statement comparison |
 | L581-PI | Kernel fragment, with no separate claim surface; L581 remains tier 0 | Audit the exact fragment and its scope, without promoting the enclosing row |
 | L393(a)+(b) | Two ungraded refutation-failed cycles, no tier; plain-namespace Lean modules; whole row tier 0 | Audit its statement-correspondence record; (c)+(d) are outside the kernel fragment |
@@ -316,7 +316,8 @@ owning page.
 - G0 carry/corner record: the
   [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|report]]
   and keeper legs identify the universal-ladder survivor, `p`-adic least-depth
-  correction, theta sign counterexample, and L620 scope failure.
+  correction, theta sign counterexample, and L620 scope failure as of
+  2026-07-31T23:52:51Z.
 - L585 and L586: their verification homes retain the independent report on
   the two subjects frozen on 2026-07-29T15:55:20Z with the verifiers' disjoint
   legs, and each card's verification record holds the non-author countersign
@@ -327,7 +328,7 @@ owning page.
   failing inputs for the bridge as it stood on 2026-08-01T00:37:47Z.
 - G2 prime record: the
   [[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify/report|financing report]]
-  has eleven independent legs at their owning
+  as of 2026-07-31T20:36:28Z has eleven independent legs at their owning
   objects. L583's canonical-word-values record distinguishes two defects, the
   surviving core, and printed-but-not-gated evidence. Financing preserves the
   corrected census, sliver, and horizon scopes and extended-levels record. The

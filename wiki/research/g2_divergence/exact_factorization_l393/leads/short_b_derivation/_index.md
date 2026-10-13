@@ -23,8 +23,8 @@ updated: 2026-10-07T21:44:50Z
 **Status: open. Tier 0, author-recorded, no independent pass. This lead grants
 clause (b) no tier and changes no claim's standing** — it restates the
 qualitative core of the recorded proof of (b) and adds its dual `(x+1)`-clock
-form. The two-line route is the tame-value bound L393's proof already runs
-for (b), not a shorter route. L393
+form. On 2026-10-07 this page was corrected: the two-line route is the
+tame-value bound L393's proof already runs for (b), not a shorter route. L393
 is tier 0: its clauses (a)+(b) survived two ungraded fresh-context cycles,
 which warrant no tier.
 

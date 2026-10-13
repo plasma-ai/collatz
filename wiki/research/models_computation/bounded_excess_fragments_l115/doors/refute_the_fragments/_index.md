@@ -84,7 +84,7 @@ decay bound]] themselves (each tier 1 on its own graded
 refutation-charge review) or a failure beyond the verified
 horizons, which the all-k proofs close by induction, not sampling.
 
-**What the program missed.** An independent
+**What the program missed.** As of 2026-09-18 an independent
 fresh-context refutation-charge review refuted clause (ii) as it
 then stood, on its upper implication over num/den > 2 (witness
 m = 3, L = 512, E = 2, num/den = 3, k = 1: the hypothesis holds,

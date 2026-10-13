@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import/_index|the character_sum_import door]].
 The [[../library/tao_2019_almost_all_orbits/character_sum_scope|canonical scope map]]
 separates the inspected source statements from their proposed class use.
-The object read is arXiv:1909.03562v7; it has not
+The object read is arXiv:1909.03562v7, dated 16 July 2026; it has not
 been compared with the publisher's 2022 edition.
 
 **The source pin.**

@@ -397,8 +397,8 @@ the proof page of L101 changed its verdict table for the literal basin form
 under its L715 premise, and reworded its Parts (a), (b) and 5 to cite L716;
 that report read the earlier text.
 
-The same report's Subject A page, the barrier_unification lead, changed
-after it: its evidence index now describes its live-row fidelity leg as
+The same report's Subject A page, the barrier_unification lead, changed on
+2026-10-02: its evidence index now describes its live-row fidelity leg as
 fifteen carrying and ten quoted rows asserted present and proved rather than
 tier-pinned, and its kill test 7 no longer fails the evidence leg when a
 carrying row's tier moves, only when a cited row is refuted or disappears;

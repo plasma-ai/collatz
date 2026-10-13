@@ -181,7 +181,7 @@ design space's sign content there is exactly the proved mu-shift identity]].
 0\. Machine evidence green in quick and full modes. The r >= 6 extension door is
 walled — the r = 6 instance is closed by
 [[theory/wall/chains/L224_c2b_theorem_r6/_index|L224]], where the area's live frontier
-(r >= 7) now lives. The statement's gloss on L216 was
+(r >= 7) now lives. On 2026-10-07 the statement's gloss on L216 was
 corrected from "open exactly on very-high non-bar realized -1 classes at
 r >= 3" to the same classes "other than (4, 6) and (4, 8), which L216
 closes by window lattice", per L216's statement (Theorem D46/D48), and the

@@ -152,7 +152,7 @@ corner words to visit shadows — an immune family avoids them provably).
 **What is not claimed.**  No proof of either universal quantifier of
 the equivalence (the battery is finite); A1's general discharge stands
 at tier-0 candidate standing (the pincer page's argument; L647's
-retained fresh-context refutation review, proved A1
+retained fresh-context refutation review, as of 2026-09-17, proved A1
 unconditionally by a negative-seed route and returned
 refutation-failed, but its graded acceptance is out of force and L647
 stands at tier 0); no

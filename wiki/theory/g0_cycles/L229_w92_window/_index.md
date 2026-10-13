@@ -137,7 +137,8 @@ xbar_max(90) -- every comparison a certified enclosure separation.
 
 **Literature.** The non-claim pins are shelf-grounded:
 the [[../library/barina_2025_improved_verification_limit/_index|Barina 2025
-card]] grounds C2's floor provenance (Section 6 with Table 10,: every positive start below 2^71 reaches 1; computation not rerun;
+card]] grounds C2's floor provenance (Section 6 with Table 10, dated
+2025-01-15: every positive start below 2^71 reaches 1; computation not rerun;
 the 2020 report, coverage below 2^68, does not supply this floor), and the
 cycles shelf's [[../library/hercher_2023_no_mcycles_91/_index|Hercher card]]
 grounds the printed theorems behind the repaired width chain;

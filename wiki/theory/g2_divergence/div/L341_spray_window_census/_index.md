@@ -147,9 +147,10 @@ this corpus author-recorded at tier 0; its finite-hover-mass antecedent is
 unconditionally satisfied on distinct-values orbits by
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](a)-(b), also
 author-recorded at tier 0. The statement's gloss "at their tier-0 standing"
-on L533 and L534 records the standing; both read tier 0 in the live
-ledger (author-recorded, like L343, for want of a retained report and
-distinct grade), and are consumed at the standing on their own cards. What the tree cannot warrant
+on L533 and L534 records the standing as of 2026-07-26; both read tier 1 from
+2026-07-28 through 2026-09-17, read tier 0 again in the live ledger (lowered,
+with L343, for want of a retained report and distinct grade), and are
+consumed at the standing on their own cards. What the tree cannot warrant
 has narrowed to this claim's own analytic clauses (v)-(vii), which remain
 at their recorded standing.
 
@@ -227,7 +228,8 @@ this row needs.
   prerequisites for a promotion.
 - [x] The corset-pivot inputs of (viii) stand in-tree as L533/L534,
   and the finite-hover-mass antecedent is discharged by L343(a)-(b);
-  all three read tier 0 in the live ledger (author-recorded), so the
+  all three read tier 0 in the live ledger (author-recorded; L533
+  and L534 read tier 1 from 2026-07-28 through 2026-09-17), so the
   reading of (viii) carries their tier-0 standing, and what remains
   open above is this page's own argument, not location.
 

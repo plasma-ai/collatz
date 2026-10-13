@@ -214,7 +214,8 @@ review's harness is filed verbatim under
 [[theory/g2_divergence/zeta/L270_ef_reduction_window_landing/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, closing the coverage gap. It carries no report, grade or
 subject revision, so it confers no tier: no verification record of an
-independent review of this claim is retained in this repository. The card read tier 1 on that description alone.
+independent review of this claim is retained in this repository. As of
+2026-09-17 the card read tier 1 on that description alone.
 
 ## Roadmap
 

@@ -505,14 +505,15 @@ and L498; for L20, L22 and L68 it is `refutation_review_2/`, a fresh
 blind review of the current statement) and thirty-three read tier 0; L115
 returned to tier 0 on 2026-10-07, when its statement was corrected and its
 fourth review's grade asserted no tier.
-Forty once held tier 1, and the cards whose retained evidence did
-not warrant it were lowered; eight more (L20, L68, L69, L114, L129,
-L137, L493 and L496) read tier 1 and were lowered for want
+Forty held tier 1 until 2026-09-17T20:31:07Z, when the cards whose
+retained evidence did not warrant it were lowered; eight more (L20,
+L68, L69, L114, L129, L137, L493 and L496) read tier 1 as of
+2026-09-17T23:05:53Z and were lowered on 2026-09-18T00:26:09Z for want
 of a retained record of their own; the last three
 ([[theory/models_computation/L494_cf_spectral_family/_index|L494]],
 [[theory/models_computation/L495_truncated_spectral_ladder/_index|L495]],
 [[theory/models_computation/L497_m3_survival_growth_floor/_index|L497]])
-read tier 1 and were lowered for want of a
+read tier 1 as of 2026-09-18T00:26:09Z and were lowered for want of a
 retained record of their own, each keeping its reviewer's checker under
 `evidence/verify/` as a leg without a report or grade; L20, L68,
 L496 and L497 have since returned to tier 1 on filed reviews. Two rows
@@ -549,7 +550,7 @@ per the corpus law — frozen harnesses, re-run at the ceremonies that
 touch their claim; a harness alone confers no tier. The other three
 of the forty were reviewed under a residue-verifier charge to refute
 — each review returned not refuted with zero findings — and read
-tier 0:
+tier 0 since 2026-09-17T20:31:07Z:
 [[theory/models_computation/L42_cousin_kill_rig/_index|L42]],
 [[theory/models_computation/L90_polynomial_trajectory_impossibility/_index|L90]],
 and

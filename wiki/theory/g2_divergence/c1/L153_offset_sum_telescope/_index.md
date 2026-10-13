@@ -170,7 +170,7 @@ native_decide), and its independent whole-statement fidelity audit is
 retained under
 [[theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/statement_fidelity/_index|evidence/verify/statement_fidelity/]],
 but the grade's tier-2 acceptance is out of force.
-The reviewer (fresh-context session, Claude
+As of 2026-09-17T18:18:48Z the reviewer (fresh-context session, Claude
 Fable 5.1; `report.md`) audited `Collatz.L153.statement` against this
 statement field with its in-statement conventions and returned
 **refutation-failed**: the declaration renders clauses (a), (b) with its
@@ -205,8 +205,8 @@ four residue cases in the report; (3) the convention sentences before
 "Claim:" -- m_i is determined, chains are exactly the orbits of f_eps,
 closed chains are exactly the cycles of f_eps -- are not rendered. Adding
 them as conjuncts would be a new subject. The statement text is unchanged
-since the reviewed revision; the lowering change made at filing
-changed only standing prose. After the filing, the axiom audit program
+since the reviewed revision; the lowering change of 2026-09-17T20:31:07Z
+changed only standing prose. On 2026-09-19 the axiom audit program
 (`lean/Audit/Main.lean`) began admitting compiler axioms of the
 `native_decide` shape under the rule of `docs/compiler_trust.md`, recording
 them in `lean/Manifest.json`; this declaration reaches the kernel through
@@ -215,7 +215,7 @@ Dependency reading at filing: L25, whose reaching-one
 bridges the kernel proof closure consumes
 ([[theory/spine_potential/L25_reaching_one_equivalence/_index|L25]],
 `L25.syracuse_odd` imported by `Proof.lean`, not by the Lean statement),
-read proved, tier 0 at filing (lowered for want of
+read proved, tier 0 at filing (lowered on 2026-09-17T20:31:07Z for want of
 its own retained fidelity record, where the grade's recheck condition
 expected tier 2) and reads proved, tier 1 in the live ledger on its filed
 refutation review, its own fidelity record still owed; the same gate
@@ -223,7 +223,7 @@ kernel-checks that declaration, and the kernel proof and the fidelity
 audit stand, but the grade's condition on L25's card tier governs the
 acceptance. L133 and L152 read
 proved, tier 1, at filing and scope the reading only; both read tier 0 in
-the live ledger (they read tier 1 and were
+the live ledger (they read tier 1 as of 2026-09-17T23:05:53Z and were
 lowered later for want of a retained record of their own), consumed at
 the standing on their own cards and outside the Lean statement and
 closure. The earlier
@@ -264,10 +264,11 @@ nontrivial-3n+1-cycle conjecture itself, deliberately outside this
 page's claim.
 
 - [ ] Tier 2: L25 at tier 2, or a fresh grade of the retained report that
-  resolves the L25 condition, with a non-author clean gate of the then-current
-  tree. Beside the kernel proof `Collatz.L153.claim`, the independent
-  whole-statement fidelity audit-- the reviewer's report (refutation-failed),
-  the separate grader's grade (PASS, tier 2 asserted on conditions) and the
-  non-author clean-checkout Lean gate at filing -- is retained under
-  `evidence/verify/statement_fidelity/`; the earlier reviewer harness under
-  `evidence/verify/` remains a leg, not a report.
+  resolves the L25 condition, with a non-author clean gate of the
+  then-current tree. Beside the kernel proof `Collatz.L153.claim`, the
+  independent whole-statement fidelity audit as of 2026-09-17T18:18:48Z
+  -- the reviewer's report (refutation-failed), the separate
+  grader's grade (PASS, tier 2 asserted on conditions) and the non-author
+  clean-checkout Lean gate at filing -- is retained under
+  `evidence/verify/statement_fidelity/`; the earlier reviewer
+  harness under `evidence/verify/` remains a leg, not a report.

@@ -49,7 +49,7 @@ prose: Theorem 6 proves saturation only for \(m\le A/6\), so "every
 feasible depth" and "only depths near \(K\) can bite" are not proved for
 \(A/6<m<K\); `sieve_calibration.py` prints `status=pass` unconditionally;
 and an unconditional local-census conclusion would rest on L573 and L619,
-both tier 0. Those passages are re-scoped below. The
+both tier 0. Those passages are re-scoped below (recorded 2026-10-07). The
 (iii) repair is EXECUTED below; the wall's conclusions never leaned on the
 47. Results 1–2 are the first attack pass's,
 re-derived independently at its convergence pass; results 3–6 are that pass's

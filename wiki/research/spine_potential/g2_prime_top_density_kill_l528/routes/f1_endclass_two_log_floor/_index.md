@@ -36,7 +36,7 @@ tiers.
 
 ## The mechanism
 
-L548's F1 weld (tier 0 in the live ledger; it read
+L548's F1 weld (tier 0 in the live ledger; as of 2026-09-18 it read
 tier 1) identifies the end-class window's minimum through the
 `+5/−5` core. Composing with the published p-adic two-log lower
 bound — Bugeaud–Laurent 1996 Cor. 1 instantiated at (3; 2, m), with

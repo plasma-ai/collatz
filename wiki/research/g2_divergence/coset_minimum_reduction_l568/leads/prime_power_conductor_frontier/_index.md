@@ -86,7 +86,8 @@ introduction (page 297) state, in the abstract's B, of the exponents'
 size.) Read on this ladder: uniform over
 adversarially cut families of anchored windows, it forces least
 representatives of the stage-end cylinder family — the f = 1 stratum of
-L557's factored normal form (L557 tier 0 per the ledger; it read tier 1) verbatim — up to exp(cn/log S). Through the
+L557's factored normal form (L557 tier 0 per the ledger; as of
+2026-09-18 it read tier 1) verbatim — up to exp(cn/log S). Through the
 step identity carried by
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/_index|ladder_step_closure]],
 composition up the ladder pays one fresh two-term S-unit per rung

@@ -203,7 +203,7 @@ runnable under
 as reviewer legs. No report of that adjudication (subject revision,
 paths, scope, verdict, independence section) and no grade by a separate
 grader is retained, so the description confers no tier. The consumed
-premise L253 reads tier 0 in the live ledger (it read
+premise L253 reads tier 0 in the live ledger (as of 2026-09-17 it read
 tier 1).
 
 ## Roadmap

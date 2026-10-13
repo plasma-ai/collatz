@@ -140,7 +140,10 @@ conventions are settled by naming the denominator with every filed number.
 Evidence `--quick` and `--full` both exit 0 (the spine-3 full census: 3,928,423
 killed, zero survivors). Author-recorded (tier 0): no independent verification
 record (revision, scope, verdict) is retained under `evidence/verify/`; the
-standing rests on the proof and evidence named here.
+standing rests on the proof and evidence named here. On 2026-10-13 the
+evidence's output label and one phrase of the proof were reworded ("equal
+budget" to "equal work", "at zero cost" to "with no enumeration"); neither
+touches the statement, a step of the proof or a check's logic.
 
 ## Roadmap
 

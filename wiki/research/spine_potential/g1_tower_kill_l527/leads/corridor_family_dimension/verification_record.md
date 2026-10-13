@@ -41,10 +41,10 @@ Reported, not adjudicated: the identification sentence and page desc
 consumed L601's equivalence theorem beyond the named residue carrier and
 called it a "reduction" against L601's own "an equivalence, never a
 reduction" fence — the verifier's proposed repair was to extend the
-carrier list and use L601's own language. The lead page carries that
-repair: its desc and identification sentence read L601's theorem as an
-equivalence, and its carrier list names L601's prefix-compatible
-cylinder residues.
+carrier list and use L601's own language. The lead page as it stands on
+2026-10-07 carries that repair: its desc and identification sentence
+read L601's theorem as an equivalence, and its carrier list names L601's
+prefix-compatible cylinder residues.
 
 ## Subject 4 — the `DIV*` density law, dimension ceiling, THEOREM D
 
@@ -60,8 +60,9 @@ wording gap beside the body's 'provided'."
 
 The wording gap (desc "admissible exactly when `c/l < rho*`" versus the
 body's "provided" transfer direction, with necessity argued only in
-prose) was reported for the author to repair; the lead page's desc no
-longer carries "exactly when", and THEOREM D (i) reads "provided".
+prose) was reported for the author to repair; the lead page as it stands
+on 2026-10-07 no longer carries the "exactly when" desc, and THEOREM D
+(i) reads "provided".
 
 ## Subject 5 — THEOREM E, the desert word, and the fidelity seam
 

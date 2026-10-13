@@ -733,7 +733,8 @@ L313, L326, L327, L338, L343, L348, L362, L363, L432--L441, L533,
 L534, L547, L548, L557, L561 and L562, whose cards describe an independent
 review of which no report, and no grade by a grader shown distinct from the
 author, is retained, until a record is filed. Eight of the eighty-nine —
-L343, L533, L534, L547, L548, L557, L561 and L562 — read tier 1 and are lowered for want of such a record. The remaining three
+L343, L533, L534, L547, L548, L557, L561 and L562 — read tier 1 as of
+2026-09-18 and are lowered for want of such a record. The remaining three
 hold retained records that warrant no tier in force: the offset-sum
 telescope
 ([[theory/g2_divergence/c1/L153_offset_sum_telescope/_index|L153]]; a

@@ -161,8 +161,8 @@ the maps are pairwise distinct — refuted as stated by independent fresh-contex
 verification, with every other clause surviving. This row is L560's one-clause
 narrowing: per-`(q, c)` bijectivity alone carries the family-uniform price
 sheet (a set of `N` words maps onto `N` classes under *any* bijection), so the
-narrowing costs the kill nothing. The kill itself, part (v), is open (see
-Standing).
+narrowing costs the kill nothing. The kill itself, part (v), has been open
+since 2026-10-07 (see Standing).
 
 **The sign-site.** The `+1` of `3x + 1` enters these budgets exactly twice: as
 the carry condition `v_2(x + 1) = t` that fixes the CLIMB residue `-1`, and as
@@ -290,8 +290,9 @@ green from this tree), and the harness was described as unqualifiedly
 three-leg-disjoint where the census leg shares the author's
 complete-period predicate-scan primitive (the route relation above is now
 stated leg by leg). The record warrants exactly what it asserts. A card
-the batch report read, L325, changed after it: the Significance and
-'Scope and later progress' paragraphs of its card body were rewritten to record that L683 supplies the reciprocal-sum floor and
+the batch report read, L325, changed after it: on 2026-09-05 the
+Significance and 'Scope and later progress' paragraphs of its card body
+were rewritten to record that L683 supplies the reciprocal-sum floor and
 that L325(e) composes with it to exclude the tame face; L325's statement,
 proof, evidence and tier were unchanged by that rewrite, and that report
 read the earlier text.
@@ -308,7 +309,7 @@ read the earlier text.
 - [x] Non-eating (exact `1/M` CRT shares), AP-tail survival, and the
       natural-density-zero corollary.
 - [ ] The s4/s4b BAR verdict with an explicit upper-natural-density-zero
-      quantifier, at `q = 3` and its twin: open. Name the
+      quantifier, at `q = 3` and its twin: open since 2026-10-07. Name the
       covered reading sets `U`, and prove here that L167's closure holds off
       `E` (or cite a premise at tier >= 1 that asserts it).
 - [x] Independent whole-statement verification: the batch

@@ -176,10 +176,10 @@ stratum-crossing column is provably not affine — so the kill is not vacuously
 strong. The review confirmed depends_on [] against the proof text: the engine
 is fully self-carried. No report, grade or verification record of that pass is
 retained in this repository, so it warrants no tier, and the claim stands as
-author-recorded until a record is filed under `evidence/verify/`. The
-statement's grid-size clause reads "T = (d + 1)^2 sufficient", not
-"T = (d + 1)^2 columns sufficient": the grid has T + 1 columns (the
-proof's Step 0 and Witnesses, 2(T + 1) words).
+author-recorded until a record is filed under `evidence/verify/`. On
+2026-10-07 the statement's grid-size clause was corrected from
+"T = (d + 1)^2 columns sufficient" to "T = (d + 1)^2 sufficient": the
+grid has T + 1 columns (the proof's Step 0 and Witnesses, 2(T + 1) words).
 An adversarial re-verification program (independent
 certificate re-verification, engine re-derivation with uniformity probes on rigs
 beyond the three, and an honest existence search for representing families) is

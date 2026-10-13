@@ -116,7 +116,7 @@ most-recent-odd valuation bookkeeping along thousands of orbits, and
 the funnel-point identities for -1/3 are all checked in exact integer
 arithmetic. The unbounded horn has no computational shadow (no
 divergent orbit is known); for (ii)-(iv) the warrant is the proof.
-Tier 1: the whole statement survived an
+Tier 1: the whole statement as of 2026-09-18 survived an
 independent fresh-context refutation-charge review (reviewer:
 fresh-context session, Claude Fable 5.1; verdict **refutation-failed**),
 graded **PASS** with tier 1 asserted by a separately spawned
@@ -159,7 +159,7 @@ materiality ruling filed with it; no other record is retained under
 ## Roadmap
 
 - [x] Tier 1: an independent fresh-context refutation-charge review of
-  the whole statement graded PASS with tier 1
+  the whole statement as of 2026-09-18, graded PASS with tier 1
   asserted by a separate grader, is retained under
   `evidence/verify/refutation_review/` with the report, the
   grade, the reviewer's two runnable legs, the grader's spot-check and

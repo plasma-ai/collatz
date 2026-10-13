@@ -24,13 +24,13 @@ updated: 2026-10-07T22:11:40Z
 
 **Status: OPEN. The bar below is fixed before any candidate is
 assessed against it. A candidate's death is recorded on this door
-with its brick, never re-walked.** In agreement with
-band_to_digit_transfer as re-reviewed on 2026-10-02 and with
+with its brick, never re-walked.** Correction (2026-10-07), to agree
+with band_to_digit_transfer as re-reviewed on 2026-10-02 and with
 all_odd_archimedean_budget: the branch criterion's datum has modulus
 at most 16, not 8; the plus/twin sign is carried by `j_N`, not by the
 lift branch; the greedy branch-violating rule degenerates only when a
 free hop defaults to depth two; the zero-run weld is a candidate
-proof; and the carrier's criticality is not read as the cause of
+proof; and the carrier's criticality is no longer read as the cause of
 either half of the fixed-onset forcing verdict.
 
 ## The program

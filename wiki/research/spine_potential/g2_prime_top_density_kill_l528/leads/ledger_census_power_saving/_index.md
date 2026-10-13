@@ -86,9 +86,10 @@ or the finite even-step bank. Those are the items L647 files inside its
 HYPOTHESES BANK as *tier-0 compositions*, and the earlier strip composition
 rested on them. Replacing them with MASTER moves the joint from those bank
 compositions, which have no ledger row of their own, onto proved ledger rows
-(L10(a′), L115(i)). L10 reads tier 1 by the acceptance record under its
-card's `evidence/verify/refutation_review/` (behind L9, promoted first);
-L115 reads tier 0.
+(L10(a′), L115(i)). Both read tier 1 until 2026-09-17, when they were lowered;
+L10 reads tier 1 again by the acceptance record under its card's
+`evidence/verify/refutation_review/` (behind L9, promoted first), and L115,
+which read tier 1 again from 2026-09-18 until 2026-10-07, reads tier 0.
 
 ## The derivation
 

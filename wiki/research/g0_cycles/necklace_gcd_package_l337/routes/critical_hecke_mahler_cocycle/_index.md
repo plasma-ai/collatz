@@ -93,7 +93,7 @@ rotation with its explicit B_j, and the area identity; L363's own
 theorem brackets do not pin the constant (they give a window of
 width about 2.5), but its deviation-block closed form makes the
 limit a short corollary of machinery the corpus already holds at
-tier 0.
+tier 0 (L363 read tier 1 until 2026-09-18, when it was lowered).
 Second, and decisively, L261's statement names the open leg G2'-Z,
 refined into (R-a) rung availability past the certified ladder and
 (R-b) uniform-intercept timing; neither is a statement about the size

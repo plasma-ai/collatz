@@ -191,7 +191,16 @@ bijection counts at depth <= 4 and E <= 40, and the six
 certified bracket comparisons at precision 2^-160 (both endpoints
 for kill-smallest; both alternatives supercritical at the bracket
 top and at 27/64) -- exact integer and rational arithmetic
-throughout. The grade is the author's (tier 0).
+throughout. The grade is the author's (tier 0). On 2026-10-07 the
+statement's clause (1) was corrected in two index slips, against its
+own append recursion, `_proof.md` section 1 and the evidence's
+`rho_recursion`, `rho_suffix_form` and `rho_prefix_form_reversed`:
+the generation term, from "appends 3^(i-1) 2^(S_(i-1)) to rho" to
+"sends rho -> 2^e rho + 3^(i-1)", the generation-i term carrying
+2^(e_(i+1) + ... + e_r) in the finished word (word (2, 4) gives 19,
+not 13); and the reversed-word prefix form, from
+sum_j 3^(r-1-j) 2^(S_(j-1)) to sum_(j=1..r) 3^(r-j) 2^(S'_(j-1)),
+S' the prefix sums of the reversed word.
 
 ## Roadmap
 

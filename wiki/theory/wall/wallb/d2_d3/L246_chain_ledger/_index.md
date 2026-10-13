@@ -188,8 +188,8 @@ corollary (i) and (iii), kept as retained text: the r = 16
 exhibit bound holds only for n0 <= 9673040141129092653018155 (L559
 statement, COMMITTED FINITE EXHIBITS), and (iii)'s conclusion that no
 alpha = 0 candidate survives holds only if H_Fa holds (L247 statement,
-SUPPLY HYPOTHESIS H_Fa). L247 stands in `depends_on` beside L301 as a
-recorded premise: corollary (i)'s unbounded chains and
+SUPPLY HYPOTHESIS H_Fa). On 2026-10-07 L247 was added to `depends_on`
+beside L301 as a recorded premise: corollary (i)'s unbounded chains and
 (iii)'s kill direction consume its construction, which L247 supplies
 only conditionally on H_Fa; the refuted status is unchanged.
 

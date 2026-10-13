@@ -124,7 +124,7 @@ any mechanism pressing the lane's open gap must read where arrivals
 land, not how deep]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its
-author at tier 0. The statement's floor (2) was corrected
+author at tier 0. On 2026-10-07 the statement's floor (2) was corrected
 from the chain n_{t_i} >= (2^{d_i} - P_i)/q_i >= (2^{d_i} - B)/B, whose
 middle inequality fails when 2^{d_i} < P_i (B = 10, germ -9, n = 1,
 d = 1: -7 < -4/5), to the two floors n_{t_i} >= (2^{d_i} - P_i)/q_i

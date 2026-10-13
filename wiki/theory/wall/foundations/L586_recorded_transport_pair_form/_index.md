@@ -119,27 +119,31 @@ per component, and a five-mutation battery.  These computations corroborate
 the symbolic proof; they do not extrapolate their finite bounds.
 
 The independent verifier's integer-orbit leg for the five cyclic component
-claims is preserved under `evidence/verify/`, and the grading record is held on
-`verification_record.md`.  The whole full-interface statement survived its own
-charged fresh-context pass (all five clauses and the whole statement
+claims is preserved under `evidence/verify/`, and the grading record is held
+on `verification_record.md`.  The whole full-interface statement survived
+its own charged fresh-context pass (all five clauses and the whole statement
 refutation-failed), and the commissioning grader's non-author countersign
-warrants the tier-1 standing; the countersign record and the full-card fidelity
-walk executed at the row edit are held on `verification_record.md`. The
-card's statement is byte-identical to the whole statement that the
-full-statement review of 2026-07-30 examined; the component report of 2026-07-29 under `evidence/verify/` examined the draft
-clauses, not this statement, and is not the warrant. The D1-D3 orbit-partition
-door that both reviews read as definitional context gained a note that Mori's
-Lemma 4.2.2 as printed does not give that every reducing subspace is a sum of
-orbit-class spans; the statement and proof do not use that direction (the proof
-rests on its own Lemma 4 and takes the D1-to-D3 enrichment only as the itinerary
-data it transports), so the standing is unchanged.
+warrants the tier-1 standing; the countersign record and the full-card
+fidelity walk executed at the row edit are held on `verification_record.md`.
+On 2026-10-02 the card's statement was compared with the whole statement
+that full-statement review of 2026-07-30 examined and found byte-identical;
+the component report of 2026-07-29 under `evidence/verify/` examined the
+draft clauses, not this statement, and is not the warrant. The D1-D3
+orbit-partition door that both reviews read as definitional context gained
+on 2026-09-09 a note that Mori's Lemma 4.2.2 as printed does not give that
+every reducing subspace is a sum of orbit-class spans; the statement and
+proof do not use that direction (the proof rests on its own Lemma 4 and
+takes the D1-to-D3 enrichment only as the itinerary data it transports), so
+the standing is unchanged.
 
 **Dependency standing.** The whole-statement report's dependency check
 (`evidence/verify/report.md`, part (e)) read the four consumed premises
 L16, L30, L146 and L147 at tier 1 with no stale mark at verdict filing.
-L16, L146 and L147 read tier 0 in the live ledger, each lowered for want
-of a retained record of its own; each stays `proved` with no stale mark.
-L30, lowered for the same want, has since returned to tier 1 on the refutation review filed under its
+L16, L146 and L147 read tier 0 in the live ledger (L16 since it was
+lowered on 2026-09-17, L146 and L147 since they were lowered on
+2026-09-18), each for want of a retained record of its own; each stays
+`proved` with no stale mark. L30, lowered on 2026-09-17 for the same want,
+has since returned to tier 1 on the refutation review filed under its
 `evidence/verify/`.
 
 ## Roadmap

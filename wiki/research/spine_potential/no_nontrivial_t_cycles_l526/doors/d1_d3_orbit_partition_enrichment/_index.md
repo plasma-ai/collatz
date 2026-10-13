@@ -32,8 +32,8 @@ L290(4c)'s own quantifier.
 
 ***
 
-**Status: open.** The Schreier-partition paragraph below carries a
-transcription note for Mori's Lemma 4.2.2: the print gives each
+**Status: open.** On 2026-09-09 the Schreier-partition paragraph below
+gained a transcription note for Mori's Lemma 4.2.2: the print gives each
 orbit-class span as a reducing subspace but does not print that every
 reducing subspace is a sum of class spans, and the lemma is stated for
 the Collatz map, the 3n-1 transfer resting on Lemma 5.1.7; the L586

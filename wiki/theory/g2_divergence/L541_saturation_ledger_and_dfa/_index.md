@@ -176,16 +176,18 @@ reworded to remove predecessor identifiers and stale standing glosses; its
 mathematical content is unchanged; there is no verification record to update
 because the claim has had no independent verification.
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]] supplies the
-orbit/map vocabulary at tier 1 in the live ledger.  The statement asserts
-only what the tree proves: (a), proved by the
+orbit/map vocabulary at tier 1 in the live ledger (it was lowered to tier 0 on
+2026-09-18 for want of a retained record and returned to tier 1 on its filed
+review).  On 2026-10-07 the statement was
+re-scoped in place to what the tree proves: it asserts (a), proved by the
 Kummer derivation under "Ledger convention" above, the trailing-block
 equivalence and the bracket \(0.694<\log_2\phi<0.695\) of (c), proved in
 `_proof.md` and by exact power comparisons in `evidence/main.py`, (d), proved
 by the evidence's exhaustion of the complete nine-state product automaton, and
-(e), proved in `_proof.md`; the two-gauge split (b) and the rest of (c) --
-the identification of full positional saturation with the no-00 language, its
-Fibonacci count at every length and its occupancy exponent -- stand in a part
-marked OPEN (not proved in this tree).
+(e), proved in `_proof.md`, and it moves the two-gauge split (b) and the rest
+of (c) -- the identification of full positional saturation with the no-00
+language, its Fibonacci count at every length and its occupancy exponent --
+into a part marked OPEN (not proved in this tree).
 
 **How to verify.** Run `python3 evidence/main.py --quick` (the default run and
 `--quick` execute the same checks).  It checks the ledger for every odd

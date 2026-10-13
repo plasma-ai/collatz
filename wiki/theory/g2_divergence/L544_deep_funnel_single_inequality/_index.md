@@ -142,14 +142,15 @@ already-filed occurrence of the shared named constant and stands at tier 0.
 The statement text was reworded to remove predecessor identifiers and stale
 standing glosses; its mathematical content is unchanged; there is no
 verification record to update because the claim has had no independent
-verification.  Clause (c)'s closing gloss says only that a decimal equality
-would be false, since the quoted pages call 1.7095 the constant's
-four-decimal floor, not an equality.  The statement asserts only the two
-clauses proved here, the comparison \(3/(5a^3)<1/(a+1)\) for integers
+verification.  On 2026-10-07 clause (c)'s closing gloss was corrected: the
+quoted pages call 1.7095 the constant's four-decimal floor, not an equality,
+so the clause now says only that a decimal equality would be false.  On
+2026-10-07 the statement was re-scoped in place from five quoted clauses to
+the two proved here, the comparison \(3/(5a^3)<1/(a+1)\) for integers
 \(a\ge2\) of (a) and the bracket \(1.7095<1/(L3-1)<1.7096\) of (c), both
-proved above and certified by `evidence/main.py`; the residual of (a), the set
-(b), the AM-9 floor of (c), the fence (d) and the rider (e) stand in a part
-marked OPEN (not proved in this tree).
+proved above and certified by `evidence/main.py`, with the residual of (a),
+the set (b), the AM-9 floor of (c), the fence (d) and the rider (e) moved
+into a part marked OPEN (not proved in this tree).
 
 **How to verify.** Read clauses (a)--(e) as a two-register statement:
 the density inequality and decimal bracket are own-voice arithmetic, while

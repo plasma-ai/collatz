@@ -109,6 +109,11 @@ L601's namespace — no claim-surface declaration of this card's own exists,
 so the ledger row's lean cell is deliberately empty (a lean cell certifies
 a claim triple, never a pointer into another claim's namespace). Both displayed card statements await
 non-author whole-statement fidelity audit against their Lean declarations.
+On 2026-10-07 the statement's predicate clause was corrected from "the
+tape predicates defined in L601" to the tape predicates of L601's kernel
+namespace `Collatz.L601`, each defined in prose as its declaration in
+`lean/Collatz/G1Tower/L601_TapeInfinitudeForm/Minimal.lean` states it,
+since the L601 card defines none of the four by these names.
 
 ## Roadmap
 

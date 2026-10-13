@@ -103,7 +103,7 @@ certified exact-rational spectral engine for truncated cocycle
 block products]] and
 [[theory/models_computation/L495_truncated_spectral_ladder/_index|L495's
 strict-certificate rung ladder over that engine]], each tier 0
-(each read tier 1; each verify folder retains the
+(as of 2026-09-18 each read tier 1; each verify folder retains the
 review's checker but no report or grade), plus
 [[theory/g2_divergence/div/L348_run_count_law_kernel/_index|L348(c)'s
 window-uniform left-special uniqueness p_W(m) <= m + 1, integer

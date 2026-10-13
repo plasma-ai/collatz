@@ -153,7 +153,7 @@ the residual object it exposes (the mu table's sign-variance) is
 owned by [[theory/wall/chains/L216_direction_b_confinement/_index|L216]]. Machine
 evidence green in quick and full modes (quick runs the LTE, r = 1
 kill and every-r rotation legs at j <= 3; full adds the enumeration
-transport faces at j <= 2). The statement's VR3
+transport faces at j <= 2). On 2026-10-07 the statement's VR3
 attribution was corrected from "the per-residue refinement
 characterized sharply by L214" to that refinement "characterized
 sharply by L214 at 2-adic residues; at 3-adic residues L214 supplies

@@ -211,7 +211,7 @@ determining the exit, and reported d* without comparing it to the display.
 
 ## Current standing
 
-Proved at tier 1. The whole statement survived an
+Proved at tier 1. The whole statement as of 2026-09-18T03:50:30Z survived an
 independent fresh-context refutation-charge review (reviewer: fresh-context
 session, Claude Fable 5.1; verdict **refutation-failed** — no clause of the
 frozen statement refuted, no load-bearing step unsupported; seventeen
@@ -236,18 +236,19 @@ landing and governs (`docs/verification.md`: a grade written conditional on
 a premise's tier is governed by its condition).
 [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]] stands at
 tier 1 on its filed record
-(`evidence/verify/refutation_review/`);
+(`evidence/verify/refutation_review/`, from 2026-09-18T05:42:56Z);
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] stands at
 tier 1 on the regrade of its filed record
 (`evidence/verify/refutation_review/`), promoted in this landing
-once L328 and L376 stood at tier 1, in the order L328, L376, L379;
+once L328 and L376 stood at tier 1 (both from 2026-09-18T05:42:56Z), in the
+order L328, L376, L379;
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] read tier 2 at
-that landing and reads tier 0 in the ledger, kernel-checked and
+the landing of 2026-09-18 and reads tier 0 in the ledger, kernel-checked and
 author-recorded for want of a graded record of its own, which leaves the
 acceptance in force because the grade's condition names only L379 and L29;
 none carries a stale mark; and the four subject paths are unchanged from
 their text of 2026-09-18T03:50:30Z (`_proof.md` differs from it only by
-the separator line added below its heading on 2026-10-02). The order is L29,
+the separator line added below its heading on 2026-10-01). The order is L29,
 L379, then L579, recorded here and on the record's filing page; this card
 cites the grade and asserts no tier of its own. The reviewer's frozen
 extraction also carried, inside the subject file `evidence/_index.md`, the
@@ -291,9 +292,10 @@ are correct and the last two are not sharp (Finding 4); the author
 evidence covers the ingredients, not the (iii) composition, as its index
 says (Finding 5).
 
-History, kept for the record and not the warrant. This row once read
-tier 1 on passes that left no retained record, was lowered to tier 0 for
-that reason, and read tier 0 until the record above was filed. What else is retained under
+History, kept for the record and not the warrant. This row read tier 1
+through 2026-09-18T00:26:09Z on passes that left no retained record, was
+lowered to tier 0 on 2026-09-18T01:58:31Z for that reason, and read tier 0
+through 2026-09-18T05:42:56Z. What else is retained under
 [[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/_index|evidence/verify/]]
 is the keeper harness, with its run sheet, of the batch pass that
 adjudicated the pre-repair statement refuted-as-stated; its green output
@@ -305,14 +307,15 @@ L578, L579, L580), an isolated fresh-context pass reading only bytes at the
 pin of 2026-07-30T19:37:09Z, filed this row refutation-failed — the N3
 control, results path, and ceiling unit are repaired; the finite and
 asymptotic scopes survived the attack. Its report survives only in git
-history (the pass's tracked `REPORT.md` was removed with the other runtime records); its only grade was
+history (the pass's tracked `REPORT.md` as of 2026-07-30T20:39:31Z,
+removed with the other runtime records on 2026-09-05); its only grade was
 the author's own, which the tier law does not count; and the later
 countersign of the booking (its report only in the git history of
 2026-07-31) returned countersign-defect on the booking ceremony alone, and
 was expressly not a tier move. No record the tier law counts upheld the
-tier 1 this row earlier read; the tier recorded on
+tier 1 this row read through 2026-09-18T00:26:09Z; the tier recorded on
 this card rests on the record above alone. The statement field changed after that pin
-only where the α display was corrected from ≈
+only as of 2026-09-18T03:50:30Z, where the α display was corrected from ≈
 0.4195 to ≈ 0.4192; the reviewed text is that revision's.
 
 Earlier standing, kept for the record: author-recorded; the assembly was

@@ -42,7 +42,7 @@ map of record]] as its arithmetic leg.**
 THEOREM U at gap 1 reads `m'·2^{d'+1} = 3^d·m + 1`
 ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1);
 [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561]](e) (tier 0;
-it read tier 1) reads `2^e·M_n(k) = 1 + 3^n·t`. These are
+as of 2026-09-18 it read tier 1) reads `2^e·M_n(k) = 1 + 3^n·t`. These are
 the SAME integer identity with slots renamed,
 `(e, n, M, t) ↔ (d'+1, d, m', m)`: the current mantissa is a
 representative of the address `(−, −d)` mod `2^{d'+1}`, and the next
@@ -74,7 +74,7 @@ Raw direction "proved coset-minimum floor ⟹ demand rate law" DIES at
 conductor transport: the S-unit floors live at `|2^A − 3^K|`, the G1
 demands at prime powers, and
 [[theory/g2_divergence/L557_any_defect_pointwise_identity/_index|L557]](c) (tier 0;
-it read tier 1) walls the family crossing — the
+as of 2026-09-18 it read tier 1) walls the family crossing — the
 two-prime coset minimum operates within one conductor, never across
 families. Raw converse dies on disjoint quantifier domains
 (orbit-conditional windows vs all-window conductor arithmetic). The

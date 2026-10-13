@@ -139,8 +139,8 @@ graders by role and model, the filing facts, the grade's rulings, the legs with
 their rerun lines and the dependency reading. The governing grade's PASS is the
 tier-1 acceptance: this card cites that grade (`grade_2.md`) and the report
 (`report.md`) and asserts no tier of its own. The reviewer wrote the report
-during the blind cycle and returned it as text; it was filed verbatim after
-the cycle's first grade (`grade.md`, a separately
+during the blind cycle and returned it as text; it was filed verbatim on
+2026-10-07 at 20:31 UTC, after the cycle's first grade (`grade.md`, a separately
 spawned fresh-context grader, Claude Opus 5.5) had graded the folder VOID for
 want of a filed report. `grade.md` stays filed as its judgment of the folder as
 it then stood; `grade_2.md` rules that a report written in the blind cycle and
@@ -179,7 +179,7 @@ and the added record. Exposure: the reviewer read the front matter and headings
 of an unrelated claim's report for format only, which the grade rules
 immaterial; the grade records no other exposure. Dependency reading:
 `depends_on: [L20, L21]`; both read proved, tier 1, no stale mark in
-`wiki/standing.md` and `wiki/lemmas.md`; the facts the proof
+`wiki/standing.md` and `wiki/lemmas.md` as of 2026-10-07; the facts the proof
 takes from them are re-derived in the report and the grade, so the acceptance
 carries no condition on their tiers. The earlier review, of the statement as it
 stood on 2026-09-18T14:25:53Z (reviewer: fresh-context session, Claude Fable
@@ -236,7 +236,7 @@ door. No Lean declaration exists for this claim in this tree.
   `chi is not None and chi == sigma` (F2). The third and fourth, the
   statement's parenthetical reading "is not known to imply convergence" (F3)
   and the proof's per-level-minima sentence not reading as monotone growth
-  (F4), were made and are disclosed on the standing line.
+  (F4), were made on 2026-10-07 and are disclosed on the standing line.
   The 2026-10-07 review's Finding 1 suggests, as new evidence work, a
   mutation probe with a failing input in place of `check_mutations` leg (a),
   for example a planted literal least-member rule that the zero-violation

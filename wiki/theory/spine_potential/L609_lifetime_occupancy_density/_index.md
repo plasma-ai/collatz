@@ -125,7 +125,10 @@ re-implementations of the assembled inequality and both threshold
 searches). No report or grade of that pass is retained, so it
 warrants no tier; tier 1 needs an independent fresh-context
 adversarial verification with a retained record, and nothing here
-asserts it.
+asserts it. On 2026-10-07 the statement's opening definitions were
+corrected from leaving `r` undefined to `r = 3/2`, as the shared
+derivation package fixes it (its preamble and section N24.2, "With
+`r = 3/2`").
 
 ## Roadmap
 

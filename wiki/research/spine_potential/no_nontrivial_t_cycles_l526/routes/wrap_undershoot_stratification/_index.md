@@ -29,25 +29,27 @@ m3_corner_pin directory carries the executable m = 3 corner-rung pin
 **Status: open.** Tier-0 throughout except L1 and L2 (tier 1); tiers below
 are read live from `wiki/lemmas.md`.
 
-**Verification standing (independent verifier, refuted-as-stated; surviving
-fragments named).** An isolated verifier's fresh-context attack SURVIVED: the
-three-profile-block deficit inequality, the narrow statement that universal
-corner undershoot at m = 92 is false, and both 184-profile walk classifications
-(368/368 figures reproduced in a float-free exact rerun; the author exit gate
+**Verification standing (independent verifier, refuted-as-stated;
+surviving fragments named).** An isolated verifier's
+fresh-context attack SURVIVED: the three-profile-block deficit
+inequality, the narrow statement that universal corner undershoot at
+m = 92 is false, and both 184-profile walk classifications (368/368
+figures reproduced in a float-free exact rerun; the author exit gate
 flips on mutation). REFUTED-AS-STATED, three surfaces: (1) the page's
-positive-block profile count is NOT L370's word-rung statistic (L370 counts
-cyclic maximal blocks of exponent letters >= 2 whose start is preceded by a
-letter 1; exact corner and toy witnesses expose the omitted domain) — every
-"rung" reading below is scoped to the profile-block statistic until repaired;
-(2) the pinned witness script does not run from a cold extraction as instructed
-(hard-coded worktree path); (3) the advertised 92-rotation certificate /
-two-verifier record is not preserved in the evidence tree. Repair shapes:
-restate the rung claims in the profile-block statistic or prove the dictionary
-to L370's; rebase the witness script path; either preserve or withdraw the
-92-rotation record sentence. No tier moves. The witness script resolves the
-corner_window profiles relative to its own location, the shape of repair (2),
-but no rerun is recorded; the 92-rotation sentence below is qualified as
-unretained pending repair (3).
+positive-block profile count is NOT L370's word-rung statistic (L370
+counts cyclic maximal blocks of exponent letters >= 2 whose start is
+preceded by a letter 1; exact corner and toy witnesses expose the
+omitted domain) — every "rung" reading below is scoped to the
+profile-block statistic until repaired; (2) the pinned witness script
+does not run from a cold extraction as instructed (hard-coded worktree
+path); (3) the advertised 92-rotation certificate / two-verifier
+record is not preserved in the evidence tree. Repair shapes: restate
+the rung claims in the profile-block statistic or prove the
+dictionary to L370's; rebase the witness script path; either preserve
+or withdraw the 92-rotation record sentence. No tier moves. As of
+2026-10-07 the witness script resolves the corner_window profiles relative to
+its own location, the shape of repair (2), but no rerun is recorded; the
+92-rotation sentence below is qualified as unretained pending repair (3).
 
 ## The mechanism
 

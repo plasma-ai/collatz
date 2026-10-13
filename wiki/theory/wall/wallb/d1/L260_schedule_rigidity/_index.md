@@ -226,7 +226,7 @@ in-corpus, passing the axiom audit (propext, Classical.choice, Quot.sound;
 no sorry, no native_decide). Its independent whole-statement fidelity
 audit is retained under
 [[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/statement_fidelity/_index|evidence/verify/statement_fidelity/]]:
-the reviewer (fresh-context session, Claude
+as of 2026-09-17T18:18:48Z the reviewer (fresh-context session, Claude
 Fable 5.1; `report.md`) returned **refuted-as-stated** for the assertion
 that `Collatz.L260.claim` renders the whole statement -- "every clause the
 Lean does render is rendered at equal or greater strength with the card's
@@ -263,8 +263,10 @@ the card statement are not conjuncts of the Lean statement: the whole
 statement is author-recorded. A future tier 2 needs those clauses packaged
 as conjuncts or the statement re-scoped, then a fresh fidelity audit at its
 own revision, graded by a separate grader, with the clean-checkout Lean
-gate run by a non-author at promotion. On 2026-10-07 the statement's
-per-window DEFECT COUNT limit was corrected from "tending to
+gate run by a non-author at promotion. Until 2026-10-07 the statement text
+was unchanged since the reviewed revision (the lowering change of
+2026-09-17T20:31:07Z changed only standing prose). On 2026-10-07 the
+statement's per-window DEFECT COUNT limit was corrected from "tending to
 1/(alpha (L3 - 1))" to "tending to 1/(alpha (L3 - 1)) - 1", the limit of
 the displayed bound N/(log2(x_s + 1) + alpha N (L3 - 1) + log2(d + a) +
 1) - 1 itself (still positive, as alpha <= 1 < 1/(L3 - 1)), with
@@ -274,12 +276,12 @@ statement differs from the reviewed text in that clause alone. On
 to "the same induction" for the fixed point's parity consistency to a
 complete argument (the nested prefix classes of w^inf meet in one
 2-adic point y, T^p(y) = y by uniqueness, and T^p = A_w at y, so
-y = x_w); the statement and the Lean declaration are unchanged. The
-axiom audit program (`lean/Audit/Main.lean`) admits compiler axioms of
-the `native_decide` shape under the rule of `docs/compiler_trust.md`,
-recording them in `lean/Manifest.json`; the 23 conjuncts the Lean
-statement renders reach the kernel through the three classical axioms
-only, so they rest on no compiler axiom. This
+y = x_w); the statement and the Lean declaration are unchanged. On
+2026-09-19 the axiom audit program (`lean/Audit/Main.lean`) began
+admitting compiler axioms of the `native_decide` shape under the rule of
+`docs/compiler_trust.md`, recording them in `lean/Manifest.json`; the 23
+conjuncts the Lean statement renders reach the kernel through the three
+classical axioms only, so the audit's result for them is unchanged. This
 page's own evidence is the fresh integer harness below. Four disclosed
 delivery nuances, all fidelity-preserving:
 (i) the packaged floor is the unreduced primary form 2^l <= (q^k - 2^p) x +
@@ -339,7 +341,7 @@ the entropy class — is the open door below.
   passes the axiom audit, with all four delivery nuances disclosed as
   fidelity-preserving.
 - [ ] Tier 2: the independent whole-statement fidelity audit of
-  `Collatz.L260.claim` is retained under
+  `Collatz.L260.claim` as of 2026-09-17T18:18:48Z is retained under
   `evidence/verify/statement_fidelity/` (verdict
   refuted-as-stated for the whole-statement rendering; grade PASS, no
   tier asserted). Tier 2 needs the per-window corollary, the window

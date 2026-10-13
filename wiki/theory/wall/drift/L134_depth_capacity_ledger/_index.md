@@ -145,7 +145,7 @@ with the repeated-value negative control and the ride-of-3 equality case
 every (iv) certificate as an exact integer or rational comparison including
 the base-balance identity computed from the orbit itself, and the 5x+1
 mirror identity. The whole statement survived an independent fresh-context
-refutation-charge review(reviewer: fresh-context
+refutation-charge review as of 2026-09-18 (reviewer: fresh-context
 session, Claude Fable 5.1; verdict **refutation-failed**), graded **PASS**
 by a separately spawned fresh-context grader (Claude Fable 5.1), distinct
 from author and reviewer; the record is retained under

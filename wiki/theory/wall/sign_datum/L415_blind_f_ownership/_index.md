@@ -96,8 +96,8 @@ as the filed Blind_F ownership, its disposition carried on this card:
 in-tree proof for the valuation law, author-recorded standing for the
 model closure and the smuggling discharge]].
 
-**Standing.** Open, because the tree holds its statement and no
-proof of clauses (i) and (ii):
+**Standing.** Open: on 2026-10-07 the row was set to open, because
+the tree holds its statement and no proof of clauses (i) and (ii):
 the three deviant-exponential model constructions and the 26-row
 discharge table are author-recorded and not held in this
 repository. Clause (iii), the standard-model valuation law

@@ -230,7 +230,9 @@ it is a special case of Väänänen–Wallisser 1991 Theorem 1 at `D = 1`
 (claims checked on its card) and of the 1989 SATZ at `ℓ = 1` (the
 proof-route section below); no proof of either print was verified here,
 and the 2006 primary is not held. The argument is written self-contained
-so that validity does not rest on those imports.
+so that validity does not rest on those imports. This paragraph and the
+desc read "novelty unresolved" until 2026-10-07, when they were
+corrected to the literature page's standing.
 
 ## Assessment
 

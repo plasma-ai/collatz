@@ -112,7 +112,12 @@ harness nor the window data those clauses rest on and so cannot
 re-run them; the row's status judges the rung arithmetic only.
 Recorded by the filing author (tier 0). Consumers: L333 (N2
 stratum), L154 (formalism 4), the wall chapter's four-formalism
-census.
+census. On 2026-10-07 the statement's minimizer clause was
+corrected from "attained at n*(k) = round(k log2 3)" to "attained
+at n*(k) in {floor(k log2 3), ceil(k log2 3)}", the rounding
+holding at the three named rungs but not in general (direct
+computation: |2^9 - 3^6| = 217 < 295 = |2^10 - 3^6|, as How to
+verify records).
 
 ## Roadmap
 

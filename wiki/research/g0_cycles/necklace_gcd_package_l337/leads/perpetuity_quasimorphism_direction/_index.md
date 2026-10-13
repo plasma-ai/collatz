@@ -250,7 +250,7 @@ that route. L261's leg G2'-Z is carried at every scale and
 intercept by
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
 (proved, tier 0), where (R-a) and (R-b) are dissolved, not proved;
-L261 records that correction.
+L261 records that correction (2026-10-07).
 
 **Upgrade condition.** The Kesten-Goldie applicability pin and the
 direct Rademacher transfer are both discharged above; the entry no

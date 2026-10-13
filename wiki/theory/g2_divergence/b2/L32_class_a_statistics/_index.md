@@ -132,7 +132,8 @@ axioms every witness in the b2 lane poisons]].
 full C2 N^(1/2) slack to every heavy word to inflate the heavy-itinerary
 mass -- fails structurally and is preserved as a walled door with the
 proof's depth choice k* = ceil((7/20) log2 N) as the brick. The whole statement
-survived an independent fresh-context refutation-charge review(reviewer: fresh-context session, Claude Fable 5.1; verdict
+survived an independent fresh-context refutation-charge review as of
+2026-09-18 (reviewer: fresh-context session, Claude Fable 5.1; verdict
 **refutation-failed**), graded **PASS** by a separately spawned
 fresh-context grader (Claude Fable 5.1), distinct from author and reviewer;
 the record is retained under
@@ -170,7 +171,8 @@ this card's tier line, `updated:` stamp and body, that separator line, the
 suggests is an open Roadmap item, an edit to a reviewed byte disclosed here
 when made. `depends_on` is empty and the proof cites no claim, so no
 premise's standing can make this acceptance stale. An earlier review
-described on this card left no retained record and conferred no tier; the on-page discharge of the exponential-moment bound it
+described on this card left no retained record and conferred no tier; the
+on-page discharge of the exponential-moment bound it
 described is part of the text this record reviewed. No Lean declaration
 exists for this claim in this tree.
 

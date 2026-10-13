@@ -211,14 +211,14 @@ on the ladder (equality fails at the census pairs that are not exact --
 which L243's EQ-CHAR characterizes, the subfamily/frontier question
 staying open), and source-side minimality beyond t <= 3 (open, not
 consumed).
-The statement's general append law was corrected from
+On 2026-10-07 the statement's general append law was corrected from
 v_0' = v_0 for any trailing letter to v_0' = v_0 for the self-loop
 letter v_2(q + c) at a loop-admitting (q, c), the rho transform alone
 holding for any letter (a weakening to what the proof's section 5
 argues; [[theory/wall/wallb/value_law/L253_margin_collatz_comparison/_index|L253]]
 statement (i) records the witness: at (3, +1) the word (2) appended
 with e = 8 starts from v_0' = 113).
-The statement's ladder clause was corrected from
+On 2026-10-07 the statement's ladder clause was corrected from
 "equality (minima preservation) is OPEN" to "equality FAILS at every
 inexact census pair and its locus is OPEN (cf. L243's EQ-CHAR)": the
 ladder census of [evidence/main.py](evidence/main.py) (check 9)
