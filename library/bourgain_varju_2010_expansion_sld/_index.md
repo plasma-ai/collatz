@@ -20,11 +20,10 @@ updated: 2026-10-13T05:32:04Z
 ## Source
 
 The first page's arXiv stamp reads `arXiv:1006.3365v1 [math.GR] 17 Jun 2010`, so
-the file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1006.3365v1`); the copy's
-retrieval date was not recorded. The copy read was
-`bourgain_varju_2010_expansion_sld.pdf`
-(210,796 bytes). The arXiv record names arXiv's non-exclusive distribution
-license (arXiv:1006.3365), every other right reserved.
+the file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1006.3365v1`). The copy
+read was `bourgain_varju_2010_expansion_sld.pdf` (210,796 bytes). The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:1006.3365), every
+other right reserved.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

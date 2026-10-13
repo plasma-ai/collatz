@@ -22,11 +22,10 @@ updated: 2026-10-13T05:32:04Z
 ## Source
 
 The first page's arXiv stamp reads `arXiv:2401.04756v2 [math.NT] 29 Jan 2024`,
-so the file is arXiv's PDF of v2 (`https://arxiv.org/pdf/2401.04756v2`); the
-copy's retrieval date was not recorded. The copy read was
-`kowalski_2024_exponential_sums_small_subgroups.pdf`
-(245,142 bytes). The arXiv record names arXiv's non-exclusive distribution
-license (arXiv:2401.04756), every other right reserved.
+so the file is arXiv's PDF of v2 (`https://arxiv.org/pdf/2401.04756v2`). The
+copy read was `kowalski_2024_exponential_sums_small_subgroups.pdf` (245,142
+bytes). The arXiv record names arXiv's non-exclusive distribution license
+(arXiv:2401.04756), every other right reserved.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

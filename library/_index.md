@@ -1448,42 +1448,42 @@ PDFs by the `*.pdf` pattern in `.gitattributes`, and any other holding over 1 MB
 (an upstream archive, a data asset) by its own exact path line under "Data
 assets over 1 MB", added by the change that lands the file. Source files retain
 their exact bytes; text and page-image conversions are regenerated from the
-canonical PDF. The card's provenance line names which edition the
-held file is (a publisher PDF, an author preprint or a scan) and the
-URL it was fetched from, where known, and gives no retrieval date,
-since the held bytes identify it; the file's size and SHA-256 are
-the Git LFS pointer's, not the card's, a held file outside Git LFS (a non-PDF
-under 1 MB) is identified by its path, and result pages and consumers link the
-card rather than repeat it. When the held edition differs from the one a claim
-card or a research page cites, the card says so and result pages cite the held
-edition's pages. Each card records the terms it observed for every file it holds
-or read. The frontmatter key `license` carries one term when the folder holds
-one file and a mapping from file name to term, keys in byte order, when it holds
-several; a card holding no file may still carry the term it read. A term is an
-SPDX license identifier as the SPDX list spells it (`CC-BY-4.0`, `Apache-2.0`),
-a Creative Commons license whose version the source does not state, named
-without one (`LicenseRef-CC-BY`, `LicenseRef-CC-BY-NC-ND`), `reserved` (every
-right reserved: a copyright or usage notice, a publisher's or repository's
-non-exclusive distribution license, or arXiv's assumed license), or `unstated`
-(no terms found on the file or in its record). When sources disagree, an
-explicitly named open license on the rights holder's page for the held edition
-decides, and the card records the older notice beside it with the date the page
-was read; otherwise the term comes from the arXiv record for an arXiv file, then
-the notice the file prints, then the publisher's page, then a web source's
-terms. "Free to read" without a named license is not a license, and where
-nothing in that order yields a term (the work's page cannot be read and no other
-source was observed), the term is `unstated`, with the reason. The card's
-provenance text says where each term was read -- the notice the file prints,
-quoted as printed; the publisher's or repository's record, with its URL and the
-date it was read; or an archive's own license file -- infers nothing beyond it,
-and claims no redistribution right the record does not establish.
-`collatz license-audit` checks the key against the held files and the arXiv
-records, and each held PDF for its transcription or the reason its card records
-(`docs/tools.md` "License audit contract"). Acquisition logs stay outside the
-tracked corpus, and digests and extracted results remain readable without those
-private records: a card records what its file is, where it was fetched from and
-what terms it carries, not who obtained it or what it cost; prices, accounts and
-order identifiers stay out.
+canonical PDF. The card's provenance line names which edition the held file is
+(a publisher PDF, an author preprint or a scan) and the URL it was fetched from,
+where known, and gives no retrieval date, since the held bytes identify it; a
+held archive, such as a source bundle, is named the same way; the file's size
+and SHA-256 are the Git LFS pointer's, not the card's, a held file outside Git
+LFS (a non-PDF under 1 MB) is identified by its path, and result pages and
+consumers link the card rather than repeat it. When the held edition differs
+from the one a claim card or a research page cites, the card says so and result
+pages cite the held edition's pages. Each card records the terms it observed for
+every file it holds or read. The frontmatter key `license` carries one term when
+the folder holds one file and a mapping from file name to term, keys in byte
+order, when it holds several; a card holding no file may still carry the term it
+read. A term is an SPDX license identifier as the SPDX list spells it
+(`CC-BY-4.0`, `Apache-2.0`), a Creative Commons license whose version the source
+does not state, named without one (`LicenseRef-CC-BY`,
+`LicenseRef-CC-BY-NC-ND`), `reserved` (every right reserved: a copyright or
+usage notice, a publisher's or repository's non-exclusive distribution license,
+or arXiv's assumed license), or `unstated` (no terms found on the file or in its
+record). When sources disagree, an explicitly named open license on the rights
+holder's page for the held edition decides, and the card records the older
+notice beside it with the date the page was read; otherwise the term comes from
+the arXiv record for an arXiv file, then the notice the file prints, then the
+publisher's page, then a web source's terms. "Free to read" without a named
+license is not a license, and where nothing in that order yields a term (the
+work's page cannot be read and no other source was observed), the term is
+`unstated`, with the reason. The card's provenance text says where each term was
+read -- the notice the file prints, quoted as printed; the publisher's or
+repository's record, with its URL and the date it was read; or an archive's own
+license file -- infers nothing beyond it, and claims no redistribution right the
+record does not establish. `collatz license-audit` checks the key against the
+held files and the arXiv records, and each held PDF for its transcription or the
+reason its card records (`docs/tools.md` "License audit contract"). Acquisition
+logs stay outside the tracked corpus, and digests and extracted results remain
+readable without those private records: a card records what its file is, where
+it was fetched from and what terms it carries, not who obtained it or what it
+cost; prices, accounts and order identifiers stay out.
 
 ## Extraction policy
 

@@ -49,11 +49,9 @@ is not held and was not inspected; its numbering is unverified here.
 Both arXiv versions were read: the inspected v2, the later revision,
 whose page numbers are used below, and v1, compared at the consumed
 statement. Each is the arXiv PDF of its stamped version, fetched from
-`https://arxiv.org/pdf/2408.03403v2` and `https://arxiv.org/pdf/2408.03403v1`;
-the copies' retrieval dates were not recorded. The copy read was
-`greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf`
-(570,803 bytes). The copy read was
-`greenfeld_moreira_zelmanov_2024_arxiv_v1.pdf`
+`https://arxiv.org/pdf/2408.03403v2` and `https://arxiv.org/pdf/2408.03403v1`.
+The copy read was `greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf` (570,803
+bytes). The copy read was `greenfeld_moreira_zelmanov_2024_arxiv_v1.pdf`
 (260,535 bytes). The arXiv record names arXiv's non-exclusive distribution
 license for both versions (arXiv:2408.03403), every other right reserved. The
 arXiv copies carry no printed usage notice.
