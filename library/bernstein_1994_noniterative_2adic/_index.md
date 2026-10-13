@@ -64,5 +64,5 @@ the PDF on L527's phi_conjugacy_dictionary lead and machine-checked against
 the corpus's 2-adic seed nu(w) (sparse_bank_stratification evidence, PROBE 1:
 four seeds, 120 letters, zero mismatches), author-recorded; consumed by L601
 (nu(w) is Phi(w) verbatim, so TIF* is a slice of the Periodicity Conjecture's
-open half) and read again at display (2) by L563's published_rebase_imports
+open half) and read at display (2) by L563's published_rebase_imports
 route; L27/L112 state the frame unattributed. Proofs not verified.

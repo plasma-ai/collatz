@@ -148,8 +148,8 @@ itself draws that line by saying its statement is unlocated.
 **Read status: claims checked.** Lemmas 1–4 (pages 390–392), Theorem 1
 (page 392), Corollaries 1–2 (pages 394–395), Theorem 2 (page 395), Lemmas
 6–8 (pages 397–399), Theorems 3–4 (pages 402–403) and Theorem 5 (page 405)
-were read clause by clause on the page images of the spreads, with the pages
-carrying Lemmas 1, 4, 6, 7 and 8 read again at higher resolution. No proof
+were read clause by clause on the page images of the spreads, the pages
+carrying Lemmas 1, 4, 6, 7 and 8 at higher resolution. No proof
 is verified, and the tables of the appendix were not checked.
 
 ## Extracted results

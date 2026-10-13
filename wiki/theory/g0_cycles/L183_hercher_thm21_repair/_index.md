@@ -99,7 +99,7 @@ The honest conditionality is part of the claim: Theorem 21' consumes
 [H] Lemma 8, Lemma 20, Remark 7, Theorem 14 (its proof runs as Lemma
 12's, which ends with the printed note that the bound holds for all
 sums over consecutive local minima), and Theorem 16, plus the floor X0
-(provenance per artifact) -- each re-derived or re-read at proof level; see
+(provenance per artifact) -- each re-derived or read at proof level; see
 [[theory/g0_cycles/L183_hercher_thm21_repair/_proof|_proof]]. Downstream in
 the ladder sit Lemma 22 and the printed SdW Theorem 3(d) entry and
 ceiling bands. No claim here depends on the broken printed step.
@@ -164,7 +164,7 @@ on the proof and evidence named here.
 Hercher 2023 card holds this claim's object text]]: part A is a
 finding about the printed proof of its Theorem 21, part B repairs it
 from the paper's own inventory ([H] Lemma 8, Lemma 20, Remark 7,
-Theorem 14, Theorem 16, each re-derived or re-read at proof level),
+Theorem 14, Theorem 16, each re-derived or read at proof level),
 so the source is consumed at printed strength throughout.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this

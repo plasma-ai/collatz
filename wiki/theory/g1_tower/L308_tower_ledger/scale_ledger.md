@@ -45,7 +45,7 @@ towerless), the >= 41 tail carries the density floor delta >=
 delta*_41 - o(1) even at rate c = 0, and delta*_41 > delta*_3 by
 the single integer certificate 372 < 410, so the sub-critical
 hypothesis delta < delta*_3 is start-term-bounded on every integral
-carrier -- resolves, on verbatim re-read of the committed record,
+carrier -- resolves, read verbatim against the committed record,
 to COMMITTED content piece by piece: the pigeonhole fence is lock
 pinch (b) route 2, the density floor is (a)'s own delta*_B ladder,
 the composition onto the tower is the wall lane's scope annotation,

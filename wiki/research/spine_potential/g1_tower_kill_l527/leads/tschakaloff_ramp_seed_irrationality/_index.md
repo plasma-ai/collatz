@@ -232,7 +232,7 @@ proof-route section below); no proof of either print was verified here,
 and the 2006 primary is not held. The argument is written self-contained
 so that validity does not rest on those imports. Since the re-review,
 this paragraph and the desc state the literature page's standing in
-place of "novelty unresolved"; this touches no examined statement,
+place of "novelty unresolved"; it touches no examined statement,
 proof, code or input.
 
 ## Assessment
