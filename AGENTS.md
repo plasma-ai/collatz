@@ -53,24 +53,24 @@ are listed under `## Collatz-specific`.
 PDFs are stored in Git LFS. Data assets over 1 MB are stored in Git LFS as well,
 each by an exact path line in `.gitattributes` under "Data assets over 1 MB", so
 small JSON and TSV files stay plain text; a change that lands such a file adds
-its line. The rendered pages and the images inside the conversion sidecars
-(`.tex/`, `.html/` and `.arxiv/` beside a library PDF) are covered by the
-pattern lines under "Sidecar members" instead of exact path lines. Under
-`.convert/`, the converter's working output, git tracks only each work's
-records: its state file and ledger (`_state.json`, `_history.jsonl`), its review
-notes (`_notes.md`) and the repair's committed page payloads
-(`_execution/*/pages/*.md`), all plain text; the bulk renderings stay out. The
-managed block that `mdconvert ignore library` writes into `library/.gitignore`
-makes that choice and is itself tracked, so a clone keeps every canonical's seed
-and repair record, while `mdconvert diff` against a rendering needs a local pass
-first. The canonical conversions and the tracked records land byte-exact, since
-pre-commit's rewriting hooks skip them, and the converter's tree lock
-(`library/.mdconvert.lock`) is git-ignored. History is not rewritten: the file
-is re-added as a pointer. Install Git LFS and run `git lfs install` once before
-cloning, so the clone fetches the PDFs. In a clone whose PDFs are still pointer
-text, run `git lfs install` inside the clone and then `git lfs pull`;
-`git lfs pull` alone leaves the PDFs as pointer text until the clone has the LFS
-filters.
+its line. History is not rewritten: the file is re-added as a pointer. The
+conversion sidecars `.tex/`, `.html/` and `.convert/` beside a library PDF are
+working files: the root `.gitignore` ignores them, so a clone has none, and the
+tools that fetch and convert sources rebuild them in the checkout where they
+run. The converter's records there, each work's state file and ledger
+(`_state.json`, `_history.jsonl`), review notes (`_notes.md`) and repair page
+payloads (`_execution/*/pages/*.md`), stay local to that checkout, so
+`mdconvert diff`, `state`, `check` and `status` need a local pass first. A pass
+in a clone finds no record for a canonical, so it treats a tracked canonical as
+curated and never replaces it without a deliberate re-conversion. The `.arxiv/`
+record beside a held arXiv PDF is tracked, since the license audit reads it
+(`docs/tools.md` "License audit contract"). The canonical conversions and the
+`.arxiv/` records land byte-exact, since pre-commit's rewriting hooks skip them,
+and the converter's tree lock (`library/.mdconvert.lock`) is git-ignored.
+Install Git LFS and run `git lfs install` once before cloning, so the clone
+fetches the PDFs. In a clone whose PDFs are still pointer text, run
+`git lfs install` inside the clone and then `git lfs pull`; `git lfs pull` alone
+leaves the PDFs as pointer text until the clone has the LFS filters.
 
 ### Python tooling
 

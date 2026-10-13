@@ -350,10 +350,9 @@ necessary, in these four cases:
   `lean/lake-manifest.json`, `lean/lakefile.toml`, `lean/lean-toolchain` and
   `.pre-commit-config.yaml`; the regenerated fingerprints in
   `lean/Manifest.json`, `lean/scripts/selftest.stamp` and generated Lean module
-  headers; the converter's records under `.convert/`, including its digest-named
-  repair pages; and the arXiv records under `.arxiv/`. A record cites these by
-  name and never copies a value, apart from the Lean and Mathlib versions under
-  the external-version case.
+  headers; and the arXiv records under `.arxiv/`. A record cites these by name
+  and never copies a value, apart from the Lean and Mathlib versions under the
+  external-version case.
 - Gold data: files whose exact bytes are the object a result is about, because a
   crucial result is generated from them or a certificate certifies exactly them,
   so that a changed byte changes the result. Each is named under "Gold pins" in

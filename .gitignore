@@ -1,5 +1,10 @@
 # Adapted from GitHub Python .gitignore template (https://github.com/github/gitignore/blob/master/Python.gitignore)
 
+# Library sidecars
+**/.convert/
+**/.html/
+**/.tex/
+
 # Scratch directories
 **/tmp/
 
