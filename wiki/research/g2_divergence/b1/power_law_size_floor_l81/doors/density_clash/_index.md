@@ -3,8 +3,9 @@ name: research/g2_divergence/b1/power_law_size_floor_l81/doors/density_clash
 desc: |
   Open door: push the uniform floor exponent theta to 1 (positive
   lower density of B somewhere) and pair it with a density ceiling on
-  B to conclude B is empty; Mazur claims the density half
-  ineffectively, and no zero-density statement about B is known.
+  B to conclude B is empty; Mazur claims the exponent half (positive
+  lower density of a nonempty B) ineffectively, and no zero-density
+  statement about B is known.
   Fenced twice: counting-grade inputs alone cannot force that ceiling
   (relabeling covariance + two-track witness), and the missing
   invariant is +1-specific -- the named candidate is excursion
@@ -42,7 +43,7 @@ open. So the gap to a contradiction is two things: the exponent (L81's theta =
 [[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104]] are far
 from 1) and a density ceiling on B, which is itself open.
 
-The exponent half now has a claimed answer outside the ladder.
+The exponent half has a claimed answer outside the ladder.
 [[../library/mazur_2026_positive_lower_density_predecessors/corollary_1_2|Mazur's
 predecessor-density corollary]] (claims checked; an unrefereed preprint
 whose Lean development is not built here) gives a nonempty B positive

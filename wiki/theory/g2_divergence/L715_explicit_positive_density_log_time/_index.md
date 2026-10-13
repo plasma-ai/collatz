@@ -77,11 +77,7 @@ clock `262/25 = 10.48` counts at least as many starts. The declaration
 `c` and `X0`; the claim's sharper bound is `523/50 = 10.46`. Neither bound
 asserts a density limit, density one, convergence of every start, or a
 positive-density conclusion for every target. In particular, this result alone
-does not exclude a hypothetical divergent orbit. A positive-density conclusion
-for every target not divisible by three is the separate, unrefereed claim of
-[[../library/mazur_2026_positive_lower_density_predecessors/theorem_1_1|the
-same author's predecessor-density note]], which reuses this construction's
-estimates without the clock; no corpus claim states it.
+does not exclude a hypothetical divergent orbit.
 
 **Proof.** The [[theory/g2_divergence/L715_explicit_positive_density_log_time/_proof|proof explanation]]
 connects quantitative mixing, a convergent unit seed, marked-history selection,
@@ -157,7 +153,12 @@ is included in the repository build and records its conditional coverage.
 The [[research/frontiers|positive-density frontier]] records a separate research
 question: whether favorable inverse histories admit an arithmetic transport or
 covering argument reaching prescribed starts. L715 supplies a positive-density
-set of convergent starts; that additional bridge remains unproved.
+set of convergent starts; that additional bridge remains unproved. A
+positive-density conclusion for every target not divisible by three is the
+separate, unrefereed claim of
+[[../library/mazur_2026_positive_lower_density_predecessors/theorem_1_1|the
+same author's predecessor-density note]], which reuses this construction's
+estimates without the clock; no corpus claim states it.
 
 - [x] The keeper comparison, cited by a decision that applies the graded
   account: the old rule's re-binding route, superseded by the carry-forward

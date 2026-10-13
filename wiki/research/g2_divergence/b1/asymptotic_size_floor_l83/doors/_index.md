@@ -40,6 +40,6 @@ with this claim's ladder table as the measuring stick). For the
 ineffective leg (b) the exponent question has an unrefereed answer:
 [[../library/mazur_2026_positive_lower_density_predecessors/corollary_1_2|Mazur's
 predecessor-density note claims the linear count N_B(x) >= c x for a
-nonempty B]], with the same ineffective threshold. Adopting it would
+nonempty B]], with a threshold that is also ineffective. Adopting it would
 replace (b)'s import once its standing allows, not open a door; the
 card's Record status records the comparison.

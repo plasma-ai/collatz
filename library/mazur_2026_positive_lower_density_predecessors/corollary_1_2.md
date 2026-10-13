@@ -3,8 +3,8 @@ name: mazur_2026_positive_lower_density_predecessors/corollary_1_2
 title: 'Corollary 1.2: the starts not reaching 1 are empty or of positive lower density'
 desc: |
   Either every positive integer reaches 1 under the ordinary map, or the starts
-  that do not have positive lower natural density; so convergence to 1 on a set
-  of upper natural density one would imply the conjecture.
+  that do not reach 1 have positive lower natural density; so convergence to 1
+  on a set of upper natural density one would imply the conjecture.
 tags: []
 sources:
 - Lech Mazur, Positive Lower Density of Collatz Predecessors, manuscript
@@ -23,7 +23,8 @@ With the ordinary map and the counting convention of
 [[mazur_2026_positive_lower_density_predecessors/theorem_1_1|Theorem 1.1]],
 let `G = P(1)` be the positive integers that reach 1 and `E` the other
 positive integers; `E` would contain the starts of a nontrivial cycle and of
-an unbounded orbit, and the paper asserts neither exists. Corollary 1.2
+an unbounded orbit, and the paper does not assert that either exists.
+Corollary 1.2
 (page 1) states: either every positive integer reaches 1, or `E` has
 positive lower natural density; consequently, if `G` has upper natural
 density one, every positive integer reaches 1.

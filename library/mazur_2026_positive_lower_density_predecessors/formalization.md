@@ -61,9 +61,9 @@ and the two assertions of
 [[mazur_2026_positive_lower_density_predecessors/corollary_1_2|Corollary 1.2]]
 in the form Section 6 of the manuscript states, with no extra hypothesis, no
 accelerated map and no fallback value for an orbit that does not reach its
-target. Display (1.3), Proposition 3.1 and the converse of the criterion are
-proved in the text only; the paper says they are not separately checked
-declarations.
+target. Display (1.3) and the converse of the criterion are proved in the
+text only; Proposition 3.1 is the text's presentation of inputs the formal
+proof uses in its own form; none is a separate declaration.
 
 ## Reported checks and standing
 

@@ -52,7 +52,7 @@ Pred_T(m) subset Pred_C(m) and either bound transfers to P_m in the
 >= direction (Theorem 2.2's only for roots m == 2 (mod 3) off T-cycles).
 The transfer route thus yields a C-statement at exponent 0.84 -- far
 above anything the ladder in this area certifies. A C-native linear
-statement now has a claimed source:
+statement has a claimed source:
 [[../library/mazur_2026_positive_lower_density_predecessors/theorem_1_1|Mazur's
 predecessor-density theorem]] (claims checked; an unrefereed preprint
 whose Lean development is not built here) gives P_m(x) >= c_m x for

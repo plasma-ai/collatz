@@ -12,7 +12,7 @@ sources:
   version 1.0, September 6, 2026, ProofAtlas, 8 pages.
 license: reserved
 created: 2026-10-13T12:01:07Z
-updated: 2026-10-13T12:01:07Z
+updated: 2026-10-13T12:28:40Z
 ---
 
 # Mazur (2026): positive lower density of Collatz predecessors
@@ -20,8 +20,8 @@ updated: 2026-10-13T12:01:07Z
 [[_index|..]]
 
 [[mazur_2026_positive_lower_density_predecessors/corollary_1_2|corollary_1_2]]: Either every positive integer reaches 1 under the ordinary map, or the starts
-that do not have positive lower natural density; so convergence to 1 on a set
-of upper natural density one would imply the conjecture.
+that do not reach 1 have positive lower natural density; so convergence to 1
+on a set of upper natural density one would imply the conjecture.
 
 [[mazur_2026_positive_lower_density_predecessors/formalization|formalization]]: The three public Lean statements and their definitions, read from the source
 supplement, and the publisher's reported checks; the corpus has not built,
@@ -74,21 +74,21 @@ density, with the constant and the cutoff depending on a. The target may be
 even, need not be known to reach 1, and may lie on a cycle. The restriction
 3 ∤ a is necessary, since the predecessors of a multiple of 3 are its
 doublings. The theorem asserts no density limit and no constant uniform in
-the target, and Remark 4.3 states that the constants are not effective. It
-gives no time bound for a general target.
+the target, and Remark 4.3 notes that the argument gives no effective recipe
+for the constants. It gives no time bound for a general target.
 
 [[mazur_2026_positive_lower_density_predecessors/corollary_1_2|Corollary 1.2]]
 follows because failing to reach 1 is invariant in both directions along an
 orbit: either every positive integer reaches 1, or the starts that do not
-have positive lower natural density; and convergence to 1 on a set of upper
-natural density one would imply the conjecture. The second assertion is a
+reach 1 have positive lower natural density; and convergence to 1 on a set of
+upper natural density one would imply the conjecture. The second assertion is a
 criterion whose premise is not proved, and neither assertion settles the
 problem.
 
 The theorem raises the general-target count of
 [[krasikov_lagarias_2003_bounds_difference_inequalities/theorem_6_1|Krasikov–Lagarias
 Theorem 6.1]], x^0.84 for the shortcut map T, from a sublinear power to a
-linear count, with the same ineffective threshold. By the paper's display
+linear count, with a threshold that is also ineffective. By the paper's display
 (1.3), P(2a) ⊆ P_T(a) ⊆ P(a), it also gives positive lower density for
 T-predecessors, applied to 2a. It does not contradict the preceding paper's
 card, whose theorem gives no positive-density conclusion for another target:

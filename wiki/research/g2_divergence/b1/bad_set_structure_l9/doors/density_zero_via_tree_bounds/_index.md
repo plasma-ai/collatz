@@ -58,8 +58,8 @@ whose Lean development is not built here) says that B is either empty
 or of positive lower natural density. If it holds, density zero for B
 in any of the four senses forces B to be empty, so this door's target
 is as strong as the conjecture rather than a step toward it. The
-missing inequality below keeps its shape; its conclusion would now
-settle the whole problem.
+missing inequality below keeps its shape; its conclusion would settle
+the whole problem.
 
 **The exact missing inequality.** By L9(d),
 B = union over m in S_V of PredTree(m) with S_V of natural density 0.

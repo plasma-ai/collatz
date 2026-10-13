@@ -80,7 +80,7 @@ Conjectures 1-3 (conditions (*2), (*4), (*5)): exactly the
 self-propagation question the door poses, and a published test object
 for the bounded-summary kill-or-confirm -- Wirsching's route carries the phase
 exactly, evidence for the confirm side, never a decision. The qualitative
-half of the question is now claimed by another route:
+half of Wirsching's positive-density problem is claimed by another route:
 [[../library/mazur_2026_positive_lower_density_predecessors/theorem_1_1|Mazur's
 predecessor-density theorem]] (unrefereed) gives every target a with 3
 not dividing a, cyclic or not, positive lower predecessor density with a
