@@ -23,8 +23,9 @@ updated: 2026-10-07T19:32:00Z
 ## Statement
 
 Setting (Russian 656 and 666 / English 661 and 671). For
-m = p_1^{α_1} ⋯ p_s^{α_s} with m_0 = p_1 ⋯ p_s and τ_0 the exponent to
-which q belongs modulo m_0, the exponents β_1, …, β_s are defined by
+m = p_1^{α_1} ⋯ p_s^{α_s} (printed p_1^{α_1} ⋯ p_1^{α_s} on English
+p. 661, a misprint) with m_0 = p_1 ⋯ p_s and τ_0 the exponent to which q
+belongs modulo m_0, the exponents β_1, …, β_s are defined by
 
     q^{(μ+1)τ_0} − 1 = u_0 p_1^{β_1} ⋯ p_s^{β_s},   (u_0, p_1 ⋯ p_s) = 1,   (7)
 

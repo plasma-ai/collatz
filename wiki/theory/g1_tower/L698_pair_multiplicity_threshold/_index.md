@@ -71,10 +71,11 @@ doubled-pair package.  It explains why the class of
 of each run: one copy lies on the super-critical side, whereas two are the
 first multiplicity on the door's required sub-critical side.
 
-The statement that the single-run class is already killed by THEOREM R2 is
-read only from the tier-0 bridge lead
-[[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/_index|digit_forcing_alignment_bridge]];
-it informs the relevance of this row and is not a dependency of its proof.
+THEOREM R2 of the tier-0 bridge lead
+[[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/_index|digit_forcing_alignment_bridge]]
+banks every super-critical word and does not name the single-run class; that
+class is banked once this proposition shows it super-critical. This informs
+the relevance of this row and is not a dependency of its proof.
 
 ## How to verify
 

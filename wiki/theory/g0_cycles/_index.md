@@ -817,10 +817,10 @@ corner identities T = 3^K/Delta and F = T(1 - (2/3)^K) are never
 equal, the strip [F, T] is closed at the integer level three ways,
 and a three-residue certificate kills the corner up to T + 2^29.96
 ([[theory/g0_cycles/L371_t_equals_f/_index|L371]]). The area-1 shell
-theorem holds necklace-closed at every convergent level, retiring
-the per-prime obstruction that once framed the frontier — the true
-frontier is a two-defect four-term S-unit family — and 17218217 is
-the first known prime of the fence-cell conductor
+theorem holds necklace-closed at every convergent level and retires
+the per-prime obstruction — the mechanism's true boundary is the
+two-defect corner/straddle family, a three-monomial integer — and
+17218217 is the first known prime of the fence-cell conductor
 ([[theory/g0_cycles/L372_area1_shell/_index|L372]]). The word-side
 determinant deficit at the corner is exactly 11,255.667 bits at
 rung 92, growing +121.14 bits per rung in generation 1 with
