@@ -43,8 +43,7 @@ journal reference and no DOI, and its metadata title misspells "Conjeture"; the
 manuscript is unrefereed. The authors write from Camataquí, Bolivia, with no
 institution; a footnote gives Peter Stoll's dates as 1942–2019 (Dr. phil.
 nat., University of Bern). The inspected copy is the arXiv file
-(`https://arxiv.org/pdf/2101.12747`); the copy's retrieval date was not
-recorded. Held as
+(`https://arxiv.org/pdf/2101.12747`). Held as
 [lopez_stoll_2021_divergent_rational_orbits.pdf](lopez_stoll_2021_divergent_rational_orbits.pdf):
 3,711,557 bytes. It has 51 pages, stamp "arXiv:2101.12747v1 [math.NT] 29 Jan
 2021", and is the copy the criticality-import route below read. It prints no

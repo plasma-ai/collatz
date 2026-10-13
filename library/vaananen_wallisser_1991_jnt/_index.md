@@ -43,7 +43,7 @@ Distinct from the 1989 Manuscripta paper carded at
 [[vaananen_wallisser_1989_tschakaloff_independence/_index|vaananen_wallisser_1989_tschakaloff_independence]];
 the two share the threshold family Γ(D, 0) and are never merged.
 
-The copy read is the publisher's PDF, fetched from
+The copy read is the publisher's PDF, fetched 2026-09-22 from
 `https://www.sciencedirect.com/science/article/pii/0022314X9190045D/pdf`
 (the article's open-archive PDF link on ScienceDirect, whose per-request
 query string is not recorded). It has 12 PDF pages

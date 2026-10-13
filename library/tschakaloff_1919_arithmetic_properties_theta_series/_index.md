@@ -31,8 +31,8 @@ Ljubomir Tschakaloff, *Arithmetische Eigenschaften der unendlichen Reihe
 title page (62) names the author "in Sofia" and page 74 is dated "Sofia,
 den 2. Mai 1918". The copy read is the Göttingen digitization centre's
 scan of the volume,
-`https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0080/LOG_0014.pdf`:
-14 PDF pages, of which page 1 is the centre's cover
+`https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0080/LOG_0014.pdf`,
+fetched 2026-09-22: 14 PDF pages, of which page 1 is the centre's cover
 sheet (the work's record, Mathematische Annalen, Leipzig 1919, PPN
 235181684_0080, LOG_0014, and its terms of use: access for noncommercial
 educational, research and private purposes, publication and reproduction

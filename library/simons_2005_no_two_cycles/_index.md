@@ -57,8 +57,9 @@ carded as
 The [publisher
 record](https://www.ams.org/journals/mcom/2005-74-251/S0025-5718-04-01728-4/) is
 the canonical publication link. The copy read is the publisher's PDF, fetched
-from
-`https://www.ams.org/journals/mcom/2005-74-251/S0025-5718-04-01728-4/S0025-5718-04-01728-4.pdf`; 8 PDF pages carrying the printed pages 1565–1572, with a text layer; no
+2026-09-21 from
+`https://www.ams.org/journals/mcom/2005-74-251/S0025-5718-04-01728-4/S0025-5718-04-01728-4.pdf`;
+8 PDF pages carrying the printed pages 1565–1572, with a text layer; no
 redistribution license has been verified. The copy read was
 `simons_2005_no_two_cycles.pdf` (149,405 bytes).
 Page 1 prints "©2004 American Mathematical Society"; no license is stated. The

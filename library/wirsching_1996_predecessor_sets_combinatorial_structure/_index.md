@@ -31,16 +31,15 @@ Discrete Mathematics **148** (1996), 265–286. DOI
 The running head reads "Discrete Mathematics 148 (1996) 265-286"; the first page
 gives the author's affiliation as the Katholische Universität Eichstätt,
 Mathematisch-Geographische Fakultät, and records "Received 21 October 1992;
-revised 4 May 1994". The copy read is the publisher's PDF, fetched from
-`https://www.sciencedirect.com/science/article/pii/0012365X9400243C/pdf` (the
-article's open-archive PDF link on ScienceDirect, whose per-request query string
-is not recorded). It has 22 PDF pages carrying the printed pages 265–286, a 2002
-Acrobat Capture scan with an OCR text layer that garbles the script letters and
-the displays, so statements must be read on the page images; the first page
-prints "0012-365X/96/$15.00 © 1996—Elsevier Science B.V. All rights reserved"
-and no license notice. The copy read was
-`wirsching_1996_predecessor_sets_combinatorial_structure.pdf`
-(799,159 bytes).
+revised 4 May 1994". The copy read is the publisher's PDF, fetched 2026-09-22
+from `https://www.sciencedirect.com/science/article/pii/0012365X9400243C/pdf`
+(the article's open-archive PDF link on ScienceDirect, whose per-request query
+string is not recorded). It has 22 PDF pages carrying the printed pages 265–286,
+a 2002 Acrobat Capture scan with an OCR text layer that garbles the script
+letters and the displays, so statements must be read on the page images; the
+first page prints "0012-365X/96/$15.00 © 1996—Elsevier Science B.V. All rights
+reserved" and no license notice. The copy read was
+`wirsching_1996_predecessor_sets_combinatorial_structure.pdf` (799,159 bytes).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

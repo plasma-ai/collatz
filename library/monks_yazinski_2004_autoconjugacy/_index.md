@@ -27,7 +27,7 @@ pagination. No explicit redistribution license was established for this copy.
 The copy read was `monks_yazinski_2004_autoconjugacy.pdf`
 (172,339 bytes). The file prints no notice; the hosting site's only rights
 statement is its footer "Copyright © Kenneth G. Monks", with no grant
-(https://monks.scranton.edu/).
+(https://monks.scranton.edu/, read 2026-10-02).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

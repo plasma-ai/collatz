@@ -24,11 +24,10 @@ the unresolved zero-measure endpoint of the printed statement.
 
 ## Source
 
-The file is arXiv's PDF of v2 (`https://arxiv.org/pdf/1404.0165v2`); the copy's
-retrieval date was not recorded. The copy read was
-`grepstad_lev_2014_bounded_discrepancy_rotation.pdf`
-(499,575 bytes). The arXiv record names arXiv's non-exclusive distribution
-license (arXiv:1404.0165), every other right reserved.
+The file is arXiv's PDF of v2 (`https://arxiv.org/pdf/1404.0165v2`). The copy
+read was `grepstad_lev_2014_bounded_discrepancy_rotation.pdf` (499,575 bytes).
+The arXiv record names arXiv's non-exclusive distribution license
+(arXiv:1404.0165), every other right reserved.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

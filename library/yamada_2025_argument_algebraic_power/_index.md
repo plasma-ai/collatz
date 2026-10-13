@@ -21,11 +21,10 @@ updated: 2026-10-13T05:32:04Z
 ## Source
 
 The first page's arXiv stamp reads `arXiv:1906.00419v5 [math.NT] 2 Jun 2025`, so
-the file is arXiv's PDF of v5 (`https://arxiv.org/pdf/1906.00419v5`); the copy's
-retrieval date was not recorded. The copy read was
-`yamada_2025_argument_algebraic_power.pdf`
-(321,452 bytes). The arXiv record names arXiv's non-exclusive distribution
-license (arXiv:1906.00419), every other right reserved.
+the file is arXiv's PDF of v5 (`https://arxiv.org/pdf/1906.00419v5`). The copy
+read was `yamada_2025_argument_algebraic_power.pdf` (321,452 bytes). The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:1906.00419),
+every other right reserved.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

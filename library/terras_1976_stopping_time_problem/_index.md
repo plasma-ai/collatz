@@ -37,8 +37,8 @@ Riho Terras, *A stopping time problem on the positive integers*, Acta Arith. 30
 (1976), 241-252. The held ICM/matwbn scan has seven landscape PDF sheets and no
 text layer. Printed p. 241 is on the right of PDF page 1; pp. 242-251 occupy
 PDF pages 2-6 in pairs; p. 252 is on the left of PDF page 7. The other halves
-of the first and last sheets belong to neighboring articles. The copy's URL and
-retrieval date were not recorded. Held as
+of the first and last sheets belong to neighboring articles. The copy's URL was
+not recorded. Held as
 [terras_1976_stopping_time_problem.pdf](terras_1976_stopping_time_problem.pdf):
 646,395 bytes. IMPAN's article page offers the PDF "Free download under CC-BY
 license", no version named (https://doi.org/10.4064/aa-30-3-241-252, read

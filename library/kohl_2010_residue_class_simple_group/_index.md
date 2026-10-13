@@ -48,7 +48,8 @@ pdfTeX dated 15 September 2009, no journal header, a 2000 Mathematics Subject
 Classification footnote (primary 20E32). The version of record (12 printed
 pages) was not inspected, so page numbers below are the author copy's and the
 printed pagination is not verified. It prints no usage notice, and the author's
-page states no terms (https://stefan-kohl.github.io/); the term is unstated.
+page states no terms (https://stefan-kohl.github.io/, read 2026-10-02); the term
+is unstated.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

@@ -32,7 +32,7 @@ gives the authors' affiliations as the Department of Physics, Technion, Haifa
 (Avron), the Fachbereich Mathematik, Technische Universität Berlin (Seiler) and
 the Division of Physics, Mathematics and Astronomy, California Institute of
 Technology (Simon), and records "Communicated by L. Gross" and "Received March
-1, 1993". The copy read is the publisher's PDF, fetched from
+1, 1993". The copy read is the publisher's PDF, fetched 2026-09-22 from
 `https://www.sciencedirect.com/science/article/pii/S0022123684710317/pdf` (the
 article's open-archive PDF link on ScienceDirect, whose per-request query string
 is not recorded). It has 18 PDF pages carrying the printed pages 220–237, a 1999
