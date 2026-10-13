@@ -30,4 +30,4 @@ This is useful for organizing cycle searches by structural complexity instead of
 
 The unchanged [journal PDF](brox_2000_cycles_few_descents.pdf) comes from [the primary digitization](https://matwbn.icm.edu.pl/ksiazki/aa/aa92/aa9229.pdf). The [publisher record](https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/92/2/111840/collatz-cycles-with-few-descents) expressly offers CC-BY reuse; it does not specify a license version in the inspected label (read 2026-10-02).
 
-The copy's retrieval date was not recorded. Held as [brox_2000_cycles_few_descents.pdf](brox_2000_cycles_few_descents.pdf): 213,119 bytes.
+Held as [brox_2000_cycles_few_descents.pdf](brox_2000_cycles_few_descents.pdf): 213,119 bytes.

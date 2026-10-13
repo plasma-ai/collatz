@@ -26,8 +26,7 @@ and odd-term-count definitions, and the trivial-cycle boundary at (2, 1).
 
 [[knight_2026_high_cycles/knight_2026_high_cycles.pdf|knight_2026_high_cycles.pdf]] is the canonical source.
 
-The copy's retrieval date was not recorded. Held as
-[knight_2026_high_cycles.pdf](knight_2026_high_cycles.pdf): 452,798
+Held as [knight_2026_high_cycles.pdf](knight_2026_high_cycles.pdf): 452,798
 bytes. Page 1, the HAL cover sheet, prints "Distributed under a Creative
 Commons CC BY 4.0 - Attribution", quoted as printed: the Creative Commons
 Attribution 4.0 license (https://creativecommons.org/licenses/by/4.0/).
