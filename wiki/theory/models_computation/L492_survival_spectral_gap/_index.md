@@ -122,7 +122,7 @@ review is retained in this repository, so it warrants no tier, and the claim
 stands as author-recorded until a record is filed under `evidence/verify/`.
 The
 [[research/models_computation/survival_spectral_gap_l492/doors/reopened_spectral_program/_index|reopened_spectral_program]]
-door records the funded reopening of the spectral program that this line's
+door records the reopening of the spectral program that this line's
 closure left behind, with its binding riders. No Lean declaration exists for
 this claim in this tree.
 
@@ -137,14 +137,14 @@ this claim in this tree.
   its restatement, attacks and verdict, and a grade by a grader distinct
   from author and reviewer; the review this card describes left none.
 - [x] Machine evidence green in both modes with mutation legs.
-- [ ] The reopened spectral program -- the funded first increment (backward-tree
+- [ ] The reopened spectral program -- the first increment (backward-tree
   operator gap test), its kill-test ordering, and the binding riders including
   the b-blindness value cap:
   [[research/models_computation/survival_spectral_gap_l492/doors/reopened_spectral_program/_index|reopened_spectral_program]].
 - [ ] No Lean declaration exists for this claim in this tree.
 
 **Next:**
-1. Run the reopened program's funded first increment -- the
+1. Run the reopened program's first increment -- the
    backward-tree transfer-operator gap test -- in its recorded
    kill-test ordering, under the door's binding riders (any value
    claim stays capped by b-blindness until the additive term is

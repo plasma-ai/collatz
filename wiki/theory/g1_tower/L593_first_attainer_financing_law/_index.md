@@ -56,7 +56,7 @@ statement: |
   carries NO second bound; the join smuggles none. [map: T]
 status: proved
 tier: 0
-depends_on: [L577, L578, L305, L527, L428]
+depends_on: [L577, L578, L305, L527, L379]
 created: 2026-07-30T02:50:00Z
 updated: 2026-10-07T20:45:14Z
 ---
@@ -88,11 +88,14 @@ anchors — the entry-3 hinge of the
 (the map's gap is thereby one induced hop wide, not one future-envelope
 wide). The scope correction is part of the statement: the row reads as a
 sharpening of [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](e),
-not a new object. The transition law consumed as machinery is
-[[theory/g1_tower/L428_shared_break_ledger/_index|L428]]'s own sign-bearing hop
-congruence `3^d m ≡ 1 − 2^g (mod 2^{g+d'})` (open-row citation, machinery
-only; machine-checked exact and not modulo one extra power of two on this
-claim's evidence). The spike localization is one algebraic line from the
+not a new object. The transition law consumed as machinery is the
+sign-bearing hop congruence `3^d m ≡ 1 − 2^g (mod 2^{g+d'})`, the 2-adic
+valuation of
+[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]]'s THEOREM U, the
+hop identity `m'·2^{d'+g} = 3^d·m + (2^g − 1)` (machine-checked exact and not
+modulo one extra power of two on this claim's evidence);
+[[theory/g1_tower/L428_shared_break_ledger/_index|L428]], an open row, states
+the same congruence. The spike localization is one algebraic line from the
 first-attainer identity
 ([evidence/localization_note.md](evidence/localization_note.md)).
 
@@ -132,7 +135,7 @@ including that face, with its own firing mutation control. Tier stays 0: the row
 consumes L577 at its live tier 1 (the batch dependency-ordered verify pass ran
 and booked it; this row's own tier assertion is a separate act). Row citations
 read live tiers: L577 tier 1, L578 tier 0 (it read tier 1), L305 tier 0
-(author-recorded), L428 open (machinery citation), L527 open (only its
+(author-recorded), L379 tier 1 (THEOREM U, for the hop congruence), L527 open (only its
 kernel-held `d3_isGreatest` consumed, for attainment). No report or grade of
 these passes is retained under this card, so the tree warrants tier 0 only, and
 a tier assertion needs such a retained record first. On 2026-10-07 the

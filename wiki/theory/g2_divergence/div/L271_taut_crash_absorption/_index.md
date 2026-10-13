@@ -120,19 +120,18 @@ records as machine-certified are:
 
 External verification records (~2^71, literature) are cited as
 nothing more than potential larger V inputs slotting into the same
-parametric statements. The one recorded procurement line for such an
-input is cross-area:
+parametric statements. The one recorded route to such an input is
+cross-area:
 [[research/g0_cycles/rc0_statement_l367/doors/h_2e74_purchase/_index|RC-0's
-2^74 - 1 verification-purchase door prices a published,
-semantics-pinned floor raise]] whose G0 targets (the live odd-count
-singleton, the m = 92 clearing threshold, the all-upper subclass
-through m = 98, with the m = 94 spine duty as a rider) already
-justify the buy -- this claim rides the same purchase
-free, since a floor certified at 2^74 - 1 slots here as a basin
-bound roughly 8x those records, and the semantics pin that door
-demands (falls-below-start composing to converges-to-1 below the
-floor) is exactly the reaches-1 reading a certified basin bound
-requires.
+h_2e74_purchase door records a published, semantics-pinned floor raise
+to 2^74 - 1]] whose G0 targets (the live odd-count singleton, the
+m = 92 clearing threshold, the all-upper subclass through m = 98,
+with the m = 94 spine duty as a rider) already motivate it -- the same
+floor serves this claim, since a floor certified at 2^74 - 1 slots
+here as a basin bound roughly 8x those records, and the semantics pin
+that door demands (falls-below-start composing to converges-to-1
+below the floor) is exactly the reaches-1 reading a certified basin
+bound requires.
 
 **Non-strengthening record.** Two corpus families were examined for
 conjunction with (iii) and found non-strengthening, which is why
@@ -245,8 +244,8 @@ as a reviewer leg, without a report or grade, so it confers no tier.
    statement: the external ~2^71 verification records are cited as
    exactly such V inputs -- every row sharpens with V, and
    [[research/g0_cycles/rc0_statement_l367/doors/h_2e74_purchase/_index|RC-0's
-   2^74 - 1 purchase door]] is the recorded procurement line for the
-   next one.
+   h_2e74_purchase door]] records the route to the next one, a floor
+   raise to 2^74 - 1.
 3. Develop
    [[research/g2_divergence/div/taut_crash_absorption_l271/doors/bs4_cadence/_index|bs4_cadence]]
    only as a schedule cutter: its satisfaction admits nothing, per the rider.

@@ -597,8 +597,8 @@ verification economics orthogonal to the three faces, with no
 consumer in this tree; whoever needs certificate-cost accounting
 mints it fresh with its own warrant.
 
-**Never-built instruments.** One graded program targeting this
-area was never built and is recorded here with its kill-first
+**Unbuilt instruments.** One program targeting this area was
+specified and never built, and is recorded here with its kill-first
 recipe. **The decidable-island program (ISLAND-23)**: hunt a decidable class
 of Conway-style maps containing the Collatz map — the ceiling, if
 it exists, is an outright decision with a kernel-checkable
@@ -609,17 +609,17 @@ attempt to compile Minsky-machine universality INSIDE it — aimed
 at the one restriction that can actually hold, 2-adic continuity
 (power-of-2 branching moduli) intersected with shift-conjugacy,
 and never drift-negativity alone (contracting branches can be
-padded onto unvisited residues). Either outcome pays: success
-kills the program cheaply; failure-with-reason yields "Minsky
+padded onto unvisited residues). Either outcome is informative: success
+kills the program; failure-with-reason yields "Minsky
 encodings are never power-of-2-modulus shift-conjugate" — the
-first brick of an island theorem and a standalone note. Binding
+first brick of an island theorem. Binding
 riders carried: the omega-regular-basins variant is dead with a
 standing auto-reject (the primitive-root order fact behind that
 kill is script-verified); the literature claim placing the
 universality construction inside the candidate class was later
 verified in the earlier record; and the program's sign story passes
 only by construction — an eventual proof must produce a mechanism.
-Recorded at author grade; registry stub, never gate-checked.
+Recorded at author grade; never checked by a gate.
 
 **Unexplored approaches and related constructions.** Two approaches adjacent to
 this area have no retained instrument or obstruction: the proof-theory/provability lane (an

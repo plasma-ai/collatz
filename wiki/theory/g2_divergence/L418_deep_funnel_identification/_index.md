@@ -125,8 +125,8 @@ branch isolates, the 3-adic kernel's pointwise gap, and the
 windowed coset-minimum target of
 [[theory/g2_divergence/L419_coset_minimum_reduction/_index|L419]] are
 identified as one object -- so a single increment on L419's
-missing bound pays three programs at once, and conversely no
-program of the three should be funded as its own lane. The three
+missing bound advances three programs at once, and conversely no
+program of the three is a separate route. The three
 witnesses are independent in mechanism (2-adic expulsion, 3-adic
 canonicalization, density pricing), which is what earns the word
 "funnel" rather than "analogy".
@@ -200,9 +200,9 @@ here touches the SAT branch or kill(DIV).
 
 **Next:**
 
-1. Fund the gate once: the windowed coset-minimum bound, L419's
+1. The gate, once: the windowed coset-minimum bound, L419's
    missing clause -- the identified object itself; by the
-   CONSEQUENCE clause one increment there pays the deep-horn,
+   CONSEQUENCE clause one increment there advances the deep-horn,
    kernel-pointwise, and funnel programs simultaneously.
 2. identity_weld -- bridge
    [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]'s

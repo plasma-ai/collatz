@@ -6,7 +6,7 @@ desc: |
   the effective test for integer cycles of a given length.
 tags: []
 sources: []
-license: unstated
+license: reserved
 created: 2026-09-09T14:08:18Z
 updated: 2026-10-13T05:32:04Z
 ---
@@ -44,10 +44,10 @@ ricerca e studio. Non è consentito l’utilizzo dello stesso per motivi
 commerciali. Tutte le copie di questo documento devono riportare questo
 avvertimento." (Use and printing of this digital document are freely permitted
 for purposes of research and study. Its use for commercial purposes is not
-permitted. All copies of this document must carry this notice.) The card
-records the notice as printed and infers no license from it. The article pages
-print no copyright line, and the publisher's page was not found; the term is
-unstated.
+permitted. All copies of this document must carry this notice.) A printed
+usage notice makes the term reserved under the holding policy, so the term
+comes from this notice; it grants no open license. The article pages print no
+copyright line, and the publisher's page was not found.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Literal local transducers for +581 and conditional -1419 on an unbounded binary tape."""
 from __future__ import annotations
-import argparse,hashlib,json,random,time
+import argparse,json,random,time
 from pathlib import Path
 p=argparse.ArgumentParser();p.add_argument('--output',type=Path,required=True);p.add_argument('--rules',type=Path,required=True);a=p.parse_args();started=time.monotonic()
 
@@ -54,7 +54,7 @@ for c in controls:
  y=run(c,'sub');assert y['accept']==(c>=1419)
  if y['accept']:assert y['value']==c-1419
  checked+=1;maxsteps=max(maxsteps,z['steps'],y['steps'])
-raw=json.dumps(R,sort_keys=True,separators=(',',':')).encode();a.rules.write_text(json.dumps({'count':len(R),'sha256':hashlib.sha256(raw).hexdigest(),'rules':R},indent=2)+'\n')
+a.rules.write_text(json.dumps({'count':len(R),'rules':R},indent=2)+'\n')
 rec={'verdict':'BINARY-COUNTER-COMPRESSION-PASS','rules':len(R),'fixed_constants':{'add':581,'conditional_subtract':1419},
  'counter_values_checked':checked,'exhaustive_range':[0,20000],'large_256_bit_controls':200,'max_steps':maxsteps,
  'subtraction_accepts_iff_ge_1419':True,'tape_unbounded':True,'max_lhs_tokens':max(len(r['lhs']) for r in R),

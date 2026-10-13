@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Integrate the 91-rule binary counter into the complete typed arithmetic SRS."""
 from __future__ import annotations
-import argparse,hashlib,json,time
+import argparse,json,time
 from pathlib import Path
 p=argparse.ArgumentParser();p.add_argument('--rows',type=Path,required=True);p.add_argument('--typed-arithmetic-rules',type=Path,required=True);p.add_argument('--counter-rules',type=Path,required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--rules',type=Path,required=True);a=p.parse_args();started=time.monotonic()
 def digits3(n,L):
@@ -56,7 +56,7 @@ for row in rows:
    zz=run(row,1418);assert zz['kind']=='stuck' and 'S11_1' in zz['tokens'];blocked+=1
  else:
   assert z['kind']=='stuck' and f'A{delta}0' in z['tokens'];even+=1
-raw=json.dumps(R,sort_keys=True,separators=(',',':')).encode();a.rules.write_text(json.dumps({'count':len(R),'sha256':hashlib.sha256(raw).hexdigest(),'rules':R},indent=2)+'\n')
+a.rules.write_text(json.dumps({'count':len(R),'rules':R},indent=2)+'\n')
 fam={}
 for r in R:fam[r['family']]=fam.get(r['family'],0)+1
 rec={'verdict':'COMPACT-TYPED-SRS-SMOKE-PASS','rules':len(R),'rule_reduction_from_unary':2133-len(R),'family_counts':fam,

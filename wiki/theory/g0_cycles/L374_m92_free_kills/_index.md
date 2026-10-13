@@ -30,8 +30,8 @@ statement: |
   FIFO certificate-order instrument on the (1,+1)@m94 residual
   reproduces 99.0208% class-certified mass under the duty-window
   denominator (= 99.4831% raw-box; conventions settled, one frontier
-  integer), and the $13.7B LIFO certification form is refuted by
-  measurement (LIFO at equal budget certifies exactly the root cut
+  integer), and the LIFO certification form is refuted by
+  measurement (LIFO at equal work certifies exactly the root cut
   0.47212, nothing beyond). Honest boundary: the kills and ladders
   do NOT close the m = 94 wide cells (measured power-law tails,
   alpha ~ 0.31). [map: shortcut C]
@@ -63,20 +63,20 @@ spine-4 EMPTY, spine-3 census + sample (--full kills all
 
 ## Significance
 
-The m = 92 economics stack priced the spine-cell duty rows as
-enumeration jobs — one fundable ~$2.5K job at (1,+1)@m93 and a
-"$6.5B dead end" at k >= 3 — and carried a $13.7B price for
-certifying the m = 94 residual. This claim replaces that board with
-mathematics and one honest measurement: six census cells die as
+Earlier work treated the spine-cell duty rows as enumeration jobs —
+one bounded job at (1,+1)@m93 and an infeasible enumeration at k >= 3
+— and took certifying the m = 94 residual to need an enumeration of
+prohibitive size. This claim replaces that with mathematics and one
+honest measurement: six census cells die as
 one-line exact-integer certificates (the hover frame's defect
 rigidity priced against the certified threshold tower
 1/(2^{m eps} - 1), m = 1..4); the floor-adic ladder of
 [[theory/g0_cycles/L369_corner_slice_2e58/_index|L369's corner-slice
 certificate]] transfers to the spine cells and
 closes every root state at spine-2 m <= 93 and spine-3/4 m <= 94, so
-the fundable job and the priced dead end both close at zero cost;
-and the rebuilt FIFO instrument shows the $13.7B figure was an
-artifact of LIFO certificate ordering, not a real price. What
+both enumerations close with no enumeration at all; and the rebuilt
+FIFO instrument shows the prohibitive size was an artifact of LIFO
+certificate ordering, not a property of the residual. What
 remains genuinely open at these cells is exactly the m = 94 wide
 residual (see the doors).
 
@@ -84,8 +84,8 @@ The kills are stated against the root-state cells (k, N) at the spine
 (K, A) cells of the census of
 [[theory/g0_cycles/L238_wedge_census_pin/_index|L238]] (referenced by id,
 never re-derived here; L238 lists only the exponent pairs). The
-spine-2 closure supersedes the priced job rows; the repriced
-~$10-100 frontier-export form of the job is fallback pricing only.
+spine-2 closure supersedes the enumeration job rows; a frontier-export
+form of the job remains only as a fallback.
 
 ## How to verify
 
@@ -156,11 +156,11 @@ folded into Standing. The two honest residuals are:
 
 **Next:**
 
-1. The floor buy: every spine window top satisfies
+1. The verified floor: every spine window top satisfies
    X*_j(94) < 2^74 - 1 exactly, so a verified floor at 2^74 - 1
-   retires the whole m = 94 spine duty at once — the same purchase
-   [[research/g0_cycles/rc0_statement_l367/doors/h_2e74_purchase/_index|RC-0
-   prices on its h_2e74_purchase door]].
+   retires the whole m = 94 spine duty at once — the same floor
+   [[research/g0_cycles/rc0_statement_l367/doors/h_2e74_purchase/_index|RC-0's
+   h_2e74_purchase door records]].
 2. Return-time mathematics on the wide-cell residual's orbit
    statistics — the alpha ~ 0.31 tails show drain-by-certificate has
    unbounded marginal cost, so only a window-wide inequality closes

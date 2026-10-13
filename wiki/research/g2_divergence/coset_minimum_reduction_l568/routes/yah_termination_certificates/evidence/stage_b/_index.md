@@ -87,9 +87,7 @@ smoke script writes to the `--output` path given on the command line
 `output/bridge_arithmetic_verdict.json` by default); the two large
 generated rule families regenerate from the smoke scripts, and the
 compact 223-rule family is the committed artifact. Each committed rule
-JSON carries `count` and `sha256` for its own `rules` array in
-canonical form -- the digest of the computed rule set, which
-`verify/independent_encoding_lemma.py` recomputes -- and the result JSON
+JSON carries `count` for its own `rules` array, and the result JSON
 `run_fresh_stage_a.py` writes carries `transition_jsonl_sha256`, the
 digest of the transition rows that run regenerates.
 `run_fresh_stage_a.py` writes its rows, result, audit and log under

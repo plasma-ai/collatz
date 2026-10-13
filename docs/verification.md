@@ -253,6 +253,13 @@ statement, check or verdict changed.
 
 <!-- end swap note -->
 
+On 2026-10-13 the campaign folder `campaign/` left the repository. A filed
+record that names a path under it as read, such as `campaign/AGENTS.md` or
+`campaign/guides/verification.md`, keeps the path as written, as history: the
+path no longer resolves in an ordinary clone, and this paragraph records when it
+was removed. Retained copies under `evidence/**/assets/` keep such paths as
+received, and no statement, check or verdict changed.
+
 A later change to examined text in a named file is disclosed in the same change
 on the owning page's standing, with its date and whether it touches the examined
 statement, proof, code or inputs; the standing thus says whether the current
@@ -752,6 +759,16 @@ digest covers:
   digest as `product_H_sha256_big_endian` in
   `wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/evidence/bcz_gcd_mass_ledger/assets/aggregate_mass_bounds.json`;
   no program compares against the recorded value. The product is not committed.
+- L526 route `x0_pin_sieve`, delta-positive census: the in-window survivor keys
+  of the cells j = 5 and j = 7, one line (s1, s2, s3, c1, c2, c3, x, rho_mod)
+  per survivor, digested in sorted order.
+  `wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/x0_pin_sieve/evidence/delta_positive_census/analyze_survivors.py`
+  digests the keys of the census survivor tables and records
+  `survivor_key_sha256` per cell (2 digests) in
+  `wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/x0_pin_sieve/evidence/delta_positive_census/survivor_structure.json`;
+  `wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/x0_pin_sieve/evidence/delta_positive_census/semantic_reference.py`
+  rebuilds the keys by an independent exhaustive enumeration and reports the
+  same digests in its output; no program compares against the recorded values.
 - L527 door `break_ledger_rate`: the positive differences 3^(qd) - 2^(q(k+1)-p)
   at each strict step of the three staircase witnesses (delta = 1/2, 1/4, 1/10;
   14, 7 and 4 steps), each digested as big-endian bytes.
@@ -827,6 +844,13 @@ digest covers:
   recomputes each table and compares its digest with `pattern_digest` in
   `EXPECTED_META` (3 digests); the run writes to an explicit output directory
   and nothing is committed.
+- L568 route `yah_termination_certificates`, stage-(b) quota certificate: the
+  positive difference 2^5419 - 3^3419 as its decimal string.
+  `wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/verify/independent_quota_bridge.py`,
+  a frozen leg of the route's stage-(b) verification record, computes the
+  difference and records the decimal and its digest `difference_sha256` in
+  `wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/verify/quota_bridge_independent.json`;
+  no program compares against the recorded value.
 - The three test messages the audit's SHA-256 routine recomputes at compile
   time: `lean/Audit/Sha256.lean` checks its digest routine against the FIPS
   180-4 vectors for the empty string, `abc` and the two-block message, so that

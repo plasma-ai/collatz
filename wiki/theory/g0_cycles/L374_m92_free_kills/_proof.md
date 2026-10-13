@@ -152,7 +152,7 @@ B0 fails at offset 1 for every window point: no such root, zero
 enumeration.
 
 **K6 ((k, N) = (2, -1), j = 2, m <= 93, full window; [L183] only —
-the sixth kill, the mispriced point job).** From the root
+the sixth kill, the point job).** From the root
 y_0 = 4x - 1: step 0 gives v_2(3 y_0 + 1) = 1, y_1 = 6x - 1,
 e_1 = -2, N_1 = -3; step 1 gives 3 y_1 + 1 = 2 (9x - 1) with
 v_2(9x - 1) = 1 at x == 3 (mod 4), so y_2 = (9x - 1)/2 and
@@ -206,7 +206,8 @@ evidence re-runs the whole discipline per cell:
   BUDGET certificate (max depth 98), zero survivors. With Lemma F
   below T'_2 and the [L183] pinch above: **no spine-2 cycle with
   m <= 93 local minima, for every root state (k, N)** — the one
-  fundable job of sec 3 and the priced k >= 3 rows close at $0.
+  enumeration job of sec 3 and the k >= 3 rows close with no
+  enumeration.
 - **Spine-3 (m <= 94 closure).** The slice (T'_3, X*_3(94)] holds
   3,928,423 pinch-consistent candidates; all die (zero survivors;
   the evidence kills the full census under --full, a spread sample by
@@ -269,13 +270,13 @@ frontier 8,912,920,222,930,947,859), which conserves mass EXACTLY
 against the independently derived raw root mass. One frontier integer
 under two denominators is the settled convention pair: 99.0208%
 certified (duty window) = 99.4831% (raw box) — every filed number
-must name its denominator. LIFO ordering at equal budget certifies
+must name its denominator. LIFO ordering at equal work certifies
 exactly the root cut (raw - duty)/raw = 0.4721152069643317... and
 nothing beyond it — ten orders of magnitude worse than FIFO; the
-$13.7B enumeration price of the LIFO certification form was an
+prohibitive enumeration size of the LIFO certification form was an
 artifact of certificate ORDER, refuted by this measurement. The
-repriced job (~$10-100, frontier-export form) is fallback pricing
-only: sec 4's spine-2 closure supersedes it at m <= 93.
+frontier-export form of the job is a fallback only: sec 4's spine-2
+closure supersedes it at m <= 93.
 
 ## 7. What this proof consumes
 
