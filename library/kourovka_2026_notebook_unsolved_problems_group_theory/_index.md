@@ -37,8 +37,9 @@ finite cycles, (c) has no finite cycles? Stated with the definitions of
 E. I. Khukhro and V. D. Mazurov, editors, *Unsolved Problems in Group Theory.
 The Kourovka Notebook*, No. 21, Sobolev Institute of Mathematics, Russian
 Academy of Sciences, Siberian Branch, Novosibirsk, 2026. Held is the arXiv
-version [arXiv:1401.0300v47](https://arxiv.org/abs/1401.0300v47) [math.GR],,
-fetched from https://arxiv.org/pdf/1401.0300v47 with its arXiv record, TeX
+version [arXiv:1401.0300v47](https://arxiv.org/abs/1401.0300v47) [math.GR],
+dated 30 September 2026, fetched from https://arxiv.org/pdf/1401.0300v47
+with its arXiv record, TeX
 source (`21tkt.tex` with the class file `kt.cls`) and rendered HTML in the
 `.arxiv/`, `.tex/` and `.html/` sidecars. Held as
 [kourovka_2026_notebook_unsolved_problems_group_theory.pdf](kourovka_2026_notebook_unsolved_problems_group_theory.pdf):
@@ -46,7 +47,8 @@ source (`21tkt.tex` with the class file `kt.cls`) and rendered HTML in the
 canonical reading copy is held: the converter's TeX pass does not accept the
 notebook's class file, and the entries below were read on the page images and in
 the TeX source. The notebook's later arXiv version
-[arXiv:1401.0300v48](https://arxiv.org/abs/1401.0300v48),, is not held; its TeX
+[arXiv:1401.0300v48](https://arxiv.org/abs/1401.0300v48), dated 6 October 2026,
+is not held; its TeX
 source was read for entry 21.74 only, which is unchanged there. The preface
 (page 4) describes the issue as the 21st, with 150 new problems, comments on
 problems from earlier issues solved since the 2022 edition, and an archive of
