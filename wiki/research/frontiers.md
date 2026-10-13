@@ -337,7 +337,7 @@ The missing theorem must control the cofinal family, not isolated packets.
 ## G2 prime: no bounded-depth horn
 
 L683 and L582 are author-recorded (tier 0); L647's equivalence is tier 0
-while L683 reads below tier 1. L581 is tier 0 as a whole, despite its
+while L683 and L115 read below tier 1. L581 is tier 0 as a whole, despite its
 unconditional kernel fragment L581-PI. The DIV/CARRY reduction claims L565,
 L566, and L568 are tier 0. The chain
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_deficit_partition/_index|band-deficit partition]],

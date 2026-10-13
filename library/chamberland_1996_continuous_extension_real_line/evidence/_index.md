@@ -18,3 +18,7 @@ updated: 2026-10-05T06:03:24Z
 This home preserves source-statement review records and their exact inputs.
 A source-fidelity decision does not certify a mathematical proof or a
 consumer application.
+
+The source PDF that these records examined has not been held in the
+repository since 2026-10-13, so the page images and file details they cite
+are no longer reproducible from the tree. The records stand as examined.

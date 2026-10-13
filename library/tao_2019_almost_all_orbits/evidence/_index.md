@@ -16,3 +16,7 @@ updated: 2026-10-05T06:03:24Z
 ***
 
 The [[tao_2019_almost_all_orbits/evidence/verify/_index|independent reading records]] retain source-facing assessments and their immutable subjects. Their stated limits determine what was checked.
+
+The source PDF that these records examined has not been held in the
+repository since 2026-10-13, so the page images and file details they cite
+are no longer reproducible from the tree. The records stand as examined.

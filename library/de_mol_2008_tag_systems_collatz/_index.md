@@ -32,7 +32,7 @@ Comput. Sci. 390 (2008), 92-101. The bibliographic pointer recorded for the
 copy read is the Ghent University academic bibliography, biblio.ugent.be
 record 436211.
 
-The PDF read is the canonical text for this account: a 17-page manuscript whose
+The copy read for this account is a 17-page manuscript whose
 first-page footer says it was submitted to *Theoretical Computer Science* on 22
 October 2007. The journal page range above identifies the publication; it is
 **not** the pagination of this file. References here use one-based PDF page

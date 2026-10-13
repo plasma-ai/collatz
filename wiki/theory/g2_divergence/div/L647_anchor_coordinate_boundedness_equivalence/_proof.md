@@ -21,7 +21,7 @@ updated: 2026-10-07T20:25:31Z
 
 Notation as in the statement. **Standing: author-recorded (tier 0);
 the graded review filed on the claim card is out of force while L683
-reads tier 0.** Every step below is extracted
+and L115 read tier 0.** Every step below is extracted
 from the
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer]]
 route page — the consequence paragraph of its audited item 4 and the
@@ -31,8 +31,8 @@ carried on that page. The consumed rows
 keep their own standings: A1 and B1 are tier-0 candidates (A1's
 boundary case — equality does not wrap, and both bad branches are
 excluded on anchor words — is classified in the route page's fences);
-(MASTER) and one-class-per-prefix rest on L10(a')/L115(i), both
-tier 1; the forced package is a tier-0 composition.
+(MASTER) and one-class-per-prefix rest on L10(a')/L115(i), L10(a')
+tier 1 and L115(i) tier 0; the forced package is a tier-0 composition.
 
 **(1) The ladder stabilizes (bounded infinitely often forces one
 realizer).** The prefix cylinders nest: a seed following the

@@ -54,8 +54,8 @@ its free dictionary at tier-0 — the dictionary itself riding
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/confinement_digit_ledger/_index|confinement_digit_ledger]]'s
 THEOREM D transfer clause at that lead's own candidate standing. L647's
 block coordinates and MASTER identity (Terras vocabulary, consumed there from
-L10(a')/L115(i), tier 1) are consumed as that row restates them, and the
-`Γ_j` of its storage identity A1 at its **tier-0 candidate standing inside
+L10(a'), tier 1, and L115(i), tier 0) are consumed as that row restates them,
+and the `Γ_j` of its storage identity A1 at its **tier-0 candidate standing inside
 that row's own hypotheses bank**, never through the row's equivalence claim
 (L647 reads proved, tier 0). L527/L528 are used only for their statements as
 pinned in `wiki/lemmas.md`. No clause here implies L528, L527, or the

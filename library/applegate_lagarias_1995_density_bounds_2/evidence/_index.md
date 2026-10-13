@@ -19,3 +19,7 @@ updated: 2026-10-05T06:03:24Z
 The [[applegate_lagarias_1995_density_bounds_2/evidence/verify/_index|review records]]
 preserve the scope and inputs of source-statement examinations. They supply no
 source-proof, numerical-certificate, application or claim-tier warrant.
+
+The source PDF that these records examined has not been held in the
+repository since 2026-10-13, so the page images and file details they cite
+are no longer reproducible from the tree. The records stand as examined.

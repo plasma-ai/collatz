@@ -692,9 +692,8 @@ record are retained under its `evidence/verify/` as
 `refutation_review_2/`), and the circle-pinning
 run-count law
 ([[theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335]];
-its graded fresh-context review of the statement repaired after its first
-review is retained under its `evidence/verify/` as
-`refutation_review_2/`),
+its graded fresh-context review of the statement as frozen on 2026-10-07 is
+retained under its `evidence/verify/` as `refutation_review_3/`),
 and one holds at tier 2 — a kernel proof with an independent, graded
 whole-statement fidelity audit and the non-author clean gate run at
 promotion — the explicit positive-density log-time theorem
@@ -747,7 +746,8 @@ clean gate and no asserting grade or decision) and the anchor-coordinate
 boundedness equivalence
 ([[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]];
 its graded fresh-context review is retained under its `evidence/verify/`,
-and its conditional acceptance is out of force while L683 reads tier 0).
+and its conditional acceptance is out of force while L683 and L115 read
+tier 0).
 What stands, taken together: exact structure theory of the bad set
 and its parity words; a certified power-law floor ladder with its
 exponent-complete fence; a poisoned-class no-go corpus running from

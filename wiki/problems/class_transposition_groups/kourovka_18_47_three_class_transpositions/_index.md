@@ -38,11 +38,11 @@ the notebook entry does not cite; the same paper's G_T = ⟨τ_{0(2),1(2)},
 property on N_0 (Proposition 2.2 there).
 
 **Standing.** Open. No claim page is recorded, so the frontmatter carries
-the provisional values `status: open`, `claim: none`. The notebook read (v47)
-carries no comment or solution; its neighbour 18.48, on the orders of products
-of two class transpositions, is marked solved. Any uniform algorithm for (b)
-would decide the conjecture on the two named groups, so the problem is at
-least as hard as the conjecture in that direction, a remark, not a claim.
+`status: open`, `claim: none`, the standing zero claims derive. The notebook
+read (v47) carries no comment or solution; its neighbour 18.48, on the orders of
+products of two class transpositions, is marked solved. Any uniform algorithm
+for (b) would decide the conjecture on the two named groups, so the problem is
+at least as hard as the conjecture in that direction, a remark, not a claim.
 
 ## Project claims and leads
 

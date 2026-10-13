@@ -37,8 +37,7 @@ checked, and the source proof is not verified here.
 
 ## Source
 
-The copy read, `krasikov_lagarias_2003_bounds_difference_inequalities.pdf`, is
-the canonical source.
+The copy read was `krasikov_lagarias_2003_bounds_difference_inequalities.pdf`.
 
 The title page identifies this copy as **arXiv:math/0205002v1 [math.NT],
 April 30, 2002**, by Ilia Krasikov and Jeffrey C. Lagarias. The PDF has 21

@@ -63,10 +63,8 @@ and planted wrong-sign/rank controls.
 
 ## Primary transcription and seam audit
 
-The PDF read was
-`library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf`,
-the authors' preprint of the Annals paper, paginated 1–33 and carrying no
-journal pagination, carded with its provenance line on
+The copy read was the authors' preprint of the Annals paper, paginated 1–33
+and carrying no journal pagination, carded with its provenance line on
 [[../library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|its library card]]. On its page 2 (PDF page 2), Theorem 1.1 reads:
 
 > “Suppose Γ has finite rank r. Then the number A(a₁,…,aₙ;Γ) of

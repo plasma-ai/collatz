@@ -41,8 +41,8 @@ Consumed as a digit-level cross-check by
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
 source ledger (p. 902 credits Rhin's 7.616 measure under the same
 height convention; p. 911's 7.6155 asymptotic record is the ledger's
-sharpening bench, with no printed validity threshold)]], which links
-this PDF directly.
+sharpening bench, with no printed validity threshold)]], which cites
+this card.
 
 Read status: claims checked — the statements the corpus consumes are digit-level
 cross-checks, read against the print read by L328's source ledger and L372's

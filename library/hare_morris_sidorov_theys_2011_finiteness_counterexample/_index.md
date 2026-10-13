@@ -22,8 +22,6 @@ and finiteness nonattainment, with selected Theorem 2.3 extremal-word clauses.
 
 ## Source
 
-The PDF read is the canonical source for this account.
-
 The copy read was
 `hare_morris_sidorov_theys_2011_finiteness_counterexample.pdf`
 (426,018 bytes). The arXiv record names arXiv's non-exclusive distribution

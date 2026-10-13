@@ -358,8 +358,8 @@ necessary, in these four cases:
   so that a changed byte changes the result. Each is named under "Gold pins" in
   the repository-specific section at the end of this page, with its reason on
   the page that holds it; a new entry joins that list in the change that lands
-  it, and the campaign's closeout report names it for the owner. Only a program
-  that checks gold data refuses to run because a hash changed.
+  it. Only a program that checks gold data refuses to run because a hash
+  changed.
 - A computed result: the expected digest of an object that a program recomputes
   and the repository does not hold, kept with the program and its page, which
   say what it digests. Every kept digest is listed under "Computed-result
@@ -377,8 +377,8 @@ line on its source card: Git LFS records the size and SHA-256 of every held PDF
 and every file over 1 MB in its pointer, and a smaller held file is identified
 by its path. An edition the repository does not hold is named by its
 bibliographic identifier, version, URL and retrieval date. Private run state
-that never reaches the default branch (node memory and notes, receipts, and the
-captain's folder outside the clone) may name commits.
+that never reaches the default branch (working notes and receipts kept outside
+the clone) may name commits.
 
 A record cites the root `AGENTS.md` by a section heading in quotes or by a
 binding convention's number with its short name (`AGENTS.md` section "Checks";

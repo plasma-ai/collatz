@@ -26,3 +26,9 @@ Evidence attached to the survivor_qsd_diffusive_repose lead. The lead has
 no evidence programs, assets or outputs; this tree holds the records of
 its first blind review,, under `verify/`: the independent
 reviewer's record and the distinct grader's grade.
+
+The two conversions of Champagnat and Villemonais that the review read
+(`champagnat_villemonais_2016_arxiv_v1.md` and
+`champagnat_villemonais_2016_arxiv_v2.md`) have not been held in the
+repository since 2026-10-13, so the passages it cites from them are no longer
+reproducible from the tree. The records stand as examined.

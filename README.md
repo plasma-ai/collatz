@@ -25,7 +25,7 @@ follows, and the [mathematics index](wiki/_index.md). The
 [research frontiers](wiki/research/frontiers.md) map the three open targets of
 the Lean-proved reduction, the held reductions and obstructions, and the routes
 toward them. The [library](library/_index.md) files the sources, each with its
-PDF, digest, and extracted results, and its
+digest and extracted results and with its PDF where the license permits, and its
 [reading routes](library/reading_routes.md) lead from a mathematical question to
 the relevant papers; [research](wiki/research/_index.md) holds free-form working
 notes, [theory](wiki/theory/_index.md) holds precise project claims at every

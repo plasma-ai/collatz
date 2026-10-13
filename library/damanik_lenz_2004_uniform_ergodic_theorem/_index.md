@@ -25,8 +25,7 @@ Explicit definitions and the separate Theorem 11 Sturmian statement.
 
 ## Source and edition
 
-The PDF read
-is the canonical primary object: David Damanik and Daniel Lenz,
+The copy read is the PDF of David Damanik and Daniel Lenz,
 *A Condition of Boshernitzan and Uniform Convergence in the Multiplicative
 Ergodic Theorem*, arXiv:math/0403190v1 [math.DS], 11 March 2004.
 The title, authors, version and date are printed on file page 1. The copy read

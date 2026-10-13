@@ -148,9 +148,8 @@ doctests; it does not collect mathematical evidence.
 
 `collatz evidence [--path <repo root>] [--quick] [--lean] [--jobs N] [--select <prefix>]... [--stop-file <file>] [--report <file>] [--list]`
 runs the corpus's executable evidence and reports; it gates nothing. No gate
-leg, pre-commit hook, station script, merge screen check or merge step runs it,
-and a wrapper that schedules it records exit 1 as failures reported and keeps
-going.
+leg, pre-commit hook, merge screen check or merge step runs it, and a wrapper
+that schedules it records exit 1 as failures reported and keeps going.
 
 - **Entry points.** Every `main.py` under an `evidence/` folder of the
   mathematics wiki or the library, plus every program there declared
@@ -242,9 +241,9 @@ going.
 
 A one-off audit is a report-only command that checks one slice of the corpus's
 metadata against its documented vocabulary. It writes nothing. No gate leg,
-pre-commit hook, station script or merge step runs a one-off audit, with one
-exception: the gate's `library licenses` leg runs the license audit, as "License
-audit contract" below states.
+pre-commit hook or merge step runs a one-off audit, with one exception: the
+gate's `library licenses` leg runs the license audit, as "License audit
+contract" below states.
 
 ### Lead audit contract
 
@@ -446,8 +445,8 @@ on findings (`path:line: message` on stdout, advisory notes on stderr):
 5. Cited standings: a page of the research layer (`wiki/research/` and
    `wiki/theory/`, outside evidence records, refutation records and the folders
    of refuted claims) that writes a tier or a status beside a claim id, in the
-   forms the check reads (`L21 (tier 0)`, `L147(c) (proved, tier 1)`,
-   `L585 stands at tier 1`, `L21 and L22 are both rows tier 0`,
+   forms the check reads (`L21 (tier 1)`, `L147(c) (proved, tier 0)`,
+   `L585 stands at tier 1`, `L21 and L22 are both rows tier 1`,
    `L418 is refuted`), writes the ledger's, a stale row with its stale mark; and
    a refuted claim is not cited as a warrant (`by L419`, `L419 gives`) in a
    sentence that does not say it is refuted. A clause that dates, conditions or
@@ -557,23 +556,24 @@ runs the whole binding convention-6 battery as one command, printing and exiting
 under the gate output contract above: both generated views current, the problem
 and claim pages consistent with the claims schema (the `problem claims` leg,
 below), `wiki update --check` + `wiki lint` clean per wiki root, the reference
-linter clean, the display gate clean, the root Python test suite green, and
-pre-commit clean on every working file the configuration covers. The gate reads
-the top-level `files` and `exclude` patterns of `.pre-commit-config.yaml` and
-applies them as pre-commit does, so the two agree without a hand-kept mirror:
-the hooks stay off the deployed node seeds, the converter's sidecars and
-canonical conversions, the evidence records (an `evidence/` folder's `assets/`,
-and its `verify/` apart from the Markdown report pages) and the Lean project
-apart from `lean/README.md` and the three gate scripts under `lean/scripts/`
-(`audit_selftest.sh`, `gate.sh`, `selftest_digest.sh`, checked by shfmt and
-shellcheck); the Markdown formatter also stays off the problem folders (the
-problem pages and their claim pages), the library, research and theory pages,
-whose LaTeX it would escape, and off the generated claim views. Mutating hook
-coverage uses Git's file list and fails on Git errors, excluding symlinks and
-paths below symlinked directories. It does not use the explicit non-Git fallback
-available to read-only reference/display inspection. The native gate covers the
-accepted native closure, compiler-assumed proofs included: the audit
-re-evaluates every compiler axiom on each run under [[compiler_trust]].
+linter clean, the display gate clean, the library license audit clean (the
+`library licenses` leg), the root Python test suite green, and pre-commit clean
+on every working file the configuration covers. The gate reads the top-level
+`files` and `exclude` patterns of `.pre-commit-config.yaml` and applies them as
+pre-commit does, so the two agree without a hand-kept mirror: the hooks stay off
+the converter's sidecars and canonical conversions, the evidence records (an
+`evidence/` folder's `assets/`, and its `verify/` apart from the Markdown report
+pages) and the Lean project apart from `lean/README.md` and the three gate
+scripts under `lean/scripts/` (`audit_selftest.sh`, `gate.sh`,
+`selftest_digest.sh`, checked by shfmt and shellcheck); the Markdown formatter
+also stays off the problem folders (the problem pages and their claim pages),
+the library, research and theory pages, whose LaTeX it would escape, and off the
+generated claim views. Mutating hook coverage uses Git's file list and fails on
+Git errors, excluding symlinks and paths below symlinked directories. It does
+not use the explicit non-Git fallback available to read-only reference/display
+inspection. The native gate covers the accepted native closure, compiler-assumed
+proofs included: the audit re-evaluates every compiler axiom on each run under
+[[compiler_trust]].
 
 The three wiki roots validate page names by the same rules, `ascii` and
 `identifier` in each root's `.wiki/settings.json` naming block. The mathematics

@@ -82,7 +82,7 @@ m = 1 and Brox's finiteness theorem cited for part (a). The outside inputs
 it consumes are Rhin's irrationality measure of log 3 / log 2 (Lemma 12)
 and the verified range X_0 = 5 · 2^60, taken as the paper cites them.
 
-**Dating.** The Crossref record for the DOI, gives Acta
+**Dating.** The Crossref record for the DOI gives Acta
 Arithmetica 117 (2005), issue 1, pages 51–70, with the year 2005 as its
 only date; the month and day in the page name are placeholders. The page
 is named by the 2005 publication, not by the 2010 version read.

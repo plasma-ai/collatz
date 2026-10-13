@@ -179,7 +179,10 @@ describes: Remark 2 says the floor enters directly only in (b), Remark 3 is
 narrowed to the content that does not mention V and no longer says
 "machine-checked", and the proof's preamble likewise says the floor is used
 directly only in (b) and names it as the statement's literature input with its
-two bridging steps. Consumed rows: none (`depends_on: []`; L25 is a cross-filing,
+two bridging steps. The Barina 2020 PDF and its transcription, which the
+`refutation_review_2/` record examined, have not been held in the repository
+since 2026-10-13, so the pages and file details the record cites are no longer
+reproducible from the tree; the record stands as examined. Consumed rows: none (`depends_on: []`; L25 is a cross-filing,
 not a premise). The earlier record
 [[theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]
 warranted tier 1 for the statement as it stood before 2026-10-07 and warrants no

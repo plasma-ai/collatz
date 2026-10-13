@@ -31,7 +31,7 @@ first-page image of the article read. The catalog identifier is
 `S0025-5718-1995-1270612-0`; its external bibliographic record has not been
 checked as part of this reading.
 
-The canonical PDF is the journal version read, with 16 file pages. The copy's
+The copy read is the journal version, with 16 file pages. The copy's
 URL and retrieval date were not recorded. The copy read was
 `applegate_lagarias_1995_density_bounds_1.pdf`
 (1,344,584 bytes). Page 1 prints "©1995 American Mathematical Society", quoted

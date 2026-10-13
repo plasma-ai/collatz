@@ -274,8 +274,8 @@ context, not consumption.
   hypothesis: an exhaustive bidirectional map from a precisely stated
   class of residual orbit geometries onto signed, indexed, anchored
   windows, carrying lift and anchor across every rung, with the
-  2/3-prime identification. Two port-lane results bear on it, both
-  outside this subtree at tier 0 (they inform, never support). BRICK:
+  2/3-prime identification. Two results outside this subtree bear on
+  it, both at tier 0 (they inform, never support). BRICK:
   the naive identification -- reading H1 depth off the unanchored
   numerator residue/coset -- is refuted with five-conductor witnesses
   ((D,b) = (13,1), (5,1), (7,1), (11,3), (25,9); valuation pairs
@@ -289,10 +289,12 @@ context, not consumption.
   SERVICE: a reading-only cross-rung lift filter (E_{J+1} = top-rung
   lifts filtered by reduction into E_J, exact seed fibers on any (LC)
   spine, machine-certified exhaustively to 2^19 on the transport
-  prefix and on twenty fresh ladders -- the port lane's
-  bare_spine_composition lead on L315's ladder, recorded there at
-  tier 0 and not present in this tree) supplies exactly the
-  lift-carrying step the
+  prefix and on twenty fresh ladders -- filed in this tree as
+  [[theory/spine_potential/L693_bare_spine_fiber_enumeration/_index|L693]],
+  with the bare-spine composition (on the spine L(6)) as
+  [[theory/spine_potential/L694_bare_spine_composition/_index|L694]],
+  both proved at tier 0, informing this hypothesis but not supporting
+  it) supplies exactly the lift-carrying step the
   [[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/_index|rung_transfer_break]]
   lead records the period-reduced transfer as losing. NOT supplied,
   and unchanged as this hypothesis's obligations: window-anchor

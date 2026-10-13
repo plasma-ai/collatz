@@ -219,8 +219,8 @@ distinctness from the author is neither shown nor excluded; the
 description therefore confers no tier, and the row is
 author-recorded at tier 0.  L325, L329, L330 and L335 read tier 1 in
 the live ledger on the refutation reviews filed under their
-`evidence/verify/` (L335 on `refutation_review_2/`; all four read
-tier 1); the four are consumed at
+`evidence/verify/` (L325 on `refutation_review_2/`, L330 and L335 on
+`refutation_review_3/`; all four read tier 1); the four are consumed at
 the standing on their own cards. Two proof-page overstatements the
 verifier isolated are repaired in
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_proof|_proof]] rather
