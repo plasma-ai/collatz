@@ -31,7 +31,7 @@ log|Λ| > −1.4·30^{l+3} l^{4.5} d_L² (1 + log d_L)(1 + log D) A_1 ··· A_l
 
 Mahadi Ddamulira, Florian Luca and Mihaja Rakotomalala, *On a problem of
 Pillai with Fibonacci numbers and powers of 2*,
-[arXiv:1707.07229](https://arxiv.org/abs/1707.07229) [math.NT], version 1,
+[arXiv:1707.07229](https://arxiv.org/abs/1707.07229v1) [math.NT], version 1,
 submitted 22 July 2017 and the only arXiv version (the listing's comment
 reads "11 pages"). The arXiv record gives the journal reference
 "Proceedings Mathematical Sciences, 2017" and the related DOI

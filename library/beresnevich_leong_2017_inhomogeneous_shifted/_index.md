@@ -29,7 +29,7 @@ index in [0, N] minimizing ||n alpha - gamma||, the sum of
 ## Source and access
 
 Victor Beresnevich and Nicol Leong, *Sums of reciprocals and the three distance
-theorem*, [arXiv:1712.03758v1](https://arxiv.org/abs/1712.03758) [math.NT], 11
+theorem*, [arXiv:1712.03758v1](https://arxiv.org/abs/1712.03758v1) [math.NT], 11
 December 2017, 15 pages, the only version; a footnote records EPSRC grant
 EP/J018260/1. The arXiv record carries no journal reference and no DOI, and a
 Crossref bibliographic query on the title and authors returned no matching

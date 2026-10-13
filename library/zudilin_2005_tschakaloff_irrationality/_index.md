@@ -32,7 +32,7 @@ gamma)) - eps} for |b| >= b_0(eps).
 ## Source and access
 
 Wadim Zudilin, *An elementary proof of the irrationality of Tschakaloff
-series*, [arXiv:math/0506086v1](https://arxiv.org/abs/math/0506086)
+series*, [arXiv:math/0506086v1](https://arxiv.org/abs/math/0506086v1)
 [math.NT], 5 June 2005, 5 pages, AMSTeX, the only version; dedicated to
 A. B. Shidlovskii on his 90th birthday. The arXiv record gives the
 journal reference Fundam. Prikl. Mat. **11** (2005), no. 6, 59–64
@@ -41,7 +41,7 @@ journal reference Fundam. Prikl. Mat. **11** (2005), no. 6, 59–64
 [10.1007/s10958-007-0382-0](https://doi.org/10.1007/s10958-007-0382-0)
 (the DOI and the translation's volume and pages confirmed on Crossref;
 the Russian pages rest on the arXiv metadata alone). Inspected copy:
-the arXiv PDF (`https://arxiv.org/pdf/math/0506086`, stamp
+the arXiv PDF (`https://arxiv.org/pdf/math/0506086v1`, stamp
 "arXiv:math/0506086v1 [math.NT] 5 Jun 2005"); page numbers below refer to
 it. Neither journal version was inspected. The copy read was
 `zudilin_2005_tschakaloff_irrationality.pdf`

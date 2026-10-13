@@ -29,12 +29,12 @@ H^{-mu - C_0/sqrt(log H)}, mu = (M - 1)/(1 - M gamma); Archimedean only.
 
 I. Rochev, *New linear independence measures for values of
 q-hypergeometric series*,
-[arXiv:1006.5413v1](https://arxiv.org/abs/1006.5413) [math.NT],
+[arXiv:1006.5413v1](https://arxiv.org/abs/1006.5413v1) [math.NT],
 submitted 28 June 2010, 8 pages, the only version; the arXiv record
 carries no journal reference, and no DOI beyond the arXiv-issued one is
 asserted. The footnote on page 1 records support by RFBR grant
 09-01-00371a. Inspected copy: the arXiv PDF
-(`https://arxiv.org/pdf/1006.5413`, stamp "arXiv:1006.5413v1 [math.NT]
+(`https://arxiv.org/pdf/1006.5413v1`, stamp "arXiv:1006.5413v1 [math.NT]
 28 Jun 2010"); page numbers below refer to it. The copy read was
 `rochev_2010_q_hypergeometric_measures.pdf`
 (131,037 bytes). The arXiv record names arXiv's non-exclusive distribution
