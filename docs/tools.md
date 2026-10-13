@@ -26,7 +26,8 @@ then prefix commands below with `uv run --no-sync` to use that environment.
 Verify the suite with `uv run --no-sync python -m pytest` from the same root.
 The root `pyproject.toml` holds the tooling block: the dependency groups
 (`evidence`, `test`, `lint`, `type`, `docs`, `security`) and the four-worker
-pytest default (`-n 4`). Everything computes with exact integer and
+pytest default (`-n 4`). The block is shared with the sibling repository; change
+it on both sides. Everything computes with exact integer and
 `fractions.Fraction` arithmetic -- no floats anywhere. `tools/README.md`
 documents the package itself; this page records the contracts contributors build
 against.
