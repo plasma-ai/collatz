@@ -10,7 +10,7 @@ We construct a finite translational tile in $\mathbb Z^3$ that admits tilings bu
 
 For subsets $A,F$ of an abelian group $G$, write $A\oplus F=G$ when every element of $G$ has a unique expression $a+f$ with $a\in A$ and $f\in F$. A finite nonempty set $F$ is a *translational tile* if such a set $A$ exists. A tiling is *fully periodic* if $A$ is invariant under a subgroup of finite index in $G$. In $\mathbb R^3$, a bounded measurable set of positive measure tiles by translations when its translates partition space up to null sets; full periodicity means that its translation set is invariant under a lattice of full rank. Throughout this paper, “periodic” means fully periodic.
 
-The periodic tiling conjecture asks whether every translational tile admits a periodic tiling. An explicit Euclidean formulation appears in Lagarias and Wang (1996, 346). Our conclusion in dimension three is the following.
+The periodic tiling conjecture asks whether every translational tile admits a periodic tiling. An explicit Euclidean formulation appears in Lagarias and Wang [7, p. 346]. Our conclusion in dimension three is the following.
 
 **Theorem 1.1**. *There is a finite nonempty set $T\subset\mathbb Z^3$ such that:*
 
@@ -18,9 +18,9 @@ The periodic tiling conjecture asks whether every translational tile admits a pe
 
 2.  *the set $\Omega=T+[0,1]^3$ tiles $\mathbb R^3$ by translations up to null sets, but no such tiling has a translation set invariant under a lattice of full rank in $\mathbb R^3$.*
 
-The distinction between a tile and a particular tiling is essential: a tile may admit both periodic and nonperiodic translation sets. The theorem excludes every periodic translation set for the constructed tile. For lattice tilings, dimension three is the smallest possible dimension for this conclusion. Newman’s finite-state argument shows that the translation set of every tiling of $\mathbb Z$ by a finite tile is periodic (Newman 1977, proof of Theorem 2). Bhattacharya proved that every finite tile of $\mathbb Z^2$ admits a periodic tiling (Bhattacharya 2020, Theorem 1.1). Greenfeld and Tao subsequently gave a quantitative version of the planar result and proved that the translation set of every tiling of $\mathbb Z^2$ by one finite tile is a disjoint union of finitely many sets, each invariant under some nonzero translation (Greenfeld and Tao 2021, Theorems 1.3(i) and 1.5). An earlier planar result of Wijshoff and Leeuwen (1984, Theorem 5.4) concerns polyominoes without holes and produces a tiling whose translation set is a single lattice. The unrestricted finite-tile theorem allows arbitrary disconnected sets and only asks for a finite-index period subgroup. For Euclidean tilings, Dios Pont et al. (2026, Theorem 1.1) prove periodic-tiling existence for rational polygonal sets, including disconnected sets and sets with holes. These positive planar results do not establish the conjecture for arbitrary bounded measurable Euclidean tiles. We use the lattice results only for the least-dimension conclusion above; the Euclidean assertion of Theorem 1.1 is proved directly below.
+The distinction between a tile and a particular tiling is essential: a tile may admit both periodic and nonperiodic translation sets. The theorem excludes every periodic translation set for the constructed tile. For lattice tilings, dimension three is the smallest possible dimension for this conclusion. Newman’s finite-state argument shows that the translation set of every tiling of $\mathbb Z$ by a finite tile is periodic [9, proof of Theorem 2]. Bhattacharya proved that every finite tile of $\mathbb Z^2$ admits a periodic tiling [1, Theorem 1.1]. Greenfeld and Tao subsequently gave a quantitative version of the planar result and proved that the translation set of every tiling of $\mathbb Z^2$ by one finite tile is a disjoint union of finitely many sets, each invariant under some nonzero translation [3, Theorems 1.3(i) and 1.5]. An earlier planar result of Wijshoff and van Leeuwen [10, Theorem 5.4] concerns polyominoes without holes and produces a tiling whose translation set is a single lattice. The unrestricted finite-tile theorem allows arbitrary disconnected sets and only asks for a finite-index period subgroup. For Euclidean tilings, de Dios Pont et al. [2, Theorem 1.1] prove periodic-tiling existence for rational polygonal sets, including disconnected sets and sets with holes. These positive planar results do not establish the conjecture for arbitrary bounded measurable Euclidean tiles. We use the lattice results only for the least-dimension conclusion above; the Euclidean assertion of Theorem 1.1 is proved directly below.
 
-Greenfeld and Tao (2024) disproved the periodic tiling conjecture in sufficiently large dimension. Their construction first produces a tile in $\mathbb Z^2\times G_0$, with $G_0$ a finite abelian $2$-group, by encoding a Sudoku rule with an arithmetic obstruction to periodicity. The present proof follows this general strategy and the $p$-adic Sudoku formulation of Greenfeld and Tao (2025, sec. 4). We also use the idea of combining simultaneous tiling equations into one equation from Greenfeld and Tao (2024, sec. 3). The quotient-to-lattice reduction of Meyerovitch et al. (2025, Theorem 1.1 and Corollary 1.2) explains the relevance of controlling the finite factor: $\mathbb Z^2$ times a finite cyclic group is a quotient of $\mathbb Z^3$.
+Greenfeld and Tao [5] disproved the periodic tiling conjecture in sufficiently large dimension. Their construction first produces a tile in $\mathbb Z^2\times G_0$, with $G_0$ a finite abelian $2$-group, by encoding a Sudoku rule with an arithmetic obstruction to periodicity. The present proof follows this general strategy and the $p$-adic Sudoku formulation of Greenfeld and Tao [6, Section 4]. We also use the idea of combining simultaneous tiling equations into one equation from Greenfeld and Tao [5, Section 3]. The quotient-to-lattice reduction of Meyerovitch et al. [8, Theorem 1.1 and Corollary 1.2] explains the relevance of controlling the finite factor: $\mathbb Z^2$ times a finite cyclic group is a quotient of $\mathbb Z^3$.
 
 Here the Sudoku object is an array $W(n,m)$ over a finite alphabet, with $n$ in a finite interval $I$ of columns and $m\in\mathbb Z$ indexing rows. A finite set of allowed words prescribes the possible samples $(W(n,dn+e))_{n\in I}$ along every integer-slope line. The arithmetic word rule has two features: one such array exists with every column nonconstant, but no array with those properties has a vertical period. We turn these finite word constraints and column conditions into simultaneous tiling equations.
 
@@ -36,7 +36,7 @@ Figure 1 records the two directions maintained by these constructions. The proof
 
 ## A word rule with no vertical period
 
-We begin with a finite word constraint whose solutions on an infinite strip cannot have a vertical period if every column is nonconstant. The constraint is the two-digit $p$-adic Sudoku rule of Greenfeld and Tao (2025, Definition 4.5). The affine-square and rescaling arguments below follow the framework of Greenfeld and Tao (2025, Theorem 4.7, Lemma 4.8, and Section 4.2); we give the complete argument for the particular obstruction needed here.
+We begin with a finite word constraint whose solutions on an infinite strip cannot have a vertical period if every column is nonconstant. The constraint is the two-digit $p$-adic Sudoku rule of Greenfeld and Tao [6, Definition 4.5]. The affine-square and rescaling arguments below follow the framework of Greenfeld and Tao [6, Theorem 4.7, Lemma 4.8, and Section 4.2]; we give the complete argument for the particular obstruction needed here.
 
 Fix a prime $p>200$, and set $$N=p^2,\qquad \Sigma=\mathbb F_p^\times,
     \qquad I=\{0,1,\ldots,N-1\}.$$ When an integer occurs in an expression over $\mathbb F_p$, its residue modulo $p$ is understood.
@@ -104,7 +104,7 @@ For the encoding that follows, parametrize the lines by $x=(x_1,x_2)\in\mathbb Z
 
 ## Encoding symbols in a cyclic finite coordinate
 
-We now express the word constraints by finitely many translational tiling equations on a common unknown set. A symbol will be represented by the dependence of a function on one of its input digits. The present section constructs tests forbidding specified simultaneous dependences; the next section will force enough dependence to obtain an array. Encoding functional constraints by tiling equations is developed in Greenfeld and Tao (2023, secs. 4–8) and Greenfeld and Tao (2024, Theorem 4.1). The issue here is to carry out the required tests with a cyclic finite factor; the graph, dependence, and cycle constructions below supply their exact local forms.
+We now express the word constraints by finitely many translational tiling equations on a common unknown set. A symbol will be represented by the dependence of a function on one of its input digits. The present section constructs tests forbidding specified simultaneous dependences; the next section will force enough dependence to obtain an array. Encoding functional constraints by tiling equations is developed in Greenfeld and Tao [4, Sections 4–8] and Greenfeld and Tao [5, Theorem 4.1]. The issue here is to carry out the required tests with a cyclic finite factor; the graph, dependence, and cycle constructions below supply their exact local forms.
 
 ### Channels and the ambient group
 
@@ -484,7 +484,7 @@ Combining this common solution with the obstruction already proved in Theorem 4.
 
 ## Stacking the system into one tile
 
-We now replace the finite system of Theorem 5.2 by one translational tiling equation. The extra finite coordinate must preserve cyclicity, so we use a fresh prime cyclic group. The argument is a version of the stacking construction in Greenfeld and Tao (2024, Theorem 3.1 and Lemma 3.2), with earlier consolidation results in Greenfeld and Tao (2023, Theorem 1.15 and Section 3). We give the partition and uniqueness arguments in full, choosing a fresh prime to retain the cyclic finite factor.
+We now replace the finite system of Theorem 5.2 by one translational tiling equation. The extra finite coordinate must preserve cyclicity, so we use a fresh prime cyclic group. The argument is a version of the stacking construction in Greenfeld and Tao [5, Theorem 3.1 and Lemma 3.2], with earlier consolidation results in Greenfeld and Tao [4, Theorem 1.15 and Section 3]. We give the partition and uniqueness arguments in full, choosing a fresh prime to retain the cyclic finite factor.
 
 **Lemma 6.1** (A partition with full difference sets). *For every positive integer $s$ and every finite set of primes, there is a prime $q$ outside that set and a partition $$\mathbb Z/q\mathbb Z=E_1\sqcup\cdots\sqcup E_s$$ into nonempty sets satisfying $E_\nu-E_\nu=\mathbb Z/q\mathbb Z$ for every $\nu$.*
 
@@ -514,7 +514,7 @@ Finally, if $B+P=B$ for a finite-index subgroup $P\leq H\times\mathbb Z/q\mathbb
 
 ## Passing to three-dimensional space
 
-It remains to remove the finite coordinate in Theorem 6.3. We construct a finite tile in $\mathbb Z^3$ whose unit-cube thickening also excludes periodic tilings with arbitrary real translation vectors. Quotient-to-lattice reductions are studied by Meyerovitch et al. (2025, Theorem 1.1), building on earlier rigid tile constructions such as Greenfeld and Tao (2023, Lemma 9.3). The need to constrain real translation vectors also appears in the Euclidean reduction of Greenfeld and Tao (2024, Theorem 2.1 and Lemma 2.2). The argument below proves both required statements directly for the same finite tile and its unit-cube thickening.
+It remains to remove the finite coordinate in Theorem 6.3. We construct a finite tile in $\mathbb Z^3$ whose unit-cube thickening also excludes periodic tilings with arbitrary real translation vectors. Quotient-to-lattice reductions are studied by Meyerovitch et al. [8, Theorem 1.1], building on earlier rigid tile constructions such as Greenfeld and Tao [4, Lemma 9.3]. The need to constrain real translation vectors also appears in the Euclidean reduction of Greenfeld and Tao [5, Theorem 2.1 and Lemma 2.2]. The argument below proves both required statements directly for the same finite tile and its unit-cube thickening.
 
 Let $$\pi:\mathbb Z^3\longrightarrow\Gamma,\qquad
  \pi(a_1,a_2,a_3)=(a_1,a_2,a_3\bmod Q),
@@ -622,22 +622,22 @@ We finally descend the exact tiling (7.6) to the quotient. Fix $\gamma\in\Gamma$
 
 ## References
 
-Bhattacharya, Siddhartha. 2020. “Periodicity and Decidability of Tilings of $\mathbb{Z}^2$.” *American Journal of Mathematics* 142 (1): 255–66. <https://doi.org/10.1353/ajm.2020.0006>.
+**[1]** Siddhartha Bhattacharya. Periodicity and decidability of tilings of $\mathbb{Z}^2$. *American Journal of Mathematics*, 142 (1): 255–266, 2020. doi: 10.1353/ajm.2020.0006. URL `https://arxiv.org/abs/1602.05738v1`. Numbered locators refer to arXiv:1602.05738v1.
 
-Dios Pont, Jaume de, Jan Grebík, Rachel Greenfeld, and José Madrid. 2026. “Periodicity and Decidability of Translational Tilings by Rational Polygonal Sets.” *Expositiones Mathematicae* 44 (1): 125620. <https://doi.org/10.1016/j.exmath.2024.125620>.
+**[2]** Jaume de Dios Pont, Jan Grebík, Rachel Greenfeld, and José Madrid. Periodicity and decidability of translational tilings by rational polygonal sets. *Expositiones Mathematicae*, 44 (1): 125620, 2026. doi: 10.1016/j.exmath.2024.125620. URL `https://arxiv.org/abs/2408.02151v2`. Numbered locators refer to arXiv:2408.02151v2.
 
-Greenfeld, Rachel, and Terence Tao. 2021. “The Structure of Translational Tilings in $\mathbb{Z}^d$.” *Discrete Analysis*, ahead of print. <https://doi.org/10.19086/da.28324>.
+**[3]** Rachel Greenfeld and Terence Tao. The structure of translational tilings in $\mathbb{Z}^d$. *Discrete Analysis*, 2021. doi: 10.19086/da.28324. URL `https://arxiv.org/abs/2010.03254v3`. Paper No. 16, 28 pp. Numbered locators refer to arXiv:2010.03254v3.
 
-Greenfeld, Rachel, and Terence Tao. 2023. “Undecidable Translational Tilings with Only Two Tiles, or One Nonabelian Tile.” *Discrete & Computational Geometry* 70 (4): 1652–706. <https://doi.org/10.1007/s00454-022-00426-4>.
+**[4]** Rachel Greenfeld and Terence Tao. Undecidable translational tilings with only two tiles, or one nonabelian tile. *Discrete & Computational Geometry*, 70 (4): 1652–1706, 2023. doi: 10.1007/s00454-022-00426-4. URL `https://arxiv.org/abs/2108.07902v3`. Numbered locators refer to arXiv:2108.07902v3.
 
-Greenfeld, Rachel, and Terence Tao. 2024. “A Counterexample to the Periodic Tiling Conjecture.” *Annals of Mathematics* 200 (1): 301–63. <https://doi.org/10.4007/annals.2024.200.1.5>.
+**[5]** Rachel Greenfeld and Terence Tao. A counterexample to the periodic tiling conjecture. *Annals of Mathematics*, 200 (1): 301–363, 2024. doi: 10.4007/annals.2024.200.1.5. URL `https://arxiv.org/abs/2211.15847v3`. Numbered locators refer to arXiv:2211.15847v3.
 
-Greenfeld, Rachel, and Terence Tao. 2025. “Undecidability of Translational Monotilings.” *Journal of the European Mathematical Society*, ahead of print. <https://doi.org/10.4171/JEMS/1673>.
+**[6]** Rachel Greenfeld and Terence Tao. Undecidability of translational monotilings. *Journal of the European Mathematical Society*, 2025. doi: 10.4171/JEMS/1673. URL `https://arxiv.org/abs/2309.09504v2`. Published online first. Numbered locators refer to arXiv:2309.09504v2.
 
-Lagarias, Jeffrey C., and Yang Wang. 1996. “Tiling the Line with Translates of One Tile.” *Inventiones Mathematicae* 124: 341–65. <https://doi.org/10.1007/s002220050056>.
+**[7]** Jeffrey C. Lagarias and Yang Wang. Tiling the line with translates of one tile. *Inventiones Mathematicae*, 124: 341–365, 1996. doi: 10.1007/s002220050056.
 
-Meyerovitch, Tom, Shrey Sanadhya, and Yaar Solomon. 2025. “A Note on Reduction of Tiling Problems.” *Israel Journal of Mathematics* 267: 421–35. <https://doi.org/10.1007/s11856-025-2716-3>.
+**[8]** Tom Meyerovitch, Shrey Sanadhya, and Yaar Solomon. A note on reduction of tiling problems. *Israel Journal of Mathematics*, 267: 421–435, 2025. doi: 10.1007/s11856-025-2716-3. URL `https://arxiv.org/abs/2211.07140v1`. Numbered locators refer to arXiv:2211.07140v1.
 
-Newman, Donald J. 1977. “Tesselation of Integers.” *Journal of Number Theory* 9 (1): 107–11. <https://doi.org/10.1016/0022-314X(77)90054-3>.
+**[9]** Donald J. Newman. Tesselation of integers. *Journal of Number Theory*, 9 (1): 107–111, 1977. doi: 10.1016/0022-314X(77)90054-3.
 
-Wijshoff, H. A. G., and J. van Leeuwen. 1984. “Arbitrary Versus Periodic Storage Schemes and Tessellations of the Plane Using One Type of Polyomino.” *Information and Control* 62 (1): 1–25. <https://doi.org/10.1016/S0019-9958(84)80007-8>.
+**[10]** H. A. G. Wijshoff and J. van Leeuwen. Arbitrary versus periodic storage schemes and tessellations of the plane using one type of polyomino. *Information and Control*, 62 (1): 1–25, 1984. doi: 10.1016/S0019-9958(84)80007-8.

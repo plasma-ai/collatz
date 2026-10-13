@@ -8,7 +8,7 @@ We prove the bond-percolation nonuniqueness conjecture of Benjamini and Schramm:
 
 ## Introduction
 
-Bernoulli bond percolation on an infinite graph can have two distinct transitions. Infinite open clusters first appear at a critical parameter ${p_c}$; uniqueness begins at a second threshold ${p_u}$. On a nonamenable graph, the expanding geometry can keep infinite clusters apart even after percolation has begun. Benjamini and Schramm conjectured that this mechanism always produces a nonempty nonuniqueness phase when the graph has finitely many vertex orbits (Benjamini and Schramm 1996, Conjecture 6). We prove this conjecture for Bernoulli bond percolation, together with the stronger strict inequality for the $\ell^2$ operator threshold conjectured by Hutchcroft. This is the equivalent $\ell^2$ formulation of his operator-threshold conjecture (Hutchcroft 2019, Proposition 2.3 and Conjecture 6.1).
+Bernoulli bond percolation on an infinite graph can have two distinct transitions. Infinite open clusters first appear at a critical parameter ${p_c}$; uniqueness begins at a second threshold ${p_u}$. On a nonamenable graph, the expanding geometry can keep infinite clusters apart even after percolation has begun. Benjamini and Schramm conjectured that this mechanism always produces a nonempty nonuniqueness phase when the graph has finitely many vertex orbits [9, Conjecture 6]. We prove this conjecture for Bernoulli bond percolation, together with the stronger strict inequality for the $\ell^2$ operator threshold conjectured by Hutchcroft. This is the equivalent $\ell^2$ formulation of his operator-threshold conjecture [19, Proposition 2.3 and Conjecture 6.1].
 
 ### The graph, the thresholds, and the main result
 
@@ -26,11 +26,11 @@ Under $\mathbb P_p$, every unordered edge is independently open with probability
        =\lVert T_{{p_c}}\rVert_{2\to2}<\infty,
  \qquad {p_c}(G)<{p_{2\to 2}}(G)\le{p_u}(G).$$ There exist ${p_c}<p_1<p_2<1$ such that, in the coupling obtained from independent uniform edge labels, almost surely there are infinitely many infinite open clusters simultaneously for every $p\in[p_1,p_2]$.*
 
-The theorem resolves the bond-percolation nonuniqueness conjecture of Benjamini and Schramm positively, and proves Hutchcroft’s stronger operator-threshold conjecture in the same graph class. The bounds and the interval may depend on $G$. The simultaneous conclusion is a consequence of the strict gap, in accordance with the simultaneous phase theorem of Häggström, Peres, and Schonmann (Häggström et al. 1999, Theorem 1.3). We include a direct proof for the compact interval asserted here.
+The theorem resolves the bond-percolation nonuniqueness conjecture of Benjamini and Schramm positively, and proves Hutchcroft’s stronger operator-threshold conjecture in the same graph class. The bounds and the interval may depend on $G$. The simultaneous conclusion is a consequence of the strict gap, in accordance with the simultaneous phase theorem of Häggström, Peres, and Schonmann [16, Theorem 1.3]. We include a direct proof for the compact interval asserted here.
 
 **Corollary 1.2** (Arbitrary Cayley graphs). *Let $\Lambda$ be a nonamenable finitely generated group, and let $S$ be any finite symmetric generating set with the identity removed. For Bernoulli bond percolation on the simple undirected Cayley graph with edges $\{x,xs\}$, $x\in\Lambda$, $s\in S$, the critical connection operator is bounded on counting-measure $\ell^2(\Lambda)$ and $${p_c}<{p_{2\to 2}}\le{p_u}.$$ The simultaneous nonuniqueness interval in Theorem 1.1 exists for every such fixed generating set. At every fixed $p\in({p_c},{p_u})$, there are almost surely infinitely many infinite open clusters.*
 
-*Proof.* Left translations act transitively on this locally finite graph. The graph form of the Følner criterion gives positive isoperimetric constant for every fixed finite generating set of a nonamenable group. Apply Theorem 1.1. The final assertion follows from the phase theorem (Häggström et al. 1999, Theorem 1.3). ◻
+*Proof.* Left translations act transitively on this locally finite graph. The graph form of the Følner criterion gives positive isoperimetric constant for every fixed finite generating set of a nonamenable group. Apply Theorem 1.1. The final assertion follows from the phase theorem [16, Theorem 1.3]. ◻
 
 ### Proof strategy
 
@@ -65,7 +65,7 @@ The operator conclusion gives more than the separation of the two percolation th
     =\sup_{x\in C_v}\mathop{\mathrm{dist}}_{G[p]}(v,x),$$ with values in $[0,\infty]$. Thus the intrinsic radius measures distance along open paths, whereas the extrinsic radius uses the ambient graph.
 
 Say that connection probabilities at $p$ decay exponentially if there are constants $0<A<\infty$ and $a>0$ such that $T_p(x,y)\le A e^{-a\mathop{\mathrm{dist}}_G(x,y)}$ for every $x,y\in V$, and define $${p_{\exp}}(G)=\sup\{p\in[0,1]:
-       \text{connection probabilities at $p$ decay exponentially}\}.$$ This is the exponential-connectivity threshold of (Hutchcroft 2020d, sec. 2). We write $f\asymp g$ in a stated limit when $c g\le f\le Cg$ sufficiently near that limit for some constants $0<c\le C<\infty$.
+       \text{connection probabilities at $p$ decay exponentially}\}.$$ This is the exponential-connectivity threshold of [20, Section 2]. We write $f\asymp g$ in a stated limit when $c g\le f\le Cg$ sufficiently near that limit for some constants $0<c\le C<\infty$.
 
 **Corollary 1.3** (Critical laws and exponential connectivity). *Let $G$ be an infinite connected locally finite quasi-transitive graph with $h_V(G)>0$. For Bernoulli bond percolation on $G$, $$\begin{equation}
 \tag{1.1}
@@ -88,31 +88,31 @@ Say that connection probabilities at $p$ decay exponentially if there are consta
  \qquad\text{for every }x,y\in V.
 \end{equation}$$*
 
-The triangle-condition assertion and the strict inequality ${p_c}<{p_{\exp}}$ verify Conjectures 1.2 and 2.1 of (Hutchcroft 2020d). In particular, exponential connectivity persists at ${p_c}$ and throughout the nonempty interval $({p_c},{p_{2\to 2}})$, even though infinite clusters already exist there. The power laws are applications of earlier conditional theorems: the new input is that the operator condition holds on every graph in the stated class. We give the deduction, including the graph conventions and the distinction between intrinsic and extrinsic radius, in Section 10.
+The triangle-condition assertion and the strict inequality ${p_c}<{p_{\exp}}$ verify Conjectures 1.2 and 2.1 of [20]. In particular, exponential connectivity persists at ${p_c}$ and throughout the nonempty interval $({p_c},{p_{2\to 2}})$, even though infinite clusters already exist there. The power laws are applications of earlier conditional theorems: the new input is that the operator condition holds on every graph in the stated class. We give the deduction, including the graph conventions and the distinction between intrinsic and extrinsic radius, in Section 10.
 
 ### Historical context and the methods used here
 
-The distinction between existence of an infinite cluster and its uniqueness is central to the program initiated by Benjamini and Schramm (Benjamini and Schramm 1996). Their formulation uses almost transitive graphs, meaning the quasi-transitive graphs considered here. Their standing model is site percolation, and they explicitly extend their nonplanar questions to bond percolation on page 72. A regular tree of degree at least three supplies the basic example of separated thresholds. The difficulty is to extract an equally robust separation from nonamenability alone, without a tree structure or an additional geometric hypothesis.
+The distinction between existence of an infinite cluster and its uniqueness is central to the program initiated by Benjamini and Schramm [9]. Their formulation uses almost transitive graphs, meaning the quasi-transitive graphs considered here. Their standing model is site percolation, and they explicitly extend their nonplanar questions to bond percolation on page 72. A regular tree of degree at least three supplies the basic example of separated thresholds. The difficulty is to extract an equally robust separation from nonamenability alone, without a tree structure or an additional geometric hypothesis.
 
-Several earlier results identify additional geometry that guarantees nonuniqueness. Benjamini and Schramm proved $0<{p_c}<{p_u}<1$ for one-ended nonamenable transitive planar graphs, for both bond and site percolation (Benjamini and Schramm 2001, Theorem 1.1). Their result followed Lalley’s work on site percolation on canonical graphs of cocompact Fuchsian groups (Lalley 1998). Schonmann established multiple phase transitions in a quantitatively highly nonamenable regime (Schonmann 2001). Nachmias and Peres proved nonuniqueness and triangle estimates for nonamenable transitive graphs of sufficiently large girth relative to their spectral radius (Nachmias and Peres 2012). These results explain the usefulness of geometric separation and random-walk decay, while imposing conditions beyond nonamenability.
+Several earlier results identify additional geometry that guarantees nonuniqueness. Benjamini and Schramm proved $0<{p_c}<{p_u}<1$ for one-ended nonamenable transitive planar graphs, for both bond and site percolation [10, Theorem 1.1]. Their result followed Lalley’s work on site percolation on canonical graphs of cocompact Fuchsian groups [30]. Schonmann established multiple phase transitions in a quantitatively highly nonamenable regime [37]. Nachmias and Peres proved nonuniqueness and triangle estimates for nonamenable transitive graphs of sufficiently large girth relative to their spectral radius [33]. These results explain the usefulness of geometric separation and random-walk decay, while imposing conditions beyond nonamenability.
 
-A different approach uses harmonic functions of finite Dirichlet energy. Gaboriau proved ${p_c}<{p_u}$ for unimodular transitive graphs admitting a nonconstant harmonic Dirichlet function, using $\ell^2$ Betti numbers, and extended the argument to quasi-transitive graphs (Gaboriau 2005, Theorem 0.6 and Section 5). This supplies a further class in which nonuniqueness follows from a hypothesis stronger than nonamenability alone.
+A different approach uses harmonic functions of finite Dirichlet energy. Gaboriau proved ${p_c}<{p_u}$ for unimodular transitive graphs admitting a nonconstant harmonic Dirichlet function, using $\ell^2$ Betti numbers, and extended the argument to quasi-transitive graphs [14, Theorem 0.6 and Section 5]. This supplies a further class in which nonuniqueness follows from a hypothesis stronger than nonamenability alone.
 
-For Cayley graphs, the quantifier over generating sets is significant. Pak and Smirnova-Nagnibeda proved nonuniqueness for a suitable generating multiset (Pak and Smirnova-Nagnibeda 2000). Thom proved that a suitable ordinary finite symmetric generating set exists (Thom 2015, Corollary 8). These results permit a choice of generators; Corollary 1.2 treats an arbitrary prescribed generating set. The quasi-transitive theorem also permits several vertex orbits and nontrivial vertex stabilizers, for which group coordinates are not available.
+For Cayley graphs, the quantifier over generating sets is significant. Pak and Smirnova-Nagnibeda proved nonuniqueness for a suitable generating multiset [35]. Thom proved that a suitable ordinary finite symmetric generating set exists [38, Corollary 8]. These results permit a choice of generators; Corollary 1.2 treats an arbitrary prescribed generating set. The quasi-transitive theorem also permits several vertex orbits and nontrivial vertex stabilizers, for which group coordinates are not available.
 
-Critical nonpercolation is a separate established input. Benjamini, Lyons, Peres, and Schramm proved that critical percolation on every nonamenable Cayley graph has no infinite clusters, and explained the extension to unimodular quasi-transitive graphs (Benjamini et al. 1999a, Theorem 1.1 and Section 2). Hutchcroft established this conclusion on every connected locally finite quasi-transitive graph of exponential growth (Hutchcroft 2016, Theorem 1.2). Positive isoperimetry implies exponential growth, so the latter theorem gives the finite critical clusters on which our local constructions operate.
+Critical nonpercolation is a separate established input. Benjamini, Lyons, Peres, and Schramm proved that critical percolation on every nonamenable Cayley graph has no infinite clusters, and explained the extension to unimodular quasi-transitive graphs [7, Theorem 1.1 and Section 2]. Hutchcroft established this conclusion on every connected locally finite quasi-transitive graph of exponential growth [18, Theorem 1.2]. Positive isoperimetry implies exponential growth, so the latter theorem gives the finite critical clusters on which our local constructions operate.
 
-The behavior of infinite clusters in a common coupling has its own history. Häggström and Peres proved uniqueness monotonicity and simultaneous phase statements under unimodularity (Häggström and Peres 1999). Schonmann established stability and uniqueness monotonicity for all quasi-transitive graphs (Schonmann 1999). Häggström, Peres, and Schonmann then proved simultaneous phase counts away from the two threshold values in that generality (Häggström et al. 1999, Theorem 1.3). These results identify the probabilistic consequences of a strict threshold gap; establishing that gap is the task here.
+The behavior of infinite clusters in a common coupling has its own history. Häggström and Peres proved uniqueness monotonicity and simultaneous phase statements under unimodularity [15]. Schonmann established stability and uniqueness monotonicity for all quasi-transitive graphs [36]. Häggström, Peres, and Schonmann then proved simultaneous phase counts away from the two threshold values in that generality [16, Theorem 1.3]. These results identify the probabilistic consequences of a strict threshold gap; establishing that gap is the task here.
 
-Hutchcroft introduced and developed the operator-threshold framework used here, proved ${p_c}<{p_{2\to 2}}$ for nonamenable Gromov hyperbolic quasi-transitive graphs, and proved it for graphs admitting a quasi-transitive nonunimodular automorphism group (Hutchcroft 2019, sec. 2 and Theorems 2.1 and 2.9). The nonunimodular result builds on his tilted approach to nonuniqueness and mean-field criticality (Hutchcroft 2020c, Theorem 1.2); the stronger operator form used here is Theorem 2.9 of (Hutchcroft 2019). Choi and Seo subsequently obtained nonuniqueness and the triangle condition for every Cayley graph of a finitely generated acylindrically hyperbolic group by extending Hutchcroft’s geometric criteria (Choi and Seo 2025, Theorems A and B). The nonunimodular theorem is used directly in our reduction. The new argument therefore concerns a unimodular action. Its averaging over vertex types uses the inverse stabilizer-volume weights from the mass-transport theory of Benjamini, Lyons, Peres, and Schramm (Benjamini et al. 1999b, Corollary 3.5). The corresponding root law and operator trace fit the general framework of Aldous and Lyons (Aldous and Lyons 2007, Theorem 3.1 and Section 5). We prove the specific transport and trace identities needed below.
+Hutchcroft introduced and developed the operator-threshold framework used here, proved ${p_c}<{p_{2\to 2}}$ for nonamenable Gromov hyperbolic quasi-transitive graphs, and proved it for graphs admitting a quasi-transitive nonunimodular automorphism group [19, Section 2 and Theorems 2.1 and 2.9]. The nonunimodular result builds on his tilted approach to nonuniqueness and mean-field criticality [23, Theorem 1.2]; the stronger operator form used here is Theorem 2.9 of [19]. Choi and Seo subsequently obtained nonuniqueness and the triangle condition for every Cayley graph of a finitely generated acylindrically hyperbolic group by extending Hutchcroft’s geometric criteria [11, Theorems A and B]. The nonunimodular theorem is used directly in our reduction. The new argument therefore concerns a unimodular action. Its averaging over vertex types uses the inverse stabilizer-volume weights from the mass-transport theory of Benjamini, Lyons, Peres, and Schramm [8, Corollary 3.5]. The corresponding root law and operator trace fit the general framework of Aldous and Lyons [4, Theorem 3.1 and Section 5]. We prove the specific transport and trace identities needed below.
 
-Hutchcroft developed the critical and supercritical consequences of the operator condition in (Hutchcroft 2020d). His Theorem 2.2 compares the operator and exponential-connectivity thresholds, and his Theorem 3.1 gives the critical extrinsic-radius law under the strict operator gap. The critical intrinsic-radius upper bound has its origin in the lattice theorem of Kozma and Nachmias (Kozma and Nachmias 2009, Theorem 1.2(ii)). Hutchcroft’s later finite-cluster theorem supplies both radius estimates in the quasi-transitive setting under the operator condition (Hutchcroft 2022b, Theorem 1.2). These are the conditional geometric results applied in Section 10. The upper comparison ${p_{2\to 2}}\le{p_u}$ can be an equality. Hutchcroft and Pan proved ${p_{2\to 2}}={p_u}$ for the Cartesian product of a regular tree of degree at least three with an infinite amenable Cayley graph (Hutchcroft and Pan 2024, Theorem 1.2). Thus the strict lower comparison established here is compatible with a sharp upper endpoint.
+Hutchcroft developed the critical and supercritical consequences of the operator condition in [20]. His Theorem 2.2 compares the operator and exponential-connectivity thresholds, and his Theorem 3.1 gives the critical extrinsic-radius law under the strict operator gap. The critical intrinsic-radius upper bound has its origin in the lattice theorem of Kozma and Nachmias [29, Theorem 1.2(ii)]. Hutchcroft’s later finite-cluster theorem supplies both radius estimates in the quasi-transitive setting under the operator condition [26, Theorem 1.2]. These are the conditional geometric results applied in Section 10. The upper comparison ${p_{2\to 2}}\le{p_u}$ can be an equality. Hutchcroft and Pan proved ${p_{2\to 2}}={p_u}$ for the Cartesian product of a regular tree of degree at least three with an infinite amenable Cayley graph [27, Theorem 1.2]. Thus the strict lower comparison established here is compatible with a sharp upper endpoint.
 
-Our probabilistic estimates use Harris’s association inequality and the van den Berg–Kesten inequality for disjoint open witnesses (Harris 1960; Berg and Kesten 1985). Subcritical susceptibility finiteness is obtained by adapting the finite-set sharpness argument of Duminil-Copin and Tassion (Duminil-Copin and Tassion 2016, sec. 1) to finitely many vertex types. Sharpness originates in the independent work of Aizenman–Barsky and Menshikov (Aizenman and Barsky 1987; Menshikov 1986); Antunović and Veselić proved the full quasi-transitive susceptibility and exponential-tail statements (Antunović and Veselić 2008). The subsequent conversion of critical cluster-size estimates into near-critical susceptibility estimates uses independent vertex marks and a decision-tree covariance inequality of O’Donnell, Saks, Schramm, and Servedio (O’Donnell et al. 2005, sec. 3.3, Equation (6)). This is the same critical-tail-to-susceptibility principle developed by Hutchcroft (Hutchcroft 2020b, Theorem 1.1); we give the needed proof uniformly over vertex types and induced domains. The sprinkling comparison that finally opens an interval above ${p_c}$ is the connection-operator expansion of (Hutchcroft 2019, Lemma 2.4), also proved here.
+Our probabilistic estimates use Harris’s association inequality and the van den Berg–Kesten inequality for disjoint open witnesses [17, 39]. Subcritical susceptibility finiteness is obtained by adapting the finite-set sharpness argument of Duminil-Copin and Tassion [13, Section 1] to finitely many vertex types. Sharpness originates in the independent work of Aizenman–Barsky and Menshikov [1, 32]; Antunović and Veselić proved the full quasi-transitive susceptibility and exponential-tail statements [5]. The subsequent conversion of critical cluster-size estimates into near-critical susceptibility estimates uses independent vertex marks and a decision-tree covariance inequality of O’Donnell, Saks, Schramm, and Servedio [34, Section 3.3, Equation (6)]. This is the same critical-tail-to-susceptibility principle developed by Hutchcroft [22, Theorem 1.1]; we give the needed proof uniformly over vertex types and induced domains. The sprinkling comparison that finally opens an interval above ${p_c}$ is the connection-operator expansion of [19, Lemma 2.4], also proved here.
 
-The contact estimates also have a close methodological antecedent in Hutchcroft’s two-ghost inequalities and their critical-tail refinements (Hutchcroft 2020a, 2021). Those arguments use independent marks, cluster exploration, and centered edge scores, following the fluctuation method of Aizenman, Kesten, and Newman (Aizenman et al. 1987). Here we compare a full-cluster exploration with an exploration in a deleted domain to control the number of closed contacts between two clusters. The triangle diagram and positive connection matrix belong to the tree-graph framework of Aizenman and Newman (Aizenman and Newman 1984); the triangle-condition work of Barsky–Aizenman and the subsequent quantitative development by Hutchcroft provide further context (Barsky and Aizenman 1991; Hutchcroft 2022a). Our required subpower trace bound and its use in the corridor comparison are proved below.
+The contact estimates also have a close methodological antecedent in Hutchcroft’s two-ghost inequalities and their critical-tail refinements [21, 24]. Those arguments use independent marks, cluster exploration, and centered edge scores, following the fluctuation method of Aizenman, Kesten, and Newman [2]. Here we compare a full-cluster exploration with an exploration in a deleted domain to control the number of closed contacts between two clusters. The triangle diagram and positive connection matrix belong to the tree-graph framework of Aizenman and Newman [3]; the triangle-condition work of Barsky–Aizenman and the subsequent quantitative development by Hutchcroft provide further context [6, 25]. Our required subpower trace bound and its use in the corridor comparison are proved below.
 
-Finite modifications that join separated clusters, create pivotal edges, and control the multiplicity of their preimages already appear in Kozma’s work on products of trees (Kozma 2011, sec. 1.4 and Lemmas 7–11). Our local endpoint maps exchange finite pieces between independent percolation fields; the deletion-uniform bridge bounds and paired inverse estimate needed for these exchanges are proved here. Together with the deformation that penalizes forced pivotal corridors, these maps let us compare the spreading of a connection kernel in $\ell^2$ with the total mass of its rows. Both constructions are formulated through covariant kernels on vertex orbits.
+Finite modifications that join separated clusters, create pivotal edges, and control the multiplicity of their preimages already appear in Kozma’s work on products of trees [28, Section 1.4 and Lemmas 7–11]. Our local endpoint maps exchange finite pieces between independent percolation fields; the deletion-uniform bridge bounds and paired inverse estimate needed for these exchanges are proved here. Together with the deformation that penalizes forced pivotal corridors, these maps let us compare the spreading of a connection kernel in $\ell^2$ with the total mass of its rows. Both constructions are formulated through covariant kernels on vertex orbits.
 
 ## Preliminaries and the unimodular reduction
 
@@ -137,11 +137,11 @@ We henceforth assume that $G$ is simple and fix an integer $d$ bounding its degr
 *Proof.* There are at most $d^n$ length-$n$ paths from a fixed vertex, so no infinite cluster exists when $pd<1$. For the opposite bound, the number of connected vertex sets of size $n$ containing a fixed vertex is at most $d^{2n}$: choose a deterministic spanning tree of each set and encode it by a traversal of length $2n-2$. If such a set is the root cluster, all its boundary edges are closed. Consequently $$\mathbb P_p(|C_x|<\infty)
  \le \sum_{n\ge1}d^{2n}(1-p)^{\iota n}<1$$ when $p$ is sufficiently close to $1$.
 
-For every graph-distance ball, $$|B(x,r+1)|\ge(1+h_V(G))|B(x,r)|,$$ so $G$ has exponential growth. Hutchcroft’s critical-finiteness theorem for connected locally finite quasi-transitive graphs of exponential growth (Hutchcroft 2016, Theorem 1.2) therefore applies to bond percolation on $G$. Countability gives simultaneous finiteness at all vertices. Every cluster in a restricted configuration is contained in a full-graph cluster, proving the last assertion. ◻
+For every graph-distance ball, $$|B(x,r+1)|\ge(1+h_V(G))|B(x,r)|,$$ so $G$ has exponential growth. Hutchcroft’s critical-finiteness theorem for connected locally finite quasi-transitive graphs of exponential growth [18, Theorem 1.2] therefore applies to bond percolation on $G$. Countability gives simultaneous finiteness at all vertices. Every cluster in a restricted configuration is contained in a full-graph cluster, proving the last assertion. ◻
 
 ### Product inequalities and operator bounds
 
-The first two assertions below are Harris’s association inequality (Harris 1960) and the van den Berg–Kesten (BK) inequality (Berg and Kesten 1985). We include the product-measure proofs.
+The first two assertions below are Harris’s association inequality [17] and the van den Berg–Kesten (BK) inequality [39]. We include the product-measure proofs.
 
 **Lemma 2.3** (Association, disjoint witnesses, and the tree bound). *Increasing nonnegative functions of independent percolation bits have nonnegative covariance. If increasing events have disjoint finite open witnesses, their joint disjoint-occurrence probability is at most the product of their probabilities. In particular, for all $x,y,z$, $$\begin{equation}
 \tag{2.1}
@@ -156,7 +156,7 @@ Here is a finite-product proof of the disjoint-witness inequality. For two incre
 
 On $\{x\leftrightarrow y,\ x\leftrightarrow z\}$, take a finite open tree joining the three vertices. Its branch vertex $w$ supplies three edge-disjoint paths to $x,y,z$, with zero-length paths permitted. A union bound over $w$, followed by the disjoint-witness inequality, gives (2.1). ◻
 
-The tree bound is the three-terminal instance of the tree-diagram method of Aizenman and Newman (Aizenman and Newman 1984). We repeatedly use two elementary kernel facts. If $|A(x,y)|\le B(x,y)$ and $B$ is a nonnegative bounded kernel, then $\lVert A\rVert\le\lVert B\rVert$: test the bilinear form against absolute values of finitely supported vectors. If all row sums and column sums of $B$ are at most $b$, then $\lVert B\rVert\le b$, by Cauchy–Schwarz with the weights $B(x,y)$.
+The tree bound is the three-terminal instance of the tree-diagram method of Aizenman and Newman [3]. We repeatedly use two elementary kernel facts. If $|A(x,y)|\le B(x,y)$ and $B$ is a nonnegative bounded kernel, then $\lVert A\rVert\le\lVert B\rVert$: test the bilinear form against absolute values of finitely supported vectors. If all row sums and column sums of $B$ are at most $b$, then $\lVert B\rVert\le b$, by Cauchy–Schwarz with the weights $B(x,y)$.
 
 **Lemma 2.4** (The operator threshold precedes uniqueness). *For every quasi-transitive graph under consideration, ${p_{2\to 2}}\le{p_u}$.*
 
@@ -164,7 +164,7 @@ The tree bound is the three-terminal instance of the tree-diagram method of Aize
 
 **Proposition 2.5** (Reduction to a unimodular action). *If $\mathop{\mathrm{Aut}}(G)$ is nonunimodular, then ${p_c}<{p_{2\to 2}}\le{p_u}$ and $T_{p_c}$ is bounded. For the proof of the operator gap it therefore remains to treat the case in which $\Gamma=\mathop{\mathrm{Aut}}(G)$ is unimodular.*
 
-*Proof.* Give $\mathop{\mathrm{Aut}}(G)$ the topology of pointwise convergence on vertices. Vertex stabilizers are open and compact: restrictions to successive finite balls give the usual diagonal compactness argument. Thus $\mathop{\mathrm{Aut}}(G)$ is a locally compact group. If it is nonunimodular, its quasi-transitive action satisfies the hypotheses of (Hutchcroft 2019, Theorem 2.9), which gives ${p_c}<p_{q\to q}$ for every $1<q<\infty$. Take $q=2$ and apply Lemma 2.4. A bounded kernel at any parameter strictly between ${p_c}$ and ${p_{2\to 2}}$ dominates $T_{p_c}$, proving its boundedness. This cited theorem requires a quasi-transitive nonunimodular automorphism subgroup; hyperbolicity is not among its hypotheses. ◻
+*Proof.* Give $\mathop{\mathrm{Aut}}(G)$ the topology of pointwise convergence on vertices. Vertex stabilizers are open and compact: restrictions to successive finite balls give the usual diagonal compactness argument. Thus $\mathop{\mathrm{Aut}}(G)$ is a locally compact group. If it is nonunimodular, its quasi-transitive action satisfies the hypotheses of [19, Theorem 2.9], which gives ${p_c}<p_{q\to q}$ for every $1<q<\infty$. Take $q=2$ and apply Lemma 2.4. A bounded kernel at any parameter strictly between ${p_c}$ and ${p_{2\to 2}}$ dominates $T_{p_c}$, proving its boundedness. This cited theorem requires a quasi-transitive nonunimodular automorphism subgroup; hyperbolicity is not among its hypotheses. ◻
 
 The remaining assertion, proved in Section 9, is the principal new estimate.
 
@@ -172,7 +172,7 @@ The remaining assertion, proved in Section 9, is the principal new estimate.
 
 ### Averaging over types and a finite trace
 
-The inverse stabilizer-volume weights below give the quasi-transitive mass-transport principle of (Benjamini et al. 1999b, Corollary 3.5); see also (Aldous and Lyons 2007, Theorem 3.1) and (Lyons and Peres 2016, Corollary 8.11 and Section 8.2).
+The inverse stabilizer-volume weights below give the quasi-transitive mass-transport principle of [8, Corollary 3.5]; see also [4, Theorem 3.1] and [31, Corollary 8.11 and Section 8.2].
 
 For the rest of the main argument assume that $\Gamma$ is unimodular. Let $O_1,\ldots,O_{h_0}$ be its vertex orbits, with representatives $o_1,\ldots,o_{h_0}$. Fix a Haar measure on $\Gamma$, and set $$\sigma_i=
  \frac{\operatorname{vol}(\Gamma_{o_i})^{-1}}
@@ -189,7 +189,7 @@ For the rest of the main argument assume that $\Gamma$ is unimodular. Let $O_1,\
 *Proof.* Decompose the ordered pairs into $\Gamma$-orbits. For one such orbit, represented by $(x,y)$ of types $i,j$, its number of pairs with first coordinate $x$ is $$\frac{\operatorname{vol}(\Gamma_x)}
  {\operatorname{vol}(\Gamma_x\cap\Gamma_y)},$$ and its number with second coordinate $y$ is the same expression with $\Gamma_y$ in the numerator. Unimodularity makes the volumes of conjugate compact subgroups equal. Multiplication by $\sigma_i$ and $\sigma_j$ therefore gives the same contribution. Summing proves (2.2); Tonelli’s theorem handles nonnegative infinite sums. Take expectations for random masses, and use absolute convergence for signed or complex ones. Supporting the mass on one orbit cancels its positive type weight, giving the final assertion. ◻
 
-The diagonal average gives a normalized trace even though $V$ is infinite. This is the invariant-operator trace discussed in (Aldous and Lyons 2007, sec. 5); we verify its precise form here.
+The diagonal average gives a normalized trace even though $V$ is infinite. This is the invariant-operator trace discussed in [4, Section 5]; we verify its precise form here.
 
 **Lemma 2.8** (The invariant trace). *For a bounded invariant operator $S$, define $\mathop{\mathrm{tr}}S=[S(o,o)]$. This is a positive normalized trace: $\mathop{\mathrm{tr}}I=1$ and $\mathop{\mathrm{tr}}(AB)=\mathop{\mathrm{tr}}(BA)$ for bounded invariant $A,B$. If $A$ is positive semidefinite, invariant, and bounded, and $B=B^*$ is invariant and bounded, then $$|\mathop{\mathrm{tr}}(BA)|\le\lVert B\rVert\,\mathop{\mathrm{tr}}A,
  \qquad A(x,x)\le c_\sigma\mathop{\mathrm{tr}}A.$$*
@@ -200,7 +200,7 @@ The diagonal average gives a normalized trace even though $V$ is infinite. This 
 
 ### A symmetric walk with a spectral gap
 
-We use a symmetric lazy version of the walk so that counting measure is reversible even when degrees differ between vertex types. The spectral estimate below is the discrete Cheeger argument; see (Dodziuk 1984) for its isoperimetric background. Define $$P(x,y)=\frac1{2d}\quad(x\sim y),\qquad
+We use a symmetric lazy version of the walk so that counting measure is reversible even when degrees differ between vertex types. The spectral estimate below is the discrete Cheeger argument; see [12] for its isoperimetric background. Define $$P(x,y)=\frac1{2d}\quad(x\sim y),\qquad
  P(x,x)=1-\frac{\deg(x)}{2d},$$ with all other entries zero.
 
 **Lemma 2.9** (Walk and type chain). *The kernel $P$ is positive semidefinite and $$\begin{equation}
@@ -226,7 +226,7 @@ Set $$\chi_x(p)=\mathbb E_p|C_x|,\qquad
 **Lemma 2.10** (Subcritical finiteness and type comparison). *For $p<{p_c}$, $\chi_{\max}(p)<\infty$ and $$\sup_x\mathbb E_p s_x^2\le\chi_{\max}(p)^3,
  \qquad \chi_{\max}(p)\le c_\sigma\chi(p).$$ There is $c>0$, depending only on $G$, such that $\chi_x(p)\ge c\chi(p)$ for every $x$ and ${p_c}/2\le p<{p_c}$. The operator $T_p$ is symmetric, positive semidefinite, and bounded with $\lVert T_p\rVert\le\chi_{\max}(p)$.*
 
-*Proof.* Susceptibility finiteness on quasi-transitive graphs is established in (Antunović and Veselić 2008, Theorem 2), following the sharpness work of Aizenman–Barsky and Menshikov (Aizenman and Barsky 1987; Menshikov 1986). We give a proof by adapting the finite-set criterion of Duminil-Copin and Tassion (Duminil-Copin and Tassion 2016, sec. 1) to the finitely many vertex types. For a finite set $S\ni x$, put $$\varphi_p(x,S)=p\sum_{\substack{a\sim b\\a\in S, b\notin S}}
+*Proof.* Susceptibility finiteness on quasi-transitive graphs is established in [5, Theorem 2], following the sharpness work of Aizenman–Barsky and Menshikov [1, 32]. We give a proof by adapting the finite-set criterion of Duminil-Copin and Tassion [13, Section 1] to the finitely many vertex types. For a finite set $S\ni x$, put $$\varphi_p(x,S)=p\sum_{\substack{a\sim b\\a\in S, b\notin S}}
                  \mathbb P_p(x\leftrightarrow a\text{ in }S),$$ and let $p_*$ be the supremum of parameters for which every vertex has such an $S$ with $\varphi_p(x,S)<1$. This set of parameters is downward closed. If $p<p_*$, choose a qualifying larger parameter; finitely many orbit representatives then supply translated test sets with a common size bound $L$ and costs at $p$ bounded by $a<1$.
 
 For a finite induced domain $\Lambda$, let $H_\Lambda$ be its largest susceptibility. A simple open path from $x\in\Lambda$ to a vertex outside its test set $S$ has a first exit edge from $S$. Its prefix inside $S$, that edge, and its remaining leg have disjoint witnesses. The disjoint-witness inequality gives $$\mathbb E_p|C_x^\Lambda|\le L+\varphi_p(x,S)H_\Lambda
@@ -258,7 +258,7 @@ Fix a compact parameter interval contained in $(0,p_1]$ with $p_1<{p_c}$. The su
 
 For each representative $o_i$, its row is thus the integral of an $\ell^1(V)$-valued integrand dominated coordinatewise by the fixed summable row of $(1-p_1)^{-1}T_{p_1}\mathop{\mathrm{Adj}}T_{p_1}$. Lebesgue differentiation gives row differentiation in $\ell^1$ almost everywhere. One can see this directly by differentiating a finite set of coordinates and bounding the remaining tails by the same summable majorant. There are finitely many row types. Invariance, symmetry, and the row/column sum bound consequently upgrade these statements to local absolute continuity and differentiation in operator norm. Summing the first identity over $y$ and then applying (2.2) to move the root from $x$ to $a$ gives the second identity. All sums are justified by the same domination. ◻
 
-The next connection-operator comparison is (Hutchcroft 2019, Lemma 2.4). We include the argument because it is used both before and after the critical bound is proved.
+The next connection-operator comparison is [19, Lemma 2.4]. We include the argument because it is used both before and after the critical bound is proved.
 
 **Lemma 2.12** (Sprinkling). *For $0\le p,a\le1$, $$\begin{equation}
 \tag{2.5}
@@ -283,7 +283,7 @@ Fix $0<\epsilon<1/2$ and set $s=1/2+\epsilon$. A finite open cluster $C$ with $|
  \le e^{-M^\epsilon}.
 \end{equation}$$ The event that a cluster has size at most $M$ and is good for cap $M$ is determined by the percolation bits in a deterministic finite-radius ball about its root.*
 
-We prove the proposition through a marked-cluster estimate. Independent vertex marks, often called a ghost field, are a standard device in percolation differential inequalities (Aizenman and Barsky 1987). The exploration-score method is closely related to that used for the two-ghost inequality in (Hutchcroft 2020a, sec. 3); the deletion-uniform estimate below requires the additional inverse comparison at the end of this section. In a deterministic induced domain $D$ containing $x$, mark vertices independently with probability $h\in(0,1/2]$, independently of the edges. Let $E=E(D,x,h)$ be the event that $C_x^D$ contains a mark. An edge is pivotal for $E$ if changing its state changes $\mathbf 1_E$, with the marks held fixed. Let $D_p$ denote the number of open pivotal edges; this notation is confined to the present section and the percolation parameter is $p={p_c}$.
+We prove the proposition through a marked-cluster estimate. Independent vertex marks, often called a ghost field, are a standard device in percolation differential inequalities [1]. The exploration-score method is closely related to that used for the two-ghost inequality in [21, Section 3]; the deletion-uniform estimate below requires the additional inverse comparison at the end of this section. In a deterministic induced domain $D$ containing $x$, mark vertices independently with probability $h\in(0,1/2]$, independently of the edges. Let $E=E(D,x,h)$ be the event that $C_x^D$ contains a mark. An edge is pivotal for $E$ if changing its state changes $\mathbf 1_E$, with the marks held fixed. Let $D_p$ denote the number of open pivotal edges; this notation is confined to the present section and the percolation parameter is $p={p_c}$.
 
 **Lemma 3.3** (Marked pivotal moments). *There is a constant $C$, depending only on $d$ and ${p_c}$, such that, with $A_h=C\sqrt{\log(1/h)/h}\ge1$, for every induced domain $D$, every $x\in D$, every integer $i\ge0$, and every $r\ge0$, $$\begin{equation}
 \tag{3.2}
@@ -620,7 +620,7 @@ We transfer this bound to a critical tail by an explicit comparison of explorati
  \tag{5.8}
 \end{equation}$$ Choose $\gamma$ small and then $b$ large enough that $$\theta=(1-1/b)\left(1-\frac1{2(1-\gamma)}\right)>\alpha,$$ where $\alpha$ is the exponent in (4.1). For all sufficiently large $N$, (5.7) applies to the chosen $p$; the uniform type comparison and (5.8) give $\mathbb P_{{p_c}}(s_v\ge N)\le C N^{-\theta}$. Summing $((N+1)^\alpha-N^\alpha)\mathbb P_{{p_c}}(s_v>N)$ proves a uniform finite $\alpha$th moment, contrary to (4.1). This establishes (5.3) for every $0<\alpha<1/2$. ◻
 
-The next argument uses these moments without the temporary divergence assumption. The conversion from a critical volume tail to a susceptibility estimate is the principle established in (Hutchcroft 2020b, Theorem 1.1) for transitive graphs. We prove the version needed here with constants uniform over the finitely many vertex types. We include the covariance form of the O’Donnell–Saks–Schramm–Servedio inequality (O’Donnell et al. 2005, sec. 3.3, Equation (6)), in the form needed for all vertex types and all finite domains.
+The next argument uses these moments without the temporary divergence assumption. The conversion from a critical volume tail to a susceptibility estimate is the principle established in [22, Theorem 1.1] for transitive graphs. We prove the version needed here with constants uniform over the finitely many vertex types. We include the covariance form of the O’Donnell–Saks–Schramm–Servedio inequality [34, Section 3.3, Equation (6)], in the form needed for all vertex types and all finite domains.
 
 **Lemma 5.4** (A decision-tree covariance bound). *Let $X$ have a finite product law, let $0\le g\le1$, and let an algorithm determine $g(X)$ by querying coordinates without repetition. Write $\delta_i$ for the probability that it queries coordinate $i$, and let $X^{(i)}$ replace just that coordinate by an independent copy. For every real function $f$ on the product space, $$\begin{equation}
  \lvert\mathop{\mathrm{Cov}}(f(X),g(X))\rvert
@@ -654,7 +654,7 @@ Put $\delta={p_c}-p$. The function $x^{-a}e^{-c_a\delta x^a}$ is decreasing on $
 
 For $p<{p_c}$ write $$T=T_p,\qquad m_p=\lVert T_p\rVert,\qquad a_j=\mathop{\mathrm{tr}}(T^j).$$ The quantity $a_3$ is the type average of the triangle diagram. We will prove that it grows more slowly than any prescribed positive power of $({p_c}-p)^{-1}$.
 
-Triangle diagrams and positive connection matrices are classical components of the tree-graph method of Aizenman and Newman (Aizenman and Newman 1984); quantitative relations between triangle diagrams and susceptibility are developed in (Hutchcroft 2022a). The closed-contact estimate below is related to the exploration-score and critical-tail refinements of the two-ghost method (Hutchcroft 2020a, 2021). We prove the specific contact and trace bounds used here.
+Triangle diagrams and positive connection matrices are classical components of the tree-graph method of Aizenman and Newman [3]; quantitative relations between triangle diagrams and susceptibility are developed in [25]. The closed-contact estimate below is related to the exploration-score and critical-tail refinements of the two-ghost method [21, 24]. We prove the specific contact and trace bounds used here.
 
 For a nonnegative invariant function $F$ of an ordered pair of distinct finite clusters, define the positive summation functional $$\mathcal D(F)=\left[\mathbb E_p\frac1{s_o}
                          \sum_{B\ne C_o}F(C_o,B)\right].$$ The sum ranges over the other open clusters in the configuration. For a nonnegative invariant kernel $J$, put $$k_J(A,B)=\sum_{x\in A}\sum_{y\in B}J(x,y),
@@ -876,14 +876,14 @@ The deletion error can be smaller at a vertex near a corridor endpoint than at t
 
 We retain the notation of the corridor deformation. In particular, ${p_c}/2\le p<{p_c}$, $T_0=T_p$, and $I_w$ is the interior of the chronological loop erasure of a raw $k$-step $P$-path $w$ from $u$ to $v$. The domain $D_w=V\setminus I_w$ depends only on this path. The next lemma finds paths for which deleting $I_w$ leaves useful potentials accessible from both endpoints. All probabilities in the lemma concern auxiliary walks, independently of the percolation configuration.
 
-Rooted reversibility and mass transport provide the general framework for the construction; see (Aldous and Lyons 2007, Theorem 4.1). The labeled, type-conditioned experiment below supplies the particular reversal and domination identities needed here. It makes no assertion that chronological loop erasure commutes with path reversal.
+Rooted reversibility and mass transport provide the general framework for the construction; see [4, Theorem 4.1]. The labeled, type-conditioned experiment below supplies the particular reversal and domination identities needed here. It makes no assertion that chronological loop erasure commutes with path reversal.
 
 **Lemma 8.1** (Two endpoint escapes). *For every $\tau>0$ there are constants $J\in\mathbb N$, $C_1>0$, $k_0\in\mathbb N$, and $b_*>0$, depending only on $G$ and $\tau$, with the following property. For every ${p_c}/2\le p<{p_c}$, every $k\ge k_0$, and every $R\ge1$, a set of paths of $\mathbb E_{\mathrm{path}}$-probability at least $b_*$ has loop-erased length at least three and admits, from each of $u,v$, a simple path in $D_w$ of length at most $$j=J+\left\lceil C_1\log((k+1)R)\right\rceil$$ to a vertex $z$ satisfying $$\begin{equation}
  \sum_{b\in\mathop{\mathrm{Nb}}[I_w]}T_0(z,b)\le\frac{\tau}{R}.
  \tag{8.1}
 \end{equation}$$ The constants $J,C_1,k_0,b_*$ are fixed before $p,k,R$ are chosen.*
 
-We first record a smoothing bound which does not involve $\lVert T_0\rVert$. It is a quasi-transitive, off-diagonal form of the random-walk averaging estimate known as Schramm’s lemma; see (Kozma 2011, sec. 1.1) and (Hutchcroft 2019, Proposition 6.4). The finite trace gives a short proof adapted to our symmetric lazy walk.
+We first record a smoothing bound which does not involve $\lVert T_0\rVert$. It is a quasi-transitive, off-diagonal form of the random-walk averaging estimate known as Schramm’s lemma; see [28, Section 1.1] and [19, Proposition 6.4]. The finite trace gives a short proof adapted to our symmetric lazy walk.
 
 **Lemma 8.2** (Smoothing a connection kernel). *For all vertices $a,b$ and integers $l\ge0$, $$\begin{equation}
  (P^lT_0)(a,b)\le\sqrt{c_\sigma}\,\rho^l.
@@ -1056,7 +1056,7 @@ The next elementary endpoint lemma records the equivalence between critical boun
  \le\langle|f|,T_{p_*}|g|\rangle
  \le\lVert T_{p_*}\rVert\lVert f\rVert_2\lVert g\rVert_2.$$ The two inequalities prove both equivalence and equality of norms. ◻
 
-The simultaneous phase theorem of Häggström, Peres, and Schonmann (Häggström et al. 1999, Theorem 1.3) applies to all quasi-transitive graphs and gives one event valid throughout the open nonuniqueness phase. The following direct argument proves the compact interval consequence from operator boundedness alone. It avoids taking an uncountable intersection of events of probability one.
+The simultaneous phase theorem of Häggström, Peres, and Schonmann [16, Theorem 1.3] applies to all quasi-transitive graphs and gives one event valid throughout the open nonuniqueness phase. The following direct argument proves the compact interval consequence from operator boundedness alone. It avoids taking an uncountable intersection of events of probability one.
 
 **Proposition 9.3** (One coupling for an interval). *Let $G$ be infinite, connected, locally finite, and quasi-transitive. Suppose ${p_c}<p_1<p_2<1$ and $T_{p_2}$ is bounded on $\ell^2(V)$. In the coupling obtained by assigning independent uniform labels to edges and opening an edge at parameter $p$ when its label is at most $p$, almost surely there are infinitely many infinite clusters simultaneously at every $p\in[p_1,p_2]$.*
 
@@ -1086,22 +1086,22 @@ We now prove Corollary 1.3. The two parts of the connection-operator conclusion
 *Proof of Corollary 1.3.* For every graph in the corollary, Theorem 1.1 makes $T_{{p_c}}$ a bounded operator on counting-measure $\ell^2(V)$. Tonelli’s theorem identifies its nonnegative matrix product with the triangle sum. If $\delta_v$ is the unit vector at $v$, then $$\nabla_{{p_c}}(v)
  =\langle\delta_v,T_{{p_c}}^{3}\delta_v\rangle
  \le\lVert T_{{p_c}}^{3}\rVert_{2\to2}
- \le\lVert T_{{p_c}}\rVert_{2\to2}^{3}.$$ This proves (1.1). The same implication is recorded in (Hutchcroft 2020d, sec. 1).
+ \le\lVert T_{{p_c}}\rVert_{2\to2}^{3}.$$ This proves (1.1). The same implication is recorded in [20, Section 1].
 
 ##### Critical laws on simple graphs.
 
-First suppose that $G$ is simple. The susceptibility, percolation-probability, and cluster-size estimates are the classical mean-field consequences of the triangle condition (Aizenman and Newman 1984; Barsky and Aizenman 1991); their quasi-transitive form is recorded in (Hutchcroft 2020d, sec. 1, Equations (1.1)–(1.3)). For explicit applications with the precise quasi-transitive hypotheses, we use the following later results. Under the stronger condition ${p_c}<{p_{2\to 2}}$ available here, we may apply (Hutchcroft 2022b, Theorem 1.1 and Corollary 1.4). The corollary with $k=1$ and $p\uparrow{p_c}$ gives (1.2), since subcritical clusters are finite. The theorem at $p={p_c}$ gives (1.4), since Lemma 2.2 excludes infinite critical clusters.
+First suppose that $G$ is simple. The susceptibility, percolation-probability, and cluster-size estimates are the classical mean-field consequences of the triangle condition [3, 6]; their quasi-transitive form is recorded in [20, Section 1, Equations (1.1)–(1.3)]. For explicit applications with the precise quasi-transitive hypotheses, we use the following later results. Under the stronger condition ${p_c}<{p_{2\to 2}}$ available here, we may apply [26, Theorem 1.1 and Corollary 1.4]. The corollary with $k=1$ and $p\uparrow{p_c}$ gives (1.2), since subcritical clusters are finite. The theorem at $p={p_c}$ gives (1.4), since Lemma 2.2 excludes infinite critical clusters.
 
-For percolation probability, Lemma 2.1 of (Hutchcroft 2022b), whose hypothesis is the triangle condition, bounds the intrinsic-radius tail uniformly over vertices. Letting the radius tend to infinity gives $\theta_v(p)\le C(p-{p_c})$ for $p\ge{p_c}$: local finiteness makes an infinite cluster equivalent to an unbounded intrinsic radius. For the lower bound, choose one representative from each vertex orbit, forming a finite set $F$. Theorem 2 and Propositions 11 and 23 of (Antunović and Veselić 2008), with $\beta=-\log(1-p)$, give $$\sum_{u\in F}\theta_u(p)\ge c(p-{p_c})$$ for $p>{p_c}$ sufficiently close to ${p_c}$. Indeed, their bound is linear in $\beta-\beta_c$, and this is comparable to $p-{p_c}$ near $0<{p_c}<1$. Fix $v$ and choose a path of length $l_u$ from $v$ to each $u\in F$. Harris association applied to the event that this path is open and the event $\{|C_u|=\infty\}$ gives $\theta_v(p)\ge p^{l_u}\theta_u(p)$. Hence $$\theta_v(p)\ge
+For percolation probability, Lemma 2.1 of [26], whose hypothesis is the triangle condition, bounds the intrinsic-radius tail uniformly over vertices. Letting the radius tend to infinity gives $\theta_v(p)\le C(p-{p_c})$ for $p\ge{p_c}$: local finiteness makes an infinite cluster equivalent to an unbounded intrinsic radius. For the lower bound, choose one representative from each vertex orbit, forming a finite set $F$. Theorem 2 and Propositions 11 and 23 of [5], with $\beta=-\log(1-p)$, give $$\sum_{u\in F}\theta_u(p)\ge c(p-{p_c})$$ for $p>{p_c}$ sufficiently close to ${p_c}$. Indeed, their bound is linear in $\beta-\beta_c$, and this is comparable to $p-{p_c}$ near $0<{p_c}<1$. Fix $v$ and choose a path of length $l_u$ from $v$ to each $u\in F$. Harris association applied to the event that this path is open and the event $\{|C_u|=\infty\}$ gives $\theta_v(p)\ge p^{l_u}\theta_u(p)$. Hence $$\theta_v(p)\ge
  \frac{\min_{u\in F}{p_c}^{l_u}}{|F|}
  \sum_{u\in F}\theta_u(p)
  \ge c_v(p-{p_c}),$$ which proves (1.3).
 
-For the radius estimates, it is important to distinguish the two metrics. The intrinsic-radius upper bound under the triangle condition originates in the lattice setting in (Kozma and Nachmias 2009, Theorem 1.2(ii)); its quasi-transitive form and the matching general lower bound are described in (Hutchcroft 2020d, sec. 3). The extrinsic-radius law uses the stronger condition ${p_c}<{p_{2\to 2}}$ (Hutchcroft 2020d, Theorem 3.1). Both estimates in the exact quasi-transitive form needed here are included in (Hutchcroft 2022b, Theorem 1.2), whose hypothesis is ${p_c}<{p_{2\to 2}}$. Set $p={p_c}$ in that theorem. Its events require the cluster radius to be finite; Lemma 2.2 shows that all critical clusters are finite almost surely, so this restriction may be removed. The resulting estimates are (1.5) and (1.6).
+For the radius estimates, it is important to distinguish the two metrics. The intrinsic-radius upper bound under the triangle condition originates in the lattice setting in [29, Theorem 1.2(ii)]; its quasi-transitive form and the matching general lower bound are described in [20, Section 3]. The extrinsic-radius law uses the stronger condition ${p_c}<{p_{2\to 2}}$ [20, Theorem 3.1]. Both estimates in the exact quasi-transitive form needed here are included in [26, Theorem 1.2], whose hypothesis is ${p_c}<{p_{2\to 2}}$. Set $p={p_c}$ in that theorem. Its events require the cluster radius to be finite; Lemma 2.2 shows that all critical clusters are finite almost surely, so this restriction may be removed. The resulting estimates are (1.5) and (1.6).
 
 ##### Exponential connectivity.
 
-The definition of ${p_{\exp}}$ above is equivalent to that in (Hutchcroft 2020d, sec. 2): a positive exponential rate is equivalent to an estimate with some positive exponent and finite prefactor, uniformly over vertices. Theorem 2.2 of that paper gives ${p_{2\to 2}}\le{p_{\exp}}$. More precisely, its Remark 2.3 gives, for $0<p<{p_{2\to 2}}$, $$T_p(x,y)\le
+The definition of ${p_{\exp}}$ above is equivalent to that in [20, Section 2]: a positive exponential rate is equivalent to an estimate with some positive exponent and finite prefactor, uniformly over vertices. Theorem 2.2 of that paper gives ${p_{2\to 2}}\le{p_{\exp}}$. More precisely, its Remark 2.3 gives, for $0<p<{p_{2\to 2}}$, $$T_p(x,y)\le
  2\lVert T_p\rVert_{2\to2}
  \exp\left(-\frac{\mathop{\mathrm{dist}}_G(x,y)}
                  {e\lVert T_p\rVert_{2\to2}}\right)
@@ -1134,80 +1134,80 @@ To transfer the full range in (1.8), we also compare the two operator thresholds
 
 ## References
 
-Aizenman, Michael, and David J. Barsky. 1987. “Sharpness of the Phase Transition in Percolation Models.” *Communications in Mathematical Physics* 108 (3): 489–526. <https://doi.org/10.1007/BF01212322>.
+**[1]** Michael Aizenman and David J. Barsky. Sharpness of the phase transition in percolation models. *Communications in Mathematical Physics*, 108(3):489–526, 1987.
 
-Aizenman, Michael, Harry Kesten, and Charles M. Newman. 1987. “Uniqueness of the Infinite Cluster and Continuity of Connectivity Functions for Short and Long Range Percolation.” *Communications in Mathematical Physics* 111 (4): 505–31. <https://doi.org/10.1007/BF01219071>.
+**[2]** Michael Aizenman, Harry Kesten, and Charles M. Newman. Uniqueness of the infinite cluster and continuity of connectivity functions for short and long range percolation. *Communications in Mathematical Physics*, 111(4):505–531, 1987.
 
-Aizenman, Michael, and Charles M. Newman. 1984. “Tree Graph Inequalities and Critical Behavior in Percolation Models.” *Journal of Statistical Physics* 36 (1–2): 107–43. <https://doi.org/10.1007/BF01015729>.
+**[3]** Michael Aizenman and Charles M. Newman. Tree graph inequalities and critical behavior in percolation models. *Journal of Statistical Physics*, 36(1–2):107–143, 1984.
 
-Aldous, David, and Russell Lyons. 2007. “Processes on Unimodular Random Networks.” *Electronic Journal of Probability* 12: 1454–508. <https://doi.org/10.1214/EJP.v12-463>.
+**[4]** David Aldous and Russell Lyons. Processes on unimodular random networks. *Electronic Journal of Probability*, 12:1454–1508, 2007.
 
-Antunović, Tonći, and Ivan Veselić. 2008. “Sharpness of the Phase Transition and Exponential Decay of the Subcritical Cluster Size for Percolation on Quasi-Transitive Graphs.” *Journal of Statistical Physics* 130 (5): 983–1009. <https://doi.org/10.1007/s10955-007-9459-x>.
+**[5]** Tonći Antunović and Ivan Veselić. Sharpness of the phase transition and exponential decay of the subcritical cluster size for percolation on quasi-transitive graphs. *Journal of Statistical Physics*, 130(5):983–1009, 2008.
 
-Barsky, David J., and Michael Aizenman. 1991. “Percolation Critical Exponents Under the Triangle Condition.” *The Annals of Probability* 19 (4): 1520–36. <https://doi.org/10.1214/aop/1176990221>.
+**[6]** David J. Barsky and Michael Aizenman. Percolation critical exponents under the triangle condition. *The Annals of Probability*, 19(4):1520–1536, 1991.
 
-Benjamini, Itai, Russell Lyons, Yuval Peres, and Oded Schramm. 1999a. “Critical Percolation on Any Nonamenable Group Has No Infinite Clusters.” *The Annals of Probability* 27 (3): 1347–56. <https://doi.org/10.1214/aop/1022677450>.
+**[7]** Itai Benjamini, Russell Lyons, Yuval Peres, and Oded Schramm. Critical percolation on any nonamenable group has no infinite clusters. *The Annals of Probability*, 27(3):1347–1356, 1999.
 
-Benjamini, Itai, Russell Lyons, Yuval Peres, and Oded Schramm. 1999b. “Group-Invariant Percolation on Graphs.” *Geometric and Functional Analysis* 9 (1): 29–66. <https://doi.org/10.1007/s000390050080>.
+**[8]** Itai Benjamini, Russell Lyons, Yuval Peres, and Oded Schramm. Group-invariant percolation on graphs. *Geometric and Functional Analysis*, 9(1):29–66, 1999.
 
-Benjamini, Itai, and Oded Schramm. 1996. “Percolation Beyond $\mathbb{Z}^d$, Many Questions and a Few Answers.” *Electronic Communications in Probability* 1: 71–82. <https://doi.org/10.1214/ECP.v1-978>.
+**[9]** Itai Benjamini and Oded Schramm. Percolation beyond $\mathbb{Z}^d$, many questions and a few answers. *Electronic Communications in Probability*, 1:71–82, 1996.
 
-Benjamini, Itai, and Oded Schramm. 2001. “Percolation in the Hyperbolic Plane.” *Journal of the American Mathematical Society* 14 (2): 487–507. <https://doi.org/10.1090/S0894-0347-00-00362-3>.
+**[10]** Itai Benjamini and Oded Schramm. Percolation in the hyperbolic plane. *Journal of the American Mathematical Society*, 14(2):487–507, 2001.
 
-Berg, J. van den, and H. Kesten. 1985. “Inequalities with Applications to Percolation and Reliability.” *Journal of Applied Probability* 22 (3): 556–69. <https://doi.org/10.2307/3213860>.
+**[11]** Inhyeok Choi and Donggyun Seo. Percolation in acylindrically hyperbolic groups, 2025.
 
-Choi, Inhyeok, and Donggyun Seo. 2025. *Percolation in Acylindrically Hyperbolic Groups*. <https://arxiv.org/abs/2508.08932v2>.
+**[12]** Jozef Dodziuk. Difference equations, isoperimetric inequality and transience of certain random walks. *Transactions of the American Mathematical Society*, 284(2):787–794, 1984.
 
-Dodziuk, Jozef. 1984. “Difference Equations, Isoperimetric Inequality and Transience of Certain Random Walks.” *Transactions of the American Mathematical Society* 284 (2): 787–94. <https://doi.org/10.1090/S0002-9947-1984-0743744-X>.
+**[13]** Hugo Duminil-Copin and Vincent Tassion. A new proof of the sharpness of the phase transition for Bernoulli percolation and the Ising model. *Communications in Mathematical Physics*, 343(2):725–745, 2016.
 
-Duminil-Copin, Hugo, and Vincent Tassion. 2016. “A New Proof of the Sharpness of the Phase Transition for Bernoulli Percolation and the Ising Model.” *Communications in Mathematical Physics* 343 (2): 725–45. <https://doi.org/10.1007/s00220-015-2480-z>.
+**[14]** Damien Gaboriau. Invariant percolation and harmonic Dirichlet functions. *Geometric and Functional Analysis*, 15(5):1004–1051, 2005.
 
-Gaboriau, Damien. 2005. “Invariant Percolation and Harmonic Dirichlet Functions.” *Geometric and Functional Analysis* 15 (5): 1004–51. <https://perso.ens-lyon.fr/gaboriau/Travaux-Publi/Percolation/Gaboriau-Percolation-3.pdf>.
+**[15]** Olle Häggström and Yuval Peres. Monotonicity of uniqueness for percolation on Cayley graphs: all infinite clusters are born simultaneously. *Probability Theory and Related Fields*, 113(2):273–285, 1999.
 
-Häggström, Olle, and Yuval Peres. 1999. “Monotonicity of Uniqueness for Percolation on Cayley Graphs: All Infinite Clusters Are Born Simultaneously.” *Probability Theory and Related Fields* 113 (2): 273–85. <https://doi.org/10.1007/s004400050208>.
+**[16]** Olle Häggström, Yuval Peres, and Roberto H. Schonmann. Percolation on transitive graphs as a coalescent process: relentless merging followed by simultaneous uniqueness. In Maury Bramson and Rick Durrett, editors, *Perplexing Problems in Probability*, volume 44 of *Progress in Probability*, pages 69–90. Birkhäuser, Boston, 1999.
 
-Häggström, Olle, Yuval Peres, and Roberto H. Schonmann. 1999. “Percolation on Transitive Graphs as a Coalescent Process: Relentless Merging Followed by Simultaneous Uniqueness.” In *Perplexing Problems in Probability*, edited by Maury Bramson and Rick Durrett, vol. 44. Progress in Probability. Birkhäuser. <https://doi.org/10.1007/978-1-4612-2168-5_4>.
+**[17]** T. E. Harris. A lower bound for the critical probability in a certain percolation process. *Proceedings of the Cambridge Philosophical Society*, 56(1):13–20, 1960.
 
-Harris, T. E. 1960. “A Lower Bound for the Critical Probability in a Certain Percolation Process.” *Proceedings of the Cambridge Philosophical Society* 56 (1): 13–20. <https://doi.org/10.1017/S0305004100034241>.
+**[18]** Tom Hutchcroft. Critical percolation on any quasi-transitive graph of exponential growth has no infinite clusters. *Comptes Rendus Mathématique*, 354(9):944–947, 2016.
 
-Hutchcroft, Tom. 2016. “Critical Percolation on Any Quasi-Transitive Graph of Exponential Growth Has No Infinite Clusters.” *Comptes Rendus Mathématique* 354 (9): 944–47. <https://doi.org/10.1016/j.crma.2016.07.013>.
+**[19]** Tom Hutchcroft. Percolation on hyperbolic graphs. *Geometric and Functional Analysis*, 29(3):766–810, 2019.
 
-Hutchcroft, Tom. 2019. “Percolation on Hyperbolic Graphs.” *Geometric and Functional Analysis* 29 (3): 766–810. <https://doi.org/10.1007/s00039-019-00498-0>.
+**[20]** Tom Hutchcroft. The $L^2$ boundedness condition in nonamenable percolation. *Electronic Journal of Probability*, 25(127):1–27, 2020.
 
-Hutchcroft, Tom. 2020a. “Locality of the Critical Probability for Transitive Graphs of Exponential Growth.” *The Annals of Probability* 48 (3): 1352–71. <https://doi.org/10.1214/19-AOP1395>.
+**[21]** Tom Hutchcroft. Locality of the critical probability for transitive graphs of exponential growth. *The Annals of Probability*, 48(3):1352–1371, 2020.
 
-Hutchcroft, Tom. 2020b. “New Critical Exponent Inequalities for Percolation and the Random Cluster Model.” *Probability and Mathematical Physics* 1 (1): 147–65. <https://doi.org/10.2140/pmp.2020.1.147>.
+**[22]** Tom Hutchcroft. New critical exponent inequalities for percolation and the random cluster model. *Probability and Mathematical Physics*, 1(1):147–165, 2020.
 
-Hutchcroft, Tom. 2020c. “Nonuniqueness and Mean-Field Criticality for Percolation on Nonunimodular Transitive Graphs.” *Journal of the American Mathematical Society* 33 (4): 1101–65. <https://doi.org/10.1090/jams/953>.
+**[23]** Tom Hutchcroft. Nonuniqueness and mean-field criticality for percolation on nonunimodular transitive graphs. *Journal of the American Mathematical Society*, 33(4):1101–1165, 2020.
 
-Hutchcroft, Tom. 2020d. “The $L^2$ Boundedness Condition in Nonamenable Percolation.” *Electronic Journal of Probability* 25 (127): 1–27. <https://doi.org/10.1214/20-EJP525>.
+**[24]** Tom Hutchcroft. Power-law bounds for critical long-range percolation below the upper-critical dimension. *Probability Theory and Related Fields*, 181:533–570, 2021.
 
-Hutchcroft, Tom. 2021. “Power-Law Bounds for Critical Long-Range Percolation Below the Upper-Critical Dimension.” *Probability Theory and Related Fields* 181: 533–70. <https://doi.org/10.1007/s00440-021-01043-7>.
+**[25]** Tom Hutchcroft. On the derivation of mean-field percolation critical exponents from the triangle condition. *Journal of Statistical Physics*, 189, 2022. Article 6.
 
-Hutchcroft, Tom. 2022a. “On the Derivation of Mean-Field Percolation Critical Exponents from the Triangle Condition.” *Journal of Statistical Physics* 189. <https://doi.org/10.1007/s10955-022-02967-7>.
+**[26]** Tom Hutchcroft. Slightly supercritical percolation on non-amenable graphs I: The distribution of finite clusters. *Proceedings of the London Mathematical Society*, 125(4):968–1013, 2022.
 
-Hutchcroft, Tom. 2022b. “Slightly Supercritical Percolation on Non-Amenable Graphs I: The Distribution of Finite Clusters.” *Proceedings of the London Mathematical Society* 125 (4): 968–1013. <https://doi.org/10.1112/plms.12474>.
+**[27]** Tom Hutchcroft and Minghao Pan. Dimension jump at the uniqueness threshold for percolation in $\infty+d$ dimensions, 2024. [arXiv:2412.15895v1](https://arxiv.org/abs/2412.15895v1).
 
-Hutchcroft, Tom, and Minghao Pan. 2024. *Dimension Jump at the Uniqueness Threshold for Percolation in $\infty+d$ Dimensions*. <https://doi.org/10.48550/arXiv.2412.15895>.
+**[28]** Gady Kozma. Percolation on a product of two trees. *The Annals of Probability*, 39(5):1864–1895, 2011.
 
-Kozma, Gady. 2011. “Percolation on a Product of Two Trees.” *The Annals of Probability* 39 (5): 1864–95. <https://doi.org/10.1214/10-AOP618>.
+**[29]** Gady Kozma and Asaf Nachmias. The Alexander–Orbach conjecture holds in high dimensions. *Inventiones Mathematicae*, 178(3):635–654, 2009.
 
-Kozma, Gady, and Asaf Nachmias. 2009. “The Alexander–Orbach Conjecture Holds in High Dimensions.” *Inventiones Mathematicae* 178 (3): 635–54. <https://doi.org/10.1007/s00222-009-0208-4>.
+**[30]** Steven P. Lalley. Percolation on Fuchsian groups. *Annales de l’Institut Henri Poincaré, Probabilités et Statistiques*, 34(2):151–177, 1998.
 
-Lalley, Steven P. 1998. “Percolation on Fuchsian Groups.” *Annales de l’Institut Henri Poincaré, Probabilités Et Statistiques* 34 (2): 151–77. <https://www.numdam.org/item/AIHPB_1998__34_2_151_0/>.
+**[31]** Russell Lyons and Yuval Peres. *Probability on Trees and Networks*, volume 42 of *Cambridge Series in Statistical and Probabilistic Mathematics*. Cambridge University Press, New York, 2016.
 
-Lyons, Russell, and Yuval Peres. 2016. *Probability on Trees and Networks*. Vol. 42. Cambridge Series in Statistical and Probabilistic Mathematics. Cambridge University Press. <https://doi.org/10.1017/9781316672815>.
+**[32]** Mikhail V. Menshikov. Coincidence of critical points in percolation problems. *Soviet Mathematics Doklady*, 33:856–859, 1986. Russian original: Doklady Akademii Nauk SSSR 288(6), 1308–1311.
 
-Menshikov, Mikhail V. 1986. “Coincidence of Critical Points in Percolation Problems.” *Soviet Mathematics Doklady* 33: 856–59.
+**[33]** Asaf Nachmias and Yuval Peres. Non-amenable Cayley graphs of high girth have $p_c<p_u$ and mean-field exponents. *Electronic Communications in Probability*, 17(57):1–8, 2012.
 
-Nachmias, Asaf, and Yuval Peres. 2012. “Non-Amenable Cayley Graphs of High Girth Have $p_c<p_u$ and Mean-Field Exponents.” *Electronic Communications in Probability* 17 (57): 1–8. <https://doi.org/10.1214/ECP.v17-2139>.
+**[34]** Ryan O’Donnell, Michael Saks, Oded Schramm, and Rocco A. Servedio. Every decision tree has an influential variable. In *Proceedings of the 46th Annual IEEE Symposium on Foundations of Computer Science*, pages 31–39, 2005. [arXiv:cs/0508071v1](https://arxiv.org/abs/cs/0508071v1).
 
-O’Donnell, Ryan, Michael Saks, Oded Schramm, and Rocco A. Servedio. 2005. “Every Decision Tree Has an Influential Variable.” *Proceedings of the 46th Annual IEEE Symposium on Foundations of Computer Science*, 31–39. <https://doi.org/10.1109/SFCS.2005.34>.
+**[35]** Igor Pak and Tatiana Smirnova-Nagnibeda. On non-uniqueness of percolation on nonamenable Cayley graphs. *Comptes Rendus de l’Académie des Sciences, Série I, Mathématique*, 330(6):495–500, 2000.
 
-Pak, Igor, and Tatiana Smirnova-Nagnibeda. 2000. “On Non-Uniqueness of Percolation on Nonamenable Cayley Graphs.” *Comptes Rendus de l’Académie Des Sciences, Série I, Mathématique* 330 (6): 495–500. <https://doi.org/10.1016/S0764-4442(00)00211-1>.
+**[36]** Roberto H. Schonmann. Stability of infinite clusters in supercritical percolation. *Probability Theory and Related Fields*, 113(2):287–300, 1999.
 
-Schonmann, Roberto H. 1999. “Stability of Infinite Clusters in Supercritical Percolation.” *Probability Theory and Related Fields* 113 (2): 287–300. <https://doi.org/10.1007/s004400050209>.
+**[37]** Roberto H. Schonmann. Multiplicity of phase transitions and mean-field criticality on highly non-amenable graphs. *Communications in Mathematical Physics*, 219(2):271–322, 2001.
 
-Schonmann, Roberto H. 2001. “Multiplicity of Phase Transitions and Mean-Field Criticality on Highly Non-Amenable Graphs.” *Communications in Mathematical Physics* 219 (2): 271–322. <https://doi.org/10.1007/s002200100417>.
+**[38]** Andreas Thom. A remark about the spectral radius. *International Mathematics Research Notices*, 2015(10):2856–2864, 2015.
 
-Thom, Andreas. 2015. “A Remark about the Spectral Radius.” *International Mathematics Research Notices* 2015 (10): 2856–64. <https://doi.org/10.1093/imrn/rnu018>.
+**[39]** J. van den Berg and H. Kesten. Inequalities with applications to percolation and reliability. *Journal of Applied Probability*, 22(3):556–569, 1985.

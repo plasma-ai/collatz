@@ -10,7 +10,7 @@ We give a uniform randomized classical algorithm for Subset Sum with bounded err
 
 An instance of *Subset Sum*, with $n\ge2$, consists of positive integers $a_1,\ldots,a_n$ and a nonnegative integer $t$. The question is whether there is a set $I\subseteq[n]=\{1,\ldots,n\}$ with $\sum_{i\in I}a_i=t$. Equal input integers are allowed, and the empty subset is allowed. We measure the exponential part of the running time in the number $n$ of input integers, rather than in their total encoding length.
 
-Subset Sum is one of the foundational NP-complete problems, appearing as Knapsack in Karp’s list (Karp 1972). Its simple formulation has made it a basic problem in exact exponential-time algorithms and cryptanalysis. The meet-in-the-middle algorithm of Horowitz and Sahni (Horowitz and Sahni 1974) divides the input into two parts, lists their subset sums, and searches for complementary sums. This gives the familiar $2^{n/2}$ time scale. Schroeppel and Shamir (Schroeppel and Shamir 1981) preserved that time scale while reducing the space exponent to $1/4$. More recently, Chen, Jin, Randolph, and Servedio (Chen et al. 2023) obtained a randomized worst-case running time $O(2^{n/2}n^{-\gamma})$ for a constant $\gamma>0.5023$ in word-RAM and circuit-RAM models with polynomial word length. A fixed reduction of the exponential rate below $1/2$ is a different objective from such polynomial-factor savings. We establish that improvement, with ordinary $O(2^{0.49n})$ running time, in the precise model below.
+Subset Sum is one of the foundational NP-complete problems, appearing as Knapsack in Karp’s list [10]. Its simple formulation has made it a basic problem in exact exponential-time algorithms and cryptanalysis. The meet-in-the-middle algorithm of Horowitz and Sahni [8] divides the input into two parts, lists their subset sums, and searches for complementary sums. This gives the familiar $2^{n/2}$ time scale. Schroeppel and Shamir [17] preserved that time scale while reducing the space exponent to $1/4$. More recently, Chen, Jin, Randolph, and Servedio [6] obtained a randomized worst-case running time $O(2^{n/2}n^{-\gamma})$ for a constant $\gamma>0.5023$ in word-RAM and circuit-RAM models with polynomial word length. A fixed reduction of the exponential rate below $1/2$ is a different objective from such polynomial-factor savings. We establish that improvement, with ordinary $O(2^{0.49n})$ running time, in the precise model below.
 
 ### Model and main result
 
@@ -29,15 +29,15 @@ The probability in the theorem is over the algorithm’s internal random words, 
 
 ### Related approaches
 
-Two other directions explain both the progress on Subset Sum and the difficulty of a worst-case improvement in $n$. Pseudopolynomial algorithms measure their complexity in the numerical target $t$. Bellman’s dynamic-programming approach (Bellman 1957) yields $O(nt)$ time. Koiliaris and Xu (Koiliaris and Xu 2017) improved this bound deterministically, and Bringmann (Bringmann 2017) obtained a randomized $\widetilde O(n+t)$ algorithm. Chan (Chan 2026) subsequently obtained a deterministic near-linear pseudopolynomial algorithm. These bounds are particularly effective for small targets; polynomial *bit length*, however, permits much larger targets. Here and in historical comparisons, $\widetilde O$ suppresses polylogarithmic factors.
+Two other directions explain both the progress on Subset Sum and the difficulty of a worst-case improvement in $n$. Pseudopolynomial algorithms measure their complexity in the numerical target $t$. Bellman’s dynamic-programming approach [3] yields $O(nt)$ time. Koiliaris and Xu [12] improved this bound deterministically, and Bringmann [4] obtained a randomized $\widetilde O(n+t)$ algorithm. Chan [5] subsequently obtained a deterministic near-linear pseudopolynomial algorithm. These bounds are particularly effective for small targets; polynomial *bit length*, however, permits much larger targets. Here and in historical comparisons, $\widetilde O$ suppresses polylogarithmic factors.
 
-Representation methods provide a different kind of saving. The method introduced by Howgrave-Graham and Joux (Howgrave-Graham and Joux 2010), and developed by Becker, Coron, and Joux (Becker et al. 2011), represents one solution by many pairs of partial objects and then searches a filtered fraction of those representations. Their improvements concern random instances, not a guarantee for every input. Austrin, Kaski, Koivisto, and Nederlof (Austrin et al. 2016) developed algorithms exploiting input blocks with many distinct sums through representations, or blocks with few distinct sums through faster enumeration of those sums. Nederlof and Węgrzycki (Nederlof and Węgrzycki 2021) used related ideas to improve the space bound below the Schroeppel–Shamir exponent.
+Representation methods provide a different kind of saving. The method introduced by Howgrave-Graham and Joux [9], and developed by Becker, Coron, and Joux [2], represents one solution by many pairs of partial objects and then searches a filtered fraction of those representations. Their improvements concern random instances, not a guarantee for every input. Austrin, Kaski, Koivisto, and Nederlof [1] developed algorithms exploiting input blocks with many distinct sums through representations, or blocks with few distinct sums through faster enumeration of those sums. Nederlof and Węgrzycki [14] used related ideas to improve the space bound below the Schroeppel–Shamir exponent.
 
-Related work concerns *Subset Balancing*: given integers $v_i$ and a fixed finite coefficient set $C\subset\mathbb Z$, find a nonzero $x\in C^n$ satisfying $\sum_i v_ix_i=0$. Randolph and Węgrzycki (Randolph and Węgrzycki 2026) give worst-case exponent savings for several coefficient sets, though not for ordinary Subset Sum. Their compatibility certificates recover valid representation pairs without inspecting all invalid pairs. Our alias extraction uses the representation and distinct-sum perspective for a different task: listing modular false positives so that their contributions can be removed from an estimated checksum.
+Related work concerns *Subset Balancing*: given integers $v_i$ and a fixed finite coefficient set $C\subset\mathbb Z$, find a nonzero $x\in C^n$ satisfying $\sum_i v_ix_i=0$. Randolph and Węgrzycki [15] give worst-case exponent savings for several coefficient sets, though not for ordinary Subset Sum. Their compatibility certificates recover valid representation pairs without inspecting all invalid pairs. Our alias extraction uses the representation and distinct-sum perspective for a different task: listing modular false positives so that their contributions can be removed from an estimated checksum.
 
 ### Proof overview
 
-The proof separates two complementary tasks: estimating a modular target bin and identifying the false positives created by the modulus. First, random tie-breaking weights transform the original problem into polynomially many targets for new positive integer weights $c_1,\ldots,c_n$. The isolation lemma of Mulmuley, Vazirani, and Vazirani (Mulmuley et al. 1987) ensures that, with high constant probability, some transformed target has exactly one solution whenever the original instance is positive. A preliminary meet-in-the-middle test handles inputs whose partial subset sums have sufficiently small support. Both reductions are developed in Section 2.
+The proof separates two complementary tasks: estimating a modular target bin and identifying the false positives created by the modulus. First, random tie-breaking weights transform the original problem into polynomially many targets for new positive integer weights $c_1,\ldots,c_n$. The isolation lemma of Mulmuley, Vazirani, and Vazirani [13] ensures that, with high constant probability, some transformed target has exactly one solution whenever the original instance is positive. A preliminary meet-in-the-middle test handles inputs whose partial subset sums have sufficiently small support. Both reductions are developed in Section 2.
 
 For a prime $P$, write $e_P(x)=\exp(2\pi\mathrm i x/P)$. With independent uniform residues $\phi_1,\ldots,\phi_n$ modulo $P$, assign a subset $I$ the phase $$\chi(I)=e_P\left(\sum_{i\in I}\phi_i\right).$$ For each transformed target $t'$, a subset is an *alias* if its sum is $t'$ modulo $P$ but not over the integers. The identity $$\begin{equation}
 \tag{1.2}
@@ -51,11 +51,11 @@ For a prime $P$, write $e_P(x)=\exp(2\pi\mathrm i x/P)$. With independent unifor
 Writing $V_{t'}$ for the modular sum in (1.2), Fourier inversion gives $$V_{t'}=\frac1P\sum_{k=0}^{P-1}J_{t'}(k),
  \qquad
  J_{t'}(k)=e_P(-kt')\prod_{i=1}^n
-                         \bigl(1+e_P(\phi_i+kc_i)\bigr).$$ For each fixed $k$, independent uniform phases give $\mathbb E_\phi|J_{t'}(k)|^2=2^n$. Thus the elementary second-moment bound for uniform frequency sampling does not give the required running time. For a chosen digit base $L$, writing $k=hL+l$ expresses the phase vector $(\phi_i+kc_i)_i$ as the difference between $(\phi_i+hLc_i)_i$ and $(-lc_i)_i$, all modulo $P$. These high- and low-digit vectors form two lists. The filters must keep the stored lists short, cover every frequency, and control the second moment of the resulting estimate. A table specifies random coordinate shifts, with some coordinates ignored; a sum of logarithmic density scores tests each vector against the table. A *match* consists of a table and a digit pair whose two vectors both pass. This two-sided organization is related to asymmetric locality-sensitive filtering (Christiani 2017).
+                         \bigl(1+e_P(\phi_i+kc_i)\bigr).$$ For each fixed $k$, independent uniform phases give $\mathbb E_\phi|J_{t'}(k)|^2=2^n$. Thus the elementary second-moment bound for uniform frequency sampling does not give the required running time. For a chosen digit base $L$, writing $k=hL+l$ expresses the phase vector $(\phi_i+kc_i)_i$ as the difference between $(\phi_i+hLc_i)_i$ and $(-lc_i)_i$, all modulo $P$. These high- and low-digit vectors form two lists. The filters must keep the stored lists short, cover every frequency, and control the second moment of the resulting estimate. A table specifies random coordinate shifts, with some coordinates ignored; a sum of logarithmic density scores tests each vector against the table. A *match* consists of a table and a digit pair whose two vectors both pass. This two-sided organization is related to asymmetric locality-sensitive filtering [7].
 
 To analyze coverage of a fixed digit pair, we temporarily change the random-shift law at each coordinate. Three bounded functions record the two resulting mean scores and the likelihood-ratio cost of that change. A *pattern* consists of coarse averages of these functions on coordinate blocks; the tests are chosen separately for each pattern. Grouping coordinates into blocks makes the number of patterns and the cost of generating block tables subexponential. Comparing this auxiliary law with the actual table law shows that, with high probability, every frequency appears in a match for its own pattern. Two fixed inequalities for circle densities control the second moment. Section 3 states these inequalities, and Appendix A proves them with rational enclosures and analytic quadrature bounds.
 
-Patterns with a sufficiently small high-probability bound on their total match count are summed directly. For the other patterns, the algorithm samples matches and divides by the number of matches representing the sampled frequency. This is the inverse-coverage correction familiar from union-size estimation (Karp et al. 1989), applied here to a complex weighted sum. Theorem 4.1 proves the resulting absolute-error estimate for arbitrary input residues, independently of the distinct-sum condition used in alias recovery. Random phases make the coordinates independent at each fixed frequency, even though the original input is arbitrary. The second-moment calculation uses the original phase law, not the law conditioned on successful filtering.
+Patterns with a sufficiently small high-probability bound on their total match count are summed directly. For the other patterns, the algorithm samples matches and divides by the number of matches representing the sampled frequency. This is the inverse-coverage correction familiar from union-size estimation [11], applied here to a complex weighted sum. Theorem 4.1 proves the resulting absolute-error estimate for arbitrary input residues, independently of the distinct-sum condition used in alias recovery. Random phases make the coordinates independent at each fixed frequency, even though the original input is arbitrary. The second-moment calculation uses the original phase law, not the law conditioned on successful filtering.
 
 ##### Extracting only aliases.
 
@@ -71,7 +71,7 @@ All logarithms are to base $2$, except for $\ln$. Write $[n]=\{1,\ldots,n\}$, a
 
 ### Isolating one exact target
 
-The following application of the Isolation Lemma of Mulmuley, Vazirani, and Vazirani (Mulmuley et al. 1987) allows a complex-valued checksum to detect a solution without an anti-concentration argument. Choose a power of two $N_0$ with $12n\le N_0<24n$, and draw independent uniform integers $u_i\in\{1,\ldots,N_0\}$. Define $$\begin{equation}
+The following application of the Isolation Lemma of Mulmuley, Vazirani, and Vazirani [13] allows a complex-valued checksum to detect a solution without an anti-concentration argument. Choose a power of two $N_0$ with $12n\le N_0<24n$, and draw independent uniform integers $u_i\in\{1,\ldots,N_0\}$. Define $$\begin{equation}
 \tag{2.1}
  C=1+nN_0,\qquad c_i=Ca_i+u_i,\qquad
  t_s=Ct+s\quad(0\le s\le nN_0).
@@ -104,7 +104,7 @@ For the rest of this section, fix the transformed weights $c_i$. For $V\subseteq
  \quad(0\le r\le q).$$ Fix a possible prefix of length $r-1$ and compare two possible choices $i,j$ for $X_r$. Couple the remaining ordered samples by interchanging $i$ and $j$. The resulting final sets either coincide, if the remainder contains the other index, or differ by the exchange $i\leftrightarrow j$. By Lemma 2.2, their deficiencies differ by at most $1$. Thus the possible conditional values of $M_r$, given the prefix of length $r-1$, lie in an interval of length at most $1$. Since $M_{r-1}$ is their mean, $|M_r-M_{r-1}|\le1$. The martingale differences are orthogonal in $L^2$, so $$\operatorname{Var}d(V_q)
  =\sum_{r=1}^q\mathbb E(M_r-M_{r-1})^2\le q.$$ The case $q=0$ is immediate. To compare expectations for consecutive sizes, use the first $q$ and first $q+1$ entries of one uniform random permutation, and apply the monotonicity in Lemma 2.2. ◻
 
-We now use distinct sums in the meet-in-the-middle algorithm of Horowitz and Sahni (Horowitz and Sahni 1974). Related distinctions between small subset-sum supports and the complementary regime appear in earlier Subset Sum algorithms (Austrin et al. 2016; Nederlof and Węgrzycki 2021). The procedure can stop without deciding the instance; that outcome means only that the later algorithm must be run.
+We now use distinct sums in the meet-in-the-middle algorithm of Horowitz and Sahni [8]. Related distinctions between small subset-sum supports and the complementary regime appear in earlier Subset Sum algorithms [1, 14]. The procedure can stop without deciding the instance; that outcome means only that the later algorithm must be run.
 
 **Proposition 2.4** (Capped preliminary search). *Given fixed transformed weights and targets from (2.1), there is a randomized procedure that either returns the correct decision for the original instance or returns CONTINUE. On every execution its running time is at most $$2^{0.489985n}\operatorname{poly}(n+b+2).$$ If $V$ is uniform among the $\lfloor n/2\rfloor$-element subsets and $\mathbb E d(V)>0.01004n$, then the probability of CONTINUE is $O(1/n)$, uniformly in the fixed weights.*
 
@@ -130,7 +130,7 @@ Reduction modulo a random prime makes any fixed false integer equality unlikely.
 
 **Lemma 2.5** (Random-prime collisions). *There are absolute constants $K$ and $L_*$ such that the following holds. For an integer $L\ge L_*$, let $p$ be uniform among the primes in $[2^L,2^{L+1})$. If $D$ is a nonzero integer with $|D|<2^B$, where $B\ge1$, then $$\Pr\{D\equiv0\pmod p\}\le KBL\,2^{-L}.$$ The same bound applies to the collision of two fixed unequal integers whose difference has absolute value less than $2^B$.*
 
-*Proof.* The prime number theorem gives at least $c_0 2^L/L$ primes in the specified interval for an absolute $c_0>0$ and all sufficiently large $L$. An explicit bound of this form is also given by Rosser and Schoenfeld (Rosser and Schoenfeld 1962, Corollary 3). The nonzero integer $D$ has fewer than $B$ distinct prime divisors, since their product is at most $|D|$ and each is at least $2$. Dividing this count by the number of available primes proves the claim. For two unequal integers, apply it to their difference. ◻
+*Proof.* The prime number theorem gives at least $c_0 2^L/L$ primes in the specified interval for an absolute $c_0>0$ and all sufficiently large $L$. An explicit bound of this form is also given by Rosser and Schoenfeld [16, Corollary 3]. The nonzero integer $D$ has fewer than $B$ distinct prime divisors, since their product is at most $|D|$ and each is at least $2$. Dividing this count by the number of available primes proves the claim. For two unequal integers, apply it to their difference. ◻
 
 ## A fixed filtering construction
 
@@ -250,7 +250,7 @@ Let $\mathcal P$ be the collection of all blockwise grid triples satisfying (4.5
  \qquad 0\le\ell<B_\pi.$$ Their vectors have coordinates $$y_i(h)=\phi_i+hB_\pi b_i\pmod P,
  \qquad z_i(\ell)=-\ell b_i\pmod P.$$ The pair $(h,\ell)$ represents $k=hB_\pi+\ell$ uniquely, and $y_i(h)-z_i(\ell)=x_i(k)$. Pairs representing $k\ge P$ will be discarded only when contributions are evaluated. The high and low digit ranges have sizes $2^{H_\pi n+O(1)}$ and $2^{(\eta-H_\pi)n+O(1)}$, respectively; together they represent $2^{\eta n+O(1)}$ pairs.
 
-We test each digit vector separately against random block tables. This organization is an asymmetric filtering construction; related filter frameworks also distinguish the two marginal acceptance probabilities from their joint acceptance probability (Christiani 2017). The estimates required here are proved below. For each block $B_j$, generate $$\begin{equation}
+We test each digit vector separately against random block tables. This organization is an asymmetric filtering construction; related filter frameworks also distinguish the two marginal acceptance probabilities from their joint acceptance probability [7]. The estimates required here are proved below. For each block $B_j$, generate $$\begin{equation}
  R_j=2^{\lceil(\alpha D_j+4\epsilon)d_j\rceil}
  \tag{4.7}
 \end{equation}$$ independent tables. At each coordinate of a table independently, its label is $*$ with probability $1-\alpha$ and otherwise a uniform $\theta\in\mathbb Z/P\mathbb Z$ with probability $\alpha$. Tables in distinct blocks and patterns are independent, and all are independent of the phases. Distinct table indices are retained even when their labels coincide.
@@ -356,7 +356,7 @@ If $\alpha U_\pi<\Delta$, take $N=2^{\lceil\tau n\rceil}$ independent uniform ma
  0,&\text{otherwise}.
  \end{cases}
  \tag{4.19}
-\end{equation}$$ The inverse-multiplicity correction is the usual principle of counting each object once across overlapping representations (Karp et al. 1989, sec. 5). Here the summands are complex and we need an absolute error bound, so we give the relevant calculation. Conditional on phases and tables in $\mathcal G$, a frequency of this pattern is sampled with probability $\mu_\pi(k)/L_\pi$. Hence the sample mean is unbiased for $v_{\pi,\rho}$ and its mean squared error is at most $$\begin{equation}
+\end{equation}$$ The inverse-multiplicity correction is the usual principle of counting each object once across overlapping representations [11, Section 5]. Here the summands are complex and we need an absolute error bound, so we give the relevant calculation. Conditional on phases and tables in $\mathcal G$, a frequency of this pattern is sampled with probability $\mu_\pi(k)/L_\pi$. Hence the sample mean is unbiased for $v_{\pi,\rho}$ and its mean squared error is at most $$\begin{equation}
  \frac1N\,\frac{L_\pi}{P^2}
  \sum_{\substack{k<P\\\text{pattern}(k)=\pi}}|J_\rho(k)|^2.
  \tag{4.20}
@@ -410,7 +410,7 @@ The rational probabilities in the label choices, finite uniform draws, and phase
 
 ## Extracting the modular aliases
 
-The modular checksum includes subsets whose integer sum is not the target. This section lists precisely those unwanted subsets, so that their phase contributions can be subtracted. We use multiple representations of a subset by two masks on a small common block, together with modular filtering. This representation method and the distinction between many and few distinct subset sums have precedents in (Howgrave-Graham and Joux 2010; Austrin et al. 2016; Nederlof and Węgrzycki 2021). The additional feature here is an exclusion rule: pairs with the exact target weight are skipped without being visited, even when their masks overlap. That rule is what makes the number of visited pairs small.
+The modular checksum includes subsets whose integer sum is not the target. This section lists precisely those unwanted subsets, so that their phase contributions can be subtracted. We use multiple representations of a subset by two masks on a small common block, together with modular filtering. This representation method and the distinction between many and few distinct subset sums have precedents in [9, 1, 14]. The additional feature here is an exclusion rule: pairs with the exact target weight are skipped without being visited, even when their masks overlap. That rule is what makes the number of visited pairs small.
 
 Throughout this section, fix the transformed weights $c_i$ and targets $t_s$ from (2.1). Their bit lengths are $O(b+\log n)$. The low-deficiency condition (2.3) will be used only to prove coverage; the list and pair bounds hold without it. The algorithm does not test this condition. It is the case in which the preliminary exact procedure need not already decide the instance. For the present construction we impose the input-length guard $$\begin{equation}
  b\le 2^{.00001n}.
@@ -788,7 +788,7 @@ For all the exponential evaluations one may use $$\begin{equation}
 
 ### Controlling the inner quadratures
 
-We use the following form of the analytic trapezoid estimate (Trefethen and Weideman 2014, Theorem 3.2). If a $2\pi$-periodic function $h$ is analytic on a neighborhood of the closed strip $|\operatorname{Im}z|\le\sigma$ and $|h(z)|\le B_0$ there, then $$\begin{equation}
+We use the following form of the analytic trapezoid estimate [18, Theorem 3.2]. If a $2\pi$-periodic function $h$ is analytic on a neighborhood of the closed strip $|\operatorname{Im}z|\le\sigma$ and $|h(z)|\le B_0$ there, then $$\begin{equation}
 \tag{A.6}
  \left|T_{64}(h)-\int h\right|
        \le\frac{2B_0}{e^{64\sigma}-1}.
@@ -853,38 +853,38 @@ Now (A.2), (A.11), and (A.12) imply $$8.5\operatorname{Re}(\Delta-u)
 
 ## References
 
-Austrin, Per, Petteri Kaski, Mikko Koivisto, and Jesper Nederlof. 2016. “Dense Subset Sum May Be the Hardest.” *33rd Symposium on Theoretical Aspects of Computer Science*, Leibniz international proceedings in informatics, vol. 47: 13:1–14. <https://doi.org/10.4230/LIPIcs.STACS.2016.13>.
+**[1]** Per Austrin, Petteri Kaski, Mikko Koivisto, and Jesper Nederlof, *Dense Subset Sum may be the hardest*, 33rd Symposium on Theoretical Aspects of Computer Science, Leibniz International Proceedings in Informatics, vol. 47, Schloss Dagstuhl–Leibniz-Zentrum für Informatik, 2016, pp. 13:1–13:14.
 
-Becker, Anja, Jean-Sébastien Coron, and Antoine Joux. 2011. “Improved Generic Algorithms for Hard Knapsacks.” *Advances in Cryptology–EUROCRYPT 2011*, Lecture notes in computer science, vol. 6632: 364–85. <https://doi.org/10.1007/978-3-642-20465-4_21>.
+**[2]** Anja Becker, Jean-Sébastien Coron, and Antoine Joux, *Improved generic algorithms for hard knapsacks*, Advances in Cryptology–EUROCRYPT 2011, Lecture Notes in Computer Science, vol. 6632, Springer, 2011, pp. 364–385.
 
-Bellman, Richard. 1957. *Dynamic Programming*. Princeton University Press.
+**[3]** Richard Bellman, *Dynamic programming*, Princeton University Press, 1957.
 
-Bringmann, Karl. 2017. “A Near-Linear Pseudopolynomial Time Algorithm for Subset Sum.” *Proceedings of the 28th Annual ACM-SIAM Symposium on Discrete Algorithms*, 1073–84. <https://doi.org/10.1137/1.9781611974782.69>.
+**[4]** Karl Bringmann, *A near-linear pseudopolynomial time algorithm for Subset Sum*, Proceedings of the 28th Annual ACM-SIAM Symposium on Discrete Algorithms, SIAM, 2017, pp. 1073–1084.
 
-Chan, Timothy M. 2026. “Derandomizing Pseudopolynomial Algorithms for Subset Sum.” *Proceedings of the 37th Annual ACM-SIAM Symposium on Discrete Algorithms*, 3600–3610. <https://doi.org/10.1137/1.9781611978971.131>.
+**[5]** Timothy M. Chan, *Derandomizing pseudopolynomial algorithms for Subset Sum*, Proceedings of the 37th Annual ACM-SIAM Symposium on Discrete Algorithms, SIAM, 2026, pp. 3600–3610.
 
-Chen, Xi, Yaonan Jin, Tim Randolph, and Rocco A. Servedio. 2023. “Subset Sum in Time $2^{n/2}/\operatorname{poly}(n)$.” *Approximation, Randomization, and Combinatorial Optimization. Algorithms and Techniques (APPROX/RANDOM 2023)*, Leibniz international proceedings in informatics, vol. 275: 39:1–18. <https://doi.org/10.4230/LIPIcs.APPROX/RANDOM.2023.39>.
+**[6]** Xi Chen, Yaonan Jin, Tim Randolph, and Rocco A. Servedio, *Subset Sum in time $2^{n/2}/\operatorname{poly}(n)$*, Approximation, Randomization, and Combinatorial Optimization. Algorithms and Techniques (APPROX/RANDOM 2023), Leibniz International Proceedings in Informatics, vol. 275, Schloss Dagstuhl–Leibniz-Zentrum für Informatik, 2023, pp. 39:1–39:18.
 
-Christiani, Tobias. 2017. “A Framework for Similarity Search with Space-Time Tradeoffs Using Locality-Sensitive Filtering.” *Proceedings of the 28th Annual ACM-SIAM Symposium on Discrete Algorithms*, 31–46. <https://doi.org/10.1137/1.9781611974782.3>.
+**[7]** Tobias Christiani, *A framework for similarity search with space-time tradeoffs using locality-sensitive filtering*, Proceedings of the 28th Annual ACM-SIAM Symposium on Discrete Algorithms, SIAM, 2017, pp. 31–46.
 
-Horowitz, Ellis, and Sartaj Sahni. 1974. “Computing Partitions with Applications to the Knapsack Problem.” *Journal of the ACM* 21 (2): 277–92. <https://doi.org/10.1145/321812.321823>.
+**[8]** Ellis Horowitz and Sartaj Sahni, *Computing partitions with applications to the knapsack problem*, Journal of the ACM **21** (1974), no. 2, 277–292.
 
-Howgrave-Graham, Nick, and Antoine Joux. 2010. “New Generic Algorithms for Hard Knapsacks.” *Advances in Cryptology–EUROCRYPT 2010*, Lecture notes in computer science, vol. 6110: 235–56. <https://doi.org/10.1007/978-3-642-13190-5_12>.
+**[9]** Nick Howgrave-Graham and Antoine Joux, *New generic algorithms for hard knapsacks*, Advances in Cryptology–EUROCRYPT 2010, Lecture Notes in Computer Science, vol. 6110, Springer, 2010, pp. 235–256.
 
-Karp, Richard M. 1972. “Reducibility Among Combinatorial Problems.” In *Complexity of Computer Computations*, edited by Raymond E. Miller, James W. Thatcher, and Jean D. Bohlinger. Plenum Press. <https://doi.org/10.1007/978-1-4684-2001-2_9>.
+**[10]** Richard M. Karp, *Reducibility among combinatorial problems*, Complexity of Computer Computations (Raymond E. Miller, James W. Thatcher, and Jean D. Bohlinger, eds.), Plenum Press, 1972, pp. 85–103.
 
-Karp, Richard M., Michael Luby, and Neal Madras. 1989. “Monte-Carlo Approximation Algorithms for Enumeration Problems.” *Journal of Algorithms* 10 (3): 429–48. <https://doi.org/10.1016/0196-6774(89)90038-2>.
+**[11]** Richard M. Karp, Michael Luby, and Neal Madras, *Monte-Carlo approximation algorithms for enumeration problems*, Journal of Algorithms **10** (1989), no. 3, 429–448.
 
-Koiliaris, Konstantinos, and Chao Xu. 2017. “A Faster Pseudopolynomial Time Algorithm for Subset Sum.” *Proceedings of the 28th Annual ACM-SIAM Symposium on Discrete Algorithms*, 1062–72. <https://doi.org/10.1137/1.9781611974782.68>.
+**[12]** Konstantinos Koiliaris and Chao Xu, *A faster pseudopolynomial time algorithm for Subset Sum*, Proceedings of the 28th Annual ACM-SIAM Symposium on Discrete Algorithms, SIAM, 2017, pp. 1062–1072.
 
-Mulmuley, Ketan, Umesh V. Vazirani, and Vijay V. Vazirani. 1987. “Matching Is as Easy as Matrix Inversion.” *Proceedings of the 19th Annual ACM Symposium on Theory of Computing*, 345–54. <https://doi.org/10.1145/28395.383347>.
+**[13]** Ketan Mulmuley, Umesh V. Vazirani, and Vijay V. Vazirani, *Matching is as easy as matrix inversion*, Proceedings of the 19th Annual ACM Symposium on Theory of Computing, ACM, 1987, pp. 345–354.
 
-Nederlof, Jesper, and Karol Węgrzycki. 2021. “Improving Schroeppel and Shamir’s Algorithm for Subset Sum via Orthogonal Vectors.” *Proceedings of the 53rd Annual ACM SIGACT Symposium on Theory of Computing*, 1670–83. <https://doi.org/10.1145/3406325.3451024>.
+**[14]** Jesper Nederlof and Karol Węgrzycki, *Improving Schroeppel and Shamir’s algorithm for Subset Sum via orthogonal vectors*, Proceedings of the 53rd Annual ACM SIGACT Symposium on Theory of Computing, ACM, 2021, pp. 1670–1683.
 
-Randolph, Tim, and Karol Węgrzycki. 2026. “Beating Meet-in-the-Middle for Subset Balancing Problems.” *Proceedings of the 58th Annual ACM Symposium on Theory of Computing*, 1314–25. <https://doi.org/10.1145/3798129.3800841>.
+**[15]** Tim Randolph and Karol Węgrzycki, *Beating meet-in-the-middle for subset balancing problems*, Proceedings of the 58th Annual ACM Symposium on Theory of Computing, ACM, 2026, pp. 1314–1325.
 
-Rosser, J. Barkley, and Lowell Schoenfeld. 1962. “Approximate Formulas for Some Functions of Prime Numbers.” *Illinois Journal of Mathematics* 6 (1): 64–94. <https://doi.org/10.1215/ijm/1255631807>.
+**[16]** J. Barkley Rosser and Lowell Schoenfeld, *Approximate formulas for some functions of prime numbers*, Illinois Journal of Mathematics **6** (1962), no. 1, 64–94.
 
-Schroeppel, Richard, and Adi Shamir. 1981. “A $T=O(2^{n/2})$, $S=O(2^{n/4})$ Algorithm for Certain NP-Complete Problems.” *SIAM Journal on Computing* 10 (3): 456–64. <https://doi.org/10.1137/0210033>.
+**[17]** Richard Schroeppel and Adi Shamir, *A $T=O(2^{n/2})$, $S=O(2^{n/4})$ algorithm for certain NP-complete problems*, SIAM Journal on Computing **10** (1981), no. 3, 456–464.
 
-Trefethen, Lloyd N., and J. A. C. Weideman. 2014. “The Exponentially Convergent Trapezoidal Rule.” *SIAM Review* 56 (3): 385–458. <https://doi.org/10.1137/130932132>.
+**[18]** Lloyd N. Trefethen and J. A. C. Weideman, *The exponentially convergent trapezoidal rule*, SIAM Review **56** (2014), no. 3, 385–458.

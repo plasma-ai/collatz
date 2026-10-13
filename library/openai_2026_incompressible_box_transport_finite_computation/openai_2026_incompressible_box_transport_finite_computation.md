@@ -20,15 +20,15 @@ The remaining constructions answer more specific questions. Two tape coordinates
 
 ### Prior work and the role of forcing
 
-The computational starting point is Turing’s finite machine model (Turing 1936--1937). Landauer’s discussion of retained intermediate information (Landauer 1961, sec. 3) and Bennett’s explicit history recording (Bennett 1973, Eqs. (9)–(11)) explain how an irreversible computation can be embedded in an invertible mechanism. We use that principle, but prove the finite guarded tables and their complete inverses here. No complexity bound or history-erasure procedure from those works is asserted for these tables.
+The computational starting point is Turing’s finite machine model [13]. Landauer’s discussion of retained intermediate information [5, Section 3] and Bennett’s explicit history recording [1, Eqs. (9)–(11)] explain how an irreversible computation can be embedded in an invertible mechanism. We use that principle, but prove the finite guarded tables and their complete inverses here. No complexity bound or history-erasure procedure from those works is asserted for these tables.
 
-Moore’s generalized shifts turn symbolic updates into affine operations on positional expansions (Moore 1990, 1991). Our gapped expansions serve the same purpose. Moore also realizes invertible generalized shifts by smooth planar diffeomorphisms and three-dimensional flows (Moore 1991, sec. 6, Theorem 12 and its corollary). Cardona, Miranda, Peralta-Salas and Presas extend the affine maps on neighborhoods of separated planar blocks to an area-preserving disk diffeomorphism, using contraction, transport, expansion and Moser’s area correction (Cardona et al. 2021, Proposition 5.1). This is a geometric predecessor of the routing problem here. Our local curl formulas implement positive diagonal determinant-one motions in three dimensions directly; the proof supplies effective support and neighborhood bounds and controls observation at intermediate times.
+Moore’s generalized shifts turn symbolic updates into affine operations on positional expansions [7, 8]. Our gapped expansions serve the same purpose. Moore also realizes invertible generalized shifts by smooth planar diffeomorphisms and three-dimensional flows [8, Section 6, Theorem 12 and its corollary]. Cardona, Miranda, Peralta-Salas and Presas extend the affine maps on neighborhoods of separated planar blocks to an area-preserving disk diffeomorphism, using contraction, transport, expansion and Moser’s area correction [3, Proposition 5.1]. This is a geometric predecessor of the routing problem here. Our local curl formulas implement positive diagonal determinant-one motions in three dimensions directly; the proof supplies effective support and neighborhood bounds and controls observation at intermediate times.
 
-Computational universality has been established for stationary Euler flows with adapted geometry (Cardona et al. 2021). Cardona, Miranda and Peralta-Salas also construct universal Euclidean Beltrami flows, with infinite energy, and robust simulations of tape-bounded machines by unforced Navier–Stokes flows on a flat torus (Cardona et al. 2023, arXiv version 3, Theorem 1 and Remark 29). Dyhr, González-Prieto, Miranda and Peralta-Salas obtain stationary unforced Navier–Stokes universality using an adapted metric and the Hodge Laplacian (Dyhr et al. 2026, Theorem A).
+Computational universality has been established for stationary Euler flows with adapted geometry [3]. Cardona, Miranda and Peralta-Salas also construct universal Euclidean Beltrami flows, with infinite energy, and robust simulations of tape-bounded machines by unforced Navier–Stokes flows on a flat torus [2, arXiv version 3, Theorem 1 and Remark 29]. Dyhr, González-Prieto, Miranda and Peralta-Salas obtain stationary unforced Navier–Stokes universality using an adapted metric and the Hodge Laplacian [4, Theorem A].
 
 Here the ambient metric is fixed and flat, the viscosity is prescribed, and the initial velocity is zero. The machine is placed in an external body force. Given an explicit solenoidal velocity $U$, the identity $f=U_t+(U\cdot\nabla)U-\nu\Delta U$ supplies that force. The mathematical work is the effective construction of $U$ and its all-time observation, followed by uniqueness in the stated comparison class. We do not assert a regularity theorem for arbitrary fluid data.
 
-The companion (OpenAI 2026a) gives an entry construction using solenoidal shears, and (OpenAI 2026b) treats prefix instructions and other planar or normal-compensated realizations. They explain adjacent geometric choices; the proofs of the present full-box mechanisms are given here. The final input-offset application explicitly imports the planar processor and spatial clock of (OpenAI 2026c), with the exact parameters and conclusions stated in Section 15.2. The companion (OpenAI 2026d) detects computation from an integral of the velocity field on $\mathbb R^2\times\mathbb T$ via an advection–diffusion estimate. The end of Section 8 compares that event with the path of one material particle studied here.
+The companion [9] gives an entry construction using solenoidal shears, and [10] treats prefix instructions and other planar or normal-compensated realizations. They explain adjacent geometric choices; the proofs of the present full-box mechanisms are given here. The final input-offset application explicitly imports the planar processor and spatial clock of [11], with the exact parameters and conclusions stated in Section 15.2. The companion [12] detects computation from an integral of the velocity field on $\mathbb R^2\times\mathbb T$ via an advection–diffusion estimate. The end of Section 8 compares that event with the path of one material particle studied here.
 
 ### Equation, effectiveness and reading path
 
@@ -90,7 +90,7 @@ In every case the resulting pointwise energy inequality is $$\frac12\frac d{dt}\
 
 On the torus every integration by parts is periodic and has no boundary term. The specified classical regularity justifies norm differentiation, diffusion, and pressure cancellation. The same energy inequality gives uniqueness and the mean-zero normalization fixes pressure. In either domain, the smooth reference velocity and its bounded spatial derivative give unique material trajectories; bounded speed prevents finite-time escape. Solving backwards on a finite interval gives the inverse flow, and smooth ODE dependence gives its smoothness. ◻
 
-Cases (i)–(v) identify the precise hypotheses used by the applications; their presence in a common lemma does not replace a theorem’s declared comparison class by a different one. In particular, a pressure norm is not silently imposed in a gradient-only application. The proof is the classical energy comparison for prescribed smooth solutions (Leray 1934, sec. 18), with its noncompact pressure pairings made explicit.
+Cases (i)–(v) identify the precise hypotheses used by the applications; their presence in a common lemma does not replace a theorem’s declared comparison class by a different one. In particular, a pressure norm is not silently imposed in a gradient-only application. The proof is the classical energy comparison for prescribed smooth solutions [6, Section 18], with its noncompact pressure pairings made explicit.
 
 For the flow $\Phi_t$, differentiation of its trajectory equation gives $$U(t)=(\partial_t\Phi_t)\circ\Phi_t^{-1},\qquad
  \partial_{tt}\Phi_t(a)=
@@ -348,7 +348,7 @@ For injectivity on all relative tapes, into Go the old cursor is output offset $
 
 ## History conventions and branch subdivision
 
-The general box motions now let us choose a recorder and an observer separately. We begin with the two frontier recorders in Section 5, which retain history in the sense of Bennett (Bennett 1973). Later we retain the distinct neighboring-cell guards and persistent-mark tables needed by other realizations. A full-domain inverse, not merely agreement along an initialized run, is the criterion for sharing a compiler.
+The general box motions now let us choose a recorder and an observer separately. We begin with the two frontier recorders in Section 5, which retain history in the sense of Bennett [1]. Later we retain the distinct neighboring-cell guards and persistent-mark tables needed by other realizations. A full-domain inverse, not merely agreement along an initialized run, is the criterion for sharing a compiler.
 
 For these applications let $A$ be the work alphabet with distinguished blank, $Q$ the states, $q_0$ the initial state, and $H\subseteq Q$ the halting states. Write $h_n$ for the work head after $n$ steps and $$\delta(q,a)=(q^+(r),b(r),d(r)),\qquad
  r=(q,a)\in\mathcal R=(Q\setminus H)\times A,
@@ -366,7 +366,7 @@ Initialize $M_{q_0,0}$ with all marks zero, frontier at $r_0$, and empty history
 
 ### From symbolic cylinders to closed rectangles
 
-Radix encodings turn a push or pop of a tape letter into an affine map; this is the generalized-shift viewpoint of Moore (Moore 1990, 1991). The following calculation adds the separation of full closed rectangles needed for smooth localization.
+Radix encodings turn a push or pop of a tape letter into an affine map; this is the generalized-shift viewpoint of Moore [7, 8]. The following calculation adds the separation of full closed rectangles needed for smooth localization.
 
 **Lemma 6.2** (Separated rectangle codes). *Let a deterministic partial tape table on an alphabet $\Gamma$ of size $m$ have the two incoming properties of Lemma 5.1. Assign distinct odd digits $e(a)\in\{1,3,\ldots,2m-1\}$ and choose an integer $B\ge2m+1$. Its local rules admit effective positive diagonal affine maps of determinant one between finite families of closed planar rectangles. Sources are pairwise separated, as are targets. Both the minimal subdivision and the subdivision by both adjacent letters given below realize every tape in their full symbolic cylinders.*
 
@@ -594,7 +594,7 @@ Park box $i$ at $(4i,4,0)$, reserving the horizontal rectangle $[4i-1/2,4i+1/2]\
 
 Repeat this unit pulse from zero. Nonhalting endpoint boxes and all parking boxes have nonnegative first coordinate. Translations preserve that bound, and strain takes place in positive parking envelopes. Therefore a nonhalting path never enters the negative observation box. A halting code lies in $[-3,-2]\times[0,1]\times\{0\}$ inside it. The residual proposition finishes the proof. Loading was a repeated instruction, so no exceptional first-time force is required. ◻
 
-*Remark 8.8* (A different observation regime). For comparison, the distinct velocity-field detector of (OpenAI 2026d, Theorem 1.1(2) and Section 5) uses $\mathbb R^2\times\mathbb T$ and the event $\int_{\{X_2>0\}\times\mathbb T}u_3>1/2$. Its force has globally bounded mixed derivatives and horizontal support compact on each finite time interval. The nonnegative scalar velocity has diffusion tails; after loading its total mass is one. Its cutoff estimate gives loss $\delta<1/24$, nonhalting mass at most $\delta$ in the observed half-space, and halting mass above $3/4$. Those conclusions follow from the cited advection–diffusion proof and have no uniform spatial support assertion. They are a separate force and observation regime from the material test proved here.
+*Remark 8.8* (A different observation regime). For comparison, the distinct velocity-field detector of [12, Theorem 1.1(2) and Section 5] uses $\mathbb R^2\times\mathbb T$ and the event $\int_{\{X_2>0\}\times\mathbb T}u_3>1/2$. Its force has globally bounded mixed derivatives and horizontal support compact on each finite time interval. The nonnegative scalar velocity has diffusion tails; after loading its total mass is one. Its cutoff estimate gives loss $\delta<1/24$, nonhalting mass at most $\delta$ in the observed half-space, and halting mass above $3/4$. Those conclusions follow from the cited advection–diffusion proof and have no uniform spatial support assertion. They are a separate force and observation regime from the material test proved here.
 
 ## Compact support and onto slow clocks
 
@@ -648,7 +648,7 @@ For a nonhalting run all used endpoint centers have first coordinate at least tw
 
 ## Persistent marks and guarded history routes
 
-The preceding recorders clear the work-head mark at each checkpoint. We now retain that mark, or replace the moving history pointer by a guarded boundary between occupied and unused cells. These changes give different partial maps on arbitrary tapes, even though their initialized executions simulate the same machine. We prove each inverse on its declared domain before using it to separate the geometric branch images. The use of retained history follows the reversible-computation idea of Bennett (Bennett 1973); the local guards and geometric interfaces are established here.
+The preceding recorders clear the work-head mark at each checkpoint. We now retain that mark, or replace the moving history pointer by a guarded boundary between occupied and unused cells. These changes give different partial maps on arbitrary tapes, even though their initialized executions simulate the same machine. We prove each inverse on its declared domain before using it to separate the geometric branch images. The use of retained history follows the reversible-computation idea of Bennett [1]; the local guards and geometric interfaces are established here.
 
 In this section an input word occupies cells $0,1,\ldots$, the other work cells are blank, and the initial head is at zero. All constructions include initial halting. When one halt state $h$ is used, identify the original halting states with $h$ and redirect incoming instructions; there are no outgoing halting instructions to preserve. If necessary adjoin an unreachable halt state. We write $X(t;a)=\Phi_t(a)$ for the trajectory from $a$.
 
@@ -1461,7 +1461,7 @@ The new path is $X(\log(1+t);a_0)$. The clock lemma preserves the event and the 
 
 ### The input-offset alternative
 
-A fixed material label can also be retained by shifting the state charts by the initial tape code. The complete planar routing and spatial-clock construction for this choice belongs to (OpenAI 2026c, Theorem 4.1 and Section 5). The following application fixes its match with the present conventions.
+A fixed material label can also be retained by shifting the state charts by the initial tape code. The complete planar routing and spatial-clock construction for this choice belongs to [11, Theorem 4.1 and Section 5]. The following application fixes its match with the present conventions.
 
 **Corollary 15.2** (Two profiles of the input-offset processor). *On $\mathbb T^3$, the fixed label $P=(1/4,1/4,0)$ and strip $O=\{1/32<Y<1/8\}$ realize halting from zero velocity by two effective mean-zero general forces. One is stationary after time one. The other tends to zero uniformly and has every mixed-derivative spatial supremum norm in $L^2(0,\infty)$. Both have bounded mixed derivatives, zero prescribed pressure, uniformly bounded kinetic energy, and uniqueness in the torus comparison class.*
 
@@ -1474,7 +1474,7 @@ A fixed material label can also be retained by shifting the state charts by the 
  W=(V_1(Z,X,Y),V_2(Z,X,Y),\partial_X(X\chi_*(X,Y))),
 \end{equation}$$ with the compactly supported products extended periodically. It is solenoidal and mean zero; its phase speed is one along the tracked path. Its trajectory from $P$ enters $O$ exactly upon halting. These are the specific geometric imports, rather than an identification based only on the headline conclusion.
 
-Take the stationary and slow profiles from (OpenAI 2026c, sec. 5 and Proposition 6.1), respectively: $$\begin{equation}
+Take the stationary and slow profiles from [11, Section 5 and Proposition 6.1], respectively: $$\begin{equation}
 \tag{47}
  \alpha_0=\sigma(2t-1),\qquad \alpha_1=\sigma(2t-1)/(1+t).
 \end{equation}$$ Their exact force formula at the fixed physical viscosity is $$\begin{equation}
@@ -1485,28 +1485,28 @@ Take the stationary and slow profiles from (OpenAI 2026c, sec. 5 and Proposition
 
 ## References
 
-Bennett, Charles H. 1973. “Logical Reversibility of Computation.” *IBM Journal of Research and Development* 17 (6): 525–32. <https://doi.org/10.1147/rd.176.0525>.
+**[1]** Charles H. Bennett. Logical reversibility of computation. *IBM Journal of Research and Development*, 17(6):525–532, 1973.
 
-Cardona, Robert, Eva Miranda, and Daniel Peralta-Salas. 2023. “Computability and Beltrami Fields in Euclidean Space.” *Journal de Mathématiques Pures Et Appliquées* 169: 50–81. <https://doi.org/10.1016/j.matpur.2022.11.007>.
+**[2]** Robert Cardona, Eva Miranda, and Daniel Peralta-Salas. Computability and Beltrami fields in Euclidean space. *Journal de Mathématiques Pures et Appliquées*, 169:50–81, 2023.
 
-Cardona, Robert, Eva Miranda, Daniel Peralta-Salas, and Francisco Presas. 2021. “Constructing Turing Complete Euler Flows in Dimension 3.” *Proceedings of the National Academy of Sciences* 118 (19): e2026818118. <https://doi.org/10.1073/pnas.2026818118>.
+**[3]** Robert Cardona, Eva Miranda, Daniel Peralta-Salas, and Francisco Presas. Constructing Turing complete Euler flows in dimension 3. *Proceedings of the National Academy of Sciences*, 118(19):e2026818118, 2021.
 
-Dyhr, Søren, Ángel González-Prieto, Eva Miranda, and Daniel Peralta-Salas. 2026. “Turing Complete Navier–Stokes Steady States via Cosymplectic Geometry.” *PNAS Nexus* 5 (5): pgag131. <https://doi.org/10.1093/pnasnexus/pgag131>.
+**[4]** Søren Dyhr, Ángel González-Prieto, Eva Miranda, and Daniel Peralta-Salas. Turing complete Navier–Stokes steady states via cosymplectic geometry. *PNAS Nexus*, 5(5):pgag131, 2026.
 
-Landauer, Rolf. 1961. “Irreversibility and Heat Generation in the Computing Process.” *IBM Journal of Research and Development* 5 (3): 183–91. <https://doi.org/10.1147/rd.53.0183>.
+**[5]** Rolf Landauer. Irreversibility and heat generation in the computing process. *IBM Journal of Research and Development*, 5(3):183–191, 1961.
 
-Leray, Jean. 1934. “Sur Le Mouvement d’un Liquide Visqueux Emplissant l’espace.” *Acta Mathematica* 63: 193–248. <https://doi.org/10.1007/BF02547354>.
+**[6]** Jean Leray. Sur le mouvement d’un liquide visqueux emplissant l’espace. *Acta Mathematica*, 63:193–248, 1934.
 
-Moore, Cristopher. 1990. “Unpredictability and Undecidability in Dynamical Systems.” *Physical Review Letters* 64 (20): 2354–57. <https://doi.org/10.1103/PhysRevLett.64.2354>.
+**[7]** Cristopher Moore. Unpredictability and undecidability in dynamical systems. *Physical Review Letters*, 64(20):2354–2357, 1990.
 
-Moore, Cristopher. 1991. “Generalized Shifts: Unpredictability and Undecidability in Dynamical Systems.” *Nonlinearity* 4 (2): 199–230. <https://doi.org/10.1088/0951-7715/4/2/002>.
+**[8]** Cristopher Moore. Generalized shifts: unpredictability and undecidability in dynamical systems. *Nonlinearity*, 4(2):199–230, 1991.
 
-OpenAI. 2026a. *Finite Instructions and Solenoidal Shear Flows*. OpenAI Math Release preprint [OAI:Finite-Instructions-and-Solenoidal-Shear-Flows-September-27-2026](https://github.com/openai/math/blob/main/preprints/Finite-Instructions-and-Solenoidal-Shear-Flows-September-27-2026/manuscript.pdf).
+**[9]** OpenAI. Finite Instructions and Solenoidal Shear Flows. OpenAI Math Release preprint [OAI:Finite-Instructions-and-Solenoidal-Shear-Flows-September-27-2026](https://github.com/openai/math/blob/main/preprints/Finite-Instructions-and-Solenoidal-Shear-Flows-September-27-2026/manuscript.pdf), 2026.
 
-OpenAI. 2026b. *Prefix Instructions and Incompressible Flows*. OpenAI Math Release preprint [OAI:Prefix-Instructions-and-Incompressible-Flows-September-27-2026](https://github.com/openai/math/blob/main/preprints/Prefix-Instructions-and-Incompressible-Flows-September-27-2026/manuscript.pdf).
+**[10]** OpenAI. Prefix Instructions and Incompressible Flows. OpenAI Math Release preprint [OAI:Prefix-Instructions-and-Incompressible-Flows-September-27-2026](https://github.com/openai/math/blob/main/preprints/Prefix-Instructions-and-Incompressible-Flows-September-27-2026/manuscript.pdf), 2026.
 
-OpenAI. 2026c. *Universal Computation with Eventually Stationary Navier–Stokes Forcing*. OpenAI Math Release preprint [OAI:Universal-Computation-with-Eventually-Stationary-Navier-Stokes-Forcing-September-27-2026](https://github.com/openai/math/blob/main/preprints/Universal-Computation-with-Eventually-Stationary-Navier-Stokes-Forcing-September-27-2026/manuscript.pdf).
+**[11]** OpenAI. Universal Computation with Eventually Stationary Navier–Stokes Forcing. OpenAI Math Release preprint [OAI:Universal-Computation-with-Eventually-Stationary-Navier-Stokes-Forcing-September-27-2026](https://github.com/openai/math/blob/main/preprints/Universal-Computation-with-Eventually-Stationary-Navier-Stokes-Forcing-September-27-2026/manuscript.pdf), 2026.
 
-OpenAI. 2026d. *Velocity-Field Detection of Computation in Forced Navier–Stokes Flows*. OpenAI Math Release preprint [OAI:Velocity-Field-Detection-of-Computation-in-Forced-Navier-Stokes-Flows-September-27-2026](https://github.com/openai/math/blob/main/preprints/Velocity-Field-Detection-of-Computation-in-Forced-Navier-Stokes-Flows-September-27-2026/manuscript.pdf).
+**[12]** OpenAI. Velocity-Field Detection of Computation in Forced Navier–Stokes Flows. OpenAI Math Release preprint [OAI:Velocity-Field-Detection-of-Computation-in-Forced-Navier-Stokes-Flows-September-27-2026](https://github.com/openai/math/blob/main/preprints/Velocity-Field-Detection-of-Computation-in-Forced-Navier-Stokes-Flows-September-27-2026/manuscript.pdf), 2026.
 
-Turing, A. M. 1936--1937. “On Computable Numbers, with an Application to the Entscheidungsproblem.” *Proceedings of the London Mathematical Society*, 2nd series, vol. 42 (1936--1937): 230–65. <https://doi.org/10.1112/plms/s2-42.1.230>.
+**[13]** A. M. Turing. On computable numbers, with an application to the Entscheidungsproblem. *Proceedings of the London Mathematical Society*, 42:230–265, 1936–1937.

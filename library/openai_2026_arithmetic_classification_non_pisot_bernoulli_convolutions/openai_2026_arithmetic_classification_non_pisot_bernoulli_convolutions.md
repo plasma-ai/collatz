@@ -13,15 +13,15 @@ For $0<\lambda<1$, the unbiased Bernoulli convolution $\nu_\lambda$ is the law o
  Y_\lambda=\sum_{n=0}^{\infty}\varepsilon_n\lambda^n,
  \qquad \mathbb P(\varepsilon_n=1)=\mathbb P(\varepsilon_n=-1)=\tfrac12,
 \end{equation}$$ where the signs are independent. The series converges absolutely. We also use the bit form $\mu_\lambda$, the law of $$X_\lambda=\sum_{n=0}^{\infty}u_n\lambda^n,
- \qquad \mathbb P(u_n=0)=\mathbb P(u_n=1)=\tfrac12.$$ The relation $Y_\lambda=2X_\lambda-(1-\lambda)^{-1}$ preserves singularity and absolute continuity. A measure is singular if it gives full mass to a Borel set of Lebesgue measure zero. Bernoulli convolutions have pure type: they are either singular or absolutely continuous (Jessen and Wintner 1935, Theorem 11). The classification problem asks which of these alternatives holds for each parameter, including exceptional parameters.
+ \qquad \mathbb P(u_n=0)=\mathbb P(u_n=1)=\tfrac12.$$ The relation $Y_\lambda=2X_\lambda-(1-\lambda)^{-1}$ preserves singularity and absolute continuity. A measure is singular if it gives full mass to a Borel set of Lebesgue measure zero. Bernoulli convolutions have pure type: they are either singular or absolutely continuous [8, Theorem 11]. The classification problem asks which of these alternatives holds for each parameter, including exceptional parameters.
 
-For $\lambda<1/2$, a direct interval cover proves singularity; at $\lambda=1/2$, $\nu_\lambda$ is uniform on $[-2,2]$. The interval $(1/2,1)$ presents the arithmetic difficulty. A *Pisot number* is a real algebraic integer $\beta>1$ whose other conjugates have modulus less than one. Erdős proved singularity when $\lambda^{-1}$ is Pisot by showing that the Fourier transform does not tend to zero (Erdős 1939). Garsia subsequently established absolute continuity for a different arithmetic class, including reciprocals of algebraic integers of absolute norm two whose conjugates all have modulus greater than one (Garsia 1962).
+For $\lambda<1/2$, a direct interval cover proves singularity; at $\lambda=1/2$, $\nu_\lambda$ is uniform on $[-2,2]$. The interval $(1/2,1)$ presents the arithmetic difficulty. A *Pisot number* is a real algebraic integer $\beta>1$ whose other conjugates have modulus less than one. Erdős proved singularity when $\lambda^{-1}$ is Pisot by showing that the Fourier transform does not tend to zero [3]. Garsia subsequently established absolute continuity for a different arithmetic class, including reciprocals of algebraic integers of absolute norm two whose conjugates all have modulus greater than one [4].
 
-The almost-everywhere theory gives a complementary picture. Solomyak proved that $\nu_\lambda$ has an $L^2$ density for Lebesgue-almost every $\lambda\in(1/2,1)$ (Solomyak 1995). Hochman’s work relates dimension loss to very strong concentration of cylinder positions (Hochman 2014), and Shmerkin proved that the possible singular parameters in this interval form a set of Hausdorff dimension zero (Shmerkin 2014). Varjú proved full dimension for every transcendental parameter in this interval (Varjú 2019). These conclusions leave measure type at exceptional parameters to be resolved; full dimension alone does not imply absolute continuity. The survey (Peres et al. 2000) describes the classical development and the roles of arithmetic, overlap, and Fourier decay.
+The almost-everywhere theory gives a complementary picture. Solomyak proved that $\nu_\lambda$ has an $L^2$ density for Lebesgue-almost every $\lambda\in(1/2,1)$ [17]. Hochman’s work relates dimension loss to very strong concentration of cylinder positions [7], and Shmerkin proved that the possible singular parameters in this interval form a set of Hausdorff dimension zero [16]. Varjú proved full dimension for every transcendental parameter in this interval [18]. These conclusions leave measure type at exceptional parameters to be resolved; full dimension alone does not imply absolute continuity. The survey [12] describes the classical development and the roles of arithmetic, overlap, and Fourier decay.
 
-Garsia connected singularity with entropy of finite sums (Garsia 1963). Algebraic approximation also plays a central role in the dimension theory: Breuillard and Varjú showed that a dimension-deficient parameter can be approximated exceptionally closely by algebraic parameters whose Bernoulli convolutions also have dimension less than one (Breuillard and Varjú 2019, Theorem 1). The criterion below addresses measure type and also records the number and coefficient directions of nearby algebraic targets.
+Garsia connected singularity with entropy of finite sums [5]. Algebraic approximation also plays a central role in the dimension theory: Breuillard and Varjú showed that a dimension-deficient parameter can be approximated exceptionally closely by algebraic parameters whose Bernoulli convolutions also have dimension less than one [2, Theorem 1]. The criterion below addresses measure type and also records the number and coefficient directions of nearby algebraic targets.
 
-A *Salem number* is a real algebraic integer $\beta>1$ whose other conjugates consist of $\beta^{-1}$ and conjugates on the unit circle. In degree four there is a single nonreal conjugate pair. Salem proved that the Fourier transform of $\nu_\lambda$ tends to zero whenever $\lambda^{-1}$ is not Pisot (Salem 1943). Thus Fourier nondecay cannot prove singularity for Salem parameters. Marshall-Maldonado and Solomyak recently obtained quantitative decay estimates for these convolutions (Marshall-Maldonado and Solomyak 2026, Appendix B); those estimates do not decide absolute continuity. The existence of singular examples with non-Pisot reciprocal is explicitly recorded as open in the recent literature (Baker et al. 2026; Kern and Sterk 2026).
+A *Salem number* is a real algebraic integer $\beta>1$ whose other conjugates consist of $\beta^{-1}$ and conjugates on the unit circle. In degree four there is a single nonreal conjugate pair. Salem proved that the Fourier transform of $\nu_\lambda$ tends to zero whenever $\lambda^{-1}$ is not Pisot [14]. Thus Fourier nondecay cannot prove singularity for Salem parameters. Marshall-Maldonado and Solomyak recently obtained quantitative decay estimates for these convolutions [11, Appendix B]; those estimates do not decide absolute continuity. The existence of singular examples with non-Pisot reciprocal is explicitly recorded as open in the recent literature [1, 9].
 
 This paper gives an arithmetic criterion for every parameter and proves two classes of non-Pisot singularity results. The criterion in Theorem 2.1 uses finite sets of real algebraic units. Their minimal polynomials have coefficients in $\{-1,0,1\}$, prescribed degree, and irreducible reduction modulo two. A target unit is retained when nearby units supply sufficiently many distinct initial coefficient vectors in a fixed positive proportion of the coordinate orthants. Singularity is equivalent to one-sided approximation by these retained targets at a fixed geometric rate. All target sets are defined by finite polynomial algebra; their construction uses no information about the type of any Bernoulli convolution. The resulting classification is an approximation property, and need not provide a short test for membership at a given real parameter.
 
@@ -164,7 +164,7 @@ For every pair in Proposition 3.2, the difference $w=u-v$ has $w_0=-1$ and $|\s
 For fixed $M$, equivalence of norms on polynomials of degree at most $M$ gives $\kappa_M>0$ such that $$\sup_{0\leq t\leq1}\left|\sum_{k=0}^M b_kt^k\right|
        \geq\kappa_M\max_{k\leq M}|b_k|.$$ Apply this to the Taylor polynomial of $p(\lambda+xt)$. For $x\leq1$, (3.3) makes the right-hand side at least $\kappa_M\delta x^M$. The coefficient bound gives a uniform bound on the $(M+1)$st derivative in a fixed neighborhood of $\lambda$, so the Taylor remainder is $O_\lambda(x^{M+1})$, with $M$ fixed. Reducing $x_0$ proves the assertion with $c_0=\kappa_M\delta/2$. ◻
 
-To impose irreducibility without disturbing the prescribed coefficients, we use the prime-polynomial theorem in arithmetic progressions. We include the deduction needed here from the function-field Riemann hypothesis; its character-sum formulation is recalled in (Gorodetsky and Kovaleva 2024, Theorem 3.2 and Lemma 3.3).
+To impose irreducibility without disturbing the prescribed coefficients, we use the prime-polynomial theorem in arithmetic progressions. We include the deduction needed here from the function-field Riemann hypothesis; its character-sum formulation is recalled in [6, Theorem 3.2 and Lemma 3.3].
 
 **Lemma 3.4** (Irreducibles with prescribed initial coefficients). *Fix integers $D\geq2$ and $d>2D$. For all sufficiently large $n$, every polynomial $F\in\mathbb F_2[t]$ with $\deg F<Dn$ and $F(0)=1$ has a monic irreducible completion $P\in\mathbb F_2[t]$ satisfying $$\deg P=dn,
   \qquad P\equiv F+t^{Dn}\pmod{t^{Dn+1}}.$$ The threshold in $n$ is uniform in $F$.*
@@ -222,7 +222,7 @@ We have proved that a single $d$ works for every $j$, at every sufficiently larg
 
 The arithmetic criterion is compatible with the classical norm separation argument for Garsia parameters and the Fourier argument for Pisot parameters. The first example directly bounds the crowding in (2.2); the second establishes singularity and then uses Theorem 2.1 to obtain the approximation property.
 
-**Proposition 4.1** (Garsia parameters, (Garsia 1962)). *Let $\beta\in(1,2)$ be an algebraic integer of absolute norm $2$ whose conjugates all have modulus greater than $1$. Then $1/\beta\notin \mathcal C$, and $\nu_{1/\beta}$ is absolutely continuous.*
+**Proposition 4.1** (Garsia parameters, [4]). *Let $\beta\in(1,2)$ be an algebraic integer of absolute norm $2$ whose conjugates all have modulus greater than $1$. Then $1/\beta\notin \mathcal C$, and $\nu_{1/\beta}$ is absolutely continuous.*
 
 *Proof.* Put $\lambda=1/\beta$. Consider distinct vectors $w,w'\in\{-1,0,1\}^n$ lying in one closed orthant. Their difference has coefficients in $\{-1,0,1\}$, so $$P(t)=\sum_{i=0}^{n-1}(w_i-w'_i)t^{n-1-i}$$ is a nonzero polynomial of that coefficient type. It cannot vanish at $\beta$. Otherwise, after removing any power of $t$ dividing $P$, its constant coefficient would be $\pm1$, while divisibility by the monic minimal polynomial of $\beta$ would force that coefficient to be divisible by $2$.
 
@@ -235,7 +235,7 @@ For every other conjugate $\gamma$ of $\beta$, $$|P(\gamma)|\leq\frac{|\gamma|^n
 For any potential hit of (2.3) at a sufficiently large $n$, all projected vectors satisfy the slab bound (2.5). Within any one orthant, (4.1) bounds their number by $$1+\frac{2B\lambda^n}{c_\beta2^{-n}}
        \leq C_\beta(2\lambda)^n.$$ Choose an integer $j>C_\beta$. Since a hit has $r>\lambda$, no orthant can then meet the threshold $j(2r)^n$. This excludes all sufficiently large $n$, for every degree multiplier $d$. Thus $\lambda\notin\mathcal C$, and Theorem 2.1 gives absolute continuity. ◻
 
-**Proposition 4.2** (Reciprocal Pisot parameters, (Erdős 1939)). *If $\beta\in(1,2)$ is a Pisot number, then $1/\beta\in\mathcal C$, and $\nu_{1/\beta}$ is singular.*
+**Proposition 4.2** (Reciprocal Pisot parameters, [3]). *If $\beta\in(1,2)$ is a Pisot number, then $1/\beta\in\mathcal C$, and $\nu_{1/\beta}$ is singular.*
 
 *Proof.* A Pisot number is an algebraic integer greater than one whose other conjugates have modulus less than one. Here its nonzero integer norm has absolute value less than $\beta<2$, so $\beta$ is a unit. Consequently $\beta^\ell$ is an algebraic integer for every $\ell\in\mathbb Z$, and it can never be a half-integer of odd numerator. In particular, all factors $\cos(\pi\beta^\ell)$ are nonzero.
 
@@ -249,7 +249,7 @@ For a degree-four Salem number $\beta$, the two conjugates on the unit circle fo
 
 **Theorem 5.1**. *Let $\beta\in(1,2)$ be a Salem number of degree four. Then the unbiased Bernoulli convolution $\nu_{1/\beta}$ is singular with respect to Lebesgue measure.*
 
-The proof has two quantitative requirements. The Fourier products must lose little mass before the algebraic trace becomes an accurate integer approximation; the remaining trace errors must then stay small over many disjoint blocks. The multiplier construction below supplies both requirements. The trace approximation is the familiar arithmetic ingredient in the Fourier analysis of Pisot and Salem parameters (Erdős 1939); see in particular Salem’s small-conjugate construction (Salem 1963, III, Section 3, Theorem III, pp. 28–29). The estimates here also control the losses accumulated while the multiplier changes.
+The proof has two quantitative requirements. The Fourier products must lose little mass before the algebraic trace becomes an accurate integer approximation; the remaining trace errors must then stay small over many disjoint blocks. The multiplier construction below supplies both requirements. The trace approximation is the familiar arithmetic ingredient in the Fourier analysis of Pisot and Salem parameters [3]; see in particular Salem’s small-conjugate construction [15, Chapter III, Section 3, Theorem III, pp. 28–29]. The estimates here also control the losses accumulated while the multiplier changes.
 
 ### Multipliers with small unit-circle conjugates
 
@@ -356,7 +356,7 @@ To estimate $S_{m+1}$, apply (5.12) to (5.9), with base point $u_{m,j+k}$ and $v
 
 ### Independent blocks of Fourier phases
 
-We now turn the product estimates into sets of almost full $\nu_{1/\beta}$-measure and vanishing Lebesgue measure. The comparison of phase averages under two measures is analogous to the separation argument for Riesz products in (Peyrière 1975, sec. 1.1, Theorem 1.2). Here the needed estimates follow from the independent signs, as we now show. Work on the probability space of independent uniform signs $(\epsilon_\ell)_{\ell\ge0}$, and write $$Y=\sum_{\ell\ge0}\epsilon_\ell\beta^{-\ell},\qquad
+We now turn the product estimates into sets of almost full $\nu_{1/\beta}$-measure and vanishing Lebesgue measure. The comparison of phase averages under two measures is analogous to the separation argument for Riesz products in [13, Section 1.1, Theorem 1.2]. Here the needed estimates follow from the independent signs, as we now show. Work on the probability space of independent uniform signs $(\epsilon_\ell)_{\ell\ge0}$, and write $$Y=\sum_{\ell\ge0}\epsilon_\ell\beta^{-\ell},\qquad
  W_{m,n}=\exp(i\pi A_m\beta^nY)\quad(n\ge0).$$ The law of $Y$ is $\nu_{1/\beta}$, supported on $I=[-(1-\beta^{-1})^{-1},(1-\beta^{-1})^{-1}]$. Independence, followed by passage to the limit in the convergent sign series, gives $$\begin{equation}
 \tag{5.14}
  \mathbb EW_{m,n}=\prod_{j=-\infty}^n\cos(\pi u_{m,j}).
@@ -473,7 +473,7 @@ To distinguish the word vectors from typical points of these boxes, define the r
  \qquad C_1(m)=C_0(m+3)-C_0(m)+C_0(m-1).
  \tag{6.6}
 \end{equation}$$ Partial fractions give $$\frac1{p(t)}=\sum_{m\in\mathbb Z}C_0(m)t^m,
- \qquad \max_{r\in I}|r|<|t|<\min_{r\in D}|r|.$$ Thus $C_0$ is the bilateral Laurent coefficient sequence of $1/p$, and both $C_0,C_1$ decay exponentially at both ends. The same inversion by an exponentially decaying two-sided sequence is used by Lind and Schmidt (Lind and Schmidt 1999, Lemma 4.5 and Example 4.7) to construct homoclinic points for algebraic actions. Here the explicit root formula will give characters adapted to the word vectors.
+ \qquad \max_{r\in I}|r|<|t|<\min_{r\in D}|r|.$$ Thus $C_0$ is the bilateral Laurent coefficient sequence of $1/p$, and both $C_0,C_1$ decay exponentially at both ends. The same inversion by an exponentially decaying two-sided sequence is used by Lind and Schmidt [10, Lemma 4.5 and Example 4.7] to construct homoclinic points for algebraic actions. Here the explicit root formula will give characters adapted to the word vectors.
 
 For arbitrary expanding coordinates $x_D$, with $x_\beta\in\mathbb R$ and $x_{\overline\alpha}=\overline{x_\alpha}$, put $$\begin{equation}
  \begin{split}
@@ -1023,38 +1023,38 @@ Finally sum these bounds with the absolute row weights. Using (A.19), (A.22), an
 
 ## References
 
-Baker, Simon, Henna Koivusalo, Sascha Troscheit, and Xintian Zhang. 2026. “On the Fourier Transform of Random Bernoulli Convolutions.” *Journal of the London Mathematical Society* 113 (4): e70515. <https://doi.org/10.1112/jlms.70515>.
+**[1]** Simon Baker, Henna Koivusalo, Sascha Troscheit, and Xintian Zhang. On the Fourier transform of random Bernoulli convolutions. *Journal of the London Mathematical Society*, 113 (4): e70515, 2026. doi: 10.1112/jlms.70515.
 
-Breuillard, Emmanuel, and Péter P. Varjú. 2019. “On the Dimension of Bernoulli Convolutions.” *The Annals of Probability* 47 (4): 2582–617. <https://doi.org/10.1214/18-AOP1324>.
+**[2]** Emmanuel Breuillard and Péter P. Varjú. On the dimension of Bernoulli convolutions. *The Annals of Probability*, 47 (4): 2582–2617, 2019. doi: 10.1214/18-AOP1324.
 
-Erdős, Paul. 1939. “On a Family of Symmetric Bernoulli Convolutions.” *American Journal of Mathematics* 61 (4): 974–76. <https://doi.org/10.2307/2371641>.
+**[3]** Paul Erdős. On a family of symmetric Bernoulli convolutions. *American Journal of Mathematics*, 61 (4): 974–976, 1939. doi: 10.2307/2371641.
 
-Garsia, Adriano Mario. 1962. “Arithmetic Properties of Bernoulli Convolutions.” *Transactions of the American Mathematical Society* 102 (3): 409–32. <https://doi.org/10.1090/S0002-9947-1962-0137961-5>.
+**[4]** Adriano Mario Garsia. Arithmetic properties of Bernoulli convolutions. *Transactions of the American Mathematical Society*, 102 (3): 409–432, 1962. doi: 10.1090/S0002-9947-1962-0137961-5.
 
-Garsia, Adriano Mario. 1963. “Entropy and Singularity of Infinite Convolutions.” *Pacific Journal of Mathematics* 13 (4): 1159–69. <https://msp.org/pjm/1963/13-4/pjm-v13-n4-p09-p.pdf>.
+**[5]** Adriano Mario Garsia. Entropy and singularity of infinite convolutions. *Pacific Journal of Mathematics*, 13 (4): 1159–1169, 1963. URL `https://msp.org/pjm/1963/13-4/pjm-v13-n4-p09-p.pdf`.
 
-Gorodetsky, Ofir, and Valeriya Kovaleva. 2024. “Equidistribution of High Traces of Random Matrices over Finite Fields and Cancellation in Character Sums of High Conductor.” *Bulletin of the London Mathematical Society* 56 (7): 2315–37. <https://doi.org/10.1112/blms.13057>.
+**[6]** Ofir Gorodetsky and Valeriya Kovaleva. Equidistribution of high traces of random matrices over finite fields and cancellation in character sums of high conductor. *Bulletin of the London Mathematical Society*, 56 (7): 2315–2337, 2024. doi: 10.1112/blms.13057.
 
-Hochman, Michael. 2014. “On Self-Similar Sets with Overlaps and Inverse Theorems for Entropy.” *Annals of Mathematics*, Second series, vol. 180 (2): 773–822. <https://doi.org/10.4007/annals.2014.180.2.7>.
+**[7]** Michael Hochman. On self-similar sets with overlaps and inverse theorems for entropy. *Annals of Mathematics*, 180 (2): 773–822, 2014. doi: 10.4007/annals.2014.180.2.7.
 
-Jessen, Børge, and Aurel Wintner. 1935. “Distribution Functions and the Riemann Zeta Function.” *Transactions of the American Mathematical Society* 38 (1): 48–88. <https://doi.org/10.1090/S0002-9947-1935-1501802-5>.
+**[8]** Børge Jessen and Aurel Wintner. Distribution functions and the Riemann zeta function. *Transactions of the American Mathematical Society*, 38 (1): 48–88, 1935. doi: 10.1090/S0002-9947-1935-1501802-5.
 
-Kern, Peter, and Alef Sterk. 2026. *Max-Semistable Extremal Behavior of AR(1)-Processes Connected with Bernoulli Convolutions*. arXiv:2608.14155. <https://doi.org/10.48550/arXiv.2608.14155>.
+**[9]** Peter Kern and Alef Sterk. Max-semistable extremal behavior of AR(1)-processes connected with Bernoulli convolutions. arXiv:2608.14155, 2026. URL `https://arxiv.org/abs/2608.14155`.
 
-Lind, Douglas, and Klaus Schmidt. 1999. “Homoclinic Points of Algebraic $\mathbb{Z}^d$-Actions.” *Journal of the American Mathematical Society* 12 (4): 953–80. <https://doi.org/10.1090/S0894-0347-99-00306-9>.
+**[10]** Douglas Lind and Klaus Schmidt. Homoclinic points of algebraic $\mathbb{Z}^d$-actions. *Journal of the American Mathematical Society*, 12 (4): 953–980, 1999. doi: 10.1090/S0894-0347-99-00306-9.
 
-Marshall-Maldonado, Juan, and Boris Solomyak. 2026. *Quantitative Weak Mixing for Typical Salem Substitution Suspension Flows*. arXiv:2601.15035. <https://doi.org/10.48550/arXiv.2601.15035>.
+**[11]** Juan Marshall-Maldonado and Boris Solomyak. Quantitative weak mixing for typical Salem substitution suspension flows. arXiv:2601.15035, 2026. URL `https://arxiv.org/abs/2601.15035`.
 
-Peres, Yuval, Wilhelm Schlag, and Boris Solomyak. 2000. “Sixty Years of Bernoulli Convolutions.” In *Fractal Geometry and Stochastics II*, edited by Christoph Bandt, Siegfried Graf, and Martina Zähle, vol. 46. Progress in Probability. Birkhäuser. <https://doi.org/10.1007/978-3-0348-8380-1_2>.
+**[12]** Yuval Peres, Wilhelm Schlag, and Boris Solomyak. Sixty years of Bernoulli convolutions. In Christoph Bandt, Siegfried Graf, and Martina Zähle, editors, *Fractal Geometry and Stochastics II*, volume 46 of *Progress in Probability*, pages 39–65. Birkhäuser, Basel, 2000. doi: 10.1007/978-3-0348-8380-1_2.
 
-Peyrière, Jacques. 1975. “Étude de Quelques Propriétés Des Produits de Riesz.” *Annales de l’Institut Fourier* 25 (2): 127–69. <https://doi.org/10.5802/aif.557>.
+**[13]** Jacques Peyrière. Étude de quelques propriétés des produits de Riesz. *Annales de l’Institut Fourier*, 25 (2): 127–169, 1975. doi: 10.5802/aif.557.
 
-Salem, Raphaël. 1943. “Sets of Uniqueness and Sets of Multiplicity.” *Transactions of the American Mathematical Society* 54 (2): 218–28. <https://doi.org/10.1090/S0002-9947-1943-0008428-8>.
+**[14]** Raphaël Salem. Sets of uniqueness and sets of multiplicity. *Transactions of the American Mathematical Society*, 54 (2): 218–228, 1943. doi: 10.1090/S0002-9947-1943-0008428-8.
 
-Salem, Raphaël. 1963. *Algebraic Numbers and Fourier Analysis*. Heath Mathematical Monographs. D. C. Heath; Company.
+**[15]** Raphaël Salem. *Algebraic Numbers and Fourier Analysis*. Heath Mathematical Monographs. D. C. Heath and Company, Boston, 1963.
 
-Shmerkin, Pablo. 2014. “On the Exceptional Set for Absolute Continuity of Bernoulli Convolutions.” *Geometric and Functional Analysis* 24 (3): 946–58. <https://doi.org/10.1007/s00039-014-0285-4>.
+**[16]** Pablo Shmerkin. On the exceptional set for absolute continuity of Bernoulli convolutions. *Geometric and Functional Analysis*, 24 (3): 946–958, 2014. doi: 10.1007/s00039-014-0285-4.
 
-Solomyak, Boris. 1995. “On the Random Series $\sum \pm \lambda^n$ (an Erdős Problem).” *Annals of Mathematics*, Second series, vol. 142 (3): 611–25. <https://doi.org/10.2307/2118556>.
+**[17]** Boris Solomyak. On the random series $\sum \pm \lambda^n$ (an Erdős problem). *Annals of Mathematics*, 142 (3): 611–625, 1995. doi: 10.2307/2118556.
 
-Varjú, Péter P. 2019. “On the Dimension of Bernoulli Convolutions for All Transcendental Parameters.” *Annals of Mathematics*, Second series, vol. 189 (3): 1001–11. <https://doi.org/10.4007/annals.2019.189.3.9>.
+**[18]** Péter P. Varjú. On the dimension of Bernoulli convolutions for all transcendental parameters. *Annals of Mathematics*, 189 (3): 1001–1011, 2019. doi: 10.4007/annals.2019.189.3.9.
