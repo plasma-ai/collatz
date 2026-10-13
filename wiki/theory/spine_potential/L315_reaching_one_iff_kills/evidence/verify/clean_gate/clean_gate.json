@@ -1,0 +1,187 @@
+{
+  "schema": "clean-gate-receipt-v1",
+  "state": "successful clean committed-source gate: the archived lean/ tree of the checked source fetched its cache, built, passed the axiom audit against the committed manifest and matched the committed self-test stamp",
+  "owner": "wiki/theory/spine_potential/L315_reaching_one_iff_kills",
+  "role": "Portable mechanical validation evidence for the tier-2 standing of L315 on the checked source named below (the change that moved the Lean project to Lean v4.34.1, as committed at 2026-10-13T20:18:11Z), not an independent mathematical acceptance warrant, review or grade.",
+  "validation_date": "2026-10-13",
+  "checked_source": {
+    "source_date": "2026-10-13T20:18:11Z",
+    "source_description": "the commit that moved the Lean project from Lean v4.32.0-rc1 to Lean v4.34.1 and its Mathlib pin to the v4.34.1 tag; under lean/ it changed lean-toolchain, lakefile.toml, lake-manifest.json, scripts/selftest.stamp, Manifest.json (the surface field of 16 claim rows only), the proof scripts of 32 Lean modules, one comment in Collatz/Wall/L260_ScheduleRigidity/Census.lean and the attribution records of L715, and no statement, definition or axiom",
+    "worktree_state_before_launch": "The wrapper recorded the runner worktree's head and 0 tracked changes (git status --porcelain --untracked-files=no) before launch. The runner worktree was checked out at a revision other than the checked source: the gate archives the named revision's lean/ tree from the repository's object store, so no file of the worktree entered the archive.",
+    "worktree_state_after_exit": "The wrapper recorded the same head and 0 tracked changes after exit.",
+    "archive_scope": "The clean gate archives REV:lean (git archive run from lean/), not the full REV^{tree}, so every Lean source, lean/Manifest.json and lean/scripts/selftest.stamp it checks are those of the checked source; the runner worktree's own ignored lean/.lake was not used.",
+    "complete_manifest": {
+      "path": "lean/Manifest.json",
+      "modules": 556,
+      "declarations": 60,
+      "claims": 32,
+      "top_level_compiler_axioms": [],
+      "l315_claim_entry": {
+        "surface": {
+          "fingerprint": "the sha256 value of the L315 row's surface field in lean/Manifest.json as committed at 2026-10-13T20:18:11Z, cited by file name and not copied",
+          "constants": 16,
+          "external": 48
+        },
+        "statement": {
+          "fingerprints": "the sha256Unfolded and sha256 values of the L315 row of lean/Manifest.json as committed at 2026-10-13T20:18:11Z, cited by file name and not copied; both equal the values the row held on the tree the warrant was bound to, as it stood on 2026-09-17T20:31:07Z",
+          "pretty": "Collatz.CollatzConjectureC ↔\n  Collatz.L526.statement ∧ Collatz.L527.statement ∧ Collatz.L528.statement"
+        },
+        "module": "Collatz.SpinePotential.L315_ReachingOneIffKills.Statement",
+        "id": "L315",
+        "depends": [
+          "L25",
+          "L526",
+          "L527",
+          "L528",
+          "L529"
+        ],
+        "decls": [
+          {
+            "role": "statement",
+            "name": "Collatz.L315.statement"
+          },
+          {
+            "role": "claim",
+            "name": "Collatz.L315.claim"
+          }
+        ],
+        "compiler": [],
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "committed_selftest_stamp": "the value lean/scripts/selftest.stamp held as committed at 2026-10-13T20:18:11Z, cited by file name and not copied",
+    "subject_link_basis": "This receipt records a mechanical validation of the checked source named above. It claims no review of the mathematics or the statement."
+  },
+  "command": {
+    "argv": [
+      "nice",
+      "-n",
+      "10",
+      "/bin/bash",
+      "lean/scripts/gate.sh",
+      "--clean"
+    ],
+    "clean_argument": "the checked source, the change that moved the Lean project to Lean v4.34.1, as committed at 2026-10-13T20:18:11Z; the gate archived its lean/ tree",
+    "scheduling": "nice -n 10 lowered the gate's scheduling priority beside other work; it changes no input or output of the gate",
+    "wrapper": "run_clean_gate.sh, filed beside this receipt as run_clean_gate_sh.txt with three values replaced by bracketed descriptions (the checked source's revision, the runner's worktree and the lock's directory), the SOURCE label, which named the revision, replaced by the time of its commit, and its opening comment reworded to name no person, pull request or revision: it waits for the host's Lean build lock and holds it until exit, exports LEAN_NUM_THREADS=4, changes to the runner's worktree, writes a header with the worktree's head and tracked-change count, runs the argv above with the checked source's revision as its --clean argument and both streams appended to clean_gate_log.txt, and records the worktree's head and tracked-change count, the UTC window and the exit code in the log.",
+    "working_directory": "the repository root of the runner worktree, checked out at a revision other than the checked source (the gate resolves lean/ from its own path and archives the checked source's lean/ tree from the repository's object store)",
+    "unchanged_gate": true,
+    "archive_location": "a fresh directory created by mktemp -d in the user's temporary directory, removed by the gate's EXIT trap"
+  },
+  "environment": {
+    "explicit_child_environment": {
+      "LEAN_NUM_THREADS": "4"
+    },
+    "lean_toolchain": "leanprover/lean4:v4.34.1",
+    "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "mathlib_tag": "v4.34.1",
+    "host": "macOS, arm64",
+    "host_readings_before_launch": "No preflight reading was retained. The wrapper waited for the host's Lean build lock, which serializes full Lean builds on the host, and held it from launch to exit."
+  },
+  "outcome": {
+    "gate_shell_exit_code": 0,
+    "dependency_fetch": {
+      "result": "passed",
+      "reported_lines": [
+        "info: mathlib: cloning https://github.com/leanprover-community/mathlib4",
+        "info: mathlib: checking out revision 'd13f23b723b8a846827a245b89c10fc7d3f11612'",
+        "info: plausible: cloning https://github.com/leanprover-community/plausible",
+        "info: plausible: checking out revision '118aa17ee84656b8bd727fef7c458ee8c833385c'",
+        "info: LeanSearchClient: cloning https://github.com/leanprover-community/LeanSearchClient",
+        "info: LeanSearchClient: checking out revision 'ddf04cf3949fa556442341e87d47f9f6e6074707'",
+        "info: importGraph: cloning https://github.com/leanprover-community/import-graph",
+        "info: importGraph: checking out revision 'e928b72544873815af278d38681b31c0293588e3'",
+        "info: proofwidgets: cloning https://github.com/leanprover-community/ProofWidgets4",
+        "info: proofwidgets: checking out revision '106ff4fafc74ef4ac99d81dbf3ab399118f497a5'",
+        "info: aesop: cloning https://github.com/leanprover-community/aesop",
+        "info: aesop: checking out revision '355695d523e41d0554926416cba2a2b3544fbbc9'",
+        "info: Qq: cloning https://github.com/leanprover-community/quote4",
+        "info: Qq: checking out revision '6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259'",
+        "info: batteries: cloning https://github.com/leanprover-community/batteries",
+        "info: batteries: checking out revision 'f2effa3d803fda822b1f97b806c47cf2adfbcbc2'",
+        "info: Cli: cloning https://github.com/leanprover/lean4-cli",
+        "info: Cli: checking out revision 'e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204'"
+      ],
+      "qualification": "Lines as printed by lake exe cache get inside the archive while cloning the pinned dependencies."
+    },
+    "cache": {
+      "reported_lines": [
+        "Current branch: HEAD",
+        "Using cache from origin: (some leanprover-community/mathlib4)",
+        "Decompressing 8907 already-cached file(s) (1 already decompressed)",
+        "No files to download",
+        "Decompressed 8907 already-cached file(s)",
+        "Completed successfully in 11838 ms!"
+      ],
+      "qualification": "Lines as printed by lake exe cache get inside the archive; no file-body identity or public-cache content authentication."
+    },
+    "complete_native_build": {
+      "result": "passed",
+      "reported_jobs": 9487,
+      "modules_built": "all 556 modules under lean/Collatz/, one build line each, among them the claim's statement module Collatz.SpinePotential.L315_ReachingOneIffKills.Statement (log line 160) and its proof module Collatz.SpinePotential.L315_ReachingOneIffKills.Proof (line 188)",
+      "marker": "Build completed successfully (9487 jobs)."
+    },
+    "universal_axiom_audit": {
+      "result": "passed",
+      "constants": 11314,
+      "modules": 556,
+      "claims": 32,
+      "compiler_axioms": 0,
+      "marker": "audited 11314 constants in 556 modules, 32 claims, 0 compiler axioms: AUDIT PASS",
+      "notes_printed": 0
+    },
+    "selftest_stamp": {
+      "committed_stamp_path": "lean/scripts/selftest.stamp",
+      "committed_stamp": "the value lean/scripts/selftest.stamp held as committed at 2026-10-13T20:18:11Z, cited by file name and not copied",
+      "committed_stamp_freshness": "passed by the gate digest comparison (the gate reached its final marker)",
+      "new_refusal_suite_executed": false
+    },
+    "gate_marker": "Lean gate passed.",
+    "marker_lines": "log lines 1922 (build), 1923 (audit) and 1924 (gate)",
+    "gate_leg_basis": "Committed set -euo pipefail gate source: each leg must exit 0 for the next to run, and the final marker follows the last leg. Per-leg exit codes were not separately instrumented; the markers were located in the captured streams.",
+    "warning_lines": 411,
+    "warning_diagnostics": 404,
+    "warning_files": 139,
+    "error_lines": 0,
+    "diagnostic_count_basis": "warning_lines counts stream lines matching a case-insensitive grep for 'warning' and error_lines those matching one for 'error'. 404 stream lines begin 'warning:', from 139 modules, each built with the warning mark: 286 deprecations (44 of deprecated Mathlib imports, the rest of deprecated lemma names such as if_pos, if_neg and Set.mem_setOf_eq), 114 linter notes (unused simp arguments and variables, and tactic style) and 4 notes that an exponent exceeds the evaluation threshold 256. The other 7 counted are 2 Lake build progress lines for Cache.Warning and its compiled object, whose names contain the word, and 5 linter hint lines that say how to silence a warning. 0 stream lines match 'error'. A warning does not fail the build, the audit or the gate.",
+    "log": "clean_gate_log.txt beside this receipt: a header, then the gate's stdout and stderr interleaved as captured, then the worktree state, end time, wall seconds and exit code",
+    "mathematical_acceptance": false
+  },
+  "observation": {
+    "start_utc": "2026-10-13T20:24:59Z",
+    "end_utc": "2026-10-13T20:34:43Z",
+    "wall_seconds": 584,
+    "log_bytes": 164434,
+    "log_lines": 1930,
+    "stream_lines": 1917,
+    "serialization": {
+      "rule": "no second Lean build alongside the gate",
+      "means": "the host's Lean build lock, which full Lean builds on the host take before they start and release when they end; the wrapper took it before launch and held it until exit",
+      "watcher": "none; no process watch ran"
+    }
+  },
+  "resources": {
+    "admitted_limits": {
+      "memory_quota": null,
+      "time_cutoff": "none"
+    },
+    "qualification": "No memory sampler ran; LEAN_NUM_THREADS is a thread-pool hint, not a process cap; nice -n 10 lowers scheduling priority only; no CPU, disk or wall-time limit was imposed."
+  },
+  "roles": {
+    "runner_attribution": "non-author clean-gate runner, in a fresh context",
+    "runner_authored_or_coconstructed_selected_native_mathematics_or_audit_logic": false,
+    "runner_authored_checked_change": false,
+    "exposure": "The runner's commission named the checked source and the gate command. It asserts no tier."
+  },
+  "provenance": {
+    "originals": "The captured log and the wrapper are filed beside this receipt as clean_gate_log.txt and run_clean_gate_sh.txt.",
+    "filed_log": "The filed clean_gate_log.txt is the captured log with four header and trailer values replaced by bracketed or dated descriptions: the checked source's label, which named a pull request and an abbreviated revision, replaced by the time of its commit; the checked source's revision in the command line; and the runner worktree's head before and after, which were the same. Every stream line is verbatim, including the trailing spaces of 62 lines as captured. The streams printed no detail that identifies the computer (hardware model, memory size, processor counts, host or user names, home paths). The repository's pre-commit hooks skip files other than Markdown under evidence/**/verify/, so no hook rewrites the log at filing.",
+    "scope": "Necessary mechanical facts and qualifications are reproduced here; process identifiers and private absolute paths are omitted.",
+    "earlier_runs": "None; this was the only run of the command for this receipt."
+  },
+  "acceptance_boundary": "Any mathematical or source activation requires the separate independent warrant. This receipt confers no tier, status, novelty or community-acceptance claim and does not authorize a push."
+}

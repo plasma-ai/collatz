@@ -1,0 +1,1930 @@
+clean gate of the archived lean/ subtree, non-author runner, fresh context
+checked_source: the change that moved the Lean project to Lean v4.34.1, as committed at 2026-10-13T20:18:11Z
+command: LEAN_NUM_THREADS=4 nice -n 10 /bin/bash lean/scripts/gate.sh --clean <the checked source's revision>
+worktree_head_before: <the runner worktree's head, a revision other than the checked source>
+worktree_status_before: 0 tracked changes
+start_utc: 2026-10-13T20:24:59Z
+--- streams (stdout and stderr interleaved) ---
+info: mathlib: cloning https://github.com/leanprover-community/mathlib4
+info: mathlib: checking out revision 'd13f23b723b8a846827a245b89c10fc7d3f11612'
+info: plausible: cloning https://github.com/leanprover-community/plausible
+info: plausible: checking out revision '118aa17ee84656b8bd727fef7c458ee8c833385c'
+info: LeanSearchClient: cloning https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision 'ddf04cf3949fa556442341e87d47f9f6e6074707'
+info: importGraph: cloning https://github.com/leanprover-community/import-graph
+info: importGraph: checking out revision 'e928b72544873815af278d38681b31c0293588e3'
+info: proofwidgets: cloning https://github.com/leanprover-community/ProofWidgets4
+info: proofwidgets: checking out revision '106ff4fafc74ef4ac99d81dbf3ab399118f497a5'
+info: aesop: cloning https://github.com/leanprover-community/aesop
+info: aesop: checking out revision '355695d523e41d0554926416cba2a2b3544fbbc9'
+info: Qq: cloning https://github.com/leanprover-community/quote4
+info: Qq: checking out revision '6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259'
+info: batteries: cloning https://github.com/leanprover-community/batteries
+info: batteries: checking out revision 'f2effa3d803fda822b1f97b806c47cf2adfbcbc2'
+info: Cli: cloning https://github.com/leanprover/lean4-cli
+info: Cli: checking out revision 'e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204'
+✔ [1/5] Built Cache.Cli (263ms)
+✔ [2/5] Built Cache.Lean (284ms)
+✔ [6/42] Built Cache.Env (220ms)
+✔ [7/42] Built Cache.Cli:c.o (232ms)
+✔ [8/42] Built Cache.Lean:c.o (230ms)
+✔ [9/42] Built Cache.Env:c.o (85ms)
+✔ [10/42] Built Batteries.Tactic.OpenPrivate (481ms)
+✔ [11/42] Built Cache.Infra (257ms)
+✔ [12/42] Built Cache.Infra:c.o (93ms)
+✔ [13/42] Built Batteries.Tactic.OpenPrivate:c.o (421ms)
+✔ [14/42] Built Cache.IO (638ms)
+✔ [15/42] Built Cache.Hashing (448ms)
+✔ [16/42] Built Cache.IO:c.o (536ms)
+✔ [17/42] Built Cache.Hashing:c.o (163ms)
+✔ [18/42] Built Cache.Requests (811ms)
+✔ [19/42] Built Cache.Marker (371ms)
+✔ [20/42] Built Cache.Marker:c.o (62ms)
+✔ [21/42] Built Cache.Upload.Dest (453ms)
+✔ [22/42] Built Cache.Query (483ms)
+✔ [23/42] Built Cache.Requests:c.o (888ms)
+✔ [24/42] Built Cache.Upload.Dest:c.o (65ms)
+✔ [25/42] Built Cache.Query:c.o (126ms)
+✔ [26/42] Built Cache.Upload.Curl (432ms)
+✔ [27/42] Built Cache.Upload.Rclone (436ms)
+✔ [28/42] Built Cache.Warning (447ms)
+✔ [29/42] Built Cache.Upload.Curl:c.o (91ms)
+✔ [30/42] Built Cache.Upload.Rclone:c.o (92ms)
+✔ [31/42] Built Cache.Warning:c.o (112ms)
+✔ [32/42] Built Cache.Upload.Azure (407ms)
+✔ [33/42] Built Cache.Upload.S3 (438ms)
+✔ [34/42] Built Cache.Upload.Azure:c.o (68ms)
+✔ [35/42] Built Cache.Upload.S3:c.o (129ms)
+✔ [36/42] Built Cache.Upload.Defs (383ms)
+✔ [37/42] Built Cache.Upload.Defs:c.o (70ms)
+✔ [38/42] Built Cache.Upload (368ms)
+✔ [39/42] Built Cache.Upload:c.o (61ms)
+✔ [40/42] Built Cache.Main (584ms)
+✔ [41/42] Built Cache.Main:c.o (347ms)
+✔ [42/42] Built cache:exe (892ms)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Decompressing 8907 already-cached file(s) (1 already decompressed)
+No files to download
+Decompressed 8907 already-cached file(s)
+Completed successfully in 11838 ms!
+✔ [2044/2111] Built Collatz.Core.CycleEquation (2.1s)
+✔ [2053/2111] Built Collatz.Wall.L244_FirstLetterDichotomy.Statement (1.7s)
+✔ [2056/2113] Built Collatz.Core.Maps (2.2s)
+✔ [2059/2113] Built Collatz.Wall.Common (2.4s)
+✔ [2060/2114] Built Collatz.Core.ParityVec (1.2s)
+✔ [2063/2116] Built Collatz.Core.Orbits (1.1s)
+✔ [2064/2116] Built Collatz.Wall.L244_FirstLetterDichotomy.NeighborValuations (1.4s)
+✔ [2069/2116] Built Collatz.Wall.L175_WindowedFormatInfeasibility.Windows (2.2s)
+✔ [2070/2117] Built Collatz.Wall.L244_FirstLetterDichotomy.Proof (1.2s)
+✔ [2072/2117] Built Collatz.Wall.L176_TowerIdentity.Statement (1.3s)
+✔ [2073/2117] Built Collatz.Wall.L212_ChainStructureTheorem.Tower (1.7s)
+✔ [2074/2117] Built Collatz.Core (1.1s)
+✔ [2075/2118] Built Collatz.Wall.L175_WindowedFormatInfeasibility.Statement (1.5s)
+✔ [2076/2118] Built Collatz.Wall.L175_WindowedFormatInfeasibility.Corners (2.1s)
+✔ [2078/2118] Built Collatz.Wall.L175_WindowedFormatInfeasibility.TailEngine (3.0s)
+✔ [2079/2118] Built Collatz.Wall.L244_FirstLetterDichotomy.Fidelity (1.2s)
+✔ [2080/2118] Built Collatz.Wall.L175_WindowedFormatInfeasibility.Certificates (3.1s)
+✔ [2081/2118] Built Collatz.Wall.L212_ChainStructureTheorem.Statement (1.5s)
+⚠ [2082/2119] Built Collatz.Wall.L213_LastLetterShift.Shift (1.8s)
+warning: Collatz/Wall/L213_LastLetterShift/Shift.lean:101:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/Wall/L213_LastLetterShift/Shift.lean:101:21: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/Wall/L213_LastLetterShift/Shift.lean:103:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/Wall/L213_LastLetterShift/Shift.lean:103:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/Wall/L213_LastLetterShift/Shift.lean:285:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/Wall/L213_LastLetterShift/Shift.lean:287:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [2084/2121] Built Collatz.SpinePotential.L529_NoDivergentOrbit.Statement (1.3s)
+⚠ [2085/2121] Built Collatz.Wall.L260_ScheduleRigidity.Words (1.8s)
+warning: Collatz/Wall/L260_ScheduleRigidity/Words.lean:45:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/Wall/L260_ScheduleRigidity/Words.lean:55:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/Wall/L260_ScheduleRigidity/Words.lean:99:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/Wall/L260_ScheduleRigidity/Words.lean:108:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [2086/2121] Built Collatz.Wall.L176_TowerIdentity.Proof (6.4s)
+warning: Collatz/Wall/L176_TowerIdentity/Proof.lean:129:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/Wall/L176_TowerIdentity/Proof.lean:139:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [2087/2121] Built Collatz.Wall.L175_WindowedFormatInfeasibility.GammaFacts (2.6s)
+✔ [2088/2121] Built Collatz.Wall.L212_ChainStructureTheorem.Proof (1.8s)
+✔ [2089/2123] Built Collatz.Wall.L175_WindowedFormatInfeasibility.CornerCertsNeg (5.5s)
+✔ [2091/2123] Built Collatz.Wall.L175_WindowedFormatInfeasibility.CornerCertsPos (5.8s)
+⚠ [2093/2123] Built Collatz.Wall.L224_C2bTheoremR6.Frames (1.8s)
+warning: Collatz/Wall/L224_C2bTheoremR6/Frames.lean:225:21: `if_true` has been deprecated: Use `ite_true` instead
+warning: Collatz/Wall/L224_C2bTheoremR6/Frames.lean:227:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/Wall/L224_C2bTheoremR6/Frames.lean:249:23: `if_true` has been deprecated: Use `ite_true` instead
+✔ [2094/2123] Built Collatz.Wall.L213_LastLetterShift.Statement (1.7s)
+✔ [2095/2123] Built Collatz.SpinePotential.L527_G1TowerKill.Statement (1.8s)
+✔ [2096/2123] Built Collatz.Wall.L261_CfLadderFloors.Defs (1.5s)
+✔ [2097/2124] Built Collatz.Wall.L260_ScheduleRigidity.Tables (1.5s)
+✔ [2099/2124] Built Collatz.Wall.L176_TowerIdentity.Fidelity (1.7s)
+✔ [2100/2124] Built Collatz.Wall.L212_ChainStructureTheorem.Fidelity (1.8s)
+✔ [2102/2124] Built Collatz.Wall.L261_CfLadderFloors.Literals (3.6s)
+✔ [2103/2126] Built Collatz.Wall.L260_ScheduleRigidity.Statement (1.6s)
+⚠ [2106/2126] Built Collatz.Wall.L224_C2bTheoremR6.Reflection (2.3s)
+warning: Collatz/Wall/L224_C2bTheoremR6/Reflection.lean:131:40: `if_false` has been deprecated: Use `ite_false` instead
+warning: Collatz/Wall/L224_C2bTheoremR6/Reflection.lean:134:20: `if_true` has been deprecated: Use `ite_true` instead
+warning: Collatz/Wall/L224_C2bTheoremR6/Reflection.lean:153:35: `if_false` has been deprecated: Use `ite_false` instead
+warning: Collatz/Wall/L224_C2bTheoremR6/Reflection.lean:155:15: `if_true` has been deprecated: Use `ite_true` instead
+warning: Collatz/Wall/L224_C2bTheoremR6/Reflection.lean:182:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/Wall/L224_C2bTheoremR6/Reflection.lean:185:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/Wall/L224_C2bTheoremR6/Reflection.lean:275:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+✔ [2107/2126] Built Collatz.Wall.L175_WindowedFormatInfeasibility.Proof (3.0s)
+✔ [2109/2126] Built Collatz.Wall.L261_CfLadderFloors.Statement (1.0s)
+⚠ [2110/2126] Built Collatz.Wall.L261_CfLadderFloors.MechWord (2.0s)
+warning: Collatz/Wall/L261_CfLadderFloors/MechWord.lean:50:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/Wall/L261_CfLadderFloors/MechWord.lean:77:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [2111/2127] Built Collatz.Wall.L224_C2bTheoremR6.Closures (1.6s)
+✔ [2113/2127] Built Collatz.Wall.L213_LastLetterShift.Census (2.6s)
+✔ [2115/2186] Built Collatz.Wall.L175_WindowedFormatInfeasibility.Fidelity (2.3s)
+⚠ [2229/2262] Built Collatz.Wall.L213_LastLetterShift.Proof (2.0s)
+warning: Collatz/Wall/L213_LastLetterShift/Proof.lean:183:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Collatz/Wall/L213_LastLetterShift/Proof.lean:284:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/Wall/L213_LastLetterShift/Proof.lean:284:22: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/Wall/L213_LastLetterShift/Proof.lean:286:11: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/Wall/L213_LastLetterShift/Proof.lean:286:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/Wall/L213_LastLetterShift/Proof.lean:294:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/Wall/L213_LastLetterShift/Proof.lean:309:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/Wall/L213_LastLetterShift/Proof.lean:311:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/Wall/L213_LastLetterShift/Proof.lean:319:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/Wall/L213_LastLetterShift/Proof.lean:319:24: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/Wall/L213_LastLetterShift/Proof.lean:321:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/Wall/L213_LastLetterShift/Proof.lean:321:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/Wall/L213_LastLetterShift/Proof.lean:339:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [2230/2262] Built Collatz.SpinePotential.L528_G2PrimeTopDensityKill.Statement (1.5s)
+✔ [2232/2263] Built Collatz.SpinePotential.L526_NoNontrivialTCycles.Statement (1.5s)
+✔ [2233/2263] Built Collatz.SpinePotential.L24_WindowedDescentSchema.Statement (1.5s)
+✔ [2234/2263] Built Collatz.Wall.L213_LastLetterShift.Fidelity (1.7s)
+✔ [2235/2263] Built Collatz.Wall.L260_ScheduleRigidity.Census (11s)
+✔ [2236/2263] Built Collatz.G2Divergence.L153_OffsetSumTelescope.Statement (1.9s)
+✔ [2237/2263] Built Collatz.SpinePotential.L527_G1TowerKill.Proof (1.3s)
+✔ [2239/2263] Built Collatz.SpinePotential.L24_WindowedDescentSchema.Proof (1.3s)
+✔ [2242/2266] Built Collatz.SpinePotential.L25_ReachingOneEquivalence.Statement (1.3s)
+✔ [2243/2266] Built Collatz.SpinePotential.L315_ReachingOneIffKills.Statement (1.3s)
+⚠ [2244/2267] Built Collatz.Wall.L260_ScheduleRigidity.Proof (2.1s)
+warning: Collatz/Wall/L260_ScheduleRigidity/Proof.lean:570:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/Wall/L260_ScheduleRigidity/Proof.lean:570:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/Wall/L260_ScheduleRigidity/Proof.lean:571:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/Wall/L260_ScheduleRigidity/Proof.lean:571:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/Wall/L260_ScheduleRigidity/Proof.lean:593:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/Wall/L260_ScheduleRigidity/Proof.lean:603:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [2246/2267] Built Collatz.G2Divergence.L153_OffsetSumTelescope.Proof (2.4s)
+warning: Collatz/G2Divergence/L153_OffsetSumTelescope/Proof.lean:295:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [2247/2267] Built Collatz.SpinePotential.L25_ReachingOneEquivalence.Proof (1.4s)
+✔ [2248/2268] Built Collatz.Wall.L260_ScheduleRigidity.Fidelity (1.4s)
+✔ [2251/2268] Built Collatz.G1Tower.L601_TapeInfinitudeForm.Statement (2.2s)
+⚠ [2252/2269] Built Collatz.Wall.L261_CfLadderFloors.Ladder (2.3s)
+warning: Collatz/Wall/L261_CfLadderFloors/Ladder.lean:265:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/Wall/L261_CfLadderFloors/Ladder.lean:265:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/Wall/L261_CfLadderFloors/Ladder.lean:266:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/Wall/L261_CfLadderFloors/Ladder.lean:266:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/Wall/L261_CfLadderFloors/Ladder.lean:583:58: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/Wall/L261_CfLadderFloors/Ladder.lean:605:58: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/Wall/L261_CfLadderFloors/Ladder.lean:669:14: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+✔ [2255/2270] Built Collatz.SpinePotential.L315_ReachingOneIffKills.Proof (1.3s)
+✔ [2256/2270] Built Collatz.G2Divergence.L153_OffsetSumTelescope.Fidelity (1.9s)
+⚠ [2257/2279] Built Collatz.G1Tower.L601_TapeInfinitudeForm.PdFreeStratum (2.0s)
+warning: Collatz/G1Tower/L601_TapeInfinitudeForm/PdFreeStratum.lean:117:16: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Collatz/G1Tower/L601_TapeInfinitudeForm/PdFreeStratum.lean:143:16: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+⚠ [3511/3547] Built Collatz.G1Tower.L601_TapeInfinitudeForm.Proof (2.4s)
+warning: Collatz/G1Tower/L601_TapeInfinitudeForm/Proof.lean:48:16: This simp argument is unused:
+  tail
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [bit, h, pow_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Collatz/G1Tower/L601_TapeInfinitudeForm/Proof.lean:56:16: This simp argument is unused:
+  tail
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [bit, h, pow_succ, pow_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Collatz/G1Tower/L601_TapeInfinitudeForm/Proof.lean:440:16: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+✔ [3537/3549] Built Collatz.G1Tower.L601_TapeInfinitudeForm.Minimal (2.3s)
+⚠ [3539/3552] Built Collatz.G1Tower.L601_TapeInfinitudeForm.VacuityFamily (2.4s)
+warning: Collatz/G1Tower/L601_TapeInfinitudeForm/VacuityFamily.lean:164:16: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Collatz/G1Tower/L601_TapeInfinitudeForm/VacuityFamily.lean:173:16: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+⚠ [3541/3599] Built Collatz.G1Tower.L601_TapeInfinitudeForm.VacuityHarmless (2.2s)
+warning: Collatz/G1Tower/L601_TapeInfinitudeForm/VacuityHarmless.lean:234:16: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Collatz/G1Tower/L601_TapeInfinitudeForm/VacuityHarmless.lean:240:16: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Collatz/G1Tower/L601_TapeInfinitudeForm/VacuityHarmless.lean:329:18: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Collatz/G1Tower/L601_TapeInfinitudeForm/VacuityHarmless.lean:329:41: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Collatz/G1Tower/L601_TapeInfinitudeForm/VacuityHarmless.lean:348:18: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Collatz/G1Tower/L601_TapeInfinitudeForm/VacuityHarmless.lean:348:41: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+✔ [3542/3599] Built Collatz.G1Tower.L601_TapeInfinitudeForm.Fidelity (2.1s)
+✔ [8990/9480] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Ordinary.SourceMap (1.2s)
+⚠ [8991/9480] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.Finite (3.1s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/Finite.lean:2:0: 'Mathlib.Data.ENNReal.BigOperators' has been deprecated: please replace this import by
+
+import Mathlib.Basic.ENNReal.BigOperators
+⚠ [8992/9480] Built Collatz.G2Divergence.L581_SupercriticalCountEscape.Content (4.9s)
+warning: Collatz/G2Divergence/L581_SupercriticalCountEscape/Content.lean:415:13: `setOf` has been deprecated: Use `Set.ofPred` instead
+⚠ [8993/9480] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.ProductPenalty (2.7s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/ProductPenalty.lean:77:40: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/ProductPenalty.lean:220:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/ProductPenalty.lean:240:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [8994/9480] Built Collatz.Wall.L224_C2bTheoremR6.Tables (31s)
+✔ [8995/9480] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Counting.NaturalCount (1.9s)
+✔ [8996/9480] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Geometry (6.3s)
+✔ [8997/9480] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.SourceLaws.FiveStepCompression (3.8s)
+✔ [8998/9480] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.SeparatedWindow.Sum (3.6s)
+✔ [8999/9480] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.InversePowerTail (2.9s)
+✔ [9000/9480] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.PolynomialGeometricTail (2.7s)
+✔ [9001/9480] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Constants (1.5s)
+✔ [9002/9480] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.FidelitySpec (1.3s)
+✔ [9003/9480] Built Collatz.G2Divergence.L172_RationalGenfunPeriodicity.Statement (1.5s)
+✔ [9004/9480] Built Collatz.ModelsComputation.L17_TagSystemEquivalence.Statement (1.5s)
+⚠ [9005/9480] Built Collatz.G2Divergence.L582_FiniteWordConvergentCompletion.Content (2.0s)
+warning: Collatz/G2Divergence/L582_FiniteWordConvergentCompletion/Content.lean:84:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L582_FiniteWordConvergentCompletion/Content.lean:125:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9006/9480] Built Collatz.ModelsComputation.L347_AutomaticCertificateKills.Statement (1.3s)
+✔ [9007/9480] Built Collatz.G0Cycles.L1_CycleBijection.Statement (1.2s)
+✔ [9008/9480] Built Collatz.G0Cycles.L2_CycleEquationAdmissibility.Statement (1.2s)
+✔ [9009/9480] Built Collatz.G0Cycles.L375_C1Kernel.Statement (1.3s)
+✔ [9010/9480] Built Collatz.G2Divergence.L393_ExactFactorization.Definitions (18s)
+✔ [9011/9480] Built Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.Constants (2.3s)
+✔ [9012/9480] Built Collatz.SpinePotential.L92_RenormalizedValueIdentity.Statement (1.9s)
+⚠ [9013/9480] Built Collatz.SpinePotential.L24_WindowedDescentSchema.Fidelity (1.4s)
+warning: Collatz/SpinePotential/L24_WindowedDescentSchema/Fidelity.lean:77:10: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Collatz/SpinePotential/L24_WindowedDescentSchema/Fidelity.lean:85:10: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Collatz/SpinePotential/L24_WindowedDescentSchema/Fidelity.lean:91:10: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Collatz/SpinePotential/L24_WindowedDescentSchema/Fidelity.lean:93:12: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Collatz/SpinePotential/L24_WindowedDescentSchema/Fidelity.lean:93:26: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+⚠ [9014/9480] Built Collatz.SpinePotential.L683_GarciaTalFloor.O3dFundamental (1.9s)
+warning: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:68:10: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:80:10: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:126:5: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:153:31: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:399:23: `Nat.lt.step` has been deprecated: Use `Nat.lt_succ_of_lt` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.step` to `Nat.lt_succ_of_lt x`).
+warning: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:571:32: `if_pos` has been deprecated: Use `ite_eq_left` instead
+info: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:768:0: 'Collatz.o3d_collatzT_iterate_add_mul_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:769:0: 'Collatz.o3d_collatzT_collision_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:770:0: 'Collatz.o3d_exists_anchor' depends on axioms: [propext, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:771:0: 'Collatz.o3d_interval_residual_dichotomy' depends on axioms: [propext, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:772:0: 'Collatz.o3d_two_colour_pigeonhole' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:773:0: 'Collatz.o3d_exists_large_translated_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:774:0: 'Collatz.o3d_exists_large_oddSteps_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:775:0: 'Collatz.o3d_fundamentalLemma3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:776:0: 'Collatz.o3d_fundamentalLemma3_synchronized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:777:0: 'Collatz.o3d_sameParity_modEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:778:0: 'Collatz.o3d_oddPositions_injOn_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:779:0: 'Collatz.o3d_oddPositions_bijOn_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:780:0: 'Collatz.o3d_card_highParityStarts_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:781:0: 'Collatz.o3d_iterate_le_of_low_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:782:0: 'Collatz.o3d_collisionCore_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean:783:0: 'Collatz.o3d_dyadic_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9015/9480] Built Collatz.SpinePotential.L683_GarciaTalFloor.CensusCore (2.2s)
+info: Collatz/SpinePotential/L683_GarciaTalFloor/CensusCore.lean:122:0: 'Collatz.binomial_upper_tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9016/9480] Built Collatz.SpinePotential.L690_KeyholeLadderRigidity.KeyholeRigidityCore (5.5s)
+✔ [9017/9481] Built Collatz.SpinePotential.L25_ReachingOneEquivalence.Fidelity (1.2s)
+✔ [9019/9487] Built Collatz.SpinePotential.L26_SchemaV1Reduction.Statement (1.2s)
+✔ [9020/9487] Built Collatz.SpinePotential.L142_SyracuseWedgePrice.Statement (1.1s)
+✔ [9021/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Ordinary.MapAlias (1.9s)
+⚠ [9022/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.CountableMarkov (1.0s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/CountableMarkov.lean:129:30: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/CountableMarkov.lean:129:54: `if_true` has been deprecated: Use `ite_true` instead
+⚠ [9023/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.GatedSubmass (1.9s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/GatedSubmass.lean:96:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+✔ [9024/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.FullL1 (1.7s)
+⚠ [9025/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.Geom (1.9s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/Geom.lean:33:2: `ProbabilityTheory.geometricPMF` has been deprecated: Use `ProbabilityTheory.geometricMeasure` instead
+
+Note: The updated constant has a different type:
+  ↑unitInterval → MeasureTheory.Measure ℕ
+instead of
+  {p : ℝ} → 0 < p → p ≤ 1 → PMF ℕ
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/Geom.lean:41:26: `ProbabilityTheory.geometricPMFReal` has been deprecated: Use `ProbabilityTheory.geometricMeasure` instead
+
+Note: The updated constant has a different type:
+  ↑unitInterval → MeasureTheory.Measure ℕ
+instead of
+  ℝ → ℕ → ℝ
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/Geom.lean:44:11: `ProbabilityTheory.geometricPMFReal` has been deprecated: Use `ProbabilityTheory.geometricMeasure` instead
+
+Note: The updated constant has a different type:
+  ↑unitInterval → MeasureTheory.Measure ℕ
+instead of
+  ℝ → ℕ → ℝ
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/Geom.lean:46:11: `ProbabilityTheory.geometricPMFReal` has been deprecated: Use `ProbabilityTheory.geometricMeasure` instead
+
+Note: The updated constant has a different type:
+  ↑unitInterval → MeasureTheory.Measure ℕ
+instead of
+  ℝ → ℕ → ℝ
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/Geom.lean:56:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/Geom.lean:76:2: `ProbabilityTheory.geometricPMF` has been deprecated: Use `ProbabilityTheory.geometricMeasure` instead
+
+Note: The updated constant has a different type:
+  ↑unitInterval → MeasureTheory.Measure ℕ
+instead of
+  {p : ℝ} → 0 < p → p ≤ 1 → PMF ℕ
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/Geom.lean:84:26: `ProbabilityTheory.geometricPMFReal` has been deprecated: Use `ProbabilityTheory.geometricMeasure` instead
+
+Note: The updated constant has a different type:
+  ↑unitInterval → MeasureTheory.Measure ℕ
+instead of
+  ℝ → ℕ → ℝ
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/Geom.lean:87:11: `ProbabilityTheory.geometricPMFReal` has been deprecated: Use `ProbabilityTheory.geometricMeasure` instead
+
+Note: The updated constant has a different type:
+  ↑unitInterval → MeasureTheory.Measure ℕ
+instead of
+  ℝ → ℕ → ℝ
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/Geom.lean:89:11: `ProbabilityTheory.geometricPMFReal` has been deprecated: Use `ProbabilityTheory.geometricMeasure` instead
+
+Note: The updated constant has a different type:
+  ↑unitInterval → MeasureTheory.Measure ℕ
+instead of
+  ℝ → ℕ → ℝ
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/Geom.lean:99:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+✔ [9026/9487] Built Collatz.G2Divergence.L581_SupercriticalCountEscape.Clause326iii (2.6s)
+✔ [9027/9487] Built Collatz.Wall.L224_C2bTheoremR6.Census (1.8s)
+✔ [9028/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.PMFIntWindowUnion (1.9s)
+⚠ [9029/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.RetainedGeometricTail (1.5s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/RetainedGeometricTail.lean:79:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [9030/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.SeparatedWindow.Geometry (1.9s)
+✔ [9031/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Statement (1.3s)
+⚠ [9032/9487] Built Collatz.G2Divergence.L172_RationalGenfunPeriodicity.Proof (1.8s)
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:62:11: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:77:13: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:79:13: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:413:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:434:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:465:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:469:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:493:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:528:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:532:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:732:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:733:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:744:6: `if_true` has been deprecated: Use `ite_true` instead
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:744:15: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:898:13: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:898:36: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:906:13: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:906:36: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:919:13: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:919:36: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:927:13: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L172_RationalGenfunPeriodicity/Proof.lean:927:36: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [9033/9487] Built Collatz.ModelsComputation.L18_RegularOverApproximation.Statement (1.1s)
+⚠ [9034/9487] Built Collatz.ModelsComputation.L17_TagSystemEquivalence.Proof (1.6s)
+warning: Collatz/ModelsComputation/L17_TagSystemEquivalence/Proof.lean:266:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/ModelsComputation/L17_TagSystemEquivalence/Proof.lean:269:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [9035/9487] Built Collatz.ModelsComputation.L347_AutomaticCertificateKills.Proof (1.4s)
+warning: Collatz/ModelsComputation/L347_AutomaticCertificateKills/Proof.lean:92:28: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/ModelsComputation/L347_AutomaticCertificateKills/Proof.lean:92:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/ModelsComputation/L347_AutomaticCertificateKills/Proof.lean:97:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/ModelsComputation/L347_AutomaticCertificateKills/Proof.lean:97:38: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/ModelsComputation/L347_AutomaticCertificateKills/Proof.lean:128:33: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/ModelsComputation/L347_AutomaticCertificateKills/Proof.lean:140:33: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [9036/9487] Built Collatz.G2Divergence.L582_FiniteWordConvergentCompletion.D3Bridge (1.9s)
+✔ [9037/9487] Built Collatz.G2Divergence.L582_FiniteWordConvergentCompletion.Statement (2.0s)
+✔ [9038/9487] Built Collatz.G0Cycles.L1_CycleBijection.Proof (1.2s)
+✔ [9039/9487] Built Collatz.G0Cycles.L3_CycleProductIdentity.Definitions (1.1s)
+⚠ [9040/9487] Built Collatz.G0Cycles.L2_CycleEquationAdmissibility.Proof (1.5s)
+warning: Collatz/G0Cycles/L2_CycleEquationAdmissibility/Proof.lean:49:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G0Cycles/L2_CycleEquationAdmissibility/Proof.lean:57:15: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [9041/9487] Built Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.MinimalityResidue (2.1s)
+✔ [9042/9487] Built Collatz.G2Divergence.L393_ExactFactorization.Factorization (4.0s)
+✔ [9043/9487] Built Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.PrefixState (1.0s)
+✔ [9044/9487] Built Collatz.SpinePotential.L92_RenormalizedValueIdentity.Proof (1.8s)
+✔ [9045/9487] Built Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.CornerFloorCertificate (2.7s)
+✔ [9046/9487] Built Audit.Sha256 (265ms)
+✔ [9047/9487] Built Audit.Sha256:c.o (303ms)
+✔ [9048/9487] Built Collatz.G0Cycles.L375_C1Kernel.Proof (8.1s)
+⚠ [9049/9487] Built Collatz.SpinePotential.L26_SchemaV1Reduction.Proof (1.5s)
+warning: Collatz/SpinePotential/L26_SchemaV1Reduction/Proof.lean:267:11: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Collatz/SpinePotential/L26_SchemaV1Reduction/Proof.lean:274:11: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Collatz/SpinePotential/L26_SchemaV1Reduction/Proof.lean:283:11: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Collatz/SpinePotential/L26_SchemaV1Reduction/Proof.lean:462:15: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+✔ [9050/9487] Built Collatz.SpinePotential.L142_SyracuseWedgePrice.Proof (1.3s)
+✔ [9051/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Ordinary.BranchEquations (1.8s)
+⚠ [9052/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.GatedSubmassPartition (2.5s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/GatedSubmassPartition.lean:44:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/GatedSubmassPartition.lean:92:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [9053/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.One.Scalar (2.8s)
+✔ [9054/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.Pascal (1.7s)
+✔ [9055/9487] Built Collatz.G2Divergence.L581_SupercriticalCountEscape.GlobalCap (2.1s)
+⚠ [9056/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fidelity (1.6s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fidelity.lean:125:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fidelity.lean:125:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fidelity.lean:126:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fidelity.lean:126:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [9057/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Correspondence (1.4s)
+✔ [9058/9487] Built Collatz.G2Divergence.L172_RationalGenfunPeriodicity.Fidelity (1.3s)
+✔ [9059/9487] Built Collatz.ModelsComputation.L17_TagSystemEquivalence.Fidelity (1.2s)
+✔ [9060/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.SeparatedWindow.Flattening (4.4s)
+✔ [9061/9487] Built Collatz.ModelsComputation.L18_RegularOverApproximation.Proof (1.4s)
+✔ [9062/9487] Built Collatz.ModelsComputation.L347_AutomaticCertificateKills.Fidelity (1.1s)
+✔ [9063/9487] Built Collatz.G0Cycles.L1_CycleBijection.Fidelity (1.2s)
+✔ [9064/9487] Built Collatz.G2Divergence.L582_FiniteWordConvergentCompletion.Proof (1.9s)
+✔ [9065/9487] Built Collatz.G0Cycles.L3_CycleProductIdentity.Traversal (1.1s)
+✔ [9066/9487] Built Collatz.G0Cycles.L3_CycleProductIdentity.Statement (1.5s)
+✔ [9067/9487] Built Collatz.G0Cycles.L2_CycleEquationAdmissibility.Fidelity (1.2s)
+✔ [9068/9487] Built Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.BudgetIdentity (2.1s)
+✔ [9069/9487] Built Collatz.SpinePotential.L92_RenormalizedValueIdentity.Fidelity (1.5s)
+✔ [9070/9487] Built Audit.Surface (1.8s)
+✔ [9071/9487] Built Collatz.G2Divergence.L393_ExactFactorization.FakeDiv (4.1s)
+✔ [9072/9487] Built Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.ThresholdIrrational (1.9s)
+✔ [9073/9487] Built Collatz.G0Cycles.L375_C1Kernel.Fidelity (1.2s)
+✔ [9074/9487] Built Collatz.SpinePotential.L26_SchemaV1Reduction.Fidelity (1.2s)
+✔ [9075/9487] Built Collatz.SpinePotential.L142_SyracuseWedgePrice.Fidelity (1.4s)
+✔ [9076/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Ordinary.StandardMap (1.8s)
+✔ [9077/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.GatedSubmassComplement (1.8s)
+✔ [9078/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Outer.Outer754HorizontalFactor (2.1s)
+✔ [9079/9487] Built Collatz.ModelsComputation.L18_RegularOverApproximation.Fidelity (1.1s)
+✔ [9080/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.PascalPrime (2.4s)
+✔ [9081/9487] Built Collatz.G2Divergence.L581_SupercriticalCountEscape.GlobalCapDischarge (3.2s)
+✔ [9082/9487] Built Collatz.G2Divergence.L582_FiniteWordConvergentCompletion.Fidelity (1.8s)
+✔ [9083/9487] Built Collatz.G0Cycles.L3_CycleProductIdentity.Product (1.3s)
+✔ [9084/9487] Built Audit.Surface:c.o (137ms)
+✔ [9085/9487] Built Audit.Main (1.2s)
+✔ [9086/9487] Built Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.TailSwap (1.9s)
+✔ [9087/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.Defs (1.9s)
+✔ [9088/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.WhiteHitSplit (2.0s)
+✔ [9089/9487] Built Collatz.G2Divergence.OddPointExtraction (4.0s)
+✔ [9090/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.PascalPrimeList (2.1s)
+✔ [9091/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Holds.Point (1.0s)
+✔ [9092/9487] Built Collatz.G0Cycles.L3_CycleProductIdentity.AuthorChecks (1.1s)
+✔ [9093/9487] Built Collatz.G2Divergence.L581_SupercriticalCountEscape.GlobalCapSharp (2.6s)
+✔ [9094/9487] Built Collatz.G0Cycles.L3_CycleProductIdentity.Positive (1.6s)
+✔ [9095/9487] Built Audit.Main:c.o (757ms)
+✔ [9096/9487] Built Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.TailMinimum (1.9s)
+✔ [9097/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.Basic (2.1s)
+⚠ [9098/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Time.LogTimeSets (2.2s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Time/LogTimeSets.lean:11:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+⚠ [9099/9487] Built Collatz.SpinePotential.L683_GarciaTalFloor.QualitativeTarget (4.5s)
+warning: Collatz/SpinePotential/L683_GarciaTalFloor/QualitativeTarget.lean:233:26: `if_true` has been deprecated: Use `ite_true` instead
+warning: Collatz/SpinePotential/L683_GarciaTalFloor/QualitativeTarget.lean:382:26: `if_true` has been deprecated: Use `ite_true` instead
+warning: Collatz/SpinePotential/L683_GarciaTalFloor/QualitativeTarget.lean:536:26: `if_true` has been deprecated: Use `ite_true` instead
+info: Collatz/SpinePotential/L683_GarciaTalFloor/QualitativeTarget.lean:624:0: 'Collatz.garciaTalFloor_of_gt6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/QualitativeTarget.lean:625:0: 'Collatz.garciaTalFloor_of_gt6_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/QualitativeTarget.lean:626:0: 'Collatz.garciaTalFloor_of_gt6Census' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/QualitativeTarget.lean:627:0: 'Collatz.gt6Census_of_gt6Dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9100/9487] Built Collatz.G2Divergence.OrbitDivergence (4.0s)
+✔ [9101/9487] Built Collatz.G2Divergence.OddPointFullOrbit (4.2s)
+✔ [9102/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Holds.PMF (2.1s)
+⚠ [9103/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.HoldExpWeight (2.3s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/HoldExpWeight.lean:413:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/HoldExpWeight.lean:414:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+✔ [9104/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Outer.Outer736SourceAlgebra (2.4s)
+✔ [9105/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.Finite (2.0s)
+✔ [9106/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Paths.Basic (2.1s)
+ℹ [9107/9487] Built Collatz.G2Divergence.L581_SupercriticalCountEscape.SharpHeadroom (1.9s)
+info: Collatz/G2Divergence/L581_SupercriticalCountEscape/SharpHeadroom.lean:20:0: 'Collatz.l581_four_thirds_lt_exp_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/G2Divergence/L581_SupercriticalCountEscape/SharpHeadroom.lean:21:0: 'Collatz.l581_sharp_constant_lt_filed_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9108/9487] Built audit:exe (1.1s)
+✔ [9109/9487] Built Collatz.G0Cycles.L3_CycleProductIdentity.Negative (1.6s)
+✔ [9110/9487] Built Collatz.G0Cycles.L3_CycleProductIdentity.Approximation (1.5s)
+✔ [9111/9487] Built Collatz.G0Cycles.L3_CycleProductIdentity.AuthorChecksPositive (1.5s)
+✔ [9112/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Time.OrdinaryBridge (1.9s)
+✔ [9113/9487] Built Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.Cap (2.2s)
+✔ [9114/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CommonZ.PreviousPhysicalCollapse (1.8s)
+✔ [9115/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CommonZ.ReverseGenerator (1.9s)
+✔ [9116/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.Affine (1.9s)
+ℹ [9117/9487] Built Collatz.SpinePotential.L683_GarciaTalFloor.CensusAssembly (3.0s)
+info: Collatz/SpinePotential/L683_GarciaTalFloor/CensusAssembly.lean:316:0: 'Collatz.o3d_highParityStarts_cast_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/CensusAssembly.lean:317:0: 'Collatz.o3d_imageCount_cast_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/CensusAssembly.lean:318:0: 'Collatz.o3d_collisionThreshold_scaled_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/CensusAssembly.lean:319:0: 'Collatz.o3d_gt6Census' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/CensusAssembly.lean:320:0: 'Collatz.o3d_garciaTalFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9118/9487] Built Collatz.SpinePotential.L683_GarciaTalFloor.Statement (4.0s)
+⚠ [9119/9487] Built Collatz.G2Divergence.L581OrbitInstance (3.0s)
+warning: Collatz/G2Divergence/L581OrbitInstance.lean:49:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L581OrbitInstance.lean:55:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+✔ [9120/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.VerticalFirstPassageBasic (2.1s)
+✔ [9121/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Holds.Expectation (2.4s)
+✔ [9122/9487] Built Collatz.G2Divergence.L325_DivcloseEquivalencePackage.Coordinates (4.0s)
+✔ [9123/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.SourceListBridge (2.3s)
+✔ [9124/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Holds.IID (2.4s)
+⚠ [9125/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.PrefixFactor (2.2s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Recursion/PrefixFactor.lean:95:8: This simp argument is unused:
+  taoSection7RenewalPathPoint
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Recursion/PrefixFactor.lean:114:12: This simp argument is unused:
+  taoSection7RenewalPathPoint
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9126/9487] Built Collatz.G0Cycles.L3_CycleProductIdentity.Convergents (1.9s)
+✔ [9127/9487] Built Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.RowStatement (2.1s)
+✔ [9128/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.Truncation (2.1s)
+✔ [9129/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.OddSource (2.2s)
+✔ [9130/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.AffineEnvelope (2.3s)
+✔ [9131/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.OffsetInjectivity (2.2s)
+✔ [9132/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.ParityBridge (1.8s)
+✔ [9133/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.Expectation (2.1s)
+✔ [9134/9487] Built Collatz.G2Divergence.L325_DivcloseEquivalencePackage.OrbitClauses (3.9s)
+ℹ [9135/9487] Built Collatz.SpinePotential.L683_GarciaTalFloor.Dyadic (4.5s)
+info: Collatz/SpinePotential/L683_GarciaTalFloor/Dyadic.lean:183:0: 'Collatz.cvg_exp_le_399' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/Dyadic.lean:184:0: 'Collatz.cvg_two_pow_18_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/Dyadic.lean:185:0: 'Collatz.cvg_one_le_gtMajorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/Dyadic.lean:186:0: 'Collatz.cvg_gt6Dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/Dyadic.lean:187:0: 'Collatz.cvg_gt6DyadicEventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/Dyadic.lean:188:0: 'Collatz.cvg_gt6Census' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/Dyadic.lean:189:0: 'Collatz.cvg_garciaTalFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9136/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.FiniteApprox (2.1s)
+⚠ [9137/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Holds.FirstPassagePMF (2.1s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Holds/FirstPassagePMF.lean:113:38: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Holds/FirstPassagePMF.lean:146:40: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Holds/FirstPassagePMF.lean:148:40: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Holds/FirstPassagePMF.lean:169:42: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Holds/FirstPassagePMF.lean:173:40: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Holds/FirstPassagePMF.lean:243:40: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+⚠ [9138/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Endpoint.PotentialCore (2.1s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Endpoint/PotentialCore.lean:312:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Endpoint/PotentialCore.lean:342:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [9139/9487] Built Collatz.G0Cycles.L3_CycleProductIdentity.Proof (1.5s)
+✔ [9140/9487] Built Collatz.G0Cycles.L3_CycleProductIdentity.AuthorChecksCompletion (1.9s)
+✔ [9141/9487] Built Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.Statement (1.8s)
+✔ [9142/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.TruncatedValuationPacking (1.9s)
+⚠ [9143/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.AffineTrajectory (1.8s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Syracuse/AffineTrajectory.lean:50:44: This simp argument is unused:
+  List.cons_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [syracuseValuationPNatList]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9144/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.AffineOdd (1.9s)
+✔ [9145/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.AffineReverse (1.8s)
+✔ [9146/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Time.LogTimeBridge (1.8s)
+✔ [9147/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.ValuationDistribution (2.0s)
+✔ [9148/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.ActualRecursion (2.1s)
+✔ [9149/9487] Built Collatz.G2Divergence.L325_DivcloseEquivalencePackage.LogBounds (3.7s)
+ℹ [9150/9487] Built Collatz.SpinePotential.L683_GarciaTalFloor.Proof (3.7s)
+info: Collatz/SpinePotential/L683_GarciaTalFloor/Proof.lean:32:0: 'Collatz.L683.statement_iff_garciaTalFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/Proof.lean:33:0: 'Collatz.L683.claim_from_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/Proof.lean:34:0: 'Collatz.L683.claim_from_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Collatz/SpinePotential/L683_GarciaTalFloor/Proof.lean:35:0: 'Collatz.L683.claim' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9151/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Holds.StoppedTail (2.0s)
+⚠ [9152/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.Endpoint (2.0s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/FirstPassage/Endpoint.lean:98:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+✔ [9153/9487] Built Collatz.Wall.L261_CfLadderFloors.Cells (133s)
+⚠ [9154/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Endpoint.PascalPotential (2.4s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Endpoint/PascalPotential.lean:875:56: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Endpoint/PascalPotential.lean:1068:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9155/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Holds.ListHorizontalMoment (2.1s)
+✔ [9156/9487] Built Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.Proof (1.9s)
+✔ [9157/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.TruncatedValuationTV (2.1s)
+✔ [9158/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.FirstPassageInterval (1.8s)
+✔ [9159/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.AffineResidue (2.0s)
+✔ [9160/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Time.SyracuseWholeHistoryClock (2.1s)
+✔ [9161/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.Corollary63 (3.1s)
+✔ [9162/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.Geom2ListProjectivity (2.0s)
+⚠ [9163/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.Geom2CenteredMoment (2.6s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/Geom2CenteredMoment.lean:185:2: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/Geom2CenteredMoment.lean:335:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/Geom2CenteredMoment.lean:368:8: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/Geom2CenteredMoment.lean:399:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/Geom2CenteredMoment.lean:432:8: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/Geom2CenteredMoment.lean:459:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [9164/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.Syrac (2.2s)
+✔ [9165/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.FiniteIteration (2.1s)
+✔ [9166/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.ActualLimit (1.0s)
+✔ [9167/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Window.KernelWindow (2.4s)
+✔ [9168/9487] Built Collatz.G2Divergence.L325_DivcloseEquivalencePackage.AnalyticEquivalences (4.1s)
+✔ [9169/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.EndpointFreshCoordinates (2.2s)
+ℹ [9170/9487] Built Collatz.SpinePotential.L683_GarciaTalFloor.Fidelity (4.1s)
+info: Collatz/SpinePotential/L683_GarciaTalFloor/Fidelity.lean:123:0: 'Collatz.L683.claim' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9171/9487] Built Collatz.Wall.L261_CfLadderFloors.Proof (1.5s)
+✔ [9172/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Two.Discount (2.1s)
+✔ [9173/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Endpoint.PascalComposition (2.4s)
+ℹ [9174/9487] Built Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.Fidelity (2.3s)
+info: Collatz/G0Cycles/L619_CornerPrefixBudgetExclusion/Fidelity.lean:274:0: 'Collatz.L619.claim' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9175/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.GlobalTypicalEvent (1.9s)
+✔ [9176/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CommonZ.PathTelescoping (2.1s)
+✔ [9177/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.HeadGate (1.8s)
+✔ [9178/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.Geom2TerminalMoment (1.9s)
+✔ [9179/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.Geom2ListReverse (2.0s)
+✔ [9180/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.Geom2FiniteTwoEventTail (1.0s)
+✔ [9181/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Basic (1.9s)
+✔ [9182/9487] Built Collatz.Wall.L261_CfLadderFloors.Fidelity (1.8s)
+⚠ [9183/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Endpoint.PascalFormula (2.2s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Endpoint/PascalFormula.lean:75:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9184/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.HeadEntropyScalar (2.0s)
+✔ [9185/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.HeadGateLocalization (1.0s)
+⚠ [9186/9487] Built Collatz.G2Divergence.L325_DivcloseEquivalencePackage.DyadicOccupancy (4.9s)
+warning: Collatz/G2Divergence/L325_DivcloseEquivalencePackage/DyadicOccupancy.lean:78:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L325_DivcloseEquivalencePackage/DyadicOccupancy.lean:79:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L325_DivcloseEquivalencePackage/DyadicOccupancy.lean:108:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L325_DivcloseEquivalencePackage/DyadicOccupancy.lean:123:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L325_DivcloseEquivalencePackage/DyadicOccupancy.lean:142:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L325_DivcloseEquivalencePackage/DyadicOccupancy.lean:169:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9187/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CommonZ.EndpointPrefixFactorization (1.0s)
+✔ [9188/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.HeadGateIndex (2.9s)
+✔ [9189/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.SourceLaws.EndpointRatio (2.2s)
+ℹ [9190/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.FiniteFourierParseval (2.2s)
+info: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Mixing/FiniteFourierParseval.lean:100:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [9191/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.Definitions (2.3s)
+ℹ [9192/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.FiniteFourierConvolution (2.4s)
+info: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Mixing/FiniteFourierConvolution.lean:89:12: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [9193/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.DecayStatement (2.0s)
+✔ [9194/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.HeadSubmass (2.1s)
+⚠ [9195/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Endpoint.PascalGaussian (2.8s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Endpoint/PascalGaussian.lean:839:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Endpoint/PascalGaussian.lean:849:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Endpoint/PascalGaussian.lean:849:33: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Endpoint/PascalGaussian.lean:849:45: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [9196/9487] Built Collatz.G2Divergence.L325_DivcloseEquivalencePackage.TameWindow (3.9s)
+warning: Collatz/G2Divergence/L325_DivcloseEquivalencePackage/TameWindow.lean:144:55: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L325_DivcloseEquivalencePackage/TameWindow.lean:148:43: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L325_DivcloseEquivalencePackage/TameWindow.lean:174:31: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L325_DivcloseEquivalencePackage/TameWindow.lean:194:41: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [9197/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.OptionHeadTailConvolution (2.1s)
+✔ [9198/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Character (2.4s)
+✔ [9199/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.FirstCrossingPartition (3.4s)
+✔ [9200/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.SourcePairing (2.2s)
+✔ [9201/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.Cor63HeadPrefix (2.4s)
+✔ [9202/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.ModulusProjection (2.4s)
+✔ [9203/9487] Built Collatz.G2Divergence.L325_DivcloseEquivalencePackage.Content (3.7s)
+✔ [9204/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.SourceLaw (2.5s)
+✔ [9205/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Cancellation (2.8s)
+✔ [9206/9487] Built Collatz.G2Divergence.L325_DivcloseEquivalencePackage.Statement (3.4s)
+✔ [9207/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.ThreeUnitResidue (2.3s)
+✔ [9208/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.ConductorProjectivity (2.4s)
+✔ [9209/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Syracuse.SourceLaws.AffineSourceLaw (2.1s)
+✔ [9210/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.SourcePredicates (1.9s)
+⚠ [9211/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.SourceFThreeQFinite (2.1s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/SourceFThreeQFinite.lean:100:39: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/SourceFThreeQFinite.lean:103:39: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/SourceFThreeQFinite.lean:115:6: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+✔ [9212/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.ConductorDFT (2.3s)
+✔ [9213/9487] Built Collatz.G2Divergence.L325_DivcloseEquivalencePackage.Proof (3.8s)
+✔ [9214/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.ThetaArithmetic (2.6s)
+✔ [9215/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.SourceDomain (2.0s)
+⚠ [9216/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.PairFiber (2.1s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/PairFiber.lean:309:21: `if_true` has been deprecated: Use `ite_true` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/PairFiber.lean:362:39: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/PairFiber.lean:367:39: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+✔ [9217/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.ConductorIndex (2.2s)
+✔ [9218/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.SoutheastTransport (2.2s)
+✔ [9219/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.PrimitiveStrip (2.6s)
+✔ [9220/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Three.Event (2.4s)
+✔ [9221/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.SourceActualQ (2.0s)
+✔ [9222/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.GeometryBridge (2.2s)
+ℹ [9223/9487] Built Collatz.G2Divergence.L325_DivcloseEquivalencePackage.Fidelity (4.4s)
+info: Collatz/G2Divergence/L325_DivcloseEquivalencePackage/Fidelity.lean:316:0: 'Collatz.L325.claim' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9224/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.SourceRegeneration (2.4s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/SourceRegeneration.lean:97:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/SourceRegeneration.lean:114:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/SourceRegeneration.lean:119:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/SourceRegeneration.lean:121:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/SourceRegeneration.lean:122:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/SourceRegeneration.lean:128:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/SourceRegeneration.lean:141:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/SourceRegeneration.lean:164:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/SourceRegeneration.lean:187:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/SourceRegeneration.lean:241:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/SourceRegeneration.lean:242:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/SourceRegeneration.lean:295:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/SourceRegeneration.lean:300:15: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [9225/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.ConductorFrequency (2.4s)
+⚠ [9226/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.PairExpansion (2.6s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/PairExpansion.lean:337:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/PairExpansion.lean:370:62: This simp argument is unused:
+  hj
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [taoSection7PairExpansionFrom, taoTupleWeight]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/PairExpansion.lean:465:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [9227/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.ClaimStarScalars (2.6s)
+✔ [9228/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Outer.Outer754SourceWeight (2.1s)
+✔ [9229/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Three.EStarSupportProducer (2.3s)
+✔ [9230/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Three.TriangleExit (2.3s)
+✔ [9231/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.SourceActualQIteration (2.1s)
+✔ [9232/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Three.CutoffAlignment (2.2s)
+✔ [9233/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.QmStatement (2.5s)
+✔ [9234/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.SourceCutoffStabilization (2.4s)
+✔ [9235/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.AmbientTailDFT (2.3s)
+✔ [9236/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.FiberAverageDFT (2.3s)
+✔ [9237/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R2Scalar (2.2s)
+⚠ [9238/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.PairExpectation (2.5s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/PairExpectation.lean:235:17: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/PairExpectation.lean:235:27: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/PairExpectation.lean:359:17: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/PairExpectation.lean:359:27: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/PairExpectation.lean:411:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/PairExpectation.lean:411:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/PairExpectation.lean:429:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/PairExpectation.lean:476:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/PairExpectation.lean:476:22: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/PairExpectation.lean:479:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/PairExpectation.lean:479:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [9239/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.CanonicalRaw (2.6s)
+✔ [9240/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Three.BaseKcutFiniteSum (2.3s)
+✔ [9241/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.PathGrowth (2.1s)
+✔ [9242/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Boundary (2.1s)
+✔ [9243/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.One.White (2.2s)
+✔ [9244/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Threshold (2.0s)
+✔ [9245/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.AmbientTailDecay (2.1s)
+✔ [9246/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Outer.Outer736HoldExpectation (4.1s)
+✔ [9247/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.AmbientOffsetAppend (2.3s)
+ℹ [9248/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.OscillationAlgebra (2.4s)
+info: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Fourier/OscillationAlgebra.lean:134:12: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [9249/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.FiniteFourierCollision (2.3s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Mixing/FiniteFourierCollision.lean:109:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Mixing/FiniteFourierCollision.lean:112:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Mixing/FiniteFourierCollision.lean:118:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Mixing/FiniteFourierCollision.lean:121:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Mixing/FiniteFourierCollision.lean:154:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Mixing/FiniteFourierCollision.lean:157:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [9250/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.SChiActualQ (2.2s)
+✔ [9251/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.ClaimStarMetric (2.2s)
+✔ [9252/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Three.Stopping (2.3s)
+✔ [9253/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Two.MomentScalar (2.4s)
+⚠ [9254/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.QmHorizontalNormalization (2.2s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Recursion/QmHorizontalNormalization.lean:123:6: Unused tactic linter: `change
+  ((m : ℝ) ^ A)⁻¹ * taoSection7Case3Outer754HorizontalScalar A m (Jtot omega) *
+      taoSection7SourceActualQmAtCutoff n A (m - 1) xi epsilon =
+    ((m : ℝ) ^ A)⁻¹ * taoSection7SourceActualQmAtCutoff n A (m - 1) xi epsilon *
+      taoSection7Case3Outer754HorizontalScalar A m (Jtot omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9255/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Two.EndpointSplit (1.9s)
+✔ [9256/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.CaseAssembly (2.1s)
+⚠ [9257/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.GatedSourceConvolution (2.1s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Mixing/GatedSourceConvolution.lean:85:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Mixing/GatedSourceConvolution.lean:85:22: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Mixing/GatedSourceConvolution.lean:108:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Mixing/GatedSourceConvolution.lean:108:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Mixing/GatedSourceConvolution.lean:165:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Mixing/GatedSourceConvolution.lean:183:15: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [9258/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.Geom4Moment (2.2s)
+✔ [9259/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.GlobalOscillationBound (1.9s)
+⚠ [9260/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.UniformLift (2.3s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Mixing/UniformLift.lean:43:2: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Mixing/UniformLift.lean:219:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Mixing/UniformLift.lean:219:24: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Mixing/UniformLift.lean:222:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Mixing/UniformLift.lean:222:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [9261/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Window.PostStoppedKernel (2.1s)
+✔ [9262/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.ClaimStarPropagation (2.4s)
+⚠ [9263/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.WeightedExpectation (1.9s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/WeightedExpectation.lean:21:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+✔ [9264/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Window.EprimeProbability (2.1s)
+✔ [9265/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.FixedSliceCollision (2.2s)
+⚠ [9266/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CommonZ.FullReverseKernel (2.2s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CommonZ/FullReverseKernel.lean:239:18: `if_true` has been deprecated: Use `ite_true` instead
+✔ [9267/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.AdjacentOneStep (1.0s)
+⚠ [9268/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.Terminal.TotalCancellation (2.1s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Terminal/TotalCancellation.lean:21:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+✔ [9269/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Endpoint.HorizontalMarginal (2.1s)
+✔ [9270/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.CanonicalClaimStar (2.6s)
+✔ [9271/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.FixedAmbientSlice (1.0s)
+⚠ [9272/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CommonZ.ProjectionEnergyBound (1.0s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CommonZ/ProjectionEnergyBound.lean:36:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [9273/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.GatedFiberCovariance (2.2s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Basic/Probability/GatedFiberCovariance.lean:35:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+✔ [9274/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.AdjacentTelescope (2.1s)
+⚠ [9275/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.UnitSupport.CoarseResidues (2.1s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Selection/UnitSupport/CoarseResidues.lean:44:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+✔ [9276/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.FirstHit.AlignedRenewalReturnRate (2.0s)
+✔ [9277/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Endpoint.FirstPassageEndpoint (2.1s)
+✔ [9278/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.CanonicalSourceMem (2.1s)
+✔ [9279/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Basic.Probability.BoundedDisintegration (4.2s)
+✔ [9280/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.GatePartition (2.2s)
+✔ [9281/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Endpoint.LocalLimit (5.6s)
+✔ [9282/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.TailExpectationCore (2.2s)
+✔ [9283/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.CanonicalCoherence (2.3s)
+⚠ [9284/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CommonZ.KCapLongTailFiberCentering (2.3s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CommonZ/KCapLongTailFiberCentering.lean:42:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+✔ [9285/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.EventAggregation (2.2s)
+✔ [9286/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Endpoint.EndpointAssembly (2.6s)
+⚠ [9287/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R2EndpointContraction (2.3s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/R2EndpointContraction.lean:90:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/R2EndpointContraction.lean:96:43: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/R2EndpointContraction.lean:90:58: Unused tactic linter: `norm_num` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/R2EndpointContraction.lean:90:58: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/R2EndpointContraction.lean:96:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/R2EndpointContraction.lean:160:47: `Set.diff_eq` has been deprecated: Use `Set.sdiff_eq` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/R2EndpointContraction.lean:182:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/R2EndpointContraction.lean:182:62: Unused tactic linter: `norm_num` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/R2EndpointContraction.lean:182:62: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [9288/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.InclusiveTrace (2.3s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/InclusiveTrace.lean:189:43: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/InclusiveTrace.lean:189:57: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/InclusiveTrace.lean:204:43: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/InclusiveTrace.lean:204:57: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/InclusiveTrace.lean:235:46: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/InclusiveTrace.lean:235:60: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/InclusiveTrace.lean:250:46: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/InclusiveTrace.lean:250:60: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+✔ [9289/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.StoppedApprox (2.2s)
+✔ [9290/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fourier.Lemma74.CanonicalFamily (2.2s)
+⚠ [9291/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.Terminal (2.4s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/FirstPassage/Terminal.lean:334:6: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+⚠ [9292/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.Geom2IntervalConcentration (3.1s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Mixing/Geom2IntervalConcentration.lean:250:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [9293/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Endpoint.TerminalHoldMoment (2.4s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Endpoint/TerminalHoldMoment.lean:92:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+✔ [9294/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.CutoffLocality (2.1s)
+⚠ [9295/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.PMFExpectationThreeRegion (2.5s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/PMFExpectationThreeRegion.lean:130:5: Variable name `hbadCap0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hbadCap0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/PMFExpectationThreeRegion.lean:130:29: Variable name `hlowCap0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hlowCap0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/PMFExpectationThreeRegion.lean:131:5: Variable name `hgoodCap0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hgoodCap0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9296/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Recursion.StoppedEndpoint (2.2s)
+✔ [9297/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.ActiveCover (2.1s)
+✔ [9298/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.HighRegimeMixing (2.1s)
+✔ [9299/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.Horizontal (2.2s)
+✔ [9300/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.FirstPassagePointwise (2.5s)
+⚠ [9301/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.CutoffStatistic (2.1s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/CutoffStatistic.lean:164:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [9302/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.ExpMoment (2.3s)
+✔ [9303/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.FirstEntryCylinder (2.0s)
+✔ [9304/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.HighRegimeAllScale (2.1s)
+✔ [9305/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.Restart (2.2s)
+⚠ [9306/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.Tails (2.8s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/FirstPassage/Tails.lean:424:36: `if_false` has been deprecated: Use `ite_false` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/FirstPassage/Tails.lean:530:61: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/FirstPassage/Tails.lean:542:6: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [9307/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.CanonicalTraceProjection (1.0s)
+✔ [9308/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.FirstEntryFiberLaw (2.1s)
+✔ [9309/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Mixing.Prop114Assembly (2.0s)
+✔ [9310/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.FirstExit (2.1s)
+⚠ [9311/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.LocalizedMass (2.0s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/FirstPassage/LocalizedMass.lean:71:47: `Set.diff_eq` has been deprecated: Use `Set.sdiff_eq` instead
+⚠ [9312/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.SignedSparse (2.8s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/FirstPassage/SignedSparse.lean:89:36: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [9313/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.FirstEntryCount (2.3s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/FirstEntryCount.lean:53:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/FirstEntryCount.lean:58:51: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [9314/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.ClockDeath (2.3s)
+✔ [9315/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.FirstPassageTails (2.8s)
+✔ [9316/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Two.Geometry (3.4s)
+✔ [9317/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.Recurrence (2.1s)
+✔ [9318/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.SignedAverage (2.1s)
+✔ [9319/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Two.Pointwise (2.3s)
+✔ [9320/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R2Pointwise (2.2s)
+✔ [9321/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.CanonicalExitWhite (2.4s)
+⚠ [9322/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.SignedTotal (2.5s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/FirstPassage/SignedTotal.lean:46:32: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/FirstPassage/SignedTotal.lean:215:40: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [9323/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R2Aggregation (2.2s)
+✔ [9324/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R2MasterAtom (2.2s)
+✔ [9325/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Two.Expectation (2.3s)
+✔ [9326/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.SignedCenterSum (2.3s)
+⚠ [9327/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R2MasterTransport (2.2s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/R2MasterTransport.lean:113:38: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/R2MasterTransport.lean:167:42: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [9328/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.PostExitFreshTail (2.2s)
+✔ [9329/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R2PositiveKey (2.2s)
+⚠ [9330/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FirstPassage.SigmaCenters (2.3s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/FirstPassage/SigmaCenters.lean:105:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [9331/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R2PositiveKeyBound (2.1s)
+✔ [9332/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R3MasterAtom (2.2s)
+✔ [9333/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R3Prefix (2.2s)
+⚠ [9334/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R3Pointwise (1.9s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/R3Pointwise.lean:143:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/R3Pointwise.lean:153:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [9335/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.R3AtomBound (1.9s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/R3AtomBound.lean:165:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/R3AtomBound.lean:199:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [9336/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.OneStepBound (1.9s)
+✔ [9337/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.AllRBound (1.8s)
+⚠ [9338/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.EndpointFreshLaw (2.3s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/EndpointFreshLaw.lean:146:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [9339/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.NativeMarkov (2.4s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/NativeMarkov.lean:52:30: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/NativeMarkov.lean:52:54: `if_true` has been deprecated: Use `ite_true` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/NativeMarkov.lean:73:30: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Restart/NativeMarkov.lean:73:57: `if_true` has been deprecated: Use `ite_true` instead
+⚠ [9340/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.Marginals (2.3s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/FreshEndpoint/Marginals.lean:58:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [9341/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.Domain (2.4s)
+✔ [9342/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.Tower (2.4s)
+✔ [9343/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Holds.ListHorizontalTail (2.5s)
+✔ [9344/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.Count (2.3s)
+✔ [9345/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.Support (2.2s)
+✔ [9346/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Restart.Case3EventAdapter (2.4s)
+⚠ [9347/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OuterBadJ (2.3s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/FreshEndpoint/OuterBadJ.lean:79:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [9348/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.Closeout (2.4s)
+✔ [9349/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.PairFSlack (2.3s)
+✔ [9350/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OuterBadJBoundary (2.2s)
+⚠ [9351/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.OuterBadJTail (3.1s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/Canonical/OuterBadJTail.lean:121:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [9352/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.PriorityPartition (2.2s)
+✔ [9353/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.Survival (2.1s)
+✔ [9354/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Three.FixedParameters (2.2s)
+✔ [9355/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.EStarMass (2.3s)
+✔ [9356/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.MiddleMass (2.2s)
+⚠ [9357/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.EStarFiber (1.0s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/FreshEndpoint/EStarFiber.lean:95:40: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [9358/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Three.PriorityScalar (2.1s)
+⚠ [9359/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.EStarEprime (1.9s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/FreshEndpoint/EStarEprime.lean:89:60: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [9360/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeNearSigma (2.0s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/FreshEndpoint/OutsideEprimeNearSigma.lean:76:6: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9361/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.EprimeFourTail (2.2s)
+✔ [9362/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeFiber (2.2s)
+✔ [9363/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.EprimeMarginalMass (2.3s)
+⚠ [9364/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Holds.ListVerticalTail (2.7s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Holds/ListVerticalTail.lean:351:55: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [9365/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeWindow (1.8s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/FreshEndpoint/OutsideEprimeWindow.lean:84:6: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/FreshEndpoint/OutsideEprimeWindow.lean:84:48: This simp argument is unused:
+  Set.mem_image
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [lemma79EndpointFreshNearSigmaHorizontalEvent, Set.mem_setOf_eq, sigmaHorizontalCenters]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9366/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeHorizontal (1.0s)
+✔ [9367/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeScalar (2.8s)
+✔ [9368/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeWidth (2.5s)
+⚠ [9369/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Three.EventualScale (2.3s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/Cases/Three/EventualScale.lean:54:0: Definition `TaoSection7Case3EventualScaleFacts.to_allowedCapAdmissibility` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+✔ [9370/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeSourceWidth (2.3s)
+✔ [9371/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeSourceMargin (2.3s)
+✔ [9372/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.EprimeMasterWidth (2.4s)
+⚠ [9373/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeBudget (2.4s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Renewal/FreshEndpoint/OutsideEprimeBudget.lean:163:8: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [9374/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.SourceMargin (2.7s)
+✔ [9375/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.EprimeHorizontalTail (3.0s)
+✔ [9376/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeNative (1.8s)
+✔ [9377/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.FreshEprime (2.9s)
+✔ [9378/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.EStarCountable (2.2s)
+✔ [9379/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.OutsideEprimeBoundary (2.2s)
+✔ [9380/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.OutsideEprime (2.6s)
+✔ [9381/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.FreshEndpoint.EStarUniform (1.8s)
+ℹ [9382/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.FreshEStar (2.2s)
+info: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/Canonical/FreshEStar.lean:249:12: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [9383/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Renewal.Cases.Pointwise737 (1.8s)
+⚠ [9384/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.Case3Parameters (2.5s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/Canonical/Case3Parameters.lean:104:77: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/Canonical/Case3Parameters.lean:147:0: Definition `explicitRenewal_scalar` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/Canonical/Case3Parameters.lean:155:81: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/Canonical/Case3Parameters.lean:181:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9385/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.Target (2.3s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Target.lean:103:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Target.lean:105:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [9386/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.ReversedPrefixSibling (2.4s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/RootSide/ReversedPrefixSibling.lean:88:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/RootSide/ReversedPrefixSibling.lean:90:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+✔ [9387/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.Case3Scale (2.4s)
+⚠ [9388/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.Collar (2.8s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/Canonical/Collar.lean:59:79: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9389/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.SupportedTarget (2.0s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/SupportedTarget.lean:35:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/SupportedTarget.lean:37:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+✔ [9390/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.Case1Threshold (2.6s)
+✔ [9391/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.RootResidueCoverage (2.2s)
+⚠ [9392/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CommonZ.EndpointAdaptiveCanonicalTotal (2.5s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CommonZ/EndpointAdaptiveCanonicalTotal.lean:100:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CommonZ/EndpointAdaptiveCanonicalTotal.lean:103:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [9393/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CommonZ.LongRangeCoordinateCapFirstBad (2.5s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CommonZ/LongRangeCoordinateCapFirstBad.lean:105:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CommonZ/LongRangeCoordinateCapFirstBad.lean:107:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+✔ [9394/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Mixing.NumericalCutoff (2.3s)
+✔ [9395/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.OuterBadJAbsorption (2.3s)
+⚠ [9396/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CommonZ.BalancedChainFirstEntryEnergyNoRate (2.2s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CommonZ/BalancedChainFirstEntryEnergyNoRate.lean:88:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CommonZ/BalancedChainFirstEntryEnergyNoRate.lean:90:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [9397/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.OnePeriodSuccessfulRoot (2.0s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/OnePeriodSuccessfulRoot.lean:54:64: This simp argument is unused:
+  Nat.zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.add_mul, Nat.one_mul, Nat.add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9398/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Mixing.FixedSlice (2.0s)
+⚠ [9399/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.Case2Moment (4.1s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/Canonical/Case2Moment.lean:134:79: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [9400/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.Case3Threshold (1.0s)
+⚠ [9401/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.FirstHit.GaussianFirstHitRate (2.1s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Selection/FirstHit/GaussianFirstHitRate.lean:102:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Selection/FirstHit/GaussianFirstHitRate.lean:104:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+✔ [9402/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Mixing.Mixing (1.0s)
+✔ [9403/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.Case2Threshold (2.9s)
+✔ [9404/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.FirstHit.GaussianBaseAdaptiveFirstHitRate (1.0s)
+⚠ [9405/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.RootDyadicCensus (2.4s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/RootDyadicCensus.lean:107:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/RootDyadicCensus.lean:110:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [9406/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.FirstHit.UnitSupportEnergyFloor (2.3s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Selection/FirstHit/UnitSupportEnergyFloor.lean:109:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Selection/FirstHit/UnitSupportEnergyFloor.lean:113:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+✔ [9407/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.Monotonicity (2.5s)
+⚠ [9408/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.Crossing.BalancedCrossingRate (2.8s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Selection/Crossing/BalancedCrossingRate.lean:377:47: `Set.diff_eq` has been deprecated: Use `Set.sdiff_eq` instead
+✔ [9409/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.Canonical.PrimitiveCoefficient (1.9s)
+⚠ [9410/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.Crossing.BalancedCrossingAffineDensity (1.9s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Selection/Crossing/BalancedCrossingAffineDensity.lean:109:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Selection/Crossing/BalancedCrossingAffineDensity.lean:113:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [9411/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.NumericalPrimitiveDecay (1.9s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/NumericalPrimitiveDecay.lean:68:8: exponent 6409 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+✔ [9412/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.Crossing.FirstCrossingPhysicalShell (2.2s)
+✔ [9413/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.NumericalSyracuseMixing (1.8s)
+✔ [9414/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.Crossing.FirstCrossingOvershootRate (2.0s)
+⚠ [9415/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.BoundedOvershootPhysicalIncidence (1.8s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/BoundedOvershootPhysicalIncidence.lean:95:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/BoundedOvershootPhysicalIncidence.lean:97:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+✔ [9416/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.Crossing.OutwardBaseGrowth (2.5s)
+✔ [9417/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.BoundedOvershootRate (2.5s)
+✔ [9418/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RegenerativeState (2.4s)
+✔ [9419/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.BoundedOvershootPhysicalIncidence (2.5s)
+✔ [9420/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.CapSchedule (2.2s)
+✔ [9421/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.PhysicalScaleIntervalOverlap (2.5s)
+⚠ [9422/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.UnitChildRate (2.3s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/RootSide/UnitChildRate.lean:117:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/RootSide/UnitChildRate.lean:121:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+✔ [9423/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.HistoryPhysicalCollision (2.0s)
+✔ [9424/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.PhysicalScaleIntervalAdvance (2.0s)
+⚠ [9425/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.IntervalFirstReachingRootTerminal (1.0s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/RootSide/IntervalFirstReachingRootTerminal.lean:119:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/RootSide/IntervalFirstReachingRootTerminal.lean:123:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [9426/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Time.RootSideIntervalFirstReachingTerminalSourceClock (1.8s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Time/RootSideIntervalFirstReachingTerminalSourceClock.lean:116:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Time/RootSideIntervalFirstReachingTerminalSourceClock.lean:120:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [9427/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.KilledLiftHighExitPhysical (1.8s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/RootSide/KilledLiftHighExitPhysical.lean:102:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/RootSide/KilledLiftHighExitPhysical.lean:104:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+✔ [9428/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.UniformFloorPhysical (2.3s)
+✔ [9429/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.UniformFloorUnitChildState (2.1s)
+✔ [9430/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.UniformFloorUnitChildTerminalPrefixCode (1.8s)
+✔ [9431/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.UniformFloorTerminalHighExitAggregation (1.9s)
+✔ [9432/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.UniformFloorTerminalSourceTariff (2.2s)
+⚠ [9433/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.UniformFloorIntervalStoppedFlux (2.3s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/RootSide/UniformFloorIntervalStoppedFlux.lean:117:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/RootSide/UniformFloorIntervalStoppedFlux.lean:121:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+✔ [9434/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.UniformFloorGeometricIntervalStoppingGeometry (2.5s)
+⚠ [9435/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.UniformFloorGeometricIntervalStoppedFlux (1.9s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/RootSide/UniformFloorGeometricIntervalStoppedFlux.lean:120:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/RootSide/UniformFloorGeometricIntervalStoppedFlux.lean:124:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+✔ [9436/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.GeometricSynchronizedIntervals (2.2s)
+✔ [9437/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.RootSide.CommonFloorFullTerminalPhysical (2.1s)
+⚠ [9438/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.RootSideGeometricFullTerminalCount (2.5s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/RootSideGeometricFullTerminalCount.lean:198:8: This simp argument is unused:
+  ndGeom2PredictableRootSideUnitChildIncidence_toPhysical_word
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fullTerminalWord, forwardWord,
+    ndGeom2PredictableRootSideBoundedOvershootIncidenceChronologicalWord, List.reverse_append, List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/RootSideGeometricFullTerminalCount.lean:329:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/RootSideGeometricFullTerminalCount.lean:330:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9439/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.RootSideGeometricHistogramCapacity (2.4s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/RootSideGeometricHistogramCapacity.lean:112:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Data.Finset.Attr
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Finiteness.Attr
+import Mathlib.Tactic.SetLike
+import Mathlib.Util.CompileInductive
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/RootSideGeometricHistogramCapacity.lean:116:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/RootSideGeometricHistogramCapacity.lean:199:8: This simp argument is unused:
+  ndGeom2PredictableRootSideUnitChildIncidence_toPhysical_word
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [forwardWord, List.reverse_append,
+    ndGeom2PredictableRootSideBoundedOvershootIncidenceChronologicalWord]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9440/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Time.WholeHistoryOrdinaryClock (2.8s)
+⚠ [9441/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.ReferenceDensityTransport (2.3s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/ReferenceDensityTransport.lean:686:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [9442/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.BinaryAtomHeight (3.2s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/BinaryAtomHeight.lean:89:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9443/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.ReferenceMarkedPhysicalIncidence (3.4s)
+✔ [9444/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.RootUniformGroupedCapacity (5.6s)
+⚠ [9445/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.RootUniformCoreCapacity (3.1s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/RootUniformCoreCapacity.lean:230:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/RootUniformCoreCapacity.lean:231:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/RootUniformCoreCapacity.lean:247:49: `if_true` has been deprecated: Use `ite_true` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/RootUniformCoreCapacity.lean:280:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9446/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Selection.Crossing.CoreStripRate (2.9s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Selection/Crossing/CoreStripRate.lean:416:26: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Selection/Crossing/CoreStripRate.lean:460:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [9447/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CoreBackwardMean (2.4s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CoreBackwardMean.lean:229:17: `if_false` has been deprecated: Use `ite_false` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CoreBackwardMean.lean:387:8: `if_true` has been deprecated: Use `ite_true` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CoreBackwardMean.lean:392:6: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CoreBackwardMean.lean:394:6: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CoreBackwardMean.lean:387:8: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [forwardCoreMarkedMass, forwardCore, forwardIterate, forwardAncestor, ndRootCoreBackwardMark,
+    ndRootCoreBackwardConductor]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CoreBackwardMean.lean:404:19: This simp argument is unused:
+  forwardCore
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [forwardAncestor, forwardIterate, theta', ndRootCoreWordFilter,
+    ndGeom2PredictableRootSideUnitChildIncidence_rootSideWord_length
+        ((U.next (cap 0)).forwardAncestor (ndGeom2RootSideCapTail cap) n z),
+    forwardFirstIncidence, V]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CoreBackwardMean.lean:407:10: This simp argument is unused:
+  forwardFirstIncidence
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [forwardCore, forwardAncestor, forwardIterate, theta', ndRootCoreWordFilter,
+    ndGeom2PredictableRootSideUnitChildIncidence_rootSideWord_length
+        ((U.next (cap 0)).forwardAncestor (ndGeom2RootSideCapTail cap) n z),
+    V]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9448/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CoreVariation (2.6s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CoreVariation.lean:126:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CoreVariation.lean:127:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CoreVariation.lean:128:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CoreVariation.lean:172:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CoreVariation.lean:225:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9449/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.Terminal.DepthShiftTail (2.6s)
+⚠ [9450/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.CoreSummedVariation (2.8s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Transfer/CoreSummedVariation.lean:243:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9451/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Time.CoreOrdinaryElevenClock (2.4s)
+⚠ [9452/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.Terminal.ShiftImageRate (2.5s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Terminal/ShiftImageRate.lean:80:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Terminal/ShiftImageRate.lean:106:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Terminal/ShiftImageRate.lean:117:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Terminal/ShiftImageRate.lean:135:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Terminal/ShiftImageRate.lean:204:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9453/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.ExplicitCoreProduct (2.7s)
+⚠ [9454/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.CoreVariation (2.8s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/CoreVariation.lean:71:41: `if_false` has been deprecated: Use `ite_false` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/CoreVariation.lean:103:17: Unused tactic linter: `change w.val.length ≤ ndGeom2ShiftedWideSymmetricHorizon b + k` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/CoreVariation.lean:104:17: Unused tactic linter: `change k ≤ ndGeom2ShiftedWideSymmetricHorizon b + k - w.val.length` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/CoreVariation.lean:189:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/CoreVariation.lean:231:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9455/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.Terminal.DepthShiftMarkedLoss (2.7s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Terminal/DepthShiftMarkedLoss.lean:77:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Terminal/DepthShiftMarkedLoss.lean:115:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Terminal/DepthShiftMarkedLoss.lean:212:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Terminal/DepthShiftMarkedLoss.lean:284:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9456/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.ExplicitVariationTail (2.6s)
+⚠ [9457/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Time.TerminalDepthShiftOrdinaryClock (3.2s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Time/TerminalDepthShiftOrdinaryClock.lean:247:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9458/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.Terminal.CapOneCompression (3.2s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Terminal/CapOneCompression.lean:524:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9459/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.VariationBudgets (2.9s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/VariationBudgets.lean:37:2: exponent 467 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+✔ [9460/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Time.OrdinaryTen46Clock (2.7s)
+⚠ [9461/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.TerminalVariation (3.1s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/TerminalVariation.lean:48:6: Unused tactic linter: `change i.val.length ≤ ndGeom2ShiftedWideSymmetricHorizon b + k` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/TerminalVariation.lean:52:6: Unused tactic linter: `change k ≤ ndGeom2ShiftedWideSymmetricHorizon b + k - i.val.length` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/TerminalVariation.lean:137:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/TerminalVariation.lean:236:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9462/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.Terminal.WeightedCensus (3.6s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Terminal/WeightedCensus.lean:153:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Terminal/WeightedCensus.lean:154:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Terminal/WeightedCensus.lean:220:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Terminal/WeightedCensus.lean:248:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Terminal/WeightedCensus.lean:252:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9463/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.FrozenCoreSeed (2.1s)
+⚠ [9464/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.LogarithmicVariationBudgets (2.3s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/LogarithmicVariationBudgets.lean:60:63: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/LogarithmicVariationBudgets.lean:84:63: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9465/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.Terminal.MaskedCensus (2.2s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Terminal/MaskedCensus.lean:64:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9466/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.LogarithmicFrozenSeed (1.0s)
+⚠ [9467/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.Terminal.DepthShiftCensus (2.1s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Terminal/DepthShiftCensus.lean:253:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Terminal/DepthShiftCensus.lean:304:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Terminal/DepthShiftCensus.lean:324:22: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/Terminal/DepthShiftCensus.lean:333:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [9468/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Transfer.ExplicitConductor (2.7s)
+⚠ [9469/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Counting.ExplicitCutoffCount (2.8s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Counting/ExplicitCutoffCount.lean:85:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9470/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.AccumulatedFloorHeight (2.5s)
+✔ [9471/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.LogarithmicConductorRoom (2.7s)
+⚠ [9472/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.ReferenceHeightCensus (2.8s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/ReferenceHeightCensus.lean:51:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9473/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.SeedToCount (2.2s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/SeedToCount.lean:110:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [9474/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.DensityFloor (2.1s)
+✔ [9475/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.ExactSeedConductor (2.1s)
+✔ [9476/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.OnePeriodSeedToCount (2.2s)
+✔ [9477/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.MaximumPublicGeneration (2.5s)
+✔ [9478/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.UnitSupportedCoreSeed (2.7s)
+✔ [9479/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.NormalizedSixthConductor (2.2s)
+⚠ [9480/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.UnitSupportedFrozenSeed (2.3s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/UnitSupportedFrozenSeed.lean:114:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [9481/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.TernaryDivisorHeight (2.1s)
+✔ [9482/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.UnitSeedConductor (2.1s)
+⚠ [9483/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.UnitSeedPositiveDensityPair (1.9s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/UnitSeedPositiveDensityPair.lean:62:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [9484/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.PublicSourceInterface (1.9s)
+⚠ [9485/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Section8.ConstantsBridge (1.0s)
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/ConstantsBridge.lean:134:2: exponent 6409 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Section8/ConstantsBridge.lean:151:2: exponent 467 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+✔ [9486/9487] Built Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Proof (1.0s)
+Build completed successfully (9487 jobs).
+audited 11314 constants in 556 modules, 32 claims, 0 compiler axioms: AUDIT PASS
+Lean gate passed.
+--- end streams ---
+worktree_head_after: <the same head as before>
+worktree_status_after: 0 tracked changes
+end_utc: 2026-10-13T20:34:43Z
+wall_seconds: 584
+exit_code: 0
