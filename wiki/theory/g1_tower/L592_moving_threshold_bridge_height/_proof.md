@@ -212,10 +212,10 @@ astronomical `C_M`.)
   and decisively — (2.5) caps `t_+` at `102^{J-1}(t_- + 1)`, so **no**
   countermodel family can send `t_+ → ∞` with `(t_-, J)` fixed. At
   `J = 2, t_- = 20` the cap is `2142`.
-- The restoring input (HC) is the right *kind* of input but the wrong
-  *shape*: polynomial in `H` is unnecessary. And (HF)'s second half — the
-  current-to-tail floor modulus `psi` — is not needed either: (H-DROP)
-  supplies `psi(Q) = (19/60)(2/5)^{H-1} Q` geometrically (§3b). The
+- The polynomial law (HC), `A H^r t^s`, is the right *kind* of input but
+  the wrong *shape*: polynomial in `H` is unnecessary. Nor is a separate
+  current-to-tail floor modulus `psi` needed: (H-DROP) supplies
+  `psi(Q) = (19/60)(2/5)^{H-1} Q` geometrically (§3b). The
   route's §5 schedule `Q_n = n^3` at squares, `n` otherwise, refutes
   *monotonicity*, which the argument never uses. The current-clearance
   threshold is therefore proved, at a weaker growth rate (logarithmic in
