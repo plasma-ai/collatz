@@ -33,10 +33,10 @@ statement: |
   finite scan, all other j <= 13 are certified per-position, and all
   j >= 14 follow from the master inequality Cond+(j), which the L328
   effective irrationality measure proves at once. (ii) The per-prime
-  obstruction previously attached to this stratum ("exclusion needs
-  one prime of D_j avoiding all sweep points") is retired; the
-  mechanism's true boundary is the two-defect corner/straddle
-  family (a three-monomial integer, five signed 2-3-monomials with
+  condition ("exclusion needs one prime of D_j avoiding all sweep
+  points") is not this stratum's obstruction; the mechanism's true
+  boundary is the two-defect corner/straddle family (a
+  three-monomial integer, five signed 2-3-monomials with
   the unit conductor expanded). (iii) Overshoot bank: Theorem U
   (two distinct area-1 hits at a corridor cell force
   |D| < 81 * 3^{k/2});

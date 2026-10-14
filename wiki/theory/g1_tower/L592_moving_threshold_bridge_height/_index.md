@@ -120,13 +120,12 @@ statement: |
       t_- < (5/2) [1 + log2((14427/10000) H) +
                    C_M log2(e H (153 t_+ + 134))].                  (2.4)
 
-  §3 THE REPAIRED THRESHOLDS. The source route originally recorded, as
-  its exact obstruction to K(Q), the arrow (3.1): late t_- → ∞ =/=>
-  log B_w = o(t_-) uniformly in the tested stretch, on the ground that
-  the standing cap (2.1) sees t_+ while H1 controls only the tail
-  minimum. Both halves of that obstruction are repaired from the
-  standing rows alone, with no new import and no H1 content: the
-  cross-window height recursion and drop floor — elementary from
+  §3 THE THRESHOLDS. The source route's exact obstruction to K(Q) is
+  the arrow (3.1): late t_- → ∞ =/=> log B_w = o(t_-) uniformly in the
+  tested stretch, since the standing cap (2.1) sees t_+ while H1
+  controls only the tail minimum. The standing rows alone, with no new
+  import and no H1 content, overcome both halves of that obstruction:
+  the cross-window height recursion and drop floor — elementary from
   L578(a)–(d) plus the odd/even step arithmetic — read, for every window
   of the stretch,
 
@@ -141,8 +140,8 @@ statement: |
 
       t_- > T(H, Q) := (19/60) (2/5)^{H-1} Q,                       (3.4)
 
-  which replaces the monotonicity the current-clearance seam was thought
-  to need. MOVING-THRESHOLD LAW, MINIMUM-HEIGHT CURRENCY (candidate
+  so the current-clearance seam needs no monotonicity.
+  MOVING-THRESHOLD LAW, MINIMUM-HEIGHT CURRENCY (candidate
   proof; import-conditional on the u ≠ 1 face): with
 
       K_M(t) = floor( ((2/5) t - C_M (log2(t+1) + 5)) / (9 C_M) ),  (3.2)

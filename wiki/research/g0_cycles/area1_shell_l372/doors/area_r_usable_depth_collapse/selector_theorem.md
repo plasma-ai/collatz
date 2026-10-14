@@ -96,16 +96,15 @@ the selector hypotheses.
       q_j>2^{m+1}. \tag{G}
    \]
 
-5. **((H4) — deleted; notation retained.)** Put
+5. **(Notation; the tie datum (H4) is not a hypothesis.)** Put
    \[
       \nu=\begin{cases}0,&m\ \text{odd},\\ q_r,&m\ \text{even},\end{cases}
       \qquad \tau=q_j-1-\nu,
       \qquad u(s,d)=E_s-[d=-1].
    \]
-   These are notation for the parity argument below, no longer a
-   hypothesis. The original (H4) — the finite tie datum
-   \(\operatorname{TieOK}(r,j,A)\), explicit valuation inequalities at
-   the at most two \(u=b\) shapes — is DELETED:
+   These are notation for the parity argument below. The finite tie
+   datum (H4), \(\operatorname{TieOK}(r,j,A)\), explicit valuation
+   inequalities at the at most two \(u=b\) shapes, is not a hypothesis:
    [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/h4_level_free|h4_level_free]]
    (candidate, tier 0) proves the needed inequalities automatic at
    every W1-admissible depth whenever \(j-r\ge3\), or \(j-r=2\) with
@@ -147,8 +146,8 @@ The height monotonicity gives \(|\mathcal U|\le2\). For
               u(t,\epsilon)-b=w_{s,d}\}.
 \end{aligned}
 \]
-Again \(|\mathcal V_{s,d}|\le2\). The finite inequalities the deleted
-(H4) carried here —
+Again \(|\mathcal V_{s,d}|\le2\). The finite inequalities (H4) would carry
+here —
 \[
  \max\!\left(
  w_{s,d},
@@ -632,9 +631,9 @@ law (\(w=p_r\), blocks \(2p_r\)) — are:
 The height-shape list may be reused at a later level only after its largest
 index is known to lie in a common standard-word prefix. The block valuations
 remain explicit data; prefix agreement alone is not asserted to prove their
-stability. This was the exact scope of the deleted (H4);
+stability. This is the exact scope of (H4);
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/h4_level_free|h4_level_free]]
-now carries these valuations uniformly under (W1), and the listed data
+carries these valuations uniformly under (W1), and the listed data
 stand as its checked instances (\(84 = p_6\), \(1054 = p_8\), blocks
 doubled exactly).
 

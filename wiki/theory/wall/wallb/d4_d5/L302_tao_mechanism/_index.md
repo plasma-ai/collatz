@@ -23,7 +23,7 @@ statement: |
   SOURCE FENCE (part of the claim surface). The external theorem is
   [std] arXiv:1909.03562 (T. Tao, "Almost all orbits of the Collatz
   map attain almost bounded values", Forum Math. Pi 10 (2022)),
-  cited from memory and not re-read for this page. What this claim
+  cited from memory and not read for this page. What this claim
   classifies is the mechanism RECONSTRUCTION M1-M5 below, which is
   self-contained and auditable without the paper; if the
   reconstruction misstates the paper, the classification binds to

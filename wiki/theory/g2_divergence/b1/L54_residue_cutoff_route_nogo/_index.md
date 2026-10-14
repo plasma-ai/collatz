@@ -51,9 +51,9 @@ statement: |
   within-window bound PLUS an excursion-control invariant (an upper
   bound on #{n <= x in the predecessor tree of m : the odd chain
   from n to m exceeds x}; ~0.40 of membership to tame; the drift
-  language of L10 is the natural in-corpus formulation). All
-  figures are the corrected measurements of the correction record
-  in the standing prose; scope is the class-system model as stated.
+  language of L10 is the natural in-corpus formulation). All figures
+  are the measurements of the correction record in the standing
+  prose; scope is the class-system model as stated.
 status: proved
 tier: 0
 depends_on:
