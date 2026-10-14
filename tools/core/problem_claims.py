@@ -5,8 +5,8 @@ A problem is a folder under the mathematics wiki's ``problems/`` tree whose
 folder, one per claimant's result. The problem's ``status`` and ``claim`` are
 derived from the claims: solved when an accepted full claim settles it,
 claimed when a pending full claim would, else open; a problem that lists its
-``parts`` is also settled part by part. This module is shared by
-the sibling repositories and knows nothing repository-specific: no problem
+``parts`` is also settled part by part. This module is shared,
+repository-neutral code and knows nothing repository-specific: no problem
 numbering, no area list, no site.
 """
 
@@ -94,9 +94,9 @@ def lint_problem_claims(
 
     Read only the problem pages and their claim pages. A problem without a
     claim page keeps its provisional ``status`` and ``claim`` and is counted
-    as transition debt unless they are ``open`` and ``none``; with ``settled``
-    that debt is a finding. A claim page without ``authors`` is counted as
-    debt in the same way and is a finding with ``settled``; a claim of this
+    in the notes unless they are ``open`` and ``none``; with ``settled``, the
+    release mode, it is a finding. A claim page without ``authors`` is counted
+    in the same way and is a finding with ``settled``; a claim of this
     corpus's own (a ``*_corpus`` page) has no publication and lists none. ``select``
     narrows the check to the problem folders named (by folder name), a scoped
     check for a batch; a name matching no folder is a finding. A dependence
@@ -150,7 +150,7 @@ def lint_problem_claims(
                 findings.append(f'{page_relative}: {error}')
                 continue
             findings.extend(f'{page_relative}: {issue}' for issue in issues)
-            # a claim page without its authors is transition debt until settled;
+            # a claim page without its authors is counted, and a finding when settled;
             # a claim of this corpus's own has no publication and lists none
             if 'authors' not in claim and not page.stem.endswith('_corpus'):
                 authorless += 1
@@ -412,7 +412,7 @@ def _problem_issues(metadata: dict[str, Any]) -> list[str]:
             issues.append(f'missing {key} (one of {words})')
         elif metadata[key] not in vocabulary:
             issues.append(f'{key} {metadata[key]!r} is not one of {words}')
-    # the site's exact tag strings, a list without repeats
+    # the page's tag strings, a list without repeats
     tags = metadata.get('tags')
     if tags is None:
         issues.append('missing tags (a list of tag strings)')
@@ -555,6 +555,15 @@ def _claim_issues(
     # rejected claim lists it only when its own result is accepted
     if evidence is not None and metadata.get('status') == 'claimed':
         issues.append('a claimed page lists no evidence')
+
+    # the date of the claim's submission to the catalog's site or registry, null
+    # when none is known
+    if 'submitted' not in metadata:
+        issues.append('missing submitted (a calendar date YYYY-MM-DD, or null)')
+    elif metadata['submitted'] is not None and not _calendar_date(
+        metadata['submitted']
+    ):
+        issues.append('submitted must be a calendar date YYYY-MM-DD, or null')
 
     # the postings of the claim, url first
     links = metadata.get('links')
@@ -723,7 +732,9 @@ def _read_status(page: pathlib.Path) -> str:
 
     The status is the first sentence of the page's read-status paragraph (the
     paragraph opening ``**Read status: ...**`` or ``**Read depth.** ...``),
-    without the label and the bold markers.
+    without the label and the bold markers. A sentence ends at a period before a
+    capital letter or the paragraph's end, so a page reference such as ``p. 3``
+    or ``pp. 3--4`` does not end it.
     """
     visible = _visible(_body(page.read_text(encoding='utf-8')))
     match = _READ_STATUS.search(visible)
@@ -733,7 +744,9 @@ def _read_status(page: pathlib.Path) -> str:
     end = re.search(r'\n[ \t]*\n', paragraph)
     if end is not None:
         paragraph = paragraph[: end.start()]
-    sentence = re.split(r'\.(?:\*\*|\s|$)', paragraph.replace('**', ''), maxsplit=1)[0]
+    sentence = re.split(
+        r'\.(?=\s+[A-Z]|\s*$)', paragraph.replace('**', ''), maxsplit=1
+    )[0]
     sentence = ' '.join(sentence.split()).strip(' :')
     return sentence or 'not stated'
 
