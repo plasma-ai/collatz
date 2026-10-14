@@ -39,8 +39,7 @@ the article and the Numdam catalog record carries none.
 The inspected copy is the Numdam digitization (21 PDF pages: the repository
 cover and journal pages 37–56), reached from the [catalog
 record](https://www.numdam.org/item/CM_1988__66_1_37_0/) through its PDF link
-(`https://www.numdam.org/item/CM_1988__66_1_37_0.pdf`). The copy's retrieval
-date was not recorded. The copy read was
+(`https://www.numdam.org/item/CM_1988__66_1_37_0.pdf`). The copy read was
 `erdos_stewart_tijdeman_1988_many_solutions.pdf`
 (1,446,513 bytes). It is the copy the est_uniform_count_check lead read. The
 cover sheet and the catalog record spell the second author "C. L. Steward"; the

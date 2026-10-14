@@ -23,9 +23,9 @@ I. Expansions in integer bases*, Annals of Mathematics **165** (2007),
 547–565. [DOI](https://doi.org/10.4007/annals.2007.165.547).
 The version read is the [author-hosted published
 PDF](https://adamczewski.perso.math.cnrs.fr/ComplexityI.pdf), with journal
-pagination, rather than arXiv:math/0511674v1. The copy's retrieval date was not
-recorded. No explicit redistribution license was established for this copy. The
-copy read was `adamczewski_bugeaud_2007_digit_complexity.pdf`
+pagination, rather than arXiv:math/0511674v1. No explicit redistribution license
+was established for this copy. The copy read was
+`adamczewski_bugeaud_2007_digit_complexity.pdf`
 (374,668 bytes). No notice is printed; the journal's article page shows only the
 footer "Copyright © 2026 Annals of Mathematics" and names no license
 (https://annals.math.princeton.edu/2007/165-2/p04, read 2026-10-02).

@@ -33,7 +33,7 @@ the
 [article page](https://projecteuclid.org/journals/acta-mathematica/volume-30/issue-none/S%C3%A9ries-trigonom%C3%A9triques-et-s%C3%A9ries-de-Taylor/10.1007/BF02418579.full)
 through its download link
 (`https://projecteuclid.org/journalArticle/Download?urlid=10.1007%2FBF02418579`).
-The copy's retrieval date was not recorded. The copy read was
+The copy read was
 `fatou_1906_series_trigonometriques.pdf`
 (2,801,936 bytes). It has 66 pages, the printed pages 335–400 with no cover
 sheet (printed page n is PDF page n − 334). Page 335 carries the imprint "Acta

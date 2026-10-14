@@ -43,8 +43,7 @@ record carries none.
 The inspected copy is the Numdam digitization (21 PDF pages: the repository
 cover and journal pages 225–244), reached from the
 [catalog record](https://www.numdam.org/item/CM_1984__53_2_225_0/) through its
-PDF link (`https://www.numdam.org/item/CM_1984__53_2_225_0.pdf`). The copy's
-retrieval date was not recorded. The copy read
+PDF link (`https://www.numdam.org/item/CM_1984__53_2_225_0.pdf`). The copy read
 was `evertse_1984_sums_of_s_units.pdf` (1,228,674 bytes). It is the copy L580's
 evertse_primary_pass lead read. Its cover carries this notice, quoted verbatim:
 "© Foundation Compositio Mathematica, 1984, tous droits réservés. L’accès aux

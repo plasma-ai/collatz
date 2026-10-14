@@ -39,8 +39,7 @@ hypersurfaces*, Annales Scientifiques de l'École Normale Supérieure (4)
 item ASENS_2005_4_38_1_76_0; the print's header reads "Ann. Scient. Éc.
 Norm. Sup., 4e série, t. 38, 2005, p. 76 à 92"). The inspected copy is
 Numdam's file for the DOI
-(`https://www.numdam.org/item/10.1016/j.ansens.2004.09.003.pdf`). The copy's
-retrieval date was not recorded. The copy read
+(`https://www.numdam.org/item/10.1016/j.ansens.2004.09.003.pdf`). The copy read
 was `corvaja_zannier_2005_ens.pdf` (210,122 bytes). It has 17 PDF pages carrying
 printed pages 76–92 (printed page n is PDF page n − 75), the publisher's typeset
 file with a reliable text layer; the statements below were read on the page

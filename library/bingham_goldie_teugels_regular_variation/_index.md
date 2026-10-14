@@ -52,8 +52,7 @@ corpus's `sources:` lists carry.
 
 Inspected copy: the publisher's preview file
 `https://api.pageplace.de/preview/DT0400.9781107107939_A23693114/preview-9781107107939_A23693114.pdf`,
-the same file the L585 verification report cites. The copy's retrieval date was
-not recorded. The copy read was
+the same file the L585 verification report cites. The copy read was
 `bingham_goldie_teugels_regular_variation_preview.pdf`
 (2,475,744 bytes). It has 52 PDF pages. It is a scanned image PDF (an Acrobat
 "Paper Capture" OCR layer that garbles the mathematics) of the digital printing
