@@ -555,8 +555,10 @@ def test_precommit_covers_all_existing_working_files(
     write_page(tmp_path / 'lean' / 'scripts' / 'README.md', '# scripts')
     write_page(tmp_path / 'lean' / 'scripts' / 'gate.sh', '#!/usr/bin/env bash')
     expected.add('lean/scripts/gate.sh')
-    for index in range(205):
-        name = f'scripts/helper_{index:03d}.py'
+    # enough long names that their arguments need more than one run
+    folder = '/'.join(['scripts', *(letter * 200 for letter in 'abc')])
+    for index in range(450):
+        name = f'{folder}/helper_{index:03d}.py'
         write_page(tmp_path / name, 'pass')
         expected.add(name)
     batches = []
@@ -572,7 +574,7 @@ def test_precommit_covers_all_existing_working_files(
     monkeypatch.setattr(tools.core.gate, '_run_binary', runner)
     legs = run_gate(tmp_path)
     covered = [path for batch in batches for path in batch]
-    assert len(batches) == 2
+    assert len(batches) > 1
     assert set(covered) == expected
     assert len(covered) == len(expected)
     assert next(leg for leg in legs if leg.name == 'pre-commit').state == 'PASS'

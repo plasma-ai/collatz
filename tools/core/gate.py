@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import dataclasses
 import json
+import os
 import pathlib
 import re
 import shutil
@@ -34,8 +35,13 @@ __all__ = [
     'run_gate',
 ]
 
-# bound each hook invocation as the repository's file list grows
-_PRECOMMIT_BATCH_SIZE = 200
+# keep each pre-commit run's arguments and inherited environment within a
+# quarter of the smallest host argument limit (ARG_MAX, 1 MiB on macOS):
+# pre-commit diffs the whole tree around every hook of every run, so a few large
+# runs cost far less than many small ones
+_PRECOMMIT_ARGUMENT_BYTES = 256 * 1024
+# the words of each pre-commit run ahead of its files
+_PRECOMMIT_COMMAND = ('pre-commit', 'run', '--color=never', '--files')
 # keep each failed command's diagnostic tail within the gate summary
 _OUTPUT_TAIL_LIMIT = 400
 # keep each failed hook's own output within the gate summary, by the same budget
@@ -252,19 +258,12 @@ def _precommit_leg(root: pathlib.Path, *, enabled: bool) -> LegResult:
     except RuntimeError as e:
         return LegResult('pre-commit', 'FAIL', f'working-file enumeration: {e}')
 
-    # run hooks in bounded batches, timing each run, and collect failures
+    # run hooks in batches within the argument budget, timing each run, and
+    # collect failures
     failures = []
-    for start in range(0, len(covered), _PRECOMMIT_BATCH_SIZE):
-        batch = covered[start : start + _PRECOMMIT_BATCH_SIZE]
+    for batch in _precommit_batches(covered):
         began = time.time_ns()
-        result = _run_binary(
-            'pre-commit',
-            'run',
-            '--color=never',
-            '--files',
-            *batch,
-            cwd=root,
-        )
+        result = _run_binary(*_PRECOMMIT_COMMAND, *batch, cwd=root)
         ended = time.time_ns()
         if result.returncode == 127:
             return LegResult(
@@ -275,6 +274,30 @@ def _precommit_leg(root: pathlib.Path, *, enabled: bool) -> LegResult:
     if failures:
         return LegResult('pre-commit', 'FAIL', '; '.join(failures))
     return LegResult('pre-commit', 'PASS', f'{len(covered)} file(s)')
+
+
+def _precommit_batches(names: list[str]) -> list[list[str]]:
+    """Split the covered files into pre-commit runs within the argument budget."""
+    # every run carries the environment and the command words, then its files
+    fixed = sum(
+        _argument_bytes(f'{key}={value}') for key, value in os.environ.items()
+    ) + sum(_argument_bytes(word) for word in _PRECOMMIT_COMMAND)
+    batches: list[list[str]] = []
+    size = fixed
+    for name in names:
+        if batches and size + _argument_bytes(name) <= _PRECOMMIT_ARGUMENT_BYTES:
+            batches[-1].append(name)
+            size += _argument_bytes(name)
+        else:
+            batches.append([name])
+            size = fixed + _argument_bytes(name)
+    return batches
+
+
+def _argument_bytes(text: str) -> int:
+    """Return what one argument or environment entry costs against ARG_MAX."""
+    # its bytes, its terminating NUL and its pointer, as pre-commit counts them
+    return len(os.fsencode(text)) + 1 + 8
 
 
 def _precommit_failure(
