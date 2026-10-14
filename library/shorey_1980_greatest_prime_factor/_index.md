@@ -41,8 +41,7 @@ landscape PDF pages with two printed pages each: PDF page 1 carries page 20
 (the end of the preceding article) and page 21, PDF page 2 carries pages 22–23,
 and PDF page 3 carries pages 24–25, so the article is complete. The scan has no
 text layer, so everything must be read on the page images. Held as
-[shorey_1980_greatest_prime_factor.pdf](shorey_1980_greatest_prime_factor.pdf):
-231,254 bytes.
+[shorey_1980_greatest_prime_factor.pdf](shorey_1980_greatest_prime_factor.pdf).
 
 ## Digest and reading status
 

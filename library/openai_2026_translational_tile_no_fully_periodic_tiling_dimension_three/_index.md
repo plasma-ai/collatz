@@ -55,7 +55,7 @@ not checked here; Theorem 1.1 is formally verified instead, as recorded below.
 
 ## Contents
 
-The held copy has 26 letter-size pages, 465,691 bytes. The paper numbers its
+The held copy has 26 letter-size pages. The paper numbers its
 results by section (Theorem 1.1, Proposition 2.4), and the converter's
 canonical reading copy beside the PDF prints the same labels. This card cites
 the PDF's labels and pages. The print's cross-references call every numbered

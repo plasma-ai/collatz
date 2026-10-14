@@ -61,12 +61,12 @@ the Institute for Globally Distributed Open Research and Education (IGDORE). The
 inspected copy is v2, the version the corpus cites
 (`https://arxiv.org/pdf/2607.11648v2`): 12 pages, stamp "arXiv:2607.11648v2
 [math.NT] 14 Jul 2026". Held as
-[stephan_2026_steering_word_complexity_arxiv_v2.pdf](stephan_2026_steering_word_complexity_arxiv_v2.pdf):
-320,275 bytes. The v3 file (`https://arxiv.org/pdf/2607.11648v3`), 25 pages,
+[stephan_2026_steering_word_complexity_arxiv_v2.pdf](stephan_2026_steering_word_complexity_arxiv_v2.pdf).
+The v3 file (`https://arxiv.org/pdf/2607.11648v3`), 25 pages,
 stamped "arXiv:2607.11648v3 [math.NT] 3 Aug 2026", is used for the numbering
 comparison only. Held as
-[stephan_2026_steering_word_complexity_arxiv_v3.pdf](stephan_2026_steering_word_complexity_arxiv_v3.pdf):
-439,410 bytes. The arXiv record places both versions under the CC0 1.0 Universal
+[stephan_2026_steering_word_complexity_arxiv_v3.pdf](stephan_2026_steering_word_complexity_arxiv_v3.pdf).
+The arXiv record places both versions under the CC0 1.0 Universal
 public domain dedication (https://creativecommons.org/publicdomain/zero/1.0/).
 The comparison: Sections 2–4 keep their numbers (Lemma 2.1, Theorem 2.3,
 Proposition 2.5, Lemmas 2.7–2.8, Theorem 4.1, Remark 4.2); Definitions 1.2 and

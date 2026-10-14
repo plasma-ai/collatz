@@ -66,8 +66,8 @@ The visible margin strip reads arXiv:2408.15403v2 [math.NT], 16 Sep 2024.
 Physical pages 1–12 have printed page numbers 1–12, respectively; the
 218-page extent remains holding metadata, beyond this page-mapping check.
 The file is arXiv's PDF of v2 (`https://arxiv.org/pdf/2408.15403v2`). Held as
-[calegari_dimitrov_tang_2024_holonomy_bounds.pdf](calegari_dimitrov_tang_2024_holonomy_bounds.pdf):
-4,517,169 bytes. The arXiv record for v2 states the Creative Commons Attribution
+[calegari_dimitrov_tang_2024_holonomy_bounds.pdf](calegari_dimitrov_tang_2024_holonomy_bounds.pdf).
+The arXiv record for v2 states the Creative Commons Attribution
 4.0 license (https://creativecommons.org/licenses/by/4.0/).
 
 No original source-named effective bound with (mu, kappa, q0) for the

@@ -55,7 +55,7 @@ verified here.
 
 ## Contents
 
-The held copy has 33 letter-size pages, 530,957 bytes. The statements
+The held copy has 33 letter-size pages. The statements
 recorded here were read in the PDF's text layer, Theorem 1.1 was confirmed on
 the page image of page 2, and a converter rendering of the page images was
 checked against them (Theorem 1.1, the word-RAM model,

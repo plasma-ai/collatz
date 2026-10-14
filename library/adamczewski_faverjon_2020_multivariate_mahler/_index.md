@@ -44,8 +44,8 @@ author copies, not the journal edition, their terms are unstated. The historical
 [arXiv:2012.08283v1](https://arxiv.org/abs/2012.08283v1), 15 December 2020, is
 retained unchanged under its [CC BY 4.0
 license](https://creativecommons.org/licenses/by/4.0/). Held as
-[adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf](adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf):
-658,301 bytes. **That preprint is not the final main article or the addendum.**
+[adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf](adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf).
+**That preprint is not the final main article or the addendum.**
 
 Only the edition under an open license is held; the source's other editions are
 not, since no license on record permits their redistribution, and the card cites

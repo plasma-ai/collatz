@@ -34,8 +34,8 @@ and its exact examined inputs.
 ## Source
 
 The holding is recorded as a 24-page publisher-supplied copy. Held as
-[laurent_2008_two_logs_interpolation_ii.pdf](laurent_2008_two_logs_interpolation_ii.pdf):
-255,863 bytes. Page 1 prints "© Instytut Matematyczny PAN, 2008"; the
+[laurent_2008_two_logs_interpolation_ii.pdf](laurent_2008_two_logs_interpolation_ii.pdf).
+Page 1 prints "© Instytut Matematyczny PAN, 2008"; the
 publisher's page grant recorded below decides over that printed line. The
 title-page header identifies Michel Laurent, the exact title, and Acta
 Arithmetica 133.4 (2008). The retained independent review covered only PDF pages

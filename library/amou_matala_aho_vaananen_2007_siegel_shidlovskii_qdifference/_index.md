@@ -40,8 +40,7 @@ text layer. The first page prints "© Instytut Matematyczny PAN, 2007" at
 its foot, and the file carries no other notice. The page grant, no version
 named (read 2026-10-02), decides over the printed copyright line, recorded here
 beside it. Held as
-[amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference.pdf](amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference.pdf):
-265,858 bytes.
+[amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference.pdf](amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference.pdf).
 
 ## Digest and reading status
 

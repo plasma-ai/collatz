@@ -27,8 +27,8 @@ word structures, with the explicit signatures and parameter conventions.
 [[hieronymi_2021_decidability_sturmian_words/hieronymi_2021_decidability_sturmian_words.pdf|hieronymi_2021_decidability_sturmian_words.pdf]] is the canonical source.
 
 The copy's URL was not recorded. Held as
-[hieronymi_2021_decidability_sturmian_words.pdf](hieronymi_2021_decidability_sturmian_words.pdf):
-600,286 bytes. Page 38 prints "This work is licensed under the Creative Commons
+[hieronymi_2021_decidability_sturmian_words.pdf](hieronymi_2021_decidability_sturmian_words.pdf).
+Page 38 prints "This work is licensed under the Creative Commons
 Attribution License" with the link https://creativecommons.org/licenses/by/4.0/,
 which names the version: the Creative Commons Attribution 4.0 license.
 

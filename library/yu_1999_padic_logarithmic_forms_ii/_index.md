@@ -37,8 +37,7 @@ the publisher's article page for the DOI offers the article as an open-access
 download under a CC-BY license, no version named (read 2026-10-02). It has 42
 PDF pages carrying the printed pages 337–378, with a text layer (a dvipdfm
 rendering of the typeset text, not a bitmap scan). Held as
-[yu_1999_padic_logarithmic_forms_ii.pdf](yu_1999_padic_logarithmic_forms_ii.pdf):
-400,952 bytes.
+[yu_1999_padic_logarithmic_forms_ii.pdf](yu_1999_padic_logarithmic_forms_ii.pdf).
 
 ## Digest and reading status
 

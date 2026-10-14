@@ -59,16 +59,16 @@ both are held here.
   (`https://comptes-rendus.academie-sciences.fr/mathematique/item/10.5802/crmath.662.pdf`),
   9 PDF pages: a Mersenne cover sheet, then printed pages 329–336, so printed
   page n is PDF page n − 327. Held as
-  [eliahou_verger_gaugry_2025_cras_vor.pdf](eliahou_verger_gaugry_2025_cras_vor.pdf):
-  410,790 bytes. The cover sheet prints, quoted verbatim: "This article is
+  [eliahou_verger_gaugry_2025_cras_vor.pdf](eliahou_verger_gaugry_2025_cras_vor.pdf).
+  The cover sheet prints, quoted verbatim: "This article is
   licensed under the Creative Commons Attribution 4.0 International License.
   http://creativecommons.org/licenses/by/4.0/". The card records the notice as
   printed. Printed pages below refer to this copy.
 - arXiv PDF (`https://arxiv.org/pdf/2504.13716v1`), stamp
   "arXiv:2504.13716v1 [math.NT] 18 Apr 2025", 9 pages, no printed usage
   notice. Held as
-  [eliahou_verger_gaugry_2025_cras_arxiv_v1.pdf](eliahou_verger_gaugry_2025_cras_arxiv_v1.pdf):
-  170,744 bytes. The arXiv record for v1 states the Creative Commons Attribution
+  [eliahou_verger_gaugry_2025_cras_arxiv_v1.pdf](eliahou_verger_gaugry_2025_cras_arxiv_v1.pdf).
+  The arXiv record for v1 states the Creative Commons Attribution
   4.0 license (https://creativecommons.org/licenses/by/4.0/).
 
 **Two numberings.** The version of record numbers its statements in one

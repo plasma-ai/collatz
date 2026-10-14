@@ -38,8 +38,8 @@ for rules of use; OA articles are governed by the applicable Creative Commons
 License"; page 791 carries no stamp. It has 6 PDF pages carrying the printed
 pages 791–796, with a text layer; the first page records "Received March 25,
 1988 and in revised form December 12, 1988". Held as
-[krasikov_1989_how_many_numbers.pdf](krasikov_1989_how_many_numbers.pdf):
-266,308 bytes. The stamp names no specific Creative Commons license; the
+[krasikov_1989_how_many_numbers.pdf](krasikov_1989_how_many_numbers.pdf).
+The stamp names no specific Creative Commons license; the
 publisher's Crossref record for the version of record, read on 2026-10-02, names
 the Creative Commons Attribution 3.0 license
 (http://creativecommons.org/licenses/by/3.0/;

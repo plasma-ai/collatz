@@ -71,8 +71,8 @@ notice.
 - The CADE author copy on Marijn Heule's publication page
   (`https://www.cs.cmu.edu/~mheule/publications/collatz.pdf`): 17 pages in
   LNCS layout with running heads, pdfTeX dated 4 May 2021. Held as
-  [yolcu_aaronson_heule_2021_automated_collatz_cade.pdf](yolcu_aaronson_heule_2021_automated_collatz_cade.pdf):
-  341,404 bytes. Its title footnote names a full version at
+  [yolcu_aaronson_heule_2021_automated_collatz_cade.pdf](yolcu_aaronson_heule_2021_automated_collatz_cade.pdf).
+  Its title footnote names a full version at
   `cs.cmu.edu/~eyolcu/research/rewriting-collatz.pdf`. The page count
   equals the printed range 468–484; the printed page numbers were not
   verified, so locators read "CADE copy page n".
@@ -80,8 +80,8 @@ notice.
   pages, stamp "arXiv:2105.14697v3 [cs.LO] 31 Dec 2022", title page subtitled
   "(Explorations with Rewriting Systems, Matrix Interpretations, and SAT)".
   Held as
-  [yolcu_aaronson_heule_2021_automated_collatz_arxiv_v3.pdf](yolcu_aaronson_heule_2021_automated_collatz_arxiv_v3.pdf):
-  997,800 bytes. The arXiv record for v3 states the Creative Commons Attribution
+  [yolcu_aaronson_heule_2021_automated_collatz_arxiv_v3.pdf](yolcu_aaronson_heule_2021_automated_collatz_arxiv_v3.pdf).
+  The arXiv record for v3 states the Creative Commons Attribution
   4.0 license (https://creativecommons.org/licenses/by/4.0/). This is the long
   version of which the JAR article is the journal form; the JAR file was not
   inspected, so its pagination and statement numbering are not verified.

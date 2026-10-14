@@ -21,7 +21,7 @@ it and equations (1.1) and (1.2), in the
 This is the right half of PDF page 1 (zero-based index 0); the opening page's
 journal number is inferred from its position immediately before p. 194.
 The [[kesten_1966_bounded_remainder/_index|source digest]] records the
-holding's byte identity and the limits of the source reading.
+holding and the limits of the source reading.
 
 ## Definitions and source statement
 

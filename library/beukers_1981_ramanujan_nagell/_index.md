@@ -55,8 +55,8 @@ not held.
 The inspected copy is the Internet Archive's capture of that matwbn file
 (`https://web.archive.org/web/20160305195156id_/http://matwbn.icm.edu.pl/ksiazki/aa/aa38/aa3844.pdf`).
 Held as
-[beukers_1981_ramanujan_nagell.pdf](beukers_1981_ramanujan_nagell.pdf): 978,388
-bytes. IMPAN's article page offers the PDF "Free download under CC-BY license",
+[beukers_1981_ramanujan_nagell.pdf](beukers_1981_ramanujan_nagell.pdf).
+IMPAN's article page offers the PDF "Free download under CC-BY license",
 no version named (https://doi.org/10.4064/aa-38-4-389-410, read 2026-10-02). It
 has 12 landscape PDF pages each carrying a two-page spread (PDF page 1 holds
 printed page 388, the end of the preceding article, beside page 389; PDF page k

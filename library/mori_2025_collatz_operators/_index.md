@@ -70,11 +70,11 @@ Two arXiv copies are held. The inspected copy is v2
 (`https://arxiv.org/pdf/2411.08084v2`): 27 pages, first-page stamp
 "arXiv:2411.08084v2 [math.OA] 3 Feb 2025", LaTeX output with a reliable
 text layer. Held as
-[mori_2025_collatz_operators_arxiv_v2.pdf](mori_2025_collatz_operators_arxiv_v2.pdf):
-255,773 bytes. The first version (`https://arxiv.org/pdf/2411.08084v1`): 27
+[mori_2025_collatz_operators_arxiv_v2.pdf](mori_2025_collatz_operators_arxiv_v2.pdf).
+The first version (`https://arxiv.org/pdf/2411.08084v1`): 27
 pages, stamp "arXiv:2411.08084v1 [math.OA] 12 Nov 2024". Held as
-[mori_2025_collatz_operators_arxiv_v1.pdf](mori_2025_collatz_operators_arxiv_v1.pdf):
-258,401 bytes. The arXiv record states the Creative Commons Attribution 4.0
+[mori_2025_collatz_operators_arxiv_v1.pdf](mori_2025_collatz_operators_arxiv_v1.pdf).
+The arXiv record states the Creative Commons Attribution 4.0
 license for both versions (https://creativecommons.org/licenses/by/4.0/). The
 two text layers carry the same result labels in the same order through Sections
 2–5, so Corollary 4.1.3, Lemma 4.2.2, Theorem 4.2.7 and Theorem 4.3.10 name the
