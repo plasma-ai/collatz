@@ -48,8 +48,7 @@ records give different total page counts (Springer "IX, 191", zbMATH
 
 The full text is subscription content and is not held. The copy read is
 Springer's free preview of chapter 5
-(`https://page-one.springer.com/pdf/preview/10.1007/BFb0093677`). The copy's
-retrieval date was not recorded. The copy read
+(`https://page-one.springer.com/pdf/preview/10.1007/BFb0093677`). The copy read
 was `nishioka_1996_lnm1631_preview.pdf` (84,220 bytes). It is two page images
 with a text layer, printed pages 150–151: the chapter title, section 5.1
 "Regular sequences", the definitions of the q-kernel and of q-regular sequences

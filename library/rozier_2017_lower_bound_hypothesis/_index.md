@@ -65,8 +65,7 @@ Euclid
 (`https://projecteuclid.org/journals/functiones-et-approximatio-commentarii-mathematici/volume-56/issue-1/The-3x1-problem-a-lower-bound-hypothesis/10.7169/facm/1583.pdf`),
 17 pages, its first-page header reading "Functiones et Approximatio",
 "56.1 (2017), 7–23" and "doi: 10.7169/facm/1583" on three lines; PDF page n
-is printed page n + 6, and page numbers below are the printed ones. The copy's
-retrieval date was not recorded. The copy
+is printed page n + 6, and page numbers below are the printed ones. The copy
 read was `rozier_2017_lower_bound_hypothesis_journal.pdf`
 (554,430 bytes). The preprint
 [arXiv:1510.01610](https://arxiv.org/abs/1510.01610) (v1 6 October 2015 to v4 17

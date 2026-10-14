@@ -40,8 +40,7 @@ Inspected copy: the 52 article pages (printed pages 815–866) of the
 Internet Archive's microfilm digitization of the issue, item
 [sim_american-journal-of-mathematics_1938-10_60_4](https://archive.org/details/sim_american-journal-of-mathematics_1938-10_60_4)
 ("American Journal of Mathematics 1938-10: Vol 60 Iss 4"; the article is
-PDF pages 43–94 of the 187-page issue file). The copy's retrieval date was not
-recorded. Those page objects were copied
+PDF pages 43–94 of the 187-page issue file). Those page objects were copied
 unchanged into a separate file of 52 pages. The copy read was
 `morse_hedlund_1938_symbolic_dynamics.pdf`
 (9,485,897 bytes). The issue file it was cut from is not held:

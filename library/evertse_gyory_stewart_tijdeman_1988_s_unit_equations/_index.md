@@ -62,8 +62,7 @@ The publisher's copy is subscription access and was not inspected.
 The inspected copy is the Göttingen digitization (GDZ) of the volume, article
 log id LOG_0028 of work PPN356556735_0092
 (`https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0092/LOG_0028.pdf`;
-PURL `http://resolver.sub.uni-goettingen.de/purl?PPN356556735_0092`). The copy's
-retrieval date was not recorded. The copy
+PURL `http://resolver.sub.uni-goettingen.de/purl?PPN356556735_0092`). The copy
 read was `evertse_gyory_stewart_tijdeman_1988_s_unit_equations.pdf`
 (1,531,118 bytes). It has 19 PDF pages (a GDZ title-and-terms sheet, journal
 pages 461–477 on PDF pages 2–18, and a blank page) and is the copy the

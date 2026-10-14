@@ -32,7 +32,7 @@ for Mathematical Sciences repository file
 (13 file pages carrying the volume pagination 47–59; page scans, one
 bitmap per page, with an OCR text layer that garbles the mathematics and
 some reference labels, wrapped by dvipdfm with metadata dated February
-2011). The copy's retrieval date was not recorded. The copy read was
+2011). The copy read was
 `vaananen_2009_arithmetic_properties_qseries.pdf`
 (1,117,661 bytes). The repository record gives only the access right "open
 access" and no license or copyright field (https://hdl.handle.net/2433/141054,

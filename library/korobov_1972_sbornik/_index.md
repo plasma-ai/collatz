@@ -64,8 +64,8 @@ copies are the Math-Net.Ru full texts:
 - Russian original
   (`https://www.mathnet.ru/php/getFT.phtml?jrnid=sm&paperid=3253&what=fullt&option_lang=eng`),
   17 page images (printed 654–670; PDF page n is printed page n + 653) with
-  an OCR layer that garbles the mathematics. The copy's retrieval date was not
-  recorded. The copy read was `korobov_1972_sbornik_russian.pdf`
+  an OCR layer that garbles the mathematics. The copy read was
+  `korobov_1972_sbornik_russian.pdf`
   (1,170,854 bytes). Math-Net.Ru's terms page states that its materials are "fully
   copyrighted" and that reproduction requires written permission, naming no
   license (https://www.mathnet.ru/php/agreement.phtml?option_lang=eng, read
@@ -73,8 +73,9 @@ copies are the Math-Net.Ru full texts:
 - English translation
   (`https://www.mathnet.ru/php/getFT.phtml?jrnid=sm&paperid=3253&what=fullteng&option_lang=eng`),
   18 page images (printed 659–676; PDF page n is printed page n + 658), OCR
-  layer likewise unreliable. The copy's retrieval date was not recorded. The
-  copy read was `korobov_1972_sbornik_english.pdf` (707,258 bytes).
+  layer likewise unreliable. The copy read was
+  `korobov_1972_sbornik_english.pdf`
+  (707,258 bytes).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

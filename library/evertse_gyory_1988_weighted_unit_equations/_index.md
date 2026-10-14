@@ -36,8 +36,7 @@ catalog record carries none.
 The inspected copy is the Numdam digitization (27 PDF pages: the repository
 cover and journal pages 329–354), reached from the
 [catalog record](https://www.numdam.org/item/CM_1988__66_3_329_0/) through its
-PDF link (`https://www.numdam.org/item/CM_1988__66_3_329_0.pdf`). The copy's
-retrieval date was not recorded. The copy read
+PDF link (`https://www.numdam.org/item/CM_1988__66_3_329_0.pdf`). The copy read
 was `evertse_gyory_1988_weighted_unit_equations.pdf`
 (1,891,369 bytes). It is the copy L611's import row and L580's
 evertse_primary_pass lead read. Its cover carries this notice, quoted verbatim:
