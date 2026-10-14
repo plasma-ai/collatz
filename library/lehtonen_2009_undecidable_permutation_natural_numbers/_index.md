@@ -40,9 +40,8 @@ publisher's online chapter made on the same day; PDF page 1 shows the
 chapter's pages 120–121, page 2 shows 122–123, page 3 shows 124–125 and page 4
 shows page 126, and every page cited below is the chapter's printed page. The
 publisher's PDF is not held, and the chapter's URL and DOI were not recorded
-when the captures were made. No transcription was made, since the condition of
-provision below forbids copying its text. Terms: the chapter's first page
-prints "© Springer-Verlag Berlin Heidelberg 2009", so the term is `reserved`.
+when the captures were made. Terms: the chapter's first page prints
+"© Springer-Verlag Berlin Heidelberg 2009", so the term is `reserved`.
 Beyond that term, the captures were provided under a condition: that they stay
 in this repository and are not copied into any sibling corpus, and that pages
 drawing on them paraphrase and do not quote. The paper continues Section 3 of
