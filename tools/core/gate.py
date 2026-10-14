@@ -14,9 +14,11 @@ from __future__ import annotations
 import dataclasses
 import json
 import pathlib
+import re
 import shutil
 import subprocess
 import sys
+import time
 from typing import Optional
 
 import tools.core.audits
@@ -36,6 +38,19 @@ __all__ = [
 _PRECOMMIT_BATCH_SIZE = 200
 # keep each failed command's diagnostic tail within the gate summary
 _OUTPUT_TAIL_LIMIT = 400
+# keep each failed hook's own output within the gate summary, by the same budget
+_HOOK_OUTPUT_LIMIT = _OUTPUT_TAIL_LIMIT
+# match a hook's status line in pre-commit's report: its name, the dot leader,
+# then the outcome
+_HOOK_STATUS = re.compile(
+    r'\.{3}(?:\(no files to check\))?(?P<outcome>Passed|Failed|Skipped)$'
+)
+# pre-commit's line naming a reported hook, directly under its status line
+_HOOK_ID = '- hook id: '
+# pre-commit's note on a hook during which the whole tree's diff changed
+_HOOK_MODIFIED = 'files were modified by this hook'
+# keep a failed batch's first written files within the gate summary
+_WRITTEN_FILE_LIMIT = 10
 # validated-tree receipt the conditional Lean leg honors, relative to the root
 _LEAN_RECEIPT = 'lean/.lake/validated.json'
 # schema version the receipt carries
@@ -237,25 +252,136 @@ def _precommit_leg(root: pathlib.Path, *, enabled: bool) -> LegResult:
     except RuntimeError as e:
         return LegResult('pre-commit', 'FAIL', f'working-file enumeration: {e}')
 
-    # run hooks in bounded batches and collect failures
+    # run hooks in bounded batches, timing each run, and collect failures
     failures = []
     for start in range(0, len(covered), _PRECOMMIT_BATCH_SIZE):
+        batch = covered[start : start + _PRECOMMIT_BATCH_SIZE]
+        began = time.time_ns()
         result = _run_binary(
             'pre-commit',
             'run',
+            '--color=never',
             '--files',
-            *covered[start : start + _PRECOMMIT_BATCH_SIZE],
+            *batch,
             cwd=root,
         )
+        ended = time.time_ns()
         if result.returncode == 127:
             return LegResult(
                 'pre-commit', 'SKIPPED', 'pre-commit unavailable', unavailable=True
             )
         if result.returncode:
-            failures.append(_tail(result))
+            failures.append(_precommit_failure(root, result, batch, began, ended))
     if failures:
         return LegResult('pre-commit', 'FAIL', '; '.join(failures))
     return LegResult('pre-commit', 'PASS', f'{len(covered)} file(s)')
+
+
+def _precommit_failure(
+    root: pathlib.Path,
+    result: subprocess.CompletedProcess,
+    batch: list[str],
+    began: int,
+    ended: int,
+) -> str:
+    """Describe a failed batch by its failed hooks and the files written meanwhile.
+
+    pre-commit reports that a hook modified files when the whole tree's
+    ``git diff`` changed while it ran, so another process writing a tracked
+    file or changing the index fails whichever hook is running. The hooks see
+    only the batch's files: a batch file written during the run is most likely
+    a fixing hook's rewrite, and any other file was written by another process.
+    """
+    # report each failed hook; output naming no hook, such as an error before
+    # any hook ran, keeps its tail
+    hooks = _failed_hooks(result.stdout)
+    parts = [
+        f'hook {hook} failed ({"; ".join(notes)})' + (f': {output}' if output else '')
+        for hook, notes, output in hooks
+    ] or [_tail(result)]
+    # name the files written while the batch ran, in and outside the batch
+    written = _written_files(root, batch, began, ended)
+    members = set(batch)
+    rewrites = [name for name in written if name in members]
+    others = [name for name in written if name not in members]
+    if rewrites:
+        parts.append(
+            'written in the batch during the run (a fixing hook rewrites in '
+            f'place; review and commit): {_file_list(rewrites)}'
+        )
+    if others:
+        parts.append(
+            'written outside the batch during the run (another writer; leave '
+            f'the tree alone while the gate runs): {_file_list(others)}'
+        )
+    if not written and any(_HOOK_MODIFIED in notes for _, notes, _ in hooks):
+        parts.append(
+            'nothing written during the run (another process changed the index '
+            'or deleted a file)'
+        )
+    return '; '.join(parts)
+
+
+def _failed_hooks(report: str) -> list[tuple[str, list[str], str]]:
+    """Return each failed hook's id, notes and bounded output from pre-commit."""
+    lines = report.splitlines()
+    hooks = []
+    for index, line in enumerate(lines):
+        # a failed hook's status line is followed by its id, its notes (exit
+        # code, modified files) and, after a blank line, its own output
+        status = _HOOK_STATUS.search(line)
+        if status is None or status['outcome'] != 'Failed':
+            continue
+        if index + 1 == len(lines) or not lines[index + 1].startswith(_HOOK_ID):
+            continue
+        body = []
+        for line in lines[index + 2 :]:
+            if _HOOK_STATUS.search(line):
+                break
+            body.append(line)
+        notes = []
+        while body and body[0].startswith('- '):
+            notes.append(body.pop(0).removeprefix('- '))
+        output = ' '.join(' '.join(body).split())
+        if len(output) > _HOOK_OUTPUT_LIMIT:
+            output = output[:_HOOK_OUTPUT_LIMIT] + ' ...'
+        hooks.append((lines[index + 1].removeprefix(_HOOK_ID), notes, output))
+    return hooks
+
+
+def _written_files(
+    root: pathlib.Path,
+    batch: list[str],
+    began: int,
+    ended: int,
+) -> list[str]:
+    """Return the batch and tracked files whose status changed during a run."""
+    # pre-commit's modification check sees the tracked files; the hooks see
+    # the batch, untracked files included
+    listing = subprocess.run(
+        ['git', 'ls-files', '-z'],
+        cwd=root,
+        capture_output=True,
+        text=True,
+    )
+    names = {*batch, *filter(None, listing.stdout.split('\0'))}
+    # every write sets a file's change time, which no writer can set back
+    written = []
+    for name in sorted(names):
+        try:
+            changed = (root / name).lstat().st_ctime_ns
+        except OSError:
+            continue
+        if began <= changed <= ended:
+            written.append(name)
+    return written
+
+
+def _file_list(names: list[str]) -> str:
+    """Name the first written files and count the rest."""
+    shown = names[:_WRITTEN_FILE_LIMIT]
+    more = len(names) - len(shown)
+    return ', '.join(shown) + (f' ... {more} more' if more else '')
 
 
 def _lean_leg(

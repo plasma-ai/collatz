@@ -6,8 +6,10 @@ import hashlib
 import json
 import os
 import pathlib
+import shlex
 import shutil
 import subprocess
+import sys
 
 import pytest
 
@@ -31,6 +33,7 @@ __all__ = [
     'test_precommit_covers_all_existing_working_files',
     'test_precommit_does_not_follow_working_tree_symlinks',
     'test_precommit_fails_closed_on_unenumerable_working_files',
+    'test_precommit_failures_name_the_hook_and_the_files_written',
     'test_lean_if_changed_writes_a_receipt_then_skips_unchanged_inputs',
     'test_lean_if_changed_revalidates_untrusted_receipts',
     'test_lean_gate_requires_a_fresh_selftest_stamp',
@@ -560,8 +563,8 @@ def test_precommit_covers_all_existing_working_files(
 
     def runner(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
         if name == 'pre-commit':
-            assert args[:2] == ('run', '--files')
-            batches.append(args[2:])
+            assert args[:3] == ('run', '--color=never', '--files')
+            batches.append(args[3:])
         return subprocess.CompletedProcess(
             args=(name, *args), returncode=0, stdout='', stderr=''
         )
@@ -598,9 +601,9 @@ def test_precommit_does_not_follow_working_tree_symlinks(
 
     def runner(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
         if name == 'pre-commit':
-            assert args[:2] == ('run', '--files')
-            covered.extend(args[2:])
-            for name in args[2:]:
+            assert args[:3] == ('run', '--color=never', '--files')
+            covered.extend(args[3:])
+            for name in args[3:]:
                 path = cwd / name
                 if path.suffix == '.py':
                     path.write_text('formatted\n', encoding='utf-8')
@@ -645,6 +648,96 @@ def test_precommit_fails_closed_on_unenumerable_working_files(
     assert leg.detail.startswith('working-file enumeration: ')
     assert reason in leg.detail
     assert 'pre-commit' not in stub_binaries
+
+
+@pytest.mark.parametrize(
+    ('hook', 'reported', 'absent'),
+    [
+        # a fixing hook rewrites a batch file in place
+        (
+            'path = pathlib.Path("page.md")\n'
+            'path.write_text(path.read_text().replace(" \\n", "\\n"))',
+            [
+                'hook probe failed (files were modified by this hook)',
+                'written in the batch during the run',
+                'review and commit): page.md',
+            ],
+            ['outside the batch', 'nothing written'],
+        ),
+        # another writer edits a tracked file the hooks never see
+        (
+            'pathlib.Path("notes/memory.md").write_text("# Edited\\n")',
+            [
+                'hook probe failed (files were modified by this hook)',
+                'written outside the batch during the run',
+                'while the gate runs): notes/memory.md',
+            ],
+            ['in the batch', 'nothing written'],
+        ),
+        # another process stages an earlier edit, writing no file
+        (
+            'subprocess.run(["git", "add", "notes/memory.md"], check=True)',
+            [
+                'hook probe failed (files were modified by this hook)',
+                'nothing written during the run (another process changed the index',
+            ],
+            ['written in', 'written outside'],
+        ),
+        # a checker reports a fault in its own output
+        (
+            'print("page.md:1: trailing space")\nraise SystemExit(1)',
+            ['hook probe failed (exit code: 1): page.md:1: trailing space'],
+            ['written', 'modified'],
+        ),
+    ],
+)
+def test_precommit_failures_name_the_hook_and_the_files_written(
+    tmp_path: pathlib.Path,
+    monkeypatch: pytest.MonkeyPatch,
+    hook: str,
+    reported: list[str],
+    absent: list[str],
+) -> None:
+    """Test a failed batch names its hook, its output and the files written meanwhile."""
+    root = tmp_path / 'repo'
+    write_page(
+        root / '.pre-commit-config.yaml',
+        'exclude: ^notes/',
+        'repos:',
+        '  - repo: local',
+        '    hooks:',
+        '      - id: probe',
+        '        name: probe',
+        f'        entry: {json.dumps(f"{shlex.quote(sys.executable)} hook.py")}',
+        '        language: unsupported',
+        '        files: ^page\\.md$',
+    )
+    write_page(root / 'hook.py', 'import pathlib', 'import subprocess', hook)
+    write_page(root / 'page.md', '# Page ')
+    write_page(root / 'notes' / 'memory.md', '# Memory')
+    run_git(root, 'init', '-q', '-b', 'main')
+    run_git(root, 'add', '-A')
+    run_git(root, 'commit', '-qm', 'seed')
+    # an uncommitted edit outside the hooks' files, which the staging case adds
+    write_page(root / 'notes' / 'memory.md', '# Memory', 'More.')
+    real = tools.core.gate._run_binary
+
+    def runner(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
+        if name == 'pre-commit':
+            return real(name, *args, cwd=cwd)
+        return subprocess.CompletedProcess(
+            args=(name, *args), returncode=0, stdout='', stderr=''
+        )
+
+    monkeypatch.setattr(tools.core.gate, '_run_binary', runner)
+    # keep pre-commit's store out of the user's cache
+    monkeypatch.setenv('PRE_COMMIT_HOME', str(tmp_path / 'store'))
+    leg = next(leg for leg in run_gate(root) if leg.name == 'pre-commit')
+    assert leg.state == 'FAIL'
+    for text in reported:
+        assert text in leg.detail
+    for text in absent:
+        assert text not in leg.detail
 
 
 # ------ conditional lean legs
