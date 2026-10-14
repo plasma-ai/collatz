@@ -102,6 +102,21 @@ the gate's `library licenses` leg ("One-off audits" below).
 Root pytest discovery is limited to `tests/` and `tools/`, including package
 doctests; it does not collect mathematical evidence.
 
+The pre-commit leg runs `pre-commit run --files` in bounded batches over every
+working file the configuration covers. With `--files` pre-commit stashes
+nothing, so the fixing hooks rewrite the working files in place. pre-commit
+fails a hook as having modified files when the whole tree's `git diff` changed
+while it ran, so another process that writes a tracked file or changes the index
+meanwhile fails whichever hook is running. A failed batch reports each failed
+hook by id, with pre-commit's notes on it (its exit code, or that files were
+modified) and the start of its own output. It also names the files whose change
+time falls within the batch's run. A batch file written then is most likely a
+fixing hook's rewrite, to review and commit. A file outside the batch was
+written by another process, since the hooks see only the batch, so leave the
+tree alone while the gate runs. When a hook modified files and nothing was
+written, another process changed the index or deleted a file. Output that names
+no hook, such as a configuration error, keeps its tail.
+
 - `--lean` always runs the complete Lean gate and, when it passes, refreshes the
   validated-tree receipt.
 - `--lean-if-changed` (mutually exclusive with `--lean`) fingerprints the
