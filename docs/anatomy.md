@@ -553,22 +553,20 @@ one of `paper`, `preprint`, `formalization`, `code`, `record` or `discussion`. A
 link names an external commit only where the claim relies on that exact content,
 as the external-version case of [[verification]] "Exact subjects and durable
 evidence" states; a release, DOI or arXiv version is preferred, and a link that
-only points at a project uses the project URL. `submitted` is the date the claim
-was submitted to the catalog's site, as a proof claim or a forum post, or to the
-Palomar registry: the date its **Submission note** gives, as `YYYY-MM-DD`, and
-`null` when no such submission is known. The body says what a partial claim
-settles under **Covers.**, what the claim rests on under **Depends on.**
-(wikilinks to wiki pages, or to library result pages, which the check reports
-with their read status and never counts toward the standing; an accepted claim
-depends on no unaccepted wiki page, a `solved` problem page counting as
-accepted), and states unproven hypotheses in prose. Claims are scoped and valued
-against the statement the problem page shows, the modified Statement where there
-is one: a theorem of the whole statement is `full`, one on a narrower range is
-`partial`, and the claim value follows the statement's polarity. A result that
-answers only the site's wording keeps its claim page with `status` `rejected`
-and the reason "answers the site's wording, not the modified Statement". That a
-problem is falsifiable or verifiable is a body note on an open problem, not a
-claim.
+only points at a project uses the project URL. `submitted` is `null` on this
+repository's claim pages, since collatz has no catalog site or registry to
+submit a claim to. The body says what a partial claim settles under **Covers.**,
+what the claim rests on under **Depends on.** (wikilinks to wiki pages, or to
+library result pages, which the check reports with their read status and never
+counts toward the standing; an accepted claim depends on no unaccepted wiki
+page, a `solved` problem page counting as accepted), and states unproven
+hypotheses in prose. Claims are scoped and valued against the statement the
+problem page shows, the modified Statement where there is one: a theorem of the
+whole statement is `full`, one on a narrower range is `partial`, and the claim
+value follows the statement's polarity. A result that answers only the site's
+wording keeps its claim page with `status` `rejected` and the reason "answers
+the site's wording, not the modified Statement". That a problem is falsifiable
+or verifiable is a body note on an open problem, not a claim.
 
 Acceptance lives on the claim page: a claim moves from `claimed` to `accepted`
 only with the evidence it lists, and the problem's `status` and `claim` follow
