@@ -66,10 +66,10 @@ forum thread, a registry, a live page ("page last edited 2026-04-06") or a
 repository ("its commit of 2026-09-15"), and the reading of a license page,
 whether or not the release holds the file; and an outside event in the history
 of a problem or a source, such as a publication, posting, submission, revision
-or catalog decision, with the dates a claim page's name and a link's `date`
-carry. A filed review whose subject has since changed may say so on the owning
-page, without a date. When an as-of date is removed, an observation that held
-only on that date ("the repository had no statement file on 2026-09-27") is
+or a problem catalog's decision, with the dates a claim page's name and a link's
+`date` carry. A filed review whose subject has since changed may say so on the
+owning page, without a date. When an as-of date is removed, an observation that
+held only on that date ("the repository had no statement file on 2026-09-27") is
 dropped or kept as a dated observation of the outside source, never restated in
 the present tense as if it still holds.
 
