@@ -50,15 +50,18 @@ recovering someone's private runtime state.
 
 Prose carries no as-of dates and no change logs. A page states what is known,
 not when its author looked or how the page once read: it gives no date on which
-the corpus read, searched or checked a source that does not change ("read on the
-page images on 2026-09-18", "(read 2026-10-07)", "a literature search dated 6
-September 2026") and qualifies no statement by a date ("as of 2026-10-07"). When
-what is known changes, the page is corrected in place: it never records what it
-used to say, when it changed or who changed it, since git holds that history. A
-date stays only where it is a fact in its own right: the date a review examined
-or accepted something; the date a Lean clean check or carry-forward check ran; a
-snapshot of an outside source that can change and that the page relies on, such
-as the site's page as the Source line accessed it ("accessed 2026-09-04"), a
+the corpus read or checked a source that does not change, such as a printed
+paper or a fixed arXiv version ("read on the page images on 2026-09-18"), no
+date on a sentence that only records that a search was done, and qualifies no
+statement by a date ("as of 2026-10-07"). When what is known changes, the page
+is corrected in place: it never records what it used to say, when it changed or
+who changed it, since git holds that history. A date stays only where it is a
+fact in its own right: the date a review examined or accepted something; the
+date a Lean clean check or carry-forward check ran; the date of a literature
+search whose findings the page reports, found or not found, since the literature
+changes ("no journal version was found in a search on 2026-09-17"); a snapshot
+of an outside source that can change and that the page relies on, such as the
+erdosproblems.com page as the Source line accessed it ("accessed 2026-09-04"), a
 forum thread, a registry, a live page ("page last edited 2026-04-06") or a
 repository ("its commit of 2026-09-15"), and the reading of a license page,
 whether or not the release holds the file; and an outside event in the history
@@ -572,26 +575,26 @@ accepted), and states unproven hypotheses in prose. Claims are scoped and valued
 against the statement the problem page shows, the modified Statement where there
 is one: a theorem of the whole statement is `full`, one on a narrower range is
 `partial`, and the claim value follows the statement's polarity. A result that
-answers only the site's wording keeps its claim page with `status` `rejected`
-and the reason "answers the site's wording, not the modified Statement". A
-result that answers only a variant, a reading or version of the problem that the
-problem page sets aside, settles no instance of the problem. Such a result
-submitted to the site as a claim keeps its claim page with `status` `rejected`,
-the reason "answers a variant, not the Statement", and a note that its
-mathematics answers the named variant and so does not settle the problem; every
-claim the site shows has a claim page, rejected if need be, and which of them a
-presentation of the corpus displays is the presentation's choice. A result never
-submitted as a claim, such as a theorem of the literature, has no claim page;
-the problem page records it among its known results as answering the variant. On
-a problem that asks for an order of growth or a best bound, a bound has a
-partial claim page only when it improves the best established bound (accepted,
-or published and refereed) that the problem page lists from before its date; a
-pending claim's bound counts once it is accepted. A bound that does not improve
-it is recorded among the page's known results. A submitted claim (one with a
-`submitted` date) that does not improve it keeps its claim page, with `status`
-`rejected` and the reason "does not improve the best known bound". That a
-problem is falsifiable or verifiable is a body note on an open problem, not a
-claim.
+answers only the erdosproblems.com wording keeps its claim page with `status`
+`rejected` and the reason "answers the erdosproblems.com wording, not the
+modified Statement". A result that answers only a variant, a reading or version
+of the problem that the problem page sets aside, settles no instance of the
+problem. Such a result submitted to erdosproblems.com as a claim keeps its claim
+page with `status` `rejected`, the reason "answers a variant, not the
+Statement", and a note that its mathematics answers the named variant and so
+does not settle the problem; every claim erdosproblems.com shows has a claim
+page, rejected if need be, and which of them a presentation of the corpus
+displays is the presentation's choice. A result never submitted as a claim, such
+as a theorem of the literature, has no claim page; the problem page records it
+among its known results as answering the variant. On a problem that asks for an
+order of growth or a best bound, a bound has a partial claim page only when it
+improves the best established bound (accepted, or published and refereed) that
+the problem page lists from before its date; a pending claim's bound counts once
+it is accepted. A bound that does not improve it is recorded among the page's
+known results. A submitted claim (one with a `submitted` date) that does not
+improve it keeps its claim page, with `status` `rejected` and the reason "does
+not improve the best known bound". That a problem is falsifiable or verifiable
+is a body note on an open problem, not a claim.
 
 Acceptance lives on the claim page: a claim moves from `claimed` to `accepted`
 only with the evidence it lists, and the problem's `status` and `claim` follow
