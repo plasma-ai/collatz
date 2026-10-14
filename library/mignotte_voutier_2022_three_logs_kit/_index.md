@@ -35,8 +35,8 @@ first page displays the version date 29 September 2023 and paper date
 October 2, 2023. It contains 44 file pages; file pages 1–5 carry printed
 page numbers 1–5. The `2022` in this source's directory and filename is a
 bibliographic home name, not the held edition's date. Held as
-[mignotte_voutier_2022_three_logs_kit.pdf](mignotte_voutier_2022_three_logs_kit.pdf):
-530,726 bytes. The arXiv record for v3 states the Creative Commons Attribution
+[mignotte_voutier_2022_three_logs_kit.pdf](mignotte_voutier_2022_three_logs_kit.pdf).
+The arXiv record for v3 states the Creative Commons Attribution
 4.0 license (https://creativecommons.org/licenses/by/4.0/).
 
 ## Digest and reading status

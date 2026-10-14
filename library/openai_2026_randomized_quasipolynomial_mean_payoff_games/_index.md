@@ -55,7 +55,7 @@ only. No proof is verified here, and no Lean was executed.
 
 ## Contents
 
-The held copy has 41 letter-size pages, 583,649 bytes. The paper numbers its
+The held copy has 41 letter-size pages. The paper numbers its
 results by section (Theorem 1.1, Corollary 8.1), and the converter's canonical
 reading copy beside the PDF prints the same labels. This card cites the PDF's
 labels and pages.

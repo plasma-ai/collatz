@@ -29,8 +29,7 @@ References here use printed page numbers. The
 [publisher landing page](https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/43/2/104150/a-generalization-of-hasse-s-generalization-of-the-syracuse-algorithm)
 labels the article's download CC-BY, without specifying a license version
 (read 2026-10-02). Held as
-[matthews_watts_1984_generalized_syracuse.pdf](matthews_watts_1984_generalized_syracuse.pdf):
-332,544 bytes.
+[matthews_watts_1984_generalized_syracuse.pdf](matthews_watts_1984_generalized_syracuse.pdf).
 
 **Read status: claims checked** for Theorem 3, including the defining
 hypotheses in equation (1.3), p. 167, and the Haar measure convention on

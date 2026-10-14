@@ -26,8 +26,8 @@ updated: 2026-10-07T19:24:19Z
 
 The first page's arXiv stamp reads `arXiv:2510.04156v1 [math.NT] 5 Oct 2025`, so
 the file is arXiv's PDF of v1 (`https://arxiv.org/pdf/2510.04156v1`). Held as
-[calegari_dimitrov_tang_2025_holonomy_bounds.pdf](calegari_dimitrov_tang_2025_holonomy_bounds.pdf):
-751,610 bytes. The arXiv record for v1 states the Creative Commons Attribution
+[calegari_dimitrov_tang_2025_holonomy_bounds.pdf](calegari_dimitrov_tang_2025_holonomy_bounds.pdf).
+The arXiv record for v1 states the Creative Commons Attribution
 4.0 license (https://creativecommons.org/licenses/by/4.0/); the pages also print
 "Copyright © 2026 by SIAM", recorded here beside it.
 

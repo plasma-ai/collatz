@@ -53,7 +53,7 @@ Lean was executed.
 
 ## Contents
 
-The held copy has 14 letter-size pages, 426,047 bytes. The paper numbers its
+The held copy has 14 letter-size pages. The paper numbers its
 results by section (Theorem 1.1, Proposition 2.1), and the converter's
 canonical reading copy beside the PDF prints the same labels. This card cites
 the PDF's labels and pages.

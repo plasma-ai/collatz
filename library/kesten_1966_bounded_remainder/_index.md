@@ -36,8 +36,8 @@ number 193 is inferred from its position before the inspected p. 194 header;
 the opening page's footer number 13 is not journal pagination. The p. 212
 header is on the left half of PDF page 11 (index 10). Intermediate pages have
 not been inspected. The copy's URL was not recorded. Held as
-[kesten_1966_bounded_remainder.pdf](kesten_1966_bounded_remainder.pdf):
-3,476,268 bytes. IMPAN's article listing offers the PDF "Free download under
+[kesten_1966_bounded_remainder.pdf](kesten_1966_bounded_remainder.pdf).
+IMPAN's article listing offers the PDF "Free download under
 CC-BY license", no version named
 (https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/12/2,
 read 2026-10-02).

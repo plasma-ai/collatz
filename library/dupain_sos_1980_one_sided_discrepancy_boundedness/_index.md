@@ -41,8 +41,8 @@ to a page, and PDF page 7 carries page 374 beside page 375, the first page of
 the following article, so the article is complete. The scan is image-only: no
 page has a text layer, so everything must be read on the page images; no page
 prints a copyright, usage or license notice. Held as
-[dupain_sos_1980_one_sided_discrepancy_boundedness.pdf](dupain_sos_1980_one_sided_discrepancy_boundedness.pdf):
-403,007 bytes. IMPAN's article page, read on 2026-10-02, offers the PDF "Free
+[dupain_sos_1980_one_sided_discrepancy_boundedness.pdf](dupain_sos_1980_one_sided_discrepancy_boundedness.pdf).
+IMPAN's article page, read on 2026-10-02, offers the PDF "Free
 download under CC-BY license", no version named
 (https://doi.org/10.4064/aa-37-1-363-374), and that page grant decides the term.
 

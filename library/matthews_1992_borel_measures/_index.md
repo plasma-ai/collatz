@@ -28,8 +28,7 @@ explicitly offers the article under CC-BY; the record does not identify the
 license version
 (https://www.impan.pl/en/publishing-house/journals-and-series/colloquium-mathematicum/all/63/2,
 read 2026-10-02). Attribution is to the author and journal above. Held as
-[matthews_1992_borel_measures.pdf](matthews_1992_borel_measures.pdf): 177,338
-bytes.
+[matthews_1992_borel_measures.pdf](matthews_1992_borel_measures.pdf).
 
 **Read status: unread** for theorem consumption. The abstract and
 introductory setup on printed pp. 191–192 were read visually, including

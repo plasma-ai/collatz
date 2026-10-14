@@ -28,8 +28,7 @@ Commons Attribution license on p. 1; copyright remains with Terence Tao.
 The bundled copy is unchanged; the printed grant does not specify a license
 version; the arXiv record states the Creative Commons Attribution 4.0 license
 (https://creativecommons.org/licenses/by/4.0/), which fixes the version. Held
-as [tao_2016_erdos_discrepancy.pdf](tao_2016_erdos_discrepancy.pdf): 436,359
-bytes.
+as [tao_2016_erdos_discrepancy.pdf](tao_2016_erdos_discrepancy.pdf).
 
 **Read status: claims checked for Theorem 1.1 and Corollary 1.2, p. 2**, using
 the discrepancy definition on p. 1. The proof has not been verified. The
