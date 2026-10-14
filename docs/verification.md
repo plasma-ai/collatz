@@ -118,19 +118,19 @@ For a review seeking tier 1, the assignment contains:
    Standing, Status, History and Roadmap text and its front-matter tier are
    outside the reviewer's subject. The commissioner, or a preparer distinct from
    the reviewer, builds the extraction to this cut and names its path in the
-   assignment. The reviewer reads the supplied extraction and does not extract
-   card files itself, since a card file carries its own standing and tier. The
-   same cut applies when the subject is a problem page or a source card: its
-   statement, formulation and mathematical sections (proof and result pages,
-   evidence excluding `evidence/verify/`) travel; its status field, Current
-   assessment, standing, acceptance and review-report sentences do not. A lead
-   page joins the same cut: its body and its evidence excluding
-   `evidence/verify/` travel; its status field or lead metadata
-   (`research_state`, `review_status`, `last_reviewed`), its Current assessment
-   or Current review section, and its standing and review-report sentences do
-   not. A preserved snapshot under `evidence/assets/`, named by its path, may
-   stand for frozen text the tree no longer holds, provided its relation to the
-   reviewed subject is explicit.
+   assignment. The reviewer reads the supplied extraction and never extracts
+   anything from the repository itself: a card file carries its own standing and
+   tier, and the subject's other files carry text outside this cut. The same cut
+   applies when the subject is a problem page or a source card: its statement,
+   formulation and mathematical sections (proof and result pages, evidence
+   excluding `evidence/verify/`) travel; its status field, Current assessment,
+   standing, acceptance and review-report sentences do not. A lead page joins
+   the same cut: its body and its evidence excluding `evidence/verify/` travel;
+   its status field or lead metadata (`research_state`, `review_status`,
+   `last_reviewed`), its Current assessment or Current review section, and its
+   standing and review-report sentences do not. A preserved snapshot under
+   `evidence/assets/`, named by its path, may stand for frozen text the tree no
+   longer holds, provided its relation to the reviewed subject is explicit.
 4. The complete audit checklist and report contract on this page, without a
    shortened substitute.
 5. The claim's durable verification home, normally `evidence/verify/`, and
