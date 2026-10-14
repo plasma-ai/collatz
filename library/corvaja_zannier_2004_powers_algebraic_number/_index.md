@@ -40,7 +40,7 @@ and none is recorded here.
 
 The inspected copy is Project Euclid's file for the DOI
 (`https://projecteuclid.org/journalArticle/Download?urlId=10.1007%2FBF02392563`).
-The copy read was
+The copy's retrieval date was not recorded. The copy read was
 `corvaja_zannier_2004_powers_algebraic_number.pdf`
 (788,437 bytes). It has 17 PDF pages, journal pages 175–191. It is a scan whose
 text layer garbles Greek letters and symbols, so the statements below were read

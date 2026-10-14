@@ -47,7 +47,7 @@ notice on the pages read.
 
 - English translation
   (`https://www.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=4062&what=fullteng&option_lang=eng`).
-  The copy read was
+  The copy's retrieval date was not recorded. The copy read was
   `rochev_2011_q_series_linear_independence_english.pdf`
   (533,385 bytes). It has 45 pages, pdfeTeX; first-page header "Izvestiya:
   Mathematics 75:1 177–221 © 2011 RAS(DoM) and LMS / Izvestiya RAN: Ser. Mat.
@@ -55,7 +55,7 @@ notice on the pages read.
   refer to it.
 - Russian original
   (`https://www.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=4062&what=fullt&option_lang=eng`).
-  The copy read was
+  The copy's retrieval date was not recorded. The copy read was
   `rochev_2011_q_series_linear_independence_russian.pdf`
   (764,776 bytes). It has 44 pages; header "СЕРИЯ МАТЕМАТИЧЕСКАЯ Том 75, № 1,
   2011", "УДК 511", "© И. П. Рочев, 2011". Its page numbers exceed the

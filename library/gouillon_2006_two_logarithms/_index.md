@@ -35,15 +35,15 @@ print's own header reads "Journal de Théorie des Nombres de Bordeaux 18
 (2006), 125-146", manuscript received 11 March 2004). The inspected copy
 is the journal's open-access file at the Centre Mersenne
 (`https://jtnb.centre-mersenne.org/item/10.5802/jtnb.537.pdf`, the link
-Crossref records for the DOI). The copy read was
-`gouillon_2006_two_logarithms_cedram.pdf`
+Crossref records for the DOI). The copy's retrieval date was not recorded. The
+copy read was `gouillon_2006_two_logarithms_cedram.pdf`
 (602,777 bytes). It has 23 PDF pages (a cedram cover sheet, then pages 125–146;
 printed page n is PDF page n − 123), produced by NUMDAM from the author's TeX
 with a reliable text layer; the statements below were nevertheless read on the
 page images. A second copy at Numdam
 (`https://www.numdam.org/item/JTNB_2006__18_1_125_0.pdf`) has the same
-cover text and was not read page by page. The copy read was
-`gouillon_2006_two_logarithms_numdam.pdf`
+cover text and was not read page by page. The copy's retrieval date was not
+recorded. The copy read was `gouillon_2006_two_logarithms_numdam.pdf`
 (607,880 bytes). The inspected cedram copy's cover sheet prints this notice,
 quoted verbatim: "© Université Bordeaux 1, 2006, tous droits réservés. L'accès
 aux articles de la revue « Journal de Théorie des Nombres de Bordeaux »

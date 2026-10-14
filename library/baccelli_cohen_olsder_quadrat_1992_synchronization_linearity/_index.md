@@ -40,7 +40,8 @@ the authors host a free electronic edition; the inspected copy is that
 file
 (`https://www.rocq.inria.fr/metalau/cohen/documents/BCOQ-book.pdf`,
 linked from Guy Cohen's page
-`https://www.rocq.inria.fr/metalau/cohen/SED/SED1-book.html`). The copy read was
+`https://www.rocq.inria.fr/metalau/cohen/SED/SED1-book.html`). The copy's
+retrieval date was not recorded. The copy read was
 `baccelli_cohen_olsder_quadrat_1992_synchronization_linearity.pdf`
 (4,344,993 bytes). It has 501 PDF pages, PDF creation date 6 February 2002,
 opening with a "Preface to the Web Edition". Its copyright statement reads,

@@ -47,8 +47,8 @@ Theorem 5.2, whose own text stays unread with printed pages 104–105.
 
 The inspected copy is the CWI repository scan reached from the
 [record](https://ir.cwi.nl/pub/13190) through its PDF link
-(`https://ir.cwi.nl/pub/13190/13190D.pdf`). The copy read was
-`de_weger_1989_algorithms_diophantine_equations.pdf`
+(`https://ir.cwi.nl/pub/13190/13190D.pdf`). The copy's retrieval date was not
+recorded. The copy read was `de_weger_1989_algorithms_diophantine_equations.pdf`
 (14,251,605 bytes). It has 216 PDF pages. The scan is not complete: seven pages
 of front matter are followed by printed pages 1–103 (PDF pages 8–110), 106–203
 (PDF pages 111–208) and 205–212 (PDF pages 209–216). Printed pages 104–105, the

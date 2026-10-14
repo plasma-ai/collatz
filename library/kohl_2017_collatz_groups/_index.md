@@ -60,7 +60,8 @@ Group Theory **20** (2017), no. 5, 1025–1030, DOI
 published online 8 April 2017; the author's publication list adds MR3692062 and
 Zbl 1400.20022). The inspected copy is the author's preprint, linked from that
 list as the article's download and cited by the corpus at this address
-(`https://stefan-kohl.github.io/articles/collatzgroups.pdf`). The copy read was
+(`https://stefan-kohl.github.io/articles/collatzgroups.pdf`). The copy's
+retrieval date was not recorded. The copy read was
 `kohl_2017_collatz_groups.pdf` (181,728 bytes). It has 5 pages, pdfTeX dated 24
 March 2017, same title, no journal header, a 2010 Mathematics Subject
 Classification footnote (20B22, 11B99). The journal version (6 printed pages)

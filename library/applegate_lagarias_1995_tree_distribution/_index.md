@@ -27,7 +27,8 @@ preprint titled *On the Distribution of 3x+1 Trees*. All page references here
 use the journal edition. No explicit redistribution grant has been verified.
 The copy read was
 `applegate_lagarias_1995_tree_distribution.pdf`
-(316,651 bytes). Page 1 prints "© A K Peters, Ltd." with the journal's per-page
+(316,651 bytes). The copy's retrieval date was not recorded. Page 1 prints
+"© A K Peters, Ltd." with the journal's per-page
 fee code; no license is stated.
 
 No file of this source is held: no license on record permits its redistribution,

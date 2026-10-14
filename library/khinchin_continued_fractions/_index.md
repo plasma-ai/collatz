@@ -79,7 +79,8 @@ index on page 95).
 The inspected copy is an OCR-layered scan (FineReader) of the 1964 Phoenix
 paperback from the Internet Archive item
 [khinchin-continued-fractions](https://archive.org/details/khinchin-continued-fractions)
-(file "Khinchin - Continued Fractions.pdf"), 112 PDF pages. The copy read was
+(file "Khinchin - Continued Fractions.pdf"), 112 PDF pages. The copy's retrieval
+date was not recorded. The copy read was
 `khinchin_continued_fractions.pdf`
 (2,931,622 bytes). The body's printed page n sits on PDF page n + 14 (printed
 page 3 on PDF page 17). The text layer garbles displayed formulas, so every

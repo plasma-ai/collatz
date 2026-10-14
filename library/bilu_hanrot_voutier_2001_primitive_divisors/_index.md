@@ -46,10 +46,10 @@ and was not inspected.
 The inspected copy is the authors' INRIA research report RR-3792
 ("Existence of primitive divisors of Lucas and Lehmer numbers", November
 1999, 41 pages), deposited in HAL as
-[inria-00072867](https://inria.hal.science/inria-00072867) (version 1,
+[inria-00072867](https://inria.hal.science/inria-00072867v1) (version 1,
 submitted 24 May 2006) and fetched from its file link
-(`https://inria.hal.science/inria-00072867/file/RR-3792.pdf`). The copy read was
-`bilu_hanrot_voutier_2001_primitive_divisors.pdf`
+(`https://inria.hal.science/inria-00072867v1/file/RR-3792.pdf`). The copy read
+was `bilu_hanrot_voutier_2001_primitive_divisors.pdf`
 (815,492 bytes). It has 45 PDF pages (HAL cover sheet, INRIA cover, then the
 report, whose page n is PDF page n + 3). The report's fonts are bitmaps, so its
 text layer is unusable and every statement below was read on the page images.

@@ -28,7 +28,8 @@ Wadim Zudilin, *A new lower bound for ‖(3/2)^k‖*, *Journal de Théorie des
 Nombres de Bordeaux* **19**, no. 1 (2007), 311–323. The copy read is the
 journal PDF. Its CEDRAM cover prints the
 [article reference](http://jtnb.cedram.org/item?id=JTNB_2007__19_1_311_0);
-that address has not been separately accessed.
+that address has not been separately accessed. The copy's URL and retrieval date
+were not recorded.
 
 The PDF read has 14 pages: the CEDRAM cover and the printed pages
 311–323. The copy read was

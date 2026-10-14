@@ -36,8 +36,8 @@ print's header reads "Journal de Théorie des Nombres de Bordeaux 18
 Numdam item is JTNB_2006__18_2_299_0). The inspected copy is the
 journal's file at the Centre Mersenne
 (`https://jtnb.centre-mersenne.org/item/10.5802/jtnb.545.pdf`, the link
-Crossref records for the DOI). The copy read was
-`abouzaid_2006_jtnb.pdf` (556,620 bytes). It
+Crossref records for the DOI). The copy's retrieval date was not recorded. The
+copy read was `abouzaid_2006_jtnb.pdf` (556,620 bytes). It
 has 16 PDF pages (a cedram cover sheet, then pages 299–313; printed page
 n is PDF page n − 297), produced by NUMDAM from the author's TeX with a
 reliable text layer. The statements below were read on the page images,

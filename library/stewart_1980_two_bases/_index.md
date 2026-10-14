@@ -34,9 +34,9 @@ digitization that its resolver does not serve, and the publisher page is
 subscription access. Inspected copy: the open author-institution scan
 served by the
 [University of Waterloo](https://uwaterloo.ca/pure-mathematics/sites/default/files/uploads/documents/j-reine-ange-math-1980.pdf)
-(10 page images, no text layer; OEIS A004090 links the same file). Public
-access is not a redistribution license. The copy read was
-`stewart_1980_two_bases.pdf` (567,539 bytes). Page 1
+(10 page images, no text layer; OEIS A004090 links the same file). The copy's
+retrieval date was not recorded. Public access is not a redistribution license.
+The copy read was `stewart_1980_two_bases.pdf` (567,539 bytes). Page 1
 prints "Copyright by Walter de Gruyter & Co." with the journal's fee code;
 no license is stated. Distinct from the
 [[stewart_1975_greatest_prime_factor/_index|Stewart (1975)]] and

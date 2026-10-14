@@ -26,7 +26,8 @@ nonnegative initial values has a shortcut-map iterate below its cth power.
 
 The DML-CZ copy read identifies Ivan Korec, *A density estimate for the
 3x+1 problem*, *Mathematica Slovaca* **44** (1994), no. 1, 85–89. Its cover
-prints the persistent reference `http://dml.cz/dmlcz/133225`. The copy contains
+prints the persistent reference `http://dml.cz/dmlcz/133225`. The copy's URL and
+retrieval date were not recorded. The copy contains
 six PDF pages: the repository cover is PDF page 1 (zero-based index 0), and
 journal pages 85–89 are PDF pages 2–6 (indices 1–5). This identity and page map
 were inspected on the primary page images.

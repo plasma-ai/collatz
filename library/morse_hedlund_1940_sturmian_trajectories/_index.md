@@ -69,8 +69,8 @@ Internet Archive's microfilm digitization of the whole volume, item
 [sim_american-journal-of-mathematics_1940_62](https://archive.org/details/sim_american-journal-of-mathematics_1940_62)
 ("American Journal of Mathematics 1940: Vol 62", Johns Hopkins
 University Press; the article is PDF pages 3–44 of the 923-page volume
-file). Those page objects were copied unchanged into a separate file of 42
-pages. The copy read was
+file). The copy's retrieval date was not recorded. Those page objects were
+copied unchanged into a separate file of 42 pages. The copy read was
 `morse_hedlund_1940_sturmian_trajectories.pdf`
 (6,751,445 bytes). The volume file it was cut from is not held:
 `sim_american-journal-of-mathematics_1940_62.pdf`, 147,303,911 bytes. The scan

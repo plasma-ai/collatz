@@ -23,7 +23,8 @@ function*, Discrete Mathematics **275** (2004), 219–236.
 [DOI](https://doi.org/10.1016/S0012-365X(03)00125-0). The text read is the
 [author manuscript](https://monks.scranton.edu/files/pubs/AutoConjV13.pdf),
 dated July 10, 2002; page references below use that manuscript, not the journal
-pagination. No explicit redistribution license was established for this copy.
+pagination. The copy's retrieval date was not recorded. No explicit
+redistribution license was established for this copy.
 The copy read was `monks_yazinski_2004_autoconjugacy.pdf`
 (172,339 bytes). The file prints no notice; the hosting site's only rights
 statement is its footer "Copyright © Kenneth G. Monks", with no grant

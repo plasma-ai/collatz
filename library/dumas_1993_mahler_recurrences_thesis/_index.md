@@ -28,7 +28,8 @@ is the author-posted third edition of 2017
 (`https://specfun.inria.fr/dumas/Publications/Dumas93.pdf`, listed on the
 [author's publications
 page](https://specfun.inria.fr/dumas/Publications/index.html)): 234 PDF pages,
-pdfTeX dated 22 June 2017, title page printing "Troisième édition 2017". No
+pdfTeX dated 22 June 2017, title page printing "Troisième édition 2017". The
+copy's retrieval date was not recorded. No
 redistribution license is printed in the file or inferred; the term is unstated.
 The copy read was `dumas_1993_mahler_recurrences_thesis.pdf` (3,214,024 bytes).
 
