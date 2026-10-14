@@ -35,7 +35,7 @@ the question is whether these are all.
 **Standing.** Open: `status: open`, `claim: none`, derived from three
 accepted partial claims and no full claim. The claim pages record the
 exclusion ladder by the number m of local minima, the descent blocks of a
-cycle: [[problems/collatz/no_nontrivial_cycles/claims/2005_07_01_simons|Simons
+cycle: [[problems/collatz/no_nontrivial_cycles/claims/2004_12_08_simons|Simons
 2005 excludes every nontrivial 2-cycle]],
 [[problems/collatz/no_nontrivial_cycles/claims/2005_01_01_simons_de_weger|no
 nontrivial m-cycle with m ≤ 68 exists by Simons and de Weger 2005 as the
