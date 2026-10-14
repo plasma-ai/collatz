@@ -39,7 +39,7 @@ sequences with polynomial coefficients*, Glasgow Mathematical Journal
 Math. J. 38 (1996) 147-155" and its head "(Received 4 October, 1994)").
 The inspected copy is the Cambridge Core file for this DOI
 (`https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0017089500031372`).
-The copy read was
+The copy's retrieval date was not recorded. The copy read was
 `vdp_shparlinski_1996_glasgow.pdf`
 (441,325 bytes). It has 9 page images (printed pages 147–155; PDF page n is
 printed page n + 146) with an OCR text layer that garbles every display, so the

@@ -36,7 +36,8 @@ The inspected copy is the bdim digitization (five article pages plus the
 repository cover), reached from the
 [catalog record](https://www.bdim.eu/item?id=RLINA_1978_8_64_3_260_0)
 through its PDF link
-(`https://www.bdim.eu/item?fmt=pdf&id=RLINA_1978_8_64_3_260_0`). The copy read
+(`https://www.bdim.eu/item?fmt=pdf&id=RLINA_1978_8_64_3_260_0`). The copy's
+retrieval date was not recorded. The copy read
 was `bohm_sontacchi_1978_cycles_given_length.pdf`
 (373,523 bytes). Its cover carries this notice, quoted verbatim: "L’utilizzo e
 la stampa di questo documento digitale è consentito liberamente per motivi di

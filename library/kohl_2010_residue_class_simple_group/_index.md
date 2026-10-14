@@ -42,7 +42,8 @@ classes of the integers*, Mathematische Zeitschrift **264** (2010), no. 4,
 [10.1007/s00209-009-0497-8](https://doi.org/10.1007/s00209-009-0497-8)
 (Crossref; the author's publication list adds MR2593301 and Zbl 1210.20026). The
 inspected copy is the author's file linked from that list
-(`https://stefan-kohl.github.io/articles/simplegp.pdf`). The copy read was
+(`https://stefan-kohl.github.io/articles/simplegp.pdf`). The copy's retrieval
+date was not recorded. The copy read was
 `kohl_2010_residue_class_simple_group.pdf` (180,613 bytes). It has 11 pages,
 pdfTeX dated 15 September 2009, no journal header, a 2000 Mathematics Subject
 Classification footnote (primary 20E32). The version of record (12 printed

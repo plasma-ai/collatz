@@ -43,7 +43,8 @@ The inspected copy is the author preprint on Berthé's publication page
 powers of Sturmian words, Acta Arithmetica 122 (2006), 315–347"; 27 pages with
 the preprint's own pagination 1–27; pdfTeX file dated 23 October 2005; the first
 page carries the title, the 1991 MSC line "Primary 37B10; Secondary
-37A25,11J70,68R15" and NSF grant acknowledgments). Page numbers below refer to
+37A25,11J70,68R15" and NSF grant acknowledgments). The copy's retrieval date was
+not recorded. Page numbers below refer to
 this copy. The version of record was not inspected — the publisher sells it, the
 free Polish digital library does not carry volume 122, and no arXiv version was
 located — so statement numbering and wording in print may differ from the

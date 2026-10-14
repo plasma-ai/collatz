@@ -58,7 +58,8 @@ the book itself is authored as "M. Lothaire".
 Inspected copy: the chapter file posted on that page,
 `http://www-igm.univ-mlv.fr/~berstel/Lothaire/ChapitresACW/C2.ps`
 (PostScript produced by dvips(k) 5.86 from the book's TeX source
-`livre.dvi`), converted to PDF with Ghostscript 10.07.1. The copy read was
+`livre.dvi`), converted to PDF with Ghostscript 10.07.1. The copy's retrieval
+date was not recorded. The copy read was
 `lothaire_2002_algebraic_combinatorics_words.pdf`
 (439,435 bytes). The PostScript container it was converted from is not held:
 `C2.ps`, 734,152 bytes. The PDF has 58 pages. The file is the typeset

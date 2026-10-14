@@ -60,8 +60,8 @@ CNRS/JSPS contract 13 569, and by the 'ACI Nouvelles Interfaces des
 Mathématiques', contract 04 312. April 7, 2006 and in revised form January
 7, 2007". The inspected copy is the file linked from Christiane
 Frougny's publication list at IRIF
-(`https://www.irif.fr/~cf/publications/IJM.pdf`). The copy read was
-`akiyama_frougny_sakarovitch_2008.pdf`
+(`https://www.irif.fr/~cf/publications/IJM.pdf`). The copy's retrieval date was
+not recorded. The copy read was `akiyama_frougny_sakarovitch_2008.pdf`
 (332,237 bytes). The publisher's article page shows "© Hebrew University Magnes
 Press 2008" and names no license
 (https://link.springer.com/article/10.1007/s11856-008-1056-4, read

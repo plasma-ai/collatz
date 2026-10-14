@@ -25,7 +25,8 @@ no. 10, 2861–2872. DOI:
 [10.1090/S0002-9939-06-08567-4](https://doi.org/10.1090/S0002-9939-06-08567-4).
 Inspected version: the [author-posted
 revision](https://monks.scranton.edu/files/pubs/SufficiencyRev4.pdf) (11 pages,
-PDF dated 11 August 2005; page numbers below refer to it). The copy read was
+PDF dated 11 August 2005; page numbers below refer to it). The copy's retrieval
+date was not recorded. The copy read was
 `monks_2006_ap_sufficiency.pdf` (226,333 bytes). The file prints no notice; the
 hosting site's only rights statement is its footer "Copyright © Kenneth G.
 Monks", with no grant (https://monks.scranton.edu/, read 2026-10-02). The

@@ -35,7 +35,8 @@ Daniel J. Rudolph, *×2 and ×3 invariant measures and entropy*,
 The journal PDF read identifies receipt on 8 September 1987 and revision on
 22 October 1989. Its stable reference is
 [doi:10.1017/S0143385700005629](https://doi.org/10.1017/S0143385700005629),
-printed in the Cambridge University Press footer.
+printed in the Cambridge University Press footer. The copy's URL and retrieval
+date were not recorded.
 
 The copy read was the journal PDF, 12 PDF pages,
 `rudolph_1990_x2_x3_invariant_measures.pdf`
