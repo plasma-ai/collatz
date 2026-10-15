@@ -11,24 +11,27 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-28T03:02:00Z
-updated: 2026-10-08T03:51:41Z
+updated: 2026-10-15T23:29:21Z
 ---
 
 # Daryxx (2026): Erdős Problem 10 — Grechuk partial result and Lean 4 formalisation
 
 [[_index|..]]
 
+[[daryxx_2026_erdos_problem_10_grechuk_partial_result/source_record|source_record]]: Records the gist's URL, revision, files and sizes, holds the write-up's text
+with its tool disclosure omitted, and identifies the Lean file by its size
+and final theorem only.
+
 ***
 
 Daryxx, "Erdős Problem 10 — Grechuk partial result and Lean 4 formalisation",
 GitHub gist `e112c74cc648b08a420b0959315cf65f`, revision `4b347897`, created
 2026-08-07T10:33:08Z: a Markdown write-up (`ERDOSPROBLEMS_PARTIAL_PROOF.md`)
-and a 2,289-line Lean 4 file (`Main.lean`). The folder holds no folder-name
-PDF: the source is a gist, so the folder-name Markdown file is the
-[source record](daryxx_2026_erdos_problem_10_grechuk_partial_result.md), which
-records the URL, the two files' sizes and the write-up's text (the library's
-no-PDF shape); the Lean file is identified there by its size and final theorem
-and is not held.
+and a 2,289-line Lean 4 file (`Main.lean`). The folder holds no PDF: the
+source is a gist, so the
+[[daryxx_2026_erdos_problem_10_grechuk_partial_result/source_record|source record]]
+records the URL, the two files' sizes and the write-up's text; the Lean file
+is identified there by its size and final theorem and is not held.
 
 **Read status.** Claims checked: the write-up's statement and argument were
 read in full and followed here; the Lean file's final theorem, its target type

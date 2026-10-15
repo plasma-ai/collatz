@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-09-28T03:20:00Z
-updated: 2026-10-15T23:27:01Z
+updated: 2026-10-15T23:29:21Z
 ---
 
 # Kitamura (2026): A Lean proof of Erdős Problem 354(ii)
@@ -22,6 +22,9 @@ updated: 2026-10-15T23:27:01Z
 with its answer instantiated to true, through the completeness of a single
 floor sequence at the square root of the golden ratio; unreviewed.
 
+[[kitamura_2026_lean_proof_erdos_problem_354_ii/source_record|source_record]]: Repository identity, commit and files, the author's own verification and
+AI-assistance statements, and the public records, read 2026-09-28.
+
 ***
 
 Kenta Kitamura (GitHub `KitaKen1`), *A Lean proof of Erdős Problem
@@ -30,11 +33,10 @@ Kenta Kitamura (GitHub `KitaKen1`), *A Lean proof of Erdős Problem
 2026-09-05T12:26:35Z, commit `5536b1874d734cfaac522a379722b8cd828dd343`
 (2026-09-05T12:28:14Z, "Formalize affirmative answer to Erdos 354(ii)"),
 the head of `main` on 2026-09-28 (last push 2026-09-05T12:28:25Z). A
-repository source with no paper: the folder holds no folder-name PDF, and
-the folder-name Markdown file is the
-[source record](kitamura_2026_lean_proof_erdos_problem_354_ii.md) with the
-URLs, the commit and the public records (the library's no-PDF shape). The
-Lean text is not copied into the corpus.
+repository source with no paper: the folder holds no PDF, and the
+[[kitamura_2026_lean_proof_erdos_problem_354_ii/source_record|source record]]
+gives the URLs, the commit and the public records. The Lean text is not
+copied into the corpus.
 
 **Read status.** Claims checked: the theorem `erdos_354_part_ii_solved`
 (lines 362--380 of `lean/Erdos354PartIIFC.lean`, 385 lines) and

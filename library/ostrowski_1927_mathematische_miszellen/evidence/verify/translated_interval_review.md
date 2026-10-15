@@ -49,7 +49,7 @@ The frozen subject is the Erdős repository as it stood at
 2026-09-09T00:48:49Z. All paths below are relative to
 the repository. The three main Markdown pages were read completely:
 
-- `library/irrationality/ostrowski_1927_mathematische_miszellen/equation_3.md`
+- `library/ostrowski_1927_mathematische_miszellen/equation_3.md`
   (abbreviated **O**): the selected statement, complete reconstruction, and
   consequence and coverage sentences.
 - `library/discrepancy/erdos_1964_problems_results_diophantine_approximations/conjecture_p62.md`
@@ -60,9 +60,9 @@ the repository. The three main Markdown pages were read completely:
 The frozen read set included standing and roadmap text of the subject as it
 stood at 2026-09-09T00:48:49Z:
 `wiki/problems/irrationality/E0998/_index.md` lines 8, 26, 32, 57 and 63-64;
-`library/irrationality/ostrowski_1927_mathematische_miszellen/equation_3.md`
+`library/ostrowski_1927_mathematische_miszellen/equation_3.md`
 lines 119-121;
-`library/discrepancy/kesten_1966_bounded_remainder/theorem_4.md` lines
+`library/kesten_1966_bounded_remainder/theorem_4.md` lines
 40-43; and
 `library/discrepancy/erdos_1964_problems_results_diophantine_approximations/conjecture_p62.md`
 lines 18 and 20. A separately spawned materiality grader (model Claude Fable
@@ -74,15 +74,15 @@ reading.
 
 Allowed mathematical material comprised these pages, their canonical Ostrowski
 and Erdős PDFs, and optional Kesten statement context. I also read all of
-`library/discrepancy/kesten_1966_bounded_remainder/theorem_4.md`
+`library/kesten_1966_bounded_remainder/theorem_4.md`
 (**K**) and visually checked its exact published statement. The source pages
 actually inspected were:
 
 | Source artifact | Actual reading and visual scope |
 | --- | --- |
-| `library/irrationality/ostrowski_1927_mathematische_miszellen/ostrowski_1927_mathematische_miszellen.pdf` | PDF pp. 2–4, printed pp. 178–180, visually inspected. Read the article's counting definition, the translation statement, equation (3), endpoint footnote, complement reduction, both finite-sum forms, equation (4), and the concluding bound. Neighboring articles visible on the scan were not mathematical premises. |
+| `library/ostrowski_1927_mathematische_miszellen/ostrowski_1927_mathematische_miszellen.pdf` | PDF pp. 2–4, printed pp. 178–180, visually inspected. Read the article's counting definition, the translation statement, equation (3), endpoint footnote, complement reduction, both finite-sum forms, equation (4), and the concluding bound. Neighboring articles visible on the scan were not mathematical premises. |
 | `library/discrepancy/erdos_1964_problems_results_diophantine_approximations/erdos_1964_problems_results_diophantine_approximations.pdf` | PDF pp. 10–11, printed pp. 61–62, visually inspected, with the relevant historical passage read completely. PDF p. 6, printed p. 57, was additionally inspected visually to confirm the convention `(n_k alpha) = n_k alpha - [n_k alpha]`. Text-only reading of p. 52 and a text search for notation supplied orientation, not proof coverage of other results. |
-| `library/discrepancy/kesten_1966_bounded_remainder/kesten_1966_bounded_remainder.pdf` | PDF sheet 1, right-hand leaf, printed p. 193: visually inspected the title, year, counting definition, Theorem 4, and rational-case footnote. No continued-fraction necessity proof was read or reconstructed. The unrelated left-hand leaf was visible but was not a premise. |
+| `library/kesten_1966_bounded_remainder/kesten_1966_bounded_remainder.pdf` | PDF sheet 1, right-hand leaf, printed p. 193: visually inspected the title, year, counting definition, Theorem 4, and rational-case footnote. No continued-fraction necessity proof was read or reconstructed. The unrelated left-hand leaf was visible but was not a premise. |
 
 The reviewer read the applicable repository and review instructions. No other
 mathematical reports or private plans were read. Discovery of unrelated
@@ -97,22 +97,22 @@ At review and grading, the Markdown bytes equaled the committed bytes of
 2026-09-09T00:48:49Z. These are the frozen subjects; the
 current standing-paragraph mapping is recorded at the end of this page:
 
-- O: `library/irrationality/ostrowski_1927_mathematische_miszellen/equation_3.md`
+- O: `library/ostrowski_1927_mathematische_miszellen/equation_3.md`
 - E: `library/discrepancy/erdos_1964_problems_results_diophantine_approximations/conjecture_p62.md`
 - P: `wiki/problems/irrationality/E0998/_index.md`
 - K, optional context:
-  `library/discrepancy/kesten_1966_bounded_remainder/theorem_4.md`
+  `library/kesten_1966_bounded_remainder/theorem_4.md`
 
 The PDFs are LFS-managed. Their Git blobs are pointers, not the rendered PDF
 bytes; each actual PDF equals the payload its pointer names at the frozen
 state:
 
 - Ostrowski 1927:
-  `library/irrationality/ostrowski_1927_mathematische_miszellen/ostrowski_1927_mathematische_miszellen.pdf`
+  `library/ostrowski_1927_mathematische_miszellen/ostrowski_1927_mathematische_miszellen.pdf`
 - Erdős 1964:
   `library/discrepancy/erdos_1964_problems_results_diophantine_approximations/erdos_1964_problems_results_diophantine_approximations.pdf`
 - Kesten 1966, optional context:
-  `library/discrepancy/kesten_1966_bounded_remainder/kesten_1966_bounded_remainder.pdf`
+  `library/kesten_1966_bounded_remainder/kesten_1966_bounded_remainder.pdf`
 
 Identity checks compared the files at the paths above with their committed
 bytes of 2026-09-09T00:48:49Z. Visual inspection used the
@@ -487,7 +487,7 @@ paragraph. The canonical PDFs remain in their source homes
 under Git LFS:
 Ostrowski 1927,
 [Erdős 1964,
-and [Kesten 1966](../../../../discrepancy/kesten_1966_bounded_remainder/kesten_1966_bounded_remainder.pdf).
+and [Kesten 1966](../../../kesten_1966_bounded_remainder/kesten_1966_bounded_remainder.pdf).
 A clone with pointer text needs `git lfs pull` to materialize those source
 bytes.
 

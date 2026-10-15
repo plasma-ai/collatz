@@ -1,5 +1,5 @@
 ---
-name: daryxx_2026_erdos_problem_10_grechuk_partial_result/daryxx_2026_erdos_problem_10_grechuk_partial_result
+name: daryxx_2026_erdos_problem_10_grechuk_partial_result/source_record
 title: Source record for the gist proving the Grechuk variant of Erdős Problem 10
 desc: |
   Records the gist's URL, revision, files and sizes, holds the write-up's text
@@ -12,8 +12,7 @@ updated: 2026-10-07T20:53:39Z
 ***
 
 **Source type.** A GitHub gist holding a short Markdown write-up and a Lean 4
-file; no PDF was published. The folder-name Markdown file is the source itself
-and records the URL (the library's no-PDF shape).
+file; no PDF was published. This page records the source and its URL.
 
 **Author.** The gist is published under the handle Daryxx (GitHub login
 `DaryxXx`), the handle shown as the solution's author on the gist.

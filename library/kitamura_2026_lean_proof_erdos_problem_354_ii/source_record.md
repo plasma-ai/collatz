@@ -1,5 +1,5 @@
 ---
-name: kitamura_2026_lean_proof_erdos_problem_354_ii/kitamura_2026_lean_proof_erdos_problem_354_ii
+name: kitamura_2026_lean_proof_erdos_problem_354_ii/source_record
 title: Source record for Kitamura's Lean proof of Erdős Problem 354(ii)
 desc: |
   Repository identity, commit and files, the author's own verification and
