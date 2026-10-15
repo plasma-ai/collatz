@@ -507,22 +507,25 @@ on findings (`path:line: message` on stdout, advisory notes on stderr):
    references into another machine or checkout: absolute home paths (a leading
    slash before `Users/` or `home/`), the private temp root, paths into a
    Fractal node's private state, and named checkouts under `.worktrees/`. A
-   node's state lives at `.fractal/<node>/`; a child node's name carries a dot
-   (Fractal names each child after its branch, `<parent>.<child>`, while the
-   root node rides the user's own branch), so a dotted name under `.fractal/`
-   points into one child node's private tree and is a finding labeled
-   `cross-world node path`; a named checkout under `.worktrees/` (where Fractal
-   keeps the per-node Git worktrees) is labeled `cross-world worktree path`. A
-   `git show <rev>:<path>` citation is for corpus paths: a dotted node path
-   under `.fractal/` stays a `cross-world node path` finding even with a
-   revision anchored to it, so a retained copy is cited by the commit it was
-   recovered from ("recovered from commit `<rev>`, where it was the verifier's
-   tracked `REPORT.md`"), never by the node path. A bracketed name under
-   `.fractal/` is a placeholder whatever it holds and passes, and a retained
-   copy that brackets a real node name records the substitution on its home
-   page. The `.fractal/` and `.worktrees/` trees are themselves exempt, with a
-   note on stderr. Private runtime data must not appear in the publication tree.
-   Outside a Git checkout the machine-local sweep is skipped with a note.
+   match inside an `http://` or `https://` URL is the web server's path, not
+   this machine's, and passes; a `file://` URL, a bare path and an image target
+   stay findings. A node's state lives at `.fractal/<node>/`; a child node's
+   name carries a dot (Fractal names each child after its branch,
+   `<parent>.<child>`, while the root node rides the user's own branch), so a
+   dotted name under `.fractal/` points into one child node's private tree and
+   is a finding labeled `cross-world node path`; a named checkout under
+   `.worktrees/` (where Fractal keeps the per-node Git worktrees) is labeled
+   `cross-world worktree path`. A `git show <rev>:<path>` citation is for corpus
+   paths: a dotted node path under `.fractal/` stays a `cross-world node path`
+   finding even with a revision anchored to it, so a retained copy is cited by
+   the commit it was recovered from ("recovered from commit `<rev>`, where it
+   was the verifier's tracked `REPORT.md`"), never by the node path. A bracketed
+   name under `.fractal/` is a placeholder whatever it holds and passes, and a
+   retained copy that brackets a real node name records the substitution on its
+   home page. The `.fractal/` and `.worktrees/` trees are themselves exempt,
+   with a note on stderr. Private runtime data must not appear in the
+   publication tree. Outside a Git checkout the machine-local sweep is skipped
+   with a note.
 8. Retired conventions paths (the swap guard): every tracked or non-ignored
    untracked text file, swept UNMASKED like surface 7, is free of the thirteen
    conventions page names and the `nodes/` folder under `wiki/`, the folder the
