@@ -1,14 +1,3 @@
----
-name: alexander_nd_density_multiplicative_structure_sets_integers/alexander_nd_density_multiplicative_structure_sets_integers
-desc: ...
-tags: []
-sources: []
-created: 2026-10-15T23:40:39Z
-updated: 2026-10-15T23:40:39Z
----
-
-# alexander_nd_density_multiplicative_structure_sets_integers/alexander_nd_density_multiplicative_structure_sets_integers
-
 Table des matières du tome XII, fascicule 4
 
 Page

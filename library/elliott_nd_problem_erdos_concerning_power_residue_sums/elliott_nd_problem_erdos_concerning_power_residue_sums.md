@@ -1,14 +1,3 @@
----
-name: elliott_nd_problem_erdos_concerning_power_residue_sums/elliott_nd_problem_erdos_concerning_power_residue_sums
-desc: ...
-tags: []
-sources: []
-created: 2026-10-15T23:40:39Z
-updated: 2026-10-15T23:40:39Z
----
-
-# elliott_nd_problem_erdos_concerning_power_residue_sums/elliott_nd_problem_erdos_concerning_power_residue_sums
-
 ## A problem of Erdős concerning power residue sums
 
 by

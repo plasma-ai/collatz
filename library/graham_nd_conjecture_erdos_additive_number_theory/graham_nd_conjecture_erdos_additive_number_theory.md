@@ -1,14 +1,3 @@
----
-name: graham_nd_conjecture_erdos_additive_number_theory/graham_nd_conjecture_erdos_additive_number_theory
-desc: ...
-tags: []
-sources: []
-created: 2026-10-15T23:40:39Z
-updated: 2026-10-15T23:40:39Z
----
-
-# graham_nd_conjecture_erdos_additive_number_theory/graham_nd_conjecture_erdos_additive_number_theory
-
 [4] N. G. de Bruijn, *On the numbers of uncancelled elements in the sieve of Eratosthenes*, Nederl. Akad. Wetensch. Proc. 52 (1950), pp. 803-812.
 
 [5] — *The asymptotic behavior of a function occurring in the theory of primes*, Ind. Math. Soc., 15, pp. 25-32.

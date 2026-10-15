@@ -12,20 +12,12 @@ license:
   problem_20260917.html.gz: unstated
   proof_claims_20260917.html.gz: unstated
 created: 2026-09-17T07:45:00Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-15T23:41:58Z
 ---
 
 # Problem 251 Page, Discussion and Proof Claims
 
 [[_index|..]]
-
-[[bloom_2026_erdos_problem_251_discussion/discussion_20260917|discussion_20260917]]: ...
-
-[[bloom_2026_erdos_problem_251_discussion/history_20260917|history_20260917]]: ...
-
-[[bloom_2026_erdos_problem_251_discussion/problem_20260917|problem_20260917]]: ...
-
-[[bloom_2026_erdos_problem_251_discussion/proof_claims_20260917|proof_claims_20260917]]: ...
 
 [[bloom_2026_erdos_problem_251_discussion/reformulation_gap_series|reformulation_gap_series]]: Proves Tao's identity that the prime series equals two plus the dyadic series of prime gaps, so the two irrationality questions coincide.
 

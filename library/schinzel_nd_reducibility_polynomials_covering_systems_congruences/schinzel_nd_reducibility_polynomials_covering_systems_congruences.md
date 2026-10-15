@@ -1,14 +1,3 @@
----
-name: schinzel_nd_reducibility_polynomials_covering_systems_congruences/schinzel_nd_reducibility_polynomials_covering_systems_congruences
-desc: ...
-tags: []
-sources: []
-created: 2026-10-15T23:40:39Z
-updated: 2026-10-15T23:40:39Z
----
-
-# schinzel_nd_reducibility_polynomials_covering_systems_congruences/schinzel_nd_reducibility_polynomials_covering_systems_congruences
-
 ## Reducibility of polynomials and covering systems of congruences
 
 by
