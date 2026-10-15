@@ -21,15 +21,19 @@ term several, each term an SPDX license identifier, a Creative Commons license
 named without a version, ``reserved`` or ``unstated``, and the term of each PDF
 with an arXiv record agrees with the license the record names. Each held PDF
 also has its transcription beside it, or the card's ``transcription`` key
-records why not. It writes nothing; the gate's ``library licenses`` leg runs it.
+records why not; in a node checkout, which converts nothing, a PDF with neither
+is a note, its transcription pending. It writes nothing; the gate's
+``library licenses`` leg runs it.
 """
 
 from __future__ import annotations
 
 import datetime as dt
 import json
+import os
 import pathlib
 import re
+import subprocess
 from typing import Any, Optional
 
 import tools.core.files
@@ -87,6 +91,10 @@ _ARXIV_DIR = '.arxiv'
 # the conversion sidecars inside a card folder, carrying the work's text under
 # the terms of the file they convert
 _SIDECARS = ('.convert', '.html', '.tex')
+# the variable the engine running a node exports into each step it launches,
+# naming the node's branch; the commit hook and the merge validation a step runs
+# inherit it, and only the node's own checkout has that branch checked out
+_NODE_BRANCH = 'NODE_BRANCH'
 # the two terms outside SPDX: all rights reserved, and no terms found
 _RESERVED = 'reserved'
 _UNSTATED = 'unstated'
@@ -203,9 +211,13 @@ def audit_library_licenses(
     from file name to reason in byte order for several. A held PDF with
     neither, a reason for a PDF that has its transcription or that the card
     does not hold, a reason outside the vocabulary and a key of the wrong
-    shape are findings too.
-    The notes name each ``reserved`` term whose arXiv record maps differently
-    and a missing library; the count summary ends them. Nothing is written.
+    shape are findings too. In a node checkout -- the checkout on the branch
+    that ``NODE_BRANCH`` names, which the engine running a node exports into
+    each of its steps -- a held PDF with neither is a note instead: the node
+    converts nothing, so its transcription is pending there.
+    The notes name each ``reserved`` term whose arXiv record maps differently,
+    each held PDF pending in a node checkout and a missing library; the count
+    summary ends them. Nothing is written.
 
     Raises:
         NotADirectoryError: If ``root`` is not a directory.
@@ -248,6 +260,8 @@ def audit_library_licenses(
     library = pathlib.Path(LIBRARY_DIR)
     if not (root / library).is_dir():
         notes.append(f'{library.as_posix()}/: no such folder, nothing to audit')
+    # a node's own checkout converts nothing, so a transcription is pending there
+    node_checkout = _node_checkout(root)
     # check each card's license against the files its folder holds
     cards = sorted(folder for folder, names in files.items() if _INDEX in names)
     held_count = 0
@@ -302,10 +316,11 @@ def audit_library_licenses(
             if (copy := f'{name.removesuffix(_PDF_SUFFIX)}{_PAGE_SUFFIX}') in names
             and _transcription(root / folder / copy)
         }
-        findings.extend(
-            f'{where}: {issue}'
-            for issue in _transcription_issues(metadata, pdfs, transcribed)
+        issues, remarks = _transcription_issues(
+            metadata, pdfs, transcribed, node_checkout=node_checkout
         )
+        findings.extend(f'{where}: {issue}' for issue in issues)
+        notes.extend(f'{where}: {remark}' for remark in remarks)
     notes.append(
         f'license-audit: {len(cards)} cards, {held_count} held files,'
         f' {len(findings)} findings, {len(notes)} notes'
@@ -422,6 +437,27 @@ def _targets(value: Any) -> bool:
         )
         and len(set(value)) == len(value)
     )
+
+
+def _node_checkout(root: pathlib.Path) -> bool:
+    """Return whether ``root`` is the checkout of the node whose step runs the audit.
+
+    The engine running a node exports ``NODE_BRANCH``, the node's branch, into
+    each step it launches, and the node's own checkout has that branch checked
+    out. A checkout on any other branch is no node's, whatever the variable
+    names: the clone a run lands in checks out the user node's branch, and a
+    user node runs no step.
+    """
+    branch = os.environ.get(_NODE_BRANCH)
+    if not branch:
+        return False
+    result = subprocess.run(
+        ['git', 'branch', '--show-current'],
+        cwd=root,
+        capture_output=True,
+        text=True,
+    )
+    return result.stdout.strip() == branch
 
 
 def _record(path: pathlib.Path) -> dict[str, Any]:
@@ -543,14 +579,18 @@ def _transcription_issues(
     metadata: dict[str, Any],
     pdfs: list[str],
     transcribed: set[str],
-) -> list[str]:
-    """Return one issue per defect in a card's transcriptions and their reasons.
+    *,
+    node_checkout: bool,
+) -> tuple[list[str], list[str]]:
+    """Return one issue per defect in a card's transcriptions, and the remarks beside them.
 
     ``pdfs`` names the card's held PDFs in byte order and ``transcribed`` those
     with their transcription beside them; the ``transcription`` key records a
-    reason for each of the others.
+    reason for each of the others. ``node_checkout`` makes a held PDF with
+    neither a remark, its transcription pending, rather than an issue.
     """
     issues: list[str] = []
+    remarks: list[str] = []
     value = metadata.get('transcription')
     # its shape: a scalar reason for a card holding one PDF, a mapping from file
     # name to reason for several, the keys in byte order; an empty key is a
@@ -588,15 +628,23 @@ def _transcription_issues(
             )
         if reason not in TRANSCRIPTION_REASONS:
             issues.append(f'transcription reason {reason!r}{at} is not one of {words}')
-    # each held PDF: its transcription, or a reason
+    # each held PDF: its transcription, or a reason, or in a node checkout, which
+    # converts nothing, its transcription pending
     for name in pdfs:
         if name not in transcribed and name not in reasons:
             copy = f'{name.removesuffix(_PDF_SUFFIX)}{_PAGE_SUFFIX}'
-            issues.append(
+            issue = (
                 f'held PDF {name} has neither its transcription {copy} nor a'
                 ' transcription reason'
             )
-    return issues
+            if node_checkout:
+                remarks.append(
+                    f'{issue}: pending in a node checkout, a finding in any other'
+                    ' checkout'
+                )
+            else:
+                issues.append(issue)
+    return issues, remarks
 
 
 def _valid_term(term: Any) -> bool:
