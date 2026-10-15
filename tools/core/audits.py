@@ -213,8 +213,9 @@ def audit_library_licenses(
     does not hold, a reason outside the vocabulary and a key of the wrong
     shape are findings too. In a node checkout -- the checkout on the branch
     that ``NODE_BRANCH`` names, which the engine running a node exports into
-    each of its steps -- a held PDF with neither is a note instead: the node
-    converts nothing, so its transcription is pending there.
+    each of its steps, or on a descendant's branch under it -- a held PDF with
+    neither is a note instead: the node converts nothing, so its transcription
+    is pending there.
     The notes name each ``reserved`` term whose arXiv record maps differently,
     each held PDF pending in a node checkout and a missing library; the count
     summary ends them. Nothing is written.
@@ -440,13 +441,15 @@ def _targets(value: Any) -> bool:
 
 
 def _node_checkout(root: pathlib.Path) -> bool:
-    """Return whether ``root`` is the checkout of the node whose step runs the audit.
+    """Return whether ``root`` is in the subtree of the node running the audit.
 
     The engine running a node exports ``NODE_BRANCH``, the node's branch, into
-    each step it launches, and the node's own checkout has that branch checked
-    out. A checkout on any other branch is no node's, whatever the variable
-    names: the clone a run lands in checks out the user node's branch, and a
-    user node runs no step.
+    each step it launches. The node's own checkout has that branch checked out,
+    and each descendant's checkout, where the node's step commits a child's
+    inputs, has a branch under it: that branch, a dot and the rest. A checkout
+    on any other branch is no node's, whatever the variable names: the clone a
+    run lands in checks out the user node's branch, an ancestor of every node,
+    and a user node runs no step.
     """
     branch = os.environ.get(_NODE_BRANCH)
     if not branch:
@@ -457,7 +460,8 @@ def _node_checkout(root: pathlib.Path) -> bool:
         capture_output=True,
         text=True,
     )
-    return result.stdout.strip() == branch
+    current = result.stdout.strip()
+    return current == branch or current.startswith(f'{branch}.')
 
 
 def _record(path: pathlib.Path) -> dict[str, Any]:
