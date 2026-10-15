@@ -24,7 +24,11 @@
       "**/evidence/**/util",
       "*/*_[12][0-9][0-9][0-9]_*.md",
       "*/*_[12][0-9][0-9][0-9].md",
+      "alexander_nd_density_multiplicative_structure_sets_integers/alexander_nd_density_multiplicative_structure_sets_integers.md",
+      "elliott_nd_problem_erdos_concerning_power_residue_sums/elliott_nd_problem_erdos_concerning_power_residue_sums.md",
       "garcia_tal_1999_dossier/official.md",
+      "graham_nd_conjecture_erdos_additive_number_theory/graham_nd_conjecture_erdos_additive_number_theory.md",
+      "schinzel_nd_reducibility_polynomials_covering_systems_congruences/schinzel_nd_reducibility_polynomials_covering_systems_congruences.md",
       "**/.convert/**"
     ]
   },
