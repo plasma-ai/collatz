@@ -340,12 +340,13 @@ card records. The gate's `library licenses` leg runs the same audit.
   keys in byte order, when it holds several. Other held files need no
   transcription; [[anatomy]] "Library cards" states the rule. In a node checkout
   a held PDF with neither is a note, not a finding: a node converts nothing, so
-  its transcription is pending there. A node checkout is the checkout whose
-  current branch is the one the `NODE_BRANCH` environment variable names; the
-  engine running a node exports it into each step it launches, so the commit
-  hook and the merge validation a step runs inherit it. Every other checkout,
-  the clone a run lands in among them, reports the finding whatever the variable
-  names.
+  its transcription is pending there. A node checkout is one whose current
+  branch is the one the `NODE_BRANCH` environment variable names, or a
+  descendant node's branch under it (that name, a dot and the rest), where a
+  node's step commits a child's inputs; the engine running a node exports the
+  variable into each step it launches, so the commit hook and the merge
+  validation a step runs inherit it. Every other checkout, the clone a run lands
+  in among them, reports the finding whatever the variable names.
 - **Vocabulary.** An SPDX license identifier as the SPDX list spells it, a
   single identifier with no space, `+` or parenthesis
   (`packaging.licenses.canonicalize_license_expression(term) == term`); a

@@ -1072,12 +1072,18 @@ def test_a_pdf_below_the_card_folder_needs_no_transcription(
     )
 
 
+@pytest.mark.parametrize(
+    argnames='checkout_branch',
+    argvalues=[_NODE_BRANCH, f'{_NODE_BRANCH}.child'],
+    ids=['the node', 'a descendant'],
+)
 def test_a_node_checkout_reports_a_missing_transcription_as_pending(
-    repository: pathlib.Path, monkeypatch: pytest.MonkeyPatch
+    repository: pathlib.Path, monkeypatch: pytest.MonkeyPatch, checkout_branch: str
 ) -> None:
     """Test that a held PDF without its transcription is a note, not a finding, in a node checkout."""
-    # the node's own checkout, on the branch its step's environment names
-    run_git(repository, 'switch', '-q', '-c', _NODE_BRANCH)
+    # the node's own checkout, on the branch its step's environment names, or a
+    # descendant's, where the node's step commits a child's inputs
+    run_git(repository, 'switch', '-q', '-c', checkout_branch)
     monkeypatch.setenv('NODE_BRANCH', _NODE_BRANCH)
     _card(repository, 'first', 'license: MIT', files=(_PDF,), transcribe=False)
     assert audit_library_licenses(repository) == (
@@ -1091,18 +1097,26 @@ def test_a_node_checkout_reports_a_missing_transcription_as_pending(
 
 
 @pytest.mark.parametrize(
-    argnames='node_branch',
-    argvalues=[None, _NODE_BRANCH],
-    ids=['no node', 'another branch'],
+    argnames=('node_branch', 'checkout_branch'),
+    argvalues=[
+        (None, None),
+        (_NODE_BRANCH, None),
+        (_NODE_BRANCH, f'{_NODE_BRANCH}_sibling'),
+    ],
+    ids=['no node', 'an ancestor', 'a branch sharing its prefix'],
 )
 def test_a_missing_transcription_is_a_finding_outside_a_node_checkout(
     repository: pathlib.Path,
     monkeypatch: pytest.MonkeyPatch,
     node_branch: Optional[str],
+    checkout_branch: Optional[str],
 ) -> None:
-    """Test that a held PDF without its transcription is a finding in a checkout off the node's branch."""
+    """Test that a held PDF without its transcription is a finding in a checkout off the node's subtree."""
     # an ordinary run names no node; a node's step run in another checkout,
-    # such as the clone its run lands in, names a branch that checkout is not on
+    # such as the clone its run lands in, on an ancestor's branch, or one whose
+    # branch only shares the node's name as a prefix, is no node's
+    if checkout_branch is not None:
+        run_git(repository, 'switch', '-q', '-c', checkout_branch)
     if node_branch is None:
         monkeypatch.delenv('NODE_BRANCH', raising=False)
     else:
