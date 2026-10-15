@@ -441,7 +441,7 @@ def _targets(value: Any) -> bool:
 
 
 def _node_checkout(root: pathlib.Path) -> bool:
-    """Return whether ``root`` is a checkout in the subtree of the node whose step runs the audit.
+    """Return whether ``root`` is in the subtree of the node running the audit.
 
     The engine running a node exports ``NODE_BRANCH``, the node's branch, into
     each step it launches. The node's own checkout has that branch checked out,
