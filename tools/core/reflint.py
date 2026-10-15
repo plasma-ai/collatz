@@ -687,6 +687,10 @@ def _lint_lean_manifest(root: pathlib.Path) -> tuple[list[str], list[str]]:
     return issues, notes
 
 
+#: an http or https URL: a path inside one is the web server's, never this
+#: machine's, while a file URL, a bare path or an image target stays local
+_WEB_URL = re.compile(r'https?://[^\s<>()\[\]"\'`]+')
+
 #: convention-8 patterns: machine-local homes and cross-world node paths.
 #: Each source is written so it never matches its own text (bracketed
 #: slashes), keeping this module clean under its own sweep.
@@ -760,8 +764,16 @@ def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
             continue  # binary
         text = raw.decode('utf-8', errors='replace')
         for number, line in enumerate(text.split('\n'), start=1):
+            web = [url.span() for url in _WEB_URL.finditer(line)]
             for label, pattern in _MACHINE_LOCAL_PATTERNS:
-                match = pattern.search(line)
+                match = next(
+                    (
+                        found
+                        for found in pattern.finditer(line)
+                        if not any(start <= found.start() < end for start, end in web)
+                    ),
+                    None,
+                )
                 if match:
                     issues.append(f'{name}:{number}: {label} {match.group(0)!r}')
                     break

@@ -841,6 +841,23 @@ def test_machine_local_references_are_findings_in_tracked_files(
         'Node estates live across their own directories; the harness',
         'manages them.',
     )
+    # a path inside an http or https URL is the web server's, not this
+    # machine's; a file URL and an absolute image target stay machine-local
+    web_home = 'http://home.example.org/ho' + 'me/someone/aliquot'
+    web_users = 'https://example.org/data/Use' + 'rs/list'
+    write_page(
+        repo / 'library' / 'cites.md',
+        '# cites',
+        '',
+        f'Tables at {web_home} and {web_users}.',
+    )
+    write_page(
+        repo / 'library' / 'local.md',
+        '# local',
+        '',
+        f'Opened as file://{home}/paper.pdf.',
+        f'![figure]({home}/figure.png)',
+    )
     _init_git(repo)
     report = lint_references(repo)
     findings = [i for i in report.issues if 'machine-local' in i or 'cross-world' in i]
@@ -848,6 +865,9 @@ def test_machine_local_references_are_findings_in_tracked_files(
     assert any('notes.md:4' in f and 'temp path' in f for f in findings)
     assert any('driver.py:1' in f and 'home path' in f for f in findings)
     assert not any('harness.md' in f for f in findings)
+    assert not any('cites.md' in f for f in findings)
+    assert any('local.md:3' in f and 'home path' in f for f in findings)
+    assert any('local.md:4' in f and 'home path' in f for f in findings)
 
 
 def test_unstaged_moves_and_new_pages_are_checked(repo: pathlib.Path) -> None:
