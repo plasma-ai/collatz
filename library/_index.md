@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-13T12:01:07Z
+updated: 2026-10-15T23:27:01Z
 ---
 
 # library
@@ -30,6 +30,12 @@ numbered 1.4 and cites the n > 30 result from Bilu–Hanrot–Voutier.
 [[adamczewski_faverjon_2020_multivariate_mahler/_index|adamczewski_faverjon_2020_multivariate_mahler/]]: Multivariate Mahler methods with an explicit main-paper/addendum version seam.
 
 [[adamczewski_faverjon_2023_nishioka/_index|adamczewski_faverjon_2023_nishioka/]]: Regular-point transcendence-degree transfer and homogeneous relation lifting.
+
+[[agrawal_et_al_2025_more_sum_product_problem_integers_few_prime_factors/_index|agrawal_et_al_2025_more_sum_product_problem_integers_few_prime_factors/]]: Proves sum-product growth |A|^(12/7-o(1)) for finite integer sets whose
+elements have boundedly many prime factors, and near-quadratic A+AA growth
+for such rational sets, via low-rank multiplicative covers, a quoted
+quantitative S-unit count and higher additive energies. Indirect S-unit
+context for the cycle question.
 
 [[akiyama_frougny_sakarovitch_2008/_index|akiyama_frougny_sakarovitch_2008/]]: Akiyama–Frougny–Sakarovitch (2008): the p/q number system of the modified
 division algorithm. Every non-negative integer has a unique finite
@@ -315,6 +321,18 @@ claims checked with its setup: the exponents enter through one
 logarithm, matching the lead's shape and not the mixed_exponent
 route's log A log K. Proofs unread.
 
+[[cilleruelo_2011_concentration_points_two_three_dimensional_modular/_index|cilleruelo_2011_concentration_points_two_three_dimensional_modular/]]: Bounds the points of xy = lambda and xyz = lambda mod a large prime p in
+boxes of side M, M^{o(1)} once M < p^{1/4} and M << p^{1/8} respectively;
+Corollaries 3 and 4 bound the points of the exponential curve y = a g^x
+mod p in short boxes. Context for the corpus's subgroup-interval counts on
+the exponential-sums shelf.
+
+[[cochrane_2026_mixed_incomplete_character_sums_rational_functions/_index|cochrane_2026_mixed_incomplete_character_sums_rational_functions/]]: Bounds mixed sums of chi(f(n)) e(g(n)/q) over an interval of length N, f and
+g rational functions, for moduli q that may be N^(1-epsilon)-smooth,
+strengthening Graham-Ringrose. Context for the sums modulo 3^n of the
+divergence area: its interval bounds exclude prime-power moduli and
+exponential phases.
+
 [[collatz|collatz]]: Source interfaces for the 3x+1 problem: map conventions, established
 conclusions, arithmetic bridge questions, and guides to thematic reading.
 
@@ -371,6 +389,12 @@ condition (B) (every Sturmian subshift does), every locally constant
 SL(2,R) cocycle is uniform — Lyapunov exponents exist as genuine uniform
 limits.
 
+[[daryxx_2026_erdos_problem_10_grechuk_partial_result/_index|daryxx_2026_erdos_problem_10_grechuk_partial_result/]]: Infinitely many even integers are not a prime plus at most three powers of
+2, by a parity bridge from Crocker's 1971 covering-congruence construction,
+with a Lean 4 file that Conjectures.io's kernel accepted and the library has
+not built. Context for representations by powers of 2 and an example of a
+covering-congruence exclusion carried into Lean.
+
 [[davenport_1980_multiplicative_number_theory/_index|davenport_1980_multiplicative_number_theory/]]: Davenport, second edition: Dirichlet characters and distribution estimates.
 
 [[ddamulira_luca_rakotomalala_2017_matveev_carrier/_index|ddamulira_luca_rakotomalala_2017_matveev_carrier/]]: Ddamulira–Luca–Rakotomalala (arXiv:1707.07229v1): all integers with two
@@ -379,6 +403,12 @@ log|Λ| > −1.4·30^{l+3} l^{4.5} d_L² (1 + log d_L)(1 + log D) A_1 ··· A_l
 Λ = ∏ η_i^{d_i} − 1 over a real field L, with the A_j called positive
 integers -- the frozen quotation carrier of L591's archimedean leg, checked
 here against the carrier only.
+
+[[de_mathan_1980_numbers_contravening_condition_density_modulo_1/_index|de_mathan_1980_numbers_contravening_condition_density_modulo_1/]]: de Mathan (1980): for positive reals q_n with q_(n+1)/q_n >= lambda > 1 and
+any interval, the x in it with (q_n x) not dense mod 1 form a set of
+Hausdorff dimension 1, from a theorem on monotonic phi_n with bounded
+derivative ratios; independent of Pollington. Context for the fractional
+parts of x (3/2)^n in Mahler's 3/2 problem.
 
 [[de_mol_2008_tag_systems_collatz/_index|de_mol_2008_tag_systems_collatz/]]: De Mol (2008), 22 October 2007 manuscript: Theorem 2.1's three-symbol
 tag construction, shortcut-valued displays, step counts and reachability
@@ -419,6 +449,12 @@ Wang's theorem as a special case.
 
 [[diophantine_s_unit|diophantine_s_unit]]: S-unit equations, multiplicative groups, gcd estimates, and height methods,
 with foundational reading and growing-parameter transfer questions.
+
+[[diskin_samotij_2025_isoperimetry_product_graphs/_index|diskin_samotij_2025_isoperimetry_product_graphs/]]: Diskin–Samotij (2025): an edge-isoperimetric inequality for Cartesian
+products of finite graphs through convex minorants of the factors'
+isoperimetric profiles, with explicit Hamming, grid, torus and
+regular-product bounds. Remote background for the Følner boundary
+arguments of the amenability sources behind the L526 leads.
 
 [[dubickas_2006_fractional_parts_lacunary/_index|dubickas_2006_fractional_parts_lacunary/]]: Avoidance for lacunary real frequencies with a chosen multiplier and a fixed shift.
 
@@ -477,6 +513,23 @@ conjecture (Proposition 6); the corpus cites these by the arXiv v1
 labels 2.2, 3.2 and 2.6.
 
 [[elsenhans_2025_billion_digit_verification/_index|elsenhans_2025_billion_digit_verification/]]: Fast affine block composition for huge random starting integers; no exhaustive interval claim.
+
+[[erdos_1961_representation_large_integers_as_sums_distinct/_index|erdos_1961_representation_large_integers_as_sums_distinct/]]: Erdős (1961): a sequence with A(x) > C x^((sqrt 5 - 1)/2) whose sums of
+distinct terms meet every arithmetic progression represents every large
+integer as such a sum; the introduction sets it beside Cassels's theorems
+and Birch's on sums of distinct u^k v^l. Remote context for the corpus's
+sums of distinct numbers 2^e 3^i.
+
+[[erdos_1979_unconventional_problems_number_theory_math_mag/_index|erdos_1979_unconventional_problems_number_theory_math_mag/]]: Erdős's Mathematics Magazine list of twelve problems, among them barriers
+for the number of prime factors, gaps between squarefree numbers, least
+common multiples of blocks of consecutive integers and x^x y^y = z^z; item 1
+poses the conjecture that 2^k is not a sum of distinct powers of 3 for
+k > 8, the ternary-digit flagship of the divergence area's pre-test lead.
+
+[[erdos_1996_d_complete_sequences_integers/_index|erdos_1996_d_complete_sequences_integers/]]: Every positive integer is a sum of numbers 2^a 3^b no one of which divides
+another; no other coprime pair of bases has this property, and several
+triples of primes do. Context for the cycle numerator rho of L2's cycle
+equation, whose terms 3^(k-i) 2^(q_i) form such a divisibility antichain.
 
 [[erdos_jabotinsky_1960_analytic_iteration/_index|erdos_jabotinsky_1960_analytic_iteration/]]: Erdos-Jabotinsky (1960): when a power series z + f_2 z^2 + ... (multiplier
 1 at its fixed point 0) admits complete analytic iterates.
@@ -539,6 +592,12 @@ lead.
 nondegenerate solutions of linear equations in n variables from a
 multiplicative group of finite rank.
 
+[[fan_2026_strongly_complete_sets_conjecture_erdos/_index|fan_2026_strongly_complete_sets_conjecture_erdos/]]: A set of positive integers with divergent sums of distances to integers
+and at least five elements in every dyadic interval is strongly complete
+(Corollary 1.2); Remark 4.2 shows the threshold two would give Hegyvári's
+conjecture on the floors of 2^k alpha and 2^k beta. Context for the integer
+parts of x alpha^n and the doubling map behind Mahler's 3/2 problem.
+
 [[fatou_1906_series_trigonometriques/_index|fatou_1906_series_trigonometriques/]]: Fatou (1906): the Acta Mathematica memoir whose pages 368-371 show that a
 power series with integer coefficients representing a rational function has
 a denominator with constant term 1, the normalization L172 cites.
@@ -568,6 +627,18 @@ maps, held as the journal PDF.
 with multiplicity and interpolation determinants; Corollary 2.3 is the
 real-pair bound read at (2, 3) by L413's two-log lead.
 
+[[graham_1971_sums_integers_taken_fixed_sequence/_index|graham_1971_sums_integers_taken_fixed_sequence/]]: Graham's 1971 survey of sums of distinct terms from a fixed sequence of
+positive integers, from Sprague's complete sequences through Birch, Cassels,
+Erdős and Folkman to the thresholds of completeness, closing with twelve open
+questions, among them whether the floors of 2^n α and 2^n β are complete.
+Context for the floor sequences of Mahler's 3/2 problem; it proves nothing.
+
+[[granville_pappalardi_2026_two_dimensional_covering_systems/_index|granville_pappalardi_2026_two_dimensional_covering_systems/]]: For a prime p not dividing ab, the pairs (m, n) with p | a^m - b^n are the
+nonnegative points of one congruence lattice modulo lcm(ord_p a, ord_p b);
+for coprime a, b a square-free modulus prime to ab shares a factor with
+every a^m - b^n exactly when these lattices cover Z^2, conjectured to be
+the only obstruction to prime values. At (2, 3) this is L73's lattice.
+
 [[greenfeld_moreira_zelmanov_2024/_index|greenfeld_moreira_zelmanov_2024/]]: Greenfeld-Moreira-Zelmanov, arXiv:2408.03403 (v1 2024, v2 2025;
 accepted in J. Eur. Math. Soc.): every
 non-decreasing f with f(n) >= n + 1 and f(2n) <= f(n)^2 is
@@ -586,6 +657,12 @@ open problems, amenability and non-amenability results for Thompson-type
 and finitely presented groups, and the recognition of polycyclic groups up
 to quasi-isometry, carded for the routes that read residue-class-wise affine
 maps and their groups.
+
+[[guy_2004_unsolved_problems_number_theory/_index|guy_2004_unsolved_problems_number_theory/]]: Guy's problem book, third edition: 190 short problem essays in six parts
+(primes, divisibility, additive number theory, Diophantine equations,
+sequences of integers, none of the above) stating results and conjectures,
+mostly with references and without proofs. Section E16 surveys the 3x+1
+problem as of 2004; a survey reference for the Collatz conjecture.
 
 [[gyory_yu_2006_s_unit_decomposable_form_bounds/_index|gyory_yu_2006_s_unit_decomposable_form_bounds/]]: Győry–Yu (2006), Acta Arith. 123: completely explicit effective height
 bounds for the solutions of S-unit equations in two unknowns (Theorems
@@ -658,6 +735,18 @@ and growth of the convergents), Theorem 17 (convergents are best
 approximations of the second kind) and Theorem 19 (Legendre's
 criterion), read on the page images of the 1964 copy; no proof
 verified.
+
+[[kitamura_2026_lean_proof_erdos_problem_354_ii/_index|kitamura_2026_lean_proof_erdos_problem_354_ii/]]: A Lean 4 proof, published on GitHub in September 2026 and not reviewed,
+that for gamma = sqrt(phi), phi the golden ratio, every floor sequence
+floor(u gamma^n) with u > 0 is complete; it settles the formal-conjectures
+catalog's existential statement erdos_354.parts.ii, a disputed reading.
+Context for the floor sequences x alpha^n of Mahler's 3/2 problem.
+
+[[klarner_1974_arithmetic_properties_certain_recursively_defined_sets/_index|klarner_1974_arithmetic_properties_certain_recursively_defined_sets/]]: Klarner–Rado (1974): closures of sets of positive integers under linear
+operations; with a positive constant term and coprime coefficients the
+closure of a finite union of arithmetic progressions is again one, and
+Erdős's Theorem 8 gives density zero when sum m_i^(-sigma) < 1 for some
+sigma < 1. Context for the affine-semigroup form of the 3x+1 problem.
 
 [[knight_2026_high_cycles/_index|knight_2026_high_cycles/]]: Knight (HAL v1, 2023): the high-cycle statement, fixed-(k, x)
 definitions, and the trivial-cycle boundary at (k, x) = (2, 1).
@@ -773,6 +862,12 @@ role as part I.
 [[lagarias_2009_ternary_expansions_powers_2/_index|lagarias_2009_ternary_expansions_powers_2/]]: Uniform digit-omission bounds for 3-adic doubling; at-least-k-hit and infinite-hit sets distinguished.
 
 [[lagarias_2010_overview/_index|lagarias_2010_overview/]]: Lagarias 2010 overview, deposited in 2021; map conventions and historical orientation.
+
+[[lagarias_2016_erdos_klarner_3x1_problem/_index|lagarias_2016_erdos_klarner_3x1_problem/]]: Lagarias's history of Klarner, Rado and Erdős on orbits of semigroups of
+integer affine maps: Erdős's orbit-size bound (Theorem 3), a reconstructed
+proof that the orbit of 1 under 2x+1, 3x+1 and 6x+1 has density zero
+(Theorem 6), and the 3x+1 conjecture restated as an affine-semigroup orbit
+statement. Historical context beside the held Lagarias surveys.
 
 [[lagarias_soundararajan_2006_benford/_index|lagarias_soundararajan_2006_benford/]]: Quantitative discrepancy for most finite shortcut-orbit prefixes, with the seed-size constraint explicit.
 
@@ -924,6 +1019,12 @@ complexity theorem is cited to the 1938 paper, not printed here.
 cycles and divergent trajectories as fixed-point classes, with an index
 bound on the number of cycles.
 
+[[nguyendang_2026_sequence_gcd_n_1_b_n/_index|nguyendang_2026_sequence_gcd_n_1_b_n/]]: For integers a, b >= 2, gcd(a^n-1, b^n-1) satisfies a linear recurrence
+only when a and b are multiplicatively dependent; a prime p not dividing ab
+divides it exactly when lcm(ord_p(a), ord_p(b)) divides n, and bad prime
+indices are recast through primes with ord_p(a) = ord_p(b). Context at
+(a, b) = (2, 3) for the cycle area's divisor lattice and gcd-bound door.
+
 [[nishioka_1996_algebraic_independence_mahler_values/_index|nishioka_1996_algebraic_independence_mahler_values/]]: Kumiko Nishioka (1996), Tohoku Math. J. 48, 51–70: algebraic
 independence of Mahler functions in several variables, solutions of
 f(z) = A f(Ωz) + b(z) under a monomial map z ↦ Ωz (Theorems 3–5),
@@ -966,6 +1067,12 @@ bit operations, L the explicit input length; exact rational values and
 globally optimal positional strategies, fixed and minimum energy credits,
 and tropical feasibility within the same bound. Unrefereed release
 preprint; claims checked, proofs not verified.
+
+[[openai_2026_dyadic_case_erdos_similarity_conjecture/_index|openai_2026_dyadic_case_erdos_similarity_conjecture/]]: An unrefereed release manuscript claiming that for every eta in (0,1) a
+compact subset of [0,1] of measure above 1-eta contains no affine copy
+x+s{2^-n}, s != 0, built from random periodic hitting sets on dyadic grids.
+Indirect context for Mahler's 3/2 problem and the lacunary-avoidance cards;
+claims checked, proofs not verified.
 
 [[openai_2026_entropy_rate_dimension_formula_self_similar_measures/_index|openai_2026_entropy_rate_dimension_formula_self_similar_measures/]]: Claims dim_H mu = min{1, h_RW/chi} for every finite self-similar measure
 on the real line: signed unequal ratios, repeated maps and exact overlaps
@@ -1102,6 +1209,18 @@ integer greedily in the convergent denominators of a positive irrational
 and the carry rule are stated only in the carrier, Allouche-Shallit's
 Theorem 3.9.1. PDF read; expansion and digit bound claims checked.
 
+[[ostrowski_1927_mathematische_miszellen/_index|ostrowski_1927_mathematische_miszellen/]]: Extends Hecke's bounded-remainder theorem for the fractional parts of
+n alpha to translated intervals: for real alpha and a nonzero integer nu,
+every half-open interval modulo 1 of length R(nu alpha) has discrepancy
+below |nu| at every x. The sufficiency half of Kesten's 1966 criterion;
+context for the corpus's walled and dead bounded-remainder routes.
+
+[[ostrowski_1930_mathematische_miszellen/_index|ostrowski_1930_mathematische_miszellen/]]: Reproves that an interval of length R(nu alpha), nu a nonzero integer, has
+discrepancy below |nu| for every real alpha (Satz I), and rederives the
+bound O(x^(1-1/r)) for every interval when alpha has approximation type
+r > 1. Bounded-remainder context for the rotation by log2(3), where L328's
+effective irrationality measure meets the hypothesis of the second bound.
+
 [[palojarvi_seppala_2022_padic_linear_form/_index|palojarvi_seppala_2022_padic_linear_form/]]: Palojarvi-Seppala (2022): explicit lower bound for the p-adic absolute
 value of a linear form in p-adic logarithms of rational numbers, by Pade
 approximation -- a carded candidate for p-adic caps, consumed by no claim.
@@ -1115,6 +1234,12 @@ ones; the dlog trichotomy route consumes its display (8),
 ν_p(log_p ξ) = ν_p(ξ − 1) for |ξ − 1|_p < p^(−1/(p−1)), and its
 Theorem 2, a quotation of Bugeaud–Laurent's Corollary 1. The journal
 numbering is unverified.
+
+[[pollington_1979_density_sequence_n_k_xi/_index|pollington_1979_density_sequence_n_k_xi/]]: Pollington (1979): for positive t_n with t_(n+1)/t_n >= alpha > 1 and each
+s_0 < 1, a set of multipliers xi of Hausdorff dimension at least s_0 has
+every fractional part {t_k xi} in [beta, 1 - beta] for some positive
+beta = beta(alpha, s_0); independent of de Mathan. Context for the
+confinement of the fractional parts of xi (3/2)^n in Mahler's 3/2 problem.
 
 [[probability|probability]]: Probability foundations for mixing, tree models, large deviations, and
 perturbations, with explicit deterministic transfer questions.
@@ -1177,6 +1302,12 @@ of exponent θ = (s/s_v) M/(M − γ(M − 1)) under the window
 γ < M/(M − 1) (5), M from (6)–(7) (Theorem 1, page 142); the SV 2007
 print of L527's vw_measure_dividend route. PDF read; Theorem 1 claims
 checked, proof unread.
+
+[[saye_2022_two_conjectures_concerning_ternary_digits_powers/_index|saye_2022_two_conjectures_concerning_ternary_digits_powers/]]: A computer search over the trailing ternary digits of 2^n finds no
+counterexample with n <= 2·3^45 to Erdős's conjecture (no digit 2 only for
+n = 0, 2, 8) or Sloane's (no digit 0 only for n = 0 to 4 and 15). A
+published finite check beside the corpus's own ternary-digit calibration
+table and Lagarias's 3-adic omission bounds; it proves neither conjecture.
 
 [[schinzel_1967_two_theorems_gelfond/_index|schinzel_1967_two_theorems_gelfond/]]: Schinzel: explicit archimedean and p-adic logarithm estimates and applications.
 
@@ -1250,6 +1381,12 @@ variables mod 3^n.
 
 [[terras_1976_stopping_time_problem/_index|terras_1976_stopping_time_problem/]]: Terras (1976): the stopping time has a limiting distribution F with F(k) ->
 0 -- almost every n stops; the parity-vector engine's founding paper.
+
+[[tijdeman_1973_integers_many_small_prime_factors/_index|tijdeman_1973_integers_many_small_prime_factors/]]: Tijdeman (1973): Gelfond–Baker gap estimates for integers composed of a
+fixed finite set of primes, b - a > a/(log a)^C with C effective in the
+largest prime and nearly sharp, with explicit thresholds. The primary
+source of the gap theorem de Weger quotes, which the bounded-type hop
+ceiling route applies as its per-hop depth ceiling.
 
 [[tijdeman_wang_1988_sums_products_prime_powers/_index|tijdeman_wang_1988_sums_products_prime_powers/]]: Tijdeman–Wang: bounded representations by prime-power products.
 
