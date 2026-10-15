@@ -338,7 +338,14 @@ card records. The gate's `library licenses` leg runs the same audit.
   when every held PDF has its transcription, a scalar reason when the card holds
   one PDF, and a mapping from each untranscribed PDF's file name to its reason,
   keys in byte order, when it holds several. Other held files need no
-  transcription; [[anatomy]] "Library cards" states the rule.
+  transcription; [[anatomy]] "Library cards" states the rule. In a node checkout
+  a held PDF with neither is a note, not a finding: a node converts nothing, so
+  its transcription is pending there. A node checkout is the checkout whose
+  current branch is the one the `NODE_BRANCH` environment variable names; the
+  engine running a node exports it into each step it launches, so the commit
+  hook and the merge validation a step runs inherit it. Every other checkout,
+  the clone a run lands in among them, reports the finding whatever the variable
+  names.
 - **Vocabulary.** An SPDX license identifier as the SPDX list spells it, a
   single identifier with no space, `+` or parenthesis
   (`packaging.licenses.canonicalize_license_expression(term) == term`); a
@@ -366,11 +373,11 @@ card records. The gate's `library licenses` leg runs the same audit.
   file, or the sidecars beside none, under a term that is not an open license,
   under the holding policy; the term of a PDF disagreeing with its arXiv record;
   a record URL with no mapping; a held PDF with neither its transcription nor a
-  transcription reason; a reason for a PDF that has its transcription, for a
-  file that is not a held PDF or on a card holding no PDF; a reason outside the
-  vocabulary; a `transcription` mapping for one PDF, a scalar for several, or
-  keys out of byte order; frontmatter missing or invalid, a duplicate key
-  included, which ends that card's checks.
+  transcription reason, outside a node checkout; a reason for a PDF that has its
+  transcription, for a file that is not a held PDF or on a card holding no PDF;
+  a reason outside the vocabulary; a `transcription` mapping for one PDF, a
+  scalar for several, or keys out of byte order; frontmatter missing or invalid,
+  a duplicate key included, which ends that card's checks.
 - **Output.** Streams follow the convention above. Each finding prints on its
   own line on stdout as `<path>: <message>`; the notes and the summary
   `license-audit: N cards, H held files, F findings, M notes` print on stderr;

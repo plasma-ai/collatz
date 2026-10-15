@@ -560,7 +560,10 @@ def license_audit(app: typer.Typer) -> typer.Typer:
         `transcription` key (`book`, `terms` or `unreadable`), a reason
         that does not fit, or frontmatter that is missing or invalid.
         `reserved` terms whose arXiv record maps differently are notes,
-        as is a missing `library/`. Nothing is written.
+        as are a missing `library/` and, in a node checkout (the
+        checkout on the branch the `NODE_BRANCH` environment variable
+        names), a held PDF with neither its transcription nor a reason,
+        its transcription pending there. Nothing is written.
 
         The gate's `library licenses` leg runs the same audit; no hook or
         merge step runs this command. Scripts should branch on the exit
