@@ -851,6 +851,22 @@ def test_machine_local_references_are_findings_in_tracked_files(
         '',
         f'Tables at {web_home} and {web_users}.',
     )
+    printed = '/ho' + 'me/finn/traps.png'
+    source = (
+        repo
+        / 'library'
+        / 'lidbetter_2023_improved_bound_gerver_ramsey_collinearity_problem'
+    )
+    write_page(
+        source / 'printed.md',
+        '# printed',
+        '',
+        f'`DrawTrapezoids double 343 {printed} --recursive`.',
+        f'Saved from {home}/traps.png.',
+    )
+    write_page(
+        repo / 'library' / 'elsewhere.md', '# elsewhere', '', f'Run with {printed}.'
+    )
     write_page(
         repo / 'library' / 'local.md',
         '# local',
@@ -868,6 +884,11 @@ def test_machine_local_references_are_findings_in_tracked_files(
     assert not any('cites.md' in f for f in findings)
     assert any('local.md:3' in f and 'home path' in f for f in findings)
     assert any('local.md:4' in f and 'home path' in f for f in findings)
+    # a registered path a source prints passes in that source's folder only,
+    # and any other machine-local path in its files is still a finding
+    assert not any('printed.md:3' in f for f in findings)
+    assert any('printed.md:4' in f and 'home path' in f for f in findings)
+    assert any('elsewhere.md:3' in f and 'home path' in f for f in findings)
 
 
 def test_unstaged_moves_and_new_pages_are_checked(repo: pathlib.Path) -> None:

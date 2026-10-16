@@ -691,6 +691,17 @@ def _lint_lean_manifest(root: pathlib.Path) -> tuple[list[str], list[str]]:
 #: machine's, while a file URL, a bare path or an image target stays local
 _WEB_URL = re.compile(r'https?://[^\s<>()\[\]"\'`]+')
 
+#: a machine-local path that a held source prints in its own text, kept as
+#: printed by its transcription and its sidecars: the source's folder and the
+#: printed string, which passes only in files under that folder (the converter
+#: names some of them by content hash); any other match there is a finding
+_PRINTED_LOCAL_PATHS = (
+    (
+        'library/lidbetter_2023_improved_bound_gerver_ramsey_collinearity_problem/',
+        '/home' + '/finn/traps.png',
+    ),
+)
+
 #: convention-8 patterns: machine-local homes and cross-world node paths.
 #: Each source is written so it never matches its own text (bracketed
 #: slashes), keeping this module clean under its own sweep.
@@ -764,13 +775,20 @@ def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
             continue  # binary
         text = raw.decode('utf-8', errors='replace')
         for number, line in enumerate(text.split('\n'), start=1):
-            web = [url.span() for url in _WEB_URL.finditer(line)]
+            passed = [url.span() for url in _WEB_URL.finditer(line)] + [
+                printed.span()
+                for folder, text in _PRINTED_LOCAL_PATHS
+                if name.startswith(folder)
+                for printed in re.finditer(re.escape(text), line)
+            ]
             for label, pattern in _MACHINE_LOCAL_PATTERNS:
                 match = next(
                     (
                         found
                         for found in pattern.finditer(line)
-                        if not any(start <= found.start() < end for start, end in web)
+                        if not any(
+                            start <= found.start() < end for start, end in passed
+                        )
                     ),
                     None,
                 )
