@@ -51,7 +51,8 @@ erdosproblems.com pages state no terms; the term is unstated. The capture
 erdosproblems.com pages state no terms; the term is unstated. The capture
 `proof_claims_20260917.html.gz` (the page titled "Erdős Problems", snapshotted
 2026-09-17) contains no copyright, license or terms line, and the same
-erdosproblems.com pages state no terms; the term is unstated.
+erdosproblems.com pages state no terms; the term is unstated. A capture has no
+transcription in this library, which transcribes held PDFs only.
 
 **Compilation scope.** The reformulation is a complete elementary
 identity, checked here. Everything else in this unit is a dated record of
