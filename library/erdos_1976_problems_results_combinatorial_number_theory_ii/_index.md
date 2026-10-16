@@ -1,0 +1,159 @@
+---
+name: erdos_1976_problems_results_combinatorial_number_theory_ii
+title: "Erdős (1976): Problems and results on combinatorial number theory II"
+desc: |
+  Problem survey from Erdős's 1974 Bombay lecture stating Cohen's question on
+  monochromatic progressions of difference d and length F(d) under a two-class
+  split of the integers, with Erdős's bound F(d) < cd and the announced
+  Petruska–Szemerédi improvement, and the multilinear-expression question,
+  beside covering systems, integers not of the form 2^k + p, Sidon and
+  primitive sequences. Context one step removed, near Tao's discrepancy
+  theorem and residue-class covering questions.
+tags: []
+sources: []
+license: unstated
+created: 2026-09-19T01:00:00Z
+updated: 2026-10-16T00:44:01Z
+---
+
+# Erdős (1976): Problems and results on combinatorial number theory II
+
+[[_index|..]]
+
+[[erdos_1976_problems_results_combinatorial_number_theory_ii/problem_p289|problem_p289]]: Erdős's 1976 statement of Cohen's question, a function F(d) such that every
+two-class split of the integers has, for infinitely many d, a progression of
+difference d and length F(d) in one class, with his bound F(d) < cd and the
+announced Petruska–Szemerédi bound F(d) < cd^{1/2}.
+
+[[erdos_1976_problems_results_combinatorial_number_theory_ii/problem_p290|problem_p290]]: Erdős's 1976 question whether every two-class split of the integers (or
+reals) has an infinite sequence all of whose multilinear expressions lie in
+one class, his much weaker conjecture for r integers with their pairwise sums
+and products, and Graham's computer result for x, y, x+y, xy up to 252.
+
+***
+
+P. Erdős, *Problems and results on combinatorial number theory II*, J. Indian
+Math. Soc. (N.S.) **40** (1976), 285--298. Received April 25, 1975; a
+footnote to the title records that the paper is the text of Erdős's lecture to
+the Indian Mathematical Society's annual meeting (Powai, Bombay, December
+1974).
+
+This is the paper Beck's reference [2] names as the source of Cohen's
+question (see
+[[beck_1980_remark_concerning_arithmetic_progressions/_index|beck_1980_remark_concerning_arithmetic_progressions]]).
+It is a different paper from the Number Theory Day survey of 1977 with
+the neighboring title "Problems and results on combinatorial number theory
+III"
+([[erdos_1977_problems_results_combinatorial_number_theory_iii/_index|erdos_1977_problems_results_combinatorial_number_theory_iii]]);
+the scan's file name carried that paper's year, and its OCR text layer
+reads the title's "II" with its footnote mark as "III".
+
+The copy read for this card is a scan of the fourteen printed pages (physical
+PDF p. $n$ is printed p. $284+n$) with an OCR text layer that garbles the
+displayed formulas and some words; the statements below were read on the page
+images of pp. 285, 289 and 290, and the section list was compared with the
+page images of all fourteen pages. The scan is dated 2026-09-05 and is 1,437,437
+bytes; its download URL was not recorded, and it was labeled as the 1977 paper.
+No notice is printed in the file (none of its fourteen scanned pages
+carries a copyright or license line; the first and last were read in full); the
+download URL was not recorded, so no hosting site's terms could be checked, and
+the journal issue has no online publisher page; the term is unstated.
+
+Read status: claims checked for the Cohen passage (pp. 289--290) and the
+passage on multilinear expressions (p. 290), read clause by clause on the
+page images together with the title page; the section list below was
+compared with the page images, and the rest of the paper is otherwise
+unread.
+
+Result pages:
+[[erdos_1976_problems_results_combinatorial_number_theory_ii/problem_p289|Section 2 problem, pp. 289--290]]
+(Cohen's question on monochromatic progressions of difference $d$) and
+[[erdos_1976_problems_results_combinatorial_number_theory_ii/problem_p290|Section 2 problems, p. 290]]
+(the multilinear question, the weaker pairwise conjecture and Graham's
+computation up to $252$). The survey poses many further problems in
+Sections 1--6; only these passages are recorded here.
+
+## Contents
+
+- Introduction (pp. 285--286): Erdős refers to his 1973 survey of the same
+  title, "Problems and results on combinatorial number theory", as I,
+  avoiding overlap with it except where its problems have seen progress, and
+  lists, as II--XI, papers, books and conference proceedings where related
+  problems and further literature can be found.
+- Section 1 (pp. 286--288): $r_k(n)$, the Erdős--Turán conjecture
+  $r_k(n)=o(n)$ with Szemerédi's proof announced for Acta Arithmetica, the
+  Behrend--Roth bounds for $k=3$, van der Waerden's function $f(k)$, and a
+  density version of the Gallai--Witt theorem (Ajtai--Szemerédi for the
+  isosceles right triangle, Szemerédi for the square).
+- Section 2 (pp. 288--290): the conjecture that a sequence with
+  divergent reciprocal sum contains $k$-term progressions for every $k$, its
+  finite forms $g_k(n)$ and $G(k)$ with $G(k)>\frac12\log f(k)$ (Gerver's
+  $G(k)\ge(1+o(1))k\log k$ added in proof), $h_k(n)$ for three-term
+  progressions without $k$-term ones, then Cohen's problem (below), Hindman's
+  theorem with Baumgartner's shorter proof, the multilinear extension, and
+  Graham's computation that any two-class split of the integers up to $252$
+  has $x,y,x+y,xy$ in one class, failing for $251$.
+- Section 3 (pp. 291--293): covering systems with least modulus $n_1$
+  arbitrarily large (Choi's record $n_1=20$), $g(t)$, exact covering systems
+  (Mirsky--Newman, the Herzog--Schönheim question), integers not of the form
+  $2^k+p$, Gallagher's and Linnik's results, $2^k+Q$ with $Q$ squarefree, and
+  Cohen--Selfridge on sums and differences of two prime powers.
+- Section 4 (pp. 293--294): Sidon $B_2$ sequences, $\max B_2(x)=x^{1/2}+O(1)$
+  conjectured, Szemerédi's result printed as $B_2(x)=x^{1/2}+0(x^{1/4})$ (the
+  same 0 means $O$ in the conjecture and $o$ in the Erdős--Turán lower bound
+  $(1+o(1))x^{1/2}$), and the question whether an infinite $B_2$ sequence can
+  have $a_k/k^3\to0$.
+- Section 5 (pp. 295--296): primitive sequences, then extremal problems on
+  $B_2$ and $B_\infty$ sequences (all subset sums distinct) and on sequences
+  in which no term is a sum of distinct other terms.
+- Section 6 (pp. 296--298): miscellaneous problems.
+
+## The Cohen passage (pp. 289--290)
+
+The passage runs from the foot of p. 289 to the head of p. 290 (PDF
+pp. 5--6, page images). Erdős calls it an old problem of Cohen and states it
+as: "Determine or estimate a function $F(d)$ so that if we split the integers
+into two classes at least one class contains, for infinitely many values of
+$d$, an arithmetic progression of difference $d$ and length $F(d)$" (p. 289).
+He adds in parentheses that the 1973 survey (I, p. 121) states the problem
+incorrectly. He then records his own bound $F(d)<cd$ and announces that
+Petruska and Szemerédi had improved it to $F(d)<cd^{1/2}$, were sure their
+proof would give $F(d)=O(d^\varepsilon)$, and would publish soon. On the
+other side he knows of no explicit lower bound: van der Waerden's theorem
+gives $F(d)\to\infty$, and he says the true order of $F(d)$ may be very hard
+to determine. No proof or reference is given for $F(d)<cd$ here (the 1973
+survey's p. 121 gives the quadratic-irrationality coloring), and the
+Petruska--Szemerédi result is announced, not cited.
+
+## Compiled scope
+
+Only the Cohen passage and the multilinear passage were checked clause by
+clause; the section list was compared with the page images. Nothing here is
+independently reviewed.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context one step removed, not a consumed result; only the two
+Section 2 passages were read clause by clause. Cohen's question asks how long
+a monochromatic progression of difference $d$ must be, for infinitely many
+$d$, in every two-class split of the integers. It sits near
+[[tao_2016_erdos_discrepancy/_index|Tao's discrepancy theorem]], whose card
+reads two-colorings of time indices, Collatz parity words among them, against
+sums along homogeneous progressions. Like Tao's theorem, the question asks
+what every coloring must contain, so an answer would apply to an orbit's
+parity word only as it applies to any other word; the reported upper bounds
+$F(d)<cd$ and $F(d)<cd^{1/2}$ limit how much that can be. Section 3, compared
+only through its section list, surveys covering systems and exact covering
+systems (Mirsky--Newman, the Herzog--Schönheim question), integers not of the
+form $2^k+p$, and Cohen--Selfridge on sums and differences of two prime
+powers.
+These are pointers into the literature on residue-class covers, which the
+[[../wiki/research/spine_potential/schema_v2_reduction_l38/doors/firing_wall/_index|firing-wall door]]
+names among the new arithmetic not yet excluded ("exact-covering systems over
+symbol space"), and on representations by powers of 2 and prime powers, near
+the exponential Diophantine equations in 2 and 3 of
+[[../wiki/theory/g0_cycles/_index|the cycle area]]. The card records no
+statement from Section 3, and no claim or lead cites the survey.
