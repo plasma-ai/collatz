@@ -82,5 +82,5 @@ between $\frac1{2Q^{1/k}}$ and $\frac12-\frac1{2Q^{1/k}}$ (40). Every sum of
 two elements then has $\lVert q(a_x+a_y)/[N/2]\rVert>Q^{-1/k}$, so no $b_z$
 is such a sum. The fractional parts are equidistributed over the residues
 modulo $s$, where $r/s=q/[N/2]$ in lowest terms (37)--(39), which gives
-$A([N/2])\ge[N/2](\frac12-Q^{-1/k}-\frac\varepsilon2)$ (41), and (32)
+$A([N/2])\ge[N/2]\,(\frac12-Q^{-1/k}-\frac\varepsilon2)$ (41), and (32)
 gives $Q^{-1/k}<2\varepsilon^2\le\varepsilon/2$ for large $N$ (42).

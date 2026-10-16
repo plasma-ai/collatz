@@ -9,9 +9,7 @@ desc: |
   relaxation of an L527 lead.
 tags: []
 sources: []
-license:
-  balister_2021_erdos_selfridge_problem_square_free_moduli.pdf: reserved
-  balister_2021_erdos_selfridge_problem_square_free_moduli_arxiv_v1.pdf: reserved
+license: reserved
 created: 2026-09-05T08:36:58Z
 updated: 2026-10-16T00:44:01Z
 ---

@@ -9,9 +9,7 @@ desc: |
   modulo a divisor of P_k in L568's nonlift_congruence_cover route.
 tags: []
 sources: []
-license:
-  mcnew_2026_densities_covering_numbers_abundant_numbers.pdf: reserved
-  mcnew_2026_densities_covering_numbers_abundant_numbers_author_20260905.pdf: reserved
+license: reserved
 created: 2026-09-05T07:47:17Z
 updated: 2026-10-08T16:29:53Z
 ---

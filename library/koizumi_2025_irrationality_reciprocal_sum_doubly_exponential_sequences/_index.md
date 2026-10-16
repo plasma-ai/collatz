@@ -9,9 +9,7 @@ desc: |
   open termination questions such as the odd greedy expansion.
 tags: []
 sources: []
-license:
-  koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences.pdf: reserved
-  koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences_journal.pdf: CC-BY-4.0
+license: CC-BY-4.0
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-16T00:44:01Z
 ---

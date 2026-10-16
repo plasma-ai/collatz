@@ -9,11 +9,7 @@ desc: |
   L568's non-lift congruence-cover route.
 tags: []
 sources: []
-license:
-  hough_2015_solution_minimum_modulus_problem_covering_systems.pdf: reserved
-  hough_2015_solution_minimum_modulus_problem_covering_systems_arxiv_v1.pdf: reserved
-  hough_2015_solution_minimum_modulus_problem_covering_systems_arxiv_v2.pdf: reserved
-  hough_2015_solution_minimum_modulus_problem_covering_systems_arxiv_v3.pdf: reserved
+license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-07T19:30:53Z
 ---

@@ -1,5 +1,5 @@
 ---
-name: filaseta_2000_irreducibility_theorem/illinois_talk_1999
+name: filaseta_2000_irreducibility_theorem/illinois_talk
 title: Illinois talk slides, 20 March 1999
 desc: |
   Identifies and compares the authors' lecture-slide version with the

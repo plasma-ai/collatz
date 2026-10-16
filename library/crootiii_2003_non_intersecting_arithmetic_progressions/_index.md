@@ -9,10 +9,7 @@ desc: |
   transpositions interchange (Kourovka 18.47 and 21.74).
 tags: []
 sources: []
-license:
-  crootiii_2003_non_intersecting_arithmetic_progressions.pdf: LicenseRef-CC-BY
-  crootiii_2003_non_intersecting_arithmetic_progressions_arxiv_v1.pdf: reserved
-  crootiii_2003_non_intersecting_arithmetic_progressions_author_manuscript.pdf: unstated
+license: LicenseRef-CC-BY
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-15T23:40:39Z
 ---

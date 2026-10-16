@@ -89,7 +89,7 @@ nor its review reconstructs Theorem 3.2, Propositions 5.1–5.5, the two
 reported programs or Kramer's manuscript.
 
 The
-[FKR journal PDF](../../../../fettes_kramer_radziszowski_2004_upper_bound_62/fettes_kramer_radziszowski_2004_upper_bound_62.pdf)
+FKR journal PDF (`fettes_kramer_radziszowski_2004_upper_bound_62.pdf`, not held in this library)
 is Ars Combinatoria 72 (2004), printed pp. 41–63, 23 PDF pages.
 The precise premise is Theorem 5.6, printed p. 61 / PDF p. 21.
 Theorem 2.1, printed p. 45 / PDF p. 5, is corroborative context for the

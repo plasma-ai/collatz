@@ -34,7 +34,7 @@ page; $\mathbb C\binom AB$ is the set of morphisms $B\to A$. For each pair
 of objects $B,C$ a canonizing set $\mathcal M\binom BC$ for
 $\mathbb C\binom BC$ is fixed. For $m\in\mathcal M\binom AC$,
 $b\in\mathbb C\binom AB$ and $c\in\mathbb C\binom BC$, write
-$m[b,\cdot](c)=m(b\cdot c)$ and $m[\cdot,c](b)=m(b\cdot c)$.
+$m[b,\cdot]\,(c)=m(b\cdot c)$ and $m[\cdot,c]\,(b)=m(b\cdot c)$.
 
 - (A) *Completely hereditary canonizing* (p. 362): for every
   $m\in\mathcal M\binom AC$ and all $b\in\mathbb C\binom AB$ (resp.

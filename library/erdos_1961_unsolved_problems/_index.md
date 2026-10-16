@@ -8,9 +8,7 @@ desc: |
   systems and disjoint progressions, and for uniform distribution modulo 1.
 tags: []
 sources: []
-license:
-  erdos_1961_unsolved_problems.pdf: unstated
-  erdos_1961_unsolved_problems_alternate_scan.pdf: unstated
+license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-16T00:44:01Z
 ---

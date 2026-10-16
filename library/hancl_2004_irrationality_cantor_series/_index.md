@@ -9,9 +9,7 @@ desc: |
   technique for the 2-adic seed irrationality of L601 and L527.
 tags: []
 sources: []
-license:
-  hancl_2004_irrationality_cantor_series.pdf: unstated
-  hancl_2004_irrationality_cantor_series.ps.gz: unstated
+license: unstated
 created: 2026-09-17T07:55:00Z
 updated: 2026-10-16T00:44:01Z
 ---

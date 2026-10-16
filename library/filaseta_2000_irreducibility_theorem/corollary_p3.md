@@ -65,7 +65,7 @@ author manuscript identified on the
 whose pages are numbered 1 to 10 and carry no journal pagination: the
 Corollary and the remarks after it on p. 3, its proof on p. 10. The authors'
 1999 lecture states an abbreviated form, compared on the
-[[filaseta_2000_irreducibility_theorem/illinois_talk_1999|talk page]].
+[[filaseta_2000_irreducibility_theorem/illinois_talk|talk page]].
 
 **Read depth.** Claims checked: the statement and the remarks after it were
 read clause by clause on the page images. The proof was read but not checked

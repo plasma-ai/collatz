@@ -8,9 +8,7 @@ desc: |
   weak context for the corpus's abc-conditional bounds on 2^A - 3^K.
 tags: []
 sources: []
-license:
-  bajpai_2024_arithmetic_progressions_squarefull_numbers.pdf: reserved
-  bajpai_2024_arithmetic_progressions_squarefull_numbers_arxiv_v1.pdf: reserved
+license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-16T00:44:01Z
 ---

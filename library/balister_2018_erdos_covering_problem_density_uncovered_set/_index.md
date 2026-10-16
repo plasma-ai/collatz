@@ -9,9 +9,7 @@ desc: |
   and a possible technique for residue-class density arguments.
 tags: []
 sources: []
-license:
-  balister_2018_erdos_covering_problem_density_uncovered_set.pdf: reserved
-  balister_2018_erdos_covering_problem_density_uncovered_set_arxiv_v1.pdf: reserved
+license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-16T00:44:01Z
 ---

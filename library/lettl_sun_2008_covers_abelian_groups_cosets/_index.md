@@ -9,9 +9,7 @@ desc: |
   problem asks about.
 tags: []
 sources: []
-license:
-  lettl_sun_2008_covers_abelian_groups_cosets.pdf: LicenseRef-CC-BY
-  lettl_sun_2008_covers_abelian_groups_cosets_arxiv_v2.pdf: reserved
+license: LicenseRef-CC-BY
 created: 2026-09-06T00:56:39Z
 updated: 2026-10-08T17:21:06Z
 ---

@@ -9,9 +9,7 @@ desc: |
   CT(Z) (Kourovka 21.74).
 tags: []
 sources: []
-license:
-  de_la_breteche_2013_non_intersecting_arithmetic_progressions.pdf: LicenseRef-CC-BY
-  de_la_breteche_2013_non_intersecting_arithmetic_progressions_author_2012.pdf: unstated
+license: LicenseRef-CC-BY
 created: 2026-09-05T09:41:00Z
 updated: 2026-10-07T12:58:10Z
 ---

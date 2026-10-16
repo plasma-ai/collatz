@@ -9,9 +9,7 @@ desc: |
   congruence covers of L568's nonlift_congruence_cover route; not consumed.
 tags: []
 sources: []
-license:
-  harrington_sun_wong_2022_covering_systems_odd_moduli.pdf: reserved
-  harrington_sun_wong_2022_covering_systems_odd_moduli_arxiv_v1.pdf: CC-BY-4.0
+license: CC-BY-4.0
 created: 2026-09-06T00:55:24Z
 updated: 2026-10-15T23:40:39Z
 ---

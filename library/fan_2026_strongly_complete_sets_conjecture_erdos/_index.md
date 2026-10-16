@@ -9,9 +9,7 @@ desc: |
   parts of x alpha^n and the doubling map behind Mahler's 3/2 problem.
 tags: []
 sources: []
-license:
-  fan_2026_strongly_complete_sets_conjecture_erdos.pdf: CC-BY-NC-ND-4.0
-  fan_2026_strongly_complete_sets_conjecture_erdos_arxiv_v4.pdf: CC-BY-NC-ND-4.0
+license: CC-BY-NC-ND-4.0
 created: 2026-09-28T03:20:00Z
 updated: 2026-10-15T23:27:01Z
 ---

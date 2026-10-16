@@ -8,11 +8,9 @@ desc: |
   congruence-cover design of L568's nonlift_congruence_cover route.
 tags: []
 sources: []
-license:
-  filaseta_2000_irreducibility_theorem.pdf: unstated
-  filaseta_2000_irreducibility_theorem_illinois_talk_1999.pdf: unstated
+license: unstated
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-16T00:47:20Z
 ---
 
 # Filaseta–Ford–Konyagin (2000): On an irreducibility theorem of A. Schinzel
@@ -26,6 +24,10 @@ f(x)x^n + g(x) is irreducible or identically 1 or -1, except when minus fg
 is a pth power for a prime p dividing n or, for a common sign e = 1 or -1,
 one of ef and eg is a fourth power and the other four times a fourth power,
 with 4 | n.
+
+[[filaseta_2000_irreducibility_theorem/illinois_talk|illinois_talk]]: Identifies and compares the authors' lecture-slide version with the
+article-manuscript corollary on lacunary-polynomial
+irreducibility.
 
 [[filaseta_2000_irreducibility_theorem/theorem_1|theorem_1]]: Filaseta, Ford and Konyagin's theorem that if F in Z[x] has degree above a
 doubly exponential bound in N = 2||F||^2 + 2r - 5 and its non-reciprocal
@@ -85,7 +87,7 @@ talk slides,
 Sectional Meeting in Urbana-Champaign on 20 March 1999. The slide theorem,
 headed "Theorem (F., Ford, Konyagin)", is an abbreviated form of the manuscript
 Corollary; see
-[[filaseta_2000_irreducibility_theorem/illinois_talk_1999|the
+[[filaseta_2000_irreducibility_theorem/illinois_talk|the
 statement comparison]]. The article manuscript PDF prints no copyright or
 license line, and the author's publication list that provides it
 states no terms (https://ford126.web.illinois.edu/papers-ann.html, read

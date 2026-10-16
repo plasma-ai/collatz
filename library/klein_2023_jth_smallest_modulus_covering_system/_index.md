@@ -9,9 +9,7 @@ desc: |
   source for the non-lift congruence-cover route of L568.
 tags: []
 sources: []
-license:
-  klein_2023_jth_smallest_modulus_covering_system.pdf: reserved
-  klein_2023_jth_smallest_modulus_covering_system_author_2023_06_26.pdf: unstated
+license: reserved
 created: 2026-09-05T09:58:25Z
 updated: 2026-10-08T14:42:02Z
 ---

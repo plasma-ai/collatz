@@ -9,11 +9,7 @@ desc: |
   (L172, L180), the entropy-decrement lead and the L71 no-go.
 tags: []
 sources: []
-license:
-  discussion_20260917.html.gz: unstated
-  history_20260917.html.gz: unstated
-  problem_20260917.html.gz: unstated
-  proof_claims_20260917.html.gz: unstated
+license: unstated
 created: 2026-09-17T07:45:00Z
 updated: 2026-10-16T00:44:01Z
 ---

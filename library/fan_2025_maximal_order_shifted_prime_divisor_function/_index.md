@@ -9,9 +9,7 @@ desc: |
   cycle question cites.
 tags: []
 sources: []
-license:
-  fan_2025_maximal_order_shifted_prime_divisor_function.pdf: CC-BY-NC-ND-4.0
-  fan_2025_maximal_order_shifted_prime_divisor_function_accepted_author.pdf: unstated
+license: CC-BY-NC-ND-4.0
 created: 2026-09-05T08:30:00Z
 updated: 2026-10-16T00:44:01Z
 ---
