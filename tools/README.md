@@ -281,18 +281,19 @@ records for a claim is disclosed in that claim's `depends_on` frontmatter; while
 `lean/` is absent this check is skipped with a note on stderr); every tracked or
 non-ignored untracked text file is free of machine-local references -- absolute
 home paths, the private temp root, and paths into another checkout's `.fractal/`
-or `.worktrees/` tree, a match inside an http or https URL excepted -- with
-those two trees themselves exempt and noted on stderr; and every tracked or
-non-ignored untracked text file outside the retained copies and the records the
-linter lists is free of retired conventions paths -- the thirteen conventions
-pages and the `nodes/` folder named under the folder that held them before the
-folder swap, now the mathematics root, in a plain path, a relative link or a
-wikilink -- with the dated note's marker block skipped and no `<name>.md` page
-or `nodes/` folder at the top of that root taking one of the names. The two
-markdown surfaces skip a converter canonical -- the `.md` at a held PDF's stem
-in its `library/<folder>/`, the paper's own words in full and never a page.
-Findings print as `path:line: message` diagnostics; the exit code is the
-contract (0 clean, 1 findings).
+or `.worktrees/` tree, a match inside an http or https URL or a registered path
+a held source prints excepted -- with those two trees themselves exempt and
+noted on stderr; and every tracked or non-ignored untracked text file outside
+the retained copies and the records the linter lists is free of retired
+conventions paths -- the thirteen conventions pages and the `nodes/` folder
+named under the folder that held them before the folder swap, now the
+mathematics root, in a plain path, a relative link or a wikilink -- with the
+dated note's marker block skipped and no `<name>.md` page or `nodes/` folder at
+the top of that root taking one of the names. The two markdown surfaces skip a
+converter canonical -- the `.md` at a held PDF's stem in its
+`library/<folder>/`, the paper's own words in full and never a page. Findings
+print as `path:line: message` diagnostics; the exit code is the contract (0
+clean, 1 findings).
 
 ## Display gate
 
