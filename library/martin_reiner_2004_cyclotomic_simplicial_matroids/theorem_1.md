@@ -97,15 +97,10 @@ K. Johnsen, Lineare Abhängigkeiten von Einheitswurzeln, Elem. Math. 40 (1985),
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: indirectly.
-  The circuits of $\mu_n$ are the minimal rational linear relations among the
-  $n$-th roots of unity; as circuits of a matroid are the complements of the
-  hyperplanes of its dual, the theorem identifies them with complements of
-  hyperplanes of the direct sum of simplicial matroids, which for $n$ with two
-  distinct prime factors are the minimal edge cuts of a copy of
-  $K_{p_1,p_2}$ (Remark 6). A $\mathbb Q$-linearly independent set of roots of
-  unity is dissociated, but dissociation forbids only relations with
-  coefficients in $\{-1,0,1\}$, so this dictionary describes a stronger
-  condition. The theorem concerns roots of unity, not subsets of the natural
-  numbers, and proves nothing about dissociated or proportionately dissociated
-  sets.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/_index|L526's small-order strata sieve]]:
+  indirectly, as context for its rational relation spaces. The circuits of
+  $\mu_n$ are the minimal rational linear relations among the $n$-th roots of
+  unity; as circuits of a matroid are the complements of the hyperplanes of
+  its dual, the theorem identifies them with complements of hyperplanes of
+  the direct sum of simplicial matroids, which for $n$ with two distinct prime
+  factors are the minimal edge cuts of a copy of $K_{p_1,p_2}$ (Remark 6).

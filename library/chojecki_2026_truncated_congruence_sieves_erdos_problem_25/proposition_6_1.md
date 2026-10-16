@@ -53,10 +53,3 @@ has logarithmic density $1$ for every $k$.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]]: rules out
-  one route to the problem, a uniform bound on the ambient tail union; it
-  makes no claim for or against the existence of the logarithmic density of
-  $A$.

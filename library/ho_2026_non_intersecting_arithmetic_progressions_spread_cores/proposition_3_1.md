@@ -85,6 +85,3 @@ Since $x e^{-2Z}\to\infty$, all surviving moduli exceed $1$ for large
 $x$, so $K\ge1$. The hypothesis is maximum cardinality, not merely
 inclusion-maximality. Restricting BFV's potentially infinite admissible
 sets to $[1,x]$ gives the same finite extremal function.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]] and
-[[../wiki/problems/covering_systems/E1190/_index|Problem 1190]].

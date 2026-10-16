@@ -54,11 +54,3 @@ hypothesis of Problem 5 as $m\to\infty$.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0864/_index|Problem 864]]: by the note
-  above, sets of Problem 864 whose size tends to infinity meet the nearly
-  Sidon hypothesis of Problem 5.
-  Problem 5 asks about the block structure of the sumset, not about the size
-  of the set, and the paper resolves neither question.

@@ -49,10 +49,3 @@ for the totient lower estimate and Maier--Pomerance for the image count,
 with Ford cited for an improvement. Their original proofs were not read
 for this extraction. The statement image and proof route on pp. 18–19
 were read; no complete reconstruction or independent review is claimed.
-
-**Bears on.** [[../wiki/problems/irrationality/E0249/_index|Problem 249]] only by
-comparison. Here the totient is in the exponent, whereas E0249 has
-$\varphi(n)$ in the numerator and exponent $n$. The
-[[../wiki/research/leads/totient_binary_series/analytic_sources|research account]]
-also checks that choosing $f=\varphi$ would violate the weight-growth
-hypothesis. This corollary does not resolve E0249.

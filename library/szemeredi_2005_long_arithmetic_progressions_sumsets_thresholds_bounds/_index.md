@@ -1,15 +1,20 @@
 ---
 name: szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds
+title: "Szemerédi–Vu (2005): Long arithmetic progressions in sumsets: thresholds and bounds"
 desc: |
-  Locates the thresholds for the longest arithmetic progression in an l-fold
-  sumset and settles conjectures of Folkman and Erdos on subcomplete and
-  complete sequences.
+  Szemerédi–Vu (2005): l^d |A| >= Cn puts an arithmetic progression of
+  length c l |A|^{1/d} and a proper GAP in lA for A in [n]; a proof of
+  Folkman's conjecture that A(n) >= Cn forces subcompleteness, and a second
+  proof for A(n) >= c n^{1/2}. Remote context for the corpus's sums of
+  distinct numbers 2^a 3^b, whose density is far below these thresholds.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T17:47:53Z
 ---
 
-# szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds
+# Szemerédi–Vu (2005): Long arithmetic progressions in sumsets: thresholds and bounds
 
 [[_index|..]]
 
@@ -124,34 +129,6 @@ were followed in outline, that of Theorem 7.1 only in its plan, and the paper
 writes out no proof of Theorem 8.13, Lemma 9.3 or Theorems 10.3 to 10.5.
 Nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/additive_bases/E0343/_index|#343]]:
-[[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/theorem_6_3|Theorem 6.3]] (p. 28) states, for one constant $C$, the
-property the problem's modified Statement asks about, a counting bound
-$A(n)\ge Cn$ for all sufficiently large $n$ on a non-decreasing sequence of
-positive integers with repetitions, and concludes subcompleteness; its proof
-uses [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/lemma_6_5|Lemma 6.5]], [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/lemma_6_10|Lemma 6.10]] and
-[[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/theorem_5_1|Corollary 5.2]]. The claim and its standing are recorded on
-the problem's
-[[../wiki/problems/additive_bases/E0343/claims/2005_07_26_szemeredi_vu|claim page]].
-
-**Bears on.** [[../wiki/problems/additive_bases/E0344/_index|#344]]:
-[[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/theorem_9_4|Theorem 9.4]] (p. 62) states that, for one constant $c$, an
-increasing sequence with $A(n)\ge cn^{1/2}$ is subcomplete, which is the
-problem's question with the bound $\gg N^{1/2}$ read as one absolute constant;
-the paper presents it as a second proof, after the authors' earlier paper, and
-derives it through [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/lemma_6_5|Lemma 6.5]] and
-[[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/lemma_9_3|Lemma 9.3]], saying that the proof requires
-[[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/theorem_7_1|Theorem 7.1]]. The claim and its standing are recorded on
-the problem's
-[[../wiki/problems/additive_bases/E0344/claims/2005_07_26_szemeredi_vu|claim page]].
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0254/_index|#254]]: no
-direct bearing. Section 9 concerns completeness under the hypotheses
-$A(n)\ge cn^{1/2}$ and subset sums meeting every infinite arithmetic
-progression, and cites Cassels's 1960 paper, which the problem's page lists
-among its references, only for the sharpness of that density bound; the paper
-does not treat the problem's hypotheses.
-
 **Results.**
 
 - [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/theorem_3_8|Theorem 3.8]] (p. 11): $l^d\lvert A\rvert\ge Cn$ gives an
@@ -187,3 +164,23 @@ does not treat the problem's hypotheses.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: remote context for representations of integers as
+sums of distinct numbers $2^a3^b$, the shape of the cycle numerator
+$\rho_n=\sum_i3^{k-i}2^{q_i}$ of
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle
+equation]]. The paper's completeness results need a dense sequence:
+[[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/theorem_6_3|Theorem 6.3]]
+asks $A(n)\ge Cn$ with repetitions allowed and
+[[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/theorem_9_4|Theorem 9.4]]
+asks $A(n)\ge cn^{1/2}$, while the numbers $2^a3^b$ up to $n$ number of order
+$(\log n)^2$, so neither theorem applies to them. The library's sources on
+such sums are
+[[erdos_1961_representation_large_integers_as_sums_distinct/_index|Erdős
+(1961)]], which records Birch's theorem on sums of distinct numbers $u^kv^l$,
+[[graham_1971_sums_integers_taken_fixed_sequence/_index|Graham (1971)]] and
+[[erdos_1996_d_complete_sequences_integers/_index|Erdős–Lewin (1996)]] on sums
+of numbers $2^a3^b$ no one of which divides another. The source is context,
+not a consumed result. No lead consumes it.

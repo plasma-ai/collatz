@@ -1,16 +1,20 @@
 ---
 name: lam_1997_search_finite_projective_plane_order_10
+title: "Lam (1991): The search for a finite projective plane of order 10"
 desc: |
-  Expository account, by one of the authors of the computer search, of the
-  history of the finite projective plane of order 10 and of the searches that
-  showed no such plane exists. The copy read for this card is the author's
-  2005 TeX revision of the 1991 Monthly article.
+  An expository account, by one of its authors, of the computer searches that
+  found no finite projective plane of order 10, with the Bose and Bruck–Ryser
+  theorems and a section weighing a large computer proof against undetected
+  hardware errors. Context for the computation shelf and Barina's
+  verification below 2^71; not consumed.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-17T10:30:00Z
 updated: 2026-10-08T14:56:45Z
 ---
 
-# lam_1997_search_finite_projective_plane_order_10
+# Lam (1991): The search for a finite projective plane of order 10
 
 [[_index|..]]
 
@@ -31,10 +35,9 @@ of two integer squares; the article cites it and does not prove it.
 ***
 
 C. W. H. Lam, *The search for a finite projective plane of order 10*, Amer.
-Math. Monthly **98** (1991), no. 4, 305--318; MR1103185 (92b:51013). The
-citing page's entry [La97], "(1997), 335-355", is a reprint of the Monthly
-article; the reprint volume was not consulted and was not identified from the
-copy read.
+Math. Monthly **98** (1991), no. 4, 305--318; MR1103185 (92b:51013). A 1997
+reprint of the Monthly article, pages 335-355, was not consulted, and its
+volume was not identified from the copy read.
 
 The copy read for this card is
 the author's TeX revision of the article dated November 30, 2005 (dvipdfm
@@ -114,22 +117,22 @@ results (Bruck--Ryser, the code-theoretic lemmas, the search itself) is
 verified here, and the printed versions were not compared. Nothing here is
 independently reviewed.
 
-**Bears on.** [[../wiki/problems/set_systems/E0723/_index|#723]], whether
-every finite projective plane has prime-power order:
-
-- [[lam_1997_search_finite_projective_plane_order_10/main_theorem|the reported result]]
-  excludes order 10, which is not a prime power and passes the Bruck--Ryser
-  test since $10=1^2+3^2$; the article reports the computer search and
-  proves none of it.
-- [[lam_1997_search_finite_projective_plane_order_10/theorem_3|Theorem 3]]
-  (Bruck--Ryser, cited, not proved here) excludes every order
-  $n\equiv1,2\pmod4$ that is not a sum of two squares, among them 6.
-- [[lam_1997_search_finite_projective_plane_order_10/theorem_2|Theorem 2]]
-  (Bose, cited, not proved here) excludes order 6 together with Tarry's
-  enumeration, which the article reports.
-
-None of them decides order 12, an order $\equiv0\pmod4$ that is not a
-prime power.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result.
+[[barina_2025_improved_verification_limit/_index|Barina's 2025 report]], on
+the [[collatz_computation|computation shelf]], publishes an exhaustive search
+that verifies convergence for every start below 2^71, and its card records
+that the hardware reliability and the computations were not independently
+verified or rerun. Section 6 of this article (pp. 19--20) weighs the same
+standing for a large computer search: it estimates that undetected hardware
+errors on the CRAY-1A were expected two to three times, argues that the
+chance such errors hid every starting point of an existing plane is extremely
+small, and calls the outcome "only an experimental result" in need of an
+independent verification or a theoretical explanation (p. 19). That is a
+precedent for how a search result is stated and weighed, not a method for
+checking one, and the searches concern the binary code of a putative plane of
+order 10, not iteration; no claim or lead cites the source.

@@ -65,7 +65,3 @@ non-empty hitting clause-set has $\delta_{\rm h}=1$ (p. 78).
 The boolean case from the paper's reference [49] and Lemma 2.6.2. Read
 depth: claims checked; the statements and the definitions they use were
 read clause by clause on pp. 75--78.
-
-## Bears on
-
-No Erdős problem page cites this result.

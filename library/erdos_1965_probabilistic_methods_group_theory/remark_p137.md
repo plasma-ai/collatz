@@ -44,8 +44,3 @@ by clause on the print.
 J. Analyse Math. 14 (1965), 127--138, doi:10.1007/BF02806383; the edition
 read is named on the
 [[erdos_1965_probabilistic_methods_group_theory/_index|source card]].
-
-**Bears on.** No problem directly; Problems
-[[../wiki/problems/group_theory/E0543/_index|#543]] and
-[[../wiki/problems/additive_combinatorics/E1179/_index|#1179]] concern
-abelian groups only.

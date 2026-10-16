@@ -68,11 +68,3 @@ bound in (8) was not checked. Nothing here is independently reviewed.
 **Source.** A. Khintchine, Ein Satz über Kettenbrüche, mit arithmetischen
 Anwendungen, Math. Z. 18 (1923), 289--306; the edition read is named on the
 [[khintchine_1923_ein_satz_uber_kettenbruche_mit/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/discrepancy/E0994/_index|Problem 994]]: the Satz
-  answers the problem's question yes for every set $E$ that is a union of
-  infinitely many pairwise disjoint intervals in $(0,1)$ whose tail sums of
-  lengths are $O(n^{-\varepsilon})$ for some $\varepsilon>0$ in some
-  ordering. It says nothing about other measurable sets.

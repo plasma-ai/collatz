@@ -1,17 +1,20 @@
 ---
 name: corvaja_zannier_2010_integral_points_divisibility_between_values_polynomials_entire_curves_surfaces
-title: "Corvaja–Zannier: Integral points, divisibility between values of polynomials and entire curves on surfaces"
+title: "Corvaja–Zannier (2010): Integral points, divisibility between values of polynomials and entire curves on surfaces"
 desc: |
-  Corvaja and Zannier prove that certain systems of divisibilities between
-  polynomial values, in general position, have solutions that are not
-  Zariski-dense, via integral points on blow-ups of the plane; the card records
-  why the method gives no case of Problem 699.
+  Systems of divisibilities between polynomial values in general position
+  have solutions that are not Zariski-dense, by integral points on blow-ups
+  of the plane and the Subspace Theorem; also a parametric S-unit equation
+  theorem. Context, beside the held Corvaja-Zannier and Levin (2019) gcd
+  cards, for the gcd and S-unit questions on 2 and 3 in G0.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-22T17:32:03Z
 updated: 2026-10-08T17:04:21Z
 ---
 
-# Corvaja–Zannier: Integral points, divisibility between values of polynomials and entire curves on surfaces
+# Corvaja–Zannier (2010): Integral points, divisibility between values of polynomials and entire curves on surfaces
 
 [[_index|..]]
 
@@ -75,16 +78,6 @@ the arXiv version.
 **Read status.** Claims checked: the statements and hypotheses of the results
 linked below were read clause by clause on the printed pages of arXiv v2; the
 proofs were read but not checked step by step.
-
-**Bears on.**
-
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: the
-  problem asks whether some prime $p\geq i$ divides both $\binom ni$ and
-  $\binom nj$ for all $1\leq i<j\leq n/2$. The paper does not mention
-  binomial coefficients; Lemma 1 turns a valuation inequality into
-  integrality on a blow-up, Theorem 2 and Theorem 6 are divisibility theorems
-  whose hypotheses the direct binomial model does not meet (see Relation to
-  E699 below), and the paper gives no case of the problem.
 
 **Results.**
 
@@ -235,64 +228,26 @@ $F_i(x,y,z)\mid G(x,y,z)$ hold on a Zariski-dense set. These are density
 constructions, not exceptions to Theorems 2 or 4, because the relevant degree or
 geometric hypotheses differ.
 
-## Relation to E699
-
-Write $B_k(N)=\binom Nk$. For fixed $i<j$, let $S_i$ consist of the archimedean
-place and the primes $p<i$. An E699 counterexample $(n,i,j)$ is exactly the
-condition
-
-$$
-\min\{v_p(B_i(n)),v_p(B_j(n))\}=0\quad\text{for every }p\notin S_i,
-$$
-
-or equivalently that $\gcd(B_i(n),B_j(n))$ is an $S_i$-unit. This resembles the
-paper’s theme of controlling common local divisors, but it is not one of its
-divisibility systems: Theorems 2 and 4 impose inequalities
-$v_p(f(x))\leq v_p(g(x))$ for several fixed polynomial pairs, whereas E699
-forbids simultaneous positivity of two valuations and lets $i,j$ vary.
-
-For fixed $i,j$, primes $p>j$ give a useful elementary reduction. Since $p$
-divides neither $i!$ nor $j!$ and the numerator factors of $B_i(n)$ occur among
-those of $B_j(n)$,
-
-$$
-p>j,\,p\mid B_i(n)\quad\Longrightarrow\quad p\mid B_j(n).
-$$
-
-Hence an E699 counterexample forces $B_i(n)$ to have all prime factors at most
-$j$. After enlarging $S$ to the primes $\leq j$, this says that the
-integer-valued polynomial $B_i(n)$ is an $S$-unit. The one-variable consequence
-of Siegel’s theorem quoted in §1—apply it to $f(X)=B_i(X)$ and $g(X)=1$ after
-placing the denominators in $S$—therefore gives finiteness for each fixed pair
-$(i,j)$ when $i\geq2$. This is cited background rather than a new or effective
-result of the paper, and it gives neither a uniform bound as $j$ varies nor the
-finite exclusions needed for E699.
-
-The closest reusable device is **Lemma 1 (§2)**: if a reformulation of a
-restricted E699 case introduces cofactors and turns valuation requirements into
-polynomial divisibilities, the lemma identifies the corresponding blow-up and
-boundary divisor. **Proposition 2** or **Theorem 2** could then prove
-non-density provided three divisibility conditions, the degree inequalities, and
-all four general-position hypotheses were verified. In the direct binomial model
-these hypotheses fail: the factors $N,N-1,\ldots$ depend on one parameter, their
-homogenized linear forms are highly non-generic, and the binomial polynomials
-have denominators involving precisely some primes in the critical interval
-$i\leq p\leq j$. Enlarging $S$ enough to make all coefficients integral discards
-those primes and so cannot by itself prove E699.
-
-**Theorem 6** is only structurally suggestive. Its decomposition
-$F_r=\beta_r\beta_{r+1}\alpha_r$ separates neighboring gcd factors from $S$-unit
-residual factors, but it requires a cyclic configuration of linear forms in
-three variables with every three independent and the exact ideal identities (2).
-Consecutive factors of binomial coefficients satisfy neither condition;
-moreover, the symbol $n\geq6$ there counts forms and is unrelated to E699’s
-upper binomial argument.
-
-Thus the paper supplies a geometric dictionary for valuation inequalities and
-qualitative, ineffective degeneracy theorems that might support an auxiliary
-two-parameter reformulation. It does not establish a common prime $p\geq i$,
-provide effective row bounds, or control the varying finite prime interval
-$[i,j]$, and it gives no case of Problem 699.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result. The
+paper's arithmetic input is the Subspace Theorem, through Corvaja and
+Zannier's earlier integral-point theorem, the machinery behind the held gcd
+cards
+[[bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|Bugeaud–Corvaja–Zannier (2003)]],
+[[corvaja_zannier_2005_height_sunit_points/_index|Corvaja–Zannier (2005)]]
+and [[levin_2019_gcd_vojta_blowups/_index|Levin (2019)]].
+[[../wiki/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|L372's BCZ gcd door]]
+recasts G0 as an upper bound for $\gcd(\rho(w),2^A-3^K)$, a moving-target
+form of their gcd problem, and asks for an effective bound. What this paper
+could supply is the dictionary of
+[[corvaja_zannier_2010_integral_points_divisibility_between_values_polynomials_entire_curves_surfaces/lemma_1|Lemma 1]],
+which turns a valuation inequality at a place into integrality on a blow-up,
+and the parametric $S$-unit theorem
+[[corvaja_zannier_2010_integral_points_divisibility_between_values_polynomials_entire_curves_surfaces/theorem_7|Theorem 7]].
+It proves no gcd bound; its divisibility theorems fix the polynomials before
+the point varies, and its results are essentially ineffective, as the overview
+above records. No lead or claim consumes it.

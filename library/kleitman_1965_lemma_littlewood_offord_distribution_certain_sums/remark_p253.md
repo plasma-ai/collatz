@@ -31,9 +31,6 @@ after Lemma I and its proof, p. 253.
 The remark correctly says “$q$ or more”; the phrase “greater than
 $q$” in its proof must be read as “at least $q$.”
 
-**Bears on.** [[../wiki/problems/analysis/E0498/_index|Problem 498]], through the
-antichain and two-color bounds.
-
 ## Proof
 
 For $1\le r\le n+1$, put $t=\lfloor(n+r)/2\rfloor$. A symmetric

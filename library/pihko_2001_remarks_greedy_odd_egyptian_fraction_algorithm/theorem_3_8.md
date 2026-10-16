@@ -50,7 +50,8 @@ with $a=2$ and the paper's Corollary 3.3 (p. 224).
 
 ## Bears on
 
-- [[../wiki/problems/unit_fractions/E0282/_index|Problem 282]]: gives an
-  infinite family of fractions $2/b$ on which the numerator of the greedy
-  odd algorithm rises in each of the first four steps; it says nothing
-  about termination.
+An analogue for
+[[../wiki/problems/collatz/collatz_conjecture/_index|the Collatz conjecture]],
+as the
+[[pihko_2001_remarks_greedy_odd_egyptian_fraction_algorithm/_index|source card]]
+states.

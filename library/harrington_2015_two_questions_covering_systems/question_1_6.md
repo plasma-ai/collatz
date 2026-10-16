@@ -29,6 +29,11 @@ paper states that the answer for $n\geq5$ remains open (p. 1740).
 printed pp. 1741--1743. Its full coverage and distinctness checks were not
 reconstructed or independently verified here.
 
-**Bears on.** This is a repeated-modulus relaxation of
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]]. The $n=3$ construction is not
-an odd covering with all moduli distinct.
+Question 1.6 is a repeated-modulus relaxation of the distinct odd-cover
+question, the paper's Question 1.2. The $n=3$ construction is not an odd
+covering with all moduli distinct.
+
+**Bears on.** A possible technique source for the congruence covers of
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's nonlift_congruence_cover route]];
+the [[harrington_2015_two_questions_covering_systems/_index|source card]]
+states the fit. No claim consumes it.

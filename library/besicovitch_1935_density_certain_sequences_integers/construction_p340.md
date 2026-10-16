@@ -90,17 +90,7 @@ of the same paper, used only to pick windows with $e_{i_k}<\varepsilon_k$.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]]: taking the
-  moduli to be the members of $G$ in increasing order, each with residue class
-  $0$, the problem's excluded set is $H$ and its set $A$ is
-  $\mathbb N\setminus H$, which by items 3 and 4 has no natural density. The
-  problem asks about logarithmic density, and the construction says nothing
-  about it; by the theorem of Davenport and Erdős
-  ([[davenport_1936_sequences_positive_integers/_index|source card]])
-  every set of multiples has a logarithmic density, so this $A$ has one.
-- [[../wiki/problems/divisors/E0143/_index|Problem 143]]: a primitive set of
-  integers above $1$ satisfies the problem's hypothesis
-  $\lvert kx-y\rvert\geq1$, and $G$ has positive upper density by item 5, so the hypothesis does not
-  force natural density zero. The construction does not bear on the
-  convergence of $\sum1/(x\log x)$ or on the logarithmic density the problem
-  asks about.
+Context only for the
+[[../wiki/research/frontiers|frontier map's section on positive-density convergence]],
+as the [[besicovitch_1935_density_certain_sequences_integers/_index|source card]]
+records.

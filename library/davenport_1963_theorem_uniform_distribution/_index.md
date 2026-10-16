@@ -1,16 +1,20 @@
 ---
 name: davenport_1963_theorem_uniform_distribution
+title: "Davenport–Erdős (1963): A theorem on uniform distribution"
 desc: |
-  Shows that for almost all a > 0 the multiples of a hit a union of
-  intervals of positive density as often as its measure predicts when
-  O(N^(2 - delta)) of the intervals start at or below N, and restates
-  Khintchine's problem.
+  For almost all alpha > 0 the multiples of alpha hit a union of intervals of
+  positive density as often as its measure predicts when O(N^(2 - delta)) of
+  the intervals start at or below N, giving metric uniform distribution
+  relative to sparse sequences. Context for the Weyl equidistribution that
+  L320 uses; not consumed.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T15:25:07Z
 ---
 
-# davenport_1963_theorem_uniform_distribution
+# Davenport–Erdős (1963): A theorem on uniform distribution
 
 [[_index|..]]
 
@@ -31,7 +35,6 @@ that sparseness, no monotonicity of the gaps required.
 
 H. Davenport and P. Erdős, *A theorem on uniform distribution*, Magyar Tud.
 Akad. Mat. Kutató Int. Közl. 8 (1963), 3--11 (MR 29 #4750; Zbl 122,59).
-The erdosproblems.com key DaEr63 for Problem 492.
 
 The copy read for this card
 is the Rényi archive's OmniPage scan, nine pages (printed pp. 3--11 are PDF
@@ -88,24 +91,10 @@ $F_\alpha(N,S)/N\to m(S)$ for almost all $\alpha$ in $(0,1)$?, and to the
 general conjecture (p. 5) $\sum_{k\le N}f(k\alpha)/I(N\alpha)\to\alpha^{-1}$
 for bounded measurable nonnegative $f$ with $I(Z)=\int_0^Zf\to\infty$, which
 contains both; the authors say they can contribute nothing toward proving
-or disproving either conjecture. Khintchine's question is not Problem 492,
-which is LeVeque's question above. The Russian summary (p. 11) restates the
+or disproving either conjecture. The Russian summary (p. 11) restates the
 Theorem with $X(N)/N^{2-\delta}$ bounded.
 
 Source: <https://users.renyi.hu/~p_erdos/1963-01.pdf>.
-
-**Bears on.** [[../wiki/problems/number_theory/E0492/_index|#492]]: the Theorem and the
-deduction (9) (printed p. 4, PDF p. 2, page image) are erdosproblems.com's
-"Davenport and Erdős [DaEr63] proved it is true if $a_n\gg n^{1/2+\epsilon}$":
-for real sequences $z_j$ with $z_{j+1}/z_j\to1$ and $\ll N^{2-\delta}$ terms
-below $N$, equivalently $z_j\gg j^{1/2+\epsilon}$, the multiples of almost
-every $\alpha>0$ are uniformly distributed relative to $\{z_j\}$. The
-[[davenport_1963_theorem_uniform_distribution/conjecture_p3|conjecture]]
-(p. 3), with $z_j=a_j$, asserts the affirmative answer to the problem's
-modified Statement (real sequences): uniform distribution relative to
-$\{z_j\}$ for almost all $\alpha>0$ under $z_{j+1}/z_j\to1$ alone; p. 3
-attributes the monotone-gap case to LeVeque and Davenport--LeVeque, and the
-paper proves the conjecture only under the counting condition.
 
 **Results.**
 
@@ -123,7 +112,22 @@ paper proves the conjecture only under the counting condition.
   assumption.
 - Khintchine's problem (10) (p. 4), restated as open: for measurable
   $S\subseteq(0,1)$, is $F_\alpha(N,S)/N\to m(S)$ for almost all $\alpha$?
-  A different problem from Problem 492.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.**
+[[../wiki/theory/wall/strips/L320_pinch_width_classification/_index|L320's width classification]]
+reads the strip language of the pinch as the choice of representatives of one
+rotation orbit, gamma_1 + (i-1) beta mod 1 with beta = log2(3) - 1, and its
+entropy bound (d) uses Weyl equidistribution of the choice times. This paper is
+metric uniform-distribution theory for multiples: for almost all alpha > 0 the
+multiples k alpha meet a union of intervals of positive density as often as its
+measure predicts, under the counting hypothesis (7), and so are uniformly
+distributed relative to a sparse sequence z_j with z_{j+1}/z_j -> 1, the case
+z_j = j being uniform distribution modulo 1. That is context, not a consumed
+result: a statement for almost all alpha says nothing about the single number
+beta that L320 needs, for which Weyl's theorem on every irrational rotation
+already applies. No claim or lead cites the source.

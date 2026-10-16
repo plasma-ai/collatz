@@ -49,14 +49,3 @@ $n$ in the same interval have $P(n)>P(n+1)$.
 **Depends on.** Theorem A (Dickman) with numerical estimates of $a(t)$, and
 the method of the proof of
 [[erdos_1978_largest_prime_factors/theorem_1|Theorem 1]].
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0371/_index|Problem 371]]: the
-  problem asks for density $1/2$ for the $n$ with $P(n)<P(n+1)$. The paper
-  gives only lower density above $0.0099$ for that set (and for its
-  complement among $n\ge2$, since $P(n)\ne P(n+1)$); it does not show the
-  density exists.
-- [[../wiki/problems/arithmetic_functions/E0372/_index|Problem 372]]:
-  context only. The result concerns one step $P(n)>P(n+1)$ and says nothing
-  about $P(n)>P(n+1)>P(n+2)$.

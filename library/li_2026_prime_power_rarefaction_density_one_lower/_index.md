@@ -1,15 +1,20 @@
 ---
 name: li_2026_prime_power_rarefaction_density_one_lower
+title: "Li (2026): Prime-Power Rarefaction and a Density-One Lower Bound"
 desc: |
-  Proves that the factorial-excess function is at least (3(k-1)/log 12 - eps)
-  log n for almost all n, with a pointwise upper bound of (k-1) log_2 n +
-  log_2 log n + O_k(1).
+  For fixed k >= 2 the factorial excess g_k(n) is at least
+  (3(k-1)/log 12 - eps) log n for almost all n and at most
+  (k-1) log_2 n + log_2 log n + O_k(1), through a normal-order theorem for
+  base-p digit sums of S-unit multiples. Context for the binary digit sums
+  and Kummer carries of the 3x+1 ledger L541.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T17:04:21Z
 ---
 
-# li_2026_prime_power_rarefaction_density_one_lower
+# Li (2026): Prime-Power Rarefaction and a Density-One Lower Bound
 
 [[_index|..]]
 
@@ -52,25 +57,11 @@ for one or two frequencies, uniform in the coefficients, which the paper derives
 statement coming from the p-adic subspace theorem. The coefficient 3(k-1)/log 12
 then comes from writing targets in mixed bases 2 and 3, from digit estimates
 over two blocks, and from a Kummer-type sieve over large primes. The paper
-addresses the Erdős-Graham question recorded as Problem 400, on the size of the
-excess for almost all n and on average, and in particular whether one constant
-c_k governs both; its bracket leaves that constant undetermined. The paper
-records that SamKorsky independently announced the same density-one lower
-bound, with the same coefficient 3(k-1)/log 12, on the Erdős Problems forum
-(posts of 16-20 June 2026), before the preprint was posted on 22 June 2026.
+addresses the Erdős-Graham question on the size of the excess for almost all n
+and on average, and in particular whether one constant c_k governs both; its
+bracket leaves that constant undetermined.
 
 Source: <https://arxiv.org/abs/2606.23661v2>.
-
-**Bears on.** [[../wiki/problems/factorials_binomials/E0400/_index|#400]]:
-the problem's g_k(n) is the paper's (1.1), and the paper names the problem
-(p. 1). Theorem 1.1 (p. 1) gives g_k(n) >= (3(k-1)/log 12 - eps) log n for
-almost all n, Theorem 1.2 (p. 2) gives g_k(n) <= (k-1) log_2 n + log_2 log
-n + O_k(1) for every large n, and Corollary 1.3 (p. 2) places the lower and
-upper limits of (1/(x log x)) sum_{n<=x} g_k(n) in [3(k-1)/log 12, (k-1)/log
-2]. None of them shows that the constant c_k the problem asks about exists
-([[li_2026_prime_power_rarefaction_density_one_lower/theorem_1_1|theorem_1_1]],
-[[li_2026_prime_power_rarefaction_density_one_lower/theorem_1_2|theorem_1_2]],
-[[li_2026_prime_power_rarefaction_density_one_lower/corollary_1_3|corollary_1_3]]).
 
 **Results.** Page numbers are those of arXiv:2606.23661v2, whose PDF pages
 are numbered as printed.
@@ -99,3 +90,21 @@ Theorems 1.1 and 1.4 for their structure only.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, and a possible technique, for binary digit sums along
+the 3x+1 map. In the [[../wiki/theory/g2_divergence/_index|divergence area]],
+[[../wiki/theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]]
+tracks s_2 along the odd points of an orbit through an exact Kummer carry
+ledger, the carry count of the addition 2x + (x+1) = 3x + 1. Theorem 1.4 is a
+normal-order theorem for the digit sums of S-unit multiples: with S = {3} and
+P = {2}, for all but o(U) of the u in an interval of at least c_I U integers
+in [c_0 U, C_0 U], s_2(3^a u + b) lies within eps log_2(3^a U) of
+(1/2) log_2(3^a U), uniformly in 3^a <= U^C and |b| <= (log U)^C, by way of
+the p-adic subspace theorem. Theorem 1.2 bounds a 2-adic valuation by counting
+binary carries with Kummer's theorem, and Theorem 1.1 writes its targets in
+the mixed bases 2 and 3. Theorem 1.4 averages over u in an interval with one
+multiplier and a small shift, so it says nothing about the points of a single
+orbit and does not supply the Cesàro bound that L541 leaves open; no lead or
+claim consumes it.

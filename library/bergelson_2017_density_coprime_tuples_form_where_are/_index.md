@@ -1,15 +1,20 @@
 ---
 name: bergelson_2017_density_coprime_tuples_form_where_are
+title: "Bergelson–Richter (2017): On the density of coprime tuples of the form (n, ⌊f_1(n)⌋, …, ⌊f_k(n)⌋)"
 desc: |
-  Proves that, under growth and separation conditions, the set of n making n
-  and the floors of k Hardy-field functions coprime has natural density one
-  over the zeta value at k+1.
+  For Hardy-field functions f_1, ..., f_k above log t log_4 t, each between
+  consecutive powers of t and pairwise separated, the n with gcd(n, floor
+  f_1(n), ..., floor f_k(n)) = 1 have density 1/zeta(k+1), via discrepancy
+  estimates. Context for distribution modulo 1 (Mahler's 3/2 problem,
+  Benford's law for 3x+1); not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T18:25:18Z
 ---
 
-# bergelson_2017_density_coprime_tuples_form_where_are
+# Bergelson–Richter (2017): On the density of coprime tuples of the form (n, ⌊f_1(n)⌋, …, ⌊f_k(n)⌋)
 
 [[_index|..]]
 
@@ -60,10 +65,11 @@ Delmer and Deshouillers (Period. Math. Hungar. 45 (2002) 15--20, the general
 case), and cites Erdős and Lorentz, quoting their heuristic that coprimality
 should persist whenever g(n) does not preserve arithmetic properties of n;
 Section 7 (pp. 23--24) lists four open questions, among them whether (C) can
-be weakened to f_{i+1}/f_i ≻ 1 and whether (B) can be weakened. For Erdős
-problem 1149, the paper lists n^c with c not an integer among the functions
-to which Theorem 1 applies (p. 3), and f(t) = t^alpha with alpha > 0 not an
-integer meets (A) and (B) with j = ceil(alpha); the introduction credits this
+be weakened to f_{i+1}/f_i ≻ 1 and whether (B) can be weakened. The paper
+lists n^c with c not an integer among the functions to which Theorem 1
+applies (p. 3), and f(t) = t^alpha with alpha > 0 not an integer meets (A)
+and (B) with j = ceil(alpha), so Theorem 1 gives density 6/pi^2 for the
+integers n with gcd(n, floor(n^alpha)) = 1; the introduction credits this
 case to Lambek and Moser and to Delmer and Deshouillers.
 
 Source: <https://arxiv.org/abs/1611.08044v2>. The copy read for this card is the
@@ -72,11 +78,6 @@ date October 3, 2018; the pages cited on this card and its result pages are
 the preprint's, numbered 1 to 26. The arXiv record names arXiv's
 non-exclusive distribution license (arXiv:1611.08044), every other right
 reserved.
-
-**Bears on.** [[../wiki/problems/integer_sequences/E1149/_index|#1149]]:
-[[bergelson_2017_density_coprime_tuples_form_where_are/theorem_1|Theorem 1]]
-(p. 3) with f(t) = t^alpha gives density 6/pi^2 for the integers n with
-gcd(n, floor(n^alpha)) = 1, for every alpha > 0 that is not an integer.
 
 **Results.**
 
@@ -90,3 +91,21 @@ gcd(n, floor(n^alpha)) = 1, for every alpha > 0 that is not an integer.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, for the corpus's questions on distribution modulo 1.
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+asks whether the fractional parts of x(3/2)^n can stay in [0, 1/2) for every n,
+and [[lagarias_soundararajan_2006_benford/_index|Lagarias–Soundararajan (2006)]]
+measure how closely the logarithms of most finite 3x+1 orbit prefixes approach
+uniform distribution modulo 1. This paper's density formulas rest on input of
+the same kind for another family of sequences: van der Corput bounds for
+exponential sums of Hardy-field functions become discrepancy estimates through
+the Erdős–Turán–Koksma inequality (Theorem 15, p. 14), so that for each d in a
+range the n <= N with d dividing n and every floor(f_i(n)) number about
+N/d^(k+1); for slowly growing f_1 the proof uses Boshernitzan's equidistribution
+theorem instead. That is a possible technique, not a consumed result: conditions
+(A) and (B) confine each f_i between two consecutive powers of t, so neither
+x(3/2)^n nor a 3x+1 orbit is in scope, and the paper says nothing about either.
+No claim or lead cites the source.

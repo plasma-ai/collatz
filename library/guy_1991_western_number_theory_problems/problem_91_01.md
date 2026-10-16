@@ -5,7 +5,7 @@ desc: |
   Erdős's 1991 question whether more than cn integers up to n, n large,
   always contain three with pairwise the same least common multiple, with
   its r-fold form, Pomerance's prime-factor variant and the union question
-  for subsets of an n-set; the [Guy91] source of Problem 536.
+  for subsets of an n-set.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -50,19 +50,3 @@ None. The set poses the questions and stops.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0536/_index|Problem 536]]: the first
-  question, for three integers, is the density form of the problem: it asks
-  whether $f(N)=o(N)$, where $f(N)$ is the largest size of a subset of
-  $\{1,\ldots,N\}$ with no three distinct members having pairwise the same
-  least common multiple. This item is erdosproblems.com's [Guy91] for the
-  problem. The $r$-fold question and Pomerance's variant are not part of the
-  problem's statement. The set records no result on any of them.
-- [[../wiki/problems/set_systems/E0857/_index|Problem 857]]: the union
-  question is the case $k=3$ of the problem's $m(n,k)$. Replacing each $A_i$
-  by its complement in $S$ turns pairwise equal unions into pairwise equal
-  intersections and back, so the least $t_n$ is $m(n,3)$, with the $A_i$
-  read as distinct sets as the problem reads them. The set calls it "perhaps
-  a related combinatorial problem" and records no result on it.

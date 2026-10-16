@@ -74,9 +74,7 @@ has the same distribution as $P$.
 
 ## Bears on
 
-- [[../wiki/problems/polynomials/E0522/_index|Problem 522]]: the problem asks
-  whether the number $R_n$ of roots of a random $\pm1$ polynomial of degree
-  $n$ in the closed disk $|z|\le1$ satisfies $R_n/(n/2)\to1$ almost surely.
-  Theorem 1 gives $\nu_n(\mathbb D)/n\to1/2$ in probability for degree
-  $n-1$, with deviation below $n^{9/10}$ with probability tending to 1; it
-  proves convergence in probability, not almost sure convergence.
+- [[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/parity_series_probe/_index|L172's Probe D door]]:
+  context only; the
+  [[yakir_2021_approximately_half_roots_random_littlewood_polynomial/_index|source card]] states
+  the tie.

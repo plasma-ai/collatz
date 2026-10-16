@@ -1,19 +1,20 @@
 ---
 name: jenw1n_2026_erdos_354_part_i_lean_proof
-title: "JenW1N: Lean proof of Problem 354 part (i), Conjectures.io record 815c1d5f"
+title: "JenW1N (2026): Erdős problem 354 - part i"
 desc: |
-  Lean proof, accepted and paid by the bounty site Conjectures.io in September
-  2026, that for two positive reals with irrational ratio every sufficiently
-  large integer is a sum of floors of their doubling multiples with each index
-  used at most once, the first question of Problem 354 in erdosproblems.com's
-  exact reading; Conjectures.io's solution file is not held, was read as text
-  and was replayed in the kernel here, and no refereed publication exists.
+  Lean proof, accepted by the bounty site Conjectures.io in September 2026,
+  that for positive reals alpha, beta with irrational ratio every sufficiently
+  large integer is a sum of terms floor(2^s alpha) and floor(2^t beta), each
+  index used at most once, by joinings and rigidity on binary digit shifts;
+  replayed in the kernel here. Context for 2-adic and symbolic dynamics.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-28T03:20:00Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# JenW1N: Lean proof of Problem 354 part (i), Conjectures.io record 815c1d5f
+# JenW1N (2026): Erdős problem 354 - part i
 
 [[_index|..]]
 
@@ -21,9 +22,10 @@ updated: 2026-10-15T23:40:39Z
 report, the task's pinned statement and the public standing of the result
 on 2026-09-28.
 
-[[jenw1n_2026_erdos_354_part_i_lean_proof/target|target]]: The accepted theorem: the formal-conjectures statement of the first question
-of Problem 354 with its answer instantiated to true, unfolded to the
-erdosproblems.com wording, with the proof's reduction chain.
+[[jenw1n_2026_erdos_354_part_i_lean_proof/target|target]]: The accepted theorem: the formal-conjectures statement
+Erdos354.erdos_354.parts.i with its answer instantiated to true, unfolded
+to sums of floor(2^s alpha) and floor(2^t beta) over finite index sets,
+with the proof's reduction chain.
 
 ***
 
@@ -38,12 +40,11 @@ publishes Erdős problems as Lean statements pinned to a commit of the
 formal-conjectures catalog and pays for kernel-checked proofs accepted in
 its review.
 
-The folder holds no folder-name PDF: the source is the Lean file
-Conjectures.io's record publishes, with no write-up, so the folder-name Markdown
-file [source record](source_record.md) is the source
-itself and records the URLs, the verified statement, Conjectures.io's dates, its
+The folder holds no PDF: the source is the Lean file Conjectures.io's record
+publishes, with no write-up, and the [source record](source_record.md) gives
+the URLs and records the verified statement, Conjectures.io's dates, its
 review decision and verification report, and the public standing of the
-result (the library's no-PDF shape). The Lean file is not held:
+result. The Lean file is not held:
 Conjectures.io's terms of service license submissions to Conjectures.io alone,
 as the
 [[conjectures_io_2026_lean_solutions_erdos_problems/_index|shared record of the Conjectures.io replays]]
@@ -72,12 +73,6 @@ rigidity) was not read line by line; the file was rebuilt, after changes for
 Mathlib's `ProbabilityMeasure.map`, and its target replayed in the kernel on the
 repository's pinned toolchain. No proof was verified here by reading.
 
-**Bears on.** [[../wiki/problems/additive_bases/E0354/_index|Problem 354]]: the
-status-defining source for the first question (base $2$), answered yes
-exactly in the erdosproblems.com formulation; the second question (a base
-$\gamma\in(1,2)$), strong completeness and the set-union reading are
-untouched.
-
 ## The verified statement
 
 The record page, the task page and the task bundle's `source-metadata.json`
@@ -103,8 +98,7 @@ says: for all $\alpha,\beta>0$ with $\alpha/\beta$ irrational, every
 sufficiently large integer is
 $\sum_{s\in S}\lfloor2^s\alpha\rfloor+\sum_{t\in T}\lfloor2^t\beta\rfloor$ for
 some finite $S,T\subset\mathbb N$, each index used at most once and equal values
-at different indices counted separately, which is erdosproblems.com's "That is"
-clause read clause for clause (the [result page](target.md) gives the
+at different indices counted separately (the [result page](target.md) gives the
 correspondence). The proof's own lemmas `interleave_even` and `interleave_odd`
 (lines 268--274) unfold formal-conjectures' `interleave` by `simp` into the two
 floor sequences; they compile only against the corrected `n / 2` form of the
@@ -136,9 +130,9 @@ criterion leaves the relevant two-ray case unresolved"; the full proof claim
 posted on 13 September, with a repository created 12 September, "is later than
 acceptance"), and that these findings "are not a guarantee of absolute novelty".
 Conjectures.io's certification is reported, not counted: no refereed
-publication, no write-up, no erdosproblems.com acceptance and no
-formal-conjectures catalog agreement was found on 2026-09-28;
-formal-conjectures' default branch keeps both parts `research open`.
+publication, no write-up and no formal-conjectures catalog agreement was found
+on 2026-09-28; formal-conjectures' default branch keeps both parts
+`research open`.
 
 ## Route of the proof file
 
@@ -193,6 +187,28 @@ part (ii) Lean proof the review mentions is
 [[kitamura_2026_lean_proof_erdos_problem_354_ii/_index|kitamura_2026_lean_proof_erdos_problem_354_ii]],
 and Fan's criterion is
 [[fan_2026_strongly_complete_sets_conjecture_erdos/_index|fan_2026_strongly_complete_sets_conjecture_erdos]];
-the problem's origin is
+the question's origin is
 [[graham_1971_sums_integers_taken_fixed_sequence/question_12|Question 12]]
 of Graham's 1971 survey.
+
+## Bears on
+
+**Bears on.** Context only, for the corpus's 2-adic and symbolic dynamics.
+The proof reads $\lfloor2^n\alpha\rfloor$ through the binary digits of
+$\alpha$, that is, through the orbit of $\alpha$ under the doubling map, and
+its core (not read line by line here) is a joining and $L^2$ rigidity argument
+on the shift spaces of two such digit sequences, built from their empirical
+measures. The
+[[../wiki/theory/wall/foundations/_index|2-adic dynamics foundations of the wall]]
+work in the same symbolic setting:
+[[../wiki/theory/wall/foundations/L30_golden_mean_conjugacy/_index|L30]]
+conjugates the charter map on $\mathbb Z_2$ to the golden-mean subshift
+through its parity itinerary, and
+[[../wiki/theory/wall/foundations/L31_divergent_boundary_conditions/_index|L31]]
+packages the itinerary of a divergent orbit into empirical-limit measures,
+against which its rigidity statements must be phrased. The file is a
+kernel-checked Lean development of empirical-measure and joining arguments
+over Mathlib's measure theory, so it is a possible model for formalizing such
+steps in the corpus's Lean work. It concerns one doubling map acting on two
+reals, with no $3x+1$ branch and no integer orbit, so it supplies no statement
+about Collatz orbits; no lead or claim consumes it, and no verdict changes.

@@ -85,13 +85,6 @@ reduces to an integral estimated with bounds for uniform order statistics
 
 ## Bears on
 
-- [[../wiki/problems/divisors/E0859/_index|Problem 859]]: with
-  $y=t/(\log t)^2$ and $z=t$ one has $u\asymp\log\log t/\log t$, and the case
-  $2y\le z\le y^2$ of (v) gives, for large $t$ and letting $x\to\infty$, that the integers with a
-  divisor in $(t/(\log t)^2,t]$ have density of order
-  $(\log t)^{-\delta}(\log\log t)^{\delta-3/2}$. This is a statement about
-  divisors in an interval, not about $d_t$; the paper never estimates $d_t$.
-- The base of [[ford_2008_distribution_integers_divisor_given_interval/corollary_2|Corollary 2]],
-  [[ford_2008_distribution_integers_divisor_given_interval/corollary_3|Corollary 3]] and
-  [[ford_2008_distribution_integers_divisor_given_interval/corollary_5|Corollary 5]], which carry the rows for
-  Problems 446, 450, 896 and 448.
+- [[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/positive_walk_toolkit|The direct positive-walk proof of the sharp-survival door]]:
+  the uniform order-statistics barrier bounds behind this theorem's proof
+  (Section 11) are a possible technique there, as the source card says.

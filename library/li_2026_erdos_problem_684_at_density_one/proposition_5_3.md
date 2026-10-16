@@ -71,8 +71,7 @@ and 5.2 (pp. 8--10), all of the same paper.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0684/_index|Problem 684]]: the
-  concentration from which
-  [[li_2026_erdos_problem_684_at_density_one/theorem_1_1|Theorem 1.1]]
-  locates the first crossing of $n^c$ for almost all $n$; it says nothing
-  about the integers it discards, where the problem's worst case may lie.
+Context for the carry ledger of
+[[../wiki/theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]],
+as the [[li_2026_erdos_problem_684_at_density_one/_index|source card]]
+explains; not consumed.

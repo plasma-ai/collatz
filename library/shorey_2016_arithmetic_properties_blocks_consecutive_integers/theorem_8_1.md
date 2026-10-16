@@ -71,4 +71,7 @@ read is named on the
 
 ## Bears on
 
-No Erdős problem is linked to this result in the corpus.
+- [[rozier_2023_abc/_index|Rozier (2023)]]: another bound conditional on the
+  abc conjecture, context only, as the
+  [[shorey_2016_arithmetic_properties_blocks_consecutive_integers/_index|source card]]
+  explains.

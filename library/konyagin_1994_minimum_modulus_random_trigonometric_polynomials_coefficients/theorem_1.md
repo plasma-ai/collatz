@@ -90,12 +90,8 @@ edition read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/polynomials/E0525/_index|Problem 525]]: for $|z|=1$,
-  $z=e^{ix}$, a degree $n$ polynomial $f$ with $\pm1$ coefficients has
-  $|f(z)|=|T(x)|$ for the polynomial $T$ with $n+1$ terms and the same
-  signs. Applied with $n+1$ terms, Theorem 1 gives
-  $\min_{|z|=1}|f(z)|\le(n+1)^{-1/2+\varepsilon}$ for all but $o(2^{n+1})$
-  of the sign choices, for each fixed $\varepsilon>0$. For
-  $0<\varepsilon<1/2$ this bound is below $1$, so it answers the problem's
-  first question yes, and it bounds the minimum in the second from above. The paper gives no lower bound for
-  the minimum.
+Random-model context only for the boundary behavior of the parity series in
+[[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/parity_series_probe/_index|Probe D]];
+the
+[[konyagin_1994_minimum_modulus_random_trigonometric_polynomials_coefficients/_index|source card]]
+states the tie.

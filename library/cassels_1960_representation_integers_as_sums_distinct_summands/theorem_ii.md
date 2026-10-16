@@ -75,25 +75,3 @@ No other result page of this paper. The proof cites Khintchine, Neuer Beweis
 und Verallgemeinerung eines Hurwitzschen Satzes, Math. Annalen 111 (1935),
 631--637, and Cassels, An introduction to Diophantine approximation
 (Cambridge, 1957), Chapters I and IV.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0253/_index|Problem 253]]: the
-  problem asks whether a sequence with $a_{i+1}/a_i\to1$, such that every
-  infinite arithmetic progression contains infinitely many sums of distinct
-  $a_i$, must represent every large integer. For
-  $\varepsilon\le\frac12$, property (i) gives $c_{n+1}/c_n\to1$; property (ii)
-  puts infinitely many elements of $\mathfrak C$, each a sum of one element,
-  in every infinite arithmetic progression; and property (iii) leaves
-  infinitely many integers unrepresented (an observation of this page). So
-  for such $\varepsilon$ the set $\mathfrak C$ satisfies the problem's
-  hypotheses and fails its conclusion.
-- [[../wiki/problems/integer_sequences/E0254/_index|Problem 254]]: for
-  $\varepsilon<\frac12$, property (i) makes $C(2n)-C(n)$ tend to infinity,
-  and the proof's Corollary 2 gives $\sum_{c\in\mathfrak C}\lVert
-  c\theta\rVert<\infty$ at $\theta$ the fractional part of $\alpha$, so
-  $\mathfrak C$ meets the problem's growth hypothesis but not its
-  distance-sum hypothesis (an observation of this page, from the proof
-  rather than the theorem's statement). The set therefore shows that the
-  distance-sum hypothesis cannot simply be dropped; it does not bear on the
-  problem's statement as posed.

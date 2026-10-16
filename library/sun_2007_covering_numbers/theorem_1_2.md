@@ -60,7 +60,3 @@ $p_1^{\alpha_1}\cdots p_r^{\alpha_r}$ is a covering number and
 $\prod_{t<r}p_t^{\alpha_t}$ is not, then
 $\prod_{t<r}(\alpha_t+1)\ge p_r$; its proof cites a counting theorem of
 Z. W. Sun and Z. H. Sun (1987), or the author's 1996 paper, Corollary 3.
-
-## Bears on
-
-No problem directly.

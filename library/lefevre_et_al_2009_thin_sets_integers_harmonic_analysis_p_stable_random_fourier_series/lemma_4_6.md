@@ -53,9 +53,9 @@ None within the paper.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: background
-  only. For positive integers the lemma glues a tenth of each of finitely many
-  dissociated sets of geometrically growing sizes into one dissociated set. It
-  keeps only part of each block and needs the growth ratio $R$, so it does not
-  by itself partition a proportionately dissociated set into finitely many
-  dissociated sets.
+- [[../wiki/research/g0_cycles/real_relaxation_barrier_l5/doors/s_unit_subspace_recast/_index|L5's S-unit door]]
+  and
+  [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/staircase_descent_theorem/_index|L526's staircase descent lead]]:
+  background only; the
+  [[lefevre_et_al_2009_thin_sets_integers_harmonic_analysis_p_stable_random_fourier_series/_index|source card]]
+  states the tie.

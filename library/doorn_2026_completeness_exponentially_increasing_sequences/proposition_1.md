@@ -42,8 +42,3 @@ large $n$, so $s_n-1$ is not a subset sum for large $n$ (p. 4).
 ## Dependencies
 
 Lemma 2 of the paper (p. 3).
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0349/_index|Problem 349]]: decides every pair with $\alpha\notin[1,2]$ (none complete) and
-  every pair with $\alpha=1$.

@@ -1,14 +1,20 @@
 ---
 name: erdos_1949_strong_law_large_numbers
+title: "Erdős (1949): On the strong law of large numbers"
 desc: |
-  Constructs a periodic function and a lacunary sequence for which averages of
-  its values diverge, and sharpens the Kac-Salem-Zygmund condition.
+  Erdős (1949): a 1-periodic f with mean zero and unit mean square and a
+  lacunary n_k whose averages of f(n_k x) are unbounded almost everywhere,
+  and the strong law along every lacunary sequence under a mean-square
+  Fourier tail O((log log n)^{-2-eps}). Metric context for the fractional
+  parts of x (3/2)^n in Mahler's 3/2 problem; it decides no given x.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T16:16:06Z
 ---
 
-# erdos_1949_strong_law_large_numbers
+# Erdős (1949): On the strong law of large numbers
 
 [[_index|..]]
 
@@ -78,21 +84,6 @@ print; the proofs were not independently reviewed. Result pages:
 [[erdos_1949_strong_law_large_numbers/theorem_2|theorem_2]] and
 [[erdos_1949_strong_law_large_numbers/remark_p52|remark_p52]].
 
-**Bears on.** [[../wiki/problems/discrepancy/E0995/_index|#995]]:
-[[erdos_1949_strong_law_large_numbers/remark_p52|displays (6) and (7)]] (p. 52) state without proof, for $f$
-normalized as in the paper, a lower bound $N(\log\log N)^{1/2-\epsilon}$ for
-the growth of $\sum_{k\le N}f(n_kx)$ attained by some $f$ and $n_k$ and an
-upper bound $o(N(\log N)^{1/2+\epsilon})$ for all; they do not answer the
-problem's $o(N\sqrt{\log\log N})$ question.
-[[../wiki/problems/analysis/E0996/_index|#996]]:
-[[erdos_1949_strong_law_large_numbers/theorem_2|Theorem 2]] (p. 51) proves the strong law under a tail of
-order $(\log\log n)^{-2-\epsilon}$ in mean square, stronger than the
-problem's $\log\log\log n$ condition, and
-[[erdos_1949_strong_law_large_numbers/theorem_1|the variant (5)]] (pp. 51--52) states without proof a
-divergent example with tail below $(\log\log\log n)^{-\epsilon}$ in mean
-square, $\epsilon$ unspecified; the paper notes the gap between them and decides nothing
-about the problem.
-
 **Results.**
 
 - [[erdos_1949_strong_law_large_numbers/theorem_1|Theorem 1]] (p. 51) and the variant (5) (pp. 51--52): some
@@ -105,3 +96,27 @@ about the problem.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: metric context for
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2
+problem]], which asks whether some $x>0$ keeps the fractional part of
+$x(3/2)^n$ in $[0,1/2)$ for every $n\ge0$, so that the frequency of such $n$
+among the first $N$ is $1$ for every $N$. The paper studies averages of a
+periodic $f$ along a lacunary sequence for almost every $x$:
+[[erdos_1949_strong_law_large_numbers/theorem_2|Theorem 2]] gives the strong
+law under the tail condition (4), and
+[[erdos_1949_strong_law_large_numbers/theorem_1|Theorem 1]] shows that some
+normalized $f$ and $n_k$ fail it. These are almost-everywhere statements: they
+decide no given $x$ and are silent on every null set of $x$, and the Z-numbers
+form one, by [[mahler_1968_powers_three_halves/_index|Mahler's]] bound (24) on
+their number. The setting asks only $n_{k+1}/n_k>c>1$, and whether the sketch
+of Theorem 2 covers a non-integer sequence such as $(3/2)^n$ was not checked
+here; the discrepancy theorem for real lacunary sequences that covers
+$(3/2)^n$ is carded at
+[[erdos_1949_uniform_distribution_modulo_1_lacunary_sequences/_index|Erdős–Koksma
+(1949)]], and the exceptional multipliers are constructed at
+[[peres_schlag_2010_lacunary_sequences/_index|Peres–Schlag (2010)]] and
+[[dubickas_2006_fractional_parts_lacunary/_index|Dubickas (2006)]]. The source
+is context, not a consumed result. No lead consumes it.

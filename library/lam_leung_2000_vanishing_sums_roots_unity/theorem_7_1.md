@@ -53,7 +53,3 @@ independently reviewed.
 J. Algebra 224 (2000), no. 1, 91--109, doi:10.1006/jabr.1999.8089. Labels and
 pages here are those of the edition read, named on the
 [[lam_leung_2000_vanishing_sums_roots_unity/_index|source card]].
-
-## Bears on
-
-No problem page directly.

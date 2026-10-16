@@ -1,15 +1,20 @@
 ---
 name: maynard_2020_primes_arithmetic_progressions_large_moduli_ii
+title: "Maynard (2020): Primes in arithmetic progressions to large moduli II: Well-factorable estimates"
 desc: |
-  Extends mean value theorems with well-factorable weights for primes in a
-  fixed residue class to triply well-factorable weights of level up to x to
-  the 3/5, improving Bombieri-Friedlander-Iwaniec.
+  Primes in one fixed residue class a, averaged over moduli q with
+  well-factorable weights: level x^(3/5) for triply well-factorable weights
+  and x^(7/12) for the linear sieve's upper bound weights, past
+  Bombieri-Friedlander-Iwaniec's x^(4/7). Context for the prime-reservoir
+  sieve behind the conditional-routes market's GRH-ARTIN row; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T15:54:55Z
 ---
 
-# maynard_2020_primes_arithmetic_progressions_large_moduli_ii
+# Maynard (2020): Primes in arithmetic progressions to large moduli II: Well-factorable estimates
 
 [[_index|..]]
 
@@ -53,10 +58,6 @@ progressions.
 
 Source: <https://arxiv.org/abs/2006.07088v1>.
 
-**Bears on.** [[../wiki/problems/additive_bases/E0158/_index|#158]]: the paper
-does not mention the problem; Theorem 1.2 averages over moduli in one fixed
-residue class and gives no estimate for a single modulus or varying residues.
-
 **Results.** Labels and pages are those of v1.
 
 - [[maynard_2020_primes_arithmetic_progressions_large_moduli_ii/theorem_1_1|Theorem 1.1]]
@@ -69,3 +70,25 @@ residue class and gives no estimate for a single modulus or varying residues.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The GRH-ARTIN row of
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|the conditional-routes market under L315]]
+takes its reservoir of primes with ord_p(2) = p - 1 from
+[[openai_2026_primitive_roots_every_admissible_integer_base/_index|OpenAI (2026), primitive roots for every admissible integer base]],
+whose prime construction runs a Brun-Hooley block sieve with
+Bombieri-Vinogradov distribution, and the row's target is
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|L568's dlog_avoidance_count lead]].
+With a = 1, pi(x;q,1) counts the primes p with q dividing p - 1, so Theorems
+1.1 and 1.2 carry the distribution of the divisors of shifted primes past the
+x^{1/2} of Bombieri-Vinogradov, for triply well-factorable weights and for the
+linear sieve's weights, the kind of input a sieve on p - 1, and so on the
+index (p - 1)/ord_p(2), consumes. That is context and a possible technique,
+not a consumed result: the theorems average over moduli in one fixed residue
+class and give no estimate for a single modulus or for varying residues, they
+say nothing about ord_p(2) or about the prime divisors of a rung 2^E - 3^k,
+and they advance none of the market's bridges THIN-ARTIN, CRT-ORDER and
+DL-POSITION. The row's kill for L568's every-rung target, by
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73 (vi)]],
+stands as the market records it.

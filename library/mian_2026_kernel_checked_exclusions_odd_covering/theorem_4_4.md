@@ -60,7 +60,3 @@ essential same-paper relaxation input; the finite CRT interface is
 stated in Lemma 4.3. The
 [[mian_2026_kernel_checked_exclusions_odd_covering/enumeration|enumeration page]]
 records all 23 arithmetic instances used by the main theorem.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]].

@@ -80,9 +80,5 @@ outline only. Nothing here is independently reviewed.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: the
-  source card compares the problem's gcd condition with this bound and records
-  why it does not apply: the binomial polynomials $\binom Xi$ and
-  $\binom Xj$ are not coprime, the problem imposes no almost-unit condition on
-  its top argument, and an upper bound on a gcd cannot give the positivity the
-  problem asks for. The paper does not mention the problem.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/_index|L526's small-order strata sieve]]:
+  context, not consumed; the source card's Bears on states the tie.

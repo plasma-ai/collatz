@@ -60,10 +60,14 @@ multiplicities in coset partitions of groups, J. Comb. Number Theory 3
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: for a finite
-  group, an exact covering by two or more cosets of pairwise different sizes
-  is a partition without multiplicity, so its indices satisfy a)--c), and in
-  a counterexample of least order also d). These are the conditions from
-  which the proof of
-  [[margolis_2019_herzog_schonheim_conjecture_small_groups/theorem_a|Theorem A]]
-  starts; they do not decide the problem.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context only, as the
+  [[margolis_2019_herzog_schonheim_conjecture_small_groups/_index|source card]]
+  says.
+
+For a finite group, an exact covering by two or more cosets of pairwise
+different sizes is a partition without multiplicity, so its indices satisfy
+a)--c), and in a counterexample of least order also d). These are the
+conditions from which the proof of
+[[margolis_2019_herzog_schonheim_conjecture_small_groups/theorem_a|Theorem A]]
+starts.

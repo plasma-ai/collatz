@@ -81,7 +81,3 @@ Lemmas 5.3–5.4, the certified Corollary 5.2, and the canonical density-paper
 termination proof linked by Theorem 5.1. That last proof explicitly imports
 Dusart's prime lower bound. No missing same-paper lemma or unverified
 floating-point optimization is used in this reconstruction.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Erdős Problem 7]], the odd-covering problem.

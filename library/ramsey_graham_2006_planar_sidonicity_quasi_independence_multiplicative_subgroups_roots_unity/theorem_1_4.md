@@ -64,13 +64,3 @@ $\sum1/p$ diverges, $r_n/\phi(r_n)\to\infty$.
 ## Dependencies
 
 - [[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/proposition_1_2|Proposition 1.2]].
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: in the
-  roots-of-unity analogue it exhibits Sidon sets that are finite unions of
-  independent, hence quasi-independent (dissociated), sets with the exact
-  number of pieces, and shows the full set of roots of unity is not a finite
-  union of independent sets; it says nothing about quasi-independent covers
-  of all roots of unity or about sets of natural numbers, and settles nothing
-  about the problem.

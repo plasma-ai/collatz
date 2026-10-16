@@ -73,11 +73,3 @@ single multiplier $\sqrt2$. Not reconstructed here.
 
 Theorems 3.3 and 3.4 of the paper; Beatty's theorem (cited to Fraenkel,
 Canad. J. Math. 21 (1969), 6--27, the paper's [3]; not held).
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E0482/_index|Problem 482]]: the original recurrence of
-  the problem's first paragraph computes, for every integer starting value
-  other than $-1$ and $0$, the binary digits of an explicit number of the
-  form $r\sqrt2-2\lfloor r/\sqrt2\rfloor$ or $2r\sqrt2-2\lfloor r\sqrt2\rfloor$;
-  the case $m=1$ is the problem's own identity.

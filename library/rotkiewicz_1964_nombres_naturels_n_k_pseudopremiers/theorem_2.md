@@ -79,9 +79,9 @@ $pn_i\equiv b\pmod a$ follows from $n_i\equiv1$ and $p\equiv b$.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0649/_index|Problem 649]]: the
-  problem lists this note under the key [Ro64b], and the erdosproblems.com
-  remarks cite that key for the statement that every prime $p>13$ has a prime
-  divisor $q>p$ of $2^{p-1}-1$. Neither this theorem nor Lemme 2 is that
-  statement, and neither says anything about the greatest prime factors of $n$
-  and $n+1$.
+Context only: Lemme 2 builds its pseudoprimes with Zsigmondy primitive
+divisors of $2^m-1$, the classical theorem that
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]] applies to
+$2^n-3^k$ along rays, as the
+[[rotkiewicz_1964_nombres_naturels_n_k_pseudopremiers/_index|source card]]
+explains.

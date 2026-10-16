@@ -57,12 +57,3 @@ factors above $x^{1-B+\delta}$, which gives (0.1) for $E=B-\delta$.
 ## Dependencies
 
 The definition of $\mathcal B$ through (0.3) and Mertens' theorem.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E1057/_index|Problem 1057]]: with
-  Theorem 1, if $\mathcal B=(0,1)$ then $\mathcal E=(0,1)$ and
-  $C(x)\ge x^{1-\varepsilon}$ for every $\varepsilon>0$ and all large $x$,
-  which with $C(x)\le x$ is the problem's $C(x)=x^{1-o(1)}$ (p. 707). The
-  hypothesis $\mathcal B=(0,1)$ is conjectural; the theorem does not decide
-  the problem.

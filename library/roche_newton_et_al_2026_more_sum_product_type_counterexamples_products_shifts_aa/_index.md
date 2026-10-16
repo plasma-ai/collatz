@@ -1,16 +1,20 @@
 ---
 name: roche_newton_et_al_2026_more_sum_product_type_counterexamples_products_shifts_aa
-title: "More sum-product type counterexamples: products with shifts and $AA+A$"
+title: "Roche-Newton, Schildkraut and Warren (2026): More sum-product type counterexamples: products with shifts and $AA+A$"
 desc: |
-  Strengthens the real sum-product counterexample to keep products with
-  additive terms and finitely many shifted product sets small, while exposing
-  the growing-degree obstruction to an integer or rational transfer.
+  Arbitrarily large finite real sets A with |AA+A+A| <= |A|^(2-c), so that
+  A+A, AA, AA+A, A(A+1) and (A+1)(A+1) all stay O(|A|^(2-c)), built in
+  totally real fields of growing degree. Context for the sum-product route
+  behind the BGK exponential-sum bounds over small multiplicative subgroups;
+  nothing consumed.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-18T02:00:29Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# More sum-product type counterexamples: products with shifts and $AA+A$
+# Roche-Newton, Schildkraut and Warren (2026): More sum-product type counterexamples: products with shifts and $AA+A$
 
 [[_index|..]]
 
@@ -74,11 +78,11 @@ Thus the paper does not replace the BSSZ algebraic-number-field mechanism; it
 shows that the same mechanism controls mixed additive--multiplicative
 incidences, not only the separate sumset and product set.
 
-For a possible transfer to [[../wiki/problems/additive_combinatorics/E0052/_index|E0052]], the
-stronger theorem gives a clean rational target: construct arbitrarily large
-finite $A\subset\mathbb Q$ with $|AA+A+A|\leq |A|^{2-c}$.  Clearing one common
-denominator then sends $A$ to an integer set without changing the cardinalities
-of $A+A$ or $AA$, so this would refute the proposed integer lower bound.  The
+For a possible transfer to the integers, the stronger theorem gives a clean
+rational target: construct arbitrarily large finite $A\subset\mathbb Q$ with
+$|AA+A+A|\leq |A|^{2-c}$.  Clearing one common denominator then sends $A$ to an
+integer set without changing the cardinalities of $A+A$ or $AA$, so this would
+refute the sum-product conjecture over the integers.  The
 simultaneous smallness above is useful extra structure for seeking such a
 rational model or specialization, but the paper supplies neither one.
 
@@ -105,9 +109,23 @@ statement.
 
 Source: <https://arxiv.org/abs/2606.24583v2>.
 
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0052/_index|#52]]
-
 **Result locators in the complete Markdown reading copy.** Introduction,
 Theorems 1--3; Comparing $\mathbb R$ with $\mathbb Z$, Corollary 1;
 Construction, Theorem 4, Lemmas 1--2, and equations (1)--(3); Variants,
 Theorem 5.
+
+## Bears on
+
+**Bears on.** The sum-product route to cancellation in exponential sums over
+small multiplicative subgroups of prime fields, carded as
+[[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain–Glibichuk–Konyagin (2006)]]
+with its proof account in
+[[kowalski_2024_exponential_sums_small_subgroups/_index|Kowalski (2024)]] on
+[[number_theory_exponential_sums|the exponential-sums shelf]], runs through a
+sum-product theorem in F_p. This paper is context for how far sum-product growth
+can fall short of quadratic, not a consumed result: over R, for sets built in
+totally real fields of growing degree, even the mixed expander AA+A+A stays
+below |A|^(2-c). Its theorems are upper bounds on growth for real sets; they say
+nothing about F_p, about multiplicative subgroups or about exponential sums, and
+they neither supply nor contradict the F_p growth the BGK mechanism uses. No
+claim or lead cites the source.

@@ -53,7 +53,3 @@ Thus $L$ is odd too.
 p. 5, Lemma 4.2 and §4.2. Complete deduction from Lemma 4.1 and
 elementary divisor arithmetic. The authors describe this density
 observation as folklore, without a novelty claim.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]].

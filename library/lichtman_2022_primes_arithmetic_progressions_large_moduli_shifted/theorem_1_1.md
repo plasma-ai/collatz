@@ -80,13 +80,6 @@ count of all the quadruples, which the paper takes from Baker and Harman
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0821/_index|Problem 821]]:
-  through the Erdős--Pomerance method, the theorem gives
-  [[lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/corollary_1_3|Corollary 1.3]], infinitely many $m$ with at least
-  $m^{0.7156}$ solutions of $\varphi(n)=m$. The theorem itself says
-  nothing about totient fibers.
-- [[../wiki/problems/integer_sequences/E1057/_index|Problem 1057]]:
-  combined with Harman's form of the Alford--Granville--Pomerance bound, the
-  theorem gives [[lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/corollary_1_2|Corollary 1.2]], at least
-  $x^{0.3389}$ Carmichael numbers up to $x$ for large $x$. The theorem
-  itself says nothing about Carmichael numbers.
+Context for the library's primitive-root sources, as the
+[[lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/_index|source card]]
+states; no claim or lead consumes it.

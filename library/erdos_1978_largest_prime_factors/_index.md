@@ -1,14 +1,20 @@
 ---
 name: erdos_1978_largest_prime_factors
+title: "Erdős–Pomerance (1978): On the largest prime factors of n and n+1"
 desc: |
   Shows the largest prime factors of consecutive integers are almost never
-  close, and deduces that the Aaron numbers have density zero.
+  close, and deduces that the Aaron numbers have density zero. Context beside
+  the S-unit gap theorem that L427's bounded-type hop ceiling reads: the
+  paper's irrationality theorem rests on Pólya's finiteness of consecutive
+  smooth integers.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T14:56:45Z
 ---
 
-# erdos_1978_largest_prime_factors
+# Erdős–Pomerance (1978): On the largest prime factors of n and n+1
 
 [[_index|..]]
 
@@ -64,35 +70,16 @@ f(n) = f(n+1), have density 0, and Theorem 3 sharpens this to
 O(x/(log x)^{1-eps}) such n up to x. The authors state they cannot prove that
 the density of the n with P(n) > P(n+1) is 1/2, which they call almost
 certainly true (p. 311); since P(n) and P(n+1) are never equal, this is
-equivalent to the density 1/2 for the n with P(n) < P(n+1) that Problem 371
-asks for. They record examples and conjectures about longer runs of equal f
-values, noting the least n with f(n) = f(n+1) = f(n+2) is 417162 and
-conjecturing arbitrarily long runs. In section 7 (pp. 319--321) they show that
-P(n) < P(n+1) < P(n+2) for infinitely many n (one n = p^{2^{k_0}} - 1 for each
-odd prime p), say they cannot find infinitely many n with
-P(n) > P(n+1) > P(n+2) (display (20), p. 320), the pattern of Problem 372, and
-prove that sum eps_n/2^n is irrational, eps_n being 1 if P(n) > P(n+1) and 0
-if P(n) < P(n+1).
+equivalent to the density 1/2 for the n with P(n) < P(n+1). They record
+examples and conjectures about longer runs of equal f values, noting the
+least n with f(n) = f(n+1) = f(n+2) is 417162 and conjecturing arbitrarily
+long runs. In section 7 (pp. 319--321) they show that P(n) < P(n+1) < P(n+2)
+for infinitely many n (one n = p^{2^{k_0}} - 1 for each odd prime p), say
+they cannot find infinitely many n with P(n) > P(n+1) > P(n+2) (display (20),
+p. 320), and prove that sum eps_n/2^n is irrational, eps_n being 1 if
+P(n) > P(n+1) and 0 if P(n) < P(n+1).
 
 Source: <https://users.renyi.hu/~p_erdos/1978-29.pdf>.
-
-**Bears on.**
-
-- [[../wiki/problems/arithmetic_functions/E0371/_index|#371]]: the
-  [[erdos_1978_largest_prime_factors/corollary_p319|corollary on p. 319]]
-  gives lower density above 0.0099 for each ordering of P(n) and P(n+1), not the
-  density 1/2 the problem asks for;
-  [[erdos_1978_largest_prime_factors/theorem_1|Theorem 1]]
-  does not order them.
-- [[../wiki/problems/arithmetic_functions/E0372/_index|#372]]: the paper says it
-  cannot find infinitely many n with P(n) > P(n+1) > P(n+2) (display (20),
-  p. 320) and proves only the ascending pattern
-  ([[erdos_1978_largest_prime_factors/construction_p320|construction, p. 320]]);
-  the problem page records the statement as a conjecture of this paper.
-- [[../wiki/problems/irrationality/E0251/_index|#251]]: context only. The
-  irrationality of sum eps_n/2^n
-  ([[erdos_1978_largest_prime_factors/theorem_p320|p. 320]])
-  concerns a different 0/1 series and says nothing about sum p_n/2^n.
 
 **Results.** Page numbers are the journal's (pp. 311--321).
 
@@ -123,3 +110,25 @@ Source: <https://users.renyi.hu/~p_erdos/1978-29.pdf>.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only.
+[[../wiki/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|L427's bounded_type_hop_ceiling route]]
+bounds the depth of each bounded-type hop by Tijdeman's gap theorem for the
+integers composed of a fixed finite set of primes, read through its
+quotation in
+[[de_weger_1989_algorithms_diophantine_equations/_index|de Weger (1989)]],
+and
+[[../wiki/research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index|L579's pillai_source_pass lead]]
+maps the same theorem onto its claim's assembly. This paper works over all
+integers instead: its theorems are density statements about the largest
+prime factors of n and n + 1. Its contact with those smooth integers is in
+the
+[[erdos_1978_largest_prime_factors/theorem_p320|irrationality theorem on p. 320]],
+whose proof uses Pólya's theorem that the integers with no prime factor
+above p contain only finitely many consecutive pairs: the Størmer-type
+equation x + 1 = y in S-units, whose finiteness is the gap-one case of
+Tijdeman's theorem. The paper cites Pólya's theorem without proof, proves no
+gap or finiteness statement for S-integers, and supplies nothing either page
+consumes.

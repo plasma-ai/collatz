@@ -62,10 +62,7 @@ of the same paper.
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0125/_index|Problem 125]]: the
-  problem asks whether $A+B$ has positive lower density, where $A$ and $B$
-  are the integers with only digits $0,1$ in base $3$ and in base $4$; that
-  sumset is $\Sigma(\mathrm{Pow}(\{3,4\}),0)$. Proposition 5 shows its lower
-  density is at most $1015/1458$. An upper bound below $1$ does not decide
-  whether the lower density is positive, and the paper does not settle
-  it.
+- [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]:
+  context only; the proof uses the irrationality of $\log4/\log3$
+  qualitatively, where L328 is an effective measure for $\log_23$, and the
+  source card states the tie.

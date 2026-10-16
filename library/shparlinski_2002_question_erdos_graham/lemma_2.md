@@ -5,7 +5,7 @@ desc: |
   Shparlinski's exponential-sum bound: for an integer m >= 1 and X defined by
   m(2X)^{2m-1} = p - 1, every sum of e_p(a w^{-1}) over the products w of two
   primes from [X, 2X], with 1 <= a <= p - 1, has absolute value at most
-  2m^2 X^{2-1/2m^2}; it is the input to Theorem 3 on Problem 1180.
+  2m^2 X^{2-1/2m^2}; it is the input to Theorem 3.
 created: 2026-10-08T15:20:23Z
 updated: 2026-10-08T15:20:23Z
 ---
@@ -76,8 +76,7 @@ technique of Karatsuba's two 1995 papers in Izv. Ross. Akad. Nauk Ser. Mat.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E1180/_index|Problem 1180]]: no direct
-  bearing; the lemma is the exponential-sum input to
-  [[shparlinski_2002_question_erdos_graham/theorem_3|Theorem 3]],
-  the paper's answer to the question, and the problem page names it as the
-  step that rests on the Friedlander--Iwaniec theorem, which is not held.
+- [[../wiki/theory/g0_cycles/L84_shift_twisted_symmetrization_identities/_index|L84]]:
+  borderline context for its short-sum analytic gap, not a consumed result;
+  the [[shparlinski_2002_question_erdos_graham/_index|source digest]] states
+  why the lemma does not apply there.

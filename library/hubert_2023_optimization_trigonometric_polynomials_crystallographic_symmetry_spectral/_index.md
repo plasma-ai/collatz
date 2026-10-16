@@ -1,15 +1,20 @@
 ---
 name: hubert_2023_optimization_trigonometric_polynomials_crystallographic_symmetry_spectral
+title: "Hubert–Metzlaff–Moustrou–Riener (2023): Optimization of trigonometric polynomials with crystallographic symmetry and spectral bounds for set avoiding graphs"
 desc: |
-  Minimizes Weyl-invariant trigonometric polynomials via generalized Chebyshev
-  bases and computes spectral chromatic bounds for symmetric set avoiding
-  graphs.
+  Minimizes Weyl-invariant trigonometric polynomials through a moment and
+  sums-of-squares hierarchy in generalized Chebyshev bases, and computes
+  spectral bounds for the measurable chromatic number of symmetric set
+  avoiding graphs. A possible tool, weakly tied, for the corpus's certified
+  character-sum and Chebyshev-basis bounds (L492's spectral door, L178).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T15:54:55Z
 ---
 
-# hubert_2023_optimization_trigonometric_polynomials_crystallographic_symmetry_spectral
+# Hubert–Metzlaff–Moustrou–Riener (2023): Optimization of trigonometric polynomials with crystallographic symmetry and spectral bounds for set avoiding graphs
 
 [[_index|..]]
 
@@ -70,25 +75,9 @@ proves sharpness for the coroot lattices of types C_n and A_{n-1}, Theorem 4.10
 proves sharpness for chi(Z^n, B^1_2) = 2n, and Section 4.4 computes spectral
 bounds for boundaries of symmetric polytopes (Voronoi cells), which the abstract
 calls the first such bounds, with Proposition 4.15 giving sharpness for the
-boundary of the Voronoi cell of the C_n coroot lattice (the cube). The
-Bears-on rows below state how the paper relates to problems 508 and 1070.
+boundary of the Voronoi cell of the C_n coroot lattice (the cube).
 
 Source: <https://arxiv.org/abs/2303.09487v1>.
-
-**Bears on.** [[../wiki/problems/discrete_geometry/E0508/_index|#508]]: the
-problem asks for the chromatic number of the plane, with no condition on the
-color classes. The paper recalls (p. 20) the case V = R^2, S = S^1 of the
-measurable chromatic number as unsolved, but computes no bound for it; its
-spectral bounds ([[hubert_2023_optimization_trigonometric_polynomials_crystallographic_symmetry_spectral/theorem_4_2|Theorem 4.2]], p. 21) are lower bounds for
-measurable chromatic numbers, which do not bound the chromatic number of the
-plane from below, and its sharp cases concern lattices and polytope
-boundaries. The relation is one of method only.
-[[../wiki/problems/discrete_geometry/E1070/_index|#1070]]: the problem asks how
-large a unit-distance-free subset every n points of the plane contain. The
-paper treats no finite point sets and no planar unit-distance quantity; it
-cites (p. 21) density studies of the measurable chromatic number of the
-unit-distance graph without adding to them. The relation is one of method
-only.
 
 **Results.** Labels and pages are those of arXiv:2303.09487v1 (pp. 1--41).
 
@@ -128,3 +117,27 @@ only.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Two certified computations in the corpus bound quantities of this
+kind.
+[[../wiki/research/models_computation/survival_spectral_gap_l492/doors/reopened_spectral_program/_index|The
+reopened spectral program]] on the survival gap of
+[[../wiki/theory/models_computation/L492_survival_spectral_gap/_index|L492]]
+plans, as its first increment, certified enclosures of k-step character-sum
+contraction on the conductors 3^j ≤ 3^12, from exact character sums and
+interval arithmetic.
+[[../wiki/theory/wall/smooth_flow/L178_stage2_annihilation_test/_index|L178]]
+deforms Chamberland's extension by a quadratic with exact dyadic coefficients
+in the shifted Chebyshev basis on [−1, 0], certifies its admissibility by
+interval arithmetic, and names certified higher-degree Chebyshev truncations
+as its next step. The paper's moment and sums-of-squares hierarchy
+([[hubert_2023_optimization_trigonometric_polynomials_crystallographic_symmetry_spectral/theorem_3_5|Theorem 3.5]],
+p. 15) gives lower bounds for the minimum of a combination of generalized
+Chebyshev polynomials, as optimal values of semidefinite programs, and is a
+possible tool for such bounds over a continuum. The tie is weak: the hierarchy
+needs a trigonometric polynomial invariant under a crystallographic reflection
+group, while the spectral program's enclosures are finite exact sums and
+L178's deformation multiplies a polynomial in x by sin^2(πx). Nothing from the
+paper is consumed, and it supplies no certificate for either page.

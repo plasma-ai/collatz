@@ -1,14 +1,19 @@
 ---
 name: good_1974_reciprocal_series_fibonacci_numbers
+title: "Good (1974): A reciprocal series of Fibonacci numbers"
 desc: |
-  Evaluates the sum of reciprocals of Fibonacci numbers with index a power of
-  two in closed form as (7 minus root 5)/2.
+  Good (1974): the sum of 1/F_(2^k) over k >= 0 equals (7 - sqrt 5)/2,
+  through a closed form for its partial sums proved with Binet's formula. A
+  lacunary series over a Pisot recurrence with an algebraic value: a caution
+  for value statements about Pisot-recurrence seed series (L527).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T17:47:53Z
 ---
 
-# good_1974_reciprocal_series_fibonacci_numbers
+# Good (1974): A reciprocal series of Fibonacci numbers
 
 [[_index|..]]
 
@@ -30,10 +35,6 @@ Good remarks that the result resembles a formula for sqrt(m), m > 1, from his
 earlier note with T. N. Gover (his Reference 1), built from the quadratically
 recurrent sequence a_{n+1} = a_n^2 - 2, and quotes a divisibility curiosity
 about 5^{F_n} from his earlier joint work with R. A. Gaskins (his Reference 2).
-For Erdős problem 267, which asks whether the sum of 1/F_{n_k} must be
-irrational whenever n_{k+1}/n_k ≥ c > 1, the theorem is the instance
-n_k = 2^{k-1} (ratio exactly 2), whose value is an explicit quadratic
-irrational; it answers the question only for this one sequence.
 
 Source: <https://www.fq.math.ca/12-4.html>. No notice is printed on the one-page
 scan; the journal's volume contents page shows the site-wide footer "Copyright ©
@@ -50,10 +51,20 @@ scan; the journal's volume contents page shows the site-wide footer "Copyright �
 **Read status.** Claims checked: the Theorem and the identity in its proof
 were read on p. 346 of the printed note.
 
-**Bears on.** [[../wiki/problems/irrationality/E0267/_index|#267]] (the
-Theorem evaluates the sum for the single index sequence n_k = 2^{k-1}, ratio
-exactly 2, as the quadratic irrational (7 - sqrt 5)/2; the paper does not
-mention the general question or any other sequence)
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A caution, not a consumed result. Lane A of
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pisot_collar_skeleton/_index|the Pisot collar skeleton route of L527]]
+asks for value statements about seed series whose exponents follow an integer
+recurrence with a Pisot dominant root. The note's series runs over the
+lacunary indices 2^k (ratio exactly 2) of the Fibonacci numbers, whose
+recurrence has the golden ratio, a Pisot number, as its dominant root, and a
+closed form for its partial sums makes its value the quadratic irrational
+(7 - sqrt 5)/2. Lacunarity and a Pisot recurrence do not by themselves keep a
+value from being algebraic, so such a value statement needs an input that
+excludes identities of this kind. The note treats one real series and one
+index sequence; it says nothing about 2-adic values or about the Pisot roots
+below log2 3 that the route lists.

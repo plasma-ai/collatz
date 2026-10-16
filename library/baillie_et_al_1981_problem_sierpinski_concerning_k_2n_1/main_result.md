@@ -76,13 +76,3 @@ when $k>10000$ (p. 230). The $k$ for which none was found are Tables 1 and 3.
 and
 [[baillie_et_al_1981_problem_sierpinski_concerning_k_2n_1/table_3|Table 3]]
 (p. 230); Selfridge's covering of $78557$ (p. 229) for the upper end.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]: the paper
-  does not mention the problem. The result locates the least odd $k$ with
-  every $k\cdot2^n+1$, $n\ge1$, composite among finitely many candidates; it
-  does not decide whether any Sierpiński number lacks a finite covering set.
-  The problem's exponent range also includes $n=0$, which the paper excludes;
-  for odd $k>1$ the term $k+1$ is even and greater than $2$, and $1\cdot2+1=3$
-  is prime, so both definitions single out the same odd $k$.

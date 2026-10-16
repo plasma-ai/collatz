@@ -1,8 +1,8 @@
 ---
 name: plasma_ai_2026_normal_order_number_iterations_euler_s_function/evidence/verify/replay_receipt
-title: "Replay receipt: Plasma AI's Problem 408 formalization"
+title: "Replay receipt: Plasma AI's Euler-iteration formalization"
 desc: |
-  Build, Comparator check and kernel replay of Plasma AI's Problem 408
+  Build, Comparator check and kernel replay of Plasma AI's Euler-iteration
   formalization at 5b02bf9 on Lean v4.35.0, on 2026-10-14: Comparator accepts
   its three theorems against the challenge, each replays in the kernel from an
   empty environment, and each depends only on propext, Classical.choice and
@@ -65,11 +65,11 @@ caches. It took 1 h 25 min, most of it the compile.
 - **`#print axioms`** on each of the three: `propext`,
   `Classical.choice`, `Quot.sound`.
 
-**Statement check.** Whether the three statements say what Problem 408 and the
-preprint's Theorem 1.1 say is the separate, graded
+**Statement check.** Whether the three statements say what the questions they
+formalize and the preprint's Theorem 1.1 say is the separate, graded
 [[plasma_ai_2026_normal_order_number_iterations_euler_s_function/evidence/verify/statement_fidelity/_index|statement-fidelity audit]]:
-all three faithful, the coverage partial, since the problem's third question is
-not formalized.
+all three faithful, the coverage partial, since the third question posed with
+them, on the largest prime factor of $\phi_k(n)$, is not formalized.
 
 **Standing.** A locally rebuilt, kernel-replayed external formal proof whose
 whole statement a graded fresh-context review found faithful is documented

@@ -47,6 +47,3 @@ In particular, if two chosen classes are disjoint, their residues fail
 to agree modulo the gcd. In the chain argument, agreement modulo a
 common exact prime-power block forces the remaining prime supports to
 intersect.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]] and
-[[../wiki/problems/covering_systems/E1190/_index|Problem 1190]].

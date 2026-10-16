@@ -99,6 +99,9 @@ disjointness after dropping $\alpha$ are included explicitly.
 **Dependencies.** Theorem 1 and the powerful-part tail are fully linked.
 Theorem 1 retains the exact external smooth-number input stated in Lemma 1.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]]:
-an upper bound for its maximum with coefficient $1/6$ on the scale
-$T(x)$, not the sharp coefficient.
+**Bears on.** Context, not a consumed result, for the disjoint residue
+classes that class transpositions interchange in
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]],
+as the
+[[crootiii_2003_non_intersecting_arithmetic_progressions/_index|source card]]
+says.

@@ -72,9 +72,10 @@ Anwendungen, Math. Z. 18 (1923), 289--306; the edition read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/discrepancy/E0994/_index|Problem 994]]: the Satz is
-  the case of a single interval $E=\delta$, with an error term far smaller
-  than $o(n)$; the paper uses it to prove
-  [[khintchine_1923_ein_satz_uber_kettenbruche_mit/theorem_p305|the Satz of § 5]]
-  for unions of intervals. For a single interval the problem's relation
-  already holds for every irrational $x$, as the paper recalls.
+The paper uses it to prove
+[[khintchine_1923_ein_satz_uber_kettenbruche_mit/theorem_p305|the Satz of § 5]]
+for unions of intervals. In the corpus it is context only, beside the
+bounded-remainder theorems that
+[[../wiki/research/spine_potential/g1_tower_kill_l527/doors/kesten_timetable_discrepancy/_index|the walled Kesten timetable door of L527]]
+played; see the
+[[khintchine_1923_ein_satz_uber_kettenbruche_mit/_index|source card]].

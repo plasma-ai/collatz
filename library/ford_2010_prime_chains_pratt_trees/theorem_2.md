@@ -56,8 +56,3 @@ Pratt trees, Geom. Funct. Anal. 20 (2010), no. 5, 1231--1258,
 doi:10.1007/s00039-010-0089-0, arXiv:0904.0473; page numbers are those of the
 arXiv version 4 named on the
 [[ford_2010_prime_chains_pratt_trees/_index|source card]].
-
-## Bears on
-
-None. The theorem counts chains ending at a prime, not the growth of one
-infinite prime chain.

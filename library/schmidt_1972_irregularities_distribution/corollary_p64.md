@@ -68,16 +68,8 @@ of the same paper.
 
 ## Bears on
 
-- [[../wiki/problems/discrepancy/E0255/_index|Problem 255]]: the problem
-  asks whether every sequence $z_1,z_2,\ldots$ in $[0,1]$ has an interval
-  $I\subseteq[0,1]$ with $\limsup_N\lvert D_N(I)\rvert=\infty$, where
-  $D_N(I)=\#\{n\le N:z_n\in I\}-N\lvert I\rvert$. For $I=[0,\alpha)$ with
-  $\alpha\in(0,1]$, $\lvert D_N(I)\rvert$ is Schmidt's $D(N,\alpha)$, and
-  $\alpha\notin S(\infty)$ means exactly that this limsup is infinite. For a
-  sequence in $(0,1]$, the Corollary therefore gives the interval
-  $[0,\alpha)$ for every $\alpha$ in $(0,1]$ outside a countable set. The
-  Corollary is stated for sequences in $(0,1]$; the problem also admits
-  terms equal to $0$, a case the printed statement does not cover, although
-  the paper's own Section 7 example begins with the term $0$. The problem's
-  [[../wiki/problems/discrepancy/E0255/claims/1972_01_01_schmidt|claim page for this paper]]
-  records the paper's claim on the problem.
+Context only, beside the
+[[kesten_1966_bounded_remainder/_index|Kesten (1966)]] bounded-remainder
+characterization; the
+[[schmidt_1972_irregularities_distribution/_index|source card]] states the
+tie.

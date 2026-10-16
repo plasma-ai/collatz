@@ -84,7 +84,3 @@ Any nonempty exponent set at a point therefore has $d\ge2$. Once a finite
 set of possible points has been proved, these facts give the finite union
 of proper progressions in Theorem 3; points with empty exponent set are
 discarded.
-
-**Bears on.** Matrix analogs of the gcd questions in
-[[../wiki/problems/integer_sequences/E0820/_index|Problem 820]] and
-[[../wiki/problems/integer_sequences/E0770/_index|Problem 770]].

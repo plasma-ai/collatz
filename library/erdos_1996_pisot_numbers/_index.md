@@ -1,15 +1,20 @@
 ---
 name: erdos_1996_pisot_numbers
+title: "Erdős–Joó–Schnitzer (1996): On Pisot numbers"
 desc: |
-  Proves that for q below the golden ratio, q is Pisot exactly when the
-  spacings of sums of powers of q with digits up to two stay bounded away
-  from zero.
+  For 1 < q < (1+sqrt 5)/2, q is a Pisot number exactly when the finite sums
+  of powers of q with digits 0, 1, 2 have a positive least gap l_2(q).
+  Context for the Pisot case of the fractional parts of x alpha^n beside
+  Mahler's 3/2 problem, and for the singular Pisot parameters of Bernoulli
+  convolutions.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T15:19:19Z
 ---
 
-# erdos_1996_pisot_numbers
+# Erdős–Joó–Schnitzer (1996): On Pisot numbers
 
 [[_index|..]]
 
@@ -22,8 +27,8 @@ strengthening of Bugeaud's characterization through all digit sets.
 
 Erdős, P. and Joó, I. and Schnitzer, F. J., On {P}isot numbers. Ann. Univ.
 Sci. Budapest. Eötvös Sect. Math. **39** (1996), 95--99. "Received October
-6, 1995" (p. 95). The erdosproblems.com key EJS96. No Crossref record exists for
-the paper (bibliographic query, 2026-09-18).
+6, 1995" (p. 95). No Crossref record exists for the paper (bibliographic
+query, 2026-09-18).
 
 The copy read for this card is not the
 paper alone: it is the journal archive's file of the whole volume 39
@@ -58,12 +63,7 @@ series Σ s_n q^{-n}=0 with digits 0,±1 to the conjugates with |q_i|>1; Lemma 4
 constructs, for q ≤ A, a nontrivial expansion with digits 0,±1 splitting the
 naturals into two half-plane classes determined by the arguments of the
 conjugate's powers, which with Lemma 3 rules out conjugates of modulus above
-one (the remark after Lemma 4); Lemma 5 rules out conjugates of modulus one. The
-relevant part for problem 1096 is this spacing function: the problem asks
-whether, for q slightly above 1, the gaps x_{k+1}-x_k in the ordered set of
-sums of distinct powers of q tend to 0, and the theorem shows that a positive
-lower bound on such spacings (in the digit-2 form) is equivalent to q being
-Pisot, which fails for q close to 1.
+one (the remark after Lemma 4); Lemma 5 rules out conjugates of modulus one.
 
 ## Contents
 
@@ -85,16 +85,6 @@ Pages 95 and 99 were read on the page images, and the lemma statements and
 the two remarks on Lemma 4 on pp. 96 and 98; the Theorem is compiled as a
 statement with a proof pointer; no proof was checked and nothing here is
 independently reviewed.
-
-**Bears on.** [[../wiki/problems/number_theory/E1096/_index|#1096]], as the
-erdosproblems.com source for the digit-$2$ characterization: for
-$1<q<(1+\sqrt5)/2$, the spacings of the sums with digits $0,1,2$ stay bounded
-away from $0$ exactly when $q$ is Pisot; a result about a denser sequence than
-the problem's, which erdosproblems.com records as the improvement of Bugeaud's
-characterization, and which does not decide the problem: for Pisot $q$ it bounds
-the gaps of the problem's sums (a subset of the digit-$2$ sums) away from $0$,
-but the smallest Pisot number is about $1.3247$, and for non-Pisot $q$ its small
-gaps may use the digit $2$.
 
 **Results.**
 
@@ -119,3 +109,26 @@ gaps may use the digit $2$.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Pisot numbers are the exceptional bases for the fractional
+parts of $\xi\theta^n$:
+[[flatto_lagarias_pollington_1995_fractional_parts/_index|Flatto–Lagarias–Pollington (1995)]]
+record that for $\theta=\lambda^2$, with $\lambda$ a totally real Pisot
+number, a choice of $\xi>0$ makes the spread of $\{\xi\theta^n\}$ smaller
+than any $\varepsilon>0$, while for $\theta=3/2$ the spread is at least $1/3$
+for every $\xi>0$, the setting of
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]].
+The reciprocals of Pisot numbers are likewise the classical singular
+parameters of the Bernoulli convolutions that
+[[varju_2016_bernoulli_convolutions/_index|Varju (2016)]] surveys, recovered as
+Proposition 4.2 of the
+[[openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions/_index|arithmetic-classification preprint]].
+The [[erdos_1996_pisot_numbers/theorem|Theorem]] characterizes the Pisot
+numbers below the golden ratio by the positive least gap $l_2(q)$ between sums
+of powers of $q$ with digits $0,1,2$. The base $3/2$ lies in its range and is
+not an algebraic integer, so the Theorem gives $l_2(3/2)=0$; that concerns
+gaps between digit sums, not the fractional parts of $\xi(3/2)^n$, and
+settles nothing about Z-numbers. The source is context for the Pisot case,
+not a consumed result; no claim uses it.

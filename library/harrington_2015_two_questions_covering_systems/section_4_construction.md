@@ -29,5 +29,3 @@ reconstructed or independently verified here.
 
 **Bears on.** This proves the lower bound in
 [[harrington_2015_two_questions_covering_systems/question_1_4|Question 1.4]].
-It is motivated by [[../wiki/problems/covering_systems/E0002/_index|Problem 2]] but does not
-alter that problem's status.

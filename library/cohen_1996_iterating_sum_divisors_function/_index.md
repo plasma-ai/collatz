@@ -1,15 +1,20 @@
 ---
 name: cohen_1996_iterating_sum_divisors_function
+title: "Cohen–te Riele (1996): Iterating the sum-of-divisors function"
 desc: |
-  Tabulates numbers n with the m-th iterate of the sum-of-divisors function
-  equal to kn and tests six statements listed by Erdos, Granville, Pomerance
-  and Spiro.
+  Tabulates (m,k)-perfect numbers, sigma^m(n) = kn, builds (2,k)-perfect
+  ones from odd ones (Theorem 2.1), predicts least iterate counts (Theorem
+  3.1), and tests six open statements on sigma iterates by computation: the
+  orbits from 2 to 200 form 21 trees not meeting below 10^200. Context for
+  the 3x+1 orbit questions, as an integer iteration.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T16:43:12Z
 ---
 
-# cohen_1996_iterating_sum_divisors_function
+# Cohen–te Riele (1996): Iterating the sum-of-divisors function
 
 [[_index|..]]
 
@@ -68,18 +73,6 @@ is finite.
 Source:
 <https://projecteuclid.org/journals/experimental-mathematics/volume-5/issue-2/Iterating-the-sum-of-divisors-function/em/1047565640.full>.
 
-**Bears on.**
-[[../wiki/problems/arithmetic_functions/E0410/_index|#410]]: the problem is
-statement (iii) of the paper's p. 92 list. The paper gives numerical evidence
-for it (the values of h(n) on p. 98 and Table 4 on p. 99) and proves nothing
-about it; its observation that (iii) with eventual monotonicity of
-sigma_i(n)^(1/i) implies statement (ii) does not bear on the problem's answer.
-[[../wiki/problems/arithmetic_functions/E0412/_index|#412]]: the problem is
-statement (vi) of the same list, which the paper says it does not believe
-(p. 97). It reports that the sigma sequences from 2 to 200 fall into 21 trees
-that do not meet below 10^200 and conjectures that they never meet (p. 98),
-which would give a negative answer; the computation itself decides nothing.
-
 **Results.**
 [[cohen_1996_iterating_sum_divisors_function/theorem_2_1|Theorem 2.1]] (p. 93);
 [[cohen_1996_iterating_sum_divisors_function/theorem_2_2|Theorem 2.2]] (p. 94);
@@ -94,3 +87,25 @@ computations were not rerun.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only. The iteration $n,\sigma(n),\sigma^2(n),\ldots$
+is an integer map whose orbit questions parallel those the corpus tracks for
+the $3x+1$ map, and the paper is a computational study of six open
+statements about it, the list carded on
+[[erdos_1990_normal_behavior_iterates_arithmetic_functions/statements_p169|Erdős, Granville, Pomerance and Spiro's statements page]].
+Statement (vi), that any two $\sigma$-orbits meet, is the $\sigma$
+counterpart of the merging of all $3x+1$ orbits that the
+[[../wiki/problems/collatz/collatz_conjecture/_index|Collatz conjecture]]
+asserts. The paper finds that the orbits from 2 to 200 form 21 trees that do
+not meet below $10^{200}$ and conjectures that they never meet
+([[cohen_1996_iterating_sum_divisors_function/conjecture_p98|the tree conjecture]]),
+which would make the $\sigma$ answer negative; the computation itself decides
+nothing. Since $\sigma(n)>n$ for $n>1$, every such orbit increases, so the
+cycle and divergence questions of the $3x+1$ map have no counterpart here.
+The methods are computation and elementary multiplicative arguments, with
+nothing about parity words or the $3x+1$ map. The source is an arithmetic
+companion to the
+[[dynamics_iteration_theory|iteration-theory shelf]], whose sources treat
+analytic iteration. No claim or lead cites the source.

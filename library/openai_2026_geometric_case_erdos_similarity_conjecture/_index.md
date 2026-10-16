@@ -1,17 +1,20 @@
 ---
 name: openai_2026_geometric_case_erdos_similarity_conjecture
+title: "OpenAI (2026): The geometric case of the Erdős similarity conjecture"
 desc: |
-  A thirteen-page release manuscript claiming the geometric-progression case
-  of the Erdős similarity conjecture: for each fixed ratio q in (0,1) and each
-  eta, a compact subset of [0,1] of measure above 1-eta that contains no
-  nontrivial affine copy of {q^n : n >= 1}, built by a random routing
-  construction on a finite ordered tree of dyadic grids; bears on Problem 120.
+  An unrefereed release manuscript claiming that for each ratio q in (0,1)
+  and each eta in (0,1) a compact subset of [0,1] of measure above 1-eta
+  contains no nontrivial affine copy of {q^n : n >= 1}, built by random
+  routing on a finite tree of dyadic grids. Indirect context for Mahler's 3/2
+  problem through q = 2/3; claims checked, proofs not verified.
+tags: []
+sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# openai_2026_geometric_case_erdos_similarity_conjecture
+# OpenAI (2026): The geometric case of the Erdős similarity conjecture
 
 [[_index|..]]
 
@@ -25,7 +28,8 @@ by a summable union of its dyadic dilations and reflections.
 [[openai_2026_geometric_case_erdos_similarity_conjecture/theorem_1_1|theorem_1_1]]: The manuscript's main claim: for each fixed ratio q in (0,1) and each eta in
 (0,1), a compact set in [0,1] of measure above 1-eta that contains no
 translated, nontrivially dilated copy of the geometric progression q^n, for
-either sign of the dilation; the geometric-progression case of Problem 120.
+either sign of the dilation; the geometric-progression case of the Erdős
+similarity conjecture.
 
 ***
 
@@ -69,8 +73,7 @@ this one, with the comparator statement file
 `lean/ComparatorChallenges/DyadicAvoidance.lean`; this was read statically
 from the release's family page `lean/docs/084.md` and its comparator file,
 not built, replayed or audited for fidelity in this repository, and it covers
-no ratio other than $1/2$. Whether a release declaration settles the problem
-is recorded on the problem's claim pages, not on this card.
+no ratio other than $1/2$.
 
 Companions. The release files this manuscript in one family with *The dyadic
 case of the Erdős similarity conjecture*
@@ -219,25 +222,23 @@ verification material beyond the PDF, its build files and the README.
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E0120/_index|Problem 120]]: claimed partial answer.
-  The problem asks whether every infinite $A\subseteq\mathbb R$ is avoided,
-  up to a nontrivial affine copy $aA+b$, by some set of positive measure;
-  Theorem 1.1 claims this for $A=\{q^n:n\ge1\}$ with any fixed $q\in(0,1)$,
-  with the avoiding set compact in $[0,1]$ and of measure as close to $1$ as
-  desired, and with both signs of $a$ covered. The avoiding set depends on
-  $q$, and the manuscript says nothing about any infinite set that is not a
-  geometric progression, so the general question stays as the page records
-  it. The claim is unverified here; the page's status rests on its acceptance
-  evidence, not on this card.
-- [[jung_2024_fifty_years_erdos_similarity_conjecture/_index|Jung, Lai and Mooroogen (2024)]]:
-  the survey's status line records the conjecture as open for exponentially
-  decaying sequences such as $2^{-n}$; Theorem 1.1 is a later claim covering
-  the geometric progressions within that case, one fixed ratio at a time,
-  unverified here, and the survey's broader class of exponentially decaying
-  sequences is not addressed; the survey's Theorem 1.3 (Falconer, Eigen) is
-  the complementary slow-decay case the manuscript cites as background.
-- [[erdos_1978_set_theoretic/_index|Erdős (1978)]]: that survey
-  states the similarity conjecture (p. 123) for every infinite set on the
-  line; Theorem 1.1 is a claimed instance of it for geometric progressions.
-  The manuscript cites the 1974 Mathematica Balkanica statement rather than
-  this one; the relation is the conjecture's statement, not a cited input.
+**Bears on.** Indirect. With $q=2/3$ the manuscript treats the geometric
+progression behind
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]],
+which asks whether some $x>0$ keeps every fractional part of $x(3/2)^n$ in
+$[0,1/2)$, that is, whether a dilate of the progression $(3/2)^n$ lies inside
+the 1-periodic set $[0,1/2)+\mathbb Z$;
+[[flatto_lagarias_pollington_1995_fractional_parts/_index|Flatto–Lagarias–Pollington (1995)]]
+study the same containment for other ratios and bands.
+[[openai_2026_geometric_case_erdos_similarity_conjecture/proposition_2_1|Proposition 2.1]]
+builds, for every $p\in(0,1)$, an open 1-periodic set of density at most $6p$
+that every progression $x+t(2/3)^n$ with $t\in[1,2]$ meets, so no such
+progression lies inside its complement. That is the shape a proof that no
+Z-number exists would need, every dilate of $(3/2)^n$ meeting the 1-periodic
+set $[1/2,1)+\mathbb Z$, but Mahler's problem fixes that set and only dilates
+the expanding progression $(3/2)^n$, while the manuscript constructs its set
+at will and translates and dilates the contracting progression $(2/3)^n$,
+whose terms tend to 0. No statement transfers: the random routing
+construction is a possible technique, not a consumed result, and the
+manuscript is an unrefereed release preprint whose proofs were not checked
+here.

@@ -97,7 +97,3 @@ prime-power estimates. The proof here spells out the geometric-series
 calculation and its compatibility with the nonuniform initial measure; it
 does not assume that prime-power congruences are singleton hyperplanes in
 their full residue coordinates.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Erdős Problem 7]], the odd-covering problem.

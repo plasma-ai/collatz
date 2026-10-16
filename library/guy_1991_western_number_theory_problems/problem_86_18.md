@@ -6,7 +6,7 @@ desc: |
   the deficiency of binom(n+k, k), the coefficients of deficiency 2 to 9
   then known, the questions whether those of deficiency above 1 are finite
   in number and those of deficiency 1 infinite, and the remark's further
-  examples; the source of Problem 1093.
+  examples.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -80,14 +80,3 @@ None. The set reports the data and the completeness claim without method.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E1093/_index|Problem 1093]]: the
-  item's deficiency is the problem's. With $N=n+k$, the condition $k\le n$
-  is $N\ge2k$, the terms $n+1,\ldots,n+k$ are $N-i$ for $0\le i<k$, $b_i=1$
-  says that $N-i$ is $k$-smooth, and $\prod a_i=k!$ is the problem's
-  requirement that no prime $p\le k$ divide $\binom Nk$. The item's second
-  and third questions are the problem's two questions. The data and the
-  remark's completeness claim for $k\le101$, $k+n<k^3$ are finite evidence
-  and settle neither question.

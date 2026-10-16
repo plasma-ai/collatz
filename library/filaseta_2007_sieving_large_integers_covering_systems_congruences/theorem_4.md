@@ -63,11 +63,3 @@ $s^2\log^2(QK)/Q$ is at most $\alpha(C)L(N,s)^{-\lambda}$ in size.
 
 [[filaseta_2007_sieving_large_integers_covering_systems_congruences/lemma_3_4|Lemma 3.4]]
 and Lemma 4.1.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0027/_index|Problem 27]]: through its
-  case $s=1$,
-  [[filaseta_2007_sieving_large_integers_covering_systems_congruences/theorem_b|Theorem B]].
-  The claim page for this paper on Problem 27 lists how far $K$ may grow
-  with $N$ as outside the question.

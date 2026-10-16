@@ -94,11 +94,7 @@ Labels and pages here are those of arXiv:1109.0413v1; see the
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E1148/_index|Problem 1148]]: the
-  problem's claim page (Chojecki, 2026) records a proof that uses Duke's
-  theorem in a point-counting form that Chojecki's note deduces from
-  Theorem 2.3, applied to the discriminants $d=4n$. The paper itself does not
-  consider the problem; what it supplies is Theorem 2.3 and the deduction on
-  p. 15, the equidistribution of $d^{-1/2}\mathrm{R}_{\mathrm{disc}}(d)$ on
-  the hyperboloid $b^2-4ac=1$ as $d\to\infty$ through the non-square
-  discriminants, with no condition modulo a prime.
+- [[../wiki/research/wall/foundations/no_affine_linearization_l66/doors/remark2_repair/_index|L66's remark2-repair door]]:
+  technique context only, a measure-level rigidity conclusion, as the
+  [[einsiedler_2012_distribution_closed_geodesics_modular_surface_duke/_index|source card]]
+  says.

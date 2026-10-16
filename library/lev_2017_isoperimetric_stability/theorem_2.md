@@ -83,14 +83,3 @@ the same average by $\frac12\log_2|A|$.
 [[lev_2017_isoperimetric_stability/theorem_3|Theorem 3]],
 through Corollary 2 of the same paper. The theorem supplies the first estimate
 of [[lev_2017_isoperimetric_stability/theorem_4|Theorem 4]].
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E0963/_index|Problem 963]]: every non-zero
-  real has infinite order, so for finite non-empty $A\subset\mathbb R$ and
-  finite non-empty $S\subset\mathbb R\setminus\{0\}$ with $S$ independent (no non-trivial
-  integer relation) and $\partial_S(A)\le(1-\gamma)|S||A|$ for a real
-  $\gamma\in(0,1]$, the theorem, in its infinite-order reading, gives
-  $|A|\ge4^{\gamma|S|}$. Independence is
-  stronger than the dissociativity the problem asks about, and the theorem
-  gives no bound on the problem's $f(n)$.

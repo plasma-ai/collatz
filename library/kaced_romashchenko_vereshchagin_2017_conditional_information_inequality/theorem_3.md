@@ -72,8 +72,3 @@ $H(A\mid X,Y)=0$ makes $A$ a function of $(X,Y)$, which forces $a=a'$ in (2).
 
 [[kaced_romashchenko_vereshchagin_2017_conditional_information_inequality/theorem_1|Theorem 1]]
 and the unnumbered Lemma on p. 7.
-
-## Bears on
-
-The theorem bears on no Erdős problem directly, and no problem page in the
-corpus cites it.

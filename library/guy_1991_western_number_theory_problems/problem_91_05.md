@@ -6,7 +6,7 @@ desc: |
   prolonged to a perfect difference set, or to one with a_n < (1+o(1))n^2;
   is there for each ε an infinite Sidon sequence with a_n < n^(2+ε); and
   does every n-term sequence contain a Sidon subsequence of (1+o(1))n^(1/2)
-  terms; questions bearing on Problems 707, 44, 39 and 530.
+  terms.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -64,38 +64,3 @@ their authors without proof.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0707/_index|Problem 707]]: the first
-  question asks whether a finite Sidon sequence can be prolonged, by terms
-  above its largest, to a perfect difference set modulo $p^2+p+1$ whose
-  largest member is $p^2+p+1$. The problem asks only for a set $B\supseteq A$
-  that is a perfect difference set modulo $p^2+p+1$, with no condition on
-  where the added members lie, and takes $p$ prime, while the print does not
-  specify $p$. So an affirmative answer to the item with $p$ prime would
-  answer the problem, but the two questions are not the same. The set
-  records no result on it.
-- [[../wiki/problems/additive_bases/E0044/_index|Problem 44]]: the second
-  question asks for an infinite Sidon prolongation with
-  $a_n<(1+o(1))n^2$ whose new terms exceed the largest given term. The
-  problem asks, for $A\subseteq\{1,\ldots,N\}$ and each $\epsilon>0$, for
-  added members in $\{N+1,\ldots,M\}$ making a Sidon set of at least
-  $(1-\epsilon)M^{1/2}$ members, with $M$ allowed to depend on $\epsilon$.
-  When $N$ is the largest member of $A$, an affirmative answer to the item
-  gives the problem's: cut the prolongation at a large $n$ and take
-  $M=a_n$. Erdős "could not even decide" the question; the set records no
-  result on it.
-- [[../wiki/problems/additive_bases/E0039/_index|Problem 39]]: the third
-  question, read with the sequence depending on $\epsilon$, is weaker than
-  the problem, which asks for one infinite Sidon set $A$ with
-  $|A\cap\{1,\ldots,N\}|\gg_\epsilon N^{1/2-\epsilon}$ for every
-  $\epsilon>0$; a single sequence answering the third question for every
-  $\epsilon$ would answer the problem. The item reports the
-  Ajtai–Komlós–Szemerédi bound $a_n<cn^3/\ln n$ and the Rényi–Erdős
-  bounded-multiplicity sequence as the known results; neither answers either
-  question.
-- [[../wiki/problems/additive_bases/E0530/_index|Problem 530]]: the fourth
-  question is the problem's $\ell(N)\sim N^{1/2}$ for sets of integers; the
-  problem takes sets of real numbers. The item reports the lower bound
-  $m>cn^{1/2}$ of Komlós, Sulyok and Szemerédi for integers.

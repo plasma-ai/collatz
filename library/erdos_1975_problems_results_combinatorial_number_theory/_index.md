@@ -1,14 +1,20 @@
 ---
 name: erdos_1975_problems_results_combinatorial_number_theory
+title: "Erdős (1975): Problems and results in combinatorial number theory"
 desc: |
-  Survey of problems around van der Waerden's theorem, Szemeredi's regularity
-  lemma, sum-free sequences and infinite coloring questions.
+  Erdős's 1975 survey of problems around van der Waerden's theorem,
+  Szemerédi's regularity lemma, sum-free sequences and infinite coloring
+  questions, stated without proofs; its item (v) poses the ±1 discrepancy
+  conjecture with a multiplicative form, context for the discrepancy of
+  Collatz parity words.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T00:42:31Z
 ---
 
-# erdos_1975_problems_results_combinatorial_number_theory
+# Erdős (1975): Problems and results in combinatorial number theory
 
 [[_index|..]]
 
@@ -45,17 +51,9 @@ Spencer's proof (added in proof) that for all k, r there is a sequence without
 a (k+1)-term progression such that any r-coloring gives a monochromatic k-term
 progression, alongside the Erdős--Hajnal graph analog, printed there as a
 question about coloring a graph's vertices, which Erdős reports as settled by
-Folkman for two colors and by Nešetřil and Rödl in general. These passages are
-the sources of problems 1178 (the f_3(n;k,k-3) = o(n^2) conjecture, the r = 3
-case of d_r(e) = (r-2)e+3), 876 (the sum-free reciprocal-sum result), 12 and 13
-(the a_j + a_k = 0 mod a_i divisibility problem and its finite form n <=
-[X/3]+1), 131 and 186 (item (vi): no a divides the sum of the other a's, and
-non-averaging sets), 350 (the February 1973 distinct-subset-sums conjecture),
-656 (the positive-upper-density sumset question), 965 (the uncountable
-monochromatic-sumset question), 966 (Spencer's sequence), 924 (the graph
-analog) and 532 (Hindman's theorem). The scan is OCR'd and several displayed
-formulas are garbled, so numerical constants above are read from the
-surrounding prose.
+Folkman for two colors and by Nešetřil and Rödl in general. The scan is OCR'd
+and several displayed formulas are garbled, so numerical constants above are
+read from the surrounding prose.
 
 The copy read for this card is a 16-page OCR scan (printed p. $n$ is PDF
 p. $n-294$) whose text layer garbles the displayed formulas. Read status:
@@ -66,148 +64,22 @@ continuum-hypothesis sentence) and the Chapter IV passages on printed p. 306
 clause on the page images (PDF pp. 11--12, at 130 and 300 dpi); the passages are
 prose and read cleanly. Also claims checked, on the page images: the Chapter II
 divisibility passage on printed pp. 302--303 (PDF pp. 8--9) and item (vi) on
-printed p. 309 (PDF p. 15), recorded below. Also claims checked, on the page
-image (130 dpi, and 300 dpi for the digits): the two Chapter II passages on
-printed p. 302 (PDF p. 8) recorded below for #876 and
-#350, the sum-free reciprocal-sum paragraph and the February 1973 conjecture on
-distinct subset sums; the printed constant is 103 (twice), as the digest above
-says, where Erdős's 1977 restatement (Number theory day, p. 52) prints 100. The
-rest of the digest was not checked against the page images. No notice
-is printed in the file; the Numdam record of the article shows its bibliographic
-data and no copyright, license or conditions-of-use statement
-(http://www.numdam.org/item/AST_1975__24-25__295_0/, read 2026-10-02), and
-Numdam's conditions page, which speaks for every item erdosproblems.com hosts,
-states "Une partie importante des fonds numérisés est dans le domaine public et
-l'autre reste la propriété des auteurs et de la revue" and "Il est interdit de
-modifier les fichiers des textes intégraux" (https://www.numdam.org/conditions,
-read 2026-10-02), every other right reserved.
+printed p. 309 (PDF p. 15). Also claims checked, on the page image (130 dpi,
+and 300 dpi for the digits): the two Chapter II passages on printed p. 302
+(PDF p. 8), the sum-free reciprocal-sum paragraph and the February 1973
+conjecture on distinct subset sums; the printed constant is 103 (twice), as
+the digest above says, where Erdős's 1977 restatement (Number theory day,
+p. 52) prints 100. The rest of the digest was not checked against the page
+images. No notice is printed in the file; the Numdam record of the article
+shows its bibliographic data and no copyright, license or conditions-of-use
+statement (http://www.numdam.org/item/AST_1975__24-25__295_0/, read
+2026-10-02), and Numdam's conditions page states "Une partie importante des
+fonds numérisés est dans le domaine public et l'autre reste la propriété des
+auteurs et de la revue" and "Il est interdit de modifier les fichiers des
+textes intégraux" (https://www.numdam.org/conditions, read 2026-10-02), every
+other right reserved.
 
 Source: <https://users.renyi.hu/~p_erdos/1975-30.pdf>.
-
-**Bears on.** [[../wiki/problems/ramsey_theory/E0965/_index|#965]]: printed p. 305 (PDF
-p. 11), page image: the problem, which Erdős says he had stated in an
-earlier paper: "Split the real numbers into two classes. Does there exist a
-set $\{a_\alpha\}$ $1\le\alpha<\omega_1$ of power $\aleph_1$ so that all the
-sums $a_{\alpha_1}+a_{\alpha_2}$, $1\le\alpha_1<\alpha_2<\omega_1$ belong to
-the same class ?" He recalls that he had been unable to settle it even under
-the continuum hypothesis, and reports that the methods of his paper with
-Hajnal and Rado give him, under the continuum hypothesis, the following
-statement, printed as one sentence: "the set of reals can be split into two
-disjoint classes $S_1$ and $S_2$ so that if $A,B$ with $|A|=\aleph_1$,
-$|B|=\aleph_0$ are any two sets of reals there always are real numbers
-$X_1\in S_1$, $Y_1,Y_2\in S_2$, $X_2\in S_2$ so $X_1+Y_1\in S_1$,
-$X_2+Y_2\in S_2$." (as printed; the conclusion names the classes $S_1$,
-$S_2$ and not the sets $A$, $B$); the erdosproblems.com key for the problem. The
-chapter's reference list (p. 306) names
-Erdős, Problems and results in combinatorial analysis, Proc. Symp. Pure Math.
-XIX (1971), 77--89, and Erdős, Hajnal and Rado, Partition relations for
-cardinal numbers, Acta Math. Acad. Sci. Hungar. 16 (1965), 93--196.
-[[../wiki/problems/ramsey_theory/E0966/_index|#966]]: printed p. 306 (PDF p. 12), page image,
-Chapter IV item (i): "Is it true that for every $k$ and $r$ there is a
-sequence without the property $A(k+1)$, but is such that if we split it into
-$r$ subsequences at least one of them has the property $A(k)$ ? (added in
-proof : Spencer has recently shown that such a sequence exists)."; the
-erdosproblems.com key for the problem.
-[[../wiki/problems/ramsey_theory/E0924/_index|#924]]: printed p. 306 (PDF p. 12), page image,
-the sentences after item (i): Erdős traces item (i) to an older
-conjecture of his and Hajnal's: "Is it true that for every $\ell$ and $r$
-there is a graph not containing a $K(\ell+1)$ (i. e. a complete graph of
-$\ell+1$ vertices) but if one colours its vertices by $r$ colours, then at
-least one colour contains a $K(\ell)$ ?" He reports that Folkman proved such
-a graph exists for $r=2$ and every $\ell$ (adding that Folkman probably had a
-proof for $r\le4$) and that Nešetřil and Rödl had recently settled the
-general case in a paper not yet published. ("vertices" as printed; the 1969
-statement of the problem and erdosproblems.com's concern edge colorings); an
-erdosproblems.com key for the problem.
-[[../wiki/problems/ramsey_theory/E0532/_index|#532]]: printed p. 305 (PDF p. 11), page image,
-the top of the page: Erdős reports Hindman's recent proof of the
-Graham--Rothschild conjecture, that for any two-coloring of the integers
-there is an infinite sequence $a_1<a_2<\dots$ all of whose finite sums
-$\sum_i\varepsilon_ia_i$, $\varepsilon_i\in\{0,1\}$, lie in one class, and
-Baumgartner's simple proof of Hindman's theorem; he adds that the chapter's
-results "are not yet published"; an erdosproblems.com key for the problem.
-[[../wiki/problems/integer_sequences/E0012/_index|#12]]: printed p. 302 (PDF p. 8), page
-image, the last paragraph of Chapter II: for an infinite sequence of
-integers $a_1<a_2<\dots$ with $a_j+a_k\not\equiv0\pmod{a_i}$ whenever
-$i<j<k$, and $A(X)=\sum_{a_i<X}1$, Erdős records that he and Sárközy proved
-$A(X)=o(X)$ and that they conjecture $\sum a_i^{-1}<\infty$ and
-$A(X)<X^{1-\varepsilon}$ for infinitely many $X$; he then turns to a finite
-problem that, he says, "causes unexpected difficulties"; an erdosproblems.com
-key for the problem. The reciprocal-sum convergence and the $X^{1-\varepsilon}$
-bound are conjectures on the page, not results.
-[[../wiki/problems/integer_sequences/E0013/_index|#13]]: printed p. 303 (PDF p. 9), page
-image, the finite problem that closes Chapter II, a conjecture: "Let
-$a_1<\dots<a_n<X$ and assume that for $i<j<r$
-$a_j+a_r\not\equiv0\pmod{a_i}$, then $n\le[\frac X3]+1$." ("$a_n<X$" as
-printed). Erdős notes that the $n+1$ integers $2n,2n+1,\dots,3n$ would make
-the bound sharp if the conjecture holds, and that a proof had so far eluded
-them. If the condition is imposed for all distinct indices, without the
-order $k<r<s$, he observes that the $a$'s contain no three-term arithmetic
-progression, so $n=o(X)$ follows from $r_3(X)=o(X)$; and he reports
-Szemerédi's proof of $n\le[\frac X3]+1$ when $(a_r+a_s)/a_k$ is never an
-integer other than $2$; an erdosproblems.com key for the problem.
-[[../wiki/problems/integer_sequences/E0131/_index|#131]]: item (vi), printed p. 309 (PDF
-p. 15), page image: a question Erdős says he asked several years earlier:
-"Let $a_1<\dots<a_n\le X$ be a sequence of integers. Assume that no $a$
-divides the sum of the other $a$'s. Put $\max n=F(X)$." He had expected
-$F(X)$ to stay below a power of $\log X$, but Straus proved display (1),
-$F(X)>\exp((1+o(1))\sqrt{2\log X/\log2})$. Straus also observed, Erdős
-says, that the problem is "essentially equivalent" to one he finds much
-more interesting: "Let $1\le a_1<\dots<a_m\le X$ be a sequence of integers
-such that no $a$ is the arithmetic mean of any other $a$'s. Put
-$\max m=f(X)$. Determine or estimate $f(X)$." Straus proved that (1) holds
-for $f(X)$ too; Erdős and Straus proved $f(X)<cX^{3/4}$; Szemerédi had
-somewhat improved the exponent $3/4$; and Erdős thinks $f(X)=o(X^\varepsilon)$
-probable but far out of reach; the erdosproblems.com key [Er75b, p. 309] for the
-problem.
-[[../wiki/problems/additive_combinatorics/E0656/_index|#656]]: printed p. 305 (PDF
-p. 11), page image, the question after Hindman's theorem, which Erdős says
-"perhaps" holds: every sequence of positive upper density has an integer $t$
-and an infinite subsequence $a_{i_1}<a_{i_2}<\dots$ all of whose sums
-$a_{i_r}+a_{i_s}+t$ are again terms; a question on the page, not a result; an
-erdosproblems.com key for the problem.
-[[../wiki/problems/set_systems/E1178/_index|#1178]]: printed pp. 299--300 (PDF
-pp. 5--6), page images, Chapter I: with $f_r(n;k,l)$ the least number of
-$r$-tuples on $n$ vertices that forces $k$ vertices spanning $l$ of them, the
-conjecture (7) of Sós, Brown and Erdős that $f_3(n;6,3)=o(n^2)$, which Szemerédi
-had just proved with the regularity lemma; Ruzsa's $f_3(n;6,3)>cn\,r_3(n)$; the
-expectation that $f_3(n;k,k-3)=o(n^2)$ for every $k$; and the guess (8),
-$c_1n\,r_{k-3}(n)<f_3(n;k,k-3)<c_2n\,r_{k-3}(n)$ for every $k\ge6$, whose
-lower bound Ruzsa had proved for $k=6,7,8$. This is the $r=3$ case of the
-problem; an erdosproblems.com key for the problem.
-[[../wiki/problems/additive_combinatorics/E0876/_index|#876]]: printed p. 302 (PDF p. 8),
-page image, the paragraph before the divisibility problem: for an infinite
-sequence of integers $a_1<\ldots$ in which no $a$ is a sum of distinct
-other $a$'s, Erdős writes "I proved that $\sum_ia_i^{-1}<103$", citing his
-Hungarian paper in Mat. Lapok 13 (1962), 28--38, with an English version to
-appear in his joint paper with Benkoski in Math. of Computation. He adds
-that he heard at the April 1974 meeting of the American Mathematical
-Society that $5$ can stand in place of $103$ but $2$ cannot, that he does
-not remember who proved this, and that the maximum of
-$\sum_ia_i^{-1}$ was suggested to be not much above $2$; the erdosproblems.com
-key [Er75b] for the problem's reciprocal-sum question, where the
-erdosproblems.com figures ($<100$, Sullivan's $<4$) are those of the 1977
-restatement. [[../wiki/problems/additive_combinatorics/E0350/_index|#350]]:
-printed p. 302 (PDF p. 8), page image, the sentences that follow: the conjecture
-Erdős dates to February 1973, "if $a_1<a_2<\ldots<a_n$ is such that all the sums
-$\sum_{i=1}^n\varepsilon_ia_i$, $\varepsilon_i=0$ or $1$ are all distinct,
-then: $\max\sum_{i=1}^na_i^{-1}=2-2^{1-n}$ and the maximum is attained if
-and only if $a_i=2^{i-1}$", with Ryavec's simple analytic proof and the
-recent elementary proof of E. and G. Szekeres reported; the erdosproblems.com
-key [Er75b] for the problem, whose displayed bound $\sum1/n<2$ is the weaker
-form and whose commentary's refinement $2-2^{1-|A|}$ with the extremal set
-$\{1,2,\ldots,2^k\}$ is this conjecture with $a_i=2^{i-1}$.
-[[../wiki/problems/additive_combinatorics/E0186/_index|#186]]: item (vi), printed p. 309 (PDF
-p. 15), page image, the passage recorded above for #131: Straus's observation
-that the non-dividing problem is "essentially equivalent" to the
-non-averaging one, the definition of $f(X)$ ("no $a$ is the arithmetic mean
-of any other $a$'s"), Straus's lower bound (1) for $f(X)$, "Straus and I
-proved $f(X)<c^{3/4}$" (as printed, the $X$ dropped; the next sentence's
-"exponent $3/4$" shows $cX^{3/4}$ is meant), Szemerédi's improvement of the
-exponent and the expectation $f(X)=o(X^\varepsilon)$; the erdosproblems.com key
-[Er75b, p. 309] for the problem. The exponent $3/4$ printed here differs from
-the $2/3$ Erdős gives the same Erdős--Straus bound in his 1973, 1977 and 1980
-accounts.
 
 **Results.**
 
@@ -238,9 +110,36 @@ accounts.
   integer t and infinite subsequence of a positive-upper-density set with all
   a_i + a_j + t in the set; a 2-coloring of the reals with no aleph_1-sized set
   having monochromatic pairwise sums (p. 305, with Erdős's continuum-hypothesis
-  sentence quoted above); Spencer's proof of the progression-coloring sequence
+  sentence noted above); Spencer's proof of the progression-coloring sequence
   is announced in proof (p. 306), followed by the graph question with Folkman's
   and Nešetřil--Rödl's resolutions as reported there.
+- Item (vi) (printed p. 309, PDF p. 15, page image): if no a_i among
+  a_1 < ... < a_n <= X divides the sum of the others, Straus proved that the
+  maximum F(X) of n exceeds exp((1+o(1)) sqrt(2 log X/log 2)), and observed
+  that the problem is essentially equivalent to estimating f(X), the largest
+  size of a set in [1, X] in which no a is the arithmetic mean of other a's;
+  Straus proved the same lower bound for f(X), Erdős and Straus proved
+  f(X) < cX^{3/4} (printed with the X dropped), Szemerédi somewhat improved
+  the exponent, and Erdős thinks f(X) = o(X^e) probable but far out of reach.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only; no claim or lead consumes the survey, which
+proves nothing. Chapter IV, item (v), read in a text conversion of the scan
+and not on the page image, poses the $\pm1$ discrepancy question: whether
+for every function $f(n)=\pm1$ on the integers and every $c$ there are $d$
+and $m$ with $|\sum_{k=1}^mf(kd)|>c$, which Erdős calls one of his oldest
+conjectures and offers 300 dollars for. He adds that it may hold for complex
+$f$ with $|f(n)|=1$ or in more general vector spaces, that for
+multiplicative $f$ it becomes the conjecture that $|\sum_{k=1}^nf(k)|$ is
+unbounded, and that its sharpest possible form is a sum exceeding
+$c_1\log x$ for some $md<x$. The first form is the statement that
+[[tao_2016_erdos_discrepancy/_index|Tao (2016)]] proves as Corollary 1.2,
+and the complex form is its Theorem 1.1 for the Hilbert space $\mathbb C$;
+[[dynamics_symbolic|the symbolic-dynamics shelf]] reads that theorem under
+discrepancy across time indices: Collatz parity words encoded as signs meet
+its hypotheses, but unbounded sums along homogeneous progressions of indices
+are not a drift statement.

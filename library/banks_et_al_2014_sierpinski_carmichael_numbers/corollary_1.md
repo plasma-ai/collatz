@@ -45,13 +45,3 @@ Theorem 1, and the positive lower density of the Sierpiński numbers, which
 the paper recalls on p. 355 from the covering-set construction. Read depth:
 claims checked; the statement and the one-line derivation were read on
 pp. 355–356.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]: the
-  members of $\mathcal K$ are Sierpiński numbers, the objects of the
-  problem, but the corollary says nothing about their covering sets. The
-  positive-density Sierpiński input can be taken from a progression produced
-  by a finite covering set, so the corollary exhibits no Sierpiński number
-  without a finite covering set; it neither proves nor disproves the
-  problem.

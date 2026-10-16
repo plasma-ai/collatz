@@ -1,15 +1,20 @@
 ---
 name: rousseau_et_al_2024_divisibility_polynomials_degeneracy_integral_points
-title: "Rousseau et al.: Divisibility of polynomials and degeneracy of integral points"
+title: "Rousseau–Turchet–Wang (2024): Divisibility of polynomials and degeneracy of integral points"
 desc: |
-  Ru–Vojta degeneracy results for polynomial divisibility and their possible
-  use in geometrizing the simultaneous divisibilities arising in Problem 699.
+  Ru–Vojta degeneracy for divisibility among values of fixed polynomials at
+  S-integral points, with a local-height dictionary turning gcd comparisons
+  into integrality on blow-ups; qualitative, with undetermined exceptional
+  sets. Context for the gcd form of the cycle question, beside
+  Bugeaud–Corvaja–Zannier and Levin (2019); not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-22T17:32:03Z
 updated: 2026-10-08T17:04:21Z
 ---
 
-# Rousseau et al.: Divisibility of polynomials and degeneracy of integral points
+# Rousseau–Turchet–Wang (2024): Divisibility of polynomials and degeneracy of integral points
 
 [[_index|..]]
 
@@ -73,14 +78,6 @@ Erwan Rousseau, Amos Turchet, Julie Tzu-Yueh Wang, "Divisibility of polynomials
 and degeneracy of integral points," Math. Ann. 388 (2024), no. 2, 1969--1999,
 doi:10.1007/s00208-023-02564-3; preprint arXiv:2106.11337 (2021). Theorem,
 lemma and equation numbers on this card are those of arXiv v1.
-
-**Bears on:** [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]],
-as a framework only: the minimum of local heights in (2.1) and (2.3) is, for
-a suitable point and two coordinate lines, the quantity whose vanishing at
-every prime $p\ge I$ characterizes a counterexample, and Lemma 2.4 turns a
-comparison of such local heights into integrality on a blow-up; but no
-theorem of the paper applies to the problem's binomial coefficients, and the
-paper proves or excludes no case of it (see Relation to E699).
 
 **Read status.** Claims checked for Theorems 1.1, 1.3, 1.5, 1.6, 1.7 and
 4.1, Corollary 1.2, Proposition 1.4, Lemma 2.4 and Definitions 2.2 and 2.3,
@@ -182,59 +179,36 @@ pseudo-hyperbolicity over characteristic-zero function fields, based on Theorem
 8.5. These are proved analogously and are not additional number-field
 divisibility theorems.
 
-## Relation to E699
-
-Write the variables of E699 as $(N,I,J)$, with $1\le I<J\le N/2$, and put
-$b_r(N)=\binom Nr$. Let $S_I=\{\infty\}\cup\{p:p<I\}$. The desired assertion is
-exactly
-$$
-\sum_{p\notin S_I}\min\{v_p(b_I(N)),v_p(b_J(N))\}\log p>0.
-$$
-Thus a counterexample is characterized by the vanishing of this sum,
-equivalently by $\gcd(b_I(N),b_J(N))$ being supported only on primes $<I$.
-
-This is the kind of local expression encoded by Definition–Theorem 2.1: the
-local height of an intersection of divisors is the minimum of their local
-heights, as in (2.1) and (2.3). For the point $[b_I(N):b_J(N):1]\in\mathbf P^2$
-and the coordinate lines $x_0=0$ and $x_1=0$ with their standard Weil
-functions, the displayed sum is the outside-$S_I$ counting function of the
-intersection of the two lines at that point, the logarithm of the part of the
-gcd supported on primes $\ge I$. Lemma 2.4, whose proof rests on (2.3),
-supplies the geometric mechanism by which comparisons of such valuations
-become integrality conditions on a blow-up. This
-dictionary is the paper’s principal usable contribution to E699: it suggests
-representing hypothetical counterexamples as integral points on an appropriate
-blow-up and then seeking degeneracy or finiteness.
-
-The paper’s theorems do not directly apply, however. For fixed $I$ and $J$,
-$\binom XI$ and $\binom XJ$ are one-variable, reducible, rational-coefficient
-polynomials with nested linear factors; their divisors therefore fail the
-absolute-irreducibility and general-position hypotheses of Theorem 1.1. Clearing
-the factorial denominators changes valuations at primes between $I$ and $J$,
-precisely within E699’s relevant range. Moreover, E699 imposes a *small-gcd*
-condition on a counterexample, whereas Theorems 1.1 and 4.1 treat inequalities
-expressing divisibility of many polynomial values by another value. Their
-numerical thresholds require, besides the divisor $D_0$, at least $2d+1$
-divisors $D_i$, or $d+2$ in the product case, on a fixed $d$-dimensional
-variety; E699 supplies only
-two binomial values and lets both $I$ and $J$ vary.
-
-The ideal identities in Theorem 1.7 and (6.17) are structurally closer to gcd
-data, but they require a cyclic collection of $q\ge3d$ linear forms in general
-position and simultaneous exact identities. They imply only containment in an
-unspecified Zariski-closed set, which the statement does not call proper, not the existence of a prime divisor
-above a moving threshold. Likewise, arithmetic pseudo-hyperbolicity leaves an
-exceptional subvariety and finitely many points untreated and supplies no
-effective bounds.
-
-Accordingly, the source neither proves E699 nor excludes any of its remaining
-indices. It is relevant as a conceptual blow-up/local-height framework: if the
-binomial conditions could be embedded into a fixed higher-dimensional,
-general-position divisor configuration, Theorem 4.1 or the $\beta>1$ strategy of
-Lemma 6.2 could potentially force a counterexample family into a proper
-exceptional locus. Substantial new work would still be needed to construct such
-a configuration, analyze that locus, preserve the exact cutoff $p\ge I$, and
-handle all individual triples.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible framework, not a consumed result. The
+cycle question has a gcd form:
+[[../wiki/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|the G0 shell's gcd upper-bound door]]
+reads "no nontrivial cycles" as an upper bound for gcd(rho, 2^A - 3^K) off
+the trivial-necklace powers, the shape of the
+[[bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|Bugeaud–Corvaja–Zannier]]
+and [[levin_2019_gcd_vojta_blowups/_index|Levin (2019)]] gcd theorems, and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/_index|L526's small-order strata sieve route]]
+certifies by exact computation, with a radical-mass ledger of the
+Bugeaud–Corvaja–Zannier gcds gcd(2^d - 1, 3^d - 1), that every prime of the
+corner modulus has generator order above 100000. This paper belongs to the
+same subspace-theorem family.
+[[rousseau_et_al_2024_divisibility_polynomials_degeneracy_integral_points/lemma_2_4|Lemma 2.4]]
+turns a comparison of local heights into integrality on a blow-up; the local
+height of an intersection of divisors is the minimum of theirs by (2.3), so for
+two coordinate lines the sum of these minima over the places outside S is the
+logarithm of the part prime to S of the gcd of two coordinates. And
+[[rousseau_et_al_2024_divisibility_polynomials_degeneracy_integral_points/theorem_4_1|Theorem 4.1]]
+uses the Ru–Vojta inequality to confine the points satisfying such
+comparisons, up to finitely many, to a proper closed set independent of the
+field and S. What it does not supply: its theorems concern a fixed
+configuration of at least n + 2 (or 2n + 1) divisors in general position, not
+a moving 2-3-power sum such as rho; they state finiteness for points
+satisfying divisibilities or local-height inequalities, not an upper bound for
+a gcd; and the exceptional set and the finite residue are not determined, so
+nothing is effective. The small-order route uses the gcd family as finite
+exact computation only and records that bounds of this type certify nothing
+beyond its computed range. No claim or lead cites the source.

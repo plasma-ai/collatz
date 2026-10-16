@@ -56,9 +56,7 @@ that $[n+1,2n]$ contains at least two primes for $n\ge12$.
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E1058/_index|Problem 1058]]: the
-  Lemma excludes, for $n\ge12$, the solutions in which $n!+1$ is a power of a
-  single one of $p_k$, $p_{k+1}$. It enters the problem only through Case 2
-  of the proof of the
-  [[luca_2001_conjecture_erdos_stewart/theorem|Theorem]]
-  (p. 895), which answers it; on its own it does not decide the problem.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/mixed_exponent_prime_frontier/_index|L526's mixed_exponent_prime_frontier route]]:
+  context only, through the proof of the
+  [[luca_2001_conjecture_erdos_stewart/theorem|Theorem]], as the
+  [[luca_2001_conjecture_erdos_stewart/_index|source card]] says.

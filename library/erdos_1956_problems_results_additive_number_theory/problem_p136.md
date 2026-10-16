@@ -55,10 +55,3 @@ Colloque sur la Théorie des Nombres, Bruxelles, 1955, pp. 127--137,
 George Thone, Liège; Masson and Cie, Paris, 1956; the edition read is
 named on the
 [[erdos_1956_problems_results_additive_number_theory/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0038/_index|Problem 38]]: the
-  question is the problem's question; the problem specifies Schnirelmann
-  density for $A$ and writes $N_n(A,A+b)$ as
-  $\lvert(A\cup(A+b))\cap\{1,\ldots,N\}\rvert$. The paper gives no answer.

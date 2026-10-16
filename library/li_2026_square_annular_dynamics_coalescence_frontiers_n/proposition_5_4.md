@@ -62,8 +62,10 @@ Lemma 3.1 (p. 4); nothing external.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0414/_index|Problem 414]]: the
-  problem holds exactly when $R(X)=1$ for all $X$. The proposition bounds
-  $R(X)$ by the size of an exit set, but $|E_k|\ge2$ for every $k\ge2$
+- [[../wiki/theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]]:
+  an analogue only, for the graph joining each n to its Collatz image; the
+  source card states the tie. For $T$ coalescence holds exactly when $R(X)=1$
+  for all $X$. The proposition bounds $R(X)$ by the size of an exit set, but
+  $|E_k|\ge2$ for every $k\ge2$
   ([[li_2026_square_annular_dynamics_coalescence_frontiers_n/proposition_7_5|Proposition 7.5]]),
   so this static bound can never give $R(X)=1$.

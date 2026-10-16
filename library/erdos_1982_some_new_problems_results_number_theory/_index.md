@@ -1,37 +1,37 @@
 ---
 name: erdos_1982_some_new_problems_results_number_theory
+title: "Erdős (1982): Some new problems and results in number theory"
 desc: |
-  Erdős's Mysore 1981 problem paper in three parts, additive number theory,
-  prime numbers and miscellaneous problems, stating older problems only
-  where they are hard to find, were misstated or have seen progress; p. 54
-  claims without proof that in any partition of the integers into k classes
-  some class has subset sums of upper logarithmic density at least 1/2, with
-  a block example said to cap the constant at 3/4 that in fact caps it at
-  14/15.
+  Erdős's 1981 Mysore problem paper: claims without proof and open questions
+  on subset sums, partitions into distinct parts, sequences avoiding sums of
+  consecutive terms and primes, among them the conjecture that every integer
+  up to n^k is a sum of two integers with no prime factor above n. Context at
+  one remove for the S-unit sums in 2 and 3 behind the cycle work.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-19T01:00:00Z
-updated: 2026-10-08T14:30:02Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# erdos_1982_some_new_problems_results_number_theory
+# Erdős (1982): Some new problems and results in number theory
 
 [[_index|..]]
 
 [[erdos_1982_some_new_problems_results_number_theory/claim_p54|claim_p54]]: Erdős's unproved claim that whenever k classes cover the integers,
 the subset-sum set of some class has upper density 1 and upper logarithmic
 density at least 1/2, with his block partition n_{i+1} = n_i^4 offered as
-showing the constant cannot exceed 3/4; the source of Problem 1211's lower
-bound.
+showing the constant cannot exceed 3/4.
 
 [[erdos_1982_some_new_problems_results_number_theory/conjecture_p55|conjecture_p55]]: Erdős's old conjecture, restated as item 4 of §1, that the least integer not
 of the form a + b with the largest prime factor of ab at most n exceeds n^k
-for every k once n > n_0(k); the form in which the paper poses Problem 334.
+for every k once n > n_0(k), a question on sums of two smooth integers.
 
 [[erdos_1982_some_new_problems_results_number_theory/construction_p57|construction_p57]]: Erdős's block construction of an infinite sequence in which no
 term equals a sum of two or more consecutive earlier terms and whose upper
 density is 1/2, asserted with "clearly" and no argument, followed by
 Erdős's open questions on its logarithmic density, its counting function
-and the maximal reciprocal sum; it bears on Problem 839.
+and the maximal reciprocal sum.
 
 [[erdos_1982_some_new_problems_results_number_theory/lemma_p53|lemma_p53]]: Erdős's Lemma that for every ε > 0 there is a k such that, for n > n_0(ε, k),
 every set of εn/(k log n) primes beyond n/k (as printed) contains a
@@ -43,10 +43,9 @@ partition hypergraph; no proofs are printed.
 
 P. Erdős, *Some new problems and results in number theory*, in: Number
 theory (Mysore, 1981), Lecture Notes in Math. **938**, Springer, Berlin
-(1982), 50--74. The erdosproblems.com reference key [Er82d] for Problem 1211
-names this paper; the Rényi archive's index lists it as `1982-32.pdf`. The paper
-is reference [3] of Conlon, Fox and Pham's Mathematika paper on that
-problem.
+(1982), 50--74. The Rényi archive's index lists it as `1982-32.pdf`. The
+paper is reference [3] of Conlon, Fox and Pham's Mathematika paper on
+[[conlon_2022_upper_logarithmic_density_monochromatic_subset_sums/_index|the upper logarithmic density of monochromatic subset sums]].
 
 The copy read for this card
 is the Rényi archive's OmniPage scan of the typewritten proceedings text:
@@ -121,11 +120,13 @@ the constant cannot exceed $\frac34$: take $n_{i+1}=n_i^4$, let $A_1$ be
 the set of integers $x$ with $n_{2i}\le x<n_{2i+1}$ for some $i\ge1$, and
 let $A_2$ be the complement of $A_1$. The passage closes by defining the
 upper logarithmic density of a sequence $a_1<a_2<\cdots$ as
-$\limsup_{x\to\infty}\frac1{\log x}\sum_{a_i<x}\frac1{a_i}$.
+$\limsup_{x\to\infty}\frac1{\log x}\sum_{a_i<x}\frac1{a_i}$. For the block
+example Conlon, Fox and Pham compute $14/15$, not at most $3/4$, as the
+[[erdos_1982_some_new_problems_results_number_theory/claim_p54|claim page]]
+records.
 
-## Relation to E839
+## Item 5: sums of consecutive terms
 
-This source bears on [[../wiki/problems/integer_sequences/E0839/_index|Problem 839]].
 The construction and the questions of item 5 have the result page
 [[erdos_1982_some_new_problems_results_number_theory/construction_p57|Construction, pp. 56--57]].
 
@@ -148,22 +149,18 @@ the extremal question for $f(x)=\max\sum_{a_i<x}1/a_i$ over the sequences
 satisfying (1), reports the Harzheim--Erdős lower bound $f(x)\gg\log\log x$, and
 asks whether $f(x)/\log\log x\to\infty$ (p. 57).
 
-Write $A(x)=\#\{n:a_n\le x\}$ and $H(x)=\sum_{a_n<x}1/a_n$. E839's
-avoidance condition is equation (1) of item 5 (p. 56), except that Erdős
-assumes $a_1=1$ while E839 permits any positive $a_1$. E839 asks whether
-$\limsup a_n/n=\infty$, equivalently $\liminf A(x)/x=0$, and more strongly
-whether $H(x)=o(\log x)$, which is zero upper logarithmic density in the
-terminology of the p. 54 passage of item 2 quoted above, and is Erdős's
-question of p. 57 whether the logarithmic density is zero. The
-upper-density-$1/2$ construction of p. 57, for which the paper gives no
-argument, shows why zero *upper* density is too strong; positive upper
-density controls $a_n/n$ only along a subsequence and does not settle
-either E839 limit. The paper leaves both questions open. The
-paper's other additive items concern different constraints: the weighted
-bound for Sidon sequences (item 1, equation (2), p. 52) and the Lemma of
-item 2 (pp. 53--54) on sets of primes containing a partition of $n$ into
-distinct parts, used to bound the hypergraph chromatic number. That Lemma
-concerns arbitrary subsets, so it supplies no stated estimate for
+Write $H(x)=\sum_{a_n<x}1/a_n$. Erdős's question of p. 57 whether the
+logarithmic density is zero asks whether $H(x)=o(\log x)$, which is zero
+upper logarithmic density in the terminology of the p. 54 passage of item 2
+quoted above. The upper-density-$1/2$ construction of p. 57, for which the
+paper gives no argument, shows that a sequence satisfying (1) need not have
+upper density zero; positive upper density controls $a_n/n$ only along a
+subsequence and does not settle the logarithmic question, which the paper
+leaves open. The paper's other additive items concern different constraints:
+the weighted bound for Sidon sequences (item 1, equation (2), p. 52) and the
+Lemma of item 2 (pp. 53--54) on sets of primes containing a partition of $n$
+into distinct parts, used to bound the hypergraph chromatic number. That
+Lemma concerns arbitrary subsets, so it supplies no stated estimate for
 consecutive-block avoidance.
 
 ## Compiled scope
@@ -192,22 +189,27 @@ the ideas behind the Lemma and says "clearly" of the construction.
   and upper density $\frac12$, asserted with "clearly"; with the open
   questions of p. 57.
 
-**Bears on.** [[../wiki/problems/ramsey_theory/E1211/_index|#1211]]: the
-erdosproblems.com key [Er82d]. For two classes the claim of p. 54 is the lower
-bound $c\ge1/2$ for the problem's constant, made without proof, and the block
-construction $n_{i+1}=n_i^4$, $A_1=\bigcup_i[n_{2i},n_{2i+1})$ is the
-construction behind the erdosproblems.com example ($\lfloor\log_4\log n\rfloor$
-even), offered by Erdős for the bound $3/4$; Conlon, Fox and Pham compute
-$14/15$ for it. The problem page quotes the passage and recounts the example's
-$14/15$. [[../wiki/problems/integer_sequences/E0839/_index|#839]]: condition (1)
-of item 5 is the problem's condition with $a_1=1$; the construction, asserted
-without argument to have upper density $\frac12$, settles neither of the
-problem's questions, and the question of p. 57 whether the logarithmic
-density is zero is the problem's second question, left open.
-[[../wiki/problems/arithmetic_functions/E0334/_index|#334]]: the conjecture
-of p. 55, read with $P(ab)$, is the problem's expectation that two-term
-sums of $n^{o(1)}$-smooth integers cover every $n$, in another
-parametrization; the paper proves nothing toward it.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context at one remove, not a consumed result. The
+[[erdos_1982_some_new_problems_results_number_theory/conjecture_p55|conjecture of p. 55]]
+asks how far the sums $a+b$ of two integers with no prime factor above $n$
+cover the integers: the least integer not of that form should exceed $n^k$
+for every $k$ once $n$ is large. Such $a$ and $b$ are $S$-units for $S$ the
+primes up to $n$, so the question concerns sums of two $S$-units with $S$
+growing, the subject of the [[diophantine_s_unit|S-unit shelf]], where
+[[erdos_stewart_tijdeman_1988_many_solutions/_index|Erdős–Stewart–Tijdeman (1988)]]
+find sets $S$ of $s$ primes for which $x+y=z$ has many coprime solutions in
+such integers. The cycle side meets $S$-unit sums for the fixed set
+$\{2,3\}$:
+[[../wiki/research/g0_cycles/real_relaxation_barrier_l5/doors/s_unit_subspace_recast/_index|G0's walled S-unit door]]
+recasts the cycle equation of
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] as a
+vanishing sum of $\{2,3\}$-monomials and records that the unknown minimum $x$,
+neither an $S$-unit nor a fixed coefficient, blocks the $S$-unit counts. The
+paper poses the conjecture without proof or progress and says nothing about a
+fixed set of primes or about the cycle equation, so no statement transfers.
+No lead or claim consumes it, and no verdict changes.

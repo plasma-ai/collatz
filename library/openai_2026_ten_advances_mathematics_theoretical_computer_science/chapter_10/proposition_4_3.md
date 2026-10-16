@@ -57,9 +57,3 @@ Same chapter: Proposition 4.2, display (8) and the definitions of Section 4
 Generalized Quadrangles* (self-duality of $W(q)$ for even $q$, §3.2.1;
 §1.3.6(iii) and §3.3.1), and Bartoli, Héger, Kiss and Takáts (Proposition
 4.5, triads of $Q(4,q)$ have zero or two centers).
-
-## Bears on
-
-- [[../wiki/problems/extremal_graph_theory/E0575/_index|Problem 575]]: the lower half of
-  the accepted disproof, erdosproblems.com's "$\mathrm{ex}(n;G)\gg n^{4/3}$ for
-  all $G\in\mathcal F$".

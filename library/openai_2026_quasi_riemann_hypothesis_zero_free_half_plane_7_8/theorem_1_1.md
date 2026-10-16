@@ -130,39 +130,8 @@ sums is cited and explicitly not used.
 
 ## Bears on
 
-The manuscript names no Erdős problem; the rows below are inputs or
-obstruction removals inferred on this page and not stated in the manuscript,
-all unverified here, and each page's status rests on its own acceptance
-evidence.
-
-- [[../wiki/problems/integer_sequences/E0770/_index|Problem 770]]: input. The
-  page records Plasma AI's observation that the Dirichlet part, uniform in
-  the conductor, puts a prime below $C_0(\log r)^8$ outside every proper
-  subgroup of $\mathbf F_r^*$ and so gives
-  $h(n)\le\max\{P(n),C(\log n)^8\}$, answering the third question for
-  every fixed $\epsilon>0$; the argument is the observation's, not the
-  manuscript's, and it answers neither of the other two questions.
-- [[../wiki/problems/integer_sequences/E0985/_index|Problem 985]]: background only:
-  the Dirichlet part is a claimed zero-free half-plane uniform in the
-  modulus, the kind of hypothesis under which small prime primitive roots
-  are usually studied; neither the manuscript nor the page records any
-  deduction.
-- [[../wiki/problems/diophantine_problems/E0969/_index|Problem 969]]: the $\zeta$
-  case would make $1/\zeta(2s)$ holomorphic in $\operatorname{Re}s>7/16$, the
-  standard route to a power saving below $x^{1/2}$ in $E(x)$; a partial
-  improvement at most, not stated in the manuscript.
-- [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]] and
-  [[../wiki/problems/primes/E0855/_index|Problem 855]]: the theorem forbids every
-  real zero in $(7/8,1)$ and so would falsify the "infinitely many Siegel
-  zeros" hypothesis of the conditional constructions on
-  [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/_index|the Granville card]]
-  that both pages link; it says nothing about either question itself.
-- [[fan_2025_maximal_order_shifted_prime_divisor_function/unconditional_good_moduli|Fan and Pollack, unconditional good moduli]]:
-  would make that page's exceptional-conductor deletion unnecessary once its
-  $W$ exceeds $8$; the source's GRH-conditional bound (which needs the full
-  Riemann hypothesis for the characters involved, all zeros on
-  $\operatorname{Re}s=1/2$, which a half-plane does not give) is not reached
-  and its unconditional constant $0.6736\log 2$ is unchanged.
-- [[diophantine_problems/blomer_2006_estimates_representation_numbers_quadratic_forms/_index|Blomer and Granville]]:
-  would supply the "no Siegel zeros" hypothesis of Theorem 5 as that card
-  records it; the hypothesis's exact form in the source was not read here.
+- [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/import_triviality_frontier/_index|L568's import-triviality frontier]]:
+  context only; row 7 cites the manuscript as the unconditional Ankeny-type
+  row, and the lead's verdict does not change, as the
+  [[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/_index|source card]]
+  explains.

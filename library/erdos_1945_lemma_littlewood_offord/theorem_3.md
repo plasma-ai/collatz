@@ -61,6 +61,7 @@ in the
 This is the source's sharper replacement for its
 [[erdos_1945_lemma_littlewood_offord/corollary_p899|coarse interval corollary]].
 
-**Bears on.** [[../wiki/problems/analysis/E0498/_index|Problem 498]]: at $r=1$ this is
-[[erdos_1945_lemma_littlewood_offord/theorem_1|Theorem 1]],
-the problem's bound for real inputs.
+**Bears on.** Context only, as a possible anticoncentration technique for the
+Syracuse random variables of
+[[tao_2019_almost_all_orbits/_index|Tao (2019)]], as the
+[[erdos_1945_lemma_littlewood_offord/_index|source card]] explains.

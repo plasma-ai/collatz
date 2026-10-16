@@ -1,15 +1,20 @@
 ---
 name: belgikar_2024_new_applications_ergodic_theory_sets_differences
+title: "Belgikar, Bergelson, Black and Kruzel (2024): New Applications of Ergodic Theory to Sets of Differences"
 desc: |
   Reproves and generalizes the Stewart-Tijdeman and Ruzsa theorems on
-  difference sets by pointwise ergodic methods, including amenable-group
-  versions.
+  difference sets of sets of positive upper density by pointwise ergodic
+  methods: sparsified differences along [n^c], amenable groups with tempered
+  Følner sequences, and cancellative semigroups. Context, one step removed,
+  for the density arguments of the positive-density convergence frontier.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# belgikar_2024_new_applications_ergodic_theory_sets_differences
+# Belgikar, Bergelson, Black and Kruzel (2024): New Applications of Ergodic Theory to Sets of Differences
 
 [[_index|..]]
 
@@ -37,18 +42,14 @@ Folner sequences in (N,+), (N,times), the Heisenberg group and locally finite
 groups.
 The engine is pointwise ergodic theory, in particular Lindenstrauss's pointwise
 theorem for tempered Folner sequences, together with a Poincare-recurrence
-extension. For problem 332 this confirms a genuine math.DS ergodic-theory
-generalization of the classical Stewart-Tijdeman/Ruzsa sufficient condition. Its
-Theorem 4.1, which allows any Folner sequence, applied along intervals on which
-a set has density tending to its upper Banach density, gives bounded gaps for
-the infinite-difference set of every set of positive upper Banach density, the
-class that the note linked from the Problem 332 thread on 4 May 2026 claims.
+extension. Its Theorem 4.1, which allows any Folner sequence, applied along
+intervals on which a set has density tending to its upper Banach density, gives
+bounded gaps for the infinite-difference set of every set of positive upper
+Banach density.
 
 Source: <https://arxiv.org/abs/2412.01185v2>. The arXiv record
 (https://arxiv.org/abs/2412.01185, read 2026-10-02) names the Creative Commons
 Attribution 4.0 license.
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0332/_index|#332]]
 
 **Results.**
 
@@ -68,3 +69,23 @@ Attribution 4.0 license.
   amenable semigroups via embedding into the group of quotients; there the
   right translates D m_i^{-1} cover G, and the left translates too when G is a
   group.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, one step removed, not a
+consumed result. The
+[[../wiki/research/frontiers|frontier map's section on positive-density convergence]]
+concerns sets of positive integers of positive lower natural density: the
+explicit set of starts that reach 1 in logarithmic time in
+[[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]],
+and the set of starts that never reach 1, which the corollary of the
+[[mazur_2026_positive_lower_density_predecessors/_index|predecessor-density note]]
+makes either empty or of positive lower density. The paper gives sets of
+positive upper density structure through their difference sets: Ruzsa's
+theorem and its extensions find a set $S$ of positive density whose difference
+set $\Delta_1(S)$ lies in the intersection of the $\Delta_2(S_i)$, and make that
+intersection syndetic, or thick for the sparsified differences of Theorem 1.2,
+by pointwise ergodic theorems along tempered Følner sequences. Nothing in that
+section uses difference sets; the results concern the additive structure of a
+fixed set, not the Collatz map acting on it, and no lead or claim consumes the
+paper.

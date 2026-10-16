@@ -59,11 +59,3 @@ of (5) gives $a_2\le1.5\log m$. The proof is not transcribed here.
 **Read depth.** Claims checked: the statement, its hypotheses, constants,
 label and page were read clause by clause on the page. The proof was read
 for its structure and not checked line by line.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0373/_index|Problem 373]]: with
-  $k=n-a_1\ge2$, matching the problem's $n-1>a_1$, the theorem bounds the
-  second largest factorial argument $a_2$ in terms of $m=a_1+1$ and $k$.
-  It does not bound the solutions and does not decide the finiteness the
-  problem asks for.

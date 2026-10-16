@@ -32,13 +32,11 @@ $$
 \ll\frac{x}{(\log\log x)^3}+\sqrt x.
 $$
 
-In particular, $f(n)/\log n\to\alpha$ on a set of natural density one, which
-answers the first two questions of
-[[../wiki/problems/arithmetic_functions/E0408/_index|Problem 408]].
+In particular, $f(n)/\log n\to\alpha$ on a set of natural density one.
 
-The paper's $f$ counts from $\varphi_0$, so $f(1)=0$; Problem 408 and the
-formalization count from $\varphi_1=\varphi$, so $f(1)=1$. The two agree for
-$n\ge2$, and no density changes.
+The paper's $f$ counts from $\varphi_0$, so $f(1)=0$; the formalization counts
+from $\varphi_1=\varphi$, so $f(1)=1$. The two agree for $n\ge2$, and no
+density changes.
 
 **Source.** Plasma AI, *The normal order of the number of iterations of
 Euler's function*, preprint (2026), `paper/totient_iterates.tex`, label

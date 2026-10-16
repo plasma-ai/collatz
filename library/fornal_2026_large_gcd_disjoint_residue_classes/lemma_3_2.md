@@ -60,6 +60,3 @@ only allowed integer is 1, and its count is at most $X$ when $X\ge1$.
 **Dependencies and use.** Geometric series and unique factorization.
 Applied after dividing out chosen prime-power divisors in
 [[fornal_2026_large_gcd_disjoint_residue_classes/proposition_2_1|Proposition 2.1]].
-
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]], through
-[[fornal_2026_large_gcd_disjoint_residue_classes/corollary_1_2|Corollary 1.2]].

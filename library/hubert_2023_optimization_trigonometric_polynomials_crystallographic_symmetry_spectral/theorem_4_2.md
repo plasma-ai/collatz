@@ -88,20 +88,3 @@ transform is $\sum_{\mu\in S\cap\Omega^+}c_\mu T_\mu(\mathfrak c(u))$, whose
 supremum is $\sum c_\mu=1$, attained at $u=0$, and whose infimum is the minimum
 over $\mathcal T$ by (2.5), p. 11. Theorem 4.1 then gives the bound after
 optimizing over $c$.
-
-## Bears on
-
-- [[../wiki/problems/discrete_geometry/E0508/_index|Problem 508]]: the problem
-  asks for the chromatic number of the plane, with no condition on the color
-  classes. The paper recalls (p. 20) that computing $\chi_m(V,S)$ became
-  well known through Hadwiger and Nelson's case $V=\mathbb R^2$,
-  $S=\mathbb S^1$, which it calls unsolved, but it evaluates neither Theorem
-  4.1 nor Theorem 4.2 for that case.
-  Both theorems bound the measurable chromatic number from below, and a lower
-  bound on $\chi_m$ is not a lower bound on the chromatic number of the plane.
-- [[../wiki/problems/discrete_geometry/E1070/_index|Problem 1070]]: the problem
-  asks for the largest unit-distance-free subset guaranteed among $n$ points of
-  the plane. The theorem concerns colorings of infinite set avoiding graphs and
-  says nothing about finite point sets; the paper cites studies of the
-  measurable chromatic number of the unit-distance graph beyond the spectral
-  bound (p. 21) without adding to them.

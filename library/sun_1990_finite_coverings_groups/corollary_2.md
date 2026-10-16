@@ -43,6 +43,6 @@ to a left-coset decomposition in its proof.
 and [[sun_1990_finite_coverings_groups/theorem_6|Theorem 6]].
 It was not reconstructed or independently checked here.
 
-**Bears on.** Qualified structural context for
-[[../wiki/problems/covering_systems/E0274/_index|Problem 274]]. The bound does not decide
-whether a partition with pairwise different coset sizes exists.
+**Bears on.** Context only, for the residue-class partitions of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]];
+the source card states the tie.

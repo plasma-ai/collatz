@@ -69,6 +69,7 @@ preprint named on the
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: none of
-  $A_5$, $S_5$, $\operatorname{Sz}(8)$, $\operatorname{Sz}(32)$ has a
-  partition into more than one coset of pairwise different sizes.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context for its residue-class partitions of $\mathbb Z$, as the
+  [[ginosar_schnabel_2011_prime_factorization_conditions_multiplicities_coset_partitions_groups/_index|source card]]
+  explains; not consumed.

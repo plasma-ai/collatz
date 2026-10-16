@@ -54,19 +54,3 @@ clause on p. 115 of the print, and the product $3\cdot5^2\cdot11\cdot13\cdot19
 problems, Summa Brasil. Math. 2 (1950), fasc. 8, 113--123; the edition read
 is named on the
 [[erdos_1950_integers_form_related_problems/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/primes/E0236/_index|Problem 236]]: statement (a) is the
-  problem's question, posed here as a conjecture; the paper proves nothing
-  on it.
-- [[../wiki/problems/primes/E1142/_index|Problem 1142]]: statement (b), with
-  $1\le k<\log n/\log2$, ranges over the same powers $1<2^k<n$ as the
-  problem. The paper records $105$ and a search to $203775$ and conjectures
-  that $105$ is the largest such $n$, which is the problem's question
-  whether any $n>105$ exists; it proves nothing on it.
-- [[../wiki/problems/primes/E0237/_index|Problem 237]]: statement (c) is a
-  form of the problem's question for finite sets, with the hypothesis
-  $x>\log n$ in place of the problem's $\lvert A\cap\{1,\ldots,N\}\rvert\gg
-  \log N$; the paper calls it a generalization of Theorem 1, which treats
-  the powers of $2$, and proves nothing on it beyond that theorem.

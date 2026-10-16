@@ -1,16 +1,20 @@
 ---
 name: duverney_tachiya_2019_refinement_chowla_erdos_method_linear_independence_certain_lambert_series
-title: "Duverney–Tachiya: Refinement of the Chowla–Erdős method and linear independence of certain Lambert series"
+title: "Duverney–Tachiya (2019): Refinement of the Chowla–Erdős method and linear independence of certain Lambert series"
 desc: |
-  Refines the Chowla–Erdős method into a divisibility criterion against rational
-  Lambert series and proves linear independence over exponent sets such as the
-  squarefree integers, settling E257 for them.
+  Duverney–Tachiya (2019): an elementary rationality criterion for series
+  sum theta(n)/q^n at an integer base |q| > 1, and linear independence of
+  Lambert series over exponent sets such as the squarefree integers. A
+  possible technique for the q-series irrationality of the tower front's
+  Tschakaloff leads, whose base is not an integer and whose place is 2-adic.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-21T00:00:00Z
 updated: 2026-10-08T17:21:06Z
 ---
 
-# Duverney–Tachiya: Refinement of the Chowla–Erdős method and linear independence of certain Lambert series
+# Duverney–Tachiya (2019): Refinement of the Chowla–Erdős method and linear independence of certain Lambert series
 
 [[_index|..]]
 
@@ -177,11 +181,11 @@ were followed. Nothing here is independently reviewed.
 - [[duverney_tachiya_2019_refinement_chowla_erdos_method_linear_independence_certain_lambert_series/lemma_4_1|Lemma 4.1]]
   (preprint p. 9): the divisor-function bound that gives $(H_2)$.
 
-## Relation to E257
+## The Erdős–Graham series
 
-This source bears on [[../wiki/problems/irrationality/E0257/_index|Problem 257]].
-
-For E257, write the arbitrary infinite exponent set as
+The paper recalls (preprint p. 4) the conjecture of Erdős and Graham that
+$\sum_k1/(2^{n_k}-1)$ is irrational for every increasing sequence of positive
+integers $n_k$. Write the arbitrary infinite exponent set as
 $\mathcal A\subseteq\mathbb N$ and set
 
 $$
@@ -197,8 +201,8 @@ S_{\mathcal A}=\sum_{m\ge1}\frac{c_{\mathcal A}(m)}{2^m},
 c_{\mathcal A}(m):=\#\{a\in\mathcal A:a\mid m\}.
 $$
 
-Thus E257 fits Theorem 1.1 with $q=2$ and $\theta=c_{\mathcal A}$. The growth
-condition is automatic: $0\le c_{\mathcal A}(m)\le d(m)$, so Lemma 4.1 supplies
+Thus $S_{\mathcal A}$ fits Theorem 1.1 with $q=2$ and $\theta=c_{\mathcal A}$.
+The growth condition is automatic: $0\le c_{\mathcal A}(m)\le d(m)$, so Lemma 4.1 supplies
 $(H_2)$. Moreover, for any fixed $a_0\in\mathcal A$, one has
 $c_{\mathcal A}(m)\ge1$ whenever $m\equiv0\pmod{a_0}$. Consequently, if
 $c_{\mathcal A}$ also satisfied $(H_1)$, Theorem 1.1 applied to the progression
@@ -225,42 +229,42 @@ $$
 \qquad(s\ge2),
 $$
 
-since this number and $1$ are linearly independent. In E257’s notation this
-settles $\mathcal A=F_s(E)$, including $F_2(\mathbb P)$, the squarefree integers
+since this number and $1$ are linearly independent. This settles
+$\mathcal A=F_s(E)$, including $F_2(\mathbb P)$, the squarefree integers
 (Example 1.1), and $F_\infty(E)$ for integers coprime to a fixed modulus
 (Example 1.3). With $s=\infty$, Corollary 1.2 also covers exponent sets
 $\mathcal A=\{n^i:n\in F_\infty(E)\}$ and proves simultaneous linear
 independence for finitely many such power families and base dilations.
 
-The result does **not** settle E257 for an arbitrary infinite $\mathcal A$. Such
-a set need not possess the multiplicative structure, (4.3)–(4.4), that
-produces the powers of $2$ required by $(H_1)$; the easy bound
+The result does **not** settle the conjecture for an arbitrary infinite
+$\mathcal A$. Such a set need not possess the multiplicative structure,
+(4.3)–(4.4), that produces the powers of $2$ required by $(H_1)$; the easy bound
 $c_{\mathcal A}\le d$ addresses only $(H_2)$. The paper itself says only that
 Corollary 1.2 gives irrationality for "a large variety of the sets
 $\mathcal{A}$, and support for their conjecture" (end of Section 1, preprint
 p. 4); it claims no proof of the conjecture for every increasing sequence. Its
-main contribution to E257 is therefore a precise sufficient divisibility
-mechanism and a large collection of structured positive cases.
-
-## Bears on
-
-- [[../wiki/problems/irrationality/E0257/_index|Problem 257]]:
-  [[duverney_tachiya_2019_refinement_chowla_erdos_method_linear_independence_certain_lambert_series/corollary_1_2|Corollary 1.2]]
-  with $q=2$, $h=\ell=1$ gives $\sum_{n\in\mathcal A}1/(2^n-1)$ irrational
-  for $\mathcal A=F_s(E)$, $E\in\mathcal E$, $2\le s\le\infty$, among them
-  the squarefree integers and the integers coprime to a fixed modulus;
-  [[duverney_tachiya_2019_refinement_chowla_erdos_method_linear_independence_certain_lambert_series/theorem_1_1|Theorem 1.1]]
-  with
-  [[duverney_tachiya_2019_refinement_chowla_erdos_method_linear_independence_certain_lambert_series/lemma_4_1|Lemma 4.1]]
-  gives the same for any nonempty set whose divisor-count function satisfies
-  $(H_1)$ at $q=2$, a specialization worked out above. Sets without that
-  divisibility are not covered.
-- [[../wiki/problems/irrationality/E1049/_index|Problem 1049]]:
-  [[duverney_tachiya_2019_refinement_chowla_erdos_method_linear_independence_certain_lambert_series/corollary_1_1|Corollary 1.1]]
-  with $a_n=1$, $h=1$ gives $\sum_n d(n)/q^n=\sum_n1/(q^n-1)$ irrational for
-  every integer $q$ with $|q|>1$, the integer case Erdős had already proved
-  for $q>1$; it says nothing about a non-integer rational base, which the
-  paper's Remark 1.1 (preprint p. 2) calls still open.
+main contribution to the conjecture is therefore a precise sufficient
+divisibility mechanism and a large collection of structured positive cases.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: a possible technique for the $q$-series irrationality
+that the tower front's Tschakaloff leads need.
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's
+tschakaloff_ramp_seed_irrationality lead]] collapses the seed of an AP-ramp
+word to one Tschakaloff value at the base $Q=(3/2)^{2a}$ and needs that value
+irrational in $\mathbb Q_2$, and
+[[../wiki/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|L601's
+qdiff_tschakaloff_transposition lead]] transposes the approximants of
+[[zudilin_2005_tschakaloff_irrationality/_index|Zudilin (2005)]] to the
+$2$-adic numbers for the pair $(3,2)$. The paper's method is elementary, the
+Chowla–Erdős argument by highly divisible coefficients and the Chinese
+remainder theorem, and gives irrationality and linear independence for series
+$\sum\theta(n)/q^n$. Its base $q$ is an integer with $|q|>1$ and its series
+are real, while the leads need the non-integer rational base at the $2$-adic
+place; Remark 1.1 (preprint p. 2) calls a non-integer rational base still open
+even for the divisor Lambert series. No statement transfers. The source is a
+possible technique, not a consumed result. No lead consumes it.

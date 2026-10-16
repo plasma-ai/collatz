@@ -55,13 +55,8 @@ $H(n)=3$ infinitely often or whether the constant $\log2$ is optimal. The
 corollary is an eventual upper bound only: it gives no lower bound and no
 common coefficient for lower and upper bounds.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0820/_index|#820]]. The
-second display is the eventual upper bound, with $c=\log2$, in the
-problem's question on $H(n)$, and the same bound for the least $k\ge2$
-with $\gcd(k^n-1,2^n-1)=1$, the subject of its last question. It does not give the infinitely-often lower bound,
-so on its own it does not answer whether one constant $c$ serves both
-bounds for $H(n)$; the corpus's
-[[price_2026_coprime_power_differences/growth_constant|growth-constant page]]
-combines it with a separate lower bound for that. It says nothing on
-whether $H(n)=3$ infinitely often. The manuscript has not been published
-or reviewed; its standing is recorded on the problem's claim page.
+**Bears on.**
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]], as
+context only: the corollary bounds a coprime partner of $2^n-1$, not the size
+of $\gcd(2^n-1,3^n-1)$, as the
+[[price_2026_coprime_power_differences/_index|source card]] says.

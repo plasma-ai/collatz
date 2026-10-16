@@ -61,7 +61,3 @@ Nothing here is independently reviewed.
 
 - Theorem 4 (p. 1021), the variant on $n_1,n_2\in\mathcal S$.
 - The fundamental lemma of the sieve.
-
-## Bears on
-
-No Erdős problem page of the corpus cites this theorem.

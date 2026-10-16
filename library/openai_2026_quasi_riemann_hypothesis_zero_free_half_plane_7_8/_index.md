@@ -1,16 +1,20 @@
 ---
 name: openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8
+title: "OpenAI (2026): The Quasi-Riemann Hypothesis: A Zero-Free Half-Plane Re(s)>7/8"
 desc: |
-  A 199-page manuscript claiming that every finite-order Hecke L-function over
-  Q(sqrt(-3)) and every Dirichlet L-function has no zero in Re s > 7/8, by
-  comparing two representations of a completed cubic-theta character sum; it
-  names no Erdős problem and deduces a polylogarithmic least-nonresidue bound.
+  A 199-page unrefereed manuscript claiming that every finite-order Hecke
+  L-function over Q(sqrt(-3)) and every Dirichlet L-function has no zero in
+  Re s > 7/8, by comparing two representations of a completed cubic-theta
+  character sum, with a polylogarithmic least-nonresidue bound as consequence.
+  The unconditional Ankeny-type row of L568's import-triviality frontier.
+tags: []
+sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-08T17:30:13Z
 ---
 
-# openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8
+# OpenAI (2026): The Quasi-Riemann Hypothesis: A Zero-Free Half-Plane Re(s)>7/8
 
 [[_index|..]]
 
@@ -92,7 +96,7 @@ $\zeta(s)\ne0$ whenever $\operatorname{Re}s>7/8$; the Dirichlet one adds the
 hypothesis that not both $\chi=1$ and $s=1$. The `review` field of the release's
 catalog reads `status: unchecked`. All of this is read statically from the
 release's catalog; not built, replayed or audited for fidelity in this
-repository. No Lean file here is a proof of any Erdős problem.
+repository.
 
 **Companions.** The release groups this manuscript with *The Quasi-Riemann
 Hypothesis* (October 5, 2026; its README adds "This paper was written with
@@ -147,13 +151,13 @@ the converter's reading copy beside the PDF numbers them the same way.
   Goldmakher and Louvel, Heath-Brown's cubic large sieve (Theorem 2 of the
   Kummer paper), the Hecke functional equation in Gao--Zhao's form and prime
   counting in a fixed ray class (Thorner--Zaman, Theorem 1.1). A release
-  manuscript on the first moment of cubic Gauss sums
-  ([[number_theory/openai_2026_unconditional_first_moment_cubic_gauss_sums/_index|its card]])
-  is cited and declared not used. The proof overview (pp. 5--7) describes two
-  stages that compare a reflected and a Poisson representation of one completed
-  cubic-theta sum and feed a common continuation criterion with the affine
-  powers $C_{\mathrm I}(s)=s-2/3$ and $C_{\mathrm{II}}(s)=s-11/16$. The
-  closing subsection states
+  manuscript on the first moment of cubic Gauss sums (OpenAI (2026), *An
+  unconditional first moment for cubic Gauss sums*) is cited and declared not
+  used. The proof overview (pp. 5--7) describes two stages that compare a
+  reflected and a Poisson representation of one completed cubic-theta sum and
+  feed a common continuation criterion with the affine powers
+  $C_{\mathrm I}(s)=s-2/3$ and $C_{\mathrm{II}}(s)=s-11/16$. The closing
+  subsection states
   [[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/corollary_1_2|Corollary 1.2]]
   (p. 7) on the least quadratic nonresidue and deterministic square roots,
   with its two-paragraph proof (pp. 7--8).
@@ -259,79 +263,23 @@ is no `verification/` folder.
 
 ## Bears on
 
-The manuscript names no Erdős problem. Every row below records an input or an
-obstruction removal inferred on this card; none is stated in the manuscript,
-none is verified here, and each page's status rests on its own acceptance
-evidence.
-
-- [[../wiki/problems/arithmetic_functions/E0408/_index|Problem 408]]: input to a claimed resolution. Plasma AI's 2026 preprint
-  ([[plasma_ai_2026_normal_order_number_iterations_euler_s_function/_index|its card]]) uses the Dirichlet part of Theorem 1.1 as the
-  analytic input to its quantitative rectangle estimate for the prime factors
-  of $p-1$, which removes the Elliott--Halberstam-type hypothesis from the
-  Erdős--Granville--Pomerance--Spiro normal order of the number of totient
-  iterations. The claim rests on Theorem 1.1, unverified here, and is
-  pending this corpus's review.
-- [[../wiki/problems/integer_sequences/E0770/_index|Problem 770]]: input. The
-  page records Plasma AI's observation that the Dirichlet part of Theorem
-  1.1, a zero-free half-plane uniform in the conductor, answers the third
-  question: it puts a prime below $C_0(\log r)^8$ outside every proper
-  subgroup of $\mathbf F_r^*$, which gives
-  $h(n)\le\max\{P(n),C(\log n)^8\}$, so that $P(n)>n^\epsilon$ forces
-  $h(n)=P(n)$ for every fixed $\epsilon>0$ and all large $n$. The argument is
-  the observation's, not the manuscript's, and it rests on Theorem 1.1, which
-  is unverified here. Corollary 1.2, the quadratic case, does not suffice: a
-  quadratic nonresidue lies outside the subgroup the argument meets only when
-  that subgroup lies inside the squares. The observation answers neither the
-  density question nor the question on $\liminf h(n)$. Unverified.
-- [[../wiki/problems/integer_sequences/E0985/_index|Problem 985]]: background only:
-  a uniform Dirichlet zero-free half-plane (the Dirichlet part of Theorem
-  1.1) is the kind of hypothesis under which small prime primitive roots are
-  usually studied; neither the manuscript nor the page records any
-  deduction, and the page is uncompiled. Unverified.
-- [[../wiki/problems/diophantine_problems/E0969/_index|Problem 969]]: the $\zeta$ case
-  of Theorem 1.1 would make $1/\zeta(2s)$ holomorphic in
-  $\operatorname{Re}s>7/16$, the standard route from the series
-  $\zeta(s)/\zeta(2s)$ to a power saving below the classical $x^{1/2}$ in the
-  error term $E(x)$; this would be a partial improvement, not the order of
-  magnitude the page asks for, and the manuscript does not state it.
-  Unverified here.
-- [[../wiki/problems/discrete_geometry/E0769/_index|Problem 769]]: Corollary 1.2 is a
-  claimed unconditional polylogarithmic least-nonresidue bound; the second
-  unaccepted partial claim the page records (Korsky's, submitted 2026-08-05)
-  has the Burgess exponent $1/(4\sqrt e)$ in its unconditional form and a
-  polylogarithmic factor under GRH, which suggests the least nonresidue as its input, but that write-up is
-  not held and its dependence was not checked. A possible input to an
-  unaccepted claim; unverified.
-- [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]]: Theorem 1.1 says
-  nothing about $A(k)$ or $B(k)$; if correct it would falsify the hypothesis
-  "infinitely many Siegel zeros" of the conditional route, recorded on the
-  Granville card linked from the page, to $A(k_j)/(k_j\log k_j)\to1/2$ along
-  a sequence. Obstruction removal only; unverified.
-- [[../wiki/problems/primes/E0855/_index|Problem 855]]: likewise Theorem 1.1 would
-  remove the Siegel-zero hypothesis behind the conditional interval
-  constructions the Granville card records for this page; it says nothing
-  about $\pi(x+y)\le\pi(x)+\pi(y)$ itself. Unverified.
-- [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/_index|Granville, Sieving intervals and Siegel zeros]]:
-  the card's Corollaries 1--3 and Proposition 2 assume infinitely many Siegel
-  zeros, real zeros $\beta_q$ of primitive real characters with
-  $1-\beta_q\to0$ along the sequence; Theorem 1.1 forbids every real zero in
-  $(7/8,1)$, so it would contradict that hypothesis and leave those results
-  vacuous. Unverified.
-- [[diophantine_problems/blomer_2006_estimates_representation_numbers_quadratic_forms/_index|Blomer and Granville, representation numbers of quadratic forms]]:
-  the card records Theorem 5's sharper form "when there are no Siegel
-  zeros"; Theorem 1.1 would supply that hypothesis. The exact form of the
-  hypothesis in that source was not read here. Unverified.
-- [[fan_2025_maximal_order_shifted_prime_divisor_function/unconditional_good_moduli|Fan and Pollack, unconditional good moduli]]:
-  that page's construction deletes a possible exceptional conductor with a
-  zero in $\operatorname{Re}s>1-1/W$, $W\to\infty$; once $W>8$ that region
-  lies inside the half-plane Theorem 1.1 claims, so the deletion would become
-  unnecessary, while the source's GRH-conditional bound (which needs the
-  full Riemann hypothesis for the characters involved, all zeros on
-  $\operatorname{Re}s=1/2$, which a half-plane does not give) is not reached
-  and its unconditional constant $0.6736\log 2$ is unchanged. Unverified.
-- [[zeng_2026_collective_coprimality_threshold/least_quadratic_nonresidue|Zeng, least quadratic nonresidue lemma]]:
-  Corollary 1.2 is a claimed asymptotically stronger bound (for all
-  sufficiently large $p$; the constant $C$ is not made explicit) on the
-  quantity this elementary lemma bounds; the lemma is used only in the
-  threshold theorem's odd-$n$ case, where $P(n)=2$, so the stronger bound
-  changes none of that theorem's conclusions. Unverified.
+**Bears on.** Context for
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/import_triviality_frontier/_index|L568's import-triviality frontier]],
+not a consumed result. Row 7 of that lead's table cites this manuscript by name
+as the unconditional Ankeny-type row: the fixed zero-free half-plane of Theorem
+1.1 would make the polylogarithmic control of the GRH row unconditional at the
+price of a larger exponent, and the manuscript states that control only as
+Corollary 1.2, for the least quadratic nonresidue modulo a prime, with the
+unoptimized $A=32$. The lead derives no form for the composite conductors and
+general characters of its ladder, finds that any exponent $A\ge2$ fails below
+the deep cut as the GRH row does and that at every recorded rung the row is
+weaker than the Burgess row, and keeps the deep regime's constant-length
+intervals beyond every analytic row, so the row changes no verdict. The held
+[[openai_2026_primitive_roots_every_admissible_integer_base/_index|primitive-roots preprint]],
+which
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|the conditional-routes market under L315]]
+consumes at $a=2$, cites this manuscript as its reference [23] and follows the
+reflection and additive-probe method of Part I (Sections 5–7), rebuilt over
+each fixed cyclotomic field containing the 12th roots of unity; it names the
+manuscript's zero-free theorem but does not use it. The claims are unverified
+here, and no claim or lead consumes the manuscript.

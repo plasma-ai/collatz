@@ -50,7 +50,3 @@ through Corollary 3. Corollary 4 is applied to the curves $y^2=4x^3-4x$
 (complex multiplication by $\mathbb Q(i)$) and $y^2=4x^3-4$ (by
 $\mathbb Q(\zeta)$, $\zeta=e^{2\pi i/3}$), whose real periods the paper
 expresses through $\Gamma(1/4)$ and $\Gamma(1/3)$.
-
-## Bears on
-
-No Erdős problem in the corpus.

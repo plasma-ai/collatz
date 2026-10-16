@@ -58,4 +58,6 @@ pp. 202--203 were read on the page images.
 
 ## Bears on
 
-No Erdős problem in the corpus.
+- [[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]]: a
+  possible order-of-2 counting technique, not a consumed result, as the
+  [[erdos_1956_pseudoprimes_carmichael_numbers/_index|source card]] says.

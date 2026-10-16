@@ -116,20 +116,8 @@ checked here.
 
 ## Bears on
 
-The manuscript names no Erdős problem. The rows below state the relation to
-pages whose linked sources rest on a Siegel-zero hypothesis or input; the
-[[openai_2026_uniform_exclusion_landau_siegel_zeros/_index|card]]
-carries the rows for those sources and for the pages where the result does
-not apply. Every relation is to an unverified claim, and no page's status
-rests on it.
-
-- [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]]: the theorem
-  claims to refute the hypothesis "infinitely many Siegel zeros" under which
-  Granville's card, whose Bears-on row targets the page, derives from its
-  Corollary 3 that $A(k_j)/(k_j\log k_j)\to1/2$ along a sequence; it proves
-  nothing about
-  $A(k)$ or $B(k)$. Unverified here; the page's status is unchanged.
-- [[../wiki/problems/primes/E0855/_index|Problem 855]]: the same hypothesis
-  underlies the conditional interval constructions on Granville's card,
-  which bears on the page; nothing about $\pi(x+y)\le\pi(x)+\pi(y)$ follows. Unverified here;
-  the page's status rests on its own evidence.
+A weak link to the Siegel–Walfisz inputs of the primitive-roots preprint
+behind the GRH-ARTIN row of
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|L315's conditional-routes market]],
+as the [[openai_2026_uniform_exclusion_landau_siegel_zeros/_index|card]]
+explains.

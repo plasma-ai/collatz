@@ -63,9 +63,10 @@ and Proposition 8.9, hence the corrected Henriot theorem cited there.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0414/_index|Problem 414]]: moment
-  bounds for the static frontier of the problem's orbits, showing that large
-  exit sets are rare. The paper states that such fixed-moment bounds do not
-  reach the fixed threshold $|\mathcal A_k(E_k)|>2$, so they cannot by
-  themselves give two-branch collapse (Remark 8.34, p. 30); they make no
-  progress on the problem.
+- [[../wiki/theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]]:
+  an analogue only, for the graph joining each n to its Collatz image; the
+  source card states the tie. For $T$ it gives moment bounds for the static
+  frontier of the orbits, showing that large exit sets are rare. The paper
+  states that such fixed-moment bounds do not reach the fixed threshold
+  $|\mathcal A_k(E_k)|>2$, so they cannot by themselves give two-branch collapse
+  (Remark 8.34, p. 30); they make no progress on the coalescence question.

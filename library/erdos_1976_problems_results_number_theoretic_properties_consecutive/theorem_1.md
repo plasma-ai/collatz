@@ -66,16 +66,3 @@ terms of $\varepsilon$ and $\eta$.
 
 Mertens's theorem on $\sum_{p\le x}1/p$; Turán's variance method. Both are
 standard and are not linked here.
-
-## Bears on
-
-- [[../wiki/problems/primes/E1201/_index|Problem 1201]]: Theorem 1 is the
-  problem's question with the exponent $1-\epsilon$ lowered to
-  $1/2-\varepsilon$, in the form of a lower density above $1-\eta$ for the
-  $n$ with $P\bigl(\prod_{i=1}^{k}(n+i)\bigr)\ge n^{1/2-\varepsilon}$, a
-  product that omits the problem's factor $n$; it is not the problem's
-  statement and settles nothing about the exponent $1-\epsilon$. The remark
-  after the theorem is Erdős's expectation that the exponent
-  $1-\varepsilon$ holds; that expectation, if true, would answer the
-  problem's modified Statement (lower density) positively, since
-  $(n+1)\cdots(n+k)$ divides $n(n+1)\cdots(n+k)$.

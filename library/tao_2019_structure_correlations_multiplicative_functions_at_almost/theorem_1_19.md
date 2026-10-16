@@ -61,7 +61,3 @@ Corollary 1.8(i) and a diagonalisation.
 ## Dependencies
 
 [[tao_2019_structure_correlations_multiplicative_functions_at_almost/theorem_1_7|Theorem 1.7]].
-
-## Bears on
-
-No Erdős problem page is linked to it here.

@@ -1,15 +1,19 @@
 ---
 name: vardi_1998_prime_percolation
+title: "Vardi (1998): Prime percolation"
 desc: |
   Builds a random model of Gaussian primes and locates the critical step size
   for an unbounded walk, supporting the conjecture that no bounded-step walk
-  exists.
+  exists. A heuristic-versus-proof specimen for the stochastic-models shelf:
+  the threshold is proved for the model and only conjectured for the primes.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T14:54:07Z
 ---
 
-# vardi_1998_prime_percolation
+# Vardi (1998): Prime percolation
 
 [[_index|..]]
 
@@ -122,26 +126,6 @@ Source: <https://www.lix.polytechnique.fr/Labo/Ilan.Vardi/>.
 - [[vardi_1998_prime_percolation/theorem_7_1|Theorem 7.1]] (p. 285):
   no unbounded walk of step length sqrt 2, attributed to Gethner and Stark.
 
-**Bears on.**
-
-- [[../wiki/problems/number_theory/E0952/_index|#952]]: for each step bound
-  k, Conjecture 1.1 is the negative answer to the problem's question for that
-  bound, and Conjecture 1.2 implies it; the paper offers Conjecture 1.1 on a
-  percolation heuristic and Conjecture 1.2 as a strengthening (p. 276), and
-  proves neither in general. It deduces the step-sqrt 2 case (Theorem 7.1)
-  through Proposition 6.1 and reports the step-2 case of Gethner and Stark.
-  Proposition 6.2 is the periodicity principle that the 2026 OpenAI
-  manuscript cites; that manuscript's Theorem 1.1 asserts the content of
-  Conjectures 1.1 and 1.2 for every real step bound, and its standing is
-  recorded on
-  [[../wiki/problems/number_theory/E0952/claims/2026_09_26_openai|the claim page]].
-- [[../wiki/problems/primes/E1212/_index|#1212]]: through item (c) of p. 277
-  only, a question about the coprime pairs of the whole plane joined at
-  distance one, the problem's adjacency without its restriction to pairs
-  above 1 or its composite condition; it asks about density, not about a
-  path to infinity, and the paper proves nothing about it. Section 6 concerns
-  coprimality to a fixed N, a different condition.
-
 Read status: claims checked for Conjectures 1.1 and 1.2 (p. 276), for Theorem
 1.1, Conjecture 1.3 and item (c) (p. 277), for Propositions 6.1-6.3 (p. 284)
 and for Theorem 7.1 and its deduction (pp. 284-285), read on the printed
@@ -149,3 +133,25 @@ pages; no proof was checked.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: a heuristic-versus-proof specimen for the
+[[collatz_stochastic_models|stochastic-models shelf]], not a consumed result.
+The shelf reads
+[[lagarias_weiss_1992_stochastic_models/_index|Lagarias–Weiss (1992)]]
+beside
+[[kontorovich_lagarias_2009_stochastic_models/_index|Kontorovich–Lagarias (2009)]]
+with the caution that a model's predictions require a separate deterministic
+transfer, and Lagarias and Weiss say of their own models that they "prove
+nothing about the behavior of iterates of the 3x + 1 function". Vardi's paper
+has the same shape for the Gaussian primes:
+[[vardi_1998_prime_percolation/theorem_1_1|Theorem 1.1]] proves a threshold
+for unbounded walks in a Cramér-type random model, and
+[[vardi_1998_prime_percolation/conjecture_1_3|Conjecture 1.3]] transfers that
+threshold to the actual primes without proof, while the deterministic case the
+paper does deduce,
+[[vardi_1998_prime_percolation/theorem_7_1|Theorem 7.1]] for step $\sqrt2$,
+comes from a finite check on a periodic model rather than from the random
+one. What the source could supply is that contrast as an example. It says
+nothing about the 3x+1 map, and no claim or lead cites it.

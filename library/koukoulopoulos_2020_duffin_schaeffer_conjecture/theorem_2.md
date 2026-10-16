@@ -67,10 +67,3 @@ and part (a) is the convergence implication (1.5) (p. 2).
 
 - [[koukoulopoulos_2020_duffin_schaeffer_conjecture/theorem_1|Theorem 1]]
   gives part (b).
-
-## Bears on
-
-- [[../wiki/problems/irrationality/E0999/_index|Problem 999]]: context only.
-  The problem asks about reduced fractions $p/q$ with $(p,q)=1$; Theorem 2
-  is the companion statement for fractions that need not be reduced, with
-  $\psi^*$ in place of $\psi\varphi(q)/q$.

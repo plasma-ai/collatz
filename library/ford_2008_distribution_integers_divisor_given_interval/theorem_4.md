@@ -43,16 +43,3 @@ Section 5, pp. 397–399: for $z\le y^C$ from Lemmas 3.4, 3.9, 4.3 and 4.4
 and the bounds of [[ford_2008_distribution_integers_divisor_given_interval/theorem_1|Theorem 1]]
 (pp. 397–398), and for $y^{10}\le z\le x^{5/8}$ by a direct count
 (pp. 398–399).
-
-## Bears on
-
-- [[../wiki/problems/divisors/E0446/_index|Problem 446]]: the source of
-  [[ford_2008_distribution_integers_divisor_given_interval/corollary_7|Corollary 7]] at $r=1$, which refutes
-  $\delta_1(n)=o(\delta(n))$.
-- [[../wiki/problems/divisors/E0692/_index|Problem 692]]: the input that
-  [[divisors/cambie_2025_resolution_erdos_problems_about_unimodularity/claim_4|Cambie's Claim 4]]
-  cites in the argument for many local maxima of $\delta_1(n,m)$.
-- [[../wiki/problems/integer_sequences/E0896/_index|Problem 896]]: with
-  [[ford_2008_distribution_integers_divisor_given_interval/corollary_2|Corollary 2]], the estimate for integers with
-  exactly one divisor in $(y,2y]$ that the accepted lower-bound construction
-  on the problem page cites.

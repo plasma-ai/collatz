@@ -55,8 +55,6 @@ edition read for the
 
 ## Bears on
 
-- [[../wiki/problems/primes/E1212/_index|Problem 1212]]: the theorem
-  concerns the infinite component of the problem's graph taken over all of
-  $\mathbf Z^2$ with no restriction on the coordinates. It does not
-  consider paths that avoid coordinate $1$ or pairs of primes and does not
-  address the problem's question.
+- [[../wiki/research/frontiers|The frontier map's section on positive-density convergence]]:
+  the same statement shape as the positive density of the component of 1 in
+  the Collatz graph; context, not a consumed result, as the source card says.

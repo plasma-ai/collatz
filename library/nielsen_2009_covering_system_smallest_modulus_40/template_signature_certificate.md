@@ -275,5 +275,3 @@ unbounded exponent ranges. The argument does not use terminal primes and
 does not shift a regular arrow's starting level. Their finite terminal
 realizations may therefore be applied afterward without concealing a
 regular-modulus collision.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

@@ -1,15 +1,19 @@
 ---
 name: granville_1997_arithmetic_properties_binomial_coefficients_i
-title: "Arithmetic Properties of Binomial Coefficients I: Binomial Coefficients modulo Prime Powers"
+title: "Granville (1997): Arithmetic Properties of Binomial Coefficients I: Binomial Coefficients modulo Prime Powers"
 desc: |
-  Kummer and Lucas carry criteria, Granville's prime-power congruence, and
-  their reduction of Problem 699 to simultaneous base-p carry conditions.
+  Kummer's carry count and Lucas' digit criterion for binomial coefficients
+  modulo a prime, and Granville's congruence for their unit part modulo prime
+  powers through base-p digit blocks; the carry and digit-sum arithmetic
+  behind the Kummer carry ledger of the divergence area.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T02:00:29Z
 updated: 2026-10-08T01:56:03Z
 ---
 
-# Arithmetic Properties of Binomial Coefficients I: Binomial Coefficients modulo Prime Powers
+# Granville (1997): Arithmetic Properties of Binomial Coefficients I: Binomial Coefficients modulo Prime Powers
 
 [[_index|..]]
 
@@ -143,7 +147,7 @@ and equations (19)--(20). At $q=1$ it recovers the Anton--Stickelberger--Hensel
 unit-part congruence, equation (2), rather than merely Lucas' zero/nonzero
 test.
 
-## Simultaneous carry form of Problem 699
+## Simultaneous carry form
 
 For $0\leq k\leq n$, a carry across the $p^a$ boundary occurs exactly when
 
@@ -152,10 +156,9 @@ k\bmod p^a>n\bmod p^a.
 $$
 
 Indeed, this is equivalent to the least residues of $k$ and $n-k$ summing to
-at least $p^a$. Hence [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]] is
-equivalent to the following statement: for every
-$1\leq i<j\leq\lfloor n/2\rfloor$, there are a prime $p\geq i$ and (not
-necessarily equal) exponents $a,b\geq1$ such that
+at least $p^a$. Hence, for $1\leq i<j\leq n$, a prime $p$ divides both
+$\binom ni$ and $\binom nj$ exactly when there are (not necessarily equal)
+exponents $a,b\geq1$ such that
 
 $$
 i\bmod p^a>n\bmod p^a,
@@ -172,11 +175,27 @@ candidate primes sharply:
   $p\mid\binom ni$ if and only if $n\bmod p^2<p$;
 - if $p>j$, the single inequality $n\bmod p<i$ forces both divisibilities.
 
-No prime $p>n$ can qualify, so the exact candidate range is finite:
-$i\leq p\leq n$. For a prime $i<p\leq j$, one must combine
-$n\bmod p<i$ with a Lucas digit failure for $j$.
-
-**Bears on.** [[../wiki/problems/factorials_binomials/E0699/_index|#699]]
+No prime $p>n$ can qualify, so the candidate range is finite. For a prime
+$i<p\leq j$, one must combine $n\bmod p<i$ with a Lucas digit failure for
+$j$.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result.
+[[../wiki/theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]]
+pins the carry convention of the divergence area's saturation ledger by
+Kummer's digit-sum formula at $p=2$: the carries $c$ in adding $2x$ and
+$x+1$ number $s_2(2x)+s_2(x+1)-s_2(3x+1)$, the case $n=3x+1$, $k=2x$ of the
+formula above, and the per-step ledger and its discounted conservation law
+follow. The CARRY-face reduction
+[[../wiki/theory/g2_divergence/L417_carry_four_gap_reduction/_index|L417]],
+refuted as written, quotes Kummer-gauge Cesàro saturation as a recorded
+input of its bounded-depth branch. The card supplies a citation for Kummer's
+count and Lucas' digit criterion, and Theorem 1, the unit part of
+$\binom nm$ modulo $p^q$ from base-$p$ digit blocks, is a possible tool for
+finer 2-adic digit arithmetic in the
+[[../wiki/theory/g2_divergence/_index|divergence area]]. L541 does not cite
+this source, and the chapter says nothing about Collatz orbits.

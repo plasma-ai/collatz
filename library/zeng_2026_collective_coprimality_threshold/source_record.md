@@ -3,7 +3,8 @@ name: zeng_2026_collective_coprimality_threshold/source_record
 title: Web-source record for proof claim 133
 desc: |
   Records the submitter, date, exact claimed bounds, AI disclosure, and
-  evidence limits of the July 2026 partial proof claim for Problem 770.
+  evidence limits of the July 2026 partial proof claim on the collective
+  coprimality threshold.
 created: 2026-09-05T09:15:00Z
 updated: 2026-10-07T20:53:39Z
 ---
@@ -18,13 +19,12 @@ claimed by Jeffrey Zeng “using an OpenAI internal model.” It also describes 
 result as AI-assisted and Lean-formalized. The latter is a source assertion:
 no Lean file, repository, build log, or certificate is linked from the claim.
 
-**Date shown by erdosproblems.com.** 17:13:29 on 24 July 2026.
+**Date shown by the listing.** 17:13:29 on 24 July 2026.
 
 **Claim.**
 [Proof claim 133](https://www.erdosproblems.com/forum/thread/770/proof-claims#proof-claim-133).
-The forum-thread snapshot was captured on 5 September 2026.
-Its normalized structured record is retained as
-[source_snapshot.json](source_snapshot.json).
+The forum-thread snapshot was captured on 5 September 2026; the library
+holds no copy of it.
 
 Using the collective gcd and requiring the endpoint $M>2$, the listing defines
 
@@ -63,10 +63,8 @@ elementary steps explicit and identify each compilation expansion.
 
 **Evidence limits.** The proof-claim page warns that a listing there neither
 guarantees that the proof is correct nor shows that anyone connected with
-erdosproblems.com has checked any part of it. It displays zero comments on this
+the site has checked any part of it. It displays zero comments on this
 claim. The claim itself says that the density, limit-inferior, and general
 $\epsilon>0$ questions remain unresolved and that novelty and priority are
 undetermined. No publication, named acceptance, or reproduced formal
 verification is inferred.
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0770/_index|#770]].

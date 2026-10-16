@@ -1,15 +1,19 @@
 ---
 name: banks_2007_prime_numbers_beatty_sequences
+title: "Banks–Shparlinski (2007): Prime numbers with Beatty sequences"
 desc: |
   Gives asymptotic formulas, uniform in the modulus, for primes of the form
   q*floor(alpha*n + beta) + a and for Beatty-sequence primes in a residue
-  class.
+  class, for alpha irrational of finite type. Context for the Beatty brackets
+  of log2(3) that code the rotation in the corpus, such as L21's dip levels.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T14:36:14Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# banks_2007_prime_numbers_beatty_sequences
+# Banks–Shparlinski (2007): Prime numbers with Beatty sequences
 
 [[_index|..]]
 
@@ -24,8 +28,7 @@ of Long's conjecture.
 the Beatty values floor(alpha n + beta), n up to N, lying in a residue
 class a mod q, uniform for q up to a small power of N when alpha is
 irrational of finite type; with Corollaries 5.5 and 5.6 it gives the
-expected count of primes in a Beatty sequence, the one-prime statement
-behind Problem 972.
+expected count of primes in a Beatty sequence.
 
 ***
 
@@ -57,20 +60,11 @@ N)^{3/5} (log log N)^{-1/5})) when (a, q) = (0, 1) or (1, 2), with main terms
 qN and N. The method combines discrepancy
 bounds for fractional parts of irrational multiples with exponential-sum
 estimates for the von Mangoldt function over arithmetic progressions (Theorems
-4.1 and 4.2). For problem 972, the paper establishes results with one prime
-condition at a time. It does not address the simultaneous primality constraint
-of that problem.
+4.1 and 4.2).
 
 Source: <https://arxiv.org/abs/0708.1015v1>. The arXiv record carries no license
 field, so arXiv's assumed license applies (arXiv:0708.1015), every other right
 reserved.
-
-**Bears on.** [[../wiki/problems/number_theory/E0972/_index|#972]] (Theorem 5.4 and
-Corollaries 5.5-5.6, p. 11: the count of primes among the Beatty values
-floor(alpha*n + beta), in a residue class and in total, for alpha irrational
-of finite type, the one-prime statement; the problem's two-prime question is
-not addressed;
-[[banks_2007_prime_numbers_beatty_sequences/theorem_5_4|theorem_5_4]])
 
 **Results.**
 
@@ -93,3 +87,25 @@ not addressed;
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The corpus codes the rotation by
+log2(3) with Beatty brackets and their mechanical words:
+[[../wiki/theory/models_computation/L21_fixed_level_obstruction/_index|L21]]
+proves that the first dips of the shortcut map occur exactly at the Beatty
+levels floor(a log2(3)) + 1, and
+[[../wiki/theory/models_computation/L494_cf_spectral_family/_index|L494]]
+builds its spectral family from the canonical Beatty blocks of the convergents
+of log_m(2). The paper's hypothesis that alpha be irrational of finite type
+holds for alpha = log2(3), which has the finite irrationality measure of
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]], so
+[[banks_2007_prime_numbers_beatty_sequences/theorem_5_4|Theorem 5.4]] with
+Corollary 5.6 gives the levels floor(n log2(3) + 1), n <= N, the expected
+von Mangoldt weight N + o(N); that application is drawn here, not in the
+paper, and is not verified. What the paper could lend the corpus is its
+method: the exponential-sum bounds of Theorems 4.1 and 4.2 for the von
+Mangoldt function twisted by e(k gamma m), gamma of finite type, with the
+discrepancy bound for the fractional parts {gamma m + delta}. Its results
+concern primality of Beatty values, which no lead or claim asks of the
+log2(3) brackets, and no lead or claim consumes the paper.

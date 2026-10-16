@@ -4,8 +4,8 @@ title: "Example 2.1: the totient and divisor-sum factorial series are irrational
 desc: |
   Records the two-line proof that the sums of phi(n) over n factorial and
   of sigma(n) over n factorial are irrational, from the integrality of the
-  tails at prime indices; the second is the case k equal to one of problem
-  252.
+  tails at prime indices; the second is the case k equal to one of the sum
+  of sigma_k(n) over n factorial.
 created: 2026-09-17T07:55:00Z
 updated: 2026-10-07T15:58:30Z
 ---
@@ -35,14 +35,12 @@ the same argument runs with $b_n=\varphi(n)-n+1\le0$ for $n\ge2$, $b_p=0$
 and the sign reversed. (The identity $\sum_{n\ge1}(n-1)/n!=1$ supplies the
 rewriting.)
 
-## Relation to problem 252
+## The divisor-sum series
 
-$\sum\sigma(n)/n!$ is the case $k=1$ of problem 252. This example is an
-elementary reproof; the paper refers to Erdős–Straus 1971, Theorem 2.26,
-and the rational independence of $1$, $\sum\varphi(n)/n!$ and
+$\sum\sigma(n)/n!$ is the case $k=1$ of $\sum\sigma_k(n)/n!$. This example
+is an elementary reproof; the paper refers to Erdős–Straus 1971, Theorem
+2.26, and the rational independence of $1$, $\sum\varphi(n)/n!$ and
 $\sum\sigma(n)/n!$ is
 [[erdos_1974_irrationality_certain_series/theorem_3_7|Erdős–Straus 1974, Theorem 3.7]]
 with $a_n=n$. Nothing here concerns $\sigma_k$ for $k\ge2$, where
 $\sigma_k(n)-n^k+1$ is not $o(n^2)$.
-
-**Bears on.** [[../wiki/problems/irrationality/E0252/_index|#252]] (the case $k=1$).

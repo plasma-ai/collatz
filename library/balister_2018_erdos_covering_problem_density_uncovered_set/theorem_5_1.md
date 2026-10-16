@@ -72,9 +72,5 @@ The source writes its induction for integer $n$ while substituting $n/p$,
 which need not be an integer. The induction on all positive real cutoffs
 above supplies the required domain without changing the argument.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]], as a density
-refinement, and [[../wiki/problems/covering_systems/E0027/_index|Problem 27]], as the
-uniform-form answer: for every $K$, no $\varepsilon$-almost covering system
-with $\varepsilon<\rho_K$ has distinct moduli in $[n,Kn]$ once $n\ge M$. The
-introduction attributes the original interval-modulus conjecture's earlier
-proof to Filaseta–Ford–Konyagin–Pomerance–Yu (2007).
+The introduction attributes the original interval-modulus conjecture's
+earlier proof to Filaseta–Ford–Konyagin–Pomerance–Yu (2007).

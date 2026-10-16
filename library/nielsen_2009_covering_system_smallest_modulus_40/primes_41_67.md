@@ -267,5 +267,3 @@ identified: their regular holes are completed separately at
 $41,43,61,97,101$.
 The global coverage and regular-signature ledger is given on the
 [[nielsen_2009_covering_system_smallest_modulus_40/construction_ledger|construction ledger]].
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

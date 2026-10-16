@@ -81,10 +81,7 @@ for its structure and not checked line by line.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0373/_index|Problem 373]]: the
-  problem's condition $n-1>a_1$ is the paper's $k=n-a_1\ge2$. The theorem
-  is conditional on the explicit abc conjecture and bounds $a_2$ by an
-  absolute constant. It does not itself state finiteness of the solutions;
-  the paper presents it as an explicit version of Luca's conditional
-  finiteness result and remarks (p. 5) that a bound for $a_2$ leaves only
-  finitely many solutions of (5). It settles nothing unconditionally.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider/_index|L526's abc_strip_collapse_rider lead]]:
+  the explicit abc conjecture and its consequence $c<N(abc)^{7/4}$, set out
+  under Setting, are context for the explicit abc constant the lead asks
+  for; the theorem itself is not used.

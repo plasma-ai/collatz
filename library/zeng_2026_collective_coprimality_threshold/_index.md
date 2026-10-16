@@ -1,16 +1,20 @@
 ---
 name: zeng_2026_collective_coprimality_threshold
-title: Partial collective-coprimality threshold bound
+title: "Zeng (2026): Partial collective-coprimality threshold bound"
 desc: |
   A July 2026 public proof claim giving a square-root upper bound for the
-  collective gcd threshold whenever it exceeds P(n), and an exact
-  reduced-fraction counting criterion.
+  collective gcd threshold of the a^n - 1 whenever it exceeds P(n), and an
+  exact reduced-fraction counting criterion. Context for the gcd and
+  primitive-divisor obstructions of the g0_cycles area, where
+  gcd(2^n - 1, 3^n - 1) is the first prefix gcd.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-05T09:04:56Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# Partial collective-coprimality threshold bound
+# Zeng (2026): Partial collective-coprimality threshold bound
 
 [[_index|..]]
 
@@ -33,15 +37,19 @@ at most M remain distinct modulo q.
 and a nonzero signed numerator of absolute value below M.
 
 [[zeng_2026_collective_coprimality_threshold/source_record|source_record]]: Records the submitter, date, exact claimed bounds, AI disclosure, and
-evidence limits of the July 2026 partial proof claim for Problem 770.
+evidence limits of the July 2026 partial proof claim on the collective
+coprimality threshold.
+
+[[zeng_2026_collective_coprimality_threshold/source_snapshot.json|source_snapshot.json]]: ...
 
 ***
 
-Jeffrey Zeng, partial proof claim for Erdős Problem 770, submitted 24 July
-2026 and made, the listing says, using an OpenAI internal model. There is no
-paper or standalone PDF. The canonical source is the public
-[[zeng_2026_collective_coprimality_threshold/source_record|web-source record]],
-which links the claim and records the capture's URL, date and size.
+Jeffrey Zeng, partial proof claim on the collective coprimality threshold,
+submitted 24 July 2026 and made, the listing says, using an OpenAI internal
+model. There is no paper or standalone PDF, and the folder holds no PDF; the
+[[zeng_2026_collective_coprimality_threshold/source_record|source record]]
+gives the claim's URL and records its date, claimed bounds and evidence
+limits.
 
 For $n\ge2$, define the strict-endpoint collective threshold
 
@@ -79,12 +87,29 @@ polynomial over a field, and cyclicity of $\mathbf F_q^*$.
 
 The listing describes the result as partial, says that novelty and priority
 have not been determined, and provides no public Lean source, build record, or
-certificate for its “Lean-formalized” description. erdosproblems.com also warns
+certificate for its “Lean-formalized” description. The hosting site also warns
 that a proof-claim listing is not a correctness review. No publication or named
-acceptance is asserted here. The density question, the limit-inferior question,
-and the implication for every $\epsilon>0$ in
-[[../wiki/problems/integer_sequences/E0770/_index|Problem 770]] remain open. The displayed
-equality criterion covers every fixed $\epsilon>1/2$ for all sufficiently
-large $n$.
+acceptance is asserted here. For each fixed $\epsilon>1/2$ and all
+sufficiently large $n$, the displayed criterion gives $h(n)=P(n)$ whenever
+$P(n)>n^\epsilon$, since then $n^\epsilon>2\sqrt n$.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0770/_index|#770]].
+## Bears on
+
+**Bears on.** Context for the gcd and primitive-divisor obstructions of
+[[../wiki/theory/g0_cycles/_index|the g0_cycles area]], not a consumed
+result. The prefix gcd at $M=3$ is $\gcd(2^n-1,3^n-1)$, the certificate
+$H_d$ of
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/_index|L526's small-order strata sieve]],
+whose prime divisors are the primes $p$ with $\operatorname{ord}_p2$ and
+$\operatorname{ord}_p3$ both dividing $d$;
+[[../wiki/theory/g0_cycles/L78_coprime_hit_lattice/_index|L78]] works with
+the same two orders at a prime dividing $2^n-3^k$, and
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]] supplies primitive
+prime divisors of $2^n-3^k$ along rays. The claim's
+[[zeng_2026_collective_coprimality_threshold/prime_divisor_subgroup|prime-divisor lemma]]
+is the general form of that order condition: a prime dividing every $a^n-1$
+with $2\le a\le M$ exceeds $M$ and places $1,\ldots,M$ in the $n$-torsion
+subgroup of $\mathbf F_q^*$. The threshold bound concerns the whole prefix
+up to $h(n)\ge P(n)$ and says nothing about $\gcd(2^n-1,3^n-1)$ alone or
+about the modulus $2^A-3^K$; the source is an unreviewed public proof claim,
+and its proofs are reconstructed on the result pages.

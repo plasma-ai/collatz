@@ -1,14 +1,19 @@
 ---
 name: ismailescu_2014_new_kind_fibonacci_like_sequence_composite
+title: "Ismailescu–Son (2014): A New Kind of Fibonacci-Like Sequence of Composite Numbers"
 desc: |
-  Constructs a coprime Fibonacci-like sequence of composites using algebraic
-  factoring on odd indices and a partial covering system on even ones.
+  Constructs a coprime start whose Fibonacci-like sequence has only composite
+  terms: an algebraic factorization makes the odd-indexed terms composite and
+  a partial covering by thirty primes the even-indexed ones. A pattern for
+  prime-divisor obstructions on 2^n - 3^k in the cycle question.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T16:39:21Z
 ---
 
-# ismailescu_2014_new_kind_fibonacci_like_sequence_composite
+# Ismailescu–Son (2014): A New Kind of Fibonacci-Like Sequence of Composite Numbers
 
 [[_index|..]]
 
@@ -81,12 +86,21 @@ Source: <https://cs.uwaterloo.ca/journals/JIS/VOL17/Ismailescu/ism8.pdf>.
   (p. 6): the explicit coprime pair with all terms composite, with Table 2
   and the computational evidence of pp. 7--8.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0276/_index|#276]]:
-Theorem 3 gives a coprime Fibonacci-like sequence with every term
-composite, the problem's first condition; the second condition, that no
-integer has a common factor with every term, amounts to the sequence having
-no finite covering set of primes, which the paper supports by computation
-and does not prove.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result. The
+paper makes every term of a recurrence composite by two devices: finitely many
+primes p_i, each dividing the terms whose index lies in a class r_i mod m_i,
+the classes covering the even indices, and an algebraic factorization of the
+odd-indexed terms. The prime-divisor obstructions that
+[[../wiki/research/g0_cycles/_index|the cycle question's approaches]] place on
+2^n - 3^k have divisibility of the same congruence kind: by
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]], a prime
+p divides 2^n - 3^k exactly when (n, -k) lies in a rank-2 lattice L_p of index
+lcm(ord_p 2, ord_p 3). The covering-plus-factoring pattern is a model for an
+obstruction of that shape, nothing more: the paper covers the indices of one
+linear recurrence, not exponent pairs, proves nothing about 2^n - 3^k, and no
+claim or lead cites it.

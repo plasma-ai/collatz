@@ -63,16 +63,3 @@ theorem. Not reconstructed here.
 
 The counting criterion of §2 (p. 758), on the
 [[leveque_1953_uniform_distribution_modulo_subdivision/definition_p757|definition page]].
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E0492/_index|Problem 492]]: the
-  paper derives from Theorem 2 the opening sentence of §4 (p. 763): if
-  $z_n-z_{n-1}\nearrow\infty$ with $z_{n-1}\sim z_n$, then $\{k\theta\}$
-  is u.d. (mod $\Delta$) for each $\theta>0$ (recorded on the
-  [[leveque_1953_uniform_distribution_modulo_subdivision/theorem_4|Theorem 4 page]]).
-  For $x_k=k\theta$ every increment equals $\theta$, so (ii) holds with no
-  exceptional intervals, and $N(x)=\lfloor x/\theta\rfloor$; the theorem
-  therefore applies whenever $z_n-z_{n-1}\to\infty$ and $z_{n-1}\sim z_n$,
-  without monotonicity of the gaps (an authored deduction; the paper states
-  the case with $\nearrow$).

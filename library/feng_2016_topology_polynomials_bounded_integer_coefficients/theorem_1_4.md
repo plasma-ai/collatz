@@ -6,7 +6,7 @@ desc: |
   the upper limit L_m(q) of the consecutive gaps of the finite sums of powers
   of q with digits 0, ..., m is zero; with m = 1 and the absence of Pisot
   numbers below q_0 = 1.3247..., this gives x_{k+1} - x_k -> 0 for every q in
-  (1, sqrt(q_0)), the question of Problem 1096.
+  (1, sqrt(q_0)).
 created: 2026-09-18T16:25:00Z
 updated: 2026-10-08T15:21:04Z
 ---
@@ -30,8 +30,7 @@ number, then $L_1(q)=0$."
 
 Since the gaps are positive, $L_1(q)=0$ says $x_{n+1}(q,1)-x_n(q,1)\to0$;
 and $X_1(q)$ is the set of finite sums of distinct nonnegative powers of
-$q$, the sequence $0=x_1<x_2<\cdots$ of Problem 1096 (indexed from $0$ here).
-The paper derives the theorem in one line (p. 3): "By directly applying
+$q$. The paper derives the theorem in one line (p. 3): "By directly applying
 Corollary 1.3 and [1, Lemma 2.5] (which says that $\ell_m(q^2)=0$ implies
 $L_m(q)=0$), we have the following theorem which improves the results in
 [9, 1]", with footnote 3: "This implication was first proved in [8, Theorem
@@ -39,12 +38,11 @@ $L_m(q)=0$), we have the following theorem which improves the results in
 [[feng_2016_topology_polynomials_bounded_integer_coefficients/corollary_1_3|Corollary 1.3]] (p. 3):
 "$\ell_m(q)=0$ if and only if $q<m+1$ and $q$ is not a Pisot number."
 
-Specialization to the problem (an authored remark, recorded on the problem
-page and recomputed there): the smallest Pisot number is the real root
-$q_0\approx1.3247$ of $x^3=x+1$ (Siegel's theorem, as the erdosproblems.com
-commentary also states), so for $1<q<\sqrt{q_0}\approx1.1510$ the square $q^2$
-lies in $(1,q_0)$ and is not a Pisot number, and $q<\sqrt{q_0}<\sqrt2$; hence
-$L_1(q)=0$, that is, $x_{k+1}-x_k\to0$, for every $q$ in $(1,\sqrt{q_0})$.
+Specialization to $m=1$ (an authored remark): the smallest Pisot number is
+the real root $q_0\approx1.3247$ of $x^3=x+1$ (Siegel's theorem), so for
+$1<q<\sqrt{q_0}\approx1.1510$ the square $q^2$ lies in $(1,q_0)$ and is not a
+Pisot number, and $q<\sqrt{q_0}<\sqrt2$; hence $L_1(q)=0$, that is,
+$x_{k+1}-x_k\to0$, for every $q$ in $(1,\sqrt{q_0})$.
 
 **Source.** D.-J. Feng, *On the topology of polynomials with bounded integer
 coefficients*, arXiv:1109.1407v3 (1 February 2015), the version read;
@@ -84,13 +82,9 @@ held).
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E1096/_index|Problem 1096]]: with $m=1$
-  and Siegel's smallest Pisot number $q_0$, every $q\in(1,\sqrt{q_0})$ has
-  $x_{k+1}-x_k\to0$, so $\epsilon=\sqrt{q_0}-1\approx0.151$ works. That
-  $\epsilon$ is smaller than the one from Erdős and Komornik's 1998
-  [[erdos_komornik_1998_developments_non_integer_bases/theorem_iv|Theorem IV]]
-  ($1<q<\sqrt{q_1}\approx1.175$ in erdosproblems.com's words), which the paper's
-  p. 3 reports as $1<q\le2^{1/4}$ with one possible exception; the
-  theorem's own range, every $q\in(1,\sqrt2)$ whose square is not Pisot,
-  reaches past $2^{1/4}$ but leaves out the square roots of Pisot numbers,
-  $\sqrt{q_0}$ among them.
+Context only, for the Pisot numbers as exceptional bases beside the held
+Bernoulli-convolution and fractional-parts sources and
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]];
+the
+[[feng_2016_topology_polynomials_bounded_integer_coefficients/_index|source digest]]
+states the tie.

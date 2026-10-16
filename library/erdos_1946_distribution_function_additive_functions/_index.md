@@ -1,16 +1,20 @@
 ---
 name: erdos_1946_distribution_function_additive_functions
+title: "Erdős (1946): On the distribution function of additive functions"
 desc: |
-  Finds distribution functions for additive functions and their fractional
-  parts, shows that an additive function taking close values on a positive
-  proportion of integers is c log m plus an additive function with
-  sum_p f'(p)^2/p finite, and proves f = c log m for nondecreasing f.
+  Finds distribution functions for real additive functions: when f(p) tends
+  to 0 and sum_p f'(p)^2/p diverges, the fractional parts of f(m) are
+  uniformly distributed mod 1 (Theorem I), by the Erdős–Kac method; with
+  structural results on finitely distributed f. A u.d. mod 1 technique at
+  one remove from the fractional parts in Mahler's 3/2 problem.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T18:03:01Z
 ---
 
-# erdos_1946_distribution_function_additive_functions
+# Erdős (1946): On the distribution function of additive functions
 
 [[_index|..]]
 
@@ -116,20 +120,6 @@ that of Theorem XI followed; Theorems II and VI and Theorem X, on which
 Theorem XI rests, are stated without proof in the paper. Nothing here is
 independently reviewed.
 
-**Bears on.**
-
-- [[../wiki/problems/arithmetic_functions/E0491/_index|#491]]: the statement
-  on p. 3
-  ([[erdos_1946_distribution_function_additive_functions/conjecture_p3|conjectures]]) is posed, not proved; its one-sided
-  hypothesis f(n+1) - f(n) < c_1 is weaker than the problem's
-  |f(n+1) - f(n)| < c, with the same conclusion.
-  [[erdos_1946_distribution_function_additive_functions/theorem_11|Theorem XI]] and
-  [[erdos_1946_distribution_function_additive_functions/theorem_13|Theorem XIII]] give the conclusion with error 0 when f
-  is nondecreasing or f(n+1) - f(n) -> 0.
-- [[../wiki/problems/arithmetic_functions/E1122/_index|#1122]]: the first
-  conjecture on p. 3 is the problem's question, posed without proof;
-  [[erdos_1946_distribution_function_additive_functions/theorem_11|Theorem XI]] proves the case in which f never decreases.
-
 **Results.**
 
 - [[erdos_1946_distribution_function_additive_functions/theorem_1|Theorem I]] (p. 1): f(p) -> 0 and sum_p f'(p)^2/p = infinity
@@ -155,3 +145,20 @@ independently reviewed.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique only, at one remove from the
+corpus's fractional-part questions. The nearest is
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]],
+which asks whether some x > 0 keeps the fractional part of x (3/2)^n in
+[0, 1/2) for every n >= 0.
+[[erdos_1946_distribution_function_additive_functions/theorem_1|Theorem I]]
+proves that the fractional parts of a real additive function f(m) are
+uniformly distributed mod 1 when f(p) -> 0 and sum_p f'(p)^2/p diverges, by a
+Berry-type normal approximation to truncated sums of f(p) over the prime
+divisors of m, which Lemmas 2 and 3 turn into uniform distribution mod 1, and
+the counting method of the Erdős–Kac paper. The sequence x (3/2)^n has no
+such sum over prime divisors, and Theorem I describes almost all integers m
+in density, not every term of one sequence, so it gives the 3/2 problem
+nothing directly; no claim or lead cites the source.

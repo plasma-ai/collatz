@@ -115,8 +115,7 @@ Proposition 2.8 and Lemma 6.1, whose external inputs include two other
 release manuscripts, both unreviewed: Theorem 1.1 of *A pointwise 2-converse
 for elliptic curves with rational two-torsion* (for Lemma 3.4, hence
 Proposition 2.8) and Theorem 1.1 of *Fontaine--Mazur modularity at the prime
-2* (for the modularity step of Theorem 2.4), filed at
-[[number_theory/openai_2026_fontaine_mazur_modularity_prime_2/_index|the Fontaine--Mazur card]].
+2* (for the modularity step of Theorem 2.4).
 Lemma 6.1 rests on Green and Tao's *Linear equations in primes*, their
 Möbius--nilsequences theorem and the Green--Tao--Ziegler inverse theorem
 with its 2024 erratum. The fixed constants of the theory are asserted to
@@ -126,5 +125,7 @@ was checked here.
 
 ## Bears on
 
-The manuscript names no Erdős problem, and no problem page is identified as
-using this theorem.
+Background for the undecidability rows of
+[[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|L19's hardness-frontier register]];
+the [[openai_2026_hilberts_tenth_problem_rational_numbers/_index|source card]]
+states the fit. No claim consumes it.

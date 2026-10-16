@@ -57,13 +57,8 @@ the same way.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]: the paper
-  does not mention the problem. With $r=1$, the argument for (ii) implies (i)
-  turns any finite covering set of primes for a coefficient $k$ (over exponents
-  $n\ge1$) into a covering of the exponents by the classes
-  $a_i\ (\mathrm{mod}\ \operatorname{ord}_{p_i}2)$; conversely, if such classes
-  cover the exponents, the primes $p_i$ cover the terms, as in the proof of
-  Theorem 1. So, over exponents $n\ge1$, a coefficient has a finite covering set
-  exactly when finitely many of these order-residue classes cover the
-  exponents. The theorem does not decide whether every Sierpiński number has
-  one, which is the open question.
+Covering-congruence context for
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|L527's pair-rigidity saturation route]]
+and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity/_index|L526's auxiliary-modulus vacuity fence]],
+as the [[chen_2000_integers_form_k2n_1/_index|source card]] states.

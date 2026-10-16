@@ -1,15 +1,20 @@
 ---
 name: shorey_2016_arithmetic_properties_blocks_consecutive_integers
+title: "Shorey–Tijdeman (2016): Arithmetic properties of blocks of consecutive integers"
 desc: |
-  Surveys bounds for prime factors and powerfree parts of products of
-  consecutive integers and shows the explicit abc-conjecture implies
-  Erdős-Woods.
+  Shorey–Tijdeman (2016): survey of lower bounds for the greatest prime factor
+  and the squarefree and powerfree parts of n(n+1)...(n+k-1), new ones from
+  Matveev's linear-form estimate and from the abc conjecture, and Baker's
+  explicit abc implying Erdős-Woods. Context one remove from the g0_cycles
+  primitive-divisor wall and Rozier's abc-conditional parity bounds.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T17:25:16Z
 ---
 
-# shorey_2016_arithmetic_properties_blocks_consecutive_integers
+# Shorey–Tijdeman (2016): Arithmetic properties of blocks of consecutive integers
 
 [[_index|..]]
 
@@ -74,14 +79,6 @@ Shorey's bound (3), and Laishram and Shorey's consequence (22) of Baker's
 conjecture) are not proved in the paper and were not read. Nothing here is
 independently reviewed.
 
-**Bears on.** [[../wiki/problems/primes/E0850/_index|#850]]:
-[[shorey_2016_arithmetic_properties_blocks_consecutive_integers/theorem_9_1|Theorem 9.1]]
-(p. 13) proves, assuming Baker's explicit abc conjecture (Conjecture 9.1),
-that no positive integers $n_1<n_2$ have $n_1+i$ and $n_2+i$ with the same
-prime divisors for $i=0,1,2$; read for positive integers, this is a
-conditional no to the problem's question, and it gives no unconditional
-answer.
-
 **Results.**
 
 - [[shorey_2016_arithmetic_properties_blocks_consecutive_integers/theorem_3_1|Theorem 3.1]] (p. 4): for $k\ge2$, $n>\exp_2k$ and $n$
@@ -107,3 +104,25 @@ answer.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, one remove from two corpus lines. Unconditionally,
+[[shorey_2016_arithmetic_properties_blocks_consecutive_integers/theorem_3_1|Theorem 3.1]]
+bounds the greatest prime factor of $n(n+1)\cdots(n+k-1)$ from below through
+Matveev's lower bound for linear forms in logarithms; the divisor-lattice wall
+of [[../wiki/theory/g0_cycles/_index|the g0_cycles area]] studies the prime
+divisors of $2^n-3^k$, where
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]] gives
+greatest-prime-factor growth along each ray from primitive divisors and
+[[../wiki/theory/g0_cycles/L80_primitive_part_effectivity/_index|L80]] shows
+the ray-primitive part effectively large. Conditionally,
+[[shorey_2016_arithmetic_properties_blocks_consecutive_integers/theorem_8_1|Theorems 8.1]],
+[[shorey_2016_arithmetic_properties_blocks_consecutive_integers/theorem_8_2|8.2]]
+and
+[[shorey_2016_arithmetic_properties_blocks_consecutive_integers/theorem_9_1|9.1]]
+derive their bounds from the abc conjecture or Baker's explicit form of it, as
+[[rozier_2023_abc/_index|Rozier (2023)]] does for parity patterns with one even
+term. The paper concerns blocks of consecutive integers, not $2^n-3^k$ or
+Collatz orbits: it supplies methods and an abc-conditional template, not a
+result any corpus page consumes.

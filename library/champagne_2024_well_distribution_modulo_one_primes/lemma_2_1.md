@@ -55,8 +55,5 @@ Math. Soc. (2) 61, 2000) for the existence of $m(n)$; Liouville's theorem.
 
 ## Bears on
 
-- [[../wiki/problems/discrepancy/E0997/_index|Problem 997]]: the lemma
-  supplies the irrationality of the $\alpha$ for which
-  [[champagne_2024_well_distribution_modulo_one_primes/theorem_1_1|Theorem 1.1]]
-  shows that $(\alpha p_n)$ is not well-distributed modulo $1$. On its own it
-  says nothing about well-distribution.
+Context only, through the source card's tie to
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]].

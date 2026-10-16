@@ -59,4 +59,5 @@ and the proof for its structure only.
 
 ## Bears on
 
-No Erdős problem page in the corpus is about this count.
+Context only, through the source card's tie to the
+[[../wiki/problems/collatz/no_divergent_orbit/_index|no-divergent-orbit problem]].

@@ -91,7 +91,6 @@ proof does not use.
 
 ## Bears on
 
-No Erdős problem is stated in terms of this theorem. The paper's Theorem 3
-uses it to reduce to the case $\limsup m_k^{1/2^k}<\infty$; see
-[[erdos_1976_problems_results_irrationality_sum_infinite_series/theorem_3|Theorem 3]]
-for [[../wiki/problems/irrationality/E0262/_index|Problem 262]].
+None directly. The paper's Theorem 3 uses it to reduce to the case
+$\limsup m_k^{1/2^k}<\infty$; see
+[[erdos_1976_problems_results_irrationality_sum_infinite_series/theorem_3|Theorem 3]].

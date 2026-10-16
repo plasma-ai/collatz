@@ -60,7 +60,3 @@ and $T\cap I$ contains their limit superior. Not reconstructed here.
 ## Dependencies
 
 Lemma 3 of the paper (p. 143); otherwise self-contained.
-
-## Bears on
-
-No problem page is reached by this result.

@@ -5,8 +5,7 @@ desc: |
   Erdős's 1975 question whether every integer sequence with ratios
   n_{k+1}/n_k > c > 1 admits an irrational alpha for which the fractional
   parts of n_k alpha are not everywhere dense, with the Erdős--Taylor
-  dimension-one result he reports beside it; the printed origin of Problem
-  464.
+  dimension-one result he reports beside it.
 created: 2026-10-08T15:25:08Z
 updated: 2026-10-08T15:25:08Z
 ---
@@ -65,10 +64,9 @@ None.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0464/_index|Problem 464]]: the printed
-  origin that the erdosproblems.com source key [Er75i] names. The question is
-  stated in fractional parts, as in the problem page's modified Statement, and
-  not in distances to the nearest integer as in the erdosproblems.com wording;
-  the chapter's ratio condition $n_{k+1}/n_k>c>1$ and the problem page's
-  $n_{k+1}\ge(1+\epsilon)n_k$ describe the same class of sequences. The
-  chapter records no answer.
+Context only, as the
+[[erdos_1975_problems_results_diophantine_approximations_ii/_index|source card]]
+states: [[pollington_1979_density_sequence_n_k_xi/_index|Pollington (1979)]]
+presents its theorem as a complete answer, and the question's form for real
+sequences is the setting of
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]].

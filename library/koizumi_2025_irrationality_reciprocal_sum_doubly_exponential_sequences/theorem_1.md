@@ -67,14 +67,8 @@ None beyond elementary estimates.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0243/_index|Problem 243]]: the
-  theorem is the input to
-  [[koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences/corollary_2|Corollary 2]]
-  (Sylvester's sequence is the only sequence with every $a_n^2/a_{n+1}$ in
-  $[2/3,4/3]$ and reciprocal sum $1$) and, through the paper's Corollary 10
-  (p. 8), to the equivalence of
-  [[koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences/theorem_16|Theorem 16]].
-  On its own it does not decide the problem.
-- [[../wiki/problems/irrationality/E0263/_index|Problem 263]]: the theorem
-  is the input to the countability statement of
-  [[koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences/theorem_4|Theorem 4]].
+Context for
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+and for open termination questions, as the
+[[koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences/_index|source card]]
+states.

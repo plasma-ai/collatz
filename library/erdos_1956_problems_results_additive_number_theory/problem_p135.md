@@ -49,14 +49,3 @@ Colloque sur la Théorie des Nombres, Bruxelles, 1955, pp. 127--137,
 George Thone, Liège; Masson and Cie, Paris, 1956; the edition read is
 named on the
 [[erdos_1956_problems_results_additive_number_theory/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0036/_index|Problem 36]]:
-  with $N=2n$, the paper's question asks whether the constant $c=1/2$
-  always works in the problem's setting of a partition of $4n=2N$
-  integers into two halves, the paper's shifts $x$ with $a_i+x=b_j$
-  playing the role of the problem's differences. The bounds it reports,
-  $n/2$ and $n(2-\sqrt2)$, are $c=1/4$ and $c=1-\sqrt2/2$ in the
-  problem's normalization; the paper does not determine the optimal
-  constant.

@@ -62,10 +62,9 @@ only.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: with
-  $\varepsilon=1$ (the case $q=1$), the hypothesis is the problem's
-  proportional dissociation for a set of positive integers, and the lemma gives
-  inside each finite $A$ with $c|A|\ge2$ between $1/(2c)$ and $2/c$ disjoint
-  dissociated blocks of size between $c|A|/2$ and $c|A|$, covering at least
-  half of $A$. It is a local extraction statement about one finite set and
-  gives no finite partition of the infinite set into dissociated sets.
+- [[../wiki/research/g0_cycles/real_relaxation_barrier_l5/doors/s_unit_subspace_recast/_index|L5's S-unit door]]
+  and
+  [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/staircase_descent_theorem/_index|L526's staircase descent lead]]:
+  background only; the
+  [[lefevre_et_al_2009_thin_sets_integers_harmonic_analysis_p_stable_random_fourier_series/_index|source card]]
+  states the tie.

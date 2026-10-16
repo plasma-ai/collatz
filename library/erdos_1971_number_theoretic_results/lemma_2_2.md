@@ -60,7 +60,6 @@ arithmetical properties of Lambert series*, J. Indian Math. Soc. 12 (1948),
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0258/_index|#258]]: one of the two cases
-  joined in
-  [[erdos_1971_number_theoretic_results/theorem_2_23|Theorem 2.23]],
-  the nondecreasing case; it concerns only nondecreasing sequences.
+One of the two cases joined in
+[[erdos_1971_number_theoretic_results/theorem_2_23|Theorem 2.23]];
+it concerns only nondecreasing sequences.

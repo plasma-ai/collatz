@@ -52,12 +52,3 @@ variant in the large, with almost every dilation $y$ (p. 20).
 
 M. N. Kolountzakis, *Infinite patterns that can be avoided by measure*, Bull.
 London Math. Soc. 29 (1997), no. 4, 415--424.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E0120/_index|Problem 120]]: an almost-everywhere
-  form of the question for every infinite set. The sets $E_1$ and $E_2$ may
-  still contain affine copies of $A$, for a null set of dilations $y$ in the
-  case of $E_1$ and a planar null set of pairs $(\lambda,t)$ in the case of
-  $E_2$, so the theorem does not answer the problem for any particular set
-  and does not settle it.

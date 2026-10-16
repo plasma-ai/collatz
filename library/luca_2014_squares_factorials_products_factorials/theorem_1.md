@@ -71,11 +71,3 @@ transcribed here.
 **Read depth.** Claims checked: the statement, the notation it uses, its
 label and page were read clause by clause on the page. The proof was read
 for its structure and not checked line by line.
-
-## Bears on
-
-- [[../wiki/problems/diophantine_problems/E0374/_index|Problem 374]]: for
-  $k\ge3$ the paper's $D_k$ is the problem's $D_k=\{m:F(m)=k\}$, so the
-  theorem is an upper bound for $|D_3\cap\{1,\ldots,n\}|$ in the case
-  $k=3$ of the problem's question. It gives no lower bound and no order of
-  growth, and says nothing about $k=4,5,6$.

@@ -108,15 +108,13 @@ Theorem 6, p. 397).
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0476/_index|Problem 476]]: the case $m=2$
-  with $F=Z_p$, stated in the remark after the proof, is the problem's
-  inequality $|A\hat{+}A|\ge\min(2|A|-3,p)$, the paper's $A\wedge A$ being
-  the problem's restricted sumset. The general case is the $m$-fold
-  theorem that
-  [[alon_1996_polynomial_method_restricted_sums_congruence_classes/theorem_3_3|Theorem 3.3]]
-  of Alon, Nathanson and Ruzsa 1996 restates, with a polynomial-method proof
-  independent of this one. Read as sums of exactly $r$ distinct elements,
-  it also covers the general conjecture (73) of Erdős's 1965 lectures,
-  which asks for $\min(p,rk-r^2+1)$ distinct sums of at most $r$ distinct
-  residues out of $k$, since every sum of exactly $r$ distinct elements is
-  a sum of at most $r$; the paper does not state that conjecture.
+Through
+[[dias_da_silva_hamidoune_1994_cyclic_spaces_grassmann_derivatives_additive_theory/theorem_4_2|Theorem 4.2]],
+a possible technique for
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|the corner window's p-adic depth wall]],
+as the
+[[dias_da_silva_hamidoune_1994_cyclic_spaces_grassmann_derivatives_additive_theory/_index|source digest]]
+records. The general case is the $m$-fold theorem that
+[[alon_1996_polynomial_method_restricted_sums_congruence_classes/theorem_3_3|Theorem 3.3]]
+of Alon, Nathanson and Ruzsa 1996 restates, with a polynomial-method proof
+independent of this one.

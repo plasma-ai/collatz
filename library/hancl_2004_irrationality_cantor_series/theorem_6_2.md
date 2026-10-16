@@ -47,6 +47,3 @@ choice of $n$. When instead $a_n>n^{0.6}$ for all large $n$, (3) gives
 that a rise of the tails needs $a_n\le2q$, which happens for only finitely
 many $n$; the positive integers $qS_n$ can fall only finitely often, so
 the tails are eventually constant and $n/(a_n-1)$ equals that constant.
-
-**Bears on.** No erdosproblems.com problem directly; the analog of Theorem 6.1
-with numerators $n$ in place of the primes.

@@ -62,10 +62,3 @@ None in the paper; the statements are posed as questions.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/polynomials/E0119/_index|Problem 119]]: the conjecture
-  recorded here is the problem's first question, whether
-  $\limsup M_n=\infty$ for every sequence $z_i$ on the unit circle. The paper
-  states it as an old conjecture of Erdős and proves nothing about it.

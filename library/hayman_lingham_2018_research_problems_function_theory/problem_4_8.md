@@ -51,19 +51,9 @@ and reports.
 
 ## Proof pointer
 
-None; a problem. Eremenko and Lempert's theorem is on the
-[[polynomials/eremenko_1994_extremal_problem_polynomials/theorem_1|Eremenko–Lempert Theorem 1 page]].
+None; a problem. Eremenko and Lempert's theorem is Theorem 1 of Eremenko and
+Lempert (1994), *An extremal problem for polynomials*.
 
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/polynomials/E0115/_index|Problem 115]]: Problem 4.8 is
-  the question with the bound $\frac12n^2$, for the monic polynomials of
-  Problem 4.7; #115 asks for $(\frac12+o(1))n^2$. The sharp bound
-  $2^{1/n-1}n^2$ that Update 4.8 credits to Eremenko and Lempert equals
-  $(\frac12+o(1))n^2$, while the update's Chebyshev remark says the exact
-  bound $\frac12n^2$ fails. The problem page cites this problem for the monic
-  normalization.

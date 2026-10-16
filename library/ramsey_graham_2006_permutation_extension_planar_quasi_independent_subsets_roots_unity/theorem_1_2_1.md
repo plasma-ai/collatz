@@ -67,9 +67,7 @@ of the same paper.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: for a
-  subset of a torsion-free group such as $\mathbb C$, quasi-independence is
-  the problem's dissociation, so the theorem describes which relabellings of
-  the $n$-th roots of unity keep their dissociated subsets dissociated. It
-  concerns roots of unity, not sets of natural numbers, and decides neither
-  direction of the problem.
+Context for
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/_index|the small-order strata sieve on L526]],
+a possible technique for its enumeration of supports rather than a consumed
+result, as the [[ramsey_graham_2006_permutation_extension_planar_quasi_independent_subsets_roots_unity/_index|source card]] says.

@@ -61,7 +61,7 @@ $d=1$ under $|\mathbf a_k-\mathbf a_{k'}|\ge1$: a result somewhat weaker
 than $N\le c(d)2^nn^{-3/2}$, "in that they take $\mathbf S=\mathbf y$
 instead of $|\mathbf S-\mathbf y|<1$ in the definition of $N$".
 
-**In the problem's notation** (authored). Let $A=\{a_1<\cdots<a_N\}$ be a
+**In subset-sum notation** (authored). Let $A=\{a_1<\cdots<a_N\}$ be a
 set of $N$ positive integers and count the subsets $S\subseteq A$ with
 $|S|=l$ and $\sum_{a\in S}a=t$. Writing $\varepsilon_k=+1$ for $a_k\in S$ and
 $-1$ otherwise, $\sum_k\varepsilon_ka_k=2t-\sum A$ and $\sum_k\varepsilon_k=2l-N$,
@@ -157,9 +157,8 @@ held). The one-dimensional predecessor, the
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0362/_index|Problem 362]]: the second
-  question, $\#\{S\subseteq A:|S|=l,\ \sum S=t\}\ll2^N/N^2$ with the implied
-  constant independent of $l$ and $t$, is the remark's "conjecture of Erdős
-  (oral communication), confirmed by Theorem 2" (p. 198); the authored reduction
-  above passes from the paper's unit-ball count of signed sums of the vectors
-  $(a_k,1)$ to the problem's fixed-size subset count with an absolute constant.
+A possible tool for the random models of
+[[collatz_stochastic_models|the stochastic-models shelf]] and the counting of
+cycle-equation sums, not a consumed result, as the
+[[halasz_1977_estimates_concentration_function_combinatorial_number_theory_probability/_index|source card]]
+says.

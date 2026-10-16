@@ -4,7 +4,7 @@ title: "Proposition 2.4: a recursive lower bound B(a,n) on the edges of the inhe
 desc: |
   The residual families F(a,n) of Definition 2.2, the emptiness thresholds of
   Lemma 2.3, and the recursive bound e(F) >= B(a,n), with B(a,n) = +infinity
-  certifying emptiness, in the nine-color case of Problem 617.
+  certifying emptiness, in the nine-color case of the Erdős–Gyárfás problem.
 created: 2026-10-08T14:36:14Z
 updated: 2026-10-08T14:36:14Z
 ---
@@ -103,12 +103,9 @@ $d$ has its nonneighbourhood in $\mathcal F(a-1,n-1-d)$, which with a count
 of the edges at $N(x)$ gives Eq. (5) and, with the degree sum, Eq. (6);
 Lemma 2.1 justifies the emptiness test and Lemma 2.3 the terminal values.
 
-A review posted on erdosproblems.com reports a gap in the step for
-$n=9a+1$, where the proof concludes that every old part has order nine, and
-proposes a repair under which, it says, no value changes; the review and
-its standing are recorded on the
-[[../wiki/problems/extremal_graph_theory/E0617/claims/2026_07_21_sneiderman_r9|claim page]].
-The edition cited here does not contain the repair.
+A review reports a gap in the step for $n=9a+1$, where the proof concludes
+that every old part has order nine, and proposes a repair under which, it
+says, no value changes. The edition cited here does not contain the repair.
 
 ## Dependencies
 
@@ -118,9 +115,8 @@ Kang–Pikhurko theorem ([5]). Internal:
 
 ## Bears on
 
-- [[../wiki/problems/extremal_graph_theory/E0617/_index|Problem 617]]: these
-  statements hold only under the hypothesis that the problem's assertion
-  fails at $r=9$, and all the constants are specific to $r=9$. They are the
-  recursion that
-  [[sneiderman_2026_nine_color_case_balanced_coloring/theorem_1_1|Theorem 1.1]]
-  evaluates, and prove nothing about the problem by themselves.
+No corpus page uses this result. The
+[[sneiderman_2026_nine_color_case_balanced_coloring/_index|source card]]
+ties the paper's certificate procedure, not its graph theory, to the
+SAT-derived window verdicts of
+[[../wiki/theory/models_computation/L347_automatic_certificate_kills/_index|L347]].

@@ -110,16 +110,7 @@ of the same paper.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0963/_index|Problem 963]]: the problem asks
-  for a lower bound on the largest dissociated subset of every $n$-element set
-  of reals. Theorem 4 bounds independent subsets of a popular-difference set
-  from above. In $\mathbb R$ no non-zero element has finite order; the theorem
-  does not say how $p$ is read there, and the argument of Section 4 with the
-  infinite-order reading of Theorem 2 gives
-  $|S|\le(2\gamma)^{-1}\log_2|B|$ for every independent
-  $S\subseteq P_\gamma(B)\setminus\{0\}$, with $B\subset\mathbb R$ finite and
-  non-empty and $0<\gamma<1$. Over $\mathbb R$ independence (no
-  non-trivial integer relation) is stronger than dissociativity, so this does
-  not bound dissociated subsets. The Section 5 remark concerns dissociated
-  sets but is stated without proof. Neither gives a bound on the problem's
-  $f(n)$.
+Context only: the bound is a dimension estimate of the kind
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_div_carry/_index|the DIV/CARRY door's pin-class Freiman dichotomy]]
+proposes to measure, as the
+[[lev_2017_isoperimetric_stability/_index|source card]] explains.

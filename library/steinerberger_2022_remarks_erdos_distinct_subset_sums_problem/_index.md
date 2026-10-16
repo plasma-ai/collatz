@@ -1,15 +1,20 @@
 ---
 name: steinerberger_2022_remarks_erdos_distinct_subset_sums_problem
+title: "Steinerberger (2022): Some Remarks on the Erdős Distinct Subset Sums Problem"
 desc: |
-  Characterizes separated subset sums by a Fourier integral, derives a
-  near-Gaussian signed-sum mechanism, and bounds dissociated subsets of an
-  initial interval without controlling arbitrary ambient sets in Problem 963.
+  Characterizes distinct and 1-separated subset sums exactly by a Fourier
+  integral of a product of cos^2, compares the signed-sum law with a
+  Gaussian, and reproves a largest-element bound of order 2^n / sqrt(n). A
+  possible test for the distinct or zero-free sums of 2-3 terms that the
+  cycle and tower shells need; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T16:16:06Z
 ---
 
-# steinerberger_2022_remarks_erdos_distinct_subset_sums_problem
+# Steinerberger (2022): Some Remarks on the Erdős Distinct Subset Sums Problem
 
 [[_index|..]]
 
@@ -149,7 +154,7 @@ $$
 a_k\geq (1-o(1))\sqrt{\frac{2}{\pi}}\frac{2^k}{\sqrt{k}}.
 $$
 
-## What this supplies for Problem 963
+## Dissociated subsets of an initial interval
 
 Apply Corollary 2 to a dissociated $k$-element subset
 $B\subseteq\{1,\ldots,N\}$. Its largest element is at most $N$, so
@@ -168,19 +173,7 @@ $$
 Together with the powers-of-two construction, this places the largest
 dissociated subset of the initial interval between
 $\lfloor\log_2N\rfloor+1$ and
-$\log_2N+\frac12\log_2\log_2N+O(1)$. In the minimization defining E0963, the
-initial interval is therefore one admissible competitor and yields an upper
-benchmark for $f(N)$.
-
-It does not give the requested lower bound for every $N$-element real set.
-Cardinality alone puts no bound on the magnitudes or span of an arbitrary
-ambient set, so the inequality for the largest member of a chosen dissociated
-subset cannot be converted into a bound depending only on $|A|$. Translation
-also does not preserve dissociation when the compared subsets have different
-cardinalities. Most importantly, nothing in the paper proves that an initial
-interval minimizes the largest dissociated-subset size among all ambient sets.
-The paper therefore controls interval competitors, not the worst arbitrary
-ambient set quantified over in E0963.
+$\log_2N+\frac12\log_2\log_2N+O(1)$.
 
 Source: <https://arxiv.org/abs/2208.12182>. The arXiv record names arXiv's
 non-exclusive distribution license (arXiv:2208.12182), every other right
@@ -210,17 +203,34 @@ reserved.
   the smoothed signed-sum law and its Gaussian equals the outer part of the
   integral up to $o(2^{-n})$.
 
-**Bears on.** [[../wiki/problems/number_theory/E0963/_index|Problem 963]]:
-[[steinerberger_2022_remarks_erdos_distinct_subset_sums_problem/corollary_2|Corollary 2]] bounds every
-dissociated subset of the initial interval $\{1,\ldots,N\}$ by
-$\log_2N+\frac12\log_2\log_2N+O(1)$ elements, as derived above, and says
-nothing about other sets of $N$ reals. And
-[[../wiki/problems/additive_combinatorics/E0001/_index|Problem 1]], the
-paper's subject: [[steinerberger_2022_remarks_erdos_distinct_subset_sums_problem/corollary_2|Corollary 2]]
-gives every $n$-element $A\subseteq\{1,\ldots,N\}$ with distinct subset sums
-$N\geq(1-o(1))\sqrt{2/\pi}\,2^n/\sqrt n$, a bound of order $2^n/\sqrt n$
-that the paper says is not new and that does not decide the problem's
-statement.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result.
+[[steinerberger_2022_remarks_erdos_distinct_subset_sums_problem/corollary_1|Corollary 1]]
+turns "all subset sums of the positive integers $a_1,\ldots,a_k$ are
+distinct" into the equality case of one integral inequality, and
+[[steinerberger_2022_remarks_erdos_distinct_subset_sums_problem/theorem_1|Theorem 1]]
+does the same for 1-separated real subset sums. Two lines of the corpus need
+statements of that kind about sums of terms $3^a2^b$. On the cycle side,
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|the corner window's p-adic depth wall]]
+studies the carry set of sums $\sum_j3^{k-j}2^{q_j}$ over $k$-subsets of
+positions; its Theorem 2, a candidate proof there, shows by a 2-adic valuation
+argument that distinct low position sets give distinct low parts modulo $2^h$.
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/spacing_shelf_exhaustion/_index|The spacing-shelf survey]]
+records that no published spacing theorem gives a gap at a specified element
+of that weighted subset-sum spectrum. On the tower side,
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/sunit_alignment_bridge/_index|L527's S-unit alignment bridge]]
+needs its normalized tuples of signed 2-3 monomials to have no vanishing
+subsum; distinct subset sums of the absolute values of a tuple exclude every
+vanishing signed subsum, so Corollary 1's integral would certify a stronger
+property. The paper does not reach these uses on its own: in the carry set the
+coefficient $3^{k-j}$ depends on the rank of the chosen position, so the set is
+not the subset-sum set of one fixed list; Theorem 1 characterizes separation of
+a whole subset-sum set, not a gap at one element; and the bridge already
+treats its clause by THEOREM ND, a tier-0 candidate proof from 2-adic and
+3-adic valuations, and by exact enumeration. The paper's own results bound the
+largest element of a set with distinct subset sums and say nothing about 2-3
+sums or the Collatz map.

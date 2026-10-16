@@ -55,7 +55,8 @@ named on the [[berger_et_al_1986_herzog_schonheim_conjecture_finite_nilpotent_gr
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: no
-  further bearing. The paper applies the Remark only to cyclic groups, for
-  the Burshtein conjecture, and the problem asks only for two cosets of the
-  same size, which Corollary IV already gives for finite nilpotent groups.
+The paper is context for the residue-class partitions of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]],
+as the
+[[berger_et_al_1986_herzog_schonheim_conjecture_finite_nilpotent_groups/_index|source card]]
+explains; no claim consumes it.

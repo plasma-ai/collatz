@@ -1,14 +1,20 @@
 ---
 name: ackelsberg_2026_inverse_theorem_sumsets_sets_positive_density
+title: "Ackelsberg–Richter (2026): An inverse theorem for sumsets of sets of positive density in the integers"
 desc: |
-  Characterizes the pairs of positive-density integer sets whose sumset
-  density is exactly the sum of their densities.
+  Inverse theorem for Kneser's inequality in the integers: positive-density
+  A, B, with B meeting every residue class and d(A+B) = d(A)+d(B) < 1 along a
+  scale, are lifts of parallel Bohr intervals of an irrational rotation or
+  fall in a degenerate shift-invariant case. Context and a possible technique
+  for the Bohr and Freiman entries on L528's dormant doors; not consumed.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# ackelsberg_2026_inverse_theorem_sumsets_sets_positive_density
+# Ackelsberg–Richter (2026): An inverse theorem for sumsets of sets of positive density in the integers
 
 [[_index|..]]
 
@@ -35,18 +41,16 @@ machinery, almost-periodicity, and an ergodic-theoretic endgame using Host-Kra
 seminorms and Furstenberg systems. Sections 15.1-15.2 construct explicit
 examples in case (2), including a pair whose sumset has lower density d(A)+d(B)
 < 1 while the upper density of A+B equals 1, so the density of A+B need not
-exist. For problem 335 (the Erdos-Graham question of characterizing all A, B
-with d(A+B) = d(A)+d(B), stated as Problem 1.5), the paper gives a full answer
-under the extra hypothesis that B meets every residue class, and refutes the
-Erdos-Graham speculation that all such pairs come from Bohr-interval-like
-constructions: case (2) and a simple divisibility example (Example 1.6, a random
-subset of the even numbers with d(A) = 1/4, d(A+A) = 1/2) are counterexamples.
+exist. For the Erdos-Graham question of characterizing all A, B with d(A+B) =
+d(A)+d(B), stated as Problem 1.5, the paper gives a full answer under the extra
+hypothesis that B meets every residue class, and refutes the Erdos-Graham
+speculation that all such pairs come from Bohr-interval-like constructions: case
+(2) and a simple divisibility example (Example 1.6, a random subset of the even
+numbers with d(A) = 1/4, d(A+A) = 1/2) are counterexamples.
 
 Source: <https://arxiv.org/abs/2604.12864v1>. The arXiv record
 (https://arxiv.org/abs/2604.12864, read 2026-10-02) names the Creative Commons
 Attribution 4.0 license.
-
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0335/_index|#335]]
 
 **Results.**
 
@@ -55,7 +59,7 @@ Attribution 4.0 license.
   and B decompose over a subsemigroup H = hN and are either lifts of parallel
   Bohr intervals for an irrational rotation, or satisfy the degenerate
   shift-invariance condition (2).
-- Problem 1.5: Restatement of Erdos-Graham Problem #335: characterize all A, B
+- Problem 1.5: Restatement of the Erdos-Graham question: characterize all A, B
   in N with positive densities and d(A+B) = d(A)+d(B).
 - Example 1.6: A random subset of the even numbers has d(A) = 1/4 and d(A+A) =
   1/2 almost surely, giving a divisibility-based counterexample to the
@@ -71,3 +75,24 @@ Attribution 4.0 license.
   zero density along M. With suitable random A*, B* this yields a pair with
   lower density of A+B equal to d(A)+d(B) < 1 but upper density 1, so the
   asymptotic density of A+B can fail to exist in case (2).
+
+## Bears on
+
+**Bears on.** Two dormant ideation entries on L528's doors run a
+density-increment dichotomy whose structured branch is Bohr almost-periodicity:
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover/_index|the shallow-hover door's Bohr-regularity squeeze]],
+which splits the switching-time set of a near-periodic schedule into
+Bohr-structured, pseudorandom and increment cases, the Bohr-structured case
+ending at the kernel schedule floor, and
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_div_carry/_index|the DIV/CARRY door's pin-class Freiman dichotomy]],
+whose inverse step would give divergent-hover-mass orbits quantitative Bohr
+almost-periodicity. This paper is an inverse theorem of that kind for
+positive-density sets of integers: extremal sumset density forces lifts of
+parallel Bohr intervals of an irrational rotation, or a degenerate
+shift-invariant case, through U^2 seminorms, almost-periodicity and Host-Kra
+seminorms. That is context and a possible technique for the entries' inverse
+step, not a consumed result: its hypothesis is the exact equality d(A+B) =
+d(A)+d(B) for sets of positive density, not a property of the switching-time or
+pin sets the entries study; its conclusion is structure up to sets of zero
+density, not a quantitative almost-periodicity bound; and it says nothing about
+the carry cocycle or the schedule floor. No claim or lead cites the source.

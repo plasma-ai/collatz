@@ -60,11 +60,3 @@ $t=[\sqrt n]$ gives $C>n^{c\log n/2}$.
 
 - [[erdos_1981_applications_graph_theory_combinatorial_methods_number/erdos_szekeres_bounds_p138|Display (1)]]:
   both halves of (4) are drawn from it.
-
-## Bears on
-
-- [[../wiki/problems/discrete_geometry/E0838/_index|Problem 838]]:
-  erdosproblems.com's $f(n)$ is the paper's $\min C(x_1,\ldots,x_n)$ under the
-  same hypothesis of no three points on a line. Display (4) bounds it, and the
-  erdosproblems.com question whether $\log f(n)/(\log n)^2$ tends to a constant
-  is Erdős's expectation $\log\min C\sim c\log^2n$.

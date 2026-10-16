@@ -39,8 +39,11 @@ takes the closed disc, which the source's reduction (sums more than
 two apart) supports. The proof below chooses a generic rotation to
 avoid axis ambiguity and includes the empty choice at $n=0$.
 
-**Bears on.** [[../wiki/problems/analysis/E0498/_index|Problem 498]]. Its norm-at-least-one
-open-disc formulation follows from the separate
+**Bears on.** Context only for
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle equation]],
+as the
+[[kleitman_1965_lemma_littlewood_offord_distribution_certain_sums/_index|source card]]
+explains. The norm-at-least-one open-disc form follows from the separate
 [[kleitman_1965_lemma_littlewood_offord_distribution_certain_sums/open_disc_transfer|finite scaling transfer]].
 
 ## Proof

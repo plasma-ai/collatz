@@ -44,11 +44,3 @@ standalone class field theory proof when $F$ is a number field.
 ## Dependencies
 
 The book's Section 26.8 (outside this chapter).
-
-## Bears on
-
-The theorem concerns isotropy of quadratic forms and bears on no Erdős problem
-directly. The card's note on
-[[../wiki/problems/diophantine_problems/E0940/_index|Problem 940]] records that
-it, like its rational case, could reduce a rational solvability question met
-in that problem to local ones, while giving no integral or counting control.

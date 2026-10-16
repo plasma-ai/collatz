@@ -77,12 +77,3 @@ Prop. 5.1.3; the Tutte polynomial identities (4) to (7), for which the paper
 points to the survey by Brylawski and Oxley, Chapter 6 of N. White, Matroid
 Applications (1992), with (7), Crapo's coboundary polynomial, from its
 §6.3F. None has a library card.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: indirectly.
-  For $n$ with two distinct prime factors the corollary counts the
-  $\mathbb Q$-linearly independent sets of $n$-th roots of unity, all of which
-  are dissociated, by size. It does not count dissociated sets that are not
-  $\mathbb Q$-linearly independent, and it concerns roots of unity, not subsets
-  of the natural numbers.

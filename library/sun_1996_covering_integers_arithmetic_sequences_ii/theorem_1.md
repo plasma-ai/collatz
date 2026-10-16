@@ -85,12 +85,3 @@ The paper's Corollary 4 (p. 12), Corollary 5 (pp. 12–13) and the remark on
 p. 14 apply the theorem; part (iii) of
 [[sun_1996_covering_integers_arithmetic_sequences_ii/theorem_i|Theorem I]]
 uses part (ii) (p. 25).
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0275/_index|Problem 275]]: the special
-  case above with $m=1$ is the problem's statement, that $k$ congruences
-  covering $2^k$ consecutive integers cover every integer. This derivation
-  is the corpus's; the paper credits the $2^k$ form to Crittenden and Vanden
-  Eynden and presents Lemma 3, quoted from Sun (1995), as a stronger result
-  (p. 10).

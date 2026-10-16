@@ -60,7 +60,6 @@ The greedy algorithm of
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0261/_index|Problem 261]]: the
-  third question asks for a rational with $2^{\aleph_0}$ representations
-  $\sum_k a_k/2^{a_k}$; the corollary gives infinitely many rationals with
-  at least nine, which does not decide it.
+Context only, for [[../wiki/theory/g0_cycles/_index|the cycle area]]; the
+[[tengely_2020_diophantine_equation_erdos_graham/_index|source card]] states
+the tie.

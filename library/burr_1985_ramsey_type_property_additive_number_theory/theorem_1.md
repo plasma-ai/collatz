@@ -61,14 +61,8 @@ None outside the paper.
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0054/_index|Problem 54]]: the second of the two
-  bounds the problem asks to improve, Theorem 1 on printed p. 5 (PDF
-  p. 1), page image, with Theorem 1a and the construction of Theorem 1b on
-  p. 6 (PDF p. 2). erdosproblems.com's "there exists a Ramsey $2$-complete $A$
-  such that for all large $N$, $|A\cap\{1,\ldots,N\}|<(2\log_2N)^3$" is the
-  cumulative form of the window bound $A(x)-A(x/2)<2\lg^2x$, which the
-  proof of Theorem 1a sums to $A(x)<(2+\varepsilon)\lg^3x$; the problem's
-  "Ramsey $2$-complete" is the paper's Ramsey-complete for two classes.
-- [[../wiki/problems/ramsey_theory/E0055/_index|Problem 55]]: the two-class construction
-  whose extension to three or more classes the problem asks for; for three
-  classes the paper offers only the conjecture on p. 10.
+- [[../wiki/theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_index|L52]]:
+  context one remove away, for predecessor counting through sums built from
+  powers of 2 and 3, as the
+  [[burr_1985_ramsey_type_property_additive_number_theory/_index|source card]]
+  says.

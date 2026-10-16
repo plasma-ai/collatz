@@ -1,14 +1,20 @@
 ---
 name: conlon_2023_homogeneous_structures_subset_sums_non_averaging
+title: "Conlon–Fox–Pham (2023): Homogeneous structures in subset sums and non-averaging sets"
 desc: |
-  Finds homogeneous generalized progressions inside subset sums, giving the
-  first polynomial gain on the Erdos-Straus non-averaging problem.
+  The subset sums of m >= Cn^(1/k) integers in [n] contain a proper
+  homogeneous generalized arithmetic progression of dimension d <= k-1 and
+  size at least cm^(d+1); non-averaging subsets of [n] have at most
+  Cn^(sqrt 2 - 1)(log n)^2 elements. A possible technique for subset-sum
+  covering at L526's corner window.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T01:29:58Z
 ---
 
-# conlon_2023_homogeneous_structures_subset_sums_non_averaging
+# Conlon–Fox–Pham (2023): Homogeneous structures in subset sums and non-averaging sets
 
 [[_index|..]]
 
@@ -70,27 +76,6 @@ Source: <https://arxiv.org/abs/2311.01416v1>. The arXiv record names arXiv's
 non-exclusive distribution license (arXiv:2311.01416), every other right
 reserved.
 
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0186/_index|#186]]: Theorem 1.6
-(p. 5, text layer), $|A|\le Cn^{\sqrt2-1}(\log n)^2$ for non-averaging
-$A\subseteq[n]$, the upper bound the erdosproblems.com commentary places between
-Erdős--Sárközy's $(N\log N)^{1/2}$ and Pham--Zakharov's $N^{1/4+o(1)}$,
-which supersedes it; the paper's $h(n)$ is the problem's $F(N)$, and its
-introduction (p. 4) is the attestation on record of Straus's, Erdős--Straus's,
-Abbott's and Erdős--Sárközy's bounds, none of whose papers is held.
-Bosznay's paper, the paper's reference [6] (Acta Math. Hungar. 53 (1989),
-155--157), is filed as
-[[additive_combinatorics/bosznay_1989_lower_estimation_non_averaging_sets/_index|bosznay_1989_lower_estimation_non_averaging_sets]];
-its Theorem, $f(n)>c_6n^{1/4}$ for all sufficiently large $n$, and the
-construction $(x_i,y_i)=(iq,i(i+1)/2)$ behind the $n_i$ reported here are
-on printed p. 155 (PDF p. 1), read there on the page image
-and paged on
-[[additive_combinatorics/bosznay_1989_lower_estimation_non_averaging_sets/theorem|theorem]].
-[[../wiki/problems/additive_combinatorics/E0789/_index|#789]]: the paper's subject,
-homogeneous progressions in subset sums, is the structure behind the
-erdosproblems.com cross-reference; it states no bound for that problem's $h(n)$
-(subsets whose subset sums determine the number of summands), which is a
-different function from the non-averaging $h(n)$ above.
-
 **Results.**
 
 - Theorem 1.4 (p. 2): for $m\ge Cn^{1/k}$ elements of $[n]$ the subset sums
@@ -104,3 +89,24 @@ different function from the non-averaging $h(n)$ above.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result. In
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|the corner window's p-adic depth wall]],
+Theorem 7, a candidate proof awaiting adversarial audit, shows that the carry
+set of a cell contains a constant plus every subset sum of the $s$ weights
+$v_i=3^{k-i}2^{2i-2}$, each a unit modulo every $M$ prime to $6$, and so
+covers $\mathbb Z/M$ for each such $M\le s+1$; beyond $s+1$ the page has
+counting evidence only. Theorems 1.4 and 1.5 are structure results of the kind
+that could carry the covering further: Theorem 1.4 puts a proper homogeneous
+GAP with at least $cm^{d+1}$ elements, of some dimension $d\le k-1$, inside the
+subset sums of any $m\ge Cn^{1/k}$ elements of $[n]$, and Theorem 1.5 places
+most of such a set in a proper GAP $P$ of bounded dimension and finds a part
+of size at most $s$ whose subset sums contain a homogeneous translate of
+$csP$. They do not apply as stated: the paper works
+with distinct integers in $[n]$ and concludes about integers, while the
+weights are large integers read modulo $M$, whose residues need not be
+distinct, and passing from a progression inside the subset sums to every class
+modulo $M$ would be new work. The non-averaging bound of Theorem 1.6 is not
+used. No claim or lead cites the source.

@@ -51,7 +51,3 @@ inequality (Theorem 3.4, p. 7) with $\epsilon=\frac12(\beta-1)$ then bounds
 $h_D$ on a $(D,S)$-integral set outside a proper closed set independent of
 $k$ and $S$, and bigness of $D$ turns this into finiteness outside a further
 proper closed set (p. 20).
-
-## Bears on
-
-No Erdős problem page of the corpus cites this theorem.

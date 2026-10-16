@@ -47,5 +47,3 @@ over $m\mid Q_i$ gives exactly $\beta_k(i)^k$.
 a residue $a_{m_0n}$ to a modulus absent from $\mathcal M$, which is
 implicit in the printed sum over all divisors. This proof needs the
 moduli to be distinct; arbitrary repetitions would add multiplicities.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

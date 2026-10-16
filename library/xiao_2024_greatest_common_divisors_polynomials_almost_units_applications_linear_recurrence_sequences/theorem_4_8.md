@@ -80,11 +80,5 @@ Nothing here is independently reviewed.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: for fixed $i<j$ the sequences
-  $N\mapsto\binom Ni$ and $N\mapsto\binom Nj$ both have the single root
-  $1$, so their roots generate the trivial group and are independent in the
-  sense of Definition 4.7 (ranks $0+0=0$) only vacuously. The theorem then
-  gives an upper bound of order $\epsilon\max\{m,n\}$, which the pair's gcd,
-  of order at most $\log\max\{m,n\}$, meets trivially, whereas the problem
-  asks for positivity of a gcd part (source card, Relation to E699). The
-  theorem says nothing about the problem, which the paper does not mention.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/_index|L526's small-order strata sieve]]:
+  context, not consumed; the source card's Bears on states the tie.

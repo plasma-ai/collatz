@@ -4,7 +4,7 @@ title: "Corollary 11.2: a uniform bound on reciprocal sums of k-progression-free
 desc: |
   The claimed uniform bound H_k on the reciprocal sum of every set of positive
   integers with no k-term progression, with H_k the dyadic sum of r_k(2^m)/2^m;
-  the finiteness of f(k) in Problem 169, without a numerical estimate.
+  no numerical value of H_k follows.
 created: 2026-10-06T23:57:54Z
 updated: 2026-10-08T01:29:58Z
 ---
@@ -60,17 +60,3 @@ a convergent series.
 Theorem 1.1 of the manuscript, through the density bound (11.1) with
 $0<\varepsilon<1$; otherwise elementary. The inputs behind Theorem 1.1 are
 listed on its page; none was checked here.
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0169/_index|Problem 169]]: with $f(k)$
-  the supremum of reciprocal sums over $k$-progression-free sets, the
-  corollary claims $f(k)\le H_k<\infty$, the finiteness of $f(k)$ for each
-  $k\ge3$; since $C_k,c_k,\varepsilon_k$ are not explicit, it gives no
-  numerical estimate of $f(k)$ and nothing on whether
-  $f(k)/\log W(k)\to\infty$; unverified here, and the page's status rests on
-  acceptance evidence.
-- [[../wiki/problems/additive_combinatorics/E0003/_index|Problem 3]]: the same dyadic
-  sum, read as a divergence criterion, is
-  [[openai_2026_quasipolynomial_bounds_arithmetic_progressions/corollary_1_2|Corollary 1.2]];
-  this page supplies the uniform constant, unverified here.

@@ -26,10 +26,14 @@ The probability-one and eventual-time qualifications are printed explicitly
 in this entry. The union is over all earlier favorite sets, not just $F_n$,
 and not the maximum local time at a single site.
 
-The [[analysis/hao_2024_favorite_sites_simple_random_walk_two/_index|modern favorite-site theorem]]
-provides a route to the bound for symmetric nearest-neighbor simple random
-walk, using the separate classical maximum-local-time estimate. This entry
-records only the historical question; it does not reconstruct that later
-proof.
+The modern favorite-site theorem, of Hao, Li, Okada and Zheng (2024),
+*Favorite sites for simple random walk in two and more dimensions*, which the
+library does not hold, provides a route to the bound for symmetric
+nearest-neighbor simple random walk, using the separate classical
+maximum-local-time estimate. This entry records only the historical question;
+it does not reconstruct that later proof.
 
-**Bears on.** [[../wiki/problems/analysis/E1166/_index|#1166]].
+**Bears on.** Background for
+[[collatz_stochastic_models|the stochastic-models shelf]]; the
+[[various_1999_some_pauls_favorite_problems/_index|source card]] states the
+tie.

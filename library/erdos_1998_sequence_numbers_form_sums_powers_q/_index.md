@@ -1,17 +1,20 @@
 ---
 name: erdos_1998_sequence_numbers_form_sums_powers_q
+title: "Erdős–Joó–Komornik (1998): On the sequence of numbers of the form ε_0 + ε_1 q + ... + ε_n q^n, ε_i ∈ {0, 1}"
 desc: |
-  The 1998 Erdős-Joó-Komornik paper on the gaps of the ordered finite sums of
-  distinct powers of q in (1, 2): a positive lower gap for every Pisot
-  number, the bound L(q) <= (q^2 - 1)e tending to 0 as q tends to 1, the
-  implication l(q^2) = 0 => L(q) = 0 below sqrt 2, and the explicit
-  statement that whether L(q) = 0 for all q near 1 was not known.
+  The gaps of the ordered finite sums of distinct powers of q in (1, 2): a
+  positive least gap for every Pisot number, through the distances of q^k
+  from the integers; L(q) <= (q^2 - 1)e; l(q^2) = 0 forces L(q) = 0 below
+  sqrt 2. Context for the powers of Pisot numbers beside Mahler's 3/2
+  problem; not consumed.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-18T16:30:00Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# erdos_1998_sequence_numbers_form_sums_powers_q
+# Erdős–Joó–Komornik (1998): On the sequence of numbers of the form ε_0 + ε_1 q + ... + ε_n q^n, ε_i ∈ {0, 1}
 
 [[_index|..]]
 
@@ -20,14 +23,12 @@ updated: 2026-10-15T23:40:39Z
 [[erdos_1998_sequence_numbers_form_sums_powers_q/theorem_4|theorem_4]]: The 1998 Erdős-Joó-Komornik bound L(q) <= (q^2 - 1)e on the upper limit of
 the consecutive gaps of the ordered finite sums of distinct powers of q in
 (1, 2), stated as the weaker result available because the authors did not
-know whether L(q) = 0 for all q sufficiently close to 1; the dated
-limitation behind Problem 1096.
+know whether L(q) = 0 for all q sufficiently close to 1.
 
 [[erdos_1998_sequence_numbers_form_sums_powers_q/theorem_5|theorem_5]]: The 1998 Erdős-Joó-Komornik implication that for 1 < q < sqrt 2 a vanishing
 lower gap limit for q^2 forces the gaps of the ordered sums of distinct
 powers of q to tend to 0, hence for every transcendental q below sqrt 2;
-the m = 1 case of the implication Feng's Theorem 1.4 uses for Problem
-1096.
+the m = 1 case of the implication Feng's Theorem 1.4 uses.
 
 ***
 
@@ -37,8 +38,7 @@ $\varepsilon_i\in\{0,1\}$*, Acta Arith. **83** (1998), no. 3, 201--210; DOI
 10.4064/aa-83-3-201-210 (the Crossref record, read 2026-09-18). "Received on
 14.5.1996 and in revised form on 14.7.1997" (p. 210). Cited by the 1996
 Erdős--Joó--Schnitzer paper as an IRMA Strasbourg preprint and by Feng
-(2016) as its reference [8]. erdosproblems.com's Problem 1096 page does not cite
-it; its keys ErKo98 and EJK90 are the authors' other papers.
+(2016) as its reference [8].
 
 The retained
 [folder-name PDF](erdos_1998_sequence_numbers_form_sums_powers_q.pdf) is the
@@ -110,17 +110,6 @@ The introduction and Section 3's statements were read on the page images;
 Theorems 4 and 5 are compiled as statements with proof pointers. No step of
 a proof was checked and nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/number_theory/E1096/_index|#1096]]: the same
-ordered sequence as the problem's (the paper's $y_k$), with the problem's
-question stated in the authors' words as unknown in 1998 ("We do not know
-whether $L(q)=0$ for all $q$ sufficiently close to 1", p. 206) and two partial
-results, Theorem 4 ($L(q)\le(q^2-1)e$, so the upper limit of the gaps tends to
-$0$ with $q$) and Theorem 5 (gaps tending to $0$ for every $q<\sqrt2$ whose
-square has $l(q^2)=0$, hence for every transcendental $q<\sqrt2$); Theorem 5 is
-also the $m=1$ case of the implication Feng's Theorem 1.4 uses, so it sits in
-the proof chain behind the problem's held answer. The recall (a) attributes the
-bound $L(q)\le1$, and (c) the Pisot obstruction, to the authors' 1990 paper.
-
 **Results.**
 
 - [[erdos_1998_sequence_numbers_form_sums_powers_q/theorem_4|Theorem 4]]
@@ -130,3 +119,25 @@ bound $L(q)\le1$, and (c) the Pisot obstruction, to the authors' 1990 paper.
   transcendental $1<q<\sqrt2$.
 - Theorem 1 (p. 202): $l(q)>0$ for all Pisot numbers (statement read; not
   compiled as a page).
+
+## Bears on
+
+**Bears on.** Context only, not a consumed result. Theorem 1 (p. 202) gives
+$l(q)>0$ for every Pisot number $q$ through a lower bound for $l(q)$ and
+$L(q)$ in terms of $\sum_{k\ge N}\|q^k\|$, the distances of the powers
+$q^k$ from the nearest integers, which tend to $0$ exponentially when $q$ is
+Pisot. The corpus meets the fractional parts of powers in
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]],
+which asks about the fractional parts of $\xi(3/2)^n$. The base $3/2$ is not
+an algebraic integer, so Theorem 1 does not reach it, and Lemma 8 (p. 208)
+gives $l(3/2)=0$ instead, since by the rational root theorem $3/2$ is a root
+of no polynomial with coefficients in $\{-1,0,1\}$. These are statements
+about gaps between sums of distinct powers of $q$, not about the fractional
+parts of $\xi(3/2)^n$, and they settle nothing about Z-numbers. The
+companion
+[[erdos_1996_pisot_numbers/_index|Erdős–Joó–Schnitzer (1996)]] characterizes
+the Pisot numbers below the golden ratio by the analogous gaps with digits
+$0,1,2$, and
+[[erdos_1990_characterization_unique_expansions_related_problems/_index|Erdős–Joó–Komornik (1990)]]
+proves the recalled results (a)--(c). No lead or claim consumes the paper,
+and no verdict changes.

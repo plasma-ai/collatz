@@ -81,12 +81,11 @@ the edition named on the
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: the lemma
+- [[../wiki/theory/g0_cycles/_index|The g0_cycles chapter's divisor-lattice wall]],
+  as a speculative possible technique only (see the source card): the lemma
   is, for squarefree $n$, a linear-programming duality between nonnegative
-  vanishing sums of $n$-th roots of unity with prescribed empty positions and zero-sum arrays
-  of prescribed sign. It concerns positive relations among roots of unity;
-  the paper does not mention dissociated sets or the problem and proves
-  nothing about it.
+  vanishing sums of $n$-th roots of unity with prescribed empty positions and
+  zero-sum arrays of prescribed sign.
 
 The lemma is the first step of the proof of
 [[steinberger_2012_lowest_degree_polynomial_nonnegative_coefficients_divisible_by_n_th_cyclotomic_polynomial/theorem_1|Theorem 1]].

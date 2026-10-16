@@ -86,4 +86,6 @@ pp. 27--29 and 70--72, the proof for its structure only.
 
 ## Bears on
 
-No Erdős problem page cites this result.
+- [[../wiki/theory/models_computation/L347_automatic_certificate_kills/_index|L347]]:
+  a possible technique only, as the source card states; no statement
+  transfers.

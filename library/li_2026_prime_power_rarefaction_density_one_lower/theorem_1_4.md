@@ -64,7 +64,7 @@ structure only.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0400/_index|Problem 400]]:
-  indirectly, as the fixed-prime digit input to the proof of
-  [[li_2026_prime_power_rarefaction_density_one_lower/theorem_1_1|Theorem 1.1]]
-  (Section 8); the theorem itself says nothing about $g_k(n)$.
+- [[../wiki/theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]]:
+  context only, a possible technique for the binary digit sums of
+  multiples of powers of $3$, as the
+  [[li_2026_prime_power_rarefaction_density_one_lower/_index|source card]] says.

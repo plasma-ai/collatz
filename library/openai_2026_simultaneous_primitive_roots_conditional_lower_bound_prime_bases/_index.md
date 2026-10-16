@@ -1,17 +1,20 @@
 ---
 name: openai_2026_simultaneous_primitive_roots_conditional_lower_bound_prime_bases
+title: "OpenAI (2026): Simultaneous primitive roots: a conditional lower bound for prime bases"
 desc: |
-  A 21-page release manuscript claiming, conditionally on four analytic and
-  sieve inputs it states and attributes to the companion Artin manuscript,
-  that for every fixed finite set of distinct primes at least c x/(log x)^2
-  primes in (x,2x), for all large x, have every member as a primitive root;
-  it names no Erdős problem and touches Problem 985 as background.
+  A release manuscript claiming, conditionally on four inputs it attributes
+  to the companion Artin manuscript, that for any fixed finite set of
+  distinct primes at least c x/(log x)^2 primes in (x,2x) have every member
+  as a primitive root; context for the primes at which 2 and 3 are both
+  primitive roots in the cycle equation's divisor lattice.
+tags: []
+sources: []
 license: Apache-2.0
 created: 2026-10-12T23:13:55Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# openai_2026_simultaneous_primitive_roots_conditional_lower_bound_prime_bases
+# OpenAI (2026): Simultaneous primitive roots: a conditional lower bound for prime bases
 
 [[_index|..]]
 
@@ -81,7 +84,7 @@ for it, and its family has no Lean page.
 
 **Companions.** The release's family for it holds one other manuscript, the
 October 4, 2026 *Primitive roots for every admissible integer base*, filed at
-[[integer_sequences/openai_2026_primitive_roots_admissible_integer_base/_index|the Artin card]];
+[[openai_2026_primitive_roots_every_admissible_integer_base/_index|the Artin card]];
 it claims without hypotheses that every integer other than $-1$ and the squares
 is a primitive root modulo at least $c_ax/(\log x)^2$ primes in $(x,2x)$ for all
 large $x$, which for a prime base is the conclusion of Theorem 1.1 here with
@@ -96,8 +99,8 @@ Theorem 1.2, Lemma 10.2, Proposition 10.3, Lemmas 11.1--11.2 and Propositions
 Inputs 5.1--5.2 agree in substance with Theorem 1.2 and Lemmas 11.1--11.2, with
 small differences of phrasing (for instance $z>1$ where the companion has
 $z\ge2$). The companion's Proposition 10.3 states the resulting Type II bound,
-not the cancellation that Input 4.1(ii) assumes, and the Artin card records that
-the companion imports its Theorem 10.1 from another release manuscript and
+not the cancellation that Input 4.1(ii) assumes, and the companion's
+Section 10 imports its Theorem 10.1 from another release manuscript and
 extracts Lemma 10.2 from that theorem's proof. On this card's reading, the
 companion's Propositions 2.1 and 2.2 as stated appear to contain this
 manuscript's Propositions 2.1 (take the modulus $8M$, $c=4$ and a class
@@ -246,29 +249,24 @@ and the TeX build directory; there is no `verification/` folder.
 
 ## Bears on
 
-The manuscript names no Erdős problem. The row below is a background lead
-inferred on this card; it is not stated in the manuscript, it is not
-verified here, and the page's status rests on its own acceptance evidence.
-Problem 429, whose recorded disproof uses a positive integer that is a
-primitive root modulo infinitely many primes, is not listed: that problem is
-solved, and the classical theorems its page cites already supply that input
-without hypotheses. Problem 1065, which asks for infinitely many primes
-$p=2^kq+1$ with $q$ prime, or $p=2^k3^lq+1$, is not listed either.
-Proposition 2.1 gives primes $p=4rQ+1$ in which every prime factor of $r$
-exceeds $\exp((\log x)^{0.1})$, so such a $p$ has one of the asked forms
-only when $r=1$. The proposition does not promise that case, and its
-construction gives it weight zero. The proposition therefore controls none
-of the primes the question asks about; the two share only a theme, the
-factorization of $p-1$.
-
-- [[../wiki/problems/integer_sequences/E0985/_index|Problem 985]]: background.
-  The corrected question asks whether every prime $p>2$ has a prime
-  primitive root $q<p$. Under Inputs 3.1, 4.1, 5.1 and 5.2, Theorem 1.1
-  gives, for any fixed finite set of primes, infinitely many $p$ at which
-  all of them are primitive roots, so each such $p$ has a prime primitive
-  root below it; for a single prime base, $2$ for instance, the companion
-  claims this without hypotheses, and the manuscript's introduction reads
-  Heath-Brown's theorem, cited on the page, as giving it for one of any
-  three distinct primes. The theorem says nothing about the "every $p$"
-  quantifier and bounds the least prime primitive root of no given $p$; no
-  deduction toward the question is known. Unverified.
+**Bears on.** Context, not a consumed result. In
+[[../wiki/theory/g0_cycles/_index|the cycle chapter (G0)]],
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73, the divisor-lattice structure of 2^n - 3^k]],
+shows that a prime p divides 2^n - 3^k exactly when (n, -k) lies in a lattice
+L_p of index lcm(ord_p 2, ord_p 3), a divisor of p - 1, so the orders of 2
+and 3 modulo p decide which members of the family p divides. Theorem 1.1 with
+the bases 2 and 3 would supply, under its four Inputs, at least
+c x/(log x)^2 primes in each large dyadic interval at which both are
+primitive roots: the primes at which that index takes its largest value
+p - 1, and at which, by L73 (vi) with both Legendre symbols equal to -1, p
+divides 2^n - 3^k only when n and k have the same parity. For
+[[korec_znam_1987_note_3x1/_index|Korec–Znám (1987)]],
+whose sufficient classes need 2 to be a primitive root modulo p^2, the
+theorem gives primitive roots modulo p only, and for the single base 2 the
+companion
+[[openai_2026_primitive_roots_every_admissible_integer_base/_index|Artin card]]
+already claims infinitely many such primes without hypotheses, so the second
+base adds nothing there. The manuscript says nothing about which primes
+divide a prescribed 2^n - 3^k, so it supplies no prime divisor of any
+cycle-equation modulus; its conclusion is conditional on Inputs it does not
+prove, and nothing here is verified. No claim or lead cites the source.

@@ -60,7 +60,7 @@ preprint named on the
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: any
-  partition of a group into more than one coset, of whatever sizes, has
-  pairwise non-coprime indices. This is a necessary condition only; it does
-  not exclude distinct indices.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context for its residue-class partitions of $\mathbb Z$, as the
+  [[ginosar_schnabel_2011_prime_factorization_conditions_multiplicities_coset_partitions_groups/_index|source card]]
+  explains; not consumed.

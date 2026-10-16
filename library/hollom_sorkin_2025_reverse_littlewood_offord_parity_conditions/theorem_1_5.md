@@ -71,6 +71,6 @@ from optimal, and Section 6 (p. 12) shows that tight examples for $d=3$,
 $n=4$ form a large family. It is consumed here at statement depth only.
 This page records no accepted proof coverage and no verification tier.
 
-**Bears on.** [[../wiki/problems/analysis/E0395/_index|#395]] — the higher-dimensional
-parity variant of the erdosproblems.com question, not its planar radius-$\sqrt2$
-form.
+**Bears on.** Context only for the cycle-word carry sums of
+[[../wiki/theory/g0_cycles/L371_t_equals_f/_index|L371]], through the
+Littlewood–Offord adjacency the source card states.

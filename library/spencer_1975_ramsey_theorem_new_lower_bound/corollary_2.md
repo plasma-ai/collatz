@@ -54,9 +54,6 @@ Lemma 2 (the Lovász local lemma), whose proof the paper outlines on pp.
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E1029/_index|Problem 1029]]: the best lower bound for
-  $R(k)$ in hand; it gives $R(k)/(k2^{k/2})\ge\sqrt2/e+o(1)$ and does not
-  show that the ratio tends to infinity.
-- [[../wiki/problems/ramsey_theory/E0077/_index|Problem 77]]: the best lower bound for
-  $R(k)$ still gives only $\liminf R(k)^{1/k}\ge\sqrt2$; the base $\sqrt2$
-  has not moved since 1947.
+- [[peres_schlag_2010_lacunary_sequences/_index|Peres–Schlag (2010)]]: the
+  local lemma applied here (Lemma 2) is the method of that paper's
+  integer-avoidance multiplier; the source card states the tie.

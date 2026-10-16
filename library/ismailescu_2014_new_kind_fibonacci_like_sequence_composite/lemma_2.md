@@ -44,10 +44,3 @@ Page 5. For odd $m$ and a prime $p\mid F_m$, Cassini's identity
 $F_{m+1}^2-F_mF_{m+2}=(-1)^m$ gives $F_{m+1}^2\equiv-1\pmod p$, so $-1$ is a
 quadratic residue modulo $p$, which for an odd prime means
 $p\equiv1\pmod4$; the prime $2$ is not of the form $4l+3$.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0276/_index|Problem 276]]: a
-  constraint on the paper's construction only. It restricts which primes
-  can serve in the covering of the even-indexed terms, and says nothing
-  about the problem itself.

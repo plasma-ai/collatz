@@ -57,11 +57,3 @@ sequence indexed from $x_1$.
 ## Dependencies
 
 None stated on the page.
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E0480/_index|Problem 480]]: the problem's inequality
-  is $C(\bar x)\le5^{-1/2}\approx0.447$ for sequences indexed from $x_1$;
-  Theorem 1 gives $C(\bar x)\le0.3944\ldots$, and dropping or adding a
-  first term does not change $C$, since the lower limit in $m$ ignores
-  finitely many terms.

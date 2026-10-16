@@ -79,12 +79,3 @@ The Lemma on p. 40 (cited to Elemente der Mathematik 1968, pp. 111--113);
 Erdős's bound (11) on $P\bigl(\binom nk\bigr)$, cited to his 1955 paper
 (reference [7]); the prime number theorem, used in the outline but stated
 on p. 40 to be unnecessary.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0373/_index|Problem 373]]: a
-  conditional reduction. If $P(n(n-1))>4\log n$ held for all large $n$, the
-  theorem would leave only trivial solutions of (7) for large $n$, and the
-  problem's equation, with $n-1>a_1$, would have only finitely many
-  solutions. The hypothesis is unproved, so the theorem settles nothing
-  unconditionally.

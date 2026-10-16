@@ -1,16 +1,20 @@
 ---
 name: harrington_2015_two_questions_covering_systems
-title: Two Questions Concerning Covering Systems
+title: "Harrington (2015): Two questions concerning covering systems"
 desc: |
-  Constructs a distinct-modulus three-cover, handles a repeated-modulus odd
-  covering variant, and develops primitive multiple coverings with an
-  application to b-Sierpiński numbers.
+  A covering of the integers by distinct moduli that covers every integer
+  three times, a covering by odd moduli using 3 twice and the rest distinct,
+  and primitive three-covers giving b-Sierpiński numbers k with three prime
+  factors in every k b^n + 1. Possible technique for the congruence covers of
+  L568's nonlift_congruence_cover route; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-05T23:37:39Z
 updated: 2026-10-08T16:16:06Z
 ---
 
-# Two Questions Concerning Covering Systems
+# Harrington (2015): Two questions concerning covering systems
 
 [[_index|..]]
 
@@ -50,11 +54,10 @@ The copy read for this card is the publisher PDF, whose printed pages
 1739--1750 are physical PDF pp. 1--12. Its first page prints "© World Scientific
 Publishing Company".
 
-The introduction reproduces the distinct odd-cover question
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]] as Question 1.2 and the
-minimum-modulus question [[../wiki/problems/covering_systems/E0002/_index|Problem 2]] as
-Question 1.3. Its comments on their status describe the paper's 2014--2015
-setting and are not a fresh status review.
+The introduction reproduces the distinct odd-cover question as Question 1.2
+and the minimum-modulus question as Question 1.3. Its comments on their
+status describe the paper's 2014--2015 setting and are not a fresh status
+review.
 
 [[harrington_2015_two_questions_covering_systems/question_1_4|Question 1.4]]
 asks for the largest $N$ such that some covering system with distinct moduli
@@ -100,21 +103,30 @@ checked, except that the short Section 6 argument was read step by step.
 - [[harrington_2015_two_questions_covering_systems/theorem_5|Theorem 5]]
 - [[harrington_2015_two_questions_covering_systems/questions_6_1_6_2|Questions 6.1 and 6.2]]
 
-**Bears on.**
-
-- [[../wiki/problems/covering_systems/E0002/_index|Problem 2]]: the paper
-  reproduces it as Question 1.3, and its Question 1.4 asks for a different
-  parameter, the largest multiplicity of a distinct-modulus covering; the
-  Section 4 construction shows that parameter is at least $3$. Question 6.2
-  asks for a distinct square-free covering with minimum modulus $3$. The
-  paper proves nothing about the minimum modulus itself.
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: the paper
-  reproduces it as Question 1.2. Question 1.6 relaxes it by allowing one odd
-  modulus to occur twice, so an odd covering would answer Question 1.6 yes
-  for every odd $n\geq3$; Section 3 answers Question 1.6 affirmatively for
-  $n=3$, which is not a distinct odd covering. Question 6.1 also allows one
-  odd modulus twice but requires square-free moduli, so it is not a
-  relaxation; an odd covering with square-free moduli would answer both.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result.
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's nonlift_congruence_cover route]]
+licenses anchors by the residue of their service exponent modulo a certified
+divisor $m$ of the period $P_k=\mathrm{ord}_D(2)$, with residue classes
+chosen to cover $\mathbb Z/m$, and poses a rung-uniform cover theorem with
+moduli drawn from certified orders. The paper's
+[[harrington_2015_two_questions_covering_systems/theorem_5|Theorem 5]]
+ties residue classes of an exponent to multiplicative orders in the same way,
+for divisibility instead of positions: each modulus $m_i$ of a covering
+receives a primitive prime divisor $p_i$ of $b^{m_i}-1$, a prime modulo which
+$b$ has order $m_i$, so that every exponent $n$ in one class modulo $m_i$
+makes $k\cdot b^n+1$ divisible by $p_i$; the
+[[harrington_2015_two_questions_covering_systems/section_4_construction|Section 4 construction]]
+and the primitive three-covers of
+[[harrington_2015_two_questions_covering_systems/theorem_2|Theorem 2]]
+cover every integer three times. These covers are built for divisibility in
+a family $k\cdot b^n+1$ and use many moduli. The route's recorded designs use
+one small modulus ($m\le9$ through the recorded rungs), where covering
+$\mathbb Z/m$ needs no covering-system theory, so the paper would enter only
+if a ladder-uniform design had to combine several moduli tied to
+multiplicative orders. It says nothing about Collatz orbits or the route's
+anchors, and no lead or claim cites it.

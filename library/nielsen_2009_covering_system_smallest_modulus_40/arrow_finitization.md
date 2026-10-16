@@ -205,5 +205,3 @@ The construction ledger checks regular signatures before this lemma is
 applied. The proof also does not certify the optional assertion that a single
 prime $107$ suffices for every occurrence; fresh terminal primes already
 prove the existence theorem.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

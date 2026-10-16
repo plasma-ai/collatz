@@ -61,7 +61,3 @@ here is independently reviewed.
 ## Dependencies
 
 [[lawler_martel_1980_polymatroidal_network_flows/theorem_6_1|Theorem 6.1]], for maximality when no augmenting path remains.
-
-## Bears on
-
-No Erdős problem: the paper states no relation to a numbered Erdős problem.

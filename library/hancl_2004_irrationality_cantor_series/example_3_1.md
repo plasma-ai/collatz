@@ -4,7 +4,7 @@ title: "Example 3.1: the sums of p_n to the k over 2 to the p_n are irrational"
 desc: |
   Proves that the sum of p_n to the k over 2 to the p_n is irrational for
   every positive integer k, from Theorem 3.1 and Westzynthius's unbounded
-  normalized prime gaps; an adjacent series to that of problem 251.
+  normalized prime gaps; a sparser relative of the sum of p_n over 2 to the n.
 created: 2026-09-17T07:55:00Z
 updated: 2026-10-08T14:29:35Z
 ---
@@ -44,19 +44,16 @@ The paper closes the example with: "The case $k=1$ is claimed by Erdős and
 Graham [4], page 62." The proof is complete given Theorem 3.1 and
 Westzynthius's result, cited to [12].
 
-## Relation to problem 251
+## Relation to the denser series
 
-Problem 251 concerns $\sum p_n/2^n$, with the prime at position $n$; here
-the prime sits at position $p_n$, so the series is much sparser and the
-argument is elementary. The example is adjacent to the problem and is not
-progress on it. The attribution of the case $k=1$ to Erdős and Graham
-1980, p. 62, is the paper's. Printed p. 62 of that monograph (card
+The series $\sum p_n/2^n$ has the prime at position $n$; here the prime
+sits at position $p_n$, so the series is much sparser and the argument is
+elementary. The example says nothing about the denser series. The
+attribution of the case $k=1$ to Erdős and Graham 1980, p. 62, is the
+paper's. Printed p. 62 of that monograph (card
 [[erdos_1980_old_new_problems_results_combinatorial_number_theory/_index|erdos_1980_old_new_problems_results_combinatorial_number_theory]])
 names no prime series of this shape, but says that $\sum_na_n/2^{a_n}$
 "is known to be irrational under the stronger hypothesis that
 $a_n>cn\sqrt{\log n\log\log n}$", without a proof or a reference; $a_n=p_n$
 satisfies that hypothesis for large $n$, since $p_n\sim n\log n$, so the
 claim covers the case $k=1$.
-
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]] (adjacent series; a
-mention that explains the difference).

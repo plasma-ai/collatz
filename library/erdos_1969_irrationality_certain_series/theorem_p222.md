@@ -79,10 +79,6 @@ None in this corpus.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0257/_index|Problem 257]]: at $t=2$, every
-  infinite pairwise coprime $A$ with $\sum_{a\in A}1/a<\infty$ is an instance
-  of the problem, and the theorem answers it yes; it says nothing about
-  supports in which two members share a factor or whose reciprocal sum
-  diverges. The problem's
-  [[../wiki/problems/irrationality/E0257/claims/1965_12_13_erdos|claim page]]
-  records this class.
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|The Tschakaloff ramp-seed lead]]:
+  a possible technique only, as the
+  [[erdos_1969_irrationality_certain_series/_index|source card]] says.

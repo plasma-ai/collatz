@@ -59,11 +59,9 @@ page.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0247/_index|Problem 247]]: an observation
-  of this page, not of the paper. Taking $n_k=2^{a_k}$ for an increasing
-  sequence of positive integers $a_k$, condition (3) holds because
-  $2^{a_k}\ge2^k$, and (4) says that $\limsup_ka_k/t^k=\infty$ for every
-  $t$. For such sequences Theorem 2 makes $\sum_k2^{-a_k}$ a Liouville
-  number, hence transcendental. This covers only sequences that grow faster
-  than every exponential along a subsequence, a small part of the problem's
-  hypothesis $\limsup a_n/n=\infty$; it decides no other instance.
+None directly. An observation of this page, not of the paper: taking
+$n_k=2^{a_k}$ for an increasing sequence of positive integers $a_k$,
+condition (3) holds because $2^{a_k}\ge2^k$, and (4) says that
+$\limsup_ka_k/t^k=\infty$ for every $t$. For such sequences Theorem 2 makes
+$\sum_k2^{-a_k}$ a Liouville number, hence transcendental. This covers only
+sequences that grow faster than every exponential along a subsequence.

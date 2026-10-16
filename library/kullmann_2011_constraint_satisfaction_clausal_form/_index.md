@@ -1,16 +1,20 @@
 ---
 name: kullmann_2011_constraint_satisfaction_clausal_form
-desc: >-
-  Kullmann's report on clausal constraint satisfaction with non-boolean
-  variables: matching lean kernels, autarkies and satisfiability in
-  polynomial time at bounded maximal deficiency, minimally unsatisfiable
-  clause-sets of deficiency 1, and the hermitian-defect bound.
+title: "Kullmann (2011): Constraint satisfaction problems in clausal form"
+desc: |
+  Kullmann's report on clausal constraint satisfaction with variables over
+  finite domains: matching lean kernels and autarkies, polynomial-time
+  satisfiability at bounded maximal deficiency, minimally unsatisfiable
+  clause-sets of deficiency 1, and the hermitian-defect bound. Possible
+  technique for the unsatisfiability kills of L347 (models of computation).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-06T00:03:55Z
 updated: 2026-10-08T18:28:39Z
 ---
 
-# kullmann_2011_constraint_satisfaction_clausal_form
+# Kullmann (2011): Constraint satisfaction problems in clausal form
 
 [[_index|..]]
 
@@ -113,9 +117,31 @@ definitions it uses; proofs followed for structure only. Result pages:
 [[kullmann_2011_constraint_satisfaction_clausal_form/theorem_2_5_5|Theorem 2.5.5]] (p. 72) and
 [[kullmann_2011_constraint_satisfaction_clausal_form/theorem_2_6_4|Theorem 2.6.4 with Corollary 2.6.5]] (p. 78).
 
-**Bears on.** None recorded: no Erdős problem page cites the report, and
-none of its results is stated about a numbered Erdős problem. It is method
-material for clause-set and set-system work.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result.
+[[../wiki/theory/models_computation/L347_automatic_certificate_kills/_index|L347]]
+kills small automatic descent certificates by unsatisfiability verdicts: for
+each machine size N it asks whether some complete N-state DFA meets a finite
+system of obligation constraints, and it extracts minimal unsatisfiable
+cores of obligations, each of which kills only a residue class of the
+exponent.
+The unknowns of such a system are a transition table whose entries range
+over the N states and a set of accepting states, finite-domain variables of
+the kind the report's generalised clause-sets take directly. The report's
+theory of minimally unsatisfiable clause-sets (the deficiency bound of
+[[kullmann_2011_constraint_satisfaction_clausal_form/corollary_1_9_9|Corollary 1.9.9]]
+and the deficiency-1 characterisation of
+[[kullmann_2011_constraint_satisfaction_clausal_form/theorem_2_5_5|Theorem 2.5.5]]),
+its autarkies and lean kernels, and the fixed-parameter satisfiability bound
+of
+[[kullmann_2011_constraint_satisfaction_clausal_form/theorem_2_3_5|Theorem 2.3.5]]
+are candidate tools for reading such cores, or for the fresh encoding that
+[[../wiki/research/models_computation/automatic_certificate_kills_l347/doors/n4_window_reverification/_index|the n4_window_reverification door]]
+asks for when it re-establishes the twelve N = 4 window verdicts. The corpus
+does not state L347's systems as clause-sets, its cores are sets of
+obligations rather than of clauses, and no result of the report decides a
+window point.

@@ -70,12 +70,3 @@ $\Sigma>0$, combining the two estimates gives $n\leq3r^2$.
 The [[adamczewski_2026_erdos126/two_copy_matching|two-copy
 matching]], displayed as (3) and (4) in the proof, which rests on Hall's
 marriage theorem.
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0126/_index|Problem 126]]: the
-  proposition is the abstract estimate that the
-  [[adamczewski_2026_erdos126/main_theorem|main theorem]]
-  applies to prime-power residue families to bound the size of a set by the
-  number of primes dividing its pair sums. On its own it says nothing about
-  integers.

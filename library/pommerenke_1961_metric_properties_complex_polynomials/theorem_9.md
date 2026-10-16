@@ -4,7 +4,7 @@ title: "Theorem 9: the lemniscate |f(z)| = 1 has length less than 74 n^2"
 desc: |
   The lemniscate |f(z)| = 1 of a monic polynomial of degree n has length
   less than 74 n^2, the first polynomial upper bound toward the length
-  question of Problem 114.
+  question of Problem 12a of the 1958 paper.
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T01:29:58Z
 ---
@@ -56,12 +56,3 @@ algebraic curve (Math. Ann. 10 (1876), 199--209, the paper's [7]), Bézout's
 theorem, and the perimeter bound $9.2$ for the convex hull of a continuum
 of capacity 1 from the author's Über die Kapazität ebener Kontinuen, Math.
 Ann. 139 (1959/60), 64--75, Theorem 5 (the paper's [10], not held).
-
-## Bears on
-
-- [[../wiki/problems/polynomials/E0114/_index|Problem 114]]: an upper bound only, the
-  first polynomial one; the problem's question, whether $z^n-1$ maximizes
-  the length, is neither answered nor narrowed by it. The later linear
-  bounds are recorded on
-  [[polynomials/eremenko_1999_length_lemniscates/_index|Eremenko and Hayman 1999]],
-  whose card names this bound as the one they improve.

@@ -1,14 +1,19 @@
 ---
 name: lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted
+title: "Lichtman (2022): Primes in arithmetic progressions to large moduli and shifted primes without large prime factors"
 desc: |
-  Proves there are infinitely many primes whose shift by a fixed integer has
-  no prime factor above the 0.2844 power of the prime.
+  Proves that for fixed nonzero a infinitely many primes p have p - a free of
+  prime factors above p^0.2844, from a mean value theorem for primes in
+  progressions to factored moduli up to x^(17/32). Context for the library's
+  primitive-root sources: the orders of 2 and 3 modulo p divide p - 1.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T15:50:52Z
 ---
 
-# lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted
+# Lichtman (2022): Primes in arithmetic progressions to large moduli and shifted primes without large prime factors
 
 [[_index|..]]
 
@@ -83,24 +88,28 @@ Result pages:
 [[lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/corollary_1_3|Corollary 1.3]] (p. 2) and
 [[lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/theorem_1_4|Theorem 1.4]] (p. 2).
 
-**Bears on.**
-
-- [[../wiki/problems/arithmetic_functions/E0821/_index|#821]]: the problem
-  asks whether, for every $\epsilon>0$, infinitely many $n$ have more than
-  $n^{1-\epsilon}$ solutions of $\varphi(m)=n$. Corollary 1.3 gives
-  infinitely many $n$ with at least $n^{0.7156}$ solutions, which answers
-  the question for every $\epsilon>0.2844$ and says nothing for smaller
-  $\epsilon$. The corpus's claim page
-  [[../wiki/problems/arithmetic_functions/E0821/claims/2022_11_14_lichtman|Lichtman 2022]]
-  extends this to $\epsilon=0.2844$ through Theorem 1.1, a step the paper
-  does not state.
-- [[../wiki/problems/integer_sequences/E1057/_index|#1057]]: the problem
-  asks whether the number $C(x)$ of Carmichael numbers up to $x$ is
-  $x^{1-o(1)}$. Corollary 1.2 gives $C(x)\ge x^{0.3389}$ for large $x$, a
-  lower bound with a fixed exponent that does not reach the question.
-
-Theorems 1.1 and 1.4 bear on these problems only through the two
-corollaries.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The multiplicative orders of 2
+and 3 modulo a prime p divide p - 1, so the factorization of p - 1 limits the
+orders that can occur, and the library's primitive-root sources work through
+it.
+[[openai_2026_primitive_roots_every_admissible_integer_base/_index|OpenAI (2026)]]
+finds primes with primitive root 2 among primes with p - 1 = crQ, Q a prime
+above x^0.9 and the prime factors of r in a fixed range, by a sieve and
+Bombieri–Vinogradov distribution, and
+[[korec_znam_1987_note_3x1/_index|Korec–Znám (1987)]] proves that residue
+classes modulo powers of an odd prime p are sufficient sets when 2 is a
+primitive root modulo p^2. With a = 1, Theorem 1.1 here gives the opposite
+regime, primes whose p - 1 has no prime factor above p^0.2844, and Theorem 1.4
+gives a level of distribution beyond x^(1/2) for moduli of a factored form;
+either is a possible technique for counting primes by the factorization of
+p - 1, nothing more. The primitive-roots preprint reproves two lemmas of
+[[openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/_index|a companion preprint on smooth shifted primes]],
+which claims, unverified, x^(1-o(1)) primes p with p - 1 free of prime
+factors above x^delta for every fixed delta > 0, beyond Theorem 1.1 here.
+The paper says nothing about multiplicative orders or primitive roots, and no
+claim or lead cites it.

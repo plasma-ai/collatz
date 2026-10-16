@@ -1,14 +1,20 @@
 ---
 name: erdos_1964_problems_results_diophantine_approximations
+title: "Erdős (1964): Problems and results on diophantine approximations"
 desc: |
-  A survey of Erdos's problems on discrepancy, uniform and well distribution,
-  and metric diophantine approximation, with many open questions.
+  Erdős's 1964 survey of problems on discrepancy, uniform and well
+  distribution of (n_k a), metric diophantine approximation (a
+  Duffin-Schaeffer special case announced), LeVeque's question and the
+  Hecke-Ostrowski converse, mostly posed rather than proved. Context for the
+  fractional parts of x (3/2)^n and the library's bounded-remainder sources.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-07T20:53:42Z
 ---
 
-# erdos_1964_problems_results_diophantine_approximations
+# Erdős (1964): Problems and results on diophantine approximations
 
 [[_index|..]]
 
@@ -39,11 +45,8 @@ Khintchine's monotonicity condition, Cassels's Σ-sequences, and Erdős's proof 
 the Duffin-Schaeffer conjecture in the case where e_q takes only the values 0
 and e (announced, proof unpublished), plus four further problems
 (Hecke-Ostrowski converse, the limit of S(N,A,c), an asymptotic distribution
-function for f(a,n), and LeVeque's uniform distribution mod a sequence). For
-problems 67, 987, 995, 996, 997 and 1000 the paper is the printed source of
-these questions on discrepancy, distribution and approximation. For problem 999
-it restates the Duffin-Schaeffer conjecture and announces the special case
-above.
+function for f(a,n), and LeVeque's uniform distribution mod a sequence). It
+restates the Duffin-Schaeffer conjecture and announces the special case above.
 
 The copy read for this card is a fourteen-page OmniPage scan of the
 article (printed pp. 52--65 are PDF pp. 1--14; printed p. $n$ is PDF
@@ -60,15 +63,14 @@ Compositio Mathematica", every other right reserved.
 
 Read status: claims checked for item 4 of Part IV (printed p. 62 = PDF
 p. 11) and the added in proof (printed p. 63 = PDF p. 12), read clause by
-clause on the page images for Problem 492; the other items are recorded from
-the digest and were not checked against the page images; the paper states
-problems and proves nothing consumed here.
+clause on the page images; the other items are recorded from the digest and
+were not checked against the page images; the paper states problems and proves
+nothing consumed here.
 
 Source: <https://users.renyi.hu/~p_erdos/Erdos.html>.
 
-For [[../wiki/problems/number_theory/E0492/_index|#492]], item 4 of Part IV, printed
-p. 62 (PDF p. 11, page image), the erdosproblems.com source key Er64b for the
-problem: "4. The following interesting problem is due to LeVeque: Let
+Item 4 of Part IV, printed p. 62 (PDF p. 11, page image): "4. The following
+interesting problem is due to LeVeque: Let
 $a_1<a_2<\ldots$ be an infinite sequence tending to infinity satisfying
 $a_{i+1}/a_i\to1$. Let $a_i\le x_n<a_{i+1}$. Put
 $y_n=\frac{x_n-a_i}{a_{i+1}-a_i}$, $0\le y_n<1$. We say that the sequence
@@ -82,16 +84,10 @@ Davenport, P. Erdös and W. J. LeVeque, On Weyl's criterion for uniform
 distribution, Michigan Math. Journal 10 (1963), 311--314; H. Davenport and
 W. J. LeVeque, Uniform distribution relative to a fixed sequence, ibid 10
 (1963), 315--319 and P. Erdös and H. Davenport, Publ. Math. Inst. Hung.
-Acad. (1963)." The item repeats the 1961 wording (Problem 492's other key),
-without an integrality condition on the $a_i$; claims checked for the
-passage, which states no result of its own.
-
-**Bears on.** [[../wiki/problems/discrepancy/E0067/_index|#67]],
-[[../wiki/problems/number_theory/E0492/_index|#492]],
-[[../wiki/problems/discrepancy/E0987/_index|#987]], [[../wiki/problems/discrepancy/E0989/_index|#989]],
-[[../wiki/problems/discrepancy/E0994/_index|#994]], [[../wiki/problems/discrepancy/E0995/_index|#995]],
-[[../wiki/problems/analysis/E0996/_index|#996]], [[../wiki/problems/discrepancy/E0997/_index|#997]],
-[[../wiki/problems/irrationality/E0999/_index|#999]], [[../wiki/problems/irrationality/E1000/_index|#1000]]
+Acad. (1963)." The item repeats the wording of item 31 of Part I of
+[[erdos_1961_unsolved_problems/_index|Erdős's 1961 problem list]], without an
+integrality condition on the $a_i$; claims checked for the passage, which
+states no result of its own.
 
 **Results.**
 
@@ -118,7 +114,24 @@ passage, which states no result of its own.
 
 [[erdos_1964_problems_results_diophantine_approximations/conjecture_p62]] records equation (24) on p. 61 and the explicitly printed endpoint converse on p. 62. The converse is false and is distinct from Kesten’s exact interval-length theorem. The historical statement is retained rather than silently rewritten.
 
-**Bears on.** [[../wiki/problems/irrationality/E0998/_index|#998]].
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only. Part II's metric results on (n_k a) (Weyl's
+theorem that for every integer sequence n_k the sequence (n_k a) is uniformly
+distributed for almost all a, the discrepancy bounds for almost all a, the
+lacunary case, and the question whether the limit (12) holds for the sequence
+[a^k] with real a > 1) are background for the fractional parts of x (3/2)^n in
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]].
+They fix an integer sequence and speak of almost every multiplier, while
+(3/2)^n is not an integer sequence and a Z-number would be one exceptional x,
+so no statement transfers. The Hecke-Ostrowski theorem and the endpoint
+converse on pp. 61-62
+([[erdos_1964_problems_results_diophantine_approximations/conjecture_p62|the endpoint conjecture]])
+pose the bounded-remainder question for {m alpha} that
+[[kesten_1966_bounded_remainder/_index|Kesten (1966)]] settles by the
+interval's length and
+[[dupain_sos_1980_one_sided_discrepancy_boundedness/_index|Dupain-Sós (1980)]]
+takes up for one-sided bounds; the survey proves nothing the corpus consumes.

@@ -1,15 +1,20 @@
 ---
 name: atkinson_1961_problem_erdos_szekeres
+title: "Atkinson (1961): On a problem of Erdős and Szekeres"
 desc: |
   Sharpens the Erdos-Szekeres upper bound on the least possible maximum over
   the unit circle of a product of factors 1 - z^{a_k}: its logarithm is at
-  most about the square root of n times log n.
+  most about the square root of n times log n, through a one-sided bound of
+  log|1 - e^{i theta}| by a weighted cosine sum. A possible technique for the
+  cosine and Dirichlet-kernel products of L568's digit-fiber count lead.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T16:43:12Z
 ---
 
-# atkinson_1961_problem_erdos_szekeres
+# Atkinson (1961): On a problem of Erdős and Szekeres
 
 [[_index|..]]
 
@@ -63,11 +68,6 @@ University Press" and no copyright line; the publisher's article page shows
 (https://www.cambridge.org/core/product/identifier/S0008439500050669/type/journal_article,
 read 2026-10-02), every other right reserved.
 
-**Bears on.** [[../wiki/problems/analysis/E0256/_index|#256]]: the problem
-asks to estimate f(n) and whether log f(n) >> n^c for some c > 0; inequality
-(5) gives log f(n) << n^{1/2} log n, so no c > 1/2 works; it does not decide
-the question for 0 < c <= 1/2.
-
 **Results.**
 
 - [[atkinson_1961_problem_erdos_szekeres/inequality_5|Inequality (5)]]
@@ -84,3 +84,27 @@ the question for 0 < c <= 1/2.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result.
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|L568's digit-fiber count lead]]
+writes the transform of its digit-restricted set as a product of cosine
+factors and, at its first level, as a product of Dirichlet kernels
+sin(pi 2^d x)/sin(pi x), and names the resonant frequencies, where such a
+product fails to be small, as the known difficulty of its estimate. The
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_corner_displacement/_index|corner-displacement door of L526]]
+records an unprobed "Ladder Riesz phase sums" row that would import phase
+estimates for a Riesz-product-like structure with frequencies 3^j 2^{K-1-j}.
+The moduli of the factors of such products are built from terms
+|1 - e^{i theta}|.
+[[atkinson_1961_problem_erdos_szekeres/lemma_1|Lemma 1]] bounds
+log|1 - e^{i theta}| above, for every theta not a multiple of 2 pi, by minus
+a partial cosine sum with weights (1 - m/M)^2/m plus M^{-2}(2M - 1) log 2, and
+[[atkinson_1961_problem_erdos_szekeres/lemma_2|Lemma 2]] adds these bounds
+over factors 1 - z^k with multiplicities c_k whenever some constant term
+makes the cosine polynomial with coefficients c_k non-negative, a bound on
+the maximum over theta. Both are one-sided upper bounds: they give no lower
+bound for a factor in a denominator, no estimate of a sum over frequencies
+along an orbit, and no control at the resonant frequencies. No claim or lead
+cites the source.

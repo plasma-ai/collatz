@@ -92,11 +92,7 @@ doi:10.1016/j.jcta.2007.09.002; the edition read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: no
-  statement about dissociated sets. The unimodular submatrix built in this
-  proof is what the proof of
-  [[ghorbani_et_al_2007_inclusion_matrices_chains/corollary_3|Corollary 3]]
-  uses, and the corpus's
-  [[../wiki/research/erdos_774/lemmas/moment_middle_layer|middle-layer determinant lemma]]
-  cites Corollary 3 with its proof for an index computation in a research
-  route on the problem.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_cycles/_index|The Conway–Lagarias boundary-group lead]]:
+  a possible technique for its Smith-form first test, as the
+  [[ghorbani_et_al_2007_inclusion_matrices_chains/_index|source card]]
+  explains; no lead or claim consumes the result.

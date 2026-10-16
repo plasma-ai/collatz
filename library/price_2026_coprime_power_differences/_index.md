@@ -1,29 +1,38 @@
 ---
 name: price_2026_coprime_power_differences
-title: Coprime Power Differences
+title: "Price (2026): Coprime Power Differences"
 desc: |
-  Public manuscript giving an eventual log-two upper bound for both
-  coprimality thresholds in Problem 820; the full elementary chain is recorded.
+  A public, unpublished manuscript proving log K(n) << tau(n) (log(n+2))^2
+  for the least k >= 2 with gcd(k^n - 1, 2^n - 1) = 1, and hence an eventual
+  bound exp(n^((log 2 + eps)/log log n)) for it and for H(n). Context beside
+  the gcd(2^n - 1, 3^n - 1) bounds of the cycle question's divisor lattice
+  and gcd-bound door.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-05T08:41:37Z
-updated: 2026-10-08T14:17:34Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# Coprime Power Differences
+# Price (2026): Coprime Power Differences
 
 [[_index|..]]
 
 [[price_2026_coprime_power_differences/corollary_1_2|corollary_1_2]]: The coprimality thresholds H(n) and K(n) are eventually below exp of
 n to the (log two plus epsilon) over log-log n for every positive epsilon.
 
-[[price_2026_coprime_power_differences/growth_constant|growth_constant]]: A positive lower bound and the finite upper bound give the requested
-common growth constant by a limit superior, without identifying its value.
+[[price_2026_coprime_power_differences/formal_source.json|formal_source.json]]: ...
+
+[[price_2026_coprime_power_differences/growth_constant|growth_constant]]: A positive lower bound and the finite upper bound give a common growth
+constant by a limit superior, without identifying its value.
 
 [[price_2026_coprime_power_differences/lemma_2_1|lemma_2_1]]: Truncated inclusion-exclusion finds a positive integer avoiding every
 forbidden class with logarithm controlled by the total local density.
 
 [[price_2026_coprime_power_differences/lemma_3_1|lemma_3_1]]: A direct prime-power product estimate gives the sharp log-two constant
 in the eventual upper bound for log tau(n).
+
+[[price_2026_coprime_power_differences/source_snapshot.json|source_snapshot.json]]: ...
 
 [[price_2026_coprime_power_differences/theorem_1_1|theorem_1_1]]: For every n at least two, the least coprime-partner base K(n) satisfies
 log K(n) at most an absolute constant times tau(n) log-squared(n+2).
@@ -32,7 +41,7 @@ log K(n) at most an absolute constant times tau(n) log-squared(n+2).
 
 *Coprime Power Differences*, a public manuscript whose author line reads
 **GPT 5.6 Sol Pro**, shared by **Liam Price** in a
-[partial proof claim for Erdős #820](https://www.erdosproblems.com/forum/thread/820/proof-claims#proof-claim-64),
+[partial proof claim](https://www.erdosproblems.com/forum/thread/820/proof-claims#proof-claim-64),
 submitted 16 July 2026 at 18:02:16 as displayed by erdosproblems.com. Price's
 claim attributes the mathematical work to GPT 5.6 Sol Pro and the formalization
 to Claude Fable 5. The manuscript itself has no date or version number.
@@ -42,9 +51,9 @@ manuscript](https://www.overleaf.com/read/kvjrzdkwkgkx#010e4a) was accessed 5
 September 2026. The copy read for this card is a four-page PDF typeset locally
 from its unchanged downloaded `main.tex`, using pdfLaTeX with shell escape
 disabled and two passes to resolve references. It is a source snapshot, not a
-publisher PDF or an attested public build. Its origin is recorded in
-[source_snapshot.json](source_snapshot.json); the text is not held. No notice is
-printed on the four pages of the locally typeset file; the hosting service's
+publisher PDF or an attested public build. Neither the typeset file nor its
+origin record is held, and the text is not held. No notice is printed on the
+four pages of the locally typeset file; the hosting service's
 terms (https://www.overleaf.com/legal, read 2026-10-02) say "We don't claim any
 ownership of your stuff" and grant readers of a shared project no license; the
 term is unstated.
@@ -90,7 +99,7 @@ is not a result of the manuscript: it combines Corollary 1.2 with a separate
 lower bound for $H(n)$. The
 [[erdos_1974_remarks_problems_number_theory/equation_3|original lower-bound mechanism]]
 and the
-[[bugeaud_corvaja_zannier_2003_gcd_upper_bound/theorem|BCZ fixed-base gcd estimate]]
+[[bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|BCZ fixed-base gcd estimate]]
 have different conclusions.
 
 **Read status.** Claims checked: Theorem 1.1, Corollary 1.2, Lemma 2.1 and
@@ -100,20 +109,20 @@ result pages; no independent review of them is recorded.
 
 ## Public claim and formal evidence
 
-The claim's summary presents it as answering the upper-bound question, and
-erdosproblems.com explicitly does not certify submitted claims. The two visible
-claim comments were also retrieved on 5 September 2026. One, by Price on 16
-July, links the proposed Lean source; the other, by account `rickyc` on 17 July,
-reports that GPT Sol independently suggested the same result. That comment is
-not a mathematical referee report or formal verification record. No publication
-or broader community acceptance is established by these materials.
+The claim's summary presents it as answering the upper-bound question for
+$H(n)$, and erdosproblems.com explicitly does not certify submitted claims. The
+two visible claim comments were also retrieved on 5 September 2026. One, by
+Price on 16 July, links the proposed Lean source; the other, by account
+`rickyc` on 17 July, reports that GPT Sol independently suggested the same
+result. That comment is not a mathematical referee report or formal
+verification record. No publication or broader community acceptance is
+established by these materials.
 
 The proposed formalization is encoded in a public Lean playground link in
 [Price's comment](https://www.erdosproblems.com/forum/thread/proof-claim:2e58a1390acd4e6b89490b881ad2c77a#post-7756).
-The original link and its exactly decoded source are preserved in
-[formal_source.json](formal_source.json). Its selected playground project
-is `mathlib-v4.28.0`. Decoding was checked by exact recompression, allowing only
-Base64 padding differences.
+The library does not hold the link's decoded source. Its selected playground
+project is `mathlib-v4.28.0`. Decoding was checked by exact recompression,
+allowing only Base64 padding differences.
 
 The source defines $K$ as a minimum over bases at least two and $H$ as a
 minimum over $b\ge3$ with a partner $2\le a<b$. It names eventual theorems
@@ -126,16 +135,21 @@ identity between the manuscript and the longer formal source: for example,
 the divisor lemma is numbered 3.1 in this manuscript snapshot but 3.2 in the
 formal source's comments.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0820/_index|#820]]:
-Corollary 1.2 is an eventual upper bound of the shape the problem asks for,
-with $c=\log2$, for $H(n)$ and for the least $k\ge2$ with
-$\gcd(k^n-1,2^n-1)=1$. It gives no lower bound, and nothing here bears on
-whether $H(n)=3$ infinitely often. The manuscript's standing is recorded on
-the problem's claim page.
-
-[[../wiki/problems/integer_sequences/E0770/_index|#770]] concerns the
-collective threshold $h(n)$ and shares the setting of power differences;
-no result of this manuscript bears on it.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. Since $K(n)>2$, $K(n)=3$ exactly
+when $\gcd(2^n-1,3^n-1)=1$, the gcd the cycle question studies at the pair
+$(2,3)$, and the manuscript states (p. 1) that it does not address whether
+$H(n)=3$, the same condition, holds infinitely often. A prime $p$ dividing that
+gcd has $\operatorname{lcm}(\operatorname{ord}_p2,\operatorname{ord}_p3)$
+dividing $n$, and that lcm is the index of the lattice of
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73, the cycle area's divisor-lattice structure]].
+The manuscript's bound concerns how far past $k=3$ a coprime partner of
+$2^n-1$ can lie, not the size of $\gcd(2^n-1,3^n-1)$, which the
+[[bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|Bugeaud–Corvaja–Zannier bound]]
+controls, nor the gcd of a cycle numerator with $2^A-3^K$ that
+[[../wiki/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|L372's gcd-upper-bound door]]
+needs. It is unpublished and unreviewed. No claim or lead cites the source.

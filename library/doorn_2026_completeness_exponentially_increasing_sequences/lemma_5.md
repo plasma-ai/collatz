@@ -43,12 +43,3 @@ represents every $m\ge X$ (p. 4).
 ## Dependencies
 
 [[doorn_2026_completeness_exponentially_increasing_sequences/lemma_4|Lemma 4]].
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0349/_index|Problem 349]]: the finite certificate of completeness below $\varphi$; the paper
-  applies it in [[doorn_2026_completeness_exponentially_increasing_sequences/proposition_7|Proposition 7]],
-  [[doorn_2026_completeness_exponentially_increasing_sequences/proposition_8|Proposition 8]] and
-  [[doorn_2026_completeness_exponentially_increasing_sequences/proposition_9|Proposition 9]], and its computer search (Section 4)
-  certifies a region only where the search finds $r$ and $X$. The lemma
-  decides no pair until such $r$ and $X$ are exhibited.

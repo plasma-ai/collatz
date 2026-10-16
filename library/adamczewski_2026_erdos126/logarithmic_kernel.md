@@ -56,11 +56,3 @@ The power series of $\log(1-t)$ for $|t|<1$.
 **Used by.**
 [[adamczewski_2026_erdos126/main_theorem|The main
 theorem]], with $x_i=a_i$.
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0126/_index|Problem 126]]: the
-  lemma supplies the conditional negativity that the
-  [[adamczewski_2026_erdos126/main_theorem|main theorem]]
-  needs to apply Proposition 1; it bears on the problem only through that
-  theorem.

@@ -1,22 +1,26 @@
 ---
 name: zudilin_2002_irrationality_measure_q_analogue_zeta_2
+title: "Zudilin (2002): On the irrationality measure for a q-analogue of ζ(2)"
 desc: |
-  Proves that the q-analog zeta_q(2), the sum of sigma(n) q^n, is
-  irrational with irrationality measure at most 4.0787 whenever 1/q is an
-  integer other than 0 and plus or minus 1; at 1/q = 2 a further proof for the
-  divisor-sum series of problem 250.
+  Proves that the q-analog zeta_q(2), the sum of sigma(n) q^n, is irrational
+  with irrationality measure at most 4.0787 whenever 1/q is an integer other
+  than 0 and plus or minus 1, by a q-analog of the Rhin-Viola group-structure
+  method. Context, beside Zudilin's 2005 Tschakaloff note, for the q-series
+  approximants the 2-adic tower leads transpose at the Collatz pair (3, 2).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T07:45:00Z
-updated: 2026-10-08T15:17:28Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# zudilin_2002_irrationality_measure_q_analogue_zeta_2
+# Zudilin (2002): On the irrationality measure for a q-analogue of ζ(2)
 
 [[_index|..]]
 
 [[zudilin_2002_irrationality_measure_q_analogue_zeta_2/theorem|theorem]]: States that for q the reciprocal of an integer other than 0 and plus or
 minus 1 the number zeta_q(2) is irrational and its irrationality measure
-is at most 4.07869374...; at 1/q = 2 this is the series of problem 250.
+is at most 4.07869374...; at 1/q = 2 this is the sum of sigma(n)/2^n.
 
 ***
 
@@ -79,15 +83,29 @@ and [4] is Nesterenko, Mat. Sb. 187:9 (1996), 65--96
 
 The theorem's statement was read on the page image and is recorded with
 its specialization to $p=2$; the proof was not read. Relied on as a
-refereed publication. It gives a proof of the irrationality of the
-problem's number later than Duverney 1995 and Nesterenko 1996, together with
-a Liouville-type irrationality measure, which the paper (p. 1152) sets against
-the weaker estimate it attributes to Nesterenko's Theorem 2 in [5].
-
-**Bears on.** [[../wiki/problems/irrationality/E0250/_index|#250]]: at $p=2$ the theorem
-proves the problem's number $\sum_{n\ge1}\sigma(n)/2^n$ irrational, with
-irrationality measure at most $4.07869374\ldots$; the paper (p. 1151)
-credits the irrationality to Duverney [3] before it.
+refereed publication. It gives a proof of the irrationality of
+$\sum_{n\ge1}\sigma(n)/2^n$ later than Duverney 1995 and Nesterenko 1996,
+together with a Liouville-type irrationality measure, which the paper (p. 1152)
+sets against the weaker estimate it attributes to Nesterenko's Theorem 2 in
+[5].
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The corpus reads q-series irrationality measures as possible
+seeds for the 2-adic tower:
+[[../wiki/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|the 2-adic Tschakaloff transposition lead]]
+transposes the integer forms of
+[[zudilin_2005_tschakaloff_irrationality/_index|Zudilin's (2005) Tschakaloff note]]
+to Q_2 at the Collatz pair (3, 2), and
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|the q-difference window lead]]
+records which published q-series windows reach that pair. This paper is a
+further q-series irrationality measure by Zudilin, through a q-analog of the
+Rhin-Viola group structure rather than the Tschakaloff approximants, and it
+is context and a possible technique, not a consumed result: its theorem is
+Archimedean and covers only q = 1/p with p an integer, an integer base like
+that of the linear-exponent class the window lead records, while the leads
+need the rational base q = 3/2. Nothing in the corpus reads its construction.
+No lead consumes it.

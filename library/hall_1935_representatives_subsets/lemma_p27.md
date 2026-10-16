@@ -112,9 +112,3 @@ The source expressly permits $\rho=0$ on p. 27.
 
 **Used by.**
 [[hall_1935_representatives_subsets/theorem_1|Theorem 1]].
-
-**Bears on.** No problem directly. The lemma is a step of Hall's
-proof of [[hall_1935_representatives_subsets/theorem_1|Theorem 1]],
-the result that
-[[adamczewski_2026_erdos126/two_copy_matching|the two-copy matching argument]]
-for [[../wiki/problems/arithmetic_functions/E0126/_index|Problem 126]] cites.

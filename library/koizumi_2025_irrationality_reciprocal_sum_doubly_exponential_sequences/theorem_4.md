@@ -4,7 +4,7 @@ title: "Theorem 4: the floor of alpha^{2^n} is a Type 2 irrationality sequence f
 desc: |
   For all real alpha > 1 outside a countable set, every sequence of positive
   integers asymptotic to alpha^{2^n} has irrational reciprocal sum; the base
-  alpha = 2 of Problem 263 is not decided.
+  alpha = 2 is not decided.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -60,11 +60,8 @@ of the same paper.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0263/_index|Problem 263]]: the first
-  question asks whether $a_n=2^{2^n}$ has the property of the statement;
-  the theorem gives it for all $\alpha>1$ outside a countable set and does
-  not say whether $\alpha=2$ is in that set. The paper's
-  [[koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences/remark_22|Remark 22]]
-  derives $\alpha=2$ from an affirmative answer to its Question 5.
-  The second question, on the growth $a_n^{1/n}\to\infty$, is not
-  addressed.
+Context for
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+and for open termination questions, as the
+[[koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences/_index|source card]]
+states.

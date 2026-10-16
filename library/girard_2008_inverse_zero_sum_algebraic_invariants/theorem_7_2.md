@@ -57,4 +57,7 @@ pages are those of the edition named on the
 
 ## Bears on
 
-No Erdős problem: the paper mentions none, and no problem page cites it.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|The p-adic depth wall's Theorem 7]]:
+  a possible technique for its subset-sum covering, as the
+  [[girard_2008_inverse_zero_sum_algebraic_invariants/_index|source card]]
+  explains.

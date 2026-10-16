@@ -78,10 +78,8 @@ proof for its structure.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]: the
-  estimate from which
-  [[bourgain_chang_2009_sum_product_theorems_algebraic_number_fields/theorem_11|Theorem 11]]
-  derives its sumset lower bound. It bounds additive energies under a
-  small-doubling hypothesis on the product set, with a loss
-  $N^\tau K^{\Lambda(d,q,\tau)}$ that depends on the degree bound $d$; on its
-  own it does not answer the problem.
+- [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion/_index|The two-base repulsion sketch-map]]:
+  context only, as the S-unit-driven step of the paper's sum-product
+  argument that the
+  [[bourgain_chang_2009_sum_product_theorems_algebraic_number_fields/_index|source card]]
+  describes; no lead or claim consumes the proposition.

@@ -24,11 +24,6 @@ $$
 $$
 
 are all distinct. He immediately says that he has not been able to prove this.
-This is the direct historical source for the conjectural target now recorded
-as [[../wiki/problems/arithmetic_functions/E1004/_index|Problem 1004]]. The current problem
-page uses the usual integer-length formulation with $1\leq k\leq(\log x)^c$;
-this page preserves the source's strict displayed index rather than silently
-normalizing it.
 
 ## Announced partial theorem
 
@@ -55,8 +50,6 @@ proved statement.
 forthcoming Erdős--Pomerance--Sárközy paper, so this page records the direct
 statement and its logical direction but claims no proof transcription or
 independent proof verification.
-
-**Bears on.** [[../wiki/problems/arithmetic_functions/E1004/_index|#1004]].
 
 **Living verification.** Needs review. The two claims and their locator were
 checked visually against physical p. 3 / printed p. 67 of the selected scan.

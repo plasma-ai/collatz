@@ -57,10 +57,8 @@ statements and structure only.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: for
-  finite simple groups the theorem answers the problem's question in the
-  negative: no finite simple group is exactly covered by two or more cosets
-  of pairwise different sizes. Its infinite case concerns indices: an
-  infinite simple group has no partition into finitely many, at least two,
-  cosets of proper subgroups at all. The theorem concerns simple groups only
-  and does not settle the problem for arbitrary groups.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context only, the general form of the residue-class partitions of Z that
+  class transposition groups act on, as the
+  [[garonzi_margolis_2025_herzog_schonheim_conjecture_simple_symmetric_groups/_index|source card]]
+  says.

@@ -3,7 +3,7 @@ name: dusart_2010_estimates_some_functions_over_primes_without_r_h/proposition_5
 title: "Proposition 5.1 (p. 4): theta(x) - x < x/36260 for every x > 0"
 desc: |
   Dusart's one-sided bound for the Chebyshev function theta, valid for every
-  positive x; Wang and Crapis import it for Problem 690.
+  positive x.
 created: 2026-10-08T16:09:39Z
 updated: 2026-10-08T16:09:39Z
 ---
@@ -43,7 +43,7 @@ Table 6.3 (p. 15) at $b=28$.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0690/_index|Problem 690]]:
-  [[arithmetic_functions/wang_crapis_2026_complete_answer_erdos_problem_690/lemma_4_1|Wang–Crapis, Lemma 4.1]]
-  imports this bound, as the first half of its item 2, among the external
-  premises of the pending Wang–Crapis claim for every $k\ge4$.
+- [[../wiki/theory/g0_cycles/_index|The cycle area]]: a possible source of
+  explicit constants for its prime counts, as the
+  [[dusart_2010_estimates_some_functions_over_primes_without_r_h/_index|source card]]
+  explains; not consumed.

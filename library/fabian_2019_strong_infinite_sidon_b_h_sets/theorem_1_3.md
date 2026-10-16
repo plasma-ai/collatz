@@ -69,9 +69,7 @@ None in the corpus; Proposition 3.1 of the same paper.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0041/_index|Problem 41]]: at $h=3$ and
-  $\alpha=0$ the theorem gives only $S(n)\le c\,n^{1/3}$ for the paper's
-  $B_3$ sets, the order the problem asks to beat in the lower limit; it does
-  not show that the lower limit of $S(n)/n^{1/3}$ is $0$. The paper's
-  Question 5.1 (p. 14) asks for that strengthening. The paper does not
-  mention the problem.
+The pigeonhole count of Proposition 3.1 is the step the
+[[fabian_2019_strong_infinite_sidon_b_h_sets/_index|source card]]
+compares with the window count of L526's
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|theta-phase certificate lead]].

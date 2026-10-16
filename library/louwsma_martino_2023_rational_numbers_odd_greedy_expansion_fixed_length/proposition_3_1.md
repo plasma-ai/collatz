@@ -68,10 +68,8 @@ named on the
 
 ## Bears on
 
-- [[../wiki/problems/unit_fractions/E0282/_index|Problem 282]]: on
-  $(0,1)$ the paper's algorithm is the problem's greedy step with $A$ the odd
-  numbers, repeated denominators allowed, and the paper notes that below $2/3$
-  the conventions that forbid repetition make the same choices (p. 2). The
-  criterion decides whether a given odd list is the complete, terminating run
-  of that algorithm on its sum. It says nothing on whether every run
-  terminates, which the paper records as an open problem (p. 1).
+- [[../wiki/problems/collatz/collatz_conjecture/_index|The Collatz conjecture]]:
+  an analogue only, as the
+  [[louwsma_martino_2023_rational_numbers_odd_greedy_expansion_fixed_length/_index|source card]]
+  explains; the result describes terminating runs and does not show that
+  every run terminates.

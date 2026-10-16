@@ -3,8 +3,7 @@ name: erdos_1934_theorem_sylvester_schur/theorem
 title: "Theorem (Sylvester–Schur): a block of k consecutive integers above k has a prime factor greater than k"
 desc: |
   The Sylvester–Schur theorem as Erdős states and reproves it in 1934, with
-  its binomial-coefficient form; in the notation of Problem 961 it is the
-  bound f(k) at most k.
+  its binomial-coefficient form.
 created: 2026-09-18T11:05:00Z
 updated: 2026-10-08T14:17:34Z
 ---
@@ -21,10 +20,6 @@ paper credits the theorem to Sylvester, who first stated and proved it in 1892
 1929 (Sitzungsber. Preuss. Akad. Wiss., Phys.-Math. Kl. 23). Printed p. 283
 restates it: "If $n\ge2k$, then $\binom nk$ contains a prime divisor greater
 than $k$."
-
-In the notation of Problem 961, where $f(k)$ is the least $n$ such that every
-set of $n$ consecutive integers greater than $k$ contains an integer
-divisible by a prime greater than $k$, the theorem is $f(k)\le k$.
 
 **Source.** P. Erdős, *A theorem of Sylvester and Schur*, J. London Math.
 Soc. 9 (1934), no. 4, 282--288, DOI 10.1112/jlms/s1-9.4.282 (Crossref
@@ -73,18 +68,8 @@ Chebyshev's theorem.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0961/_index|Problem 961]]: the
-  theorem, applied to the block $u+1,\ldots,u+k$ with $u\ge k$, is the
-  classical upper bound $f(k)\le k$; the problem asks for the order of
-  $f(k)$, on which the paper says nothing further.
-- [[../wiki/problems/factorials_binomials/E0683/_index|Problem 683]]: the
-  binomial form on p. 283 gives $P(\binom nk)>k$ for $n\ge2k$. Applied to
-  $\binom n{n-k}=\binom nk$, it gives $P(\binom nk)\ge n-k+1$ for
-  $n/2\le k\le n-1$, which is the problem's inequality there for every
-  $c$. For $k\le n/2$ it gives only $P(\binom nk)>k$, where the problem asks
-  for $\min(n-k+1,k^{1+c})$; the paper says nothing about a power of $k$.
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: for
-  $1\le i<j\le N/2$ the binomial form gives a prime greater than $i$ dividing
-  $\binom Ni$ and, separately, a prime greater than $j$ dividing $\binom Nj$;
-  it gives no prime dividing both, while the problem asks for a prime
-  $p\ge i$ dividing both.
+- [[../wiki/theory/g0_cycles/L238_wedge_census_pin/_index|L238]]: context
+  only; the case $n=k+1$ is Bertrand's postulate, which L238's proof imports
+  classically; the
+  [[erdos_1934_theorem_sylvester_schur/_index|source card]]
+  states the fit.

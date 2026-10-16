@@ -35,7 +35,7 @@ has $c_N(u)\ne c_N(v)$. The equalities on $K$ give $c(u)\ne c(v)$.
 Every edge is therefore properly colored by $c$, which proves the
 assertion.
 
-## Consequences used for the cycle problems
+## Finite-subgraph consequences
 
 If $G$ has no coloring with finitely many colors, then for every
 positive integer $k$ it has a finite subgraph not $k$-colorable;
@@ -54,16 +54,10 @@ If some vertex had at most $r-2$ neighbors, an $(r-1)$-coloring of
 its deletion could be extended to it using a missing neighbor color,
 a contradiction. Such $F$ is connected: otherwise the component of
 largest chromatic number would be a smaller qualifying induced subgraph.
-This explains the finite connected subgraphs and minimum-degree
-reduction in the erdosproblems.com discussion of #63.
 
 **Method relationship.** Compactness supplies the finite instances to
-which quantitative extremal theorems can be applied. For
-[[../wiki/problems/graph_coloring/E0057/_index|#57]] the quantities forced to grow are
-finite reciprocal subsums; for [[../wiki/problems/graph_coloring/E0063/_index|#63]]
-they are endpoints of even-cycle intervals. The theorem says nothing
-about the size of a smallest finite witness, the separate issue in
-[[../wiki/problems/graph_coloring/E0110/_index|#110]].
+which quantitative extremal theorems can be applied. The theorem says
+nothing about the size of a smallest finite witness.
 
 **Other proofs.** On p. 371 the authors acknowledge an earlier
 simplification by Szekeres and a topological proof indicated by Rabson
@@ -71,7 +65,3 @@ and A. Stone, but explicitly omit both arguments. The reproduced proof
 is their published Rado reduction. Rado's principle itself has an
 accessible existing Mathlib proof by compactness, linked on its result
 page; no unprovided historical proof is attributed to those authors here.
-
-**Bears on.** [[../wiki/problems/graph_coloring/E0057/_index|#57]],
-[[../wiki/problems/graph_coloring/E0063/_index|#63]],
-[[../wiki/problems/graph_coloring/E0110/_index|#110]].

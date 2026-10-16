@@ -87,20 +87,13 @@ such $M$ have density zero.
 
 ## Dependencies
 
-Erdős and Odlyzko (J. Number Theory 11 (1979), 257-263), Lemmas 1 and 2,
-quoted as Lemmas 3 and 5; see the
-[[covering_systems/erdos_odlyzko_1979_density_odd_integers_form_p_1_2_n_related_questions/_index|Erdős-Odlyzko card]].
+Erdős and Odlyzko, *On the density of odd integers of the form $(p-1)2^{-n}$
+and related questions* (J. Number Theory 11 (1979), 257-263), Lemmas 1 and 2,
+quoted as Lemmas 3 and 5; the library does not hold that paper.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]: taking $m=2Q$
-  with $Q>1$ odd and $s=K$ odd, every $K2^n+1$ with $n\ge1$ is divisible by
-  some prime factor of $Q$ exactly when no $n$ with
-  $1\le n\le\operatorname{ord}_Q(2)$ has $\gcd(K2^n+1,Q)=1$, which is the
-  hypothesis of (b). So $K$ has a finite
-  covering set exactly when the hypothesis of (b) holds for $(2Q,K)$ for some
-  odd $Q>1$ (this reformulation is elementary and is this page's observation,
-  not the paper's). The Theorem concerns whole progressions: (a) gives prime
-  terms for a positive lower density of members of the class of $K$ modulo
-  $2Q$, not for $K$ itself, and the covering systems of (b) are finite. It does
-  not decide whether a Sierpiński number without a finite covering set exists.
+Context for the order-of-2 arguments of
+[[../wiki/theory/g0_cycles/_index|the cycle chapter]], through part (b); the
+[[sun_fang_2008_density_integers_form_p_1_2_n_arithmetic_progressions/_index|source card]]
+states the tie.

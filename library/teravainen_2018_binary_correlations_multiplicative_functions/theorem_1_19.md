@@ -54,10 +54,3 @@ bound for the ordinary average, as at the end of the proof of Theorem 1.11.
 [[teravainen_2018_binary_correlations_multiplicative_functions/theorem_1_11|Theorem 1.11]]
 and its proof, and through it
 [[teravainen_2018_binary_correlations_multiplicative_functions/theorem_1_4|Theorem 1.4]].
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0928/_index|Problem 928]]: the
-  theorem bounds below the lower asymptotic density of sets of $n$ with
-  $P^+(n)$ and $P^+(n+1)$ in prescribed ranges of powers of $n$; it does
-  not show that any such density exists, which is what the problem asks.

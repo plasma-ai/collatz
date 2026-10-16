@@ -69,10 +69,7 @@ paper's [8], Theorem 2.10 and Eq. (2.6)).
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0475/_index|Problem 475]]: an
-  input to the medium range of the problem; through
-  [[pham_2026_graham_s_rearrangement_conjecture/corollary_1_4|Corollary 1.4]]
-  and the chain version Corollary 4.2 (p. 13) it bounds the bad events in
-  the proof of
-  [[pham_2026_graham_s_rearrangement_conjecture/theorem_1_2|Theorem 1.2]].
-  The theorem says nothing about orderings on its own.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|padic_depth_wall]]:
+  context only, a possible technique for counting the carries in one residue
+  class modulo a prime dividing $2^A-3^K$, as the
+  [[pham_2026_graham_s_rearrangement_conjecture/_index|source card]] says.

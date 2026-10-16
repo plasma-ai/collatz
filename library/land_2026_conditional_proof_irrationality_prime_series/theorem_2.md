@@ -49,19 +49,19 @@ $$
 $$
 
 The paper calls this "the following large-$x$ form of Kuperberg's
-published conjecture [1, Conjecture 1.3]"; Kuperberg's own wording is on
-[[primes/kuperberg_2023_sums_singular_series_large_sets_tail/conjecture_1_3|its page]].
+published conjecture [1, Conjecture 1.3]"; Kuperberg's own wording is in
+V. Kuperberg (2023), *Sums of singular series with large sets and the tail of
+the distribution of primes*.
 
 ## Statement (p. 2)
 
 "Theorem 2. Assume Conjecture 1. Then
 $\sum_{n=1}^{\infty}p_n/2^n\notin\mathbb Q$."
 
-Here $2=p_1<p_2<\cdots$ are the primes, so the series is erdosproblems.com's
-constant $S$ of Problem 251. Besides Conjecture 1, the paper's display (2)
-lists the outside estimates it relies on: $p_n\ll n\log(2n)$ and
-$\pi(x)\ll x/\log x$ (Chebyshev), and $\prod_{p\le y}(1-1/p)\asymp1/\log y$
-for $y\ge3$ (Mertens).
+Here $2=p_1<p_2<\cdots$ are the primes, and the series is written $S$ below.
+Besides Conjecture 1, the paper's display (2) lists the outside estimates it
+relies on: $p_n\ll n\log(2n)$ and $\pi(x)\ll x/\log x$ (Chebyshev), and
+$\prod_{p\le y}(1-1/p)\asymp1/\log y$ for $y\ge3$ (Mertens).
 
 ## Claimed proof, as the paper presents it
 
@@ -139,5 +139,9 @@ common relative error over the tuple families, and the ranges in
 Proposition 6; none of this was done here, and none of it bears on the
 truth of the conjecture assumed.
 
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]], as a claimed
-conditional result under an unproved conjecture.
+**Bears on.**
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/hop_cancellation_chain/_index|the hop-cancellation lead]],
+as context only: step 1's lattice argument on the tails parallels its
+seed-tail analysis, as the
+[[land_2026_conditional_proof_irrationality_prime_series/_index|source card]]
+says.

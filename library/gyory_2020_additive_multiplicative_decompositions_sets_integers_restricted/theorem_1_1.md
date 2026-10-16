@@ -79,8 +79,5 @@ page numbering are named on the
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E1146/_index|Problem 1146]]: adjacent
-  context only. The problem's set $\{2^m3^n\}$ has a fixed smoothness bound,
-  while the theorem needs $y(n)\to\infty$, so it does not cover that set; and
-  additive primitivity is a different property from being an essential
-  component, the property the problem asks about.
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/smooth_support_exclusion/_index|The smooth-support exclusion lead on L580]],
+as context and a possible technique only, as the source card states.

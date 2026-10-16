@@ -1,15 +1,20 @@
 ---
 name: graham_1964_fibonacci_like_sequence_composite_numbers
+title: "Graham (1964): A Fibonacci-like sequence of composite numbers"
 desc: |
-  Exhibits two relatively prime 34-digit integers whose Fibonacci-like
-  sequence is claimed to have no prime term, by choosing them so that a
-  covering set of eighteen primes divides every term.
+  Graham picks coprime initial values by the Chinese remainder theorem so
+  that eighteen primes, whose rank-of-apparition progressions cover the
+  integers, divide every term of a Fibonacci-like sequence; the printed pair
+  fails the congruence at 1087. A covering-set pattern for forced prime
+  divisors, beside the cycle area's divisor lattice of 2^n - 3^k.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-17T10:55:00Z
 updated: 2026-10-08T14:33:26Z
 ---
 
-# graham_1964_fibonacci_like_sequence_composite_numbers
+# Graham (1964): A Fibonacci-like sequence of composite numbers
 
 [[_index|..]]
 
@@ -99,12 +104,24 @@ Whether the terms in that class are composite was not examined. Nothing here is 
 (unnumbered, pp. 322--324): the coprime pair $M,N$ and the covering
 construction behind it, with the failure of the printed pair at $1087$.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0276/_index|#276]], as a
-covering construction of the kind the problem's second condition excludes:
-Graham's $M,N$ are relatively prime and every term of $S(M,N)$ is meant to
-be divisible by one of eighteen fixed primes; if it were, the product of
-those primes would have a common factor with every term, so the sequence
-would not answer the problem even if the printed numbers worked as stated.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The cycle area's divisor-lattice wall in the
+[[../wiki/theory/g0_cycles/_index|G0 cycles chapter]] studies which primes
+divide the cycle denominators $2^n-3^k$:
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]] makes
+divisibility by a prime $p$ a rank-2 lattice condition on $(n,k)$, and
+[[../wiki/theory/g0_cycles/L76_ray_padic_rigidity/_index|L76]] has a fixed prime
+appear along a ray exactly at the multiples of its rank of apparition. Graham's
+note shows how such periodic divisibility becomes an obstruction: each prime
+divides the terms in one arithmetic progression of indices, set by its rank of
+apparition, and a finite covering of the integers by those progressions forces a
+divisor from a fixed finite set on every term. It is context and a possible
+technique, not a consumed result. Its freedom to place each prime's progression
+by choosing the initial values has no counterpart in the fixed family $2^n-3^k$,
+whose hit classes L73 and L76 determine, and the note says nothing about that
+family; the printed pair also fails the congruence at $1087$, as the main
+result's page records.

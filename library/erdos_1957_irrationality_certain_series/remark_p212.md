@@ -50,17 +50,8 @@ and $\sum 1/t^{n+p_n}$, $p_n$ the greatest prime factor of $n$, since the
 analogue of (1) with $\varphi$, $\sigma$ or the greatest prime factor in
 place of $d$ is false.
 
-## Relation to Bloom's catalog
+## Relation to Theorem 1
 
-Problem 249 asks the first question for $t=2$, Problem 250 the second and
-Problem 69 the third ($\nu=\omega$). The paper poses them for every integer
-base $t>1$; Bloom's catalog fixes $t=2$, and the all-base statement is a
-variant of each problem, not the problem. Theorem 1 of the same paper
-settles the exponent variants $\sum 1/t^{\varphi(n)}$ and
-$\sum 1/t^{\sigma(n)}$, which are different series and say nothing about
-Problems 249 and 250.
-
-**Bears on.** [[../wiki/problems/irrationality/E0249/_index|#249]],
-[[../wiki/problems/irrationality/E0250/_index|#250]] and
-[[../wiki/problems/irrationality/E0069/_index|#69]], as a 1957 restatement of each
-question; the paper records no progress on any of them.
+Theorem 1 of the same paper settles the exponent variants
+$\sum 1/t^{\varphi(n)}$ and $\sum 1/t^{\sigma(n)}$, which are different
+series and say nothing about the first two series above.

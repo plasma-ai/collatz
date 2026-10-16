@@ -45,10 +45,3 @@ None in the paper.
 
 H. Balakran, On the values of $n$ which make $(2n)!/(n+1)!(n+1)!$ an
 integer, J. Indian Math. Soc. 18 (1929), 97--100 (the paper's [1]).
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0727/_index|Problem 727]]: the
-  problem asks, for each $k\ge2$, whether $(n+k)!^2\mid(2n)!$ for
-  infinitely many $n$, which is this conjecture for $k\ge2$. The paper
-  records that it could not prove the case $k=2$, and proves no case.

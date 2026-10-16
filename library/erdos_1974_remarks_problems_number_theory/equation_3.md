@@ -33,9 +33,10 @@ $$
 H(n)^2>\prod_{p\in\mathcal P(n)}p.
 $$
 
-**External input.** [[integer_sequences/prachar_1955_divisors_form_prime_minus_one/satz_2|Prachar's Satz 2]]
-gives a constant $c_0>0$ and infinitely many $n$ for which the number of
-*odd* primes $p$ with $p-1\mid n$ exceeds
+**External input.** Prachar's Satz 2 (K. Prachar, *Über die Anzahl der Teiler
+einer natürlichen Zahl, welche die Form p−1 haben*, 1955) gives a constant
+$c_0>0$ and infinitely many $n$ for which the number of *odd* primes $p$ with
+$p-1\mid n$ exceeds
 
 $$
 \exp\!\left(c_0\frac{\log n}{(\log\log n)^2}\right)
@@ -84,7 +85,10 @@ theorem, elementary divisibility, and the definitions in
 [[erdos_1974_remarks_problems_number_theory/threshold_comparison]]. This is a complete relative proof of (3), not a
 proof of Prachar's theorem or of the conjectured optimal constant.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0820/_index|#820]]. Later stronger
-shifted-prime-divisor estimates can be substituted into the same product
-argument. The infinitely-often conclusion provides no all-large-$n$ lower
-bound and does not answer whether $H(n)=3$ infinitely often.
+Later stronger shifted-prime-divisor estimates can be substituted into the same
+product argument. The infinitely-often conclusion provides no all-large-$n$
+lower bound and does not answer whether $H(n)=3$ infinitely often.
+
+**Bears on.** No corpus page consumes this result; the card's Bears on
+section gives its context for
+[[../wiki/theory/g0_cycles/L337_necklace_gcd_package/_index|L337]].

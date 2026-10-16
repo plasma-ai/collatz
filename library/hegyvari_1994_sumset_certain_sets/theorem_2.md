@@ -64,11 +64,3 @@ congruent to $s$ modulo $m$. With $A=2\,[2^{j^*_\alpha}\alpha]$, a $\beta$
 with $\sum_{i\ge1}\varepsilon_i(\beta)>A$ gives a complete $A_{\alpha\beta}$, so
 the incomplete $\beta$ with $j^*_\beta=j$ number at most
 $\sum_{n=1}^{A}\binom jn<j^{A+1}$.
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0354/_index|Problem 354]]: a pair of
-  type $\mathcal F$ has both $\alpha$ and $\beta$ dyadic rationals, so
-  $\alpha/\beta$ is rational and outside the problem's hypothesis. The
-  theorem decides no case of the problem; it concerns the rational-ratio
-  pairs the problem excludes.

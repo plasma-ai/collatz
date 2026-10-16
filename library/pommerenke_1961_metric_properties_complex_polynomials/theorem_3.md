@@ -5,7 +5,7 @@ desc: |
   When the zeros lie in the disk of radius r at most 1, the component of E
   containing 0 has diameter at least 2, more than 1/r, or more than 2 - r^2
   in three ranges of r, in every case at least 2 - r; the affirmative half of
-  the answer to Problem 1048, for the closed set.
+  the answer to Problem 7 of the 1958 paper, for the closed set.
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T01:29:58Z
 ---
@@ -79,22 +79,5 @@ $\sigma^2-|z_0|^2\le1$, by the arithmetic-geometric mean inequality) and
 Lemma 2 (p. 99; a continuum in $E$ containing all the zeros makes $E$
 connected, by the maximum principle). Outside it: the diameter of a
 continuum of capacity 1 is at least 2, and the 1958 paper's Theorem 7
-polynomial for the sharpness remark
-([[polynomials/erdos_1958_metric_properties_polynomials/_index|erdos_1958_metric_properties_polynomials]]).
-
-## Bears on
-
-- [[../wiki/problems/analysis/E1048/_index|Problem 1048]]: the affirmative answer for
-  $0<r\le1$ to the question whether some component has diameter above
-  $2-r$, complementing the negative
-  [[pommerenke_1961_metric_properties_complex_polynomials/example_p98|example of p. 98]]
-  for $1<r<2$. A filing observation, not a review verdict: the theorem
-  concerns the closed set $E$, and the problem is posed for the open set
-  $\{|f|<1\}$ with a strict inequality; for $0<r\le1/2$ the bound carries
-  over, since no critical point of $f$ lies on $|f|=1$, so the open set is
-  connected and has the diameter of $E$ (the argument is on
-  [[../wiki/problems/analysis/E1048/claims/1961_01_01_pommerenke|the claim page]]);
-  for $1/2<r\le1$ the printed bounds, though strict and at least $2-r$,
-  concern the closed component $E_0$, which may join several components of
-  the open set at critical points on $|f|=1$, so the theorem does not
-  decide the problem's question there.
+polynomial for the sharpness remark (Erdős, Herzog and Piranian, Metric
+properties of polynomials, not held).

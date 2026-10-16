@@ -4,7 +4,7 @@ title: "Corollary 2: Sylvester's sequence is the only one with a_n^2/a_{n+1} in 
 desc: |
   A sequence of positive integers with every ratio a_n^2/a_{n+1} between 2/3
   and 4/3 and reciprocal sum exactly 1 is Sylvester's sequence 2, 3, 7, 43,
-  ..., which settles the question of Problem 243 for such sequences.
+  1807, ..., given by s_1 = 2 and s_{n+1} = s_n^2 - s_n + 1.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -60,8 +60,8 @@ of the same paper.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0243/_index|Problem 243]]: the
-  sequences of the problem whose ratios $a_n^2/a_{n+1}$ all lie in
-  $[2/3,4/3]$ and whose reciprocal sum is exactly $1$ satisfy the
-  recurrence from the first term. Other rational sums, and ratios outside
-  that range at some index, are not covered.
+Context for
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+and for open termination questions, as the
+[[koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences/_index|source card]]
+states.

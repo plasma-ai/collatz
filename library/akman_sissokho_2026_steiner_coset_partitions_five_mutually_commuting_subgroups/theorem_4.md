@@ -70,10 +70,7 @@ and
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: a finite
-  group that is the product of five distinct, proper, mutually commuting
-  subgroups has no partition into one coset of each, so in particular none
-  with cosets of pairwise different sizes. For the problem this adds nothing
-  new: the paper records in Section 2.1(G), p. 3, that its reference [1]
-  proved the Herzog–Schönheim conjecture for partitions by cosets of up to
-  $7$ distinct subgroups.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  background only; the
+  [[akman_sissokho_2026_steiner_coset_partitions_five_mutually_commuting_subgroups/_index|source card]]
+  states the tie.

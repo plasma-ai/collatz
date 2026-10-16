@@ -4,7 +4,7 @@ title: "Conjecture (p. 91): infinitely many pairs of central binomial coefficien
 desc: |
   The paper's expectation, with two example pairs and no proof, that
   infinitely many pairs C(2m,m), C(2n,n) have the same set of prime
-  divisors; the source of Problem 730.
+  divisors.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -40,10 +40,3 @@ None; a conjecture.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0730/_index|Problem 730]]: this
-  is the problem's question, whether infinitely many pairs $n\ne m$ have
-  $\binom{2n}{n}$ and $\binom{2m}{m}$ with the same set of prime divisors.
-  The paper gives two examples and no proof.

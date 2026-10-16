@@ -89,9 +89,6 @@ conjecture, Algebra Number Theory 9 (2015), 2167--2196.
 
 ## Bears on
 
-No Erdős problem page of the corpus is stated in terms of correlations of
-multiplicative functions. The theorem is the tool for the applications that
-bear on problems:
-[[teravainen_2018_binary_correlations_multiplicative_functions/theorem_1_14|Theorem 1.14]],
-[[teravainen_2018_binary_correlations_multiplicative_functions/theorem_1_16|Theorem 1.16]] and
-[[teravainen_2018_binary_correlations_multiplicative_functions/theorem_1_17|Theorem 1.17]].
+- [[../wiki/research/g2_divergence/div/corset_pivot_enemy_form_l534/leads/tao_entropy_decrement/_index|The entropy-decrement lead on L534's enemy form]]:
+  its proof is a worked instance of the entropy decrement argument the lead
+  proposes to adapt; context, not a consumed result, as the source card says.

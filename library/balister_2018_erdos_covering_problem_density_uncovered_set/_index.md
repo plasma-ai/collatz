@@ -1,16 +1,22 @@
 ---
 name: balister_2018_erdos_covering_problem_density_uncovered_set
+title: "Balister–Bollobás–Morris–Sahasrabudhe–Tiba (2018): the density of the uncovered set"
 desc: |
-  Gives weighted bounds for uncovered density, proves Schinzel's conjecture,
-  and supplies counterexamples to bounds based only on reciprocal sums.
+  A prime-by-prime distortion of the uniform measure bounds below the density
+  of the integers missed by finitely many residue classes with distinct
+  moduli: no such covering with all moduli at least 616000, Schinzel's
+  divisibility conjecture, and families of tiny uncovered density. Context
+  and a possible technique for residue-class density arguments.
+tags: []
+sources: []
 license:
   balister_2018_erdos_covering_problem_density_uncovered_set.pdf: reserved
   balister_2018_erdos_covering_problem_density_uncovered_set_arxiv_v1.pdf: reserved
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T14:17:34Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# balister_2018_erdos_covering_problem_density_uncovered_set
+# Balister–Bollobás–Morris–Sahasrabudhe–Tiba (2018): the density of the uncovered set
 
 [[_index|..]]
 
@@ -45,6 +51,8 @@ parameter.
 [[balister_2018_erdos_covering_problem_density_uncovered_set/lemma_9_4|lemma_9_4]]: Bounds the five-smooth least-common-multiple sum and identifies its equality case.
 
 [[balister_2018_erdos_covering_problem_density_uncovered_set/numerical_bounds|numerical_bounds]]: Certifies all numerical inputs used here with rational intervals and a finite tail witness.
+
+[[balister_2018_erdos_covering_problem_density_uncovered_set/numerical_certificate.json|numerical_certificate.json]]: ...
 
 [[balister_2018_erdos_covering_problem_density_uncovered_set/optimization|optimization]]: Derives the optimal one-step parameter and its legal interval.
 
@@ -206,18 +214,13 @@ Schinzel's polynomial irreducibility implication are not independently
 reconstructed here. They are not implicit prerequisites of the source
 proof chains above.
 
-## Problem relationships
+## The density mechanism
 
-For [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]], the paper gives a precise
-finite periodic model and strong information about how small its survivor set
-can be, but it does not address the problem's delayed activation directly.
 Section 2, printed pp. 382–385 (PDF pp. 6–9), equations (3)–(5), fixes a
 finite set $D$ of moduli, puts every progression $A_d$ in the common cyclic
 space $\mathbb Z/Q\mathbb Z$ for $Q=\operatorname{lcm}(D)$, and exposes the
 progressions in prime-factor stages $B_i$. The order of those stages records
-which prime coordinates have been processed; it is not the numerical cutoff
-$n\ge d$ in Problem 25. At every integer represented in the cyclic space, all
-members of the chosen finite family are fully active.
+which prime coordinates have been processed.
 
 The prime-stage distortion mechanism is explicit in
 [[balister_2018_erdos_covering_problem_density_uncovered_set/sieve_construction|Section 2]]. Lemmas 2.1–2.2, printed p. 385
@@ -239,8 +242,8 @@ $$
                     \sum_{d\in D}\frac{\nu(d)}d\right).
 $$
 
-The return from the distorted measure to ordinary density is the weighted
-mechanism most relevant here. Lemma 3.5, printed pp. 388–389
+The return from the distorted measure to ordinary density is a weighted
+mechanism. Lemma 3.5, printed pp. 388–389
 (PDF pp. 12–13), bounds the mean logarithmic distortion by
 $2\sum_{d\in D_i}\nu(d)/d$. Theorem 1.1, stated on printed p. 380
 (PDF p. 4) and proved in Section 4, printed pp. 393–396
@@ -277,64 +280,6 @@ $\mu(p^a)=1+\lambda/p$. Thus even bounded reciprocal-type cost does not
 give a uniform positive lower bound for the densities of arbitrary finite
 families.
 
-These statements do not settle Problem 25. For its increasing sequence
-$n_1<n_2<\cdots$, put
-
-$$
-R_k=\mathbb Z\setminus\bigcup_{i\le k}(a_i+n_i\mathbb Z).
-$$
-
-On the moving interval $[n_k,n_{k+1})$, the problem's set is
-$A\cap[n_k,n_{k+1})=R_k\cap[n_k,n_{k+1})$. The paper computes or bounds
-the full-period density of each fixed $R_k$ modulo
-$Q_k=\operatorname{lcm}(n_1,\ldots,n_k)$. It gives no uniform comparison
-between that density and the harmonic mass of $R_k$ in the particular
-moving interval $[n_k,n_{k+1})$; this interval may be much shorter than
-$Q_k$ and can occupy an exceptional part of the period. Nor does it give
-convergence or a summable error estimate as $k$ changes. Theorem 1.1's
-bound may also decay with the prefix cost $C_k$, which is unrestricted in
-Problem 25. Conversely, Theorems 10.1–10.2 choose a different finite
-fully active periodic family for each target density; they do not produce
-one infinite increasing sequence whose delayed-prefix harmonic averages
-fail to converge. Passing from those finite densities to the logarithmic
-density
-
-$$
-\lim_{X\to\infty}\frac1{\log X}
- \sum_{\substack{n\le X\\n\in A}}\frac1n
-$$
-
-therefore requires new control of the diagonal sequence of moving windows,
-not merely the paper's control of each finite periodic model.
-
-For [[../wiki/problems/covering_systems/E0273/_index|Problem 273]], the general covering
-restrictions are background for the proposed moduli $p-1$ with primes $p\ge5$.
-All these moduli are even, so the alternative $2\mid Q$ in Theorem 1.4 is
-automatic. Neither that condition nor Schinzel's divisibility condition
-constructs or excludes the required family. The connection concerns possible
-necessary conditions; no resolution of Problem 273 is established here.
-
-For [[../wiki/problems/integer_sequences/E0688/_index|Problem 688]], a positive density of
-uncovered integers does not guarantee an uncovered integer in the particular
-interval $[1,n]$. This distinction persists even when all moduli exceed the
-threshold in Theorem 1.1. Indeed, for any finite set $P$ of distinct primes
-and one forbidden residue $a_p$ for each $p\in P$, the Chinese remainder
-theorem gives the exact uncovered density
-
-$$
-\prod_{p\in P}\left(1-\frac1p\right)>0.
-$$
-
-There are $\prod_{p\in P}(p-1)$ allowed residues modulo $\prod_{p\in P}p$,
-regardless of the choices of the $a_p$. This elementary observation is a scope
-check, not an additional theorem of this paper. It already establishes global
-noncoverage for the finite prime window in Problem 688, but supplies no
-location of an uncovered integer in $[1,n]$. No $\varepsilon^{4+o(1)}$ density
-consequence or corresponding “$\mathbb Z$-analogue” for Problem 688 is
-established here or stated as a theorem in the paper. In particular, the
-minimum-modulus threshold alone does not explain the finite-window obstacle.
-No estimate for the problem's $\varepsilon_n$ is extracted here.
-
 ## Source inspection
 
 The statements, labels and pages on the result pages were checked clause by
@@ -344,43 +289,29 @@ print (moduli at least $2$ in Theorems 1.2, 1.4, 3.1 and 7.1, which the
 print leaves implicit; square-free moduli in Theorem 10.1, which the paper
 remarks on after the statement; witnessed thresholds in place of $g_k$ in
 Corollary 6.3; the renamed bound in Theorem 5.1), the page gives the
-printed form and says what it adds or changes. The contextual
-applications to Problems 25, 273 and 688 remain distinct from the paper's
-proved results, as explained above.
-
-**Bears on.**
-
-- [[../wiki/problems/covering_systems/E0002/_index|Problem 2]]:
-  [[balister_2018_erdos_covering_problem_density_uncovered_set/theorem_8_1|Theorem 8.1]] shows that finitely many progressions
-  with distinct moduli all at least $616000$ do not cover $\mathbb Z$, so
-  every covering with distinct moduli has a modulus below $616000$;
-  [[balister_2018_erdos_covering_problem_density_uncovered_set/theorem_1_1|Theorem 1.1]] gives the qualitative form with a
-  positive uncovered density.
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: necessary
-  conditions on a covering with distinct odd moduli, not an answer.
-  [[balister_2018_erdos_covering_problem_density_uncovered_set/theorem_7_1|Theorem 7.1]] forces a modulus divisible by $3$,
-  [[balister_2018_erdos_covering_problem_density_uncovered_set/theorem_1_4|Theorem 1.4]] forces $9\mid Q$ or $15\mid Q$ for the
-  least common multiple $Q$ of the moduli, and
-  [[balister_2018_erdos_covering_problem_density_uncovered_set/theorem_1_3|Theorem 1.3]], proved in the separate square-free paper,
-  excludes distinct odd square-free moduli.
-- [[../wiki/problems/covering_systems/E0027/_index|Problem 27]]:
-  [[balister_2018_erdos_covering_problem_density_uncovered_set/theorem_5_1|Theorem 5.1]] proves again the uniform form, which
-  Filaseta, Ford, Konyagin, Pomerance and Yu proved first, as the paper
-  records: a positive uncovered density $\delta(K)$ for distinct moduli in
-  $[n,Kn]$ whenever $n\ge M$, with $M$ independent of $K$, so for each
-  $K\ge1$ no $\varepsilon$-almost covering system with
-  $\varepsilon<\delta(K)$ has all its moduli in $[n,Kn]$ with $n\ge M$.
-- [[../wiki/problems/covering_systems/E0586/_index|Problem 586]]:
-  [[balister_2018_erdos_covering_problem_density_uncovered_set/theorem_1_2|Theorem 1.2]], in its Theorem 9.1 form with moduli
-  $1<d_1<\cdots<d_k$, shows that in every finite covering one modulus
-  divides another, so no covering system has moduli forming a divisibility
-  antichain.
-- [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]]: only the
-  finite periodic densities described above; the paper does not treat the
-  delayed activation or the logarithmic density the problem asks about.
-- [[../wiki/problems/covering_systems/E0273/_index|Problem 273]] and
-  [[../wiki/problems/integer_sequences/E0688/_index|Problem 688]]: background
-  only, at the scopes explained above; nothing here decides either problem.
+printed form and says what it adds or changes.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, and at most a possible technique, for two places where
+the corpus reasons about the density of a set cut out by residue classes. The
+[[../wiki/research/frontiers|frontier map]]'s orbit-free sufficient conditions
+draw on sufficient sets of arbitrarily small density that are single residue
+classes or progressions, from
+[[korec_znam_1987_note_3x1/_index|Korec–Znám (1987)]] and
+[[monks_2006_ap_sufficiency/_index|Monks (2006)]]; and the divergence area's
+[[../wiki/theory/g2_divergence/realization/_index|realization barriers]],
+[[../wiki/theory/g2_divergence/realization/L89_level2_density_barrier/_index|L89]]
+and
+[[../wiki/theory/g2_divergence/realization/L113_level3_density_barrier/_index|L113]],
+bound what backward counting over classes modulo 9 and 27 can certify about
+density. The paper offers a way to bound below the density of the integers
+missed by finitely many residue classes with distinct moduli: it distorts the
+uniform measure one prime of the moduli at a time, and
+[[balister_2018_erdos_covering_problem_density_uncovered_set/theorem_3_1|Theorem 3.1]]
+turns the stage-by-stage moment bounds into noncoverage and a density bound.
+It says nothing about Collatz orbits, merging or the backward tree; no lead or
+claim consumes it, and no verdict changes.

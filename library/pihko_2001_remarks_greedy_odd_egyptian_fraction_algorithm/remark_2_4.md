@@ -51,9 +51,8 @@ None.
 
 ## Bears on
 
-- [[../wiki/problems/unit_fractions/E0282/_index|Problem 282]]: fixes how the
-  paper's greedy odd algorithm differs from a rule that excludes
-  denominators already used. With the deduction above, the two make the same
-  choice at every step when $a/b<2/3$, and part at the second step when
-  $a/b\ge2/3$. The remark
-  says nothing about termination.
+An analogue for
+[[../wiki/problems/collatz/collatz_conjecture/_index|the Collatz conjecture]],
+as the
+[[pihko_2001_remarks_greedy_odd_egyptian_fraction_algorithm/_index|source card]]
+states.

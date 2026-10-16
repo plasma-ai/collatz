@@ -67,13 +67,3 @@ the paper's).
 ## Dependencies
 
 None within the paper; the maximum principle for polynomials.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E1045/_index|Problem 1045]]: the remark is a
-  necessary condition on any maximizer of the problem's $\Delta$ with
-  diameter $2$: its diameter graph is connected and all its points are
-  extreme points of the convex hull. It excludes the regular $n$-gon of
-  diameter $2$ for every even $n\ge4$, whose diameter graph is a perfect
-  matching of $n/2\ge2$ edges; it does not exclude the odd regular polygon,
-  whose diameter graph is a single cycle.

@@ -61,11 +61,3 @@ None in the paper; display (1) cites earlier work of Erdős and Szekeres.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/discrete_geometry/E0107/_index|Problem 107]]: the
-  erdosproblems.com statement is Szekeres's conjecture as the paper states it,
-  with the paper's $f(k)$ erdosproblems.com's $f(n)$. Display (1) records the
-  lower half of the conjectured equality as proved, and the Makai–Turán value
-  $f(5)=9$ is the conjectured value at $k=5$.

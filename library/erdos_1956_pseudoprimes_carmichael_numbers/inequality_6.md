@@ -83,12 +83,3 @@ proved, and was not read.
 [[erdos_1956_pseudoprimes_carmichael_numbers/lemma_1|Lemma 1]]
 (p. 202), Lemma 2 (p. 203), and de Bruijn's bound for $\psi(x,y)$
 (Indag. Math. 13 (1951), 50--60).
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E1057/_index|Problem 1057]]: (6)
-  bounds $C(x)$ from above, giving
-  $\log C(x)/\log x\le1-c_5\log_3x/\log_2x$ for large $x$; it supplies no
-  lower bound and settles nothing about whether $C(x)=x^{1-o(1)}$. The
-  paper's own view, that (6) is not far from the truth, is recorded on
-  [[erdos_1956_pseudoprimes_carmichael_numbers/conjecture_p201|the conjecture page]].

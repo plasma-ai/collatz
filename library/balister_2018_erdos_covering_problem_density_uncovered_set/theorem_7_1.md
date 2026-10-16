@@ -35,6 +35,3 @@ and $f_2=1$. The sufficient certified threshold
 $f_2\le1.26$ in [[balister_2018_erdos_covering_problem_density_uncovered_set/corollary_6_3|Corollary 6.3]] therefore proves
 noncoverage. This uses only a weaker threshold than the paper's printed
 Table 1, whose unused near-critical digits are not claimed reproduced.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0007/_index|Problem 7]], as a necessary
-condition, not a nonexistence proof for all odd covering systems.

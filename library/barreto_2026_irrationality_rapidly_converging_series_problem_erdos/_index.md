@@ -1,14 +1,20 @@
 ---
 name: barreto_2026_irrationality_rapidly_converging_series_problem_erdos
+title: "Barreto–Kang–Kim–Kovač–Zhang (2026): Irrationality of rapidly converging series"
 desc: |
-  Proves that growth faster than double-exponential at the golden-ratio rate
-  forces the sum of 1/(a_n a_{n+1}) to be irrational, and shows this is sharp.
+  Proves that an increasing integer sequence with a_n^(1/psi^n) tending to
+  infinity, psi^d = psi^(d-1) + 1, makes the sum of 1/(a_n ... a_{n+d-1})
+  irrational, with a weighted form, and builds rational examples showing the
+  growth rate is sharp; context at one remove for the g1 tower's irrationality
+  proofs for Mahler-type and Tschakaloff seed values.
+tags: []
+sources: []
 license: CC-BY-NC-ND-4.0
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T18:25:18Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# barreto_2026_irrationality_rapidly_converging_series_problem_erdos
+# Barreto–Kang–Kim–Kovač–Zhang (2026): Irrationality of rapidly converging series
 
 [[_index|..]]
 
@@ -17,7 +23,7 @@ positive-integer sequence with a_n^(1/psi^n) tending to infinity makes the
 sum of 1/(a_n a_{n+1} ... a_{n+d-1}) irrational, while for every C > 1 some
 strictly increasing sequence with a_n^(1/psi^n) tending to C makes it
 rational; the paper reads the case d = 2 as a positive answer to its
-Question 1, which is Problem 1051.
+Question 1.
 
 [[barreto_2026_irrationality_rapidly_converging_series_problem_erdos/theorem_3|theorem_3]]: For non-negative integer weights w_0, ..., w_{d-1} with w_{d-1} >= 1 and
 c_w the positive root of (x-1) sum w_j x^j - W x^(d-1), W the largest
@@ -59,22 +65,13 @@ golden ratio) with explicit perturbation constructions for the rational
 counterexamples. The paper is also notable
 methodologically: the original question was solved autonomously by the AI agent
 Aletheia built on Gemini Deep Think, with the generalizations produced by
-human-AI collaboration. It bears directly on problem 1051, which asks exactly
-Question 1 of the paper, and answers it affirmatively; the paper offers
-Theorem 2 as its answer to Erdős and Graham's request for the strongest theorem
-of this type.
+human-AI collaboration. The paper offers Theorem 2 as its answer to Erdős and
+Graham's request for the strongest theorem of this type.
 
 Source: <https://arxiv.org/abs/2601.21442v3>. The arXiv record
 (https://arxiv.org/abs/2601.21442, read 2026-10-02) names the Creative Commons
 Attribution-NonCommercial-NoDerivatives 4.0 license. The copy read for this card
 is arXiv:2601.21442v3 (8 Jul 2026).
-
-**Bears on.** [[../wiki/problems/irrationality/E1051/_index|#1051]] (the
-paper's Question 1 quotes the problem; by the paper's remark on p. 3,
-Theorem 2(1) with $d=2$ gives the irrationality of $\sum1/(a_na_{n+1})$
-under the problem's hypothesis $\liminf a_n^{1/2^n}>1$, an affirmative
-answer, and Theorem 2(2) with $d=2$ shows that the hypothesis
-$\liminf a_n^{1/\phi^n}>1$ does not suffice)
 
 **Results.**
 
@@ -99,3 +96,23 @@ structure only.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context at one remove, not a consumed result.
+[[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601]] shows L527
+equivalent to tape infinitude, the statement that every parity word with DIV*
+and H1 has a 2-adic seed with infinitely many nonzero binary digits, and the g1
+tower proves it for particular words by showing the seed irrational:
+[[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]] for
+the 2-adic values at $q=(2/3)^D$ of Mahler-type series, and
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the Tschakaloff ramp-seed lead]],
+by a candidate proof, for the ramp seeds that collapse to a value of the
+Tschakaloff series. This paper decides irrationality from growth alone:
+Theorems 2 and 3 give the critical double-exponential rate of the denominators
+above which their series are irrational (Theorem 3 under polynomial bounds on
+its numerators and products), and Theorem 2(2) and Theorem 5 build rational
+series at that rate, Theorem 5 matching Theorem 3's rate when every weight is 0
+or 1. It is a reference point for how much a pure growth hypothesis can carry,
+at the real place and for series with integer denominators only, so it covers
+no 2-adic seed and no Mahler value. No claim or lead cites the source.

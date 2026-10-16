@@ -204,5 +204,3 @@ exponents distinguish levels, and at a fixed level the displayed input
 packages have disjoint inner signatures. The complete global check is recorded
 in the
 [[nielsen_2009_covering_system_smallest_modulus_40/construction_ledger|construction ledger]].
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

@@ -4,7 +4,7 @@ title: "Theorem 14: z^p (z - a) with two components, one not convex"
 desc: |
   The polynomial z^p (z - a), for large p and a slightly above
   (1 + 1/p) p^{1/(p+1)}, has a sublevel set with two components one of which
-  is not convex; the negative answer to Grunsky's question, Problem 1047.
+  is not convex; the negative answer to Grunsky's question.
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T01:29:58Z
 ---
@@ -27,8 +27,8 @@ one of which is not convex."
 Here $m=2$ ($z_1=0$ with $p_1=p$, $z_2=a$ with $p_2=1$), the level is
 $c=1$ for the closed sublevel set, and the nonconvex component is the one
 containing $0$. The degree $p+1$ is large and the root $0$ has high
-multiplicity; a quartic with four simple roots was given later by
-[[analysis/goodman_1966_convexity_level_curves_polynomial/_index|Goodman (1966)]],
+multiplicity; a quartic with four simple roots was given later by Goodman
+(1966), On the convexity of the level curves of a polynomial (not held),
 whose paper (p. 358) cites this counterexample and remarks on its high
 degree and its zero of high multiplicity.
 
@@ -65,12 +65,3 @@ convex.
 ## Dependencies
 
 None outside elementary calculus.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E1047/_index|Problem 1047]]: the negative answer to the
-  problem's question, in the problem's own terms: a monic polynomial with
-  $m=2$ distinct roots and a level $c=1$ at which $\{|f|\le c\}$ has two
-  components, one of which is not convex. The status "DISPROVED (LEAN)" of
-  erdosproblems.com was not traced to a formal proof here; the closed sublevel
-  set matches the problem's inequality.

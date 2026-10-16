@@ -70,14 +70,3 @@ $k$-th powers (the paper's reference [17]); the conjecture is from S. A. Burr,
 P. Erdős, R. L. Graham and W. Wen-Ching Li, Complete sequences of sets of
 integer powers, Acta Arith. 77 (1996), 133--138 (see the
 [[burr_1996_complete_sequences_sets_integer_powers/_index|source card]]).
-
-## Bears on
-
-- [[../wiki/problems/diophantine_problems/E0124/_index|Problem 124]]:
-  background only. The problem asks, for finite tuples
-  $3\le d_1<\cdots<d_r$ with $\sum_i1/(d_i-1)\ge1$, whether every large
-  integer is a sum of one number with base-$d_i$ digits $0$ and $1$ for each
-  $i$, and, with $\gcd(d_1,\ldots,d_r)=1$, the same with only the powers
-  $d_i^j$, $j\ge k$, allowed. The proposition concerns infinite base sets
-  and the necessity of the reciprocal-sum condition, so it decides no
-  instance of either question.

@@ -5,7 +5,7 @@ desc: |
   Every sequence of positive integers has a sequence whose finite sums lie
   among its own and in which each term is divisible by the power of 2 just
   above the previous term; the step that makes Hindman's sequence strictly
-  increasing, so that its terms form the infinite set Problem 532 asks for.
+  increasing.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -34,7 +34,7 @@ binary, distinct terms $y_n$ and $y_m$ share no non-zero digit position,
 so for $F\subseteq_fN$ with largest element $c$, $2^s\le\sum_{n\in F}y_n$
 already forces $2^s\le y_c$ (p. 2).
 
-**Consequences used in the corpus.** Two observations made here from the
+**Consequences.** Two observations made here from the
 printed statement, neither a review verdict. The terms $y_n$ lie in
 $FS(\langle x_n\rangle)\subseteq N$, so they are positive; taking $s$ with
 $2^{s-1}\le y_n<2^s$ gives $2^s\mid y_{n+1}$, hence $y_{n+1}\ge2^s>y_n$.
@@ -66,11 +66,3 @@ Outside the paper: Lemma 2.3 of the author's 1972 paper named above. Within
 the paper the lemma is used in Lemmas 2.5, 2.8 and 2.10 and in the proof of
 [[hindman_1974_finite_sums_sequences_within_cells_partition_n/corollary_3_3|Corollary 3.3]]
 (p. 10), where it makes the sets $\sigma^{-1}(x_n)$ pairwise disjoint.
-
-## Bears on
-
-- [[../wiki/problems/ramsey_theory/E0532/_index|Problem 532]]: the step from
-  the sequence of
-  [[hindman_1974_finite_sums_sequences_within_cells_partition_n/theorem_3_1|Theorem 3.1]]
-  to the infinite set the problem asks for; applied to that sequence it gives
-  a strictly increasing sequence whose finite sums stay in the same cell.

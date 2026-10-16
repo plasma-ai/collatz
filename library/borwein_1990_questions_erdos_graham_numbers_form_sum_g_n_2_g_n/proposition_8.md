@@ -65,7 +65,7 @@ None in the paper beyond the definitions on p. 392.
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0261/_index|Problem 261]]:
-  numerical support for Conjecture 1, the hypothesis of the paper's
-  conditional answer to the second question; it proves Conjecture 1 for no
-  unbounded range of $m$ and settles no part of the problem.
+- [[../wiki/theory/models_computation/_index|The models-of-computation wing]]:
+  context only, numerical evidence for a neighboring termination
+  question, as the
+  [[borwein_1990_questions_erdos_graham_numbers_form_sum_g_n_2_g_n/_index|source card]] says.

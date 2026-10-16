@@ -1,14 +1,20 @@
 ---
 name: erdos_1983_sums_products_integers
+title: "Erdős–Szemerédi (1983): On sums and products of integers"
 desc: |
-  Proves a sum-product bound: any n positive integers give more than n to the
-  power one plus a constant sums and products.
+  Proves that any n positive integers give more than n^{1+c_1} distinct
+  pairwise sums and products, that some give fewer than
+  n^2 exp(-c_2 log n / log log n), and that subset sums and products can be
+  few. The integer sum-product estimate; context for the sum-product methods
+  behind the Bourgain-Glibichuk-Konyagin exponential sums over small subgroups.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T16:16:06Z
 ---
 
-# erdos_1983_sums_products_integers
+# Erdős–Szemerédi (1983): On sums and products of integers
 
 [[_index|..]]
 
@@ -46,11 +52,10 @@ that g(n) > n^k for every k once n is large. Several related conjectures are
 listed, including the k-fold version (more than n^{k-eps} integers of the form
 a_{i_1} + ... + a_{i_k} together with products), the graph-restricted version
 (4) for sums and products indexed by the edges of a graph G(n,k), and questions
-on sets with few distinct sums. Problem 52 asks for the bound
-max(|A+A|,|AA|) >> |A|^{2-eps}, which is the conjecture stated here up to the
-reductions in the next paragraph, and Theorem 1's lower bound n^{1+c_1} is a
-partial result towards it; Problem 53 is the g(n) > n^k conjecture, for which
-Theorem 2's upper bound shows that g(n) is less than
+on sets with few distinct sums. The bound max(|A+A|,|AA|) >> |A|^{2-eps}
+is the conjecture stated here up to the reductions in the next paragraph,
+and Theorem 1's lower bound n^{1+c_1} is a partial result towards it; for the
+g(n) > n^k conjecture, Theorem 2's upper bound shows that g(n) is less than
 exp(c_3 log^2 n / log log n) for infinitely many n.
 
 The card was read from the page images of printed pp. 213--218; display (2)
@@ -67,8 +72,8 @@ paywalled, and names no open-access or Creative Commons license
 
 The paper states the problem for the union of the sums and products of positive
 integers. Since max(|A+A|,|AA|) <= |(A+A) cup AA| <= 2 max(|A+A|,|AA|), the
-union formulation and Problem 52's maximum formulation differ only by an
-absolute factor, and an arbitrary finite integer set has a positive or negative
+union formulation and the maximum formulation differ only by an absolute
+factor, and an arbitrary finite integer set has a positive or negative
 part of at least half its nonzero elements whose negation preserves the
 relevant cardinalities, so the positivity restriction does not change the
 asymptotic conjecture.
@@ -117,7 +122,7 @@ exponent 2-o(1).
 
 The paper speculates on p. 214 that its conjectures might remain true for real
 or complex inputs. For the n^{2-eps} sum-product conjecture that extension is
-now false: the
+false: the
 [[bloom_2026_sum_product_conjecture_is_false_real/_index|Bloom--Sawin--Schildkraut--Zhelezov real counterexample]]
 constructs arbitrarily large finite A subset of R with max(|A+A|,|AA|) <=
 |A|^{2-c} for an absolute c > 0, using algebraic integers in totally real
@@ -127,23 +132,6 @@ real counterexample refutes only the real extension, not the integer
 conjecture printed here.
 
 Source: <https://users.renyi.hu/~p_erdos/1983-18.pdf>.
-
-**Bears on.**
-
-- [[../wiki/problems/additive_combinatorics/E0052/_index|#52]]: the paper
-  states the problem's bound as a conjecture for sets of positive integers,
-  counted as the union of sums and products (p. 213). For sets A of positive
-  integers, Theorem 1's lower bound gives max(|A+A|,|AA|) >= |A|^{1+c_1}/2,
-  for |A| large and some unspecified c_1 > 0, short
-  of the problem's exponent 2-eps, and its upper bound gives sets with
-  max(|A+A|,|AA|) < |A|^2 exp(-c_2 log |A| / log log |A|), so the bound
-  cannot hold with eps = 0.
-- [[../wiki/problems/additive_combinatorics/E0053/_index|#53]]: the paper
-  states the problem's question as the conjecture g(n) > n^k for n > n_0(k)
-  (p. 213), counting subset sums and subset products of n positive integers,
-  and does not prove it. Theorem 2 gives sets of n positive integers, for
-  infinitely many n, with fewer than exp(c_3 log^2 n / log log n) such
-  integers, so no lower bound for the problem's count can exceed that order.
 
 **Result pages.** Each records the statement as printed, a proof outline and
 its read depth (claims checked; no proof checked).
@@ -175,3 +163,25 @@ its read depth (claims checked; no proof checked).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: context for the
+[[number_theory_exponential_sums|exponential-sums shelf]], not a consumed
+result. Theorem 1 is the sum-product estimate for sets of positive integers:
+any n of them give more than n^{1+c_1} distinct sums and products.
+[[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain–Glibichuk–Konyagin (2006)]]
+prove a sum-product theorem in F_p and derive from it exponential-sum bounds
+over multiplicative subgroups of order at least p^delta, and
+[[kowalski_2024_exponential_sums_small_subgroups/_index|Kowalski's expository account (2024)]]
+quotes the Bourgain–Katz–Tao sum-product theorem for that proof. Those cards
+name this cancellation technology as prospective for the incomplete orbit
+sums of
+[[../wiki/theory/g0_cycles/L84_shift_twisted_symmetrization_identities/_index|L84]],
+with the fit gap they state, and
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/import_triviality_frontier/_index|L568's import-triviality frontier]]
+records the complete subgroup-sum bounds of Bourgain, Glibichuk and Konyagin
+and their successors as dead below D^{3/4} at its S-unit conductors. This
+paper works in the integers: it proves no sum-product estimate in F_p and
+bounds no exponential sum, so none of its statements transfers to residues
+modulo p. No claim or lead cites it.

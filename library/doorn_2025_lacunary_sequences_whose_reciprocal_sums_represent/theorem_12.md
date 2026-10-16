@@ -55,9 +55,3 @@ here.
 
 Same paper: Lemma 7. Read depth: claims checked (Theorem 12 read clause by
 clause on the page image of p. 15); proof read for structure; not verified.
-
-## Bears on
-
-None among the problem pages: the theorem concerns sets closed under
-doubling, not lacunary sequences, and the paper uses it only as a comparison
-with its own method.

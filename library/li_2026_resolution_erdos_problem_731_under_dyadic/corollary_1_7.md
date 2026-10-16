@@ -68,12 +68,3 @@ absorbed, and Lemma 1.2 gives the equivalent form.
 [[li_2026_resolution_erdos_problem_731_under_dyadic/theorem_1_3|Theorem 1.3]],
 Lemma 1.2 (p. 4) and Lemma 7.1 (pp. 21--22). Read depth: claims checked;
 statement and proof read on the print.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0731/_index|Problem 731]]: it
-  determines $\log A(n)$ for almost all $n$ to within a density-tight error,
-  identifying $F(n)$ as the scale in the logarithmic sense; it gives no $f$
-  with $A(n)/f(n)\to1$, the asymptotic the problem asks for, which the paper
-  addresses in
-  [[li_2026_resolution_erdos_problem_731_under_dyadic/theorem_1_10|Theorem 1.10]].

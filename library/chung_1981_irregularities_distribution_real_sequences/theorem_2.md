@@ -77,12 +77,3 @@ pp. 212--219).
 for the upper bound $C(\bar x)\le\alpha$, which with (3) gives (2); the
 existence and uniqueness of the representation $\varepsilon(n)$, asserted
 on the page and proved as Lemma 1 of the 1984 chapter.
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E0480/_index|Problem 480]]: the
-  announced statement that the constant $\alpha$ in the bound
-  $C(\bar x)\le\alpha$ of Theorem 1 is best possible: with Theorem 1,
-  $\alpha$ is the least constant $c$ with $C(\bar x)\le c$ for every
-  sequence in $[0,1]$, below the problem's $5^{-1/2}$. The theorem is
-  stated here without proof.

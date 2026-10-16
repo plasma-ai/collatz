@@ -79,10 +79,8 @@ Sidon sequences*, Advances in Mathematics 255 (2014), 474--486.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0041/_index|Problem 41]]: at $h=3$ and
-  $\alpha=0$ the theorem gives an infinite set with
-  $S(n)\ge n^{\sqrt5-2+o(1)}$ that is a $B_3$ set in the paper's sense,
-  which requires distinct triple sums only when the largest elements differ.
-  The exponent is below $1/3$, so the result says nothing about whether the
-  lower limit in the problem can be positive. The paper does not mention the
-  problem.
+Context for the separated-sum window count of L526's
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|theta-phase certificate lead]],
+as the
+[[fabian_2019_strong_infinite_sidon_b_h_sets/_index|source card]]
+explains.

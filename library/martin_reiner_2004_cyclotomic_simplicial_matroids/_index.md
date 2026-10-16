@@ -1,14 +1,20 @@
 ---
 name: martin_reiner_2004_cyclotomic_simplicial_matroids
-title: "Cyclotomic and simplicial matroids"
+title: "Martin–Reiner (2004): Cyclotomic and simplicial matroids"
 desc: |
-  A focused E0774 digest of the arXiv preprint.
+  The matroid of the n-th roots of unity over Q is dual to a direct sum of
+  copies of the simplicial matroid of a join of point sets, one set per prime
+  dividing n; corollaries count its bases and, for two primes, its
+  independent sets. Context for the rational relation spaces that L526's
+  small-order strata sieve classifies at d = 6, 18 and 28.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T02:43:17Z
 updated: 2026-10-08T16:43:12Z
 ---
 
-# Cyclotomic and simplicial matroids
+# Martin–Reiner (2004): Cyclotomic and simplicial matroids
 
 [[_index|..]]
 
@@ -65,25 +71,28 @@ Result pages:
 checked for these statements, read clause by clause on the page images of the
 preprint; their proofs were read for structure only.
 
-This is a useful dictionary for E0774: cyclotomic dependencies can sometimes be
-studied as cycles, cuts, or higher-dimensional boundaries.  The limitation is
-important: the matroid records arbitrary rational dependence, while
-dissociation forbids only coefficients in \(\{-1,0,1\}\).  A matroid coloring
-argument may therefore be stronger than necessary and cannot be transferred
-without checking the coefficients of its circuits.
-
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0774/_index|E0774]]:
-indirectly, as a matroid dictionary for rational linear dependencies among
-roots of unity
-([[martin_reiner_2004_cyclotomic_simplicial_matroids/theorem_1|Theorem 1]])
-and as a count of the \(\mathbb Q\)-linearly independent, hence dissociated,
-sets of \(n\)-th roots of unity
-([[martin_reiner_2004_cyclotomic_simplicial_matroids/corollary_2|Corollary 2]]
-for bases,
-[[martin_reiner_2004_cyclotomic_simplicial_matroids/corollary_9|Corollary 9]]
-for all sizes when \(n\) has two prime factors); the paper proves nothing
-about dissociated sets of integers.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.**
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/_index|L526's small-order strata sieve]]
+meets the degenerate branch of its transfer skeleton as a vanishing sum of
+d-th roots of unity, and names the classification of Mann,
+[[conway_jones_1976_trigonometric_diophantine_equations_vanishing_sums_roots_unity/_index|Conway–Jones]]
+and Dvornicich–Zannier as the skeleton of its repair; its probe at d = 6, 18
+and 28 finds each exact rational relation space equal to the span of the
+signed prime polygons it contains.
+[[martin_reiner_2004_cyclotomic_simplicial_matroids/theorem_1|Theorem 1]]
+describes the space of rational linear relations among the n-th roots of
+unity for every n at once: the minimal relations are the circuits of the
+cyclotomic matroid, which the theorem identifies through duality with
+complements of hyperplanes of a direct sum of simplicial matroids (minimal
+edge cuts of K_{p_1,p_2} when n has two distinct prime factors), and its
+proof writes the relation space for square-free n as the image of the last
+coboundary of the join complex. The paper could supply a structural account
+of that relation space beside the probe's finite check; it is context and a
+possible technique, not a consumed result. It treats relations with
+arbitrary rational coefficients, and it addresses neither the
+word-realizability layer nor the characteristic-0 lift the route still owes.

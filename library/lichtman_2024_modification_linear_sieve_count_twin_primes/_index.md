@@ -1,15 +1,20 @@
 ---
 name: lichtman_2024_modification_linear_sieve_count_twin_primes
+title: "Lichtman (2024): A modification of the linear sieve, and the count of twin primes"
 desc: |
-  Modifies the linear sieve so its weights are strongly factorable,
-  equidistributing primes to level x^(10/17) and improving the twin prime
-  upper bound.
+  Revised linear-sieve weights that equidistribute primes in one fixed
+  residue class, on average over moduli, up to level x^(10/17), past
+  Maynard's x^(7/12), and the twin prime bound 3.29956 times the
+  Hardy-Littlewood prediction. Context for the prime-reservoir sieve
+  behind the conditional-routes market's GRH-ARTIN row; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T15:54:55Z
 ---
 
-# lichtman_2024_modification_linear_sieve_count_twin_primes
+# Lichtman (2024): A modification of the linear sieve, and the count of twin primes
 
 [[_index|..]]
 
@@ -70,15 +75,6 @@ and Proposition 5.4 were read clause by clause on the printed pages of
 arXiv:2109.02851v2. The proofs were read in outline only; the numerical
 computations were not checked.
 
-**Bears on.** [[../wiki/problems/additive_bases/E0158/_index|#158]]: the
-problem page names this paper only in its list of linked library material,
-which is generated from this card's own link. The paper concerns primes
-in arithmetic progressions and does not mention sets with bounded
-representation functions. Its equidistribution estimates average over
-moduli with signed sieve weights for one fixed residue class and give no
-bound for a single modulus or uniformly over residues. It settles no part
-of Problem 158.
-
 **Results.**
 [[lichtman_2024_modification_linear_sieve_count_twin_primes/theorem_1_1|Theorem 1.1]]
 (pp. 2-3);
@@ -91,3 +87,28 @@ of Problem 158.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The GRH-ARTIN row of
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|the conditional-routes market under L315]]
+takes its reservoir of primes with ord_p(2) = p - 1 from
+[[openai_2026_primitive_roots_every_admissible_integer_base/_index|OpenAI (2026), primitive roots for every admissible integer base]],
+whose prime construction runs a Brun-Hooley block sieve with
+Bombieri-Vinogradov distribution, and the row's target is
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|L568's dlog_avoidance_count lead]].
+With a = 1, pi(x;d,1) counts the primes p with d dividing p - 1, so
+Theorem 1.1 and its technical form Theorem 2.12 carry the distribution of
+the divisors of shifted primes, for revised linear-sieve weights, to level
+x^{10/17}, past the x^{7/12} that
+[[maynard_2020_primes_arithmetic_progressions_large_moduli_ii/_index|Maynard]]
+gives for Iwaniec's weights: the kind of input a sieve on p - 1, and so on
+the index (p - 1)/ord_p(2), consumes. That is context and a possible
+technique, not a consumed result: the estimates average over moduli with
+signed sieve weights for one fixed residue class and give no bound for a
+single modulus or uniformly over residues, they say nothing about ord_p(2)
+or about the prime divisors of a rung 2^E - 3^k, and they advance none of
+the market's bridges THIN-ARTIN, CRT-ORDER and DL-POSITION. The row's kill
+for L568's every-rung target, by
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73 (vi)]],
+stands as the market records it.

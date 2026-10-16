@@ -6,9 +6,8 @@ desc: |
   ... of finite sums of distinct powers of q, 1 < q < 2: consecutive gaps are
   at most 1; they equal 1 infinitely often when q exceeds the golden ratio;
   gaps tending to 0 force an infinite expansion of 1 with arbitrarily long
-  zero runs; and for the Pisot root of q^3 = q^2 + 1 the gaps do not tend to
-  0. The source of Problem 1096's "x_{k+1} - x_k <= 1" and its Pisot
-  obstruction.
+  zero runs; and for the Pisot root of q^3 = q^2 + 1 the gaps do not
+  tend to 0.
 created: 2026-09-18T16:15:00Z
 updated: 2026-10-08T15:26:31Z
 ---
@@ -38,8 +37,7 @@ of consecutive $0$ digits unless it is a finite expansion", take the real
 zero of $q^3-q^2-1$, a Pisot number below $A$ with the finite expansion
 $1=q^{-1}+q^{-3}$ and $2^{\aleph_0}$ expansions "(because $q<A$)", the
 case $x=1$ of Theorem 3 and the result recalled from [5] on p. 385, and conclude
-from c) that $y_{n+1}-y_n\not\to0$. The sequence $(y_n)$ is the sequence
-$(x_k)$ of Problem 1096, with $x_1=0$, $x_2=1$, $x_3=q$.
+from c) that $y_{n+1}-y_n\not\to0$.
 
 **Source.** P. Erdős, I. Joó and V. Komornik, *Characterization of the unique
 expansions $1=\sum_{i=1}^\infty q^{-n_i}$ and related problems*, Bull. Soc.
@@ -81,11 +79,9 @@ Sövegjártó, "to appear") and [9] (Rauzy, "to appear"), not held, for d).
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E1096/_index|Problem 1096]]: a) is the bound
-  $x_{k+1}-x_k\le1$ for all $k$ erdosproblems.com attributes to this paper; c)
-  and d) are the paper's Pisot obstruction, one explicit Pisot number below the
-  golden ratio whose gaps do not tend to $0$ and, with the recalled Pisot
-  fact, the mechanism erdosproblems.com summarizes as "any Pisot--Vijayaraghavan
-  number cannot have this property" (the general statement $L(q)>0$ for all
-  Pisot numbers is attributed to this paper by the authors' 1998 sequel and
-  is not printed here as a theorem).
+Context only, through the source card's tie to
+[[akiyama_frougny_sakarovitch_2008/_index|Akiyama–Frougny–Sakarovitch (2008)]].
+With the recalled Pisot fact, c) excludes every Pisot number in $(1,2)$ from
+$y_{n+1}-y_n\to0$, a consequence the paper does not state as a theorem; the
+general statement $L(q)>0$ for all Pisot numbers is attributed to this paper
+by the authors' 1998 sequel and is not printed here as a theorem.

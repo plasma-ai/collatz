@@ -1,14 +1,20 @@
 ---
 name: balandraud_2012_addition_theorem_maximal_zero_sum_free_sets
+title: "Balandraud (2012): An addition theorem and maximal zero-sum free sets in Z/pZ"
 desc: |
-  Bounds the subsum set of a set disjoint from its negative in Z/pZ and
-  thereby proves Selfridge's 1976 conjecture on maximal zero-sum free sets.
+  Proves by the polynomial method that the subset sums of a set A in Z/pZ
+  disjoint from -A fill at least min(p, 1 + |A|(|A|+1)/2) classes, with a
+  form for sequences, and deduces Selfridge's conjecture on maximal zero-sum
+  free sets; additive-combinatorics context for the residue coverage of carry
+  sums on the corner window's p-adic depth wall.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T15:15:16Z
 ---
 
-# balandraud_2012_addition_theorem_maximal_zero_sum_free_sets
+# Balandraud (2012): An addition theorem and maximal zero-sum free sets in Z/pZ
 
 [[_index|..]]
 
@@ -50,10 +56,7 @@ multiplicity of an element of a zero-sum free sequence in Z/pZ in terms of the
 sequence's length (Theorem 7, p. 14). As the main application, the paper shows
 that for every prime p a zero-sum free set in Z/pZ of maximum size has exactly k
 elements, where k is the largest integer with k(k+1)/2 < p, confirming a
-conjecture of Selfridge from 1976. For problem 540 (whether every subset of
-Z/NZ of size >> N^(1/2) has a nonempty zero-sum subset, settled for every N by
-Szemeredi in 1970) this is a refinement, not the resolution: it gives the exact
-maximum size of a zero-sum free set for prime N = p, about sqrt(2p).
+conjecture of Selfridge from 1976.
 
 The copy read for this card is arXiv:0907.3492v1 (20 July 2009, 17 pp.), the
 only arXiv version, whose labels and pagination are used here (the Selfridge
@@ -77,16 +80,6 @@ The arXiv record names arXiv's non-exclusive distribution license
 (arXiv:0907.3492), every other right reserved.
 
 Source: <https://arxiv.org/abs/0907.3492>.
-
-**Bears on.**
-
-- [[../wiki/problems/integer_sequences/E0540/_index|Problem 540]]:
-  [[balandraud_2012_addition_theorem_maximal_zero_sum_free_sets/theorem_9|Theorem 9]] gives, for prime $N=p$, the exact largest size
-  $k$ of a zero-sum free subset of $\mathbb Z/p\mathbb Z$, the greatest
-  integer with $k(k+1)/2<p$, so every subset with more than $k$ elements has
-  a nonempty zero-sum subset and $\{1,\ldots,k\}$ shows this is sharp;
-  $k$ is $\sqrt{2p}+O(1)$. Composite $N$ is not treated. Theorem 5 bears on
-  the problem only through Theorem 9.
 
 **Results.**
 
@@ -114,3 +107,25 @@ Source: <https://arxiv.org/abs/0907.3492>.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result. On
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|the corner window's p-adic depth wall]],
+Theorem 7 (a candidate proof awaiting adversarial audit) shows that the carry
+set of a cell contains a translate of the subset sums of the $s$ weights
+$v_i=3^{k-i}2^{2i-2}$, each a unit modulo every $M$ prime to 6, and that these
+subset sums grow by at least one class per weight, so every such modulus with
+$M\le s+1$ sees the whole of $\mathbb Z/M$ and excludes nothing. For a prime
+modulus $p\ge5$,
+[[balandraud_2012_addition_theorem_maximal_zero_sum_free_sets/theorem_6|Theorem 6]]
+bounds from below the number of subset sums of any sequence of nonzero
+residues by $\min(p,1+\sum_i i\,l_i)$, with $l_1\ge\cdots\ge l_d$ the
+multiplicities of its couples $\{x,-x\}$. When the weights lie in $s$ distinct
+couples modulo $p$, that is when no power $(4/3)^e$ with $0<e<s$ is $\pm1$
+modulo $p$, the bound is $\min(p,1+s(s+1)/2)$, a possible technique for proving
+such primes blind up to about $s^2/2$ rather than $s+1$ (an observation of this
+card). It covers prime moduli only, its gain depends on the order of $4/3$
+modulo $p$, and it does not reach the full modulus, which the page places above
+the covering threshold. The zero-sum free results, Theorem 9 and Proposition 4,
+are not used. No claim or lead cites the source.

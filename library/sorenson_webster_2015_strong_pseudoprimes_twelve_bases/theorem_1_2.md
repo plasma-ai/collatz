@@ -59,10 +59,3 @@ $X=B^{1/3}$ and the bound $B^{2/3+o(1)}$.
 
 Bleichenbacher's GCD condition (Theorem 2.3, p. 4); Lemma 3.4 (p. 10, from
 the paper's reference [10], Cor. 2.4) and Theorem 3.5 (p. 10).
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E1057/_index|Problem 1057]], which
-  asks whether the count $C(x)$ of Carmichael numbers up to $x$ is
-  $x^{1-o(1)}$: the theorem bounds the cost of a search for strong
-  pseudoprimes with two prime factors and says nothing about $C(x)$.

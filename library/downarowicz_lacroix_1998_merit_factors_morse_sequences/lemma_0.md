@@ -70,17 +70,3 @@ $\lVert P_A\rVert_4^4=1+2\sum_{n=1}^{a-1}\lvert\Phi_A(n)\rvert^2$.
 ## Dependencies
 
 None beyond Parseval's identity on the circle.
-
-## Bears on
-
-- [[../wiki/problems/polynomials/E1150/_index|Problem 1150]]: for a polynomial
-  $Q$ of degree $n$ with coefficients $\pm1$ and $A$ its coefficient word,
-  $P_A=Q/\sqrt{n+1}$, and the lemma reads
-  $\lVert Q\rVert_4^4/(n+1)^2=1+2M_A$. With
-  $\lVert P_A\rVert_4^4\le\lVert P_A\rVert_\infty^2\lVert P_A\rVert_2^2$, a
-  uniform bound $M_A\ge\delta>0$ over binary words would give
-  $\max_{\lvert z\rvert=1}\lvert Q(z)\rvert\ge\sqrt{(1+2\delta)(n+1)}$, the
-  problem's gap. The lemma itself proves no such bound; it is the identity
-  that links merit factors to the problem's $L^\infty$ question, and the
-  [[downarowicz_lacroix_1998_merit_factors_morse_sequences/_index|source card]]
-  works the comparison out.

@@ -4,7 +4,7 @@ title: "Theorem 1: the exponent variants in phi(n) and sigma(n) are irrational"
 desc: |
   Proves that the sums of one over t to the phi(n) and one over t to the
   sigma(n) are irrational for every integer base t above one; an exponent
-  variant, not the totient or divisor-sum series of problems 249 and 250.
+  variant, not the series with phi(n) or sigma(n) as coefficients.
 created: 2026-09-17T07:21:00Z
 updated: 2026-10-07T20:23:45Z
 ---
@@ -79,12 +79,12 @@ of multiplicative functions but had not proved it.
 These steps were read for structure and are recorded as a sketch; no
 complete rewritten proof and no independent review exist here.
 
-## Relation to Problems 249 and 250
+## Relation to the coefficient series
 
 These are the exponent variants: $\varphi(n)$ and $\sigma(n)$ sit in the
-exponent of $t$. Problems 249 and 250 ask about $\sum\varphi(n)/2^n$ and
-$\sum\sigma(n)/2^n$, where the arithmetic function is the coefficient, and
-the theorem says nothing about them; the same paper states on p. 212 that
+exponent of $t$. The series $\sum\varphi(n)/t^n$ and $\sum\sigma(n)/t^n$,
+where the arithmetic function is the coefficient, are different, and the
+theorem says nothing about them; the same paper states on p. 212 that
 those series could not be proved irrational (see
 [[erdos_1957_irrationality_certain_series/remark_p212|the remark on p. 212]]).
 The sentence "It is not too hard to prove that
@@ -92,6 +92,8 @@ $\sum_n\frac{1}{2^{\phi(n)}}$ and $\sum_n\frac{1}{2^{\sigma(n)}}$ are
 irrational" on printed p. 61 of the 1980 Erdős–Graham monograph refers to
 this theorem.
 
-**Bears on.** [[../wiki/problems/irrationality/E0249/_index|#249]] and
-[[../wiki/problems/irrationality/E0250/_index|#250]], as an adjacent exponent variant
-only; it is not progress on either problem.
+**Bears on.**
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's tschakaloff_ramp_seed_irrationality lead]]:
+context only, through the sparse-series criterion
+[[erdos_1957_irrationality_certain_series/lemma_1|Lemma 1]], as the
+[[erdos_1957_irrationality_certain_series/_index|source card]] says.

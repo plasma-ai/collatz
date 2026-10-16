@@ -1,17 +1,20 @@
 ---
 name: hancl_2010_irrationality_factorial_series_ii
+title: "Hančl–Tijdeman (2010): On the irrationality of factorial series II"
 desc: |
-  Proves irrationality for factorial series whose numerators behave like a
-  geometric progression along long stretches, including the linear
-  independence of one and the sums of pi(n) to the m over n factorial and
-  elementary proofs that e to the m and pi are irrational, and records that
-  Schlage-Puchta confirmed Erdős's claim for the prime powers.
+  Irrationality of factorial series whose numerators run geometrically along
+  long stretches, and of sums of m^(b_n)/n! with b_n the counting function of
+  a sparse set, by comparing divisibility with size. A possible technique for
+  the sparse u^(D(n)) twist of the ramp series in the L527 lead
+  sparse_twist_minimal_fold.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-17T07:55:00Z
 updated: 2026-10-08T15:54:55Z
 ---
 
-# hancl_2010_irrationality_factorial_series_ii
+# Hančl–Tijdeman (2010): On the irrationality of factorial series II
 
 [[_index|..]]
 
@@ -123,14 +126,14 @@ Corollary 4.2 (p. 15).
   $b_n=o(n\log n)$; Corollary 4.2 derives $\pi\notin\mathbb{Q}$ from it
   with $m=it$, $b_n=n$ (p. 15).
 
-## The paper on the prime power factorial series and on problem 252
+## The paper on the prime power and divisor-sum factorial series
 
 The introduction (p. 2) recalls the Erdős–Straus criterion in the form refined
 by the authors [7] and by Tijdeman and Yuan [16]: whenever $a_{n+1}-a_n=o(n)$
 and $a_n/(n-1)$ is not eventually constant, $S=\sum a_n/n!$ is irrational. This
 contains Erdős's theorem [2] that $\sum_{n=1}^{\infty}p_n/n!\notin\mathbb{Q}$,
 with $\{p_n\}$ the primes in increasing order. On the higher powers the authors
-write, in the sentence this card relies on: "Erdős's claim that
+write: "Erdős's claim that
 $\sum_{n=1}^{\infty}\frac{p_n^k}{n!}\notin\mathbb{Q}$ is irrational for
 $k=2,3,\ldots$ was recently confirmed by Schlage-Puchta [14]" (p. 2). The page
 then recalls that Erdős and Straus [4] proved by the same method that $1$,
@@ -148,20 +151,16 @@ The references resolve (pp. 16--17) to [2]
 [[erdos_1958_sur_certaines_series_valeur_irrationnelle_french/_index|Erdős 1958]],
 [3] Erdős–Kac, Problem 4518, Amer. Math. Monthly 61 (1954), 264, [4]
 [[erdos_1974_irrationality_certain_series/_index|Erdős–Straus 1974]],
-[5]
-[[irrationality/friedlander_2007_irrationality_divisor_function_series/_index|Friedlander–Luca–Stoiciu 2007]],
-[7]
+[5] Friedlander, Luca and Stoiciu, *On the irrationality of a divisor
+function series* (2007), [7]
 [[hancl_2004_irrationality_cantor_series/_index|Hančl–Tijdeman 2004]],
-[13]
-[[irrationality/schlagepuchta_2006_irrationality_number_theoretical_series/_index|Schlage-Puchta 2006]],
-[14]
-[[irrationality/schlagepuchta_2011_irrationality_number_theoretical_series/_index|Schlage-Puchta 2007]]
-and [16]
-[[irrationality/tijdeman_2002_rationality_cantor_ahmes_series/_index|Tijdeman–Yuan 2002]].
+[13] Schlage-Puchta, *The irrationality of a number theoretical series*
+(2006), [14] Schlage-Puchta, *The irrationality of some number theoretical
+series* (2007) and [16] Tijdeman and Yuan, *On the rationality of Cantor and
+Ahmes series* (2002).
 The sentence on [14] is a report, by authors other than Schlage-Puchta, that
-the cases $k\ge2$ of the theorem the remark on erdosproblems.com/251
-attributes to Erdős 1958 were proved in [14]; the paper does not check that
-proof.
+the cases $k\ge2$ of Erdős's claim were proved in [14]; the paper does not
+check that proof.
 
 ## Compiled scope
 
@@ -171,16 +170,24 @@ introduction (pp. 1--2). The proofs of these results were read for
 structure only. No proof is rewritten and none has been independently
 reviewed.
 
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]] (mention: p. 2
-reports that Schlage-Puchta [14] confirmed Erdős's claim that
-$\sum p_n^k/n!$ is irrational for $k=2,3,\ldots$, the series of the
-erdosproblems.com remark on the problem page; nothing in the paper concerns
-$\sum p_n/2^n$),
-[[../wiki/problems/irrationality/E0252/_index|#252]] (mention: p. 2 lists who
-proved the irrationality of $\sum\sigma_k(n)/n!$ for $k=0,1,2,3$ and
-reports a proof for $k>3$ under a twin prime condition; no theorem of the
-paper concerns $\sigma_k$). None of the paper's numbered results bears on an
-erdosproblems.com problem.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result.
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/sparse_twist_minimal_fold/_index|The L527 lead sparse_twist_minimal_fold]]
+asks for the 2-adic irrationality of the ramp series
+$F_S(z)=\sum_nz^nQ^{-\binom n2}u^{D(n)}$, $u=2/3$, for every infinite
+density-zero set $S$, with $D(n)=\#(S\cap[0,n))$.
+[[hancl_2010_irrationality_factorial_series_ii/theorem_4_1|Corollary 4.1]]
+proves $\sum m^{b_n}/n!$ irrational for $b_n$ the counting function of a set
+of lower density below $1/(m-1)$, a twist of the same shape, and the proof
+of Theorem 4.1 compares the power of $m$ dividing a cleared remainder with
+the remainder's size. The specialized 2-adic Tschakaloff lemma of
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the ramp-seed lead]]
+compares an exact 2-adic valuation with an Archimedean height in the same
+spirit. The paper works with factorial denominators at the Archimedean place,
+its integer base $m$ is not the twist $u=2/3$, and its series are not
+$q$-series, so nothing here transfers to $F_S$ without a new argument; no
+lead or claim consumes the source.

@@ -1,16 +1,20 @@
 ---
 name: bourgain_2018_paper_erdos_szekeres
+title: "Bourgain–Chang (2018): On a paper of Erdős and Szekeres"
 desc: |
-  Revisits the Erdős–Szekeres product problem: builds dense sets of n
-  exponents whose maximum modulus is at most exp of a constant times root n
-  times root log n times log log n, shows almost full sets force exponential
-  growth, and bounds the product below through dissociated subsets.
+  Bounds the maximum on the unit circle of a product of factors |1 - z^a|:
+  dense exponent sets with a small maximum, an exponential lower bound for
+  almost full sets, and a lower bound through a dissociated subset. A
+  possible technique for the Riesz-product phase sums of the cycle shell's
+  corner window and the cosine products of the digit-fiber count.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T10:50:00Z
 updated: 2026-10-08T14:33:26Z
 ---
 
-# bourgain_2018_paper_erdos_szekeres
+# Bourgain–Chang (2018): On a paper of Erdős and Szekeres
 
 [[_index|..]]
 
@@ -34,8 +38,7 @@ proved as Proposition 4.1 through an L1 bound for the log-sum.
 
 J. Bourgain and M.-C. Chang, *On a paper of Erdös and Szekeres* (the
 preprint's spelling), J. Anal. Math. **136** (2018), no. 1, 253--271; DOI
-10.1007/s11854-018-0060-9; arXiv:1509.08411 [math.NT]. The problem page
-cites the article as "J. Anal. Math. (2018), 253-271"; the volume and issue
+10.1007/s11854-018-0060-9; arXiv:1509.08411 [math.NT]. The volume and issue
 are from the Crossref record read 2026-09-17 (UTC).
 
 The copy read for this card is
@@ -122,21 +125,28 @@ and
 [[bourgain_2018_paper_erdos_szekeres/proposition_1_3|Proposition 1.3]]
 state the three main results with their restatements.
 
-**Bears on.** [[../wiki/problems/analysis/E0256/_index|#256]], which asks to
-estimate $f(n)$ and whether $\log f(n)\gg n^c$: the paper records that the
-lower bound $f(n)\ge\sqrt{2n}$ is still unimproved.
-[[bourgain_2018_paper_erdos_szekeres/proposition_1_1|Proposition 1.1]]
-constructs sets of distinct exponents of density about $1/2$ with
-$\log M\ll\sqrt n\sqrt{\log n}\log\log n$, an upper bound for $f_*(n)$, and
-so for $f(n)\le f_*(n)$, at the sizes it produces; the paper states no new
-bound for $f_*(n)$ at every $n$, and the bound does not bear on the question
-whether $\log f(n)\gg n^c$.
-[[bourgain_2018_paper_erdos_szekeres/proposition_1_2|Proposition 1.2]]
-and
-[[bourgain_2018_paper_erdos_szekeres/proposition_1_3|Proposition 1.3]]
-bound $M$ below only for almost full exponent sets and for sets containing a
-large dissociated subset; neither gives a lower bound for $f(n)$ or
-$f_*(n)$.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result.
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_corner_displacement/_index|The corner-displacement door of the cycle shell L526]]
+records, unprobed, the entry "Ladder Riesz phase sums": a Riesz-product-like
+generating structure with frequencies $3^j2^{K-1-j}$, for which it asks to
+import signed phase estimates.
+[[bourgain_2018_paper_erdos_szekeres/proposition_1_3|Proposition 1.3]]
+bounds the maximum of $\prod_i|1-z^{a_i}|$ on the unit circle from below when
+the exponents contain a dissociated set. Those frequencies have pairwise
+distinct 2-adic valuations, so no nontrivial relation with coefficients
+$0,\pm1$ holds among them, and they form a dissociated set in the paper's
+sense. The proposition gives only a lower bound for the maximum over the
+circle, not a value at a prescribed phase, and this card does not check that
+the door's phase sum has the form of the paper's product.
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|L568's digit-fiber count lead]]
+needs the product of Dirichlet kernels in its transform to be small away from
+the resonant frequencies. Each factor $\sin(\pi2^dx)/\sin(\pi x)$ has modulus
+$|1-e^{2\pi i2^dx}|/|1-e^{2\pi ix}|$, and Lemma 2.1 bounds
+$\log|1-e^{2\pi i\theta}|$ from above for every $\theta$; it bounds the
+numerators, not the denominators, so it supplies at most one half of such an
+estimate. No lead or claim consumes the source.

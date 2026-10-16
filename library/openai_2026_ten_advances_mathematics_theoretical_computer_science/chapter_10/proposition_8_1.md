@@ -57,9 +57,3 @@ in $[0,1]$ cannot do.
 
 Same chapter: Lemma 5.2 (p. 244), the parameter choices (13)--(15) (p. 245),
 Lemma 7.1 (p. 246). External: none named.
-
-## Bears on
-
-- [[../wiki/problems/extremal_graph_theory/E0146/_index|Problem 146]]: the exclusion half
-  of the accepted disproof; the edge count of $G_m$ and the padding that
-  finish Theorem 1.2 are on pp. 247--248.

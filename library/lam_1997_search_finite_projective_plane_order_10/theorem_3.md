@@ -42,8 +42,8 @@ not be a $0$--$1$ matrix, so Theorem 4 does not give a plane.
 revision dated November 30, 2005, identified on the
 [[lam_1997_search_finite_projective_plane_order_10/_index|source card]];
 pages are that revision's own. The article attributes the theorem to Bruck
-and Ryser, Can. J. Math. 1 (1949), 88--93 (its reference [7]), recorded on
-[[set_systems/bruck_1949_nonexistence_certain_finite_projective_planes/_index|that paper's card]].
+and Ryser, *The nonexistence of certain finite projective planes*, Can. J.
+Math. 1 (1949), 88--93 (its reference [7]).
 
 **Read depth.** Claims checked: the statement, the definition and the
 consequences above were read clause by clause on the page images. The
@@ -56,14 +56,3 @@ the incidence matrix $A$ of the plane, which satisfies $AA^T=nI+J$ ($I$ the
 identity, $J$ the all-ones matrix), and shows that this equation forces $n$
 to be a sum of two integer squares when $n\equiv1,2\pmod4$. The proof is in
 Bruck and Ryser's 1949 paper.
-
-## Bears on
-
-- [[../wiki/problems/set_systems/E0723/_index|Problem 723]]: the problem asks
-  whether every finite projective plane has prime-power order. The theorem
-  excludes every order $n\equiv1$ or $2\pmod4$ that is not a sum of two
-  squares; the article applies it to $n=6$, and it also excludes, for
-  example, $14$, $21$ and $22$ (checked here, not stated in the article).
-  It excludes no order $n\equiv0$ or $3\pmod4$, such as $12$, and no order
-  that is a sum of two squares, such as $10$, so it does not settle the
-  problem.

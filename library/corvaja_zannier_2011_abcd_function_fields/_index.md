@@ -1,17 +1,20 @@
 ---
 name: corvaja_zannier_2011_abcd_function_fields
-title: "Corvaja and Zannier (2011): an abcd theorem over function fields"
+title: "Corvaja–Zannier (2011): An abcd theorem over function fields and applications"
 desc: |
   Bounds below the number of zeros outside S of 1 + u + v for S-units u, v on
   a curve, sharpening the abcd theorem when S is small, and applies this to
   perfect powers x^a + y^b + 1, curves on x^a + y^a + z^c = 1, and polynomial
-  Diophantine triples.
+  Diophantine triples. A function-field S-unit technique beside the held
+  Corvaja–Zannier gcd and height sources.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-09T03:10:43Z
 updated: 2026-10-08T15:50:52Z
 ---
 
-# Corvaja and Zannier (2011): an abcd theorem over function fields
+# Corvaja–Zannier (2011): An abcd theorem over function fields and applications
 
 [[_index|..]]
 
@@ -135,20 +138,21 @@ Corollary on p. 441 has no printed proof. These are **claims-checked**
 interfaces. No proof, classical or of this paper, has been reconstructed or
 independently accepted here.
 
-**Bears on.**
-
-- [[../wiki/problems/diophantine_problems/E0477/_index|Problem 477]]: the
-  recalled height bounds are possible inputs to excluding polynomial families
-  in translate equations. Applying them requires verification of the
-  normalized functions, their zero and pole support, and the nondegeneracy
-  conditions; this card does not review that application or an
-  additive-complement conclusion.
-- [[../wiki/problems/diophantine_problems/E0939/_index|Problem 939]]: the
-  Problem 939 research pages use the recalled three-summand bound in genus
-  zero and note that the recalled four-summand bound does not exclude the
-  four-term identities of $5$-powerful polynomials that they seek. The
-  recalled bounds decide no part of Problem 939, and the paper's own theorems
-  are not used there.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: an S-unit equation technique over function fields,
+beside the number-field sources of the [[diophantine_s_unit|S-unit shelf]]:
+[[bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|Bugeaud–Corvaja–Zannier
+(2003)]] on gcd(a^n - 1, b^n - 1) and
+[[corvaja_zannier_2005_height_sunit_points/_index|Corvaja–Zannier (2005)]] on
+the height of a rational function at S-unit points. Theorem 1.1 bounds below
+the number of zeros outside S of 1 + u + v for S-units u, v on a curve over an
+algebraically closed field of characteristic zero, and its proof uses Theorem
+CZ, a bound for the common zeros of u - 1 and v - 1, the function-field
+counterpart of a gcd bound. Every result is stated over function fields, and
+the paper proves nothing about integer S-units such as the powers of 2 and 3.
+The source is context and a possible technique, not a consumed result. No lead
+consumes it.

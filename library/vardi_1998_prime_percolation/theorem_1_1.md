@@ -76,9 +76,7 @@ The continuum percolation theorem of Zuev and Sidorenko (Teoret. Mat. Fiz.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0952/_index|#952]]: none as a proof. The
-  theorem concerns a random model with step bounds growing like
-  $\sqrt{\log|z|}$; the paper draws from it
-  [[vardi_1998_prime_percolation/conjecture_1_3|Conjecture 1.3]]
-  (p. 277), whose first half would give the negative answer to the problem,
-  and it establishes nothing about the Gaussian primes themselves.
+- [[collatz_stochastic_models|The stochastic-models shelf]]: a threshold
+  proved for a random model whose transfer to the Gaussian primes is only
+  conjectured (Conjecture 1.3), a heuristic-versus-proof specimen as the
+  [[vardi_1998_prime_percolation/_index|source card]] states; not consumed.

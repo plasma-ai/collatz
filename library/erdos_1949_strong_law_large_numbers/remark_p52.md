@@ -64,9 +64,7 @@ Soc. 67 (1949), 51--56; the edition read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/discrepancy/E0995/_index|Problem 995]]: (6) and (7)
-  bound the almost-everywhere growth the problem asks to estimate, for $f$
-  normalized as in the paper, from below by $N(\log\log N)^{1/2-\epsilon}$
-  for some $f$ and $n_k$ and from above by $o(N(\log N)^{1/2+\epsilon})$ for
-  all, both stated without proof. Since the lower exponent is below $1/2$,
-  (6) does not answer the problem's $o(N\sqrt{\log\log N})$ question.
+- [[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]:
+  context only; the
+  [[erdos_1949_strong_law_large_numbers/_index|source card]] states the tie
+  and its limits.

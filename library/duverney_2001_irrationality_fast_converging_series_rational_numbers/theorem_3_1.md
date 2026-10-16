@@ -97,8 +97,8 @@ beyond the pigeonhole principle.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0243/_index|Problem 243]]: through
-  [[duverney_2001_irrationality_fast_converging_series_rational_numbers/corollary_3_2|Corollary 3.2]],
-  which applies this theorem with $b_n=1$ and $a_n=\pm1$. The theorem by
-  itself leaves $p_n/q_n$ unknown, so it does not give the problem's
-  recurrence without a further argument of that kind.
+Context only for the g1 tower's Mahler line on the
+[[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601]] tape seed,
+as the
+[[duverney_2001_irrationality_fast_converging_series_rational_numbers/_index|source card]]
+records.

@@ -26,8 +26,8 @@ $$
 >\left[\frac2\pi+o(1)\right]\log n.
 $$
 
-This is the exact historical ordinary-Lagrange local question corresponding
-to [[../wiki/problems/polynomials/E1153/_index|Problem 1153]]. The printed sign is $+o(1)$.
+This is the exact historical ordinary-Lagrange local question. The printed
+sign is $+o(1)$.
 An unrestricted sequence $r_n\to0$ can be replaced by $-r_n\to0$, so this
 sign convention does not change the asymptotic formulation. In particular,
 the modern strict lower bound with $-\varepsilon_n$ uses $r_n=-\varepsilon_n$.
@@ -35,9 +35,8 @@ The parameter $n$ indexes the node sets; the interval is fixed in the modern
 asymptotic reading. No uniform shrinking-interval statement is inferred.
 
 This is a 1999 problem statement, not a proof or evidence of current status.
-Tao’s v3 theorem and its exact transfer are recorded separately at
-[[polynomials/tao_2026_local_bernstein_theory_lower_bounds_lebesgue/theorem_1_10_i_transfer|Theorem 1.10(i)]].
+Tao’s later theorem is Theorem 1.10(i) of *Local Bernstein theory, and lower
+bounds for Lebesgue constants* (Terence Tao, 2026, arXiv v3), which the
+library does not hold.
 The scan was read visually; auxiliary OCR was used only for navigation. No
 complete extraction of the surrounding booklet is claimed.
-
-**Bears on.** [[../wiki/problems/polynomials/E1153/_index|#1153]].

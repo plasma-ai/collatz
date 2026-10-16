@@ -1,10 +1,14 @@
 ---
 name: harrington_sun_wong_2022_covering_systems_odd_moduli
-title: Covering systems with odd moduli
+title: "Harrington–Sun–Wong (2022): Covering systems with odd moduli"
 desc: |
-  Studies covering systems with odd moduli when one odd prime may repeat,
-  proving square-free reduction and explicit multiplicity bounds for 7, 11,
-  and large primes.
+  Coverings of the integers by odd moduli, distinct except for one repeated
+  prime: using that prime only twice with square-free moduli would give an
+  odd covering; bounds t_7 <= 4, t_11 <= 7, t_p <= p - 5 and tau_p <= p - 1;
+  a lemma moving such covers to larger primes. Possible technique for the
+  congruence covers of L568's nonlift_congruence_cover route; not consumed.
+tags: []
+sources: []
 license:
   harrington_sun_wong_2022_covering_systems_odd_moduli.pdf: reserved
   harrington_sun_wong_2022_covering_systems_odd_moduli_arxiv_v1.pdf: CC-BY-4.0
@@ -12,7 +16,7 @@ created: 2026-09-06T00:55:24Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# Covering systems with odd moduli
+# Harrington–Sun–Wong (2022): Covering systems with odd moduli
 
 [[_index|..]]
 
@@ -92,12 +96,10 @@ Corollary 5.2 and Question 5.3 were read clause by clause on the printed pages.
 The proofs were read but not checked step by step, and the tree-diagram
 constructions were not checked to cover the integers.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]:
-every cover the paper constructs repeats one prime modulus, so none is a
-distinct odd covering and none answers Problem 7. By Theorem 3.2, the bound
-$\tau_p\leq2$ for one odd prime $p$ would give a distinct odd covering; the
-converse is not claimed. The paper's best bound is $\tau_p\leq p-1$ for
-$p\geq7$. Theorem 1.1 of
+Every cover the paper constructs repeats one prime modulus, so none is a
+distinct odd covering. By Theorem 3.2, the bound $\tau_p\leq2$ for one odd
+prime $p$ would give a distinct odd covering; the converse is not claimed. The
+paper's best bound is $\tau_p\leq p-1$ for $p\geq7$. Theorem 1.1 of
 [[balister_2021_erdos_selfridge_problem_square_free_moduli/_index|Balister et al. (2021)]],
 that a cover by distinct square-free moduli greater than $1$ has an even
 modulus, gives $\tau_p\geq2$ for every odd prime $p$, since a cover using $p$
@@ -127,3 +129,25 @@ on the Theorem 3.2 page and Lemma 5.4 on the Lemma 5.1 page.
 Only the edition under an open license is held; the source's other editions are
 not, since no license on record permits their redistribution, and the card cites
 the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result.
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's nonlift_congruence_cover route]]
+licenses anchors by the residue of their service exponent modulo a certified
+divisor $m$ of the period, with residue classes chosen to cover
+$\mathbb Z/m$, and poses a rung-uniform cover theorem with moduli drawn from
+certified orders and a bounded design size. The paper builds its covers as
+tree diagrams in which each node splits a set of integers into $p$
+congruence classes for a prime $p$, and
+[[harrington_sun_wong_2022_covering_systems_odd_moduli/lemma_5_1|Lemma 5.1]]
+moves a cover that repeats a prime $p$ to every larger prime $q$ with the
+same deficit, keeping oddness and square-freeness: a pattern for carrying a
+design from one modulus to another, should the route's cover theorem need
+one. The route's recorded designs use one small modulus ($m\le9$ through the
+recorded rungs) and need none of it. The
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/odd_frame_periodic_relaxation/_index|odd-frame relaxation lead on L527]]
+carries, as a received object, a relaxation of covering systems at odd
+moduli whose semantics it marks reconstruction-owing; the paper's covers are
+actual coverings at odd moduli and reconstruct none of that semantics. It
+says nothing about Collatz orbits, and no lead or claim cites it.

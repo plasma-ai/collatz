@@ -1,14 +1,20 @@
 ---
 name: tengely_2020_diophantine_equation_erdos_graham
+title: "Tengely–Ulas–Zygadło (2020): On a Diophantine equation of Erdős and Graham"
 desc: |
   Bounds the largest term and enumerates solutions of the Erdős-Graham
-  equation expressing n/2^n as a sum of terms a_i/2^{a_i}.
+  equation expressing n/2^n as a sum of terms a_i/2^{a_i}, by 2-adic
+  divisibility, size bounds and discrete logarithms modulo 2^(u+3) - 3.
+  Technique context for the exponential Diophantine algebra of the cycle
+  equation in the cycle area.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T16:39:21Z
 ---
 
-# tengely_2020_diophantine_equation_erdos_graham
+# Tengely–Ulas–Zygadło (2020): On a Diophantine equation of Erdős and Graham
 
 [[_index|..]]
 
@@ -89,41 +95,44 @@ were read clause by clause on the page images, for the result pages listed
 below. The solutions listed in Theorem 2.5 and the residue class of Proposition
 3.1 were recomputed in exact arithmetic, as each page records; the paper's
 searches and greedy computations were not rerun, and the proofs were read but
-not checked step by step. The claim page
-[[../wiki/problems/diophantine_problems/E0261/claims/2020_08_04_tengely_ulas_zygadlo|Tengely, Ulas and Zygadło 2020]]
-consumes Theorems 2.1, 2.5 and 3.5, Corollaries 2.9 and 3.6,
-Proposition 3.1 and Conjecture 3.7 with Remark 3.8.
-
-**Bears on.** [[../wiki/problems/diophantine_problems/E0261/_index|#261]],
-whose finite sums with at least two distinct terms are the solutions of
-(1): Theorem 3.5, with n = 1 from Theorem 2.5, verifies the problem's
-second question, whether every n has the property, for each n <= 10^4, and
-leaves it open beyond; Theorem 2.1, Theorem 2.8 and Corollary 2.9 bound the
-solutions with a fixed number of terms, finitely many for each, which
-settles neither the first nor the second question; Remark 2.2 records
-Borwein and Loring's identity, a solution for n = 2^{k+1} - k - 2 with each
-k > 1, which gives the first question's infinitely many n and is their
-result, not this paper's; for the third question,
-a rational with 2^{aleph_0} representations, Corollary 3.6 gives infinitely
-many rationals with at least nine representations and does not decide it.
+not checked step by step.
 
 **Results.**
 
-- [[tengely_2020_diophantine_equation_erdos_graham/theorem_2_1|Theorem 2.1]] (p. 2): necessary conditions on a
-  solution.
-- [[tengely_2020_diophantine_equation_erdos_graham/theorem_2_5|Theorem 2.5]] (p. 5): all solutions for 2 <= k <= 8,
-  with Theorem 2.3, Corollary 2.4 and Corollary 2.6 summarized there.
-- [[tengely_2020_diophantine_equation_erdos_graham/theorem_2_8|Theorem 2.8]] (p. 6): a_k <= 2n + 2k log_2 k.
-- [[tengely_2020_diophantine_equation_erdos_graham/corollary_2_9|Corollary 2.9]] (p. 6): a_k bounded in terms of k
-  alone.
-- [[tengely_2020_diophantine_equation_erdos_graham/proposition_3_1|Proposition 3.1]] (p. 6): a residue class of k with
-  at least five solutions, with Conjectures 3.2 and 3.3.
-- [[tengely_2020_diophantine_equation_erdos_graham/theorem_3_5|Theorem 3.5]] (p. 8): every 2 <= n <= 10^4 has a
-  solution.
-- [[tengely_2020_diophantine_equation_erdos_graham/corollary_3_6|Corollary 3.6]] (p. 10): infinitely many rationals with
-  at least nine representations.
-- [[tengely_2020_diophantine_equation_erdos_graham/conjecture_3_7|Conjecture 3.7]] (p. 11): n + k <= a_k <= 2(n + k),
-  with Remark 3.8 (p. 12).
+- [[tengely_2020_diophantine_equation_erdos_graham/theorem_2_1|Theorem 2.1]]
+  (p. 2): necessary conditions on a solution.
+- [[tengely_2020_diophantine_equation_erdos_graham/theorem_2_5|Theorem 2.5]]
+  (p. 5): all solutions for 2 <= k <= 8, with Theorem 2.3, Corollary 2.4 and
+  Corollary 2.6 summarized there.
+- [[tengely_2020_diophantine_equation_erdos_graham/theorem_2_8|Theorem 2.8]]
+  (p. 6): a_k <= 2n + 2k log_2 k.
+- [[tengely_2020_diophantine_equation_erdos_graham/corollary_2_9|Corollary 2.9]]
+  (p. 6): a_k bounded in terms of k alone.
+- [[tengely_2020_diophantine_equation_erdos_graham/proposition_3_1|Proposition 3.1]]
+  (p. 6): a residue class of k with at least five solutions, with
+  Conjectures 3.2 and 3.3.
+- [[tengely_2020_diophantine_equation_erdos_graham/theorem_3_5|Theorem 3.5]]
+  (p. 8): every 2 <= n <= 10^4 has a solution.
+- [[tengely_2020_diophantine_equation_erdos_graham/corollary_3_6|Corollary 3.6]]
+  (p. 10): infinitely many rationals with at least nine representations.
+- [[tengely_2020_diophantine_equation_erdos_graham/conjecture_3_7|Conjecture 3.7]]
+  (p. 11): n + k <= a_k <= 2(n + k), with Remark 3.8 (p. 12).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Technique context for the exponential Diophantine equations in
+powers of 2 of [[../wiki/theory/g0_cycles/_index|the cycle area]], not a
+consumed result: no claim or research page uses the paper. Equation (1) is
+polynomial-exponential, as is the cycle equation
+x_0 (2^n - 3^k) = sum_i 3^(k-i) 2^(q_i) of
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]], and the
+paper's tools are elementary ones of the same kind: clearing the denominator
+2^(a_(k-1)) to force the 2-adic divisibility of a_k by 2^(a_k - a_(k-1))
+(Theorem 2.1), size bounds from the decay of x/2^x (Theorems 2.1 and 2.8),
+and, in Proposition 3.1, a congruence in k modulo 2^(u+3) - 3 whose solutions
+recur with the order of 2 modulo that number and are found as discrete
+logarithms. Equation (1) has no power of 3, so nothing here bounds a cycle or
+constrains a parity word.

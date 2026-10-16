@@ -1,14 +1,20 @@
 ---
 name: koukoulopoulos_2025_erdos_s_integer_dilation_approximation_problem
+title: "Koukoulopoulos–Lamzouri–Lichtman (2025): Erdős's integer dilation approximation problem and GCD graphs"
 desc: |
-  Resolves Erdos's 1948 integer dilation approximation problem for discrete
-  sets of positive upper logarithmic density, using GCD graphs.
+  A discrete set of positive reals with positive upper logarithmic density
+  has, for every epsilon > 0, distinct alpha, beta and an integer n >= 1
+  with |n alpha - beta| < epsilon, resolving Erdős's 1948 problem under his
+  second hypothesis through the GCD graphs of the Duffin-Schaeffer proof. A
+  possible technique for the rational-approximation shelf.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T17:41:31Z
 ---
 
-# koukoulopoulos_2025_erdos_s_integer_dilation_approximation_problem
+# Koukoulopoulos–Lamzouri–Lichtman (2025): Erdős's integer dilation approximation problem and GCD graphs
 
 [[_index|..]]
 
@@ -46,15 +52,8 @@ which proved Theorem 1 in the special case where all ratios alpha/beta of
 distinct elements are irrational. A footnote records Erdos's 1997 prize offer
 for settling the problem. The paper does not treat Erdos's other
 condition, the divergence of sum_{alpha in A, alpha >= 2} 1/(alpha log alpha).
-For #143, Theorem 1 with epsilon = 1, read contrapositively, shows that a set A in (1,infinity) with |kx - y| >= 1 for all
-distinct x, y in A and integers k >= 1 (which, with k = 1, makes A 1-spaced and
-so discrete) has sum_{x in A, x < n} 1/x = o(log n);
-the paper does not treat the other assertion of #143, the convergence of
-sum_{x in A} 1/(x log x).
 
 Source: <https://arxiv.org/abs/2502.09539v1>.
-
-**Bears on.** [[../wiki/problems/divisors/E0143/_index|#143]]
 
 **Results.**
 
@@ -75,3 +74,18 @@ Source: <https://arxiv.org/abs/2502.09539v1>.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique for
+[[diophantine_rational_approximation|the rational-approximation shelf]], not a
+consumed result. Theorem 1 finds, in any discrete set of positive reals with
+positive upper logarithmic density, distinct elements $\alpha,\beta$ and an
+integer $n\ge1$ with $|n\alpha-\beta|<\varepsilon$, and its proof adapts the
+GCD graphs of Koukoulopoulos and Maynard's proof of the Duffin–Schaeffer
+conjecture. The shelf collects effective approximation statements about
+specific numbers, such as the distance of $(3/2)^k$ from the integers, and
+[[../wiki/theory/g1_tower/_index|the G1 tower area]] needs an effective
+irrationality measure for $\log_2 3$. The paper's statements are qualitative
+and concern dense sets: they bound the approximation of no specific number. No
+lead or claim consumes it, and no verdict changes.

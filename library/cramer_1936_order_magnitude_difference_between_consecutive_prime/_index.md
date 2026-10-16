@@ -1,14 +1,20 @@
 ---
 name: cramer_1936_order_magnitude_difference_between_consecutive_prime
+title: "Cramér (1936): On the order of magnitude of the difference between consecutive prime numbers"
 desc: |
-  Introduces the probabilistic heuristic suggesting prime gaps are O((log
-  p)^2) and proves conditional bounds limiting how often large gaps occur.
+  A random model that treats the primes as one realization of a random
+  sequence and predicts gaps of order (log p)^2, beside proved bounds, many
+  conditional on the Riemann hypothesis, on how often large gaps occur.
+  Context for the stochastic-models shelf on what a probabilistic heuristic
+  predicts for a deterministic sequence and what is proved.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# cramer_1936_order_magnitude_difference_between_consecutive_prime
+# Cramér (1936): On the order of magnitude of the difference between consecutive prime numbers
 
 [[_index|..]]
 
@@ -44,12 +50,9 @@ shows (Theorem III(b)) that this convergence for lambda > 4 holds under RH,
 while for lambda <= 2 the series diverges. The proofs rest on a set of lemmas,
 Lemma 3 among them independent of RH and yielding Hoheisel's theorem. After
 Theorem III (printed p. 45) he derives on RH that sum_{p_n <= x} (p_{n+1} -
-p_n)^2 = O(x (log x)^{3+epsilon}) for every epsilon > 0, the conditional bound
-that Problem 233 on the sum of the squared prime gaps asks to improve.
+p_n)^2 = O(x (log x)^{3+epsilon}) for every epsilon > 0.
 
 Source: <https://matwbn.icm.edu.pl/ksiazki/aa/aa2/aa212.pdf>.
-
-**Bears on.** [[../wiki/problems/primes/E0233/_index|#233]]
 
 **Results.**
 
@@ -65,3 +68,23 @@ Source: <https://matwbn.icm.edu.pl/ksiazki/aa/aa2/aa212.pdf>.
 - Square sum (printed p. 45, from (57)): On the Riemann hypothesis,
   sum_{p_n <= x} (p_{n+1} - p_n)^2 = O(x (log x)^{3+epsilon}) for every
   epsilon > 0.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. Section 1's model treats the
+primes, a deterministic sequence, as one realization of a random sequence;
+it is the classical random model for the primes and the pattern that
+[[collatz_stochastic_models|the stochastic-models shelf]] studies for the
+3x+1 map, where
+[[lagarias_weiss_1992_stochastic_models/_index|Lagarias–Weiss (1992)]] and
+[[kontorovich_lagarias_2009_stochastic_models/_index|Kontorovich–Lagarias (2009)]]
+model the trajectories and the shelf records that a model's predictions need
+a separate deterministic transfer. The paper shows the same gap: conjecture
+(4) is the model's prediction and is not proved, while Section 2 proves,
+unconditionally or under the Riemann hypothesis, only bounds on how often
+large gaps occur.
+[[../wiki/research/models_computation/automatic_certificate_kills_l347/doors/register_avoidance/_index|L347's register-avoidance door]]
+weighs a Cramér-style expected count of divisibility events against its
+measured registers, and records that a naive expectation which ignored
+deterministic sign and range constraints was a model artifact. The paper
+says nothing about the 3x+1 map, and no lead or claim consumes it.

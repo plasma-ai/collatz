@@ -82,15 +82,3 @@ The
 [[heathbrown_2000_arithmetic_applications_kloosterman_sums/lemma_p380|completion lemma and inequality (1)]]
 of the same article, and Weil's bound, display (4), recorded on the
 [[heathbrown_2000_arithmetic_applications_kloosterman_sums/equation_3|page for equation (3)]].
-
-## Bears on
-
-- [[../wiki/problems/diophantine_problems/E0445/_index|Problem 445]]: the
-  estimate counts solutions in the origin box $1\le m,n\le M$ for a general
-  residue $a$. For the problem's residue $1$ the origin case is trivial,
-  since $m=n=1$ is a solution, so the display settles no instance of the
-  problem, which asks about every translated interval $(n,n+p^c)$. The
-  article states no translated-interval result. The problem page records
-  the range $c>3/4$ for every translate through Browning and Haynes's
-  two-interval criterion, which erdosproblems.com and Browning and Haynes credit
-  to Heath-Brown.

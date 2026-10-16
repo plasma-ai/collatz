@@ -72,11 +72,7 @@ Elementary properties of the logarithm; the universal bounds of Sections
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E1221/_index|Problem 1221]]: the erdosproblems.com
-  commentary quotes these three values and the witness $a_k=\log_2(2k-1)$; the
-  $r=1$ case of the problem's constants is exactly determined, and the question
-  concerns the growth of the deviations for large $r$.
-- [[../wiki/problems/number_theory/E0480/_index|Problem 480]]: background. The
-  Chung--Graham chapter behind that problem attributes to this note the
-  constant $1/\log4$ for its clustering measure of a sequence in the unit
-  interval; that constant is $\lambda_1$ here, on the circle.
+- [[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/_index|L441's cf_lock leads]]:
+  context only, through the gaps of the rotation by $\log_23$; the
+  [[debruijn_erdos_1949_sequences_points_circle/_index|source card]] states
+  the tie and its limits.

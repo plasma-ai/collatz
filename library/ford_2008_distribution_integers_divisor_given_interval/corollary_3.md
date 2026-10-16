@@ -35,12 +35,3 @@ $$
 
 p. 373: from [[ford_2008_distribution_integers_divisor_given_interval/theorem_1|Theorem 1]] and the inequalities
 $H(x/4,\sqrt x/4,\sqrt x/2)\le A(x)\le\sum_{k\ge0}H(x/2^k,\sqrt x/2^{k+1},\sqrt x/2^k)$.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0896/_index|Problem 896]]: with
-  $x=N^2$, $A(N^2)$ is the number of distinct entries of the $N\times N$
-  multiplication table, so every $m$ counted by $F(A,B)$ is among them and
-  $\max_{A,B}F(A,B)\ll N^2/((\log N)^{\delta}(\log\log N)^{3/2})$. The
-  corollary gives the upper bound only; the matching lower bound is the
-  separate construction recorded on the problem page.

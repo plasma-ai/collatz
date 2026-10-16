@@ -2,10 +2,10 @@
 name: openai_2026_quasipolynomial_bounds_arithmetic_progressions/corollary_1_2
 title: "Corollary 1.2: divergent reciprocal sum forces progressions of every length"
 desc: |
-  The claimed resolution of Erdős's reciprocal-sum conjecture (Problem 3):
-  every set of positive integers with divergent reciprocal sum contains
-  nonconstant arithmetic progressions of every finite length, deduced from
-  Theorem 1.1 by summing the density bound over dyadic blocks.
+  The claimed resolution of Erdős's reciprocal-sum conjecture: every set of
+  positive integers with divergent reciprocal sum contains nonconstant
+  arithmetic progressions of every finite length, deduced from Theorem 1.1
+  by summing the density bound over dyadic blocks.
 created: 2026-10-06T23:57:54Z
 updated: 2026-10-08T01:29:58Z
 ---
@@ -59,17 +59,3 @@ weighted variants in Section 11.
 Theorem 1.1 of the manuscript, and nothing external beyond elementary
 summation. Theorem 1.1 itself rests on the inputs listed on its page; none
 was checked here.
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0003/_index|Problem 3]]: this corollary
-  is the problem's statement; the manuscript claims a resolution of the whole
-  problem; the claim is unverified here, the deduction from Theorem 1.1 is
-  elementary but Theorem 1.1's proof was not checked, and the page's status
-  rests on acceptance evidence.
-- [[../wiki/problems/additive_combinatorics/E0219/_index|Problem 219]]: the primes
-  have divergent reciprocal sum, so this corollary gives arbitrarily long
-  progressions of primes, the problem's statement, already proved by Green and
-  Tao; Section 11.3 of the manuscript re-derives their dense-primes theorem as
-  well; a new route, unverified here, with the page's status resting on the
-  accepted proof.

@@ -28,10 +28,10 @@ color."
 
 The abstract calls this "a set theoretic generalization of a theorem of
 Schur" (p. 257). It is the statement that later papers call the disjoint
-unions theorem; Taylor's 1981 note, filed as
-[[ramsey_theory/taylor_1981_bounds_disjoint_unions_theorem/disjoint_unions_theorem|the disjoint unions theorem]],
-attributes its first appearance to this paper and gives explicit upper
-bounds for the least such $N$.
+unions theorem; Taylor's 1981 note (A. D. Taylor, *Bounds for the Disjoint
+Unions Theorem*, J. Combin. Theory Ser. A 30 (1981), 339--344) attributes its
+first appearance to this paper and gives explicit upper bounds for the least
+such $N$.
 
 ## Proof pointer
 
@@ -48,10 +48,3 @@ the unions $\bigcup_{j\in J}S_j$, so all these unions have one color.
 **Read depth.** Claims checked: the statement was read clause by clause on the
 page image of p. 283, and the proof on pp. 283--284 was read in full and
 followed, given the main theorem. Nothing here is independently reviewed.
-
-## Bears on
-
-- [[../wiki/problems/ramsey_theory/E0531/_index|Problem 531]]: the source of
-  [[graham_rothschild_1971_ramseys_theorem_n_parameter_sets/corollary_4|Corollary 4]],
-  which gives the existence of the problem's $F(k)$; the paper gives no explicit
-  bound on $N(l,r)$.

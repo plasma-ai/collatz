@@ -124,4 +124,6 @@ The qualitative conclusion also has the separate fully elementary
 [[hough_2015_solution_minimum_modulus_problem_covering_systems/qualitative_theorem_1|proof without that input]].
 No Lean build or formal verification of this source is claimed.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].
+**Bears on.**
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's non-lift congruence-cover route]],
+as context and a possible technique only, as the source card states.

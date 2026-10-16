@@ -1,30 +1,29 @@
 ---
 name: openai_2026_quadratic_bound_jacobsthal_function
+title: "OpenAI (2026): A quadratic bound for Jacobsthal's function"
 desc: |
-  An 83-page manuscript of the OpenAI mathematics release claiming
-  h(k) ≪ k^2/(log log 3k)^2 for Jacobsthal's function over integers with at
-  most k distinct prime factors, by a lower-bound sieve at the critical
-  parameter 2 with an inverse estimate and stopped tree; the displayed
-  question of Problem 970, touching Problems 687 and 929 through
-  Y(x) = j(P(x)) - 1.
+  An 83-page release manuscript claiming h(k) ≪ k^2/(log log 3k)^2 for
+  Jacobsthal's function over integers with at most k distinct prime factors,
+  by a lower-bound sieve at the critical parameter 2 with an inverse estimate
+  and stopped tree; weak context for residue-class sieve and density
+  arguments in the divergence area. Unrefereed; claims checked.
+tags: []
+sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# openai_2026_quadratic_bound_jacobsthal_function
+# OpenAI (2026): A quadratic bound for Jacobsthal's function
 
 [[_index|..]]
-
-[[openai_2026_quadratic_bound_jacobsthal_function/evidence/_index|evidence/]]: Retains the review of the deduction that carries the release's Lean bound
-on Jacobsthal's function to Problem 687's covering function.
 
 [[openai_2026_quadratic_bound_jacobsthal_function/openai_2026_quadratic_bound_jacobsthal_function.pdf|openai_2026_quadratic_bound_jacobsthal_function.pdf]]: ...
 
 [[openai_2026_quadratic_bound_jacobsthal_function/theorem_1_1|theorem_1_1]]: The manuscript's claimed uniform bound for Jacobsthal's function over
 integers with at most k distinct prime factors, deduced from the survivor
-count of Theorem 1.2 by an upper sieve; the displayed question of Problem
-970 with an iterated-logarithm saving, unverified here.
+count of Theorem 1.2 by an upper sieve; Jacobsthal's question h(k) ≪ k^2
+with an iterated-logarithm saving, unverified here.
 
 [[openai_2026_quadratic_bound_jacobsthal_function/theorem_1_2|theorem_1_2]]: The manuscript's quantitative covering estimate: for any one forbidden
 residue class at each prime up to z, at least a constant times YV_0/B^2
@@ -63,8 +62,7 @@ and carries no arXiv identifier or journal. These are the source's own
 historical attestations and not this corpus's review: no refereed
 publication, arXiv version or independent review of the manuscript is
 recorded here and none of this card's result pages is independently
-reviewed. The review filed under `evidence/` checks a deduction from the
-release's Lean bound for Problem 687, not the manuscript.
+reviewed.
 
 Formalization, as the release lists it. The release's `lean/formalization.yaml`
 lists this manuscript among its sources and, in its status section, the main
@@ -88,19 +86,7 @@ determined; it lists two comparator statement files,
 `ComparatorChallenges/JacobsthalImproved.lean` (the iterated-logarithm bound,
 declaration `erdos_970_iterated_log`), of which only the first appears in the
 main-results list of the release's catalog. All of this is read statically from
-the release's catalog. The corpus's verification built the declaration
-`OAI.Erdos970.Erdos970Final.erdos_970_quadratic` and checked its axioms
-(`propext`, `Classical.choice` and `Quot.sound` only). That verification covers
-Problem 970's displayed question, whether $h(k)\ll k^2$, answered yes: one
-absolute $C>0$ gives $h(k)\le Ck^2$ for every $k\ge1$, where $h$ counts $n$ by
-distinct prime factors and a block of consecutive integers may start at any
-integer; the order-of-magnitude question, which carried the OPEN label, is not
-settled. The record is kept on the claim page of
-[[../wiki/problems/integer_sequences/E0970/_index|Problem 970]], not on this
-card. The declaration states a bound for $h(k)$ alone: no bound for $Y(x)$ or
-$S(k)$ is a declaration of the release, and `erdos_970_iterated_log` is not
-named in that record. A Lean statement of the bound is not a proof of Problem
-970's order-of-magnitude question, which the release's page itself leaves open.
+the release's catalog.
 
 Companions: the release files this manuscript alone; no companion, alternate
 proof or consequence manuscript is listed.
@@ -285,33 +271,15 @@ reviewed.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0970/_index|Problem 970]]: claimed answer
-  to the displayed question. Theorem 1.1 is the problem's $h(k)$ (the page's
-  $\max\{j(n):\omega(n)\le k\}$, the manuscript's supremum) with the claimed
-  bound $h(k)\ll k^2/(\log\log 3k)^2$, which contains Jacobsthal's
-  $h(k)\ll k^2$ with an iterated-logarithm saving; the order of magnitude,
-  to which the page's label attaches, stays between the recorded lower bound
-  $k(\log k)^2\log_3k/\log_2k$ and this bound, and the manuscript says so.
-  The claim is unverified here; the page's status rests on its acceptance
-  evidence.
-- [[../wiki/problems/integer_sequences/E0687/_index|Problem 687]]: answer to
-  the first displayed question through the formal bound. The manuscript
-  bounds $h(k)$, which relates to the problem's $Y(x)$ through
-  $Y(x)=j(P(x))-1$ (Ford, Green, Konyagin, Maynard and Tao), where $P(x)$ is
-  the product of the primes up to $x$. With $\omega(P(x))=\pi(x)$ and
-  Chebyshev's bound, the declaration `erdos_970_quadratic` gives
-  $Y(x)\ll x^2/(\log x)^2=o(x^2)$, a deduction checked in the
-  [[openai_2026_quadratic_bound_jacobsthal_function/evidence/verify/covering_bound_review|filed review]]
-  and accepted on the problem's claim page as a partial claim. The
-  manuscript does not state a bound for $Y$ or name this problem; the page's
-  status rests on its acceptance evidence.
-- [[../wiki/problems/integer_sequences/E0929/_index|Problem 929]]: context.
-  The problem's $S(k)$ is tied to the same covering quantity $Y(x)$; the
-  manuscript does not name this problem, and the page's status rests on its
-  acceptance evidence.
-- [[integer_sequences/iwaniec_1978_problem_jacobsthal/_index|Iwaniec 1978]]:
-  comparison. The manuscript cites the Theorem and Corollary of p. 226,
-  $h(k)\ll k^2\log^2k$, as the previous best uniform bound, which Theorem 1.1
-  claims to improve by a factor $(\log k\log\log k)^2$; the claim is
-  unverified here, and while it stays so the card's bound remains the best
-  held bound from a refereed source.
+**Bears on.** Weak context only; no verdict changes. Theorem 1.2 is a
+lower-bound sieve for the integers of an interval that avoid one prescribed
+residue class at every prime up to z, and Theorem 1.1 bounds the longest run
+of consecutive integers that the divisibility classes of k primes can cover.
+Residue-class sieve and density arguments run through
+[[../wiki/theory/g2_divergence/_index|the divergence area]], with its density
+barriers, and through the positive-density convergence results on
+[[../wiki/research/frontiers|the frontier map]]
+("Positive-density convergence and the remaining starts"). The manuscript
+treats no iteration and no Collatz set, so it is at most a sieve technique to
+compare against there, not a consumed result. Unrefereed, claims checked, no
+proof verified; no claim cites it and no lead is opened.

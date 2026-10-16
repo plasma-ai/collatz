@@ -40,6 +40,11 @@ For $k=2$ the coefficient is $3/\log12=1.2072888131\ldots$ (p. 2). The
 exceptional set is not made effective: the paper attributes this to the
 qualitative exceptional-subspace input behind Theorem 1.4 (Remark 9.2,
 p. 26) and asks for a power-saving bound as Question 9.5 (p. 26).
+With
+[[li_2026_prime_power_rarefaction_density_one_lower/theorem_1_2|Theorem 1.2]]
+it places $g_k(n)/\log n$ between $3(k-1)/\log12-\varepsilon$ and
+$(k-1)/\log2+o(1)$ for almost all $n$, and the paper asks whether
+$(k-1)/\log2$ is the true constant (Question 9.3, p. 26).
 
 ## Proof pointer
 
@@ -67,16 +72,3 @@ consequence of the $p$-adic subspace theorem, through External Lemma 5.1,
 Lemmas 5.2 and 5.3 and Proposition 5.4 (pp. 10--13). Read depth: claims checked; the statement
 and definition (1.1) were read clause by clause on the print, the proof for
 its structure only.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0400/_index|Problem 400]]: the
-  problem's $g_k(n)$ is the paper's (1.1), and the paper names the problem
-  (p. 1). The theorem is a lower bound for the almost-all order of
-  $g_k(n)$, with coefficient $3(k-1)/\log12$; with
-  [[li_2026_prime_power_rarefaction_density_one_lower/theorem_1_2|Theorem 1.2]]
-  it places $g_k(n)/\log n$ between $3(k-1)/\log12-\varepsilon$ and
-  $(k-1)/\log2+o(1)$ for almost all $n$. It does not show that a constant
-  $c_k$ with $g_k(n)=c_k\log x+o(\log x)$ for almost all $n<x$ exists, and
-  the paper asks whether $(k-1)/\log2$ is the true constant (Question 9.3,
-  p. 26).

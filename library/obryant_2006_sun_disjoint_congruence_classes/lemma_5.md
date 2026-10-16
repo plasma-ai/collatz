@@ -61,8 +61,7 @@ element of the two original classes.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0202/_index|Problem 202]]: the lemma
-  is a necessary condition on the moduli of any family of pairwise disjoint
-  congruence classes, including the families with distinct moduli that
-  problem counts. The paper does not
-  apply it to that problem's maximum.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context only; the
+  [[obryant_2006_sun_disjoint_congruence_classes/_index|source card]] states
+  the tie.

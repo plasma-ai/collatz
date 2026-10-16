@@ -70,14 +70,3 @@ fails for a composite modulus.
 [[glibichuk_2006_combinatorial_properties_sets_residues_modulo_prime/theorem_1|Theorem 1]]
 (p. 385); the technique of Karatsuba's papers [4], [6] for the distinctness
 and antisymmetry of $B_k$; Chebyshev's lower bound for $\pi(x)$.
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E1180/_index|Problem 1180]]: for every
-  $\varepsilon>0$ and every prime $p$ large enough in terms of $\varepsilon$,
-  every residue modulo $p$ is a sum of $m$ elements of
-  $\{n^{-1}:1\le n\le p^\varepsilon\}$ for each integer
-  $m>8([1/\varepsilon+1/2]+1)^2$, with repetition allowed, as the problem's
-  wording allows. The primes below the threshold are outside the lemma.
-  [[glibichuk_2006_combinatorial_properties_sets_residues_modulo_prime/theorem_3|Theorem 3]]
-  is the form with pairwise distinct summands.

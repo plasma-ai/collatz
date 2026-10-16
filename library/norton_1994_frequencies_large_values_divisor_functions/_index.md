@@ -1,13 +1,20 @@
 ---
 name: norton_1994_frequencies_large_values_divisor_functions
-title: On the frequencies of large values of divisor functions
-desc: Norton's upper tail estimate supplies a precise external input for counting primitive covering numbers.
+title: "Norton (1994): On the frequencies of large values of divisor functions"
+desc: |
+  Norton (1994): upper and lower bounds for how many n <= x have a generalized
+  divisor function d_z(n) above a large threshold; the ordinary-divisor upper
+  tail of Theorem 1.11 is recorded. It is an input to McNew–Setty's count of
+  primitive covering numbers, a weak two-step tie to the odd-frame covering
+  lead on L527.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-05T07:47:17Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T20:33:23Z
 ---
 
-# On the frequencies of large values of divisor functions
+# Norton (1994): On the frequencies of large values of divisor functions
 
 [[_index|..]]
 
@@ -47,5 +54,16 @@ Other estimates and proofs in the paper remain to be compiled.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: an analytic input for the number
-  of primitive covering periods, not a resolution of odd-covering existence.
+**Bears on.** A weak, two-step tie. Theorem 1.11's tail bound for integers
+with many divisors is an input to
+[[mcnew_2026_densities_covering_numbers_abundant_numbers/theorem_2_3|McNew–Setty's bound on primitive covering numbers]],
+the integers $n$ whose distinct divisors greater than one serve as the moduli
+of a covering system while no proper divisor of $n$ has that property.
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/odd_frame_periodic_relaxation/_index|The odd-frame periodic relaxation lead on L527]]
+reads the 2-adic aperiodicity forcing against a covering frame, an ambient
+modulus in the covering-system sense, and carries a received relaxation at
+odd frames; a count of the moduli that support covers could serve that
+covering-frame side. This is context, not a consumed result: the lead uses
+no count of covering numbers, its covering semantics are not held in the
+corpus, and the source says nothing about covering systems, parity words or
+Collatz orbits.

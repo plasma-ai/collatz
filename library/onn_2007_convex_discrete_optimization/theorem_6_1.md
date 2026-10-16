@@ -67,7 +67,3 @@ None within the paper. The paper derives from it Corollary 6.2 (p. 52),
 NP-completeness of feasibility for $r\times c\times3$ line-sum tables.
 Read depth: claims checked; the statement and the definition were read
 clause by clause, the outline for its structure.
-
-## Bears on
-
-No Erdős problem in the corpus.

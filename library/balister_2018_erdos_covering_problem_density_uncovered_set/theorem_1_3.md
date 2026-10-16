@@ -27,6 +27,3 @@ p. 4, the same assertion was labeled **Conjecture 1.3** and its proof was
 announced for elsewhere. The published 2022 version labels it a theorem
 and cites the separate published paper. The two PDFs are therefore not
 presented as interchangeable versions.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0007/_index|Problem 7]], only for the
-square-free case; arbitrary odd moduli remain outside this assertion.

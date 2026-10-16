@@ -84,13 +84,3 @@ hypotheses.
 
 [[adiceam_2021_cut_project_quasicrystals_lattices_dense_forests/theorem_5_2|Theorem 5.2]],
 Definition 5.1, Proposition 7.1 and Lemmas 7.2-7.5 of the same paper.
-
-## Bears on
-
-- [[../wiki/problems/discrete_geometry/E0188/_index|Problem 188]]: the paper
-  does not mention the problem. In a coloring as the problem asks, the red
-  points have no two at distance $1$ and include a point of every
-  $K_*$-term progression with unit step (an observation of this page): an
-  exact condition on equally spaced points, where a dense forest need only
-  come within $\varepsilon$ of every long segment. This result gives no
-  coloring and no bound on $K_*$.

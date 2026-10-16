@@ -101,7 +101,8 @@ arithmetic functions (the paper's [11]).
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0362/_index|Problem 362]]: only through
-  [[halasz_1977_estimates_concentration_function_combinatorial_number_theory_probability/theorem_2|Theorem 2]],
-  whose proof (p. 208) modifies the proof of this theorem; that page states
-  the relation.
+A possible tool for the random models of
+[[collatz_stochastic_models|the stochastic-models shelf]] and the counting of
+cycle-equation sums, not a consumed result, as the
+[[halasz_1977_estimates_concentration_function_combinatorial_number_theory_probability/_index|source card]]
+says.

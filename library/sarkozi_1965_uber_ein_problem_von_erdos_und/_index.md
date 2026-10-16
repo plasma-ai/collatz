@@ -1,14 +1,19 @@
 ---
 name: sarkozi_1965_uber_ein_problem_von_erdos_und
+title: "Sárközy–Szemerédi (1965): Über ein Problem von Erdös und Moser"
 desc: |
   Proves the Erdős-Moser conjecture that the number of subset sums of n
   distinct positive reals hitting one value is at most about 2^n/n^{3/2}.
+  A borderline counting tool for the corpus's sums of weighted powers in the
+  cycle equation and in stochastic orbit models; nothing is consumed.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# sarkozi_1965_uber_ein_problem_von_erdos_und
+# Sárközy–Szemerédi (1965): Über ein Problem von Erdös und Moser
 
 [[_index|..]]
 
@@ -25,9 +30,8 @@ Sárközi, A. and Szemerédi, E., Über ein Problem von Erdös
 und Moser. Acta Arith. (1965), 205-208. The journal record is Acta
 Arithmetica 11 (1965), no. 2, 205--208, DOI 10.4064/aa-11-2-205-208
 (Crossref, read 2026-09-18); the paper was received by the editors on 26
-November 1964 (p. 208). The paper prints the first author as A. Sárközy; the
-erdosproblems.com key [SaSz65], Erdős's 1973 survey and this folder's slug write
-Sárközi.
+November 1964 (p. 208). The paper prints the first author as A. Sárközy;
+Erdős's 1973 survey and this folder's slug write Sárközi.
 
 This short German paper (read from a clean scan) proves the conjecture of Erdős
 and Moser on the maximal number of equal subset sums. For distinct positive
@@ -43,9 +47,7 @@ small elements and the large elements, and a Sperner-type lemma (a modified
 and weaker form of a theorem of Katona, as the paper says; stated on pp.
 205-206 and proved on p. 206 via Sperner's theorem) produces two solution
 sets whose traces on the two parts are nested, giving a contradiction
-through the counting inequalities (5)-(11). The result is the bound recorded
-for Problem 362 on the largest number of subsets of a set of n distinct
-numbers with the same sum.
+through the counting inequalities (5)-(11).
 
 Source:
 <https://www.impan.pl/shop/publication/transaction/download/product/95839>.
@@ -74,11 +76,6 @@ Satz and the Lemma (printed pp. 205--206), read clause by clause on the page
 images; the proof (pp. 205--208) was read for structure and not checked.
 Nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/number_theory/E0362/_index|#362]] (the Satz, printed
-p. 205, PDF p. 1, page image: $\max_tf(t)<(1+\varepsilon)(8/\sqrt\pi)2^n/n^{3/2}$
-for $n>n_0(\varepsilon)$, the first question's bound; the introduction's
-report of the Erdős--Moser bound with the factor $\log^{3/2}n$)
-
 **Results.**
 
 - Satz (p. 205): For every epsilon > 0 and n > n_0(epsilon), any distinct
@@ -89,3 +86,22 @@ report of the Erdős--Moser bound with the factor $\log^{3/2}n$)
   A = B union C with B and C disjoint, |B| = b, |C| = c, and M_1, ..., M_l are
   subsets of A with l >= 2^b binomial(c, floor(c/2)) + 1, then some M_u, M_v
   satisfy M_u ∩ B = M_v ∩ B and M_u ∩ C contained in M_v ∩ C.
+
+## Bears on
+
+**Bears on.** The Satz is an anticoncentration bound: for $n$ distinct positive
+reals and independent fair choices of each $\varepsilon_i\in\{0,1\}$, the sum
+$\sum\varepsilon_ia_i$ takes any one value with probability less than
+$(1+\varepsilon)(8/\sqrt\pi)n^{-3/2}$ once $n>n_0(\varepsilon)$. The corpus
+works with sums of weighted powers on the cycle side:
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] writes
+the cycle equation as $x_0(2^n-3^k)=\sum_{i=1}^k3^{k-i}2^{q_i}$ and
+[[../wiki/theory/g0_cycles/L120_achievable_set_parametrization/_index|L120]]
+parametrizes the values that sum can take, while the stochastic models of
+[[lagarias_weiss_1992_stochastic_models/_index|Lagarias–Weiss]] and
+[[kontorovich_lagarias_2009_stochastic_models/_index|Kontorovich–Lagarias]]
+model orbits as random processes. The Satz is a possible counting bound for how
+many parity words share one value of such a sum, but the tie is borderline: in
+the cycle sum the weight of an odd step depends on how many odd steps follow it,
+so the sum is not a subset sum of fixed distinct weights and the Satz does not
+apply as stated. Nothing from the paper is consumed.

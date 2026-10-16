@@ -68,8 +68,6 @@ and Wang.
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E0120/_index|Problem 120]]: for a decreasing
-  geometric sequence $A=\{b^{-n}\}$ the problem asks for a set of positive
-  measure avoiding every $yA+x$ with $y\ne0$. The theorem avoids only the
-  copies with $x=0$, so it does not answer the problem for any $b$; the survey,
-  in its edition of 1 January 2025, states that case as open (p. 22).
+- [[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]:
+  context only; the theorem avoids pure dilates of contracting geometric
+  progressions, and the source card states the tie.

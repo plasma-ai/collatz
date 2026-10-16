@@ -50,7 +50,7 @@ exposé 824 (1997), section 2.2 (p. 118) for the statement and section 2.5
 (from p. 126) for the proof; the Lecture Notes in Mathematics 1752 chapter
 (not read). None of the proof was checked here.
 
-## Consequence used in the corpus
+## Consequence
 
 [[nesterenko_1996_modular_functions_transcendence_questions/corollary_2|Corollary 2]]
 (pp. 66--67): for algebraic $q$, $P(q),Q(q),R(q)$ are algebraically
@@ -64,4 +64,7 @@ literature: refereed (Mat. Sb.), Zbl 0898.11031, expounded in the Bourbaki
 exposé of November 1996, and followed by the 1997 Ostrowski Prize to
 Nesterenko.
 
-**Bears on.** [[../wiki/problems/irrationality/E0250/_index|#250]], through Corollary 2.
+**Bears on.** Context for L601's q-series lead and the library's Mahler-value
+sources, as the
+[[nesterenko_1996_modular_functions_transcendence_questions/_index|source card]]
+states; no claim or lead consumes it.

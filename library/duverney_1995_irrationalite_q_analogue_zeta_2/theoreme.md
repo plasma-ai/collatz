@@ -6,7 +6,7 @@ desc: |
   q-analog
   zeta(q;2), equal to (q-1)^2 times the sum of sigma(n) over q^n, is
   irrational for every integer q other than -1, 0 and 1; at q = 2 this is
-  the divisor-sum series of problem 250.
+  the sum of sigma(n) over 2^n.
 created: 2026-09-17T07:45:00Z
 updated: 2026-10-07T20:53:41Z
 ---
@@ -32,8 +32,8 @@ $$
 where $\sigma(n)=\sum_{d\mid n}d$ (the note's $d_1(n)$); Step 1 proves the
 two equalities. Then $\zeta(q;2)$ is irrational.
 
-**Specialization.** For $q=2$, $\zeta(2;2)=\sum_{n\ge1}\sigma(n)/2^n$, the
-number of Problem 250, so that number is irrational. For every integer $q$
+**Specialization.** For $q=2$, $\zeta(2;2)=\sum_{n\ge1}\sigma(n)/2^n$, so
+that number is irrational. For every integer $q$
 with $|q|\ge2$ the factor $(q-1)^2$ is a nonzero integer, so
 $\sum_{n\ge1}\sigma(n)/q^n$ is irrational for every such $q$; this is the
 all-base form in which Erdős posed the question in 1948 and 1957.
@@ -149,7 +149,7 @@ et de (3).")
   which the note takes for granted when it states (14) on p. 1289; the
   nonvanishing $f(1/q)\ne0$ needed for (15). The route is the note's.
 - (5) is not needed for the irrationality of $\zeta(q;2)$; it is what
-  identifies $\zeta(q;2)$ with Erdős's form and with erdosproblems.com's series.
+  identifies $\zeta(q;2)$ with Erdős's form.
 - The note says the deduction of the Théorème from the Lemme follows the
   route of Bundschuh and Väänänen (Compositio Math. 91 (1994), no. 2,
   175--199; the note's reference [1] prints pp. 175--201)
@@ -176,12 +176,12 @@ and to Théorème 2 of Duverney 1993, whose statement and proof were
 checked. The reviewed text is the copy
 `evidence/assets/reviewed_pages/theoreme.md`, which the repository does
 not hold. Since the review, only the `desc` field, this Verification section,
-the `updated` field and the page range of the Bundschuh and Väänänen paper
-under Remarks have changed; it touches no examined statement, proof, code or
-input. The result is relied on for the status of
-Problem 250 as a refereed publication (Zbl 0843.11034), the first published
-proof that $\sum_{n\ge1}\sigma(n)/2^n$ is irrational, independently of
-this reconstruction.
+the `updated` field, the page range of the Bundschuh and Väänänen paper
+under Remarks, two phrases naming an outside problem list (in the
+Specialization and under Remarks) and the closing Bears on line have
+changed; none touches an examined mathematical statement, proof, code or
+input.
 
-**Bears on.** [[../wiki/problems/irrationality/E0250/_index|#250]]: this theorem at
-$q=2$ settles the problem's exact question in the affirmative.
+**Bears on.** [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|The Tschakaloff ramp-seed lead under L527]],
+as context only: this theorem is at the real place and integer $q$, while
+the lead's value is 2-adic at a rational $q$; not consumed.

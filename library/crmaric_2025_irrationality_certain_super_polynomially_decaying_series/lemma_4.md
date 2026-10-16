@@ -80,6 +80,9 @@ category theorem.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0270/_index|Problem 270]]: the tool
-  behind Theorem 1's negative answer; the lemma by itself settles nothing
-  about the problem.
+- [[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601's tape-infinitude form]]:
+  a possible technique only; the lemma decides when the value set of a real
+  series with finitely many choices per term has interior, real evaluations of
+  parity-choice series included, while the corpus's seeds are 2-adic, as the
+  [[crmaric_2025_irrationality_certain_super_polynomially_decaying_series/_index|source card]]
+  explains.

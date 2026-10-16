@@ -55,7 +55,3 @@ by Theorem 2.1, together with $\psi(x,\log x)=L(x)^{o(1)}$ (3.6).
 
 - [[pomerance_1989_two_methods_elementary_analytic_number_theory/theorem_2_1|Theorem 2.1]]:
   the size of the set of smooth factors in the lower bound.
-
-## Bears on
-
-No Erdős problem in the corpus cites this theorem.

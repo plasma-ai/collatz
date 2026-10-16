@@ -58,10 +58,3 @@ combined with Theorem 1.
 - [[koukoulopoulos_2020_duffin_schaeffer_conjecture/theorem_1|Theorem 1]],
   with the Hausdorff measure transference of Beresnevich and Velani, Ann. of
   Math. (2) 164 (2006), 971--992, which is not in the corpus.
-
-## Bears on
-
-- [[../wiki/problems/irrationality/E0999/_index|Problem 999]]: context only.
-  The problem concerns the Lebesgue measure of the set of $\alpha$ with
-  infinitely many reduced approximations; the corollary gives that set's
-  Hausdorff dimension, $\min(s,1)$, for $\psi$ with values in $[0,1/2]$.

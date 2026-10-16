@@ -89,5 +89,5 @@ the edition named on the
 
 ## Bears on
 
-The theorem bears on a problem only through
+The theorem bears on the corpus only through
 [[steinberger_2012_lowest_degree_polynomial_nonnegative_coefficients_divisible_by_n_th_cyclotomic_polynomial/theorem_1|Theorem 1]].

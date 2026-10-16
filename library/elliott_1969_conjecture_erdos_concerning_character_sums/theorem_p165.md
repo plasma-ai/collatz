@@ -110,13 +110,5 @@ on p. 164.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0981/_index|Problem 981]]: the paper
-  erdosproblems.com and Tang and Zhang cite as the proof of Erdős's (80), the
-  problem's statement. The printed theorem is the two-sided form, with
-  $|S_m(p)|<\epsilon m$ in place of the problem's $S_m(p)<\epsilon m$, for
-  every $\epsilon\in(0,1]$, in mean-value form with an explicit error term;
-  the one-sided form as the problem states it rests on the author's remark
-  that simple changes in the argument give it. The first-passage variant
-  of
-  [[tang_2025_average_first_passage_times_character_sums/theorem_1_2|Tang and Zhang's Theorem 1.2]]
-  is a different threshold again.
+- [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|The dlog_avoidance_count lead]]:
+  indirect context only, as the source card states; no statement transfers.

@@ -1,16 +1,20 @@
 ---
 name: rotkiewicz_1964_nombres_naturels_n_k_pseudopremiers
+title: "Rotkiewicz (1964): Sur les nombres naturels n et k tels que les nombres n et nk sont à la fois pseudopremiers"
 desc: |
   Shows that 23 is the least k above 1 for which some pseudoprime n has kn
   also pseudoprime, and builds pseudoprimes n and pn in prescribed residue
-  classes; it states nothing about the largest prime factors of n and n
-  plus one.
+  classes from the cyclotomic values Phi_n(2) and Zsigmondy primitive
+  divisors of 2^m - 1. Context for the primitive-divisor input of the ray
+  Zsigmondy lemma L75 in the cycle area.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T10:45:00Z
 updated: 2026-10-08T14:54:07Z
 ---
 
-# rotkiewicz_1964_nombres_naturels_n_k_pseudopremiers
+# Rotkiewicz (1964): Sur les nombres naturels n et k tels que les nombres n et nk sont à la fois pseudopremiers
 
 [[_index|..]]
 
@@ -83,26 +87,30 @@ A pseudoprime is a composite $n$ with $n\mid 2^n-2$.
   $a$, which in its use is the modulus of Théorème 2. Stated with Théorème 2
   on its result page.
 
-The note contains no statement about the greatest prime factors of $n$ and
-$n+1$. The discussion of problem 649 on erdosproblems.com (read 2026-09-17)
-attributes to its reference [Ro64b] the statement that for every prime $p>13$
-there is a prime $q>p$ dividing $2^{p-1}-1$; that statement is not among this
-note's theorems and lemmas, and the attribution was not traced further.
-
 ## Compiled scope
 
 All three printed pages were read on the page images; the statements above
 were checked there, and the proofs were followed for structure only.
 Nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0649/_index|#649]]: listed in the
-problem's references; the note's own results concern pseudoprimes $n$ and
-$kn$ and pseudoprimes in residue classes, not the pattern $P(n)=p$,
-$P(n+1)=q$, and the divisor property attributed to it in the problem's
-erdosproblems.com discussion was not found in it. Neither
-[[rotkiewicz_1964_nombres_naturels_n_k_pseudopremiers/theorem_1|Théorème 1]] (p. 816) nor
-[[rotkiewicz_1964_nombres_naturels_n_k_pseudopremiers/theorem_2|Théorème 2]] (p. 816) bears on
-the problem.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only. Lemme 2 builds its pseudoprimes from the
+cyclotomic values $f_n(2)=\Phi_n(2)$, and with condition (5) uses
+Zsigmondy's theorem on the primitive prime divisors of $2^m-1$ to put every
+prime divisor of $f_{(p-1)/m_i}(2)$ in the class $1$ modulo $(p-1)/m_i$.
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]] applies the same
+theorem to $A^g-B^g$ with $A=2^{\hat n}$ and $B=3^{\hat k}$, the difference
+$2^n-3^k$ along a ray of the cycle window, to obtain a ray-primitive prime
+$p\equiv1\pmod g$; its citable carriers include
+[[bilu_hanrot_voutier_2001_primitive_divisors/_index|Bilu–Hanrot–Voutier (2001)]]
+and the corrected small-index tables of
+[[abouzaid_2006_jtnb/_index|Abouzaid (2006)]], not this note. The note uses
+only the case $B=1$ with base 2 and says nothing about differences of powers
+of 2 and 3, nor about the coprime directions $g=1$, where
+[[../wiki/research/g0_cycles/ray_zsygmondy_l75/doors/bhv_primitive_ladder/_index|L75's walled primitive-ladder door]]
+records why the machinery does not transport. It is an example of the
+technique, not a consumed result; no lead or claim consumes it.

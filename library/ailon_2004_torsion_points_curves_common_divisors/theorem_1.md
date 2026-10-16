@@ -96,8 +96,3 @@ This direct scalar proof is retained as in the source. Alternatively,
 applied to $\operatorname{diag}(f,g)$ gives its conclusions. Neither
 argument proves the integer version: polynomial roots over $\mathbb C$
 are the crucial geometric input here.
-
-**Bears on.** A proved polynomial analog of
-[[../wiki/problems/integer_sequences/E0820/_index|Problem 820]]; related background for
-[[../wiki/problems/integer_sequences/E0770/_index|Problem 770]], without an integer
-coprimality or current-status conclusion.

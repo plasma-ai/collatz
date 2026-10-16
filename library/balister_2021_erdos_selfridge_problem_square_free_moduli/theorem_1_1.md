@@ -63,7 +63,3 @@ This proof uses the standard finite Chinese remainder theorem and unique
 prime factorization. The remaining proof chain is supplied in Theorem 1.2.
 It resolves the square-free case of the odd-covering question; it does not
 resolve the case of arbitrary odd moduli.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Erdős Problem 7]], the odd-covering problem.

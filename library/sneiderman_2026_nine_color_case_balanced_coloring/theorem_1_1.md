@@ -3,8 +3,8 @@ name: sneiderman_2026_nine_color_case_balanced_coloring/theorem_1_1
 title: "Theorem 1.1: every nine-coloring of K_82 has ten vertices whose edges omit a color"
 desc: |
   Every edge-coloring of K_82 with nine colors has a ten-vertex set on whose
-  induced edges some color is absent; the fixed case r = 9 of Problem 617,
-  stated with an unrefereed, computer-assisted proof.
+  induced edges some color is absent; the fixed case r = 9 of the
+  Erdős–Gyárfás problem, stated with an unrefereed, computer-assisted proof.
 created: 2026-10-08T14:36:14Z
 updated: 2026-10-08T14:36:14Z
 ---
@@ -34,8 +34,8 @@ $\chi(E(K_{82}[S]))\neq[9]$."
 Equivalently: however the $3321$ edges of $K_{82}$ are given nine colors,
 some ten vertices span no edge of at least one color. The paper calls this a
 fixed-parameter result; it states that it does not imply the case $r=10$,
-does not settle Problem 617 for arbitrary $r$, and claims no Lean
-formalization (§11, p. 12).
+does not settle the Erdős–Gyárfás problem for arbitrary $r$, and claims no
+Lean formalization (§11, p. 12).
 
 ## Proof pointer
 
@@ -95,9 +95,10 @@ verification ([3]). Internal:
 
 ## Bears on
 
-- [[../wiki/problems/extremal_graph_theory/E0617/_index|Problem 617]]: with
-  $r=9$, $r^2+1=82$ and $r+1=10$, so Theorem 1.1 is the problem's assertion
-  for the single value $r=9$. It says nothing about any other $r$. The
-  preprint is unrefereed and computer-assisted; the claim, and a reported
-  gap in the proof of Proposition 2.4, are recorded on
-  [[../wiki/problems/extremal_graph_theory/E0617/claims/2026_07_21_sneiderman_r9|its claim page]].
+Only through its certificate procedure, which the
+[[sneiderman_2026_nine_color_case_balanced_coloring/_index|source card]]
+holds up as a model for re-establishing the SAT-derived window verdicts of
+[[../wiki/theory/models_computation/L347_automatic_certificate_kills/_index|L347]].
+A review reports a gap in the proof of
+[[sneiderman_2026_nine_color_case_balanced_coloring/proposition_2_4|Proposition 2.4]],
+recorded on that page.

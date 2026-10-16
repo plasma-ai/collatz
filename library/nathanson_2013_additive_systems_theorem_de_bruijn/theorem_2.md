@@ -72,12 +72,7 @@ $G_{r-1}=G'_{r-1}$, equal $r$th sets give $g_r=g'_r$.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E1145/_index|Problem 1145]], as a
-  source of exact complementary pairs only. Splitting the digit positions of a
-  British number system into two infinite classes and applying
-  [[nathanson_2013_additive_systems_theorem_de_bruijn/lemma_2|Lemma 2]]
-  gives sets $U,V$ with $\mathbf N_0=U\oplus V$: every sum $u+v$ with
-  $u\in U$, $v\in V$ is a nonnegative integer, and every nonnegative integer
-  is such a sum in exactly one way. The paper does not mention the problem and proves nothing
-  about the ratio of the $n$th elements of $U$ and $V$, which is what the
-  problem's hypothesis $a_n/b_n\to1$ concerns.
+- [[../wiki/theory/models_computation/_index|The models_computation area's rational-base numeration lane]]:
+  context only, as the
+  [[nathanson_2013_additive_systems_theorem_de_bruijn/_index|source card]]
+  explains; British number systems have integer radices.

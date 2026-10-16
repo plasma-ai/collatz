@@ -74,13 +74,8 @@ the same paper.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0963/_index|Problem 963]]: the problem asks
-  for the largest dissociated subset guaranteed in every set of $n$ reals. A
-  discussion of it, captured on the
-  [[additive_combinatorics/erdos_problems_2026_problem_963_discussion/_index|discussion card]],
-  proposes a lemma on multiplicative dilates $rA$ of a set $A$ of nonzero
-  residues modulo a prime, and the case $k=2$ of Theorem 1 is the analytic
-  input that lemma uses to bound the variance of $\lvert rA\cap B\rvert$ for
-  an arithmetic progression $B$; the source card works out that step. The
-  theorem says nothing about dissociated sets, and the other steps of the
-  proposed argument are not in this paper.
+Context on the
+[[number_theory_exponential_sums|exponential-sums shelf]]: the
+[[montgomery_vaughan_1979_mean_values_character_sums/_index|source card]]
+works out the case $k=2$ as a variance bound for how the dilates of a set of
+residues meet a progression, and states what that bound does not give.

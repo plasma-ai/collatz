@@ -75,13 +75,8 @@ the same paper.
 
 ## Bears on
 
-- [[../wiki/problems/divisors/E0446/_index|Problem 446]]: the problem's
-  $\delta(n)$ is the density of the integers divisible by some integer in
-  $(n,2n)$, so $\delta(2^i)\leq e_i$ and Theorem 1 gives
-  $\liminf_{n\to\infty}\delta(n)=0$ (an observation of this page). It gives
-  neither $\delta(n)\to0$ nor a growth rate, which the problem asks for.
-- [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]]: Theorem 1 is
-  the input to the §7 construction of a set of multiples without natural
-  density; see
-  [[besicovitch_1935_density_certain_sequences_integers/construction_p340|the construction page]],
-  which states the relation to the problem.
+Context only for the
+[[../wiki/research/frontiers|frontier map's section on positive-density convergence]],
+through the §7 construction, as the
+[[besicovitch_1935_density_certain_sequences_integers/_index|source card]]
+records.

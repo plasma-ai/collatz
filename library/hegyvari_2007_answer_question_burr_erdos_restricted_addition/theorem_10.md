@@ -64,7 +64,3 @@ Burr and Erdős on restricted addition, and related results, Combin. Probab.
 Comput. 16 (2007), no. 5, 747--756, doi:10.1017/S0963548306008224. Labels and
 page numbers are those of the authors' preprint named on the
 [[hegyvari_2007_answer_question_burr_erdos_restricted_addition/_index|source card]].
-
-## Bears on
-
-No Erdős problem in the corpus is linked to this result.

@@ -36,8 +36,8 @@ $$
 Then $\mathcal F$ contains $r$ pairwise disjoint members. All logarithms
 are natural.
 
-**Exact external input.** We use
-[[covering_systems/park_2024_proof_kahn_kalai_conjecture/theorem_1_1|Park–Pham's Theorem 1.1]],
+**Exact external input.** We use Park–Pham's Theorem 1.1 (J. Park and H. T.
+Pham, *A proof of the Kahn–Kalai conjecture*, 2024),
 arXiv:2203.17207v2, p. 1, or the same theorem statement on published
 p. 235 of JAMS 37 (2024), 235–243
 ([published copy](https://par.nsf.gov/servlets/purl/10503739)).
@@ -122,6 +122,3 @@ Independence between different labels is not needed.
 **Scope.** This is the complete deduction in Ho's proof, including $k=1$,
 relative to the stated unconditional Park–Pham theorem. It does not
 assume a sunflower conjecture, and it is not a local Lean verification.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]] and
-[[../wiki/problems/covering_systems/E1190/_index|Problem 1190]].

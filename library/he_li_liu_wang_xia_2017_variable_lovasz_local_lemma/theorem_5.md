@@ -95,5 +95,7 @@ and pages are those of arXiv v1, identified on the
 
 ## Bears on
 
-No Erdős problem page of the corpus is stated in terms of this criterion,
-and the paper names none.
+- [[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]:
+  background only, through the local-lemma step of Peres–Schlag (2010); the
+  [[he_li_liu_wang_xia_2017_variable_lovasz_local_lemma/_index|source card]]
+  states the tie.

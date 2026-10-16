@@ -54,6 +54,3 @@ depends on $K$. These are different statements. In the arithmetic
 application $K\le3\sqrt{\log x/\log\log x}$; the total logarithmic cost
 of this weaker bound is $o(\log x)$, as checked in
 [[ho_2026_non_intersecting_arithmetic_progressions_spread_cores/theorem_1_1|Theorem 1.1]].
-
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]] and
-[[../wiki/problems/covering_systems/E1190/_index|Problem 1190]].

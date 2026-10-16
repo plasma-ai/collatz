@@ -48,11 +48,3 @@ be $0$.
 ## Dependencies
 
 [[chojecki_2026_truncated_congruence_sieves_erdos_problem_25/theorem_3_1|Theorem 3.1]] and the Chinese remainder theorem.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]]: answers
-  the problem's question yes for every sequence of pairwise coprime moduli
-  with any residue classes. The pending partial claim on
-  [[../wiki/problems/integer_sequences/E0025/claims/2026_03_19_chojecki|its claim page]]
-  records it.

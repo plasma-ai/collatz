@@ -90,15 +90,10 @@ Discrete Math. 20 (1977), 69--76, for the existence bound.
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0986/_index|Problem 986]]: the problem
-  asks, for each fixed $s\ge3$, for $R(s,k)\gg k^{s-1}/(\log k)^c$ with
-  some constant $c=c(s)>0$. Theorem 4.5 gives randomized algorithms
-  that produce colourings of $K_n$ with no red $K_s$ and no blue $K_t$,
-  except with failure probability $n^{-\Omega(1)}$, for $n$ up to
-  $(c_s-o(1))(t/\log t)^{\frac{s+1}2}$, the order of the lower bound the
-  paper attributes to Spencer. At $s=3$ this order, $(t/\log t)^2$, is the
-  problem's bound with $c=2$, the case the problem page credits to Spencer
-  (1977); for $s\ge4$ the exponent $(s+1)/2$ of $t$ is below $s-1$, so the
-  colourings fall short of the problem's bound. The paper does not mention
-  the problem and claims no new bound on Ramsey numbers; its contribution
-  here is the running time.
+A possible route to a constructive form of the
+[[peres_schlag_2010_lacunary_sequences/_index|Peres–Schlag local-lemma avoidance argument]],
+as the
+[[harris_2016_lopsidependency_moser_tardos/_index|source card]]
+records; this Ramsey application is not itself used. Theorem 4.5 reaches the
+order of the lower bound the paper attributes to Spencer; the paper claims no
+new bound on Ramsey numbers, and its contribution here is the running time.

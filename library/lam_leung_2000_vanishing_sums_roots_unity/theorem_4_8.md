@@ -73,5 +73,5 @@ pages here are those of the edition read, named on the
 
 ## Bears on
 
-No problem page directly; the theorem is the input to the
+The theorem is the input to the
 [[lam_leung_2000_vanishing_sums_roots_unity/main_theorem|Main Theorem]].

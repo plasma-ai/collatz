@@ -1,14 +1,20 @@
 ---
 name: erdos_1950_distribution_roots_polynomials
+title: "Erdős–Turán (1950): On the distribution of roots of polynomials"
 desc: |
-  Proves a quantitative bound showing the arguments of a polynomial's roots
-  are equidistributed up to an error controlled by its coefficient sizes.
+  Erdős and Turán bound by 16 sqrt(n log P) the angular discrepancy of the
+  zeros of a polynomial of degree n, P measuring the size of its coefficients,
+  and derive Schmidt's real-root bound and Szegő's equidistribution of the
+  zeros of partial sums. A possible technique for the integer-coefficient
+  series of the orbit generating-function lane; not consumed.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T18:03:01Z
 ---
 
-# erdos_1950_distribution_roots_polynomials
+# Erdős–Turán (1950): On the distribution of roots of polynomials
 
 [[_index|..]]
 
@@ -43,10 +49,7 @@ remark of Schur), so that g(z) = prod (z - e^{i phi_v}) satisfies |g(z)| <= P on
 argument for polynomials with all roots on the unit circle (sections 10--14,
 pp. 112--118);
 Schmidt's real-root bound (1.2) and the Weyl-type equidistribution statement
-(2.2) both follow as corollaries. The paper is the source of the Erdos-Turan
-angular discrepancy inequality cited in Erdos problem 990, which asks whether
-the degree n in this bound can be replaced by the number of nonzero
-coefficients.
+(2.2) both follow as corollaries.
 
 Source: <https://users.renyi.hu/~p_erdos/1950-08.pdf>. No notice is printed on
 pp. 105--106 or 118--119; the hosting archive's site footer speaks for the site,
@@ -59,18 +62,6 @@ Read status: claims checked. Theorem I (p. 106), its consequence (3.5)
 (p. 107), the deductions of sections 5 and 6 (pp. 107--109) and Theorem II
 (p. 109) were read clause by clause on the page images; the proof of
 Theorem I (sections 10--14, pp. 112--118) was read for its structure only.
-
-**Bears on.**
-
-- [[../wiki/problems/analysis/E0990/_index|Problem 990]]: the problem asks
-  whether the discrepancy of the root arguments is at most a constant times
-  (n log M)^{1/2} with n the number of nonzero coefficients and M the
-  paper's P;
-  [[erdos_1950_distribution_roots_polynomials/theorem_i|Theorem I]]
-  proves such a bound, with the constant 16, for closed intervals
-  [alpha, beta] in [0, 2 pi] and polynomials with a_0 a_n != 0, with the
-  degree in place of the number of nonzero coefficients. The paper does not
-  consider the number of nonzero coefficients.
 
 **Results.**
 
@@ -107,3 +98,30 @@ Theorem I (sections 10--14, pp. 112--118) was read for its structure only.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result. The
+[[../wiki/theory/g2_divergence/gf/_index|orbit generating-function lane]]
+studies power series with integer coefficients: an orbit's series
+F_n(z) = sum_k C^k(n) z^k is rational exactly when the orbit is eventually
+periodic, so a divergent orbit's series is irrational, and in the D2 stratum
+its radius of convergence lies strictly inside the unit circle, where the
+integrality theorems behind Pólya–Carlson buy nothing; the
+[[../wiki/research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|below-radius-1 criterion door]]
+asks for a Pólya–Carlson and Szegő analogue there.
+[[erdos_1950_distribution_roots_polynomials/theorem_i|Theorem I]] applies to
+every section of an orbit's series, whose coefficients are positive integers,
+and bounds the angular discrepancy of its zeros through the size of its
+coefficients;
+[[erdos_1950_distribution_roots_polynomials/theorem_ii|Theorem II]] and the
+equidistribution corollary spread the zeros of the sections of a series near
+its circle of convergence evenly in angle, Theorem II with an explicit error.
+The source could supply that quantitative control of zeros. It establishes
+nothing about rationality, natural boundaries or integer coefficients as
+such, and Theorem II's hypothesis, coefficients between nu^(-lambda) and
+nu^lambda in modulus, fails for the series of a D2 orbit, whose coefficients
+grow exponentially along a subsequence. Nor does an archimedean count of zeros
+reach the 2-adic value statement on integer Mahler series in
+[[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]. No
+claim or lead cites the source.

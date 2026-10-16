@@ -65,14 +65,3 @@ the $N_j$ (Section 11 and footnote 23, pp. 49--50).
 
 - [[green_2008_primes_contain_arbitrarily_long_arithmetic_progressions/theorem_3_5|Theorem 3.5]]
   (pp. 9--10) and Proposition 9.1 (p. 36), as for Theorem 1.1.
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E1187/_index|Problem 1187]]:
-  the theorem gives the first question's yes for every $k\ge3$ once one
-  notes, as the problem page does, that some color class of a finite
-  coloring has positive relative upper density in the primes; the paper
-  does not state that step. The theorem says nothing on the second question,
-  on progressions whose common difference is a prime.
-- [[../wiki/problems/additive_combinatorics/E0219/_index|Problem 219]]:
-  through its case $A$ equal to the primes, which is Theorem 1.1.

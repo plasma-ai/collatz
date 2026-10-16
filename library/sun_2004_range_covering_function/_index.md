@@ -1,15 +1,20 @@
 ---
 name: sun_2004_range_covering_function
-title: On the Range of a Covering Function
+title: "Sun (2004): On the range of a covering function"
 desc: |
-  Shows that divisibility-maximal moduli constrain the residue classes that
-  can contain the range of a covering function.
+  When the covering function of a finite system of residue classes takes its
+  values in one residue class mod m, forces divisibility among the moduli, so
+  an exact cover repeats its largest modulus; adds a uniqueness criterion and
+  a weighted refinement. Context for the residue-class partitions of Kourovka
+  21.74 and the congruence cover of L568's nonlift_congruence_cover route.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-05T23:37:39Z
 updated: 2026-10-08T16:17:16Z
 ---
 
-# On the Range of a Covering Function
+# Sun (2004): On the range of a covering function
 
 [[_index|..]]
 
@@ -68,12 +73,7 @@ integer $m$.
 When all moduli are distinct, the divisibility-maximal moduli are automatically
 distinct, so
 [[sun_2004_range_covering_function/corollary_1_2|Corollary 1.2]]
-shows that the covering multiplicity $w(x)$ takes values of both parities. This
-is context for [[../wiki/problems/covering_systems/E0007/_index|Problem 7]], not an implication
-about its modulus condition: $w(x)$ counts how many congruences contain $x$,
-whereas Problem 7 asks whether the moduli themselves can all be odd. A
-hypothetical distinct all-odd-modulus cover may still have covering
-multiplicities of both parities.
+shows that the covering multiplicity $w(x)$ takes values of both parities.
 
 ## Compiled scope
 
@@ -90,10 +90,28 @@ proofs; they were not reconstructed or independently checked here.
 - [[sun_2004_range_covering_function/theorem_1_2|Theorem 1.2]]
 - [[sun_2004_range_covering_function/theorem_1_3|Theorem 1.3]]
 
-**Bears on.** [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]:
-context only. Corollary 1.2, with Remark 1.2 (PDF p. 3), shows that a cover
-with distinct moduli does not cover every integer an odd number of times. It
-says nothing about whether the moduli of such a cover can all be odd.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result.
+Question (a) of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+asks whether a given element of CT(Z) permutes a nontrivial partition of Z
+into residue classes. Read as finite, as the problem page reads it, such a
+partition into $k>1$ classes is a system whose covering function is
+constantly $1$, so by
+[[sun_2004_range_covering_function/corollary_1_1|Corollary 1.1]] every
+modulus in it divides another and its largest modulus occurs at least twice.
+The paper constrains the shape of the partitions question (a) looks for; it
+says nothing about which partitions an element of CT(Z) permutes, about cycles
+or about decidability. The cover component of
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's nonlift_congruence_cover route]]
+licenses anchors by residue classes modulo one certified divisor $m$ of the
+period and records designs that partition every offset at multiplicity one,
+and the route poses a rung-uniform cover theorem for such designs. With one
+modulus the divisibility conditions of
+[[sun_2004_range_covering_function/theorem_1_1|Theorem 1.1]] and its
+corollaries hold trivially; they would constrain a design that mixed several
+moduli. No claim or lead cites the source.

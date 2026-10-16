@@ -59,12 +59,7 @@ of the same paper.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0241/_index|Problem 241]]: the problem's
-  $f(N)$ is $A(3,N)$, and the theorem gives
-  $\limsup f(N)/N^{1/3}\le(7/2)^{1/3}$; with Bose and Chowla's
-  $f(N)\ge(1+o(1))N^{1/3}$ this leaves open whether $f(N)\sim N^{1/3}$.
-- [[../wiki/problems/additive_bases/E0041/_index|Problem 41]]: an infinite
-  $B_3$ set $A$ has $|A\cap\{1,\ldots,N\}|\le A(3,N)$, so its counting
-  function is at most $(7/2)^{1/3}N^{1/3}(1+o(1))$; this bounds the upper
-  limit of the ratio and says nothing about the lower limit the problem asks
-  about.
+Context only, as the
+[[green_2001_number_squares_b_h_g_sets/_index|source card]] states: the
+Sidon/$B_h[g]$-family counting step of
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|L526's theta_phase_certificate lead]].

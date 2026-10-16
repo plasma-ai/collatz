@@ -53,11 +53,3 @@ independently at random.
 
 M. N. Kolountzakis, *Infinite patterns that can be avoided by measure*, Bull.
 London Math. Soc. 29 (1997), no. 4, 415--424.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E0120/_index|Problem 120]]: answers the question
-  affirmatively for every infinite set meeting the chunk condition, which
-  covers the sublacunary case of Theorem 1.3. For the set $\{2^{-k}\}$ every
-  choice of $n$ elements has $\delta_n<2^{2-n}$, so $-\log(\delta_n)$ is not
-  $o(n)$ and the theorem does not apply to it; the problem is not settled.

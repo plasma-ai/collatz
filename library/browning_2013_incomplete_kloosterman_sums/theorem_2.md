@@ -74,7 +74,7 @@ arXiv:1203.5219), Theorem 2.
 
 ## Bears on
 
-No Erdős problem directly. It is the analytic input to
-[[browning_2013_incomplete_kloosterman_sums/theorem_1|Theorem 1]],
-whose $J=1$ case the page of
-[[../wiki/problems/diophantine_problems/E0445/_index|Problem 445]] applies.
+Context only, through the source card's tie to the
+[[number_theory_exponential_sums|exponential-sums shelf]]. It is the
+analytic input to
+[[browning_2013_incomplete_kloosterman_sums/theorem_1|Theorem 1]].

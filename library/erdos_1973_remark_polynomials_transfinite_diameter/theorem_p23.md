@@ -84,22 +84,7 @@ The [[erdos_1973_remark_polynomials_transfinite_diameter/lemma_p23|Lemma]]
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E1040/_index|Problem 1040]]: the problem asks
-  whether $\mu(F)$, the infimum of the area of $\{z:|f(z)|<1\}$ over monic
-  $f$ with all zeros in a closed infinite set $F$, is determined by the
-  transfinite diameter of $F$, and whether $\mu(F)=0$ when that diameter is
-  at least $1$. For bounded, closed, connected $D$ of transfinite diameter
-  $1-c$ with $0<c<1$ the theorem puts a disc of radius $\rho(c)$ inside
-  every such set $\{z:|f(z)|<1\}$, and the paper notes the resulting lower
-  bound, depending only on $c$, for the area of the closed set
-  $\{z:|f(z)|\le1\}$. For transfinite diameter $1$ it only suggests that
-  this area can be made arbitrarily small for large $n$, records that
-  Erdős, Herzog and Piranian proved this for the unit circle and the
-  interval $(-2,+2)$, and calls the general case open. The paper does not
-  use the problem's numbering.
-- [[../wiki/problems/analysis/E1042/_index|Problem 1042]]: the p. 25
-  remark on the number of components of the closed set
-  $\{z:|f(z)|\le1\}$ records the unit-circle maximum $n-1$ from Erdős,
-  Herzog and Piranian and states without proof that for zeros in the
-  interval $(-2,+2)$ the set $E(f)$ can have $n$ components. It proves
-  nothing on the problem.
+Capacity context, consumed by no claim: the
+[[erdos_1973_remark_polynomials_transfinite_diameter/_index|source card]]
+ties it to the cycle side's walled
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/recorded_ideation_kills_corner/_index|adelic-capacity entry]].

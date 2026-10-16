@@ -57,8 +57,6 @@ exceeds $p+q\ge3$.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0276/_index|Problem 276]]: the odd
-  half of the paper's construction. It makes every odd-indexed term
-  composite by an algebraic factorization instead of by divisibility by a
-  fixed prime. On its own it gives no sequence with all terms composite,
-  and it says nothing about the problem's second condition.
+Context for the cycle question's prime-divisor obstructions, as the
+[[ismailescu_2014_new_kind_fibonacci_like_sequence_composite/_index|source card]]
+states; no claim or lead consumes it.

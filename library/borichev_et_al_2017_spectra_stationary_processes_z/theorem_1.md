@@ -92,10 +92,3 @@ independently reviewed.
 3]] and
 [[borichev_et_al_2017_spectra_stationary_processes_z/theorem_11|Theorem
 11]].
-
-**Bears on.** [[../wiki/problems/polynomials/E1150/_index|Problem 1150]]
-(context only): the source card's discussion of the problem does not invoke
-Theorem 1 directly; it enters only through the proofs of Theorems 3 and 11,
-which that discussion uses. The theorem gives no bound on the maximum
-modulus of a polynomial with coefficients $\pm1$, and the paper does not
-mention the problem.

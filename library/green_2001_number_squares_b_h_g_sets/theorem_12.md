@@ -78,5 +78,4 @@ The fourth-moment bound is the analytic input to
 [[green_2001_number_squares_b_h_g_sets/theorem_15|Theorem 15]],
 [[green_2001_number_squares_b_h_g_sets/theorem_17|Theorem 17]]
 and
-[[green_2001_number_squares_b_h_g_sets/theorem_24|Theorem 24]];
-it bears on Erdős problems only through them.
+[[green_2001_number_squares_b_h_g_sets/theorem_24|Theorem 24]].

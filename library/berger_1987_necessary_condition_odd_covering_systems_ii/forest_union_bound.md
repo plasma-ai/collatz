@@ -71,5 +71,5 @@ the source's alternative notation for the same polynomial.
 
 **Bears on.** The intersection saving in the
 [[berger_1987_necessary_condition_odd_covering_systems_ii/geometric_obstruction|geometric obstruction]],
-and thereby a necessary condition for
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]].
+and thereby a necessary condition for a distinct covering system with odd
+moduli.

@@ -60,7 +60,6 @@ of the same paper.
 
 ## Bears on
 
-No Erdős problem in the corpus asks about $B_4$ sets; the method is the one
-behind
+The method is the one behind
 [[green_2001_number_squares_b_h_g_sets/theorem_17|Theorem 17]]
 for $B_3$ sets.

@@ -1,15 +1,20 @@
 ---
 name: lu_2025_largest_prime_factors_consecutive_integers
+title: "Lü–Wang (2025): On the largest prime factors of consecutive integers"
 desc: |
   Proves, in its 2018 preprint version, that the integers n whose largest
-  prime factor is smaller than that of n plus one have lower density at least
-  0.2017, and the same for the reverse inequality.
+  prime factor is smaller than that of n + 1 have lower density at least
+  0.2017, and the same for the reverse inequality; a weaker precursor of the
+  joint Dickman law for n and n + 1, context for the smoothness of Collatz
+  conductors.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T10:45:00Z
 updated: 2026-10-08T14:54:07Z
 ---
 
-# lu_2025_largest_prime_factors_consecutive_integers
+# Lü–Wang (2025): On the largest prime factors of consecutive integers
 
 [[_index|..]]
 
@@ -47,7 +52,7 @@ right reserved.
 Throughout, $P^+(n)$ is the largest prime factor of $n$, with $P^+(1)=1$.
 
 - Conjecture 1 (Erdős--Turán, manuscript p. 1):
-  $\#\{n\le x: P^+(n)<P^+(n+1)\}\sim x/2$, the problem's statement.
+  $\#\{n\le x: P^+(n)<P^+(n+1)\}\sim x/2$.
   Conjecture 2 (Erdős--Pomerance, p. 1): for any $a,b\in[0,1]$, the density of
   $n$ with $P^+(n)\le x^a$ and $P^+(n+1)\le x^b$ exists and equals
   $\rho(1/a)\rho(1/b)$. Conjecture 3 (De Koninck--Doyon, p. 2): each of the $k!$
@@ -77,11 +82,25 @@ Lemma 2.4 is cited from the second author's earlier paper and was not
 checked. No statement was compared with the published version. Nothing here
 is independently reviewed.
 
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0371/_index|#371]]:
-[[lu_2025_largest_prime_factors_consecutive_integers/theorem_1|Theorem 1]]
-(p. 4) gives the set of $n$ with $P^+(n)<P^+(n+1)$, and the set with the
-reverse inequality, lower density at least $0.2017$; it does not show that
-the density exists or equals $1/2$.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, not a consumed result. The
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/mcld_start_moment_stratification/_index|start-side moment lead on the moving conductors]]
+studies the conductors $c_\nu$ built from the odd part $u_\nu$ of
+$x_\nu+1$ along a Collatz orbit, and its
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/mcld_start_moment_stratification/evidence/dickman_audit|Dickman audit]]
+names the survivor-conditioned smoothness probability of those conductors
+among the inputs a refutation of the decay lemma would need. For consecutive
+integers without any conditioning, the model of joint smoothness is the
+Erdős--Pomerance joint Dickman law, the paper's Conjecture 2, which a
+manuscript the library holds,
+[[openai_2026_joint_dickman_law_consecutive_integers/_index|the joint Dickman law for consecutive integers]],
+claims and which is not verified here. This paper proves only the weaker
+comparison of
+[[lu_2025_largest_prime_factors_consecutive_integers/theorem_1|Theorem 1]],
+lower density at least $0.2017$ for $P^+(n)<P^+(n+1)$ and for the reverse
+ordering; it does not give the joint law, and it says nothing about Collatz
+orbits or about conditioning on survival.

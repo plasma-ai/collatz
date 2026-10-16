@@ -41,10 +41,3 @@ arithmetic progressions*, Ann. of Math. (2) **167** (2008), no. 2,
 (arXiv:math/0404188v6, 23 September 2007) named on the
 [[green_2008_primes_contain_arbitrarily_long_arithmetic_progressions/_index|source card]],
 whose labels and page numbers are used here.
-
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0003/_index|#3]]:
-the conjecture is the problem's question asserted in the affirmative, stated
-for an infinite sequence of integers where the problem takes
-$A\subseteq\mathbb N$. The paper proves only the case $A$ the primes, as
-Theorem 1.1; that the primes have divergent reciprocal sum is the classical
-fact the problem page's claim relies on, not a statement of the paper.

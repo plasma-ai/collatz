@@ -4,7 +4,7 @@ title: "Corollary 1.2: P+(n) < P+(n+1) has natural density 1/2"
 desc: |
   The Erdős--Turán comparison statement for the largest prime factors of
   consecutive integers, deduced in the OpenAI release from the joint Dickman
-  law by continuity of the limiting law; the claimed resolution of Problem 371.
+  law by continuity of the limiting law.
 created: 2026-10-06T23:57:54Z
 updated: 2026-10-08T01:29:58Z
 ---
@@ -67,12 +67,3 @@ Theorem 1.1 of the same manuscript, at the strength claimed there, and the
 elementary properties of $\rho$ proved in Section 11.2. No external result is
 used in the deduction itself; the external inputs of Theorem 1.1 are listed on
 its page, and none was checked here.
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0371/_index|Problem 371]]: the corollary
-  is the problem's statement, a claimed resolution. The prior record among
-  the page's references is the lower density $0.2017$ of Lü and Wang for each
-  ordering (recorded on that paper's library card); the
-  manuscript also cites Yang's $0.280$ and Teräväinen's logarithmic density
-  $1/2$. Unverified here; the page's status rests on acceptance evidence.

@@ -2,9 +2,9 @@
 name: sneiderman_2026_nine_color_case_balanced_coloring/lemma_6_1
 title: "Lemma 6.1: every member of the residual family F(4,37) has at least 192 edges"
 desc: |
-  The full-color bridge P_4(37) >= 192 of the nine-color case of Problem 617,
-  derived by hand from Theorems 4.1 and 5.1; it makes the degree-eight row of
-  the outer packing margins strict.
+  The full-color bridge P_4(37) >= 192 of the nine-color case of the
+  Erdős–Gyárfás problem, derived by hand from Theorems 4.1 and 5.1; it makes
+  the degree-eight row of the outer packing margins strict.
 created: 2026-10-08T14:36:14Z
 updated: 2026-10-08T14:36:14Z
 ---
@@ -51,10 +51,8 @@ variable $M$ is kept because the gain $2M$ offsets the loss $45-M$.
 
 ## Bears on
 
-- [[../wiki/problems/extremal_graph_theory/E0617/_index|Problem 617]]: the
-  lemma holds only under the hypothesis that the problem's assertion fails at
-  $r=9$. In the proof of
-  [[sneiderman_2026_nine_color_case_balanced_coloring/theorem_1_1|Theorem 1.1]]
-  it gives $B(4,37)=192$ in Eq. (18) and so the margins $5,4,3,2,3$ of the
-  row $d=8$ of Table 2 (p. 10), which the paper calls the only formerly
-  deficient row (p. 2).
+No corpus page uses this result. The
+[[sneiderman_2026_nine_color_case_balanced_coloring/_index|source card]]
+ties the paper's certificate procedure, not its graph theory, to the
+SAT-derived window verdicts of
+[[../wiki/theory/models_computation/L347_automatic_certificate_kills/_index|L347]].

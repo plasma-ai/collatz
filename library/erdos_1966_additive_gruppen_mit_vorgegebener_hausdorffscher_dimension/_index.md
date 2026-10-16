@@ -1,14 +1,20 @@
 ---
 name: erdos_1966_additive_gruppen_mit_vorgegebener_hausdorffscher_dimension
+title: "Erdős–Volkmann (1966): Additive Gruppen mit vorgegebener Hausdorffscher Dimension"
 desc: |
-  Constructs additive groups of real numbers of every prescribed Hausdorff
-  dimension between zero and one, using Cantor-series digit conditions.
+  Constructs additive groups of reals of every Hausdorff dimension in (0,1)
+  from Cantor-series digit conditions, the dimension by counting digit
+  intervals and Eggleston's theorem; under the continuum hypothesis, a group
+  of dimension 1 with no subgroup of intermediate dimension. Context for the
+  dimension of digit and parity classes on the L527 corridor-dimension lead.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T17:47:53Z
 ---
 
-# erdos_1966_additive_gruppen_mit_vorgegebener_hausdorffscher_dimension
+# Erdős–Volkmann (1966): Additive Gruppen mit vorgegebener Hausdorffscher Dimension
 
 [[_index|..]]
 
@@ -52,11 +58,11 @@ positive Lebesgue outer measure (so dim H = 1) all of whose null subgroups are
 countable, hence none has dimension strictly between 0 and 1; the proof modifies
 a Sierpinski transfinite construction, and section 6 remarks the same method,
 continuum hypothesis included, yields an algebraically closed complex field of
-cardinality 2^{aleph_0} meeting every null set countably. For problem 1154 the
-paper answers only the analogous question for groups: it realizes every
-dimension in (0,1) by an additive group, but the field case is stated as still
-unsolved, and the paper closes by conjecturing that any Borel additive group of
-dimension 1 has subgroups of every dimension alpha in [0,1].
+cardinality 2^{aleph_0} meeting every null set countably. The paper answers
+only the analogous question for groups: it realizes every dimension in (0,1) by
+an additive group, but the field case is stated as still unsolved, and the paper
+closes by conjecturing that any Borel additive group of dimension 1 has
+subgroups of every dimension alpha in [0,1].
 
 Source: <https://users.renyi.hu/~p_erdos/1966-02.pdf>. The file is an offprint
 ("Sonderabdruck", Verlag Walter de Gruyter & Co., Berlin) that prints no
@@ -67,15 +73,6 @@ reserved. All material on this site is for scientifics purposes only."); the
 publisher's page could not be read on 2026-10-02 (DOI 10.1515/crll.1966.221.203
 redirected to www.degruyterbrill.com, which answered HTTP 405), and no Crossref
 license is recorded; the term is unstated.
-
-**Bears on.** [[../wiki/problems/analysis/E1154/_index|#1154]]:
-[[erdos_1966_additive_gruppen_mit_vorgegebener_hausdorffscher_dimension/satz_1|Satz 1]] (p. 203) answers the problem's question for additive
-groups in place of rings or fields, giving for every $\alpha\in(0,1)$ an
-additive subgroup of the reals of Hausdorff dimension $\alpha$; the paper
-does not show these groups to be rings or fields and states (p. 203) that
-the question for real fields is, to the authors' knowledge, still unsolved.
-[[erdos_1966_additive_gruppen_mit_vorgegebener_hausdorffscher_dimension/satz_3|Satz 3]] (p. 207) and the section 6 remark (p. 208), both
-under the continuum hypothesis, give no dimension for any ring or field.
 
 **Results.**
 
@@ -98,3 +95,24 @@ under the continuum hypothesis, give no dimension for any ring or field.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique for an owed literature row, not a consumed
+result.
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension/_index|The corridor-family dimension lead on L527]]
+bounds the Hausdorff dimension of `DIV* ∩ H1`, a class of positionally
+divergent parity words, consumes Besicovitch–Eggleston (the dimension of classes of
+prescribed digit frequency) as a named classical carrier for the equality
+remark on its dimension ceiling, and owes a literature row on
+Hausdorff-dimension statements for Collatz-type parity or seed classes.
+[[erdos_1966_additive_gruppen_mit_vorgegebener_hausdorffscher_dimension/satz_1|Satz 1]]
+is an exact dimension computation of that genre: it counts the level-$n$
+intervals $[q/n!,(q+1)/n!)$ that a digit-defined set needs and takes the lower
+bound from Eggleston's dimension theorem, in Volkmann's 1953 form, and the
+upper bound from the same covering with Stirling's formula. Its sets are cut
+out by the size of Cantor-series digits, not by the frequency of binary digits,
+and the paper says nothing about parity words, Collatz seeds or the lead's
+classes: it could be cited beside the classical carrier as a worked instance of
+the counting-plus-Eggleston method, and it proves nothing the lead consumes. No
+claim or lead cites the source.

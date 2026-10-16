@@ -1,16 +1,20 @@
 ---
 name: vu_et_al_2007_mapping_incidences
-title: "Mapping Incidences"
+title: "Vu–Wood–Wood (2007): Mapping incidences"
 desc: |
-  Maps any finite part of a characteristic-zero integral domain to finite
-  fields while preserving a prescribed finite set of algebraic incidences,
-  and transfers finite-field sum-product bounds back to characteristic zero.
+  Maps any finite part of a characteristic-zero integral domain to Z/pZ, for
+  a positive-density set of primes p, preserving a prescribed finite set of
+  algebraic incidences, and so transfers finite-field incidence and
+  sum-product lower bounds back to characteristic zero. A possible tool beside
+  the Bourgain-Glibichuk-Konyagin exponential sums modulo p.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T02:00:29Z
 updated: 2026-10-08T16:43:12Z
 ---
 
-# Mapping Incidences
+# Vu–Wood–Wood (2007): Mapping incidences
 
 [[_index|..]]
 
@@ -166,9 +170,10 @@ This is decisive for constructions made in totally real number fields whose
 degrees grow with $|A|$: Theorem 1.1 chooses a separate prime and specialization
 for each finite input, but supplies no bounded-degree model, embedding, or
 specialization in $\mathbb Q$ or $\mathbb Z$. Consequently it cannot turn such
-a growing-degree real counterexample into an integer counterexample to Problem
-52. Its relevance to the integer problem is instead the forward transfer of
-finite-field *lower bounds*, exemplified by the exponent $14/13$ above.
+a growing-degree real counterexample into an integer counterexample to the
+sum-product conjecture. Its relevance to sets of integers is instead the
+forward transfer of finite-field *lower bounds*, exemplified by the exponent
+$14/13$ above.
 
 **Results.**
 [[vu_et_al_2007_mapping_incidences/theorem_1_1|Theorem 1.1]]
@@ -182,13 +187,29 @@ finite-field *lower bounds*, exemplified by the exponent $14/13$ above.
 [[vu_et_al_2007_mapping_incidences/theorem_5_1|Theorem 5.1]]
 (p. 9, with Lemma 5.4 on its page).
 
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0052/_index|#52]]:
-Theorem 3.2 gives $\max(|A+A|,|AA|)\ge C|A|^{14/13}(\log|A|)^\alpha$ for
-finite sets of integers, by transferring a finite-field bound through Theorem
-1.1. The exponent $14/13$ is far below the $2-\epsilon$ the problem asks
-about, and the paper does not compare it with exponents already known over
-the reals. The paper neither settles the problem nor transfers growing-degree
-real constructions into $\mathbb Q$ or $\mathbb Z$.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: a possible technique beside the
+[[number_theory_exponential_sums|exponential-sums shelf]], not a consumed
+result.
+[[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain–Glibichuk–Konyagin (2006)]]
+derive their exponential-sum bounds over multiplicative subgroups of
+$\mathbb F_p^*$ of order at least $p^\delta$ from a sum-product theorem in
+$\mathbb F_p$, carded with
+[[kowalski_2024_exponential_sums_small_subgroups/_index|Kowalski's expository account (2024)]],
+and those cards name that cancellation technology as prospective for the
+incomplete orbit sums of
+[[../wiki/theory/g0_cycles/L84_shift_twisted_symmetrization_identities/_index|L84]],
+with the fit gap they state. Theorem 1.1 moves a finite configuration in
+characteristic zero, with any finite list of algebraic incidences, into
+$\mathbb Z/p\mathbb Z$, and Theorems 2.3 and 3.2 use it to carry finite-field
+incidence and sum-product lower bounds back to characteristic zero. A
+modular application needs statements at a given modulus, and the theorem
+gives none: the usable primes form an unspecified set of positive relative
+density with no bound on the least one, so it says nothing about a
+prescribed modulus such as the S-unit conductors $D=|2^A-3^K|$ of
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/_index|L568's coset-minimum question]],
+and the paper bounds no exponential sum. No claim or lead cites it.

@@ -102,4 +102,6 @@ It is used in the proof of
 
 ## Bears on
 
-No Erdős problem directly.
+- [[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|The conditional-routes market under L315]]:
+  context only, for the sieve behind its GRH-ARTIN row's prime reservoir; the
+  source card states the tie.

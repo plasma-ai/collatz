@@ -44,11 +44,3 @@ non-sums.
 ## Dependencies
 
 [[doorn_2026_completeness_exponentially_increasing_sequences/lemma_1|Lemma 1]] and Lemma 2 of the paper (p. 3).
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0349/_index|Problem 349]]: the criterion through which
-  [[doorn_2026_completeness_exponentially_increasing_sequences/proposition_2|Proposition 2]], [[doorn_2026_completeness_exponentially_increasing_sequences/proposition_3|Proposition 3]]
-  and [[doorn_2026_completeness_exponentially_increasing_sequences/proposition_4|Proposition 4]] show that $S_t(\alpha)$ is not
-  complete for the pairs with $\varphi\le\alpha\le2$ that the paper finds
-  non-complete; for $\alpha>2$ the paper uses its Lemma 2 instead.

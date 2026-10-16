@@ -53,11 +53,3 @@ A33, also printed in *Combinatorial Number Theory* (de Gruyter, Berlin,
 **Read depth.** Claims checked: the conjecture, Remark 1.4 and the
 abstract's restatement were read on the page images of the print. The paper
 gives no proof. Nothing here is independently reviewed.
-
-## Bears on
-
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: by the paper's
-Remark 1.4 the conjecture would imply the Erdős--Selfridge conjecture, that
-no cover of $\mathbb Z$ with distinct moduli greater than one has all
-moduli odd, and so a negative answer to the problem. The paper proves
-neither.

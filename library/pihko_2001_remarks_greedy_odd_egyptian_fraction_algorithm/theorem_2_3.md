@@ -45,6 +45,8 @@ held here.
 
 ## Bears on
 
-- [[../wiki/problems/unit_fractions/E0282/_index|Problem 282]]: termination with any
-  prescribed number of steps occurs infinitely often; the theorem says
-  nothing about termination for every odd-denominator fraction.
+An analogue for
+[[../wiki/problems/collatz/collatz_conjecture/_index|the Collatz conjecture]],
+as the
+[[pihko_2001_remarks_greedy_odd_egyptian_fraction_algorithm/_index|source card]]
+states.

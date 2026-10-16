@@ -1,15 +1,20 @@
 ---
 name: davenport_1936_sequences_positive_integers
+title: "Davenport–Erdős (1936): On sequences of positive integers"
 desc: |
-  Shows the set of multiples of a sequence has logarithmic density and lower
-  density both equal to the natural limit A, and deduces infinite divisibility
-  chains.
+  The set of multiples of distinct positive integers a_1, a_2, ... has
+  logarithmic density and lower natural density both equal to the limit A of
+  the inclusion-exclusion densities, though its natural density need not
+  exist; positive upper logarithmic density forces an infinite divisibility
+  chain. Density-notion background for the corpus's density results.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# davenport_1936_sequences_positive_integers
+# Davenport–Erdős (1936): On sequences of positive integers
 
 [[_index|..]]
 
@@ -38,9 +43,8 @@ infinity} (log x)^{-1} sum_{a_i <= x} 1/a_i > 0 (positive upper logarithmic
 density; the page image prints an upper limit, a bar over lim), then it
 contains an infinite subsequence a_{i_1} | a_{i_2} | ... in which each term
 divides the next; in particular every sequence of positive lower density has
-this property. These are the standard reference results behind problems 281,
-486 and 487 on sets of multiples, densities of Besicovitch-type sequences, and
-forced divisibility chains.
+this property. These are the standard reference results on sets of multiples,
+densities of Besicovitch-type sequences, and forced divisibility chains.
 
 The retained folder-name PDF is a five-page scan (printed pp. 147--151 are
 PDF pp. 1--5) whose optical text is noisy but legible. Read status: claims
@@ -85,9 +89,8 @@ theorem (their Theorem 16). For part (b), finite unions give lower density
 at least A, and a strictly larger lower limit inserted into the
 summation-by-parts formula for F(s) would contradict the same asymptotic.
 
-Boundary at Problem 25. There the forbidden set is a union of delayed
-translated residue classes U_i = {n >= n_i : n = a_i (mod n_i)} and the
-question is the logarithmic density of the complement. These U_i are not in
+Boundary of the method. Take as forbidden set a union of delayed translated
+residue classes U_i = {n >= n_i : n = a_i (mod n_i)}. These U_i are not in
 general sets of multiples: the divisor-upward implication used in Lemma 1
 (d in the union, d | n, hence n in the union) fails for translated classes
 (in the class 1 mod 3, 4 is forbidden and 4 | 8, but 8 is 2 mod 3), and the
@@ -95,32 +98,10 @@ delay n >= n_i makes each class an eventual residue-class tail rather than
 a full periodic set. So the contrapositive used in the von Mangoldt
 inequality, that an unforbidden n has no forbidden divisor, fails, and the
 monotonicity of F_m(s)/zeta(s) and the Davenport-Erdős proof do not apply
-to Problem 25; the special untranslated class 0 mod n_i recovers a set of
-multiples, but the problem permits arbitrary translations. The paper does
-not resolve Problem 25.
+to such a set; the special untranslated class 0 mod n_i recovers a set of
+multiples.
 
 Source: <https://users.renyi.hu/~p_erdos/1936-04.pdf>.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0281/_index|#281]]: Theorem 1(b),
-Section 2, printed p. 149 (PDF p. 3, page image), the lower natural
-density of the set of multiples of a_1, a_2, ... equals A, the limit of the
-inclusion-exclusion densities of the first m terms; the problem's question
-in the case of the residue class 0 modulo every n_i, where a density-0
-complement forces A = 1 and the finite segments' densities tend to 1 (an
-elementary remark made here).
-[[../wiki/problems/divisors/E0486/_index|#486]]: Theorem 1(a), Section 2, printed p. 149
-(PDF p. 3, page image), the logarithmic density of the set of multiples
-exists and equals A; the problem's question in the case X_n = {0}, where B
-is, up to the members of A themselves, the complement of the set of
-multiples of A.
-[[../wiki/problems/integer_sequences/E0487/_index|#487]]: Theorem 2, Section 3, printed
-p. 150 (PDF p. 4), the divisibility chain under positive upper logarithmic
-density, the result the erdosproblems.com commentary records; context for the
-problem, not its proof. [[../wiki/problems/integer_sequences/E0025/_index|#25]]:
-Theorem 1, Section 2, printed p. 149, the closest classical positive theorem for
-unshifted multiples, and Lemma 1's divisor-upward hypothesis, which the
-problem's translated, delayed classes lose; the paper does not resolve the
-problem.
 
 **Results.**
 
@@ -131,3 +112,23 @@ problem.
   the sequence contains an infinite chain a_{i_1} | a_{i_2} | ...; in
   particular every sequence of positive lower density does. The condition is
   best possible of its kind (p. 151).
+
+## Bears on
+
+**Bears on.** Background on density notions, not a consumed result. The
+corpus states its density results in several notions: the
+[[../wiki/research/frontiers|frontier map's]] section "Positive-density
+convergence and the remaining starts" records Mazur's results in lower natural
+density, and
+[[../wiki/research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|L9's density-zero door]]
+sets Tao's logarithmic-density theorem beside Mazur's natural-density one and
+takes density zero for the bad set, in any of the natural or logarithmic,
+upper or lower senses, as its target. Theorem 1 is the classical case in which
+two of these notions provably agree: for a set of multiples the logarithmic
+density exists and equals the lower natural density, while Besicovitch's
+examples show that the natural density need not exist. Its proof needs the
+set to be closed upward under divisibility (Lemma 1 and the boundary of the
+method above), and the corpus's sets in question, the starts that reach 1 and
+the bad set, are defined by orbits rather than as sets of multiples, so the
+theorem converts no corpus statement from one notion to another. Theorem 2 is
+not used. No claim or lead cites the source.

@@ -1,15 +1,19 @@
 ---
 name: berger_et_al_1986_herzog_schonheim_conjecture_finite_nilpotent_groups
-title: "Berger et al.: The Herzog-Schönheim Conjecture for Finite Nilpotent Groups"
+title: "Berger–Felzenbaum–Fraenkel (1986): The Herzog-Schönheim conjecture for finite nilpotent groups"
 desc: |
   Proves the Herzog-Schönheim conjecture for finite nilpotent groups by
-  encoding cosets as prime-power product sets and compressing their union.
+  encoding cosets as prime-power product sets and compressing their union:
+  a partition into at least two cosets repeats a coset size. Context for the
+  residue-class partitions of Z that Kourovka 21.74(a) asks about.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-21T22:23:59Z
 updated: 2026-10-08T17:04:21Z
 ---
 
-# Berger et al.: The Herzog-Schönheim Conjecture for Finite Nilpotent Groups
+# Berger–Felzenbaum–Fraenkel (1986): The Herzog-Schönheim conjecture for finite nilpotent groups
 
 [[_index|..]]
 
@@ -111,9 +115,9 @@ presented as a remark rather than as a separately numbered theorem. The paper’
 scope is finite nilpotent groups and, combinatorially, partitions satisfying the
 specified Cartesian prime-power structure.
 
-## Relation to E274
+## Relation to the Herzog–Schönheim conjecture
 
-Write an E274 partition as
+Write a coset partition as
 $$
 G=\bigsqcup_{i=1}^r g_iH_i,\qquad r>1.
 $$
@@ -126,10 +130,10 @@ Since $|g_iH_i|=|H_i|$ and $[G:H_i]=|G|/|H_i|$, this is precisely
 $$
 [G:H_i]=[G:H_j].
 $$
-Thus the paper proves E274’s required repeated-index conclusion for every finite
-nilpotent group. In a nontrivial partition no part can be a coset of $G$ itself,
-so the requirement of the Herzog–Schönheim conjecture that the subgroups be
-proper is automatic here.
+Thus the paper proves the conjecture’s repeated-index conclusion for every
+finite nilpotent group. In a nontrivial partition no part can be a coset of $G$
+itself, so the requirement of the Herzog–Schönheim conjecture that the
+subgroups be proper is automatic here.
 
 Theorem III is the reusable core: it applies whenever a proposed exact coset
 partition can be encoded as a partition of a parallelepiped in
@@ -140,10 +144,10 @@ concrete obstruction to pairwise-distinct indices. The quantitative Remark on
 p. 333 can similarly yield more than two equal indices within the same
 product-set setting.
 
-Consequently a finite counterexample to E274 cannot be nilpotent. The paper
-neither constructs a partition with distinct indices nor treats finite
-groups that are not nilpotent, or infinite groups. It settles the finite
-nilpotent case of E274, not the full question.
+Consequently a finite counterexample to the Herzog–Schönheim conjecture
+cannot be nilpotent. The paper neither constructs a partition with distinct
+indices nor treats finite groups that are not nilpotent, or infinite groups.
+It settles the finite nilpotent case of the conjecture, not the full question.
 
 ## Reading and verification status
 
@@ -167,11 +171,23 @@ the paper.
   Theorem III to $N+1$ parts of equal size, with only the changed estimates
   indicated.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]:
-Corollary IV excludes, for every finite nilpotent group, a partition into
-two or more cosets of pairwise different sizes; Theorem III is the
-combinatorial statement it applies. Nothing in the paper concerns finite
-groups that are not nilpotent or infinite groups.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context for
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]],
+not a consumed result. Its question (a) asks whether a given element of CT(Z)
+permutes a nontrivial partition of Z into residue classes, and
+[[kourovka_2026_notebook_unsolved_problems_group_theory/problem_21_74|the
+notebook entry's page]] reads that partition as finite. A partition of Z into
+finitely many residue classes is a coset partition of the finite cyclic group
+Z/LZ, L the least common multiple of the moduli, in which the class r(m)
+becomes a coset of the subgroup of index m. Corollary IV therefore says that
+such a partition into at least two classes uses some modulus twice, and the
+paper's Remark (p. 333) applies its strengthening to cyclic groups for the
+Burshtein conjecture. The paper constrains the shape of the block systems
+question (a) looks for; it says nothing about which partitions an element of
+CT(Z) permutes, about cycles, or about decidability, and no claim or lead
+cites it.

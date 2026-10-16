@@ -44,10 +44,3 @@ can be weakened a little, but that for the moment he cannot replace it by a
 substantially better condition.
 
 No proof is offered; this is a conjecture.
-
-## Bears on
-
-- [[../wiki/problems/irrationality/E0260/_index|Problem 260]]: the problem's
-  question is this conjecture, the irrationality of the sum under
-  $a_n/n\to\infty$. The paper offers it as a conjecture and proves nothing
-  about it beyond the case of the Théorème.

@@ -1,16 +1,21 @@
 ---
 name: bajpai_2024_arithmetic_progressions_squarefull_numbers
+title: "Bajpai–Bennett–Chan (2024): Arithmetic progressions in squarefull numbers"
 desc: |
-  Constructs infinitely many coprime four-term progressions of powerful
-  numbers and derives Erdos's conjectures on such progressions from abc.
+  Constructs infinitely many pairwise-coprime four-term progressions of
+  squarefull numbers and, from abc applied to a three-term identity built
+  from the progression, bounds the gcd of any progression of k-full numbers;
+  weak context for the corpus's abc-conditional bounds on 2^A - 3^K.
+tags: []
+sources: []
 license:
   bajpai_2024_arithmetic_progressions_squarefull_numbers.pdf: reserved
   bajpai_2024_arithmetic_progressions_squarefull_numbers_arxiv_v1.pdf: reserved
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-07T20:53:41Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# bajpai_2024_arithmetic_progressions_squarefull_numbers
+# Bajpai–Bennett–Chan (2024): Arithmetic progressions in squarefull numbers
 
 [[_index|..]]
 
@@ -32,14 +37,14 @@ accepted manuscript's 190-digit example.
 [[bajpai_2024_arithmetic_progressions_squarefull_numbers/proposition_5_1|proposition_5_1]]: Computes the valuations that force opposite parity in the four-term
 squarefull construction.
 
-[[bajpai_2024_arithmetic_progressions_squarefull_numbers/proposition_5_2|proposition_5_2]]: Gives the elliptic-curve and congruence construction that resolves Erdos
-Problem 937 unconditionally.
+[[bajpai_2024_arithmetic_progressions_squarefull_numbers/proposition_5_2|proposition_5_2]]: Gives the elliptic-curve and congruence construction of infinitely many
+pairwise-coprime four-term squarefull progressions.
 
 [[bajpai_2024_arithmetic_progressions_squarefull_numbers/theorem_1_1|theorem_1_1]]: Gives conditional lower bounds for the gcd and comparison bounds for the
 initial term and common difference of a k-full progression.
 
 [[bajpai_2024_arithmetic_progressions_squarefull_numbers/theorem_1_2|theorem_1_2]]: Constructs infinite primitive families for (m,k) equal to (3,2), (3,3),
-and (4,2), the last resolving Erdos Problem 937.
+and (4,2), the last with pairwise coprime terms.
 
 ***
 
@@ -62,8 +67,7 @@ $$
 $$
 
 The four-term construction is stronger than the theorem's stated
-$\gcd(N,d)=1$: the four squarefull terms are pairwise coprime. It therefore
-settles [[../wiki/problems/diophantine_problems/E0937/_index|Erdos Problem 937]]. The
+$\gcd(N,d)=1$: the four squarefull terms are pairwise coprime. The
 construction uses a rational point on an elliptic curve, division
 polynomials modulo $73$, and a separate $2$-adic calculation to force the
 required congruence and parity conditions.
@@ -108,10 +112,29 @@ lower limit of $\log d/\log N$ over $m$-term squarefull progressions.
 Section 7 notes that the least common difference $d_m$ of an $m$-term
 squarefull progression satisfies $d_m\leq\prod_{p\leq m}p^2$, the product
 over primes (p. 24). These results bound the smallest possible difference,
-not the difference in every progression, and they do not strengthen the
-coprime existence assertion of Problem 937.
-
-**Bears on.** [[../wiki/problems/diophantine_problems/E0937/_index|#937]].
+not the difference in every progression.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Weak context, not a consumed result. In the corpus,
+[[rozier_2023_abc/_index|Rozier (2023)]] assumes the $abc$ conjecture to bound
+from below the starting integers whose finite parity pattern has exactly one
+even term, and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider/_index|the abc strip-collapse lead]]
+applies it to the identity $3^K+\Delta=2^A$ of a cycle cell, whose radical is
+$6\,\mathrm{rad}(|\Delta|)$, to get $\Delta\ge c_\eta(2^A)^{1-\eta}$ with a
+constant that $abc$ does not make explicit. This paper applies $abc$ the same
+way, to an identity whose terms have a small radical:
+[[bajpai_2024_arithmetic_progressions_squarefull_numbers/lemma_3_1|Lemma 3.1]]
+packages the terms of a progression into a three-term identity,
+[[bajpai_2024_arithmetic_progressions_squarefull_numbers/lemma_2_1|Lemma 2.1]]
+and
+[[bajpai_2024_arithmetic_progressions_squarefull_numbers/lemma_2_2|Lemma 2.2]]
+keep the radical of $k$-full terms small, and
+[[bajpai_2024_arithmetic_progressions_squarefull_numbers/theorem_1_1|Theorem 1.1]]
+turns $abc$ into a lower bound for $\gcd(N,d)$. None of its statements
+concerns powers of $2$ and $3$, parity patterns or cycles. No claim or lead
+cites the source.

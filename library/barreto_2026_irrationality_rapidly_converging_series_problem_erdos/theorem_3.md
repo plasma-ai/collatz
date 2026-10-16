@@ -106,12 +106,3 @@ structure only.
 
 None in the corpus. External input: Erdős's 1975 paper (J. Math. Sci. 10),
 whose Theorem 1 and dyadic tail lemma the proof adapts.
-
-## Bears on
-
-- [[../wiki/problems/irrationality/E1051/_index|Problem 1051]]: by
-  Remark 4(3) with $d=2$, $\sum1/(a_na_{n+1})$ is irrational for every
-  strictly increasing sequence of positive integers with
-  $\limsup a_n^{1/\phi^n}=\infty$; the paper says this proves the result
-  stated in its abstract, which it presents as the answer to the problem's
-  question (Question 1, p. 2).

@@ -1,14 +1,20 @@
 ---
 name: basu_pollack_roy_2006_algorithms_real_algebraic_geometry
-desc: >-
-  Basu, Pollack, and Roy's foundational algorithms text for constructible
-  sets, projection, and quantifier elimination.
+title: "Basu–Pollack–Roy (2006): Algorithms in real algebraic geometry"
+desc: |
+  Basu, Pollack and Roy's algorithms text, carded for Chapter 1 only: over an
+  algebraically closed field the projection of a constructible set is
+  constructible (Theorem 1.22), and every formula of the language of fields
+  is equivalent to a quantifier-free one (Theorem 1.23). Context for the
+  corpus's definability and polynomial-certificate questions.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-06T00:03:55Z
 updated: 2026-10-08T18:28:39Z
 ---
 
-# basu_pollack_roy_2006_algorithms_real_algebraic_geometry
+# Basu–Pollack–Roy (2006): Algorithms in real algebraic geometry
 
 [[_index|..]]
 
@@ -72,9 +78,6 @@ induction proving Theorem 1.23 was followed, and the proof of Theorem 1.22
 was read for structure only. Nothing here is independently reviewed. The
 rest of the book was not read for this card.
 
-**Bears on.** None. The book states no relation to any numbered Erdős
-problem.
-
 **Results.**
 
 - [[basu_pollack_roy_2006_algorithms_real_algebraic_geometry/theorem_1_22|Theorem 1.22]]
@@ -86,3 +89,25 @@ problem.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** No corpus page consumes quantifier elimination; three lines sit
+nearest to it.
+[[../wiki/theory/models_computation/L274_per_r_buchi_definability/_index|L274]]
+gets automaticity and decidability from definability: each per-r realized
+register set is defined by one existential FO(N, +, V_2) formula.
+[[../wiki/theory/models_computation/L139_tie_forcing_theorem/_index|L139]]
+rules out strictly T-monotone potentials that are eventually polynomial on
+residue classes, arguing through polynomial inequalities
+\(P_s(n)\ge P_{s'}(T(n))\) along progressions. The
+[[../wiki/theory/wall/smooth_flow/_index|smooth-flow family]] studies
+[[chamberland_1996_continuous_extension_real_line/_index|Chamberland's real extension]],
+which involves \(\cos(\pi x)\) and so is not given by polynomials. A
+decision procedure for first-order statements over a field is the kind of
+tool that could check definability or polynomial-certificate questions
+mechanically. The carded Theorems 1.22 and 1.23 are the algebraically closed
+case only: they decide nothing over the reals, where orderings and sign
+conditions live, and the real closed field material the book's title names
+was not read for this card. The source is context and a possible technique,
+not a consumed result.

@@ -62,15 +62,3 @@ None in the survey; the proofs are in the works it cites.
 ## Dependencies
 
 None in the corpus.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0540/_index|Problem 540]]: the
-  problem asks whether every $A\subseteq\mathbb Z/N\mathbb Z$ with
-  $|A|\gg N^{1/2}$ has a nonempty subset summing to $0$ modulo $N$. A subset
-  of $G$ is a squarefree sequence, so a bound
-  $\operatorname{Ol}(\mathbb Z/N\mathbb Z)\le c\sqrt N$ with one constant $c$
-  for every $N$ is the problem's assertion. The survey reports,
-  without proof, Szemerédi's bound with a constant independent of the group,
-  Olson's constant $c=3$, and part 2 of Theorem 10.3, whose leading term is
-  $\sqrt{2N}$.

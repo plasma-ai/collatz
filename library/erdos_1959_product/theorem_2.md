@@ -65,12 +65,3 @@ products over $l$ by $(1+\varepsilon)^m$, display (19).
 ## Dependencies
 
 [[erdos_1959_product/theorem_1|Theorem 1]] of the same paper.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E0256/_index|Problem 256]]: the problem asks
-  to estimate $f(n)$, defined there as here, and whether
-  $\log f(n)\gg n^c$ for some $c>0$. Theorem 2 gives the upper estimate
-  $\log f(n)=o(n)$. It does not determine the order of $f(n)$, and it does
-  not settle whether $\log f(n)\gg n^c$; the sharper bound
-  $f(n)<\exp(n^{1-c})$ is only suggested in the paper, not proved.

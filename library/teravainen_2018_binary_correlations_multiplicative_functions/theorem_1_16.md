@@ -57,10 +57,3 @@ $[0,1]^2$, so its integral over the triangle $y\ge x$ is $1/2$.
 [[teravainen_2018_binary_correlations_multiplicative_functions/theorem_1_17|Theorem 1.17]],
 and through it
 [[teravainen_2018_binary_correlations_multiplicative_functions/theorem_1_14|Theorem 1.14]].
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0371/_index|Problem 371]]: the
-  problem asks that the set of $n$ with $P(n)<P(n+1)$ have density $1/2$.
-  The theorem proves this with logarithmic density in place of density; it
-  does not show that the asymptotic density exists.

@@ -1,18 +1,20 @@
 ---
 name: alon_1988_sums_subsets_set_integers
-title: On sums of subsets of a set of integers
+title: "Alon–Freiman (1988): On sums of subsets of a set of integers"
 desc: |
-  Proves that for n > n(eps) and 3n^{5/3+eps} < m < n^2/(20 log^2 n) the
-  largest subset of {1,...,n} with no subset summing to m has
-  floor(n/s) + s - 2 elements, s the least non-divisor of m, settling an
-  Erdős-Graham conjecture, and bounds
-  subsets of {1,...,n} with no r-th power among their subset sums.
+  Determines the largest subset of {1,...,n} with no subset summing to m,
+  floor(n/s) + s - 2 with s the least non-divisor of m, for
+  3n^{5/3+eps} < m < n^2/(20 log^2 n), through a circle-method theorem that
+  every integer near half the total of a large well-spread set is a subset
+  sum; a possible technique for subset-sum covering at L526's corner window.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T18:25:18Z
 ---
 
-# On sums of subsets of a set of integers
+# Alon–Freiman (1988): On sums of subsets of a set of integers
 
 [[_index|..]]
 
@@ -74,22 +76,27 @@ Read status: claims checked. The statements of Theorem 1.2, Lemma 4.1 and
 Propositions 1.1 and 1.3 were read clause by clause on the print and their
 proofs in Sections 2 to 4 followed; nothing is independently reviewed.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0771/_index|#771]]: with
-$f(n,m)$ the largest size of a set $A\subseteq\{1,\ldots,n\}$ no subset of
-which sums to $m$, Theorem 1.2 (p. 298) gives
-$f(n,m)=\lfloor n/s\rfloor+s-2$, where $s$ is the least integer not dividing
-$m$, for every $\varepsilon>0$, $n>n(\varepsilon)$ and
-$3n^{5/3+\varepsilon}<m<n^2/20\log^2 n$. The consequence drawn on p. 298, an
-$m$ for every $n$ with $f(n,m)=(1/2+o(1))n/\log n$, with the lower bound
-$f(n,m)\ge(1/2+o(1))n/\log n$ for all $n,m$ that the paper credits to Erdős
-and Graham, verifies their conjecture, as the paper says.
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0587/_index|#587]]:
-Proposition 1.1(ii) with $r=2$ (p. 298), which is (1.3) (p. 297), bounds the
-largest subset of $\{1,\ldots,N\}$ with no square subset sum by
-$N^{2/3+\varepsilon}$ for every $\varepsilon>0$ and $N>n_0(\varepsilon)$;
-the lower bound (1.1), which the paper credits to Erdős, is
-$(1+o(1))2^{1/3}N^{1/3}$. The paper does not determine the order.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result. In
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|the corner window's p-adic depth wall]],
+Theorem 7, a candidate proof awaiting audit, shows that the carry values at a
+cell, which include a constant plus every subset sum of $s$ units
+$v_i=3^{k-i}2^{2i-2}$, cover every residue class modulo each $M$ coprime to
+$6$ with $M\le s+1$, and covering beyond $s+1$ rests on computation only;
+[[../wiki/theory/g0_cycles/L120_achievable_set_parametrization/_index|L120]]
+parametrizes the achievable set of $\rho$ at a rung exactly. Proposition 1.3
+is a covering theorem of the kind that would be needed beyond $s+1$: a set of
+more than $n^{2/3+\varepsilon}$ integers in $\{1,\ldots,n\}$ in which no
+class $0\bmod q$ is too full has every integer within $B_A$ of half its total
+as a subset sum, with a Gaussian count of representations, by the circle
+method, and Lemma 3.3 draws from it long arithmetic progressions of multiples
+of some $k$ inside the subset sums. It does not apply as stated: its sets are
+of small integers and its conclusions concern integers, while the carry values
+are sums of the large numbers $3^{k-i}2^{2i-2}$ read modulo $M$, and $\rho$
+is not a subset sum of fixed numbers, since the weight of each position
+depends on its rank. Carrying the circle-method count over to residues modulo
+$M$ would be new work. No claim or lead cites the source.

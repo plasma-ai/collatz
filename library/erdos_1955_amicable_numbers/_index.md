@@ -1,14 +1,20 @@
 ---
 name: erdos_1955_amicable_numbers
+title: "Erdős (1955): On amicable numbers"
 desc: |
-  Proves the amicable numbers have density zero, and states that the method
-  could bound their count below n by a constant times n over log log log n.
+  Proves that the amicable numbers, the members of 2-cycles of the aliquot
+  map s(n) = sigma(n) - n, have density zero, and remarks without proof that
+  the method would give the same for k-cycles. Context for the cycle and
+  divergence problems of the 3x+1 map: the aliquot iteration poses the same
+  two orbit questions for another integer map.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T16:43:12Z
 ---
 
-# erdos_1955_amicable_numbers
+# Erdős (1955): On amicable numbers
 
 [[_index|..]]
 
@@ -74,18 +80,24 @@ Labels and pages are those of the journal print, pp. 108--111.
 Lemma 2 (p. 109) and Lemma 3 (p. 110) are proof steps, stated in the
 theorem's page under its dependencies.
 
-**Bears on.**
-
-- [[../wiki/problems/arithmetic_functions/E0830/_index|#830]]: the
-  [[erdos_1955_amicable_numbers/theorem_p110|Theorem]]
-  gives the upper bound $A(x)=o(x)$, since $A(x)$ is at most the number of
-  amicable numbers up to $x$; the paper does not decide whether there are
-  infinitely many amicable pairs. The
-  [[erdos_1955_amicable_numbers/conjecture_p108|Conjecture]]
-  has the shape of the problem's lower bound but counts amicable numbers
-  below $n$ rather than pairs with both members at most $x$; the problem's
-  bound implies it, and the paper does not compare the two counts in the
-  other direction.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only. The aliquot map $\sigma_1(a)=\sigma(a)-a$ is an
+integer iteration with the two orbit questions the corpus tracks for the $3x+1$
+map. An amicable pair is a 2-cycle of $\sigma_1$, and the remark that the method
+would give density 0 to the $a$ with $\sigma_1^{(k)}(a)=a$ for every $k$ is the
+aliquot counterpart of the
+[[../wiki/problems/collatz/no_nontrivial_cycles/_index|no-nontrivial-cycles problem]];
+Catalan's conjecture that every sequence $\sigma_1^{(n)}(a)$ is bounded, which
+the paper calls inaccessible, is the counterpart of the
+[[../wiki/problems/collatz/no_divergent_orbit/_index|no-divergent-orbit problem]].
+The paper proves density 0 only for the amicable numbers, in its
+[[erdos_1955_amicable_numbers/theorem_p110|Theorem]], and states the $k$-cycle
+remark without proof. A density-zero bound on the members of cycles is far
+weaker than the exclusion of cycles the corpus seeks, and the method is
+multiplicative (Turán's theorem on additive functions and the distribution of
+$\sigma(n)/n$), with nothing in it about the $3x+1$ map. The source is context,
+not a consumed result; no lead or claim consumes it.

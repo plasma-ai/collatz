@@ -40,8 +40,7 @@ None.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0221/_index|Problem 221]]: the problem
-  asks whether some $A\subset\mathbb N$ with
-  $\lvert A\cap\{1,\ldots,N\}\rvert\ll N/\log N$ for all large $N$ has every
-  large integer of the form $2^k+a$. That is the question posed here; this
-  page records the 1954 posing only, and the answers are on the problem page.
+- [[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]]:
+  context only; the question on complements of the powers of 2 is a
+  representation question for sums built from powers of 2 such as the cycle
+  numerators, and the source card states the tie.

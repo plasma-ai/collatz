@@ -1,16 +1,20 @@
 ---
 name: fang_sandor_2022_sets_sum_difference_structure
-title: "Fang–Sándor: On sets with sum and difference structure"
+title: "Fang–Sándor (2022): On sets with sum and difference structure"
 desc: |
   Classifies the pairs of sets of nonnegative integers that represent every
   nonnegative integer exactly once as a sum as the alternating digit sets of a
   mixed-radix expansion, and proves that such pairs have unique differences too.
+  Weak context for the digit systems the corpus reads integers in, the p/q
+  and Ostrowski numerations of the symbolic-dynamics shelf.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-21T00:00:00Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# Fang–Sándor: On sets with sum and difference structure
+# Fang–Sándor (2022): On sets with sum and difference structure
 
 [[_index|..]]
 
@@ -104,47 +108,20 @@ respectively, at least two sum representations or at least two difference
 representations for infinitely many integers. Neither question is resolved in
 the paper.
 
-## Relation to E1145
+## Bears on
 
-This source bears on [[../wiki/problems/additive_bases/E1145/_index|Problem 1145]].
-
-In E1145 notation, the paper’s $r_{A,B}(n)$ is exactly the convolution
-$(1_A*1_B)(n)$. Its difference function is $(1_A*1_{-B})(n)$. Passing from
-nonnegative sets to positive sets by $A^+=A+1$ and $B^+=B+1$ gives
-
-$$
-(1_{A^+}*1_{B^+})(n)=r_{A,B}(n-2),
-$$
-
-so the mixed-radix systems of Theorem 1.1 furnish positive sets with exactly one
-representation of every $n\geq2$. Thus additive-complement status alone cannot
-imply E1145’s conclusion.
-
-The simplest instance makes clear why this is not a counterexample to E1145.
-Taking every $m_j=2$ in (1.2), $A$ consists of integers whose binary digits
-occur only in even positions and $B=2A$. If $A^+=A+1$ and $B^+=B+1$, their
-corresponding positive enumerations satisfy $a_n/b_n\to1/2$ (or $2$ after
-interchange), not $1$.
-
-Theorem 1.1 is usable as a rigidity lemma only under the stronger hypothesis of
-unique representation from the bottom: any proposed globally unique
-counterexample must be an alternating mixed-radix construction. E1145, however,
-assumes only eventual coverage and asks whether the representation function can
-be bounded by an arbitrary constant; the classification does not cover eventual
-uniqueness, finite exceptional ranges, or bounds $r_{A,B}\leq M$ with $M>1$.
-
-Theorem 1.5 offers a possible obstruction in a strengthened argument: global
-uniqueness forces $\limsup A(x)B(x)/x\geq3/2$, so any independent consequence of
-E1145’s balance condition forcing $A(x)B(x)/x\to1$ would contradict uniqueness.
-The paper proves no such consequence and never relates $a_n/b_n\to1$ to its
-mixed-radix parameters or counting-function estimates.
-
-Theorem 1.7 is mainly a warning about scope: near-minimal counting product
-$A(x)B(x)\sim x$ permits highly flexible difference multiplicities. It supplies
-neither $a_n/b_n\to1$ nor an upper bound for the sum representation function.
-Likewise, Problems 1.2 and 1.4 seek only multiplicity at least two infinitely
-often and remain conjectural; even affirmative answers would be far weaker than
-E1145’s required $\limsup_n(1_A*1_B)(n)=\infty$. Consequently, this paper
-provides structural tests and extremal examples relevant to counterexample
-design, but no direct progress from the balance hypothesis to unbounded additive
-multiplicity.
+**Bears on.** Weak context, not a consumed result. The corpus reads integers
+in digit systems beyond the integer bases: the p/q number system of
+[[akiyama_frougny_sakarovitch_2008/_index|Akiyama–Frougny–Sakarovitch]], whose
+base-3/2 case the rational-base routes use, and the Ostrowski numeration of
+[[ostrowski_1922_hamburg/_index|Ostrowski (1922)]], which
+[[../wiki/theory/g0_cycles/L187_rung_sum_completeness/_index|L187]] consumes;
+both sit with the numeration automata of
+[[dynamics_symbolic|the symbolic-dynamics shelf]]. Theorem 1.1 shows that a
+pair of sets giving every nonnegative integer exactly one representation as a
+sum is, up to order, a mixed-radix digit system with integer radices
+$m_j\geq2$ split into its alternating positions, so unique additive
+representation forces integer-radix numeration with independent digits. The
+paper says nothing about rational or irrational bases, whose admissible digit
+strings are not free choices in fixed ranges, and no lead or claim consumes
+it.

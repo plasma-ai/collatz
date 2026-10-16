@@ -50,4 +50,6 @@ card]]; labels and pages are that version's.
 **Read depth.** Claims checked: the statement and the proof were read clause
 by clause on pp. 12--13. Nothing here is independently reviewed.
 
-**Bears on.** No erdosproblems.com problem directly.
+**Bears on.** Context for
+[[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/parity_series_probe/_index|L172's parity-series probe door]],
+as the source card explains; no lead or claim consumes it.

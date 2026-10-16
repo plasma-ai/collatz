@@ -142,24 +142,6 @@ Wooley 2012).
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0821/_index|Problem 821]]: a claimed input
-  to the Erdős--Pomerance smooth-shifted-prime route recorded on the
-  [[baker_1998_shifted_primes_without_large_prime_factors/_index|Baker--Harman]]
-  and
-  [[lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/_index|Lichtman]]
-  cards (the page's references). The theorem is a distribution law for the
-  prime factors of $p-1$ and states nothing about totient fibers; through
-  (1.3) it claims a positive proportion of primes with $P^+(p-1)\le x^{1/u}$
-  for every fixed $u$, the kind of count that the corollaries recorded on
-  those two cards turn into fiber bounds $m^{1-\theta-o(1)}$ at their one
-  threshold $x^\theta$ each. The manuscript draws no fiber
-  conclusion, the transfer was not checked here against (1.3), and the
-  fiber bound the page asks for is claimed by the companion S from its own
-  count. Unverified here; the page's status rests on acceptance evidence.
-- [[../wiki/problems/integer_sequences/E1057/_index|Problem 1057]]: a claimed input
-  the page lacks. The consequence (1.3) would make every $E<1$ admissible in
-  Theorem 1 of Alford, Granville and Pomerance ($C(x)\ge x^{EB}$), which is
-  the conjecture $\mathcal E=(0,1)$ recorded on
-  [[alford_1994_infinitely_many_carmichael_numbers/_index|their card]];
-  the manuscript draws no Carmichael consequence itself. Unverified here; the
-  page's status rests on acceptance evidence.
+- [[openai_2026_primitive_roots_every_admissible_integer_base/_index|The primitive-root preprint]]:
+  weak context for the corpus's order and primitive-root questions, not a
+  consumed result, as the source card says.

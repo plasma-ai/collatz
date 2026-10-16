@@ -51,9 +51,4 @@ named on the [[erdos_1946_distribution_function_additive_functions/_index|source
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0491/_index|Problem 491]]: the
-  probable result has the one-sided hypothesis $f(n+1)-f(n)<c_1$, weaker
-  than the problem's $|f(n+1)-f(n)|<c$, and the same conclusion; it is
-  posed, not proved, here.
-- [[../wiki/problems/arithmetic_functions/E1122/_index|Problem 1122]]:
-  Conjecture 1 is the problem's question; it is posed, not proved, here.
+None directly.

@@ -42,7 +42,3 @@ with the full
 Those proofs use the explicitly stated external Dusart lower bound for the
 $k$th prime. This page supplies the exact statement and dependency pointer;
 it does not duplicate that proof.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Erdős Problem 7]], the odd-covering problem.

@@ -64,7 +64,5 @@ for the first proof; for the second, Theorem 5.1 (p. 12) and Proposition 2.2
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0172/_index|Problem 172]]: the
-  three-element pattern $\{x,x+y,xy\}$ over $\mathbb{N}$ for every finite
-  coloring. Since $y$ need not have the color, this is not the case $|A|=2$
-  of the problem, which the paper leaves open as Question 1.3.
+A possible technique for the affine branch maps of Collatz-type systems, as
+the [[moreira_2017_monochromatic_sums_products/_index|source card]] states.

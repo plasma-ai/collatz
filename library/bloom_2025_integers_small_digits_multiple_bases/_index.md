@@ -1,14 +1,18 @@
 ---
 name: bloom_2025_integers_small_digits_multiple_bases
+title: "Bloom–Croot (2025): Integers with small digits in multiple bases"
 desc: |
-  Shows that for large distinct coprime bases there are infinitely many
-  integers whose digits are almost all small in every base at once.
+  Shows that for large bases with no common power there are infinitely many
+  integers whose digits are almost all small in every base at once. Context
+  for the two-base digit line on the multiplicative independence of 2 and 3.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# bloom_2025_integers_small_digits_multiple_bases
+# Bloom–Croot (2025): Integers with small digits in multiple bases
 
 [[_index|..]]
 
@@ -43,17 +47,14 @@ g = (3,5,7), kappa = 1/2 of Conjecture 1, where the heuristic sum is
 it calls a weak version of Graham's conjecture: for r >= 3 primes p_1, ..., p_r,
 all large enough in terms of r, and every epsilon > 0, infinitely many n have
 binomial(2n, n) = n_1 n_2 with n_1 prime to p_1 ... p_r and n_2 <= n^epsilon.
-This is the paper's bearing on problem 376: it does not settle the coprimality
-question, since Theorem 1 needs bases large enough for its condition, which
-fails for 3, 5 and 7 (for r = 3 and kappa_j = 1/2 the paper calculates that it
-holds once every base is at least 10^94, p. 3), and even for large bases only
-almost all digits (all but epsilon log n) are shown to be small; it establishes
-the corresponding multiple-base small-digit phenomenon for sufficiently large
-bases.
+It does not settle the coprimality question, since Theorem 1 needs bases large
+enough for its condition, which fails for 3, 5 and 7 (for r = 3 and kappa_j =
+1/2 the paper calculates that it holds once every base is at least 10^94,
+p. 3), and even for large bases only almost all digits (all but epsilon log n)
+are shown to be small; it establishes the corresponding multiple-base
+small-digit phenomenon for sufficiently large bases.
 
 Source: <https://arxiv.org/abs/2509.02835v1>.
-
-**Bears on.** [[../wiki/problems/factorials_binomials/E0376/_index|#376]]
 
 **Results.**
 
@@ -67,3 +68,23 @@ Source: <https://arxiv.org/abs/2509.02835v1>.
   of the base-g_j digits of n are < kappa_j g_j; the proof finds such n in
   every interval [N, exp(O(epsilon^{-1-o(1)}))N] with N large in terms of
   epsilon, the g_j and the kappa_j, but the result is ineffective.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result, for the multiplicative
+independence of $2$ and $3$ read as a digit question.
+[[stewart_1980_two_bases/_index|Stewart (1980)]] shows that for $n>25$ the
+digits of $n$ differing from fixed digits in two multiplicatively independent
+bases number more than $\log\log n/(\log\log\log n+C)-1$, the repulsion that
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/stewart_two_base_engine/_index|the Stewart two-base lead on L568]]
+tries to carry to its ledgers, and
+[[lagarias_2009_ternary_expansions_powers_2/_index|Lagarias (2009)]] studies
+the ternary digits of powers of $2$. The paper treats the existence side of
+simultaneous digit restriction: for several bases with no common power, large
+in terms of their number and the weights, infinitely many $n$ have all but
+$\varepsilon\log n$ digits small in every base at once. Its condition fails
+for small bases, bases $2$ and $3$ among them (for three bases and
+$\kappa_j=1/2$ the paper computes that bases of at least $10^{94}$ suffice,
+and expects that bases below $100$ need new ideas), and a small digit is not
+the fixed digit Stewart counts. It says nothing about bases $2$ and $3$, and
+no lead or claim consumes it.

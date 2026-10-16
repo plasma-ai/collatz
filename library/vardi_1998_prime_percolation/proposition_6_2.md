@@ -50,12 +50,12 @@ Propositions 6.1--6.3 are called clear.
 
 None.
 
-## Bears on
+## Remarks
 
-- [[../wiki/problems/number_theory/E0952/_index|#952]]: the reduction from a
-  single periodic obstruction to a bound on every component of Gaussian
-  primes with the given step, hence to the negative answer for that step;
-  it supplies no obstruction itself. The 2026 OpenAI manuscript cites this
-  proposition for the periodicity principle and proves its own explicit
-  version,
-  [[number_theory/openai_2026_bounded_step_walks_gaussian_primes/proposition_2_1|its Proposition 2.1]].
+The proposition reduces a bound on every component of Gaussian primes with
+the given step, and hence the negative answer to Gordon's question for that
+step, to a single periodic obstruction; it supplies no obstruction itself. A
+2026 preprint, OpenAI, *Bounded-Step Walks on Gaussian Primes* (OpenAI Math
+Release, September 26, 2026), cites this proposition for the periodicity
+principle and proves its own explicit version as its Proposition 2.1; the
+library does not hold that preprint.

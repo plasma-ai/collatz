@@ -145,10 +145,9 @@ and Markov inequalities are used throughout. None was checked here.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0999/_index|Problem 999]]: at $\gamma=0$ the
-  theorem is the unrestricted-numerator divergence half of the problem's
-  statement and follows from the problem's proved coprime-numerator form
-  (Koukoulopoulos–Maynard); for $\gamma\ne0$ it is a claimed extension of
-  that weak form to every fixed real shift, a variant the page does not ask
-  about. The claim is unverified here, and the page's status rests on the
-  acceptance evidence it records, not on this manuscript.
+Metric context beside
+[[beresnevich_leong_2017_inhomogeneous_shifted/_index|Beresnevich–Leong (2017)]]
+on the [[diophantine_rational_approximation|rational-approximation shelf]], as
+the
+[[openai_2026_weak_inhomogeneous_duffin_schaeffer_conjecture/_index|source card]]
+states.

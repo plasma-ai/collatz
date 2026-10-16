@@ -4,8 +4,8 @@ title: "Theorem 1.1: zeta_q(2) is irrational with measure at most 10 pi^2/(5 pi^
 desc: |
   States that for q the reciprocal of an integer at least 2 the number
   zeta_q(2) is irrational and its irrationality measure is at most
-  10 pi^2/(5 pi^2 - 24), about 3.8936; at 1/q = 2 this is the series of
-  problem 250.
+  10 pi^2/(5 pi^2 - 24), about 3.8936; at 1/q = 2 this is the series
+  sum sigma(n)/2^n.
 created: 2026-09-17T07:45:00Z
 updated: 2026-10-08T15:16:46Z
 ---
@@ -39,9 +39,8 @@ $$
 of that paper).
 
 **Specialization.** For $p=2$, $\zeta_{1/2}(2)=\sum_{k\ge1}k/(2^k-1)
-=\sum_{n\ge1}\sigma(n)/2^n$, the number of Problem 250; so that number is
-irrational with irrationality measure at most
-$10\pi^2/(5\pi^2-24)\approx3.8936$.
+=\sum_{n\ge1}\sigma(n)/2^n$; so that number is irrational with
+irrationality measure at most $10\pi^2/(5\pi^2-24)\approx3.8936$.
 
 ## Proof pointer
 
@@ -59,7 +58,7 @@ publication (Acta Arith. 138 (2009); Zbl 1226.11074). The paper itself
 records (p. 1) that Duverney proved the irrationality in 1995 and that the
 transcendence follows from Nesterenko's theorem.
 
-**Bears on.** [[../wiki/problems/irrationality/E0250/_index|#250]]: at $p=2$ the
-theorem proves the problem's number irrational, with irrationality measure
-at most $10\pi^2/(5\pi^2-24)$; the paper credits the irrationality itself to
-Duverney (1995).
+**Bears on.** Context only for
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|the q-difference window lead]],
+as the [[smet_2009_irrationality_proof_q_extension_zeta_2/_index|source card]]
+explains; nothing here is consumed.

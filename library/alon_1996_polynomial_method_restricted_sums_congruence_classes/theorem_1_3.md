@@ -86,11 +86,6 @@ $\min(p,k+l-2)$.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0476/_index|Problem 476]]: the problem's
-  $A\hat{+}A=\{a+b: a\ne b\in A\}$ is the set on the left, so this is the
-  displayed inequality $|A\hat{+}A|\ge\min(2|A|-3,p)$ for every nonempty
-  $A\subseteq\mathbb F_p$ (for $|A|\le1$ both sides are trivial), stated in
-  a refereed paper with a proof by the polynomial method and attributed to
-  Dias da Silva and Hamidoune, whose own paper states it after the proof
-  of its
-  [[dias_da_silva_hamidoune_1994_cyclic_spaces_grassmann_derivatives_additive_theory/theorem_4_1|Theorem 4.1]].
+- [[../wiki/theory/g0_cycles/L59_unipotent_transfer_matrix_identity/_index|L59]]:
+  context only, a possible technique for counting the residues mod p that
+  cycle numerators cover, as the source card says.

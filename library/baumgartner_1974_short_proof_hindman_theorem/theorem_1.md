@@ -59,20 +59,3 @@ them).
 ## Dependencies
 
 None outside the note; Theorem 2 is proved in it from first principles.
-
-## Bears on
-
-- [[../wiki/problems/ramsey_theory/E0532/_index|Problem 532]]: the case $k=2$ over the
-  positive integers, with the $x_n$ read as distinct and positive (above), is
-  the erdosproblems.com statement (assign $0$ to either class; nothing need be
-  removed from $X$, an observation made on that page); the erdosproblems.com
-  commentary "for any number of colours" is the theorem's $k$.
-- [[../wiki/problems/ramsey_theory/E0531/_index|Problem 531]]: the infinite
-  version over $\mathbb{N}$ of the problem's finite question, as the
-  problem's page records it; the note says nothing about $F(k)$ and proves
-  no bound on it.
-- [[../wiki/problems/ramsey_theory/E1198/_index|Problem 1198]]: when every $S_i$ is
-  a singleton the problem's expressions are sums of at least two distinct
-  terms, and the case $k=2$, read with the $x_n$ distinct and positive,
-  gives an infinite set all of whose such sums have one color; products
-  are not considered here.

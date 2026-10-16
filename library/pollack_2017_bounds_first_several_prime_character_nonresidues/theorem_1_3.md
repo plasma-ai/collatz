@@ -63,11 +63,3 @@ nonresidues, Proc. Amer. Math. Soc. 145 (2017), no. 7, 2815--2826,
 doi:10.1090/proc/13432; pages are those of arXiv:1508.05035v2, the edition
 named on the
 [[pollack_2017_bounds_first_several_prime_character_nonresidues/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/primes/E1141/_index|Problem 1141]]: the paper does not
-  mention the problem. Theorem 1.3 is the input from which the negative
-  answer recorded on the problem's
-  [[../wiki/problems/primes/E1141/claims/2026_04_08_alexeev_putterman_sawhney_sellke_valiant|claim page]]
-  is deduced.

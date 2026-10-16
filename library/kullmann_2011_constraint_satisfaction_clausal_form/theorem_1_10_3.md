@@ -71,7 +71,3 @@ $\psi$ computed for it satisfies $(\varphi*F)[V]$.
 and Lemmas 1.10.1 and 1.10.2 of the paper. Read depth: claims checked; the
 statement, the procedure and the proof were read clause by clause on
 pp. 43--44.
-
-## Bears on
-
-No Erdős problem page cites this result.

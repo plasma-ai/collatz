@@ -32,9 +32,10 @@ irrational.
 For $k\ge2$ the paper gives no proof: "la démonstration étant assez
 compliquée pour $k>1$, je ne donnerai au § 2 que la démonstration pour
 $k=1$" (p. 93). The cases $k\ge2$ were first proved in print by
-[[irrationality/schlagepuchta_2011_irrationality_number_theoretical_series/theorem_3|Schlage-Puchta 2007, Theorem 3]],
-in the stronger form that $1,S_0,S_1,S_2,\ldots$ are $\mathbb{Q}$-linearly
-independent, $S_k=\sum p_n^k/n!$. This page attributes nothing beyond
+Schlage-Puchta 2007, *The irrationality of some number theoretical series*,
+Theorem 3, in the stronger form that $1,S_0,S_1,S_2,\ldots$ are
+$\mathbb{Q}$-linearly independent, $S_k=\sum p_n^k/n!$. This page attributes
+nothing beyond
 $k=1$ to the 1958 paper.
 
 ## Premises
@@ -131,6 +132,9 @@ independent review has been filed; until a whole-claim review of this page
 and the density page is filed under this card's `evidence/verify/`, the
 proof is not independently accepted compilation proof coverage.
 
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]] (context: the
-erdosproblems.com remark on problem 251 attributes $\sum p_n^k/n!$ for every
-$k\ge1$ to this paper; the paper proves $k=1$).
+**Bears on.**
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/hop_cancellation_chain/_index|L527's hop-cancellation lead]]:
+context only; Step 1's integer tail is the factorial-radix case of the tail
+argument the
+[[erdos_1958_sur_certaines_series_valeur_irrationnelle_french/_index|source card]]
+sets beside the lead's seed tails.

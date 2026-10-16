@@ -1,15 +1,19 @@
 ---
 name: xiao_2024_greatest_common_divisors_polynomials_almost_units_applications_linear_recurrence_sequences
-title: "Xiao: Greatest common divisors for polynomials in almost units and applications to linear recurrence sequences"
+title: "Xiao (2024): Greatest common divisors for polynomials in almost units and applications to linear recurrence sequences"
 desc: |
-  GCD bounds for polynomial values at almost-unit points and the extra
-  coordinate-height hypotheses needed to apply them to Problem 699.
+  Subspace-theorem bounds for the gcd of two coprime polynomials at almost
+  S-unit points, extending Levin's S-unit theorem, with applications to the
+  gcds of two linear recurrences. Context for the Bugeaud-Corvaja-Zannier
+  gcd(2^d-1, 3^d-1) family on the cycle side (L526's small-order strata sieve).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-22T17:32:03Z
 updated: 2026-10-08T17:04:21Z
 ---
 
-# Xiao: Greatest common divisors for polynomials in almost units and applications to linear recurrence sequences
+# Xiao (2024): Greatest common divisors for polynomials in almost units and applications to linear recurrence sequences
 
 [[_index|..]]
 
@@ -77,20 +81,6 @@ applications to linear recurrence sequences," arXiv:2110.01751 (2021);
 published in Math. Z. 306 (2024), no. 4, article 61,
 doi:10.1007/s00209-024-03453-4. The labels cited below are those of the arXiv
 v3 copy read; the journal version was not compared.
-
-**Bears on:** [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]:
-with [[xiao_2024_greatest_common_divisors_polynomials_almost_units_applications_linear_recurrence_sequences/definition_2_2|Definition 2.2]] (p. 8) the corpus rewrites the
-problem's condition, for fixed $i<j$, as the positivity of the part of
-$\gcd(\binom Ni,\binom Nj)$ supported on primes $p\ge i$ (the corpus's
-rewriting, below). The paper's gcd bounds, [[xiao_2024_greatest_common_divisors_polynomials_almost_units_applications_linear_recurrence_sequences/theorem_3_3|Theorem 3.3]],
-[[xiao_2024_greatest_common_divisors_polynomials_almost_units_applications_linear_recurrence_sequences/theorem_3_6|Theorem 3.6]] and [[xiao_2024_greatest_common_divisors_polynomials_almost_units_applications_linear_recurrence_sequences/corollary_3_7|Corollary 3.7]],
-do not apply to the binomial pair, whose polynomials are not coprime and
-both vanish at $0$. Its recurrence theorems [[xiao_2024_greatest_common_divisors_polynomials_almost_units_applications_linear_recurrence_sequences/theorem_4_2|4.2]],
-[[xiao_2024_greatest_common_divisors_polynomials_almost_units_applications_linear_recurrence_sequences/theorem_4_8|4.8]], [[xiao_2024_greatest_common_divisors_polynomials_almost_units_applications_linear_recurrence_sequences/theorem_4_9|4.9]] and [[xiao_2024_greatest_common_divisors_polynomials_almost_units_applications_linear_recurrence_sequences/theorem_6_1|6.1]]
-apply to the pair for fixed $i<j$ but concern only a gcd above $\epsilon$
-times the index, which the pair's gcd, of order at most $\log N$, does not
-reach for large $N$; the reasons are recorded under Relation to E699. The
-paper does not mention the problem and neither proves nor refutes it.
 
 **Results.**
 
@@ -227,65 +217,29 @@ finite families but no explicit enumeration or uniform numerical bounds. The
 locators used here are the paper's section, theorem, lemma, definition, remark,
 example, and equation labels.
 
-## Relation to E699
-
-Write the top argument in E699 as $N$ and put
-$$
-B_r(X)=\binom{X}{r}=\frac{X(X-1)\cdots(X-r+1)}{r!}\in\mathbb Q[X].
-$$
-For fixed $i<j$, let $S_i$ consist of the archimedean place and the primes
-$p<i$. Definition 2.2 then gives the exact local reformulation
-$$L_{i,j}(N):=-\sum_{v_p\notin S_i}\log^-\max\{|B_i(N)|_p,|B_j(N)|_p\}
- =\sum_{p\ge i}\min\{v_p(B_i(N)),v_p(B_j(N))\}\log p.$$
-Thus the assertion in E699 is precisely $L_{i,j}(N)>0$ for every
-$1\le i<j\le N/2$.
-
-This reformulation resembles the non-$S$ expression in Theorem 3.3, but its
-hypotheses fail in the decisive way:
-
-- The two binomial polynomials are not coprime. Indeed,
-  $$B_j(X)=B_i(X)\frac{(X-i)(X-i-1)\cdots(X-j+1)}{(i+1)(i+2)\cdots j},$$ so
-  $B_i$ divides $B_j$ in $\mathbb Q[X]$. Removing this common factor leaves the
-  pair $(1,B_j/B_i)$, whose generalized gcd is trivially zero and which discards
-  exactly the divisibility information relevant to E699. Moreover, both original
-  polynomials vanish at $X=0$, so the full-gcd formulations in Theorem 3.6 and
-  Corollary 3.7 also miss their origin hypothesis unless one changes
-  coordinates; such a change does not repair coprimality.
-
-- The condition $N\in\mathbb G_m(\mathbb Q)_{S_i,\delta}$ says that the part of
-  $N$ supported on primes $p\ge i$ contributes at most $\delta\log N$. A
-  hypothetical E699 counterexample says instead that the common gcd of $B_i(N)$
-  and $B_j(N)$ is supported on primes below $i$; it imposes no corresponding
-  almost-unit condition on $N$ itself.
-
-- Theorem 3.3 through Corollary 3.7 give upper bounds for a logarithmic gcd.
-  E699 asks merely for positivity of its $p\ge i$ part. An upper bound, however
-  strong, cannot force such positivity: a large gcd may be supported entirely
-  on small primes, while a single prime $p\ge i$ would settle the required
-  instance even if the gcd were otherwise small. The paper supplies no lower
-  bound for $L_{i,j}(N)$ with which its estimates could be combined.
-
-The recurrence-sequence applications do not overcome these obstacles. For fixed
-$i$ and $j$, the sequences $N\mapsto B_i(N)$ and $N\mapsto B_j(N)$ are
-polynomial linear recurrences with root $1$, and the displayed factorization
-gives them a nontrivial common factor in the recurrence ring of Section 2.3.
-Hence they lie on the common-factor side of Theorem 4.2. Their roots, all
-equal to $1$, generate the trivial group, so they meet the independence
-hypothesis of Theorem 4.8 (Definition 4.7, ranks $0+0=0$) only vacuously.
-Their logarithmic gcd is at most of order $\log N$ for fixed $i,j$, whereas
-Theorems 4.2, 4.8, 4.9, and 6.1 concern the much stronger condition that it
-exceed $\epsilon N$; furthermore, E699 allows $i$ and $j$ to vary with $N$,
-while those theorems fix the recurrences and their root data.
-
-The potentially reusable item is therefore the local-height notation: choosing
-$S_i$ isolates exactly the primes below the E699 threshold, and the identity for
-$L_{i,j}(N)$ turns the problem into proving a non-$S_i$ gcd contribution is
-nonzero. A future argument could use Xiao's machinery only after finding a
-genuinely coprime polynomial encoding, an applicable almost-$S_i$-unit
-parametrization, and an independent positive lower bound. None of those
-ingredients is established here. Consequently the paper provides a conceptual
-gcd framework but neither proves E699 nor excludes any of its possible
-counterexamples.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect. Section 1.2 of the paper traces the line from the bound
+$\log\gcd(a^n-1,b^n-1)<\epsilon n$ of
+[[bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|Bugeaud, Corvaja and Zannier (2003)]]
+through Corvaja and Zannier to
+[[levin_2019_gcd_vojta_blowups/_index|Levin's theorem]] for coprime
+polynomials at S-unit points, and
+[[xiao_2024_greatest_common_divisors_polynomials_almost_units_applications_linear_recurrence_sequences/corollary_3_7|Corollary 3.7]]
+extends Levin's bound to almost S-unit points; Theorems 4.2 and 4.8 give the
+same shape for the gcds of two linear recurrences. On the cycle side,
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/_index|L526's small-order strata sieve]]
+reduces the small multiplicative orders modulo $2^A-3^K$ to gcds with
+$H_d=\gcd(2^d-1,3^d-1)$ and certifies its radical-mass ledger by exact
+computation through $d=100000$, using the gcd family as finite computation
+only, and
+[[../wiki/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|L372's gcd-upper-bound door]]
+asks for a moving-target bound on $\gcd(\rho,2^A-3^K)$. The paper supplies
+neither an effective bound nor a moving-target one: its bounds rest on
+Schmidt's Subspace Theorem, with exceptional sets it does not enumerate, so
+they certify nothing beyond a computed range, and they fix the polynomials or
+recurrences while only the point varies. It is context and a possible
+technique, not a consumed result.

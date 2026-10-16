@@ -83,7 +83,3 @@ The acquisition identified one published Hall (1935) scan. It did
 not investigate a formal implementation or run a local Lean build.
 The source's historical references do not establish a present-day
 literature or problem-status review.
-
-**Bears on.** No problem directly; the
-[[../wiki/problems/arithmetic_functions/E0126/_index|Problem 126]] argument
-cites Theorem 1.

@@ -76,9 +76,6 @@ None in the article.
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0445/_index|Problem 445]]: the
-  lemma, with (1) and Weil's bound, is the input to the
-  [[heathbrown_2000_arithmetic_applications_kloosterman_sums/estimate_p382|origin-rectangle estimate]]
-  on p. 382. The lemma holds for every interval $a<n\le b$, but the article
-  applies it only to the origin rectangle and states no translated-interval
-  result.
+- [[number_theory_exponential_sums|Exponential-sums shelf]]: the standard
+  completion device for incomplete sums modulo $p$; context and a possible
+  technique, as the source card states, not consumed.

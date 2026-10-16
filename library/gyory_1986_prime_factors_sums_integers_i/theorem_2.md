@@ -82,4 +82,6 @@ read is named on the
 
 ## Bears on
 
-None recorded: the source card names no problem this theorem concerns.
+- [[../wiki/theory/g0_cycles/L184_cycle_subsum_nondegeneracy/_index|L184]]:
+  technique context only, through the nondegenerate four-term sum in the
+  proof of (6); the source card states the tie.

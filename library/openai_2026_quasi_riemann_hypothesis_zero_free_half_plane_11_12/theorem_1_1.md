@@ -138,34 +138,6 @@ checked here.
 
 ## Bears on
 
-The manuscript names no Erdős problem; each row is a proposed relation, the
-claim is unverified here, and each page's status rests on its own acceptance
-evidence.
-
-- [[../wiki/problems/integer_sequences/E0770/_index|Problem 770]]: the page's result
-  for question 3 stops at $\epsilon>1/2$ (its criterion $C(p)>n$ needs
-  $p>\sqrt n$); the manuscript states (cited, unproved in the text) only the
-  quadratic polylogarithmic nonresidue bound as a consequence of this theorem.
-  The page records Plasma AI's observation, which answers the third
-  question from the companion manuscript's half-plane
-  $\operatorname{Re}s>7/8$; its lemma needs only a uniform zero-free
-  half-plane, so this theorem would serve it with $(\log n)^{12}$ in place of
-  $(\log n)^8$, an inference of this page that is not checked.
-- [[../wiki/problems/integer_sequences/E0985/_index|Problem 985]]: a uniform zero-free
-  half-plane for every Dirichlet $L$-function is the hypothesis under which a
-  prime primitive root below $p$ has been approached; the manuscript draws no
-  such consequence.
-- [[../wiki/problems/diophantine_problems/E0969/_index|Problem 969]]: the Möbius power
-  saving (3.3) in its rational form would give an error term below $x^{1/2}$
-  for the squarefree count; not stated in the manuscript.
-- [[../wiki/problems/discrete_geometry/E0769/_index|Problem 769]]: the same
-  least-nonresidue consequence is matched here to the Burgess-exponent bound
-  of the unaccepted claim the page records only through the exponent; the
-  claim's write-up was not read here, and nothing is stated in the manuscript.
-- [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]] and
-  [[../wiki/problems/primes/E0855/_index|Problem 855]]: the manuscript's claim that
-  this theorem rules out Landau--Siegel zeros would make the conditional
-  Siegel-zero constructions on
-  [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/_index|Granville's card]],
-  which bears on both pages, vacuous; it proves nothing about either
-  question.
+Context for
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/import_triviality_frontier/_index|L568's import-triviality frontier]],
+as the source card explains; no lead or claim consumes it.

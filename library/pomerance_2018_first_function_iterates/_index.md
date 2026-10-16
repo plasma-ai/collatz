@@ -1,14 +1,20 @@
 ---
 name: pomerance_2018_first_function_iterates
+title: "Pomerance (2018): The first function and its iterates"
 desc: |
-  Extends the Bosma-Kane geometric-mean theorem for s(2n)/2n to the next
-  aliquot iterate and bounds the number of s-preimages.
+  Proves that the second aliquot step s_2(2n)/s(2n) has the Bosma-Kane mean
+  log-ratio beta (about -0.03), extends it to every iterate on density-one
+  sets under a conjecture on s-preimages, and counts the s-preimages of n.
+  Context for the drift heuristics of the no-divergent-orbit problem, the
+  boundedness of aliquot sequences being a sister orbit problem.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T16:43:12Z
 ---
 
-# pomerance_2018_first_function_iterates
+# Pomerance (2018): The first function and its iterates
 
 [[_index|..]]
 
@@ -94,15 +100,24 @@ numbers on the result pages are those of this manuscript (9 pages).
 clause on the manuscript's pages; the proofs were read for their structure
 only.
 
-**Bears on.**
-
-- [[../wiki/problems/arithmetic_functions/E0955/_index|#955]]: Conjecture
-  2.3 is the problem's statement; the paper states it without proof and
-  proves Theorem 2.4 conditionally on it.
-- [[../wiki/problems/arithmetic_functions/E0410/_index|#410]]: background
-  only. The problem concerns the iterates of $\sigma$; every result here
-  concerns $s=\sigma-\mathrm{id}$, and none gives a statement about
-  $\sigma_k(n)^{1/k}$.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only. The Catalan–Dickson conjecture, that every
+aliquot sequence is bounded, is the counterpart for another integer map of
+the [[../wiki/problems/collatz/no_divergent_orbit/_index|no-divergent-orbit problem]],
+and the Bosma–Kane constant $\beta\approx-0.03$, the mean of
+$\log(s(2n)/2n)$, plays the part of the mean drift
+$\tfrac12\log\tfrac34$ of the random walk model on the
+[[lagarias_weiss_1992_stochastic_models/_index|Lagarias–Weiss]] card, the
+negative drift behind the stochastic models' prediction that no $3x+1$ orbit
+diverges. Theorem 1.1 shows that the second step over even arguments has the
+same mean, and Theorem 2.4 gives the $k$-th step, for each $k\ge2$, the same
+mean over a density-one set $A_k$ of starts, but only under Conjecture 2.3.
+These are averages over starting values, proved for a different map; the
+paper says nothing about an individual aliquot sequence or about the $3x+1$
+map, and no claim or lead of the corpus consumes it. The
+[[collatz_stochastic_models|stochastic-models shelf]] states the transfer
+question that such drift statements leave open.

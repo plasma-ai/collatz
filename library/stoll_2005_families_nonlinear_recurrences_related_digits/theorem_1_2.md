@@ -81,12 +81,8 @@ expansion; otherwise self-contained.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0482/_index|Problem 482]]: for every positive real $w$,
-  hence for every $\sqrt m$ and every positive algebraic number, this
-  theorem gives infinitely many recurrences of the Graham--Pollak shape (one
-  shift $1/2$, one shift $\varepsilon$) whose differences
-  $u_{2n+1}-2u_{2n-1}$ are the binary digits of $w$, the problem's request
-  being for similar results for $\sqrt m$ and other algebraic numbers; Case I
-  with $j=1$, $\varepsilon=1/2$ and $w=\sqrt2$ is the problem's own
-  recurrence. The theorem does not classify every recurrence with this
-  property.
+Context only, as a digit-encoding integer-part recurrence beside
+[[mahler_1968_powers_three_halves/_index|Mahler's integer/fractional-part recurrence]];
+the
+[[stoll_2005_families_nonlinear_recurrences_related_digits/_index|source digest]]
+states the tie.

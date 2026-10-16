@@ -53,12 +53,3 @@ None; a problem. Halász's paper is on the
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/polynomials/E0523/_index|Problem 523]]: Problem 4.17
-  asks, in the form "apart from $o(2^n)$ polynomials", for a common constant
-  in the $\sqrt{n\log n}$ size of the maximum modulus on the circle; #523 asks
-  for it almost surely, with the sum from $k=0$. Update 4.17 credits Halász
-  with the common value $1$ in the book's form; the problem page records what
-  Halász's paper proves for the almost-sure form.

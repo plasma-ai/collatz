@@ -30,9 +30,8 @@ on the plane-coloring question and these bounds; surrounding references
 were updated in the monograph. No full comparison of the chapter and book
 is claimed.
 
-**Necessary qualification.** The modern formulation in
-[[../wiki/problems/discrete_geometry/E0188/_index|Problem 188]] requires the blue progression
-to have unit step:
+**Necessary qualification.** The modern formulation requires the blue
+progression to have unit step:
 
 $$
 x,x+v,\ldots,x+(M-1)v,\qquad \|v\|=1.
@@ -41,18 +40,12 @@ $$
 Without a prescribed step length, the displayed historical wording has
 no finite avoiding value $M$. The
 [[erdos_1979_old_new_problems_results_combinatorial_number/unit_step_qualification|van der Waerden and translation argument]]
-proves this directly. The current problem page credits the observation to
-Alon; it does not appear as a qualification in either original passage.
-The unit-step formulation is the one treated by the compiled modern
-Tsaturian and Currier–Mody–Xie–Zhang sources linked from Problem 188.
+proves this directly. The qualification does not appear in either original
+passage.
 
 **Proof scope.** This page records and compares a question, not a theorem
 proved in the source. The historical construction and Juhász proof are
 not reconstructed here. The separate qualification page gives its own
 complete deduction from the stated external van der Waerden theorem.
 
-**Depends on.** The two identified historical passages and
-[erdosproblems.com/188](https://www.erdosproblems.com/188), accessed
-5 September 2026, for the modern formulation and attribution.
-
-**Bears on.** [[../wiki/problems/discrete_geometry/E0188/_index|#188]].
+**Depends on.** The two identified historical passages.

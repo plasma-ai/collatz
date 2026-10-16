@@ -95,5 +95,6 @@ theorem in progressions. None was checked here.
 
 ## Bears on
 
-No problem page is identified as using this result; the manuscript names no
-Erdős problem.
+No corpus page consumes this result; the card's Bears on section gives its
+context for [[tao_2016_erdos_discrepancy/_index|Tao's Erdős discrepancy
+theorem]].

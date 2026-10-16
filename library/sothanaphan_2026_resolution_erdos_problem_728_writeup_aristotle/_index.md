@@ -1,14 +1,20 @@
 ---
 name: sothanaphan_2026_resolution_erdos_problem_728_writeup_aristotle
+title: "Sothanaphan (2026): Resolution of Erdős Problem #728: a writeup of Aristotle's Lean proof"
 desc: |
-  Informal writeup of an AI-produced Lean proof giving a logarithmic gap
-  window for the factorial divisibility a!b! dividing n!(a+b-n)!.
+  Writeup of a Lean proof: Kummer's theorem makes nu_p(C(2m,m)) the carry
+  count of m + m in base p, and a residue-class and Chernoff count finds
+  carry-rich, spike-free m, giving a!b! | n!(a+b-n)! with a+b-n of order
+  log n and a density-one valuation gap. Carry-statistics context for the
+  Kummer carry ledger of L541; not consumed.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# sothanaphan_2026_resolution_erdos_problem_728_writeup_aristotle
+# Sothanaphan (2026): Resolution of Erdős Problem #728: a writeup of Aristotle's Lean proof
 
 [[_index|..]]
 
@@ -23,8 +29,8 @@ a!b! | n!(a+b-n)! and C_1 log n < a+b-n < C_2 log n.
 
 [[sothanaphan_2026_resolution_erdos_problem_728_writeup_aristotle/theorem_2|theorem_2]]: For absolute c_1, c_2 > 0 the set of m for which nu_p(C(2m,m)) -
 nu_p(C(m+k,m)) >= c_2 (log m / log p) [p <= 2k] for every prime p and every
-0 <= k <= exp(c_1 sqrt(log m)) has density 1; the appendix deduces Problems
-728, 729 and 401 from it.
+0 <= k <= exp(c_1 sqrt(log m)) has density 1; the appendix derives three
+divisibility consequences from it.
 
 ***
 
@@ -35,12 +41,13 @@ Lean proof*. arXiv preprint (2026), version 5 (submitted 2026-01-26; PDF dated
 Attribution 4.0 license.
 
 The paper gives a human-readable account of a reported Lean proof. Its Theorem 1
-gives a logarithmic gap window for the factorial divisibility in #728, while
-Appendix Theorem 2 and the following deductions relate the same valuation method
-to #729 and #401. A later appendix gives an effective wider-prime-range theorem,
-two density-one corollaries, and the sharp constant for the interval-product
-corollary. The exact selected statements, method map, and printed-page locators
-are recorded in [the source digest](source_digest.md).
+gives a logarithmic gap window for the factorial divisibility
+a!b! | n!(a+b-n)!, while Appendix Theorem 2 and the following deductions carry
+the same valuation method to a density-one set of m and to the primes dividing
+the denominator of (2m)!/(m!(m+k)!). A later appendix gives an effective
+wider-prime-range theorem, two density-one corollaries, and the sharp constant
+for the interval-product corollary. The exact selected statements, method map,
+and printed-page locators are recorded in [the source digest](source_digest.md).
 
 **Formal source.** The paper cites
 [Erdos728b.lean](https://github.com/plby/lean-proofs/blob/main/src/v4.24.0/ErdosProblems/Erdos728b.lean),
@@ -58,18 +65,29 @@ stamp and title page show. Rendered physical pp. 2 and 5–20 were inspected for
 the selected statements, method map, effective bounds, and source identity.
 Read status: claims checked for the consumed statements, Theorem 1 (p. 2) on
 [[sothanaphan_2026_resolution_erdos_problem_728_writeup_aristotle/theorem_1|theorem_1]]
-and Theorem 2 with its deductions for #728, #729 and #401 (pp. 13–14) on
+and Theorem 2 with its deductions (pp. 13–14) on
 [[sothanaphan_2026_resolution_erdos_problem_728_writeup_aristotle/theorem_2|theorem_2]];
 their proofs were not checked step by step.
 
-**Problem-link scope.** Theorem 1 is directly relevant to E728. Appendix Theorem
-2 and its explicit deductions are directly relevant to E729 and E401. The appendix's
-comparison with Pomerance is contextual for E400.
-
-**Bears on.** [[../wiki/problems/factorials_binomials/E0728/_index|#728]] (direct),
-[[../wiki/problems/factorials_binomials/E0729/_index|#729]] (direct),
-[[../wiki/problems/factorials_binomials/E0401/_index|#401]] (direct),
-[[../wiki/problems/factorials_binomials/E0400/_index|#400]] (contextual)
-
 **Source artifact.** [arXiv:2601.07421v5](https://arxiv.org/abs/2601.07421v5),
 submitted 2026-01-26 and dated 2026-01-27.
+
+## Bears on
+
+**Bears on.** The claim
+[[../wiki/theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]]
+proves the exact Kummer carry ledger of the Collatz odd steps,
+s_2(x_{i+1}) = 2s_2(x_i) + 1 - t_i - c_i, with c_i the binary carries of
+2x_i + (x_i + 1), and leaves open a Cesaro bound on those carries along an
+orbit. This paper works the same Kummer identity, the carries of m + m in base
+p, statistically: Lemmas 6-14 count the failures by residue classes and a
+Chernoff bound to find, in each interval [M, 2M], an m that is carry-rich at
+every prime p <= 2k and free of high prime-power spikes among m + 1, ...,
+m + k, and the effective appendix adds a two-state Markov-chain estimate for
+carry propagation (Lemma 15). That is a possible technique for carry
+statistics, and the Lean file the paper writes up is a reference for
+formalizing a Kummer-carry argument (reported, not built here); the source is
+context, not a consumed result. Its counts run over the integers of an
+interval, the doubling m + m and the primes p <= 2k, not over the points of a
+Collatz orbit or the addition 2x + (x + 1), and it says nothing about the open
+clauses of L541.

@@ -107,5 +107,7 @@ acquired. No version equivalence or claim about its exact theorem text follows.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: prevents use of this unrestricted
-  finite bound as an exclusion certificate for covering numbers.
+Context for the congruence covers of
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's nonlift_congruence_cover route]],
+as the [[mcnew_2026_densities_covering_numbers_abundant_numbers/_index|card]]
+states. No claim consumes it.

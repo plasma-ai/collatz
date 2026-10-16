@@ -1,18 +1,21 @@
 ---
 name: openai_2026_hilberts_tenth_problem_rational_numbers
+title: "OpenAI (2026): Hilbert's tenth problem over the rational numbers"
 desc: |
   A 62-page release manuscript claiming a negative answer to Hilbert's tenth
-  problem over Q: no algorithm decides whether an integer polynomial has a
-  rational zero, with the number of variables part of the input, and the
-  problem has Turing degree 0' even in degree at most four. It reduces integer
-  solvability to finite rational tests through a rank-one elliptic curve and
-  a five-point height bound, and names no Erdős problem.
+  problem over Q, of Turing degree 0' even in degree at most four, by a Turing
+  reduction of integer solvability to finite rational tests through a
+  rank-one elliptic curve and a five-point height bound; undecidability
+  background for the models-of-computation wing and the CT(Z) decidability
+  problems.
+tags: []
+sources: []
 license: Apache-2.0
 created: 2026-10-12T23:13:55Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# openai_2026_hilberts_tenth_problem_rational_numbers
+# OpenAI (2026): Hilbert's tenth problem over the rational numbers
 
 [[_index|..]]
 
@@ -106,12 +109,11 @@ that they differ only in the title-page date and in three bibliography links,
 which the earlier version points at the earlier dated versions of the three
 cited release manuscripts, so labels, statements and proofs agree. Outside the
 family, the modularity step of Section 4 cites Theorem 1.1 of the release
-manuscript *Fontaine--Mazur modularity at the prime 2* (October 6, 2026), filed
-at
-[[number_theory/openai_2026_fontaine_mazur_modularity_prime_2/_index|the Fontaine--Mazur card]],
-and Remark 3.5 names Theorem 1.1 of *Goldfeld's analytic density conjecture and
-the 2-converse for elliptic curves* (October 7, 2026) as an alternative input to
-Lemma 3.4; that manuscript is not held here. The companions' arguments were not
+manuscript *Fontaine--Mazur modularity at the prime 2* (October 6, 2026),
+which is not held in this library, and Remark 3.5 names Theorem 1.1 of
+*Goldfeld's analytic density conjecture and the 2-converse for elliptic
+curves* (October 7, 2026) as an alternative input to Lemma 3.4; that
+manuscript is not held here either. The companions' arguments were not
 read for this card.
 
 Read status: claims checked for Theorem 1.1
@@ -293,9 +295,28 @@ folder.
 
 ## Bears on
 
-The manuscript names no Erdős problem, and no problem page is identified as
-using it. Problem pages were searched for decision problems, rational points
-on curves, height bounds in terms of squarefree parts or radicals, and the
-elliptic-curve families of Sections 3 and 5; none records an argument, a
-conditional route or an open question about the objects these results
-control.
+**Bears on.** Background only; no verdict changes. Row (iii) of
+[[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|L19's hardness-frontier register]],
+in [[../wiki/theory/models_computation/_index|the models-of-computation wing]],
+records this manuscript's claim, citing its September 24 version, which
+differs from the held one only as stated above: rational solvability of
+integer polynomials is undecidable, of Turing degree 0', by a Turing
+reduction from the integer problem, with no many-one completeness and no
+existential definition of Z in Q claimed. Row (ii) beside it is
+[[openai_2026_single_fold_diophantine_representations/_index|the single-fold card]],
+which keeps Hilbert's tenth problem over N undecidable under an
+at-most-one-solution promise. Neither row involves a residue-class map, and
+this one adds no undecidable source problem beyond the halting problem and
+the integer problem, so the Conway and
+[[kurtz_simon_2007_generalized_collatz_undecidability/_index|Kurtz–Simon]]
+fences gain nothing. For the decidability questions on CT(Z),
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+and
+[[../wiki/problems/class_transposition_groups/kourovka_18_47_three_class_transpositions/_index|Kourovka 18.47]],
+it is context only:
+[[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the class-transposition cycle-finiteness fence]]
+on 21.74 records that rational solvability, being computably enumerable, is
+never a stronger reduction source than the halting problem, so the manuscript
+unlocks none of the problem's three parts and its correctness does not affect
+that route. Unrefereed, claims checked, no proof verified; nothing is
+consumed and no reduction is claimed.

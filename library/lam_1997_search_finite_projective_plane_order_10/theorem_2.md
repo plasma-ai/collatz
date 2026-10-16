@@ -60,12 +60,3 @@ no proof of either theorem. Nothing here is independently reviewed.
 
 None in this article; it points to Ryser's book, p. 92, and to Bose's 1938
 paper.
-
-## Bears on
-
-- [[../wiki/problems/set_systems/E0723/_index|Problem 723]]: the problem asks
-  whether every finite projective plane has prime-power order. The theorem
-  turns the existence of a plane of order $n\ge3$ into the existence of a
-  complete set of mutually orthogonal Latin squares; with Tarry's
-  enumeration, which the article reports and does not reproduce, it
-  excludes order $6$. It excludes no other order by itself.

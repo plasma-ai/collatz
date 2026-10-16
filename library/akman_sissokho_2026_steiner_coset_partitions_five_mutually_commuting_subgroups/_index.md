@@ -1,15 +1,20 @@
 ---
 name: akman_sissokho_2026_steiner_coset_partitions_five_mutually_commuting_subgroups
-title: "Steiner coset partitions for five mutually commuting subgroups"
+title: "Akman–Sissokho (2026): Steiner coset partitions for five mutually commuting subgroups"
 desc: |
-  Classifies Steiner coset partitions from five distinct proper mutually
-  commuting subgroups, leaving only a recursive four-subgroup construction.
+  Classifies the partitions of a finite group into one coset each of five
+  distinct, proper, mutually commuting subgroups: none when the five have
+  product G, and otherwise only an index-two subgroup with a four-subgroup
+  partition of it. Remote context for the residue-class partitions of Z
+  behind class transpositions (Kourovka 18.47, 21.74).
+tags: []
+sources: []
 license: CC-BY-NC-ND-4.0
 created: 2026-09-18T02:00:29Z
 updated: 2026-10-08T17:04:21Z
 ---
 
-# Steiner coset partitions for five mutually commuting subgroups
+# Akman–Sissokho (2026): Steiner coset partitions for five mutually commuting subgroups
 
 [[_index|..]]
 
@@ -144,22 +149,21 @@ and intersections with $HK$- and $KM$-cosets eliminate all three. Proposition
 5 supplies the exclusion at the opposite extreme, when every subgroup is
 needed in a minimal product expression for $G$.
 
-## Relation to Problem 274
+## Relation to the Herzog–Schönheim conjecture
 
-[[../wiki/problems/covering_systems/E0274/_index|Problem 274]] asks for an exact coset cover
-whose cosets have pairwise different sizes, equivalently a counterexample to
-the distinct-index conclusion of the Herzog–Schönheim conjecture. This paper
-does not provide one: its only five-DPMC-subgroup construction has index list
-$(2,8,8,8,8)$, while Theorem 4 rules out the product case entirely.
+A coset partition whose cosets have pairwise different sizes would be a
+counterexample to the distinct-index conclusion of the Herzog–Schönheim
+conjecture. This paper does not provide one: its only five-DPMC-subgroup
+construction has index list $(2,8,8,8,8)$, while Theorem 4 rules out the
+product case entirely.
 
-The scope is much narrower than the unresolved general target. The paper
-records in Section 2.1(G), p. 3, that the Herzog–Schönheim conjecture is known
-for partitions involving cosets of at most seven distinct subgroups. Since
-pairwise different indices require pairwise distinct subgroups, any general
-counterexample relevant to Problem 274 must therefore involve at least eight
-distinct subgroups. The five-subgroup theorem additionally assumes pairwise
-commutation and exactly one coset from each subgroup; it neither constructs nor
-rules out that at-least-eight-subgroup case.
+The paper records in Section 2.1(G), p. 3, that the Herzog–Schönheim
+conjecture is known for partitions involving cosets of at most seven distinct
+subgroups. Since pairwise different indices require pairwise distinct
+subgroups, any counterexample must therefore involve at least eight distinct
+subgroups. The five-subgroup theorem additionally assumes pairwise commutation
+and exactly one coset from each subgroup; it neither constructs nor rules out
+that at-least-eight-subgroup case.
 
 ## Reading status
 
@@ -177,15 +181,30 @@ or full-proof credit is claimed.
   (p. 3): a finite group $G=HKLMN$, with $H$, $K$, $L$, $M$, $N$ DPMC, has
   no Steiner partition into cosets of $H$, $K$, $L$, $M$, $N$.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]:
-Proposition 3 and Theorem 4 together show that no finite group has a
-partition into five cosets of distinct, proper, mutually commuting subgroups
-with pairwise different indices, since the only such partitions have index
-list $(2,8,8,8,8)$. Its own results do not treat subgroups that fail to
-commute or partitions into more than five cosets, and the five-coset case
-was already covered: the paper records in Section 2.1(G), p. 3, that its
-reference [1] proved the Herzog–Schönheim conjecture for partitions by
-cosets of up to $7$ distinct subgroups.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: context for the residue-class partitions of
+$\mathbb Z$ behind class transpositions. A partition of $\mathbb Z$ into
+finitely many residue classes is a coset partition by subgroups $m\mathbb Z$,
+which mutually commute since $\mathbb Z$ is abelian, and it is a Steiner
+partition when each modulus occurs once. The class transpositions of
+[[../wiki/problems/class_transposition_groups/kourovka_18_47_three_class_transpositions/_index|Kourovka 18.47]]
+interchange two disjoint residue classes, and
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+(a) asks whether it is decidable that an element of CT(Z) permutes a
+nontrivial residue-class partition. The paper's results are stated for finite
+groups and exactly five subgroups:
+[[akman_sissokho_2026_steiner_coset_partitions_five_mutually_commuting_subgroups/theorem_4|Theorem 4]]
+excludes the case $G=HKLMN$, and
+[[akman_sissokho_2026_steiner_coset_partitions_five_mutually_commuting_subgroups/proposition_3|Proposition 3]]
+reduces the rest to an index-two subgroup and a four-subgroup partition, with
+index list $(2,8,8,8,8)$. For $\mathbb Z$ the Steiner question is already
+settled, as the card of
+[[akman_sissokho_2025_steiner_coset_partitions_groups/_index|Akman–Sissokho (2025)]]
+records: a partition of $\mathbb Z$ into at least two residue classes repeats
+a modulus. Nothing in the paper concerns permutations of the classes, orbits,
+block systems or decidability. The source is context, not a consumed result.
+No lead consumes it.

@@ -51,10 +51,8 @@ named on the [[berger_et_al_1986_herzog_schonheim_conjecture_finite_nilpotent_gr
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: for every
-  finite nilpotent group, and so every finite abelian group, Corollary IV
-  rules out a partition into two or more cosets of pairwise different
-  sizes. It does not treat finite groups that are not nilpotent, or infinite
-  groups; the problem's
-  [[../wiki/problems/covering_systems/E0274/claims/1986_09_01_berger_felzenbaum_fraenkel|claim page]]
-  records what it covers.
+The paper is context for the residue-class partitions of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]],
+as the
+[[berger_et_al_1986_herzog_schonheim_conjecture_finite_nilpotent_groups/_index|source card]]
+explains; no claim consumes it.

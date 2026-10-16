@@ -1,16 +1,20 @@
 ---
 name: openai_2026_uniform_exclusion_landau_siegel_zeros
+title: "OpenAI (2026): Uniform exclusion of Landau–Siegel zeros"
 desc: |
   Claims an absolute constant c>0 with (1-beta) log q >= c for every real zero
   beta of every primitive nonprincipal real Dirichlet L-function of conductor
   q>=3, by comparing Hadamard and prime-divisibility bounds for an interpolation
-  determinant; names no Erdős problem, touches pages via Siegel-zero inputs.
+  determinant. Unrefereed. A weak link to the Siegel-Walfisz inputs of the held
+  primitive-roots preprint behind L315's conditional-routes market.
+tags: []
+sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# openai_2026_uniform_exclusion_landau_siegel_zeros
+# OpenAI (2026): Uniform exclusion of Landau–Siegel zeros
 
 [[_index|..]]
 
@@ -75,8 +79,7 @@ with `sorry` placeholders, quantified over `DirichletCharacter ℂ q` with
 `Classical.choice` and `Quot.sound`. All of this is read statically from the
 release's catalogue; not built, replayed or audited for fidelity in this
 repository. The release presents this comparator statement as its
-formalization of Theorem 1; no fidelity is asserted here, and it formalizes
-no Erdős problem.
+formalization of Theorem 1; no fidelity is asserted here.
 
 Companions. The release groups this manuscript under the title "The
 quasi-Riemann hypothesis", with
@@ -218,99 +221,24 @@ and no verification folder.
 
 ## Bears on
 
-The manuscript names no Erdős problem, and the release's catalog records
-none for it. Its only point of contact with the problem pages below is the
-Siegel-zero hypothesis or input on which a source whose card bears on those
-pages rests. Every relation stated here is to an unverified claim; no page's
-status rests on it, and each page's status continues to rest on its own
-acceptance evidence.
-
-- [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]]: would remove a
-  conditional obstruction, not progress. The contact runs through
-  Granville's card, whose Bears-on row targets the page; the page itself does
-  not cite it. That card's Corollary 3 assumes "infinitely many Siegel
-  zeros", defined in Granville's Section 2 as a sequence of real zeros with
-  $(1-\beta_j)\log q_j\le\kappa$ for every $\kappa>0$, and the card derives
-  from it, in its section on the conditional consequence for the problem,
-  $A(k_j)/(k_j\log k_j)\to1/2$ along a sequence, which would refute
-  $A(k)\sim k\log k$. Theorem 1 claims that no
-  such sequence exists, so that conditional refutation would rest on a false
-  hypothesis; the manuscript proves nothing about $A(k)$ or $B(k)$. The
-  claim is unverified here and the page's status is unchanged.
-- [[../wiki/problems/primes/E0855/_index|Problem 855]]: the same conditional
-  obstruction. Granville's interval constructions, recorded on Granville's card
-  whose Bears-on row targets the page (the page itself does not cite it),
-  assume hypotheses Theorem 1 claims to refute: Corollary 1 outright, and
-  Proposition 2 only in its cases with $1-\beta$ smaller than $c/\log q$;
-  nothing about $\pi(x+y)\le\pi(x)+\pi(y)$ follows either way. Unverified
-  here; the page's status rests on its own evidence.
-- [[../wiki/problems/integer_sequences/E0820/_index|Problem 820]]: background
-  through the Fan--Pollack card. The unconditional construction behind the
-  page's $H(n)$ lower bound deletes one prime from a possible exceptional
-  conductor below $\exp(\eta(\log x)^{3/4})$ carrying a zero with real part
-  above $1-((2/5)\log x)^{-3/4}$, a zero the classical exceptional-zero
-  statement makes real and attached to a real character, so that Theorem 1
-  applies to it; Theorem 1 would exclude such a zero once the free constant
-  $\eta$ is at most $c(2/5)^{3/4}$, a deduction made here and not in the
-  manuscript, depending on the unspecified $c$. The
-  zero-density input and the bound $0.6736$ recorded on the page are
-  unchanged, and the GRH branch is not reached. Unverified here.
-- [[../wiki/problems/integer_sequences/E0770/_index|Problem 770]]: does not apply.
-  The third question asks whether $P(n)>n^\epsilon$ forces $h(n)=P(n)$, and
-  the recorded partial result turns on the least quadratic nonresidue, that
-  is, on small primes with $\chi(p)=-1$. Theorem 1 constrains real zeros
-  near $s=1$ and supplies no bound on character sums or nonresidues; any
-  route to this page runs through the companion half-plane manuscript, not
-  through this result. Nothing on the page depends on this unverified
-  claim.
-- [[../wiki/problems/integer_sequences/E0985/_index|Problem 985]]: does not apply.
-  A prime $q<p$ that is a primitive root modulo $p$ calls for bounds on
-  character sums over primes, which Theorem 1 does not give; any such route
-  runs through the companion half-plane manuscript. Nothing on the page
-  depends on this unverified claim.
-- [[../wiki/problems/diophantine_problems/E0969/_index|Problem 969]]: does not
-  apply. The error term $E(x)$ is governed by the zeros of $\zeta$ through
-  the Möbius function; Theorem 1 concerns real zeros of real nonprincipal
-  Dirichlet $L$-functions and says nothing about $\zeta$. Nothing on the page
-  depends on this unverified claim.
-- [[../wiki/problems/discrete_geometry/E0769/_index|Problem 769]]: does not apply.
-  The partial claims the page records rest on collective gcd arguments and
-  on the least quadratic nonresidue (the Burgess exponent, or $(\log n)^2$
-  under GRH); Theorem 1 supplies no nonresidue or character-sum bound.
-  Nothing on the page depends on this unverified claim.
-- [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/_index|Granville, Sieving intervals and Siegel zeros]]:
-  contradicts that paper's standing hypothesis, display (3) of its Section 2
-  as numbered in the arXiv v1 text read for that card (the card's own
-  locators follow the published version), that for every $\kappa>0$
-  there is a sequence of primitive real characters and real zeros with
-  $(1-\beta_j)\log q_j\le\kappa$. Theorem 1 asserts the negation for every
-  $\kappa<c$, so Corollaries 1 and 3, and Corollary 2 for $B\ge2$, would be
-  conditional on a false hypothesis. Corollary 2 with $B=1$ assumes
-  $1-\beta<1/\log q$ along a sequence, and Propositions 1--2 (the first not
-  on that card) assume exceptional zeros in Landau's fixed-constant sense,
-  $\beta\ge1-c'/\log Q$ for moduli $q\le Q$, with Landau's constant $c'$;
-  Theorem 1 excludes these only when its $c$ is at least the constant in
-  question. Unverified here; the card's read status is unchanged.
-- [[diophantine_problems/blomer_2006_estimates_representation_numbers_quadratic_forms/_index|Blomer and Granville, Estimates for representation numbers of quadratic forms]]:
-  supplies, up to constants, the hypothesis (1.15) of that paper's Theorem 5,
-  that $L(\sigma,\chi_\delta)\ne0$ for $\sigma\ge1-c_0/\log D$ and every
-  fundamental discriminant $\delta\mid D$, for "a certain constant $c_0>0$"
-  (p. 7):
-  Theorem 1 gives $1-\beta\ge c/\log|\delta|\ge c/\log D$ for every real
-  zero, so (1.15) follows when their $c_0$ may be taken smaller than the
-  manuscript's $c$; neither constant is explicit. The card's Corollary 2,
-  which that card offers as the sharpest recorded bounds for Problem 1081,
-  is unconditional already, so nothing there changes. Unverified here.
-- [[fan_2025_maximal_order_shifted_prime_divisor_function/_index|Fan and Pollack, The maximal order of the shifted-prime divisor function]]:
-  bears on the exceptional-zero input of that card's unconditional
-  good-modulus construction, which allows one primitive character of
-  conductor below $V=\exp(\eta(\log x)^{3/4})$ with a zero in
-  $\operatorname{Re}s>1-1/W$, $W=((2/5)\log x)^{3/4}$, and deletes a prime
-  of its conductor. The classical exceptional-zero statement makes the one
-  possible zero in that window a real zero of a real character, so Theorem 1
-  applies to it and bounds it by $1-\beta\ge c/\log V$, outside that window
-  once $\eta\le c(2/5)^{3/4}$;
-  the construction leaves $\eta$ free to decrease, so the deletion would
-  become unnecessary, while the zero-density input, the constant $0.6736$
-  and the GRH branch are unchanged. This deduction is made here, not in the
-  manuscript, and is unverified.
+**Bears on.** A weak link, through a companion of the same release. The
+release preprint carded at
+[[openai_2026_primitive_roots_every_admissible_integer_base/_index|OpenAI (2026), primitive roots for every admissible integer base]]
+supplies the thin reservoir of primes with primitive root 2 in the GRH-ARTIN
+row of
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|the conditional-routes market under L315]],
+with absolute base-2 constants that it does not display. Its prime
+construction applies the classical Siegel–Walfisz estimate (in its section on
+marked Type II estimates), whose constants cannot be computed while a Siegel
+zero is not excluded. Theorem 1 claims to exclude every real zero in
+$(1-c/\log q,1)$; with an explicit $c$ this would make such Siegel–Walfisz
+inputs effective, but the manuscript's $c$ is not explicit, since its proof
+argues by contradiction along a sequence of conductors, so even granted it
+yields no computable constant for that preprint. The manuscript is grouped
+with
+[[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/_index|the quasi-Riemann hypothesis manuscript]]
+whose method the primitive-roots preprint adapts, but it uses no zero-free
+half-plane. The GRH-ARTIN row is killed for L568's every-rung target by
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73 (vi)]]
+whatever the constants, and nothing here is verified: no lead or claim
+consumes the manuscript, and no verdict changes.

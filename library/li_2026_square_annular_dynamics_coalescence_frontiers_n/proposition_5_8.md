@@ -64,7 +64,9 @@ Proposition 5.4 (p. 9) and Lemma 2.1 (p. 4); nothing external.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0414/_index|Problem 414]]: by
-  Proposition 5.9 the problem is equivalent to $\ell_k=1$ for arbitrarily
-  large $k$. The proposition supplies an upper bound for the number of
-  components; the paper proves no width equal to $1$ at large levels.
+- [[../wiki/theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]]:
+  an analogue only, for the graph joining each n to its Collatz image; the
+  source card states the tie. For $T$, by Proposition 5.9 coalescence is
+  equivalent to $\ell_k=1$ for arbitrarily large $k$. The proposition supplies
+  an upper bound for the number of components; the paper proves no width equal
+  to $1$ at large levels.

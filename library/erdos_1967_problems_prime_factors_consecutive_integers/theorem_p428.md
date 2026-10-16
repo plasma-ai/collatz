@@ -64,7 +64,8 @@ no reference.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0889/_index|Problem 889]]: the
-  problem asks whether $v_0(n)\to\infty$. This theorem shows only that
-  $v_0(n)\ge2$ for all $n$ outside the seven listed values; it gives no growth
-  of $v_0(n)$, and the paper says it is very far from proving the limit.
+- [[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle equation]]:
+  context only, through the exponential equations in powers of $2$ and $3$
+  above; the
+  [[erdos_1967_problems_prime_factors_consecutive_integers/_index|source card]]
+  states the fit.

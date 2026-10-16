@@ -7,7 +7,7 @@ desc: |
   a modulo p some integers x_1, ..., x_N in [1, p^epsilon] have a congruent to
   the sum of the inverses of the x_i^k modulo p (for the small primes, only
   with at most N summands); with k equal to 1 the affirmative answer to
-  Problem 1180 for every prime.
+  the Erdős-Graham inverse question for every prime.
 created: 2026-09-18T15:30:00Z
 updated: 2026-10-08T15:23:23Z
 ---
@@ -89,12 +89,7 @@ the count of primes up to $p^\beta$ behind display (1).
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E1180/_index|Problem 1180]]: with $k=1$, and $N$ read as a
-  bound on the number of summands as the problem's "at most $C_\epsilon$"
-  allows, the theorem is the problem's question for $0<\epsilon\le1$, with
-  $C_\epsilon=N(\epsilon,1)$ and every prime $p$ covered, repetition of
-  summands allowed as on the problem page; for $\epsilon>1$ the problem
-  page records the reduction to $\epsilon=1$ as an authored remark. The
-  introduction attributes the first affirmative answer to Shparlinski (Arch.
-  Math. 78 (2002), 445--448), which erdosproblems.com records with
-  $C_\epsilon\ll\epsilon^{-3}$.
+- [[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain–Glibichuk–Konyagin (2006)]]:
+  context only, a worked instance of the sum-product engine behind their
+  exponential sums over small subgroups, as the
+  [[croot_2004_sums_reciprocal_powers_modulo_prime/_index|source card]] says.

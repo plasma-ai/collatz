@@ -71,7 +71,3 @@ satisfies the same argument.
 The further Rado (1933) remark on p. 30 remains only the historical
 pointer described in
 [[hall_1935_representatives_subsets/external_and_historical_inputs|the scope record]].
-
-**Bears on.** No problem. The
-[[../wiki/problems/arithmetic_functions/E0126/_index|Problem 126]] argument
-cites only Theorem 1, not this partition form.

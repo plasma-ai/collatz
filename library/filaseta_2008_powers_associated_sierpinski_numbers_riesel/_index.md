@@ -1,15 +1,21 @@
 ---
 name: filaseta_2008_powers_associated_sierpinski_numbers_riesel
+title: "Filaseta–Finch–Kozek (2008): On powers associated with Sierpiński numbers, Riesel numbers and Polignac's conjecture"
 desc: |
-  Shows that for every r there are infinitely many odd k with k, k^2, ..., k^r
-  all Sierpinski numbers, and gives a 24-digit number that is both Sierpinski
-  and Riesel, smaller than earlier examples.
+  For every R, infinitely many odd k make k, k^2, ..., k^R simultaneously
+  Sierpinski numbers; a 24-digit number is both Sierpinski and Riesel; and
+  the Riesel and Polignac power questions are settled for r = 4 and 6. The
+  coverings pair classes of n modulo ord_p(2) with primes p and use
+  primitive divisors of 2^m - 1: context for the order-of-2 and
+  primitive-divisor arithmetic of 2^n - 3^k.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T16:39:21Z
 ---
 
-# filaseta_2008_powers_associated_sierpinski_numbers_riesel
+# Filaseta–Finch–Kozek (2008): On powers associated with Sierpiński numbers, Riesel numbers and Polignac's conjecture
 
 [[_index|..]]
 
@@ -92,8 +98,7 @@ made precise as Conjecture 2: the least prime factor of k*2^n+1 stays bounded)
 is false; the paper gives computational evidence for this, not a proof.
 Section 1 closes with open problems, including whether some odd k makes all of
 2^i k^j + 1 composite and whether the least prime factor of 5*2^n+1 is
-unbounded. The evidence against Conjecture 2 and these questions are the
-material bearing on problem 1113.
+unbounded.
 
 Source: <https://people.math.sc.edu/filaseta/paperindex.html>.
 
@@ -104,17 +109,6 @@ the preprint, whose pages are numbered 1 to 32. The proofs were read but not
 checked step by step; the explicit examples of Theorems 5, 10 and 11 were
 checked against their printed congruence tables by direct computation, and
 the large coverings of Tables 9 and 10 were not recomputed.
-
-**Bears on.** [[../wiki/problems/covering_systems/E1113/_index|#1113]]: the
-problem asks whether some Sierpinski number has no finite covering set of
-primes, which is to ask whether Conjecture 2 (p. 5) fails, since a finite
-covering set exists exactly when the least prime factor of k*2^n+1 stays
-bounded. Theorem 10 (p. 14) gives the infinite family of Sierpinski numbers
-l^4 with l = 44745755 modulo 2*3*5*17*97*241*257*673, composite at n = 2 mod 4
-through the factorization of 4x^4 + 1, and Tables 5 and 2 give computational
-evidence that 44745755^4 and Izotov's 734110615000775^4 have no finite
-covering set; the paper proves this for no k, so it does not answer the
-problem.
 
 **Results.**
 [[filaseta_2008_powers_associated_sierpinski_numbers_riesel/theorem_1|Theorem 1]]
@@ -135,3 +129,27 @@ and Granville) are proof steps, summarized on the pages that use them.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context for the order-of-2 and primitive-divisor arithmetic of
+the cycle question. The paper's coverings pair a class $a\pmod m$ of exponents
+$n$ with a prime $p$ of $\operatorname{ord}_p(2)=m$ and a residue condition
+on $k$ modulo $p$, so that $p$ divides $k\cdot2^n+1$ (or $k\cdot2^n-1$) for
+every $n$ in that class: Tables 3 and 4 of
+[[filaseta_2008_powers_associated_sierpinski_numbers_riesel/theorem_5|Theorem 5]]
+and the six implications behind
+[[filaseta_2008_powers_associated_sierpinski_numbers_riesel/theorem_10|Theorem 10]]
+are of this form. In
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]] the
+same order arithmetic governs $2^n-3^k$: the pairs $(a,b)$ with
+$p\mid2^a-3^b$ are those with $(a,-b)$ in a lattice of index
+$\operatorname{lcm}(\operatorname{ord}_p2,\operatorname{ord}_p3)$.
+[[filaseta_2008_powers_associated_sierpinski_numbers_riesel/theorem_1|Theorem 1]]
+builds its covering from primitive prime divisors of $2^m-1$, through Bang's
+theorem that one exists for every $m>6$ (Lemma 12), the case $(a,b)=(2,1)$ of
+the Zsigmondy theorem on $a^m-b^m$ that
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]] applies to
+$2^n-3^k$ along the rays of the cycle window. The paper's subject is
+$k\cdot2^n\pm1$ and $k-2^n$, not $2^n-3^k$, and the source is context, not a
+consumed result. No lead consumes it.

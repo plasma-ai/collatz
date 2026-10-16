@@ -1,17 +1,21 @@
 ---
 name: granville_1999_set_differences_given_set
+title: "Granville–Roesler (1999): The set of differences of a given set"
 desc: |
   Poses the problem of the least number of values of a over gcd(a, b) taken
   over a set of m distinct positive integers, proves that it lies between
   the square root of m and about (3/2)(2m) to the 2/3, with the lower bound
   (m/2) to the 2/3 when the members of the set involve only two primes, and
   shows that the values of ab over gcd(a, b) squared number at least |A|.
+  Context for the exponent-lattice counting of the cycle area.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-17T10:55:00Z
 updated: 2026-10-08T14:36:14Z
 ---
 
-# granville_1999_set_differences_given_set
+# Granville–Roesler (1999): The set of differences of a given set
 
 [[_index|..]]
 
@@ -79,8 +83,8 @@ and $D(A)=\{d(\mathbf a,\mathbf b)\}$ (p. 3).
   with equality only for $\{2,3,4,6\}$, $\{k,2k,\dots,mk\}$ and
   $\{\ell/1,\dots,\ell/m\}$ with $\ell$ divisible by the least common
   multiple of $1,\dots,m$), proved by Balasubramanian and Soundararajan
-  (the paper's [3], filed as
-  [[integer_sequences/balasubramanian_1996_conjecture_r/_index|balasubramanian_1996_conjecture_r]])
+  (the paper's [3]: R. Balasubramanian and K. Soundararajan, *On a
+  conjecture of R. L. Graham*, Acta Arith. 75 (1996))
   after Szegedy and Zaharescu for large $m$. The example (1)
   $A=\{2,3,4,6,9,12,18\}$ has $\{a/\gcd(a,b)\}=\{1,2,3,4,6,9\}$, so the
   set of these ratios need not have $m$ elements.
@@ -119,13 +123,24 @@ Statements read on the page images; the proof of Theorem 4 followed on the
 page images, the other proofs read through in the garbled text layer only.
 Nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0539/_index|#539]]: the problem is
-the paper's Unsolved problem (p. 2); Theorem 2 with the argument of p. 2
-gives $m^{1/2}\le h(m)\lesssim(3/2)(2m)^{2/3}$ in the problem's notation,
-and Theorem 1 raises the lower bound to $(m/2)^{2/3}$ when the members of
-$A$ are built from the same two primes. Theorems 3 and 4 concern the
-symmetric quantity $ab/\gcd(a,b)^2$; the paper derives no bound on
-$h(m)$ from them.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The cycle area treats the numbers 2^u 3^v as points (u, v) of
+Z^2:
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]] reads
+the divisibility p | 2^a - 3^b as the membership of (a, -b) in a rank-2
+lattice L_p, and
+[[../wiki/theory/g0_cycles/L184_cycle_subsum_nondegeneracy/_index|L184]]
+supplies the nondegeneracy floor that an S-unit counting route over cycle
+equations must consume. This paper works in the same coordinates: a set A of
+integers becomes a set of exponent vectors, a/gcd(a,b) becomes the positive
+part of the difference of two of them, and Theorem 1 shows that m numbers
+built from two primes, the case of the numbers 2^u 3^v, give at least
+(m/2)^{2/3} distinct ratios a/gcd(a,b), against the lower bound m^{1/2} that
+Theorem 2 gives in general. What it could supply is a counting technique for
+the distinct quotients in a finite family of numbers 2^u 3^v. It says nothing
+about the cycle equation, congruences modulo p or sums of S-units, so it is
+context, not a consumed result.

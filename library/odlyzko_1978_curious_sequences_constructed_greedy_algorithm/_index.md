@@ -1,24 +1,26 @@
 ---
 name: odlyzko_1978_curious_sequences_constructed_greedy_algorithm
+title: "Odlyzko–Stanley (1978): Some curious sequences constructed with the greedy algorithm"
 desc: |
-  Defines the greedy sequences S(k) with no three-term progression starting
-  0, k, states without proof ternary-digit descriptions of their members
-  when k is 3^m or twice 3^m, and gives a table and a probabilistic
-  heuristic suggesting growth of order n squared over log n for the other,
-  irregular k.
+  An unpublished memorandum on the greedy sequences S(k) with no three-term
+  progression starting 0, k: it states without proof that S(3^m) and S(2·3^m)
+  are described by ternary digits, growing like n^(log 3/log 2), with S(1) the
+  integers with no ternary digit 2, and gives a heuristic n^2/log n rate for
+  other k. Context for the library's 3-adic digit-omission sources.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-17T10:30:00Z
-updated: 2026-10-08T14:30:02Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# odlyzko_1978_curious_sequences_constructed_greedy_algorithm
+# Odlyzko–Stanley (1978): Some curious sequences constructed with the greedy algorithm
 
 [[_index|..]]
 
 [[odlyzko_1978_curious_sequences_constructed_greedy_algorithm/definition_p1|definition_p1]]: Odlyzko and Stanley's sequence S(k): start from 0 and k, and repeatedly
 take the least larger integer that creates no three-term arithmetic
-progression among the terms chosen; it is the sequence A(n) of Problem
-271 with n = k.
+progression among the terms chosen.
 
 [[odlyzko_1978_curious_sequences_constructed_greedy_algorithm/heuristic_p3|heuristic_p3]]: Odlyzko and Stanley's probabilistic heuristic for the greedy sequences
 S(k) with k neither 3^m nor 2·3^m: modelling membership by independent
@@ -44,9 +46,9 @@ with one condition added, the analogue of Theorem 1(b).
 
 A. M. Odlyzko (Bell Laboratories, Murray Hill) and R. P. Stanley
 (Massachusetts Institute of Technology), *Some curious sequences
-constructed with the greedy algorithm*, dated January 1978, 5 pp. The
-problem page records it as a Bell Laboratories internal memorandum; no
-published version is cited.
+constructed with the greedy algorithm*, dated January 1978, 5 pp. It is
+recorded as a Bell Laboratories internal memorandum; no published version is
+cited.
 
 The copy read for this card
 is a TeX re-typeset copy of the memorandum (Computer Modern fonts, produced
@@ -75,7 +77,6 @@ consulted; the term is unstated.
   $S(2)=0,2,3,5,9,11,12,14,27,\dots$ (printed with $17$, which the
   progression $5,11,17$ excludes); $S(3)=0,3,4,7,9,12,13,16,27,\dots$;
   $S(4)=0,4,5,7,11,12,16,23,26,\dots$.
-  This is the sequence $A(n)$ of the problem page, with $k=n$.
 - Growth (pp. 1--2): the least possible growth rate of a 3-progression-free
   sequence $0=b_0<b_1<\cdots$ is open; a result of Roth (the paper's [2];
   see also Szemerédi [3]) is quoted as implying
@@ -132,26 +133,6 @@ memorandum's, with its typographical slips noted. The memorandum proves
 nothing: Theorems 1 and 2 are stated without proof, and (4) is a heuristic
 supported by the table. Nothing has been independently reviewed.
 
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0271/_index|#271]]:
-the
-[[odlyzko_1978_curious_sequences_constructed_greedy_algorithm/definition_p1|definition on p. 1]]
-is the problem's sequence (its $S(k)$ is the page's $A(n)$ with $n=k$).
-[[odlyzko_1978_curious_sequences_constructed_greedy_algorithm/theorem_1|Theorem 1]]
-and
-[[odlyzko_1978_curious_sequences_constructed_greedy_algorithm/theorem_2|Theorem 2]]
-(p. 2), stated without proof, describe $A(3^m)$ and $A(2\cdot3^m)$ by
-ternary digits; Theorem 2 is false as printed for every $m\ge1$, and its
-page records a condition whose addition matched the sequences in a filing
-computation for $m\le4$ and $t\le20{,}000$.
-[[odlyzko_1978_curious_sequences_constructed_greedy_algorithm/remark_2|Remark 2]]
-(p. 2) states, for these values and with $\alpha=\log3/\log2$, that the
-memorandum's $a_n/n^\alpha$ has liminf $1/2$ and limsup $1$, said to follow
-from Theorems 1 and 2, with no derivation written out. For every
-other $k$ the
-[[odlyzko_1978_curious_sequences_constructed_greedy_algorithm/heuristic_p3|heuristic on p. 3]]
-expects $a_n\sim c'n^2/\log n$ from a probabilistic model and a table of
-values, and proves nothing. The memorandum proves no case of the problem.
-
 **Results.**
 
 - [[odlyzko_1978_curious_sequences_constructed_greedy_algorithm/definition_p1|Definition, p. 1]]:
@@ -172,3 +153,22 @@ values, and proves nothing. The memorandum proves no case of the problem.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Remark 1 makes $S(1)$ the nonnegative integers whose ternary
+expansion has no digit $2$, which are exactly the integers in the 3-adic digit
+set that [[lagarias_2009_ternary_expansions_powers_2/_index|Lagarias (2009)]]
+counts along doubling orbits and whose multiplicative translates
+[[abram_lagarias_2014_3adic_cantor_intersections/_index|Abram and Lagarias (2014)]]
+intersect through finite automata;
+[[odlyzko_1978_curious_sequences_constructed_greedy_algorithm/theorem_1|Theorem 1]]
+describes $S(3^m)$ by digit conditions of the same kind, and the exponent
+$\alpha=\log3/\log2$ of
+[[odlyzko_1978_curious_sequences_constructed_greedy_algorithm/remark_2|Remark 2]]
+is the reciprocal of the exponent $\log_32$ of Lagarias's omission count. The
+memorandum is context for that base-3 digit structure, not a consumed result:
+it proves nothing, Theorem 2 is false as printed for $m\ge1$, its sequences are
+defined by excluding three-term progressions rather than by doubling or by a
+Collatz step, and it says nothing about the ternary digits of powers of $2$ or
+of any orbit.

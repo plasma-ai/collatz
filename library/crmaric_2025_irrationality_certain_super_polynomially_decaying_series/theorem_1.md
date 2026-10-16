@@ -4,8 +4,7 @@ title: "Theorem 1 (p. 2): every positive real is a value of the reciprocal-produ
 desc: |
   As f ranges over positive-integer sequences tending to infinity, the sum
   over n of one over (n+1)(n+2)...(n+f(n)) takes every value in the open
-  half-line from zero, so a rational value occurs and Problem 270 has a
-  negative answer.
+  half-line from zero, so a rational value occurs.
 created: 2026-10-08T16:16:06Z
 updated: 2026-10-08T16:16:06Z
 ---
@@ -78,8 +77,9 @@ cites from Kovač's note on harmonic subseries (p. 7).
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0270/_index|Problem 270]]: taking a
-  rational value in the theorem gives $f(n)\to\infty$ with a rational sum, so
-  the answer to the question as stated is no. The theorem says nothing about
-  $f$ required to be nondecreasing; see
-  [[crmaric_2025_irrationality_certain_super_polynomially_decaying_series/theorem_2|Theorem 2]].
+- [[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601's tape-infinitude form]]:
+  a counterexample pattern for the seed-irrationality line; fast decay with
+  free term choices gives every value, so irrationality must come from the
+  constraint that defines the class, as the
+  [[crmaric_2025_irrationality_certain_super_polynomially_decaying_series/_index|source card]]
+  explains.

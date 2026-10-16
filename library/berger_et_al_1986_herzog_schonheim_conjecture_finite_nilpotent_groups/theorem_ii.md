@@ -55,7 +55,11 @@ named on the [[berger_et_al_1986_herzog_schonheim_conjecture_finite_nilpotent_gr
 
 ## Bears on
 
-No problem directly. Theorem II evaluates the right side of the lower
-estimate (6) in the proof of [[berger_et_al_1986_herzog_schonheim_conjecture_finite_nilpotent_groups/theorem_iii|Theorem III]], which gives
-[[berger_et_al_1986_herzog_schonheim_conjecture_finite_nilpotent_groups/corollary_iv|Corollary IV]] and through it the finite nilpotent case of
-[[../wiki/problems/covering_systems/E0274/_index|Problem 274]].
+Theorem II evaluates the right side of the lower estimate (6) in the proof of
+[[berger_et_al_1986_herzog_schonheim_conjecture_finite_nilpotent_groups/theorem_iii|Theorem III]], which gives
+[[berger_et_al_1986_herzog_schonheim_conjecture_finite_nilpotent_groups/corollary_iv|Corollary IV]].
+The paper is context for the residue-class partitions of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]],
+as the
+[[berger_et_al_1986_herzog_schonheim_conjecture_finite_nilpotent_groups/_index|source card]]
+explains; no claim consumes it.

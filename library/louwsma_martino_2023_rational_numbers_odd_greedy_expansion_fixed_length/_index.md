@@ -1,16 +1,20 @@
 ---
 name: louwsma_martino_2023_rational_numbers_odd_greedy_expansion_fixed_length
-title: "Louwsma–Martino: Rational numbers with odd greedy expansion of fixed length"
+title: "Louwsma–Martino (2023): Rational numbers with odd greedy expansion of fixed length"
 desc: |
-  Characterizes the odd denominator lists that are exactly the odd greedy
-  expansion of their sum and classifies fixed-length expansions by prefix or
-  numerator, leaving termination in Problem 282 open.
+  Louwsma–Martino (2023): for the odd greedy algorithm, whose termination is
+  open, a criterion for the odd lists that are complete runs, and the inputs
+  ending after exactly m steps with a given prefix as explicit families, with
+  p-adic bounds on their reduction. An analogue for the Collatz conjecture's
+  stopping-time and residue-class structure; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-21T00:00:00Z
 updated: 2026-10-08T17:41:31Z
 ---
 
-# Louwsma–Martino: Rational numbers with odd greedy expansion of fixed length
+# Louwsma–Martino (2023): Rational numbers with odd greedy expansion of fixed length
 
 [[_index|..]]
 
@@ -54,21 +58,6 @@ pages. The arXiv record names arXiv's non-exclusive distribution license
 
 Joel Louwsma, Joseph Martino, "Rational numbers with odd greedy expansion of
 fixed length," arXiv:2309.07280 (2023).
-
-**Bears on.** [[../wiki/problems/unit_fractions/E0282/_index|#282]]: the
-paper studies the odd greedy algorithm whose termination is the problem's
-first question, and its Introduction records that termination as open (p. 1).
-On $(0,1)$ its algorithm is the problem's greedy step with odd denominators,
-repetition allowed; below $2/3$ the conventions that forbid repetition make
-the same choices (p. 2). It characterizes which odd lists are complete
-terminating runs
-([[louwsma_martino_2023_rational_numbers_odd_greedy_expansion_fixed_length/proposition_3_1|Proposition 3.1]]), lists the reduced fractions with a
-fixed even numerator that terminate after exactly two steps and the rationals
-that terminate after exactly $m$ steps with a fixed prefix of $m-1$
-denominators ([[louwsma_martino_2023_rational_numbers_odd_greedy_expansion_fixed_length/theorem_2_3|Theorem 2.3]], [[louwsma_martino_2023_rational_numbers_odd_greedy_expansion_fixed_length/theorem_3_2|Theorem 3.2]]), and
-constructs infinite terminating families ([[louwsma_martino_2023_rational_numbers_odd_greedy_expansion_fixed_length/theorem_5_2|Theorem 5.2]]). It
-gives no termination result for arbitrary inputs and does not resolve the
-problem.
 
 **Results.**
 
@@ -211,15 +200,7 @@ Example 3.6 except that $87/135$ arises in Example 3.6 but not in Example 5.5,
 and that Section 5, unlike Section 3 with all
 but the final denominator fixed, may not find all such rationals.
 
-## Relation to E282
-
-This source bears on [[../wiki/problems/unit_fractions/E0282/_index|Problem 282]].
-
-For $x\in(0,1)$ the problem's step, choosing the least odd $n\ge1/x$, picks
-the odd $n$ with $1/n\le x<1/(n-2)$, which is the paper's choice; the paper
-allows repeated denominators, as the problem's literal step does, and notes that
-repetition can occur only from $2/3$ on (p. 2), so below $2/3$ it agrees also
-with the reading that forbids a used denominator.
+## Terminating runs
 
 The paper's results describe terminating runs: Proposition 3.1 says exactly
 which odd lists are complete runs; Proposition 2.1 rules out termination after
@@ -238,3 +219,22 @@ termination result for arbitrary inputs.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, as an analogue for
+[[../wiki/problems/collatz/collatz_conjecture/_index|the Collatz conjecture]].
+The odd greedy algorithm is an arithmetic iteration whose termination for
+every rational input is open (p. 1), as reaching 1 is for the 3x+1 map. The
+paper describes the inputs that terminate after exactly $m$ steps with a given
+prefix of $m-1$ denominators as the family whose last denominator runs through
+the arithmetic progression $x_m=b+2t$
+([[louwsma_martino_2023_rational_numbers_odd_greedy_expansion_fixed_length/theorem_3_2|Theorem 3.2]]),
+with $p$-adic bounds on the cancellation in the resulting fractions
+([[louwsma_martino_2023_rational_numbers_odd_greedy_expansion_fixed_length/theorem_4_3|Theorem 4.3]]).
+This loosely parallels the residue coding of
+[[terras_1976_stopping_time_problem/theorem_1_2|Terras's Theorem 1.2]], where
+a parity word of length $k$ picks out exactly one residue class modulo $2^k$,
+the structure behind the stopping-time results of the Collatz problem. The
+paper proves no termination result for arbitrary inputs and says nothing about
+the 3x+1 map; any transfer of its methods would need its own argument.

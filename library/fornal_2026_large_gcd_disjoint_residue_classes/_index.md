@@ -1,15 +1,20 @@
 ---
 name: fornal_2026_large_gcd_disjoint_residue_classes
-title: On the problem of large gcd for disjoint residue classes
+title: "Fornal–Sun (2026): On the problem of large gcd for disjoint residue classes"
 desc: |
-  Fornal and Sun obtain a nearly linear pairwise gcd in any disjoint
-  residue family and a structural consequence for extremal families.
+  Any k pairwise disjoint residue classes have two moduli with gcd at least
+  k exp(-(2 + o(1)) sqrt(log k / log log k)), and a nearly largest family of
+  distinct moduli has two with a large common divisor and small coprime
+  quotients. Context on disjoint residue-class families for the
+  residue-class partitions of Kourovka 21.74.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-05T10:13:01Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-08T01:29:58Z
 ---
 
-# On the problem of large gcd for disjoint residue classes
+# Fornal–Sun (2026): On the problem of large gcd for disjoint residue classes
 
 [[_index|..]]
 
@@ -105,10 +110,12 @@ their proofs are not reproduced. The same-paper proof chain is included.
 The alternative [[fornal_2026_large_gcd_disjoint_residue_classes/remark_1|factor-exponent partition]] remains a
 clearly labeled source sketch and is not counted as a complete proof.
 
-**Connection to Problem 202.** Ho's sharp counting asymptotic is a
-separate theorem. The new Corollary 1.2 shows that every
-maximum-cardinality family in
-[[../wiki/problems/covering_systems/E0202/_index|Problem 202]] contains two moduli with
+**Connection to the counting problem.** Let $f(x)$ be the largest number
+of distinct moduli in $[1,x]$ that carry pairwise disjoint residue
+classes.
+[[ho_2026_non_intersecting_arithmetic_progressions_spread_cores/theorem_1_1|Ho's sharp counting asymptotic]]
+is a separate theorem. The new Corollary 1.2 shows that every
+maximum-cardinality family contains two moduli with
 a gcd at least $xL(x)^{-1+o(1)}$, and coprime quotients at most
 $L(x)^{1+o(1)}$, where $L(x)=\exp(\sqrt{\log x\log\log x})$.
 This adds structural information; it is not a new determination of
@@ -132,4 +139,20 @@ Sun's integer conjecture for $k\le20$, Zhu with the group cases
 $k=3,4$, and Sun with the two-coset and finite-$p$-group cases. Those
 historical attributions have not been independently audited here.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]].
+## Bears on
+
+**Bears on.** [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+asks, in its part (a), whether it is decidable that an element of CT(Z)
+permutes a nontrivial partition of Z into residue classes, and every class
+transposition interchanges two disjoint residue classes. This paper
+constrains the moduli of any family of pairwise disjoint residue classes:
+by [[fornal_2026_large_gcd_disjoint_residue_classes/theorem_1_1|Theorem 1.1]],
+$k$ such classes, moduli repeated or not, include two whose moduli have a
+gcd at least $k\exp(-(2+o(1))\sqrt{\log k/\log\log k})$, which applies in
+particular to the classes of a finite residue-class partition of Z, and
+[[fornal_2026_large_gcd_disjoint_residue_classes/corollary_1_2|Corollary 1.2]]
+is the structural companion of
+[[ho_2026_non_intersecting_arithmetic_progressions_spread_cores/_index|Ho's
+counting theorem]] for families with distinct moduli. The source is context
+on disjoint residue-class families, not a consumed result: it says nothing
+about permutations, cycles or decidability, and no lead or claim uses it.

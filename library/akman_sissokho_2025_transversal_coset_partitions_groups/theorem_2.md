@@ -68,10 +68,9 @@ Elementary coset arguments of the same paper only.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: Theorem 2
-  gives the case $r=2$ of
-  [[akman_sissokho_2025_transversal_coset_partitions_groups/theorem_6|Theorem 6]]:
-  a partition of a group into cosets of two distinct proper subgroups uses at
-  least two cosets of one of them, which have equal index. A partition into
-  two cosets of different sizes is already excluded by the reciprocal-sum
-  identity, which forces both indices to be $2$.
+Context for the residue-class partitions of $\mathbb Z$ behind class
+transpositions
+([[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]),
+as the
+[[akman_sissokho_2025_transversal_coset_partitions_groups/_index|source card]]
+states.

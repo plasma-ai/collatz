@@ -47,19 +47,3 @@ $\varepsilon(y,2y)=(\log y)^{-\delta+o(1)}$, recalled on p. 368.
 No separate proof is printed; the corollary is stated as a consequence
 of [[ford_2008_distribution_integers_divisor_given_interval/theorem_1|Theorem 1]] (pp. 371–372), whose parts (iii)–(vi)
 apply to $z=cy$, since $cy\ge y+1$.
-
-## Bears on
-
-- [[../wiki/problems/divisors/E0446/_index|Problem 446]]: at $c=2$ the
-  second display is the order of magnitude of the density of integers with a
-  divisor in $(y,2y]$; the problem writes the open interval $(n,2n)$, and the
-  integers divisible by $2n$ have density $1/(2n)$, which does not change the
-  order.
-- [[../wiki/problems/divisors/E0450/_index|Problem 450]]: the order of the
-  density of integers with a divisor in $(n,2n]$, the fraction that the
-  problem page's discussion of the every-$x$ reading compares with
-  $\epsilon$. The corollary says nothing about windows of a given length.
-- [[../wiki/problems/integer_sequences/E0896/_index|Problem 896]]: with
-  [[ford_2008_distribution_integers_divisor_given_interval/theorem_4|Theorem 4]], the estimate for integers with
-  exactly one divisor in $(y,2y]$ that the accepted lower-bound construction
-  on the problem page cites.

@@ -48,6 +48,3 @@ complex-input statement is one of the paper's
 [[erdos_1945_lemma_littlewood_offord/historical_conjectures|dated conjectures]].
 The theorem is not a bound for the unweighted count in an arbitrary
 closed interval of length two.
-
-**Bears on.** [[../wiki/problems/analysis/E0498/_index|Problem 498]]: the real-input case of the weighted strengthening the
-paper proposes for the problem's bound.

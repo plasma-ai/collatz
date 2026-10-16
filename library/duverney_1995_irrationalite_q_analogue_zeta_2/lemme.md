@@ -217,10 +217,11 @@ depths above. The proof is therefore independently accepted compilation
 proof coverage relative to (E), not proved here, and to (T2). The reviewed
 text is the copy `evidence/assets/reviewed_pages/lemme.md`, which the
 repository does not hold. Since the review, only the `desc` field, this
-Verification section, the `updated` field and the reading-depth label of (T2)
-under Premises have changed; it touches no examined statement, proof, code
-or input.
+Verification section, the `updated` field, the reading-depth label of (T2)
+under Premises and the closing Bears on line have changed; none touches an
+examined statement, proof, code or input.
 
-**Bears on.** [[../wiki/problems/irrationality/E0250/_index|#250]], through the
-[[duverney_1995_irrationalite_q_analogue_zeta_2/theoreme|Théorème]]
-of the same note.
+**Bears on.** [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/sibling_v3_finite_flip_rigidity/_index|The sibling finite-flip rigidity route under L527]],
+as context only: the route names the Bundschuh–Väänänen–Duverney genre of
+$q$-series irrationality as a print door, and this lemma is an instance at
+the real place and integer $q$; not consumed.

@@ -1,14 +1,20 @@
 ---
 name: badea_1987_irrationality_certain_infinite_series
+title: "Badea (1987): The irrationality of certain infinite series"
 desc: |
-  Gives an irrationality criterion for series of positive rationals and uses
-  it to settle two Erdos-Graham questions on Fibonacci and Lucas reciprocals.
+  An irrationality criterion: sum b_n/a_n is irrational when a_{n+1} >
+  (b_{n+1}/b_n)(a_n^2 - a_n) + 1 for all large n, with the reciprocal sums of
+  F_{2^n+1} and L_{2^n} as corollaries; it covers lacunary values such as the
+  sum of b^(-k^n). Context for the Mahler-value line (Bell–Bugeaud–Coons); not
+  consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T17:47:53Z
 ---
 
-# badea_1987_irrationality_certain_infinite_series
+# Badea (1987): The irrationality of certain infinite series
 
 [[_index|..]]
 
@@ -51,11 +57,7 @@ infinitely many pairwise disjoint subseries whose sums are irrational. Section 5
 answers the two Erdos-Graham problems: Corollary 4 shows sum_{n>=1} 1/F_{2^n +
 1} is irrational and Corollary 5 shows sum_{n>=1} 1/L_{2^n} is irrational, both
 by verifying the criterion through Fibonacci identities such as F_{2k+1} =
-F_k^2 + F_{k+1}^2 and F_p^2 - F_{p+1}F_{p-1} = (-1)^{p+1}. Corollary 4 is the
-paper's bearing on problem 267, which asks whether sum_k 1/F_{n_k} must be
-irrational whenever n_{k+1}/n_k >= c > 1: it settles the single instance n_k =
-2^k + 1. Corollary 5 concerns Lucas numbers and is not an instance of problem
-267.
+F_k^2 + F_{k+1}^2 and F_p^2 - F_{p+1}F_{p-1} = (-1)^{p+1}.
 
 Source: <https://doi.org/10.1017/S0017089500006868>. The copy read prints only
 its "Published online by Cambridge University Press" footer; the journal's
@@ -63,18 +65,6 @@ article page
 (https://www.cambridge.org/core/product/identifier/S0017089500006868/type/journal_article,
 read 2026-10-02) states "Copyright © Glasgow Mathematical Journal Trust 1987"
 and does not mark the article Open Access, every other right reserved.
-
-**Bears on.** [[../wiki/problems/irrationality/E0267/_index|#267]]
-(Corollary 4 proves $\sum_{n\ge1}1/F_{2^n+1}$ irrational, the single
-instance $n_k=2^k+1$ of the problem; Corollary 5 is over Lucas numbers and
-is not an instance), [[../wiki/problems/irrationality/E0243/_index|#243]]
-(Corollary 1 gives that a sequence of positive integers with rational
-reciprocal sum has $a_{n+1}\le a_n^2-a_n+1$ for infinitely many $n$; the
-paper does not give the problem's conclusion),
-[[../wiki/problems/irrationality/E0263/_index|#263]] (context only: the
-problem page records a thread remark calling the main Theorem a stronger
-classical criterion; the paper
-addresses neither of the problem's questions)
 
 **Results.**
 
@@ -106,3 +96,21 @@ pages; the proofs were read for structure only.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The library's Mahler-value line asks what can be proved about
+values of Mahler functions:
+[[bell_bugeaud_coons_2015_mahler_numbers/_index|Bell–Bugeaud–Coons]] show that
+a Mahler number F(1/b) is not a Liouville number, and
+[[reading_routes|the series reading route]] places such value theorems after a
+functional equation that a Collatz orbit series would first have to satisfy.
+Badea's criterion is an elementary irrationality test for series whose
+denominators grow at least quadratically. By Corollary 1 it covers lacunary
+values: for integers b, k >= 2 the value at x = 1/b of F(x) = sum_{n>=0}
+x^(k^n), which satisfies F(x) = x + F(x^k), is irrational, since a_n =
+b^(k^n) has a_{n+1} = a_n^k > a_n^2 - a_n + 1. That is context, not a consumed
+result: the criterion gives irrationality only, with no irrationality measure,
+and it needs denominators growing this fast, so it says nothing about a general
+Mahler value, a Collatz series or an integer origin. No claim or lead cites the
+source.

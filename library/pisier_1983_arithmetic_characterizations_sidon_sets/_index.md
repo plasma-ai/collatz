@@ -1,17 +1,20 @@
 ---
 name: pisier_1983_arithmetic_characterizations_sidon_sets
-title: Arithmetic characterizations of Sidon sets
+title: "Pisier (1983): Arithmetic characterizations of Sidon sets"
 desc: |
-  Pisier characterizes Sidon sets by the existence of linearly sized
-  quasi-independent subsets in every finite subset, which, the author says, in
-  some sense reduces the finite-union question for Sidon sets to a combinatorial
-  question whose case of sets of positive integers is E0774.
+  Sidon sets in a discrete abelian group characterized arithmetically: by
+  uniform exponential bounds on their signed {-1,0,1} relation counts
+  (Theorem 1) and by quasi-independent subsets of proportional size in every
+  finite subset (Theorem 2); an announcement, proofs deferred. Context for the
+  signed {2,3}-monomial sums and Riesz-type phase sums of the cycle front.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T21:51:07Z
-updated: 2026-10-08T14:17:40Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# Arithmetic characterizations of Sidon sets
+# Pisier (1983): Arithmetic characterizations of Sidon sets
 
 [[_index|..]]
 
@@ -28,7 +31,7 @@ finite subsets A.
 [[pisier_1983_arithmetic_characterizations_sidon_sets/theorem_2|theorem_2]]: A subset of a discrete abelian group is Sidon if and only if, for some
 integer k, every finite subset A contains a quasi-independent subset of size
 at least |A|/k; for infinite sets of positive integers this is proportionate
-dissociation as in Problem 774.
+dissociation.
 
 ***
 
@@ -72,10 +75,11 @@ The least such $K$ is denoted $S(\Lambda)$. These definitions are on pp. 87–88
 (the article's first two pages).
 
 For $\Lambda\subset\mathbb N\subset\mathbb Z=\widehat{\mathbb T}$,
-quasi-independence is exactly dissociation in the sense of E0774. Indeed, a
-nonzero signed relation partitions its support into two distinct finite
-subsets with equal sums. Conversely, equality of two distinct subset sums,
-after cancelling their intersection, gives a nonzero signed relation.
+quasi-independence is exactly dissociation: distinct finite subsets have
+distinct sums. Indeed, a nonzero signed relation partitions its support into
+two distinct finite subsets with equal sums. Conversely, equality of two
+distinct subset sums, after cancelling their intersection, gives a nonzero
+signed relation.
 
 ## Main arithmetic characterizations
 
@@ -130,22 +134,21 @@ $\widehat G$ is a Sidon set iff (vii) there is an integer $k$ such that any
 finite subset $A$ of $\Lambda$ contains a quasi-independent subset
 $B\subset A$ with $|B|\geq|A|/k$.”
 
-Thus an infinite $\Lambda\subset\mathbb N$ is proportionately dissociated in
-the sense of E0774 if and only if it is Sidon; the translation is this card's,
-and is spelled out on the result page
+Thus an infinite $\Lambda\subset\mathbb N$ is proportionately dissociated,
+every finite $A\subset\Lambda$ containing a dissociated subset of size at
+least $c|A|$ for one constant $c>0$, if and only if it is Sidon; the
+translation is this card's, and is spelled out on the result page
 [[pisier_1983_arithmetic_characterizations_sidon_sets/theorem_2|Theorem 2]],
 which also records the Definition of quasi-independent and Rider sets (p. 88).
 Pisier says that Theorem 2, in some sense, reduces the outstanding
 finite-union problem to “a purely combinatorial question: Is every set
-satisfying (vii) a finite union of quasi-independent sets?” (p. 89). Restricted to
-sets of positive integers, under the translation above, that is precisely
-E0774.
+satisfying (vii) a finite union of quasi-independent sets?” (p. 89).
 
-## Proof ideas useful for E0774
+## Proof ideas
 
 - A union of $k$ quasi-independent sets has the proportional extraction
   property immediately: one color class contains at least $|A|/k$ elements of
-  every finite $A$. E0774 asks for the converse.
+  every finite $A$. Pisier's closing question asks for the converse.
 - Theorem 2 permits either side of a proposed construction to be checked in a
   different language. Proportional dissociation can be established directly by
   extracting a large relation-free subset, or indirectly by proving that the
@@ -155,11 +158,11 @@ E0774.
   obtain a uniform exponential saving in one of the relation counts. To
   disprove proportional dissociation, one should seek finite blocks for which
   these counts approach the unrestricted exponents $2^{|A|}$ or $3^{|A|}$.
-- For the desired counterexample, the two requirements are therefore sharply
-  separated: retain one of the uniform Sidon/extraction bounds, while forcing
-  the quasi-independent chromatic number of finite subconfigurations to be
-  unbounded. Pisier’s equivalence validates this target but does not construct
-  it.
+- For a counterexample to the finite-union question, the two requirements are
+  therefore sharply separated: retain one of the uniform Sidon/extraction
+  bounds, while forcing the quasi-independent chromatic number of finite
+  subconfigurations to be unbounded. Pisier’s equivalence validates this
+  target but does not construct it.
 - The identity displayed as (1) on p. 88 expands
   $\prod_{\lambda\in A}[1+\delta(\lambda+\bar\lambda)]$ in terms of the
   weighted counts $R_s(\gamma,A)$. Pisier says the implication (i) $\Rightarrow$
@@ -186,15 +189,27 @@ E0774.
   [3]) or a product of distinct primes (Bourgain, private communication), do
   not cover $\widehat{\mathbb T}=\mathbb Z$.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0774/_index|E0774]] and
-[[../wiki/problems/number_theory/E0963/_index|E0963]]. Theorem 2 makes the
-hypothesis of E0774, for an infinite set of positive integers, equivalent to
-its being Sidon, and E0774 is Pisier’s concluding question (p. 89) restricted
-to sets of positive integers, where quasi-independent means dissociated; the
-paper does not answer it. For E0963 the paper gives context only: by Theorem
-2, the finite subsets of one Sidon set contain quasi-independent (in E0963’s
-terms, dissociated) subsets of linear size, while E0963 asks how large a
-dissociated subset every $n$-element set of reals must contain.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context for two places where the cycle front meets signed sums
+of $\{2,3\}$-monomials.
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_corner_displacement/_index|L526's corner-displacement door]]
+records, unprobed, a ladder generating structure it calls Riesz-product-like,
+with frequencies $3^j2^{K-1-j}$, and proposes importing signed phase
+estimates on it; and
+[[../wiki/research/g0_cycles/real_relaxation_barrier_l5/doors/s_unit_subspace_recast/_index|L5's walled S-unit door]]
+recasts the cycle equation as a vanishing sum of $\{2,3\}$-monomials with
+coefficients $1$, $x$ and $-x$. Pisier's theorems describe a frequency set's
+harmonic analysis through exactly its $\{-1,0,1\}$ sums: a set is Sidon if
+and only if the signed relation and representation counts of its finite
+subsets save uniformly and exponentially on the trivial bounds (Theorem 1), or
+its finite subsets contain relation-free subsets of proportional size (Theorem
+2). They could supply a test of whether a frequency set of the door's kind is
+Sidon, by counting its signed relations. The paper decides nothing about any
+set of $\{2,3\}$-monomials; its coefficients are restricted to $\{-1,0,1\}$,
+where the cycle equation carries the unknown $x$; and it is an announcement
+that defers its proofs to other papers. A possible technique, not a consumed
+result: no lead or claim consumes it, and no verdict changes.

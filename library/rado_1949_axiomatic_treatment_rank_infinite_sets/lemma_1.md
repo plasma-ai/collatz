@@ -95,20 +95,20 @@ about a weakest choice principle or about a choice-free proof.
 quoted as [[bruijn_1951_colour_problem_infinite_graphs_problem_theory/theorem_2|Theorem 2 by de Bruijn–Erdős]];
 their [[bruijn_1951_colour_problem_infinite_graphs_problem_theory/theorem_1|graph-coloring proof]]
 lives at that source. Its finite-palette specialization also supplies
-[[discrete_geometry/kriz_1991_permutation_groups_euclidean_ramsey_theory/finite_witness|Kříž's equivalence-color finite witnesses]],
-[[discrete_geometry/moore_2026_pyramid_ramsey_base/lemma_2_3|Moore's finite witnesses]],
-and the [[discrete_geometry/conlon_2019_lines_euclidean_ramsey_theory/theorem_3_2|Conlon–Fox finite-hypergraph reduction]].
-Those application proofs are not repeated here.
+the equivalence-color finite witnesses of Kříž (1991), *Permutation groups
+in Euclidean Ramsey theory*, the finite witnesses of Moore (2026), *A pyramid
+with a Ramsey base is Ramsey*, and the finite-hypergraph reduction of Conlon
+and Fox (2019), *Lines in Euclidean Ramsey theory*, sources the library does
+not hold. Those application proofs are not repeated here.
 
 **Existing formalization.** The linked de Bruijn–Erdős interface records
 a pinned Mathlib formalization by product compactness. This page adds the
 original ordinary transfinite proof; it does not report a new formal-source
 audit or a local Lean build.
 
-**Bears on.** [[../wiki/problems/discrete_geometry/E0174/_index|Problem 174]] and
-[[../wiki/problems/discrete_geometry/E0188/_index|Problem 188]], through the cited
-finite-witness applications; also
-[[../wiki/problems/graph_coloring/E0057/_index|Problem 57]],
-[[../wiki/problems/graph_coloring/E0063/_index|Problem 63]] and
-[[../wiki/problems/graph_coloring/E0110/_index|Problem 110]], through graph compactness.
+**Bears on.**
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|The G_T Tarski-side lead]]:
+background only, through the Hall–Rado compactness behind the Tarski
+alternative, as the
+[[rado_1949_axiomatic_treatment_rank_infinite_sets/_index|source card]] says.
 No quantitative bound on the size of a witness follows from this lemma.

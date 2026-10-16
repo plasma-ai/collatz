@@ -62,7 +62,3 @@ was not checked independently. Nothing here is independently reviewed.
 ## Dependencies
 
 - [[matomaki_2016_multiplicative_functions_short_intervals/corollary_3|Corollary 3]] (p. 1018).
-
-## Bears on
-
-No Erdős problem page of the corpus cites this corollary.

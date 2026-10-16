@@ -39,6 +39,12 @@ the function $\epsilon(x)$ (p. 171). The paper notes (p. 171) that
 $\epsilon(x)\log\log x=o(1)$ for every acceptable $\epsilon(x)$, so the error
 term is $o(\log x)$.
 
+**For the totient iteration.** With $k(n)$ the least $k$ such that
+$\varphi_k(n)=1$, $F(n)=k(n)$ for even $n$ and $F(n)=k(n)-1$ for odd $n$
+(p. 166), so under $A_\epsilon$ the theorem gives the average order
+$\alpha\log x$ for $k(n)$ as well, as p. 167 states for $k(n)$ under its
+form of the Elliott--Halberstam conjecture.
+
 **Source.** Paul Erdős, Andrew Granville, Carl Pomerance and Claudia Spiro,
 *On the Normal Behavior of the Iterates of Some Arithmetic Functions*, in
 *Analytic Number Theory: Proceedings of a Conference in Honor of Paul T.
@@ -71,11 +77,4 @@ None outside the paper; Lemma 2.4 and Corollary 2.5 are proved there.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0408/_index|Problem 408]]: since
-  $F(n)=k(n)$ for even $n$ and $F(n)=k(n)-1$ for odd $n$ (p. 166), where
-  $k(n)$ is the least $k$ with $\varphi_k(n)=1$, the theorem gives, under
-  $A_\epsilon$, the average order $\alpha\log x$ for the problem's $f(n)$, as
-  p. 167 states for $k(n)$ under its form of the Elliott--Halberstam
-  conjecture. The problem asks about the distribution and
-  normal order of $f(n)/\log n$, which is
-  [[erdos_1990_normal_behavior_iterates_arithmetic_functions/theorem_2_2|Theorem 2.2]]; the paper does not prove $A_\epsilon$.
+No problem page of this corpus.

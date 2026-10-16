@@ -97,13 +97,8 @@ and Lemmas 4 and 5 (p. 4, with the proof of Lemma 4 in Appendix A).
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E1145/_index|Problem 1145]], as a
-  classification of the exact case only. A pair $U,V$ of sets with
-  $0\in U\cap V$, $|U|,|V|\ge2$ and $\mathbf N_0=U\oplus V$ is an additive
-  system with two sets, so by the theorem and (4) it arises by splitting the
-  digit blocks of some British number system into two classes.
-  The theorem concerns unique
-  representation of every nonnegative integer; it says nothing about
-  representations that are unique only for large $n$, about bounded
-  representation counts above $1$, or about the ratio $a_n/b_n$, and the
-  paper does not mention the problem.
+- [[../wiki/theory/models_computation/_index|The models_computation area's rational-base numeration lane]]:
+  context only, as the
+  [[nathanson_2013_additive_systems_theorem_de_bruijn/_index|source card]]
+  explains; the classification covers integer radices and says nothing about
+  rational bases.

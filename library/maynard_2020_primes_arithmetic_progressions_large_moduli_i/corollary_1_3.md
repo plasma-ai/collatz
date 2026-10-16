@@ -52,7 +52,3 @@ of the same paper, hence
 [[maynard_2020_primes_arithmetic_progressions_large_moduli_i/theorem_1_1|Theorem 1.1]];
 the asymptotic for integers free of small prime factors in terms of the
 Buchstab function.
-
-## Bears on
-
-No Erdős problem: the corpus cites this corollary on no problem page.

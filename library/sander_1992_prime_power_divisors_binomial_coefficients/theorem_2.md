@@ -62,6 +62,10 @@ structure only.
 
 ## Bears on
 
-No Erdős problem directly; it is the tool behind
+It is the tool behind
 [[sander_1992_prime_power_divisors_binomial_coefficients/theorem_3|Theorem 3]] and hence
 [[sander_1992_prime_power_divisors_binomial_coefficients/theorem_1|Theorem 1]].
+The
+[[sander_1992_prime_power_divisors_binomial_coefficients/_index|source card]]
+relates the method to
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]].

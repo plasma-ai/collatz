@@ -71,12 +71,6 @@ read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0126/_index|Problem 126]]: the
-  problem counts the distinct prime factors of $\prod_{a\ne b\in A}(a+b)$
-  and asks whether their least number $f(n)$ over sets of $n$ integers
-  satisfies $f(n)/\log n\to\infty$. Taking $B=A$, Theorem 1 gives more than
-  $C_4\log k$ prime factors for the product over all pairs $a,b\in A$, a
-  product that also contains the terms $2a$; the paper notes that this covers
-  the Erdős--Turán bound (1), stated for the same product. The paper proves
-  no bound of larger order than $\log k$ and does not address whether that
-  order can be improved.
+- [[../wiki/theory/g0_cycles/L184_cycle_subsum_nondegeneracy/_index|L184]]:
+  technique context only, through Evertse's three-term count (Lemma 4); the
+  source card states the tie.

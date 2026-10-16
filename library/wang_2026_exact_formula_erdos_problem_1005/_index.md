@@ -1,29 +1,30 @@
 ---
 name: wang_2026_exact_formula_erdos_problem_1005
+title: "Wang, Xie and Zhao (2026): An exact formula for Erdős' problem 1005"
 desc: |
-  A 2026 arXiv preprint, with declared AI assistance, claiming that the
-  Problem 1005 function equals van Doorn's upper bound floor(n/4) + d, with
-  d = 1, 2, 2, 4 for n = 0, 1, 2, 3 mod 4, for all sufficiently large n and,
-  with a computer verification, its exact value for every n >= 4, the bound
-  failing only at fifteen listed n up to 91; a proof claim on the
-  erdosproblems.com tab, recorded as a lead, not refereed.
+  A 2026 arXiv preprint, with declared AI assistance, claiming that the least
+  number of Farey fractions of order n between two oppositely ordered ones
+  equals van Doorn's upper bound floor(n/4) + d, d = 1, 2, 2, 4 for n = 0, 1,
+  2, 3 mod 4, for all large n, and for every n >= 4 outside fifteen listed
+  n <= 91 by computer. Context for the Farey-adjacent pairs of L411 and L375.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T16:10:00Z
-updated: 2026-10-14T01:26:18Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# wang_2026_exact_formula_erdos_problem_1005
+# Wang, Xie and Zhao (2026): An exact formula for Erdős' problem 1005
 
 [[_index|..]]
 
 [[wang_2026_exact_formula_erdos_problem_1005/theorem_1_2|theorem_1_2]]: The claimed main theorem of the 2026 Wang-Xie-Zhao preprint: for all
-sufficiently large n the Problem 1005 function equals van Doorn's upper
+sufficiently large n the Farey function f(n) equals van Doorn's upper
 bound U(n), which is m + 1, m + 2, m + 2, m + 4 for n = 4m + 0, 1, 2, 3; an
-AI-assisted preprint and a proof claim on the erdosproblems.com tab, compiled
-at statement depth only.
+AI-assisted preprint, compiled at statement depth only.
 
 [[wang_2026_exact_formula_erdos_problem_1005/theorem_1_3|theorem_1_3]]: The claimed computer-assisted theorem of the 2026 Wang-Xie-Zhao preprint:
-for every n >= 4 the Problem 1005 function equals van Doorn's upper bound
+for every n >= 4 the Farey function f(n) equals van Doorn's upper bound
 U(n), except that it is U(n) - 2 for n = 15, 27 and U(n) - 1 for thirteen
 further n up to 91; an AI-assisted preprint, compiled at statement depth only.
 
@@ -33,12 +34,7 @@ Yanmohan Wang, Mingxu Xie and Ziyuan Zhao, *An exact formula for Erdős'
 problem 1005*, arXiv:2608.15681v1 [math.NT] (16 August 2026), 9 pages. The
 abstract page lists one version and no journal reference;
 no journal record was found (Crossref bibliographic query, 2026-09-18);
-Semantic Scholar lists no citing record. A preprint, not cited by
-erdosproblems.com's Problem 1005 page, which carries the first author's
-full-proof claim on its proof-claims tab (submitted 28 July 2026, before the
-arXiv posting, with the note that the proposed proof "has not yet been peer
-reviewed" and, in the tab's summary, that the argument "does not determine
-$n_0$").
+Semantic Scholar lists no citing record.
 
 The copy read for this card is the arXiv PDF of version 1 (9 pages, complete
 text layer; 350,292 bytes), read on the rendered page image of p. 1 and in
@@ -115,14 +111,6 @@ The statements were read; Theorems 1.2 and 1.3 are compiled as claim pages.
 The proofs were read for their structure only and no step was checked; the
 program was not run, and nothing is independently reviewed.
 
-**Bears on.** [[../wiki/problems/number_theory/E1005/_index|#1005]], as a lead beyond the
-asymptotic answer: the claim that van Doorn's upper bound
-$f(n)\le\lfloor n/4\rfloor+d$ is attained for all sufficiently large $n$
-(Theorem 1.2) and, with a finite computation, a claimed exact value of $f(n)$
-for every $n\ge4$, the bound being attained except at fifteen listed $n\le91$
-(Theorem 1.3); an unrefereed AI-assisted preprint and a proof claim on the
-erdosproblems.com tab, not a status source.
-
 **Results.**
 
 - [[wang_2026_exact_formula_erdos_problem_1005/theorem_1_2|Theorem 1.2]]
@@ -136,3 +124,28 @@ erdosproblems.com tab, not a status source.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The paper counts the fractions of
+the Farey sequence $\mathcal F_n$ lying between two given fractions, through
+Dress's discrepancy bound and Dirichlet's approximation theorem, and finds how
+close two oppositely ordered fractions can be. The corpus meets Farey adjacency
+on the cycle side:
+[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]]
+conjectures that no rotation of $u^mv^n$ is an integer cycle word for a
+same-sign Farey-adjacent pair $u,v$ of lower Christoffel words, and
+[[../wiki/theory/g0_cycles/L375_c1_kernel/_index|L375]] proves
+$\gcd(\rho,2^p-3^q)=1$ for every rotation of the Christoffel word of a reduced
+slope $p/q$ in $[1,2]$, by induction along the Stern-Brocot tree through the
+Farey parents of each slope; both sit in
+[[../wiki/theory/g0_cycles/_index|the cycle chapter]]. On the divergence side,
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/_index|L528's center_gate_descent_transfer route]]
+takes its conductor asymptotics on expanded convergents of $\log_2 3$ from a
+Farey-interval bound and the effective irrationality measure of
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]. The
+paper's counts concern the order and number of fractions of bounded
+denominator, not the words, the conductors $2^p-3^q$ or the convergents of
+$\log_2 3$, so none of these pages can use its theorems as they stand; its
+Theorems 1.2 and 1.3 are unrefereed claims read at statement depth only. No
+claim or lead cites it.

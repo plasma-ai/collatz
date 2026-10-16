@@ -90,8 +90,8 @@ vertex-isoperimetric inequality, quoted on p. 2 and attributed to [9], with
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0001/_index|Problem 1]]: with
-  $A\subseteq\{1,\ldots,N\}$ and $a_n\le N$, this is the strongest lower bound
-  on $N$ in terms of $n=|A|$ recorded before the 2026 disproof of $N\gg2^n$,
-  a factor $\sqrt n$ below the conjectured order; erdosproblems.com cites the
-  paper as [DFX21]. Claims checked only; the proofs are not verified here.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/spacing_shelf_exhaustion/_index|spacing_shelf_exhaustion]]:
+  context only, a possible technique for the spread of the carry spectrum's
+  weighted subset sums, as the
+  [[dubroff_2021_note_erdos_distinct_subset_sums_problem/_index|source card]]
+  says.

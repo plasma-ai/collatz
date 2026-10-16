@@ -80,9 +80,6 @@ arXiv v3 text, the edition named on the
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: the theorem concerns vanishing sums of roots of unity and says
-  nothing about sets of natural numbers. The source card reads it as a
-  complete catalogue of minimal relations of weight at most $12$, available
-  to the problem's roots-of-unity analogue through the sign conversion
-  recorded at [[poonen_rubinstein_1995_number_intersection_points_made_by_diagonals_regular_polygon/lemma_1|Lemma 1]]. It is a bounded-weight classification
-  and decides neither direction of the problem.
+[[../wiki/theory/g0_cycles/L238_wedge_census_pin/_index|L238's wedge census]],
+as context only: the source card ties the classification to the
+roots-of-unity count in L238's appendix.

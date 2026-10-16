@@ -105,6 +105,9 @@ Bertrand's postulate and the Chinese remainder theorem are classical inputs;
 the construction and all counting deductions specific to this paper are
 included.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]]:
-a lower bound for its maximum with coefficient $\sqrt2$ on the scale
-$T(x)$, not the sharp coefficient.
+**Bears on.** Context, not a consumed result, for the disjoint residue
+classes that class transpositions interchange in
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]],
+as the
+[[crootiii_2003_non_intersecting_arithmetic_progressions/_index|source card]]
+says.

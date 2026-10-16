@@ -62,20 +62,11 @@ is independently reviewed.
 None in the paper. The lower bound $c\ge\tfrac32$ is asserted without the
 example. Bucić and Montgomery cite this paper for the
 $(\tfrac32-o(1))n$ bound and give the construction they take it to refer to
-([[extremal_graph_theory/bucic_2022_towards_erdos_gallai_cycle_decomposition_conjecture/lower_bound_p24|their p. 24]]);
-that construction is their reading, not this paper's text.
+(their p. 24, in Bucić and Montgomery (2022), *Towards the Erdős-Gallai Cycle
+Decomposition Conjecture*); that construction is their reading, not this
+paper's text.
 
 ## Dependencies
 
 None in the paper. The covering form's reported proof rests on Pyber's work
 and the cited result of Lovász, neither of which the paper states.
-
-## Bears on
-
-- [[../wiki/problems/extremal_graph_theory/E0184/_index|Problem 184]]: the
-  decomposition form is the problem's statement, with "$O(n)$" written as
-  "at most $cn$" for an absolute constant $c$. The paper states it as a
-  conjecture and reports it open, and Bucić and Montgomery cite its unnamed
-  example as the source of the lower bound $(\tfrac32-o(1))n$. The covering
-  form is a different question, with cycles allowed to share edges, and does
-  not bear on the decomposition.

@@ -44,23 +44,14 @@ proved on this page.
 - Remark 2.5 (p. 223): for $b$ even the algorithm never stops; for $1/2$ it
   produces $1/3+1/7+1/43+\cdots$.
 
-## Relation to Problem 282
-
-The erdosproblems.com statement asks the same question for $A$ the set of odd
-numbers and $x\in(0,1)$ with odd denominator, with the greedy step "choose the
-minimal $n\in A$ such that $n\ge1/x$"; the erdosproblems.com owner reads the
-step as excluding denominators already used (discussion comment of 7 July 2026),
-which differs from the paper's convention only when $a/b\ge2/3$, from the
-second denominator on: the paper then repeats $x_2=x_1=3$ (Remark 2.4),
-while erdosproblems.com's reading takes $x_2=5$. The introduction attributes the
-question to the works it cites, its [3], [4] and [5]; Stein, whom the 1980
-monograph credits, is not named in the paper.
-
 ## Dependencies
 
 None.
 
 ## Bears on
 
-- [[../wiki/problems/unit_fractions/E0282/_index|Problem 282]]: the odd-denominator
-  question, stated as open in 2001.
+An analogue for
+[[../wiki/problems/collatz/collatz_conjecture/_index|the Collatz conjecture]],
+as the
+[[pihko_2001_remarks_greedy_odd_egyptian_fraction_algorithm/_index|source card]]
+states.

@@ -48,21 +48,11 @@ primes in $(\log n,(2+o(1))\log n)$, each such prime divides $n$ and so divides
 $n+i$ only if it divides $i$, which it cannot for $1\le i\le[\log n]$; no prime
 of that range divides $A(n,[\log n])$, and $q(n,[\log n])$ is the least prime
 above $\log n$. The example works when $n+1$ rather than $n$ is that product, or
-when the product defining $A$ starts at $i=0$, as the thread of Problem 457
-notes: every prime up to $[\log n]$ divides one of the $[\log n]$ consecutive
-factors and every prime of the range divides $n+1$ (or $n$), so
-$q(n,[\log n])\ge(2+o(1))\log n$. The statement is Erdős's and the details are
-not supplied.
+when the product defining $A$ starts at $i=0$: every prime up to $[\log n]$
+divides one of the $[\log n]$ consecutive factors and every prime of the range
+divides $n+1$ (or $n$), so $q(n,[\log n])\ge(2+o(1))\log n$. The statement
+is Erdős's and the details are not supplied.
 
 ## Dependencies
 
 None stated; the prime number theorem underlies the sizes.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0457/_index|Problem 457]]: the origin passage for
-  the question whether $q(n,\log n)<(2+\varepsilon)\log n$; the
-  erdosproblems.com header locator is [Er79d, p. 78].
-- [[../wiki/problems/integer_sequences/E1181/_index|Problem 1181]]: the origin passage for
-  the question whether $q(n,\log n)<(1-\varepsilon)(\log n)^2$, with
-  Erdős's bound (10).

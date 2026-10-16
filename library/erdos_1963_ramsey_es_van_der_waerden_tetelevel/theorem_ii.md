@@ -21,13 +21,13 @@ $$
 \frac n4\le H(n)<C_4n^{3/2}.
 $$
 
-This is the normalized quantity in
-[[discrepancy/erdos_1971_imbalances_colorations/edge_normalization|the convention record]].
+This is the quantity $H_2(n)$, at $k=2$, of P. Erdős and J. Spencer (1971),
+*Imbalances in k-colorations*, Networks 1, 379--385.
 The displayed theorem does not state a small-$n$ threshold. It cannot
 literally cover $n=1$, where there are no edges and $H(1)=0$.
 We retain it as the historical linear lower and order-$n^{3/2}$ upper
 bound without inferring all-$n$ endpoints from the omitted range. The
-later [[discrepancy/erdos_1971_imbalances_colorations/theorem_5|Erdős--Spencer theorem]]
+later Erdős--Spencer theorem (display (5), p. 380, of the same paper)
 states its sufficiently-large-$n$ range explicitly.
 
 The constant $C_4$ is not given a value; the paper's convention on p.29
@@ -59,9 +59,7 @@ re-derived; no arbitrary ordered-pair assertion is made here.
 kombinatorikai kérdésekről*, *Mat. Lapok* 14 (1963), 29--37,
 Theorem II, printed p.31 / PDF p.3; proof pp.35--36.
 
-**Bears on.** [[../wiki/problems/discrepancy/E1028/_index|Problem 1028]]:
-the theorem bounds the problem's edge quantity, read with one sign per
-unordered edge, by $n/4\le H(n)<C_4n^{3/2}$ as printed; its upper bound
+**Bears on.** Nothing in the corpus consumes Theorem II. Its upper bound
 has the order $n^{3/2}$ that the later Erdős--Spencer theorem shows is
 the true order for sufficiently large $n$, and its linear lower bound is
 not of that order.

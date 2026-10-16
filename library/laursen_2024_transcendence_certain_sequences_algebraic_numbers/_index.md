@@ -1,14 +1,20 @@
 ---
 name: laursen_2024_transcendence_certain_sequences_algebraic_numbers
+title: "Laursen (2024): Transcendence of certain sequences of algebraic numbers"
 desc: |
-  Gives new irrationality and transcendence criteria for sequences of
-  algebraic numbers in a fixed number field, using Schmidt's Subspace Theorem.
+  Irrationality and transcendence criteria for series of reciprocals of
+  algebraic numbers in a fixed number field under doubly exponential growth,
+  extending Erdős's criterion through Schmidt's Subspace Theorem. Context in
+  the Subspace-theorem method family for tape-seed and digit-expansion
+  irrationality; nothing consumed.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# laursen_2024_transcendence_certain_sequences_algebraic_numbers
+# Laursen (2024): Transcendence of certain sequences of algebraic numbers
 
 [[_index|..]]
 
@@ -37,18 +43,12 @@ non-integral elements, weakening the condition that the house equal |a_n| and
 weakening the limsup thresholds. At d = 1 they give Corollary 7.1, which also
 follows from Hancl's Theorem 1.2; Section 7 notes that Theorem 1.2 is slightly
 stronger there and asks (Question 7.2) whether its larger b_n can be allowed.
-For problem 247 the paper is background rather than progress: all its criteria
-live in a doubly-exponential growth regime (limsup of a_n raised to a c^{-n}
-power), while the problem's question concerns limsup a_n/n = infinity for sum
-1/2^{a_n}, which is left untouched here.
 
 Source: <https://arxiv.org/abs/2308.15302>. The file prints "© The Author(s)
 2024. This article is licensed under a Creative Commons Attribution 4.0
 International License" on p. 1, with the license URL
 http://creativecommons.org/licenses/by/4.0/: the Creative Commons Attribution
 4.0 license.
-
-**Bears on.** [[../wiki/problems/irrationality/E0247/_index|#247]]
 
 **Results.**
 
@@ -72,3 +72,21 @@ http://creativecommons.org/licenses/by/4.0/: the Creative Commons Attribution
 - Remark 1.5: The positivity hypothesis (Re(zeta b_n) > 0) is used only to keep
   the partial sums from repeating a value infinitely often and can be replaced
   by any hypothesis with that effect.
+
+## Bears on
+
+**Bears on.** The corpus attacks the irrationality of the 2-adic tape seed on
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's Tschakaloff ramp-seed lead]],
+and carries the Subspace-theorem method for digit expansions in
+[[adamczewski_bugeaud_2007_digit_complexity/_index|Adamczewski–Bugeaud (2007)]]
+and for approximation by S-units in
+[[corvaja_zannier_2004_powers_algebraic_number/_index|Corvaja–Zannier (2004)]].
+This paper belongs to that method family: Schmidt's Subspace Theorem turns fast
+growth into irrationality or transcendence of the series of 1/(x_n c_n), for
+every choice of positive integers c_n, when the x_n lie in one number field.
+That is context and a possible technique for a seed or digit-expansion
+irrationality argument, not a consumed result: its criteria are Archimedean and
+need doubly exponential growth (a limsup of a_n raised to a c^{-n} power), while
+the ramp seed is a 2-adic number whose candidate irrationality proof runs
+through a 2-adic Tschakaloff lemma, and no statement here concerns a 2-adic
+series or a parity word. No claim or lead cites the source.

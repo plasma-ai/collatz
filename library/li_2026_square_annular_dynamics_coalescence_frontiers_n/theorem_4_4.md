@@ -65,9 +65,8 @@ Lemma 4.1 (p. 7) and the strict increase of orbits; nothing external.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0414/_index|Problem 414]]: the
-  theorem restates the problem, as an equivalent assertion about finite
-  transfer maps. The problem asks for $i,j\ge1$ with $h_i(m)=h_j(n)$ and the
-  paper for $i,j\ge0$ with $T^i(m)=T^j(n)$; applying $T$ once more to a common
-  value shows the two are the same question. The theorem proves neither side
-  of the equivalence.
+- [[../wiki/theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]]:
+  an analogue only, for the graph joining each n to its Collatz image; the
+  source card states the tie. For $T$ the theorem restates the coalescence
+  question as an equivalent assertion about finite transfer maps, and proves
+  neither side of the equivalence.

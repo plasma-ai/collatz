@@ -4,8 +4,8 @@ title: "Theorem I: infinitely many odd integers are not a prime plus two positiv
 desc: |
   Crocker's covering-congruence construction of infinitely many distinct odd
   integers that are not the sum of a prime and two positive powers of 2, with
-  the properties of the constructed integers that the Grechuk variant of
-  Problem 10 consumes.
+  the properties of the constructed integers that a parity bridge to even
+  integers consumes.
 created: 2026-09-28T03:02:00Z
 updated: 2026-10-08T14:17:34Z
 ---
@@ -97,23 +97,25 @@ reference [4]), a slight modification of the method of Erdős's 1952 paper in
 Mat. Lapok (its reference [3]); Dickson's History of the Theory of Numbers for
 the numerical facts on p. 107 (its reference [2]).
 
+## Zero exponents and the parity bridge
+
+The theorem excludes only positive exponents. The constructed integers avoid
+the zero-exponent forms as well, an observation of this page rather than of
+the paper: $t=p+2^0+2^0$ would make $t$ a prime plus $2^1$, and
+$t=p+2^0+2^l$ with $l\ge1$ forces $p=2$ by parity, making $t$ the prime $3$
+plus $2^l$; system (2) excludes both. So infinitely many odd integers are not
+of the form $p+2^k+2^l$ with $k,l\ge0$; the construction does not decide
+whether they have positive upper density. Through $N=t+1$ and a parity
+argument, the constructed integers give infinitely many even integers that are
+not a prime plus at most three powers of $2$, the Grechuk variant; the Lean
+proofs accepted by Conjectures.io re-prove the construction with $k=10$ and the
+cofactor $2^{12}\cdot11131+1=45592577$ and close the exponent-zero and
+equal-exponent cases; see the
+[[daryxx_2026_erdos_problem_10_grechuk_partial_result/_index|gist card]].
+
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0009/_index|Problem 9]]: the theorem is
-  erdosproblems.com's negative result behind the problem, which asks whether the
-  odd integers not of the form $p+2^k+2^l$ have positive upper density; the
-  problem's form allows $k,l\ge0$, while the theorem excludes only positive
-  exponents. The constructed integers avoid the zero-exponent forms as well, an
-  observation of this page rather than of the paper: $t=p+2^0+2^0$ would make
-  $t$ a prime plus $2^1$, and $t=p+2^0+2^l$ with $l\ge1$ forces $p=2$ by parity,
-  making $t$ the prime $3$ plus $2^l$; system (2) excludes both. So the set of
-  Problem 9 is infinite; the construction does not decide whether it has
-  positive upper density.
-- [[../wiki/problems/additive_bases/E0010/_index|Problem 10]]: the constructed integers,
-  through $N=t+1$ and a parity argument, give infinitely many even integers
-  that are not a prime plus at most three powers of $2$, the settled Grechuk
-  variant recorded on that page; the Lean proofs accepted by Conjectures.io
-  re-prove the construction with $k=10$ and the cofactor
-  $2^{12}\cdot11131+1=45592577$ and close the exponent-zero and
-  equal-exponent cases; see the
-  [[daryxx_2026_erdos_problem_10_grechuk_partial_result/_index|gist card]].
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity/_index|L526's auxiliary-modulus lead]]:
+  context only; the covering-congruence technique does not transfer to the
+  cycle closure demand as it stands, as the
+  [[crocker_1971_sum_prime_two_powers_two/_index|source card]] says.

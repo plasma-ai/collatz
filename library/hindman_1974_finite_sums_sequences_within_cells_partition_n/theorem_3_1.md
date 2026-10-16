@@ -5,7 +5,7 @@ desc: |
   Hindman's theorem as Hindman states it: for every finite partition of the
   positive integers there are a cell and a sequence all of whose finite sums
   of distinct terms lie in that cell; the two-cell case is the conjecture of
-  Graham and Rothschild and the statement of Problem 532.
+  Graham and Rothschild.
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T14:17:34Z
 ---
@@ -40,18 +40,16 @@ Graham and Rothschild asked the two-cell question in their 1971 paper and
 that Erdős attributed it to them as a conjecture. The sequence itself lies
 in $A_i$, since the one-term sums are among the finite sums.
 
-**In the problem's terms.** The theorem gives a sequence, and Problem 532
-asks for an infinite set. Two observations made here from the printed text
-close that gap, neither a review verdict: Lemma 2.2 (p. 2) replaces any
+**An increasing sequence.** The theorem gives a sequence. Two observations
+made here from the printed text show that it can be taken strictly
+increasing, neither a review verdict: Lemma 2.2 (p. 2) replaces any
 sequence $\langle x_n\rangle$ by one, $\langle y_n\rangle$, with
 $FS(\langle y_n\rangle)\subseteq FS(\langle x_n\rangle)$ and $2^s\mid
 y_{n+1}$ whenever $2^{s-1}\le y_n$, which forces $y_{n+1}\ge2^s>y_n$, so
 the new sequence is strictly increasing and its terms form an infinite set
 $A$ with all finite subset sums in $A_i$; and the sequence the proof of
 Theorem 3.1 constructs is already the increasing enumeration of the
-support of a point $s\in\{0,1\}^N$ whose terms are all at least $1$. With
-$a=2$ the theorem is the erdosproblems.com statement; the erdosproblems.com
-remark that the result holds however many colors are used is the theorem's $a$.
+support of a point $s\in\{0,1\}^N$ whose terms are all at least $1$.
 
 **Source.** N. Hindman, Finite sums from sequences within cells of a
 partition of $N$, J. Combinatorial Theory Ser. A 17 (1974), no. 1, 1--11,
@@ -112,11 +110,6 @@ Corollary 3.3 (p. 10).
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0532/_index|Problem 532]]: the theorem behind the
-  problem's label, in the problem's positive integers; the case $a=2$ is
-  the erdosproblems.com statement once the sequence is made strictly increasing
-  by Lemma 2.2, and the erdosproblems.com remark that the result holds however
-  many colors are used is the theorem's $a$.
-- [[../wiki/problems/ramsey_theory/E1198/_index|Problem 1198]]: the sums-only case of the
-  problem's expressions, in which every $S_i$ is a singleton; the paper
-  never considers products.
+- [[../wiki/research/frontiers|The frontier map]]: context only for its
+  positive-density section; the theorem carries no density statement, and
+  the source card states the tie.

@@ -1,9 +1,13 @@
 ---
 name: filaseta_2000_irreducibility_theorem
+title: "Filaseta–Ford–Konyagin (2000): On an irreducibility theorem of A. Schinzel"
 desc: |
   Gives explicit effective versions of Schinzel's irreducibility theorem for
-  lacunary polynomials, linking reducibility to a distribution problem on
-  residues.
+  lacunary polynomials, through lemmas that choose a modulus putting given
+  exponents in a short residue window; a possible technique for the
+  congruence-cover design of L568's nonlift_congruence_cover route.
+tags: []
+sources: []
 license:
   filaseta_2000_irreducibility_theorem.pdf: unstated
   filaseta_2000_irreducibility_theorem_illinois_talk_1999.pdf: unstated
@@ -11,7 +15,7 @@ created: 2026-09-04T09:41:06Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# filaseta_2000_irreducibility_theorem
+# Filaseta–Ford–Konyagin (2000): On an irreducibility theorem of A. Schinzel
 
 [[_index|..]]
 
@@ -93,13 +97,6 @@ unstated.
 remarks after them were read clause by clause on the manuscript's page images.
 The proofs (pp. 4--10) were read but not checked step by step.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0007/_index|#7]]: the
-Corollary with g = 1 gives, for n beyond an explicit bound, the
-irreducibility information on the non-reciprocal part of f(x)x^n + 1 that the
-paper says suffices for Schinzel's link between such polynomials and odd
-coverings. The paper constructs no covering and does not decide whether an odd
-covering exists.
-
 **Results.**
 [[filaseta_2000_irreducibility_theorem/theorem_1|Theorem 1]]
 (p. 2);
@@ -107,12 +104,12 @@ covering exists.
 (p. 3);
 [[filaseta_2000_irreducibility_theorem/corollary_p3|Corollary]]
 (p. 3, unnumbered). Section 2 (pp. 4--8) proves the residue lemmas behind the
-theorems: Lemma 1 (p. 4) finds, for an integer r >= 2, numbers 1 = x_1 > x_2
-> ... > x_r in [0,1] and alpha in (0,1/2], a real b in [1, B_r(alpha)] with every fractional part
-{b x_j} below alpha; Lemma 2 (p. 5) finds, for real k_0 >= 2 and
-non-negative integers a_1 < ... < a_r with a_r at least a doubly exponential
-A(r), an integer k in
-[k_0, a_r] with every a_j mod k below k/2; Lemma 3 (p. 6) finds, once a_r is
+theorems: Lemma 1 (p. 4) finds, for an integer r >= 2, numbers
+1 = x_1 > x_2 > ... > x_r in [0,1] and alpha in (0,1/2], a real b
+in [1, B_r(alpha)] with every fractional part {b x_j} below alpha; Lemma 2
+(p. 5) finds, for real k_0 >= 2 and non-negative integers a_1 < ... < a_r
+with a_r at least a doubly exponential A(r), an integer k in [k_0, a_r] with
+every a_j mod k below k/2; Lemma 3 (p. 6) finds, once a_r is
 at least an exponential A'(r), an integer k in [k_0, 4a_r/3) with every a_j
 mod k in [0,k/4) or (3k/4,k). Examples 1 and 2 (pp. 7--8) show that A(r) must
 grow doubly exponentially and A'(r) exponentially. These are proof steps,
@@ -120,3 +117,21 @@ summarized here and given no pages of their own.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result. The
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|nonlift_congruence_cover route]]
+of [[../wiki/theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]
+licenses anchors by the residue of their service exponent modulo a certified
+divisor m of the period, with residue classes chosen to cover Z/m, and its
+posed rung-uniform cover theorem asks for such moduli and designs at every
+rung. The paper's Section 2 lemmas also choose a modulus and read residues,
+for the opposite purpose: Lemmas 2 and 3 find a modulus k in a prescribed
+range for which each of finitely many given integers has residue below k/2,
+or within k/4 of a multiple of k, and Examples 1 and 2 show that the size
+thresholds must grow doubly exponentially and exponentially in the number of
+integers. The paper's subject is the factorization of lacunary polynomials;
+it constructs no covering, and its lemmas concentrate residues instead of
+covering a residue ring, so none of its statements applies to the route as
+stated. No claim or lead cites the source.

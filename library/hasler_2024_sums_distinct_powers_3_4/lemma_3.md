@@ -81,11 +81,3 @@ $k(c)>k(1)$ there.
 
 Lemma 2 and Table 1 of the same paper. The lemma is used in the proof of
 [[hasler_2024_sums_distinct_powers_3_4/proposition_5|Proposition 5]].
-
-## Bears on
-
-- [[../wiki/problems/diophantine_problems/E0125/_index|Problem 125]]: through
-  [[hasler_2024_sums_distinct_powers_3_4/proposition_5|Proposition 5]],
-  the value $k(1)=1015/1458$ is the paper's upper bound for the lower
-  density of $A+B=\Sigma(\mathrm{Pow}(\{3,4\}),0)$. The lemma by itself does
-  not decide whether that lower density is positive.

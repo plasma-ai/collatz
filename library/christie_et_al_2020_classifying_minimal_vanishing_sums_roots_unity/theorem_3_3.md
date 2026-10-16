@@ -112,10 +112,9 @@ here are those of the edition read, named on the
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: the
-  theorem lists the types of all minimal vanishing sums of at most 16 roots
-  of unity, up to rotation, so it is a finite catalogue of the shapes of the
-  minimal signed relations of at most 16 terms that a roots-of-unity
-  construction can contain. That reading is the corpus's. The
-  paper does not mention dissociated sets or the problem, and proves nothing
-  about it.
+None directly. The theorem lists the types of all minimal vanishing sums of
+at most 16 roots of unity, up to rotation, so it is a finite catalogue of the
+shapes of the minimal signed relations of at most 16 terms among roots of
+unity; that reading is the corpus's. The
+[[christie_et_al_2020_classifying_minimal_vanishing_sums_roots_unity/_index|source card]]
+relates the paper to the vanishing-sum leads as context only.

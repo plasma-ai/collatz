@@ -94,9 +94,7 @@ term $O(x/\log^2x)$, cited from Apostol, Bombieri and de la Vallée Poussin.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: an exact
-  covering by $k>1$ cosets with pairwise different indices would be a
-  nontrivial uniform cover with $M=1<2\le p_*$, contrary to (i). So such a
-  covering must contain a subgroup that is not subnormal and whose index is
-  at least the largest prime dividing the indices, and it must also fail the
-  solvable alternative. The theorem does not settle the problem.
+No corpus page consumes this result; the card's Bears on section gives its
+context for
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka
+21.74]].

@@ -56,10 +56,7 @@ $1/n_k$ forces $n_{k-1}=n_k$ and $\alpha=0$, which gives (7).
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0947/_index|Problem 947]]: the paper
-  uses Corollary 2 in its
-  [[sun_1999_covering_multiplicity/remark_2|Remark 2]]
-  (p. 4) to show that for an $m$-cover whose largest modulus is unique,
-  $\sum_{s=1}^{k-1}1/n_s>m$ when the other classes do not form an
-  $m$-cover. The relation to the problem runs through that remark; the
-  corollary alone says nothing about exact covers with distinct moduli.
+Context for
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's non-lift congruence-cover route]],
+not a consumed result, as the
+[[sun_1999_covering_multiplicity/_index|source card]] says.

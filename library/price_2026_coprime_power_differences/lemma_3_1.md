@@ -42,9 +42,3 @@ $\log2+\eta-c$ absorbs it.
 
 **Dependencies.** Unique factorization, the product formula for $\tau$ and
 elementary asymptotics. Wigert's lower half is not used.
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0820/_index|#820]],
-only as the step from
-[[price_2026_coprime_power_differences/theorem_1_1|Theorem 1.1]]
-to [[price_2026_coprime_power_differences/corollary_1_2|Corollary 1.2]];
-it supplies the coefficient $\log2$ in that corollary.

@@ -98,5 +98,7 @@ checked here.
 
 ## Bears on
 
-The manuscript names no Erdős problem, and no problem page is identified as
-using this corollary.
+Background for the undecidability rows of
+[[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|L19's hardness-frontier register]];
+the [[openai_2026_hilberts_tenth_problem_rational_numbers/_index|source card]]
+states the fit. No claim consumes it.

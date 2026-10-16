@@ -55,9 +55,3 @@ $d\gg CN^{5/16}$ for large $C$, which yields the exponent $21/16$.
 
 Same chapter: Lemma 3.1 (p. 239), Lemmas 3.2 and 3.3 (p. 240), Definitions
 2.1--2.5 (p. 238). External: none named.
-
-## Bears on
-
-- [[../wiki/problems/extremal_graph_theory/E0575/_index|Problem 575]]: the upper half of
-  the accepted disproof, erdosproblems.com's
-  "$\mathrm{ex}(n;\mathcal F)\ll n^{4/3-c}$ where $c=1/48$".

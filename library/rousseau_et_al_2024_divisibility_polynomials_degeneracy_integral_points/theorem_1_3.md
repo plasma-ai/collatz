@@ -64,7 +64,3 @@ $M_k$-constant.
 
 - [[rousseau_et_al_2024_divisibility_polynomials_degeneracy_integral_points/lemma_2_4|Lemma 2.4]].
 - [[rousseau_et_al_2024_divisibility_polynomials_degeneracy_integral_points/theorem_4_1|Theorem 4.1]] (i).
-
-## Bears on
-
-No Erdős problem page of the corpus cites this theorem.

@@ -33,8 +33,8 @@ $\binom{\nu+1}2+\binom{\pi+1}2-k$ is even). Moreover, this value of $r$ is
 achieved by taking $A=\{-1,-2,\cdots,-\nu\}\cup\{1,2,\cdots,\pi\}\cup Z$,
 where $Z=\phi$ or $\{0\}$ depending on whether $\zeta=0$ or $1$.*"
 
-Specialization used by Problem 362 (an authored one-line reading, not the
-paper's own statement): for a set $A$ of $N$ distinct positive reals
+Specialization (an authored one-line reading, not the paper's own
+statement): for a set $A$ of $N$ distinct positive reals
 ($\nu=\zeta=0$, $\pi=N$) and $k=1$, the number of subsets of $A$ with a
 common element sum is at most the middle coefficient of
 $(1+q)(1+q^2)\cdots(1+q^N)$, the number of subsets of $\{1,\ldots,N\}$ with
@@ -79,7 +79,8 @@ $M(\nu)^*\cong M(\nu)$.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0362/_index|Problem 362]]: with $\nu=\zeta=0$ and $k=1$,
-  the exact maximum of $\#\{S\subseteq A:\sum S=t\}$ over sets of $N$
-  distinct positive reals, hence over the problem's sets $A\subseteq\mathbb N$
-  of size $N$; the general case with negative elements is Corollary 5.3.
+- [[../wiki/theory/g0_cycles/L59_unipotent_transfer_matrix_identity/_index|L59]]:
+  borderline context only, a possible tool for counting coincidences among
+  sums on the cycle side, as the
+  [[stanley_1980_weyl_groups_hard_lefschetz_theorem_sperner/_index|source card]]
+  says.

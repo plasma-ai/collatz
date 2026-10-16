@@ -71,12 +71,3 @@ lemma. Not reconstructed here.
 ## Dependencies
 
 Dirichlet's theorem on simultaneous approximation.
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E0492/_index|Problem 492]]: the lemma is
-  the building block of
-  [[schmidt_1969_disproof_conjectures_diophantine_approximations/theorem_1|Theorem 1]],
-  whose proof (Section 3, pp. 140--141) rescales the lemma's subdivisions to
-  the blocks $[M_k,N_k)$ with $N=N_k$ and $\varepsilon=\varepsilon_k$. The
-  lemma alone settles nothing about the problem.

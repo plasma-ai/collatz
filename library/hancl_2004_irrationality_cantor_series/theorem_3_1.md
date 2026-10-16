@@ -41,5 +41,7 @@ is the signed version ($a_n\nmid b_n$, $|b_{n+1}|<(1+\epsilon)|b_n|$ for
 some $\epsilon$ with $0<\epsilon<1$ and all $n\ge n_0$,
 $\liminf|b_n|/a_n=0$).
 
-**Bears on.** No erdosproblems.com problem directly; the tool behind Example
-3.1.
+**Bears on.**
+[[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601]]: a possible
+technique only, through Example 3.1, as the source card states; no statement
+transfers.

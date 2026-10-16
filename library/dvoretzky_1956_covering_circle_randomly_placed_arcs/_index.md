@@ -1,15 +1,20 @@
 ---
 name: dvoretzky_1956_covering_circle_randomly_placed_arcs
+title: "Dvoretzky (1956): On covering a circle by randomly placed arcs"
 desc: |
   Shows that divergence of the arc lengths does not force random arcs to
-  cover the whole circle, gives a sufficient rate of divergence, and poses
-  the covering criterion as an open question.
+  cover the whole circle, though they cover almost all of it, gives a
+  sufficient rate of divergence, and poses the covering criterion as an open
+  question. Probabilistic context for avoidance by fractional parts in
+  Mahler's 3/2 problem and the lacunary avoidance sources.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-17T10:39:14Z
 updated: 2026-10-08T14:54:07Z
 ---
 
-# dvoretzky_1956_covering_circle_randomly_placed_arcs
+# Dvoretzky (1956): On covering a circle by randomly placed arcs
 
 [[_index|..]]
 
@@ -45,8 +50,7 @@ images); the two short proofs were read but not verified.
 
 ## Contents
 
-The paper poses the problem page's question and proves the two results
-below.
+The paper proves the two results below.
 
 - Setting (Section I, pp. 199--200): $C$ is a circle of unit
   circumference, $a_i$ ($i\ge1$) are positive numbers less than $1$, and
@@ -82,17 +86,6 @@ The whole five-page note was read, with the statements of Theorems 1 and 2
 checked on the page images; the proofs were followed but not verified.
 Nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/discrete_geometry/E0526/_index|#526]]: the
-paper states (p. 200) that it does not know a necessary and sufficient
-condition on the rate of divergence of $\sum a_i$ for the whole circle to be
-covered with probability $1$, the condition the problem asks for. Theorem 2
-gives lengths that are positive, tend to $0$ and have divergent sum, yet
-leave part of the circle uncovered with positive probability, so the
-problem's hypotheses alone do not ensure covering; Theorem 1 gives a
-sufficient condition for nonincreasing lengths. Neither theorem answers the
-problem; the criterion the problem page records is Shepp's later one (the
-page's [Sh72]).
-
 **Results.**
 [[dvoretzky_1956_covering_circle_randomly_placed_arcs/theorem_1|Theorem 1]]
 (p. 200), the sufficient condition (5) for nonincreasing lengths;
@@ -102,3 +95,23 @@ with positive probability.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Probabilistic context, not a consumed result: no claim or lead
+cites the paper. Section I separates covering almost all of the circle, which
+by the Borel--Cantelli lemma and Fubini's theorem happens with probability $1$
+exactly when $\sum a_i=\infty$, from covering every point, which Theorem 2
+shows can fail with positive probability under that same divergence: the
+uncovered set is then null and still nonempty. Avoidance questions for
+fractional parts ask about such exceptional points:
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+asks whether any $x>0$ keeps the fractional part of $x(3/2)^n$ in $[0,1/2)$
+for every $n\ge0$, and
+[[peres_schlag_2010_lacunary_sequences/_index|Peres–Schlag]] and
+[[dubickas_2006_fractional_parts_lacunary/_index|Dubickas]] prove that some
+multiplier keeps the fractional parts of every term of a lacunary sequence,
+times that multiplier, out of a fixed window. The arcs here have independent,
+uniformly placed centers, while those fractional parts are deterministic and
+correlated, so the paper supplies a model of the phenomenon and no result
+about them.

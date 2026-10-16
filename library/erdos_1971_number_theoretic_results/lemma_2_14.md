@@ -61,11 +61,9 @@ reference [3]).
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0258/_index|#258]]: covers every sequence
-  of positive integers with $a_n>c(\log n)^{3/4}$ for all $n$ and some
-  constant $c>0$, monotone or not; it says nothing about sequences tending to infinity more slowly or
-  irregularly.
-- [[../wiki/problems/irrationality/E0252/_index|#252]]: $a_n=n$ satisfies the
-  hypothesis with $c=1$ (at $n=1$ the bound is $0$), so $\sum d(n)/n!$ is
-  irrational. This is the divisor-count case $k=0$, outside the problem's
-  range $k\ge1$; the paper does not state the $n!$ case.
+The lemma covers every sequence of positive integers with
+$a_n>c(\log n)^{3/4}$ for all $n$ and some constant $c>0$, monotone or not;
+it says nothing about sequences tending to infinity more slowly or
+irregularly. The sequence $a_n=n$ satisfies the hypothesis with $c=1$ (at
+$n=1$ the bound is $0$), so $\sum d(n)/n!$ is irrational; the paper does not
+state the $n!$ case.

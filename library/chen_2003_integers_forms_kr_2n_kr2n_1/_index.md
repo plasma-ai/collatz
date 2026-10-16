@@ -1,16 +1,20 @@
 ---
 name: chen_2003_integers_forms_kr_2n_kr2n_1
-title: "Chen: On integers of the forms kʳ−2ⁿ and kʳ2ⁿ+1"
+title: "Chen (2003): On integers of the forms kʳ−2ⁿ and kʳ2ⁿ+1"
 desc: |
-  Proves that for fixed odd r the odd k for which every k^r - 2^n, or every k^r
-  2^n + 1, has at least two distinct prime factors contain an infinite
-  arithmetic progression.
+  For each fixed odd r, the odd k for which every k^r - 2^n, or every
+  k^r 2^n + 1, has at least two distinct prime factors contain an infinite
+  arithmetic progression, built from covering congruences and primitive
+  prime divisors of 2^m - 1. Context beside the divisor-lattice and
+  primitive-divisor obstructions on 2^A - 3^K in the cycle area.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-21T00:00:00Z
 updated: 2026-10-08T16:43:12Z
 ---
 
-# Chen: On integers of the forms kʳ−2ⁿ and kʳ2ⁿ+1
+# Chen (2003): On integers of the forms kʳ−2ⁿ and kʳ2ⁿ+1
 
 [[_index|..]]
 
@@ -103,11 +107,9 @@ cases (p. 318). The paper concerns positive exponents $n$, constructs sufficient
 arithmetic progressions, and does not classify all bases having either uniform
 factorization property.
 
-## Relation to E1113
+## Sierpiński numbers and covering sets
 
-This source bears on [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]].
-
-In E1113, write the Sierpiński coefficient as $m$, so the relevant sequence is
+Write the Sierpiński coefficient as $m$, so the relevant sequence is
 $m2^n+1$. Chen's Theorem 1(ii) translates as follows: for every fixed odd $r$,
 there is an infinite arithmetic progression of odd bases $M$ such that
 
@@ -117,10 +119,10 @@ $$
 
 has at least two distinct prime factors for every $n\ge1$ (Theorem 1(ii), p.
 311; construction on p. 315). At $n=0$ the value $M^r+1$ is even and larger
-than $2$ for $M\ge3$, so these $m$ are Sierpiński numbers in the problem's
-sense. Corollary 1(ii) permits infinitely many such $M$ to be prime (pp. 311,
-315), so the paper produces infinitely many Sierpiński coefficients that are
-odd prime powers $m=p^r$.
+than $2$ for $M\ge3$, so these $m$ are Sierpiński numbers, with $m2^n+1$
+composite for every $n\ge0$. Corollary 1(ii) permits infinitely many such $M$
+to be prime (pp. 311, 315), so the paper produces infinitely many Sierpiński
+coefficients that are odd prime powers $m=p^r$.
 
 Crucially, all these examples come with a finite covering set. For the
 seven-class construction, if $n\equiv a_ir\pmod{n_i}$, then the prescribed
@@ -152,8 +154,7 @@ term all come from such covers. It does not construct a Sierpiński number
 without a finite covering set, nor does it prove that every Sierpiński number
 has one. In particular, its proved exponent ranges do not cover fourth powers:
 Section 3 explicitly leaves $r=4$ among the interesting cases (p. 318). Thus it
-does not settle E1113, and it proves no result for the fourth-power family
-$k^42^n+1$.
+proves no result for the fourth-power family $k^42^n+1$.
 
 ## Results
 
@@ -178,16 +179,30 @@ clause on the print; the proofs of Theorem 1(i) and Theorem 2(i) were read
 for their structure, the plus-sign proofs are the paper's sketches, and the
 finite verification of Lemma 3 was not rerun.
 
-## Bears on
-
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]: Theorem
-  1(ii) and Corollary 1(ii) give, for each odd $r$, infinitely many
-  Sierpiński numbers $k^r$, including $p^r$ with $p$ prime, and the
-  construction of p. 315 yields the seven-prime covering set deduced above;
-  Theorem 2(ii) and Corollary 2(ii) assert the same for $k^{2r}$ with
-  $3\nmid r$, on a printed argument that does not, as written, supply a
-  cover. No result here gives a Sierpiński number without a finite covering
-  set, and none decides the problem.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, beside the divisor-lattice and primitive-divisor
+obstructions on the cycle denominators $2^A-3^K$ in the
+[[../wiki/theory/g0_cycles/_index|cycle area]]. Chen forces a prime from a fixed
+finite set into every difference $M^r-2^n$, $n\ge1$, for the bases $M$ he
+constructs: Chinese-remainder conditions make each covering prime $p_i$, modulo
+which 2 has order $n_i$, divide $M^r-2^n$ whenever $n$ lies in the $i$th class
+of a covering of the integers. For the two-variable family $\{2^n-3^k\}$,
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]] records
+the divisibility by a fixed prime as a rank-2 lattice, and the proof of
+[[chen_2003_integers_forms_kr_2n_kr2n_1/theorem_2|Theorem 2]] picks primitive
+prime divisors of $2^{m_i}-1$, primes of the kind that
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]] obtains from
+Zsigmondy's theorem along rays of the cycle window. Chen's covering primes
+divide the differences themselves; the
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity/_index|auxiliary-modulus vacuity lead on L526]]
+records why a covering program that reads the cycle's closure demand modulo a
+number coprime to $2^A-3^K$ sees no constraint at all. Chen's bases come from
+congruence conditions and are not powers of 3, and the paper says nothing about
+the window where $2^A$ lies just above $3^K$, so no statement transfers. The
+covering method is a possible technique for forcing a known prime into every
+member of a family of differences, not a consumed result; no lead or claim
+consumes it.

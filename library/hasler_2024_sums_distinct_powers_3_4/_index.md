@@ -1,16 +1,20 @@
 ---
 name: hasler_2024_sums_distinct_powers_3_4
+title: "Hasler–Melfi (2024): On sums of distinct powers of 3 and 4"
 desc: |
   Proves that the number of integers up to x that are sums of distinct powers
   of 3 and distinct powers of 4 is at least a constant times x to the 0.97777,
-  and that the lower density of this set is at most 1015/1458. Leaves the
-  positive-density question open.
+  and that the lower density of this set is at most 1015/1458, leaving its
+  positivity open. Context for the two-base digit side of the irrationality
+  of log2(3) behind the G1 depth law.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T10:33:45Z
 updated: 2026-10-08T14:54:07Z
 ---
 
-# hasler_2024_sums_distinct_powers_3_4
+# Hasler–Melfi (2024): On sums of distinct powers of 3 and 4
 
 [[_index|..]]
 
@@ -48,8 +52,7 @@ masthead (PDF p. 10), every other right reserved.
 
 Read status: claims checked for Lemma 3, Theorem 4 and Proposition 5,
 whose statements were read clause by clause on the printed pages; their
-proofs were read but not verified; the problem page does not yet consume any
-statement from this source. Result pages:
+proofs were read but not verified. Result pages:
 [[hasler_2024_sums_distinct_powers_3_4/lemma_3|Lemma 3]],
 [[hasler_2024_sums_distinct_powers_3_4/theorem_4|Theorem 4]],
 [[hasler_2024_sums_distinct_powers_3_4/proposition_5|Proposition 5]].
@@ -60,15 +63,15 @@ statement from this source. Result pages:
   of sums of terms $a_i^r$ over distinct pairs $(i,r)$ with $r\ge s$,
   including the empty sum, and $P_{\{a_1,\dots,a_k\}}(x)$ counts the
   elements $\le x$ of the $s=0$ set. For $\{3,4\}$ and $s=0$ this set is
-  exactly the sumset $A+B$ of the problem, and by Melfi 2001, Proposition 1
-  (the problem's [Me01]), $P_{\{3,4\},1}(x)\le P_{\{3,4\}}(x)\le
+  exactly the sumset $A+B$, with $A$ the integers whose base-$3$ digits are
+  all $0$ or $1$ and $B$ those whose base-$4$ digits are all $0$ or $1$, and
+  by Melfi 2001, Proposition 1, $P_{\{3,4\},1}(x)\le P_{\{3,4\}}(x)\le
   4P_{\{3,4\},1}(x)$, so the $s=0$ and $s=1$ versions have positive lower
   density together. The paper attributes the positive-density question to
-  Burr, Erdős, Graham and Li 1996 ([BEGL96]) and the conjecture of a
-  positive answer to Erdős 1997 ([Er97]), whom its abstract credits with
-  conjecturing in 1996 that the $s=1$ set has positive asymptotic
-  density; the previous best lower bound was $P_{\{3,4\}}(x)\gg x^{0.965}$
-  (Melfi 2001).
+  Burr, Erdős, Graham and Li 1996 and the conjecture of a positive answer to
+  Erdős 1997, whom its abstract credits with conjecturing in 1996 that the
+  $s=1$ set has positive asymptotic density; the previous best lower bound
+  was $P_{\{3,4\}}(x)\gg x^{0.965}$ (Melfi 2001).
 - Section 2 (pp. 142--145): the function $k(c)$ on $[1,4/3]$ (Definition 1,
   p. 142), the least value of $\frac1x\int_0^x\mathbb 1_{A_c}$ over
   $x\le\max A_c$ for a set $A_c$ defined from
@@ -109,15 +112,29 @@ Lemma 2 on which they rest, were checked clause by clause; the proofs,
 which rest on computations the paper reports (Table 1, the numerical value of $\tau$), were read but not verified and the
 computations were not repeated. Nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/diophantine_problems/E0125/_index|#125]]: the
-problem's $A+B$ is $\Sigma(\mathrm{Pow}(\{3,4\}),0)$.
-[[hasler_2024_sums_distinct_powers_3_4/theorem_4|Theorem 4]] is the lower bound
-$P_{\{3,4\}}(x)\gg x^{0.97777}$ for its counting function, which the paper
-states improves Melfi's $x^{0.965}$ of 2001, and
-[[hasler_2024_sums_distinct_powers_3_4/proposition_5|Proposition 5]], with the value
-of [[hasler_2024_sums_distinct_powers_3_4/lemma_3|Lemma 3]], is the upper bound
-$1015/1458$ for its lower density. Neither bound decides whether the lower
-density is positive, and the paper does not settle it.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result, for the multiplicative
+independence of $2$ and $3$ read as a digit question. The set is $A+B$ with
+$A$ the sums of distinct powers of $3$ and $B$ the sums of distinct powers of
+$4$, that is, of distinct even powers of $2$. The engine of
+[[hasler_2024_sums_distinct_powers_3_4/theorem_4|Theorem 4]] and
+[[hasler_2024_sums_distinct_powers_3_4/proposition_5|Proposition 5]] is the
+irrationality of $\log4/\log3=2/\log_23$: the proofs use the uniform
+distribution of $\log c_n$ in $[0,\log(4/3)]$, $c_n=4^{\ell_n}/3^{r_n}$, and
+infinitely many $3^m<4^l<(1+\delta)3^m$. An effective form of that
+irrationality is
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328, the G1 tower's anchored depth law]]
+$|\log_23-p/q|>1/(360q^{14.3})$, which the paper does not use: it needs only
+the qualitative fact, gives no rate for the equidistribution, and computes the
+exponent of Theorem 4 numerically.
+[[stewart_1980_two_bases/_index|Stewart (1980)]] shows that the number of
+digits of $n$ differing from fixed digits in two multiplicatively independent
+bases tends to infinity with $n$, a repulsion for one integer read in two
+bases; the paper instead counts the sums of a base-$3$ and a base-$4$
+digit-restricted integer, a covering question, and leaves open whether they
+have positive lower density. It says nothing about a Collatz orbit or the
+cycle equation, and no lead or claim consumes it.

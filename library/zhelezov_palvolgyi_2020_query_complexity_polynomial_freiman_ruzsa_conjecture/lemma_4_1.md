@@ -60,8 +60,7 @@ structure.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]:
-  background only. The lemma is the combinatorial step in the proofs of
-  [[zhelezov_palvolgyi_2020_query_complexity_polynomial_freiman_ruzsa_conjecture/theorem_1_1|Theorem 1.1]]
-  and of Claim 6.2 (p. 14), which lead to
-  [[zhelezov_palvolgyi_2020_query_complexity_polynomial_freiman_ruzsa_conjecture/theorem_1_2|Theorem 1.2]].
+- [[../wiki/research/g0_cycles/real_relaxation_barrier_l5/doors/s_unit_subspace_recast/_index|L5's S-unit door]]:
+  background only; the
+  [[zhelezov_palvolgyi_2020_query_complexity_polynomial_freiman_ruzsa_conjecture/_index|source card]]
+  states the tie.

@@ -44,10 +44,3 @@ inequality gives the density statement.
 
 [[erdos_1975_prime_factors/theorem_2|Theorem 2]] and
 [[erdos_1975_prime_factors/theorem_3|Theorem 3]].
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0377/_index|Problem 377]]: the
-  problem asks whether $f(n)\le C$ for all $n$. The Corollary bounds $f(n)$
-  by $c_0+\epsilon$ outside a set of density $0$ and leaves the exceptional
-  $n$ uncontrolled, so it does not decide the problem.

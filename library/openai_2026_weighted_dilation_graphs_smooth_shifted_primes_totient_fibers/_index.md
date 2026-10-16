@@ -1,20 +1,20 @@
 ---
 name: openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers
+title: "OpenAI (2026): Weighted dilation graphs, smooth shifted primes and totient fibers"
 desc: |
-  A 68-page release manuscript claiming Erdős's conjecture on the largest
-  totient fibers, $g(n)>n^{1-\varepsilon}$ for infinitely many $n$, derived by
-  a product-and-pigeonhole step from a claimed count of $x^{1-o(1)}$ primes
-  $p\in(2x,5x]$ with $P^+(p-1)\le x^\delta$ for every fixed $\delta>0$, which
-  the manuscript derives from a transference theorem for weighted dilation
-  graphs, a Type II estimate and a sieve; bears on Problem 821, on Problem 824
-  through a draft that reruns it with a change of sign, and, as background, on
-  Problem 1057.
+  A 68-page unrefereed release manuscript claiming x^(1-o(1)) primes p in
+  (2x,5x] with p-1 free of prime factors above x^δ, for every fixed δ > 0, by
+  a weighted-dilation-graph transference, a Type II estimate and a sieve, and
+  from them g(n) > n^(1-ε) for infinitely many n. Weak context for the orders
+  of 2 modulo primes on the primitive-root route; unverified here.
+tags: []
+sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers
+# OpenAI (2026): Weighted dilation graphs, smooth shifted primes and totient fibers
 
 [[_index|..]]
 
@@ -23,7 +23,7 @@ updated: 2026-10-15T23:40:39Z
 [[openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/theorem_1_1|theorem_1_1]]: The claimed resolution of Erdős's conjecture on the largest totient fibers:
 for every ε > 0 infinitely many n have more than n^(1-ε) preimages under
 Euler's function, derived from Theorem 1.2 by products of smooth-predecessor
-primes and a pigeonhole count; Problem 821's question, unverified here.
+primes and a pigeonhole count; unverified here.
 
 [[openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/theorem_1_2|theorem_1_2]]: The claimed count of smooth shifted primes: for every fixed δ in (0,1/4) at
 least x^(1-o(1)) primes p in (2x,5x] have p-1 free of prime factors above
@@ -252,54 +252,26 @@ uses the printed statement labels.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0408/_index|Problem 408]]: input to a claimed resolution. The graph and ideal-kernel
-  estimates here, carried through the Poisson--Dirichlet manuscript's
-  extraction of primes, feed the quantitative rectangle estimate of Plasma
-  AI's 2026 preprint ([[plasma_ai_2026_normal_order_number_iterations_euler_s_function/_index|its card]]), whose formalization vendors
-  `totient-fibers-lean4`'s Lean proof of these results. Unverified here; the
-  claim is pending this corpus's review.
-- [[../wiki/problems/arithmetic_functions/E0821/_index|Problem 821]]: claimed
-  resolution. Theorem 1.1 is the problem's question in the affirmative, for
-  every $\varepsilon>0$ and with the same $g(n)$; the claim rests on Theorem
-  1.2 and is unverified here, and the page's open status rests on acceptance
-  evidence, not on this card.
-- [[../wiki/problems/arithmetic_functions/E0824/_index|Problem 824]]: claimed
-  input after a change of sign. Li and Zhuang's draft of 11 October 2026
-  (Theorem 1.4) says the argument for Theorem 1.2, rerun for primes $2u-1$ in
-  place of $2u+1$ (Sections 2--5 as stated, Sections 6--7 with the sign
-  changed), gives $x^{1-o(1)}$ primes $p\in(2x-2,5x]$ with
-  $P^+(p+1)\le x^\delta$ for every fixed $0<\delta<1/4$, the hypothesis from
-  which they derive $h(x)>x^{2-\varepsilon}$. Theorem 1.2 as stated concerns
-  $p-1$ and does not imply that hypothesis; the transfer is unverified here,
-  and the page's open status is untouched.
-- [[../wiki/problems/integer_sequences/E1057/_index|Problem 1057]]: background only.
-  The manuscript names the Alford--Granville--Pomerance construction as an
-  application of smooth shifted primes (p. 2) and claims nothing about
-  $C(x)$; its Theorem 1.2 gives $x^{1-o(1)}$ primes with
-  $P^+(p-1)\le x^\delta$, weaker than the positive-proportion hypothesis
-  $\pi(x,x^{1-E})\ge\gamma_1(E)\pi(x)$ that the AGP theorem on
-  [[alford_1994_infinitely_many_carmichael_numbers/_index|its card]]
-  requires, so no Carmichael bound follows from this manuscript alone; the
-  page's status is untouched and nothing here is verified.
-- [[baker_1998_shifted_primes_without_large_prime_factors/_index|Baker and Harman 1998]]:
-  claimed stronger exponents. Theorem 1.2 claims every fixed smoothness
-  exponent $\delta>0$ against the card's $0.2961$ (Theorem 1), though with
-  the weaker count $x^{1-o(1)}$ in place of $x/(\log x)^{C_1}$, and Theorem
-  1.1 claims the multiplicity exponent $1-\varepsilon$ against Corollary 1's
-  $0.7039$; unverified here.
-- [[lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/_index|Lichtman 2022]]:
-  claimed stronger exponents. Theorem 1.2 against Theorem 1.1 there
-  ($\beta>15/(32\sqrt e)$, count $x/(\log x)^C$) and Theorem 1.1 against
-  Corollary 1.3 there (exponent $0.7156$), with the same count caveat;
-  unverified here.
-- [[../wiki/research/erdos_416/connections|Problem 416 connections page]]:
-  its Problem 821 section names the exponent $1-\epsilon$ for every
-  $\epsilon$ as the open gap and the smooth-shifted-prime route as the one on
-  the problem page; the manuscript claims to close that gap by that route,
-  unverified here. Its obstruction (pair representations bounded by the divisor function) is
-  about a different object and is untouched.
-- [[../wiki/research/erdos_49/connections|Problem 49 connections page]]: its
-  Problem 821 section says large multiplicity needs many primes $p$ with
-  $p-1$ dividing a fixed smooth number, a different mechanism from
-  multiplication by convenient integers; Section 8 here is that mechanism,
-  supplied by Theorem 1.2 and unverified here.
+**Bears on.** Weak context, not a consumed result. The order of 2 modulo a
+prime $p$ divides $p-1$, so the factorization of $p-1$ limits the orders that
+can occur. The held
+[[openai_2026_primitive_roots_every_admissible_integer_base/_index|primitive-root preprint]]
+supplies primes with primitive root 2 to the Artin row of
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|the conditional-routes market under L315]],
+and it reproves Lemmas 2.9 and 7.4 of this manuscript (the block sieve and the
+proxy density bounds) for its own sieve. Theorem 1.2 here claims the opposite
+regime, primes whose $p-1$ has no prime factor above $x^\delta$, for every
+fixed $\delta>0$: beyond the exponents of
+[[baker_1998_shifted_primes_without_large_prime_factors/_index|Baker and Harman (1998)]]
+and
+[[lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/_index|Lichtman (2022)]],
+though with the weaker count $x^{1-o(1)}$. The manuscript says nothing about
+which divisor of $p-1$ is the order of 2, gives no count of primes with a
+prescribed order or primitive root, and concerns all primes in an interval,
+not the prime divisors of a thin sequence such as $2^E-3^k$. Within the
+library,
+[[plasma_ai_2026_normal_order_number_iterations_euler_s_function/_index|Plasma AI (2026)]]
+carries the graph estimates here into its rectangle estimate, and its
+formalization vendors a Lean proof of the weighted-dilation-graph results that
+this card has not examined. The claims are unverified here, and no claim or
+lead consumes the manuscript.

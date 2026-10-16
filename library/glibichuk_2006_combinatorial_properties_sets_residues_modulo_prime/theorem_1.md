@@ -61,9 +61,8 @@ arXiv:math.CO/0301343); the Cauchy--Davenport theorem.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E1180/_index|Problem 1180]]: no direct
-  statement about the problem. The paper's
-  [[glibichuk_2006_combinatorial_properties_sets_residues_modulo_prime/lemma_4|Lemma 4]]
-  applies this theorem with $A=B=B_k$, an antisymmetric set of more than
-  $\sqrt p$ sums of $k$ inverses of primes (p. 393), and Lemma 4 gives
-  [[glibichuk_2006_combinatorial_properties_sets_residues_modulo_prime/theorem_3|Theorem 3]].
+- [[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain–Glibichuk–Konyagin (2006)]]:
+  sum-product context for its exponential sums over small multiplicative
+  subgroups, as the
+  [[glibichuk_2006_combinatorial_properties_sets_residues_modulo_prime/_index|source digest]]
+  states; not consumed.

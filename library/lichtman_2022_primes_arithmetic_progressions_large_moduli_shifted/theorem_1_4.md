@@ -94,9 +94,6 @@ Deshouillers--Iwaniec bound (Lemma 7.5); and Iwaniec--Pomykała (reference
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0821/_index|Problem 821]] and
-  [[../wiki/problems/integer_sequences/E1057/_index|Problem 1057]]: only
-  through its case (1.3), the input to
-  [[lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/theorem_1_1|Theorem 1.1]], from which the paper derives
-  [[lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/corollary_1_2|Corollary 1.2]] and
-  [[lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/corollary_1_3|Corollary 1.3]].
+Context for the library's primitive-root sources, as the
+[[lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/_index|source card]]
+states; no claim or lead consumes it.

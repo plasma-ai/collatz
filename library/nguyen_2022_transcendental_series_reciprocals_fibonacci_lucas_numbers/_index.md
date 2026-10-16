@@ -1,15 +1,20 @@
 ---
 name: nguyen_2022_transcendental_series_reciprocals_fibonacci_lucas_numbers
-title: "Nguyen (2022): Sparse Fibonacci reciprocal series"
+title: "Nguyen (2022): Transcendental series of reciprocals of Fibonacci and Lucas numbers"
 desc: |
-  Proves transcendence of Fibonacci and Lucas reciprocal subseries when the
-  ratio of successive indices is at least a fixed constant greater than two.
+  Proves by the Subspace Theorem that lacunary sums of reciprocals of a
+  recurrence over a real quadratic unit (Fibonacci and Lucas numbers among
+  them) are transcendental when successive indices grow by a ratio at least
+  a fixed c > 2. A possible technique for the Pisot-ray and lacunary
+  tape-seed value statements on the L527 tower front.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-23T00:00:00Z
 updated: 2026-10-08T15:28:38Z
 ---
 
-# Nguyen (2022): Sparse Fibonacci reciprocal series
+# Nguyen (2022): Transcendental series of reciprocals of Fibonacci and Lucas numbers
 
 [[_index|..]]
 
@@ -31,8 +36,7 @@ The result labels below were checked in
 [arXiv:2009.02446v1](https://arxiv.org/abs/2009.02446v1), rather than the
 publisher's text.
 
-Question 1.1 (p. 1) repeats the Erdős--Graham question in
-[[../wiki/problems/irrationality/E0267/_index|Problem 267]], which asks whether
+Question 1.1 (p. 1) repeats the Erdős--Graham question, which asks whether
 $\sum_k1/F_{n_k}$ is irrational whenever $n_{k+1}/n_k\ge c>1$. The
 paper's results:
 
@@ -73,12 +77,6 @@ Source: <https://doi.org/10.2140/ant.2022.16.1627>.
 non-exclusive distribution license (arXiv:2009.02446), every other right
 reserved.
 
-**Bears on.** [[../wiki/problems/irrationality/E0267/_index|#267]]:
-[[nguyen_2022_transcendental_series_reciprocals_fibonacci_lucas_numbers/theorem_1_2|Theorem 1.2]]
-with $f_k=F_{n_k}$ gives transcendence, hence irrationality, of
-$\sum_k1/F_{n_k}$ when the ratios $n_{k+1}/n_k$ are at least a constant
-$c>2$; it does not reach constants $c\le2$.
-
 **Read status.** Claims checked: Question 1.1, Theorems 1.2 and 1.3,
 Examples 1.4 and 1.5, and the comparison with the elementary irrationality
 bound were read in arXiv v1, pp. 1--3. The proof was read for its structure
@@ -86,3 +84,28 @@ only and was not checked.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result. Two routes on the
+L527 tower front pose value statements of this kind.
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pisot_collar_skeleton/_index|The Pisot-collar skeleton route]]
+asks, for each schedule whose run lengths follow an integer recurrence with
+dominant Pisot root $\rho$ in $(1,\log_23)$, that the ray's 2-adic seed not
+be a nonnegative integer, and
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/storage_immune_window/_index|the storage-immune window route]]
+states the matching question for schedules of growth ratio $c$ in
+$(1,\log_23]$ as a lacunary two-prime series that must never land in
+$\mathbb Z_{\ge0}$, noting that no published theorem covers that
+non-integer-base genre.
+[[nguyen_2022_transcendental_series_reciprocals_fibonacci_lucas_numbers/theorem_1_3|Theorem 1.3]]
+proves by the Subspace Theorem that a lacunary sum of terms
+$c_{n_k}/u_{n_k}$, with $u_n=a_n\alpha^n-b_n\beta^n$ for a real quadratic
+unit $\alpha$ and $|\beta|<1<|\alpha|$, is transcendental: the kind of value
+statement those routes need. It does not reach their cases. Its sums are real,
+not 2-adic. In the Pisot route the recurrence governs the exponent stream of
+the seed series, not its terms, and the route's plastic and supergolden roots
+are cubic, not quadratic. The theorem's indices grow by a ratio of at least a
+constant $c>2$, which the abstract calls best possible because of the Millin
+series, while the routes' growth ratios lie below $\log_23<2$. No claim or lead
+cites the source.

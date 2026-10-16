@@ -51,13 +51,3 @@ primes, stated on the same page in the derivation of
 A. Schinzel, Problem 31, Elem. Math. 14 (1959), 82--83; G. Pólya, Zur
 arithmetischen Untersuchung der Polynome, Math. Z. 1 (1918), 143--148
 ([[polya_1918_zur_arithmetischen_untersuchung_der_polynome/_index|source card]]).
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0891/_index|Problem 891]]: the
-  problem asks whether, for $k\ge2$ and all large $n$, the interval
-  $[n,n+p_1\cdots p_k)$ contains an integer with more than $k$ prime factors,
-  which is the authors' question here. Schinzel's result, as reported, gives
-  this with the longer length $p_1\cdots p_{k-1}p_{k+1}$ and possibly finitely
-  many exceptions; the authors say that even for $k=2$ they cannot improve
-  Schinzel's value.

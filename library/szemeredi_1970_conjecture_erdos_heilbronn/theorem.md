@@ -67,9 +67,7 @@ None outside the paper.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0540/_index|Problem 540]]: the statement for
-  $G=\mathbb Z/N\mathbb Z$ is the problem's question with an unspecified
-  constant; erdosproblems.com's "proved ... for all $N$ by Szemerédi [Sz70] (in
-  fact for arbitrary finite abelian groups)". The paper leaves the constant
-  ($2$, or $\sqrt2$ as Erdős later speculated) and the non-abelian case
-  open.
+- [[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle equation]]:
+  a possible zero-sum technique only; the
+  [[szemeredi_1970_conjecture_erdos_heilbronn/_index|source card]] says why no
+  statement transfers.

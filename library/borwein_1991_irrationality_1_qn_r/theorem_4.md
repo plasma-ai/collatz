@@ -84,13 +84,7 @@ part (b) of Theorem 1, to its reference [5] (P. B. Borwein, Constr. Approx. 4
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E1050/_index|Problem 1050]]: the case
-  $q=2$, $r=3$ is the problem's series $\sum_{n\ge1}1/(2^n-3)$, so the
-  theorem gives its irrationality. The introduction (p. 253) names this
-  series, citing Erdős and Graham for the claim that its irrationality was
-  unresolved, as a special case of the result.
-- [[../wiki/problems/irrationality/E0264/_index|Problem 264]]: context only.
-  The theorem treats one constant rational shift of $q^n$ at a time; it says
-  nothing about factorials, and it does not give the problem's predicate for
-  $2^n$, which quantifies over every bounded nonzero integer sequence of
-  shifts.
+- [[../wiki/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|The $q$-difference Tschakaloff transposition lead]]:
+  context only, an integer-base $q$-logarithm irrationality result with
+  archimedean estimates, as the
+  [[borwein_1991_irrationality_1_qn_r/_index|source card]] says.

@@ -1,14 +1,20 @@
 ---
 name: jin_2025_small_eigenvalues_large_cuts_chowla_s
+title: "Jin, Milojević, Tomon and Zhang (2025): From small eigenvalues to large cuts, and Chowla's cosine problem"
 desc: |
   Proves graphs with small least eigenvalue contain large cliques, giving the
-  first polynomial bound for Chowla's cosine problem.
+  first polynomial bound for Chowla's cosine problem: every finite set A of
+  positive integers has a cosine sum at most -|A|^(1/10-o(1)). Context for
+  the 0/1 indicator series of a divergent orbit's value set on the unit
+  circle, the open dichotomy of L180's Remark I.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T20:53:40Z
 ---
 
-# jin_2025_small_eigenvalues_large_cuts_chowla_s
+# Jin, Milojević, Tomon and Zhang (2025): From small eigenvalues to large cuts, and Chowla's cosine problem
 
 [[_index|..]]
 
@@ -56,14 +62,9 @@ d-regular graph with lambda_2 <= n^gamma is within delta n^2 edge changes of a
 Turan graph; so a regular graph far from every Turan graph has lambda_2 >=
 n^(1/4 - o(1)), a dense-graph analogue of the Alon-Boppana bound, with the
 exponent 1/4 sharp by de Caen's construction (pp. 2, 6). The proofs use
-compressions of matrices to subspaces and Hadamard products. For problem 510
-(Chowla's cosine problem) Theorem 1.1 gives the first power-of-|A| lower bound
-on how negative the cosine sum must get, replacing the previous
-exp(Omega(sqrt(log |A|))) bound.
+compressions of matrices to subspaces and Hadamard products.
 
 Source: <https://arxiv.org/abs/2509.03490>.
-
-**Bears on.** [[../wiki/problems/analysis/E0510/_index|#510]]
 
 **Results.**
 
@@ -81,3 +82,20 @@ Source: <https://arxiv.org/abs/2509.03490>.
 - Theorem 1.6 (p. 6): For gamma in (0, 1/4), delta > 0 and n sufficiently
   large, every n-vertex d-regular graph with lambda_2 <= n^gamma is
   delta-close to a Turan graph, so d/n lies within delta of some 1 - 1/r.
+
+## Bears on
+
+**Bears on.** Indirect. Remark I of
+[[../wiki/theory/g2_divergence/gf/L180_pinning_package/_index|L180]] and the
+[[../wiki/research/g2_divergence/gf/pinning_package_l180/doors/ap_dichotomy_indicator/_index|AP-dichotomy door]]
+study the indicator series chi_O(z) = sum_{v in O} z^v of a divergent orbit's
+value set O, which has radius exactly 1. On |z| = 1 the real part of a partial
+sum of chi_O is a cosine sum with 0/1 coefficients and distinct integer
+frequencies, the object of Chowla's cosine problem. Theorem 1.1 applies to every
+finite part A of O, the values up to some N: some x has sum_{a in A}
+cos(ax) <= -|A|^(1/10-o(1)). The door asks something else: whether chi_O is
+rational, which forces a full arithmetic progression into O, or has the unit
+circle as a natural boundary. A bound on the minima of finite cosine sums
+decides neither branch and carries no orbit-order information, which the door
+names as the further need. The paper is context for the series on the circle,
+not a consumed result.

@@ -87,8 +87,7 @@ the upper bound; the Fibonacci identities of pp. 184--185.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0480/_index|Problem 480]]: the
-  erdosproblems.com commentary says the authors "also prove that this constant
-  is best possible"; this is that statement, and the erdosproblems.com
-  discussion thread describes the same construction (the digits $e_k(n)$ with
-  the 0-between-two-2s rule).
+Context only, for the corpus's rotation by log2 3
+([[../wiki/theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188]]);
+the [[chung_1984_irregularities_distribution/_index|source digest]] states the
+tie.

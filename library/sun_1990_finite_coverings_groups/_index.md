@@ -1,15 +1,20 @@
 ---
 name: sun_1990_finite_coverings_groups
-title: Finite Coverings of Groups
+title: "Sun (1990): Finite coverings of groups"
 desc: |
-  Gives lower bounds and extremal characterizations for partitions of groups
-  into cosets of finite-index subnormal subgroups.
+  Lower bounds and an extremal characterization for partitions of a group
+  into cosets of finite-index subnormal subgroups, through Mycielski's
+  function f; in Z, a partition into k residue classes has k >= 1 + f(L),
+  L the least common multiple of its moduli. Context for the residue-class
+  partitions of Kourovka 21.74 and of tame rcwa mappings.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-05T23:37:39Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T20:33:23Z
 ---
 
-# Finite Coverings of Groups
+# Sun (1990): Finite coverings of groups
 
 [[_index|..]]
 
@@ -40,8 +45,7 @@ the publisher's volume listing offers the article "Free download under CC-BY
 license", a Creative Commons Attribution license with no version or URL named
 (https://www.impan.pl/en/publishing-house/journals-and-series/fundamenta-mathematicae/all/134,
 read 2026-10-02), the article's own page not opened; the site footer "Copyright
-© 2026 by IMPAN. All rights reserved." speaks for erdosproblems.com, not the
-article.
+© 2026 by IMPAN. All rights reserved." speaks for the site, not the article.
 
 For
 
@@ -76,11 +80,6 @@ intersection $H$.
 [[sun_1990_finite_coverings_groups/corollary_2|Corollary 2]]
 then gives an index-based lower bound for any such partition.
 
-These statements give qualified structural context for
-[[../wiki/problems/covering_systems/E0274/_index|Problem 274]]. They neither require nor
-produce pairwise different coset sizes, so they do not resolve that problem's
-exact question.
-
 ## Compiled scope
 
 The source identity and definitions on printed pp. 37 and 41--42, Theorems 6 and
@@ -95,5 +94,20 @@ covering theorem were not reconstructed or independently checked.
 - [[sun_1990_finite_coverings_groups/theorem_9_prime|Theorem 9']]
 - [[sun_1990_finite_coverings_groups/corollary_2|Corollary 2]]
 
-**Bears on.** Qualified context for
-[[../wiki/problems/covering_systems/E0274/_index|Problem 274]].
+## Bears on
+
+**Bears on.** In Z every subgroup is normal and the subgroups of finite index
+are the mZ with m >= 1, so a partition of Z into finitely many residue classes
+r_i(m_i) is a partition into cosets of subnormal subgroups of indices m_i, and
+[[sun_1990_finite_coverings_groups/corollary_2|Corollary 2]] applies to it: a
+partition of Z into k residue classes whose moduli have least common multiple
+L has k >= 1 + f(L) (the corpus's specialization; the paper states the group
+form). Such partitions are the objects of part (a) of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]],
+which asks whether it is decidable that an element of CT(Z) permutes a
+nontrivial one, and of the tameness remark in
+[[../wiki/research/models_computation/threshold_boundary_resolved_l141/leads/tame_wild_dichotomy/_index|the tame/wild dichotomy lead]],
+where a tame bijection permutes a finite residue-class partition on which a
+power of it acts affinely. The source is context on the size of such
+partitions, not a consumed result: it says nothing about permutations of Z,
+residue-class-wise affine mappings or decidability. No lead consumes it.

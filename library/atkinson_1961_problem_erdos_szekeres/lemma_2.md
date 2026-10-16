@@ -64,9 +64,8 @@ of (16).
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E0256/_index|Problem 256]]: the lemma bounds
-  $\log M(a_1,\ldots,a_n)$ when exponent $k$ has multiplicity $c_k$, in
-  terms of any constant term $c_0$ that makes the cosine polynomial with
-  these coefficients non-negative; with the Fejér coefficients it gives
-  [[atkinson_1961_problem_erdos_szekeres/inequality_5|inequality (5)]].
-  On its own it states no bound for $f(n)$.
+A possible technique for the cosine and Dirichlet-kernel products of
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|L568's digit-fiber count lead]],
+as the
+[[atkinson_1961_problem_erdos_szekeres/_index|source card]]
+explains; no claim or lead cites it.

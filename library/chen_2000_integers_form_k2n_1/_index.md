@@ -1,16 +1,20 @@
 ---
 name: chen_2000_integers_form_k2n_1
-title: "Chen: On integers of the form 𝑘2ⁿ+1"
+title: "Chen (2000): On integers of the form 𝑘2ⁿ+1"
 desc: |
   Proves that the odd integers M for which every M 2^n + 1 has at least three
   distinct prime factors have positive lower density, using (2,1)-primitive
-  covering systems.
+  covering systems: classes of the exponent modulo the orders of 2 that force
+  prime factors. Context for the covering-congruence lane of L527's
+  pair-rigidity route and for L526's auxiliary-modulus fence.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-21T00:00:00Z
 updated: 2026-10-08T16:43:12Z
 ---
 
-# Chen: On integers of the form 𝑘2ⁿ+1
+# Chen (2000): On integers of the form 𝑘2ⁿ+1
 
 [[_index|..]]
 
@@ -42,15 +46,6 @@ Yong-Gao Chen, "On integers of the form 𝑘2ⁿ+1," Proceedings of the American
 Mathematical Society, 129(2), 355-361, electronically published on 28
 August 2000.
 https://doi.org/10.1090/s0002-9939-00-05916-5
-
-**Bears on.** [[../wiki/problems/covering_systems/E1113/_index|#1113]]: the
-paper does not mention the problem. The coefficients k that the proofs of
-Theorem 1(i) and Corollary (i) exhibit all have a finite set of primes covering
-k 2^n + 1 for the exponents n >= 1, so they are not examples of the kind the problem asks for; the argument
-of Theorem 2 with r = 1 shows that, over n >= 1, a coefficient has a finite
-covering set exactly when finitely many classes a_p (mod ord_p 2), with p
-prime and p dividing k 2^(a_p) + 1, cover the exponents, which restates the
-question without deciding it.
 
 **Results.** Labels and pages are those of the printed article.
 
@@ -133,43 +128,26 @@ the density argument but makes the constants ineffective. The paper does not
 construct primitive coverings of multiplicity $r\ge3$; their existence is
 explicitly stated as unknown and conjectural (p. 356).
 
-## Relation to E1113
-
-This source bears on [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]].
-
-Write E1113’s coefficient as $m$ and set $N_n(m)=m2^n+1$. A finite covering set
-for $m$ is a finite set of primes $P$ such that, for every relevant exponent
-$n$, some $p\in P$ divides $N_n(m)$. Chen’s construction (4) produces exactly
-this situation: the classes $a_i\pmod{n_i}$ cover the exponents, and
-$p_i\mid N_n(M)$ whenever $n\equiv a_i\pmod{n_i}$. Thus every coefficient
-produced in Theorem 1 and its Corollary already has a finite prime cover, and
-those in $G_{r+1}$ (or, in the Corollary, in $G_2$) have every term with
-$n\ge1$ composite: they are Sierpiński-type coefficients whose compositeness
-is certified by a finite prime cover. With $r=1$ the progression (4) alone
-does not certify compositeness, since a term may equal one of the $p_i$. These
-examples therefore lie on the opposite side from the objects sought in E1113.
-
-For $r=1$, the argument of Theorem 2 (pp. 358–359) gives a useful structural
-translation: a finite covering set of prime divisors for all $N_n(m)$ is
-equivalent to a finite covering of the exponent set by divisibility classes
-determined by the orders $\operatorname{ord}_p(2)$. Consequently, proving that a
-proposed E1113 coefficient has no finite prime cover amounts to proving that no
-finite collection of these order-residue classes covers all exponents. For
-general $r$, the same theorem characterizes finite covers supplying at least $r$
-distinct prescribed prime divisors per exponent.
-
-Lemma 2 can be used when an argument first forces $r$ fixed covering primes: it
-shows that, for almost every coefficient in the resulting CRT progression, every
-term has an additional prime divisor. This proves abundance of coefficients with
-many prime factors, but the additional factors do not remove the original finite
-cover. Nor does the lemma control, for one fixed $m$, all possible finite sets
-of divisors; it counts coefficients $M\le x$ relative to a prime set fixed in
-advance. Hence it does not prove the existence required by E1113 and does not
-establish that any specific Sierpiński number lacks a finite cover.
-
-Finally, Chen works explicitly with positive exponents $n\ge1$. E1113’s
-convention includes the exponent $0$, so the term $m+1$ must be handled
-separately.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The paper's mechanism is the
+covering congruence on exponents of $2$: residue classes $a_i\pmod{n_i}$, with
+$n_i$ the order of $2$ modulo distinct primes $p_i$, cover every positive
+exponent, so that, for $M$ chosen by the congruences (4), $p_i\mid M2^n+1$
+whenever $n\equiv a_i\pmod{n_i}$, and
+[[chen_2000_integers_form_k2n_1/theorem_2|Theorem 2]] shows that such an
+$r$-fold covering exists exactly when one odd $k$ and a finite prime set supply
+at least $r$ divisors of every $k2^n+1$. This is the classical form of the
+covering-congruence lane that
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|L527's pair-rigidity saturation route]]
+swept in its literature pass on $3^n\equiv-a\pmod{2^k}$, and of the
+covering-congruence programs that
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity/_index|L526's auxiliary-modulus vacuity fence]]
+closes: the cycle demand $\Delta\mid\Sigma(w)$ imposes no constraint modulo any
+$M$ coprime to $\Delta$, so a covering by primes fixed in advance cannot
+exclude a cycle word unless its modulus provably shares a prime with $\Delta$.
+The paper treats $k2^n+1$ and $k-2^n$ only; it says nothing about powers of
+$3$, cycle words or Collatz orbits, and it supplies no step to either page.

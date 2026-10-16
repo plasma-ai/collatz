@@ -1,15 +1,20 @@
 ---
 name: ailon_2004_torsion_points_curves_common_divisors
-title: Ailon–Rudnick — torsion points and common power divisors
+title: "Ailon–Rudnick (2004): Torsion points on curves and common divisors of a^k - 1 and b^k - 1"
 desc: |
-  Polynomial and matrix analogs of small gcd questions, with torsion-point,
-  quadratic-norm and cyclotomic proofs and historical integer conjectures.
+  For independent nonconstant complex polynomials f, g, every
+  gcd(f^k - 1, g^k - 1) divides one fixed polynomial, by the torsion-point
+  theorem; the integer case, gcd(a^k - 1, b^k - 1) = 1 infinitely often,
+  is only conjectured. Context, beside the held Bugeaud-Corvaja-Zannier and
+  Levin cards, for the gcd questions on 2 and 3 that G0 and L568 meet.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-05T08:30:16Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-08T01:29:58Z
 ---
 
-# Ailon–Rudnick — torsion points and common power divisors
+# Ailon–Rudnick (2004): Torsion points on curves and common divisors of a^k - 1 and b^k - 1
 
 [[_index|..]]
 
@@ -67,7 +72,7 @@ line; the publisher's record offers the PDF "Free download under CC-BY license",
 a Creative Commons Attribution license with no version or URL named
 (https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/113/1/83111/torsion-points-on-curves-and-common-divisors-of-a-k-1-and-b-k-1,
 read 2026-10-02); the site footer "Copyright © 2026 by IMPAN. All rights
-reserved." speaks for erdosproblems.com, not the article.
+reserved." speaks for the site, not the article.
 
 No separate earlier manuscript or Ailon's 2001 M.Sc. thesis is retained
 here. In particular, the footnote to Proposition 4 says that the published
@@ -129,15 +134,31 @@ $b=-a$ example records the parity condition already forced by initial
 coprimality.
 
 The
-[[bugeaud_corvaja_zannier_2003_gcd_upper_bound/theorem|Bugeaud–Corvaja–Zannier theorem]]
+[[bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|Bugeaud–Corvaja–Zannier theorem]]
 is the subexponential integer-gcd background cited in the introduction.
 It does not turn the polynomial proof or a subexponential upper bound
 into an integer gcd-one result.
 
-**Bears on.** For $a=2,b=3$, Conjecture A is the infinitely-often
-coprimality subquestion of
-[[../wiki/problems/integer_sequences/E0820/_index|Problem 820]]. The paper gives related
-background for the common-divisor threshold in
-[[../wiki/problems/integer_sequences/E0770/_index|Problem 770]]. It does not settle the
-remaining estimates in either problem, and this source compilation makes
-no determination of the conjectures' current status.
+## Bears on
+
+**Bears on.** Context beside the held
+[[bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|Bugeaud–Corvaja–Zannier (2003)]]
+and [[levin_2019_gcd_vojta_blowups/_index|Levin (2019)]] cards, for the gcd
+questions on the bases 2 and 3 that the corpus meets.
+[[../wiki/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|L372's BCZ gcd door]]
+recasts G0 as an upper bound for $\gcd(\rho,2^A-3^K)$, the moving-target
+form of the Bugeaud–Corvaja–Zannier and Levin problem, and
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index|L568's periodic-conductor order lead]]
+records why the Bugeaud–Corvaja–Zannier bound, with fixed bases and one
+common exponent, does not fit its conductors. This paper sits on the other
+side of the same question: since 2 and 3 are multiplicatively independent
+and $\gcd(2-1,3-1)=1$, the case $a=2,b=3$ of
+[[ailon_2004_torsion_points_curves_common_divisors/conjecture_a|Conjecture A]]
+asks for infinitely many $k$ with $\gcd(2^k-1,3^k-1)=1$. The paper proves
+the polynomial analog,
+[[ailon_2004_torsion_points_curves_common_divisors/theorem_1|Theorem 1]],
+through the torsion-point theorem, and matrix analogs, but not the integer
+case; it supplies no integer gcd bound, fixed-target or moving-target. It
+is a possible technique, a function-field model of the integer question,
+not a consumed result; no lead or claim consumes it, and no verdict
+changes.

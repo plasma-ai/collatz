@@ -4,9 +4,8 @@ title: "Theorem (p. 82): Farey fractions of order n at index distance k are simi
 desc: |
   Erdős's 1943 theorem that there is an absolute constant c such that, for
   the Farey fractions of order n and any k with n > ck, the fractions at
-  index distance k are similarly ordered, the linear lower bound for the
-  function f(n) of Problem 1005 that erdosproblems.com credits to this note; its
-  proof prints the thresholds n > 192k and n > 400k.
+  index distance k are similarly ordered; its proof prints the thresholds
+  n > 192k and n > 400k.
 created: 2026-09-18T16:00:00Z
 updated: 2026-10-08T14:49:48Z
 ---
@@ -30,12 +29,11 @@ under $n>192k$ in Case I ($a_x/b_x<1/6$, p. 83, where the last step is
 printed "for $k\geqslant3$") and under $n>400k$ in Case II
 ($a_x/b_x\ge1/6$, p. 84). The proof does not treat $k\le2$ separately; for
 $k\ge3$ the printed thresholds give the theorem with $c=400$, which is the
-constant $1/400$ van Doorn's 2025 paper reads from it. In the notation of
-Problem 1005, where $f(n)$ is the largest integer such that every pair at
-index distance at most $f(n)$ is similarly ordered, the theorem gives
-$f(n)\ge n/c-1$ (every $k<n/c$ is covered). Erdős adds (p. 84): "I have
-not been able to find the best possible value for the constant $c$ in the
-above result."
+constant $1/400$ van Doorn's 2025 paper reads from it. Writing $f(n)$ for
+the largest integer such that every pair at index distance at most $f(n)$ is
+similarly ordered, the theorem gives $f(n)\ge n/c-1$ (every $k<n/c$ is
+covered). Erdős adds (p. 84): "I have not been able to find the best possible
+value for the constant $c$ in the above result."
 
 **Source.** P. Erdős, *A note on Farey series*, Quart. J. Math. Oxford Ser.
 14 (1943), 82--85; the Theorem on printed p. 82 (PDF p. 1 of the
@@ -76,10 +74,7 @@ Self-contained otherwise.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E1005/_index|Problem 1005]]: the linear lower
-  bound $f(n)\gg n$ that erdosproblems.com credits to this note, with the
-  constant $1/400$ that van Doorn's 2025 paper reads from the proof; van Doorn's
-  paper gives the lower bound $f(n)\ge(\frac1{12}-o(1))n$ and Cipollini's 2026
-  preprint $f(n)\ge(\frac14-o(1))n$. The problem asks whether
-  $f(n)=(c+o(1))n$ for a constant $c>0$; Erdős writes (p. 84) that he could
-  not find the best possible value of the constant $c$ in his theorem.
+Weak Farey-sequence context for the open cycle statement
+[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]],
+as the [[erdos_1943_note_farey_series/_index|source digest]] explains; no claim
+consumes it.

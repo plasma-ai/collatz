@@ -55,10 +55,3 @@ is even, which is part of
 
 [[voight_2021_quaternion_algebras_over_global_fields/main_theorem_14_6_1|Main Theorem 14.6.1]];
 Lemma 14.5.3 (p. 230).
-
-## Bears on
-
-The corollary bears on no Erdős problem directly. The corpus's
-[[../wiki/problems/diophantine_problems/E0940/_index|Problem 940]] research
-uses only the rational case,
-[[voight_2021_quaternion_algebras_over_global_fields/proposition_14_2_1|Proposition 14.2.1]].

@@ -4,8 +4,7 @@ title: "Inequality (8): the least integer not dividing C(2n,n) lies between exp(
 desc: |
   The paper's unproved assertion that A(n), the least integer not dividing
   C(2n,n), satisfies exp((log n)^{1/2-epsilon}) < A(n) <
-  exp((log n)^{1/2+epsilon}) outside a set of density 0; the source of
-  Problem 731.
+  exp((log n)^{1/2+epsilon}) outside a set of density 0.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -49,10 +48,3 @@ None in the paper.
 ## Dependencies
 
 None stated.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0731/_index|Problem 731]]: the
-  problem asks for a reasonable $f$ with $A(n)\sim f(n)$ for almost all
-  $n$, the asymptotic formula the paper says "seems hard". (8) locates
-  $A(n)$ only up to the exponent $1/2\pm\epsilon$ and gives no such $f$.

@@ -67,7 +67,3 @@ $\delta(C_0)>0$.
 
 [[filaseta_2007_sieving_large_integers_covering_systems_congruences/lemma_3_4|Lemma 3.4]],
 Lemmas 4.1 and 4.2.
-
-## Bears on
-
-No problem page cites it.

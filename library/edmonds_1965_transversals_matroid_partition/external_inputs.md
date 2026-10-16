@@ -26,9 +26,8 @@ Section 2, printed pp. 148–149, uses:
 - **König's theorem.** In a finite bipartite graph, the maximum
   cardinality of a matching equals the minimum cardinality of
   a vertex cover. A complete proof as a specialization of odd-set
-  matching duality is compiled in
-  [[extremal_graph_theory/edmonds_1965_paths_trees_flowers/corollary_5_9|Edmonds (1965), Section 5.9]].
-  It remains an external input to the present source.
+  matching duality is in Edmonds (1965), *Paths, Trees and Flowers*,
+  Section 5.9. It remains an external input to the present source.
 
 These are the inputs to
 [[edmonds_1965_transversals_matroid_partition/hall_partition|the Hall/König comparison]]. König's theorem
@@ -80,10 +79,9 @@ matching and explicitly distinguishes it from the existence
 version attributed to [7]. The target paper's local strengthening
 and all lifting arguments are written in
 [[edmonds_1965_transversals_matroid_partition/matching_transversal|the matching-to-transversal proof]].
-The original [7] proof is compiled separately in
-[[extremal_graph_theory/edmonds_1965_paths_trees_flowers/theorem_6_2|Edmonds's Theorem 6.2]] and the resulting
-[[extremal_graph_theory/edmonds_1965_paths_trees_flowers/matching_decomposition|matching-decomposition interface]].
-Those pages prove the stronger all-maximum and arbitrary-exposure
+The original [7] proof is Edmonds's Theorem 6.2 in *Paths, Trees
+and Flowers* and the matching-decomposition interface that follows
+from it, which give the stronger all-maximum and arbitrary-exposure
 claims. They remain external dependencies of this source unit and
 are not counted as same-paper proofs here.
 

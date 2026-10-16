@@ -1,14 +1,19 @@
 ---
 name: tao_2019_structure_correlations_multiplicative_functions_at_almost
+title: "Tao–Teräväinen (2019): The structure of correlations of multiplicative functions at almost all scales"
 desc: |
   Establishes the Chowla conjecture for odd orders and for pairs at almost all
   scales, via a structure theorem for unweighted multiplicative correlations.
+  Context for the divergence lead on Tao's entropy decrement, which names the
+  authors' earlier logarithmically averaged paper; not a consumed result.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T17:41:31Z
 ---
 
-# tao_2019_structure_correlations_multiplicative_functions_at_almost
+# Tao–Teräväinen (2019): The structure of correlations of multiplicative functions at almost all scales
 
 [[_index|..]]
 
@@ -87,9 +92,9 @@ largest prime factors of consecutive integers: the proportion of n <= X with
 P^+(n) < P^+(n+1) tends to 1/2 as X runs through all scales outside a set of
 logarithmic density zero (Teräväinen 2018, Theorem 1.6, had it for logarithmic averages, with no
 exceptional scales); the paper sketches its proof in Remark 3.3 (pp. 36-37).
-Problem 371 asks for this density with no exceptional scales, which the paper
-records as an old conjecture from the Erdős-Turán correspondence; Corollary
-1.16 proves it outside the exceptional scales only.
+The paper records the density with no exceptional scales as an old conjecture
+from the Erdős-Turán correspondence; Corollary 1.16 proves it outside the
+exceptional scales only.
 
 Source: <https://arxiv.org/abs/1809.02518v2>.
 
@@ -101,14 +106,6 @@ proofs of Theorems 1.7, 1.17 and 1.19 were not checked, and Corollary 1.16
 has only the paper's sketch, its details left to the reader. Theorems 1.5
 and 1.6 are quoted from the authors' earlier paper and get no pages here.
 Nothing here is independently reviewed.
-
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0371/_index|#371]]:
-[[tao_2019_structure_correlations_multiplicative_functions_at_almost/corollary_1_16|Corollary 1.16]] (p. 9) gives the proportion $1/2$ of
-$n\le X$ with $P^+(n)<P^+(n+1)$ along all $X$ outside a set of logarithmic
-density zero, not along all $X$, so it does not by itself give the natural
-density the problem asks for; the paper records the statement with no
-exceptional scales as an old conjecture from the Erdős-Turán
-correspondence and leaves it open.
 
 **Results.**
 
@@ -135,3 +132,31 @@ correspondence and leaves it open.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context for a divergence lead, not a consumed result.
+[[../wiki/research/g2_divergence/div/corset_pivot_enemy_form_l534/leads/tao_entropy_decrement/_index|The tao_entropy_decrement lead]]
+proposes adapting Tao's entropy decrement argument, a cross-scale
+mutual-information ledger that forces sparse scales of near-independence, into
+an entry-sparsity bound for a single divergent orbit, and asks for a card on
+Tao's 2016 paper on logarithmically averaged two-point correlations and on the
+authors' Duke refinement of it. This paper is neither: it quotes a
+logarithmically averaged structure theorem from the authors' earlier work as
+Theorem 1.6, without proof, and extends it to unweighted correlations at
+almost all scales. The key input of
+[[tao_2019_structure_correlations_multiplicative_functions_at_almost/theorem_1_7|Theorem 1.7]],
+as the paper describes it, is an unweighted form of the entropy decrement
+argument (Proposition 2.3, approximate isotopy), which compares the
+correlation at scale X with the one at scale X/p, shifts multiplied by p, for
+most primes p; the paper also says the argument becomes much stronger under
+the few-sign-patterns hypothesis of
+[[tao_2019_structure_correlations_multiplicative_functions_at_almost/theorem_1_17|Theorem 1.17]].
+These proofs were not checked here. The comparison along primes is the
+multiplicative transport the lead's fence says Collatz orbit data lacks, and
+the conclusions hold outside a set of scales of logarithmic density zero, the
+ordinary-average shape that the lead's release-manuscript note contrasts with
+cancellation at every scale. The paper thus shows an unweighted variant of the
+mechanism the lead would adapt; it supplies no input the lead can consume. It
+is a different paper from the almost-all-orbits paper of
+[[tao_2019_almost_all_orbits/_index|Tao (2019)]].

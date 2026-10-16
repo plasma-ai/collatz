@@ -75,11 +75,6 @@ edition read is named on the [[erdos_1949_uniform_distribution_modulo_1_lacunary
 
 ## Bears on
 
-- [[../wiki/problems/discrepancy/E0992/_index|Problem 992]]: for a lacunary
-  integer sequence $x_n$ (one with $x_{n+1}\ge(1+\delta)x_n$), Theorem 1
-  gives, for almost all $\alpha$, a count discrepancy
-  $o\bigl(N^{1/2}(\log N)^{3/2}(\log\log N)^{1/2}\omega(N)\bigr)$ for every
-  positive increasing $\omega\to\infty$. This covers only lacunary sequences
-  and is weaker than both bounds the problem asks about, so it answers
-  neither question. The paper does not mention the problem, and the
-  problem's reference [ErKo49] is a different 1949 Erdős–Koksma paper.
+- [[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]:
+  context only, through the case $\lambda_n=(3/2)^n$; the source card states
+  the tie.

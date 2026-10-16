@@ -1,14 +1,20 @@
 ---
 name: li_2026_square_annular_dynamics_coalescence_frontiers_n
+title: "Li (2026): Square-annular dynamics and coalescence frontiers for n + τ(n)"
 desc: |
-  Recasts the Erdos-Graham coalescence question for iterates of n plus the
-  divisor count as synchronization of finite square-annular transfer maps.
+  For T(n) = n + tau(n), recasts the Erdős-Graham question whether all orbits
+  meet as connectedness of the graph joining n to T(n) and as synchronization
+  of finite transfer maps on the annuli [k^2, (k+1)^2); bounds the components
+  meeting [1, X] by log X + 2 gamma + o(1). Context, by analogy, for the
+  connectivity of the Collatz map's functional graph and its backward tree.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T16:43:12Z
 ---
 
-# li_2026_square_annular_dynamics_coalescence_frontiers_n
+# Li (2026): Square-annular dynamics and coalescence frontiers for n + τ(n)
 
 [[_index|..]]
 
@@ -108,20 +114,10 @@ conditional on H_ST together with an unproved quadratic Euler-product
 mean-value hypothesis H_QE. It also proves that every orbit has arbitrarily
 large divisor jumps and that two non-coalescing orbits have unbounded race
 gaps, and gives a conditional square-gated two-branch criterion. The paper
-explicitly claims no proof of the full problem. Its question is Problem 414's
-question about coalescence of iterates of n + tau(n), so it supplies
-structural reformulations and quantitative obstruction bounds rather than a
-resolution.
+explicitly claims no proof of the full problem. It supplies structural
+reformulations and quantitative obstruction bounds rather than a resolution.
 
 Source: <https://arxiv.org/abs/2606.17926v1>.
-
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0414/_index|#414]]: the
-paper restates the problem as connectedness of the graph joining n to T(n)
-(Lemma 2.1, p. 4) and, equivalently, as synchronization of the annular
-transfer maps (Theorem 4.4, p. 7); it proves bounds on the number of
-components seen below X and on the exit sets, and sufficient conditions for a
-positive answer (Corollary 5.10, p. 10; Theorem 12.2, p. 35) whose hypotheses
-it does not prove. It leaves the problem open.
 
 **Results.** Labels and pages are those of v1.
 
@@ -161,3 +157,26 @@ it does not prove. It leaves the problem open.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The paper's graph frame fits the Collatz map C as well. The paper
+restates its question as connectedness of the graph joining n to T(n), whose
+components are the classes of starts with a common iterate (Lemma 2.1, p. 4),
+and, equivalently, as synchronization of the annular transfer maps (Theorem
+4.4, p. 7). For the graph joining n to C(n) the same reading makes the Collatz
+conjecture the statement that the graph is connected: its component through 1
+is the ancestry set Anc(1) that
+[[../wiki/theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]]
+describes, every other component would lie in the bad set of
+[[../wiki/theory/g2_divergence/b1/L9_bad_set_structure/_index|L9]], and
+[[../wiki/theory/g2_divergence/c1/_index|the exact backward tree family (c1)]]
+works the cover question from the preimages of 1. The source is context and a
+possible technique, not a consumed result. T(n) > n, so the orbits of T have
+no cycles and all tend to infinity, and the transfer maps follow orbits that
+climb through every annulus in turn; Collatz orbits fall as well as rise, so
+none of the paper's bounds applies to C as stated. The paper proves bounds on
+the number of components seen below X and on the exit sets, and sufficient
+conditions for connectedness (Corollary 5.10, p. 10; Theorem 12.2, p. 35)
+whose hypotheses it does not prove; it leaves its own question open. No lead
+consumes it.

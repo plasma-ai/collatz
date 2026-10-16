@@ -79,9 +79,4 @@ tail.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0408/_index|Problem 408]]: under
-  $B_\epsilon$ for an acceptable $\epsilon(x)$, a hypothesis the paper does not prove,
-  $f(n)/\log n\to\alpha$ on a set of asymptotic density $1$, which answers the
-  problem's first two questions yes in the normal-order sense. The theorem says
-  nothing about the third question, on the largest prime factor of
-  $\varphi_k(n)$ at $k=\log\log n$.
+No problem page of this corpus.

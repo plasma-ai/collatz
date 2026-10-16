@@ -1,15 +1,20 @@
 ---
 name: duverney_1993_proprietes_arithmetiques_serie_fonctions_theta
+title: "Duverney (1993): Propriétés arithmétiques d'une série liée aux fonctions thêta"
 desc: |
   Proves that the theta-type series of q to the minus n squared is not
   quadratic for integer q of absolute value at least 2, using an
-  irrationality criterion by partial sums that Duverney 1995 reuses.
+  irrationality criterion by partial sums that Duverney 1995 reuses. Context
+  for the corpus's Tschakaloff leads: the series is a Tschakaloff value, but
+  the criterion needs an integer base at the archimedean place.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-17T07:45:00Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# duverney_1993_proprietes_arithmetiques_serie_fonctions_theta
+# Duverney (1993): Propriétés arithmétiques d'une série liée aux fonctions thêta
 
 [[_index|..]]
 
@@ -51,9 +56,8 @@ stated.
   $\sum_{n\ge1}(-1)^n/(q^n+r)\notin\mathbb Q$ for rational $r\ne-q^n$, and
   the relation $2x_q=1+\theta_3(0,\log q/(i\pi))$ (3). Page 176 also records
   Erdős's conjecture (the paper's [7]) that $\sum_k q^{-n_k}$ is not
-  quadratic whenever $n_k>ck^2$. No erdosproblems.com page is identified for
-  $x_q$ here; the transcendence of $\theta_3(q)$ for algebraic $q$ later
-  followed from Nesterenko's 1996 theorem (Corollaire 4 of
+  quadratic whenever $n_k>ck^2$. The transcendence of $\theta_3(q)$ for
+  algebraic $q$ later followed from Nesterenko's 1996 theorem (Corollaire 4 of
   [[waldschmidt_1997_nature_arithmetique_valeurs_fonctions_modulaires/_index|Waldschmidt's exposé]]).
 - [[duverney_1993_proprietes_arithmetiques_serie_fonctions_theta/theoreme_2|Théorème 2]]
   (p. 176; proof in section 2, p. 178): the irrationality criterion by
@@ -78,6 +82,23 @@ and its half-page proof read and summarized. Théorème 1 and sections 3--5
 were not read beyond the statements above. Nothing here is independently
 reviewed.
 
-**Bears on.** [[../wiki/problems/irrationality/E0250/_index|#250]], as the criterion
-consumed by the Lemme of Duverney 1995, whose Théorème settles the problem;
-the paper itself proves nothing about the problem's series.
+## Bears on
+
+**Bears on.** Context for the corpus's Tschakaloff leads, not a consumed
+result. In the corpus's notation $T_q(z)=\sum_{n\ge0}z^nq^{-n(n-1)/2}$ (the
+series of
+[[tschakaloff_1919_arithmetic_properties_theta_series/_index|Tschakaloff (1919)]]),
+the series of Théorème 1 is a Tschakaloff value, $x_q=T_{q^2}(1/q)$, since
+$q^{-n^2}=q^{-n}(q^2)^{-n(n-1)/2}$. Tschakaloff values at rational moduli
+with a power of $2$ in the denominator, read $2$-adically, are the objects of
+[[../wiki/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|the qdiff_tschakaloff_transposition lead]]
+on [[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601]] and of
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the tschakaloff_ramp_seed_irrationality lead]]
+on [[../wiki/theory/spine_potential/L527_g1_tower_kill/_index|L527]].
+[[duverney_1993_proprietes_arithmetiques_serie_fonctions_theta/theoreme_2|Théorème 2]]
+needs an integer base $q$ with $|q|\ge2$ and works at the archimedean place,
+and the ramp-seed lead's S-unit wall lists every integer-base print among the
+instruments unusable on any theta ray inside L601's divergence condition
+DIV\* on parity words. So the criterion cannot decide those values; what the
+paper could supply is the partial-sum method on a theta-type series, and
+Théorème 1's proof was not read here.

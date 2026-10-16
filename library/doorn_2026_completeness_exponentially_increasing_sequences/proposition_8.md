@@ -52,9 +52,3 @@ $\alpha\le1.1$ it uses $\alpha\ge1.015$ by
 ## Dependencies
 
 [[doorn_2026_completeness_exponentially_increasing_sequences/lemma_5|Lemma 5]], [[doorn_2026_completeness_exponentially_increasing_sequences/proposition_7|Proposition 7]], [[doorn_2026_completeness_exponentially_increasing_sequences/proposition_9|Proposition 9]], and the published search data.
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0349/_index|Problem 349]]: every pair in the four stated boxes gives a complete sequence, on
-  the strength of the computer search; the search data were not checked
-  here.

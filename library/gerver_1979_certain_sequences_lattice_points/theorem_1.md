@@ -82,9 +82,8 @@ points on one lattice line once $N$ meets the stated bound.
 
 ## Bears on
 
-- [[../wiki/problems/discrete_geometry/E0193/_index|Problem 193]]: the
-  problem asks about infinite walks in $\mathbb{Z}^3$. Theorem 1 is the
-  planar case, where a long enough walk with lattice steps always has $K$
-  collinear points; it does not address three dimensions, which the paper
-  treats in
-  [[gerver_1979_certain_sequences_lattice_points/theorem_2|Theorem 2]].
+- [[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346]] and
+  [[../wiki/theory/g0_cycles/L367_rc0_statement/_index|L367]]: context at one
+  remove, through the planar reading of binary parity words that the
+  [[gerver_1979_certain_sequences_lattice_points/_index|source card]]
+  describes.

@@ -1,15 +1,20 @@
 ---
 name: menon_2026_two_questions_g_harmonic_tuples
-title: "Two Questions on $G$-harmonic Tuples"
+title: "Menon (2026): Two questions on G-harmonic tuples"
 desc: |
-  Gives an explicit non-integer-harmonic coset partition of A5, with repeated
-  indices, and rules out a proposed five-subgroup counterexample pattern.
+  Shows that (6,6,6,10,15) is A5-harmonic but not Z-harmonic, extends its
+  five disjoint cosets to a coset partition of A5 with repeated indices, and
+  rules out the five-subgroup pattern proposed by Margolis and Schnabel.
+  Residue-class partition context, on the Herzog–Schönheim line, for the
+  class-transposition problems.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-18T02:00:29Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# Two Questions on $G$-harmonic Tuples
+# Menon (2026): Two questions on G-harmonic tuples
 
 [[_index|..]]
 
@@ -138,21 +143,20 @@ and checks that the union equals `Set(Elements(G))`. The appendix warns that
 GAP composes permutations left-to-right: its set $\{ug:u\in H\}$ represents
 the displayed left coset $gH$.
 
-## Relation to Problem 274
+## Relation to the Herzog--Schönheim conjecture
 
-Corollary 3.2 is the closest near-counterexample here to
-[[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: unlike the partial family in
-Theorem 3.1, it is a genuine exact coset partition, and unlike an integer
-covering-system model, its index tuple is not $\mathbb Z$-harmonic. It still
-does **not** answer Problem 274. Each index occurs three times, so the
-partition has only three coset sizes, each repeated; Problem 274 asks for a
-nontrivial exact covering whose cosets have different sizes, equivalently the
-distinct-index case addressed by the Herzog--Schönheim conjecture. Theorem
+Corollary 3.2 is the closest near-counterexample here to the
+Herzog--Schönheim conjecture: unlike the partial family in Theorem 3.1, it is
+a genuine exact coset partition, and unlike an integer covering-system model,
+its index tuple is not $\mathbb Z$-harmonic. It still does **not** contradict
+the conjecture. Each index occurs three times, so the partition has only
+three coset sizes, each repeated; the conjecture concerns partitions whose
+indices are pairwise distinct (Section 6), the distinct-index case. Theorem
 3.1 itself covers only $40/60=2/3$ of $A_5$, and Theorem 4.2 excludes only its
 stated pairwise-coprime $(3r_1,3r_2,6r_3,6r_4,6r_5)$ pattern. None of these
 facts rules out or constructs an arbitrary distinct-index partition.
 
-Ideas that transfer to work on Problem 274 are:
+Ideas that transfer to work on the distinct-index case are:
 
 - pass any finite family of finite-index subgroups to the finite quotient by
   the intersection of their cores; indices, subgroup intersections, and coset
@@ -195,6 +199,21 @@ in GAP and independently reproduce the `L5` and `L9` intersection and coverage
 checks. Theorem 4.2's argument likewise still needs independent mathematical
 review.
 
-**Bears on.** The exact-partition construction is qualified near-counterexample
-context for [[../wiki/problems/covering_systems/E0274/_index|Problem 274]], not a resolution
-of it.
+## Bears on
+
+**Bears on.** Part (a) of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+asks whether it is decidable that an element of CT(Z) permutes a nontrivial
+partition of Z into residue classes. Such a partition is a coset partition of
+the group Z, and the moduli of pairwise disjoint residue classes form a
+$\mathbb Z$-harmonic tuple in this paper's sense; Lemma 2.1 is an elementary
+test that excludes some tuples of moduli for pairwise disjoint residue
+classes, and Theorem 3.1 shows that disjoint cosets in a finite group can
+realize index patterns that residue classes cannot. The paper answers
+negatively Ginosar's question, recorded as Question 1 by
+[[margolis_2019_herzog_schonheim_conjecture_small_groups/_index|Margolis and Schnabel (2019)]],
+whose Theorem B answers it positively for tuples of length at most four;
+Theorem 3.1 shows that bound sharp. It is residue-class partition context and
+a possible source of modulus tests, not a consumed result: it says nothing
+about class transpositions, permutations of Z, cycles or decidability, and its
+main constructions live in $A_5$.

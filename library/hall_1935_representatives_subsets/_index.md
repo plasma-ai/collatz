@@ -1,12 +1,16 @@
 ---
 name: hall_1935_representatives_subsets
 title: "Hall (1935): On representatives of subsets"
-desc: >
+desc: |
   Reconstructs Hall's finite distinct-representative theorem by exchange
   reachability, with the partition and equal finite block consequences.
+  Finite-index context for the matching input behind the Tarski alternative
+  that the amenability leads on G_T and CT(Z) use.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-05T16:10:16Z
-updated: 2026-10-08T18:12:17Z
+updated: 2026-10-16T00:44:01Z
 ---
 
 # Hall (1935): On representatives of subsets
@@ -20,6 +24,8 @@ updated: 2026-10-08T18:12:17Z
 [[hall_1935_representatives_subsets/konig_equal_blocks|konig_equal_blocks]]: Counts the neighbors of equally sized finite blocks to obtain one representative set common to two partitions.
 
 [[hall_1935_representatives_subsets/lemma_p27|lemma_p27]]: Proves that elements occurring in every representative range form a tight union, using simple exchange chains and finite counting.
+
+[[hall_1935_representatives_subsets/source_record.json|source_record.json]]: ...
 
 [[hall_1935_representatives_subsets/theorem_1|theorem_1]]: Proves Hall's union criterion by the original forced-intersection induction, including repeated sets, infinite sets and empty families.
 
@@ -118,17 +124,29 @@ claimed here. No formal-source audit or local Lean build is asserted.
 ## Existing applications
 
 The ordinary finite Hall interface is used in the
-[[adamczewski_2026_erdos126/two_copy_matching|two-copy matching argument for Problem 126]]
+[[adamczewski_2026_erdos126/two_copy_matching|two-copy matching argument of Adamczewski (2026)]]
 and in the replicated-family step of
 [[edmonds_1965_transversals_matroid_partition/hall_partition|Edmonds–Fulkerson's transversal partition argument]].
 The application proofs remain at those sources. The latter's separate
 König min–max input is not discharged by this compilation.
 
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0126/_index|Problem 126]]:
-[[hall_1935_representatives_subsets/theorem_1|Theorem 1]] is the
-finite distinct-representative theorem that the two-copy matching argument
-for that problem cites for its Hall step. Hall's paper does not mention the
-problem, and this card makes no problem-status claim.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect. The
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|Tarski-side lead]]
+asks where G_T = <a, b, c> sits on the amenable-or-paradoxical line, with F_2
+inside CT_{2,3}(Z) and an amenable affine shadow as the known poles, and the
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/banach_tarski_gating_protocol/_index|Banach-Tarski gating protocol]]
+runs that verdict as a filter before its expensive builds. The Tarski
+alternative behind both is carded as
+[[ceccherini_grigorchuk_delaharpe_1999_amenability/theorem_7|Theorem 7 of Ceccherini-Silberstein, Grigorchuk and de la Harpe]],
+which that paper derives through its Hall–Rado theorem (Theorem 35, unread in
+the library). [[hall_1935_representatives_subsets/theorem_1|Theorem 1]] here is
+Hall's finite distinct-representative theorem. The paper proves no theorem for
+infinitely many indices (its families always have finitely many indices, and no
+arbitrary-index theorem of Marshall Hall (1948) is included), so it does not
+supply that matching input, and it says nothing about amenability, paradoxical
+decompositions or G_T; it is context, not a consumed result.

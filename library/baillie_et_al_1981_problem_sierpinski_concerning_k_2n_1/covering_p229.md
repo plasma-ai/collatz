@@ -72,12 +72,3 @@ same way over one period of the exponent, $24$ and $36$ respectively.
 ## Dependencies
 
 None within the paper.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]: the paper
-  does not mention the problem. Items 2 to 4 give odd $m$ with a finite
-  covering set in the problem's sense: the covered exponent classes are all
-  residue classes, so the exponent $0$ that the problem includes is covered
-  too. These are Sierpiński numbers of the kind the problem sets aside; they
-  are not the examples it asks for.

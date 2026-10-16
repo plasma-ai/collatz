@@ -2,9 +2,7 @@
 name: dusart_2010_estimates_some_functions_over_primes_without_r_h/proposition_6_8
 title: "Proposition 6.8 (p. 8): for x >= 396738 there is a prime p with x < p <= x(1 + 1/(25 ln^2 x))"
 desc: |
-  Dusart's explicit short interval containing a prime, valid from x = 396738,
-  and the partial range of Problem 699 that it settles through a
-  factorial-valuation argument.
+  Dusart's explicit short interval containing a prime, valid from x = 396738.
 created: 2026-10-08T15:57:59Z
 updated: 2026-10-08T15:57:59Z
 ---
@@ -63,12 +61,7 @@ threshold is lowered from $3.8\cdot10^6$ to the stated $396\,738$.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: let
-  $1\le i<j\le n/2$. A prime $p$ in $(n-i,n]$ satisfies $p>n-i>n/2\ge j>i$
-  and $p>n-j$, so it divides $n!$ exactly once and none of $i!$, $(n-i)!$,
-  $j!$, $(n-j)!$; hence $p\ge i$ and $p$ divides both $\binom ni$ and
-  $\binom nj$ (a deduction of this page, not of the paper). The proposition
-  with $x=n-i$ supplies such a prime whenever $n-i\ge396\,738$ and
-  $i\ge(n-i)/(25\ln^2(n-i))$, so the problem's question has answer yes for
-  those pairs. It gives nothing when either condition fails, and it
-  does not settle the problem.
+- [[../wiki/theory/g0_cycles/_index|The cycle area]]: a possible source of
+  explicit constants for its prime counts, as the
+  [[dusart_2010_estimates_some_functions_over_primes_without_r_h/_index|source card]]
+  explains; not consumed.

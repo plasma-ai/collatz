@@ -1,14 +1,18 @@
 ---
 name: filaseta_2024_covering_systems_sum_reciprocals_moduli_close
+title: "Filaseta–Kalogirou (2024): Covering systems with the sum of the reciprocals of the moduli close to 1"
 desc: |
   Proves that a finite distinct covering system with minimum modulus above four
-  has reciprocal modulus sum bounded away from one.
+  has reciprocal modulus sum bounded away from one. A possible technique for
+  the cover-density trade-off of the non-lift congruence cover on L568.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T16:39:21Z
 ---
 
-# filaseta_2024_covering_systems_sum_reciprocals_moduli_close
+# Filaseta–Kalogirou (2024): Covering systems with the sum of the reciprocals of the moduli close to 1
 
 [[_index|..]]
 
@@ -56,18 +60,28 @@ Source: <https://arxiv.org/abs/2407.15280v1>.
 and the remarks on pp. 2-3; the reduction in Section 3 (pp. 6-12) was read for
 its structure, and Lemmas 1 to 4 and their proofs (pp. 6-26) were not checked.
 
-**Bears on.**
-
-- [[../wiki/problems/covering_systems/E0273/_index|Problem 273]]: a necessary
-  condition, not an answer. A distinct covering system with all moduli of the
-  form p-1, p >= 5, that avoids the modulus 4 has reciprocal sum at least
-  1+exp(-3.363054*10^21) by Theorem 1; one that uses the modulus 4 gets the
-  same bound when Delta >= 1/12 by the remark on p. 3 and the bound of Theorem
-  2 when 0 < Delta < 1/12, and nothing when Delta = 0. A July 2026 research
-  note recorded as claimed on
-  [[../wiki/problems/covering_systems/E0273/claims/2026_07_11_ideal_ombrer|its claim page]]
-  derives a bound of this size for all such covering systems from the paper's
-  framework; that derivation is the note's own.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result, for the
+cover-density trade-off of
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|the non-lift congruence cover on L568]].
+That route licenses anchors by residue classes modulo a certified divisor $m$
+of the period, with classes covering $\mathbb Z/m$, and notes that
+sub-covering designs trade density for width: a class set hitting every
+length-$W$ cyclic pattern serves all $W$-windows at density
+$|\text{classes}|/m$. The paper prices covers of another kind. A finite
+covering system with distinct moduli, all above $4$, has reciprocal modulus
+sum at least $1+\exp(-3.363054\cdot10^{21})$ (Theorem 1), so its classes
+overcount the integers by at least that density, and Theorem 2 gives a bound
+depending on the density $\Delta$ left uncovered by the $3$-smooth moduli.
+The route's recorded covers use one modulus per rung and partition the period
+at multiplicity one, where the reciprocal sum is exactly $1$ and the
+distinct-moduli hypothesis fails, so neither theorem applies to them. The
+theorems would bear on a cover built from distinct moduli, and the distortion
+method of
+[[balister_2018_erdos_covering_problem_density_uncovered_set/_index|Balister, Bollobás, Morris, Sahasrabudhe and Tiba]]
+that the proofs use is the technique on offer. No lead or claim consumes the
+paper.

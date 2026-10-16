@@ -59,14 +59,7 @@ $\sum_{s=1}^{k-1}1/n_s\ge1$, and adding $1/n_k>0$ gives a total above 1.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0947/_index|Problem 947]]: the
-  problem, as read there, asserts that no family of at least two congruence
-  classes with distinct moduli partitions the integers. Such a family has
-  all moduli at least 2 and is an exact 1-cover, so by the paper's (3) its
-  reciprocal moduli sum to exactly 1, while Erdős's statement that the
-  remark extends gives a sum above 1 for every 1-cover with distinct moduli
-  above 1. The two together exclude such a partition (an observation of
-  this page; the paper does not mention exact covers with distinct moduli),
-  but the step through Remark 2 rests on the inequality cited from the 1996
-  paper. The problem's standing derives from its own claim page, which
-  credits the theorem to Mirsky and Newman and to Davenport and Rado.
+Context for
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's non-lift congruence-cover route]],
+not a consumed result, as the
+[[sun_1999_covering_multiplicity/_index|source card]] says.

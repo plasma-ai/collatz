@@ -68,12 +68,8 @@ of the paper (pp. 285--286), including its approximation bound (3.3).
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0243/_index|Problem 243]]: with every
-  $a_n=1$, the corollary decides the problem for each sequence whose
-  relative errors $u_{n+1}/u_n^2-1$ form a convergent series; such a
-  sequence satisfies the problem's hypothesis $u_{n+1}/u_n^2\to1$, and its
-  reciprocal sum is rational exactly when the problem's recurrence holds
-  eventually. The corollary says nothing about sequences whose relative
-  error tends to $0$ without forming a convergent series. The problem's
-  [[../wiki/problems/irrationality/E0243/claims/2001_01_01_duverney|claim page for this corollary]]
-  records it.
+Context only for the g1 tower's Mahler line on the
+[[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601]] tape seed,
+as the
+[[duverney_2001_irrationality_fast_converging_series_rational_numbers/_index|source card]]
+records.

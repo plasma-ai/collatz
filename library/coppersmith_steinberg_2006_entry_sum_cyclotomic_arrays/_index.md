@@ -1,14 +1,20 @@
 ---
 name: coppersmith_steinberg_2006_entry_sum_cyclotomic_arrays
-title: "On the Entry Sum of Cyclotomic Arrays"
+title: "Coppersmith and Steinberger (2006): On the Entry Sum of Cyclotomic Arrays"
 desc: |
-  A focused E0774 digest with a complete local Markdown reading copy.
+  Proves that the entry sum of a nonnegative integer cyclotomic array is a
+  nonnegative integer combination of its side lengths, recovering the
+  Lam-Leung restriction on the weight of a vanishing sum of roots of unity
+  with nonnegative coefficients. Characteristic-0 vanishing-sum context for
+  the cycle closure congruence.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-18T02:43:17Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T20:53:40Z
 ---
 
-# On the Entry Sum of Cyclotomic Arrays
+# Coppersmith and Steinberger (2006): On the Entry Sum of Cyclotomic Arrays
 
 [[_index|..]]
 
@@ -39,11 +45,19 @@ nonnegative arrays of dimension three or more need not be positive sums of
 fibers, and that minimal ones can have entries superpolynomially large compared
 to the volume of the array (citing its reference [9]).
 
-This supplies numerical obstructions for positive relations in a
-prime-coordinate construction and warns against assuming a fiber
-decomposition.  E0774 needs signed \(\{0,\pm1\}\) relations, so entry-sum
-arithmetic alone is insufficient; apply it only after separating a signed
-relation into positive and negative sides and tracking the loss of information.
+## Bears on
 
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0774/_index|E0774]].
+**Bears on.** Indirect. The
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/no_conjugation_wall/_index|no-conjugation wall]]
+of the cycle program asks what closes m-term vanishing sums in (Z/Delta)^x at
+unknown factorization, and records that the classical characteristic-0 closers,
+Mann's theorem and Conway-Jones among them, each use Galois conjugation at a
+load-bearing step; the
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/staircase_descent_theorem/_index|staircase-descent lead]]
+names the Mann/Conway-Jones/Lam-Leung/Dvornicich-Zannier classification as
+cyclotomic machinery at small length, against a staircase demand of length about
+2·10^20. This paper proves the Lam-Leung weight restriction (Theorem 3) through
+the entry-sum theorem for cyclotomic arrays (Theorem 1). It treats vanishing
+sums of complex roots of unity with nonnegative coefficients, not sums of
+{2,3}-units modulo Delta, and it says nothing about the cycle closure; it is
+vanishing-sum context at one remove from those relations, not a consumed result.

@@ -63,4 +63,8 @@ Lemma 2.1 of the same paper.
 
 ## Bears on
 
-No erdosproblems.com problem directly.
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/sparse_twist_minimal_fold/_index|The L527 lead sparse_twist_minimal_fold]]:
+  a possible technique for its sparsely twisted ramp series, not a consumed
+  result; the
+  [[hancl_2010_irrationality_factorial_series_ii/_index|source card]] states
+  the fit and its limits.

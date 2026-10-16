@@ -60,7 +60,6 @@ modulus.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0002/_index|Problem 2]], through the case $j=1$.
-- [[../wiki/problems/covering_systems/E1188/_index|Problem 1188]], by constraining the ordered
-  moduli in every minimal distinct cover, without estimating the number
-  $F(x)$ of such systems.
+- [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|The non-lift congruence-cover route of L568]]:
+  a possible technique source for cover designs that mix moduli, not a
+  consumed result, as the source card says.

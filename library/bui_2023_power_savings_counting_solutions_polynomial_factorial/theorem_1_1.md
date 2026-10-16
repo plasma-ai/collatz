@@ -90,11 +90,7 @@ literature (p. 3).
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0393/_index|Problem 393]]: if
-  $f(n)=m$, then $n!=P_S(a)$ for some $a\ge1$ and one of the finitely many
-  polynomials $P_S(X)=\prod_{s\in S}(X+s)$, $S\subseteq\{0,\ldots,m\}$
-  containing $0$ and $m$, each of degree $|S|\ge2$; the theorem with $s=1$,
-  summed over these polynomials and over dyadic ranges, gives
-  $\#\{n\le N:f(n)=m\}\ll_mN^{33/34}$. This reduction is the problem page's,
-  not the paper's, which names no such $f$. It bounds how often $f(n)$ takes
-  each fixed value and does not decide the growth of $f(n)$.
+- [[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699's Padé pinches]]:
+  a possible technique only, as the
+  [[bui_2023_power_savings_counting_solutions_polynomial_factorial/_index|source card]]
+  explains; no lead or claim consumes the result.

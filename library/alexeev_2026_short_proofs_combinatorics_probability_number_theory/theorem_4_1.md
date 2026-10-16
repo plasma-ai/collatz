@@ -61,16 +61,3 @@ degree 3 in $G_m$, every nonempty proper subgraph has a vertex of degree at
 most 2 (Proposition 4.6). A cycle avoiding $v$ lies in one pentagon; a cycle
 through $v$ has at most 4 chords counted in each of its two end leaf blocks,
 none in an internal spine block and at most one in each end spine block.
-
-## Bears on
-
-- [[../wiki/problems/graph_coloring/E1091/_index|Problem 1091]]: the second
-  question asks for some $f(r)\to\infty$ such that every 4-chromatic graph
-  whose subgraphs on at most $r$ vertices are 3-colorable contains an odd
-  cycle with at least $f(r)$ diagonals. Given $r$, any $m$ with
-  $20m+31>r$ makes every subgraph of $G_m$ on at most $r$ vertices
-  3-colorable, while no cycle of $G_m$ has more than 10 chords, so no such
-  $f$ exists. The paper states that the answer is no (p. 15). The first
-  question, on two diagonals, is not addressed by the theorem; the paper
-  recalls Voss's theorem that every $K_4$-free 4-chromatic graph has an odd
-  cycle with at least two chords (p. 1).

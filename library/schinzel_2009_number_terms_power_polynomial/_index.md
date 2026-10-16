@@ -1,15 +1,19 @@
 ---
 name: schinzel_2009_number_terms_power_polynomial
+title: "Schinzel–Zannier (2009): On the number of terms of a power of a polynomial"
 desc: |
-  Improves the lower bound for the number of terms of a power of a polynomial
-  in terms of the number of terms of the polynomial, removing one logarithm
-  from Schinzel's 1987 bound.
+  Proves that if f has T >= 2 terms and f^l has t terms, then
+  t >= 2 + log(T-1)/log 4l, in characteristic zero or above l deg f, removing
+  one logarithm from Schinzel's 1987 bound; context for the carry-free side of
+  digit-count questions on powers and for the F_q[x] analogues of the 3x+1 map.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T18:25:18Z
 ---
 
-# schinzel_2009_number_terms_power_polynomial
+# Schinzel–Zannier (2009): On the number of terms of a power of a polynomial
 
 [[_index|..]]
 
@@ -47,19 +51,9 @@ divides (l, d)) is [S] Lemma 2, and Lemma 2, which builds a two-variable form
 F(y,z) = z^{-r}(a_0 + sum_j a_j y^{p_j} z^{r_j}) from simultaneous rational
 approximations p_j/p_{t-1} to the exponent ratios n_j/n_{t-1}, is proved in [S],
 pp. 60-63. The authors note that even for l = 2 the lower bound is still far
-from the best known upper bound t << T^{log 8/log 13} of Verdenius. Problem #485
-asks only whether the least number f(k) of terms of the square of a polynomial
-with k terms tends to infinity; Schinzel 1987 answered it first, and Theorem 1
-with l = 2 strengthens the answer to f(k) >= 2 + log(k-1)/log 8, so f(k) >> log
-k. The paper's remark that this is still far from Verdenius's upper bound
-concerns a gap outside the problem's question.
+from the best known upper bound t << T^{log 8/log 13} of Verdenius.
 
 Source: <https://doi.org/10.4171/RLM/534>.
-
-**Bears on.** [[../wiki/problems/polynomials/E0485/_index|#485]]: Theorem 1
-with l = 2 over a field of characteristic zero gives f(k) >= 2 +
-log(k-1)/log 8 for k >= 2, so f(k) tends to infinity, which answers the
-problem's question yes.
 
 **Result pages.**
 [[schinzel_2009_number_terms_power_polynomial/theorem_1|Theorem 1]]
@@ -89,3 +83,26 @@ problem's question yes.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. Counting the terms of a power of
+a polynomial is the carry-free counterpart of counting the nonzero digits of a
+power of an integer. On the integer side,
+[[stewart_1980_two_bases/_index|Stewart (1980)]] bounds below, doubly
+logarithmically, how many digits of an integer in two multiplicatively
+independent bases differ from fixed digits; on the carry-free side,
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_div_carry/_index|the DIV/CARRY door's carry-cocycle entry]]
+writes the 3x+1 map as its solved $\mathbb F_2[x]$ analogue plus a carry
+cocycle, and
+[[matthews_leigh_1987_generalized_syracuse_fqx/_index|Matthews–Leigh (1987)]]
+study generalized Syracuse maps on $\mathbb F_q[x]$. Theorem 1 bounds below the
+number of terms of $f^l$ by a single logarithm of the number of terms of $f$,
+sharpening
+[[schinzel_1987_number_terms_power_polynomial/_index|Schinzel (1987)]]. It
+does not reach either side: it says nothing about integers or their digits, and
+its hypotheses, a characteristic of zero or above $l\deg f$ in Theorem 1 and
+above $l^{t-1}(T^2-T+2)$ in Theorem 2, exclude every power $l\ge2$ in
+$\mathbb F_2[x]$, where $(1+x)^l$ is the carry-free image of $3^l$ (an
+observation of this card), and admit $\mathbb F_q[x]$ only when its
+characteristic is that large. No claim or lead cites the source.

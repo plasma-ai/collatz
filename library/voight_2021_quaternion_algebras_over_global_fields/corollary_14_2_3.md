@@ -52,15 +52,3 @@ $(-1)^{\#\operatorname{Ram}B}$, and reciprocity makes that number even.
 [[voight_2021_quaternion_algebras_over_global_fields/proposition_14_2_1|Proposition 14.2.1]]
 (Hilbert reciprocity); the finiteness argument on p. 218 through the Hilbert
 symbol computation (12.4.12).
-
-## Bears on
-
-- [[../wiki/problems/diophantine_problems/E0940/_index|Problem 940]]: the
-  research note
-  [[../wiki/research/erdos_940/quartic_complement|on the quartic complement]]
-  uses this parity statement for its $r=4$ step, with the quaternion algebra
-  attached to a positive definite rational quaternary form of square
-  determinant: ramified at $\infty$, the algebra must ramify at some prime, so
-  the form cannot be isotropic at every finite place. The corollary supplies
-  only the parity; the local calculations and the density argument are the
-  note's own.

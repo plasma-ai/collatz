@@ -1,17 +1,20 @@
 ---
 name: elliott_1969_conjecture_erdos_concerning_character_sums
+title: "Elliott (1969): A conjecture of Erdös concerning character sums"
 desc: |
-  Elliott's 1969 proof that for each epsilon in (0,1] the two-sided
-  eventual-time threshold g(epsilon,p), the least t with |sum_{n<=m} (n/p)| <
-  epsilon m for every m >= t, has a mean value c(epsilon) over the primes p
-  <= x, with error term O((log log x)^{-1/8}); the paper of Erdős's display
-  (80), whose one-sided threshold it treats in a remark.
+  Elliott's 1969 theorem that for each epsilon in (0,1] the least t beyond
+  which every Legendre-symbol partial sum |sum_{n<=m} (n/p)| stays below
+  epsilon m has a mean value c(epsilon) over the primes p <= x, with error
+  O((log log x)^{-1/8}). Context at one remove for counting small elements of
+  <2> where it lies in the quadratic residues (L73 (vi), an L568 lead).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T15:18:47Z
 ---
 
-# elliott_1969_conjecture_erdos_concerning_character_sums
+# Elliott (1969): A conjecture of Erdös concerning character sums
 
 [[_index|..]]
 
@@ -30,12 +33,12 @@ Nederl. Akad. Wetensch. Proc. Ser. A **72** = Indag. Math. **31** (1969),
 publisher's back file lists the article as Indagationes Mathematicae
 (Proceedings) 72 (1969), no. 2, 164--171, DOI 10.1016/1385-7258(69)90006-7;
 the printed pages carry the section heading "MATHEMATICS" and no journal
-name, so the journal identity comes from that record. Cited as [El69] on
-the problem page. Its reference list (p. 171) has Burgess, The distribution
-of quadratic residues and non-residues, Mathematika 4 (1957), 106--112;
+name, so the journal identity comes from that record. Its reference list
+(p. 171) has Burgess, The distribution of quadratic residues and
+non-residues, Mathematika 4 (1957), 106--112;
 Elliott, On the mean value of $f(p)$, "to appear"; Erdős, Some recent
 advances and current problems in number theory, Lectures on Modern
-Mathematics III (1965), 196--244, the origin paper filed as
+Mathematics III (1965), 196--244, filed as
 [[erdos_1965_recent_advances_current_problems_number_theory/_index|erdos_1965_recent_advances_current_problems_number_theory]];
 Erdős, Remarks on number theory I, Mat. Lapok 12 (1961), 10--17; Prachar,
 Primzahlverteilung (1957), p. 144; and Hua, Additive theory of prime
@@ -166,32 +169,14 @@ independently reviewed.
 
 ## Compiled scope
 
-The paper is compiled at statement depth for the result Problem 981
-consumes: the Theorem of p. 165 with the definitions of p. 164 and the
-closing display of p. 171, read on the page images and paged on
+The paper is compiled at statement depth for the Theorem of p. 165 with
+the definitions of p. 164 and the closing display of p. 171, read on the
+page images and paged on
 [[elliott_1969_conjecture_erdos_concerning_character_sums/theorem_p165|theorem_p165]].
 The lemmas and the five steps of the proof are mapped from the page images
 for structure only, and no proof was checked. The one-sided form of the
 result, Erdős's (80) as printed, is an author's remark without a printed
 argument. Nothing here is independently reviewed.
-
-**Bears on.** [[../wiki/problems/number_theory/E0981/_index|#981]]: the Theorem (printed
-p. 165, PDF p. 2; quoted above and on its page), the existence for each
-$0<\epsilon\le1$ of a constant $c(\epsilon)$ with
-$\frac1{\pi(x)}\sum_{p\le x}g(\epsilon,p)\to c(\epsilon)$ as $x\to\infty$,
-is the paper erdosproblems.com and Tang and Zhang cite as the proof of Erdős's
-display (80), the problem's statement; the introduction (printed p. 164,
-PDF p. 1) restates (80) as its display (1) with Erdős's one-sided threshold
-$f(\epsilon,p)$, replaces it by the two-sided $g(\epsilon,p)$, the least
-$t$ with $\bigl|\sum_{n=1}^m\bigl(\frac np\bigr)\bigr|<\epsilon m$ for
-every $m\ge t$, proves the theorem for $g$, and says of $f$ only that
-simple changes in the argument give a similar result (the remark quoted
-above). The same page records $f(1,p)=n_2(p)$, the
-$\epsilon=1$ case the problem page derives from Erdős's theorem (78). The
-error term $O((\log\log x)^{-1/8})$ is printed on p. 171 (PDF p. 8). The
-paper is the origin's own successor: its [3] is Erdős's 1965 survey, filed
-as
-[[erdos_1965_recent_advances_current_problems_number_theory/_index|erdos_1965_recent_advances_current_problems_number_theory]].
 
 **Results.**
 
@@ -203,3 +188,21 @@ as
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context at one remove, not an input. Where 2 has index 2
+modulo a prime p, the subgroup <2> modulo p is the set of quadratic
+residues, so for m < p the number of its elements in [1, m] is
+(m + sum_{n<=m} (n/p))/2, and a small Legendre-symbol partial sum says that
+the subgroup fills the initial interval [1, m] at its expected rate.
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73 (vi)]]
+puts <2> inside the quadratic residues modulo every prime divisor of
+D = 2^n - 3^k when n is odd and k even, and
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|the dlog_avoidance_count lead]]
+bounds the number of small coset elements of <2> modulo D, its worked case
+the pinned (19, 12) rung, where 2 has index 2 modulo both prime divisors 23
+and 311 of |D| = 7153. Elliott's theorem is an average over all primes
+p <= x: it gives no bound for an individual prime, such as a prime divisor of
+a given D, or for a composite modulus such as D itself, so it is context for
+how the quadratic residues fill initial intervals, not a consumed result.

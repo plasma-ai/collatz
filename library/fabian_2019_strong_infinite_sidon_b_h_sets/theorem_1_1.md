@@ -71,15 +71,8 @@ Sidon sequences*, Advances in Mathematics 255 (2014), 474--486.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0039/_index|Problem 39]]: at
-  $\alpha=0$ the theorem gives an infinite Sidon set with
-  $S(n)\ge n^{\sqrt2-1+o(1)}$, the exponent already known from Ruzsa and
-  Cilleruelo; it does not reach the exponent $1/2-\epsilon$ the problem asks
-  about. The paper does not mention the problem.
-- [[../wiki/problems/additive_bases/E0158/_index|Problem 158]]: an infinite
-  Sidon set has at most one representation $a+b=n$ with $a\le b$ for each
-  $n$, so the set of the theorem at $\alpha=0$ meets the problem's
-  hypothesis. The theorem gives only the lower bound
-  $S(n)\ge n^{\sqrt2-1+o(1)}$, and by Erdős's theorem that every infinite
-  Sidon set has $\liminf S(n)/\sqrt n=0$, which the paper cites (p. 2), the
-  set is no counterexample. The paper does not mention the problem.
+Context for the separated-sum window count of L526's
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|theta-phase certificate lead]],
+as the
+[[fabian_2019_strong_infinite_sidon_b_h_sets/_index|source card]]
+explains.

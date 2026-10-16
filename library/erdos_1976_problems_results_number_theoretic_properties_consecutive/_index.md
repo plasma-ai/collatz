@@ -1,20 +1,25 @@
 ---
 name: erdos_1976_problems_results_number_theoretic_properties_consecutive
+title: "Erdős (1976): Problems and results on number theoretic properties of consecutive integers and related questions"
 desc: |
   Survey on prime factors of consecutive integers, including a density theorem
-  on large prime factors and a conjecture on the 2,3-part of n(n+1).
+  on large prime factors, Mahler's ineffective bound on the part of a product
+  of consecutive integers built from fixed primes, and a conjecture on the
+  2,3-part of n(n+1). Context for S-unit equations in the primes 2 and 3.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T14:17:40Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# erdos_1976_problems_results_number_theoretic_properties_consecutive
+# Erdős (1976): Problems and results on number theoretic properties of consecutive integers and related questions
 
 [[_index|..]]
 
 [[erdos_1976_problems_results_number_theoretic_properties_consecutive/conjecture_16|conjecture_16]]: Erdős's 1976 expectation that the part of n(n+1) composed of the primes 2
 and 3 is infinitely often larger than every constant multiple of n log n,
-after his remark that it exceeds c n log n infinitely often; Problem 933.
+after his remark that it exceeds c n log n infinitely often.
 
 [[erdos_1976_problems_results_number_theoretic_properties_consecutive/conjecture_p26|conjecture_p26]]: The 1976 statement of the least prime cutoff for which a positive density of
 blocks of k consecutive integers have all their members divisible by primes
@@ -60,7 +65,7 @@ displays (2), (15) and (16) zoomed. No notice is printed on the
 typescript scan (its first and last two pages were checked); the hosting
 archive's root index prints "(C) 2005-2007 All rights reserved. All material on
 this site is for scientifics purposes only." (https://users.renyi.hu/~p_erdos/,
-read 2026-10-02), which speaks for erdosproblems.com, not the paper; no Crossref
+read 2026-10-02), which speaks for the site, not the paper; no Crossref
 license is recorded, the card gives no DOI, and the publisher's page was not
 consulted (Utilitas Mathematica has no online page for Congressus Numerantium);
 the term is unstated.
@@ -76,8 +81,8 @@ below n^{1/2-epsilon} is less than eta, and he has "not the slightest doubt"
 that n^{1/2-epsilon} can be replaced by n^{1-epsilon} (p. 26); Theorem 2
 (p. 28) shows that if P(n(n-1)) > 4 log n and n > n_0, the factorial
 equations (6) n! = a!b! and (7) n! = a_1! ... a_r! have only trivial
-solutions. The section relevant to problem 933 introduces A(m; p_1, ...,
-p_r), the p_1, ..., p_r-part of m, and records Mahler's ineffective p-adic
+solutions. A later section introduces A(m; p_1, ..., p_r), the
+p_1, ..., p_r-part of m, and records Mahler's ineffective p-adic
 Thue-Siegel bound (15): for every r, k and epsilon, A(prod (n+j); p_1, ...,
 p_r) < n^{1+epsilon} for n > n_0(r, k, epsilon) (p. 30). Erdos asks for an
 effective version and for epsilon to be replaced by a function tending to 0,
@@ -92,39 +97,6 @@ factor P_{n,k} of a binomial coefficient (p. 37), and state Theorem 3 on
 n! = (m+1)...(m+t) with a proof outline (p. 41).
 
 Source: <https://users.renyi.hu/~p_erdos/1976-39.pdf>.
-
-**Bears on.** [[../wiki/problems/diophantine_problems/E0933/_index|#933]]:
-printed pp. 30--31 (PDF pp. 6--7, page image): Mahler's bound
-[[erdos_1976_problems_results_number_theoretic_properties_consecutive/inequality_15|(15)]], which for the primes 2, 3 bounds
-A(n(n+1); 2, 3) by n^{1+epsilon} for large n, the easy fact
-A(n(n+1); 2, 3) > c n log n for infinitely many n, and
-[[erdos_1976_problems_results_number_theoretic_properties_consecutive/conjecture_16|conjecture (16)]] that A(n(n+1); 2, 3) / (n log n) has
-limsup infinity, which is the problem's displayed question posed as an
-expectation; the erdosproblems.com source key for the problem. None of these
-decides it. [[../wiki/problems/integer_sequences/E0929/_index|#929]]: printed p.
-26 (PDF p. 2, page image), L(n, k) = max of the least prime factors of n + 1,
-..., n + k, the density alpha(k, l) of n with L(n, k) = p_l, the least l with
-alpha(k, l) > 0 (that problem's S(k) is p_l), Brun's l > k^c, Rosser's
-l > k^{1/2 - eps} for k > k_0(eps) cited to the Halberstam-Richert book
-[13], the conjecture "Probably in fact alpha(k, l) > 0 implies
-l > k^{1 - eps}" (the problem's displayed question), and the Rankin-type bound
-l < ck (log log log k)^2/(log k log log k log log log log k) cited to [15];
-the erdosproblems.com source key for the problem; recorded on the
-[[erdos_1976_problems_results_number_theoretic_properties_consecutive/conjecture_p26|conjecture on p. 26]].
-[[../wiki/problems/primes/E1201/_index|#1201]]:
-[[erdos_1976_problems_results_number_theoretic_properties_consecutive/theorem_1|Theorem 1]] proves an analogue of the problem's lower-density statement
-with the exponent 1/2 - epsilon in place of 1 - epsilon, for the product of
-n + 1, ..., n + k; Erdős's remark after it (p. 26) expects the exponent
-1 - epsilon, which the paper does not prove.
-[[../wiki/problems/factorials_binomials/E0373/_index|#373]]:
-[[erdos_1976_problems_results_number_theoretic_properties_consecutive/theorem_2|Theorem 2]] (p. 28) is a conditional reduction: under the
-unproved hypothesis P(n(n-1)) > 4 log n for all large n, the problem's
-equation would have only finitely many solutions.
-[[../wiki/problems/diophantine_problems/E0388/_index|#388]]: the problem's
-equation is the paper's display (8) on p. 28, which Erdős conjectures has
-finitely many solutions; [[erdos_1976_problems_results_number_theoretic_properties_consecutive/theorem_3|Theorem 3]] (p. 41) treats only the
-instance with the first block 1, ..., n, and only for m < (2 - epsilon)^n, if
-that instance is admitted.
 
 **Results.**
 
@@ -155,3 +127,21 @@ that instance is admitted.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect. Mahler's bound
+[[erdos_1976_problems_results_number_theoretic_properties_consecutive/inequality_15|(15)]]
+with the primes 2 and 3 and k = 2 gives A(n(n+1); 2, 3) < n^{1+epsilon} for
+large n, so the part of n(n+1) prime to 6 exceeds n^{1-epsilon}. The easy fact
+A(n(n+1); 2, 3) > c n log n for infinitely many n limits how far that bound can
+be lowered, and
+[[erdos_1976_problems_results_number_theoretic_properties_consecutive/conjecture_16|conjecture (16)]]
+expects the ratio to n log n to be unbounded. These statements concern the same
+{2,3}-unit arithmetic as the S-unit equations of the
+[[diophantine_s_unit|S-unit shelf]]; on the cycle side that arithmetic enters
+through the modulus 2^n - 3^k of the
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|cycle equation]],
+a difference of two {2,3}-units. The survey reports (15) without proof or
+reference, its n_0 is ineffective, (16) is a conjecture, and nothing in the
+survey treats the differences 2^n - 3^k; it is context, not a consumed result.

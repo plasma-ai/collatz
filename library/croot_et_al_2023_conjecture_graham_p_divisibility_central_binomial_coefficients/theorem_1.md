@@ -86,16 +86,7 @@ named on the
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0376/_index|Problem 376]]: the
-  problem asks whether infinitely many $n$ have $\binom{2n}{n}$ coprime to
-  $105=3\cdot5\cdot7$. Theorem 1 proves a weaker statement for other primes:
-  it bounds the valuations by $\varepsilon\log n/\log p_i$ instead of making
-  them zero, and it needs every prime to be at least $c_0(r,\varepsilon)$,
-  so it says nothing about the primes $3$, $5$ and $7$. The problem is not
-  answered.
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: the
-  theorem concerns the single coefficient $\binom{2m}{m}$, which is
-  $\binom nj$ with $n=2m$, $j=m$. It bounds the valuations of that
-  coefficient at fixed large primes and says nothing about $\binom ni$ or
-  about a common prime factor of $\binom ni$ and $\binom nj$, so it neither
-  proves nor refutes any case of the problem.
+- [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/stewart_two_base_engine/_index|L568's stewart_two_base_engine lead]]:
+  context only, for its multi-base digit question, as the
+  [[croot_et_al_2023_conjecture_graham_p_divisibility_central_binomial_coefficients/_index|source card]]
+  states.

@@ -48,10 +48,3 @@ bound for $\log R$ becomes a lower bound for $P$.
 [[pasten_2024_largest_prime_factor_improvements_subexponential/theorem_1_2|Theorem 1.2]] and Chebyshev's bound. Read depth: claims
 checked; the statement was read clause by clause on p. 1 and the deduction
 on p. 8.
-
-## Bears on
-
-No Erdős problem in the corpus is bounded by this theorem. It concerns the
-single value $n^2+1$; the bound for $n(n+1)$ relevant to
-[[../wiki/problems/arithmetic_functions/E0368/_index|Problem 368]] comes from
-[[pasten_2024_largest_prime_factor_improvements_subexponential/corollary_1_5|Corollary 1.5]], not from this theorem.

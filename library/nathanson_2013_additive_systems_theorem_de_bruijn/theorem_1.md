@@ -70,7 +70,7 @@ None beyond the division algorithm.
 
 ## Bears on
 
-No Erdős problem directly. The theorem is the finite step behind
+The theorem is the finite step behind
 [[nathanson_2013_additive_systems_theorem_de_bruijn/theorem_2|Theorem 2]],
 which builds the British number systems that
 [[nathanson_2013_additive_systems_theorem_de_bruijn/theorem_3|Theorem 3]]

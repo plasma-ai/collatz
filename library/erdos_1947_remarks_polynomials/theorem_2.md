@@ -74,17 +74,3 @@ $n$ nodes $x_1,\ldots,x_n$ are among them, so for some $i$ with
 $1\le i\le n-1$ the sum of squares is below $1$ throughout
 $x_i<x<x_{i+1}$. The Cauchy-Schwarz inequality then gives
 $\sum_k\lvert l_k(x)\rvert<n^{1/2}$ there.
-
-## Bears on
-
-- [[../wiki/problems/polynomials/E1130/_index|Problem 1130]]: the source of
-  the question. The remark after Theorem 2 (p. 1172) conjectures the bound
-  $c\log n$ for the least of the interval maxima and that the equal-sums
-  nodes maximize that least value, which are the problem's two questions.
-  Theorem 2 proves only the bound $n^{1/2}$. The paper does not settle the
-  problem.
-- [[../wiki/problems/polynomials/E1129/_index|Problem 1129]]: background.
-  The paper states (p. 1171) that the problem of the nodes minimizing the
-  maximum of $\sum_k\lvert l_k(x)\rvert$ over $[-1,1]$ is unsolved, records
-  the conjecture that the equal-sums nodes are the minimizers, and quotes the
-  logarithmic bounds above. It does not settle the problem.

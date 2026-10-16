@@ -68,10 +68,12 @@ page images of the preprint.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E1149/_index|Problem 1149]]: the
-  paper lists $n^c$ with $c\notin\mathbb N$ among the functions to which
-  Theorem 1 applies, and $t^\alpha$ with $\alpha>0$ not an integer meets
-  (A) and (B) with $j=\lceil\alpha\rceil$; the theorem then gives density
-  $6/\pi^2$ for the integers $n$ with $\gcd(n,\lfloor n^\alpha\rfloor)=1$,
-  which is the problem's statement. The problem's claim pages record the
-  credit and standing.
+- [[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]:
+  context only, as the
+  [[bergelson_2017_density_coprime_tuples_form_where_are/_index|source card]]
+  says.
+
+The paper lists $n^c$ with $c\notin\mathbb N$ among the functions to which
+Theorem 1 applies, and $t^\alpha$ with $\alpha>0$ not an integer meets (A)
+and (B) with $j=\lceil\alpha\rceil$; the theorem then gives density
+$6/\pi^2$ for the integers $n$ with $\gcd(n,\lfloor n^\alpha\rfloor)=1$.

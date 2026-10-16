@@ -44,5 +44,3 @@ Apply this with $X=W\sum_nu_na_n$ to obtain the claim.
 **Scope.** The source excludes the all-zero weight family. Its trivial
 extension above includes primes not dividing $Q$, whose weights in the
 next application are all zero.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

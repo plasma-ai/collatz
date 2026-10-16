@@ -76,14 +76,3 @@ Proposition 1 (J. London Math. Soc. (2) 26 (1982), 412--420), display (2.4)
 there; the probabilistic Salem--Zygmund inequality, cited from
 Kolountzakis's survey (Number theory, New York Seminar 1991--1995,
 Springer, 1996, 229--251). Neither was checked here.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E0256/_index|Problem 256]]: the proposition
-  gives sets of distinct exponents whose maximum is at most
-  $\exp(c\sqrt n\sqrt{\log n}\log\log n)$, and since $f(n)\le f_*(n)\le
-  M(a_1,\dots,a_n)$ it bounds $f_*(n)$, and hence $f(n)$, from above for
-  the sizes $n$ it produces. The paper states no new bound for $f_*(n)$
-  at every $n$. It does not touch the question whether
-  $\log f(n)\gg n^c$, which the bound $\log f(n)\ll(\log n)^4$ of Belov and
-  Konyagin answers.

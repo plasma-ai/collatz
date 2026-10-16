@@ -127,14 +127,3 @@ the regular polygon at $k=4$; the exact value of $D_4$ does.
 The [[danzer_pommerenke_1967_ber_die_diskriminante_von_mengen_gegebenen_durchmessers/remark_p101|remark of p. 101]]
 on the connectivity of the diameter graph of an optimal set, used for the
 even case and for $k=4$; elementary trigonometric estimates.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E1045/_index|Problem 1045]]: the problem's
-  $\Delta$ is the ordered product maximized in $D_k$, with $k$ for $n$. The
-  theorem determines the maximum for $n=2,3,4$ and shows that for every even
-  $n\ge4$ the maximum exceeds $n^n$, the value at the regular $n$-gon of
-  diameter $2$, so for even $n\ge4$ the regular polygon is not a maximizer.
-  For odd $n\ge5$ it gives only the lower bound attained by the regular
-  polygon and leaves the regular-polygon question open; for $n\ge5$ it does
-  not determine the maximum.

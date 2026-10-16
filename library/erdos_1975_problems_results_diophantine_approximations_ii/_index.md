@@ -1,17 +1,20 @@
 ---
 name: erdos_1975_problems_results_diophantine_approximations_ii
+title: "Erdős (1975): Problems and results on diophantine approximations (II)"
 desc: |
-  Erdős's 1975 chapter in the Marseille-Luminy volume Répartition modulo 1,
-  reporting progress on the questions of his 1964 Compositio paper on
-  discrepancy, well-distributed sequences, metric Diophantine approximation
-  and Heilbronn's triangle problem, and closing with new "disconnected
-  problems", among them the lacunary density question of Problem 464.
+  Erdős's 1975 chapter in Répartition modulo 1: progress on the questions of
+  his 1964 Compositio paper (discrepancy, metric Diophantine approximation,
+  Heilbronn's problem) and new problems, among them the lacunary density
+  question, which Pollington (1979) answers in print. Context for the
+  fractional parts of x(3/2)^n in Mahler's 3/2 problem; proves nothing.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-22T05:18:52Z
-updated: 2026-10-08T15:28:38Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# erdos_1975_problems_results_diophantine_approximations_ii
+# Erdős (1975): Problems and results on diophantine approximations (II)
 
 [[_index|..]]
 
@@ -23,8 +26,7 @@ sequence contains an infinite one.
 [[erdos_1975_problems_results_diophantine_approximations_ii/question_p96_lacunary_density|question_p96_lacunary_density]]: Erdős's 1975 question whether every integer sequence with ratios
 n_{k+1}/n_k > c > 1 admits an irrational alpha for which the fractional
 parts of n_k alpha are not everywhere dense, with the Erdős--Taylor
-dimension-one result he reports beside it; the printed origin of Problem
-464.
+dimension-one result he reports beside it.
 
 ***
 
@@ -33,13 +35,12 @@ P. Erdős, *Problems and results on diophantine approximations (II)*, in
 Lecture Notes in Mathematics **475**, Springer, 1975, pp. 89--99.
 The chapter continues Erdős's *Problems and results on
 diophantine approximations*, Compositio Math. **16** (1964), 52--65, which
-it cites on its first page as (I). Cited as [Er75i] on the problem pages;
-the erdosproblems.com reference text names the volume without the chapter. The
-citing sources filed here identify the chapter in the volume: Dubickas's
-reference [14] gives pp. 89--99, Pollington's reference [2] and Peres and
-Schlag's reference [5] give the volume, and the references of Erdős's 1982
-paper *Some of my favourite problems which recently have been solved*
-(p. 63) give pp. 89--97, a range the scan shows is short by two pages.
+it cites on its first page as (I). The citing sources filed here identify
+the chapter in the volume: Dubickas's reference [14] gives pp. 89--99,
+Pollington's reference [2] and Peres and Schlag's reference [5] give the
+volume, and the references of Erdős's 1982 paper *Some of my favourite
+problems which recently have been solved* (p. 63) give pp. 89--97, a range
+the scan shows is short by two pages.
 
 The copy read for this card
 is an 11-page OmniPage 12 scan of the chapter alone (created 18 November
@@ -179,33 +180,11 @@ here is independently reviewed.
 
 ## Compiled scope
 
-The chapter is compiled at statement depth for the two questions of p. 96
-that Problem 464 consumes, each on its own result page (listed under
-Results below) and quoted above from the page image. The rest of the
-chapter is mapped from its text layer and checked against the page images
-of pp. 89--99; no other question is compiled, and nothing is independently
-reviewed.
-
-**Bears on.** [[../wiki/problems/number_theory/E0464/_index|#464]]: p. 96 poses the
-question in Erdős's own words
-([[erdos_1975_problems_results_diophantine_approximations_ii/question_p96_lacunary_density|the lacunary density question]]):
-for a sequence with $n_{k+1}/n_k>c>1$, whether some irrational $\alpha$
-makes $(n_k\alpha)$ "not everywhere dense", with $(x)$ the fractional part
-(§ 3, p. 91). It is the printed origin that the erdosproblems.com key Er75i
-names, that Pollington's introduction quotes with the ratio condition written
-$\ge\alpha>1$, and that Erdős's 1982 paper restates as "not everywhere
-dense". The printed wording carries the irrationality clause and asks about
-density of the fractional parts modulo $1$, not of the distances to the
-nearest integer, as the problem page's modified Statement does; the strict
-ratio bound $>c>1$ and erdosproblems.com's $n_{k+1}\ge(1+\epsilon)n_k$ describe
-the same class of sequences. The same page reports the Erdős--Taylor theorem
-that the multipliers $\alpha$ for which $(n_k\alpha)$ is not uniformly
-distributed form a set of Hausdorff dimension one, which does not answer
-the question. The next paragraph poses
-[[erdos_1975_problems_results_diophantine_approximations_ii/question_p96_generalized_progression|the generalized arithmetic progression question]],
-not a statement of Problem 464, beside which the problem page records the
-results of Graham and Sós and of Pollington from Erdős and Graham's 1980
-book (its printed p. 18). The chapter proves nothing about either question.
+The chapter is compiled at statement depth for the two questions of p. 96,
+each on its own result page (listed under Results below) and quoted above
+from the page image. The rest of the chapter is mapped from its text layer
+and checked against the page images of pp. 89--99; no other question is
+compiled, and nothing is independently reviewed.
 
 **Results.**
 [[erdos_1975_problems_results_diophantine_approximations_ii/question_p96_lacunary_density|The lacunary density question]]
@@ -215,3 +194,26 @@ book (its printed p. 18). The chapter proves nothing about either question.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only. The chapter is the printed origin of the
+[[erdos_1975_problems_results_diophantine_approximations_ii/question_p96_lacunary_density|lacunary density question]]
+(p. 96): for integers $n_1<n_2<\cdots$ with $n_{k+1}/n_k>c>1$, is there
+always an irrational $\alpha$ for which $(n_k\alpha)$ is not everywhere
+dense? [[pollington_1979_density_sequence_n_k_xi/_index|Pollington (1979)]]
+attributes the question to this chapter and presents its theorem, stated for
+lacunary sequences of positive reals, as a complete answer: for each
+$s_0<1$ the multipliers $\xi$ with every $\{t_k\xi\}$ in a band
+$[\beta,1-\beta]$ form a set of Hausdorff dimension at least $s_0$,
+uncountable and so containing irrationals; its proof is not checked here.
+[[dubickas_2006_fractional_parts_lacunary/_index|Dubickas (2006)]] and
+[[peres_schlag_2010_lacunary_sequences/_index|Peres–Schlag (2010)]] give
+quantitative avoidance with a chosen multiplier, and their carded statements
+do not assert that it is irrational. Read with the reals $(3/2)^n$ in place
+of the $n_k$, as Pollington's theorem allows, the question is one of
+confining the fractional parts of $x(3/2)^n$, the setting of
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]],
+whose Z-numbers need the particular band $[0,1/2)$. The chapter itself
+treats integer sequences, proves nothing, and says nothing about $3/2$ or the
+Collatz map. No claim or lead cites the source.

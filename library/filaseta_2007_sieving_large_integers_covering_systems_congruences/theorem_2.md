@@ -74,9 +74,7 @@ and Lemma 4.1.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0002/_index|Problem 2]]: through its
-  case $s=1$,
-  [[filaseta_2007_sieving_large_integers_covering_systems_congruences/theorem_a|Theorem A]].
-- [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]]: the source
-  card lists it among the finite positivity criteria a quotient sieve of
-  that problem would have to meet; no such application is recorded.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]: under (4.1)
+  it rules out coverings with all moduli above $N$ and low multiplicity, among
+  them residue-class partitions of the kind question (a) concerns; context, as
+  the source card states, not consumed.

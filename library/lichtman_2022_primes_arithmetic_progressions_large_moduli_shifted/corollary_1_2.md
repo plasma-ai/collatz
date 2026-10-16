@@ -52,10 +52,3 @@ infinitely many Carmichael numbers, Ann. of Math. 139 (1994), recorded at
 [[alford_1994_infinitely_many_carmichael_numbers/_index|alford_1994_infinitely_many_carmichael_numbers]];
 G. Harman, Watt's mean value theorem and Carmichael numbers, Int. J. Number
 Theory 4 (2008), 241--248 (the paper's reference [19]).
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E1057/_index|Problem 1057]]: the
-  problem asks whether $C(x)=x^{1-o(1)}$. The corollary gives the lower
-  bound $C(x)\ge x^{0.3389}$ for large $x$, a fixed exponent well below
-  $1$; it does not reach the question.

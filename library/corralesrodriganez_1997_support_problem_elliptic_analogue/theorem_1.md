@@ -70,9 +70,7 @@ DOI 10.1006/jnth.1997.2114; see the
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E1214/_index|Problem 1214]]: the
-  problem asks whether positive integers $x,y$ whose numbers $x^{n}-1$ and
-  $y^{n}-1$ have the same prime divisors for every $n\geq1$ must be equal.
-  The paper states that Theorem 1 with $F=\mathbf{Q}$, applied in both
-  directions, answers this affirmatively; the deduction is the short remark
-  on p. 277 described above.
+Context for the orders of 2 and 3 modulo primes in
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]], as the
+[[corralesrodriganez_1997_support_problem_elliptic_analogue/_index|source card]]
+explains; no claim consumes it.

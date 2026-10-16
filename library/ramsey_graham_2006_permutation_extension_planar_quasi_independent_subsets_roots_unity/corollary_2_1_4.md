@@ -45,11 +45,3 @@ makes the union quasi-independent, and it has $(q-1)\Psi(n)$ elements.
 
 [[ramsey_graham_2006_permutation_extension_planar_quasi_independent_subsets_roots_unity/corollary_2_1_3|Corollary 2.1.3]]
 of the same paper.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: in
-  $\mathbb C$ quasi-independence is the problem's dissociation, so the
-  corollary bounds from below the largest dissociated set of roots of unity
-  when a new prime factor is adjoined. It concerns roots of unity only and
-  decides neither direction of the problem.

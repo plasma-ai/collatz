@@ -1,15 +1,21 @@
 ---
 name: erdos_1941_problem_sidon_additive_number_theory_related
+title: "Erdős–Turán (1941): On a problem of Sidon in additive number theory"
 desc: |
-  Brackets the largest Sidon set in {1,...,n} between (1/sqrt(2)-e)n^(1/2)
-  and n^(1/2)+O(n^(1/4)), and shows that the number of representations as a
-  sum of two terms cannot be eventually constant.
+  Brackets the largest Sidon set in {1,...,n} between (1/sqrt(2) - e) sqrt(n)
+  and sqrt(n) + O(n^(1/4)), the upper bound by a sliding-window count of
+  differences, and proves with Fabry's gap theorem that the number of
+  representations as a_i + a_j cannot be eventually constant. Context for
+  the Sidon-type window count of a closed L526 corner-window lead and for
+  the natural-boundary arguments of the orbit generating-function line.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T16:16:06Z
 ---
 
-# erdos_1941_problem_sidon_additive_number_theory_related
+# Erdős–Turán (1941): On a problem of Sidon in additive number theory
 
 [[_index|..]]
 
@@ -63,12 +69,6 @@ series, that the representation function f(n) counting n = a_i + a_j cannot
 be constant for all large n, and raises the conjectures that
 sum_{m<=n} f(m) = cn + O(1) is impossible and that f(n) > 0 for all large n
 forces limsup f(n) = infinity.
-The problem pages for problem 30 and problem 329 list it among their
-references: problem 30 concerns the maximum size h(N) of a Sidon
-set in {1,...,N}, and problem 329 asks how large the limsup of
-|A cap {1,...,N}|/sqrt(N) can be for an infinite Sidon set A: the finite
-upper bound caps it at 1, and the paper states without proof that it can be
-positive.
 
 Source: <https://users.renyi.hu/~p_erdos/1941-01.pdf>.
 
@@ -92,30 +92,6 @@ returned HTTP 403), and the Crossref record names only Wiley's
 text-and-data-mining license and its terms and conditions
 (http://onlinelibrary.wiley.com/termsAndConditions#vor), no Creative Commons
 license, every other right reserved.
-
-**Bears on.**
-
-- [[../wiki/problems/additive_bases/E0030/_index|#30]]: the problem's $h(N)$
-  is the paper's $\Phi(N)$; the paper proves
-  $(1/\sqrt2-\epsilon)N^{1/2}<h(N)<N^{1/2}+O(N^{1/4})$ for large $N$, which
-  does not decide whether the error term is $O_\epsilon(N^\epsilon)$.
-- [[../wiki/problems/integer_sequences/E0329/_index|#329]]: the upper bound
-  caps the problem's $\limsup$ at $1$ for every infinite Sidon set, and the
-  paper asserts without proof that some $B_2$ sequence has a positive
-  $\limsup$; neither determines the value asked for.
-- [[../wiki/problems/additive_bases/E0864/_index|#864]]: the paper's Sidon
-  sets satisfy that problem's condition, giving admissible sets of size
-  $(1/\sqrt2+o(1))N^{1/2}$; its upper bound needs every sum represented at
-  most once and does not apply. The adaptation recorded below under Relation
-  to E864 is this card's, not the paper's.
-- [[../wiki/problems/additive_bases/E0028/_index|#28]]: the paper's
-  conjecture (2) (p. 215) is the problem's statement, made for a sequence
-  of positive integers where the problem takes $A\subseteq\mathbb N$; the
-  paper proves nothing towards it.
-- [[../wiki/problems/additive_combinatorics/E0763/_index|#763]]: the paper's
-  conjecture (1) (p. 214) says the identity the problem asks about is
-  impossible; the paper's §III theorem excludes only the case of an
-  eventually constant representation count.
 
 **Result pages.**
 
@@ -166,26 +142,27 @@ representation counts, respectively. The sentence on p. 214 states that every
 infinite $B_2$ sequence has $\liminf\phi(n)/\sqrt n=0$, while some $B_2$
 sequence has $\limsup\phi(n)/\sqrt n>0$.
 
-## Relation to E864
-
-This source bears on [[../wiki/problems/additive_bases/E0864/_index|#864]].
-
-In E864’s notation, the paper’s $B_2$ condition is $r_A(s)\leq1$ for every $s$.
-Thus §I supplies admissible sets of size $(1/\sqrt2+o(1))\sqrt N$, while §II
-gives $|A|\leq(1+o(1))\sqrt N$ only under the stronger condition that **no** sum
-repeats. Neither reaches E864’s proposed $2/\sqrt3$ threshold for sets with one
-exceptional sum.
-
-The §II interval count can be adapted to give a weaker upper bound for E864. If
-three distinct pairs $(t_i,t_i+d)$ had the same positive difference $d$, each
-choice of two pairs would produce a repeated sum $t_i+t_j+d$. All such sums
-would have to be the sole exceptional sum, forcing two of the $t_i$ to coincide.
-Hence each positive difference occurs at most twice. With the paper’s interval
-counts $A_u$, this gives $x(mx/(N+m)-1)\leq2(m-1)$, where $x=|A|$. Taking
-$m=\lfloor N^{2/3}\rfloor$ yields $M(N)\leq(\sqrt2+o(1))\sqrt N$. This is a
-consequence of the paper’s method, not a result stated there, and it does not
-prove E864’s proposed bound. Section III concerns eventual representation counts
-for infinite sequences and provides no upper bound for E864’s finite sets.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result. The
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|closed theta_phase_certificate lead]]
+on L526's corner-window door bounds the number $N(t)$ of support residues in a
+window of width $W$ by a counting step it calls elementary pigeonhole of the
+Sidon/$B_h[g]$ family; the §II count of differences in sliding windows behind
+the
+[[erdos_1941_problem_sidon_additive_number_theory_related/theorem_p212_upper_bound|upper bound]]
+is the classical window count of that family, and the lead imports nothing
+from the paper. The
+[[erdos_1941_problem_sidon_additive_number_theory_related/theorem_p212_representation_function|§III theorem]]
+obtains a unit-circle natural boundary for the series $\sum z^{a_i}$ of a
+sequence with $\phi(n)=o(n)$ from Fabry's gap theorem, a gap-series route
+beside the Pólya–Carlson dichotomy that the
+[[../wiki/research/g2_divergence/gf/_index|orbit generating-function line]]
+applies at radius one and beside the inverse-orbit natural boundaries of
+[[bell_lagarias_2014_genfun_natural_boundaries/_index|Bell–Lagarias]]. The
+paper treats arbitrary sequences of positive integers, not orbits: it
+establishes nothing about Collatz orbit series or cycle windows, and no lead
+or claim consumes it.

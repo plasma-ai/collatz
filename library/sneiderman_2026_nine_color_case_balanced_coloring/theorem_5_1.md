@@ -2,10 +2,10 @@
 name: sneiderman_2026_nine_color_case_balanced_coloring/theorem_5_1
 title: "Theorem 5.1: the residual family P_3(27) is empty"
 desc: |
-  The 27-vertex terminal result of the nine-color case of Problem 617: no
-  inherited residual graph on 27 vertices has independence number at most
-  three and clique number at most eight; the 10-regular case is refuted by
-  50 LRAT certificates.
+  The 27-vertex terminal result of the nine-color case of the Erdős–Gyárfás
+  problem: no inherited residual graph on 27 vertices has independence number
+  at most three and clique number at most eight; the 10-regular case is
+  refuted by 50 LRAT certificates.
 created: 2026-10-08T14:36:14Z
 updated: 2026-10-08T14:36:14Z
 ---
@@ -69,11 +69,8 @@ and Lemma 4.2 on
 
 ## Bears on
 
-- [[../wiki/problems/extremal_graph_theory/E0617/_index|Problem 617]]: the
-  theorem holds only under the hypothesis that the problem's assertion fails
-  at $r=9$; it is one of the two finite terminal inputs to
-  [[sneiderman_2026_nine_color_case_balanced_coloring/theorem_1_1|Theorem 1.1]]
-  (Eq. (7), p. 5) and is used in
-  [[sneiderman_2026_nine_color_case_balanced_coloring/lemma_6_1|Lemma 6.1]].
-  It is not a statement about all graphs with independence number at most
-  three and clique number at most eight.
+Its 50 LRAT-certified UNSAT branches are the instance of the certificate
+procedure that the
+[[sneiderman_2026_nine_color_case_balanced_coloring/_index|source card]]
+holds up as a model for re-establishing the SAT-derived window verdicts of
+[[../wiki/theory/models_computation/L347_automatic_certificate_kills/_index|L347]].

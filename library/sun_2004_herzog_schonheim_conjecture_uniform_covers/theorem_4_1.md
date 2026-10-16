@@ -95,9 +95,7 @@ Lemma 4.1 (p. 12); Theorem 3.2 (pp. 10--11), which rests on Theorem 3.1
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: through
-  [[sun_2004_herzog_schonheim_conjecture_uniform_covers/corollary_4_2|Corollary 4.2]]
-  and
-  [[sun_2004_herzog_schonheim_conjecture_uniform_covers/theorem_4_3|Theorem 4.3]],
-  which derive repeated indices from it. On its own it is an inequality,
-  not a statement about partitions.
+No corpus page consumes this result; the card's Bears on section gives its
+context for
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka
+21.74]].

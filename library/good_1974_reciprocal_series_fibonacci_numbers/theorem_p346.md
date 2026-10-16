@@ -51,8 +51,8 @@ Binet's formula for $F_n$.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0267/_index|Problem 267]]: the theorem is
-  the instance $n_k=2^{k-1}$ ($n_1=1$, $n_2=2$, $n_3=4$, ...), whose ratio
-  $n_{k+1}/n_k$ is exactly $2$, and it shows that this one sum is irrational
-  by evaluating it as $(7-\sqrt5)/2$. The paper does not pose or mention the
-  general question and says nothing about any other index sequence.
+A caution for
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pisot_collar_skeleton/_index|the Pisot collar skeleton route of L527]],
+as the
+[[good_1974_reciprocal_series_fibonacci_numbers/_index|source card]]
+explains; nothing in the corpus consumes it.

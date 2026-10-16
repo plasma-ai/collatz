@@ -1,18 +1,21 @@
 ---
 name: erdos_1983_some_my_conjectures_number_theory_combinatorics
+title: "Erdős (1983): On some of my conjectures in number theory and combinatorics"
 desc: |
   Erdős's Boca Raton 1983 survey of his conjectures with recent progress, in
-  a number theory part, a combinatorics part and a short closing part with a
-  geometric problem and a number theory problem; item 6 of part II (p. 15)
-  states the two Erdős-Gallai cycle covering conjectures, reports Pyber's
-  proof of the n-1 bound and cites an unnamed example showing c >= 3/2 for
-  the edge-disjoint form.
+  number theory and combinatorics; its result page is the Erdős-Gallai cycle
+  covering and decomposition conjectures of part II, item 6 (p. 15). Context
+  only for the CARRY face: part I, item 3 poses conjectures on prime powers
+  exactly dividing binom(2n, n), which Kummer's theorem reads as base-p carry
+  counts.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-19T02:00:00Z
 updated: 2026-10-08T15:15:59Z
 ---
 
-# erdos_1983_some_my_conjectures_number_theory_combinatorics
+# Erdős (1983): On some of my conjectures in number theory and combinatorics
 
 [[_index|..]]
 
@@ -27,8 +30,7 @@ example.
 P. Erdős, *On some of my conjectures in number theory and combinatorics*,
 in: Proceedings of the fourteenth Southeastern conference on combinatorics,
 graph theory and computing (Boca Raton, Fla., 1983), Congr. Numer. **39**
-(1983), 3--19; MR 734525. The erdosproblems.com reference key [Er83b] for
-Problem 184 names this paper; the Rényi archive's index lists it as
+(1983), 3--19; MR 734525. The Rényi archive's index lists it as
 `1983-15.pdf`. The 2022 Bucić--Montgomery paper on the cycle decomposition
 conjecture cites it (its [17]) as the source of the $(\tfrac32-o(1))n$ lower
 bound.
@@ -100,19 +102,26 @@ The paper is compiled as a problem source. Its one result page is
 item 6 of part II (p. 15), the two Erdős-Gallai conjectures with the
 reported proof of the first and the unstated example for $c\ge\frac32$.
 Item 6 gives no proof. The other items were located in the text
-layer only and have no result pages here; whether they bear on other
-problems is not assessed on this card.
-
-**Bears on.** [[../wiki/problems/extremal_graph_theory/E0184/_index|#184]]: the
-erdosproblems.com key [Er83b]. Item 6
-([[erdos_1983_some_my_conjectures_number_theory_combinatorics/conjecture_p15|conjecture_p15]])
-states the problem's conjecture (the edge-disjoint form
-with an absolute constant $c$) beside the covering form with $n-1$ cycles
-and edges, which it reports as proved by Pyber, and it is the source of the
-lower bound $c\ge\frac32$: the sentence "An example of $G(n)$ shows that
-$c\ge\frac32$" names no graph, so the construction Bucić and Montgomery
-take it to refer to ($K_{2k+1,n-2k-1}$) is their reading, not the paper's
-text.
+layer only and have no result pages here.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, not a consumed result. Part I, item 3 (p. 9),
+located in the text layer and not checked on the page image, recalls the
+conjecture of Erdős, Graham, Ruzsa and Szemerédi that $\binom{2n}{n}$ is never
+squarefree for $n>4$, reports Sárközy's proof of it for $n>n_0$, and adds
+Erdős's later conjecture that for $n>n_0(\alpha)$ some odd prime $p$ has
+$p^\alpha\parallel\binom{2n}{n}$. By Kummer's theorem the exponent of $p$ in
+$\binom{2n}{n}$ is the number of carries when $n$ is added to itself in base
+$p$, the kind of carry count that
+[[../wiki/theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541's Kummer carry ledger]]
+keeps in base 2 for the carries of $2x+(x+1)$; that ledger is an input of
+[[../wiki/research/g2_divergence/carry_four_gap_reduction_l417/_index|the CARRY face's four-gap reduction (L417)]].
+The item works at odd primes, states conjectures and reports a result without
+proof, and supplies nothing the ledger consumes. Part III's closing problem, on
+integers $n$ that are sums of prime powers $p^\alpha<n$ over primes $p$
+dividing $n$, was read in the text layer and ties to no Collatz page. No claim
+or lead cites the source.

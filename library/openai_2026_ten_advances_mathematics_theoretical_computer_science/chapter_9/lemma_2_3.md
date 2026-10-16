@@ -140,5 +140,3 @@ The separation and nonemptiness are consumed by
 [[openai_2026_ten_advances_mathematics_theoretical_computer_science/chapter_9/proposition_3_1|Proposition 3.1]]
 and the explicit cardinality bound is consumed by
 [[openai_2026_ten_advances_mathematics_theoretical_computer_science/chapter_9/theorem_1_1|Theorem 1.1]].
-
-**Bears on.** [[../wiki/problems/ramsey_theory/E0183/_index|#183]].

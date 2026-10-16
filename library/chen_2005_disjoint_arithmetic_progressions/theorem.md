@@ -21,8 +21,7 @@ f(x)\le x\exp\left(-\left(\frac12-\eta\right)
 $$
 for all sufficiently large $x$. The assertion is unconditional and
 allows arbitrary prime powers in the moduli. It is a historical bound,
-not the current sharp answer to
-[[../wiki/problems/covering_systems/E0202/_index|Problem 202]].
+not the current sharp bound for $f(x)$.
 
 ## Complete proof
 

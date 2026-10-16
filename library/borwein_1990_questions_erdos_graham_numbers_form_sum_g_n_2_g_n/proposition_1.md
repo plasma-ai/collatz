@@ -61,12 +61,3 @@ $B=2^M-1$.
 
 Algorithm 1 and display (2.4) of the same paper for the derivation; none for
 the direct proof by (2.14).
-
-## Bears on
-
-- [[../wiki/problems/diophantine_problems/E0261/_index|Problem 261]]: the
-  identity with $M\ge3$ gives infinitely many $n$ for which $n/2^n$ is a sum
-  of at least two distinct terms $a/2^a$, the first question of the problem;
-  the problem page's form, $n=2^{m+1}-m-2$ with $m$ terms, is this one with
-  $M=m+1$. It does not address whether every $n$ has the property or the
-  question on rationals with $2^{\aleph_0}$ representations.

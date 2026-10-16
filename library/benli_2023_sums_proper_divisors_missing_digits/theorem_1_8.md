@@ -36,14 +36,12 @@ digit residues modulo $g^k$ in the divisible case. These ingredients yield
 the displayed decay after optimizing $k$. This records the route and key
 dependencies, not a complete reconstruction.
 
-**Relation to E955.** The positive integers whose base-$g$ digits all lie in
-$D$ have asymptotic density zero because $D$ omits at least one digit. The
-theorem therefore proves the density-zero preimage conclusion in
-[[../wiki/problems/arithmetic_functions/E0955/_index|Problem 955]] for this fixed structured
+**Relation to the EGPS conjecture.** The positive integers whose base-$g$
+digits all lie in $D$ have asymptotic density zero because $D$ omits at least
+one digit. The theorem therefore proves the density-zero preimage conclusion
+of the Erdős--Granville--Pomerance--Spiro conjecture for this fixed structured
 target. Its restriction to missing-digit sets and to $g\geq3$ means that it
 does not resolve the arbitrary density-zero conjecture.
-
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0955/_index|#955]].
 
 **Living verification.** Needs review. The hypotheses, quantifiers, bound,
 page locator, and proof pointer were checked against the selected arXiv v1

@@ -58,15 +58,3 @@ its bound gives the stated $y$ along a strictly increasing sequence.
 
 [[balog_1998_strings_consecutive_integers_no_large_prime_factors/lemma_2_2|Lemma 2.2]]
 of the same paper.
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0369/_index|Problem 369]]: with
-  $a_i=1$ and $b_i=i$, the theorem gives, for each fixed $t\ge2$, infinitely
-  many $n$ with the $2t+1$ consecutive integers $n-t,\ldots,n+t$ all
-  $\exp(6\log n/(\log_3n)^{1/t})$-smooth, which for any fixed $\epsilon>0$ is
-  below $(n-t)^\epsilon$ once $n$ is large (an observation of this page). For
-  each fixed run length this gives the same readings of the problem as
-  [[balog_1998_strings_consecutive_integers_no_large_prime_factors/theorem_1|Theorem 1]],
-  for infinitely many $n$ only, with a smaller smoothness bound but a fixed
-  rather than growing length. The paper does not state the problem.

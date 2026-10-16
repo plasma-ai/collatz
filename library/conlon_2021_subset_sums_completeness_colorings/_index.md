@@ -1,15 +1,20 @@
 ---
 name: conlon_2021_subset_sums_completeness_colorings
+title: "Conlon–Fox–Pham (2021): Subset sums, completeness and colorings"
 desc: |
-  Solves several Erdos problems on Ramsey-complete and density-complete
-  sequences, monochromatic subset sums and long homogeneous progressions in
-  subset sums.
+  A general method for forcing long intervals into subset sums: the sparsest
+  r-Ramsey complete sequence has order r log^2 n terms up to n, with sharp
+  results on density completeness, monochromatic sums, sets avoiding a subset
+  sum and long progressions in subset sums. Context for sums of distinct
+  numbers 2^a 3^b, such as those of the cycle equation.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# conlon_2021_subset_sums_completeness_colorings
+# Conlon–Fox–Pham (2021): Subset sums, completeness and colorings
 
 [[_index|..]]
 
@@ -41,25 +46,7 @@ extremal function for subsets of [n] avoiding subset sum m exactly for
 Cn log n <= m <= n^2/(12(log n)^2) and asymptotically for larger m up to
 binom(n+1,2). Theorem 1.9 proves that a subset A of [n] with |A| at least
 C sqrt(n) has a homogeneous progression of length n in its subset sums, a
-common strengthening of Szemeredi-Vu and Freiman-Sarkozy. For problem 254
-this is the modern completeness and subset-sums structure theory and the
-natural machinery for any attack, but as the review notes record, its
-completeness criteria rest on robustness or a square-root density and modular
-condition and never on the nearest-integer divergence hypothesis, so it supplies
-context rather than a route to the exact statement. For problem 54, the
-two-class case r = 2 of Theorem 1.1 is the status-defining result: it gives a
-2-Ramsey complete sequence with |A cap [n]| <= 2C log^2 n for all n, replacing
-Burr and Erdős's C log^3 n construction, and shows that no sequence with |A
-cap [n]| <= 2c log^2 n for all large n is 2-Ramsey complete, so the sparsest
-2-Ramsey complete sequence has counting function of order log^2 n and only the
-constant factor remains; p. 3 states the Burr-Erdős bounds in this
-counting-function form and records that Erdős "later offered $100 for such an
-improvement". For problem 55, Theorem 1.1
-is the status-defining result: p. 3 recalls that for r >= 3 Burr and Erdos's
-lower bound transfers but that even for r = 3 no r-Ramsey complete sequence
-with |A cap [n]| = n^{o(1)} was known, that Erdos offered a prize for any
-non-trivial result, and that "Our first theorem solves both this problem and
-that above at once".
+common strengthening of Szemeredi-Vu and Freiman-Sarkozy.
 
 The retained folder-name PDF is arXiv:2104.14766v1, stamped 30 April 2021, 75
 pages, the only version on the arXiv listing on 17 September 2026; no journal
@@ -76,23 +63,6 @@ The arXiv record (https://arxiv.org/abs/2104.14766, read 2026-10-02) names the
 Creative Commons Attribution 4.0 license.
 
 Source: <https://arxiv.org/abs/2104.14766>.
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0254/_index|#254]],
-[[../wiki/problems/ramsey_theory/E0055/_index|#55]],
-[[../wiki/problems/ramsey_theory/E0054/_index|#54]] (Theorem 1.1 at r = 2, p. 3: the order
-log^2 n of the sparsest 2-Ramsey complete sequence, lowering Burr and
-Erdős's log^3 n upper bound to the order of their log^2 n lower bound; the
-paper's own account of the prize problem on the same page),
-[[../wiki/problems/diophantine_problems/E0843/_index|#843]] (Theorem 1.2, p. 4: for every
-polynomial P of degree k whose sequence (P(m))_{m >= 1} is complete and every
-r >= 2, an r-Ramsey complete subsequence A of (P(m))_{m >= 1} with |A cap
-[n]| <= C(k) r log^2 n for all n; p. 4 introduces it with "According to
-Erdős [19], Burr subsequently proved that the sequence of k^th powers is
-r-Ramsey complete for all r >= 2, though this result was never published.
-Our next theorem subsumes this result", so at k = 2 and r = 2 the theorem
-gives that the squares are 2-Ramsey complete, the problem's question; the
-squares' completeness, the theorem's hypothesis, is Graham's criterion as
-printed on the same page applied to P(x) = x^2)
 
 **Results.**
 
@@ -119,3 +89,23 @@ printed on the same page applied to P(x) = x^2)
 - Theorem 1.9: There is C with: any A contained in [n] with |A| at least C
   sqrt(n) has subset sums containing a homogeneous arithmetic progression of
   length n, strengthening both Szemeredi-Vu and Freiman-Sarkozy.
+
+## Bears on
+
+**Bears on.** Indirect: context for the sums of the
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|cycle equation (L2)]],
+not a consumed result. L2 writes a cycle's element as rho_n/(2^n - 3^k), with
+rho_n a sum of distinct products 3^(k-i) 2^(q_i). The paper's introduction
+(Section 1.1) recalls Birch's theorem that for coprime p, q >= 2 every large
+integer is a sum of distinct numbers p^i q^j, the theorem the library's
+[[cassels_1960_representation_integers_as_sums_distinct_summands/_index|Cassels (1960)]]
+and [[fang_2017_quantitative_form_erdos_birch_theorem/_index|Fang–Chen (2017)]]
+cards treat; it also notes that the powers of 2 alone are entirely complete,
+which already settles the case p = 2, q = 3. What the paper could supply is its
+method for forcing long intervals into subset sums under coloring and density
+restrictions, with Theorem 1.1 its sharpest instance. Its theorems concern
+constructed sparse sequences, polynomial sequences and dense sets, not the
+numbers 2^a 3^b, and it says nothing about the cycle equation's sums, in which
+each power 3^(k-i) occurs once against strictly increasing powers of 2 and the
+total must be divisible by 2^n - 3^k; it gives no constraint on cycles. No
+claim or lead cites it.

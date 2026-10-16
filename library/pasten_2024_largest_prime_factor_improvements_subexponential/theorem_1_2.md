@@ -56,8 +56,3 @@ Theorem 2.1 (Evertse--Győry), Corollary 2.3 (Murty--Pasten) and Theorem 2.4
 with Lemmas 3.1 and 3.2 of the paper. Read depth: claims checked; the
 statement was read clause by clause on p. 1, the proof for its structure
 only.
-
-## Bears on
-
-No Erdős problem in the corpus is bounded by this theorem directly; it is
-the input to [[pasten_2024_largest_prime_factor_improvements_subexponential/theorem_1_1|Theorem 1.1]] on $n^2+1$.

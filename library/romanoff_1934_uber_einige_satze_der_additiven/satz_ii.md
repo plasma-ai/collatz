@@ -101,25 +101,6 @@ p. 678.
 
 ## Bears on
 
-- [[../wiki/problems/primes/E0244/_index|Problem 244]]: for an integer
-  $C\ge2$ the problem's integers $p+\lfloor C^k\rfloor$ are the integers
-  $p+C^k$, so Satz II with $a=C$ gives them positive lower density; it says
-  nothing about non-integer $C$. The problem's
-  [[../wiki/problems/primes/E0244/claims/1934_12_01_romanoff|claim page for this paper]]
-  records this partial result.
-- [[../wiki/problems/integer_sequences/E0851/_index|Problem 851]]: with
-  $a=2$, Satz II says that the integers $2^k+p$ have positive lower density,
-  the case of one prime divisor with a positive constant in place of the
-  problem's $1-\epsilon$; it does not give the density bound the problem
-  asks for.
-- [[../wiki/problems/additive_bases/E0016/_index|Problem 16]]: with $a=2$,
-  Satz II gives positive lower density to the integers $2^k+p$, and so, since
-  at most $\log x/\log2$ of them up to $x$ have $p=2$, to the odd integers of
-  that form (an observation of this page). The problem's
-  [[../wiki/problems/additive_bases/E0016/claims/2023_12_07_chen|claim page]]
-  cites the theorem for this fact; the theorem does not decide the problem.
-- [[../wiki/problems/arithmetic_functions/E0205/_index|Problem 205]]: the
-  problem lists the paper as a reference. With $a=2$, Satz II gives a
-  positive lower density of integers $2^k+m$ with $m$ prime, so
-  $\Omega(m)=1$; the problem asks about all sufficiently large integers, and
-  the theorem does not bear on its answer.
+Context for the multiplicative orders of 2 in
+[[../wiki/theory/g0_cycles/_index|the cycle question's theory area]], as the
+[[romanoff_1934_uber_einige_satze_der_additiven/_index|source card]] states.

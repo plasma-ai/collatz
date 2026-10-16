@@ -54,12 +54,3 @@ exactly $N$.
 R. J. Simpson, Regular coverings of the integers by arithmetic
 progressions, Acta Arith. 45 (1985), 145--152, whose card is
 [[simpson_1985_regular_coverings_integers_arithmetic_progressions/_index|Simpson 1985]].
-
-## Bears on
-
-[[../wiki/problems/covering_systems/E1189/_index|Problem 1189]]: for each odd
-prime $p$ the divisors of $2^{p-1}p$ greater than one form a covering set
-of which no proper subset is a covering set, so the problem's last question,
-whether infinitely many $n$ have their divisors above one forming an
-irreducible covering set, has the answer yes. The paper does not address
-the problem's other questions.

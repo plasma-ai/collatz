@@ -77,7 +77,7 @@ from Theorem 24).
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0863/_index|Problem 863]]: where the
-  constant $c_r$ of the problem exists, $c_r\le(17/5)^{1/2}r^{1/2}$, which is
-  below the bound of Theorem 24 for $r\ge18$; it says nothing about $c_r'$ or
-  the comparison the problem asks for.
+Context only, as the
+[[green_2001_number_squares_b_h_g_sets/_index|source card]] states: the
+additive-energy lane of
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/_index|the order-carrier omission route]].

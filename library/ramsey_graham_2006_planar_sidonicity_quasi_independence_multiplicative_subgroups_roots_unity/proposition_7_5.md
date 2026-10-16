@@ -71,12 +71,3 @@ Lemma 7.2 (see [[ramsey_graham_2006_planar_sidonicity_quasi_independence_multipl
 - [[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/proposition_1_2|Proposition 1.2]],
   [[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/theorem_1_4|Theorem 1.4]] (Lemma 1.5 and Remark 1.6) and
   [[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/theorem_7_4|Theorem 7.4]] (Lemma 7.2).
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: in the
-  roots-of-unity analogue it computes, for three odd prime factors, the
-  least number of dissociated (quasi-independent) or independent sets
-  covering the whole group, the covering side of the problem in a finite
-  model; the problem's research notes use the Appendix data. It concerns
-  complex roots of unity only and settles nothing about the problem.

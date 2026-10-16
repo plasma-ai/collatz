@@ -42,9 +42,9 @@ $\rho$ there exist $\alpha\in\mathbb T$ such that $\|\lambda\alpha\|>
 set $A(\Lambda)=\{\alpha:\exists\varepsilon$ such that for all $\lambda\in
 \Lambda$ $\|\lambda\alpha\|>\varepsilon\}$ has Hausdorff dimension 1."
 
-In the erdosproblems.com notation for Problem 464, with $A=\{n_k\}$ and
-$n_{k+1}\ge (1+\epsilon)n_k$, the theorem applies with $\rho=1+\epsilon$ and
-gives $\theta=\alpha$ with $\inf_k\|\theta n_k\|\ge\varepsilon(1+\epsilon)>0$,
+With $A=\{n_k\}$ and $n_{k+1}\ge (1+\epsilon)n_k$, the theorem applies with
+$\rho=1+\epsilon$ and gives $\theta=\alpha$ with
+$\inf_k\|\theta n_k\|\ge\varepsilon(1+\epsilon)>0$,
 so the fractional parts $\{\theta n_k\}$ avoid the interval
 $(-\varepsilon,\varepsilon)$ modulo $1$ and are not dense modulo $1$.
 Footnote 2 makes this separation at least $\epsilon^2/\log^2(1/\epsilon)$
@@ -124,15 +124,6 @@ theorem on the page (Pollington's paper, by contrast, cites Eggleston).
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0464/_index|Problem 464]]: an answer to the corrected
-  formulation (fractional parts of $\theta n_k$ not dense modulo $1$) with
-  the paper's own quantitative bound, footnote 2, the "Katznelson" step in
-  the erdosproblems.com list of improvements between de Mathan--Pollington and
-  Akhunzhanov--Moshchevitin; the irrationality clause follows from Claim 2
-  by the authored line above, not from Theorem 1.2 itself; p. 212 attests
-  the original solutions and the 1975 chapter.
-- [[../wiki/problems/ramsey_theory/E0894/_index|Problem 894]]: the separation from which
-  [[katznelson_2001_chromatic_numbers_cayley_graphs_z_recurrence/theorem_1_1|Theorem 1.1]]
-  colors the graph with $M>1/\varepsilon(\rho)$ colors, of order
-  $(\rho-1)^{-2}\log^2(1/(\rho-1))$ by footnote 2, where Peres and Schlag
-  quote $C\epsilon^{-2}|\log\epsilon|$.
+- [[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]:
+  context only, as an avoidance theorem for lacunary integer sequences; the
+  [[katznelson_2001_chromatic_numbers_cayley_graphs_z_recurrence/_index|source digest]] states the tie.

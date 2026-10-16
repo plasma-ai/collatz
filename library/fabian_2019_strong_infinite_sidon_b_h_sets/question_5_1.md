@@ -3,9 +3,7 @@ name: fabian_2019_strong_infinite_sidon_b_h_sets/question_5_1
 title: "Question 5.1 (p. 14): must every α-strong B_h set have lim inf S(n)/n^((1-α)/h) = 0?"
 desc: |
   Fabian, Rué and Spiegel's open question whether every α-strong B_h set S,
-  for 0 <= α < 1 and h >= 2, satisfies lim inf S(n)/n^((1-α)/h) = 0, which at
-  α = 0 and h = 3 asks Problem 41's question for a class of B_3 sets containing
-  the problem's.
+  for 0 <= α < 1 and h >= 2, satisfies lim inf S(n)/n^((1-α)/h) = 0.
 created: 2026-10-08T15:54:55Z
 updated: 2026-10-08T15:54:55Z
 ---
@@ -50,12 +48,7 @@ $\liminf S(n)/\sqrt n=0$, which the paper cites (p. 2).
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0041/_index|Problem 41]]: at $\alpha=0$
-  and $h=3$ the question asks whether every infinite $B_3$ set has
-  $\liminf S(n)/n^{1/3}=0$, the problem's question, with $B_3$ in the
-  paper's sense (distinct triple sums required only when the largest
-  elements differ) rather than the problem's (distinct triple sums apart from
-  trivial coincidences). Every set the problem considers is a $B_3$ set in
-  the paper's sense, so a yes answer at $\alpha=0$, $h=3$ would answer the
-  problem yes, and a no answer would not decide it. The paper poses the
-  question as open and does not mention the problem.
+No corpus page uses the question. The
+[[fabian_2019_strong_infinite_sidon_b_h_sets/_index|source card]]
+ties the paper's separated sums to L526's
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|theta-phase certificate lead]].

@@ -48,7 +48,3 @@ Theorem 5.4 itself rests on Proposition 4.4 (p. 20), the estimate behind
 
 The paper's Theorem 5.4 and Proposition 4.4; Lichtman's sieve computations
 (cited).
-
-## Bears on
-
-No Erdős problem page in the corpus links this corollary.

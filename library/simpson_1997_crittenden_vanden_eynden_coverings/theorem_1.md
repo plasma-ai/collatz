@@ -80,10 +80,6 @@ sharpness remark were read clause by clause on pp. 397 and 399. The proof
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: background
-  only. The research method
-  [[../wiki/research/methods/private_progression_discounts/_index|private progressions and discounted reciprocal budgets]]
-  applies Theorem 1 to the collection obtained from a finite irredundant
-  covering by deleting one class, to bound $g(P_i)$ by the number of classes
-  minus one. The theorem says nothing about odd moduli or distinct moduli, and
-  that page records that its conclusions do not resolve the problem.
+- [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|The non-lift congruence-cover route of L568]]:
+  a technique source for cover designs that mix moduli, not a consumed
+  result, as the source card says.

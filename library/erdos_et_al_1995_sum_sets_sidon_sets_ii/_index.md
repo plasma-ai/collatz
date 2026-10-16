@@ -1,17 +1,20 @@
 ---
 name: erdos_et_al_1995_sum_sets_sidon_sets_ii
-title: "Erdős et al.: On sum sets of Sidon sets, II"
+title: "Erdős–Sárközy–Sós (1995): On sum sets of Sidon sets, II"
 desc: |
   Proves a Sidon set in [1, N] has fewer than L/2 + 7L^(1/2)N^(1/4) sums in
   any length-L interval, builds an infinite Sidon set whose sum set has more
   than n^(1/3)/50 consecutive integers just after some m <= n for all large n,
-  and bounds progression coverings of B_2[g] sets.
+  and bounds progression coverings of B_2[g] sets; context for the window
+  counts of sums at L526's corner window.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T16:18:49Z
 ---
 
-# Erdős et al.: On sum sets of Sidon sets, II
+# Erdős–Sárközy–Sós (1995): On sum sets of Sidon sets, II
 
 [[_index|..]]
 
@@ -94,27 +97,27 @@ Corollary 1 for Sidon sets and the application to squares;
 (p. 231), the construction showing the quadratic order is attained. The
 questions of Section 7 are recorded in the digest above.
 
-## Relation to E864
-
-**Bears on.** [[../wiki/problems/additive_bases/E0864/_index|Problem 864]]:
-background only. The paper proves nothing about sets with one repeated sum,
-and the problem page does not cite it. Its results concern the same
-objects: Theorem 1 bounds the sums of a Sidon set in an interval, and
-Theorem 3 bounds coverings of sets in $B_2[g]$.
-
-Write $n=|A|$ and $r_A(s)=|\{(a,b)\in A^2:a\leq b,\ a+b=s\}|$, exactly the
-paper’s representation convention (Eq. (1.1), p. 221). E864 permits one sum
-$s_0$ with $r_A(s_0)>1$; every other sum has one representation. Hence
-$|A+A|=n(n+1)/2-(r_A(s_0)-1)$, taking the subtraction as zero when there is no
-exceptional sum. The exceptional representations use disjoint elements, apart
-from a possible diagonal pair, so $r_A(s_0)\leq\lfloor(n+1)/2\rfloor$. Together
-with $A+A\subseteq[2,2N]$, this gives only $n\leq(2+o(1))\sqrt N$, short of
-E864’s proposed $2/\sqrt3$ constant.
-
-Theorem 1 does not apply to such sets: its proof, Eq. (3.8), uses that each
-positive difference occurs at most once, and a repeated sum $a+b=c+d$ with
-$a<c\leq d<b$ repeats the difference $c-a=b-d$. Theorem 3 applies with $g=r_A(s_0)$, which
-may grow with $n$, and then gives no bound of the order E864 asks for.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result. The
+closed
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|theta-phase certificate lead on L526's corner window]]
+bounds $N(t)$, the number of source pins in a window of $W$ consecutive
+residues modulo $P$, by 1,653 uniformly in $t$, through a spacing certificate
+and a pigeonhole step that the lead places in the Sidon/$B_h[g]$ family; brute
+force there finds a maximum of 4 on the unrestricted relaxation.
+[[erdos_et_al_1995_sum_sets_sidon_sets_ii/theorem_1|Theorem 1]] is a bound of
+that shape for integers: uniformly in $K$, fewer than
+$L/2+7L^{1/2}N^{1/4}$ sums of a Sidon set in $\{1,\ldots,N\}$ lie in
+$(K,K+L]$, proved through squared local counts and the uniqueness of positive
+differences (Eqs. (3.8)–(3.16)). It does not apply as stated: the lead's pins
+are sums of $b_0$ and three states from a 57-element alphabet, read modulo
+$P$, and their differences are not shown to be distinct. The open
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/carry_spectrum_order_gaps/_index|carry-spectrum order-gaps route]]
+asks for one-sided gap bounds of the carry spectrum near its targets, another
+question about how sums fall in short windows; the paper's run and covering
+results (Theorems 2 to 4) concern Sidon and $B_2[g]$ sets only and say
+nothing about carry spectra. No claim or lead cites the source.

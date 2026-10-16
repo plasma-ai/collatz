@@ -65,10 +65,8 @@ $16\bmod32$, $32\bmod64$, $0\bmod64$.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]: every
-  Sierpiński number the proof produces has the finite covering set
-  $\{3,5,17,257,65537,641,6700417\}$, so the construction gives the kind of
-  example the problem asks to avoid. It neither proves nor disproves the
-  problem; it shows that Sierpiński numbers with a finite covering set include
-  $\gg x^{1/5}$ Carmichael numbers up to $x$ for all large
-  $x$.
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|L527's pair-rigidity saturation route]]:
+  context only; the covering criterion is a printed specimen of the
+  covering-congruence lane that the route's literature pass swept, as the
+  [[banks_et_al_2014_sierpinski_carmichael_numbers/_index|source card]]
+  explains.

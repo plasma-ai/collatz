@@ -88,11 +88,6 @@ his *Orthogonal Polynomials*, p. 282, Theorem 11.1.2).
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E0990/_index|Problem 990]]: the problem asks
-  whether the discrepancy of the root arguments over intervals is
-  $\ll(n\log M)^{1/2}$ with $n$ the number of nonzero coefficients and $M$
-  the paper's $P$. Theorem I proves a bound of that shape with the degree in
-  place of the number of nonzero coefficients, with the constant $16$, for
-  closed intervals $[\alpha,\beta]\subseteq[0,2\pi]$ and polynomials with
-  $a_0a_n\ne0$. The paper does not consider the number of nonzero
-  coefficients.
+- [[../wiki/theory/g2_divergence/gf/_index|The orbit generating-function lane]]:
+  a possible technique for the zeros of the sections of its integer series,
+  not a consumed result, as the source card says.

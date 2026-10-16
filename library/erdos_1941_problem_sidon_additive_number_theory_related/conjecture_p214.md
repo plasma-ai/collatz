@@ -46,11 +46,3 @@ None in the paper; it is stated as a conjecture.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0763/_index|Problem 763]]: the
-  problem asks whether $\sum_{n\le N}1_A\ast1_A(n)=cN+O(1)$ can hold for
-  some $c>0$, which is the identity this conjecture says is impossible. The
-  paper proves nothing towards it; the problem page records its resolution
-  by later work.

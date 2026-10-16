@@ -75,8 +75,7 @@ $S\cup T$ is a composite cover with distinct moduli.
 The input is the existence of one cover with distinct moduli whose minimum
 modulus exceeds $12$, taken from Guy's book and not proved in the paper. The
 paper says nothing about whether such covers exist for every lower bound on
-the minimum modulus, the question of
-[[../wiki/problems/covering_systems/E0002/_index|Problem 2]].
+the minimum modulus.
 
 **Bears on.** The supply of composite covers used by the homogeneous lifting
 method, with the stated external limitation.

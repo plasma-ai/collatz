@@ -72,12 +72,3 @@ product below $1/2$ for $B$ large, and the whole product is below $1$.
 
 Lemma 1 of the same paper (p. 31), summarized above, and Dirichlet's
 approximation theorem.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E0256/_index|Problem 256]]: only as the tool
-  for
-  [[erdos_1959_product/theorem_2|Theorem 2]], whose page states the
-  relation. Theorem 1 itself bounds a product with exponents $1,\ldots,n$ at
-  every point of the circle outside the exceptional set, and gives no bound
-  for $f(n)$.

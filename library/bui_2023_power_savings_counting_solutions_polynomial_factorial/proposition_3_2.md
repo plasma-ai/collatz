@@ -92,9 +92,7 @@ Not checked here.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0393/_index|Problem 393]]: through
-  the deduction of Proposition 3.1 and Theorem 1.1, the count of $n\le N$
-  with $f(n)=m$ that Theorem 1.1 bounds by $\ll_mN^{33/34}$ (by the problem
-  page's reduction to $n!=P_S(a)$) is also
-  $\ll_{m,\epsilon}N^{12\sqrt2-16+\epsilon}$; neither bound decides the
-  growth of $f(n)$.
+- [[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699's Padé pinches]]:
+  a possible technique only, as the
+  [[bui_2023_power_savings_counting_solutions_polynomial_factorial/_index|source card]]
+  explains; no lead or claim consumes the result.

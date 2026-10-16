@@ -65,11 +65,3 @@ runs of zeros.
 unproved;
 [[borwein_1990_questions_erdos_graham_numbers_form_sum_g_n_2_g_n/algorithm_1|Algorithm 1]];
 Proposition 3(b) of the same paper and its proof (p. 384).
-
-## Bears on
-
-- [[../wiki/problems/irrationality/E0260/_index|Problem 260]]: under the
-  unproved Conjecture 1 it shows that the irrationality criterion of
-  Corollary 2 cannot be weakened to gaps of order $\log_2g_n$; the paper does
-  not say whether these representations have $g_n/n\to\infty$, and the
-  result does not decide the problem.

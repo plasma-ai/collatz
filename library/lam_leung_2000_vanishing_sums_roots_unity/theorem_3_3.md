@@ -81,8 +81,6 @@ pages here are those of the edition read, named on the
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: when $n$
-  has at most two distinct prime divisors, every vanishing sum of $n$-th roots
-  of unity with nonnegative integer coefficients decomposes into rotated prime
-  cycles; this constrains positive relations in a roots-of-unity
-  construction and is not a result about the problem.
+- [[../wiki/research/g2_divergence/gf/_index|The orbit generating-function line]]:
+  context only, for root-of-unity sums with nonnegative integer weights; the
+  source card states the tie.

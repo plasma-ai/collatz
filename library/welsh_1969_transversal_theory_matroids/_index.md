@@ -1,16 +1,20 @@
 ---
 name: welsh_1969_transversal_theory_matroids
-title: "Transversal theory and matroids"
-desc: >
-  Reconstructs Welsh's finite matroid criteria for transversals with
-  prescribed and bounded multiplicities, with two false printed theorems
-  separated from corrected compilation results.
+title: "Welsh (1969): Transversal theory and matroids"
+desc: |
+  Welsh's finite matroid criteria for transversals with prescribed and
+  bounded multiplicities, reconstructed relative to Rado's theorem, with two
+  false printed theorems separated from corrected results. Context for the
+  Hall–Rado step behind the Tarski alternative in the L526 and L529
+  paradoxical-decomposition leads.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-05T17:04:17Z
-updated: 2026-10-08T18:10:39Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# Transversal theory and matroids
+# Welsh (1969): Transversal theory and matroids
 
 [[_index|..]]
 
@@ -21,6 +25,8 @@ updated: 2026-10-08T18:10:39Z
 [[welsh_1969_transversal_theory_matroids/perfect_corollary|perfect_corollary]]: Derives the finite rank-defect criterion from Rado's theorem by adjoining free dummy coloops, including all empty and out-of-range cases.
 
 [[welsh_1969_transversal_theory_matroids/source_corrections|source_corrections]]: Records two false printed theorems, one missing existence condition, and the lesser notation, endpoint, and index repairs used in this compilation.
+
+[[welsh_1969_transversal_theory_matroids/source_record.json|source_record.json]]: ...
 
 [[welsh_1969_transversal_theory_matroids/theorem_10|theorem_10]]: Specializes the rank criterion to the loop matroid on a prescribed subset and proves the exact contains-U conditions.
 
@@ -130,10 +136,28 @@ statement is exact, but its original proof has not been compiled here. The
 ordinary transversal-matroid theorem, Hall's theorem, and finite basis
 extension link to complete canonical proofs. The Perfect corollary is proved
 locally relative to Rado. No unrestricted infinite-family theorem, modern
-status claim, formalization, or Erdős-problem resolution is asserted.
-
-**Bears on.** No Erdős problem: the paper names none, no problem page cites
-it, and none of its results is recorded here as bearing on one.
+status claim or formalization is asserted.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context for the Tarski alternative in the corpus's
+paradoxical-decomposition leads.
+[[ceccherini_grigorchuk_delaharpe_1999_amenability/theorem_7|Ceccherini-Silberstein, Grigorchuk and de la Harpe's Theorem 7]]
+(invariant mean or paradoxical decomposition, exactly one) is derived in their
+paper from Theorems 25 and 32 through a Hall–Rado theorem, their Theorem 35,
+which the corpus has not read.
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|L526's gt_tarski_side lead]]
+asks on which side of that alternative Kohl's group G_T falls, and
+[[../wiki/research/spine_potential/no_divergent_orbit_l529/leads/banach_tarski_mean_channel/_index|L529's closed banach_tarski_mean_channel lead]]
+records why the alternative carries no divergence information. Welsh's
+criteria are finite Hall–Rado statements: a finite family has disjoint
+representatives, a prescribed number from each set, exactly when the union of
+every subfamily has at least as many elements as the subfamily's total
+multiplicity ([[welsh_1969_transversal_theory_matroids/theorem_7|Theorem 7]]),
+with matroid rank versions relative to Rado's theorem. They are finite and say
+nothing about infinite families, groups, means or paradoxical decompositions,
+and this card does not identify them with Theorem 35 of that paper. Context
+only: no lead or claim consumes the paper, and no verdict changes.

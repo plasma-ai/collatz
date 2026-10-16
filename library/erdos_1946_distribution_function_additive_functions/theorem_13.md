@@ -45,9 +45,4 @@ named on the [[erdos_1946_distribution_function_additive_functions/_index|source
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0491/_index|Problem 491]]: the theorem gives $f(n)=c\log n$, the problem's conclusion with
-  error term 0, for additive $f$ with $f(n+1)-f(n)\to0$, a hypothesis
-  that implies the problem's bounded differences.
-- [[../wiki/problems/arithmetic_functions/E1122/_index|Problem 1122]]: related only: the theorem's hypothesis $f(n+1)-f(n)\to0$ differs
-  from the problem's and does not imply it, since $f(n)=-\log n$ satisfies
-  it and decreases at every $n$.
+None directly.

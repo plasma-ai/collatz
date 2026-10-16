@@ -42,13 +42,3 @@ None in the paper; it is stated as a conjecture.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0028/_index|Problem 28]]: the problem's
-  hypothesis that $A+A$ contains all but finitely many integers is the
-  conjecture's hypothesis $f(n)>0$ for large $n$, and its conclusion
-  $\limsup1_A\ast1_A(n)=\infty$ is the conjecture's conclusion, since
-  $1_A\ast1_A(n)$ counts ordered pairs as $f$ does. The problem page states
-  it over $A\subseteq\mathbb N$, the paper over positive integers. The paper
-  states the conjecture and proves nothing towards it.

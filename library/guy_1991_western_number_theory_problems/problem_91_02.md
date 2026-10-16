@@ -5,7 +5,7 @@ desc: |
   Erdős's 1991 question whether any n+2 integers in [1, 2n] include one
   equal to a sum of consecutive members, Pomerance's printed counterexample
   for n = 2k with k odd, k ≥ 5, and Erdős's follow-up conjecture that
-  n + c members suffice; a finite form of the condition of Problem 839.
+  n + c members suffice.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -65,13 +65,3 @@ reader.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0839/_index|Problem 839]]: the
-  problem concerns infinite sequences in which no member is a sum of
-  consecutive earlier members, and asks whether they must be sparse
-  ($\limsup a_n/n=\infty$). This item asks the same avoidance condition for
-  finite sets in $[1,2n]$, and Pomerance's sets are finite sets with the
-  condition and $n+2$ members in $[1,2n]$. The set draws no consequence for
-  infinite sequences and records no result on the problem.

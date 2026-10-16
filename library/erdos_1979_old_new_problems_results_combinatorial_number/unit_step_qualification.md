@@ -10,10 +10,8 @@ updated: 2026-10-05T05:52:35Z
 
 ***
 
-**Source and attribution.** The qualification is recorded on
-[erdosproblems.com/188](https://www.erdosproblems.com/188), accessed
-5 September 2026, which credits the observation to Alon. The proof below
-spells out the elementary van der Waerden argument. It clarifies the
+**Source and attribution.** The proof below spells out the elementary van
+der Waerden argument. It clarifies the
 [[erdos_1979_old_new_problems_results_combinatorial_number/conjecture_p331|unnumbered historical question]];
 it is not presented as a numbered theorem or a proof printed in the
 1979 paper or 1980 monograph.
@@ -60,5 +58,3 @@ without a measurability or density hypothesis on the coloring.
 
 **Depends on.** The finite two-color van der Waerden theorem stated above
 and translation by a unit vector.
-
-**Bears on.** [[../wiki/problems/discrete_geometry/E0188/_index|#188]].

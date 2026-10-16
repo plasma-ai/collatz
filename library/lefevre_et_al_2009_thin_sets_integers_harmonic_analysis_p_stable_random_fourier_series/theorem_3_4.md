@@ -67,10 +67,9 @@ None within the paper.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: for a finite
-  set $A$ of positive integers, quasi-independence is the problem's
-  dissociation, so (3.3) bounds the largest dissociated subset of $A$ below by
-  $K^{-1}[\![A]\!]_2^2/|A|$. With Pisier's criterion (Theorem 3.3, p. 10), it
-  gives $q(A)\ge c|A|$ for all finite subsets of a Sidon set. It is a
-  single-set extraction bound and says nothing about partitioning an infinite
-  set into finitely many dissociated sets.
+- [[../wiki/research/g0_cycles/real_relaxation_barrier_l5/doors/s_unit_subspace_recast/_index|L5's S-unit door]]
+  and
+  [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/staircase_descent_theorem/_index|L526's staircase descent lead]]:
+  background only; the
+  [[lefevre_et_al_2009_thin_sets_integers_harmonic_analysis_p_stable_random_fourier_series/_index|source card]]
+  states the tie.

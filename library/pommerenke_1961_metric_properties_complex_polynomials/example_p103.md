@@ -5,7 +5,8 @@ desc: |
   A lemniscate set whose projection onto every line has measure greater
   than 2.386, obtained from the "5-Stern" through the approximation theorem,
   with Theorem 7's complementary bound that some projection of a capacity-1
-  set has measure less than 3.30; the negative answer to Problem 1043.
+  set has measure less than 3.30; the negative answer to Problem 10a of the
+  1958 paper.
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T01:29:58Z
 ---
@@ -77,22 +78,3 @@ held); for Theorem 7, the perimeter bound $10.36$ for curves enclosing a
 capacity-1 set from the author's Einige Sätze über die Kapazität ebener
 Mengen, Math. Ann. 141 (1960), 143--152, Theorem 2 (the paper's [12], not
 held), and the Cauchy width formula from Bonnesen and Fenchel (1934).
-
-## Bears on
-
-- [[../wiki/problems/analysis/E1043/_index|Problem 1043]]: the negative answer. The
-  problem asks for a line onto which $\{|f|\le1\}$ projects to measure at
-  most 2; the example has every projection above $2.386$. Theorem 7 shows
-  the largest possible minimal projection is below $3.30$, and
-  Theorem 6 (p. 102) shows every projection of a degree-$n$ lemniscate set
-  has measure at most $4\cdot2^{-1/n}$. The disproof rests on the unheld
-  5-Stern of the author's Math. Ann. 139 paper, not on the 1959 note
-  filed as
-  [[analysis/pommerenke_1959_some_problems_erdos_herzog_piranian/_index|pommerenke_1959_some_problems_erdos_herzog_piranian]],
-  which this paper cites for Problem 10b (Theorem 2, p. 98); the
-  erdosproblems.com status "DISPROVED (LEAN)" was not traced to a formal proof
-  here.
-- [[../wiki/problems/polynomials/E0509/_index|Problem 509]]: context only. A cover of
-  $E$ by disks with radii summing to at most 2 projects onto every line to
-  measure at most 4, which the example does not contradict; the paper
-  states no result on the covering question.

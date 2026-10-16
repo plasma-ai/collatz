@@ -1,22 +1,26 @@
 ---
 name: erdos_1955_remarks_number_theory_hebrew
+title: "Erdős (1955): Some remarks on number theory (in Hebrew)"
 desc: |
-  Three notes: continuum many reals with pairwise far-apart power sequences
-  [a^n] without choice, a shift covering many integers, and products of two
-  factors.
+  Three unrelated notes: without choice, continuum many reals a whose integer
+  parts [a^n] are pairwise far apart, through a criterion for a real not to be
+  a Liouville number; a shift theorem for complementary halves of [1, 4n]; and
+  at most o(n^2/(log n)^alpha) distinct products ab with a, b <= n. Section 1
+  is context for Mahler's 3/2 problem and the distribution of x alpha^n.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T17:25:16Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# erdos_1955_remarks_number_theory_hebrew
+# Erdős (1955): Some remarks on number theory (in Hebrew)
 
 [[_index|..]]
 
 [[erdos_1955_remarks_number_theory_hebrew/conjecture_p48|conjecture_p48]]: The paper asks whether two sequences of integers up to n whose products
 a_i b_j are all distinct must satisfy xy < c_3 n^2/log n, and gives two
-constructions showing the bound would be best possible; the statement of
-Problem 490.
+constructions showing the bound would be best possible.
 
 [[erdos_1955_remarks_number_theory_hebrew/inequality_11|inequality_11]]: The count A(n) of integers up to n^2 that are a product of two integers
 not exceeding n is o(n^2), indeed o(n^2/(log n)^alpha) for some alpha > 0,
@@ -68,30 +72,12 @@ of prime factors, and asks whether, when all products a_i b_j of a_1 < ... <
 a_x <= n and b_1 < ... < b_y <= n are distinct, xy < c_3 n^2 / log n, with two
 constructions showing this would be best possible.
 
-Nothing in the paper touches the normalized prime gaps (p_{n+1}-p_n)/log n of
-[[../wiki/problems/primes/E0005/_index|Problem 5]], whose erdosproblems.com
-commentary cites this note under the key [Er55] for a theorem the note does not
-contain.
-
 Source: <https://users.renyi.hu/~p_erdos/1955-13.pdf>.
 
 **Read status.** Claims checked: the theorem of Section 1 with its lemma and
 question, the result and question of Section 2, inequality (11) and the
 question of Section 3 were read clause by clause on the page images of pp.
 45--48, Hebrew text and English summary; the proofs were followed in outline.
-
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0036/_index|#36]]:
-with N = 2n, Section 2 proves the bound c >= 1/4 for partitions of {1, ..., 2N}
-with N even, reports Scherk's c >= 1 - 1/sqrt 2, and asks whether c = 1/2 is
-admissible (p. 47). [[../wiki/problems/integer_sequences/E0490/_index|#490]]:
-the question of p. 48 is the problem's statement, with the integers up to n/2
-against the primes in (n/2, n) as the sharpness example; the paper states no
-bound toward it, though inequality (11) gives at once xy <= A(n) =
-o(n^2/(log n)^alpha), a consequence the paper does not draw.
-[[../wiki/problems/integer_sequences/E0896/_index|#896]]: the count F(A,B)
-is at most A(N), so inequality (11) gives max F(A,B) = o(N^2/(log N)^alpha)
-for some alpha > 0, weaker than the order the problem page records; the
-paper does not mention this quantity.
 
 **Results.**
 [[erdos_1955_remarks_number_theory_hebrew/main_theorem|The main theorem of Section 1]]
@@ -105,3 +91,22 @@ paper does not mention this quantity.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Section 1 is context for the corpus's questions on the powers of
+a real number.
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+asks for a positive real x with every fractional part of x (3/2)^n in
+[0, 1/2), and [[mahler_1968_powers_three_halves/_index|Mahler (1968)]] works
+through the integer and fractional parts of x (3/2)^n (his recurrence (2)).
+Erdős studies the integer parts [a^n] of the powers of a single real a, asks
+when two such sequences come close, and reduces that, by Hartman's remark, to
+Liouville approximations of log a / log b. His non-Liouville criterion
+([[erdos_1955_remarks_number_theory_hebrew/main_theorem|the lemma of p. 46]]),
+reduced approximations within 1/(2b_n^2) whose denominators grow at most
+polynomially from one to the next, is a possible technique for certifying that
+a ratio of logarithms is not a Liouville number. The paper says nothing about
+the fractional parts of x alpha^n, about 3/2 or about Z-numbers, and Sections
+2 and 3 do not bear on the corpus. Context only: no lead or claim consumes it,
+and no verdict changes.

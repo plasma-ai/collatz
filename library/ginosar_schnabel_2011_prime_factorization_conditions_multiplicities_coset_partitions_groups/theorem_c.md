@@ -68,7 +68,7 @@ preprint named on the
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: Theorem C
-  says no finite group of order $p_1^{n_1}p_2^{n_2}p_3^{n_3}$ with
-  $p_1<p_2<p_3$ and $p_2>3$ has a partition into more than one coset of
-  pairwise different sizes. It says nothing about orders divisible by $6$.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context for its residue-class partitions of $\mathbb Z$, as the
+  [[ginosar_schnabel_2011_prime_factorization_conditions_multiplicities_coset_partitions_groups/_index|source card]]
+  explains; not consumed.

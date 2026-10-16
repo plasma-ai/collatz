@@ -34,10 +34,3 @@ $$
 
 p. 373: from [[ford_2008_distribution_integers_divisor_given_interval/theorem_1|Theorem 1]] and
 $\sum_{n\le x}\tau^+(n)=\sum_kH(x,2^k,2^{k+1})$.
-
-## Bears on
-
-- [[../wiki/problems/divisors/E0448/_index|Problem 448]]: the order of
-  $\sum_{n\le x}\tau^+(n)$, the companion estimate the problem page mentions,
-  not the question the problem states. The problem writes the dyadic
-  intervals as $[2^k,2^{k+1})$, the paper as $(2^k,2^{k+1}]$.

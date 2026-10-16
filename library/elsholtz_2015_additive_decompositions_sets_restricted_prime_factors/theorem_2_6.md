@@ -60,11 +60,3 @@ $A(x)B(x)\gg\pi(x)$.
 
 Lemma 3.2 (Montgomery's large sieve, pp. 7-8) and Lemma 3.3 (Gallagher's
 larger sieve, p. 8); Theorem 7.1 (Hildebrand, p. 26).
-
-## Bears on
-
-- [[../wiki/problems/primes/E0431/_index|Problem 431]]: a restriction only.
-  Two infinite sets $A$ and $B$ of positive integers whose sumset agrees with the primes up to
-  finitely many exceptions satisfy the hypotheses, so both counting functions
-  would have to lie in the stated range. The theorem does not decide the
-  problem.

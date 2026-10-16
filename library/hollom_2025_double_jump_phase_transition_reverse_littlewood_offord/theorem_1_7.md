@@ -48,9 +48,5 @@ $2^{-(n-1)/2}$; that construction is printed as
 The theorem is the negative half of the double jump: with
 [[hollom_2025_double_jump_phase_transition_reverse_littlewood_offord/theorem_1_4|Theorem 1.4]]
 it separates radius one from every larger radius for odd $n$. It does not
-touch the radius-$\sqrt2$ statement of Problem 395. This page records no
+touch the radius-$\sqrt2$ question. This page records no
 proof coverage and no verification tier.
-
-**Bears on.** [[../wiki/problems/analysis/E0395/_index|#395]] — disproves the odd-$n$
-unit-radius conjecture recorded in Section 4 of the
-He–Juškevičius–Narayanan–Spiro paper cited on the problem page.

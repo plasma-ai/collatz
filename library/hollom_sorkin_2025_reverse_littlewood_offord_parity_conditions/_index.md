@@ -1,16 +1,20 @@
 ---
 name: hollom_sorkin_2025_reverse_littlewood_offord_parity_conditions
+title: "Hollom–Sorkin (2025): Reverse Littlewood–Offord problems with parity conditions"
 desc: |
-  Constructs odd-n planar unit vectors whose signed sum lies in the closed
-  unit disk with probability exactly 2^{-floor(n/2)}, and proves that for n
-  of parity opposite to d some signed sum of unit vectors in d-space has
-  norm at most root of d minus epsilon, with epsilon = 2^{-100} d^{-80}.
+  Odd-n planar unit vectors whose Rademacher signed sum lies in the closed
+  unit disk with probability exactly 2^{-floor(n/2)}, and, for n of parity
+  opposite to d, a signing of unit vectors in d-space of norm at most
+  sqrt(d - epsilon), epsilon = 2^{-100} d^{-80}. Small-ball context beside
+  the Littlewood–Offord adjacency of L371's cycle carry sums; not consumed.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-21T06:17:37Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# hollom_sorkin_2025_reverse_littlewood_offord_parity_conditions
+# Hollom–Sorkin (2025): Reverse Littlewood–Offord problems with parity conditions
 
 [[_index|..]]
 
@@ -116,6 +120,15 @@ repeats Question 1.4, exhibits for $d=3$, $n=4$ a family of tight examples
 with minimum signed-sum norm $\sqrt2$, and suggests $n=d+1$ as a starting
 point.
 
+Theorem 1.3 gives the exponential upper bound for the odd-$n$ unit-radius
+variant of Erdős's 1945 question, matching the exponential lower bound
+$\tfrac14(0.525)^n$ of
+[[hollom_2025_double_jump_phase_transition_reverse_littlewood_offord/theorem_1_6|Hollom–Portier–Souza Theorem 1.6]]
+up to the base. Theorem 1.5 concerns the higher-dimensional parity
+variant. Neither touches the exact radius-$\sqrt2$ question, which Theorem
+1.1 of He, Juškevičius, Narayanan and Spiro (2024), *On the reverse
+Littlewood–Offord problem of Erdős*, settles.
+
 ## Source issues
 
 The issues below were found on the page images at filing and are
@@ -176,17 +189,16 @@ Theorem 1.3 or of Theorem 1.5.
 The rearrangement on p. 12 leading to display (5.3) was checked
 independently and is correct; in particular no factor four is missing.
 
-## Relation to problem 395
+## Bears on
 
-Theorem 1.3 gives the exponential upper bound for the odd-$n$ unit-radius
-variant of the erdosproblems.com question, matching the exponential lower bound
-$\tfrac14(0.525)^n$ of
-[[hollom_2025_double_jump_phase_transition_reverse_littlewood_offord/theorem_1_6|Hollom–Portier–Souza Theorem 1.6]]
-up to the base. Theorem 1.5 concerns the higher-dimensional parity
-variant. Neither touches the exact radius-$\sqrt2$ question, which
-[[analysis/he_2024_reverse_littlewood_offord_problem_erdos/theorem_1_1|He–Juškevičius–Narayanan–Spiro Theorem 1.1]]
-settles.
-
-**Bears on.** [[../wiki/problems/analysis/E0395/_index|#395]] — the odd-$n$ unit-radius
-variant (Theorem 1.3) and the higher-dimensional parity variant (Theorem
-1.5); not the exact erdosproblems.com question.
+**Bears on.** The corpus meets Littlewood–Offord theory on the cycle side:
+[[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|the hardness frontier register]]
+records the exact two-word bottom spectrum of the cycle-word carry sums S(w)
+in [[../wiki/theory/g0_cycles/L371_t_equals_f/_index|L371 (ii)]] as adjacent
+to Tao's 2011 Littlewood–Offord reduction, which no library card holds. This
+paper works on the reverse problem, how small the probability can be that a
+Rademacher signed sum of unit vectors lands in a ball about the origin, and
+when some signing lands there, so it is context for that adjacency, not an
+input. Its vectors are Euclidean unit vectors with free signs, while the carry
+sums of L371 are integers built from powers of 2 and 3 with no signs to
+choose, and it establishes nothing about S(w), its spectrum or any cycle cell.

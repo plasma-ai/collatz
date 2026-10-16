@@ -1,14 +1,19 @@
 ---
 name: letwin_2026_maxima_littlewood_polynomials_1_1
+title: "Letwin–Sawhney (2026): On the maxima of Littlewood polynomials on [-1,1]"
 desc: |
   Determines the almost sure lower envelope of the maximum of a random
-  Littlewood polynomial on the interval from minus one to one.
+  Littlewood polynomial on the interval from minus one to one, through a
+  small-ball estimate for a Gaussian process. Random-model context for the
+  {0,1} parity series of the generating-function lane's Probe D door.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T17:47:53Z
 ---
 
-# letwin_2026_maxima_littlewood_polynomials_1_1
+# Letwin–Sawhney (2026): On the maxima of Littlewood polynomials on [-1,1]
 
 [[_index|..]]
 
@@ -63,13 +68,6 @@ and Zygmund and reiterated by Erdős (p. 1).
 
 Source: <https://arxiv.org/abs/2604.19294v1>.
 
-**Bears on.** [[../wiki/problems/polynomials/E0524/_index|#524]]: Theorem 1.1
-gives the almost sure lower envelope of the maximum on [-1,1] of a random
-Littlewood polynomial, and with Theorem 1.2 (through Lemma 5.1, p. 18) the
-almost sure liminf of log(||f_n||_infinity/sqrt(n))/(log log n)^{1/3},
-which is -(3 pi^2/4)^{1/3}, for the question the paper says Erdős reiterated from Salem and Zygmund (p. 1); the paper's f_n has coefficients
-indexed 0 <= k <= n, the problem's sum runs over 1 <= k <= n.
-
 **Results.** Labels and pages are those of v1.
 
 - [[letwin_2026_maxima_littlewood_polynomials_1_1/theorem_1_1|Theorem 1.1]]
@@ -83,3 +81,23 @@ indexed 0 <= k <= n, the problem's sum runs over 1 <= k <= n.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: random-model context for the generating-function
+lane, not a consumed result. The
+[[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/parity_series_probe/_index|parity-series door (Probe D)]]
+of
+[[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/_index|L172's research]]
+attaches to each orbit the power series $\pi_n(z)=\sum_k(a_k\bmod2)z^k$, with
+coefficients in $\{0,1\}$ and radius 1, and asks for any handle on its
+behavior at the unit circle. Writing the coefficients as
+$(1+\varepsilon_k)/2$ with $\varepsilon_k=\pm1$ makes each truncation half
+the sum of $\sum_{k\le n}z^k$ and a Littlewood polynomial, and
+[[letwin_2026_maxima_littlewood_polynomials_1_1/theorem_1_1|Theorem 1.1]]
+gives the almost sure lower envelope of the maximum on $[-1,1]$ of a random
+Littlewood polynomial, a size the paper reads off near the endpoints $\pm1$.
+What it could supply is a baseline for random signs and a possible technique
+(the Brownian coupling at the endpoints). It establishes nothing about a
+particular sign sequence, the parity word of a Collatz orbit, rationality or
+a natural boundary, and no claim or lead cites it.

@@ -63,6 +63,3 @@ This lower bound makes the subsequent $\log d$ estimates meaningful.
 ordering and double counting. It supplies the weights for
 [[fornal_2026_large_gcd_disjoint_residue_classes/lemma_4_1|the structural lemma]] and
 [[fornal_2026_large_gcd_disjoint_residue_classes/proposition_2_2|the weighted estimate]].
-
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]], through
-[[fornal_2026_large_gcd_disjoint_residue_classes/corollary_1_2|the extremal-family consequence]].

@@ -81,13 +81,8 @@ of the same paper.
 
 ## Bears on
 
-- [[../wiki/problems/polynomials/E0523/_index|Problem 523]]: the problem
-  asks whether, for $f(z)=\sum_{0\le k\le n}\epsilon_kz^k$ with independent
-  uniform signs, $\max_{\lvert z\rvert=1}\lvert f(z)\rvert=(C+o(1))\sqrt{n\log n}$
-  almost surely for some constant $C>0$. The remark's limit gives $C=1$ for
-  Halász's $P_n$, indexed from $k=1$; the problem's polynomial has $n+1$
-  terms indexed from $0$, and since dividing by $z$ does not change the
-  modulus on $\lvert z\rvert=1$ it has the law of $P_{n+1}$, while
-  $\sqrt{(n+1)\log(n+1)}/\sqrt{n\log n}\to1$. The upper half rests on the
-  paper's statement that its argument applies to the rotated real parts,
-  which the paper does not write out.
+- [[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/parity_series_probe/_index|L172's parity-series probe]]:
+  context only; the remark gives the random-coefficient baseline for the
+  unit-circle size of the door's $\{0,1\}$ parity series, as the
+  [[halasz_1973_result_salem_zygmund_concerning_random_polynomials/_index|source card]]
+  explains.

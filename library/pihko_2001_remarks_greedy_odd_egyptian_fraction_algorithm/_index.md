@@ -1,16 +1,20 @@
 ---
 name: pihko_2001_remarks_greedy_odd_egyptian_fraction_algorithm
+title: 'Pihko (2001): Remarks on the "greedy odd" Egyptian fraction algorithm'
 desc: |
   States the open problem whether the greedy odd Egyptian fraction algorithm
   always stops for a reduced fraction with odd denominator, shows that every
   prescribed number of steps occurs for infinitely many fractions, and builds
-  families whose numerators rise in the first steps.
+  families whose numerators rise in the first steps. An analogue of the 3x+1
+  problem for stopping-time and trajectory constructions.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T01:15:00Z
 updated: 2026-10-08T14:49:38Z
 ---
 
-# pihko_2001_remarks_greedy_odd_egyptian_fraction_algorithm
+# Pihko (2001): Remarks on the "greedy odd" Egyptian fraction algorithm
 
 [[_index|..]]
 
@@ -131,17 +135,27 @@ Theorem 3.8 has no printed proof. Theorem 3.1, Corollary 3.3 and Lemma 3.4
 have no result pages; they are recorded above as steps toward Theorems 3.5
 to 3.8. Nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/unit_fractions/E0282/_index|#282]]: Open Problem 1.1 is
-the problem's odd-denominator question in the paper's convention, the
-greatest odd unit fraction not exceeding the remainder, stated as open in
-2001. Remark 2.4 shows that this convention repeats the second denominator
-only as $x_2=x_1=3$, exactly when $a/b\ge2/3$; that later denominators
-increase strictly is a deduction recorded on its result page, not in the
-paper. Theorem 2.3 shows that every finite number of steps occurs
-infinitely often, and Theorem 3.6 gives, for each odd $a>1$, infinitely
-many fractions on which the algorithm stops after three steps. Theorems
-3.5, 3.7 and 3.8 give families on which the numerator rises in the first
-two to four steps. None of these results decides termination in general.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: an analogue for
+[[../wiki/problems/collatz/collatz_conjecture/_index|the Collatz conjecture]].
+Open Problem 1.1 asks whether a simple arithmetic step always terminates, and
+Remark 2.2 compares it with the $3x+1$ problem: the numerator can fall or, in
+the paper's case B2, rise from step to step, and termination is the occurrence
+of the numerator $1$. Theorem 2.3 realizes every number of steps on infinitely
+many fractions, and Theorems 3.5 to 3.8 prescribe initial runs of rising
+numerators on fractions $a/(2k+1)$ whose $k$ fill arithmetic progressions, the
+shape of the parity-word cylinder of
+[[../wiki/theory/g0_cycles/L118_joint_local_blindness/_index|L118]] and of
+[[everett_1977_iteration/_index|Everett's Theorem 1]] for the shortcut map,
+where every parity word of length $N$ is realized by exactly one residue class
+mod $2^N$. The sequel,
+[[pihko_2010_remarks_greedy_odd_egyptian_fraction_algorithm_ii/_index|Pihko (2010)]],
+extends the runs ending at the numerator $1$ to $a,a+1,\dots,p-1,1$ for every
+odd prime $p$. That is an analogue and a possible model for stopping-time and
+trajectory constructions, not a consumed result: the paper treats a different
+map, decides termination for no general class of fractions, and says nothing
+about Collatz orbits. No claim or lead cites the source.

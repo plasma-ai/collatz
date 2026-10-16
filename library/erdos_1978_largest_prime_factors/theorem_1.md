@@ -58,9 +58,8 @@ estimate for $\sum 1/\varphi(n)$. None is recorded here.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0371/_index|Problem 371]]: the
-  theorem does not order $P(n)$ and $P(n+1)$ and gives no density for either
-  ordering. The paper's positive lower density for each ordering
+- The theorem does not order $P(n)$ and $P(n+1)$ and gives no density for
+  either ordering. The paper's positive lower density for each ordering
   ([[erdos_1978_largest_prime_factors/corollary_p319|corollary, p. 319]])
   uses an argument similar to case (i) of this proof.
 - With

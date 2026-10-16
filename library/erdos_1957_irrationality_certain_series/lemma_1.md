@@ -62,5 +62,9 @@ Used in the proof of
 (p. 215) with $a_k$ the number of $n$ with $\varphi(n)=k$, respectively
 $\sigma(n)=k$.
 
-**Bears on.** No erdosproblems.com problem directly; it is the tool behind
-Theorem 1, and its generalization Lemma 4 the tool behind Theorem 2.
+**Bears on.**
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's tschakaloff_ramp_seed_irrationality lead]]:
+context only; the lemma is the tool behind Theorem 1, and its generalization
+Lemma 4 the tool behind Theorem 2, the Archimedean criteria the
+[[erdos_1957_irrationality_certain_series/_index|source card]] sets beside the
+lead's $2$-adic seeds.

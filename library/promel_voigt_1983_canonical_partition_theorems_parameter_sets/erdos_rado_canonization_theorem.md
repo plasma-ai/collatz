@@ -62,4 +62,8 @@ doi:10.1016/0097-3165(83)90016-x; the edition read is named on the
 
 ## Bears on
 
-No Erdős problem in the corpus cites this page.
+Prospective only: the
+[[promel_voigt_1983_canonical_partition_theorems_parameter_sets/_index|source card]]
+places the theorem beside the Ramsey gluing of
+[[../wiki/research/spine_potential/no_divergent_orbit_l529/leads/record_jump_termination/_index|the record-jump termination lead under L529]],
+for colorings with unboundedly many colors; no page cites it.

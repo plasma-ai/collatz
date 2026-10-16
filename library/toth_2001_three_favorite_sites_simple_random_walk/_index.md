@@ -1,16 +1,20 @@
 ---
 name: toth_2001_three_favorite_sites_simple_random_walk
+title: "Tóth (2001): No more than three favorite sites for simple random walk"
 desc: |
-  Proves that simple symmetric random walk on the integers almost surely has
-  four or more favorite (most visited) sites at only finitely many times, by
-  bounding the expected number of steps onto one of exactly four favorites,
-  and leaves the case of three favorites open.
+  Tóth (2001): simple symmetric random walk on the integers almost surely has
+  four or more favorite (most visited) sites at only finitely many times, by a
+  finite expected count of steps onto one of exactly four favorites; three
+  favorites stays open. A local-time tool on the stochastic-models shelf,
+  context only and not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T10:50:00Z
 updated: 2026-10-08T01:29:58Z
 ---
 
-# toth_2001_three_favorite_sites_simple_random_walk
+# Tóth (2001): No more than three favorite sites for simple random walk
 
 [[_index|..]]
 
@@ -84,12 +88,26 @@ $r=3,4,\ldots$?
 
 Only the introduction (pp. 484--486) was read. The proof was not checked,
 and nothing here is independently reviewed. The paper concerns the walk on
-$\mathbb Z$; it proves nothing about the planar walk of the problem.
-
-**Bears on.** [[../wiki/problems/analysis/E1165/_index|#1165]], as the one-dimensional
-result to which erdosproblems.com attributes the bound for $r\ge4$; the planar
-answer compiled on that page is
-[[analysis/hao_2024_favorite_sites_simple_random_walk_two/theorem_1_1|Hao, Li, Okada and Zheng, Theorem 1.1]].
+$\mathbb Z$.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, on
+[[collatz_stochastic_models|the stochastic-models shelf]] beside the
+random-walk tools the corpus already holds,
+[[caravenna_2005_positive_local_limit/_index|Caravenna's conditioned local limit theorem]]
+and
+[[janssen_van_leeuwaarden_2017_spitzer_identity/_index|Janssen and van Leeuwaarden's Spitzer identity]].
+The paper's method, the inversion of the count through inverse local times
+and the Ray--Knight representation of local times by critical Galton--Watson
+processes, is a possible technique for questions about how often a model walk
+revisits a level; no page of the corpus uses local times or favorite sites.
+The theorem concerns the simple symmetric walk on $\mathbb Z$, while the
+random-walk model of
+[[lagarias_weiss_1992_stochastic_models/_index|Lagarias and Weiss (1992)]]
+takes steps $\log 2$ and $\log(2/3)$ with probability $1/2$ each and has
+nonzero drift, so the result transfers neither to that model nor to actual
+3x+1 iterates.

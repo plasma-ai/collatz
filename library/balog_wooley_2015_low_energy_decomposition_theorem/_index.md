@@ -1,17 +1,20 @@
 ---
 name: balog_wooley_2015_low_energy_decomposition_theorem
-title: "A low-energy decomposition theorem"
+title: "Balog–Wooley (2015): A low-energy decomposition theorem"
 desc: |
-  Decomposes every finite real set into a part of low additive energy and a
-  part of low multiplicative energy, bounds the best exponent for such
-  decompositions by an integer GP-times-progression example that later
-  motivates the BSSZ construction, and adds finite-field and k-fold versions.
+  Every finite set of reals splits into a part of low additive and a part of
+  low multiplicative energy, saving |A|^(2/33); the best exponent lies in
+  [1/3, 31/33]; prime-field and k-fold versions follow. Sum-product context
+  for the small-subgroup energy lane of L526's order-carrier route; not
+  consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T02:00:29Z
 updated: 2026-10-08T16:18:49Z
 ---
 
-# A low-energy decomposition theorem
+# Balog–Wooley (2015): A low-energy decomposition theorem
 
 [[_index|..]]
 
@@ -159,9 +162,8 @@ progression is exponentially sparse. BSSZ replace \(G\) by a dense box in the
 unit lattice of a high-degree totally real number field and \(P\) by a
 high-dimensional additive lattice box. That change produces a power saving in
 both the real sumset and product set. Its sets are real algebraic integers,
-not rational integers, and the integer statement of
-[[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]] is a
-separate question.
+not rational integers, and the sum-product question for sets of integers is
+a separate one.
 
 ## Finite fields and k-fold energies
 
@@ -178,16 +180,6 @@ permissible exponent, the construction of Section 2 with (2.1), and (1.3) were
 read clause by clause on the preprint's pages. The proofs were read but not
 checked step by step.
 
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0052/_index|#52]]: the
-paper notes (pp. 2--3) that decompositions with
-\(\max\{E_+(B),E_\times(C)\}\ll|A|^{2+\varepsilon}\) would imply the
-Erdős--Szemerédi bound through (1.1); Theorem 1.2 shows they do not exist in
-general, by an example made of integers, so that route to the problem is
-closed. Theorem 1.1 itself yields only
-\(\max\{|A+A|,|A\cdot A|\}\gg|A|^{1+2/33}(\log|A|)^{-31/33}\) (an
-observation of the result page), weaker than Solymosi's bound quoted on p. 1.
-Nothing here settles the problem.
-
 **Results.**
 [[balog_wooley_2015_low_energy_decomposition_theorem/theorem_1_1|Theorem 1.1]]
 (p. 2);
@@ -202,3 +194,31 @@ serves only the earlier Theorem 4.2.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The small-subgroup energy lane of
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/_index|L526's order-carrier omission route]]
+(its section on the exponential-sum instrument lane) asks for a count of
+vanishing monotone-exponent words modulo \(D=|2^E-3^r|\) through the
+additive energy of \(\langle2\rangle\) mod \(D\), and records that the
+nearest material on
+[[number_theory_exponential_sums|the exponential-sums shelf]] works modulo a
+prime only. This paper belongs to the sum-product toolkit behind that shelf:
+its proof runs a Balog--Szemerédi--Gowers step, as
+[[kowalski_2024_exponential_sums_small_subgroups/_index|Kowalski's account of the Bourgain--Glibichuk--Konyagin bound]]
+does; Theorem 1.3 splits a subset of \(\mathbb F_p\) into a part of small
+additive and a part of small multiplicative energy; and the paper names
+Hanson's character sums as a prototype application (pp. 3--4). That is
+context and a possible technique, not a consumed result: Theorem 1.3 holds in
+a prime field only, it bounds the energies of the two parts rather than the
+additive energy of a given multiplicative subgroup, and nothing here counts
+words modulo a composite \(D\). On the sum-product side, the paper notes
+(pp. 2--3) that decompositions with
+\(\max\{E_+(B),E_\times(C)\}\ll|A|^{2+\varepsilon}\) would imply the
+Erdős--Szemerédi bound through (1.1); Theorem 1.2 shows they do not exist in
+general, by an example made of integers. Theorem 1.1 itself yields only
+\(\max\{|A+A|,|A\cdot A|\}\gg|A|^{1+2/33}(\log|A|)^{-31/33}\) (an
+observation of the result page), weaker than
+[[solymosi_2009_bounding_multiplicative_energy_sumset/_index|Solymosi's bound]]
+quoted on p. 1. No claim or lead cites the source.

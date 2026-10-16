@@ -82,13 +82,3 @@ $2\log|B|$; the edges at the cycle's shallowest vertex are special.
 ## Dependencies
 
 Lemma 3.3, credited to Erdős and cited from the *Handbook of Combinatorics*.
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E0963/_index|Problem 963]]: for $A=B$
-  the theorem bounds from above the dimension of the differences with at least
-  $\sigma$ representations, by $O(|A|\sigma^{-1}\log|A|)$. It is stated for
-  finite abelian groups and gives no lower bound for a dissociated subset of
-  $A$ itself, which is what the problem asks for; the paper does not mention
-  the problem, and its sharpness examples live in
-  $(\mathbb Z/2\mathbb Z)^n$.

@@ -1,16 +1,20 @@
 ---
 name: erdos_1956_problems_results_additive_number_theory
+title: "Erdős (1956): Problems and results in additive number theory"
 desc: |
-  A lecture surveying additive problems open to probabilistic methods:
-  representation functions and the Erdos-Turan conjecture, thin bases and
-  additive complements, Schnirelmann density and essential components, and
-  the Erdos-Moser problem on sets with distinct subset sums.
+  A survey of additive problems open to probabilistic methods: it proves the
+  Erdős-Moser bounds for sets with distinct subset sums, reports random thin
+  bases with f(n) of order log n, and poses questions on thin additive
+  complements of the primes, the squares and the powers of 2. Counting
+  context for the sums of powers of 2 in the cycle equation (G0).
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T18:03:01Z
 ---
 
-# erdos_1956_problems_results_additive_number_theory
+# Erdős (1956): Problems and results in additive number theory
 
 [[_index|..]]
 
@@ -118,58 +122,6 @@ reserved. All material on this site is for scientifics purposes only."); the
 1956 colloquium volume has no online publisher edition, so no publisher's page
 was consulted, and no Crossref license is recorded; the term is unstated.
 
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0001/_index|#1]]:
-the problem asks whether n integers in {1, ..., N} with distinct subset sums
-force N >> 2^n, which is the question g(x) = log x/log 2 + O(1) that
-[[erdos_1956_problems_results_additive_number_theory/inequality_18|Section 6]] (p. 137) leaves open; the inequality
-2^(g(x)-1) < 2x g(x)^(1/2) behind (18) is the bound N > 2^(n-2)/n^(1/2).
-[[../wiki/problems/additive_bases/E0028/_index|#28]]: the Erdős-Turán
-conjecture on [[erdos_1956_problems_results_additive_number_theory/conjecture_p128|p. 128]] is the problem's statement,
-recorded as unproved.
-[[../wiki/problems/additive_bases/E0029/_index|#29]]: [[erdos_1956_problems_results_additive_number_theory/inequality_6|(5)]]
-(p. 129) reports Erdős's existence proof, by a probabilistic argument, of a
-sequence with 0 < f(n) < c log n for all large n, and the paper says it did not
-succeed in constructing one; the problem asks for an explicit construction.
-[[../wiki/problems/additive_bases/E0031/_index|#31]]: the Erdős-Straus
-conjecture is the problem's statement; [[erdos_1956_problems_results_additive_number_theory/problem_p133|p. 132]] reports
-Lorentz's proof with the bound (9).
-[[../wiki/problems/additive_bases/E0032/_index|#32]]: the paper reports a
-complement of the primes with B(x) < c(log x)^2 and leaves open whether
-B(x)/(log x)^2 -> 0 is possible ([[erdos_1956_problems_results_additive_number_theory/problem_p133|p. 133]]).
-[[../wiki/problems/additive_bases/E0033/_index|#33]]: the smallest lim sup of
-B(x)/x^(1/2) and whether lim inf B(x)/x^(1/2) > 1, for B with every integer of
-the form b + k^2, are asked on [[erdos_1956_problems_results_additive_number_theory/problem_p133|p. 134]] and left open.
-[[../wiki/problems/additive_bases/E0035/_index|#35]]:
-[[erdos_1956_problems_results_additive_number_theory/conjecture_13|conjecture (13)]] (p. 135) is the problem's inequality; the
-paper reports only Erdős's earlier bound (12), with 2k in place of k.
-[[../wiki/problems/additive_combinatorics/E0036/_index|#36]]: the
-[[erdos_1956_problems_results_additive_number_theory/problem_p135|question on p. 135]] asks whether c = 1/2 always works and
-reports the bounds c = 1/4 and Scherk's c = 1 - sqrt(2)/2, in the problem's
-normalization.
-[[../wiki/problems/additive_combinatorics/E0037/_index|#37]]: the
-[[erdos_1956_problems_results_additive_number_theory/conjecture_p136|conjecture on p. 136]], read with the lacunary hypothesis
-its misprinted ratio intends, is that no lacunary sequence is an essential
-component; it is not proved in the paper.
-[[../wiki/problems/integer_sequences/E0038/_index|#38]]: the
-[[erdos_1956_problems_results_additive_number_theory/problem_p136|question on p. 136]] is the problem's question, left open; the
-paper says density where the problem specifies Schnirelmann density.
-[[../wiki/problems/additive_bases/E0040/_index|#40]]: the stronger conjecture
-on [[erdos_1956_problems_results_additive_number_theory/conjecture_p128|p. 128]], that a_k < ck^2 forces lim sup f(n) =
-infinity, is the case of bounded g, implied by a positive answer for any
-g(N) -> infinity; the best result the paper reports under that hypothesis is
-lim sup f(n) >= 2.
-[[../wiki/problems/additive_bases/E0066/_index|#66]]: whether some sequence
-has f(n)/log n tending to a nonzero limit is asked after
-[[erdos_1956_problems_results_additive_number_theory/inequality_6|(7)]] (p. 131) and left open.
-[[../wiki/problems/additive_bases/E0221/_index|#221]]: the paper says it cannot
-even prove that some complement of the powers of 2 has lim inf B(x) log x/x <
-infinity ([[erdos_1956_problems_results_additive_number_theory/problem_p133|p. 134]]), where every integer is to be of the form 2^k + b;
-a set answering the problem yes, with finitely many terms added, would give
-such a complement.
-[[../wiki/problems/additive_combinatorics/E0763/_index|#763]]: the Erdős-Fuchs
-theorem [[erdos_1956_problems_results_additive_number_theory/inequality_2|(2)]] (p. 128) rules out sum_{n<=N} f(n) = cN + O(1)
-for c > 0; the paper reports it without proof.
-
 **Results.**
 
 - [[erdos_1956_problems_results_additive_number_theory/theorem_p127|Theorem]] (pp. 127--128): f(n), f'(n) and f''(n) are not
@@ -194,3 +146,25 @@ for c > 0; the paper reports it without proof.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only. The cycle equation of
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] writes
+a cycle's numerator as rho = sum_i 3^(k-i) 2^(q_i), a sum of distinct powers
+of 2 weighted by powers of 3, and
+[[../wiki/theory/g0_cycles/L120_achievable_set_parametrization/_index|L120]]
+gives the achievable set at a rung exactly as the sums sum_t M_t 2^(u_t) over
+the valid displacements u. The paper's counting arguments for sums built from
+powers of 2 are elementary templates for such sets: the Erdős-Moser bounds
+(17) and (18) of
+[[erdos_1956_problems_results_additive_number_theory/inequality_18|Section 6]]
+weigh the number of subsets against the length of the range their sums fill,
+and the questions on
+[[erdos_1956_problems_results_additive_number_theory/problem_p133|complements of the powers of 2]]
+ask how thin a set B can be when every integer is of the form 2^k + b: the
+paper notes B(x) >= x log 2/log x and cannot prove that some such B has
+lim inf B(x) log x/x < infinity. The paper says nothing about weights that are
+powers of 3, about the increasing exponents of a parity word or about
+divisibility by 2^n - 3^k, so no statement transfers and no claim consumes
+it.

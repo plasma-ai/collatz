@@ -76,8 +76,7 @@ clause on p. 5 and the proof for its structure.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]:
-  background only. The theorem bounds additive energy in terms of
-  multiplicative structure; the sumset bound relevant to the problem is
-  [[zhelezov_palvolgyi_2020_query_complexity_polynomial_freiman_ruzsa_conjecture/theorem_1_2|Theorem 1.2]],
-  deduced from it.
+- [[../wiki/research/g0_cycles/real_relaxation_barrier_l5/doors/s_unit_subspace_recast/_index|L5's S-unit door]]:
+  background only; the
+  [[zhelezov_palvolgyi_2020_query_complexity_polynomial_freiman_ruzsa_conjecture/_index|source card]]
+  states the tie.

@@ -120,10 +120,7 @@ version 1.0.0 (January 2023),
 
 ## Bears on
 
-- [[../wiki/problems/discrete_geometry/E0193/_index|Problem 193]]: the
-  problem asks whether every infinite $S$-walk with $S\subseteq\mathbb Z^3$
-  finite must contain three collinear points. Theorem 1 is an upper bound,
-  188, on the number of collinear points of one such walk, $W$, with
-  $S=\{\mathbf i,\mathbf j,\mathbf k\}$. Since $W$ itself contains six
-  collinear points (p. 20), $W$ is not a walk without three collinear points,
-  and the theorem does not decide the problem's question either way.
+Context at one remove for the morphic-word line of the
+[[dynamics_symbolic|symbolic-dynamics shelf]]; the
+[[lidbetter_2023_improved_bound_gerver_ramsey_collinearity_problem/_index|source card]]
+states the tie and its limits.

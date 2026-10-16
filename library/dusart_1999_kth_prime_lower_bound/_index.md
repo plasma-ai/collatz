@@ -1,18 +1,26 @@
 ---
 name: dusart_1999_kth_prime_lower_bound
-title: "Dusart's 1999 lower bound for the kth prime"
+title: "Dusart (1999): The kth prime is greater than k(ln k + ln ln k − 1) for k ≥ 2"
 desc: |
-  Compiles the explicit analytic specialization and prime-range deduction with exact external inputs.
+  The kth prime satisfies p_k >= k(log k + log log k - 1) for every k >= 2,
+  through the new bound |psi(x) - x| <= 0.905e-7 x for x >= e^50, both
+  completed here relative to the external explicit formula, zero
+  verification and prime estimates. The psi bound is an explicit Chebyshev
+  input for effective irrationality measures of log2(3) on G1.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-05T11:12:36Z
-updated: 2026-10-08T15:56:22Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# Dusart's 1999 lower bound for the kth prime
+# Dusart (1999): The kth prime is greater than k(ln k + ln ln k − 1) for k ≥ 2
 
 [[_index|..]]
 
 [[dusart_1999_kth_prime_lower_bound/calculus_bounds|calculus_bounds]]: Supplies the omitted uniform endpoint arguments and corrects the printed overextended range.
+
+[[dusart_1999_kth_prime_lower_bound/certificate_parameters.json|certificate_parameters.json]]: ...
 
 [[dusart_1999_kth_prime_lower_bound/evidence/_index|evidence/]]: Integer interval replay of the finite analytic bounds behind the 1999
 kth-prime estimate, with no numerical quadrature.
@@ -124,21 +132,28 @@ The main bound is an exact input to
 [[balister_2018_erdos_covering_problem_density_uncovered_set/theorem_6_1|the BBMST density termination induction]],
 which also supports the
 [[balister_2021_erdos_selfridge_problem_square_free_moduli/_index|squarefree covering obstruction]].
-No problem page or existing covering-system proof is changed here.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0002/_index|Problem 2]]: Dusart's
-  [[dusart_1999_kth_prime_lower_bound/theorem_3|Theorem 3]], in its
-  weak form, is the external prime input of BBMST's termination criterion
-  (their Theorem 6.1), which their proof that distinct moduli all at least
-  $616000$ cannot cover relies on. The paper itself says nothing about
-  covering systems.
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: the same
-  input enters, through that termination criterion, the square-free
-  obstruction of Balister, Bollobás, Morris, Sahasrabudhe and Tiba (2021),
-  which settles only the square-free special case. It does not bear on the
-  odd-moduli question in general.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible input, not a consumed result.
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328, the anchored depth law]],
+is the effective measure $|\log_2 3-p/q|>1/(360q^{14.3})$ for all $q\ge1$,
+derived from Rhin's 1987 Proposition, and
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|its sharpening bench]]
+records that the asymptotic record exponent of
+[[wu_2003_linear_independence_logs/_index|Wu (2003)]] has no printed
+validity threshold, to be reopened only with a computed $q_0$. Integral
+constructions of this kind clear their denominators with least common
+multiples of $1,\dots,n$, whose logarithm is the Chebyshev function
+$\psi(n)$, so an explicit estimate for $\psi$ is one input such a
+computation would need (an observation of this card; the bench names no such
+input, and the Rhin and Wu constructions were not read for it).
+[[dusart_1999_kth_prime_lower_bound/theorem_2|Theorem 2]] supplies one for
+$x\ge e^{50}$, $|\psi(x)-x|\le0.905\cdot10^{-7}x$, proved here relative to the
+external Rosser–Schoenfeld formula and zero verification; smaller $x$ need
+other explicit bounds. The paper says nothing about logarithms or
+irrationality measures, and no threshold has been computed from it. No claim
+or lead cites the source.

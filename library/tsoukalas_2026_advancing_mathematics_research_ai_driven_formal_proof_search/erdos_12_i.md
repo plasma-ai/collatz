@@ -66,12 +66,3 @@ $f$ exclude. Counting the block before $N$ gives the liminf (pp. 31--32).
 ## Dependencies
 
 The Chinese remainder theorem and Bertrand's postulate; no other source.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0012/_index|Problem 12]]: the first
-  question asks for a set with this property and positive liminf of
-  $|A\cap\{1,\ldots,N\}|/N^{1/2}$; the theorem answers it yes. The paper notes
-  that the answer to the second question implies this one (p. 34). The result
-  is recorded on the claim page
-  [[../wiki/problems/integer_sequences/E0012/claims/2026_04_03_deepmind|Google DeepMind 2026]].

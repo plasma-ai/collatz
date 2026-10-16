@@ -63,9 +63,6 @@ zero-counting estimates for Dirichlet $L$-functions as in Davenport, Chapters
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0985/_index|Problem 985]]: proposed input only.
-  A count of primes in every progression modulo $q\le x$ with a fixed power
-  saving is the kind of uniform statement an argument for a prime primitive
-  root below $p$ could use; the manuscript draws no consequence about primitive
-  roots, the claim is unverified here, and the page's status rests on its
-  acceptance evidence.
+Context for
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/import_triviality_frontier/_index|L568's import-triviality frontier]],
+as the source card explains; no lead or claim consumes it.

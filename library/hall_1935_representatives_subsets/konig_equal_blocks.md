@@ -64,7 +64,3 @@ arbitrary finite bipartite graph. The latter remains a separate input
 in [[edmonds_1965_transversals_matroid_partition/external_inputs|the Edmonds–Fulkerson compilation]].
 The earlier proofs cited by Hall are not reproduced here; this page
 expands Hall's own immediate counting deduction from Theorem 3.
-
-**Bears on.** No problem. The
-[[../wiki/problems/arithmetic_functions/E0126/_index|Problem 126]] argument
-cites only Theorem 1, not this corollary.

@@ -61,13 +61,3 @@ estimate then follows from the bounds on multiplicative functions in Lemma 3.2
 
 Lemma 3.2 (p. 16), which the paper takes from a cited textbook theorem and
 exercise; Sperner's theorem, cited; Mertens' theorem.
-
-## Bears on
-
-- [[../wiki/problems/divisors/E0143/_index|Problem 143]]: the paper uses
-  Theorem 4.1, through Corollary 4.2 (p. 23), in Section 8 (p. 39), the proof
-  of Proposition 6.2, to which Proposition 2.15 is reduced; Proposition 2.15
-  is a step in the paper's proof of
-  [[koukoulopoulos_2025_erdos_s_integer_dilation_approximation_problem/theorem_1|Theorem 1]].
-  On its own Theorem 4.1 concerns primitive sets of integers and says nothing
-  about the problem's real sets.

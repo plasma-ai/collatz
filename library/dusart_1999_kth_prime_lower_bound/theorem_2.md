@@ -48,7 +48,10 @@ precisely declared external inputs.
 
 ## Bears on
 
-Theorem 2 bears on no problem directly. It is used only in the
-intermediate range $e^{500}<p_k<e^{1800}$ of
-[[dusart_1999_kth_prime_lower_bound/theorem_3|Theorem 3]], whose
-page records the covering-system problems that bound feeds.
+Within the paper, Theorem 2 is used only in the intermediate range
+$e^{500}<p_k<e^{1800}$ of
+[[dusart_1999_kth_prime_lower_bound/theorem_3|Theorem 3]]. It is a possible
+input to
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's sharpening bench]],
+as the [[dusart_1999_kth_prime_lower_bound/_index|source card]] explains;
+nothing consumes it.

@@ -59,7 +59,9 @@ Lemma 4.1 (p. 7); nothing external.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0414/_index|Problem 414]]: the
-  identity is one of the two basic identities by which the paper turns the
-  problem into a question about finite offset sets. It is a reformulation tool
-  and makes no progress on the problem by itself.
+- [[../wiki/theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]]:
+  an analogue only, for the graph joining each n to its Collatz image; the
+  source card states the tie. For $T$ the identity is one of the two basic
+  identities by which the paper turns the coalescence question into a question
+  about finite offset sets. It is a reformulation tool and makes no progress on
+  the question by itself.

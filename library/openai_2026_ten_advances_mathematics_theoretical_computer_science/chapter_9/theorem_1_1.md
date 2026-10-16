@@ -259,11 +259,3 @@ The
 records the pinned upstream Lean statement and its actual inspection level.
 No local Lean or independent formal statement audit is supplied by this
 reconstruction.
-
-**Bears on.** [[../wiki/problems/ramsey_theory/E0183/_index|#183]].
-[[../wiki/problems/ramsey_theory/E0554/_index|#554]]: the lower bound on
-$R_k(3)=R_k(C_3)$, the comparison quantity in the problem's
-$R_k(C_{2n+1})=o(R_k(C_3))$, read on the page image of printed p. 230 (PDF
-p. 234) with the surrounding introduction; the theorem says nothing about
-$R_k(C_{2n+1})$ for $n\ge2$, and the problem page records what it takes
-from it.

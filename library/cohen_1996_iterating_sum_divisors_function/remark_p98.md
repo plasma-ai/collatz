@@ -76,10 +76,3 @@ The values of $\widetilde m(n)$ from the paper's extended computations
 [[cohen_1996_iterating_sum_divisors_function/conjecture_p98|the tree conjecture]] for the latter. Read depth: claims
 checked; the statements, values and implication were read on pp. 92 and 98
 and Table 4 on p. 99.
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0410/_index|Problem 410]]:
-  statement (iii) is the problem's question. The paper offers numerical
-  evidence for it and proves nothing about it; the conditional implication
-  runs from (iii) to statement (ii) and does not touch the problem's answer.

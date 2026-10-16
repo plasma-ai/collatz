@@ -56,12 +56,3 @@ The theorem follows from
 ## Dependencies
 
 [[letwin_2026_maxima_littlewood_polynomials_1_1/theorem_2_7|Theorem 2.7]].
-
-## Bears on
-
-- [[../wiki/problems/polynomials/E0524/_index|Problem 524]]: Theorem 1.2 is
-  the input that turns the lower envelope
-  $\sqrt n\,F^{-1}(\log^{-1/2}n)$ of Theorem 1.1 into the explicit
-  logarithmic order $-(3\pi^2/4)^{1/3}(\log\log n)^{1/3}$ (Lemma 5.1,
-  p. 18); on its own it is a statement about the Gaussian process and does
-  not mention the problem.

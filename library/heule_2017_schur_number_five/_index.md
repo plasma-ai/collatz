@@ -1,14 +1,21 @@
 ---
 name: heule_2017_schur_number_five
+title: "Heule (2017): Schur number five"
 desc: |
   Determines the fifth Schur number S(5) = 160 by massively parallel SAT
   solving with a machine-verified proof of over two petabytes.
+  Methodology for computation and verification: cube-and-conquer
+  partitioning and certified unsatisfiability proofs, context for the
+  SAT-searched Collatz termination certificates of Yolcu, Aaronson and
+  Heule.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T14:30:02Z
 ---
 
-# heule_2017_schur_number_five
+# Heule (2017): Schur number five
 
 [[_index|..]]
 
@@ -38,9 +45,7 @@ five-colorings of 1..160, a dedicated decision heuristic enabling linear-time
 speedups even on thousands of CPUs, and a hardness predictor used to split
 the problem into millions of easy subproblems.
 The paper also recalls the classical bounds S(k) <= floor(k!(e - 1/24)) and S(k)
-<= R_k(3) - 2. Problem #483 asks to estimate f(k) = S(k) + 1, in particular
-whether f(k) < c^k for some constant c; this paper settles only the single
-value f(5) = 161.
+<= R_k(3) - 2.
 
 Source: <https://arxiv.org/abs/1711.08076>.
 
@@ -61,17 +66,6 @@ coverage is claimed. Result pages:
 (the enumeration of p. 7 and $S(5)=S_{\mathrm{mod}}(5)=S_{\mathrm{pd}}(5)=160$,
 p. 2). The arXiv record names arXiv's non-exclusive distribution license
 (arXiv:1711.08076), every other right reserved.
-
-**Bears on.** [[../wiki/problems/ramsey_theory/E0483/_index|#483]]: the exact value
-f(5) = 161 ([[heule_2017_schur_number_five/main_result|main_result]])
-through the convention f(k) = S(k) + 1 that footnote 1 records; a single
-value does not bear on the growth question.
-[[../wiki/problems/ramsey_theory/E0183/_index|#183]]: context only. P. 2 recalls
-"Upper bounds on $S(k)$ can also be obtained via the connection to the
-Ramsey numbers $R_k(3)$", with $S(k)\le R_k(3)-2$ (Schur 1917) and the values
-$R_1(3)=3$, $R_2(3)=6$, $R_3(3)=17$. With Exoo's $S(5)\ge160$ this gives
-Exoo's $R_5(3)\ge162$; the paper's new upper half $S(5)\le160$ gives no
-bound on the problem's $R(3;k)$, and the paper states none.
 
 **Results.**
 
@@ -97,3 +91,23 @@ bound on the problem's $R(3;k)$, and the paper states none.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Methodology and context, not a consumed result. The paper shows
+how a finite combinatorial statement is settled by massively parallel SAT
+solving and then trusted through a certified proof: a cube-and-conquer split
+into millions of subproblems balanced by a hardness predictor, and an
+unsatisfiability proof of over two petabytes produced in DRAT, converted to
+LRAT and checked by a verified checker written in ACL2, with only the
+generation of the formula left unchecked by a theorem prover. Heule's
+[[yolcu_aaronson_heule_2021_automated_collatz/_index|automated approach to Collatz]]
+with Yolcu and Aaronson searches termination certificates for Collatz
+rewriting systems with a SAT solver, and
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/_index|L568's yah_termination_certificates route]]
+plans such a search over its own rewriting system, a search the route records
+as not run; this paper is a reference for partitioning such a search and for
+certifying a negative answer at scale, beside the other verification sources
+on the [[collatz_computation|computation shelf]]. It proves nothing about
+Collatz, and its certificate refutes one fixed finite formula, which is not
+the shape of a termination certificate. No claim or lead cites the source.

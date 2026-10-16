@@ -1,16 +1,20 @@
 ---
 name: openai_2026_euclidean_plane_not_five_colorable
+title: "OpenAI (2026): The Euclidean plane is not five-colorable"
 desc: |
   Claims that every five-coloring of the plane with arbitrary color classes
   has a monochromatic unit pair, so the chromatic number of the plane is 6 or
   7, by a transfer to weak measurable colorings through Haar rigidity and a
-  measure-geometric obstruction to five labels; bears on Problem 508.
+  measure-geometric obstruction to five labels. Its Haar-rigidity theorem for
+  character laws is context for the x2-x3 measure-rigidity shelf.
+tags: []
+sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# openai_2026_euclidean_plane_not_five_colorable
+# OpenAI (2026): The Euclidean plane is not five-colorable
 
 [[_index|..]]
 
@@ -82,19 +86,12 @@ seven labels separating every unit pair exists). The release's own Lean page
 for this manuscript says the formalized results are that five colors do not
 suffice, for arbitrary colorings with no measurability or continuity
 assumption, and that seven colors do suffice, boundary points included. The
-corpus's verification built the declarations
-`OAI.EuclideanFiveColor.no_proper_five_coloring` and
-`OAI.Problem160.properColoring_seven` and checked their axioms (`propext`,
-`Classical.choice` and `Quot.sound` only); they cover the bounds only, not the
-value: no coloring of the plane with at most five colors avoids two
-same-colored points at distance $1$, with no regularity of the color classes
-assumed, so $\chi(\mathbb R^2)\ge6$, and seven colors do suffice, so
-$\chi(\mathbb R^2)\le7$; the two bounds are separate theorems on two models
-of the plane that differ only by a routine isometry, and whether $\chi$ is
-$6$ or $7$ stays open. The record is kept on the claim page of
-[[../wiki/problems/discrete_geometry/E0508/_index|Problem 508]]. A Lean statement
-that five colors fail is not a proof of the Erdős problem, which asks for the
-exact value.
+two declarations cover the bounds only, not the value: no coloring of the
+plane with at most five colors avoids two same-colored points at distance $1$,
+with no regularity of the color classes assumed, so $\chi(\mathbb R^2)\ge6$,
+and seven colors do suffice, so $\chi(\mathbb R^2)\le7$; the two bounds are
+separate theorems on two models of the plane that differ only by a routine
+isometry, and whether $\chi$ is $6$ or $7$ stays open.
 
 The release groups this manuscript alone in its family ("The Euclidean plane
 cannot be colored with five colors") and lists no companion manuscript,
@@ -266,27 +263,22 @@ verification directory for this manuscript.
 
 ## Bears on
 
-- [[../wiki/problems/discrete_geometry/E0508/_index|Problem 508]]: claimed partial
-  answer. The page asks for the value of $\chi(\mathbb R^2)$. Theorem 1.1
-  claims to exclude five colors for colorings with arbitrary color classes,
-  which would raise the lower bound from the de Grey bound five the page
-  records to six, and reproves the upper bound seven, so the claimed value is
-  six or seven and the exact question stays open. The corpus's verification
-  built `OAI.EuclideanFiveColor.no_proper_five_coloring` and
-  `OAI.Problem160.properColoring_seven` and checked their axioms (`propext`,
-  `Classical.choice` and `Quot.sound` only); they cover the bounds only, not
-  the value: no coloring of the plane with at most five colors avoids two
-  same-colored points at distance $1$, with no regularity of the color
-  classes assumed, so $\chi(\mathbb R^2)\ge6$, and seven colors suffice, so
-  $\chi(\mathbb R^2)\le7$. The record is kept on the claim page of
-  [[../wiki/problems/discrete_geometry/E0508/_index|Problem 508]].
-- [[../wiki/problems/discrete_geometry/E0188/_index|Problem 188]]: does not apply.
-  The manuscript names no progression problem and says nothing about
-  red-blue colorings or unit-step progressions; Theorem 1.3 transfers
-  unit-pair constraints only. Nothing on the page is supplied or
-  contradicted, and the page's status rests on its own acceptance evidence.
-- [[../wiki/problems/discrete_geometry/E0704/_index|Problem 704]]: comparison only.
-  The manuscript treats the plane, the case $n=2$ of $\chi(G_n)$, and says
-  nothing about the dimension $n$ or the growth questions the page asks;
-  Theorem 1.1 would place $\chi(G_2)$ in $\{6,7\}$. The claim is unverified
-  here and the page's status rests on acceptance evidence.
+**Bears on.** Context only, through Theorem 2.3 (Section 2), whose statement
+was read clause by clause for the
+[[openai_2026_euclidean_plane_not_five_colorable/theorem_1_3|Theorem 1.3 page]]:
+take the field $E$ of complex algebraic numbers as a discrete group and its
+compact character group $D$; every probability measure on $D$ invariant under
+the algebraic unit rotations $K$ that gives the continuous characters $C$ mass
+zero is Haar measure, proved through a Furstenberg--Zimmer compact-factor tower
+(Section 3). It is a measure-rigidity theorem of the kind gathered on
+[[dynamics_rigidity|the rigidity shelf]], where
+[[rudolph_1990_x2_x3_invariant_measures/_index|Rudolph (1990)]] forces Lebesgue
+measure from joint ×2, ×3 invariance, ergodicity and positive entropy on the
+circle, and
+[[bourgain_lindenstrauss_michel_venkatesh_2009_effective_xaxb/_index|Bourgain–Lindenstrauss–Michel–Venkatesh (2009)]]
+make the ×a, ×b theorems effective. The hypotheses differ: Theorem 2.3 needs no
+entropy, its acting group is the countable divisible group $K$ of rotations
+rather than a semigroup generated by two multipliers, its non-degeneracy
+condition is zero mass on $C$, and it gives no rate. No claim or research page
+consumes the manuscript, an unrefereed release preprint whose proofs were read
+for structure only.

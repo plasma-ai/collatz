@@ -54,7 +54,6 @@ analysis").
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0271/_index|Problem 271]]: for
-  $n=3^m$ the theorem, if true, determines the $a_k$ of $A(n)$ explicitly.
-  The memorandum states it without proof; the problem page records how it
-  was later treated.
+- [[lagarias_2009_ternary_expansions_powers_2/_index|Lagarias (2009)]]: by
+  Remark 1, $S(1)$ is the set of integers in that card's 3-adic digit set;
+  context, as the source card states, not consumed.

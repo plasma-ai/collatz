@@ -57,8 +57,10 @@ None beyond the parity of $\tau$.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0414/_index|Problem 414]]: the law
-  splits the one-step frontier $\mathcal A_k(E_k)$ into an odd and an even
-  family (Proposition 8.29, p. 29) and drives the conditional criterion of
+- [[../wiki/theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]]:
+  an analogue only, for the graph joining each n to its Collatz image; the
+  source card states the tie. For $T$ the law splits the one-step frontier
+  $\mathcal A_k(E_k)$ into an odd and an even family (Proposition 8.29, p. 29)
+  and drives the conditional criterion of
   [[li_2026_square_annular_dynamics_coalescence_frontiers_n/theorem_12_2|Theorem 12.2]].
-  It is a structural constraint, not progress on the problem.
+  It is a structural constraint, not progress on the coalescence question.

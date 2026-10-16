@@ -1,14 +1,20 @@
 ---
 name: romanoff_1934_uber_einige_satze_der_additiven
+title: "Romanoff (1934): Über einige Sätze der additiven Zahlentheorie"
 desc: |
-  Proves that the integers expressible as a prime plus a k-th power (k fixed),
-  and as a prime plus a power of a fixed base, have positive lower density.
+  The integers that are a prime plus a kth power (k fixed), and those that are
+  a prime plus a power of a fixed integer a, have positive lower density; the
+  second rests on the convergence of the sum of mu(k)^2/(k l(k)), l(k) the
+  order of a modulo k. Context for the multiplicative orders of 2 behind the
+  cycle question's divisor-lattice obstructions.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T16:16:06Z
 ---
 
-# romanoff_1934_uber_einige_satze_der_additiven
+# Romanoff (1934): Über einige Sätze der additiven Zahlentheorie
 
 [[_index|..]]
 
@@ -67,21 +73,6 @@ estimates the paper cites from elsewhere, Schnirelman's bound (5) and the
 bounds (9) and (13), were not re-derived. Nothing here is independently
 reviewed.
 
-**Bears on.** All four rows rest on
-[[romanoff_1934_uber_einige_satze_der_additiven/satz_ii|Satz II]].
-[[../wiki/problems/primes/E0244/_index|#244]]: for integer $C\ge2$ the
-problem's integers $p+\lfloor C^k\rfloor$ are $p+C^k$, so Satz II with $a=C$
-gives them positive lower density; non-integer $C$ is not covered.
-[[../wiki/problems/integer_sequences/E0851/_index|#851]]: with $a=2$, Satz II
-is the case of one prime divisor with a positive constant in place of the
-problem's $1-\epsilon$; it does not give the bound the problem asks for.
-[[../wiki/problems/additive_bases/E0016/_index|#16]]: with $a=2$, Satz II gives
-positive lower density to the odd integers $2^k+p$, the fact Chen's disproof
-cites; it does not decide the problem.
-[[../wiki/problems/arithmetic_functions/E0205/_index|#205]]: the problem lists
-the paper as a reference; Satz II with $a=2$ gives positive lower density to
-integers $2^k+m$ with $m$ prime, and does not bear on the problem's answer.
-
 **Results.**
 [[romanoff_1934_uber_einige_satze_der_additiven/satz_i|Satz I]]
 (p. 668);
@@ -91,3 +82,20 @@ auxiliary series and Hilfssätze I and II as steps of its proof.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The divisor-lattice obstructions of
+[[../wiki/theory/g0_cycles/_index|the cycle question's theory area]] are built
+on multiplicative orders: the divisor-lattice structure,
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]],
+describes which members of the family $2^n-3^k$ a prime $p$ divides through a
+lattice of index $\mathrm{lcm}(\mathrm{ord}_p2,\mathrm{ord}_p3)$. Satz II with
+$a=2$ is a representation theorem for the powers of 2, and its proof supplies
+an estimate on the order of 2 alone: the series $\sum\mu(k)^2/(k\,l(k))$ over
+odd $k$, with $l(k)$ the order of 2 modulo $k$, converges, so squarefree moduli
+at which 2 has small order are rare in a summable sense, and Hilfssatz I bounds
+the number of primes $\equiv1\pmod k$ up to $x$. That is context and a possible
+technique for counting primes with small orders, not a consumed result: the
+paper treats neither the order of 3 nor the pair $(2,3)$, and says nothing
+about $2^n-3^k$ or about cycles. No claim or lead cites the source.

@@ -1,14 +1,20 @@
 ---
 name: moreira_2017_monochromatic_sums_products
+title: "Moreira (2017): Monochromatic sums and products in N"
 desc: |
-  Shows every finite coloring of the natural numbers has a monochromatic
-  triple x, x+y, xy, plus a wide new class of nonlinear Ramsey patterns.
+  Every finite coloring of the natural numbers has a monochromatic triple x,
+  x+y, xy, with a wide class of nonlinear Ramsey patterns, through topological
+  dynamics of the non-amenable semigroup of affine maps x -> ax + b of N. A
+  possible technique for the affine branch maps of Collatz-type systems and
+  the amenability questions around class-transposition groups.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T15:35:15Z
 ---
 
-# moreira_2017_monochromatic_sums_products
+# Moreira (2017): Monochromatic sums and products in N
 
 [[_index|..]]
 
@@ -55,13 +61,7 @@ combinatorial proof of Corollary 1.5 independent of the rest of the paper. As
 corollaries the paper obtains partition regularity of new equations such as
 x^2 - y^2 = z (Corollary 1.8) and x^2 + 2y^2 - 3z^2 = w (a case of
 Corollary 1.7), and Section 7 extends Theorem 1.4 to large ideal domains
-(Theorem 7.5, p. 16). For problem 172, which asks whether any finite coloring
-of N yields arbitrarily large finite sets all of whose sums and products of
-distinct elements share one color, this paper settles the three-element
-pattern {x, x+y, xy}; the four-element pattern {x, y, x+y, xy}, the case
-|A| = 2 of the problem apart from the requirement x != y, is the paper's
-Question 1.3 (p. 2), which it leaves open, and the problem's larger sets are
-not touched.
+(Theorem 7.5, p. 16).
 
 The copy read for this card is arXiv:1605.01469v1, stamped 5 May 2016, 17
 pages, the only arXiv version; the journal version, Ann. of Math. (2) 185
@@ -74,15 +74,6 @@ step.
 Source: <https://arxiv.org/abs/1605.01469v1>. The arXiv record names arXiv's
 non-exclusive distribution license (arXiv:1605.01469), every other right
 reserved.
-
-**Bears on.** [[../wiki/problems/ramsey_theory/E0172/_index|#172]]:
-[[moreira_2017_monochromatic_sums_products/corollary_1_5|Corollary 1.5]] (p. 2) gives the three-element pattern
-{x, x+y, xy} in one color for every finite coloring of N, without y, and
-[[moreira_2017_monochromatic_sums_products/theorem_1_4|Theorem 1.4]] (p. 2) gives larger patterns of partial
-products and their shifted sums; the paper derives from neither the full set
-of sums and products of a set A with |A| >= 2. The case |A| = 2, apart from the
-requirement x != y, is [[moreira_2017_monochromatic_sums_products/question_1_3|Question 1.3]] (p. 2), which the
-paper leaves open.
 
 **Results.** Labels and pages are those of arXiv v1.
 
@@ -110,3 +101,28 @@ paper leaves open.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: a possible technique for the affine branch maps of
+Collatz-type systems and the amenability questions around class-transposition
+groups. The paper's obstacle is that the semigroup of affine maps
+x -> ax + b of N is not amenable (p. 2), and its correspondence principle
+(Theorem 3.2, p. 5) works without an invariant mean: a compact system on which
+that semigroup acts by open injective maps, with a dense set of additively
+minimal points, transfers intersections of images of open sets back to images
+of color classes in N. The shortcut map acts by affine branches with rational
+coefficients, and
+[[applegate_lagarias_2006_semigroup/_index|Applegate–Lagarias (2006)]]
+characterize the semigroup of the ratios n/T(n) of those branches. On
+[[group_theory|the group-theory shelf]]'s side, the
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|class-transposition sandwich lead]]
+sets the amenable affine shadow Z[1/6] semidirect Z^2 below Kohl's
+CT_{2,3}(Z), and the
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|gt_tarski_side lead]]
+asks whether Kohl's three-involution group G_T is amenable or paradoxical.
+The paper's maps have coefficients a in N and b in Z, so its correspondence
+principle does not cover the shortcut map's branches x/2 and (3x + 1)/2 as
+stated, and it treats colorings and Ramsey patterns, not invariant means,
+Collatz orbits or class transpositions. The source is context and a possible
+technique, not a consumed result. No claim or lead cites the source.

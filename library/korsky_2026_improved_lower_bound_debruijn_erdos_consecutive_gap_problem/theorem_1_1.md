@@ -58,10 +58,7 @@ pairwise at cyclic distance at least $r$, so at most $N/r$ of them; hence
 $N^+\le(1+1/r)N+C(r,\eta,\rho)$. Section 5 (p. 7): iterating $N_{j+1}=N_j^+$
 gives $N_j\le C_1(1+1/r)^j$, so $M_{N_j}\ge r/N_j\ge C_2(r/(r+1))^j$, while
 $M_{N_j}\le\beta^jM_{N_0}$; as $\beta<r/(r+1)$ these are incompatible for large
-$j$. The proof is written out, with the protected-block accounting made
-explicit, on
-[[../wiki/research/erdos_1221/ko26a_theorem_1_1_reconstruction|the reconstruction page]]
-and its two lemma pages (author-recorded, unreviewed).
+$j$.
 
 ## Dependencies
 
@@ -69,9 +66,8 @@ Only the average-span identity and the splitting dynamics; self-contained.
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E1221/_index|Problem 1221]]: improves the third of
-  erdosproblems.com's three bounds, $\mu_r\ge1+1/r$
-  ([[debruijn_erdos_1949_sequences_points_circle/inequality_5_7|(5.7)]]),
-  to $\mu_r\ge1+r/(r^2-1)$ for each fixed $r\ge2$ over sequences of
-  distinct points; $r(\mu_r-1)\ge1+1/(r^2-1)$ stays bounded, so this does
-  not bear on the growth question.
+Context only, beside the three-distance sources that
+[[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/slater_return_times/_index|L441's Slater return-time lead]]
+names; the
+[[korsky_2026_improved_lower_bound_debruijn_erdos_consecutive_gap_problem/_index|source digest]]
+states the tie.

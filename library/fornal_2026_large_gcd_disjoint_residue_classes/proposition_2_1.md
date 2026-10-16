@@ -210,6 +210,3 @@ author-issued erratum.
 **Dependencies.** [[fornal_2026_large_gcd_disjoint_residue_classes/lemma_3_1|Lemma 3.1]],
 [[fornal_2026_large_gcd_disjoint_residue_classes/lemma_3_2|Lemma 3.2]], and the precisely named
 [[fornal_2026_large_gcd_disjoint_residue_classes/external_inputs|classical prime estimates]].
-
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]], through
-[[fornal_2026_large_gcd_disjoint_residue_classes/corollary_1_2|Corollary 1.2]].

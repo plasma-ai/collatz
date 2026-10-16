@@ -63,7 +63,12 @@ read is named on the
 
 ## Bears on
 
-No Erdős problem directly; it is the engine of
+- [[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle equation]]:
+  remote context only; the
+  [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/_index|source card]]
+  states the tie and its limits.
+
+Within the paper, it is the engine of
 [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/theorem_5_1|Theorem 5.1]]
 and
 [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/theorem_7_1|Theorem 7.1]],

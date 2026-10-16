@@ -59,8 +59,3 @@ integers, Acta Arith. 174 (2016), no. 4, 309--338,
 doi:10.4064/aa8125-4-2016; the edition read and its page numbers are named
 on the
 [[konieczny_2016_sets_recurrence_as_bases_positive_integers/_index|source card]].
-
-## Bears on
-
-None directly: Problem 1147 asks for a basis of order $2$, not an almost
-basis.

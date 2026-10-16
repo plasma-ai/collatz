@@ -107,7 +107,3 @@ For general $r$ it gives
 The separate
 [[erdos_1945_lemma_littlewood_offord/theorem_5|Theorem 5]]
 uses the source's Menger argument instead.
-
-**Bears on.** [[../wiki/problems/analysis/E0498/_index|Problem 498]]: at $r=1$ it supplies the antichain bound used by
-[[erdos_1945_lemma_littlewood_offord/theorem_1|Theorem 1]]
-for real inputs.

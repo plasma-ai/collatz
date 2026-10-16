@@ -1,15 +1,20 @@
 ---
 name: lefevre_et_al_2009_thin_sets_integers_harmonic_analysis_p_stable_random_fourier_series
-title: "Thin sets of integers in Harmonic analysis and p-stable random Fourier series"
+title: "Lefèvre, Li, Queffélec and Rodríguez-Piazza (2009): Thin sets of integers in Harmonic analysis and p-stable random Fourier series"
 desc: |
-  Relates Sidon, Rider, and quasi-independent extraction estimates to the
-  proportional-dissociation formulation of E0774.
+  Characterizes Sidon and Rider sets through p-stable random Fourier norms and
+  bounds the largest quasi-independent subset of a finite set, one with no
+  vanishing sum with coefficients in {-1,0,1}, from below by those norms.
+  Context for the vanishing signed sums of {2,3}-monomials at L5's S-unit
+  door and L526's staircase descent lead.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-21T17:56:01Z
 updated: 2026-10-08T16:43:12Z
 ---
 
-# Thin sets of integers in Harmonic analysis and p-stable random Fourier series
+# Lefèvre, Li, Queffélec and Rodríguez-Piazza (2009): Thin sets of integers in Harmonic analysis and p-stable random Fourier series
 
 [[_index|..]]
 
@@ -164,21 +169,18 @@ mean-square bound for additive representation functions. These final results
 concern broader thin-set phenomena rather than decomposition into
 quasi-independent sets.
 
-## Relation to E774
+## Quasi-independent and dissociated sets
 
-For E774 take $G=\mathbb T$ and $\Gamma=\mathbb Z$. The paper's term
-*quasi-independent* is exactly *dissociated* in the problem: a set
+Take $G=\mathbb T$ and $\Gamma=\mathbb Z$. The paper's term
+*quasi-independent* is exactly *dissociated*: a set
 $B\subset\mathbb Z$ has no nontrivial relation $\sum_{b\in B}\theta_b b=0$ with
 finitely supported coefficients $\theta_b\in\{-1,0,1\}$. Its quantity $q(A)$ is
 therefore the maximum size of a dissociated subset of the finite set $A$. In
-this notation, E774's hypothesis is
+this notation, a set $\Lambda$ is proportionately dissociated when
 
-$\exists c>0\ \forall A\subset\Lambda\text{ finite},\qquad q(A)\geq c|A|,$
+$\exists c>0\ \forall A\subset\Lambda\text{ finite},\qquad q(A)\geq c|A|.$
 
-whereas its conclusion asks for one fixed finite partition
-$\Lambda=D_1\cup\cdots\cup D_m$ with every $D_i$ dissociated.
-
-Theorem 4.3 identifies the hypothesis analytically. Taking its Rider exponent
+Theorem 4.3 identifies this property analytically. Taking its Rider exponent
 $q=1$ gives $\varepsilon=1$; the comment after the theorem states that the
 corresponding ordinary exponent is $s=1$. Hence condition (5) becomes precisely
 proportional dissociation, while condition (6) is $1$-Riderness, which Rider's
@@ -192,33 +194,27 @@ $\text{proportionately dissociated}\iff\text{Sidon}$
 through Theorem 4.3 and the $q=1$ background recalled in Section 1. Conversely,
 a finite union of dissociated sets is Sidon: dissociated sets are Sidon with a
 uniform constant (recalled in the proof of Theorem 3.1), and Section 1 recalls
-Drury's theorem that a union of two Sidon sets is Sidon. E774 is exactly the
-missing converse decomposition statement.
+Drury's theorem that a union of two Sidon sets is Sidon.
 
-Several constructions could be used inside an attempted proof. Theorem 3.5 turns
-a lower bound for the stable random norm of every finite $A$ into a quantitative
-dissociated-subset bound (3.10). Lemma 4.5, specialized to $\varepsilon=1$
-and applied to a set satisfying condition (5) with constant $c$, extracts from
-each finite $A\neq\{0\}$ with $c|A|\geq2$ a bounded number (between
-$1/(2c)$ and $2/c$) of disjoint dissociated blocks, each of size between
-$c|A|/2$ and $c|A|$; its proof stops only once their union covers at least half
-of $A$. Lemma 4.6 can glue fixed positive fractions of dissociated blocks whose
-sizes grow by a sufficiently large ratio. These are potentially useful local
-extraction and multiscale-gluing devices.
+Theorem 3.5 turns a lower bound for the stable random norm of every finite $A$
+into a quantitative dissociated-subset bound (3.10). Lemma 4.5, specialized to
+$\varepsilon=1$ and applied to a set satisfying condition (5) with constant
+$c$, extracts from each finite $A\neq\{0\}$ with $c|A|\geq2$ a bounded number
+(between $1/(2c)$ and $2/c$) of disjoint dissociated blocks, each of size
+between $c|A|/2$ and $c|A|$; its proof stops only once their union covers at
+least half of $A$. Lemma 4.6 can glue fixed positive fractions of dissociated
+blocks whose sizes grow by a sufficiently large ratio. These are potentially
+useful local extraction and multiscale-gluing devices.
 
-They do not prove E774. Lemma 4.5 only covers a fixed fraction of one finite
-set; iteration gives further local blocks but no uniform coloring whose color
-classes remain dissociated across all stages. Bourgain's Lemma 4.6 keeps only a
-subset of at least a tenth of every block and requires the block sizes to grow
-by a ratio at least its constant $R>10$. Theorem 3.1
-likewise constructs many disjoint blocks only inside a selected finite witness,
-with their number depending on the auxiliary parameter in (3.6). No theorem in
-the paper partitions an infinite proportionately dissociated subset of
-$\mathbb Z$ into finitely many dissociated sets, nor does it establish the
-required uniformly bounded chromatic number for all signed-relation hyperedges.
-The paper is therefore relevant chiefly for the exact
-Sidon/proportional-dissociation dictionary and for its quantitative extraction
-tools, not as a resolution of E774.
+Lemma 4.5 only covers a fixed fraction of one finite set; iteration gives
+further local blocks but no uniform coloring whose color classes remain
+dissociated across all stages. Bourgain's Lemma 4.6 keeps only a subset of at
+least a tenth of every block and requires the block sizes to grow by a ratio
+at least its constant $R>10$. Theorem 3.1 likewise constructs many disjoint
+blocks only inside a selected finite witness, with their number depending on
+the auxiliary parameter in (3.6). No theorem in the paper partitions an
+infinite proportionately dissociated subset of $\mathbb Z$ into finitely many
+dissociated sets.
 
 **Results.**
 [[lefevre_et_al_2009_thin_sets_integers_harmonic_analysis_p_stable_random_fourier_series/theorem_3_1|Theorem 3.1]] (p. 9);
@@ -231,16 +227,33 @@ tools, not as a resolution of E774.
 [[lefevre_et_al_2009_thin_sets_integers_harmonic_analysis_p_stable_random_fourier_series/lemma_4_6|Lemma 4.6]] (p. 21, quoted from Bourgain);
 [[lefevre_et_al_2009_thin_sets_integers_harmonic_analysis_p_stable_random_fourier_series/theorem_5_1|Theorem 5.1]] (p. 25).
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0774/_index|#774]]: for sets of
-positive integers, Theorem 4.3 with $q=1$ makes proportional dissociation
-(its condition (5) with $\varepsilon=1$) equivalent to Rider's condition, hence
-to Sidonicity; Theorems 3.4 and 3.5 bound the largest dissociated subset of one
-finite set below by random-norm quantities; Lemma 4.5 extracts disjoint
-dissociated blocks covering at least half of one finite set, and Lemma 4.6
-(Bourgain) glues at least a tenth of each of a chain of pairwise disjoint
-dissociated sets of rapidly growing sizes. No result of the paper partitions a
-proportionately dissociated set into finitely many dissociated sets, and the
-paper does not address the problem.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. A vanishing sum of distinct
+numbers $2^a3^b$ with coefficients in $\{-1,0,1\}$ is exactly a failure of
+quasi-independence of the set of monomials it uses. Sums of this kind are the
+object of
+[[../wiki/research/g0_cycles/real_relaxation_barrier_l5/doors/s_unit_subspace_recast/_index|L5's walled S-unit door]],
+which recasts the cycle equation as a vanishing sum of $\{2,3\}$-monomials
+with coefficients from $\{1,x,-x\}$, and of
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/staircase_descent_theorem/_index|L526's staircase_descent_theorem lead]],
+which expands each toy closure, with $x$ in binary, as a signed multiset of
+monomials $2^a3^b$ and enumerates its zero subsums. The paper could supply the
+quantitative side of that vocabulary:
+[[lefevre_et_al_2009_thin_sets_integers_harmonic_analysis_p_stable_random_fourier_series/theorem_3_4|Theorem 3.4]]
+(Rodríguez-Piazza) and
+[[lefevre_et_al_2009_thin_sets_integers_harmonic_analysis_p_stable_random_fourier_series/theorem_3_5|Theorem 3.5]]
+bound the largest quasi-independent subset $q(A)$ of a finite set from below
+by random Fourier norms, and
+[[lefevre_et_al_2009_thin_sets_integers_harmonic_analysis_p_stable_random_fourier_series/lemma_4_5|Lemma 4.5]]
+and
+[[lefevre_et_al_2009_thin_sets_integers_harmonic_analysis_p_stable_random_fourier_series/lemma_4_6|Lemma 4.6]]
+extract and glue disjoint quasi-independent blocks. These bound the size of
+quasi-independent subsets of a given set; they do not decide whether a
+particular signed sum vanishes, the paper treats no multiplicatively
+structured set such as the numbers $2^a3^b$, and nothing in it touches the
+cycle equation or the staircase shape the lead needs. No lead or claim
+consumes the source.

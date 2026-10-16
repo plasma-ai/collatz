@@ -43,7 +43,7 @@ surviving modulus sequence would not by itself disprove the conjecture. The
 reduction and the computation were not reconstructed, executed, or
 independently checked here.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]]:
-for any family of two to twenty pairwise disjoint congruence classes,
-including those with distinct moduli that problem counts, the theorem gives two moduli whose gcd is at
-least the number of classes. It gives no bound on that problem's maximum.
+**Bears on.** Context for
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]];
+the [[obryant_2006_sun_disjoint_congruence_classes/_index|source card]] states
+the tie.

@@ -70,7 +70,3 @@ None in this paper; the results are announced as not yet published.
 
 The first statement is said to rest on the random subset products result,
 and the asymptotic for $Q(n)$ on the results of item 1.
-
-## Bears on
-
-No Erdős problem is recorded as bearing on these statements.

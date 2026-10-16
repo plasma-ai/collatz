@@ -38,17 +38,14 @@ reduction on p. 284. The edition read is identified on the
 of the known cases were read on the printed page; the cited proofs were not
 read.
 
-## Bears on
+## Remarks
 
-- [[../wiki/problems/number_theory/E0952/_index|#952]]: the case $k$ implies
-  the negative answer to the problem for step bound $k$, through
-  Conjecture 1.1. The cases $k=\sqrt2$ and $k=2$ are credited to others, the
-  latter recorded on
-  [[../wiki/problems/number_theory/E0952/claims/1997_01_01_gethner_stark|its claim page]];
-  the paper itself deduces only the step-$\sqrt2$ walk result
-  ([[vardi_1998_prime_percolation/theorem_7_1|Theorem 7.1]]), which
-  it says shows the conjecture for step $\sqrt2$ (p. 285).
-  Theorem 1.1 of the 2026 OpenAI manuscript asserts a bound on every
-  component for every real step bound, without naming the conjecture; its
-  standing is recorded on
-  [[../wiki/problems/number_theory/E0952/claims/2026_09_26_openai|the claim page]].
+The case $k$ implies the negative answer to Gordon's question for step bound
+$k$, through Conjecture 1.1. The cases $k=\sqrt2$ and $k=2$ are credited to
+others; the paper itself deduces only the step-$\sqrt2$ walk result
+([[vardi_1998_prime_percolation/theorem_7_1|Theorem 7.1]]), which it says
+shows the conjecture for step $\sqrt2$ (p. 285). Theorem 1.1 of a 2026
+preprint, OpenAI, *Bounded-Step Walks on Gaussian Primes* (OpenAI Math
+Release, September 26, 2026), asserts a bound on every component for every
+real step bound, without naming the conjecture; the library does not hold
+that preprint.

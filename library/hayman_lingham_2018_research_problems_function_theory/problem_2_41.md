@@ -58,18 +58,10 @@ book proves nothing; it poses and reports.
 
 ## Proof pointer
 
-None; a problem. The Gol'dberg–Eremenko theorems are on the
-[[analysis/goldberg_1979_asymptotic_curves_entire_functions_finite_order/_index|Gol'dberg–Eremenko card]].
+None; a problem. The Gol'dberg–Eremenko theorems are in Gol'dberg and
+Eremenko (1979), *On asymptotic curves of entire functions of finite order*.
 
 ## Dependencies
 
 [[hayman_lingham_2018_research_problems_function_theory/problem_2_7|Problem 2.7]],
 of which the update calls this problem a refined form.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E1115/_index|Problem 1115]]: the problem's
-  statement follows the first paragraph of Problem 2.41, from Hayman's 1974
-  list, without the zero-order clause and with $\ell(r)\ll r$ for $O(r)$. Update
-  2.41 records the Gol'dberg–Eremenko negative answer to the linear-length
-  question; it supplies no estimate of $\ell(r)$ in terms of $M(r,f)$.

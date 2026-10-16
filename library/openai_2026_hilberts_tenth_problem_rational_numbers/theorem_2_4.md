@@ -138,8 +138,7 @@ and Quer on $\mathbb Q$-curves and building blocks; local class
 field theory and the Brauer group (Serre, Milne); Scholze's de Rham
 comparison and Fontaine for the Hodge--Tate data; Theorem 1.1 and Section 2.1
 of the release manuscript *Fontaine--Mazur modularity at the prime 2*,
-unreviewed, filed at
-[[number_theory/openai_2026_fontaine_mazur_modularity_prime_2/_index|the Fontaine--Mazur card]];
+unreviewed and not held in this library;
 Deligne's Galois representations of modular forms, Carayol's local-global
 compatibility (Theorem A), Silverberg and Zarhin's semistable reduction
 criterion and Ribet's Eichler--Shimura realization for the level and the
@@ -149,9 +148,3 @@ theorem (*Polarisations et isogénies*, Theorem 1.4) and Bost's lower bound
 in the form of Gaudron and Rémond (Corollary 8.4). The text names
 Murty--Pasten, von Känel and Alpöge as precedents for the modular height
 strategy. None of these inputs was checked here.
-
-## Bears on
-
-No problem page is identified as using this estimate; the five points are
-fixed by the Shimura curve and are not the configuration of any problem
-page's question.

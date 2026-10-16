@@ -1,14 +1,20 @@
 ---
 name: erdos_1966_szamelmeleti_megjegyzesek
+title: "Erdős (1966): Számelméleti megjegyzések, V. Extremális problémák a számelméletben, II"
 desc: |
-  A Hungarian survey updating and extending Erdos extremal problems on integer
-  sequences, sign functions and divisibility.
+  A Hungarian survey of extremal problems on integer sequences, among them
+  the discrepancy of ±1 sign functions along arithmetic progressions (Erdős's
+  C n^{1/2} upper bound, Roth's n^{1/4-eps} lower bound). Historical context
+  for the Erdős discrepancy theorem the library reads against Collatz parity
+  words.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T01:29:58Z
 ---
 
-# erdos_1966_szamelmeleti_megjegyzesek
+# Erdős (1966): Számelméleti megjegyzések, V. Extremális problémák a számelméletben, II
 
 [[_index|..]]
 
@@ -37,16 +43,16 @@ that Cantor, Schreiber, Straus and Erdős independently built a phi with sum
 along each single progression bounded, l(a,d) < infinity, using the antisymmetry
 phi(u) = -phi(m+u); the maxima L(d) = max_a l(a,d) cannot be bounded, the
 construction only gives the upper bound L(d) < c^d d!, and no good lower bound
-is known -- this is exactly problem 177. Section I.11 concerns a sequence a_1 <
-... < a_Z <= n all of whose subset products are distinct, where Erdős states and
-sketches the proof of his conjecture Z < pi(n) + c n^{1/2}/log n, splitting the
-a_i by whether all prime factors are below n^{1/2} and bounding each class
-(problem 795). In the new-problems half, item 6 asks whether for a finite set
-a_1 < ... < a_k <= n with multiple-set B one always has B(m)/m < 2 B(n)/n for
-all m > n; Erdős notes the constant 2 cannot be improved, as the single-element
-set with n = 2a_1-1 and m = 2a_1 shows, and that no positive constant works in
-the reverse direction (problem 488). Neighboring items pose related questions on
-multiples, primitive sequences and squares in progressions.
+is known. Section I.11 concerns a sequence a_1 < ... < a_Z <= n all of whose
+subset products are distinct, where Erdős states and sketches the proof of his
+conjecture Z < pi(n) + c n^{1/2}/log n, splitting the a_i by whether all prime
+factors are below n^{1/2} and bounding each class. In the new-problems half,
+item 6 asks whether for a finite set a_1 < ... < a_k <= n with multiple-set B
+one always has B(m)/m < 2 B(n)/n for all m > n; Erdős notes the constant 2
+cannot be improved, as the single-element set with n = 2a_1-1 and m = 2a_1
+shows, and that no positive constant works in the reverse direction.
+Neighboring items pose related questions on multiples, primitive sequences and
+squares in progressions.
 
 The copy read for this card is the Rényi archive's 21-page OmniPage scan
 (printed pp. 135--155 are PDF pp. 1--21; the text layer drops the displays).
@@ -65,17 +71,6 @@ page was not consulted and no Crossref license is recorded; the term is
 unstated.
 
 Source: <https://users.renyi.hu/~p_erdos/1966-20.pdf>.
-
-**Bears on.** [[../wiki/problems/discrepancy/E0177/_index|#177]].
-[[../wiki/problems/integer_sequences/E0488/_index|#488]]: new problems, item 6, printed
-p. 150 (PDF p. 16), the question B(m)/m < 2B(n)/n with B the count of
-multiples of the a's and the single-element sharpness example.
-[[../wiki/problems/integer_sequences/E0795/_index|#795]]: Section I.11, printed
-pp. 138--141 (PDF pp. 4--7), the bound Z < pi(n) + c n^{1/2}/log n for
-distinct subset products announced as proved, with its proof sketch
-(pp. 138--140), and the problem's own question, max Z = pi(n) +
-pi(n^{1/2}) + o(n^{1/2}/log n), which Erdős calls not impossible but says
-he cannot decide (display (13), p. 140).
 
 **Results.**
 
@@ -109,3 +104,22 @@ he cannot decide (display (13), p. 140).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Historical context, not a consumed result. Section I.9 records
+the 1966 state of the discrepancy of ±1 sign functions along arithmetic
+progressions: Erdős's upper bound G(n) < C n^{1/2} on G(n), the least possible
+largest progression sum, Roth's lower bound G(n) > n^{1/4-eps}, and a sign
+function whose sums stay bounded along each single progression while their
+maxima L(d) over the starting point cannot be bounded. The
+[[tao_2016_erdos_discrepancy/_index|Tao (2016) card on the Erdős discrepancy problem]]
+reads the homogeneous-progression form of this question against Collatz
+parity words encoded as signs, and
+[[dynamics_symbolic|the symbolic-dynamics shelf]] records why unbounded
+discrepancy along progressions of time indices is not a drift statement. This
+paper predates that theorem and says nothing about Collatz orbits; its Section
+I.9 statements are recorded here only in the digest, which was not checked
+against the page images. Section I.11 and item 6, on distinct subset products
+and on the multiples of a finite set, do not bear on the corpus. No lead
+consumes it and no verdict changes.

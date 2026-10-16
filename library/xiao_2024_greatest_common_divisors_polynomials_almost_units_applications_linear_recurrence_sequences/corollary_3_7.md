@@ -88,8 +88,5 @@ checked. Nothing here is independently reviewed.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: as for
-  [[xiao_2024_greatest_common_divisors_polynomials_almost_units_applications_linear_recurrence_sequences/theorem_3_6|Theorem 3.6]], the source card records that the problem's
-  pair $\binom Xi,\binom Xj$ meets neither the coprimality nor the origin
-  hypothesis, and that an upper bound on a gcd cannot give the positivity the
-  problem asks for. The paper does not mention the problem.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/_index|L526's small-order strata sieve]]:
+  context, not consumed; the source card's Bears on states the tie.

@@ -1,14 +1,20 @@
 ---
 name: atherfold_2025_almost_sure_bounds_weighted_sums_rademacher
+title: "Atherfold (2025): Almost sure bounds for weighted sums of Rademacher random multiplicative functions"
 desc: |
-  Gives almost sure upper and lower bounds for weighted partial sums of
-  Rademacher random multiplicative functions.
+  For a Rademacher random multiplicative function f, almost surely the sum of
+  f(n)/sqrt(n) over n <= x is O((log log x)^(3/4+eps)) and, for arbitrarily
+  large x, at least of order (log log x)^(-1/2) in size, with a sharper bound
+  over n having a prime factor above sqrt(x). Thin random-model context for
+  the multiplicative-function genre of Tao's discrepancy and correlation work.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# atherfold_2025_almost_sure_bounds_weighted_sums_rademacher
+# Atherfold (2025): Almost sure bounds for weighted sums of Rademacher random multiplicative functions
 
 [[_index|..]]
 
@@ -37,13 +43,21 @@ x with |M_f(x)| >> (log log x)^(-1/2). The abstract contrasts this with the
 Steinhaus case, attributing the difference to the size of the Rademacher
 Euler product, which lets the multiplicative chaos term dominate.
 
-For problem 1144 the paper is a related result, not an answer. The problem
-asks about a random completely multiplicative f (so f(n) = +-1 for every n)
-and the unweighted sums normalized by sqrt(N), while the paper treats the
-squarefree-supported Rademacher model and sums weighted by n^(-1/2); the
-problem page lists it among its references. Nothing in it proves or refutes
-that lim sup of the normalized sums is infinite almost surely.
-
 Source: <https://arxiv.org/abs/2501.11076v4>.
 
-**Bears on.** [[../wiki/problems/arithmetic_functions/E1144/_index|#1144]]
+## Bears on
+
+**Bears on.** Indirect and thin: a random-model baseline for the
+multiplicative-function genre the corpus reads as context, not a consumed
+result. The [[tao_2016_erdos_discrepancy/_index|Erdős discrepancy card]]
+records Tao's theorem as a constraint on orbit-word models, proved through
+stochastic completely multiplicative functions and logarithmically averaged
+correlation estimates, and
+[[../wiki/research/g2_divergence/div/corset_pivot_enemy_form_l534/leads/tao_entropy_decrement/_index|L534's entropy-decrement lead]]
+takes Tao's logarithmically averaged Chowla argument as the shape of a
+cross-scale mechanism forcing entry sparsity. This paper gives only the
+almost-sure size of the weighted partial sums M_f(x) of one random model. It
+proves no correlation estimate and no statement about a deterministic
+sequence, and its model is multiplicative by construction, the structure whose
+Collatz analogue that lead's fence records as missing. No claim or lead cites
+it.

@@ -79,9 +79,6 @@ authors' preprint identified on the
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: the
-  problem asks whether some prime $p\geq i$ divides both $\binom ni$ and
-  $\binom nj$ for all $1\leq i<j\leq n/2$. For $1\le i<j\le n/2$ the first
-  bound gives $\binom ni$ a prime above $1.95i$ and $\binom nj$ a prime above
-  $1.95j$, separately; neither bound places a prime in both coefficients, so
-  the page gives no case of the problem.
+- [[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]]: context only; a
+  greatest-prime-factor lower bound for a different family than $2^n-3^k$,
+  as the [[shorey_tijdeman_2007_prime_factors_arithmetic_progressions_binomial_coefficients/_index|source card]] says.

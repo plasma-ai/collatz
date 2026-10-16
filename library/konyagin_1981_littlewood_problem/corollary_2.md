@@ -56,7 +56,6 @@ whose pages are cited here; the edition read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E0512/_index|Problem 512]]: for distinct
-  $m_j$ forming a set $A$ of size $M$ this is the problem's inequality:
-  with the normalized measure, the norm equals the problem's integral after
-  the change of variable $x=2\pi\theta$.
+- [[../wiki/theory/g2_divergence/gf/L180_pinning_package/_index|L180]]:
+  context for the partial sums of a divergent orbit's value-set indicator
+  series on |z| = 1, not a consumed result, as the source card says.

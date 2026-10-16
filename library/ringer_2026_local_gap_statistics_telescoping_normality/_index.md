@@ -1,24 +1,28 @@
 ---
 name: ringer_2026_local_gap_statistics_telescoping_normality
-title: "Local gap statistics, telescoping, and normality (Ringer, 2026)"
+title: "Ringer (2026): Local gap statistics, telescoping, and normality"
 desc: |
-  Records a claimed, unreviewed 2026 manuscript asserting that Kuperberg's
-  uniform prime-tuples conjecture implies normality, hence irrationality, of
-  the dyadic prime series of problem 251, with the author's AI attribution,
-  erdosproblems.com's partial proof claim and the author-run Lean report.
+  A claimed, unreviewed 2026 manuscript: under a uniform prime-tuples
+  hypothesis implied by Kuperberg's conjecture, local pattern statistics of
+  prime gaps make sum p_n B^-n normal to base B, with a rational-or-normal
+  dichotomy for periodic gap series. Context for the corpus's normality
+  obstacles, among them the binary digits of the powers of 3.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-17T07:45:00Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# Local gap statistics, telescoping, and normality (Ringer, 2026)
+# Ringer (2026): Local gap statistics, telescoping, and normality
 
 [[_index|..]]
 
 [[ringer_2026_local_gap_statistics_telescoping_normality/corollary_1_2|corollary_1_2]]: Claims that, under the positive-comparison prime-tuples hypothesis of
 Theorem 1.1 with parameter at least one over log B, the series of p_n over
 B to the n is normal to base B, so that Kuperberg's conjecture would imply
-the irrationality asked by problem 251; unreviewed, conditional.
+the irrationality of the series of p_n over 2 to the n; unreviewed,
+conditional.
 
 [[ringer_2026_local_gap_statistics_telescoping_normality/ringer_2026_local_gap_statistics_telescoping_normality.pdf|ringer_2026_local_gap_statistics_telescoping_normality.pdf]]: ...
 
@@ -35,8 +39,7 @@ local-pattern approach to Erdős problem 251*, manuscript dated 11 September
 2026, 31 pages (pp. 1--29, references on pp. 30--31; four appendices).
 Hosted in the GitHub repository `StefanRinger/erdos-251` as
 `paper/prime_gap_normality.pdf`, with the TeX source beside it. Not
-refereed; not found on arXiv by the search recorded on the problem
-page. The paper is licensed CC BY 4.0 (`paper/LICENSE`, `NOTICE`); the Lean
+refereed; not found on arXiv. The paper is licensed CC BY 4.0 (`paper/LICENSE`, `NOTICE`); the Lean
 code, scripts and repository documentation are Apache-2.0.
 
 **Version.** The retained
@@ -57,22 +60,14 @@ Commons Attribution 4.0 International Public License"
 (https://github.com/StefanRinger/erdos-251, read 2026-10-02): the Creative
 Commons Attribution 4.0 license.
 
-**Claim type.** A claimed conditional result on
-[[../wiki/problems/irrationality/E0251/_index|Problem 251]]: under a uniform
+**Claim type.** A claimed conditional result: under a uniform
 Hardy–Littlewood hypothesis the series $\sum_{n\ge1}p_n2^{-n}$ is normal to
-base $2$, hence irrational. It is the problem's single registered proof
-claim on erdosproblems.com, submitted 2026-09-13 16:24:50 as "A partial proof
-claimed by Stefan Ringer (using GPT 6 Astra, Fable 5.1)", whose summary
-opens "Conditional claim: Under Kuperberg's uniform Hardy–Littlewood
-conjecture, for each fixed integer $B\ge2$, $\sum_{n\ge1}p_nB^{-n}$ is
-normal to base $B$" and whose notes say the work "would still benefit from
-a proper digestion"; erdosproblems.com displays its standard disclaimer that
-appearance is no guarantee of correctness. The "partial" label matches the
-paper's own scope: it claims an implication from an unproved conjecture,
-and the repository README says "The original prime-series problem remains
-open unconditionally." Standing here: **claimed, unreviewed**. Acceptance of
-the implication would not change the problem's status, because the
-hypothesis is an open conjecture.
+base $2$, hence irrational. The paper claims an implication from an
+unproved conjecture, and the repository README says "The original
+prime-series problem remains open unconditionally." Standing here:
+**claimed, unreviewed**. Acceptance of the implication would not settle the
+irrationality of $\sum p_n2^{-n}$, because the hypothesis is an open
+conjecture.
 
 **AI attribution, as the source states it.** Title-page footnote:
 "AI-assisted development with GPT 6 Astra and Fable 5.1." Page 21,
@@ -83,7 +78,7 @@ question about which Erdős problem it had most enjoyed puzzling over. After
 initial setbacks, several rounds of encouragement were needed to keep the
 exploration going." The forum comment of 2026-09-07 announcing the work is
 recorded on the
-[[bloom_2026_erdos_problem_251_discussion/bloom_2026_erdos_problem_251_discussion|discussion record]].
+[[bloom_2026_erdos_problem_251_discussion/source_record|discussion record]].
 
 ## Results
 
@@ -100,8 +95,9 @@ recorded on the
   $\sum_{n\ge1}c_np_nB^{-n}$ with a nonzero rational periodic sequence
   $c_n$ is normal to base $B$; for $B=2$ and $\kappa\ge1/\log2$ this is the
   normality, hence irrationality, of $\sum p_n2^{-n}$. Section 5.4 derives
-  the hypothesis from Kuperberg's Conjecture 1.3, filed as
-  [[primes/kuperberg_2023_sums_singular_series_large_sets_tail/conjecture_1_3|conjecture_1_3]].
+  the hypothesis from Conjecture 1.3 of V. Kuperberg (2023), *Sums of
+  singular series with large sets and the tail of the distribution of
+  primes*.
 - Theorem 1.3 (p. 4) and Appendix A: the classification of Theorem 1.1
   holds unconditionally for the gaps of the rough integers
   $\{a:P^-(a)>z(a)\}$ with $z(x)=\exp(\Psi(\log x))$ under the growth
@@ -168,5 +164,23 @@ or fetched beyond its documentation and printed audit listing, and no
 comparison of any Lean statement with the paper was made. Nothing here
 awards proof coverage, acceptance or a verification tier.
 
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]], as a claimed
-conditional result under an unproved conjecture.
+## Bears on
+
+**Bears on.** Context for the corpus's normality obstacles, at most a possible
+technique and not a consumed result. The (Q) obligation of the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/signed_presentation_inequality/_index|signed presentation inequality lead]]
+is an equidistribution statement about the residues of $3^q$ modulo $2^L$
+for $q$ up to a multiple of $L$, which the lead places in the difficulty
+class of normality questions for the binary expansion of $3^q$; the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/reformulation_quarry_census/_index|reformulation quarry census]]
+records normality-from-dynamics as wall-killed as a demand law; and the
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/coset_minimum_duality/_index|coset-minimum duality route]]
+lists the Stoneham/Korobov normality line among the published shadows of its
+coset-minimum stream. The manuscript claims normality, under a uniform
+prime-tuples hypothesis, for a different kind of number, a series
+$\sum c_np_nB^{-n}$ built from the primes, by pattern statistics and an
+invariant-measure identification (Lemma 3.2: an absolutely continuous
+probability measure invariant under multiplication by an integer $C\ge2$
+modulo one is Lebesgue measure). It says nothing about powers of $3$ or the
+2-adic digit tape, its theorems are claimed and unreviewed, and no corpus page
+consumes it.

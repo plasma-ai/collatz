@@ -58,12 +58,3 @@ over the finitely many systems $C$ with $S(C)=S$.
 ## Dependencies
 
 [[filaseta_2007_sieving_large_integers_covering_systems_congruences/theorem_2|Theorem 2]].
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0002/_index|Problem 2]]: the case of
-  bounded reciprocal sum. For every $B$ there is $N_B$ such that no covering
-  system with distinct moduli all greater than $N_B$ has reciprocal sum at
-  most $B$. Without a bound on the reciprocal sum the theorem says nothing
-  about how large the minimum modulus can be. The result is recorded on
-  [[../wiki/problems/covering_systems/E0002/claims/2005_07_18_filaseta_ford_konyagin_pomerance_yu|its claim page for Problem 2]].

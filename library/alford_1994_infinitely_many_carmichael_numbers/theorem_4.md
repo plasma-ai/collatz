@@ -59,11 +59,3 @@ the proofs of Theorem 3.1 (p. 716) and Theorem 3 (p. 720).
 
 The proofs of Theorems 1 and 3 with the definition of $\mathcal B$
 restricted to $a=1$.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E1057/_index|Problem 1057]]: the
-  theorem reduces the problem's $C(x)=x^{1-o(1)}$ to the stated lower bound
-  for primes $\equiv1\bmod d$ with $d\le x^{1-\varepsilon}$, for every
-  $\varepsilon>0$. That hypothesis is not proved in the paper; the theorem
-  does not decide the problem.

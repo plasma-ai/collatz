@@ -97,10 +97,7 @@ edition identified on the
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: the
-  problem asks whether some prime $p\geq i$ divides both $\binom ni$ and
-  $\binom nj$ for all $1\leq i<j\leq n/2$. The theorem concerns three fixed
-  polynomial divisibilities in two variables over a fixed ring of
-  $S$-integers; the paper does not apply it to binomial coefficients, and it
-  gives no case of the problem. The card explains why the direct binomial
-  model does not meet its general-position hypotheses.
+- [[../wiki/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|L372's BCZ gcd door]]:
+  context only; the
+  [[corvaja_zannier_2010_integral_points_divisibility_between_values_polynomials_entire_curves_surfaces/_index|source card]] states
+  the tie.

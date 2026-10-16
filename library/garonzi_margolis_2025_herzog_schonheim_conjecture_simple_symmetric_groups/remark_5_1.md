@@ -60,9 +60,8 @@ p. 19.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: background
-  only. The remark shows that the sufficient criterion
-  $\mathcal J(G)<2$ of [[garonzi_margolis_2025_herzog_schonheim_conjecture_simple_symmetric_groups/lemma_2_1|Lemma 2.1]] is unavailable for some
-  almost simple groups and some direct products of nonabelian simple groups.
-  It constructs no coset partition with pairwise different indices and is
-  no evidence against the conjecture.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context only, the general form of the residue-class partitions of Z that
+  class transposition groups act on, as the
+  [[garonzi_margolis_2025_herzog_schonheim_conjecture_simple_symmetric_groups/_index|source card]]
+  says.

@@ -61,5 +61,3 @@ card]]; labels and pages are that version's.
 **Read depth.** Claims checked: the statement was read clause by clause on
 p. 13 and the proof on pp. 17--19 was read for its structure; the estimate
 (5) was not checked step by step. Nothing here is independently reviewed.
-
-**Bears on.** No erdosproblems.com problem directly.

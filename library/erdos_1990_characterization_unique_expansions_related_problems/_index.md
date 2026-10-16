@@ -1,25 +1,26 @@
 ---
 name: erdos_1990_characterization_unique_expansions_related_problems
+title: "Erdős, Joó and Komornik (1990): Characterization of the unique expansions 1 = Σ q^{-n_i} and related problems"
 desc: |
-  Characterizes, for a base 1 < q < 2, which expansions of one with digits 0
-  and 1 are the greedy and which the unique expansion, and shows that for
-  almost every base in (1, 2) the greedy expansion of one has, for
-  arbitrarily large m, more than log_2 m consecutive zeros in its first m
-  digits.
+  For a base 1 < q < 2 and digits 0 and 1: the lexicographic
+  characterization of the greedy and the unique expansions of 1, long zero
+  runs in the greedy expansion of 1 for almost every q, continuum many
+  expansions below the golden ratio, and the gaps of the sums of distinct
+  powers of q. Context for base-3/2 numeration and the symbolic-dynamics shelf.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-14T01:26:18Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# erdos_1990_characterization_unique_expansions_related_problems
+# Erdős, Joó and Komornik (1990): Characterization of the unique expansions 1 = Σ q^{-n_i} and related problems
 
 [[_index|..]]
 
 [[erdos_1990_characterization_unique_expansions_related_problems/problem_4|problem_4]]: The 1990 open problem of Erdős, Joó and Komornik asking for the bases q in
 (1, 2) whose ordered finite sums of distinct powers have gaps tending to 0,
-and whether every q sufficiently close to 1 has this property; the
-question of Problem 1096 in its authors' words, one year before the
-problem session erdosproblems.com names.
+and whether every q sufficiently close to 1 has this property.
 
 [[erdos_1990_characterization_unique_expansions_related_problems/theorem_1|theorem_1]]: The 1990 Erdős-Joó-Komornik characterization of expansions of 1 with
 digits 0 and 1 in a base 1 < q < 2: an expansion is the greedy one exactly
@@ -42,9 +43,8 @@ and 1.
 ... of finite sums of distinct powers of q, 1 < q < 2: consecutive gaps are
 at most 1; they equal 1 infinitely often when q exceeds the golden ratio;
 gaps tending to 0 force an infinite expansion of 1 with arbitrarily long
-zero runs; and for the Pisot root of q^3 = q^2 + 1 the gaps do not tend to
-0. The source of Problem 1096's "x_{k+1} - x_k <= 1" and its Pisot
-obstruction.
+zero runs; and for the Pisot root of q^3 = q^2 + 1 the gaps do not
+tend to 0.
 
 ***
 
@@ -52,7 +52,7 @@ Erdős, Pál and Joó, István and Komornik, Vilmos, Characterization
 of the unique expansions $1=\sum^\infty_{i=1}q^{-n_i}$ and related problems.
 Bull. Soc. Math. France **118** (1990), no. 3, 377--390; DOI
 10.24033/bsmf.2151 (the Crossref record, read 2026-09-18). "Texte reçu le
-21 mai 1990, révisé le 21 juin 1990" (p. 377). The erdosproblems.com key EJK90.
+21 mai 1990, révisé le 21 juin 1990" (p. 377).
 
 The copy read for this card
 is the Numdam file: a cover page followed by the fourteen printed pages
@@ -86,12 +86,7 @@ sum eps_{k+i} q^{-i} < 1 and sum (1-eps_{k+i}) q^{-i} < 1. Section 2 sharpens an
 earlier almost-every-q result by giving an explicit estimate for the length of
 blocks of consecutive zero digits in the greedy expansion of 1, with an analog
 for lazy expansions; Section 3 generalizes further earlier results and relates
-the properties to Pisot numbers. The paper is a source for problem 1096 on the
-gaps of the ordered sums of distinct powers of q: its Section 3 introduces
-that sequence, proves the gap bound $y_{n+1}-y_n\le1$ and the Pisot
-obstruction, and its Problem 4 asks the problem's question (erdosproblems.com's
-other source for it is the 1991 problem session of Great Western Number Theory,
-not held).
+the properties to Pisot numbers.
 
 ## Contents
 
@@ -114,7 +109,7 @@ not held).
   nonnegative integers $n_j$, with $y_1:=0$ by definition. The authors note
   that $y_n\to\infty$ and study the gaps $y_{n+1}-y_n$.
   [[erdos_1990_characterization_unique_expansions_related_problems/theorem_4|Theorem 4]]
-  [EJK90, Theorem 4, p. 386]: a) "$y_{n+1}-y_n\le1$ for all $n\ge1$"; b)
+  (p. 386): a) "$y_{n+1}-y_n\le1$ for all $n\ge1$"; b)
   "If $q>A$, then $y_{n+1}-y_n=1$ for infinitely many $n$"; c) "If
   $y_{n+1}-y_n\to0$, then $1$ has an infinite expansion containing
   arbitrarily long sequences of consecutive $0$ digits"; d) "There exists
@@ -137,25 +132,11 @@ not held).
 ## Compiled scope
 
 Section 3 and the open problems were read on the page images; Theorem 4 and
-Problem 4 are compiled as pages with the proof pointer and the origin
-reading. Theorems 1--3, the paper's other main results, are compiled as
-statement pages with proof pointers, their statements checked against the
-page images. The lemmas stay at the import digest's depth. No step was
-checked and nothing here is independently reviewed.
-
-**Bears on.** [[../wiki/problems/number_theory/E1096/_index|#1096]]: Theorem 4 a) is the
-statement erdosproblems.com attributes to this paper, $x_{k+1}-x_k\le1$ for all
-$k$ (the paper's $y_n$ is the problem's $x_n$); the Pisot obstruction
-erdosproblems.com also attributes to it appears here through c) and the proof of
-d), which exclude one Pisot number ($q^3=q^2+1$); since the fact recalled from
-[8], [9] says that in a Pisot base no infinite expansion of $1$ has arbitrarily
-long runs of $0$ digits, c) with that fact excludes every Pisot number in
-$(1,2)$, a consequence the paper does not state as a theorem; the proof of
-d) gives that Pisot base infinite expansions of $1$ from its
-$2^{\aleph_0}$ expansions of $1$, justified in the print only by "(because
-$q<A$)", the case $x=1$ of Theorem 3 and the result recalled from [5];
-Problem 4 is the problem's question in the authors' own words, posed in
-1990.
+Problem 4 are compiled as pages with the proof pointer. Theorems 1--3, the
+paper's other main results, are compiled as statement pages with proof
+pointers, their statements checked against the page images. The lemmas stay
+at the import digest's depth. No step was checked and nothing here is
+independently reviewed.
 
 **Results.**
 
@@ -181,7 +162,31 @@ Problem 4 is the problem's question in the authors' own words, posed in
   for $q>A$, the zero-run consequence of $y_{n+1}-y_n\to0$, and a Pisot
   $q<A$ with gaps not tending to $0$.
 - [[erdos_1990_characterization_unique_expansions_related_problems/problem_4|Problem 4]]
-  (p. 389): the gap question of Problem 1096.
+  (p. 389): which $q$ give gaps $y_{n+1}-y_n\to0$, and whether every $q$
+  close to $1$ does.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only. The
+[[../wiki/theory/models_computation/_index|models_computation area]] lists the
+rational-base-dynamics lane, base-3/2 numeration in the style of
+[[akiyama_frougny_sakarovitch_2008/_index|Akiyama–Frougny–Sakarovitch (2008)]],
+among its unexplored approaches, and that card sits with the numeration
+automata of the [[dynamics_symbolic|symbolic-dynamics shelf]]. This paper
+supplies the classical theory of expansions in a real base $1<q<2$ with digits
+$0$ and $1$: the lexicographic characterization of the greedy and the unique
+expansions of $1$ (Theorem 1), long zero runs in the greedy expansion of $1$
+for a residual full-measure set of bases (Theorem 2), continuum many
+expansions below the golden ratio (Theorem 3), and a Pisot base below the
+golden ratio for which the gaps $y_{n+1}-y_n$ of the sums of distinct powers
+do not tend to $0$ (Theorem 4 d), proved through a fact recalled from the
+literature). Akiyama, Frougny and Sakarovitch stress that their $p/q$ number
+system is not the $\beta$-expansion in base $p/q$, so none of these results
+applies to $p/q$-expansions without a translation. The base $3/2$ lies below
+the golden ratio, and Theorem 3 gives every $0<x<2$ continuum many expansions
+in base $3/2$ with digits $0$ and $1$; that is a statement about this paper's
+expansions, not about the tree $T_{3/2}$ of Akiyama, Frougny and Sakarovitch
+or about Z-numbers. No claim or lead of the corpus consumes the paper.

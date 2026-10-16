@@ -56,6 +56,19 @@ line is a union of countably many Hamel bases (Erdős and Kakutani; the paper
 gives a short proof), hence a union of countably many sets each with all
 distances distinct.
 
+**Higher dimensions** (p. 121). The paper states as a conjecture of Erdős
+that under $\mathfrak c=\aleph_1$ the space $E_k$ is a union of countably
+many sets each with all distances distinct, and records Davies's proof for
+the plane and, added in proof, Kunen's for all $k$. A decomposition of
+$\mathbb R^k$ restricts to one of a line through it, an isometric copy of
+$\mathbb R$, so when $\mathfrak c>\aleph_1$ the conclusion of Theorem 2
+holds for $E_k$ for every $k\ge1$ (an observation of this page). With the
+converse direction above, whether the line is a union of countably many sets
+each with all distances distinct is neither provable nor refutable in ZFC, if
+ZFC is consistent (an observation of this page, since both
+$\mathfrak c=\aleph_1$ and $\mathfrak c>\aleph_1$ are consistent with
+ZFC).
+
 ## Proof pointer
 
 The lemma (pp. 128--129): some color class contains $\aleph_2$ vertices of $A$
@@ -83,19 +96,3 @@ independence), and apply the lemma.
 ## Dependencies
 
 None in the paper beyond the lemma recorded above.
-
-## Bears on
-
-- [[../wiki/problems/set_theory/E1127/_index|Problem 1127]]: the paper states
-  the problem's question, for $E_k$ under $\mathfrak c=\aleph_1$, as a
-  conjecture of Erdős (p. 121). Theorem 2 answers the case $n=1$ in the
-  negative whenever $\mathfrak c>\aleph_1$. A decomposition of
-  $\mathbb R^n$ restricts to one of a line through it, an isometric copy of
-  $\mathbb R$, so the same holds for every $n\ge1$ (an observation of this
-  page). With the converse direction above, which gives the case $n=1$ under
-  $\mathfrak c=\aleph_1$, the case $n=1$ is neither provable nor refutable
-  in ZFC, if ZFC is consistent (an observation of this page, since both
-  $\mathfrak c=\aleph_1$ and $\mathfrak c>\aleph_1$ are consistent with
-  ZFC). The
-  paper records Davies's proof for the plane and, added in proof, Kunen's for
-  all $k$, both under $\mathfrak c=\aleph_1$ (p. 121).

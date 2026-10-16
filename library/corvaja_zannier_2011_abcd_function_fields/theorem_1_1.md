@@ -130,7 +130,4 @@ paper's reference [6] shows that $u,v$ satisfy the same relation, and part
 
 ## Bears on
 
-No problem page of this corpus. The corpus's research pages use only the
-three- and four-summand bounds that the paper recalls on p. 438, recorded on
-the
-[[corvaja_zannier_2011_abcd_function_fields/recalled_abc_abcd_bounds|recalled-bounds page]].
+No problem page of this corpus.

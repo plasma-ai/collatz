@@ -59,8 +59,5 @@ and the proof for its structure only.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0410/_index|Problem 410]]:
-  background only. The problem concerns the iterates of $\sigma$, while the
-  theorem concerns the average of one step of the iteration of
-  $s=\sigma-\mathrm{id}$ over even arguments; it gives no statement about
-  $\sigma_k(n)^{1/k}$.
+Context only, through the source card's tie to the
+[[../wiki/problems/collatz/no_divergent_orbit/_index|no-divergent-orbit problem]].

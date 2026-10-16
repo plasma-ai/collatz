@@ -1,16 +1,20 @@
 ---
 name: wang_2026_proposed_solution_erdos_problem_486
-title: "Wang: A Proposed Solution to Erdős Problem 486"
+title: "Wang (2026): A proposed solution to Erdős Problem 486"
 desc: |
-  Constructs a delayed multi-residue sieve whose survivor set has no
-  logarithmic density and isolates the finite-block transfer needed for the
-  singleton-residue Problem 25.
+  Constructs a delayed multi-residue sieve, a set of integers cut out by
+  residue classes in which each modulus acts only above itself, that has no
+  logarithmic density although the union of its residue cylinders in the
+  profinite integers has Haar measure below 1/100. A counterexample pattern
+  for the density no-go line (L49, L71) and Matthews–Watts residue frequencies.
+tags: []
+sources: []
 license: MIT
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# Wang: A Proposed Solution to Erdős Problem 486
+# Wang (2026): A proposed solution to Erdős Problem 486
 
 [[_index|..]]
 
@@ -47,9 +51,8 @@ $$
 \liminf_{x\to\infty}L_B(x)\le 177/200<49/50\le\limsup_{x\to\infty}L_B(x).
 $$
 
-The result is a counterexample to [[../wiki/problems/divisors/E0486/_index|Problem 486]]. The
-manuscript attributes the original formulation to Erdős [7, p. 48] and [8, pp.
-235--236].
+The manuscript attributes the original formulation to Erdős [7, p. 48] and [8,
+pp. 235--236].
 
 The proof combines finite probabilistic deletion blocks with a deterministic
 gliding-hump construction. Lemma 2.1 in Section 2 is the recovery mechanism: for
@@ -131,27 +134,27 @@ pp. 336--341], and Araújo's summable multi-residue result [1, Theorem 3.25].
 Remark 4.1 proves for Wang's system that every installed scale contributes at
 least $5/14$ to $\sum_{q\in A}|X_q|/q$, so that series diverges.
 
-## Relation to E25
+## The singleton-residue case
 
-This source bears on [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]].
-
-Enumerate Wang's modulus set increasingly as $n_1<n_2<\cdots$. E25 corresponds
-to imposing
+Enumerate Wang's modulus set increasingly as $n_1<n_2<\cdots$. The
+singleton-residue question, the special case $|X_q|=1$ that Section 5 sets
+apart, imposes
 
 $$
 X_{n_i}=\{a_i\bmod n_i\}
 $$
 
 for every $i$. Apart from activation at equality, its uncovered set is then
-Wang's $B(A,X)$: E25 tests the congruence when $n=n_i$, whereas equation (1.1)
-activates a modulus only when $n_i<n$. Remark 1.2 proves that these strict and
-inclusive conventions have the same logarithmic-density behavior, since their
-difference has harmonic sum $o(\log x)$. Activation convention is therefore not
-the obstruction to transferring the counterexample.
+Wang's $B(A,X)$: the singleton question tests the congruence when $n=n_i$,
+whereas equation (1.1) activates a modulus only when $n_i<n$. Remark 1.2
+proves that these strict and inclusive conventions have the same
+logarithmic-density behavior, since their difference has harmonic sum
+$o(\log x)$. Activation convention is therefore not the obstruction to
+transferring the counterexample.
 
-Several components are directly usable for E25. Lemma 2.1 applies verbatim to a
-finite singleton system $Y_{n_i}=\{a_i\}$, identifying its recovered logarithmic
-density with
+Several components are directly usable for the singleton question. Lemma 2.1
+applies verbatim to a finite singleton system $Y_{n_i}=\{a_i\}$, identifying
+its recovered logarithmic density with
 
 $$
 1-\mu\!\left(\bigcup_i[a_i]_{n_i}\right).
@@ -166,7 +169,7 @@ footprints, (iii) moduli below their deleted endpoints, and (iv) separation
 between scales.
 
 The paper does not supply such singleton blocks; Section 5 states that the
-argument does not settle Problem 25. In Lemma 3.4, $q_{j,m}=q_{K(m)}$,
+argument does not settle the singleton case. In Lemma 3.4, $q_{j,m}=q_{K(m)}$,
 so all endpoints with the same label set $K(m)=S$ use the same modulus and
 become distinct elements of the multi-residue set $X_{q_S}$. There are at most
 $|\mathcal S_k|\le2^k=\exp(O(\sqrt j))$ available moduli at scale $j$, while
@@ -178,6 +181,31 @@ repeated uses of $q_S$ by distinct moduli while preserving the small-footprint
 estimate of Lemma 3.3.
 
 Consequently, Theorem 1.1 is a counterexample only for the multi-residue
-generalization. Its concrete contribution to E25 is the recovery-and-epoch
-framework and a sharply identified missing ingredient: a singleton analogue of
-the finite block in Lemma 3.4.
+generalization. Its concrete contribution to the singleton question is the
+recovery-and-epoch framework and a sharply identified missing ingredient: a
+singleton analogue of the finite block in Lemma 3.4.
+
+## Bears on
+
+**Bears on.** Indirect: a counterexample pattern for the density line, not a
+consumed result.
+[[../wiki/theory/g2_divergence/bx/L71_counting_grade_nogo/_index|L71]],
+retyping the meta-corollary of
+[[../wiki/theory/g2_divergence/b2/L49_two_track_witness/_index|L49]], shows
+that the counting axioms Ax1–Ax3 prove the model-internal bad set null in
+neither natural nor logarithmic density, with witnesses built from two
+conjugated copies of the shortcut map, and the
+[[matthews_watts_1984_generalized_syracuse/_index|Matthews–Watts (1984)]]
+card notes that Haar-almost-everywhere residue frequencies on the $d$-adic
+completion give no density statement among positive integers. Wang's sieve
+shows the same kind of gap for sets cut out by residue classes. Each finite
+stage has logarithmic density $1-\mu(U_{\mathcal F})$ by Lemma 2.1, but with
+infinitely many delayed moduli the active classes delete a fixed share of
+harmonic mass at every installed scale while the union of all their
+cylinders in $\widehat{\mathbb Z}$ has Haar measure below $1/100$ by (4.1),
+and by Theorem 1.1 the survivors have lower logarithmic density at most
+$177/200$ and no logarithmic density. So a small Haar measure for a union of
+residue cylinders with infinitely many moduli does not by itself bound the
+density of the integers it removes. No proof in the preprint is verified
+here. The sieve is not defined by an orbit, the paper does not mention the
+3x+1 map, and no claim or lead cites it.

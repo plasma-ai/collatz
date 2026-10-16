@@ -1,14 +1,20 @@
 ---
 name: hancl_1991_expression_real_numbers_help_infinite_series
+title: "Hančl (1991): Expression of real numbers with the help of infinite series"
 desc: |
-  Shows a sequence growing slower than doubly exponentially at rate one is a
-  rational sequence, so irrationality sequences must grow at least that fast.
+  Greedy constructions writing real numbers as sums of 1/(a_n g_n) with g_n
+  from a fixed set; Corollary 2 makes every sequence with
+  limsup (log_2 log_2 a_n)/n < 1 rational, so a sequence whose reciprocal
+  series is irrational for every choice of integer multipliers grows at least
+  doubly exponentially. Context for the seed irrationality demands of L527.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T20:53:40Z
 ---
 
-# hancl_1991_expression_real_numbers_help_infinite_series
+# Hančl (1991): Expression of real numbers with the help of infinite series
 
 [[_index|..]]
 
@@ -35,11 +41,11 @@ coefficients g_n one at a time. Definition 1 calls a sequence rational if some
 choice of positive integers b_n makes sum 1/(a_n b_n) rational, and irrational
 otherwise; Corollary 1 says any sequence satisfying Theorem 2's hypotheses with
 S = {1,2,3,...} is rational, and Corollary 2 says every sequence with limsup
-(log_2 log_2 c_n)/n < 1 is rational. This bears on problem [262]: since an
-irrationality sequence must not be rational, Corollary 2 forces limsup (log_2
-log_2 a_n)/n >= 1, essentially pinning the slowest possible growth of an
-irrationality sequence at the doubly exponential rate 2^{2^n}; Hančl notes as an
-open remark that the author does not know whether 2^{2^n/n} is rational.
+(log_2 log_2 c_n)/n < 1 is rational. Since an irrationality sequence must not
+be rational, Corollary 2 forces limsup (log_2 log_2 a_n)/n >= 1, essentially
+pinning the slowest possible growth of an irrationality sequence at the doubly
+exponential rate 2^{2^n}; Hančl notes as an open remark that the author does
+not know whether 2^{2^n/n} is rational.
 
 Source: <https://doi.org/10.4064/aa-59-2-97-104>. The scan is image-only and its
 rendered first and last pages show no copyright or license line; the journal's
@@ -47,8 +53,6 @@ record offers the PDF under the download link "Pobierz zgodnie z CC-BY",
 rendered "Free download under CC-BY license" on the English site, and names no
 version or URL for it (https://www.impan.pl/get/doi/10.4064/aa-59-2-97-104, read
 2026-10-02): the Creative Commons Attribution license, with no version stated.
-
-**Bears on.** [[../wiki/problems/irrationality/E0262/_index|#262]]
 
 **Results.**
 
@@ -72,3 +76,21 @@ version or URL for it (https://www.impan.pl/get/doi/10.4064/aa-59-2-97-104, read
 - Corollary 2: Every sequence of positive reals with limsup (log_2 log_2 c_n)/n
   < 1 is a rational sequence; equivalently an irrationality sequence must
   satisfy limsup (log_2 log_2 a_n)/n >= 1.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result.
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/sparse_twist_minimal_fold/_index|L527's sparse_twist_minimal_fold lead]]
+demands 2-adic irrationality of the twisted ramp series F_S for every infinite
+density-zero insertion set S, a demand uniform over a family of coefficient
+streams, and through
+[[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601]] the
+irrationality of a seed overshoots the non-integrality that the tape-infinitude
+form needs. Corollary 2 prices the strongest uniform demand of this kind for
+real series of reciprocals: when limsup (log_2 log_2 a_n)/n < 1, some choice of
+positive integers b_n makes sum 1/(a_n b_n) rational, so irrationality for
+every choice of integer multipliers needs doubly exponential growth, and the
+greedy induction behind Theorems 1 to 3 builds the rational values. The lead's
+family is far narrower, the coefficient streams u^{D(n)} that insertion sets
+give, and its irrationality is 2-adic, so the corollary sets no bar on it. No
+claim or lead cites the paper.

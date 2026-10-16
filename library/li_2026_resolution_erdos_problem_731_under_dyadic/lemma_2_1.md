@@ -38,10 +38,3 @@ $a=v_p(m)$, and minimality of $m$ forces $m=p^a$.
 ## Dependencies
 
 None. Read depth: claims checked; statement and proof read on the print.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0731/_index|Problem 731]]: it
-  reduces the problem's least non-divisor to the least prime power not
-  dividing $\binom{2n}n$, the form in which the paper keeps the full
-  least-common-multiple condition (p. 8).

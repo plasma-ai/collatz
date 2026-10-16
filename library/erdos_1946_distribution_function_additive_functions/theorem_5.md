@@ -75,9 +75,8 @@ named on the [[erdos_1946_distribution_function_additive_functions/_index|source
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0491/_index|Problem 491]]: the paper says (p. 3) that it deduces from Theorem V the
-  results proved as Theorems XI and XIII, which give $f(n)=c\log n$ for
-  nondecreasing $f$ and for $f$ with $f(n+1)-f(n)\to0$; the proof of
-  Theorem XI (pp. 17--18) uses Theorem V, while the written proof of
-  Theorem XIII (pp. 18--19) does not. Theorem V itself does not address
-  the problem's bounded-difference hypothesis.
+None directly. The paper says (p. 3) that it deduces from Theorem V the
+results proved as Theorems XI and XIII, which give $f(n)=c\log n$ for
+nondecreasing $f$ and for $f$ with $f(n+1)-f(n)\to0$; the proof of
+Theorem XI (pp. 17--18) uses Theorem V, while the written proof of
+Theorem XIII (pp. 18--19) does not.

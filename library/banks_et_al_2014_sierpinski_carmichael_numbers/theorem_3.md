@@ -55,8 +55,3 @@ T. Wright, *The impossibility of certain types of Carmichael numbers*,
 Integers 12 (2012), no. 5, 951–964. Read depth: claims checked; the
 statement, Lemma 3 and the final computation were read clause by clause on
 pp. 370–371.
-
-## Bears on
-
-The theorem bears on no Erdős problem directly, and no problem page in the
-corpus cites it.

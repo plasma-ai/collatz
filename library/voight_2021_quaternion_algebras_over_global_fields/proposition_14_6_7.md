@@ -68,6 +68,5 @@ Lemmas 5.4.7 and 6.4.12; Proposition 13.4.4.
 
 ## Bears on
 
-The proposition bears on no Erdős problem directly. It is the embedding step
-in the proof of
+The proposition is the embedding step in the proof of
 [[voight_2021_quaternion_algebras_over_global_fields/main_theorem_14_7_4|Main Theorem 14.7.4]].

@@ -75,10 +75,4 @@ and the unnumbered Lemma (p. 3) of the same paper.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0262/_index|Problem 262]]: property $P$ is
-  the problem's notion, with $m_k=t_ka_k$ and $t_k\ge1$, and Theorem 3 shows
-  that $a_n=2^{2^n}$ is such a sequence, so a sequence of this kind can grow
-  as slowly as $2^{2^n}$. The paper does not show that slower sequences fail;
-  it states that it does not know. The claim page
-  [[../wiki/problems/irrationality/E0262/claims/1975_01_01_erdos|for this theorem]]
-  records it on the problem.
+None directly.

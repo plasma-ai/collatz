@@ -5,7 +5,7 @@ desc: |
   The claimed stretched-exponential density bound for k-term-progression-free
   subsets of the first N integers, for every fixed k, which the manuscript
   proves by iterating a density increment on triangular polynomial cells;
-  the quantitative source of its claimed resolution of Problem 3.
+  the quantitative source of its claimed reciprocal-sum theorem.
 created: 2026-10-06T23:57:54Z
 updated: 2026-10-07T20:33:22Z
 ---
@@ -117,25 +117,10 @@ der Waerden manuscript supplies only the lower bound quoted beside display
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0003/_index|Problem 3]]: the dyadic sum
-  of this bound is
-  [[openai_2026_quasipolynomial_bounds_arithmetic_progressions/corollary_1_2|Corollary 1.2]],
-  the problem's statement; a claimed resolution, unverified here; the page's
-  status rests on acceptance evidence.
-- [[../wiki/problems/additive_combinatorics/E0142/_index|Problem 142]]: a claimed
-  upper bound on $r_k(N)$, stronger for $k\ge4$ than the Green--Tao ($k=4$)
-  and Leng--Sah--Sawhney ($k\ge5$) bounds the manuscript surveys and the page
-  cites, but not the asymptotic formula the problem asks for; unverified
-  here, no status change implied.
-- [[../wiki/problems/additive_combinatorics/E0139/_index|Problem 139]]: implies
-  $r_k(N)=o(N)$, the problem's statement, already proved; a claimed stronger
-  form by a new route; unverified here, status unaffected.
-- [[../wiki/problems/additive_combinatorics/E0140/_index|Problem 140]]: the case $k=3$
-  implies $r_3(N)\ll N/(\log N)^C$ for every $C$, the problem's statement,
-  already proved; the manuscript claims no improvement of the known
-  three-term exponent; unverified here, status unaffected.
-- [[../wiki/problems/additive_combinatorics/E0201/_index|Problem 201]]: since
-  $G_k(N)\le R_k(N)=r_k(N)$ (take the set $\{1,\ldots,N\}$), the bound would
-  bound $G_k(N)$ above; the manuscript does not name $G_k(N)$, and this says
-  nothing about the ratio $R_3(N)/G_3(N)$; a comparison only, unverified
-  here.
+- [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover/_index|The shallow-hover door's Bohr-regularity squeeze]]
+  and
+  [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_div_carry/_index|the DIV/CARRY door's pin-class Freiman dichotomy]]
+  on L528: the density-increment iteration above is context and a possible
+  technique for them, not a consumed result, as the
+  [[openai_2026_quasipolynomial_bounds_arithmetic_progressions/_index|source card]]
+  says.

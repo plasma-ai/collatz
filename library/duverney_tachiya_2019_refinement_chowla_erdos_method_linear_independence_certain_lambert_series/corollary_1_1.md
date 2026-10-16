@@ -64,10 +64,13 @@ authors' 11-page preprint named on the
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E1049/_index|Problem 1049]]: with
-  $a_n=1$ and $h=1$ the corollary gives
-  $\sum_{n\ge1}1/(q^n-1)=\sum_{n\ge1}d(n)/q^n$ irrational for every integer
-  $q$ with $|q|>1$, the integer case Erdős had already proved for $q>1$. It
-  says nothing about a rational base $t>1$ that is not an integer, the case
-  the problem asks about, which the paper's Remark 1.1 (p. 2) calls still
-  open.
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's tschakaloff_ramp_seed_irrationality lead]]:
+  context only, a possible technique; the
+  [[duverney_tachiya_2019_refinement_chowla_erdos_method_linear_independence_certain_lambert_series/_index|source card]]
+  states the tie and its limits.
+
+With $a_n=1$ and $h=1$ the corollary gives
+$\sum_{n\ge1}1/(q^n-1)=\sum_{n\ge1}d(n)/q^n$ irrational for every integer
+$q$ with $|q|>1$, the integer case Erdős had already proved for $q>1$. It
+says nothing about a rational base $t>1$ that is not an integer, which the
+paper's Remark 1.1 (p. 2) calls still open.

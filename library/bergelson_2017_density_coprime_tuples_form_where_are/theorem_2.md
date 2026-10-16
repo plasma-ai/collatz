@@ -91,6 +91,7 @@ Theorem 15 and Proposition 20 taken as stated.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E1149/_index|Problem 1149]]: the
-  case $k=1$ is Theorem 1, which gives the problem's density $6/\pi^2$;
-  the cases $k\ge2$ go beyond the problem.
+- [[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]:
+  context only, as the
+  [[bergelson_2017_density_coprime_tuples_form_where_are/_index|source card]]
+  says.

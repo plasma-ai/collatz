@@ -77,10 +77,3 @@ concentration inequality and Turán's lemma (Lemma 4.1, p. 8). Lemma 3.2
 within $C/\sqrt n$ of $1-e^{-x}$ for $|\theta|\ge n^{-1/2}$, and the joint
 distribution function at two angles outside $[-n^{-1/2},n^{-1/2}]$ at
 distance more than $n^{-1/2}$ is within $C/\sqrt n$ of the product.
-
-## Bears on
-
-- [[../wiki/problems/polynomials/E0522/_index|Problem 522]]: Lemma 1.3 is the
-  concentration input from which the paper derives Theorem 1, the
-  in-probability form of the root count the problem asks about; the lemma
-  itself says nothing about roots.

@@ -77,8 +77,9 @@ Theorem 2.3 (lower $p$-estimate, p. 8), Lemma 3.2 (p. 9), Theorem 3.3
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: background
-  only. The theorem characterizes Sidon sets by a $p$-stable norm inequality;
-  its proof extracts many disjoint quasi-independent (dissociated) blocks inside
-  one finite witness set, but it does not partition any infinite set into
-  finitely many dissociated sets and does not address the problem's question.
+- [[../wiki/research/g0_cycles/real_relaxation_barrier_l5/doors/s_unit_subspace_recast/_index|L5's S-unit door]]
+  and
+  [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/staircase_descent_theorem/_index|L526's staircase descent lead]]:
+  background only; the
+  [[lefevre_et_al_2009_thin_sets_integers_harmonic_analysis_p_stable_random_fourier_series/_index|source card]]
+  states the tie.

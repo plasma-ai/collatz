@@ -47,11 +47,3 @@ names no publication.
 ## Dependencies
 
 None in this paper.
-
-## Bears on
-
-- [[../wiki/problems/primes/E0005/_index|Problem 5]]: the problem asks, for
-  each $C\ge0$, whether $C$ is a limit point of $(p_{n+1}-p_n)/\log n$.
-  The theorem gives a set of such $C$ of positive measure without naming any
-  one of them, so it settles no single value of $C$; the density conjecture
-  on p. 80 would answer the problem for every $C>0$.

@@ -1,15 +1,20 @@
 ---
 name: erdos_1934_theorem_sylvester_schur
+title: "Erdős (1934): A theorem of Sylvester and Schur"
 desc: |
-  Proves that every binomial coefficient (n choose k) with n at least 2k has
-  an individual prime divisor exceeding k, without supplying a prime shared
-  by two such coefficients.
+  Erdős's elementary proof that for n > k one of n, ..., n + k - 1 has a
+  prime factor above k, equivalently (n choose k) does for n >= 2k, through
+  the cap p^a <= n on prime powers dividing (n choose k); Bertrand's
+  postulate is the case n = k + 1. Context for L238's classical Bertrand
+  import and L76's small-primes bound; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T14:17:40Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# erdos_1934_theorem_sylvester_schur
+# Erdős (1934): A theorem of Sylvester and Schur
 
 [[_index|..]]
 
@@ -18,8 +23,7 @@ every prime power dividing a binomial coefficient with top entry n is at
 most n.
 
 [[erdos_1934_theorem_sylvester_schur/theorem|theorem]]: The Sylvester–Schur theorem as Erdős states and reproves it in 1934, with
-its binomial-coefficient form; in the notation of Problem 961 it is the
-bound f(k) at most k.
+its binomial-coefficient form.
 
 ***
 
@@ -61,25 +65,6 @@ The paper also notes that its elementary proof avoids using Chebyshev's result
 and, in the first range of the argument, yields a prime between $\sqrt n$ and
 $n$ for every $n>2$ (end of section 1, printed p. 283, PDF p. 2).
 
-## What it gives—and does not give—for E0699
-
-Let $1\leq i<j\leq N/2$, as in
-[[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]. Applying the binomial
-theorem separately with $k=i$ and $k=j$ produces primes
-
-$$
-q_i>i,\qquad q_i\mid\binom Ni,
-\quad\text{and}\quad
-q_j>j,\qquad q_j\mid\binom Nj.
-$$
-
-Thus each coefficient individually has a prime above its own lower index. The
-quantifiers are separate, however: the theorem gives no reason for
-$q_i=q_j$, for $q_i$ to divide $\binom Nj$, or for $q_j$ to divide
-$\binom Ni$. Even though $q_j>j>i$ meets E0699's size threshold, it need not
-divide the first coefficient. The result therefore does not supply the one
-*shared* prime $p\geq i$ required to divide the gcd.
-
 ## Potentially useful proof machinery
 
 The preliminary lemma says that if $p^a\mid\binom nk$, then $p^a\leq n$. Its
@@ -97,14 +82,6 @@ covering the relevant intervals with $a_r=\lceil n/2^r\rceil$ and multiplying
 the resulting central binomial coefficients (equations (2)--(4), printed
 pp. 285--286). Equation (6) combines the nested-root products into the
 estimate used in the final size contradictions (printed pp. 286--288).
-
-These valuation caps and product comparisons are plausible ingredients for
-bounding how much of a *gcd* can be supported on primes below $i$. The paper
-itself applies them only to the full prime support of one coefficient at a
-time. It neither estimates the intersection of the prime supports of
-$\binom Ni$ and $\binom Nj$ nor converts its individual large-prime guarantees
-into a common large prime, so that additional simultaneous-divisibility input
-would be required for E0699.
 
 The journal record is J. London Math. Soc. s1-9 (1934), no. 4, 282--288,
 DOI 10.1112/jlms/s1-9.4.282 (Crossref, read 2026-09-18). The copy read for
@@ -133,26 +110,6 @@ and no Creative Commons license, every other right reserved.
 
 Source: <https://users.renyi.hu/~p_erdos/1934-01.pdf>.
 
-**Bears on.**
-
-- [[../wiki/problems/integer_sequences/E0961/_index|#961]]: the
-  [[erdos_1934_theorem_sylvester_schur/theorem|theorem]]
-  (printed p. 282, PDF p. 1) is that problem's classical bound $f(k)\le k$,
-  where $f(k)$ is the least length of a block of consecutive integers above
-  $k$ forced to contain a prime factor greater than $k$; the paper says
-  nothing on the order of $f(k)$.
-- [[../wiki/problems/factorials_binomials/E0683/_index|#683]]: the binomial
-  form of the theorem (printed p. 283, PDF p. 2) gives $P(\binom nk)>k$ for
-  $n\ge2k$; through $\binom nk=\binom n{n-k}$ it gives the problem's
-  inequality for $n/2\le k\le n-1$ and every $c$, and for $k\le n/2$ only the
-  bound $P(\binom nk)>k$, which the problem's $\min(n-k+1,k^{1+c})$ would
-  sharpen.
-- [[../wiki/problems/factorials_binomials/E0699/_index|#699]]: for
-  $1\le i<j\le N/2$ the binomial form gives each of $\binom Ni$ and
-  $\binom Nj$ its own prime above its lower index, and no prime dividing
-  both, while the problem asks for a prime $p\ge i$ dividing both, as the
-  section above explains.
-
 **Results.**
 
 - [[erdos_1934_theorem_sylvester_schur/theorem|Main theorem]]
@@ -169,3 +126,27 @@ Source: <https://users.renyi.hu/~p_erdos/1934-01.pdf>.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and lineage, not a consumed result. The case $n=k+1$
+of the [[erdos_1934_theorem_sylvester_schur/theorem|theorem]], equivalently
+its binomial form at $n=2k$, is Chebyshev's theorem, Bertrand's postulate,
+which Erdős's proof does not assume and proves along the way. The appendix
+of [[../wiki/theory/g0_cycles/L238_wedge_census_pin/_proof|the proof of L238]]
+names Bertrand's postulate as a classical import, citing no source, and uses
+it to take the largest prime $p\le n+1$ with $p-1\le n\le2(p-1)$ in its
+padding remark for the $n!$ floor of
+[[../wiki/theory/g0_cycles/L238_wedge_census_pin/_index|L238's census]];
+this paper is a source for that import at claims-checked depth, and no claim
+cites it. The
+[[erdos_1934_theorem_sylvester_schur/lemma_p283|lemma on p. 283]], that a
+prime power dividing $\binom nk$ is at most $n$, drives the proof's first
+step: with no prime factor above $k$, the coefficient would be at most
+$n^{\pi(k)}\le(n/k)^k$ when $8\le k\le\sqrt n$, against
+$\binom nk>(n/k)^k$. That is the shape of the per-level mass bound of
+[[../wiki/theory/g0_cycles/L76_ray_padic_rigidity/_index|L76]], where the cap
+$v_p(D(g))\le v_p(D(e))+\log_pg$ makes a fixed prime's share of
+$\ln|D(g)|$ only $O(\log g)\cdot\ln p$, so small primes cannot carry the
+mass of $D(g)$; L76 proves its cap by lifting the exponent, not from this
+paper. No lead or claim consumes the paper, and no verdict changes.

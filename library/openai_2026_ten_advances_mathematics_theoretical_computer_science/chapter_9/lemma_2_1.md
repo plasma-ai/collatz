@@ -94,5 +94,3 @@ list-decoding work. The exact external reading depth is recorded in the
 The direct proof above uses no unproved external theorem.
 Its matrix is consumed by
 [[openai_2026_ten_advances_mathematics_theoretical_computer_science/chapter_9/lemma_2_2|Lemma 2.2]].
-
-**Bears on.** [[../wiki/problems/ramsey_theory/E0183/_index|#183]].

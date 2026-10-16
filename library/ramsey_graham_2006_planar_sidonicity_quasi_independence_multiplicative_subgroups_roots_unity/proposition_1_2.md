@@ -43,10 +43,3 @@ $\phi(n)$ powers is cited to Lang's *Algebra* (1965), p. 204, Theorem 6.
 ## Dependencies
 
 None within the paper.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: the
-  degree count behind the roots-of-unity analogue that the problem's
-  research guide studies; it concerns complex roots of unity, not sets of
-  natural numbers, and settles nothing about the problem.

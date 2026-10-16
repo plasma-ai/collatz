@@ -46,11 +46,10 @@ No proof is given. The paper adds only that the proof of (8) is
 comparatively simple and does not require probabilistic methods.
 
 **Later history.** Erdős and Hall (1979) recorded that the claim (8) was
-withdrawn and proved (9) in a sharper form
-([[divisors/erdos_1979_propinquity_divisors/_index|source card]]); Maier
-and Tenenbaum (1984) proved (8) for every $\eta>0$, and with it density $1$
-for $d_1<d_2<2d_1$
-([[divisors/maier_1984_set_divisors_integer/theorem_1|Theorem 1]]).
+withdrawn and proved (9) in a sharper form (Erdős and Hall, *The propinquity
+of divisors*, 1979); Maier and Tenenbaum (1984) proved (8) for every
+$\eta>0$, and with it density $1$ for $d_1<d_2<2d_1$ (Theorem 1 of Maier and
+Tenenbaum, *On the set of divisors of an integer*, 1984).
 
 **Source.** P. Erdős, On some applications of probability to analysis and
 number theory, J. London Math. Soc. 39 (1964), 692--696; item 2 runs from
@@ -71,10 +70,3 @@ Math. Soc. 11 (1979), 304--307.
 
 None in the paper. The existence of the density is cited from the paper's
 reference [13].
-
-## Bears on
-
-- [[../wiki/problems/divisors/E0144/_index|Problem 144]]: the paper
-  announces, without proof and with the reservation quoted above, that the
-  density of integers with two divisors $d_1<d_2<2d_1$ is $1$, through the
-  sharper (8); it proves nothing toward the problem.

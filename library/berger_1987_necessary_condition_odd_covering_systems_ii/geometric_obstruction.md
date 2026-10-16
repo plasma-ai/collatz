@@ -127,6 +127,5 @@ to invent missing coordinates or evaluate $z_i^{-1}$ at zero. Although
 ordering the primes is useful for the later numerical corollary, the
 capacity proof above establishes this proposition for any labeling.
 
-**Bears on.** The necessary condition for
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]] proved in the
-[[berger_1987_necessary_condition_odd_covering_systems_ii/theorem|main theorem]].
+**Bears on.** The necessary condition for distinct odd coverings proved in
+the [[berger_1987_necessary_condition_odd_covering_systems_ii/theorem|main theorem]].

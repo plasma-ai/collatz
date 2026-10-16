@@ -3,7 +3,7 @@ name: fan_2025_maximal_order_shifted_prime_divisor_function/h_n_corollary
 title: Derived lower bound for H(n)
 desc: |
   Uses Fermat's theorem to transfer the shifted-prime divisor lower bound to
-  the coprimality threshold in Problem 820.
+  the coprimality threshold H(n).
 created: 2026-09-05T08:30:00Z
 updated: 2026-10-08T14:17:34Z
 ---
@@ -13,10 +13,7 @@ updated: 2026-10-08T14:17:34Z
 **Scope and attribution.** This is a compilation-derived corollary of
 [[fan_2025_maximal_order_shifted_prime_divisor_function/theorem_1_1|Fan--Pollack's Theorem 1.1]],
 not a labeled result in their paper. The elementary connection between
-shifted-prime divisors and $H(n)$ belongs to the history of
-[[../wiki/problems/integer_sequences/E0820/_index|Problem 820]] in Erdős's 1974 discussion;
-van Doorn's July 2026 erdosproblems.com comment explicitly points out the
-consequence of the Fan--Pollack bound.
+shifted-prime divisors and $H(n)$ belongs to Erdős's 1974 discussion.
 
 For an integer $n\ge2$, let $H(n)$ be the least integer $l\ge3$ for which
 there is an integer $k$ with $2\le k<l$ satisfying
@@ -69,11 +66,6 @@ $$
 
 which is the claimed bound after exponentiating. $\square$
 
-The statement is a lower bound of the shape in Problem 820's estimate, at
-this explicit constant along an infinite sequence. It neither proves the
-proposed matching upper bound nor determines the optimal constant.
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0820/_index|Problem 820]]
-(a lower bound of the form its estimate asks for, along infinitely many $n$
-with the constant $0.6736\log2$; no upper bound, and nothing on whether
-$H(n)=3$ infinitely often).
+The statement is a lower bound at this explicit constant along an infinite
+sequence. It neither proves a matching upper bound nor determines the optimal
+constant.

@@ -62,5 +62,6 @@ Jensen's inequality for the logarithm; no other result of the paper.
 
 ## Bears on
 
-The theorem bears on no Erdős problem directly, and no problem page in the
-corpus cites it.
+- [[../wiki/research/g2_divergence/div/corset_pivot_enemy_form_l534/leads/tao_entropy_decrement/_index|The entropy-decrement lead on L534's enemy form]]:
+  a possible inequality for its mutual-information ledger, not a consumed
+  result, as the source card says.

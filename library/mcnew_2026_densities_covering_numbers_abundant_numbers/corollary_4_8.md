@@ -48,5 +48,7 @@ The construction works with any almost-covering satisfying the hypotheses.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: a construction interface between
-  an almost-covering and a covering, without asserting an odd example exists.
+Context for the congruence covers of
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's nonlift_congruence_cover route]],
+as the [[mcnew_2026_densities_covering_numbers_abundant_numbers/_index|card]]
+states. No claim consumes it.

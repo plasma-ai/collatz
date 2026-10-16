@@ -62,14 +62,3 @@ continuous in the paper's sense, which the paper neither defines nor checks.
 ## Dependencies
 
 [[downarowicz_lacroix_1998_merit_factors_morse_sequences/theorem_2|Theorem 2]].
-
-## Bears on
-
-- [[../wiki/problems/polynomials/E1150/_index|Problem 1150]]: Turyn's
-  conjecture, the conclusion here, would give the problem's gap through
-  [[downarowicz_lacroix_1998_merit_factors_morse_sequences/lemma_0|Lemma 0]]
-  and $\lVert P\rVert_4^4\le\lVert P\rVert_\infty^2\lVert P\rVert_2^2$, as the
-  [[downarowicz_lacroix_1998_merit_factors_morse_sequences/_index|source card]]
-  works out. The corollary is a conditional route to an affirmative answer;
-  its hypothesis is not proved, and the paper does not draw this consequence
-  for the problem.

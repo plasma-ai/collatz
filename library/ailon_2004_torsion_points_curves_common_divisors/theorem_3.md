@@ -178,9 +178,3 @@ following missing details.
 These are repairs and expansions of the proof, not a claim of a
 published erratum. The assertion uses the independence convention stated
 above; the weaker positive-power reading is not certified.
-
-**Bears on.** The polynomial matrix analog of
-[[../wiki/problems/integer_sequences/E0820/_index|Problem 820]] and the related
-common-divisor context of
-[[../wiki/problems/integer_sequences/E0770/_index|Problem 770]]. It does not resolve the
-integer conjectures in this paper.

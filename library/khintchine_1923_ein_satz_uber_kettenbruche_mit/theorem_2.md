@@ -62,5 +62,9 @@ Anwendungen, Math. Z. 18 (1923), 289--306; the edition read is named on the
 
 ## Bears on
 
-No Erdős problem directly. The paper uses it, with the Satz of § 3, in the
-lattice-point lemma of § 4 (p. 301).
+The paper uses it, with the Satz of § 3, in the lattice-point lemma of § 4
+(p. 301). In the corpus it is context only, beside the bounded-remainder
+theorems that
+[[../wiki/research/spine_potential/g1_tower_kill_l527/doors/kesten_timetable_discrepancy/_index|the walled Kesten timetable door of L527]]
+played; see the
+[[khintchine_1923_ein_satz_uber_kettenbruche_mit/_index|source card]].

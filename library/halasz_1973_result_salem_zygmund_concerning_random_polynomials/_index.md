@@ -1,14 +1,20 @@
 ---
 name: halasz_1973_result_salem_zygmund_concerning_random_polynomials
+title: "Halász (1973): On a result of Salem and Zygmund concerning random polynomials"
 desc: |
-  Proves max |f_n| = sqrt(n log n) + O(sqrt(n/log n) log log n) almost
-  surely for random plus-minus one coefficients.
+  Almost surely the maximum of the random-sign cosine polynomial of degree n
+  is sqrt(n log n) + O(sqrt(n/log n) log log n), and by the closing remark
+  the unit-circle maximum of the random plus-minus one power polynomial over
+  sqrt(n log n) tends to 1. A random-coefficient baseline for the parity
+  series of L172's Probe D door.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T15:35:15Z
 ---
 
-# halasz_1973_result_salem_zygmund_concerning_random_polynomials
+# Halász (1973): On a result of Salem and Zygmund concerning random polynomials
 
 [[_index|..]]
 
@@ -86,13 +92,6 @@ the printed pages. The proof (pp. 369--376) was read but not checked step by
 step, and the rotated-real-part step for power polynomials has no written
 proof in the paper.
 
-**Bears on.** [[../wiki/problems/polynomials/E0523/_index|#523]]: the problem
-asks whether the unit-circle maximum of a random $\pm1$ power polynomial of
-degree $n$ is almost surely $(C+o(1))\sqrt{n\log n}$ for a constant $C>0$; the
-power-polynomial remark on p. 377, built on the cosine theorem, states the
-limit with $C=1$, its upper half resting on the paper's statement that the
-argument applies to the rotated real parts.
-
 **Results.**
 [[halasz_1973_result_salem_zygmund_concerning_random_polynomials/theorem_p369|Theorem]]
 (p. 369, unnumbered): almost surely, for all large $n$, the cosine-polynomial
@@ -105,3 +104,20 @@ $\lvert z\rvert=1$.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, not a consumed result.
+[[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/parity_series_probe/_index|L172's parity-series probe]]
+attaches to each orbit the series $\pi_n(z)=\sum_k(a_k\bmod2)z^k$, whose
+coefficients lie in $\{0,1\}$, and turns the absence of divergent orbits into
+the rationality of every $\pi_n$ through Szegő's dichotomy. The theorem and the
+p. 377 remark describe the random-coefficient model of such a series: writing a
+$\{0,1\}$ coefficient as $(1+\varepsilon_k)/2$, the random part of a partial
+sum is half a random $\pm1$ power polynomial, whose unit-circle maximum the
+remark puts at $(1+o(1))\sqrt{n\log n}$ almost surely; the other half,
+$\frac12\sum_kz^k$, is deterministic and large only near $z=1$. The random half
+is the fluctuation a parity series would show if its digits behaved like
+independent fair coins. The paper says nothing about rationality or natural
+boundaries, on which the door's chain turns, and the parity words of actual
+orbits are not independent random signs; no claim or lead cites it.

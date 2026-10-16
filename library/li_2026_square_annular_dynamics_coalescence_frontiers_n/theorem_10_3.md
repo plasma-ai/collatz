@@ -66,6 +66,8 @@ The prime number theorem, for the size of the primorial.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0414/_index|Problem 414]]: a
-  quantitative fact about single orbits of the problem's map. It says nothing
-  about whether two orbits meet and makes no progress on the problem.
+- [[../wiki/theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]]:
+  an analogue only, for the graph joining each n to its Collatz image; the
+  source card states the tie. For $T$ it is a quantitative fact about single
+  orbits. It says nothing about whether two orbits meet and makes no progress on
+  the coalescence question.

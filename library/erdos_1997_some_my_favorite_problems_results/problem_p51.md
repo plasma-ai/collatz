@@ -5,7 +5,7 @@ desc: |
   Erdős's 1997 statement of the progression-free function r_k(n), the
   bounds on r_3(n) he lists as current records, and his offers of prizes
   for r_3(n) < n/(log n)^c for every c and for any
-  asymptotic formula for r_k(n); the origin wording of Problems 140 and 142.
+  asymptotic formula for r_k(n).
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T01:29:58Z
 ---
@@ -30,8 +30,8 @@ any asymptotic formula for $r_k(n)$. This is probably unattackable at
 present."
 
 Two filing observations, not review verdicts. The chapter's $r_k(n)$ is the
-smallest size that forces a $k$-term progression, which is one more than
-erdosproblems.com's $r_k(N)$, the largest size of a progression-free subset; an
+smallest size that forces a $k$-term progression, which is one more than the
+largest size of a progression-free subset of $\{1,\ldots,n\}$; an
 asymptotic formula for one is an asymptotic formula for the other, and the
 bounds transfer unchanged. The Salem--Spencer exponent is printed
 "$1-c\log\log n$" where their bound is $n^{1-c/\log\log n}$, and Roth's
@@ -51,9 +51,7 @@ is independently reviewed.
 
 ## Proof pointer
 
-None printed. The Problem 142 page lists the later bounds (Green and Tao
-2017 for $r_4$, Kelley and Meka 2023 for $r_3$, Leng, Sah and Sawhney 2024
-for general $k$); none is consulted here.
+None printed.
 
 ## Dependencies
 
@@ -61,12 +59,4 @@ None stated.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0140/_index|Problem 140]]: the
-  erdosproblems.com source for the problem; the offer for $r_3(n)<n/(\log n)^c$
-  for every $c$ is the problem's statement and the prize erdosproblems.com
-  records, in the "smallest forcing size" normalization recorded above, which
-  leaves the bound unchanged.
-- [[../wiki/problems/additive_combinatorics/E0142/_index|Problem 142]]: the
-  erdosproblems.com source for the problem; the request for an asymptotic
-  formula for $r_k(n)$ with a prize offer, in the "smallest forcing size"
-  normalization recorded above.
+None recorded.

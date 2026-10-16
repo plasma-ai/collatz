@@ -1,15 +1,20 @@
 ---
 name: lawler_martel_1980_polymatroidal_network_flows
-title: "Computing maximal ‘polymatroidal’ network flows"
+title: "Lawler–Martel (1980): Computing maximal ‘polymatroidal’ network flows"
 desc: |
-  Generalizes augmenting paths, max-flow min-cut, and integral-flow results to
-  network capacities given by polymatroid rank functions.
+  Lawler–Martel (1980): augmenting paths, max-flow min-cut, integrality and
+  polynomial running times for network flows whose capacities at each node
+  are polymatroid rank functions. Context for the sheaf max-flow/min-cut
+  entry on the L528 DIV/CARRY door, which reopens on a cut functional
+  separating 3n+1 from 5n+1.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-06T00:13:23Z
 updated: 2026-10-08T18:12:09Z
 ---
 
-# Computing maximal ‘polymatroidal’ network flows
+# Lawler–Martel (1980): Computing maximal ‘polymatroidal’ network flows
 
 [[_index|..]]
 
@@ -115,9 +120,6 @@ For classical-flow background, see
 The memorandum's reference list cites neither that source nor Ford and
 Fulkerson's 1958 paper on systems of representatives.
 
-**Bears on.** No Erdős problem: the paper states no relation to a numbered
-Erdős problem, and none of its results is recorded as bearing on one.
-
 Read status: claims checked. Printed pp. 2–32 were read on the page images
 and the three opening leaves from the PDF's text; the statements on the result
 pages were checked clause by clause against them. The proofs were read only
@@ -133,3 +135,23 @@ digital or hard copies "for personal or classroom use" and otherwise requiring
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.**
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_div_carry/_index|The DIV/CARRY door on L528]]
+carries the sheaf max-flow/min-cut entry on the block complex, run to a
+negative decision: in its finite linear-programming test the only binding cut
+family was the sign-blind pigeonhole and an explicit feasible flow kept
+headroom, so no min-cut certificate in the class considered contracts the
+face. The entry reopens on a band cap of the shape it names, or on a cut
+functional whose binding certificate distinguishes 3n+1 from 5n+1.
+[[lawler_martel_1980_polymatroidal_network_flows/theorem_7_1|Lawler and Martel's max-flow min-cut theorem]]
+keeps flow-cut duality when the capacities at each node are polymatroid rank
+functions, so a cut's capacity is a sum of values of submodular set functions
+rather than of single arc capacities; with
+[[lawler_martel_1980_polymatroidal_network_flows/theorem_9_2|the integrality theorem]]
+it widens the class of cuts in which a reopening could look. This is context
+and a possible technique, not a consumed result: the source supplies no cut
+functional separating 3n+1 from 5n+1 and says nothing about the block complex
+or Collatz orbits, and the entry's negative decision stands.

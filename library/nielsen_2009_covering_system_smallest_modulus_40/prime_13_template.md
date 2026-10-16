@@ -76,5 +76,3 @@ finite-arrow lemma realizes (1) as a finite package.
 [[nielsen_2009_covering_system_smallest_modulus_40/prime_17_template|The prime-17 template]],
 [[nielsen_2009_covering_system_smallest_modulus_40/prime_19_template|the prime-19 template]], and
 [[owens_2014_covering_system_minimum_modulus_42/_index|Owens's construction]].
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

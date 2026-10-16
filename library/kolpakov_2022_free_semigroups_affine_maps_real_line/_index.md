@@ -1,14 +1,19 @@
 ---
 name: kolpakov_2022_free_semigroups_affine_maps_real_line
+title: "Kolpakov–Talambutsa (2022): On free semigroups of affine maps on the real line"
 desc: |
-  Gives geometric ping-pong criteria for semigroups of real affine maps to be
-  free, generalizing Klarner's integer conditions, and limits when they apply.
+  Ping-pong criteria for semigroups of real affine maps to be free,
+  generalizing Klarner's integer conditions, and a relation forced among maps
+  with integer multipliers whose reciprocals sum above 1. Context for the
+  free semigroup of the real 3x+1 branch maps and for Klarner's orbit sets.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T18:17:23Z
 ---
 
-# kolpakov_2022_free_semigroups_affine_maps_real_line
+# Kolpakov–Talambutsa (2022): On free semigroups of affine maps on the real line
 
 [[_index|..]]
 
@@ -57,25 +62,11 @@ introduction, is Klarner's triple f_1(x) = 2x, f_2(x) = 3x+2, f_3(x) = 6x+3 and
 the question, which the paper attributes to Problem 4 of R. K. Guy's Monthly
 article "Don't Try to Solve These Problems!" (its reference [7]) and reports
 still open, of whether the orbit of 1 under these maps has positive density.
-That density question is neither problem 481, since the triple's reciprocals
-sum to exactly 1, outside problem 481's hypothesis, nor problem 1134, whose
-maps are 2x+1, 3x+1 and 6x+1; those are the maps of Example 4 (p. 3), which
-records their relation f_1 o f_1 o f_2 = f_3 o f_1. Pages below are those of
-the arXiv version 2.
+Example 4 (p. 3) takes the maps 2x+1, 3x+1 and 6x+1 and records their
+relation f_1 o f_1 o f_2 = f_3 o f_1. Pages below are those of the arXiv
+version 2.
 
 Source: <https://arxiv.org/abs/2105.09387v2>.
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0481/_index|#481]]: the
-problem asks to prove that some A_k has a repeated entry when the multipliers
-and shifts are natural numbers with reciprocal sum above 1; such maps meet the
-hypotheses of Theorem 3, whose proof (pp. 5--6) ends with two distinct words
-of the same length that agree as maps, and two such words evaluated at 1 are
-equal entries of one A_k. The paper does not mention the problem.
-[[../wiki/problems/integer_sequences/E1134/_index|#1134]]: Example 4 (p. 3)
-takes the problem's maps 2x+1, 3x+1, 6x+1, records the relation
-f_1 o f_1 o f_2 = f_3 o f_1 among them, and attributes the question to Erdős,
-solved by Crampin and Hilton, citing Lagarias's 2016 survey; the paper proves
-nothing about the set's density.
 
 **Results.**
 
@@ -99,3 +90,26 @@ the page images of the arXiv version 2; nothing is independently reviewed.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. Example 6 (p. 3), recorded on
+[[kolpakov_2022_free_semigroups_affine_maps_real_line/theorem_3|Theorem 3's page]],
+takes the two branch maps x/2 and (3x+1)/2, whose semigroup on the positive
+reals [[misiurewicz_rodrigues_2005_real_3x1/_index|Misiurewicz–Rodrigues (2005)]]
+studies, and states that they generate a free semigroup, so that Theorem 3
+fails for rational multipliers. The paper does not prove that freeness: it
+cites a number-theoretic criterion of Cassaigne, Harju and Karhumäki and
+Misiurewicz and Rodrigues's Theorem 2.2, and relates the semigroup to the
+3x+1 problem through Section 10 of
+[[lagarias_2016_erdos_klarner_3x1_problem/_index|Lagarias (2016)]], which
+writes the conjecture as an orbit statement for the inverse maps 2x and
+(2x - 1)/3. The paper's own freeness criteria do not reach that pair:
+Theorem 1 needs every multiplier above 1 and Theorem 2 needs
+1/a + 1/c <= 1, while the branch maps have multipliers 1/2 and 3/2 and their
+inverses have 2 and 2/3. On the integer side, Theorem 3 and Example 4 sit in
+the line of orbit sets of integer affine maps that
+[[klarner_1974_arithmetic_properties_certain_recursively_defined_sets/_index|Klarner–Rado (1974)]]
+and Lagarias (2016) trace to the 3x+1 problem, and the Ping-Pong Lemma is a
+possible technique for freeness questions there. The paper says nothing
+about 3x+1 orbits, and no page consumes it.

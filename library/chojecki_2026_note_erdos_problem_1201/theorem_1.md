@@ -71,13 +71,3 @@ Dickman--de Bruijn estimate (1) (p. 2), cited to Tenenbaum's *Introduction to
 Analytic and Probabilistic Number Theory*, Chapter III.5. Read depth: claims
 checked; the statement, notation and the proof's steps were read on the
 print, and the proof was not checked independently.
-
-## Bears on
-
-- [[../wiki/problems/primes/E1201/_index|Problem 1201]]: the problem asks
-  whether for every $\epsilon,\eta>0$ some $k$ makes the density of the $n$
-  with $P(n(n+1)\cdots(n+k))>n^{1-\epsilon}$ at least $1-\eta$. The second
-  assertion of the theorem gives this with lower density in place of density.
-  The note says that it settles the problem as stated on the Erdős Problems
-  website (p. 1), and calls the result an immediate but apparently
-  unrecorded consequence of the Matomäki--Radziwiłł theorem (pp. 1 and 4).

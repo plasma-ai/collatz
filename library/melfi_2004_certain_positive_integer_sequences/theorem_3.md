@@ -58,7 +58,3 @@ $B(n(2^\nu-1))=\nu$ for $n<2^\nu$.
 ## Dependencies
 
 The full proof is in the arXiv preprint math/0402458 cited above.
-
-## Bears on
-
-No Erdős problem in this corpus.

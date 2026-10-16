@@ -51,13 +51,3 @@ easy, and gives no proof; for $k$-th powers it gives no construction.
 ## Dependencies
 
 None beyond the elementary spacing of squares.
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0033/_index|Problem 33]]: the problem
-  asks for the smallest possible
-  $\limsup\lvert A\cap\{1,\ldots,N\}\rvert/N^{1/2}$ over sets $A$ with every
-  large integer of the form $n^2+a$, and whether the liminf exceeds $1$. The
-  remark gives such a set with $\lvert A\cap\{1,\ldots,N\}\rvert<c_{10}N^{1/2}$,
-  so the smallest limsup is finite; the paper names no value for $c_{10}$, and
-  the remark determines neither the smallest limsup nor the liminf question.

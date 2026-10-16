@@ -1,15 +1,20 @@
 ---
 name: ho_2026_non_intersecting_arithmetic_progressions_spread_cores
-title: Non-intersecting arithmetic progressions via spread cores
+title: "Ho (2026): Non-intersecting arithmetic progressions via spread cores"
 desc: |
-  Ho proves the sharp logarithmic scales for the number of disjoint
-  progressions with bounded moduli and their reciprocal sums above a cutoff.
+  The most distinct moduli at most x that carry pairwise disjoint residue
+  classes number x exp(-(1+o(1)) sqrt(log x log log x)), and the supremum of
+  reciprocal sums of such families with all moduli above m is
+  exp(-(1+o(1)) sqrt(log m log log m)). Context on disjoint residue-class
+  families for the partitions of Kourovka 21.74.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-05T09:52:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# Non-intersecting arithmetic progressions via spread cores
+# Ho (2026): Non-intersecting arithmetic progressions via spread cores
 
 [[_index|..]]
 
@@ -39,6 +44,8 @@ prime counts, bounded exponent products, and distinct squarefree kernels.
 
 [[ho_2026_non_intersecting_arithmetic_progressions_spread_cores/proposition_4_2|proposition_4_2]]: Dense cores and weighted pigeonholing produce a chain whose cumulative
 support controls every block with a uniform logarithmic loss.
+
+[[ho_2026_non_intersecting_arithmetic_progressions_spread_cores/source_snapshot.json|source_snapshot.json]]: ...
 
 [[ho_2026_non_intersecting_arithmetic_progressions_spread_cores/supremum_convention|supremum_convention]]: Every finite admissible family above a positive cutoff can be extended,
 although the supremum at cutoff one equals one.
@@ -128,13 +135,12 @@ These are ten complete proofs or complete relative deductions here,
 plus the precisely imported pruning statement. The exact original
 analytic inputs are in
 [[de_la_breteche_2013_non_intersecting_arithmetic_progressions/_index|de la Bretèche–Ford–Vandehey (2013)]].
-The general
-[[covering_systems/park_2024_proof_kahn_kalai_conjecture/theorem_1_1|Park–Pham threshold theorem]]
-is an external input to Ho's Proposition 2.1; its deep proof is not
-duplicated here. The stronger BFV conjecture about a core bound
-independent of the ambient uniformity is unnecessary. Ho's weaker
-logarithmic core loss totals $o(\log x)$, as the final optimization
-checks. This unit does not reconstruct the earlier Croot, Chen, or
+The general Park–Pham threshold theorem (Theorem 1.1 of J. Park and H. T.
+Pham, *A proof of the Kahn–Kalai conjecture*, 2024) is an external input to
+Ho's Proposition 2.1; its deep proof is not duplicated here. The stronger
+BFV conjecture about a core bound independent of the ambient uniformity is
+unnecessary. Ho's weaker logarithmic core loss totals $o(\log x)$, as the
+final optimization checks. This unit does not reconstruct the earlier Croot, Chen, or
 Erdős–Szemerédi proofs, or the older BFV upper-bound method.
 
 **Source qualifications.** The printed Lemma 4.1 needs a nonempty
@@ -152,9 +158,9 @@ older problem notation; Ho's own definition already uses a supremum.
 byte-identical to the mathematical source bundled with the
 [14 May 2026 Shashi development](https://github.com/Shashi456/erdos-formalizations/tree/286f856aa3fc08957b80950fd18a45aab8d045ea).
 Its actual
-[Problem 202 proof](https://github.com/Shashi456/erdos-formalizations/blob/286f856aa3fc08957b80950fd18a45aab8d045ea/Erdos/P202/Proof.lean)
+[proof file for the maximum](https://github.com/Shashi456/erdos-formalizations/blob/286f856aa3fc08957b80950fd18a45aab8d045ea/Erdos/P202/Proof.lean)
 and
-[Problem 1190 proof](https://github.com/Shashi456/erdos-formalizations/blob/286f856aa3fc08957b80950fd18a45aab8d045ea/Erdos/P1190/Proof_flat.lean)
+[proof file for the supremum](https://github.com/Shashi456/erdos-formalizations/blob/286f856aa3fc08957b80950fd18a45aab8d045ea/Erdos/P1190/Proof_flat.lean)
 define the cardinality maximum and reciprocal-sum supremum above and
 state the full eventual asymptotics. The linked development includes
 the Park–Pham input as a theorem, rather than listing it as an added
@@ -164,14 +170,7 @@ credits the informal proof to Ho and GPT-5.4 Pro and formalization to
 Pawan Sasanka Ammanamanchi and Claude. It is a port of the same
 development, not independent evidence of a second mathematical proof.
 
-The dated public
-[Problem 202 discussion](https://www.erdosproblems.com/202#comments)
-records the April announcement, the May formalization report, and
-Nat Sothanaphan's 14 May confirmation of both formalizations including
-the Park–Pham input. The central snapshot accessed 5 September 2026
-labels Problems 202 and 1190 solved with Lean and records a last edit
-of 28 May. These are public verification and status reports. No new
-Lean or SafeVerify build, complete formal-code audit, or journal
+No new Lean or SafeVerify build, complete formal-code audit, or journal
 referee certification is asserted by this compilation. No CI result
 for the pinned May proof head was found when the formal artifacts were
 read on 5 September 2026; older successful runs do not verify those
@@ -180,13 +179,33 @@ The formal-conjectures files contain statement scaffolding with
 placeholders and links to the actual implementation; they are not
 the implementation themselves.
 
-Exact source, statement, formal-artifact, and dated snapshot pins are
-recorded in [source_snapshot.json](source_snapshot.json). Static scans
-and inspected theorem signatures supplement the ordinary proof here;
-they do not establish kernel acceptance by themselves.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]] and
-[[../wiki/problems/covering_systems/E1190/_index|Problem 1190]].
+Static scans and inspected theorem signatures supplement the ordinary
+proof here; they do not establish kernel acceptance by themselves.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+asks, in its part (a), whether it is decidable that an element of CT(Z)
+permutes a nontrivial partition of Z into residue classes, and every class
+transposition interchanges two disjoint residue classes. This paper measures
+how large a family of pairwise disjoint residue classes with distinct moduli
+can be:
+[[ho_2026_non_intersecting_arithmetic_progressions_spread_cores/theorem_1_1|Theorem 1.1]]
+gives $f(x)=x\exp\bigl(-(1+o(1))\sqrt{\log x\log\log x}\bigr)$ for the
+most distinct moduli at most $x$, which is the hypothesis (1) that
+[[zribi_2026_conditional_sharp_estimate_erdos_problem_1190/_index|Zribi's
+conditional note]] assumes, and
+[[ho_2026_non_intersecting_arithmetic_progressions_spread_cores/corollary_1_2|Corollary 1.2]]
+gives the matching scale for reciprocal sums with all moduli above $m$.
+[[ho_2026_non_intersecting_arithmetic_progressions_spread_cores/supremum_convention|The
+supremum-convention page]] proves that finitely many pairwise disjoint classes
+with distinct moduli greater than 1 have reciprocal sum below 1 and so never
+cover Z, the reason a finite partition of Z into at least two residue classes
+repeats a modulus. The source is context on disjoint residue-class families,
+not a consumed result: the partitions of 21.74 may repeat moduli, the supports
+of the class transpositions in an element of CT(Z) need not be disjoint from
+one another, and the paper says nothing about permutations, cycles or
+decidability. No lead consumes it.

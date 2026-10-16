@@ -59,7 +59,3 @@ None in the survey; the proof is in the work it cites.
 ## Dependencies
 
 None in the corpus.
-
-## Bears on
-
-No Erdős problem page in the corpus concerns this result.

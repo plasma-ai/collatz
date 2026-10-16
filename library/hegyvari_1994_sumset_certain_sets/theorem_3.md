@@ -74,6 +74,7 @@ distribution (p. 122).
 
 ## Bears on
 
-No Erdős problem page in this corpus cites this theorem. It concerns the
-subset sums of the single sequence $\{[2^n\alpha]\}$, not the pairs of
-[[../wiki/problems/additive_bases/E0354/_index|Problem 354]].
+Context, not a consumed result, for the integer parts of $x(3/2)^n$ in
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]:
+the gap here is a count of the binary digits of $\alpha$ under doubling, as
+the [[hegyvari_1994_sumset_certain_sets/_index|source card]] says.

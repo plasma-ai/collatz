@@ -19,8 +19,7 @@ By the theorem of Crittenden and Vanden Eynden, a family of $r$ arithmetic
 progressions whose union contains $2^r$ consecutive integers has union
 $\mathbb Z$. Equivalently, a family of $r$ progressions which does not cover
 $\mathbb Z$ misses at least one point of every interval of length $2^r$.
-The $r=0$ instance used below is immediate. This is the theorem recorded as
-[[../wiki/problems/covering_systems/E0275/_index|Problem 275]]; its proof is an external
+The $r=0$ instance used below is immediate. The theorem's proof is an external
 input here.
 
 ## Statement
@@ -82,17 +81,3 @@ m(\mathcal C_\ell)=2^{\ell-1},
 $$
 
 and its smallest modulus is $q_\ell$.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0275/_index|Problem 275]], whose proved interval
-  theorem is the exact external input.
-- [[../wiki/problems/covering_systems/E0002/_index|Problem 2]], only as a
-  step in the proof of
-  [[klein_2023_jth_smallest_modulus_covering_system/theorem_1|Theorem 1]],
-  which applies Theorem 3 to the shifted tail. The least-modulus case $j=1$
-  uses only $\ell=1$, where $\mathcal C_1=\mathcal C$ and the claim is
-  immediate.
-- [[../wiki/problems/covering_systems/E1188/_index|Problem 1188]], through the
-  same Theorem 1 bound on the $j$-th smallest modulus of a minimal distinct
-  cover, without an estimate for $F(x)$.

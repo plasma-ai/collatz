@@ -67,13 +67,7 @@ pp. 1--7.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0481/_index|Problem 481]]: the
-  problem's maps, with $a_i,b_i\in\mathbb N$ and $\sum_i1/a_i>1$, meet the
-  theorem's hypotheses, and the proof ends with two distinct words of the
-  same length that agree as maps; evaluated at $1$, they give two equal
-  entries of one $A_k$. The paper does not mention the problem.
-- [[../wiki/problems/integer_sequences/E1134/_index|Problem 1134]]: Example 4
-  (p. 3) takes the problem's three maps, records the relation
-  $f_1\circ f_1\circ f_2=f_3\circ f_1$, and attributes the question to Erdős,
-  solved by D. J. Crampin and A. J. W. Hilton (citing Lagarias's 2016 Monthly
-  survey, Section 7); the paper proves nothing about the set's density.
+- [[misiurewicz_rodrigues_2005_real_3x1/_index|Misiurewicz–Rodrigues (2005)]]:
+  Example 6's maps $x/2$ and $(3x+1)/2$ are the real $3x+1$ branch maps that
+  paper studies; Kolpakov and Talambutsa cite their freeness and do not
+  prove it.

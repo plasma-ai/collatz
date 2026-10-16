@@ -194,5 +194,3 @@ separation and nonemptiness of the palette families in Lemma 2.3.
 It has no further external theorem premise. The number of constructed
 vertices and palette cardinality bounds are combined in
 [[openai_2026_ten_advances_mathematics_theoretical_computer_science/chapter_9/theorem_1_1|Theorem 1.1]].
-
-**Bears on.** [[../wiki/problems/ramsey_theory/E0183/_index|#183]].

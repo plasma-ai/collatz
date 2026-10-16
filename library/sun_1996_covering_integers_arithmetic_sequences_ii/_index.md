@@ -1,15 +1,19 @@
 ---
 name: sun_1996_covering_integers_arithmetic_sequences_ii
-title: Covering the integers by arithmetic sequences II
+title: "Sun (1996): Covering the integers by arithmetic sequences II"
 desc: |
-  Develops Egyptian-fraction and fractional-part consequences for exact and
-  nonexact m-covers of the integers.
+  Egyptian-fraction and fractional-part consequences for m-covers and exact
+  m-covers of the integers by arithmetic sequences, and a finite-block
+  criterion for an m-cover. Context for residue-class partitions in CT(Z)
+  (Kourovka 21.74) and for the congruence-cover route on L568.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-06T00:33:40Z
 updated: 2026-10-08T16:39:21Z
 ---
 
-# Covering the integers by arithmetic sequences II
+# Sun (1996): Covering the integers by arithmetic sequences II
 
 [[_index|..]]
 
@@ -32,15 +36,14 @@ Zhi-Wei Sun, *Covering the integers by arithmetic sequences II*, Transactions
 of the American Mathematical Society **348** (1996), no. 11, 4279–4320,
 [DOI](https://doi.org/10.1090/S0002-9947-96-01674-1).
 
-This digest records the paper's place in Sun's program, its main results, and
-the context its introduction gives for Problem 7. Theorems I and II
-(pp. 6–7 of the copy read) collect the paper's central results for m-covers
-and exact m-covers in their simplest forms; Theorem 1 (pp. 10–11) is the
-finite-block criterion behind several of them. Each has a result page stating
-it and pointing to the paper's proof; no proof has been reconstructed or
-independently reviewed here. The read status of the three statements is
-claims checked: their hypotheses and conclusions were read clause by clause
-against the copy.
+This digest records the paper's place in Sun's program and its main results.
+Theorems I and II (pp. 6–7 of the copy read) collect the paper's central
+results for m-covers and exact m-covers in their simplest forms; Theorem 1
+(pp. 10–11) is the finite-block criterion behind several of them. Each has a
+result page stating it and pointing to the paper's proof; no proof has been
+reconstructed or independently reviewed here. The read status of the three
+statements is claims checked: their hypotheses and conclusions were read
+clause by clause against the copy.
 
 The copy read for this card is the author's 48-page TeX copy,
 internally numbered 1–48. Its first-page header carries the published
@@ -54,8 +57,8 @@ The paper explicitly continues the program of
 [[sun_1995_covering_integers_arithmetic_sequences/_index|Sun's 1995 paper]],
 and its introduction cites Simpson's regular-covering lower bound
 [[simpson_1985_regular_coverings_integers_arithmetic_progressions/_index|from 1985]].
-Its discussion of the Erdős–Selfridge and Schinzel conjectures gives context
-for [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]; none of the statements
+Its introduction discusses the Erdős–Selfridge and Schinzel conjectures,
+stating the former as its Conjecture II (p. 2); none of the statements
 recorded here resolves the distinct-odd-moduli question.
 
 ## Results
@@ -83,21 +86,30 @@ The paper's Theorems 2 (p. 17) and 3 (pp. 31–33) are technical general forms
 from which the corollaries behind Theorems I and II follow; they have no
 result page. Section 6 (pp. 45–46) poses eight open problems.
 
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0275/_index|Problem 275]]: Theorem 1(i)
-  with $n=1$, $m=1$ and every $m_s=1$ gives the problem's statement, since
-  the number of fractional parts is at most $2^k$. This derivation is the
-  corpus's; the paper credits that statement to Crittenden and Vanden
-  Eynden and presents its Lemma 3, quoted from Sun's 1995 paper, as a
-  stronger result (p. 10).
-- [[../wiki/problems/covering_systems/E0947/_index|Problem 947]]: the first
-  assertion of Theorem I(iv) with $m=1$ excludes an exact cover by at least
-  two sequences with distinct moduli, by the derivation on the result page;
-  the paper credits that theorem to Davenport, Mirsky, Newman and Radó.
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: context only;
-  the introduction states the Erdős–Selfridge conjecture as its
-  Conjecture II (p. 2), and no result of the paper decides it.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result, for residue-class covers and
+partitions in two places. An exact 1-cover of $\mathbb Z$, every integer in
+exactly one of its finitely many sequences, is a finite partition of
+$\mathbb Z$ into residue classes, the object of part (a) of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+under its finite-partition reading, which asks whether it is decidable that
+an element of CT(Z) permutes a nontrivial such partition. The paper
+constrains the moduli of exact covers: part (iv) of
+[[sun_1996_covering_integers_arithmetic_sequences_ii/theorem_i|Theorem I]]
+excludes an exact cover by two or more sequences with distinct moduli, by the
+derivation on that page, and part (ii) of
+[[sun_1996_covering_integers_arithmetic_sequences_ii/theorem_ii|Theorem II]]
+makes every modulus divide the largest under the paper's condition (8). It
+says nothing about permutations of $\mathbb Z$ or about decidability.
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|The non-lift congruence-cover route on L568]]
+licenses anchors by residue classes covering $\mathbb Z/m$ for one modulus
+$m$ dividing the period, where covering is immediate, and poses a
+rung-uniform cover theorem; the paper's theory of covers with several moduli,
+such as the finite-block criterion of
+[[sun_1996_covering_integers_arithmetic_sequences_ii/theorem_1|Theorem 1]],
+would matter only for a design that mixes moduli. No lead or claim consumes
+it, and no verdict changes.

@@ -1,14 +1,20 @@
 ---
 name: nielsen_2009_covering_system_smallest_modulus_40
+title: "Nielsen (2009): A covering system whose smallest modulus is 40"
 desc: |
-  Nielsen's prime-tree construction claiming a distinct covering system with
-  least modulus 40, with the exact local reconstruction boundary recorded.
+  Nielsen's prime-tree construction claiming a finite covering of the integers
+  by congruence classes with distinct moduli and least modulus 40, with the
+  exact local reconstruction boundary recorded. Context and a possible
+  construction technique for the congruence cover of L568's
+  nonlift_congruence_cover route.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-05T10:45:00Z
 updated: 2026-10-08T17:49:46Z
 ---
 
-# nielsen_2009_covering_system_smallest_modulus_40
+# Nielsen (2009): A covering system whose smallest modulus is 40
 
 [[_index|..]]
 
@@ -135,16 +141,25 @@ Owens's 2014 thesis reports a construction with least modulus $42$ in the
 same notation; see
 [[owens_2014_covering_system_minimum_modulus_42/_index|its card]].
 
-**Bears on.**
-
-- [[../wiki/problems/covering_systems/E0002/_index|Problem 2]]:
-  [[nielsen_2009_covering_system_smallest_modulus_40/main_theorem|the paper's main result]]
-  (unnumbered; abstract, p. 1) exhibits a finite covering system with
-  distinct moduli greater than $1$ whose least modulus is $40$. If the least
-  modulus of such systems is bounded, the bound is therefore at least $40$.
-  It does not answer whether the least modulus can be arbitrarily large; the
-  paper (p. 1) calls that question open and says its method leads the author
-  to believe the answer is negative.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.**
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's
+nonlift_congruence_cover route]], on the selection layer of
+[[../wiki/theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s
+conditional-inventory clause, licenses anchors by residue classes modulo a
+certified divisor $m$ of the period, with classes chosen to cover $\mathbb Z/m$,
+and poses a rung-uniform cover theorem with moduli drawn from certified orders
+and a design of bounded size. Nielsen's prime-tree notation, which writes a
+residue class as a nested expression over its prime-power components by the
+Chinese remainder theorem, and his arrow, which fills the classes modulo
+successive powers of one prime level by level, are a possible technique for
+building such covers from several prime-power moduli. The paper supplies no
+cover of the route's shape: its moduli are pairwise distinct with least modulus
+$40$ and its cover has far more than $10^{50}$ classes, where the route uses one
+small modulus ($m\le 9$ on its recorded table) and asks for a design of bounded
+size; nor does it touch the route's demand layer. The source is context and a
+possible construction technique, not a consumed result.

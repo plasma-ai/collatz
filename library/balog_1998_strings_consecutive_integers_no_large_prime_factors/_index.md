@@ -1,16 +1,20 @@
 ---
 name: balog_1998_strings_consecutive_integers_no_large_prime_factors
+title: "Balog–Wooley (1998): On strings of consecutive integers with no large prime factors"
 desc: |
-  Proves that for every fixed u above 1 there are infinitely many n followed
-  by a string of about log log log log n consecutive integers all free of
-  prime factors above n to the power one over u, with a companion result for
-  several linear forms.
+  Proves that for every fixed u > 1 infinitely many n are followed by about
+  log log log log n consecutive n^(1/u)-smooth integers, with a companion
+  result for several linear forms. Context for 2-3-smoothness and the
+  S-unit gap x + 1 = y: with a growing smoothness bound, consecutive smooth
+  integers recur, unlike for a fixed prime set.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T10:45:00Z
 updated: 2026-10-08T14:54:07Z
 ---
 
-# balog_1998_strings_consecutive_integers_no_large_prime_factors
+# Balog–Wooley (1998): On strings of consecutive integers with no large prime factors
 
 [[_index|..]]
 
@@ -100,24 +104,29 @@ images, and the proofs of Lemma 2.2 and of Theorems 1 and 2 in section 3 for
 structure. No proof was verified and nothing here is independently
 reviewed.
 
-**Bears on.**
-
-- [[../wiki/problems/arithmetic_functions/E0369/_index|#369]]:
-  [[balog_1998_strings_consecutive_integers_no_large_prime_factors/theorem_1|Theorem 1]]
-  with $u=1/\epsilon$ (which needs $\epsilon<1$; a larger $\epsilon$ follows
-  from a smaller one) gives infinitely many $m$ with $m+1,\dots,m+k$ all
-  $m^\epsilon$-smooth, for every $k$. Such a run gives the erdosproblems.com
-  wording with a nontrivial run and the first reading on the problem page, and
-  the second reading for infinitely many $n$ only; the runs come from a thin set
-  and the paper does not state the problem.
-  [[balog_1998_strings_consecutive_integers_no_large_prime_factors/theorem_2|Theorem 2]]
-  with $a_i=1$, $b_i=i$ gives the same for each fixed run length $2t+1$, with
-  the smaller smoothness bound $\exp(6\log n/(\log_3n)^{1/t})$.
-- [[../wiki/problems/arithmetic_functions/E0370/_index|#370]]: Theorem 1 with
-  $u=2$ gives infinitely many $m$ with the largest prime factors of $m$ and
-  $m+1$ below $m^{1/2}$ and $(m+1)^{1/2}$, which answers the erdosproblems.com
-  question yes; this is an observation of the result page, not of the paper, and
-  the erdosproblems.com wording is already settled by a trivial construction.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The corpus meets smooth integers
+for a fixed set of primes:
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/_index|L568's open coset-minimum bound]]
+lives at the S-unit conductors $D=|2^A-3^K|$, and its
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/structured_strata_closure/_index|structured-strata route]]
+caps the deep heads whose Bezout cofactor is 2-3-smooth with a quantitative
+Subspace theorem. For a fixed set of primes the gaps between consecutive
+smooth integers tend to infinity, the finiteness the library reads in
+[[polya_1918_zur_arithmetischen_untersuchung_der_polynome/_index|Pólya (1918)]]
+and, with an effective rate, in
+[[tijdeman_1973_integers_many_small_prime_factors/_index|Tijdeman (1973)]]; so
+only finitely many pairs of consecutive positive integers are both
+2-3-smooth, the integer case of the S-unit equation $x+1=y$. This paper works
+in the opposite regime, with a smoothness bound $n^{1/u}$ that grows with $n$:
+[[balog_1998_strings_consecutive_integers_no_large_prime_factors/theorem_1|Theorem 1]]
+then gives infinitely many strings of consecutive smooth integers whose length
+grows like $\log_4n$, and
+[[balog_1998_strings_consecutive_integers_no_large_prime_factors/lemma_2_2|Lemma 2.2]]
+builds them from the cyclotomic factorization of $z^d-1$ with $d$ a product of
+small primes. It says nothing about a fixed prime set, about $2^A-3^K$ or
+about the coset minima, and no claim or lead cites it.

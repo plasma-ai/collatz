@@ -62,7 +62,6 @@ $2^{n+k-1}\le2^k-1$, a contradiction.
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0261/_index|Problem 261]]: the
-  conjecture and the remark bound the terms of a representation of $n/2^n$
-  that is already given; they say nothing on whether one exists for a given
-  $n$, nor on the problem's other questions.
+Context only, for [[../wiki/theory/g0_cycles/_index|the cycle area]]; the
+[[tengely_2020_diophantine_equation_erdos_graham/_index|source card]] states
+the tie.

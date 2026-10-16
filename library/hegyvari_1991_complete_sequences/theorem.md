@@ -5,7 +5,7 @@ desc: |
   Hegyvári's dichotomy for the sequence of floors of 2^n alpha and 2^n beta:
   for fixed alpha > 0 the set of beta > 0 for which it is incomplete is
   Lebesgue measurable and has measure 0 or infinity; it does not say which,
-  and decides no pair of Problem 354.
+  and decides no pair (alpha, beta).
 created: 2026-10-08T14:30:02Z
 updated: 2026-10-08T14:30:02Z
 ---
@@ -98,11 +98,7 @@ and Lemma 2 (p. 9) of the same paper; nothing from other sources.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0354/_index|Problem 354]]: the first
-  question asks whether the doubling floor sequences of $\alpha$ and
-  $\beta$ are complete whenever $\alpha/\beta$ is irrational. The Theorem
-  is a measure-theoretic statement about the exceptional set for a fixed
-  $\alpha$, in the paper's set reading of completeness: $X_\alpha$ is
-  Lebesgue measurable with measure $0$ or $\infty$. It does not say which
-  alternative holds, decides no individual pair, and concerns base $2$
-  only, not the second question's bases $\gamma\in(1,2)$.
+Context only for
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]],
+as the [[hegyvari_1991_complete_sequences/_index|source card]] explains;
+nothing here is consumed.

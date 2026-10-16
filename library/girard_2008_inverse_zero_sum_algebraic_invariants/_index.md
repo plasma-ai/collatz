@@ -1,16 +1,20 @@
 ---
 name: girard_2008_inverse_zero_sum_algebraic_invariants
-title: "Inverse zero-sum problems and algebraic invariants"
+title: "Girard (2008): Inverse zero-sum problems and algebraic invariants"
 desc: |
   Studies the maximal cross number of long zero-sumfree sequences in finite
   abelian groups and proves the inverse conjecture for finite cyclic groups,
-  finite abelian p-groups, and finite abelian groups of rank two.
+  finite abelian p-groups, and finite abelian groups of rank two. A possible
+  technique for the subset-sum covering of Z/M by units in L526's corner
+  window and for L120's achievable rho-set modulo D.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-05T23:07:06Z
 updated: 2026-10-08T18:28:39Z
 ---
 
-# Inverse zero-sum problems and algebraic invariants
+# Girard (2008): Inverse zero-sum problems and algebraic invariants
 
 [[_index|..]]
 
@@ -165,9 +169,32 @@ pages:
 and
 [[girard_2008_inverse_zero_sum_algebraic_invariants/theorem_7_2|Theorem 7.2]].
 
-**Bears on.** None: the paper is a zero-sum source on the Davenport constant
-and the cross number of finite abelian groups, and it mentions no Erdős
-problem.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result.
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|Theorem 7 of the p-adic depth wall]]
+proves that at a cell with slack s every modulus M <= s + 1 prime to 6 sees
+all of Z/M in the carry target, which contains a translate of the subset
+sums of s units modulo M; the growth step is self-contained, the theorem is
+sufficient-only, and covering beyond s + 1 rests on counting evidence. Its
+fresh-context re-derivation is
+[[../wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/padic_depth_wall/_index|the depth-wall leg of the carry-spectrum order-gap verification]].
+A zero-sumfree sequence is one whose nonempty subsums all miss the residue
+0, so the structure of long zero-sumfree sequences addresses the same kind
+of question: when the subset sums of a sequence in a cyclic group must miss
+a residue, and what the sequence then looks like. Here
+[[girard_2008_inverse_zero_sum_algebraic_invariants/proposition_2_3|Proposition 2.3]]
+(i) cites that a zero-sumfree sequence of length at least n - 1 in C_n is
+n - 1 copies of one generator, and
+[[girard_2008_inverse_zero_sum_algebraic_invariants/theorem_7_2|Theorem 7.2]]
+bounds by n/2 the length of one with cross number at least k*(C_n), through
+a structure theorem of Savchev and Chen for long zero-sumfree sequences
+that the paper cites. Such structure could sharpen the s + 1 threshold, or
+bear on which residues modulo D the
+[[../wiki/theory/g0_cycles/L120_achievable_set_parametrization/_index|achievable rho-set of L120]]
+reaches. The paper says nothing about the particular units
+3^(k-i) 2^(2i-2) of the depth wall or about the modulus D, and the
+Savchev–Chen theorem was not read in its source.

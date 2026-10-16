@@ -1,15 +1,19 @@
 ---
 name: kaneko_2026_refinements_erdos_s_irrationality_criterion_certain
-title: "Kaneko, Suzuki and Tachiya (2026): Sparse-Series Criteria"
+title: "Kaneko–Suzuki–Tachiya (2026): Refinements of Erdős's irrationality criterion for certain sparse infinite series"
 desc: |
-  Proves new irrationality criteria for sparse power series at Pisot and Salem
-  bases, giving Erdos's omitted criterion a full proof and new applications.
+  Proves irrationality criteria for sparse power series at Pisot and Salem
+  bases, with an integer-base specialization that supplies the proof of
+  Erdős's 1957 criterion. Context for the lacunary tape-seed irrationality
+  question and the Pisot-ray lane of the tower kill; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T01:29:58Z
 ---
 
-# Kaneko, Suzuki and Tachiya (2026): Sparse-Series Criteria
+# Kaneko–Suzuki–Tachiya (2026): Refinements of Erdős's irrationality criterion for certain sparse infinite series
 
 [[_index|..]]
 
@@ -56,10 +60,7 @@ application shows that for all integers t >= 2 and k >= 0 both sum
 d(n)^k/t^{sigma(n)} and sum d(n)^k/t^{phi(n)} are irrational, where d, sigma,
 phi are the divisor, divisor-sum and totient functions. The method is a
 quantitative Pisot/Salem conjugate-norm argument on truncated tails, and it
-supplies the proof Erdos omitted. For problem 68 the paper is real but
-off-point: it treats sparse arithmetic-function series, not the irrationality of
-sum 1/(n!-1). For problem 247 it is likewise adjacent, documenting the active
-criterion literature without addressing transcendence of sum 1/2^{a_n}.
+supplies the proof Erdos omitted.
 
 Source: <https://arxiv.org/abs/2601.20743>.
 
@@ -104,38 +105,37 @@ that distinction explicit.
 
 ## Reading coverage and relevance
 
-The complete manuscript was read as extracted text for the
-[[../wiki/research/leads/totient_binary_series/analytic_sources|research specialization]],
-which records the selected image coverage. The five result statements,
-definitions and inherited gap condition were compared with the source;
-Theorem 3 and Corollaries 2–3 were also checked against their page images.
-This filing records statements, proof pointers and disclosed proof-route
-reading, not a complete source-proof reconstruction or independent review.
-No native tier is assigned. Full compilation and its independent review
-remain outstanding.
+The complete manuscript was read as extracted text. The five result
+statements, definitions and inherited gap condition were compared with the
+source; Theorem 3 and Corollaries 2–3 were also checked against their page
+images. This filing records statements, proof pointers and disclosed
+proof-route reading, not a complete source-proof reconstruction or
+independent review. No native tier is assigned. Full compilation and its
+independent review remain outstanding.
 
 The original external proofs used in Corollary 3 were not read here:
 Montgomery--Vaughan's lower totient estimate and the Maier--Pomerance
-image-count estimate, with Ford cited for an improvement. The elementary
-support and tail obstructions in the research account do not use those
-external estimates.
-
-**Bears on.** [[../wiki/problems/irrationality/E0249/_index|Problem 249]] through
-sparse-transform tests and finite odd-orbit subseries. Direct application
-to its dense numerator sequence fails, and the corollary with totient
-exponents is a different series. The research account supplies a conditional
-signed multiplier target with its full-tail obligation; it proves no
-irrationality result for the complete target.
-
-The pre-existing links to [[../wiki/problems/irrationality/E0068/_index|#68]] and
-[[../wiki/problems/irrationality/E0247/_index|#247]] are adjacent literature links. For
-problem 68 the paper is real but off-point: it treats sparse
-arithmetic-function series, not the irrationality of sum 1/(n!-1). For
-problem 247 it is likewise adjacent, documenting the active criterion
-literature without addressing transcendence of sum 1/2^{a_n}. This paper
-does not settle the factorial-denominator question in E0068 or the specific
-transcendence question in E0247 merely by providing these criteria. The
-general sparse-series method is the stated relationship.
+image-count estimate, with Ford cited for an improvement.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, not a consumed result. Two lines of the tower kill
+need irrationality or non-integrality for values of lacunary series.
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's Tschakaloff ramp-seed lead]]
+gives a tier-0 candidate proof that the 2-adic tape seed of the depth-ramp
+words is irrational, by collapsing it to one Tschakaloff value and a
+specialized 2-adic Tschakaloff lemma, and its literature scope locates no
+print for p-adic values of series whose exponent words are constrained only
+by growth conditions of that kind.
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pisot_collar_skeleton/_index|The Pisot collar skeleton route]]
+isolates the finitely many rays whose exponent streams satisfy a recurrence
+with Pisot dominant root in (1, L3) and asks for a 2-adic value statement for
+each. This paper's criteria are archimedean: they place the real number
+sum (a(n)+b(n))/q^n outside Q(q) when q itself, a Pisot or Salem number, is
+the base and the coefficients are sparse. They give no 2-adic statement, and
+in the route the Pisot number is the growth rate of the exponents, not the
+base of the series; a transfer would need both changes, which the paper does
+not supply.

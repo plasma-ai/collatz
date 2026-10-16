@@ -1,15 +1,20 @@
 ---
 name: stoll_2006_problem_erdos_graham_concerning_digits
+title: "Stoll (2006): On a problem of Erdős and Graham concerning digits"
 desc: |
   Extends the Graham-Pollak floor recurrence generating binary digits of sqrt
-  2 to families of recurrences producing base-g digits of arbitrary positive
-  reals.
+  2 to families of two-step floor recurrences producing base-g digits of
+  arbitrary positive reals. Context for the integer-part recurrences of
+  Mahler's 3/2 problem: digit-generating integer-part dynamics in an integer
+  base, saying nothing about base 3/2.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# stoll_2006_problem_erdos_graham_concerning_digits
+# Stoll (2006): On a problem of Erdős and Graham concerning digits
 
 [[_index|..]]
 
@@ -21,9 +26,8 @@ it unifies the examples tabulated by Borwein and Bailey for 1 <= m <= 10.
 
 [[stoll_2006_problem_erdos_graham_concerning_digits/fact_1|fact_1]]: The Graham-Pollak identity as Stoll restates it in 2006: for the sequence
 u_1 = 1, u_{n+1} = floor(sqrt 2 (u_n + 1/2)), the difference u_{2n+1} -
-2u_{2n-1} is the n-th binary digit of sqrt 2; the statement of Problem 482's
-first paragraph, held here in Stoll's restatement beside the 1970 note's
-original.
+2u_{2n-1} is the n-th binary digit of sqrt 2; held here in Stoll's
+restatement beside the 1970 note's original.
 
 [[stoll_2006_problem_erdos_graham_concerning_digits/stoll_2006_problem_erdos_graham_concerning_digits.pdf|stoll_2006_problem_erdos_graham_concerning_digits.pdf]]: ...
 
@@ -31,8 +35,7 @@ original.
 g at least 2 and every integer triple (m, l, k) in six explicitly described
 cones with (g-1) dividing (k-1)l, the recurrence u_1 = m, u_{n+1} = floor(a
 (u_n + eps)) on odd steps and floor(b(u_n + l/(g-1))) on even steps has
-second differences u_{2n+1} - g u_{2n-1} equal to the base-g digits of w;
-the family behind erdosproblems.com's SOLVED label for Problem 482.
+second differences u_{2n+1} - g u_{2n-1} equal to the base-g digits of w.
 
 [[stoll_2006_problem_erdos_graham_concerning_digits/theorem_3_3|theorem_3_3]]: Stoll's two 2006 binary-digit families: for every positive real w and
 integer triples (m, l, k) with m outside {-1, 0}, k >= 0 and l in a range
@@ -45,7 +48,7 @@ eps = 1/2, (m, l, k) = (1, 0, 0) is the Graham-Pollak recurrence.
 
 Thomas Stoll, *On a problem of Erdős and Graham concerning digits*, Acta
 Arith. **125** (2006), no. 1, 89--100. Received 16 March 2006 (the date
-printed on p. 100). The erdosproblems.com key St06.
+printed on p. 100).
 
 The retained
 [folder-name PDF](stoll_2006_problem_erdos_graham_concerning_digits.pdf) is
@@ -87,9 +90,7 @@ Corollary 3.5 characterizes exactly which number $w$ is represented,
 unifying the examples tabulated by Borwein and Bailey for $1\le m\le10$.
 Example 1.1 illustrates the generality with a recurrence whose second
 differences give the ternary digits of $e$. The proofs are inductive
-arguments on the normalized expansion $t=w/g^{\lfloor\log_gw\rfloor}$. This
-is the source for problem 482, the Erdős--Graham digit question about the
-Graham--Pollak recurrence.
+arguments on the normalized expansion $t=w/g^{\lfloor\log_gw\rfloor}$.
 
 ## Contents
 
@@ -127,20 +128,7 @@ Graham--Pollak recurrence.
 The whole paper was read (the statement pages on the page images, the
 proofs in the text layer). Fact 1, Theorem 3.1, Theorems 3.3--3.4 and
 Corollary 3.5 are compiled as statements with proof pointers; no step of
-the proofs was checked and nothing here is independently reviewed. The
-paper's own locator for the Erdős--Graham passage, printed p. 96 of the 1980
-monograph, is what the erdosproblems.com source key for Problem 482 also gives.
-
-**Bears on.** [[../wiki/problems/number_theory/E0482/_index|#482]], as the second Stoll
-paper behind erdosproblems.com's SOLVED label: Fact 1 restates the
-Graham--Pollak identity of the problem's first paragraph, Theorem 3.1 gives, for
-every $w>0$ and every base $g\ge2$, infinitely many recurrences of the same
-shape whose second differences are the base-$g$ digits of $w$, Theorem 3.3
-recovers the original recurrence as one member of a binary family, and
-Corollary 3.5 identifies the number whose binary digits the original
-recurrence with $u_1=m$ produces for every integer $m\notin\{-1,0\}$; the
-paper does not classify every recurrence with this property, which is what
-erdosproblems.com's "open-ended" qualification records.
+the proofs was checked and nothing here is independently reviewed.
 
 **Results.**
 
@@ -171,3 +159,23 @@ erdosproblems.com's "open-ended" qualification records.
   $v_{n+1}=\lfloor-\tfrac{3}{e+9}(v_n+\pi)\rfloor$ for odd $n$ and
   $\lfloor-(e+9)(v_n+1)\rfloor$ for even $n$ satisfies $v_{2n+1}-3v_{2n-1}=$
   the $n$th ternary digit of $e$.
+
+## Bears on
+
+**Bears on.** Context only, not a consumed result. Stoll's recurrences are
+floor-of-affine maps on the integers whose iterates read off the digits of a
+real number: by Proposition 4.1, for $0<w<g$ the digit property amounts to the
+closed form $u_{2n+1}=mg^n+\lfloor wg^{n-1}\rfloor$ for the odd terms, whose
+second summand is the integer part of $w$ times a power of the base, and the
+two multipliers $a$ and $b=g/a$ multiply to the base over each two-step period.
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+concerns the integer and fractional parts of $\alpha(3/2)^n$, and under
+Z-number confinement
+[[mahler_1968_powers_three_halves/statement_24|Mahler's recurrence (2)]] is an
+integer-part recurrence of the same floor kind, sending $g_n$ to $3g_n/2$ or
+$(3g_n+1)/2$ by parity; the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index|sparse-decoupling lead]]
+reads that map as the size recursion of L34's ghost. Stoll works in an integer
+base $g\ge2$, where the recurrence only computes the digits of a given real;
+the paper says nothing about the non-integer base $3/2$, about confining
+fractional parts, or about Z-numbers. No claim or lead cites the source.

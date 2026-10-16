@@ -48,9 +48,14 @@ covering system only when $\mathfrak C_1$ already covers without the class
 $s\pmod d$, a case in which $d$ is used once and the conclusion is direct.
 Whether the implication holds by another construction was not examined here.
 
-**Bears on.** Question 6.1 is not a relaxation of
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: it allows $d$
-twice but requires square-free moduli, so neither question's answer settles
-the other. A distinct covering system with odd square-free moduli greater
-than $1$ would answer both affirmatively, Question 6.1 for every odd
-$d\geq3$. Neither question is answered in the paper.
+Question 6.1 is not a relaxation of the distinct odd-cover question, the
+paper's Question 1.2: it allows $d$ twice but requires square-free moduli, so
+neither question's answer settles the other. A distinct covering system with
+odd square-free moduli greater than $1$ would answer both affirmatively,
+Question 6.1 for every odd $d\geq3$. Neither question is answered in the
+paper.
+
+**Bears on.** A possible technique source for the congruence covers of
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's nonlift_congruence_cover route]];
+the [[harrington_2015_two_questions_covering_systems/_index|source card]]
+states the fit. No claim consumes it.

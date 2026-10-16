@@ -69,9 +69,3 @@ $T_{\omega_1+\omega_{n-1}}=(n z_1z_{n-1}-1)/(n-1)$ with $z_1z_{n-1}=|z_1|^2\ge0$
 giving $1-(n-1)/(-1)=n$. For $\mathrm B_n,\mathrm D_n$ ($n\ge4$),
 $\rho_0^\vee=\omega_2$, and the first entry of the matrix $\mathbf P$ of
 Theorem 2.9 forces $z_2\ge-1/(n-1)$ on $\mathcal T$, giving at least $n$.
-
-## Bears on
-
-No Erdős problem directly: the graphs are on lattices with the strict Voronoi
-vectors as the avoided set, not unit-distance graphs. The source card states
-how the paper relates to problems 508 and 1070.

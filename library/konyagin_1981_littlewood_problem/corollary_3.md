@@ -56,10 +56,3 @@ SSSR Ser. Mat. 45 (1981), no. 2, 243--265, 463; English translation, On a
 problem of Littlewood, Math. USSR Izvestija 18 (1982), no. 2, 205--225,
 whose pages are cited here; the edition read is named on the
 [[konyagin_1981_littlewood_problem/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/analysis/E0510/_index|Problem 510]]: the bound
-  $H_N\ge C\ln N$ is a lower bound of logarithmic order for the size of
-  the minimum of a cosine sum over $N$ distinct positive integers, where
-  the problem asks for order $N^{1/2}$; it does not decide the problem.

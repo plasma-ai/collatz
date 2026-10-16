@@ -43,7 +43,3 @@ Inconsistent singleton requirements give an empty intersection and zero mass.
 Otherwise the intersection is a hyperplane with fixed set
 $(F_1\cup\cdots\cup F_t)\setminus\{k\}$. Apply Lemma 3.3 to this hyperplane.
 The resulting upper bounds give the claimed sum.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Erdős Problem 7]], the odd-covering problem.

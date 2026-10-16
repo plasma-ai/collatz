@@ -1,14 +1,19 @@
 ---
 name: szemeredi_1975_sets_integers_containing_no_elements_arithmetic
+title: "Szemerédi (1975): On sets of integers containing no k elements in arithmetic progression"
 desc: |
-  Proves the Erdős–Turán conjecture that a set of integers of positive upper
-  density contains arithmetic progressions of every length.
+  Proves that every set of integers of positive upper density contains
+  arithmetic progressions of every length, r_k(n) = o(n), by an elementary
+  combinatorial argument whose first tool is a regularity lemma for bipartite
+  graphs. Context for density arguments on the starts that reach 1.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T20:53:39Z
 ---
 
-# szemeredi_1975_sets_integers_containing_no_elements_arithmetic
+# Szemerédi (1975): On sets of integers containing no k elements in arithmetic progression
 
 [[_index|..]]
 
@@ -35,17 +40,13 @@ there. Szemeredi stresses that the proof still invokes van der Waerden's
 theorem, so it does not fulfill the Erdos-Turan aim of a workable upper bound on
 the van der Waerden function f(n), and the paper also records the
 higher-dimensional Erdos conjecture generalizing Gallai's theorem, which
-Szemeredi and Ajtai can prove only when the pattern S is a square. For problem
-139 this is the theorem itself, the source of the statement that
-positive-density integer sets contain k-term progressions for every k.
+Szemeredi and Ajtai can prove only when the pattern S is a square.
 
 Source: <https://doi.org/10.4064/aa-27-1-199-245>. No notice is printed on the
 scan's first and last pages; the publisher's article page offers the PDF as a
 "Free download under CC-BY license", a Creative Commons Attribution license with
 no version or URL named (https://www.impan.pl/get/doi/10.4064/aa-27-1-199-245,
 read 2026-10-02).
-
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0139/_index|#139]]
 
 **Results.**
 
@@ -58,3 +59,26 @@ read 2026-10-02).
 - Ajtai–Szemerédi remark (p. 201): The multidimensional Erdős conjecture
   generalizing Gallai's theorem is proved only in the special case where the
   pattern S is a square.
+
+## Bears on
+
+**Bears on.** Context for density arguments on the starts that reach 1, not
+a consumed result. The
+[[../wiki/research/frontiers|frontier map's section on positive-density convergence]]
+records
+[[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]],
+an explicit set of positive lower natural density whose members reach 1 in
+logarithmic time, and the corollary of
+[[mazur_2026_positive_lower_density_predecessors/_index|Mazur's predecessor-density note]]
+that the starts never reaching 1 are either none or of positive lower
+density. The main theorem applies to any such set: positive lower density
+implies positive upper density, so the set contains a $k$-term arithmetic
+progression for every $k$. These progressions are finite, while
+[[monks_2006_ap_sufficiency/_index|Monks (2006)]] makes a whole infinite
+progression $A+BN$ sufficient, so that the conjecture follows once every
+element of one such progression reaches 1; no sufficiency statement follows
+from finite progressions, however long. The card of
+[[tao_2006_structure_randomness/_index|Tao's structure-and-randomness survey]],
+which treats graph regularity among its comparison models, notes that results
+on progressions in dense sets do not imply termination of individual orbits.
+No lead or claim consumes the theorem, and no verdict changes.

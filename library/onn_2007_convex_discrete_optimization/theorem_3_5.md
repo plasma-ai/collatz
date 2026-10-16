@@ -66,7 +66,3 @@ that Theorem 2.4 needs.
 Theorem 3.4, Lemmas 3.1 and 3.2, and Proposition 3.3. Read depth: claims
 checked; the statement and Section 3.1's definitions were read clause by
 clause, the proof for its structure.
-
-## Bears on
-
-No Erdős problem in the corpus.

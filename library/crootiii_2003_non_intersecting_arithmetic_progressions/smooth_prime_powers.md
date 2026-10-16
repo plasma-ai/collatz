@@ -122,5 +122,4 @@ estimates are proved in the linked pages; all subsequent deductions are
 included here.
 
 **Bears on.**
-[[crootiii_2003_non_intersecting_arithmetic_progressions/lower_bound|the lower-bound construction]] and
-[[../wiki/problems/covering_systems/E0202/_index|Problem 202]].
+[[crootiii_2003_non_intersecting_arithmetic_progressions/lower_bound|the lower-bound construction]].

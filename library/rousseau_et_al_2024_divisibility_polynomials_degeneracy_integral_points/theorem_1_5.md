@@ -46,7 +46,3 @@ bounds $\beta_{A,\widetilde H_i}$ from below, by (5.4) for $i\le n+1$ and by
 the bound (5.17) derived from Schmidt's subspace theorem in Vojta's form
 (Theorem 3.5, p. 7) on $\mathbf P^n$, bounds the height of the integral points
 outside a proper closed set independent of $k$ and $S$.
-
-## Bears on
-
-No Erdős problem page of the corpus cites this theorem.

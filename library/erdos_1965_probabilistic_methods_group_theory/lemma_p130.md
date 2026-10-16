@@ -57,7 +57,10 @@ read is named on the
 
 ## Bears on
 
-No problem directly; it is the second-moment input to
+It is the second-moment input to
 [[erdos_1965_probabilistic_methods_group_theory/theorem_1|Theorem 1]]
 and
-[[erdos_1965_probabilistic_methods_group_theory/theorem_2|Theorem 2]].
+[[erdos_1965_probabilistic_methods_group_theory/theorem_2|Theorem 2]]. The
+[[erdos_1965_probabilistic_methods_group_theory/_index|source card]] relates
+this method to the equidistribution of Syracuse-type sums in
+[[tao_2019_almost_all_orbits/_index|Tao (2019)]].

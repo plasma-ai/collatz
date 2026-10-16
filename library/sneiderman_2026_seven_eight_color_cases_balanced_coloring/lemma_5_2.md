@@ -57,10 +57,8 @@ Kang–Pikhurko theorem with its equality description (the paper's [6]).
 
 ## Bears on
 
-- [[../wiki/problems/extremal_graph_theory/E0617/_index|Problem 617]]: a
-  statement about a hypothetical counterexample at $r=8$, one of the two
-  special floors imported into
-  [[sneiderman_2026_seven_eight_color_cases_balanced_coloring/proposition_2_4|Proposition 2.4]]
-  for the paper's proof of the case $r=8$ in
-  [[sneiderman_2026_seven_eight_color_cases_balanced_coloring/theorem_1_1|Theorem 1.1]];
-  on its own it settles no case of the problem.
+No page of the corpus uses this result; the
+[[sneiderman_2026_seven_eight_color_cases_balanced_coloring/_index|source card]]
+ties the paper's LRAT-certified finite checks to the SAT-derived Theorem K4
+verdicts of
+[[../wiki/theory/models_computation/L347_automatic_certificate_kills/_index|L347]].

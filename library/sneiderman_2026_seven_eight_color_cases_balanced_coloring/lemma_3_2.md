@@ -59,8 +59,8 @@ None in the paper; the second route uses nauty (the paper's [7]).
 
 ## Bears on
 
-- [[../wiki/problems/extremal_graph_theory/E0617/_index|Problem 617]]: the
-  only new finite input to the paper's proof of the case $r=7$ in
-  [[sneiderman_2026_seven_eight_color_cases_balanced_coloring/theorem_1_1|Theorem 1.1]],
-  through the star-and-cover argument of §3.2 and Lemmas 3.3--3.4 (pp. 8--9);
-  on its own it settles no case of the problem.
+No page of the corpus uses this result; the
+[[sneiderman_2026_seven_eight_color_cases_balanced_coloring/_index|source card]]
+ties the paper's LRAT-certified finite checks to the SAT-derived Theorem K4
+verdicts of
+[[../wiki/theory/models_computation/L347_automatic_certificate_kills/_index|L347]].

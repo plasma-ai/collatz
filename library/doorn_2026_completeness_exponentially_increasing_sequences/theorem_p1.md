@@ -69,12 +69,3 @@ $[\varphi,5^{1/3})$; the non-completeness arguments go through
 ## Dependencies
 
 Propositions 1--6 of the paper, and Graham's 1964 results for $t<1$.
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0349/_index|Problem 349]]: for every $\alpha\ge\varphi$ the paper, with Graham's results for
-  $t<1$, determines which $t$ give a complete sequence, as it states on p. 1;
-  for $1<\alpha<\varphi$ it determines entire completeness only, and the
-  problem's question stays open there for $t\ge\min(2/\alpha,3/\alpha^2)$
-  outside the regions of [[doorn_2026_completeness_exponentially_increasing_sequences/proposition_7|Proposition 7]],
-  [[doorn_2026_completeness_exponentially_increasing_sequences/proposition_8|Proposition 8]] and [[doorn_2026_completeness_exponentially_increasing_sequences/proposition_9|Proposition 9]].

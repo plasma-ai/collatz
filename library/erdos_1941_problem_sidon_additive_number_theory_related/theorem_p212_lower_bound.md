@@ -62,16 +62,3 @@ primes tends to $1$ the bound follows for all large $n$.
 
 The fact that the quotient of consecutive primes tends to $1$, which the
 paper uses without reference; no other external result.
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0030/_index|Problem 30]]: the problem's
-  $h(N)$ is $\Phi(N)$. The theorem gives $h(N)>(1/\sqrt2-\epsilon)N^{1/2}$
-  for large $N$, a lower bound of the right order but with constant
-  $1/\sqrt2$; it does not bear on the error term the problem asks about.
-- [[../wiki/problems/additive_bases/E0864/_index|Problem 864]]: a Sidon set
-  has no sum with two representations, so it satisfies that problem's
-  condition, and the theorem gives admissible sets of size
-  $(1/\sqrt2+o(1))N^{1/2}$. This is an observation of this page, not of the
-  paper; it lies below the problem's proposed constant $2/\sqrt3$ and gives no
-  upper bound.

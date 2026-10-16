@@ -82,14 +82,8 @@ generalizing earlier results of Frougny (Math. Systems Theory 25 (1992),
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E1096/_index|Problem 1096]]: not a
-  result about the problem's gaps itself. Part (b), applied with $m=1$ to
-  the base $q^2$ (and, for $q=\sqrt{p_1}$, to $q^3$), supplies hypothesis
-  (3.1) of Lemma 3.2 in the proof of
-  [[erdos_komornik_1998_developments_non_integer_bases/theorem_iv|Theorem IV]]
-  (p. 78), the paper's answer to the problem for
-  $1<q\le2^{1/4}$, $q\ne\sqrt{p_2}$; the base $r=q^2$ or $q^3$ there is
-  below $(1+\sqrt5)/2$, so $1\ge r-r^{-1}$ and $m=1$ is admissible, and it
-  is not a Pisot number (for $q^2$ by the hypothesis of the proof's first
-  case, for $q^3$ because it lies between the fifth and sixth Pisot
-  numbers, as the paper says on p. 78).
+Context for base-3/2 numeration and
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]],
+as the
+[[erdos_komornik_1998_developments_non_integer_bases/_index|source card]]
+explains; no claim or lead cites it.

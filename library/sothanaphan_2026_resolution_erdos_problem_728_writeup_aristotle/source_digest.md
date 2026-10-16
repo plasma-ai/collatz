@@ -96,11 +96,11 @@ asymptotic density 1.
 
 On printed/physical pp. 13–14, for sufficiently large \(m\) in the density-one
 set \(S\) from Theorem 2 (and hence for infinitely many such \(m\)), the paper
-derives the following problem-specific consequences.
+derives the following consequences.
 
-* For E728, nonnegativity of the left-hand side in Theorem 2 supplies the
-  required binomial divisibility.
-* For E729, for every fixed \(c>0\), take \(k=\lfloor c\log m\rfloor\) for
+* Nonnegativity of the left-hand side in Theorem 2 supplies the binomial
+  divisibility \(\binom{m+k}{m}\mid\binom{2m}{m}\).
+* For every fixed \(c>0\), take \(k=\lfloor c\log m\rfloor\) for
   sufficiently large \(m\in S\), hence for infinitely many \(m\). The paper
   states that a threshold \(p_{\min}(c)\) can be chosen so that for every prime
   \(p\ge p_{\min}(c)\), the denominator of
@@ -109,16 +109,16 @@ derives the following problem-specific consequences.
   \[
   c_2\frac{\log m}{\log p}[p\le2k]-\nu_p(k!)\ge0.
   \]
-* For E401, the same examples are said to work with the additional small-prime
-  condition
+* For a more precise form of the previous consequence, the same examples are
+  said to work with the additional small-prime condition
   \[
   \nu_p(m!)+\nu_p((m+k)!)-\nu_p((2m)!)\le2m.
   \]
   The paper attributes the needed \(O(\log m)\) estimate to Legendre's formula.
 
 The appendix also compares these results with Pomerance's related density-one
-divisibility work; that comparison is contextual for E400 and is not recorded here
-as a new theorem about E400.
+divisibility work; that comparison is context and is not recorded here as a new
+theorem.
 
 ## Effective-bound appendix
 
@@ -205,12 +205,12 @@ separately attributes the optimality investigation to work with ChatGPT.
 
 **Local verification.** The retained PDF is the arXiv v5 file. Rendered
 physical pp. 2 and 5–20 were inspected for Theorems 1–3, the method map,
-the E728/E729/E401 deductions, both corollaries, Proposition 1, and the provenance
+the appendix deductions, both corollaries, Proposition 1, and the provenance
 notes. This is a statement and provenance check; it does not establish a new proof
 review or a local formal verification. Read status: claims checked for the
-consumed statements, Theorem 1 and Theorem 2 with its deductions for E728, E729
-and E401, read clause by clause on the page images; their proofs were not
-checked step by step. Each has its own result page,
+consumed statements, Theorem 1 and Theorem 2 with its deductions, read clause
+by clause on the page images; their proofs were not checked step by step. Each
+has its own result page,
 [[sothanaphan_2026_resolution_erdos_problem_728_writeup_aristotle/theorem_1|theorem_1]]
 and
 [[sothanaphan_2026_resolution_erdos_problem_728_writeup_aristotle/theorem_2|theorem_2]].

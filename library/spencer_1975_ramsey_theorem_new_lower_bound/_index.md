@@ -1,16 +1,20 @@
 ---
 name: spencer_1975_ramsey_theorem_new_lower_bound
+title: "Spencer (1975): Ramsey's theorem—a new lower bound"
 desc: |
-  Improves Erdős's probabilistic lower bound for the diagonal Ramsey number
-  by a factor of two, to the square root of two over e times k times two to
-  the k over two, using the Lovász local lemma, and gives lower bounds for
-  the off-diagonal numbers with k fixed.
+  The Lovász local lemma, in a symmetric form (4dp < 1) and an asymmetric
+  form, improves Erdős's diagonal Ramsey lower bound by a factor of two, to
+  (sqrt 2/e + o(1)) k 2^(k/2), and gives off-diagonal bounds for k fixed. The
+  local lemma is the method of Peres and Schlag's integer-avoidance
+  multiplier for lacunary sequences.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T10:30:00Z
 updated: 2026-10-07T20:53:41Z
 ---
 
-# spencer_1975_ramsey_theorem_new_lower_bound
+# Spencer (1975): Ramsey's theorem—a new lower bound
 
 [[_index|..]]
 
@@ -31,8 +35,8 @@ The copy read for this card is a scan of the eight printed pages (head "JOURNAL 
 text layer that garbles most formulas. The statements of Theorems 1--2 and
 Corollaries 1--2 were checked on the page images of pp. 109--110, and the
 statements of section 2 on the page images of pp. 111--114. Provenance:
-the repository's survey download set of September 2026; the download URL was
-not recorded; 286,674 bytes. The scan prints "Copyright © 1975
+a survey download set of September 2026; the download URL was not recorded;
+286,674 bytes. The scan prints "Copyright © 1975
 by Academic Press, Inc. All rights of reproduction in any form reserved." on its
 first page (printed p. 108), every other right reserved.
 
@@ -82,23 +86,22 @@ recorded by statement only, read on the page images.
 Pages 108--114 were read on the page images, section 2 for its statements
 only. No proof was checked and nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/ramsey_theory/E1029/_index|#1029]], which asks whether
-$R(k)/(k2^{k/2})\to\infty$: Corollary 2 gives the lower bound
-$R(k)\ge(\sqrt2/e+o(1))k2^{k/2}$, so the ratio is bounded below by
-$\sqrt2/e$ but is not shown to grow; Corollary 1 records Erdős's original
-constant $1/(e\sqrt2)$.
-[[../wiki/problems/ramsey_theory/E0077/_index|#77]], which asks for $\lim R(k)^{1/k}$:
-Corollary 1 restates Erdős's 1947 bound $R(k)>2^{k/2}$ in asymptotic form, with
-the constant $1/(e\sqrt2)$, and Corollary 2 is Spencer's improvement of that
-constant by a factor of $2$; both give $\liminf R(k)^{1/k}\ge\sqrt2$, since the
-factor $k$ disappears in the $k$-th root, and the paper says its improvement
-"does not lessen the gap between the bounds in any significant way" (p. 110).
-[[../wiki/problems/ramsey_theory/E1015/_index|#1015]], whose two closing questions ask
-whether the leftover function of Moon's decomposition problem grows
-subexponentially or linearly: Corollary 1 is the compiled statement of Erdős's
-exponential lower bound $R(k)>2^{k/2}$, which that page combines with
-$r(k,k-1)\ge R(k-1)$ and Theorem 6 of Burr, Erdős and Spencer (1975) to
-answer both questions no.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Lemma 2 states the Lovász local lemma in its symmetric form:
+events with a dependency graph of maximum degree $d$, each of probability at
+most $p$, can all be avoided at once when $4dp<1$; Theorem 4 gives an
+asymmetric form. The local lemma is the tool of
+[[peres_schlag_2010_lacunary_sequences/_index|Peres–Schlag (2010)]], whose
+[[peres_schlag_2010_lacunary_sequences/theorem_1_1|Theorem 1.1]] is proved with
+the local lemma of its Section 2: a lacunary sequence of positive integers
+$n_j$ admits a multiplier $\theta$ keeping every $\theta n_j$ a uniform
+distance from the integers, which that card reads as an adversarial model for
+fractional parts along exponentially growing sequences. This paper gives the
+lemma in its 1975 form, with a proof outlined after Erdős and Lovász. Its
+Ramsey bounds have no consumer here, and nothing in it concerns fractional
+parts; it is a possible technique, not a consumed result, and no claim uses
+it.

@@ -74,11 +74,3 @@ describe how compositeness was certified.
 ## Dependencies
 
 None within the paper.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]: the paper
-  does not mention the problem. Composite terms up to $n=2000$ do not make
-  any listed $k$ a Sierpiński number, and the paper proves no listed $k$ lacks
-  a finite covering set; its remark that these $k$ seem to have no small
-  covering set (p. 231) is an observation, not a result.

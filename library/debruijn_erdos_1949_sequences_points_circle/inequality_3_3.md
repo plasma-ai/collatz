@@ -24,8 +24,8 @@ $$
 
 The display is the last one of Section 3 and carries no number on the
 page; Section 6 refers to it as (3.3). Taking the infimum over sequences,
-$\Lambda_r\ge1/\log(1+1/r)$, the bound erdosproblems.com quotes. For $r=1$ it
-gives $\Lambda_1\ge1/\log2$, attained by the Section 2 sequence.
+$\Lambda_r\ge1/\log(1+1/r)$. For $r=1$ it gives $\Lambda_1\ge1/\log2$,
+attained by the Section 2 sequence.
 
 **Source.** N. G. de Bruijn and P. Erdős, *Sequences of points on a
 circle*, Proc. 52 (1949), 14--17; Section 3 on printed p. 15 (PDF p. 3 of
@@ -63,9 +63,7 @@ points $a_{rn+1},\ldots,a_{rn+n-1}$, gives, for at least one $k$ with
 $rn\le k<(r+1)n$,
 $kM_k^r(a)\ge(1/(rn)+1/(rn+1)+\cdots+1/(rn+n-1))^{-1}$, and the right side
 tends to $1/\log(1+1/r)$ as $n\to\infty$. Since $\log(1+1/r)<1/r$, the
-bound exceeds $r$. The argument, with the general-$r$ case written out,
-is reconstructed (author-recorded, unreviewed) at
-[[../wiki/research/erdos_1221/dber49_inequality_3_3_reconstruction|its reconstruction page]].
+bound exceeds $r$.
 
 ## Mean-normalized form
 
@@ -89,7 +87,7 @@ None beyond the Section 1 definitions.
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E1221/_index|Problem 1221]]: the first of the three bounds
-  erdosproblems.com quotes, and the reason the literal first expression
-  $r(\Lambda_r-1)$ of the problem is trivially unbounded: it is at least
-  $r(r-1)$.
+- [[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/_index|L441's cf_lock leads]]:
+  context only, through the gaps of the rotation by $\log_23$; the
+  [[debruijn_erdos_1949_sequences_points_circle/_index|source card]] states
+  the tie and its limits.

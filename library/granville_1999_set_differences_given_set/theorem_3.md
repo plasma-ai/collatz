@@ -67,5 +67,6 @@ section 2 (pp. 4--5).
 ## Bears on
 
 None recorded. The quantity is the symmetric analogue of the ratio count
-of [[../wiki/problems/integer_sequences/E0539/_index|Problem 539]]; the
-paper derives no bound on that problem's $h(n)$ from it.
+of the paper's
+[[granville_1999_set_differences_given_set/unsolved_problem|Unsolved problem]];
+the paper derives no bound on that count from it.

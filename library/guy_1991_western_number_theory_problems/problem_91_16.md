@@ -4,8 +4,7 @@ title: "Problem 91:16 (p. 15): is liminf x_n/x_1 > e over representations of 1 b
 desc: |
   Erdős's 1991 question whether, over representations 1 = 1/x_1 + ... +
   1/x_n with x_1 < ... < x_n, the lim inf of x_n/x_1 exceeds e, with his
-  remark that it is trivially at least e and perhaps infinite; a ratio
-  question beside the 1980 one recorded on Problem 284.
+  remark that it is trivially at least e and perhaps infinite.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -42,14 +41,3 @@ None. The set poses the question and stops.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/unit_fractions/E0284/_index|Problem 284]]: the problem
-  asks for the largest least denominator $f(k)$ over representations of $1$
-  by $k$ distinct unit fractions. Its page records, from the 1980 monograph,
-  the related ratio question whether the least $x_n/x_1$ tends to $e$, and
-  records Croot's work on that ratio form. This item asks the opposite
-  expectation: that the lim inf of the least ratio exceeds $e$, perhaps
-  infinitely. The item is not the problem's question, and the set records
-  no result on either.

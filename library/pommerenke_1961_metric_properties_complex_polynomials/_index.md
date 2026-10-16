@@ -1,76 +1,74 @@
 ---
 name: pommerenke_1961_metric_properties_complex_polynomials
+title: "Pommerenke (1961): On metric properties of complex polynomials"
 desc: |
-  Answers to 1958 problems of Erdős, Herzog and Piranian on the set where a
-  monic polynomial has modulus at most one: unboundedly many components of
-  diameter near 4 (Theorem 1), the z^n - r^n example (p. 98), a disk of
-  radius (2e)^{-1} n^{-2} (Theorem 4), every projection above 2.386
-  (p. 103), length below 74 n^2 (Theorem 9), a connected set inside the disk
-  of radius 2 about the centroid (Theorem 10), a nonconvex component
-  (Theorem 14) and the discriminant bound 2^{4(n-1)} n^n (Theorem 16).
+  Pommerenke (1961) on the set where a monic polynomial has modulus at most
+  one: components of diameter near 4, an inscribed disk of radius
+  (2e)^{-1} n^{-2}, length below 74 n^2, connectedness and convexity, and the
+  discriminant bound 2^{4(n-1)} n^n for n points of diameter at most 2.
+  Context for the corpus's energy-versus-capacity comparisons.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-07T20:53:41Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# pommerenke_1961_metric_properties_complex_polynomials
+# Pommerenke (1961): On metric properties of complex polynomials
 
 [[_index|..]]
 
 [[pommerenke_1961_metric_properties_complex_polynomials/example_p103|example_p103]]: A lemniscate set whose projection onto every line has measure greater
 than 2.386, obtained from the "5-Stern" through the approximation theorem,
 with Theorem 7's complementary bound that some projection of a capacity-1
-set has measure less than 3.30; the negative answer to Problem 1043.
+set has measure less than 3.30; the negative answer to Problem 10a of the
+1958 paper.
 
 [[pommerenke_1961_metric_properties_complex_polynomials/example_p98|example_p98]]: For 1 < r < 2 the set where |z^n - r^n| is at most 1 has n components
 whose common diameter tends to 0 as n grows, so no component has diameter
-at least 2 - r; the negative half of the answer to Problem 1048.
+at least 2 - r; the negative half of the answer to Problem 7 of the 1958
+paper.
 
 [[pommerenke_1961_metric_properties_complex_polynomials/theorem_1|theorem_1]]: For every l below 4 and every k there is a monic polynomial whose
 sublevel set has at least k components of diameter at least l; the
-negative answer to Problem 511 and to Problems 8 and 9 of the 1958 paper.
+negative answer to Problems 8 and 9 of the 1958 paper.
 
 [[pommerenke_1961_metric_properties_complex_polynomials/theorem_10|theorem_10]]: With the centroid of the zeros at 0, E is connected when the zeros lie
 in the disk of radius 1/sqrt 2 or in [-1, 1], and a connected E lies in
 the disk of radius 2 about the centroid, with the zeros inside it and
-sigma below sqrt 2; the connected case of Problem 509.
+sigma below sqrt 2.
 
 [[pommerenke_1961_metric_properties_complex_polynomials/theorem_14|theorem_14]]: The polynomial z^p (z - a), for large p and a slightly above
 (1 + 1/p) p^{1/(p+1)}, has a sublevel set with two components one of which
-is not convex; the negative answer to Grunsky's question, Problem 1047.
+is not convex; the negative answer to Grunsky's question.
 
 [[pommerenke_1961_metric_properties_complex_polynomials/theorem_16|theorem_16]]: The maximum of the ordered product of the distances among n points of
 diameter at most 2 is at most 2^{4(n-1)} n^n, from Theorem 15 on convex
-continua of capacity 1; the first general upper bound for Problem 1045,
-with the remark that the hull of a maximal system is nearly a disk.
+continua of capacity 1; the first general upper bound for Problem 13 of
+the 1958 paper, with the remark that the hull of a maximal system is
+nearly a disk.
 
 [[pommerenke_1961_metric_properties_complex_polynomials/theorem_3|theorem_3]]: When the zeros lie in the disk of radius r at most 1, the component of E
 containing 0 has diameter at least 2, more than 1/r, or more than 2 - r^2
 in three ranges of r, in every case at least 2 - r; the affirmative half of
-the answer to Problem 1048, for the closed set.
+the answer to Problem 7 of the 1958 paper, for the closed set.
 
 [[pommerenke_1961_metric_properties_complex_polynomials/theorem_4|theorem_4]]: When the zeros lie in the closed unit disk, E contains a disk of radius
-(2e)^{-1} n^{-2}, so its area is at least pi (2e)^{-2} n^{-4}; the
-polynomial lower bound of Problem 116 and the n^{-2} inradius bound of
-Problem 1039.
+(2e)^{-1} n^{-2}, so its area is at least pi (2e)^{-2} n^{-4}; a weaker
+estimate than the const n^{-1} of Problem 3 of the 1958 paper.
 
 [[pommerenke_1961_metric_properties_complex_polynomials/theorem_9|theorem_9]]: The lemniscate |f(z)| = 1 of a monic polynomial of degree n has length
 less than 74 n^2, the first polynomial upper bound toward the length
-question of Problem 114.
+question of Problem 12a of the 1958 paper.
 
 ***
 
 Ch. Pommerenke, *On metric properties of complex polynomials*, Michigan
 Math. J. **8** (1961), no. 2, 97--115, DOI 10.1307/mmj/1028998561; received
 November 26, 1960 (footnote, p. 97); the author at the University of
-Göttingen (p. 115). Cited as [Po61] on the problem pages. The paper's [2] is
-Erdős, Herzog and Piranian, Metric properties of polynomials (1958), filed
-as
-[[polynomials/erdos_1958_metric_properties_polynomials/_index|erdos_1958_metric_properties_polynomials]];
-its [9] is the author's 1959 note On some problems by Erdős, Herzog and
-Piranian, Michigan Math. J. 6 (1959), 221--225, cited as [Po59] on the
-problem pages and filed as
-[[analysis/pommerenke_1959_some_problems_erdos_herzog_piranian/_index|pommerenke_1959_some_problems_erdos_herzog_piranian]];
+Göttingen (p. 115). The paper's [2] is Erdős, Herzog and Piranian, Metric
+properties of polynomials (1958); its [9] is the author's 1959 note On some
+problems by Erdős, Herzog and Piranian, Michigan Math. J. 6 (1959), 221--225;
 its [11] is the author's On the derivative of a polynomial, Michigan Math.
 J. 6 (1959), 373--375; its [10] and [12] are the author's Math. Ann. papers
 Über die Kapazität ebener Kontinuen (139 (1959/60), 64--75) and Einige Sätze
@@ -111,9 +109,7 @@ here is independently reviewed.
 Throughout, $f(z)=\prod_{\nu=1}^n(z-z_\nu)=z^n+\cdots$ and
 $E=\{|f(z)|\le1\}$, the closed set the paper calls the lemniscate domain
 (p. 97); the open set $\{|f(z)|<1\}$ is written $\mathring E$ where the
-paper distinguishes it (p. 102). Several erdosproblems.com problems (#116, #511,
-#1038, #1039, #1048) are posed for the open set; where the transfer from
-the closed set matters, the result page says so as a filing observation.
+paper distinguishes it (p. 102).
 
 - Introduction and § 1, the diameters of the components of $E$
   (pp. 97--100). The paper "will give (at least partial) answers to some
@@ -359,8 +355,8 @@ the closed set matters, the result page says so as a filing observation.
 
 ## Compiled scope
 
-The paper is compiled at statement depth for the results the citing
-problems consume, each with a result page: Theorem 1 (p. 98), the
+The paper is compiled at statement depth for the following results, each
+with a result page: Theorem 1 (p. 98), the
 $z^n-r^n$ example (p. 98), Theorem 3 (p. 99), Theorem 4 (p. 101), the
 projection example with Theorem 7 (p. 103), Theorem 9 (p. 104), Theorem 10
 (pp. 106--107), Theorem 14 (p. 112) and Theorems 15--16 (pp. 113--114).
@@ -368,83 +364,6 @@ Theorems 2, 5, 6, 8, 11, 12 and 13 and Lemmas 1--6 are recorded above as
 statements read on the page images. The short proofs named in the read
 status were followed; no proof was checked line by line, and nothing here
 is independently reviewed.
-
-**Bears on.** [[../wiki/problems/analysis/E1043/_index|#1043]]: the passage on p. 103,
-"By applying the approximation theorem to the "5-Stern" [10, p. 73] we
-obtain a lemniscate domain with $b>2.386$ (compare [2, Problem 10a])",
-where $b$ is "the minimum of the measures of the projections of $E$", is
-the negative answer to the problem's question (a line onto which
-$\{|f|\le1\}$ projects to measure at most 2): for that polynomial every
-projection has measure above $2.386$. The construction rests on the
-approximation theorem and on the 5-Stern of the author's [10, p. 73], not
-held, and not on the 1959 note [9], which the paper cites only for
-Problem 10b (Theorem 2, p. 98) and for the width and diameter bounds of
-p. 109. Theorem 7 (p. 103) bounds the other side, some projection of any
-capacity-1 set has measure below $3.30$, and Theorem 6 (p. 102) gives
-$d\le4\cdot2^{-1/n}$ for the projection onto any fixed line.
-[[../wiki/problems/analysis/E1045/_index|#1045]]: display (10) on p. 112 is the problem's
-ordered product $\prod_{i\ne j}|z_i-z_j|$ under the same diameter
-constraint, and Theorem 16 (p. 114), "$\Delta_n\le2^{4(n-1)}\cdot n^n$",
-is a general upper bound, from Theorem 15 (p. 113) for points in a convex
-continuum of capacity 1; the remark on pp. 114--115 shows that for large
-$n$ the convex hull of any maximizing configuration is close to a disk.
-The paper does not determine $\Delta_n$ or decide the regular-polygon
-question; the values it records for the conjecture are $n^n$ for even $n$
-and $n^n(\cos\pi/2n)^{-n(n-1)}$ for odd $n$, the even value later refuted
-for every even $n\ge4$ by
-[[danzer_pommerenke_1967_ber_die_diskriminante_von_mengen_gegebenen_durchmessers/_index|Danzer and Pommerenke (1967)]].
-[[../wiki/problems/analysis/E1047/_index|#1047]]: Theorem 14 (p. 112), quoted above,
-the set $E=\{|f(z)|\le1\}$ of $f(z)=z^p(z-a)$ with two components, one of
-which is not convex, answers Grunsky's question, the problem's, in the
-negative with $m=2$ distinct roots at $c=1$ for the closed sublevel set the
-problem uses;
-the counterexample of high degree with a multiple root that
-[[analysis/goodman_1966_convexity_level_curves_polynomial/_index|Goodman (1966)]]
-attributes to the author, before his quartic with simple roots.
-[[../wiki/problems/analysis/E1048/_index|#1048]]: the example on p. 98, $f(z)=z^n-r^n$
-with $1<r<2$, whose $n$ components have common diameter tending to $0$,
-is the negative answer for $1<r<2$ ("The answer is negative for $r>1$"),
-and Theorem 3 (p. 99) with its Remark 3 is the affirmative answer for
-$0<r\le1$ for the closed set, which carries over to the open set for
-$0<r\le1/2$ and is left undecided by the theorem for $1/2<r\le1$; the
-problem is posed for the open set $\{|f|<1\}$ and a strict inequality, and
-the example transfers since the open set's components lie inside the
-closed set's.
-[[../wiki/problems/polynomials/E0114/_index|#114]]: Theorem 9 (p. 104), "$\Lambda<74n^2$"
-for the length of $\{|f(z)|=1\}$, is an upper bound only; the paper records
-that an affirmative answer to Problem 12a of [2], the problem's question,
-"would imply that $\Lambda\le2n+o(n)$", and decides nothing about it.
-[[../wiki/problems/polynomials/E0116/_index|#116]]: Theorem 4 (p. 101), a disk of radius
-$(2e)^{-1}n^{-2}$ inside $E$ when $|z_\nu|\le1$, gives
-$|\{|f|<1\}|\ge\pi(2e)^{-2}n^{-4}$, the polynomial lower bound the problem
-asks for (the open disk of that radius lies in the interior of $E$, which
-is the open set); the paper says nothing about a $(\log n)^{-O(1)}$ bound.
-[[../wiki/problems/polynomials/E0509/_index|#509]]: the paper states no result on covering
-$E$ by disks with radii summing to at most 2. Its connected case is the
-proof of Theorem 10(b) (p. 107): for a connected $E$ with the centroid of
-the zeros at $0$, "$E$ is contained in $|z|\le2$", one disk of radius 2
-about the centroid; Theorem 2 (p. 98) and Theorem 6 (p. 102) bound related
-quantities.
-[[../wiki/problems/analysis/E0511/_index|#511]]: Theorem 1 (p. 98), at least $k$
-components of diameter at least $l$ for every $l<4$ and every $k$, is the
-negative answer to the problem's question (boundedly many components of
-diameter above a fixed $c>1$, independent of the degree), stated by the
-paper as the negative answer to Problems 8 and 9 of [2]; the problem is
-posed for the open set, and the approximation theorem puts the segments in
-the interior of $E$, which is that open set. The 2025 rediscovery is filed
-as
-[[analysis/huang_2025_many_lemniscates_large_diameter/_index|huang_2025_many_lemniscates_large_diameter]].
-[[../wiki/problems/analysis/E1038/_index|#1038]]: the paper states no result on the
-infimum or the supremum of $|\{x:|f(x)|<1\}|$ for real zeros in $[-1,1]$;
-Theorem 5 (p. 101) gives a real segment of length $1/8e^2n^4$ in $E$ for
-real zeros in the wider interval $[-2,2]$, with the printed-constant
-observation above, and the proof of Theorem 10(a) (p. 107) records that
-for zeros in $[-1,1]$ with centroid $0$ both $[-1,0]$ and $[0,1]$ lie in
-$E$ by [2, Theorem 1].
-[[../wiki/problems/polynomials/E1039/_index|#1039]]: Theorem 4 (p. 101) is the bound
-$\rho\ge(2e)^{-1}n^{-2}$ on the problem's $\rho(f)$, introduced (p. 101)
-as "a weaker estimate" than the $\rho\ge\mathrm{const}\cdot n^{-1}$ of
-[2, Problem 3], the problem's question, which the paper leaves open.
 
 **Results.**
 
@@ -478,3 +397,28 @@ as "a weaker estimate" than the $\rho\ge\mathrm{const}\cdot n^{-1}$ of
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result.
+Theorem 15 (p. 113) is an explicit energy bound at finite $n$: for $n$
+points of a convex continuum $K$ of capacity 1 the product of their ordered
+distances is at most $2^{4(n-1)}n^n$, and the proof of Theorem 16 scales it,
+display (12), to $2^{4(n-1)}n^n(\operatorname{cap}K)^{n(n-1)}$ for a convex
+set of any capacity. That is the kind of comparison the adelic capacity
+test of
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/recorded_ideation_kills_corner/_index|the cycle corner's recorded ideation kills]]
+makes, weighing a cycle cell's total energy against the window's
+transfinite diameter. That test is killed at the wall by the saturation
+fixture: its deciding inequality is built from quantities that scale exactly
+across the $3n+c$ family, so any capacity comparison that empties the plus
+cell empties the twin's inhabited cell too, and the entry reopens only when
+integrality filtering enters the deciding inequality. The paper's bounds
+read only distances and capacity, so they supply no such filtering. On the
+tower front,
+[[../wiki/research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_realization/_index|L527's realization-layer door]]
+keeps a retrieval-gated lead to transport adelic Fekete–Szegő with local
+rationality into a carry-capacity height floor; the paper's capacity and
+discriminant estimates are archimedean inputs of that genre, not the
+$p$-adic address constraints the lead's mechanism spends. No lead consumes
+the paper and no verdict changes.

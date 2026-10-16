@@ -58,4 +58,7 @@ doi:10.21136/CPM.1978.108625; the edition read is named on the
 
 ## Bears on
 
-No problem page directly.
+Context only, not a consumed result: the
+[[porubsky_1978_translated_geometric_progressions_covering_systems/_index|source card]]
+ties the paper to the divisibility of $2^n-3^k$ in
+[[../wiki/theory/g0_cycles/_index|the g0_cycles theory area]].

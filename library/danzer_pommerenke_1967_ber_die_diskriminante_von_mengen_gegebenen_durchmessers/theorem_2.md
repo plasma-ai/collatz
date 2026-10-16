@@ -105,7 +105,6 @@ functions of positive real part; Hadamard's determinant inequality.
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E1045/_index|Problem 1045]]: the theorem gives
-  an upper bound for the problem's maximum, $\Delta<n^n\exp(15n^{6/7})$ for
-  all sufficiently large $n$; the paper does not state the threshold. It
-  does not determine the maximum or decide whether a regular polygon attains it.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/recorded_ideation_kills_corner/_index|The adelic-capacity kill at the L526 cycle corner]]:
+  context for the energy side of its comparison, not a consumed result, as the
+  source card says.

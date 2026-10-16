@@ -63,11 +63,3 @@ None; it is a conjecture with a heuristic argument.
 ## Dependencies
 
 None in the corpus.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E1057/_index|Problem 1057]]: since
-  $C(x)\le x$, the conjecture is the problem's assertion $C(x)=x^{1-o(1)}$,
-  and the heuristic's conclusion $\log C(x)/\log x\to1$ is the same
-  assertion. The paper states the conjecture and gives heuristic reasons; it
-  proves nothing towards it.

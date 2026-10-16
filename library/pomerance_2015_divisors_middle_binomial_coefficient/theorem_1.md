@@ -44,7 +44,3 @@ $p=n+k$ does not divide $\binom{2n}{n}$.
 
 Kummer's theorem on carries, derived in Section 3 (p. 637) from Legendre's
 formula.
-
-## Bears on
-
-No problem page of this corpus.

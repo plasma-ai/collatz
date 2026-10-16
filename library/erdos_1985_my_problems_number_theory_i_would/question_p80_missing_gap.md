@@ -24,8 +24,8 @@ As printed, $t$ is not restricted to even values. Read over the positive
 integers, $t=1$ is attained at $n=1$ and no odd $t\ge3$ is ever attained,
 since $d_n$ is even for $n\ge2$; so as printed $r(x)\le3$ for every
 $x\ge1$. The statement is
-meaningful only with $t$ restricted to even integers, which is how the
-problem page states it; the paper does not make that restriction.
+meaningful only with $t$ restricted to even integers; the paper does not make
+that restriction.
 
 **Source.** P. Erdős, On some of my problems in number theory I would most
 like to see solved, Number Theory (Ootacamund, 1984), Lecture Notes in
@@ -43,11 +43,3 @@ None; a conjecture without proof.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/primes/E0853/_index|Problem 853]]: the problem asks
-  whether $r(x)\to\infty$ and whether $r(x)/\log x\to\infty$, with $t$ the
-  smallest even integer; the paper states the second as its expectation and
-  the first as beyond available methods, with $t$ unrestricted as printed.
-  The paper proves neither.

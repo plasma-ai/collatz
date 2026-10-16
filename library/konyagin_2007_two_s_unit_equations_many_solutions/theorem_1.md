@@ -63,5 +63,9 @@ is named on the
 
 ## Bears on
 
-None. The paper's bearing on Problem 126 rests on
-[[konyagin_2007_two_s_unit_equations_many_solutions/theorem_2|Theorem 2]].
+Context for
+[[../wiki/research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|L527's break_ledger_rate door]],
+whose route note cites superpolynomial-in-s lower-bound families for the
+two-term equation, and for the S-unit counting route the
+[[konyagin_2007_two_s_unit_equations_many_solutions/_index|source card]]
+names on the cycle question; no corpus page consumes the theorem.

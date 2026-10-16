@@ -110,4 +110,3 @@ same indexing. The flow theorems remain explicit external inputs.
 **Bears on.** Common-transversal and quota-constrained selection
 arguments. The case of distinct representatives is recorded in
 [[ford_1958_network_flow_systems_representatives/common_sdr|the source corollary]].
-No Erdős problem: the paper states no relation to a numbered Erdős problem.

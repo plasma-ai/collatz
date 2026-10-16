@@ -76,7 +76,12 @@ read is named on the
 
 ## Bears on
 
-No Erdős problem directly. Its form for sums of different sets,
+- [[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle equation]]:
+  remote context only; the
+  [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/_index|source card]]
+  states the tie and its limits.
+
+Within the paper, its form for sums of different sets,
 [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/theorem_5_1|Corollary 5.2]],
 is the input the paper uses for
 [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/theorem_6_3|Theorem 6.3]].

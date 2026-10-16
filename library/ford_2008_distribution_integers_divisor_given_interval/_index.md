@@ -1,14 +1,19 @@
 ---
 name: ford_2008_distribution_integers_divisor_given_interval
+title: "Ford (2008): The distribution of integers with a divisor in a given interval"
 desc: |
   Determines the order of magnitude of the number of integers up to x with a
-  divisor in an interval, and settles conjectures of Erdos and Tenenbaum.
+  divisor in an interval, and settles conjectures of Erdős and Tenenbaum; its
+  barrier bounds for uniform order statistics (Section 11) are a possible
+  technique for the positive-walk survival bounds of the sharp-survival door.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T16:18:49Z
 ---
 
-# ford_2008_distribution_integers_divisor_given_interval
+# Ford (2008): The distribution of integers with a divisor in a given interval
 
 [[_index|..]]
 
@@ -98,48 +103,9 @@ z/y -> infinity; so Erdos's Conjecture 1 is false, Tenenbaum's Conjecture 3 is
 true, and Tenenbaum's Conjecture 2 is true provided
 z >= y + y/(log y)^{log 4 - 1 - b} for a fixed b > 0. The method combines
 uniform order statistics with sieve-style reductions to volume and integral
-estimates. For #859 this is the material
-upper-route source: it pins the order of H(x,y,z) and of epsilon(y,cy), and with
-y = t/(log t)^2 and z = t, the case 2y <= z <= y^2 of Theorem 1 (v) gives the
-integers with a divisor in (t/(log t)^2, t) density of order (log t)^{-delta}
-(log log t)^{delta - 3/2}. Since Erdos's 1970 split caps the rest of A_t, the n
-with no such divisor, at density 2/log t through (32), this bounds d_t from
-above by that order only; the paper never estimates d_t itself and gives no
-lower bound, so it leaves the conjectured clean power-of-log asymptotic open.
-For #450 Corollary 2 supplies the order of the density of integers with a
-divisor in (n,2n], the fraction the problem's every-x reading is compared
-with; Theorem 2 gives the matching count only in intervals (x - Delta, x] with
-Delta >= x/log^{10} z, which grow with x, so it does not bound the window
-length the problem asks about. For #446, Corollary 2 at c = 2 gives the order of the density
-of the integers with a divisor in (n,2n], and Corollary 7 with r = 1 and lambda
-= 2 refutes Erdos's expectation delta_1(n) = o(delta(n)), which the paper states
-as Conjecture 1. For #896, Corollary 3 bounds the number of distinct entries of
-the N x N multiplication table, and so the maximum of F(A,B), by N^2/((log
-N)^delta (log log N)^{3/2}) up to a constant. Theorem 4, with Corollary 2, is the
-estimate for integers with exactly one divisor in (y,2y] that the accepted
-lower-bound construction for #896 cites, and the input Cambie's Claim 4 cites
-for the local maxima of delta_1(n,m) in #692. Corollary 5, (1/x) sum_{n<=x}
-tau^+(n) of order (log x)^{1-delta}/(log log x)^{3/2} for x >= 3, answers the
-companion estimate that [[../wiki/problems/divisors/E0448/_index|#448]]
-mentions, not the question #448 states.
+estimates.
 
 Source: <https://arxiv.org/abs/math/0401223>.
-
-**Bears on.** [[../wiki/problems/divisors/E0446/_index|#446]]: Corollary 2
-gives the order of delta(n), and Corollary 7 with r = 1 and lambda = 2
-refutes delta_1(n) = o(delta(n)).
-[[../wiki/problems/divisors/E0448/_index|#448]]: Corollary 5 gives the order
-of the companion sum of tau^+(n), not the question the problem states.
-[[../wiki/problems/divisors/E0450/_index|#450]]: Corollary 2 gives the order
-of the density the problem's every-x reading is compared with.
-[[../wiki/problems/divisors/E0692/_index|#692]]: Theorem 4 is an input that
-Cambie's Claim 4 cites.
-[[../wiki/problems/divisors/E0859/_index|#859]]: Theorem 1 (v) gives the order of the
-density of integers with a divisor in (t/(log t)^2, t]; the paper never
-estimates d_t.
-[[../wiki/problems/integer_sequences/E0896/_index|#896]]: Corollary 3 gives
-the upper bound for the maximum of F(A,B); Corollary 2 and Theorem 4 are the
-estimates the lower-bound construction cites.
 
 **Results.** Labels and pages are those of the Annals print.
 
@@ -163,3 +129,29 @@ estimates the lower-bound construction cites.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result. Section 11 of the
+paper, read in a text conversion of the print and not checked against the
+page images, estimates $Q_k(u,v)$, the probability that the order statistics
+$\xi_1\le\cdots\le\xi_k$ of $k$ independent uniform variables on $[0,1]$
+satisfy $\xi_i\ge(i-u)/v$ for every $i$. Lemma 11.1 bounds it above by a
+constant times $(u+1)(w+1)^2/k$, uniformly in $k$ and in the margins $u$ and
+$w$ at the two ends of the barrier, and below by $(u-1/2)/(k+1/2)$ when
+$v=k+1-u$ and $1\le u\le k$. The paper's heuristic (§1.5) compares the
+counting problem to a walk with mean-zero steps that stays to the right of
+the origin for $k$ steps, says that Section 11 estimates this probability,
+and says that the probability, about $1/k\lesssim1/\log\log y$ at $z=2y$,
+accounts for the gap between Tenenbaum's earlier upper bounds and Theorem 1,
+whose case $2y\le z\le y^2$ carries the factor $(\log(2/u))^{-3/2}$. The
+[[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/positive_walk_toolkit|direct positive-walk proof]]
+of the
+[[../wiki/research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival door]]
+proves a ballot bound of the same kind, $M(1+y)n^{-3/2}$ for the probability
+that a centred walk of Bernoulli letters stays positive and ends at height
+$y$, a direct route to the $k^{-3/2}$ survival law of the
+[[../wiki/research/frontiers|sharp prefix survival frontier]]. Lemma 11.1 is
+a continuous, order-statistics form of such a bound with both end margins
+explicit; it gives no local endpoint law and says nothing about the lattice
+walk of Collatz parity words.

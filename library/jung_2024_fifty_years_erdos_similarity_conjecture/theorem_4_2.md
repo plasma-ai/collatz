@@ -68,11 +68,3 @@ contains no nontrivial affine copy of $K$.
 Lemma 4.1 (the containment lemma, p. 14), from Y. Jung and C.-K. Lai,
 *Interior of certain sums and continuous images of very thin Cantor sets*
 (2024), and the Baire category theorem.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E0120/_index|Problem 120]]: the topological
-  analogue only, with dense $G_\delta$ sets in place of sets of positive
-  measure. A dense $G_\delta$ set can be null, and the survey notes that the
-  construction gives no measure statement (p. 15), so the theorem says nothing
-  about Problem 120 directly.

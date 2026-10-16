@@ -61,12 +61,10 @@ sketch, not a full proof.
 the paper takes from Evertse and Győry (reference [2], Thm. 4.2.1), and
 Proposition 2.2 (p. 4), on elements of small height in ideals.
 
-**Bears on.** No Erdős problem is linked to this result here. It is the
-criterion behind
+**Bears on.** It is the criterion behind
 [[cuevas_barrientos_2025_greatest_prime_factor_polynomial_values_subexponential_szpiro_families/theorem_1_1|Theorem 1.1]],
 and through it
-[[cuevas_barrientos_2025_greatest_prime_factor_polynomial_values_subexponential_szpiro_families/theorem_1_3|Theorem 1.3]],
-which bears on Problem 976.
+[[cuevas_barrientos_2025_greatest_prime_factor_polynomial_values_subexponential_szpiro_families/theorem_1_3|Theorem 1.3]].
 
 **Living verification.** Needs review. The arXiv v3 PDF named above was
 read on pp. 3--7 for this record. The statement comparison covers the

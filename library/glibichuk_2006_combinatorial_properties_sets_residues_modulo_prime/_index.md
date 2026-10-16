@@ -1,14 +1,20 @@
 ---
 name: glibichuk_2006_combinatorial_properties_sets_residues_modulo_prime
+title: "Glibichuk (2006): Combinatorial properties of sets of residues modulo a prime and the Erdős–Graham problem"
 desc: |
   Shows every residue mod a large prime is a sum of the inverses of
-  8([1/eps+1/2]+1)^2 distinct positive integers at most p^eps.
+  8([1/eps+1/2]+1)^2 distinct positive integers at most p^eps, from
+  sum-product theorems in Z_p (8AB = Z_p when |A||B| > p and B is symmetric
+  or antisymmetric). Context for the Bourgain-Glibichuk-Konyagin
+  exponential sums over small multiplicative subgroups.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T15:28:38Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# glibichuk_2006_combinatorial_properties_sets_residues_modulo_prime
+# Glibichuk (2006): Combinatorial properties of sets of residues modulo a prime and the Erdős–Graham problem
 
 [[_index|..]]
 
@@ -31,8 +37,8 @@ of Theorem 1 for symmetric sets.
 [[glibichuk_2006_combinatorial_properties_sets_residues_modulo_prime/theorem_3|theorem_3]]: Glibichuk's 2006 theorem that for every epsilon > 0, every sufficiently
 large prime p and every residue a modulo p there are pairwise distinct
 positive integers x_1, ..., x_N at most p^epsilon, N = 8([1/epsilon+1/2]+1)^2,
-whose inverses modulo p sum to a; the bound of order epsilon^{-2} for
-Problem 1180, improving Shparlinski's epsilon^{-3}.
+whose inverses modulo p sum to a; a bound of order epsilon^{-2} on the
+number of summands, improving Shparlinski's epsilon^{-3}.
 
 ***
 
@@ -60,9 +66,7 @@ from these two sum-product statements together with the technique of
 Karatsuba's papers [4] and [6] (p. 385); its proof in Section 3 starts from
 Lemma 4 (p. 391: for m > 8([1/eps + 1/2] + 1)^2 and large p, every residue
 is a sum of m inverses of integers in [1, p^eps], repetition allowed), whose
-proof applies Theorem 1 (p. 393). This is the source for Problem 1180, the
-Erdos-Graham question on representing residues as short sums of inverses of
-small integers.
+proof applies Theorem 1 (p. 393).
 
 Source: <https://www.mathnet.ru/eng/mzm2708>.
 
@@ -79,14 +83,13 @@ sufficiently large prime $p$ and every integer $c$ some $k\le k(\varepsilon)$
 pairwise distinct integers $1\le x_i\le p^\varepsilon$ satisfy
 $\sum_{i\le k}x_i^{-1}\equiv c\pmod p$ (1), and attributes to Croot [2] (*On
 some questions of Erdős and Graham about Egyptian fractions*, Mathematika 46
-(1999), 359--372, filed as
-[[unit_fractions/crootiii_1999_questions_erdos_graham_about_egyptian_fractions/_index|crootiii_1999_questions_erdos_graham_about_egyptian_fractions]])
-the choice of $k\le\log^{3+o(1)}p$ pairwise distinct numbers in
-$[1,p^\varepsilon]$ satisfying (1); to Shparlinski [3] (printed "Sparlinski";
-Arch. Math. 78 (2002), 445--448) the bound $k=4\varepsilon^{-3}+O(\varepsilon^{-2})$
-for every $\varepsilon>0$ and sufficiently large $p$, from Karatsuba's
-trigonometric-sum estimates [4]--[6]; and to Croot [7] (*Reciprocal power
-sums modulio [sic] a prime*, e-print math.NT/0403360, 2004, the paper filed as
+(1999), 359--372) the choice of $k\le\log^{3+o(1)}p$ pairwise distinct
+numbers in $[1,p^\varepsilon]$ satisfying (1); to Shparlinski [3] (printed
+"Sparlinski"; Arch. Math. 78 (2002), 445--448) the bound
+$k=4\varepsilon^{-3}+O(\varepsilon^{-2})$ for every $\varepsilon>0$ and
+sufficiently large $p$, from Karatsuba's trigonometric-sum estimates
+[4]--[6]; and to Croot [7] (*Reciprocal power sums modulio [sic] a prime*,
+e-print math.NT/0403360, 2004, the paper filed as
 [[croot_2004_sums_reciprocal_powers_modulo_prime/_index|croot_2004_sums_reciprocal_powers_modulo_prime]])
 the existence, for every $\varepsilon\in(0,1]$ and every power $k\ge1$, of
 $N=N(k,\varepsilon)$ with positive integers $x_1,\ldots,x_N\le p^\varepsilon$
@@ -111,17 +114,6 @@ read clause by clause on the page images; the proofs (Sections 2--3, pp.
 386--394) were read for structure only and not checked. Nothing here is
 independently reviewed.
 
-**Bears on.** [[../wiki/problems/number_theory/E1180/_index|#1180]] (Theorem 3, printed
-p. 385, PDF p. 2, page image: for every $\varepsilon>0$, every sufficiently
-large prime $p$ and every residue $a$, pairwise distinct positive integers
-$x_1,\ldots,x_N\le p^\varepsilon$ with $N=8([1/\varepsilon+1/2]+1)^2$ and
-$a\equiv x_1^{-1}+\cdots+x_N^{-1}\pmod p$, erdosproblems.com's
-$C_\varepsilon\ll\varepsilon^{-2}$ for $p$ large in terms of $\varepsilon$;
-Lemma 4, p. 391, page image: for each integer $m>8([1/\varepsilon+1/2]+1)^2$ and
-$p$ large in terms of $\varepsilon$, every residue is a sum of $m$ inverses of
-integers in $[1,p^\varepsilon]$, repetition allowed, as the problem's wording
-allows; the introduction's attributions to Croot and Shparlinski)
-
 **Results.**
 
 - Theorem 1 (p. 385): If A, B are subsets of Z_p with B antisymmetric (B
@@ -142,3 +134,24 @@ allows; the introduction's attributions to Croot and Shparlinski)
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: context and a possible technique for the
+[[number_theory_exponential_sums|exponential-sums shelf]], not a consumed
+result. Theorems 1 and 2 are sum-product statements in $\mathbb Z_p$, proved
+with the technique of Bourgain, Katz and Tao, of the kind that
+[[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain–Glibichuk–Konyagin (2006)]]
+turn into exponential-sum bounds over multiplicative subgroups of order at
+least $p^\delta$, carded with
+[[kowalski_2024_exponential_sums_small_subgroups/_index|Kowalski's expository account (2024)]].
+Those cards name that cancellation technology as prospective for the
+incomplete orbit sums of
+[[../wiki/theory/g0_cycles/L84_shift_twisted_symmetrization_identities/_index|L84]],
+with the fit gap they state. The library holds no text of the
+Bourgain–Glibichuk–Konyagin paper, so which of these statements it uses is
+not checked here. This paper proves no exponential-sum bound over a subgroup;
+its nearest statement, Corollary 4 ($8H=\mathbb Z_p$ for a subgroup $H$ of
+$\mathbb Z_p^*$ with $|H|>\sqrt p$), is recorded on the Theorem 2 page and not
+checked. Its proofs were read for structure only, and no claim or lead cites
+it.

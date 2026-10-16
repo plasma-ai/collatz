@@ -99,7 +99,3 @@ and
 suffice for the exact plane result, so its proof has no dependency
 on these later geometric claims. The separate 1970 paper is not
 included or proof-reviewed as part of this source.
-
-**Bears on.** [[../wiki/problems/analysis/E0498/_index|Problem 498]], as surrounding
-historical source context; the proved plane application is stated
-separately with its exact norm and disc conventions.

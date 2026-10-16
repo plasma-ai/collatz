@@ -75,8 +75,6 @@ None stated on the page.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0480/_index|Problem 480]], through
-  Theorem 1 only: the announcement does not derive Theorem 1 from Theorem 3; the
-  1984 chapter proves its Theorem 1 as a corollary of Theorem 3 (p. 211
-  there). Theorem 3 itself is a statement about finite permutations, not
-  about the problem's sequences.
+- [[../wiki/theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188]]:
+  context only; the extremal permutations order the golden rotation
+  $\{k\tau\}$, while L188 reads the rotation by $\log_23$.

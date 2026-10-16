@@ -62,9 +62,3 @@ None on the page; the proofs are in the papers of [15].
 
 The results of Jutila, Ramachandra and Shorey as attested; Tijdeman's
 earlier bounds are named without a reference.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0961/_index|Problem 961]]: the record upper bound
-  for $f(k)$ and Erdős's expectation of the true order, quoted second-hand
-  since the underlying papers are not held.

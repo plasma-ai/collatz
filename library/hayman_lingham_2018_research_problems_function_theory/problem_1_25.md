@@ -50,20 +50,11 @@ The book proves nothing; it poses and reports.
 
 ## Proof pointer
 
-None; a problem. The two papers the update credits are on the
-[[analysis/goldberg_1978_counting_functions_sequences_points_entire_functions/_index|Gol'dberg card]]
-and the
-[[analysis/toppila_1976_counting_function_values_meromorphic_function/_index|Toppila card]].
+None; a problem. The two papers the update credits are Gol'dberg (1978),
+*Counting functions of sequences of a-points for entire functions*, and
+Toppila (1976), *On the counting function for the a-values of a meromorphic
+function*, both cited above.
 
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E1116/_index|Problem 1116]]: the problem's
-  wording follows Problem 1.25, which it cites from Hayman's 1974 list;
-  erdosproblems.com asks only for the limsup condition, which by the book's
-  remark is equivalent to the pair. The book counts roots in $|z|\le r$,
-  erdosproblems.com in $|z|<r$. Update 1.25 credits entire examples to Gol'dberg
-  and Toppila and a meromorphic one to Toppila.

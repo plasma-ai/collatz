@@ -1,7 +1,14 @@
 ---
 name: browning_2013_incomplete_kloosterman_sums
 title: "Browning and Haynes (2013): Incomplete Kloosterman sums"
-desc: "Interval criteria for multiplicative inverses, using the 2012 arXiv version."
+desc: |
+  Among J pairs of intervals of lengths H and K in (0, p), the first ones
+  disjoint, one holds an inverse pair xy = 1 mod p once
+  J >> p^3 log^4 p/(H^2K^2), from a mean value bound for incomplete
+  Kloosterman sums over disjoint intervals. A possible technique beside the
+  residue-window counts modulo p of the exponential-sums shelf.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-06T05:08:26Z
 updated: 2026-10-08T14:33:26Z
@@ -68,13 +75,6 @@ page records that the Corollary follows from Theorem 1 only with suitable
 constant factors in its thresholds; both are observations of those pages,
 not of the paper.
 
-**Bears on.** [[../wiki/problems/diophantine_problems/E0445/_index|#445]]:
-the $J=1$ case of Theorem 1 is the two-interval criterion from which the
-problem page deduces, by a short reduction stated there, an inverse pair in
-every interval $(n,n+p^c)$ for each fixed $c>3/4$ and all large $p$; the
-criterion gives nothing at $c=3/4$ or below. Theorem 2 and the Corollary
-bear on the problem only through Theorem 1.
-
 **Results.**
 [[browning_2013_incomplete_kloosterman_sums/theorem_1|Theorem 1]],
 [[browning_2013_incomplete_kloosterman_sums/theorem_2|Theorem 2]]
@@ -86,3 +86,23 @@ distribution license (arXiv:1204.6374), every other right reserved.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, as a possible technique. The
+[[number_theory_exponential_sums|exponential-sums shelf]] holds the corpus's
+counts of residues in a window:
+[[korobov_1972_sbornik/_index|Korobov (1972)]] and
+[[shparlinski_2014_exponential_functions_prime_power/_index|Shparlinski (2014)]]
+count the exponents $x$ with $aq^x$ in a residue window modulo a prime power,
+and [[garaev_2018_steklov/_index|Garaev (2018)]] counts the elements of a
+coset of a subgroup of $\mathbb F_p^*$ in an interval, the count that
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|L568's dlog_avoidance_count lead]]
+names. Browning and Haynes count a different object, pairs $x,y$ from two
+intervals with $xy\equiv1\pmod p$, through incomplete Kloosterman sums: Weil's
+bound for the complete sums and Heath-Brown's mean-value method over disjoint
+intervals give Theorem 2, and Theorem 1 follows from it by orthogonality and
+Cauchy's inequality. That method is what the paper could offer an interval
+count modulo a prime. It proves nothing about powers of 2 or 3, about
+multiplicative subgroups, or about prime-power or composite moduli, and no
+claim or lead of the corpus consumes it.

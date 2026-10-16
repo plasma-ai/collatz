@@ -72,13 +72,3 @@ conjectures as wholes, without sizes (p. 2).
 [[hicks_2019_distinct_partial_sums_cyclic_groups_polynomial/theorem_2_2|Theorem 2.2]];
 the implication of Archdeacon, Dinitz, Mattern and Stinson, J. Combin. Math.
 Combin. Comput. 98 (2016), 327--342 (the paper's [8]).
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0475/_index|Problem 475]]: for
-  $n=p$ prime, Conjecture 1.2 is the problem's statement (all partial sums
-  $a_1+\cdots+a_m$, $1\le m\le t$, distinct), so Theorem 2.3 answers the
-  problem for every set of size $t\le10$ and every prime $p$. Costa and
-  Pellegrini's
-  [[additive_combinatorics/costa_2020_new_results_about_conjecture_brian_alspach/proposition_4_2|Proposition 4.2]]
-  covers $t\le12$, which contains this range.

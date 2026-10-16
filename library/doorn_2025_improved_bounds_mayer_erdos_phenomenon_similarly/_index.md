@@ -1,19 +1,25 @@
 ---
 name: doorn_2025_improved_bounds_mayer_erdos_phenomenon_similarly
+title: "Van Doorn (2025): Improved bounds for the Mayer-Erdős phenomenon on similarly ordered Farey fractions"
 desc: |
-  Sharpens the bounds on f(n), the largest index distance within which every
-  two Farey fractions of order n are similarly ordered.
+  For f(n), the largest index distance within which every two Farey
+  fractions of order n are similarly ordered, proves
+  (1/12 - o(1)) n <= f(n) <= floor(n/4) + d, d = 1, 2, 2, 4 by n mod 4.
+  Weak Farey-sequence context for the Farey-adjacent Christoffel words of
+  L411 and the Farey-interval approximation of log2(3).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T15:25:14Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# doorn_2025_improved_bounds_mayer_erdos_phenomenon_similarly
+# Van Doorn (2025): Improved bounds for the Mayer-Erdős phenomenon on similarly ordered Farey fractions
 
 [[_index|..]]
 
-[[doorn_2025_improved_bounds_mayer_erdos_phenomenon_similarly/lemma_2|lemma_2]]: Van Doorn's 2025 lemma behind the paper's lower bound for Problem 1005: two
-Farey fractions of order n that enclose a Farey fraction a/b are
+[[doorn_2025_improved_bounds_mayer_erdos_phenomenon_similarly/lemma_2|lemma_2]]: Van Doorn's 2025 lemma behind the paper's lower bound: two Farey
+fractions of order n that enclose a Farey fraction a/b are
 similarly ordered whenever their index distance is at most
 (n + b + 1)/(2b).
 
@@ -22,21 +28,20 @@ ordered Farey fractions of order n: f(n) is at most floor(n/4) + d with d =
 1, 2, 2, 4 according to n modulo 4, by explicit badly ordered pairs around
 1/2; conjectured to be exact for all n >= 92 and checked up to 5000.
 
-[[doorn_2025_improved_bounds_mayer_erdos_phenomenon_similarly/theorem_2|theorem_2]]: Van Doorn's 2025 lower bound for Problem 1005: two Farey fractions of order
-n at index distance at most (n/12)(1 - 4 n^{-1/3}) are similarly ordered,
+[[doorn_2025_improved_bounds_mayer_erdos_phenomenon_similarly/theorem_2|theorem_2]]: Van Doorn's 2025 lower bound: two Farey fractions of order n at index
+distance at most (n/12)(1 - 4 n^{-1/3}) are similarly ordered,
 so f(n) is at least (1/12 - o(1)) n; an optimization of Erdős's 1943
 argument, improving the constants 1/400 (Erdős) and 1/480 (Zaharescu).
 
-[[doorn_2025_improved_bounds_mayer_erdos_phenomenon_similarly/theorem_3|theorem_3]]: Van Doorn's 2025 local-density form of the paper's lower bound for
-Problem 1005: two Farey fractions of order n that differ by x/n either
+[[doorn_2025_improved_bounds_mayer_erdos_phenomenon_similarly/theorem_3|theorem_3]]: Van Doorn's 2025 local-density form of the paper's lower bound: two
+Farey fractions of order n that differ by x/n either
 enclose a Farey fraction of denominator below 6/x or are more than
 nx(1/12 - o(1)) places apart in the sequence.
 
 ***
 
 Wouter van Doorn, *Improved bounds for the Mayer-Erdős phenomenon on
-similarly ordered Farey fractions*, arXiv:2509.00121 (2025). The
-erdosproblems.com key vD25b.
+similarly ordered Farey fractions*, arXiv:2509.00121 (2025).
 
 The copy read for this card
 is arXiv:2509.00121v1 (28 August 2025), 9 pages with a text layer whose plus
@@ -71,9 +76,9 @@ $f(n)\ge\lfloor(n/12)(1-4/n^{1/3})\rfloor=(1/12-o(1))n$, improving Erdős's
 constant $1/400$ and Zaharescu's $1/480$ (the paper's account: Zaharescu
 generalized to arbitrary linear forms with $c=1/480$, and Meng and Zaharescu
 to several variables). The paper reports no earlier improvement on Erdős's
-constant that its author was aware of; erdosproblems.com's account of Problem
-1005 now rests on a 2026 preprint that claims the matching lower bound
-$(1/4-o(1))n$.
+constant that its author was aware of; a 2026 preprint,
+[[cipollini_2026_optimality_van_doorn_upper_bound_mayer_erdos_farey/_index|Cipollini (2026)]],
+claims the matching lower bound $(1/4-o(1))n$.
 
 ## Contents
 
@@ -112,19 +117,6 @@ as statements with proof pointers; the computation behind the Conjecture
 was not rerun; no step of the proofs was checked and nothing here is
 independently reviewed.
 
-**Bears on.** [[../wiki/problems/number_theory/E1005/_index|#1005]]: the same function
-$f(n)$ as the problem's; Theorem 1 is the upper bound
-$f(n)\le\lfloor n/4\rfloor+d$ erdosproblems.com prints as $f(n)\le n/4+O(1)$,
-and Theorem 2 is the lower bound $(1/12-o(1))n$ erdosproblems.com prints; the
-Conjecture that the upper bound is exact for $n\ge92$ is the statement the 2026
-preprints address (asymptotically, and then exactly). Lemma 2 and Theorem 3
-are not bounds on $f(n)$: Lemma 2 gives similar ordering for pairs
-enclosing a Farey fraction $a/b$ when $l-k\le(n+b+1)/(2b)$ and is a step in
-the proof of Theorem 2, and Theorem 3 is the general form, in terms of the
-gap $x/n$, of what that proof gives; neither improves the bound of
-Theorem 2. Theorems 1 and 2 are bounds on the problem's $f(n)$
-that the paper proves; the Conjecture is stated there, not proved.
-
 **Results.**
 
 - [[doorn_2025_improved_bounds_mayer_erdos_phenomenon_similarly/theorem_1|Theorem 1]]:
@@ -148,3 +140,22 @@ that the paper proves; the Conjecture is stated there, not proved.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Weak context only, not a consumed result. The open cycle
+statement
+[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]]
+(Conjecture TP) ranges over Farey-adjacent pairs of lower Christoffel words,
+of slopes $p_1/q_1$ and $p_2/q_2$ with $|p_1q_2-p_2q_1|=1$, and
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/_index|the center_gate_descent_transfer route]]
+draws its conductor asymptotics along the convergents of $\log_23$ from the
+Farey-interval bound. This paper's tools are Farey facts of the same kind:
+the criterion $bc-ad=1$ with $\max(b,d)\le n<b+d$ for consecutive Farey
+fractions, the arithmetic progressions of numerators and denominators of the
+Farey fractions next to a fraction $a/b$ that Lemma 2 uses, and Dress's
+discrepancy bound (Lemma 4). It bounds the index distance $f(n)$ within
+which Farey fractions of order $n$ are similarly ordered, improving the
+constant of [[erdos_1943_note_farey_series/_index|Erdős (1943)]], and says
+nothing about Christoffel words, the integers $\rho_c(w)$ and $D(w)$ of
+L411, or the rational approximations of $\log_23$.

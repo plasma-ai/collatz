@@ -30,8 +30,7 @@ So a natural number $n\ge6$ in $[p_{k-1},p_k)$ never has $n!+1$ composed only
 of the primes $p_k$ and $p_{k+1}$. The paper does not list the solutions with
 $n\le5$; they are $n=2,3,4,5$ ($3=p_2$, $7=p_4$, $25=p_3^2$, $121=p_5^2$), and
 $n=1$ too ($2=p_1$) once $p_0=1$ is read into the range $p_0\le n<p_1$ (a
-check made here, with the convention the problem's claim page adopts). Each
-of them has $ab=0$.
+check made here). Each of them has $ab=0$.
 
 **Source.** F. Luca, *On a conjecture of Erdős and Stewart*, Math. Comp. 70
 (2001), no. 234, 893--896, DOI 10.1090/S0025-5718-00-01178-9; the Theorem on
@@ -90,9 +89,8 @@ Not reconstructed here.
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E1058/_index|Problem 1058]]: the
-  problem asks whether only finitely many $n\in[p_{k-1},p_k)$ have $n!+1$
-  divisible by no primes other than $p_k$ and $p_{k+1}$. Such $n$ are exactly
-  the solutions of (1), so the Theorem puts all of them at $n\le5$ and the
-  answer is yes. The problem's claim page for this paper records how the
-  corpus uses it.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/mixed_exponent_prime_frontier/_index|L526's mixed_exponent_prime_frontier route]]:
+  context only; the proof's Section 3 is a worked use of a $p$-adic
+  two-logarithm cap of the kind the route composes, at the prime $2$ and not
+  at the pair $(2,3)$, as the
+  [[luca_2001_conjecture_erdos_stewart/_index|source card]] says.

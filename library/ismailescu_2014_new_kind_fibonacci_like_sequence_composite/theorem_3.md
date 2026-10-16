@@ -86,10 +86,6 @@ credited to condition (b), where condition (c) is meant.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0276/_index|Problem 276]]: Theorem 3
-  gives a coprime Fibonacci-like sequence all of whose terms are composite,
-  the problem's first condition. The problem's second condition, that no
-  integer has a common factor with every term, holds exactly when no finite
-  set of primes covers the sequence, that is, when the least prime factor
-  of $x_n$ is unbounded. The paper does not prove this; it supports it
-  only by the computation described above.
+Context for the cycle question's prime-divisor obstructions, as the
+[[ismailescu_2014_new_kind_fibonacci_like_sequence_composite/_index|source card]]
+states; no claim or lead consumes it.

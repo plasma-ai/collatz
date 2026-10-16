@@ -1,17 +1,20 @@
 ---
 name: conjectures_io_2026_lean_solutions_erdos_problems
-title: "Conjectures.io: sixteen Lean solutions of Erdős problems, replayed"
+title: "Conjectures.io (2026): sixteen Lean solutions of Erdős problems, replayed"
 desc: |
-  Records sixteen Conjectures.io Lean solution files by URL and SHA-256, held
-  under reserved terms and so not in the library, and keeps the kernel replay
-  of each on the repository's pinned toolchain on which fifteen claim pages
-  rest their acceptance.
+  Records sixteen Conjectures.io Lean solution files by URL and SHA-256 and
+  keeps the kernel replay of each on the repository's pinned toolchain. One,
+  a covering-congruence proof built on the periods of 2^n modulo the moduli
+  of the cover, is context for representations by powers of 2, the L527
+  covering-congruence lanes and the corpus's Lean work.
+tags: []
+sources: []
 license: reserved
 created: 2026-10-14T02:00:00Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# Conjectures.io: sixteen Lean solutions of Erdős problems, replayed
+# Conjectures.io (2026): sixteen Lean solutions of Erdős problems, replayed
 
 [[_index|..]]
 
@@ -27,14 +30,8 @@ the files out of the library.
 
 Conjectures.io publishes Erdős problems as Lean tasks, each pinned to a
 formal-conjectures statement, and pays for kernel-checked solutions that pass
-its review. Under the rule in `docs/verification.md` ("Review and
-acceptance"), a Conjectures.io certification is reported, not counted: the
-acceptance of such a proof rests on this repository's own rebuild of the file
-on its pinned toolchain, a kernel replay from an empty environment, and a check
-of the target against the problem's Statement or the claim's result. This card
-records the sixteen solution files behind fifteen claim pages, on Problems 10,
-14 (two files), 18, 96, 108, 196, 272, 354, 416, 579, 653, 859, 944, 1057 and
-1062, and keeps their replays.
+its review. This card records sixteen solution files, listed in the source
+record, and keeps their replays.
 
 **The files.** Each solution is one Lean source file served by Conjectures.io
 at `https://conjectures.io/results/<record id>/solution/download`. The
@@ -53,5 +50,25 @@ driver, the formal-conjectures ports to the pinned toolchain and one dated
 receipt per record. All sixteen replays passed.
 
 **Read status.** The files were rebuilt and replayed in the kernel, not read
-as proofs. Each receipt's statement check compares the replayed target with
-the Statement or the claim's result; nothing else in a file was reviewed.
+as proofs. Each receipt's statement check reads what the replayed target
+states; nothing else in a file was reviewed.
+
+## Bears on
+
+**Bears on.** One record only: `244ff2d0`, the Grechuk variant in the source
+record, whose replayed target states that infinitely many even numbers are
+not a prime plus at most three powers of 2. The file proves it by a covering
+system on the exponent: every residue modulo 720 lies in one of 28 classes
+n = r (mod m), each paired with an integer q > 1 for which 2^m = 1 (mod q),
+so that 2^n is periodic modulo q (its lemmas `two_pow_mod_period`,
+`cover_system` and the `CoverCert` certificates). That makes it context for the corpus's
+representations by powers of 2 and for its covering-congruence lanes: the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/odd_frame_periodic_relaxation/_index|odd-frame periodic relaxation lead]],
+which carries relaxations of covering systems at odd moduli, and the
+literature sweep of the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|pair rigidity saturation route]],
+which has covering congruences among its lanes. As a Lean file replayed in
+the kernel on the repository's pinned toolchain, it is also a worked example
+for the corpus's Lean work. The file was replayed, not read as a proof, and
+no corpus page consumes it. The other fifteen records have no tie to the
+corpus.

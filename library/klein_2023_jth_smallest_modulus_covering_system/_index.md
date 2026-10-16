@@ -1,8 +1,14 @@
 ---
 name: klein_2023_jth_smallest_modulus_covering_system
+title: "Klein, Koukoulopoulos and Lemieux (2023): On the j-th smallest modulus of a covering system with distinct moduli"
 desc: |
-  Bounds the j-th modulus of every minimal distinct covering system through a
-  bounded-multiplicity distortion argument.
+  Every minimal covering system with distinct moduli has j-th smallest
+  modulus at most exp(C j^2/log(j+1)), deduced from a bound on the least
+  modulus of a covering of multiplicity s (the most classes sharing one
+  modulus); explicit minimal covers reach 3*2^(j-3). A possible technique
+  source for the non-lift congruence-cover route of L568.
+tags: []
+sources: []
 license:
   klein_2023_jth_smallest_modulus_covering_system.pdf: reserved
   klein_2023_jth_smallest_modulus_covering_system_author_2023_06_26.pdf: unstated
@@ -10,7 +16,7 @@ created: 2026-09-05T09:58:25Z
 updated: 2026-10-08T14:42:02Z
 ---
 
-# klein_2023_jth_smallest_modulus_covering_system
+# Klein, Koukoulopoulos and Lemieux (2023): On the j-th smallest modulus of a covering system with distinct moduli
 
 [[_index|..]]
 
@@ -73,6 +79,9 @@ arXiv v2. The author publication list identifies the 2024 journal citation and
 DOI. The publisher-typeset journal PDF was not acquired, so no byte or
 pagination equivalence with that edition is claimed.
 
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
+
 ## Complete proof chain
 
 - [[klein_2023_jth_smallest_modulus_covering_system/definitions|Definitions]]
@@ -129,8 +138,7 @@ The reconstruction makes the following source-level details explicit.
 These are compilation repairs, not author-issued errata. They do not change
 any theorem statement. The source gives no explicit value for its absolute
 constants. In particular, the case $j=1$ does not improve the explicit
-minimum-modulus bound of the earlier density paper. Nor does the rank bound
-estimate the counting function in Problem 1188.
+minimum-modulus bound of the earlier density paper.
 
 The introduction also attributes the earlier bounds $10^{16}$ to Hough,
 $616000$ to Balister--Bollobás--Morris--Sahasrabudhe--Tiba, and $118$ to
@@ -142,20 +150,17 @@ current-status review.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0002/_index|Problem 2]]: Theorem 3 at
-  $s=1$ bounds the least modulus of every covering system with distinct moduli
-  by an absolute constant, and Theorem 1 at $j=1$ does the same for minimal
-  ones; the constant is not specified, so neither gives an explicit bound.
-  Theorem 2 gives, for each $j\ge5$, a minimal distinct cover whose $j$-th
-  smallest modulus is $3\cdot2^{j-3}$, which the paper presents as
-  complementing Theorem 1.
-- [[../wiki/problems/covering_systems/E0275/_index|Problem 275]]: the proof of
-  Claim 2.1 uses the Crittenden--Vanden Eynden theorem, which is the statement
-  of Problem 275, as an input; the paper does not prove it.
-- [[../wiki/problems/covering_systems/E1188/_index|Problem 1188]]: Theorem 1
-  bounds the $j$-th smallest modulus of every minimal covering system with
-  distinct moduli, and Theorem 2 exhibits such systems with $j$ moduli for each
-  $j\ge5$; the paper gives no estimate for the count $F(x)$.
-
-No file of this source is held: no license on record permits its redistribution,
-and the card cites the edition it names above.
+**Bears on.** A possible technique source, not a consumed result. The
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|non-lift congruence-cover route]]
+of [[../wiki/theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]
+licenses anchors by residue classes modulo a certified divisor $m$ of the
+period and poses a rung-uniform cover theorem with bounded design size. Its
+recorded designs use one modulus, so nothing here is needed for them.
+[[klein_2023_jth_smallest_modulus_covering_system/theorem_3|Theorem 3]]
+would price a design that mixes moduli: a covering of $\mathbb Z$ of
+multiplicity $s$, the largest number of its classes sharing one modulus, has
+a modulus at most $\exp(c\log^2(s+1)/\log\log(s+2))$, and the
+[[klein_2023_jth_smallest_modulus_covering_system/lemma_3_1|distortion noncoverage criterion]]
+behind it can certify that a family of classes misses some integer. The
+constants are not explicit, and the paper says nothing about Collatz anchors,
+rungs or windows.

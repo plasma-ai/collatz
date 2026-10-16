@@ -1,16 +1,22 @@
 ---
 name: fan_2025_maximal_order_shifted_prime_divisor_function
+title: "Fan and Pollack (2025): The maximal order of the shifted-prime divisor function"
 desc: |
-  Proves new unconditional and GRH-conditional lower bounds for the maximal
-  order of the shifted-prime divisor function.
+  Proves that omega*(n), the number of primes p with p - 1 dividing n,
+  exceeds exp(0.6736 log 2 log n/log log n) for infinitely many n, and
+  exp((log((1 + sqrt5)/2) + o(1)) log n/log log n) under GRH. By Fermat each
+  such p >= 5 divides gcd(2^n - 1, 3^n - 1): context for the gcd bounds the
+  cycle question cites.
+tags: []
+sources: []
 license:
   fan_2025_maximal_order_shifted_prime_divisor_function.pdf: CC-BY-NC-ND-4.0
   fan_2025_maximal_order_shifted_prime_divisor_function_accepted_author.pdf: unstated
 created: 2026-09-05T08:30:00Z
-updated: 2026-10-08T14:17:34Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# fan_2025_maximal_order_shifted_prime_divisor_function
+# Fan and Pollack (2025): The maximal order of the shifted-prime divisor function
 
 [[_index|..]]
 
@@ -21,7 +27,7 @@ divisors in a narrow logarithmic window.
 the prime-progression estimate under GRH.
 
 [[fan_2025_maximal_order_shifted_prime_divisor_function/h_n_corollary|h_n_corollary]]: Uses Fermat's theorem to transfer the shifted-prime divisor lower bound to
-the coprimality threshold in Problem 820.
+the coprimality threshold H(n).
 
 [[fan_2025_maximal_order_shifted_prime_divisor_function/numerical_optimization|numerical_optimization]]: Proves uniqueness of the unconditional optimizer and certifies the quoted
 decimal constant with exact rational logarithm bounds.
@@ -93,9 +99,7 @@ file, not this accepted form; the term is unstated. The Zenodo record of the
 published file names the Creative Commons Attribution 4.0 International license
 (https://zenodo.org/records/23017984, read 2026-10-07).
 
-This directory is the single canonical home for the source. The proposed
-connection to Problem 345 came from a forum survey rather than this paper
-and is not recorded as a result of the source.
+This directory is the single canonical home for the source.
 
 ## Main result and proof route
 
@@ -147,11 +151,8 @@ $$
 H(n)>\exp\!\left(n^{0.6736\log 2/\log\log n}\right).
 $$
 
-This elementary implication is recorded for
-[[../wiki/problems/integer_sequences/E0820/_index|Problem 820]]. It is not a labeled
-Fan--Pollack result: the underlying connection belongs to the Problem 820
-history in Erdős's 1974 discussion and was pointed out for this new bound in
-van Doorn's July 2026 erdosproblems.com comment.
+This elementary implication is not a labeled Fan--Pollack result: the
+underlying connection belongs to Erdős's 1974 discussion.
 
 ## External-input and coverage boundary
 
@@ -181,16 +182,33 @@ and visually inspected. The result pages provide complete
 source-based reconstructions at the explicit external-input boundaries stated
 above.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0820/_index|Problem 820]]
-(through the
-[[fan_2025_maximal_order_shifted_prime_divisor_function/h_n_corollary|derived $H(n)$ corollary]],
-the unconditional bound of Theorem 1.1 gives
-$H(n)>\exp(n^{0.6736\log2/\log\log n})$ for infinitely many $n$, a lower
-bound of the form the problem's estimate asks for, with the constant
-$0.6736\log2$; it gives no upper bound for $H(n)$ and does not decide whether
-$H(n)=3$ infinitely often).
-
 No file of this source is held. Neither the arXiv edition nor the accepted
 author version is under an open license; the published file's CC BY 4.0
 license is open, but that file is not held. The card cites the edition it names
 above.
+
+## Bears on
+
+**Bears on.** Context for the gcd of $2^n-1$ and $3^n-1$, not a consumed
+result. Two pages on the cycle question cite the Adleman–Pomerance–Rumely
+lower bound for $H_d=\gcd(2^d-1,3^d-1)$:
+[[../wiki/research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier/_index|L372's published-frontier lead]]
+uses it to show that "$H_d=1$ eventually" is false, and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/_index|L526's S-unit ascent route]]
+uses it, as [[levin_2019_gcd_vojta_blowups/_index|Levin (2019)]] recalls it,
+to show that the
+[[bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|Bugeaud–Corvaja–Zannier upper bound]]
+$\log\gcd(a^n-1,b^n-1)<\varepsilon n$ is close to optimal. The paper's
+abstract presents
+[[fan_2025_maximal_order_shifted_prime_divisor_function/theorem_1_1|Theorem 1.1]]
+as an improvement of the Adleman–Pomerance–Rumely bound for $\omega^*(n)$, and
+the step to the gcd is Fermat's little theorem: every prime $p\ge5$ with
+$p-1\mid n$ divides both $2^n-1$ and $3^n-1$, so
+$\log\gcd(2^n-1,3^n-1)\ge(\omega^*(n)-2)\log5$, which exceeds $\omega^*(n)$
+once $\omega^*(n)\ge6$. Along the sequence of Theorem 1.1, therefore,
+$\log\gcd(2^n-1,3^n-1)>\exp(0.6736\log2\,\log n/\log\log n)$ for all large
+members. That reading is made here, not stated in the paper; it gives the
+lower bound the corpus cites an explicit constant for $(a,b)=(2,3)$, stays far
+below the upper bound $\varepsilon n$, and says nothing about the actual
+conductor gcd that L372's CP clause asks about. No claim or lead cites the
+source.

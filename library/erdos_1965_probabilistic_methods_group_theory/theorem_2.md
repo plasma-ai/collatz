@@ -80,15 +80,3 @@ The [[erdos_1965_probabilistic_methods_group_theory/lemma_p130|Lemma]]
 J. Analyse Math. 14 (1965), 127--138, doi:10.1007/BF02806383; the edition
 read is named on the
 [[erdos_1965_probabilistic_methods_group_theory/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/group_theory/E0543/_index|Problem 543]]: with
-  $\delta=1/2$ the theorem gives every element a representation with
-  probability greater than $1/2$ once
-  $k\ge\log_2 N+\log_2\log_2 N+7$, a bound of the form
-  $\log_2N+O(\log\log N)$ where the problem asks whether
-  $\log_2N+o(\log\log N)$ elements suffice. The paper chooses the elements
-  independently with repetition allowed, where the problem takes a random
-  set of size $k$, and it says nothing on whether the $\log\log$ term is
-  needed.

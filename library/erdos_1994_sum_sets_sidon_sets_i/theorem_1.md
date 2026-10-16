@@ -54,10 +54,5 @@ None stated.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0864/_index|Problem 864]]: the theorem
-  needs a Sidon set, and a set of Problem 864 with a repeated sum is not one.
-  The paper's
-  [[erdos_1994_sum_sets_sidon_sets_i/problem_5|Problem 5]]
-  asks whether a bound of this kind persists for nearly Sidon sets, a class
-  that by that page's note contains the sets of Problem 864 of growing size. The theorem gives no bound on the size
-  of such a set.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/spacing_shelf_exhaustion/_index|The L526 corner-window spacing survey]]:
+  context, not a consumed result, as the source card says.

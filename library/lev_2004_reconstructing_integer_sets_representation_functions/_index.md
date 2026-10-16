@@ -1,16 +1,20 @@
 ---
 name: lev_2004_reconstructing_integer_sets_representation_functions
+title: "Lev (2004): Reconstructing integer sets from their representation functions"
 desc: |
   Gives one proof of Dombi's and Chen and Wang's partitions of the positive
-  integers into two sets with equal sum-representation functions, partitions
-  the positive integers into infinitely many perfect difference sets, and
-  poses open problems.
+  integers into two sets with equal sum-representation functions, and
+  partitions the positive integers into infinitely many perfect difference
+  sets. Dombi's partition follows the Thue-Morse signs shifted by one:
+  context for the library's automatic-sequence sources.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T16:18:49Z
 ---
 
-# lev_2004_reconstructing_integer_sets_representation_functions
+# Lev (2004): Reconstructing integer sets from their representation functions
 
 [[_index|..]]
 
@@ -68,16 +72,6 @@ problems, the first on the largest possible counting function of a perfect
 difference set in $\mathbb N$. Labels and pages here are those of the
 journal's PDF (pp. 1--6).
 
-**Bears on.** [[../wiki/problems/additive_bases/E1194/_index|#1194]]: the
-[[lev_2004_reconstructing_integer_sets_representation_functions/construction_p4|greedy perfect difference set]]
-(pp. 4--5) is a set in which every positive integer is uniquely a difference
-of two members, and the paper states that its $n$th element is $O(n^3)$, from
-counts that bound the two numbers added at step $n$. The problem's claim page
-derives from this an upper bound $a_n\ll n^3$ for that set. The paper states
-no bound for $a_n$ itself; the only bound it states for every perfect
-difference set in $\mathbb N$ is $A(x)\ll x^{1/2}$ on the counting function,
-not a bound on $a_n$. So it does not settle how fast $a_n/n$ must grow.
-
 **Results.** Page numbers are those of the journal's PDF.
 
 - [[lev_2004_reconstructing_integer_sets_representation_functions/theorem_1|Theorem 1]]
@@ -98,3 +92,26 @@ not a bound on $a_n$. So it does not settle how fast $a_n/n$ must grow.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result, for the automatic-sequence and
+Mahler-function sources of the library. By its recursion, the sign function of
+[[lev_2004_reconstructing_integer_sets_representation_functions/theorem_1|Dombi's partition]]
+is the $\pm1$ Thue–Morse sequence shifted by one,
+$T(n)=(-1)^{s_2(n-1)}$ with $s_2$ the binary digit sum; the paper does not use
+the name. The sign function of
+[[lev_2004_reconstructing_integer_sets_representation_functions/theorem_2|Chen and Wang's partition]]
+differs from it by one sign in the recursion, so it too is $2$-automatic in
+the sense of
+[[allouche_shallit_2003_automatic_sequences/_index|Allouche and Shallit]].
+The paper proves both theorems by one generating-function identity, which
+turns the equality of the two representation functions into relations between
+$T(n)$ and $T(2n)$ that the recursions supply, and it remarks that every
+partition with equal functions from some point on is essentially one of these
+two. The Thue–Morse sequence enters the corpus through
+[[bugeaud_yao_2017_padic_irrationality_exponents/_index|Bugeaud and Yao]]'s
+transcendence of Thue–Morse–Mahler $p$-adic numbers, which
+[[../wiki/research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/w_tm_witness_kill/_index|the Thue–Morse witness lead on L647]]
+uses; the paper says nothing about transcendence, $2$-adic values or Mahler
+functions, and no lead or claim consumes it.

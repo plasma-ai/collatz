@@ -74,14 +74,3 @@ gives the positive lower asymptotic density (p. 25).
 
 [[teravainen_2018_binary_correlations_multiplicative_functions/theorem_1_4|Theorem 1.4]];
 the equidistribution of smooth numbers in progressions to fixed moduli.
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0928/_index|Problem 928]]: the
-  case $k=\ell=0$, with $\omega_{>y}(n)=0$ exactly when $P^+(n)\le y$ and
-  the logarithmic density $\rho(1/a)$ of $\{n:\ P^+(n)\le n^a\}$, gives
-  [[teravainen_2018_binary_correlations_multiplicative_functions/theorem_1_14|Theorem 1.14]]
-  (p. 25). In that case the
-  second assertion gives the set of $n$ with $P^+(n)\le n^a$ and
-  $P^+(n+1)\le n^b$ positive lower asymptotic density; neither assertion
-  shows that its asymptotic density exists.

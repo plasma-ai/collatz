@@ -60,16 +60,9 @@ None in the paper.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0260/_index|Problem 260]]: the problem
-  asks the same question for increasing sequences with $a_n/n\to\infty$. That
-  hypothesis implies $\limsup a_n/n=\infty$, so a yes to this question would
-  answer Problem 260 yes; the paper answers neither. The case
-  $n_{k+1}-n_k\to\infty$ that the paper could not prove is the case of
-  [[../wiki/problems/irrationality/E0260/claims/1981_05_11_erdos|Erdős's 1981 theorem]].
-- [[../wiki/problems/irrationality/E0247/_index|Problem 247]]: the problem
-  asks about $\sum_n2^{-a_n}$ under the same growth hypothesis
-  $\limsup a_n/n=\infty$, a different series; this question does not address
-  it.
-- [[../wiki/problems/irrationality/E0068/_index|Problem 68]]: the paper states
-  on this page that it cannot prove $\sum_{n\ge2}1/(n!-1)$ irrational, the
-  problem's question; it gives no result on it.
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|The Tschakaloff ramp-seed lead]]:
+  the growing-gap shape only, as the
+  [[erdos_1976_problems_results_irrationality_sum_infinite_series/_index|source card]]
+  says; the case $n_{k+1}-n_k\to\infty$ that the paper could not prove is the
+  theorem of
+  [[erdos_1981_sur_l_irrationalite_d_une_certaine/_index|Erdős (1981)]].

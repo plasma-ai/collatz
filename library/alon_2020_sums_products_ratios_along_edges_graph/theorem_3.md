@@ -39,7 +39,6 @@ to $n^{4/3}$, and sums along an edge are fractions with denominator at most
 $n^{1/3}$ and numerator at most $2n$, so at most $2n^{4/3}$ of them;
 the edge count is $\Omega(n^{5/3}/\log^2n)$ (p. 2).
 
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0808/_index|#808]]:
-the paper gives this as its first construction refuting
+The paper gives this as its first construction refuting
 [[alon_2020_sums_products_ratios_along_edges_graph/conjecture_2|Conjecture 2]]
 (p. 2); its counterexample for every $1>c>0$ is [[alon_2020_sums_products_ratios_along_edges_graph/theorem_4|Theorem 4]].

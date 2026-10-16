@@ -136,5 +136,7 @@ statements attributed to S were not compared with S.
 
 ## Bears on
 
-The manuscript names no Erdős problem, and no problem page is identified as
-using this theorem.
+No page of the corpus uses this theorem; only Lemmas 3.1 and 3.3 reach it,
+through the Artin manuscript, as
+[[openai_2026_prime_predecessors_even_number_prime_factors/_index|the card]]
+records.

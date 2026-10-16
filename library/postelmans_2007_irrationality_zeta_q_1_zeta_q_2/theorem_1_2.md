@@ -81,9 +81,6 @@ $a_n,b_n$ from section 3.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0250/_index|#250]]: at $p=2$,
-  $\zeta_{1/2}(2)=\sum_{n\ge1}n/(2^n-1)=\sum_{n\ge1}\sigma(n)/2^n$ is the
-  problem's number, so the theorem with Lemma 1.1 gives an independent
-  proof of its irrationality, and section 5.4 derives from it the measure
-  bound $15.8369\ldots$; the problem's standing derives from its claim
-  pages, not from this page.
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|L527's q-difference window lead]]:
+  context only, an integer-base Archimedean q-series result; the source card
+  states the tie.

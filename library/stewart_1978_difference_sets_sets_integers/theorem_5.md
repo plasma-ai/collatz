@@ -60,7 +60,3 @@ Delange-Pisot-Poitou, Théorie des nombres, 19e année (1977/78), Fasc. 1, Exp.
 No. 5, 8 pp.; pages are cited by the print's own numbering 5-01 to 5-08, as on
 the
 [[stewart_1978_difference_sets_sets_integers/_index|source card]].
-
-## Bears on
-
-No Erdős problem page of the corpus cites this theorem.

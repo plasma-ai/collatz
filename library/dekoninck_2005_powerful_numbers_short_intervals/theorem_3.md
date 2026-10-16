@@ -48,11 +48,3 @@ K\log\log K/\log K$.
 
 The Brun sieve, cited as H. Halberstam and H.-E. Richert, *Sieve methods*
 (Academic Press, 1974), Theorem 2.2.
-
-## Bears on
-
-- [[../wiki/problems/diophantine_problems/E0942/_index|Problem 942]]: taking
-  $L=n^2$ and $K=2n+1$ gives at most $1+O(n\log\log n/\log n)$ powerful
-  integers in $[n^2,(n+1)^2)$ for every $n\ge1$. This upper bound is a power
-  of $n$, far above the bound $(\log n)^{c+o(1)}$ the problem asks about, so it
-  does not settle the problem. The paper does not mention the problem.

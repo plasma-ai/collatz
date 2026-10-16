@@ -1,16 +1,19 @@
 ---
 name: louwsma_martino_2025_rational_numbers_two_term_odd_greedy_expansion
-title: "Louwsma–Martino: Rational Numbers with Two-Term Odd Greedy Expansion"
+title: "Louwsma–Martino (2025): Rational numbers with two-term odd greedy expansion"
 desc: |
   Classifies the rationals whose odd greedy expansion has exactly two terms as
-  denominator progressions for each even numerator, giving Problem 282 a
-  two-step terminal test but no termination proof.
+  denominator progressions for each even numerator, a two-step terminal test
+  but no termination proof. Context for Collatz-like termination questions
+  and residue-class descriptions of stopping times.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-21T00:00:00Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T20:33:23Z
 ---
 
-# Louwsma–Martino: Rational Numbers with Two-Term Odd Greedy Expansion
+# Louwsma–Martino (2025): Rational numbers with two-term odd greedy expansion
 
 [[_index|..]]
 
@@ -111,12 +114,10 @@ $n=2$, respectively (pp. 5–6). The paper treats no expansions of length at lea
 three and supplies neither a general termination theorem nor a nonterminating
 odd-denominator example.
 
-## Relation to E282
+## Two-step terminal test
 
-This source bears on [[../wiki/problems/unit_fractions/E0282/_index|Problem 282]].
-
-For E282, write the current nonzero remainder in lowest terms as $x=a/b$, with
-$b$ odd, and let
+Write the current nonzero remainder in lowest terms as $x=a/b$, with $b$ odd,
+and let
 
 $$
 q_0=\min\{q\in\mathbb N:q\text{ odd and }q\ge b/a\},\qquad r=aq_0-b.
@@ -136,7 +137,7 @@ $$
 $$
 
 Equivalently, the second denominator is $q_1=bq_0/r$. This can serve as an
-explicit terminal test at any stage of an E282 trajectory.
+explicit terminal test at any stage of an odd greedy trajectory.
 
 For an initial reduced $x=a/b\in(0,1)$, Corollary 5 gives the complete two-step
 terminal locus. It requires $a$ even and parameters
@@ -154,20 +155,31 @@ $$
 b=aq_0-r>a.
 $$
 
-Conversely, every such choice produces a reduced E282 input with odd $b$ whose
+Conversely, every such choice produces a reduced input with odd $b$ whose
 greedy expansion has exactly two terms. Proposition 1 also shows that no reduced
 fraction with odd numerator can terminate in exactly two terms.
 
-The result is thus usable as an explicit absorbing family: an attempted proof of
-E282 could try to show that every trajectory eventually reaches either an odd
-unit fraction or one of these two-step families. It also supplies exact
-divisibility and valuation conditions for computations or for excluding proposed
-two-step endings. It does **not** show that an arbitrary odd-denominator
-trajectory reaches this locus, control expansions of three or more terms,
-provide a decreasing invariant, or rule out an infinite trajectory; consequently
-it does not resolve E282.
+The result is thus usable as an explicit absorbing family: an attempted proof
+that the odd greedy algorithm terminates could try to show that every trajectory
+eventually reaches either an odd unit fraction or one of these two-step
+families. It also supplies exact divisibility and valuation conditions for
+computations or for excluding proposed two-step endings. It does **not** show
+that an arbitrary odd-denominator trajectory reaches this locus, control
+expansions of three or more terms, provide a decreasing invariant, or rule out
+an infinite trajectory; consequently it does not settle termination of the odd
+greedy algorithm.
 
-The paper permits repeated denominators. This matches the literal recursive
-choice in E282, although E282’s statement also describes the resulting fractions
-as distinct. The conventions agree below $2/3$; within $(0,1)$, the relevant
-two-term exception is $2/3=1/3+1/3$ (Section 1, p. 2).
+## Bears on
+
+**Bears on.** Context only. Whether the odd greedy algorithm stops on every
+rational with odd denominator is open (Section 1, pp. 1–2), a termination
+question of the same shape as the
+[[../wiki/problems/collatz/collatz_conjecture/_index|Collatz conjecture]]: an
+explicit arithmetic step iterated from every start. Theorem 3 and Corollary 5
+describe the starts that stop after exactly two steps as finitely many
+arithmetic progressions of denominators for each even numerator, much as
+[[terras_1976_stopping_time_problem/theorem_1_2|Terras's Theorem 1.2]] matches
+each length-$k$ parity vector of the $3x+1$ shortcut map with one residue class
+modulo $2^k$. The paper treats only two-term expansions, proves no termination
+theorem and says nothing about the $3x+1$ map; no lead or claim consumes it,
+and no verdict changes.

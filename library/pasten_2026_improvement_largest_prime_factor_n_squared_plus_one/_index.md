@@ -1,16 +1,19 @@
 ---
 name: pasten_2026_improvement_largest_prime_factor_n_squared_plus_one
-title: An Improvement on the Largest Prime Factor of n^2+1
+title: "Pasten (2026): An improvement on the largest prime factor of n^2+1"
 desc: |
-  Improves the pointwise iterated-log lower bound for the largest prime
-  factor of n^2+1, gives a related radical inequality, and counts the large
-  prime factors of n^2+1.
+  Proves (log_2 n)^2 << log rad(n^2+1) log_2 P(n^2+1), with log_k the k-th
+  iterated logarithm, hence P(n^2+1) >> (log_2 n)^2/log_4 n and many large
+  prime factors of n^2+1. Context for the abc reading of the cycle equation,
+  beside Pasten's 2024 subexponential abc paper.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-07T13:38:09Z
 updated: 2026-10-08T14:26:09Z
 ---
 
-# An Improvement on the Largest Prime Factor of n^2+1
+# Pasten (2026): An improvement on the largest prime factor of n^2+1
 
 [[_index|..]]
 
@@ -74,22 +77,15 @@ the source's provenance statements and do not confer proof-review or
 acceptance credit.
 
 This is a pointwise result for the single quadratic polynomial $X^2+1$. It is
-not a theorem about the greatest prime factor of a cumulative product, does
-not cover every irreducible polynomial, and supplies no transfer to the
-universal power bounds in [[../wiki/problems/arithmetic_functions/E0976/_index|Problem 976]].
-The paper remarks on p. 2 that the main ideas of Section 2 can be reused with
-the arguments of the Cuevas Barrientos--Pasten preprint to get similar results
-for all irreducible quadratic polynomials and for cubics $ax^3+b$, and states
-that it does not pursue that direction. It remains distinct from Pasten's 2024
-paper and the Cuevas Barrientos--Pasten 2025 preprint.
+not a theorem about the greatest prime factor of a cumulative product and does
+not cover every irreducible polynomial. The paper remarks on p. 2 that the main
+ideas of Section 2 can be reused with the arguments of the Cuevas
+Barrientos--Pasten preprint to get similar results for all irreducible quadratic
+polynomials and for cubics $ax^3+b$, and states that it does not pursue that
+direction. It remains distinct from Pasten's 2024 paper and the Cuevas
+Barrientos--Pasten 2025 preprint.
 
 Source: <https://arxiv.org/abs/2609.01327v1>.
-
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0976/_index|#976]]
-(context only). Theorem 1.1 and Corollaries 1.2 and 1.3 concern the prime
-factors of the single value $n^2+1$ for the one polynomial $X^2+1$. They state
-no bound for the greatest prime factor of the product $\prod_{m\leq n}f(m)$ and
-change neither power target of the problem.
 
 **Results.**
 
@@ -111,3 +107,22 @@ proof review was performed.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context in the abc direction, not a consumed result. The
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider/_index|abc_strip_collapse_rider lead]]
+on the cycle question reads a plus-oriented cycle cell's equation
+3^K + Delta = 2^A as an abc triple with radical 6 rad(Delta), and the
+companion paper
+[[pasten_2024_largest_prime_factor_improvements_subexponential/_index|Pasten (2024)]]
+holds the library's unconditional subexponential abc bound for every coprime
+triple, the cell's among them. This paper improves that companion's other
+line, the pointwise bound for the largest prime factor of $n^2+1$, from
+$(\log_2n)^2/\log_3n$ to $(\log_2n)^2/\log_4n$, through the hybrid
+radical inequality of
+[[pasten_2026_improvement_largest_prime_factor_n_squared_plus_one/theorem_1_1|Theorem 1.1]].
+Every statement concerns the single polynomial $X^2+1$; none is an
+inequality for a general coprime triple, so the paper gives nothing at the
+cell's equation and leaves the lead's abc premise in place. No claim or lead
+cites the source.

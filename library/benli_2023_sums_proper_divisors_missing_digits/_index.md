@@ -1,16 +1,19 @@
 ---
 name: benli_2023_sums_proper_divisors_missing_digits
-title: Sums of Proper Divisors with Missing Digits
+title: "Benli–Cesana–Dartyge–Dombrowsky–Thompson (2023): Sums of Proper Divisors with Missing Digits"
 desc: |
   Proves the Erdős--Granville--Pomerance--Spiro preimage conjecture for
   sets defined by restricting the allowed base-g digits, when g is at least
-  three.
+  three. Context for the digit-restricted fiber counts of L568, beside the
+  library's other missing-digit sources.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-07T13:19:31Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# Sums of Proper Divisors with Missing Digits
+# Benli–Cesana–Dartyge–Dombrowsky–Thompson (2023): Sums of Proper Divisors with Missing Digits
 
 [[_index|..]]
 
@@ -58,8 +61,6 @@ power $g^k$ divides $\sigma(n)$: Lemma 1.9 controls the nondivisible case, and
 in the divisible case the digit restriction confines $n$ to at most $|D|^k$
 residue classes modulo $g^k$. This is a proof pointer, not a complete proof.
 
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0955/_index|#955]].
-
 **Results.**
 
 - [[benli_2023_sums_proper_divisors_missing_digits/theorem_1_8|Theorem 1.8]]: the quantitative missing-digit preimage bound
@@ -69,3 +70,29 @@ residue classes modulo $g^k$. This is a proof pointer, not a complete proof.
 Theorem 1.8 statement, special-case transfer, and proof route were checked
 against the selected arXiv v1 PDF. No complete proof is supplied,
 reconstructed, or independently certified here.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result, for the digit leads of the
+coset-minimum reduction on L568.
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|The digit-fiber count lead]]
+needs a constant-factor upper bound on how many digit-restricted integers a
+fixed unit multiplication sends into a short interval modulo a power of the
+digit base, and its degeneracy caveat notes that modulo such a power a
+digit-restricted set is perfectly structured, not equidistributed. Section 4
+of the paper uses exactly that structure: when $g^k\mid\sigma(n)$, one has
+$n\equiv-s(n)\pmod{g^k}$, and the $k$ lowest digits of $s(n)$ lie in $D$, so
+$n$ lies in at most $|D|^k$ classes modulo $g^k$. Section 2 surveys the
+equidistribution of missing-digit integers in residue classes modulo $q$
+coprime to $g(g-1)$, the theorem of
+[[erdos_mauduit_sarkozy_1998_missing_digits_residue_classes/_index|Erdős, Mauduit and Sárközy (1998)]]
+and its improvements by Konyagin and by Col. The library's other digit source
+on this lane is
+[[lagarias_2009_ternary_expansions_powers_2/_index|Lagarias (2009)]], which
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/lagarias_ternary_home/_index|the Lagarias ternary lead on L568]]
+takes as the published home of its question on powers of $2$ entering
+shallow $3$-adic neighborhoods of small integers. The paper bounds preimages
+under $s(n)=\sigma(n)-n$ and says nothing about unit multiplication or about
+the ternary digits of powers of $2$: it supplies the low-digit residue count,
+not the short-interval estimate the lead asks for, and no lead or claim
+consumes it.

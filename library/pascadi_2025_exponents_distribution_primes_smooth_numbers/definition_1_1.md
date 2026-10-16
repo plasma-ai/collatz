@@ -43,6 +43,5 @@ None.
 
 ## Bears on
 
-No Erdős problem page in the corpus links this definition. It is the weight
-class of
+The definition gives the weight class of
 [[pascadi_2025_exponents_distribution_primes_smooth_numbers/theorem_1_3|Theorem 1.3]] (i).

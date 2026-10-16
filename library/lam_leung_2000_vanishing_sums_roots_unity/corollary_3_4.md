@@ -48,8 +48,6 @@ pages here are those of the edition read, named on the
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: for $n$
-  with at most two prime divisors, the minimal nonnegative relations among
-  $n$-th roots of unity are rotated prime cycles, a structural constraint on
-  positive relations in a roots-of-unity construction; the paper does not
-  address the problem.
+- [[../wiki/research/g2_divergence/gf/_index|The orbit generating-function line]]:
+  context only, for root-of-unity sums with nonnegative integer weights; the
+  source card states the tie.

@@ -54,18 +54,14 @@ monotonic sequence of positive integers $a_n$, $\sum n/(a_1\ldots a_n)$ is
 rational if and only if $n/(a_n-1)$ is constant for $n\ge n_0$; for
 bounded monotonic $a_n$ the sum is rational.
 
-## Relation to problem 251
+## The case $a_n=2$
 
 The hypothesis $a_n/\log n\to\infty$ excludes every bounded sequence, in
-particular $a_n=2$, so problem 251 is untouched, as the authors say. Its
-growth condition on monotonic $a_n$ is weaker than those of the earlier
-results on the same series: Erdős 1958 needed
+particular $a_n=2$, so the irrationality of $\sum p_n/2^n$ is untouched, as
+the authors say. Its growth condition on monotonic $a_n$ is weaker than
+those of the earlier results on the same series: Erdős 1958 needed
 $q_n(\log n)^k/n\to\infty$, Erdős–Straus 1974 and Theorem 5.1 need
 $p_n=o(a_n^2)$. Monotonicity cannot be dropped (Remark on pp. 9--10, and
 the non-monotone counterexample claimed in
 [[kovac_2026_erdos_problem_251/_index|the 2026 Kovač note]]
 against the 1988 expectation).
-
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]] (the monotone
-relatives of the problem's series; the problem's own case is excluded and
-declared out of reach on p. 11).

@@ -6,7 +6,7 @@ desc: |
   term equals a sum of two or more consecutive earlier terms and whose upper
   density is 1/2, asserted with "clearly" and no argument, followed by
   Erdős's open questions on its logarithmic density, its counting function
-  and the maximal reciprocal sum; it bears on Problem 839.
+  and the maximal reciprocal sum.
 created: 2026-10-08T14:30:02Z
 updated: 2026-10-08T14:30:02Z
 ---
@@ -81,14 +81,10 @@ argued in the paper, and neither is checked here.
 
 None.
 
-## Bears on
+## What the construction shows
 
-- [[../wiki/problems/integer_sequences/E0839/_index|Problem 839]]: the
-  problem's condition is (1), except that the problem allows any
-  $a_1\ge1$ where the paper takes $a_1=1$. The problem asks whether
-  $\limsup a_n/n=\infty$, and more strongly whether
-  $\frac1{\log x}\sum_{a_n<x}\frac1{a_n}\to0$; the second is Erdős's
-  question here whether the logarithmic density is zero. The construction,
-  if its properties hold as asserted, shows that such a sequence need not
-  have upper density $0$; it does not settle either part of the problem,
-  and the paper leaves both open.
+Erdős's question whether the logarithmic density is zero asks whether
+$\frac1{\log x}\sum_{a_n<x}\frac1{a_n}\to0$. The construction, if its
+properties hold as asserted, shows that such a sequence need not have upper
+density $0$; it does not settle the questions of p. 57, and the paper leaves
+them open.

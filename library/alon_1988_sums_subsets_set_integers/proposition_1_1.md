@@ -28,8 +28,7 @@ such that $A^*$ contains no $r$-th power of an integer (p. 297; the abstract
 says there are no $B\subseteq A$ and integer $y$ with
 $\sum_{b\in B}b=y^r$). Read literally, the empty subset would give the sum
 $0=0^r$; the definition is evidently meant for non-empty subsets and
-positive powers, which is how the construction below and the problem read
-it.
+positive powers, which is how the construction below reads it.
 
 The lower bound (1.4) (p. 298) holds for every fixed $r\ge2$:
 $p(n,r)\ge(1+o(1))\,2^{1/(r+1)}n^{(r-1)/(r+1)}$. The paper takes the
@@ -83,12 +82,3 @@ Claims checked: the definition of $p(n,r)$, (1.1)--(1.5), Proposition 1.1
 and the remark on p. 306 were read clause by clause on the page images of
 the print, and the proofs of Section 3 were followed. Nothing here is
 independently reviewed.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0587/_index|Problem 587]]: the
-  problem's largest set is $p(N,2)$. Part (ii) with $r=2$ bounds it by
-  $N^{2/3+\varepsilon}$ for every $\varepsilon>0$ and $N>n_0(\varepsilon)$,
-  and (1.1) bounds it below by $(1+o(1))\,2^{1/3}N^{1/3}$. The paper does
-  not determine the order; it states the belief that the lower bound is
-  the truth.

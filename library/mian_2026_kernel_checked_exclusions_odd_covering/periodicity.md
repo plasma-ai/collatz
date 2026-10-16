@@ -55,4 +55,9 @@ in the exclusion theorem. No SAT solver or fresh Lean build is invoked.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]].
+Context only: the reduction from $\mathbb Z$ to one period is the kind of
+finite reduction a rung-uniform cover theorem on
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's non-lift congruence-cover route]]
+could use, as the
+[[mian_2026_kernel_checked_exclusions_odd_covering/_index|source card]]
+explains.

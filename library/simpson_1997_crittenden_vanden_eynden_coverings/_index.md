@@ -1,15 +1,21 @@
 ---
 name: simpson_1997_crittenden_vanden_eynden_coverings
-title: Interval coverings and minimal counterexamples
+title: "Simpson (1997): On a conjecture of Crittenden and Vanden Eynden concerning coverings by arithmetic progressions"
 desc: |
-  Gives necessary conditions and an explicit size bound for counterexamples
-  to the Crittenden–Vanden Eynden conjecture with a lower modulus cutoff.
+  Necessary conditions for covering the integers by arithmetic progressions:
+  a collection missing a progression of least modulus P has at least g(P)
+  members (Theorem 1), and for each k >= 3 a minimal counterexample to the
+  Crittenden–Vanden Eynden conjecture has fewer members than an explicit
+  function of k (Theorem 14); a technique source for L568's congruence-cover
+  design.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-05T23:26:28Z
 updated: 2026-10-08T15:50:52Z
 ---
 
-# Interval coverings and minimal counterexamples
+# Simpson (1997): On a conjecture of Crittenden and Vanden Eynden concerning coverings by arithmetic progressions
 
 [[_index|..]]
 
@@ -80,16 +86,6 @@ printed pages. The proof of Theorem 1 (pp. 398-399) was read but not checked
 step by step; the proof of Theorem 14 (pp. 416-418) was read for its structure
 only, and §§2-3, on which it rests, were not checked.
 
-**Bears on.**
-[[../wiki/problems/covering_systems/E0275/_index|Problem 275]]: background
-only. The problem is the conjecture's case $k=1$, which the paper notes
-coincides with $k=2$ and is the theorem Crittenden and Vanden Eynden proved;
-Theorem 14 concerns only $k\ge3$ and gives no proof or bound for the problem.
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: background
-only. A research method of this wiki applies Theorem 1 to finite irredundant
-coverings with one class deleted; the theorem says nothing about odd or
-distinct moduli and does not resolve the problem.
-
 **Results.**
 [[simpson_1997_crittenden_vanden_eynden_coverings/theorem_1|Theorem 1]]
 (p. 397);
@@ -100,3 +96,20 @@ results of §§2-3 are proof steps of Theorem 14, summarized on its page.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A technique source, not a consumed result. The
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|non-lift congruence-cover route]]
+of [[../wiki/theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]
+licenses anchors by residue classes modulo a certified divisor $m$ of the
+period and poses a rung-uniform cover theorem with bounded design size. Its
+designs use one modulus, where a set of classes covers $\mathbb Z/m$ exactly
+when it lists every class, so nothing here is needed for them. The paper's
+results concern collections with several moduli:
+[[simpson_1997_crittenden_vanden_eynden_coverings/theorem_1|Theorem 1]]
+bounds from below the size of any collection whose union misses a
+progression, and the Crittenden--Vanden Eynden theorem and conjecture say
+when covering an initial interval forces covering $\mathbb Z$. They could
+price or certify a cover design that mixes moduli; the paper says nothing
+about Collatz anchors, rungs or windows.

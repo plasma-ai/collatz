@@ -56,12 +56,3 @@ the number of subgroups of $\mathrm{Sym}(d)$.
 Proposition 5 (p. 9) and the divisor bound in rings of integers of bounded
 degree. Read depth: claims checked; the statement was read clause by clause
 on p. 22 and the proof for its structure.
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]:
-  through
-  [[bourgain_chang_2009_sum_product_theorems_algebraic_number_fields/corollary_14|Corollary 14]],
-  a lower bound for product sets alone, with a loss governed by the height
-  bound $M$. It involves no sums, and the paper draws no consequence for the
-  problem from it.

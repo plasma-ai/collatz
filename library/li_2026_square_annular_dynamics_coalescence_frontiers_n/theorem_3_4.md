@@ -85,8 +85,10 @@ maximal order of $\tau$ (Wigert), all cited in the paper.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0414/_index|Problem 414]]: the
-  problem asks whether all orbits of $n\mapsto n+\tau(n)$ meet, that is,
-  whether $\Gamma$ is connected, which is $R(X)=1$ for every $X$. The theorem
-  bounds the number of components seen below $X$ by about $\log X$; it does
-  not show that number is $1$, and the paper claims no proof of the problem.
+- [[../wiki/theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]]:
+  an analogue only, for the graph joining each n to its Collatz image; the
+  source card states the tie. Coalescence asks whether all orbits of
+  $n\mapsto n+\tau(n)$ meet, that is, whether $\Gamma$ is connected, which is
+  $R(X)=1$ for every $X$. The theorem bounds the number of components seen below
+  $X$ by about $\log X$; it does not show that number is $1$, and the paper
+  claims no proof of coalescence.

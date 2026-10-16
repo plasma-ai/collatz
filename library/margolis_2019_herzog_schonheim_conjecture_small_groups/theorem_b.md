@@ -79,13 +79,16 @@ Huhn and Megyesi, Discrete Math. 41 (1982) ([HM82]), for $4$- and $3$-tuples.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: the paper
-  notes (p. 2) that a positive answer to Question 1 for all $n$ would, with the
-  Davenport-Mirsky-Newman-Rado theorem, give the Herzog-Schönheim conjecture.
-  Theorem B gives that answer only for $n\le4$; by the same reasoning,
-  recorded here rather than in the paper, it excludes exact coverings by two
-  to four cosets of pairwise different indices. The paper calls it a key
-  ingredient in the proof of
-  [[margolis_2019_herzog_schonheim_conjecture_small_groups/theorem_a|Theorem A]]
-  (p. 2), whose proof cites Propositions 4.2, 4.3 and 4.5 directly. It does
-  not decide the problem.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context only, as the
+  [[margolis_2019_herzog_schonheim_conjecture_small_groups/_index|source card]]
+  says.
+
+The paper notes (p. 2) that a positive answer to Question 1 for all $n$
+would, with the Davenport-Mirsky-Newman-Rado theorem, give the
+Herzog-Schönheim conjecture. Theorem B gives that answer only for $n\le4$;
+by the same reasoning, recorded here rather than in the paper, it excludes
+exact coverings by two to four cosets of pairwise different indices. The
+paper calls it a key ingredient in the proof of
+[[margolis_2019_herzog_schonheim_conjecture_small_groups/theorem_a|Theorem A]]
+(p. 2), whose proof cites Propositions 4.2, 4.3 and 4.5 directly.

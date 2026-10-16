@@ -68,12 +68,3 @@ sets gives natural density zero.
 $m(k)=(1-\gamma)k+o(k)$, p. 5), Lemma 3.1 (removal of prime-power levels
 above $X^{1/10}$, p. 6), the fourth-moment Lemma 5.1 (p. 8) and the mean
 comparison Lemma 5.2 (p. 10).
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0684/_index|Problem 684]]: the
-  problem's $f(n)$, the least $k$ with $u>n^2$, is $f_2(n)$; the case $c=2$
-  is [[li_2026_erdos_problem_684_at_density_one/corollary_1_2|Corollary 1.2]],
-  the order of $f(n)$ for almost all $n$. The problem asks for bounds for
-  $f(n)$; the theorem gives none at an individual $n$, and the paper says
-  it should not be quoted as a resolution of the pointwise problem (p. 18).

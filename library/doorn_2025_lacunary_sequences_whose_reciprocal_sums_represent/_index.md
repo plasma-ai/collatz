@@ -1,14 +1,20 @@
 ---
 name: doorn_2025_lacunary_sequences_whose_reciprocal_sums_represent
+title: "van Doorn and Kovač (2025): Lacunary sequences whose reciprocal sums represent all rational numbers in an interval"
 desc: |
   Disproves a Bleicher-Erdos conjecture by constructing lacunary integer
-  sequences whose finite reciprocal sums hit every rational in an interval.
+  sequences whose finite reciprocal sums hit every rational in an interval;
+  the extremal length is the reciprocal sum of the orbit of 1 under
+  m -> ceil(λm). At λ = 3/2 that map is the L34 ghost's size recursion and
+  Mahler's Z-number integer-part map: lacunary-sequence context.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T15:50:52Z
 ---
 
-# doorn_2025_lacunary_sequences_whose_reciprocal_sums_represent
+# van Doorn and Kovač (2025): Lacunary sequences whose reciprocal sums represent all rational numbers in an interval
 
 [[_index|..]]
 
@@ -84,21 +90,9 @@ n_{i+1} > Lambda n_i infinitely often that still represents all rationals in
 general sufficient condition (Proposition 8) for reciprocal sums of a sequence
 to contain an interval, related to earlier characterizations of Graham and
 Eppstein; the appendix reproves Eppstein's theorem on sets closed under
-doubling as Theorem 12. This answers problem 355, which asks whether such a
-lacunary sequence exists, in the affirmative (Theorem 1(a)); it is the
-Bleicher-Erdos conjecture that is refuted.
+doubling as Theorem 12.
 
 Source: <https://arxiv.org/abs/2509.24971>.
-
-**Bears on.** [[../wiki/problems/unit_fractions/E0355/_index|#355]]:
-Theorem 1(a) constructs, for every $\lambda\in(1,2)$, a $\lambda$-lacunary
-sequence whose finite reciprocal sums contain every rational in $[0,2]$,
-which answers the question yes; Theorem 1(c) excludes $\lambda=2$;
-Theorem 2 gives the least upper bound $R(\lambda)$ on the length of a
-filled interval, and Theorem 3 allows infinitely many ratios above any
-$\Lambda\ge2$ when $1<\lambda<\Lambda/(\Lambda-1)$; Proposition 8 is the
-sufficient condition through which Theorem 1(a), (b) and the constructions
-for Theorems 2 and 3 are proved. Theorem 12 bears on no problem page.
 
 **Results.**
 
@@ -127,3 +121,21 @@ for Theorems 2 and 3 are proved. Theorem 12 bears on no problem page.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect. For λ = 3/2 the extremal sequence of
+[[doorn_2025_lacunary_sequences_whose_reciprocal_sums_represent/theorem_2|Theorem 2]],
+a_1 = 1, a_{i+1} = ceil(3a_i/2), is the orbit of 1 under the map
+m -> ceil(3m/2), which the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index|Mahler sparse-decoupling lead]]
+identifies with the size recursion of the
+[[../wiki/theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34 ghost]]
+and with the decoupled integer-part map of Mahler's Z-number analysis behind
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]].
+Theorem 2 says that the reciprocal sum over that orbit is the least upper bound
+on the length of a rational interval a 3/2-lacunary sequence can fill. That is a
+fact about one ceiling orbit's reciprocals: the paper says nothing about
+fractional parts of x (3/2)^n, Z-numbers, confined orbits or the ghost, and
+Theorem 12 concerns sets closed under doubling. It is lacunary-sequence context
+at a weak remove, not a consumed result.

@@ -54,16 +54,3 @@ disc differ by the root at $0$.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/polynomials/E0522/_index|Problem 522]]: Problem 4.15
-  is the in-probability form of the problem's almost-sure question. The
-  book's sum starts at $k=1$ and counts roots in $\mathbb{D}$; the problem's
-  starts at $k=0$ and counts roots in the closed disc. Whether $\mathbb{D}$
-  is read as the open or the closed disc, an affirmative answer to
-  #522 gives one to Problem 4.15 (observation made here): almost-sure
-  convergence implies convergence in probability, the factor $z$ adds one root
-  at $0$, and the reflection $z\mapsto1/z$ maps the uniform sign polynomials of
-  each degree onto themselves and the roots outside the closed disc onto those
-  inside the open one. The converse does not follow.

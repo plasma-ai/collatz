@@ -53,7 +53,3 @@ $\Psi(x,y)\ge x^{1-1/D+o(1)}$ once $D$ and $x$ are large.
 
 [[elsholtz_2015_additive_decompositions_sets_restricted_prime_factors/theorem_2_1|Theorem 2.1]]
 (p. 4); Lemma 3.5 (Ruzsa, p. 10); Theorem 5.1 (p. 20).
-
-## Bears on
-
-No Erdős problem is recorded for this result.

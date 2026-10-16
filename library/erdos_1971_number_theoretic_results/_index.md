@@ -1,21 +1,26 @@
 ---
 name: erdos_1971_number_theoretic_results
+title: "Erdős–Straus (1971): Some number theoretic results"
 desc: |
-  Fixes the order of the largest residue sets mod p in which subsets of
-  different sizes have different sums, and proves irrationality of series
-  built from divisor and other arithmetic functions.
+  The largest residue set mod p whose sums of different numbers of
+  elements stay distinct has order p^(1/3); Cantor series of d(n), sigma(n)
+  or phi(n) over a_1 ... a_n are irrational under growth conditions on a_n.
+  Context for the achievable cycle-sum set (L120, L184) and for seed
+  irrationality (L601, L527); not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T14:17:40Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# erdos_1971_number_theoretic_results
+# Erdős–Straus (1971): Some number theoretic results
 
 [[_index|..]]
 
 [[erdos_1971_number_theoretic_results/conjecture_2_24|conjecture_2_24]]: Erdős and Straus's conjecture, stated as open, that the series of d(n)
 over a_1 through a_n is irrational for every sequence of positive integers
-tending to infinity, monotone or not; it is the question of Problem 258.
+tending to infinity, monotone or not.
 
 [[erdos_1971_number_theoretic_results/lemma_2_14|lemma_2_14]]: The series of d(n) over a_1 through a_n is irrational whenever
 |a_n| > c(log n)^{3/4} for all n and some constant c > 0; the paper notes
@@ -36,13 +41,13 @@ different numbers of distinct elements are distinct, between
 (4p)^{1/3} and (288p)^{1/3} up to o(p^{1/3}).
 
 [[erdos_1971_number_theoretic_results/theorem_2_23|theorem_2_23]]: The series of d(n) over a_1 through a_n is irrational whenever the
-integers satisfy 2 <= a_1 <= a_2 <= ...; the monotone case of
-Problem 258, obtained by joining Lemma 2.2 and Lemma 2.14.
+integers satisfy 2 <= a_1 <= a_2 <= ..., obtained by joining Lemma 2.2
+and Lemma 2.14.
 
 [[erdos_1971_number_theoretic_results/theorem_2_26|theorem_2_26]]: For a monotonic integer sequence with a_n >= n^{11/12} for all large n,
 the series of phi(n) and of sigma(n) over a_1 through a_n are both
 irrational; with a_n = n it gives the irrationality of the sum of
-sigma(n)/n!, the case k = 1 of Problem 252.
+sigma(n)/n!.
 
 ***
 
@@ -74,10 +79,6 @@ irrational whenever a_n tends to infinity, and Theorem 2.26 proves the
 analogous irrationality for sigma(n) and phi(n) in place of d(n) under the
 stronger hypothesis that the monotonic integers a_n satisfy a_n >= n^{11/12},
 with Lemmas 2.27 and 2.29 giving the rationality criterion used.
-Problem 258 asks exactly whether sum tau(n)/(a_1...a_n) is irrational for every
-sequence tending to infinity; this paper is its source, supplying Theorem 2.23
-for monotonic a_n, Lemma 2.14 for a_n growing past (log n)^{3/4}, and Conjecture
-2.24 as the open statement.
 
 Source: <https://users.renyi.hu/~p_erdos/1971-21.pdf>. The scan prints no notice
 on pp. 635--636 or 645--646; the journal's issue page, which lists the
@@ -85,49 +86,24 @@ article at pp. 635--646, shows "© Copyright 1971 Pacific Journal of
 Mathematics. All rights reserved." (https://msp.org/pjm/1971/36-3/index.xhtml,
 read 2026-10-07), every other right reserved.
 
-For Problem 252 the relevant specialization is a_n = n, so that
-a_1 a_2 ... a_n = n!. Lemma 2.14 (p. 640), which the paper states without
-its standing monotonicity assumption ("we need not assume the monotonicity
-of a_n", nor even their positivity), needs only |a_n| > c (log n)^{3/4} for
-all n with some c > 0, which a_n = n satisfies with c = 1; it gives the
-irrationality of sum d(n)/n!, the k = 0 case (the divisor-count series, a
-variant outside erdosproblems.com's k >= 1 question). Theorem 2.26 (p. 642)
-needs a monotonic sequence of integers with a_n >= n^{11/12} for all large n,
-which a_n = n satisfies; it gives the irrationality of sum sigma(n)/n! and of
-sum phi(n)/n!, the k = 1 case of Problem 252. The section's standing convention
+The specialization a_n = n gives a_1 a_2 ... a_n = n!. Lemma 2.14 (p. 640),
+which the paper states without its standing monotonicity assumption ("we
+need not assume the monotonicity of a_n", nor even their positivity), needs
+only |a_n| > c (log n)^{3/4} for all n with some c > 0, which a_n = n
+satisfies with c = 1; it gives the irrationality of sum d(n)/n!. Theorem 2.26
+(p. 642) needs a monotonic sequence of integers with a_n >= n^{11/12} for all
+large n, which a_n = n satisfies; it gives the irrationality of
+sum sigma(n)/n! and of sum phi(n)/n!. The section's standing convention
 2 <= a_1 for the series (2.1) (p. 638) is not met by a_1 = 1, and Lemma 2.27
 assumes a_n >= 2; the sequence 2, 2, 3, 4, 5, ... meets both and every
 hypothesis above, and its series are exactly half of the n! series, so the
-specialization holds. This reduction is the compilation's, at
+specialization holds. This reduction is the corpus's own, at
 claims-checked depth (statements read on the page images; the proofs were
-read for structure, not checked).
-Schlage-Puchta 2006 attributes the k = 0 and k = 1 cases to a general result
-of Erdős and Straus, citing their 1974 paper (Pacific J. Math. 55, 85--92),
-not this one;
-Erdős 1988 and Friedlander–Luca–Stoiciu 2007 attribute k = 1 and k = 2 to
-Erdős and Kac (Monthly Problem 4518), and formal-conjectures cites the 1974
-Erdős–Straus paper for k = 1. The copy read for this card (12 pp.; 835,549
+read for structure, not checked). The paper states neither n! case, and its
+closing remark (p. 646) that similar results hold for sigma_k(n) gives no
+proof and no growth exponent. The copy read for this card (12 pp.; 835,549
 bytes) is the Rényi archive scan; its text layer garbles formulas, and the
 statements recorded on the result pages were read on the page images.
-
-**Bears on.** [[../wiki/problems/irrationality/E0258/_index|#258]]:
-[[erdos_1971_number_theoretic_results/theorem_2_23|Theorem 2.23]]
-proves the irrationality for every nondecreasing integer sequence with
-a_1 >= 2, and
-[[erdos_1971_number_theoretic_results/lemma_2_14|Lemma 2.14]]
-for every sequence with |a_n| > c(log n)^{3/4} for all n and some constant
-c > 0; the problem's
-question for every sequence tending to infinity is the paper's
-[[erdos_1971_number_theoretic_results/conjecture_2_24|Conjecture 2.24]],
-which the paper leaves open.
-[[../wiki/problems/irrationality/E0252/_index|#252]]:
-[[erdos_1971_number_theoretic_results/theorem_2_26|Theorem 2.26]]
-with a_n = n (through the reduction above) gives sum sigma(n)/n! irrational,
-the case k = 1; Lemma 2.14 or Theorem 2.23 gives sum d(n)/n! irrational, the
-divisor-count case k = 0, outside the problem's range k >= 1. The paper
-states neither n! case and proves nothing for k >= 2: its closing remark
-(p. 646) that similar results hold for sigma_k(n) gives no proof and no
-growth exponent.
 
 **Results.**
 
@@ -156,3 +132,36 @@ growth exponent.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Section 1 bounds residue sets modulo a prime p whose sums of
+different numbers of distinct elements stay distinct, the upper bound by the
+Erdős-Heilbronn method (Lemmas 1.4 and 1.5), which counts the distinct sums
+of t elements of a k-element set. On the cycle side,
+[[../wiki/theory/g0_cycles/L120_achievable_set_parametrization/_index|L120]]
+parametrizes the achievable set of cycle constants rho at a rung (n, k) as
+the sums of masses 3^{k-1-t} 2^{p_t+u_t} over valid displacements, an
+integer cycle point needing D = 2^n - 3^k to divide rho, and
+[[../wiki/theory/g0_cycles/L184_cycle_subsum_nondegeneracy/_index|L184]]
+shows that no proper subsum of a cycle's vanishing signed sum vanishes.
+Counts of distinct restricted sums of this kind could inform how the
+achievable rho-set concentrates modulo D, or the subsum structure L184
+studies; that is a possible technique, not a consumed result, since
+Section 1 works modulo a prime with a freely chosen residue set, while D
+need not be prime and the masses are fixed products of powers of 2 and 3.
+Section 2 proves irrationality of Cantor series sum f(n)/(a_1 ... a_n) for
+f = d, sigma and phi, through a rationality criterion for such series with
+integer numerators (Lemmas 2.27 and 2.29, on
+[[erdos_1971_number_theoretic_results/theorem_2_26|the Theorem 2.26 page]]).
+[[../wiki/theory/spine_potential/L527_g1_tower_kill/_index|L527]]
+is equivalent, by
+[[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601]],
+to the statement that every parity word with DIV* and H1 has a 2-adic seed
+with infinitely many nonzero binary digits, and
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/countable_family_exclusion_map/_index|the countable-family exclusion map]]
+owes a novelty check of its seed-irrationality link against the p-adic
+Cantor-series literature. The paper's criteria are archimedean and concern
+the numerators d, sigma and phi, so for those pages they are context and a
+template, not an input. No page of the corpus consumes any of its
+statements.

@@ -73,13 +73,3 @@ The edition read is identified on the
 **Read depth.** Claims checked: the definitions and the statements of
 Theorems 1 and 2 were read clause by clause on the printed pages. Nothing
 here is independently reviewed.
-
-## Bears on
-
-- [[../wiki/problems/ramsey_theory/E0439/_index|Problem 439]]: the problem
-  asks whether every finite coloring of the integers has a monochromatic
-  pair $x\ne y$ with $x+y$ a square. These definitions are the density
-  notions the paper works with; it shows on p. 209 that the squares are
-  not a sum intersector set (the
-  [[erdos_1977_differences_sums_integers_ii/remark_p209|p. 209 remark]]).
-  The paper does not pose the coloring question.

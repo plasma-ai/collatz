@@ -59,7 +59,8 @@ named on the
 
 ## Bears on
 
-- [[../wiki/problems/unit_fractions/E0282/_index|Problem 282]]: it constrains
-  the reduced fractions $a/q$ on which the odd greedy algorithm terminates
-  after two steps with first denominator $x_1$; it says nothing on
-  termination in general.
+- [[../wiki/problems/collatz/collatz_conjecture/_index|The Collatz conjecture]]:
+  an analogue only, as the
+  [[louwsma_martino_2023_rational_numbers_odd_greedy_expansion_fixed_length/_index|source card]]
+  explains; the result describes terminating runs and does not show that
+  every run terminates.

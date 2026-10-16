@@ -1,17 +1,20 @@
 ---
 name: sun_fang_2008_density_integers_form_p_1_2_n_arithmetic_progressions
-title: "SUN–FANG: ON THE DENSITY OF INTEGERS OF THE FORM (p−1)2^−n IN ARITHMETIC PROGRESSIONS"
+title: "Sun–Fang (2008): On the density of integers of the form (p−1)2^−n in arithmetic progressions"
 desc: |
-  Proves that in an arithmetic progression of odd integers the members k with
-  k 2^n + 1 prime for some n have positive lower density, unless a
-  coprimality test modulo the odd part of the modulus fails, when they have
-  density zero and the progression comes from a covering system.
+  In an arithmetic progression of odd integers s + mk, the members K with
+  K 2^n + 1 prime for some n have positive lower density unless 2^n s + 1
+  shares a factor with the odd part of m for every n; then they have density
+  zero and the progression comes from a covering system built on orders of 2
+  modulo primes. Context for the order-of-2 arguments of the cycle chapter.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-21T00:00:00Z
 updated: 2026-10-08T16:39:21Z
 ---
 
-# SUN–FANG: ON THE DENSITY OF INTEGERS OF THE FORM (p−1)2^−n IN ARITHMETIC PROGRESSIONS
+# Sun–Fang (2008): On the density of integers of the form (p−1)2^−n in arithmetic progressions
 
 [[_index|..]]
 
@@ -92,35 +95,11 @@ $K2^a+1$. The Section 1 Remark explains the converse construction by the Chinese
 remainder theorem and observes that a representable member must satisfy the
 exceptional equality $K2^n+1=p_i$, leaving a density-zero set (p. 432).
 
-## Relation to E1113
-
-This source bears on [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]].
-
-Use $K$ for the odd integer in E1113, reserving the paper's $m$ for an
-arithmetic-progression modulus. Then
-
-$K\text{ is Sierpiński}\quad\Longleftrightarrow\quad K2^n+1\text{ is composite for every }n\geq0,$
-
-and for odd $K>1$ the term $n=0$ is even and composite automatically, whereas
-$K\in\mathcal R$ means that at least one of these terms is prime. A finite
-covering set for $K$ is a finite set of odd primes $C$ such that every exponent
-$n\geq1$ has some $q\in C$ with $q\mid K2^n+1$.
-
-The result does not resolve E1113. Its density-zero Corollary concerns whole
-arithmetic progressions, and its density-zero construction supplies finite
-covers, so it cannot itself produce the no-finite-cover example that E1113
-asks for.
-
 **Read status.** Claims checked: the Theorem and Corollary (p. 433), the
 Remark of Section 1 (p. 432) and Lemmas 3, 4 and 5 (pp. 433-434) were read
 clause by clause on the printed pages. The proofs (pp. 433-435) were read but
 not checked step by step; Lemmas 3 and 5 are quoted from Erdős and Odlyzko
 without proof.
-
-**Bears on.** [[../wiki/problems/covering_systems/E1113/_index|#1113]]: the
-Theorem and Corollary concern whole progressions and finite covering systems,
-and do not decide whether a Sierpiński number without a finite covering set
-exists.
 
 **Results.**
 [[sun_fang_2008_density_integers_form_p_1_2_n_arithmetic_progressions/theorem_p433|Theorem]]
@@ -131,3 +110,23 @@ Theorem, summarized on its page.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context for the order-of-2 arguments of
+[[../wiki/theory/g0_cycles/_index|the cycle chapter]], not a consumed result:
+no claim or research page uses the paper. Its part (b) runs on the periodicity
+of divisibility in the exponent: an odd prime $p$ that divides some $2^as+1$
+divides exactly those with $a$ in one residue class modulo
+$\operatorname{ord}_p(2)$, and these classes, for the primes dividing $m'$,
+form the covering system (p. 435).
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]] states
+the two-base form of the same periodicity for $D=2^n-3^k$: a prime $p$ divides
+$2^a-3^b$ exactly when $(a,-b)$ lies in the exponent lattice $L_p$, of index
+$\operatorname{lcm}(\operatorname{ord}_p2,\operatorname{ord}_p3)$. The paper
+uses no primitive-divisor theorem: the Remark (p. 432) assumes distinct primes
+$p_i\mid2^{m_i}-1$, whereas
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]] is the corpus's
+primitive-divisor argument for $2^n-3^k$ along a ray, through Zsigmondy's
+theorem. The paper treats the one-parameter family $K2^n+1$ and densities of
+residue classes; it states nothing about $2^n-3^k$ or about cycles.

@@ -59,9 +59,3 @@ $(\mathcal A+_{G_n}\mathcal A)\times(\mathcal A\cdot_{G_n}\mathcal A)$ in at
 least $n(2m/n)^2$ incidences by Cauchy--Schwarz over the degrees, and the
 Szemerédi--Trotter theorem bounds the incidences above. The ratio version
 uses the lines $y=(x-a)/b$.
-
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0808/_index|#808]]:
-the paper's lower bound on the sums and products along the edges of any
-graph, the quantity the problem concerns, for every set of $n$ reals and
-every graph with $m$ edges; by the paper's comparison it beats the trivial
-$\sqrt m$ only when $m>n^{7/4}$.

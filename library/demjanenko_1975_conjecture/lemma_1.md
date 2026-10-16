@@ -71,7 +71,6 @@ named on the
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0674/_index|Problem 674]]: the
-  lemma is a step of the paper's proof that every solution of
-  $x^xy^y=z^z$ with $x,y,z>1$ has $x$, $y$, $z$ with the same prime
-  divisors; it does not address whether solutions exist.
+Weak technique context for
+[[../wiki/problems/collatz/no_nontrivial_cycles/_index|the no-nontrivial-cycles problem]],
+as the source card explains; no lead or claim consumes it.

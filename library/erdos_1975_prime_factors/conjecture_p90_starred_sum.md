@@ -3,8 +3,7 @@ name: erdos_1975_prime_factors/conjecture_p90_starred_sum
 title: "Conjecture (p. 90): the starred reciprocal sum over primes with n mod p in (p/2, p)"
 desc: |
   The conjecture that the sum of 1/p over primes p <= n for which
-  n = kp + r with p/2 < r < p equals (1/2 + o(1)) log log n; the source of
-  Problem 726.
+  n = kp + r with p/2 < r < p equals (1/2 + o(1)) log log n.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -43,10 +42,3 @@ None; a conjecture.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0726/_index|Problem 726]]: this is
-  the problem's asymptotic as posed, the sum of $1/p$ over primes $p\le n$
-  with $n\bmod p\in(p/2,p)$ being asymptotic to $\frac12\log\log n$. The
-  paper records no result on it.

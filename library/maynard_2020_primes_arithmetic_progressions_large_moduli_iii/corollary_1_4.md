@@ -62,7 +62,8 @@ theorem.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0158/_index|Problem 158]]: the paper does
-  not mention the problem. The corollary counts primes in single progressions
-  to almost all suitably factored moduli up to $x^{1/2+\delta}$, and bounds no
-  set with few representations as a sum of two elements.
+- [[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|The conditional-routes market under L315]]:
+  context only; a possible technique for finding primes in prescribed classes,
+  a step in the construction behind the GRH-ARTIN row's prime reservoir, as the
+  [[maynard_2020_primes_arithmetic_progressions_large_moduli_iii/_index|source card]]
+  says.

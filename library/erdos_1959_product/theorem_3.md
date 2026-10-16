@@ -52,10 +52,3 @@ coefficients, at least $2n$.
 ## Dependencies
 
 None beyond Parseval's identity.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E0256/_index|Problem 256]]: the problem asks
-  to estimate $f(n)$, defined there as here. Theorem 3 is a lower bound for
-  $f(n)$; it does not determine the order of $f(n)$ and does not bear on
-  whether $\log f(n)\gg n^c$.

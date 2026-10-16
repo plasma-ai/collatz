@@ -1,16 +1,20 @@
 ---
 name: bui_2023_power_savings_counting_solutions_polynomial_factorial
+title: "Bui–Pratt–Zaharescu (2023): Power savings for counting solutions to polynomial-factorial equations"
 desc: |
   Gives a power-saving bound C(P,s) N^{33/34} on the number of n in [N, 2N)
-  with s n! = P(x) for some integer x, for a fixed integer polynomial P of
-  degree at least 2 and a fixed nonzero integer s, improving Berend and
-  Osgood's o(N) and covering the Brocard-Ramanujan equation.
+  with s n! = P(x) for some integer x, for fixed integer P of degree at least
+  2 and fixed s != 0, covering the Brocard-Ramanujan equation, by Pade
+  approximation with Siegel's lemma and a nonvanishing determinant: the
+  toolkit of G1's Rhin measure (L328) and Mahler pinches (L697, L699).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T17:04:21Z
 ---
 
-# bui_2023_power_savings_counting_solutions_polynomial_factorial
+# Bui–Pratt–Zaharescu (2023): Power savings for counting solutions to polynomial-factorial equations
 
 [[_index|..]]
 
@@ -108,14 +112,27 @@ proposition that carries the sharper exponent:
 
 Source: <https://arxiv.org/abs/2204.08423v1>.
 
-**Bears on.** [[../wiki/problems/factorials_binomials/E0393/_index|#393]]:
-if $f(n)=m$, the problem page reduces $n!$ to a value $P_S(a)$ of one of
-finitely many integer polynomials of degree at least $2$ determined by $m$;
-Theorem 1.1 with $s=1$, summed over those polynomials and dyadic ranges,
-then gives at most $O_m(N^{33/34})$ integers $n\le N$ with $f(n)=m$, and
-Proposition 3.2 with Remark 1.4 gives $O_{m,\epsilon}(N^{12\sqrt2-16+\epsilon})$.
-The reduction is the problem page's; the paper names no such $f$, and the
-bound does not decide the growth of $f(n)$.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result. The paper's engine
+(§§ 4--7) is Padé approximation: initial Padé polynomials from Siegel's lemma
+with control of the denominators of binomial coefficients, a nonvanishing
+determinant for their independence, and the simultaneous rational
+approximations to two algebraic values that result. The G1 tower uses the
+same family of tools:
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] derives
+the anchored depth law, an effective irrationality measure for $\log_23$,
+from the Padé-approximant chain of
+[[rhin_1987_pade_effective_measures/_index|Rhin (1987)]], and
+[[../wiki/theory/g1_tower/L697_degree_one_mahler_pinch/_index|L697]] and
+[[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]
+prove irrationality of Mahler-type values at $q=(2/3)^D$ by Padé pinches,
+L699 with a Padé existence step by dimension count and a nonvanishing step.
+The paper approximates the algebraic values $\omega_i(1/n)$ of display (6) in
+order to count factorial values of polynomials; it says nothing about
+$\log_23$, Mahler functions or 2-adic values, and offers at most a worked
+model of the Siegel-lemma and determinant steps. No lead or claim consumes
+it, and no verdict changes.

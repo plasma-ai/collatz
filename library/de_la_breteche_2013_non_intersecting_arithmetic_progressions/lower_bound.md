@@ -132,9 +132,11 @@ first decoding step also needs $k=0$. Estimate (2) supplies that endpoint
 directly. The lower interval bound $x/2^{r+1}$ is the exact product
 bound already present in the construction, made explicit here.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]]; the location
-of all moduli near the upper scale also supplies the lower-construction
-input for [[../wiki/problems/covering_systems/E1190/_index|Problem 1190]]. No later sharp
-upper bound is assumed. This refines the prime-chain idea in
+**Bears on.** Context only for
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]],
+as the
+[[de_la_breteche_2013_non_intersecting_arithmetic_progressions/_index|source card]]
+records. No later sharp upper bound is assumed. This refines the prime-chain
+idea in
 [[crootiii_2003_non_intersecting_arithmetic_progressions/lower_bound|Croot's construction]]
 using prime indices as residues.

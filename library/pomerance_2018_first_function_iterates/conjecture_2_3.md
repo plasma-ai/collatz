@@ -42,7 +42,5 @@ None. Read depth: claims checked; the statement was read on p. 5.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0955/_index|Problem 955]]: the
-  conjecture is the problem's statement, with the same function $s$ and the
-  same notion of density. The paper states it as a conjecture and proves
-  nothing toward it; its Theorem 2.4 is conditional on it.
+Context only, through the source card's tie to the
+[[../wiki/problems/collatz/no_divergent_orbit/_index|no-divergent-orbit problem]].

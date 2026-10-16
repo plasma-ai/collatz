@@ -47,11 +47,3 @@ their unions.
 **Read depth.** Claims checked: the statement was read clause by clause on the
 page image of p. 284, and the proof on the same page was read in full and
 followed, given Corollary 3. Nothing here is independently reviewed.
-
-## Bears on
-
-- [[../wiki/problems/ramsey_theory/E0531/_index|Problem 531]]: with $r=2$ and
-  $l=k$, the existence of the problem's $F(k)$ (Folkman's theorem), which the
-  problem page records as known; the paper's bound
-  $N'(l,r)=2^{N(l,r)}$, with $N(l,r)$ from the main theorem, is not explicit
-  and does not bear on the growth the problem asks for.

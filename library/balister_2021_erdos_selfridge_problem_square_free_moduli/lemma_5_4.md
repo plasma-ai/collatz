@@ -172,7 +172,3 @@ as just described. Their validity does not depend on optimality, solver
 correctness, or floating-point tolerances. The source's illustrative count
 of 6025640717 fully specified representatives is not needed or separately
 replayed; the exhaustive pruned tree proves the required universal assertion.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Erdős Problem 7]], the odd-covering problem.

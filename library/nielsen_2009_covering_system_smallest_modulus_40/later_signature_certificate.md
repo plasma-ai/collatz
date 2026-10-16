@@ -176,5 +176,3 @@ This certificate concerns regular leaves. The
 [[nielsen_2009_covering_system_smallest_modulus_40/arrow_finitization|finite-arrow lemma]]
 separates terminal moduli by fresh primes after regular injectivity has been
 proved.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

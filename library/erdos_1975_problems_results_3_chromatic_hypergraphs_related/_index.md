@@ -1,14 +1,20 @@
 ---
 name: erdos_1975_problems_results_3_chromatic_hypergraphs_related
+title: "Erdős–Lovász (1975): Problems and results on 3-chromatic hypergraphs"
 desc: |
   Shows simplicity or the clique property forces strong structure on
-  3-chromatic uniform hypergraphs, with degree, size and covering bounds.
+  3-chromatic uniform hypergraphs, with degree, size and covering bounds; its
+  Section 2 lemma, the symmetric local lemma, yields colorings meeting every
+  translate of a set. Context for the lacunary-avoidance method of the
+  Peres-Schlag card; not consumed.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# erdos_1975_problems_results_3_chromatic_hypergraphs_related
+# Erdős–Lovász (1975): Problems and results on 3-chromatic hypergraphs
 
 [[_index|..]]
 
@@ -58,20 +64,9 @@ paper proves this on pp. 622--623 by the method of Theorem 7. Theorem 10
 q(r) of edges of an r-uniform clique not coverable by fewer than r points
 (edges, as p. 624 says), its upper bound proved (p. 624) for r = p^a + 1 from
 4 r^{3/2} log r random lines of a finite projective plane; whether q(r) < cr
-is called a challenging problem, with q(r) < cr log r believed. Problem 901 is
-the estimation of m_2(r) from the introduction; problem 833 is the (1+c)^r
-degree question, whose exponential growth the k=2 case of Theorem 2 supplies
-(degree > 2^{r-1}/4r, which beats (1+c)^r only for r large, the
-Lovasz-Woodall bound r covering small r); problem 836 is the
-clique vertex-count and intersection questions of Theorem 8 and the r/log r
-remark; problem 21 is exactly the q(r) < cr question left open after Theorem
-10 (erdosproblems.com writes n for r).
+is called a challenging problem, with q(r) < cr log r believed.
 
 Source: <https://users.renyi.hu/~p_erdos/1975-34.pdf>.
-
-**Bears on.** [[../wiki/problems/set_systems/E0021/_index|#21]],
-[[../wiki/problems/graph_coloring/E0833/_index|#833]], [[../wiki/problems/graph_coloring/E0836/_index|#836]],
-[[../wiki/problems/set_systems/E0901/_index|#901]]
 
 **Results.**
 
@@ -102,3 +97,26 @@ Source: <https://users.renyi.hu/~p_erdos/1975-34.pdf>.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The Lemma of Section 2 is a
+symmetric local lemma: if each event $A_i$ is independent of the events not
+adjacent to it in a graph of maximum degree $d$, and $P(A_i)\le1/4d$, then with
+positive probability no $A_i$ occurs. The paper proves Theorems 2 to 4 with it,
+coloring at random and avoiding every bad edge at once; Theorem 4 answers the
+stronger form of Straus's problem, a $k$-coloring of the lattice points in which
+every translate of a large set $S$ of $r$ points holds at least
+$(1-\epsilon)r/k$ points of each color. The
+[[peres_schlag_2010_lacunary_sequences/_index|Peres–Schlag card]] records that
+its Theorem 1.1, a real multiplier keeping every term of a lacunary sequence of
+positive integers a fixed distance from the integers, is proved with the Lovász
+local lemma; the
+[[diophantine_rational_approximation|rational-approximation shelf]] keeps that
+theorem, under Lacunary avoidance, as a test of which arithmetic assumption a
+proposed distribution argument needs.
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+asks for avoidance of the same kind along $x(3/2)^n$, a sequence that is not
+integral, so the lacunary theorem does not apply to it as stated. This paper
+says nothing about lacunary sequences, multipliers, Collatz orbits or the powers
+of $3/2$.

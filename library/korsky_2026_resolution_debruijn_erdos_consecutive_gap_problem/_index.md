@@ -1,18 +1,21 @@
 ---
 name: korsky_2026_resolution_debruijn_erdos_consecutive_gap_problem
-title: "Korsky: A resolution of the de Bruijn–Erdős consecutive-gap problem"
+title: "Korsky (2026): A resolution of the de Bruijn–Erdős consecutive-gap problem"
 desc: |
   Claims all three parts of the 1949 de Bruijn–Erdős conjecture in
-  mean-normalized form for sequences of distinct points, with the two
-  one-sided excesses at least a constant times root log r and the ratio at
-  least 1 + log r/(100 r); an unrefereed, AI-assisted preprint registered as
-  a proof claim for Problem 1221, with no acceptance evidence found.
+  mean-normalized form for sequences of distinct points on the circle: n
+  times the largest and smallest r-spans stray from r by c root log r, and
+  their ratio exceeds 1 + log r/(100 r), infinitely often. Unrefereed,
+  AI-assisted preprint; uniform-distribution context for the log2 3
+  rotation and the three-gap material.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-28T03:00:00Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# Korsky: A resolution of the de Bruijn–Erdős consecutive-gap problem
+# Korsky (2026): A resolution of the de Bruijn–Erdős consecutive-gap problem
 
 [[_index|..]]
 
@@ -31,18 +34,13 @@ problem*, arXiv:2609.07196, math.CO; v1 of 7 September 2026 (the ratio
 part only, per the arXiv comment on v2), v2 of 9 September 2026, 16
 pages, manuscript dated September 8, 2026. Unrefereed; no journal
 reference on arXiv and no published version found (Crossref, 2026-09-27).
-Suggested key [Ko26b].
 
 **Retained artifact.** The
 [folder-name PDF](korsky_2026_resolution_debruijn_erdos_consecutive_gap_problem.pdf)
 is arXiv v2, retrieved from <https://arxiv.org/pdf/2609.07196v2>; the arXiv v2
 LaTeX source and HTML rendering were fetched too, and the arXiv
 metadata sits in the `.arxiv/` sidecar. The text layer was read. Version 1 is
-not held. The external link of the proof claim registered for Problem 1221 on
-erdosproblems.com (submitted 2026-09-08) is a Google Drive copy of the same
-manuscript (16 pages, dated September 8, 2026; 436,470 bytes), whose extracted
-text agrees with the arXiv v2 text apart from the arXiv stamp line (compared
-here); it is not held. The arXiv record (https://arxiv.org/abs/2609.07196, read
+not held. The arXiv record (https://arxiv.org/abs/2609.07196, read
 2026-10-02) names the Creative Commons Attribution 4.0 license.
 
 **Read status.** Claims checked for Theorem 1.1 (p. 2) and the
@@ -57,8 +55,7 @@ ideas, for developing and auditing the $L^1$ transport and localization
 argument, for reviewing the proof and for revising the exposition, and
 that "The author independently checked the arguments and calculations
 and assumes full responsibility for all mathematical claims"; the system
-is not named here. The erdosproblems.com proof-claim note by the author says the
-document was posted in a preliminary form ahead of the preprint.
+is not named here.
 Standing in this corpus: claimed, unrefereed, unreviewed.
 
 ## Overview
@@ -77,13 +74,13 @@ $$
 
 over sequences $X$ of distinct points (p. 1--2). These are the constants
 $\Lambda_r$, $\lambda_r$, $\mu_r$ of
-[[debruijn_erdos_1949_sequences_points_circle/_index|de Bruijn and Erdős 1949]]
-and of erdosproblems.com's Problem 1221, restricted to sequences of distinct
-points. The paper restates the 1949 conjecture as $\bar A_r-r\to\infty$,
-$r-\underline A_r\to\infty$ and $r(\mu_r-1)\to\infty$ (p. 2), which is the
-mean-normalized reading of the note's Section 6 wording, and notes (p. 3)
-that in the notation $\hat M=M/r$, $\hat m=m/r$ its first two quantities
-are exactly $\limsup r(n\hat M_n^{(r)}-1)$ and $\limsup r(1-n\hat m_n^{(r)})$.
+[[debruijn_erdos_1949_sequences_points_circle/_index|de Bruijn and Erdős 1949]],
+restricted to sequences of distinct points. The paper restates the 1949
+conjecture as $\bar A_r-r\to\infty$, $r-\underline A_r\to\infty$ and
+$r(\mu_r-1)\to\infty$ (p. 2), which is the mean-normalized reading of the
+note's Section 6 wording, and notes (p. 3) that in the notation $\hat M=M/r$,
+$\hat m=m/r$ its first two quantities are exactly
+$\limsup r(n\hat M_n^{(r)}-1)$ and $\limsup r(1-n\hat m_n^{(r)})$.
 
 [[korsky_2026_resolution_debruijn_erdos_consecutive_gap_problem/theorem_1_1|Theorem 1.1]]
 (p. 2) asserts that for some absolute constants $c>0$ and $r_0$, each
@@ -130,25 +127,38 @@ from Recent Progress in Analytic Number Theory, vol. 2, 1981) force an
 error of order $\sqrt{\log L}$ (Lemma 7.2), which Section 8 (p. 15)
 turns into a contradiction for large $r$.
 
-## Relation to Problem 1221
+## Scope of the claim
 
 Theorem 1.1 addresses the mean-normalized reading of the three-part
 question, which is the only nontrivial reading of its first two parts
-(erdosproblems.com's literal $r(\Lambda_r-1)$ is trivially unbounded and its
+(the 1949 note's literal $r(\Lambda_r-1)$ is trivially unbounded and its
 literal $r(1-\lambda_r)$ tends to $-\infty$; see the
 [[debruijn_erdos_1949_sequences_points_circle/conjecture_p17|conjecture page]]).
-Its third part is erdosproblems.com's third part restricted to sequences of
+Its third part is the note's third part restricted to sequences of
 distinct points. Two fidelity points are recorded on the result page: the
 theorem's infimum and supremum run over sequences of distinct points,
-while neither the erdosproblems.com wording nor the 1949 note's Section 1
-excludes coincident points, and whether the constants agree over the two
-families is not settled in the sources read; and the paper's constants $c$,
-$r_0$ are unspecified. erdosproblems.com showed the problem OPEN with this as
-its one registered proof claim, the community database keeps the entry open, and
-the two erdosproblems.com comments on the claim (10 September 2026) discuss the
-speed of posting and the attribution of the AI's role, not the mathematics. The
-preprint therefore does not change the problem's status here.
+while the 1949 note's Section 1 does not exclude coincident points, and
+whether the constants agree over the two families is not settled in the
+sources read; and the paper's constants $c$, $r_0$ are unspecified.
 
-**Bears on.** [[../wiki/problems/analysis/E1221/_index|Problem 1221]]: a claimed proof of
-all three parts under the mean-normalized reading, for distinct points;
-claimed, unrefereed, unreviewed.
+## Bears on
+
+**Bears on.** Indirect: uniform-distribution context for the corpus's
+rotation material, not a consumed result. The
+[[../wiki/research/g2_divergence/z/_index|z family]] works with mechanical
+words whose slope is set by log2 3, codings of an irrational rotation, and
+the three-gap material it draws on is carried on
+[[slater_1967_pcps/_index|Slater (1967)]] and
+[[alessandri_berthe_1998_three_distance_theorems/_index|Alessandri–Berthé (1998)]],
+named by the
+[[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/slater_return_times/_index|slater_return_times lead]]
+and found off its hypotheses on the cycle side by
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/three_gap_rotation_port/_index|three_gap_rotation_port]].
+Theorem 1.1 holds for every sequence of distinct points on the circle, so
+it applies to the orbit of $n\log_2 3$ mod 1: what it could supply is a
+lower bound on how unevenly any such sequence spaces its $r$-spans, and
+its finite-prefix form of Schmidt's discrepancy theorem (Theorem 4.1) is a
+possible technique. It says nothing about a particular rotation, whose
+gaps the three-distance theorem already describes exactly, nor about
+return times or intercepts, and no claim in the corpus uses it; the
+theorem itself is claimed, unrefereed and unreviewed.

@@ -74,6 +74,4 @@ and the
 [[cochrane_1996_covering_congruences_higher_dimensions/higher_dimensional_extension|extension to more variables]]
 are proved separately.
 
-**Bears on.** Higher-dimensional analogs of covering systems. This
-construction does not settle the one-dimensional odd-covering question in
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]].
+**Bears on.** Higher-dimensional analogs of covering systems.

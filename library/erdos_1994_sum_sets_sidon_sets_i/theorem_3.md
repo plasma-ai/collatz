@@ -49,9 +49,3 @@ for large $n$ is below $3n^{1/2}$.
 ## Dependencies
 
 None beyond the cited construction.
-
-## Bears on
-
-No Erdős problem page of the corpus consumes this theorem. The set it builds
-is not shown to be a maximal Sidon set, so it says nothing on
-[[../wiki/problems/additive_bases/E0156/_index|Problem 156]].

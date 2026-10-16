@@ -3,8 +3,8 @@ name: erdos_1994_sum_sets_sidon_sets_i/problem_9
 title: "Problem 9 (pp. 346–347): extending the Sidon results to B_2[g] sets"
 desc: |
   The paper's Problem 9 defines B_2[g] sets, proposes extending its results to
-  them, and asks whether every infinite B_2[2] set has liminf A(n)n^{-1/2} =
-  0, the question of Problem 158.
+  them, and asks whether every infinite B_2[2] set has
+  liminf A(n)n^{-1/2} = 0.
 created: 2026-10-08T15:50:52Z
 updated: 2026-10-08T15:50:52Z
 ---
@@ -49,10 +49,3 @@ question has no proof to check.
 
 (11.1), recalled on p. 343; see
 [[erdos_1994_sum_sets_sidon_sets_i/theorem_5|Theorem 5]].
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0158/_index|Problem 158]]: the displayed
-  question is this problem, with $A(n)=|\mathcal A\cap\{1,\ldots,n\}|$ and
-  at most two solutions of $a+a'=n$, $a\le a'$. For Sidon sets, (11.1)
-  answers it yes. The paper poses the $B_2[2]$ case and does not resolve it.

@@ -1,18 +1,20 @@
 ---
 name: openai_2026_prime_predecessors_even_number_prime_factors
+title: "OpenAI (2026): Prime predecessors with an even number of prime factors"
 desc: |
-  A 45-page release manuscript claiming infinitely many primes p for which
-  p-1 is squarefree with an even number of prime factors, so that
-  mu(p-1)=1, by sieving weights that force an odd number of prime factors
-  in (p-1)/2 with a parity-twisted Type II estimate; it names no Erdős
-  problem, and the release's Artin-conjecture manuscript cites its Lemmas 3.1
-  and 3.3.
+  Release manuscript claiming infinitely many primes p with p-1 squarefree
+  and an even number of prime factors (mu(p-1)=1), by sieve weights forcing
+  an odd number of prime factors in (p-1)/2 and a parity-twisted Type II
+  estimate. Its Lemmas 3.1 and 3.3 feed the release's Artin manuscript,
+  whose base-2 prime supply L315's conditional-routes market records.
+tags: []
+sources: []
 license: Apache-2.0
 created: 2026-10-12T23:13:55Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# openai_2026_prime_predecessors_even_number_prime_factors
+# OpenAI (2026): Prime predecessors with an even number of prime factors
 
 [[_index|..]]
 
@@ -109,7 +111,7 @@ Appendix A. The release holds no other dated version of this manuscript, and its
 history file records no change to it. Outside the family, the release's
 Artin-conjecture manuscript, *Primitive roots for every admissible integer
 base* (October 4, 2026), filed at
-[[integer_sequences/openai_2026_primitive_roots_admissible_integer_base/_index|the Artin card]],
+[[openai_2026_primitive_roots_every_admissible_integer_base/_index|the Artin card]],
 lists this manuscript as its reference [22] with the note "Section 3,
 especially Lemmas 3.1 and 3.3". Its three citations all sit in the proof of
 its Proposition 10.3, a rough-factor Type II estimate on which its Theorem 1.1
@@ -256,14 +258,16 @@ and the TeX build directory; there is no `verification/` folder.
 
 ## Bears on
 
-The manuscript names no Erdős problem, and no problem page is identified as
-using it. A search of the problem pages' statements and assessments for the
-squarefreeness or the parity of the number of prime factors of $p-1$, for
-$\mu(p-1)$, $\Omega(p-1)$ and $\omega(p-1)$, and for shifted primes found no
-page whose question or recorded argument turns on these objects: the pages
-that use smooth shifted primes (Problems 821 and 1057) rest on the
-smoothness of $p-1$, which this manuscript does not address, and the mention
-of the parity problem on the page of Problem 385 concerns semiprimes in short
-intervals. Lemmas 3.1 and 3.3 reach problem pages only at second hand,
-through the Artin manuscript's Theorem 1.1, whose card records its own rows
-(Problems 985 and 429); this card adds none.
+**Bears on.** The manuscript reaches the corpus at second hand. Its Lemmas 3.1
+and 3.3 enter the proof of Proposition 10.3 in the release's Artin manuscript,
+carded at
+[[openai_2026_primitive_roots_every_admissible_integer_base/_index|the Artin card]]
+(Companions above), whose Theorem 1.1 at a = 2 is the unconditional thin supply
+of primes with primitive root 2 that
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|the conditional-routes market under L315]]
+records beside its GRH-ARTIN row, a row the market finds killed for its target;
+the Artin card counts the companion preprints' inputs among what it consumes as
+claimed. This card checks the two lemmas' statements only, so it supplies the
+claims-checked statements behind one input of that chain and verifies no step
+of it. Theorem 1.1, on the parity of $\Omega(p-1)$, and the sieve weights of
+Sections 4--8 bear on no page of the corpus, and no claim's standing changes.

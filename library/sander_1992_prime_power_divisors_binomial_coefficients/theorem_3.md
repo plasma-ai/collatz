@@ -58,7 +58,10 @@ structure only.
 
 ## Bears on
 
-No Erdős problem directly; it is the step from
+It is the step from
 [[sander_1992_prime_power_divisors_binomial_coefficients/theorem_2|Theorem 2]] to
-[[sander_1992_prime_power_divisors_binomial_coefficients/theorem_1|Theorem 1]], which bears on
-[[../wiki/problems/factorials_binomials/E0175/_index|Problem 175]].
+[[sander_1992_prime_power_divisors_binomial_coefficients/theorem_1|Theorem 1]].
+The
+[[sander_1992_prime_power_divisors_binomial_coefficients/_index|source card]]
+relates it to
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]].

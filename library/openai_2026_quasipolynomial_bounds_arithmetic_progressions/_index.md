@@ -1,36 +1,39 @@
 ---
 name: openai_2026_quasipolynomial_bounds_arithmetic_progressions
+title: "OpenAI (2026): Quasipolynomial Bounds for Arithmetic Progressions"
 desc: |
-  Claims $r_k(N)\le C_kN\exp(-c_k(\log N)^{\varepsilon_k})$ for every fixed
-  $k\ge3$ by a density increment on triangular polynomial cells, with the
-  Leng--Sah--Sawhney inverse theorem and Schoen--Sisask almost-periodicity as
-  inputs; summed over dyadic blocks, the claimed bound would settle the
-  reciprocal-sum conjecture (Problem 3), and it bears on Problems 139, 140,
-  142, 169, 201 and 219.
+  Claims r_k(N) <= C_k N exp(-c_k (log N)^(eps_k)) for every fixed k >= 3 by
+  a density increment on triangular polynomial cells, with the
+  Leng-Sah-Sawhney inverse theorem and Schoen-Sisask almost-periodicity as
+  inputs, and the reciprocal-sum theorem by dyadic summation. Unrefereed
+  release preprint; claims checked, proofs not verified. Context and a
+  possible technique for the density-increment entries on L528's doors.
+tags: []
+sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# openai_2026_quasipolynomial_bounds_arithmetic_progressions
+# OpenAI (2026): Quasipolynomial Bounds for Arithmetic Progressions
 
 [[_index|..]]
 
 [[openai_2026_quasipolynomial_bounds_arithmetic_progressions/corollary_11_2|corollary_11_2]]: The claimed uniform bound H_k on the reciprocal sum of every set of positive
 integers with no k-term progression, with H_k the dyadic sum of r_k(2^m)/2^m;
-the finiteness of f(k) in Problem 169, without a numerical estimate.
+no numerical value of H_k follows.
 
-[[openai_2026_quasipolynomial_bounds_arithmetic_progressions/corollary_1_2|corollary_1_2]]: The claimed resolution of Erdős's reciprocal-sum conjecture (Problem 3):
-every set of positive integers with divergent reciprocal sum contains
-nonconstant arithmetic progressions of every finite length, deduced from
-Theorem 1.1 by summing the density bound over dyadic blocks.
+[[openai_2026_quasipolynomial_bounds_arithmetic_progressions/corollary_1_2|corollary_1_2]]: The claimed resolution of Erdős's reciprocal-sum conjecture: every set of
+positive integers with divergent reciprocal sum contains nonconstant
+arithmetic progressions of every finite length, deduced from Theorem 1.1
+by summing the density bound over dyadic blocks.
 
 [[openai_2026_quasipolynomial_bounds_arithmetic_progressions/openai_2026_quasipolynomial_bounds_arithmetic_progressions.pdf|openai_2026_quasipolynomial_bounds_arithmetic_progressions.pdf]]: ...
 
 [[openai_2026_quasipolynomial_bounds_arithmetic_progressions/theorem_1_1|theorem_1_1]]: The claimed stretched-exponential density bound for k-term-progression-free
 subsets of the first N integers, for every fixed k, which the manuscript
 proves by iterating a density increment on triangular polynomial cells;
-the quantitative source of its claimed resolution of Problem 3.
+the quantitative source of its claimed reciprocal-sum theorem.
 
 ***
 
@@ -84,19 +87,13 @@ library's `Model.lean` defines it, is the saving $\exp(-c(\log\log N)^{1+\eta})$
 for each fixed $k\ge3$, a weaker form than
 [[openai_2026_quasipolynomial_bounds_arithmetic_progressions/theorem_1_1|Theorem 1.1]]'s
 $\exp(-c_k(\log N)^{\varepsilon_k})$, though still one that gives dyadic
-summability. The corpus's verification built
-`OAI.Erdos3.manuscriptReciprocalProgressionTheorem` at the pinned revision and
-checked its axioms (`propext`, `Classical.choice` and `Quot.sound` only); the
-record is kept on the claim page of
-[[../wiki/problems/additive_combinatorics/E0003/_index|Problem 3]]. The
-release's other declarations were read statically and not built here. A Lean
-file is a formal statement about the release's own definitions, not a proof of
-the Erdős problem.
+summability. The release's declarations were read statically and not built
+here. A Lean file is a formal statement about the release's own definitions,
+not a proof of the reciprocal-sum conjecture.
 
 Companions. The release lists no other manuscript in the same family. The
 manuscript itself cites the release's *Quantitative Superexponential Bounds
-for van der Waerden Numbers*
-([[additive_combinatorics/openai_2026_quantitative_superexponential_bounds_van_der_waerden_numbers/_index|card]])
+for van der Waerden Numbers* (OpenAI, 2026), which the library does not hold,
 as the companion supplying the lower bound
 $W_r(k)>\exp((\log r)^2/(64\log2))$ for $r\ge256$, $k\ge3$, complementary to
 its own coloring threshold in Section 1.4.
@@ -273,44 +270,25 @@ is independently reviewed.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0003/_index|Problem 3]]: Corollary 1.2
-  is the problem's statement, progressions of every finite length in every
-  set with divergent reciprocal sum, so the manuscript claims a resolution of
-  the whole problem through the dyadic sum of Theorem 1.1; the claim is
-  unverified here, no step of the proof (Sections 2--10 and Appendices A--I)
-  was checked, and the page's status rests on acceptance evidence.
-- [[../wiki/problems/additive_combinatorics/E0142/_index|Problem 142]]: Theorem 1.1
-  is a claimed upper bound on $r_k(N)$, for $k\ge4$ stronger than the
-  recorded $N/(\log N)^c$ (Green--Tao, $k=4$) and
-  $N\exp(-(\log\log N)^{c_k})$ (Leng--Sah--Sawhney, $k\ge5$); it is not an
-  asymptotic formula, which is what the problem asks for, and the gap to
-  Behrend's lower bound remains; unverified here, no status change implied.
-- [[../wiki/problems/additive_combinatorics/E0169/_index|Problem 169]]: Corollary 11.2
-  claims $f(k)\le H_k=\sum_m2^{-m}r_k(2^m)<\infty$, the finiteness of $f(k)$
-  for each $k\ge3$; the constants $C_k,c_k,\varepsilon_k$ are not explicit, so
-  no numerical estimate of $f(k)$ follows, and nothing is said about
-  $f(k)/\log W(k)$; unverified here; the page's status rests on acceptance
-  evidence.
-- [[../wiki/problems/additive_combinatorics/E0201/_index|Problem 201]]: the manuscript
-  does not name $G_k(N)$; because the set $\{1,\ldots,N\}$ is one of the
-  $N$-element sets in the definition, $G_k(N)\le R_k(N)=r_k(N)$, so Theorem
-  1.1 would bound $G_k(N)$ above by $C_kN\exp(-c_k(\log N)^{\varepsilon_k})$;
-  this corpus's inference, a comparison only, saying nothing about the ratio
-  $R_3(N)/G_3(N)$; unverified here.
-- [[../wiki/problems/additive_combinatorics/E0139/_index|Problem 139]]: Theorem 1.1
-  implies $r_k(N)=o(N)$, the problem's statement, already proved
-  (Szemerédi); the manuscript claims a stronger quantitative form by a new
-  route; unverified here, and the page's status, resting on the accepted
-  proof, is not affected.
-- [[../wiki/problems/additive_combinatorics/E0140/_index|Problem 140]]: Theorem 1.1
-  with $k=3$ implies $r_3(N)\ll N/(\log N)^C$ for every $C$ (the remark after
-  Corollary 11.4), the problem's statement, already proved (Kelley--Meka);
-  the manuscript claims "no improvement of the three-term exponent" (p. 6),
-  so this is a new route to the problem's statement with an unspecified
-  exponent, not a claimed improvement of the known one; unverified here, no
-  status change.
-- [[../wiki/problems/additive_combinatorics/E0219/_index|Problem 219]]: Corollary 1.2
-  applied to the primes, whose reciprocal sum diverges, gives the problem's
-  statement, already proved (Green--Tao); Section 11.3 also re-derives the
-  Green--Tao dense-primes theorem from $r_k(N)=o(N/\log N)$; a new route,
-  unverified here, with the page's status resting on the accepted proof.
+**Bears on.** Two dormant ideation entries on L528's doors propose a
+density-increment dichotomy whose structured branch is Bohr
+almost-periodicity:
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover/_index|the shallow-hover door's Bohr-regularity squeeze]],
+which runs the dichotomy on the switching-time set of a near-periodic
+schedule, and
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_div_carry/_index|the DIV/CARRY door's pin-class Freiman dichotomy]],
+whose inverse step would give divergent-hover-mass orbits quantitative Bohr
+almost-periodicity. The manuscript is a density-increment iteration of that
+kind for every progression length: each round of Theorem 2.1 either rules
+out the current density certificate for a progression-free set or raises its
+threshold by a fixed factor on a slice, the degree-one step adapts
+Kelley--Meka and Bloom--Sisask on Bohr sets with Schoen--Sisask
+almost-periodicity as an input, and the iteration keeps the side losses
+polynomial in the log-density parameter. That is context and a possible
+technique for the entries, not a consumed result: its hypothesis is the
+absence of $k$-term progressions in a dense set of integers, not a property
+of the switching-time or pin sets the entries study; its conclusion is a
+density bound whose constants are not explicit, not a structure theorem for
+a given set; it says nothing about the carry cocycle or the kernel schedule
+floor; and it is an unrefereed release preprint whose proofs were not
+checked here. No claim or lead cites the source.

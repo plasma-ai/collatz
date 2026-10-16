@@ -61,7 +61,3 @@ union itself is meant (pp. 133--135).
 
 The lemma of Hajnal and Erdős recorded on the
 [[erdos_1978_set_theoretic/theorem_2|Theorem 2]] page.
-
-## Bears on
-
-No Erdős problem page of the corpus cites this result.

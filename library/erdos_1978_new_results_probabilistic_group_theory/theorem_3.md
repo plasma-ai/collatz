@@ -60,13 +60,3 @@ observation used), both as cited on p. 449.
 group theory, Comment. Math. Helv. 53 (1978), no. 3, 448--457,
 doi:10.1007/BF02566090; the edition read is named on the
 [[erdos_1978_new_results_probabilistic_group_theory/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/group_theory/E0543/_index|Problem 543]]: one family
-  of groups only. For $G=(\mathbb Z_2)^t$, in the paper's model of
-  independent choices with repetition, $k=\log_2n+\omega(1)$ elements cover
-  the group with probability tending to 1. The problem's $f(N)$ ranges over
-  every abelian group of order $N$, so the theorem does not decide it; with
-  Theorem 2 it shows that the covering threshold depends on the group's
-  structure.

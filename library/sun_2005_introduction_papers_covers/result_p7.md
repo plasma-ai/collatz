@@ -35,12 +35,3 @@ $a_s(n_s)=a_s+n_s\mathbb Z$ whose union is $\mathbb Z$. It is minimal
 
 **Proof scope.** The survey states both results without proof; it credits
 them to the 1991 paper, which is their proof source.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0002/_index|Problem 2]]: the survey
-  states Erdős's question in the distinct-moduli form, reports its equivalence
-  with the Billik–Edgar question, and reports a divisibility property of the
-  moduli of a cover with least modulus $n_1$ under the hypothesis that no
-  cover has distinct moduli all greater than $n_1$. Neither statement answers
-  the question.

@@ -97,13 +97,8 @@ estimates of Huxley [Hu] and Jutila [Ju] through Theorem 2.1 (p. 712).
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E1057/_index|Problem 1057]], which asks
-  whether $C(x)=x^{1-o(1)}$: Theorem 1 gives $C(x)\ge x^{EB}$, so the
-  affirmative answer would follow if $\mathcal E$ and $\mathcal B$ both
-  contained numbers arbitrarily close to $1$ (with the trivial bound
-  $C(x)\le x$). The paper records Erdős's conjecture $\mathcal E=(0,1)$
-  (p. 704) and the conjecture that would give $\mathcal B=(0,1)$ (p. 707), and
-  by [[alford_1994_infinitely_many_carmichael_numbers/theorem_3|Theorem 3]]
-  $\mathcal B=(0,1)$ alone suffices. Unconditionally the theorem gives
-  $C(x)\ge x^{\beta-\varepsilon}$ with $\beta=0.290306\ldots$; it does not
-  decide the problem.
+- [[../wiki/research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier/_index|L372's published-frontier lead]]:
+  context only; the construction of $L$ with many primes $p$ such that $p-1$
+  divides $kL$ is the mechanism behind lower bounds for $\gcd(2^d-1,3^d-1)$,
+  as the [[alford_1994_infinitely_many_carmichael_numbers/_index|source card]]
+  says.

@@ -107,15 +107,6 @@ residue class of Theorem 10.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]: the problem
-  asks whether some Sierpinski number has no finite covering set of primes. A
-  finite covering set exists exactly when the smallest prime divisor of
-  $k\cdot2^n+1$ stays bounded (an observation of this page), so the problem
-  asks whether Conjecture 2 fails. Theorem 10 supplies an infinite family of
-  Sierpinski numbers $\ell^4$ that the paper calls likely not obtainable by
-  covering arguments (p. 2), and Table 5 gives computational evidence that
-  its least member $44745755^4$ has no finite covering set, but the paper
-  proves no such $k$ lacks one; the theorem therefore does not answer the
-  problem. The problem counts $2^km+1$ from
-  $k\ge0$ while the paper's definition starts at $n=1$; for odd $m>1$ the
-  extra term $m+1$ is even and composite, so the two definitions agree.
+- [[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]]:
+  context only, through the order of 2 modulo the covering primes; the source
+  card states the tie.

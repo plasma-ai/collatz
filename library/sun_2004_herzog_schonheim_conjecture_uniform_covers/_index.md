@@ -1,14 +1,19 @@
 ---
 name: sun_2004_herzog_schonheim_conjecture_uniform_covers
+title: "Sun (2004): On the Herzog-Schönheim conjecture for uniform covers of groups"
 desc: |
-  Proves the Herzog-Schonheim conjecture for uniform coset covers when the
-  subgroups are subnormal, with bounds on repeated indices.
+  In a nontrivial uniform cover of a group by left cosets of subnormal
+  subgroups, or under a solvable normal-Sylow alternative, some index repeats,
+  with bounds on the multiplicities, the primes and the least index. Context
+  for the residue-class partitions of Z behind class transpositions.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T14:33:26Z
 ---
 
-# sun_2004_herzog_schonheim_conjecture_uniform_covers
+# Sun (2004): On the Herzog-Schönheim conjecture for uniform covers of groups
 
 [[_index|..]]
 
@@ -128,26 +133,14 @@ number theorem give Theorem 4.3(ii)--(iii), while
 $\sum_i[G:G_i]^{-1}$ equal to the uniform covering multiplicity, together with
 a truncated Euler product over smooth numbers, bounds the least index in (iv).
 
-For E0274, an exact cover is a uniform cover of multiplicity one. If its indices
-were pairwise distinct, then $M=1$, contradicting Theorem 4.3(i), since
-$p_*\geq2$. Consequently a counterexample cannot have all covering subgroups
-subnormal. The sharper hypothesis of Theorem 4.3 shows more: it must contain a
-nonsubnormal $G_i$ with $[G:G_i]\geq p^*$, and it must also fall outside the
-solvable normal-Sylow quotient alternative.
+An exact cover is a uniform cover of multiplicity one. If its indices were
+pairwise distinct, then $M=1$, contradicting Theorem 4.3(i), since $p_*\geq2$.
+Consequently a counterexample cannot have all covering subgroups subnormal. The
+sharper hypothesis of Theorem 4.3 shows more: it must contain a nonsubnormal
+$G_i$ with $[G:G_i]\geq p^*$, and it must also fall outside the solvable
+normal-Sylow quotient alternative.
 
 Source: <https://arxiv.org/abs/math/0306099v2>.
-
-**Bears on.**
-
-- [[../wiki/problems/covering_systems/E0274/_index|#274]]: a partition of a
-  group into $k>1$ left cosets is a nontrivial uniform cover of multiplicity
-  one. Theorems 1.1 and 4.3 and Corollary 4.2 show that, under their
-  subnormality or solvable normal-Sylow hypotheses, two of its subgroups have
-  equal index, so no such partition has pairwise different indices (for a
-  finite group, cosets of pairwise different sizes); in particular none
-  exists in an abelian or nilpotent group. Partitions
-  using a nonsubnormal subgroup outside those hypotheses are not covered, and
-  the problem is not settled.
 
 **Result pages.**
 
@@ -175,3 +168,23 @@ subsystem of which covers $G$.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: context for the residue-class partitions of
+$\mathbb Z$ behind class transpositions.
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka
+21.74]] (a) asks whether it is decidable that an element of CT(Z) permutes a
+nontrivial partition of $\mathbb Z$ into residue classes. A partition of
+$\mathbb Z$ into $k>1$ residue classes $r_i(m_i)$ is a partition into cosets of
+the subgroups $m_i\mathbb Z$, a nontrivial uniform cover of multiplicity one,
+and every subgroup of $\mathbb Z$ is normal, so Theorems 1.1 and 4.3 and
+Corollary 4.2 apply and give two equal moduli; for $\mathbb Z$ the
+Davenport--Mirsky--Newman--Rado theorem recalled above already gives the
+stronger statement that the largest modulus occurs twice. Under the paper's
+subnormality or solvable normal-Sylow hypotheses the same holds for coset
+partitions of any group, abelian and nilpotent groups included; partitions
+using a nonsubnormal subgroup outside those hypotheses are not covered.
+Nothing in the paper concerns permutations of the classes, block systems or
+decidability. The source is context, not a consumed result. No lead consumes
+it.

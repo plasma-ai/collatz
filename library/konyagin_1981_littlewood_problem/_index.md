@@ -1,15 +1,20 @@
 ---
 name: konyagin_1981_littlewood_problem
+title: "Konyagin (1981): On the Littlewood problem"
 desc: |
   Proves the Littlewood conjecture that the L1 norm of a sum of M
   exponentials with integer frequencies, not necessarily distinct, is at
-  least a constant times log M.
+  least a constant times log M. Context for the generating-function lane: it
+  bounds below the L1 norm on |z| = 1 of every partial sum of a divergent
+  orbit's value-set indicator series, the series of L180's Remark I.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T18:03:01Z
 ---
 
-# konyagin_1981_littlewood_problem
+# Konyagin (1981): On the Littlewood problem
 
 [[_index|..]]
 
@@ -84,19 +89,25 @@ checked. Result pages:
 
 Source: <https://www.mathnet.ru/eng/im1556>.
 
-**Bears on.** [[../wiki/problems/analysis/E0512/_index|#512]]:
-[[konyagin_1981_littlewood_problem/corollary_2|Corollary 2]]
-(p. 224), which for distinct frequencies is the case $a_j=1$ of the
-[[konyagin_1981_littlewood_problem/theorem|theorem]] (p. 207), gives
-the problem's inequality for every finite set of $N$ integers: with the
-normalized measure the norm equals the problem's integral after the change
-of variable $x=2\pi\theta$.
-[[../wiki/problems/analysis/E0510/_index|#510]]:
-[[konyagin_1981_littlewood_problem/corollary_3|Corollary 3]]
-(p. 224) bounds the modulus of the minimum of $\sum_{j=1}^N\cos(n_jx)$
-below by $C\ln N$ for distinct positive integers $n_j$, where the problem
-asks for order $N^{1/2}$; the paper notes the known upper estimate has
-order $N^{1/2}$. It does not decide the problem.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. Remark I of
+[[../wiki/theory/g2_divergence/gf/L180_pinning_package/_index|L180]] takes the
+value set O of a divergent orbit and its indicator series, the sum of z^v over
+v in O, which has 0/1 coefficients and radius exactly 1, and proves that the
+series is rational or has the unit circle as a natural boundary;
+[[../wiki/research/g2_divergence/gf/pinning_package_l180/doors/ap_dichotomy_indicator/_index|the AP-dichotomy door]]
+holds the open branch. On |z| = 1 each partial sum of that series, over the
+elements of O up to N, is a sum of exponentials with distinct integer
+frequencies and unit coefficients, so
+[[konyagin_1981_littlewood_problem/corollary_2|Corollary 2]], which for
+distinct frequencies is the case a_j = 1 of the
+[[konyagin_1981_littlewood_problem/theorem|theorem]], bounds its L1 norm
+below by C ln of the number of those elements. The bound holds for
+every finite set of integers, so it cannot tell an orbit's value set from any
+other set: it decides neither branch of the dichotomy, says nothing on natural
+boundaries, and, like the series itself, forgets the orbit order. No lead or
+claim consumes it.

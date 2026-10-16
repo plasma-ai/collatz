@@ -52,7 +52,3 @@ where $\varepsilon\to0$ as $|\mathcal A|\to\infty$.
 [[alon_2020_sums_products_ratios_along_edges_graph/theorem_4|Theorem 4]] (pp. 2--3) is presented as a counterexample for
 every $1>c>0$, with
 [[alon_2020_sums_products_ratios_along_edges_graph/theorem_3|Theorem 3]] (p. 2) the first construction.
-
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0808/_index|#808]]:
-the problem page states this conjecture, with
-$\max(|A+_GA|,|A\cdot_GA|)$ in place of the sum of the two sizes.

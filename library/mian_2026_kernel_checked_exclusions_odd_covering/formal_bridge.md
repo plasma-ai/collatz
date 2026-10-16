@@ -60,7 +60,3 @@ inside the upstream repository. No claim of a checked upstream port
 or resolution of the unrestricted `erdos_7` proposition follows.
 The [[mian_2026_kernel_checked_exclusions_odd_covering/_index|source record]]
 pins the repository version and public CI scope separately.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]].

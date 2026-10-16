@@ -51,7 +51,3 @@ subdivision $\{f^{-1}(z_n)\}$ and the result carried back by $f$.
 
 [[leveque_1953_uniform_distribution_modulo_subdivision/theorem_4|Theorem 4]],
 [[leveque_1953_uniform_distribution_modulo_subdivision/theorem_5|Theorem 5]].
-
-## Bears on
-
-No problem page of this corpus.

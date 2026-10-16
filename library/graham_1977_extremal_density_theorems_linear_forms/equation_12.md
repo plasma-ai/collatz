@@ -6,7 +6,7 @@ desc: |
   largest subsets of [1, N] with no triple n, 2n, 3n have a limiting density,
   equal to one third of the sum of 1/d_k over the indices k at which the
   extremal count on the first k 3-smooth numbers grows; they ask whether this
-  density is irrational, the question of Problem 168.
+  density is irrational.
 created: 2026-10-08T14:30:02Z
 updated: 2026-10-08T14:30:02Z
 ---
@@ -103,14 +103,8 @@ gives the general one-variable formula,
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0168/_index|Problem 168]]: the
-  problem's $F(N)$, the size of the largest subset of $\{1,\ldots,N\}$
-  containing no set $\{n,2n,3n\}$, is $S_{\mathscr L}(N)$ for
-  $\mathscr L=\{x,2x,3x\}$. Equation (11) shows that $\lim F(N)/N$ exists, and
-  (12) expresses it as $\frac13\sum_{k\in K(\mathscr L)}1/d_k$; the paper
-  does not determine $K(\mathscr L)$ beyond $k\le36$ or give the value in
-  closed form or numerically. Its question whether $\delta(\mathscr L)$ is
-  irrational is the problem's second question, which the paper leaves open.
-  The problem's
-  [[../wiki/problems/additive_combinatorics/E0168/claims/1977_01_01_graham_witsenhausen_spencer|claim page for this paper]]
-  records the existence of the limit and its series form.
+- [[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle equation]]:
+  context only; (11) and (12) are computed on the 3-smooth numbers $2^a3^b$,
+  the form of every term on its right side, as the
+  [[graham_1977_extremal_density_theorems_linear_forms/_index|source card]]
+  says.

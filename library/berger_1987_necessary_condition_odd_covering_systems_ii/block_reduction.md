@@ -150,5 +150,4 @@ These formulas are finite and nonnegative, including $p_i=3$ and
 $s_1=1$. Moreover, $w\ge3z_1$: in fact $a_1=p_1b_1+1$ and $p_1\ge3$.
 
 **Bears on.** The
-[[berger_1987_necessary_condition_odd_covering_systems_ii/geometric_obstruction|geometric obstruction]]
-for [[../wiki/problems/covering_systems/E0007/_index|Problem 7]].
+[[berger_1987_necessary_condition_odd_covering_systems_ii/geometric_obstruction|geometric obstruction]].

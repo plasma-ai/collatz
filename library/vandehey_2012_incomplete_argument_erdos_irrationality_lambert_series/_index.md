@@ -1,14 +1,20 @@
 ---
 name: vandehey_2012_incomplete_argument_erdos_irrationality_lambert_series
+title: "Vandehey (2012): On an incomplete argument of Erdős on the irrationality of Lambert series"
 desc: |
-  Completes an incomplete argument of Erdos, proving the Lambert series of the
-  divisor function is irrational at 1/b for integers b below -1.
+  Completes an incomplete argument of Erdős, proving the Lambert series of the
+  divisor function irrational at 1/b for integers b below -1, and every sum of
+  d(n) a_n/b^n with digits a_n from a finite set without 0 irrational, through
+  long runs of zeros in the base-b expansion. Context for the corpus's
+  irrationality line for Tschakaloff and Mahler values at rational points.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T17:21:06Z
 ---
 
-# vandehey_2012_incomplete_argument_erdos_irrationality_lambert_series
+# Vandehey (2012): On an incomplete argument of Erdős on the irrationality of Lambert series
 
 [[_index|..]]
 
@@ -47,10 +53,7 @@ bound for primes in arithmetic progressions that the paper says is mentioned
 by Alford, Granville and Pomerance (Proposition 2.1, pp. 2--3), and a tail
 estimate of Erdős given without proof (Lemma 2.2, p. 4). The proof extends
 Erdős's method; the paper says the later proofs of the case $b<-1$ use
-entirely different techniques (p. 1). For problem 1049, which asks
-about rational $t>1$, Theorem 1.2 with $a_n=1$ recovers Erdős's case of
-integer $t>1$; the negative-base result completed here lies outside the
-problem's range $t>1$.
+entirely different techniques (p. 1).
 
 Source: <https://arxiv.org/abs/1206.0340v1>. The arXiv record names arXiv's
 non-exclusive distribution license (arXiv:1206.0340), every other right
@@ -63,15 +66,6 @@ on the page images of the print; the proof of Theorem 1.2 in Section 2 read
 for structure, not verified. Proposition 2.1 and Lemma 2.2 are cited in the
 paper without proof and were not checked. Nothing here is independently
 reviewed.
-
-**Bears on.** [[../wiki/problems/irrationality/E1049/_index|#1049]]:
-[[vandehey_2012_incomplete_argument_erdos_irrationality_lambert_series/theorem_1_2|Theorem 1.2]]
-(p. 2) with $a_n=1$, like
-[[vandehey_2012_incomplete_argument_erdos_irrationality_lambert_series/theorem_1_1|Theorem 1.1]]
-with $\mathcal A=\{1\}$, gives irrationality for every integer $t>1$, the
-case the problem credits to Erdős; the paper's new case is a negative integer
-base, outside the problem's range, and it says nothing about non-integer
-rational $t$.
 
 **Results.**
 
@@ -87,3 +81,24 @@ rational $t$.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result. The
+paper proves the irrationality of $f(1/b)=\sum d(n)b^{-n}$, a Lambert series
+value at the reciprocal of an integer, and of its signed variants, by showing
+that the base-$b$ expansion has arbitrarily long runs of zeros preceded by a
+non-zero digit, arbitrarily far out. The corpus's value line asks the same
+question of other series at rational points:
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the Tschakaloff ramp lead on L527]]
+collapses an AP-ramp seed to a single Tschakaloff value whose irrationality it
+needs, beside the held real irrationality results of
+[[tschakaloff_1919_arithmetic_properties_theta_series/_index|Tschakaloff (1919)]]
+and [[zudilin_2005_tschakaloff_irrationality/_index|Zudilin (2005)]], and
+[[bell_bugeaud_coons_2015_mahler_numbers/_index|Bell–Bugeaud–Coons]] treat
+Mahler numbers $F(1/b)$. The digit-run argument could serve as a pattern for
+such values, but it rests on the divisor function: the Chinese remainder
+theorem and primes in arithmetic progressions place a prime, where $d=2$,
+among terms whose $d$ is highly divisible by $b$. It says nothing about
+Tschakaloff or Mahler values, the ramp lead's lemma is 2-adic while the paper
+works with real base-$b$ expansions, and no lead or claim consumes it.

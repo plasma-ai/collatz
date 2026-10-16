@@ -68,11 +68,3 @@ Within the paper: Part (b) of
 [[erdos_komornik_1998_developments_non_integer_bases/theorem_i|Theorem I]]
 (p. 58); Part (a) of Lemma 2.1 (p. 72); Lemma 3.2 (pp. 75--77), whose
 first step uses Lemma 2.2 (p. 73).
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E1096/_index|Problem 1096]]: context,
-  not a resolution. The problem's sequence is the case $m=1$, which the
-  theorem never reaches, as the paper says; for every non-Pisot $q$ the
-  theorem gives the property the problem asks about only for the denser
-  sums with digit bound $m\ge[q-q^{-1}]'+2[q-1]'$, which is at least 3.

@@ -87,13 +87,7 @@ read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0344/_index|Problem 344]]: Theorem 9.4
-  states the property the problem asks about, with the bound
-  $\gg N^{1/2}$ read as $A(n)\ge cn^{1/2}$ for one absolute constant $c$. The
-  problem's
-  [[../wiki/problems/additive_bases/E0344/claims/2005_07_26_szemeredi_vu|claim page]]
-  records the claim and its first proof elsewhere.
-- [[../wiki/problems/integer_sequences/E0254/_index|Problem 254]]: no direct
-  bearing. Section 9 cites Cassels's 1960 paper, which the problem's page
-  lists among its references, only for the sharpness of the bound in (a);
-  neither Conjecture 9.1 nor Theorem 9.4 concerns the problem's hypotheses.
+- [[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle equation]]:
+  remote context only; the
+  [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/_index|source card]]
+  states the tie and its limits.

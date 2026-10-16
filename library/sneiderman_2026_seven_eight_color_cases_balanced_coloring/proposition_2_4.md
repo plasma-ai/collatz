@@ -102,9 +102,8 @@ the terminal $+\infty$ values, and $e(F)\le D_r(m)$ the emptiness test.
 
 The step at $m=ar+1$ (top of p. 6), where the paper concludes that all old
 parts of the equality construction have order exactly $r$, is the inference
-that a review reports as a gap, with a proposed repair, on the claim page
-[[../wiki/problems/extremal_graph_theory/E0617/claims/2026_07_20_sneiderman_r7_r8|2026_07_20_sneiderman_r7_r8]];
-the print read here does not contain that repair.
+that a review of the preprint reports as a gap, with a proposed repair; the
+print read here does not contain that repair.
 
 ## Dependencies
 
@@ -115,8 +114,8 @@ paper's [6]).
 
 ## Bears on
 
-- [[../wiki/problems/extremal_graph_theory/E0617/_index|Problem 617]]: a
-  statement about a hypothetical counterexample for fixed $r$, which supplies
-  the edge floors of the paper's proofs of the cases $r=7$ and $r=8$ in
-  [[sneiderman_2026_seven_eight_color_cases_balanced_coloring/theorem_1_1|Theorem 1.1]];
-  on its own it settles no case of the problem.
+No page of the corpus uses this result; the
+[[sneiderman_2026_seven_eight_color_cases_balanced_coloring/_index|source card]]
+ties the paper's LRAT-certified finite checks to the SAT-derived Theorem K4
+verdicts of
+[[../wiki/theory/models_computation/L347_automatic_certificate_kills/_index|L347]].

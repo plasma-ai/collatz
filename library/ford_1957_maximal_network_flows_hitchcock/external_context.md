@@ -72,6 +72,6 @@ The constructive result concerns finite integer inputs, with
 a proved common-denominator extension for rational capacities.
 No finite-termination conclusion for arbitrary irrational
 capacities is asserted. No implementation, modern complexity
-bound, formal verification or numbered Erdős status change
-is inferred from the source. The informal hand-test efficiency
-comment on p. 211 is not a reproduced benchmark.
+bound or formal verification is inferred from the source. The
+informal hand-test efficiency comment on p. 211 is not a
+reproduced benchmark.

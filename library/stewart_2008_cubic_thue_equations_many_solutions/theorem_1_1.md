@@ -81,12 +81,6 @@ states that Theorem 1.1 is a consequence of it (p. 7).
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0829/_index|Problem 829]], as a
-  lower bound for a related count: with $F(x,y)=x^3+y^3$ the theorem gives
-  infinitely many positive $m$ with at least $c(\log m)^{1/2}$ ordered pairs
-  of integers $(x,y)$, of either sign, with $x^3+y^3=m$. The paper also
-  records (p. 3) that Silverman's Theorem with a twist of $x^3+y^3=1$ of rank
-  $11$ found by Elkies and Rogers allows the exponent $11/13$ for this form.
-  Problem 829's $1_A\ast1_A(n)$ counts representations by cubes of natural
-  numbers; the paper says nothing about solutions in natural numbers and
-  proves no upper bound, which is what the problem asks for.
+Context for L580's many-solutions check, as the
+[[stewart_2008_cubic_thue_equations_many_solutions/_index|source digest]]
+states; no claim or lead consumes it.

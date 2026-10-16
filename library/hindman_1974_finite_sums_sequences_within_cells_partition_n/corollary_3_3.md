@@ -72,11 +72,3 @@ Within the paper:
 (p. 2). Baumgartner's short proof of Hindman's theorem goes the other way,
 proving the finite-unions form first as his
 [[baumgartner_1974_short_proof_hindman_theorem/theorem_2|Theorem 2]].
-
-## Bears on
-
-- [[../wiki/problems/ramsey_theory/E0532/_index|Problem 532]]: the
-  finite-unions form of the theorem behind the problem, derived here from
-  Theorem 3.1; the problem asks for finite sums, which Theorem 3.1 gives
-  directly, so this corollary is a reformulation and adds nothing to the
-  problem's statement.

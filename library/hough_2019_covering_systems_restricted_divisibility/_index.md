@@ -1,14 +1,20 @@
 ---
 name: hough_2019_covering_systems_restricted_divisibility
+title: "Hough–Nielsen (2019): Covering systems with restricted divisibility"
 desc: |
-  Proves every distinct covering system of congruences has a modulus divisible
-  by 2 or by 3, progress on the Erdos-Selfridge odd covering problem.
+  Proves that every covering system of congruences with distinct moduli, all
+  greater than 1, has a modulus divisible by 2 or by 3, by a staged
+  probabilistic sieve bounding the density of the uncovered set from below;
+  technique context for the congruence-cover design of the non-lift selection
+  route on L568.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-07T20:53:42Z
 ---
 
-# hough_2019_covering_systems_restricted_divisibility
+# Hough–Nielsen (2019): Covering systems with restricted divisibility
 
 [[_index|..]]
 
@@ -35,13 +41,9 @@ later stages a Lovász-type theorem (Theorem 4) inside 'good' fibres modulo the
 partial lcm Q_i, each stage weighted by a probability measure on Z/Q_iZ chosen
 so that most fibres are good. The paper also recalls the
 first author's result that the least modulus of a distinct covering system is at
-most 10^16. For problem 7 (odd covering systems) it rules out every distinct
-covering system (distinct moduli, all greater than 1) whose moduli avoid
-both 2 and 3.
+most 10^16.
 
 Source: <https://arxiv.org/abs/1703.02133v2>.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0007/_index|#7]]
 
 **Results.**
 
@@ -52,3 +54,21 @@ Source: <https://arxiv.org/abs/1703.02133v2>.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result.
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|The non-lift congruence-cover route]]
+on [[../wiki/theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]
+licenses anchors by residue classes modulo a certified divisor $m$ of the
+period $P_k$, chooses the classes to cover $\mathbb Z/m$ and hence every offset
+in $\mathbb Z/P_k$, and poses a rung-uniform cover theorem with moduli drawn
+from certified orders. Its recorded designs use one modulus per rung, where
+covering is a matter of taking enough classes, so Theorem 1 says nothing about
+them. If a design instead used several distinct moduli, each greater than 1 and
+dividing $P_k$, it would cover $\mathbb Z/P_k$ exactly when it covers
+$\mathbb Z$, and Theorem 1 says it can do so only if some modulus is even or
+divisible by 3 (an observation of this card); the staged sieve, which bounds
+the uncovered density from below, is a possible technique for showing that a
+proposed design fails to cover. The paper says nothing about orders of 2,
+anchors or Collatz orbits. No claim or lead cites the source.

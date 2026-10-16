@@ -57,9 +57,8 @@ clause by clause on pp. 2--3.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: in a finite
-  group, cosets of different sizes are cosets of subgroups of different
-  indices, so part (1) says that no finite group with $\mathcal J(G)<2$ is
-  exactly covered by two or more cosets of pairwise different sizes. It is a
-  sufficient criterion only; a group with $\mathcal J(G)\geq2$ is not shown
-  to have such a covering.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context only, the general form of the residue-class partitions of Z that
+  class transposition groups act on, as the
+  [[garonzi_margolis_2025_herzog_schonheim_conjecture_simple_symmetric_groups/_index|source card]]
+  says.

@@ -56,7 +56,3 @@ diagonalisation of Corollary 1.8(ii) yields one set $\mathcal X_0$.
 
 [[tao_2019_structure_correlations_multiplicative_functions_at_almost/corollary_1_8|Corollary 1.8]],
 [[tao_2019_structure_correlations_multiplicative_functions_at_almost/corollary_1_13|Corollary 1.13]].
-
-## Bears on
-
-No Erdős problem page is linked to it here.

@@ -1,14 +1,20 @@
 ---
 name: erdos_1964_arithmetical_tauberian_theorems
+title: "Erdős–Ingham (1964): Arithmetical Tauberian theorems"
 desc: |
-  Gives a Tauberian equivalence for nondecreasing real sequences with finite
-  reciprocal sum, and separately asks about zeros for distinct integers.
+  For real 1 < a_1 <= a_2 <= ... with finite reciprocal sum, f(x) +
+  sum f(x/a_n) = (1 + A + o(1))x forces f(x) ~ x for every nondecreasing f
+  exactly when 1 + sum a_n^(-s) has no zero on Re s = 1; the case {2, 3, 5}
+  is left open. Context for the dilation inequalities behind the
+  predecessor-density bounds of the g2_divergence ladder; not consumed.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# erdos_1964_arithmetical_tauberian_theorems
+# Erdős–Ingham (1964): Arithmetical Tauberian theorems
 
 [[_index|..]]
 
@@ -38,22 +44,19 @@ Class I (p.342 / physical p.2) consists of nonnegative nondecreasing locally
 bounded real functions, equal to zero for x < 1. The initial sequence consists
 of real numbers and need not be strictly increasing or integral.
 
-For Problem 967 the distinct-integer question occurs later, on printed p.355 /
-physical p.15. There the authors report no example with distinct integer a_n
-for which Z(s) vanishes on Re s = 1, and identify {2,3,5} as a simple
-undecided case. They do not call it the simplest case. The modern strictly
-increasing integer formulation is Question 1.1 in Yip's 2025 preprint, p.1.
-These historical statements do not establish a current status by themselves.
-The full Tauberian proof has not been reconstructed or independently reviewed
-here; the other result summaries below retain their earlier unreviewed scope.
+The distinct-integer question occurs later, on printed p.355 / physical p.15.
+There the authors report no example with distinct integer a_n for which Z(s)
+vanishes on Re s = 1, and identify {2,3,5} as a simple undecided case. They do
+not call it the simplest case. The modern strictly increasing integer
+formulation is Question 1.1 in Yip's 2025 preprint, p.1. The full Tauberian
+proof has not been reconstructed or independently reviewed here; the other
+result summaries below retain their earlier unreviewed scope.
 
 Source: <https://users.renyi.hu/~p_erdos/1964-05.pdf>. No notice is printed in
 the file's text layer; the publisher's article page offers the PDF as a "Free
 download under CC-BY license", a Creative Commons Attribution license with no
 version or URL named (https://www.impan.pl/get/doi/10.4064/aa-9-4-341-356, read
 2026-10-02).
-
-**Bears on.** [[../wiki/problems/analysis/E0967/_index|#967]]
 
 **Results.**
 
@@ -76,3 +79,27 @@ version or URL named (https://www.impan.pl/get/doi/10.4064/aa-9-4-341-356, read
 - The case {2,3,5} (printed p.355 / physical p.15): The authors cannot decide
   whether Z(s) vanishes on Re s = 1 for this distinct-integer sequence. It is
   described as a simple case beyond the reach of their theorems.
+
+## Bears on
+
+**Bears on.** The predecessor-density bounds of
+[[krasikov_1989_how_many_numbers/_index|Krasikov (1989)]],
+[[applegate_lagarias_1995_density_bounds_2/_index|Applegate–Lagarias (1995), part II]]
+and
+[[krasikov_lagarias_2003_bounds_difference_inequalities/_index|Krasikov–Lagarias (2003)]],
+which
+[[../wiki/theory/g2_divergence/b1/_index|the g2_divergence predecessor-pressure ladder]]
+imports or rebuilds with certified constants, come from systems of
+inequalities between predecessor counts at dilated arguments: in the
+coordinate y = log_2 x, the count of a residue class at y is bounded below
+by sums of class counts at y - 2, y + alpha - 2 and y + alpha - 1, with
+alpha = log_2 3. Erdős and Ingham give the Tauberian
+theory of the matching equation for one function, f(x) + sum f(x/a_n) =
+(1 + A + o(1))x, in which the zeros of Z(s) = 1 + sum a_n^{-s} on
+Re s = 1 decide whether linear growth of the left side forces linear growth
+of f. That is context, not a consumed result: their hypothesis is an
+asymptotic equality for one nondecreasing function with every dilation
+factor a_n > 1, while the Collatz systems are inequalities that couple many
+residue classes and include an argument dilated upward (y + alpha - 1, the
+factor 3/2); the paper gives no lower bound on any predecessor count and no
+growth exponent. No claim or lead cites the source.

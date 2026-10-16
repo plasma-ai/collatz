@@ -1,14 +1,19 @@
 ---
 name: kovari_1954_problem_k
+title: "Kővári, Sós and Turán (1954): On a problem of K. Zarankiewicz"
 desc: |
   Bounds the number of ones forcing a j-by-j all-ones submatrix in an n-by-n
-  zero-one matrix, giving the classical n to the two minus one over j bound.
+  zero-one matrix, giving the classical n to the two minus one over j bound,
+  by a double count of column j-sets. A possible counting technique for the
+  additive and multiplicative energy counts that the cycle routes ask for.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T20:53:39Z
 ---
 
-# kovari_1954_problem_k
+# Kővári, Sós and Turán (1954): On a problem of K. Zarankiewicz
 
 [[_index|..]]
 
@@ -49,9 +54,9 @@ vertices already force a complete bipartite subgraph K_{j,j}, which the authors
 contrast with the order-n^2 threshold for a complete subgraph on 2j
 vertices. Section 7 treats the exact minimum for the rectangular case n_1 =
 p(p+1), n_2 = p^2, j_1 = j_2 = 2 with p prime. The footnote records that Erdős
-independently found most of these results. For Erdős problems 573 and 714 this
-is the classical upper bound for the Zarankiewicz/K_{s,t}-free extremal problem,
-giving ex(n; K_{j,j}) = O(n^{2-1/j}).
+independently found most of these results. This is the classical upper bound
+for the Zarankiewicz/K_{s,t}-free extremal problem, giving ex(n; K_{j,j}) =
+O(n^{2-1/j}).
 
 Source: <http://www.impan.pl/get/doi/10.4064/cm-3-1-50-57>.
 
@@ -72,15 +77,6 @@ Read status: claims checked for (1.1)--(1.5), (2.1), (3.1) and (6.1), read
 clause by clause on the page images; the proof of (1.5) in Section 4 and the
 construction of Section 5 were read for structure and not checked.
 
-**Bears on.** [[../wiki/problems/extremal_graph_theory/E0573/_index|#573]]: (1.3) and (1.5),
-the count of 1's in an n by n matrix forcing a 2 by 2 minor of 1's, that is,
-the bipartite C_4-free bound (1+o(1)) n^{3/2} for n+n vertices, which is
-(N/2)^{3/2} in the total order N; the erdosproblems.com sentence about "C_4 or
-an odd cycle of any length" paraphrases this bipartite count, and the paper does
-not state it in that form; the graph application is (3.1)
-([[kovari_1954_problem_k/inequality_1_5|inequality_1_5]]);
-[[../wiki/problems/extremal_graph_theory/E0714/_index|#714]]
-
 **Results.**
 
 - Inequality (1.5): For 2 ≤ j ≤ n-1, k_j(n) < 1 + jn + [(j-1)^{1/j}
@@ -96,3 +92,20 @@ not state it in that form; the graph application is (3.1)
   n^{(2j-1)/j} holds for every j > 2 with c depending only on j, together with
   the Section 2 remark that lim k_j(n)/n^{(2j-1)/j} very probably exists for
   j ≥ 3.
+
+## Bears on
+
+**Bears on.** Indirect. The
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/_index|order-carrier route's exponential-sum lane]]
+asks for a count of the monotone-exponent words whose sum of distinct
+{2,3}-units vanishes modulo D = |2^E - 3^r|, through the additive energy of <2>
+mod D, and the
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_corner_displacement/_index|corner-displacement door]]
+records the multiplicative energy of {2^a 3^b} modulo a smooth L as a
+reformulation quarry. An energy is a count of coincidences, and
+[[kovari_1954_problem_k/inequality_1_5|(1.5)]] is the elementary double count,
+Hölder's inequality on the row sums against the j-sets of columns, that bounds
+the ones of a 0-1 matrix with no j×j all-ones minor; it is a possible technique
+for such counts. The paper treats no arithmetic set and nothing modulo D, and it
+supplies no energy bound for <2> or for {2^a 3^b}; it is context, not a consumed
+result.

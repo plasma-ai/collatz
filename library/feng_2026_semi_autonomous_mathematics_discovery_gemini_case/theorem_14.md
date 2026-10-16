@@ -4,8 +4,8 @@ title: "Theorem 14: under CH, an aleph_1-chromatic shift graph whose n-vertex su
 desc: |
   Assuming the continuum hypothesis, a shift graph of chromatic number
   aleph_1 in which every n-vertex subgraph has an independent set of size at
-  least n/4; it answers a wording of Problem 75's strengthened question that
-  omits the aleph_1-vertex condition, not the intended one.
+  least n/4; the graph is not asserted to have aleph_1 vertices, which the
+  intended strengthened question also demands.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -57,13 +57,3 @@ argument is essentially already in Erdős, Hajnal and Szemerédi (1982)
 
 The continuum hypothesis, as a hypothesis of the theorem; the Erdős--Rado
 theorem (cited, not held).
-
-## Bears on
-
-- [[../wiki/problems/graph_coloring/E0075/_index|Problem 75]]: Theorem 14
-  answers the paper's "strengthened-mistranscribed" wording (p. 37), a graph
-  of chromatic number $\aleph_1$ with independent sets of size $\gg n$ in
-  every $n$-vertex subgraph, without a condition on the number of vertices,
-  and under CH. The paper states (p. 37) that the correct statement also
-  demands $\aleph_1$ vertices, and Theorem 14 does not give that; it is not
-  an answer to the problem as the corpus states it.

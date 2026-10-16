@@ -59,7 +59,9 @@ cited in the paper.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0414/_index|Problem 414]]: the
-  theorem shows that the static frontier $E_k$ is unbounded and meets every
-  residue class, so arguments needing $E_k$ to stay small or to avoid a class
-  cannot work. It is an obstruction to one route, not progress on the problem.
+- [[../wiki/theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]]:
+  an analogue only, for the graph joining each n to its Collatz image; the
+  source card states the tie. For $T$ the theorem shows that the static frontier
+  $E_k$ is unbounded and meets every residue class, so arguments needing $E_k$
+  to stay small or to avoid a class cannot work. It is an obstruction to one
+  route, not progress on the coalescence question.

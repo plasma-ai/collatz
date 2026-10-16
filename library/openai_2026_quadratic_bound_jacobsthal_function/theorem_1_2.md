@@ -43,9 +43,10 @@ the count, not mere positivity, is what lets the proof pass from a cutoff
 on the primes to a bound in the number of prime divisors. By the Chinese
 remainder theorem the statement is equivalent to a lower bound for the
 integers in a translate of $[1,Y]$ coprime to the product of the primes up
-to $z$, so it is a covering statement of the same kind as Problem 687's
-$Y(x)$, at the specific interval length $z^2/(\log z)^2$. The manuscript
-compares the order $Y\log\log Y/(\log Y)^2$ of the bound with the
+to $z$, so it is a covering statement of the same kind as the covering
+function $Y(x)$, the longest $y$ for which one class at each prime $p\le x$
+covers $[1,y]$, at the specific interval length $z^2/(\log z)^2$. The
+manuscript compares the order $Y\log\log Y/(\log Y)^2$ of the bound with the
 interval-sieve quantity of Banks, Ford and Tao, where a classical lower sieve
 reaches the same order at the smaller cutoff $(Y/\log Y)^{1/2}$.
 
@@ -153,14 +154,7 @@ External premises are taken at statement level; none was checked here.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0970/_index|Problem 970]]: the input to
-  [[openai_2026_quadratic_bound_jacobsthal_function/theorem_1_1|Theorem 1.1]];
-  its survivor count, rather than positivity alone, is what the deduction
-  of the $h(k)$ bound needs. Unverified here; the page's status rests on its
-  acceptance evidence.
-- [[../wiki/problems/integer_sequences/E0687/_index|Problem 687]]: a covering
-  statement for the primes up to $z$ at interval length $z^2/(\log z)^2$:
-  the classes cannot cover $[1,Y]$, so $Y(z)<z^2/(\log z)^2$ for large $z$
-  directly, and with it the first displayed question $Y(x)=o(x^2)$. A
-  one-line reading made here; unverified; the page's status rests on its
-  acceptance evidence.
+Weak context for residue-class sieve and density arguments in
+[[../wiki/theory/g2_divergence/_index|the divergence area]]; the
+[[openai_2026_quadratic_bound_jacobsthal_function/_index|source card]] states
+the fit. No claim consumes it.

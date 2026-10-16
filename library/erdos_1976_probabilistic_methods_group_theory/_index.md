@@ -1,15 +1,20 @@
 ---
 name: erdos_1976_probabilistic_methods_group_theory
+title: "Erdős–Hall (1976): Probabilistic methods in group theory, II"
 desc: |
-  Shows that for almost all choices of k random elements of a finite abelian
-  group every element has nearly the average number of subset-sum
-  representations.
+  For almost all choices of k elements of a finite abelian group of order n,
+  every element has between (1 - eta) 2^k/n and (1 + eta) 2^k/n subset-sum
+  representations once k >= (log n/log 2)(1 + o(1)), with no condition on the
+  group. Context at one remove for the residue equidistribution of orbit sums
+  modulo 3^n in stochastic models of the Collatz map.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T18:25:18Z
 ---
 
-# erdos_1976_probabilistic_methods_group_theory
+# Erdős–Hall (1976): Probabilistic methods in group theory, II
 
 [[_index|..]]
 
@@ -54,39 +59,11 @@ in their Lemma 3. The method is probabilistic: Lemma 1, contributed by G. L.
 Watson, bounds the number of choices of g_1,...,g_m satisfying N given 0-1
 linear equations, and the argument combines it with conditional-probability
 estimates for the events
-that particular subset sums coincide. The paper
-concerns representation counts in abelian groups and bears only on problem
-1179, which asks for its theorem. Its eight pages (each read on the page image
-and the text layer searched) hold the Introduction, the Theorem, Lemmas 1--5,
-the proof and six references, and no passage on the questions of problems 39,
-143, 172, 274, 357, 358, 423, 424, 425, 460, 707, 808, 876, 951, 952, 953 or
-1210: Sidon sets, exact coverings by cosets, colorings of the integers with
-monochromatic sums and products, sequences built from consecutive sums or from
-products, distinct products in $\{1,\ldots,n\}$, many distinct sums or
-products along the edges of a graph on integers, reciprocal sums of A
-sequences (sequences in which no term is a sum of distinct other terms),
-coprime sets or the greedy coprimality sequence, Beurling primes, sequences of
-Gaussian primes, perfect difference sets, sets in a disc avoiding integer
-distances, or the reals with well-spaced multiples. Several of those passages
-are in the Number Theory Day paper,
-[[erdos_1977_problems_results_combinatorial_number_theory_iii/_index|erdos_1977_problems_results_combinatorial_number_theory_iii]]
-(problems 951 and 952 on pp. 68--69, problem 876 in Section 4, p. 52, and
-problem 808 in Section 7, pp. 60--61), so a link from those problems to this
-paper is a bibliography mismatch.
+that particular subset sums coincide. Its eight pages (each read on the page
+image) hold the Introduction, the Theorem, Lemmas 1--5, the proof and six
+references.
 
 Source: <https://users.renyi.hu/~p_erdos/1976-34.pdf>.
-
-**Bears on.** [[../wiki/problems/additive_combinatorics/E1179/_index|#1179]]: the
-[[erdos_1976_probabilistic_methods_group_theory/theorem_p174|Theorem]],
-printed p. 174 (PDF p. 2), page image: with $R(g)$ the number of
-representations $g=\epsilon_1g_1+\cdots+\epsilon_kg_k$, $\epsilon_i=0$ or
-$1$, and $\eta>0$ fixed, for almost all choices of $g_1,\ldots,g_k$ from a
-finite abelian group of order $n$, $(1-\eta)2^k/n<R(g)<(1+\eta)2^k/n$ for
-every $g$, provided $k\ge(\log n/\log2)(1+O(\log\log\log n/\log\log n))$;
-the problem's question whether $g_\epsilon(N)=(1+o_\epsilon(1))\log_2N$,
-the erdosproblems.com key [ErHa76]; the paper chooses the $k$ elements
-independently with repetition allowed (pp. 173 and 177) where the problem takes
-a uniformly random $k$-element subset.
 
 Read status: claims checked for the Theorem (p. 174), its comparison with
 the Erdős--Rényi condition (p. 174) and Lemma 1 (pp. 174--175), read clause
@@ -113,3 +90,22 @@ and
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The
+[[erdos_1976_probabilistic_methods_group_theory/theorem_p174|Theorem]] is a
+near-uniformity law for random 0-1 sums in a finite abelian group: about
+$\log_2 n$ summands, chosen independently and uniformly (pp. 173 and 177),
+give every element of a group of order $n$ close to its average share $2^k/n$
+of the $2^k$ subset sums. Near-uniform distribution of a random sum in a
+finite group is the shape of the fine-scale mixing that
+[[tao_2019_almost_all_orbits/_index|Tao (2019)]] proves for the Syracuse
+random variable in $\mathbb Z/3^n\mathbb Z$
+([[tao_2019_almost_all_orbits/proposition_1_14|Proposition 1.14]]), the sum
+of the terms $3^{n-j}2^{-a_{[j,n]}}$ with exponents built from independent
+geometric variables. There the summands are fixed powers of $2$ and $3$ with
+random exponents, not uniform group elements, and the Theorem says nothing
+about any particular choice of summands, so it supplies no bound for Collatz
+orbits. It is context at one remove for stochastic models of orbit sums
+modulo $3^n$, not a consumed result; no claim uses it.

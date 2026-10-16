@@ -1,23 +1,27 @@
 ---
 name: chung_1984_irregularities_distribution
+title: "Chung–Graham (1984): On irregularities of distribution"
 desc: |
   Chung and Graham's full paper on the clustering measure C of a sequence in
   the unit interval: the sharp bound C at most 0.39441967..., the
   Fibonacci-digit sequence that attains it, and the permutation extremal
-  problem behind both; the proof announced in their 1981 PNAS note.
+  problem behind both; the proof announced in their 1981 PNAS note. Context
+  for the corpus's rotation by log2 3 and its Ostrowski digits.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-18T15:40:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# chung_1984_irregularities_distribution
+# Chung–Graham (1984): On irregularities of distribution
 
 [[_index|..]]
 
 [[chung_1984_irregularities_distribution/theorem_1|theorem_1]]: For every sequence in [0,1], the clustering measure C, the infimum over
 lags n of the lower limit of n times the gap between terms n apart, is at
 most (1 + sum over k of 1/F_{2k})^{-1} = 0.39441967..., below one over root
-five; the resolution of Newman's question, Problem 480.
+five; the resolution of Newman's question.
 
 [[chung_1984_irregularities_distribution/theorem_2|theorem_2]]: The Fibonacci-digit sequence x*_n attains the constant of Theorem 1,
 even with the infimum over all m in place of the lower limit, so the bound
@@ -29,9 +33,8 @@ F. R. K. Chung and R. L. Graham, *On irregularities of distribution*. In:
 *Finite and Infinite Sets* (Eger, Hungary, 1981), Colloquia Mathematica
 Societatis János Bolyai 37, North-Holland (1984), 181--222; DOI
 10.1016/B978-0-444-86893-0.50016-4 (Crossref record read 2026-09-18: a
-book chapter, publisher Elsevier). The erdosproblems.com key ChGr84 for
-Problem 480. The one-page announcement of the same results is Proc. Natl. Acad.
-Sci. USA 78 (1981), 4001, filed as
+book chapter, publisher Elsevier). The one-page announcement of the same
+results is Proc. Natl. Acad. Sci. USA 78 (1981), 4001, filed as
 [[chung_1981_irregularities_distribution_real_sequences/_index|chung_1981_irregularities_distribution_real_sequences]].
 
 **Edition.** The copy read for this card is the
@@ -39,10 +42,8 @@ second author's copy of the chapter, 42 pages (printed pp. 181--222; PDF
 p. $n$ is printed p. $180+n$), an image-only file with no text layer
 (Acrobat Distiller 6.0.1, 2005), 1,054,121 bytes, read on rendered page
 images; it was retrieved 2026-09-18T15:12:19Z from
-<https://mathweb.ucsd.edu/~ronspubs/81_12_irregularities.pdf>, the address
-the erdosproblems.com discussion thread for Problem 480 gives for "the paper by
-Chung and Graham" (HTTP 200, `application/pdf`, one request). The publisher's
-copy was not requested. That copy's hosting address
+<https://mathweb.ucsd.edu/~ronspubs/81_12_irregularities.pdf> (HTTP 200,
+`application/pdf`, one request). The publisher's copy was not requested. That copy's hosting address
 (https://mathweb.ucsd.edu/~ronspubs/81_12_irregularities.pdf) states no terms,
 and it prints no copyright line on PDF pp. 1 and 42; the chapter's Crossref
 record (DOI 10.1016/B978-0-444-86893-0.50016-4, read 2026-10-02) names only
@@ -151,18 +152,6 @@ labels. Theorems 1 and 2 are compiled as statements with the proof pointers
 above; Theorem 3 is recorded in the digest only. No step of any proof was
 checked and nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/number_theory/E0480/_index|#480]]: Theorem 1 (printed
-p. 182, PDF p. 2, page image) gives $C(\bar x)\le\alpha=0.39441967\ldots$
-for every sequence in $[0,1]$, and $\alpha<5^{-1/2}=0.44721\ldots$, so the
-problem's inequality $\inf_n\liminf_mn|x_{m+n}-x_m|\le5^{-1/2}$ holds for
-every sequence; Theorem 2 (p. 183, PDF p. 3) shows that $\alpha$ is the
-best constant; the chapter writes its general sequence
-$\bar x=(x_1,x_2,\ldots)$ (p. 181) as the problem does but its extremal
-$\bar x^*$ from $x^*_0$ (p. 183), while the 1981 announcement writes both
-from $x_0$; the shift leaves $C$ unchanged; the introduction's "suggested
-by a question of D. J. Newman (see [3])" is the attribution erdosproblems.com
-repeats.
-
 **Results.**
 
 - [[chung_1984_irregularities_distribution/theorem_1|Theorem 1]]
@@ -177,3 +166,22 @@ repeats.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, not a consumed result: no claim or research page
+uses the chapter. Its extremal objects come from the golden ratio: the
+sequence of [[chung_1984_irregularities_distribution/theorem_2|Theorem 2]] is
+built from the digits of n in the even-indexed Fibonacci numbers, the
+permutations extremal for Theorem 3 are those that order the rotation
+{k tau}, tau = (1 + sqrt 5)/2, and the concluding remarks (p. 220) give the
+rotation itself the smaller value C = (3 - sqrt 5)/2. The corpus reads the
+rotation by theta = log2 3 through the continued fraction of log2 3 and its
+Ostrowski digits:
+[[../wiki/theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188]]
+proves exact Ostrowski anchor floors for that rotation, and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/three_gap_rotation_port/_index|L526's closed three-gap rotation port]]
+records that no published three-gap or bounded-remainder theorem covers its
+band-renormalized class. The chapter bounds the clustering of an arbitrary
+sequence in [0, 1] and proves its sharpness for a golden-ratio construction
+only; it says nothing about log2 3.

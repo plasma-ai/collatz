@@ -66,11 +66,5 @@ explicit external Dusart prime bound in [[balister_2018_erdos_covering_problem_d
 The numerical implementation uses an explicit rational schedule; its
 relationship to the paper's implicit parameter formula, different final
 value, and unreproduced Table 1 digits is stated on the numerical page.
-None of those unused digits is needed for the conclusion.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]], the minimum
-modulus problem. The exact threshold is a property of this paper's proof.
-
-For [[../wiki/problems/covering_systems/E0273/_index|Problem 273]], the theorem limits how
-large all proposed moduli $p-1$ could be. That problem permits small such
-moduli, so the restriction does not decide its covering question.
+None of those unused digits is needed for the conclusion. The exact threshold
+is a property of this paper's proof.

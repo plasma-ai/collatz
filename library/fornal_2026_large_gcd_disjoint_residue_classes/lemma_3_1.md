@@ -82,6 +82,3 @@ source's displayed upper estimates as exact equalities.
 
 **Dependencies and use.** Elementary counting only. The partition is
 used in [[fornal_2026_large_gcd_disjoint_residue_classes/proposition_2_1|Proposition 2.1]].
-
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]], through
-[[fornal_2026_large_gcd_disjoint_residue_classes/corollary_1_2|Corollary 1.2]].

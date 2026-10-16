@@ -75,11 +75,10 @@ every power of $5$.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0221/_index|Problem 221]]: the problem
-  asks for $A\subset\mathbb N$ with
-  $\lvert A\cap\{1,\ldots,N\}\rvert\ll N/\log N$ for all large $N$ such that
-  every large integer is $2^k+a$ with $a\in A$. The theorem gives such a set:
-  (1) bounds the count by $c_1N/\log N$ and every sufficiently large integer
-  is represented. It is the question Erdős posed on p. 853 of his 1954 paper,
-  recorded at
-  [[erdos_1954_results_additive_number_theory/question_p853|the 1954 question]].
+The theorem answers the question Erdős posed on p. 853 of his 1954 paper,
+recorded at
+[[erdos_1954_results_additive_number_theory/question_p853|the 1954 question]].
+In the corpus it is context only, for the sums of powers of $2$ in the cycle
+equation of
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]], as the
+[[ruzsajr_1972_problem_p/_index|source card]] explains.

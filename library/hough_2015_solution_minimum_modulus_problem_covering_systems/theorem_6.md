@@ -39,5 +39,3 @@ The input is used in
 for $x\ge e^{14}>678407$. The separate
 [[hough_2015_solution_minimum_modulus_problem_covering_systems/qualitative_theorem_1|qualitative proof]]
 does not assume this theorem or the prime number theorem.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

@@ -64,14 +64,7 @@ None.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E1145/_index|Problem 1145]], as the
-  source of a model case only. Applied to the binary system
-  $(\{0,2^{i-1}\})_{i\in\mathbf N}$ (the paper's Example 2, p. 2) with the
-  positions split by parity, the lemma gives $\mathbf N_0=U\oplus V$ with
-  $U$ the sums of distinct powers $4^j$ and $V=2U$; the
+- [[../wiki/theory/models_computation/_index|The models_computation area's rational-base numeration lane]]:
+  context only, as the
   [[nathanson_2013_additive_systems_theorem_de_bruijn/_index|source card]]
-  works out that the translates $U+1$ and $V+1$ give every $n\ge2$ exactly one
-  representation while their $n$th elements have ratio tending to $1/2$, not
-  $1$. This derivation is the card's, not the paper's; the paper does not
-  mention the problem, and the pair does not meet the problem's hypothesis
-  $a_n/b_n\to1$.
+  explains.

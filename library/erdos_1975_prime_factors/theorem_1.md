@@ -76,9 +76,6 @@ which the paper calls an elementary fact.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0376/_index|Problem 376]]: the
-  problem asks for infinitely many $n$ with $\binom{2n}{n}$ coprime to
-  $105=3\cdot5\cdot7$, three primes. Theorem 1 gives the two-prime case, so
-  infinitely many $n$ with $\binom{2n}{n}$ coprime to $15$, to $21$ or to
-  $35$; the extension to three bases, which the problem needs, is the
-  question the authors could not decide on p. 86.
+- [[stewart_1980_two_bases/_index|Stewart (1980)]]: a two-base digit
+  construction, the direction opposite to Stewart's lower bound; the source
+  card states the tie.

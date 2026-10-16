@@ -29,9 +29,6 @@ The assertion with $\le1$ inside the set is false at these norms.
 stated separately from the
 source's strictly-greater-than-one norm convention.
 
-**Bears on.** [[../wiki/problems/analysis/E0498/_index|Problem 498]], with an explicit
-open-disc interpretation at the norm-one boundary.
-
 ## Proof
 
 The case $n=0$ has at most one empty choice. An empty counted

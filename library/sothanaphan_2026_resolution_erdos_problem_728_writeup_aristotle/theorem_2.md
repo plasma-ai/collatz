@@ -4,8 +4,8 @@ title: "Theorem 2 (p. 13): density-one valuation gap and its deductions"
 desc: |
   For absolute c_1, c_2 > 0 the set of m for which nu_p(C(2m,m)) -
   nu_p(C(m+k,m)) >= c_2 (log m / log p) [p <= 2k] for every prime p and every
-  0 <= k <= exp(c_1 sqrt(log m)) has density 1; the appendix deduces Problems
-  728, 729 and 401 from it.
+  0 <= k <= exp(c_1 sqrt(log m)) has density 1; the appendix derives three
+  divisibility consequences from it.
 created: 2026-10-13T13:47:56Z
 updated: 2026-10-13T13:47:56Z
 ---
@@ -32,21 +32,21 @@ $$
 has asymptotic density $1$. Here $[p\le2k]$ is $1$ when $p\le2k$ and $0$
 otherwise.
 
-**Deductions** (p. 14). The paper derives three problem consequences for
+**Deductions** (p. 14). The paper derives three consequences for
 $m\in S$; the chosen $k$ lies in the theorem's range once $m$ is large (an
 observation of this page).
 
-- For Problem 728, the left side of the display is nonnegative, which gives
+- The left side of the display is nonnegative, which gives
   $\binom{m+k}{m}\mid\binom{2m}{m}$.
-- For Problem 729, for every $c>0$ take $k=\lfloor c\log m\rfloor$. There is
-  a threshold $p_{\min}(c)$ such that no prime $p\ge p_{\min}(c)$ divides the
+- For every $c>0$ take $k=\lfloor c\log m\rfloor$. There is a threshold
+  $p_{\min}(c)$ such that no prime $p\ge p_{\min}(c)$ divides the
   denominator of $(2m)!/(m!\,(m+k)!)$; by Theorem 2 it suffices that
   $c_2\frac{\log m}{\log p}[p\le2k]-\nu_p(k!)\ge0$, which the paper checks
   from $\nu_p(k!)\le k/(p-1)$ for large $p$, depending only on $c$.
-- For Problem 401, the same examples work with the extra condition
-  $\nu_p(m!)+\nu_p((m+k)!)-\nu_p((2m)!)\le2m$ for the small primes, depending
-  on $c$, which holds because Legendre's formula makes the left side
-  $O(\log m)$.
+- For a more precise form of the second, the same examples work with the extra
+  condition $\nu_p(m!)+\nu_p((m+k)!)-\nu_p((2m)!)\le2m$ for the small
+  primes, depending on $c$, which holds because Legendre's formula makes the
+  left side $O(\log m)$.
 
 The paper then compares these results with Pomerance's density-one
 divisibility theorems for $\binom{2m}{m}$ (p. 14), as context.
@@ -73,10 +73,6 @@ page; Legendre's formula.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0728/_index|Problem 728]]: the
-  binomial divisibility behind the problem's examples, for a density-one set
-  of $m$.
-- [[../wiki/problems/factorials_binomials/E0729/_index|Problem 729]]: its
-  deduction's examples, with gap $\lfloor c\log m\rfloor$ for every $c>0$.
-- [[../wiki/problems/factorials_binomials/E0401/_index|Problem 401]]: its
-  deduction, the same examples under the extra small-prime condition.
+- [[../wiki/theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]]:
+  context only, for the statistics of the Kummer carries in its ledger; the
+  source card states the tie.

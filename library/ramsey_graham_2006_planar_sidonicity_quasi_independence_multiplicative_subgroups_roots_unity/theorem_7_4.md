@@ -61,11 +61,3 @@ of a set for $pq$ using [[ramsey_graham_2006_planar_sidonicity_quasi_independenc
 - [[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/example_7_3|Example 7.3]], [[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/theorem_6_3|Theorem 6.3]],
   [[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/theorem_5_1|Theorem 5.1]] and
   [[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/corollary_2_11|Corollary 2.11]].
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: an exact
-  value of the largest dissociated (quasi-independent) subset in an infinite
-  family of finite groups of roots of unity, the extraction density of the
-  roots-of-unity analogue; it concerns complex roots of unity only and
-  settles nothing about the problem.

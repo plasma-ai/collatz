@@ -1,14 +1,20 @@
 ---
 name: balister_2019_structure_number_erdos_covering_systems
+title: "Balister–Bollobás–Morris–Sahasrabudhe–Tiba (2019): The structure and number of Erdős covering systems"
 desc: |
-  Determines asymptotically the logarithm of the number of minimal covering
-  systems of the integers of size n, via a structural theorem.
+  Counts the minimal covering systems of Z by n arithmetic progressions,
+  exp((4 sqrt(tau)/3 + o(1)) n^{3/2}/(log n)^{1/2}), through an inverse
+  theorem for minimal hyperplane covers of finite products, and restates
+  Simpson's lower bound on their size. Context for the residue-class
+  partitions of rcwa mappings and CT(Z) (Kourovka 21.74).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T17:21:06Z
 ---
 
-# balister_2019_structure_number_erdos_covering_systems
+# Balister–Bollobás–Morris–Sahasrabudhe–Tiba (2019): The structure and number of Erdős covering systems
 
 [[_index|..]]
 
@@ -68,20 +74,6 @@ and 2.4 (pp. 3--4), read clause by clause on the page images; the proofs
 (pp. 6--32) were read for structure only, no estimate was checked, and
 nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/covering_systems/E1189/_index|#1189]]:
-Theorem 1.1 counts minimal covering systems of $\mathbb Z$ of size $n$; the
-problem asks how many irreducible covering sets of moduli of size $k$ there
-are, and the problem's claim page for these authors deduces from Theorem 1.1
-an upper bound on that number, a deduction the paper does not state. The
-paper also recalls on p. 2, pointing to Section 2 but not writing out the
-deduction, Simpson's 1985 bound that the largest modulus of a minimal
-covering system of size $n$ is at most $2^{n-1}$, which bears on the problem's question about the largest modulus.
-[[../wiki/problems/integer_sequences/E0688/_index|#688]]: context only. The
-problem concerns covering the integers of $[1,n]$ by one congruence class
-for each prime in $(n^{\epsilon_n},n]$; no result of this paper treats a
-finite interval or a truncated window of primes, and none bounds
-$\epsilon_n$.
-
 **Results.**
 
 - [[balister_2019_structure_number_erdos_covering_systems/theorem_1_1|Theorem 1.1]]
@@ -110,3 +102,25 @@ $\epsilon_n$.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. Part (a) of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+asks whether an element of CT(Z) permutes a nontrivial partition of Z into
+residue classes, and an rcwa mapping in the sense of
+[[kohl_2007_wildness_residue_class_wise_affine/_index|Kohl (2007)]] is affine
+on every residue class of one fixed modulus. A finite partition of Z into
+residue classes is a covering system none of whose classes can be dropped, so
+it is a minimal covering system in this paper's sense: Simpson's theorem, as
+Theorem 2.4 restates it, bounds its number of classes below by
+$\sum_i\gamma_i(p_i-1)+1$ when the moduli have least common multiple
+$p_1^{\gamma_1}\cdots p_m^{\gamma_m}$, Theorem 1.1 counts the minimal covering
+systems of each size, these partitions among them, and Theorem 2.3 is the
+structure theorem behind the count. The paper says nothing about a map acting
+on the classes, about partitions with infinitely many classes, which
+the notebook's (a) does not exclude, or about decidability. The sufficient
+sets of [[korec_znam_1987_note_3x1/_index|Korec–Znám]] and
+[[monks_2006_ap_sufficiency/_index|Monks]] are single residue classes and
+progressions rather than covers, so the paper reaches them only as background
+on how residue classes fit together. No claim or lead cites it.

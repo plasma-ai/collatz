@@ -214,5 +214,3 @@ general finite-arrow lemma.
 **Used by.**
 [[nielsen_2009_covering_system_smallest_modulus_40/prime_23_template|The prime-23 template]], later Nielsen stages, and
 [[owens_2014_covering_system_minimum_modulus_42/_index|Owens's construction]].
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

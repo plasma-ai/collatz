@@ -55,10 +55,11 @@ gives the first display. The paper writes out no separate deduction of the
 
 **Dependencies.** Theorem 1.1 and Chebyshev's bound for primes.
 
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0976/_index|#976]]
-(context only). The corollary counts the large prime factors of the single
-value $n^2+1$. It states no bound for the greatest prime factor of a product
-$\prod_{m\leq n}f(m)$ and changes neither power target of the problem.
+**Bears on.** Context only for the cycle question's
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider/_index|abc_strip_collapse_rider lead]],
+as the
+[[pasten_2026_improvement_largest_prime_factor_n_squared_plus_one/_index|source card]]
+explains; no claim consumes it.
 
 **Living verification.** Needs review. The arXiv v1 PDF named on the source
 card was read on physical pp. 2--3. The statement comparison covers the

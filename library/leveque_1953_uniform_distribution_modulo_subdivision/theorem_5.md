@@ -53,7 +53,3 @@ value theorem. Not reconstructed here.
 ## Dependencies
 
 [[leveque_1953_uniform_distribution_modulo_subdivision/theorem_1|Theorem 1]].
-
-## Bears on
-
-No problem page of this corpus.

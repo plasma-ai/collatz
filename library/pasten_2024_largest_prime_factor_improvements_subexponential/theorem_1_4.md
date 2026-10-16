@@ -69,7 +69,7 @@ for their structure only.
 
 ## Bears on
 
-Through item 2 it is the input to [[pasten_2024_largest_prime_factor_improvements_subexponential/corollary_1_5|Corollary 1.5]], whose
-case $x=1$ bears on
-[[../wiki/problems/arithmetic_functions/E0368/_index|Problem 368]]; the
-theorem itself states no bound on a largest prime factor.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider/_index|L526's abc_strip_collapse_rider lead]]:
+  context only; the
+  [[pasten_2024_largest_prime_factor_improvements_subexponential/_index|source card]]
+  says what the bound gives for a cycle cell's triple.

@@ -4,8 +4,7 @@ title: "Theorem 5: g_d(n) / d^(n-1) tends to 1/(n-1)!"
 desc: |
   The least g_d(n) such that every g_d(n) points of R^d determine at least
   n distinct nonzero distances has g_d(1) = 2 and g_d(n)/d^(n-1) -> 1/(n-1)!
-  for n >= 2; the limit Problem 1089 asks about, found earlier by Bannai and
-  Bannai.
+  for n >= 2, found earlier by Bannai and Bannai.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -50,11 +49,3 @@ divided by $d^{n-1}$ tend to $1/(n-1)!$ (pp. 27--28).
 Bannai, Bannai and Stanton, *An upper bound for the cardinality of an
 $s$-distance subset in real Euclidean space, II*, Combinatorica 3 (1983),
 Theorem 1 (cited, not held).
-
-## Bears on
-
-- [[../wiki/problems/distance_problems/E1089/_index|Problem 1089]]: shows
-  that the limit asked about exists for every $n$ and evaluates it. The
-  paper classifies the case as an independent rediscovery: Remark 4.4
-  (p. 26) states that the problem was solved by Bannai and Bannai
-  (Combinatorica 1 (1981), Remark 3(ii)).

@@ -1,14 +1,20 @@
 ---
 name: hayman_lingham_2018_research_problems_function_theory
+title: "Hayman–Lingham (2018): Research Problems in Function Theory (New Edition)"
 desc: |
-  A nine-chapter collection of open problems in complex function theory with
-  progress updates on each.
+  A nine-chapter collection of open problems in complex function theory,
+  each with a progress update; the card reads problems on a-point counts,
+  maximum modulus and asymptotic paths of entire functions and on
+  polynomials. Background for the entire-function setting of Chamberland's
+  extension of the 3x+1 map; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T15:35:15Z
 ---
 
-# hayman_lingham_2018_research_problems_function_theory
+# Hayman–Lingham (2018): Research Problems in Function Theory (New Edition)
 
 [[_index|..]]
 
@@ -70,9 +76,8 @@ W. K. Hayman and E. F. Lingham, *Research Problems in Function Theory (New
 Edition)*, arXiv:1809.07200v2 (21 September 2018), 256 pp.; its title page
 marks it a draft copy, with replies due by 6 January 2019. It expands Hayman,
 W. K., Research problems in function theory (Athlone Press, London, 1967),
-vii+56, the edition that Problem 522 cites as [Ha67]. The arXiv record names
-arXiv's non-exclusive distribution license (arXiv:1809.07200), every other
-right reserved.
+vii+56. The arXiv record names arXiv's non-exclusive distribution license
+(arXiv:1809.07200), every other right reserved.
 
 This is a 256-page problem collection in complex analysis organized into nine
 chapters (meromorphic functions, entire functions, subharmonic and harmonic
@@ -89,11 +94,9 @@ Salem-Zygmund constants for max_{|z|=1} |P|, has an Update crediting Halász wit
 C_3 = C_4 = 1.
 Problem 4.15 asks whether, for large n, all but o(2^n) of the plus-minus-one
 polynomials of degree n have just n/2 + o(n) roots in the unit disc D, and the
-Update records that no progress has been reported. It is a weaker,
-in-probability form of problem [522], which asks for almost-sure convergence
-of the root count, with indices from 0 and the closed disc. The copy read for
-this card is the 2018 Hayman-Lingham expanded draft edition, not the cited
-1967 Hayman booklet, so its pages differ from the 1967 original; its Table 2
+Update records that no progress has been reported. The copy read for this
+card is the 2018 Hayman-Lingham expanded draft edition, not the cited 1967
+Hayman booklet, so its pages differ from the 1967 original; its Table 2
 (p. 253) lists Problems 4.1--4.21 as those of the 1967 booklet, so the
 polynomial problem numbers above are the 1967 ones.
 
@@ -106,40 +109,6 @@ Read status: claims checked for Problems 1.25, 2.7, 2.16, 2.40, 2.41, 4.8,
 entries they use (statements read clause by clause on the printed pages). The
 book proves nothing; it poses problems and reports progress. No other problem
 was read for this card. Nothing here is independently reviewed.
-
-**Bears on.** [[../wiki/problems/polynomials/E0522/_index|#522]], as Problem
-4.15 (p. 76), the in-probability form of the problem's almost-sure question,
-for the sum from $k=1$ and roots in $\mathbb{D}$; an affirmative answer to
-#522 gives one to Problem 4.15, as
-[[hayman_lingham_2018_research_problems_function_theory/problem_4_15|its page]] explains.
-[[../wiki/problems/polynomials/E0228/_index|#228]], as the "more generally"
-question of Problem 4.14 (pp. 75--76) read with coefficients $\pm1$, which
-Update 4.14 records as open in 2018.
-[[../wiki/problems/polynomials/E0230/_index|#230]], as Problem 4.13 (p. 75),
-the same lower-bound question for coefficients $\pm1$ in place of complex
-coefficients of modulus one; an affirmative answer to #230 would answer it.
-[[../wiki/problems/polynomials/E0523/_index|#523]], as Problem 4.17 (p. 76),
-the same question in the form "apart from $o(2^n)$ polynomials" rather than
-almost surely; Update 4.17 credits Halász with the common value $1$.
-[[../wiki/problems/polynomials/E0115/_index|#115]], as Problem 4.8 (p. 74),
-the question with the bound $\frac12n^2$, in the setting where Problem 4.7
-takes $f$ monic; its update credits Eremenko and Lempert with the sharp bound
-$2^{1/n-1}n^2$; the problem page cites it for the monic normalization.
-[[../wiki/problems/analysis/E1115/_index|#1115]], as Problem 2.41 (p. 38),
-whose first paragraph the problem's statement follows and whose update records the
-Gol'dberg–Eremenko negative answer, and as Problem 2.7 (p. 25), its earlier
-form, whose update the problem page cites for Toppila's proof and Chang's
-bound.
-[[../wiki/problems/analysis/E1116/_index|#1116]], as Problem 1.25 (p. 14),
-whose wording the problem follows; the update credits entire examples to
-Gol'dberg and Toppila and a meromorphic one to Toppila.
-[[../wiki/problems/analysis/E1117/_index|#1117]], as Problem 2.16 (p. 29),
-the same two questions; the update credits Herzog and Piranian with the
-first and records the second as unknown in 2018.
-[[../wiki/problems/analysis/E1118/_index|#1118]], as Problem 2.40
-(pp. 37--38), the same two questions, except that the book asks whether
-$E(c')$ has finite measure for $c'<c$ and the problem asks whether some
-$c'<c$ has it; the update credits Camera, Hansen and Gol'dberg.
 
 **Results.**
 
@@ -195,3 +164,19 @@ $c'<c$ has it; the update credits Camera, Hansen and Gol'dberg.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Chamberland's extension
+f_C(x) = x + 1/4 - ((2x+1)/4) cos(pi x) of the shortcut map, on
+[[chamberland_1996_continuous_extension_real_line/_index|Chamberland (1996)]],
+is an entire function, and
+[[../wiki/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index|L171]]
+studies it on the real interval [-1, 0]. This collection poses open problems
+in the function theory in which f_C lives, so it is background for the
+complex side of that extension, not an input. The problems read for this card
+concern a-point counts of meromorphic functions, the maximum modulus and the
+asymptotic paths of entire functions, a derivative bound for polynomials and
+polynomials with coefficients plus or minus one; none concerns iteration, no
+iteration problem of the collection was read, and the card supplies nothing
+on the Fatou or Julia set of f_C or on any Collatz orbit.

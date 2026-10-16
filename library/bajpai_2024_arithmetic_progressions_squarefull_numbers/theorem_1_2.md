@@ -3,7 +3,7 @@ name: bajpai_2024_arithmetic_progressions_squarefull_numbers/theorem_1_2
 title: Primitive powerful progressions in all exceptional cases
 desc: |
   Constructs infinite primitive families for (m,k) equal to (3,2), (3,3),
-  and (4,2), the last resolving Erdos Problem 937.
+  and (4,2), the last with pairwise coprime terms.
 created: 2026-09-05T02:28:09Z
 updated: 2026-10-05T05:52:35Z
 ---
@@ -22,8 +22,7 @@ $$
 there are infinitely many positive integers $N,d$ for which the $m$-term
 progression $N,N+d,\ldots,N+(m-1)d$ consists of $k$-full integers with
 $\gcd(N,d)=1$. In the four-term squarefull case the construction makes
-the terms pairwise coprime, so this case resolves Problem 937
-unconditionally.
+the terms pairwise coprime.
 
 **Dependency for $(4,2)$.**
 [[bajpai_2024_arithmetic_progressions_squarefull_numbers/proposition_5_2|Proposition 5.2]].
@@ -126,7 +125,4 @@ Finally, Proposition 5.2 proves the $(4,2)$ case and verifies the stronger
 pairwise-coprime conclusion.
 
 **Method.** The two three-term cases come from elementary conic and cubic
-recurrences. The four-term case is the elliptic-curve construction carrying
-the substantive content for Problem 937.
-
-**Bears on.** [[../wiki/problems/diophantine_problems/E0937/_index|#937]].
+recurrences. The four-term case is the elliptic-curve construction.

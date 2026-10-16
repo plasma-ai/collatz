@@ -40,5 +40,6 @@ $$
 uses the prime factorization of the successive indices in the chain. The proof
 was not reconstructed or independently checked here.
 
-**Bears on.** This is an input to the source's coset-partition bounds and gives
-qualified context for [[../wiki/problems/covering_systems/E0274/_index|Problem 274]].
+**Bears on.** This is an input to the source's coset-partition bounds, among
+them [[sun_1990_finite_coverings_groups/corollary_2|Corollary 2]], whose
+corpus tie the source card states.

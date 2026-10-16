@@ -72,9 +72,9 @@ Duffin–Schaeffer conjecture for Hausdorff measures*, Ann. of Math. 164
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0999/_index|Problem 999]]: background only. The
-  problem asks about Lebesgue measure with coprime numerators; this
-  corollary is a Hausdorff-measure consequence of the manuscript's
-  unrestricted-numerator claim for arbitrary shifts and does not address
-  the problem's statement. Unverified here; the page's status rests on its
-  own acceptance evidence.
+Metric context beside
+[[beresnevich_leong_2017_inhomogeneous_shifted/_index|Beresnevich–Leong (2017)]]
+on the [[diophantine_rational_approximation|rational-approximation shelf]], as
+the
+[[openai_2026_weak_inhomogeneous_duffin_schaeffer_conjecture/_index|source card]]
+states.

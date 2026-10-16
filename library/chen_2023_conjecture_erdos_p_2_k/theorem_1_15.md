@@ -62,6 +62,7 @@ proof.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0016/_index|Problem 16]]: context only.
-  The theorem concerns the infinite progressions contained in the problem's
-  set; the paper's answer to the problem does not use it.
+Order-of-2 context for
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]] and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity/_index|L526's auxiliary-modulus vacuity fence]],
+as the [[chen_2023_conjecture_erdos_p_2_k/_index|source card]] states.

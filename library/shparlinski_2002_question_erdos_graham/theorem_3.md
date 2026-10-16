@@ -5,9 +5,8 @@ desc: |
   Shparlinski's 2002 theorem that for every epsilon > 0, every sufficiently
   large prime p and every integer c there are k = 4 epsilon^{-3} +
   O(epsilon^{-2}) pairwise distinct integers x_1, ..., x_k in [1, p^epsilon]
-  with 1/x_1 + ... + 1/x_k congruent to c modulo p; the first affirmative
-  answer to the Erdős–Graham question of Problem 1180, with the bound of
-  order epsilon^{-3} erdosproblems.com records.
+  with 1/x_1 + ... + 1/x_k congruent to c modulo p; an affirmative answer
+  to a question of Erdős and Graham.
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T15:25:45Z
 ---
@@ -52,15 +51,6 @@ restriction is needed: for a prime $p$ with $p^\varepsilon<2$ the only
 admissible summand is $1^{-1}=1$, so the residues $0$ and $1$ are the only
 sums of distinct admissible inverses, and $p=3$ has a third residue. The
 theorem's form is the one proved.
-
-**In the problem's notation.** Problem 1180 allows a summand to be used
-more than once. For $p\ge p_0(\varepsilon)$ the theorem gives
-$C_\varepsilon\le k=4m^3-2m^2+1\ll\varepsilon^{-3}$ with distinct summands;
-for the finitely many primes $p<p_0(\varepsilon)$ the problem page's
-authored remark represents each residue $a\in\{0,\ldots,p-1\}$ as $a$
-copies of $1^{-1}$, so $C_\varepsilon=\max(k,p_0(\varepsilon))$ answers the
-problem's question from this theorem alone, as it does from Glibichuk's
-Theorem 3 with $8([1/\varepsilon+1/2]+1)^2$ summands.
 
 **Source.** I. E. Shparlinski, *On a question of Erdős and Graham*, Arch.
 Math. (Basel) 78 (2002), no. 6, 445--448, DOI 10.1007/s00013-002-8269-2;
@@ -125,13 +115,6 @@ None of the three cited papers is held.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E1180/_index|Problem 1180]]: the first affirmative
-  answer to the question, with the bound $C_\epsilon\ll\epsilon^{-3}$
-  erdosproblems.com credits to Shparlinski, in the stronger form with pairwise
-  distinct summands, for all sufficiently large $p$; the finitely many smaller
-  primes are covered on the problem page by an authored remark (with
-  repetition allowed) and by
-  [[croot_2004_sums_reciprocal_powers_modulo_prime/theorem_2|Croot's Theorem 2]],
-  read with at most $N$ summands.
+- Later bound:
   [[glibichuk_2006_combinatorial_properties_sets_residues_modulo_prime/theorem_3|Glibichuk's Theorem 3]]
-  later improved the bound to order $\epsilon^{-2}$.
+  improved the bound to order $\epsilon^{-2}$.

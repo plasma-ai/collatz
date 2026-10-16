@@ -1,18 +1,21 @@
 ---
 name: guy_1991_western_number_theory_problems
+title: "Guy (1991): Western Number Theory Problems, 1991-12-19 & 22"
 desc: |
-  The problem set of the December 1991 Asilomar Western Number Theory
-  meeting, edited by Richard K. Guy, with problems 91:01 to 91:25 and
-  comments on earlier problems; nine of the new problems are Erdős's,
-  among them the three-lcm question, the binomial coefficient function
-  g(k), four Sidon questions, the unit-fraction coloring question with
-  Graham and the gap question on sums of powers of q with Joó.
+  Richard K. Guy's edited problem set of the December 1991 Western Number
+  Theory meeting: problems 91:01 to 91:25 and comments on earlier problems,
+  among them Hugh Edgar's 76:15 on p^m - q^n = 2^h for primes p and q,
+  Erdős's lcm, Sidon and unit-fraction questions, and Erdős and Joó's gap
+  question on sums of powers of q. Context for the S-unit shelf and the G0
+  cycle area.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-19T01:00:00Z
-updated: 2026-10-08T14:17:40Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# guy_1991_western_number_theory_problems
+# Guy (1991): Western Number Theory Problems, 1991-12-19 & 22
 
 [[_index|..]]
 
@@ -20,48 +23,46 @@ updated: 2026-10-08T14:17:40Z
 the deficiency of binom(n+k, k), the coefficients of deficiency 2 to 9
 then known, the questions whether those of deficiency above 1 are finite
 in number and those of deficiency 1 infinite, and the remark's further
-examples; the source of Problem 1093.
+examples.
 
 [[guy_1991_western_number_theory_problems/problem_91_01|problem_91_01]]: Erdős's 1991 question whether more than cn integers up to n, n large,
 always contain three with pairwise the same least common multiple, with
 its r-fold form, Pomerance's prime-factor variant and the union question
-for subsets of an n-set; the [Guy91] source of Problem 536.
+for subsets of an n-set.
 
 [[guy_1991_western_number_theory_problems/problem_91_02|problem_91_02]]: Erdős's 1991 question whether any n+2 integers in [1, 2n] include one
 equal to a sum of consecutive members, Pomerance's printed counterexample
 for n = 2k with k odd, k ≥ 5, and Erdős's follow-up conjecture that
-n + c members suffice; a finite form of the condition of Problem 839.
+n + c members suffice.
 
 [[guy_1991_western_number_theory_problems/problem_91_03|problem_91_03]]: The 1991 question of Erdős, Lacampagne and Selfridge for a good lower
 bound on g(k), whether g(k) > k^2 and even g(k) > k^3 for large k, with
 the remark reporting Erdős's g(k) > ck^2/ln k and Granville's hope of a
-bound beyond every power; the function of Problem 1095.
+bound beyond every power.
 
 [[guy_1991_western_number_theory_problems/problem_91_05|problem_91_05]]: Erdős's four 1991 Sidon questions: can a finite Sidon sequence be
 prolonged to a perfect difference set, or to one with a_n < (1+o(1))n^2;
 is there for each ε an infinite Sidon sequence with a_n < n^(2+ε); and
 does every n-term sequence contain a Sidon subsequence of (1+o(1))n^(1/2)
-terms; questions bearing on Problems 707, 44, 39 and 530.
+terms.
 
 [[guy_1991_western_number_theory_problems/problem_91_15|problem_91_15]]: The 1991 question of Erdős and Graham whether every k-coloring of the
 integers has a monochromatic set of distinct integers whose reciprocals
 sum to 1, "open even for k = 2", with the threshold f(k) as its finite
-form; the coloring question of Problem 46.
+form.
 
 [[guy_1991_western_number_theory_problems/problem_91_16|problem_91_16]]: Erdős's 1991 question whether, over representations 1 = 1/x_1 + ... +
 1/x_n with x_1 < ... < x_n, the lim inf of x_n/x_1 exceeds e, with his
-remark that it is trivially at least e and perhaps infinite; a ratio
-question beside the 1980 one recorded on Problem 284.
+remark that it is trivially at least e and perhaps infinite.
 
 [[guy_1991_western_number_theory_problems/problem_91_17|problem_91_17]]: Erdős's 1991 question whether every representation 1 = 1/x_1 + ... +
 1/x_n has a gap x_{i+1} − x_i of at least 3, with {2,3,6} showing that
 more than 3 cannot be asked and the guess that bounded gaps allow only
-finitely many solutions; the question of Problem 287.
+finitely many solutions.
 
 [[guy_1991_western_number_theory_problems/problem_91_18|problem_91_18]]: The 1991 question of Erdős and Joó: for 1 < q < 1 + ε, order the finite
 sums of distinct powers q^i and prove that consecutive gaps tend to 0 when
-ε is small, perhaps for every q below the smallest Pisot number; the
-[GWNT91] source of Problem 1096.
+ε is small, perhaps for every q below the smallest Pisot number.
 
 ***
 
@@ -72,15 +73,14 @@ Calgary (p. 1). The problems proposed at the 1991 Asilomar meeting are
 numbered 91:01--91:25 (p. 1's summary of earlier meetings gives the old and
 new numbering of the sets since 1967), with comments on the earlier
 problems 76:15, 76:44, 86:18, 87:02, 88:09, 88:12, 89:20, 90:07, 90:10,
-90:17, 90:18 and 90:20. The erdosproblems.com reference key [Guy91] for Problem
-536 names this set; erdosproblems.com links the PDF below.
+90:17, 90:18 and 90:20.
 
 The copy read for this card is the
 conference site's copier scan of the typeset set: eighteen pages with no
 text layer, printed page $n$ = PDF p. $n$. Provenance: retrieved
 2026-09-18T05:59:40Z from
 <https://westcoastnumbertheory.org/wp-content/uploads/2018/02/wcnt-problems-1991.pdf>
-(HTTP 200, one request; the link on erdosproblems.com's Problem 536 page);
+(HTTP 200, one request);
 13,746,604 bytes. No notice is printed in the file (PDF pp. 1 and 18 read on the
 page images); the hosting conference site (https://westcoastnumbertheory.org/,
 read 2026-10-02) states no copyright, license or terms of use; the term is
@@ -129,8 +129,7 @@ restated:
   Pomerance): false for
   $n=2k$ with $k$ odd, $k\ge5$, by the set
   $\{k-1,k,k+1,\tfrac{3k-1}2,\tfrac{3k+1}2\}\cup\{2k,\ldots,4k\}\setminus\{2k+1,\tfrac{5k+1}2,3k,\tfrac{7k+1}2\}$;
-  example $k=5$: $\{4,5,6,7,8,10,12,14,16,17,19,20\}$. No erdosproblems.com
-  problem states this finite form; Problem 839 asks the infinite version.
+  example $k=5$: $\{4,5,6,7,8,10,12,14,16,17,19,20\}$.
 - 91:03 (Paul Erdős, Carole Lacampagne & John Selfridge), p. 9: "Obtain a
   good lower bound for $g(k)$, the least integer $>k+1$ such that
   $\gcd\left(\binom{g(k)}k,k!\right)=1$. Is it true that for $k>k_0$,
@@ -144,8 +143,7 @@ restated:
   sequence, i.e., all the sums $a_i+a_j$ are distinct. Is it true that
   $\frac1{\ln x}\sum_{a_i+a_j\le x}\frac1{a_i+a_j}\to0$ as $x\to\infty$? In
   fact perhaps $\sum_{a_i+a_j<x}\frac1{a_i+a_j}<c_1\ln\ln x$. It is known
-  that it can be $>c_2\ln\ln x$." No erdosproblems.com problem was located for
-  this item.
+  that it can be $>c_2\ln\ln x$."
 - 91:05 (Paul Erdős), p. 10, four questions on a Sidon sequence
   $a_1<a_2<\ldots<a_k$: "Can it be prolonged to a perfect difference set,
   i.e., $a_1<a_2<\ldots<a_k<a_{k+1}<\ldots<a_{p+1}=p^2+p+1$ so that the
@@ -229,83 +227,29 @@ question);
 (gaps between denominators);
 [[guy_1991_western_number_theory_problems/problem_91_18|Problem 91:18, p. 16]]
 (gaps between sums of powers of $q$). Problem 91:04 (p. 9), Erdős's
-question on reciprocal sums over a Sidon sequence, has no page: no
-erdosproblems.com problem or corpus page was found that it bears on.
-
-**Bears on.** Each row says what the item poses; none of the items records
-a result that settles a problem.
-
-- [[../wiki/problems/integer_sequences/E0536/_index|#536]]: the first
-  question of 91:01 (p. 9) is the problem's density question, whether
-  $f(N)=o(N)$, and is erdosproblems.com's [Guy91]; the $r$-fold generalization
-  and Pomerance's prime-factor variant asked beside it are not part of the
-  problem.
-- [[../wiki/problems/set_systems/E0857/_index|#857]]: the third paragraph of
-  91:01 asks for the least $t_n$ forcing three subsets of an $n$-set with
-  pairwise the same union; taking complements, this is the problem's
-  $m(n,3)$ (three sets with pairwise the same intersection), posed as
-  "perhaps a related combinatorial problem" beside the lcm question.
-- [[../wiki/problems/integer_sequences/E0839/_index|#839]]: 91:02 (p. 9) asks
-  about the problem's avoidance condition (no member a sum of consecutive
-  members) for finite sets in $[1,2n]$ rather than infinite sequences;
-  Pomerance's printed sets have the condition and $n+2$ members in
-  $[1,2n]$ for $n=2k$, $k$ odd, $k\ge5$. The set draws no consequence for
-  the problem.
-- [[../wiki/problems/factorials_binomials/E1095/_index|#1095]]: 91:03 (p. 9)
-  defines the problem's $g(k)$ and asks for a lower bound, whether
-  $g(k)>k^2$ and whether $g(k_1)>k_1^3$; its remark reports Erdős's
-  $g(k)>ck^2/\ln k$ and Granville's hope of a bound beyond every power of
-  $k$, both without proof.
-- [[../wiki/problems/factorials_binomials/E1093/_index|#1093]]: the comment on
-  86:18 (pp. 3--4) defines the problem's deficiency, lists coefficients of
-  deficiency greater than $1$ and asks the problem's two questions; its
-  remark claims completeness of the list for $k+n<k^3$, $k\le101$, and the
-  91:03 remark gives $n+k\ge g(k)$ for every coefficient with a deficiency.
-  This is finite evidence and settles neither question.
-- [[../wiki/problems/additive_bases/E0707/_index|#707]]: the first question of
-  91:05 (p. 10) asks whether a finite Sidon sequence can be prolonged, by
-  terms above its largest, to a perfect difference set modulo $p^2+p+1$
-  whose largest member is $p^2+p+1$. The problem asks only for a superset
-  that is a perfect difference set modulo $p^2+p+1$ for a prime $p$, and the
-  print does not say that $p$ is prime. An affirmative answer to the item
-  with $p$ prime would answer the problem; the questions are not the same.
-- [[../wiki/problems/additive_bases/E0044/_index|#44]]: the second question of
-  91:05 asks for an infinite Sidon prolongation with $a_n<(1+o(1))n^2$; when
-  $N$ is the largest member of $A$, an affirmative answer gives the
-  problem's extension to a Sidon set of size $(1-\epsilon)M^{1/2}$ in
-  $\{1,\ldots,M\}$. Erdős "could not even decide" it.
-- [[../wiki/problems/additive_bases/E0039/_index|#39]]: the third question of
-  91:05, for each $\epsilon>0$ an infinite Sidon sequence with
-  $a_n<n^{2+\epsilon}$ for $n>n_0(\epsilon)$, lets the sequence depend on
-  $\epsilon$ as worded, so it is weaker than the problem's one set $A$ with
-  $|A\cap\{1,\ldots,N\}|\gg_\epsilon N^{1/2-\epsilon}$ for every
-  $\epsilon$; the item reports the Erdős--Rényi bounded-multiplicity
-  sequence and the Ajtai--Komlós--Szemerédi $cn^3/\ln n$ bound.
-- [[../wiki/problems/additive_bases/E0530/_index|#530]]: the fourth question of
-  91:05, a Sidon subsequence of $(1+o(1))n^{1/2}$ terms in every $n$-term
-  sequence of integers, is the problem's $\ell(N)\sim N^{1/2}$ for integers
-  (the problem takes reals), with the Komlós--Sulyok--Szemerédi bound
-  $m>cn^{1/2}$ reported.
-- [[../wiki/problems/unit_fractions/E0046/_index|#46]]: 91:15 (p. 15),
-  attributed to Erdős and Graham, is the problem's coloring question when
-  read, as the problem states it, with denominators at least $2$ (the print
-  does not exclude the one-term solution $1/1$); it was "open even for
-  $k=2$" in 1991, and the threshold $f(k)$ is a finite form the problem
-  does not ask for.
-- [[../wiki/problems/unit_fractions/E0284/_index|#284]]: 91:16 (p. 15) asks
-  whether $\liminf x_n/x_1>e$ over representations $\sum1/x_i=1$ and
-  suggests it may be infinite. It is not the problem's question; it is the
-  opposite expectation to the 1980 ratio question ($\min x_n/x_1\to e$) that
-  the problem's page records beside it.
-- [[../wiki/problems/unit_fractions/E0287/_index|#287]]: 91:17 (p. 15) asks
-  the problem's question, $\max(x_{i+1}-x_i)\ge3$ for every representation
-  of $1$, with $\{2,3,6\}$ showing that $>3$ fails, the guess that it is the
-  only representation with maximal gap at most $3$, and the finiteness guess
-  for bounded gaps.
-- [[../wiki/problems/number_theory/E1096/_index|#1096]]: 91:18 (p. 16),
-  attributed to Erdős and Joó, asks the problem's question
-  $x_{k+1}-x_k\to0$ for $q$ close to $1$, with the guess that this holds
-  for every $q$ below the smallest Pisot number $q_0$ ($q_0^3=q_0+1$).
+question on reciprocal sums over a Sidon sequence, has no page.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Among the comments on earlier problems, the entry for 76:15
+(p. 3) restates Hugh Edgar's question how many solutions $(m,n)$ the equation
+$p^m-q^n=2^h$ has for primes $p$ and $q$ and an integer $h$, with
+$3^2-2^3=2^0$ among its examples, and reports a paper of Reese Scott on
+$p^x-q^y=c$. That entry lies outside the items this card checked: it was read
+for this paragraph in a text rendering of p. 3, not clause by clause on the
+page image, and it has no result page. It is an exponential Diophantine
+question in prime powers of the kind the
+[[diophantine_s_unit|S-unit shelf]] collects, beside
+[[bennett_2001_pillai_exponential_equations/_index|Bennett's theorem on Pillai's equation]],
+and its example $3^2-2^3=1$ is the case of $|2^p-3^q|=1$ that the
+[[../wiki/theory/g0_cycles/_index|G0 cycle area]] meets in
+[[../wiki/theory/g0_cycles/L375_c1_kernel/_index|L375]], whose part (ii)
+states that $|2^p-3^q|=1$ only at $(p,q)=(1,1),(2,1),(3,2)$.
+[[guy_1991_western_number_theory_problems/problem_91_18|Problem 91:18]],
+Erdős and Joó's question on the gaps between sums of distinct powers of $q$
+for $q$ below the smallest Pisot number, is the set's other question on
+powers and is recorded as posed. The set poses questions and reports results
+without proof; it is context, not a consumed result.

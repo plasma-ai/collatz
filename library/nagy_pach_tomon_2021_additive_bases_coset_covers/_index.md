@@ -1,14 +1,20 @@
 ---
 name: nagy_pach_tomon_2021_additive_bases_coset_covers
-title: "Additive bases, coset covers, and non-vanishing linear maps"
+title: "Nagy–Pach–Tomon (2021): Additive bases, coset covers, and non-vanishing linear maps"
 desc: |
-  Proves a strong weak additive-basis theorem over prime fields, gives an e-to-the-order-k-log-log-k bound for abelian coset covers, and extends non-vanishing linear-map results to several matrices.
+  Nagy–Pach–Tomon (2021): an irredundant cover of an abelian group by k
+  cosets has intersection of index e^{O(k log log k)} (Theorem 1.2), beside
+  additive-basis theorems over F_p with small coefficient sets and
+  non-vanishing results for several matrices. For Z it caps the modulus of a
+  k-class residue-class partition: context for Kourovka 21.74(a) on CT(Z).
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-05T23:07:06Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T20:33:23Z
 ---
 
-# Additive bases, coset covers, and non-vanishing linear maps
+# Nagy–Pach–Tomon (2021): Additive bases, coset covers, and non-vanishing linear maps
 
 [[_index|..]]
 
@@ -94,3 +100,21 @@ labels, and several statement strengths differ from the later article.
 ## Proof scope
 
 This digest records the source-stated definitions and theorem statements with PDF page locators. The paper contains proofs, but no independent proof reconstruction, independent proof review, or full-proof credit is claimed.
+
+## Bears on
+
+**Bears on.** In Z a partition into k residue classes r_1(m_1), ..., r_k(m_k)
+is an irredundant coset cover, since the classes are disjoint and each is
+needed, and the intersection of the subgroups m_iZ is lcm(m_1, ..., m_k)Z; so
+Theorem 1.2 bounds that least common multiple by e^{O(k log log k)}, where the
+paper recalls Tomkinson's k! for every group and e^{O(k log k)} as the earlier
+abelian bound. This is context for
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+under the finite-partition reading of
+[[kourovka_2026_notebook_unsolved_problems_group_theory/problem_21_74|the notebook entry's page]],
+part (a) asks whether a given g in CT(Z) permutes a nontrivial partition of Z
+into residue classes, a search over finite partitions, and the theorem caps the
+modulus of every k-class candidate, so it shrinks the search at each k. It
+does not bound k, its O-constant is not displayed, and Tomkinson's k! already
+makes each level finite, so it does not make (a) decidable; it says nothing on
+parts (b) and (c). No corpus claim consumes it.

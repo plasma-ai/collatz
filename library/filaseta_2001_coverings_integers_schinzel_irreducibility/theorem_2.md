@@ -29,7 +29,3 @@ are distinct odd integers greater than $1$.
 **Proof pointer.** The manuscript describes this as a variation of Schinzel's
 argument and proves it in Section 5, printed pp. 19--22 (PDF pp. 20--23). That proof was not
 reconstructed or independently checked here.
-
-**Bears on.** This is a conditional implication toward
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]], not an existence theorem for
-the required polynomial or covering.

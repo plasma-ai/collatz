@@ -96,5 +96,4 @@ moduli. Its necessity follows by subtraction; sufficiency follows from
 Bézout's identity.
 
 **Bears on.**
-[[crootiii_2003_non_intersecting_arithmetic_progressions/theorem_1|Theorem 1]] and
-[[../wiki/problems/covering_systems/E0202/_index|Problem 202]].
+[[crootiii_2003_non_intersecting_arithmetic_progressions/theorem_1|Theorem 1]].

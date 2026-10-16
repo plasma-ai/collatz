@@ -48,14 +48,3 @@ None; a problem.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/polynomials/E0230/_index|Problem 230]]: Problem 4.13
-  asks for coefficients $\pm1$ what #230 asks for complex coefficients of
-  modulus one, both with the sum from $k=1$: whether the maximum modulus on
-  the circle is at least $(1+c)\sqrt n$ for an absolute $c>0$; #230 asks
-  this for $n\ge2$, and the book states no range of $n$. The $\pm1$
-  polynomials lie in #230's class, so an affirmative answer to #230 would
-  answer Problem 4.13 affirmatively for $n\ge2$; a negative answer to #230
-  does not settle Problem 4.13.

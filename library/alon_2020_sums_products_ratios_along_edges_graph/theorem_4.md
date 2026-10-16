@@ -46,9 +46,3 @@ passes to a subgraph of the graph of Theorem 3, keeping first the edges whose
 products are among the $pm^{4/3}$ most popular and then those whose sums are
 among the $pm^{4/3}$ most popular, with $p=n^{c/2}/n^{1/3}$; this leaves
 $\Omega_l(n^{1+c})$ edges and $O_l(n^{1+c/2})$ sums and products.
-
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0808/_index|#808]]:
-the paper presents this theorem as refuting
-[[alon_2020_sums_products_ratios_along_edges_graph/conjecture_2|Conjecture 2]], the conjecture the problem states, for
-every $0<c<1$; its edge count and its bound on sums and products hold up to
-powers of $\log n$ (the paper's $\Omega_l$ and $O_l$).

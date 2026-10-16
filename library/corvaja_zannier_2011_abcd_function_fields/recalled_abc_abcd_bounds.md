@@ -129,16 +129,7 @@ attribution to reference [5] was checked on p. 454. Reading depth is
 neither original proof nor the full Corvaja-Zannier proof is reconstructed
 or independently accepted here.
 
-**Bears on.**
-
-- [[../wiki/problems/diophantine_problems/E0477/_index|Problem 477]]: these
-  bounds can constrain polynomial identities in exceptional-family analysis. A
-  use must check the field, normalization, support, and vanishing-subsum
-  conditions. No E477 application or conclusion has been reviewed on this page.
-- [[../wiki/problems/diophantine_problems/E0939/_index|Problem 939]]: the
-  Problem 939 research pages use the three-summand bound, in its genus-zero
-  form for pairwise coprime polynomials, and note that the four-summand bound
-  $\max\deg\le3(n_0-1)$ does not exclude the four-term identities of
-  $5$-powerful polynomials that they seek, in any degree at least $3$. Neither
-  bound decides any part of Problem 939, and this page reviews none of those
-  uses.
+**Bears on.** No corpus page consumes these bounds; the card's Bears on
+section gives their context beside
+[[bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|the
+Bugeaud–Corvaja–Zannier gcd bound]].

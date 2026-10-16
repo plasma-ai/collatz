@@ -66,12 +66,3 @@ stated count, $\delta>0$ being arbitrary.
 Roth's theorem and Dirichlet's simultaneous approximation theorem, both cited
 from W. M. Schmidt, *Diophantine approximation* (Springer, 1980), Theorem 2A of
 Chapter 5 and Theorem 1A of Chapter 2.
-
-## Bears on
-
-- [[../wiki/problems/diophantine_problems/E0942/_index|Problem 942]]: the case
-  $\kappa=2$ gives, for infinitely many $n$, at least
-  $((3/8+o(1))\log n/\log\log n)^{1/3}$ powerful integers in
-  $(n^2,(n+1)^2)$, hence in $[n^2,(n+1)^2)$. This is a lower bound for
-  infinitely many $n$ only; it gives no upper bound valid for all $n$ and does
-  not settle the problem. The paper does not mention the problem.

@@ -30,6 +30,13 @@ iterates of some arithmetic functions, in Analytic Number Theory
 (Proceedings of a conference in honor of Paul T. Bateman), Birkhäuser,
 Boston, 1990, 165--204.
 
+**A consequence.** Since $P^+(\phi(m))\le P^+(m)$, the bound at the $k$ the
+theorem gives holds at every later iterate, so for every integer-valued
+$k(n)\to\infty$ the largest prime factor of $\phi_{k(n)}(n)$ is $n^{o(1)}$ on
+a set of density one. This deduction is not in the paper;
+[[plasma_ai_2026_normal_order_number_iterations_euler_s_function/_index|Plasma AI's 2026 preprint]]
+records it as Proposition 7.1.
+
 ## Proof pointer
 
 Section 5, pp. 19--20. If a prime $p>x^{\varepsilon/2}$ divides
@@ -59,10 +66,6 @@ arXiv version 4 named on the
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0408/_index|Problem 408]]: answers
-  its third question, which asks what can be said about the largest prime
-  factor of $\phi_k(n)$ when, say, $k=\log\log n$. Since
-  $P^+(\phi(m))\le P^+(m)$, the bound at the $k$ the theorem gives holds at
-  every later iterate, so for every integer-valued $k(n)\to\infty$ the largest
-  prime factor of $\phi_{k(n)}(n)$ is $n^{o(1)}$ on a set of density one. This
-  deduction is not in the paper; [[plasma_ai_2026_normal_order_number_iterations_euler_s_function/_index|Plasma AI's 2026 preprint]] records it as Proposition 7.1.
+- [[lagarias_weiss_1992_stochastic_models/_index|Lagarias–Weiss's branching model]]
+  of the 3x+1 backward tree: a technique analogue for iterated arithmetic
+  maps, not a consumed result, as the source card says.

@@ -58,7 +58,7 @@ computations were not reproduced.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: the result
-  concerns the density of all covering numbers, and the paper states the
-  Erdős–Selfridge conjecture that no covering number is odd as open (p. 3); the
-  theorem does not decide whether an odd covering number exists.
+Context for the congruence covers of
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's nonlift_congruence_cover route]],
+as the [[mcnew_2026_densities_covering_numbers_abundant_numbers/_index|card]]
+states. No claim consumes it.

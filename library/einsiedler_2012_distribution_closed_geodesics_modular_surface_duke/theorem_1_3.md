@@ -79,10 +79,3 @@ The distribution of closed geodesics on the modular surface, and Duke's
 theorem, Enseign. Math. (2) 58 (2012), 249--313, DOI 10.4171/LEM/58-3-2.
 Labels and pages here are those of arXiv:1109.0413v1; see the
 [[einsiedler_2012_distribution_closed_geodesics_modular_surface_duke/_index|source card]].
-
-## Bears on
-
-No Erdős problem directly. The claim page of
-[[../wiki/problems/diophantine_problems/E1148/_index|Problem 1148]] draws on
-the paper's own formulation,
-[[einsiedler_2012_distribution_closed_geodesics_modular_surface_duke/theorem_2_3|Theorem 2.3]].

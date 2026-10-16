@@ -5,8 +5,7 @@ desc: |
   The 1998 Erdős-Joó-Komornik implication that for 1 < q < sqrt 2 a vanishing
   lower gap limit for q^2 forces the gaps of the ordered sums of distinct
   powers of q to tend to 0, hence for every transcendental q below sqrt 2;
-  the m = 1 case of the implication Feng's Theorem 1.4 uses for Problem
-  1096.
+  the m = 1 case of the implication Feng's Theorem 1.4 uses.
 created: 2026-09-18T16:30:00Z
 updated: 2026-10-07T20:33:23Z
 ---
@@ -26,11 +25,9 @@ close to 1.":
 and $l(q^2)=0$. Then $L(q)=0$, i.e. $y_{k+1}-y_k\to0$. In particular, this
 is true when $1<q<\sqrt2$ and $q$ is transcendental."
 
-The sequence $(y_k)$ is the sequence $(x_k)$ of Problem 1096. Feng's 2016
-paper cites this theorem (its footnote 3) as the first proof, for $m=1$, of
-the implication $\ell_m(q^2)=0\Rightarrow L_m(q)=0$ that, combined with its
-Corollary 1.3, gives its Theorem 1.4; so this theorem is part of the proof
-chain behind the problem's held answer.
+Feng's 2016 paper cites this theorem (its footnote 3) as the first proof,
+for $m=1$, of the implication $\ell_m(q^2)=0\Rightarrow L_m(q)=0$ that,
+combined with its Corollary 1.3, gives its Theorem 1.4.
 
 **Source.** P. Erdős, I. Joó and V. Komornik, *On the sequence of numbers of the
 form $\varepsilon_0+\varepsilon_1q+\ldots+\varepsilon_nq^n$,
@@ -71,10 +68,3 @@ The recalled result (a) of the introduction ($L(q^2)\le1$, from the authors'
 1990 paper); Lemma 8 (p. 208), applied to $q^2$, for the "in particular" clause
 (p. 209); otherwise self-contained. The introduction's result (f) announces this
 clause and is not an input to it.
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E1096/_index|Problem 1096]]: a 1998 partial result
-  (gaps tending to $0$ for every transcendental $q<\sqrt2$, and for every
-  $q<\sqrt2$ whose square has vanishing lower gap limit) and the $m=1$ case
-  of the implication through which Feng's Theorem 1.4 answers the problem.

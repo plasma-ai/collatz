@@ -51,11 +51,3 @@ Proposition 3.2 (p. 10) concludes.
 Theorem 3.7 (p. 13), taken from P. Shmerkin and V. Suomala, *Spatially
 independent martingales, intersections, and applications*, Mem. Amer. Math.
 Soc. 251 (2018), no. 1195; Proposition 3.2 (p. 10); Frostman's lemma.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E0120/_index|Problem 120]]: answers the question
-  affirmatively for every set containing a Cantor set of positive Hausdorff
-  dimension. The survey records the conjecture as open for Cantor sets of zero
-  Newhouse thickness and zero Hausdorff dimension (p. 1), and the corollary
-  does not reach countable sets; it does not settle the problem.

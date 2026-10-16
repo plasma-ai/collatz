@@ -95,5 +95,9 @@ are proved separately. Part II obtains a stronger obstruction by saving
 specific pairwise intersections rather than merely applying a union
 bound.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0007/_index|Problem 7]], without
-settling the existence of unrestricted distinct odd covering systems.
+**Bears on.** Context, not a consumed result, for
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/odd_frame_periodic_relaxation/_index|the odd-frame relaxation lead on L527]],
+as the
+[[berger_1986_necessary_condition_odd_covering_systems/_index|source card]]
+says; the condition does not settle the existence of unrestricted distinct
+odd covering systems.

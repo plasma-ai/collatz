@@ -62,7 +62,6 @@ None outside the paper.
 
 ## Bears on
 
-No Erdős problem in the corpus asks about $B_h$ sets for large $h$. The
-theorem's $\varepsilon(k)$ is not made explicit, so it gives no constant for a
-fixed small $h$; the paper's $B_3$ bound is
+The theorem's $\varepsilon(k)$ is not made explicit, so it gives no constant
+for a fixed small $h$; the paper's $B_3$ bound is
 [[green_2001_number_squares_b_h_g_sets/theorem_17|Theorem 17]].

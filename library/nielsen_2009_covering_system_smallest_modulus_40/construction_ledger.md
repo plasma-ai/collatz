@@ -165,5 +165,3 @@ Thus any completion of the missing interface by packages satisfying the
 stated minimum and signature conditions has least modulus at most $40$, and
 the deletion and replacement audit makes it at least $40$. The conditional
 construction would therefore have least modulus exactly $40$.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

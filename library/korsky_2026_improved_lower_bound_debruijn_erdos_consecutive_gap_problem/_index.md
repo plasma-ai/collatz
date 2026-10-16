@@ -1,17 +1,20 @@
 ---
 name: korsky_2026_improved_lower_bound_debruijn_erdos_consecutive_gap_problem
-title: "Korsky: An improved lower bound for the de Bruijn–Erdős consecutive gap problem"
+title: "Korsky (2026): An improved lower bound for the de Bruijn–Erdős consecutive gap problem"
 desc: |
-  Proves that for every r at least 2 and every sequence of distinct points
-  on the circle the upper limit of the ratio of the largest to the smallest
-  sum of r consecutive gaps is at least 1 + r/(r^2 − 1), improving the 1949
-  bound 1 + 1/r for each fixed r; an unrefereed note.
+  For every r at least 2 and every sequence of distinct points on the
+  circle, the upper limit of the ratio of the largest to the smallest sum
+  of r consecutive gaps is at least 1 + r/(r^2 − 1), improving the 1949
+  bound 1 + 1/r; an unrefereed note. Gap-structure context beside the held
+  three-distance sources on rotations such as n log2(3) mod 1.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-28T03:00:00Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-08T01:50:18Z
 ---
 
-# Korsky: An improved lower bound for the de Bruijn–Erdős consecutive gap problem
+# Korsky (2026): An improved lower bound for the de Bruijn–Erdős consecutive gap problem
 
 [[_index|..]]
 
@@ -27,7 +30,7 @@ bound 1 + 1/r.
 Samuel Korsky, *An improved lower bound for the de Bruijn--Erdős
 consecutive gap problem*, arXiv:2605.30959v1 (29 May 2026), math.CO, 8
 pages, manuscript dated June 1, 2026. Unrefereed; no journal reference on
-arXiv. Suggested key [Ko26a].
+arXiv.
 
 **Retained artifact.** The
 [folder-name PDF](korsky_2026_improved_lower_bound_debruijn_erdos_consecutive_gap_problem.pdf)
@@ -72,14 +75,26 @@ $\rho<1+r/(r^2-1)$ and $\eta$ small makes $\beta<r/(r+1)$, a contradiction
 logarithmic scale of the upper construction and records Conjecture 6.1, that
 $\limsup_nM_n^{(2)}/m_n^{(2)}\ge2$ for every sequence of distinct points.
 
-Relation to Problem 1221: a fixed-$r$ improvement of the third bound; it
-does not address the growth of $r(\mu_r-1)$ as $r\to\infty$. The author's
-later preprint claims that growth
+With $\mu_r$ the infimum of $\limsup_nM_n^{(r)}/m_n^{(r)}$ over sequences of
+distinct points, the theorem is a fixed-$r$ improvement of the bound on
+$\mu_r$; it does not address the growth of $r(\mu_r-1)$ as $r\to\infty$. The
+author's later preprint claims that growth
 ([[korsky_2026_resolution_debruijn_erdos_consecutive_gap_problem/theorem_1_1|Theorem 1.1 there]],
 claimed and unreviewed) and cites this note as the starting point of that
-work; the erdosproblems.com proof-claim comment by the author says this note
-involved essentially no AI use.
+work.
 
-**Bears on.** [[../wiki/problems/analysis/E1221/_index|Problem 1221]]: fixed-$r$
-progress on the third constant, $\mu_r\ge1+r/(r^2-1)$ for $r\ge2$ over
-sequences of distinct points; unrefereed.
+## Bears on
+
+**Bears on.** Distribution-mod-1 context beside the held three-distance
+sources,
+[[alessandri_berthe_1998_three_distance_theorems/_index|Alessandri–Berthé (1998)]]
+and [[slater_1967_pcps/_index|Slater (1967)]], whose return-time theorem
+[[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/slater_return_times/_index|L441's Slater return-time lead]]
+names as the timing instrument for L441's uniform-intercept clause on the
+continued-fraction ladder of $\log_23$. Theorem 1.1 holds for every sequence of distinct points, so it
+applies to the rotation orbit $\{n\log_23\}$, but there it gives only a
+lower bound on the upper limit of the largest-to-smallest $r$-span ratio,
+while the three-distance theorem describes the gap lengths of a rotation
+orbit directly. The note supplies no gap position, return time or
+discrepancy bound for any rotation; it is context, not a consumed result,
+and no lead or claim uses it.

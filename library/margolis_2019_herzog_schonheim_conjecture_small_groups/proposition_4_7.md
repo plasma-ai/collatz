@@ -59,7 +59,12 @@ Lemma 4.6 of the same paper, and through it Lemmas 3.1, 3.4, 3.5, 3.7 and
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: an input to
-  the proof of [[margolis_2019_herzog_schonheim_conjecture_small_groups/theorem_a|Theorem A]], needed only for groups of order
-  $1080$, to exclude index sets containing $\{3,6,9,12,30\}$. It is one of the
-  four obstructions the [[../wiki/problems/covering_systems/E0274/claims/2026_08_17_itabe|Itabe claim page]] lists under Depends on.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context only, as the
+  [[margolis_2019_herzog_schonheim_conjecture_small_groups/_index|source card]]
+  says.
+
+The proposition is an input to the proof of
+[[margolis_2019_herzog_schonheim_conjecture_small_groups/theorem_a|Theorem A]],
+needed only for groups of order $1080$, to exclude index sets containing
+$\{3,6,9,12,30\}$.

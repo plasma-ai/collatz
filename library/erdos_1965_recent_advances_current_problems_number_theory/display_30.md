@@ -28,9 +28,6 @@ Erdős's own paper on the integers relatively prime to $n$ and on a
 number-theoretic function considered by Jacobsthal (Math. Scand. 10, 1962),
 not held here.
 
-In the notation of Problem 970 the conjecture reads $h(k)\ll k^2$,
-erdosproblems.com's displayed question.
-
 **Source.** P. Erdős, *Some recent advances and current problems in number
 theory*, Lectures on Modern Mathematics, Vol. III, Wiley (1965), 196--244;
 printed p. 208 (PDF p. 14 of the Rényi archive's 50-page scan), read on the page
@@ -46,8 +43,3 @@ None; a conjecture.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0970/_index|Problem 970]]: the problem's displayed
-  question, attributed to Jacobsthal and called hopeless in 1965.

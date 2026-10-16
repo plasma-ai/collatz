@@ -69,7 +69,7 @@ None beyond the divisor-count formula $d(n)=\prod(\alpha_t+1)$.
 
 ## Bears on
 
-No problem directly. It is the construction behind
+It is the construction behind
 [[sun_2007_covering_numbers/theorem_1_2|Theorem 1.2]] and
 [[sun_2007_covering_numbers/theorem_1_3|Theorem 1.3]], and
 [[sun_2007_covering_numbers/conjecture_1_1|Conjecture 1.1]]

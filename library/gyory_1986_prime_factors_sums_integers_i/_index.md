@@ -1,14 +1,20 @@
 ---
 name: gyory_1986_prime_factors_sums_integers_i
+title: "Győry–Stewart–Tijdeman (1986): On prime factors of sums of integers I"
 desc: |
-  Proves a conjecture of Erdős and Turán that the number of distinct prime
-  factors of the product of pairwise sums grows at least logarithmically.
+  For finite sets A, B of positive integers with |A| >= |B| >= 2, the product
+  of the sums a + b has more than C_4 log |A| distinct prime factors, by
+  Evertse's count of S-unit solutions of a three-term equation; Theorem 2's
+  limit uses Evertse's finiteness for nondegenerate four-term sums. Technique
+  context for the S-unit reading of the cycle equation.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T18:03:01Z
 ---
 
-# gyory_1986_prime_factors_sums_integers_i
+# Győry–Stewart–Tijdeman (1986): On prime factors of sums of integers I
 
 [[_index|..]]
 
@@ -55,22 +61,9 @@ have greatest common divisor one: for eps > 0 and k >= 2, if a_1 < ... < a_k and
 positive integers with gcd(a_1, ..., a_k, b) = 1, then P(a_1 ... a_k (a_1 + b)
 ... (a_k + b)) exceeds min((1 - eps) k log k, C_8 log log(a_k + b)) for k >
 k_0(eps), and P(a_1 a_2 (a_1 + b)(a_2 + b)) tends to infinity with a_2 + b over
-a_1 < a_2 with gcd(a_1, a_2, b) = 1. For problem 126, Theorem 1 with B = A
-gives more than C_4 log k distinct prime factors for the product of a + b over
-all pairs a, b in A, which also contains the terms 2a, and the paper notes
-that it covers the Erdős-Turán bound (1) for that product; the problem's
-product runs over a != b, and the paper proves no bound of larger order than
-log k.
+a_1 < a_2 with gcd(a_1, a_2, b) = 1.
 
 Source: <http://www.numdam.org/item/CM_1986__59_1_81_0/>.
-
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0126/_index|#126]]:
-[[gyory_1986_prime_factors_sums_integers_i/theorem_1|Theorem 1]] (p. 81) with $B=A$ gives
-$\omega\bigl(\prod_{a,b\in A}(a+b)\bigr)>C_4\log k$, a product that also
-contains the terms $2a$, while the problem counts the prime factors of the
-product over $a\ne b$ and asks for growth faster than $\log n$; the paper
-proves no bound of larger order than $\log k$ and does not address the
-problem's question.
 
 **Results.**
 
@@ -96,3 +89,25 @@ reviewed.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Technique context for the S-unit reading of the cycle
+equation. [[../wiki/theory/g0_cycles/L184_cycle_subsum_nondegeneracy/_index|L184]]
+proves that the vanishing $(k+2)$-term sum of a cycle has no vanishing proper
+subsum, the nondegeneracy that uniform counts for S-unit equations require, and
+[[../wiki/research/g0_cycles/real_relaxation_barrier_l5/doors/s_unit_subspace_recast/_index|the
+walled s_unit_subspace_recast door]] records why such counts do not close the
+cycle question: the cycle's minimum is neither an S-unit nor a fixed
+coefficient, and a count cannot show that no solution exists. This paper
+shows two uses of such inputs on integers composed of a fixed finite set of
+primes. [[gyory_1986_prime_factors_sums_integers_i/theorem_1|Theorem 1]]
+counts the elements of $A$ against Evertse's bound of at most
+$3\times7^{2w+3}$ coprime solutions of $\lambda x+\mu y=\nu z$ (Lemma 4) and
+so bounds the number $w$ of primes below, and (6) of
+[[gyory_1986_prime_factors_sums_integers_i/theorem_2|Theorem 2]] applies
+Evertse's finiteness theorem for sums of S-units (Lemma 3, from
+[[evertse_1984_sums_of_s_units/_index|Evertse (1984)]]) to a four-term
+vanishing sum with no vanishing proper subsum. The paper concerns sums
+$a+b$, not $2^n-3^k$ or the cycle equation, and the source is context and a
+possible technique, not a consumed result. No lead consumes it.

@@ -1,16 +1,20 @@
 ---
 name: pollack_2014_arithmetic_properties_sum_proper_divisors_sum
+title: "Pollack (2014): Some arithmetic properties of the sum of proper divisors and the sum of prime divisors"
 desc: |
   Reproves in quantitative form that s(s(n))/s(n) exceeds s(n)/n by more
-  than (log log x)^(-1/4) for only o(x) integers n <= x, and shows that
-  s(beta(n))/beta(n), with beta(n) the sum of the distinct prime divisors of
-  n, has Davenport's distribution function.
+  than (log log x)^(-1/4) for only o(x) integers n <= x, s the sum of proper
+  divisors, and shows that s(beta(n))/beta(n), with beta(n) the sum of the
+  distinct prime divisors of n, has Davenport's distribution function.
+  Context for the divergence area's almost-all orbit statements.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T14:33:26Z
 ---
 
-# pollack_2014_arithmetic_properties_sum_proper_divisors_sum
+# Pollack (2014): Some arithmetic properties of the sum of proper divisors and the sum of prime divisors
 
 [[_index|..]]
 
@@ -69,17 +73,9 @@ obeys the Davenport distribution function D(u), and Theorem 1.8, that beta(n) is
 squarefree on a set of asymptotic density 6/pi^2, the same density as the
 squarefree numbers. Finally, Theorem 1.10 bounds the number of composite
 n <= x with beta(n) prime by O(x/log x), and Theorem 1.11 shows that for all
-x >= 2 the number of n <= x with s(n) prime is O(x/log x). This bears on
-Erdos problem 955, which asserts that every set of density zero has a
-density-zero preimage under s: Theorem 1.11 (p. 129) gives that assertion
-for the one set of the primes.
+x >= 2 the number of n <= x with s(n) prime is O(x/log x).
 
 Source: <https://www.pollack-math.net/research.html>.
-
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0955/_index|#955]]: Theorem 1.11
-shows that the n <= x with s(n) prime number O(x/log x), so the preimage of the
-primes under s has density zero; this is the problem's assertion for that one
-set only, and the paper says nothing about other sets of density zero.
 
 **Results.** Result pages:
 [[pollack_2014_arithmetic_properties_sum_proper_divisors_sum/theorem_1_4|theorem_1_4]],
@@ -114,3 +110,29 @@ and
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only. The aliquot iteration n, s(n), s(s(n)), ... is
+an integer iteration like the Collatz map, and
+[[pollack_2014_arithmetic_properties_sum_proper_divisors_sum/theorem_1_4|Theorem 1.4]]
+is an almost-all statement about the first two growth ratios of an orbit: for
+all but o(x) starts n <= x, the ratio s(s(n))/s(n) exceeds s(n)/n by at most
+(log_2 x)^{-1/4}, and
+[[pollack_2014_arithmetic_properties_sum_proper_divisors_sum/corollary_1_5|Corollary 1.5]]
+makes almost every deficient start decrease again at the next step. The
+divergence area proves almost-all statements of a related shape for the
+abstract (2,3) parity systems of class A:
+[[../wiki/theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]] derives
+a Terras-type density-one finite stopping time and a Korec-type dip from
+counting and equidistribution axioms, and
+[[../wiki/theory/g2_divergence/b2/L434_tao_consumption_map/_index|L434]]
+matches the almost-bounded-values mechanism of
+[[tao_2019_almost_all_orbits/_index|Tao (2019)]] to an extension of that
+class. Pollack's argument is multiplicative, counting the n whose s(n)
+has a given divisor q
+([[pollack_2014_arithmetic_properties_sum_proper_divisors_sum/lemma_2_8|Lemma 2.8]]);
+it compares only the first two ratios of an orbit, and nothing in it concerns
+parity words or the 3x+1 map, so no statement transfers. Its statements are
+claims checked on their pages, the proofs read for structure only. No lead
+consumes it and no verdict changes.

@@ -61,7 +61,9 @@ Lemmas 21 and 23 of the same paper (pp. 9 and 13).
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: the
-  construction gives no counterexample, since each $a_iH_iH_r$ splits into
-  $|H_r|\geq2$ cosets of $H_i$, so an index repeats. In Example 24 all four
-  factors have index $8$ and each contributes two cosets.
+Context for the residue-class partitions of $\mathbb Z$ behind class
+transpositions
+([[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]),
+as the
+[[akman_sissokho_2025_transversal_coset_partitions_groups/_index|source card]]
+states.

@@ -53,10 +53,8 @@ $M^3\ge\lvert A\rvert^4/(4\lceil\log\lvert A\rvert\rceil)$.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]: the
-  problem asks whether
-  $\max(\lvert A+A\rvert,\lvert AA\rvert)\gg_\epsilon\lvert
-  A\rvert^{2-\epsilon}$ for every finite set of integers and every
-  $\epsilon>0$. Corollary 2.2 gives the exponent $4/3$ up to a logarithmic
-  factor for finite sets of positive reals; it does not answer the question,
-  and the paper does not treat sets containing $0$ or negative numbers.
+Background for the sum-product methods behind exponential sums over small
+multiplicative subgroups, on
+[[number_theory_exponential_sums|the exponential-sums shelf]]; the
+[[solymosi_2009_bounding_multiplicative_energy_sumset/_index|source card]]
+states the fit. No claim consumes it.

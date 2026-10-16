@@ -1,14 +1,20 @@
 ---
 name: kelley_2023_strong_bounds_3_progressions
+title: "Kelley–Meka (2023): Strong bounds for 3-progressions"
 desc: |
-  Shows any subset of the first N integers of size at least N times 2 to the
-  minus a power of log N has a three-term progression.
+  Proves that a subset of {1,...,N} with no nontrivial three-term
+  progression has density at most 2^{-Omega((log N)^beta)}, by density
+  increments onto Bohr sets and generalized progressions of bounded rank;
+  a possible technique for the Bohr-regularity and pin-class Freiman leads
+  on L528's shallow-hover and DIV/CARRY doors.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T01:29:58Z
 ---
 
-# kelley_2023_strong_bounds_3_progressions
+# Kelley–Meka (2023): Strong bounds for 3-progressions
 
 [[_index|..]]
 
@@ -38,11 +44,7 @@ is proved by purely analytic means and is the model for the integer case. The
 method is new analytic machinery, developed first in the finite-field setting
 with structural results about sumsets and minimal affine spans, then adapted to
 the integers. This paper establishes a quasipolynomial upper bound on the
-density of a set of integers with no three-term progression, and so bears on
-problems 3, 139, 140, 142, 160 and 721, which ask for such bounds or for
-consequences of them, and on problem 657 only as one-dimensional context; for
-problem 3 it gives only the three-term case, which Bloom and Sisask's bound
-already gave.
+density of a set of integers with no three-term progression.
 
 Source: <https://arxiv.org/abs/2302.05537>.
 
@@ -51,26 +53,15 @@ the listing read 2026-09-18 shows v1 of 10 February 2023 through v6); a
 proceedings version appeared in the 2023 IEEE 64th Annual Symposium on
 Foundations of Computer Science, pp. 933--973, DOI
 10.1109/FOCS57990.2023.00059 (Crossref record read 2026-09-18), and no
-journal version was found; locators are preprint pages. For problem 721 the
-bearing is indirect: the paper never mentions van der Waerden numbers (no
-occurrence of "Waerden" in its text layer), and its
-density theorem reaches W(3,k) only through the argument stated in Hunter's
-footnote 1 and in Schoen's remark, neither of which this paper contains.
-Read status for problem 721: claims checked for Theorems 1.1 and 1.2 and the
-introduction's comparison with Behrend's construction, read clause by clause
-on the page images of pp. 1--2; apart from the plan of the proof on
-pp. 11--12, read for the result page's proof pointer, nothing else was read.
+journal version was found; locators are preprint pages. Read status: claims
+checked for Theorems 1.1 and 1.2 and the introduction's comparison with
+Behrend's construction, read clause by clause on the page images of
+pp. 1--2; apart from the plan of the proof on pp. 11--12, read for the result
+page's proof pointer, nothing else was read.
 Result page:
 [[kelley_2023_strong_bounds_3_progressions/theorem_1_1|theorem_1_1]].
 The arXiv record names arXiv's non-exclusive distribution license
 (arXiv:2302.05537), every other right reserved.
-
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0003/_index|#3]],
-[[../wiki/problems/additive_combinatorics/E0139/_index|#139]],
-[[../wiki/problems/additive_combinatorics/E0140/_index|#140]],
-[[../wiki/problems/additive_combinatorics/E0142/_index|#142]],
-[[../wiki/problems/additive_combinatorics/E0160/_index|#160]],
-[[../wiki/problems/distance_problems/E0657/_index|#657]], [[../wiki/problems/ramsey_theory/E0721/_index|#721]]
 
 **Results.**
 
@@ -85,3 +76,25 @@ The arXiv record names arXiv's non-exclusive distribution license
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result. Two
+dormant leads on the L528 doors call for the density-increment dichotomy of
+additive combinatorics:
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover/_index|the shallow-hover door's Bohr-regularity squeeze]]
+would run it on the switching-time set of a schedule (Bohr-structured,
+pseudorandom, or a density increment and a recursion), and
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_div_carry/_index|the DIV/CARRY door's pin-class Freiman dichotomy]],
+devalued there to sharpening only, asks its inverse step for quantitative Bohr
+almost-periodicity; both would end at the kernel schedule floor
+[[../wiki/theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]. This
+paper is a sharp instance of that dichotomy: by its plan (p. 12) the integer
+case takes density increments onto Bohr sets or generalized arithmetic
+progressions of bounded rank, with Freiman homomorphisms and a
+translation-invariance lemma of Schoen and Sisask. It concerns three-term
+progressions in dense sets of integers and says nothing about switching-time
+sets or pin sets; carrying its increment to either lead, with a floor or toll
+that survives passage to a Bohr set, would be new work. Only the statements
+and the plan were read, neither lead has been pushed past its first test, and
+no claim cites the source.

@@ -4,8 +4,7 @@ title: "Theorem 4: infinitely many disjoint pairs with equal central binomial pr
 desc: |
   For every k >= 3 the sets {k, 2k-2, 8k^2-8k+2} and {k-1, 2k, 8k^2-8k+1}
   have equal products of central binomial coefficients, giving infinitely
-  many solutions; a negative answer to Problem 397, found earlier in the
-  literature.
+  many such pairs, found earlier in the literature.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -45,13 +44,3 @@ $16k^2-16k+3=(4k-1)(4k-3)$ (pp. 20--21).
 ## Dependencies
 
 None outside the paper.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0397/_index|Problem 397]]: the
-  theorem answers no to whether there are only finitely many solutions with
-  the $m_i,n_j$ distinct. The paper classifies the case as an independent
-  rediscovery: Remark 4.1 (p. 20) reports that the same solution was found
-  independently by others, and that the problem was later found to be
-  essentially identical to a question from a Chinese IMO Team Selection
-  Test, dated 2012 on p. 7.

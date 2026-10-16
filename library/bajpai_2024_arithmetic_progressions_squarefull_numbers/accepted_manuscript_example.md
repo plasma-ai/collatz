@@ -53,5 +53,3 @@ any failed check, including under `python -O`.
 **Historical note.** The manuscript calls this its smallest known example,
 not a proved minimum. Bennett--Walsh subsequently published a 111-digit
 record example.
-
-**Bears on.** [[../wiki/problems/diophantine_problems/E0937/_index|#937]].

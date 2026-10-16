@@ -18,9 +18,11 @@ p. 2 and proved on p. 5.
 [[kovac_2025_number_divisors_mersenne_numbers/proposition_2|Proposition 2]]
 and the inequality $f(n)\geq\tfrac14 f'(n)$, the paper's (6) on p. 4.
 
-**Bears on.** [[../wiki/problems/divisors/E0893/_index|#893]]: the theorem
-rules out every finite value of $\lim f(2n)/f(n)$; it does not decide whether
-the ratio tends to $+\infty$ or has no limit.
+**Bears on.** Context only for
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_index|L75's ray-primitive primes]],
+as the [[kovac_2025_number_divisors_mersenne_numbers/_index|source card]]
+explains. The theorem rules out every finite value of $\lim f(2n)/f(n)$; it
+does not decide whether the ratio tends to $+\infty$ or has no limit.
 
 ## Statement
 

@@ -1,14 +1,20 @@
 ---
 name: achlioptas_iliopoulos_sinclair_2020_point_set_correlations
-desc: >-
-  Point-to-set correlation criteria for resampling, backtracking, and
-  hybrid local-lemma algorithms, with a quantified convergence theorem.
+title: "Achlioptas, Iliopoulos and Sinclair (2020): Beyond the Lovász Local Lemma: Point to Set Correlations and Their Algorithmic Applications"
+desc: |
+  An algorithmic local lemma: a point-to-set correlation condition under which
+  local search on a finite state space reaches a flawless state quickly, with
+  list and ordinary chromatic-number bounds for graphs whose neighborhoods
+  span few edges. A possible technique for the local-lemma step behind
+  Peres–Schlag's lacunary avoidance, context for Mahler's 3/2 problem.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-06T00:03:55Z
 updated: 2026-10-08T18:28:39Z
 ---
 
-# achlioptas_iliopoulos_sinclair_2020_point_set_correlations
+# Achlioptas, Iliopoulos and Sinclair (2020): Beyond the Lovász Local Lemma: Point to Set Correlations and Their Algorithmic Applications
 
 [[_index|..]]
 
@@ -87,9 +93,6 @@ The symbol \(\lesssim\) hides logarithmic factors.  The statement also gives
 an efficient coloring algorithm; for arbitrary \(T\geq0\), the same form
 holds with leading constant \(2+\varepsilon\) in place of \(1+\varepsilon\).
 
-This is an algorithmic local-lemma method source, with no direct numbered
-Erdős-problem connection.
-
 Read status: claims checked for Definitions 2.1 to 2.3, Theorem 2.4,
 Remarks 2.3 and 2.4, Theorems 1.1, 2.5 and 2.6 and Proposition 2.1, read
 clause by clause on the page images of the print; the proofs were followed
@@ -110,8 +113,33 @@ for structure only. Nothing here is independently reviewed.
   $\Delta\geq\Delta_\epsilon$ and $f\in[f_\epsilon,\Delta^2+1]$ under the
   same neighborhood condition, with the informal Theorem 1.1 (p. 2).
 
-**Bears on.** No Erdős problem: the paper names none, and none of its
-results is recorded here as bearing on one.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result.
+[[peres_schlag_2010_lacunary_sequences/theorem_1_1|Peres–Schlag's Theorem 1.1]],
+on [[diophantine_rational_approximation|the rational-approximation shelf]],
+proves by a local-lemma existence argument that every lacunary sequence of
+positive integers has a real multiplier keeping all its terms a uniform
+distance from the integers, and so bounds the chromatic number of the
+sequence's difference graph on the integers;
+[[peres_schlag_2010_lacunary_sequences/_index|its card]] records the
+local-lemma step as a method pointer. Avoidance of this kind is the shape of
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]],
+which asks for an x keeping every fractional part of x (3/2)^n in [0, 1/2).
+[[achlioptas_iliopoulos_sinclair_2020_point_set_correlations/theorem_2_4|Theorem 2.4]]
+gives a convergence criterion for local search on a finite state space that
+accounts for correlations between flaws, so it could make such a
+local-lemma step constructive or sharpen it; this card does not check that
+the Peres–Schlag events fit that finite-state framework.
+[[achlioptas_iliopoulos_sinclair_2020_point_set_correlations/theorem_2_5|Theorems 2.5]]
+and
+[[achlioptas_iliopoulos_sinclair_2020_point_set_correlations/theorem_2_6|2.6]]
+bound the chromatic numbers of graphs of finite maximum degree, while every
+vertex of a lacunary difference graph has infinite degree, so they do not
+apply to it as stated. An algorithm for the multiplier would not select the
+multiplier that an integer Collatz orbit prescribes, none of the results
+recorded here concerns lacunary sequences or fractional parts, and no lead or
+claim consumes the source.

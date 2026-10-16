@@ -128,4 +128,7 @@ $\nu_p(M)\geq2k-1$ and hence the claimed radical bound.
 **Used by.**
 [[bajpai_2024_arithmetic_progressions_squarefull_numbers/theorem_1_1|Theorem 1.1]].
 
-**Bears on.** [[../wiki/problems/diophantine_problems/E0937/_index|#937]].
+**Bears on.** Weak context for [[rozier_2023_abc/_index|Rozier (2023)]] and
+the corpus's abc-conditional bounds, as the
+[[bajpai_2024_arithmetic_progressions_squarefull_numbers/_index|source card]]
+says.

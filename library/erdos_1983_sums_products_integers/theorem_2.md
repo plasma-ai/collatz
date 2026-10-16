@@ -68,13 +68,4 @@ read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0053/_index|Problem 53]]: the
-  conjecture $g(n)>n^k$ printed on p. 213 is the problem's question for sets
-  of positive integers. The paper's count (3) includes the empty sum $0$,
-  the empty product $1$ and the single elements, so it differs from a count
-  of sums and products of distinct elements by at most $n+2$. Theorem 2
-  shows that this count is less than
-  $\exp(c_3\log^2n/\log\log n)=n^{c_3\log n/\log\log n}$ for infinitely many
-  $n$ and some sets of $n$ positive integers, so no lower bound for the
-  problem's count can exceed that order. The paper does not prove the
-  conjecture.
+No problem page of this corpus.

@@ -1,15 +1,20 @@
 ---
 name: bedert_2023_unique_sums_abelian_groups
-title: "On unique sums in Abelian groups"
+title: "Bedert (2023): On unique sums in Abelian groups"
 desc: |
-  Records Bedert's compression bound for subset-sum spans in terms of
-  additive dimension and explains its quantitative limitation for Problem 963.
+  Bounds the subset-sum span of a finite multiset in an abelian group by its
+  additive dimension, |Sigma(Z)| <= (4|Z|/d)^(2d) (Proposition 1, Corollary
+  1), with the ternary compression of a set onto a maximal dissociated
+  subset (Lemma 3). Possible technique for the subset-sum covering step of
+  L526's corner-window p-adic depth wall, not a consumed result.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-18T02:00:29Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T20:53:39Z
 ---
 
-# On unique sums in Abelian groups
+# Bedert (2023): On unique sums in Abelian groups
 
 [[_index|..]]
 
@@ -96,7 +101,7 @@ The source also shows that the factor $\log_2(|Z|/d)$ in the exponent cannot
 be removed for multisets: $k$ copies of each coordinate vector in
 $\mathbb Z^d$ have dimension $d$ but additive span of size $(k+1)^d$ (p. 6).
 
-## Relevance and quantitative limitation for Problem 963
+## Quantitative limitation of the span bound
 
 The two compressions answer different counting questions. Lemma 3 compresses
 the **elements of $A$** into a ternary cube on a maximal dissociated set. The
@@ -111,8 +116,7 @@ d\geq\left\lceil\log_3 n\right\rceil
 =\left(\frac{1}{\log_2 3}+o(1)\right)\log_2 n,
 $$
 
-where $d=\dim(A)$ and $1/\log_2 3\approx0.6309$. Problem 963 asks for the
-coefficient $1$, namely $d\geq\lfloor\log_2 n\rfloor$.
+where $d=\dim(A)$ and $1/\log_2 3\approx0.6309$.
 
 Proposition 1 instead compresses the **$0$-$1$ subset sums of $A$** to
 nonnegative combinations with dissociated support. Those combinations are no
@@ -127,11 +131,11 @@ $$
 \log_2 n\leq 2d\left(\log_2(n/d)+2\right).
 $$
 
-At the scale sought in Problem 963, $d=c\log_2 n$, the right-hand side is of
-order $(\log n)^2$, not of order $\log n$ with a sharp constant. More starkly,
-the displayed inequality is already compatible with $d=1$ for every $n$.
+At the scale $d=c\log_2 n$, the right-hand side is of order $(\log n)^2$,
+not of order $\log n$ with a sharp constant. More starkly, the displayed
+inequality is already compatible with $d=1$ for every $n$.
 Thus the span bound by itself cannot improve the ternary-span baseline, much
-less recover the exact base-two coefficient; that would require additional
+less raise the coefficient $1/\log_2 3$ to $1$; that would require additional
 structure special to subsets of $\mathbb R$ or a substantially sharper
 encoding.
 
@@ -139,8 +143,22 @@ Read status: the complete Markdown was read. The definitions, Lemma 3,
 Proposition 1, Corollary 1, and their proofs and examples in Section 3 were
 checked against pp. 4--8. No proof was independently verified.
 
-**Bears on.** [[../wiki/problems/number_theory/E0963/_index|Problem 963]]: Lemma 3, carried
-over to $\mathbb R$ by the same proof, supplies the general $\log_3 n$ lower
-bound for the largest dissociated subset, while the subset-sum-span
-compression explains a natural counting route and the coefficient loss that
-prevents it from reaching the conjectured $\lfloor\log_2 n\rfloor$ bound.
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result. On
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|the corner window's p-adic depth wall]],
+Theorem 7, a tier-0 result there, shows that the carries
+$\sum_{j}3^{k-j}2^{q_j}$ of the cycle equation
+([[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]])
+at a cell contain a constant plus every subset sum of the
+$s=\min(k,a-k)$ units $v_i=3^{k-i}2^{2i-2}$, and, by a self-contained growth
+step, cover every class modulo each $M$ prime to $6$ with $M\le s+1$; beyond
+that bound the covering rests on computation. That subset-sum step is where
+this source applies. Proposition 1 and Corollary 1 bound a span from above,
+so for the units $v_i$ read modulo $M$ they give only a necessary condition:
+their subset sums cover $\mathbb Z/M$ only if $M\le(4s/d)^{2d}$, with $d$ the
+additive dimension of the $v_i$ modulo $M$. That limits how far the
+subset-sum cube alone can reach. It proves no covering, it says nothing about
+the carries outside the cube, and extending Theorem 7 past $s+1$ would need a
+lower bound on spans, which the paper does not give. No claim or lead cites
+the source.

@@ -29,9 +29,3 @@ throughout, and the intended word is presumably "irrationnel"; the print
 does not settle this.
 
 No result is proved; the paragraph records an attempted problem.
-
-## Bears on
-
-- [[../wiki/problems/irrationality/E0259/_index|Problem 259]]: the sum here
-  is $\sum_n\mu(n)^2\,n/2^n$, the problem's series. The paper records only
-  that Erdős could not settle it, with the apparent misprint noted above.

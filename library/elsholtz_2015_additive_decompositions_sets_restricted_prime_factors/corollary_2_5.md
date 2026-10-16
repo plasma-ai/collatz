@@ -41,7 +41,3 @@ contradicts $Q(T)(x)\sim C_T\,x/(\log x)^{1-\tau}$ (Lemma 6.2, p. 23).
 
 [[elsholtz_2015_additive_decompositions_sets_restricted_prime_factors/theorem_2_4|Theorem 2.4]]
 (pp. 5-6); Lemma 3.5 (p. 10); Lemma 6.2 (p. 23).
-
-## Bears on
-
-No Erdős problem is recorded for this result.

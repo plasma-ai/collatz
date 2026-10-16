@@ -48,7 +48,7 @@ of the same paper, and for $p=3,5$ on earlier work it cites.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: a distinct odd
-  covering would answer the question with $\epsilon=0$ (p. 11). An answer with
-  $0<\epsilon<1$ would not by itself answer Problem 7. The question is open in
-  the paper.
+- [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's nonlift_congruence_cover route]]:
+  a possible technique source for its congruence covers, not consumed; the
+  [[harrington_sun_wong_2022_covering_systems_odd_moduli/_index|source card]]
+  states the fit.

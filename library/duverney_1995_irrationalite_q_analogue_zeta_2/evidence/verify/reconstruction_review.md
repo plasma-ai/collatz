@@ -40,7 +40,7 @@ Consequence sentences read against the verdict: the `Compiled scope`
 section of this card's
 [[duverney_1995_irrationalite_q_analogue_zeta_2/_index|source card]];
 the `Compiled proof coverage` paragraph of
-[[../wiki/problems/irrationality/E0250/_index|Problem 250]] (the page was read whole); the
+Problem 250 (the page was read whole); the
 `Use in Duverney 1995` and `Coverage` sections of the Théorème 2 page. The
 Verification sections of the two subject pages and the `updated` fields
 are standing wording, outside the mathematical subject.

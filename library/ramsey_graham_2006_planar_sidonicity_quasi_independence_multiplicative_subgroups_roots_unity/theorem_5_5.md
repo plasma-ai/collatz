@@ -64,11 +64,3 @@ such elements assemble into a nonzero $N$-relation supported on $E$.
 
 - Lemma 2.10 (p. 336); see
   [[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/corollary_2_11|Corollary 2.11]].
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: a
-  layer-by-layer test for dissociation ($N=1$) and for bounded-coefficient
-  independence of sets of roots of unity, the test behind the paper's
-  computer-checked examples; it concerns complex roots of unity only and
-  settles nothing about the problem.

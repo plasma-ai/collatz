@@ -60,20 +60,3 @@ Lematematika 9 (1955), 45--48; the edition read is named on the
 
 The Hardy--Ramanujan theorem on the normal order of the number of prime
 factors (the paper's reference [4]).
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0490/_index|Problem 490]]: if all
-  products $a_ib_j$ of two sequences of integers up to $n$ are distinct, they
-  are $xy$ distinct integers counted by $A(n)$, so (11) gives at once
-  $xy=o(n^2/(\log n)^\alpha)$ for some $\alpha>0$, weaker than the bound the
-  problem asks for. The paper does not draw this consequence; it introduces
-  the question of
-  [[erdos_1955_remarks_number_theory_hebrew/conjecture_p48|p. 48]]
-  as another, somewhat different problem.
-- [[../wiki/problems/integer_sequences/E0896/_index|Problem 896]]: every $m$
-  counted by $F(A,B)$ is a product of two integers not exceeding $N$, so
-  $F(A,B)\le A(N)$ and (11) gives the upper bound
-  $\max F(A,B)=o(N^2/(\log N)^\alpha)$ for some $\alpha>0$, weaker than the
-  order of magnitude the problem page records. The paper does not mention
-  this quantity.

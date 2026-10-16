@@ -1,14 +1,19 @@
 ---
 name: vardi_1999_deterministic_percolation
+title: "Vardi (1999): Deterministic percolation"
 desc: |
-  Shows the visible-lattice-point graph of coprime pairs has a unique infinite
-  component of positive asymptotic density, using an almost-everywhere sieve.
+  The graph of coprime integer pairs, sites joined at distance 1, has a unique
+  infinite component, and it has a positive asymptotic density, proved by an
+  almost-everywhere sieve. Context for positive-density convergence: the same
+  statement shape as the component of 1 in the Collatz graph.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T17:47:53Z
 ---
 
-# vardi_1999_deterministic_percolation
+# Vardi (1999): Deterministic percolation
 
 [[_index|..]]
 
@@ -67,21 +72,9 @@ y^{11/20}, the horizontal corridors {(m,q) : q < m < (q/2)^{20/11}, q not
 dividing m} at prime heights q. The engine is an 'almost everywhere' sieve of
 Friedlander (Theorems 5.1-5.2, p. 55), extended to intervals of general short
 length in the paper's Proposition 5.1 (p. 56), together with Watt's result that
-almost every interval of length y^{1/14+epsilon} contains a prime. The paper's
-bibliography does not include Erdős's 1980 survey or Herzog and Stewart's 1971
-paper.
+almost every interval of length y^{1/14+epsilon} contains a prime.
 
 Source: <https://www.lix.polytechnique.fr/Labo/Ilan.Vardi/>.
-
-**Bears on.** [[../wiki/problems/primes/E1212/_index|#1212]]: the paper studies
-the infinite component of the coprime pairs under the problem's adjacency, taken
-over all of Z^2 rather than N^2, with no restriction on the coordinates. The
-component it builds runs along the lines with a coordinate +-1 and along lines
-with a prime coordinate
-([[vardi_1999_deterministic_percolation/proposition_3_1|Proposition 3.1]],
-[[vardi_1999_deterministic_percolation/lemma_7_1|Lemma 7.1]]). The paper
-does not consider paths that avoid coordinate 1 or pairs of primes, so it does
-not address the problem's question.
 
 **Results.**
 
@@ -106,3 +99,26 @@ others not checked.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result.
+[[../wiki/research/frontiers|The frontier map's section on positive-density convergence]]
+concerns the set of starts that reach 1, the component of 1 in the Collatz
+graph: [[mazur_2026_positive_density_log_time/_index|Mazur]] gives it a
+positive lower natural density, and the same author's
+[[mazur_2026_positive_lower_density_predecessors/_index|predecessor-density note]]
+makes the starts that never reach 1 either none or of positive lower density.
+Vardi proves a statement of the same shape for another deterministic
+arithmetic graph: the coprime lattice points under distance-1 adjacency have a
+unique infinite component
+([[vardi_1999_deterministic_percolation/proposition_3_1|Proposition 3.1]])
+of positive asymptotic density
+([[vardi_1999_deterministic_percolation/theorem_3_2|Theorem 3.2]],
+[[vardi_1999_deterministic_percolation/theorem_3_3|Theorem 3.3]]), by an
+almost-everywhere sieve that surrounds all points outside a zero-density set
+by short rectangles inside the component
+([[vardi_1999_deterministic_percolation/theorem_3_4|Theorem 3.4]]). The graph
+is not a Collatz graph and nothing transfers directly. The paper is a model of
+a positive-density argument for the infinite component of an arithmetic graph,
+and no lead or claim consumes it.

@@ -52,10 +52,3 @@ None; the paper states (13) and (14) as conjectures.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0220/_index|Problem 220]]: the
-  problem asks whether $\sum_{1\le k<\varphi(n)}(a_{k+1}-a_k)^2\ll
-  n^2/\varphi(n)$ for the integers coprime to $n$, which is (13) as posed.
-  The paper records it as open in 1985 and proves nothing on it.

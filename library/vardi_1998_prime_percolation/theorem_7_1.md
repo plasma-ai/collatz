@@ -38,7 +38,7 @@ cited proofs were not read.
 ## Proof pointer
 
 Pages 284--285. For $N=2M=130=2\cdot5\cdot13$ the density of odd Gaussian
-integers coprime to $N$ is $\delta(M)=0.545325\ldots$, below erdosproblems.com
+integers coprime to $N$ is $\delta(M)=0.545325\ldots$, below the site
 percolation threshold $\rho_c(1)\approx0.59$ of the square lattice. Figure 7
 (p. 285) draws the Gaussian integers coprime to $130$ in the fundamental
 triangle, which the text calls $F(65)$ although the figure spans
@@ -52,10 +52,3 @@ rules out a walk to infinity.
 
 [[vardi_1998_prime_percolation/proposition_6_1|Proposition 6.1]] of
 the same paper, and the computation shown in Figure 7.
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E0952/_index|#952]]: the negative answer
-  for step bound $\sqrt2$ only, a case contained in Gethner and Stark's
-  step-2 result recorded on
-  [[../wiki/problems/number_theory/E0952/claims/1997_01_01_gethner_stark|its claim page]].

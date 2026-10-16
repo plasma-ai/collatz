@@ -57,4 +57,5 @@ the statement were read on the print. Nothing here is independently reviewed.
 
 ## Bears on
 
-No Erdős problem: the paper states no relation to a numbered Erdős problem.
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_div_carry/_index|The sheaf max-flow/min-cut entry on the L528 DIV/CARRY door]],
+as context and a possible technique only, as the source card states.

@@ -61,7 +61,3 @@ inequality for exceptional Maass forms through Lemmas 6.1 and 6.2.
 
 The paper's Proposition 6.3 and Theorem 6.4; Drappeau's argument and Harper's
 lemma (cited).
-
-## Bears on
-
-No Erdős problem page in the corpus links this theorem.

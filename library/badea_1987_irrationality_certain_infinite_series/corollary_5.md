@@ -43,9 +43,3 @@ print and the short proof was followed.
 
 [[badea_1987_irrationality_certain_infinite_series/corollary_1|Corollary 1]]
 and the two Fibonacci identities above.
-
-## Bears on
-
-- [[../wiki/problems/irrationality/E0267/_index|Problem 267]]: context
-  only. The series is over Lucas numbers, not Fibonacci numbers, so it is
-  not an instance of the problem.

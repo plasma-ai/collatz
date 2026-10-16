@@ -68,10 +68,7 @@ None beyond elementary estimates; the note cites no lemma.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0260/_index|Problem 260]]: the problem
-  asks the same question under the hypothesis $a_n/n\to\infty$. Gaps tending
-  to infinity imply $a_n/n\to\infty$, so the theorem answers the question
-  for the sequences whose gaps tend to infinity; it says nothing about other
-  sequences with $a_n/n\to\infty$. The paper itself poses the weaker
-  hypothesis as its conjecture; see
-  [[erdos_1981_sur_l_irrationalite_d_une_certaine/conjecture_p765|the conjecture on p. 765]].
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's Tschakaloff ramp-seed lead]]:
+  context only; the
+  [[erdos_1981_sur_l_irrationalite_d_une_certaine/_index|source card]] states
+  the tie.

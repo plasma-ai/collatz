@@ -1,17 +1,20 @@
 ---
 name: ghorbani_et_al_2007_inclusion_matrices_chains
-title: "Inclusion Matrices and Chains"
+title: "Ghorbani–Khosrovshahi–Maysoori–Mohammad-Noori (2007): Inclusion Matrices and Chains"
 desc: |
   Builds, from a rank-chain decomposition of the Boolean lattice, a
   modification of the t-subset versus k-subset inclusion matrix with Smith
-  form (I | O) for t <= k <= v - t, and from it rederives Wilson's diagonal
-  form and Wilson's integrality criterion for W_{tk} x = b.
+  form (I | O) for t <= k <= v - t, and rederives Wilson's diagonal form and
+  integrality criterion for W_{tk} x = b. A possible tool for the Smith-form
+  first test of the cycle front's Conway-Lagarias boundary-group lead.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-21T17:56:01Z
 updated: 2026-10-08T17:25:16Z
 ---
 
-# Inclusion Matrices and Chains
+# Ghorbani–Khosrovshahi–Maysoori–Mohammad-Noori (2007): Inclusion Matrices and Chains
 
 [[_index|..]]
 
@@ -127,47 +130,9 @@ $W_{t\underline k}x=\lambda\mathbf1$ is equivalent, via
 $W_{k\underline k}D_{t\underline k}^{-1}x$, to equation (1).
 The scope is finite Boolean-lattice incidence, integral linear algebra, and
 signed designs; the paper contains no result about additive relations in sets of
-integers.
-
-## Relation to E774
-
-For E774, take a finite subset $X=\{a_1,\ldots,a_v\}$ of the candidate infinite
-set and identify subsets of $X$ with subsets of the index set $[v]$. Under this
-identification, $W_{tk}(v)$ records only which $t$-element supports are
-contained in which $k$-element supports. It is completely independent of the
-integer values $a_i$.
-
-A failure of dissociation, by contrast, is value-dependent: it is represented by
-a nonzero signed coefficient vector on $X$ giving an additive relation,
-equivalently by disjoint index sets $P,N$ with equal corresponding sums. Neither
-this equality nor its coefficients occur in $W_{tk}$. Proportionate dissociation
-asks for uniformly large relation-free subcollections of every finite $X$, while
-the finite-union conclusion asks for a bounded coloring with no monochromatic
-signed relation. The paper proves neither an extraction theorem nor a
-coloring/partition theorem of this kind.
-
-The potentially usable ingredient is organizational rather than decisive.
-Section 3 gives a canonical symmetric-chain stratification of all supports by
-cardinality, and Theorem 1 supplies unimodular bases for uniform containment
-constraints. Thus, if an E774 argument reduces an auxiliary counting or
-averaging step to a system exactly of the form $W_{tk}x=b$, Corollary 4 can
-decide integral solvability through the divisibility conditions
-$C(k-i,t-i)^{-1}R_{it}b\in\mathbb Z^{m_i}$; Corollary 3 can likewise diagonalize
-the associated incidence operator. The full-rank conclusions in Corollary 1 and
-Theorem 2(i) may prevent modular degeneracy in such an auxiliary system.
-
-These tools do not control the hypergraph of signed additive relations, whose
-edges depend on the values in $X$ and may have unbounded size. In particular,
-the rank in Sections 2–3 is a combinatorial rank of an index subset, not
-additive rank or dissociativity. Remark 6 also warns that the full-rank property
-is special to the authors' chain decomposition and does not hold for arbitrary
-symmetric-chain decompositions. Accordingly, the relation to E774 is weak and
-hypothetical: the paper is relevant as a source of incidence-matrix and chain
-machinery, but it supplies no torsion-free additive input and does not resolve,
-or directly advance, the stated finite-union problem. In the corpus, the
-[[../wiki/research/erdos_774/lemmas/moment_middle_layer|middle-layer determinant lemma]]
-of a research route on the problem uses Corollary 3 and its proof, with range
-$k\le w\le d-k$, to compute the index of the image of an inclusion matrix.
+integers. Remark 6 warns that the full-rank property is special to the authors'
+chain decomposition and does not hold for arbitrary symmetric-chain
+decompositions.
 
 Read status: claims checked for the definitions of Sections 1 to 5, Theorems 1
 and 2 and Corollaries 1 to 4, read clause by clause on the page images of
@@ -179,15 +144,6 @@ compared. Nothing here is independently reviewed. Result pages:
 [[ghorbani_et_al_2007_inclusion_matrices_chains/corollary_4|corollary_4]]
 and
 [[ghorbani_et_al_2007_inclusion_matrices_chains/theorem_2|theorem_2]].
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0774/_index|E0774]]: the
-paper proves nothing about dissociated sets or additive relations;
-[[ghorbani_et_al_2007_inclusion_matrices_chains/corollary_3|Corollary 3]]
-(p. 10), with the unimodular submatrix from the proof of
-[[ghorbani_et_al_2007_inclusion_matrices_chains/theorem_1|Theorem 1]]
-(p. 8), is the integer-matrix input of the corpus's middle-layer determinant
-lemma in a research route on the problem, and decides nothing about the
-problem itself.
 
 **Results.**
 
@@ -206,3 +162,23 @@ problem itself.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result.
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_cycles/_index|The cycle front's unexplored-leads door]]
+records a Conway–Lagarias boundary-group lead: a nontrivial cycle is a torus
+tiling by an 8-tile spacetime set, invariants of its boundary groups would be
+new cycle congruences, and the stated first test, unrun, is the Smith normal
+form of the color-balance system. This paper computes Smith forms and integral
+solvability for one family of $0,1$ incidence systems: the chain-modified
+inclusion matrices have Smith form $(I\mid O)$
+([[ghorbani_et_al_2007_inclusion_matrices_chains/theorem_1|Theorem 1]],
+[[ghorbani_et_al_2007_inclusion_matrices_chains/theorem_2|Theorem 2]]), and
+[[ghorbani_et_al_2007_inclusion_matrices_chains/corollary_4|Corollary 4]]
+gives Wilson's divisibility criterion for an integral solution of
+$W_{tk}\mathbf x=\mathbf b$, signed designs included. It treats only
+$t$-subset versus $k$-subset inclusion matrices with $t\le k\le v-t$, and the
+door does not say that the color-balance system has that form, so the paper
+models the integral linear algebra the first test needs rather than supplying
+an input to it. No lead or claim consumes it, and no verdict changes.

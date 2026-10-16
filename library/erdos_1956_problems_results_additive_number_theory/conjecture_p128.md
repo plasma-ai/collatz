@@ -18,7 +18,7 @@ updated: 2026-10-08T18:03:01Z
 Setting (§1, p. 127). For an infinite sequence of integers
 $a_1<a_2<\cdots$, $f(n)$ is the number of ordered pairs $(i,j)$ with
 $n=a_i+a_j$ (a solution with $i\ne j$ counts twice, one with $i=j$ once).
-In the notation of the problem pages, $f=1_A\ast1_A$ for
+In convolution notation, $f=1_A\ast1_A$ for
 $A=\{a_1,a_2,\ldots\}$.
 
 **Conjecture of Erdős and Turán** (p. 128, quoted). "if $f(n)>0$ for all
@@ -71,17 +71,3 @@ Colloque sur la Théorie des Nombres, Bruxelles, 1955, pp. 127--137,
 George Thone, Liège; Masson and Cie, Paris, 1956; the edition read is
 named on the
 [[erdos_1956_problems_results_additive_number_theory/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0028/_index|Problem 28]]: the
-  conjecture of Erdős and Turán is the problem's statement, with $f$ the
-  problem's $1_A\ast1_A$ and the hypothesis that $A+A$ contains all but
-  finitely many integers; the paper records it as unproved.
-- [[../wiki/problems/additive_bases/E0040/_index|Problem 40]]: the
-  stronger conjecture concerns sequences with $a_k<ck^2$, that is
-  $\lvert A\cap\{1,\ldots,N\}\rvert\gg N^{1/2}$, and asks for
-  $\limsup f(n)=\infty$ without assuming $f(n)>0$; it is the case of
-  bounded $g$ in the problem's implication, so a positive answer for any
-  $g(N)\to\infty$ would imply it. The best result the paper reports under
-  this hypothesis is $\limsup f(n)\ge2$.

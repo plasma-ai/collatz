@@ -59,7 +59,3 @@ points made by the diagonals of a regular polygon, SIAM J. Discrete Math. 11
 (1998), no. 1, 135--156; arXiv:math/9508209. Labels and pages are those of the
 arXiv v3 text, the edition named on the
 [[poonen_rubinstein_1995_number_intersection_points_made_by_diagonals_regular_polygon/_index|source card]].
-
-## Bears on
-
-No Erdős problem page cites this theorem.

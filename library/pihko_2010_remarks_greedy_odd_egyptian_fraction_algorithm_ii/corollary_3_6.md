@@ -68,7 +68,7 @@ Same-paper Theorem 3.5, Theorem 2.3, Corollary 3.3 (through Lemmas 3.1 and
 
 ## Bears on
 
-- [[../wiki/problems/unit_fractions/E0282/_index|Problem 282]]: for each odd
-  prime $p$ and $1<a<p$, infinitely many odd $b$ for which the greedy odd
-  algorithm on $a/b$ stops, after $p-a+1$ steps (a count deduced on this
-  page); this decides nothing about termination in general.
+Context for the parity-word cylinders of
+[[../wiki/theory/g0_cycles/L118_joint_local_blindness/_index|L118]]; the
+[[pihko_2010_remarks_greedy_odd_egyptian_fraction_algorithm_ii/_index|source card]]
+states the analogy and its limits.

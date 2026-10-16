@@ -72,8 +72,10 @@ and Lemma 8 of the same paper.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0972/_index|Problem 972]]: the
-  erdosproblems.com commentary cites this paper for the uniform distribution of
-  $\{p\alpha\}$; a linear phase fails the lower bound on $|f^{(n)}|$, so
-  Theorem 4 does not give that statement, and it does not address the
-  problem's two-prime question.
+Technique context only for the
+[[number_theory_exponential_sums|exponential-sums shelf]]
+and
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]],
+as the
+[[vinogradov_1948_estimate_trigonometric_sums_prime_numbers/_index|source card]]
+records.

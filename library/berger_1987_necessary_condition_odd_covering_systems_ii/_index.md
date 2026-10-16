@@ -1,15 +1,20 @@
 ---
 name: berger_1987_necessary_condition_odd_covering_systems_ii
-title: Necessary condition for odd incongruent coverings II
+title: "Berger–Felzenbaum–Fraenkel (1987): Necessary condition for the existence of an incongruent covering system with odd moduli II"
 desc: |
-  A forest correction to the geometric covering bound, yielding a
-  historical six-prime necessary condition with complete proofs.
+  A forest of pairwise intersections sharpens the union bound for covers of
+  a prime-adic box, so the least common multiple of a distinct odd covering
+  system has at least six distinct prime factors. Context for the odd-frame
+  covering relaxation of an L527 lead and the covering-system opening of
+  L38's firing-wall door.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-05T09:17:59Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-05T05:52:35Z
 ---
 
-# Necessary condition for odd incongruent coverings II
+# Berger–Felzenbaum–Fraenkel (1987): Necessary condition for the existence of an incongruent covering system with odd moduli II
 
 [[_index|..]]
 
@@ -107,9 +112,10 @@ not an author-issued erratum.
 
 The theorem says that a hypothetical distinct odd covering has a least
 common multiple divisible by at least six distinct primes. This is a
-historical necessary condition for
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]], not a claimed current best
-bound and not a resolution of the unrestricted problem.
+historical necessary condition for the odd covering problem, whether a
+finite covering system with distinct odd moduli greater than one exists,
+not a claimed current best bound and not a resolution of the unrestricted
+problem.
 
 The later
 [[balister_2021_erdos_selfridge_problem_square_free_moduli/_index|square-free obstruction]]
@@ -125,3 +131,32 @@ No claim is made about an optimal forest, a sufficient condition for
 covering, an extension of Part II to all nilpotent groups, or formal
 verification. Independent mathematical review of this reconstruction is
 recorded separately from the source's publication.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result, for
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/odd_frame_periodic_relaxation/_index|the odd-frame relaxation lead on L527]],
+whose received object is a relaxation of covering systems at odd moduli:
+frames $L$ with $v_2(L)=0$, the primes dividing $L$ owned by the frame,
+and label masses whose covering semantics the lead flags as
+reconstruction-owing. This paper is a published obstruction for actual
+distinct coverings at odd moduli: the
+[[berger_1987_necessary_condition_odd_covering_systems_ii/theorem|main theorem]]
+turns such a covering into a cover of the prime-adic box
+$\prod_i\{0,\ldots,p_i^{s_i}-1\}$ by boxes of distinct cardinalities, the
+[[berger_1987_necessary_condition_odd_covering_systems_ii/block_reduction|block reduction]]
+and the
+[[berger_1987_necessary_condition_odd_covering_systems_ii/forest_union_bound|forest lemma]]
+bound what such a cover can reach, and the
+[[berger_1987_necessary_condition_odd_covering_systems_ii/six_prime_corollary|six-prime corollary]]
+follows. A reconstruction of the lead's capacity functional could set its
+coverage counts against these box counts; the paper defines none of the
+lead's labels, levels or payability, and says nothing about the 2-adic
+aperiodicity forcing whose boundary the lead records. It is likewise
+context for
+[[../wiki/research/spine_potential/schema_v2_reduction_l38/doors/firing_wall/_index|L38's firing-wall door]],
+which names exact-covering systems over symbol space among the kinds of new
+arithmetic nothing in its area excludes for the firing obligation (O1); the
+paper's covers are of the integers by residue classes, not of symbol
+space, and it supplies no discharge. No lead or claim consumes it, and no
+verdict changes.

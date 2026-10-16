@@ -66,6 +66,11 @@ arXiv version 4 named on the
 
 ## Bears on
 
-None among the problems the corpus links to this paper. The
+- [[lagarias_weiss_1992_stochastic_models/_index|Lagarias–Weiss's branching model]]
+  of the 3x+1 backward tree: the conjecture feeds the paper's
+  branching-random-walk model of the Pratt tree, a technique analogue, not a
+  consumed result, as the source card says.
+
+The
 [[openai_2026_poisson_dirichlet_law_prime_predecessors/theorem_1_1|2026 manuscript on the Poisson--Dirichlet law of prime predecessors]]
 states that its Theorem 1.1 resolves this conjecture.

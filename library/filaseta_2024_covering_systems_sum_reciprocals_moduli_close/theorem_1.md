@@ -86,20 +86,3 @@ covering problem: the density of the uncovered set*, Invent. Math. 228 (2022),
 377-414 (see the
 [[balister_2018_erdos_covering_problem_density_uncovered_set/_index|source card]]);
 and a covering-density result of C. A. Rogers, used through Lewis (p. 11).
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0273/_index|Problem 273]]: moduli of the
-  form $p-1$ with $p\ge5$ are at least $4$, so a distinct covering system of
-  that form that does not use the modulus $4=5-1$ has minimum modulus at least
-  $6$, and Theorem 1 gives its reciprocal sum at least
-  $1+\exp(-3.363054\cdot10^{21})$. One that uses the modulus $4$ falls outside
-  Theorem 1; it receives the same bound when $\Delta\ge1/12$ by the paper's
-  remark on p. 3, and the bound of Theorem 2 when $0<\Delta<1/12$; nothing is
-  stated when $\Delta=0$. This is a necessary condition on such a covering
-  system, not a construction or an exclusion, and it does not decide the
-  problem. A research note recorded as
-  claimed on
-  [[../wiki/problems/covering_systems/E0273/claims/2026_07_11_ideal_ombrer|its claim page]]
-  derives a bound of this size for all such covering systems from the paper's
-  framework; that derivation is the note's own.

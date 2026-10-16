@@ -39,7 +39,3 @@ Take $(a,b,c,d)=(1,0,1,1)$ and $y_1=y_2=y$ in
 ## Dependencies
 
 [[pascadi_2025_exponents_distribution_primes_smooth_numbers/corollary_7_2|Corollary 7.2]].
-
-## Bears on
-
-No Erdős problem page in the corpus links this corollary.

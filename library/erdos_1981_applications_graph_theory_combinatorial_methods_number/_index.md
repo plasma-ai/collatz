@@ -1,14 +1,20 @@
 ---
 name: erdos_1981_applications_graph_theory_combinatorial_methods_number
+title: "Erdős (1981): Some applications of graph theory and combinatorial methods to number theory and geometry"
 desc: |
-  A survey of combinatorial and graph-theoretic problems in geometry and
-  number theory, with short proofs and bounds for several of them.
+  Erdős's survey of combinatorial and graph-theoretic methods in geometry and
+  number theory: convex polygons, unit distances and circles, chromatic
+  numbers of space, and the Erdős–Szemerédi sum-product bounds (p. 146).
+  Historical context for the sum-product engine behind the exponential-sum
+  bounds over small multiplicative subgroups on the exponential-sums shelf.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T19:43:15Z
 ---
 
-# erdos_1981_applications_graph_theory_combinatorial_methods_number
+# Erdős (1981): Some applications of graph theory and combinatorial methods to number theory and geometry
 
 [[_index|..]]
 
@@ -121,66 +127,6 @@ rights reserved. All material on this site is for scientifics purposes only.");
 the colloquium volume has no publisher page or DOI for this edition, so none was
 consulted, and no Crossref license is recorded; the term is unstated.
 
-**Bears on.** [[../wiki/problems/discrete_geometry/E0104/_index|#104]]: the
-erdosproblems.com statement, that the number of distinct unit circles through at
-least three of n points is o(n^2), is the first half of conjecture (7) (p. 144),
-and the paper states the bound 3n/2 < h(n) <= n(n-1) without proof (p. 143)
-([[erdos_1981_applications_graph_theory_combinatorial_methods_number/unit_circles_p143|unit_circles_p143]]).
-[[../wiki/problems/discrete_geometry/E0107/_index|#107]]: the erdosproblems.com
-statement is Szekeres's conjecture f(k) = 2^{k-2}+1 as the paper states it (p.
-138), with the lower half reported proved in (1) and Makai and Turán's f(5) = 9
-([[erdos_1981_applications_graph_theory_combinatorial_methods_number/erdos_szekeres_bounds_p138|erdos_szekeres_bounds_p138]]).
-[[../wiki/problems/discrete_geometry/E0216/_index|#216]]: the paper's n_k is
-erdosproblems.com's g(k) for points with no three on a line; the paper reports
-g(4) = 5 and g(5) = 10 and asks whether g(6) exists (p. 138)
-([[erdos_1981_applications_graph_theory_combinatorial_methods_number/empty_convex_polygons_p138|empty_convex_polygons_p138]]).
-[[../wiki/problems/discrete_geometry/E0504/_index|#504]]: the reported
-Erdős-Szekeres theorem on angles of 2^n points and Szekeres's construction
-(p. 139) give erdosproblems.com's alpha at 2^n points, a consequence drawn on
-the result page, not in the paper
-([[erdos_1981_applications_graph_theory_combinatorial_methods_number/large_angle_polygons_p139|large_angle_polygons_p139]]).
-[[../wiki/problems/discrete_geometry/E0838/_index|#838]]: erdosproblems.com's
-f(n) is the paper's min C(x_1,...,x_n); display (4) (p. 140) bounds it, and
-erdosproblems.com's limit question is Erdős's expectation log min C ~ c log^2 n
-([[erdos_1981_applications_graph_theory_combinatorial_methods_number/convex_subsets_p140|convex_subsets_p140]]).
-[[../wiki/problems/discrete_geometry/E0508/_index|#508]] and
-[[../wiki/problems/discrete_geometry/E0704/_index|#704]]: the paper reports 4 <=
-alpha_2 <= 7, the Larman-Rogers and Frankl bounds on alpha_k, and Frankl's
-exponential lower bound (added in proof), and calls the limit of alpha_k^{1/k}
-of interest (pp. 141-142)
-([[erdos_1981_applications_graph_theory_combinatorial_methods_number/unit_distance_chromatic_p141|unit_distance_chromatic_p141]]).
-[[../wiki/problems/discrete_geometry/E0705/_index|#705]] and
-[[../wiki/problems/graph_coloring/E0706/_index|#706]]: Erdős's girth conjecture
-is erdosproblems.com's #705 question, and Wormald's girth-5 example (as
-reported) shows that k = 5 does not suffice; his question on the growth of
-alpha_2(r) is erdosproblems.com's #706 question (p. 142)
-([[erdos_1981_applications_graph_theory_combinatorial_methods_number/unit_distance_graphs_p142|unit_distance_graphs_p142]]).
-[[../wiki/problems/distance_problems/E0090/_index|#90]]: erdosproblems.com asks
-whether the reported lower bound f_2(n) > n^{1+c/log log n} gives the true
-order, which Erdős calls probably close to the truth; his conjecture f_2(n) <
-n^{1+eps} is weaker (p. 143)
-([[erdos_1981_applications_graph_theory_combinatorial_methods_number/unit_distances_p143|unit_distances_p143]]).
-[[../wiki/problems/additive_bases/E0028/_index|#28]]: the erdosproblems.com
-statement is the Erdős-Turán conjecture as the paper states it (p. 144)
-([[erdos_1981_applications_graph_theory_combinatorial_methods_number/erdos_turan_p144|erdos_turan_p144]]).
-[[../wiki/problems/additive_combinatorics/E0052/_index|#52]]: the conjecture
-f(n) > n^{2-eps} for the number of distinct a_i + a_j and a_i a_j is the
-erdosproblems.com statement, with the Erdős-Szemerédi bounds (1) (p. 146)
-([[erdos_1981_applications_graph_theory_combinatorial_methods_number/sums_products_p146|sums_products_p146]]).
-[[../wiki/problems/ramsey_theory/E0172/_index|#172]]: question (5) (pp.
-146-147) is the two-colour case of the erdosproblems.com question, reported open
-for n >= 3; the infinite question (4) is reported disproved by Hindman
-([[erdos_1981_applications_graph_theory_combinatorial_methods_number/monochromatic_sums_products_p146|monochromatic_sums_products_p146]]).
-[[../wiki/problems/integer_sequences/E0710/_index|#710]],
-[[../wiki/problems/integer_sequences/E0711/_index|#711]],
-[[../wiki/problems/primes/E0860/_index|#860]] and
-[[../wiki/problems/integer_sequences/E0650/_index|#650]]: the paper's f(n)
-(interval (n, n f(n)) in place of erdosproblems.com's (n, n+f(n))), F(n) <
-n^{3/2+eps}, the open F*(n) = O(n) (with p read as prime; the paper does not
-say), and the Erdős-Selfridge intervals, which give erdosproblems.com's f(k^2)
-<= 2k for #650 (pp. 147-148)
-([[erdos_1981_applications_graph_theory_combinatorial_methods_number/divisor_matchings_p147|divisor_matchings_p147]]).
-
 **Results.**
 
 - empty_convex_polygons_p138 ([[erdos_1981_applications_graph_theory_combinatorial_methods_number/empty_convex_polygons_p138|result page]], p. 138):
@@ -237,3 +183,25 @@ multiplicative Erdős-Turán analogue were read as printed.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Only the sums-and-products results of Section 2 touch the corpus,
+and as history.
+[[erdos_1981_applications_graph_theory_combinatorial_methods_number/sums_products_p146|The sums-and-products page]]
+records the Erdős–Szemerédi bounds n^{1+c} < f(n) < n^2 exp(-c log n/log log n)
+for the number of distinct sums and products of n integers, the question whose
+prime-field analogue, a sum-product theorem in F_p, yields the exponential-sum
+bounds over multiplicative subgroups of order at least p^delta carded at
+[[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain–Glibichuk–Konyagin (2006)]];
+[[kowalski_2024_exponential_sums_small_subgroups/_index|Kowalski (2024)]], the
+expository account of their proof on
+[[number_theory_exponential_sums|the exponential-sums shelf]], quotes the
+Bourgain–Katz–Tao sum-product theorem. Those cards record the prospective fit
+of that cancellation to g0's analytic wall at
+[[../wiki/theory/g0_cycles/L84_shift_twisted_symmetrization_identities/_index|L84]],
+whose window sums of the doubling orbit modulo p lie below every
+completion-type threshold. The source is context, not a consumed result: it
+treats sums and products of integers, states no bound modulo p and no
+exponential-sum estimate, and no page uses it. The geometry of Section 1 and
+the other results of Section 2 bear on no page of the corpus.

@@ -3,9 +3,8 @@ name: pommerenke_1961_metric_properties_complex_polynomials/theorem_4
 title: "Theorem 4: E contains a disk of radius (2e)^{-1} n^{-2} when the zeros lie in the unit disk"
 desc: |
   When the zeros lie in the closed unit disk, E contains a disk of radius
-  (2e)^{-1} n^{-2}, so its area is at least pi (2e)^{-2} n^{-4}; the
-  polynomial lower bound of Problem 116 and the n^{-2} inradius bound of
-  Problem 1039.
+  (2e)^{-1} n^{-2}, so its area is at least pi (2e)^{-2} n^{-4}; a weaker
+  estimate than the const n^{-1} of Problem 3 of the 1958 paper.
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T01:29:58Z
 ---
@@ -66,18 +65,4 @@ Outside it: the inequality $\operatorname{diam}\le4\operatorname{cap}$ for
 a continuum (Golusin, Geometrische Funktionentheorie, 1957, p. 42; not
 held) and the derivative bound $|f'|\le en^2/(2\operatorname{cap}E_0)$ on
 a component where $|f|\le1$, from the author's On the derivative of a
-polynomial, Michigan Math. J. 6 (1959), 373--375 (cited as [Po59a] on
-Problem 115's page; not held).
-
-## Bears on
-
-- [[../wiki/problems/polynomials/E0116/_index|Problem 116]]: the area of $\{|f|<1\}$ is
-  at least $\pi(2e)^{-2}n^{-4}>n^{-O(1)}$, the polynomial lower bound the
-  problem asks for; the paper says nothing about the $(\log n)^{-O(1)}$
-  strengthening, later obtained by
-  [[polynomials/krishnapur_2025_area_polynomial_lemniscates/_index|Krishnapur, Lundberg and Ramachandran 2025]],
-  whose card names this theorem as the bound it improves.
-- [[../wiki/problems/polynomials/E1039/_index|Problem 1039]]: $\rho(f)\ge(2e)^{-1}n^{-2}$,
-  the "weaker estimate" the paper proves toward the $\rho\gg1/n$ of
-  [2, Problem 3], which is the problem's question and which the paper
-  leaves open.
+polynomial, Michigan Math. J. 6 (1959), 373--375 (not held).

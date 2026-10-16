@@ -5,7 +5,7 @@ desc: |
   For every sequence in [0,1], the clustering measure C, the infimum over
   lags n of the lower limit of n times the gap between terms n apart, is at
   most (1 + sum over k of 1/F_{2k})^{-1} = 0.39441967..., below one over root
-  five; the resolution of Newman's question, Problem 480.
+  five; the resolution of Newman's question.
 created: 2026-09-18T15:40:00Z
 updated: 2026-10-07T20:23:45Z
 ---
@@ -36,7 +36,7 @@ The chapter adds: "The bound (2) is best possible, as shown by the next
 result", Theorem 2. On p. 211 the theorem is restated as (34) with the
 same constant. The numerical value $\alpha=0.39441967\ldots$ is the
 chapter's; $1/\alpha=1+\sum_{k\ge1}F_{2k}^{-1}=2.535\ldots$ is
-erdosproblems.com's $c$ and the 1980 monograph's $\alpha_0$.
+the 1980 monograph's $\alpha_0$.
 
 **Source.** F. R. K. Chung and R. L. Graham, *On irregularities of
 distribution*, Finite and Infinite Sets (Eger, 1981), Colloq. Math. Soc.
@@ -80,9 +80,7 @@ cited only for Theorem 2 (pp. 182, 212--219). Self-contained otherwise.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0480/_index|Problem 480]]: the problem asks whether
-  $\inf_n\liminf_{m\to\infty}n|x_{m+n}-x_m|\le5^{-1/2}\approx0.447$ for
-  every sequence $x_1,x_2,\ldots\in[0,1]$; this is $C(\bar x)\le5^{-1/2}$,
-  and Theorem 1 gives $C(\bar x)\le\alpha=0.3944\ldots<5^{-1/2}$, so the
-  answer is yes with a smaller constant. The chapter's indexing from $x_1$
-  matches the problem's.
+Context only, for the corpus's rotation by log2 3
+([[../wiki/theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188]]);
+the [[chung_1984_irregularities_distribution/_index|source digest]] states the
+tie.

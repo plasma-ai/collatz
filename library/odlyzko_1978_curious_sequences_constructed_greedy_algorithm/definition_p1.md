@@ -4,8 +4,7 @@ title: "Definition (p. 1): the greedy sequence S(k) with no three-term progressi
 desc: |
   Odlyzko and Stanley's sequence S(k): start from 0 and k, and repeatedly
   take the least larger integer that creates no three-term arithmetic
-  progression among the terms chosen; it is the sequence A(n) of Problem
-  271 with n = k.
+  progression among the terms chosen.
 created: 2026-10-08T14:30:02Z
 updated: 2026-10-08T14:30:02Z
 ---
@@ -60,9 +59,3 @@ The examples were recomputed here; nothing is independently reviewed.
 ## Proof pointer
 
 A definition; nothing to prove.
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0271/_index|Problem 271]]: the
-  problem's sequence $A(n)$, read as increasing as its Formulation records,
-  is $S(n)$. The definition decides nothing about the problem.

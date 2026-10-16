@@ -65,7 +65,7 @@ $\sum_{n\ge0}p_n2^{-n-1}=2+\sum_{n\ge0}g_n2^{-n-1}$ (Cook's form). Land
 works with the weighted tails $G_n=\sum_{j\ge0}g_{n+j}2^{-j-1}$, whose
 first value is $G_1=S-2$.
 
-## Relation to Problem 251
+## Relation to the irrationality question
 
 The identity changes nothing about the problem's status; it shows that
 the question is about the binary expansion of the dyadic series of prime
@@ -73,5 +73,6 @@ gaps, where each gap $g_m\asymp\log m$ on average occupies several binary
 digits and the contributions overlap, so carries couple distant terms.
 Every 2026 manuscript on the problem starts from this form.
 
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]] (an exact
-reformulation, not progress).
+**Bears on.** Context only for
+[[../wiki/research/g2_divergence/gf/_index|the gf family]], as the
+[[bloom_2026_erdos_problem_251_discussion/_index|source card]] records.

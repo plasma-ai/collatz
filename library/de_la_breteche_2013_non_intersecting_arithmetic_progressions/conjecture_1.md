@@ -34,5 +34,8 @@ does not assert that it remains conjectural in the current literature;
 later solution and formalization evidence is separate from this
 original-source compilation.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]], and its
-reciprocal-density counterpart [[../wiki/problems/covering_systems/E1190/_index|Problem 1190]].
+**Bears on.** Context only for
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]],
+as the
+[[de_la_breteche_2013_non_intersecting_arithmetic_progressions/_index|source card]]
+records.

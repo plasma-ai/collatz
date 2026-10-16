@@ -75,7 +75,3 @@ Corollary 6.3 and Theorem 5.6, through
 [[onn_2007_convex_discrete_optimization/theorem_5_5|Theorem 5.5]].
 Read depth: claims checked; the statement and the definitions of
 Section 6.1 were read clause by clause, the proof for its structure.
-
-## Bears on
-
-No Erdős problem in the corpus.

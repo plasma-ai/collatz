@@ -51,8 +51,7 @@ The Dirichlet divisor theorem $\sum_{n\le N}d(n)\sim N\log N$, the paper's
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0258/_index|#258]]: an ingredient of
-  [[erdos_1971_number_theoretic_results/lemma_2_14|Lemma 2.14]],
-  and through it of
-  [[erdos_1971_number_theoretic_results/theorem_2_23|Theorem 2.23]];
-  on its own it proves no case of the problem.
+An ingredient of
+[[erdos_1971_number_theoretic_results/lemma_2_14|Lemma 2.14]],
+and through it of
+[[erdos_1971_number_theoretic_results/theorem_2_23|Theorem 2.23]].

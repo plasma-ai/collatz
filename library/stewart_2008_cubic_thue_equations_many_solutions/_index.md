@@ -1,17 +1,20 @@
 ---
 name: stewart_2008_cubic_thue_equations_many_solutions
+title: "Stewart (2008): Cubic Thue equations with many solutions"
 desc: |
-  Proves that for every cubic binary form with integer coefficients and
-  nonzero discriminant, the Thue equation F(x, y) = m has at least a constant
-  times the square root of log m integer solutions for infinitely many m,
-  raising Mahler's exponent 1/4 and Silverman's 1/3 to 1/2 by finding twists
-  of rank at least two.
+  Proves that for every cubic binary form F with integer coefficients and
+  nonzero discriminant, F(x, y) = m has at least c(F)(log m)^(1/2) integer
+  solutions for infinitely many m, through twists of rank at least two: a
+  many-solutions bound of the kind L580's lead checks against L611's uniform
+  counts of unit-equation solutions.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T10:33:45Z
 updated: 2026-10-08T14:33:26Z
 ---
 
-# stewart_2008_cubic_thue_equations_many_solutions
+# Stewart (2008): Cubic Thue equations with many solutions
 
 [[_index|..]]
 
@@ -51,8 +54,7 @@ right reserved.
 Read status: claims checked for Theorem 1.1 and Theorem 4.1, whose
 statements were read clause by clause (Theorem 1.1 in the text layer,
 Theorem 4.1 on the page image), and again on the page images of all eleven
-pages; their proofs were read but not verified; the problem page does not yet
-consume any statement from this source. The statements are on
+pages; their proofs were read but not verified. The statements are on
 [[stewart_2008_cubic_thue_equations_many_solutions/theorem_1_1|theorem_1_1]]
 and
 [[stewart_2008_cubic_thue_equations_many_solutions/theorem_4_1|theorem_4_1]].
@@ -63,8 +65,8 @@ and
   integer coefficients and nonzero discriminant, $F(x,y)=m$ (1) has finitely
   many integer solutions (Thue 1909 for irreducible $F$). Lower bounds for
   the number of solutions: Chowla 1933, at least $c_0\log\log m$ solutions
-  of $x^3-ky^3=m$ for infinitely many $m$; Mahler 1935 (the problem's
-  [Ma35b]), at least $c_1(\log m)^{1/4}$ for infinitely many $m$, for any
+  of $x^3-ky^3=m$ for infinitely many $m$; Mahler 1935, at least
+  $c_1(\log m)^{1/4}$ for infinitely many $m$, for any
   cubic $F$ of nonzero discriminant; Silverman 1983, exponent $1/3$.
 - [[stewart_2008_cubic_thue_equations_many_solutions/theorem_1_1|Theorem 1.1]]
   (p. 2; deduced from Theorem 4.1 through Silverman's Theorem):
@@ -117,19 +119,22 @@ was read but its pullback computations were not verified, and the quoted results
 of Silverman and of Stewart and Top were not checked. Nothing here is
 independently reviewed.
 
-**Bears on.** [[../wiki/problems/diophantine_problems/E0829/_index|#829]], as a lower
-bound for a related count:
-[[stewart_2008_cubic_thue_equations_many_solutions/theorem_1_1|Theorem 1.1]]
-(p. 2), deduced from
-[[stewart_2008_cubic_thue_equations_many_solutions/theorem_4_1|Theorem 4.1]]
-(p. 7), with $F=x^3+y^3$ gives infinitely many positive $m$ with at least
-$c(\log m)^{1/2}$ representations as $x^3+y^3$ in integers of either sign,
-and p. 3 records the exponent $11/13$ for this form. These counts allow
-negative coordinates, while $1_A\ast1_A(n)$ counts sums of two cubes of
-natural numbers, and the paper says nothing about solutions in natural
-numbers. The problem's source says this paper improved Mahler's bound to
-$1_A\ast1_A(n)\gg(\log n)^{11/13}$; that needs a further step the paper does
-not take. The paper proves no upper bound.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The paper is a many-solutions
+construction: a lower bound on the number of integer solutions of a cubic
+Thue equation F(x, y) = m, reached for infinitely many m through twists of
+rank at least two.
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|L580's many-solutions check]]
+audits lower bounds of this kind, those of
+[[erdos_stewart_tijdeman_1988_many_solutions/_index|Erdős–Stewart–Tijdeman (1988)]],
+as a shape constraint on
+[[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's uniform count of unit-equation solutions]],
+and finds that they constrain only bounds uniform in the rank, which L611 does
+not claim. Stewart's bound concerns a fixed cubic form whose right-hand side m
+grows, not a unit equation in a group of fixed rank, so it is at most a
+further example for the same shape question and leaves L611's import
+untouched. No claim or lead cites it.

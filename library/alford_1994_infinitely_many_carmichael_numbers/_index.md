@@ -1,16 +1,20 @@
 ---
 name: alford_1994_infinitely_many_carmichael_numbers
+title: "Alford–Granville–Pomerance (1994): There are infinitely many Carmichael numbers"
 desc: |
-  Proves that there are infinitely many Carmichael numbers, with their count
-  up to x exceeding x to the 2/7 for all large x, by building a modulus L
-  with many primes p such that p minus 1 divides L and applying a zero-sum
-  theorem for finite abelian groups.
+  Proves that there are infinitely many Carmichael numbers, more than x^(2/7)
+  up to x for all large x, by building a modulus L with many primes p such
+  that p - 1 divides L and applying a zero-sum theorem for finite abelian
+  groups. Context for the Adleman–Pomerance–Rumely lower bound for
+  gcd(2^d - 1, 3^d - 1) that the cycle question's gcd pages cite.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T10:55:00Z
 updated: 2026-10-08T14:36:14Z
 ---
 
-# alford_1994_infinitely_many_carmichael_numbers
+# Alford–Granville–Pomerance (1994): There are infinitely many Carmichael numbers
 
 [[_index|..]]
 
@@ -42,8 +46,7 @@ W. R. Alford, A. Granville and C. Pomerance, *There are infinitely many
 Carmichael numbers*, Ann. of Math. (2) **139** (1994), no. 3, 703--722
 (received 11 August 1992). The scan's running head prints "Annals of
 Mathematics, 140 (1994), 703–722"; the volume is 139 in Crossref's record
-of DOI 10.2307/2118576 (read 2026-09-17), and the problem page's entry gives no
-volume.
+of DOI 10.2307/2118576 (read 2026-09-17).
 
 The copy read for this card is
 an image-only scan of the twenty printed pages (physical p. $n$ is printed
@@ -56,7 +59,7 @@ September 2026; the download URL was not recorded. 1,777,857 bytes. No notice
 is printed in the image-only scan (pages 1 and 20 rendered); the journal's
 article page, which files the paper under volume 139, issue 3, shows only the
 footer "Copyright © 2026 Annals of Mathematics" and names no license
-(https://annals.math.princeton.edu/1994/193-3/p06, erdosproblems.com's own path,
+(https://annals.math.princeton.edu/1994/193-3/p06,
 read 2026-10-07), and the JSTOR page for DOI 10.2307/2118576
 (https://www.jstor.org/stable/2118576) did not render on 2026-10-02, every
 other right reserved.
@@ -148,18 +151,30 @@ Pages 703--712 and 715--722 were read on the page images for the
 statements, labels and section ranges above; no proof was checked and
 nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E1057/_index|#1057]]: the first
-proof that $C(x)\to\infty$, with $C(x)>x^{2/7}$ for large $x$; by the
-statement of Theorem 1 the problem's $C(x)=x^{1-o(1)}$ would follow if
-$E$ and $B$ could both be taken arbitrarily close to $1$, of which
-$\mathcal E=(0,1)$ is Erdős's conjecture recorded on p. 704; by Theorem 3
-(p. 707) the conjecture $\mathcal B=(0,1)$ alone would suffice, and Theorem 4
-(p. 707) derives $C(x)=x^{1-o(1)}$ from a lower bound for primes
-$\equiv1\bmod d$ uniformly for $d\le x^{1-\varepsilon}$, for every
-$\varepsilon>0$, which the paper does not prove; Theorem 5 (p. 708) gives
-the effective bound $C(x)\ge x^\alpha$ for $\alpha<25/144$. None of these
-decides the problem. The paper also records the proved upper bound of [PSW]
-and [Po] and the authors' belief that it gives the true size of $C(x)$.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. Two pages on the cycle question
+cite the Adleman–Pomerance–Rumely lower bound for
+H_d = gcd(2^d - 1, 3^d - 1):
+[[../wiki/research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier/_index|L372's published-frontier lead]]
+uses it to show that infinitely many d carry very large H_d, so that "H_d = 1
+eventually" is false, and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/_index|L526's S-unit ascent route]]
+uses it, as [[levin_2019_gcd_vojta_blowups/_index|Levin (2019)]] recalls it,
+to show that the
+[[bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|Bugeaud–Corvaja–Zannier upper bound]]
+is close to optimal. The mechanism behind a lower bound of that kind is the
+one this paper starts from (p. 706): Prachar's theorem, cited through [APR],
+that infinitely many m have more than 2^(c log m / log log m) divisors of the
+form p - 1 with p prime, which the paper modifies (Theorem 3.1, p. 715) to find,
+for a given L, a k coprime to L with many primes p such that p - 1 divides kL.
+By Fermat's little theorem every prime p other than 2 and 3 with p - 1 dividing
+m divides both 2^m - 1 and 3^m - 1, so the product of those primes divides
+gcd(2^m - 1, 3^m - 1). The paper states no gcd bound and does not prove the
+Adleman–Pomerance–Rumely theorem; it supplies the construction only, and its
+[[alford_1994_infinitely_many_carmichael_numbers/theorem_3|Theorem 3]] on
+smooth shifted primes is not used by the corpus. No claim or lead cites the
+source.

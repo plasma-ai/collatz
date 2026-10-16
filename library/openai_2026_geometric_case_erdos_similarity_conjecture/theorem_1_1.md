@@ -5,7 +5,8 @@ desc: |
   The manuscript's main claim: for each fixed ratio q in (0,1) and each eta in
   (0,1), a compact set in [0,1] of measure above 1-eta that contains no
   translated, nontrivially dilated copy of the geometric progression q^n, for
-  either sign of the dilation; the geometric-progression case of Problem 120.
+  either sign of the dilation; the geometric-progression case of the Erdős
+  similarity conjecture.
 created: 2026-10-06T23:57:54Z
 updated: 2026-10-08T01:29:58Z
 ---
@@ -92,9 +93,5 @@ precedents for the method, not invoked as premises. None was checked here.
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E0120/_index|Problem 120]]: claimed partial answer,
-  the case $A=\{q^n:n\ge1\}$ for each fixed $q\in(0,1)$, with the avoiding
-  set compact in $[0,1]$, of measure above $1-\eta$, and avoiding dilations
-  of both signs. The general question for an arbitrary infinite $A$ is not
-  addressed. The claim is unverified here; the page's status rests on its
-  acceptance evidence.
+- [[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]:
+  indirect context only, as the source card states; no statement transfers.

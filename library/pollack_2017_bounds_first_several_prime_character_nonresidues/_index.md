@@ -1,14 +1,20 @@
 ---
 name: pollack_2017_bounds_first_several_prime_character_nonresidues
+title: "Pollack (2017): Bounds for the first several prime character nonresidues"
 desc: |
-  Shows every nontrivial Dirichlet character to a large modulus m has more than
-  a fixed power of m prime nonresidues below the Burgess-Norton bound.
+  Every nontrivial Dirichlet character to a large modulus m has more than a
+  fixed power of m prime nonresidues below the Burgess-Norton bound
+  m^(1/(4 sqrt e) + eps); quadratic characters have (log m)^A prime residues
+  below m^(1/4 + eps). Context for L568's import-triviality frontier and the
+  quadratic-character clause (vi) of L73.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T18:25:18Z
 ---
 
-# pollack_2017_bounds_first_several_prime_character_nonresidues
+# Pollack (2017): Bounds for the first several prime character nonresidues
 
 [[_index|..]]
 
@@ -53,11 +59,7 @@ of Tenenbaum on smooth numbers subject to a coprimality condition. The paper rea
 statements about quadratic fields: many inert (resp. split) primes below a
 power of the discriminant (p. 3). A remark on p. 8 states, with the proof only
 outlined, a version for primes outside any proper subgroup of index at least
-$k_0$ of $(\mathbf Z/m\mathbf Z)^\times$ (Theorem 2.7). Theorem 1.3 is the
-input to a negative answer to problem 1141, which asks whether infinitely
-many $n$ have $n-k^2$ prime for every $k$ coprime to $n$ with $k^2<n$: in
-the preprint arXiv:2604.06609, Alexeev, Putterman, Sawhney, Sellke and
-Valiant deduce from it that only finitely many $n$ do.
+$k_0$ of $(\mathbf Z/m\mathbf Z)^\times$ (Theorem 2.7).
 
 Source: <https://arxiv.org/abs/1508.05035v2>.
 
@@ -70,12 +72,6 @@ structure. Nothing here is independently reviewed. Result pages:
 [[pollack_2017_bounds_first_several_prime_character_nonresidues/theorem_1_2|theorem_1_2]]
 and
 [[pollack_2017_bounds_first_several_prime_character_nonresidues/theorem_1_3|theorem_1_3]].
-
-**Bears on.** [[../wiki/problems/primes/E1141/_index|#1141]]: the paper does
-not mention the problem;
-[[pollack_2017_bounds_first_several_prime_character_nonresidues/theorem_1_3|Theorem 1.3]]
-(p. 3) is the input from which the negative answer recorded on the problem's
-claim page is deduced.
 
 **Results.**
 
@@ -94,3 +90,30 @@ claim page is deduced.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, a candidate row and not a consumed result, for
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/import_triviality_frontier/_index|L568's import-triviality frontier]],
+which matches published character-sum bodies, Burgess in a composite
+form and Ankeny's GRH-conditional control among them, against the deep
+regime at the S-unit conductors of L568's ladder.
+[[pollack_2017_bounds_first_several_prime_character_nonresidues/theorem_1_1|Theorem 1.1]]
+and
+[[pollack_2017_bounds_first_several_prime_character_nonresidues/theorem_1_2|Theorem 1.2]]
+put more than $m^\kappa$ prime $\chi$-nonresidues below
+$m^{\frac1{4\sqrt e}+\varepsilon}$ (resp. $m^{\frac1{4u_{k_0}}+\varepsilon}$)
+for every nontrivial character to a composite modulus $m$, through Norton's
+form of the Burgess bound, and the remark recorded as Theorem 2.7 gives the
+same for primes outside a proper subgroup of $(\mathbf Z/m\mathbf Z)^\times$
+of index at least $k_0$. Each range is a power of the modulus, so, like
+the Burgess row, the theorems say nothing at the frontier's
+constant-length deep intervals, and they count primes outside a subgroup,
+not the elements of a coset of $\langle2\rangle$ in a short interval that
+the frontier's character cells count. For
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]],
+whose clause (vi) ties the Legendre symbols $(2|p)$ and $(3|p)$ at every
+prime $p$ dividing $2^n-3^k$, the paper is background on small primes in
+prescribed classes of a quadratic character modulo a fixed $m$; it says
+nothing about the characters at the prime divisors of a prescribed
+integer. No lead or claim consumes it, and no verdict changes.

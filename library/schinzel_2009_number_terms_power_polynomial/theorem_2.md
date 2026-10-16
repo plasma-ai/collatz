@@ -56,8 +56,3 @@ On the number of terms of a power of a polynomial, Acta Arith. 49 (1987),
 a polynomial, Atti Accad. Naz. Lincei Rend. Lincei Mat. Appl. 20 (2009),
 no. 1, 95--98, doi:10.4171/RLM/534; the edition read is named on the
 [[schinzel_2009_number_terms_power_polynomial/_index|source card]].
-
-## Bears on
-
-None directly: Problem 485 concerns rational polynomials, which Theorem 1
-covers.

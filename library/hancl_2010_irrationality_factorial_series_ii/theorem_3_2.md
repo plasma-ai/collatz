@@ -59,7 +59,3 @@ so $D_N\ne0$.
 Proposition 3.2, Lemma 2.1 and Lemma 2.3 of the same paper. Theorem 4.2
 applies this theorem:
 [[hancl_2010_irrationality_factorial_series_ii/theorem_4_2|Theorem 4.2]].
-
-## Bears on
-
-No erdosproblems.com problem directly.

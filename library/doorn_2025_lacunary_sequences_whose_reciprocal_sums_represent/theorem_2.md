@@ -80,7 +80,8 @@ structure; not verified.
 
 ## Bears on
 
-- [[../wiki/problems/unit_fractions/E0355/_index|Problem 355]]: the quantitative
-  companion of the affirmative answer, giving for each lacunarity constant
-  the least upper bound $R(\lambda)$ on the lengths of the rational intervals
-  that can be filled.
+Lacunary-sequence context for the iteration $m\mapsto\lceil3m/2\rceil$ of the
+[[../wiki/theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34 ghost]]
+and of Mahler's Z-number analysis; the
+[[doorn_2025_lacunary_sequences_whose_reciprocal_sums_represent/_index|source card]]
+states the tie.

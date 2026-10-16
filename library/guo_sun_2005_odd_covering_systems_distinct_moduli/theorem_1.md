@@ -44,9 +44,10 @@ divisors.
 **Proof pointer.** The proof begins in Section 2 on PDF p. 3. It was not
 reconstructed or independently checked here.
 
-**Bears on.** This is a necessary condition in the square-free special case
-of [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]. It neither constructs an
-odd covering nor excludes all square-free odd coverings by itself.
+**Bears on.** A possible technique source for the congruence covers of
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's nonlift_congruence_cover route]];
+the [[guo_sun_2005_odd_covering_systems_distinct_moduli/_index|source card]]
+states the fit. No claim consumes it.
 
 The later
 [[balister_2021_erdos_selfridge_problem_square_free_moduli/theorem_1_1|square-free exclusion]]

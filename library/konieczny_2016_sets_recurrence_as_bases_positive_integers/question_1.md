@@ -67,13 +67,3 @@ integers, Acta Arith. 174 (2016), no. 4, 309--338,
 doi:10.4064/aa8125-4-2016; the edition read and its page numbers are named
 on the
 [[konieczny_2016_sets_recurrence_as_bases_positive_integers/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E1147/_index|Problem 1147]]: Question 1
-  is the problem's question for the single value $\alpha=\sqrt2$, printed
-  with $\le1/\log n$ where the problem writes $<1/\log n$, and the paper
-  answers it no. The problem asks it for an irrational $\alpha>0$; the
-  paper's results for other $\alpha$ are on the
-  [[konieczny_2016_sets_recurrence_as_bases_positive_integers/theorem_a4|Theorem A4]]
-  page.

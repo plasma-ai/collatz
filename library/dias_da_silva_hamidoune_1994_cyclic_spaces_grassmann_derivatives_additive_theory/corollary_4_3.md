@@ -68,13 +68,17 @@ $\lfloor(|A|+1)/2\rfloor-1=\lfloor(|A|-1)/2\rfloor$ with the same sum.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0540/_index|Problem 540]]: applied
-  to the element $0$, for $p\ge5$, it gives a nonempty subset with sum $0$
-  in every set of $\lfloor\sqrt{4p-7}\rfloor$ distinct nonzero residues
-  modulo $p$, and so in every larger such set; this is the prime case of
-  the question, with a threshold at most Olson's $s>(4p-3)^{1/2}$ on the
-  [[olson_1968_addition_theorem_modulo/theorem_1|Olson (1968) Theorem 1]]
-  page. The paper does not state this consequence or mention the zero-sum
-  question (a filing observation). Example 4.2 shows sharpness only for
-  covering all of $Z_p$, not for zero sums: its set contains $1$ and $-1$.
-  The problem page does not cite this paper.
+A possible technique for
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|the corner window's p-adic depth wall]]:
+covering $Z_p$ by the subset sums of the cycle equation's weights at a prime
+modulus; the
+[[dias_da_silva_hamidoune_1994_cyclic_spaces_grassmann_derivatives_additive_theory/_index|source digest]]
+states the fit and its limits. Applied to the element $0$, for $p\ge5$, the
+corollary gives a nonempty subset with sum $0$ in every set of
+$\lfloor\sqrt{4p-7}\rfloor$ distinct nonzero residues modulo $p$, and so in
+every larger such set, with a threshold at most Olson's $s>(4p-3)^{1/2}$ on
+the
+[[olson_1968_addition_theorem_modulo/theorem_1|Olson (1968) Theorem 1]]
+page. The paper does not state this consequence or mention the zero-sum
+question (a filing observation). Example 4.2 shows sharpness only for covering
+all of $Z_p$, not for zero sums: its set contains $1$ and $-1$.

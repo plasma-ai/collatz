@@ -50,7 +50,7 @@ print. Nothing here is independently reviewed.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: whether one
-  given sequence of pairwise different indices is realized by a partition of
-  some group into cosets can be decided; the theorem gives no procedure over
-  all such sequences at once and does not decide the problem.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context for its residue-class partitions of $\mathbb Z$, as the
+  [[korec_znam_1977_disjoint_covering_groups_cosets/_index|source card]]
+  explains; not consumed.

@@ -1,17 +1,22 @@
 ---
 name: de_la_breteche_2013_non_intersecting_arithmetic_progressions
-title: On non-intersecting arithmetic progressions
+title: "de la Bretèche–Ford–Vandehey (2013): On non-intersecting arithmetic progressions"
 desc: |
-  The 2013 counting bounds, their complete original proof chain and
-  conditional endpoint, with a separate unresolved sunflower corollary.
+  The largest number f(x) of pairwise disjoint residue classes with distinct
+  moduli at most x lies between x e^{-(1+o(1))T} and x e^{-(sqrt(3)/2+o(1))T},
+  T = sqrt(log x log log x), the sharp constant 1 conditional on an
+  intersecting-family conjecture; context for residue-class partitions in
+  CT(Z) (Kourovka 21.74).
+tags: []
+sources: []
 license:
   de_la_breteche_2013_non_intersecting_arithmetic_progressions.pdf: LicenseRef-CC-BY
   de_la_breteche_2013_non_intersecting_arithmetic_progressions_author_2012.pdf: unstated
 created: 2026-09-05T09:41:00Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T12:58:10Z
 ---
 
-# On non-intersecting arithmetic progressions
+# de la Bretèche–Ford–Vandehey (2013): On non-intersecting arithmetic progressions
 
 [[_index|..]]
 
@@ -210,12 +215,6 @@ completed proofs or claims about the present best bounds.
 
 ## Relationships
 
-The counting question is [[../wiki/problems/covering_systems/E0202/_index|Problem 202]].
-The lower construction's location information and the upper counting
-estimate also supply inputs for the reciprocal-sum question
-[[../wiki/problems/covering_systems/E1190/_index|Problem 1190]]; its separate
-partial-summation reduction is not duplicated here.
-
 The source improves the earlier
 [[crootiii_2003_non_intersecting_arithmetic_progressions/_index|Croot bounds]]
 and [[chen_2005_disjoint_arithmetic_progressions/_index|Chen bound]].
@@ -228,3 +227,18 @@ no current-status, optimality, novelty or formal-verification claim.
 Only the edition under an open license is held; the source's other editions are
 not, since no license on record permits their redistribution, and the card cites
 the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, not a consumed result. Part (a) of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+asks whether an element of CT(Z) permutes a nontrivial partition of Z into
+residue classes, and each class transposition generating CT(Z) interchanges two
+disjoint residue classes. The source bounds how many pairwise disjoint residue
+classes can carry distinct moduli at most x:
+[[de_la_breteche_2013_non_intersecting_arithmetic_progressions/theorem_1|Theorem 1]]
+gives x e^{-(1+o(1))T} <= f(x) <= x e^{-(sqrt(3)/2+o(1))T}, so such a family
+uses a vanishing proportion of the moduli up to x. Its families need not cover
+Z, and distinct moduli are its hypothesis, while a residue-class partition may
+repeat moduli; the source says nothing about permutations of Z, block systems
+or decidability, and no claim or lead cites it.

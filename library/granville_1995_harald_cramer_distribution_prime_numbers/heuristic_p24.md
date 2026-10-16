@@ -75,7 +75,8 @@ Mertens's product (1), p. 13.
 
 ## Bears on
 
-- [[../wiki/problems/primes/E0680/_index|Problem 680]]: the paper does not
-  mention the problem or the least prime factor of $n+k$. The heuristic
-  predicts prime gaps larger than (14) by a factor of about $2e^{-\gamma}$;
-  it proves nothing about either question of the problem.
+Context for
+[[collatz_stochastic_models|the stochastic-models shelf]], not a consumed
+result, as the
+[[granville_1995_harald_cramer_distribution_prime_numbers/_index|source card]]
+says.

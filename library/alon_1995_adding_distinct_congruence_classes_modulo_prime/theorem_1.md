@@ -62,7 +62,8 @@ Lemma 2 (Vandermonde interpolation), both proved on pp. 1--2.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0476/_index|Problem 476]]: with $B=A\setminus\{a\}$
-  for any $a\in A$ this gives
-  [[alon_1995_adding_distinct_congruence_classes_modulo_prime/theorem_2|Theorem 2]],
-  the problem's inequality.
+- [[../wiki/theory/g0_cycles/L59_unipotent_transfer_matrix_identity/_index|L59]]:
+  context only, a possible technique for counting the residues mod p that
+  cycle numerators cover, as the
+  [[alon_1995_adding_distinct_congruence_classes_modulo_prime/_index|source card]]
+  says.

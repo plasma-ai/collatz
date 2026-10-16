@@ -106,8 +106,8 @@ arXiv version, named on the
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: the
-  paper does not mention binomial coefficients or the problem, and no case of
-  it follows from this theorem. The source card's section on the problem
-  records why the inequality, an upper bound on weighted local proximity at a
-  fixed finite set of places, does not apply to it.
+- [[../wiki/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|L372's bcz_gcd_upper_bound door]]:
+  context only, an ineffective inequality for fixed subschemes off a proper
+  Zariski-closed set, as the
+  [[heier_levin_2025_schmidt_nochka_theorem_closed_subschemes_subgeneral_position/_index|source card]]
+  says.

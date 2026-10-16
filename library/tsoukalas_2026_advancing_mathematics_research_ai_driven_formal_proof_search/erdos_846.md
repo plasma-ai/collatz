@@ -25,7 +25,9 @@ $A$ is not a union of finitely many sets with no three points on a line
 (pp. 40--41). This answers no to the question whether every infinite plane set
 with, for some $\epsilon>0$, at least $\epsilon n$ such points in every
 $n$-point subset is a finite union of sets with no three on a line; here
-$\epsilon=1/2$.
+$\epsilon=1/2$. The paper notes (p. 42) that an internal model at OpenAI found
+the result independently and that it also follows from a projection argument
+of Reiher, Rödl and Sales.
 
 **Lean.** The paper (p. 42) gives
 [`erdos_846.lean`](https://github.com/google-deepmind/alphaproof-nexus-results/blob/42f344cfa9d57154f36e6b9bef1f71760a438c54/APNOutputs/ErdosProblems/erdos_846.lean)
@@ -60,13 +62,3 @@ theorem gives a monochromatic triangle, three collinear points in one set
 
 The infinite Ramsey theorem and the fact that every graph with $n$ edges has a
 bipartite subgraph with at least $n/2$ of them; no other source.
-
-## Bears on
-
-- [[../wiki/problems/discrete_geometry/E0846/_index|Problem 846]]: the theorem
-  answers the question no. The paper calls post 4447 of the erdosproblems.com
-  thread its original communication of the result and notes that an internal
-  model at OpenAI found it independently and that it also follows from a
-  projection argument of Reiher, Rödl and Sales (p. 42). The result is recorded
-  on the claim page
-  [[../wiki/problems/discrete_geometry/E0846/claims/2026_02_25_deepmind|Google DeepMind 2026]].

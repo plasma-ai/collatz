@@ -73,14 +73,3 @@ Delange-Pisot-Poitou, Théorie des nombres, 19e année (1977/78), Fasc. 1, Exp.
 No. 5, 8 pp.; pages are cited by the print's own numbering 5-01 to 5-08, as on
 the
 [[stewart_1978_difference_sets_sets_integers/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0332/_index|Problem 332]]: the
-  problem's $D(A)$ is the survey's $\mathcal D_\infty(A)$, which contains
-  $\mathcal D_0(A)$; so for $A$ of positive upper density the theorem gives
-  finitely many translates of $D(A)$ covering $\mathbb N_0$, and the survey
-  notes (p. 5-04) that by Theorem 2 this set has only bounded gaps. Display
-  (2) gives it lower density at least $[\varepsilon^{-1}]^{-1}$. Both are
-  sufficient conditions under positive upper density, not a characterization
-  of the sets $A$ the problem asks about.

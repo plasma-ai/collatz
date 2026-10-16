@@ -55,7 +55,3 @@ most $n$ the conditions $n\in D_0$ and $n+k\in D_{-k}$ agree.
 
 Kummer's theorem (Section 3, p. 637) and the method of
 [[pomerance_2015_divisors_middle_binomial_coefficient/theorem_2|Theorem 2]], including Lemma 2 (p. 640).
-
-## Bears on
-
-No problem page of this corpus.

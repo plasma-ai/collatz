@@ -1,16 +1,20 @@
 ---
 name: ramachandra_1976_grimm_s_problem_relating_factorisation_block
+title: "Ramachandra–Shorey–Tijdeman (1976): On Grimm's problem relating to factorisation of a block of consecutive integers. II"
 desc: |
-  Proves that n+1, ..., n+g have at least g distinct prime factors in all
-  for g up to exp(c (log n)^{1/2}), a weakened form of Grimm's conjecture in
-  that range, and that for k >= 2 at most pi(k) of u+1, ..., u+k are k-smooth
-  once u is at least exp(C (log k)^2), using linear forms in logarithms.
+  Proves that at most pi(k) of u+1, ..., u+k are k-smooth once u is at least
+  exp(C (log k)^2), and hence that n+1, ..., n+g have at least g distinct
+  prime factors for g up to exp(c (log n)^{1/2}), by linear forms in
+  logarithms. Technique context for the Baker-type bounds of the cycle
+  chapter and the linear-forms shelf.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T17:25:16Z
 ---
 
-# ramachandra_1976_grimm_s_problem_relating_factorisation_block
+# Ramachandra–Shorey–Tijdeman (1976): On Grimm's problem relating to factorisation of a block of consecutive integers. II
 
 [[_index|..]]
 
@@ -59,21 +63,6 @@ this direction are Ramachandra's.
 
 Source: <https://resolver.sub.uni-goettingen.de/purl?PPN243919689_0288>.
 
-**Bears on.** [[../wiki/problems/primes/E1184/_index|#1184]], which asks
-whether $f(n,k)$, the number of $1\leq i\leq k$ with $P(n+i)>k$, is
-$(1-\rho(\alpha)+o(1))k$ when $n=k^{\alpha+o(1)}$ with $\alpha>1$:
-[[ramachandra_1976_grimm_s_problem_relating_factorisation_block/theorem_2|Theorem 2]]
-gives $f(n,k)\geq k-\pi(k)$ for $n\geq\exp(C(\log k)^2)$, a range where
-$\log n/\log k\geq C\log k$ is unbounded, so for large $k$ it does not reach
-the problem's range and says nothing about it there.
-[[../wiki/problems/integer_sequences/E0375/_index|#375]], which asks whether
-consecutive composites $n+1,\dots,n+k$ always have distinct primes
-$p_i\mid n+i$:
-[[ramachandra_1976_grimm_s_problem_relating_factorisation_block/theorem_1|Theorem 1]]
-proves $\omega((n+1)\dots(n+k))\geq k$, a consequence of a positive answer,
-for $k\leq\exp(c(\log n)^{1/2})$; it does not produce the primes $p_i$ and
-settles no case of the problem.
-
 **Results.**
 
 - [[ramachandra_1976_grimm_s_problem_relating_factorisation_block/theorem_1|Theorem 1]]
@@ -100,3 +89,21 @@ checked step by step. Nothing here is independently reviewed.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Technique context, not a consumed result. The cycle chapter
+([[../wiki/theory/g0_cycles/_index|G0]]) uses lower bounds for the linear form
+$n\log2-k\log3$:
+[[../wiki/theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116]] carries
+Rhin's measure through the Simons–de Weger ceiling, and the
+[[diophantine_linear_forms|linear-forms shelf]] holds the Baker-type bounds
+behind it. This paper applies the same Gelfond–Baker method to the
+factorisation of short blocks of integers, as
+[[tijdeman_1973_integers_many_small_prime_factors/_index|Tijdeman (1973)]]
+applies it to the gaps between integers composed of a fixed set of primes:
+Theorem 2 comes from Baker's three-logarithm bound and the authors'
+two-logarithm Theorem 4. Theorem 4 asks for a coefficient $\beta_1$ at most
+a power of $\log S_1$ and a second logarithm that is already small,
+hypotheses any use must match. Neither theorem bounds $|2^n-3^k|$ or a cycle,
+and no claim or lead cites the source.

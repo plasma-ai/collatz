@@ -57,7 +57,8 @@ Lemma 3.4 and display (3.6) of the paper (p. 225), and the argument of
 
 ## Bears on
 
-- [[../wiki/problems/unit_fractions/E0282/_index|Problem 282]]: shows that
-  for every $a>1$ the numerator of the greedy odd algorithm can rise in each
-  of its first two steps, for infinitely many odd denominators; it says
-  nothing about termination.
+An analogue for
+[[../wiki/problems/collatz/collatz_conjecture/_index|the Collatz conjecture]],
+as the
+[[pihko_2001_remarks_greedy_odd_egyptian_fraction_algorithm/_index|source card]]
+states.

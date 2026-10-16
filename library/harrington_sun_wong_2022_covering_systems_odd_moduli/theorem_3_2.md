@@ -32,6 +32,15 @@ the theorem on p. 7 as: if $\tau_p\leq2$ for some prime $p\geq3$, then an odd
 covering of the integers exists, and $\tau_p$ requires the other moduli to
 exceed $1$.
 
+The converse is not claimed. The paper proves no bound $\tau_p\le2$; its best
+is
+[[harrington_sun_wong_2022_covering_systems_odd_moduli/corollary_5_2|Corollary 5.2]],
+$\tau_p\le p-1$ for $p\ge7$, and by
+[[balister_2021_erdos_selfridge_problem_square_free_moduli/theorem_1_1|Theorem 1.1 of Balister et al. (2021)]]
+$\tau_p\ge2$ for every odd prime $p$, since a cover using $p$ at most once
+would have distinct, odd, square-free moduli greater than $1$. So the
+hypothesis $\tau_p\le2$ amounts to $\tau_p=2$.
+
 **Source.** Joshua Harrington, Yewen Sun and Tony W. H. Wong, *Covering systems
 with odd moduli*, Discrete Mathematics **345** (2022), article 112936,
 doi:10.1016/j.disc.2022.112936: the notation on pp. 1-2, Theorem 3.2 on p. 5,
@@ -65,13 +74,7 @@ and Marotta.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: by the
-  theorem, the bound $\tau_p\le2$ for one odd prime $p$ would give a distinct
-  odd covering, which Problem 7 asks about; the converse is not claimed. The
-  paper proves no such bound; its best is
-  [[harrington_sun_wong_2022_covering_systems_odd_moduli/corollary_5_2|Corollary 5.2]],
-  $\tau_p\le p-1$ for $p\ge7$, and by
-  [[balister_2021_erdos_selfridge_problem_square_free_moduli/theorem_1_1|Theorem 1.1 of Balister et al. (2021)]]
-  $\tau_p\ge2$ for every odd prime $p$, since a cover using $p$ at most once
-  would have distinct, odd, square-free moduli greater than $1$. So the
-  hypothesis $\tau_p\le2$ amounts to $\tau_p=2$.
+- [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's nonlift_congruence_cover route]]:
+  a possible technique source for its congruence covers, not consumed; the
+  [[harrington_sun_wong_2022_covering_systems_odd_moduli/_index|source card]]
+  states the fit.

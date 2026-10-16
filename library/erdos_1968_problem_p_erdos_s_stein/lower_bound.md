@@ -101,7 +101,3 @@ factor. The empty smaller-prime list is handled explicitly above.
 
 **Use.** This is the lower half of
 [[erdos_1968_problem_p_erdos_s_stein/theorem_1|Theorem 1]].
-The larger-modulus count concerns
-[[../wiki/problems/covering_systems/E0202/_index|Problem 202]] and supplies historical
-construction information relevant to
-[[../wiki/problems/covering_systems/E1190/_index|Problem 1190]].

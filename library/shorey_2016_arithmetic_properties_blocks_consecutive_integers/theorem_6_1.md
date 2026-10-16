@@ -55,4 +55,7 @@ read is named on the
 
 ## Bears on
 
-No Erdős problem is linked to this result in the corpus.
+- [[../wiki/theory/g0_cycles/_index|The g0_cycles area's divisor-lattice wall]]:
+  context only, as the
+  [[shorey_2016_arithmetic_properties_blocks_consecutive_integers/_index|source card]]
+  explains.

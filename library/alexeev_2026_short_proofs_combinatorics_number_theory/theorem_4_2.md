@@ -52,14 +52,5 @@ None in the paper; see the attribution under Source.
 ## Dependencies
 
 Corollary 3 of Banks, Freiberg and Turnage-Butterbaugh (2015), which has no
-library card; the work of Maynard
-([[primes/maynard_2015_small_gaps_between_primes/_index|maynard_2015_small_gaps_between_primes]])
-and Tao.
-
-## Bears on
-
-- [[../wiki/problems/discrepancy/E0997/_index|Problem 997]]: the input to
-  [[alexeev_2026_short_proofs_combinatorics_number_theory/theorem_4_1|Theorem 4.1]],
-  which answers the problem. As the problem page records, the erdosproblems.com
-  Lean formalization takes the Banks--Freiberg--Turnage-Butterbaugh theorem as
-  an axiom.
+library card; the work of Maynard (Maynard (2015), *Small gaps between
+primes*, which has no library card) and Tao.

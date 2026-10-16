@@ -1,15 +1,20 @@
 ---
 name: erdos_1973_remark_polynomials_transfinite_diameter
+title: "Erdős–Netanyahu (1973): A remark on polynomials and the transfinite diameter"
 desc: |
-  Shows the sublevel set where a monic polynomial has modulus below one
-  contains a disc of radius depending only on the transfinite diameter, when
-  the zeros lie in a connected compact set of transfinite diameter below one.
+  When all zeros of a monic polynomial lie in a bounded, closed, connected
+  set of transfinite diameter 1 - c < 1, the set where its modulus is below
+  one contains a disc of radius depending only on c, not on the degree.
+  Capacity context for the walled adelic-capacity entry on the cycle side
+  and for the integer-transfinite-diameter method behind log 2 / log 3 measures.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T17:41:31Z
 ---
 
-# erdos_1973_remark_polynomials_transfinite_diameter
+# Erdős–Netanyahu (1973): A remark on polynomials and the transfinite diameter
 
 [[_index|..]]
 
@@ -62,22 +67,26 @@ remarks);
 [[erdos_1973_remark_polynomials_transfinite_diameter/lemma_p23|Lemma, pp. 23--24]]
 (a monic polynomial of degree $m(c)$ below $\tfrac12$ on $D$).
 
-**Bears on.**
-
-- [[../wiki/problems/analysis/E1040/_index|E1040]]: the problem page cites
-  the paper as [ErNe73]. For bounded, closed, connected sets of transfinite
-  diameter $1-c$ with $0<c<1$ the theorem puts a disc of radius $\rho(c)$,
-  depending only on $c$, inside every sublevel set $\{z:|f(z)|<1\}$, and the
-  paper notes the resulting lower bound, depending only on $c$, for the area
-  of the closed set $\{z:|f(z)|\le1\}$ (p. 25). For transfinite diameter $1$
-  it only suggests that this area can be made arbitrarily small for large
-  $n$, records that Erdős, Herzog and Piranian proved this for the unit
-  circle and the interval $(-2,+2)$, and calls the general case open.
-- [[../wiki/problems/analysis/E1042/_index|E1042]]: the p. 25 remark on the
-  number of components of the closed set $\{z:|f(z)|\le1\}$ records the
-  unit-circle maximum $n-1$ from Erdős, Herzog and Piranian and states
-  without proof that for zeros in the interval $(-2,+2)$ the set $E(f)$ can
-  have $n$ components; it proves nothing on the problem.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The cycle side's walled
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/recorded_ideation_kills_corner/_index|adelic-capacity entry]]
+weighs the energy of a cycle cell's candidates against the window's
+transfinite diameter, and the log 2 / log 3 measures the corpus uses come
+from integer polynomials of small norm: Rhin's polynomial optimization is
+linearized through integer transfinite diameters, as
+[[zudilin_2004_arxiv_rhin/_index|Zudilin's essay]] (section 3.2) explains,
+and [[wu_2003_linear_independence_logs/_index|Wu (2003)]] works with such
+polynomials on intervals. This paper belongs to the same capacity toolbox:
+for a connected compact set of transfinite diameter $1-c<1$ it gives a monic
+polynomial of degree $m(c)$ below $\tfrac12$ on the set, and a disc of radius
+$\rho(c)$ inside the sublevel set $|f|<1$ of every monic $f$ with all zeros
+in the set, whatever its degree. It is context and a possible technique, not
+a consumed result. Its polynomials are monic with complex coefficients, not
+integer ones; its bounds are existence statements with no numerical value of
+$m(c)$ or $\rho(c)$; and it neither meets the walled entry's reopening
+condition, which asks for integrality inside the deciding inequality, nor
+sharpens any measure the corpus uses.

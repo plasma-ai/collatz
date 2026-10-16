@@ -1,15 +1,20 @@
 ---
 name: besicovitch_1935_density_certain_sequences_integers
-title: "On the density of certain sequences of integers"
+title: "Besicovitch (1935): On the density of certain sequences of integers"
 desc: |
   Builds a primitive set whose set of multiples has no natural density, using
-  sparse divisor windows and a gliding sequence of dyadic blocks.
+  sparse divisor windows and a gliding sequence of dyadic blocks; a caution
+  that logarithmic and natural density differ, for the positive-density
+  convergence frontier, where Tao's theorem holds in logarithmic density and
+  Mazur's results in natural density.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T02:00:29Z
 updated: 2026-10-08T15:50:52Z
 ---
 
-# On the density of certain sequences of integers
+# Besicovitch (1935): On the density of certain sequences of integers
 
 [[_index|..]]
 
@@ -118,11 +123,10 @@ statement. Thus $G$ refutes the proposed
 zero-density consequence of primitivity, while its multiple closure $H$
 refutes natural-density existence for arbitrary sets of multiples.
 
-For [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]], take the forbidden class
-$0\pmod g$ for each $g\in G$. The excluded set is exactly $H=M(G)$ and the
-survivor set is $\mathbb N\setminus H$, so Besicovitch supplies a clean model
-of how gliding blocks can make ordinary densities oscillate. It is not a
-near-counterexample to E0025, which asks for *logarithmic* density. The later
+Take the class $0\pmod g$ for each $g\in G$. The union of these classes is
+exactly $H=M(G)$ and the integers in none of them form $\mathbb N\setminus H$,
+so Besicovitch supplies a clean model of how gliding blocks can make ordinary
+densities oscillate. The later
 [[davenport_1936_sequences_positive_integers/_index|Davenport--Erdős
 theorem]] says that every set of multiples has a logarithmic density (indeed
 equal to its lower natural density), so both $H$ and its complement have
@@ -133,20 +137,6 @@ construction against the page images of printed pp. 339--340. The scan read
 ends with the definition of $H$ on p. 340, so the density conclusions given
 above for p. 341 were not checked against it; no full proof verification was
 undertaken.
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0025/_index|#25]]: with
-the members of $G$ as moduli and residue class $0$ for each, the problem's set
-$A$ is $\mathbb N\setminus H$, which has no natural density; the problem asks
-about logarithmic density, which the construction does not address and which
-this $A$ has by the Davenport--Erdős theorem.
-[[../wiki/problems/divisors/E0143/_index|#143]]: $G$ is a primitive set, so it
-satisfies the problem's hypothesis, and it has positive upper density, so the
-hypothesis does not force natural density zero; the construction does not
-address the series or the logarithmic density the problem asks about.
-[[../wiki/problems/divisors/E0446/_index|#446]]: Theorem 1 gives
-$\liminf_n\delta(n)=0$ for the problem's $\delta(n)$, since
-$\delta(2^i)\leq e_i$; it gives neither $\delta(n)\to0$ nor the growth rate
-the problem asks for.
 
 **Results.**
 [[besicovitch_1935_density_certain_sequences_integers/theorem_1|Theorem 1]]
@@ -165,3 +155,24 @@ summarized on its page.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, a caution about densities and not a consumed
+result. The
+[[../wiki/research/frontiers|frontier map's section on positive-density convergence]]
+works in natural density:
+[[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]
+gives a set of positive lower natural density reaching 1, and
+[[mazur_2026_natural_density_log_time/_index|Mazur's natural-density paper]]
+gives natural density one for descent below any threshold tending to infinity,
+strengthening
+[[tao_2019_almost_all_orbits/_index|Tao's almost-bounded-values theorem]] from
+logarithmic to natural density. Besicovitch's set of multiples $H$ has lower
+natural density below $\varepsilon$ and upper natural density at least $1/2$
+(derived above from the construction), while by the Davenport--Erdős theorem
+it has a logarithmic density; so even a set as structured as a set of
+multiples can have a logarithmic density and no natural density, and a
+statement in logarithmic density does not by itself give one in natural
+density. The source says nothing about Collatz orbits, and no claim or lead
+cites it.

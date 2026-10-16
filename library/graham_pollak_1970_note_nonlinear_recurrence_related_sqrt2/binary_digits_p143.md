@@ -6,8 +6,7 @@ desc: |
   1, a_{n+1} = [sqrt(2 a_n (a_n + 1))], equivalently a_{n+1} = [√2 (a_n +
   1/2)], the difference a_{2n+1} − 2a_{2n−1} is the n-th digit in the binary
   expansion of √2; announced on p. 143 and derived on p. 145 from the closed
-  form a_n = [2^{(n-1)/2} + 2^{(n-2)/2}]. The statement of Problem 482's
-  first paragraph, recorded first-hand from the note.
+  form a_n = [2^{(n-1)/2} + 2^{(n-2)/2}].
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T01:29:58Z
 ---
@@ -20,8 +19,7 @@ Let $a_1=1$ and $a_{n+1}=[\sqrt{2a_n(a_n+1)}]$ for $n\ge1$, where
 $[\,\cdot\,]$ is the greatest integer function; the sequence begins
 $1,2,3,4,6,9,13,19,27,38,54,77,109$ (table, p. 143). Because no integer
 square lies strictly between $2a^2+2a$ and $2(a+1/2)^2$, the same sequence
-satisfies $a_{n+1}=[\sqrt2(a_n+1/2)]$ (p. 144), which is the form the
-problem page prints.
+satisfies $a_{n+1}=[\sqrt2(a_n+1/2)]$ (p. 144).
 
 **Result** (announced p. 143, established p. 145). For every $n\ge1$,
 $a_{2n+1}-2a_{2n-1}$ is the $n$th digit in the binary expansion of
@@ -64,10 +62,11 @@ the closed form $a_n=[\tau(2^{(n-1)/2}+2^{(n-2)/2})]$, at $m=1$.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0482/_index|Problem 482]]: the identity stated in the
-  problem's first paragraph, which erdosproblems.com attributes to Graham and
-  Pollak [GrPo70]; the problem prints the recurrence in the shifted form
-  $\lfloor\sqrt2(a_n+1/2)\rfloor$ that p. 144 shows equal to the original.
-  Stoll's 2006 paper restates the identity as its
-  [[stoll_2006_problem_erdos_graham_concerning_digits/fact_1|Fact 1]]
-  and recovers it from its Theorem 3.3.
+Context only, not a consumed result: the
+[[graham_pollak_1970_note_nonlinear_recurrence_related_sqrt2/_index|source digest]]
+ties the note's digit-generating recurrence to the digit words of the
+$(3/2)^n$ orbits in [[mahler_1968_powers_three_halves/_index|Mahler]] and
+[[stephan_2026_steering_word_complexity/_index|Stephan]].
+Stoll's 2006 paper restates the identity as its
+[[stoll_2006_problem_erdos_graham_concerning_digits/fact_1|Fact 1]] and
+recovers it from its Theorem 3.3.

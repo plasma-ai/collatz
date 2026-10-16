@@ -57,12 +57,3 @@ p. 8. Labels and pages are those of the arXiv v3 edition identified on the
 **Read depth.** Claims checked: the normalization (p. 7) and Definition 2.2
 with its motivation (p. 8) were read on the page images. Nothing here is
 independently reviewed.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: the
-  source card uses this definition, summed over the places outside
-  $S_i=\{\infty\}\cup\{p<i\}$, to rewrite the problem's assertion for
-  $\binom Ni,\binom Nj$ as the positivity of the part of their gcd supported
-  on primes $p\ge i$. That rewriting is the corpus's; the paper does not
-  mention the problem, and the rewriting proves nothing about it.

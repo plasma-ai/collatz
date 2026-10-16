@@ -55,8 +55,5 @@ supplies (as on the
 of the 1958 card). So $\sum p_n/n!$ is irrational: a reproof of the case
 $k=1$ of Erdős 1958, with the same external input. For $b_n=p_n^k$, $k\ge2$,
 the hypothesis $b_n/(a_{n-1}a_n)\to0$ of Theorem 2.1 fails, so the
-corollary says nothing about the higher powers.
-
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]] (context: reproof of
-the $k=1$ theorem cited on the problem page; nothing on $\sum p_n/2^n$,
-where $a_n=2$ violates the hypothesis (2.2) of Theorem 2.1).
+corollary says nothing about the higher powers, nor about $\sum p_n/2^n$,
+where $a_n=2$ violates the hypothesis (2.2) of Theorem 2.1.

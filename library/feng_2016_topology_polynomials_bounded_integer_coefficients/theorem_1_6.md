@@ -55,9 +55,13 @@ and Lemma 2.1 (p. 6) of the paper.
 
 ## Bears on
 
-No Erdős problem directly. The theorem is the step from which
+Context only, for the Pisot numbers as exceptional bases beside the held
+Bernoulli-convolution and fractional-parts sources and
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]];
+the
+[[feng_2016_topology_polynomials_bounded_integer_coefficients/_index|source digest]]
+states the tie. The theorem is the step from which
 [[feng_2016_topology_polynomials_bounded_integer_coefficients/theorem_1_2|Theorem 1.2]],
 and through it
 [[feng_2016_topology_polynomials_bounded_integer_coefficients/theorem_1_4|Theorem 1.4]],
-is derived; Theorem 1.4 bears on
-[[../wiki/problems/number_theory/E1096/_index|Problem 1096]].
+is derived.

@@ -1,14 +1,20 @@
 ---
 name: pomerance_2015_divisors_middle_binomial_coefficient
+title: "Pomerance (2015): Divisors of the middle binomial coefficient"
 desc: |
-  Shows n+k divides the central binomial coefficient for almost all n when k
-  is positive, and studies the shifted divisibility densities.
+  Through Kummer's theorem on base-p carries: n+k divides C(2n,n) for almost
+  all n when k > 0, n-k divides it for infinitely many n but on a set of upper
+  density below 1/3, and at most p x^theta_p of the n <= x double without a
+  base-p carry. Context and a possible technique for L541's Kummer carry
+  ledger and digit-restricted counts; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T16:16:06Z
 ---
 
-# pomerance_2015_divisors_middle_binomial_coefficient
+# Pomerance (2015): Divisors of the middle binomial coefficient
 
 [[_index|..]]
 
@@ -63,14 +69,10 @@ v_p(C(2n,n)) is small, rather than combinatorial identities. Along the way the
 paper discusses Graham's prize problem on whether infinitely many n have C(2n,n)
 coprime to 105, using Kummer's theorem on carries to show that small primes
 usually divide C(2n,n) and exhibiting the digit-restriction heuristic behind the
-problem. This bears on problem 376 (are there infinitely many n with C(2n,n)
-coprime to 105?) through the discussion of Graham's problem, Lemma 1 and the
-independence heuristic, which predicts infinitely many such n but does not prove
-it. It bears on problem 396 through Theorem 3, which gives, for each k >= 0,
-infinitely many n with the single factor n-k dividing C(2n,n), and through the
-remark after the proof of Theorem 2 (p. 641, without details) that the product
-(n+1)(n+2)...(n+k) divides C(2n,n) for a set of n of density 1; the problem
-asks for the whole product n(n-1)...(n-k) to divide it.
+problem. The independence heuristic built on Lemma 1 predicts infinitely many
+such n but does not prove it; the paper lists the examples n = 1, 10 and 756.
+A remark after the proof of Theorem 2 (p. 641, without details) states that
+the product (n+1)(n+2)...(n+k) divides C(2n,n) for a set of n of density 1.
 
 Source: <https://math.dartmouth.edu/~carlp/>.
 
@@ -79,21 +81,6 @@ clause by clause on the printed pages. The proofs of Theorem 1, Lemma 1 and the
 density half of Theorem 3 were read clause by clause; the proof of Theorem 2
 was read but its estimates were not checked step by step; the infinitude half
 of Theorem 3 leaves its details to the reader, and Theorem 4 is only sketched.
-
-**Bears on.** [[../wiki/problems/factorials_binomials/E0376/_index|#376]]:
-Lemma 1 bounds, for each odd prime p, the number of n <= x with p not dividing
-C(2n,n) by p x^theta_p; the independence heuristic the paper builds on it for
-p = 3, 5, 7 predicts infinitely many n with C(2n,n) coprime to 105, but the
-paper only lists the examples n = 1, 10 and 756, proves no infinitude, and does
-not settle the problem.
-
-[[../wiki/problems/factorials_binomials/E0396/_index|#396]]: Theorem 3 gives,
-for each k >= 0, infinitely many n with n-k dividing C(2n,n), and the remark
-after Theorem 2 concerns the factors n+1, ..., n+k above n; for k = 0 the
-product is just n, and Theorem 3 with k = 0 answers that instance (which n = 1
-already answers trivially); for k >= 1 neither result gives an n for which all
-of n, n-1, ..., n-k divide C(2n,n), so the paper settles no instance with
-k >= 1.
 
 **Results.**
 
@@ -115,3 +102,28 @@ proof step of Theorem 2, stated on its page.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result.
+[[../wiki/theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]]
+proves an exact Kummer carry ledger for the odd points x_i of the Syracuse
+map, s_2(x_{i+1}) = 2 s_2(x_i) + 1 - t_i - c_i with c_i the binary carries of
+the addition 2x_i + (x_i + 1), and records the occupancy exponent
+log_2(phi) < 1 of the binary language with no 00. This paper runs the same
+two instruments for C(2n,n) in odd prime bases: Kummer's theorem, which it
+derives from Legendre's formula (p. 637), counts v_p(C(2n,n)) as the carries
+of the base-p addition n + n;
+[[pomerance_2015_divisors_middle_binomial_coefficient/lemma_1|Lemma 1]]
+bounds the carry-free n <= x, those whose base-p digits all lie in
+{0, ..., (p-1)/2}, by p x^theta_p with exponent theta_p < 1; and Lemma 2, on
+the [[pomerance_2015_divisors_middle_binomial_coefficient/theorem_2|Theorem 2]]
+page, bounds the n <= x with few carries. Its heuristic for C(2n,n) coprime to
+105 treats the digit restrictions in the bases 3, 5 and 7 as independent and
+proves nothing about them jointly. Restricted-digit counts of this kind are
+what
+[[lagarias_2009_ternary_expansions_powers_2/_index|Lagarias's card on ternary expansions of powers of 2]]
+offers as quantitative tests for a carry model. The paper's carries are those
+of n + n in one fixed base, not of 2x + (x + 1) along an orbit, and nothing in
+it bounds L541's open Cesàro split or identifies its saturation language; no
+claim or lead cites the source.

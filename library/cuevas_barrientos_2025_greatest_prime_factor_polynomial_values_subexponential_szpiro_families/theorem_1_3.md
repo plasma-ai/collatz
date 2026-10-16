@@ -68,13 +68,9 @@ of the paper, and through it
 [[cuevas_barrientos_2025_greatest_prime_factor_polynomial_values_subexponential_szpiro_families/theorem_1_4|Theorem 1.4]];
 Tate's algorithm (reference [20]) for the reduction types.
 
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0976/_index|#976]]:
-for an irreducible $f$ in the theorem's families (every irreducible
-quadratic, and each irreducible cubic $(ax+b)^3+c$), $f(n)$ is one of the
-factors of $\prod_{m\le n}f(m)$, so $F_f(n)\ge P(f(n))$ and the theorem
-gives $F_f(n)\gg_f(\log_2^*n)^2/\log_3^*n$ (a filing derivation). This is
-far below either power scale $n^{1+c}$ or $n^d$ that the problem asks
-about, and the theorem says nothing about other polynomials.
+**Bears on.**
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider/_index|The abc_strip_collapse_rider lead]]:
+indirect context only, as the source card states; no statement transfers.
 
 **Living verification.** Needs review. The arXiv v3 PDF named above was
 read on pp. 1--3 and 7--8 for this record. The statement comparison covers

@@ -232,5 +232,3 @@ missing allocation just described.
 [[nielsen_2009_covering_system_smallest_modulus_40/prime_17_template|17]],
 [[nielsen_2009_covering_system_smallest_modulus_40/prime_19_template|19]], and
 [[nielsen_2009_covering_system_smallest_modulus_40/prime_23_template|23]].
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

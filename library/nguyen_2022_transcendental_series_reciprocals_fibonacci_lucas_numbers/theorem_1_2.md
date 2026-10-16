@@ -60,14 +60,3 @@ Theorem 1.3 holds (an observation of this page).
 
 [[nguyen_2022_transcendental_series_reciprocals_fibonacci_lucas_numbers/theorem_1_3|Theorem 1.3]]
 of the same paper.
-
-## Bears on
-
-- [[../wiki/problems/irrationality/E0267/_index|Problem 267]]: the problem
-  asks whether $\sum_k1/F_{n_k}$ must be irrational whenever
-  $n_{k+1}/n_k\ge c>1$. Taking $f_k=F_{n_k}$ for every $k$, Theorem 1.2
-  gives transcendence, hence irrationality, when the constant $c$ exceeds
-  $2$. It says nothing when the ratios are bounded below only by a constant
-  $c\le2$. The paper notes on p. 2 that irrationality in its range already
-  follows from $F_{n_1}\cdots F_{n_N}=o(F_{n_{N+1}})$; its new conclusion
-  is transcendence.

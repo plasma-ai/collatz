@@ -66,14 +66,3 @@ $(m+1)\cdots(m+t)$, at most $(m+t)2^t$ up to a factor $1/\log2$
 Stirling's formula, Legendre's formula for the power of a prime dividing
 $n!$, and the bound $p_{r+1}<\tfrac54p_r$ for $p_r>29$; all standard and
 not linked here.
-
-## Bears on
-
-- [[../wiki/problems/diophantine_problems/E0388/_index|Problem 388]]: the
-  problem's equation, two products of $k_1$ and $k_2$ consecutive integers
-  with $k_1,k_2>3$ and $m_1+k_1\le m_2$, is the paper's display (8) on
-  p. 28. If $m_1=0$ is admitted, which the problem's statement does not
-  settle, (30) with $m\ge n$ and $t>3$ is its instance $m_1=0$, $k_1=n$,
-  $m_2=m$, $k_2=t$, and Theorem 3 excludes such solutions with
-  $m<(2-\varepsilon)^n$ for $n>n_0(\varepsilon)$. It says nothing about
-  $m_1\ge1$ and settles nothing about the problem.

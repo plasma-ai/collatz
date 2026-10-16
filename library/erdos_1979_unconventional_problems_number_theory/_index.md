@@ -1,15 +1,20 @@
 ---
 name: erdos_1979_unconventional_problems_number_theory
+title: "Erdős (1979): Some unconventional problems in number theory"
 desc: |
-  Proves that the product-of-exponents function d_0 has infinitely many
-  barriers, a set of positive density, and poses problems on iterated arithmetic
-  functions and sieves.
+  Erdős's 1979 problem paper: the product-of-exponents function d_0 has a set
+  of barriers of positive density, a prime-factor theorem for binomial
+  coefficients, and problems on iterated sigma, consecutive integers and
+  covering [1, n] by one residue class per prime. Context for residue-class
+  systems (class transpositions) and arithmetic-map iteration.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T01:29:58Z
 ---
 
-# erdos_1979_unconventional_problems_number_theory
+# Erdős (1979): Some unconventional problems in number theory
 
 [[_index|..]]
 
@@ -56,77 +61,32 @@ small primes, completed in the closing section, which also asserts without proof
 and ends with the problem of the densities of the sets S_i of m for which n +
 d_0(n) = m has exactly i solutions, adding that Erdos cannot settle the
 analogous questions for n + v(n), n + d(n), n + Phi(n) or n + sigma(n). A second
-group of results concerns prime factors of binomial coefficients: Theorem 2
-(p. 75) writes binomial(n,k) = u w pi, the parts whose prime factors lie in [2,
-k], (k, n - k + 1) and [n - k + 1, n]; it proves (pp. 75-76) that, apart from
+group of results concerns prime factors of binomial coefficients: Theorem 2 (p.
+75) writes binomial(n,k) = u w pi, the parts whose prime factors lie in [2, k],
+(k, n - k + 1) and [n - k + 1, n]; it proves (pp. 75-76) that, apart from
 finitely many cases, w > 1 for 4 <= k < Q, Q the largest prime not exceeding
 n/2, and states that w > max(u, pi) for n > Ck with C sufficiently large,
-suppressing that proof as similar. On #412 the paper is the source for van
-Wijngaarden's question, put to Erdos in the early 1950s, of whether the iterated
-sigma orbits sigma_k(m) and sigma_l(n) of two distinct integers must eventually
-meet; Erdos reports Selfridge's computer experiments and their belief that the
-answer is negative, and says such conjectures are usually hopeless - no proof or
-certified disjoint pair is given. On #676 it asks whether every n > n_0 can be
-written n = u p^2 + v with u >= 1 and 0 <= v < p for some prime p, notes that
-the sieve of Eratosthenes gives this for almost all n while infinitely many
-exceptions seem likely, and then, writing n = u p^2 + v with 0 <= v < p^2 for
-each prime p <= sqrt(n), defines eps_n = min over p <= sqrt(n) of v/p (not the
-covering exponent eps_n of p. 79), saying that almost certainly lim sup eps_n =
-infinity (but eps_n -> 0 for almost all n) and that probably eps_n < n^eps for n
-> n_0(eps) and every eps > 0. On #688 it introduces, as a modification of the
-Brun function B(n), the quantity eps_n: the smallest number (the paper's word;
-the 1980 survey and erdosproblems.com say largest) such that residues b_p can be
+suppressing that proof as similar. The paper is the source for van Wijngaarden's
+question, put to Erdos in the early 1950s, of whether the iterated sigma orbits
+sigma_k(m) and sigma_l(n) of two distinct integers must eventually meet; Erdos
+reports Selfridge's computer experiments and their belief that the answer is
+negative, and says such conjectures are usually hopeless - no proof or certified
+disjoint pair is given. It also asks, in question (8) on p. 77, whether every
+n > n_0 can be written n = u p^2 + v with u >= 1 and 0 <= v < p for some prime
+p, notes that the sieve of Eratosthenes gives this for almost all n while
+infinitely many exceptions seem likely, and then, writing n = u p^2 + v with 0
+<= v < p^2 for each prime p <= sqrt(n), defines eps_n = min over p <= sqrt(n) of
+v/p (not the covering exponent eps_n of p. 79), saying that almost certainly lim
+sup eps_n = infinity (but eps_n -> 0 for almost all n) and that probably eps_n <
+n^eps for n > n_0(eps) and every eps > 0. Section 3 introduces, as a
+modification of the Brun function B(n), the quantity eps_n: the smallest number
+(the paper's word; the 1980 survey says largest) such that residues b_p can be
 chosen for every prime with n^{eps_n} < p <= n covering all positive x <= n; it
 asks whether eps_n -> 0 and states the lower bound eps_n > c log log log n/log
 log n with "I can prove" and no proof, and further asks for residues covering
-every x at least 2 (or at least r) times (#689).
+every x at least 2 (or at least r) times.
 
 Source: <https://users.renyi.hu/~p_erdos/1979-23.pdf>.
-
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0412/_index|#412]]:
-Section 1, printed p. 71 (PDF p. 1, page image), van Wijngaarden's question
-whether for distinct m and n there are k and l with sigma_k(m) = sigma_l(n),
-with the computer experiments of Selfridge and others and their belief that the
-conjecture is false.
-[[../wiki/problems/diophantine_problems/E0676/_index|#676]]: printed p. 77 (PDF
-p. 7, page image), question (8), whether every n > n_0 is u p^2 + v with u >= 1
-and 0 <= v < p for some prime p, true for almost all n by the sieve of
-Eratosthenes, with infinitely many exceptions thought likely, and the quantity
-eps_n = min over p <= sqrt(n) of v/p for n = u p^2 + v, 0 <= v < p^2.
-[[../wiki/problems/integer_sequences/E0688/_index|#688]]: Section 3, printed
-p. 79 (PDF p. 9, page image), the definition of eps_n, the question eps_n -> 0
-and the asserted bound eps_n > c log log log n/log log n.
-[[../wiki/problems/integer_sequences/E0687/_index|#687]]: printed p. 79 (PDF p. 9, page
-image), the covering function B(n), the inverse of that problem's Y(x):
-Iwaniec's B(n) > c sqrt(n) as the best lower bound known, the wish
-B(n) > C n^{1/2} for every C, the expectation B(n) > n^{1-eps}, and
-Rankin's upper bound as printed; the erdosproblems.com header locator [Er79d, p.
-79]. [[../wiki/problems/integer_sequences/E0689/_index|#689]]: printed p. 79
-(PDF p. 9, page image), the closing question whether one residue class c_p mod p
-can be picked for each prime p <= n so that each x in [1, n] falls in two or
-more (or r or more) of the chosen classes; no qualification on n is printed.
-[[../wiki/problems/integer_sequences/E0929/_index|#929]]: printed p. 79 (PDF p. 9, page
-image), B(n) is that problem's S(n), the least prime cutoff whose residue
-classes cover [1, n]; "It is likely that B(n) > n^{1-eps}" is its displayed
-question and Iwaniec's B(n) > c sqrt(n) its best lower bound as attested
-here.
-[[../wiki/problems/integer_sequences/E0457/_index|#457]] and
-[[../wiki/problems/integer_sequences/E1181/_index|#1181]]: printed p. 78 (PDF
-p. 8, page image), the Erdos-Pomerance function q(n, k), the bound (10) q(n, k)
-< (1 + o(1)) k log n, Erdos's example (n the product of the primes between log n
-and (2 + o(1)) log n, which works only with the product taken from i = 0 or with
-n + 1 as that product) with q(n, [log n]) as large as (2 + o(1)) log n, and the
-questions whether q(n, [log n]) < (2 + eps) log n and whether
-q(n, [log n]) < (1 - eps)(log n)^2; the erdosproblems.com header locator [Er79d,
-p. 78]. [[../wiki/problems/integer_sequences/E0451/_index|#451]]: printed p. 78
-(PDF p. 8, page image), the smallest m_n >= n for which the product of m_n + i
-over 1 <= i <= n has no prime factor in (n, 2n), with the expectation m_n > n^k
-for every k and m_n < e^{eps n}; a shifted variant of that problem's n_k.
-[[../wiki/problems/integer_sequences/E0677/_index|#677]]: printed p. 78 (PDF p. 8, page
-image), the conjecture that [n+1, ..., n+k] and [m+1, ..., m+k] differ for
-m >= n + k, the question whether the products of n + i and of m + i over
-1 <= i <= k can have the same prime factors for k > 2 and m >= n + k except
-finitely often, and the ratio alpha(m, n, k).
 
 **Results.**
 
@@ -142,8 +102,8 @@ finitely often, and the ratio alpha(m, n, k).
   m, n there are k, l with sigma_k(m) = sigma_l(n); Erdos reports (p. 71) that
   Selfridge and others made computer experiments and believe the conjecture is
   false, and calls such a conjecture usually hopeless to prove or disprove.
-- Equation (8): Asks whether every n > n_0 has a prime p with n = u p^2 + v, u
-  >= 1, 0 <= v < p; true for almost all n by sieve, but infinitely many
+- Equation (8): Asks whether every n > n_0 has a prime p with n = u p^2 + v,
+  u >= 1, 0 <= v < p; true for almost all n by sieve, but infinitely many
   exceptions are expected.
 - [[erdos_1979_unconventional_problems_number_theory/display_10|Display (10)]]
   (p. 78): q(n, k) < (1 + o(1)) k log n for the least prime not dividing the
@@ -167,3 +127,21 @@ finitely often, and the ratio alpha(m, n, k).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only. The covering passages of
+[[erdos_1979_unconventional_problems_number_theory/section_3|Section 3]] (the
+Brun function B(n), the truncated exponent eps_n and the r-fold question) ask
+how residue classes, one modulo each prime in a range, can cover [1, n]. The
+class transpositions of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+act on partitions of Z into residue classes, and part (a) of that problem asks
+whether an element permutes such a partition; the paper is background on
+residue-class systems, with no result on partitions, permutations or class
+transpositions. Theorem 1's barriers (n with m + d_0(m) <= n for all m < n)
+and van Wijngaarden's sigma-orbit question concern iterates of arithmetic
+maps, the kind of question
+[[../wiki/problems/collatz/collatz_conjecture/_index|the Collatz conjecture]]
+asks of the 3x+1 map; nothing in the paper concerns that map, and no claim
+consumes it.

@@ -96,8 +96,7 @@ level.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0788/_index|Problem 788]]:
-  indirectly only. The theorem is the key input to
-  [[alon_2025_random_cayley_graphs_random_sumsets/theorem_4|Theorem 4]],
-  which erdosproblems.com's reduction for the problem uses; the paper does not
-  mention the problem.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/merge_renorm_gap_functional/_index|The merge-renormalization gap-functional lead]]:
+  context and a possible technique only, as the
+  [[alon_2025_random_cayley_graphs_random_sumsets/_index|source card]]
+  says.

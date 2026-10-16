@@ -1,14 +1,20 @@
 ---
 name: filaseta_2007_sieving_large_integers_covering_systems_congruences
+title: "Filaseta–Ford–Konyagin–Pomerance–Yu (2007): Sieving by large integers and covering systems of congruences"
 desc: |
-  Proves the Erdős-Selfridge and Erdős-Graham conjectures on covering systems
-  with large moduli, bounding reciprocal sums and uncovered density.
+  Lower bounds for the density a finite system of residue classes with large
+  moduli leaves uncovered, proving the Erdős-Selfridge and Erdős-Graham
+  conjectures, and exact coverings by large squarefree moduli of moderate
+  multiplicity. Structure theory for the residue-class partitions of Z that
+  the Kourovka 21.74 question about CT(Z) concerns.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T14:17:40Z
 ---
 
-# filaseta_2007_sieving_large_integers_covering_systems_congruences
+# Filaseta–Ford–Konyagin–Pomerance–Yu (2007): Sieving by large integers and covering systems of congruences
 
 [[_index|..]]
 
@@ -89,18 +95,9 @@ with distinct moduli in (N,KN] the uncovered density can fall well below 1/K
 once K is large compared with N; and Theorem 7 shows that for distinct moduli
 δ(C) is close to α(C) for most choices of residues. All of these are
 statements about densities over Z: none of them locates an uncovered integer
-in a finite interval, which is why the paper is only context for Problem 688
-(see Bears on below).
+in a finite interval.
 
-## Finite sieve input for Problem 25
-
-For [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]], every fixed truncation is,
-apart from its finite delayed prefix, the residual set of a finite residue
-system. More specifically, Chojecki's Proposition 4.2 turns each first-kill set
-into a translate-dilate of a finite quotient sieve: its moduli are
-$q_{ij}=n_j/(n_i,n_j)$, with one forbidden class for every compatible earlier
-index $j$. Thus this paper supplies finite local estimates that can be tested on
-those quotient systems.
+## Finite estimates
 
 The exact finite estimates and their hypotheses are as follows.
 
@@ -159,35 +156,11 @@ The exact finite estimates and their hypotheses are as follows.
 - Section 5, Theorem 5, constructs exact coverings by squarefree moduli above
   $N$ with multiplicity at most
   $\exp(\sqrt{\log N\log\log N})$. It marks the scale at which Theorem 2's
-  bounded-multiplicity protection can fail, but it is not itself a Problem 25
-  construction because Problem 25 has strictly increasing, hence distinct,
-  moduli.
+  bounded-multiplicity protection can fail.
 
-The most direct transfer opportunity is to apply Lemma 2.1 or the Section 3
-smooth/rough decomposition to a fixed Chojecki quotient sieve. If some
-$q_{ij}=1$, that sieve is empty; otherwise one deletes duplicate identical
-forbidden classes and records the remaining multiplicity of each quotient
-modulus. Theorems A, 2, B, and 4 then give useful positivity or
-$\alpha$-comparison only when those quotient moduli satisfy their respective
-large-minimum, reciprocal-charge, window, and multiplicity hypotheses. The
-fibre decomposition in Lemmas 3.1-3.4 is also a plausible starting point for
-separating prime-power towers from a transverse part of the quotient sieve.
-
-The limitation is essential. All systems in this paper are finite and the
-conclusions concern their ordinary periodic density. Chojecki's Conjecture 5.1
-needs, uniformly for every cutoff $Y$, a harmonic asymptotic for each quotient
-sieve with error $O(d_i\log(2/d_i)+\tau_i)$ and the global condition
-$\sum_{n_i\leq X}\tau_i/n_i=o(\log X)$. None of the density estimates above
-controls that cutoff-uniform discrepancy or the global charge. In a divergent
-infinite delayed system, the relevant quotient moduli can be small, repeated,
-spread over arbitrarily large windows, and have unbounded reciprocal charge;
-moreover a positive bound for every finite truncation may decay to zero. The
-delays also accumulate at scale $X$, so one cannot replace the problem by one
-undelayed infinite union or pass from finite ordinary densities to the desired
-logarithmic-density limit. Theorem 6 further shows that even finite
-$\alpha$-comparison deteriorates once the modulus window is allowed to become
-large. Consequently these results provide local sieve machinery, not the
-missing uniform theorem for the divergent case of Problem 25.
+All systems in this paper are finite and the conclusions concern their
+ordinary periodic density. Theorem 6 shows that even finite $\alpha$-comparison
+deteriorates once the modulus window is allowed to become large.
 
 Source: <https://arxiv.org/abs/math/0507374v3>.
 
@@ -196,7 +169,7 @@ The copy read for this card is the arXiv preprint, version 3
 numbers above are that version's. The arXiv record carries no license field,
 so arXiv's assumed license applies, every other right reserved.
 
-**Read status (Problem 25 use): claims checked.** The hypotheses and statements
+**Read status: claims checked.** The hypotheses and statements
 listed above were checked on the page images of the version 3 PDF. No proof
 verification is recorded.
 
@@ -233,31 +206,30 @@ checked). Labels and pages are those of the arXiv version 3 named above.
   $\delta(C)-\alpha$ over residue choices is $\ll\alpha^2\log N/N^2$, for
   distinct moduli with least element $N\ge3$.
 
-**Bears on.**
-
-- [[../wiki/problems/covering_systems/E0002/_index|#2]]: Theorem A settles
-  the case of bounded reciprocal sum: for every $B$ there is $N_B$ such that
-  no covering system with distinct moduli all greater than $N_B$ has
-  reciprocal sum at most $B$. Theorem B adds that for fixed $K>1$ and large
-  $N$ no covering system has distinct moduli confined to $(N,KN]$. Neither
-  bounds the least modulus of a covering system in general.
-- [[../wiki/problems/covering_systems/E0027/_index|#27]]: Theorem B gives,
-  for fixed $K>1$, that every system with distinct moduli in $(N,KN]$ leaves
-  uncovered a density at least $(1+o(1))\prod_{N<n\leq KN}(1-1/n)$, a
-  quantity tending to $1/K$. The problem's claim page for this paper sets
-  out how that answers the question.
-- [[../wiki/problems/covering_systems/E0277/_index|#277]]: Theorem 1 gives
-  infinitely many $H$ with $\sigma(H)/H\to\infty$ whose divisors above $1$
-  are not the moduli of any covering system, a quantitative form of
-  Haight's theorem.
-- [[../wiki/problems/integer_sequences/E0025/_index|#25]]: the finite
-  estimates listed under "Finite sieve input for Problem 25" are candidate
-  local inputs for that problem's quotient sieves. No application is
-  recorded, and they do not supply the cutoff-uniform estimate the problem
-  needs.
-- [[../wiki/problems/integer_sequences/E0688/_index|#688]]: context only.
-  The paper's results are densities over $\mathbb Z$; they neither locate an
-  uncovered integer in $[1,n]$ nor bound $\epsilon_n$.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Question (a) of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+asks whether a given element of CT(Z), the group generated by the class
+transpositions of residue classes, permutes a nontrivial partition of
+$\mathbb Z$ into residue classes. A partition of $\mathbb Z$ into finitely many
+residue classes is an exact covering system, and this paper is structure theory
+for such systems:
+[[filaseta_2007_sieving_large_integers_covering_systems_congruences/theorem_5|Theorem 5]]
+builds exact coverings whose moduli are squarefree and all exceed $N$, each
+repeated at most $\exp(\sqrt{\log N\log\log N})$ times, close to the
+multiplicity $\exp(b\sqrt{\log N\log\log N})$, $b<1/2$, up to which
+[[filaseta_2007_sieving_large_integers_covering_systems_congruences/theorem_2|Theorem 2]]
+rules out coverings with all moduli above $N$ under its reciprocal-sum condition
+(4.1), and
+[[filaseta_2007_sieving_large_integers_covering_systems_congruences/theorem_b|Theorem B]]
+leaves positive density uncovered by distinct moduli confined to a short window
+$(N,KN]$. It is context for the partitions that question concerns, not a
+consumed result: the paper studies coverings of $\mathbb Z$ and their densities,
+not class transpositions, permutations or decidability, and its systems are
+finite, while
+[[kourovka_2026_notebook_unsolved_problems_group_theory/problem_21_74|the notebook's page for the problem]]
+records that the print does not say the partition in (a) is finite.

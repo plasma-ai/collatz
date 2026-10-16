@@ -65,12 +65,3 @@ sets suitable digits of the block to $1$ so that $x_{N+m}$ falls in the
 wanted class.
 The digit $\varepsilon_N(\alpha)$ before each block is free, which gives
 continuum many $\alpha$.
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0354/_index|Problem 354]]: the problem
-  assumes $\alpha/\beta$ irrational. Every pair the proof builds has
-  $\beta=2^n\alpha$, a rational ratio, so the theorem decides no case of the
-  problem; it shows only that for such ratios completeness can fail in the
-  stronger sense that no infinite arithmetic progression lies in the subset
-  sums.

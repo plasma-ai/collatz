@@ -104,5 +104,6 @@ pp. 725--744, doi:10.1109/FOCS.2019.00049; the edition read is named on the
 
 ## Bears on
 
-No Erdős problem: the paper names none, and this is a general convergence
-criterion for local search algorithms.
+- [[peres_schlag_2010_lacunary_sequences/theorem_1_1|Peres–Schlag's Theorem 1.1]]:
+  a possible technique for its local-lemma step, not a consumed result, as
+  the source card says.

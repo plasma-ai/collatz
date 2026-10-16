@@ -74,8 +74,7 @@ None outside the paper; the proof is elementary and self-contained.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0864/_index|Problem 864]]: background
-  only. Theorem 1 is proved for Sidon sets, and its key step uses that each
-  positive difference occurs at most once, which fails for the sets of
-  Problem 864, where one sum may be repeated. The paper gives no bound for
-  such sets, and the problem page does not cite it.
+Context for the window count $N(t)$ of
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|the theta-phase certificate lead on L526's corner window]],
+a possible technique rather than a consumed result, as the
+[[erdos_et_al_1995_sum_sets_sidon_sets_ii/_index|source card]] says.

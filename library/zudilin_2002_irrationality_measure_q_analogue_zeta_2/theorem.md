@@ -4,7 +4,7 @@ title: "Theorem: zeta_q(2) is irrational with measure at most 4.0787 for integer
 desc: |
   States that for q the reciprocal of an integer other than 0 and plus or
   minus 1 the number zeta_q(2) is irrational and its irrationality measure
-  is at most 4.07869374...; at 1/q = 2 this is the series of problem 250.
+  is at most 4.07869374...; at 1/q = 2 this is the sum of sigma(n)/2^n.
 created: 2026-09-17T07:45:00Z
 updated: 2026-10-08T15:17:24Z
 ---
@@ -45,8 +45,8 @@ $$
 =\sum_{n=1}^{\infty}\frac{\sigma(n)}{2^n},
 $$
 
-the number of Problem 250; so that number is irrational with irrationality
-measure at most $4.07869374\ldots$.
+so that number is irrational with irrationality measure at most
+$4.07869374\ldots$.
 
 ## Proof pointer
 
@@ -65,7 +65,9 @@ publication (Zbl 1044.11067). The paper itself records (p. 1151) that the
 irrationality was established by Duverney and the transcendence by
 Nesterenko before it.
 
-**Bears on.** [[../wiki/problems/irrationality/E0250/_index|#250]]: at $p=2$ the theorem
-proves the problem's number irrational, with irrationality measure at most
+**Bears on.** Context only, as a q-series irrationality measure beside
+[[zudilin_2005_tschakaloff_irrationality/_index|Zudilin's (2005) Tschakaloff note]];
+the source card states the tie. At $p=2$ the theorem proves
+$\sum_{n\ge1}\sigma(n)/2^n$ irrational, with irrationality measure at most
 $4.07869374\ldots$; the paper (p. 1151) credits the irrationality to Duverney
 before it.

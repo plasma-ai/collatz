@@ -66,11 +66,3 @@ arXiv version, named on the
 [[heier_levin_2025_schmidt_nochka_theorem_closed_subschemes_subgeneral_position/_index|source card]].
 It is used in the proof of
 [[heier_levin_2025_schmidt_nochka_theorem_closed_subschemes_subgeneral_position/theorem_1_2|Theorem 1.2]].
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: the
-  lemma is an inequality about real sequences and says nothing about primes or
-  binomial coefficients; no case of the problem follows from it. The source
-  card's section on the problem notes it only as a device for combining
-  ordered nonnegative quantities.

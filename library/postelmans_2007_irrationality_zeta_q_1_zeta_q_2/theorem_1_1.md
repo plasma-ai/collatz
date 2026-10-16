@@ -82,8 +82,6 @@ section 3.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0257/_index|#257]]: at $p=2$,
-  $\zeta_{1/2}(1)=\sum_{n\ge1}1/(2^n-1)$ is the problem's sum for
-  $A=\mathbb N$, so the theorem with Lemma 1.1 gives another proof of the
-  irrationality in that one case; it says nothing about other infinite sets
-  $A$.
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|L527's q-difference window lead]]:
+  context only, an integer-base Archimedean q-series result; the source card
+  states the tie.

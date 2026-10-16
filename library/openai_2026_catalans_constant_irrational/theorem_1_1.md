@@ -134,5 +134,7 @@ announcing the same theorem is cited and explicitly not used.
 
 ## Bears on
 
-The manuscript names no Erdős problem, and no problem page is identified as
-using this result.
+- [[../wiki/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|The 2-adic Tschakaloff transposition]]
+  and [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]:
+  a possible technique only, as
+  [[openai_2026_catalans_constant_irrational/_index|the card]] says.

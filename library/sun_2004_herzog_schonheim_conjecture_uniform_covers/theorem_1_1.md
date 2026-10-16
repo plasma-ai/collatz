@@ -79,12 +79,7 @@ solvable alternative is the same hypothesis in both theorems.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: a
-  partition of $G$ into $k>1$ left cosets is a nontrivial uniform cover of
-  multiplicity one. Under either hypothesis above, two of its subgroups have
-  equal index, which for a finite group means two cosets of equal size. Every
-  subgroup of an abelian or nilpotent group is subnormal, so these groups
-  have no partition into more than one coset with pairwise different
-  indices.
-  The theorem says nothing about partitions that use a nonsubnormal subgroup
-  outside the solvable alternative, and the problem stays open there.
+No corpus page consumes this result; the card's Bears on section gives its
+context for
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka
+21.74]].

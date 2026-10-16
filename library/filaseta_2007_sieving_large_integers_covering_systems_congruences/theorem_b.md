@@ -67,17 +67,3 @@ stated range, since a set in a shorter window lies in the longer one.
 
 [[filaseta_2007_sieving_large_integers_covering_systems_congruences/theorem_4|Theorem 4]],
 through [[filaseta_2007_sieving_large_integers_covering_systems_congruences/lemma_3_4|Lemma 3.4]].
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0027/_index|Problem 27]]: for a fixed
-  ratio $K>1$, every system with distinct moduli in $(N,KN]$ leaves
-  uncovered a density at least $(1+o(1))\prod_{N<n\le KN}(1-1/n)$, and
-  that product tends to $1/K$; so a tolerance below $1/K$ cannot be met once
-  $N$ is large. How this answers
-  the problem's question, whose window is $[N,CN]$, is set out on
-  [[../wiki/problems/covering_systems/E0027/claims/2005_07_18_filaseta_ford_konyagin_pomerance_yu|its claim page for Problem 27]].
-- [[../wiki/problems/covering_systems/E0002/_index|Problem 2]]: through
-  Conjecture 3, no covering system has distinct moduli confined to
-  $(N,KN]$ for fixed $K$ and large $N$; this restricts where the moduli of a
-  covering lie, not how small the least one must be.

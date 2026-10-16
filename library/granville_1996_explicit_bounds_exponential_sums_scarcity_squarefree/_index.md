@@ -1,14 +1,20 @@
 ---
 name: granville_1996_explicit_bounds_exponential_sums_scarcity_squarefree
+title: "Granville–Ramaré (1996): Explicit bounds on exponential sums and the scarcity of squarefree binomial coefficients"
 desc: |
-  Proves the central binomial coefficient is never squarefree for n>4, and
-  that squarefree binomial coefficients sit near the row edges.
+  Proves that the central binomial coefficient C(2n, n) is never squarefree
+  for n > 4, through Kummer's carry count and explicit bounds for sums of
+  Lambda(n) e(x/n), and that squarefree binomial coefficients sit near the
+  ends of their row. Context for the Kummer carry ledger of the divergence
+  area (L541).
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T16:16:06Z
 ---
 
-# granville_1996_explicit_bounds_exponential_sums_scarcity_squarefree
+# Granville–Ramaré (1996): Explicit bounds on exponential sums and the scarcity of squarefree binomial coefficients
 
 [[_index|..]]
 
@@ -101,24 +107,6 @@ Selfridge, where it bounds below the least n > k + 1 with that property.
 
 Source: <https://dms.umontreal.ca/~andrew/1996.php>.
 
-**Bears on.** [[../wiki/problems/factorials_binomials/E0175/_index|#175]]:
-[[granville_1996_explicit_bounds_exponential_sums_scarcity_squarefree/theorem_1|Theorem 1]] (p. 1) is the problem's statement, proved for
-every n >= 5, as the problem's claim page for Granville and Ramaré records;
-[[granville_1996_explicit_bounds_exponential_sums_scarcity_squarefree/theorem_1_star|Theorem 1*]] (p. 2) adds the size of the prime for
-n >= 2082, and [[granville_1996_explicit_bounds_exponential_sums_scarcity_squarefree/theorem_9|Theorem 9]] (p. 5) is the explicit input for
-n >= 2^{1617}.
-[[../wiki/problems/factorials_binomials/E0378/_index|#378]]:
-[[granville_1996_explicit_bounds_exponential_sums_scarcity_squarefree/theorem_5|Theorem 5]] (p. 3) gives, for each m, the density eta_m of
-the rows with exactly 2m + 2 squarefree entries, positive for m >= 1; the
-problem's claim page derives both of its answers from it. Theorems
-[[granville_1996_explicit_bounds_exponential_sums_scarcity_squarefree/theorem_2|2]], [[granville_1996_explicit_bounds_exponential_sums_scarcity_squarefree/theorem_6|6]] and [[granville_1996_explicit_bounds_exponential_sums_scarcity_squarefree/theorem_7|7]] are inputs
-to its proof and do not answer the problem on their own.
-[[../wiki/problems/factorials_binomials/E1095/_index|#1095]]:
-[[granville_1996_explicit_bounds_exponential_sums_scarcity_squarefree/theorem_8|Theorem 8]] (p. 5), read in the setting of its proof, gives
-g(k) > exp(c (log^3 k/log log k)^{1/2}) for the least n > k + 1 with every
-prime factor of C(n, k) above k; it is weaker than the exp(c log^2 k) bound
-the problem page credits to Konyagin, and it does not estimate g(k).
-
 **Results.**
 
 - [[granville_1996_explicit_bounds_exponential_sums_scarcity_squarefree/theorem_1|Theorem 1]] (p. 1): C(2n, n) is not squarefree for any
@@ -148,3 +136,22 @@ the problem page credits to Konyagin, and it does not estimate g(k).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result.
+[[../wiki/theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541, the bounded-depth saturation ledger]]
+counts the binary carries c_i of the addition 2x_i + (x_i + 1) = 3x_i + 1 along
+the odd points of an orbit and proves the exact ledger
+s_2(x_{i+1}) = 2 s_2(x_i) + 1 - t_i - c_i, with s_2 the binary digit sum and
+t_i = v_2(x_i + 1). This paper turns Kummer's theorem, that the power of a
+prime p dividing C(n, k) is the number of carries when k and n - k are added
+in base p, into divisibility statements: the power of 2 dividing C(2n, n) is
+the binary digit sum of n, so 4 divides C(2n, n) unless n is a power of 2
+(pp. 7--8), and carries in the two lowest base-p digits of n + n force p^2 to
+divide C(2n, n) (Lemma 2.2, p. 11). Those are carry counts of the kind the
+ledger records, worked out for binomial coefficients rather than along a
+3x + 1 orbit. The explicit bounds for sums of Lambda(n) e(x/n) (Theorem 9),
+which control how the fractions x/n spread modulo 1, settle the range
+n >= 2^{1617}. The paper says nothing about the 3x + 1 map, and L541 uses none
+of it. No claim or lead cites the source.

@@ -54,5 +54,3 @@ small-cardinality cases. Those cited papers are not proof dependencies
 of the main theorem here and have not been recursively compiled in this
 unit. Historical case claims are attributed to this introduction,
 not presented as independent current-status audits.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]].

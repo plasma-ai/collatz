@@ -66,14 +66,8 @@ Lemma 2.8 and the density framework of Section 2 of the paper.
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0055/_index|Problem 55]]: the sharp bounds for every
-  $r\ge2$, in particular the construction for $r\ge3$ that the problem asks
-  for; p. 3 names the prize problem and states that this theorem solves it.
-- [[../wiki/problems/ramsey_theory/E0054/_index|Problem 54]]: the case $r=2$. The theorem
-  gives a $2$-Ramsey complete sequence with $|A\cap[n]|\le2C\log^2n$ for all
-  $n$, which improves the problem's second bound from the cube to the square
-  of the logarithm, and shows that no sequence with $|A\cap[n]|\le2c\log^2n$
-  for all large $n$ is $2$-Ramsey complete, the problem's first bound with a
-  constant now depending on $r$; p. 3 states both Burr--Erdős bounds in this
-  counting form and the prize offered for narrowing the gap. The
-  specialization to $r=2$ is elementary and is made on the problem page.
+Context for the sums of distinct numbers $2^a3^b$ in
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|the cycle equation (L2)]],
+as the
+[[conlon_2021_subset_sums_completeness_colorings/_index|source card]]
+explains; no corpus page uses the theorem.

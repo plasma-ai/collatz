@@ -1,26 +1,27 @@
 ---
 name: katznelson_2001_chromatic_numbers_cayley_graphs_z_recurrence
+title: "Katznelson (2001): Chromatic numbers of Cayley graphs on Z and recurrence"
 desc: |
-  Katznelson's 2001 answer to Erdős's 1987 question whether the Cayley graph
-  on the integers defined by a lacunary sequence has finite chromatic
-  number: yes, by coloring n through the position of n alpha on the circle
-  for a multiplier alpha keeping every lambda alpha at distance more than
-  epsilon(rho) from 0, with the printed bound epsilon(rho) > (rho - 1)^2
-  log^(-2)(rho - 1) for ratio rho near 1, and a characterization of finite
-  chromatic number by non-recurrence in compact dynamical systems.
+  For every rho > 1 there is epsilon(rho) > 0 such that every lacunary integer
+  sequence with parameter rho has a multiplier alpha keeping every lambda alpha
+  more than epsilon(rho) from 0 mod 1, so its Cayley graph on Z has finite
+  chromatic number, which is characterized by non-recurrence. Context for
+  Mahler's 3/2 problem as a lacunary avoidance theorem.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-07T21:11:03Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# katznelson_2001_chromatic_numbers_cayley_graphs_z_recurrence
+# Katznelson (2001): Chromatic numbers of Cayley graphs on Z and recurrence
 
 [[_index|..]]
 
 [[katznelson_2001_chromatic_numbers_cayley_graphs_z_recurrence/theorem_1_1|theorem_1_1]]: Katznelson's theorem that the Cayley graph on the integers whose edges are
 the differences in a lacunary sequence has finite chromatic number, proved
 from Theorem 1.2 by coloring n according to the arc of the circle containing
-n alpha; the answer to the 1987 question of Erdős that is Problem 894.
+n alpha; the answer to the 1987 question of Erdős.
 
 [[katznelson_2001_chromatic_numbers_cayley_graphs_z_recurrence/theorem_1_2|theorem_1_2]]: Katznelson's theorem that for every ratio rho > 1 there is epsilon(rho) > 0
 such that every lacunary sequence with parameter rho has a multiplier alpha
@@ -39,12 +40,11 @@ Springer-Verlag"); dedicated to the memory of Paul Erdős; received February
 7, 2000; Mathematics Subject Classification (2000) 05C15, 37B20; the
 copyright line "©2001 János Bolyai Mathematical Society"; the author at the
 Department of Mathematics, Stanford University (p. 219). The publisher's DOI
-is 10.1007/s004930100019; it is not printed on the pages. Cited as [Ka01] on
-the problem pages, the erdosproblems.com key. The paper's four references
-(p. 219) are de Mathan, Numbers contravening a condition in density modulo 1,
-Acta Math. Hungar. 36 (1980), 237--241 (not held); Erdős, Problems and results
-on diophantine approximation (II), Répartition modulo 1, Lecture Notes in
-Mathematics 475 (1975), 89--99, filed as
+is 10.1007/s004930100019; it is not printed on the pages. The paper's four
+references (p. 219) are de Mathan, Numbers contravening a condition in density
+modulo 1, Acta Math. Hungar. 36 (1980), 237--241 (not held); Erdős, Problems
+and results on diophantine approximation (II), Répartition modulo 1, Lecture
+Notes in Mathematics 475 (1975), 89--99, filed as
 [[erdos_1975_problems_results_diophantine_approximations_ii/_index|erdos_1975_problems_results_diophantine_approximations_ii]];
 Pollington, On the density of sequence $\{n_k\xi\}$, Illinois J. Math. 23
 (1979), 511--515, filed as
@@ -208,9 +208,8 @@ two-line proof of Theorem 1.1 and the $\rho\ge5$ case of Theorem 1.2 were
 read in full; nothing is independently reviewed. Theorem 1.2 produces
 $\alpha\in\mathbb T$ and does not assert irrationality; Claim 2's
 Hausdorff-dimension-1 set is uncountable, so it contains irrational
-$\alpha$ (an authored line the consuming page states). The sections on
-recurrence and universal sequences (§§ 2--4) are context for the two
-problems, not consumed by them.
+$\alpha$ (an authored line). The sections on recurrence and universal
+sequences (§§ 2--4) are context.
 
 A filing observation, not a review verdict: Peres and Schlag (p. 2, display
 (1.1), and their abstract) attribute to this paper a separation
@@ -222,31 +221,7 @@ and, through the proof of Theorem 1.1, a coloring with
 $O(\epsilon^{-2}\log^2(1/\epsilon))$ colors; the proof on p. 213 gives
 $\varepsilon=1/2L^2$ with $L\approx4p\log p$, $p=1/(\rho-1)$, which is of
 the printed order. The quoted form is one logarithmic factor stronger than
-the printed one; whether the argument yields it was not examined here, and
-the problem pages record both forms with their sources.
-
-**Bears on.** [[../wiki/problems/ramsey_theory/E0894/_index|#894]], which is the paper's
-question: p. 211 opens "In 1987 Paul Erdős asked me if the Cayley graph
-defined on $\mathbb Z$ by a lacunary sequence has necessarily a finite
-chromatic number", the first-hand source of erdosproblems.com's "Asked by Erdős
-in 1987, according to Katznelson"; Theorem 1.1 (p. 211), "If $\Lambda$ is
-lacunary then $\chi(\Lambda)<\infty$", answers it, and its proof (p. 212)
-is the reduction the later literature calls Katznelson's: color $n$ by the
-arc of $\mathbb T$ containing $n\alpha$, with $M>1/\varepsilon(\rho)$ arcs;
-§ 1.2 gives a second, elementary proof with $5^d$ colors for $\rho^d\ge5$,
-and footnote 2 (p. 212) gives the paper's own quantitative bound, of order
-$(\rho-1)^{-2}\log^2(1/(\rho-1))$ colors. A proper coloring of the graph on
-$\mathbb Z$ restricts to the finite coloring of $\mathbb N$ erdosproblems.com
-asks for. [[../wiki/problems/number_theory/E0464/_index|#464]], whose modified
-Statement (fractional parts of $\theta n_k$ not dense modulo $1$) Theorem 1.2
-and Claim 1 (p. 212) answer with the separation
-$\|\lambda\alpha\|> \varepsilon(\rho)$ for all $\lambda\in\Lambda$, quantified
-by footnote 2; the theorem produces $\alpha\in\mathbb T$ and does not assert
-irrationality, but Claim 2's set of admissible $\alpha$ has Hausdorff
-dimension $1$, hence contains irrationals; § 1.2 (p. 212) attests that
-Erdős raised the question in the 1975 chapter [2] and that de Mathan [1]
-and Pollington [3] answered it independently, and that the author found
-this out after answering the 1987 question.
+the printed one; whether the argument yields it was not examined here.
 
 **Results.**
 
@@ -274,3 +249,26 @@ this out after answering the 1987 question.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.**
+[[katznelson_2001_chromatic_numbers_cayley_graphs_z_recurrence/theorem_1_2|Theorem 1.2]]
+is an avoidance theorem for lacunary sequences, the kind of statement
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+asks about: Mahler asks whether some $x>0$ keeps every fractional part of
+$x(3/2)^n$ in $[0,1/2)$, and the expected answer is that none does, while
+Katznelson shows that for any lacunary integer sequence some $\alpha$ keeps
+every $\lambda\alpha$ at distance more than $\varepsilon(\rho)$ from $0$
+modulo $1$. The library holds the same avoidance in quantitative form,
+by the local lemma, in
+[[peres_schlag_2010_lacunary_sequences/_index|Peres and Schlag (2010)]] and
+for real frequencies in
+[[dubickas_2006_fractional_parts_lacunary/_index|Dubickas (2006)]], and
+Theorem 2.1 here recasts the coloring question as non-recurrence in a compact
+dynamical system. For the corpus the paper is context and a caution, not a
+consumed result: lacunary growth alone does not force a visit to a fixed
+window when the multiplier is free. It does not reach Mahler's question,
+whose frequencies $(3/2)^n$ are not integers and whose forbidden set is half
+the circle rather than a neighborhood of $0$, it constructs nothing about
+Collatz orbits, and no lead uses it.

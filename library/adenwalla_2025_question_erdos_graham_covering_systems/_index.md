@@ -1,15 +1,20 @@
 ---
 name: adenwalla_2025_question_erdos_graham_covering_systems
+title: "Adenwalla (2025): A Question of Erdős and Graham on Covering Systems"
 desc: |
-  Shows no integer has its divisors greater than one forming a distinct
-  covering system in which any two overlapping congruences have coprime
-  moduli.
+  No integer n has its divisors greater than 1 as the moduli of a distinct
+  covering system in which overlapping classes have coprime moduli; the
+  density of such a congruence set is fixed by its moduli. Context for the
+  covering-frame dictionary of L527's odd-frame relaxation lead; not
+  consumed.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# adenwalla_2025_question_erdos_graham_covering_systems
+# Adenwalla (2025): A Question of Erdős and Graham on Covering Systems
 
 [[_index|..]]
 
@@ -38,13 +43,28 @@ such residue classes exist exactly when k = 1 or p > 2 (Proposition 4.2), and
 conjectures that it is sufficient in general (Conjecture 5.1), noting a claimed
 proof by Jia, Li and Liu (arXiv:2504.09579). The argument is elementary and
 combinatorial, working with the divisor lattice and density of the covered
-residues. Theorem 3.2 settles problem 204. For problem 203 the entry serves as a
-negative check: it settles a different question from the same Erdos-Graham 1980
-source, not the r = 2 base-2-and-3 generalized Sierpinski question of problem
-203.
+residues.
 
 Source: <https://arxiv.org/abs/2501.15170v3>.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0204/_index|#204]], which it
-settles; [[../wiki/problems/covering_systems/E0203/_index|#203]], as a negative
-check.
+## Bears on
+
+**Bears on.**
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/odd_frame_periodic_relaxation/_index|L527's odd-frame relaxation lead]]
+reads its received object against a frame: an ambient modulus L in the
+covering-system sense, whose prime divisors are the primes it owns, with labels
+at the owned primes and their squares, label masses adding within one prime and
+complements multiplying across coprime blocks. The covering semantics behind
+that law (label legality, the single-use discipline, the capacity functional R*)
+is marked reconstruction-owing there. This paper works in the same dictionary:
+its moduli are exactly the divisors greater than 1 of one integer n, Lemma 2.1
+computes the density of a congruence set whose overlapping classes have coprime
+moduli from the moduli alone, by inclusion-exclusion over pairwise coprime
+moduli, and Propositions 4.1 and 4.2 evaluate it for n = p^k and, where such a
+set exists, n = qp^k, the moduli p, ..., p^k contributing the sum of their
+reciprocals. That is context and a possible technique for reconstructing the
+frame semantics, not a consumed result: the paper's density is that of one exact
+congruence set, not the lead's capacity functional or payment margin;
+Theorem 3.2 is a non-existence result for covers and says nothing about a
+relaxation that pays locally; and nothing in it concerns the 2-adic forcing
+whose v2(L) ≥ 1 boundary the lead records. No claim or lead cites the source.

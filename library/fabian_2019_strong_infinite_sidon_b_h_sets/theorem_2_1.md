@@ -87,9 +87,8 @@ extension for $B_h$ sets (p. 6).
 
 ## Bears on
 
-No problem page of this corpus directly; its consequences for Problems 39,
-41 and 158 are recorded on the
-[[fabian_2019_strong_infinite_sidon_b_h_sets/theorem_1_1|Theorem 1.1]]
-and
-[[fabian_2019_strong_infinite_sidon_b_h_sets/theorem_1_2|Theorem 1.2]]
-pages.
+Context for the separated-sum window count of L526's
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|theta-phase certificate lead]],
+as the
+[[fabian_2019_strong_infinite_sidon_b_h_sets/_index|source card]]
+explains.

@@ -97,4 +97,7 @@ named on the
 
 ## Bears on
 
-None: the paper mentions no Erdős problem, and no problem page cites it.
+Context for the Kummer-splitting densities priced on
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|the L528 orbit-cardinality lead]],
+as the [[tschebotareff_1926_density_primes_substitution_class/_index|source card]]
+explains.

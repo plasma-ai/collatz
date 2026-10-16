@@ -1,15 +1,19 @@
 ---
 name: hegyvari_2007_answer_question_burr_erdos_restricted_addition
+title: "Hegyvári–Hennecart–Plagne (2007): Answer to a question by Burr and Erdős on restricted addition, and related results"
 desc: |
   Answers a question of Burr and Erdős: sums of distinct elements of an
   asymptotic basis of order h have bounded gaps when h = 2, but need not when
-  h >= 3.
+  h >= 3. Context for the order-gap question on the carry spectrum of L526's
+  corner window, whose values are sums of terms at distinct sites.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T16:16:06Z
 ---
 
-# hegyvari_2007_answer_question_burr_erdos_restricted_addition
+# Hegyvári–Hennecart–Plagne (2007): Answer to a question by Burr and Erdős on restricted addition, and related results
 
 [[_index|..]]
 
@@ -101,19 +105,24 @@ checked step by step. Nothing here is independently reviewed.
   $k_1(\beta,h)\le k(\lceil(1+1/h)/\beta\rceil h)$ for every real
   $0<\beta\le1$ and every positive integer $h$.
 
-**Bears on.** [[../wiki/problems/additive_bases/E0338/_index|#338]]:
-[[hegyvari_2007_answer_question_burr_erdos_restricted_addition/theorem_4|Theorem 4]]
-(p. 3) and its proof (pp. 5--6) give, for each $h\ge3$, a basis of order $h$
-whose restricted order exists and equals $2^{h-2}+h-1$, so a bound of the
-restricted order in terms of the order, if one exists, is at least that; the
-paper does not decide whether such a bound exists.
-[[../wiki/problems/additive_bases/E0880/_index|#880]]:
-[[hegyvari_2007_answer_question_burr_erdos_restricted_addition/theorem_1|Theorem 1]]
-(p. 2) gives bounded gaps, at most $2$, for bases of order $2$, and for each
-order $k\ge3$ a basis whose sums of $k$ or fewer distinct elements have
-unbounded gaps, as
-[[../wiki/problems/additive_bases/E0880/claims/2007_09_01_hegyvari_hennecart_plagne|the problem's claim page]]
-records.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result, for the order-gap reading of the
+cycle question on L526.
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/carry_spectrum_order_gaps/_index|The carry-spectrum order-gaps route]]
+asks for a one-sided lower bound on the gaps of the carry spectrum, the values
+$\sum_i3^{K-i}2^{q_i}$ over exponents $0\le q_1<\cdots<q_K\le A-1$, near the
+targets $x\Delta$ of the corner window;
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/carry_spectrum_gap_instrument/_index|the corner window's carry-spectrum gap instrument]]
+answers exact successor queries for those gaps, checked at toy cells; and in
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|the closed theta-phase certificate lead]]
+each source pin is a sum of signed states realized at pairwise-nonadjacent
+sites. The paper studies gaps of the same kind of object, sums of pairwise
+distinct elements, and supplies a construction in which such restricted sums
+have unbounded gaps while the unrestricted sums cover all large integers. Its
+sets are infinite additive bases and its gaps are asymptotic, while the carry
+spectrum is a finite set of weighted sums at one cell; nothing in the paper
+bounds a gap of the spectrum, and no lead or claim consumes it.

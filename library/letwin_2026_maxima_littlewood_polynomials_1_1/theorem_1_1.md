@@ -99,13 +99,7 @@ Zygmund's upper envelope (1.1), used to show that the old part is negligible
 
 ## Bears on
 
-- [[../wiki/problems/polynomials/E0524/_index|Problem 524]]: the problem asks
-  for the order of magnitude, for almost every $t$, of the maximum on
-  $[-1,1]$ of the $\pm1$ polynomial built from the binary digits of $t$. The
-  paper states that determining the lower envelope of
-  $\lVert f_n\rVert_\infty$ was raised by Salem and Zygmund and reiterated by
-  Erdős (p. 1). Theorem 1.1 gives that lower envelope as
-  $\sqrt n\,F^{-1}(\log^{-1/2}n)$, and with Lemma 5.1 its logarithmic order
-  $\log(\lVert f_n\rVert_\infty/\sqrt n)\sim-(3\pi^2/4)^{1/3}(\log\log n)^{1/3}$
-  along the liminf; the paper's $f_n$ has coefficients indexed
-  $0\le k\le n$, while the problem's sum runs over $1\le k\le n$.
+- [[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/parity_series_probe/_index|The parity-series door (Probe D)]]:
+  random-model context for its $\{0,1\}$ parity series, as the
+  [[letwin_2026_maxima_littlewood_polynomials_1_1/_index|source card]] states;
+  not consumed.

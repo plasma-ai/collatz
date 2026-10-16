@@ -193,6 +193,3 @@ and distinct-radical conditions, the print's (P2)–(P5), of
 and nonemptiness. Its error is inherited from a counting estimate
 uniform over all integer $K,W$ and real quotient cutoffs. Choosing a
 new core or a new residue class does not change that error.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]] and
-[[../wiki/problems/covering_systems/E1190/_index|Problem 1190]].

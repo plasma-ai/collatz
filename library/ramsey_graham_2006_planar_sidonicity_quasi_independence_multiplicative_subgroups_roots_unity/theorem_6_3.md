@@ -45,11 +45,3 @@ the tartan form of Lemma 6.1, hence is not quasi-independent.
 ## Dependencies
 
 - [[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/theorem_4_1|Theorem 4.1]](3), Lemmas 6.1 and 6.2 (pp. 347, 349).
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: in the
-  roots-of-unity analogue it shows that, for two prime factors, the largest
-  dissociated (quasi-independent) sets are no larger than the largest
-  independent ones; it concerns complex roots of unity only and settles
-  nothing about the problem.

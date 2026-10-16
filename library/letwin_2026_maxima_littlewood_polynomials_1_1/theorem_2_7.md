@@ -70,10 +70,3 @@ Royen's Gaussian correlation inequality; Anderson's inequality; Šidák's
 lemma (Lemma 2.1); Laptev's
 block decomposition and Karnik, Romberg and Davenport's eigenvalue bounds
 for prolate spheroidal wave functions (Appendix A).
-
-## Bears on
-
-- [[../wiki/problems/polynomials/E0524/_index|Problem 524]]: it implies
-  Theorem 1.2, which the paper uses (Lemma 5.1, p. 18) to fix the constant
-  $(3\pi^2/4)^{1/3}$ in the logarithmic order of the lower envelope of
-  Theorem 1.1; it does not mention the problem.

@@ -61,10 +61,9 @@ convex body theorem.
 
 ## Bears on
 
-- [[../wiki/problems/discrete_geometry/E0188/_index|Problem 188]]: the paper
-  does not mention the problem. In a coloring as the problem asks, the red
-  points have no two at distance $1$ and include a point of every
-  $K_*$-term progression with unit step (an observation of this page): an
-  exact condition on equally spaced points, where a dense forest need only
-  come within $\varepsilon$ of every long segment. This result gives no
-  coloring and no bound on $K_*$.
+Low-confidence context only: cut-and-project sets are visit sets of linear
+torus actions, the objects whose discrepancy the
+[[kesten_1966_bounded_remainder/_index|bounded-remainder cards]] study for the
+rotation by $\log_2 3$, as the
+[[adiceam_2021_cut_project_quasicrystals_lattices_dense_forests/_index|source card]]
+explains.

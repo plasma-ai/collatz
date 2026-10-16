@@ -94,13 +94,6 @@ Duffin--Schaeffer conjecture.
 
 ## Bears on
 
-- [[../wiki/problems/divisors/E0143/_index|Problem 143]]: the hypothesis of
-  Problem 143, $|kx-y|\geq1$ for all distinct $x,y\in A$ and integers
-  $k\geq1$, is the failure of Theorem 1's conclusion at $\varepsilon=1$, and
-  with $k=1$ it makes $A$ $1$-spaced, hence discrete. Read contrapositively,
-  Theorem 1 therefore gives
-  $\limsup_{n\to\infty}\frac{1}{\log n}\sum_{x\in A,\,x<n}\frac1x=0$, that is,
-  $\sum_{x\in A,\,x<n}1/x=o(\log n)$, the problem's second displayed
-  assertion; the paper states this target as (1.9) on p. 3. The paper does
-  not treat the first displayed assertion, the convergence of
-  $\sum_{x\in A}1/(x\log x)$.
+A possible technique for
+[[diophantine_rational_approximation|the rational-approximation shelf]], as
+the source card explains; no lead or claim consumes it.

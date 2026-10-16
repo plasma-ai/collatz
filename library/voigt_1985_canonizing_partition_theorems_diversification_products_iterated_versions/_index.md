@@ -1,14 +1,20 @@
 ---
 name: voigt_1985_canonizing_partition_theorems_diversification_products_iterated_versions
-title: "Canonizing partition theorems: Diversification, products, and iterated versions"
+title: "Voigt (1985): Canonizing partition theorems: Diversification, products, and iterated versions"
 desc: |
-  A focused E0774 digest of Voigt's 1985 canonizing partition theorems.
+  An abstract framework of attribute functions and diversification for
+  canonizing partition theorems, giving iterated Erdős–Rado canonization
+  across levels, its q-analogue for finite vector spaces, and canonizing
+  product theorems for arithmetic progressions and linear lattices. Context,
+  at one remove, for the infinite-Ramsey gluing on L529 and L527 research.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T02:43:17Z
 updated: 2026-10-08T17:25:16Z
 ---
 
-# Canonizing partition theorems: Diversification, products, and iterated versions
+# Voigt (1985): Canonizing partition theorems: Diversification, products, and iterated versions
 
 [[_index|..]]
 
@@ -106,16 +112,7 @@ arguesian lattices, and iterated versions of the Erdős–Rado canonization
 theorem and of its $q$-analogue for finite vector spaces (abstract, p. 349).
 Instead of finding only a monochromatic substructure, one passes
 to a structured subsystem on which a coloring with arbitrarily many colors
-induces one of a controlled list of canonical equivalence relations.  This is potentially suited to product-coordinate
-roots-of-unity gadgets, where relations should be normalized by their pattern
-of active coordinates and intersections.
-
-For E0774 the theorem is a possible middle step, not a conclusion.  A useful
-application must define the encoded objects, identify the canonical cases, and
-show that every bounded coloring yields a monochromatic signed relation while
-a separate argument preserves a uniform dissociated fraction.  Canonization by
-itself gives no density guarantee.
-
+induces one of a controlled list of canonical equivalence relations.
 
 **Labels.** The print has two theorems labelled 9 and none labelled 7: the
 canonizing theorem for injections (p. 355) and the diversification theorem
@@ -166,15 +163,23 @@ uses them.
   of linear lattices $\mathcal L_{q_i}(m_i)$, $q_i$ powers of distinct primes
   and $m_i>2$.
 
-**Bears on.**
-
-- [[../wiki/problems/integer_sequences/E0774/_index|#774]]: the paper does
-  not mention the problem, dissociated sets or subset sums. The problem's
-  page lists this card among its sources, and the corpus's notes for the
-  problem treat canonization as a possible middle step only (see the digest
-  above). The paper's canonizing results for products and for several levels
-  at once are Theorems 3, 6 and 8; no result of the paper gives a density
-  bound or a dissociated subset.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, at one remove at most. The
+[[../wiki/research/spine_potential/no_divergent_orbit_l529/leads/record_jump_termination/_index|record_jump_termination lead]]
+on L529 covers the composed record pairs of an orbit by finitely many
+well-founded relations and glues them with infinite Ramsey for pairs, the
+Podelski–Rybalchenko transition-invariant argument, and the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_tower/_index|L527 tower door's Ramsey transition-invariant glue entry]]
+colors undercut-event pairs by the joint sign regime of ledger comparisons to
+extract a monochromatic chain. Both colorings, as posed, use finitely many
+colors, so both need only Ramsey's theorem for pairs. Voigt's theorems
+canonize colorings by arbitrarily many colors: within a level and across
+levels (Theorems 6, 10 and 14), and on products (Theorems 3, 8 and 18). They
+would matter only if a gluing step colored pairs by an unbounded invariant and
+had to compare colors across sizes or coordinates. The results recorded here
+concern large finite structures, and none gives a well-foundedness statement
+or a density bound; no claim or lead of the corpus consumes the paper.

@@ -1,15 +1,20 @@
 ---
 name: adiceam_2021_cut_project_quasicrystals_lattices_dense_forests
+title: "Adiceam–Solomon–Weiss (2021): Cut-and-project quasicrystals, lattices and dense forests"
 desc: |
-  Shows single cut-and-project sets are never dense forests, while finite
-  unions of such sets or of translated lattices can be uniformly discrete
-  dense forests.
+  A cut-and-project set is never a dense forest, while finite unions of such
+  sets or of translated lattices can be uniformly discrete dense forests; a
+  uniform Diophantine type on the lattice generators gives an explicit
+  visibility bound. Low-confidence context for the bounded-remainder cards and
+  the effective irrationality measure of log2(3) on G1.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T15:54:55Z
 ---
 
-# adiceam_2021_cut_project_quasicrystals_lattices_dense_forests
+# Adiceam–Solomon–Weiss (2021): Cut-and-project quasicrystals, lattices and dense forests
 
 [[_index|..]]
 
@@ -68,13 +73,6 @@ Source: <https://arxiv.org/abs/1907.03501v2>. The arXiv record names arXiv's
 non-exclusive distribution license (arXiv:1907.03501), every other right
 reserved.
 
-**Bears on.** [[../wiki/problems/discrete_geometry/E0188/_index|#188]]: the
-paper does not mention the problem; its results concern sets that come within
-eps of every long segment, while the red class of a coloring as the problem asks
-must contain a point of every unit-step progression of the forbidden length and
-have no two points at distance 1. No result here gives such a coloring or a
-bound on that length.
-
 **Results.** Labels and pages are those of arXiv:1907.03501v2.
 
 - [[adiceam_2021_cut_project_quasicrystals_lattices_dense_forests/theorem_1_1|Theorem 1.1]]
@@ -107,3 +105,28 @@ bound on that length.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Low-confidence context, not a consumed result. The
+bounded-remainder cards,
+[[kesten_1966_bounded_remainder/_index|Kesten (1966)]] for intervals and
+[[grepstad_lev_2014_bounded_discrepancy_rotation/_index|Grepstad–Lev (2014)]]
+for the d-torus, hold the corpus's prospective machinery for the discrepancy
+of the rotation by log2(3), and G1's anchored depth law
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] is the
+effective irrationality measure |log2(3) - p/q| > 1/(360 q^14.3). This paper
+meets the same objects from the side of visits rather than counts:
+Proposition 2.3 identifies cut-and-project sets with the times at which a
+linear torus action visits a linear section, and the proof of Theorem 5.2
+(Propositions 5.5 and 5.6, read for structure only) turns a uniform
+Diophantine type into an explicit length after which, for every shift xi, one
+of finitely many sequences of multiples is eps-dense in the torus, a
+hitting-time bound for linear torus flows. Proposition 5.6 applied to a single
+number is the kind of statement that would turn a measure such as L328's into
+an explicit time after which the multiples of log2(3) are eps-dense modulo 1;
+this card derives no such bound. The paper proves no discrepancy or
+bounded-remainder statement, its Diophantine condition is uniform over all
+shifts, its explicit example needs a badly approximable number (the golden
+ratio), which L328's polynomial measure does not show log2(3) to be, and
+nothing in it concerns log2(3). No claim or lead cites the source.

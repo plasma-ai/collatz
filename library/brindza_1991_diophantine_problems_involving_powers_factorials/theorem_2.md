@@ -69,13 +69,3 @@ for the upper bound in (7); Lemma 1 (Philippon and Waldschmidt) and Lemma 2
 (a special case of Yu's $p$-adic estimate), both quoted from the literature.
 Read depth: claims checked; the statement and display (7) were read clause by
 clause on the print, the proof for its structure only.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0405/_index|Problem 405]]: the
-  problem asks whether, for an odd prime $p$, the equation
-  $(p-1)!+a^{p-1}=p^k$ has only finitely many solutions; this is equation (6)
-  and the question the paper quotes from Erdős and Graham (p. 3). Theorem 2
-  bounds $p$, $a$ and $k$ together by one effective constant, which gives
-  finitely many solutions in all and so for each odd prime $p$. It does not
-  list the solutions.

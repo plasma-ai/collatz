@@ -1,15 +1,20 @@
 ---
 name: erdos_1967_problems_prime_factors_consecutive_integers
+title: "Erdős–Selfridge (1967): Some problems on the prime factors of consecutive integers"
 desc: |
-  Poses and partly settles elementary questions on prime factors of
-  consecutive integers, proving v_0(n) > 1 for all n outside an explicit
-  finite list.
+  For every n other than 1, 2, 3, 4, 7, 8 and 16 some n + k has two prime
+  factors above k, by a reduction to exponential equations in powers of 2
+  and 3; limsup and liminf questions on prime factors of consecutive
+  integers, one bound through Pólya's smooth-gap theorem. S-unit context for
+  the factor 2^n - 3^k of the cycle equation; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T16:16:06Z
 ---
 
-# erdos_1967_problems_prime_factors_consecutive_integers
+# Erdős–Selfridge (1967): Some problems on the prime factors of consecutive integers
 
 [[_index|..]]
 
@@ -95,27 +100,27 @@ Source: <https://combinatorica.hu/~p_erdos/1967-21.pdf>.
   $p_1\cdots p_{k-1}p_{k+1}$, and the question whether $p_1\cdots p_k$
   suffices.
 
-**Bears on.**
-
-- [[../wiki/problems/arithmetic_functions/E0889/_index|#889]]: the problem's
-  question whether $v_0(n)\to\infty$ is stated as an expectation here
-  (p. 428); the
-  [[erdos_1967_problems_prime_factors_consecutive_integers/theorem_p428|theorem]]
-  gives only $v_0(n)\ge2$ outside the seven listed values.
-- [[../wiki/problems/primes/E0890/_index|#890]]: the problem's second
-  question is the
-  [[erdos_1967_problems_prime_factors_consecutive_integers/conjecture_p429|conjecture on p. 429]],
-  posed and not proved (the paper's sum runs over $0\le i\le k$, the
-  problem's over $0\le i<k$); its first question, on prime factors exceeding $k$,
-  is not the paper's (2), which counts all distinct prime factors, and the
-  derivation of
-  [[erdos_1967_problems_prime_factors_consecutive_integers/inequality_1|inequality (1)]]
-  gives only the lower bound $k-1$ for the problem's liminf.
-- [[../wiki/problems/arithmetic_functions/E0891/_index|#891]]: the problem is
-  the authors' question in the
-  [[erdos_1967_problems_prime_factors_consecutive_integers/remark_p430|remark on p. 430]],
-  where Schinzel's reported result gives the longer length
-  $p_1\cdots p_{k-1}p_{k+1}$ with possibly finitely many exceptions.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, not a consumed result. The
+[[erdos_1967_problems_prime_factors_consecutive_integers/theorem_p428|theorem on p. 428]]
+reduces $v_0(n)=1$ to the exponential equations $3^\alpha+1=2^\beta$,
+$2^\beta+1=3^\gamma$ and $2^\alpha+2=2\cdot3^\gamma$, each saying that a
+power of $2$ and a power of $3$ differ by $1$, and uses as known, with no
+reference, that they have no solutions beyond the small listed values. That
+is the case $|2^n-3^k|=1$ of the S-unit difference that multiplies $x_0$ in
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle equation]].
+[[erdos_1967_problems_prime_factors_consecutive_integers/inequality_1|Inequality (1)]]
+rests on Pólya's theorem that the gaps between integers composed of the
+primes up to $k$ tend to infinity, the result of
+[[polya_1918_zur_arithmetischen_untersuchung_der_polynome/_index|Pólya (1918)]]
+whose case of the primes $2$ and $3$ says $|2^a-3^b|\to\infty$ with no rate;
+the effective form the corpus reads is
+[[tijdeman_1973_integers_many_small_prime_factors/_index|Tijdeman (1973)]].
+The paper proves nothing about $2^n-3^k$ beyond these classical inputs, and
+its questions on $v_0$, $\nu$ and Schinzel's interval length concern prime
+factors of consecutive integers. No lead or claim consumes it, and no verdict
+changes.

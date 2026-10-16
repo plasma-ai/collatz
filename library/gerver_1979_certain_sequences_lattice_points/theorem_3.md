@@ -54,12 +54,3 @@ collinear and equally spaced. The printed proof does not say how the length
 of a walk matches the length of its symbol sequence; under the count used in
 the example, a walk of length nine has eight steps (an observation of this
 page).
-
-## Bears on
-
-- [[../wiki/problems/discrete_geometry/E0193/_index|Problem 193]]: the
-  problem asks whether every infinite walk in $\mathbb{Z}^3$ with steps from a
-  finite set must contain three collinear points. By Theorem 3 every
-  infinite walk whose step set has exactly three elements does, so a walk
-  answering the problem negatively needs a step set of another size (an
-  observation of this page).

@@ -50,15 +50,3 @@ number more than a positive constant times $x/(\log x)^2$.
 
 Kummer's theorem (Section 3, p. 637) and Mertens's estimate for the sum of
 the reciprocals of the primes, cited from Pollack.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0396/_index|Problem 396]]: the
-  problem asks whether for every $k$ some $n$ has
-  $n(n-1)\cdots(n-k)\mid\binom{2n}{n}$. Theorem 3 gives, for each $k\ge0$,
-  infinitely many $n$ for which the single factor $n-k$ divides
-  $\binom{2n}{n}$, and bounds the density of such $n$ above. For $k=0$ the
-  product is just $n$, so the case $k=0$ of the theorem answers the $k=0$
-  instance (which $n=1$ already answers trivially). For $k\ge1$ it says
-  nothing about the factors $n,n-1,\ldots,n-k$ dividing at once, so it
-  settles no instance with $k\ge1$.

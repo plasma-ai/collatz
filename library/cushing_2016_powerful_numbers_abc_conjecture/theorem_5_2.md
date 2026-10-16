@@ -49,14 +49,3 @@ $\varepsilon=\frac16$ and $a_k>N^5$ this radical, raised to the power
 $\frac76$, is below $a_{k+1}^{119/60}<a_{k+1}^2$, so the abc conjecture
 leaves only finitely many such triples. That the triples with
 $a_k\le N^5$ are finitely many is left implicit in the print.
-
-## Bears on
-
-- [[../wiki/problems/diophantine_problems/E0364/_index|Problem 364]]: the
-  progression of positive integers ($a=d=1$) is coprime, so the theorem
-  gives, assuming abc, only finitely many triples of consecutive positive
-  integers that are all powerful. The problem asks whether any such triple
-  exists, which a finiteness statement does not answer. The paper (p. 6)
-  recalls that finiteness in the integers under abc was known, and the
-  introduction (p. 2) credits it to its reference [3]; the theorem extends
-  it to coprime progressions.

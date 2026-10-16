@@ -73,12 +73,8 @@ None quoted as a black box in the statements read.
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0721/_index|Problem 721]]: an indirect bearing only.
-  Through the density argument that Hunter's footnote 1 states (a
-  two-coloring of $[N]$ with no $k$-term progression in one class has at
-  least $N/k-1$ integers in the other, which must then contain a 3-term
-  progression once $N$ is large), a Roth-type bound gives an upper bound on
-  $W(3,k)$; the erdosproblems.com figure $\exp(O((\log k)^9))$ uses the sharper
-  exponent of Bloom and Sisask
-  ([[additive_combinatorics/bloom_2023_improvement_kelley_meka_bounds_three_term/theorem_1|Theorem 1 there]]).
-  The paper itself states nothing about $W(3,k)$.
+- [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover/_index|The shallow-hover door's Bohr-regularity squeeze]]
+  and
+  [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_div_carry/_index|the DIV/CARRY door's pin-class Freiman dichotomy]]:
+  context and a possible technique only, as the
+  [[kelley_2023_strong_bounds_3_progressions/_index|source card]] says.

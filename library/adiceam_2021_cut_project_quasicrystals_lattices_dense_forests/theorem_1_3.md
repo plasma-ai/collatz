@@ -96,13 +96,3 @@ from a theorem of Schmidt.
 [[adiceam_2021_cut_project_quasicrystals_lattices_dense_forests/proposition_2_1|Proposition 2.1]]
 and Lemma 6.1 of the same paper; W. M. Schmidt, *Diophantine approximation*,
 Lecture Notes in Math. 785, Springer (1980), Cor. 1E, p. 152, cited for (iii).
-
-## Bears on
-
-- [[../wiki/problems/discrete_geometry/E0188/_index|Problem 188]]: the paper
-  does not mention the problem. In a coloring as the problem asks, the red
-  points have no two at distance $1$ and include a point of every
-  $K_*$-term progression with unit step (an observation of this page): an
-  exact condition on equally spaced points, where a dense forest need only
-  come within $\varepsilon$ of every long segment. This result gives no
-  coloring and no bound on $K_*$.

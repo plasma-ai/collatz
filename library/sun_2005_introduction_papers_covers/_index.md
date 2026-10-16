@@ -1,15 +1,20 @@
 ---
 name: sun_2005_introduction_papers_covers
-title: Introduction to Zhi-Wei Sun's Papers on Covers
+title: "Sun (2005): Introduction to Zhi-Wei Sun's papers on covers"
 desc: |
-  An author-written 2005 survey that states a generating theorem for weighted
-  covers and routes readers to Sun's earlier covering papers.
+  Zhi-Wei Sun's author survey of his papers on covers of Z by residue classes:
+  it restates his Generating Theorem for weighted residue systems with
+  prescribed covering-map values and his equivalence theorem, and reports two
+  results on covers with distinct moduli. Context for residue-class partitions
+  of Z (Kourovka 21.74) and L568's congruence-cover route.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-05T23:37:39Z
 updated: 2026-10-08T18:04:40Z
 ---
 
-# Introduction to Zhi-Wei Sun's Papers on Covers
+# Sun (2005): Introduction to Zhi-Wei Sun's papers on covers
 
 [[_index|..]]
 
@@ -62,15 +67,25 @@ compiled or independently checked.
 - [[sun_2005_introduction_papers_covers/main_theorem_on_equivalence|Main Theorem on the Equivalence]] (p. 2)
 - [[sun_2005_introduction_papers_covers/result_p7|Item 8: covers with distinct moduli]] (p. 7)
 
-**Bears on.**
-
-- [[../wiki/problems/covering_systems/E0002/_index|Problem 2]]: item 8
-  ([[sun_2005_introduction_papers_covers/result_p7|p. 7]])
-  states Erdős's question in the distinct-moduli form, reports its
-  equivalence with the Billik–Edgar question, and reports that a cover with
-  least modulus $n_1$ has some modulus divisible by $3n_1$ or $4n_1$ when no
-  cover has distinct moduli all greater than $n_1$. Neither statement answers
-  the question.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Two corpus pages work with systems of residue classes.
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+asks, in its part (a), whether it is decidable that a given element of CT(Z)
+permutes a nontrivial partition of Z into residue classes, and
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's nonlift_congruence_cover route]]
+licenses anchors through residue classes modulo a divisor m of the period that
+cover Z/m, and poses a rung-uniform cover theorem. The survey supplies
+vocabulary and structure for such systems: the
+[[sun_2005_introduction_papers_covers/generating_theorem|Generating Theorem]]
+generates every weighted system whose covering-map values lie in a prescribed
+set from whole-line classes by prime refinements, and the
+[[sun_2005_introduction_papers_covers/main_theorem_on_equivalence|Main Theorem on the Equivalence]]
+characterizes the functions whose weighted sums agree on equivalent systems.
+These are a secondary survey's restatements, not checked against the primary
+papers. The survey says nothing about class transpositions, decidability, or
+the covering moduli the route needs; it is context and a possible technique,
+not a consumed result.

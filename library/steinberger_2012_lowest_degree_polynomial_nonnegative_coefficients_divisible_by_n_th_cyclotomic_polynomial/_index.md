@@ -1,14 +1,20 @@
 ---
 name: steinberger_2012_lowest_degree_polynomial_nonnegative_coefficients_divisible_by_n_th_cyclotomic_polynomial
-title: "The Lowest-Degree Polynomial with Nonnegative Coefficients Divisible by the $n$-th Cyclotomic Polynomial"
+title: "Steinberger (2012): The lowest-degree polynomial with nonnegative coefficients divisible by the n-th cyclotomic polynomial"
 desc: |
-  A focused E0774 digest of the journal article.
+  The lowest-degree nonzero polynomial with nonnegative coefficients divisible
+  by Phi_n is 1 + x^(n/p) + ... + x^((p-1)n/p), p the least prime factor of
+  n, when n is even, a prime power, or 2/p > 1/q_1 + ... + 1/q_k, proved by
+  zero-sum array certificates. A speculative possible technique for G0's
+  positive cycle sums against the cyclotomic factors of 2^A - 3^K.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-18T02:43:17Z
 updated: 2026-10-08T17:21:06Z
 ---
 
-# The Lowest-Degree Polynomial with Nonnegative Coefficients Divisible by the $n$-th Cyclotomic Polynomial
+# Steinberger (2012): The lowest-degree polynomial with nonnegative coefficients divisible by the n-th cyclotomic polynomial
 
 [[_index|..]]
 
@@ -65,23 +71,9 @@ is even, a prime power, or satisfies
 \(2/p>1/q_1+\cdots+1/q_k\) over the other prime factors \(q_i\); the
 smallest \(n\) it does not cover is \(46189=11\cdot13\cdot17\cdot19\).
 
-For E0774 the array viewpoint is useful because it makes prime-coordinate
-geometry and certificate duality explicit.  It may help prove that a proposed
-finite block excludes certain positive relations or to design a sparse shadow
-pattern.  The result is about nonnegative multiples, not arbitrary signed
-square-free relations, and the paper itself explains where the certificate
-geometry becomes too thin in higher dimensions (p. 14).
-
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0774/_index|E0774]]:
-[[steinberger_2012_lowest_degree_polynomial_nonnegative_coefficients_divisible_by_n_th_cyclotomic_polynomial/theorem_1|Theorem 1]]
-(p. 3) limits, for the \(n\) it covers, how long a run of unused \(n\)-th
-roots of unity a nonzero vanishing sum with nonnegative coefficients can leave, and
-[[steinberger_2012_lowest_degree_polynomial_nonnegative_coefficients_divisible_by_n_th_cyclotomic_polynomial/lemma_1|Lemma 1]]
-(p. 5) is, for squarefree \(n\), a duality between such sums and zero-sum
-arrays; both concern
-positive relations among roots of unity. The paper does not mention
-dissociated sets or the problem and proves nothing about it.
+The result is about nonnegative multiples, not arbitrary signed relations,
+and the paper itself explains where the certificate geometry becomes too thin
+in higher dimensions (p. 14).
 
 **Results.**
 
@@ -97,3 +89,24 @@ dissociated sets or the problem and proves nothing about it.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A speculative possible technique for G0, not a consumed result.
+The numerator of
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle equation]],
+x_0 (2^n - 3^k) = sum_i 3^(k-i) 2^(q_i), is a sum with positive
+coefficients, and the divisor-lattice wall of
+[[../wiki/theory/g0_cycles/_index|the g0_cycles chapter]] studies the
+arithmetic of the denominator, whose cyclotomic factorization along window
+rays, D(g) = prod over d dividing g of Phi_d(X, Y), is clause (i) of
+[[../wiki/theory/g0_cycles/L80_primitive_part_effectivity/_index|L80]].
+[[steinberger_2012_lowest_degree_polynomial_nonnegative_coefficients_divisible_by_n_th_cyclotomic_polynomial/theorem_1|Theorem 1]]
+and
+[[steinberger_2012_lowest_degree_polynomial_nonnegative_coefficients_divisible_by_n_th_cyclotomic_polynomial/lemma_1|Lemma 1]]
+constrain which polynomials with nonnegative coefficients a cyclotomic
+polynomial divides, that is, which vanishing sums of n-th roots of unity with
+nonnegative coefficients exist. A transfer to the cycle equation would need a
+reading of its numerator as such a sum or polynomial, which no page of the
+corpus records and the paper does not supply; the paper proves nothing about
+the Collatz map or 2^n - 3^k, and no claim consumes it.

@@ -1,15 +1,20 @@
 ---
 name: shkredov_yekhanin_2010_sets_large_additive_energy_symmetric_sets
-title: "Sets with large additive energy and symmetric sets"
+title: "Shkredov–Yekhanin (2010): Sets with large additive energy and symmetric sets"
 desc: |
-  Extracts low-dimensional signed-span structure from sets with large
-  additive energy and bounds the dimension of popular-difference sets.
+  In a finite abelian group, a pair with E(A,B) >= c|A||B|^2 has an
+  energy-preserving subset of B in the signed span of O(c^(-1) log|A|)
+  elements, and the popular differences of A and B have small dissociation
+  dimension. Context for the additive-energy step of the
+  Bourgain-Glibichuk-Konyagin exponential-sum route over small subgroups.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T20:35:00Z
 updated: 2026-10-08T16:43:12Z
 ---
 
-# Sets with large additive energy and symmetric sets
+# Shkredov–Yekhanin (2010): Sets with large additive energy and symmetric sets
 
 [[_index|..]]
 
@@ -105,64 +110,51 @@ formal scope is finite abelian groups; the paper expressly says that its
 energy-structure conclusions are weaker than consequences anticipated from the
 polynomial Freiman–Ruzsa conjecture.
 
-## Relation to E963
+## Finite sets of real numbers
 
-For E963, write
-\[
-d(A)=\max\{|\Lambda|:\Lambda\subseteq A\text{ is dissociated}\},
-\qquad f(n)=\min_{A\subset\mathbb R,\ |A|=n}d(A).
-\]
-The paper's $\dim(A)$ is exactly $d(A)$: its definition of a dissociated set,
-just before Lemma 2.1, uses coefficients in $\{0,\pm1\}$. Over $\mathbb R$, this
-is also equivalent to all subset sums of $\Lambda$ being distinct.
+The paper's definition of a dissociated set, just before Lemma 2.1, uses
+coefficients in $\{0,\pm1\}$. Over $\mathbb R$, this is equivalent to all
+subset sums of $\Lambda$ being distinct.
 
-The most direct consequence for E963 is the elementary maximality observation immediately after the first proof in §2: if $\Lambda\subseteq A$ is a largest dissociated subset, $|\Lambda|=\dim(A)$, then
+The elementary maximality observation immediately after the first proof in §2
+states: if $\Lambda\subseteq A$ is a largest dissociated subset,
+$|\Lambda|=\dim(A)$, then
 \[
 A\subseteq\operatorname{Span}(\Lambda).
 \]
 Indeed, the same holds for any inclusion-maximal dissociated $\Lambda$, since adjoining an element outside the signed span preserves dissociativity. Since $|\operatorname{Span}(\Lambda)|\le3^{|\Lambda|}$, every $n$-element real set satisfies
 \[
-n\le3^{d(A)},\qquad d(A)\ge\lceil\log_3 n\rceil,
+n\le3^{\dim(A)},\qquad \dim(A)\ge\lceil\log_3 n\rceil.
 \]
-and hence $f(n)\ge\lceil\log_3 n\rceil$. This is a genuine universal bound, but it does not reach the proposed $\lfloor\log_2 n\rfloor$ threshold.
 
-Theorem 3.1 supplies a potentially useful relation-hypergraph estimate. For
+Theorem 3.1 supplies a relation-hypergraph estimate. For
 finite $A,B\subset\mathbb R$, let $r_{A-B}(x)=|\{(a,b):a-b=x\}|$. The paper
 states it only for finite abelian groups; the corpus reads its colored-graph
 proof, which uses only the finiteness of $A$ and $B$, as giving the same bound
 there (this transfer is not in the paper and is not independently checked):
 \[
-d\bigl(\{x:r_{A-B}(x)\ge\sigma\}\bigr)
+\dim\bigl(\{x:r_{A-B}(x)\ge\sigma\}\bigr)
  \ll \frac{\max(|A|,|B|)}{\sigma}\log\min(|A|,|B|).
 \]
-For $A=B$ this controls the dissociation dimension of popular differences by $O(n\sigma^{-1}\log n)$. It could enter an E963 argument that organizes signed relations by their difference labels, especially when many pairs realize the same differences. It is, however, an upper bound for a subset of $A-A$, not a lower bound for a dissociated subset of $A$.
+For $A=B$ this controls the dissociation dimension of popular differences by
+$O(n\sigma^{-1}\log n)$.
 
 Likewise, if a real-set analogue of Theorem 1.3 is invoked through the paper's
 combinatorial third proof, which gives $E(A,B_1)\gg c|A||B|^2$, then for
 $c=E(A)/n^3$ some $A_1\subseteq A$ satisfies
 \[
-d(A_1)\ll c^{-1}\log n,
+\dim(A_1)\ll c^{-1}\log n,
 \quad E(A_1)\gg E(A),
 \quad |A_1|\gg c^{1/3}n,
 \]
 by the Cauchy–Schwarz step of Note 1.4. The explicit constants $2^{-10}$ and
 $2^{-4}$ of Note 1.4 rest on inequality (1), which the paper proves only by the
-Fourier argument in a finite abelian group. This can isolate a low-dimensional,
-energy-preserving core of a highly structured candidate set. Its direction is
-opposite to the requirement in E963: it bounds the dimension of the extracted
-core from above and does not force $d(A)\ge\log_2 n$.
+Fourier argument in a finite abelian group.
 
-Finally, the paper's sharpness constructions use vector spaces over $\mathbb F_2$ and therefore do not furnish real sets with small dissociation number. Note 3.8 concerns only the absence of short relations and also does not establish full dissociation at the E963 scale. Thus the paper contributes the baseline $\log_3 n$ spanning argument and tools for controlling popular-relation sets, but neither proves the conjectured logarithm-base-$2$ lower bound nor constructs a counterexample to it.
-
-**Bears on.** [[../wiki/problems/number_theory/E0963/_index|#963]]: the
-paper does not mention the problem. Its observation on p. 3, that a largest
-dissociated subset of $Q$ has $Q$ in its signed span, gives (by the corpus's
-count $|\operatorname{Span}(\Lambda)|\le3^{|\Lambda|}$, transferred to
-$\mathbb R$) $f(n)\ge\lceil\log_3 n\rceil$, short of the
-$\lfloor\log_2 n\rfloor$ asked for. Theorem 1.3 bounds from above the number of
-elements whose signed span contains an energy-preserving subset, and Theorem
-3.1 the dimension of a set of popular differences, both in finite abelian
-groups. Neither gives a lower bound for the problem's $f(n)$.
+Finally, the paper's sharpness constructions use vector spaces over
+$\mathbb F_2$ and therefore do not furnish real sets with small dissociation
+number. Note 3.8 concerns only the absence of short relations, not full
+dissociation.
 
 **Results.** Labels and pages are those of arXiv:1004.2294v1.
 
@@ -182,3 +174,27 @@ groups. Neither gives a lower bound for the problem's $f(n)$.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The
+[[number_theory_exponential_sums|exponential-sums shelf]] carries the
+Bourgain–Glibichuk–Konyagin bounds for exponential sums over small
+multiplicative subgroups of $\mathbb F_p^*$ through
+[[kowalski_2024_exponential_sums_small_subgroups/_index|Kowalski's expository account]],
+the original being carded as
+[[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain–Glibichuk–Konyagin (2006)]];
+that account proves a version of the Balog–Szemerédi–Gowers theorem, which
+extracts additive structure from large additive energy, and
+[[tao_vu_2006_additive_combinatorics/_index|Tao–Vu]] maps the same territory.
+[[shkredov_yekhanin_2010_sets_large_additive_energy_symmetric_sets/theorem_1_3|Theorem 1.3]]
+is an inverse theorem of that kind in any finite abelian group,
+$\mathbb Z/p\mathbb Z$ included: large energy yields an energy-preserving
+subset inside the signed span of few elements, and
+[[shkredov_yekhanin_2010_sets_large_additive_energy_symmetric_sets/theorem_3_1|Theorem 3.1]]
+bounds the dimension of popular differences. The paper is context and a
+possible technique for that route, not a consumed result: the results carded
+here bound dimension and energy, not exponential sums, their sharpness
+examples live in $(\mathbb Z/2\mathbb Z)^n$, and the paper calls its own
+conclusions weaker than those expected from the polynomial Freiman–Ruzsa
+conjecture.

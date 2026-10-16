@@ -70,8 +70,4 @@ the published edition was not consulted.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0175/_index|Problem 175]]: with
-  $k=2$, Theorem 9 is the explicit input that proves
-  [[granville_1996_explicit_bounds_exponential_sums_scarcity_squarefree/theorem_1|Theorem 1]]
-  for $n\ge2^{1617}$ (section 7, p. 28). It concerns exponential sums and
-  says nothing about the problem on its own.
+None recorded in the corpus.

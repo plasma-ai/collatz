@@ -70,4 +70,8 @@ doi:10.1016/j.spl.2024.110089. The edition read is named on the
 
 ## Bears on
 
-None. The paper names no Erdős problem, and no problem page cites it.
+Context only, as a possible coupling criterion for comparisons with the
+stochastic models of
+[[kontorovich_lagarias_2009_stochastic_models/_index|Kontorovich and Lagarias (2009)]],
+as the [[koperberg_2022_couplings_matchings_strassen/_index|source card]]
+explains.

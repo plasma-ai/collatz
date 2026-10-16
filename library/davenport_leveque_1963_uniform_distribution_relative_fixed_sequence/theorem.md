@@ -5,8 +5,7 @@ desc: |
   If z_n - z_{n-1} decreases (in the wide sense) and z_n tends to infinity,
   and the positive reals a_k satisfy a_{k+1} - a_k at least C a_k / k for
   some C > 0, then a_k x is uniformly distributed modulo the sequence z_n
-  for almost all x > 0; in particular for a_k = k; the decreasing-gap case
-  of LeVeque's question, Problem 492.
+  for almost all x > 0; in particular for a_k = k.
 created: 2026-09-18T15:40:00Z
 updated: 2026-10-08T15:23:56Z
 ---
@@ -70,19 +69,3 @@ $\sum_k\log k/k^{1+\delta/2}$. Not reconstructed here.
 
 The Weyl-criterion condition of Davenport, Erdős and LeVeque (Michigan
 Math. J. 10 (1963), 311--314), not held; otherwise self-contained.
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E0492/_index|Problem 492]]: with $a_k=k$ this is the
-  decreasing-gap half of erdosproblems.com's "Davenport and LeVeque [DaLe63]
-  proved this under the assumption that $a_n-a_{n-1}$ is monotonic", for real
-  sequences $z_n\to\infty$ as in the problem's modified Statement. The
-  theorem does not assume the problem's condition $a_{i+1}/a_i\to1$, which
-  for the theorem's sequence reads $z_{n+1}/z_n\to1$; with decreasing gaps
-  and $z_n\to\infty$ that condition holds automatically, since the gaps are
-  bounded. The increasing half is LeVeque's 1953 result
-  for every $x>0$, as the introduction recalls, which needs
-  $z_n/z_{n-1}\to1$. Under the erdosproblems.com wording, which takes the
-  sequence in the positive integers, the gaps are integers at least $1$, so
-  decreasing gaps are eventually constant and the theorem's decreasing case
-  covers only sequences that are eventually arithmetic progressions.

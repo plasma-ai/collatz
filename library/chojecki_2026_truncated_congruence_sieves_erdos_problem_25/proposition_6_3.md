@@ -68,11 +68,3 @@ $2$-adic valuation of $t-1$.
 ## Dependencies
 
 [[chojecki_2026_truncated_congruence_sieves_erdos_problem_25/proposition_4_2|Proposition 4.2]].
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]]: shows why
-  the charges $\tau_i$ in the paper's
-  [[chojecki_2026_truncated_congruence_sieves_erdos_problem_25/conjecture_5_1|Conjecture 5.1]] cannot simply be omitted (p. 12); it
-  is a finite example and makes no claim for or against the existence of the
-  logarithmic density of $A$.

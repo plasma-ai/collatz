@@ -59,8 +59,3 @@ primes themselves and is not covered by this method (the numerators
 $p_n^k$ never repeat). The paper records the latter theorem's history on
 p. 2 (see the card). Open problem 3.1 asks for the irrationality of
 $\sum\pi(n)^n/n!$.
-
-**Bears on.** No erdosproblems.com problem directly; the card's mentions for
-[[../wiki/problems/irrationality/E0251/_index|#251]] and
-[[../wiki/problems/irrationality/E0252/_index|#252]] rest on its p. 2, not on this
-corollary.

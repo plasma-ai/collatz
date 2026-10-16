@@ -59,12 +59,3 @@ then gives the product.
 [[teravainen_2018_binary_correlations_multiplicative_functions/theorem_1_11|Theorem 1.11]],
 and through it
 [[teravainen_2018_binary_correlations_multiplicative_functions/theorem_1_4|Theorem 1.4]].
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0928/_index|Problem 928]]: the
-  problem asks whether the set of $n$ with $P(n)<n^{\alpha}$ and
-  $P(n+1)<(n+1)^{\beta}$ has a density. The theorem gives the paper's set,
-  with $P^+(n)\le n^a$ and $P^+(n+1)\le n^b$, logarithmic density
-  $\rho(1/a)\rho(1/b)$; it does not show that the asymptotic density exists,
-  and the paper leaves Conjecture 1.13 open.

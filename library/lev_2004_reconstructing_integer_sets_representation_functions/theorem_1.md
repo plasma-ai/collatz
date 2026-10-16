@@ -74,8 +74,3 @@ $-T(2n)-T(n)$, and these vanish by the recursion.
 ## Dependencies
 
 No other result of the paper.
-
-## Bears on
-
-No Erdős problem in this corpus. The theorem answers, for $R^{(2)}$, a
-question the paper attributes to Sárközy.

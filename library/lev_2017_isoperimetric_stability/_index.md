@@ -1,15 +1,20 @@
 ---
 name: lev_2017_isoperimetric_stability
-title: "On Isoperimetric Stability"
+title: "Lev (2017): On Isoperimetric Stability"
 desc: |
-  Bounds from below the size of a set with small Cayley-graph edge boundary
-  and bounds from above the independent dimension of popular-difference sets.
+  If A, S lie in an abelian group, S is independent with least order d and
+  A has edge boundary at most (1-gamma)|S||A| along S, then |A| >=
+  4^((1-1/d) gamma |S|); hence the gamma-popular differences of A contain
+  at most log_2|A| / (2(1-1/p) gamma) independent elements, p the least
+  order of a nonzero element. Context for L528's pin-class Freiman dichotomy.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T20:35:00Z
 updated: 2026-10-08T16:43:12Z
 ---
 
-# On Isoperimetric Stability
+# Lev (2017): On Isoperimetric Stability
 
 [[_index|..]]
 
@@ -142,14 +147,14 @@ inequality obtained in the proof of Theorem 3 to arbitrary finite nonempty
 subsets of $\mathbb Z^n$. The structural classification of small-boundary sets
 and improvements for exponent at least $5$ are left open in Section 5.
 
-## Relation to E963
+## Independent and dissociated dimension
 
-For E963, write
+For a finite set $X$ of reals write
 
-$$d_D(X):=\max\{|D|:D\subseteq X\text{ is dissociated}\},\qquad f(N)=\min_{|X|=N}d_D(X).$$
+$$d_D(X):=\max\{|D|:D\subseteq X\text{ is dissociated}\}.$$
 
-The paper’s definition of dissociated is exactly the one needed here: all subset
-sums of $D$ are distinct, equivalently there is no nonzero relation $\sum_{d\in
+The paper calls $D$ dissociated when all subset sums of $D$ are distinct,
+equivalently when there is no nonzero relation $\sum_{d\in
 D}\varepsilon_dd=0$ with $\varepsilon_d\in\{-1,0,1\}$. Its principal notion of
 *independence* is substantially stronger over $\mathbb R$: an independent set
 has no nontrivial integer relation at all, hence is linearly independent over
@@ -160,7 +165,7 @@ $$d_I(X)\le d_D(X),$$
 and equality need not hold; for example, $\{1,2\}$ is dissociated but satisfies
 the integer relation $2\cdot1-2=0$. Consequently, Theorem 4’s upper bound on
 independent dimension cannot be converted into an upper bound on the
-dissociation number relevant to E963.
+dissociation number $d_D$.
 
 There is nevertheless a precise popular-difference consequence. If
 $B\subset\mathbb R$ is finite, $0<\gamma<1$, and an independent set $S$ of
@@ -181,33 +186,10 @@ further hypothesis stated) instead gives only
 
 $$|B|>\exp(c\gamma^2|S|),$$
 
-or $|S|<c^{-1}\gamma^{-2}\log|B|$, with an unspecified absolute constant. This
-is the paper’s result most directly aligned with E963’s notion.
+or $|S|<c^{-1}\gamma^{-2}\log|B|$, with an unspecified absolute constant.
 
-A possible use in E963 would be a counterexample strategy: if an $N$-element set
-$X\subset\mathbb R$ could be embedded in a popular-difference set $P_\gamma(B)$
-with $\gamma$ bounded away from zero and $|B|$ sufficiently small, the Section 5
-estimate would bound $d_D(X)$ from above. Alternatively, in a lower-bound
-argument it could control a high-multiplicity portion of the relation or
-difference structure. The paper supplies neither such an embedding nor a
-decomposition that covers an arbitrary $X$ by controlled popular-difference
-pieces.
-
-Accordingly, the connection is limited. All principal inequalities run from many
-internal translations to an *upper* bound on independent or dissociated
-dimension; E963 asks for a universal *lower* bound on dissociated dimension of
-an arbitrary real set. The compression argument and Theorem 3 might become
-useful if families of additive relations can be encoded as monotone multisets,
-but no such reduction is established. In particular, the paper neither proves
-$f(N)\ge\lfloor\log_2N\rfloor$ nor constructs a set violating it.
-
-**Bears on.** [[../wiki/problems/number_theory/E0963/_index|#963]]: the
-argument of Theorem 4, with Theorem 2 read for elements of infinite order,
-bounds from above the size of an independent set of nonzero reals inside a
-popular-difference set $P_\gamma(B)$ of reals; the unproved Section 5 remark
-bounds from above the size of a dissociated set $S$ for which some $A$ has
-$\partial_S(A)\le(1-\gamma)|A||S|$. The paper gives no bound on $f(N)$, and
-the limitations are stated in the relation section above.
+All principal inequalities run from many internal translations to an *upper*
+bound on independent or dissociated dimension.
 
 **Read status.** Claims checked: Theorems 1-4, Theorem 3′, Corollaries 1 and
 2, Examples 1-4, inequality (10) and the Section 5 remark were read clause by
@@ -230,3 +212,24 @@ remark). Claims 1 and 2 (p. 7) are proof steps of Theorem 2, summarized on its
 page.
 
 No file of this source is held, and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result.
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_div_carry/_index|The DIV/CARRY door's pin-class Freiman dichotomy]]
+on L528, a dormant entry demoted to sharpening-only after the dwell-cap
+theorem, proposes that the pin set lies in a proper generalized arithmetic
+progression of rank at most 2 generated by the carry cocycle, and its first
+test measures the doubling and Freiman rank of pin sets on small blocks,
+unbounded rank killing the entry. Theorem 4 bounds a dimension of this kind,
+for the popular differences of a set rather than for the set itself: in a
+torsion-free group independence is linear independence over the integers, so
+for finite $A\subseteq\mathbb Z^n$ and $0<\gamma<1$ the argument of Section 4
+with the infinite-order reading of Theorem 2 allows at most
+$(2\gamma)^{-1}\log_2|A|$ linearly independent $\gamma$-popular differences (an
+observation of this card, by the computation made above for reals).
+That bound grows with $|A|$, so it neither gives the rank at most 2 the entry
+proposes nor decides its kill test; inside $\mathbb Z$ any two nonzero integers
+satisfy an integer relation, so the theorem has content only for a model of
+the pin set in a group of higher rank, and it says nothing about doubling. No
+claim or lead cites the source.

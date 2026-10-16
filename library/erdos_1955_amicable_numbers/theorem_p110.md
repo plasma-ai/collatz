@@ -78,8 +78,8 @@ $\eta$ small these $a_i$ have density below $\varepsilon$.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0830/_index|Problem 830]]: the
-  problem's $A(x)$ counts amicable pairs with both members at most $x$, which
-  is at most the number of amicable numbers up to $x$, so the theorem gives
-  the upper bound $A(x)=o(x)$. It gives no lower bound and does not decide
-  whether there are infinitely many amicable pairs.
+Context only: the theorem gives density 0 for the members of 2-cycles of the
+aliquot map, the analogue the
+[[erdos_1955_amicable_numbers/_index|source card]] draws with the
+[[../wiki/problems/collatz/no_nontrivial_cycles/_index|no-nontrivial-cycles problem]];
+it does not exclude cycles.

@@ -113,7 +113,3 @@ It does not assert that every nonreal unit in the statement has a pair of
 multiplicatively independent conjugates: the statement includes roots of
 unity themselves. Nor does it decide the general integer scalar
 [[ailon_2004_torsion_points_curves_common_divisors/conjecture_a|Conjecture A]].
-
-**Bears on.** A matrix construction related to
-[[../wiki/problems/integer_sequences/E0820/_index|Problem 820]] and, contextually,
-[[../wiki/problems/integer_sequences/E0770/_index|Problem 770]].

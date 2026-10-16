@@ -113,10 +113,3 @@ $4\delta_i(1-\delta_i)$ from its displayed sum. The following calculation
 on pp. 394–395 establishes the normalized sum needed in (1). The proof
 here records that stronger, required estimate explicitly. These are
 compilation-supplied clarifications, not a claimed published erratum.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0002/_index|Problem 2]]: qualitative noncoverage
-  follows for sufficiently large minimum modulus.
-- [[../wiki/problems/integer_sequences/E0688/_index|Problem 688]]: this global density
-  theorem does not locate an uncovered integer in the prescribed $[1,n]$.

@@ -33,10 +33,8 @@ J. B. Kelly 60, 557, (1953)." (The volume printed as "1" is the Monthly's
 Kelly's solution and the case $k=2$ to Breusch's. Neither Monthly item is
 held in the library, and the paper gives no argument for either case.
 
-## Relation to Problem 252
+## Standing
 
-Problem 252 asks exactly this question for every $k\ge1$. The passage is a
-1957 statement of the conjecture with the two settled cases named; it is
-not a proof of anything, and the paper contains no result on the series.
-
-**Bears on.** [[../wiki/problems/irrationality/E0252/_index|#252]].
+The passage is a 1957 statement of the conjecture with the two settled cases
+named; it is not a proof of anything, and the paper contains no result on the
+series.

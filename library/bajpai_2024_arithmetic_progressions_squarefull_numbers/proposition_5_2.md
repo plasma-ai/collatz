@@ -2,8 +2,8 @@
 name: bajpai_2024_arithmetic_progressions_squarefull_numbers/proposition_5_2
 title: Infinite pairwise-coprime four-term squarefull progressions
 desc: |
-  Gives the elliptic-curve and congruence construction that resolves Erdos
-  Problem 937 unconditionally.
+  Gives the elliptic-curve and congruence construction of infinitely many
+  pairwise-coprime four-term squarefull progressions.
 created: 2026-09-05T02:28:09Z
 updated: 2026-10-07T15:37:17Z
 ---
@@ -353,8 +353,7 @@ $\gcd(N_0,6d)=1$. Every term in the progression is odd and coprime to
 $d$. A prime common to terms with indices $i<j$ must therefore divide
 $j-i\in\{1,2,3\}$. The prime $2$ is excluded by oddness, and the only
 pair at distance $3$ includes $N=N_0^2$, which is not divisible by $3$.
-Thus all six pairwise gcds are $1$. This proves Problem 937
-unconditionally.
+Thus all six pairwise gcds are $1$.
 
 **Verification.** The
 [verification script](evidence/verify_937_bajpai_examples.py) checks the two
@@ -370,5 +369,3 @@ any failed check, including under `python -O`.
 branch recorded on Proposition 5.1's page. The repair applies the paper's
 own recurrence (5) at different indices and is stated explicitly there;
 no author-issued correction is asserted.
-
-**Bears on.** [[../wiki/problems/diophantine_problems/E0937/_index|#937]].

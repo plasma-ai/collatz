@@ -84,10 +84,7 @@ its structure.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]:
-  background only. The theorem is the structural input to
-  [[zhelezov_palvolgyi_2020_query_complexity_polynomial_freiman_ruzsa_conjecture/theorem_1_3|Theorem 1.3]]
-  and
-  [[zhelezov_palvolgyi_2020_query_complexity_polynomial_freiman_ruzsa_conjecture/theorem_1_2|Theorem 1.2]],
-  applied there to the prime-valuation vectors of an integer set. On its own
-  it says nothing about sums and products of integers.
+- [[../wiki/research/g0_cycles/real_relaxation_barrier_l5/doors/s_unit_subspace_recast/_index|L5's S-unit door]]:
+  background only; the
+  [[zhelezov_palvolgyi_2020_query_complexity_polynomial_freiman_ruzsa_conjecture/_index|source card]]
+  states the tie.

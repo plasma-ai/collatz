@@ -38,7 +38,7 @@ the second, if $q=e^{2\pi i\tau}$ then by the Gelfond--Schneider theorem
 $\tau$ is not an algebraic irrationality, hence not congruent to $i$ or
 $\zeta$ under the modular group, and Corollary 1 applies.
 
-## Specialization to Problem 250
+## Specialization to q = 1/2
 
 $q=1/2$ is rational, hence algebraic, so $P(1/2)$ is transcendental. Since
 $P(1/2)=1-24\sum_{n\ge1}\sigma(n)/2^n$,
@@ -56,8 +56,8 @@ being images of $P(1/2),Q(1/2),R(1/2)$ under invertible affine maps with
 rational coefficients; Krattenthaler, Rivoal and Zudilin (J. Inst. Math.
 Jussieu 5 (2006), 53--79) record this consequence for
 $\zeta_q(2),\zeta_q(4),\zeta_q(6)$ with $1/q\in\mathbb Z\setminus\{0,\pm1\}$
-(not filed here). Problem 250 asks only for irrationality; transcendence
-is the stronger conclusion this source supplies.
+(not filed here). The irrationality alone had been proved earlier by
+Duverney (C. R. Acad. Sci. Paris, 1995) by a different method.
 
 ## Coverage
 
@@ -65,7 +65,7 @@ Statement and deduction read on the page images; the specialization is a
 two-line check made here. The proof of Theorem 1 was not read; the result
 is relied on as accepted literature (see the card).
 
-**Bears on.** [[../wiki/problems/irrationality/E0250/_index|#250]]: gives the
-transcendence, hence the irrationality, of the problem's number. The
-irrationality alone had been proved earlier by Duverney (C. R. Acad. Sci.
-Paris, 1995) by a different method.
+**Bears on.** Context for L601's q-series lead and the library's Mahler-value
+sources, as the
+[[nesterenko_1996_modular_functions_transcendence_questions/_index|source card]]
+states; no claim or lead consumes it.

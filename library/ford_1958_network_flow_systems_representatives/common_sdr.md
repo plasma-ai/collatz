@@ -35,8 +35,7 @@ including the empty-family case. $\square$
 
 **Bears on.** Common finite transversals. This is more than the
 separate Hall conditions for each family: the intersection term
-couples their possible choices of a shared range. No Erdős problem: the
-paper states no relation to a numbered Erdős problem.
+couples their possible choices of a shared range.
 
 **Prescribed-multiplicity comparison.**
 [[welsh_1969_transversal_theory_matroids/theorem_12|Welsh (1969), Theorem 12]]

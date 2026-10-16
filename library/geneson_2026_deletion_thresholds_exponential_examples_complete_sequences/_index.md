@@ -1,36 +1,36 @@
 ---
 name: geneson_2026_deletion_thresholds_exponential_examples_complete_sequences
-title: "Geneson: Deletion thresholds and exponential examples for complete sequences"
+title: "Geneson (2026): Deletion thresholds and exponential examples for complete sequences"
 desc: |
-  Classifies the deletion thresholds of Problem 348 (only m at most 1),
-  refutes Graham's conjecture that the floors of t times gamma to the n are
-  complete for every t and every base below the golden ratio (Problem 349),
-  and gives one such base with two coefficients of irrational ratio whose
-  interleaved floor sequences are all even, hence incomplete: a negative
-  answer to the every-base reading of the second question of Problem 354.
+  Deletion thresholds for complete sequences exist exactly for m at most 1,
+  and at one Salem base gamma in (6/5, 13/10) arbitrarily large t make every
+  floor of t gamma^n even, refuting Graham's completeness conjecture below the
+  golden ratio. A preprint; context for Mahler's 3/2 problem, since all floors
+  even means every fractional part of (t/2) gamma^n lies in [0, 1/2).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-28T03:20:00Z
-updated: 2026-10-08T03:51:43Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# Geneson: Deletion thresholds and exponential examples for complete sequences
+# Geneson (2026): Deletion thresholds and exponential examples for complete sequences
 
 [[_index|..]]
 
 [[geneson_2026_deletion_thresholds_exponential_examples_complete_sequences/corollary_12|corollary_12]]: At the Salem base of Theorem 9 there are positive coefficients of
 irrational ratio, neither sequence a tail of the other, whose interleaved
-floor sequences are all even and so not complete; the every-base reading of
-the second question of Problem 354 answered no.
+floor sequences are all even and so not complete; the variable-base
+two-sequence question, read for every base, answered no.
 
 [[geneson_2026_deletion_thresholds_exponential_examples_complete_sequences/theorem_1|theorem_1]]: For 0 <= m < n, a nondecreasing integer sequence whose completeness
 survives every removal of m terms and is destroyed by every removal of n
-terms exists exactly when m is 0 or 1; the classification Problem 348
-asks for, as a preprint claim.
+terms exists exactly when m is 0 or 1; a preprint claim.
 
 [[geneson_2026_deletion_thresholds_exponential_examples_complete_sequences/theorem_9|theorem_9]]: At one Salem number gamma between 6/5 and 13/10 there are arbitrarily large
 t with every floor of t gamma to the n even, so the sequence is not
 complete; a counterexample to Graham's conjecture for bases below the
-golden ratio (Problem 349).
+golden ratio.
 
 ***
 
@@ -63,8 +63,7 @@ collects the sums of finitely many terms at distinct indices, the empty sum
 $0$ included; equal values at different indices are different
 occurrences, and deleting means removing one occurrence; $A$ is complete
 when all large enough integers lie in $FS(A)$ (eventual completeness). The
-paper says these match Erdős and Graham's 1980 monograph (p. 54 there);
-they are also the multiset reading of Problem 354.
+paper says these match Erdős and Graham's 1980 monograph (p. 54 there).
 
 Three results are consumed here.
 
@@ -78,8 +77,7 @@ Three results are consumed here.
   $\ge T$ among its finite subset sums, for an integer $T\ge1$, and its
   partial sums $S_j$ satisfy $S_j-b_{j+1}\to\infty$, then for all large
   $N$ every integer in $[T,S_N-T]$ is a sum of distinct terms among
-  $b_1,\ldots,b_N$. The paper says this answers Problem 348, and notes
-  that the erdosproblems.com discussion records van Doorn's exclusion of $m\ge2$
+  $b_1,\ldots,b_N$. The paper notes van Doorn's exclusion of $m\ge2$
   under the stronger requirement that every positive integer be
   represented.
 - Theorem 9 (p. 11): the Salem number $\gamma$ with minimal polynomial
@@ -88,7 +86,7 @@ Three results are consumed here.
   terms $\lfloor t\gamma^n\rfloor$, $n\ge0$, are even, so none of these
   sequences is complete. This refutes the suggestion of Graham
   (1964, 1971) and of the 1980 monograph that $\lfloor t\gamma^n\rfloor$
-  is complete for all $t>0$ and $1<\gamma<\varphi$ (Problem 349). The
+  is complete for all $t>0$ and $1<\gamma<\varphi$. The
   construction is existential (Lemma 10, Dubickas's theorem, with the
   sign adjustment of Proposition 11) and gives no explicit $t$; by van
   Doorn's computer-assisted Proposition 8 every such $t$ exceeds $5$
@@ -104,26 +102,12 @@ Three results are consumed here.
   The paper states (p. 2; the second point again on p. 13) that this
   "answers negatively the variable-base extension of the two-sequence
   question" of Graham's Question 12 and the monograph's p. 58, and "does
-  not resolve the original base-2 question, recorded as Erdős Problem 354".
+  not resolve the original base-2 question".
 
-The introduction (pp. 1--3) surveys the base-$2$ literature on Problem
-354 (Hegyvári 1989 and 1994, Jiang and Ma, Fang and He, Hegyvári's sum of
-two subset sums for $1<a<2$) and cites Fan's Corollary 1.2 as a
-strong-completeness criterion.
-
-**Bears on.** [[../wiki/problems/additive_bases/E0354/_index|#354]]: Corollary 12
-(pp. 12--13) answers the second question negatively under the reading "for
-every $\gamma\in(1,2)$": for some $\gamma\in(6/5,13/10)$ and some
-$\alpha,\beta>0$ with irrational ratio the interleaved sequence is not
-complete; it says nothing about base $2$, as the paper states, and is a
-preprint. [[../wiki/problems/additive_bases/E0348/_index|#348]]: Theorem 1 (p. 1)
-classifies the pairs $(m,n)$ the problem asks for, $m\le1$ exactly, in the
-eventual-completeness reading; a preprint claim, its proof read for
-structure only. [[../wiki/problems/additive_bases/E0349/_index|#349]]: Theorem 9 (p. 11)
-refutes Graham's conjectured completeness for all $t>0$, $1<\gamma<\varphi$
-at one Salem base, without classifying the pairs $(t,\gamma)$; consistent
-with the region van Doorn proved complete (van Doorn's Proposition 8 forces the
-coefficient past $5$).
+The introduction (pp. 1--3) surveys the literature on the base-$2$
+two-sequence question (Hegyvári 1989 and 1994, Jiang and Ma, Fang and He,
+Hegyvári's sum of two subset sums for $1<a<2$) and cites Fan's Corollary 1.2
+as a strong-completeness criterion.
 
 **Results.**
 
@@ -138,3 +122,21 @@ coefficient past $5$).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Every floor $\lfloor t\gamma^n\rfloor$ is even exactly when
+every fractional part $\{(t/2)\gamma^n\}$ lies in $[0,1/2)$, so
+[[geneson_2026_deletion_thresholds_exponential_examples_complete_sequences/theorem_9|Theorem 9]]
+gives, at one Salem base $\gamma\in(6/5,13/10)$, multipliers $x=t/2$ with
+every $\{x\gamma^n\}$, $n\ge0$, in $[0,1/2)$: the condition that defines a
+Z-number in
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]],
+with $\gamma$ in place of $3/2$. The construction runs through Dubickas's
+fractional-part theorem, which needs a Pisot or Salem base and keeps every
+$\{\xi\gamma^n\}$, $n\ge1$, near $1/q$ where the minimal polynomial takes the
+value $-q$ at $1$. The base $3/2$ is not an algebraic integer, so nothing
+here transfers to Z-numbers, and the paper says nothing about the base $3/2$.
+The source is context for the floors and fractional parts of $x\alpha^n$, and
+at most a possible technique for confinement at algebraic-integer bases; no
+claim consumes it.

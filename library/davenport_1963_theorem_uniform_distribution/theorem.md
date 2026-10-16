@@ -95,15 +95,13 @@ The general theorem the paper cites for the step from (11) to (13) (Weyl
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0492/_index|Problem 492]]: the deduction after the
-  Theorem is erdosproblems.com's "Davenport and Erdős [DaEr63] proved it is true
-  if $a_n\gg n^{1/2+\epsilon}$": if the number of terms $z_j<N$ is
-  $\ll N^{2-\delta}$ then $z_j\gg j^{1/(2-\delta)}=j^{1/2+\epsilon}$ with
-  $\epsilon=\delta/(4-2\delta)$, and conversely a sequence with
-  $z_j\gg j^{1/2+\epsilon}$ has $\ll N^{1/(1/2+\epsilon)}=N^{2-\delta'}$
-  terms below $N$ (an authored one-line remark; Schmidt's 1969 paper states
-  the case as "$x_n\gg n^{1/2+\delta}$"). The theorem is for real sequences
-  $z_j$ with $z_{j+1}/z_j\to1$; the problem's $A\subseteq\mathbb N$ is a
-  special case. The paper's closing question (10) on p. 4, whether
-  $F_\alpha(N,S)/N\to m(S)$ for a measurable $S\subseteq(0,1)$, is
-  Khintchine's problem, not this one.
+Context for
+[[../wiki/theory/wall/strips/L320_pinch_width_classification/_index|L320]], as
+the [[davenport_1963_theorem_uniform_distribution/_index|source card]]
+explains; not consumed. The counting condition of the deduction (9) is a
+growth condition: if the number of terms $z_j<N$ is $\ll N^{2-\delta}$ then
+$z_j\gg j^{1/(2-\delta)}=j^{1/2+\epsilon}$ with
+$\epsilon=\delta/(4-2\delta)$, and conversely a sequence with
+$z_j\gg j^{1/2+\epsilon}$ has $\ll N^{1/(1/2+\epsilon)}=N^{2-\delta'}$
+terms below $N$ (an authored one-line remark; Schmidt's 1969 paper states
+the case as "$x_n\gg n^{1/2+\delta}$").

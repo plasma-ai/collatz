@@ -1,14 +1,20 @@
 ---
 name: alon_1996_sure_monochromatic_subset_sums
+title: "Alon–Erdős (1996): Sure monochromatic subset sums"
 desc: |
   Determines up to logarithmic factors the least number of colors needed to
-  color 1..n-1 with no monochromatic subset summing to n.
+  color 1..n-1 with no monochromatic subset summing to n, the lower bound
+  through Sárközy's theorem that the subset sums of a dense set contain a long
+  arithmetic progression; a possible covering tool for the subset-sum image
+  mod M in L526's corner window.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# alon_1996_sure_monochromatic_subset_sums
+# Alon–Erdős (1996): Sure monochromatic subset sums
 
 [[_index|..]]
 
@@ -35,8 +41,7 @@ carry this to sets of primes, and it is applied to a monochromatic set of
 primes between n^{2/3} log^{1/3} n/200 and n^{2/3} log^{1/3} n/100, which the
 pigeonhole principle and the prime number theorem supply.
 The authors state they suspect the upper bound is nearer the truth, leaving the
-exact order open, which is exactly the content of problem 360 on the minimum
-number of colors avoiding monochromatic subset sums equal to n.
+exact order open.
 
 Source:
 <https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/74/3/108987/sure-monochromatic-subset-sums>.
@@ -48,8 +53,6 @@ license with no version or URL named
 site footer "Copyright © 2026 by IMPAN. All rights reserved." speaks for the
 site, not the article.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0360/_index|#360]]
-
 **Results.**
 
 - Theorem 1.1: There are positive constants c_1, c_2 with c_1 n^{1/3}/log^{4/3}
@@ -60,3 +63,22 @@ site, not the article.
   <= s, the sets B_p of multiples of primes p <= s not dividing n, and blocks
   of at most s of the sieve leftovers (all below n/s) cover {1,...,n-1} with no
   class containing a subset summing to n.
+
+## Bears on
+
+**Bears on.** A weak, one-remove link and a possible technique, not a consumed
+result. In
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|the corner window's p-adic depth wall]]
+(Theorem 7, a candidate proof awaiting adversarial audit), the carry set of a
+cell contains a translate of the subset sums of s weights 3^{k-i} 2^{2i-2},
+each a unit modulo every M prime to 6, so its image mod M is all of Z/M and
+such a modulus excludes nothing when M <= s+1; above that bound the covering
+rests on computation only. Lemma 3.2 here prints the same growth step: d-1
+positive integers prime to d have subset sums in every class mod d. Sárközy's
+theorem (Theorem 3.1), that the subset sums of a set of 1000(m log m)^{1/2}
+elements of {1,...,m} contain a long arithmetic progression, is a candidate
+tool for proving larger moduli blind as well, but it does not apply as stated:
+it needs a set dense in an interval, while the weights grow geometrically.
+Covering only shows that a modulus excludes nothing, and it says nothing at the
+full modulus Delta, which sits above the covering threshold. No claim or lead
+cites the source.

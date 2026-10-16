@@ -50,13 +50,3 @@ None beyond the definitions of Section 3.
 Mathematical Physics 207 (1999), 43--66, DOI 10.1007/s002200050717, the
 edition read for the
 [[vardi_1999_deterministic_percolation/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/primes/E1212/_index|Problem 1212]]: the proposition
-  concerns the same adjacency on coprime pairs, taken over all of
-  $\mathbf Z^2$ and with no restriction on the coordinates. The component
-  it identifies is built from the line with second coordinate $1$ and from
-  segments with a prime first coordinate. The paper does not consider paths
-  that avoid coordinate $1$ or pairs of primes, so the proposition does not
-  address the problem's question.

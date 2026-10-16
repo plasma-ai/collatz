@@ -63,9 +63,7 @@ and Lemma 4.1 (p. 12).
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0475/_index|Problem 475]]: an
-  input to the medium range of the problem. Corollary 4.2 (p. 13), its
-  version for a random chain $R_1\subseteq\cdots\subseteq R_k$ of given
-  sizes, bounds the bad events of Lemmas 5.1--5.3 in the proof of
-  [[pham_2026_graham_s_rearrangement_conjecture/theorem_1_2|Theorem 1.2]].
-  The corollary says nothing about orderings on its own.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|padic_depth_wall]]:
+  context only, a possible technique for counting the carries in one residue
+  class modulo a prime dividing $2^A-3^K$, as the
+  [[pham_2026_graham_s_rearrangement_conjecture/_index|source card]] says.

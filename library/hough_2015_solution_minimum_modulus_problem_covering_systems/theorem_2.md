@@ -96,4 +96,6 @@ here. Positive total measure is explicit because the bias statistics
 divide by it. The product form avoids undefined inverse powers of a
 zero prime sum at an empty band.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].
+**Bears on.**
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's non-lift congruence-cover route]],
+as context and a possible technique only, as the source card states.

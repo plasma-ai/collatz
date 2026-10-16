@@ -1,32 +1,33 @@
 ---
 name: davenport_leveque_1963_uniform_distribution_relative_fixed_sequence
+title: "Davenport–LeVeque (1963): Uniform distribution relative to a fixed sequence"
 desc: |
   Proves that when the gaps of a fixed increasing sequence z_n decrease, the
   multiples kx (and more generally a_k x with a_{k+1} - a_k at least C a_k/k)
-  are uniformly distributed relative to the z_n for almost all x, removing
-  the earlier restriction that the gaps be O(1/z_n).
+  are uniformly distributed relative to the z_n for almost all x. Metric
+  context for the fractional parts of x (3/2)^n in Mahler's 3/2 problem.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T15:40:00Z
-updated: 2026-10-08T15:23:59Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# davenport_leveque_1963_uniform_distribution_relative_fixed_sequence
+# Davenport–LeVeque (1963): Uniform distribution relative to a fixed sequence
 
 [[_index|..]]
 
 [[davenport_leveque_1963_uniform_distribution_relative_fixed_sequence/theorem|theorem]]: If z_n - z_{n-1} decreases (in the wide sense) and z_n tends to infinity,
 and the positive reals a_k satisfy a_{k+1} - a_k at least C a_k / k for
 some C > 0, then a_k x is uniformly distributed modulo the sequence z_n
-for almost all x > 0; in particular for a_k = k; the decreasing-gap case
-of LeVeque's question, Problem 492.
+for almost all x > 0; in particular for a_k = k.
 
 ***
 
 H. Davenport and W. J. LeVeque, *Uniform distribution relative to a fixed
 sequence*, Michigan Math. J. 10 (1963), 315--319; DOI
 10.1307/mmj/1028998918 (Crossref record read 2026-09-18, issued August
-1963). Received March 14, 1963. The erdosproblems.com key DaLe63 for
-Problem 492.
+1963). Received March 14, 1963.
 
 **Copy read.** The copy read for this card
 is the journal's scan of the five printed pages (pp. 315--319; PDF p. $n$
@@ -106,16 +107,6 @@ All five pages were read on the page images. The Theorem is compiled as a
 statement with the proof pointer above; no step of the proof was checked
 and nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/number_theory/E0492/_index|#492]]: the Theorem
-(printed p. 315, PDF p. 1, page image) with $a_k=k$ is erdosproblems.com's
-"Davenport and LeVeque [DaLe63] proved this under the assumption that
-$a_n-a_{n-1}$ is monotonic" in its decreasing half, for real sequences
-$z_n$ with $z_n\to\infty$ (the problem's $a_{i+1}/a_i\to1$, here
-$z_{n+1}/z_n\to1$, is not assumed, and follows from the bounded gaps); the
-introduction's summary of LeVeque's 1953 results is the increasing half
-(uniform distribution for every $x>0$ when $z_n-z_{n-1}$ increases and
-$z_n/z_{n-1}\to1$).
-
 **Results.**
 
 - [[davenport_leveque_1963_uniform_distribution_relative_fixed_sequence/theorem|Theorem]]
@@ -126,3 +117,18 @@ $z_n/z_{n-1}\to1$).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, for
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]].
+Take $z_n=n$, whose gaps are constant and so decrease in the wide sense, which
+makes $\langle t\rangle_\Delta$ the ordinary fractional part, and
+$a_k=(3/2)^k$, for which $a_{k+1}-a_k=a_k/2$, so that (2) holds with
+$C=1/2$. The Theorem then gives that $x(3/2)^k$ is uniformly distributed
+modulo 1 for almost all $x>0$, so the Z-numbers of the problem, whose
+fractional parts all lie in $[0,1/2)$, form a Lebesgue-null set. That metric
+statement is all the paper could supply: it decides no single $x$, says
+nothing about whether a Z-number exists, and gives no count of the kind
+[[mahler_1968_powers_three_halves/statement_24|Mahler's result (24)]] gives.
+No lead or claim consumes the paper, and no verdict changes.

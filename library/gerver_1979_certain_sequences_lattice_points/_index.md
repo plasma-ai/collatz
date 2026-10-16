@@ -1,15 +1,20 @@
 ---
 name: gerver_1979_certain_sequences_lattice_points
+title: "Gerver–Ramsey (1979): On certain sequences of lattice points"
 desc: |
-  Gives an effective bound forcing K collinear points in long S-walks in Z^2,
-  and shows that in three dimensions an infinite S-walk can have a bounded
-  number of collinear points.
+  Makes effective the planar theorem that a long walk in Z^2 with steps from
+  a finite set has K collinear points, gives a walk with non-coplanar steps
+  and no 5^11 + 1 collinear points, and forces three equally spaced collinear
+  points in walks with three steps. Context at one remove for the corpus's
+  Sturmian/balance line on parity words.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T14:54:07Z
 ---
 
-# gerver_1979_certain_sequences_lattice_points
+# Gerver–Ramsey (1979): On certain sequences of lattice points
 
 [[_index|..]]
 
@@ -51,12 +56,10 @@ spaced collinear points, while summing the sequence i, j, i, k, i, j, i of
 orthonormal unit vectors gives an S-walk of length eight with no three
 collinear points. The final paragraph on p. 363
 leaves open whether some S in Z^n, in particular with n = 3, admits an
-infinite S-walk with no three collinear points; the case n = 3 is the
-question of [[../wiki/problems/discrete_geometry/E0193/_index|Problem 193]]. Bounded
-collinearity does not answer that question negatively. The later negative
-answer is
-[[discrete_geometry/cambie_kalviainen_2026_small_step_walk/theorem_1|Cambie
-and Kalviainen's Theorem 1]], which gives a different walk avoiding triples.
+infinite S-walk with no three collinear points. Bounded collinearity does not
+answer that question. The later answer for n = 3 is Theorem 1 of Stijn Cambie
+and Erik Kalviainen, *An infinite small-step $\mathbb{Z}^3$-walk with no
+collinear triple* (2026), which gives a different walk avoiding triples.
 
 Source: <https://msp.org/pjm/1979/83-2/p08.xhtml>.
 
@@ -68,19 +71,6 @@ formula fidelity coverage; it does not establish a complete proof
 reconstruction or independent proof acceptance. The issue's masthead page
 prints "Copyright © 1979 by Pacific Journal of Mathematics", not the article
 pages, every other right reserved.
-
-**Bears on.** [[../wiki/problems/discrete_geometry/E0193/_index|#193]]:
-[[gerver_1979_certain_sequences_lattice_points/theorem_2|Theorem 2]]
-(p. 360) gives, for every step set whose vectors do not all lie in one plane,
-an infinite walk with no 5^11 + 1 collinear points (the proof builds it for the
-three orthonormal unit vectors, a walk in Z^3); it does not exclude three
-collinear points, and the paper's final question (p. 363) leaves that
-case open.
-[[gerver_1979_certain_sequences_lattice_points/theorem_3|Theorem 3]]
-(p. 363) shows that every infinite walk whose step set has exactly three
-elements contains three collinear points.
-[[gerver_1979_certain_sequences_lattice_points/theorem_1|Theorem 1]]
-(p. 357) is the planar case.
 
 **Results.**
 
@@ -100,3 +90,21 @@ elements contains three collinear points.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The corpus's Sturmian/balance line classifies parity words by
+slope and balance:
+[[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346]] shows
+that no divergent orbit has a 1-balanced parity word, and
+[[../wiki/theory/g0_cycles/L367_rc0_statement/_index|L367]] excludes nontrivial
+cycles whose halving necklace is 1-balanced, at any slope; the
+[[dynamics_symbolic|symbolic-dynamics shelf]] holds their Sturmian sources.
+Read as a walk in Z^2 that takes one of two fixed lattice steps per letter, a
+binary word is an S-walk with a two-element step set, so
+[[gerver_1979_certain_sequences_lattice_points/theorem_1|Theorem 1]] puts the
+points at K of its indices on one line once the walk is long enough. That
+holds for every binary word: it separates no balanced word from an unbalanced
+one and says nothing about orbits. The Farey-fraction argument behind it is a
+possible technique for a planar reading of parity words; the source is context
+at one remove, not a consumed result.

@@ -97,4 +97,6 @@ admissible and a single class already attains sum $1$. The asymptotic
 question concerns $m\to\infty$. A statement that every finite sum is
 less than $1$ does not imply $\epsilon_m<1$ at every positive cutoff.
 
-**Bears on.** [[../wiki/problems/covering_systems/E1190/_index|Problem 1190]].
+**Bears on.** [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+context only, on disjoint residue-class families; the source card states
+the tie.

@@ -87,10 +87,7 @@ first proof; [[shkredov_yekhanin_2010_sets_large_additive_energy_symmetric_sets/
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0963/_index|Problem 963]]: the theorem
-  bounds from above the number of elements whose signed span contains an
-  energy-preserving subset, while the problem asks for a lower bound on the largest
-  dissociated subset of every $n$-element real set; the theorem is stated
-  for finite abelian groups, and the paper does not mention the problem. Its
-  sharpness example lives in $(\mathbb Z/2\mathbb Z)^n$ and gives no real
-  set.
+- [[kowalski_2024_exponential_sums_small_subgroups/_index|Kowalski (2024)]]: an
+  inverse theorem for large additive energy beside the Balog–Szemerédi–Gowers
+  step of that account of the Bourgain–Glibichuk–Konyagin bounds; context, as
+  the source card states, not consumed.

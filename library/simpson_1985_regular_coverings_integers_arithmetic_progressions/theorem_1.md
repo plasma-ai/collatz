@@ -103,7 +103,7 @@ corollary, rather than to this extracted statement alone.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E1189/_index|Problem 1189]]: every covering realization
-  of an irreducible covering set of distinct moduli is regular, since deleting
-  a progression while preserving coverage would give a covering proper subset
-  of the moduli. The theorem therefore constrains each such realization.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context only, for its residue-class partitions, as the
+  [[simpson_1985_regular_coverings_integers_arithmetic_progressions/_index|source card]]
+  states.

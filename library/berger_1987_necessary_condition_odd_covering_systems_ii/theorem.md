@@ -85,5 +85,5 @@ condition. In particular $s_1=1$ is allowed: then $\bar z_1=0$, and
 [[berger_1987_necessary_condition_odd_covering_systems_ii/six_prime_corollary|six-prime corollary]]
 uses the limit of these parameters to exclude $n=5$ as well.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0007/_index|Problem 7]], through
-historical necessary conditions on a hypothetical distinct odd cover.
+**Bears on.** The odd covering problem, through historical necessary
+conditions on a hypothetical distinct odd cover.

@@ -72,13 +72,5 @@ integer in $A_t+B$.
 The Borel-Cantelli lemma and standard almost-everywhere estimates for binary
 digits, which the paper uses without statement. Lorentz's bound (1) appears
 only in the context, as the result Theorem 2 shows cannot be improved in
-general; see
-[[additive_bases/lorentz_1954_problem_additive_number_theory/theorem_1|Lorentz's Theorem 1]].
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0032/_index|Problem 32]], as context
-  only. Theorem 2 concerns a sequence of positive lower density, which the
-  primes are not, so it gives no bound for the problem's set. It shows that
-  the exponent $2$ in the bound that Lorentz's (1) yields for sequences of
-  positive lower density cannot be lowered for every such sequence.
+general; see Theorem 1 of G. G. Lorentz, On a problem of additive number
+theory, Proc. Amer. Math. Soc. 5 (1954), 838-841.

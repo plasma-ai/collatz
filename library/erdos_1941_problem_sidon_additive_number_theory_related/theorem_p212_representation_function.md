@@ -55,10 +55,6 @@ Fabry's gap theorem (cited by name, without reference).
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0763/_index|Problem 763]]: if
-  $f(n)=k$ for $n\ge n_0$ with $k\ge1$, then $\sum_{m\le n}f(m)=kn+O(1)$.
-  The theorem therefore excludes the case of that problem's identity in which
-  the representation count is eventually constant; it does not exclude the
-  identity in general, which the paper states as its
-  [[erdos_1941_problem_sidon_additive_number_theory_related/conjecture_p214|conjecture (1)]].
-  This reduction is an observation of this page, not of the paper.
+- [[../wiki/research/g2_divergence/gf/_index|The orbit generating-function line]]:
+  context for its natural-boundary arguments, not a consumed result, as the
+  source card says.

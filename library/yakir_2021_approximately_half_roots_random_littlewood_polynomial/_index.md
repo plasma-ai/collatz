@@ -1,14 +1,20 @@
 ---
 name: yakir_2021_approximately_half_roots_random_littlewood_polynomial
+title: "Yakir (2021): Approximately half of the roots of a random Littlewood polynomial are inside the disk"
 desc: |
-  Proves that all but o(2^n) of the sign polynomials of degree n-1 have n/2 +
-  o(n) roots inside the unit disk.
+  A uniformly random polynomial of degree n-1 with coefficients +-1 has
+  n/2 + O(n^(9/10)) roots in the unit disk with probability tending to 1, from
+  a moment estimate for its logarithmic integral near the unit circle.
+  Random-model context for the zeros of truncations of the parity series
+  pi_n in L172's Probe D door.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T17:47:53Z
 ---
 
-# yakir_2021_approximately_half_roots_random_littlewood_polynomial
+# Yakir (2021): Approximately half of the roots of a random Littlewood polynomial are inside the disk
 
 [[_index|..]]
 
@@ -58,14 +64,6 @@ by step.
 
 Source: <https://arxiv.org/abs/2011.06234v2>.
 
-**Bears on.**
-
-- [[../wiki/problems/polynomials/E0522/_index|#522]]: the problem asks whether
-  the number R_n of roots in |z| <= 1 of a random +-1 polynomial of degree n
-  satisfies R_n/(n/2) -> 1 almost surely. Theorem 1 gives nu_n(D)/n -> 1/2 in
-  probability (degree n-1), with deviation below n^{9/10} with probability
-  tending to 1; it does not give almost sure convergence.
-
 **Results.**
 
 - [[yakir_2021_approximately_half_roots_random_littlewood_polynomial/theorem_1|Theorem 1 (pp. 1--2)]]: For random Littlewood polynomials of degree n-1,
@@ -77,3 +75,19 @@ Source: <https://arxiv.org/abs/2011.06234v2>.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Random-model context, not a consumed result.
+[[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/parity_series_probe/_index|L172's Probe D door]]
+attaches to each n the parity series pi_n(z) = sum_k (a_k mod 2) z^k, of
+radius 1 when infinitely many a_k are odd, and asks for any handle on its
+boundary behaviour on the unit circle. The truncations of pi_n are polynomials
+with coefficients 0 and 1;
+[[yakir_2021_approximately_half_roots_random_littlewood_polynomial/theorem_1|Theorem 1]]
+puts n/2 + O(n^{9/10}) of the n - 1 roots of a polynomial with independent
+uniform +-1 coefficients inside the unit disk, with probability tending to 1,
+so it offers at most a random model for where the zeros of such truncations
+sit relative to the circle. Its coefficients are random signs, not one orbit's
+parity word, and it says nothing about natural boundaries, rationality or any
+particular series; no lead or claim consumes it.

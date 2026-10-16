@@ -60,18 +60,7 @@ used as a black box.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0267/_index|Problem 267]]: through
-  [[badea_1987_irrationality_certain_infinite_series/corollary_1|Corollary 1]]
-  the paper derives
-  [[badea_1987_irrationality_certain_infinite_series/corollary_4|Corollary 4]],
-  the irrationality of $\sum_{n\ge1}1/F_{2^n+1}$, which is the single
-  instance $n_k=2^k+1$ of the problem. The Theorem states nothing about
-  other index sequences.
-- [[../wiki/problems/irrationality/E0243/_index|Problem 243]]: through
-  [[badea_1987_irrationality_certain_infinite_series/corollary_1|Corollary 1]],
-  a sequence of positive integers with rational reciprocal sum has
-  $a_{n+1}\le a_n^2-a_n+1$ for infinitely many $n$; the paper does not
-  give the problem's conclusion.
-- [[../wiki/problems/irrationality/E0263/_index|Problem 263]]: context
-  only. The problem page records a thread remark calling the Theorem a
-  stronger classical irrationality criterion; the paper addresses neither of the problem's questions.
+Context for the Mahler-value line of
+[[bell_bugeaud_coons_2015_mahler_numbers/_index|Bell–Bugeaud–Coons]], as the
+[[badea_1987_irrationality_certain_infinite_series/_index|source card]]
+explains; not consumed.

@@ -1,14 +1,19 @@
 ---
 name: christie_et_al_2020_classifying_minimal_vanishing_sums_roots_unity
-title: "Classifying minimal vanishing sums of roots of unity"
+title: "Christie–Dykema–Klep (2020): Classifying minimal vanishing sums of roots of unity"
 desc: |
-  A focused E0774 digest of the arXiv preprint.
+  A top-prime splitting test for vanishing and minimal vanishing sums of
+  roots of unity, and a hand classification of the minimal vanishing sums of
+  weight at most 16 into 76 types, all of height 1. Context for the leads
+  that work with nondegenerate vanishing sums; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T02:43:17Z
 updated: 2026-10-08T17:21:06Z
 ---
 
-# Classifying minimal vanishing sums of roots of unity
+# Christie–Dykema–Klep (2020): Classifying minimal vanishing sums of roots of unity
 
 [[_index|..]]
 
@@ -46,14 +51,11 @@ Conjecture 4.5 on pp. 16--17). The recursion rests on
 [[christie_et_al_2020_classifying_minimal_vanishing_sums_roots_unity/proposition_2_3|Proposition 2.3]]
 (p. 3): split along powers of its top prime $p$, a sum of square-free order
 vanishes exactly when its $p$ subsidiary sums have equal values, and three
-listed conditions then decide minimality.  A minimal sum is
-the circuit-like object relevant to relation hypergraphs: every forbidden
-relation contains a minimal one.  The type and parity bookkeeping expose how
-larger relations are assembled from prime cycles and smaller vanishing sums.
+listed conditions then decide minimality.  The type and parity bookkeeping
+expose how larger relations are assembled from prime cycles and smaller
+vanishing sums.
 
-For E0774 this gives a finite catalogue for testing low-weight portions of a
-roots-of-unity construction and may suggest bounded local templates for a
-Ramsey amplification.  It concerns nonnegative vanishing sums with
+The classification concerns nonnegative vanishing sums with
 multiplicity.  A signed \(\{-1,0,1\}\) relation is such a sum once each term
 \(-\omega\) is read as the root of unity \(-\omega\) (the paper's parity counts
 these signs, p. 5; Table 1 records it as the counts of odd-order and
@@ -72,16 +74,6 @@ Nothing here is independently reviewed. Result pages:
 and
 [[christie_et_al_2020_classifying_minimal_vanishing_sums_roots_unity/theorem_3_3|theorem_3_3]].
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0774/_index|E0774]]:
-[[christie_et_al_2020_classifying_minimal_vanishing_sums_roots_unity/proposition_2_3|Proposition 2.3]]
-(p. 3) tests whether a vanishing sum of roots of unity of square-free order,
-and so a signed relation read as one, is minimal, and
-[[christie_et_al_2020_classifying_minimal_vanishing_sums_roots_unity/theorem_3_3|Theorem 3.3]]
-(p. 8) lists the types of all minimal vanishing sums of at most 16 roots of
-unity, up to rotation, which the corpus reads as a catalogue for the
-low-weight relations of a roots-of-unity construction. The paper does not mention dissociated sets or the problem,
-and proves nothing about it.
-
 **Results.**
 
 - [[christie_et_al_2020_classifying_minimal_vanishing_sums_roots_unity/proposition_2_3|Proposition 2.3]]
@@ -93,3 +85,28 @@ and proves nothing about it.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, not a consumed result. Two leads work with
+vanishing sums that have no vanishing proper subsum. The
+[[../wiki/research/g2_divergence/exact_factorization_l393/leads/wave_minima_sunit_count/_index|wave_minima_sunit_count lead]]
+writes runs of anchor hops as nondegenerate signed vanishing sums of
+S-units and counts them through the unit-equation bound of
+[[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]],
+and the
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/character_one_bit_ceiling/_index|character_one_bit_ceiling lead]]
+records that a primitive vanishing sum of $m\ge3$ unit powers modulo
+$\Delta$ has no consequence a multiplicative character can read. A minimal
+vanishing sum of $m$ roots of unity, divided by minus one of its terms, is a
+nondegenerate solution in roots of unity of an $(m-1)$-term unit equation,
+the torsion case of the solutions L611 counts, and this paper describes
+those solutions exactly at low weight: the splitting test of
+[[christie_et_al_2020_classifying_minimal_vanishing_sums_roots_unity/proposition_2_3|Proposition 2.3]]
+and the 76 types of weight at most 16 of
+[[christie_et_al_2020_classifying_minimal_vanishing_sums_roots_unity/theorem_3_3|Theorem 3.3]].
+It supplies nothing for the leads as they stand. The terms of the first are
+powers of 2 and 3 times orbit values, of infinite multiplicative order, so
+roots of unity enter only as the signs $\pm1$; the second works modulo
+$\Delta$, where a vanishing sum of unit powers need not come from a
+vanishing sum of complex roots of unity. No claim or lead cites the paper.

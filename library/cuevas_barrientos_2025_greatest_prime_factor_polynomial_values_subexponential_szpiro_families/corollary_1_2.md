@@ -38,7 +38,9 @@ $\epsilon>0$ (a filing remark).
 **Dependencies.**
 [[cuevas_barrientos_2025_greatest_prime_factor_polynomial_values_subexponential_szpiro_families/theorem_1_1|Theorem 1.1]].
 
-**Bears on.** No Erdős problem is linked to this result here.
+**Bears on.**
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider/_index|The abc_strip_collapse_rider lead]]:
+indirect context only, as the source card states; no statement transfers.
 
 **Living verification.** Needs review. The arXiv v3 PDF named above was
 read on pp. 1--2 for this record; the statement comparison covers the

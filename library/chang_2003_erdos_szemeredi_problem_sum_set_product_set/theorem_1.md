@@ -80,12 +80,7 @@ Theorem 1 does not repeat.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]: the
-  problem asks whether $\max(\lvert A+A\rvert,\lvert AA\rvert)\gg_\epsilon
-  \lvert A\rvert^{2-\epsilon}$ for finite sets of integers. The case $h=2$,
-  (0.16), gives $\lvert A+A\rvert>36^{-\alpha}\lvert A\rvert^2$ for every
-  finite set of positive integers with $\lvert AA\rvert<\alpha\lvert
-  A\rvert$, so the inequality holds, with exponent $2$ and a constant
-  depending on $\alpha$, for sets of positive integers whose product set has
-  fewer than $\alpha\lvert A\rvert$ elements for a fixed $\alpha$. It says
-  nothing about sets with larger product sets.
+Indirect context for sums of distinct $\{2,3\}$-units on the
+[[diophantine_s_unit|S-unit shelf]]; the
+[[chang_2003_erdos_szemeredi_problem_sum_set_product_set/_index|source card]]
+states the tie.

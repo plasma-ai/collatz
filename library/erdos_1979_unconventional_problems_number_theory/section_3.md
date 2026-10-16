@@ -86,9 +86,6 @@ $$
 
 The display is printed with the slash and the dots exactly as shown; the
 denominator is the product $\log n\cdot\log\log n\cdot\log\log\log\log n$.
-$B$ is the inverse of the covering function $Y$ of Problem 687 ($B(n)$ is
-the least $x$ with $Y(x)\ge n$) and equals the $S(n)$ of Problem 929; both
-identifications are made on those problem pages.
 
 **The truncated covering exponent and the $r$-fold question (p. 79).**
 "Recently, I considered the following modification of the above problem.
@@ -102,9 +99,8 @@ integer $x\le n$ satisfies at least $2$ (or at least $r$) of the congruences
 $x\equiv c_p\pmod p$?" The word "smallest" is as printed; the 1980 survey
 (Ann. Discrete Math. 6, p. 106) defines the same quantity as "the largest
 number" for which such a system exists, which is the meaningful reading
-(admissible exponents form a down-set), and erdosproblems.com's Problem 688 says
-"maximal". No proof of the lower bound and no qualification on $n$ in the
-$r$-fold question are given.
+(admissible exponents form a down-set). No proof of the lower bound and no
+qualification on $n$ in the $r$-fold question are given.
 
 **Source.** P. Erdős, *Some unconventional problems in number theory*, Acta
 Math. Acad. Sci. Hungar. 33 (1979), 71--80; Section 3, printed pp. 78--79
@@ -130,25 +126,8 @@ references in the text; neither paper was read for this card.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0687/_index|Problem 687]]: the $B(n)$ passage is
-  erdosproblems.com's cited origin ([Er79d, p. 79]); $B$ is the inverse of $Y$.
-- [[../wiki/problems/integer_sequences/E0688/_index|Problem 688]]: the definition of
-  $\varepsilon_n$, the question $\varepsilon_n\to0$ and the asserted bound
-  $\varepsilon_n>c\log\log\log n/\log\log n$.
-- [[../wiki/problems/integer_sequences/E0689/_index|Problem 689]]: the $r$-fold question,
-  with $r=2$ as the erdosproblems.com statement; no "sufficiently large $n$" is
-  printed.
-- [[../wiki/problems/integer_sequences/E0929/_index|Problem 929]]: $B(n)$ is the problem's
-  $S(n)$; Erdős's "It is likely that $B(n)>n^{1-\varepsilon}$" is the
-  problem's displayed question, and Iwaniec's $B(n)>c\sqrt n$ its best
-  lower bound as attested here.
-- [[../wiki/problems/integer_sequences/E0457/_index|Problem 457]] and
-  [[../wiki/problems/integer_sequences/E1181/_index|Problem 1181]]: the $q(n,k)$ passage
-  (display (10) page).
-- [[../wiki/problems/integer_sequences/E0451/_index|Problem 451]]: the $m_n$ question, a
-  shifted variant of that problem's $n_k$ (the block of length $n$ starts
-  at $m_n$ and the excluded primes lie in $(n,2n)$).
-- [[../wiki/problems/integer_sequences/E0677/_index|Problem 677]]: the least common
-  multiple conjecture for $m\ge n+k$ and the stronger conjecture that two
-  blocks of $k>2$ consecutive integers cannot have the same set of prime
-  factors except finitely often.
+The covering passages are context for the residue-class partitions of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]],
+as the
+[[erdos_1979_unconventional_problems_number_theory/_index|source card]]
+explains; nothing in the corpus consumes the section.

@@ -52,17 +52,3 @@ holds. Corollary 1 follows from (1) by Stirling's formula, as the paper notes
 ## Dependencies
 
 None outside the paper (Lemma 1 is the union bound).
-
-## Bears on
-
-- [[../wiki/problems/ramsey_theory/E1029/_index|Problem 1029]]: the bound
-  $R(k)\ge(1+o(1))k2^{k/2}/(e\sqrt2)$ the erdosproblems.com commentary quotes;
-  it bounds $R(k)/(k2^{k/2})$ below by a constant and says nothing about
-  divergence.
-- [[../wiki/problems/ramsey_theory/E0077/_index|Problem 77]]: the source read here for
-  $\liminf_{k\to\infty}R(k)^{1/k}\ge\sqrt2$, the lower end of the interval
-  in which the limit, if it exists, must lie.
-- [[../wiki/problems/ramsey_theory/E1015/_index|Problem 1015]]: the source read here for the
-  exponential lower bound on $R(k-1)\le r(k,k-1)$ that turns Theorem 6 of
-  Burr, Erdős and Spencer (1975) into negative answers to that page's two
-  closing questions.

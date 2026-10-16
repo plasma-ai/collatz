@@ -62,7 +62,6 @@ and, through Lemma 2, of
 
 ## Bears on
 
-No Erdős problem in the corpus directly; it is the counting tool behind
-[[erdos_1956_pseudoprimes_carmichael_numbers/inequality_6|inequality (6)]],
-which bears on
-[[../wiki/problems/integer_sequences/E1057/_index|Problem 1057]].
+- [[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]]: the
+  smooth-number count behind the order-of-2 split, a possible technique and
+  not a consumed result, as the [[erdos_1956_pseudoprimes_carmichael_numbers/_index|source card]] says.

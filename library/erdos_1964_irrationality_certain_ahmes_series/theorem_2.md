@@ -57,7 +57,9 @@ Nothing here is independently reviewed.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0243/_index|Problem 243]]: background
-  only. Theorem 2 concerns sequences where $n_k^2/n_{k+1}$ need not tend to
-  $1$ and gives no recurrence, so it does not give the problem's
-  conclusion for any class of sequences.
+No corpus page uses this result. The
+[[erdos_1964_irrationality_certain_ahmes_series/_index|source card]]
+sets the paper's irrationality criteria beside the 2-adic questions of L527's
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/sparse_twist_minimal_fold/_index|sparse-twist minimal-fold lead]]
+and of
+[[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]].

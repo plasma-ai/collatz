@@ -76,19 +76,6 @@ mean of squares, used through $\sum\frac12A_u(A_u-1)$.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0030/_index|Problem 30]]: the problem's
-  $h(N)$ is $\Phi(N)$, and the form proved gives
-  $h(N)\le N^{1/2}+O(N^{1/4})$. The problem asks whether the error term is
-  $O_\epsilon(N^\epsilon)$ for every $\epsilon>0$; this bound does not decide
-  it.
-- [[../wiki/problems/integer_sequences/E0329/_index|Problem 329]]: for an
-  infinite Sidon set $A$, each $A\cap\{1,\ldots,N\}$ is a Sidon subset of
-  $\{1,\ldots,N\}$, so the theorem gives
-  $\limsup|A\cap\{1,\ldots,N\}|/N^{1/2}\le1$. The problem asks how large this
-  $\limsup$ can be; the bound caps it at $1$ and does not determine it.
-- [[../wiki/problems/additive_bases/E0864/_index|Problem 864]]: the theorem
-  needs every sum to be represented at most once and does not apply to sets
-  with one exceptional sum. The
-  [[erdos_1941_problem_sidon_additive_number_theory_related/_index|source card]]
-  records how the same window count adapts to give a weaker bound there; that
-  adaptation is the card's, not the paper's.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|The closed theta_phase_certificate lead]]:
+  context for its Sidon-type window count, not a consumed result, as the
+  source card says.

@@ -5,8 +5,8 @@ desc: |
   Glibichuk's 2006 theorem that for every epsilon > 0, every sufficiently
   large prime p and every residue a modulo p there are pairwise distinct
   positive integers x_1, ..., x_N at most p^epsilon, N = 8([1/epsilon+1/2]+1)^2,
-  whose inverses modulo p sum to a; the bound of order epsilon^{-2} for
-  Problem 1180, improving Shparlinski's epsilon^{-3}.
+  whose inverses modulo p sum to a; a bound of order epsilon^{-2} on the
+  number of summands, improving Shparlinski's epsilon^{-3}.
 created: 2026-09-18T15:30:00Z
 updated: 2026-10-08T15:25:55Z
 ---
@@ -87,11 +87,3 @@ that the sums in that set are pairwise distinct and that the set is
 antisymmetric (pp. 391--392). Chebyshev's lower bound $\pi(x)\ge Cx/\ln x$
 on the number of primes up to $x$, used to show that the set has more than
 $\sqrt p$ elements for large $p$ (p. 393).
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E1180/_index|Problem 1180]]: the bound
-  $C_\varepsilon\ll\varepsilon^{-2}$ erdosproblems.com credits to Glibichuk, in
-  the stronger form with pairwise distinct summands, for all sufficiently large
-  $p$; the finitely many smaller primes are covered on the problem page by an
-  authored remark (with repetition allowed) and by Croot's Theorem 2.

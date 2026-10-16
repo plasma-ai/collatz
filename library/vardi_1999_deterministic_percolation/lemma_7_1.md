@@ -57,12 +57,3 @@ reviewed.
 Mathematical Physics 207 (1999), 43--66, DOI 10.1007/s002200050717, the
 edition read for the
 [[vardi_1999_deterministic_percolation/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/primes/E1212/_index|Problem 1212]]: the lemma places
-  in the infinite component of the problem's graph, taken over all of
-  $\mathbf Z^2$, a line with a coordinate $1$, segments with a prime first
-  coordinate and segments with a prime second coordinate. The paper does
-  not consider paths that avoid coordinate $1$ or pairs of primes, so the
-  lemma does not address the problem's question.

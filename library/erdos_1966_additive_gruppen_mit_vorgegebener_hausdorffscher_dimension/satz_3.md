@@ -66,12 +66,3 @@ Hypothèse du continu (2nd ed., New York 1956).
 Hausdorffscher Dimension, J. Reine Angew. Math. 221 (1966), 203--208; the
 edition read is named on the
 [[erdos_1966_additive_gruppen_mit_vorgegebener_hausdorffscher_dimension/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/analysis/E1154/_index|Problem 1154]]: Satz 3 shows,
-  under the continuum hypothesis, that an additive group of reals of
-  dimension 1 need not have subgroups of every intermediate dimension. The
-  section 6 remark concerns a field meeting every null set countably; the
-  paper states no Hausdorff dimension for any field and calls the field
-  question unsolved (p. 203).

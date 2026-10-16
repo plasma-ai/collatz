@@ -59,11 +59,3 @@ $\sum_{r\ge1}2^{-r}\log(1+1/r)=\sum_{r\ge2}2^{-r}\log r=c_0$.
 
 The digit criterion (1) of the same paper (p. 84); Mertens' theorem on
 $\sum1/p$.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0377/_index|Problem 377]]: the
-  problem asks whether $f(n)$ is bounded by an absolute constant for all
-  $n$. Theorem 2 shows only that $f$ is bounded on average, with mean $c_0$;
-  it does not decide the question, which the authors say on p. 83 they
-  cannot decide.

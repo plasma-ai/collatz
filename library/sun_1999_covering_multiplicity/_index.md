@@ -1,15 +1,20 @@
 ---
 name: sun_1999_covering_multiplicity
-title: On covering multiplicity
+title: "Sun (1999): On covering multiplicity"
 desc: |
-  Relates the multiplicity of a congruence covering to repeated fractional
-  subset sums, and gives constraints on the moduli of minimal multiple covers.
+  The covering multiplicity of a finite system of residue classes forces
+  repeated fractional parts among subset sums of reciprocal moduli, which
+  constrains the moduli of m-covers and minimal m-covers. Context for the
+  multiplicity-one partitions and window counts of L568's non-lift cover
+  route; nothing consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-05T23:26:28Z
 updated: 2026-10-08T14:56:45Z
 ---
 
-# On covering multiplicity
+# Sun (1999): On covering multiplicity
 
 [[_index|..]]
 
@@ -70,29 +75,6 @@ It prints no copyright or license line; the publisher's article page
 2026-10-07) prints "© Copyright 1999 American Mathematical Society", so the
 term is reserved.
 
-**Bears on.**
-[[../wiki/problems/covering_systems/E0947/_index|#947]]:
-[[sun_1999_covering_multiplicity/remark_2|Remark 2]]
-(p. 4) extends Erdős's statement that every 1-cover with distinct moduli
-above 1 has reciprocal sum above 1; with the paper's (3), by which an exact
-1-cover has reciprocal sum exactly 1, that statement excludes an exact cover
-with distinct moduli above 1. The paper does not draw this conclusion, and
-the remark's first inequality is cited from the author's 1996 paper rather
-than proved here.
-[[../wiki/problems/covering_systems/E1189/_index|#1189]]: a covering choice
-of residues on an irreducible covering set is a minimal 1-cover, so
-consequence (b) of
-[[sun_1999_covering_multiplicity/theorem_1|Theorem 1]]
-(p. 2) and
-[[sun_1999_covering_multiplicity/corollary_4|Corollary 4]]
-(p. 4) apply to it with $m=1$; they constrain the moduli (for instance
-$n_t\le2^{k-1}$ for each $t$, derived on the Theorem 1 page) but do not
-count irreducible covering sets, which the paper does not discuss.
-[[../wiki/problems/integer_sequences/E1205/_index|#1205]] cites the
-card as context only: that problem chooses the classes and restricts the
-covered integers to those up to $x$, so Theorem 1 does not apply to it as
-stated.
-
 **Read status.** Claims checked: the statements of Theorem 1, consequences
 (a) and (b), Corollaries 2 and 4 and Remark 2 were read clause by clause on
 the page images. The proofs were read but not checked step by step, and
@@ -140,3 +122,23 @@ nothing here is independently reviewed.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.**
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's non-lift congruence-cover route]]
+licenses anchors by residue classes modulo a certified divisor of the period,
+records designs that partition each coset's full period at multiplicity exactly
+one, and counts the licensed anchors in every window. This paper is the theory
+of covering multiplicity for finite systems of residue classes with several
+moduli: by its (3) the reciprocal moduli of a system sum to at least its
+covering multiplicity, with equality exactly for an exact cover; Theorem 1
+forces repeated fractional parts among subset sums of reciprocal moduli, from
+which Corollaries 2 and 4 constrain the moduli of m-covers and of minimal
+m-covers. That is context and a possible technique for a multiplicity-one design
+that mixes several moduli, not a consumed result: the route's recorded designs
+use one modulus, where a full set of classes is trivially an exact cover; the
+paper measures multiplicity pointwise, as a minimum over all integers, and says
+nothing about counts in windows of consecutive positions, which the route
+obtains as CRT-exact counts; and Remark 2 rests on an inequality cited from the
+author's 1996 paper. No claim or lead cites the source.

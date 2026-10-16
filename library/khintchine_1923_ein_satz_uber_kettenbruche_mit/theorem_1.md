@@ -53,7 +53,3 @@ None in the corpus.
 **Source.** A. Khintchine, Ein Satz über Kettenbrüche, mit arithmetischen
 Anwendungen, Math. Z. 18 (1923), 289--306; the edition read is named on the
 [[khintchine_1923_ein_satz_uber_kettenbruche_mit/_index|source card]].
-
-## Bears on
-
-No Erdős problem directly.

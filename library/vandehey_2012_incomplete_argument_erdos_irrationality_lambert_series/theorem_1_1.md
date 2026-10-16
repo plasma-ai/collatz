@@ -68,10 +68,3 @@ proof to follow. Nothing here is independently reviewed.
 ## Dependencies
 
 External: Erdős's 1948 argument, cited and not reproduced.
-
-## Bears on
-
-- [[../wiki/problems/irrationality/E1049/_index|Problem 1049]]: the case
-  $\mathcal A=\{1\}$ gives irrationality of $\sum\tau(n)t^{-n}$ for every
-  integer $t>1$, the integer case already credited to Erdős; it says nothing
-  about non-integer rational $t$.

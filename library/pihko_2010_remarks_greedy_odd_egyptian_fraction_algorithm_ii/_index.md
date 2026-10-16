@@ -1,15 +1,20 @@
 ---
 name: pihko_2010_remarks_greedy_odd_egyptian_fraction_algorithm_ii
+title: 'Pihko (2010): Remarks on the "greedy odd" Egyptian fraction algorithm II'
 desc: |
   Restates the open problem whether the greedy odd Egyptian fraction algorithm
   always stops, and shows that for every odd prime p and 1 < a < p infinitely
   many odd denominators b make the numerator sequence run a, a+1, ..., p-1, 1.
+  Context for the realization of prescribed parity words by residue classes
+  of starts.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-19T01:00:00Z
 updated: 2026-10-08T14:56:45Z
 ---
 
-# pihko_2010_remarks_greedy_odd_egyptian_fraction_algorithm_ii
+# Pihko (2010): Remarks on the "greedy odd" Egyptian fraction algorithm II
 
 [[_index|..]]
 
@@ -104,20 +109,23 @@ statement level only.
 The statements above were checked on the page images of a typeset file; the
 proofs were read for structure only. Nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/unit_fractions/E0282/_index|#282]]: the introduction
-(printed p. 202;
-[[pihko_2010_remarks_greedy_odd_egyptian_fraction_algorithm_ii/open_problem_p202|open_problem_p202]])
-restates the odd-denominator termination question as a "well-known open
-problem" in 2010, in the 2001 paper's convention (the greatest odd unit
-fraction not exceeding the remainder); Corollary 3.6 (p. 206;
-[[pihko_2010_remarks_greedy_odd_egyptian_fraction_algorithm_ii/corollary_3_6|corollary_3_6]])
-constructs, for each odd prime $p$ and $1<a<p$, infinitely many odd $b$
-whose numerator sequence is $a,a+1,\dots,p-1,1$, so the algorithm stops
-after $p-a+1$ steps for them (a count deduced on the result page), and
-Theorem 3.5 (p. 205;
-[[pihko_2010_remarks_greedy_odd_egyptian_fraction_algorithm_ii/theorem_3_5|theorem_3_5]])
-is its case $a=2$, $t=1$; neither decides anything about termination in
-general.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Like the 3x+1 problem, the greedy odd algorithm asks whether a
+simple arithmetic step always terminates, and the question is open
+([[pihko_2010_remarks_greedy_odd_egyptian_fraction_algorithm_ii/open_problem_p202|open_problem_p202]]).
+[[pihko_2010_remarks_greedy_odd_egyptian_fraction_algorithm_ii/corollary_3_6|Corollary 3.6]]
+realizes a prescribed run of numerators a, a+1, ..., p-1, 1 on every
+fraction a/(2K+1) with K = -1 + T a(a+1)...(p-1) and T in one residue class
+mod p, so the denominators that realize the run fill an arithmetic
+progression. That is the shape of the parity-word cylinder of
+[[../wiki/theory/g0_cycles/L118_joint_local_blindness/_index|L118]] and of
+[[everett_1977_iteration/_index|Everett's Theorem 1]] for the shortcut map:
+the first N parities of an orbit depend only on the start mod 2^N, and every
+parity word of length N is realized by exactly one residue class mod 2^N.
+The analogy is the whole tie. The paper treats a different map, prescribes
+only runs that end at the numerator 1, and says nothing about Collatz orbits;
+it is context, not a consumed result.

@@ -5,8 +5,7 @@ desc: |
   Erdős's 1976 question whether every two-class split of the integers (or
   reals) has an infinite sequence all of whose multilinear expressions lie in
   one class, his much weaker conjecture for r integers with their pairwise sums
-  and products, and Graham's computer result for x, y, x+y, xy up to 252; the
-  questions behind Problems 1198 and 172.
+  and products, and Graham's computer result for x, y, x+y, xy up to 252.
 created: 2026-10-08T14:56:45Z
 updated: 2026-10-08T14:56:45Z
 ---
@@ -61,14 +60,13 @@ None in the paper. Hindman's theorem is Theorem 3.1 of N. Hindman, Finite
 sums from sequences within cells of a partition of $N$, J. Combinatorial
 Theory Ser. A 17 (1974), 1--11, filed as
 [[hindman_1974_finite_sums_sequences_within_cells_partition_n/_index|hindman_1974_finite_sums_sequences_within_cells_partition_n]].
-Hindman's 1980 paper, which names this survey as the source of the
-multilinear question, gives a two-class partition of the positive integers
-under which no infinite set has all its finite products and pairwise sums
-in one class; this answers the question in the negative for the positive
-integers, directly if the single terms count and through the substitution
-recorded on
-[[ramsey_theory/hindman_1980_partitions_sums_products_two_counterexamples/theorem_2_14|its Theorem 2.14]]
-page if they do not.
+Hindman's 1980 paper (N. Hindman, *Partitions and sums and products---two
+counterexamples*, J. Combinatorial Theory Ser. A 29 (1980), 113--120), which
+names this survey as the source of the multilinear question, gives a
+two-class partition of the positive integers under which no infinite set has
+all its finite products and pairwise sums in one class; this answers the
+question in the negative for the positive integers, directly if the single
+terms count and through a substitution into its Theorem 2.14 if they do not.
 
 ## Dependencies
 
@@ -76,22 +74,6 @@ None.
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E1198/_index|Problem 1198]]: the multilinear
-  question here is the two-class question of this problem, posed for the
-  integers or the reals rather than the natural numbers. Problem 1198
-  excludes the single terms $a_i$ from the expressions; the 1976 wording
-  does not say whether they count. The passage poses the question and
-  records no result on it.
-- [[../wiki/problems/ramsey_theory/E0172/_index|Problem 172]]: the weaker
-  conjecture weakens the two-class case of the finite question this problem
-  asks for any finite number of classes and all sums and products of
-  distinct elements, requiring only the terms, pairwise sums and pairwise
-  products. Graham's computation, reported without proof, is its case
-  $r=2$, four integers $x,y,x+y,xy$ in one class, which is also this
-  problem's case of two elements and two classes. The passage proves
-  nothing.
-- [[../wiki/problems/ramsey_theory/E0532/_index|Problem 532]]: the passage
-  reports Hindman's theorem, the question of this problem in the print's
-  form (two classes of the integers, a sequence printed $a_1>a_2>\cdots$,
-  sums $\sum_i\varepsilon_ia_i$ with $\varepsilon_i=0$ or $1$), as proved by
-  Hindman with a simpler proof by Baumgartner; it gives no proof.
+Context one step removed, as the
+[[erdos_1976_problems_results_combinatorial_number_theory_ii/_index|source card]]
+explains; no claim consumes it.

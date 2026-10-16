@@ -79,7 +79,6 @@ None printed; the paper names the ideas of Schnirelmann and Brun.
 
 ## Bears on
 
-No problem page of the corpus cites the Lemma. It is the input the paper
-names for
-[[erdos_1982_some_new_problems_results_number_theory/claim_p54|the claim of p. 54]],
-which bears on [[../wiki/problems/ramsey_theory/E1211/_index|Problem 1211]].
+No claim or research page cites the Lemma. It is the input the paper names
+for
+[[erdos_1982_some_new_problems_results_number_theory/claim_p54|the claim of p. 54]].

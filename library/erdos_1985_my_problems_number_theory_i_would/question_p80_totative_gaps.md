@@ -33,8 +33,7 @@ unrelated.
 As printed, the integer is not restricted to even values. For $k\ge1$
 every $a_i$ is odd, so every difference $a_{i+1}-a_i$ is even, and read
 over the positive integers $f(k)=1$ for every $k\ge1$. The question is
-meaningful only for even integers, which is how the problem page states
-it; the paper does not make that restriction.
+meaningful only for even integers; the paper does not make that restriction.
 
 **Source.** P. Erdős, On some of my problems in number theory I would most
 like to see solved, Number Theory (Ootacamund, 1984), Lecture Notes in
@@ -52,12 +51,3 @@ None; a question.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0854/_index|Problem 854]]: the
-  problem's first part asks to estimate the smallest even integer not of the
-  form $a_{i+1}-a_i$ for the same sequence; this is that question, with the
-  parity restriction left implicit. The problem's second part, on how many
-  even integers of the form $a_{j+1}-a_j$ there are compared with
-  $\max_i(a_{i+1}-a_i)$, is not in this paper. The paper records no answer.

@@ -1,14 +1,20 @@
 ---
 name: lidbetter_2023_improved_bound_gerver_ramsey_collinearity_problem
+title: "Lidbetter (2023): Improved bound for the Gerver-Ramsey collinearity problem"
 desc: |
-  Improves the Gerver-Ramsey bound on collinear points in an infinite S-walk
-  in three dimensions from 5^11+1 to 189.
+  Shows that the infinite walk W in Z^3 of Gerver and Ramsey, the partial
+  sums of a coding of the fixed point of a uniform morphism, has no 189
+  collinear points, down from 5^11 + 1, with part of the case analysis
+  checked by computer. Context at one remove for the symbolic-dynamics
+  line on morphic and Sturmian words.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T15:15:59Z
 ---
 
-# lidbetter_2023_improved_bound_gerver_ramsey_collinearity_problem
+# Lidbetter (2023): Improved bound for the Gerver-Ramsey collinearity problem
 
 [[_index|..]]
 
@@ -43,19 +49,12 @@ three as the true maximum number of collinear points in W (p. 2), but Section 5
 million indices, discusses how the bound might be pushed further, and ends with
 open questions (p. 21). The paper states that the 1979 bound had not been
 improved in the forty-four years since (p. 2). Since W contains six collinear
-points, Theorem 1 does not answer Problem 193's question about three collinear
-points. Barnoff and Bright continued the line with
+points, Theorem 1 does not answer the question whether some infinite S-walk
+in Z^3 has no three collinear points. Barnoff and Bright continued the line with
 satisfiability solvers on planar north-east lattice paths (arXiv:2511.23226,
 November 2025).
 
 Source: <https://arxiv.org/abs/2303.14579v2>.
-
-**Bears on.**
-[[../wiki/problems/discrete_geometry/E0193/_index|#193]]: the problem asks
-whether every infinite S-walk with S a finite subset of Z^3 must contain three
-collinear points. Theorem 1 bounds the collinear points of one such walk, W,
-with S = {i, j, k}, by 188, and W contains six collinear points (p. 20), so
-the paper does not decide the question either way.
 
 **Results.** Page numbers are those of arXiv v2 (pp. 1--22). The paper numbers
 its theorem and lemmas in one sequence, so there is no Lemma 1.
@@ -82,3 +81,24 @@ verified here.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The walk W is read off a word: its steps are the
+letter-to-letter image of the fixed point of a morphism on twelve letters,
+each of whose images has length seven (Section 2.2, pp. 4--5, and Lemma 2),
+and its point z_p counts the letters i, j and k in the prefix of length p.
+Theorem 1 is thus a statement about the Parikh vectors of the prefixes of a
+uniform morphic word, the kind of word the
+[[allouche_shallit_2003_automatic_sequences/_index|Allouche–Shallit reference]]
+on the [[dynamics_symbolic|symbolic-dynamics shelf]] treats. The walk itself is
+the construction of Theorem 2 of
+[[gerver_1979_certain_sequences_lattice_points/_index|Gerver–Ramsey (1979)]],
+whose card ties the planar case to the corpus's Sturmian/balance line on
+parity words. What the paper could supply is a technique: Lemma 3 bounds the
+index of the last new factor of each length, which turns a statement about
+every window of the infinite word into the finite computer search of
+Lemma 4. As the shelf warns, a conclusion about a morphic word transfers to
+an orbit only once an actual orbit encoding is shown to have that form, and
+the paper says nothing about Collatz orbits; the source is context at one
+remove, not a consumed result.

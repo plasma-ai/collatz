@@ -1,21 +1,26 @@
 ---
 name: tang_2025_average_first_passage_times_character_sums
+title: "Tang–Zhang (2025): Average first-passage times for character sums"
 desc: |
   Proves that the sum over odd primes up to x of the first time a Legendre
-  character sum drops below a linear barrier is asymptotic to c x/log x.
+  character sum drops below a linear barrier is asymptotic to c x/log x, by
+  tail densities with a uniform tail bound from high moments. First-passage
+  context for the stopping-time analysis of Collatz orbits.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T15:19:57Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# tang_2025_average_first_passage_times_character_sums
+# Tang–Zhang (2025): Average first-passage times for character sums
 
 [[_index|..]]
 
 [[tang_2025_average_first_passage_times_character_sums/theorem_1_2|theorem_1_2]]: Tang and Zhang's 2025 theorem that for every epsilon > 0 the sum over odd
 primes p up to x of the first time the Legendre-symbol partial sum S_l(p)
 drops below epsilon l is asymptotic to c_epsilon x/log x; the first-passage
-variant of Erdős's eventual-time Problem 981, not the problem itself.
+variant of Erdős's eventual-time question, not that question itself.
 
 ***
 
@@ -43,27 +48,19 @@ characters gives pointwise limits, and the interchange of limit and infinite sum
 is justified by a uniform tail bound obtained from high-moment estimates for
 S_m(p) using the quadratic large sieve for m <= x^{1/6-kappa} and quadratic
 reciprocity together with Heath-Brown's large sieve and Polya-Vinogradov for
-larger m. This settles the first-passage formulation of Erdos's eventual-time
-conjecture as it had been stated on erdosproblems.com as problem 981; the
-authors note that an earlier version of that page misstated the problem in the
-first-passage form rather than the eventual-time threshold F_eps(p), whose
-asymptotic sum_{p<=x} F_eps(p) ~ C_eps x/log x was proved by Elliott, and that
-the F asymptotic does not by itself imply the f asymptotic.
+larger m. This settles the first-passage variant of Erdos's conjecture, which
+concerns the eventual-time threshold F_eps(p) and whose asymptotic
+sum_{p<=x} F_eps(p) ~ C_eps x/log x was proved by Elliott; the authors note
+that the F asymptotic does not by itself imply the f asymptotic.
 
 Source: <https://arxiv.org/abs/2512.24631>.
-
-**Bears on.** [[../wiki/problems/number_theory/E0981/_index|#981]] (Theorem 1.2, p. 2, the
-first-passage variant f_eps of the problem's eventual-time threshold F_eps;
-the introduction's attestation that Elliott proved Erdős's display (80), the
-problem's statement; footnote 1, erdosproblems.com's earlier misstatement;
-[[tang_2025_average_first_passage_times_character_sums/theorem_1_2|theorem_1_2]])
 
 **Results.**
 
 - [[tang_2025_average_first_passage_times_character_sums/theorem_1_2|Theorem 1.2]]:
   For every eps > 0 there is c_eps in (0,infinity) with sum_{p <= x} f_eps(p)
   ~ c_eps x/log x, where f_eps(p) = min{l : S_l(p) < eps l}.
-- Conjecture 1.1 (Erdos): Erdos's eventual-time problem (problem 981):
+- Conjecture 1.1 (Erdos): Erdos's eventual-time problem:
   sum_{p<=x} F_eps(p) ~ C_eps x/log x for the least F with S_l(p) < eps l for
   all l >= F; the paper reports it proved by Elliott (p. 2).
 - Comparison: f_eps(p) <= F_eps(p) for each p, but the asymptotic for the sum of
@@ -77,3 +74,22 @@ problem's statement; footnote 1, erdosproblems.com's earlier misstatement;
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and at most a possible technique; no claim or lead
+consumes the paper. In the divergence area,
+[[../wiki/theory/g2_divergence/b2/L434_tao_consumption_map/_index|L434, the map of Tao's mechanism]],
+leaves one row without a class-level proof, the
+[[../wiki/research/g2_divergence/b2/tao_consumption_map_l434/doors/first_passage_restart/_index|first-passage/restart door]]:
+at the stopping time when an orbit first passes below a threshold, the law of
+the passage value and the next itinerary letters must match a model law with
+an error summable over the epochs. The paper analyses a first-passage time
+too, for a different walk: the partial sums of the Legendre symbols (n/p) in
+n, stopped below the linear barrier eps l, averaged over the primes p. Its
+method, the mean as a sum of tail densities with pointwise limits and a
+uniform tail bound from high moments, is a possible pattern for interchanging
+limits at a stopping time, beside the stopping-time models of the
+[[collatz_stochastic_models|stochastic-models shelf]]. It gives the mean of a
+first-passage time, not the law at passage, and its walk is driven by
+quadratic characters and averaged over primes, with no Collatz orbit in view.

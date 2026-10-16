@@ -1,14 +1,20 @@
 ---
 name: poonen_rubinstein_1995_number_intersection_points_made_by_diagonals_regular_polygon
-title: "The Number of Intersection Points Made by the Diagonals of a Regular Polygon"
+title: "Poonen–Rubinstein (1995): The Number of Intersection Points Made by the Diagonals of a Regular Polygon"
 desc: |
-  A theorem-indexed source review of the arXiv v3 text.
+  Poonen–Rubinstein: exact counts of the interior intersection points and
+  regions cut by a regular n-gon's diagonals, through a classification of
+  minimal vanishing sums of roots of unity (Mann's lemma, a recursive normal
+  form, all 107 relations of weight at most 12). Context for the torsion case
+  of the unit-equation counts behind L238's census.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T18:30:59Z
 updated: 2026-10-08T16:58:15Z
 ---
 
-# The Number of Intersection Points Made by the Diagonals of a Regular Polygon
+# Poonen–Rubinstein (1995): The Number of Intersection Points Made by the Diagonals of a Regular Polygon
 
 [[_index|..]]
 
@@ -120,7 +126,7 @@ enumeration into tame arithmetic functions; Lemma 7 gives a finite set of
 arguments determining such a function, after which the computer
 calculations in the appendix determine the formulas of Theorems 1 and 2.
 
-## Relation to E0774
+## Signed relations among odd roots of unity
 
 The root-relation lemmas apply directly to support-minimal signed relations in
 the odd roots of unity. Given
@@ -142,19 +148,12 @@ accounts for the converted signs.
 Lemma 3 gives more than conductor localization when the support length is less
 than twice the largest conductor prime: the relation is obtained recursively
 from a prime polygon by replacing selected terms with smaller-conductor
-minimal relations. This is a useful normal form for attempts to count short
-relation supports, organize them into product boxes, or apply a local-lemma
-coloring on a high-prime tail. Theorem 3 supplies a complete finite relation
-catalogue through weight $12$.
+minimal relations. Theorem 3 supplies a complete finite relation catalogue
+through weight $12$.
 
-These results do not furnish the global estimate required by E0774. Mann's
-localization bounds the possible conductor of a relation in terms of its
-length, but the resulting crude number of possible supports can grow too fast
-to verify a fixed-color local-lemma criterion. Lemma 3 applies only below the
-threshold $2p_s$, and Theorem 3 is a bounded-weight classification. The
-paper consequently supplies sharp structure for short minimal relations, not
-a uniform coloring of all relation supports or a finite decomposition of every
-proportionately dissociated integer set.
+Lemma 3 applies only below the threshold $2p_s$, and Theorem 3 is a
+bounded-weight classification. The paper consequently supplies sharp
+structure for short minimal relations.
 
 Read status: claims checked for Theorems 1 to 4 and Lemmas 1 and 3, read
 clause by clause on the page images; the proofs of Lemma 3 and Theorem 3
@@ -162,20 +161,6 @@ followed, the reductions behind Theorems 1, 2 and 4 read for structure.
 Lemma 1 is the paper's corollary of Mann's theorem, which was not read, and
 Theorems 1, 2 and 4 rest on the authors' computations, which were not
 repeated. Nothing here is independently reviewed.
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0774/_index|#774]]: the
-paper concerns vanishing sums of roots of unity and diagonals of regular
-polygons, not sets of natural numbers, and decides neither direction of the
-problem. Through the sign conversion above,
-[[poonen_rubinstein_1995_number_intersection_points_made_by_diagonals_regular_polygon/lemma_1|Lemma 1]]
-(p. 7) confines a minimal signed relation among odd roots of unity, after
-rotation, to a squarefree conductor with no prime above its length,
-[[poonen_rubinstein_1995_number_intersection_points_made_by_diagonals_regular_polygon/lemma_3|Lemma 3]]
-(p. 8) gives a normal form for such relations shorter than twice their
-largest conductor prime, and
-[[poonen_rubinstein_1995_number_intersection_points_made_by_diagonals_regular_polygon/theorem_3|Theorem 3]]
-(p. 7) lists all minimal relations of weight at most $12$; this card reads
-them as structure for the problem's roots-of-unity analogue only.
 
 **Results.**
 
@@ -199,3 +184,27 @@ them as structure for the problem's roots-of-unity analogue only.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The paper classifies vanishing sums of roots of unity, the
+torsion (rank-0) case of the theory of linear equations in multiplicative
+groups that the
+[[evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|Evertse–Schlickewei–Schmidt card]]
+on the [[diophantine_s_unit|S-unit shelf]] covers at every finite rank.
+[[../wiki/theory/g0_cycles/L238_wedge_census_pin/_index|L238's wedge census]]
+scopes its Lemma-4.5 $n!$-floor through the count $A(n,0)$ of nondegenerate
+solutions of $x_1+\cdots+x_n=1$ in roots of unity, and each such solution is
+a vanishing sum of $n+1$ roots of unity.
+[[poonen_rubinstein_1995_number_intersection_points_made_by_diagonals_regular_polygon/lemma_1|Lemma 1]],
+[[poonen_rubinstein_1995_number_intersection_points_made_by_diagonals_regular_polygon/lemma_3|Lemma 3]]
+and
+[[poonen_rubinstein_1995_number_intersection_points_made_by_diagonals_regular_polygon/theorem_3|Theorem 3]]
+describe the structure of minimal vanishing sums, and Theorem 3 lists every
+one of weight at most $12$, up to rotation. This is context and a possible
+technique, not a consumed result: L238 does not cite this paper, this card
+derives no value of $A(n,0)$ from Table 1 and does not match the paper's
+minimality condition with the count's nondegeneracy condition, and the
+cycle equations are vanishing sums of nonzero rationals, among which the only
+roots of unity are $\pm1$, so the classification constrains no cycle equation
+directly.

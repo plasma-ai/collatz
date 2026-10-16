@@ -79,15 +79,3 @@ proof was read for structure only.
 ## Dependencies
 
 None in the corpus; the construction is self-contained (Lemma 14).
-
-## Bears on
-
-- [[../wiki/problems/irrationality/E1051/_index|Problem 1051]]: the paper
-  says (p. 3) that Part (2) of
-  [[barreto_2026_irrationality_rapidly_converging_series_problem_erdos/theorem_2|Theorem 2]]
-  for $d\ge2$ is a particular instance of Theorem 5; for $d=2$ and weights
-  $(1,1)$, so $\tilde c_{\mathbf w}=\phi$, it gives strictly increasing
-  sequences of positive integers with
-  $\lim a_n^{1/\phi^n}=C$ for every $C>1$ and a rational
-  $\sum1/(a_na_{n+1})$. This bears on how far the problem's growth
-  hypothesis can be weakened, not on its answer.

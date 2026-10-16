@@ -67,15 +67,3 @@ $5^{k-1}$ tend to infinity (p. 5). Not checked here.
 None; the argument is elementary. The paper remarks that the construction
 resembles, but is not, the one of Erdős and Nathanson (Proc. Amer. Math.
 Soc. 53, 1975).
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0741/_index|Problem 741]]: the
-  problem's second question asks whether there is a basis $A$ of order 2
-  such that for every $A=A_1\sqcup A_2$ the sets $A_1+A_1$ and $A_2+A_2$
-  cannot both have bounded gaps. The theorem answers it yes, by an explicit
-  basis; the paper words this as a negative answer to whether a basis can
-  always be so split. It does not address the problem's first question, on
-  positive density. The claim page
-  [[../wiki/problems/additive_combinatorics/E0741/claims/2026_03_31_alexeev_putterman_sawhney_sellke_valiant|Alexeev, Putterman, Sawhney, Sellke and Valiant 2026]]
-  records it.

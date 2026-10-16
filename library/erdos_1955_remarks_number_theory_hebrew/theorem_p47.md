@@ -52,16 +52,3 @@ Lematematika 9 (1955), 45--48; the edition read is named on the
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0036/_index|Problem 36]]: with
-  $N=2n$, the $a_i$ and $b_j$ form a partition of $\{1,\ldots,2N\}$ into two
-  halves of size $N$, and the count of solutions of $a_i+t=b_j$ is the
-  problem's count of differences $b-a=t$ (the problem counts $a-b=x$, which
-  is the same quantity with the halves' names exchanged). In the problem's
-  normalization the theorem is $c\ge1/4$, Scherk's bound is $c\ge1-1/\sqrt2$,
-  and the paper's question asks whether $c=1/2$ is admissible, which the
-  example $a_i=n+i$ shows would be optimal; the paper poses this as a
-  question it could not decide, not as a conjecture. The paper treats only totals
-  $4n$, that is even $N$, and proves nothing beyond the bound $1/4$.

@@ -19,11 +19,6 @@ numbers, $\tau(N)=2^{(1+o(1))\log N/\log\log N}$ as $N\to\infty$ along
 highly composite $N$ (the paper's (8), p. 5: the upper bound is Wigert's, the
 lower bound follows from Ramanujan's work on highly composite numbers).
 
-**Bears on.** [[../wiki/problems/divisors/E0893/_index|#893]]: through the
-inequality $f(n)\geq\tfrac14 f'(n)$ it yields
-[[kovac_2025_number_divisors_mersenne_numbers/theorem_1|Theorem 1]];
-it is a statement about $f'$, not about the Mersenne sum $f$ itself.
-
 ## Statement
 
 Put

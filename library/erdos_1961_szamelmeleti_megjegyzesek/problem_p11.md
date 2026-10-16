@@ -5,7 +5,7 @@ desc: |
   Records the p. 11 remarks on the least primitive root r(p): the averaged
   asymptotic seems very hard, r(p) is not even known not to tend to
   infinity, it is not known that every prime p has a prime primitive root
-  q < p (the question of Problem 985), and r(p) < c log p may well hold.
+  q < p, and r(p) < c log p may well hold.
 created: 2026-10-08T14:30:02Z
 updated: 2026-10-08T14:30:02Z
 ---
@@ -55,8 +55,7 @@ the page image. It contains no proofs.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0985/_index|Problem 985]]: item 4
-  is the problem's question in the erdosproblems.com wording (every prime $p$),
-  which the problem page cites at p. 11; the problem page's modified Statement
-  asks it for every prime $p>2$. The paper records it as not known and
-  proves nothing about it.
+- [[korec_znam_1987_note_3x1/_index|Korec–Znám (1987)]]: context only for
+  their condition that 2 be a primitive root modulo p^2, as the
+  [[erdos_1961_szamelmeleti_megjegyzesek/_index|source card]] explains; not
+  consumed.

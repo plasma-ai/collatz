@@ -73,9 +73,8 @@ gives no value. The separately linked Lean source states a numerical
 constant $500$; this page does not certify that value. The source and
 formal-evidence distinctions are recorded on the card.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0820/_index|#820]], through
-[[price_2026_coprime_power_differences/corollary_1_2|Corollary 1.2]],
-which deduces from this theorem the eventual upper bound asked for in the
-problem's questions on $H(n)$ and on the least $k\ge2$ with
-$\gcd(k^n-1,2^n-1)=1$. The theorem says nothing on whether
-$\gcd(2^n-1,3^n-1)=1$ infinitely often.
+**Bears on.**
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]], as
+context only: the theorem says nothing on whether $\gcd(2^n-1,3^n-1)=1$
+infinitely often, as the
+[[price_2026_coprime_power_differences/_index|source card]] says.

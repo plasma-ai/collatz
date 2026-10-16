@@ -53,8 +53,7 @@ Nothing here is independently reviewed.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0243/_index|Problem 243]]: an instance.
-  The sequences of Example 1 satisfy the problem's hypothesis
-  $a_n/a_{n-1}^2\to1$, and the proof shows they do not satisfy the
-  recurrence for all large $n$; their reciprocal sums are irrational, so
-  the problem's statement holds for this family.
+The Fermat-number case is the real-place Mahler-type example that the
+[[erdos_1964_irrationality_certain_ahmes_series/_index|source card]]
+sets beside the 2-adic theorem of
+[[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]].

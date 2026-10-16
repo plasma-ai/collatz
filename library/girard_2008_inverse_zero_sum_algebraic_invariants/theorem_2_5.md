@@ -67,7 +67,3 @@ read in its source. Nothing here is independently reviewed.
 (2008), no. 3, 231--246, doi:10.4064/aa135-3-3; labels and pages are those of
 the edition named on the
 [[girard_2008_inverse_zero_sum_algebraic_invariants/_index|source card]].
-
-## Bears on
-
-No Erdős problem: the paper mentions none, and no problem page cites it.

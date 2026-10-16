@@ -64,8 +64,13 @@ named on the [[berger_et_al_1986_herzog_schonheim_conjecture_finite_nilpotent_gr
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: Theorem III
-  is the combinatorial core of [[berger_et_al_1986_herzog_schonheim_conjecture_finite_nilpotent_groups/corollary_iv|Corollary IV]], which
-  encodes the cosets of a finite nilpotent group as product sets of this
-  class. It applies to any coset partition that admits such an encoding and
-  says nothing about groups where none exists.
+Theorem III is the combinatorial core of
+[[berger_et_al_1986_herzog_schonheim_conjecture_finite_nilpotent_groups/corollary_iv|Corollary IV]], which encodes the cosets of a finite
+nilpotent group as product sets of this class. It applies to any coset
+partition that admits such an encoding and says nothing about groups where
+none exists.
+The paper is context for the residue-class partitions of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]],
+as the
+[[berger_et_al_1986_herzog_schonheim_conjecture_finite_nilpotent_groups/_index|source card]]
+explains; no claim consumes it.

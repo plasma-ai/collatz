@@ -4,7 +4,8 @@ title: "Unnumbered example, p. 98: z^n - r^n with 1 < r < 2 has n components who
 desc: |
   For 1 < r < 2 the set where |z^n - r^n| is at most 1 has n components
   whose common diameter tends to 0 as n grows, so no component has diameter
-  at least 2 - r; the negative half of the answer to Problem 1048.
+  at least 2 - r; the negative half of the answer to Problem 7 of the 1958
+  paper.
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-07T20:23:45Z
 ---
@@ -55,22 +56,11 @@ distinct for large $n$ and their common diameter tends to $0$. The paper
 does not spell out why $E$ has exactly $n$ components for every $n$; the
 estimate shows the components are eventually disjoint.
 
-A filing observation, not a review verdict: Problem 1048 is posed for the
-open set $\{|f|<1\}$ and asks for a component of diameter strictly above
-$2-r$; every component of the open set lies in a component of $E$, so the
-example refutes that form too.
+A filing observation, not a review verdict: every component of the open set
+$\{|f|<1\}$ lies in a component of $E$, so the example also refutes the
+question asked for the open set and a component of diameter strictly above
+$2-r$.
 
 ## Dependencies
 
 None beyond the binomial expansion of $(r^n+\omega)^{1/n}$.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E1048/_index|Problem 1048]]: the negative answer for
-  $1<r<2$, the range erdosproblems.com's DISPROVED (LEAN) label rested on;
-  Theorem 3 answers the range $0<r\le1$ affirmatively for the closed set
-  $E$; for the problem's open set and strict inequality this carries over
-  for $0<r\le1/2$ (the argument is on
-  [[../wiki/problems/analysis/E1048/claims/1961_01_01_pommerenke|the claim page]]),
-  the theorem does not decide $1/2<r\le1$, and the degenerate case $r=0$
-  fails ($z^n$ gives the open unit disc, of diameter exactly $2$).

@@ -79,15 +79,8 @@ infinity (p. 608).
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0126/_index|Problem 126]]: the
-  problem takes $f(n)$ maximal such that, for every set $A$ of $n$ natural
-  numbers, $\prod_{a\ne b\in A}(a+b)$ has at least $f(n)$ distinct prime
-  factors. For a set of $n\ge2$ distinct positive integers whose product has $k$
-  distinct prime factors, all two-term sums are composed of those $k$ primes,
-  so the theorem gives $n<3\cdot2^{k-1}$, that is $k>\log_2(2n/3)$ (an
-  observation of this page, not printed in the paper). This is the lower
-  bound $f(n)\gg\log n$ that the problem page attributes to this paper; the
-  paper proves no upper bound for $f(n)$, and the logarithmic bound does not
-  answer whether $f(n)/\log n\to\infty$. The paper's conjecture on $n(k)$ is
-  recorded at
-  [[erdos_1934_problem_elementary_theory_numbers/conjecture_p609|the conjecture of p. 609]].
+S-unit context for
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/_index|L580's bounded-bank approaches]],
+as the [[erdos_1934_problem_elementary_theory_numbers/_index|source card]]
+states. The paper's conjecture on $n(k)$ is recorded at
+[[erdos_1934_problem_elementary_theory_numbers/conjecture_p609|the conjecture of p. 609]].

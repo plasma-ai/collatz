@@ -95,9 +95,6 @@ on pp. 418-419. The proof (pp. 416-418) was read for its structure only;
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0275/_index|Problem 275]]: background
-  only. The problem is the conjecture's case $k=1$ (equivalently $k=2$), with
-  the interval $[1,2^n]$ replaced by any $2^n$ consecutive integers, which the
-  paper notes changes nothing (p. 397); Crittenden and Vanden Eynden proved
-  that case. Theorem 14 concerns only $k\ge3$ and gives no proof or bound for
-  the problem.
+- [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|The non-lift congruence-cover route of L568]]:
+  a technique source for cover designs that mix moduli, not a consumed
+  result, as the source card says.

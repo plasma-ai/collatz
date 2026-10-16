@@ -78,7 +78,6 @@ arXiv version 4 named on the
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0695/_index|Problem 695]]: context
-  only. The bounds hold for almost all primes or for many primes, under
-  hypotheses on primes in progressions; they do not constrain a single
-  infinite chain and answer neither of the problem's questions.
+- [[lagarias_weiss_1992_stochastic_models/_index|Lagarias–Weiss's branching model]]
+  of the 3x+1 backward tree: a technique analogue for tree heights, not a
+  consumed result, as the source card says.

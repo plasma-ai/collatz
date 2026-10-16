@@ -79,8 +79,6 @@ experimentally (Figs. 9 and 10, pp. 12-13).
 
 ## Bears on
 
-- [[../wiki/problems/discrete_geometry/E0508/_index|Problem 508]]: only
-  through
-  [[heule_2019_trimming_graphs_using_clausal_proof_optimization/section_6_3|Section 6.3]],
-  where it produces the $529$-vertex graph with chromatic number $5$; the
-  method itself gives no bound on the chromatic number of the plane.
+- [[../wiki/research/models_computation/trajectory_forcing_kill_l41/leads/yah_encoding_boundary/_index|L41's yah_encoding_boundary lead]]:
+  context only, as a possible technique for SAT-searched certificates; the
+  source card states the tie.

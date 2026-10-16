@@ -4,7 +4,7 @@ title: "Theorem 1.3: 1, zeta_q(1) and zeta_q(2) are linearly independent over Q"
 desc: |
   States that for q the reciprocal of an integer at least 2 the numbers 1,
   zeta_q(1) and zeta_q(2) are linearly independent over the rationals; at
-  1/q = 2 the last number is the divisor-sum series of problem 250.
+  1/q = 2 the last number is the divisor-sum series sum sigma(n)/2^n.
 created: 2026-09-17T07:45:00Z
 updated: 2026-10-08T15:25:15Z
 ---
@@ -35,8 +35,8 @@ statement that $\zeta_q(1)$ and $\zeta_q(2)$ are irrational."
 
 **Specialization.** For $p=2$,
 $\zeta_{1/2}(2)=\sum_{n\ge1}n\,2^{-n}/(1-2^{-n})=\sum_{n\ge1}n/(2^n-1)
-=\sum_{n\ge1}\sigma(n)/2^n$, the number of Problem 250; so that number is
-irrational, and moreover no rational linear relation ties it to $1$ and
+=\sum_{n\ge1}\sigma(n)/2^n$; so that number is irrational, and moreover no
+rational linear relation ties it to $1$ and
 $\zeta_{1/2}(1)=\sum_{n\ge1}1/(2^n-1)$.
 
 ## Proof pointer
@@ -65,16 +65,12 @@ this was checked here.
 Statement read on the page image; proof not read. Relied on as a refereed
 publication (J. Number Theory 126 (2007); Zbl 1138.11027). The irrationality
 of $\zeta_q(2)$ for these $q$ was already known from Duverney 1995 and
-Nesterenko 1996, both recorded on the problem page. The paper's
-introduction (p. 2) cites Nesterenko's transcendence of $\zeta_q(2)$ for
-algebraic $q$ with $0<|q|<1$ and does not cite Duverney.
+Nesterenko 1996. The paper's introduction (p. 2) cites Nesterenko's
+transcendence of $\zeta_q(2)$ for algebraic $q$ with $0<|q|<1$ and does not
+cite Duverney.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0250/_index|#250]]: at $p=2$ an
-  independent proof of the irrationality of the problem's number, inside a
-  linear independence statement.
-- [[../wiki/problems/irrationality/E0257/_index|#257]]: at $p=2$ the
-  theorem includes the irrationality of $\zeta_{1/2}(1)=\sum_{n\ge1}1/(2^n-1)$,
-  the problem's sum for $A=\mathbb N$ only; it says nothing about other
-  infinite sets $A$.
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|L527's q-difference window lead]]:
+  context only, an integer-base Archimedean q-series result; the source card
+  states the tie.

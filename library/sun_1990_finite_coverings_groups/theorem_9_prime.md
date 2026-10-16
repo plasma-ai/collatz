@@ -34,6 +34,6 @@ the cosets form a partition of $G$.
 and 8'; Theorem 8' and its proof run across printed pp. 47--48. That proof was
 not reconstructed or independently checked here.
 
-**Bears on.** Qualified structural context for
-[[../wiki/problems/covering_systems/E0274/_index|Problem 274]]. The theorem does not assert
-that the cosets have different sizes.
+**Bears on.** An input to
+[[sun_1990_finite_coverings_groups/corollary_2|Corollary 2]], whose corpus tie
+the source card states.

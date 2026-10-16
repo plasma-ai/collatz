@@ -23,10 +23,10 @@ $$
                               \sqrt{\log x\log\log x}\right).
 $$
 Chen imports this analytic estimate from Canfield–Erdős–Pomerance.
-The exact canonical
-[[number_theory/canfield_1983_problem_oppenheim_factorisatio_numerorum/corollary_p15|uniform corollary]]
-and its
+The exact canonical uniform corollary is the unnumbered Corollary on p. 15 of
+Canfield, Erdős and Pomerance (1983), *On a problem of Oppenheim concerning
+“factorisatio numerorum”*, which the library does not hold; its
 [[crootiii_2003_non_intersecting_arithmetic_progressions/lemma_1|fixed-c interface]]
-are already recorded. Their original analytic proof remains external.
+is recorded. The original analytic proof remains external.
 No uniformity in a varying $c$ is asserted here. Chen only needs $c=1$
 in the proof of [[chen_2005_disjoint_arithmetic_progressions/lemma_6|Lemma 6]].

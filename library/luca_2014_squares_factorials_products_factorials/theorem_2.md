@@ -76,12 +76,3 @@ Lemma 7 (iv). The proof is not transcribed here.
 **Read depth.** Claims checked: the statement, the definitions it uses, its
 label and page were read clause by clause on the page. The proof was read
 for its structure and not checked line by line.
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0380/_index|Problem 380]]: the
-  problem's bad intervals are the intervals $[a,a+k-1]$ with $O(a,k)>1$,
-  its $B(x)$ counts the paper's $B$, and $S$ is the set of left ends of
-  bad intervals, so that $\{n>1:P(n)^2\mid n\}\subseteq S\subseteq B$. The
-  theorem as printed is an upper bound for $S$, not for $B(x)$, and it
-  does not address the asymptotic the problem asks for.

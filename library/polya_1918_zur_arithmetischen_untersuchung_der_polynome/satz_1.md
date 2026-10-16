@@ -79,14 +79,9 @@ does not prove it.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0368/_index|Problem 368]]: the
-  case $f(x)=x(x+1)$ gives that the largest prime factor of $n(n+1)$ tends to
-  infinity, with no rate. The problem asks how large that prime is, so this
-  is a partial result. The
-  [[../wiki/problems/arithmetic_functions/E0368/claims/1918_06_01_polya|claim page]]
-  records the relation.
-- [[../wiki/problems/arithmetic_functions/E0891/_index|Problem 891]]: the
-  paper's equivalent form of Satz I, the growing gaps between integers built
-  from a fixed set of primes, is on the
-  [[polya_1918_zur_arithmetischen_untersuchung_der_polynome/equation_14|page for equation (14)]],
-  which states its relation to the problem.
+The case $f(x)=x(x+1)$ gives that the largest prime factor of $n(n+1)$ tends
+to infinity, with no rate. The paper's equivalent form of Satz I, the growing
+gaps between integers built from a fixed set of primes, is on the
+[[polya_1918_zur_arithmetischen_untersuchung_der_polynome/equation_14|page for equation (14)]],
+which states its relation to the
+[[../wiki/research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index|pillai_source_pass lead]].

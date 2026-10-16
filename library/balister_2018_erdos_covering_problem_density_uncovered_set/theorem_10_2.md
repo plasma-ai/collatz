@@ -128,7 +128,3 @@ are compilation-supplied details, not a reported erratum.
 
 **Bears on.** The strength of the logarithmic weights in
 [[balister_2018_erdos_covering_problem_density_uncovered_set/theorem_1_1|Theorem 1.1]]. Tiny uncovered density is not a covering.
-
-For [[../wiki/problems/integer_sequences/E0688/_index|Problem 688]], the construction is
-background on weighted density bounds; it does not impose the problem's
-prime-modulus or finite-interval restrictions.

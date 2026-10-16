@@ -47,9 +47,8 @@ not for all $c$"; $A(c)$ is not defined there and stands for the measure of
 $E(c)$.
 
 The printed sharpness condition $\int_0^\infty r\,dr/\phi(r)=\infty$
-contradicts the bound it qualifies, as the corpus's
-[[../wiki/problems/analysis/E1118/claims/1977_01_01_camera|Camera claim page]]
-explains; that page states the sharpness with
+contradicts the bound it qualifies, since $\log\log M(r,f)<\phi(r)$ would
+then make the integral of the conjecture diverge; the sharpness holds with
 $\int^\infty r\,dr/\phi(r)<\infty$, in the form of Gol'dberg's paper.
 
 **Source.** W. K. Hayman and E. F. Lingham, *Research Problems in Function
@@ -63,18 +62,9 @@ proves nothing; it poses and reports.
 
 ## Proof pointer
 
-None; a problem. Gol'dberg's paper is on the
-[[analysis/goldberg_1979_sets_which_modulus_entire_function_has/_index|Gol'dberg card]].
+None; a problem. Gol'dberg's paper is Gol'dberg (1979), *Sets on which the
+modulus of an entire function has a lower bound*, cited above.
 
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E1118/_index|Problem 1118]]: the same two
-  questions. The book asks whether $E(c')$ has finite measure for $c'<c$;
-  erdosproblems.com asks whether there must exist some $c'<c$ for which it does.
-  Update 2.40 credits the growth bound and its sharpness to Camera, independent
-  proofs to Hansen and Gol'dberg, and Gol'dberg with an example finite for
-  some $c$ but not for all $c$.

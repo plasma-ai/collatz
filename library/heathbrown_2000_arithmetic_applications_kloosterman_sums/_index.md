@@ -1,14 +1,20 @@
 ---
 name: heathbrown_2000_arithmetic_applications_kloosterman_sums
+title: "Heath-Brown (2000): Arithmetic applications of Kloosterman sums"
 desc: |
-  Survey lecture showing how Kloosterman sum bounds solve mn congruent to a
-  mod p, for p not dividing a, with m and n at most 2 p^(3/4) log p.
+  A survey lecture on Kloosterman sums: a completion lemma bounding a sum of a
+  periodic sequence over an interval by its complete Fourier coefficients, a
+  fourth-moment proof of Kloosterman's p^(3/4) bound, and, with Weil's bound,
+  a solution of mn = a mod p with m, n <= 2 (log p) p^(3/4). A technique
+  source for the library's exponential sums modulo p.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T14:33:26Z
 ---
 
-# heathbrown_2000_arithmetic_applications_kloosterman_sums
+# Heath-Brown (2000): Arithmetic applications of Kloosterman sums
 
 [[_index|..]]
 
@@ -44,16 +50,12 @@ dividing a and M <= p (a range the print leaves implicit), #{m,n <= M : mn
 congruent to a mod p} = M^2/p + O((log p)^2 p^{1/2}), so M(a), the least M with
 a solution mn congruent to a mod p in 1 <= m,n <= M, satisfies M(a) <= 2 (log p)
 p^{3/4}; the article states explicitly that improving the exponent 3/4 is open,
-and that for M appreciably above p^{3/4} the count is asymptotically M^2/p. For
-[[../wiki/problems/diophantine_problems/E0445/_index|Problem 445]], the
-displayed estimate on printed p. 382 (PDF p. 3) is an origin-rectangle result.
-The arbitrary-translate range $c>3/4$ is supported separately by Browning and
-Haynes, *Incomplete Kloosterman sums and multiplicative inverses in short
-intervals*, arXiv:1204.6374v1, pp. 1–2, whose arbitrary-two-interval criterion
-applies after splitting a wrapped interval modulo $p$. That later source is
-published in *International Journal of Number Theory* **9** (2013), 481–486;
-only its arXiv v1 bytes were inspected. The strict endpoint and every-translate
-deduction are stated on the problem page. The historical open-improvement
+and that for M appreciably above p^{3/4} the count is asymptotically M^2/p. The
+displayed estimate on printed p. 382 (PDF p. 3) is an origin-rectangle result;
+the article states no translated-interval result, and the two-interval
+criterion of
+[[browning_2013_incomplete_kloosterman_sums/_index|Browning and Haynes (2013)]]
+treats arbitrary pairs of intervals. The historical open-improvement
 sentence in this 2000 article is not a currentness proof. Other applications
 surveyed include Kloosterman's original theorem on quaternary quadratic forms,
 Brüdern and Fouvry's representation of every large N congruent to 4 mod 24 as a
@@ -82,14 +84,6 @@ clause against the print; the article proves neither the lemma nor (4).
 The surveyed results of other authors were checked only for how the
 article states them.
 
-**Bears on.** [[../wiki/problems/diophantine_problems/E0445/_index|#445]]:
-the article's estimate counts solutions of $mn\equiv a\pmod p$ in the
-origin box $1\le m,n\le M$, which for the residue $1$ is trivial, so it
-settles no instance of the problem; the article states no
-translated-interval result. The problem page records the range $c>3/4$
-through Browning and Haynes's two-interval criterion, which erdosproblems.com
-and Browning and Haynes credit to Heath-Brown.
-
 **Results.**
 [[heathbrown_2000_arithmetic_applications_kloosterman_sums/lemma_p380|Lemma (p. 380)]],
 the completion lemma with inequality (1);
@@ -104,3 +98,26 @@ to earlier work; they have no result pages here.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The [[number_theory_exponential_sums|exponential-sums shelf]]
+collects bounds for exponential sums modulo a prime $p$ over small
+multiplicative subgroups, the setting of the corpus's sums along doubling orbits
+modulo $p$. This article supplies two classical tools for that setting: the
+[[heathbrown_2000_arithmetic_applications_kloosterman_sums/lemma_p380|completion lemma]],
+which bounds a sum of any periodic sequence over an interval by its complete
+Fourier coefficients at the cost of a factor $\log q$, and the fourth-moment
+proof of Kloosterman's bound in
+[[heathbrown_2000_arithmetic_applications_kloosterman_sums/equation_3|equation (3)]];
+the
+[[heathbrown_2000_arithmetic_applications_kloosterman_sums/estimate_p382|estimate on p. 382]]
+shows them working together with Weil's bound. It is a technique source, not a
+consumed result. Its exponential sums are Kloosterman sums, not sums over powers
+of $2$, and completion gains only on intervals longer than the bound it returns:
+the article notes that Kloosterman's bound gives cancellation in an incomplete
+sum only once the interval's length exceeds order $p^{3/4}\log p$. As the
+[[kowalski_2024_exponential_sums_small_subgroups/_index|Kowalski card]] records,
+[[../wiki/theory/g0_cycles/L84_shift_twisted_symmetrization_identities/_index|L84]]'s
+route needs bounds for incomplete orbit sums over windows of length
+$L\ll\sqrt p$, below every completion threshold.

@@ -1,15 +1,20 @@
 ---
 name: crowdmath_2020_applications_abc_conjecture_powerful_numbers
-title: Applications of the abc Conjecture to Powerful Numbers
+title: "CrowdMath (2020): Applications of the abc Conjecture to Powerful Numbers"
 desc: |
-  Derives from the abc conjecture several finiteness results about powerful
-  numbers, answering four questions of Cushing and Pascoe.
+  Assuming abc: finitely many coprime 4-powerful solutions of x + y = z,
+  finitely many powerful x^n + y^n for n ≥ 5, k^n + r and (n!)^r + k powerful
+  finitely often, and gaps between 3-powerful numbers tending to infinity.
+  Context for the abc strip-collapse rider on the cycle front (L526) and the
+  conditional routes market of L315.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-07T20:54:27Z
 ---
 
-# Applications of the abc Conjecture to Powerful Numbers
+# CrowdMath (2020): Applications of the abc Conjecture to Powerful Numbers
 
 [[_index|..]]
 
@@ -33,17 +38,14 @@ integers k, r only finitely many powerful numbers occur among the values
 k^n + r (Problem 4) and that (n!)^r + k is powerful for at most finitely many n
 (Problem 5), plus an additional CrowdMath forum problem (Theorem 2.6: the gaps
 between consecutive 3-powerful numbers tend to infinity), closing with a list of
-open problems. All results are conditional on abc, which is the relevant caveat
-for the powerful-number question of problem 936. For that problem, Theorem 2.3
-with k = 2, r = 1 covers 2^n + 1 and Theorem 2.4 with r = k = 1 covers n! + 1;
-both theorems need the added constant positive, so the paper treats neither
-2^n - 1 nor n! - 1.
+open problems. All results are conditional on abc. Theorem 2.3 with k = 2,
+r = 1 covers 2^n + 1 and Theorem 2.4 with r = k = 1 covers n! + 1; both
+theorems need the added constant positive, so the paper treats neither 2^n - 1
+nor n! - 1.
 
 Source: <https://arxiv.org/abs/2005.07321v1>. The arXiv record names arXiv's
 non-exclusive distribution license (arXiv:2005.07321), every other right
 reserved.
-
-**Bears on.** [[../wiki/problems/diophantine_problems/E0936/_index|#936]]
 
 **Results.**
 
@@ -58,3 +60,22 @@ reserved.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Two tier-0 leads read the cycle equation $2^A = 3^K + \Delta$
+through abc.
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider/_index|L526's abc strip-collapse rider]]
+uses abc to bound $|\Delta|$ from below and so shrink the cycle-cell strip,
+and the
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|conditional routes market of L315]]
+kills the abc size channel and keeps the abc radical channel live, where abc
+bounds the squarefull excess $D/\operatorname{rad}D$ of the conductor
+$D = |2^E - 3^k|$
+([[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/market_proofs|the market's proofs]],
+display (1a)). The paper is the same genre, abc applied to powerful numbers:
+Theorem 2.6 makes the difference of two large 3-powerful numbers, such as
+$2^A$ and $3^K$ with $A, K \ge 3$, tend to infinity, which is size content of
+the kind the market kills, and Theorem 2.3 fixes the added constant $r$ while
+the conductor's exponents both move. It is context, not a consumed result:
+it states no bound on the powerful part of $2^E - 3^k$, and no lead uses it.

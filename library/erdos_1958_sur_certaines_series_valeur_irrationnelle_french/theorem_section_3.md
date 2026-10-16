@@ -71,7 +71,7 @@ $$
 
 so $\sum_{n\ge n_0}p_n/(q_1\cdots q_n)=1/(q\,q_1\cdots q_{n_0-1})$ and $t$
 is rational. With $q=1$ and $n_0=1$ this is the example $q_n=p_n+1$,
-$t=1$, that the erdosproblems.com/251 remark repeats from the 1988 survey
+$t=1$, that the 1988 survey gives
 ([[erdos_1988_irrationality_certain_series_problems_results/problem_p103|p. 103]]).
 
 ## Inputs
@@ -167,9 +167,11 @@ $q_n>O\big(n\log^2n\exp(-a(\log n)^{4/7}(\log\log n)^{-3/7})\big)$. The
 compilation flags the printed sign and does not decide the intended form;
 Tatuzawa's paper [5] was not read.
 
-## Relation to problem 251 and later work
+## Relation to the base-2 series and later work
 
-The case $q_n=2$ that "escapes entirely" is problem 251. The expectation
+The case $q_n=2$ that "escapes entirely" is the series $\sum p_n/2^n$ of the
+[[erdos_1958_sur_certaines_series_valeur_irrationnelle_french/remark_p94|remark on p. 94]].
+The expectation
 that monotonicity alone suffices is repeated, without monotonicity, on
 p. 103 of the 1988 survey ("if $g_n\ge2$, $g_n/p_n\to0$"); an explicit
 non-monotone sequence with sum exactly $1$ is claimed in
@@ -186,6 +188,9 @@ $a_n=2$, remain excluded.
 gives irrationality for monotone $a_n$ with $p_n=o(a_n^2)$ and
 $\liminf a_n/p_n=0$.
 
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]] (the theorem's
-excluded case $q_n=2$ is the problem; the theorem itself is a result on
-the monotone relatives of the problem's series).
+**Bears on.**
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/hop_cancellation_chain/_index|L527's hop-cancellation lead]]:
+context and a possible technique; the theorem's exact eventual tail condition
+is the one the
+[[erdos_1958_sur_certaines_series_valeur_irrationnelle_french/_index|source card]]
+sets beside the lead's seed termination analysis.

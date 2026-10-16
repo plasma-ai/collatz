@@ -39,7 +39,7 @@ carried out, on the page.
 **Source.** P. Erdős, *Some recent advances and current problems in number
 theory*, Lectures on Modern Mathematics, Vol. III (Wiley, 1965), 196--244;
 printed pp. 228--229 (PDF pp. 34--35 of the Rényi archive's 50-page scan), read on
-the page images; the erdosproblems.com key for Problem 487 is [Er65b, p. 228].
+the page images.
 
 **Read depth.** Claims checked: the passage was read clause by clause on
 the page images. No proof is given; the reduction and the Sárközy--Szemerédi
@@ -50,9 +50,8 @@ result are reported.
 None here. The union-free bound was published by Kleitman (Proc. Sympos.
 Pure Math. XIX, Combinatorics (1971), 153--155, DOI
 10.1090/pspum/019/0317947; not held here) in the form
-$f(n)<(1+o(1))\binom{n}{\lfloor n/2\rfloor}$, erdosproblems.com's account on
-Problem 447; the reduction is the subject of erdosproblems.com's Problem 487,
-whose page records how it is attested.
+$f(n)<(1+o(1))\binom{n}{\lfloor n/2\rfloor}$, a form not checked against that
+paper here.
 
 ## Dependencies
 
@@ -60,17 +59,3 @@ The Davenport--Erdős chain theorem for the first sentence
 ([[davenport_1936_sequences_positive_integers/theorem_2|Theorem 2]]
 of that paper, stated there for positive upper logarithmic density); the
 union-free bound (69) for the conjecture.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0487/_index|Problem 487]]: Erdős's own statement
-  of the problem's question (as a conjecture about infinitely many triples,
-  for positive lower density), his reduction to the union-free bound, and
-  his 1965 report that the bound, hence the conjecture, was proved.
-- [[../wiki/problems/set_systems/E0447/_index|Problem 447]]: display (69) is the
-  problem's first question, $f(n)=o(2^n)$ for the largest union-free family
-  of subsets of an $n$-element set, and the page's "Perhaps
-  $f(n)<c2^n/\sqrt n$, in fact perhaps $f(n)=(1+o(1))\binom{n}{[n/2]}$" is
-  its second; the page reports Sárközy and Szemerédi's
-  $f(n)<c2^n/\log\log n$ without proof (printed pp. 228--229, PDF
-  pp. 34--35, page images).

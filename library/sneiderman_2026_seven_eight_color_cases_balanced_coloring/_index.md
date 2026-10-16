@@ -1,15 +1,20 @@
 ---
 name: sneiderman_2026_seven_eight_color_cases_balanced_coloring
-title: "Sneiderman: The seven- and eight-color cases of an Erdős–Gyárfás balanced-coloring problem"
+title: "Sneiderman (2026): The seven- and eight-color cases of an Erdős–Gyárfás balanced-coloring problem"
 desc: |
-  Gives computer-assisted proofs of the fixed seven- and eight-color cases of
-  Problem 617, including finite enumeration and LRAT-certified endpoints.
+  An unrefereed computer-assisted proof that every r-coloring of the edges of
+  K_{r^2+1} with r = 7 or 8 has r + 1 vertices missing a color: colored-density
+  floors and clique packing, an exhaustive enumeration for r = 7, and 862
+  finite formulas for r = 8 refuted by replayed LRAT proofs. A certificate
+  technique for the SAT-derived Theorem K4 verdicts of L347.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-21T22:33:41Z
 updated: 2026-10-08T14:36:14Z
 ---
 
-# Sneiderman: The seven- and eight-color cases of an Erdős–Gyárfás balanced-coloring problem
+# Sneiderman (2026): The seven- and eight-color cases of an Erdős–Gyárfás balanced-coloring problem
 
 [[_index|..]]
 
@@ -60,21 +65,7 @@ balanced-coloring problem," preprint dated 20 July 2026.
 
 The preprint is distributed from the author's repository
 https://github.com/Robby955/erdos-617-fixed-cases
-(`r7-r8/erdos-617-r7-r8.pdf`), as listed in the erdosproblems.com proof-claims
-thread for Problem 617; the copy's retrieval date is not recorded.
-
-**Bears on.**
-
-- [[../wiki/problems/extremal_graph_theory/E0617/_index|Problem 617]]:
-  Theorem 1.1 is the problem's statement at $r=7$ and at $r=8$ and nothing
-  for any other $r$; the preprint is unrefereed, and the claim page
-  [[../wiki/problems/extremal_graph_theory/E0617/claims/2026_07_20_sneiderman_r7_r8|2026_07_20_sneiderman_r7_r8]]
-  records it as a claimed partial result, with a reported gap in the proof
-  of Proposition 2.4. Theorems 2.1--2.2 and Propositions 2.3--2.4 are
-  statements about a hypothetical counterexample for fixed $r$ (Theorems
-  2.1--2.2 for $r\ge6$); Lemma 3.2 is the finite input of the case $r=7$,
-  and Lemma 5.2 one of the two edge floors imported for the case $r=8$;
-  none settles a case on its own.
+(`r7-r8/erdos-617-r7-r8.pdf`); the copy's retrieval date is not recorded.
 
 **Results.**
 
@@ -204,22 +195,10 @@ $K_8$’s, contrary to Proposition 2.3. Sections 8 and 9 and Appendix A disclose
 substantial AI assistance, repeat the nonclaims, and summarize the human and
 finite dependencies.
 
-## Relation to E617
+## Reuse and scope
 
-In E617’s notation, a counterexample for a fixed $r$ would be a coloring
-$\chi:E(K_{r^2+1})\to[r]$ such that every $(r+1)$-vertex induced subgraph
-contains all $r$ colors. The paper adopts exactly this negation. For each
-$i\in[r]$, it writes $G_i=(V,\chi^{-1}(i))$; thus the E617 counterexample
-condition becomes $\alpha(G_i)\le r$ for every $i$ (equation (1)), which
-implies the one-color local cap (2).
-
-Theorem 3.1 is E617's statement at $r=7$: every seven-coloring of
-$K_{7^2+1}=K_{50}$ has eight vertices omitting a color. Theorem 5.1 is its
-statement at $r=8$: every eight-coloring of $K_{8^2+1}=K_{65}$ has nine
-vertices omitting a color. These are the cases the claim page for this
-preprint records as claimed.
-
-For attempts at further E617 cases, the most directly reusable pipeline is:
+For further fixed cases of the question, the most directly reusable pipeline
+is:
 
 - choose a least color graph, use equations (5) and (6) to constrain its
   minimum degree;
@@ -237,17 +216,37 @@ inequalities and finite floors are parameter-dependent. The specially
 strengthened floors in Lemmas 3.2–3.4 apply to $r=7$, while Lemma 5.2 and
 equation (36) apply to $r=8$. In particular, the 862 LRAT refutations certify
 only the specified finite branches in the eight-color argument; they are not
-certificates for general E617. The paper also stresses that the residual graphs
-must remain induced subgraphs of the original full coloring, because
-Proposition 2.4 and the special floors use full-color provenance.
+certificates for the general question. The paper also stresses that the
+residual graphs must remain induced subgraphs of the original full coloring,
+because Proposition 2.4 and the special floors use full-color provenance.
 
-Nothing in the paper proves E617 for infinitely many new $r$, for every $r\ge3$,
-or for $r=9$. Nor does it construct a counterexample. The older degree-nine
-auxiliary statements mentioned in §9 are explicitly left open and are bypassed,
-not proved, by the $r=8$ bridge. Thus the paper claims exactly two finite
-parameters of E617 and furnishes a colored-density/clique-packing
-architecture stated for general fixed $r$, without resolving the global
-problem.
+Nothing in the paper proves the question for infinitely many new $r$, for
+every $r\ge3$, or for $r=9$. Nor does it construct a counterexample. The older
+degree-nine auxiliary statements mentioned in §9 are explicitly left open and
+are bypassed, not proved, by the $r=8$ bridge. Thus the paper claims exactly
+two finite parameters of the question and furnishes a
+colored-density/clique-packing architecture stated for general fixed $r$,
+without resolving the global problem.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result. Theorem K4 of
+[[../wiki/theory/models_computation/L347_automatic_certificate_kills/_index|L347]]
+(no P1 descent certificate with at most four states, at any threshold) rests
+on twelve window verdicts, unsatisfiable at every exponent $m$ in $[39,51)$,
+that were established by SAT solving; the claim pins the original run records
+and does not re-run them, and
+[[../wiki/research/models_computation/automatic_certificate_kills_l347/doors/n4_window_reverification/_index|the n4_window_reverification door]]
+records the want, its acceptance bar and the ways in. The paper's §6 shows one
+form a checkable re-establishment could take: each finite formula is
+reconstructed by a semantic checker, and its unsatisfiability is certified by
+an LRAT proof replayed with DRAT-trim's LRAT checker, 862 formulas in all,
+while §7 states what the finite checks leave to human argument and to nauty.
+The source does not touch L347's encoding or window, and its certificates
+carry no weight there; whether a replayed certificate meets the door's bar is
+for that door to decide. The preprint is unrefereed, and a review of it
+reports a gap in a human step of the proof of Proposition 2.4, not in the
+certificates. No claim or lead cites it.

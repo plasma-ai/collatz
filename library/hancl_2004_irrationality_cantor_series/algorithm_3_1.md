@@ -5,7 +5,7 @@ desc: |
   Gives, for a nondecreasing sequence of positive integers b_n with the sum
   of b_n over 2 to the n convergent, a choice of a_n in {2, 3, 4} making the
   Cantor series equal any prescribed value in an interval; with b_n the
-  primes, the interval ends at the constant of problem 251.
+  primes, the interval ends at the sum of p_n over 2 to the n.
 created: 2026-10-08T14:30:02Z
 updated: 2026-10-08T14:30:02Z
 ---
@@ -65,11 +65,11 @@ proves, in which the sum is irrational unless $b_n/(a_n-1)$ is eventually
 constant. The Remark before it (p. 6) gives the case $b_n=1$: uncountably
 many bounded sequences $a_n$ with $\sum1/(a_1\cdots a_n)=7/11$.
 
-## Relation to problem 251
+## The prime case
 
 With $b_n=p_n$, the $n$-th prime, the series $T$ is the constant
-$\sum p_n/2^n$ of problem 251, and the case $S=T$ of the algorithm returns
-$a_n=2$ for every $n$. Every other number of $(T/3,T]$, among them
+$\sum p_n/2^n$, and the case $S=T$ of the algorithm returns $a_n=2$ for
+every $n$. Every other number of $(T/3,T]$, among them
 infinitely many rationals, is $\sum p_n/(a_1\cdots a_n)$ for some sequence
 with all $a_n\in\{2,3,4\}$; such a sequence is bounded and is not covered
 by the growth conditions of
@@ -77,8 +77,3 @@ by the growth conditions of
 or
 [[hancl_2004_irrationality_cantor_series/theorem_6_1|Theorem 6.1]].
 The algorithm says nothing about whether $T$ itself is rational.
-
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]] (context: the
-problem's constant is the right end of the interval; every other value in
-it, rationals included, is a sum of $p_n/(a_1\cdots a_n)$ with all $a_n$ in
-$\{2,3,4\}$; nothing about the constant itself).

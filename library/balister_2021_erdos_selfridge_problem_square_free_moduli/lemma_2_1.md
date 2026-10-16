@@ -85,7 +85,3 @@ $$
 In particular, $\mu_n>0$ proves noncoverage. The $B_i$ can overlap, so the first
 relation is an inequality. The measures need not be supported on $R_k$ after
 stage $k$. These distinctions are used throughout the subsequent proofs.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Erdős Problem 7]], the odd-covering problem.

@@ -75,7 +75,8 @@ doi:10.1007/BF02566090; the edition read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/group_theory/E0543/_index|Problem 543]]: context only.
-  At $k=\log_2n+O(1)$ the theorem describes how many elements are left with
-  each number of representations, in the paper's model of independent
-  choices with repetition; it gives no bound on the problem's $f(N)$.
+Context only, for the random-sum equidistribution of
+[[collatz_stochastic_models|the stochastic-models shelf]],
+as the
+[[erdos_1978_new_results_probabilistic_group_theory/_index|source card]]
+explains.

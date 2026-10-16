@@ -68,15 +68,8 @@ None within the paper.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0277/_index|Problem 277]]: the one
-  result of the paper that the proof of
-  [[filaseta_2007_sieving_large_integers_covering_systems_congruences/theorem_1|Theorem 1]]
-  uses, besides prime-number estimates; Theorem 1 is the paper's
-  quantitative form of Haight's theorem.
-- [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]]: a finite
-  estimate that the source card proposes to test on the finite quotient
-  sieves of that problem; no such application is recorded.
-
-Within the paper it is also the first ingredient of
+Within the paper it is the one result the proof of
+[[filaseta_2007_sieving_large_integers_covering_systems_congruences/theorem_1|Theorem 1]]
+uses, besides prime-number estimates, and the first ingredient of
 [[filaseta_2007_sieving_large_integers_covering_systems_congruences/lemma_3_4|Lemma 3.4]],
 applied to the fibre systems of Lemma 3.1.

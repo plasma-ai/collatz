@@ -5,7 +5,7 @@ desc: |
   With the centroid of the zeros at 0, E is connected when the zeros lie
   in the disk of radius 1/sqrt 2 or in [-1, 1], and a connected E lies in
   the disk of radius 2 about the centroid, with the zeros inside it and
-  sigma below sqrt 2; the connected case of Problem 509.
+  sigma below sqrt 2.
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T01:29:58Z
 ---
@@ -26,17 +26,17 @@ connected.
 
 (b) If $E$ is connected, then $|z_\nu|<2$ and $\sigma<\sqrt2$."
 
-Inside the proof of (b) the paper states the containment the problem pages
-use (p. 107): with $z_0=0$ and $E$ connected, "Hence $E$ is contained in
-$|z|\le2$ (see for instance [6, p. 42]), and it follows that $|z_\nu|<2$
-because $z_\nu$ is an interior point of $E$." Since a translation of the
+Inside the proof of (b) the paper states the containment (p. 107): with
+$z_0=0$ and $E$ connected, "Hence $E$ is contained in $|z|\le2$ (see for
+instance [6, p. 42]), and it follows that $|z_\nu|<2$ because $z_\nu$ is an
+interior point of $E$." Since a translation of the
 zeros translates $E$, a connected lemniscate set lies in the closed disk of
 radius 2 about the centroid of the zeros. This containment answers
 Problem 14 of the 1958 paper (whether the lemniscate set of a
 $K$-polynomial lies in a disk of radius 2 centered at the centroid)
 affirmatively; the paper does not name Problem 14 here, and the author had
-already answered it as Theorem 3 (p. 222) of his 1959 note [9],
-[[analysis/pommerenke_1959_some_problems_erdos_herzog_piranian/_index|pommerenke_1959_some_problems_erdos_herzog_piranian]].
+already answered it as Theorem 3 (p. 222) of his 1959 note [9], On some
+problems by Erdős, Herzog and Piranian (not held).
 
 Sharpness (pp. 107--108): $(z^2-1/2)^m(z^2+a^2)$ with $a>\sqrt2/2$ has
 three components for large $m$, and $z^2-a^2$ with $a>1$ has two; the
@@ -77,22 +77,7 @@ $\sum\mu|b_\mu|^2\le1$ (Golusin [6, p. 39]) gives $\sigma^2<2$.
 ## Dependencies
 
 Within the paper: Lemmas 1, 2 and 4. Outside it: Theorem 1 of the 1958
-paper for the interval case
-([[polynomials/erdos_1958_metric_properties_polynomials/_index|erdos_1958_metric_properties_polynomials]]),
-and for (b) the distortion bound and the area theorem for univalent
-functions in $|w|>1$ from Golusin, Geometrische Funktionentheorie (1957),
-pp. 42 and 39 (not held).
-
-## Bears on
-
-- [[../wiki/problems/polynomials/E0509/_index|Problem 509]]: the connected case. When
-  $\{|f|\le1\}$ is connected it lies in one disk of radius 2 centered at
-  the centroid of the zeros (p. 107), so a single circle of radius 2
-  covers it; the paper states nothing about the disconnected case, which
-  is the problem's open content. The card of
-  [[polynomials/hong_2026_strategy_proposal_covering_lemniscates_erdos_problem/_index|Hong 2026]]
-  recalls this connected case.
-- [[../wiki/problems/analysis/E1038/_index|Problem 1038]]: context only. For real zeros
-  in $[-1,1]$ with centroid $0$, (a) records that $[-1,1]\subset E$ by
-  [2, Theorem 1]; the paper adds no bound on the measure of $E\cap\mathbb R$
-  for that class.
+paper for the interval case (Erdős, Herzog and Piranian, Metric properties
+of polynomials, not held), and for (b) the distortion bound and the area
+theorem for univalent functions in $|w|>1$ from Golusin, Geometrische
+Funktionentheorie (1957), pp. 42 and 39 (not held).

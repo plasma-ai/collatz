@@ -55,10 +55,3 @@ card]]; labels and pages are that version's.
 
 **Read depth.** Claims checked: the restatement was read clause by clause on
 p. 17. Nothing here is independently reviewed.
-
-**Bears on.** [[../wiki/problems/polynomials/E1150/_index|Problem 1150]]
-(context only): the source card notes that for a polynomial with coefficients
-$\pm1$ the factor $e^{An\,m(\mathbb T\setminus E)}$ is exponential in $n$, so
-that the inequality together with Parseval's identity does not give a lower
-bound of the form $(1+c)\sqrt n$ for the maximum modulus. The paper does not
-mention the problem.

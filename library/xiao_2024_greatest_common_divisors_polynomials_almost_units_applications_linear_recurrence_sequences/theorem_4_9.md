@@ -89,10 +89,3 @@ pages are those of the arXiv v3 edition identified on the
 **Read depth.** Claims checked: Theorems 1.5 and 4.9 and Example 1.6 were read
 clause by clause on the page images; the proof was followed in outline only.
 Nothing here is independently reviewed.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: the source card records that this theorem concerns a gcd larger than
-  $\epsilon\max\{m,n\}$ for fixed recurrences, whereas the problem asks for
-  positivity of a gcd part with $i,j$ allowed to grow with $N$. The theorem
-  says nothing about the problem, which the paper does not mention.

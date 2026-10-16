@@ -82,16 +82,7 @@ authors' 11-page preprint named on the
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0257/_index|Problem 257]]: for a set
-  $\mathcal A$ of positive integers,
-  $\sum_{a\in\mathcal A}1/(2^a-1)=\sum_{n\ge1}c_{\mathcal A}(n)/2^n$ with
-  $c_{\mathcal A}(n)=\#\{a\in\mathcal A:a\mid n\}$. This is the corpus's
-  specialization, not a statement of the paper. Since
-  $0\le c_{\mathcal A}\le d$,
-  [[duverney_tachiya_2019_refinement_chowla_erdos_method_linear_independence_certain_lambert_series/lemma_4_1|Lemma 4.1]]
-  gives $(H_2)$, and $c_{\mathcal A}$ is positive on the multiples of any
-  $a_0\in\mathcal A$. So the theorem with $q=2$, $A=B=a_0$ makes the sum
-  irrational for every nonempty $\mathcal A$ whose $c_{\mathcal A}$ satisfies
-  $(H_1)$ at $q=2$. It says nothing for sets without that divisibility; the
-  paper verifies $(H_1)$ only for the sets of
-  [[duverney_tachiya_2019_refinement_chowla_erdos_method_linear_independence_certain_lambert_series/corollary_1_2|Corollary 1.2]].
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's tschakaloff_ramp_seed_irrationality lead]]:
+  context only, a possible technique; the
+  [[duverney_tachiya_2019_refinement_chowla_erdos_method_linear_independence_certain_lambert_series/_index|source card]]
+  states the tie and its limits.

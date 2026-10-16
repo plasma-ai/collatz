@@ -99,12 +99,3 @@ $0\le a<q\le M^{\varepsilon/4}$; the discrepancy bound for
 $\{\gamma m+\delta\}$ (Lemma 3.1, from Kuipers and Niederreiter); the
 Siegel--Walfisz theorem and the Korobov--Vinogradov prime number theorem
 for the corollaries.
-
-## Bears on
-
-No Erdős problem in the corpus directly: the primes counted here are
-values $q\lfloor\alpha n+\beta\rfloor+a$, not the primes $\lfloor p\alpha\rfloor$
-at prime arguments that
-[[../wiki/problems/number_theory/E0972/_index|Problem 972]] asks about,
-whose one-prime analogue is
-[[banks_2007_prime_numbers_beatty_sequences/theorem_5_4|Theorem 5.4]].

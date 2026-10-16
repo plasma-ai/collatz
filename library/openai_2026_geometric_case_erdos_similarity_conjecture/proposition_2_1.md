@@ -109,10 +109,5 @@ manuscript credits the finite boundary-representative device to Chlebík
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E0120/_index|Problem 120]]: the proposition reaches
-  the problem only through
-  [[openai_2026_geometric_case_erdos_similarity_conjecture/theorem_1_1|Theorem 1.1]],
-  whose Section 2 deduction turns the normalized hitting set into the
-  claimed avoiding set for $A=\{q^n:n\ge1\}$. It is the construction behind
-  that claimed partial answer, unverified here; the page's status rests on
-  its acceptance evidence.
+- [[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]:
+  indirect context only, as the source card states; no statement transfers.

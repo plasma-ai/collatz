@@ -79,7 +79,7 @@ declaration depends only on `propext`, `Classical.choice` and `Quot.sound`
 ## Dependencies
 
 Robert Sneiderman's 2026 preprint on the five-color case, the mathematical
-source ([[extremal_graph_theory/sneiderman_2026_five_color_case_balanced_coloring/_index|its card]]);
+source ("The five-color case of an Erdős–Gyárfás balanced-coloring problem");
 Lean 4.32.0 with a pinned mathlib revision (abstract; Section 6, p. 7) and
 mathlib's LRAT proof constructor (Sections 4.3 and 8).
 Brooks's theorem and the specialized extremal estimates the mathematical
@@ -89,12 +89,7 @@ specializations (p. 3).
 
 ## Bears on
 
-- [[../wiki/problems/extremal_graph_theory/E0617/_index|Problem 617]]:
-  Theorem 1.1 is the problem's assertion for the single value $r=5$
-  ($K_{26}$, five colors, six vertices). It proves nothing for any other
-  $r$; the paper makes no assertion about the claimed fixed cases
-  $r=6,\ldots,9$, which it calls prior work outside this verification, and
-  states that the assertion for all $r\ge3$ remains open (Sections 8 and
-  10, pp. 9--10). The mathematical proof is
-  Sneiderman's; this paper reports a Lean and LRAT check of it, without
-  independent expert review.
+- [[collatz_computation|The computation shelf]]: context only, through the
+  certificate method; the
+  [[kara_2026_machine_verified_fixed_r5_erdos_617/_index|source card]] states
+  the tie and its limits.

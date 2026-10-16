@@ -52,13 +52,3 @@ which gives integers $x,y,z$.
 [[voight_2021_quaternion_algebras_over_global_fields/theorem_14_3_3|Theorem 14.3.3]]
 (Hasse--Minkowski over $\mathbb Q$); Exercises 14.3 and 14.4; conjugacy of
 maximal orders of the rational Hamiltonians (Proposition 11.3.7).
-
-## Bears on
-
-The theorem concerns sums of three squares and bears on no Erdős problem
-directly. The card's note on
-[[../wiki/problems/diophantine_problems/E0940/_index|Problem 940]] records it
-as the chapter's nearest result to that problem, which asks about sums of at
-most $r$ numbers that are $r$-powerful, $r\ge3$; the theorem's passage from
-rational to integral solutions uses the Hurwitz order and does not extend to
-those summands.

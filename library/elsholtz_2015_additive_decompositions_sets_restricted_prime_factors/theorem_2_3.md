@@ -52,4 +52,8 @@ from the literature.
 
 ## Bears on
 
-No Erdős problem is recorded for this result.
+- [[../wiki/theory/g0_cycles/_index|The cycle area G0]]: sumset context for
+  the $\{2,3\}$-smooth terms of the cycle equation, not a consumed result;
+  the
+  [[elsholtz_2015_additive_decompositions_sets_restricted_prime_factors/_index|source card]]
+  states the fit and its limits.

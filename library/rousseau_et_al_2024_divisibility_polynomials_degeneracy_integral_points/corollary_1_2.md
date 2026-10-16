@@ -51,7 +51,3 @@ theorem is met.
 ## Depends on
 
 - [[rousseau_et_al_2024_divisibility_polynomials_degeneracy_integral_points/theorem_1_1|Theorem 1.1]] (ii).
-
-## Bears on
-
-No Erdős problem page of the corpus cites this corollary.

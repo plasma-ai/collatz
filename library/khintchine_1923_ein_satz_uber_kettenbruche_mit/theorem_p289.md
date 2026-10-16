@@ -54,9 +54,12 @@ Anwendungen, Math. Z. 18 (1923), 289--306; the edition read is named on the
 
 ## Bears on
 
-No Erdős problem directly. The paper uses it to prove
+The paper uses it to prove
 [[khintchine_1923_ein_satz_uber_kettenbruche_mit/theorem_2|Satz 2]]
 and [[khintchine_1923_ein_satz_uber_kettenbruche_mit/theorem_p298|the Satz of § 3]],
 and through the latter
-[[khintchine_1923_ein_satz_uber_kettenbruche_mit/theorem_p305|the Satz of § 5]],
-which bears on [[../wiki/problems/discrepancy/E0994/_index|Problem 994]].
+[[khintchine_1923_ein_satz_uber_kettenbruche_mit/theorem_p305|the Satz of § 5]].
+In the corpus it is context only for the continued fraction of log2 3 at
+[[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors/r_a_canonical_availability/_index|the (R-a) door of L441]];
+see the
+[[khintchine_1923_ein_satz_uber_kettenbruche_mit/_index|source card]].

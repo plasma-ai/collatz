@@ -1,14 +1,20 @@
 ---
 name: maynard_2020_primes_arithmetic_progressions_large_moduli_i
+title: "Maynard (2020): Primes in arithmetic progressions to large moduli I: Fixed residue classes"
 desc: |
-  Proves mean value theorems for primes in a fixed residue class to moduli
-  beyond the square root of x, reaching moduli as large as x to the 11/21.
+  Mean value theorems for the primes in one fixed residue class, summed over
+  moduli beyond x^(1/2) that have a factor of convenient size and reaching
+  moduli up to x^(11/21); claims checked. Context for the supplies of primes
+  with large ord_p(2) that L315's conditional-routes market and L568's
+  dlog-avoidance lead ask for; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T15:54:55Z
 ---
 
-# maynard_2020_primes_arithmetic_progressions_large_moduli_i
+# Maynard (2020): Primes in arithmetic progressions to large moduli I: Fixed residue classes
 
 [[_index|..]]
 
@@ -61,11 +67,6 @@ Source: <https://arxiv.org/abs/2006.06572v2>.
 pp. 9-10) were read clause by clause on the printed pages. The proof of
 Theorem 1.1 (Sections 7-20, pp. 12-101) was read for structure only.
 
-**Bears on.** [[../wiki/problems/additive_bases/E0158/_index|#158]]: the
-paper does not mention the problem, and Theorem 1.1, as an average over
-moduli for one fixed residue class, gives no bound for an individual modulus or
-for residues varying with the modulus.
-
 **Results.** Labels and pages are those of v2.
 
 - [[maynard_2020_primes_arithmetic_progressions_large_moduli_i/theorem_1_1|Theorem 1.1]]
@@ -84,3 +85,31 @@ for residues varying with the modulus.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Three leads turn on the multiplicative order of 2 modulo
+primes:
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/bridge_obligations|the GRH-ARTIN row of L315's conditional-routes market]],
+whose THIN-ARTIN bridge draws on a supply of primes p with
+ord_p(2) = p - 1;
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|L568's dlog-avoidance lead]],
+whose subgroup-interval counts are nontrivial only once the order of 2
+modulo the conductor is a power of the conductor; and
+[[../wiki/research/wall/wallk/anchored_census_transport_l273/leads/hasse_even_order_density/_index|L273's Hasse even-order density lead]],
+which calibrates the parity of ord_p(2) over the primes. A level of
+distribution beyond x^(1/2) for one fixed class is the kind of input that
+unconditional work on primes with a prescribed primitive root (Gupta and
+Murty, Heath-Brown; the library holds neither, and neither is checked here)
+uses for the class 1, that is for the primes p with q dividing p - 1, and
+Theorem 1.1 is a bound of that kind for every fixed class, so the paper is
+context and a possible technique, not a consumed result. It gives no prime
+with primitive root 2 and no lower bound on ord_p(2) at any prime; it says
+nothing about the prime divisors of a prescribed conductor 2^E - 3^k, which
+THIN-ARTIN asks for, or about discrete-log position. The market kills its
+Artin row for L568's every-rung target by
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73 (vi)]]
+whatever the supply, so such an input could matter there only for the
+bounded-index route the market names, which owes its own three bridges; and
+it adds nothing to the Hasse lead, whose density is already unconditional. No
+claim or lead cites the source.

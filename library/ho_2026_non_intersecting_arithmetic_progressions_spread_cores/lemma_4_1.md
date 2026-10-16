@@ -46,6 +46,3 @@ In its use in
 $I$ is the set of attained exact prime-power blocks in a nonempty
 family, so the corrected hypothesis is satisfied. This is a proved
 application-scope repair, not an author-issued erratum.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]] and
-[[../wiki/problems/covering_systems/E1190/_index|Problem 1190]].

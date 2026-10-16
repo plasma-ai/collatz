@@ -37,7 +37,3 @@ $b_n=o(n\log n)$ gives $a_n=o(n^{n/7})$.
 
 [[hancl_2010_irrationality_factorial_series_ii/theorem_3_2|Theorem 3.2]]
 of the same paper.
-
-## Bears on
-
-No erdosproblems.com problem directly.

@@ -38,12 +38,9 @@ a polynomial of Byrnes, Bull. London Math. Soc. 12 (1980), 219--224) for
 coefficients with $|\varepsilon_k|=1$. It records the case
 $\varepsilon_k=\pm1$ as open.
 
-Observation made here: the corpus's page for
-[[../wiki/problems/polynomials/E0230/_index|Problem 230]] records that
-Bombieri and Bourgain (footnote 1, p. 627 of their paper; see the
-[[polynomials/bombieri_2009_kahane_ultraflat_polynomials/_index|Bombieri–Bourgain card]])
-say the proofs of Körner's Theorems 6 and 7 rest on an incorrect theorem of
-Byrnes. The update does not mention this.
+Observation made here: Bombieri and Bourgain (2009), *On Kahane's ultraflat
+polynomials* (footnote 1, p. 627), say the proofs of Körner's Theorems 6 and 7
+rest on an incorrect theorem of Byrnes. The update does not mention this.
 
 **Source.** W. K. Hayman and E. F. Lingham, *Research Problems in Function
 Theory*, arXiv:1809.07200v2 (21 September 2018), Chapter 4, pp. 75--76. The
@@ -56,22 +53,11 @@ proves nothing; it poses and reports.
 
 ## Proof pointer
 
-None; a problem. The construction for $\pm1$ coefficients is on the
-[[polynomials/balister_2020_flat_littlewood_polynomials_exist/_index|Balister–Bollobás–Morris–Sahasrabudhe–Tiba card]],
-a 2020 paper the 2018 update predates.
+None; a problem. The construction for $\pm1$ coefficients is in Balister,
+Bollobás, Morris, Sahasrabudhe and Tiba (2020), *Flat Littlewood polynomials
+exist*, a paper the 2018 update predates.
 
 ## Dependencies
 
 [[hayman_lingham_2018_research_problems_function_theory/problem_4_13|Problem 4.13]],
 for the polynomials and the bound (4.2).
-
-## Bears on
-
-- [[../wiki/problems/polynomials/E0228/_index|Problem 228]]: the "more
-  generally" question of Problem 4.14, read with $\varepsilon_k=\pm1$, asks
-  for #228's two-sided bound. On $|z|=1$ the book's
-  $P(z)=\sum_{k=1}^n\varepsilon_kz^k$ has the modulus of the degree $n-1$
-  polynomial $\sum_{k=1}^n\varepsilon_kz^{k-1}$, so the missing constant term
-  shifts the degree by one; the book asks for every $n$, the problem for all
-  large $n$. As of 2018 the update records this case as open; the problem
-  page records the later work.

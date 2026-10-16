@@ -73,10 +73,6 @@ arXiv v3 text, the edition named on the
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: the lemma concerns vanishing sums of roots of unity and says
-  nothing about sets of natural numbers. The source card reads it, through
-  the sign conversion recorded at [[poonen_rubinstein_1995_number_intersection_points_made_by_diagonals_regular_polygon/lemma_1|Lemma 1]], as a normal form
-  for minimal signed relations among odd roots of unity whose length is below
-  twice the largest prime in their conductor, for the problem's
-  roots-of-unity analogue. It applies only below that threshold and decides
-  neither direction of the problem.
+[[../wiki/theory/g0_cycles/L238_wedge_census_pin/_index|L238's wedge census]],
+as context only: the source card ties the classification to the
+roots-of-unity count in L238's appendix.

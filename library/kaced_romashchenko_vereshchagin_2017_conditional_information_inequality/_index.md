@@ -1,14 +1,19 @@
 ---
 name: kaced_romashchenko_vereshchagin_2017_conditional_information_inequality
-title: "A conditional information inequality and its combinatorial applications"
+title: "Kaced, Romashchenko and Vereshchagin (2017): A conditional information inequality and its combinatorial applications"
 desc: |
-  Proves an entropy inequality under an explicit support condition and applies it to proper rich bipartite edge colorings, biclique covers, and a conditional Ingleton inequality.
+  Under a support condition on A, X, Y, the entropy inequality
+  H(A|X) + H(A|Y) <= H(A) holds; applications bound proper rich bipartite edge
+  colorings and biclique covers and yield a conditional Ingleton inequality.
+  A possible tool for the information ledger of the entropy-decrement lead.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-06T00:01:49Z
 updated: 2026-10-08T18:28:39Z
 ---
 
-# A conditional information inequality and its combinatorial applications
+# Kaced, Romashchenko and Vereshchagin (2017): A conditional information inequality and its combinatorial applications
 
 [[_index|..]]
 
@@ -149,9 +154,6 @@ This is an entropy, edge-coloring and biclique-cover method reference. The
 statements and method pointers above come from PDF pp. 1–7; no complete proof
 credit is claimed.
 
-**Bears on.** No result of the paper bears on a numbered Erdős problem, and no
-problem page in the corpus cites the paper.
-
 **Results.** Labels and pages are those of arXiv:1501.04867v4 (pp. 1--8).
 Read status: claims checked for each page below; the proofs were read but not
 checked step by step.
@@ -169,3 +171,20 @@ checked step by step.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result.
+[[../wiki/research/g2_divergence/div/corset_pivot_enemy_form_l534/leads/tao_entropy_decrement/_index|The entropy-decrement lead]]
+on [[../wiki/research/g2_divergence/div/corset_pivot_enemy_form_l534/_index|the L534 enemy form]]
+proposes a cross-scale mutual-information ledger for a single divergent orbit,
+in which correlation at each scale costs a quantum of mutual information and
+a finite entropy budget forces sparse scales of near-independence.
+[[kaced_romashchenko_vereshchagin_2017_conditional_information_inequality/theorem_1|Theorem 1]]
+is an inequality such a ledger could use: under the support condition,
+$H(A\mid X)+H(A\mid Y)\le H(A)$, that is $I(A:X)+I(A:Y)\ge H(A)$ since
+$I(A:X)=H(A)-H(A\mid X)$, so two observations that determine $A$ in this
+strong sense must together carry at least its entropy. The lead records no
+ledger, conditioning data or support condition to which the theorem applies,
+and this card does not check that any Collatz data satisfy the condition; no
+lead or claim consumes the source.

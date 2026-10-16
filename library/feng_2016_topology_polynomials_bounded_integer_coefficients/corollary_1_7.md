@@ -54,4 +54,9 @@ of the paper.
 
 ## Bears on
 
-No Erdős problem in this corpus.
+Context only, for the Pisot numbers as exceptional bases beside the held
+Bernoulli-convolution and fractional-parts sources and
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]];
+the
+[[feng_2016_topology_polynomials_bounded_integer_coefficients/_index|source digest]]
+states the tie.

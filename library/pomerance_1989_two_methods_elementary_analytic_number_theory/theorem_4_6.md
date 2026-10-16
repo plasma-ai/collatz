@@ -62,17 +62,3 @@ at least $x^{E-\epsilon+o(1)}$ preimages.
 None in this paper beyond (3.6), $\psi(x,\log x)=L(x)^{o(1)}$, from the
 proof of
 [[pomerance_1989_two_methods_elementary_analytic_number_theory/theorem_3_1|Theorem 3.1]].
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0821/_index|Problem 821]]: the
-  problem's $g(n)$ is the paper's $N(n)$. The paper recalls (pp. 146--147)
-  that Erdős showed in 1935 that $N(n)\ge n^c$ for infinitely many $n$ with
-  some constant $c>0$ and conjectured that $c$ can be taken arbitrarily close
-  to $1$, which is the problem's question. Theorem 4.6 ties the exponent to
-  $E$: it gives, for every $\epsilon>0$, infinitely many $n$ with
-  $N(n)>n^{E-\epsilon}$ (a deduction drawn here, since $N^*(x)\to\infty$),
-  so Erdős's conjecture $E=1$ would answer the problem in the affirmative.
-  With the bound $E\ge.69673\ldots$ the paper reports, it gives the
-  exponent $.69673\ldots-\epsilon$, not $1-\epsilon$; the paper does not
-  settle the problem.

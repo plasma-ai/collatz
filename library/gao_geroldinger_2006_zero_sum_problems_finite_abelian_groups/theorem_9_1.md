@@ -47,4 +47,6 @@ None in the corpus.
 
 ## Bears on
 
-No Erdős problem page in the corpus concerns this result.
+- [[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]]: weak
+  context for the weighted-sum divisibility of the cycle equation, not a
+  consumed result, as the source card says.

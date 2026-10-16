@@ -80,8 +80,3 @@ representative theorem or compactness principle is imported.
 **Used by.**
 [[hall_1935_representatives_subsets/lemma_p27|The forced-intersection lemma]]
 and [[hall_1935_representatives_subsets/theorem_1|Theorem 1]].
-
-**Bears on.** No problem directly. These conventions underlie
-[[hall_1935_representatives_subsets/theorem_1|Theorem 1]],
-the result that the two-copy matching argument for
-[[../wiki/problems/arithmetic_functions/E0126/_index|Problem 126]] cites.

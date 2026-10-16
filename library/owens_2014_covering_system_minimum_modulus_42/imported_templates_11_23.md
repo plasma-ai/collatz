@@ -92,4 +92,7 @@ results. This page leaves the changed prime-$17$ relative-coverage masks
 conditional. It does not claim that the rest of Nielsen's least-modulus-$40$
 construction is an input.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].
+**Bears on.** Context for
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's non-lift congruence-cover route]],
+not a consumed result, as the
+[[owens_2014_covering_system_minimum_modulus_42/_index|source card]] says.

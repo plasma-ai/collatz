@@ -55,6 +55,3 @@ upper bound there is Theorem 1.7 and the reported Sorkin construction, and
 [[hollom_sorkin_2025_reverse_littlewood_offord_parity_conditions/theorem_1_3|Hollom–Sorkin Theorem 1.3]]
 gives odd-$n$ configurations with probability exactly $2^{-\lfloor n/2\rfloor}$.
 This page records no proof coverage and no verification tier.
-
-**Bears on.** [[../wiki/problems/analysis/E0395/_index|#395]] — the odd-$n$ unit-radius
-variant of the erdosproblems.com question.

@@ -1,15 +1,20 @@
 ---
 name: brindza_1991_diophantine_problems_involving_powers_factorials
+title: "Brindza–Erdős (1991): On some diophantine problems involving powers and factorials"
 desc: |
-  Proves that for each fixed r a sum of r distinct large factorials is never
-  powerful, and bounds every solution of (p-1)! + a^(p-1) = p^k by an absolute
-  constant.
+  For each fixed r, no sum of r distinct large factorials is powerful
+  (Theorem 1); by Baker's method, every solution of (p-1)! + a^(p-1) = p^k
+  is bounded by an effective absolute constant (Theorem 2), and the exponent
+  in x^2 + D = p^k is bounded (Theorem 3). Context only: a Ramanujan-Nagell
+  companion to the held Beukers (1981) source.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T17:04:21Z
 ---
 
-# brindza_1991_diophantine_problems_involving_powers_factorials
+# Brindza–Erdős (1991): On some diophantine problems involving powers and factorials
 
 [[_index|..]]
 
@@ -54,26 +59,8 @@ integers x, p, k with k, p > 1 has k/log k < C_3 (p log p + log|D|) p log p for
 an effectively computable absolute constant C_3. Theorem 2 thus shows that (6)
 has only finitely many solutions, which is what the Erdős-Graham question
 quoted on p. 3 asks.
-Problem 1108 asks whether the sums of finitely many distinct factorials include
-only finitely many kth powers (k >= 2) and only finitely many powerful numbers;
-Theorem 1 covers only sums n_1! + ... + n_r! of a fixed number r of factorials
-with n_0(r) < n_1 < ... < n_r, so it settles neither question.
 
 Source: <https://doi.org/10.1017/S1446788700033255>.
-
-**Bears on.** [[../wiki/problems/factorials_binomials/E0405/_index|#405]]:
-Theorem 2 (p. 4) bounds p, a and k in (p-1)! + a^(p-1) = p^k by one effective
-absolute constant, so the equation has finitely many solutions in all and
-hence for each odd prime p; it does not list them
-([[brindza_1991_diophantine_problems_involving_powers_factorials/theorem_2|theorem_2]],
-with the upper bound on k from
-[[brindza_1991_diophantine_problems_involving_powers_factorials/theorem_3|theorem_3]]),
-[[../wiki/problems/factorials_binomials/E1108/_index|#1108]]: Theorem 1 (p. 2)
-shows that for each fixed r no sum n_1! + ... + n_r! with
-n_0(r) < n_1 < ... < n_r is powerful, hence none is a kth power; it says nothing about sums
-with a summand n! for n <= n_0(r), nor about the sums of every length at
-once, so it settles neither question
-([[brindza_1991_diophantine_problems_involving_powers_factorials/theorem_1|theorem_1]]).
 
 **Results.** Page numbers are those printed in the journal, pp. 1--7.
 
@@ -92,3 +79,21 @@ once, so it settles neither question
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only.
+[[brindza_1991_diophantine_problems_involving_powers_factorials/theorem_3|Theorem 3]]
+bounds the exponent $k$ in the Ramanujan–Nagell-type equation $x^2+D=p^k$
+for every $p>1$ through the lower bound of Philippon and Waldschmidt for
+linear forms in logarithms, the method of the
+[[diophantine_linear_forms|linear-forms shelf]]. It is a companion to
+[[beukers_1981_ramanujan_nagell/_index|Beukers (1981)]], which treats
+$x^2-D=2^n$ by Padé approximants to $\sqrt2$. At $p=2$, Theorem 3 bounds $k$
+by an unspecified effective constant times $\log|D|\log\log|D|$ for large
+$|D|$, weaker than the explicit $n<435+10\log|D|/\log2$ of Beukers's
+Corollary 1 (an observation of this card).
+[[brindza_1991_diophantine_problems_involving_powers_factorials/theorem_2|Theorem 2]]
+uses the same method, adding Yu's $p$-adic estimate for its lower bound on
+$k$. Neither equation sets powers of $2$ against powers of $3$, nothing in
+the paper concerns the Collatz map, and no claim or lead cites the source.

@@ -1,14 +1,20 @@
 ---
 name: beck_1980_remark_concerning_arithmetic_progressions
+title: "Beck (1980): A remark concerning arithmetic progressions"
 desc: |
-  Proves that for every epsilon greater than zero one has F(d) at most (1 +
-  epsilon) log base 2 of d for all sufficiently large d.
+  Proves, by compactness and Spencer's weighted local lemma, that some
+  2-coloring of the integers has, for every large d, no monochromatic
+  progression of difference d longer than (1 + epsilon) log_2 d; a
+  counterexample pattern for claims about long monochromatic progressions in
+  parity words, beside Tao's discrepancy theorem.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T14:29:35Z
 ---
 
-# beck_1980_remark_concerning_arithmetic_progressions
+# Beck (1980): A remark concerning arithmetic progressions
 
 [[_index|..]]
 
@@ -38,9 +44,8 @@ Lemma 3: a finite set system whose edges all have at least r >= 2 points is
 (1 - 1/r)^{-|E|} 2^{-|E|+1} is at most 1/r. Beck notes the estimate is best
 possible in the sense that any improvement would improve the then-best upper
 bound W(n) <= log_2 n for van der Waerden's function, and records Spencer's
-question of whether a recursive 2-coloring achieves the same bound. This is the
-direct source of the best known upper bound for problem 187. The paper was read
-in full.
+question of whether a recursive 2-coloring achieves the same bound. The paper
+was read in full.
 
 Source: <https://doi.org/10.1016/0097-3165(80)90035-7>.
 
@@ -63,20 +68,6 @@ The scan prints "Copyright © 1980 by Academic Press, Inc. All rights of
 reproduction in any form reserved." in the footer of its first page (printed p.
 376; the text layer prints the sign as "0"), every other right reserved.
 
-**Bears on.** [[../wiki/problems/ramsey_theory/E0187/_index|#187]]: the best known upper
-bound f(d) <= (1 + o(1)) log_2 d, under the same "for infinitely many d"
-quantifier as the erdosproblems.com statement.
-[[../wiki/problems/additive_combinatorics/E0138/_index|#138]]: the introduction (printed
-p. 376 = PDF p. 1, page image) defines $W(n)$, the largest length forced in
-every two-coloring of $\{1,\ldots,n\}$, the inverse of the problem's
-$W(k)$: "No 'reasonable' lower bound on $W(n)$ has been found. The best
-upper bound known, due to Berlekamp [1], Erdös and Lovász (unpublished),
-asserts that $W(n)\le\log_2n$", that is, a two-coloring of $\{1,\ldots,n\}$
-with no monochromatic progression longer than $\log_2n$, an exponential
-lower bound on the problem's $W(k)$; pp. 376--377 (PDF pp. 1--2) call the
-theorem "best possible" because "any improvement would imply an
-improvement on the upper bound of $W(n)$".
-
 **Results.**
 
 - Theorem: F(d) <= (1 + epsilon) log_2 d for all d large enough depending only
@@ -97,3 +88,23 @@ improvement on the upper bound of $W(n)$".
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a counterexample pattern, not a consumed result.
+The [[dynamics_symbolic|symbolic-dynamics shelf]] places
+[[tao_2016_erdos_discrepancy/_index|Tao's Erdős discrepancy theorem]] under
+discrepancy across time indices: a sign encoding of any infinite Collatz
+parity word has unbounded sums along some homogeneous progressions of
+indices. Beck's theorem bounds the monochromatic side: for each
+$\varepsilon>0$ some 2-coloring of the integers has, for every large $d$, no
+monochromatic progression of difference $d$ longer than
+$(1+\varepsilon)\log_2d$, and its restriction to the nonnegative integers is
+an infinite binary word with the same property. So no argument can show that
+every infinite binary word has, for infinitely many $d$, a monochromatic
+progression of difference $d$ longer than $(1+\varepsilon)\log_2d$, and a
+claim of that shape about parity words must use what is special to them. The
+coloring is not shown to be the parity word of any orbit, and Beck's argument
+is probabilistic and uses compactness: the paper records Spencer's question
+whether a recursive 2-coloring achieves the same bound. The source says
+nothing about Collatz orbits, and no claim or lead cites it.

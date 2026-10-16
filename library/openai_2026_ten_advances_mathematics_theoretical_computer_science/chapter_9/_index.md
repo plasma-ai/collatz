@@ -57,8 +57,7 @@ The proof uses the following source-owned results.
   graph, which supplies the next stage's internal labels.
 - [[openai_2026_ten_advances_mathematics_theoretical_computer_science/chapter_9/theorem_1_1|Theorem 1.1]]
   multiplies the palette counts and controls the parameter rounding to obtain
-  the lower bound for every $k\geq2$ and answer
-  [[../wiki/problems/ramsey_theory/E0183/_index|Problem 183]].
+  the lower bound for every $k\geq2$.
 
 These five complete reconstructions and their all-integer root-limit
 consequence passed independent review, with refutation-failed verdicts
@@ -77,7 +76,7 @@ upper bound and Shannon-capacity discussion, the original report version,
 other chapters, and local verification of the accompanying Lean artifact.
 A separate
 [[openai_2026_ten_advances_mathematics_theoretical_computer_science/chapter_9/factorial_upper_bound|compilation-supplied upper derivation]]
-now records equation (2) relative to the published finite premise
+records equation (2) relative to the published finite premise
 $R_4(3)\leq62$. The elementary implication has independently reviewed
 premise-relative proof coverage, documented in the
 [[openai_2026_ten_advances_mathematics_theoretical_computer_science/chapter_9/evidence/verify/upper_bound_route_review|retained upper-route review]].

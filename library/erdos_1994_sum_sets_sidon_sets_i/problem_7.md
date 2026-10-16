@@ -4,7 +4,7 @@ title: "Problem 7 (p. 346): is there a maximal Sidon set in {1,...,n} of size â‰
 desc: |
   The paper's Problem 7 asks whether some Sidon set A in {1,...,n} with
   |A| â‰ª n^{1/3} is maximal, so that no b in {1,...,n} outside A can be
-  added keeping the Sidon property; it is the question of Problem 156.
+  added keeping the Sidon property.
 created: 2026-10-08T15:50:52Z
 updated: 2026-10-08T15:50:52Z
 ---
@@ -46,9 +46,3 @@ which gives $|\mathcal A|\gg n^{1/3}$. This deduction is not in the paper.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0156/_index|Problem 156]]: Problem 7 is
-  this problem, with $n$ for $N$ and $|\mathcal A|\ll n^{1/3}$ for
-  $O(N^{1/3})$. The paper poses it and does not resolve it.

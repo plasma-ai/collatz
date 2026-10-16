@@ -1,15 +1,19 @@
 ---
 name: schinzel_nd_reducibility_polynomials_covering_systems_congruences
+title: "Schinzel (1967): Reducibility of polynomials and covering systems of congruences"
 desc: |
   Shows the irreducibility of x^n + f(x) for all n in an arithmetic
   progression is equivalent to a structural condition on finite covering
-  systems of congruences.
+  systems of congruences; context for the congruence-cover design of L568's
+  nonlift_congruence_cover route.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-15T23:41:05Z
 ---
 
-# schinzel_nd_reducibility_polynomials_covering_systems_congruences
+# Schinzel (1967): Reducibility of polynomials and covering systems of congruences
 
 [[_index|..]]
 
@@ -42,13 +46,11 @@ product, and Lemma 2 shows for prime q and m <= n that the cyclotomic
 polynomials X_m and X_n are relatively prime mod q unless n/m = q^a (a >= 0), in
 which case X_n = X_m^{phi(n)/phi(m)} mod q. Here monic means leading coefficient
 +1 or -1. Schinzel singles out the consequence that Selfridge's conjecture, that
-no covering system has distinct odd moduli all greater than 1 (Problem 7), would
-make x^n + f(x) irreducible for infinitely many n for every integer f with
+no covering system has distinct odd moduli all greater than 1, would make
+x^n + f(x) irreducible for infinitely many n for every integer f with
 f(0) != 0 and f(1) != -1.
 
 Source: <https://eudml.org/doc/204820>.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0007/_index|#7]]
 
 **Results.**
 
@@ -69,3 +71,22 @@ Source: <https://eudml.org/doc/204820>.
 - Lemma 2: For q prime and m <= n, the cyclotomic polynomials X_m and X_n are
   relatively prime mod q except when n/m = q^a (a >= 0), in which case
   X_n = X_m^{phi(n)/phi(m)} mod q.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result. The
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|nonlift_congruence_cover route]]
+of [[../wiki/theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]
+licenses anchors by the residue of their service exponent modulo a certified
+divisor m of the period, with residue classes chosen to cover Z/m, so the
+design at each rung is a finite covering system of congruences, and its posed
+rung-uniform cover theorem asks for such designs of bounded size at every
+rung. The paper is a source for structural conditions on finite covering
+systems: Theorem 1 ties the irreducibility of x^n + f(x) along an arithmetic
+progression to proposition B, a condition on the quotients of the moduli of
+every finite covering system, and Theorem 2 places B between proposition C
+(two equal moduli or an even modulus) and proposition D (one modulus divides
+another). None of this applies to the route as stated: a design whose classes
+all share one modulus m has equal moduli, so these conditions say nothing
+about it, and the paper constructs no covering and says nothing about the
+route's periods or windows. No claim or lead cites the source.

@@ -5,7 +5,7 @@ desc: |
   Olson's Theorem 1, that s distinct nonzero residue classes modulo a prime p
   with s > (4p - 3)^{1/2} represent every residue class as a sum of a nonempty
   subfamily, which is the Erdős–Heilbronn conjecture for primes with the
-  constant 2 and settles the prime case of Problem 540.
+  constant 2.
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T15:15:24Z
 ---
@@ -37,15 +37,14 @@ $a_2=-1,\ldots,a_s=(-1)^{s-1}[\tfrac12(s+1)]$ and $s<(4p+5)^{1/2}-2$, then
 (for $p>3$) the residue $\tfrac12(p+1)$ cannot be expressed in the form
 (1)."
 
-**In the problem's notation.** The class $x=0$ is among the $r$ classes
+**Zero-sum subsets.** The class $x=0$ is among the $r$ classes
 exactly when some nonempty subfamily of $a_1,\ldots,a_s$ sums to $0$. So
 Theorem 1 says: every set $A$ of distinct nonzero residues modulo a prime
 $p$ with $|A|>(4p-3)^{1/2}$ has a nonempty $S\subseteq A$ with
 $\sum_{n\in S}n\equiv0\pmod p$; a set containing the residue $0$ has the
-subset $\{0\}$. This is the erdosproblems.com question for $N=p$ prime with any
-constant $c\ge2$, since $c\sqrt p\ge2\sqrt p>(4p-3)^{1/2}$. The near-sharpness
-example concerns the full representation property $r=p$, not the zero-sum
-question alone, whose prime threshold is $\sqrt{2p}+O(1)$ by
+subset $\{0\}$. The near-sharpness example concerns the full representation
+property $r=p$, not the zero-sum question alone, whose prime threshold is
+$\sqrt{2p}+O(1)$ by
 [[balandraud_2012_addition_theorem_maximal_zero_sum_free_sets/theorem_9|Balandraud's Theorem 9]].
 
 **Source.** J. E. Olson, *An Addition Theorem Modulo p*, J. Combinatorial
@@ -103,11 +102,7 @@ whose Theorem I is the $3(6p)^{1/2}$ bound the paper improves.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0540/_index|Problem 540]]: the prime case of the
-  question, with the constant $2$ of Erdős and Heilbronn's
-  [[erdos_1964_addition_residue_classes_mod/conjecture_3|Conjecture 3]]
-  and the slightly better threshold $(4p-3)^{1/2}$; erdosproblems.com's "proved
-  for $N$ prime by Olson [Ol68]". Composite $N$ and general finite abelian
-  groups are Szemerédi's
-  [[szemeredi_1970_conjecture_erdos_heilbronn/theorem|Theorem]];
-  the constant $\sqrt2$ for primes is Balandraud's Theorem 9.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|padic_depth_wall]]:
+  context only, a possible lemma for covering residues by cycle-equation
+  carries modulo primes dividing $2^A-3^K$, as the
+  [[olson_1968_addition_theorem_modulo/_index|source digest]] says.

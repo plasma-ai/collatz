@@ -34,12 +34,11 @@ controls the number of large exponents in terms of $R_n$; optimizing the
 auxiliary threshold yields the displayed inequality. This records the proof
 architecture and external dependencies, not a full proof check.
 
-**Non-transfer to E976.** The theorem concerns one value $n^2+1$ at a time.
-It neither states a running-product bound nor gives the universal fixed-power
-conclusion in [[../wiki/problems/arithmetic_functions/E0976/_index|Problem 976]].
-
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0976/_index|#976]] (pointwise
-quadratic non-transfer context only).
+**Bears on.** Context only for the cycle question's
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider/_index|abc_strip_collapse_rider lead]],
+as the
+[[pasten_2026_improvement_largest_prime_factor_n_squared_plus_one/_index|source card]]
+explains; no claim consumes it.
 
 **Living verification.** Needs review. The arXiv v1 PDF named above
 was read on physical pp. 1--3. The statement comparison covers the

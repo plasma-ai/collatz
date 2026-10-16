@@ -57,11 +57,3 @@ extremal set in each nonzero layer and applies
 
 - [[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/theorem_2_12|Theorem 2.12]] and
   [[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/corollary_2_11|Corollary 2.11]].
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: it
-  gives rules for the size of the largest dissociated (quasi-independent)
-  subsets of the finite groups of roots of unity, the extraction density in
-  the roots-of-unity analogue; it concerns complex roots of unity only and
-  settles nothing about the problem.

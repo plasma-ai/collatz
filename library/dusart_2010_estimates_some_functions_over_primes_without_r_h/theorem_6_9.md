@@ -4,8 +4,7 @@ title: "Theorem 6.9 (p. 9): explicit lower and upper bounds for pi(x) in three f
 desc: |
   Dusart's explicit bounds for the prime-counting function pi(x): two-term
   bounds (6.5), bounds of the form x/(ln x - c) in (6.6), and three-term
-  bounds (6.7), each side with its printed range; (6.6) is imported for
-  Problem 690.
+  bounds (6.7), each side with its printed range.
 created: 2026-10-08T16:09:49Z
 updated: 2026-10-08T16:09:49Z
 ---
@@ -71,7 +70,8 @@ smaller $x$ by direct computation. It states that (6.6) and (6.5) follow from (6
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0690/_index|Problem 690]]:
-  [[arithmetic_functions/wang_crapis_2026_complete_answer_erdos_problem_690/lemma_4_1|Wang–Crapis, Lemma 4.1]]
-  imports (6.6), as its item 3 for $x>5393$ and $x>60184$, among the external
-  premises of the pending Wang–Crapis claim for every $k\ge4$.
+- [[../wiki/theory/g0_cycles/L80_primitive_part_effectivity/_index|L80, ray primitive-part effectivity]]:
+  an explicit upper bound for $\pi(y)$ in the coverage count of its clause
+  (iv), as the
+  [[dusart_2010_estimates_some_functions_over_primes_without_r_h/_index|source card]]
+  explains; not consumed.

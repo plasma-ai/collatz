@@ -1,15 +1,19 @@
 ---
 name: tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search
+title: "Tsoukalas et al. (2026): Advancing mathematics research with AI-driven formal proof search"
 desc: |
   Google DeepMind's refereed AlphaProof Nexus paper: a Lean proof-search agent
   resolved nine Erdős problem statements of the 353 it attempted, and an
-  appendix proves all nine informally. Cited; no file held.
+  appendix proves all nine informally. Cited; no file held. Methods context
+  for the corpus's Lean formalization and its statement-fidelity checks.
+tags: []
+sources: []
 license: CC-BY-NC-ND-4.0
 created: 2026-10-13T10:06:04Z
 updated: 2026-10-13T11:56:24Z
 ---
 
-# tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search
+# Tsoukalas et al. (2026): Advancing mathematics research with AI-driven formal proof search
 
 [[_index|..]]
 
@@ -51,12 +55,6 @@ point per edge of the infinite complete graph and the infinite Ramsey
 theorem.
 
 ***
-
-# tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search
-
-# tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search
-
-# tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search
 
 George Tsoukalas, Anton Kovsharov, Sergey Shirobokov, Anja Surina, Moritz
 Firsching, Gergely Bérczi, Francisco J. R. Ruiz, Arun Suggala, Adam Zsolt
@@ -126,9 +124,9 @@ AlphaProof alone and agent (A) on smaller Gemini models solved none.
 Appendix B.4 (pp. 31--43) gives informal ("deformalized") proofs of the nine,
 each with a link to its Lean file and, for all but 152, to the forum thread or
 post that the paper calls its original communication of the result. The
-results were first posted between February and April 2026, on the threads of
-erdosproblems.com and in a fork of formal-conjectures, credited to "a DeepMind
-prover agent"; the paper identifies that agent as AlphaProof Nexus.
+results were first posted between February and April 2026, on those forum
+threads and in a fork of formal-conjectures, credited to "a DeepMind prover
+agent"; the paper identifies that agent as AlphaProof Nexus.
 
 ## Lean and written proofs
 
@@ -168,8 +166,7 @@ those that concern it.
    statement, which upstream now calls `erdos_741.variants.exact_density`. The
    repository's prose PDF `erdos741i.pdf` is the upper-density proof, so the
    paper's prose and its Lean file disagree; the upper-density Lean proof is
-   the formal-conjectures commit of 2026-04-16 linked from Problem 741's claim
-   page.
+   a formal-conjectures commit of 2026-04-16.
 2. **741(ii): the wrong file is linked.** B.4 (p. 38) links
    `erdos_12.parts.ii.lean` as the Lean proof of 741(ii); the repository's file
    for it is `erdos_741.parts.ii.lean`.
@@ -196,9 +193,9 @@ those that concern it.
    `erdos_846`.
 7. **The repository's files are not the files first posted.** For 12, 26, 125
    and 138 the lemma names of the repository's files differ from those of the
-   fork files posted in February to April 2026 and linked from the claim pages
-   (for 26, `seqA` against `elementary_thick_sequence_exists`; for 138,
-   `W_diff_ge_k_all` against `W_diff_tendsto`), and B.4 does not always
+   fork files posted in February to April 2026 (for 26, `seqA` against
+   `elementary_thick_sequence_exists`; for 138, `W_diff_ge_k_all` against
+   `W_diff_tendsto`), and B.4 does not always
    describe the repository's proof: for 12(i) the repository's set is cut out
    by congruences on intervals $[M_m,2M_m]$ with no progression-free digit set,
    and for 741(ii) it is built by a recursive extension step without the scales
@@ -211,40 +208,6 @@ B.4 were read clause by clause on the v2 page images (pp. 31--42), with
 Sections 2, 3 and 5 and Appendix B.2; the proofs were read for structure only,
 and none is independently reviewed here. The Lean target statements were read
 statically in the files at the commit cited.
-
-**Bears on.** Each row states what the paper's text gives; standing is recorded
-on the problem pages.
-
-- [[../wiki/problems/integer_sequences/E0012/_index|#12]]:
-  [[tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search/erdos_12_i|Erdős #12-(i)]]
-  answers the first question yes, and
-  [[tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search/erdos_12_ii|Erdős #12-(ii)]]
-  the second no; the third question, on the reciprocal sum, is left open
-  (p. 34).
-- [[../wiki/problems/divisors/E0026/_index|#26]]:
-  [[tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search/erdos_26_variant|Erdős #26, More General Variant]]
-  refutes Tenenbaum's variant with a thick sequence, which also answers the
-  question as erdosproblems.com states it no.
-- [[../wiki/problems/diophantine_problems/E0125/_index|#125]]:
-  [[tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search/erdos_125|Erdős #125]]
-  proves that $A+B$ has lower density zero, a no; the upper density is left
-  open.
-- [[../wiki/problems/additive_combinatorics/E0138/_index|#138]]:
-  [[tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search/erdos_138_difference|Erdős #138, Differences Variant]]
-  proves $W(k+1)\ge W(k)+k$, the difference question of 1981, not the
-  problem's request for bounds on $W(k)$.
-- [[../wiki/problems/additive_bases/E0152/_index|#152]]:
-  [[tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search/erdos_152|Erdős #152]]
-  proves $f(n)\ge(n^2-100n-16)/16$, a yes with a quadratic bound.
-- [[../wiki/problems/additive_combinatorics/E0741/_index|#741]]:
-  [[tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search/erdos_741_i|Erdős #741-(i)]]
-  answers the first question yes for upper density, and
-  [[tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search/erdos_741_ii|Erdős #741-(ii)]]
-  the second yes.
-- [[../wiki/problems/discrete_geometry/E0846/_index|#846]]:
-  [[tsoukalas_2026_advancing_mathematics_research_ai_driven_formal_proof_search/erdos_846|Erdős #846]]
-  gives a set with $\epsilon=1/2$ that is not a finite union of sets with no
-  three points on a line, a no.
 
 **Results.**
 
@@ -273,3 +236,20 @@ on the problem pages.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Methods context for the corpus's Lean work, not a consumed
+result. The [[../wiki/research/frontiers|frontier map]] records, under "The
+reduction and its kernel interfaces" and the formalization shapes of "Scope
+barriers and kernel work", which claims carry a Lean declaration passing the
+axiom audit and where a kernel rendering still lacks a whole-statement fidelity
+check, and the [[../wiki/research/verification_obligations|verification obligations]]
+list the statement-fidelity gaps that a kernel rendering alone does not close.
+The paper describes agents that search for a proof of a given Lean target, with
+an expert check after each solve that the target captured the question; its
+741(i) discrepancy above, a linked Lean file proving a different reading from
+the one its prose proves, is a concrete case of the gap those pages guard. The
+paper proves nothing about the Collatz map, none of its nine results has a
+consumer here, and neither its agents nor its Lean files were run or built
+here, so it supplies no kernel credit and no tested technique.

@@ -47,12 +47,3 @@ $2^{X_j}<2^{c_p}x_j^{\log(p-\delta)/\log p}$.
 ## Dependencies
 
 Hardy's Lecture 5, as cited above.
-
-## Bears on
-
-- [[../wiki/problems/diophantine_problems/E0845/_index|Problem 845]]: through
-  part 3 of the
-  [[doorn_2025_smooth_sums_small_spacings/theorem|Theorem]]
-  only; at $p=3$ the lemma is the counting input showing that for
-  $1<C<3$ almost all integers are not sums of distinct 3-smooth numbers
-  with largest term below $C$ times the smallest.

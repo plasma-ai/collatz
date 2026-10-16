@@ -94,9 +94,7 @@ its explicit arithmetic characterizations (p. 87).
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: the
-  conditions give relation-count reformulations of Sidonicity, which
-  [[pisier_1983_arithmetic_characterizations_sidon_sets/theorem_2|Theorem 2]]
-  identifies with proportionate dissociation for infinite subsets of the
-  positive integers. They decide nothing about the finite-union question the
-  problem asks.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_corner_displacement/_index|L526's corner-displacement door]]:
+  context only, as the
+  [[pisier_1983_arithmetic_characterizations_sidon_sets/_index|source card]]
+  states.

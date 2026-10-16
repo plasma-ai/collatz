@@ -75,7 +75,7 @@ clause on p. 5 and the proof for its structure.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]:
-  background only. The theorem concerns $k$-fold sums and products with
-  $k>2$, and its exponent $b(k)$ grows with $k$; it gives no bound on
-  $\max(|A+A|,|AA|)$ of the form the problem asks for.
+- [[../wiki/research/g0_cycles/real_relaxation_barrier_l5/doors/s_unit_subspace_recast/_index|L5's S-unit door]]:
+  background only; the
+  [[zhelezov_palvolgyi_2020_query_complexity_polynomial_freiman_ruzsa_conjecture/_index|source card]]
+  states the tie.

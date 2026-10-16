@@ -1,14 +1,19 @@
 ---
 name: davenport_1951_sequences_positive_integers
+title: "Davenport–Erdős (1951): On sequences of positive integers"
 desc: |
   Gives a direct elementary proof that a set of multiples has lower density
   and logarithmic density both equal to the inclusion-exclusion limit A.
+  Density-comparison context for the logarithmic-density and natural-density
+  almost-all theorems of the positive-density convergence frontier.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T15:50:52Z
 ---
 
-# davenport_1951_sequences_positive_integers
+# Davenport–Erdős (1951): On sequences of positive integers
 
 [[_index|..]]
 
@@ -27,7 +32,7 @@ H. Davenport, P. Erdős: On sequences of positive integers, J. Indian Math. Soc.
 established for the paper, and no check of the MR and Zentralblatt identifiers
 or of the scan URL against publisher metadata is recorded. Its reference [2]
 dates the authors' same-titled predecessor in Acta Arithmetica 2, 147--151, to
-1937, where the repository's
+1937, where the library's
 [[davenport_1936_sequences_positive_integers/_index|card for that paper]]
 uses its 1936 publication identity; the two same-titled papers should not be
 conflated.
@@ -46,13 +51,11 @@ inequality d >= A, so the whole theorem reduces to proving that the upper
 logarithmic density Delta is at most A, which is what the elementary argument
 supplies. They also record the simple case where sum 1/a_n converges, in which
 A is the ordinary density outright, and recall Besicovitch's example showing
-the b sequence need not have a natural density. The corpus's claim page for
-problem 26 starts from the convergent case, and the elementary theorem is the
-second publication behind the zero-class case of problem 486. Problem 1217's
-references also list the paper, which has no divisibility-chain result: the
-chain theorem that Erdős, Sárközy and Szemerédi (1966) credit to Davenport and
-Erdős, citing the Acta paper with this one as "see also", is Theorem 2 of the
-1936 paper, whose proof uses the logarithmic-density theorem reproved here.
+the b sequence need not have a natural density. The paper has no
+divisibility-chain result: the chain theorem that Erdős, Sárközy and Szemerédi
+(1966) credit to Davenport and Erdős, citing the Acta paper with this one as
+"see also", is Theorem 2 of the 1936 paper, whose proof uses the
+logarithmic-density theorem reproved here.
 
 The copy read for this card is the six-page scan at the source URL below, whose
 PDF pp. 1--6 are printed pp. 19--24; the footnote on p. 19 reads "Received
@@ -92,21 +95,6 @@ normalized finite approximants from divisibility-upward closure, obtains F(s)
 argument is elementary in that analytic sense but retains the same structural
 reliance on a union of sets of multiples.
 
-Boundary at Problem 25. There the forbidden classes are U_i = {n >= n_i : n =
-a_i (mod n_i)} and the target set is their complement. When every a_i = 0 the
-delay is automatic and U_i = n_i N, so the theorem proves that the forbidden
-union, and hence its complement, has logarithmic density. For a translated
-class membership is not upward closed under multiplication or divisibility
-(with modulus 3 and residue 1 the delayed class contains 4, while 4 | 8 and 8
-is 2 mod 3), so a forbidden element need not keep its status after
-multiplication; the 1951 factorization of the remainder as smooth forbidden
-elements times complementary prime-supported factors, and hence the identity
-Pi_h (B_h - B_k), no longer holds, and the delay makes each U_i an eventual
-residue-class tail rather than a full periodic class. The theorem therefore
-covers the zero-residue specialization of Problem 25, a deduction the paper
-does not state, and not the arbitrary delayed translated singleton-class
-problem.
-
 Source: <https://users.renyi.hu/~p_erdos/1951-07.pdf>. No notice is printed in
 the copy read (pp. 1--2 and 5--6 read); the hosting archive's site footer
 (https://users.renyi.hu/~p_erdos/, read 2026-10-02), "(C) 2005-2007 All rights
@@ -114,32 +102,6 @@ reserved. All material on this site is for scientifics purposes only.", speaks
 for the site, not the paper; the paper has no DOI and so no Crossref record, and
 the journal's site (informaticsjournals.co.in) could not be read on 2026-10-02;
 the term is unstated.
-
-**Bears on.**
-
-- [[../wiki/problems/divisors/E0026/_index|#26]]: the
-  [[davenport_1951_sequences_positive_integers/remark_p19|convergent case]]
-  (pp. 19--20) gives the multiples of a sequence with convergent reciprocal
-  sum the natural density A; the problem's claim page crediting this paper
-  starts from it, and the further steps, that A is then below one when every
-  a_j >= 2 and so that no shift of such a set has almost all integers as
-  multiples, are the claim page's own.
-- [[../wiki/problems/divisors/E0486/_index|#486]]: the
-  [[davenport_1951_sequences_positive_integers/main_theorem|main theorem]]
-  (pp. 20--23) gives the set of all multiples a logarithmic density; the
-  problem's claim page for the case where every residue set is the zero class
-  passes from it to the problem's set of non-proper-multiples through
-  Behrend's bound, a step the paper does not take. Other residue choices are
-  not covered.
-- [[../wiki/problems/integer_sequences/E0025/_index|#25]]: the main theorem
-  gives the problem's set a logarithmic density when every residue is zero, a
-  deduction the paper does not state; its argument relies on the forbidden set
-  being closed under taking multiples, which fails for nonzero residues, so
-  the general problem is not covered.
-- [[../wiki/problems/divisors/E1217/_index|#1217]]: context only. The
-  problem's references list the paper, which has no divisibility-chain result;
-  the chain theorem behind the citation is Theorem 2 of the 1936 paper, whose
-  proof uses the logarithmic-density theorem reproved here.
 
 **Results.**
 
@@ -160,3 +122,23 @@ without a proof, has no page of its own.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Density-comparison context, not a consumed result: no claim or
+research page uses the paper. The corpus holds almost-all statements of both
+kinds. [[tao_2019_almost_all_orbits/_index|Tao (2019)]] proves almost bounded
+values in logarithmic density, the form in which
+[[../wiki/theory/g2_divergence/b2/L437_tao_grade_boundary/_index|L437]] states
+Tao's conclusion;
+[[mazur_2026_natural_density_log_time/_index|Mazur's natural-density paper]]
+strengthens that conclusion to natural density; and
+[[../wiki/research/frontiers|the frontier map's section on positive-density convergence]]
+works with lower natural density. The chain d <= delta <= Delta <= D that the
+paper records (p. 20) holds for every set of positive integers, so a natural
+density gives the same logarithmic density, and Besicovitch's example, which
+the paper recalls, shows that the converse fails even for a set of multiples.
+The paper's theorem, that lower natural density and logarithmic density agree,
+concerns sets of multiples only. The sets of starts in those almost-all
+theorems are not known to be of that kind, so the paper transfers nothing to
+them.

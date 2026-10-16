@@ -82,9 +82,6 @@ Lemmas 1 and 2 of the same paper (pp. 4--5), summarized on the
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: the paper
-  presents its approach as an alternative way to obtain the factorization
-  information on $f(x)x^n+1$ that Schinzel's link between such polynomials and
-  odd coverings uses (pp. 1--2). The theorem is a statement about polynomials;
-  it constructs no covering and proves nothing about whether an odd covering
-  exists.
+- [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|nonlift_congruence_cover route]]:
+  a possible technique only, through Lemma 2 in the proof, as the source card
+  states; no statement transfers.

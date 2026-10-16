@@ -57,16 +57,3 @@ finite subset of any abelian group, in particular of $\mathbb R$.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E0963/_index|Problem 963]]: the paper's
-  $\dim$ is the problem's largest dissociated subset, since over
-  $\mathbb R$ a set is dissociated in the paper's sense exactly when its
-  subset sums are distinct. With $|\operatorname{Span}(\Lambda)|\le3^{|\Lambda|}$
-  the observation gives $n\le3^{\dim(A)}$ for every $n$-element
-  $A\subset\mathbb R$, hence $f(n)\ge\lceil\log_3 n\rceil$, which
-  contains the bound $\lfloor\log n/\log 3\rfloor$ Erdős recorded and falls short
-  of the $\lfloor\log_2 n\rfloor$ the problem asks for. The paper states the observation for finite abelian groups and
-  does not mention the problem; the transfer to $\mathbb R$ and the counting
-  step are the corpus's.

@@ -1,18 +1,20 @@
 ---
 name: danzer_pommerenke_1967_ber_die_diskriminante_von_mengen_gegebenen_durchmessers
-title: "Über die Diskriminante von Mengen gegebenen Durchmessers"
+title: "Danzer and Pommerenke (1967): Über die Diskriminante von Mengen gegebenen Durchmessers"
 desc: |
-  Disproves the regular-polygon conjecture for the largest product of
-  distances among k planar points of diameter at most two at every even k
-  from four on, finds the exact maximum for two, three and four points, and
-  bounds it above by k to the k times exp of fifteen k to the six sevenths
-  for large k.
+  The largest product of pairwise distances among k planar points of
+  diameter at most 2 exceeds the regular-polygon value k^k at every even
+  k >= 4, is exact for k <= 4, and is below k^k exp(15 k^(6/7)) for large k.
+  Context for the energy side of the walled adelic-capacity kill at the
+  L526 cycle corner.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T02:25:38Z
 updated: 2026-10-08T14:33:26Z
 ---
 
-# Über die Diskriminante von Mengen gegebenen Durchmessers
+# Danzer and Pommerenke (1967): Über die Diskriminante von Mengen gegebenen Durchmessers
 
 [[_index|..]]
 
@@ -61,18 +63,6 @@ its read depth (claims checked; no proof checked).
 - [[danzer_pommerenke_1967_ber_die_diskriminante_von_mengen_gegebenen_durchmessers/remark_p101|Remark]] (Bemerkung, p. 101): the diameter graph of an
   optimal set is connected.
 
-**Bears on.**
-
-- [[../wiki/problems/analysis/E1045/_index|E1045]]: the problem's maximum is
-  the paper's $D_n$. Theorem 1 determines it for $n=2,3,4$ and shows that it
-  exceeds $n^n$, the value at the regular $n$-gon of diameter $2$, for every
-  even $n\ge4$, so the regular polygon is not a maximizer for even $n\ge4$;
-  for odd $n\ge5$ it gives only the regular polygon's value as a lower bound,
-  which the authors conjecture is the maximum. Theorem 2 bounds the maximum
-  above by $n^n\exp(15n^{6/7})$ for all sufficiently large $n$. The Remark
-  is a necessary condition on maximizers. The paper decides neither the
-  maximum for $n\ge5$ nor the regular-polygon question for odd $n$.
-
 ## Problem, normalization, and principal results
 
 For a $k$-point set $P=\{w_1,\ldots,w_k\}\subset\mathbb C$ of diameter at
@@ -83,11 +73,10 @@ D_k=\max_P\prod_{\mu=1}^k\prod_{\substack{\nu=1\\\nu\ne\mu}}^k
 |w_\mu-w_\nu|.
 $$
 
-This is exactly the ordered product in E1045. If one instead uses the product
-over unordered pairs, its value is $D_k^{1/2}$, with the same maximizers. The
-regular $k$-gon has ordered product $k^k$ when $k$ is even. When $k$ is odd,
-its unscaled diameter is $2\cos(\pi/2k)$, so the diameter-$2$ regular polygon
-has product
+If one instead uses the product over unordered pairs, its value is
+$D_k^{1/2}$, with the same maximizers. The regular $k$-gon has ordered
+product $k^k$ when $k$ is even. When $k$ is odd, its unscaled diameter is
+$2\cos(\pi/2k)$, so the diameter-$2$ regular polygon has product
 $k^k(\sec(\pi/2k))^{k(k-1)}$; this parity-dependent rescaling must be kept
 when comparing regular polygons (equations (2.1)--(2.3), printed p. 102).
 
@@ -248,3 +237,26 @@ conjecture rather than a consequence of the counterconstruction.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context for a walled direction, not a consumed result. The
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/recorded_ideation_kills_corner/_index|recorded ideation kills at the cycle corner]]
+of [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/_index|the L526 cycle research]]
+include an adelic-capacity proposal: the candidates of one cycle cell share a
+denominator, and the total energy of their archimedean log-distances is
+weighed against the window's transfinite diameter, repulsion exceeding
+capacity emptying the cell.
+[[danzer_pommerenke_1967_ber_die_diskriminante_von_mengen_gegebenen_durchmessers/theorem_2|Theorem 2]]
+bounds the energy side of such a comparison from above: the product of the
+pairwise distances of $k$ points of diameter at most $2$ is below
+$k^k\exp(15k^{6/7})$ for all sufficiently large $k$, and its proof runs
+through the transfinite diameter of the points' convex hull. The bound is
+weak for that use. It is proved for planar sets while the cycle candidates
+are real numbers, and its threshold for large $k$ is not stated. The door
+records the proposal as killed at the wall by its saturation fixture: a
+capacity comparison built from family-covariant quantities that empties the
+cell empties the twin's inhabited cell identically. A sharper energy bound
+alone would therefore not reopen it; the door's reopen condition asks for
+integrality filtering in the deciding inequality. No lead or claim consumes
+the source.

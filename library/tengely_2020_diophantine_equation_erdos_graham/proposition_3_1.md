@@ -90,8 +90,6 @@ theorem.
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0261/_index|Problem 261]]: the
-  proposition counts representations of $n/2^n$ with a fixed number of
-  terms, over varying $n$. The problem asks which $n$ admit some
-  representation and about rationals with $2^{\aleph_0}$ infinite
-  representations; the proposition answers neither.
+Context only, for [[../wiki/theory/g0_cycles/_index|the cycle area]]; the
+[[tengely_2020_diophantine_equation_erdos_graham/_index|source card]] states
+the tie.

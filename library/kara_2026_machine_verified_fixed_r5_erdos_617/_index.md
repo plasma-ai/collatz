@@ -1,15 +1,20 @@
 ---
 name: kara_2026_machine_verified_fixed_r5_erdos_617
-title: "Kara: Machine verification of the fixed r=5 case of Erdős Problem 617"
+title: "Kara (2026): Machine verification of the fixed r=5 case of Erdős Problem 617"
 desc: |
-  Formally verifies the fixed five-color case of Problem 617 in Lean, with
-  LRAT-certified finite endpoints and an explicit statement boundary.
+  Kara (2026): a Lean 4 proof that every five-coloring of the edges of K_26
+  has six vertices missing a color, its finite endpoint refuted by 89
+  RUP-only LRAT certificates imported as kernel-checked theorems. The
+  Ramsey content is unrelated to Collatz; the certificate pipeline is a
+  possible technique for the corpus's certified computation in Lean.
+tags: []
+sources: []
 license: Apache-2.0
 created: 2026-09-21T22:33:41Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-08T14:36:14Z
 ---
 
-# Kara: Machine verification of the fixed r=5 case of Erdős Problem 617
+# Kara (2026): Machine verification of the fixed r=5 case of Erdős Problem 617
 
 [[_index|..]]
 
@@ -45,18 +50,6 @@ Problem 617," preprint and formal-verification artifact, 2026.
 Remark 1.2 and the construction on p. 2 were read clause by clause against
 the print; the proof architecture of Sections 3--6 was read for structure
 only, and neither the Lean development nor the certificates were replayed.
-
-**Bears on.** [[../wiki/problems/extremal_graph_theory/E0617/_index|Problem 617]]:
-[[kara_2026_machine_verified_fixed_r5_erdos_617/theorem_1_1|Theorem 1.1]]
-(p. 2) is the problem's assertion for the single value $r=5$, every
-five-coloring of $K_{26}$ having six vertices that miss a color, reported
-as a Lean and LRAT check of Sneiderman's proof without independent expert
-review; the
-[[kara_2026_machine_verified_fixed_r5_erdos_617/construction_p2|construction on p. 2]]
-shows that the assertion fails for five colors on $K_{25}$. The paper proves
-nothing for any other $r$, makes no assertion about the claimed fixed cases
-$r=6,\ldots,9$ (Section 8, p. 9), and states that the assertion for all
-$r\ge3$ remains open.
 
 **Results.**
 
@@ -164,9 +157,9 @@ reported in the unnumbered "Diagnostic benchmark outcome" paragraph of Section 6
 numbers its pages 1–11 and supplies section, theorem, remark, equation, table,
 and declaration locators.
 
-## Relation to E617
+## The assertion at a fixed parameter
 
-Write E617’s assertion at a fixed parameter as
+Write the paper’s assertion at a fixed parameter as
 
 $P(r):\quad\text{every }r\text{-coloring of }E(K_{r^2+1})\text{ has an }(r+1)\text{-vertex set omitting a color}.$
 
@@ -189,13 +182,14 @@ reduction. If another argument reaches the hypotheses of equation (2), the
 contradiction.
 
 The affine-plane construction in Section 1 identifies the sharp neighboring
-boundary: the E617-type conclusion is false for five colors on $K_{25}$, so
+boundary: the conclusion is false for five colors on $K_{25}$, so
 26 is the least order at which it can hold for $r=5$; together with
 Theorem 1.1 the paper records this as $R(6;5,4)=26$.
 
-For the full problem, however, the contribution is only one parameter value. It
-proves neither $P(r)$ for any unspecified $r\ne5$ nor a uniform statement for
-infinitely many $r$, and it supplies no counterexample to E617. Its constants,
+For the assertion at every $r\ge3$, however, the contribution is only one
+parameter value. It proves neither $P(r)$ for any unspecified $r\ne5$ nor a
+uniform statement for infinitely many $r$, and it supplies no counterexample to
+the general assertion. Its constants,
 equality classifications, 26 neighborhood types, and 89 SAT branches are
 specific to $r=5$; the paper does not derive a parameterized analogue of the
 density propagation or certificate split. Remark 1.2 and Sections 8 and 10
@@ -206,3 +200,28 @@ says it has not completed independent expert review (Section 6, p. 8).
 
 The held file is the preprint described above, under the repository's
 Apache-2.0 term, with its transcription beside it.
+
+## Bears on
+
+**Bears on.** Indirect: the Ramsey statement is unrelated to Collatz, and the
+hook is the method. The paper isolates its finite endpoint as one Lean
+proposition (equation (2), p. 3), splits it into 89 leaves under a Lean-proved
+symmetry and coverage bridge (Section 5), refutes each leaf's CNF by a RUP-only
+LRAT certificate that mathlib's LRAT machinery imports as a kernel-checked
+theorem, in stages to bound elaborator memory (Section 4.3), and reports that
+the final theorem rests on exactly `propext`, `Classical.choice` and
+`Quot.sound` (Section 6, p. 8), the three axioms the corpus's Lean audit
+accepts without a recorded compiler assumption. That is a possible route for
+the [[collatz_computation|computation shelf]]'s question whether block
+composition or congruence sieves can yield checkable certificates, and for the
+SAT program of
+[[yolcu_aaronson_heule_2021_automated_collatz/_index|Yolcu–Aaronson–Heule
+(2021)]], which
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/_index|L568's
+yah_termination_certificates route]] plans to extend by a SAT interpretation
+search whose found certificates ship with an exact verifier. The pipeline
+certifies unsatisfiability, so it fits a claim resting on an exhausted finite
+search encoded as CNF; a found matrix interpretation is a satisfying
+assignment, checked by evaluating it, and needs no LRAT step. Neither the Lean
+development nor the certificates were replayed here; the source is a possible
+technique, not a consumed result. No lead consumes it.

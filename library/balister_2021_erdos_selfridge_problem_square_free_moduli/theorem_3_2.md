@@ -62,7 +62,3 @@ nonempty. The coefficient is thus $3^{|U|}-2$ on nonempty $U$, and zero on
 empty $U$. Since $c(\varnothing)\nu(\varnothing)=1$, summing gives
 $c_{k-1}(3)-2c_{k-1}(1)+1$, as required. No coordinate-size assumption beyond
 two was used.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Erdős Problem 7]], the odd-covering problem.

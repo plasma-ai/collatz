@@ -91,10 +91,10 @@ and Lemma 8 of the same paper; the theorem of Chapter VIII of the author's
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0972/_index|Problem 972]]: the
-  erdosproblems.com commentary and Erdős's 1965 lecture cite this paper for the
-  uniform distribution of $\{p\alpha\}$, $\alpha$ irrational, from which the
-  problem page derives the one-prime statement. Theorem 3 is a distribution
-  law of that kind for polynomial phases with a coefficient of degree at
-  least $2$ near a rational, and does not state the linear case; it does not
-  address the problem's two-prime question.
+Technique context only for the
+[[number_theory_exponential_sums|exponential-sums shelf]]
+and
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]],
+as the
+[[vinogradov_1948_estimate_trigonometric_sums_prime_numbers/_index|source card]]
+records.

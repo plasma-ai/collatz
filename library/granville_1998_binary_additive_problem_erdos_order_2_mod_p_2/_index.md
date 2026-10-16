@@ -1,16 +1,20 @@
 ---
 name: granville_1998_binary_additive_problem_erdos_order_2_mod_p_2
+title: "Granville–Soundararajan (1998): A binary additive problem of Erdős and the order of 2 mod p^2"
 desc: |
   Ties Erdős's conjecture that every odd integer is a squarefree number plus
-  a power of 2 to the primes p with p squared dividing 2 to the p minus 1
-  minus 1, in both directions, and proves conditional almost-all results
-  with bounded numbers of powers of 2.
+  a power of 2 to the primes p with p^2 dividing 2^(p-1) - 1, in both
+  directions, and proves conditional almost-all results with bounded numbers
+  of powers of 2. Context for the order of 2 modulo p^2 at G0's mod-p^2
+  lifting door of the divisor lattice.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-17T10:40:00Z
 updated: 2026-10-07T19:30:52Z
 ---
 
-# granville_1998_binary_additive_problem_erdos_order_2_mod_p_2
+# Granville–Soundararajan (1998): A binary additive problem of Erdős and the order of 2 mod p^2
 
 [[_index|..]]
 
@@ -106,18 +110,28 @@ clause there; the remaining statements were read in the OCR text of the
 preprint. No proof was read, and the published version was not compared.
 Nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/additive_bases/E0010/_index|#10]]: the problem asks for a
-$k$ such that every large integer is a prime plus at most $k$ powers of
-$2$; Theorem 4 is the squarefree analog, conditional on
-$\sum1/\mathrm{ord}_p(2)<\infty$ over the primes with $p^2\mid2^{p-1}-1$,
-and p. 4 gives the unconditional almost-all analog of Gallagher's theorem;
-p. 3 conjectures that every odd integer greater than $1$ is a prime plus at
-most three powers of $2$, and the paper states no form for even integers.
-[[../wiki/problems/additive_bases/E0011/_index|#11]]: Conjecture 1 asserts for
-every odd positive integer what the problem asks for every large odd integer;
-Theorems 1 and 2 tie it in both directions to the count of
-primes with $p^2\mid2^{p-1}-1$, Theorem 5 gives the covering-system
-obstruction, and Theorem 6 gives the almost-all form under Conjecture 3.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context for the order of $2$ modulo $p^2$ on the cycle side,
+not a consumed result.
+[[../wiki/research/g0_cycles/divisor_lattice_structure_l73/doors/mod_p2_lifting/_index|G0's mod-p^2 lifting door]]
+refines the relation lattice of
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]] to the
+pairs $(u,v)$ with $2^u3^v\equiv1\pmod{p^2}$, a sublattice of index $1$ or
+$p$, and calls the split a Wieferich-type dichotomy per prime; the door is
+dormant and asks which primes lift. This paper studies the classical event
+for the base $2$ alone: the primes with $p^2\mid2^{p-1}-1$, at which the
+order of $2$ modulo $p^2$ equals its order modulo $p$. It records that only
+$1093$ and $3511$ are known below $4\cdot10^{12}$ and that heuristics
+predict about $\log\log x$ of them up to $x$, and Corollary 1's hypothesis
+concerns the primes with $p^2$ dividing both $2^{p-1}-1$ and $3^{p-1}-1$,
+the two bases of the lattice. Its theorems concern squarefree numbers plus
+powers of $2$ and tie them to these primes in both directions; it says
+nothing about the index of the mod-$p^2$ lattice and gives no bound on
+$v_p(2^A-3^K)$, the per-prime cap that
+[[../wiki/research/wall/adelic/halo_law_l219/leads/chim_wild_prime_cap/_index|the wild-prime cap lead]]
+reads from Chim (2025). No lead or claim consumes it, and no verdict
+changes.

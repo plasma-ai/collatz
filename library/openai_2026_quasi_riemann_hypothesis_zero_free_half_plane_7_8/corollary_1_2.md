@@ -80,27 +80,9 @@ None was checked here.
 
 ## Bears on
 
-The manuscript names no Erdős problem; the rows below are inferred inputs,
-unverified here, and each page's status rests on its own acceptance evidence.
-
-- [[../wiki/problems/integer_sequences/E0770/_index|Problem 770]]: a claimed
-  unconditional polylogarithmic bound on $n(q)$ where the page's recorded
-  partial result,
-  [[zeng_2026_collective_coprimality_threshold/partial_threshold_theorem|the threshold theorem]],
-  bounds the same quantity through the elementary
-  [[zeng_2026_collective_coprimality_threshold/least_quadratic_nonresidue|least-nonresidue lemma]]
-  $n(q)<\sqrt q+1$; but that lemma enters only the odd-$n$ branch, where
-  $P(n)=2$ and the third question is vacuous, and the $\epsilon=1/2$ barrier
-  comes from the coprime-pair criterion $C(M)>n$, so this corollary
-  strengthens nothing in the recorded theorem and answers none of the three
-  questions. The page records such a route, Plasma AI's observation,
-  which uses Theorem 1.1 itself rather than this corollary: a quadratic
-  nonresidue lies outside the subgroup that argument meets only when the
-  subgroup lies inside the squares.
-- [[../wiki/problems/discrete_geometry/E0769/_index|Problem 769]]: the second of
-  the two unaccepted partial claims the page records (Korsky's, submitted
-  2026-08-05) has the Burgess least-nonresidue exponent $1/(4\sqrt e)$ in
-  its unconditional form and a polylogarithmic GRH form; this corollary is a
-  claimed unconditional polylogarithmic bound of the kind that form suggests
-  as input. The claim's write-up is not held and its dependence was not
-  checked.
+- [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/import_triviality_frontier/_index|L568's import-triviality frontier]]:
+  context only; row 7 reads this corollary as the manuscript's only stated
+  form of polylogarithmic character-sum control, for prime moduli, and finds
+  that any such exponent fails below the deep cut, as the
+  [[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/_index|source card]]
+  explains.

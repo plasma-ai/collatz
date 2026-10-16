@@ -1,14 +1,20 @@
 ---
 name: shorey_tijdeman_2007_prime_factors_arithmetic_progressions_binomial_coefficients
-title: "Prime factors of arithmetic progressions and binomial coefficients"
+title: "Shorey–Tijdeman (2007): Prime factors of arithmetic progressions and binomial coefficients"
 desc: |
-  Source record and research digest.
+  A survey of lower bounds for the greatest prime factor and the number of
+  prime factors of products of consecutive terms and of binomial
+  coefficients, the strongest through linear forms in logarithms. Context
+  for the greatest-prime-factor obstructions on 2^A - 3^K in the cycle
+  question; not consumed.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-18T02:59:03Z
 updated: 2026-10-08T17:04:21Z
 ---
 
-# Prime factors of arithmetic progressions and binomial coefficients
+# Shorey–Tijdeman (2007): Prime factors of arithmetic progressions and binomial coefficients
 
 [[_index|..]]
 
@@ -120,10 +126,9 @@ where $u,v$ are supported respectively on $p<k$ and $p\geq k$, while $U,V$
 are supported on $p\leq k$ and $p>k$. It reports exactly twelve exceptional
 pairs with $u>v$, and only finitely many cases, conjecturally nineteen, with
 $U>V$. The survey does not print the exception lists or reproduce the proof;
-those details and their short-separation application to Problem 699 are in the
-[[factorials_binomials/ecklund_et_al_1978_prime_factorization_binomial_coefficients/_index|source digest for the cited paper]].
-The $u,v$ convention is the one matching Problem 699, because that problem
-allows the endpoint prime $p=i$.
+those details are in the cited paper, E. F. Ecklund, Jr., R. B. Eggleton,
+P. Erdős and J. L. Selfridge, *On the prime factorization of binomial
+coefficients*, J. Austral. Math. Soc. 26 (1978), 257--269.
 
 ## Theorem 1: number of distinct prime factors
 
@@ -165,54 +170,6 @@ it is unknown which primes below $k$ divide the binomial coefficient, the
 authors cannot use linear forms in logarithms to improve these lower bounds
 for $\omega_B$.
 
-## Exact relevance and limit for Problem 699
-
-For [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]], rename
-the common upper argument $N$ and take $1\leq i<j\leq N/2$. Applying section
-1.4 twice uses the two separate translations
-
-$$
-x_i=N-i+1,
-\qquad
-x_j=N-j+1.
-$$
-
-It follows that $\binom Ni$ has an individual prime greater than $1.95i$ and
-$\binom Nj$ has an individual prime greater than $1.95j$. Theorem 1 may also
-give many distinct primes in each coefficient when $N$ satisfies its stated
-size hypotheses. None of these conclusions says that the same prime occurs
-in both coefficients. In particular, the source neither bounds
-
-$$
-P\left(\gcd\left(\binom Ni,\binom Nj\right)\right)
-$$
-
-nor bounds the part of that gcd supported on primes below $i$. Separate lower
-bounds for $P$ or $\omega$ do not control the intersection of two prime
-supports. This remains true for adjacent lower indices $j=i+1$; the article
-contains no theorem about their gcd.
-
-The large-prime product $v$ in section 0.2 is potentially useful because its
-support is exactly $p\geq i$, but a size estimate for $v$ alone still does not
-make one of its primes divide $\binom Nj$. That requires an additional
-simultaneous-divisibility argument, such as combining the exact $u<v$ theorem
-and its exception list with
-
-$$
-\binom Ni\binom{N-i}{j-i}=\binom Nj\binom ji.
-$$
-
-The survey does not carry out that argument. Accordingly it supplies strong
-inputs for Problem 699 but proves no new range of its common-prime assertion
-on its own.
-
-**Bears on.** [[../wiki/problems/factorials_binomials/E0699/_index|#699]]:
-the section 1.4 bounds and Theorem 1, under their stated hypotheses, bound
-the greatest prime factor and the number of distinct prime factors of each of
-$\binom ni$ and $\binom nj$ separately, and section 0.2 reports the $u,v$ split whose large part is
-supported on primes $p\geq i$; the paper proves no statement about a prime
-common to both coefficients and gives no case of the problem.
-
 **Result pages.**
 
 - [[shorey_tijdeman_2007_prime_factors_arithmetic_progressions_binomial_coefficients/binomial_greatest_prime_factor_p5|Section 1.4 (p. 5)]]:
@@ -224,7 +181,28 @@ common to both coefficients and gives no case of the problem.
 
 The small/large-prime product method and the $uv=UV$ endpoint conventions
 (section 0.2, p. 2) are described above and have no page of their own; the
-$uv$ theorem is Ecklund, Eggleton, Erdős and Selfridge's, with its own card.
+$uv$ theorem is Ecklund, Eggleton, Erdős and Selfridge's.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, not a consumed result. The survey's Diophantine
+route uses linear forms in logarithms: for large $x$, estimates of that kind
+shrink the bound for the small-prime part of a product of consecutive
+integers and so force its large-prime part to be big (section 0.2). Lower
+bounds for greatest prime factors also enter the cycle question, for the
+denominator $2^A-3^K$:
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]] gives one growing
+linearly in $k$ on every imprimitive window direction, through primitive prime
+divisors, and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/mixed_exponent_prime_frontier/_index|L526's mixed-exponent prime-frontier route]]
+seeks one uniform in both exponents by composing p-adic two-logarithm
+valuation caps with a size floor, and lists
+[[shorey_1980_greatest_prime_factor/_index|Shorey (1980)]] on its literature
+frontier;
+[[stewart_1975_greatest_prime_factor/_index|Stewart (1975)]] bounds the
+greatest prime factor of $a^n-b^n$ at a common exponent. This survey treats
+only products of consecutive terms and binomial coefficients; it proves
+nothing about $2^A-3^K$ or the Collatz map, and no claim or lead cites it.

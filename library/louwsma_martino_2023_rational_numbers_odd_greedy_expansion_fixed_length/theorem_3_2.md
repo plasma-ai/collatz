@@ -76,8 +76,8 @@ named on the
 
 ## Bears on
 
-- [[../wiki/problems/unit_fractions/E0282/_index|Problem 282]]: the theorem
-  lists every rational on which the odd greedy algorithm terminates after
-  exactly $m$ steps with a prescribed first $m-1$ denominators. The rational
-  varies with $t$; the theorem does not show that any given input
-  terminates.
+- [[../wiki/problems/collatz/collatz_conjecture/_index|The Collatz conjecture]]:
+  an analogue only, as the
+  [[louwsma_martino_2023_rational_numbers_odd_greedy_expansion_fixed_length/_index|source card]]
+  explains; the result describes terminating runs and does not show that
+  every run terminates.

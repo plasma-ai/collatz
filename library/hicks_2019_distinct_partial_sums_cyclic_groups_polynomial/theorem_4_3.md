@@ -23,8 +23,8 @@ This is Alspach's Conjecture (Conjecture 1.1, on
 for odd $n$ and $k=n-2$: for odd $n$ the nonzero elements of $\mathbb Z_n$
 sum to zero, so $\mathbb Z_n\setminus\{0,x\}$ has sum $-x\ne0$, and the
 case $k=n-1$ is vacuous (p. 12). Bode and Harborth's own statement, for
-every $n$, is their
-[[additive_combinatorics/bode_harborth_2005_directed_paths_diagonals_within_polygons/theorem_2|Theorem 2]].
+every $n$, is Theorem 2 of their paper *Directed paths of diagonals within
+polygons* (2005).
 
 **Source.** J. Hicks, M. A. Ollis and J. R. Schmitt, *Distinct partial sums
 in cyclic groups: polynomial method and constructive approaches*,
@@ -51,13 +51,3 @@ nonzero because the terrace has no repeated entry.
 [[hicks_2019_distinct_partial_sums_cyclic_groups_polynomial/lemma_4_1|Lemma 4.1]]
 and Example 4.2 for the existence of rotational sequencings for odd $n$ (the
 paper also cites Friedlander, Gordon and Miller for it, p. 12).
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0475/_index|Problem 475]]: for
-  an odd prime $p$ it gives every set of size $p-2$ in
-  $\mathbb Z_p\setminus\{0\}$ an ordering with distinct nonzero partial
-  sums, which answers the problem for those sets; the result is Bode and
-  Harborth's, whose
-  [[../wiki/problems/additive_combinatorics/E0475/claims/2005_08_10_bode_harborth|claim page]]
-  carries it for the problem.

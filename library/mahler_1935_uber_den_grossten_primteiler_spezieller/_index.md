@@ -1,15 +1,20 @@
 ---
 name: mahler_1935_uber_den_grossten_primteiler_spezieller
+title: "Mahler (1935): Über den grössten Primteiler spezieller Polynome zweiten Grades"
 desc: |
-  Shows that for A one of plus or minus 1 and plus or minus 2, D squarefree and
-  coprime to A and x coprime to A, the largest prime factor of Dx^2 - A exceeds
-  (log log x)/(1 + epsilon) for all large x.
+  Solves X^2 - D Y^2 = A for Y with only prime factors of D, extending
+  Størmer's Pell-equation method, and deduces that D_1 x^2 - A_0 (A_0 one
+  of 1, -1, 2, -2) has a prime factor above (log log x)/(1 + epsilon) for
+  all large x. Context beside the generalized Ramanujan-Nagell card of
+  Beukers (1981); not consumed.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T16:16:06Z
 ---
 
-# mahler_1935_uber_den_grossten_primteiler_spezieller
+# Mahler (1935): Über den grössten Primteiler spezieller Polynome zweiten Grades
 
 [[_index|..]]
 
@@ -74,15 +79,12 @@ Source: <https://carmamaths.org/resources/mahler/collected.html>.
 (pp. 3–4) were read clause by clause on the page images of the print. The
 proofs were followed but not checked step by step.
 
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0368/_index|#368]]:
-with D_1 = A_0 = 1 and x_0 = 2n + 1 the theorem of pp. 3–4 gives that the
+With D_1 = A_0 = 1 and x_0 = 2n + 1 the theorem of pp. 3–4 gives that the
 largest prime factor of n(n+1) exceeds (log log n)/(1 + epsilon) for every
-epsilon > 0 and all large n, a deduction recorded on the Satz 3 page; it is a
-lower bound and does not determine the order the problem asks for.
-[[../wiki/problems/arithmetic_functions/E0649/_index|#649]]: the same
-specialization gives that P(n(n+1)) tends to infinity, so each fixed pair of
-primes p, q has at most finitely many n with P(n) = p and P(n+1) = q; this does
-not decide whether such an n exists, which is what the problem asks.
+epsilon > 0 and all large n, a deduction recorded on the Satz 3 page. The
+same specialization gives that P(n(n+1)), the largest prime factor of
+n(n+1), tends to infinity, so each fixed pair of primes p, q has at most
+finitely many n with P(n) = p and P(n+1) = q.
 
 **Results.**
 [[mahler_1935_uber_den_grossten_primteiler_spezieller/satz_1|Satz 1]]
@@ -96,3 +98,19 @@ not decide whether such an n exists, which is what the problem asks.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, not a consumed result.
+[[beukers_1981_ramanujan_nagell/_index|Beukers (1981)]] treats x^2 - D = 2^n,
+a quadratic value that is a power of the single prime 2, and the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|pair_rigidity_saturation route]]
+names its Lemmas 4, 6 and 8 in the generalized Ramanujan–Nagell lane of its
+literature pass on congruences 3^n ≡ -a (mod 2^k), importing nothing. This
+paper is a relative of that equation with a larger set of primes: extending
+Størmer's Pell-equation method, it finds every x_0 for which D_1 x_0^2 - A_0
+has all its prime factors below z, and bounds them by
+exp(exp((1 + epsilon) z)) for large z. It could supply a classical method
+for quadratic values whose prime factors lie in a fixed finite set. It says
+nothing about powers of 3 near -a modulo 2^k or any other Collatz object,
+and no corpus page cites it.

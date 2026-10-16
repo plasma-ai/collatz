@@ -1,15 +1,20 @@
 ---
 name: berger_et_al_1987_remark_multiplicity_partition_group_into_cosets
-title: "Berger et al.: Remark on the multiplicity of a partition of a group into cosets"
+title: "Berger–Felzenbaum–Fraenkel (1987): Remark on the multiplicity of a partition of a group into cosets"
 desc: |
-  Proves repeated-index multiplicity bounds for exact coset partitions of
-  finite pyramidal groups, including all finite supersolvable groups.
+  In an exact partition of a finite pyramidal group (every finite
+  supersolvable group is one) into t > 1 left cosets, at least
+  floor(P(l) phi(l)/l) + 1 >= 2 of the subgroups share an order. Context
+  for the residue-class partitions of Z behind class transpositions and
+  Kourovka 21.74.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-21T22:23:59Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# Berger et al.: Remark on the multiplicity of a partition of a group into cosets
+# Berger–Felzenbaum–Fraenkel (1987): Remark on the multiplicity of a partition of a group into cosets
 
 [[_index|..]]
 
@@ -33,7 +38,7 @@ an "icm" logo with a © sign at its head. The publisher's record
 (https://www.impan.pl/get/doi/10.4064/fm-128-3-139-144, read 2026-10-02) labels
 the download "Free download under CC-BY license", a Creative Commons Attribution
 license with no version named; the site footer "Copyright © 2026 by IMPAN. All
-rights reserved." speaks for erdosproblems.com, not the article.
+rights reserved." speaks for the site, not the article.
 
 ## Overview
 
@@ -110,9 +115,9 @@ geometric sum ending at $|S|/p_m$ in (33) are coherent only for
 $I=\{i:|S|\nmid |K_i|\}$. The proof description above follows the internally
 consistent reading and records the printed formula here.
 
-## Relation to E274
+## Index form
 
-Write E274’s finite exact partition as
+Write a finite exact partition as
 
 $G=\bigsqcup_{i=1}^t g_iH_i$, $n_i=[G:H_i]$, and $N=|G|$.
 
@@ -122,7 +127,7 @@ $n_i$ divides $N$, its parameter (4) becomes
 $l=\frac{N}{\gcd_i(N/n_i)}=\operatorname{lcm}_i n_i=:L$.
 
 Consequently, for a finite pyramidal ambient group the unnumbered Theorem gives
-the directly usable E274 statement
+the index statement
 
 $\max_n|\{i:n_i=n\}|\geq\left\lfloor\frac{P(L)\varphi(L)}{L}\right\rfloor+1\geq2.$
 
@@ -132,17 +137,32 @@ for every finite supersolvable group. No additional assumption that the $H_i$
 are proper is needed once $t>1$: a coset of $G$ itself would already exhaust the
 partition.
 
-The theorem can therefore be inserted into an E274 argument as an exclusion
-criterion: any finite counterexample must be non-pyramidal, hence in particular
-nonsupersolvable. Lemma IV, equations (15)–(20), is also independently useful
-for bounding the size of a partial union of cosets from the divisor closure of
-their subgroup orders; Lemmas II and III supply the least-prime-chain and
-normal-largest-Sylow mechanisms needed for induction and quotient reduction.
+Lemma IV, equations (15)–(20), is also independently useful for bounding the
+size of a partial union of cosets from the divisor closure of their subgroup
+orders; Lemmas II and III supply the least-prime-chain and normal-largest-Sylow
+mechanisms needed for induction and quotient reduction.
 
-The paper does **not** settle E274 for arbitrary finite groups or for infinite
-groups, does not construct a distinct-index partition, and does not prove that
-the subgroups themselves repeat—only their orders, equivalently their indices.
+The paper does **not** prove the Herzog–Schönheim conjecture for arbitrary
+finite groups or for infinite groups, does not construct a distinct-index
+partition, and does not prove that the subgroups themselves repeat—only their
+orders, equivalently their indices.
 Its discussion of infinite groups and finite-index facts is cited background,
 while the proved result is confined to finite pyramidal groups.
 
-[[../wiki/problems/covering_systems/E0274/_index|Problem 274]]
+## Bears on
+
+**Bears on.** Context, not a consumed result, for the residue-class partitions
+behind class transpositions. Part (a) of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+asks whether an element of CT(Z) permutes a nontrivial partition of Z into
+residue classes, and each class transposition of
+[[../wiki/problems/class_transposition_groups/kourovka_18_47_three_class_transpositions/_index|Kourovka 18.47]]
+interchanges two disjoint residue classes. A partition of Z into finitely many
+residue classes $r_i(m_i)$, $t>1$ of them, is an exact coset partition of Z,
+and reducing modulo the least common multiple $L$ of the moduli turns it into
+one of the cyclic group $\mathbb Z/L\mathbb Z$, which is supersolvable, with the
+same indices $m_i$; the index form above then makes some modulus occur at least
+$\lfloor P(L)\varphi(L)/L\rfloor+1\geq2$ times. The paper supplies this static
+constraint on the moduli a finite residue-class partition can use. It says
+nothing about permutations of Z, about which partitions an element of CT(Z)
+preserves, or about decidability, and no lead or claim consumes it.

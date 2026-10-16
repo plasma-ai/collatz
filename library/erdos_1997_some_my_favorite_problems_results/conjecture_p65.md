@@ -6,7 +6,7 @@ desc: |
   s_i the number of pairs at the i-th distance, he conjectured and Fishburn
   proved that the sum of the squares of the s_i is below c n^3, with the
   regular n-gon conjecture and the prize conjecture (5.3) for point sets
-  without convexity; the origin wording of Problem 94.
+  without convexity.
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T00:15:48Z
 ---
@@ -39,12 +39,10 @@ $$
 for any $\epsilon>0$ and $n>n_0(\epsilon)$. I offer \$500 for a proof or
 disproof of (5.3)."
 
-The first inequality is the statement of Problem 94, in the erdosproblems.com
-notation $f(u_i)=s_i$ and $\sum_if(u_i)^2\ll n^3$. It is reported as
-Fishburn's theorem without proof or reference; Fishburn's chapter
-"Distances in Convex Polygons" is in Volume II of the same work (contents,
-p. XV of the eBook); Volume II is not read here. No prize is printed for
-it; the prize is for (5.3).
+The first inequality is reported as Fishburn's theorem without proof or
+reference; Fishburn's chapter "Distances in Convex Polygons" is in Volume II
+of the same work (contents, p. XV of the eBook); Volume II is not read here.
+No prize is printed for it; the prize is for (5.3).
 
 **Source.** P. Erdős, *Some of My Favorite Problems and Results*, The
 Mathematics of Paul Erdős I (1997), 47--67; printed p. 65 (PDF p. 80 of
@@ -58,8 +56,7 @@ by the conjecture's author. Nothing is independently reviewed.
 
 ## Proof pointer
 
-None printed. The Problem 94 page lists Fishburn's result through Lefmann
-and Thiele 1995 and Erdős's 1992 Eureka note; none is consulted here.
+None printed.
 
 ## Dependencies
 
@@ -67,8 +64,4 @@ None stated.
 
 ## Bears on
 
-- [[../wiki/problems/distance_problems/E0094/_index|Problem 94]]: the
-  erdosproblems.com source for the problem; the statement with the attribution
-  of its proof to Fishburn, in Erdős's words, and the two further conjectures
-  (the regular $n$-gon and (5.3)) that the erdosproblems.com statement does not
-  carry.
+None recorded.

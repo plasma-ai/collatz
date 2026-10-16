@@ -61,8 +61,3 @@ Colloque sur la Théorie des Nombres, Bruxelles, 1955, pp. 127--137,
 George Thone, Liège; Masson and Cie, Paris, 1956; the edition read is
 named on the
 [[erdos_1956_problems_results_additive_number_theory/_index|source card]].
-
-## Bears on
-
-No Erdős problem is stated here; the statement fixes the counts $f$,
-$f'$, $f''$ used by the paper's later conjectures.

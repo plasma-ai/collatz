@@ -110,19 +110,9 @@ with Lemma 1 and Corollaries 1--2 (same page), Lemma 2 (above), and Facts 1--2,
 cited from Iwanik--Lacroix (Studia Math. 110 (1994), 191--203) and Kwiatkowski
 (Bull. Acad. Pol. Sci. 29 (1981), 105--114).
 [[downarowicz_lacroix_1998_merit_factors_morse_sequences/corollary_3|Corollary 3]]
-follows from the theorem's forward direction by contraposition.
-
-## Bears on
-
-- [[../wiki/problems/polynomials/E1150/_index|Problem 1150]]: by
-  [[downarowicz_lacroix_1998_merit_factors_morse_sequences/lemma_0|Lemma 0]],
-  a family of polynomials with coefficients $\pm1$ whose maximum modulus is at
-  most $(1+\eta)\sqrt{N}$ at length $N$, for every $\eta>0$, has merit factors
-  tending to infinity, so a negative answer to the problem supplies the
-  hypothesis of Theorem 2's forward direction and with it such a Morse flow.
-  The converse step fails: unbounded merit factors control only the $L^4$
-  norm and do not give a negative answer. The theorem proves neither side.
-  The OpenAI release's
-  [[polynomials/openai_2026_asymptotically_minimal_maxima_real_littlewood_polynomials/corollary_8_1|Corollary 8.1]]
-  claims unbounded merit factors by this route, and its Corollary 8.2 applies
-  Theorem 2 to them.
+follows from the theorem's forward direction by contraposition. The OpenAI
+release preprint *Asymptotically minimal maxima of real Littlewood
+polynomials* (2026), which the library does not hold, claims unbounded merit
+factors in its Corollary 8.1, from polynomials with coefficients $\pm1$ of
+maximum modulus at most $(1+\eta)\sqrt{N}$ at length $N$, and its Corollary
+8.2 applies Theorem 2 to them.

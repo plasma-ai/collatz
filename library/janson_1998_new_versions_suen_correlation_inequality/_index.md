@@ -1,14 +1,19 @@
 ---
 name: janson_1998_new_versions_suen_correlation_inequality
-desc: >-
-  Janson's strengthened forms of Suen's correlation inequality for
-  dependent indicator variables.
+title: "Janson (1998): New versions of Suen's correlation inequality"
+desc: |
+  Upper and lower bounds for the probability that no indicator of a family
+  with a dependency graph occurs, sharpening Suen's inequality, and a
+  lower-tail bound for their sum. A possible probabilistic tool for
+  stochastic orbit and predecessor-count models; nothing consumed.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-06T00:03:55Z
 updated: 2026-10-08T18:28:39Z
 ---
 
-# janson_1998_new_versions_suen_correlation_inequality
+# Janson (1998): New versions of Suen's correlation inequality
 
 [[_index|..]]
 
@@ -132,13 +137,23 @@ Nothing here is independently reviewed.
 - [[janson_1998_new_versions_suen_correlation_inequality/theorem_9|Theorem 9]] (p. 6): if $\delta+\varepsilon\le e^{-1}$, $\Pr(S=0)\ge e^{-\mu\varphi_2(\delta+\varepsilon)}$, the condition best possible by Example 3.
 - [[janson_1998_new_versions_suen_correlation_inequality/theorem_10|Theorem 10]] (p. 6): for $0\le a\le1$, a lower-tail bound for $\Pr(S\le a\mu)$.
 
-**Bears on.** No Erdős problem directly: the paper names none, and no
-problem page of the corpus is stated in terms of these inequalities.
-Theorem 2's bound $\Pr(S=0)\le e^{-\mu+\Delta e^{2\delta}}$ is the external
-probabilistic input to
-[[discrete_geometry/currier_2026_improved_bounds_lines_1_separated_sets/lemma_3_2|Lemma 3.2]]
-of Currier, Mody, Xie and Zhang, a step in their bounds for
-[[../wiki/problems/discrete_geometry/E0188/_index|Problem 188]].
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The random models of
+[[collatz_stochastic_models|the stochastic-models shelf]] (Lagarias–Weiss,
+Kontorovich–Lagarias) and the density arguments of
+[[../wiki/theory/g2_divergence/_index|the divergence area]] are where a bound
+for sums of dependent indicators could enter. Janson's inequalities bound the
+probability that no indicator of such a family occurs (Theorems 1 to 7), bound
+it from below (Theorems 8 and 9), and bound the lower tail of the sum
+(Theorem 10), in terms of the mean \(\mu\) and the adjacent-pair correlations
+\(\Delta\) along a dependency graph. That is a possible probabilistic tool for a
+stochastic orbit or predecessor-count model, not a consumed result: the bounds
+need a dependency graph in the paper's strong sense, which pairwise
+independence across non-edges does not supply (Remark 3), and they bound
+probabilities in a random model, so any use for actual orbits still needs the
+separate deterministic transfer that the shelf asks for. No claim or lead cites
+the source.

@@ -58,9 +58,7 @@ Pisier's references [4] and [5] above.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: context
-  only. Through
-  [[pisier_1983_arithmetic_characterizations_sidon_sets/theorem_2|Theorem 2]],
-  (v) and (vi) are further equivalent forms of proportionate dissociation for
-  infinite subsets of the positive integers; they decide nothing about the
-  finite-union question.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_corner_displacement/_index|L526's corner-displacement door]]:
+  context only, as the
+  [[pisier_1983_arithmetic_characterizations_sidon_sets/_index|source card]]
+  states.

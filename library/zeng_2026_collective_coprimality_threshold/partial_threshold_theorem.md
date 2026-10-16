@@ -122,12 +122,12 @@ $C(p)>n$ gives $h(n)\le p$, while the lower bound gives equality.
 **Dependencies.** The five linked complete elementary lemmas, Fermat's
 little theorem, and cyclicity of the multiplicative group of a finite field.
 
-**Scope.** This is a partial result for
-[[../wiki/problems/integer_sequences/E0770/_index|Problem 770]]. It proves the third question
-for each fixed $\epsilon>1/2$ and all sufficiently large $n$, because then
+**Scope.** For each fixed $\epsilon>1/2$ and all sufficiently large $n$, the
+theorem gives $h(n)=P(n)$ whenever $P(n)>n^\epsilon$, because then
 $n^\epsilon>2\sqrt n$. It does not cover $\epsilon=1/2$ or smaller positive
-$\epsilon$, and says nothing that resolves the density or limit-inferior
-questions. The source's formal-verification description is not certified by
+$\epsilon$. The source's formal-verification description is not certified by
 this ordinary proof reconstruction.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0770/_index|#770]].
+**Bears on.** Context for the gcd obstructions of
+[[../wiki/theory/g0_cycles/_index|the g0_cycles area]], as the
+[[zeng_2026_collective_coprimality_threshold/_index|source card]] explains.

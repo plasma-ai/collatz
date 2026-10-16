@@ -78,15 +78,10 @@ $$
 where the paper's Section 4 notation means
 $\widetilde o(Z)=O(Z(\log_2 X)^{-c_0})$ for some $c_0>0$.
 
-## Relation to Problem 964
+## Proof status
 
 The authors say that these fixed-ratio generalizations are left to the
 reader, but that the displayed formula can be used to recover Eberhard's
-density result. This is a materially distinct quantitative local-limit and
-correlation approach, rather than a second full proof of E0964. Their text
-has a cross-reference typo identifying the target as problem #864; the
-intended problem is #964. The fixed-ratio extension is therefore recorded as
+density result. The fixed-ratio extension is therefore recorded as
 an explicit proof-coverage gap here, and no proof is supplied beyond the
 source's statement.
-
-**Bears on.** [[../wiki/problems/divisors/E0964/_index|#964]].

@@ -4,8 +4,7 @@ title: "Theorem 1: deletion thresholds exist exactly for m at most 1"
 desc: |
   For 0 <= m < n, a nondecreasing integer sequence whose completeness
   survives every removal of m terms and is destroyed by every removal of n
-  terms exists exactly when m is 0 or 1; the classification Problem 348
-  asks for, as a preprint claim.
+  terms exists exactly when m is 0 or 1; a preprint claim.
 created: 2026-09-28T03:20:00Z
 updated: 2026-10-07T20:23:45Z
 ---
@@ -61,12 +60,3 @@ bounded sequences. Read for structure only.
 Brown's criterion for representing every positive integer and Graham's
 Fibonacci result, for the case $m=1$ (cited, not held); the paper notes
 that a partial report elsewhere records the unbounded case of Lemma 3.
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0348/_index|Problem 348]]: the classification the
-  problem asks for, read in the eventual-completeness sense the problem's
-  wording ("complete sequence", "remains complete") carries; the paper
-  contrasts van Doorn's exclusion of $m\ge2$ under the requirement that
-  every positive integer be represented, recorded in the erdosproblems.com
-  discussion of the problem. A preprint claim.

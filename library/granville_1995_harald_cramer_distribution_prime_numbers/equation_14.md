@@ -78,9 +78,8 @@ quotation itself.
 
 ## Bears on
 
-- [[../wiki/problems/primes/E0680/_index|Problem 680]]: the paper does not
-  mention the problem or the least prime factor of $n+k$. As an
-  observation of this page, the threshold $e^{(1+\epsilon)\sqrt k}$ in the
-  problem's second question has the shape of Shanks's form of (14), where a
-  gap of size $g$ is first expected near $e^{(1+o(1))\sqrt g}$. Nothing in
-  the paper proves or disproves either question of the problem.
+Context for
+[[collatz_stochastic_models|the stochastic-models shelf]], not a consumed
+result, as the
+[[granville_1995_harald_cramer_distribution_prime_numbers/_index|source card]]
+says.

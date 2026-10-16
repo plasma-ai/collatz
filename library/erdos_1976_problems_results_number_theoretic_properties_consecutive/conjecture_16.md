@@ -4,7 +4,7 @@ title: "Conjecture (16), p. 31: limsup A(n(n+1); 2, 3)/(n log n) = ∞"
 desc: |
   Erdős's 1976 expectation that the part of n(n+1) composed of the primes 2
   and 3 is infinitely often larger than every constant multiple of n log n,
-  after his remark that it exceeds c n log n infinitely often; Problem 933.
+  after his remark that it exceeds c n log n infinitely often.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -58,8 +58,7 @@ The definition of $A$ on p. 30, recorded with
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0933/_index|Problem 933]]: writing
-  $n(n+1)=2^k3^lm$ with $(m,6)=1$, the problem's $2^k3^l$ is
-  $A(n(n+1);2,3)$, so (16) is the problem's displayed question posed as an
-  expectation; the paper is the erdosproblems.com source for the problem. The
-  easy fact on p. 30 gives only a positive lower bound for the limsup.
+Context for $\{2,3\}$-unit arithmetic on the
+[[diophantine_s_unit|S-unit shelf]]; the
+[[erdos_1976_problems_results_number_theoretic_properties_consecutive/_index|source digest]]
+states the tie.

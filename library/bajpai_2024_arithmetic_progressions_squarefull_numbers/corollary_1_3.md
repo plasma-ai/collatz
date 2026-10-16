@@ -53,5 +53,3 @@ and upper bounds coincide as claimed.
 **Qualification.** The existence results giving the lower bounds are
 unconditional. The assertions that no longer infinite primitive families
 exist depend on $abc$.
-
-**Bears on.** [[../wiki/problems/diophantine_problems/E0937/_index|#937]].

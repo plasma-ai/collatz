@@ -111,6 +111,9 @@ construction Section 5 adapts; for Corollary 2.13, Maynard's Theorem 2.5
 
 ## Bears on
 
-No Erdős problem directly. It is the technical form of
-[[lichtman_2024_modification_linear_sieve_count_twin_primes/theorem_1_1|Theorem 1.1]],
-whose page records its relation to Problem 158.
+It is the technical form of
+[[lichtman_2024_modification_linear_sieve_count_twin_primes/theorem_1_1|Theorem 1.1]].
+
+- [[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|The conditional-routes market under L315]]:
+  context only, for the sieve behind its GRH-ARTIN row's prime reservoir; the
+  source card states the tie.

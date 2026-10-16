@@ -78,8 +78,6 @@ named on the
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0674/_index|Problem 674]]: the
-  problem asks whether $x^xy^y=z^z$ has integer solutions with $x,y,z>1$.
-  The paper does not address whether solutions exist; its theorem concerns
-  every solution with $x,y,z>1$ and states that $x$, $y$ and $z$ then have
-  the same prime divisors.
+Weak technique context for
+[[../wiki/problems/collatz/no_nontrivial_cycles/_index|the no-nontrivial-cycles problem]],
+as the source card explains; no lead or claim consumes it.

@@ -62,9 +62,8 @@ Page numbers are the manuscript's.
 
 ## Bears on
 
-No Erdős problem directly: no problem page of the corpus is stated in terms
-of this inequality, and the paper names none. The bound
-$e^{-\mu+\Delta e^{2\delta}}$ is the external probabilistic input to
-[[discrete_geometry/currier_2026_improved_bounds_lines_1_separated_sets/lemma_3_2|Lemma 3.2]]
-of Currier, Mody, Xie and Zhang, a step in their bounds for
-[[../wiki/problems/discrete_geometry/E0188/_index|Problem 188]].
+A possible tool for the random models of
+[[collatz_stochastic_models|the stochastic-models shelf]], not a consumed
+result, as the
+[[janson_1998_new_versions_suen_correlation_inequality/_index|source card]]
+says.

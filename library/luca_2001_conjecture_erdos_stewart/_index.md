@@ -1,16 +1,20 @@
 ---
 name: luca_2001_conjecture_erdos_stewart
+title: "Luca (2001): On a conjecture of Erdős and Stewart"
 desc: |
   Proves the Erdős–Stewart conjecture that n factorial plus one is a product
-  of powers of the two primes following n only for n at most 5, by p-adic
-  linear forms in two logarithms, the Erdős–Obláth theorem and a computer
-  search.
+  of powers of the two primes following n only for n at most 5, by a 2-adic
+  lower bound for linear forms in two logarithms, the Erdős–Obláth theorem
+  and a computer search. A worked use of the p-adic two-logarithm caps that
+  the cycle front names.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T10:33:45Z
 updated: 2026-10-08T14:54:07Z
 ---
 
-# luca_2001_conjecture_erdos_stewart
+# Luca (2001): On a conjecture of Erdős and Stewart
 
 [[_index|..]]
 
@@ -37,16 +41,13 @@ American Mathematical Society" on printed p. 893, every other right reserved.
 Read status: claims checked for the Theorem and the Lemma, whose
 statements were read clause by clause on the printed pages; their proofs
 were read but not verified. The statements are on the result pages linked
-below. The Theorem is consumed by Problem 1058's
-[[../wiki/problems/diophantine_problems/E1058/claims/2000_03_08_luca|claim page]],
-which discloses that the proof is not checked.
+below.
 
 ## Contents
 
 - The conjecture (p. 893): with $p_k$ the $k$th prime, Erdős and Stewart
   conjectured, as reported in Guy's *Unsolved problems in number theory*,
-  Problem A2 (the paper's [3]; the problem's [Gu04] is a later edition),
-  that every solution of
+  Problem A2 (the paper's [3]), that every solution of
   $$
   n!+1=p_k^{a}p_{k+1}^{b},\qquad a\ge0,\ b\ge0,\ p_{k-1}\le n<p_k \tag{1}
   $$
@@ -84,15 +85,30 @@ constants, the two reported computations and the Erdős–Obláth theorem were
 not checked). Nothing here is independently
 reviewed.
 
-**Bears on.** [[../wiki/problems/diophantine_problems/E1058/_index|#1058]]: the
-[[luca_2001_conjecture_erdos_stewart/theorem|Theorem]]
-(p. 893) states that for $n\ge6$ no $n\in[p_{k-1},p_k)$ has
-$n!+1=p_k^ap_{k+1}^b$, so only finitely many $n$ (all $\le5$) have $n!+1$
-divisible by no prime other than $p_k$ and $p_{k+1}$, a yes to the
-question. The
-[[luca_2001_conjecture_erdos_stewart/lemma|Lemma]]
-(p. 893), that a solution with $n\ge12$ has $ab\ne0$, enters only through
-the proof of the Theorem.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a worked example of a technique the cycle front
+names, not a consumed result. Section 3 caps
+$\operatorname{ord}_2(p_k^ap_{k+1}^b-1)$ by an explicit quantity of order
+$(\log n)^4$, through a $2$-adic lower bound for a linear form in two
+logarithms (Théorème 4 of
+[[bugeaud_laurent_1996_padic_distance_powers/_index|Bugeaud–Laurent (1996)]]
+at $p=2$), and sets the cap against the linear lower bound
+$\operatorname{ord}_2(n!)\ge n-\log_2(n+1)$ to bound $n$.
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/mixed_exponent_prime_frontier/_index|L526's mixed_exponent_prime_frontier route]]
+poses a composition of the same shape for the cycle denominator: two-variable
+$p$-adic caps on $v_p(2^A-3^K)$, from Bugeaud–Laurent and the
+[[chim_2025_jnt/_index|Chim (2025)]] line, played against L328's floor on
+$\log|2^A-3^K|$, which is linear in $A$; and the smoothness exit of
+[[../wiki/research/g0_cycles/ray_zsygmondy_l75/doors/bhv_primitive_ladder/_index|L75's walled bhv-primitive-ladder door]]
+names the same caps for $v_p(2^n3^{-k}-1)$. Luca applies the bound at the
+prime $2$ to powers of two odd primes, while the cycle front needs primes
+$p\ge5$ and the bases $2$ and $3$; and he uses Théorème 4, while the corpus
+imports Theorem 3 and Corollary 1 through
+[[../wiki/theory/g1_tower/L591_linear_forms_import_row/_index|L591]]. So the
+paper supplies no constant at the pair $(2,3)$; it shows the argument closing
+a concrete exponential Diophantine equation. No lead or claim consumes it,
+and no verdict changes.

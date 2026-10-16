@@ -58,8 +58,10 @@ Propositions 5.8 (p. 9) and 6.1 (p. 11).
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0414/_index|Problem 414]]: a
-  conditional criterion whose hypotheses imply a positive answer to the
-  problem. The hypotheses are unproved, and by Proposition 12.3 the
-  square-gate hypothesis already requires $\tau((k+1)^2-j)=j$ to be solvable
-  for infinitely many $k$; the theorem makes no progress on the problem.
+- [[../wiki/theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]]:
+  an analogue only, for the graph joining each n to its Collatz image; the
+  source card states the tie. For $T$ it is a conditional criterion whose
+  hypotheses imply coalescence. The hypotheses are unproved, and by Proposition
+  12.3 the square-gate hypothesis already requires $\tau((k+1)^2-j)=j$ to be
+  solvable for infinitely many $k$; the theorem makes no progress on the
+  coalescence question.

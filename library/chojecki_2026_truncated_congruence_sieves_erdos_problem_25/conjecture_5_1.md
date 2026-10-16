@@ -65,12 +65,3 @@ Open. The paper proves neither conjecture. Its
 [[chojecki_2026_truncated_congruence_sieves_erdos_problem_25/proposition_6_3|Proposition 6.3]] shows that the charges $\tau_i$
 cannot simply be dropped, and Section 8 (p. 13) says that whether the
 estimate can be proved in full generality is still open.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]]: by the
-  paper's [[chojecki_2026_truncated_congruence_sieves_erdos_problem_25/theorem_5_4|Theorem 5.4]], this conjecture implies that the
-  logarithmic density of $A$ exists, and equals $\delta$, for every sequence
-  of moduli and residues; the paper draws the same consequence from
-  Conjecture 7.1 (p. 12). It is the hypothesis of the pending conditional claim on
-  [[../wiki/problems/integer_sequences/E0025/claims/2026_03_19_chojecki_conditional|its claim page]].

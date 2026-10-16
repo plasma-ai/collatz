@@ -1,14 +1,19 @@
 ---
 name: steinerberger_2025_iterated_arithmetic_function_problem_erdos_graham
+title: "Steinerberger (2025): On an iterated arithmetic function problem of Erdős and Graham"
 desc: |
-  Reduces the r equals 2 case of iterating n plus Euler phi of n to one
-  Euler-phi equation and finds its six explicit families of solutions.
+  For g(n) = n + phi(n), the relation g_{k+2}(n) = 2 g_k(n) for all large k
+  reduces to phi(n) + phi(n + phi(n)) = n, whose solutions lie in six explicit
+  families or in a branch needing a prime 8m+7 >= 10^10. Context for the orbit
+  structure of iterated arithmetic maps beside the Collatz map.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T16:43:12Z
 ---
 
-# steinerberger_2025_iterated_arithmetic_function_problem_erdos_graham
+# Steinerberger (2025): On an iterated arithmetic function problem of Erdős and Graham
 
 [[_index|..]]
 
@@ -39,26 +44,14 @@ finds no other up to 10^{10}, so the six explicit families are possibly the
 complete list; the paper also notes the related question whether phi(n)/n =
 2/3+2/(3n) has infinitely many solutions, with n = 5, 35, 1295, 1679615 known.
 The method is elementary: track the 2-adic structure of the orbit under g and
-solve the resulting phi equation via the ansatz q = 6m+5. The paper addresses
-Erdos problem #411 (iterates of n + phi(n)), as it states on p. 1; it says
-nothing about Problem 414 (iterates of n + tau(n)). Its remarks under "The
-bigger picture" (p. 2) report, from a quick search and without proof, many
+solve the resulting phi equation via the ansatz q = 6m+5. Its remarks under
+"The bigger picture" (p. 2) report, from a quick search and without proof, many
 further relations of the form g_{k+r}(n) = c g_k(n), mostly with r = 9 and r =
 25 (for instance g_{k+20}(385) = 6561 g_k(385) and g_{k+14}(3393) = 729
 g_k(3393)).
 
 Source: <https://arxiv.org/abs/2504.08023>. The copy's retrieval date was not
 recorded.
-
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0411/_index|#411]]:
-the Theorem treats the shift r = 2 only. It shows that g_{k+2}(n) = 2 g_k(n)
-holds from step k on exactly when g_k(n) solves phi(m) + phi(m + phi(m)) = m
-(Section 2.1), and confines every solution to the two branches; with the
-solutions of Sections 2.2 and 2.10 this identifies the solutions whose odd part
-lies in {1, 3, 5, 7, 35, 47}. Whether the second branch has a member, which n
-reach a solution, and every other shift r are left open. If the equation of the
-related question on p. 1 had only its four known solutions, the second branch
-would be empty; the paper proves nothing about that question.
 
 **Results.**
 [[steinerberger_2025_iterated_arithmetic_function_problem_erdos_graham/main_theorem|Theorem]]
@@ -72,3 +65,21 @@ search was not rerun.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: context for the orbit structure of iterated arithmetic
+maps beside [[../wiki/problems/collatz/collatz_conjecture/_index|the Collatz
+conjecture]]. The map g(n) = n + phi(n) is not affine on residue classes, and
+the question the paper treats is not whether an orbit reaches a cycle but
+whether it settles into growth by the factor 2 every r steps. The Theorem treats
+the shift r = 2 only. It shows that g_{k+2}(n) = 2 g_k(n) holds from step k on
+exactly when g_k(n) solves phi(m) + phi(m + phi(m)) = m (Section 2.1), and
+confines every solution to the two branches; with the solutions of Sections 2.2
+and 2.10 this identifies the solutions whose odd part lies in {1, 3, 5, 7, 35,
+47}. Whether the second branch has a member, which n reach a solution, and every
+other shift r are left open. If the equation of the related question on p. 1 had
+only its four known solutions, the second branch would be empty; the paper
+proves nothing about that question. Nothing in it concerns the 3x+1 map or maps
+affine on residue classes. The source is context, not a consumed result. No lead
+consumes it.

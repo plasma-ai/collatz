@@ -44,10 +44,3 @@ the page image. The proof was not read.
 The title of Section 2 (p. 69) announces the reduction of Theorems 1 and 2 to
 Theorem 3; the proof of Theorem 3 itself occupies the later sections of the
 paper and was not read here.
-
-## Bears on
-
-No Erdős problem directly; it is the zero estimate behind
-[[nesterenko_1996_modular_functions_transcendence_questions/theorem_1|Theorem 1]],
-which bears on [[../wiki/problems/irrationality/E0250/_index|#250]] through
-[[nesterenko_1996_modular_functions_transcendence_questions/corollary_2|Corollary 2]].

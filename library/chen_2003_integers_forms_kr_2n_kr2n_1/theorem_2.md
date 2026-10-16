@@ -80,10 +80,8 @@ recorded above. The finite verification in Lemma 3 was not rerun.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]: part (ii)
-  asserts, for each odd $r$ with $3\nmid r$, infinitely many odd $k$ for
-  which $k^{2r}$ is a Sierpinski number in the problem's sense ($k^{2r}+1$ is
-  even and larger than $2$ for $k\ge3$). The printed argument for part (ii)
-  does not, as written, supply a covering set, as noted above. The theorem
-  produces no Sierpinski number without a finite covering set and does not
-  decide the problem.
+Context only: the proof of part (i) picks primitive prime divisors of
+$2^{m_i}-1$, primes of the kind that
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]] obtains from
+Zsigmondy's theorem along rays, as the
+[[chen_2003_integers_forms_kr_2n_kr2n_1/_index|source card]] explains.

@@ -63,15 +63,3 @@ that group, and the discreteness of its projection to $V_0^\perp$ (p. 7).
 ## Dependencies
 
 The structure of closed subgroups of $\mathbb R^N$ recalled in §2.4 (pp. 6-7).
-
-## Bears on
-
-- [[../wiki/problems/discrete_geometry/E0188/_index|Problem 188]]: the paper
-  does not mention the problem. In a coloring as the problem asks, the red
-  points have no two at distance $1$ and include a point of every
-  $K_*$-term progression with unit step (an observation of this page): an
-  exact condition on equally spaced points, where a dense forest need only
-  come within $\varepsilon$ of every long segment. Uniform discreteness, the
-  subject of this proposition, neither implies nor follows from having no two
-  points at distance $1$. This result gives no coloring and no bound on
-  $K_*$.

@@ -1,14 +1,19 @@
 ---
 name: erdos_1978_new_results_probabilistic_group_theory
+title: "Erdős–Hall (1978): Some new results in probabilistic group theory"
 desc: |
   Gives a Poisson law for the number of group elements with a prescribed count
-  of subset-sum representations from random generators.
+  of subset-sum representations from random generators, and covering
+  thresholds for cyclic groups and (Z_2)^t; context for the random-sum
+  equidistribution behind the Collatz stochastic models.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T18:25:18Z
 ---
 
-# erdos_1978_new_results_probabilistic_group_theory
+# Erdős–Hall (1978): Some new results in probabilistic group theory
 
 [[_index|..]]
 
@@ -79,16 +84,6 @@ images of the print; their pages record the depth of each.
 
 Source: <https://users.renyi.hu/~p_erdos/1978-45.pdf>.
 
-**Bears on.** [[../wiki/problems/group_theory/E0543/_index|#543]]: Problem
-543 asks whether the least k for which a uniformly random k-element subset
-of an abelian group of order N covers the group by subset sums with
-probability at least 1/2 is at most log_2 N + o(log log N). In the paper's
-model of independent choices with repetition, Theorem 2 says that for
-cyclic groups of order n, k < log_2 n + log_2 log log n + log_2 b leaves
-some element unrepresented with probability tending to 1, and Theorem 3
-says that for (Z_2)^t, k = log_2 n + omega(1) covers with probability
-tending to 1. Neither decides the o(log log N) question.
-
 **Results.**
 
 - [[erdos_1978_new_results_probabilistic_group_theory/theorem_1|Theorem 1]]
@@ -107,3 +102,25 @@ tending to 1. Neither decides the o(log log N) question.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. Among the probabilistic
+approaches to the 3x+1 problem collected on
+[[collatz_stochastic_models|the stochastic-models shelf]],
+[[tao_2019_almost_all_orbits/_index|Tao (2019)]]
+rests on a random sum whose distribution in a finite group is close to
+uniform: the Syracuse random variable, a sum of n terms, powers of 3 times
+inverse powers of 2 with independent geometric exponents, reduced modulo 3^n,
+whose fine-scale equidistribution drives the almost-bounded-values theorem.
+This paper treats a different random sum, the subset sums of k independent
+uniform elements of an abelian group of order n: Theorem 1 gives, for groups
+with o(n) elements of each fixed order, the Poisson law for the number of
+elements with exactly r representations at k = log_2 n + O(1), and Theorems 2
+and 3 show that the number of random elements needed to represent every
+element depends on the group's structure.
+It is context for how near to uniform random subset sums come at that
+threshold, and its moment method (the moments of the sum over g of R(g)^m
+through a character-sum formula) is a possible technique; it treats neither
+weighted sums nor geometric exponents nor the 3-adic setting, and no Collatz
+model consumes it. No claim or lead cites the source.

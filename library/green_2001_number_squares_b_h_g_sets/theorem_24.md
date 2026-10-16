@@ -70,13 +70,7 @@ of the same paper.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0158/_index|Problem 158]]: the problem's
-  sets are the infinite $B_2[2]$ sets in this paper's sense, and any such
-  $A$ has $|A\cap\{1,\ldots,N\}|\le A(2,2,N)$, so
-  $\limsup_N|A\cap\{1,\ldots,N\}|/N^{1/2}\le\frac12\sqrt{21}$. The theorem
-  concerns finite sets in an interval; it bounds the upper limit and says
-  nothing about the lower limit the problem asks about.
-- [[../wiki/problems/additive_bases/E0863/_index|Problem 863]]: where the
-  constant $c_r$ of the problem exists, $c_r\le\alpha(2,r)\le\sqrt{7r/2-7/4}$.
-  The theorem says nothing about the difference sets and their constant
-  $c_r'$, or about the comparison the problem asks for.
+Context only, as the
+[[green_2001_number_squares_b_h_g_sets/_index|source card]] states: the
+additive-energy lane of
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/_index|the order-carrier omission route]].

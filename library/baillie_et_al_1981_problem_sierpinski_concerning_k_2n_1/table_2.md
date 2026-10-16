@@ -75,10 +75,3 @@ was certified.
 ## Dependencies
 
 None within the paper.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]: the paper
-  does not mention the problem. Each $k$ here has a prime $k\cdot2^n+1$, so
-  none is a Sierpiński number; the table shows only that the first prime can
-  come late, here after more than $3000$ composite terms.

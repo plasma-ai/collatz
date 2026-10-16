@@ -70,6 +70,8 @@ Hypothesis 8.10 (unproved), Theorem 8.7 and Proposition 8.9.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0414/_index|Problem 414]]: a
-  conditional average bound for the static frontier of the problem's orbits.
-  It rests on an unproved hypothesis and makes no progress on the problem.
+- [[../wiki/theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]]:
+  an analogue only, for the graph joining each n to its Collatz image; the
+  source card states the tie. For $T$ it is a conditional average bound for the
+  static frontier of the orbits. It rests on an unproved hypothesis and makes no
+  progress on the coalescence question.

@@ -49,7 +49,3 @@ $n=2N-1$, so $D_N$ is not divisible by $2N-1$ and is nonzero.
 ## Dependencies
 
 Proposition 3.2 and Lemma 2.3 of the same paper.
-
-## Bears on
-
-No erdosproblems.com problem directly.

@@ -48,8 +48,3 @@ basis change, coefficient symmetry, norm-one property and primitivity, is
 given in
 [[ailon_2004_torsion_points_curves_common_divisors/theorem_2|Theorem 2]].
 No assertion about all higher-conductor cyclotomic fields is made here.
-
-**Bears on.** A matrix analog of the coprimality theme in
-[[../wiki/problems/integer_sequences/E0820/_index|Problem 820]] and
-[[../wiki/problems/integer_sequences/E0770/_index|Problem 770]], not a solution of those
-integer power questions.

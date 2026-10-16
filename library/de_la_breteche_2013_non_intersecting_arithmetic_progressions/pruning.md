@@ -82,6 +82,9 @@ allowed in an intersecting-support argument. This page proves the
 same-paper reduction once; later arguments may import these five
 properties and their uniform loss without repeating the proof.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]], as an
-input to the original upper bound. This is a counting lemma, not a
-current-status claim or a formal verification.
+**Bears on.** Context only for
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]],
+as the
+[[de_la_breteche_2013_non_intersecting_arithmetic_progressions/_index|source card]]
+records. This is a counting lemma, not a current-status claim or a formal
+verification.

@@ -75,10 +75,6 @@ describes their design (pp. 9--18) but does not give them.
 
 ## Bears on
 
-- [[../wiki/problems/set_systems/E0723/_index|Problem 723]]: the problem asks
-  whether every finite projective plane has prime-power order. The reported
-  result excludes order $10$, which is not a prime power, is
-  $\equiv2\pmod4$, and is the sum of two squares $1^2+3^2$, so
-  [[lam_1997_search_finite_projective_plane_order_10/theorem_3|Theorem 3]]
-  does not exclude it. It decides only the order $10$ and does not settle
-  the problem; the article reports the result and does not prove it.
+- [[barina_2025_improved_verification_limit/_index|Barina's verification below 2^71]]:
+  context for the standing of a large computer search, not a consumed
+  result, as the source card says.

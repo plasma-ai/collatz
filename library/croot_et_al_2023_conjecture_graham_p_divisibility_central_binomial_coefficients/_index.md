@@ -1,17 +1,20 @@
 ---
 name: croot_et_al_2023_conjecture_graham_p_divisibility_central_binomial_coefficients
-title: "Croot et al.: On a conjecture of Graham on the p-divisibility of central binomial coefficients"
+title: "Croot, Mousavi and Schmidt (2023): On a conjecture of Graham on the p-divisibility of central binomial coefficients"
 desc: |
-  Proves that for any fixed sufficiently large distinct primes infinitely many
-  central binomial coefficients have small valuation at each of them, a
-  low-multiplicity weakening of Graham's coprime-to-105 question (Problem 376),
-  and records how far the method reaches toward Problem 699.
+  For fixed distinct primes above a threshold, infinitely many n have every
+  valuation of binom(2n,n) at most eps log n / log p (Theorem 1), built from a
+  density theorem that puts small digits in several odd prime bases at once
+  into windows of shifted multiples s 2^n (Theorem 2). By Kummer a multi-base
+  digit problem: context for the base-2/base-3 digit lines (Stewart 1980).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-22T17:32:03Z
 updated: 2026-10-08T17:04:21Z
 ---
 
-# Croot et al.: On a conjecture of Graham on the p-divisibility of central binomial coefficients
+# Croot, Mousavi and Schmidt (2023): On a conjecture of Graham on the p-divisibility of central binomial coefficients
 
 [[_index|..]]
 
@@ -39,21 +42,6 @@ Ernie Croot, Hamed Mousavi, Maxie Schmidt, "On a conjecture of Graham on the
 p-divisibility of central binomial coefficients," arXiv:2201.11274 (2022);
 published in Mathematika 70 (2024), no. 3, e12249, doi:10.1112/mtk.12249. The
 labels, sections and equation numbers cited here are those of arXiv v2.
-
-**Bears on.**
-
-- [[../wiki/problems/factorials_binomials/E0376/_index|Problem 376]]: the
-  problem is Graham's question whether infinitely many $\binom{2n}{n}$ are
-  coprime to $105$, which the paper's §1 discusses. Theorem 1 bounds
-  $\nu_{p_i}\binom{2n}{n}$ by $\varepsilon\log n/\log p_i$ for infinitely many
-  $n$, only for primes at least $c_0(r,\varepsilon)$; it does not give
-  coprimality and says nothing about $3$, $5$ and $7$, so the problem is not
-  answered.
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: Theorem
-  1 bounds valuations of the single coefficient $\binom{2m}{m}$, the case
-  $n=2m$, $j=m$ of the problem's $\binom nj$, and says nothing about
-  $\binom ni$ or about a common prime factor; it neither proves nor refutes
-  any case of the problem (see Relation to E699 below).
 
 **Results.**
 
@@ -159,45 +147,35 @@ quantitatively by a factor involving the spacing to the power $r-1$. Finally,
 resulting triple sumsets into the cylinders $U_j(H)$, while Proposition 1 shows
 that the exceptional integers have cardinality $o(N)$.
 
-## Relation to E699
-
-Write the ambient integer in E699 as $N$, with $1\le i<j\le N/2$, to distinguish
-it from the paper’s variable $n$. Kummer’s theorem translates E699 exactly as
-
-$$
-p\mid\binom Nk\quad\Longleftrightarrow\quad\text{the base-$p$ addition }k+(N-k)\text{ has a carry}.
-$$
-
-Hence E699 asks whether, for every eligible $(N,i,j)$, some prime $p\ge i$
-produces at least one carry in both additions $i+(N-i)$ and $j+(N-j)$.
-
-The paper reaches only the boundary specialization $N=2m$, $j=m$, for which
-$\binom Nj=\binom{2m}{m}$. Theorem 1 then says that, for any fixed sufficiently
-large primes $q_1,\dots,q_r$, infinitely many $m$ satisfy
-
-$$
-\nu_{q_a}\binom{N}{j}=\nu_{q_a}\binom{2m}{m}
- \le \frac{\varepsilon\log m}{\log q_a}.
-$$
-
-It says nothing about $\nu_{q_a}\binom{2m}{i}$, so it does not produce or
-exclude a common divisor. Moreover, a positive upper bound on a valuation does
-not imply nondivisibility, the primes are fixed in advance and must exceed a
-threshold depending on $(r,\varepsilon)$, and no control is obtained over all
-primes $p\ge i$. Even Graham’s stronger-looking exact avoidance problem for the
-fixed set $\{3,5,7\}$ remains unresolved here.
-
-The potentially reusable component for E699 is methodological. Theorem 2,
-especially its allowance of arbitrary offsets $\beta_j(n)$ in (3), provides a
-block-construction mechanism for imposing simultaneous digit restrictions in
-several fixed bases; Proposition 2 and Lemma 1 provide the Fourier-analytic
-covering and anti-concentration needed when logarithmic frequencies satisfy
-rational relations. Such machinery could enter an attempted construction of
-exceptional rows if both carry patterns $i+(N-i)$ and $j+(N-j)$ could be encoded
-by compatible affine digit-window conditions. The paper does not supply that
-encoding. Consequently it neither proves E699 nor gives a counterexample, and
-its direct relevance is limited to controlling multiplicities in the single
-central coefficient when one E699 index equals $N/2$.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** By Kummer's theorem the paper's subject is a multi-base digit
+problem: integers whose digits are mostly small in several prime bases at
+once. The corpus meets the base-2/base-3 form of that question from the other
+side. [[stewart_1980_two_bases/_index|Stewart (1980)]] is the effective
+two-base rigidity theorem it reads, a large integer cannot have few nonzero
+digits in both of two multiplicatively independent bases, and
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/stewart_two_base_engine/_index|L568's stewart_two_base_engine lead]]
+names carrying that repulsion to the ledgers of one rational at the conductor
+as its open bridge;
+[[lagarias_2009_ternary_expansions_powers_2/_index|Lagarias (2009)]] bounds
+how often doubling yields a ternary expansion without the digit 2. Croot,
+Mousavi and Schmidt construct rather than repel.
+[[croot_et_al_2023_conjecture_graham_p_divisibility_central_binomial_coefficients/theorem_2|Theorem 2]]
+gives, for almost all $n$, a bounded multiplier $s$ for which a window of $H$
+base-$p_j$ digits of a shifted $s\cdot2^n$ has every digit at most $p_j/3$, in
+all the bases at once, for any distinct odd primes; it handles possible
+rational relations among the logarithmic frequencies by Fourier-analytic
+covering (Proposition 2) and the anti-concentration of Lemma 1, not by
+assuming independence. At $r=1$ and $p_1=3$ the digit bound is $1$, so the
+window avoids the ternary digit $2$, as in Lagarias's count, though for a
+shifted multiple $s\cdot2^n$ and not for $2^n$ itself. That block construction
+is a possible technique for building integers with prescribed digit windows in
+several bases. The paper proves no digit rigidity, never uses $2$ as a digit
+base (its powers of $2$ are construction blocks), and Theorem 1 needs every
+prime above an unstated threshold, so it says nothing about the prime $3$.
+Context, not a consumed result: no lead or claim consumes it, and no verdict
+changes.

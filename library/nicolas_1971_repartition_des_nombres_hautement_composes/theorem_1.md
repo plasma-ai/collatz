@@ -82,8 +82,7 @@ doi:10.4153/cjm-1971-012-6; the edition read is named on the
 
 ## Bears on
 
-No Erdős problem directly. The theorem is the input to
-[[nicolas_1971_repartition_des_nombres_hautement_composes/theorem_2|Théorème 2]]
-and
-[[nicolas_1971_repartition_des_nombres_hautement_composes/theorem_3|Théorème 3]],
-through which it reaches Problem 381.
+- [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]:
+  context only, a worked use of an effective irrationality measure for
+  $\theta=\log_2 3-1$ in a counting argument, as the
+  [[nicolas_1971_repartition_des_nombres_hautement_composes/_index|source card]] says.

@@ -1,15 +1,19 @@
 ---
 name: ford_1957_maximal_network_flows_hitchcock
-title: "Maximal Network Flows and the Hitchcock Problem"
-desc: >
-  Ford–Fulkerson (1957): constructive integral flow and cut duality,
-  network reductions and the complete transportation algorithm.
+title: "Ford–Fulkerson (1957): A simple algorithm for finding maximal network flows and an application to the Hitchcock problem"
+desc: |
+  A labeling algorithm that, for integer capacities, ends after finitely
+  many steps with an integral maximum flow and a cut of equal capacity, with
+  network reductions and the Hitchcock transportation algorithm. The
+  computational side of the flow-cut duality behind a closed DIV/CARRY lead.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-05T16:37:38Z
-updated: 2026-10-08T18:04:39Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# Maximal Network Flows and the Hitchcock Problem
+# Ford–Fulkerson (1957): A simple algorithm for finding maximal network flows and an application to the Hitchcock problem
 
 [[_index|..]]
 
@@ -46,6 +50,8 @@ updated: 2026-10-08T18:04:39Z
 [[ford_1957_maximal_network_flows_hitchcock/reduced_cost_certificate|reduced_cost_certificate]]: Proves the source's exact optimality certificate by finite sums, without importing a general linear-programming duality theorem.
 
 [[ford_1957_maximal_network_flows_hitchcock/residual_augmentation|residual_augmentation]]: Proves simple predecessor chains, residual invariants and a finite bound on the source's integral augmentation procedure.
+
+[[ford_1957_maximal_network_flows_hitchcock/source_record.json|source_record.json]]: ...
 
 [[ford_1957_maximal_network_flows_hitchcock/transportation_definitions|transportation_definitions]]: Fixes balanced integer transportation data, real feasible matrices and unrestricted dual potentials, including the zero-mass case.
 
@@ -141,11 +147,28 @@ In particular, this is the direct integer-flow input for the
 layered constructions in
 [[ford_1958_network_flow_systems_representatives/_index|Ford–Fulkerson (1958)]].
 Finite termination for arbitrary irrational data, modern
-running-time claims, formal verification and problem-status
-changes are outside this source unit.
-
-**Bears on.** None: the paper concerns maximum network flows and the
-Hitchcock transportation problem, and it mentions no Erdős problem.
+running-time claims and formal verification are outside this
+source unit.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result. The
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_div_carry/_index|DIV/CARRY door's sheaf max-flow/min-cut entry]]
+lets a divergent orbit induce a unit escaping flow on the block complex and
+uses flow-cut duality to make capacity facts local cut data; its finite-LP
+test decided no as posed, since the only binding cut family is the sign-blind
+pigeonhole and a feasible flow with headroom exists, and the entry reopens on a
+band cap of the shape $2^j/j^{2+\varepsilon}$ or on a cut functional whose
+binding certificate distinguishes $3n+1$ from $5n+1$. This paper is the
+computational side of that duality: for a finite directed network with integer
+capacities, or rational ones by scaling, its labeling algorithm ends with an
+integral maximum flow and a cut of equal capacity, so a finite instance comes
+with an exact flow certificate and an exact cut certificate. It could supply
+such certificates for a reopened finite LP posed as a network of this kind; it
+proves no cut bound on the block complex, and the real-capacity primary
+statement is in the
+[[ford_1956_maximal_flow_through_network/_index|1956 paper]]. No claim or lead
+cites the source.

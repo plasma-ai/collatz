@@ -1,11 +1,11 @@
 ---
 name: feng_2026_semi_autonomous_mathematics_discovery_gemini_case/solution_p22
-title: "Solution to Problem 935, second question (pp. 22-23): the powerful part of n(n+1)...(n+l) over n^2 is unbounded"
+title: "Section 4.2 solution, second question (pp. 22-23): the powerful part of n(n+1)...(n+l) over n^2 is unbounded"
 desc: |
   For every l >= 2 the powerful part of n(n+1)...(n+l), divided by n^2, has
   infinite limsup, by Pell solutions n = 8y^2, n+1 = x^2 and Lemma 5 for
-  primes 5 mod 8; the second question of Problem 935, found earlier in the
-  discussion of Problem 367.
+  primes 5 mod 8; the same construction appeared earlier in an online
+  comment on an almost identical question.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -49,16 +49,3 @@ infinitely many such $p$, so $Q_2(n_k+2)\ge p^2$ is unbounded (pp. 22--23).
 ## Dependencies
 
 Dirichlet's theorem on primes in arithmetic progressions.
-
-## Bears on
-
-- [[../wiki/problems/diophantine_problems/E0935/_index|Problem 935]]:
-  answers the second of its three questions affirmatively; the first and
-  third are not addressed (Remark 4.2, p. 21). Remark 4.2 calls the argument
-  well known to experts.
-- [[../wiki/problems/arithmetic_functions/E0367/_index|Problem 367]]:
-  provenance only. Addendum 4.1 (p. 23) records that the question solved is
-  almost identical to one in Problem 367 and that the construction is the
-  same as in van Doorn's comment of 20 November 2025 on that problem's page,
-  and on that basis reclassifies the case as an independent rediscovery. No
-  result about Problem 367 is credited here.

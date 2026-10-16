@@ -59,8 +59,9 @@ the page image of p. 131. Nothing here is independently reviewed.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0243/_index|Problem 243]]: background
-  only. Both examples have $\limsup n_k^2/n_{k+1}=a$, so for $a\ge2$ they
-  fail the problem's hypothesis $a_n/a_{n-1}^2\to1$. They show that
-  condition (i) of Theorem 1 cannot be replaced by finiteness of
-  $\limsup n_k^2/n_{k+1}$.
+No corpus page uses this result. The
+[[erdos_1964_irrationality_certain_ahmes_series/_index|source card]]
+sets the paper's irrationality criteria beside the 2-adic questions of L527's
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/sparse_twist_minimal_fold/_index|sparse-twist minimal-fold lead]]
+and of
+[[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]].

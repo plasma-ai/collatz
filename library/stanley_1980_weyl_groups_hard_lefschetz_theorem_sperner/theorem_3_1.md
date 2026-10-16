@@ -72,9 +72,9 @@ with $W^J$ ([5], [6], [11] of the paper).
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0362/_index|Problem 362]]: the proof of
-  [[stanley_1980_weyl_groups_hard_lefschetz_theorem_sperner/corollary_5_1|Corollary
-  5.1]] (p. 179) applies Theorem 3.1 to $M(\nu)^*\times M(\pi)$ (with
-  Proposition 2.5, or to a reducible Weyl group), and Corollary 5.1 gives the
-  exact maximum number of subsets with a common sum that the problem's first
-  question bounds; Theorem 3.1 itself is a statement about posets.
+- [[../wiki/theory/g0_cycles/L59_unipotent_transfer_matrix_identity/_index|L59]]:
+  remote; the theorem enters only through
+  [[stanley_1980_weyl_groups_hard_lefschetz_theorem_sperner/corollary_5_1|Corollary 5.1]],
+  which the
+  [[stanley_1980_weyl_groups_hard_lefschetz_theorem_sperner/_index|source card]]
+  names as borderline context.

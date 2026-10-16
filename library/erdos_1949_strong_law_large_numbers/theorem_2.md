@@ -71,8 +71,7 @@ Soc. 67 (1949), 51--56; the edition read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E0996/_index|Problem 996]]: Theorem 2 proves
-  the problem's conclusion, for $f$ normalized as in the paper, under the
-  tail condition (4), a power of $\log\log n$ with exponent above $2$ in mean
-  square. The problem asks about a power of $\log\log\log n$, so Theorem 2
-  does not decide it.
+- [[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]:
+  context only; the
+  [[erdos_1949_strong_law_large_numbers/_index|source card]] states the tie
+  and its limits.

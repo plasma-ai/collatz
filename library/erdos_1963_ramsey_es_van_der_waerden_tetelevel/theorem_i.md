@@ -98,8 +98,7 @@ complete subgraph (p. 30).
 
 ## Bears on
 
-No Erdős problem in this corpus consumes Theorem I. Its quantity is the
+Nothing in the corpus consumes Theorem I. Its quantity is the
 proportional, fixed-$\varepsilon$ counterpart of the absolute imbalance
 $H(n)$ of
-[[erdos_1963_ramsey_es_van_der_waerden_tetelevel/theorem_ii|Theorem II]],
-which bears on Problem 1028.
+[[erdos_1963_ramsey_es_van_der_waerden_tetelevel/theorem_ii|Theorem II]].

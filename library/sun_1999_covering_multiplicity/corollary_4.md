@@ -52,8 +52,7 @@ $r/n_t=(\alpha_t+r)/n_t-\alpha_t/n_t$ finishes the proof.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E1189/_index|Problem 1189]]: any
-  covering choice of residues on an irreducible covering set is a minimal
-  1-cover, so the corollary applies to it with $m=1$. It constrains the
-  moduli of such a set but does not count irreducible covering sets, and
-  the paper does not discuss them.
+Context for
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's non-lift congruence-cover route]],
+not a consumed result, as the
+[[sun_1999_covering_multiplicity/_index|source card]] says.

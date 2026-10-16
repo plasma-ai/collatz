@@ -57,12 +57,6 @@ read on pp. 1--2; the check above was computed for this page.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0411/_index|Problem 411]]: a member
-  of branch (2) of the Theorem for the shift $r=2$ needs a solution
-  $n=6m+5$ of this equation with $8m+7$ prime and at least $10^{10}$. If the
-  four known solutions were the only ones, branch (2) would be empty, and the
-  Theorem would confine every solution of $\phi(m)+\phi(m+\phi(m))=m$ to odd
-  parts in $\{1,3,5,7,35,47\}$. Infinitely many solutions would not by
-  themselves give a member of branch (2), which also needs the primality of
-  $8m+7$. The question is open in the paper, and neither answer would say
-  which $n$ reach a solution or anything about other shifts.
+No corpus page consumes this result; the card's Bears on section gives its
+context beside [[../wiki/problems/collatz/collatz_conjecture/_index|the Collatz
+conjecture]].

@@ -143,7 +143,6 @@ after enlarging the unspecified absolute constant $c$.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0002/_index|Problem 2]]. At $s=1$ the theorem bounds the
-  least modulus of every covering system with distinct moduli by an
-  unspecified absolute constant; it is not a new explicit improvement on the
-  density paper's bound.
+- [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|The non-lift congruence-cover route of L568]]:
+  a possible technique source for cover designs that mix moduli, not a
+  consumed result, as the source card says.

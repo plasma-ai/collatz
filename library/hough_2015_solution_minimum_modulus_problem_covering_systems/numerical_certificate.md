@@ -168,5 +168,3 @@ The infinite prime bands are proved analytically in Lemma 7 relative
 to the exact Rosser–Schoenfeld input. The numerical checker pins the
 precise parameters; it does not read the paper and does not purport to
 verify the entire article by execution.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

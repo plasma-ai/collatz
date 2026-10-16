@@ -64,6 +64,9 @@ reviewed.
 
 ## Bears on
 
-No Erdős problem directly. It is the two-logarithm input to the proof of
+Technique context for
+[[../wiki/theory/g0_cycles/_index|the cycle chapter (G0)]], as the
+[[ramachandra_1976_grimm_s_problem_relating_factorisation_block/_index|source card]]
+says. It is the two-logarithm input to the proof of
 [[ramachandra_1976_grimm_s_problem_relating_factorisation_block/theorem_2|Theorem 2]]
 (p. 196).

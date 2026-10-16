@@ -60,5 +60,3 @@ sum. For $r\ge N+1$, the convention gives $S(N,r)=2^N$.
 This truncation and the empty-parameter cases are explicit elementary
 extensions of the source's phrase “the $r$ largest binomial coefficients”
 (Theorems 4 and 5, pp. 899–900).
-
-**Bears on.** [[../wiki/problems/analysis/E0498/_index|Problem 498]].

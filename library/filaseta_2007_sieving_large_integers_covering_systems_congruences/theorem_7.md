@@ -59,7 +59,3 @@ largest elements of $S$ and their greatest common divisor.
 
 Lemma 5.1, stated on
 [[filaseta_2007_sieving_large_integers_covering_systems_congruences/theorem_6|the Theorem 6 page]].
-
-## Bears on
-
-No problem page cites it.

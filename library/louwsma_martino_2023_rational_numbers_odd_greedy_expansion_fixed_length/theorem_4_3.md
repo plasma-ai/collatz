@@ -61,8 +61,10 @@ named on the
 
 ## Bears on
 
-- [[../wiki/problems/unit_fractions/E0282/_index|Problem 282]]: the bounds
-  control how far the families of
+- [[../wiki/problems/collatz/collatz_conjecture/_index|The Collatz conjecture]]:
+  an analogue only, as the
+  [[louwsma_martino_2023_rational_numbers_odd_greedy_expansion_fixed_length/_index|source card]]
+  explains; the result concerns the reduction of sums of odd unit fractions,
+  not termination: the bounds control how far the families of
   [[louwsma_martino_2023_rational_numbers_odd_greedy_expansion_fixed_length/theorem_3_2|Theorem 3.2]]
-  reduce, so which reduced fractions they contain; they say nothing on
-  termination.
+  reduce.

@@ -1,15 +1,20 @@
 ---
 name: sander_1992_prime_power_divisors_binomial_coefficients
+title: "Sander (1992): Prime power divisors of binomial coefficients"
 desc: |
-  Shows that binomial coefficients with argument near the middle are divisible
-  by the a-th power of some large prime, answering questions of Erdős and
-  Graham.
+  Every binomial coefficient C(m, k) with m large and k near m/2 has p^a
+  dividing it for a prime p > (1/2) m^(1/(a+1)), proved from an
+  exponential-sum bound over primes and the count of primes p with
+  prescribed fractional parts {x/p^j} it yields. Context, at one remove, for
+  the library's fractional-part and exponential-sum methods.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T18:17:13Z
 ---
 
-# sander_1992_prime_power_divisors_binomial_coefficients
+# Sander (1992): Prime power divisors of binomial coefficients
 
 [[_index|..]]
 
@@ -51,19 +56,12 @@ formula for the number of primes p <= P with {x/p^j} < sigma_j for
 the exponential sum with parameters r, real h_i and positive integers j_i, and
 the paper announces a sequel applying these estimates to Sárközy's method to
 obtain upper and lower bounds for the highest a-th power dividing binomial
-coefficients. For Problem 175
-it gives, for all sufficiently large n only, a new proof that C(2n, n) is not
-squarefree (Sárközy's 1985 result), strengthened to divisibility by p^a for a
-prime p > (1/2) (2n)^{1/(a+1)}; it does not reach every n >= 5.
+coefficients. It gives, for all sufficiently large n only, a new proof that
+C(2n, n) is not squarefree (Sárközy's 1985 result), strengthened to
+divisibility by p^a for a prime p > (1/2) (2n)^{1/(a+1)}; it does not reach
+every n >= 5.
 
 Source: <https://repo.uni-hannover.de/handle/123456789/3179>.
-
-**Bears on.** [[../wiki/problems/factorials_binomials/E0175/_index|#175]]:
-Theorem 1 (p. 1) with a = 2, m = 2n and k = n gives, for every sufficiently
-large n, a prime p > (1/2) (2n)^{1/3} with p^2 dividing C(2n, n), so C(2n, n)
-is not squarefree for all large n; the paper gives no explicit threshold and
-does not reach every n >= 5
-([[sander_1992_prime_power_divisors_binomial_coefficients/theorem_1|theorem_1]]).
 
 **Results.** Page numbers are those of the journal print.
 
@@ -89,3 +87,24 @@ proofs were read for their structure only.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, at one remove, not a consumed
+result.
+[[sander_1992_prime_power_divisors_binomial_coefficients/theorem_3|Theorem 3]]
+turns the bound of
+[[sander_1992_prime_power_divisors_binomial_coefficients/theorem_2|Theorem 2]]
+for exponential sums over primes into a count, with error term, of the primes
+p <= P whose fractional parts {x/p^j}, 1 <= j <= J, all lie below prescribed
+levels, by Vinogradov's smoothing functions: a passage from exponential-sum
+bounds to the distribution of fractional parts in boxes. The
+library's own fractional-part and exponential-sum questions are of another
+kind.
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+asks about the fractional parts of x (3/2)^n along the powers of one ratio, and
+[[number_theory_exponential_sums|the exponential-sums shelf]] collects sums
+over small multiplicative subgroups of residue rings. Sander's sums run over
+primes with the real phase x(h_1/p^{j_1} + ... + h_r/p^{j_r}); the paper says
+nothing about exponential sequences, residue rings or the Collatz problem, and
+no lead or claim consumes it.

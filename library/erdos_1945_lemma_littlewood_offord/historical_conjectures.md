@@ -65,10 +65,3 @@ conjecture is used as an input to Theorems 1–5. The
 and
 [[erdos_1945_lemma_littlewood_offord/theorem_2|complex order bound]]
 are proved separately.
-
-**Bears on.** [[../wiki/problems/analysis/E0498/_index|Problem 498]]: the problem is
-the planar case of the Hilbert-space conjecture. Its problem page records
-the later literature separately.
-[[../wiki/problems/analysis/E0395/_index|Problem 395]] for conjecture (1),
-which it poses with radius $\sqrt2$ in place of one; its page records the
-later counterexamples at radius one for even $N$.

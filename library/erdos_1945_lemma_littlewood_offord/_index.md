@@ -1,14 +1,20 @@
 ---
 name: erdos_1945_lemma_littlewood_offord
+title: "Erdős (1945): On a lemma of Littlewood and Offord"
 desc: |
-  Proves sharp real signed-sum bounds, the complex projection estimate,
-  and distinct shadow and Menger proofs of central-level family bounds.
+  Erdős (1945): at most binom(N, floor(N/2)) of the 2^N signed sums of N real
+  inputs of absolute value at least one lie in an open interval of length two,
+  with sharp bounds for longer intervals and an order bound for complex inputs.
+  Context, as an anticoncentration technique, for the Syracuse random
+  variables of the corpus's density and stochastic-model work.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T14:49:55Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# erdos_1945_lemma_littlewood_offord
+# Erdős (1945): On a lemma of Littlewood and Offord
 
 [[_index|..]]
 
@@ -32,6 +38,8 @@ path-packing step by a finite integral-flow construction.
 
 [[erdos_1945_lemma_littlewood_offord/notation|notation]]: Fixes assignment multiplicity, interval endpoints and the central-rank
 conventions used in the five theorems.
+
+[[erdos_1945_lemma_littlewood_offord/source_record.json|source_record.json]]: ...
 
 [[erdos_1945_lemma_littlewood_offord/theorem_1|theorem_1]]: Bounds signed real sums in an open interval of length two by the
 central binomial coefficient, with exact attainment.
@@ -57,8 +65,8 @@ record read 2026-10-07 (UTC); the page heads show only "1945" and
 "December"). The article records receipt on 28 March 1945. The copy read for
 this card is the five-page published scan from the
 [Rényi archive](https://users.renyi.hu/~p_erdos/1945-04.pdf).
-The [source record](source_record.json) identifies the exact artifact and
-distinguishes the 1945 publication from its 2004 digital scan metadata.
+The archive file's digital metadata, dated 2004, is that of the scan, not of
+the 1945 publication.
 MathSciNet (MR0014608) and zbMATH (Zbl 0063.01270), read 2026-10-07, give
 the same journal, volume, year, pages and DOI. No notice is printed on
 pp. 898–902, and the publisher's article page could not be read on 2026-10-02
@@ -158,16 +166,31 @@ uses a different symmetric-chain and two-color method. It is not used
 to replace either original combinatorial proof. This source unit makes
 no formal verification or optimized complex-constant claim.
 
-**Bears on.**
-
-- [[../wiki/problems/analysis/E0498/_index|Problem 498]]: the problem asks
-  for the bound $B_N$ for complex inputs in an open unit disk, the planar
-  case of the Hilbert-space conjecture on pp. 898–899. Theorem 1 proves it
-  for real inputs; Theorem 2 gives only the order $r2^N/\sqrt N$ for
-  complex inputs.
-- [[../wiki/problems/analysis/E0395/_index|Problem 395]]: the problem is
-  conjecture (1) of p. 902 with radius $\sqrt2$ in place of one. The paper
-  states that conjecture and proves nothing toward it.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, as a possible technique. Tao's density argument,
+carded at [[tao_2019_almost_all_orbits/_index|Tao (2019)]], rests on showing
+that the Syracuse random variables, the offsets of $n$ affine steps with
+independent geometric exponents reduced modulo $3^n$, do not concentrate at
+fine scales;
+[[tao_2019_almost_all_orbits/proposition_1_17|its Proposition 1.17]] gives the
+decay of their characteristic functions. The stochastic models carded at
+[[kontorovich_lagarias_2009_stochastic_models/_index|Kontorovich and Lagarias (2009)]]
+treat trajectories as biased random walks, and in the
+[[../wiki/theory/g2_divergence/_index|divergence area]]
+[[../wiki/theory/g2_divergence/b2/L433_tao_grade_axioms/_index|L433]] takes as
+an axiom the joint equidistribution of parity itineraries and 3-adic residues
+that Tao-style arguments consume. This paper supplies the classical
+anticoncentration (small-ball) bounds for signed sums:
+[[erdos_1945_lemma_littlewood_offord/theorem_1|Theorem 1]] puts at most $B_N$
+of the $2^N$ sign assignments of $N$ real inputs of absolute value at least
+one in an open interval of length two, and
+[[erdos_1945_lemma_littlewood_offord/theorem_2|Theorem 2]] gives the order
+$r2^N/\sqrt N$ in a disk of radius $r$ for complex inputs. The bounds concern
+independent signs and real or complex inputs; they say nothing about
+geometric exponents, about sums reduced modulo $3^n$ or about Collatz orbits,
+so a use would need a modular or weighted analogue that the paper does not
+prove. No lead or claim consumes it, and no verdict changes.

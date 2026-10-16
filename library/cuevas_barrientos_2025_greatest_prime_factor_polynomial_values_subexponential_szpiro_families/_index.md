@@ -1,16 +1,20 @@
 ---
 name: cuevas_barrientos_2025_greatest_prime_factor_polynomial_values_subexponential_szpiro_families
-title: On the Greatest Prime Factor of Polynomial Values and Subexponential Szpiro in Families
+title: "Cuevas Barrientos–Pasten (2025): On the Greatest Prime Factor of Polynomial Values and Subexponential Szpiro in Families"
 desc: |
-  Gives a subexponential Szpiro bound for one-parameter elliptic families
-  and pointwise radical and greatest-prime-factor bounds for specified
-  quadratic and cubic polynomial values.
+  Unconditional bounds in the direction of Szpiro's conjecture: the Faltings
+  height of the fibres of a one-parameter elliptic family is subexponential
+  in the conductor, and for specified quadratic and cubic f the radical of
+  f(n) is at least exp(kappa (log log n)^2/log log log n). Context in the abc
+  direction for the cycle question (G0).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-07T13:38:09Z
 updated: 2026-10-08T14:33:26Z
 ---
 
-# On the Greatest Prime Factor of Polynomial Values and Subexponential Szpiro in Families
+# Cuevas Barrientos–Pasten (2025): On the Greatest Prime Factor of Polynomial Values and Subexponential Szpiro in Families
 
 [[_index|..]]
 
@@ -78,12 +82,6 @@ preprint. The arXiv record names arXiv's non-exclusive distribution license
   Section 5 (pp. 7--8) proves Theorem 1.3 by elliptic families whose
   discriminants are fixed multiples of $f(n)$.
 
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0976/_index|#976]]: Theorem 1.3 bounds $P(f(n))$ for each large individual
-value. For an irreducible $f$ in its families, $f(n)$ divides the product
-$\prod_{m\le n}f(m)$, so $F_f(n)\ge P(f(n))\gg_f(\log_2^*n)^2/\log_3^*n$
-(a filing derivation), far below either power scale the problem asks
-about; the theorem covers no other polynomials.
-
 **Living verification.** Needs review. The arXiv v3 PDF identified above
 was read on pp. 1--9. The statement comparison covers the identity, date
 labels and notation (pp. 1--2), Theorems 1.1, 1.3 and 1.4 and
@@ -98,3 +96,26 @@ Source: <https://arxiv.org/abs/2504.15971v3>.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context in the abc direction, not a consumed result. The
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider/_index|abc_strip_collapse_rider lead]]
+reads a cycle cell's equation 3^K + Delta = 2^A as an abc triple: abc at a
+fixed quality would give Delta >= c_eta (2^A)^(1-eta) and collapse the
+cycle-cell strip, but with no explicit c_eta, and the lead's published anchor
+is [[rozier_2023_abc/_index|Rozier (2023)]], an abc-conditional lower bound
+for one restricted family of parity words. This paper proves unconditional
+bounds of Szpiro and radical type, far weaker than the conjectures: a
+subexponential Szpiro bound in one-parameter elliptic families
+([[cuevas_barrientos_2025_greatest_prime_factor_polynomial_values_subexponential_szpiro_families/theorem_1_1|Theorem 1.1]],
+[[cuevas_barrientos_2025_greatest_prime_factor_polynomial_values_subexponential_szpiro_families/corollary_1_2|Corollary 1.2]])
+and lower bounds for the radical and the greatest prime factor of specified
+quadratic and cubic polynomial values
+([[cuevas_barrientos_2025_greatest_prime_factor_polynomial_values_subexponential_szpiro_families/theorem_1_3|Theorem 1.3]]),
+through a radical criterion proved with linear forms in logarithms
+([[cuevas_barrientos_2025_greatest_prime_factor_polynomial_values_subexponential_szpiro_families/theorem_1_4|Theorem 1.4]]).
+Its families are values of a polynomial at one integer variable, and it says
+nothing about the radical of 2^A - 3^K, so no statement transfers to the
+lead; it records how far unconditional methods reach in the direction the
+lead would need.

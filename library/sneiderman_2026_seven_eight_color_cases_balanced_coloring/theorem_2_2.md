@@ -75,9 +75,8 @@ from the Kang–Pikhurko theorem (the paper's [6]).
 
 ## Bears on
 
-- [[../wiki/problems/extremal_graph_theory/E0617/_index|Problem 617]]: a
-  statement about a hypothetical counterexample for any fixed $r\ge6$, used
-  through $T_3$, $T_4$ and $T_5$ in the paper's proofs of the cases $r=7$ and
-  $r=8$
-  ([[sneiderman_2026_seven_eight_color_cases_balanced_coloring/theorem_1_1|Theorem 1.1]]);
-  on its own it settles no case of the problem.
+No page of the corpus uses this result; the
+[[sneiderman_2026_seven_eight_color_cases_balanced_coloring/_index|source card]]
+ties the paper's LRAT-certified finite checks to the SAT-derived Theorem K4
+verdicts of
+[[../wiki/theory/models_computation/L347_automatic_certificate_kills/_index|L347]].

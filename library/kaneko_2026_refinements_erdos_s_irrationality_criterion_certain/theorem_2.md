@@ -68,7 +68,3 @@ This is a checked author statement extraction with a read proof route,
 not a complete reconstructed proof or an independent review.
 For integer bases, $d=1$ removes the auxiliary $y_j$ factors and yields
 [[kaneko_2026_refinements_erdos_s_irrationality_criterion_certain/theorem_3|Theorem 3]].
-
-**Bears on.** [[../wiki/problems/irrationality/E0249/_index|Problem 249]] through
-possible sparse transformations. No admissible transformation of its
-full series has been constructed here.

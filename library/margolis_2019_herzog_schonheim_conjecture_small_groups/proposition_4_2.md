@@ -48,8 +48,13 @@ Lemma 2.2 (after [GS11, Corollary 2.1]).
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: an input to
-  the proofs of [[margolis_2019_herzog_schonheim_conjecture_small_groups/theorem_b|Theorem B]] ($n=3$) and
-  [[margolis_2019_herzog_schonheim_conjecture_small_groups/theorem_a|Theorem A]], where it excludes index sets containing
-  $\{4,6,10\}$ or $\{4,6,14\}$. It is one of the four obstructions the
-  [[../wiki/problems/covering_systems/E0274/claims/2026_08_17_itabe|Itabe claim page]] lists under Depends on.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context only, as the
+  [[margolis_2019_herzog_schonheim_conjecture_small_groups/_index|source card]]
+  says.
+
+The proposition is an input to the proofs of
+[[margolis_2019_herzog_schonheim_conjecture_small_groups/theorem_b|Theorem B]]
+($n=3$) and
+[[margolis_2019_herzog_schonheim_conjecture_small_groups/theorem_a|Theorem A]],
+where it excludes index sets containing $\{4,6,10\}$ or $\{4,6,14\}$.

@@ -75,14 +75,3 @@ Same paper: Lemma 7 (p. 7), an elementary density lemma for finite subset
 sums. Read depth: claims checked (Proposition 8 and footnote 5 read clause
 by clause on the page image of p. 8); proof read for structure; not
 verified.
-
-## Bears on
-
-- [[../wiki/problems/unit_fractions/E0355/_index|Problem 355]]: the
-  sufficient condition through which the paper proves
-  [[doorn_2025_lacunary_sequences_whose_reciprocal_sums_represent/theorem_1|Theorem 1]](a)
-  and (b), the affirmative answer, and also
-  [[doorn_2025_lacunary_sequences_whose_reciprocal_sums_represent/theorem_2|Theorem 2]]
-  and
-  [[doorn_2025_lacunary_sequences_whose_reciprocal_sums_represent/theorem_3|Theorem 3]];
-  it contains no lacunarity hypothesis itself.

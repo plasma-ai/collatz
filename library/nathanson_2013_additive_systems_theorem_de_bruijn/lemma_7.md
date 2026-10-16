@@ -79,6 +79,6 @@ p. 3).
 
 ## Bears on
 
-No Erdős problem directly. Repeated application of the lemma supplies the
-radices $g_1,g_2,\ldots$ in the proof of
+Repeated application of the lemma supplies the radices $g_1,g_2,\ldots$ in the
+proof of
 [[nathanson_2013_additive_systems_theorem_de_bruijn/theorem_3|Theorem 3]].

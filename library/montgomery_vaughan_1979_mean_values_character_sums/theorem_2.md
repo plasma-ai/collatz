@@ -62,6 +62,7 @@ Press, London, 1974), pp. 97-103.
 
 ## Bears on
 
-No Erdős problem in the corpus is linked to this theorem. The proposed
-argument for [[../wiki/problems/number_theory/E0963/_index|Problem 963]] that
-uses this paper draws on Theorem 1 only.
+Context on the
+[[number_theory_exponential_sums|exponential-sums shelf]], as the
+[[montgomery_vaughan_1979_mean_values_character_sums/_index|source card]]
+explains; no corpus page uses this result.

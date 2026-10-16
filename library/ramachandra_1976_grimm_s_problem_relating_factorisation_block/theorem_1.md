@@ -57,9 +57,7 @@ paper prints none. Nothing here is independently reviewed.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0375/_index|Problem 375]]: the
-  problem asks whether, when $n+1,\dots,n+k$ are all composite, there are
-  distinct primes $p_i$ with $p_i\mid n+i$. Such primes would give
-  $\omega((n+1)\dots(n+k))\geq k$; Theorem 1 proves that inequality for
-  $k\leq\exp(c(\log n)^{1/2})$. It does not produce the distinct primes
-  $p_i\mid n+i$, so it settles no case of the problem.
+- [[../wiki/theory/g0_cycles/_index|The cycle chapter (G0)]]: technique
+  context only, an application of linear forms in logarithms, as the
+  [[ramachandra_1976_grimm_s_problem_relating_factorisation_block/_index|source card]]
+  says.

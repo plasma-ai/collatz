@@ -1,14 +1,19 @@
 ---
 name: hoggattjr_1976_reciprocal_series_fibonacci_numbers_subscripts
+title: "Hoggatt–Bicknell (1976): A reciprocal series of Fibonacci numbers with subscripts 2^n k"
 desc: |
-  Evaluates the sum of reciprocals of Fibonacci numbers with subscripts 2^n k
-  in closed form, generalizing the Millin-Good value (7 - sqrt 5)/2.
+  Sums 1/F_{2^n k} over n for every fixed k in closed form in Q(sqrt 5),
+  generalizing the Millin–Good value (7 - sqrt 5)/2 at k = 1: lacunary series
+  over the Fibonacci recurrence with algebraic, irrational values. Context for
+  the value-theory lane of L527's pisot_collar_skeleton route; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T17:47:40Z
 ---
 
-# hoggattjr_1976_reciprocal_series_fibonacci_numbers_subscripts
+# Hoggatt–Bicknell (1976): A reciprocal series of Fibonacci numbers with subscripts 2^n k
 
 [[_index|..]]
 
@@ -51,10 +56,25 @@ footer "Copyright © 2010 The Fibonacci Association. All rights reserved."
 p. 455 and the k = 1 evaluation on p. 454; the derivation was read for
 structure only.
 
-**Bears on.** [[../wiki/problems/irrationality/E0267/_index|#267]] (the
-theorem evaluates the sum over the index sequences 2^j k, of ratio exactly 2,
-in closed form; the paper does not discuss irrationality or other index
-sequences)
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result.
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pisot_collar_skeleton/_index|L527's pisot_collar_skeleton route]]
+aims a value-theory lane at the rays whose run lengths follow a Pisot
+recurrence, through a Mahler-type system under the substitution of the
+recurrence's companion matrix, and names the golden-ratio case as that
+method's classical Hecke–Mahler exemplar. The series summed here is lacunary
+over the Fibonacci recurrence, whose dominant root is the golden ratio, with
+index ratio exactly 2, and the
+[[hoggattjr_1976_reciprocal_series_fibonacci_numbers_subscripts/theorem_p455|closed form]]
+puts its value in Q(sqrt 5): the coefficient of sqrt 5 is -1/2 and the other
+terms are rational, so the value is irrational but algebraic. It is a known
+case in which such a series has an algebraic value, a check on any
+value-theory claim that would make values of this shape transcendental. The
+route's survivors are the Pisot roots below log_2 3, which exclude the golden
+ratio, its value statements are 2-adic and concern non-integrality, and the
+paper discusses neither irrationality nor other index sequences; no claim or
+lead cites the source.

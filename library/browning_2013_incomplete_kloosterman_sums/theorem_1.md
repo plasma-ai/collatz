@@ -72,11 +72,5 @@ which rests on Weil's bound for complete Kloosterman sums.
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0445/_index|Problem 445]]: the
-  $J=1$ case is the two-interval criterion that the problem page applies,
-  through a short deduction stated there (reduce $(n,n+p^c)$ modulo $p$
-  and use the longer block of nonzero residues for both intervals), to get
-  an inverse pair in every interval $(n,n+p^c)$ for each fixed $c>3/4$ and
-  all large $p$. The deduction is the problem page's, not the paper's. The
-  logarithmic factor keeps it from reaching $c=3/4$, and the criterion says
-  nothing about $1/2<c\le3/4$.
+Context only, through the source card's tie to the
+[[number_theory_exponential_sums|exponential-sums shelf]].

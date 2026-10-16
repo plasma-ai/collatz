@@ -68,7 +68,7 @@ Labels and pages here are those of arXiv:1109.0413v1; see the
 
 ## Bears on
 
-No Erdős problem directly; it is an input to
+It is an input to
 [[einsiedler_2012_distribution_closed_geodesics_modular_surface_duke/theorem_4_2|Theorem 4.2]]
 and
 [[einsiedler_2012_distribution_closed_geodesics_modular_surface_duke/theorem_5_1|Theorem 5.1]].

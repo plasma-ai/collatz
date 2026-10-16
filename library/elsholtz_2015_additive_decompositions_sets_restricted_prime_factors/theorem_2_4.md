@@ -64,5 +64,5 @@ $\sigma^{-1}\asymp(\log x)^{1-\tau}$.
 
 ## Bears on
 
-No Erdős problem is recorded for this result. It is the binary input to
+It is the binary input to
 [[elsholtz_2015_additive_decompositions_sets_restricted_prime_factors/corollary_2_5|Corollary 2.5]].

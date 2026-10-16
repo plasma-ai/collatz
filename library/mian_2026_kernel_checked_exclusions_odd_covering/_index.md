@@ -1,15 +1,20 @@
 ---
 name: mian_2026_kernel_checked_exclusions_odd_covering
-title: Kernel-checked finite exclusions for odd covering systems
+title: "Mian–Siddique (2026): Kernel-Checked Exclusions for the Erdős–Selfridge Odd Covering Problem"
 desc: |
-  Mian and Siddique's finite exclusion through period 10000, with the complete
-  capacity argument, an exact arithmetic replay and qualified public Lean evidence.
+  A covering of the integers by classes with distinct odd moduli greater than
+  one has least common multiple above 10000, by a density bound, an exhaustive
+  enumeration and 23 capacity certificates, with qualified public Lean
+  evidence. Context for L568's congruence-cover route and a pattern for the
+  corpus's Lean work.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-05T07:31:18Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# Kernel-checked finite exclusions for odd covering systems
+# Mian–Siddique (2026): Kernel-Checked Exclusions for the Erdős–Selfridge Odd Covering Problem
 
 [[_index|..]]
 
@@ -54,7 +59,7 @@ Every finite covering of the integers by distinct odd moduli greater than one
 must have least common multiple above 10000. The authors describe this
 mathematical bound as known; their contribution is its Lean formalization.
 This necessary condition leaves
-[[../wiki/problems/covering_systems/E0007/_index|the unrestricted odd-covering question]] open.
+the unrestricted odd-covering question open.
 
 The following pages supply the full elementary argument, with the finite
 Chinese remainder theorem stated as an external input:
@@ -145,5 +150,30 @@ do not enter the elementary finite exclusion proof.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: a finite necessary condition and
-  a reusable route from integer coverings to checkable period obstructions.
+**Bears on.** Context and a formalization pattern, not a consumed result.
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's non-lift congruence-cover route]],
+on the selection layer of
+[[../wiki/theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s
+conditional-inventory clause, licenses anchors by residue classes modulo a
+certified divisor $m$ of the period, chosen to cover $\mathbb Z/m$, records
+partitions of the full period at multiplicity one, and poses a rung-uniform
+cover theorem. The
+[[mian_2026_kernel_checked_exclusions_odd_covering/periodicity|periodicity bridge]]
+(classes whose moduli divide $N$ cover $\mathbb Z$ exactly when they cover
+$\mathbb Z/N$, and an exclusion must range over every normalized residue
+assignment) and the exact count of
+[[mian_2026_kernel_checked_exclusions_odd_covering/lemma_4_3|Lemma 4.3]]
+(the points of a period that avoid one class for each of several pairwise
+coprime moduli, by the Chinese remainder theorem) are the kind of finite
+reduction and exact count such a theorem could use. For the corpus's Lean
+work the development is a pattern for kernel-checked finite exclusions: an
+elementary bridge from $\mathbb Z$ to one period, a closed computation
+preceded by a proof that its scanner is sound, and an axiom gate restricting
+dependencies to a subset of `propext`, `Classical.choice` and `Quot.sound`,
+the three axioms the corpus's own Lean audit admits besides the compiler
+axioms it admits under its own rule (`lean/README.md`). The source proves
+exclusions, not covers: its moduli are distinct and odd, while the route's
+recorded designs use the classes of one small modulus, where covering is a
+check of $m$ classes; it says nothing about the route's demand layer, and its
+Lean evidence is reported public CI, not a build run here. No claim or lead
+cites the source.

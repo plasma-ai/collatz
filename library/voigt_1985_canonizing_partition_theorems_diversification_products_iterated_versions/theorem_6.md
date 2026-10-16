@@ -66,5 +66,5 @@ pp. 353--354.
 
 ## Bears on
 
-No Erdős problem directly. The source card records the corpus's use of the
-paper for Problem 774.
+At one remove at most, through the source card's tie to the
+[[../wiki/research/spine_potential/no_divergent_orbit_l529/leads/record_jump_termination/_index|record_jump_termination lead]].

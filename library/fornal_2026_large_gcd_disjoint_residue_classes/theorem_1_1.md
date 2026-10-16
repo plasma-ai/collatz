@@ -81,5 +81,6 @@ asymptotic partition is not applied to an unproved growing parameter.
 [[fornal_2026_large_gcd_disjoint_residue_classes/proposition_2_2|the weighted estimate]], with their complete
 same-paper chains and [[fornal_2026_large_gcd_disjoint_residue_classes/external_inputs|named classical inputs]].
 
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]], through
-[[fornal_2026_large_gcd_disjoint_residue_classes/corollary_1_2|Corollary 1.2]].
+**Bears on.** [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+context only, on disjoint residue-class families; the source card states
+the tie.

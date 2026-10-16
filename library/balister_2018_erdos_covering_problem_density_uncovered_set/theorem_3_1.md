@@ -104,7 +104,7 @@ The argument is a complete finite-probability deduction. Its elementary
 external tools are the Chinese remainder theorem and Jensen's inequality;
 all essential same-paper inputs are proved at the linked pages.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]] and
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]], through the later applications;
-[[../wiki/problems/integer_sequences/E0688/_index|Problem 688]] only at the global-density
-scope explained in the [[balister_2018_erdos_covering_problem_density_uncovered_set/_index|digest]].
+**Bears on.** The corpus's residue-class density arguments, as context and a
+possible technique only: the [[../wiki/research/frontiers|frontier map]]'s
+orbit-free sufficient conditions and the divergence area's
+[[../wiki/theory/g2_divergence/realization/_index|realization barriers]].

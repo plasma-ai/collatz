@@ -52,7 +52,3 @@ sums.
 sums of integers I, Compositio Math. 59 (1986), no. 1, 81--88; the edition
 read is named on the
 [[gyory_1986_prime_factors_sums_integers_i/_index|source card]].
-
-## Bears on
-
-None recorded: the source card names no problem this corollary concerns.

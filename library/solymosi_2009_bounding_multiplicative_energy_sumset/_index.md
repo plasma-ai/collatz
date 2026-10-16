@@ -1,15 +1,20 @@
 ---
 name: solymosi_2009_bounding_multiplicative_energy_sumset
-title: Bounding multiplicative energy by the sumset
+title: "Solymosi (2009): Bounding multiplicative energy by the sumset"
 desc: |
-  Proves |AA||A+A|^2 is at least |A|^4 up to a log factor, giving the
-  sum-product bound max(|A+A|,|AA|) above |A|^{4/3-o(1)}.
+  Solymosi bounds the multiplicative energy of a finite set of positive reals
+  by its sumset and proves |AA| |A+A|^2 >= |A|^4 / (4 ceil(log |A|)), giving
+  the sum-product exponent 4/3 up to a logarithm; background for the
+  sum-product methods behind exponential sums over small multiplicative
+  subgroups.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T18:03:01Z
 ---
 
-# Bounding multiplicative energy by the sumset
+# Solymosi (2009): Bounding multiplicative energy by the sumset
 
 [[_index|..]]
 
@@ -70,22 +75,6 @@ Source: <https://arxiv.org/abs/0806.1040v3>. The arXiv record names arXiv's
 non-exclusive distribution license (arXiv:0806.1040), every other right
 reserved.
 
-**Bears on.**
-
-- [[../wiki/problems/additive_combinatorics/E0818/_index|#818]]:
-  [[solymosi_2009_bounding_multiplicative_energy_sumset/theorem_2_1|Theorem 2.1]] (p. 2) is proved for finite sets of
-  positive reals; with $\lvert A+A\rvert\le K\lvert A\rvert$ it rearranges
-  to $\lvert AA\rvert\ge\lvert A\rvert^2/(4K^2\lceil\log\lvert A\rvert\rceil)$,
-  the problem's bound with one logarithm. The paper says the theorem shows
-  the product set must be very large when the sumset is small (p. 5); it
-  does not write out the rearrangement, nor the passage to sets of integers
-  that may contain $0$ or negative numbers.
-- [[../wiki/problems/additive_combinatorics/E0052/_index|#52]]:
-  [[solymosi_2009_bounding_multiplicative_energy_sumset/corollary_2_2|Corollary 2.2]] (p. 2) gives the sum-product exponent
-  $4/3$ up to a logarithmic factor for finite sets of positive reals, which
-  the paper presents as progress on the Erdős--Szemerédi conjecture
-  (p. 1); it does not answer the problem's exponent $2-\epsilon$.
-
 **Results.**
 
 - [[solymosi_2009_bounding_multiplicative_energy_sumset/theorem_2_1|Theorem 2.1]] (p. 2): for finite $A$ of positive reals,
@@ -103,3 +92,19 @@ reserved.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** [[number_theory_exponential_sums|The exponential-sums shelf]]
+holds the Bourgain–Glibichuk–Konyagin bound for exponential sums over
+multiplicative subgroups of F_p of order at least p^delta through
+[[kowalski_2024_exponential_sums_small_subgroups/_index|Kowalski's expository account]],
+which proves a version of the Balog–Szemerédi–Gowers theorem and quotes the
+Bourgain–Katz–Tao sum-product theorem; the original paper is carded as
+[[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain–Glibichuk–Konyagin (2006)]].
+Solymosi's energy bound (Lemma 2.3) and his sum-product exponent 4/3
+(Corollary 2.2) are background for that sum-product school. They are proved
+for finite sets of positive reals, by an argument that orders the lines
+through the origin, and they give neither a sum-product estimate in F_p nor a
+bound for any exponential sum. The source is context, not a consumed result;
+no claim cites it and no lead is opened.

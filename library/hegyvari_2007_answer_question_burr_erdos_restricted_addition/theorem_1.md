@@ -91,14 +91,3 @@ Burr and Erdős on restricted addition, and related results, Combin. Probab.
 Comput. 16 (2007), no. 5, 747--756, doi:10.1017/S0963548306008224. Labels and
 page numbers are those of the authors' preprint named on the
 [[hegyvari_2007_answer_question_burr_erdos_restricted_addition/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0880/_index|Problem 880]]: the problem
-  asks whether the sums of $k$ or fewer distinct elements of a basis of order
-  $k$ have bounded gaps. A basis of order $k$ in the problem's sense is a set
-  with $k(\{0\}\cup\mathcal A)\sim\mathbb N$, and the problem's set $B$ is
-  $\mathcal A\cup2\times\mathcal A\cup\cdots\cup k\times\mathcal A$. Part (i)
-  gives gaps at most $2$ from some point on when $k=2$; the first assertion of
-  part (ii) gives, for each $k\ge3$, a basis for which the gaps are unbounded.
-  The problem's claim page records this result.

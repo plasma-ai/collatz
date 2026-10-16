@@ -65,10 +65,3 @@ the London Mathematical Society 10 (1935), 26–30,
 
 **Used by.**
 [[adamczewski_2026_erdos126/proposition_1|Proposition 1]].
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0126/_index|Problem 126]]: the
-  matching is the step of Proposition 1 that gives its second estimate and
-  the constant $3$; it bears on the problem only through the
-  [[adamczewski_2026_erdos126/main_theorem|main theorem]].

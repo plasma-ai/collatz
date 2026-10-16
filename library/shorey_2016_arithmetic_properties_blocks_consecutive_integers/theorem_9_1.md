@@ -70,8 +70,7 @@ read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/primes/E0850/_index|Problem 850]]: read for positive
-  integers, the problem asks whether such $n_1<n_2$ exist for $i=0,1,2$;
-  Theorem 9.1 answers no under Baker's explicit abc conjecture and gives no
-  unconditional answer. The problem's claim page records this conditional
-  result.
+- [[rozier_2023_abc/_index|Rozier (2023)]]: another result conditional on
+  the abc conjecture, context only, as the
+  [[shorey_2016_arithmetic_properties_blocks_consecutive_integers/_index|source card]]
+  explains.

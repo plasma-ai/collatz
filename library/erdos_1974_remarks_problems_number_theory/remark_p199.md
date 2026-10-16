@@ -74,4 +74,6 @@ $n=1$ equal to $3$. The definitions agree for all $n\ge2$ treated here.
 **Dependencies.** [[erdos_1974_remarks_problems_number_theory/lemma_p199]], Fermat's little theorem, prime divisors
 of integers, and elementary polynomial algebra over a field.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0770/_index|#770]].
+**Bears on.** No corpus page consumes this result; the card's Bears on
+section gives its context for
+[[../wiki/theory/g0_cycles/L337_necklace_gcd_package/_index|L337]].

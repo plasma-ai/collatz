@@ -59,9 +59,7 @@ from the paper's reference [2]; no other result of the same paper.
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E1040/_index|Problem 1040]]: the lemma is
-  the input of the
-  [[erdos_1973_remark_polynomials_transfinite_diameter/theorem_p23|Theorem]],
-  which bounds below the radius of a disc inside every sublevel set
-  $\{z:|f(z)|<1\}$ for zeros in such a $D$; on its own it states nothing
-  about the area in the problem.
+Capacity context, consumed by no claim: the
+[[erdos_1973_remark_polynomials_transfinite_diameter/_index|source card]]
+ties it to the cycle side's walled
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/recorded_ideation_kills_corner/_index|adelic-capacity entry]].

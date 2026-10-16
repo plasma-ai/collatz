@@ -67,9 +67,7 @@ preprint named on the
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: a
-  partition of a finite group into cosets of pairwise different sizes must
-  satisfy the strict reverse of (2.5), a condition on the primes of $|G|$
-  and the minimal prime supports of the indices alone. The paper uses it in
-  Theorems B and C and in Section 6; by itself it settles no case of the
-  problem.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context for its residue-class partitions of $\mathbb Z$, as the
+  [[ginosar_schnabel_2011_prime_factorization_conditions_multiplicities_coset_partitions_groups/_index|source card]]
+  explains; not consumed.

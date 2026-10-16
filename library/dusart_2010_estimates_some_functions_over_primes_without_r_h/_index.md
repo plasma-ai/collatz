@@ -1,38 +1,39 @@
 ---
 name: dusart_2010_estimates_some_functions_over_primes_without_r_h
-title: "Estimates of Some Functions Over Primes without R.H."
+title: "Dusart (2010): Estimates of some functions over primes without R.H."
 desc: |
-  Records Dusart's explicit short interval containing a prime and its bounded
-  implication for the common-prime question in Problem 699.
+  Explicit unconditional bounds for the Chebyshev function theta(x), the
+  prime-counting function pi(x), the kth prime and Mertens's three theorems,
+  and a prime in (x, x(1 + 1/(25 ln^2 x))] for every x >= 396738. A source of
+  explicit constants for the prime counts in the cycle area's divisor-lattice
+  and primitive-divisor bounds.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T02:00:29Z
-updated: 2026-10-08T16:18:49Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# Estimates of Some Functions Over Primes without R.H.
+# Dusart (2010): Estimates of some functions over primes without R.H.
 
 [[_index|..]]
 
 [[dusart_2010_estimates_some_functions_over_primes_without_r_h/proposition_5_1|proposition_5_1]]: Dusart's one-sided bound for the Chebyshev function theta, valid for every
-positive x; Wang and Crapis import it for Problem 690.
+positive x.
 
-[[dusart_2010_estimates_some_functions_over_primes_without_r_h/proposition_6_6|proposition_6_6]]: Dusart's explicit upper bound for the kth prime, valid from k = 688383;
-Wang and Crapis import it for Problem 690.
+[[dusart_2010_estimates_some_functions_over_primes_without_r_h/proposition_6_6|proposition_6_6]]: Dusart's explicit upper bound for the kth prime, valid from k = 688383.
 
 [[dusart_2010_estimates_some_functions_over_primes_without_r_h/proposition_6_7|proposition_6_7]]: Dusart's explicit lower bound for the kth prime, valid for every k from 3,
 the companion of the upper bound of Proposition 6.6.
 
-[[dusart_2010_estimates_some_functions_over_primes_without_r_h/proposition_6_8|proposition_6_8]]: Dusart's explicit short interval containing a prime, valid from x = 396738,
-and the partial range of Problem 699 that it settles through a
-factorial-valuation argument.
+[[dusart_2010_estimates_some_functions_over_primes_without_r_h/proposition_6_8|proposition_6_8]]: Dusart's explicit short interval containing a prime, valid from x = 396738.
 
 [[dusart_2010_estimates_some_functions_over_primes_without_r_h/theorem_5_2|theorem_5_2]]: Dusart's two-sided explicit bounds for the Chebyshev function theta in the
 form eta_k x / ln^k x, for k from 0 to 4 with a table of constants and
-thresholds; the case k = 1 is imported for Problem 690.
+thresholds.
 
 [[dusart_2010_estimates_some_functions_over_primes_without_r_h/theorem_6_10|theorem_6_10]]: Dusart's explicit form of Mertens's second theorem: the error in the sum of
-prime reciprocals is bounded below for x > 1 and above for x >= 10372;
-Wang and Crapis import it for Problem 690.
+prime reciprocals is bounded below for x > 1 and above for x >= 10372.
 
 [[dusart_2010_estimates_some_functions_over_primes_without_r_h/theorem_6_11|theorem_6_11]]: Dusart's explicit form of Mertens's first theorem: the error in the sum of
 (ln p)/p over primes is bounded below for x > 1 and above for x >= 2974.
@@ -43,8 +44,7 @@ of e^{-gamma}/ln x and e^gamma ln x, each side with its printed range.
 
 [[dusart_2010_estimates_some_functions_over_primes_without_r_h/theorem_6_9|theorem_6_9]]: Dusart's explicit bounds for the prime-counting function pi(x): two-term
 bounds (6.5), bounds of the form x/(ln x - c) in (6.6), and three-term
-bounds (6.7), each side with its printed range; (6.6) is imported for
-Problem 690.
+bounds (6.7), each side with its printed range.
 
 ***
 
@@ -55,6 +55,9 @@ The copy read for this card is the arXiv PDF; it gives
 January 24, 2007 as the manuscript date on physical p. 1; the identifier above
 is the 2010 arXiv record. The arXiv record names arXiv's non-exclusive
 distribution license (arXiv:1002.0442), every other right reserved.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 ## Explicit prime interval
 
@@ -91,54 +94,17 @@ The displayed proof uses these ingredients and thresholds:
   does not identify the finite computation needed to lower that point to the
   proposition's stated $396\,738$ threshold.
 
-## Consequence for Problem 699
-
-Let $1\leq i<j\leq n/2$ and put $x=n-i$. If $(x,n]$ contains a prime $p$,
-then
-
-$$
-p>n-i>\frac n2\geq j>i
-\quad\text{and}\quad
-p>n-i>n-j.
-$$
-
-Consequently $p$ occurs exactly once in $n!$ and in none of
-$i!$, $(n-i)!$, $j!$, or $(n-j)!$. Thus
-
-$$
-v_p\!\left(\binom ni\right)
-=v_p\!\left(\binom nj\right)=1.
-$$
-
-This isolates a necessary obstruction: any counterexample pair for Problem
-699 must have the terminal interval $(n-i,n]$ prime-free. Applying Proposition
-6.8 with $x=n-i$ rules out that obstruction, and hence proves the required
-common prime for the pair, provided
-
-$$
-n-i\geq396\,738
-\qquad\text{and}\qquad
-i\geq\frac{n-i}{25\ln^2(n-i)}.
-$$
-
-This is only a partial range, roughly $i\gtrsim n/(25\ln^2n)$ for large $n$;
-the proposition gives no conclusion when either displayed condition fails.
-Moreover, a prime-free $(n-i,n]$ would be necessary but not sufficient for a
-counterexample, since a common prime could occur elsewhere. Proposition 6.8
-itself proves only existence of one prime in its stated interval; the
-simultaneous divisibility is the separate factorial-valuation deduction above,
-not a claim from applying short-interval results independently to $i$ and $j$.
-
 ## Reading status
 
 **Proof partially verified.** The statement of Proposition 6.8, its displayed
-$\vartheta$ reduction, the stated thresholds, and the deduction for Problem 699
-were checked against the complete arXiv text. The cited Schoenfeld
-prime-gap result, the source computations underlying the $\vartheta$ tables,
-and the unshown finite verification down to $396\,738$ were not checked here.
-The five statements consumed for Problem 690 below were checked clause by
-clause against physical pp. 4, 8, 9 and 10 of the PDF (claims checked); their
-proofs and the tables they cite were not.
+$\vartheta$ reduction and the stated thresholds were checked against the
+complete arXiv text. The cited Schoenfeld prime-gap result, the source
+computations underlying the $\vartheta$ tables, and the unshown finite
+verification down to $396\,738$ were not checked here. Proposition 5.1, the
+column $k=1$ of Theorem 5.2, Proposition 6.6, equation (6.6) of Theorem 6.9
+and Theorem 6.10 were checked clause by clause against physical pp. 4, 8, 9
+and 10 of the PDF (claims checked); their proofs and the tables they cite were
+not.
 
 ## Results
 
@@ -173,28 +139,16 @@ Page numbers are the physical pages of the arXiv PDF (pp. 1--20).
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]:
-  [[dusart_2010_estimates_some_functions_over_primes_without_r_h/proposition_6_8|Proposition 6.8]],
-  through the factorial-valuation deduction above, gives a prime $p\ge i$
-  dividing both $\binom ni$ and $\binom nj$ for every pair with
-  $n-i\ge396\,738$ and $i\ge(n-i)/(25\ln^2(n-i))$; it gives nothing outside
-  that range and does not settle the problem.
-- [[../wiki/problems/arithmetic_functions/E0690/_index|Problem 690]]:
-  [[arithmetic_functions/wang_crapis_2026_complete_answer_erdos_problem_690/lemma_4_1|Wang–Crapis, Lemma 4.1]]
-  imports five statements of this paper as external premises of the pending
-  Wang–Crapis claim for every $k\ge4$:
-  [[dusart_2010_estimates_some_functions_over_primes_without_r_h/proposition_5_1|Proposition 5.1]] (physical p. 4),
-  $\vartheta(x)-x<x/36260$ for $x>0$; the $k=1$, $\eta_1=1.2323$, $x_1=2$
-  column of [[dusart_2010_estimates_some_functions_over_primes_without_r_h/theorem_5_2|Theorem 5.2]] (p. 4), $|\vartheta(x)-x|<1.2323x/\ln x$ for
-  $x\geq2$; [[dusart_2010_estimates_some_functions_over_primes_without_r_h/proposition_6_6|Proposition 6.6]] (p. 8),
-  $p_k\leq k(\ln k+\ln_2k-1+(\ln_2k-2)/\ln k)$ for $k\geq688383$;
-  [[dusart_2010_estimates_some_functions_over_primes_without_r_h/theorem_6_9|Theorem 6.9]], equation (6.6) (p. 9), $x/(\ln x-1)\leq\pi(x)$ for
-  $x\geq5393$ and $\pi(x)\leq x/(\ln x-1.1)$ for $x\geq60184$; and
-  [[dusart_2010_estimates_some_functions_over_primes_without_r_h/theorem_6_10|Theorem 6.10]] (p. 10), the bound $\pm(1/(10\ln^2x)+4/(15\ln^3x))$ on
-  $\sum_{p\leq x}1/p-\ln_2x-B$, lower side for $x>1$ and upper side for
-  $x\geq10372$. Wang–Crapis apply each strictly above its threshold, a safe
-  weakening. The statements were checked against these pages; their proofs
-  were not, and the problem's status does not rest on them.
-
-No file of this source is held: no license on record permits its redistribution,
-and the card cites the edition it names above.
+**Bears on.** A possible source of explicit constants for the prime counts
+in [[../wiki/theory/g0_cycles/_index|the cycle area]]'s divisor-lattice and
+primitive-divisor bounds. Clause (iv) of
+[[../wiki/theory/g0_cycles/L80_primitive_part_effectivity/_index|L80, ray primitive-part effectivity]]
+bounds the number of window pairs $(n,k)$ with $k\le K$ for which some prime
+$p\le y$ divides $2^n-3^k$, above its straddle threshold, by
+$\pi(y)\lfloor K/q_0\rfloor$ plus a straddle correction; an explicit upper bound for $\pi(y)$, such as (6.5) or (6.6) of
+[[dusart_2010_estimates_some_functions_over_primes_without_r_h/theorem_6_9|Theorem 6.9]],
+would make that count a closed form in $y$, and Proposition 6.8 and the
+bounds on $\vartheta$ of Theorem 5.2 control the primes in short intervals.
+No corpus page consumes a statement of this paper, and no claim changes. The
+statements are claims checked; only the reduction of Proposition 6.8 was
+rechecked here.

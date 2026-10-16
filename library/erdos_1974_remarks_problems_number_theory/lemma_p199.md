@@ -33,7 +33,10 @@ that a nonzero polynomial of degree $n$ over a field has at most $n$ roots.
 polynomial root bound over a field. These elementary algebraic facts are
 external inputs. No analytic estimate is used.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0770/_index|#770]], through finiteness of
-its threshold; [[../wiki/problems/discrete_geometry/E0769/_index|#769]], for which the paper
-uses this lemma in a cube-decomposition argument. That geometric argument
-is not part of this page.
+The lemma makes the collective threshold $h(n)$ finite, and the paper uses it
+in a cube-decomposition argument. That geometric argument is not part of this
+page.
+
+**Bears on.** No corpus page consumes this result; the card's Bears on
+section gives its context for
+[[../wiki/theory/g0_cycles/L337_necklace_gcd_package/_index|L337]].

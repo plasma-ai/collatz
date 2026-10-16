@@ -1,14 +1,20 @@
 ---
 name: nagy_pach_tomon_2026_hyperplane_covers_finite_spaces
-title: "Hyperplane covers of finite spaces and applications"
+title: "Nagy, Pach and Tomon (2026): Hyperplane covers of finite spaces and applications"
 desc: |
-  Establishes logarithmic lower bounds for irredundant hyperplane covers of finite vector spaces and applies them to non-vanishing linear maps, additive bases, and abelian coset covers.
+  Nagy-Pach-Tomon (2026): an irredundant cover of F_p^n by hyperplanes with
+  spanning normals has at least (1 - o(1)) n log p / log log p members, with
+  applications to non-vanishing linear maps, additive bases and the index bound
+  e^{c k log log k} for irredundant covers of an abelian group by k cosets.
+  Context for residue-class partitions of Z in Kourovka 21.74.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-05T23:07:06Z
 updated: 2026-10-08T18:28:39Z
 ---
 
-# Hyperplane covers of finite spaces and applications
+# Nagy, Pach and Tomon (2026): Hyperplane covers of finite spaces and applications
 
 [[_index|..]]
 
@@ -235,8 +241,23 @@ that of Theorem 8.1 in outline. Nothing here is independently reviewed.
 - [[nagy_pach_tomon_2026_hyperplane_covers_finite_spaces/theorem_1_11|Theorem 1.11]] (p. 4): an irredundant cover of an abelian group by $k$ cosets has $|G:\bigcap_iH_i|\le e^{ck\log\log k}$.
 - [[nagy_pach_tomon_2026_hyperplane_covers_finite_spaces/theorem_8_1|Theorem 8.1]] (p. 14): the lower bound for $\phi(G)$, with the summation ambiguity recorded above.
 
-**Bears on.** No Erdős problem: the paper names none, and no problem page
-of the corpus is stated in terms of these results.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, for the residue-class partitions of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]],
+whose part (a) asks whether one can decide if a given element of CT(Z)
+permutes a nontrivial partition of Z into residue classes. A partition of Z
+into $k$ residue classes $r_i(m_i)$ is an irredundant cover of the abelian
+group $\mathbb Z$ by cosets of the subgroups $m_i\mathbb Z$, so
+[[nagy_pach_tomon_2026_hyperplane_covers_finite_spaces/theorem_1_11|Theorem 1.11]],
+which allows infinite abelian groups, bounds the least common multiple of
+$m_1,\ldots,m_k$ by $e^{ck\log\log k}$; this reading is the corpus's, not
+the paper's. It bounds the modulus of a finite partition by its number of
+classes, but gives no bound on how many classes a partition permuted by a
+given element needs, so it does not decide part (a), and it says nothing about
+the cycles of parts (b) and (c). Class transpositions and CT(Z) are as in
+[[kohl_2010_residue_class_simple_group/_index|Kohl (2010)]]. No lead or claim
+consumes the paper, and no verdict changes.

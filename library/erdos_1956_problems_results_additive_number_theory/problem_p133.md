@@ -94,25 +94,7 @@ named on the
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0031/_index|Problem 31]]: the
-  Erdős–Straus conjecture reported here is the problem's statement; the
-  paper reports Lorentz's proof with the bound (9) and proves nothing new
-  about it.
-- [[../wiki/problems/additive_bases/E0032/_index|Problem 32]]: the paper
-  reports $B(x)<c(\log x)^2$ for a complement of the primes and leaves
-  open whether $B(x)=o((\log x)^2)$ is possible, the problem's first
-  question. Read as $B(x)/\log x$, the printed lim sup inequality, which
-  the paper could not prove, is a weaker form of the problem's third
-  question, which asks for the lim inf to exceed 1.
-- [[../wiki/problems/additive_bases/E0033/_index|Problem 33]]: the
-  paper's two questions on complements of the squares, the smallest
-  $\limsup B(x)/x^{1/2}$ and whether $\liminf B(x)/x^{1/2}>1$, are the
-  problem's two questions; the paper asks for every integer to be of the
-  form $b+k^2$, the problem for every large integer.
-- [[../wiki/problems/additive_bases/E0221/_index|Problem 221]]: the
-  paper says it cannot even prove that some complement of the powers of 2
-  has $\liminf B(x)\log x/x<\infty$; the problem asks for
-  $B(N)\ll N/\log N$ for all large $N$, with every large integer of the
-  form $2^k+a$ where the paper asks for every integer, and a set
-  answering it yes, with finitely many terms added, would give the
-  paper's statement.
+- [[../wiki/theory/g0_cycles/L120_achievable_set_parametrization/_index|L120]]:
+  context only; the question on complements of the powers of 2 is a counting
+  template for sums of powers of 2 such as the cycle numerators, and the
+  source card states the tie.

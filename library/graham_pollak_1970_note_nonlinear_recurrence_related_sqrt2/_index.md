@@ -1,19 +1,20 @@
 ---
 name: graham_pollak_1970_note_nonlinear_recurrence_related_sqrt2
+title: "Graham–Pollak (1970): Note on a nonlinear recurrence related to √2"
 desc: |
-  Graham and Pollak's 1970 note on the Hwang-Lin sequence a_1 = m, a_{n+1} =
-  [sqrt(2 a_n (a_n + 1))]: the closed form a_n = [τ(2^{(n-1)/2} +
-  2^{(n-2)/2})] for n > 1 with τ the m-th smallest element of {1, 2, 3,
-  ...} ∪ {√2, 2√2, 3√2, ...}, from which for m = 1 the difference a_{2n+1} − 2a_{2n−1} is
-  the n-th binary digit of √2; the theorem behind Problem 482's first
-  paragraph, closing with the question whether √3 and cube-root analogs
-  behave alike.
+  The closed form a_n = [τ(2^{(n-1)/2} + 2^{(n-2)/2})], n > 1, for the
+  recurrence a_1 = m, a_{n+1} = [sqrt(2 a_n (a_n + 1))], τ the m-th smallest
+  element of {1, 2, 3, ...} ∪ {√2, 2√2, 3√2, ...}; for m = 1 the difference
+  a_{2n+1} − 2a_{2n−1} is the n-th binary digit of √2. Context for the digit
+  words of integer-part orbits of (3/2)^n (Mahler, Stephan).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-08T15:18:58Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# graham_pollak_1970_note_nonlinear_recurrence_related_sqrt2
+# Graham–Pollak (1970): Note on a nonlinear recurrence related to √2
 
 [[_index|..]]
 
@@ -21,8 +22,7 @@ updated: 2026-10-08T15:18:58Z
 1, a_{n+1} = [sqrt(2 a_n (a_n + 1))], equivalently a_{n+1} = [√2 (a_n +
 1/2)], the difference a_{2n+1} − 2a_{2n−1} is the n-th digit in the binary
 expansion of √2; announced on p. 143 and derived on p. 145 from the closed
-form a_n = [2^{(n-1)/2} + 2^{(n-2)/2}]. The statement of Problem 482's
-first paragraph, recorded first-hand from the note.
+form a_n = [2^{(n-1)/2} + 2^{(n-2)/2}].
 
 [[graham_pollak_1970_note_nonlinear_recurrence_related_sqrt2/theorem_p143|theorem_p143]]: Graham and Pollak's explicit formula for the sequence a_1 = m, a_{n+1} =
 [sqrt(2 a_n (a_n + 1))]: writing the positive integer m as [t(1 + 1/√2)] or
@@ -35,11 +35,11 @@ as [t(1 + √2)], a_n is [t(2^{(n-1)/2} + 2^{(n-2)/2})] or [t(2^{n/2} +
 R. L. Graham and H. O. Pollak, *Note on a nonlinear recurrence related to
 $\sqrt2$*, Mathematics Magazine **43** (1970), no. 3 (the May--June issue),
 143--145, DOI 10.1080/0025570X.1970.11976029, JSTOR stable id 2688390; the
-authors at Bell Telephone Laboratories (p. 143). Cited as [GrPo70] on the
-problem page. Its two references (p. 145) are I. Niven, Diophantine
-Approximations, Wiley, New York, 1963, and F. K. Hwang and S. Lin, An
-analysis of Ford and Johnson's sorting algorithm, then to appear in Proc.
-3rd Annual Princeton Conference on Information Sciences and Systems; neither
+authors at Bell Telephone Laboratories (p. 143). Its two references (p. 145)
+are I. Niven, Diophantine Approximations, Wiley, New York, 1963, and F. K.
+Hwang and S. Lin, An analysis of Ford and Johnson's sorting algorithm, then to
+appear in Proc. 3rd Annual Princeton Conference on Information Sciences and
+Systems; neither
 is held. The note is the original of the identity that Stoll restates as
 Fact 1 of
 [[stoll_2006_problem_erdos_graham_concerning_digits/_index|stoll_2006_problem_erdos_graham_concerning_digits]]
@@ -122,9 +122,8 @@ Nothing here is independently reviewed.
   $a_{2n+1}-a_{2n}=2^{n-1}$; both are called immediate from the closed form.
 - Closing question (p. 145, page image). The authors ask whether similar
   results hold for the sequences $a_{n+1}=[\sqrt{3a_n(a_n+1)}]$ and
-  $a_{n+1}=[\sqrt[3]{2a_n(a_n+1)(a_n+2)}]$, "etc." This is the shape of the
-  request in the second paragraph of Problem 482, which the 1980 Erdős--Graham
-  monograph poses for $\sqrt m$ and other algebraic numbers.
+  $a_{n+1}=[\sqrt[3]{2a_n(a_n+1)(a_n+2)}]$, "etc." The 1980 Erdős--Graham
+  monograph poses the same request for $\sqrt m$ and other algebraic numbers.
 
 ## Compiled scope
 
@@ -133,19 +132,6 @@ the binary-digit identity are compiled as statements with proof pointers in
 the corpus's words; the proof was followed but nothing here is
 independently reviewed. The closing question is recorded as the authors'
 question, not as a result.
-
-**Bears on.** [[../wiki/problems/number_theory/E0482/_index|#482]]: the identity of the
-problem's first paragraph is this note's announced result (p. 143) and its
-consequence for $m=1$ (p. 145) of the Theorem (p. 143), $a_{2n+1}-2a_{2n-1}$
-being the $n$th binary digit of $\sqrt2$ for $a_1=1$; the problem prints the
-recurrence as $\lfloor\sqrt2(a_n+1/2)\rfloor$, the form p. 144 shows equal
-to the original $[\sqrt{2a_n(a_n+1)}]$. The erdosproblems.com commentary
-attributes the $\sqrt2$ result to this note, and the 1980 monograph's passage
-cites it as [Gr-Po (70)]. The note's closing question (p. 145), whether similar
-results hold for $[\sqrt{3a_n(a_n+1)}]$ and a cube-root analog, is the
-earliest printed form of the problem's second paragraph. The note does not
-touch the $\sqrt m$ or algebraic cases and changes nothing about the
-erdosproblems.com label.
 
 **Results.**
 
@@ -158,3 +144,20 @@ erdosproblems.com label.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The note's mechanism is an
+integer-part iteration whose differences are digits: for $a_1=1$ the closed
+form makes $a_{2n+1}$ the integer part of $(1+1/\sqrt2)2^n$, and
+$a_{2n+1}-2a_{2n-1}$ is the $n$th binary digit of $\sqrt2$. The corpus meets
+the same shape with the ratio $3/2$:
+[[mahler_1968_powers_three_halves/_index|Mahler's recurrence (2)]] records the
+integral and fractional parts of a Z-number orbit $x(3/2)^n$, and
+[[stephan_2026_steering_word_complexity/_index|Stephan]]'s steering letter
+$t_n=2m_{n+1}-3m_n$ is the digit read off the nearest-integer orbit
+$m_n=\mathrm{round}((3/2)^n)$. The note supplies a worked case in base 2 where
+the digit word is identified exactly, through the Beatty partition by
+$1+1/\sqrt2$ and $1+\sqrt2$ and the floor identities (1) and (1'); that
+method rests on $\sqrt2$ and does not reach the ratio $3/2$, Z-numbers, or the
+complexity of the steering word. No claim or lead cites it.

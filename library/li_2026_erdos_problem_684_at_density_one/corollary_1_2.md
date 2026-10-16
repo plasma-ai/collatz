@@ -1,11 +1,10 @@
 ---
 name: li_2026_erdos_problem_684_at_density_one/corollary_1_2
-title: "Corollary 1.2: Problem 684's threshold is (2/(1 - gamma) + o(1)) log n for almost all n"
+title: "Corollary 1.2: the c = 2 threshold is (2/(1 - gamma) + o(1)) log n for almost all n"
 desc: |
   For almost all positive integers n, the least k at which the part of n
   choose k made of primes at most k exceeds n^2 is (2/(1 - gamma) + o(1))
-  log n, that is 4.7305... log n; Problem 684's f(n) at density one, not at
-  every n.
+  log n, that is 4.7305... log n; at density one, not at every n.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -42,12 +41,3 @@ Theorem 1.1 with $c=2$ (p. 2).
 ## Dependencies
 
 [[li_2026_erdos_problem_684_at_density_one/theorem_1_1|Theorem 1.1]].
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0684/_index|Problem 684]]:
-  $f_2(n)$ is the problem's $f(n)$, the least $k$ with $u>n^2$ in the
-  factorization $\binom nk=uv$. The corollary gives its first-order size
-  outside a set of natural density zero. It gives no bound on $f(n)$ at an
-  individual $n$, and the paper says it should not be quoted as a
-  resolution of the pointwise problem (p. 18).

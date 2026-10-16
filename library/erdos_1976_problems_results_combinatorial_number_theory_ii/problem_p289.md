@@ -5,8 +5,7 @@ desc: |
   Erdős's 1976 statement of Cohen's question, a function F(d) such that every
   two-class split of the integers has, for infinitely many d, a progression of
   difference d and length F(d) in one class, with his bound F(d) < cd and the
-  announced Petruska–Szemerédi bound F(d) < cd^{1/2}; the question of Problem
-  187.
+  announced Petruska–Szemerédi bound F(d) < cd^{1/2}.
 created: 2026-10-08T14:56:45Z
 updated: 2026-10-08T14:56:45Z
 ---
@@ -68,9 +67,7 @@ None.
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0187/_index|Problem 187]]: the passage
-  states the question of this problem, with the "for infinitely many values
-  of $d$" quantifier, and is the paper Beck cites for Cohen's question. It
-  records the reported upper bounds $F(d)<cd$ and (announced)
-  $F(d)<cd^{1/2}$, and no lower bound beyond $F(d)\to\infty$; it proves
-  nothing on the problem.
+Context one step removed, near
+[[tao_2016_erdos_discrepancy/_index|Tao's discrepancy theorem]], as the
+[[erdos_1976_problems_results_combinatorial_number_theory_ii/_index|source card]]
+explains; no claim consumes it.

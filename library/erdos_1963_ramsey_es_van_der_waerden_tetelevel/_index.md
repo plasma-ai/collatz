@@ -1,14 +1,20 @@
 ---
 name: erdos_1963_ramsey_es_van_der_waerden_tetelevel
+title: "Erdős (1963): Ramsey és Van der Waerden tételével kapcsolatos kombinatorikai kérdésekről"
 desc: |
-  Bounds how unbalanced a two-coloring must be on some complete subgraph or
-  on some arithmetic progression, giving logarithmic and n^{3/2} bounds.
+  Every edge two-coloring of K_n has a proportionally unbalanced complete
+  subgraph on order log n vertices, the least possible largest edge-sum
+  imbalance H(n) lies between n/4 and C n^{3/2}, and some two-coloring of
+  [1, n] keeps the sum on every long progression below epsilon times its
+  length. Context for the Tao (2016) card's reading of Collatz parity words.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T14:30:02Z
 ---
 
-# erdos_1963_ramsey_es_van_der_waerden_tetelevel
+# Erdős (1963): Ramsey és Van der Waerden tételével kapcsolatos kombinatorikai kérdésekről
 
 [[_index|..]]
 
@@ -53,11 +59,8 @@ two-coloring of [1,n] has an arithmetic progression of l >= B(epsilon,n) terms
 with color sum of absolute value at least epsilon l, by B(epsilon,n) < 100000
 log n/epsilon^2. Theorems I, II and III are printed without a range on n and do
 not literally cover n = 1, and the lower bound of Theorem I also fails at n = 2
-for epsilon <= 1/40000. For Problem 176 the paper states the problem's
-non-strict condition, and Theorem III, read as on its result page, gives only
-lower bounds for the problem's N(k,ck); for Problem 1028 it is the source of the
-two bounds on H(n), whose upper bound of order n^{3/2} was later shown to be of
-the true order by Erdős and Spencer.
+for epsilon <= 1/40000. The upper bound of order n^{3/2} on H(n) was later
+shown to be of the true order by Erdős and Spencer.
 
 Source: <https://users.renyi.hu/~p_erdos/1963-15.pdf>.
 
@@ -66,16 +69,6 @@ the proofs on pp. 33--36 were read on the page images; the binomial tail
 estimates (18) and (23), which the paper does not detail, were not re-derived,
 and the result pages record printed slips in the proofs. The statements (6) and
 (8) were read but are not consumed here.
-
-**Bears on.** [[../wiki/problems/discrepancy/E0176/_index|#176]]: Theorem III
-uses the problem's non-strict condition with ell = epsilon k; read on the result
-page as the page's own observation, it gives N(k,ck) > n whenever 0 < c <= 1,
-n >= 2 and k >= 100000 log n/c^2, a lower bound that settles none of the
-problem's displayed questions, which ask for upper bounds.
-[[../wiki/problems/discrepancy/E1028/_index|#1028]]: Theorem II bounds the
-problem's quantity, read with one sign per unordered edge, by n/4 <= H(n) <
-C_4 n^{3/2}; the order of the upper bound is the one Erdős and Spencer later
-showed is attained.
 
 **Results.**
 
@@ -88,18 +81,11 @@ showed is attained.
 - Inequality (6) (p. 31) and the lower bound (8) with Schmidt's improvement
   (p. 32) are recorded in the digest above and have no page.
 
-
-## Problem 1028 source clarification
-
 Edge signs are defined on printed p.30 / PDF p.2; $H(n)$ and Theorem II
 are on printed p.31 / PDF p.3. Each unordered edge is counted once.
 The theorem displays $n/4\le H(n)<C_4n^{3/2}$, with the small-$n$
 qualification in
 [[erdos_1963_ramsey_es_van_der_waerden_tetelevel/theorem_ii|the theorem record]].
-The ordered-pair wording imported on Problem 1028 is different; the
-[[discrepancy/erdos_1971_imbalances_colorations/edge_normalization|normalization record]]
-separates the quantities. Problems 176 and 1028 concern different parts
-of this source, without an asserted implication between the problems.
 
 The copy read for this card is the archive's scan; its original acquisition date
 is unknown. It carries printed pp. 29--37 as PDF pp. 1--9, the last page
@@ -112,3 +98,21 @@ license is recorded; the term is unstated.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The
+[[tao_2016_erdos_discrepancy/_index|Tao (2016) card on the Erdős discrepancy problem]]
+reads the discrepancy of a sign sequence on arithmetic progressions against
+Collatz parity words and finds the reading limited: unbounded sums on some
+homogeneous progressions give neither a sign of drift nor an imbalance in the
+initial segments that control orbit growth. This paper is the earlier, finite
+and proportional side of the same subject, and it is context, not a consumed
+result. Its
+[[erdos_1963_ramsey_es_van_der_waerden_tetelevel/theorem_iii|Theorem III]]
+gives, for each n >= 2 and 0 < epsilon <= 1, a two-coloring of [1, n] in
+which every arithmetic progression of at least 100000 log n/epsilon^2 terms has
+color sum below epsilon times its length in absolute value, so the sign
+pattern alone forces no proportional imbalance on long progressions. The paper
+says nothing about Collatz orbits, and Theorems I and II, on complete graphs,
+do not bear on the corpus. No lead consumes it.

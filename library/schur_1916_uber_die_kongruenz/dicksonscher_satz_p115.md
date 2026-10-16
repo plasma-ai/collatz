@@ -70,5 +70,5 @@ $d=\gcd(m,p-1)$, both used as known.
 
 ## Bears on
 
-No Erdős problem page cites this result; the problems the paper bears on use
-the Hilfssatz and the lower bound of p. 117.
+- [[../wiki/theory/g0_cycles/L85_two_shift_normal_form/_index|L85]]: context
+  only, as the [[schur_1916_uber_die_kongruenz/_index|source card]] explains.

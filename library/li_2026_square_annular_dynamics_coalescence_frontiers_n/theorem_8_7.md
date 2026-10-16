@@ -84,8 +84,10 @@ ibid. 157 (2014), 375-377, as specialized in Proposition 8.4.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0414/_index|Problem 414]]: the
-  analytic input behind the fixed-moment bounds of
+- [[../wiki/theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]]:
+  an analogue only, for the graph joining each n to its Collatz image; the
+  source card states the tie. For $T$ it is the analytic input behind the
+  fixed-moment bounds of
   [[li_2026_square_annular_dynamics_coalescence_frontiers_n/theorem_8_23|Theorem 8.23]]
-  for the exit sets of the problem's orbits; it is a divisor-sum estimate and
-  makes no progress on the problem by itself.
+  for the exit sets of the orbits; it is a divisor-sum estimate and makes no
+  progress on the coalescence question by itself.

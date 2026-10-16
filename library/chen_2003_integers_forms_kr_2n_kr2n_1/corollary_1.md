@@ -51,10 +51,6 @@ proof on p. 315 for its structure.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]: part (ii)
-  gives, for each odd $r$, infinitely many primes $p$ for which $p^r$ is a
-  Sierpinski number in the problem's sense ($p^r+1$ is even and larger than
-  $2$). The paper gives no separate proof of part (ii); the analogue of
-  the proof of part (i) takes the primes from the progression built for
-  Theorem 1(ii), which carries the finite covering set deduced on that
-  page. The corollary does not decide the problem.
+Context only, through
+[[chen_2003_integers_forms_kr_2n_kr2n_1/theorem_1|Theorem 1]], as the
+[[chen_2003_integers_forms_kr_2n_kr2n_1/_index|source card]] explains.

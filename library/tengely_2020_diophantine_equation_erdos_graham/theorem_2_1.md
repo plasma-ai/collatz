@@ -62,13 +62,6 @@ None.
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0261/_index|Problem 261]]: the
-  problem's finite sums with $t\ge2$ distinct terms are the solutions of (1)
-  once the terms are ordered. The theorem restricts which numbers of terms
-  and which first terms a given $n$ can use; by itself it neither produces a
-  representation nor rules one out for any $n$, and it does not touch the
-  question on rationals with $2^{\aleph_0}$ representations. Remark 2.2
-  records Borwein and Loring's identity, which gives a representation for
-  $n=2^{k+1}-k-2$ with each $k>1$ and so infinitely many $n$ for the
-  problem's first question; the result is Borwein and Loring's, not this
-  paper's.
+Context only, for [[../wiki/theory/g0_cycles/_index|the cycle area]]; the
+[[tengely_2020_diophantine_equation_erdos_graham/_index|source card]] states
+the tie.

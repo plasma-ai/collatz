@@ -56,8 +56,7 @@ preprint named on the
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: in a
-  group whose order satisfies (2.6), no partition into cosets of pairwise
-  different sizes has all indices above $2$ and every cell missing a Sylow
-  $2$-subgroup. The paper uses it in Theorems B and C and for the two Suzuki
-  groups.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context for its residue-class partitions of $\mathbb Z$, as the
+  [[ginosar_schnabel_2011_prime_factorization_conditions_multiplicities_coset_partitions_groups/_index|source card]]
+  explains; not consumed.

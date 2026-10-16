@@ -41,7 +41,3 @@ $|D_N|>\frac1{20}\cdot7^{-N}$ for large $N$ (p. 12).
 ## Dependencies
 
 Proposition 3.2 and Lemma 2.3 of the same paper.
-
-## Bears on
-
-No erdosproblems.com problem directly.

@@ -3,8 +3,7 @@ name: feng_2026_semi_autonomous_mathematics_discovery_gemini_case/theorem_2
 title: "Theorem 2: the reciprocal products sum is irrational under doubly exponential growth"
 desc: |
   For a strictly increasing sequence of positive integers with
-  liminf a_n^(1/2^n) > 1, the sum of 1/(a_n a_(n+1)) is irrational; the
-  affirmative answer to Problem 1051.
+  liminf a_n^(1/2^n) > 1, the sum of 1/(a_n a_(n+1)) is irrational.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -56,11 +55,3 @@ error, taking strict inequalities in the proof of Lemma 2.
 ## Dependencies
 
 None outside the paper.
-
-## Bears on
-
-- [[../wiki/problems/irrationality/E1051/_index|Problem 1051]]: the
-  theorem is the problem's question, with the integers taken positive, and
-  answers it affirmatively. Remark 2.2 states that the solution has been
-  formalised in Lean 4 by Barreto; the paper supplies no file or version for
-  that formalization.

@@ -45,7 +45,3 @@ print. Nothing here is independently reviewed.
 ## Dependencies
 
 - [[matomaki_2016_multiplicative_functions_short_intervals/theorem_1|Theorem 1]] (pp. 1015--1016).
-
-## Bears on
-
-No Erdős problem page of the corpus cites this corollary.

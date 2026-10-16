@@ -85,9 +85,7 @@ $L_{m+p}+L_{m-p}=L_mL_p$ ($p$ even) and $L_k^2=L_{2k}+2(-1)^k$.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0267/_index|Problem 267]]: the index
-  sequences $n_j=2^jk$ have ratio $n_{j+1}/n_j=2$, and the theorem evaluates
-  $\sum_j1/F_{n_j}$ for them in closed form. In both cases the coefficient of
-  $\sqrt5$ is $-1/2$ and the other terms are rational. The paper evaluates the
-  sums and does not discuss their irrationality; it says nothing about index
-  sequences of any other form.
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pisot_collar_skeleton/_index|L527's pisot_collar_skeleton route]]:
+  in both cases the coefficient of $\sqrt5$ is $-1/2$ and the other terms
+  are rational, so the value is algebraic and irrational; context for the
+  route's value-theory lane, not a consumed result, as the source card says.

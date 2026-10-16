@@ -72,15 +72,3 @@ $z_n$ is $O(n^3)$.
 The method of the proof of
 [[lev_2004_reconstructing_integer_sets_representation_functions/theorem_3|Theorem 3]]
 (pp. 3--4).
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E1194/_index|Problem 1194]]: the problem
-  asks, for a set in which every positive integer $n$ is uniquely
-  $a_n-b_n$, how fast $a_n/n$ must grow. The construction gives such a set,
-  and the paper states that its $n$th element is $O(n^3)$, from counts that
-  bound the two numbers added at step $n$. The problem's
-  [[../wiki/problems/additive_bases/E1194/claims/2004_11_03_lev|claim page]]
-  derives from this that $a_n\ll n^3$ for this set, so $a_n/n$ need not grow
-  faster than $n^2$; the paper states its bound for the elements of the set,
-  not for $a_n$, and gives no lower bound for $a_n/n$.

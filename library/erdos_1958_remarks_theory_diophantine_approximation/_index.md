@@ -1,14 +1,20 @@
 ---
 name: erdos_1958_remarks_theory_diophantine_approximation
+title: "Erdős–Szüsz–Turán (1958): Remarks on the theory of diophantine approximation"
 desc: |
-  Bounds the measure of the set of reals whose good rational approximations
-  have denominators confined to a short range.
+  The measure of the a in (0, 1) with a solution of |a - x/y| <= A/y^2 with
+  N <= y <= cN: positive lower bounds in the limit, the limit
+  12 A log c / pi^2 for small A, a bound below 1 for large A and c, and a
+  convergent denominator in [N, cN] on a set of measure at least
+  (3/pi^2)(1 - 1/c^2). Metric context for the convergents of log2(3).
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# erdos_1958_remarks_theory_diophantine_approximation
+# Erdős–Szüsz–Turán (1958): Remarks on the theory of diophantine approximation
 
 [[_index|..]]
 
@@ -32,9 +38,7 @@ log c / pi^2, while Theorem IV shows |S(N,A,c)| < 1 - 1/(40 A^4 c^4 pi) for A >
 Whether f(A,c) exists for all A > 0 and c > 1 is posed as Problem I (P 241), and
 Problem II (P 242) asks the analogous question for R(N,c), the set of a whose
 regular continued fraction has a denominator q_v in [N, cN], with Theorem I at A
-= 1/2 giving the first step. Problem 1001 is Problem I (P 241), the existence
-and form of f(A,c); the paper supplies the theorems above as partial results on
-it and states both open problems P 241 and P 242.
+= 1/2 giving the first step.
 
 Source: <https://users.renyi.hu/~p_erdos/1958-15.pdf>. The file's text layer
 carries no copyright or license line; the journal's record offers the PDF under
@@ -43,12 +47,6 @@ URL for it
 (https://www.impan.pl/en/publishing-house/journals-and-series/colloquium-mathematicum/all/6/1/112202/remarks-on-the-theory-of-diophantine-approximation,
 read 2026-10-02): the Creative Commons Attribution license, with no version
 stated.
-
-**Bears on.** [[../wiki/problems/irrationality/E1001/_index|#1001]]: the
-problem is the paper's Problem I (P 241); Theorems I and II give positive lower
-bounds for lim inf |S(N,A,c)|, Theorem III gives the limit for 0 < A <
-c/(1+c^2), and Theorem IV bounds |S(N,A,c)| below 1 for A > 10, c > 10; the
-paper leaves the existence of f(A,c) open outside the range of Theorem III.
 
 **Results.**
 
@@ -66,3 +64,19 @@ paper leaves the existence of f(A,c) open outside the range of Theorem III.
 - Problem II (P 242): For R(N,c) the set of a in (0,1) whose regular continued
   fraction has a denominator q_v in [N, cN], does lim |R(N,c)| = Phi(c) exist,
   and what is it?
+
+## Bears on
+
+**Bears on.** Context only, not a consumed result. The corpus reads
+$\log_23$ through its continued-fraction convergents:
+[[../wiki/theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441]]
+works on the certified ladder of its first ten convergents $h/q$, and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/three_gap_rotation_port/_index|L526's closed three-gap rotation port]]
+records that no published three-gap or bounded-remainder theorem covers the
+band-renormalized class it would need. This paper is metric. Its theorems
+measure the set of $a$ with a good approximation $x/y$, $N\le y\le cN$, and
+its Corollary, Theorem I at $A=1/2$, gives a convergent denominator in
+$[N,cN]$ on a set of measure at least $(3/\pi^2)(1-1/c^2)$ in the limit: at
+most a generic baseline for how often a window of denominators holds a
+convergent. It says nothing about a single number such as $\log_23$. No lead
+or claim consumes it, and no verdict changes.

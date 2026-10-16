@@ -49,12 +49,3 @@ page image of the print. Not independently reviewed.
 de Ramanujan, Canadian J. Math. 23 (1971), no. 1, 116–130,
 doi:10.4153/cjm-1971-012-6; the edition read is named on the
 [[nicolas_1971_repartition_des_nombres_hautement_composes/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/divisors/E0381/_index|Problem 381]]: the problem asks
-  whether $Q(x)\gg_k(\log x)^k$ for every $k\ge1$, with $Q(x)$ counting the
-  highly composite numbers in $[1,x]$. The theorem's count (numbers less
-  than $X$) differs from that by at most one, and its bound
-  $Q(X)=O((\log X)^{1+c})$ rules out $Q(x)\gg_k(\log x)^k$ for every
-  $k>1+c$, so the answer is no.

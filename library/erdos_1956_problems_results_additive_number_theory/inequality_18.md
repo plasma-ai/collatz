@@ -74,9 +74,7 @@ named on the
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0001/_index|Problem 1]]: the
-  problem asks whether $n$ integers in $\{1,\ldots,N\}$ with distinct
-  subset sums force $N\gg2^n$. Since the powers of 2 give
-  $g(x)\ge\log x/\log2$, that is the paper's open question
-  $g(x)=\log x/\log2+O(1)$. The paper proves the weaker bound
-  $N>2^{n-2}/n^{1/2}$.
+- [[../wiki/theory/g0_cycles/L120_achievable_set_parametrization/_index|L120]]:
+  context only; the counts (17) and (18) are templates for counting sums of
+  powers of 2 such as the cycle numerators, and the source card states the
+  tie.

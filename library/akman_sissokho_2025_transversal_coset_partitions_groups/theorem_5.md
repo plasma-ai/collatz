@@ -52,8 +52,9 @@ and the reduction in the proof of
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: excludes a
-  partition into four cosets of pairwise different indices by mutually
-  commuting subgroups when one index is $2$; the four-cell case without these
-  hypotheses is part of
-  [[akman_sissokho_2025_transversal_coset_partitions_groups/theorem_6|Theorem 6]].
+Context for the residue-class partitions of $\mathbb Z$ behind class
+transpositions
+([[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]),
+as the
+[[akman_sissokho_2025_transversal_coset_partitions_groups/_index|source card]]
+states.

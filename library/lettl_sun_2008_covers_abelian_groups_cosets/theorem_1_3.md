@@ -95,13 +95,9 @@ J. Combin. 22 (2001)).
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E1189/_index|Problem 1189]]: take
-  $G=\mathbb Z$ and $m=1$. If $1<n_1<\cdots<n_k$ is an irreducible covering
-  set and residues $a_i$ make $\{a_i(n_i)\}$ a cover, no class can be
-  dropped, since the remaining moduli would form a covering set; so (1.5)
-  gives $n_t\le2^{k-1}$ and $k\ge1+f(n_t)$ for every $t$. This is the bound
-  $n_k\le2^{k-1}$ recorded for the problem; it is a deduction made here,
-  not a statement of the paper, and Remark 1.2 credits the case
-  $G=\mathbb Z$, $m=1$ to Znám (1975). The paper's sharpness example has
-  the repeated modulus $2^{k-1}$, so it does not show the bound is attained
-  by distinct moduli.
+Context for
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]],
+through the case $G=\mathbb Z$, $m=1$, which bounds the moduli of a
+partition of $\mathbb Z$ into residue classes by its number of classes, as the
+[[lettl_sun_2008_covers_abelian_groups_cosets/_index|source card]] records;
+no corpus page consumes the theorem.

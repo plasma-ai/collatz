@@ -52,13 +52,3 @@ SSSR Ser. Mat. 45 (1981), no. 2, 243--265, 463; English translation, On a
 problem of Littlewood, Math. USSR Izvestija 18 (1982), no. 2, 205--225,
 whose pages are cited here; the edition read is named on the
 [[konyagin_1981_littlewood_problem/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/analysis/E0512/_index|Problem 512]]: with all
-  $a_j=1$ the bound reads $I_{F,R}\ge C\ln(eN)$, which through
-  $\|F\|_1\ge I_{F,R}$ gives the problem's inequality for a set of $N$
-  integers, as the theorem already does; the weighted form goes beyond the
-  problem, which asks only about sets. The paper's statement for integers
-  not necessarily distinct is
-  [[konyagin_1981_littlewood_problem/corollary_2|Corollary 2]].

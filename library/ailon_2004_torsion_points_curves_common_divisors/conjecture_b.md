@@ -65,11 +65,3 @@ gives exponentially growing gcds for hyperbolic matrices in
 $\operatorname{SL}_2(\mathbb Z)$. Their reciprocal eigenvalues satisfy
 $\lambda_1\lambda_2=1$, so they do not contradict the independence
 hypothesis used here.
-
-**Bears on.** This would imply the fixed-pair coprimality subquestion of
-[[../wiki/problems/integer_sequences/E0820/_index|Problem 820]] through the diagonal
-matrix $\operatorname{diag}(2,3)$. Through the same matrix it would give
-$h(n)=3$ for infinitely many $n$ in
-[[../wiki/problems/integer_sequences/E0770/_index|Problem 770]], a negative
-answer to that problem's second question; it would not decide the density
-question or the third question.

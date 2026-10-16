@@ -57,8 +57,9 @@ Elementary divisor-sum estimates; no shifted-square or Euler-product input.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0414/_index|Problem 414]]: an
-  average-size bound for the static frontier of the problem's orbits. The
-  paper states that such moment bounds cannot by themselves prove
-  coalescence (Section 12, p. 34); the theorem makes no progress on the
-  problem.
+- [[../wiki/theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]]:
+  an analogue only, for the graph joining each n to its Collatz image; the
+  source card states the tie. For $T$ it is an average-size bound for the static
+  frontier of the orbits. The paper states that such moment bounds cannot by
+  themselves prove coalescence (Section 12, p. 34); the theorem makes no
+  progress on the coalescence question.

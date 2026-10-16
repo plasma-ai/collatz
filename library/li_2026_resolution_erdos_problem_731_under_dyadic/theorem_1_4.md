@@ -47,11 +47,3 @@ $z_1>z_2$ gives $a=e^{-z_1}$ and $\delta=(C_1/2)e^{-2z_1}$.
 [[li_2026_resolution_erdos_problem_731_under_dyadic/theorem_1_3|Theorem 1.3]]
 (1.1) only. Read depth: claims checked; statement and proof read on the
 print.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0731/_index|Problem 731]]: the
-  two blockwise events are the only consequence of Theorem 1.3 that the
-  paper's no-equivalent result uses (p. 23); through Corollary 1.6 (p. 6)
-  they yield
-  [[li_2026_resolution_erdos_problem_731_under_dyadic/theorem_1_10|Theorem 1.10]].

@@ -93,5 +93,3 @@ card]]; labels and pages are that version's.
 **Read depth.** Claims checked: the statement and both parts of the proof
 were read clause by clause on pp. 14--17, which is how the range difference
 above was found. Nothing here is independently reviewed.
-
-**Bears on.** No erdosproblems.com problem directly.

@@ -51,7 +51,3 @@ was not checked. Nothing here is independently reviewed.
 ## Dependencies
 
 - The proof of [[matomaki_2016_multiplicative_functions_short_intervals/corollary_4|Corollary 4]] (pp. 1050--1051).
-
-## Bears on
-
-No Erdős problem page of the corpus cites this corollary.

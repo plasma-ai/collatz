@@ -1,16 +1,20 @@
 ---
 name: bell_2026_mahler_series_multiplicative_coefficients
-title: "Bell and Smertnig (2026): Mahler Series with Multiplicative Coefficients"
+title: "Bell–Smertnig (2026): Mahler series with multiplicative coefficient sequences"
 desc: |
-  Characterizes multiplicative coefficient sequences of Mahler series;
-  its totient specialization excludes Mahler equations but gives no
-  arithmetic conclusion about the value at one half.
+  In characteristic zero, multiplicative coefficients f of a k-Mahler series
+  are k-regular, with f(p^i m) = g(i) m^r chi(m) for one prime p and all m
+  prime to p, g a linear recurrence and chi multiplicative and eventually
+  periodic; so the totient series is not Mahler. Context for the
+  Mahler-function structure theory behind L699's Mahler bridge.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T15:54:43Z
 updated: 2026-10-07T20:53:42Z
 ---
 
-# Bell and Smertnig (2026): Mahler Series with Multiplicative Coefficients
+# Bell–Smertnig (2026): Mahler series with multiplicative coefficient sequences
 
 [[_index|..]]
 
@@ -52,12 +56,8 @@ It does not adopt the printed corollary without that qualification.
 For the totient coefficients, the decomposition would force an eventually
 periodic function to take infinitely many distinct values on primes.
 The resulting non-Mahler conclusion is a functional statement.
-The [[../wiki/research/leads/totient_binary_series/analytic_sources|research specialization]]
-gives its elementary derivation, a non-Mahler integer series taking a
-rational value at one half, and the resulting limit on this approach.
 
-The source has been read in full as extracted text for that research
-account, with the image coverage recorded there. This extraction checks
+The source has been read in full as extracted text. This extraction checks
 the statement against the p. 2 image and reads the definitions on pp. 4–6,
 the totient example on p. 3, and the proof assembly on p. 27.
 It provides a statement and a proof pointer, not a complete source-proof
@@ -69,9 +69,26 @@ theorems remain external premises. Their original proofs have not been
 read for this filing. Complete proof compilation and its independent
 review remain outstanding; no native verification tier is assigned.
 
-**Bears on.** [[../wiki/problems/irrationality/E0249/_index|Problem 249]]: this excludes
-a finite Mahler equation for its generating function, while leaving the
-irrationality of its value at one half unresolved.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result.
+[[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]
+proves that a non-rational integer solution of H = P + c H(x^s) has an
+irrational 2-adic value at q = (2/3)^D, and its bridge to the published value
+theorem is the rational/transcendental dichotomy of Mahler functions, read in
+[[bell_coons_rowland_2013_mahler_dichotomy/_index|Bell, Coons and Rowland (2013)]]
+and
+[[adamczewski_bell_smertnig_2023_height_gap/_index|Adamczewski, Bell and Smertnig (2023)]].
+Theorem 1.3 adds to that structure theory of Mahler functions, beside
+[[adamczewski_bell_2017_mahler_functions/_index|Adamczewski and Bell (2017)]],
+a classification of the Mahler series whose coefficients are multiplicative,
+and with it a test that a given multiplicative sequence is not Mahler, as for
+the totient series. It does not touch L699's genre, whose series is Mahler by
+construction, and it states nothing about the value of a series at a point.
+The wall's Mahler gradings
+([[../wiki/theory/wall/foundations/L289_exact_mahler_data/_index|L289]]) are
+Mahler's expansions of continuous functions on Z_2, a different object, and
+the paper does not bear on them. No claim or lead cites the source.

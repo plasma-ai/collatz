@@ -1,16 +1,20 @@
 ---
 name: elsholtz_2015_additive_decompositions_sets_restricted_prime_factors
+title: "Elsholtz–Harper (2015): Additive decompositions of sets with restricted prime factors"
 desc: |
-  Shows that certain sets defined by restricted prime factors, including
-  smooth numbers, admit no ternary asymptotic sumset decomposition, settling
-  the ternary version of a conjecture of Sarkozy for small exponents, and
-  sharpens the bounds on hypothetical summands of the primes.
+  Sets defined by restricted prime factors admit no asymptotic sumset
+  decomposition of the kinds studied: smooth numbers have no ternary one,
+  and the integers composed of a finite set of primes, the {2,3}-smooth
+  numbers among them, have no binary one, by Tijdeman's gap theorem. Sumset
+  context for the S-unit shelf and the cycle question.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T17:47:53Z
 ---
 
-# elsholtz_2015_additive_decompositions_sets_restricted_prime_factors
+# Elsholtz–Harper (2015): Additive decompositions of sets with restricted prime factors
 
 [[_index|..]]
 
@@ -83,19 +87,9 @@ primes with sum of log p / p over p <= x, p in T equal to tau log x + C + o(1)
 with 0 < tau < 1. For the primes themselves Theorem 2.6 sharpens known bounds:
 if P ~ A + B then x^(1/2)/(log x log log x) << A(x) << x^(1/2) log log x, and
 likewise for B. The methods combine Selberg's sieve with the large and larger
-sieves plus estimates for sums of general multiplicative functions. Through
-Theorem 2.6 it bears on Erdos problem 431, which asks whether two infinite sets
-have a sumset agreeing with the primes up to finitely many exceptions: it
-narrows the possible sizes of such summands, taken as sets of positive
-integers, and does not decide the problem.
+sieves plus estimates for sums of general multiplicative functions.
 
 Source: <https://arxiv.org/abs/1309.0593v1>.
-
-**Bears on.** [[../wiki/problems/primes/E0431/_index|#431]], through
-[[elsholtz_2015_additive_decompositions_sets_restricted_prime_factors/theorem_2_6|Theorem 2.6]]: if two infinite sets $A$ and $B$ of positive
-integers had a sumset agreeing with the primes up to finitely many exceptions,
-each counting function would lie between $x^{1/2}/(\log x\log\log x)$ and
-$x^{1/2}\log\log x$ up to constants. The paper does not decide the problem.
 
 **Results.** Labels and pages are those of arXiv:1309.0593v1.
 
@@ -127,3 +121,26 @@ $x^{1/2}\log\log x$ up to constants. The paper does not decide the problem.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Sumset context, not a consumed result.
+[[elsholtz_2015_additive_decompositions_sets_restricted_prime_factors/theorem_2_3|Theorem 2.3]]
+shows that for every finite set $T$ of primes the set $Q(T)$ of integers
+composed of primes from $T$, the $\{2,3\}$-smooth numbers when
+$T=\{2,3\}$, is not asymptotically a sumset $A+B$ with both summands of at
+least two elements; its proof uses only the consequence of Tijdeman's gap
+theorem that consecutive elements of $Q(T)$ move apart. The library carries
+the gap theorem on
+[[tijdeman_1973_integers_many_small_prime_factors/_index|Tijdeman (1973)]],
+next to the S-unit equations of
+[[diophantine_s_unit|the S-unit shelf]]. Sums of $\{2,3\}$-smooth terms are
+the material of the cycle question:
+[[../wiki/theory/g0_cycles/L120_achievable_set_parametrization/_index|L120]]
+writes the cycle-equation numerator $\rho$ as a sum of $k$ terms
+$3^{k-1-t}2^{p_t+u_t}$ and a cycle point as $\rho/(2^n-3^k)$. The theorem
+concerns decompositions of the whole set $Q(T)$ up to finitely many
+exceptions, not which integers are sums of $k$ of its elements or
+divisibility by $2^n-3^k$, so it supplies no input to
+[[../wiki/theory/g0_cycles/_index|the cycle area G0]]; no lead or claim
+consumes the source.

@@ -69,11 +69,3 @@ reviewed.
 Mathematical Physics 207 (1999), 43--66, DOI 10.1007/s002200050717, the
 edition read for the
 [[vardi_1999_deterministic_percolation/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/primes/E1212/_index|Problem 1212]]: the theorem
-  describes the infinite component of the problem's graph taken over all of
-  $\mathbf Z^2$ with no restriction on the coordinates. It does not
-  consider paths that avoid coordinate $1$ or pairs of primes and does not
-  address the problem's question.

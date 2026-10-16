@@ -1,23 +1,26 @@
 ---
 name: debruijn_erdos_1949_sequences_points_circle
-title: "de Bruijn–Erdős: Sequences of points on a circle"
+title: "de Bruijn–Erdős (1949): Sequences of points on a circle"
 desc: |
-  De Bruijn and Erdős's 1949 note on the largest and smallest sums of r
-  consecutive gaps of a sequence on the circle: the exact r = 1 constants
-  1/log 2, 1/log 4 and 2, the bounds 1/log(1+1/r), (r/(r+1))/log(1+1/r) and
-  1 + 1/r for general r, and the closing conjecture behind Problem 1221.
+  Universal bounds on the largest and smallest sums of r consecutive gaps
+  cut by the first n points of any sequence on the circle: the exact r = 1
+  constants 1/log 2, 1/log 4 and 2, bounds for general r, and a conjecture.
+  Context for the three-distance gap structure of the rotation by log2 3
+  behind the cf_lock leads.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-28T03:00:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# de Bruijn–Erdős: Sequences of points on a circle
+# de Bruijn–Erdős (1949): Sequences of points on a circle
 
 [[_index|..]]
 
 [[debruijn_erdos_1949_sequences_points_circle/conjecture_p17|conjecture_p17]]: The closing conjecture of the note, that r(Λ_r − 1), r(1 − λ_r) and
 r(μ_r − 1) tend to infinity with r, with its normalization defect and the
-mean-normalized reading recorded; the question behind Problem 1221.
+mean-normalized reading recorded.
 
 [[debruijn_erdos_1949_sequences_points_circle/inequality_3_3|inequality_3_3]]: For every sequence and every r, the upper limit of n times the largest
 r-span is at least 1/log(1 + 1/r), which exceeds r; in mean-normalized form
@@ -38,10 +41,7 @@ all attained by the sequence log_2(2k − 1) reduced mod 1.
 
 N. G. de Bruijn and P. Erdős, *Sequences of points on a circle*, Nederl.
 Akad. Wetensch., Proc. 52 (1949), 14--17 = Indagationes Math. 11 (1949),
-46--49; communicated at the meeting of 18 December 1948; MR 33331. The
-erdosproblems.com key [dBEr49] for Problem 1221; its locator "p. 6" is the
-offprint page (the scan's footer numbers 3--6), which is printed p. 17 of the
-Proceedings and p. 49 of Indagationes.
+46--49; communicated at the meeting of 18 December 1948; MR 33331.
 
 **Edition read.** The copy read for this card is the publisher's PDF from the
 TU/e research portal: a cover sheet carrying the
@@ -125,23 +125,7 @@ Nothing here is independently reviewed.
 The whole note was read on its page images. The five result pages state
 the consumed results in the corpus's words with the note's hypotheses; the
 proofs of Sections 3--5 are summarized on the result pages and were not
-independently checked. The erdosproblems.com statement of Problem 1221
-reproduces the Section 1 definitions and the Section 6 wording, including the
-normalization slip discussed on the conjecture page.
-
-**Bears on.**
-
-- [[../wiki/problems/analysis/E1221/_index|Problem 1221]]: the note is the source of the
-  problem. It supplies the definitions, the exact $r=1$ values, the three
-  general-$r$ bounds that erdosproblems.com quotes, and the conjecture as posed.
-- [[../wiki/problems/number_theory/E0480/_index|Problem 480]]: background only. The
-  Chung--Graham chapter that resolves that problem opens by attributing to
-  this note the bound $1/\log4$ for its clustering measure $\omega$ of a
-  sequence in the unit interval; that constant is $\lambda_1$ here. The
-  note works on the circle. The transfer of the $r=1$ case of (4.3) from the
-  circle to the interval, giving $\omega(\bar x)\le1/\log4$ for every sequence
-  in $[0,1]$, is reconciled (author-recorded) as Proposition 480.1 on
-  [[../wiki/research/erdos_1221/connections|the Problem 1221 connections page]].
+independently checked.
 
 **Results.**
 
@@ -160,3 +144,24 @@ normalization slip discussed on the conjecture page.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The note's bounds hold for
+every sequence on the circle, so they bind in particular the orbit
+$\{n\log_23\}$ of the rotation by $\log_23$: among its first $n$ points the
+largest gap exceeds $(1/\log2-\varepsilon)/n$ for infinitely many $n$
+(Section 3), and the ratio of the largest to the smallest gap exceeds
+$2-\varepsilon$ for infinitely many $n$ ((5.7) with $r=1$), for every
+$\varepsilon>0$. For a rotation the three-distance theorem, carded on
+[[alessandri_berthe_1998_three_distance_theorems/_index|Alessandri–Berthe (1998)]]
+and, in its return-time form, on
+[[slater_1967_pcps/_index|Slater (1967)]], gives the gaps at most three
+lengths, controlled by the continued fraction of the angle; that
+rotation-specific structure is what
+[[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/_index|L441's cf_lock leads]]
+seek to use, notably
+[[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/slater_return_times/_index|the Slater return-time lead]].
+The note proves nothing about rotations, return times or continued
+fractions; it supplies only the floor that every sequence meets, and no lead
+or claim consumes it.

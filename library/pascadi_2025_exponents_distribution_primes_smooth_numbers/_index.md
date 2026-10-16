@@ -1,14 +1,19 @@
 ---
 name: pascadi_2025_exponents_distribution_primes_smooth_numbers
+title: "Pascadi (2025): On the exponents of distribution of primes and smooth numbers"
 desc: |
-  Proves that primes with triply-well-factorable weights and smooth numbers
-  are equidistributed in progressions to moduli up to x^(5/8-epsilon).
+  Proves unconditionally that primes with triply-well-factorable weights and
+  y-smooth numbers, for y between a power of log x and a small power of x,
+  are equidistributed in progressions to moduli up to x^(5/8-epsilon);
+  context for smooth-number and S-unit counting near the cycle equation (G0).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T15:54:55Z
 ---
 
-# pascadi_2025_exponents_distribution_primes_smooth_numbers
+# Pascadi (2025): On the exponents of distribution of primes and smooth numbers
 
 [[_index|..]]
 
@@ -72,15 +77,6 @@ sequences) and a large sieve inequality of Watt.
 
 Source: <https://arxiv.org/abs/2505.00653v2>.
 
-**Bears on.** [[../wiki/problems/additive_bases/E0158/_index|#158]]: indirect
-only, through Theorem 1.3. An exponent of distribution here controls a
-weighted sum over all moduli up to the level for one fixed residue class
-(p. 2), whereas the collision count in the
-[[../wiki/research/leads/two_representation_exponent_frontier/_index|exponent-frontier lead]]
-fixes nested moduli and lets the product residue vary, so the stronger level
-does not by itself give the third-moment bound that lead asks for; the paper
-does not mention the problem.
-
 **Results.** Labels and pages are those of v2.
 
 - [[pascadi_2025_exponents_distribution_primes_smooth_numbers/definition_1_1|Definition 1.1]]
@@ -105,3 +101,21 @@ does not mention the problem.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The cycle equation of
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]],
+x_0 (2^n - 3^k) = sum_i 3^(k-i) 2^(q_i), makes every cycle a relation among
+3-smooth numbers, and
+[[../wiki/theory/g0_cycles/L184_cycle_subsum_nondegeneracy/_index|L184]]
+closes the degeneracy hatch that any S-unit counting route over that equation
+must pass; the [[../wiki/theory/g0_cycles/_index|g0_cycles chapter]] frames
+both. Theorem 1.5, with its smooth-moduli form Theorem 7.1, counts y-smooth
+numbers in residue classes on average over moduli up to x^(5/8-epsilon), and
+Corollaries 1.6 and 7.2 bound how often two linear forms in n are smooth at
+once: the kind of input a density count of smooth values in progressions
+would use. They do not apply as stated. Every estimate needs y at least a
+power (log x)^C, while the terms of the cycle equation are smooth to the fixed
+bound y = 3; the paper counts no S-unit solutions and says nothing about
+2^n - 3^k. No claim or lead cites the source.

@@ -1,14 +1,20 @@
 ---
 name: margolis_2019_herzog_schonheim_conjecture_small_groups
+title: "Margolis–Schnabel (2019): The Herzog-Schönheim conjecture for small groups and harmonic subgroups"
 desc: |
-  Verifies the Herzog-Schonheim conjecture for every group of order below 1440
-  and shows G-harmonic tuples of length at most four are Z-harmonic.
+  Every partition of a group of order below 1440 into two or more cosets
+  repeats an index (the Herzog-Schönheim conjecture there), and the indices
+  of at most four pairwise disjoint cosets in any group are the moduli of
+  disjoint residue classes of Z. Context for the residue-class partitions of
+  Kourovka 21.74; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T14:33:26Z
 ---
 
-# margolis_2019_herzog_schonheim_conjecture_small_groups
+# Margolis–Schnabel (2019): The Herzog-Schönheim conjecture for small groups and harmonic subgroups
 
 [[_index|..]]
 
@@ -65,20 +71,9 @@ G-harmonic tuples for n at most 4; Theorem B reduces to excluding three tuple
 types, handled in Propositions 4.2, 4.3 and 4.5, and Theorem A additionally
 requires excluding the 5-tuples (3, 3r_2, 6r_3, 6r_4, 6r_5) with r_2, ...,
 r_5 pairwise coprime and r_2 odd (Proposition 4.7), a step its proof needs
-only for groups of order 1080. The paper bears on problem 274 by verifying the
-Herzog-Schönheim conjecture for every group of order below 1440.
+only for groups of order 1080.
 
 Source: <https://arxiv.org/abs/1803.03569v1>.
-
-**Bears on.**
-
-- [[../wiki/problems/covering_systems/E0274/_index|#274]]: Theorem A excludes,
-  for every group of order below 1440, an exact covering by two or more
-  cosets of pairwise different sizes; the problem for larger groups is not
-  addressed. Propositions 4.2, 4.3, 4.5 and 4.7 are the four obstructions
-  that the problem's
-  [[../wiki/problems/covering_systems/E0274/claims/2026_08_17_itabe|Itabe claim page]]
-  lists under Depends on.
 
 **Results.** Labels and pages are those of arXiv:1803.03569v1.
 
@@ -110,3 +105,20 @@ nothing is independently reviewed.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context for
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]],
+not a consumed result. Its question (a) asks whether a given element of CT(Z)
+permutes a nontrivial partition of Z into residue classes, and a partition of
+Z into residue classes r(m) is a partition into cosets of the subgroups mZ.
+The Herzog-Schönheim conjecture is the group form of the
+Davenport-Mirsky-Newman-Rado theorem that such a partition into two or more
+classes repeats a modulus. This paper proves the conjecture for every group
+of order below 1440 (Theorem A), and its Theorem B carries index tuples back
+to Z: for n at most 4, the indices of n pairwise disjoint cosets in any group
+are the moduli of n pairwise disjoint residue classes. The paper constrains
+which index sets a coset partition can use; it says nothing about which
+partitions an element of CT(Z) permutes, about cycles, or about
+decidability, and no claim or lead cites it.

@@ -70,10 +70,10 @@ $n$.
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E0498/_index|Problem 498]]: the problem is
-  the plane case, which
-  [[kleitman_1965_lemma_littlewood_offord_distribution_certain_sums/theorem_i|Theorem I]]
-  settles for every $n$. Theorem III, taken with $d=2$, gives the bound
-  only for $n>N_2$ and adds nothing to Theorem I there; it is the
-  paper's partial step toward Erdős's Hilbert-space form of the question,
-  which this page does not credit it with settling.
+- [[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle equation]]:
+  context only, as the
+  [[kleitman_1965_lemma_littlewood_offord_distribution_certain_sums/_index|source card]]
+  explains. Taken with $d=2$, Theorem III gives the bound only for $n>N_2$
+  and adds nothing to
+  [[kleitman_1965_lemma_littlewood_offord_distribution_certain_sums/theorem_i|Theorem I]],
+  which holds for every $n$.

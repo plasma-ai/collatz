@@ -46,5 +46,7 @@ is kept as in the source, although this replacement step itself does not use it.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: normalization of finite covering
-  searches and extremal residue systems.
+Context for the congruence covers of
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's nonlift_congruence_cover route]],
+as the [[mcnew_2026_densities_covering_numbers_abundant_numbers/_index|card]]
+states. No claim consumes it.

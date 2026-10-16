@@ -1,19 +1,20 @@
 ---
 name: alon_1996_polynomial_method_restricted_sums_congruence_classes
+title: "Alon–Nathanson–Ruzsa (1996): The polynomial method and restricted sums of congruence classes"
 desc: |
-  Alon, Nathanson and Ruzsa's 1996 general polynomial method for sums of
-  congruence classes modulo a prime: Theorem 2.1, a coefficient criterion
-  for the size of a restricted sumset, with the sharp bound of Theorem 3.2
-  for sums of one element from each of k+1 sets with all summands distinct,
-  the Dias da Silva–Hamidoune theorem |s^A| ≥ min(p, s|A| - s^2 + 1) as its
-  Theorem 3.3, and the Erdős–Heilbronn bound min(p, 2|A| - 3) as the case
-  s = 2 (Theorem 1.3).
+  Alon, Nathanson and Ruzsa's polynomial method for restricted sums modulo a
+  prime: a coefficient criterion (Theorem 2.1), the sharp bound for sums of
+  distinct summands from k+1 sets (Theorem 3.2) and the Dias da
+  Silva–Hamidoune bound min(p, s|A| - s^2 + 1) (Theorem 3.3); a possible
+  technique for counting the residues mod p that cycle numerators cover.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T14:54:07Z
 ---
 
-# alon_1996_polynomial_method_restricted_sums_congruence_classes
+# Alon–Nathanson–Ruzsa (1996): The polynomial method and restricted sums of congruence classes
 
 [[_index|..]]
 
@@ -53,7 +54,7 @@ Sums of Congruence Classes*, J. Number Theory **56** (1996), no. 2, 404--417,
 article no. 0029, DOI 10.1006/jnth.1996.0029; communicated by Alan C. Woods;
 received June 1, 1994, revised September 30, 1994 (p. 404); the authors at
 Tel Aviv University, Lehman College (CUNY) and the Mathematical Institute of
-the Hungarian Academy of Sciences. Cited as [ANR96] on the problem page. Its
+the Hungarian Academy of Sciences. Its
 reference 1 is the authors' Monthly paper, filed as
 [[alon_1995_adding_distinct_congruence_classes_modulo_prime/_index|alon_1995_adding_distinct_congruence_classes_modulo_prime]],
 which announced this paper as "in preparation"; its reference 4 is Dias da
@@ -212,43 +213,14 @@ Nothing here is independently reviewed.
 
 ## Compiled scope
 
-The paper is compiled at statement depth for its main results and the
-results Problem 476 consumes, each with a result page: Theorem 2.1 (p. 406),
-the general coefficient criterion; Proposition 1.2 (p. 405) and Theorem 3.2
-(p. 410), the bounds for sums with distinct summands; and Theorem 1.3
-(p. 405) and Theorem 3.3 (p. 411), the results Problem 476 consumes. All
+The paper is compiled at statement depth for its main results, each with a
+result page: Theorem 2.1 (p. 406), the general coefficient criterion;
+Proposition 1.2 (p. 405) and Theorem 3.2 (p. 410), the bounds for sums with
+distinct summands; and Theorem 1.3 (p. 405) and Theorem 3.3 (p. 411). All
 were read on the page images; their proofs were followed for structure,
 except that of Theorem 3.3, read in full. Lemmas 2.2 and 3.1 and § 4 are
 mapped above without pages of their own. Nothing here is independently
 reviewed.
-
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0476/_index|#476]]: Theorem 1.3
-(printed p. 405, PDF p. 2), "If $p$ is a prime, and $A$ is a nonempty
-subset of $Z_p$, then $|\{a+a': a,a'\in A,\ a\ne a'\}|\ge\min\{p,2|A|-3\}$",
-is the problem's displayed inequality $|A\hat{+}A|\ge\min(2|A|-3,p)$ (the
-problem's $A\hat{+}A$ is the paper's set of sums of two distinct elements,
-its $2^\wedge A$; for $|A|\le1$ both sides are trivial). The paper labels
-it "([4])", Dias da Silva and Hamidoune, and gives two derivations by the
-polynomial method: from the case $k=1$ of Proposition 1.2 (p. 405), and as
-the case $s=2$ of Theorem 3.3 (p. 411), "The case $s=2$ of the last theorem
-settles a problem of Erdős and Heilbronn." Theorem 3.3 (printed p. 411,
-PDF p. 8), $|s^\wedge A|\ge\min\{p,s|A|-s^2+1\}$ for the sums of $s$
-distinct elements, is the general theorem of Dias da Silva and Hamidoune,
-here stated and proved in a refereed paper from Theorem 3.2; in the form
-"sums of exactly $s$ distinct elements" it also gives the general
-conjecture (73) of Erdős's 1965 lectures, $\min(p,rk-r^2+1)$ distinct sums
-of at most $r$ distinct residues out of $k$, since every sum of exactly $r$
-distinct elements is a sum of at most $r$ (a filing observation, not a
-claim the paper makes). The original paper of Dias da Silva and Hamidoune
-is filed separately (reference 4 above), and this paper's proofs of
-Theorems 1.3 and 3.3 are its own, not that paper's. The paper's own results
-behind those proofs bear on the problem only through them: Proposition 1.2
-(p. 405) with $k=1$, $A_0=A$, $A_1=A-\{a\}$ gives the problem's bound
-$2|A|-3$ when $2|A|-1\le p+2$, the paper's first route to Theorem 1.3;
-Theorem 3.2 (p. 410) with $k=1$ and $A_0=A_1=A$, $|A|\ge2$, gives
-$\min(p,2|A|-3)$, the route through Theorem 3.3, and its sharpness example
-$\{1,\ldots,b\}$ attains the problem's bound; Theorem 2.1 (p. 406) is the
-criterion from which both are derived and does not mention the problem.
 
 **Results.**
 
@@ -275,3 +247,20 @@ criterion from which both are derived and does not mention the problem.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result. In
+[[../wiki/theory/g0_cycles/_index|the cycle chapter (G0)]], a T-cycle with
+$k$ odd steps among $n$ pins a parity vector $q$, $0=q_1<\cdots<q_k\le n-1$,
+whose numerator $\rho(q)=\sum_i3^{k-i}2^{q_i}$ lies in the class $0$ modulo
+every prime $p\notin\{2,3\}$ dividing $2^n-3^k$, and
+[[../wiki/theory/g0_cycles/L59_unipotent_transfer_matrix_identity/_index|L59, the exact residue census of the cycle numerator]]
+counts the admissible $q$ in each class mod $p$ without bounding how many
+classes are reached. Theorems 3.2 and 3.3 here bound from below how many
+residues modulo a prime the sums of distinct summands must cover, a
+possible technique for showing that the values of $\rho$ fill many classes
+mod $p$. They do not apply as stated: their restriction is that the
+summands be distinct, while that of $\rho$ is that the positions increase,
+and its summands carry the weights $3^{k-i}$. No claim or lead cites the
+source.

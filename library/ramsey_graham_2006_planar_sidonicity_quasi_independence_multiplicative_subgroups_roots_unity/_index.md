@@ -1,18 +1,20 @@
 ---
 name: ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity
-title: "Planar Sidonicity and quasi-independence for multiplicative subgroups of the roots of unity"
+title: "Ramsey–Graham (2006): Planar Sidonicity and quasi-independence for multiplicative subgroups of the roots of unity"
 desc: |
-  Ramsey and Graham study which sets of roots of unity are Sidon,
-  independent or quasi-independent in the additive group of the complex
-  numbers, with a square-free coset reduction, a local form of Pisier's
-  criterion, and exact values of the largest quasi-independent subset of
-  the n-th roots of unity for several families of n.
+  Which sets of n-th roots of unity support a vanishing sum with coefficients
+  in Z or in {0, ±1}: a square-free coset reduction, layer and spike tests,
+  a local Pisier criterion for Sidon sets, and the largest quasi-independent
+  sets for several families of n. A possible technique for the
+  classification step of the small-order strata sieve on L526.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T02:43:17Z
 updated: 2026-10-08T16:43:12Z
 ---
 
-# Planar Sidonicity and quasi-independence for multiplicative subgroups of the roots of unity
+# Ramsey–Graham (2006): Planar Sidonicity and quasi-independence for multiplicative subgroups of the roots of unity
 
 [[_index|..]]
 
@@ -90,6 +92,9 @@ publisher's article page states "© Copyright 2006 Pacific Journal of
 Mathematics. All rights reserved."
 (https://msp.org/pjm/2006/225-2/p08.xhtml, read 2026-10-02), every other right
 reserved.
+
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
 
 Read status: claims checked. The statements with result pages below were
 read clause by clause on the printed pages; their proofs were read for
@@ -171,28 +176,43 @@ coordinate direction by coordinate direction.
   set of all roots of unity is Sidon, while $\sup_n\Psi(n)/\phi(n)<\infty$
   would prove that it is not; it leaves the question open.
 
-## Relation to E0774
+## Bears on
 
-The paper supplies a structured finite model in which both extraction density
-and covering by quasi-independent classes can be studied. Quasi-independence
-of a set of complex numbers is the problem's dissociation (distinct subset
-sums), transplanted from the natural numbers to the roots of unity. The paper
-does not produce unbounded quasi-independent covering numbers with a uniform
-extraction constant, and it does not mention Erdős or study sets of natural
-numbers. Its additive relations are in $\mathbb C$, not in the cyclic exponent
-group, so a transfer to integer dissociation still needs a carry-free or
-relation-preserving embedding.
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0774/_index|E0774]]: the
-result pages above concern the roots-of-unity analogue of the problem, in
-which quasi-independence in $\mathbb C$ plays the part of dissociation;
-Theorem 3.1 localizes the problem's proportional-extraction hypothesis for
-roots of unity, Theorem 1.4 and Proposition 7.5 give finite covers by
-independent or quasi-independent sets in special cases, and Theorems 4.1,
-6.3 and 7.4 determine or bound $\Psi(n)$, the size of a largest
-quasi-independent subset of $T_n$, which measures extraction density there. None
-of them concerns sets of natural numbers, and none settles the problem in either
-direction.
-
-No file of this source is held: no license on record permits its redistribution,
-and the card cites the edition it names above.
+**Bears on.** A possible technique, not a consumed result, for sub-problem
+(a) of
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/_index|the small-order strata sieve]]
+on [[../wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]].
+The route's third branch, a nonzero relation polynomial $R_d$ divisible by
+$\Phi_d$, is a vanishing sum of $d$-th roots of unity, and its recorded
+witness $R_6=(T-1)(T^3+1)$ has coefficients in $\{0,\pm1\}$: a
+quasirelation on $Z_6$ in the sense of
+[[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/definition_1_1|Definition 1.1]].
+The route repairs that branch with the vanishing-sum classification of Mann,
+of
+[[conway_jones_1976_trigonometric_diophantine_equations_vanishing_sums_roots_unity/_index|Conway and Jones]]
+and of Dvornicich and Zannier, followed by a realizability check on closure
+words, and this paper bears on the classification half. The rational
+relations on $Z_n$ form a space of dimension $n-\phi(n)$
+([[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/proposition_1_2|Proposition 1.2]]
+with Corollary 1.3).
+[[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/theorem_2_12|Theorem 2.12]]
+decides coset by coset of $T_{\tilde n}$, $\tilde n$ the product of the
+distinct primes dividing $n$, whether a set supports a nonzero relation or
+quasirelation, and its restatement on p. 328 writes every relation as a sum
+of characteristic functions of cosets of nontrivial subgroups of
+$Z_{\tilde n}$; so the route's recorded orders $d=18$ and $28$ reduce to
+cosets of $T_6$ and $T_{14}$. When a prime divides $n$ exactly once,
+[[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/corollary_2_11|Corollary 2.11]]
+and
+[[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/theorem_5_5|Theorem 5.5]]
+test a set one layer at a time. The route's probe asks a support-local
+question, whether each support's relation space is spanned by the signed
+prime polygons it contains; among the results recorded here the nearest is
+Theorem 6.5, for $pq$-th roots with $p\ne q$ odd primes, stated without a
+printed proof (on the
+[[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/theorem_6_4|Theorem 6.4]]
+page). The paper works over the complex numbers alone: it says nothing about
+which polygon combinations closure words realize, about the
+characteristic-zero lift the route leaves untested, or about the handoff of
+polygon pieces to the two-term-reducible strata. No lead or claim consumes
+it, and no verdict changes.

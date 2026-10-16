@@ -49,12 +49,3 @@ value.
 ## Dependencies
 
 [[chojecki_2026_truncated_congruence_sieves_erdos_problem_25/lemma_2_1|Lemma 2.1]].
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]]: answers
-  the problem's question yes for every sequence of moduli with
-  $\sum_i1/n_i<\infty$ and any residue classes; it does not touch the case of
-  a divergent sum. The pending partial claim on
-  [[../wiki/problems/integer_sequences/E0025/claims/2026_03_19_chojecki|its claim page]]
-  records it.

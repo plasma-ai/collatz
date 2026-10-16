@@ -146,6 +146,3 @@ the claimed theorem or adds a conjectural input.
 **Dependencies.** [[fornal_2026_large_gcd_disjoint_residue_classes/graph_weights|Graph normalization]],
 [[fornal_2026_large_gcd_disjoint_residue_classes/lemma_4_1|Lemma 4.1]], [[fornal_2026_large_gcd_disjoint_residue_classes/lemma_5_1|Lemma 5.1]], and CRT.
 The sieve partition is not needed for this proposition.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]], through
-[[fornal_2026_large_gcd_disjoint_residue_classes/corollary_1_2|Corollary 1.2]].

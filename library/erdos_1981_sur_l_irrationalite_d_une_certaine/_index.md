@@ -1,14 +1,19 @@
 ---
 name: erdos_1981_sur_l_irrationalite_d_une_certaine
+title: "Erdős (1981): Sur l'irrationalité d'une certaine série"
 desc: |
-  Proves that the sum of a-n over two to the a-n is irrational for every
-  integer sequence whose consecutive gaps tend to infinity.
+  If integers a_1 < a_2 < ... have gaps a_{n+1} - a_n tending to infinity,
+  the sum of a_n/2^{a_n} is irrational, by an elementary fractional-part
+  argument. A real-number analogue of the growing-gap two-value extension in
+  L527's Tschakaloff ramp-seed lead, which works 2-adically.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T17:47:40Z
 ---
 
-# erdos_1981_sur_l_irrationalite_d_une_certaine
+# Erdős (1981): Sur l'irrationalité d'une certaine série
 
 [[_index|..]]
 
@@ -81,13 +86,20 @@ The copy read for this card is the four-page reprint at the address above.
 **Read status.** Claims checked: the statements above were read clause by
 clause on the printed pages; the proof was read for structure only.
 
-**Bears on.** [[../wiki/problems/irrationality/E0260/_index|#260]] (the
-problem's question is the paper's p. 765 conjecture; the Théorème proves
-irrationality for the sequences whose gaps tend to infinity, which satisfy
-a_n/n → ∞, and says nothing about other such sequences),
-[[../wiki/problems/irrationality/E0259/_index|#259]] (the p. 768 remark
-records that Erdős could not settle the problem's series, the sum of
-g_n/2^{g_n} over the squarefree numbers; the paper proves nothing about it)
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The growing-gap two-value
+extension in
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's Tschakaloff ramp-seed lead]]
+gives a candidate, conditional theorem: the 2-adic seed of a word whose runs
+and gaps grow linearly is irrational once the gap growth is large enough
+against the run growth, by a theorem of Väänänen and Wallisser on Tschakaloff
+values. The
+[[erdos_1981_sur_l_irrationalite_d_une_certaine/theorem_p765|Théorème]] is
+the real-number analogue in the shape of its hypothesis: gaps tending to
+infinity force a binary series to be irrational. It concerns the real sum of
+a_n/2^{a_n}, not a 2-adic seed, and it supplies no 2-adic statement; the lead
+neither cites nor uses it, and no claim consumes it.

@@ -76,8 +76,6 @@ Deshouillers-Iwaniec estimates, all cited from the literature.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0158/_index|Problem 158]]: the paper
-  does not mention the problem. Theorem 1.1 is an average over moduli with
-  triply well factorable weights in one fixed residue class; it gives no
-  estimate for a single modulus or for varying residues, and says nothing
-  about sets with at most two representations as a sum of two elements.
+- [[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|The conditional-routes market under L315]]:
+  context only, for the sieve behind its GRH-ARTIN row's prime reservoir; the
+  source card states the tie.

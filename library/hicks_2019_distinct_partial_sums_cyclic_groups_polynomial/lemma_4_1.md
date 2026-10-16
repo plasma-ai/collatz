@@ -68,13 +68,3 @@ exactly the nonzero elements of $\mathbb Z_{2r+1}$, each once.
 ## Dependencies
 
 None in this paper.
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0475/_index|Problem 475]]: the
-  rotational sequencings built here are the input to
-  [[hicks_2019_distinct_partial_sums_cyclic_groups_polynomial/theorem_4_6|Theorem 4.6]]
-  (sets of size $p-3$ with nonzero sum); their three consecutive entries
-  $\delta_{r-1},r,-\delta_{r-1}$ are what the deduction on that page uses
-  for the zero-sum sets of size $p-3$, a deduction made in this library,
-  not in the paper.

@@ -1,15 +1,19 @@
 ---
 name: michelen_2025_convergent_points_random_power_series_unit
+title: "Michelen–Sawhney (2025): Convergent points for random power series on the unit circle"
 desc: |
-  Proves that a random sign power series with coefficients of size o(1/sqrt n)
+  Proves that a random-sign power series whose coefficients are o(1/sqrt n)
   almost surely converges on a set of Hausdorff dimension one on the unit
-  circle.
+  circle. Context for boundary behaviour on the unit circle in the orbit
+  generating-function lane; not consumed.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# michelen_2025_convergent_points_random_power_series_unit
+# Michelen–Sawhney (2025): Convergent points for random power series on the unit circle
 
 [[_index|..]]
 
@@ -37,12 +41,9 @@ events controlling partial sums along a sparse sequence of scales
 N_1 < N_2 < ..., whose ratios N_{i+1}/N_i tend to infinity, lying between
 (log N_i)^omega(1) and N_i^o(1) (p. 2; display (2.1), p. 4). It replaces
 Rademacher by Gaussian coefficients via a Lindeberg argument and then applies
-the Gaussian correlation inequality. This settles Erdős's question recorded as
-Problem 527.
+the Gaussian correlation inequality. This settles Erdős's question.
 
 Source: <https://arxiv.org/abs/2509.02729v1>.
-
-**Bears on.** [[../wiki/problems/analysis/E0527/_index|#527]]
 
 **Results.**
 
@@ -60,3 +61,18 @@ Source: <https://arxiv.org/abs/2509.02729v1>.
   proof shows the partial sums form a Cauchy sequence.
 - Lemma 2.5: Lindeberg-type comparison replacing the Rademacher coefficients by
   Gaussian ones so the Gaussian correlation inequality applies.
+
+## Bears on
+
+**Bears on.** Context only, not a consumed result.
+[[../wiki/theory/g2_divergence/gf/_index|The orbit generating-function lane]]
+studies the power series F_n(z) = sum_k C^k(n) z^k of a Collatz orbit, whose
+radius of convergence lies in [sqrt(2/3), 1] and is exactly 1 on one divergent
+stratum, and
+[[bell_lagarias_2014_genfun_natural_boundaries/_index|Bell–Lagarias (2014)]]
+prove that 3x+k inverse-orbit generating functions almost always have the
+unit circle as a natural boundary. This paper treats a different class of
+series, with independent random signs and deterministic coefficients of size
+o(1/sqrt n), and its conclusion holds almost surely over the signs. It proves
+nothing about a series with fixed integer coefficients, such as an orbit's or
+an inverse orbit's, and no claim or lead cites it.

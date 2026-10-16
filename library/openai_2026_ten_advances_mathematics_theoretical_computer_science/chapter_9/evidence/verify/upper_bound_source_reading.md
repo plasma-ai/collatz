@@ -46,8 +46,9 @@ sources of generated incoming links.
 
 Let O be the
 [[openai_2026_ten_advances_mathematics_theoretical_computer_science/_index|OpenAI source home]]
-and F the
-[[ramsey_theory/fettes_kramer_radziszowski_2004_upper_bound_62/_index|FKR source home]].
+and F the source home of Fettes, Kramer and Radziszowski (2004), *An Upper
+Bound of 62 on the Classical Ramsey Number R(3,3,3,3)*, which the library does
+not hold.
 
 - O/chapter_9/factorial_upper_bound.md:
   [reviewed derivation](../assets/upper_reviewed_derivation.md).

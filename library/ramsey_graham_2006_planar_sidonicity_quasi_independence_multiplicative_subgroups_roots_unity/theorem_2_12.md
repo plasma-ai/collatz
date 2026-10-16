@@ -51,10 +51,3 @@ a (quasi)relation supported on $E$ to one coset of $Z_{\tilde n}$ gives a
 - Corollary 2.7 (p. 335): the characteristic functions of $Z_{\tilde n}$ and
   of all cosets of nontrivial subgroups of $Z_{\tilde n}$ indexed as in
   (2--3) form a basis of the relations on $Z_n$.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: the coset
-  separation of relations among roots of unity, which the problem's research
-  guide uses for the roots-of-unity analogue; it concerns complex roots of
-  unity only and settles nothing about the problem.

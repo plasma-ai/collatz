@@ -42,14 +42,3 @@ prove.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E1195/_index|Problem 1195]]: the problem takes
-  a set of infinite measure in which no ratio of two distinct elements is an
-  integer and asks how fast its measure in $(0,x)$ can grow; Schmidt's
-  question is whether a set of positive reals with this property can have
-  infinite measure at all, and the paper's
-  footnote records only Erdős's report that Szemerédi can show it can. The
-  page bears on the problem's background and says nothing about the growth
-  rate it asks for.

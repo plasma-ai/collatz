@@ -1,15 +1,20 @@
 ---
 name: yasufuku_2026_gcd_inequalities_arising_from_codimension_2_blowups
-title: "Yasufuku: GCD inequalities arising from codimension‐2 blowups"
+title: "Yasufuku (2026): GCD inequalities arising from codimension‐2 blowups"
 desc: |
-  Unconditional GCD inequalities from codimension-two blowups and the precise
-  hypotheses and penalty terms relevant to Problem 699 at index 3.
+  Yasufuku proves, without Vojta's conjecture, a gcd upper bound for two forms
+  whose common zeros are a codimension-2 complete intersection avoiding the
+  coordinate points, with an epsilon threshold strictly between d - 1 and d
+  for two forms of degree d; a gcd tool in the line of Levin (2019) for the
+  gcd routes on the cycle question (L372's gcd door, L526's S-unit route).
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-22T17:32:03Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# Yasufuku: GCD inequalities arising from codimension‐2 blowups
+# Yasufuku (2026): GCD inequalities arising from codimension‐2 blowups
 
 [[_index|..]]
 
@@ -32,8 +37,6 @@ with its version unstated; the publisher's article page could not be read on
 Yu Yasufuku, "GCD inequalities arising from codimension‐2 blowups," Bulletin of
 the London Mathematical Society, 58(4), e70349, 2026.
 https://doi.org/10.1112/blms.70349
-
-**Bears on:** [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]].
 
 ## Overview
 
@@ -101,58 +104,26 @@ because proper intersection fails. Finally, Theorem 1.4 (p. 4) proves the
 parallel Nevanlinna-theoretic upper bound for the simultaneous counting function
 of two divisors and a Zariski-dense holomorphic curve.
 
-## Relation to E699
+## Bears on
 
-Write the variables of E699 as $N,i,j$ to avoid confusing $N$ with the paper’s
-ambient dimension. Set
-
-$$
-G_{N,i,j}=\gcd\!\left(\binom Ni,\binom Nj\right).
-$$
-
-For every prime $p$,
-
-$$
-v_p(G_{N,i,j})=\min\!\left(v_p\!\binom Ni,v_p\!\binom Nj\right).
-$$
-
-Thus E699 asks whether $\sum_{p\geq i}\min(v_p\binom Ni,v_p\binom Nj)\log p>0$.
-A counterexample is exactly an eligible triple for which $G_{N,i,j}$ is
-supported entirely on the finite set of primes $p<i$. This local minimum is
-formally analogous to the blowup identity (5), while the sum over all places
-corresponds to (6).
-
-The analogy does not yield a direct application of Theorem 1.2. For fixed $i<j$,
-the natural polynomial representatives
-
-$$
-A_r(X,Y)=\prod_{a=0}^{r-1}(X-aY)=r!\binom{X/Y}{r}Y^r
-$$
-
-satisfy $A_i\mid A_j$. Hence their common zero scheme has a codimension-$1$
-component, contrary to the codimension-$2$ complete-intersection hypothesis of
-Theorem 1.2; moreover, the one-parameter binomial family naturally lives in
-$\mathbb P^1$, where the required codimension-$2$ setup is unavailable.
-Replacing the binomial polynomials by the integral falling factorials also
-introduces the factors $i!$ and $j!$, which can alter the exact assertion that a
-common prime is at least $i$. Keeping rational coefficients avoids that scaling
-but invokes the paper’s warning after (6) that $\operatorname{GCD}^{+}$ need not
-be the literal integer GCD.
-
-One could try to encode the values using additional projective coordinates and
-different forms, but the paper supplies no such construction. Even then, its
-estimate holds only outside a form-dependent proper Zariski-closed set; the
-one-parameter curve representing varying $N$ could lie in that set. The forms
-and their degrees would also vary with $i,j$, whereas E699 requires a uniform
-assertion over all eligible triples.
-
-Conceptually, (5)–(7) provide a useful geometric language for the *total* common
-valuation, and Theorem 1.2 could enter a contradiction argument if an admissible
-encoding, avoidance of the exceptional set, and an independent lower bound for
-$G_{N,i,j}$ were available. But the theorem is an upper bound for the total GCD,
-not a lower bound and not a prime-support theorem; varying $S$ does not isolate
-or force a positive contribution from primes $p\geq i$. It therefore neither
-proves E699 nor excludes its counterexamples. Its relevance is methodological
-and currently weak: it explains how simultaneous divisibility can be represented
-by an exceptional divisor, while the decisive large-prime step required by E699
-is absent.
+**Bears on.** On the cycle question of
+[[../wiki/theory/g0_cycles/_index|the G0 chapter]],
+[[../wiki/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|L372's bcz_gcd_upper_bound door]]
+reads "no nontrivial cycles" as a gcd upper bound,
+log gcd(rho(w), 2^A − 3^K) ≤ eps A off the trivial-necklace powers, with
+rho(w) a sum of products of powers of 2 and 3, and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/_index|L526's s_unit_ascent_path route]]
+needs that bound in effective form at its link 8 and surveys the
+Vojta-for-blowups gcd family (Silverman's conditional bound, Levin's
+unconditional toric cases) as its conditional overlay. This paper is an
+unconditional, weaker analogue of Silverman's conjectural bound in that
+family, in the line of
+[[levin_2019_gcd_vojta_blowups/_index|Levin (2019)]]: Theorem 1.2 bounds the
+gcd of two fixed forms whose common zeros are a codimension-2 complete
+intersection avoiding the coordinate points, outside a proper Zariski-closed
+set that may depend on the forms. It is a possible technique source for
+those routes, not a consumed result. It does not give the door's bound: its
+forms are fixed before the point varies, while the door's target moves with
+the word, and its epsilon must exceed a threshold that for two forms of equal
+degree d lies strictly between d − 1 and d, so it is not an arbitrary small
+epsilon. No claim cites it and no lead is opened.

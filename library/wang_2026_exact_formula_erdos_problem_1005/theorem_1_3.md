@@ -3,7 +3,7 @@ name: wang_2026_exact_formula_erdos_problem_1005/theorem_1_3
 title: "Theorem 1.3 (p. 1): the exact value of f(n) for every n >= 4, with fifteen exceptions to f(n) = U(n) (claimed, computer-assisted)"
 desc: |
   The claimed computer-assisted theorem of the 2026 Wang-Xie-Zhao preprint:
-  for every n >= 4 the Problem 1005 function equals van Doorn's upper bound
+  for every n >= 4 the Farey function f(n) equals van Doorn's upper bound
   U(n), except that it is U(n) - 2 for n = 15, 27 and U(n) - 1 for thirteen
   further n up to 91; an AI-assisted preprint, compiled at statement depth only.
 created: 2026-10-08T15:17:26Z
@@ -64,10 +64,3 @@ reduction and the paper's Lemma 3.2 and Theorem 4.1; van Doorn's
 [[doorn_2025_improved_bounds_mayer_erdos_phenomenon_similarly/theorem_1|Theorem 1]]
 (the upper bound $f(n)\le U(n)$, the paper's Theorem 1.1); the authors'
 enumeration and program (not run here).
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E1005/_index|Problem 1005]]: claims the
-  exact value of $f(n)$ for every $n\ge4$, which contains van Doorn's
-  conjecture $f(n)=U(n)$ for $n\ge92$; an unrefereed, AI-assisted,
-  computer-assisted preprint, not a status source for the page.

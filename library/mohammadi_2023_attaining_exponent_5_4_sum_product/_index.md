@@ -1,14 +1,19 @@
 ---
 name: mohammadi_2023_attaining_exponent_5_4_sum_product
+title: "Mohammadi–Stevens (2023): Attaining the exponent 5/4 for the sum-product problem in finite fields"
 desc: |
-  Raises the finite-field sum-product exponent to 5/4: for small sets A the
-  larger of the sum set and product set has size at least about |A|^(5/4).
+  For A in a field of characteristic p != 2, with |A| << p^(1/2) when p > 0,
+  the larger of |A +- A| and |AA| is at least about |A|^(5/4), improving the
+  exponent 11/9. Context for the exponential-sums shelf: the sum-product
+  line behind the Bourgain-Glibichuk-Konyagin bounds over small subgroups.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T20:53:40Z
 ---
 
-# mohammadi_2023_attaining_exponent_5_4_sum_product
+# Mohammadi–Stevens (2023): Attaining the exponent 5/4 for the sum-product problem in finite fields
 
 [[_index|..]]
 
@@ -37,13 +42,9 @@ separately, using Rudnev's regularisation technique as recorded by Xue and the
 Stevens-de Zeeuw point-line incidence bound in positive characteristic. The
 authors remark that the p-constraint |A| << p^{1/2} could likely be relaxed for
 the difference and ratio variants using a Plunnecke-Ruzsa type result in place
-of their Lemma 1, but they do not optimize it. This bears on problem 52, the
-Erdos-Szemeredi sum-product problem, by supplying the best finite-field exponent
-of its time for small sets.
+of their Lemma 1, but they do not optimize it.
 
 Source: <https://arxiv.org/abs/2103.08252v3>.
-
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0052/_index|#52]]
 
 **Results.**
 
@@ -52,3 +53,25 @@ Source: <https://arxiv.org/abs/2103.08252v3>.
   for all four choices of the two binary operations.
 - Theorem 1 (quoted): Rudnev, Shakan and Shkredov: for A subset of F_p^* with
   |A| < p^{36/67}, max{|A + A|, |A A|} >> |A|^{11/9} up to logarithms.
+
+## Bears on
+
+**Bears on.** Context on the
+[[number_theory_exponential_sums|exponential-sums shelf]], not a consumed
+result. The
+[[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain–Glibichuk–Konyagin]]
+bounds for exponential sums over multiplicative subgroups of F_p of order at
+least p^delta come from a sum-product theorem in F_p, and
+[[kowalski_2024_exponential_sums_small_subgroups/_index|Kowalski (2024)]]
+gives an account of that proof; this paper raises the sum-product exponent for
+sets below p^{1/2} to 5/4. It proves no exponential-sum bound, and its theorem
+concerns an arbitrary set in a field, so it says nothing directly about a
+subgroup or about a composite modulus such as 2^A - 3^K. On the corpus side,
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion/_index|L528's ladder-slicing lead]]
+names short exponential sums over ⟨2⟩ modulo 2^A - 3^K as the one place the
+sum-product circle could beat its generic threshold, and
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/import_triviality_frontier/_index|L568's import-triviality frontier]]
+records the complete-sum subgroup bodies, Bourgain–Glibichuk–Konyagin among
+them, as dead below D^{3/4} at its conductors, where interval length and not
+subgroup size is the obstruction. This paper addresses neither obstruction, and
+no lead or claim consumes it.

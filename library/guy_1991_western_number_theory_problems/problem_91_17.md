@@ -5,7 +5,7 @@ desc: |
   Erdős's 1991 question whether every representation 1 = 1/x_1 + ... +
   1/x_n has a gap x_{i+1} − x_i of at least 3, with {2,3,6} showing that
   more than 3 cannot be asked and the guess that bounded gaps allow only
-  finitely many solutions; the question of Problem 287.
+  finitely many solutions.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -45,13 +45,3 @@ None. The set poses the questions and stops.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/unit_fractions/E0287/_index|Problem 287]]: the first
-  question is the problem's, for representations by at least two distinct
-  integers greater than $1$, and $\{2,3,6\}$ is the example the problem's
-  page uses to show that the bound $3$ cannot be raised. The guesses that
-  $\{2,3,6\}$ is the only representation with maximal gap at most $3$, and
-  that each bound $k$ on the gaps allows finitely many representations, go
-  beyond the problem's statement. The set records no result on any of them.

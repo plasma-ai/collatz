@@ -1,14 +1,20 @@
 ---
 name: xiong_2006_problem_erdos_szusz_turan_diophantine
+title: "Xiong–Zaharescu (2006): A problem of Erdős–Szüsz–Turán on diophantine approximation"
 desc: |
-  Reproves existence of the Erdos-Szusz-Turan limiting measure for all
-  parameters and shows the mass is uniformly spread over every subinterval.
+  The measure of the xi in [0, 1] with a reduced approximation
+  |q xi - a| <= alpha/q for some q in [m, mc] tends to a limit for all
+  alpha > 0 and c >= 1, spread uniformly over subintervals. Metric
+  context for the convergent theory on the rational-approximation
+  shelf; not consumed.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# xiong_2006_problem_erdos_szusz_turan_diophantine
+# Xiong–Zaharescu (2006): A problem of Erdős–Szüsz–Turán on diophantine approximation
 
 [[_index|..]]
 
@@ -33,8 +39,7 @@ mu(S_I(m,alpha,c)) = |I| rho(alpha,c), so the limiting mass is uniformly
 distributed across [0,1]. The method recasts the problem in terms of how
 visible lattice points subject to congruence conditions are spaced, which leads
 to counting modular inverses in residue classes and to Kloosterman sum
-estimates. This is the reference for problem 1001, the Erdos-Szusz-Turan
-diophantine approximation problem.
+estimates.
 
 Source:
 <https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/125/2/82295/a-problem-of-erdos-8211-szusz-8211-turan-on-diophantine-approximation>.
@@ -45,11 +50,27 @@ names no version or URL for it
 read 2026-10-02): the Creative Commons Attribution license, with no version
 stated.
 
-**Bears on.** [[../wiki/problems/irrationality/E1001/_index|#1001]]
-
 **Results.**
 
 - theorem_1: For any alpha > 0, c >= 1 and any subinterval I of [0,1],
   lim_{m->inf} mu(S_I(m,alpha,c)) exists and equals |I| rho(alpha,c).
 - theorem_2: New proof that rho(alpha,c) = lim_{m->inf} mu(S(m,alpha,c)) exists
   for all alpha > 0 and c >= 1, with explicit formulas for its computation.
+
+## Bears on
+
+**Bears on.** The paper is metric Diophantine approximation with the
+denominators confined to a window [m, mc]: it shows that the measure of the
+xi in [0, 1] with a reduced approximation |q xi - a| <= alpha/q for some q in
+the window has a limit, and that the limiting mass is spread uniformly over
+subintervals. For alpha < 1/2 every such a/q is a convergent of xi, by
+Legendre's criterion
+([[khinchin_continued_fractions/theorem_19|Khinchin's Theorem 19]]), so for
+those alpha the limit is the measure of the xi having a convergent of that
+quality with its denominator in the window. That is context for
+[[diophantine_rational_approximation|the rational-approximation shelf]],
+whose convergent theory sits on
+[[khinchin_continued_fractions/_index|Khinchin's card]], not a consumed
+result: the theorems are statements about Lebesgue measure in xi, say
+nothing about a single number such as log_2 3, and no page of the corpus
+consumes them.

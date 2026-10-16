@@ -1,16 +1,20 @@
 ---
 name: zribi_2026_conditional_sharp_estimate_erdos_problem_1190
+title: "Zribi (2026): A conditional sharp estimate for Erdős Problem 1190"
 desc: |
-  Shows, assuming the sharp asymptotic for the maximum number of disjoint
-  residue classes with distinct moduli at most N, that the supremum of
-  reciprocal moduli sums for disjoint classes with distinct moduli above m
-  is exp of minus (1+o(1)) times the square root of log m log log m.
+  Assuming that the largest family of pairwise disjoint residue classes with
+  distinct moduli up to N has N L(N)^(-1+o(1)) members, L(x) =
+  exp(sqrt(log x log log x)), derives that the supremum of reciprocal moduli
+  sums of such families with all moduli above m is L(m)^(-1+o(1)). Context
+  on disjoint residue-class families for the partitions of Kourovka 21.74.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-17T10:55:00Z
 updated: 2026-10-08T14:49:45Z
 ---
 
-# zribi_2026_conditional_sharp_estimate_erdos_problem_1190
+# Zribi (2026): A conditional sharp estimate for Erdős Problem 1190
 
 [[_index|..]]
 
@@ -27,14 +31,13 @@ identifier is named in the note.
 
 The copy read for this card is the author's TeX PDF (pdfTeX, created
 28 April 2026; five pages with a clean text layer; 320,306 bytes).
-Provenance: downloaded in the repository's survey download set of
-September 2026; the problem page links a Google Drive copy at
+Provenance: downloaded in a survey download set of September 2026; a Google
+Drive copy is at
 <https://drive.google.com/file/d/1QcMV27Haw0_jvH17X1H3yofy7D6j1LVQ/view>,
 and whether the copy read was downloaded from that address was not
 recorded. No other version is known here. No notice is printed in
 that PDF, no arXiv record for the note was found (query read 2026-10-02), and
-the Google Drive copy the problem page links states no terms; the term is
-unstated.
+the Google Drive copy states no terms; the term is unstated.
 
 Reading depth is claims checked for Theorem 1 (p. 2). The whole five-page
 argument (Lemmas 1 and 2, Sections 3 and 4) was also read in full and is
@@ -74,17 +77,28 @@ recorded depth stays at claims checked.
 
 The whole note was read on the printed pages; the statement of Theorem 1
 was checked clause by clause and the proof is sketched on the result page.
-The hypothesis (1) is the sharp Problem 202 estimate that the problem page
-attributes to Ho's manuscript
+The hypothesis (1) is the sharp estimate for $f(N)$ that Ho's manuscript
+states as its
+[[ho_2026_non_intersecting_arithmetic_progressions_spread_cores/theorem_1_1|Theorem 1.1]]
 ([[ho_2026_non_intersecting_arithmetic_progressions_spread_cores/_index|card]]);
 the note neither proves it nor depends on how it is proved. Nothing here is
 independently reviewed.
 
-**Bears on.** [[../wiki/problems/covering_systems/E1190/_index|#1190]]: Theorem
-1 derives $\epsilon_m=L(m)^{-1+o(1)}$ for the problem's $\epsilon_m$ from the
-assumed asymptotic $f(N)=NL(N)^{-1+o(1)}$ of
-[[../wiki/problems/covering_systems/E0202/_index|Problem 202]], which the note
-does not prove; it gives no bound on $\epsilon_m$ without that hypothesis.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+asks, in its part (a), whether it is decidable that an element of CT(Z)
+permutes a nontrivial partition of Z into residue classes, and every class
+transposition interchanges two disjoint residue classes. The note measures
+how much density a family of pairwise disjoint residue classes can carry when
+its moduli are distinct and all exceed m: Theorem 1 derives
+$\epsilon_m=L(m)^{-1+o(1)}$ from the assumed asymptotic
+$f(N)=NL(N)^{-1+o(1)}$, which the note does not prove, and it gives no bound on
+$\epsilon_m$ without that hypothesis. The source is context on disjoint
+residue-class families, not a consumed result: the partitions of 21.74 may
+repeat moduli, the supports of the class transpositions in an element of
+CT(Z) need not be disjoint from one another, and the note says nothing about
+permutations, cycles or decidability. No lead consumes it.

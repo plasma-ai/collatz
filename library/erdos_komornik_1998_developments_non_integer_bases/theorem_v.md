@@ -88,15 +88,3 @@ A filing note, not the paper's: for non-Pisot $q$ and
 $m\ge[q-q^{-1}]'+2[q-1]'$ the hypothesis also holds by
 [[erdos_komornik_1998_developments_non_integer_bases/theorem_iii|Theorem III]],
 a combination the paper does not state.
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E1096/_index|Problem 1096]]: context,
-  not a resolution. The theorem takes the problem's conclusion, the gaps
-  tending to 0 (with $m=1$), as its hypothesis and draws a consequence
-  about developments of numbers in base $q$. Part c) of Theorem 4 of the
-  1990 Bulletin paper, which the problem page records, draws from the same
-  hypothesis a development of 1 with arbitrarily long runs of the digit 0;
-  the paper says (p. 58) that Theorem V gives "even a development
-  containing all possible finite variations of the digits 0 and 1". It does
-  not bear on whether the hypothesis holds.

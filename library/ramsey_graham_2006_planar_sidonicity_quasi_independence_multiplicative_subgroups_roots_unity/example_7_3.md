@@ -48,9 +48,7 @@ hand (Lemma 7.2, p. 355); see [[ramsey_graham_2006_planar_sidonicity_quasi_indep
 
 **Read depth.** Claims checked: the example and its description read on
 p. 356, the search description on pp. 358--359. The computer verification was
-not repeated for this page; the problem's
-[[../wiki/research/erdos_774/evidence/tensor_layers/_index|tensor-layer notes]]
-describe their own check of the layer data.
+not repeated for this page.
 
 ## Proof pointer
 
@@ -60,10 +58,3 @@ Computer verification reported on p. 356; the blocking method is that of
 ## Dependencies
 
 - [[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/theorem_5_5|Theorem 5.5]] (the blocking test used by one program).
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: an
-  explicit large dissociated (quasi-independent) set of roots of unity, used
-  as layer data by the problem's research notes; it concerns complex roots
-  of unity only and settles nothing about the problem.

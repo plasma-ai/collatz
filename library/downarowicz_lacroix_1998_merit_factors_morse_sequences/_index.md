@@ -1,15 +1,20 @@
 ---
 name: downarowicz_lacroix_1998_merit_factors_morse_sequences
-title: "Downarowicz–Lacroix: Merit factors and Morse sequences"
+title: "Downarowicz–Lacroix (1998): Merit factors and Morse sequences"
 desc: |
-  Relates unbounded binary merit factors to Morse spectral measures and gives
-  a conditional dynamical route to the E1150 gap.
+  Binary words have unbounded merit factors exactly when some binary Morse
+  flow has a coordinate spectral measure with square-summable Fourier
+  coefficients; two-sided L^4 bounds for block products of words. Context
+  for the Thue–Morse word of an L528 route and an L647 lead; nothing is
+  consumed.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-22T17:30:00Z
 updated: 2026-10-08T15:50:52Z
 ---
 
-# Downarowicz–Lacroix: Merit factors and Morse sequences
+# Downarowicz–Lacroix (1998): Merit factors and Morse sequences
 
 [[_index|..]]
 
@@ -55,19 +60,6 @@ Result pages:
 - [[downarowicz_lacroix_1998_merit_factors_morse_sequences/theorem_1|Theorem 1]] (p. 4), with the product of words, Lemma 1 and Corollaries 1--2.
 - [[downarowicz_lacroix_1998_merit_factors_morse_sequences/theorem_2|Theorem 2]] (p. 9), with Definition 3, Facts 1--2 and Lemma 2.
 - [[downarowicz_lacroix_1998_merit_factors_morse_sequences/corollary_3|Corollary 3]] (p. 10).
-
-**Bears on.**
-
-- [[../wiki/problems/polynomials/E1150/_index|E1150]]: by Lemma 0 and
-  $\lVert P\rVert_4^4\le\lVert P\rVert_\infty^2\lVert P\rVert_2^2$, a
-  uniform bound on binary merit factors (Turyn's conjecture) would give the
-  problem's gap, and Corollary 3 gives that bound conditionally on a spectral
-  hypothesis the paper does not prove; in the other direction, a negative
-  answer to the problem gives unbounded merit factors and so, by Theorem 2, a
-  binary Morse flow with square-summable spectral coefficients. The paper
-  works only with the $L^4$ norm and draws neither consequence for the
-  problem's maximum-modulus question; the section below gives the
-  comparison.
 
 ## Overview
 
@@ -153,9 +145,9 @@ hypothesis nor Turyn’s conjecture. It supplies no explicit universal
 merit-factor bound, no quantitative block-selection rate in Theorem 2, and no
 pointwise $L^\infty$ estimate for Littlewood polynomials.
 
-## Relation to E1150
+## Littlewood polynomials
 
-For E1150, write
+Write
 $$
 Q(z)=\sum_{j=0}^{n}\varepsilon_jz^j,\qquad \varepsilon_j\in\{-1,1\},
 $$
@@ -172,9 +164,7 @@ Consequently, any uniform merit-factor bound $F(A)\le C$ would imply
 $$
 \max_{|z|=1}|Q(z)|\ge\sqrt{n+1}\sqrt{1+\frac1C}.
 $$
-Thus Turyn’s conjecture would prove E1150: one may take, for example, any
-$0<c\le\sqrt{1+1/C}-1$ (the factor $\sqrt{n+1}>\sqrt n$ supplies the strict
-inequality). In particular, the hypothesis of Corollary 3 would imply E1150
+In particular, the hypothesis of Corollary 3 would imply this lower bound
 through this elementary norm comparison. This implication is not stated
 explicitly in the paper and remains conditional because Corollary 3’s spectral
 premise is not proved.
@@ -185,21 +175,34 @@ Q_{A\times B}(z)=Q_A(z)Q_B(z^a),\qquad P_{A\times B}(z)=P_A(z)P_B(z^a).
 $$
 Accordingly, Lemma 1, Theorem 1, and Corollaries 1–2 can be used to track the
 $L^4$ defect $M=(\|P\|_4^4-1)/2$ in recursively factored Littlewood polynomials.
-They could enter an E1150 argument that first proves a uniform positive lower
-bound for this defect—possibly by controlling the first block correlation
-$|\Phi_B(1)|$—after which the displayed $L^4$-to-$L^\infty$ inequality gives the
-required pointwise gap.
 
-The limitation is decisive: E1150 concerns $L^\infty$, whereas Theorem 2 is
-exactly an $L^4$/autocorrelation equivalence. Failure of E1150 would produce
-normalized polynomials with $\|P_A\|_\infty\to1$, which forces $M_A\to0$ and
-hence unbounded merit factors; Theorem 2 would then construct the stated Morse
+Theorem 2 is exactly an $L^4$/autocorrelation equivalence. Normalized binary
+polynomials with $\|P_A\|_\infty\to1$ would force $M_A\to0$ and hence
+unbounded merit factors; Theorem 2 would then construct the stated Morse
 flow. The converse does not follow: $M_A\to0$ only gives $\|P_A\|_4\to1$ and
 does not control narrow pointwise peaks, so unbounded merit factors need not
-yield an $L^\infty$-ultraflat sequence or a counterexample to E1150. The paper
-therefore supplies a stronger sufficient route to E1150 and a dynamical
-reformulation of the associated $L^4$ obstruction, but it does not resolve the
-stated $L^\infty$ problem.
+yield an $L^\infty$-ultraflat sequence.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, for the corpus's Thue–Morse lines; no lead or
+claim consumes the paper. The generalized Morse sequences of Definition 3
+include the $\pm1$ Thue–Morse sequence, the case in which every block $B_p$
+is the word $1,-1$: then $A_{p+1}$ is $A_p$ followed by $-A_p$, and the
+block-product identity above gives
+$Q_{A_p}(z)=\prod_{i<p}(1-z^{2^i})$. The paper does not single this case
+out. The $0/1$ form of the same word, through its Mahler series, drives
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/tm_code_seed_transcendence/_index|the Thue–Morse seed-transcendence route on L528]]
+and
+[[../wiki/research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/w_tm_witness_kill/_index|the W_TM witness-kill lead on L647]],
+and [[allouche_shallit_2003_automatic_sequences/_index|Allouche–Shallit]] is
+the library's general reference for such automatic sequences. What the paper
+could supply is the spectral side of these words: Theorem 2 ties the
+boundedness of merit factors, an $L^4$ property of the block-product
+polynomials, to the spectral measure of the coordinate function of a binary
+Morse flow. It says nothing about the values of these series at algebraic
+points, real or 2-adic, which is what both pages need, and no verdict
+changes.

@@ -1,14 +1,19 @@
 ---
 name: ding_2025_two_romanoff_type_problems_erdos
+title: "Ding (2025): On two Romanoff type problems of Erdős"
 desc: |
-  Proves for almost all real y > 1 that primes plus integer parts of powers of
-  y have positive lower density, with an explicit bound of the right order.
+  For almost all real y > 1, the primes plus the integer parts of the powers
+  of y have positive lower density, with a bound of the right order, via
+  Koksma's metric theorem and equidistribution of floor(y^k) in residue
+  classes. Context for fractional parts of powers and Mahler's 3/2 problem.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# ding_2025_two_romanoff_type_problems_erdos
+# Ding (2025): On two Romanoff type problems of Erdős
 
 [[_index|..]]
 
@@ -51,12 +56,9 @@ are so representable. The method combines Romanoff-type sieve weights, Koksma's
 theorem that y^k is uniformly distributed mod 1 for almost all y, and
 exponential-sum estimates giving equidistribution of floor(y^k) in residue
 classes; exact asymptotics for the Romanoff weight over pairwise differences of
-floor(y^k), unrestricted and over even differences, are also proved. This is the
-current state of the art on problem 244, the Erdos-Kalmar question.
+floor(y^k), unrestricted and over even differences, are also proved.
 
 Source: <https://arxiv.org/abs/2503.22700v4>.
-
-**Bears on.** [[../wiki/problems/primes/E0244/_index|#244]]
 
 **Results.**
 
@@ -73,3 +75,17 @@ Source: <https://arxiv.org/abs/2503.22700v4>.
   integers.
 - Lemma 3.5: For almost all y > 1, #{1 <= k <= K : floor(y^k) = r mod q} =
   K/q + o(K) for every q >= 1 and every 0 <= r < q.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result.
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+asks whether some x > 0 keeps every fractional part of x (3/2)^n in
+[0, 1/2). The paper's equidistribution input is metric in the base: Koksma's
+theorem that y^k is uniformly distributed mod 1 for almost all y > 1, and its
+residue-class version, Lemma 3.5, that for almost all y > 1 the integer parts
+floor(y^k) fall into each residue class mod q with frequency 1/q. These
+almost-all statements describe a typical base. They say nothing about the
+fixed base 3/2 or about a chosen multiplier x, so they are context for the
+fractional parts of x alpha^n and not a tool for the problem. No lead or
+claim consumes the source.

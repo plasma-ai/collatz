@@ -65,11 +65,3 @@ is not reconstructed or independently reviewed here.
 de Ramanujan, Canadian J. Math. 23 (1971), no. 1, 116–130,
 doi:10.4153/cjm-1971-012-6; the edition read is named on the
 [[nicolas_1971_repartition_des_nombres_hautement_composes/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/divisors/E0381/_index|Problem 381]]: the paper sums
-  this bound over the superior highly composite numbers below $X$ to obtain
-  the upper bound of
-  [[nicolas_1971_repartition_des_nombres_hautement_composes/theorem_4|Théorème 4]],
-  which answers the problem's question no.

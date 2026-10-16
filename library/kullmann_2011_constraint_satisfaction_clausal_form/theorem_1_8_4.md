@@ -69,7 +69,3 @@ to a matching.
 Matching theory (augmenting paths). Read depth: claims checked; the
 statement and the definitions it uses were read clause by clause on
 pp. 30--34, the proof for its structure only.
-
-## Bears on
-
-No Erdős problem page cites this result.

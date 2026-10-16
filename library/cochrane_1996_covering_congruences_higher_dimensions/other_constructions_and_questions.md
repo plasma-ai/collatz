@@ -62,6 +62,4 @@ The complete proofs retained from this source are the two lemmas, main theorem,
 and their subgroup, matrix, and higher-dimensional consequences. The contextual
 items above are not counted among those complete proofs.
 
-**Bears on.** Historical context for higher-dimensional covering systems,
-without changing the status of [[../wiki/problems/covering_systems/E0002/_index|Problem 2]] or
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]].
+**Bears on.** Historical context for higher-dimensional covering systems.

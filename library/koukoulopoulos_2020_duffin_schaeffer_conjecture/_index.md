@@ -1,14 +1,20 @@
 ---
 name: koukoulopoulos_2020_duffin_schaeffer_conjecture
+title: "Koukoulopoulos and Maynard (2020): On the Duffin-Schaeffer conjecture"
 desc: |
-  Proves the Duffin-Schaeffer conjecture in metric Diophantine approximation
-  and deduces Catlin's conjecture as a corollary.
+  Proves the Duffin-Schaeffer conjecture: if the sum of psi(q)phi(q)/q
+  diverges, almost every real lies within psi(q)/q of infinitely many reduced
+  fractions a/q; Catlin's conjecture and a Hausdorff-dimension form follow.
+  Context for the rational approximation of log2(3) behind L328's effective
+  irrationality measure in the g1_tower area.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T18:25:18Z
 ---
 
-# koukoulopoulos_2020_duffin_schaeffer_conjecture
+# Koukoulopoulos and Maynard (2020): On the Duffin-Schaeffer conjecture
 
 [[_index|..]]
 
@@ -75,11 +81,19 @@ Corollary 3 were read clause by clause; the deduction of Theorem 2 in
 Section 2 was followed, and the proof of Theorem 1 was read for structure
 only.
 
-**Bears on.** [[../wiki/problems/irrationality/E0999/_index|#999]] (Theorem 1
-is the problem's divergence half and the paper's display (1.5) its
-convergence half, both for real-valued ψ ≥ 0, α ∈ [0,1] and the non-strict
-inequality ≤; the problem states the equivalence for f : N → N with the
-strict inequality <, which the paper does not address)
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|anchored depth law (L328)]]
+of the [[../wiki/theory/g1_tower/_index|g1_tower area]] is an effective
+irrationality measure for the single number log2(3),
+|log2(3) - p/q| > 1/(360 q^14.3), with an equivalent control of its
+continued-fraction denominators. The paper describes how almost every real
+number is approximated by reduced fractions: Theorem 1 and the convergence
+half (1.5) give the zero-one law for every psi, and with psi(q) = q^(-1-eps)
+the convergence half says that almost every real has irrationality exponent
+equal to 2. A metric theorem excludes a null set it does not identify, so it
+says nothing about log2(3) and supplies no bound for it.

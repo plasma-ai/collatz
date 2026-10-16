@@ -63,11 +63,3 @@ Proposition 5 (p. 9) and
 [[bourgain_chang_2009_sum_product_theorems_algebraic_number_fields/theorem_11|Theorem 11]].
 Read depth: claims checked; the statement was read clause by clause on p. 20
 and the proof for its structure.
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]: an
-  $\ell$-fold sum-product statement for algebraic numbers of bounded degree,
-  integers included. The number of summands and factors $\ell=\ell(d,m)$ is
-  large, not $2$, so the corollary does not give the two-fold bound the
-  problem asks about.

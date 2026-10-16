@@ -1,17 +1,20 @@
 ---
 name: szemeredi_1983_extremal_problems_discrete_geometry
+title: "Szemerédi–Trotter (1983): Extremal problems in discrete geometry"
 desc: |
-  Proves the incidence bound of order n to the two thirds times t to the two
-  thirds for n points and t lines in the plane, and derives from it the
-  bound n squared over k cubed on k-rich lines, a point on linearly many of
-  the determined lines, and an exp of order root n count of line-size
-  sequences.
+  Proves that n points and t lines in the Euclidean plane have at most
+  c n^(2/3) t^(2/3) incidences, and derives the bound n^2/k^3 on k-rich
+  lines, a point on linearly many determined lines, and an exp(c sqrt(n))
+  count of line-size sequences. Background for the sum-product method behind
+  the exponential-sum bounds over small multiplicative subgroups.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T10:38:06Z
 updated: 2026-10-07T20:53:41Z
 ---
 
-# szemeredi_1983_extremal_problems_discrete_geometry
+# Szemerédi–Trotter (1983): Extremal problems in discrete geometry
 
 [[_index|..]]
 
@@ -36,9 +39,7 @@ proof was checked.
 
 ## Contents
 
-The paper's four theorems are listed here with the problems they concern;
-the claim pages of Problems 211, 607, 733 and 1069 name the theorems they
-rest on.
+The paper's four theorems are listed here.
 
 - Theorem 1 (p. 381; proof in Section 3, pp. 383--388, by contradiction
   through the covering Lemma of Section 2, p. 382, which is quoted from
@@ -82,26 +83,26 @@ rest on.
 The statements above were checked on the page images. The proofs of
 Theorems 1--4 (pp. 383--391) were not checked; the proof of Theorem 1 was
 only skimmed for its structure. Nothing here is independently reviewed.
-
-**Bears on.** [[../wiki/problems/discrete_geometry/E1069/_index|#1069]], whose statement
-is Theorem 2 (the bound $\ll n^2/k^3$ on $k$-rich lines for
-$k\le n^{1/2}$); [[../wiki/problems/discrete_geometry/E0733/_index|#733]], whose statement
-is Theorem 4 (the line-compatible sequences are the sequences counted by
-$\mathscr E(n)$); [[../wiki/problems/discrete_geometry/E0607/_index|#607]], where Theorem
-4 bounds the number of nondecreasing sequences of line sizes, which is at
-least the number $F(n)$ of distinct sets of line sizes (a remark of this
-card, not of the paper); [[../wiki/problems/discrete_geometry/E0211/_index|#211]], whose claim page
-records its bound of order $kn$ on the lines determined by $n$ points with
-at most $n-k$ on a line as a consequence of Theorems 1 and 2 that Erdős drew
-in 1984, not a theorem of the paper; and
-[[../wiki/problems/discrete_geometry/E0105/_index|#105]], whose claim page cites the
-result of Beck and of Szemerédi and Trotter for the statement with $n-3$
-replaced by $cn$; that is Theorem 3, since a point of $A$ on more than
-$c_3n$ lines determined by $A$ has one of them free of $B$ whenever
-$|B|\le c_3n$, each point of $B$ lying on at most one line through it (a
-deduction of this card). Only Theorem 3 assumes the points are
-not all collinear and takes all the lines they determine; Theorems 1 and 2
-concern any family of lines within their stated ranges.
+Only Theorem 3 assumes the points are not all collinear and takes all the
+lines they determine; Theorems 1 and 2 concern any family of lines within
+their stated ranges.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Background, not a consumed result. The
+[[number_theory_exponential_sums|exponential-sums shelf]] holds the bounds for
+exponential sums over small multiplicative subgroups of prime fields that rest
+on the sum-product method:
+[[kowalski_2024_exponential_sums_small_subgroups/_index|Kowalski (2024)]]
+gives an account of the
+[[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain–Glibichuk–Konyagin (2006)]]
+bounds, quoting the Bourgain–Katz–Tao sum-product theorem. Theorem 1 is the
+incidence bound at the root of that method over the real numbers, where
+Elekes's sum-product argument applies it (a classical application the library
+does not hold). The paper states no sum-product estimate, and its theorems
+concern points and lines in the Euclidean plane: they give nothing over a
+prime field and nothing about exponential sums. No claim or lead cites the
+source.

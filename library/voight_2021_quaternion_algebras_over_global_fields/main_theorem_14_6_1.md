@@ -65,8 +65,7 @@ exact sequence (14.6.11); Lemma 14.5.3 for finiteness.
 
 ## Bears on
 
-The theorem classifies quaternion algebras and bears on no Erdős problem
-directly. Its consequences in this chapter are
+The theorem's consequences in this chapter are
 [[voight_2021_quaternion_algebras_over_global_fields/corollary_14_6_2|Corollary 14.6.2]]
 (Hilbert reciprocity) and the local-global principle Corollary 14.6.5
 (pp. 231--232).

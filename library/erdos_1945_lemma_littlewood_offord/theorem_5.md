@@ -110,7 +110,3 @@ The source's central-rank $n/m$ inconsistency is normalized as in
 The proof retains the distinct Menger method, relative to the path
 lemma's exact later finite-flow input. It does not use a symmetric-chain
 decomposition or the proof of Theorem 4.
-
-**Bears on.** [[../wiki/problems/analysis/E0498/_index|Problem 498]]: at $r=1$ it is the Sperner bound that
-[[erdos_1945_lemma_littlewood_offord/theorem_1|Theorem 1]]
-invokes for real inputs.

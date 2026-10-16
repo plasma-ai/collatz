@@ -1,25 +1,26 @@
 ---
 name: plasma_ai_2026_normal_order_number_iterations_euler_s_function
+title: "Plasma AI (2026): The normal order of the number of iterations of Euler's function"
 desc: |
-  Plasma AI's 2026 preprint and Lean formalization proving that the number of
-  iterations of Euler's function needed to reach $1$ has normal order
-  $\alpha\log n$ for a constant $\alpha\in[1/\log3,1/\log2]$, with a variance
-  bound, answering the first two questions of Problem 408 unconditionally; the
-  proof replaces the Elliott--Halberstam-type hypothesis of Erdős, Granville,
-  Pomerance and Spiro by shifted-prime estimates from OpenAI's zero-free
-  half-plane and weighted-dilation-graph manuscripts.
+  The number of iterations of Euler's function needed to reach $1$ has normal
+  order $\alpha\log n$ for a constant $\alpha\in[1/\log3,1/\log2]$, with a
+  variance bound, proved without the Elliott--Halberstam-type hypothesis of
+  Erdős, Granville, Pomerance and Spiro; Lean formalization held and replayed.
+  A stopping-time analogue for the divergence area's log-time results.
+tags: []
+sources: []
 license: Apache-2.0
 created: 2026-10-14T20:20:13Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# plasma_ai_2026_normal_order_number_iterations_euler_s_function
+# Plasma AI (2026): The normal order of the number of iterations of Euler's function
 
 [[_index|..]]
 
-[[plasma_ai_2026_normal_order_number_iterations_euler_s_function/evidence/_index|evidence/]]: The held Lean formalization of Plasma AI's Problem 408 preprint, as the
-repository's tree at its pinned commit without the paper, and this corpus's
-verification records of it.
+[[plasma_ai_2026_normal_order_number_iterations_euler_s_function/evidence/_index|evidence/]]: The held Lean formalization of Plasma AI's preprint on the iterations of
+Euler's function, as the repository's tree at its pinned commit without the
+paper, and this corpus's verification records of it.
 
 [[plasma_ai_2026_normal_order_number_iterations_euler_s_function/plasma_ai_2026_normal_order_number_iterations_euler_s_function.pdf|plasma_ai_2026_normal_order_number_iterations_euler_s_function.pdf]]: ...
 
@@ -74,9 +75,7 @@ a constant $\alpha\in[1/\log3,1/\log2]$ with
 $\sum_{n\le x}(f(n)-\alpha\log n)^2\ll x(\log x)^2/(\log\log x)^5$, and the
 $n\le x$ with $|f(n)-\alpha\log n|>\log n/\log\log n$ numbering
 $O(x/(\log\log x)^3+\sqrt x)$, so that $f(n)/\log n\to\alpha$ on a set of
-natural density one, answering the first two questions of
-[[../wiki/problems/arithmetic_functions/E0408/_index|Problem 408]]. The value
-of $\alpha$ is not determined. The paper counts
+natural density one. The value of $\alpha$ is not determined. The paper counts
 iterations from $\varphi_0(n)=n$, so its $f(1)=0$. The proof follows the moment
 method of
 [[erdos_1990_normal_behavior_iterates_arithmetic_functions/_index|Erdős, Granville, Pomerance and Spiro]]:
@@ -93,16 +92,17 @@ and the graph arguments of its
 [[openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/_index|weighted-dilation-graph manuscript]].
 Section 3 sums over an auxiliary prime factor, Sections 4--5 deduce the prime
 moments and the normal order, and Section 6 outlines the proof of the
-rectangle estimate. On the third question of Problem 408, Section 7 records a
-consequence of Ford, Konyagin and Luca (2010, Theorem 5): for every
-integer-valued $k(n)\to\infty$, the largest prime factor of
-$\varphi_{k(n)}(n)$ is $n^{o(1)}$ on a set of natural density one.
+rectangle estimate. Section 7 records a consequence of Ford, Konyagin and Luca
+(2010, Theorem 5): for every integer-valued $k(n)\to\infty$, the largest prime
+factor of $\varphi_{k(n)}(n)$ is $n^{o(1)}$ on a set of natural density one.
 
 **The formalization.** Lean 4 at `v4.35.0` with Mathlib `v4.35.0`.
 `Challenge.lean` states three theorems with deliberate `sorry` bodies:
 `Erdos408.normal_order_rate`, Theorem 1.1's two bounds, and
-`erdos_408.parts.i` and `erdos_408.parts.ii`, the first two questions as
-formal-conjectures states them at its commit of 2026-10-14, with `f` copied
+`erdos_408.parts.i` and `erdos_408.parts.ii`, the questions whether
+$f(n)/\log n$ has a distribution function and whether it is almost always
+constant, as formal-conjectures states them at its commit of 2026-10-14, with
+`f` copied
 verbatim and formal-conjectures' `Set.HasDensity` inlined relative to all of
 $\mathbb N$. `Solution.lean` proves the three through the development
 `Erdos408/` (274 files), with vendored copies, each under the Apache License
@@ -173,40 +173,28 @@ manuscript's Theorems 3.1 and 6.1 are proved inside `Erdos408/`.
 
 ## Bears on
 
-Every row below except the first records an inference drawn on this card. The
-paper does not state them, nothing here is verified, and each page's status
-rests on its own acceptance evidence.
+**Bears on.** Context, not a consumed result. The source is a stopping-time
+theorem for another arithmetic map: iterating Euler's function reaches $1$
+after $f(n)$ steps, and $f(n)$ has normal order $\alpha\log n$ with
+$1/\log3\le\alpha\le1/\log2$, proved unconditionally and formalized in Lean.
+The Collatz analogue in the corpus is
+[[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]],
+in [[../wiki/theory/g2_divergence/_index|the divergence area]]: a fixed
+positive proportion of the starts below every large $X$ reaches $1$ within
+$(523/50)\log n$ ordinary Collatz steps. The theorem here works at the same
+logarithmic scale in a stronger form, a normal order on a set of density one
+with a variance bound, and its proof rests on a structure with no Collatz
+counterpart in the corpus: the completely additive $F$ with $F(p)=F(p-1)$
+satisfies $|f-F|\le1$, which turns the step count into a sum over prime
+factors controlled by estimates for shifted primes $p-1$. It shows what a
+density-one logarithmic stopping-time theorem looks like when such additivity
+is available, and establishes nothing about Collatz stopping times; no lead or
+claim consumes it.
 
-- [[../wiki/problems/arithmetic_functions/E0408/_index|Problem 408]]: the
-  resolution of the first two questions,
-  [[../wiki/problems/arithmetic_functions/E0408/claims/2026_10_14_plasma_ai|its claim page]],
-  accepted on this corpus's replay of the formalization and the graded review
-  of its statements. On the third question, the paper's
-  Section 7 records the consequence of Ford, Konyagin and Luca (2010,
-  [[ford_2010_prime_chains_pratt_trees/theorem_5|Theorem 5]])
-  for $k(n)\to\infty$; it is not part of the claim, and the part it answers is
-  open-ended.
-- [[erdos_1990_normal_behavior_iterates_arithmetic_functions/theorem_2_1|Theorem 2.1 of the 1990 paper]],
-  the average order $\alpha\log n$ of $f$ under hypothesis $A_\epsilon$: this
-  follows from Theorem 1.1 without the hypothesis, by Cauchy–Schwarz, since
-  $\bigl|\sum_{n\le x}(f(n)-\alpha\log n)\bigr|\le
-  \bigl(x\cdot Cx(\log x)^2/(\log\log x)^5\bigr)^{1/2}=O(x\log x/(\log\log x)^{5/2})$.
-  The deduction is drawn here.
-- [[../wiki/problems/arithmetic_functions/E0417/_index|Problem 417]]: background
-  only. Counting totient values rests on the multiplicative structure of the
-  shifted primes $p-1$ for the primes $p$ that divide the preimages, as in
-  Ford's theorem $V\asymp V'$, which the problem page quotes. The rectangle
-  estimate controls the joint divisibility of $p-1$ by prime tuples in
-  prescribed ranges, with bounded weights and an explicit error. That is the
-  kind of input that comparisons of products of shifted primes use, as in
-  section 4 of the
-  [[arithmetic_functions/openai_2026_asymptotic_formula_number_totients/_index|asymptotic-formula card]]
-  the problem page cites. No deduction is recorded, and nothing here suggests
-  that the estimate decides the limit.
-- [[../wiki/problems/arithmetic_functions/E0410/_index|Problem 410]],
-  [[../wiki/problems/arithmetic_functions/E0412/_index|Problem 412]] and
-  [[../wiki/problems/arithmetic_functions/E0955/_index|Problem 955]]: not
-  reached. They are statements (iii) and (vi) of the 1990 paper's list on
-  p. 169 and its Conjecture 4, which that paper neither proves nor derives from
-  its hypotheses. Removing the hypothesis from Theorem 2.2 therefore says
-  nothing about them.
+The card draws one further inference, which the paper does not state and which
+is not verified here.
+[[erdos_1990_normal_behavior_iterates_arithmetic_functions/theorem_2_1|Theorem 2.1 of the 1990 paper]],
+the average order $\alpha\log n$ of $f$ under hypothesis $A_\epsilon$, follows
+from Theorem 1.1 without the hypothesis, by Cauchy–Schwarz, since
+$\bigl|\sum_{n\le x}(f(n)-\alpha\log n)\bigr|\le
+\bigl(x\cdot Cx(\log x)^2/(\log\log x)^5\bigr)^{1/2}=O(x\log x/(\log\log x)^{5/2})$.

@@ -103,9 +103,7 @@ plane restricts to its finite subgraphs.
 
 ## Bears on
 
-- [[../wiki/problems/discrete_geometry/E0508/_index|Problem 508]]: the
-  problem asks for the chromatic number of the plane; each $553$-vertex
-  graph is a computer-certified witness to the lower bound
-  $\chi(\mathbb R^2)\ge5$, the bound de Grey's graphs already gave, with
-  fewer vertices. The result gives no upper bound and does not determine
-  the value.
+The
+[[heule_2018_computing_small_unit_distance_graphs_chromatic/_index|source card]]
+ties the method behind this result, not the graphs, to the SAT verdicts of
+[[../wiki/theory/models_computation/L347_automatic_certificate_kills/_index|L347]].

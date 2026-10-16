@@ -2,8 +2,8 @@
 name: doorn_2025_improved_bounds_mayer_erdos_phenomenon_similarly/lemma_2
 title: "Lemma 2 (p. 3): Farey fractions of order n enclosing a Farey fraction a/b are similarly ordered when l - k <= (n + b + 1)/(2b)"
 desc: |
-  Van Doorn's 2025 lemma behind the paper's lower bound for Problem 1005: two
-  Farey fractions of order n that enclose a Farey fraction a/b are
+  Van Doorn's 2025 lemma behind the paper's lower bound: two Farey
+  fractions of order n that enclose a Farey fraction a/b are
   similarly ordered whenever their index distance is at most
   (n + b + 1)/(2b).
 created: 2026-10-08T15:25:14Z
@@ -59,10 +59,8 @@ concerning Farey series*, Quart. J. Math. os-13 (1942), 48--57; not held).
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E1005/_index|Problem 1005]]: a
-  statement about pairs in the Farey sequence that defines the problem's
-  $f(n)$, not itself a bound on $f(n)$. It gives similar ordering for pairs
-  that enclose a Farey fraction $a/b$ when $l-k\le\frac{n+b+1}{2b}$, and it
-  is the step of
-  [[doorn_2025_improved_bounds_mayer_erdos_phenomenon_similarly/theorem_2|Theorem 2]]
-  that lets its proof assume $b_i>6$ for all $i$ with $k\le i\le l$.
+Weak Farey-sequence context for the open cycle statement
+[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]],
+as the
+[[doorn_2025_improved_bounds_mayer_erdos_phenomenon_similarly/_index|source digest]]
+explains; no claim consumes it.

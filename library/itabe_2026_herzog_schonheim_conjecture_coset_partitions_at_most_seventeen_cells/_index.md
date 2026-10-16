@@ -1,16 +1,20 @@
 ---
 name: itabe_2026_herzog_schonheim_conjecture_coset_partitions_at_most_seventeen_cells
-title: "Itabe: The Herzog–Schönheim conjecture for coset partitions with at most seventeen cells"
+title: "Itabe (2026): The Herzog–Schönheim conjecture for coset partitions with at most seventeen cells"
 desc: |
   An unreviewed computer-assisted proof candidate, with a complete retained
-  Lean 4 release, claiming that any counterexample requires at least eighteen
-  cells.
+  Lean 4 release, claiming that any counterexample to the Herzog–Schönheim
+  conjecture requires at least eighteen cells. Residue-class partition
+  context for the CT(Z) problems and a model of a kernel-checked finite
+  search.
+tags: []
+sources: []
 license: MIT
 created: 2026-09-21T23:36:26Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T20:33:23Z
 ---
 
-# Itabe: The Herzog–Schönheim conjecture for coset partitions with at most seventeen cells
+# Itabe (2026): The Herzog–Schönheim conjecture for coset partitions with at most seventeen cells
 
 [[_index|..]]
 
@@ -152,44 +156,13 @@ survivors at length eighteen, but the manuscript expressly treats these as
 necessary-condition objects only. It proves neither that any of them is
 realizable nor that an eighteen-cell counterexample exists.
 
-## Relation to E274
-
-In E274’s notation, a proposed counterexample is an exact finite family
-$\{g_iH_i:1\le i\le r\}$ with $r>1$, every $H_i<G$ of finite index, and the
-numbers $[G:H_i]$ pairwise distinct. The paper’s **Theorem 1.1** is exactly the
-bounded assertion that no such E274 counterexample exists for $r\le17$. Subject
-to validation of this unreviewed computer-assisted proof candidate, E274
-therefore remains open but any counterexample must have at least eighteen cells.
-
-The usable reductions and filters translate directly as follows:
-
-- **Lemma 2.1** permits any E274 counterexample to be replaced by a finite-group
-  counterexample with the same number of cells and the same index profile. Thus
-  searches for counterexamples may seek finite certificates without losing
-  generality.
-- **Lemma 2.2** shows that a cell-minimal counterexample cannot contain index
-  $2$. Its sorted profile must consequently begin at least at $3$ and satisfy
-  **(3.1)–(3.3)**.
-- **Lemma 4.1** and the four Section 4 detectors provide rigorous profile-level
-  rejection tests: triggering any listed pattern rules out the profile because
-  the corresponding cells would form a forbidden harmonic subfamily.
-- **Proposition 5.1** justifies the arithmetic enumeration as exhaustive for
-  these necessary conditions. For $r\le16$ it leaves no profile; for $r=17$ it
-  reduces the problem to the five lists in **(6.1)**.
-- For those five lists, equations **(6.2)–(6.6)** convert the unique index-four
-  cell into a constrained three-box fiber assignment. **Proposition 6.1** is the
-  bridge ensuring that a genuine coset partition could not be missed by the DFS,
-  and **Proposition 6.2** supplies the finite rejection. This construction is
-  therefore suitable as the final obstruction in a bounded E274 argument, not
-  merely as a heuristic search.
-
-The manuscript does not settle E274 without a cell bound. In particular, it
-gives no obstruction covering all $r\ge18$, constructs no distinct-index
-partition, and provides no realization theorem for arithmetic or fiber
-survivors. The 39 reported length-eighteen survivors are only profiles passing
-the recorded necessary tests; they are neither groups nor coset partitions. The
-historical abelian case and other structural cases are cited background, not new
-consequences of this manuscript.
+The manuscript does not settle the conjecture without a cell bound. In
+particular, it gives no obstruction covering all $r\ge18$, constructs no
+distinct-index partition, and provides no realization theorem for arithmetic
+or fiber survivors. The 39 reported length-eighteen survivors are only
+profiles passing the recorded necessary tests; they are neither groups nor
+coset partitions. The historical abelian case and other structural cases are
+cited background, not new consequences of this manuscript.
 
 **Read status.** Claims checked for Theorem 1.1 and the manuscript's stated
 formalization scope. The proof and retained Lean release have not been
@@ -210,4 +183,21 @@ records remain subject to their original terms.", the text clause covering the
 manuscript, and GitHub's record of the repository reports the license as MIT
 (read 2026-10-02): the MIT License.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0274/_index|Problem 274]].
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result: no
+claim or lead cites the manuscript, and its bounded theorem is an unreviewed
+candidate. Read with $G=\mathbb Z$, the finite-index subgroups are the
+$m\mathbb Z$ and their cosets the residue classes, so a coset partition is a
+partition of $\mathbb Z$ into finitely many residue classes, the kind of
+partition that
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+asks in part (a) whether an element of CT(Z) permutes, and the conjecture says
+that two of the moduli coincide. The manuscript states that this abelian case
+was already known and claims nothing new for it, so for the CT(Z) problems it
+is context on residue-class partitions only. Its Section 7 is a model of how
+such a finite argument can be formalized: split `decide +kernel` certificates
+for the arithmetic and fiber searches, local proofs of the group-to-search
+bridges, and a reported axiom audit limited to `propext`, `Classical.choice`
+and `Quot.sound`. The retained Lean release was not rebuilt here, and nothing
+in it is a corpus Lean result.

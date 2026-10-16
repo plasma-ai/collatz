@@ -50,6 +50,6 @@ completeness; for $t\ge3/\alpha^2$, $s_2\ge3$, so $2$ is not a subset sum
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0349/_index|Problem 349]]: entire completeness implies completeness, so every pair with
-  $\tfrac32\le\alpha<\varphi$ and $t<3/\alpha^2$ gives a complete
-  sequence; the pairs with $t\ge3/\alpha^2$ are left open by this result.
+- [[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]:
+  context only; at $\alpha=\tfrac32$ the terms are the integer parts of
+  $t(3/2)^n$, and the result says nothing about their fractional parts.

@@ -1,15 +1,20 @@
 ---
 name: einsiedler_2012_distribution_closed_geodesics_modular_surface_duke
+title: "Einsiedler–Lindenstrauss–Michel–Venkatesh (2012): The distribution of closed geodesics on the modular surface, and Duke's theorem"
 desc: |
-  Gives an ergodic-theoretic proof that closed geodesics of large positive
-  discriminant equidistribute on the modular surface, reproving Duke's
-  theorem.
+  Reproves Duke's theorem by ergodic theory: as d grows through the non-square
+  discriminants, the periodic diagonal orbits attached to d equidistribute on
+  PGL_2(Z)\PGL_2(R), by Linnik's basic lemma, a cusp estimate and uniqueness
+  of the measure of maximal entropy. Technique context for the x2-x3 rigidity
+  doors of the wall.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T18:03:01Z
 ---
 
-# einsiedler_2012_distribution_closed_geodesics_modular_surface_duke
+# Einsiedler–Lindenstrauss–Michel–Venkatesh (2012): The distribution of closed geodesics on the modular surface, and Duke's theorem
 
 [[_index|..]]
 
@@ -86,15 +91,6 @@ Source: <https://arxiv.org/abs/1109.0413v1>. The arXiv record names arXiv's
 non-exclusive distribution license (arXiv:1109.0413), every other right
 reserved.
 
-**Bears on.**
-
-- [[../wiki/problems/diophantine_problems/E1148/_index|#1148]]: the paper does
-  not consider the problem. The problem's claim page (Chojecki, 2026) records
-  a proof that uses Duke's theorem in a point-counting form that Chojecki's
-  note deduces from Theorem 2.3; the paper's own deduction (p. 15) is the
-  condition-free equidistribution of |d|^{-1/2} R_disc(d) on b^2 - 4ac = 1 as
-  d tends to infinity through the non-square discriminants.
-
 **Results.** Labels and pages are those of arXiv:1109.0413v1.
 
 - [[einsiedler_2012_distribution_closed_geodesics_modular_surface_duke/theorem_1_2|Theorem 1.2]] (Skubenko; p. 3): for a fixed prime
@@ -128,3 +124,26 @@ reserved.
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above; the labels and pages cited are
 those of the arXiv preprint arXiv:1109.0413v1.
+
+## Bears on
+
+**Bears on.** Technique context, not a consumed result. Three of the authors,
+Lindenstrauss, Michel and Venkatesh, wrote with Bourgain the
+[[bourgain_lindenstrauss_michel_venkatesh_2009_effective_xaxb/_index|effective x2-x3 results]]
+the library holds, and Einsiedler and Lindenstrauss wrote with Katok the
+[[einsiedler_katok_lindenstrauss_2006_littlewood/_index|higher-rank measure rigidity paper on Littlewood's conjecture]].
+This paper runs the entropy method on the
+non-abelian space PGL_2(Z)\PGL_2(R) under the diagonal flow: few close pairs
+(Proposition 3.6), little mass high in the cusp, and the uniqueness of the
+measure of maximal entropy in the finitary form of Theorem 4.2 force every
+weak-* limit of the orbit measures to be Haar measure.
+[[../wiki/research/wall/foundations/no_affine_linearization_l66/doors/remark2_repair/_index|L66's remark2-repair door]]
+asks for a rigidity mechanism with a second independent expanding direction
+and a conclusion that is pointwise on a countable dense set, and
+[[../wiki/research/wall/foundations/no_affine_linearization_l66/doors/nonabelian_home/_index|the non-abelian-home door]]
+records that no non-abelian analog of the x2-x3 dichotomies is known at the
+needed strength. The paper meets neither requirement: its action is a single
+one-parameter flow, and its conclusions concern limits of measures carried by
+whole packets of orbits as d grows, the measure-level kind of conclusion that
+L66 shows stops at density zero. It shows the method at work in a non-abelian
+home and is no input to a lead. No claim or lead cites the source.

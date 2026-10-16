@@ -89,8 +89,10 @@ author's 1947 book is the analogue over all integers that the introduction
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0972/_index|Problem 972]]: the
-  erdosproblems.com commentary cites this paper for the uniform distribution of
-  $\{p\alpha\}$; the hypotheses of Theorem 2 exclude a linear phase, so the
-  theorem does not give that statement, and it does not address the
-  problem's two-prime question.
+Technique context only for the
+[[number_theory_exponential_sums|exponential-sums shelf]]
+and
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]],
+as the
+[[vinogradov_1948_estimate_trigonometric_sums_prime_numbers/_index|source card]]
+records.

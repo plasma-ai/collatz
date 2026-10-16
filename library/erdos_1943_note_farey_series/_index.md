@@ -1,32 +1,35 @@
 ---
 name: erdos_1943_note_farey_series
+title: "Erdős (1943): A note on Farey series"
 desc: |
   Proves an absolute constant c exists such that Farey fractions of order n at
-  index distance k are similarly ordered once n exceeds ck.
+  index distance k are similarly ordered once n exceeds ck, extending Mayer's
+  theorems on the ordering of Farey series. Weak Farey-sequence context for
+  the open Christoffel-word cycle exclusion L411.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-14T01:26:18Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# erdos_1943_note_farey_series
+# Erdős (1943): A note on Farey series
 
 [[_index|..]]
 
 [[erdos_1943_note_farey_series/theorem|theorem]]: Erdős's 1943 theorem that there is an absolute constant c such that, for
 the Farey fractions of order n and any k with n > ck, the fractions at
-index distance k are similarly ordered, the linear lower bound for the
-function f(n) of Problem 1005 that erdosproblems.com credits to this note; its
-proof prints the thresholds n > 192k and n > 400k.
+index distance k are similarly ordered; its proof prints the thresholds
+n > 192k and n > 400k.
 
 ***
 
 P. Erdős, *A note on Farey series*, Quart. J. Math. Oxford Ser. **14** (1943),
 82--85; DOI 10.1093/qmath/os-14.1.82 (the Crossref record, read 2026-09-18,
-gives volume os-14, no. 1). Received 30 March 1943. The erdosproblems.com key
-Er43. The paper's headnote: "This note was received in the form of a letter
-addressed, through the *Quarterly Journal*, to the late Dr. Mayer. It has been
-put into its present form by the kindness of Professor Davenport." MR 5,236b;
-Zentralblatt 61,128.
+gives volume os-14, no. 1). Received 30 March 1943. The paper's headnote:
+"This note was received in the form of a letter addressed, through the
+*Quarterly Journal*, to the late Dr. Mayer. It has been put into its present
+form by the kindness of Professor Davenport." MR 5,236b; Zentralblatt 61,128.
 
 The copy read for this card is the
 Rényi archive's Acrobat Capture scan of the four printed pages (printed
@@ -89,20 +92,7 @@ proof was read in full for structure and not checked step by step.
 The whole note was read on the page images; the Theorem is compiled as a
 statement with the proof pointer above, and the two thresholds were read
 where the proof prints them. No step was checked and nothing here is
-independently reviewed. The note contains nothing on interpolation or on
-the subject of Problem 1151; erdosproblems.com lists this paper under that
-problem as well, and that relation is not explained here.
-
-**Bears on.** [[../wiki/problems/number_theory/E1005/_index|#1005]], as the origin of the
-linear lower bound: the Theorem says that for some absolute $c$ the Farey
-fractions of order $n$ at index distance $k$ are similarly ordered whenever
-$n>ck$, that is, $f(n)\ge n/c-1$ in the problem's notation, with $c=400$
-read off the proof for $k\ge3$ (Contents above); the problem asks whether
-$f(n)=(c+o(1))n$ for a constant $c>0$, and Erdős writes (p. 84) that he
-could not find the best possible value of the constant $c$ in his theorem;
-[[../wiki/problems/polynomials/E1151/_index|#1151]] only through the
-erdosproblems.com citation: the note says nothing on interpolation (Compiled
-scope above).
+independently reviewed.
 
 **Results.**
 
@@ -118,3 +108,19 @@ scope above).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Weak context only, not a consumed result. The open cycle
+statement
+[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]]
+(Conjecture TP) ranges over Farey-adjacent pairs of lower Christoffel words,
+of slopes $p_1/q_1$ and $p_2/q_2$ with $|p_1q_2-p_2q_1|=1$, and its evidence
+checks a small-slope Farey grid. This note is the origin of the result that
+Farey fractions of order $n$ at index distance $k$ are similarly ordered once
+$n>ck$ for an absolute constant $c$ ($c=400$ for $k\ge3$ from the printed
+thresholds): ordering information on fractions $k$ places apart in a Farey
+sequence. L411 neither states nor uses such an ordering, so the note is
+background on the Farey sequences its pairs come from and supplies no step of
+the conjecture or of its evidence; it says nothing about Christoffel words,
+cycle words or the divisibility $D(w)\mid\rho_c(w)$.

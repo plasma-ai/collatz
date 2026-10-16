@@ -64,14 +64,3 @@ None in the paper; the statements are announced without proof.
 ## Dependencies
 
 None in the corpus.
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0821/_index|Problem 821]]: the
-  problem asks whether for every $\varepsilon>0$ infinitely many $n$ have
-  more than $n^{1-\varepsilon}$ solutions of $\varphi(m)=n$. The paper says
-  only that its unproved first assumption would allow $c_{20}$ arbitrarily
-  close to $1$ in the 1935 bound, which is that statement; it proves nothing
-  towards it. The announced upper bound
-  $x\exp(-c_{21}\log x\log_3x/\log_2x)$ on the number of solutions is stated
-  without proof.

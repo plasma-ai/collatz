@@ -68,13 +68,3 @@ printed); C. Pomerance, *On the distribution of pseudoprimes*, Math. Comp.
 integers with a divisor in a given interval. Read depth: claims checked;
 the statement and §2.1 were read clause by clause, the proof for its
 structure only.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]: only
-  through
-  [[banks_et_al_2014_sierpinski_carmichael_numbers/corollary_1|Corollary 1]],
-  which combines the theorem with the positive lower density of Sierpiński
-  numbers. The theorem itself concerns Carmichael values for almost every
-  odd $k$ and says nothing about covering sets; it neither proves nor
-  disproves the problem.

@@ -94,15 +94,6 @@ not used.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0476/_index|Problem 476]]: the case $s=2$ is
-  the problem's inequality $|A\hat{+}A|\ge\min(2|A|-3,p)$, paged as
-  [[alon_1996_polynomial_method_restricted_sums_congruence_classes/theorem_1_3|Theorem 1.3]];
-  the general case is the theorem of Dias da Silva and Hamidoune,
-  $|m^\wedge A|\ge\min(p,m(|A|-m)+1)$ for sums of $m$ distinct elements,
-  here stated and proved in a refereed paper by the polynomial method.
-  Read as "sums of exactly $r$ distinct
-  elements", it also gives the general conjecture (73) of Erdős's 1965
-  lectures, that $k$ distinct residues have at least $\min(p,rk-r^2+1)$
-  distinct sums of at most $r$ distinct $a$'s, since every sum of exactly
-  $r$ distinct elements is a sum of at most $r$; the paper does not state
-  that conjecture.
+- [[../wiki/theory/g0_cycles/L59_unipotent_transfer_matrix_identity/_index|L59]]:
+  context only, a possible technique for counting the residues mod p that
+  cycle numerators cover, as the source card says.

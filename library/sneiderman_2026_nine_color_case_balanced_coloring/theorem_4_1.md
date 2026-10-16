@@ -2,8 +2,8 @@
 name: sneiderman_2026_nine_color_case_balanced_coloring/theorem_4_1
 title: "Theorem 4.1: every member of the residual family F(3,26) has at least 121 edges"
 desc: |
-  The 26-vertex terminal bound P_3(26) >= 121 of the nine-color case of
-  Problem 617, with Lemma 4.2 and the finite core-level exclusion
+  The 26-vertex terminal bound P_3(26) >= 121 of the nine-color case of the
+  Erdős–Gyárfás problem, with Lemma 4.2 and the finite core-level exclusion
   Proposition 4.3 on which it rests.
 created: 2026-10-08T14:36:14Z
 updated: 2026-10-08T14:36:14Z
@@ -75,11 +75,8 @@ and Lemma 2.3 on
 
 ## Bears on
 
-- [[../wiki/problems/extremal_graph_theory/E0617/_index|Problem 617]]: the
-  theorem holds only under the hypothesis that the problem's assertion fails
-  at $r=9$; it is one of the two finite terminal inputs to
-  [[sneiderman_2026_nine_color_case_balanced_coloring/theorem_1_1|Theorem 1.1]]
-  (Eq. (7), p. 5) and is used in
-  [[sneiderman_2026_nine_color_case_balanced_coloring/lemma_6_1|Lemma 6.1]].
-  It is not a statement about all graphs with independence number at most
-  three and clique number at most eight.
+No corpus page uses this result. The
+[[sneiderman_2026_nine_color_case_balanced_coloring/_index|source card]]
+ties the paper's certificate procedure, not its graph theory, to the
+SAT-derived window verdicts of
+[[../wiki/theory/models_computation/L347_automatic_certificate_kills/_index|L347]].

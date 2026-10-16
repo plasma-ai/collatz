@@ -1,16 +1,20 @@
 ---
 name: kim_pilanci_2026_ai_assisted_discovery_convex_relaxations_via_dual_agents
-title: "Kim–Pilanci: AI-Assisted Discovery of Convex Relaxations via Dual Agents"
+title: "Kim–Pilanci (2026): AI-Assisted Discovery of Convex Relaxations via Dual Agents"
 desc: |
-  Reports the lower bound 0.37912 for the minimum overlap constant from a
-  semidefinite strengthening of the cited convex relaxation, a candidate witness
-  that Problem 36's constant exceeds 0.379005.
+  Reports lower bounds for two autocorrelation constants from semidefinite
+  strengthenings of convex relaxations, 0.37912 for minimum overlap, made
+  rigorous by a directed-rounding weak-duality certificate (Theorem C.1); a
+  possible technique for the exact certification of L83's Krasikov-Lagarias
+  linear program.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T20:53:39Z
 ---
 
-# Kim–Pilanci: AI-Assisted Discovery of Convex Relaxations via Dual Agents
+# Kim–Pilanci (2026): AI-Assisted Discovery of Convex Relaxations via Dual Agents
 
 [[_index|..]]
 
@@ -55,10 +59,9 @@ normalization of the Toeplitz matrix in (15) should be checked against the
 quadratic-form identity printed in Proposition A.1; the retained text does not
 reconcile them.
 
-## Relation to E36
-This source bears on [[../wiki/problems/additive_combinatorics/E0036/_index|Problem 36]].
+## The minimum overlap constant
 
-Let $m(n)$ be E36’s minimum, over balanced partitions
+Let $m(n)$ be the minimum, over balanced partitions
 $\{1,\ldots,2n\}=A\sqcup B$, of $\max_d|\{(a,b)\in A\times B:a-b=d\}|$. The
 paper identifies its function-space constant $C_{6.5}$—the infimum of
 $\sup_{x\in[-2,2]}\int_{-1}^{1}f(t)g(x+t)\,dt$ subject to $0\leq f,g\leq1$,
@@ -67,12 +70,31 @@ discrete-to-continuous identification is cited background here, not proved in
 this paper.
 
 Conditional on that identification, the reported certificate gives
-$\liminf_n m(n)/n\geq0.37912$ (§4.2). Thus $0.37912$ is a candidate witness for
-E36’s strict threshold $c>0.379005$. The reusable step is to impose the
+$\liminf_n m(n)/n\geq0.37912$ (§4.2). The reusable step is to impose the
 complementary Toeplitz PSD constraints ((15)–(16), Proposition A.1) in White’s
 relaxation, then certify every box in the parameter cover by the dual procedure
 of Theorem C.1. The printed normalization of (15) merits checking before
 transferring those constraints into another formulation. The paper neither
 determines the limiting constant nor closes the gap to its cited upper bound
-$0.38087131058$ ((4)); its contribution to E36 is the improved reported lower
-bound.
+$0.38087131058$ ((4)); its contribution is the improved reported lower bound.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result. The open door
+[[../wiki/research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index|exact LP certification of L83's x^0.84 floor]]
+asks for an exact certificate for the
+[[krasikov_lagarias_2003_bounds_difference_inequalities/_index|Krasikov-Lagarias]]
+linear program at k = 11, whose printed data are numeric only, so that part (c)
+of [[../wiki/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83]]
+loses its numeric-LP qualification. Theorem C.1 (Appendix C.2) turns a
+numerical solver output into a rigorous bound: for a dual point verified in the
+dual cone, it subtracts from the dual objective the dual residual and the
+elementwise data errors, charged against an a priori bound on the primal
+optimizer's 1-norm, all evaluated with directed rounding. That bookkeeping is a
+template for certifying the program without an exact solve. The theorem
+certifies a one-sided bound on an optimal value, the side weak duality gives; it
+does not produce a feasible point, which is the hypothesis of the
+Krasikov-Lagarias Theorem 2.2 that the door must meet, and the a priori norm
+bound must be proved separately for each program (Theorems C.2–C.3 do so only
+for the paper's two programs). The paper says nothing about the
+Krasikov-Lagarias program, and no claim or lead cites it.

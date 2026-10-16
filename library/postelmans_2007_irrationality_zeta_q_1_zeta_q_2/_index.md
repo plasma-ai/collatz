@@ -1,15 +1,20 @@
 ---
 name: postelmans_2007_irrationality_zeta_q_1_zeta_q_2
+title: "Postelmans–Van Assche (2007): Irrationality of ζ_q(1) and ζ_q(2)"
 desc: |
   Proves that 1, zeta_q(1) and zeta_q(2) are linearly independent over the
   rationals for q the reciprocal of an integer at least 2, by simultaneous
   Hermite-Padé approximation with multiple little q-Jacobi polynomials.
+  Integer-base q-series context for the 2-adic tower's Tschakaloff and
+  q-difference leads.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T07:45:00Z
-updated: 2026-10-08T15:28:38Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# postelmans_2007_irrationality_zeta_q_1_zeta_q_2
+# Postelmans–Van Assche (2007): Irrationality of ζ_q(1) and ζ_q(2)
 
 [[_index|..]]
 
@@ -23,7 +28,7 @@ tend to at most p^(-3(pi^2-8)/pi^2), so zeta_q(2) is irrational.
 
 [[postelmans_2007_irrationality_zeta_q_1_zeta_q_2/theorem_1_3|theorem_1_3]]: States that for q the reciprocal of an integer at least 2 the numbers 1,
 zeta_q(1) and zeta_q(2) are linearly independent over the rationals; at
-1/q = 2 the last number is the divisor-sum series of problem 250.
+1/q = 2 the last number is the divisor-sum series sum sigma(n)/2^n.
 
 ***
 
@@ -87,17 +92,34 @@ statements with proof pointers
 and the measure bounds; read status claims checked, the proofs not checked.
 Lemmas 1.1 and 1.2 are stated on the pages that use them. Relied on as a
 refereed publication; it is a later independent proof of the irrationality
-of the number of Problem 250.
-
-**Bears on.** [[../wiki/problems/irrationality/E0250/_index|#250]]:
-[[postelmans_2007_irrationality_zeta_q_1_zeta_q_2/theorem_1_3|Theorem 1.3]] at $p=2$ gives the irrationality of
-$\zeta_{1/2}(2)=\sum_{n\ge1}\sigma(n)/2^n$ as part of a linear independence
-statement, and [[postelmans_2007_irrationality_zeta_q_1_zeta_q_2/theorem_1_2|Theorem 1.2]] with Lemma 1.1 gives it
-alone; section 5.4 derives from Theorem 1.2 an irrationality measure bound.
-[[../wiki/problems/irrationality/E0257/_index|#257]]:
-[[postelmans_2007_irrationality_zeta_q_1_zeta_q_2/theorem_1_1|Theorem 1.1]] with Lemma 1.1 at $p=2$ gives the
-irrationality of $\zeta_{1/2}(1)=\sum_{n\ge1}1/(2^n-1)$, the problem's sum
-for $A=\mathbb N$ only, a case Erdős settled in 1948.
+of $\zeta_{1/2}(2)=\sum_{n\ge1}\sigma(n)/2^n$.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and at most a possible technique, not a consumed
+result. The corpus reads q-series irrationality as a possible seed for the
+2-adic tower:
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's Tschakaloff ramp-seed lead]]
+collapses a family of ramp seeds to a single Tschakaloff value and gives a
+candidate irrationality proof whose 2-adic lemma is a special case of
+[[vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]], and
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|the q-difference window lead]]
+records which published q-series windows reach the Collatz pair (3, 2) at the
+2-adic place, with the library's q-series values from
+[[tschakaloff_1919_arithmetic_properties_theta_series/_index|Tschakaloff (1919)]]
+to [[vaananen_2009_arithmetic_properties_qseries/_index|Väänänen's (2009) survey]]
+and [[rochev_2011_q_series_linear_independence/_index|Rochev (2011)]] beside
+them. This paper belongs to the same family: Hermite-Padé approximation for
+the Lambert series zeta_q(1), which at q = 1/p is the sum of 1/(p^n - 1), and
+for zeta_q(2), the sum of sigma(n) q^n, whose measure 15.8369 here is weaker
+than the 4.0787 of
+[[zudilin_2002_irrationality_measure_q_analogue_zeta_2/_index|Zudilin (2002)]].
+Its theorems are Archimedean and cover only q = 1/p with p an integer, while
+the leads need the rational base 3/2 at the 2-adic place, and its
+approximants come from multiple little q-Jacobi polynomials, not from
+Zudilin's Tschakaloff approximants, which
+[[../wiki/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|the 2-adic Tschakaloff transposition lead]]
+transposes to Q_2. No lead consumes it.

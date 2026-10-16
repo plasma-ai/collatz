@@ -70,12 +70,14 @@ of the same paper.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0891/_index|Problem 891]]: the
-  paper does not state the problem. Erdős and Selfridge (1967, p. 430), as
-  recorded on their
+- [[../wiki/research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index|The pillai_source_pass lead]]
+  names Pólya 1918 as the source of coefficient-free finiteness for Pillai's
+  equation; for the primes $2$ and $3$, (14) gives $|2^a-3^b|\to\infty$, the
+  ineffective form of the gap theorem the corpus reads in
+  [[tijdeman_1973_integers_many_small_prime_factors/_index|Tijdeman (1973)]].
+- Erdős and Selfridge (1967, p. 430), as recorded on their
   [[erdos_1967_problems_prime_factors_consecutive_integers/_index|source card]],
   invoke Pólya's theorem on gaps between such integers and report Schinzel's
   deduction from it that, with possibly finitely many exceptions, among any
   $p_1\cdots p_{k-1}p_{k+1}$ consecutive integers one has more than $k$
-  prime factors. The problem asks the same for the shorter length
-  $p_1\cdots p_k$, so that deduction does not settle it.
+  prime factors.

@@ -56,11 +56,3 @@ them intersect.
 
 Proposition 3.2 (p. 10), the equivalence of full measure universality with a
 sumset condition, and the Newhouse gap lemma (Lemma 3.5, p. 12).
-
-## Bears on
-
-- [[../wiki/problems/analysis/E0120/_index|Problem 120]]: answers the question
-  affirmatively for every set containing a Cantor set of positive Newhouse
-  thickness; these are uncountable sets. It does not reach countable sets such
-  as decreasing sequences, nor Cantor sets of zero thickness, and does not
-  settle the problem.

@@ -2,9 +2,10 @@
 name: sneiderman_2026_nine_color_case_balanced_coloring/lemma_2_1
 title: "Lemma 2.1: in a nine-coloring of K_82 with no ten-set missing a color, each color spans at most C(n,2) - 8p_9(n) edges on n vertices"
 desc: |
-  Under the counterexample hypothesis for the nine-color case of Problem 617,
-  every color graph induces at most C(n,2) - 8p_9(n) edges on every n-vertex
-  set, p_9(n) being the Turán floor for independence number nine.
+  Under the counterexample hypothesis for the nine-color case of the
+  Erdős–Gyárfás problem, every color graph induces at most C(n,2) - 8p_9(n)
+  edges on every n-vertex set, p_9(n) being the Turán floor for independence
+  number nine.
 created: 2026-10-08T14:36:14Z
 updated: 2026-10-08T14:36:14Z
 ---
@@ -59,9 +60,8 @@ Turán's theorem.
 
 ## Bears on
 
-- [[../wiki/problems/extremal_graph_theory/E0617/_index|Problem 617]]: the
-  lemma holds only under the hypothesis that the problem's assertion fails at
-  $r=9$; it is a step in the proof of
-  [[sneiderman_2026_nine_color_case_balanced_coloring/theorem_1_1|Theorem 1.1]]
-  and proves nothing about the problem by itself. The paper states it only
-  for $r=9$.
+No corpus page uses this result. The
+[[sneiderman_2026_nine_color_case_balanced_coloring/_index|source card]]
+ties the paper's certificate procedure, not its graph theory, to the
+SAT-derived window verdicts of
+[[../wiki/theory/models_computation/L347_automatic_certificate_kills/_index|L347]].

@@ -1,14 +1,20 @@
 ---
 name: gao_geroldinger_2006_zero_sum_problems_finite_abelian_groups
-title: "Zero-sum problems in finite abelian groups: A survey"
+title: "Gao–Geroldinger (2006): Zero-sum problems in finite abelian groups: A survey"
 desc: |
-  Surveys zero-sum sequence invariants in finite abelian groups, including Davenport constants, inverse structure, subsequence counts, cross numbers, and critical numbers.
+  Surveys zero-sum sequence invariants in finite abelian groups: Davenport
+  constants, inverse structure, subsequence counts, weighted sums, cross
+  numbers, and Olson and critical numbers. Weak context for the cycle
+  equation, which asks a weighted sum of powers of 2 to vanish modulo
+  2^n - 3^k.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-05T23:07:06Z
 updated: 2026-10-08T18:28:39Z
 ---
 
-# Zero-sum problems in finite abelian groups: A survey
+# Gao–Geroldinger (2006): Zero-sum problems in finite abelian groups: A survey
 
 [[_index|..]]
 
@@ -218,19 +224,29 @@ for some real-valued $\varepsilon$ with $\varepsilon(x)=O(x^{1/3}\log x)$.
    $$\operatorname{cr}(G)=|G|/q+q-2.
    $$
 
-## Bears on
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0540/_index|#540]]: a
-subset of $\mathbb Z/N\mathbb Z$ is a squarefree sequence, so the problem
-asks for $\operatorname{Ol}(\mathbb Z/N\mathbb Z)\le c\sqrt N$ with an
-absolute constant $c$. The survey reports, without proof, Szemerédi's bound
-$\operatorname{Ol}(G)\le c\sqrt{|G|}$ with $c$ independent of $G$, Olson's
-$c=3$, and Hamidoune and Zémor's
-[[gao_geroldinger_2006_zero_sum_problems_finite_abelian_groups/theorem_10_3|Theorem 10.3]], whose leading term is $\sqrt{2|G|}$.
-
 ## Proof scope
 
 This digest records the survey's definitions, conjectures and selected theorem statements with PDF page locators. No independent proof reconstruction, independent proof review, or full-proof credit is claimed.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Weak context, not a consumed result.
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]], the
+engine of [[../wiki/theory/g0_cycles/_index|the cycle area]], writes a T-cycle
+with $n$ steps, $k$ of them odd at positions $q_1<\cdots<q_k$, as
+$x_0(2^n-3^k)=\sum_{i=1}^k3^{k-i}2^{q_i}$, so a cycle needs the weighted sum
+$\sum_i3^{k-i}2^{q_i}$ to vanish in the cyclic group
+$\mathbb Z/(2^n-3^k)\mathbb Z$. The survey's theorems are about vanishing sums
+in such groups; the nearest is
+[[gao_geroldinger_2006_zero_sum_problems_finite_abelian_groups/theorem_9_1|Theorem 9.1]],
+Grynkiewicz's weighted Erdős–Ginzburg–Ziv theorem, which finds $k$ terms
+with a vanishing weighted sum among any $|G|+k-1$ elements when the weights
+sum to $0$ modulo $\exp(G)$. These are existence and structure theorems over
+arbitrary sequences: they produce some zero-sum subsequence, or describe the
+sequences that have none. The cycle equation prescribes its elements
+$2^{q_i}$, their order and their weights $3^{k-i}$, and asks whether that one
+sum vanishes, so nothing in the survey decides it; no lead or claim consumes
+the survey.

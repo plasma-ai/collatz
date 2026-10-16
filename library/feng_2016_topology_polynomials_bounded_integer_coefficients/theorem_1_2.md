@@ -60,9 +60,9 @@ and Erdős and Komornik's non-density results (the paper's [11], [9]).
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E1096/_index|Problem 1096]]: the theorem
-  concerns density, equivalently the lower limit of the gaps
-  ([[feng_2016_topology_polynomials_bounded_integer_coefficients/corollary_1_3|Corollary 1.3]]),
-  not the problem's limit of the gaps. It enters the problem only through
-  Corollary 1.3 applied at $q^2$ in
-  [[feng_2016_topology_polynomials_bounded_integer_coefficients/theorem_1_4|Theorem 1.4]].
+Context only, for the Pisot numbers as exceptional bases beside the held
+Bernoulli-convolution and fractional-parts sources and
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]];
+the
+[[feng_2016_topology_polynomials_bounded_integer_coefficients/_index|source digest]]
+states the tie.

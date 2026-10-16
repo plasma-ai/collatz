@@ -1,17 +1,20 @@
 ---
 name: borwein_1992_irrationality_certain_series
-title: "Borwein: On the irrationality of certain series"
+title: "Borwein (1992): On the irrationality of certain series"
 desc: |
-  Proves the complete series of 1/(q^n+r) and its alternating form are
-  irrational for integer |q|>1 and nonzero rational r other than -q^n; the
-  first case gives the E257 sum over a cofinite set or a single arithmetic
-  progression.
+  Contour-integral linear forms prove the sum of 1/(q^n + r) and its
+  alternating form irrational for every integer q with |q| > 1 and nonzero
+  rational r other than the -q^n, extending the 1991 paper to negative q.
+  Context beside the library's Tschakaloff and q-series irrationality sources
+  and the G1 q-difference lead.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-21T00:00:00Z
 updated: 2026-10-08T16:16:06Z
 ---
 
-# Borwein: On the irrationality of certain series
+# Borwein (1992): On the irrationality of certain series
 
 [[_index|..]]
 
@@ -133,46 +136,7 @@ $\sum_{n\ge1}(2^n-1)^{-1}=\sum_{n\ge1}d(n)2^{-n}$ and attribution of its
 irrationality to Erdős are cited background, not new results of the paper (p.
 141).
 
-## Relation to E257
-
-This source bears on [[../wiki/problems/irrationality/E0257/_index|Problem 257]].
-
-Write the E257 quantity as
-
-$$
-X_A=\sum_{n\in A}\frac1{2^n-1}.
-$$
-
-For $A=\mathbb N$, Theorem 1 applies directly with the theorem's parameters
-$q=2$ and $r=-1$, proving $X_{\mathbb N}$ irrational. Equivalently, in the
-proof's auxiliary notation, $X_{\mathbb N}=-S(1,2)$. Consequently, the theorem
-also settles every cofinite $A$: removing finitely many terms changes
-$X_{\mathbb N}$ by a rational number.
-
-More generally, it settles a single infinite arithmetic progression, including
-any finite modification or tail of one. If
-
-$$
-A=\{a+dk:k\ge0\},\qquad a,d\ge1,
-$$
-
-then, after separating the rational $k=0$ term,
-
-$$
-X_A=\frac1{2^a-1}+2^{-a}\sum_{k\ge1}\frac1{(2^d)^k-2^{-a}}.
-$$
-
-Theorem 1 applies to the latter series with $q=2^d$ and $r=-2^{-a}$, so $X_A$ is
-irrational. This is a genuine E257 special case, but it does not extend merely
-by adding several progression sums, since irrationality of the individual
-summands does not exclude rational cancellation.
-
-The potentially reusable part of the paper is its construction of nonzero,
-rapidly vanishing integer linear forms: equation (1) and Lemmas 1–5 (pp.
-142–144) provide the model, while Lemma 2 identifies the needed $q$-binomial
-integrality. An argument for general $A$ would need an analogue whose
-coefficient of $X_A$ is integral after controlled denominator clearing and whose
-error remains nonzero and quadratically small.
+## Reach of the method
 
 The decisive limitation is equation (2). For the complete series, shifting $c$
 to $cq^m$ removes exactly a finite initial segment. For a subseries
@@ -190,58 +154,9 @@ $$
 which generally differs from $S_A(c,q)$ in infinitely many terms. Thus the
 residue reduction and its consecutive-product arithmetic do not survive an
 arbitrary indicator set $A$. Theorem 2 only treats the fixed sign pattern
-$(-1)^n$, not arbitrary zero-one selection. Accordingly, the paper supplies
-important structured special cases and a possible linear-form template, but it
-neither states nor proves E257 for every infinite $A$.
-
-## Relation to E264
-
-This source bears on [[../wiki/problems/irrationality/E0264/_index|Problem 264]].
-
-Write E264's sequence as $a_n=n!$. Borwein's input sequence is instead
-$b_n=q^n$, and his theorems concern only the two specially structured sums
-
-$$\sum_{n\ge1}\frac1{b_n+r},\qquad \sum_{n\ge1}\frac{(-1)^n}{b_n+r},$$
-
-where the same rational shift $r$ is used for every $n$. Thus Theorems 1 and 2
-do not apply after setting $b_n=a_n$: their residue calculations, equation (2),
-the $q$-binomial formula in Lemma 2, and the denominator-clearing products in
-Lemma 3 all depend on the constant-ratio identity $b_{n+m}=b_nb_m$. For
-factorials, $a_{n+1}/a_n=n+1$, and there is no corresponding substitution in the
-paper.
-
-The potentially reusable ingredient is the proof architecture. To attack a
-particular factorial series by this route, one would seek integer linear forms
-
-$$L_N=A_N\xi+B_N,$$
-
-with $A_N,B_N\in\mathbb Z$, $L_N\ne0$, and $L_N\to0$. Lemma 3 illustrates
-arithmetic denominator clearing, Lemma 4 gives contour-based smallness, and
-Lemma 5 isolates the separate nonvanishing step. None of those lemmas supplies
-such forms for $n!$, however, and the paper proves no irrationality statement
-even for the fixed-shift factorial sums $\sum 1/(n!+r)$.
-
-Moreover, [[../wiki/problems/irrationality/E0264/_index|Problem 264]] records that $2^n$ is not
-an irrationality sequence in its sense (Kovač and Tao, Corollary 2.6), whereas
-Borwein proves irrationality of every admissible fixed-shift sum built from
-$q^n$. Consequently, irrationality of these fixed-shift geometric series is
-strictly insufficient for the predicate occurring in Problem 264, which
-quantifies over every bounded integer sequence $(b_n)$ with $b_n\ne0$ rather
-than over a single shift. The paper is relevant mainly as a model for
-constructing small nonzero integral linear forms, not as a reduction or partial
-resolution of E264.
-
-## Relation to E1050
-
-This source bears on [[../wiki/problems/irrationality/E1050/_index|Problem 1050]].
-
-Problem 1050 asks whether $\sum_{n\ge1}1/(2^n-3)$ is irrational, which Borwein
-settled in the 1991 paper cited here as [2]. Theorem 1 reproves that result and
-extends it: it gives the irrationality of $\sum_{n\ge1}1/(q^n+r)$ for every
-integer $q$ with $|q|>1$ and every nonzero rational $r\ne-q^m$, where [2]
-handles only $q>0$. The E1050 series is the case $q=2$, $r=-3$, so Theorem 1
-supplies a second, self-contained proof of the problem's answer, by contour
-integrals in place of the Padé approximation of [2].
+$(-1)^n$, not arbitrary zero-one selection. Accordingly, the paper supplies a
+possible linear-form template, but it neither states nor proves irrationality
+for the sum over a general infinite set $A$.
 
 **Results.**
 
@@ -255,16 +170,25 @@ integrals in place of the Padé approximation of [2].
 **Read status.** Claims checked: the statements of Theorems 1 and 2 were read
 clause by clause on the printed pages; the proofs were read for structure only.
 
-**Bears on.** [[../wiki/problems/irrationality/E1050/_index|#1050]] (Theorem 1
-with $q=2$, $c=-3$ is the problem's series; the theorem reproves the answer of
-the 1991 paper), [[../wiki/problems/irrationality/E0257/_index|#257]] (Theorem 1
-with $q=2^d$, $c=-2^{-a}$, as worked out above, gives the sum over a single
-arithmetic progression and, with $q=2$, $c=-1$, over every cofinite set; the
-paper states neither case and nothing about a general infinite set; Theorem 2
-gives only a difference of two such sums),
-[[../wiki/problems/irrationality/E0264/_index|#264]] (context only: a constant
-shift of $q^n$, neither the factorial case nor the problem's predicate for
-$2^n$)
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context beside the library's Tschakaloff and $q$-series
+irrationality sources,
+[[tschakaloff_1919_arithmetic_properties_theta_series/_index|Tschakaloff (1919)]],
+[[zudilin_2005_tschakaloff_irrationality/_index|Zudilin (2005)]] and
+[[vaananen_2009_arithmetic_properties_qseries/_index|Väänänen's survey (2009)]],
+and beside the author's
+[[borwein_1991_irrationality_1_qn_r/_index|1991 paper]] on the same series,
+which Theorem 1 extends from positive to negative $q$. In the
+[[../wiki/research/g1_tower/tape_infinitude_form_l601/_index|G1 tower's tape-infinitude studies]],
+the
+[[../wiki/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|$q$-difference Tschakaloff transposition lead]]
+surveys the published irrationality windows for $q$-series values and records,
+for the generalized $q$-logarithm, integer bases only. Theorems 1 and 2 likewise
+take an integer base $q$, one rational shift for every term and the complete
+series, and every estimate is archimedean, so the paper gives no rational-base
+window and no 2-adic statement. It is context, not a consumed result, and no
+lead or claim consumes it.

@@ -67,11 +67,3 @@ Burr and Erdős on restricted addition, and related results, Combin. Probab.
 Comput. 16 (2007), no. 5, 747--756, doi:10.1017/S0963548306008224. Labels and
 page numbers are those of the authors' preprint named on the
 [[hegyvari_2007_answer_question_burr_erdos_restricted_addition/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0880/_index|Problem 880]]: the paper
-  states that this construction implies Theorem 1(ii), the negative answer for
-  every order $k\ge3$ (p. 2). Theorem 3 itself concerns sums of exactly $k$
-  distinct elements of a set with $h\mathcal A\sim\mathbb N$, a different
-  quantity from the problem's sums of $k$ or fewer.

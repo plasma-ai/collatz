@@ -84,7 +84,12 @@ read is named on the
 
 ## Bears on
 
-No Erdős problem. The paper's application in Subsection 10.6, the count of
-zero-sum-free sets modulo a prime (Theorem 10.7, p. 65), is a result of the
-authors' earlier paper; here only its lower bound is proved, and the upper
-bound is described in outline (pp. 65--66).
+- [[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle equation]]:
+  remote context only; the
+  [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/_index|source card]]
+  states the tie and its limits.
+
+The paper's application in Subsection 10.6, the count of zero-sum-free sets
+modulo a prime (Theorem 10.7, p. 65), is a result of the authors' earlier
+paper; here only its lower bound is proved, and the upper bound is described
+in outline (pp. 65--66).

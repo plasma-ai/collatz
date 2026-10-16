@@ -85,4 +85,5 @@ field-theoretic application proof, and none is credited here.
 
 The de Bruijn–Erdős graph theorem and later Euclidean compactness
 applications are consequences of this source's Lemma 1, not inputs to
-its proof. Their existing proof pages are linked from that lemma.
+its proof. That lemma links the de Bruijn–Erdős proof pages and names the
+Euclidean applications.

@@ -127,7 +127,3 @@ The named source statements include `abundancy_floor_945`,
 `sigma100_eq_sigma`, `enum_ok_10000` and
 `odd_abundant_le_10000_mem`. Only the CRT input stated in Lemma 4.3
 lies outside the elementary proof chain.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]].

@@ -81,13 +81,3 @@ for $\Gamma$.
 Lemma 2.1 of the same paper (pp. 268--270), a partition of the primes up to
 $y$ coprime to $k$ into $t$ classes, proved there from Mertens' theorem and the
 prime number theorem.
-
-## Bears on
-
-No problem directly. The lemma bears on
-[[../wiki/problems/arithmetic_functions/E0369/_index|Problem 369]] only
-through
-[[balog_1998_strings_consecutive_integers_no_large_prime_factors/theorem_1|Theorem 1]]
-and
-[[balog_1998_strings_consecutive_integers_no_large_prime_factors/theorem_2|Theorem 2]],
-whose pages state the relation.

@@ -4,8 +4,7 @@ title: "Conjecture, p. 48: distinct products a_i b_j force xy < c n^2/log n"
 desc: |
   The paper asks whether two sequences of integers up to n whose products
   a_i b_j are all distinct must satisfy xy < c_3 n^2/log n, and gives two
-  constructions showing the bound would be best possible; the statement of
-  Problem 490.
+  constructions showing the bound would be best possible.
 created: 2026-10-08T17:25:16Z
 updated: 2026-10-08T17:25:16Z
 ---
@@ -35,9 +34,7 @@ The paper poses the question and states no bound toward it, though its
 inequality
 [[erdos_1955_remarks_number_theory_hebrew/inequality_11|(11)]] gives
 at once $xy\le A(n)=o(n^2/(\log n)^\alpha)$, a consequence the paper does not
-draw. It was later proved
-by Szemerédi, as recorded on
-[[integer_sequences/szemeredi_1976_problem_p_erdos/main_theorem|their main theorem]].
+draw. It was later proved by Szemerédi (1976), *On a problem of P. Erdös*.
 
 **Read depth.** Claims checked: the hypotheses, the inequality and both
 constructions were read clause by clause on the page image of p. 48, in the
@@ -46,13 +43,3 @@ Hebrew text and in the English summary.
 **Source.** P. Erdős, Some remarks on number theory (in Hebrew), Riveon
 Lematematika 9 (1955), 45--48; the edition read is named on the
 [[erdos_1955_remarks_number_theory_hebrew/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0490/_index|Problem 490]]: the
-  question is the problem's statement, with the paper's $n$, $x$, $y$ and
-  $c_3$ for the problem's $N$, $\lvert A\rvert$, $\lvert B\rvert$ and implied
-  constant; the first construction is the example the problem page cites for
-  sharpness. This printing is earlier than every source key the problem
-  page lists, the earliest being [Er61]; the paper states no bound toward
-  the question.

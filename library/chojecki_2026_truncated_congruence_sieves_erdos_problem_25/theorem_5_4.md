@@ -1,6 +1,6 @@
 ---
 name: chojecki_2026_truncated_congruence_sieves_erdos_problem_25/theorem_5_4
-title: "Theorem 5.4 (pp. 7--9): conditional reduction of Problem 25 to the quotient-sieve estimate"
+title: "Theorem 5.4 (pp. 7--9): conditional logarithmic density from the quotient-sieve estimate"
 desc: |
   Assuming the paper's unproved Conjecture 5.1, the logarithmic density of
   the set A of the truncated congruence sieve exists and equals the limit
@@ -60,12 +60,3 @@ $\mu_X(A)\to\delta$.
 [[chojecki_2026_truncated_congruence_sieves_erdos_problem_25/proposition_4_1|Proposition 4.1]],
 [[chojecki_2026_truncated_congruence_sieves_erdos_problem_25/proposition_4_2|Proposition 4.2]] and
 [[chojecki_2026_truncated_congruence_sieves_erdos_problem_25/corollary_5_3|Corollary 5.3]].
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]]: would
-  answer the problem's question yes for every sequence of moduli and residues,
-  but only under Conjecture 5.1, which the paper does not prove. The pending
-  conditional claim on
-  [[../wiki/problems/integer_sequences/E0025/claims/2026_03_19_chojecki_conditional|its claim page]]
-  records it.

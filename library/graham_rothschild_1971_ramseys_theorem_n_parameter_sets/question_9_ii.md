@@ -42,13 +42,3 @@ of Hindman 1974, with Baumgartner's short proof in
 
 **Read depth.** Claims checked: the question was read clause by clause on the
 page image of p. 291. Nothing here is independently reviewed.
-
-## Bears on
-
-- [[../wiki/problems/ramsey_theory/E0532/_index|Problem 532]]: the question
-  as the problem states it, which the problem page attributes to Graham and
-  Rothschild; this page is that question's printed source, and the problem's
-  standing rests on its claim pages.
-- [[../wiki/problems/ramsey_theory/E1198/_index|Problem 1198]]: the problem
-  page records that the case of the problem in which every $S_i$ is a
-  singleton is this question.

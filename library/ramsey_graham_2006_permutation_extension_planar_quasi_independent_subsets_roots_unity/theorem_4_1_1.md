@@ -67,11 +67,3 @@ vanishes because the set meets that coset in a quasi-independent set.
 
 Lemma 2.1.2 of the same paper (the relation basis, which the paper cites to
 a reference left unresolved in the print).
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: in
-  $\mathbb C$ quasi-independence is the problem's dissociation, so the
-  theorem builds larger dissociated sets of roots of unity coset by coset
-  when one prime factor is enlarged. It concerns roots of unity only and
-  decides neither direction of the problem.

@@ -1,17 +1,20 @@
 ---
 name: alon_1995_adding_distinct_congruence_classes_modulo_prime
+title: "Alon–Nathanson–Ruzsa (1995): Adding distinct congruence classes modulo a prime"
 desc: |
-  Proves the Erdős–Heilbronn conjecture, that the sums of two distinct
-  elements of a k-element subset of the integers modulo a prime p fill at
-  least min(p, 2k-3) residue classes, by an elementary polynomial method,
-  deriving it from the bound min(p, k+l-2) for two sets of different sizes;
-  a short reproof of the Dias da Silva–Hamidoune theorem.
+  Proves the Erdős–Heilbronn bound, that the sums of two distinct elements
+  of a k-element subset of the integers modulo a prime p fill at least
+  min(p, 2k-3) classes, by the polynomial method from a two-set bound
+  min(p, k+l-2); a possible technique for counting the residues mod p that
+  cycle numerators cover.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-18T15:52:00Z
 updated: 2026-10-08T14:46:35Z
 ---
 
-# alon_1995_adding_distinct_congruence_classes_modulo_prime
+# Alon–Nathanson–Ruzsa (1995): Adding distinct congruence classes modulo a prime
 
 [[_index|..]]
 
@@ -116,17 +119,24 @@ Section 3 was read for its statements, with the proof of Theorem 3 followed
 for structure, and Section 4 for its statements. No proof is independently
 reviewed here.
 
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0476/_index|#476]]: Theorem 2 is
-the problem's statement, $|A\hat{+}A|\ge\min(2|A|-3,p)$ for
-$A\subseteq\mathbb F_p$ (the problem's $A\hat{+}A$ is the paper's
-$2^\wedge A$; for $|A|\le1$ both sides are trivial), proved here by the
-polynomial method from Theorem 1 and attributed by the paper to Dias da
-Silva and Hamidoune (their Bull. London Math. Soc. paper, which the
-problem's erdosproblems.com page names as the source of the resolution, is filed
-as
-[[dias_da_silva_hamidoune_1994_cyclic_spaces_grassmann_derivatives_additive_theory/_index|dias_da_silva_hamidoune_1994_cyclic_spaces_grassmann_derivatives_additive_theory]],
-where its more general theorem on sums of $m$ distinct elements, Theorem
-4.1 (p. 144), was read on the page image).
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result. In
+[[../wiki/theory/g0_cycles/_index|the cycle chapter (G0)]], a positive T-cycle
+with $k$ odd steps among $n$ pins a parity vector $q$,
+$0=q_1<\cdots<q_k\le n-1$, whose numerator
+$\rho(q)=\sum_i3^{k-i}2^{q_i}$ is divisible by $2^n-3^k$, so it lies in the
+class $0$ modulo every prime $p\notin\{2,3\}$ dividing $2^n-3^k$;
+[[../wiki/theory/g0_cycles/L59_unipotent_transfer_matrix_identity/_index|L59, the exact residue census of the cycle numerator]]
+counts the admissible $q$ in each class mod $p$ without bounding how many
+classes are reached. Theorems 1 and 2 here bound from below how many residues
+modulo a prime the sums of two distinct summands must cover, and the sequel,
+[[alon_1996_polynomial_method_restricted_sums_congruence_classes/_index|Alon–Nathanson–Ruzsa (1996)]],
+extends Theorem 2 to sums of $s$ distinct summands; such bounds are a possible
+technique for showing that the values of $\rho$ fill many classes mod $p$. They
+do not apply as stated: $\rho$ has $k$ summands, its restriction is that the
+positions increase rather than that the summands differ, and its summands carry
+the weights $3^{k-i}$. No claim or lead cites the source.

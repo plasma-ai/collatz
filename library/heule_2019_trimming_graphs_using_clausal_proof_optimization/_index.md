@@ -1,14 +1,20 @@
 ---
 name: heule_2019_trimming_graphs_using_clausal_proof_optimization
+title: "Heule (2019): Trimming Graphs Using Clausal Proof Optimization"
 desc: |
-  Presents a proof-optimization method for small unsatisfiable cores and uses
-  it to reduce the smallest 5-chromatic unit-distance graph to 529 vertices.
+  A method that shrinks unsatisfiable CNF formulas to small cores by
+  repeatedly optimizing clausal proofs of unsatisfiability, applied to
+  reach a 529-vertex unit-distance graph of chromatic number 5. At one
+  remove a SAT technique for Collatz computation and the SAT-searched
+  certificates of Yolcu-Aaronson-Heule; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T15:54:55Z
 ---
 
-# heule_2019_trimming_graphs_using_clausal_proof_optimization
+# Heule (2019): Trimming Graphs Using Clausal Proof Optimization
 
 [[_index|..]]
 
@@ -53,20 +59,11 @@ trimming on the union of the result with its copies rotated by 120 degrees,
 reaching a 393-vertex large part L_393; Section 6.3 joins L_393 to a small
 part built from that of G_553 and reduces the union to the 529-vertex graph
 G_529, with a small part of 137 vertices. Results are stated as algorithms and
-experiments, not numbered theorems. For problem 508 the paper gives a smaller,
-certified witness to the known lower bound chi(R^2) >= 5; it gives no new
-bound on the problem.
+experiments, not numbered theorems. The paper gives a smaller, certified
+witness to the known lower bound chi(R^2) >= 5; it gives no new bound on the
+chromatic number of the plane.
 
 Source: <https://arxiv.org/abs/1907.00929v2>.
-
-**Bears on.** [[../wiki/problems/discrete_geometry/E0508/_index|#508]]:
-[[heule_2019_trimming_graphs_using_clausal_proof_optimization/section_6_3|Section 6.3]]
-gives a 529-vertex unit-distance graph with chromatic number 5, a witness to
-the lower bound chi(R^2) >= 5 already given by de Grey, with a published proof
-of unsatisfiability of its 4-coloring formula; it gives no new lower bound and
-no upper bound.
-[[heule_2019_trimming_graphs_using_clausal_proof_optimization/section_4_2|Section 4.2]]
-bears on the problem only as the method that produced that graph.
 
 **Results.**
 
@@ -88,3 +85,23 @@ bears on the problem only as the method that produced that graph.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.**
+[[yolcu_aaronson_heule_2021_automated_collatz/_index|Yolcu-Aaronson-Heule (2021)]]
+search for termination proofs of Collatz rewriting systems with a SAT solver,
+and
+[[../wiki/research/models_computation/trajectory_forcing_kill_l41/leads/yah_encoding_boundary/_index|L41's yah_encoding_boundary lead]]
+asks whether the models_computation kills cover that search space and names
+its SAT-search harness as a positive-control battery; the
+[[collatz_computation|computation shelf]] files that paper among the
+library's Collatz computation sources. This paper is at one remove from
+both: where such a computation ends in an unsatisfiable formula, its
+trimming method
+([[heule_2019_trimming_graphs_using_clausal_proof_optimization/section_4_2|Section 4.2]])
+could shrink the formula to a small core whose unsatisfiability a clausal
+proof certifies. That is a possible technique, not a consumed result: the
+paper proves no bound on the cores it finds, says nothing about rewriting
+systems, termination or the Collatz map, and verifies none of the
+Yolcu-Aaronson-Heule certificates, and no page of the corpus consumes it.

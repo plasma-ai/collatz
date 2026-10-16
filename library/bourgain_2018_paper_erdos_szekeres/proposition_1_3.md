@@ -84,9 +84,8 @@ uses it was not checked here.
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E0256/_index|Problem 256]]: the proposition
-  bounds the product's maximum below for exponent sets that contain a
-  large dissociated subset, and so improves on the Erdős--Szekeres lower
-  bound for those sets. It gives no lower bound for $f(n)$ or $f_*(n)$,
-  which minimize over all exponent sets, and the paper says the general
-  lower bound "remains unimproved" (p. 13).
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_corner_displacement/_index|L526's corner-displacement door]]:
+  a possible technique for its unprobed "Ladder Riesz phase sums" entry,
+  not a consumed result; the
+  [[bourgain_2018_paper_erdos_szekeres/_index|source card]] states the fit
+  and its limits.

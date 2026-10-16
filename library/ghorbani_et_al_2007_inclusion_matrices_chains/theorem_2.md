@@ -78,4 +78,7 @@ doi:10.1016/j.jcta.2007.09.002; the edition read is named on the
 
 ## Bears on
 
-No Erdős problem page of the corpus cites this result.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_cycles/_index|The Conway–Lagarias boundary-group lead]]:
+  a possible technique for its Smith-form first test, as the
+  [[ghorbani_et_al_2007_inclusion_matrices_chains/_index|source card]]
+  explains; no lead or claim consumes the result.

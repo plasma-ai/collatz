@@ -46,11 +46,3 @@ factor in [[balister_2018_erdos_covering_problem_density_uncovered_set/lemma_3_7
 $i_0=3$, $\kappa=2$. Consequently $f_3=2/\mu_3\le3$.
 The certified threshold $f_3\le3.007$ from
 [[balister_2018_erdos_covering_problem_density_uncovered_set/corollary_6_3|Corollary 6.3]] excludes a cover, a contradiction.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: a necessary restriction on
-  odd distinct-modulus coverings.
-- [[../wiki/problems/covering_systems/E0273/_index|Problem 273]]: for proposed moduli
-  $p-1$ with primes $p\ge5$, the alternative $2\mid Q$ is automatic and
-  does not settle the problem.

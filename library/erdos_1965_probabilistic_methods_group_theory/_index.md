@@ -1,14 +1,20 @@
 ---
 name: erdos_1965_probabilistic_methods_group_theory
+title: "Erdős–Rényi (1965): Probabilistic methods in group theory"
 desc: |
-  Shows that about log base two of n random elements of an abelian group of
-  order n let every element be written as a subset sum.
+  About log_2 n + log_2 log_2 n independent uniform elements of an abelian
+  group of order n make every element a subset sum with high probability,
+  and about 2 log_2 n make the subset-sum counts nearly equal, by a
+  second-moment count. A possible technique for the equidistribution of
+  Syracuse-type sums mod 3^n behind Tao's 2019 theorem.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T17:47:53Z
 ---
 
-# erdos_1965_probabilistic_methods_group_theory
+# Erdős–Rényi (1965): Probabilistic methods in group theory
 
 [[_index|..]]
 
@@ -73,26 +79,6 @@ cannot be replaced by a smaller number.
 
 Source: <https://users.renyi.hu/~p_erdos/1965-15.pdf>.
 
-**Bears on.**
-
-- [[../wiki/problems/group_theory/E0543/_index|#543]]: Theorem 2 with
-  delta = 1/2 makes every element of an abelian group of order N a subset
-  sum with probability greater than 1/2 once
-  k >= log_2 N + log_2 log_2 N + 7, a bound of the form
-  log_2 N + O(log log N) where the problem asks whether
-  log_2 N + o(log log N) elements suffice. The paper
-  samples with repetition where the problem takes a random k-set, and says
-  nothing on whether the log log term is needed.
-- [[../wiki/problems/additive_combinatorics/E1179/_index|#1179]]: Theorem 1
-  gives the near-equal distribution of subset-sum counts the problem
-  concerns once k >= (2 log n + 2 log(1/eps) + log(1/delta))/log 2, with
-  probability greater than 1 - delta, about twice the log_2 N the problem
-  asks about. The paper states the probability bound 1 - delta for a given
-  delta, where the problem asks for probability tending to 1, and samples
-  with repetition where the problem takes a random k-set. Its conjecture (p.
-  129) asserts that the factor 2 cannot be lowered, and it gives no argument for
-  that.
-
 **Results.**
 
 - [[erdos_1965_probabilistic_methods_group_theory/theorem_1|Theorem 1]] (pp. 131--132): if
@@ -112,3 +98,26 @@ Source: <https://users.renyi.hu/~p_erdos/1965-15.pdf>.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result, for the
+equidistribution of Syracuse-type sums modulo powers of 3.
+[[tao_2019_almost_all_orbits/_index|Tao (2019)]] proves his
+almost-bounded-values theorem through fine-scale equidistribution mod 3^n of
+the Syracuse random variables, the offsets sum_{j=1}^n 3^{n-j} 2^{-a_{[j,n]}}
+with independent geometric exponents a_i
+([[tao_2019_almost_all_orbits/proposition_1_17|Proposition 1.17]]), and the
+corpus holds that input as an abstract character-sum import whose class
+matching
+[[../wiki/research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import/_index|the character_sum_import door]]
+keeps open. The second-moment count of the
+[[erdos_1965_probabilistic_methods_group_theory/lemma_p130|Lemma]], with
+[[erdos_1965_probabilistic_methods_group_theory/theorem_1|Theorem 1]], is the
+simplest form of that question for random sums in a finite abelian group: the
+subset sums of k independent uniform elements of a group of order n spread
+almost evenly once k is about 2 log_2 n. The hypotheses do not transfer: the
+Syracuse summands are powers of 2 weighted by powers of 3, neither independent
+nor uniform on Z/3^nZ, and Tao's route goes through characteristic-function
+decay instead. The paper says nothing about Collatz sums, and no lead or claim
+consumes it.

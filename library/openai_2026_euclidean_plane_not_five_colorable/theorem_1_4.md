@@ -106,11 +106,3 @@ whose non-three-colorability is verified inline. The strip restrictions are
 compared with Sokolov and Voronov 2025 (Propositions 1--2 and 9), Voronov
 2025 and Townsend 2005 as predecessors, not used as inputs. External
 premises are taken at statement level; none was checked here.
-
-## Bears on
-
-- [[../wiki/problems/discrete_geometry/E0508/_index|Problem 508]]: the measurable
-  half of the claimed partial answer. Alone it says nothing about colorings
-  with arbitrary classes, which the page's question allows; together with
-  Theorem 1.3 it would exclude five colors. Unverified here; the page's
-  status rests on acceptance evidence, not on this page.

@@ -68,6 +68,7 @@ second proof.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0016/_index|Problem 16]]: Conjecture A
-  is the problem's question, with $k\ge1$ as the paper fixes it, and Theorem
-  3.1 answers it no.
+Order-of-2 context for
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]] and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity/_index|L526's auxiliary-modulus vacuity fence]],
+as the [[chen_2023_conjecture_erdos_p_2_k/_index|source card]] states.

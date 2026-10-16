@@ -66,12 +66,13 @@ the proof of Theorem 1 on p. 125, all at statement level.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0541/_index|Problem 541]]: Theorem 1
-  settles the case of the paper's
-  [[erdos_1976_problem_graham/main_theorem|main theorem]]
-  in which every residue occurs fewer than $\eta_0p$ times among
-  $a_1,\ldots,a_p$, by the deduction above. The main theorem is the
-  problem's statement for all sufficiently large primes, with nonzero
-  residues; the case of every modulus, the residue $0$ admitted, is Gao,
-  Hamidoune and Wang's
-  [[integer_sequences/gao_2010_distinct_length_modular_zero_sum_subsequences_graham_conjecture/theorem_1_1|Theorem 1.1]].
+Context for the mod-p reachability question behind the cycle equation of
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]]; the
+[[erdos_1976_problem_graham/_index|source card]] states the tie and its
+limits. Theorem 1 settles the case of the paper's
+[[erdos_1976_problem_graham/main_theorem|main theorem]]
+in which every residue occurs fewer than $\eta_0p$ times among
+$a_1,\ldots,a_p$, by the deduction above; the case of every modulus, the
+residue $0$ admitted, is Theorem 1.1 of W. Gao, Y. O. Hamidoune and G. Wang,
+*Distinct length modular zero-sum subsequences: a proof of Graham's
+conjecture*, J. Number Theory 130 (2010).

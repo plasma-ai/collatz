@@ -76,5 +76,7 @@ Lee, Moreira and Rödl, *On strong Sidon sets of integers* (2019).
 
 ## Bears on
 
-No problem page of this corpus: the theorem concerns $B_h$ sets inside the
-random set $R_\delta$.
+No corpus page uses this result. The
+[[fabian_2019_strong_infinite_sidon_b_h_sets/_index|source card]]
+ties the paper's separated sums, not its random sets, to L526's
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|theta-phase certificate lead]].

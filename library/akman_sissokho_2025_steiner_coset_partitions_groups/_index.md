@@ -1,15 +1,20 @@
 ---
 name: akman_sissokho_2025_steiner_coset_partitions_groups
-title: "Steiner Coset Partitions of Groups"
+title: "Akman–Sissokho (2025): Steiner coset partitions of groups"
 desc: |
-  Constructs equal-index Steiner coset partitions and gives structural
-  nonexistence results relevant to, but not resolving, Erdős Problem 274.
+  Akman–Sissokho (2025): no Steiner coset partition (one coset each of r
+  distinct subgroups) for mutually commuting subgroups that are far apart,
+  for one or two chains, or for four such subgroups unless G maps onto
+  C_2^3, and equal-index constructions that lift to extensions. Context for
+  the residue-class partitions of Z behind class transpositions.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-18T02:00:29Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-08T01:29:58Z
 ---
 
-# Steiner Coset Partitions of Groups
+# Akman–Sissokho (2025): Steiner coset partitions of groups
 
 [[_index|..]]
 
@@ -39,10 +44,9 @@ Creative Commons Attribution 4.0 license.
 > requiring further hypotheses and gives a commuting four-subgroup example.
 
 A Steiner $\{H_1,\ldots,H_r\}$-transversal coset partition contains exactly
-one coset of each of $r$ distinct proper subgroups. This is weaker than the
-distinct-size condition in [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]:
-the subgroups in a Steiner partition may have equal order, hence equal index
-and equal coset size.
+one coset of each of $r$ distinct proper subgroups. This is weaker than
+requiring cosets of pairwise distinct sizes: the subgroups in a Steiner
+partition may have equal order, hence equal index and equal coset size.
 
 ## Located nonexistence results
 
@@ -178,22 +182,21 @@ $t\notin\{-(-x)^{n-2}(x+1):x\neq0,-1\}$; this set has at most $p-2$ elements,
 all nonzero, so such a $t$ exists for every odd $p$ and the existence claim
 does not depend on the slip. The 2026 erratum does not address it.
 
-## Relation to Problem 274
+## Indices of the constructions
 
 The constructions demonstrate that distinct-subgroup, one-coset-per-subgroup
-partitions are abundant, even with mutually commuting subgroups. They do not
-answer [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]. In Example 3.5 and
-every lift of it, all four indices are $4$. In Proposition 4.12 there are
+partitions are abundant, even with mutually commuting subgroups. In Example 3.5
+and every lift of it, all four indices are $4$. In Proposition 4.12 there are
 $r=p^{n-1}$ subgroups, each of order $p$ and index $r$; Lemma 3.3 preserves
 those equal indices under extension. The self-normalizing-conjugate
 constructions of Corollary 4.2 and Examples 4.7--4.10 likewise use conjugate
 subgroups and therefore equal indices. These are counterexamples to a blanket
 ban on Steiner partitions, not to Herzog--Schönheim's repeated-index
-prediction or to the different-coset-size formulation of Problem 274.
+prediction.
 
-The nonexistence results do give qualified progress: they exclude a
-distinct-size exact covering whenever its distinct subgroups satisfy the
-stated mutual-commutation, product-growth, chain, or four-subgroup hypotheses.
+The nonexistence results exclude a distinct-size exact covering whenever its
+distinct subgroups satisfy the stated mutual-commutation, product-growth,
+chain, or four-subgroup hypotheses.
 They do not exclude arbitrary noncommuting families of distinct indices.
 
 ## Reading status
@@ -204,5 +207,22 @@ were checked against the held PDFs of the article and the erratum. Apart
 from the step of Proposition 4.12 discussed above, the proofs and
 constructions have not been independently verified here.
 
-**Bears on.** Qualified structural and equal-index near-counterexample context
-for [[../wiki/problems/covering_systems/E0274/_index|Problem 274]], not a resolution of it.
+## Bears on
+
+**Bears on.** Indirect: context for the residue-class partitions of
+$\mathbb Z$ behind class transpositions. A partition of $\mathbb Z$ into
+finitely many residue classes $r(m)$ is a coset partition by the subgroups
+$m\mathbb Z$, which mutually commute since $\mathbb Z$ is abelian; the class
+transpositions of [[kohl_2010_residue_class_simple_group/_index|Kohl (2010)]]
+interchange two disjoint residue classes, and
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka
+21.74]] (a) asks whether it is decidable that an element of CT(Z) permutes a
+nontrivial such partition. For $\mathbb Z$ the Steiner question is already
+settled: the paper's introduction records the Herzog--Schönheim conjecture as
+proved for the group of integers (footnote 1, citing Erdős 1950 and Korec and
+Znám 1977), the Mirsky--Newman statement that a partition of $\mathbb Z$ into
+at least two residue classes repeats a modulus, and Propositions 2.2 and 2.3,
+stated for any group, give its cases of two and three classes. The paper's
+other results are stated for finite groups, and nothing in it concerns
+permutations of the classes, block systems or decidability. The source is
+context, not a consumed result. No lead consumes it.

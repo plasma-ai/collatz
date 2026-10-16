@@ -75,6 +75,3 @@ The
 [[kleitman_1965_lemma_littlewood_offord_distribution_certain_sums/higher_dimensional_scope|later higher-dimensional branch]]
 has only stated source claims and proof pointers here. No complete
 proof of its Lemmas III/IV or Theorem III is claimed.
-
-**Bears on.** [[../wiki/problems/analysis/E0498/_index|Problem 498]], with the explicit
-disc and multiplicity conventions above.

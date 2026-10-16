@@ -43,10 +43,7 @@ None.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0002/_index|Problem 2]]: the first
-  question asks for covering systems with distinct moduli all exceeding any
-  given $n_0$, which is the problem's modified Statement. The paper records
-  smallest moduli $3$, $4$ and $6$ and does not resolve it.
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: the second
-  question, a system of this kind with all moduli odd, is the problem. The
-  paper does not resolve it.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context only, residue-class systems in the language of the
+  class-transposition problems, as the
+  [[erdos_1957_unsolved_problems/_index|source card]] says.

@@ -1,14 +1,20 @@
 ---
 name: walsh_2024_question_erdos_powerful_numbers_elliptic_curve
+title: "Walsh (2024): A question of Erdös on 3-powerful numbers and an elliptic curve analogue of the Ankeny-Artin-Chowla conjecture"
 desc: |
-  Builds infinitely many coprime solutions of a+b=c in 3-powerful numbers from
-  rational points on the elliptic curves Y^2 = X^3 - 432p^2 of positive rank.
+  Infinitely many coprime solutions of a+b=c in 3-powerful numbers from
+  rational points on the curves Y^2 = X^3 - 432p^2 of positive rank, and the
+  remark that abc allows only finitely many coprime 4-powerful triples, none
+  known. Context for how powerful D can be in 3^K + D = 2^A, the question
+  behind L315's ABC-RAD row and L526's abc strip-collapse rider.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# walsh_2024_question_erdos_powerful_numbers_elliptic_curve
+# Walsh (2024): A question of Erdös on 3-powerful numbers and an elliptic curve analogue of the Ankeny-Artin-Chowla conjecture
 
 [[_index|..]]
 
@@ -36,18 +42,15 @@ p = 4, 7, 8 mod 9 suggests rank 1 there. Section 3 conjectures (Conjecture
 3.1) an elliptic-curve analog of the Ankeny-Artin-Chowla conjecture: for an
 odd prime p, if P generates E_{p,2}: Y^2 = X^3 - 432p^2 (resp. E_{p,4}: Y^2 =
 X^3 - 432p^4) and a multiple kP, k >= 1, has denominator divisible by p, then
-p | k, mirroring the AAC statement about fundamental units of Q(sqrt p). For
-problem 939, on sums of coprime powerful numbers, the paper gives an
-elliptic-curve mechanism producing coprime 3-powerful solutions, a question it
-records as solved by Nitaj and later, in a different way, by Cohn, and notes
-that the abc conjecture makes the 4-powerful analog finite with no example
-known.
+p | k, mirroring the AAC statement about fundamental units of Q(sqrt p). On
+sums of coprime powerful numbers, the paper gives an elliptic-curve mechanism
+producing coprime 3-powerful solutions, a question it records as solved by
+Nitaj and later, in a different way, by Cohn, and notes that the abc
+conjecture makes the 4-powerful analog finite with no example known.
 
 Source: <https://arxiv.org/abs/2404.03970v1>. The arXiv record
 (https://arxiv.org/abs/2404.03970, read 2026-10-02) names the Creative Commons
 Attribution 4.0 license. The held PDF is the arXiv v1 preprint of 5 April 2024.
-
-**Bears on.** [[../wiki/problems/diophantine_problems/E0939/_index|#939]]
 
 **Results.**
 
@@ -68,3 +71,20 @@ Attribution 4.0 license. The held PDF is the arXiv v1 preprint of 5 April 2024.
   kP = (u/d^2, v/d^3) with k a positive integer and p | d, then p | k; an
   analog of the Ankeny-Artin-Chowla conjecture, for which the paper reports no
   counterexample (p. 4).
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The S-unit conductor
+D = |2^A - 3^K| is prime to 6, so 3^K + D = 2^A (or 2^A + D = 3^K) is a
+coprime abc triple, and two corpus leads apply abc there through rad(D): the
+ABC-RAD row of the
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|L315 conditional-routes market]]
+turns abc into an upper bound on D/rad(D), a limit on how powerful D can be,
+and the
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider/_index|L526 abc strip-collapse rider]]
+uses rad(2^A 3^K |D|) = 6 rad(|D|) to bound D from below and shrink the
+cycle-cell strip. The paper gives the general picture for powerful triples:
+coprime 3-powerful solutions of a+b=c are plentiful, while abc allows only
+finitely many coprime 4-powerful ones and none is known. For A, K >= 4 a
+4-powerful D would give such a triple. The paper says nothing about powers
+of 2 and 3, and it bounds no such D.

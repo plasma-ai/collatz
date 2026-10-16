@@ -3,7 +3,7 @@ name: erdos_1975_prime_factors/question_p91_factorial_divisibility
 title: "Question (p. 91): can a!b! divide n!(a+b-n)! when a, b > epsilon n and a + b > n + c log n?"
 desc: |
   Whether n!(a+b-n)!/(a!b!) can be an integer when a > epsilon n,
-  b > epsilon n and a + b > n + c log n; the source of Problem 728.
+  b > epsilon n and a + b > n + c log n.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -38,13 +38,3 @@ None; a question.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0728/_index|Problem 728]]: the
-  problem asks, for $C>0$ and $\epsilon>0$ sufficiently small, whether
-  infinitely many $a,b,n$ with $a\ge\epsilon n$, $b\ge\epsilon n$ and
-  $a+b>n+C\log n$ satisfy $a!\,b!\mid n!\,(a+b-n)!$. The paper asks only
-  whether this can happen at all, with strict inequalities $a,b>\epsilon n$
-  and the quantifiers on $\epsilon$ and $c$ unstated. The paper records no
-  answer.

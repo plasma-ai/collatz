@@ -1,15 +1,20 @@
 ---
 name: candela_helfgott_2014_dimension_additive_sets
-title: "On the dimension of additive sets"
+title: "Candela–Helfgott (2014): On the dimension of additive sets"
 desc: |
-  Candela and Helfgott compare four notions of additive dimension, including
-  the maximum and lower dissociativity dimensions relevant to Problem 963.
+  Compares the dissociativity dimensions (largest, and least maximal, subset
+  with distinct subset sums) and the 1-span dimensions (fewest elements whose
+  signed sums cover the set) of a finite set in an abelian group: a sharp
+  ratio bound 1/log_4 d_d, and the exact value of d_s = d_d^- on intervals
+  [N]. Context for the subset-sum covering of Z/M in L526's corner window.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-18T02:11:52Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T20:53:39Z
 ---
 
-# On the dimension of additive sets
+# Candela–Helfgott (2014): On the dimension of additive sets
 
 [[_index|..]]
 
@@ -25,8 +30,8 @@ the footer of its first page (printed p. 91); IMPAN's record for the article
 offers the PDF "Free download under CC-BY license", no version named
 (https://www.impan.pl/get/doi/10.4064/aa167-1-5, read 2026-10-02), and that
 named license on the publisher's page decides over the printed line; the site
-footer "Copyright © 2026 by IMPAN. All rights reserved." speaks for
-erdosproblems.com, not the article.
+footer "Copyright © 2026 by IMPAN. All rights reserved." speaks for the
+site, not the article.
 
 **Local artifact.** The complete Markdown reading copy
 marks its ten physical pages; physical pages 1--10 correspond to printed pages
@@ -214,16 +219,18 @@ these propositions give Theorem 1.6.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0963/_index|E0963]] asks for
-  $f(n)=\min_{|A|=n}d_d(A)$ over finite $A\subset\mathbb R$, and in particular
-  whether $f(n)\ge\lfloor\log_2n\rfloor$. Candela--Helfgott supply precise
-  vocabulary for its **maximum-cardinality** parameter $d_d$ and note on p. 93
-  that the classical interval problem asks for
-  $d_d([N])=\log_2N+O(1)$. They explicitly do not pursue that problem.
-- Their exact base-$3$ interval formula is instead for $d_d^-([N])$ and
-  $d_s([N])$. It does not compute $d_d([N])$, determine $f(n)$, or prove the
-  proposed base-$2$ universal lower bound. More generally, maximality plus
-  $1$-spanning gives only the elementary base-$3$ count
-  $|A|\le3^{|D|}$ for an inclusion-maximal $D$. Reading Theorem 1.6 as an
-  answer to E0963 would therefore confuse the minimum size of an
-  inclusion-maximal set with the maximum size of a dissociated set.
+**Bears on.** Context, not a consumed result. Theorem 7 of
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|the L526 corner window's p-adic depth wall]],
+a candidate proof awaiting audit, shows that the carry values at a cell, a
+constant plus every subset sum of $s$ units $v_i=3^{k-i}2^{2i-2}$, cover
+$\mathbb Z/M$ for every $M$ coprime to $6$ with $M\le s+1$; above $s+1$ the
+covering rests on computation. This paper measures such sums in any abelian
+group, $\mathbb Z/M$ included: a dissociated set has pairwise distinct subset
+sums, and a 1-spanning set has signed sums covering a given set. Its general
+comparison (Proposition 2.1, giving Theorem 1.4) bounds the size of every
+1-spanning set from below through the size of any dissociated subset, and
+Lemma 3.1 shows that the signed sums of $1,3,\ldots,3^{k-1}$ fill an interval
+of $3^k$ integers. It proves no covering statement for the subset sums of
+given elements, says nothing about the units $v_i$ or the modulus $\Delta$,
+and its interval formula concerns $[N]$ in $\mathbb Z$, not residues; it
+supplies vocabulary and a counting comparison, and no claim or lead cites it.

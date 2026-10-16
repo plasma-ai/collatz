@@ -72,6 +72,9 @@ fixed positive integer; quadratic reciprocity and its supplementary laws;
 multiplicativity of the Legendre symbol; and Euler's criterion. Their proofs
 are external. [[erdos_1974_remarks_problems_number_theory/remark_p199]] establishes that the threshold is finite.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0770/_index|#770]]. Unboundedness along
-odd exponents does not assert that $h(n)$ tends to infinity or resolve the
-question of infinitely many values equal to three.
+Unboundedness along odd exponents does not assert that $h(n)$ tends to infinity
+or resolve the question of infinitely many values equal to three.
+
+**Bears on.** No corpus page consumes this result; the card's Bears on
+section gives its context for
+[[../wiki/theory/g0_cycles/L337_necklace_gcd_package/_index|L337]].

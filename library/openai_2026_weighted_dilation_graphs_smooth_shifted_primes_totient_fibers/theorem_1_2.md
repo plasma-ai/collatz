@@ -127,19 +127,11 @@ checked here.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0821/_index|Problem 821]]: the input
-  from which
-  [[openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/theorem_1_1|Theorem 1.1]]
-  derives the claimed resolution; the problem page's references trace the
-  same route from Erdős 1935 through Baker--Harman and Lichtman, and the
-  claim is unverified here; the page's open status rests on acceptance
-  evidence, not on this page.
-- [[../wiki/problems/integer_sequences/E1057/_index|Problem 1057]]: background. The
-  Alford--Granville--Pomerance count $C(x)\ge x^{EB}$ needs a positive
-  proportion of primes $p\le x$ with $P^+(p-1)\le x^{1-E}$; this theorem
-  gives $x^{1-o(1)}$ such primes, a weaker hypothesis, and the manuscript
-  claims nothing about Carmichael numbers. The page's status rests on its
-  own acceptance evidence.
+- [[alford_1994_infinitely_many_carmichael_numbers/_index|Alford, Granville and Pomerance 1994]]:
+  background. Their count $C(x)\ge x^{EB}$ of Carmichael numbers needs a
+  positive proportion of primes $p\le x$ with $P^+(p-1)\le x^{1-E}$; this
+  theorem gives $x^{1-o(1)}$ such primes, a weaker hypothesis, and the
+  manuscript claims nothing about Carmichael numbers.
 - [[baker_1998_shifted_primes_without_large_prime_factors/_index|Baker and Harman 1998]]
   and
   [[lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/_index|Lichtman 2022]]:

@@ -1,15 +1,15 @@
 ---
 name: plasma_ai_2026_normal_order_number_iterations_euler_s_function/evidence/verify/statement_fidelity
-title: Statement fidelity of the Problem 408 challenge statements
+title: Statement fidelity of the Euler-iteration challenge statements
 desc: |
   Accepted independent statement-fidelity audit, on 2026-10-14, of the three
-  statements in the Problem 408 formalization's challenge file, with its
+  statements in the Euler-iteration formalization's challenge file, with its
   distinct grade: all three faithful, coverage partial, no tier awarded.
 created: 2026-10-14T20:39:30Z
 updated: 2026-10-14T20:39:30Z
 ---
 
-# Statement fidelity of the Problem 408 challenge statements
+# Statement fidelity of the Euler-iteration challenge statements
 
 [[plasma_ai_2026_normal_order_number_iterations_euler_s_function/evidence/verify/_index|..]]
 
@@ -28,9 +28,9 @@ faithful, coverage partial.
 audits, under a refutation charge, the three statements of the formalization's
 `Challenge.lean`: `Erdos408.normal_order_rate` against Theorem 1.1 of the
 preprint, and `Erdos408.erdos_408.parts.i` and `Erdos408.erdos_408.parts.ii`
-against the first two questions of
-[[../wiki/problems/arithmetic_functions/E0408/_index|Problem 408]] as its
-Formulation reads them. The distinct
+against the questions whether $f(n)/\log n$ has a distribution function and
+whether it is almost always constant, as the Formulation of the held problem
+statement reads them. The distinct
 [[plasma_ai_2026_normal_order_number_iterations_euler_s_function/evidence/verify/statement_fidelity/grade|grade]] passes the report. All three
 statements are faithful. The coverage is partial: the first two questions are
 covered whole, the second under the Formulation's normal-order reading, and the
@@ -45,9 +45,8 @@ is held, byte for byte, under
 [assets/statement_fidelity/extraction/](../../assets/statement_fidelity/extraction/assignment.md):
 
 - `assignment.md`: the reviewer's assignment.
-- `problem_statement.md`: the Statement and Formulation paragraphs of
-  `wiki/problems/arithmetic_functions/E0408/_index.md` as they stood on
-  2026-10-14.
+- `problem_statement.md`: the Statement and Formulation paragraphs of the
+  problem page the audit targets, as they stood on 2026-10-14.
 - `challenge.lean`: `Challenge.lean` of plasma-ai/erdos-408 at commit
   bd581ee, the parent of the held commit 5b02bf9. The two differ in one
   reflowed line of its module doc comment and nowhere in its definitions or

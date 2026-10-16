@@ -45,12 +45,3 @@ not read.
 None in this paper (p. 117: "See the proof of Theorem 2 in [3]."). The
 lemma is the input to
 [[hegyvari_1994_sumset_certain_sets/theorem_1|Theorem 1]].
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0354/_index|Problem 354]]: the lemma
-  concerns $\beta/\alpha=2^n$, a rational ratio outside the problem's
-  hypothesis that $\alpha/\beta$ be irrational, so it decides no case of the
-  problem. It is the incompleteness for $\alpha\ge2$ and $\beta=2^k\alpha$
-  that the problem page records from the 1989 paper, here restated without
-  proof.

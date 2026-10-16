@@ -59,10 +59,14 @@ page; author-recorded like them.)
   hypothesis:
   [[erdos_1974_irrationality_certain_series/corollary_2_10|Erdős–Straus 1974, Corollary 2.10]]
   and the remark following it,
-  [[irrationality/tijdeman_2002_rationality_cantor_ahmes_series/theorem_3_1|Tijdeman–Yuan 2002, Theorem 3.1]]
-  (integers $b_n$ with $b_{n+1}-b_n=o(n)$: $\sum b_n/n!$ is rational if and
-  only if $b_n/(n-1)$ is eventually constant) and
+  Tijdeman–Yuan 2002, *On the rationality of Cantor and Ahmes series*,
+  Theorem 3.1 (integers $b_n$ with $b_{n+1}-b_n=o(n)$: $\sum b_n/n!$ is
+  rational if and only if $b_n/(n-1)$ is eventually constant) and
   [[hancl_2004_irrationality_cantor_series/corollary_4_2|Hančl–Tijdeman 2004, Corollary 4.2]].
 
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]] (context only; the
-proposition concerns factorial denominators).
+**Bears on.**
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/hop_cancellation_chain/_index|L527's hop-cancellation lead]]:
+context only; the proposition concerns factorial denominators, the
+factorial-radix case of the tail argument the
+[[erdos_1958_sur_certaines_series_valeur_irrationnelle_french/_index|source card]]
+sets beside the lead's seed tails.

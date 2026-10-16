@@ -87,10 +87,7 @@ the paper's [23]); and the Frobenius Density Theorem in the form of Theorem
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]: the
-  theorem is the transfer step behind
-  [[vu_et_al_2007_mapping_incidences/theorem_3_2|Theorem 3.2]],
-  which carries a finite-field sum-product bound to finite sets of integers.
-  It maps a fixed characteristic-zero configuration to finite fields, not into
-  $\mathbb Z$ or $\mathbb Q$, so it does not move a real or finite-field
-  construction into the integers.
+- [[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain–Glibichuk–Konyagin (2006)]]:
+  a possible technique beside its exponential sums modulo $p$, as the
+  [[vu_et_al_2007_mapping_incidences/_index|source card]]
+  states; not consumed.

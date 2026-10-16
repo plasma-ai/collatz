@@ -7,7 +7,7 @@ desc: |
   sum of 1/(a_n a_{n+1} ... a_{n+d-1}) irrational, while for every C > 1 some
   strictly increasing sequence with a_n^(1/psi^n) tending to C makes it
   rational; the paper reads the case d = 2 as a positive answer to its
-  Question 1, which is Problem 1051.
+  Question 1.
 created: 2026-10-08T18:25:18Z
 updated: 2026-10-08T18:25:18Z
 ---
@@ -82,11 +82,7 @@ sequence for $d=1$.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E1051/_index|Problem 1051]]: the paper's
-  Question 1 quotes the problem, and the paper says (p. 3) that Part (1)
-  with $d=2$ implies its hypothesis $\liminf a_n^{1/2^n}>1$ suffices for the
-  irrationality of $\sum1/(a_na_{n+1})$, an affirmative answer. By the
-  same remark, Part (2) with $d=2$ shows that the hypothesis
-  $\liminf a_n^{1/\phi^n}>1$ does not suffice. The paper offers Theorem 2
-  (p. 2) as its answer to Erdős and Graham's request for the strongest
-  theorem of this type.
+Context at one remove for the g1 tower's seed-irrationality proofs
+([[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601]]), as the
+[[barreto_2026_irrationality_rapidly_converging_series_problem_erdos/_index|source card]]
+records.

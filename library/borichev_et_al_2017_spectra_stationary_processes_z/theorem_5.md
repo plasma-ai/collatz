@@ -87,11 +87,6 @@ card]]; labels and pages are that version's.
 and the proof were read clause by clause on pp. 9--12. Nothing here is
 independently reviewed.
 
-**Bears on.** [[../wiki/problems/polynomials/E1150/_index|Problem 1150]]
-(context only): the source card computes that the randomized cyclic word of a
-$\pm1$ polynomial of degree $n$ has $e_k=0$ for $k\ge n+1$, so the theorem
-returns only its built-in periodicity, and that Lebesgue measure, the spectral
-measure of a stationary limit of polynomials of maximum modulus
-$(1+o(1))\sqrt n$, has $e_k=1$ for every $k$ and fails $(\Theta)$. The theorem
-gives no bound on the maximum modulus, and the paper does not mention the
-problem.
+**Bears on.** Context for
+[[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/parity_series_probe/_index|L172's parity-series probe door]],
+as the source card explains; no lead or claim consumes it.

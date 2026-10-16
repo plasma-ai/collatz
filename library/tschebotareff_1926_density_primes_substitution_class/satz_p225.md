@@ -82,7 +82,3 @@ von Primzahlen, welche zu einer gegebenen Substitutionsklasse gehören,
 Math. Ann. 95 (1926), 191--228, doi:10.1007/BF01206606; the edition read is
 named on the
 [[tschebotareff_1926_density_primes_substitution_class/_index|source card]].
-
-## Bears on
-
-None: the paper mentions no Erdős problem, and no problem page cites it.

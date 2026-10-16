@@ -51,12 +51,3 @@ with Lemma 2.3 (p. 130).
 
 Lemma 2.1, Lemma 2.2 and Lemma 2.3 (p. 130), Lemma 2.6 and Lemma 2.7
 (p. 132).
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0955/_index|Problem 955]]: the
-  primes form a set of density zero, and the theorem shows that the $n\le x$
-  with $s(n)$ prime number $O(x/\log x)$, so the preimage of the primes under
-  $s$ has density zero. This is the problem's assertion for the single set
-  $A$ of the primes; the theorem says nothing about other sets of density
-  zero.

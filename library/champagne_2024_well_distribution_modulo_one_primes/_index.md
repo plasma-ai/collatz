@@ -1,14 +1,20 @@
 ---
 name: champagne_2024_well_distribution_modulo_one_primes
+title: "Champagne, Lê, Liu and Wooley (2024): Well-distribution modulo one and the primes"
 desc: |
-  Constructs an irrational number whose products with the primes fail to be
-  well-distributed modulo one.
+  Constructs a transcendental alpha, a lacunary sum of powers of 1/2 built
+  from Shiu's strings of congruent primes, for which (alpha p_n) is not
+  well-distributed modulo 1, though Vinogradov's theorem makes it
+  equidistributed for every irrational alpha. Background on distribution
+  modulo 1 for the fractional-parts questions of Mahler's 3/2 problem.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T18:03:01Z
 ---
 
-# champagne_2024_well_distribution_modulo_one_primes
+# Champagne, Lê, Liu and Wooley (2024): Well-distribution modulo one and the primes
 
 [[_index|..]]
 
@@ -48,7 +54,7 @@ integer along each of Shiu's strings, so on those shifted blocks the
 exponential sum stays near 1. The paper notes (p. 2) that its proof gives
 many such alpha, each transcendental, and remarks (p. 4) without separate proof
 that alpha may be replaced by sum_k b_k q^{-n_k}, for an integer q >= 2 and
-positive integers b_k not growing too rapidly. The paper does not cite Erdős.
+positive integers b_k not growing too rapidly.
 
 Source: <https://arxiv.org/abs/2406.19491v1>. The arXiv record names arXiv's
 non-exclusive distribution license (arXiv:2406.19491), every other right
@@ -59,16 +65,6 @@ definition of well-distribution and the construction, were read clause by
 clause on the printed pages. The proofs (pp. 2-4) were read in full but not
 independently checked.
 
-**Bears on.** [[../wiki/problems/discrepancy/E0997/_index|#997]]:
-[[champagne_2024_well_distribution_modulo_one_primes/theorem_1_1|Theorem 1.1]]
-gives the problem's conclusion, that {alpha p_n} is not well-distributed, for
-one irrational (indeed transcendental) alpha and the variants the paper
-describes, not for every alpha as the problem asks;
-[[champagne_2024_well_distribution_modulo_one_primes/lemma_2_1|Lemma 2.1]]
-supplies the irrationality. The paper's notion fixes the interval before the
-limit, so a failure in its sense is a failure in the sense of the problem's
-statement.
-
 **Results.**
 [[champagne_2024_well_distribution_modulo_one_primes/theorem_1_1|Theorem 1.1]]
 (p. 2), with the definition of well-distribution (p. 1);
@@ -78,3 +74,23 @@ statement.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only.
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+asks whether the fractional parts of $x(3/2)^n$ can stay in $[0,1/2)$ for
+every $n$, and
+[[flatto_lagarias_pollington_1995_fractional_parts/_index|Flatto–Lagarias–Pollington (1995)]]
+bound the spread of the fractional parts of $\xi(p/q)^n$ for every real
+$\xi>0$; both concern the distribution modulo 1 of a real multiple of a fixed
+sequence, the subject of this paper for the sequence of primes.
+[[champagne_2024_well_distribution_modulo_one_primes/theorem_1_1|Theorem 1.1]]
+separates two notions there: equidistribution of $(\alpha p_n)$, which
+Vinogradov's theorem gives for every irrational $\alpha$, and
+well-distribution, uniform in the shift of the starting index, which fails
+for the transcendental $\alpha$ of
+[[champagne_2024_well_distribution_modulo_one_primes/lemma_2_1|Lemma 2.1]],
+a number that dyadic fractions approximate extremely closely. The paper
+concerns the primes, not the powers $(3/2)^n$, and says nothing about
+Z-numbers; no claim or lead of the corpus consumes it.

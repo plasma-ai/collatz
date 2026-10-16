@@ -76,9 +76,6 @@ checked. Nothing here is independently reviewed.
 
 ## Bears on
 
-- [[../wiki/problems/primes/E1201/_index|Problem 1201]]: the paper does not
-  mention the problem. Chojecki's note
-  ([[chojecki_2026_note_erdos_problem_1201/theorem_1|its Theorem 1]])
+- [[chojecki_2026_note_erdos_problem_1201/theorem_1|Chojecki's note, its Theorem 1]]:
   applies a half-open form of this theorem to the indicator of the integers
-  with all prime factors at most $X^{\beta}$, $\beta=1-\epsilon/2$, and
-  deduces the problem's statement with lower density in place of density.
+  with all prime factors at most $X^{\beta}$, $\beta=1-\epsilon/2$.

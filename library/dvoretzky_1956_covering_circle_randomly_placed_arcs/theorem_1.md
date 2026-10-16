@@ -73,15 +73,3 @@ gives (6).
 The Borel--Cantelli lemma, and the occupancy formula (10), which the paper
 cites to von Mises (Rev. Fac. Sci. Univ. Istanbul, n. ser., 4 (1939), 1--19)
 and to Feller's Probability Theory and Its Applications (1950), p. 72.
-
-## Bears on
-
-- [[../wiki/problems/discrete_geometry/E0526/_index|Problem 526]]: the
-  theorem is a sufficient condition for covering the whole circle with
-  probability $1$, stated for nonincreasing lengths; the problem page records
-  that coverage depends only on the multiset of lengths, so the condition
-  applies to any sequence of positive lengths whose nonincreasing
-  rearrangement satisfies (5). It
-  is not necessary, and it does not reach $a_n=c/n$, the cases the problem
-  page credits to Erdős and to Kahane; the necessary and sufficient condition
-  the problem asks for is Shepp's later criterion recorded on that page.

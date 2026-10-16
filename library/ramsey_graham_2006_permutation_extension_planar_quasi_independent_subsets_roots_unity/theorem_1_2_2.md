@@ -65,12 +65,3 @@ of the same paper, and for part (1) Lemma 7.1 of L. Thomas Ramsey and
 Colin C. Graham, "Planar Sidonicity and quasi-independent [sic] for
 multiplicative subgroups of the roots of unity," Pacific J. Math., to appear
 (the paper's [4]).
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: in
-  $\mathbb C$ quasi-independence is the problem's dissociation, so the
-  theorem gives lower bounds for the largest dissociated set of $n$-th roots
-  of unity as a prime factor of $n$ grows. It bounds no proportion for
-  subsets of the natural numbers and decides neither direction of the
-  problem.

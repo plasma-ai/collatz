@@ -83,13 +83,3 @@ The sufficient threshold in [[balister_2018_erdos_covering_problem_density_uncov
 noncoverage, contradicting our assumption. Every essential same-paper
 input, including the finite antichain classification and the numerical
 termination certificate, is given at the linked canonical pages.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0586/_index|Problem 586]]: answers it in the
-  negative; the moduli of a covering system, all at least $2$, never form a
-  divisibility antichain.
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: a necessary condition for
-  any proposed odd covering with distinct moduli.
-- [[../wiki/problems/covering_systems/E0273/_index|Problem 273]]: this condition alone
-  neither constructs nor excludes the proposed $p-1$ family.

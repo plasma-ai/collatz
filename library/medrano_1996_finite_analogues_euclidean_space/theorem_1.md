@@ -74,12 +74,3 @@ literature (its references [11], [15], or [36, pp. 86-91, 145-146]). On
 p. 232 it adds that running the proof of
 [[medrano_1996_finite_analogues_euclidean_space/theorem_3|Theorem 3]]
 with $b=0$ also proves the count, given $\chi(-1)=(-1)^{s(p-1)/2}$ for $q=p^s$.
-
-## Bears on
-
-- [[../wiki/problems/discrete_geometry/E0188/_index|Problem 188]]: the paper
-  does not treat the problem. The degree $q-\chi(-1)$ of the finite-field unit
-  graph $E_q(2,1)$ is the degree that the Hoffman-bound lower estimate for its
-  chromatic number uses, as recorded on the
-  [[discrete_geometry/vinh_2005_chromatic_number_unit_quadrance_graphs_finite/_index|Vinh card]];
-  nothing here concerns colorings of the real plane.

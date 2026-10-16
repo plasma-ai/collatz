@@ -19,8 +19,8 @@ $$
 $$
 
 This is a necessary condition for a hypothetical covering, not its
-existence or nonexistence for unrestricted periods. It does not solve
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]].
+existence or nonexistence for unrestricted periods. It does not settle
+the unrestricted odd-covering question.
 
 ## Complete proof
 
@@ -55,12 +55,8 @@ is on [p. 7](mian_2026_kernel_checked_exclusions_odd_covering.pdf#page=7),
 §4.6. The theorem's concrete integer statement agrees with the pinned
 public `Enumeration.lean` theorem of the same name. A separately
 qualified [[mian_2026_kernel_checked_exclusions_odd_covering/formal_bridge|ideal-language bridge]]
-relates it to the official problem formulation.
+relates it to the strict ideal covering systems of formal-conjectures.
 
 The authors explicitly describe the mathematical content as known
 and their contribution as formal verification. This compilation
 makes no new range, priority or novelty claim.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]].

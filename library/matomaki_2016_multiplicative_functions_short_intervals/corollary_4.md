@@ -55,7 +55,3 @@ is not recorded here. Nothing here is independently reviewed.
 ## Dependencies
 
 - Theorem 3 (pp. 1020--1021); the fundamental lemma of the sieve.
-
-## Bears on
-
-No Erdős problem page of the corpus cites this corollary.

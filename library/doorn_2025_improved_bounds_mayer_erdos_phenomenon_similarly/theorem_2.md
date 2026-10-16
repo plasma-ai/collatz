@@ -2,8 +2,8 @@
 name: doorn_2025_improved_bounds_mayer_erdos_phenomenon_similarly/theorem_2
 title: "Theorem 2 (p. 5): Farey fractions of order n at index distance at most (n/12)(1 - 4/n^{1/3}) are similarly ordered, so f(n) >= (1/12 - o(1)) n"
 desc: |
-  Van Doorn's 2025 lower bound for Problem 1005: two Farey fractions of order
-  n at index distance at most (n/12)(1 - 4 n^{-1/3}) are similarly ordered,
+  Van Doorn's 2025 lower bound: two Farey fractions of order n at index
+  distance at most (n/12)(1 - 4 n^{-1/3}) are similarly ordered,
   so f(n) is at least (1/12 - o(1)) n; an optimization of Erdős's 1943
   argument, improving the constants 1/400 (Erdős) and 1/480 (Zaharescu).
 created: 2026-09-18T16:05:00Z
@@ -65,9 +65,8 @@ $n\ge5$ inside the proof of Lemma 2 (not held).
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E1005/_index|Problem 1005]]: the lower bound
-  $(\frac1{12}-o(1))n\le f(n)$ erdosproblems.com prints. The paper says (p. 1)
-  that, as far as the author is aware, no improvement on Erdős's 1943 constant
-  had appeared before it; a 2026 preprint
-  ([[cipollini_2026_optimality_van_doorn_upper_bound_mayer_erdos_farey/_index|Cipollini]])
-  claims the lower bound $(\frac14-o(1))n$.
+Weak Farey-sequence context for the open cycle statement
+[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]],
+as the
+[[doorn_2025_improved_bounds_mayer_erdos_phenomenon_similarly/_index|source digest]]
+explains; no claim consumes it.

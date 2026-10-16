@@ -72,11 +72,8 @@ observation is the compilation's, not the paper's.
 
 ## Relation to the other exact tests
 
-[[irrationality/tijdeman_2002_rationality_cantor_ahmes_series/theorem_3_1|Tijdeman–Yuan 2002, Theorem 3.1]]
-removes the positivity of $b_n$ (integers $b_n$ with $b_{n+1}-b_n=o(n)$
-for $a_n=n$, after the index shift), and its introduction lists this
-corollary as case (ii) of the results it generalizes.
-
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]] (context: a reproof
-of the $k=1$ theorem cited on the problem page; not applicable to
-$\sum p_n/2^n$).
+Tijdeman–Yuan 2002 (R. Tijdeman and P. Yuan, *On the rationality of Cantor
+and Ahmes series*), Theorem 3.1, removes the positivity of $b_n$ (integers
+$b_n$ with $b_{n+1}-b_n=o(n)$ for $a_n=n$, after the index shift), and its
+introduction lists this corollary as case (ii) of the results it
+generalizes.

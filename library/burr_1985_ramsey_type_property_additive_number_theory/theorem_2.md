@@ -53,20 +53,8 @@ None outside the paper.
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0054/_index|Problem 54]]: the first of the two bounds
-  the problem asks to improve, Theorem 2 on printed p. 5 (PDF p. 1), page
-  image, with the growth form Theorem 2a on p. 6 (PDF p. 2). erdosproblems.com's
-  "there exists a constant $c>0$ such that it cannot be true that
-  $|A\cap\{1,\ldots,N\}|\le c(\log N)^2$ for all large $N$" is the
-  counting form of Theorem 2a, which the paper states without proof, and is
-  stronger than Theorem 2: about $\lg x$ windows sum the bound
-  $A(x)-A(x/2)<\varepsilon\lg x$ to $A(x)\ll\varepsilon\lg^2x$, so, for
-  suitable constants, every sequence Theorem 2 excludes meets
-  erdosproblems.com's counting bound, but not conversely; the problem's "Ramsey
-  $2$-complete" is the paper's Ramsey-complete for two classes.
-- [[../wiki/problems/ramsey_theory/E0055/_index|Problem 55]]: the two-class lower bound. It
-  transfers to $r\ge3$ classes directly, since a sequence that is Ramsey
-  complete for $r$ classes is Ramsey complete for two (refine any two-class
-  partition into $r$ classes); Conlon, Fox and Pham call the transfer clear on
-  p. 3 of their paper, in counting form, and add the factor $r$ in their
-  Theorem 1.1.
+- [[../wiki/theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_index|L52]]:
+  context one remove away, for predecessor counting through sums built from
+  powers of 2 and 3, as the
+  [[burr_1985_ramsey_type_property_additive_number_theory/_index|source card]]
+  says.

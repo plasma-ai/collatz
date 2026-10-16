@@ -49,8 +49,3 @@ threshold. Inverting the counting function, $x\le Cr\log^2a_x$ gives
 $a_x\ge2^{c'\sqrt x}$ with $c'$ depending on $r$, so for $r=3$ the conjecture
 holds with any $\beta<\tfrac12$; this inversion is elementary and is made
 here, not in either source.
-
-## Bears on
-
-- [[../wiki/problems/ramsey_theory/E0055/_index|Problem 55]]: the paper's only statement
-  about partitions into more than two classes, the problem's subject.

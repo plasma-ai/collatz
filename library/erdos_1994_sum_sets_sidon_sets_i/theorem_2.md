@@ -78,13 +78,3 @@ pp. 336--337).
 ## Dependencies
 
 None beyond the facts proved in the paper.
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0864/_index|Problem 864]]: the paper
-  records in its
-  [[erdos_1994_sum_sets_sidon_sets_i/problem_5|Problem 5]]
-  (p. 346) that the method of this proof cannot be adapted to nearly Sidon
-  sets, a class that by that page's note contains the sets of Problem 864 of
-  growing size. The theorem concerns
-  infinite Sidon sets and gives no bound for that problem.

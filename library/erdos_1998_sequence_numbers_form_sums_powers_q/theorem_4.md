@@ -5,8 +5,7 @@ desc: |
   The 1998 Erdős-Joó-Komornik bound L(q) <= (q^2 - 1)e on the upper limit of
   the consecutive gaps of the ordered finite sums of distinct powers of q in
   (1, 2), stated as the weaker result available because the authors did not
-  know whether L(q) = 0 for all q sufficiently close to 1; the dated
-  limitation behind Problem 1096.
+  know whether L(q) = 0 for all q sufficiently close to 1.
 created: 2026-09-18T16:30:00Z
 updated: 2026-10-07T20:33:23Z
 ---
@@ -24,11 +23,9 @@ sufficiently close to 1. We have the following weaker result:":
 **Theorem 4** (p. 206): "We have $L(q)\to0$ as $q\to1$. More precisely,
 $L(q)\le(q^2-1)e$ for all $1<q<2$."
 
-The sequence $(y_k)$ is the sequence $(x_k)$ of Problem 1096 (indexed from
-$0$ here). The theorem bounds the upper limit of its gaps by a quantity
-tending to $0$ with $q-1$; it does not assert $L(q)=0$ for any $q$, which
-is the problem's question and which the preceding sentence declares
-unknown to the authors in 1998.
+The theorem bounds the upper limit of the gaps by a quantity tending to $0$
+with $q-1$; it does not assert $L(q)=0$ for any $q$, which the preceding
+sentence declares unknown to the authors in 1998.
 
 **Source.** P. Erdős, I. Joó and V. Komornik, *On the sequence of numbers of
 the form $\varepsilon_0+\varepsilon_1q+\ldots+\varepsilon_nq^n$,
@@ -61,11 +58,3 @@ The recalled result (a), $L(q)\le1$ for all $1<q<2$, proved in the authors'
 1990 paper
 ([[erdos_1990_characterization_unique_expansions_related_problems/theorem_4|Theorem 4 a) there]],
 held).
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E1096/_index|Problem 1096]]: the dated limitation: in
-  1998 the authors knew the gaps' upper limit tends to $0$ as $q\to1$ but
-  not whether it vanishes on any fixed interval $(1,1+\epsilon)$, which is
-  the problem's question; the later resolution (Erdős and Komornik, not
-  held; Feng's Theorem 1.4, held) is recorded on the problem page.

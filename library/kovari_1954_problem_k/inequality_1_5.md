@@ -38,7 +38,7 @@ $$
 
 "i. e. the existence of $h_j^*(n)$ edges in a graph of order $n$ already
 ensures the existence of a saturated even graph of the type $(j,j)$." In the
-erdosproblems.com notation, $\operatorname{ex}(n;K_{j,j})<h_j^*(n)$, so
+usual notation, $\operatorname{ex}(n;K_{j,j})<h_j^*(n)$, so
 $\operatorname{ex}(n;K_{j,j})\le\tfrac12(j-1)^{1/j}n^{2-1/j}+\tfrac12jn+O(1)$.
 Section 2 (p. 51) notes that (1.5) is nontrivial, $k_j^*(n)<n^2$, once
 $j\ge8$ and $n\ge j^{2j/(j-1)}$ (display (2.1)).
@@ -72,6 +72,6 @@ Hölder's inequality; counting.
 
 ## Bears on
 
-- [[../wiki/problems/extremal_graph_theory/E0714/_index|Problem 714]]: the upper bound
-  $\operatorname{ex}(n;K_{r,r})\ll n^{2-1/r}$ for every $r\ge2$, the ceiling the
-  problem asks to match from below.
+A possible counting technique for the energy counts of the
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/_index|order-carrier route]];
+the [[kovari_1954_problem_k/_index|source digest]] states the tie.

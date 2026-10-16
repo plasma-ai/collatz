@@ -79,8 +79,3 @@ proof of [[shkredov_yekhanin_2010_sets_large_additive_energy_symmetric_sets/theo
 
 [[shkredov_yekhanin_2010_sets_large_additive_energy_symmetric_sets/theorem_3_1|Theorem 3.1]] (its tree construction); Lemma 3.7, proved on
 p. 7 by taking a minimal subgraph with the edge excess.
-
-## Bears on
-
-No Erdős problem directly; it enters the corpus through the third proof of
-[[shkredov_yekhanin_2010_sets_large_additive_energy_symmetric_sets/theorem_1_3|Theorem 1.3]].

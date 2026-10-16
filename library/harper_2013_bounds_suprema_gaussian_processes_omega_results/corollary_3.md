@@ -85,11 +85,7 @@ and its Section 7 refinement (Proposition 3, p. 26), Supplementary Lemma 1
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0520/_index|Problem 520]]: the
-  paper's $f$ is the problem's Rademacher multiplicative function and its
-  $M(x)$ the problem's partial sum. Corollary 3 is an almost sure lower bound
-  for the fluctuations: for each $A>2.5$, almost surely $M(x)$ is not
-  $O(\sqrt x(\log\log x)^{-A})$; it is far below the scale
-  $\sqrt{N\log\log N}$ in the question and does not answer it. Page 8 raises
-  fluctuations of order $\sqrt{x\log\log x}$ only as a possibility, by
-  analogy with the law of the iterated logarithm.
+No page of the corpus uses this corollary; the
+[[harper_2013_bounds_suprema_gaussian_processes_omega_results/_index|source card]]
+ties the paper's Gaussian method, not its multiplicative-function results, to
+the [[probability|probability shelf]].

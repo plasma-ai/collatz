@@ -57,10 +57,6 @@ and
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0261/_index|Problem 261]]: for
-  each fixed number of terms only finitely many $n$ have a representation of
-  $n/2^n$ with that many terms, and they can be listed by a finite search.
-  The problem's first question needs infinitely many $n$ and its second
-  needs every $n$, so both require unboundedly many terms; the corollary
-  settles neither, nor the question on rationals with $2^{\aleph_0}$
-  representations.
+Context only, for [[../wiki/theory/g0_cycles/_index|the cycle area]]; the
+[[tengely_2020_diophantine_equation_erdos_graham/_index|source card]] states
+the tie.

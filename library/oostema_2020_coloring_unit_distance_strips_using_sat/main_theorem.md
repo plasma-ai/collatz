@@ -93,10 +93,3 @@ depend on that computation.
 
 None within the paper beyond the pattern suggested by the computation of
 Section 4.1.
-
-## Bears on
-
-- [[../wiki/problems/discrete_geometry/E0508/_index|Problem 508]]: the paper
-  presents strip coloring as related to the chromatic number of the plane
-  (pp. 1-3). A coloring of a strip of bounded height gives no bound on the
-  chromatic number of the plane, and the paper proves none.

@@ -93,6 +93,16 @@ denominators greater than $1$, not necessarily distinct, of rationals
 $\sum_{s\in I}1/n_s-1/n_k$ with $I\subseteq\{1,\dots,k\}$, and therefore
 $l\ge p(\operatorname{lcm}(n_1,\dots,n_k))$.
 
+## Special case
+
+The first assertion of (iv) with $m=1$ excludes an exact cover with $k\ge2$
+sequences and distinct moduli. Order the moduli increasingly; then (7) holds
+with $l=1\ne k$. The alternative $1\ge n_k/n_{k-1}$ is false, and for an
+exact cover $\sum_{s=1}^k1/n_s=1$ (p. 2), so
+$\sum_{s=1}^{k-1}1/n_s=1-1/n_k<1$. This derivation is the corpus's; the paper
+credits the theorem itself to Davenport, Mirsky, Newman and Radó (p. 4) and
+does not restate it as a consequence of (iv).
+
 ## Proof route and dependencies
 
 The paper derives the parts from later results, as its own remarks state:
@@ -109,14 +119,3 @@ The paper derives the parts from later results, as its own remarks state:
 
 Corollary 12 rests on part IIb of the paper's Theorem 3 (p. 40). No proof is
 reconstructed here.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0947/_index|Problem 947]]: the first
-  assertion of (iv) with $m=1$ excludes an exact cover with $k\ge2$
-  sequences and distinct moduli. Order the moduli increasingly; then (7)
-  holds with $l=1\ne k$. The alternative $1\ge n_k/n_{k-1}$ is false, and for
-  an exact cover $\sum_{s=1}^k1/n_s=1$ (p. 2), so
-  $\sum_{s=1}^{k-1}1/n_s=1-1/n_k<1$. This derivation is the corpus's; the
-  paper credits the theorem itself to Davenport, Mirsky, Newman and Radó
-  (p. 4) and does not restate it as a consequence of (iv).

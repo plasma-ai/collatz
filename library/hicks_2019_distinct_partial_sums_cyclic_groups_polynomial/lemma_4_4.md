@@ -50,18 +50,8 @@ rotate the sequencing so that $\{b_{n-2},b_{n-1}\}=\{x,y\}$ and take
 $(b_1,\ldots,b_{n-3})$; its partial sums are differences of distinct
 entries of the terrace and its first entry, so they are distinct and
 nonzero. The same truncation leaves out any run of consecutive entries (an
-observation of this page, used on
-[[hicks_2019_distinct_partial_sums_cyclic_groups_polynomial/theorem_4_6|theorem_4_6]]).
+observation of this page).
 
 ## Dependencies
 
 The definition of a rotational sequencing (p. 12).
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0475/_index|Problem 475]]: it is
-  the step of
-  [[hicks_2019_distinct_partial_sums_cyclic_groups_polynomial/theorem_4_6|Theorem 4.6]]
-  that turns a rotational sequencing with $x,y$ adjacent into an ordering
-  of the $(p-3)$-set $\mathbb Z_p\setminus\{0,x,y\}$; Theorem 4.6 then
-  answers the problem for the sets of size $p-3$ with nonzero sum.

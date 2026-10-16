@@ -75,9 +75,6 @@ with Theorem 2.3 and Corollary 2.4 of the same paper.
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0261/_index|Problem 261]]: the
-  list shows that $n=1,2,3,4,5,6,7,9,11,12,13,15,17,18,19,21,26,57,120,197,247,502$
-  each have the property of the problem's second question; in particular it
-  supplies $n=1$, which
-  [[tengely_2020_diophantine_equation_erdos_graham/theorem_3_5|Theorem 3.5]]
-  does not cover. It settles no part of the problem.
+Context only, for [[../wiki/theory/g0_cycles/_index|the cycle area]]; the
+[[tengely_2020_diophantine_equation_erdos_graham/_index|source card]] states
+the tie.

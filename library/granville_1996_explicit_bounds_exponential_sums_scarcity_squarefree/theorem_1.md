@@ -71,7 +71,9 @@ the published edition was not consulted.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0175/_index|Problem 175]]: the
-  theorem is the problem's statement, that $\binom{2n}{n}$ is not squarefree
-  for every $n\ge5$; the problem's claim page for Granville and Ramaré
-  records it.
+- [[../wiki/theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]]:
+  context only; the proof's Kummer step, the power of $2$ dividing
+  $\binom{2n}{n}$ read off the binary digits of $n$, is a carry count of the
+  kind L541's ledger records, as the
+  [[granville_1996_explicit_bounds_exponential_sums_scarcity_squarefree/_index|source card]]
+  says.

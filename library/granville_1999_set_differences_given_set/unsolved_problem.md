@@ -37,8 +37,8 @@ $\mathbf b=\mathbf a-\delta(\mathbf a,\mathbf b)+\delta(\mathbf b,\mathbf a)$,
 so there are $m$ distinct pairs, and one of the two coordinate sets
 $\{\delta(\mathbf a,\mathbf b)\}$, $\{\delta(\mathbf b,\mathbf a)\}$ has at
 least $m^{1/2}$ elements. The paper credits this argument to nobody;
-erdosproblems.com and Erdős's 1973 survey credit the bound $n^{1/2}\ll h(n)$ to
-Erdős and Szemerédi.
+Erdős's 1973 survey credits a lower bound of order $m^{1/2}$ to Erdős and
+Szemerédi.
 
 **Source.** A. Granville and F. Roesler, *The set of differences of a given
 set*, Amer. Math. Monthly 106 (1999), no. 4, 338--344; the two statements
@@ -61,8 +61,7 @@ None.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0539/_index|Problem 539]]: the problem is the
-  erdosproblems.com question, with $h(m)$ the least $|\delta(A)|$; the lower
-  bound is erdosproblems.com's $n^{1/2}\ll h(n)$, and the vector restatement is
-  the formulation the erdosproblems.com commentary describes and the 2026
-  constructions use.
+Context for the exponent-lattice counting of
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]]; the
+[[granville_1999_set_differences_given_set/_index|source card]] states the
+tie and its limits.

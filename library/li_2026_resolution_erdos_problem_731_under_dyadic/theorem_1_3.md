@@ -73,13 +73,3 @@ and the exact identity (2.3) (pp. 7--8), Kummer's theorem in the digit form
 [[li_2026_resolution_erdos_problem_731_under_dyadic/theorem_5_2|Theorem 5.2]]
 (pp. 13--14) and Lemma 6.1 (p. 20). Read depth: claims checked; the statement
 and the notation were read on the print, the proof for its structure only.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0731/_index|Problem 731]]: the
-  problem's least $m$ with $m\nmid\binom{2n}n$ is the paper's $A(n)$. The
-  theorem locates $A(n)$ on each dyadic block at the scale $\mathcal F_X$
-  with tails of order $e^{-2z}$; it is the input from which the paper derives
-  [[li_2026_resolution_erdos_problem_731_under_dyadic/corollary_1_7|Corollary 1.7]]
-  and
-  [[li_2026_resolution_erdos_problem_731_under_dyadic/theorem_1_10|Theorem 1.10]].

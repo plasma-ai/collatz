@@ -55,11 +55,7 @@ and letting $t\to\infty$ gives infinitely many such integers.
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0829/_index|Problem 829]], as a
-  lower bound for the quantity the problem asks to bound above: with $A$ the
-  set of cubes, every representation counted in Theorem 6 is a pair of cubes of
-  positive integers summing to $k_\nu$, so
-  $1_A\ast1_A(k_\nu)>(\log k_\nu)^{1/4}$ for infinitely many $\nu$, whichever
-  way the print counts order. A bound $1_A\ast1_A(n)\ll(\log n)^{c}$ would
-  therefore need $c\ge1/4$. The paper proves no upper bound, which is what the
-  problem asks for.
+Context only for the many-solutions shape constraints of the
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|est_uniform_count_check lead]];
+the [[mahler_1935_lattice_points_curves_genus_1/_index|source card]] states
+the tie.

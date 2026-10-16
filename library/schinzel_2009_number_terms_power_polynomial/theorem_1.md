@@ -65,9 +65,5 @@ no. 1, 95--98, doi:10.4171/RLM/534; the edition read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/polynomials/E0485/_index|Problem 485]]: the problem
-  asks whether the least number $f(k)$ of terms of $P(x)^2$, over
-  $P\in\mathbb Q[x]$ with exactly $k$ non-zero terms, tends to infinity.
-  Theorem 1 with $l=2$ and a field of characteristic zero gives
-  $f(k)\ge2+\log(k-1)/\log8$ for every $k\ge2$, so $f(k)\to\infty$ and
-  indeed $f(k)\gg\log k$.
+Context for the carry-free side of digit-count questions on powers, as the
+[[schinzel_2009_number_terms_power_polynomial/_index|source card]] records.

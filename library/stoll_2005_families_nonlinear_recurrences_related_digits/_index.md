@@ -1,18 +1,21 @@
 ---
 name: stoll_2005_families_nonlinear_recurrences_related_digits
+title: "Stoll (2005): On families of nonlinear recurrences related to digits"
 desc: |
   Two infinite families of two-step floor recurrences whose differences
-  u_{2n+1} - 2u_{2n-1} are the binary digits of an arbitrary positive real
-  w, and one family for every integer base g >= 2 whose differences
-  u_{2n+1} - g u_{2n-1} are the g-ary digits of w; the paper extends
-  Rabinowitz and Gilbert's 1991 binary family, which it presents as an
-  answer to the Erdős-Graham request behind the Graham-Pollak recurrence.
+  u_{2n+1} - 2u_{2n-1} are the binary digits of any positive real w, and one
+  for every integer base g >= 2 giving its g-ary digits, extending
+  Rabinowitz and Gilbert's binary family. Context, as integer-part
+  iterations that encode digits, for Mahler's integer/fractional-part
+  recurrence for the powers of 3/2.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T15:28:38Z
 ---
 
-# stoll_2005_families_nonlinear_recurrences_related_digits
+# Stoll (2005): On families of nonlinear recurrences related to digits
 
 [[_index|..]]
 
@@ -37,7 +40,7 @@ paper's answer to Rabinowitz and Gilbert's question about ternary digits.
 Th. Stoll, *On families of nonlinear recurrences related to digits*, J.
 Integer Seq. **8** (2005), Article 05.3.2, 8 pp. Received 1 April 2005,
 revised version received 12 May 2005, published 24 May 2005 (the dates
-printed on p. 8). The erdosproblems.com key St05.
+printed on p. 8).
 
 The copy read for this card is the journal's PDF, 8 pages whose printed
 page numbers equal the PDF page numbers. Its text layer garbles the
@@ -116,20 +119,6 @@ text layer). Theorems 1.2 and 1.3 are compiled as statements with proof
 pointers; no step of the proofs was checked and nothing here is
 independently reviewed.
 
-**Bears on.** [[../wiki/problems/number_theory/E0482/_index|#482]], whose
-first paragraph is the Graham--Pollak identity (Fact 1 here) and whose second
-asks for similar results for $\sqrt m$ and other algebraic numbers; the
-erdosproblems.com commentary cites this paper and Stoll's 2006 paper. Theorem
-1.1 restates Rabinowitz and Gilbert's binary recurrence for every positive real
-$w$; Theorem 1.2 gives, for every positive real $w$, two infinite families of
-recurrences of the Graham--Pollak shape whose differences
-$u_{2n+1}-2u_{2n-1}$ are the binary digits of $w$; Theorem 1.3 gives, for
-every positive real $w$ and every integer base $g\ge2$, one pair of
-multipliers $a$, $g/a$ and a range of shifts $\varepsilon$ giving such
-recurrences whose differences $u_{2n+1}-gu_{2n-1}$ are the base-$g$ digits of $w$. None
-of them classifies the recurrences with this property. Corollary 1.1
-recovers Fact 1 as the case $j=0$.
-
 **Results.**
 
 - [[stoll_2005_families_nonlinear_recurrences_related_digits/theorem_1_1|Theorem 1.1]]
@@ -146,3 +135,23 @@ recovers Fact 1 as the case $j=0$.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Integer-part iterations that encode the digits of a real:
+context for the integer/fractional-part recurrence (2) of
+[[mahler_1968_powers_three_halves/_index|Mahler (1968)]], which for a
+Z-number $\alpha$ writes $g_n=\lfloor\alpha(3/2)^n\rfloor$ and updates
+$g_{n+1}$ to $3g_n/2$ for even $g_n$ and $(3g_n+1)/2$ for odd $g_n$, the
+setting of
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+and of
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index|L527's mahler_sparse_decoupling lead]].
+Here the recurrences alternate two multipliers $a$ and $g/a$, and the closed
+forms of Section 2, such as $u_{2k+1}=g^k+\lfloor tg^{k-1}\rfloor$ for
+Theorem 1.3, read the base-$g$ digits of $w$ off the iterates. None of the
+theorems classifies the recurrences with this property, and Corollary 1.1
+recovers Fact 1 as the case $j=0$. The paper treats integer bases only and
+says nothing about a non-integer base such as $3/2$ or about the fractional
+parts of $\xi(3/2)^n$; it is context, not a consumed result, and no lead or
+claim uses it.

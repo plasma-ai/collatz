@@ -72,11 +72,9 @@ External inputs named by the paper: Cauchy's formula (Ford, Discrete Anal.
 
 ## Bears on
 
-- [[../wiki/problems/group_theory/E1161/_index|Problem 1161]]: the problem's
-  count is $f_k(n)=n!\,p_n(k)$, so for all sufficiently large $n$ the order
-  $k$ maximizing $f_k(n)$ is unique and equals $n-\max K_n$, the least
-  positive $k$ divisible by every positive integer up to $n-k$. The threshold
-  is not explicit, and by Remark 1.3 some small $n$ behave otherwise. The
-  paper does not cite the problem by number; it answers the question of
-  Erdős and Turán (Acta Math. Acad. Sci. Hungar. 19 (1968), p. 414) as
-  restated by Acan et al.
+A random baseline, not a consumed result, for the orders of structured
+permutations such as the conjugacy map's permutations $\Phi_n$ of
+$\mathbb Z/2^n$ on the
+[[bernstein_lagarias_1996_conjugacy_map/_index|Bernstein–Lagarias card]], as
+the [[beker_2025_most_probable_order_random_permutation/_index|source card]]
+says.

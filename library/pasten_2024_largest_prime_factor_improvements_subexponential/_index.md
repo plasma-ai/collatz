@@ -1,14 +1,20 @@
 ---
 name: pasten_2024_largest_prime_factor_improvements_subexponential
+title: "Pasten (2024): The largest prime factor of n^2+1 and improvements on subexponential ABC"
 desc: |
-  Proves the largest prime factor of n^2+1 is at least a constant times (log
-  log n)^2/log log log n, nearly squaring Chowla's bound.
+  Proves unconditionally that the largest prime factor of n^2+1 is at least a
+  constant times (log log n)^2/log log log n, through a lower bound on its
+  radical, and improves the subexponential ABC bounds to
+  log c <= exp(kappa sqrt((log R) log log R)) up to a factor 1/eta or q.
+  Context for the abc reading of a cycle cell's equation 3^K + Delta = 2^A.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T16:43:12Z
 ---
 
-# pasten_2024_largest_prime_factor_improvements_subexponential
+# Pasten (2024): The largest prime factor of n^2+1 and improvements on subexponential ABC
 
 [[_index|..]]
 
@@ -51,19 +57,10 @@ R) log_2 R)) when a <= c^{1-eta}, and log c <= q*exp(kappa*sqrt((log R) log_2
 R)) with R = rad(abc); the paper notes that the second is the first improvement
 on Stewart and Yu's Theorem 2 in more than two decades. Corollary 1.5 (p. 3)
 gives P(xy(x+y)) >= kappa*(log_2 y)^2/log_3 y, with an absolute kappa>0, as x <
-y vary over coprime positive integers. Erdos problem 368 asks how large the
-largest prime factor of n(n+1) is; taking x = 1 and y = n in Corollary 1.5 gives
-P(n(n+1)) >= kappa*(log_2 n)^2/log_3 n for all large n. The bound for n^2+1 in
-Theorem 1.1 is a separate result and does not bear on n(n+1).
+y vary over coprime positive integers. Taking x = 1 and y = n in Corollary 1.5
+gives P(n(n+1)) >= kappa*(log_2 n)^2/log_3 n for all large n.
 
 Source: <https://arxiv.org/abs/2312.03566v1>.
-
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0368/_index|#368]]
-(lower bound only). [[pasten_2024_largest_prime_factor_improvements_subexponential/corollary_1_5|Corollary 1.5]] at $x=1$, $y=n$
-gives $P(n(n+1))\ge\kappa(\log_2n)^2/\log_3n$ for all large $n$, with an
-absolute $\kappa>0$. The paper does not state this case, and the bound does
-not determine how large the largest prime factor of $n(n+1)$ is. Theorems 1.1
-and 1.2 concern $n^2+1$ and give nothing for $n(n+1)$.
 
 **Results.**
 
@@ -83,3 +80,23 @@ and 1.2 concern $n^2+1$ and give nothing for $n(n+1)$.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context in the abc direction, not a consumed result. The
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider/_index|abc_strip_collapse_rider lead]]
+reads a plus-oriented cycle cell's equation 3^K + Delta = 2^A as an abc triple
+with radical 6 rad(Delta): abc at a fixed quality would give
+Delta >= c_eta (2^A)^(1-eta) and collapse the cell's strip, but with no
+explicit c_eta, and the lead's published anchor is
+[[rozier_2023_abc/_index|Rozier (2023)]], an abc-conditional lower bound for
+one restricted family of parity words. This paper's
+[[pasten_2024_largest_prime_factor_improvements_subexponential/theorem_1_4|Theorem 1.4]]
+is unconditional and holds for every coprime triple, the cell's among them,
+but its bounds are subexponential. At the cell, c = 2^A is a power of 2, so
+q <= 2 in item 2, and the bound log c <= 2 exp(kappa sqrt((log R) log_2 R))
+with R = 6 rad(Delta) gives only rad(Delta) >= exp(kappa' (log A)^2/log log A)
+for large A, a reading made here and not stated in the paper; that is far
+below the power of 2^A the strip collapse needs. The paper removes the abc
+premise from neither the lead nor Rozier's theorem. Its statements are claims
+checked on their pages, the proofs read for structure only.

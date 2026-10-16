@@ -57,9 +57,8 @@ the proof for its structure.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: with
-  [[garonzi_margolis_2025_herzog_schonheim_conjecture_simple_symmetric_groups/lemma_2_1|Lemma 2.1]], part (2) gives that no finite alternating
-  group $A_n$, $n\geq3$, is exactly covered by two or more cosets of
-  pairwise different sizes, and part (1) gives the same for $S_n$ with
-  $n\geq7$; see
-  [[garonzi_margolis_2025_herzog_schonheim_conjecture_simple_symmetric_groups/theorem_1_2|Theorem 1.2]] for all symmetric groups.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context only, the general form of the residue-class partitions of Z that
+  class transposition groups act on, as the
+  [[garonzi_margolis_2025_herzog_schonheim_conjecture_simple_symmetric_groups/_index|source card]]
+  says.

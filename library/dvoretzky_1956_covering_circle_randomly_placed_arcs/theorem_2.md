@@ -76,10 +76,8 @@ a zero-one law for (16), which the paper does not name.
 
 ## Bears on
 
-- [[../wiki/problems/discrete_geometry/E0526/_index|Problem 526]]: the
-  constructed lengths are positive, tend to $0$ and have divergent sum, as
-  the problem's hypotheses require, yet the arcs fail to cover the whole
-  circle with positive probability. So those hypotheses alone do not ensure
-  covering, and the condition the problem asks for must restrict the lengths
-  further. The theorem does not supply that condition; the problem page
-  records Shepp's later criterion as the answer.
+- [[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]:
+  probabilistic context only, a null but nonempty exceptional set beside an
+  almost-everywhere statement, as the
+  [[dvoretzky_1956_covering_circle_randomly_placed_arcs/_index|source card]]
+  says.

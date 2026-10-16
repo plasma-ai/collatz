@@ -89,11 +89,3 @@ None.
 Učebn. Zaved. Matematika 1975, no. 8 (159), 39--45; the edition read is
 named on the
 [[demjanenko_1975_conjecture/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/diophantine_problems/E0674/_index|Problem 674]]: the
-  lemma describes the form a solution of $x^xy^y=z^z$ with $x,y,z>1$ would
-  take if $x$, $y$, $z$ did not have the same prime divisors, as a step of
-  the paper's proof that this does not happen; it does not address whether
-  solutions exist.

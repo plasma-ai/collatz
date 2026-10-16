@@ -87,7 +87,3 @@ Buck, ibid. 69, 413-420, for the setting; the four-squares theorem; Ruchte's
 result that the sums of two squares form a pseudorational set, which the
 paper does not cite further and says follows from the characterization of
 sums of two squares.
-
-## Bears on
-
-No Erdős problem in the corpus is recorded as concerning this result.

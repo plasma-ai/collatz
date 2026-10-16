@@ -1,17 +1,22 @@
 ---
 name: lettl_sun_2008_covers_abelian_groups_cosets
-title: Covers of abelian groups by cosets
+title: "Lettl–Sun (2008): On covers of abelian groups by cosets"
 desc: |
-  Records Lettl and Sun's index and Mycielski-function bounds for exact and
-  minimal multiple covers of abelian groups by cosets.
+  For an m-cover of an abelian group by k cosets and a point covered exactly
+  m times, the index N_a there obeys N_a ≤ 2^(k−m) and k ≥ m + f(N_a), f the
+  Mycielski function, with a prime-by-prime form for covers of the integers;
+  context for the residue-class partitions of Z that the CT(Z) decidability
+  problem asks about.
+tags: []
+sources: []
 license:
   lettl_sun_2008_covers_abelian_groups_cosets.pdf: LicenseRef-CC-BY
   lettl_sun_2008_covers_abelian_groups_cosets_arxiv_v2.pdf: reserved
 created: 2026-09-06T00:56:39Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-08T17:21:06Z
 ---
 
-# Covers of abelian groups by cosets
+# Lettl–Sun (2008): On covers of abelian groups by cosets
 
 [[_index|..]]
 
@@ -57,7 +62,7 @@ license", a Creative Commons Attribution license with no version named
 (https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/131/4,
 read 2026-10-02), and that named license on the publisher's page decides over
 the printed line; the site footer "Copyright © 2026 by IMPAN. All rights
-reserved." speaks for erdosproblems.com, not the article. For the arXiv v2 PDF,
+reserved." speaks for the website, not the article. For the arXiv v2 PDF,
 the arXiv record carries no license field, so arXiv's assumed license applies
 (arXiv:math/0411144), every other right reserved.
 
@@ -111,23 +116,28 @@ classes containing $a$, together with a prime-by-prime refinement (2.4); its
 page is
 [[lettl_sun_2008_covers_abelian_groups_cosets/theorem_2_1|Theorem 2.1]].
 
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: the paper
-  reports on p. 342 the result of Sun [S04] that an exact cover by $k>1$
-  cosets of subnormal subgroups never has pairwise distinct indices, so the
-  problem's answer is no for such covers; the paper's own results concern
-  $m$-covers and do not address the problem.
-- [[../wiki/problems/covering_systems/E1189/_index|Problem 1189]]: the case
-  $G=\mathbb Z$, $m=1$ of Theorem 1.3, or Theorem 2.1, gives
-  $n_t\le2^{k-1}$ for every modulus of an irreducible covering set of size
-  $k$, a deduction recorded on the result pages and not a statement of the
-  paper; Remark 1.2 (p. 343) credits that case of Theorem 1.3 to Znám (1975).
-
-The source also belongs to the covering-system context of
-[[sun_2004_herzog_schonheim_conjecture_uniform_covers/_index|Sun's
-uniform-cover work]].
-
 Only the edition under an open license is held; the source's other editions are
 not, since no license on record permits their redistribution, and the card cites
 the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only; no claim or lead consumes the paper. Part (a) of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+asks whether an element of CT(Z) permutes a nontrivial partition of $\mathbb Z$
+into residue classes. Under the finite reading that
+[[kourovka_2026_notebook_unsolved_problems_group_theory/problem_21_74|the
+notebook's problem page]] adopts as its own, not the print's, such a partition
+is a disjoint cover of $\mathbb Z$ by residue classes, the case $m=1$ of the
+paper's covers with every point covered exactly once. For these the paper
+recalls (p. 342) Mycielski's conjecture for $\mathbb Z$, first confirmed by
+Znám (1966): a disjoint cover $\{a_s(n_s)\}_{s=1}^k$ of $\mathbb Z$ has
+$k\ge1+f(n_t)$ for every $t$, so by Remark 1.1 every modulus of a partition
+into $k$ classes is at most $2^{k-1}$, a deduction made here;
+[[lettl_sun_2008_covers_abelian_groups_cosets/theorem_2_1|Theorem 2.1]] at
+$m=1$ contains the bound. The paper bounds the moduli of a partition by its
+number of classes and says nothing about class transpositions or about which
+partitions a given permutation of $\mathbb Z$ preserves, so it decides nothing
+in 21.74. The source also belongs to the covering-system context of
+[[sun_2004_herzog_schonheim_conjecture_uniform_covers/_index|Sun's
+uniform-cover work]].

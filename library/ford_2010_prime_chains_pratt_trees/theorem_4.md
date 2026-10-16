@@ -57,10 +57,6 @@ arXiv version 4 named on the
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0695/_index|Problem 695]]: context
-  only. A sequence $p_1<p_2<\cdots$ with $p_{i+1}\equiv1\pmod{p_i}$ makes
-  $p_1\prec\cdots\prec p_k$ a prime chain, so $H(p_k)\ge k$; were
-  $H(p)\le(\log p)^{0.9503}$ true for every prime, $\log p_k\ge
-  k^{1/0.9503}$ would follow and the first question would be answered yes.
-  Theorem 4 holds only outside an exceptional set of primes, and the terms
-  of one chain may all lie in it, so it decides neither question.
+- [[lagarias_weiss_1992_stochastic_models/_index|Lagarias–Weiss's branching model]]
+  of the 3x+1 backward tree: a technique analogue for tree heights, not a
+  consumed result, as the source card says.

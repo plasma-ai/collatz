@@ -60,10 +60,3 @@ p. 145 of the printed article; the proof was read for structure only.
 
 [[borwein_1992_irrationality_certain_series/theorem_1|Theorem 1]]'s
 proof, Lemmas 1--5 (pp. 142--144), which the proof adapts.
-
-## Bears on
-
-- [[../wiki/problems/irrationality/E0257/_index|Problem 257]]: context only.
-  With $q=2$ and $c=-1$ the series is the difference of the Problem 257 sums
-  over the even and the odd positive integers; the theorem shows that
-  difference is irrational but settles no set the problem asks about.

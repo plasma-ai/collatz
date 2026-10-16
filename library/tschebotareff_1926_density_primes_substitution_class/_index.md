@@ -1,15 +1,20 @@
 ---
 name: tschebotareff_1926_density_primes_substitution_class
-title: "Density of primes in a substitution class"
-desc: >-
-  Tschebotareff's 1926 proof that the primes in a given substitution class
-  have density equal to the class size over the order of the Galois group.
+title: "Tschebotareff (1926): Die Bestimmung der Dichtigkeit einer Menge von Primzahlen, welche zu einer gegebenen Substitutionsklasse gehören"
+desc: |
+  The Chebotarev density theorem: the primes belonging to one conjugacy
+  class of the Galois group of a normal equation of degree n have density
+  the class size over n, with prescribed power residue symbols as a
+  consequence. Context for the primitive-root and Kummer-splitting
+  densities of the Korec-Znam and primitive-roots cards and of L528.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-06T00:03:55Z
 updated: 2026-10-08T18:28:39Z
 ---
 
-# Density of primes in a substitution class
+# Tschebotareff (1926): Die Bestimmung der Dichtigkeit einer Menge von Primzahlen, welche zu einer gegebenen Substitutionsklasse gehören
 
 [[_index|..]]
 
@@ -90,8 +95,28 @@ reviewed.
   integers independent modulo $l$-th powers take arbitrarily prescribed
   $l$-th power residue symbols at infinitely many prime ideals.
 
-**Bears on.** None: the paper concerns the distribution of primes over the
-substitution classes of a Galois group, and it mentions no Erdős problem.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context: the density theorem behind the primitive-root and
+Kummer-splitting statistics the library and the L528 front meet.
+[[korec_znam_1987_note_3x1/_index|Korec–Znám (1987)]] needs an odd prime
+$p$ with 2 a primitive root modulo $p^2$, and
+[[openai_2026_primitive_roots_every_admissible_integer_base/_index|the primitive-roots preprint]]
+counts primes with primitive root $a$ by discarding, among other steps,
+those that split completely in the Kummer fields $\mathbf Q(\mu_q,a^{1/q})$.
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|The L528 orbit-cardinality lead]]
+prices complete splitting in $\mathbf Q(\zeta_S,3^{1/S})$ as a Chebotarev
+class of density $1/(S(S-1))$, and records that this density over all
+primes mis-conditions by a factor $S$ among the prime divisors of
+$3^\Delta-2^S$.
+[[tschebotareff_1926_density_primes_substitution_class/equation_99|Equation (99)]]
+supplies such class densities over all primes; for complete splitting the
+class is the identity, which is its own Abteilung, so Frobenius's density
+already covers that case. The paper says nothing about the prime divisors
+of a prescribed integer, nor about primes with a given primitive root,
+which impose infinitely many Kummer conditions at once; that density
+remains Hooley's GRH-conditional theorem, as the primitive-roots card
+records. No lead or claim consumes it, and no verdict changes.

@@ -64,5 +64,3 @@ weighted sum over one least period against roots of unity of order $d$, as in
 the proof of Theorem 1.1, and then uses a linear recurrence with
 algebraic-integer coefficients. The proof was not reconstructed or
 independently checked here.
-
-**Bears on.** No Erdős problem directly.

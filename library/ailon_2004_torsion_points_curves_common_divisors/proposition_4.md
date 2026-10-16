@@ -110,8 +110,3 @@ hypothesis in
 The argument uses only the stated elementary facts about algebraic
 integers, quadratic norms and diagonalization; it does not use the
 Subspace Theorem or the torsion-point theorem.
-
-**Bears on.** The matrix analog of small common-divisor questions in
-[[../wiki/problems/integer_sequences/E0820/_index|Problem 820]] and
-[[../wiki/problems/integer_sequences/E0770/_index|Problem 770]], at this distinct
-dependent-eigenvalue scope.

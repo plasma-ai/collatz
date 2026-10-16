@@ -87,6 +87,8 @@ The proof of
 
 ## Bears on
 
-No Erdős problem is linked. The theorem concerns how well these sums are
-approximated by rationals, which none of the corpus's problem pages takes up
-through this paper.
+Context only for the g1 tower's Mahler line on the
+[[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601]] tape seed,
+as the
+[[duverney_2001_irrationality_fast_converging_series_rational_numbers/_index|source card]]
+records.

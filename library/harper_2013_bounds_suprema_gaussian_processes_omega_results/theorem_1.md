@@ -66,4 +66,7 @@ and
 
 ## Bears on
 
-None of the problem pages directly.
+A possible tool for the [[probability|probability shelf]], not a consumed
+result; the
+[[harper_2013_bounds_suprema_gaussian_processes_omega_results/_index|source card]]
+says what it could supply and what it does not establish.

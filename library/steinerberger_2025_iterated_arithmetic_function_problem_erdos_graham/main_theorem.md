@@ -81,12 +81,6 @@ paper's question on
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0411/_index|Problem 411]]: the
-  Theorem concerns the shift $r=2$ only. It shows that the relation
-  $g_{k+2}(n)=2g_k(n)$ holds from step $k$ on exactly when $g_k(n)$ solves
-  $\phi(m)+\phi(m+\phi(m))=m$, and it confines every solution of that equation
-  to the two branches (1) and (2). With the solutions exhibited in §§2.2 and
-  2.10, this identifies the solutions whose odd part lies in
-  $\{1,3,5,7,35,47\}$. It leaves open whether branch (2) has any member, it
-  does not determine which $n$ have an orbit reaching a solution, and it says
-  nothing about other shifts $r$.
+No corpus page consumes this result; the card's Bears on section gives its
+context beside [[../wiki/problems/collatz/collatz_conjecture/_index|the Collatz
+conjecture]].

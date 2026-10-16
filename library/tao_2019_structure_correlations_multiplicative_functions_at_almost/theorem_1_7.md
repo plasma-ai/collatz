@@ -80,7 +80,8 @@ Kazhdan's theorem on near-representations (p. 24).
 
 ## Bears on
 
-No Erdős problem directly. The paper's applications to Erdős problems pass
-through
-[[tao_2019_structure_correlations_multiplicative_functions_at_almost/corollary_1_16|Corollary 1.16]],
-whose proof sketch adapts this theorem.
+Context for
+[[../wiki/research/g2_divergence/div/corset_pivot_enemy_form_l534/leads/tao_entropy_decrement/_index|the tao_entropy_decrement lead]],
+as the source card says; no claim consumes it. The proof sketch of
+[[tao_2019_structure_correlations_multiplicative_functions_at_almost/corollary_1_16|Corollary 1.16]]
+adapts this theorem.

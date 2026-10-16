@@ -67,14 +67,7 @@ doi:10.21136/CPM.1978.108625; the edition read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E1189/_index|Problem 1189]]: among
-  its questions the problem asks for the maximum of $n_k$ over irreducible
-  covering sets $1<n_1<\cdots<n_k$ of $k$ distinct moduli, irreducible
-  meaning that no proper subset of the moduli admits a covering choice of
-  residues. Theorem 3 bounds every modulus of an irredundant covering
-  system of $k>1$ classes by $2^{k-1}$, with moduli not required to be
-  distinct; a covering choice of residues for an irreducible covering set
-  is such a system, with $k>1$ since every modulus exceeds 1, so the bound
-  $n_k\leq2^{k-1}$ applies there. The paper's sharpness statement concerns
-  systems whose moduli may repeat, as in its example on p. 144, and the
-  paper says nothing about distinct moduli.
+Context only, not a consumed result: the
+[[porubsky_1978_translated_geometric_progressions_covering_systems/_index|source card]]
+ties the paper to the divisibility of $2^n-3^k$ in
+[[../wiki/theory/g0_cycles/_index|the g0_cycles theory area]].

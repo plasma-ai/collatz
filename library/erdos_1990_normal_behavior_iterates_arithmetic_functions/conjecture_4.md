@@ -66,6 +66,4 @@ None.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0955/_index|Problem 955]]: the
-  preimage form above is the problem's assertion, so the problem is
-  equivalent to Conjecture 4.
+No problem page of this corpus.

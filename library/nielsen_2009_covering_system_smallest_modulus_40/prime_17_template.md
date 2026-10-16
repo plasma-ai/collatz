@@ -144,5 +144,3 @@ injectivity. Arrow terminal classes are made finite separately by the
 [[nielsen_2009_covering_system_smallest_modulus_40/arrow_finitization|finite realization lemma]].
 
 **Used by.** Later Nielsen templates.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

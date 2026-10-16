@@ -127,7 +127,7 @@ $$
 
 This contradicts (5), so $n\ge6$.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]. The later
+**Bears on.** The odd covering problem. The later
 [[balister_2021_erdos_selfridge_problem_square_free_moduli/theorem_1_1|square-free obstruction]]
 rules out an entire special class by a different, stronger sieve method;
 neither result alone settles unrestricted distinct odd coverings.

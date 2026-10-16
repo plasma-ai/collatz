@@ -50,10 +50,3 @@ $d=1$, take the least odd prime $p\nmid an$, which is $\ll_a\log n$. Every
 $k<\sqrt{n/a}$ coprime to $n$ with $k\equiv r_1$ or $r_2\pmod p$ has
 $p\mid n-ak^2$, so $P_a(n)$ forces $n-ak^2=p$ and allows at most one such
 $k$; a Möbius count shows there are more than one for all large $n$.
-
-## Bears on
-
-- [[../wiki/problems/primes/E1141/_index|Problem 1141]]: the problem asks
-  whether infinitely many $n$ have $n-k^2$ prime for all $k$ with $(n,k)=1$
-  and $k^2<n$. That is the property $P_1(n)$, and the case $a=1$ of the
-  theorem says only finitely many $n$ have it, so the answer is no (p. 26).

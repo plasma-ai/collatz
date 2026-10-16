@@ -1,14 +1,20 @@
 ---
 name: walker_2022_integer_sets_large_harmonic_sum_which
+title: "Walker (2022): Integer Sets of Large Harmonic Sum Which Avoid Long Arithmetic Progressions"
 desc: |
-  Uses digit-restricted Kempner sets to improve lower bounds on the largest
-  harmonic sum of a set avoiding 4-term and 10-term progressions.
+  Kempner sets, the integers whose base-b digits lie in a set S, avoid
+  k-term progressions when S is k-free mod b and contains 0; a search
+  over them gives M_4 >= 4.43975 and M_10 >= 14.056 for the largest
+  harmonic sum of a k-free set. Missing-digit context beside Lagarias's
+  ternary digits of powers of 2 and Erdős–Mauduit–Sárközy; not consumed.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# walker_2022_integer_sets_large_harmonic_sum_which
+# Walker (2022): Integer Sets of Large Harmonic Sum Which Avoid Long Arithmetic Progressions
 
 [[_index|..]]
 
@@ -35,15 +41,12 @@ K({0,1,2,4,5,7},11)+1 has harmonic sum 4.421746, beating the heuristic
 prediction of about 4.3 for the greedy set G_4), and an explicit Kempner set to
 base 77 is 10-free with harmonic sum 14.056, improving M_10 >= 13.5905 obtained
 from (G_7+3) union {1,2,3}. The paper thus supplies new lower bounds on these
-Erdos-Turan quantities relevant to erdosproblems.com/169, and reviews
-the general bounds M_k >= (1/2)k log 2 (Berlekamp) and M_k > (1-o(1))k log k
-(Gerver).
+Erdos-Turan quantities, and reviews the general bounds M_k >= (1/2)k log 2
+(Berlekamp) and M_k > (1-o(1))k log k (Gerver).
 
 Source: <https://arxiv.org/abs/2203.06045v2>. The arXiv record
 (https://arxiv.org/abs/2203.06045, read 2026-10-02) names the Creative Commons
 Attribution 4.0 license.
-
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0169/_index|#169]]
 
 **Results.**
 
@@ -62,3 +65,21 @@ Attribution 4.0 license.
   [0,b-1], is k-free mod b and contains 0, then K(S,b) is k-free); the
   Baillie-Schmelzer algorithm evaluates the harmonic sums of such sets in
   polynomial time.
+
+## Bears on
+
+**Bears on.** Kempner sets are missing-digit sets, the objects of two cards
+the library holds for their digit mechanisms:
+[[lagarias_2009_ternary_expansions_powers_2/_index|Lagarias (2009), ternary expansions of powers of 2]],
+on how often doubling produces a ternary expansion without the digit 2, and
+[[erdos_mauduit_sarkozy_1998_missing_digits_residue_classes/_index|Erdős–Mauduit–Sárközy (1998)]],
+on the distribution of missing-digit integers in residue classes, which
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|L568's digit_fiber_count_estimate lead]]
+names as the foundational missing-digit result; the paper's introduction
+cites Erdős, Mauduit and Sárközy among the arithmetic studies of Kempner
+sets. What it could supply is technique: Theorem 1.2's passage from a digit
+set that is k-free mod b to a k-free Kempner set, and the Baillie-Schmelzer
+evaluation of the harmonic sums of such sets. That is context, not a
+consumed result: the paper concerns progression-free sets and their harmonic
+sums, says nothing about doubling orbits, residue-class distribution or the
+Collatz map, and no page of the corpus consumes any of its statements.

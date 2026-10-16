@@ -88,6 +88,7 @@ review, only this Coverage section, the `updated` field and the desc have
 changed, the desc to state the coefficient conditions as hypotheses (b) and
 (c$_2$).
 
-**Bears on.** [[../wiki/problems/irrationality/E0250/_index|#250]], only as the external
-criterion consumed by Duverney 1995; it is not a result about the problem's
-series.
+**Bears on.** Context for
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the tschakaloff_ramp_seed_irrationality lead]],
+as the source card says; the criterion needs an integer base $q$, so it
+decides none of the corpus's $2$-adic Tschakaloff values.

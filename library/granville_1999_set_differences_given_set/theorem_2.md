@@ -23,12 +23,12 @@ Here $\delta(A)=\{\delta(\mathbf a,\mathbf b):\mathbf a,\mathbf b\in A\}$
 with $\delta(\mathbf a,\mathbf b)=(\max\{0,a_i-b_i\})_i$, and "minimal"
 means minimal over all $m$-sets of distinct vectors (of any dimension), so
 $|\delta(A)|$ is the least value in the vector form of the paper's
-Unsolved problem, the $h(m)$ of Problem 539 (the paper gives it no
-symbol). The paper presents the theorem as "the following partial result
-concerning our unsolved problem", obtained "from these remarks, combined
-with those directly above the statement of Theorem 1" (p. 3): the upper
-estimate is the size of $\delta(A)$ for the Freiman–Lev sets in the plane
-and the lower estimate is the pairing argument of p. 2.
+Unsolved problem (the paper gives it no symbol). The paper presents the theorem
+as "the following partial result concerning our unsolved problem", obtained
+"from these remarks, combined with those directly above the statement of
+Theorem 1" (p. 3): the upper estimate is the size of $\delta(A)$ for the
+Freiman–Lev sets in the plane and the lower estimate is the pairing argument of
+p. 2.
 
 **Source.** A. Granville and F. Roesler, *The set of differences of a given
 set*, Amer. Math. Monthly 106 (1999), no. 4, 338--344; Theorem 2 on p. 3 of
@@ -54,10 +54,7 @@ and Lev without a reference).
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0539/_index|Problem 539]]: in the
-  erdosproblems.com notation $m^{1/2}\le h(m)\lesssim(3/2)(2m)^{2/3}$, the two
-  refereed bounds the erdosproblems.com commentary credits to Erdős–Szemerédi
-  and to Freiman–Lev, saying that a proof of both can be found in this paper.
-  The 2026 upper bound $e^{O(\sqrt{\log m})}m^{1/2}$ attributed on
-  erdosproblems.com to an automated proof system replaces the exponent $2/3$ by
-  $1/2+o(1)$ through sets in growing dimension.
+Context for the exponent-lattice counting of
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]]; the
+[[granville_1999_set_differences_given_set/_index|source card]] states the
+tie and its limits.

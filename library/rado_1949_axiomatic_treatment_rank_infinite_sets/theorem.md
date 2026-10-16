@@ -100,6 +100,8 @@ states the forms used.
 
 ## Bears on
 
-No Erdős problem directly. The Theorem is the infinite-rank part of the
-paper; the paper's link to the problems runs through
-[[rado_1949_axiomatic_treatment_rank_infinite_sets/lemma_1|Lemma 1]].
+Nothing in the corpus directly. The Theorem is the infinite-rank part of
+the paper; the paper's link to the corpus runs through
+[[rado_1949_axiomatic_treatment_rank_infinite_sets/lemma_1|Lemma 1]] and
+[[rado_1949_axiomatic_treatment_rank_infinite_sets/lemma_2|Lemma 2]], as the
+[[rado_1949_axiomatic_treatment_rank_infinite_sets/_index|source card]] says.

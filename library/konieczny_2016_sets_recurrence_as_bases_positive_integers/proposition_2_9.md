@@ -80,8 +80,8 @@ on the
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E1147/_index|Problem 1147]]: for the
-  $\alpha$ of the uncountable set $E$, the set is a basis of order $2$ when
-  $\epsilon$ stays above a rate $\epsilon_\alpha(n)\to0$ that the paper does
-  not make explicit or compare with $1/\log n$. The paper therefore says
-  nothing about the problem's set for these $\alpha$.
+Context only, as the
+[[konieczny_2016_sets_recurrence_as_bases_positive_integers/_index|source card]]
+explains for
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|the burst-energy-floor route]];
+no claim consumes it.

@@ -80,7 +80,3 @@ its displayed maximum $138.873682$. The fixed rational vector above is a
 smaller certificate for the same lemma; no optimizer-convergence or floating
 roundoff claim is required for this proof. The published version correctly
 has $\widehat\mu_k\le\mu_k$; the opposite sign printed in v1, p. 13, is not used.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Erdős Problem 7]], the odd-covering problem.

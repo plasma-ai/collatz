@@ -76,7 +76,3 @@ with the comparison oracle.
 Lemmas 2.1, 2.2 and 2.3 (pp. 12--14). Read depth: claims checked; the
 statement and the definitions were read clause by clause, the proof for its
 structure.
-
-## Bears on
-
-No Erdős problem in the corpus.

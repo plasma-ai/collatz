@@ -2,8 +2,7 @@
 name: dusart_2010_estimates_some_functions_over_primes_without_r_h/proposition_6_6
 title: "Proposition 6.6 (p. 8): p_k <= k(ln k + ln ln k - 1 + (ln ln k - 2)/ln k) for k >= 688383"
 desc: |
-  Dusart's explicit upper bound for the kth prime, valid from k = 688383;
-  Wang and Crapis import it for Problem 690.
+  Dusart's explicit upper bound for the kth prime, valid from k = 688383.
 created: 2026-10-08T15:58:04Z
 updated: 2026-10-08T15:58:04Z
 ---
@@ -43,7 +42,7 @@ that is not shown.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0690/_index|Problem 690]]:
-  [[arithmetic_functions/wang_crapis_2026_complete_answer_erdos_problem_690/lemma_4_1|Wang–Crapis, Lemma 4.1]]
-  imports this bound, as its item 4 for integers $n>688383$, among the
-  external premises of the pending Wang–Crapis claim for every $k\ge4$.
+- [[../wiki/theory/g0_cycles/_index|The cycle area]]: a possible source of
+  explicit constants for its prime counts, as the
+  [[dusart_2010_estimates_some_functions_over_primes_without_r_h/_index|source card]]
+  explains; not consumed.

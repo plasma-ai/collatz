@@ -1,16 +1,20 @@
 ---
 name: baumgartner_1974_short_proof_hindman_theorem
+title: "Baumgartner (1974): A short proof of Hindman's theorem"
 desc: |
-  A three-page note proving Hindman's theorem through its finite-unions
-  form; the theorem says that in any finite partition of the nonnegative
-  integers, one cell contains an infinite sequence all of whose finite sums
-  of distinct terms lie in that cell.
+  Baumgartner's three-page proof of Hindman's theorem through its
+  finite-unions form: in any partition of the finite nonempty subsets of N
+  into finitely many cells, one cell holds an infinite pairwise disjoint
+  family all of whose finite unions lie in that cell. Context and a possible
+  Ramsey glue for the tower front (L527).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T06:00:00Z
 updated: 2026-10-08T14:29:35Z
 ---
 
-# baumgartner_1974_short_proof_hindman_theorem
+# Baumgartner (1974): A short proof of Hindman's theorem
 
 [[_index|..]]
 
@@ -103,26 +107,7 @@ journal publication. Theorem 1 as printed says neither that $X$ is infinite
 nor that the $x_n$ are distinct, and read that way it is met by $X=\{0\}$
 in the cell holding $0$; the derivation from Theorem 2 supplies more, since
 there the $x_n$ are the values $f(d)$ of infinitely many pairwise disjoint
-nonempty sets $d$, and these are distinct positive integers. Read with the
-$x_n$ distinct and positive, Theorem 1 with $k=2$ gives the two-color
-positive-integer statement of Problem 532 once $0$ is assigned to either
-class, with nothing to remove from $X$ (an observation made on that page).
-
-**Bears on.** [[../wiki/problems/ramsey_theory/E0532/_index|#532]]: Theorem 1 with $k=2$,
-read as above, is the erdosproblems.com statement (any finite number of colors,
-as the erdosproblems.com commentary says); a proof behind the label, beside
-Hindman's own Theorem 3.1 (printed p. 9) on
-[[hindman_1974_finite_sums_sequences_within_cells_partition_n/theorem_3_1|theorem_3_1]].
-[[../wiki/problems/ramsey_theory/E0531/_index|#531]]: Theorem 1
-(printed p. 384 = PDF p. 1, page image) is Hindman's theorem, which the
-problem's page records as the infinite version over $\mathbb{N}$ of its
-finite question; the note says nothing about $F(k)$ and gives no finite
-bounds.
-[[../wiki/problems/ramsey_theory/E1198/_index|#1198]]: when every $S_i$ is a
-singleton the problem's expressions are sums of at least two distinct terms,
-and Theorem 1 with $k=2$, read with the $x_n$ distinct and positive, gives an
-infinite set all of whose such sums have one color, as the problem's
-commentary says of Hindman's theorem; the note does not treat products.
+nonempty sets $d$, and these are distinct positive integers.
 
 **Results.**
 
@@ -138,3 +123,22 @@ commentary says of Hindman's theorem; the note does not treat products.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result. The
+"Ramsey transition-invariant glue for the rate gap" entry of
+[[../wiki/research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_tower/_index|the dormant tower door of L527]]
+colors undercut-event pairs by the joint sign regime of proved ledger
+comparisons and takes a monochromatic chain from infinite Ramsey.
+[[baumgartner_1974_short_proof_hindman_theorem/theorem_2|Theorem 2]] is a
+stronger glue of the same kind: color every finite nonempty set of orbit
+windows, indexed by N, and one color holds an infinite pairwise disjoint
+family of such sets all of whose finite unions share that color. The coloring
+this needs is one defined on unions of windows, natural when the colored
+ledger quantity is additive over disjoint windows; the entry colors pairs of
+events, and the step from its colors to such a coloring is not made. The
+theorem supplies no inequality, so the entry's atoms stay with the anchored
+ladder.
+[[hindman_1974_finite_sums_sequences_within_cells_partition_n/_index|Hindman (1974)]]
+holds the original proof.

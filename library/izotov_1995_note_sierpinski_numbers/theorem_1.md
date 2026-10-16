@@ -92,9 +92,7 @@ None within the paper.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]: the theorem
-  gives infinitely many Sierpinski numbers for which composite values at
-  $n\equiv2\pmod 4$ come from an algebraic factorization and not from a
-  covering prime, and the remark shows that Sierpinski's seven-prime set does
-  not cover them. It does not exhibit a Sierpinski number with no finite
-  covering set, so it does not answer the problem.
+- [[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73's divisor lattice]]:
+  context only; the
+  [[izotov_1995_note_sierpinski_numbers/_index|source card]] states the tie
+  and its limits.

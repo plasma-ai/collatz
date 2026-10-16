@@ -84,9 +84,5 @@ followed in outline only. Nothing here is independently reviewed.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: the source card notes that, for fixed $i<j$, the sequences
-  $N\mapsto\binom Ni$ and $N\mapsto\binom Nj$ are polynomial recurrences
-  with a nontrivial common factor, so they fall in the common-factor case of
-  this theorem, and that the problem asks for positivity of a gcd part rather
-  than a bound of order $\epsilon N$. The theorem says nothing about the
-  problem, which the paper does not mention.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/_index|L526's small-order strata sieve]]:
+  context, not consumed; the source card's Bears on states the tie.

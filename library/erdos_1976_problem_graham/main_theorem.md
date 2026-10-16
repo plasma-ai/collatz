@@ -74,10 +74,11 @@ all at statement level.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0541/_index|Problem 541]]: the
-  theorem is the problem's statement for every prime $p>p_0$, with the
-  $a_i$ restricted to nonzero residues. It says nothing about the primes
-  $p\le p_0$ or about sequences containing the residue $0$, which the
-  erdosproblems.com wording admits. The case of every modulus, $0$ admitted, is
-  Gao, Hamidoune and Wang's
-  [[integer_sequences/gao_2010_distinct_length_modular_zero_sum_subsequences_graham_conjecture/theorem_1_1|Theorem 1.1]].
+Context for the mod-p reachability question behind the cycle equation of
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]]; the
+[[erdos_1976_problem_graham/_index|source card]] states the tie and its
+limits. The theorem says nothing about the primes $p\le p_0$ or about
+sequences containing the residue $0$; the case of every modulus, $0$
+admitted, is Theorem 1.1 of W. Gao, Y. O. Hamidoune and G. Wang,
+*Distinct length modular zero-sum subsequences: a proof of Graham's
+conjecture*, J. Number Theory 130 (2010).

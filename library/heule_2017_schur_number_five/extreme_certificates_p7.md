@@ -74,11 +74,3 @@ palindromic certificate of Figure 1 and $S(5)\le160$.
 
 [[heule_2017_schur_number_five/main_result|Main result]]
 $S(5)=160$; the palindromic certificate of Figure 1 (p. 3).
-
-## Bears on
-
-No problem page of the corpus consumes this result. The modular and
-palindromic Schur numbers are variants the paper treats; the Schur number
-itself, the subject of
-[[../wiki/problems/ramsey_theory/E0483/_index|Problem 483]], is covered by the
-[[heule_2017_schur_number_five/main_result|main result]].

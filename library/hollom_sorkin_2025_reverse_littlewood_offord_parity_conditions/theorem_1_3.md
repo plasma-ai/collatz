@@ -55,5 +55,6 @@ $2^{-(n-1)/2}$; for odd $n$ the two exponents agree. With their Theorem
 infimum between two exponentials. This page records no proof coverage and
 no verification tier.
 
-**Bears on.** [[../wiki/problems/analysis/E0395/_index|#395]] — the odd-$n$ unit-radius
-variant of the erdosproblems.com question.
+**Bears on.** Context only for the cycle-word carry sums of
+[[../wiki/theory/g0_cycles/L371_t_equals_f/_index|L371]], through the
+Littlewood–Offord adjacency the source card states.

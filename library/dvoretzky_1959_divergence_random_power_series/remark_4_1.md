@@ -56,12 +56,8 @@ None stated.
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E0527/_index|Problem 527]]: the problem asks
-  whether, for real $a_n$ with $\sum|a_n|^2=\infty$ and
-  $|a_n|=o(1/\sqrt n)$, almost every choice of signs gives a series that
-  converges at some point of $|z|=1$. Remark 4.1 asserts, without proof
-  here, that for some monotone sequence with $\sum|a_n|^2=\infty$ almost
-  every choice of signs gives a series with, on every arc of $|z|=1$, a set
-  of convergence points of the power of the continuum. The remark does not state how the
-  sequence compares with $1/\sqrt n$, and the paper does not pose the
-  problem.
+Context only for the
+[[../wiki/theory/g2_divergence/_index|divergence area]]'s orbit
+generating-function framework, as the
+[[dvoretzky_1959_divergence_random_power_series/_index|source card]]
+explains; nothing here is consumed.

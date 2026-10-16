@@ -1,15 +1,20 @@
 ---
 name: harper_2013_bounds_suprema_gaussian_processes_omega_results
+title: "Harper (2013): Bounds on the suprema of Gaussian processes, and omega results for the sum of a random multiplicative function"
 desc: |
-  Gives explicit non-asymptotic lower bounds for Gaussian suprema tails and
-  deduces new omega results for a random multiplicative function's partial
-  sums.
+  Explicit, non-asymptotic lower bounds for the upper tail of the maximum of a
+  Gaussian vector, by a conditioning step and a comparison step, applied to
+  the Pickands constants and to omega results for the partial sums of a
+  random multiplicative function. A possible extreme-value tool for the
+  probability and stochastic-models shelves; no Collatz statement.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T17:41:31Z
 ---
 
-# harper_2013_bounds_suprema_gaussian_processes_omega_results
+# Harper (2013): Bounds on the suprema of Gaussian processes, and omega results for the sum of a random multiplicative function
 
 [[_index|..]]
 
@@ -92,16 +97,6 @@ Read status: claims checked for the results linked below, statements read
 clause by clause on the printed pages of arXiv v2; no proof is checked step
 by step.
 
-**Bears on.**
-
-- [[../wiki/problems/arithmetic_functions/E0520/_index|#520]]: the paper's f
-  is the problem's Rademacher multiplicative function and its M(x) the
-  problem's partial sum. Corollary 3 shows that, for each A > 2.5, almost
-  surely M(x) is not O(sqrt(x)(log log x)^{-A}), a lower bound for the
-  fluctuations far below the scale sqrt(N log log N) in the question, which it
-  does not answer. Page 8 raises fluctuations of order sqrt(x log log x) only
-  as a possibility, by analogy with the law of the iterated logarithm.
-
 **Results.**
 
 - [[harper_2013_bounds_suprema_gaussian_processes_omega_results/proposition_1|Proposition 1 (p. 3)]]: Conditioning step: for jointly
@@ -134,3 +129,21 @@ by step.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible tool, not a consumed result. Beside the
+large-deviation sources of the [[probability|probability shelf]], the paper is
+a method for lower bounds on the upper tail of a Gaussian maximum:
+Proposition 1 reduces P(max Z(t_i) > u) to conditioned normal probabilities,
+Proposition 2 bounds those through an explicit comparison family, and Theorem
+1 makes the bound explicit for stationary sequences at moderate u, not only as
+u tends to infinity. The extreme-value statements that the
+[[collatz_stochastic_models|stochastic-models shelf]] collects, such as the
+maximum-excursion law of Theorem 2.3 in
+[[lagarias_weiss_1992_stochastic_models/_index|Lagarias–Weiss]], concern
+random walks with independent steps rather than Gaussian processes, and no
+page of the corpus uses a bound on a Gaussian supremum. The paper offers a
+technique that a Gaussian model of an orbit statistic could use; it proves
+nothing about the 3x+1 map, and carrying any model estimate to deterministic
+orbits would need its own argument. No claim or lead cites it.

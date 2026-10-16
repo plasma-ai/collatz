@@ -53,6 +53,8 @@ the proof pointer above.
 
 ## Bears on
 
-- [[../wiki/problems/unit_fractions/E0282/_index|Problem 282]]: describes
-  initial numerator sequences of the greedy odd algorithm in which the
-  numerator grows; it says nothing about termination.
+An analogue for
+[[../wiki/problems/collatz/collatz_conjecture/_index|the Collatz conjecture]],
+as the
+[[pihko_2001_remarks_greedy_odd_egyptian_fraction_algorithm/_index|source card]]
+states.

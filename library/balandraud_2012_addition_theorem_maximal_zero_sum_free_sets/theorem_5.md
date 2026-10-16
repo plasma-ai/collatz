@@ -86,8 +86,8 @@ p. 6), Lemma 5 (p. 9), and the cited results of Alon, Nathanson and Ruzsa
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0540/_index|Problem 540]]: through
-  [[balandraud_2012_addition_theorem_maximal_zero_sum_free_sets/theorem_9|Theorem 9]],
-  which deduces from (4) the exact size of a largest zero-sum free subset of
-  $\mathbb Z/p\mathbb Z$ for every prime $p$. The theorem itself concerns
-  prime moduli only.
+Context for the subset-sum covering of
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|the corner window's p-adic depth wall]],
+as the
+[[balandraud_2012_addition_theorem_maximal_zero_sum_free_sets/_index|source card]]
+records.

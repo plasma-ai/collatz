@@ -5,8 +5,8 @@ desc: |
   Records the p. 103 sentence repeating the 1958 claim that the sum of p_n
   to the k over n factorial is irrational for every k, proved in 1958 for k
   equal to one only, the statement that the sum of p_n to the k over 2 to
-  the n could not be proved irrational, and the expectation behind the
-  auxiliary conjecture of problem 251.
+  the n could not be proved irrational, and the expectation that the sum of
+  p_n over g_1 to g_n is irrational when g_n >= 2 and g_n/p_n tends to 0.
 created: 2026-09-17T07:55:00Z
 updated: 2026-10-07T15:37:17Z
 ---
@@ -42,12 +42,9 @@ Enseignement Math. 4 (1958), 93--100", filed as
 - **The first sentence overstates the 1958 paper.** That paper proves
   $\sum p_n/n!$ irrational and asserts the cases $k\ge2$ without proof
   ([[erdos_1958_sur_certaines_series_valeur_irrationnelle_french/main_theorem|its main theorem]]).
-  The first published proof for $k\ge2$ is
-  [[irrationality/schlagepuchta_2011_irrationality_number_theoretical_series/theorem_3|Schlage-Puchta 2007, Theorem 3]].
-  Nothing here attributes the cases $k\ge2$ to Erdős.
-- **The second and third sentences** are problem 251 for $k=1$; the
-  erdosproblems.com page states the expectation for every $k$ as a remark citing
-  this page.
+  The first published proof for $k\ge2$ is Theorem 3 of Schlage-Puchta,
+  *The irrationality of some number theoretical series*, Acta Arith. 126
+  (2007). Nothing here attributes the cases $k\ge2$ to Erdős.
 - **The expectation about (2)** assumes only $g_n\ge2$ and $g_n=o(p_n)$,
   with no monotonicity. The paper does not say which "much more restrictive
   conditions" it means. Two theorems that prove (2) irrational under such
@@ -69,5 +66,3 @@ Enseignement Math. 4 (1958), 93--100", filed as
 - **The example $g_n=p_n+1$** gives sum $1$ by telescoping
   ($p_n/(g_1\cdots g_n)=1/(g_1\cdots g_{n-1})-1/(g_1\cdots g_n)$); it is
   the case $q=1$ of the rational family $q_n=qp_n+1$ in the 1958 theorem.
-
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]].

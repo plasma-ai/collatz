@@ -79,9 +79,6 @@ card]]; labels and pages are that version's.
 clause by clause on pp. 7--9; Lemma 2 is recorded as the paper cites it and
 was not checked against its source. Nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/polynomials/E1150/_index|Problem 1150]]
-(context only): the source card notes that this lemma, with the proof of
-Theorem 4, would make a stationary-limit argument quantitative when a fixed
-arc contains the spectrum. The paper does not relate the prediction length $n$
-to the maximum modulus of a $\pm1$ polynomial, and it does not mention the
-problem.
+**Bears on.** Context for
+[[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/parity_series_probe/_index|L172's parity-series probe door]],
+as the source card explains; no lead or claim consumes it.

@@ -1,14 +1,20 @@
 ---
 name: erdos_1950_integers_form_related_problems
+title: "Erdős (1950): On integers of the form 2^k + p and some related problems"
 desc: |
-  Studies representations as a power of two plus a prime, and builds an
-  arithmetic progression of odd numbers containing no such number.
+  The number f(n) of representations n = 2^k + p exceeds c log log n
+  infinitely often and has every moment bounded on average, and a covering
+  system for the exponents, built from the orders of 2 modulo six primes,
+  gives a progression of odd numbers with no such term. Context for
+  covering-congruence arguments against the cycle demand; not consumed.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T16:16:06Z
 ---
 
-# erdos_1950_integers_form_related_problems
+# Erdős (1950): On integers of the form 2^k + p and some related problems
 
 [[_index|..]]
 
@@ -77,21 +83,6 @@ Source: <https://users.renyi.hu/~p_erdos/1950-07.pdf>.
 conjectures of pp. 115 and 120 were read on the page images of the print, and
 the proofs were followed in outline; the estimates were not re-derived.
 
-**Bears on.** [[../wiki/problems/primes/E0237/_index|#237]]: Theorem 1 answers
-the problem's question yes for the powers of 2, and the conjecture of p. 115 is
-a finite form of the question. [[../wiki/problems/additive_bases/E0016/_index|#16]]:
-Theorem 3 gives an infinite progression inside the set of odd integers not of
-the form 2^k + p, the progression part of the decomposition the problem asks
-about. [[../wiki/problems/primes/E0236/_index|#236]]: the problem's question
-f(n) = o(log n) is posed here as a conjecture (p. 115).
-[[../wiki/problems/primes/E1142/_index|#1142]]: the paper records that every n -
-2^k is prime for n = 105 and for no n with 105 < n <= 203775, and conjectures
-that 105 is the largest such n (p. 115). [[../wiki/problems/covering_systems/E0002/_index|#2]]:
-the conjecture of p. 120 asserts covering systems with distinct moduli all
-larger than any given c. [[../wiki/problems/primes/E0244/_index|#244]]: applied
-to a_k = C^k for an integer C >= 2, an observation of the result page rather
-than of the paper, Theorem 4 gives positive lower density of p + C^k.
-
 **Results.**
 [[erdos_1950_integers_form_related_problems/theorem_1|Theorem 1]]
 (p. 113);
@@ -106,3 +97,22 @@ than of the paper, Theorem 4 gives positive lower density of p + C^k.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Theorem 3 is the prototype covering-congruence argument: the
+exponents k are covered by the classes 0 mod 2, 0 mod 3, 1 mod 4, 3 mod 8,
+7 mod 12 and 23 mod 24, whose moduli are the orders of 2 modulo 3, 7, 5, 17,
+13 and 241, and the Chinese remainder theorem then picks x so that every
+x - 2^k is divisible by one of these six primes.
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity/_index|L526's auxiliary-modulus vacuity obstruction]]
+records why this shape cannot exclude a cycle: the closure demand
+Delta | Sigma(w) imposes no constraint modulo any M coprime to Delta, so a
+covering-congruence program at such a modulus sees every residue; a new
+instrument must share a prime with Delta without naming it, as the
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/_index|small-order strata sieve]]
+does through the joint orders of 2 and 3. That is context, not a consumed
+result: the paper's covering argument concerns the numbers x - 2^k and six
+fixed primes, not the modulus 2^A - 3^K, and its theorems on f(n) concern
+additive representations that no Collatz page uses. No claim or lead cites the
+source.

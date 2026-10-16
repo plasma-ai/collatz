@@ -86,9 +86,7 @@ all have an entry outside $\{0,\pm1\}$.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: a
-  language only. Through the observation above, the lemma rewrites
-  dissociation of a finite set as the absence of Graver elements with
-  entries in $\{0,\pm1\}$; it says nothing about which sets are
-  proportionately dissociated or about unions of dissociated sets, and the
-  paper does not consider the problem.
+- [[../wiki/research/g0_cycles/area1_shell_l372/doors/unexplored_leads_shell_ascent/_index|The shell-ascent door of L372's area-1 shell]]:
+  its toric frame grammar row asks for a Graver basis on one bounded window;
+  the lemma gives the conformal decomposition that makes the finite basis a
+  complete set of moves, not the computation.

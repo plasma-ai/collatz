@@ -47,4 +47,6 @@ second from (8) by the extended law of the mean. Not reconstructed here.
 
 ## Bears on
 
-No problem page of this corpus.
+- [[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]:
+  context only, a metric result on powers that says nothing about the fixed
+  base $3/2$, as the source card says.

@@ -160,4 +160,6 @@ $Q$, whose lift has positive density. The empty system is immediate.
 the resulting $M_0$. The explicit $10^{16}$ bound is proved separately in
 [[hough_2015_solution_minimum_modulus_problem_covering_systems/theorem_1|Theorem 1]].
 
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].
+**Bears on.**
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's non-lift congruence-cover route]],
+as context and a possible technique only, as the source card states.

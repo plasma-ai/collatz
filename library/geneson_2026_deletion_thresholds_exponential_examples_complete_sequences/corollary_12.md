@@ -4,8 +4,8 @@ title: "Corollary 12: two coefficients of irrational ratio with an incomplete in
 desc: |
   At the Salem base of Theorem 9 there are positive coefficients of
   irrational ratio, neither sequence a tail of the other, whose interleaved
-  floor sequences are all even and so not complete; the every-base reading of
-  the second question of Problem 354 answered no.
+  floor sequences are all even and so not complete; the variable-base
+  two-sequence question, read for every base, answered no.
 created: 2026-09-28T03:20:00Z
 updated: 2026-10-07T20:23:45Z
 ---
@@ -62,10 +62,6 @@ $\gamma=\gamma^{2k}$, impossible for $\gamma>1$. The case $k=0$ gives
 irrationality of $\beta/\alpha$; a tail relation would force
 $\beta/\alpha=\gamma^{\pm k}$ in the limit. All finite sums from the
 interleaving are even, so no odd integer is represented (p. 13).
-The proof is written out as an author-recorded reconstruction, not a
-review, on
-[[../wiki/research/erdos_354/geneson_corollary_12_reconstruction|the Corollary 12 reconstruction page]]
-in the Problem 354 research folder.
 
 ## Dependencies
 
@@ -75,14 +71,5 @@ through them.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0354/_index|Problem 354]]: the second question,
-  "What if $2$ is replaced by some $\gamma\in(1,2)$?", is answered no
-  under the reading "for every $\gamma\in(1,2)$": at some
-  $\gamma\in(6/5,13/10)$ there are $\alpha,\beta>0$ with $\alpha/\beta$
-  irrational whose interleaving, in erdosproblems.com's multiset reading with
-  repeated occurrences retained, is not complete. The construction is
-  existential and gives no explicit $\alpha,\beta$. It says nothing about
-  base $2$, and nothing about the reading "for some $\gamma\in(1,2)$",
-  which the unreviewed Lean proof on the
-  [[kitamura_2026_lean_proof_erdos_problem_354_ii/_index|Kitamura card]]
-  addresses. A preprint; no acceptance evidence on 2026-09-28.
+- [[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]:
+  context at a Salem base, not the base $3/2$; the source card states the tie.

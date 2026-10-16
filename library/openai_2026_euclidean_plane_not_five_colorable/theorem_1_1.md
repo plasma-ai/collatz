@@ -42,8 +42,7 @@ beside the held PDF. The card
 coloring and the deduction from Theorems 1.3 and 1.4 were read clause by
 clause. The proofs of the two input theorems (Sections 2--8, pp. 5--60) were
 read for their structure only and no step was checked. Nothing here is
-independently reviewed; the release's Lean declarations named on the card
-were built and axiom-checked by the corpus's verification, as recorded below.
+independently reviewed.
 
 ## Proof pointer
 
@@ -64,18 +63,3 @@ same-color hexagons above it.
 Theorems 1.3 and 1.4 of the manuscript, and the hexagonal seven-coloring
 described by Hadwiger, written out in the deduction. The external premises
 behind Theorems 1.3 and 1.4 are listed on their pages; none was checked here.
-
-## Bears on
-
-- [[../wiki/problems/discrete_geometry/E0508/_index|Problem 508]]: claimed partial
-  answer to the exact question. If the claim holds, five colors are excluded
-  for arbitrary color classes and the value is six or seven; the exact value
-  stays open. The corpus's verification built
-  `OAI.EuclideanFiveColor.no_proper_five_coloring`, which states that no
-  coloring of the plane with at most five colors avoids two same-colored
-  points at distance $1$, with no regularity of the color classes assumed,
-  and `OAI.Problem160.properColoring_seven`, which states that seven colors
-  suffice, and checked their axioms (`propext`, `Classical.choice` and
-  `Quot.sound` only); they give $6\le\chi(\mathbb R^2)\le7$ and not the
-  value. The record is kept on the claim page of
-  [[../wiki/problems/discrete_geometry/E0508/_index|Problem 508]].

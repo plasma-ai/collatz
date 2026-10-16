@@ -32,7 +32,9 @@ no theorem about it and does not name the source of the conjecture.
 
 The Linnik bound is a citation (Linnik's theorem on the least prime in an
 arithmetic progression); the deduction $\log q_j\le L^{j-1}\log2$ is
-immediate by induction. The conjectured bound is not proved.
+immediate by induction. The conjectured bound is not proved. Under it,
+$\log q_{j+1}\le\log q_j+C\log\log q_j$, so by induction
+$\log q_k=O(k\log k)$ (a deduction of this page, not in the paper).
 
 ## Read depth
 
@@ -48,16 +50,3 @@ Pratt trees, Geom. Funct. Anal. 20 (2010), no. 5, 1231--1258,
 doi:10.1007/s00039-010-0089-0, arXiv:0904.0473; page numbers are those of the
 arXiv version 4 named on the
 [[ford_2010_prime_chains_pratt_trees/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0695/_index|Problem 695]]: the chain
-  $q_1<q_2<\cdots$ is a sequence of the kind the problem considers. The
-  paper does not mention the problem. Reading the remark against its second
-  question (whether some such sequence has $p_k\le\exp(k(\log k)^{1+o(1)})$):
-  the conjectured $q_{j+1}\le q_j(\log q_j)^C$ gives
-  $\log q_{j+1}\le\log q_j+C\log\log q_j$, so by induction
-  $\log q_k=O(k\log k)$ and the chain would answer that question yes. The
-  conjecture is unproved, and the unconditional Linnik bound gives only
-  $\log q_k\le L^{k-1}\log2$, far from the required growth. The remark does
-  not bear on the first question.

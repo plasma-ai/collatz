@@ -81,12 +81,16 @@ Lemmas 2.1 (p. 6) and 2.2 (p. 8) of the paper.
 
 ## Bears on
 
-No Erdős problem directly. Applied to $\phi_i(x)=q^{-1}x+i(1-q^{-1})/m$ it
+Context only, for the Pisot numbers as exceptional bases beside the held
+Bernoulli-convolution and fractional-parts sources and
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]];
+the
+[[feng_2016_topology_polynomials_bounded_integer_coefficients/_index|source digest]]
+states the tie. Applied to $\phi_i(x)=q^{-1}x+i(1-q^{-1})/m$ it
 gives
 [[feng_2016_topology_polynomials_bounded_integer_coefficients/theorem_1_6|Theorem 1.6]],
 from which
 [[feng_2016_topology_polynomials_bounded_integer_coefficients/theorem_1_2|Theorem 1.2]]
 and
 [[feng_2016_topology_polynomials_bounded_integer_coefficients/theorem_1_4|Theorem 1.4]]
-follow; Theorem 1.4 bears on
-[[../wiki/problems/number_theory/E1096/_index|Problem 1096]].
+follow.

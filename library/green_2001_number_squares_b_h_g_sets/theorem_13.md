@@ -71,8 +71,8 @@ of the same paper (through Theorems 6 and 11).
 
 ## Bears on
 
-No Erdős problem directly. The bound is an additive-energy inequality for
-weighted sets in an interval; the paper uses it for the $B_h[g]$ bounds of
+The bound is an additive-energy inequality for weighted sets in an interval;
+the paper uses it for the $B_h[g]$ bounds of
 [[green_2001_number_squares_b_h_g_sets/theorem_15|Theorem 15]],
 [[green_2001_number_squares_b_h_g_sets/theorem_17|Theorem 17]]
 and

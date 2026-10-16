@@ -1,15 +1,20 @@
 ---
 name: banks_et_al_2014_sierpinski_carmichael_numbers
-title: "Banks et al.: Sierpiński and Carmichael numbers"
+title: "Banks–Finch–Luca–Pomerance–Stănică (2014): Sierpiński and Carmichael numbers"
 desc: |
-  Proves that for almost every odd k no term 2^n k + 1 is a Carmichael number,
-  and relates Sierpiński and Riesel numbers to Carmichael and Lehmer numbers.
+  For almost every odd k no term 2^n k + 1 is a Carmichael number; finite
+  covering sets built from primes p with p | 2^(n_j) - 1 give >> x^(1/5)
+  numbers up to x that are Sierpiński, Riesel and Carmichael at once. Context
+  for the covering-congruence lane of L527's pair-rigidity route and L526's
+  auxiliary-modulus fence.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-21T00:00:00Z
 updated: 2026-10-08T16:43:12Z
 ---
 
-# Banks et al.: Sierpiński and Carmichael numbers
+# Banks–Finch–Luca–Pomerance–Stănică (2014): Sierpiński and Carmichael numbers
 
 [[_index|..]]
 
@@ -143,18 +148,13 @@ Page numbers are those of the journal print (pp. 355–376).
   (p. 357): for odd $k$, if $2^nk+1$ is Lehmer then
   $n\le150\,\omega(k)^2\log k$; proved in §4 (pp. 370–371).
 
-## Relation to E1113
+## Finite covers
 
-This source bears on [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]].
+Write the odd coefficient as $m$ and the exponent as $e$. These correspond
+respectively to the paper's $k$ and $n$.
 
-In E1113, write the odd coefficient as $m$ and the exponent as $e$. These
-correspond respectively to the paper's $k$ and $n$. Thus E1113 asks for an $m$
-such that every $2^e m+1$ is composite but no finite set of primes divides at
-least one such term for every $e$.
-
-The directly relevant material is Proposition 1 and equation (28) (§3, p. 369),
-but it constructs the opposite kind of example: Sierpiński numbers with an
-explicit finite cover. In the notation of its proof, if the residue classes
+Proposition 1 and equation (28) (§3, p. 369) construct Sierpiński numbers with
+an explicit finite cover. In the notation of its proof, if the residue classes
 $a_j\pmod{n_j}$ cover all exponents, $p_j\mid2^{n_j}-1$, and
 $p_j\mid2^{a_j}b_j+1$, then every coefficient
 
@@ -169,14 +169,13 @@ $$
 1\pmod2,\ 2\pmod4,\ 4\pmod8,\ 8\pmod{16},\ 16\pmod{32},\ 32\pmod{64},\ 0\pmod{64},
 $$
 
-with covering primes $3,5,17,257,65537,641,6700417$. The Chinese-remainder
-progression produced there therefore cannot contain an E1113 example. The same
-applies to the simultaneous Sierpiński–Riesel families used in Theorem 2 and to
-the examples in Appendix B: their Sierpiński property is certified by displayed
-finite covers.
+with covering primes $3,5,17,257,65537,641,6700417$. The simultaneous
+Sierpiński–Riesel families used in Theorem 2 and the examples in Appendix B are
+certified the same way: their Sierpiński property comes from displayed finite
+covers.
 
-Theorem 1 and Corollary 1 (p. 356) do not bridge this gap. They show that almost
-every coefficient avoids Carmichael values and that a set of Sierpiński
+Theorem 1 and Corollary 1 (p. 356) say nothing about covers. They show that
+almost every coefficient avoids Carmichael values and that a set of Sierpiński
 coefficients of positive lower density has neither prime nor Carmichael terms.
 The positive-density Sierpiński input may be taken from a progression generated
 by a finite cover, so Corollary 1 gives no evidence that any member lacks such a
@@ -186,26 +185,33 @@ divisors.
 
 The machinery of §2 is only indirectly reusable. Its decisive restriction
 $p-1\mid2^e m$ comes from Korselt's criterion for a Carmichael term; an
-arbitrary composite term in E1113 has no analogous condition. Lemma 1 (p. 358)
-can count coefficients hit by prescribed divisors over a bounded exponent range,
-but E1113 requires the uniform statement that for every finite prime set $P$
-there is an exponent $e$ for which no $p\in P$ divides $2^e m+1$. Nothing in the
-paper supplies that quantifier reversal or an explicit candidate satisfying it.
-Accordingly, the paper is useful chiefly as a precise model of finite-cover
-constructions and as a warning that strong density results about Sierpiński
-coefficients or Carmichael avoidance do not resolve the no-finite-cover problem;
-it neither proves nor disproves E1113.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]:
-  The proofs of Proposition 1 and Theorem 2 produce Sierpiński numbers whose
-  Sierpiński property comes from the finite covering set
-  $\{3,5,17,257,65537,641,6700417\}$ of (28), the opposite of the example
-  the problem asks for. Corollary 1, from Theorem 1, gives a set of Sierpiński
-  numbers of positive lower density with no prime or Carmichael term and says nothing
-  about their covering sets. No result of the paper proves or disproves the
-  problem.
+arbitrary composite term has no analogous condition. Lemma 1 (p. 358) can count
+coefficients hit by prescribed divisors over a bounded exponent range, but a
+coefficient without a finite cover needs the uniform statement that for every
+finite prime set $P$ there is an exponent $e$ for which no $p\in P$ divides
+$2^e m+1$. Nothing in the paper supplies that quantifier reversal or an explicit
+candidate satisfying it.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context for the covering-congruence lane, not a consumed result.
+The criterion of Proposition 1 is the standard covering construction: since
+$p_j\mid2^{n_j}-1$, the residue of $2^e$ modulo $p_j$ depends only on $e$
+modulo $n_j$, so one prime divides $2^e m+1$ along a whole exponent class, and
+(28) covers every exponent by classes whose moduli divide $64$, using the Fermat
+primes $3,\ldots,65537$ and the two prime factors $641$ and $6700417$ of
+$2^{32}+1$.
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|L527's pair-rigidity saturation route]]
+swept covering congruences as one of the five lanes of its literature pass for
+$3^n\equiv-a\pmod{2^k}$ with small $a$; this paper is a printed specimen of
+that lane's construction, but it reads powers of $2$ modulo odd primes, not
+powers of $3$ modulo powers of $2$, and states nothing of the route's core.
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity/_index|L526's auxiliary-modulus fence]]
+records that a covering-congruence program reading the cycle closure demand
+$\Delta\mid\Sigma(w)$, $\Delta=2^A-3^K$, at a modulus coprime to $\Delta$
+imposes no constraint at all; a cover built from fixed primes, as here, is such
+a program unless its primes are shown to divide $\Delta$. The paper says
+nothing about the Collatz map, and no claim or lead cites it.

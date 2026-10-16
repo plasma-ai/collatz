@@ -1,19 +1,20 @@
 ---
 name: erdos_komornik_1998_developments_non_integer_bases
+title: "Erdős–Komornik (1998): Developments in non-integer bases"
 desc: |
-  Erdős and Komornik's 1998 paper on the ordered finite sums of powers of q
-  with digits 0, ..., m: Pisot numbers are the bases whose signed-digit sums
-  do not accumulate (Theorem I), the gaps have lim inf and lim sup zero for
-  non-Pisot q once m is large (Theorems II, III), the gaps tend to zero for
-  every m when 1 < q <= 2^(1/4) and q is not the square root of the second
-  Pisot number (Theorem IV, which first resolved Problem 1096), and gaps
-  tending to zero give universal developments (Theorem V).
+  Finite sums of powers of q with digits 0, ..., m: Pisot numbers are the bases
+  whose signed-digit sums do not accumulate (Theorem I); the gaps tend to zero
+  for non-Pisot q once m is large and for every m when 1 < q <= 2^(1/4), q not
+  sqrt(p_2) (Theorems III, IV), and then give universal developments (Theorem
+  V). Context for base-3/2 numeration and Mahler's 3/2 problem; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-08T15:28:38Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# erdos_komornik_1998_developments_non_integer_bases
+# Erdős–Komornik (1998): Developments in non-integer bases
 
 [[_index|..]]
 
@@ -36,8 +37,8 @@ bound that is never as small as 1 or 2.
 [[erdos_komornik_1998_developments_non_integer_bases/theorem_iv|theorem_iv]]: Erdős and Komornik's theorem that the consecutive gaps of the ordered finite
 sums of powers of q with digits 0, ..., m tend to zero for every m when
 1 < q <= 2^(1/4) and q is not the square root of the second Pisot number; the
-m = 1 case is the first resolution of Problem 1096, on a range whose two
-second-hand accounts the printed statement reconciles.
+m = 1 case is the paper's affirmative answer to Problem 4 of the 1990
+Bulletin paper.
 
 [[erdos_komornik_1998_developments_non_integer_bases/theorem_v|theorem_v]]: Erdős and Komornik's theorem that when the gaps of the ordered finite sums
 of powers of q with digits 0, ..., m tend to zero, every alpha in
@@ -58,7 +59,7 @@ Mathématique Avancée of the Université Louis Pasteur and CNRS as the two
 addresses. "Received September 30, 1996" (p. 83); the remarks on pp. 59--60
 date the results to the authors' last discussions in July 1996 in Budapest
 and say the second author kept the paper in its state at those discussions
-after the first author's death. Cited as [ErKo98] on the problem page. The
+after the first author's death. The
 edition read for this card is the publisher's version of record; no preprint or
 repository version is known here. Its nine references (p. 83) include [4],
 the authors' 1990 Bulletin paper with Joó, filed as
@@ -252,7 +253,7 @@ independently reviewed.
 ## Compiled scope
 
 The paper is compiled at statement depth for its five main results, each
-on its own page: the result Problem 1096 consumes, Theorem IV (p. 59) with
+on its own page: Theorem IV (p. 59) with
 its remarks and its proof (pp. 77--78), read on the page images and paged
 on
 [[erdos_komornik_1998_developments_non_integer_bases/theorem_iv|theorem_iv]];
@@ -270,42 +271,9 @@ images; their proofs were read for structure only. A filing observation,
 not a review verdict, is recorded on the Theorem IV
 result page: the proof of Theorem IV opens its first case with the strict
 inequality $q<2^{1/4}$ where the theorem allows equality, and the argument
-applies unchanged at $q=2^{1/4}$. On notation, the paper's $p_1,p_2$ (the
-first and second Pisot numbers, $\approx1.325$ and $\approx1.380$) are
-erdosproblems.com's $q_0,q_1$ on the problem page. Nothing here is independently
-reviewed.
-
-**Bears on.** [[../wiki/problems/number_theory/E1096/_index|#1096]]: Theorem IV (printed
-p. 59, PDF p. 3), the gaps $y_{k+1}-y_k$ tending to 0 for every $m\ge1$
-when $1<q\le2^{1/4}$ and $q$ is not the square root of the second Pisot
-number, with $m=1$ is the problem's sequence and question: the
-introduction (p. 57) names the question as [4], Problem 4, the 1990
-Bulletin paper's Problem 4, and says "One of the purposes of this paper is
-to give an affirmative answer to this question", announcing the $m=1$ case
-there for every $q$ between 1 and $2^{1/4}$ other than $\sqrt{p_2}$, whose
-value it prints as $\approx1.175$. Every $q$ in $(1,\sqrt{p_2})$ is
-covered, so the problem's $\epsilon$ may be any number at most
-$\sqrt{p_2}-1\approx0.175$, and every $q$ in $(\sqrt{p_2},2^{1/4}]$ as
-well. Of the two second-hand
-accounts the problem page recorded, Feng's ($1<q\le2^{1/4}$ with the
-possible exception of $\sqrt{p_2}$) is the printed statement, and
-erdosproblems.com's ($1<q<\sqrt{q_1}\approx1.175$) is its part below the
-excluded point. The proof (pp. 77--78) covers $q=\sqrt{p_1}\approx1.151$, where
-Feng's Theorem 1.4 is silent, by a separate case through $q^3$. The paper's
-[[erdos_komornik_1998_developments_non_integer_bases/theorem_i|Theorem I]]
-(b) (p. 58), applied with $m=1$ at the base $q^2$ (at $q^3$ for
-$q=\sqrt{p_1}$), supplies the first hypothesis of Lemma 3.2 in that proof
-(p. 78); Theorem I and Lemma 3.2 were read for structure only. The other
-main results are context for the problem, not resolutions of it:
-[[erdos_komornik_1998_developments_non_integer_bases/theorem_ii|Theorem II]]
-(a) (p. 59) gives $\liminf(y_{k+1}-y_k)>0$ for every $m$, hence for $m=1$,
-at every Pisot $q$, and every Pisot number is at least $q_0\approx1.3247$,
-above the range of Theorem IV, while Part (b) never applies with $m=1$;
-[[erdos_komornik_1998_developments_non_integer_bases/theorem_iii|Theorem III]]
-(p. 59) never applies for $m=1$ or $m=2$, as the paper says; and
-[[erdos_komornik_1998_developments_non_integer_bases/theorem_v|Theorem V]]
-(p. 60) takes the gaps tending to 0 as its hypothesis and draws universal
-developments from it.
+applies unchanged at $q=2^{1/4}$. On notation, the paper's $p_1,p_2$ are the
+first and second Pisot numbers, $\approx1.325$ and $\approx1.380$. Nothing here
+is independently reviewed.
 
 **Results.**
 
@@ -330,3 +298,24 @@ developments from it.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result.
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+asks about the fractional parts of x (3/2)^n, and the library's
+[[akiyama_frougny_sakarovitch_2008/_index|Akiyama–Frougny–Sakarovitch (2008)]]
+card studies the p/q number system, whose case 3/2 writes the integers in
+base 3/2; this paper studies digit expansions in a real base q > 1 and
+separates the Pisot bases from the rest.
+[[erdos_komornik_1998_developments_non_integer_bases/theorem_i|Theorem I]]
+shows that for every m >= q - 1/q the signed-digit sums in base q have a
+finite accumulation point exactly when q is not a Pisot number; 3/2 is not an
+algebraic integer, so base 3/2 lies on the accumulating side for every
+m >= 1. On the tower front,
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pisot_collar_skeleton/_index|L527's Pisot collar skeleton route]]
+makes its Pisot-recurrence rays exact through the property behind Part (a) of
+Theorem I: the conjugates of a Pisot number lie inside the unit disc, so its
+powers approach integers exponentially fast, the fact the paper's Lemma 1.1
+uses. Nothing on this card concerns the fractional parts of x (3/2)^n,
+Z-numbers or the 3x+1 map, and no claim or lead cites the paper.

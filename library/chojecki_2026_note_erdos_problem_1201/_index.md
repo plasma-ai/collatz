@@ -1,15 +1,19 @@
 ---
 name: chojecki_2026_note_erdos_problem_1201
+title: "Chojecki (2026): A note on Erdős Problem #1201"
 desc: |
   Deduces from the Matomaki-Radziwill short-interval theorem that for every
   ε,η>0 some k gives P^+(n(n+1)...(n+k)) > n^{1-ε} on a set of n of lower
-  density at least 1-η.
+  density at least 1-η. Context for the greatest-prime-factor side of the
+  cycle question, where a large prime factor of 2^A - 3^K is sought.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T17:47:53Z
 ---
 
-# chojecki_2026_note_erdos_problem_1201
+# Chojecki (2026): A note on Erdős Problem #1201
 
 [[_index|..]]
 
@@ -21,8 +25,8 @@ with P^+(n(n+1)...(n+k)) > n^(1-epsilon) lower density at least 1 - eta.
 ***
 
 P. Chojecki, A note on Erdős Problem #1201. Preprint note (ulam.ai) (2026). No
-copyright or license line is printed in the file; erdosproblems.com that hosts
-it (https://www.ulam.ai/, read 2026-10-02) carries the footer "© 2017-2026 ULAM"
+copyright or license line is printed in the file; the site that hosts it
+(https://www.ulam.ai/, read 2026-10-02) carries the footer "© 2017-2026 ULAM"
 and no license or terms-of-use statement, every other right reserved.
 
 Theorem 1 proves that for every ε>0 the upper density of integers n with
@@ -36,25 +40,15 @@ of f_X over [X,2X) is ρ(1/β)+o(1) < 1, all but CX((log h)^{1/3}/(δ^2 h^{δ/25
 1/(δ^2 (log X)^{1/50})) integers n in [X,2X] have some n+j, 0 <= j < h, with a
 prime factor exceeding X^β, while every n in the bad set forces the
 short-interval average to equal 1. A dyadic decomposition passes the estimate to
-upper asymptotic density. Bearing on #1201: the note says it settles #1201 as
-stated on the website, and its own literature note observes the argument is an
-immediate but apparently unrecorded consequence of Matomaki-Radziwill. The
-deduction answers #1201 when the problem's density is read as lower density, the
-reading Sawin and Bloom gave in the erdosproblems.com thread; Tao held the
-problem technically open there, since the note does not show that the density of
-G_{ε,k} exists. The PDF carries no printed byline; the attribution rests on the
-erdosproblems.com thread, where P. Chojecki posted the note on 30 April 2026 as
-written by GPT-5.5 Pro.
+upper asymptotic density. Its own literature note observes that the argument
+is an immediate but apparently unrecorded consequence of Matomaki-Radziwill.
+The note does not show that the density of G_{ε,k} exists.
+The PDF carries no printed byline; the attribution rests on a public discussion
+thread in which P. Chojecki posted the note on 30 April 2026 as written by
+GPT-5.5 Pro.
 
 Source: <https://www.ulam.ai/research/erdos1201.pdf>. The copy's retrieval date
 was not recorded.
-
-**Bears on.** [[../wiki/problems/primes/E1201/_index|#1201]]:
-[[chojecki_2026_note_erdos_problem_1201/theorem_1|Theorem 1]] (p. 1)
-gives, for every ε,η > 0, a k with the lower density of G_{ε,k} at least 1-η,
-which is the problem's question with lower density in place of density; it does
-not show that the density of G_{ε,k} exists. The note says it settles the
-problem as stated on erdosproblems.com (p. 1).
 
 **Results.** Pages are those of the five-page PDF named above.
 
@@ -77,3 +71,20 @@ problem as stated on erdosproblems.com (p. 1).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, for the greatest-prime-factor side of the cycle
+question, where the corpus seeks a large prime factor of $\Delta=2^A-3^K$.
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]]
+proves $P(2^n-3^k)\ge\gcd(n,k)+1$ whenever $\gcd(n,k)\ge2$, and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/mixed_exponent_prime_frontier/_index|the mixed-exponent prime frontier route on L526]]
+seeks an effective lower bound on the greatest prime factor of $\Delta$
+uniform in both exponents.
+[[chojecki_2026_note_erdos_problem_1201/theorem_1|Theorem 1]]
+is a statement of the same kind about generic integers: for every
+$\varepsilon,\eta>0$ there is a $k$ such that, on a set of $n$ of lower
+density at least $1-\eta$, the product $n(n+1)\cdots(n+k)$ has a prime factor
+above $n^{1-\varepsilon}$. It controls exceptional sets by density only and
+says nothing about any particular integer, so it cannot reach the sparse
+family $2^A-3^K$. No lead or claim consumes it, and no verdict changes.

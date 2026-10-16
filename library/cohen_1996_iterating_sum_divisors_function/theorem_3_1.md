@@ -82,10 +82,7 @@ read clause by clause on p. 94 and the proof on p. 96.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0412/_index|Problem 412]]:
-  context only. Hypothesis (3.1) is a coincidence of iterates of $n$ and
-  $tn$, the kind of equation the problem asks about for arbitrary pairs, and
-  the paper says (p. 97) that the theorem shows "some relationship" between
-  statements (iv) and (vi) of its p. 92 list, (vi) being the problem's
-  question. The theorem assumes such a coincidence and proves nothing about
-  whether one exists, so it does not bear on the problem's answer.
+Context only. Hypothesis (3.1) is a coincidence of iterates of $n$ and $tn$,
+and the paper says (p. 97) that the theorem shows "some relationship" between
+statements (iv) and (vi) of its p. 92 list. The theorem assumes such a
+coincidence and proves nothing about whether one exists.

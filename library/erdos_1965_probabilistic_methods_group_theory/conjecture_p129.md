@@ -37,9 +37,3 @@ print.
 J. Analyse Math. 14 (1965), 127--138, doi:10.1007/BF02806383; the edition
 read is named on the
 [[erdos_1965_probabilistic_methods_group_theory/_index|source card]].
-
-**Bears on.** [[../wiki/problems/additive_combinatorics/E1179/_index|#1179]]:
-the conjecture concerns the bound the problem asks to improve: it
-asserts that the factor $2$ of $\log n$ in Theorem 1 cannot be lowered,
-where the problem asks whether $(1+o_\epsilon(1))\log_2N$ elements
-suffice. The paper gives no argument for it.

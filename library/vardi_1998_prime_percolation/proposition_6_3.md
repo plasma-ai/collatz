@@ -42,8 +42,7 @@ Propositions 6.1--6.3 are called clear.
 
 None.
 
-## Bears on
+## Remarks
 
-None directly. The proposition concerns the Gaussian integers coprime to
-$N$, not the Gaussian primes, and says nothing on whether an infinite
-component exists.
+The proposition concerns the Gaussian integers coprime to $N$, not the
+Gaussian primes, and says nothing on whether an infinite component exists.

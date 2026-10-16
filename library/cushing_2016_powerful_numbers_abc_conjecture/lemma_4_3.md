@@ -48,13 +48,6 @@ the triple has $c=x/k$.
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0936/_index|Problem 936]]: with
-  $k=1$ the lemma gives, assuming abc, that $n!+1$ is powerful for only
-  finitely many $n$. This is the $n!+1$ case of the problem, conditionally;
-  the $n!-1$ case is Exercise 4.4, left to the reader.
-- [[../wiki/problems/factorials_binomials/E0398/_index|Problem 398]]: every
-  square is powerful, so the case $k=1$ also gives, assuming abc, only
-  finitely many solutions of $n!+1=x^2$. The problem asks whether the known
-  solutions are the only ones, which a finiteness statement does not answer;
-  the paper's introduction (p. 2) recalls this finiteness as already shown
-  under abc by Overholt (its reference [2]).
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider/_index|L526's abc strip-collapse rider]]:
+  genre context only, the same abc-plus-small-radical device, as the
+  [[cushing_2016_powerful_numbers_abc_conjecture/_index|source card]] says.

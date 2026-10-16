@@ -36,8 +36,8 @@ scales $100^k$ of the prose; the two constructions were not compared further.
 Read statically, not built.
 
 **Discrepancy.** The paper (p. 38) gives `erdos_12.parts.ii.lean`, the file for
-Problem 12's second question, as the Lean proof of this result; the file above
-is the right one.
+Erdős #12-(ii), as the Lean proof of this result; the file above is the right
+one.
 
 **Read depth.** Claims checked: the question and the three steps of the proof
 were read clause by clause on the page images of pp. 37--38. The proof was read
@@ -58,13 +58,3 @@ part misses infinitely many such intervals (pp. 37--38).
 ## Dependencies
 
 None; the argument is elementary.
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0741/_index|Problem 741]]: the
-  second question is answered yes. The paper calls the problem's thread its
-  original communication of the result (p. 38). The result is recorded on the
-  claim page
-  [[../wiki/problems/additive_combinatorics/E0741/claims/2026_03_31_deepmind|Google DeepMind 2026]];
-  the same answer was found independently in the Alexeev, Putterman, Sawhney,
-  Sellke and Valiant preprint, recorded on its own claim page.

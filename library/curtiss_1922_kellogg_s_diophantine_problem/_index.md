@@ -1,16 +1,20 @@
 ---
 name: curtiss_1922_kellogg_s_diophantine_problem
+title: "Curtiss (1922): On Kellogg's Diophantine Problem"
 desc: |
   Proves that the largest denominator in a unit-fraction representation of 1
   with n terms is at most u_n, one less than the n-th Sylvester number, and
   that the least positive value of 1 minus n - 1 unit fractions is 1/u_n,
-  attained only at the denominators u_k + 1.
+  attained only at the denominators u_k + 1. Context, and a possible
+  technique, for the cycle product identity L3 of G0.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T15:40:21Z
 ---
 
-# curtiss_1922_kellogg_s_diophantine_problem
+# Curtiss (1922): On Kellogg's Diophantine Problem
 
 [[_index|..]]
 
@@ -40,13 +44,11 @@ regular-polygon tiles about a common vertex (a piece of a Riemann surface whose
 sheets form one cycle about a branch point), and perfect numbers, where
 Kellogg's bound gives (p. 381) that a perfect number with n divisors less than
 itself, unity included, is at most u_n; both reduce to solutions of
-1 = sum 1/x_i. Erdos problem 206 asks whether, for almost every real x > 0,
-the best underapproximations of x by n distinct unit fractions are eventually
-built greedily. Theorem I gives the case x = 1 at every length: the x's in
-Theorem I need not be distinct, but the unique optimal set x_k = u_k + 1 has
-distinct members, so the best sum of n - 1 distinct unit fractions below 1 is
-the greedy sum 1/2 + 1/3 + 1/7 + ... + 1/(u_{n-1} + 1) = 1 - 1/u_n; this is a
-deduction recorded here, not a statement of the paper.
+1 = sum 1/x_i. Theorem I also gives the best sums of distinct unit fractions
+below 1: the x's in Theorem I need not be distinct, but the unique optimal set
+x_k = u_k + 1 has distinct members, so the best sum of n - 1 distinct unit
+fractions below 1 is the greedy sum 1/2 + 1/3 + 1/7 + ... + 1/(u_{n-1} + 1) =
+1 - 1/u_n; this is a deduction recorded here, not a statement of the paper.
 
 Source: <https://archive.org/details/jstor-2299023>.
 
@@ -68,11 +70,6 @@ post this content online or redistribute in any way for non-commercial
 purposes." and names no license, so the term is recorded as reserved, the
 usage notice the file prints.
 
-**Bears on.** [[../wiki/problems/unit_fractions/E0206/_index|#206]]: Theorem I
-implies the case $x=1$, where the best sums of $n$ distinct unit fractions below
-$1$ are the greedy ones for every $n$ (the deduction above, which the paper
-does not state); it says nothing about other $x$.
-
 **Results.**
 
 - Theorem I: With 1/f_{n-1}(x) = 1 - 1/x_1 - ... - 1/x_{n-1}, the maximum
@@ -89,3 +86,20 @@ does not state); it says nothing about other $x$.
 No file of this source is held: the only terms on record, the cover sheet's
 notice, permit only non-commercial redistribution and name no open license,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, and a possible technique, for
+[[../wiki/theory/g0_cycles/L3_cycle_product_identity/_index|L3, the cycle product identity]]
+of the [[../wiki/theory/g0_cycles/_index|cycle question G0]]: over the k odd
+elements x_j of a cycle of the shortcut map, 2^n/3^k is the product of the k
+factors 1 + 1/(3x_j), and a positive cycle makes every factor exceed 1.
+Theorem I is the extremal statement for the additive analogue: how close
+n - 1 unit fractions can come to 1, with the greedy Sylvester-type choice
+x_k = u_k + 1 as the unique best, which bounds the largest unknown of
+1 = sum 1/x_i by u_n. The same reduction, one variable at a time, applied to
+a product of k factors 1 + 1/m with a fixed rational value, is a possible
+route to a bound on the largest element of a cycle in terms of its number of
+odd steps. The paper treats sums equal to 1 (and, in the note on p. 387,
+to b/a), not products, and the corpus has not carried out that transfer; no
+lead or claim consumes the paper.

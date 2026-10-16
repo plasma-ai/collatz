@@ -58,9 +58,6 @@ makes the largest such pair effectively computable); not recorded here.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0251/_index|Problem 251]]: context only.
-  The problem asks about $\sum p_n/2^n$ with $p_n$ the $n$th prime; this is a
-  different $0/1$ series and the result says nothing about that sum.
-- [[../wiki/problems/arithmetic_functions/E0372/_index|Problem 372]]: context
-  only. The paper notes that infinitely many $n$ with $P(n)>P(n+1)>P(n+2)$
-  would give $h(2)=4$.
+- [[../wiki/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|L427's bounded_type_hop_ceiling route]]:
+  context only, as the
+  [[erdos_1978_largest_prime_factors/_index|source card]] explains.

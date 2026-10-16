@@ -94,8 +94,6 @@ whose pages are cited here; the edition read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E0512/_index|Problem 512]]: the inequality
-  $\|F\|_1\ge C\ln N$ that the theorem contains, taken with all $a_j=1$,
-  is the problem's inequality for a set of $N$ integers: with the
-  normalized measure, $\|F\|_1$ equals the problem's integral after the
-  change of variable $x=2\pi\theta$.
+- [[../wiki/theory/g2_divergence/gf/L180_pinning_package/_index|L180]]:
+  context for the partial sums of a divergent orbit's value-set indicator
+  series on |z| = 1, not a consumed result, as the source card says.

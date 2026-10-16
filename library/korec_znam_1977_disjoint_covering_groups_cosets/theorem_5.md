@@ -55,9 +55,7 @@ Nothing here is independently reviewed.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: for
-  Erdős's abelian question, a partition of an abelian group into cosets of
-  subgroups with pairwise different indices yields one in a finite abelian
-  group with the same indices. The theorem does not decide whether such a
-  partition exists; the abelian case is settled by the later results the
-  problem page cites.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context for its residue-class partitions of $\mathbb Z$, as the
+  [[korec_znam_1977_disjoint_covering_groups_cosets/_index|source card]]
+  explains; not consumed.

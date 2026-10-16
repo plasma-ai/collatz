@@ -59,14 +59,8 @@ up to an $M_k$-constant, which vanishes up to an $M_k$-constant exactly when
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: a
-  dictionary, not a result about the problem. For the point
-  $[a:b:1]\in\mathbf P^2$ with integers $a=\binom ni$, $b=\binom nj$, and
-  $D$, $W$ the lines $x_0=0$, $x_1=0$ with their standard Weil functions,
-  the minimum in (2.3) at a prime $p$ is
-  $\min\{v_p(a),v_p(b)\}\log p$, the
-  quantity whose vanishing at every prime $p\ge i$ characterizes a
-  counterexample to the problem. The lemma itself converts the comparison
-  $\lambda_{D,v}\le\lambda_{W,v}$, here $v_p(a)\le v_p(b)$, into integrality
-  with respect to the strict transform of $D$ on a blow-up. The source card's Relation to E699 section
-  records why no theorem of the paper then applies.
+Context for the gcd form of the cycle question,
+[[../wiki/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|the G0 shell's gcd upper-bound door]],
+as the
+[[rousseau_et_al_2024_divisibility_polynomials_degeneracy_integral_points/_index|source card]]
+explains; no claim or lead cites it.

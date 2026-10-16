@@ -63,8 +63,5 @@ edition named on the
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0126/_index|Problem 126]]: the
-  paper does not mention the problem. Theorem 1 counts consecutive integers
-  whose prime factors lie in a set of $s$ primes; it gives no bound for the
-  number of distinct prime factors of $\prod_{a\neq b\in A}(a+b)$ that the
-  problem asks about.
+Context for the S-unit counting routes over the cycle equation, as the
+[[ha_2019_many_solutions_s_unit_equation_1/_index|source card]] states.

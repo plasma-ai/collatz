@@ -73,11 +73,3 @@ $H_r(x,y,z)/H(x,y,z)$ for $r\ge2$.
 Section 5, pp. 397–398: for $z\le y^C$ from Lemmas 3.4, 3.9, 4.3 and 4.4
 and the bounds of [[ford_2008_distribution_integers_divisor_given_interval/theorem_1|Theorem 1]]; (1.7) from
 Lemma 4.4 (ii) with $c=1/16$ (p. 398).
-
-## Bears on
-
-- [[../wiki/problems/divisors/E0446/_index|Problem 446]]: with
-  [[ford_2008_distribution_integers_divisor_given_interval/theorem_4|Theorem 4]], the source of
-  [[ford_2008_distribution_integers_divisor_given_interval/corollary_7|Corollary 7]], which gives
-  $\varepsilon_r(y,\lambda y)\gg_{r,\lambda}\varepsilon(y,\lambda y)$ for
-  every $r\ge1$; the problem asks only about $r=1$.

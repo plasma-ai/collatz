@@ -79,8 +79,6 @@ guaranteed by the corrected stopping rule in the linked selection lemma.
 The entire same-paper argument is included; only the exact analytic
 smooth-number theorem remains external.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]]:
-an upper bound with coefficient $1/2$ on the scale $T(x)$, only for
-families whose moduli are all squarefree; and
-[[crootiii_2003_non_intersecting_arithmetic_progressions/corollary_to_theorem_1|the general-modulus upper bound]],
+**Bears on.**
+[[crootiii_2003_non_intersecting_arithmetic_progressions/corollary_to_theorem_1|The general-modulus upper bound]],
 whose proof reduces to this theorem.

@@ -38,11 +38,3 @@ given range sufficing for the application to Theorem 1 (vi) (p. 372).
 
 Section 5, pp. 392–396, together with the upper and lower bounds of
 [[ford_2008_distribution_integers_divisor_given_interval/theorem_1|Theorem 1]] when $y\le\sqrt x$.
-
-## Bears on
-
-- [[../wiki/problems/divisors/E0450/_index|Problem 450]]: the count of
-  integers with a divisor in $(y,z]$ in the interval $(x-\Delta,x]$ is of the
-  average order, but only for $\Delta\ge x/\log^{10}z$, so for fixed $n$ the
-  window grows with $x$; the theorem does not bound the window length the
-  problem asks about.

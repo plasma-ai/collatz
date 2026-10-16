@@ -51,7 +51,3 @@ decrement argument becomes much stronger under that hypothesis.
 Proposition 2.3 (p. 17), Proposition 5.1 (p. 45), and Lemmas 3.6, 3.7 and
 equation (2.9) of Tao's two-point logarithmically averaged Chowla and
 Elliott paper (the paper's reference [29]), cited.
-
-## Bears on
-
-No Erdős problem page is linked to it here.

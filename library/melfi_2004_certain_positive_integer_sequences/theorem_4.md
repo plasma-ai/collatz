@@ -52,7 +52,3 @@ it names no separate source for Theorem 4.
 ## Dependencies
 
 The method of Theorem 3.
-
-## Bears on
-
-No Erdős problem in this corpus.

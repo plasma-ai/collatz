@@ -1,15 +1,20 @@
 ---
 name: green_2008_primes_contain_arbitrarily_long_arithmetic_progressions
+title: "Green–Tao (2008): The primes contain arbitrarily long arithmetic progressions"
 desc: |
-  Proves the primes contain arithmetic progressions of every length, and more
-  generally that any subset of the primes of positive relative upper density
-  does.
+  The primes, and every set of primes of positive relative upper density,
+  contain arithmetic progressions of every length, through a transference
+  principle for functions bounded by a pseudorandom measure. Context for
+  the G1-tower deficit-ceiling route's verdict that Gowers-norm
+  transference dies at exponential sparsity; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T16:16:06Z
 ---
 
-# green_2008_primes_contain_arbitrarily_long_arithmetic_progressions
+# Green–Tao (2008): The primes contain arbitrarily long arithmetic progressions
 
 [[_index|..]]
 
@@ -82,25 +87,6 @@ that the paper leaves to the reader were not supplied.
 
 Source: <https://arxiv.org/abs/math/0404188v6>.
 
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0003/_index|#3]]:
-[[green_2008_primes_contain_arbitrarily_long_arithmetic_progressions/conjecture_2_2|Conjecture 2.2]]
-is the problem's question asserted in the affirmative, which the paper records
-without progress, and
-[[green_2008_primes_contain_arbitrarily_long_arithmetic_progressions/theorem_1_1|Theorem 1.1]]
-is the problem's conclusion for $A$ the set of primes, a special case.
-[[../wiki/problems/additive_combinatorics/E0141/_index|#141]]:
-[[green_2008_primes_contain_arbitrarily_long_arithmetic_progressions/theorem_1_1|Theorem 1.1]]
-gives progressions of primes that need not be consecutive primes, so it does not
-answer the problem.
-[[../wiki/problems/additive_combinatorics/E0219/_index|#219]]:
-[[green_2008_primes_contain_arbitrarily_long_arithmetic_progressions/theorem_1_1|Theorem 1.1]]
-answers the question yes.
-[[../wiki/problems/additive_combinatorics/E1187/_index|#1187]]:
-[[green_2008_primes_contain_arbitrarily_long_arithmetic_progressions/theorem_1_2|Theorem 1.2]]
-gives the first question's yes once some color class is seen to have positive
-relative upper density in the primes, a step the paper does not state; the paper
-says nothing on the second question.
-
 **Results.**
 
 -
@@ -123,3 +109,21 @@ says nothing on the second question.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The route
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_ceiling_reformulation/_index|deficit_ceiling_reformulation on the G1 tower (L527)]]
+records, among its verdicts on printed machinery, that Gowers and
+automatic-sequence transference dies at exponential sparsity. This paper is
+the primary source of the transference principle for sparse sets:
+[[green_2008_primes_contain_arbitrarily_long_arithmetic_progressions/theorem_3_5|Theorem 3.5]]
+bounds below the k-term progression average of a function f with mean at
+least delta that is bounded pointwise by a k-pseudorandom measure nu on Z_N,
+a measure of mean 1 + o(1) meeting the linear forms and correlation
+conditions of Definitions 3.1 to 3.3, and the primes enter through a majorant
+built from the Goldston-Yildirim truncated divisor sum. It is context for the
+route's wall, naming the conditions a majorant must meet before transference
+applies, and is one step removed: the paper builds no majorant for a set of
+exponential sparsity, does not establish the wall, and says nothing about the
+Collatz map, and the route consumes none of its statements.

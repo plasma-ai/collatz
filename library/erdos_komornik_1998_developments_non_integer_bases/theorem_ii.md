@@ -81,14 +81,3 @@ Within the paper:
 [[erdos_komornik_1998_developments_non_integer_bases/theorem_i|Theorem I]]
 (both parts), Lemma 1.2 (p. 61) for the weaker form, Lemmas 2.1 and 2.2
 (pp. 72--73).
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E1096/_index|Problem 1096]]: context,
-  not a resolution. With $m=1$, Part (a) gives
-  $\liminf(y_{k+1}-y_k)>0$, so the gaps do not tend to 0, at every Pisot
-  $q$; this bears on the characterization asked in the first sentence of
-  the 1990 Problem 4 quoted on the problem page, and not on the range near
-  1, since every Pisot number is at least $q_0\approx1.3247$ (Siegel's
-  theorem, recorded on the problem page, not this paper's). Part (b)
-  never applies with $m=1$, as computed above.

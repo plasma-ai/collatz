@@ -1,8 +1,14 @@
 ---
 name: hough_2015_solution_minimum_modulus_problem_covering_systems
+title: "Hough (2015): Solution of the minimum modulus problem for covering systems"
 desc: |
-  Compiles Hough's local-lemma proof of an absolute minimum-modulus bound
-  and the certified published bound of ten to the sixteenth.
+  Hough (2015): every finite covering system with distinct moduli has least
+  modulus at most 10^16, by a relative Lovász local lemma iterated over
+  prime-power fibers; the compiled proof certifies the published bound.
+  Context and a possible density technique for the cover component of
+  L568's non-lift congruence-cover route.
+tags: []
+sources: []
 license:
   hough_2015_solution_minimum_modulus_problem_covering_systems.pdf: reserved
   hough_2015_solution_minimum_modulus_problem_covering_systems_arxiv_v1.pdf: reserved
@@ -12,7 +18,7 @@ created: 2026-09-04T09:21:15Z
 updated: 2026-10-07T19:30:53Z
 ---
 
-# hough_2015_solution_minimum_modulus_problem_covering_systems
+# Hough (2015): Solution of the minimum modulus problem for covering systems
 
 [[_index|..]]
 
@@ -93,18 +99,11 @@ these bias statistics identify sufficiently many good fibers at the
 next step. Finiteness of the original system means that the iteration
 reaches all its moduli after a finite number of stages.
 
-**Interface with Problem 25.** The source's input is a finite set
-$\mathcal M$ of distinct moduli and exactly one chosen class
-$a_m\pmod m$ for each $m\in\mathcal M$ (Section 3, printed
-pp. 367–368). Thus every finite block of the strictly increasing moduli
-in [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]] has precisely the
-distinctness and one-class-per-modulus form used here. The cutoff
-condition $n\ge n_i$ in Problem 25 changes such a fixed block from its
-whole-integer periodic model at only finitely many positive integers, so
-it does not change that block's natural or logarithmic density.
+The source's input is a finite set $\mathcal M$ of distinct moduli and
+exactly one chosen class $a_m\pmod m$ for each $m\in\mathcal M$ (Section 3,
+printed pp. 367–368).
 
-The exact source locators for the mechanism relevant to this comparison
-are as follows. The
+The exact source locators for the mechanism are as follows. The
 [[hough_2015_solution_minimum_modulus_problem_covering_systems/relative_local_lemma|unnumbered relative Lovász local lemma]]
 is on printed pp. 369–370, with its proof in Appendix B on pp. 379–381;
 [[hough_2015_solution_minimum_modulus_problem_covering_systems/proposition_1|Proposition 1]]
@@ -126,19 +125,14 @@ complement has positive density. These locations and statements are
 those of the journal article.
 
 This obstructs a finite family from covering every integer (a complete
-cover, not merely the technical exactly-once kind); it is not a tail
-estimate for Problem 25. The theorem records positivity for each fixed
-finite system, not a density bound shown to stay away from zero over
-growing blocks with unbounded largest modulus. Nor does ambient noncoverage
-by a late block control how much that block deletes from the survivors of
-an earlier, possibly highly biased block: a positive-density ambient
-complement can have a very small intersection with those survivors. The
-Problem 25 cutoffs can also postpone agreement with the periodic model to
-the largest modulus in the block. Consequently, ruling out complete covers
-by large distinct moduli still permits a moving block to delete a
-macroscopic share on a long finite scale—a transient effect that can matter
-to logarithmic averages. Hough's theorem alone therefore does not establish
-existence of the logarithmic density in Problem 25.
+cover, not merely the technical exactly-once kind). The theorem records
+positivity for each fixed finite system, not a density bound shown to stay
+away from zero over growing blocks with unbounded largest modulus. Nor does
+ambient noncoverage by a late block control how much that block deletes from
+the survivors of an earlier, possibly highly biased block: a positive-density
+ambient complement can have a very small intersection with those survivors.
+Consequently, ruling out complete covers by large distinct moduli still
+permits a moving block to delete a macroscopic share on a long finite scale.
 
 **Proof coverage.** The published main proof and
 both appendices are reconstructed in the following linked components.
@@ -212,22 +206,30 @@ Princeton University." on its first page, every other right reserved. For the
 arXiv v1, v2 and v3 preprints, the arXiv record names arXiv's non-exclusive
 distribution license (arXiv:1307.0874), every other right reserved.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]] and
-[[../wiki/problems/integer_sequences/E0025/_index|Problem 25]].
-It also answers
-[[../wiki/problems/covering_systems/E0027/_index|Problem 27]] as literally
-worded: for $N>10^{16}$, each of the finitely many systems with distinct
-moduli in $[N,CN]$ leaves a positive density uncovered, so for every $C$ some
-$\epsilon>0$ is too small. A comment on the erdosproblems.com thread for
-[[../wiki/problems/covering_systems/E0277/_index|Problem 277]] uses it to
-answer Erdős's follow-up question there negatively: the largest
-$\sigma(m)/m$ over $m<x$ whose divisors do not form a covering system is not
-$o(\log\log x)$.
-The relationship with
-[[../wiki/problems/integer_sequences/E0688/_index|Problem 688]] is retained as a
-methodological connection: Hough's whole-integer covering argument does
-not prove the finite-interval prime-covering assertion asked there.
-No status conclusion for Problem 688 is supplied.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.**
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|The non-lift congruence-cover route]]
+on the selection layer of
+[[../wiki/theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s
+conditional inventory licenses anchors by residue classes modulo a certified
+divisor $m$ of the period, and its posed rung-uniform cover theorem asks for a
+covering design at every rung. Hough's theorem limits which designs can
+cover: one class for each of finitely many distinct moduli, all above
+$10^{16}$, always leaves a positive-density uncovered set. The route's
+recorded designs use every class of one small modulus ($m\le9$ on its
+table), the repeated-modulus case that the distinctness hypothesis excludes,
+so the theorem places no constraint on them; it would constrain a design
+that licensed one class for each of several distinct large moduli. The
+[[hough_2015_solution_minimum_modulus_problem_covering_systems/relative_local_lemma|relative local lemma]]
+and the bias-statistic iteration of
+[[hough_2015_solution_minimum_modulus_problem_covering_systems/theorem_2|Theorem 2]]
+are a possible technique for bounding the uncovered density of a
+sub-covering design. This is context and a possible technique, not a
+consumed result: the route's records are exact computations that take no
+input from this source, and the source says nothing about which licensed
+anchors an orbit demands, about certified divisors of the period, or about
+Collatz orbits.

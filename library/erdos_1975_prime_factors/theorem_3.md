@@ -51,12 +51,3 @@ quadratic mean.
 
 [[erdos_1975_prime_factors/theorem_2|Theorem 2]] and
 the digit criterion (1) of the same paper.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0377/_index|Problem 377]]:
-  together with Theorem 2 it gives the
-  [[erdos_1975_prime_factors/corollary|Corollary]]
-  (p. 89), that $f(n)$ is within any $\epsilon$ of $c_0$ outside a set of
-  $n$ of density $0$; it says nothing about how large $f$ is on that
-  exceptional set, which is what the problem asks.

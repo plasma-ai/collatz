@@ -59,7 +59,3 @@ $[u_n,u_{n+1})$ with $n$ large (p. 342).
 
 The Erdős--Rényi probability space as set out in Halberstam and Roth (the
 paper's reference [5], Theorem 13, p. 142) and the Borel--Cantelli lemma.
-
-## Bears on
-
-No Erdős problem page of the corpus consumes this theorem.

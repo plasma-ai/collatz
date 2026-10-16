@@ -62,7 +62,3 @@ plane argument of
 A Plünnecke-type inequality, cited from Ruzsa and from Tao and Vu (p. 6),
 and the existence of triangulations of a finite point set, cited from two
 books (p. 7).
-
-## Bears on
-
-No Erdős problem page cites this theorem.

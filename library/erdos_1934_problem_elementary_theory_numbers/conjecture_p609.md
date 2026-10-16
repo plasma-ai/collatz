@@ -44,12 +44,9 @@ None.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0126/_index|Problem 126]]: for a
-  set of $n$ distinct positive integers whose product of pairwise sums has $k$
-  distinct prime factors, $n\le n(k)$. The conjecture would therefore give,
-  for every $\epsilon>0$, at least $c_\epsilon n^{1/(1+\epsilon)}$ distinct
-  prime factors for some $c_\epsilon>0$, and with it $f(n)/\log n\to\infty$
-  (an observation of this page, not of the paper). The square-root bound
-  recorded on the
-  [[adamczewski_2026_erdos126/main_theorem|Adamczewski 2026 result page]]
-  corresponds to $n(k)=O(k^2)$, which does not reach the conjectured order.
+S-unit context for
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/_index|L580's bounded-bank approaches]],
+as the [[erdos_1934_problem_elementary_theory_numbers/_index|source card]]
+states. The square-root bound recorded on the
+[[adamczewski_2026_erdos126/main_theorem|Adamczewski 2026 result page]]
+corresponds to $n(k)=O(k^2)$, which does not reach the conjectured order.

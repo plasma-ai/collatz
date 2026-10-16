@@ -1,14 +1,21 @@
 ---
 name: stewart_1978_difference_sets_sets_integers
+title: "Stewart (1978): On difference sets of sets of integers"
 desc: |
-  Surveys the structure of ordinary, infinite and density difference sets of
-  integer sets of positive upper density.
+  Surveys the ordinary, infinite and density difference sets of integer sets
+  of positive upper density; its Theorem 7 builds sets of positive density
+  with no difference in a given lacunary sequence, through a real multiplier
+  keeping the sequence away from the integers. Context for the
+  lacunary-avoidance theorems of Peres–Schlag and Dubickas and for Mahler's
+  3/2 problem.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T17:21:06Z
 ---
 
-# stewart_1978_difference_sets_sets_integers
+# Stewart (1978): On difference sets of sets of integers
 
 [[_index|..]]
 
@@ -103,16 +110,6 @@ conjecture of p. 5-02, read clause by clause on the page images of the print;
 the survey's outlines for Theorems 7 and 8 were followed. The proofs are in the
 cited papers and were not checked. Nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0332/_index|#332]]: the
-problem's D(A) is the survey's infinite-difference set, which contains the
-density-difference set; for A of positive upper density epsilon,
-[[stewart_1978_difference_sets_sets_integers/theorem_2|Theorem 2]] (p. 5-02) gives at most 1/epsilon translates of the
-density-difference set, hence of D(A), covering the non-negative integers, so
-D(A) has bounded gaps (as the survey
-notes on p. 5-04), and display (2) gives it positive lower density. These are
-sufficient conditions under positive upper density, not the characterization
-the problem asks for.
-
 **Results.**
 
 - [[stewart_1978_difference_sets_sets_integers/theorem_1|Theorem 1]] (p. 5-02): for $\overline d(A)=\varepsilon>0$,
@@ -142,3 +139,29 @@ the problem asks for.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result.
+[[stewart_1978_difference_sets_sets_integers/theorem_7|Theorem 7]] builds, for
+a sequence $k_j$ whose $h$-step ratios are at least constants $c_i>2$, a set of
+positive density none of whose differences is a $k_j$: an independent set of
+the graph on the integers that joins two integers whose difference is some
+$k_j$, the graph whose chromatic number
+[[peres_schlag_2010_lacunary_sequences/_index|Peres–Schlag (2010)]] bound. The
+survey's outline runs through display (3), a real $\theta_i$ with
+$\|k_{jh+i}\theta_i\|$ bounded below for every $j$: the freely chosen
+separating multiplier that Peres–Schlag's Theorem 1.1 gives for every lacunary
+integer sequence and
+[[dubickas_2006_fractional_parts_lacunary/_index|Dubickas (2006)]] gives for
+real frequencies, both kept under lacunary avoidance on
+[[diophantine_rational_approximation|the rational-approximation shelf]].
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+asks for avoidance of the same kind along $x(3/2)^n$, a sequence that is not
+integral, so Theorem 7 does not apply to it. The theorem's hypotheses hold for
+the powers of 3 ($h=1$) and of 2 ($h=2$), but there a residue class already
+answers (the even numbers have no power of 3 as a difference, the multiples of
+3 no power of 2), so its content lies in general lacunary sequences. It
+chooses its multipliers freely and says nothing about the multiplier an integer
+Collatz origin prescribes or about Z-numbers. No claim or lead cites the
+source.

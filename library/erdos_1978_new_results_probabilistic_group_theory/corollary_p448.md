@@ -45,12 +45,3 @@ of the print. Nothing here is independently reviewed.
 group theory, Comment. Math. Helv. 53 (1978), no. 3, 448--457,
 doi:10.1007/BF02566090; the edition read is named on the
 [[erdos_1978_new_results_probabilistic_group_theory/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/group_theory/E0543/_index|Problem 543]]: in the
-  paper's model of independent choices with repetition, and for groups
-  satisfying Condition A, covering the group with probability tending to 1
-  needs $k-\log_2n\to\infty$. The problem asks for probability at least
-  $1/2$ with a random $k$-element subset, so the corollary concerns a
-  different threshold, and it gives no rate.

@@ -4,8 +4,8 @@ title: "Theorem 1.1: h(k) ≪ k^2/(log log 3k)^2 for Jacobsthal's function"
 desc: |
   The manuscript's claimed uniform bound for Jacobsthal's function over
   integers with at most k distinct prime factors, deduced from the survivor
-  count of Theorem 1.2 by an upper sieve; the displayed question of Problem
-  970 with an iterated-logarithm saving, unverified here.
+  count of Theorem 1.2 by an upper sieve; Jacobsthal's question h(k) ≪ k^2
+  with an iterated-logarithm saving, unverified here.
 created: 2026-10-06T23:57:54Z
 updated: 2026-10-08T01:29:58Z
 ---
@@ -102,25 +102,7 @@ External premises are taken at statement level; none was checked here.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0970/_index|Problem 970]]: the statement is
-  the problem's displayed question $h(k)\ll k^2$, claimed with the extra
-  factor $(\log\log 3k)^{-2}$, for the same function (the page's maximum of
-  $j(n)$ over $\omega(n)\le k$). The order of magnitude, to which the label
-  attaches, stays open between $k(\log k)^2\log_3k/\log_2k$ and this bound.
-  The claim is unverified here; the page's status rests on its acceptance
-  evidence.
-- [[../wiki/problems/integer_sequences/E0687/_index|Problem 687]]: context.
-  The manuscript bounds $h(k)$, which relates to the problem's $Y(x)$
-  through $Y(x)=j(P(x))-1$ (Ford, Green, Konyagin, Maynard and Tao), where
-  $P(x)$ is the product of the primes up to $x$. The manuscript does not
-  state a bound for $Y$ or name this problem; the page's status rests on its
-  acceptance evidence.
-- [[../wiki/problems/integer_sequences/E0929/_index|Problem 929]]: context.
-  The problem's $S(k)$ is tied to the same covering quantity $Y(x)$; the
-  manuscript does not name this problem, and the page's status rests on its
-  acceptance evidence.
-- [[integer_sequences/iwaniec_1978_problem_jacobsthal/corollary|Iwaniec's Corollary]]:
-  the bound $C(r)\ll r^2\log^2r$, that is $h(k)\ll(k\log k)^2$, that the
-  manuscript names as the previous best uniform estimate and claims to
-  improve; the claim is unverified here, and it stays the best bound from a
-  refereed source held here.
+Weak context for residue-class sieve and density arguments in
+[[../wiki/theory/g2_divergence/_index|the divergence area]]; the
+[[openai_2026_quadratic_bound_jacobsthal_function/_index|source card]] states
+the fit. No claim consumes it.

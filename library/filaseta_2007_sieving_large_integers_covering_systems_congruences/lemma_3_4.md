@@ -67,11 +67,6 @@ and Lemmas 3.1–3.3.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]]: the
-  source card proposes the smooth-rough decomposition as a way to treat the
-  finite quotient sieves of that problem; no such application is recorded,
-  and the lemma needs the window and multiplicity hypotheses above.
-
 Within the paper it drives
 [[filaseta_2007_sieving_large_integers_covering_systems_congruences/theorem_2|Theorem 2]],
 [[filaseta_2007_sieving_large_integers_covering_systems_congruences/theorem_3|Theorem 3]]

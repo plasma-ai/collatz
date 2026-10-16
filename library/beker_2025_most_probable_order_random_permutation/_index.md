@@ -1,15 +1,19 @@
 ---
 name: beker_2025_most_probable_order_random_permutation
+title: "Beker (2025): The most probable order of a random permutation"
 desc: |
   Shows the largest probability that a random permutation of n letters has a
   given order is asymptotic to 1/n, and identifies that order exactly for all
-  large n.
+  large n; a random baseline for the orders and cycle structures of
+  permutations the corpus studies, such as the conjugacy map mod 2^n.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T18:25:18Z
 ---
 
-# beker_2025_most_probable_order_random_permutation
+# Beker (2025): The most probable order of a random permutation
 
 [[_index|..]]
 
@@ -53,13 +57,6 @@ Erdos and Turan (Acta Math. Acad. Sci. Hungar. 19 (1968), p. 414).
 
 Source: <https://arxiv.org/abs/2510.11698v1>.
 
-**Bears on.** [[../wiki/problems/group_theory/E1161/_index|#1161]]: the
-problem's count of permutations of order k is n! p_n(k), so Theorem 1.2 shows
-that for all sufficiently large n, with no explicit threshold, the count is
-largest exactly at k = n - max K_n, and Theorem 1.1 gives the largest count as
-(1+o(1))(n-1)!; by Remark 1.3 some small n behave otherwise. The paper does
-not cite the problem by number.
-
 **Results.** Labels and pages are those of v1.
 
 - [[beker_2025_most_probable_order_random_permutation/theorem_1_1|Theorem 1.1]]
@@ -71,3 +68,21 @@ not cite the problem by number.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The corpus studies particular
+permutations through their cycles: the permutations Phi_n of Z/2^n induced
+by the 3x+1 conjugacy map, whose cycle-structure results (order 2^{n-4} for
+n >= 6, 1-cycle counts) the
+[[bernstein_lagarias_1996_conjugacy_map/_index|Bernstein–Lagarias card]]
+records without consuming them, and
+[[../wiki/problems/collatz/collatz_1932_permutation/_index|Collatz's 1932 permutation]]
+of Z, whose cycle through 8 is not known to be finite. This paper describes
+the order of a uniform random permutation of n letters: for large n its most
+likely value is n - max K_n, taken with probability asymptotic to 1/n
+(Theorems 1.1 and 1.2), a baseline against which the order of a structured
+permutation such as Phi_n can be set. It says nothing about any particular
+permutation, nor about permutations of an infinite set such as Collatz's,
+whose question is whether its cycles are finite. No claim or lead cites the
+source.

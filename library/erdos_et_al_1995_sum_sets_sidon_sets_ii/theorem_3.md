@@ -75,12 +75,3 @@ $\sum_i|\mathcal A_i|^2\ge|\mathcal A|^2/T$ (Eq. (5.10)), gives the bound.
 
 None outside the paper. The sharpness of the quadratic order is
 [[erdos_et_al_1995_sum_sets_sidon_sets_ii/theorem_4|Theorem 4]].
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0864/_index|Problem 864]]: background
-  only. Theorem 3 needs a uniform bound $g$ on representation counts; a set
-  of Problem 864 lies in $B_2[g]$ only with $g$ the number of representations
-  of its one repeated sum, which may grow with the set, and then the theorem
-  gives no bound of the order that problem asks about. The problem page does
-  not cite this paper.

@@ -68,5 +68,4 @@ distinct explanation of the specialization; it is not a second
 proof of the external max-flow theorem.
 
 **Bears on.** Comparing single-family quota tests with the stronger
-two-family system without duplicating their network proofs. No Erdős
-problem: the paper states no relation to a numbered Erdős problem.
+two-family system without duplicating their network proofs.

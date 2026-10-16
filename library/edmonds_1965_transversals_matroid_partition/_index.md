@@ -1,14 +1,20 @@
 ---
 name: edmonds_1965_transversals_matroid_partition
-title: "Transversals and matroid partition"
-desc: >
-  Compiles both finite transversal and matroid-partition routes, all prescribed variants, and the relative matching representation.
+title: "Edmonds–Fulkerson (1965): Transversals and matroid partition"
+desc: |
+  Finite matroids M_1, ..., M_k partition E into independent parts exactly
+  when |A| ≤ sum r_i(A) for every A ⊆ E, with prescribed-size, packing and
+  seeded variants; an indexed family splits into k transversal-admitting
+  parts exactly when |J| ≤ k u(J). Background for the Hall-type step behind
+  the Tarski alternative on L526's amenability lead.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-05T15:38:31Z
-updated: 2026-10-07T20:23:37Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# Transversals and matroid partition
+# Edmonds–Fulkerson (1965): Transversals and matroid partition
 
 [[_index|..]]
 
@@ -37,6 +43,8 @@ updated: 2026-10-07T20:23:37Z
 [[edmonds_1965_transversals_matroid_partition/series_characterization|series_characterization]]: Proves the equivalence between the source’s base condition and its circuit condition.
 
 [[edmonds_1965_transversals_matroid_partition/series_extension|series_extension]]: Supplies the local matroid proof omitted by the source, with explicit independent sets, bases and circuits.
+
+[[edmonds_1965_transversals_matroid_partition/source_record.json|source_record.json]]: ...
 
 [[edmonds_1965_transversals_matroid_partition/theorem_1a|theorem_1a]]: Deduces the exact-size covering criterion, allowing the necessary overlap after extension.
 
@@ -129,11 +137,10 @@ are recorded as explicit deductions.
 The final
 [[edmonds_1965_transversals_matroid_partition/matching_transversal|matching-to-transversal theorem]]
 is a complete **relative** proof. It uses the precise
-[[extremal_graph_theory/edmonds_1965_paths_trees_flowers/matching_decomposition|matching decomposition]] from the separate
-Edmonds (1965)
-*Paths, Trees and Flowers*, proved there from
-[[extremal_graph_theory/edmonds_1965_paths_trees_flowers/theorem_6_2|Theorem 6.2]]. That proof remains external to the
-present source unit and receives no same-paper proof credit here.
+matching decomposition from the separate Edmonds (1965)
+*Paths, Trees and Flowers*, proved there from Theorem 6.2.
+That proof remains external to the present source unit and
+receives no same-paper proof credit here.
 All local series, coloop and lifting steps are supplied,
 including the
 [[edmonds_1965_transversals_matroid_partition/series_extension|series-extension matroid verification]]
@@ -174,8 +181,6 @@ theorem to Horn's and Rado's vector-space cases and the
 [[rado_1949_axiomatic_treatment_rank_infinite_sets/_index|Rado 1949 independence framework]].
 Its finite transversal results are not substituted for Rado's
 separate independent-representative theorem.
-No direct numbered Erdős-problem implication or current-status
-claim is inferred from the word *transversal*.
 
 The [[edmonds_1965_transversals_matroid_partition/external_inputs|external-input page]] separates the
 remaining original proof boundaries and historical references.
@@ -185,3 +190,23 @@ current-best claim.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The
+[[edmonds_1965_transversals_matroid_partition/hall_partition|Hall replication theorem]]
+splits a finite indexed family into $k$ subfamilies with full transversals
+exactly when $|J|\le k\,u(J)$ for every subfamily $J$, a finite $k$-fold Hall
+condition. The
+[[ceccherini_grigorchuk_delaharpe_1999_amenability/_index|Ceccherini-Silberstein–Grigorchuk–de la Harpe card]]
+records that their Tarski alternative for pseudogroups (Theorem 7) is
+derived through a Hall–Rado theorem, their Theorem 35, which that card
+leaves unread; whether Theorem 35 rests on a finite partition theorem of
+this form was not checked here. The alternative is tier-0 context on
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/tight_groupoid_localization/_index|L526's tight-groupoid localization lead]],
+and
+[[../wiki/research/spine_potential/no_divergent_orbit_l529/leads/banach_tarski_mean_channel/_index|L529's Banach–Tarski mean channel]]
+is closed because the invariant means the alternative would forbid exist
+unconditionally. The paper is background for that amenability layer, not a
+consumed result: it proves only finite statements about matroids and
+transversals, and no lead uses it.

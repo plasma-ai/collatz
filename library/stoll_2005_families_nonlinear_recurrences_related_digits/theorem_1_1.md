@@ -66,9 +66,8 @@ Proposition 2 (p. 4), through the proof of Theorem 1.2.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0482/_index|Problem 482]]: for every
-  positive real $w$, hence for every $\sqrt m$ and every positive algebraic
-  number, one recurrence of the Graham--Pollak shape with multipliers $a$
-  and $2/a$ whose differences $u_{2n+1}-2u_{2n-1}$ are the binary digits of
-  $w$; at $w=\sqrt2$ it is the problem's own recurrence. It gives one
-  recurrence for each $w$, in base 2 only, and classifies nothing.
+Context only, as a digit-encoding integer-part recurrence beside
+[[mahler_1968_powers_three_halves/_index|Mahler's integer/fractional-part recurrence]];
+the
+[[stoll_2005_families_nonlinear_recurrences_related_digits/_index|source digest]]
+states the tie.

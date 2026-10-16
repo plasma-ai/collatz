@@ -67,8 +67,7 @@ preprint named on the
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: in a
-  finite group, a partition into more than one coset of pairwise different
-  sizes is a non-trivial coset partition without multiplicity, so Theorem A
-  says no such partition exists in a group whose order satisfies (1.1). It
-  says nothing about other orders.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context for its residue-class partitions of $\mathbb Z$, as the
+  [[ginosar_schnabel_2011_prime_factorization_conditions_multiplicities_coset_partitions_groups/_index|source card]]
+  explains; not consumed.

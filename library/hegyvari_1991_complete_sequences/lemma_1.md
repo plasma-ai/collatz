@@ -5,7 +5,7 @@ desc: |
   Hegyvári's sufficient condition for completeness of the floors of 2^n alpha
   and 2^n beta: if the integers from k to a_p are subset sums and some b_i
   lies strictly between a_{p-1} and a_p, more than k from each, then every
-  integer from k on is a subset sum; a tool for Problem 354, deciding no case
+  integer from k on is a subset sum; a tool for the Theorem, deciding no case
   by itself.
 created: 2026-10-08T14:30:02Z
 updated: 2026-10-08T14:30:02Z
@@ -69,10 +69,7 @@ recorded on p. 8.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0354/_index|Problem 354]]: the lemma
-  gives a sufficient condition for completeness of the base-$2$ sequences
-  of the first question, one finite check: an interval of subset sums
-  together with a term $b_i$ placed as in (1). The paper uses it to prove that completeness persists
-  under small changes of $\beta$ (pp. 8--9), for the
-  [[hegyvari_1991_complete_sequences/theorem|Theorem]]. It
-  does not by itself decide any pair $(\alpha,\beta)$.
+Context only for
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]],
+as the [[hegyvari_1991_complete_sequences/_index|source card]] explains;
+nothing here is consumed.

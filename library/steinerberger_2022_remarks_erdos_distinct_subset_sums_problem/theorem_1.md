@@ -59,8 +59,6 @@ are those of the arXiv v2 print; the edition read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0001/_index|Problem 1]]: the
-  inequality and its equality case are the analytic input to the paper's
-  [[steinerberger_2022_remarks_erdos_distinct_subset_sums_problem/corollary_2|Corollary 2]],
-  a lower bound on the largest element of a set with distinct subset sums;
-  on its own it bounds no element.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|The corner window's p-adic depth wall]]:
+  a possible test for separated subset sums, not a consumed result, as the
+  [[steinerberger_2022_remarks_erdos_distinct_subset_sums_problem/_index|source card]] says.

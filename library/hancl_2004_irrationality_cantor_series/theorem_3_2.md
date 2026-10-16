@@ -56,6 +56,3 @@ The proof of
 (p. 9) appeals to Theorem 3.2 in the case where the tails decrease at more
 than half the indices of a dyadic range, after showing that $a_n$ then
 grows fast.
-
-**Bears on.** No erdosproblems.com problem directly; a tool in the proof of
-Theorem 5.1.

@@ -115,5 +115,3 @@ signature.
 The exact ordered input maps and their signature checks are recorded in the
 template pages and the
 [[nielsen_2009_covering_system_smallest_modulus_40/construction_ledger|construction ledger]].
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

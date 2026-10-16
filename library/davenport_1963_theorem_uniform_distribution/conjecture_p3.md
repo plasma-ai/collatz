@@ -63,16 +63,10 @@ on p. 3. The edition read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0492/_index|Problem 492]]: with
-  $z_j=a_j$, the conjecture asserts the affirmative answer to the problem's
-  modified Statement (a real sequence tending to infinity with
-  $a_{i+1}/a_i\to1$): $f(\alpha n)<\lambda$ exactly when $\alpha n$ lies in
-  $[a_i,a_i+\lambda(a_{i+1}-a_i))$, and the paper's open intervals differ
-  from these only when some $\alpha n$ equals some $a_i$, which happens for
-  countably many $\alpha$; the paper takes the $z_j$ positive, and dropping
-  the finitely many $a_i\le0$ changes $f(\alpha n)$ for finitely many $n$
-  only (an authored remark). The paper proves the
-  conjecture only under its counting condition. Schmidt's
-  [[schmidt_1969_disproof_conjectures_diophantine_approximations/theorem_1|Theorem 1]]
-  (1969) constructs a sequence for which the conclusion fails for almost
-  every $\alpha>0$; this paper says nothing about that.
+Context for
+[[../wiki/theory/wall/strips/L320_pinch_width_classification/_index|L320]], as
+the [[davenport_1963_theorem_uniform_distribution/_index|source card]]
+explains; not consumed. Schmidt's
+[[schmidt_1969_disproof_conjectures_diophantine_approximations/theorem_1|Theorem 1]]
+(1969) constructs a sequence for which the conclusion fails for almost
+every $\alpha>0$; this paper says nothing about that.

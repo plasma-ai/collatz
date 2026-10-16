@@ -70,8 +70,11 @@ independently reviewed.
 
 ## Bears on
 
-No problem directly. The proposition is the tool behind
+The proposition is the tool behind
 [[alon_1988_sums_subsets_set_integers/theorem_1_2|Theorem 1.2]]
-(Problem 771) and
-[[alon_1988_sums_subsets_set_integers/proposition_1_1|Proposition 1.1]]
-(Problem 587).
+and
+[[alon_1988_sums_subsets_set_integers/proposition_1_1|Proposition 1.1]].
+Outside the paper it is context for
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|the corner window's p-adic depth wall]],
+a possible technique for subset-sum covering beyond its Theorem 7, as the
+[[alon_1988_sums_subsets_set_integers/_index|source card]] says.

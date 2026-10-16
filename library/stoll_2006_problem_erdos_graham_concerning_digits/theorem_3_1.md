@@ -6,8 +6,7 @@ desc: |
   g at least 2 and every integer triple (m, l, k) in six explicitly described
   cones with (g-1) dividing (k-1)l, the recurrence u_1 = m, u_{n+1} = floor(a
   (u_n + eps)) on odd steps and floor(b(u_n + l/(g-1))) on even steps has
-  second differences u_{2n+1} - g u_{2n-1} equal to the base-g digits of w;
-  the family behind erdosproblems.com's SOLVED label for Problem 482.
+  second differences u_{2n+1} - g u_{2n-1} equal to the base-g digits of w.
 created: 2026-09-18T15:55:00Z
 updated: 2026-10-07T20:53:40Z
 ---
@@ -90,12 +89,3 @@ integer. Not reconstructed here.
 ## Dependencies
 
 Proposition 4.1 (p. 95); otherwise self-contained.
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E0482/_index|Problem 482]]: the "similar results for
-  $\sqrt m$ and other algebraic numbers" exist for every positive real $w$
-  and every base, in infinitely many parameter choices; the theorem
-  constructs recurrences and does not classify all recurrences with the
-  digit property, which is the sense in which erdosproblems.com calls the
-  problem open-ended.

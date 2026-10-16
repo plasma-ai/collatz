@@ -43,5 +43,3 @@ proves constancy. If that fiber has $h_r$ surviving residues, their total
 mass is $h_r\mu_i(r)/h_r=\mu_i(r)$. Summing over the disjoint good
 fibers gives the displayed identity. Thus unequal surviving cardinalities
 do not change the relative incoming masses of the good fibers.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

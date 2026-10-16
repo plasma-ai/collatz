@@ -56,8 +56,8 @@ clause by clause, and the Appendix A tables were not checked.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]: the
-  Sierpiński property of every number the proof produces comes from the
-  finite covering set of (28), so the theorem supplies no Sierpiński number
-  without a finite covering set and neither proves nor disproves the
-  problem.
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|L527's pair-rigidity saturation route]]:
+  context only; the covering criterion is a printed specimen of the
+  covering-congruence lane that the route's literature pass swept, as the
+  [[banks_et_al_2014_sierpinski_carmichael_numbers/_index|source card]]
+  explains.

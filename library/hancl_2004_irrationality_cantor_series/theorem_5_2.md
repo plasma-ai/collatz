@@ -71,5 +71,3 @@ so $S=1$.
 Theorem 5.2 shows that $\sum_{n\ge1}(p_n/n!)^k$ is irrational for every
 integer $k\ge1$. This series differs from $\sum p_n^k/n!$, the series of
 Erdős's 1958 claim.
-
-**Bears on.** No erdosproblems.com problem directly.

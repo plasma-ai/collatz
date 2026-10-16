@@ -32,12 +32,11 @@ combines this with [[pasten_2026_improvement_largest_prime_factor_n_squared_plus
 $P_n\log_2P_n$ inequality. This page records the stated dependency and
 locator, not an independent verification of each estimate.
 
-**Non-transfer to E976.** This is an iterated-log pointwise lower bound for
-$n^2+1$. It is not a cumulative-product or all-polynomial result and changes
-neither power target in [[../wiki/problems/arithmetic_functions/E0976/_index|Problem 976]].
-
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0976/_index|#976]] (pointwise
-quadratic non-transfer context only).
+**Bears on.** Context only for the cycle question's
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider/_index|abc_strip_collapse_rider lead]],
+as the
+[[pasten_2026_improvement_largest_prime_factor_n_squared_plus_one/_index|source card]]
+explains; no claim consumes it.
 
 **Living verification.** Needs review. The arXiv v1 PDF named above was
 read on physical pp. 1--2. The source comparison covers the definitions,

@@ -160,5 +160,6 @@ contributes only $o(\log x)$, and the stronger BFV combinatorial conjecture
 is unnecessary. These relative proof statements do not assert a new
 kernel check of a linked formalization.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]] and
-[[../wiki/problems/covering_systems/E1190/_index|Problem 1190]].
+**Bears on.** [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+context only, on disjoint residue-class families; the source card states
+the tie.

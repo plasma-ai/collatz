@@ -1,14 +1,20 @@
 ---
 name: georgiev_2025_mathematical_exploration_discovery_at_scale
+title: "Georgiev et al. (2025): Mathematical exploration and discovery at scale"
 desc: |
-  Applies the AlphaEvolve evolutionary coding agent to 67 open problems,
-  matching known records and improving several bounds.
+  Runs AlphaEvolve, an LLM-guided evolutionary coding agent scored by
+  automated evaluators, on 67 problems in analysis, combinatorics, geometry
+  and number theory, matching most known constructions and improving several.
+  None concerns Collatz; a possible technique for searching checkable
+  monovariant certificates and for the computation shelf.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# georgiev_2025_mathematical_exploration_discovery_at_scale
+# Georgiev et al. (2025): Mathematical exploration and discovery at scale
 
 [[_index|..]]
 
@@ -33,24 +39,18 @@ and pipelining the search with Deep Think and AlphaProof for proofs. Problem 6.5
 is the constant governing Erdős's minimum overlap problem, where the known
 bounds 0.379005 (White, convex programming) and 0.3809268534330870 (Haugland,
 step function) are recorded and AlphaEvolve improves the upper bound slightly to
-0.380924, which is the paper's bearing on problem 36. Problem 6.30 is the
-arithmetic Kakeya conjecture on entropy of projections, where the search
-improved the lower bound for four slopes to 1.668 for the constant with slopes
-{0,1,2,infinity} against -1 and only marginally for three slopes; the joint
-distributions produced resembled discrete Gaussians and inspired an asymptotic
-for the three-slope constant at a rational slope other than 0, 1 and infinity,
-by which the constant approaches 2 at rate 1/log of the slope height; the
-authors state that they established it rigorously and defer the proof to
-forthcoming work of the third author. That
-arithmetic-projection circle of ideas is the route to problem 1097 on the number
-of common differences of three-term progressions. The methodology is
+0.380924. Problem 6.30 is the arithmetic Kakeya conjecture on entropy of
+projections, where the search improved the lower bound for four slopes to 1.668
+for the constant with slopes {0,1,2,infinity} against -1 and only marginally for
+three slopes; the joint distributions produced resembled discrete Gaussians and
+inspired an asymptotic for the three-slope constant at a rational slope other
+than 0, 1 and infinity, by which the constant approaches 2 at rate 1/log of the
+slope height; the authors state that they established it rigorously and defer
+the proof to forthcoming work of the third author. The methodology is
 evolutionary search over whole code files with automated evaluation, with a
 reported average setup time of at most a few hours per problem (p. 2).
 
 Source: <https://arxiv.org/abs/2511.02864v3>.
-
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0036/_index|#36]],
-[[../wiki/problems/additive_combinatorics/E1097/_index|#1097]]
 
 **Results.**
 
@@ -94,9 +94,7 @@ scope: the reported bounds $C_{6.2}\leq1.5032$ and $C_{6.3}\geq0.961$ occur in
 Problems 6.2 and 6.3, respectively (pp. 14–15). The paper states the limits of
 numerical evaluation and the need for robust verifiers in §4 (p. 7).
 
-## Relation to E36
-
-This source bears on [[../wiki/problems/additive_combinatorics/E0036/_index|Problem 36]].
+## Relation to the minimum overlap problem
 
 Let $A\sqcup B=\{1,\ldots,2n\}$ with $|A|=|B|=n$, and set
 $M_n=\min_{A,B}\max_d|\{(a,b)\in A\times B:a-b=d\}|$. Represent each integer $j$
@@ -108,11 +106,35 @@ is piecewise linear in the shift, so its supremum occurs at a shift $k/n$. Thus
 with $M(A,B)/n$ on these partition indicators; in particular,
 $C_{6.5}\leq M_n/n$ for every $n$.
 
-The reported step function could supply an asymptotic upper bound for E36 after
-its values are made available, verified, and transferred to balanced integer
-partitions with controlled rounding error. Problem 6.5 (p. 16) does not provide
-that construction or transfer, and it does not determine the limiting minimum
-overlap or prove that the limit exists. Its reported $0.380924$ bound is also
-weaker than the $0.380876$ upper bound reported by a later 600-piece step
-function on the
-[[additive_combinatorics/yuksekgonul_2026_learning_discover_test_time/_index|Yuksekgonul et al. 2026 card]].
+The reported step function could supply an asymptotic upper bound for $M_n/n$
+after its values are made available, verified, and transferred to balanced
+integer partitions with controlled rounding error. Problem 6.5 (p. 16) does not
+provide that construction or transfer, and it does not determine the limiting
+minimum overlap or prove that the limit exists. Its reported $0.380924$ bound is
+also weaker than the $0.380876$ upper bound reported by a later 600-piece step
+function in M. Yuksekgonul et al., *Learning to Discover at Test Time*
+(arXiv:2601.16175, 2026).
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result; none of the
+paper's 67 problems concerns the Collatz map. In search mode AlphaEvolve
+scores each candidate program by the best construction it finds within a
+fixed time budget (§1.3, p. 3), so it needs only an automated evaluator, and
+the corpus's monovariant certificates come with exact checkers:
+[[../wiki/theory/spine_potential/_index|the certificate area]] reduces the
+conjecture to certificates such as the finite, exactly checkable
+residue-class window obligations of
+[[../wiki/theory/spine_potential/L26_schema_v1_reduction/_index|L26]], whose
+checker could serve as such an evaluator. The same area proves whole
+certificate families empty: by
+[[../wiki/theory/spine_potential/L27_schema_v1_impossibility/_index|L27]] no
+schema-v1 certificate exists, and its impossibility theorems closed the
+symbol-reading family, which no search can overturn; the paper itself states
+that numerical evaluation needs robust verifiers (§4, p. 7). On the
+[[collatz_computation|computation shelf]],
+[[yolcu_aaronson_heule_2021_automated_collatz/_index|Yolcu–Aaronson–Heule (2021)]]
+is an automated search of another kind, a SAT search for matrix
+interpretations proving termination of rewriting systems that encode the
+Collatz map. The paper establishes nothing about the Collatz map, and no
+claim or lead cites it.

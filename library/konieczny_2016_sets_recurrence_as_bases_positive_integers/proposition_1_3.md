@@ -74,11 +74,3 @@ integers, Acta Arith. 174 (2016), no. 4, 309--338,
 doi:10.4064/aa8125-4-2016; the edition read and its page numbers are named
 on the
 [[konieczny_2016_sets_recurrence_as_bases_positive_integers/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E1147/_index|Problem 1147]]: with
-  $\epsilon(n)=1/\log n$, which tends to $0$, the proposition says the
-  problem's set for $\alpha=\sqrt2$ is not a basis of order $2$. It is the
-  paper's negative answer to its
-  [[konieczny_2016_sets_recurrence_as_bases_positive_integers/question_1|Question 1]].

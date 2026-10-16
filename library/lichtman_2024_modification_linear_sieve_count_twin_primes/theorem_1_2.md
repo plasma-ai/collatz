@@ -76,4 +76,4 @@ Lemma 6.4.
 
 ## Bears on
 
-No Erdős problem directly; no page of the corpus cites this bound.
+No page of the corpus cites this bound.

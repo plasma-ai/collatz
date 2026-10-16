@@ -58,8 +58,5 @@ the proof for its structure only.
 
 ## Bears on
 
-No problem directly. It supplies the upper bound $k<C_2p^3$ in display (7) of
-the proof of
-[[brindza_1991_diophantine_problems_involving_powers_factorials/theorem_2|Theorem 2]],
-which bears on
-[[../wiki/problems/factorials_binomials/E0405/_index|Problem 405]].
+It supplies the upper bound $k<C_2p^3$ in display (7) of the proof of
+[[brindza_1991_diophantine_problems_involving_powers_factorials/theorem_2|Theorem 2]].

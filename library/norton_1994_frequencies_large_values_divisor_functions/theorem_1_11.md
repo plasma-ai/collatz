@@ -42,5 +42,5 @@ used in the covering application are derived on
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]] through primitive covering-number
-  estimates.
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/odd_frame_periodic_relaxation/_index|The odd-frame periodic relaxation lead on L527]],
+at two removes through primitive covering-number estimates, as context only.

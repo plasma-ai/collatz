@@ -74,8 +74,6 @@ as the unresolved reference "[?]"), both cited without proof.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E1049/_index|Problem 1049]]: with
-  $a_n=1$ the theorem gives irrationality of $\sum\tau(n)t^{-n}$ for every
-  integer $t>1$, the integer case already credited to Erdős. The new case,
-  $a_n=(-1)^n$, is the value at a negative integer base, outside the
-  problem's range $t>1$. Nothing here concerns non-integer rational $t$.
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|The Tschakaloff ramp lead on L527]]:
+  context for its irrationality question, not a consumed result, as the
+  source card says.

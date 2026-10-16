@@ -70,4 +70,5 @@ None outside the paper.
 
 ## Bears on
 
-No problem page of this corpus.
+Context only, through the source card's tie to
+[[akiyama_frougny_sakarovitch_2008/_index|Akiyama–Frougny–Sakarovitch (2008)]].

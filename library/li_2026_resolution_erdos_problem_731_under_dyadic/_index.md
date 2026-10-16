@@ -1,14 +1,20 @@
 ---
 name: li_2026_resolution_erdos_problem_731_under_dyadic
+title: "Li (2026): A Resolution of Erdős Problem 731 under Dyadic Regularity"
 desc: |
-  Pins down the density-tight scale for the least non-divisor of the central
-  binomial coefficient and rules out any dyadically regular equivalent.
+  Pins down the density-tight scale of the least non-divisor A(n) of the
+  central binomial coefficient and rules out any dyadically regular f with
+  A(n)/f(n) -> 1, through Kummer's carry-free digit events and a variance
+  bound for them over a moving family of prime bases. A possible multi-base
+  digit technique beside the Kummer carry ledger of L541.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T17:47:53Z
 ---
 
-# li_2026_resolution_erdos_problem_731_under_dyadic
+# Li (2026): A Resolution of Erdős Problem 731 under Dyadic Regularity
 
 [[_index|..]]
 
@@ -70,22 +76,9 @@ the different prime bases it proves a variance estimate for smoothed
 carry-free counts over a moving family of bases (Theorem 5.2, pp. 13--14),
 built on an additive large sieve. The paper discloses extensive assistance
 from large language models (p. 2). A Lean 4 development in the author's
-repository, recorded on the
-[[../wiki/problems/factorials_binomials/E0731/claims/2026_06_27_li|claim page]],
-was not read for this card.
+repository was not read for this card.
 
 Source: <https://arxiv.org/abs/2606.29062v1>.
-
-**Bears on.** [[../wiki/problems/factorials_binomials/E0731/_index|#731]]:
-the problem's least m with m not dividing binomial(2n,n) is the paper's A(n);
-Corollary 1.7 determines log A(n) to within a density-tight error, and
-Theorem 1.10 shows that no dyadically regular f satisfies A(n)/f(n) -> 1 in
-natural density, which the paper presents as resolving the problem when
-"reasonable" is read as dyadically regular (pp. 1, 23); it says nothing about
-f outside that class
-([[li_2026_resolution_erdos_problem_731_under_dyadic/theorem_1_10|theorem_1_10]],
-[[li_2026_resolution_erdos_problem_731_under_dyadic/corollary_1_7|corollary_1_7]],
-[[li_2026_resolution_erdos_problem_731_under_dyadic/theorem_1_3|theorem_1_3]]).
 
 **Results.** Page numbers are those of arXiv:2606.29062v1, whose PDF pages are
 numbered as printed.
@@ -118,3 +111,22 @@ the proofs of Theorems 1.3 and 5.2 for their structure only.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result.
+[[../wiki/theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]]
+counts the binary carries of the addition $2x+(x+1)=3x+1$ by Kummer's
+digit-sum formula and builds its per-step carry ledger from them; the paper
+uses Kummer's theorem the same way in base $p$, reducing the question whether
+a prime $p$ divides $\binom{2n}{n}$ to the carry-free event that every base-$p$
+digit of $n$ lies in the lower half.
+[[li_2026_resolution_erdos_problem_731_under_dyadic/theorem_5_2|Theorem 5.2]]
+then bounds the variance of smoothed counts of such events over a moving
+family of prime bases instead of assuming independence between the bases, a
+template for the joint behaviour of digits in several bases beside the
+library's two-base digit sources such as
+[[stewart_1980_two_bases/_index|Stewart (1980)]]. The paper treats the digits
+of $n$ in many large prime bases on a dyadic block; it says nothing about the
+base-2 and base-3 digits along a Collatz orbit, which the map couples, and no
+lead or claim consumes it.

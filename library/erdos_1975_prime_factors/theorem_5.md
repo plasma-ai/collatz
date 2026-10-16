@@ -65,6 +65,5 @@ The averaging remark, used without proof.
 ## Bears on
 
 No problem in the corpus asks for this bound. The paper does not apply it
-to the least non-divisor of
-[[../wiki/problems/factorials_binomials/E0731/_index|Problem 731]], which it
-treats in [[erdos_1975_prime_factors/inequality_8|(8)]].
+to the least integer not dividing $\binom{2n}{n}$, which it treats in
+[[erdos_1975_prime_factors/inequality_8|(8)]].

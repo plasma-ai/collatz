@@ -4,7 +4,7 @@ title: "Theorem 1: for each l < 4 and each k, a lemniscate set with k components
 desc: |
   For every l below 4 and every k there is a monic polynomial whose
   sublevel set has at least k components of diameter at least l; the
-  negative answer to Problem 511 and to Problems 8 and 9 of the 1958 paper.
+  negative answer to Problems 8 and 9 of the 1958 paper.
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-07T20:23:45Z
 ---
@@ -75,13 +75,3 @@ Within the paper: the approximation theorem of p. 97, which the paper
 cites to Fekete, Über den transfiniten Durchmesser ebener Punktmengen
 III, Math. Z. 37 (1933), 635--646 (the paper's [5]; not held), and the
 capacity of a segment. Nothing else.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E0511/_index|Problem 511]]: the negative answer to the
-  question whether $\{|f|<1\}$ has $O_c(1)$ components of diameter above
-  $c>1$ independently of the degree; for every $c<4$ the count is
-  unbounded. The erdosproblems.com status "disproved" rests on this theorem, and
-  the 2025 rediscovery
-  [[analysis/huang_2025_many_lemniscates_large_diameter/_index|Huang 2025]]
-  says the problem had been solved by the author.

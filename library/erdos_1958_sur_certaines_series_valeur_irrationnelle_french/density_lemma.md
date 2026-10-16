@@ -120,6 +120,3 @@ of interest. This page is part of the author-recorded reconstruction:
 (E1) is an unread external premise used at its stated strength, (E2) is
 proved in (c), and (E3) is a standard consequence of (E1) used as a
 statement. No independent review has been filed.
-
-**Bears on.** No erdosproblems.com problem directly; it is the input to the main
-theorem, which is context for [[../wiki/problems/irrationality/E0251/_index|#251]].

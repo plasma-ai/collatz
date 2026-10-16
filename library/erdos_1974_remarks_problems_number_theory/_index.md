@@ -1,14 +1,19 @@
 ---
 name: erdos_1974_remarks_problems_number_theory
+title: "Erdős (1974): Remarks on some problems in number theory"
 desc: |
-  Original collective and pairwise coprimality questions, with five complete
-  elementary or relative deductions and explicit corrections to the source.
+  Collective and pairwise coprimality thresholds for the numbers k^n - 1, with
+  five complete elementary or relative deductions and explicit corrections to
+  the source; each threshold is three exactly when 2^n - 1 and 3^n - 1 are
+  coprime. Context for that gcd in L337's cross-level divisor law.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# erdos_1974_remarks_problems_number_theory
+# Erdős (1974): Remarks on some problems in number theory
 
 [[_index|..]]
 
@@ -24,7 +29,7 @@ exactly when n+1 is prime, for n at least two.
 to odd integers; a quadratic-residue construction supplies the proof.
 
 [[erdos_1974_remarks_problems_number_theory/remark_p201|remark_p201]]: Erdős's 1974 definition of the count of totient values up to x, the reported
-Erdős–Hall and Hall bounds, and the two questions that became Problem 416.
+Erdős–Hall and Hall bounds, and the two questions the passage asks.
 
 [[erdos_1974_remarks_problems_number_theory/threshold_comparison|threshold_comparison]]: Relates h(n), H(n), and the fixed-base threshold H1(n), and identifies
 exactly the common condition for their value to be three.
@@ -56,9 +61,7 @@ is unstated.
 Part II defines the smallest base $h(n)$ through which the *collective* gcd
 of $2^n-1,3^n-1,\ldots,h(n)^n-1$ is one. It also defines $H(n)$ using the
 existence of one coprime pair and $H_1(n)$ using a coprime partner for
-$2^n-1$. All bases are at least two. These are the sources of
-[[../wiki/problems/integer_sequences/E0770/_index|#770]] and
-[[../wiki/problems/integer_sequences/E0820/_index|#820]].
+$2^n-1$. All bases are at least two.
 
 The following five pages supply complete deductions at their stated scopes:
 
@@ -74,8 +77,9 @@ The following five pages supply complete deductions at their stated scopes:
   $2^n-1$ and $3^n-1$.
 - [[erdos_1974_remarks_problems_number_theory/equation_3]] gives the full Fermat/product deduction of
   $H(n)>\exp(n^{c/(\log\log n)^2})$ infinitely often, relative to the exact
-  [[integer_sequences/prachar_1955_divisors_form_prime_minus_one/satz_2|Prachar theorem]].
-  The analytic proof of Prachar's theorem is an external dependency.
+  Prachar theorem (Satz 2 of K. Prachar, *Über die Anzahl der Teiler einer
+  natürlichen Zahl, welche die Form p−1 haben*, 1955). The analytic proof of
+  Prachar's theorem is an external dependency.
 
 These pages record three source corrections explicitly. The printed
 $h(n)\ge q_{k+1}$ is replaced by the valid $h(n)\ge P(n)$, the printed
@@ -105,8 +109,7 @@ Display (6) states that some absolute $c>0$ gives
 $H_1(n)<\exp(n^{1-c})$ for all sufficiently large $n$. Erdős says its proof
 uses Brun's method and **omits the proof**. This digest records a source
 statement, not a reconstructed sieve argument or a claim that it is the
-current best bound. Current literature and proof claims are reviewed on the
-problem pages separately.
+current best bound.
 
 ## Other parts of the source
 
@@ -127,31 +130,27 @@ Brauer on nonnegative integer representations. A refinement is reported as
 $c(n)<\alpha n^{n+1}$. Erdős conjectures $c(n)>n^n$ when $n+1$ is prime
 and records Hadwiger's lower bound, $c(2)=6$, and Meier's conjecture $c(3)=48$.
 Only the collective-gcd lemma has been completely extracted here; the full
-geometric and Brauer deductions remain to be compiled. See
-[[../wiki/problems/discrete_geometry/E0769/_index|#769]].
+geometric and Brauer deductions remain to be compiled.
 
 Part III discusses value sets of Euler's totient and the divisor-sum
-function, their intersections, and equal-divisor-sum pairs. It records the
-ratio question in [[../wiki/problems/arithmetic_functions/E0823/_index|#823]] and sketches
-a superlinear lower bound for the count of coprime pairs $a<b<x$ with
-$\sigma(a)=\sigma(b)$, related to
-[[../wiki/problems/arithmetic_functions/E0824/_index|#824]].
+function, their intersections, and equal-divisor-sum pairs. It records a
+ratio question and sketches a superlinear lower bound for the count of coprime
+pairs $a<b<x$ with $\sigma(a)=\sigma(b)$.
 The recorded proof pointers include squarefree constructions, typical
 estimates for $\nu(\sigma(n))$, and Hardy–Ramanujan estimates. These remain
 proof pointers.
 
-More specifically, the historical discussion cites Erdős–Hall estimates for
-the number of totient values up to $x$ and Hall's improvement;
-[[erdos_1974_remarks_problems_number_theory/remark_p201|remark_p201]]
-records that passage, the definition of the count, the two displayed bounds
-and the two questions of
-[[../wiki/problems/arithmetic_functions/E0416/_index|#416]]. Erdős says he
-cannot prove infinitely many solutions of $\sigma(n)=\phi(m)$; he can exclude
-infinitely many even integers from the values of $\sigma(n)-n$, but cannot
-do the same for $n-\phi(n)$. For every prescribed $\alpha>1$, he asks for
-$n_k/m_k\to\alpha$ with $\sigma(n_k)=\sigma(m_k)$ and calls the analogous
-totient question easy. These are statements of the 1974 discussion, not
-assertions about the current state of those questions.
+More specifically, the historical discussion cites Erdős–Hall estimates for the
+number of totient values up to $x$ and Hall's improvement;
+[[erdos_1974_remarks_problems_number_theory/remark_p201|remark_p201]] records
+that passage, the definition of the count, the two displayed bounds and the two
+questions it asks. Erdős says he cannot prove infinitely many solutions of
+$\sigma(n)=\phi(m)$; he can exclude infinitely many even integers from the
+values of $\sigma(n)-n$, but cannot do the same for $n-\phi(n)$. For every
+prescribed $\alpha>1$, he asks for $n_k/m_k\to\alpha$ with
+$\sigma(n_k)=\sigma(m_k)$ and calls the analogous totient question easy. These
+are statements of the 1974 discussion, not assertions about the current state of
+those questions.
 
 For the pair-counting function denoted $h(x)$ in Part III, which is different
 from Part II's collective threshold, the source sketches
@@ -161,17 +160,29 @@ $\nu(\sigma(n))=(1/2+o(1))(\log\log n)^2$, and Hardy–Ramanujan. It expresses
 the stronger belief $h(x)>x^{2-\epsilon}$. The underlying estimates,
 quantifiers and full deduction still require their own source-based review.
 
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0416/_index|#416]],
-[[../wiki/problems/discrete_geometry/E0769/_index|#769]],
-[[../wiki/problems/integer_sequences/E0770/_index|#770]],
-[[../wiki/problems/integer_sequences/E0820/_index|#820]],
-[[../wiki/problems/arithmetic_functions/E0823/_index|#823]],
-[[../wiki/problems/arithmetic_functions/E0824/_index|#824]]; and, through the
-separate *Problems* contribution that follows the article,
-[[../wiki/problems/integer_sequences/E0453/_index|#453]]: question 4.33.2 I of
-Erdős and Straus (printed p. 203), whether there are infinitely many primes
-$p_k$ with $p_k^2>p_{k+i}p_{k-i}$ for every $i<k$, which erdosproblems.com cites
-as [Er74b, p. 203].
+The separate *Problems* contribution that follows the article includes
+question 4.33.2 I of Erdős and Straus (printed p. 203): whether there are
+infinitely many primes $p_k$ with $p_k^2>p_{k+i}p_{k-i}$ for every $i<k$.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: context on the coprimality of $2^n-1$ and $3^n-1$.
+[[erdos_1974_remarks_problems_number_theory/threshold_comparison|The threshold
+comparison]] shows that $h(n)=3$, $H(n)=3$ and $H_1(n)=3$ are each equivalent
+to $\gcd(2^n-1,3^n-1)=1$, and Erdős conjectures infinitely many $n$ with
+$H(n)=h(n)=3$, that is, infinitely many $n$ with $2^n-1$ and $3^n-1$ coprime;
+the paper proves nothing toward it. The corpus meets this gcd in
+[[../wiki/theory/g0_cycles/L337_necklace_gcd_package/_index|L337]], whose
+cross-level divisor law says that $\gcd(D_i,D_j)$, for the cycle denominators
+$D=2^E-3^{|w|}$ at two levels of the standard-word ladder of $\log_23$, divides
+$\gcd(2^d-1,3^d-1)$ at their slope determinant $d$, and the library holds the
+subexponential upper bound $\gcd(a^n-1,b^n-1)<\exp(\epsilon n)$, for
+multiplicatively independent $a,b\ge2$ and all large $n$, of
+[[bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|Bugeaud–Corvaja–Zannier
+(2003)]]. At a determinant $d$ with $\gcd(2^d-1,3^d-1)=1$ the law makes the two
+denominators coprime, but the conjecture, even if true, names no particular
+exponent, so it decides nothing for the determinants the ladder produces. The
+source is context, not a consumed result. No lead consumes it.

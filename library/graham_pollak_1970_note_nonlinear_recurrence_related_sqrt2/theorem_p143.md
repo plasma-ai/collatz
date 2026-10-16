@@ -102,7 +102,10 @@ Conference on Information Sciences and Systems (the paper's [2], not held).
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0482/_index|Problem 482]]: the closed form behind the
-  identity of the problem's first paragraph, which is the case $m=1$;
-  Stoll's 2006 paper reports the concise form with $\tau$ on its p. 89
-  ([[stoll_2006_problem_erdos_graham_concerning_digits/fact_1|Fact 1]]).
+Context only, not a consumed result: the
+[[graham_pollak_1970_note_nonlinear_recurrence_related_sqrt2/_index|source digest]]
+ties the note's digit-generating recurrence to the digit words of the
+$(3/2)^n$ orbits in [[mahler_1968_powers_three_halves/_index|Mahler]] and
+[[stephan_2026_steering_word_complexity/_index|Stephan]].
+Stoll's 2006 paper reports the concise form with $\tau$ on its p. 89
+([[stoll_2006_problem_erdos_graham_concerning_digits/fact_1|Fact 1]]).

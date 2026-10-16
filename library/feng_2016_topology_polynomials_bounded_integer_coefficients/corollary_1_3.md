@@ -57,15 +57,14 @@ of the paper; Drobot's density criterion (the paper's [5], [6], not held).
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E1096/_index|Problem 1096]]: the
-  corollary concerns the lower limit $\ell_1(q)$, not the limit the problem
-  asks about. Applied at $q^2$ with the implication
-  $\ell_m(q^2)=0\Rightarrow L_m(q)=0$, it gives
-  [[feng_2016_topology_polynomials_bounded_integer_coefficients/theorem_1_4|Theorem 1.4]],
-  which bears on the problem. Problem 4 of Erdős, Joó and Komornik's 1990
-  paper
-  ([[erdos_1990_characterization_unique_expansions_related_problems/problem_4|problem_4]])
-  asks to characterize the $q\in(1,2)$ whose gaps tend to $0$; the
-  corollary with $m=1$ characterizes instead the $q$ with
-  $\ell_1(q)=0$, a necessary condition for the gaps to tend to $0$, and
-  does not decide that characterization.
+Context only, for the Pisot numbers as exceptional bases beside the held
+Bernoulli-convolution and fractional-parts sources and
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]];
+the
+[[feng_2016_topology_polynomials_bounded_integer_coefficients/_index|source digest]]
+states the tie. Problem 4 of Erdős, Joó and Komornik's 1990 paper
+([[erdos_1990_characterization_unique_expansions_related_problems/problem_4|problem_4]])
+asks to characterize the $q\in(1,2)$ whose gaps tend to $0$; the corollary
+with $m=1$ characterizes instead the $q$ with $\ell_1(q)=0$, a necessary
+condition for the gaps to tend to $0$, and does not decide that
+characterization.

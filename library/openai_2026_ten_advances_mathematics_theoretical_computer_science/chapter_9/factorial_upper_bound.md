@@ -17,9 +17,10 @@ $N$ such that every map $E(K_N)\to\{1,\ldots,k\}$ has a monochromatic
 triangle. Colors in the palette need not all be used. Finiteness and
 $R_1=3$ are justified below.
 
-Consuming
-[[ramsey_theory/fettes_kramer_radziszowski_2004_upper_bound_62/theorem_5_6|Fettes–Kramer–Radziszowski, Theorem 5.6]]
-as the external finite premise $R_4\leq62$, for every integer $k\geq4$,
+Consuming Theorem 5.6 of Fettes, Kramer and Radziszowski (2004), *An Upper
+Bound of 62 on the Classical Ramsey Number R(3,3,3,3)*, which the library does
+not hold, as the external finite premise $R_4\leq62$, for every integer
+$k\geq4$,
 
 $$
 R_k\leq
@@ -175,15 +176,10 @@ Printed pp. 49–59 / PDF pp. 9–19 of that journal paper were not viewed.
 
 The complete OpenAI page carrying equation (2) and its bibliography page,
 printed pp. 230 and 235 / PDF pp. 234 and 239, were visually inspected for this
-route. The Fettes–Kramer–Radziszowski digest records the finite source's exact
-artifact and page-reading limits. The argument above was checked by hand by its
-author; no mathematical program, evidence run or Lean check supports this
-filing.
+route. The argument above was checked by hand by its author; no mathematical
+program, evidence run or Lean check supports this filing.
 
-This separate upper route gives quantitative context for
-[[../wiki/problems/ramsey_theory/E0183/_index|Problem 183]]. It is not needed for the
-accepted lower-bound proof of the infinite root limit, whose standing is
-unchanged. It does not revalidate the report's current-record wording,
-establish historical priority, or cover its Shannon-capacity discussion.
-
-**Bears on.** [[../wiki/problems/ramsey_theory/E0183/_index|#183]].
+This separate upper route is not needed for the accepted lower-bound proof of
+the infinite root limit, whose standing is unchanged. It does not revalidate
+the report's current-record wording, establish historical priority, or cover
+its Shannon-capacity discussion.

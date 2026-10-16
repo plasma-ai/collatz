@@ -90,8 +90,7 @@ which produced the large part and reduced the small part.
 
 ## Bears on
 
-- [[../wiki/problems/discrete_geometry/E0508/_index|Problem 508]]: a
-  $529$-vertex witness, with a checkable certificate, to the lower bound
-  $\chi(\mathbb R^2)\ge5$ that
-  [[discrete_geometry/grey_2018_chromatic_number_plane_is_at_least/section_5_1|de Grey's graphs]]
-  first gave; it gives no new lower bound and no upper bound.
+The graph is a $529$-vertex witness, with a checkable certificate, to the
+lower bound $\chi(\mathbb R^2)\ge5$ that de Grey's graphs first gave
+(Aubrey D. N. J. de Grey, *The chromatic number of the plane is at least 5*,
+2018); it gives no new lower bound and no upper bound.

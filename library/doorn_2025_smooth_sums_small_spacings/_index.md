@@ -1,14 +1,19 @@
 ---
 name: doorn_2025_smooth_sums_small_spacings
+title: "Van Doorn–Everts (2025): Smooth sums with small spacings"
 desc: |
   Shows every positive integer is a sum of distinct 3-smooth numbers whose
-  largest term is less than six times the smallest.
+  largest term is less than six times the smallest, and that no ratio below 3
+  serves almost all integers; context for the cycle equation (G0), whose
+  numerator is a sum of distinct numbers 3^(k-i) 2^(q_i).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T18:03:01Z
 ---
 
-# doorn_2025_smooth_sums_small_spacings
+# Van Doorn–Everts (2025): Smooth sums with small spacings
 
 [[_index|..]]
 
@@ -58,14 +63,6 @@ Read status: claims checked for the Theorem (p. 2) and Lemma 1 (p. 3), read
 clause by clause on the print; the proof of the Theorem (pp. 2--7) read for
 its structure only. Nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/diophantine_problems/E0845/_index|#845]]:
-the problem asks, for a constant C, whether the sums of distinct numbers
-2^k 3^l with b_t <= C b_1 have density 0. The
-[[doorn_2025_smooth_sums_small_spacings/theorem|Theorem]]
-(p. 2) at p = 3 shows that every positive integer is such a sum with
-b_t < 6 b_1, and that for 1 < C < 3 almost all integers are not such sums
-with b_t < C b_1; it decides nothing for 3 <= C < 6.
-
 **Results.**
 
 - [[doorn_2025_smooth_sums_small_spacings/theorem|Theorem]]
@@ -81,3 +78,22 @@ with b_t < C b_1; it decides nothing for 3 <= C < 6.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The cycle equation of
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]],
+x_0 (2^n - 3^k) = rho_n with rho_n = sum_{i=1}^{k} 3^(k-i) 2^(q_i) and
+0 <= q_1 < ... < q_k <= n - 1, writes the numerator of every cycle as a sum
+of k distinct 3-smooth numbers, and the
+[[../wiki/theory/g0_cycles/_index|g0_cycles chapter]] builds its exclusion
+machinery on that equation. The
+[[doorn_2025_smooth_sums_small_spacings/theorem|Theorem]] at p = 3 says which
+integers are sums of distinct 3-smooth numbers within a fixed ratio of
+largest to smallest term: every positive integer within the ratio 6, and
+almost no integer within a ratio below 3. The cycle numerator is a more rigid
+sum: it has exactly one term for each power of 3 below 3^k, the powers of 2
+rising as those of 3 fall, and its ratio is not bounded (all odd steps first
+gives terms from 3^(k-1) down to 2^(k-1)). The paper's representations
+therefore do not apply to it, and the paper says nothing about the
+denominator 2^n - 3^k or about cycles. No claim or lead cites the source.

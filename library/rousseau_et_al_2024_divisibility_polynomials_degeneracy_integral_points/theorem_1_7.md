@@ -59,12 +59,3 @@ through Definition–Theorem 2.1 (p. 5) and the pullback formula (6.1).
 ## Depends on
 
 - [[rousseau_et_al_2024_divisibility_polynomials_degeneracy_integral_points/theorem_1_6|Theorem 1.6]].
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: no
-  application. The hypotheses need a cyclic family of at least $3n$ linear
-  forms in general position satisfying exact ideal identities, and the
-  conclusion is containment in an unspecified Zariski closed set, which says
-  nothing about a prime factor above a moving threshold. The source card's
-  Relation to E699 section records the comparison.

@@ -1,33 +1,34 @@
 ---
 name: erdos_1976_problems_results_combinatorial_number_theory_ii
+title: "Erdős (1976): Problems and results on combinatorial number theory II"
 desc: |
   Problem survey from Erdős's 1974 Bombay lecture stating Cohen's question on
   monochromatic progressions of difference d and length F(d) under a two-class
   split of the integers, with Erdős's bound F(d) < cd and the announced
-  Petruska–Szemerédi improvement, and the question whether a two-class split
-  always has an infinite sequence with all multilinear expressions in one
-  class, beside progression-free sets, covering systems, Sidon and primitive
-  sequences.
+  Petruska–Szemerédi improvement, and the multilinear-expression question,
+  beside covering systems, integers not of the form 2^k + p, Sidon and
+  primitive sequences. Context one step removed, near Tao's discrepancy
+  theorem and residue-class covering questions.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-19T01:00:00Z
-updated: 2026-10-08T14:56:45Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# erdos_1976_problems_results_combinatorial_number_theory_ii
+# Erdős (1976): Problems and results on combinatorial number theory II
 
 [[_index|..]]
 
 [[erdos_1976_problems_results_combinatorial_number_theory_ii/problem_p289|problem_p289]]: Erdős's 1976 statement of Cohen's question, a function F(d) such that every
 two-class split of the integers has, for infinitely many d, a progression of
 difference d and length F(d) in one class, with his bound F(d) < cd and the
-announced Petruska–Szemerédi bound F(d) < cd^{1/2}; the question of Problem
-187.
+announced Petruska–Szemerédi bound F(d) < cd^{1/2}.
 
 [[erdos_1976_problems_results_combinatorial_number_theory_ii/problem_p290|problem_p290]]: Erdős's 1976 question whether every two-class split of the integers (or
 reals) has an infinite sequence all of whose multilinear expressions lie in
 one class, his much weaker conjecture for r integers with their pairwise sums
-and products, and Graham's computer result for x, y, x+y, xy up to 252; the
-questions behind Problems 1198 and 172.
+and products, and Graham's computer result for x, y, x+y, xy up to 252.
 
 ***
 
@@ -130,39 +131,29 @@ Only the Cohen passage and the multilinear passage were checked clause by
 clause; the section list was compared with the page images. Nothing here is
 independently reviewed.
 
-**Bears on.** [[../wiki/problems/ramsey_theory/E0187/_index|#187]]: the Cohen passage
-(printed pp. 289--290) is the paper Beck cites for Cohen's question, stated
-with the "for infinitely many values of $d$" quantifier and the note that
-the 1973 survey's statement (p. 121) is incorrect; it records Erdős's
-$F(d)<cd$, the announced Petruska--Szemerédi $F(d)<cd^{1/2}$ with an expected
-$O(d^\varepsilon)$, and that no explicit lower bound beyond
-$F(d)\to\infty$ was known
-([[erdos_1976_problems_results_combinatorial_number_theory_ii/problem_p289|problem_p289]]).
-
-[[../wiki/problems/ramsey_theory/E1198/_index|#1198]]: the p. 290 question,
-whether every two-class split of the integers (or reals) has an infinite
-sequence $x_1<x_2<\cdots$ all of whose multilinear expressions lie in one
-class, is the two-class question of this problem; the 1976 wording does not
-say whether the single terms $x_i$ count, which the problem excludes. Posed,
-with no result recorded; Hindman's 1980 paper names this survey as the
-question's source
-([[erdos_1976_problems_results_combinatorial_number_theory_ii/problem_p290|problem_p290]]).
-
-[[../wiki/problems/ramsey_theory/E0172/_index|#172]]: the p. 290 "much
-weaker conjecture", $r$ integers with all $r^2$ numbers
-$x_i,x_i+x_j,x_ix_j$ ($1\le i<j\le r$) in one class, weakens the
-two-class case of this problem's finite question to pairwise sums and
-products, and Graham's reported computation (every two-class split of
-$1,\ldots,252$ has $x,y,x+y,xy$ in one class, failing for $251$) is its case
-$r=2$, also this problem's case of two elements and two classes; no proof
-is given
-([[erdos_1976_problems_results_combinatorial_number_theory_ii/problem_p290|problem_p290]]).
-
-[[../wiki/problems/ramsey_theory/E0532/_index|#532]]: the p. 290 passage
-reports Hindman's theorem (the Graham--Rothschild conjecture), the
-question of this problem in the print's form for two classes of the
-integers, and Baumgartner's simpler proof, without proof
-([[erdos_1976_problems_results_combinatorial_number_theory_ii/problem_p290|problem_p290]]).
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context one step removed, not a consumed result; only the two
+Section 2 passages were read clause by clause. Cohen's question asks how long
+a monochromatic progression of difference $d$ must be, for infinitely many
+$d$, in every two-class split of the integers. It sits near
+[[tao_2016_erdos_discrepancy/_index|Tao's discrepancy theorem]], whose card
+reads two-colorings of time indices, Collatz parity words among them, against
+sums along homogeneous progressions. Like Tao's theorem, the question asks
+what every coloring must contain, so an answer would apply to an orbit's
+parity word only as it applies to any other word; the reported upper bounds
+$F(d)<cd$ and $F(d)<cd^{1/2}$ limit how much that can be. Section 3, compared
+only through its section list, surveys covering systems and exact covering
+systems (Mirsky--Newman, the Herzog--Schönheim question), integers not of the
+form $2^k+p$, and Cohen--Selfridge on sums and differences of two prime
+powers.
+These are pointers into the literature on residue-class covers, which the
+[[../wiki/research/spine_potential/schema_v2_reduction_l38/doors/firing_wall/_index|firing-wall door]]
+names among the new arithmetic not yet excluded ("exact-covering systems over
+symbol space"), and on representations by powers of 2 and prime powers, near
+the exponential Diophantine equations in 2 and 3 of
+[[../wiki/theory/g0_cycles/_index|the cycle area]]. The card records no
+statement from Section 3, and no claim or lead cites the survey.

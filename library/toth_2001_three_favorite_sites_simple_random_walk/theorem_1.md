@@ -47,7 +47,7 @@ the proof shows $\mathbb E\,f(3)=\infty$, and the author conjectures
 $f(3)<\infty$ almost surely.
 
 The local time (1.3) counts visits at times $0<s\le t$, so the time-zero
-visit to the origin is not counted; the problem page counts $0\le k\le n$.
+visit to the origin is not counted.
 
 ## Proof, as a pointer
 
@@ -61,7 +61,7 @@ from it; section 5 proves Proposition 1 from Lemmas 1--4, and section 6
 proves the Side-lemmas 1--4 used along the way. The proof was not checked
 here.
 
-**Bears on.** [[../wiki/problems/analysis/E1165/_index|#1165]], as the one-dimensional
-result behind the erdosproblems.com attribution of the $r\ge4$ bound to Tóth; it
-says nothing about the planar walk, whose bound is
-[[analysis/hao_2024_favorite_sites_simple_random_walk_two/theorem_1_1|Hao, Li, Okada and Zheng, Theorem 1.1]].
+**Bears on.** [[collatz_stochastic_models|The stochastic-models shelf]],
+context only, as the
+[[toth_2001_three_favorite_sites_simple_random_walk/_index|source card]]
+explains.

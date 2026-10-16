@@ -1,14 +1,20 @@
 ---
 name: erdos_1994_sum_sets_sidon_sets_i
+title: "Erdős–Sárközy–Sós (1994): On sum sets of Sidon sets, I"
 desc: |
-  Shows the sum set of a Sidon set is highly fragmented, with many blocks and
-  large gaps, and poses nine unsolved problems on Sidon sets.
+  The sumset of a finite Sidon set A has more than c_1|A|^2 elements without
+  a predecessor at each distance d, and a gap above c_4 log|A|; constructions
+  bound its gaps from above, and nine problems are posed. Context for the
+  spacing survey of the L526 corner-window door, whose demand is a gap at a
+  specified element of a spectrum of weighted subset sums of {2^a 3^b}.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T15:50:52Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# erdos_1994_sum_sets_sidon_sets_i
+# Erdős–Sárközy–Sós (1994): On sum sets of Sidon sets, I
 
 [[_index|..]]
 
@@ -18,11 +24,11 @@ and records that the proof method of Theorem 2 does not adapt to it.
 
 [[erdos_1994_sum_sets_sidon_sets_i/problem_7|problem_7]]: The paper's Problem 7 asks whether some Sidon set A in {1,...,n} with
 |A| ≪ n^{1/3} is maximal, so that no b in {1,...,n} outside A can be
-added keeping the Sidon property; it is the question of Problem 156.
+added keeping the Sidon property.
 
 [[erdos_1994_sum_sets_sidon_sets_i/problem_9|problem_9]]: The paper's Problem 9 defines B_2[g] sets, proposes extending its results to
-them, and asks whether every infinite B_2[2] set has liminf A(n)n^{-1/2} =
-0, the question of Problem 158.
+them, and asks whether every infinite B_2[2] set has
+liminf A(n)n^{-1/2} = 0.
 
 [[erdos_1994_sum_sets_sidon_sets_i/theorem_1|theorem_1]]: Erdős, Sárközy and Sós's theorem that for every finite Sidon set A and every
 d in N more than c_1|A|^2 elements s of A+A have s-d outside A+A, so A+A
@@ -58,15 +64,14 @@ greedy recursive construction shows limsup cannot be replaced by liminf.
 Sections 9-11 (Theorems 3-5) bound the gaps between consecutive elements of S_A,
 ending with the lower bound c_4 log |A| for the largest gap when A is finite
 with |A| >= 2 (Theorem 5, p. 343). Section 12 lists Problems 1-9. Problem 7 (p.
-346) is the origin of Erdős problem 156: it asks whether there is a maximal
-Sidon set A in {1,...,n} with |A| << n^{1/3}, maximal meaning no b in {1,...,n}
-outside A can be added keeping the Sidon property. Problem 9 (pp. 346-347) is
-the origin of problem 158: it asks whether Erdős's bound (11.1), liminf A(n)
-n^{-1/2} (log n)^{1/2} < infinity for infinite Sidon sets, extends to B_2[2] and
-more generally B_2[g] sets, which it restates as whether every infinite B_2[2]
-set has liminf A(n) n^{-1/2} = 0, noting even the maximal-size asymptotics for
-B_2[g] sets in {1,...,n} is unknown. The paper poses both questions rather than
-resolving them.
+346) asks whether there is a maximal Sidon set A in {1,...,n} with |A| <<
+n^{1/3}, maximal meaning no b in {1,...,n} outside A can be added keeping the
+Sidon property. Problem 9 (pp. 346-347) asks whether Erdős's bound (11.1),
+liminf A(n) n^{-1/2} (log n)^{1/2} < infinity for infinite Sidon sets, extends
+to B_2[2] and more generally B_2[g] sets, which it restates as whether every
+infinite B_2[2] set has liminf A(n) n^{-1/2} = 0, noting even the maximal-size
+asymptotics for B_2[g] sets in {1,...,n} is unknown. The paper poses both
+questions rather than resolving them.
 
 Source: <https://doi.org/10.1006/jnth.1994.1040>. The copy read for this card
 is the publisher's scan, which prints "Copyright © 1994 by Academic Press, Inc.
@@ -78,26 +83,6 @@ Read status: claims checked. The statements of Theorems 1 to 5, the
 definitions on pp. 329--330 and 337, (11.1) and Problems 5, 7 and 9 were read
 clause by clause on the page images of the journal print; the proofs of
 Theorems 2 to 5 were read but not checked step by step.
-
-**Bears on.**
-
-- [[../wiki/problems/additive_bases/E0156/_index|#156]]:
-  [[erdos_1994_sum_sets_sidon_sets_i/problem_7|Problem 7]] (p.
-  346) is this problem, with $|A|\ll n^{1/3}$ for $O(N^{1/3})$. The paper poses
-  it and does not resolve it.
-- [[../wiki/problems/additive_bases/E0158/_index|#158]]: the question that
-  closes [[erdos_1994_sum_sets_sidon_sets_i/problem_9|Problem 9]]
-  (p. 347) is this problem. The paper recalls Erdős's bound (11.1) (p. 343),
-  which answers it yes for Sidon sets, poses the case of two representations and
-  does not resolve it.
-- [[../wiki/problems/additive_bases/E0864/_index|#864]]: sets of this problem
-  whose size tends to infinity meet the nearly Sidon hypothesis of
-  [[erdos_1994_sum_sets_sidon_sets_i/problem_5|Problem 5]] (p.
-  346), a deduction recorded on that page. Problem 5 asks about the sumset's
-  block structure, not the set's size, and is unresolved; the paper's
-  [[erdos_1994_sum_sets_sidon_sets_i/theorem_1|Theorem 1]] and
-  [[erdos_1994_sum_sets_sidon_sets_i/theorem_2|Theorem 2]] need
-  Sidon sets. The paper gives no bound for the problem.
 
 **Results.**
 
@@ -158,64 +143,25 @@ proposed after Theorems 3 and 4, and the questions in §12 (pp. 345–347), are
 conjectural or open. In particular, Problem 7 (p. 346) asks whether there is
 an inclusion-maximal Sidon set in $[n]$ of size $O(n^{1/3})$.
 
-## Relation to E156
-
-This source bears on [[../wiki/problems/additive_bases/E0156/_index|Problem 156]].
-
-Problem 7 (p. 346) is E156: with $[N]=\{1,\ldots,N\}$, it asks whether some
-Sidon $A\subset[N]$ has $|A|=O(N^{1/3})$ and no $b\in[N]\setminus A$ can be
-adjoined. In the paper’s notation $S_A=A+A$, this maximality condition is
-equivalent to saying that every such $b$ satisfies either $2b\in S_A$ or
-$(b+A)\cap S_A\ne\varnothing$: each condition creates a repeated sum upon
-adjoining $b$. Consequently, equation (2.1) gives the elementary necessary bound
-$N\leq |A|+(|A|+1)|S_A|\leq |A|+|A|(|A|+1)^2/2$, hence $|A|=\Omega(N^{1/3})$.
-This is a deduction from the paper’s definition and sumset count, not its
-construction of a set at that scale.
-
-Theorem 1 (p. 330) supplies a uniform lower bound on boundaries of $S_A$ under
-every fixed shift; it could constrain a proposed construction’s sumset, but it
-gives no coverage of the candidates $b$ in the maximality condition. Theorem 3
-(pp. 337–338) constructs a set with relatively small gaps in $S_A$, at a scale
-of roughly $\sqrt N$ elements, and does not establish inclusion-maximality.
-Theorems 2, 4, and 5 concern infinite sets or sumset gaps and likewise do not
-supply the required $O(N^{1/3})$ maximal set. The paper poses E156 rather than
-resolving it.
-
-## Relation to E864
-
-This source bears on [[../wiki/problems/additive_bases/E0864/_index|Problem 864]].
-
-The notation used below: $\mathcal S_{\mathcal A}=\mathcal A+\mathcal A$ is
-the sumset of a Sidon set $\mathcal A$, in which every unordered pair, including
-diagonal pairs, has a distinct sum; $\mathcal B(X,d)=\{x\in X:x-d\notin X\}$;
-and Theorem 1 (p. 330) gives
-$|\mathcal B(\mathcal S_{\mathcal A},d)|>c_1|\mathcal A|^2$ for every finite
-Sidon set and every positive $d$. The passages used for E864 are Theorem 1 (p.
-330), Theorem 2 with equation (3.2) (p. 331), Theorems 3–5 (pp. 337–345), and
-§12 (pp. 345–347), in particular the extension to ‘nearly’ Sidon sets proposed
-as Problem 5 (p. 346) and the extension to $B_2[g]$ sets in Problem 9 (pp.
-346–347); the authors state on p. 346 that the proof method of Theorem 2 does
-not adapt to Problem 5, and cite the standard Sidon size estimate in Problem 9
-(p. 347).
-
-In E864 notation, $r_A(s)$ counts exactly the unordered representations used in
-this paper. If $m=|A|$ and $s_0$ is its sole sum with $r_A(s_0)\ge2$, put
-$r=r_A(s_0)$. Then $|S_A|=\binom{m+1}{2}-(r-1)$ and $r\le\lfloor(m+1)/2\rfloor$,
-so every E864 set satisfies the near-Sidon sumset-size hypothesis discussed in
-§12, Problem 5 (p. 346). That problem is explicitly unresolved here; the authors
-also say the proof method of Theorem 2 does not adapt to it.
-
-Deleting one element from each of $r-1$ disjoint pairs representing $s_0$ leaves
-a Sidon subset of size $m-r+1$. Theorem 1 can therefore be applied to that
-subset’s sumset, but its block bound does not transfer automatically to $S_A$:
-the deleted elements can fill gaps. The standard Sidon size estimate cited in
-§12, Problem 9 (p. 347) gives at most $(1+o(1))\sqrt N$ for this subset. Thus
-this route provides little control when $r$ is of order $\sqrt N$, the regime
-relevant to E864’s proposed $2/\sqrt3$ constant. Theorems 3–5 concern sumset
-gaps, and Problem 9 concerns a uniform bound $r_A(s)\le g$; neither supplies an
-upper bound for E864, where the one exceptional multiplicity may grow with $N$.
-The paper is useful chiefly as a source of sumset methods and as an explicit
-record of their stated limit for nearly Sidon sets.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The residue half of
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/_index|the L526 corner-window door]]
+asks for a one-sided gap at a specified element of the carry spectrum, a
+multiset of weighted subset sums off the {2^a 3^b} skeleton, and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/spacing_shelf_exhaustion/_index|its spacing-shelf survey]]
+records that no published spacing genre states a gap of that shape. This paper
+proves gap and block theorems of a neighbouring kind:
+[[erdos_1994_sum_sets_sidon_sets_i/theorem_5|Theorem 5]] gives the sumset of
+every finite Sidon set A with |A| >= 2 some gap above c_4 log|A|, and
+[[erdos_1994_sum_sets_sidon_sets_i/theorem_1|Theorem 1]] gives it more than
+c_1|A|^2 elements with no predecessor at distance d, for every d. Both concern
+the sumset A+A of a Sidon set, while the carry spectrum is a multiset of
+weighted subset sums with no Sidon structure recorded, and neither theorem
+places a gap at a given element, so the paper does not meet the survey's
+reopen condition. It could supply a counting technique for forcing a large gap
+(the proof of Theorem 5 adapts the argument behind Erdős's density bound
+(11.1)); no lead or claim consumes it.

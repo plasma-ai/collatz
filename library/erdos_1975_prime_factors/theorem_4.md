@@ -68,8 +68,6 @@ whose proofs give (6).
 ## Bears on
 
 No problem in the corpus asks for this count. The least integer not
-dividing $\binom{2n}{n}$, the subject of
-[[../wiki/problems/factorials_binomials/E0731/_index|Problem 731]], is
-treated separately in
+dividing $\binom{2n}{n}$ is treated separately in
 [[erdos_1975_prime_factors/inequality_8|(8)]]; the
 paper does not apply Theorem 4 to it.

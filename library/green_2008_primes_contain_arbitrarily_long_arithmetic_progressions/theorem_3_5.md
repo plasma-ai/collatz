@@ -107,8 +107,8 @@ notes that the proof uses no Fourier analysis or number theory (p. 10).
 The theorem is the transference step in the proofs of
 [[green_2008_primes_contain_arbitrarily_long_arithmetic_progressions/theorem_1_1|Theorem 1.1]]
 and
-[[green_2008_primes_contain_arbitrarily_long_arithmetic_progressions/theorem_1_2|Theorem 1.2]],
-and reaches problems only through them:
-[[../wiki/problems/additive_combinatorics/E0219/_index|Problem 219]] and the
-first question of
-[[../wiki/problems/additive_combinatorics/E1187/_index|Problem 1187]].
+[[green_2008_primes_contain_arbitrarily_long_arithmetic_progressions/theorem_1_2|Theorem 1.2]].
+
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_ceiling_reformulation/_index|The deficit-ceiling route on the G1 tower]]:
+  context only, for its verdict that Gowers transference dies at exponential
+  sparsity; the source card states the tie.

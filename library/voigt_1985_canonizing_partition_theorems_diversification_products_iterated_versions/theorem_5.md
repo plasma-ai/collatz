@@ -94,4 +94,5 @@ Theorem 2), which the paper says one can prove using Theorem 5 (p. 354).
 
 ## Bears on
 
-No Erdős problem directly.
+At one remove at most, through the source card's tie to the
+[[../wiki/research/spine_potential/no_divergent_orbit_l529/leads/record_jump_termination/_index|record_jump_termination lead]].

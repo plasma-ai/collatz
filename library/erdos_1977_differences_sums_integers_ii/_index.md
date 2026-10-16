@@ -1,19 +1,20 @@
 ---
 name: erdos_1977_differences_sums_integers_ii
+title: "Erdős–Sárközy (1977): On differences and sums of integers, II"
 desc: |
-  Continues the study of difference and sum intersector sets, the sequences
-  B meeting the difference set or the sum set of every sequence of positive
-  density: the squares and the shifted primes intersect differences but not
-  sums, the residue class 1 mod 3 of density 1/3 being the example with the
-  guess that 1/3 is extremal; a finite difference intersector set can have
-  bounded size while a sum intersector set cannot, and Tijdeman's conjecture
-  on the growth of difference intersector sets is proved.
+  Which sequences B meet the differences or sums of every sequence of
+  positive density; Theorem 7 proves Tijdeman's conjecture that a lacunary B
+  does not, through a lemma giving a real alpha with every ||b alpha|| at
+  least 1/6 along a sequence of ratio at least 3. Context for lacunary
+  fractional-part avoidance near Mahler's 3/2 problem; not consumed.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-19T01:00:00Z
 updated: 2026-10-08T14:56:45Z
 ---
 
-# erdos_1977_differences_sums_integers_ii
+# Erdős–Sárközy (1977): On differences and sums of integers, II
 
 [[_index|..]]
 
@@ -62,9 +63,8 @@ difference intersector set has liminf b_{k+1}/b_k = 1.
 P. Erdős and A. Sárközy, *On differences and sums of integers, II*, Bull.
 Soc. Math. Grèce (N.S.) **18** (1977), no. 2, 204--223 (the journal's running
 head reads "Bulletin of the Greek Mathematical Society 18 (1977)"; dedicated
-to the memory of Christos D. Papakyriakopoulos). The erdosproblems.com reference
-key [ErSa77] for Problem 439 names this paper; the Rényi archive's index lists
-it as `1977-17.pdf`. Part I is the authors' J. Number Theory paper (the
+to the memory of Christos D. Papakyriakopoulos). The Rényi archive's index
+lists it as `1977-17.pdf`. Part I is the authors' J. Number Theory paper (the
 paper's reference [1], "to appear").
 
 The copy read for this card is the
@@ -209,25 +209,31 @@ with its statement checked and its proof only pointed to.
   Tijdeman's conjecture; a $B$ with $b_{k+1}/b_k\ge\Delta>1$ misses the
   differences and sums of some $A$ of positive lower density.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0438/_index|#438]]: the
-[[erdos_1977_differences_sums_integers_ii/remark_p209|p. 209 remark]]
-is the density side of the problem, which asks how large
-$A\subseteq\{1,\ldots,N\}$ can be with no square in $A+A$: the residue
-class $1\bmod3$ gives $A(N)\ge N/3$ with no $a_x+a_y=z^2$, and the authors
-guess that $A(N)/N>1/3+\varepsilon$ forces a square sum for large $N$; the
-same page records the parallel example and guess for $a_x+a_y=p-1$. The
-paper proves nothing toward the guess. The problem's claim page states
-that Massias's set of density $11/32$ shows the guess false for squares;
-that is the problem page's record, not this paper's.
-[[../wiki/problems/ramsey_theory/E0439/_index|#439]]: the erdosproblems.com key
-[ErSa77]. The
-[[erdos_1977_differences_sums_integers_ii/definition_p204|definitions]]
-and the $1\bmod3$ example of the
-[[erdos_1977_differences_sums_integers_ii/remark_p209|p. 209 remark]]
-show that the squares are not a sum intersector set; the coloring question
-of the problem (a monochromatic $x+y=z^2$ in every finite coloring) is not
-posed anywhere in the paper, so it supplies the density-side context and
-not the problem's statement. No problem page is linked from Theorems 3--7.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result.
+Lemma 1 in the proof of
+[[erdos_1977_differences_sums_integers_ii/theorem_7|Theorem 7]]
+(pp. 217--219) builds, by nested closed intervals, a real $\alpha$ with
+$\lVert d_k\alpha\rVert\ge\gamma/6$ for every $k$ along any sequence of
+positive integers with $d_{k+1}/d_k\ge2+\gamma$, $0<\gamma\le1$, and the
+proof turns such multipliers into a set of positive lower density with no
+difference or sum in $B$. This is the lacunary fractional-part avoidance
+that the library holds in stronger forms:
+[[peres_schlag_2010_lacunary_sequences/_index|Peres–Schlag (2010)]] gives a
+separated multiplier for integer sequences of every ratio at least
+$1+\varepsilon$ and bounds from it the chromatic number of the graph on
+$\mathbb Z$ whose edges are differences in the sequence, and
+[[dubickas_2006_fractional_parts_lacunary/_index|Dubickas (2006)]]
+confines shifted fractional parts along lacunary sequences of positive
+reals.
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+asks for a positive real $x$ keeping the fractional part of $x(3/2)^n$ in
+$[0,1/2)$ for every $n\ge0$, a confinement along a lacunary sequence of
+ratio $3/2$. Lemma 1 does not reach it: it needs integer terms of ratio at
+least $2+\gamma$, and it keeps the products away from the integers rather
+than in a prescribed half of the unit interval. No corpus page cites the
+paper.

@@ -77,5 +77,8 @@ Page numbers are the manuscript's.
 
 ## Bears on
 
-No Erdős problem page of the corpus is stated in terms of this
-inequality, and the paper names none.
+A possible tool for the random models of
+[[collatz_stochastic_models|the stochastic-models shelf]], not a consumed
+result, as the
+[[janson_1998_new_versions_suen_correlation_inequality/_index|source card]]
+says.

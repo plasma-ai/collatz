@@ -48,11 +48,3 @@ and
 [[li_2026_prime_power_rarefaction_density_one_lower/theorem_1_2|Theorem 1.2]].
 Read depth: claims checked; the statement and its short proof were read on
 the print.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0400/_index|Problem 400]]: the
-  problem asks whether $\sum_{n\le x}g_k(n)\sim c_kx\log x$ for some
-  constant $c_k$. The corollary shows that the lower and upper limits of
-  $\frac1{x\log x}\sum_{n\le x}g_k(n)$ lie in
-  $[3(k-1)/\log12,\,(k-1)/\log2]$; it does not show that the limit exists.

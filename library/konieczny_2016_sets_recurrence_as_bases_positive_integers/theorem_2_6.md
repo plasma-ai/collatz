@@ -76,5 +76,8 @@ on the
 
 ## Bears on
 
-None directly: Problem 1147 asks for a basis of order $2$, and this theorem
-concerns almost bases.
+Context only, as the
+[[konieczny_2016_sets_recurrence_as_bases_positive_integers/_index|source card]]
+explains for
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|the burst-energy-floor route]];
+no claim consumes it.

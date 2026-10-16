@@ -1,15 +1,20 @@
 ---
 name: borichev_et_al_2017_spectra_stationary_processes_z
-title: "Borichev–Sodin–Weiss: Spectra of stationary processes on Z"
+title: "Borichev–Sodin–Weiss (2017): Spectra of stationary processes on Z"
 desc: |
-  Proves finite-valued stationary processes with a spectral gap are periodic,
-  and records the exact limits of that rigidity method for E1150.
+  A finite-valued wide-sense stationary process on Z whose spectral measure
+  is not supported on the whole circle is periodic, through Helson's theorem
+  with a period depending only on the values and the spectrum; integer-valued
+  and condition-(Θ) forms. Context for the periodicity step behind L260, L35
+  and L172's parity-series probe.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-22T17:30:00Z
 updated: 2026-10-08T15:50:52Z
 ---
 
-# Borichev–Sodin–Weiss: Spectra of stationary processes on Z
+# Borichev–Sodin–Weiss (2017): Spectra of stationary processes on Z
 
 [[_index|..]]
 
@@ -75,15 +80,6 @@ Alexander Borichev, Mikhail Sodin, Benjamin Weiss, "Spectra of stationary
 processes on Z," arXiv:1701.03407 (2017).
 
 The PDF was read.
-
-**Bears on.** [[../wiki/problems/polynomials/E1150/_index|E1150]] (context
-only): the paper does not mention the problem, and none of its results bounds
-the maximum modulus of a polynomial with coefficients $\pm1$. Theorems 3, 4, 5
-and 11, Lemma 3 and Theorem 10 enter the stationary-limit discussion under
-Relation to E1150 below (Theorem 1 only through the proofs of Theorems 3 and
-11). That discussion finds that the spectral measure of a stationary limit of
-$\pm1$ polynomials of maximum modulus $(1+o(1))\sqrt n$ is Lebesgue measure,
-outside the hypotheses of Theorems 3, 5 and 11.
 
 ## Overview
 
@@ -162,84 +158,6 @@ Corollary 12 classifies the ergodic case. The proof invokes the external
 Eremenko–Ostrovskii analytic-continuation theorem, restated as Theorem 13, after
 Theorem 1 identifies the required Carleman continuation domain.
 
-## Relation to E1150
-
-Write an E1150 polynomial as
-
-$$
-P_n(z)=\sum_{j=0}^{n}\varepsilon_jz^j,\qquad \varepsilon_j\in\{-1,1\},
-$$
-
-and put $N=n+1$. The paper does not prove a lower bound of the form
-$\|P_n\|_{L^\infty(\mathbb T)}>(1+c)\sqrt n$, and none of its numbered results
-supplies such a constant. Its objects are bi-infinite stationary processes and
-their spectral measures, whereas E1150 concerns every individual finite
-coefficient word.
-
-There is nevertheless an exact stationary translation. Extend
-$(\varepsilon_0,\ldots,\varepsilon_{N-1})$ periodically and let
-
-$$
-\xi_N(k)=\varepsilon_{U+k\bmod N},
-$$
-
-where $U$ is uniform on $\mathbb Z/N\mathbb Z$. This is a stationary
-$\{-1,1\}$-valued process of period $N$. If $\omega=e^{2\pi i/N}$, its spectral
-measure, in the paper's Fourier convention, is
-
-$$
-\rho_N=\frac1{N^2}\sum_{\ell=0}^{N-1}|P_n(\omega^\ell)|^2\,\delta_{\omega^\ell}.
-$$
-
-Thus values of the Littlewood polynomial at the $N$-th roots of unity are
-precisely the spectral masses of the randomized cyclic word. Theorem 3 applies
-because $\rho_N$ has finite support, but concludes only that $\xi_N$ is
-periodic—already built into the construction. Likewise, $e_k(\rho_N)=0$ for
-$k\ge N$, since $z^N=1$ on its support, so Theorem 5 again recovers only this
-known periodicity.
-
-The paper is more useful as an exclusion principle in a limiting argument. If a
-family of Littlewood words produced a stationary $\{-1,1\}$-valued limit whose
-spectral measure had a fixed open gap, Theorem 3 would force that limit to be
-periodic. If its support lay in an arc of length less than $\pi$, Theorem 11 and
-equation (6) would force almost every realization to be geometric; because all
-values are $\pm1$, this reduces to $t,s\in\{\pm1\}$, hence a constant or
-alternating sequence. Lemma 3 and §3.4 could make this route quantitative when one has a
-fixed containing arc: a finite block determines the sequence and the period is
-at most $2^q$. The paper does not relate the prediction length $q$, or the size
-of a spectral gap, to $\|P_n\|_\infty/\sqrt n$.
-
-In fact, the natural spectral limit of flat Littlewood polynomials, the
-objects a negative answer to E1150 consists of, lies outside these rigidity
-hypotheses. A negative answer to E1150 gives degrees $n\to\infty$ and
-polynomials $P_n$ with
-
-$$
-\|P_n\|_\infty\le(1+o(1))\sqrt n=(1+o(1))\sqrt N.
-$$
-
-Parseval gives $\int_{\mathbb T}|P_n|^2\,dm=N$. Hence $f_n=|P_n|^2/N$ has
-integral $1$, is bounded above by $1+o(1)$, and therefore converges to $1$ in
-$L^1(m)$. For each fixed $r\ge1$,
-
-$$
-\widehat f_n(r)=\frac1N\sum_{j=0}^{N-1-r}\varepsilon_{j+r}\varepsilon_j\longrightarrow0.
-$$
-
-Consequently, any stationary local limit obtained from random translates has
-correlations $r(0)=1$ and $r(k)=0$ for $k\ne0$, hence spectral measure equal to
-normalized Lebesgue measure $m$, with full support $\mathbb T$. For this measure
-$e_k(m)=1$ for every $k$, so condition $(\Theta)$ also fails. Thus Theorems 3–5
-are compatible with, and do not rule out, asymptotically ultraflat Littlewood
-polynomials.
-
-Theorem 10 supplies an $L^2$ concentration inequality for a polynomial with
-$n+1$ frequencies, but its factor is exponential in
-$n\,m(\mathbb T\setminus E)$; together with Parseval it does not yield the fixed
-strict $L^\infty$ gap required by E1150. The paper was therefore consulted for
-its spectral-rigidity framework and for possible stationary-limit obstructions,
-not for a direct resolution of the finite-polynomial extremal problem.
-
 ## Results
 
 - [[borichev_et_al_2017_spectra_stationary_processes_z/theorem_1|Theorem 1 (p. 4): realization spectra lie in the spectrum of the process, with Corollary 2]]
@@ -261,3 +179,25 @@ checked against their own sources. Nothing is independently reviewed.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique for the periodicity step the
+corpus applies to parity words.
+[[../wiki/theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] shows that
+a positive-integer orbit whose parity word is eventually periodic is
+eventually a cycle, and
+[[../wiki/theory/g2_divergence/b2/L35_periodic_itinerary_rigidity/_index|L35]]
+that a divergent orbit has an aperiodic parity sequence;
+[[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/parity_series_probe/_index|L172's parity-series probe door]]
+reaches periodicity through Szegő's dichotomy for the $\{0,1\}$-series of the
+parity word. Theorem 4 gives a spectral route to the same conclusion: a
+$\{0,1\}$-valued sequence on $\mathbb Z$ whose spectrum is not the whole
+circle is periodic, with a period depending only on the values and the
+spectrum, and the paper traces its prediction Lemma 3 to Szegő. Beside the
+held [[morse_hedlund_1938_symbolic_dynamics/_index|Morse–Hedlund (1938)]]
+card, whose criterion counts blocks, it is a spectral criterion for the
+periodicity of a two-sided symbolic sequence. The paper does not mention the
+Collatz problem; its sequences are indexed by $\mathbb Z$, not by the forward
+times of an orbit, and nothing in the corpus shows that a parity word has a
+spectral gap. No lead or claim consumes it, and no verdict changes.

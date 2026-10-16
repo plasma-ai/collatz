@@ -77,7 +77,8 @@ The Subspace Theorem in the form of Theorem 2.2, and Roth's theorem
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0267/_index|Problem 267]]: only through
-  [[nguyen_2022_transcendental_series_reciprocals_fibonacci_lucas_numbers/theorem_1_2|Theorem 1.2]],
-  its Fibonacci and Lucas case, which covers index ratios bounded below by a
-  constant $c>2$.
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pisot_collar_skeleton/_index|The Pisot-collar skeleton route on L527]]:
+  a possible technique only; the theorem's real sums, quadratic unit and
+  index ratio $c>2$ do not reach the route's 2-adic Pisot-ray seeds, as the
+  [[nguyen_2022_transcendental_series_reciprocals_fibonacci_lucas_numbers/_index|source card]]
+  says.

@@ -87,4 +87,8 @@ the
 
 ## Bears on
 
-No Erdős problem page of the corpus cites this theorem.
+Context for the lacunary-avoidance theorems of
+[[peres_schlag_2010_lacunary_sequences/_index|Peres–Schlag]] and
+[[dubickas_2006_fractional_parts_lacunary/_index|Dubickas]] and for
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]],
+as the [[stewart_1978_difference_sets_sets_integers/_index|source card]] records.

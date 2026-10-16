@@ -72,12 +72,3 @@ gives $\delta(C)\ge\alpha(C)-\beta(C)=(1+o(1))\alpha(C)$.
 ## Dependencies
 
 [[filaseta_2007_sieving_large_integers_covering_systems_congruences/lemma_2_1|Lemma 2.1]].
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0277/_index|Problem 277]]: since
-  $\sigma(H)/H\to\infty$ along these $H$, for every $c$ some $H$ has
-  $\sigma(H)>cH$ while no covering system has its distinct divisors above $1$
-  as moduli, the question's affirmative answer. It is recorded on
-  [[../wiki/problems/covering_systems/E0277/claims/2005_07_18_filaseta_ford_konyagin_pomerance_yu|its claim page for Problem 277]],
-  beside Haight's earlier proof.

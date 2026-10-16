@@ -70,10 +70,10 @@ Nothing here is independently reviewed.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0243/_index|Problem 243]]: the
-  problem's hypothesis $a_n/a_{n-1}^2\to1$ gives (i), and Theorem 1 then
-  gives the problem's conclusion for every such sequence that also
-  satisfies (ii). The problem asks for the conclusion without (ii); the
-  authors say on p. 132 that Theorem 1 may well remain valid without it.
-  [[erdos_1964_irrationality_certain_ahmes_series/theorem_3|Theorem 3]]
-  is the paper's stronger form.
+Real-place context for the 2-adic irrationality questions of L527's
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/sparse_twist_minimal_fold/_index|sparse-twist minimal-fold lead]]
+and of
+[[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]],
+as the
+[[erdos_1964_irrationality_certain_ahmes_series/_index|source card]]
+explains.

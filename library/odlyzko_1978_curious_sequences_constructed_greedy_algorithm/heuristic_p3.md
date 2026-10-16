@@ -67,10 +67,3 @@ Nothing is independently reviewed.
 ## Proof pointer
 
 None; the memorandum gives the heuristic only in outline.
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0271/_index|Problem 271]]: for
-  every $n$ other than $3^m$ and $2\cdot3^m$ the problem's growth question
-  is open; (4) is the memorandum's heuristic expectation of order
-  $k^2/\log k$ for those $A(n)$, supported by its table, and proves nothing.

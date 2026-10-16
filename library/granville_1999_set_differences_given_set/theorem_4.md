@@ -73,6 +73,6 @@ None outside the paper.
 
 None recorded. Through
 [[granville_1999_set_differences_given_set/theorem_3|Theorem 3]]
-it concerns the symmetric analogue of the ratio count of
-[[../wiki/problems/integer_sequences/E0539/_index|Problem 539]]; the paper
-derives no bound on that problem's $h(n)$ from it.
+it concerns the symmetric analogue of the ratio count of the paper's
+[[granville_1999_set_differences_given_set/unsolved_problem|Unsolved problem]];
+the paper derives no bound on that count from it.

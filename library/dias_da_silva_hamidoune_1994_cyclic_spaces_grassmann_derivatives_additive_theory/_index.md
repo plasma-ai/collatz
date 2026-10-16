@@ -1,19 +1,20 @@
 ---
 name: dias_da_silva_hamidoune_1994_cyclic_spaces_grassmann_derivatives_additive_theory
+title: "Dias da Silva–Hamidoune (1994): Cyclic spaces for Grassmann derivatives and additive theory"
 desc: |
-  Dias da Silva and Hamidoune's 1994 proof of the Erdős–Heilbronn conjecture
-  and of its m-fold form: the sums of the m-subsets of a finite subset A of a
-  field of characteristic p number at least min(p, m|A| - m^2 + 1) (Theorem
-  4.1), from a lower bound for the dimension of a cyclic subspace of the
-  derivative of a linear operator on the mth Grassmann space; also lowers
-  Olson's subset-sum threshold in Z_p to [sqrt(4p - 7)] + 1 (Theorem 4.2), or
-  [sqrt(4p - 7)] for sets avoiding zero (Corollary 4.3).
+  The m-fold Erdős–Heilbronn theorem: the sums of the m-subsets of a finite A
+  in a field of characteristic p number at least min(p, m|A| - m^2 + 1), by
+  Grassmann derivatives; hence any [sqrt(4p - 7)] + 1 residues mod p have
+  subset sums covering Z_p. A possible covering tool for the cycle equation's
+  subset-sum image mod p in L526's corner window.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T14:54:07Z
 ---
 
-# dias_da_silva_hamidoune_1994_cyclic_spaces_grassmann_derivatives_additive_theory
+# Dias da Silva–Hamidoune (1994): Cyclic spaces for Grassmann derivatives and additive theory
 
 [[_index|..]]
 
@@ -55,8 +56,8 @@ revised 4 November 1992; 1991 Mathematics Subject Classification 11B75,
 15A69, 20D60; the first author supported by the Centro de Álgebra da
 Universidade de Lisboa (INIC) and the Fundação Calouste Gulbenkian
 (footnotes, p. 140); the authors at the Universidade de Lisboa and the
-Université Pierre et Marie Curie (p. 146). Cited as [dSHa94] on the problem
-page. The edition cited is the publisher's version of record at
+Université Pierre et Marie Curie (p. 146). The edition cited is the
+publisher's version of record at
 <https://doi.org/10.1112/blms/26.2.140>; no preprint or repository version
 is known here. Its ten references (p. 146) include [4] the Erdős--Graham
 monograph, filed as
@@ -129,8 +130,8 @@ independently reviewed.
   formula was conjectured by Erdös and Heilbronn", followed by a quotation
   of the monograph passage [4, p. 95, lines 11--14] (a filing observation:
   the paper's quotation reads "residues modulo $p$" and "the pairs of sums"
-  where the monograph's page image, recorded on the problem page, reads
-  "distinct residues modulo $p$" and "the pair sums"). The second
+  where the monograph's page image reads "distinct residues modulo $p$" and
+  "the pair sums"). The second
   application (p. 141): Erdős and Heilbronn [5] proved that
   $A\subseteq Z_p\setminus\{0\}$ with $|A|\ge3\sqrt{6p}$ has every element
   of $Z_p$ as a subset sum, Olson [10] lowered the threshold to
@@ -238,10 +239,8 @@ independently reviewed.
   theorem of Balog [1] infinitely many primes have this parity. Applied to
   the element $0$, Corollary 4.3 says that, for $p\ge5$ (where both subset
   sizes are positive), $\lfloor\sqrt{4p-7}\rfloor$ distinct nonzero
-  residues modulo $p$ have a nonempty subset with sum $0$, the prime case
-  of the question of Problem 540 with a threshold below Olson's
-  $s>(4p-3)^{1/2}$ (a filing observation; that problem page does not cite
-  this paper). Paged at
+  residues modulo $p$ have a nonempty subset with sum $0$, a zero-sum
+  threshold below Olson's $s>(4p-3)^{1/2}$ (a filing observation). Paged at
   [[dias_da_silva_hamidoune_1994_cyclic_spaces_grassmann_derivatives_additive_theory/theorem_4_2|theorem_4_2]] and
   [[dias_da_silva_hamidoune_1994_cyclic_spaces_grassmann_derivatives_additive_theory/corollary_4_3|corollary_4_3]].
 - Acknowledgment and references (p. 146, page image): thanks to Dr Saias
@@ -249,58 +248,29 @@ independently reviewed.
 
 ## Compiled scope
 
-The paper is compiled at statement depth for the result Problem 476
-consumes: Theorem 4.1 with the remark after it and Example 4.1 (p. 144),
-read on the page image and paged on
+The paper is compiled at statement depth for Theorem 4.1 with the remark
+after it and Example 4.1 (p. 144), read on the page image and paged on
 [[dias_da_silva_hamidoune_1994_cyclic_spaces_grassmann_derivatives_additive_theory/theorem_4_1|theorem_4_1]],
 with its five-line proof read in full and the chain behind it, Corollary
 3.3, Theorem 3.2, Theorem 3.1 and Corollary 2.3, read for structure only;
 Theorem 3.2 (p. 143), the paper's main result on Grassmann derivatives, and
-Corollary 3.3 (p. 144), which the problem page cites by label, have their
-own pages, the proof of Corollary 3.3 read in full. Theorem 4.2 and
-Corollary 4.3 (p. 145), the subset-sum application, are paged with their
-proofs read in full on the page image; no problem page consumes them, and
-Corollary 4.3 bears on Problem 540 as recorded below. Nothing here is
+Corollary 3.3 (p. 144) have their own pages, the proof of Corollary 3.3 read
+in full. Theorem 4.2 and Corollary 4.3 (p. 145), the subset-sum application,
+are paged with their proofs read in full on the page image. Nothing here is
 independently reviewed.
 
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0476/_index|#476]]: Theorem 4.1
-(printed p. 144, PDF p. 5), for a finite subset $A$ of a field $F$ and a
-positive integer $m$, $|\wedge^mA|\ge\min\{p,m|A|-m^2+1\}$ with $p$ the
-characteristic of $F$ ($\infty$ in characteristic zero), and the remark
-after its proof, which states the case $m=2$ for $A\subseteq Z_p$,
-$|A\wedge A|\ge\min\{p,2|A|-3\}$, as the result "conjectured by Erdös and
-Heilbronn [4]", is the problem's displayed inequality
-$|A\hat{+}A|\ge\min(2|A|-3,p)$: the paper's $A\wedge A$, the sums of the
-$2$-subsets of $A$, is the problem's restricted sumset. Alon, Nathanson and
-Ruzsa state the theorem under this paper's name
+Alon, Nathanson and Ruzsa state Theorem 4.1 under this paper's name
 ([[alon_1995_adding_distinct_congruence_classes_modulo_prime/theorem_2|Theorem 2]]
 of their 1995 paper and
 [[alon_1996_polynomial_method_restricted_sums_congruence_classes/theorem_3_3|Theorem 3.3]]
-of their 1996 paper), as does erdosproblems.com. The paper's own proof is by
-linear algebra and the representation theory of the symmetric group, not the
-polynomial method of the reproofs: the diagonal operator with spectrum $A$
-has a derivative on the $m$th Grassmann space whose spectrum is
-$\wedge^mA$, and Corollary 3.3 bounds the degree of that derivative's
-minimal polynomial from below through the cyclic-subspace bound of Theorem
-3.2 and the hook-length identity of Corollary 2.3. Example 4.1 (p. 144),
-the image of $\{1,\ldots,a\}$ in $Z_p$, shows the bound is best possible
-with an arithmetic progression, as does the problem page's sharpness
-example. The $m$-fold statement, read as sums
-of exactly $m$ distinct elements, also covers the general conjecture (73)
-of Erdős's 1965 lectures that the problem page records, since every sum of
-exactly $r$ distinct elements is a sum of at most $r$ (a filing
-observation; the paper does not state that conjecture).
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0540/_index|#540]]:
-[[dias_da_silva_hamidoune_1994_cyclic_spaces_grassmann_derivatives_additive_theory/corollary_4_3|Corollary 4.3]]
-(printed p. 145), applied to the element $0$, gives for $p\ge5$ a nonempty
-subset with sum $0$ in every set of $\lfloor\sqrt{4p-7}\rfloor$ distinct
-nonzero residues modulo $p$, hence in every larger such set: the prime case
-of the problem's question, at a threshold no larger than Olson's
-$s>(4p-3)^{1/2}$. This is a filing observation; the paper states only that
-every element of $Z_p$ is such a subset sum and does not mention zero sums,
-its Example 4.2 shows sharpness for covering $Z_p$ only, and the problem
-page does not cite this paper.
+of their 1996 paper). The paper's own proof is by linear algebra and the
+representation theory of the symmetric group, not the polynomial method of
+the reproofs: the diagonal operator with spectrum $A$ has a derivative on the
+$m$th Grassmann space whose spectrum is $\wedge^mA$, and Corollary 3.3 bounds
+the degree of that derivative's minimal polynomial from below through the
+cyclic-subspace bound of Theorem 3.2 and the hook-length identity of
+Corollary 2.3. Example 4.1 (p. 144), the image of $\{1,\ldots,a\}$ in $Z_p$,
+shows the bound is best possible with an arithmetic progression.
 
 **Results.**
 
@@ -333,3 +303,29 @@ page does not cite this paper.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result. In
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|the corner window's p-adic depth wall]]
+(Theorem 7, a candidate proof awaiting adversarial audit), the cycle
+equation's carry set at a cell contains a translate of the subset sums of the
+s weights 3^{k-i} 2^{2i-2}, each a unit modulo every M prime to 6, and a
+self-contained growth step, the unit-pair case of Cauchy–Davenport-type
+growth, gives at least min(M, s+1) subset sums, so such a modulus excludes
+nothing when M <= s+1; above that bound the covering rests on computation
+only. For a prime modulus p,
+[[dias_da_silva_hamidoune_1994_cyclic_spaces_grassmann_derivatives_additive_theory/theorem_4_2|Theorem 4.2]]
+and
+[[dias_da_silva_hamidoune_1994_cyclic_spaces_grassmann_derivatives_additive_theory/corollary_4_3|Corollary 4.3]]
+cover Z_p with the subset sums of any [sqrt(4p - 7)] distinct nonzero
+residues, a threshold of order the square root of p where the growth step
+needs p - 1 weights, and
+[[dias_da_silva_hamidoune_1994_cyclic_spaces_grassmann_derivatives_additive_theory/theorem_4_1|Theorem 4.1]]
+bounds from below the number of sums with a prescribed number of terms. The
+weights are a geometric progression in 4/3 modulo p, so they supply that many
+distinct residues only when s and the order of 4/3 modulo p are both large
+enough; the card checks this at no prime. The source treats prime moduli only,
+covering shows only that a modulus excludes nothing, and it says nothing at
+the full modulus 2^A - 3^K, the one modulus above the covering threshold. No
+claim or lead cites the source.

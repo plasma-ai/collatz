@@ -91,5 +91,7 @@ The result gives an order bound for complex inputs, not the exact
 Hilbert-space bound stated as a
 [[erdos_1945_lemma_littlewood_offord/historical_conjectures|conjecture in 1945]].
 
-**Bears on.** [[../wiki/problems/analysis/E0498/_index|Problem 498]]: gives the order $2^N/\sqrt N$ for complex inputs,
-not the exact bound $B_N$ the problem asks for.
+**Bears on.** Context only, as a possible anticoncentration technique for the
+Syracuse random variables of
+[[tao_2019_almost_all_orbits/_index|Tao (2019)]], as the
+[[erdos_1945_lemma_littlewood_offord/_index|source card]] explains.

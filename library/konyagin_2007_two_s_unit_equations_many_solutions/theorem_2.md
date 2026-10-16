@@ -68,9 +68,5 @@ is named on the
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0126/_index|Problem 126]]:
-  background only; the paper does not mention the problem. The solutions
-  $a$ of Theorem 2 form a set of at least $\exp(s^{1/16})$ integers for
-  which the product of all $a(a+1)$ has at most $s$ distinct prime
-  factors. The theorem says nothing about the product of the sums of two
-  distinct elements of one set, which the problem asks about.
+None recorded. The paper's bearing on the corpus rests on
+[[konyagin_2007_two_s_unit_equations_many_solutions/theorem_1|Theorem 1]].

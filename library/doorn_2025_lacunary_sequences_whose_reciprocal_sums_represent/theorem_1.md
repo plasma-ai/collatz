@@ -52,15 +52,13 @@ Theorem 1, p. 2, states:
 > $n_1,n_2,n_3,\ldots$ such that $P((1/n_i)_{i=1}^\infty)$ contains all
 > rational numbers from a non-empty open interval.
 
-Part (a) answers the question of Problem 355 in the affirmative, with a
-strictly increasing sequence with $n_{i+1}/n_i\ge\lambda>1$ for all $i$ whose
-finite reciprocal sums contain every rational in the open interval $(0,2)$;
-it thereby disproves the conjecture of Bleicher and Erdős that the question
-came from (quoted on p. 1). Part (c) is erdosproblems.com's "though not
-$\lambda=2$". The paper notes (p. 2) that the proof of (a) and (b) is more or
-less constructive and even gives a sequence with $n_{i+1}/n_i=2$ for infinitely
-many $i$, and works out the first steps of an explicit example with
-$\lambda=3/2$ after the proof (pp. 11--12).
+Part (a) gives a strictly increasing sequence with $n_{i+1}/n_i\ge\lambda>1$ for
+all $i$ whose finite reciprocal sums contain every rational in the open interval
+$(0,2)$; it thereby disproves the conjecture of Bleicher and Erdős (quoted on
+p. 1). The paper notes (p. 2) that the proof of (a) and (b) is more or less
+constructive and even gives a sequence with $n_{i+1}/n_i=2$ for infinitely many
+$i$, and works out the first steps of an explicit example with $\lambda=3/2$
+after the proof (pp. 11--12).
 
 ## Proof pointer and sketch
 
@@ -86,10 +84,3 @@ observation behind Lemma 4. Read depth: claims checked (Definition 1,
 display (1.2) and Theorem 1 read clause by clause on the page image of
 p. 2 and the text layer of p. 1); Corollary 5's proof (pp. 6--7) read; Sections
 3--4 read for structure; nothing verified.
-
-## Bears on
-
-- [[../wiki/problems/unit_fractions/E0355/_index|Problem 355]]: part (a) answers the
-  problem's question yes, for every lacunarity constant in $(1,2)$; part
-  (c) shows $\lambda=2$ is excluded. The quantitative companion is
-  [[doorn_2025_lacunary_sequences_whose_reciprocal_sums_represent/theorem_2|Theorem 2]].

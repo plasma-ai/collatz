@@ -4,7 +4,7 @@ title: "Theorem 1.1: the joint Dickman law for P+(n) and P+(n+1) in natural dens
 desc: |
   The joint Dickman law for consecutive integers in ordinary natural density,
   claimed by the OpenAI release through a mixed decorrelation of bin characters
-  amplified into a divisor graph; the claimed resolution of Problem 928.
+  amplified into a divisor graph.
 created: 2026-10-06T23:57:54Z
 updated: 2026-10-07T20:33:22Z
 ---
@@ -148,22 +148,7 @@ Teräväinen 2018, Section 4.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0928/_index|Problem 928]]: the theorem is
-  a claimed resolution: the density exists for every $a,b\in(0,1)$ and equals
-  $\rho(1/a)\rho(1/b)$. The problem writes $(n+1)^\beta$ and strict
-  inequalities; the manuscript's statement has $n^b$ and weak ones, and the
-  short passage between the two forms is not written there. Unverified here;
-  the page's status rests on acceptance evidence.
-- [[../wiki/problems/arithmetic_functions/E0371/_index|Problem 371]]: the theorem is
-  the input from which
-  [[openai_2026_joint_dickman_law_consecutive_integers/corollary_1_2|Corollary 1.2]]
-  deduces the claimed density $1/2$ for $P^+(n)<P^+(n+1)$. Unverified here;
-  the page's status rests on acceptance evidence.
-- [[../wiki/problems/arithmetic_functions/E0370/_index|Problem 370]]: claimed
-  stronger form of a problem the page records as proved. At $a=b=1/2$ the
-  theorem gives the $n$ with $P^+(n)\le n^{1/2}$ and $P^+(n+1)\le n^{1/2}$
-  natural density $\rho(2)^2=(1-\log2)^2$; removing the squares of primes
-  (density zero) and using $n^{1/2}<(n+1)^{1/2}$ puts all remaining $n$ in the
-  problem's set, which would then have lower density at least $\rho(2)^2>0$.
-  This deduction is made here, not in the manuscript. Unverified here; the
-  page's status rests on its acceptance evidence.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/mcld_start_moment_stratification/evidence/dickman_audit|The Dickman audit of L526's MCLD start-moment lead]]:
+  context for the smoothness of its conductors, built from the odd parts of
+  $x+1$; the theorem treats one shift at an integer drawn from all integers up
+  to $X$ and is not consumed.

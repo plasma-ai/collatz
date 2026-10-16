@@ -1,16 +1,19 @@
 ---
 name: borwein_1991_irrationality_1_qn_r
-title: "Borwein: On the irrationality of Σ (1/(q^n+r))"
+title: "Borwein (1991): On the irrationality of Σ (1/(q^n+r))"
 desc: |
-  Proves the sum of 1/(q^n-r) is irrational for integer q>1 and admissible
-  rational r by Padé approximants to the q-logarithm, a linear-form template
-  with no factorial analogue for E264.
+  Padé approximants to the q-logarithm prove the sum of 1/(q^n - r)
+  irrational for integer q > 1 and nonzero rational r other than the q^m,
+  with a finite irrationality measure. Context beside the library's
+  Tschakaloff and q-series irrationality sources and the G1 q-difference lead.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-23T00:00:00Z
 updated: 2026-10-08T17:21:06Z
 ---
 
-# Borwein: On the irrationality of Σ (1/(q^n+r))
+# Borwein (1991): On the irrationality of Σ (1/(q^n+r))
 
 [[_index|..]]
 
@@ -48,8 +51,7 @@ situates this as an extension of Erdős’s cited result for $\sum(2^n-1)^{-1}$;
 the prior results mentioned there are background, not proved in this article.
 The introduction (p. 253) also records that Erdős and Graham called the
 irrationality of $\sum(2^n-3)^{-1}$ unresolved and notes that it is a special
-case: Theorem 4 with $q=2$ and $r=3$ makes it irrational, and it is the
-series of [[../wiki/problems/irrationality/E1050/_index|Problem 1050]].
+case: Theorem 4 with $q=2$ and $r=3$ makes it irrational.
 
 The analytic object is the $q$-logarithm
 
@@ -121,23 +123,9 @@ Thus the intended conclusion is that the value $L_q^*(r)$ is not Liouville; the
 printed sentence saying that “$r$ is not a Liouville number” must be read in
 context as referring to this value.
 
-## Relation to E264
+## Proof template
 
-This source bears on [[../wiki/problems/irrationality/E0264/_index|Problem 264]].
-
-Write the E264 candidate as $a_n=n!$, and write Borwein’s comparison sequence as
-$b_n=q^n$. The exact transferable statement is
-
-$$
-\sum_{n\ge1}\frac1{b_n-r}\notin\mathbb Q\qquad(q\in\mathbb Z,\ q>1;\ r\in\mathbb Q\setminus\{0,q,q^2,\ldots\}),
-$$
-
-by **Theorem 4** (pp. 257–258). This is a theorem about every fixed admissible
-rational translate of one geometric sequence. It does not establish the
-sequence-level property asked for in E264, and any additional quantifiers
-implicit in “irrationality sequence” are absent from the paper.
-
-The potentially useful contribution is an irrationality-proof template. For a
+The argument is an irrationality-proof template. For a
 sequence $a=(a_n)$ one may introduce, at least formally,
 
 $$
@@ -149,19 +137,7 @@ explicit Padé approximants (**(2)** and **Theorem 1**), arithmetic control of
 their coefficients (**Theorem 1(b)**), a recurrence yielding denominator growth
 control (**Theorem 2** and **(10)**), a nonzero error of sufficiently rapid
 decay (**Theorem 3**), and a clearing factor $T_N$ that converts the
-approximation into nonzero integer linear forms (**Theorem 4**, pp. 257–258). An
-analogous package for $F_{n!}(x)=\sum_{n\ge1}x/(n!-x)$ could enter an E264
-argument at precisely the integer-linear-form step.
-
-The paper does not provide that package for factorials. Its key dilation law
-**(3)** depends on $q^{n+1}=q q^n$, while $(n+1)!=(n+1)n!$ has no fixed dilation
-parameter. Likewise, the explicit $Q_n$ in **(8)** and its recurrence in
-**Theorem 2** are built from Gaussian binomial coefficients and a fixed $q$.
-Although the paper notes $[n]_q!\to n!$ in **(6)** (p. 255), taking
-$q\downarrow1$ does not yield the E264 problem: the sequence in the summand
-remains $q^n$, not $[n]_q!$, and the decisive error factor $q^{-n(n+1)}$ in
-**Theorem 3** loses its decay in that limit. Thus the relation to E264 is
-methodological and comparative, not a reduction or partial resolution.
+approximation into nonzero integer linear forms (**Theorem 4**, pp. 257–258).
 
 **Results.**
 
@@ -175,11 +151,28 @@ are recorded above as the paper states them, as inputs it quotes from its
 references [4] and [5]; their proofs are not in this paper, apart from a short
 argument for Theorem 1(b).
 
-**Bears on.** [[../wiki/problems/irrationality/E1050/_index|#1050]] (Theorem 4
-with $q=2$, $r=3$ is the problem's series, which the introduction names as a
-special case), [[../wiki/problems/irrationality/E0264/_index|#264]] (context
-only: a constant shift of $q^n$, neither the factorial case nor the problem's
-predicate for $2^n$)
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context beside the library's Tschakaloff and $q$-series
+irrationality sources,
+[[tschakaloff_1919_arithmetic_properties_theta_series/_index|Tschakaloff (1919)]],
+[[zudilin_2005_tschakaloff_irrationality/_index|Zudilin (2005)]] and
+[[vaananen_2009_arithmetic_properties_qseries/_index|Väänänen's survey (2009)]].
+In the [[../wiki/research/g1_tower/tape_infinitude_form_l601/_index|G1 tower's tape-infinitude studies]],
+the
+[[../wiki/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|$q$-difference Tschakaloff transposition lead]]
+carries Zudilin's integer forms for the Tschakaloff series to the 2-adic
+place and surveys the published irrationality windows for $q$-series
+values; for the generalized $q$-logarithm, the linear-exponent class, it
+records integer bases only and no rational-base window in print.
+[[borwein_1991_irrationality_1_qn_r/theorem_4|Theorem 4]] is a result in
+that class: Padé approximants to $L_q^*(x)=\sum_{m\ge1}x^m/(q^m-1)$ make
+$\sum_{n\ge1}1/(q^n-r)$ irrational for every integer $q>1$, $q=2$
+included, and every nonzero rational $r\ne q^m$, with the finite
+irrationality measure of p. 258. The base must be an integer and every
+estimate is archimedean, so the paper gives no rational-base window and no
+2-adic statement; it is context, not a consumed result, and no lead or
+claim consumes it.

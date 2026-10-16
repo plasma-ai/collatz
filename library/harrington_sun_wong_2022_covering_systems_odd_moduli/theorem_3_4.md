@@ -47,9 +47,7 @@ None beyond the tree-diagram notation of Section 2.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: the cover
-  repeats the modulus $7$, so it is not a distinct covering and does not answer
-  Problem 7. Through
-  [[harrington_sun_wong_2022_covering_systems_odd_moduli/theorem_3_2|Theorem 3.2]],
-  a bound $\tau_p\le2$ for some odd prime $p$ would give a distinct odd
-  covering; this theorem gives $\tau_7\le6$.
+- [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's nonlift_congruence_cover route]]:
+  a possible technique source for its congruence covers, not consumed; the
+  [[harrington_sun_wong_2022_covering_systems_odd_moduli/_index|source card]]
+  states the fit.

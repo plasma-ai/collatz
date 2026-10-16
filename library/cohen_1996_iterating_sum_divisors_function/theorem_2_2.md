@@ -42,7 +42,3 @@ such primes.
 Dirichlet's theorem on primes in arithmetic progressions, used for the
 infinitude of primes $t\equiv1\pmod{21}$. Read depth: claims checked; the
 statement, the proof and the generalization were read on p. 94.
-
-## Bears on
-
-None of the corpus's Erdős problems directly.

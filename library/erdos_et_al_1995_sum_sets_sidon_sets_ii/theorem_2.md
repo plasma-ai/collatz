@@ -56,7 +56,3 @@ runs.
 ## Dependencies
 
 None outside the paper.
-
-## Bears on
-
-None among the corpus's problem pages: no problem page cites this result.

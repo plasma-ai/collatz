@@ -1,15 +1,20 @@
 ---
 name: erdos_1964_addition_residue_classes_mod
+title: "Erdős–Heilbronn (1964): On the addition of residue classes mod p"
 desc: |
   Shows every residue class mod p is a subset sum of any k distinct nonzero
   classes once k is at least 3(6p)^{1/2}, with an asymptotic count, and
-  conjectures the zero-sum threshold 2p^{1/2} for every modulus.
+  conjectures the zero-sum threshold 2p^{1/2} for every modulus. A possible
+  technique for the residue fiber counts of cycle-equation sums (L349 in the
+  cycle area G0); not consumed.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# erdos_1964_addition_residue_classes_mod
+# Erdős–Heilbronn (1964): On the addition of residue classes mod p
 
 [[_index|..]]
 
@@ -36,10 +41,10 @@ once k exceeds a constant times p^{1/2}; Theorem II proves the asymptotic F(N)
 best possible, since F((p-1)/2) = 0 for k < 2(p^{1/2}-1), and that Theorem II is
 best possible, since for p^{2/3} < k = O(p^{2/3}) the limit of p 2^{-k} F(0) as
 p tends to infinity exceeds 1. The proof of Theorem I is elementary; that of
-Theorem II uses finite Fourier series and diophantine approximation. For
-problem 540 this paper is the origin of the Erdős-Heilbronn conjecture
-that a set of size >> N^{1/2} in Z/NZ has a non-empty subset summing to zero,
-later proved for prime N by Olson and in general by Szemerédi.
+Theorem II uses finite Fourier series and diophantine approximation. This
+paper is the origin of the Erdős-Heilbronn conjecture that a set of size >>
+N^{1/2} in Z/NZ has a non-empty subset summing to zero, later proved for prime
+N by Olson and in general by Szemerédi.
 
 The retained folder-name PDF is the Rényi archive's eleven-page scan (Acta
 Arith. 9 (1964), no. 2, 149--159, DOI 10.4064/aa-9-2-149-159; received 22
@@ -65,26 +70,6 @@ not the article.
 
 Source: <https://users.renyi.hu/~p_erdos/1964-18.pdf>.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0540/_index|#540]].
-[[../wiki/problems/additive_combinatorics/E0476/_index|#476]]: the paper the 1980
-monograph cites as "[Er-He (64)]" for the problem's question and the one
-the 1965 lectures announce as "our paper will appear in Acta Arithmetica".
-What it prints is Theorem I (p. 149, read on the page image): "$F(N)>0$ if
-$k\geq3(6p)^{1/2}$", where $F(N)$ counts the solutions of
-$e_1a_1+\cdots+e_ka_k\equiv N\pmod p$ with $e_i\in\{0,1\}$ for $k$ distinct
-nonzero residue classes, so every residue class is a subset sum once
-$k\geq3(6p)^{1/2}$; this is the theorem the lectures report before stating
-their conjecture (73). The paper does not state the problem's question:
-neither the restricted sumset $A\hat{+}A$ nor the bound $2k-3$ appears on
-p. 149 or in the appendix "Unproved Conjectures" (pp. 158--159, read on the
-page images), whose Conjectures 1--4 concern the constant $2$ in Theorem I,
-the extremal alternating sequence, zero sums for composite moduli and one
-residue from each of $s$ blocks. The text layer of all eleven pages was
-searched for a restricted sum or the bound $2k-3$ (none); its only
-statement about sums of few summands is Davenport's theorem, applied in
-the proof of Lemma I.1 (p. 150) to sums of at most $r$ classes with
-repeated indices allowed.
-
 **Results.**
 
 - Theorem I (p. 149): F(N) > 0 if k >= 3(6p)^{1/2}: every residue class mod p
@@ -99,3 +84,23 @@ repeated indices allowed.
 - Conjecture 3 (p. 158): F(0) > 0 for k > 2p^{1/2}, p not necessarily prime,
   extended on p. 159 to finite abelian groups of composite order (result page
   [[erdos_1964_addition_residue_classes_mod/conjecture_3|conjecture_3]]).
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result. In
+[[../wiki/theory/g0_cycles/_index|the cycle area G0]] a cycle forces its carry
+sum rho(w) to vanish modulo every divisor m of D(w) = 2^E - 3^{|w|}, and
+[[../wiki/theory/g0_cycles/L349_ccet_order_leverage/_index|L349]] counts, for
+odd squarefree m prime to 3 and r >= 3, the tuples (x_1, ..., x_{r-1}) with
+3^{r-1} + sum_i 3^{r-1-i} 2^{x_i} in each residue class modulo m: its Theorem
+J bounds the deviation of every such fiber count from its density by
+additive characters, and J2 gives a criterion under which every residue class
+modulo m is attained. Theorems I and II are the classical prototype of both
+statements for subset sums: every residue class modulo a prime p is the sum
+of a subset of any k >= 3(6p)^{1/2} distinct nonzero classes, and when
+k^3 p^{-2} tends to infinity each class is hit by 2^k p^{-1}(1 + o(1))
+subsets, the second proved by finite Fourier series and diophantine
+approximation. The cycle sums are not subset sums of distinct residues: each
+summand ranges over a coset of the powers of 2 and the modulus need not be
+prime, so neither theorem applies as stated, and no claim or lead cites the
+source.

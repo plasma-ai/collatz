@@ -5,7 +5,7 @@ desc: |
   For a monotonic integer sequence with a_n >= n^{11/12} for all large n,
   the series of phi(n) and of sigma(n) over a_1 through a_n are both
   irrational; with a_n = n it gives the irrationality of the sum of
-  sigma(n)/n!, the case k = 1 of Problem 252.
+  sigma(n)/n!.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -71,10 +71,14 @@ with the constants of the sieve Lemma 2.32 (p. 644).
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0252/_index|#252]]: the sequence
-  $2,2,3,4,5,\ldots$ is monotonic with $a_n\ge n^{11/12}$, and its
-  $\sigma$-series is $\tfrac12\sum\sigma(n)/n!$, so $\sum\sigma(n)/n!$ is
-  irrational: the case $k=1$. The reduction to $a_n=n$ is this page's; the
-  paper does not state the $n!$ case. The paper proves nothing for
-  $k\ge2$: its closing remark (p. 646) on $\sigma_k(n)$ gives no proof and
-  no growth exponent, so it does not say whether $a_n=n$ would qualify.
+The sequence $2,2,3,4,5,\ldots$ is monotonic with $a_n\ge n^{11/12}$, and
+its $\sigma$-series is $\tfrac12\sum\sigma(n)/n!$, so $\sum\sigma(n)/n!$ is
+irrational. The reduction to $a_n=n$ is this page's; the paper does not
+state the $n!$ case. The paper proves nothing for $\sigma_k(n)$ with
+$k\ge2$: its closing remark (p. 646) gives no proof and no growth exponent,
+so it does not say whether $a_n=n$ would qualify.
+
+- [[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601]]:
+  context only: the rationality criterion of Lemmas 2.27 and 2.29 is an
+  archimedean template for seed irrationality; the source card states the
+  tie.

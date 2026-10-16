@@ -41,7 +41,7 @@ $a_k<n$ and the construction $a_k\le n$, as printed.
 theory*, A Survey of Combinatorial Theory (J. N. Srivastava et al., eds.),
 North-Holland (1973), Chapter 12, 117--138; printed p. 124 (PDF p. 8 of the
 22-page scan read for this page; printed p. $n$ is PDF p. $n-116$), read on the page
-image; erdosproblems.com's only key for Problem 537.
+image.
 
 **Read depth.** Claims checked: the paragraph was read clause by clause on
 the page image. Both steps are asserted ("it is easy to see"); no proof is
@@ -49,11 +49,10 @@ printed.
 
 ## Proof pointer
 
-None in the chapter. The at-most-two-solutions step is a two-line argument
-recorded on the page of
-[[../wiki/problems/integer_sequences/E0537/_index|Problem 537]]: if $p_1a_1=p_2a_2=p_3a_3=m$
-with distinct primes $p_i$ and $a_i$ of the form (4.4) in $(n/2,n)$, then
-$p_2$ and $p_3$ divide $a_1$, so $p_3>2p_2$ say, while $p_3/p_2=a_2/a_3<2$.
+None in the chapter. The at-most-two-solutions step is a two-line argument:
+if $p_1a_1=p_2a_2=p_3a_3=m$ with distinct primes $p_i$ and $a_i$ of the form
+(4.4) in $(n/2,n)$, then $p_2$ and $p_3$ divide $a_1$, so $p_3>2p_2$ say,
+while $p_3/p_2=a_2/a_3<2$.
 The positive density of the set (4.4) is Erdős's assertion; no published
 account by Ruzsa is cited.
 
@@ -61,13 +60,3 @@ account by Ruzsa is cited.
 
 None stated. The positive density of the integers (4.4) is used without
 proof.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0537/_index|Problem 537]]: the construction is the
-  status-defining disproof; the erdosproblems.com commentary reproduces the
-  argument.
-- Problem 536: the paragraph opens by noting that three solutions of
-  $pa_i=m$ would give three $a$'s with pairwise the same least common
-  multiple, the question of that problem, which Ruzsa's set leaves open;
-  listed on the card, not assessed here.

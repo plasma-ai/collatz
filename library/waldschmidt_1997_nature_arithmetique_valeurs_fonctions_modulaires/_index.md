@@ -1,15 +1,20 @@
 ---
 name: waldschmidt_1997_nature_arithmetique_valeurs_fonctions_modulaires
+title: "Waldschmidt (1997): Sur la nature arithmétique des valeurs de fonctions modulaires"
 desc: |
-  Bourbaki seminar exposé of Nesterenko's theorem that q, P(q), Q(q), R(q)
-  contain three algebraically independent numbers, with its consequences
-  for elliptic periods, pi and e to the pi, and theta values.
+  Bourbaki exposé of Nesterenko's theorem: for complex or p-adic q with
+  0 < |q| < 1, at least three of q, P(q), Q(q), R(q) are algebraically
+  independent, with consequences for elliptic periods, pi and e^pi, and
+  theta values; transcendence-method context for the corpus's
+  Mahler-function and q-series value sources.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T07:45:00Z
 updated: 2026-10-08T15:23:53Z
 ---
 
-# waldschmidt_1997_nature_arithmetique_valeurs_fonctions_modulaires
+# Waldschmidt (1997): Sur la nature arithmétique des valeurs de fonctions modulaires
 
 [[_index|..]]
 
@@ -78,11 +83,6 @@ sur $\mathbb Q$ du corps $\mathbb Q(q,P(q),Q(q),R(q))$ est au moins égal à 3."
   independence, Proposition 4 (pp. 127--128). Nesterenko's zero estimate
   ([2], Theorem 3) is stated as Théorème 5 in section 3.1 (p. 128).
 
-The exposé does not mention the divisor-sum series
-$\sum_{n\ge1}\sigma(n)/2^n$ itself; its bearing on Problem 250 is as an
-independent exposition of the theorem whose Corollary 2 makes that number
-transcendental.
-
 ## Compiled scope
 
 Only Théorème 4 is extracted; for complex $q$ it restates Nesterenko's
@@ -90,9 +90,31 @@ Theorem 1, and the exposé states it for $p$-adic $q$ as well.
 The exposé's proof sections were not checked. Its role here is exposition:
 a Bourbaki seminar exposé of November 1996 restating the theorem.
 
-**Bears on.** [[../wiki/problems/irrationality/E0250/_index|#250]], as an exposition of
-the theorem behind the transcendence of the problem's number; it records no
-new result about the problem.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only; no claim or lead consumes the exposé. The corpus
+reads transcendence and irrationality of series values through Mahler's method
+and the q-series literature:
+[[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]
+reads the rational/transcendental dichotomy of
+[[nishioka_1996_lnm1631/_index|Nishioka's monograph]] through two carded
+carriers,
+[[nishioka_1996_algebraic_independence_mahler_values/_index|Nishioka (1996)]]
+is the general archimedean reference on algebraic independence of Mahler
+values that
+[[../wiki/theory/g1_tower/L696_doubling_ladder_mahler_class/audit|L696's literature audit]]
+lists, and
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the Tschakaloff ramp-seed lead]]
+locates the p-adic Tschakaloff literature through
+[[vaananen_2009_arithmetic_properties_qseries/_index|Väänänen's q-series survey]].
+The exposé reports a different method, Nesterenko's algebraic independence of
+the Ramanujan values $P(q),Q(q),R(q)$ through Philippon's criterion and a zero
+estimate, and Théorème 4 as the exposé states it covers $p$-adic $q$ with
+$0<|q|<1$ as well as complex $q$. Théorème 4 concerns the Eisenstein series
+$P,Q,R$ and, through them, theta values; none of the statements carded here
+concerns Mahler functions or the Tschakaloff function, the series whose values
+L699 and the lead study. The theorem is carded at its source,
+[[nesterenko_1996_modular_functions_transcendence_questions/_index|Nesterenko (1996)]].

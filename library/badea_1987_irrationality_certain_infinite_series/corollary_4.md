@@ -43,10 +43,3 @@ print and the short proof was followed.
 
 [[badea_1987_irrationality_certain_infinite_series/corollary_1|Corollary 1]]
 and the identity $F_{2k+1}=F_k^2+F_{k+1}^2$.
-
-## Bears on
-
-- [[../wiki/problems/irrationality/E0267/_index|Problem 267]]: the index
-  sequence $n_k=2^k+1$ has $n_{k+1}/n_k\ge5/3$ for $k\ge1$, so the
-  corollary answers the problem yes for that single sequence. It says
-  nothing about other index sequences.

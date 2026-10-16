@@ -46,8 +46,10 @@ for the natural logarithm, yet $\Sigma(\mathrm{Pow}(\{3\};s))$ consists of
 integers with base-$3$ digits $0$ and $1$ and has density zero. So the
 conjecture as printed fails, and the intended threshold is presumably
 $1/\log2$, the threshold of the related question of Burr, Erdős, Graham and
-Li recorded on the Problem 125 page. The example $\{3,9,81,104\}$ of the
-remark has $\sum1/\log a\approx1.81$, above both thresholds.
+Li recorded on the
+[[burr_1996_complete_sequences_sets_integer_powers/_index|Burr–Erdős–Graham–Li card]].
+The example $\{3,9,81,104\}$ of the remark has
+$\sum1/\log a\approx1.81$, above both thresholds.
 
 **Source.** Conjecture 1 and the remark after it, p. 257, of Giuseppe Melfi,
 *On certain positive integer sequences*, Riv. Mat. Univ. Parma (7) 3\*
@@ -69,14 +71,6 @@ The remark rests on [11], cited above.
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0125/_index|Problem 125]]: the
-  problem asks whether $A+B$ has positive lower density, where $A$ and $B$
-  are the integers with only the digits $0,1$ in base $3$ and in base $4$.
-  For the bases $\{3,4\}$, which are coprime with
-  $1/\log3+1/\log4\approx1.63$, above both $\log2$ and $1/\log2$, the
-  conjecture asserts positive lower density for
-  $\Sigma(\mathrm{Pow}(\{3,4\};s))$, a subset of $A+B$ for every $s\ge1$
-  (an observation of this page), so it would answer Problem 125 yes. The
-  Problem 125 page records a disproof, lower density zero for $A+B$, given
-  in Lean with no refereed publication; if that result holds, Conjecture 1
-  fails at $\{3,4\}$ under either threshold.
+Context for
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/stewart_two_base_engine/_index|L568's Stewart two-base lead]],
+as the source card explains; no lead or claim consumes it.

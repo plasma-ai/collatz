@@ -81,8 +81,6 @@ structure only.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0731/_index|Problem 731]]: the
-  paper states (p. 7) that its three conclusions on the problem's least
-  non-divisor depend on this theorem; it supplies the Chebyshev and
-  Paley--Zygmund steps in the proof of
-  [[li_2026_resolution_erdos_problem_731_under_dyadic/theorem_1_3|Theorem 1.3]].
+- [[../wiki/theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]]:
+  a possible multi-base digit technique beside its Kummer carry ledger, not a
+  consumed result, as the source card says.

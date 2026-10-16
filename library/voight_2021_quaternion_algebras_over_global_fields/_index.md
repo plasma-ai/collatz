@@ -1,16 +1,20 @@
 ---
 name: voight_2021_quaternion_algebras_over_global_fields
-title: "Voight: Quaternion algebras over global fields"
+title: "Voight (2021): Quaternion algebras over global fields"
 desc: |
   Classifies quaternion algebras over global fields by even ramification sets,
   proving the rational case via Hilbert reciprocity and Hasse–Minkowski; the
-  reciprocity feeds the E940 quartic-complement lemma.
+  Hilbert-symbol product formula, derived here from quadratic reciprocity, is
+  a possible framing of the Legendre case table of L73 and the forced prime
+  classes of L74 for the divisors of 2^n - 3^k.
+tags: []
+sources: []
 license: CC-BY-NC-4.0
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T17:15:47Z
 ---
 
-# Voight: Quaternion algebras over global fields
+# Voight (2021): Quaternion algebras over global fields
 
 [[_index|..]]
 
@@ -169,63 +173,30 @@ the proofs of Main Theorem 14.6.1 and Theorem 14.6.9 lie outside the chapter.
 - [[voight_2021_quaternion_algebras_over_global_fields/main_theorem_14_7_4|Main Theorem 14.7.4 (p. 234)]]: Hasse--Schilling,
   $\operatorname{nrd}(B^\times)=F^\times_{>_\Omega0}$.
 
-**Bears on.**
-
-- [[../wiki/problems/diophantine_problems/E0940/_index|#940]]: the corpus's
-  research note on the quartic complement cites Proposition 14.2.1 and
-  Corollary 14.2.3 for one step of its $r=4$ argument, that a positive
-  definite rational quaternary form of square determinant is anisotropic at
-  some finite place. The chapter supplies only the reciprocity law to that
-  step and contains no result about $r$-powerful numbers; the section below
-  records the relation.
-
-## Relation to E940
-
-This source bears on [[../wiki/problems/diophantine_problems/E0940/_index|Problem 940]].
-
-[[../wiki/research/erdos_940/quartic_complement|The E940 quartic-complement note]]
-uses Proposition 14.2.1 and Corollary 14.2.3 directly in its $r=4$ elimination
-lemma. For a positive-definite rational quaternary quadratic form of square
-determinant, the associated quaternion algebra is ramified at the real place;
-Hilbert reciprocity forces ramification at some finite place. This contradicts
-the local isotropy forced by a putative representation in the chosen congruence
-class and is one ingredient in the proposed positive-lower-density complement
-theorem for sums of four 4-powerful numbers. The source supplies the reciprocity
-theorem, not the E940-specific local calculations or density argument.
-
-Write E940’s set as
-
-$$
-\mathcal P_r=\{m\in\mathbb Z_{\ge0}: v_p(m)=0\text{ or }v_p(m)\ge r\text{ for every prime }p\},\qquad
-\mathcal S_r=\bigcup_{k=0}^{r}\underbrace{(\mathcal P_r+\cdots+\mathcal P_r)}_{k\text{ summands}}.
-$$
-
-E940 asks, for every $r\ge3$, whether infinitely many integers lie outside
-$\mathcal S_r$ and whether $\mathcal S_r$ has natural density zero. The chapter
-neither introduces $\mathcal P_r$ nor estimates
-$|\mathcal S_r\cap[1,X]|$; consequently none of its classification, reciprocity,
-or norm theorems proves a density statement for E940.
-
-The nearest result is Theorem 14.3.8 (p. 226), an exact characterization of sums
-of three squares. It concerns quadratic variables and all integers, not sums of
-three $3$-powerful numbers. Even if a proposed E940 argument reduced some
-auxiliary condition to the rational solvability of a quadratic form, Theorem
-14.3.3 (p. 223; proof p. 225) or Theorem 14.6.9 (p. 233) could replace that
-rational solvability question by local ones. Proposition 14.6.7 (p. 232) could
-likewise test a quadratic-field embedding or norm construction through ramified
-places, and Main Theorem 14.7.4 (p. 234) could characterize reduced norms by
-signs at ramified real places. These tools might certify individual auxiliary
-representations, but they supply neither uniform integral control nor bounds for
-the number of represented integers.
-
-In particular, Hasse–Minkowski concerns isotropy over a global field, whereas
-E940 imposes integral prime-exponent restrictions on each summand. The passage
-from rational to integral solutions in Theorem 14.3.8 uses a special
-maximal-order argument for three squares and does not extend here to higher
-powers or to $r$-powerful summands. The paper was therefore consulted as
-background for possible local obstructions and norm-form reformulations; its
-relation to the unresolved density problem is indirect and weak.
-
 No file of this source is held: its CC BY-NC 4.0 license is not an open license
 under the library's holding policy, and the card cites the edition it names
 above.
+
+## Bears on
+
+**Bears on.** A thin link and a possible framing, not a consumed result. For a
+prime $p$ dividing $D=2^n-3^k$,
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]](vi)
+gives $(2|p)^n=(3|p)^k$ and reads off the class of $p$ modulo 8, 12 or 24
+through quadratic reciprocity and its supplementary laws, and
+[[../wiki/theory/g0_cycles/L74_forced_prime_classes/_index|L74]] forces prime
+factors of $D$ into classes through the Jacobi symbols $(2|\cdot)$ and
+$(-1|\cdot)$ and the residues of $D$ modulo 8 and 3, with the sign of $D$
+changing what is forced.
+[[voight_2021_quaternion_algebras_over_global_fields/proposition_14_2_1|Proposition 14.2.1]]
+packages quadratic reciprocity and its supplement as one product formula,
+$\prod_v(a,b)_v=1$ over the places of $\mathbb Q$. Read at $(2,D)$ and
+$(-1,D)$, with $D$ odd, the symbol at 2 is fixed by the class of $D$ modulo 8,
+the symbol at infinity is $-1$ only for $(-1,D)$ with $D<0$, and the symbol at
+an odd prime $p$ is $(2|p)^{v_p(D)}$ or $(-1|p)^{v_p(D)}$, so the formula
+restates the two Jacobi-symbol steps of L74, the sign of $D$ entering through
+the archimedean factor (an observation of this card). The chapter derives the
+formula from quadratic reciprocity and leaves the other cases with
+$a\in\{-1,2\}$, the ones this reading uses, to its Exercise 14.1, so it adds no
+input the two claims lack, and it says nothing about $2^n-3^k$ or cycles. No
+claim or lead cites the source.

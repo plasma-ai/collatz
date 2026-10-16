@@ -46,11 +46,3 @@ None in the paper.
 ## Dependencies
 
 None stated.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0329/_index|Problem 329]]: the second
-  assertion says that the $\limsup$ the problem asks about can be positive,
-  without a value. The problem page records later constructions with explicit
-  values; the first assertion concerns the $\liminf$, which the problem does
-  not ask about.

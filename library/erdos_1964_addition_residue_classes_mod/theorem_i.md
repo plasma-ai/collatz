@@ -23,6 +23,14 @@ $a_1=1,a_2=-1,a_3=2,a_4=-2,\ldots$, $a_k=(-1)^{k-1}[\tfrac12(k+1)]$, an easy
 calculation gives $F(\tfrac12(p-1))=0$ if $k<2(p^{1/2}-1)$ (p. 149).
 Theorem II (p. 149) gives $F(N)=2^kp^{-1}(1+o(1))$ if $k^3p^{-2}\to\infty$.
 
+Applying the theorem to the $k-1$ residues $a_2,\ldots,a_k$ with
+$N=-a_1\ne0$ shows that any $k\ge3(6p)^{1/2}+1$ distinct nonzero residues
+modulo a prime $p$ contain a nonempty zero-sum subset (an observation made
+here; $F(N)$ counts the empty choice, which matters only for $N=0$; the paper
+states its Conjecture 3 with the constant $2$ directly). Balandraud's history
+credits the paper with the upper bound $3\sqrt{6p}$ for the size of a
+zero-sum free set.
+
 **Source.** P. Erdős and H. Heilbronn, *On the addition of residue classes
 mod $p$*, Acta Arith. 9 (1964), no. 2, 149--159, DOI 10.4064/aa-9-2-149-159
 (received 22 August 1963); Theorem I on printed p. 149 (PDF p. 1 of the
@@ -46,12 +54,7 @@ None outside the paper.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0540/_index|Problem 540]]: applying the theorem
-  to the $k-1$ residues $a_2,\ldots,a_k$ with $N=-a_1\ne0$ shows that any
-  $k\ge3(6p)^{1/2}+1$ distinct nonzero residues modulo a prime $p$ contain a
-  nonempty zero-sum subset (an observation made here; $F(N)$ counts the
-  empty choice, which matters only for $N=0$; the paper states its
-  Conjecture 3 with the constant $2$ directly). This is the first bound
-  behind the problem for prime moduli; Balandraud's history credits the
-  paper with the upper bound $3\sqrt{6p}$ for the size of a zero-sum free
-  set.
+A possible technique for the residue fiber counts of cycle-equation sums in
+[[../wiki/theory/g0_cycles/L349_ccet_order_leverage/_index|L349]], as the
+[[erdos_1964_addition_residue_classes_mod/_index|source card]] explains; no
+claim or lead cites it.

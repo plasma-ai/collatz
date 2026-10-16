@@ -59,13 +59,3 @@ integers, Acta Arith. 174 (2016), no. 4, 309--338,
 doi:10.4064/aa8125-4-2016; the edition read and its page numbers are named
 on the
 [[konieczny_2016_sets_recurrence_as_bases_positive_integers/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E1147/_index|Problem 1147]]: the lemma
-  is the step by which
-  [[konieczny_2016_sets_recurrence_as_bases_positive_integers/proposition_1_3|Proposition 1.3]]
-  and
-  [[konieczny_2016_sets_recurrence_as_bases_positive_integers/theorem_a4|Theorem (A4 reiterated)]]
-  treat thresholds tending to $0$, such as the problem's $1/\log n$; on its
-  own it decides no value of $\alpha$.

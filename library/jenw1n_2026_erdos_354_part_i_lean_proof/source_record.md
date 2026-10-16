@@ -1,6 +1,6 @@
 ---
 name: jenw1n_2026_erdos_354_part_i_lean_proof/source_record
-title: Source record for the Conjectures.io proof of Problem 354 part (i)
+title: Source record for JenW1N's Conjectures.io proof, record 815c1d5f
 desc: |
   Record identity, Conjectures.io's dates and review decision, its verification
   report, the task's pinned statement and the public standing of the result
@@ -13,8 +13,8 @@ updated: 2026-10-05T05:52:35Z
 
 **Source type.** Lean 4 proof file published by a bounty-site result
 record; no PDF or write-up exists. Conjectures.io's results listing shows no
-"Read explanation (PDF)" link for this record (records for Problems 944
-and 96 have one), the result and solution pages link no `/papers/` file,
+"Read explanation (PDF)" link for this record (some other records have
+one), the result and solution pages link no `/papers/` file,
 and Conjectures.io's contribution index for `erdos-354-parts-i` lists no
 contributions. The file is not held in the library; its URL, size and SHA-256
 are on the [source card](_index.md). All facts below were read on 2026-09-28
@@ -113,28 +113,19 @@ located full proof claim posted on September 13, with a linked repository
 created September 12, is later than acceptance. These findings are bounded
 by the sources inspected, including some unavailable full texts and
 incomplete social-search coverage; they are not a guarantee of absolute
-novelty." The note's sources are the erdosproblems.com page,
-arXiv:2607.14071v4 ("Fan v4"), the part (ii) repository, the erdosproblems.com
-proof-claims tab and Conjectures.io's review policy document
+novelty." The note's sources include arXiv:2607.14071v4 ("Fan v4"), the
+part (ii) repository and Conjectures.io's review policy document
 (`docs/MANUAL_REVIEW_CRITERIA.md` of `conjectures-io/conjectures-validator`
 at commit `076ead3c`).
 
-**Public standing on 2026-09-28.** erdosproblems.com/354: OPEN, "This is
-open, and cannot be resolved with a finite computation", last edited 1
-December 2025; the commentary does not mention this record; the
-proof-claims tab lists one full-proof claim (Yu and Chen, submitted
-2026-09-13), not this one; the thread's latest comment (5 September 2026)
-concerns the part (ii) formalization. The community database
-`teorth/erdosproblems`, `data/problems.yaml` entry 354 (copy read
-2026-09-27): status open (2025-08-31), formal status unformalized,
-formalized yes (2025-09-05). formal-conjectures: `erdos_354.parts.i` and
-`erdos_354.parts.ii` both `research open` with `answer(sorry)` on `main`;
-PR #6433 (opened 2026-09-20, labels `erdos-problems`, `solution found`)
-proposes recording an affirmative part (i) from the Yu--Chen repository,
-not from this record, with issue #6431 (2026-09-20, no labels) as its
-discussion; both open. No refereed publication, preprint, expert comment
-or independent replay of this proof was found; the dated search scope is
-on the problem page.
+**Public standing on 2026-09-28.** formal-conjectures:
+`erdos_354.parts.i` and `erdos_354.parts.ii` both `research open` with
+`answer(sorry)` on `main`; PR #6433 (opened 2026-09-20, labels
+`erdos-problems`, `solution found`) proposes recording an affirmative part
+(i) from the Yu--Chen repository, not from this record, with issue #6431
+(2026-09-20, no labels) as its discussion; both open. No refereed
+publication, preprint, expert comment or independent replay of this proof
+was found.
 
 **Acceptance.** Conjectures.io's kernel check, static scan, manual review and
 payment, as recorded above, are reported, not counted. Acceptance rests on this

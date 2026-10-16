@@ -3,7 +3,7 @@ name: adamczewski_2026_erdos126/main_theorem
 title: The quadratic prime-support bound
 desc: |
   Proves a square-root lower bound for the number of primes dividing
-  off-diagonal pair sums, resolving Erdős Problem 126.
+  off-diagonal pair sums.
 created: 2026-09-05T05:03:38Z
 updated: 2026-10-08T14:42:33Z
 ---
@@ -27,7 +27,7 @@ absolute."
 
 The print lets $\mathbb N$ contain $0$: §2 (p. 3) removes $0$ from $A$ and
 restores it at the end. It concludes, also on p. 1, that the extremal
-function $f(n)$ of Problem 126 satisfies $f(n)\gg\sqrt n$ and hence
+function $f(n)$ satisfies $f(n)\gg\sqrt n$ and hence
 $f(n)/\log n\to\infty$; the print does not define $f(n)$ itself.
 
 **Explicit constants** (derived on this page, not printed). Write $S(A)$ for
@@ -42,8 +42,8 @@ $$
 $$
 
 The additive $2$ is needed: $A=\{0,1\}$ has empty $S(A)$. With $f(n)$ the
-least value of $|S(A)|$ over $n$-element sets, as on the problem page, this
-gives $f(n)\geq\sqrt{(n-2)/3}$ for $n\geq2$. The same constants appear as
+least value of $|S(A)|$ over $n$-element sets, this gives
+$f(n)\geq\sqrt{(n-2)/3}$ for $n\geq2$. The same constants appear as
 `card_le_three_sq` and `quadraticBound` in the pinned formal module named on
 the source card.
 
@@ -86,10 +86,6 @@ kernel identity]] of the same exposition; elementary prime factorization.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0126/_index|Problem 126]]: the
-  problem asks whether $f(n)/\log n\to\infty$, where $f(n)$ is the largest
-  number such that every $n$-element set of natural numbers has at least
-  $f(n)$ distinct prime factors in its product of off-diagonal pair sums.
-  That number is the least $|S(A)|$ over such sets, so the theorem gives
-  $f(n)\gg\sqrt n$ and answers the question affirmatively. The exposition is
-  not refereed; the problem's standing is recorded on its claim pages.
+- [[erdos_stewart_tijdeman_1988_many_solutions/_index|Erdős–Stewart–Tijdeman (1988)]]
+  and the [[diophantine_s_unit|S-unit shelf]]: S-unit context only, as the
+  [[adamczewski_2026_erdos126/_index|source card]] says.

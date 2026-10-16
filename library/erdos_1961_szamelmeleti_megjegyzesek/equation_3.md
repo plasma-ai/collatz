@@ -4,8 +4,7 @@ title: "Equation (3): the sum over primes p < x of the least quadratic nonresidu
 desc: |
   Erdős's theorem that the least quadratic nonresidue n_2(p), summed over
   the primes p < x, is (1 + o(1)) (x / log x) times the sum of p_k / 2^k
-  over the primes p_k; the case k = 2 of Problem 980, and the theorem that
-  gives the constant of Problem 251 its arithmetic meaning.
+  over the primes p_k, the mean least quadratic nonresidue over the primes.
 created: 2026-10-08T14:30:02Z
 updated: 2026-10-08T14:30:02Z
 ---
@@ -97,12 +96,7 @@ Rényi's form (Lemma 1); Vinogradov's bound (1). Nothing in this wiki.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0980/_index|Problem 980]]: (3) is
-  the problem's asymptotic for $k=2$, with $c_2=\sum_{k\ge1}p_k/2^k$; it is
-  the case $k=2$ of the paper's own conjecture
-  [[erdos_1961_szamelmeleti_megjegyzesek/conjecture_4|(4)]].
-  It proves nothing for $k>2$.
-- [[../wiki/problems/irrationality/E0251/_index|Problem 251]]: the constant
-  of (3) is the number $\sum_{n\ge1}p_n/2^n$ whose irrationality the
-  problem asks about. (3) gives that number its meaning as the mean least
-  quadratic nonresidue and says nothing about its irrationality.
+- [[../wiki/research/wall/wallk/anchored_census_transport_l273/leads/hasse_even_order_density/_index|The Hasse even-order density lead]]:
+  context only, a density of primes defined by residue conditions, as the
+  [[erdos_1961_szamelmeleti_megjegyzesek/_index|source card]] explains; not
+  consumed.

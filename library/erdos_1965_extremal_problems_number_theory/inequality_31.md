@@ -2,7 +2,7 @@
 name: erdos_1965_extremal_problems_number_theory/inequality_31
 title: "Inequality (31): h(n) >= n^(1/3) for subsets of n reals whose equal subset sums have equally many summands"
 desc: |
-  Erdős's 1965 definition of the function erdosproblems.com calls h(n), the
+  Erdős's 1965 definition of the function h(n), the
   largest k such that any n reals contain k of them two of whose subset sums
   agree only when they have the same number of summands, with the lower bound
   n^(1/3) by the rotation method and the report h(n) < c n^(5/6).
@@ -52,13 +52,11 @@ proved $h(n)<c\sqrt n$" (the print's $e$ in Choi's bound, unlike the $c$ of
 Straus's, is evidently a misprint for a constant), citing E. Straus, On a
 problem in combinatorial number
 theory, J. Math. Sci. 1 (1966), 77--80.
-Choi's paper is filed as
-[[additive_combinatorics/choi_1974_extremal_problem_number_theory/_index|choi_1974_extremal_problem_number_theory]]
-(J. Number Theory 6 (1974), 105--111); its estimate (1) on printed p. 105
+Choi's paper is S. L. G. Choi, *On an Extremal Problem in Number Theory*,
+J. Number Theory 6 (1974), 105--111; its estimate (1) on printed p. 105
 (PDF p. 1), read clause by clause on the page image at 150 dpi, is
-$h(n)\gg n^{1/3}(\log n)^{1/3}$ for sets of $n$ nonzero integers, cites this
-paper as [1] for its bound (2) $h(n)\gg n^{1/3}$, and is paged on
-[[additive_combinatorics/choi_1974_extremal_problem_number_theory/estimate_1|estimate_1]];
+$h(n)\gg n^{1/3}(\log n)^{1/3}$ for sets of $n$ nonzero integers, and it
+cites this paper as [1] for its bound (2) $h(n)\gg n^{1/3}$;
 the Additions' exponent $1$ on the logarithm is not what Choi's paper
 prints.
 
@@ -66,8 +64,7 @@ prints.
 Pure Math. VIII (Theory of Numbers), Amer. Math. Soc. (1965), 181--189, DOI
 10.1090/pspum/008/0174539; printed p. 188 (PDF p. 8 of the eleven-page
 scan read for this page) and the Additions on printed p. 190 (PDF p. 10), read on
-the page images (the exponents at 300 dpi); the erdosproblems.com key [Er65] for
-Problem 789.
+the page images (the exponents at 300 dpi).
 
 **Read depth.** Claims checked: the definition, (29), (31) and the
 surrounding sentences were read clause by clause on the page image. The
@@ -86,16 +83,3 @@ here.
 ## Dependencies
 
 The method of Theorem 2; reference [5] of the paper for the upper bound.
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0789/_index|Problem 789]]: the origin of the
-  problem's $h(n)$ (for reals), the lower bound $n^{1/3}$ erdosproblems.com
-  quotes as Erdős's, and the 1965 upper bound $n^{5/6}$ from the Hungarian
-  paper; the Additions' report of Choi's improvement, printed as $n^{1/3}\log n$
-  although Choi's paper proves $(n\log n)^{1/3}$, and of Straus's $n^{1/2}$
-  is a later layer; Choi's bound is paged as the
-  [[additive_combinatorics/choi_1974_extremal_problem_number_theory/estimate_1|estimate (1)]]
-  of
-  [[additive_combinatorics/choi_1974_extremal_problem_number_theory/_index|choi_1974_extremal_problem_number_theory]]
-  (printed p. 105, PDF p. 1, page image).

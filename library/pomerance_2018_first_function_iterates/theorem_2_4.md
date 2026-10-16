@@ -61,9 +61,5 @@ its structure only.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0955/_index|Problem 955]]: the
-  theorem assumes the problem's statement (Conjecture 2.3) and derives a
-  consequence from it; it gives no evidence for or against the problem.
-- [[../wiki/problems/arithmetic_functions/E0410/_index|Problem 410]]:
-  background only. The theorem concerns iterates of $s=\sigma-\mathrm{id}$,
-  not of $\sigma$, and is conditional.
+Context only, through the source card's tie to the
+[[../wiki/problems/collatz/no_divergent_orbit/_index|no-divergent-orbit problem]].

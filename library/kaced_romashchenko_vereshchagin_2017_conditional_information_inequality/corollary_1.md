@@ -74,8 +74,3 @@ Remark 1.
 ## Dependencies
 
 [[kaced_romashchenko_vereshchagin_2017_conditional_information_inequality/theorem_1|Theorem 1]].
-
-## Bears on
-
-The corollary bears on no Erdős problem directly, and no problem page in the
-corpus cites it.

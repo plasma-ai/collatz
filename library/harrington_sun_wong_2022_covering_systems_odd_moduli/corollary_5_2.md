@@ -48,8 +48,7 @@ of the same paper.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: by
-  [[harrington_sun_wong_2022_covering_systems_odd_moduli/theorem_3_2|Theorem 3.2]],
-  $\tau_p\le2$ for one odd prime $p$ would give a distinct odd covering. The
-  corollary bounds $\tau_p$ by $p-1$, which is above $2$ for every $p\ge7$, so
-  it does not answer Problem 7.
+- [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's nonlift_congruence_cover route]]:
+  a possible technique source for its congruence covers, not consumed; the
+  [[harrington_sun_wong_2022_covering_systems_odd_moduli/_index|source card]]
+  states the fit.

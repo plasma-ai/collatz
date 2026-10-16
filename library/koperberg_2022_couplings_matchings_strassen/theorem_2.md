@@ -61,4 +61,7 @@ doi:10.1016/j.spl.2024.110089. The edition read is named on the
 
 ## Bears on
 
-None. The paper names no Erdős problem, and no problem page cites it.
+Context only, for the Hall-type step behind the Tarski alternative on the
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|Tarski-side lead on L526]],
+as the [[koperberg_2022_couplings_matchings_strassen/_index|source card]]
+explains.

@@ -79,13 +79,6 @@ nothing.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0476/_index|Problem 476]]:
-  with $k=1$ and $A_0=A_1=A$, $|A|\ge2$, the recursion gives $b'_0=|A|$
-  and $b'_1=|A|-1$, and the bound reads $|A\hat{+}A|\ge\min(p,2|A|-3)$,
-  the problem's inequality; the paper records this route as the case $s=2$
-  of
-  [[alon_1996_polynomial_method_restricted_sums_congruence_classes/theorem_3_3|Theorem 3.3]]
-  (p. 411), which it derives from this theorem with all $A_i=A$. The
-  sharpness example at $k=1$, $A=\{1,\ldots,b\}$, is a translate of the
-  extremal set $\{0,1,\ldots,b-1\}$ that the problem page cites for
-  sharpness.
+- [[../wiki/theory/g0_cycles/L59_unipotent_transfer_matrix_identity/_index|L59]]:
+  context only, a possible technique for counting the residues mod p that
+  cycle numerators cover, as the source card says.

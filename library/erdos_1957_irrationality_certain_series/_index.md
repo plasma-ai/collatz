@@ -1,15 +1,20 @@
 ---
 name: erdos_1957_irrationality_certain_series
+title: "Erdős (1957): On the irrationality of certain series"
 desc: |
-  Proves the exponent variants (one over t to the phi(n), one over t to the
-  sigma(n)) irrational and bounds the algebraic degree of sparse power
-  series, while restating the totient and divisor-sum series as unproved.
+  Proves the sums of 1/t^phi(n) and 1/t^sigma(n) irrational and shows that a
+  sparse series sum 1/t^(n_k) with limsup n_k/k^l infinite satisfies no
+  integer equation of degree at most l, by digit criteria for sparse series;
+  restates the totient and divisor-sum series as unproved. Context for the
+  lacunary 2-adic tape seeds of L527's Tschakaloff lead.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T07:21:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# erdos_1957_irrationality_certain_series
+# Erdős (1957): On the irrationality of certain series
 
 [[_index|..]]
 
@@ -31,12 +36,12 @@ factorial is irrational for every k, proved for k equal to one and two.
 
 [[erdos_1957_irrationality_certain_series/theorem_1|theorem_1]]: Proves that the sums of one over t to the phi(n) and one over t to the
 sigma(n) are irrational for every integer base t above one; an exponent
-variant, not the totient or divisor-sum series of problems 249 and 250.
+variant, not the series with phi(n) or sigma(n) as coefficients.
 
 [[erdos_1957_irrationality_certain_series/theorem_2|theorem_2]]: Proves that the sum of one over t to the n_k satisfies no integer
 polynomial equation of degree at most l when n_k over k to the l has
-limit superior infinity, and states the algebraicity question of
-problem 247.
+limit superior infinity, and asks whether such a sum can be algebraic
+when n_k over k has limit superior infinity.
 
 ***
 
@@ -121,17 +126,31 @@ Every statement above was read on the page images. The proofs of Lemmas
 2--4 and of Theorems 1--2 were read for their structure, which the result
 pages summarize with the paper's equation numbers and page pointers; no
 proof is rewritten in full and none has been independently reviewed.
-Nothing in the paper decides an erdosproblems.com problem's status: for problems
-249 and 250 it supplies restatements and exponent variants, for problem
-252 a statement of the conjecture, and for problem 247 a partial result.
-
-**Bears on.** [[../wiki/problems/irrationality/E0249/_index|#249]],
-[[../wiki/problems/irrationality/E0250/_index|#250]] and
-[[../wiki/problems/irrationality/E0069/_index|#69]] (the p. 212 restatements; Theorem 1
-is an exponent variant for #249 and #250),
-[[../wiki/problems/irrationality/E0252/_index|#252]] (the p. 213 statement of the
-conjecture), [[../wiki/problems/irrationality/E0247/_index|#247]] (the p. 213 question
-and Theorem 2).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, not a consumed result.
+[[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601]] states the
+tower kill L527 as the demand that the $2$-adic seed of every parity word with
+DIV* and H1 have infinitely many nonzero binary digits. The growing-gap
+extension of
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's tschakaloff_ramp_seed_irrationality lead]]
+treats words whose runs and gaps grow linearly: their seeds are $2$-adic sums
+of terms $(1-2^{-g_{j-1}})2^{r_j}3^{-A_j}$ with $r_j$ and $A_j$ quadratic in
+the block index $j$, lacunary in the $2$-adic metric, and the lead writes them
+as two values of a Tschakaloff series and gives a conditional tier-0
+candidate proof of their irrationality on part of the parameter range.
+[[erdos_1957_irrationality_certain_series/theorem_2|Theorem 2]] is the real
+counterpart for sparse series: if $\limsup n_k/k^l=\infty$, then
+$\sum_k1/t^{n_k}$ satisfies no integer equation of degree at most $l$, so
+exponents of quadratic growth already give irrationality. Its series are real,
+at an integer base, with coefficients $0$ and $1$, and its criteria,
+[[erdos_1957_irrationality_certain_series/lemma_1|Lemma 1]] and
+[[erdos_1957_irrationality_certain_series/lemma_4|Lemma 4]], read the
+Archimedean tails of the base-$t$ expansion; the seeds are $2$-adic, with
+powers of $3$ in the denominators of their terms. So no statement transfers,
+and the paper offers a technique to weigh, not a result any lead consumes. No
+claim or lead cites it.

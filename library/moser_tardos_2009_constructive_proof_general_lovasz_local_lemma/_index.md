@@ -1,14 +1,20 @@
 ---
 name: moser_tardos_2009_constructive_proof_general_lovasz_local_lemma
-title: "A constructive proof of the general Lovász Local Lemma"
+title: "Moser–Tardos (2009): A constructive proof of the general Lovász Local Lemma"
 desc: |
-  A theorem-indexed source review read from the complete arXiv preprint.
+  An algorithmic Lovász local lemma: for bad events determined by independent
+  variables under the asymmetric local-lemma condition, resampling the
+  variables of any violated event finds an assignment avoiding them all,
+  each event A resampled an expected x(A)/(1 - x(A)) times at most. Context
+  for the local-lemma avoidance theorems beside Mahler's 3/2 problem.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T18:30:59Z
 updated: 2026-10-08T17:25:16Z
 ---
 
-# A constructive proof of the general Lovász Local Lemma
+# Moser–Tardos (2009): A constructive proof of the general Lovász Local Lemma
 
 [[_index|..]]
 
@@ -76,20 +82,6 @@ Lovász, the general existential local lemma as **Theorem 1.1** (p. 1), for an
 arbitrary finite family of events with each $A$ independent of the events
 outside $\{A\}\cup\Gamma(A)$.
 
-## Relation to E0774
-
-For a finite set $E$ and a selected family $\mathcal R$ of supports of nontrivial signed relations
-$\sum_{a\in F}\epsilon_a a=0$, with $\epsilon_a\in\{-1,1\}$ and $F\in\mathcal R$, assign each $a\in E$ an independent uniform color from $[q]$. For each support $F$, let $B_F$ be the event that $F$ is monochromatic. Then $\Pr[B_F]=q^{1-|F|}$, $\operatorname{vbl}(B_F)=F$, and the dependency neighborhood of $B_F$ consists exactly of the selected supports meeting $F$. Consequently the asymmetric hypothesis used in **Theorem 1.2** becomes
-
-$$
-q^{1-|F|}\leq x_F
-\prod_{\substack{F'\in\mathcal R\setminus\{F\}\\F'\cap F\ne\varnothing}}(1-x_{F'}).
-$$
-
-Whenever these inequalities can be verified, **Algorithm 1.1** gives a constructive coloring: on encountering a monochromatic selected support, it recolors precisely that support. At termination no color class contains a signed relation whose support belongs to $\mathcal R$.
-
-This does not by itself answer E0774. A color class is dissociated only when it contains no support of any nontrivial signed relation, of any length, so a finite decomposition requires a single bounded number of colors for the entire signed-relation hypergraph (equivalently, it is enough to exclude all inclusion-minimal relation supports). Coloring a controlled subfamily, such as relations in selected size ranges or with bounded overlap, leaves every omitted support unconstrained. Moreover, proportional dissociation says that every finite subset has a dissociated subset of a fixed positive proportion; it does not bound how many relation supports meet a given support or furnish weights satisfying the displayed inequalities simultaneously for relations of unbounded length. Theorem 1.2 is also stated for finite variable and event families. Compactness could pass from uniformly bounded finite colorings to an infinite coloring, but the needed uniform local-lemma estimates for all signed relations are precisely what the E0774 hypothesis does not supply.
-
 Read status: claims checked for Theorems 1.1, 1.2, 1.3, 1.4 and 6.1, read
 clause by clause on the page images of the print; the proofs of Theorems 1.2,
 1.3, 1.4 and 6.1 followed; Theorem 1.1 is cited, not proved, in the paper.
@@ -99,13 +91,6 @@ Nothing here is independently reviewed. Result pages:
 [[moser_tardos_2009_constructive_proof_general_lovasz_local_lemma/theorem_1_3|theorem_1_3]],
 [[moser_tardos_2009_constructive_proof_general_lovasz_local_lemma/theorem_1_4|theorem_1_4]] and
 [[moser_tardos_2009_constructive_proof_general_lovasz_local_lemma/theorem_6_1|theorem_6_1]].
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0774/_index|#774]]:
-[[moser_tardos_2009_constructive_proof_general_lovasz_local_lemma/theorem_1_1|Theorem 1.1]] (p. 1) and
-[[moser_tardos_2009_constructive_proof_general_lovasz_local_lemma/theorem_1_2|Theorem 1.2]] (p. 3) are the local lemma that the problem's
-research notes apply to colorings avoiding selected relation supports, as
-described above; the paper says nothing about dissociated sets, and its
-results decide nothing about the problem.
 
 **Results.**
 
@@ -129,3 +114,25 @@ results decide nothing about the problem.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result.
+[[peres_schlag_2010_lacunary_sequences/theorem_1_1|Peres–Schlag's Theorem 1.1]],
+on [[diophantine_rational_approximation|the rational-approximation shelf]],
+proves by a local-lemma existence argument that every lacunary sequence of
+positive integers n_j admits a multiplier theta keeping every theta n_j a
+uniform distance from the integers, and the library's reading routes use it,
+with [[dubickas_2006_fractional_parts_lacunary/_index|Dubickas]], to test
+claims that exponential spacing alone forces modular mixing. Avoidance of this
+kind is the shape of
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]],
+which asks for an x keeping every fractional part of x (3/2)^n in [0, 1/2).
+[[moser_tardos_2009_constructive_proof_general_lovasz_local_lemma/theorem_1_1|Theorem 1.1]]
+here is the general local lemma of Erdős and Lovász, and
+[[moser_tardos_2009_constructive_proof_general_lovasz_local_lemma/theorem_1_2|Theorem 1.2]]
+makes it algorithmic when the bad events are determined by finitely many
+independent variables. Whether Peres–Schlag use this form, and whether their
+events fit the variable setting, was not checked here. The paper says nothing
+about lacunary sequences, fractional parts or the 3/2 problem, and no lead or
+claim consumes it.

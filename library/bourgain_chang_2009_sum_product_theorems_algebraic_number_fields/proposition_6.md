@@ -61,14 +61,3 @@ the new base field, and the process stops after at most $d$ rounds.
 Lemma 4 (p. 8) and the Plünnecke--Ruzsa inequality. Read depth: claims
 checked; the statement was read clause by clause on p. 10 and the proof for
 its structure.
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]: an
-  ingredient only. The proposition says nothing about sumsets. The paper's
-  bounded-degree sum-product results
-  ([[bourgain_chang_2009_sum_product_theorems_algebraic_number_fields/theorem_11|Theorem 11]],
-  [[bourgain_chang_2009_sum_product_theorems_algebraic_number_fields/corollary_12|Corollary 12]])
-  use a similar field descent in the proofs of Proposition 10 and
-  Corollary 12. The proposition's loss $(R\log|A|)^{-C(d)}$ depends on
-  the degree bound $d$.

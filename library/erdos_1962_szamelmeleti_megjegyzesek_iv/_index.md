@@ -1,17 +1,20 @@
 ---
 name: erdos_1962_szamelmeleti_megjegyzesek_iv
+title: "Erdős (1962): Számelméleti megjegyzések IV. Extremális problémák a számelméletben, I."
 desc: |
   Fourth part of Erdős's Hungarian remarks on number theory: thirty-three
-  extremal problems, numbered 1 to 34, about integers in a finite interval
-  with literature notes, among them problem 14 on the largest set of
-  integers up to n with no k members having pairwise the same greatest
-  common divisor.
+  extremal problems about integers in a finite interval, with literature
+  notes. Its problem 9 is a 1962 form of the Erdős discrepancy problem that
+  Tao (2016) settled, context for the corpus's reading of Collatz parity
+  words as sign sequences; problems 19-21 treat covering systems.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-17T10:55:00Z
 updated: 2026-10-07T20:53:41Z
 ---
 
-# erdos_1962_szamelmeleti_megjegyzesek_iv
+# Erdős (1962): Számelméleti megjegyzések IV. Extremális problémák a számelméletben, I.
 
 [[_index|..]]
 
@@ -24,10 +27,9 @@ P. Erdős, *Számelméleti megjegyzések IV. Extremális problémák a
 számelméletben, I.* (Remarks on number theory IV. Extremal problems in
 number theory, I; in Hungarian, with a Russian summary on pp. 254--255
 and an English summary on p. 255), Mat. Lapok **13** (1962), 228--255.
-The problem page's entry [Er62] gives the English title. Part III of the
-series, Mat. Lapok 13 (1962), 28--38, is filed as
-[[additive_combinatorics/erdos_1962_szamelmeleti_megjegyzesek/_index|erdos_1962_szamelmeleti_megjegyzesek]]
-and part I, Mat. Lapok 12 (1961), 10--17, as
+Part III of the series is P. Erdős, *Számelméleti megjegyzések, III. Néhány
+additív számelméleti problémáról*, Mat. Lapok 13 (1962), 28--38, and part I,
+Mat. Lapok 12 (1961), 10--17, is filed as
 [[erdos_1961_szamelmeleti_megjegyzesek/_index|erdos_1961_szamelmeleti_megjegyzesek]].
 
 The copy read
@@ -53,8 +55,7 @@ pp. 236--237, for problem 15 (p. 238), read on the page image, and for
 problem 9 (p. 232), read on the page image; the introduction and the
 other problems among 1--18 (pp. 228--240) were read in the text layer,
 and problems 19--34 (pp. 240--255) only by their headings and the English
-summary (p. 255). The citing problem pages consume problem 14
-(through its result page) and problem 15 (quoted with its locator).
+summary (p. 255).
 
 ## Contents
 
@@ -128,35 +129,29 @@ introduction and the other problems among 1--18 in the OCR text layer,
 which is unreliable for formulas; problems 19--34 were not read. Nothing
 here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0535/_index|#535]]: problem 14
-(pp. 236--238) is the 1962 form of that problem, $A_k(n)$ being
-erdosproblems.com's $f_k(N)$, with the first bounds
-$\exp(c_3\log n/\log\log n)<A_3(n)<cn\log\log\log n/\log n$ and
-$A_k(n)<n/\exp((\log n)^{1/2-\varepsilon})$ recorded there; the 1964 paper
-that erdosproblems.com cites for the problem names this problem as its reference
-[1]. [[../wiki/problems/integer_sequences/E0536/_index|#536]]: cited as
-[Er62] in the erdosproblems.com commentary for the four-element
-least-common-multiple result; problem 14 is the greatest-common-divisor form of
-the problem's question, the largest set of integers up to $n$ with no $k$
-members having pairwise equal gcd, with the bounds above for $k=3$ and
-general $k$. The least-common-multiple form asked on the problem page (no
-three distinct elements with $[a,b]=[b,c]=[a,c]$) was not found in this
-paper by a search of the OCR text for lcm wording and a reading of
-problems 1--18, re-checked on the page images of pp. 236--238 (problem 15 there
-is the pairwise-lcm-at-most-$n$ problem); the 1970 paper [Er70], filed as
-[[divisors/erdos_1970_extremal_problems_combinatorial_number_theory/_index|erdos_1970_extremal_problems_combinatorial_number_theory]],
-treats that form and calls the four-element result recent.
-[[../wiki/problems/integer_sequences/E0441/_index|#441]]: problem 15 (p. 238, PDF p. 11,
-page image) asks for the maximum number of integers up to $n$ such that
-the least common multiple of any two is at most $n$, conjectures that the
-extremal sequence consists of the numbers $1\le i\le(n/2)^{1/2}$ and the
-even numbers $(n/2)^{1/2}<2j\le(2n)^{1/2}$, says it is easy to prove that
-fewer than $3n^{1/2}$ such numbers can be given, and notes that the
-conjecture would give $(3/2^{3/2})n^{1/2}$.
-[[../wiki/problems/discrepancy/E0067/_index|#67]]: problem 9 (p. 232, PDF
-p. 5, page image) asks for the least possible maximum of
-$|\sum_{j\le m}\varphi(dj)|$ over $\pm1$ functions $\varphi$, says
-$F(n)<c_1\log n$ is easy and that $F(n)\to\infty$ is not proved.
+Problem 15 (p. 238, PDF p. 11, page image) asks for the maximum number of
+integers up to $n$ such that the least common multiple of any two is at most
+$n$, conjectures that the extremal sequence consists of the numbers
+$1\le i\le(n/2)^{1/2}$ and the even numbers $(n/2)^{1/2}<2j\le(2n)^{1/2}$,
+says it is easy to prove that fewer than $3n^{1/2}$ such numbers can be
+given, and notes that the conjecture would give $(3/2^{3/2})n^{1/2}$.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context. Problem 9 (p. 232, PDF p. 5, page image) asks for
+the least possible maximum of $|\sum_{j\le m}\varphi(dj)|$ over $\pm1$
+functions $\varphi$, says $F(n)<c_1\log n$ is easy and that $F(n)\to\infty$
+is not proved; it is an early form of the discrepancy problem that
+[[tao_2016_erdos_discrepancy/_index|Tao (2016)]] settles, and the library
+reads Tao's theorem against Collatz parity words encoded as signs, where it
+gives unbounded discrepancy along some homogeneous progressions of time
+indices but no sign of drift. This paper adds the question's 1962 form and
+nothing more for that use. Problems 19--21 treat covering systems of
+congruences, the frame language of the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/odd_frame_periodic_relaxation/_index|odd-frame periodic relaxation lead]]
+under the G1 kill shell L527, which comes from relaxations of covering
+systems at odd moduli; they were read here only by their headings, so the
+card supplies no statement there. No lead or claim consumes the paper.

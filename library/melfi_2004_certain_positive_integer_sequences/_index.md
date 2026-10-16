@@ -1,15 +1,19 @@
 ---
 name: melfi_2004_certain_positive_integer_sequences
+title: "Melfi (2004): On certain positive integer sequences"
 desc: |
-  Surveys practical numbers, sum-free sequences and complete power sequences,
-  and disproves the only-if half of a conjecture of Burr, Erdos, Graham and
-  Li.
+  Surveys practical numbers, sum-free sequences, complete sequences of powers
+  and binary digit sums of n and n^2, and disproves the only-if half of a
+  conjecture of Burr, Erdős, Graham and Li. Context for the corpus's digit
+  questions in multiplicatively independent bases.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T16:39:21Z
 ---
 
-# melfi_2004_certain_positive_integer_sequences
+# Melfi (2004): On certain positive integer sequences
 
 [[_index|..]]
 
@@ -77,26 +81,6 @@ here; the full proofs, in the author's preprint arXiv:math/0402458, are not
 checked. Theorems 1 and 2 and the surveyed results of Sections 2 and 3 are
 other papers' results, reported here and not transcribed.
 
-**Bears on.**
-
-- [[../wiki/problems/diophantine_problems/E0124/_index|#124]]: background
-  only. Proposition 1 shows that the reciprocal-sum condition
-  sum 1/(a-1) >= 1 is not necessary for completeness when the base set is
-  infinite; the problem asks whether that condition is sufficient for finite
-  tuples of bases (with gcd 1 as well when the powers start at a positive
-  exponent), and the proposition decides no instance of it.
-- [[../wiki/problems/diophantine_problems/E0125/_index|#125]]: the paper
-  reports Erdos's question whether n_k << k for the sums of distinct powers
-  of 3 and of 4, a set contained in the problem's sumset A + B, and the bound
-  n_k << k^{1.0353} from the author's 2001 paper; it proves nothing new on
-  the problem. Conjecture 1, applied to the bases {3,4}, would give A + B
-  positive lower density; the conjecture's page explains why its printed
-  threshold needs correcting and how it stands against the disproof the
-  problem page records.
-- [[../wiki/problems/additive_combinatorics/E0876/_index|#876]]: background
-  only. Section 3 reports, without proof, other papers' results on the growth
-  of sum-free sequences in the problem's sense; it adds no result of its own.
-
 **Results.**
 [[melfi_2004_certain_positive_integer_sequences/proposition_1|Proposition 1]]
 (p. 256);
@@ -109,3 +93,18 @@ other papers' results, reported here and not transcribed.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context for the corpus's digit questions in multiplicatively
+independent bases.
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/stewart_two_base_engine/_index|L568's Stewart two-base lead]]
+rests on the theorem, carded as
+[[stewart_1980_two_bases/_index|Stewart (1980)]], that a large integer cannot
+have few nonzero digits in base 2 and in base 3 at once. This survey works on
+the additive side of digit arithmetic in several bases: Proposition 1 and
+Conjecture 1 concern the subset sums of powers drawn from several bases, the
+sums of distinct powers of 3 and of 4 among them, and Theorems 3 and 4 compare
+the binary digit sums of $n$ and $n^2$. It proves no digit bound in two bases
+at once and nothing about powers of 2 and 3, so it is context, not a consumed
+result. No lead or claim consumes it, and no verdict changes.

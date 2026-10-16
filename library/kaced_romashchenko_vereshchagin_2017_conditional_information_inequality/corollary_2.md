@@ -72,8 +72,3 @@ $H(A\mid X)-H(Z)+H(A\mid Y)-H(Z)\le H(A)$, which rearranges to the bound.
 ## Dependencies
 
 [[kaced_romashchenko_vereshchagin_2017_conditional_information_inequality/theorem_1|Theorem 1]].
-
-## Bears on
-
-The corollary bears on no Erdős problem directly, and no problem page in the
-corpus cites it.

@@ -59,8 +59,7 @@ Mahler's theorem, as reported; not held here.
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0933/_index|Problem 933]]: with
-  $k=2$, $r=2$ and the primes $2,3$, inequality (15) bounds the problem's
-  $2^k3^l$, which is $A(n(n+1);2,3)$, by $n^{1+\varepsilon}$ for large $n$; the
-  problem asks whether the ratio to $n\log n$ is unbounded, which (15) does
-  not decide.
+Context for $\{2,3\}$-unit arithmetic on the
+[[diophantine_s_unit|S-unit shelf]]; the
+[[erdos_1976_problems_results_number_theoretic_properties_consecutive/_index|source digest]]
+states the tie.

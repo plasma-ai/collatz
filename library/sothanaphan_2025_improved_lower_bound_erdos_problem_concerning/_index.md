@@ -1,15 +1,20 @@
 ---
 name: sothanaphan_2025_improved_lower_bound_erdos_problem_concerning
+title: "Sothanaphan (2025): An improved lower bound to Erdos' problem concerning products of distances for fixed diameter"
 desc: |
   Constructs, for every large even n, planar point sets of diameter two whose
   squared product of pairwise distances exceeds 1.037 n^n, beating the regular
-  n-gon by a constant factor.
+  n-gon by a constant factor. Context for the comparisons of discrete energy
+  with transfinite diameter in L526's adelic-capacity kill and L527's
+  Fekete–Szegő height-floor lead.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T20:53:40Z
 ---
 
-# sothanaphan_2025_improved_lower_bound_erdos_problem_concerning
+# Sothanaphan (2025): An improved lower bound to Erdos' problem concerning products of distances for fixed diameter
 
 [[_index|..]]
 
@@ -88,8 +93,6 @@ The held PDF is the arXiv v1 manuscript (watermark "arXiv:2512.14251v1
 (pp. 1--2), the construction and proof outline against the reading copy
 (pp. 2--5); the proof has not been independently verified.
 
-**Bears on.** [[../wiki/problems/analysis/E1045/_index|#1045]]
-
 **Results.**
 
 - Proposition 1 (pp. 1--2): along even $n$,
@@ -107,3 +110,23 @@ The held PDF is the arXiv v1 manuscript (watermark "arXiv:2512.14251v1
 - Historical qualification: Danzer--Pommerenke (1967) already supplied
   even-$n$ counterexamples, so Proposition 1 is a quantitative asymptotic
   strengthening rather than the original disproof.
+
+## Bears on
+
+**Bears on.** Two capacity ideas in the corpus weigh a discrete energy, built
+from logarithms of pairwise distances, against a transfinite diameter.
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/recorded_ideation_kills_corner/_index|L526's recorded ideation kills at the corner]]
+record the adelic capacity comparison, which weighs the archimedean
+log-distances forced on a cycle cell against the window's transfinite
+diameter, as killed at the wall by the saturation fixture, and
+[[../wiki/research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_realization/_index|L527's realization-layer door]]
+keeps a retrieval-gated lead that would transport the adelic Fekete–Szegő
+height-floor mechanism to the tail constellation. Proposition 1 is an explicit
+instance of the archimedean side alone: the maximal product of pairwise
+distances of n planar points of diameter two exceeds the regular n-gon's by
+a constant factor along even n. It is context, not a consumed result: the
+extremum runs over all planar sets of one diameter rather than inside a
+fixed compact set, the points carry no integrality or p-adic constraint, and
+the paper supplies no inequality either comparison uses, nor anything on
+the kill's reopen condition, integrality filtering in the deciding
+inequality.

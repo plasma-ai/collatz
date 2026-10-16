@@ -109,11 +109,7 @@ edition identified on the
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: the
-  problem asks whether some prime $p\geq i$ divides both $\binom ni$ and
-  $\binom nj$ for all $1\leq i<j\leq n/2$. The theorem's factorization
-  $F_i=\beta_i\beta_{i+1}\alpha_i$ separates the common factors of
-  neighbouring values from an $S$-unit remainder, but it concerns a cyclic
-  family of linear forms in three variables, any three independent; the paper
-  does not apply it to binomial coefficients, and it gives no case of the
-  problem. Its $n$ counts forms and is not the problem's $n$.
+- [[../wiki/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|L372's BCZ gcd door]]:
+  context only; the
+  [[corvaja_zannier_2010_integral_points_divisibility_between_values_polynomials_entire_curves_surfaces/_index|source card]] states
+  the tie.

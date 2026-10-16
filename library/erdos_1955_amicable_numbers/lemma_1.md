@@ -50,6 +50,5 @@ Turán's theorem cited above, an external input not recorded in the corpus.
 
 No problem directly. The lemma enters the proof of
 [[erdos_1955_amicable_numbers/theorem_p110|the theorem]]
-through Lemma 2, and bears on
-[[../wiki/problems/arithmetic_functions/E0830/_index|Problem 830]] only
-through it; the theorem's page states the relation.
+through Lemma 2, and bears on the corpus only through it; the theorem's page
+states the relation.

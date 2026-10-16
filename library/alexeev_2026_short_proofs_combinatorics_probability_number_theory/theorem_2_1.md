@@ -66,14 +66,3 @@ $\{1,2,4\}$ to one with index in $\{3,5,6\}$, and each pair $(C_i,C_{-i})$
 gives $m^2$ ordinary lines. Each added point of $T_s$ destroys exactly $3m$
 of those lines and creates no edge to $A_0$, and the graph induced on $T_s$
 is checked by hand. With $n=6m+s$ and $0\le s\le5$, $3m^2-3ms\ge n^2/12-10n/3$.
-
-## Bears on
-
-- [[../wiki/problems/discrete_geometry/E0960/_index|Problem 960]]: the
-  problem's threshold $f_{r,k}(n)$ is the least number of ordinary lines
-  that forces an $r$-set with all its lines ordinary, so it exceeds
-  $F_{r,k}(n)$. The theorem gives $f_{r,k}(n)>n^2/12-10n/3$ for $r\ge3$,
-  $k\ge4$ and $n\ge72$, so $f_{r,k}(n)=o(n^2)$ fails for those $r$ and $k$.
-  The paper recalls Erdős's hope that the threshold is $o(n^2)$ (p. 3) and
-  presents its construction as disproving all non-trivial cases of this
-  conjecture (p. 1).

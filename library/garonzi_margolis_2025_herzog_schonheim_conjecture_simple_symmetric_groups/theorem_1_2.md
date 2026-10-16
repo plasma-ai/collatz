@@ -51,11 +51,8 @@ pp. 2 and 18.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: for
-  finite symmetric groups the theorem answers the problem's question in the
-  negative: no finite $S_n$ is exactly covered by two or more cosets of
-  pairwise different sizes. Its infinite case concerns indices: an infinite
-  symmetric group has no partition into finitely many, at least two, cosets
-  of proper subgroups with pairwise different indices. The theorem concerns
-  symmetric groups only and does not settle the problem for arbitrary
-  groups.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context only, the general form of the residue-class partitions of Z that
+  class transposition groups act on, as the
+  [[garonzi_margolis_2025_herzog_schonheim_conjecture_simple_symmetric_groups/_index|source card]]
+  says.

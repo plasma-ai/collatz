@@ -1,14 +1,20 @@
 ---
 name: erdos_1975_prime_factors
+title: "Erdős–Graham–Ruzsa–Straus (1975): On the prime factors of C(2n,n)"
 desc: |
-  Shows the central binomial coefficient is usually divisible by high powers
-  of small primes, yet can avoid any two given odd primes.
+  Infinitely many integers have all base-p digits at most A and all base-q
+  digits at most B when A/(p-1) + B/(q-1) >= 1, so C(2n,n) is coprime to any
+  two odd primes infinitely often; mean and almost-all laws for the primes
+  not dividing C(2n,n). A two-base digit construction, the direction opposite
+  to Stewart's (1980) two-base digit lower bound.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T14:17:40Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# erdos_1975_prime_factors
+# Erdős–Graham–Ruzsa–Straus (1975): On the prime factors of C(2n,n)
 
 [[_index|..]]
 
@@ -17,12 +23,11 @@ updated: 2026-10-08T14:17:40Z
 divisibility results it reports from Balakran's method.
 
 [[erdos_1975_prime_factors/conjecture_p90_starred_sum|conjecture_p90_starred_sum]]: The conjecture that the sum of 1/p over primes p <= n for which
-n = kp + r with p/2 < r < p equals (1/2 + o(1)) log log n; the source of
-Problem 726.
+n = kp + r with p/2 < r < p equals (1/2 + o(1)) log log n.
 
 [[erdos_1975_prime_factors/conjecture_p91_same_prime_divisors|conjecture_p91_same_prime_divisors]]: The paper's expectation, with two example pairs and no proof, that
 infinitely many pairs C(2m,m), C(2n,n) have the same set of prime
-divisors; the source of Problem 730.
+divisors.
 
 [[erdos_1975_prime_factors/corollary|corollary]]: For every epsilon > 0 the integers n <= x with |f(n) - c_0| > epsilon
 number o(x), f(n) being the sum of 1/p over primes p <= n not dividing
@@ -34,15 +39,14 @@ c > 1 - epsilon should do and would follow from the boundedness of f(n).
 
 [[erdos_1975_prime_factors/inequality_8|inequality_8]]: The paper's unproved assertion that A(n), the least integer not dividing
 C(2n,n), satisfies exp((log n)^{1/2-epsilon}) < A(n) <
-exp((log n)^{1/2+epsilon}) outside a set of density 0; the source of
-Problem 731.
+exp((log n)^{1/2+epsilon}) outside a set of density 0.
 
 [[erdos_1975_prime_factors/question_p91_factorial_divisibility|question_p91_factorial_divisibility]]: Whether n!(a+b-n)!/(a!b!) can be an integer when a > epsilon n,
-b > epsilon n and a + b > n + c log n; the source of Problem 728.
+b > epsilon n and a + b > n + c log n.
 
 [[erdos_1975_prime_factors/question_p91_small_prime_denominators|question_p91_small_prime_denominators]]: Whether for every c there is a k such that for infinitely many n some
 a, b with a + b > n + c log n leave no prime above k in the denominator
-of n!/(a!b!); the source of Problem 729.
+of n!/(a!b!).
 
 [[erdos_1975_prime_factors/theorem_1|theorem_1]]: Infinitely many integers have all base-p digits at most A and all base-q
 digits at most B whenever A/(p-1) + B/(q-1) >= 1; with Kummer's digit
@@ -109,12 +113,7 @@ many pairs with C(2n,n) and C(2m,m) having the same set of prime divisors
 asserts without proof that A(n), the least integer not dividing C(2n,n),
 satisfies exp((log n)^{1/2-epsilon}) < A(n) < exp((log n)^{1/2+epsilon})
 outside a set of density 0 (8), with a table of the first 100 values (Table I,
-p. 91). Problem 376 (coprimality to 105, three primes) comes from the
-three-bases question of p. 86; Problem 377 (the boundedness of f(n)) from the
-remark of p. 83 and the discussion of (7) on p. 90; Problems 726 (the starred
-conjecture), 727 ((2n)!/((n+k)!)^2), 728 (a!b! dividing n!(a+b-n)!), 729
-(bounded primes in the denominator of n!/(a!b!)), 730 (equal sets of prime
-divisors) and 731 (the function A(n)) from the remarks of pp. 90--91.
+p. 91).
 
 Source: <https://users.renyi.hu/~p_erdos/1975-27.pdf>.
 
@@ -139,38 +138,24 @@ re-derived; the paper gives no proof of Theorem 4 beyond one sentence, nor of
 [[erdos_1975_prime_factors/conjecture_p91_same_prime_divisors|conjecture on equal prime divisor sets]] (p. 91);
 [[erdos_1975_prime_factors/inequality_8|inequality (8)]] (p. 91).
 
-**Bears on.**
-
-- [[../wiki/problems/factorials_binomials/E0376/_index|#376]]: Theorem 1
-  gives infinitely many n with C(2n,n) coprime to any two of 3, 5, 7; the
-  three-prime case the problem asks is the extension to three bases that the
-  authors could not decide (p. 86).
-- [[../wiki/problems/factorials_binomials/E0377/_index|#377]]: Theorems 2
-  and 3 and the Corollary show f(n) = c_0 + o(1) outside a set of density 0;
-  the boundedness the problem asks is what the authors could not decide
-  (p. 83), and they note (p. 90) that it would give (7) "for any
-  c > 1 - epsilon".
-- [[../wiki/problems/integer_sequences/E0726/_index|#726]]: the starred
-  conjecture on p. 90 is the problem's asymptotic as posed; the paper proves
-  nothing on it.
-- [[../wiki/problems/factorials_binomials/E0727/_index|#727]]: the
-  conjecture on p. 90 is the problem for k >= 2; the paper could not prove
-  the case k = 2.
-- [[../wiki/problems/factorials_binomials/E0728/_index|#728]]: the second
-  question on p. 91 asks whether a!b! can divide n!(a+b-n)! when
-  a, b > epsilon n and a+b > n + c log n, with epsilon and c unquantified;
-  the problem asks for infinitely many such triples, with a, b >= epsilon n.
-  The paper records no answer.
-- [[../wiki/problems/factorials_binomials/E0729/_index|#729]]: the first
-  question on p. 91 is the problem in its "infinitely many n" form; the
-  paper records no answer.
-- [[../wiki/problems/factorials_binomials/E0730/_index|#730]]: the
-  conjecture on p. 91 is the problem's question, with two example pairs and
-  no proof.
-- [[../wiki/problems/factorials_binomials/E0731/_index|#731]]: (8), asserted
-  without proof, locates A(n) for almost all n up to the exponent
-  1/2 +- epsilon; the asymptotic formula the problem asks for is what the
-  paper says "seems hard".
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** [[erdos_1975_prime_factors/theorem_1|Theorem 1]] is a two-base
+digit result beside [[stewart_1980_two_bases/_index|Stewart (1980)]], and it
+runs the other way. Stewart bounds from below how many digits of n, in two
+bases with irrational log ratio, differ from fixed digits; Theorem 1
+constructs infinitely many integers whose base-p digits are all at most A and
+whose base-q digits are all at most B, given A/(p-1) + B/(q-1) >= 1. The two
+do not conflict, since digits bounded by A need not equal one fixed digit.
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine/_index|L419's
+stewart_two_base_engine lead]], which tries to carry Stewart's repulsion to the
+2-adic and 3-adic ledgers of one rational, notes that constructions of
+integers with small digits in several bases point the opposite way; Theorem 1
+is an early result of that kind. For the bases 2 and 3 it says nothing, as
+every base-2 digit is at most 1 <= A and the conclusion then holds for every
+integer, and its extension to three or more bases is what the authors could
+not decide (p. 86). Context only: no claim consumes the paper, and its
+results on f(n), A(n) and the concluding questions have no consumer here.

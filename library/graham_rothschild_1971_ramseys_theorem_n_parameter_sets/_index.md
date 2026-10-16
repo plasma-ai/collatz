@@ -1,18 +1,20 @@
 ---
 name: graham_rothschild_1971_ramseys_theorem_n_parameter_sets
-title: "Ramsey’s theorem for 𝑛-parameter sets"
+title: "Graham–Rothschild (1971): Ramsey's theorem for n-parameter sets"
 desc: |
-  Graham and Rothschild's 1971 partition theorem for n-parameter sets, with
-  its corollaries: the affine and vector-space Ramsey theorems for k = 0
-  and k = 1, the disjoint unions theorem, the theorem of Folkman, Rado and
-  Sanders, van der Waerden's and Ramsey's theorems, and the concluding
-  question that Hindman's theorem answers.
+  The partition theorem for n-parameter sets, with the disjoint unions
+  theorem, Folkman-Rado-Sanders, van der Waerden's, Hales-Jewett's and
+  Ramsey's theorems among its corollaries, and the question Hindman's
+  theorem answers. Context for the Ramsey glue of L529's record-jump lead
+  and L527's tower door; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T02:43:17Z
 updated: 2026-10-08T17:25:16Z
 ---
 
-# Ramsey’s theorem for 𝑛-parameter sets
+# Graham–Rothschild (1971): Ramsey's theorem for n-parameter sets
 
 [[_index|..]]
 
@@ -59,15 +61,6 @@ colorings of parameter words contain monochromatic parameter subspaces).  It
 is the general product/variable-word engine behind many finite Ramsey
 constructions.
 
-For E0774, it is a candidate amplification mechanism once a finite signed
-relation gadget has been encoded by parameter words: a sufficiently large host
-could force a monochromatic copy under every bounded coloring.  The missing
-part is the local-density side.  The theorem alone gives no uniform lower bound
-on the largest relation-free subset of the host, and an indiscriminate Ramsey
-construction can destroy precisely the proportional extraction property that
-E0774 requires.
-
-
 The paper (36 pages, printed pp. 257--292) is dedicated to the memory of
 Jon Hal Folkman, was received by the editors on October 19, 1970, and
 acknowledges NSF Grant GP-23482 (p. 257); the authors' addresses are Bell
@@ -108,25 +101,27 @@ $n$-cube, with the remark (p. 290) that the paper's bound for the first
 nontrivial case $N(1,2,2)$ of Corollary 12 is enormous while only
 $N(1,2,2)\ge6$ was known.
 
-**Bears on.**
-
-- [[../wiki/problems/integer_sequences/E0774/_index|E0774]]: the research
-  notes' candidate amplification step described above; the
-  [[graham_rothschild_1971_ramseys_theorem_n_parameter_sets/main_theorem|main theorem]]
-  and
-  [[graham_rothschild_1971_ramseys_theorem_n_parameter_sets/corollary_8|Corollary 8]]
-  give monochromatic structure only and no density bound, and settle no part
-  of the problem.
-- [[../wiki/problems/ramsey_theory/E0531/_index|E0531]]:
-  [[graham_rothschild_1971_ramseys_theorem_n_parameter_sets/corollary_4|Corollary 4]]
-  with two colors gives the existence of the problem's $F(k)$, with no
-  explicit bound on its growth.
-- [[../wiki/problems/ramsey_theory/E0532/_index|E0532]]:
-  [[graham_rothschild_1971_ramseys_theorem_n_parameter_sets/question_9_ii|Question 9(ii)]]
-  is the printed source of the problem's question.
-- [[../wiki/problems/ramsey_theory/E1198/_index|E1198]]: the problem page
-  identifies the singleton case of the problem with
-  [[graham_rothschild_1971_ramseys_theorem_n_parameter_sets/question_9_ii|Question 9(ii)]].
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Two ideation entries use Ramsey's theorem as glue:
+[[../wiki/research/spine_potential/no_divergent_orbit_l529/leads/record_jump_termination/_index|L529's record-jump termination lead]]
+covers the composed record pairs of every orbit by finitely many
+well-founded relations and glues them with infinite Ramsey for pairs, and
+[[../wiki/research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_tower/_index|the tower door's Ramsey transition-invariant glue]]
+colors undercut-event pairs by the joint sign regime of ledger comparisons
+and takes a monochromatic chain. This paper's partition theorem is the
+finite engine behind Ramsey's theorem (Corollary 11), van der Waerden's
+theorem (Corollary 8) and the Hales–Jewett theorem (Corollary 9), so it is
+context for that glue, not a consumed result: both entries name the
+infinite Ramsey theorem for pairs, while the paper's results are finite
+partition theorems and its question 9(ii) asks about infinite versions; and
+in both entries the leaf atoms, not the glue, carry the mathematics. Read on
+an orbit's parity word as a 2-coloring of the time indices, Corollary 8
+gives monochromatic progressions of every finite length; like the
+discrepancy theorem of
+[[tao_2016_erdos_discrepancy/_index|Tao (2016)]], that holds for every word
+and does not separate terminating, periodic or divergent orbits. No claim
+or lead cites the source.

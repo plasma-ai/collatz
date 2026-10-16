@@ -53,8 +53,8 @@ clause by clause on p. 138, and the proof for its structure only.
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0325/_index|Problem 325]]:
-  through the
-  [[erdos_2019_number_integers_represented_binary_form/main_theorem|main theorem (a)]],
-  which it implies; see that page for the exact relation to sums of
-  $k$th powers.
+- Context only, through the $p$-adic Thue--Siegel input (Lemma 7) of the
+  proof, for the $S$-part bounds that
+  [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/sunit_alignment_bridge/_index|L527's S-unit alignment bridge]]
+  weighs; see the
+  [[erdos_2019_number_integers_represented_binary_form/_index|source card]].

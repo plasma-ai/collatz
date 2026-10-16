@@ -58,9 +58,3 @@ order $2$ of $1$'s, and hence (1.3).
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/extremal_graph_theory/E0714/_index|Problem 714]]: the 1954 origin of
-  the conjecture that $n^{2-1/r}$ is the right order, in the matrix
-  formulation; the graph question is the same by (3.1).

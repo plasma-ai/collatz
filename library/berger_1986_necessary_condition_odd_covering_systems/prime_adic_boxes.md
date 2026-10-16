@@ -99,7 +99,10 @@ subsequent counting obstructions. Arbitrary cosets in noncyclic Sylow
 groups are not being identified with aligned intervals; the separate
 nilpotent-group proof uses Part I's broader product-set theorem.
 
-**Bears on.** The geometric reductions for
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]]. In the
+**Bears on.** Context, not a consumed result, for
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/odd_frame_periodic_relaxation/_index|the odd-frame relaxation lead on L527]],
+as the
+[[berger_1986_necessary_condition_odd_covering_systems/_index|source card]]
+says. In the
 [[balister_2021_erdos_selfridge_problem_square_free_moduli/theorem_1_1|square-free case]],
 all exponents are one, so these boxes become the usual CRT hyperplanes.

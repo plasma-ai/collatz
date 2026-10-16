@@ -57,12 +57,3 @@ most $\log^+U_X+O(1)$, and $U_X\le\sum_{m\le X}1/m\ll\log X$.
 ## Dependencies
 
 [[chojecki_2026_truncated_congruence_sieves_erdos_problem_25/proposition_4_1|Proposition 4.1]].
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]]: the step
-  of the paper's conditional [[chojecki_2026_truncated_congruence_sieves_erdos_problem_25/theorem_5_4|Theorem 5.4]] that makes the
-  entropy part of the error in
-  [[chojecki_2026_truncated_congruence_sieves_erdos_problem_25/conjecture_5_1|Conjecture 5.1]] negligible; it does not bound the
-  charges $\tau_i$, and on its own it decides nothing about the density of
-  $A$.

@@ -186,5 +186,3 @@ stages unconditionally close the residual holes recorded at primes $41$ and
 $17$. Prime $89$ closes the residual prime-$59$ hole conditionally on its
 input interface. Thus the local schedules on this page leave no new hole, but
 the full construction still inherits the prime-$37$ reconstruction boundary.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

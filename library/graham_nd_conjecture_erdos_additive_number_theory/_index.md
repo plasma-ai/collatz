@@ -1,14 +1,19 @@
 ---
 name: graham_nd_conjecture_erdos_additive_number_theory
+title: "Graham (1964): On a conjecture of Erdős in additive number theory"
 desc: |
-  Determines for which pairs with 0 < t < 1 and 1 < a < 2 the sequence of
-  integer parts of t times a to the n is complete, a region of area about 0.85.
+  Determines the pairs 0 < t < 1, 1 < a < 2 for which the integer parts
+  [t a^n] form a complete sequence: entirely complete for a <= 5^(1/3),
+  complete only when entirely complete, the complete region of area about
+  0.85. Context for the integer parts of x (3/2)^n in Mahler's 3/2 problem.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-15T23:41:05Z
+updated: 2026-10-07T20:53:39Z
 ---
 
-# graham_nd_conjecture_erdos_additive_number_theory
+# Graham (1964): On a conjecture of Erdős in additive number theory
 
 [[_index|..]]
 
@@ -34,8 +39,7 @@ T using the scaling identity P(S_{t/a}(a)) = P(S_t(a)), which reduces the
 problem to 1/a <= t < 1, plus elementary integer-part lemmas; Theorem 2 shows
 S_t(a) is entirely complete whenever 0 < t < 1 and 1 < a <= 5^{1/3}, and Theorem
 3 shows that for 0 < t < 1 and 1 < a < 2, S_t(a) is complete if and only if it
-is entirely complete. The scan is legible and this is the paper cited by Erdos
-problem 349 on the completeness of such geometric-type sequences.
+is entirely complete. The scan is legible.
 
 Source:
 <https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/10/1/95427/on-a-conjecture-of-erdos-in-additive-number-theory>.
@@ -45,8 +49,6 @@ under CC-BY license" and names no version or URL for it
 (https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/10/1/95427/on-a-conjecture-of-erdos-in-additive-number-theory,
 read 2026-10-02): the Creative Commons Attribution license, with no version
 stated.
-
-**Bears on.** [[../wiki/problems/additive_bases/E0349/_index|#349]]
 
 **Results.**
 
@@ -68,3 +70,15 @@ stated.
   entirely complete.
 - Theorem 3: For 0 < t < 1 and 1 < a < 2, S_t(a) is complete if and only if it
   is entirely complete.
+
+## Bears on
+
+**Bears on.** Indirect: context for the integer parts of x a^n, the setting of
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2
+problem]], whose [[mahler_1968_powers_three_halves/_index|source paper]] tracks
+the integer and fractional parts of x (3/2)^n together in its recurrence (2).
+Since a = 3/2 lies in Theorem 2's range 1 < a <= 5^{1/3}, the integer parts
+[t (3/2)^n] with 0 < t < 1 form an entirely complete sequence. The paper
+concerns sums of distinct integer parts, not the fractional parts that define a
+Z-number, so it says nothing on whether a Z-number exists. The source is
+context, not a consumed result. No lead consumes it.

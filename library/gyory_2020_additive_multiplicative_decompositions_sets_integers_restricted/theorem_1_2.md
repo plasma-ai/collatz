@@ -33,7 +33,9 @@ $\mathcal G_y$ is totally m-primitive.
 The paper explains the shift (p. 4): for increasing $y(n)$ the set
 $\mathcal F_y$ itself is m-reducible, since
 $\mathcal F_y=\mathcal F_y\cdot\mathcal F_y$, and also
-$\mathcal F_y\sim\mathcal F_y\cdot\{1,2\}$.
+$\mathcal F_y\sim\mathcal F_y\cdot\{1,2\}$. The paper's remark motivating
+the shift points to Elsholtz's paper on multiplicative decomposability of
+shifted sets (its reference [3]).
 
 ## Proof pointer
 
@@ -68,9 +70,3 @@ numbers.), Indag. Math. 32 (2021), no. 2, 365--374,
 doi:10.1016/j.indag.2020.10.007, arXiv:2006.15307; the edition read and its
 page numbering are named on the
 [[gyory_2020_additive_multiplicative_decompositions_sets_integers_restricted/_index|source card]].
-
-## Bears on
-
-No Erdős problem in the corpus. The paper's remark motivating the shift
-(p. 4) points to Elsholtz's paper on multiplicative decomposability of shifted
-sets (its reference [3]).

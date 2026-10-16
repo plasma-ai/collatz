@@ -70,9 +70,7 @@ improvement to Garaev's sum product estimate*, Proc. Amer. Math. Soc. 136
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]: for
-  finite sets of integers the theorem gives
-  $\max(|A+A|,|AA|)\ge C|A|^{14/13}(\log|A|)^\alpha$. The exponent $14/13$ is
-  far below the exponent $2-\epsilon$ the problem asks about, and the paper
-  does not compare it with the exponents already known for sets of real
-  numbers. It does not settle the problem.
+- [[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain–Glibichuk–Konyagin (2006)]]:
+  a possible technique beside its exponential sums modulo $p$, as the
+  [[vu_et_al_2007_mapping_incidences/_index|source card]]
+  states; not consumed.

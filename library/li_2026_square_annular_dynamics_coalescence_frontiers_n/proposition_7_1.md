@@ -50,9 +50,11 @@ Wigert's theorem on the maximal order of $\tau$, cited in the paper.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0414/_index|Problem 414]]: a size
-  bound on the static frontier of the problem's orbits. By
+- [[../wiki/theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]]:
+  an analogue only, for the graph joining each n to its Collatz image; the
+  source card states the tie. For $T$ it is a size bound on the static frontier
+  of the orbits. By
   [[li_2026_square_annular_dynamics_coalescence_frontiers_n/proposition_5_4|Proposition 5.4]]
-  it caps the components meeting $[1,k^2-1]$ at $k^{o(1)}$, a bound weaker
-  than that of Theorem 3.4 for this purpose; it makes no progress on the
-  problem.
+  it caps the components meeting $[1,k^2-1]$ at $k^{o(1)}$, a bound weaker than
+  that of Theorem 3.4 for this purpose; it makes no progress on the coalescence
+  question.

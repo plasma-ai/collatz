@@ -43,5 +43,9 @@ function at suitable roots of unity. The proof was not reconstructed or
 independently checked here.
 
 **Bears on.** It supplies
-[[sun_2004_range_covering_function/corollary_1_2|Corollary 1.2]],
-qualified context for [[../wiki/problems/covering_systems/E0007/_index|Problem 7]].
+[[sun_2004_range_covering_function/corollary_1_1|Corollary 1.1]] and
+[[sun_2004_range_covering_function/corollary_1_2|Corollary 1.2]]; through the
+first it is context for the residue-class partitions of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]],
+as the [[sun_2004_range_covering_function/_index|source card]] explains, and
+no claim consumes it.

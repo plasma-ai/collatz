@@ -90,12 +90,6 @@ the
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E1179/_index|Problem 1179]]: with
-  the $k$ elements chosen independently and uniformly, repetition allowed,
-  the Theorem gives, for each fixed $\eta>0$, $|R(g)-2^k/n|<\eta\,2^k/n$
-  for every $g$ with probability tending to $1$ once
-  $k\ge(\log n/\log2)(1+O_\eta(\log\log\log n/\log\log n))$; with the
-  trivial bound $2^k\ge n$ this is the shape
-  $g_\epsilon(N)=(1+o_\epsilon(1))\log_2N$ the problem asks about. The
-  problem takes a uniformly random $k$-element subset instead; the paper
-  does not treat that model.
+- [[tao_2019_almost_all_orbits/_index|Tao (2019)]]: context at one remove
+  for the residue equidistribution of the Syracuse random variable modulo
+  $3^n$; the source card states the tie.

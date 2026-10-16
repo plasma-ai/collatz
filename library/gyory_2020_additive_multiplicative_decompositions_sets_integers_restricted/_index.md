@@ -1,14 +1,20 @@
 ---
 name: gyory_2020_additive_multiplicative_decompositions_sets_integers_restricted
+title: "Győry–Hajdu–Sárközy (2020): On additive and multiplicative decompositions of sets of integers with restricted prime factors, I. (Smooth numbers.)"
 desc: |
-  Extends and sharpens the Elsholtz-Harper theorem on additive
-  indecomposability of smooth numbers using S-unit equation methods.
+  Győry–Hajdu–Sárközy: when y(n) tends to infinity below 2^{-32} log n, no
+  set asymptotically equal to the y-smooth numbers is a sumset B + C, and none
+  asymptotically equal to the y-smooth numbers plus one is a product set B C,
+  by counting solutions of one S-unit equation. A technique source for the
+  S-unit shelf; it does not cover the 3-smooth set {2^m 3^n}.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T17:21:06Z
 ---
 
-# gyory_2020_additive_multiplicative_decompositions_sets_integers_restricted
+# Győry–Hajdu–Sárközy (2020): On additive and multiplicative decompositions of sets of integers with restricted prime factors, I. (Smooth numbers.)
 
 [[_index|..]]
 
@@ -58,11 +64,8 @@ is, no set asymptotically equal to it is a product of two sets of positive
 integers with at least two elements each ($\mathcal F_y$ itself is
 m-reducible, since $\mathcal F_y=\mathcal F_y\cdot\mathcal F_y$).
 
-For problem 1146 the paper is adjacent context only. The problem's set
-$\{2^m3^n\}$ is the set of 3-smooth numbers, a fixed smoothness bound, while
-both theorems require $y(n)\to\infty$, so they do not cover it; and
-additive decomposability is a different property from being an essential
-component, the property the problem asks about.
+The set $\{2^m3^n\}$ is the set of 3-smooth numbers, a fixed smoothness
+bound, while both theorems require $y(n)\to\infty$, so they do not cover it.
 
 Source: <https://arxiv.org/abs/2006.15307v1>.
 
@@ -75,12 +78,22 @@ Source: <https://arxiv.org/abs/2006.15307v1>.
   (p. 4): under the same hypotheses $\mathcal F_y+\{1\}$ is totally
   m-primitive.
 
-**Bears on.**
-
-- [[../wiki/problems/integer_sequences/E1146/_index|#1146]]: adjacent context
-  only, through Theorem 1.1. The theorem needs $y(n)\to\infty$, so it does
-  not cover the problem's 3-smooth set, and it concerns additive primitivity,
-  not essential components.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The paper is a technique source for the
+[[diophantine_s_unit|S-unit shelf]]: it turns a sumset or product-set
+decomposition of a set of smooth numbers into many solutions of one two-term
+$S$-unit equation, and plays a solution bound that depends only on the number
+of primes (the Beukers–Schlickewei bound $2^{8(2s+2)}$, $s=\pi(y(N))$)
+against de Bruijn's count of smooth numbers.
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/smooth_support_exclusion/_index|The smooth-support exclusion lead on L580]]
+has the same shape: its census leg plays a coefficient-uniform $S$-unit count
+against the number of smooth anchor hops to force the prime support of a
+divergent orbit's anchors to grow. This is context and a possible technique,
+not a consumed result: the lead draws its count from
+[[evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|Evertse–Schlickewei–Schmidt]],
+not from this paper, and both theorems here need $y(n)\to\infty$, so they say
+nothing about sumsets built from the fixed 3-smooth set $\{2^m3^n\}$.

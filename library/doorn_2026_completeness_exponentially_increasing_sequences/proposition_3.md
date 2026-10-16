@@ -42,8 +42,3 @@ $r=2$.
 ## Dependencies
 
 [[doorn_2026_completeness_exponentially_increasing_sequences/corollary_1|Corollary 1]].
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0349/_index|Problem 349]]: decides every pair with $5^{1/3}\le\alpha<2$ and $t\ge1$ (none
-  complete); the pairs with $t<1$ there are Graham's (1964).

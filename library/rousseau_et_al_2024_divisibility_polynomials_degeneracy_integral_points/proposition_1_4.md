@@ -40,7 +40,3 @@ P. 2. The case $n=2$ is cited to the authors' earlier paper. For $n\ge3$, a
 small loop around $\widetilde D_i$ contracts in $X\setminus D$ because the
 exceptional divisor over $D_i\cap D_0$, minus $D$, has generic fibre
 isomorphic to $\mathbb C$ over $D_i\cap D_0$.
-
-## Bears on
-
-No Erdős problem page of the corpus cites this proposition.

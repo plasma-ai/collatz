@@ -3,8 +3,9 @@ name: crmaric_2025_irrationality_certain_super_polynomially_decaying_series/theo
 title: "Theorem 2 (p. 3): with f increasing, the set of values has measure zero"
 desc: |
   When f is also required to be increasing (nondecreasing in the paper's
-  proof), the set of sums of the Problem 270 series has Lebesgue measure
-  zero and hence empty interior; it decides no case of the question.
+  proof), the set of sums of the reciprocal-product series has Lebesgue
+  measure zero and hence empty interior; it does not decide whether a value
+  in that set is rational.
 created: 2026-10-08T16:16:06Z
 updated: 2026-10-08T16:16:06Z
 ---
@@ -64,10 +65,3 @@ None beyond elementary counting and the divergence of the harmonic series;
 the proof follows the covering argument of
 [[crmaric_2025_irrationality_certain_super_polynomially_decaying_series/lemma_4|Lemma 4]](b)
 and Remark 6 without applying the lemma itself.
-
-## Bears on
-
-- [[../wiki/problems/irrationality/E0270/_index|Problem 270]]: context for
-  the variant with nondecreasing $f$, which the problem's statement does not
-  impose; the theorem shows the values form a null set and neither proves nor
-  disproves irrationality in that case.

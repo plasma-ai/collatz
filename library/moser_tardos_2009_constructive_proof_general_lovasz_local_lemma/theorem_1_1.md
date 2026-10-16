@@ -61,8 +61,7 @@ Lovász Local Lemma, arXiv:0903.0544 (2009), version 3; published in J. ACM 57
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: the
-  problem's research notes apply this theorem to independent uniform
-  colorings, with one bad event for each selected relation support being
-  monochromatic. It gives colorings that avoid the selected supports only;
-  it proves nothing about the problem itself.
+The
+[[moser_tardos_2009_constructive_proof_general_lovasz_local_lemma/_index|source card]]
+relates this lemma to the local-lemma avoidance theorem of
+[[peres_schlag_2010_lacunary_sequences/theorem_1_1|Peres–Schlag]].

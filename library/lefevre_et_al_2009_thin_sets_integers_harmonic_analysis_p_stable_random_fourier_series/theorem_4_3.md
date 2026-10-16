@@ -85,10 +85,9 @@ Rodríguez-Piazza's theorem (its [20], [21, Teorema III.2.3]).
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: with $q=1$
-  (any $p\in(1,2]$) one has $\varepsilon=1$, and for $\Lambda$ a set of
-  positive integers condition (5) is exactly the problem's proportional
-  dissociation, while condition (6) with $s=1$ is Rider's condition, which is
-  equivalent to Sidonicity (pp. 2 and 4). The theorem thus restates the hypothesis of
-  the problem as Sidonicity; it says nothing about whether such a set is a
-  finite union of dissociated sets.
+- [[../wiki/research/g0_cycles/real_relaxation_barrier_l5/doors/s_unit_subspace_recast/_index|L5's S-unit door]]
+  and
+  [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/staircase_descent_theorem/_index|L526's staircase descent lead]]:
+  background only; the
+  [[lefevre_et_al_2009_thin_sets_integers_harmonic_analysis_p_stable_random_fourier_series/_index|source card]]
+  states the tie.

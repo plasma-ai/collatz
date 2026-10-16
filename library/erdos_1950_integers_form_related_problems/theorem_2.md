@@ -70,8 +70,6 @@ is named on the
 
 ## Bears on
 
-No problem page directly. The theorem bounds $f$ on average; it gives no
-pointwise bound of the kind
-[[../wiki/problems/primes/E0236/_index|Problem 236]] asks for, which the
-paper poses as a conjecture on
+None directly. The theorem bounds $f$ on average; it gives no pointwise
+bound, which the paper poses as a conjecture on
 [[erdos_1950_integers_form_related_problems/conjecture_p115|p. 115]].

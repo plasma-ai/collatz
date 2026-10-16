@@ -1,32 +1,33 @@
 ---
 name: shparlinski_2002_question_erdos_graham
+title: "Shparlinski (2002): On a question of Erdős and Graham"
 desc: |
-  Shparlinski's 2002 answer to the Erdős–Graham question of Problem 1180:
-  for every epsilon > 0, every sufficiently large prime p and every integer
-  c there are k = 4 epsilon^{-3} + O(epsilon^{-2}) pairwise distinct
-  integers x_i in [1, p^epsilon] whose inverses modulo p sum to c
-  (Theorem 3), by Karatsuba's exponential-sum bounds in the form of
-  Friedlander and Iwaniec, applied to products of two primes.
+  Every residue modulo a large prime p is a sum of 4 epsilon^{-3} +
+  O(epsilon^{-2}) inverses of distinct integers up to p^epsilon (Theorem 3),
+  counted with Karatsuba-type bounds for exponential sums over the inverses
+  of products of two primes from a short interval (Lemma 2). Borderline
+  context on the exponential-sums shelf for sums below the sqrt(p) range.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-14T01:26:18Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# shparlinski_2002_question_erdos_graham
+# Shparlinski (2002): On a question of Erdős and Graham
 
 [[_index|..]]
 
 [[shparlinski_2002_question_erdos_graham/lemma_2|lemma_2]]: Shparlinski's exponential-sum bound: for an integer m >= 1 and X defined by
 m(2X)^{2m-1} = p - 1, every sum of e_p(a w^{-1}) over the products w of two
 primes from [X, 2X], with 1 <= a <= p - 1, has absolute value at most
-2m^2 X^{2-1/2m^2}; it is the input to Theorem 3 on Problem 1180.
+2m^2 X^{2-1/2m^2}; it is the input to Theorem 3.
 
 [[shparlinski_2002_question_erdos_graham/theorem_3|theorem_3]]: Shparlinski's 2002 theorem that for every epsilon > 0, every sufficiently
 large prime p and every integer c there are k = 4 epsilon^{-3} +
 O(epsilon^{-2}) pairwise distinct integers x_1, ..., x_k in [1, p^epsilon]
-with 1/x_1 + ... + 1/x_k congruent to c modulo p; the first affirmative
-answer to the Erdős–Graham question of Problem 1180, with the bound of
-order epsilon^{-3} erdosproblems.com records.
+with 1/x_1 + ... + 1/x_k congruent to c modulo p; an affirmative answer
+to a question of Erdős and Graham.
 
 ***
 
@@ -37,11 +38,11 @@ DOI from the Crossref record; the print carries the identifier
 received 30 August 2000 ("Eingegangen am 30. 8. 2000", p. 448); the author
 at the Department of Computing, Macquarie University, Sydney (p. 448);
 Mathematics Subject Classification (2000) 11B50, 11B75, 11T23 (p. 445).
-Cited as [Sh02] on the problem page. The edition read is the publisher's
+The edition read is the publisher's
 version of record at <https://doi.org/10.1007/s00013-002-8269-2>; no
 preprint or repository version is known here. Its six references (p. 448)
-are Croot's 1999 Mathematika paper, filed as
-[[unit_fractions/crootiii_1999_questions_erdos_graham_about_egyptian_fractions/_index|crootiii_1999_questions_erdos_graham_about_egyptian_fractions]];
+are Croot's 1999 Mathematika paper, E. S. Croot III, *On some questions of
+Erdős and Graham about Egyptian fractions* (1999);
 the Erdős--Graham monograph, filed as
 [[erdos_1980_old_new_problems_results_combinatorial_number_theory/_index|erdos_1980_old_new_problems_results_combinatorial_number_theory]];
 Friedlander and Iwaniec, The Brun--Titchmarsh theorem, Analytic Number
@@ -104,7 +105,7 @@ the page image. Nothing here is independently reviewed.
   summand is $1^{-1}$, so only the residues $0$ and $1$ are sums of
   distinct admissible inverses, and $p=3$ has a third residue), so the
   theorem's form is the one proved. Second, the monograph's wording (p. 103
-  of [2], quoted on the problem page) asks for "the sum of at most
+  of [2]) asks for "the sum of at most
   $f(\varepsilon)$ $a_i$'s" without saying the summands are distinct;
   Shparlinski's restatement with pairwise distinct $x_i$ is the stronger
   form, and every representation it gives is one for the monograph's
@@ -161,38 +162,16 @@ the page image. Nothing here is independently reviewed.
 
 ## Compiled scope
 
-The paper is compiled at statement depth for the result Problem 1180
-consumes: Theorem 3 (p. 446), read on the page image and paged on
+The paper is compiled at statement depth for its main result:
+Theorem 3 (p. 446), read on the page image and paged on
 [[shparlinski_2002_question_erdos_graham/theorem_3|theorem_3]],
-with Lemma 2, the exponential-sum input the problem page names, paged on
+with Lemma 2, the exponential-sum input, paged on
 [[shparlinski_2002_question_erdos_graham/lemma_2|lemma_2]],
 and Lemma 1, the orthogonality of additive characters, recorded as a
 statement. The proof of Theorem 3 was read
 in full and its outline followed; its exponential-sum input, Lemma 2, rests
 on the Friedlander--Iwaniec theorem, which is not held, and no step was
 checked against it. Nothing here is independently reviewed.
-
-**Bears on.** [[../wiki/problems/number_theory/E1180/_index|#1180]]: Theorem 3 (printed
-p. 446, PDF p. 2; quoted under Contents above) is the first affirmative
-answer erdosproblems.com records and the source of its
-$C_\epsilon\ll\epsilon^{-3}$: for every $\varepsilon>0$, every sufficiently
-large prime $p$ and every integer $c$, some
-$k=4\varepsilon^{-3}+O(\varepsilon^{-2})$ pairwise distinct integers $x_i$ in
-$[1,p^\varepsilon]$ satisfy the congruence (1),
-$\sum_{i=1}^k1/x_i\equiv c\pmod p$ (p. 445). It covers sufficiently large
-$p$ only, with pairwise distinct
-summands; the problem page's authored small-prime remark, made there for
-Glibichuk's theorem, extends it to every prime with repetition allowed, and
-Croot's Theorem 2, read with at most $N$ summands, covers every prime
-directly. The introduction of
-[[glibichuk_2006_combinatorial_properties_sets_residues_modulo_prime/_index|Glibichuk 2006]]
-(p. 384) reports the paper's $k=4\varepsilon^{-3}+O(\varepsilon^{-2})$
-pairwise distinct $x_i$ for sufficiently large $p$; the introduction of
-[[croot_2004_sums_reciprocal_powers_modulo_prime/_index|Croot 2004]]
-(p. 1) reports the affirmative answer and its method, Karatsuba's result in
-the simplified form of Friedlander and Iwaniec, and gives no bound on $k$.
-The introduction (p. 445) attributes the $\log^{3+o(1)}p$ bound to Croot
-[1], as the erdosproblems.com commentary does.
 
 **Results.**
 
@@ -211,3 +190,23 @@ The introduction (p. 445) attributes the $\log^{3+o(1)}p$ bound to Croot
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Borderline context on
+[[number_theory_exponential_sums|the exponential-sums shelf]], not a
+consumed result.
+[[shparlinski_2002_question_erdos_graham/lemma_2|Lemma 2]] gives a
+nontrivial bound for sums of $\mathbf e_p(aw^{-1})$ over the products $w$ of
+two primes from $[X,2X]$, with $X$ about $p^{1/(2m-1)}$, so that for large
+$m$ the summation range lies far below $\sqrt p$.
+[[../wiki/theory/g0_cycles/L84_shift_twisted_symmetrization_identities/_index|L84]]
+localizes an analytic gap of the cycle question to nontrivial bounds for
+incomplete doubling-orbit sums $P_L(c)$ with $L\ll\sqrt p$, below every
+completion-type threshold, and the shelf's small-subgroup bounds, carded on
+[[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain–Glibichuk–Konyagin (2006)]]
+and
+[[kowalski_2024_exponential_sums_small_subgroups/_index|Kowalski (2024)]],
+are the nearest machinery recorded for it. The sums here run over inverses
+of products of two primes, not over a doubling orbit, so the lemma does not
+apply to $P_L(c)$. No lead or claim consumes the source.

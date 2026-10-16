@@ -1,17 +1,20 @@
 ---
 name: land_2026_conditional_proof_irrationality_prime_series
-title: "Conditional irrationality of the prime series (Land, 2026)"
+title: "Land (2026): A conditional proof of the irrationality of sum p_n/2^n"
 desc: |
-  Records a claimed, unreviewed 2026 research draft asserting that
-  Kuperberg's uniform Hardy–Littlewood conjecture implies the irrationality
-  asked by problem 251, with the author's AI attribution, the author-run Lean
-  report and the manuscript's own disclaimers.
+  Records a claimed, unreviewed 2026 research draft asserting that a large-x
+  form of Kuperberg's uniform Hardy–Littlewood prime-tuples conjecture
+  implies that sum p_n/2^n is irrational, with the author's AI attribution
+  and author-run Lean report. Context for the base-2 seed tails of L527's
+  hop-cancellation lead and the generating-function line (L172).
+tags: []
+sources: []
 license: unstated
 created: 2026-09-17T07:45:00Z
 updated: 2026-10-08T01:29:58Z
 ---
 
-# Conditional irrationality of the prime series (Land, 2026)
+# Land (2026): A conditional proof of the irrationality of sum p_n/2^n
 
 [[_index|..]]
 
@@ -28,8 +31,7 @@ conjecture*, "Research draft — 5 September 2026", 9 pages (the PDF's
 metadata title reads "A conditional proof for Erdos Problem 251 under
 uniform Hardy-Littlewood"). Hosted in the GitHub repository
 `beetree/math_erdos_251` as `erdos_251_conditional_proof.pdf`. Not
-refereed; not found on arXiv by the search recorded on the problem
-page. The repository has no license file, so the redistribution rights of
+refereed. The repository has no license file, so the redistribution rights of
 the PDF are unconfirmed; the version named below is the one inspected.
 
 **Version.** The copy read for this card
@@ -45,18 +47,18 @@ hosting repository (https://github.com/beetree/math_erdos_251, read 2026-10-02)
 has no LICENSE file in its top-level listing and no license statement in its
 README; the term is unstated.
 
-**Claim type.** A claimed conditional result on
-[[../wiki/problems/irrationality/E0251/_index|Problem 251]]:
+**Claim type.** A claimed conditional result on the irrationality of
+$\sum_{n\ge1}p_n/2^n$:
 [[land_2026_conditional_proof_irrationality_prime_series/theorem_2|Theorem 2]]
-asserts that Conjecture 1, a large-$x$ form of Kuperberg's Conjecture 1.3
-(filed as
-[[primes/kuperberg_2023_sums_singular_series_large_sets_tail/conjecture_1_3|conjecture_1_3]]),
-implies $\sum_{n\ge1}p_n/2^n\notin\mathbb Q$. The author announced it on
-the erdosproblems.com discussion thread on 2026-09-06 (01:50, the PDF; 05:17,
-the Lean repository); no proof claim was registered on the erdosproblems.com
-proof-claims page. Standing here: **claimed, unreviewed**. Acceptance of the
-implication would not change the problem's status, because the hypothesis is an
-open conjecture.
+asserts that Conjecture 1, a large-$x$ form of Conjecture 1.3 of V. Kuperberg
+(2023), *Sums of singular series with large sets and the tail of the
+distribution of primes*, implies $\sum_{n\ge1}p_n/2^n\notin\mathbb Q$. The
+author announced it on the question's public discussion page on 2026-09-06
+(01:50, the PDF; 05:17, the Lean repository), as the capture filed as
+[[bloom_2026_erdos_problem_251_discussion/_index|bloom_2026_erdos_problem_251_discussion]]
+records. Standing here: **claimed, unreviewed**. Acceptance of the implication
+would not settle the irrationality, because the hypothesis is an open
+conjecture.
 
 **The manuscript's own qualifications (pp. 8--9).** "This is a conditional
 research draft, not an unconditional solution. Historical novelty is not
@@ -88,7 +90,7 @@ theorem Erdos251.erdos251_conditional
 
 with `p n = Nat.nth Nat.Prime n` (zero-based, `p 0 = 2`) and
 `realSeries = ∑' n : ℕ, (p n : ℝ) / (2 : ℝ) ^ (n + 1)` in
-`Erdos251/Basic.lean`, so the formal target is erdosproblems.com's series
+`Erdos251/Basic.lean`, so the formal target is the series
 $2/2+3/4+5/8+\cdots$ exactly. `Erdos251/Conjectures.lean` defines the
 hypothesis as a `Prop` quantifying $\varepsilon$, $C$ and a threshold $x_0$
 before $x$ and the admissible finite set $A$; `Erdos251/EndpointCheck.lean`
@@ -137,8 +139,29 @@ argument; it names this draft as an independent earlier conditional proof
 and states that no implication between the two specialized hypotheses is
 claimed.
 
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]], as a claimed
-conditional result under an unproved conjecture.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result. The
+series $S=\sum_{n\ge1}p_n/2^n$ is a base-$2$ series of integer deposits, and
+the draft's first step (Section 2) is a lattice argument on its tails: with
+$T_n=\sum_{j\ge0}p_{n+j}2^{-j-1}$ one has $T_{n+1}=2T_n-p_n$, so if $S=a/b$
+then every weighted gap tail $G_n=T_n-p_n$ lies in $\frac1b\mathbb Z$, and
+indices with $G_n>6$ and $G_n\to6$ give the contradiction. That step parallels
+the seed-tail analysis of
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/hop_cancellation_chain/_index|the hop-cancellation lead]]:
+its F2 writes the $2$-adic seed $\nu(w)$ as a series of Mersenne deposits at
+increasing scales, and its F3 says that $\nu(w)$ is a nonnegative integer,
+which is the failure of TIF\*, exactly when every deposit eventually cancels a
+pending $1$-bit; [[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601]]
+makes TIF\* equivalent to the tower kill L527. There the series converges
+$2$-adically, here in the reals. It also sits beside
+[[../wiki/theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172]],
+which proves that a rational forward-orbit generating function forces an
+eventually periodic orbit; the draft asks about one value, at $z=1/2$, of the
+series $\sum p_nz^n$, not about the function. The draft's input, the
+prime-tuples conjecture, has no counterpart for Collatz parity words, so at
+most the lattice step could transfer; the draft is claimed and unreviewed,
+and no step was checked here. No claim or lead cites the source.

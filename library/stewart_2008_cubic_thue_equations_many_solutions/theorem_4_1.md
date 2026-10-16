@@ -76,11 +76,3 @@ or $b=0$; both are quoted from Stewart and Top.
 
 Lemma 2.1 (Silverman), Lemma 2.2, Lemma 3.1 and Lemma 3.2 (Stewart and Top),
 all quoted in the paper without proof.
-
-## Bears on
-
-- [[../wiki/problems/diophantine_problems/E0829/_index|Problem 829]]
-  through
-  [[stewart_2008_cubic_thue_equations_many_solutions/theorem_1_1|Theorem 1.1]],
-  which the paper deduces from this theorem. The theorem itself counts twists
-  of rank at least $2$ and says nothing directly about sums of two cubes.

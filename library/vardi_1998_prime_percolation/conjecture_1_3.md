@@ -34,12 +34,18 @@ edition read is identified on the
 **Read depth.** Claims checked: the statement and the remark after it were
 read on the printed page.
 
+## Remarks
+
+The first half of the conjecture, for any one $k$ below
+$\sqrt{2\pi\lambda_c}$, would imply the negative answer to Gordon's question
+(an observation of this page): an infinite sequence of distinct Gaussian
+primes with steps at most $C$ has a tail in which every point $z$ satisfies
+$C\le k\sqrt{\log|z|}$, and that tail is an unbounded walk of the
+conjecture's kind. The paper proves no part of the conjecture.
+
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0952/_index|#952]]: the first half of the
-  conjecture, for any one $k$ below $\sqrt{2\pi\lambda_c}$, would imply the
-  negative answer to the problem (an observation of this page): an infinite
-  sequence of distinct Gaussian primes with steps at most $C$ has a tail in
-  which every point $z$ satisfies $C\le k\sqrt{\log|z|}$, and that tail is an
-  unbounded walk of the conjecture's kind. The paper proves no part of the
-  conjecture.
+- [[collatz_stochastic_models|The stochastic-models shelf]]: the transfer
+  to the Gaussian primes of a threshold that Theorem 1.1 proves only for the
+  random model, a heuristic-versus-proof specimen as the
+  [[vardi_1998_prime_percolation/_index|source card]] states; not consumed.

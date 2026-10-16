@@ -1,15 +1,20 @@
 ---
 name: ford_2010_prime_chains_pratt_trees
+title: "Ford, Konyagin and Luca (2010): Prime chains and Pratt trees"
 desc: |
-  Gives new upper and lower bounds for counts and heights of prime chains and
-  Pratt trees, and settles a 1990 conjecture of Erdos, Granville, Pomerance
-  and Spiro.
+  Counts of prime chains and bounds for the Pratt-tree height H(p): almost
+  all p have H(p) > c log_2 p under level-of-distribution hypotheses and
+  H(p) <= (log p)^0.9503 unconditionally, a branching-random-walk model
+  predicts e log_2 p, and iterates of Euler's phi reach small prime factors.
+  A technique analogue for branching models of the 3x+1 backward tree.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T17:21:06Z
 ---
 
-# ford_2010_prime_chains_pratt_trees
+# Ford, Konyagin and Luca (2010): Prime chains and Pratt trees
 
 [[_index|..]]
 
@@ -120,23 +125,35 @@ clause on the print, and the proofs of Theorems 1 and 2 and the deductions
 of Theorems 3(b), 4 and 5 were followed; the sieve lemmas of Section 5 were
 not checked. Nothing here is independently reviewed.
 
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0695/_index|Problem 695]], which
-  erdosproblems.com cites to this paper: the paper does not decide either
-  question. Its theorems count chains, or bound H(p) for all primes outside
-  an exceptional set, and the terms of a single infinite chain may all be
-  exceptional. Its remark on p. 4 records the conjecture that
-  q_{j+1} <= q_j (log q_j)^C for the chain of least primes. That bound would
-  give the chain log q_k = O(k log k), which would answer the problem's
-  second question yes; this consequence is drawn on the
-  [[ford_2010_prime_chains_pratt_trees/remark_p4|remark's page]],
-  not in the paper, and the conjecture is unproved.
-- [[../wiki/problems/arithmetic_functions/E0408/_index|Problem 408]]:
-  [[ford_2010_prime_chains_pratt_trees/theorem_5|Theorem 5]]
-  answers the third question, on the largest prime factor of $\phi_k(n)$: it
-  is $n^{o(1)}$ on a set of density one whenever $k=k(n)\to\infty$, a
-  deduction [[plasma_ai_2026_normal_order_number_iterations_euler_s_function/_index|Plasma AI's 2026 preprint]] records as Proposition 7.1.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A technique analogue, not a consumed result.
+[[lagarias_weiss_1992_stochastic_models/_index|Lagarias–Weiss]] place the n
+with total stopping time k at level k of the backward tree of the 3x+1 map,
+model that tree by multitype branching random walks and predict its extremal
+constant from the walk's first birth, and
+[[applegate_lagarias_1995_tree_distribution/_index|Applegate–Lagarias]]
+compare the leaf counts of the actual inverse trees with stochastic branching
+models; the
+[[collatz_stochastic_models|stochastic-models shelf]] warns that model
+predictions require a separate deterministic transfer. This paper treats
+another arithmetic tree the same way: the Pratt tree of p, whose children are
+the primes dividing p - 1 and whose height H(p) is the length of the longest
+prime chain ending at p. Assuming
+[[ford_2010_prime_chains_pratt_trees/conjecture_5|Conjecture 5]] and
+independence down the tree, Section 6 turns it into a branching random walk
+that predicts the normal order e log_2 p for H(p) (Conjectures 2 and 3), and
+the paper proves almost-all height bounds,
+[[ford_2010_prime_chains_pratt_trees/theorem_3|Theorem 3]] conditionally and
+[[ford_2010_prime_chains_pratt_trees/theorem_4|Theorem 4]] unconditionally.
+[[ford_2010_prime_chains_pratt_trees/theorem_5|Theorem 5]], on the iterates of
+Euler's function, shows that for all but delta x of the n <= x a number of
+steps depending only on epsilon and delta brings the largest prime factor
+below x^epsilon. What could carry over is the pairing of a heuristic branching
+model with rigorous almost-all bounds. The Pratt tree branches over the prime
+factors of p - 1, not over the inverse branches of the 3x+1 map, every bound
+here leaves an exceptional set, and the paper says nothing about the 3x+1 map;
+no claim or lead cites the source.

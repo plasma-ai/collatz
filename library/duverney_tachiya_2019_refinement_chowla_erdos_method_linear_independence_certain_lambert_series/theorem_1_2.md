@@ -77,10 +77,7 @@ authors' 11-page preprint named on the
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0257/_index|Problem 257]]: the theorem
-  is the step from Theorem 1.1 to
-  [[duverney_tachiya_2019_refinement_chowla_erdos_method_linear_independence_certain_lambert_series/corollary_1_2|Corollary 1.2]],
-  which gives irrationality of $\sum_{n\in\mathcal A}1/(2^n-1)$ for the
-  sets $\mathcal A=F_s(E)$, $E\in\mathcal E$, $2\le s\le\infty$. With
-  $h=\ell=1$ it reduces to Theorem 1.1 and says nothing more about other
-  sets.
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's tschakaloff_ramp_seed_irrationality lead]]:
+  context only, a possible technique; the
+  [[duverney_tachiya_2019_refinement_chowla_erdos_method_linear_independence_certain_lambert_series/_index|source card]]
+  states the tie and its limits.

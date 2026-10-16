@@ -97,8 +97,11 @@ Nullstellensatz, Combin. Probab. Comput. 8 (1999), 7--29).
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0475/_index|Problem 475]]:
-  Theorem 3.2 finds an ordered $k$-element subset with distinct partial sums
-  inside a larger set; it does not order a whole given set, so it proves no
-  case of the problem. It concerns Problem 1.3, the subsequence relaxation of
-  Conjecture 1.2 posed by Archdeacon, Dinitz, Mattern and Stinson (p. 2).
+Context only: the polynomial method here is a possible technique for the
+subset-sum covering in
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|the corner window's p-adic depth wall]]
+and in the conductor sieve of
+[[../wiki/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573]],
+as the
+[[hicks_2019_distinct_partial_sums_cyclic_groups_polynomial/_index|source card]]
+explains.

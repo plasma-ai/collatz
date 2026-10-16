@@ -1,14 +1,20 @@
 ---
 name: araujo_2026_sarnaks_program_erdos_sieves_part_ii_measure_systems_applications
-title: "Sarnak’s Program for Erdős Sieves. Part II: Measure Systems and Applications"
+title: "Araújo (2026): Sarnak’s Program for Erdős Sieves. Part II: Measure Systems and Applications"
 desc: |
-  Source record and research digest.
+  Residue-class sieves over the integers of an étale Q-algebra: minimal
+  sieves, the Mirsky measure system as a Haar rotation, and light-tail
+  criteria under which the Haar cylinder products give the free set's
+  density. One step removed from the corpus's profinite-measure and
+  positive-density questions.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-18T02:00:29Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T20:53:39Z
 ---
 
-# Sarnak’s Program for Erdős Sieves. Part II: Measure Systems and Applications
+# Araújo (2026): Sarnak’s Program for Erdős Sieves. Part II: Measure Systems and Applications
 
 [[_index|..]]
 
@@ -101,38 +107,37 @@ The main structural results are as follows.
   finite periodic truncations approximate the full indicator precisely when
   the unshadowed tail has vanishing density.
 
-For [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]], this supplies a useful
-model and vocabulary, not a solution. If one replaces the problem's delayed
-conditions by the *fully active* periodic classes
-$R_i=a_i+n_i\mathbb Z$, and additionally assumes pairwise-coprime moduli, the
-Erdős summability condition $\sum_i1/n_i<\infty$, and weak light tails along
-$[1,N]$, then Theorem 2.9 gives a natural density (hence a logarithmic
+For singleton sieves this supplies a useful model and vocabulary. For the
+*fully active* periodic classes $R_i=a_i+n_i\mathbb Z$, with pairwise-coprime
+moduli, the Erdős summability condition $\sum_i1/n_i<\infty$, and weak light
+tails along $[1,N]$, Theorem 2.9 gives a natural density (hence a logarithmic
 density), while the Mirsky cylinder formula and the finite-periodic
 approximation in Theorem 6.20 describe the limit. The weak-tail expression
 also isolates the transferable quantity: points first removed by remote
-congruences after surviving every fixed initial block.
-
-Those hypotheses omit the difficulty of E0025. Its $i$th exclusion is
-
-$$
-\{n\in\mathbb Z:n\geq n_i,\ n\equiv a_i\pmod{n_i}\},
-$$
-
-not a union of complete residue classes, so it is not an
-$R_i=S_i+n_i\mathbb Z$ coordinate and is not translation invariant. A number
-below $n_i$ may lie in the corresponding full class but is deliberately not
-removed; with infinitely many activation thresholds this discrepancy is not a
-single finite boundary correction. Moreover, E0025 permits arbitrary
-overlapping moduli and imposes neither pairwise coprimality nor
-$\sum_i1/n_i<\infty$. Assuming weak light tails would itself supply essentially
-the missing approximation for the fully active natural-density problem, while
-the paper neither proves that property for arbitrary singleton translates nor
-addresses logarithmically weighted delayed tails. Thus neither the
-pairwise-coprime measure system nor its light-tail conclusions settle the
-general delayed singleton sieve.
+congruences after surviving every fixed initial block. The paper does not
+prove weak light tails for arbitrary singleton translates.
 
 **Reading status.** The definitions and theorem statements above were checked
 on the page images of arXiv v1 (pp. 6--9, 19, 33, 35, 38--39, 41--42, 44, 46
 and 53); their proofs have not been independently verified.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0025/_index|#25]]
+## Bears on
+
+**Bears on.** Context one step removed, not a consumed result. The
+[[matthews_1992_borel_measures/_index|Matthews (1992) card]] records that a
+measure on the profinite completion explains observed integer residue
+frequencies only heuristically: invariance there does not certify the
+distribution of integer points. This paper proves an exact bridge of that kind
+for a static object, the free set of a residue-class sieve. Theorem 2.9,
+recalled from Part I, makes weak light tails along a Følner sequence equivalent
+both to genericity of the free set for the Mirsky measure, the pushforward of
+Haar measure on the product of the residue rings, and to the Euler-product
+density formula, and Theorem 5.4 makes the same tail condition the criterion
+for $X_R$ to have full Mirsky measure. Density arguments about sets of starts
+cut out by residue conditions, such as those in the
+[[../wiki/research/frontiers|frontier map's]] section "Positive-density
+convergence and the remaining starts", could borrow the light-tail criterion
+as a technique for deciding when a Haar prediction is a natural density. The
+paper treats no Collatz or generalized Collatz map and no orbit, it proves no
+density for any set of Collatz starts, and its tail hypothesis would have to be
+proved for any sieve the corpus builds.

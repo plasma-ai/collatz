@@ -78,7 +78,3 @@ $p_n=o(a_n^2)$, the series is rational if and only if $p_n/(a_n-1)$ is
 eventually constant; their
 [[hancl_2004_irrationality_cantor_series/theorem_6_1|Theorem 6.1]]
 weakens $p_n=o(a_n^2)$ to $a_n/\log n\to\infty$.
-
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]] (context: the monotone
-relatives of the problem's series, and a reproof of the $k=1$ theorem
-cited on the problem page).

@@ -1,22 +1,25 @@
 ---
 name: fabian_2019_strong_infinite_sidon_b_h_sets
+title: "Fabian–Rué–Spiegel (2019): On strong infinite Sidon and B_h sets and random sets of integers"
 desc: |
-  Improves lower bounds for the growth of strong infinite Sidon and B_h sets,
-  proves an upper bound for strong B_h sets, and bounds B_h sets inside random
-  infinite sets of integers from below.
+  α-strong B_h sets, whose h-fold sums with different largest summands differ
+  by at least the α-th power of the largest summand, exist with
+  counting exponent sqrt((h-1+α/2)^2+1-α) - (h-1+α/2) and have at most
+  c n^((1-α)/h) elements up to n; B_h sets inside random sets. Context for the
+  separated-sum window count of L526's theta-phase certificate lead.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T15:54:55Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# fabian_2019_strong_infinite_sidon_b_h_sets
+# Fabian–Rué–Spiegel (2019): On strong infinite Sidon and B_h sets and random sets of integers
 
 [[_index|..]]
 
 [[fabian_2019_strong_infinite_sidon_b_h_sets/question_5_1|question_5_1]]: Fabian, Rué and Spiegel's open question whether every α-strong B_h set S,
-for 0 <= α < 1 and h >= 2, satisfies lim inf S(n)/n^((1-α)/h) = 0, which at
-α = 0 and h = 3 asks Problem 41's question for a class of B_3 sets containing
-the problem's.
+for 0 <= α < 1 and h >= 2, satisfies lim inf S(n)/n^((1-α)/h) = 0.
 
 [[fabian_2019_strong_infinite_sidon_b_h_sets/theorem_1_1|theorem_1_1]]: Fabian, Rué and Spiegel's theorem that for every 0 <= α < 1 there is an
 α-strong Sidon set S with S(n) >= n^(sqrt((1+α/2)^2+1-α) - (1+α/2) + o(1)).
@@ -83,27 +86,6 @@ non-exclusive distribution license (arXiv:1911.13275), every other right
 reserved. Read status: claims checked for Theorems 1.1-1.4, 2.1 and 4.1 and
 Question 5.1, each on its result page; no proof was checked.
 
-**Bears on.**
-
-- [[../wiki/problems/additive_bases/E0039/_index|#39]]: Theorem 1.1 at α = 0
-  gives an infinite Sidon set with S(n) ≥ n^(√2-1+o(1)), the exponent already
-  known from Ruzsa and Cilleruelo, not the exponent 1/2 - ε the problem asks
-  about. The paper does not mention the problem.
-- [[../wiki/problems/additive_bases/E0041/_index|#41]]: Theorem 1.2 at h = 3,
-  α = 0 gives an infinite B_3 set in the paper's sense with
-  S(n) ≥ n^(√5-2+o(1)), and Theorem 1.3 gives only S(n) ≤ c n^(1/3); Question
-  5.1 at h = 3, α = 0 asks the problem's lower-limit question for the paper's
-  B_3 sets, a class containing the problem's, and leaves it open. The paper
-  does not mention the problem.
-- [[../wiki/problems/additive_bases/E0158/_index|#158]]: an infinite Sidon set
-  has at most one representation a + b = n with a ≤ b, so Theorem 1.1 at
-  α = 0 gives a set meeting the problem's hypothesis, with only the lower
-  bound S(n) ≥ n^(√2-1+o(1)); by Erdős's theorem that every infinite Sidon
-  set has lim inf S(n)/√n = 0, which the paper cites (p. 2), it is no
-  counterexample. The paper
-  concerns strong Sidon and B_h separation, gives no B_2[2] result and does
-  not mention the problem.
-
 **Results.** Labels and pages are those of arXiv:1911.13275v2.
 
 - [[fabian_2019_strong_infinite_sidon_b_h_sets/theorem_1_1|Theorem 1.1]]
@@ -135,3 +117,29 @@ Question 5.1, each on its result page; no proof was checked.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible counting pattern, not a consumed result.
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|The theta-phase certificate lead]]
+on L526's corner-window door, a closed lead, certifies that the 57 alphabet
+residues of its (7,5) exemplar are pairwise more than the window length W
+apart modulo P, so that every window of W consecutive residues holds at most
+one of them; fixing two summands of a 3-fold sum then confines the third to
+one window, which bounds the 3-fold sums in any window by 1653, a step the
+lead calls elementary pigeonhole of the Sidon/B_h[g] family. An α-strong B_h
+set puts the separation on the h-fold sums themselves: two sums whose largest
+summands differ are at least the α-th power of the largest summand apart.
+Its finite form, Proposition 3.1 on the
+[[fabian_2019_strong_infinite_sidon_b_h_sets/theorem_1_3|Theorem 1.3]] page,
+asks a fixed separation n^α between the sums of distinct h-sets inside [n]
+and bounds such a set by 2h^(1+1/h) n^((1-α)/h) through the same pigeonhole,
+intervals of length n^α around the sums inside an interval of length about
+hn. What the paper could supply is that counting pattern and constructions of
+dense sets with separated sums
+([[fabian_2019_strong_infinite_sidon_b_h_sets/theorem_1_2|Theorem 1.2]]). It
+works in the integers and separates the sums, where the lead works modulo P,
+separates single residues and counts sums in a window; it proves nothing about
+residues of powers of 2 and 3, and the lead itself records that its overlap
+bound adds no logical content beyond its census-free emptiness proof. No claim
+or lead cites the paper.

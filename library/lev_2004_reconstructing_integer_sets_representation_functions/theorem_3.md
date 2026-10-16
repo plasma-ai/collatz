@@ -59,10 +59,3 @@ still empty.
 ## Dependencies
 
 No other result of the paper.
-
-## Bears on
-
-No Erdős problem in this corpus directly. The single-set simplification of
-this construction,
-[[lev_2004_reconstructing_integer_sets_representation_functions/construction_p4|the greedy perfect difference set]],
-bears on [[../wiki/problems/additive_bases/E1194/_index|Problem 1194]].

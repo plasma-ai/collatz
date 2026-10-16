@@ -46,12 +46,3 @@ proved here.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0785/_index|Problem 785]]: the
-  problem takes Hanani's setting, with $A+B$ required to contain all large
-  integers rather than every $n$, and asks about the case
-  $A(x)B(x)\sim x$, where Hanani's lim sup equals $1$: must
-  $A(x)B(x)-x$ then tend to infinity? The paper records only Hanani's
-  question and does not resolve it.

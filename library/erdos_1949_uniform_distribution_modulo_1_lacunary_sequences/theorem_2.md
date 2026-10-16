@@ -57,7 +57,3 @@ lacunary sequences, Nederl. Akad. Wetensch., Proc. 52 (1949), 264--273 =
 Indag. Math. 11 (1949), 79--88. Pages are cited in the Indag. Math.
 pagination with the Proc. page in parentheses; the print carries both. The
 edition read is named on the [[erdos_1949_uniform_distribution_modulo_1_lacunary_sequences/_index|source card]].
-
-## Bears on
-
-No Erdős problem page of the corpus links this theorem.

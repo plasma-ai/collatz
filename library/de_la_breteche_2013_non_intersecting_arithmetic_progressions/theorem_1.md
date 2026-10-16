@@ -168,9 +168,11 @@ optimization over $c$, whose domain is $c>0$, not the undefined
 expression at $c=0$. These are compilation clarifications and a
 formula correction, not an author-issued erratum.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]] and the
-counting input for [[../wiki/problems/covering_systems/E1190/_index|Problem 1190]].
-The earlier [[crootiii_2003_non_intersecting_arithmetic_progressions/theorem_1|Croot chain]]
+**Bears on.** Context only for
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]],
+as the
+[[de_la_breteche_2013_non_intersecting_arithmetic_progressions/_index|source card]]
+records. The earlier [[crootiii_2003_non_intersecting_arithmetic_progressions/theorem_1|Croot chain]]
 and [[chen_2005_disjoint_arithmetic_progressions/_index|Chen's improvement]]
 are historical predecessors; neither proof replaces this source's
 minimal-core argument.

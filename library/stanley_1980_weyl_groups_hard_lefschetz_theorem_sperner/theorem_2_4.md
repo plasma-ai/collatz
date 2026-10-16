@@ -78,11 +78,11 @@ the literature.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0362/_index|Problem 362]]: indirectly.
-  Through Theorem 3.1
-  ([[stanley_1980_weyl_groups_hard_lefschetz_theorem_sperner/theorem_3_1|theorem_3_1]]),
-  the case $X=G/P$, it supplies property S of the posets $M(\nu)^*\times
-  M(\pi)$ from which
-  [[stanley_1980_weyl_groups_hard_lefschetz_theorem_sperner/corollary_5_1|Corollary
-  5.1]] bounds the number of subsets with equal sums; the theorem itself says
-  nothing about subset sums.
+- [[../wiki/theory/g0_cycles/L59_unipotent_transfer_matrix_identity/_index|L59]]:
+  remote; the theorem enters only through
+  [[stanley_1980_weyl_groups_hard_lefschetz_theorem_sperner/theorem_3_1|Theorem 3.1]]
+  and
+  [[stanley_1980_weyl_groups_hard_lefschetz_theorem_sperner/corollary_5_1|Corollary 5.1]],
+  which the
+  [[stanley_1980_weyl_groups_hard_lefschetz_theorem_sperner/_index|source card]]
+  names as borderline context.

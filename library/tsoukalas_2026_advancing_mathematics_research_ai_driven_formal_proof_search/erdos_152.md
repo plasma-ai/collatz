@@ -60,12 +60,3 @@ $|D|\le n^2$ and a correction of $16$ at zero this is the bound (pp. 42--43).
 
 The standard Sidon-set counts $|A+A|\ge n^2/2$ and $|A-A|\le n^2$; no other
 source.
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0152/_index|Problem 152]]: the problem
-  asks whether, for every $M$, every sufficiently large finite Sidon set has at
-  least $M$ such isolated sums; the theorem answers it yes, with quadratically
-  many. The paper names no forum post for this result. It is recorded on the
-  claim page
-  [[../wiki/problems/additive_bases/E0152/claims/2026_04_03_deepmind|Google DeepMind 2026]].

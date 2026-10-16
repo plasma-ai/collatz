@@ -61,5 +61,7 @@ Page numbers are the manuscript's.
 
 ## Bears on
 
-No Erdős problem: the paper names none, and no problem page of the
-corpus is stated in terms of this result.
+Context only, for the residue-class partitions of Z in
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]],
+as the [[nagy_pach_tomon_2026_hyperplane_covers_finite_spaces/_index|source card]]
+explains.

@@ -1,12 +1,17 @@
 ---
 name: rado_1949_axiomatic_treatment_rank_infinite_sets
 title: "Rado (1949): Axiomatic treatment of rank in infinite sets"
-desc: >
-  Compiles the original selection principle and infinite-rank chain,
-  including the countability counterexample and exact choice boundaries.
+desc: |
+  Rado's selection principle for finite choice sets (Lemma 1), the
+  independent-representative theorem for arbitrary families of finite sets
+  (Lemma 2), and the rank theory of infinite sets built on them. Context for
+  the Hall–Rado compactness behind the Tarski alternative that the
+  amenable-or-paradoxical leads on L526 and L529 use.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-05T15:04:07Z
-updated: 2026-10-08T15:47:09Z
+updated: 2026-10-16T00:44:01Z
 ---
 
 # Rado (1949): Axiomatic treatment of rank in infinite sets
@@ -31,6 +36,8 @@ updated: 2026-10-08T15:47:09Z
 
 [[rado_1949_axiomatic_treatment_rank_infinite_sets/lemma_2|lemma_2]]: Proves the infinite finite-set representative theorem from the exact finite Rado theorem and the full selection principle.
 
+[[rado_1949_axiomatic_treatment_rank_infinite_sets/source_record.json|source_record.json]]: ...
+
 [[rado_1949_axiomatic_treatment_rank_infinite_sets/theorem|theorem]]: States Rado's unnumbered Theorem of §4: for a rank function on finite subsets of an arbitrary set, the smaller of two independent sets of unequal cardinal stays independent after adding some element of the larger, every independent subset extends to a base, and all bases of a set have the same cardinal.
 
 ***
@@ -45,9 +52,7 @@ copy as 20 November 2018; the latter is not a new mathematical version.
 The copy read for this card is the canonical seven-page PDF,
 downloaded from
 [Cambridge's publisher service](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/93214C375DB3E3D1839423F445075EEB/S0008414X00037135a.pdf/div-class-title-axiomatic-treatment-of-rank-in-infinite-sets-div.pdf)
-on 2026-09-05; its size is in the
-[source record](source_record.json), with the exact URLs and page
-correspondence. All seven original pages, including the complete
+on 2026-09-05. All seven original pages, including the complete
 bibliography, were visually read. The PDF's pages print only the DOI line and no
 copyright notice; the publisher's article page shows "Copyright © Canadian
 Mathematical Society 1949" behind a paywall with no Open Access or Creative
@@ -116,40 +121,39 @@ weakest logical assumptions nor gives a choice-free variant.
 The exact Lemma 1 interface is quoted by
 [[bruijn_1951_colour_problem_infinite_graphs_problem_theory/theorem_2|de Bruijn–Erdős (1951)]],
 whose [[bruijn_1951_colour_problem_infinite_graphs_problem_theory/theorem_1|graph-coloring deduction]]
-is already compiled. It also underlies the existing
-[[discrete_geometry/kriz_1991_permutation_groups_euclidean_ramsey_theory/finite_witness|Kříž]],
-[[discrete_geometry/moore_2026_pyramid_ramsey_base/lemma_2_3|Moore]], and
-[[discrete_geometry/conlon_2019_lines_euclidean_ramsey_theory/theorem_3_2|Conlon–Fox]]
-finite-witness proofs. Those arguments live once at their respective
-sources and are not recounted here. The original transfinite proof is
-distinct from the product-topology proof recorded in the existing
-formalization link on the de Bruijn–Erdős interface. No new formal
-audit or Lean build was performed for this unit.
-
-**Bears on.** Only through
-[[rado_1949_axiomatic_treatment_rank_infinite_sets/lemma_1|Lemma 1]],
-the selection principle, which the corpus's pages for other sources
-apply; the rank results bear on no Erdős problem directly.
-
-- [[../wiki/problems/graph_coloring/E0057/_index|Problem 57]],
-  [[../wiki/problems/graph_coloring/E0063/_index|Problem 63]] and
-  [[../wiki/problems/graph_coloring/E0110/_index|Problem 110]]: Lemma 1
-  is the selection principle de Bruijn and Erdős quote as their Theorem 2
-  to prove that a graph is $k$-colorable when every finite subgraph is;
-  these problem pages use that compactness theorem. Lemma 1 decides none
-  of them.
-- [[../wiki/problems/discrete_geometry/E0174/_index|Problem 174]]: the
-  corpus's proofs of the finite-witness steps for Kříž (1991), Conlon and
-  Fox (2019), Moore (2026) and Shaw (2026), which pass from colorings of a
-  whole Euclidean space to a finite configuration, apply Lemma 1; those
-  papers cite de Bruijn–Erdős compactness for the step or leave it
-  unproved. Lemma 1 gives no bound on the size of the finite witness.
-- [[../wiki/problems/discrete_geometry/E0188/_index|Problem 188]]: the
-  Conlon–Fox Theorem 3.2 page, which lists this problem, applies Lemma 1
-  in the same way.
-
-This is a source compilation; it makes no problem-status,
-quantitative-witness or current-best claim.
+is already compiled. It also supplies the finite-witness steps, from
+colorings of a whole Euclidean space to a finite configuration, of three
+papers the library does not hold: Kříž (1991),
+*Permutation groups in Euclidean Ramsey theory*; Moore (2026),
+*A pyramid with a Ramsey base is Ramsey*; and Conlon and Fox (2019),
+*Lines in Euclidean Ramsey theory*. Those papers cite de Bruijn–Erdős
+compactness for the step or leave it unproved, and their arguments are not
+recounted here. Lemma 1 gives no bound on the size of a finite witness. The
+original transfinite proof is distinct from the product-topology proof
+recorded in the existing formalization link on the de Bruijn–Erdős
+interface. No new formal audit or Lean build was performed for this unit.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. With the rank $r(A)=|A|$, which
+satisfies (R1)–(R3), every set is independent and
+[[rado_1949_axiomatic_treatment_rank_infinite_sets/lemma_2|Lemma 2]] is the
+arbitrary-index form of the distinct-representative theorem whose finite case
+is [[hall_1935_representatives_subsets/_index|Hall (1935)]] (an observation of
+this card). The
+[[ceccherini_grigorchuk_delaharpe_1999_amenability/_index|Ceccherini-Silberstein–Grigorchuk–de la Harpe card]]
+records that the paper derives its Tarski alternative,
+[[ceccherini_grigorchuk_delaharpe_1999_amenability/theorem_7|Theorem 7]], from
+its Theorems 25 and 32 through a Hall–Rado theorem, its Theorem 35, which the
+corpus has not read; whether Theorem 35 rests on Lemma 1 or Lemma 2 is not
+checked here. Through that alternative the source is background for
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|the G_T Tarski-side lead]]
+on L526, which asks whether Kohl's three-involution group is amenable or
+paradoxical, and for
+[[../wiki/research/spine_potential/no_divergent_orbit_l529/leads/banach_tarski_mean_channel/_index|the Banach–Tarski mean-channel lead]]
+on L529, which is closed because the invariant means it would forbid exist
+unconditionally. Neither lead cites the source, and nothing here decides a
+Tarski side or yields a paradoxical decomposition or an invariant mean.

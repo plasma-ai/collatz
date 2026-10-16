@@ -1,15 +1,19 @@
 ---
 name: pomerance_1989_two_methods_elementary_analytic_number_theory
+title: "Pomerance (1989): Two methods in elementary analytic number theory"
 desc: |
   Survey of a Rankin-type upper bound method and a combinatorial lower bound
   method, applied to smooth numbers, factorizations, Euler-function fibers and
-  pseudoprimes, including an upper bound for Carmichael numbers.
+  pseudoprimes, including an upper bound for Carmichael numbers; a counting
+  technique for the corpus's parity-vector and smooth-conductor estimates.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T17:21:06Z
 ---
 
-# pomerance_1989_two_methods_elementary_analytic_number_theory
+# Pomerance (1989): Two methods in elementary analytic number theory
 
 [[_index|..]]
 
@@ -59,33 +63,19 @@ maximal order of the function f(n) counting unordered factorizations of n
 (Section 3), popular values of Euler's function phi, that is, how large the
 number N(n) of solutions m of phi(m) = n can be (Section 4), and pseudoprimes
 and Carmichael numbers (Section 5), where an averaged pseudoprime bound is
-applied to the search for large random primes. Section 4 bears on problem
-821, whose question is Erdos's conjecture on N(n) that the paper recalls on
-printed pp. 146--147. The relevance to problem 1057 is Section 5: Theorem 5.1 (printed p. 152) gives a simplified proof of the
-bound C(x) <= x/L(x)^{1+o(1)} of Pomerance, Selfridge and Wagstaff (reference
-[23]) for the number C(x) of Carmichael numbers up to x, with L(x) =
-exp(log x log log log x/log log x), and a heuristic elaborating one of Erdos
-(printed pp. 155--156) suggests C(x) >= x/L(x)^{1+o(1)}, which would give C(x)
-= x^{1-o(1)}, a deduction the paper does not state. The scan posted on the author's homepage prints "R. A. Mollin
-(ed.), Number Theory and Applications, 135–161. © 1989 by Kluwer Academic
-Publishers." at the foot of its first page (printed p. 135, read on the page
-image), every other right reserved.
+applied to the search for large random primes. Section 4 recalls, on printed
+pp. 146--147, Erdos's conjecture on N(n). In Section 5, Theorem 5.1 (printed
+p. 152) gives a simplified proof of the bound C(x) <= x/L(x)^{1+o(1)} of
+Pomerance, Selfridge and Wagstaff (reference [23]) for the number C(x) of
+Carmichael numbers up to x, with L(x) = exp(log x log log log x/log log x),
+and a heuristic elaborating one of Erdos (printed pp. 155--156) suggests
+C(x) >= x/L(x)^{1+o(1)}, which would give C(x) = x^{1-o(1)}, a deduction the
+paper does not state. The scan posted on the author's homepage prints "R. A.
+Mollin (ed.), Number Theory and Applications, 135–161. © 1989 by Kluwer
+Academic Publishers." at the foot of its first page (printed p. 135, read on
+the page image), every other right reserved.
 
 Source: <https://math.dartmouth.edu/~carlp/>.
-
-**Bears on.** [[../wiki/problems/integer_sequences/E1057/_index|#1057]]:
-the problem asks whether $C(x)=x^{1-o(1)}$. Theorem 5.1 is an upper bound
-and proves nothing toward that; the paper's heuristic (pp. 155--156)
-suggests $C(x)\ge x/L(x)^{1+o(1)}$, which would give $C(x)=x^{1-o(1)}$, a
-deduction drawn here, and rests on two unproved assumptions.
-[[../wiki/problems/arithmetic_functions/E0821/_index|#821]]: the problem's
-$g(n)$ is the paper's $N(n)$, and its question is the conjecture of Erdős
-the paper recalls on pp. 146--147, that $N(n)\ge n^c$ for infinitely many
-$n$ with $c$ arbitrarily close to $1$. Theorem 4.6 gives, for every $\epsilon>0$,
-infinitely many $n$ with $N(n)>n^{E-\epsilon}$, for $E$ of Definition 4.5 (a deduction drawn
-here), so Erdős's conjecture $E=1$ would answer the problem; Theorem 4.4
-gives the answer conditionally on Hypothesis 4.3; Theorem 4.1 is an upper
-bound. The paper does not settle the problem.
 
 **Results.** Labels and pages are the print's; Section 2 runs pp. 137--142,
 Section 3 pp. 143--146, Section 4 pp. 146--151 and Section 5 pp. 151--158.
@@ -124,3 +114,31 @@ Section 3 pp. 143--146, Section 4 pp. 146--151 and Section 5 pp. 151--158.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result. The
+upper-bound method surveyed here, Rankin's method, bounds a count by a free
+parameter that turns a constrained sum into an unconstrained product, then
+optimizes the parameter. The corpus uses the same device on parity vectors:
+Fact 2 in the proof of
+[[../wiki/theory/g2_divergence/b2/L32_class_a_statistics/_index|L32, the class-A statistics]],
+bounds the number of parity words of length k with at least 0.55k ones by
+2^k exp(-k/200) through an exponential moment over independent bits, with no
+literature input. On the divisor side, the
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/mcld_start_moment_stratification/_index|start-moment lead on the moving-conductor LCM decay lemma (MCLD)]]
+under
+[[../wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]]
+names a smooth-moduli fiber-multiplicity input for the conductors met along an
+orbit as its open hole and lists the survivor-conditioned smoothness
+probability among what a refutation would need, and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/mcld_start_moment_stratification/evidence/dickman_audit|its Dickman audit]]
+records that smoothness alone bounds no conductor's size. Theorem 2.1 here,
+psi(x,y) = x exp(-(1+o(1)) u log u) for exp((log x)^epsilon) < y <
+exp((log x)^{1-epsilon}), with its Rankin upper bound and combinatorial
+lower bound, is the standard count of y-smooth integers that such an estimate
+would start from. It counts all integers up to x, not conductors produced
+along an orbit, so it supplies neither the conditioned probability nor the
+multiplicity input, and the results of Sections 3-5 on factorizations,
+Euler's function and Carmichael numbers bear on nothing in the corpus. No
+claim or lead cites the source.

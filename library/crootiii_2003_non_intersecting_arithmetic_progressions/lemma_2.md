@@ -72,5 +72,4 @@ used. The weak threshold above also covers the discarded
 $\omega(n)\ge B(x)$ class in Theorem 1, even when $B(x)$ is an integer.
 
 **Bears on.**
-[[crootiii_2003_non_intersecting_arithmetic_progressions/theorem_1|Theorem 1]] and
-[[../wiki/problems/covering_systems/E0202/_index|Problem 202]].
+[[crootiii_2003_non_intersecting_arithmetic_progressions/theorem_1|Theorem 1]].

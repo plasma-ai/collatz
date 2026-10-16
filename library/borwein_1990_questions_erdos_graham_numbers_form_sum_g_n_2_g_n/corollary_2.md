@@ -46,6 +46,10 @@ than $\log n$ at the $n$th $*$-digit, then $2^n\alpha$ is an integer plus
 $O(1)$, and $\alpha$ cannot be rational. The paper's
 [[borwein_1990_questions_erdos_graham_numbers_form_sum_g_n_2_g_n/proposition_6|Proposition 6]]
 shows that, under Conjecture 1, the logarithmic scale cannot be lowered.
+The paper cites (p. 378) Erdős's theorem that the sum is irrational when
+$g_{n+1}-g_n\to\infty$. Neither criterion contains the other: Erdős's
+needs every gap to grow, this one only some gaps, but those beyond every
+multiple of the logarithm.
 
 **Source.** P. B. Borwein and T. A. Loring, *Some questions of Erdős and
 Graham on numbers of the form $\sum g_n/2^{g_n}$*, Math. Comp. **54**
@@ -74,17 +78,3 @@ of a non-dyadic rational have bounded runs of zeros.
 [[borwein_1990_questions_erdos_graham_numbers_form_sum_g_n_2_g_n/algorithm_1|Algorithm 1]];
 Proposition 4 of the same paper (p. 387) for representations other than the
 canonical one.
-
-## Bears on
-
-- [[../wiki/problems/irrationality/E0260/_index|Problem 260]]: the criterion
-  proves $\sum a_n/2^{a_n}$ irrational for every strictly increasing
-  sequence with $\limsup(a_{n+1}-a_n)/\log a_{n+1}=\infty$. Such sequences
-  need not satisfy $a_n/n\to\infty$, and sequences with $a_n/n\to\infty$
-  need not have such gaps, so the criterion gives the problem's conclusion
-  only for the sequences that meet both conditions and does not decide the
-  problem. The paper does not state the
-  problem's formulation; it cites (p. 378) Erdős's theorem that the sum is
-  irrational when $a_{n+1}-a_n\to\infty$. Neither criterion contains the
-  other: Erdős's needs every gap to grow, this one only some gaps, but those
-  beyond every multiple of the logarithm.

@@ -74,5 +74,4 @@ inequality (4.8) (Lefèvre, Li, Queffélec, Rodríguez-Piazza, J. Funct. Anal.
 ## Bears on
 
 None recorded. The theorem concerns $s\in(1,2)$, which excludes the Sidon case
-$s=1$ that bears on
-[[../wiki/problems/integer_sequences/E0774/_index|Problem 774]].
+$s=1$.

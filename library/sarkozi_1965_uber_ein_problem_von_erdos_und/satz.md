@@ -36,8 +36,8 @@ $$"
 In English: for every $\varepsilon>0$ and every $n>n_0(\varepsilon)$, for
 any $n$ distinct positive reals, every real $t$ is the sum of fewer than
 $(1+\varepsilon)(8/\sqrt\pi)2^n/n^{3/2}$ of the $2^n$ subsets. Positive
-integers are positive reals, so the bound covers the sets $A\subseteq\mathbb N$
-of Problem 362; the constants $c_1,c_2,\ldots$ are positive constants
+integers are positive reals, so the bound covers finite sets
+$A\subseteq\mathbb N$; the constants $c_1,c_2,\ldots$ are positive constants
 (p. 205).
 
 **Source.** A. Sárközy and E. Szemerédi, *Über ein Problem von Erdös und
@@ -78,8 +78,6 @@ Sperner's theorem (the paper's [2]); the Lemma modifies a theorem of Katona
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0362/_index|Problem 362]]: the status-defining source
-  of the first question, $\#\{S\subseteq A:\sum S=t\}\ll2^N/N^{3/2}$ for
-  $|A|=N$, with an absolute implied constant; the introduction's report of
-  the Erdős--Moser bound is erdosproblems.com's "with an additional factor of
-  $(\log n)^{3/2}$".
+The [[sarkozi_1965_uber_ein_problem_von_erdos_und/_index|source card]] states
+the borderline tie to the cycle equation's sums of weighted powers in
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]].

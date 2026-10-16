@@ -43,9 +43,3 @@ Siegel's proof had not been published and refers to K. Mahler, Acta Math. 62
 [[erdos_2019_number_integers_represented_binary_form/theorem_1|Theorem 1]]
 and Siegel's theorem as cited. Read depth: claims checked on p. 139 of the
 print; the cited theorem of Siegel was not checked.
-
-## Bears on
-
-- [[../wiki/problems/diophantine_problems/E0325/_index|Problem 325]]:
-  background only. The upper bound concerns values of one binary form and
-  says nothing about sums of three $k$th powers.

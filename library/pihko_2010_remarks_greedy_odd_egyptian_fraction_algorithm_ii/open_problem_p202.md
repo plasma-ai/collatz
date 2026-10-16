@@ -38,20 +38,12 @@ definition in the preceding paragraph. Edition as on the
 clause by clause on the page image. It is an open problem; nothing is
 proved on this page.
 
-## Relation to Problem 282
+## Convention
 
 The paper uses the 2001 paper's convention, the greatest odd unit fraction
 not exceeding the remainder, with no rule excluding a denominator already
-used. How that convention compares with the erdosproblems.com statement of
-Problem 282 is recorded on the
-[[pihko_2001_remarks_greedy_odd_egyptian_fraction_algorithm/open_problem_1_1|2001 Open Problem 1.1]]
-page.
+used.
 
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/unit_fractions/E0282/_index|Problem 282]]: the
-  odd-denominator termination question, stated as open in this 2010 paper.

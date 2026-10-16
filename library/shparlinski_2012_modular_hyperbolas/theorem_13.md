@@ -84,7 +84,8 @@ literature, and the elementary bound (4) (p. 5).
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0158/_index|Problem 158]]: indirect only.
-  The theorem counts all points of one congruence $xy\equiv a\pmod m$ with
-  $x$ in an interval and $y$ in intervals, and says nothing about Problem 158
-  itself.
+Indirect only: the
+[[shparlinski_2012_modular_hyperbolas/_index|source card]] places the count
+beside the completion barrier of
+[[../wiki/theory/g0_cycles/L84_shift_twisted_symmetrization_identities/_index|L84]],
+and no page consumes it.

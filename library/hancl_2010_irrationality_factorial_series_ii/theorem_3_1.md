@@ -75,5 +75,5 @@ Proposition 3.1, Lemma 2.1 and Lemma 2.3 of the same paper.
 
 ## Bears on
 
-No erdosproblems.com problem directly. It is the tool behind
+It is the tool behind
 [[hancl_2010_irrationality_factorial_series_ii/corollary_3_2|Corollary 3.2]].

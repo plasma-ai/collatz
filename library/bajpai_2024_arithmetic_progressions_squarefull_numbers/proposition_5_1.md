@@ -171,5 +171,3 @@ correction is asserted.
 
 **Used by.**
 [[bajpai_2024_arithmetic_progressions_squarefull_numbers/proposition_5_2|Proposition 5.2]].
-
-**Bears on.** [[../wiki/problems/diophantine_problems/E0937/_index|#937]].

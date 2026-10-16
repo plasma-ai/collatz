@@ -82,14 +82,3 @@ uncovered, so $\mathcal C_j$ is minimal.
 The source states minimality from its two partition statements but does not
 spell out the overlaps of $A_0,A_1$ with the last dyadic classes. The private
 witnesses above are the compilation's explicit completion of that step.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0002/_index|Problem 2]]: for each
-  $j\ge5$ the system is a minimal distinct cover whose $j$-th smallest modulus
-  is $3\cdot2^{j-3}$, which the paper presents as complementing Theorem 1. Its
-  least modulus is $2$, so it says nothing new about the least-modulus
-  question itself.
-- [[../wiki/problems/covering_systems/E1188/_index|Problem 1188]], as structural information
-  about minimal distinct covering systems rather than an estimate for their
-  total number.

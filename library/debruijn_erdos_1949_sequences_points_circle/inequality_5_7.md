@@ -30,9 +30,8 @@ $$
 \mu_r\ \ge\ 1+\frac1r .
 $$
 
-For $r=1$ this is $\mu_1\ge2$, attained by the Section 2 sequence.
-erdosproblems.com quotes (5.7); the p. 14 introduction calls it all the authors
-can prove about $\mu_r$.
+For $r=1$ this is $\mu_1\ge2$, attained by the Section 2 sequence. The
+p. 14 introduction calls (5.7) all the authors can prove about $\mu_r$.
 
 **Source.** N. G. de Bruijn and P. Erdős, *Sequences of points on a
 circle*, Proc. 52 (1949), 14--17; Section 5 on printed pp. 16--17 (PDF
@@ -68,11 +67,9 @@ $m_{rn+n}^r/m_{rn}^r<r^2/(r+1)^2$ (5.6). But $m_{rn}^r\le1/n$ trivially,
 while (5.5) at $k=rn+n$ with $M_{rn+n}^r\ge r/(rn+n-1)$ gives
 $m_{rn+n}^r>\frac r{1+r}\cdot\frac r{rn+n-1}\ge\frac{r^2}{(r+1)^2}\cdot\frac1n$,
 contradicting (5.6). So (5.5) fails for some $k$ in every such range, and
-$\mu_r(a)\ge1+1/r$ for every $a$. The argument is reconstructed
-(author-recorded, unreviewed), with the block counts made explicit, at
-[[../wiki/research/erdos_1221/dber49_inequality_5_7_reconstruction|its reconstruction page]];
-the denominator $rn+n-1$ above is the note's printed chain, and the mean
-identity gives $M_{rn+n}^r\ge r/(rn+n)$, which suffices.
+$\mu_r(a)\ge1+1/r$ for every $a$. The denominator $rn+n-1$ above is the
+note's printed chain, and the mean identity gives $M_{rn+n}^r\ge r/(rn+n)$,
+which suffices.
 
 ## Dependencies
 
@@ -80,12 +77,12 @@ The trivial inequalities $nM_n^r(a)\ge r\ge nm_n^r(a)$ of Section 1.
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E1221/_index|Problem 1221]]: the third of the three bounds
-  erdosproblems.com quotes, so $r(\mu_r-1)\ge1$ for every $r$; the third part of
-  the problem asks whether this expression tends to infinity (the p. 14
-  introduction conjectures only that it is unbounded). The fixed-$r$
-  improvement $\mu_r\ge1+r/(r^2-1)$ for $r\ge2$, over sequences of distinct
-  points, is
+- [[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/_index|L441's cf_lock leads]]:
+  context only, through the gap ratio of the rotation by $\log_23$; the
+  [[debruijn_erdos_1949_sequences_points_circle/_index|source card]] states
+  the tie and its limits.
+- Later bounds on $\mu_r$: the fixed-$r$ improvement $\mu_r\ge1+r/(r^2-1)$
+  for $r\ge2$, over sequences of distinct points, is
   [[korsky_2026_improved_lower_bound_debruijn_erdos_consecutive_gap_problem/theorem_1_1|Theorem 1.1 of Korsky's 2026 note]]
   (unrefereed), and the claimed growth $\mu_r-1\ge\log r/(100r)$ for large $r$,
   over sequences of distinct points, is

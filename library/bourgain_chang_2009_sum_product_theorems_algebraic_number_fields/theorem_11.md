@@ -76,12 +76,7 @@ with the introduction's form on pp. 2--3, and the proof for its structure.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]: the
-  problem asks whether
-  $\max(|A+A|,|AA|)\gg_\epsilon|A|^{2-\epsilon}$ for finite sets of integers.
-  Integers are algebraic numbers of degree $1$, and $B=D=A$ in (11.2) gives
-  $|A+A|>K^{-C(1,\varepsilon)}N^{-\varepsilon}|A|^{2-\varepsilon}$ whenever
-  $|AA|<K|A|$. This is the problem's conclusion only when $K$ is at most a
-  small power of $N$; a set with $|AA|=|A|^{2-\delta}$ has $K$ about
-  $N^{1-\delta}$, and then the factor $K^{-C(1,\varepsilon)}$ leaves no
-  useful bound. The theorem does not answer the problem.
+- [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion/_index|The two-base repulsion sketch-map]]:
+  context only, as the
+  [[bourgain_chang_2009_sum_product_theorems_algebraic_number_fields/_index|source card]]
+  explains; no lead or claim consumes the theorem.

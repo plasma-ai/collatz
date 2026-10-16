@@ -4,7 +4,7 @@ title: "Theorem 5 (p. 3): every abelian group of size n has a subset of size at 
 desc: |
   The Alon–Pham upper bound O~(n^(3/5)) for Green's largest f(n) such that
   every subset of Z_n of size more than n - f(n) is a sumset A+A, improving
-  O~(n^(2/3)); a function distinct from the f(n) of Problem 788.
+  O~(n^(2/3)).
 created: 2026-10-08T14:54:07Z
 updated: 2026-10-08T14:54:07Z
 ---
@@ -62,10 +62,3 @@ for the Cayley sum graph $G^+(p)$, with the explicit polylogarithmic factor
 of its proof, at statement level. The proof written out on pp. 10--11 is for
 the Cayley graph; for the sum graph the paper says only that a similar
 argument gives similar bounds.
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0788/_index|Problem 788]]:
-  none. The problem page cites the theorem only to separate Green's
-  non-sumset function from the problem's interval function, which is also
-  written $f(n)$; the paper does not mention the problem.

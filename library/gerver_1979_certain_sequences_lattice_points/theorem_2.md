@@ -78,15 +78,3 @@ Collinear points have equal ratios of the two components, which confines
 all index differences among them to within eleven orders, giving at most
 $7^{11}$ collinear points; since a line meets at most five of the seven
 sub-trapezoids of a trapezoid, the count drops to $5^{11}$.
-
-## Bears on
-
-- [[../wiki/problems/discrete_geometry/E0193/_index|Problem 193]]: the
-  problem asks whether every infinite walk in $\mathbb{Z}^3$ with steps from a
-  finite set must contain three collinear points. Theorem 2 gives, for
-  $S=\{i,j,k\}$, an infinite walk with at most $5^{11}$ points on any line;
-  it does not exclude three collinear points, and the paper's closing
-  question on p. 363 leaves exactly that case open. The problem's negative
-  answer is
-  [[discrete_geometry/cambie_kalviainen_2026_small_step_walk/theorem_1|Cambie and Kalviainen's Theorem 1]],
-  a different walk.

@@ -1,14 +1,20 @@
 ---
 name: erdos_1985_my_problems_number_theory_i_would
+title: "Erdős (1985): On some of my problems in number theory I would most like to see solved"
 desc: |
-  Erdos's selection of his most-wanted number theory problems, including
+  Erdos's selection of his most-wanted number theory problems, opening with
+  the minimum-modulus covering-congruence problem and representations
+  n = 2^k + p, p + 2^k1 + ... + 2^kr and 2^k + squarefree, and including
   prime-gap distribution questions and the squared-totative-gap conjecture.
+  Context for the covering-congruence programs of the L526 and L527 leads.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T16:16:06Z
 ---
 
-# erdos_1985_my_problems_number_theory_i_would
+# Erdős (1985): On some of my problems in number theory I would most like to see solved
 
 [[_index|..]]
 
@@ -51,22 +57,21 @@ consecutive prime differences, prime-counting inequalities and totatives of
 primorials. Among prime-gap questions he asks for estimates on h(x), the
 largest number of consecutive prime gaps d_n, ..., d_{n+h(x)-1} that are all
 distinct for some n < x, noting h(x) -> infinity follows from Brun's method and
-expecting h(x) > (log x)^a and possibly h(x)/log x -> 0. For #853 he defines
-r(x) as the smallest t for which d_n = t has no solution with n <= x, expects
+expecting h(x) > (log x)^a and possibly h(x)/log x -> 0. He defines r(x) as
+the smallest t for which d_n = t has no solution with n <= x, expects
 r(x)/log x -> infinity, and says even r(x) -> infinity cannot be attacked by
-available methods - the statement is made without the parity restriction the
-modern formulation needs. He also recalls his result with Ricci that the set of
-limit points of d_n/log n has positive measure while not a single finite limit
-point is known. For #854 he passes to the totatives 1 = a_1 < a_2 < ... <
-a_{phi(n_k)} = n_k - 1 of the primorial n_k, that is the integers below n_k
-with all prime factors exceeding p_k, and asks only to determine or estimate
-the smallest integer f(k) that is not of the form a_{i+1} - a_i, saying he has
-not done so; the entry's further abundance and maximum-gap questions are not in
-this paper. He ends that section with his roughly 45-year-old prize conjecture
-that sum (a_{i+1}-a_i)^2 over totatives of n is less than c n^2/phi(n), and the
-unreachable prime analog sum (p_{k+1}-p_k)^2 < c x log x; the next section
-recalls the Hensley-Richards theorem that pi(x+y) <= pi(x) + pi(y) is
-incompatible with the prime k-tuple conjecture.
+available methods. He also recalls his result with Ricci that the set of limit
+points of d_n/log n has positive measure while not a single finite limit point
+is known. He passes to the totatives
+1 = a_1 < a_2 < ... < a_{phi(n_k)} = n_k - 1 of the primorial n_k, that is the
+integers below n_k with all prime factors exceeding p_k, and asks only to
+determine or estimate the smallest integer f(k) that is not of the form
+a_{i+1} - a_i, saying he has not done so. He ends that section with his
+roughly 45-year-old prize conjecture that sum (a_{i+1}-a_i)^2 over totatives
+of n is less than c n^2/phi(n), and the unreachable prime analog
+sum (p_{k+1}-p_k)^2 < c x log x; the next section recalls the Hensley-Richards
+theorem that pi(x+y) <= pi(x) + pi(y) is incompatible with the prime k-tuple
+conjecture.
 
 Source: <https://users.renyi.hu/~p_erdos/1985-17.pdf>.
 
@@ -82,26 +87,33 @@ without proof or reference.
 [[erdos_1985_my_problems_number_theory_i_would/question_p80_totative_gaps|question on f(k) for the primorial]] (p. 80);
 [[erdos_1985_my_problems_number_theory_i_would/conjecture_13|Conjecture (13), with (14)]] (p. 80).
 
-**Bears on.**
-
-- [[../wiki/problems/primes/E0005/_index|#5]]: the recalled theorem of
-  p. 80 gives a set of positive measure of limit points of d_n/log n without
-  naming any one, so it decides no single value of C; the paper states that
-  no finite limit point was known.
-- [[../wiki/problems/integer_sequences/E0220/_index|#220]]: (13) on p. 80 is
-  the problem's inequality as posed, recorded in the paper as open with a
-  prize; the paper proves nothing on it.
-- [[../wiki/problems/primes/E0852/_index|#852]]: the question of pp. 79--80
-  defines the problem's h(x); the expectation h(x) > (log x)^alpha and the
-  guess (12) are the problem's two questions. The paper proves neither.
-- [[../wiki/problems/primes/E0853/_index|#853]]: the problem's r(x), defined
-  on p. 80 without the restriction to even t; the paper expects
-  r(x)/log x -> infinity and calls even r(x) -> infinity beyond available
-  methods. It proves neither.
-- [[../wiki/problems/integer_sequences/E0854/_index|#854]]: the question of
-  p. 80 is the problem's first part, without the restriction to even
-  integers; the problem's comparison with the maximal gap is not in the
-  paper. The paper records no answer.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result: no claim or lead cites the
+paper, and it proves nothing. Section 1, opening on p. 74, which no result
+page records and which was read for this paragraph only, not clause by clause
+on the page images, starts with Erdos's favourite problem: for every c, is
+there a finite system of congruences a_i (mod n_i) with
+c = n_1 < n_2 < ... < n_k that every integer satisfies? The record he gives
+is n_1 = 24. He recalls that a covering system yields an arithmetic
+progression with no term of the form 2^k + p, which answered Romanoff's
+question, and that a positive answer would give, for every r, a progression
+with no term 2^k + theta_r with theta_r having at most r distinct prime
+factors. He then asks about the integers of the form
+p + 2^{k_1} + ... + 2^{k_r} and whether n = 2^k + theta with theta
+squarefree is solvable for every n not divisible by 4, and says he does not
+expect covering congruences to answer either. Covering congruences are among
+the programs that
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity/_index|L526's auxiliary-modulus obstruction]]
+closes: a program reading the cycle closure demand modulo an M coprime to
+Delta excludes no word. The paper recounts how Erdos came to the method and
+where he expected it to fail, and offers nothing that meets that obstruction.
+The minimum-modulus problem is not the odd-moduli covering question, whose
+relaxations are the setting of the object that
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/odd_frame_periodic_relaxation/_index|L527's odd-frame lead]]
+receives; [[erdos_1957_unsolved_problems/_index|Erdős (1957)]] poses that
+question as item 14. For representations by powers of 2 the section is
+context only, and the paper says nothing about the 3x+1 map.

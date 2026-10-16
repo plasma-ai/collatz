@@ -54,6 +54,8 @@ squarefree?, Hardy-Ramanujan J. 18 (1995), 23--45, DOI
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0175/_index|Problem 175]]: the
-  theorem is the problem's statement, that $\binom{2n}{n}$ is not
-  squarefree for any $n\ge5$, proved for every such $n$.
+- [[stewart_1980_two_bases/_index|Stewart (1980)]] and
+  [[lagarias_2009_ternary_expansions_powers_2/_index|Lagarias (2009)]], on the
+  digits of powers of 2 in other bases: background only; the
+  [[velammal_1995_is_binomial_coefficient_squarefree/_index|source card]]
+  states the tie.

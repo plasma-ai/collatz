@@ -97,12 +97,7 @@ authors' 11-page preprint named on the
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0257/_index|Problem 257]]: with $q=2$
-  and $h=\ell=1$, so $L=1$ and the condition is $s\ge2$, the corollary
-  makes $\sum_{n\in\mathcal A}1/(2^n-1)$ irrational for every
-  $\mathcal A=F_s(E)$ with $E\in\mathcal E$ and $2\le s\le\infty$, among
-  them the squarefree integers and the integers coprime to a fixed $N$. The
-  paper says (p. 4) that this gives irrationality "for a large variety of
-  the sets $\mathcal{A}$, and support for their conjecture", the Erdős–Graham
-  conjecture for every increasing sequence; it does not prove that
-  conjecture, and sets of other shapes are not covered.
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's tschakaloff_ramp_seed_irrationality lead]]:
+  context only, a possible technique; the
+  [[duverney_tachiya_2019_refinement_chowla_erdos_method_linear_independence_certain_lambert_series/_index|source card]]
+  states the tie and its limits.

@@ -60,8 +60,6 @@ None; it is the paper's standing hypothesis.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0069/_index|#69]]: it is the hypothesis
-  under which
-  [[pratt_2024_irrationality_prime_factor_series_under_prime/theorem_1_3|Theorem 1.3]]
-  proves $\sum_{n\ge1}\omega(n)/2^n$ irrational; the conjecture itself says
-  nothing about the series.
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's Tschakaloff ramp-seed lead]]:
+  context only, as the hypothesis of Theorem 1.3; the
+  [[pratt_2024_irrationality_prime_factor_series_under_prime/_index|source card]] states the tie.

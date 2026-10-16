@@ -1,15 +1,20 @@
 ---
 name: erdos_1956_pseudoprimes_carmichael_numbers
+title: "Erdős (1956): On pseudoprimes and Carmichael numbers"
 desc: |
   Proves upper bounds for the counting functions of pseudoprimes and of
-  Carmichael numbers up to x, and conjectures that the Carmichael count
-  exceeds x^{1-eps} for every eps > 0 and large x.
+  Carmichael numbers up to x, splitting pseudoprimes by the order of 2
+  modulo their prime factors and counting through a smooth-number lemma, and
+  conjectures that the Carmichael count exceeds x^{1-eps}. A possible
+  technique for order-of-2 counting beside the divisor lattice of 2^n - 3^k.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T17:21:06Z
 ---
 
-# erdos_1956_pseudoprimes_carmichael_numbers
+# Erdős (1956): On pseudoprimes and Carmichael numbers
 
 [[_index|..]]
 
@@ -86,20 +91,6 @@ images; the proofs of Lemma 1 and (5) followed, those of (6) and Lemma 2
 followed for structure. De Bruijn's theorem and the cited earlier papers
 were not read. Nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E1057/_index|#1057]]:
-[[erdos_1956_pseudoprimes_carmichael_numbers/conjecture_p201|the conjecture of p. 201]]
-is the problem's assertion $C(x)=x^{1-o(1)}$, posed with heuristic reasons
-and no proof, and
-[[erdos_1956_pseudoprimes_carmichael_numbers/inequality_6|inequality (6)]]
-is an upper bound for $C(x)$ that decides nothing about it.
-[[../wiki/problems/arithmetic_functions/E0821/_index|#821]]:
-[[erdos_1956_pseudoprimes_carmichael_numbers/remark_p206|the remarks of p. 206]]
-say that an unproved assumption would give, for every $\varepsilon>0$,
-infinitely many $x$ with more than $x^{1-\varepsilon}$ solutions of
-$\varphi(n)=x$, the problem's statement, and announce without proof the
-upper bound $x\exp(-c_{21}\log x\log_3x/\log_2x)$; the paper proves nothing
-towards the problem.
-
 **Results.**
 
 - [[erdos_1956_pseudoprimes_carmichael_numbers/inequality_5|Inequality (5)]]
@@ -119,3 +110,23 @@ towards the problem.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result. The proof of
+[[erdos_1956_pseudoprimes_carmichael_numbers/inequality_5|inequality (5)]]
+splits the integers $n$ with $2^n\equiv2\pmod n$ by the multiplicative order
+$l_2(p)$ of $2$ modulo their prime factors: those whose prime factors all have
+small order are built from the primes dividing $2^t-1$ for small $t$ and are
+counted by the smooth-number bound of
+[[erdos_1956_pseudoprimes_carmichael_numbers/lemma_1|Lemma 1]], and the
+others satisfy $n\equiv0\pmod p$ and $n\equiv1\pmod{l_2(p)}$ for a prime
+$p$ of large order. The divisor lattice of the cycle question is governed by
+the same orders:
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]] shows
+that the exponent pairs $(n,k)$ with $p\mid2^n-3^k$ form a lattice of index
+$\operatorname{lcm}(\operatorname{ord}_p2,\operatorname{ord}_p3)$, a result
+of [[../wiki/theory/g0_cycles/_index|the g0_cycles chapter's divisor-lattice wall]].
+The paper counts integers with a congruence condition on $2^n$ alone; it
+proves nothing about $2^n-3^k$, about the order of $3$ or about the Collatz
+map, and no claim or lead cites it.

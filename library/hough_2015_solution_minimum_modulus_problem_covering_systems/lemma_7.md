@@ -121,5 +121,3 @@ Rosser–Schoenfeld estimate. The computation treats three finite bands,
 not an infinite enumeration. Retaining the factor $0.88$ supplies the
 uniform numerical margin used in the compiled proof of Theorem 1;
 this is not presented as an author-issued correction.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

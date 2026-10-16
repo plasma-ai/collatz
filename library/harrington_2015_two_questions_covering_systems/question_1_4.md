@@ -26,6 +26,7 @@ by itself does not require distinct moduli.
 [[harrington_2015_two_questions_covering_systems/section_4_construction|Section 4 construction]]
 shows $N\geq3$. It does not determine the largest $N$.
 
-**Bears on.** This question is motivated by the bounded minimum modulus in
-[[../wiki/problems/covering_systems/E0002/_index|Problem 2]], but it is a different extremal
-parameter.
+**Bears on.** A possible technique source for the congruence covers of
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's nonlift_congruence_cover route]];
+the [[harrington_2015_two_questions_covering_systems/_index|source card]]
+states the fit. No claim consumes it.

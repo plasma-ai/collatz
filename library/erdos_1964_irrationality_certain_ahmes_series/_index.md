@@ -1,14 +1,20 @@
 ---
 name: erdos_1964_irrationality_certain_ahmes_series
+title: "Erdős–Straus (1964): On the irrationality of certain Ahmes series"
 desc: |
-  Shows that rapidly growing reciprocal sums are rational only when the
-  denominators eventually follow the recurrence n squared minus n plus one.
+  For an increasing integer sequence with lim sup n_k^2/n_(k+1) <= 1 and
+  N_k/n_(k+1) bounded, the sum of 1/n_k is rational only when eventually
+  n_(k+1) = n_k^2 - n_k + 1; with variants and the irrationality of the sum
+  of 1/(a^(2^k) + b_k). Real-place context for the irrationality of lacunary
+  and Mahler-type series (L527's sparse-twist lead, L699).
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T17:21:06Z
 ---
 
-# erdos_1964_irrationality_certain_ahmes_series
+# Erdős–Straus (1964): On the irrationality of certain Ahmes series
 
 [[_index|..]]
 
@@ -65,11 +71,7 @@ with n_{k+1} = n_k^2 + a n_k + b is rational if and only if a = -1 and b = 1;
 Example 3 (p. 133) states that the sum is irrational when (i) holds and some
 prime p divides n_k n_{k+1} ... n_{k+l} for a fixed l and all k.
 
-On Problem 243, whose hypothesis a_n/a_{n-1}^2 -> 1 implies (i): Theorem 1
-gives the problem's conclusion for the sequences that also satisfy (ii), and
-Theorem 3 for those that also satisfy (ii''). On p. 132 the authors say that
-Theorem 1 may well remain valid without (ii), which is the problem's
-question.
+On p. 132 the authors say that Theorem 1 may well remain valid without (ii).
 
 Source: <https://users.renyi.hu/~p_erdos/1964-19.pdf>. No copyright or license
 line is printed on pp. 129--133; the hosting archive's site footer
@@ -81,13 +83,6 @@ Crossref record exists for the article, which has no DOI; the term is unstated.
 
 The copy read for this card is the Rényi archive scan served at that address;
 the statements on this card were transcribed from it.
-
-**Bears on.**
-
-- [[../wiki/problems/irrationality/E0243/_index|#243]]: Theorems 1 and 3 give
-  the problem's conclusion under the added conditions (ii) and (ii'')
-  respectively; Example 1 gives it for the family a^{2^k} + b_k; Theorem 2
-  and the examples on p. 131 are background.
 
 **Results.**
 
@@ -112,3 +107,30 @@ the statements on this card were transcribed from it.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: real-place context for irrationality questions about
+lacunary and Mahler-type series in the G1 tower, not a consumed result.
+[[../wiki/theory/spine_potential/L527_g1_tower_kill/_index|L527]]'s
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/sparse_twist_minimal_fold/_index|sparse-twist minimal-fold lead]]
+asks for the 2-adic irrationality of twisted ramp series over every infinite
+density-zero insertion set, the dyadic set {2^k} its canonical test object, and
+[[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]] proves
+that a nonrational integer solution of H = P + cH(x^s), with P an integer
+polynomial, has irrational 2-adic value at q = (2/3)^D. This paper works at the
+real place with a different argument.
+[[erdos_1964_irrationality_certain_ahmes_series/theorem_1|Theorem 1]] makes a
+sum of reciprocals of integers whose denominators asymptotically at least square
+at each step, with N_k/n_(k+1) bounded, rational only under the eventual
+Sylvester recurrence n_(k+1) = n_k^2 - n_k + 1, and
+[[erdos_1964_irrationality_certain_ahmes_series/example_1|Example 1]] makes the
+sum of 1/(a^(2^k) + b_k) irrational for every integer base a > 1, 2 included,
+and integers b_k with the sum of |b_k| a^(-2^k) finite. At a = 2 and b_k = 1
+that is the sum of the reciprocals of the Fermat numbers, the value at x = 1/2
+of F(x) = Sum_k x^(2^k)/(1+x^(2^k)), which satisfies F(x) = x/(1+x) + F(x^2): a
+Mahler-type series at a real point. What the paper could supply is that
+real-place model of irrationality for doubly exponential and Mahler-type series.
+It proves nothing at the 2-adic place, its Mahler-type example has a rational
+rather than a polynomial inhomogeneous term, and it says nothing about Collatz
+series. No claim or lead cites it.

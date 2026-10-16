@@ -51,7 +51,8 @@ proof pointer above.
 
 ## Bears on
 
-- [[../wiki/problems/unit_fractions/E0282/_index|Problem 282]]: gives, for
-  each odd $a>1$, infinitely many fractions $a/b$ with $b$ odd on which the
-  greedy odd algorithm stops after three steps; it decides nothing about
-  termination in general.
+An analogue for
+[[../wiki/problems/collatz/collatz_conjecture/_index|the Collatz conjecture]],
+as the
+[[pihko_2001_remarks_greedy_odd_egyptian_fraction_algorithm/_index|source card]]
+states.

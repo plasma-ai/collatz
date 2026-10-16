@@ -66,6 +66,7 @@ their reference [4] (not held), and Lemma 6.
 
 ## Bears on
 
-No problem page of this corpus. The paper's Problems 3 and 5 (p. 389) ask
-whether $\log_2m$ is optimal and whether, for almost every $q$, the bound
-holds for every large $m$.
+Context only, through the source card's tie to
+[[akiyama_frougny_sakarovitch_2008/_index|Akiyama–Frougny–Sakarovitch (2008)]].
+The paper's Problems 3 and 5 (p. 389) ask whether $\log_2m$ is optimal and
+whether, for almost every $q$, the bound holds for every large $m$.

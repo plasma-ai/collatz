@@ -38,13 +38,11 @@ and combines residue-class counting with a valuation estimate obtained by a
 Selberg--Delange argument. This is a dependency and route summary, not a
 complete proof.
 
-**Relation to E955.** A fixed proper digit alphabet defines a density-zero
-set. The theorem therefore verifies the preimage conclusion in
-[[../wiki/problems/arithmetic_functions/E0955/_index|Problem 955]] for every such fixed
-missing-digit set and every base at least two. It is a structured special
-case, not the arbitrary density-zero assertion.
-
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0955/_index|#955]].
+**Relation to the EGPS conjecture.** A fixed proper digit alphabet defines a
+density-zero set. The theorem therefore verifies the preimage conclusion of
+[[erdos_1990_normal_behavior_iterates_arithmetic_functions/conjecture_4|the EGPS conjecture]]
+for every such fixed missing-digit set and every base at least two. It is a
+structured special case, not the arbitrary density-zero assertion.
 
 **Living verification.** Needs review. The full base range, digit-set
 hypotheses, bound, provenance split, and Appendix A locator were checked

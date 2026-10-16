@@ -1,15 +1,20 @@
 ---
 name: cochrane_1996_covering_congruences_higher_dimensions
-title: Covering congruences in higher dimensions
+title: "Cochrane–Myerson (1996): Covering congruences in higher dimensions"
 desc: |
-  Constructs a primitive homogeneous cover of the integer plane from an
-  explicit twenty-class composite covering system.
+  Covers Z^2 by finitely many primitive homogeneous congruences with
+  distinct moduli, equivalently by proper subgroups of distinct indices,
+  lifted from an explicit twenty-class composite cover of Z, and extends the
+  cover to Z^n. Context only for the exact-covering opening of L38's
+  firing-wall door.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-05T09:33:16Z
 updated: 2026-10-08T16:11:13Z
 ---
 
-# Covering congruences in higher dimensions
+# Cochrane–Myerson (1996): Covering congruences in higher dimensions
 
 [[_index|..]]
 
@@ -127,22 +132,24 @@ silently included.
 
 No present-day priority, optimality, or formal-verification claim is made.
 
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0002/_index|Problem 2]]: the
-  [[cochrane_1996_covering_congruences_higher_dimensions/odd_even_composite_cover|second construction]]
-  (p. 79) takes as input one covering system with distinct moduli all
-  greater than $12$, which the paper does not construct but cites to
-  Section F13 of Guy's 1981 *Unsolved Problems in Number Theory*. The paper
-  proves nothing about the minimum modulus of a covering system with
-  distinct moduli; its own explicit cover in
-  [[cochrane_1996_covering_congruences_higher_dimensions/lemma_2|Lemma 2]]
-  (pp. 79–80) has smallest modulus $4$.
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: context
-  only. Every cover of $\mathbb Z$ that the paper writes out has an even
-  modulus (the introductory cover on p. 77 contains $2$, the covers on
-  pp. 79–80 contain $4$), and the paper says nothing about covering systems
-  with all moduli odd.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, and a weak link.
+[[../wiki/research/spine_potential/schema_v2_reduction_l38/doors/firing_wall/_index|The firing-wall door]]
+of
+[[../wiki/theory/spine_potential/L38_schema_v2_reduction/_index|L38]]'s
+reduction lists, among the discharges of its firing obligation that nothing
+in the area excludes, arithmetic that reads neither congruences nor density,
+"for instance, exact-covering systems over symbol space", and records that no
+candidate yet written down survives the L37 partition fact. This paper is a
+worked instance of covering beyond one dimension: finitely many congruences
+$a_jx-b_jy\equiv0\pmod{m_j}$ with distinct moduli, equivalently proper
+subgroups of distinct indices, cover $\mathbb Z^2$, built by lifting a cover
+of $\mathbb Z$ whose moduli are all composite. Its covers are of integer
+lattices by subgroups, which all contain the origin, so no such cover is
+exact; they are not covers of symbol space, and nothing in them concerns
+stopping rules, orbits or the Collatz map. No candidate discharge follows,
+and no claim or lead cites the source.

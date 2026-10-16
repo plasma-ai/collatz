@@ -1,15 +1,20 @@
 ---
 name: berger_1986_necessary_condition_odd_covering_systems
-title: Necessary condition for odd incongruent coverings
+title: "Berger–Felzenbaum–Fraenkel (1986): Necessary condition for the existence of an incongruent covering system with odd moduli"
 desc: |
-  The first geometric odd-covering obstruction, its nilpotent-group
-  extension, and complete comparisons with earlier necessary conditions.
+  A distinct covering system with odd moduli becomes a cover of a prime-adic
+  box by proper boxes of distinct cardinalities, which forces an inequality
+  on the primes of its lcm and so at least five of them; a nilpotent-group
+  form and a comparison with Selfridge's condition. Context for L527's
+  odd-frame relaxation lead and L38's firing-wall door; not consumed.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-05T09:17:59Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# Necessary condition for odd incongruent coverings
+# Berger–Felzenbaum–Fraenkel (1986): Necessary condition for the existence of an incongruent covering system with odd moduli
 
 [[_index|..]]
 
@@ -127,14 +132,14 @@ so the source's strict limiting comparison is an equality. A distinct
 cover in that case is already impossible by the theorem. These are
 compilation-supplied clarifications, not author-issued errata.
 
-This paper gives historical necessary conditions for
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]]. It does not decide
-whether an unrestricted distinct odd covering exists. Part II adds a
-forest correction to exclude five primes too. The later
+This paper gives historical necessary conditions for a distinct covering system
+with odd moduli. It does not decide whether an unrestricted distinct odd
+covering exists. Part II adds a forest correction to exclude five primes too.
+The later
 [[balister_2021_erdos_selfridge_problem_square_free_moduli/_index|square-free source]]
-uses related CRT geometry but a different measure-sieve mechanism to
-rule out all covers in its square-free class. None of the historical
-prime-count bounds here is presented as current best.
+uses related CRT geometry but a different measure-sieve mechanism to rule out
+all covers in its square-free class. None of the historical prime-count bounds
+here is presented as current best.
 
 The comparison page proves the implications between necessary
 conditions; Churchhouse and Selfridge priority statements are reported
@@ -142,3 +147,31 @@ only at the scope attributed by this paper. No independent priority
 audit, new group-theoretic extension of Part II, or formal verification
 is claimed. Independent mathematical review of the reconstructed
 proofs is separate from publication of the original article.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result, for
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/odd_frame_periodic_relaxation/_index|the odd-frame relaxation lead on L527]],
+whose received object is a relaxation of covering systems at odd moduli: frames
+$L$ with $v_2(L)=0$, the primes dividing $L$ owned by the frame, and label
+masses whose covering semantics the lead flags as reconstruction-owing. This
+paper is a published obstruction for actual distinct coverings at odd moduli:
+the
+[[berger_1986_necessary_condition_odd_covering_systems/prime_adic_boxes|prime-adic correspondence]]
+sends the residue classes modulo divisors of the least common multiple to
+aligned boxes of a prime-adic product, the
+[[berger_1986_necessary_condition_odd_covering_systems/geometric_obstruction|geometric theorem]]
+bounds what a cover by proper product sets of distinct cardinalities can reach,
+and the
+[[berger_1986_necessary_condition_odd_covering_systems/prime_factor_corollaries|prime-factor consequences]]
+follow, which
+[[berger_1987_necessary_condition_odd_covering_systems_ii/_index|Part II]]
+sharpens. A reconstruction of the lead's capacity functional could set its
+coverage counts against these box counts; the paper defines none of the lead's
+labels, levels or payability, and says nothing about the 2-adic aperiodicity
+forcing whose boundary the lead records. It is likewise context for
+[[../wiki/research/spine_potential/schema_v2_reduction_l38/doors/firing_wall/_index|L38's firing-wall door]],
+which names exact-covering systems over symbol space among the kinds of new
+arithmetic nothing in its area excludes for the firing obligation (O1); the
+paper's covers are of the integers by residue classes, not of symbol space, and
+it supplies no discharge. No lead or claim consumes it, and no verdict changes.

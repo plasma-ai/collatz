@@ -1,14 +1,19 @@
 ---
 name: schmidt_1972_irregularities_distribution
+title: "Schmidt (1972): Irregularities of distribution. VI"
 desc: |
   Shows that for every sequence in the unit interval the set of points alpha
   at which the discrepancy of [0, alpha) stays bounded is at most countable.
+  Context for the bounded-remainder machinery of Kesten and Dupain-Sos that
+  the corpus has played against the rotation by log2 3.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T15:50:52Z
 ---
 
-# schmidt_1972_irregularities_distribution
+# Schmidt (1972): Irregularities of distribution. VI
 
 [[_index|..]]
 
@@ -76,18 +81,25 @@ Result pages:
 [[schmidt_1972_irregularities_distribution/corollary_p64|Corollary]] (p. 64) and
 [[schmidt_1972_irregularities_distribution/corollary_p72|Corollary of Section 7]] (p. 72).
 
-**Bears on.** [[../wiki/problems/discrepancy/E0255/_index|#255]]: the problem
-asks whether every sequence in [0,1] has an interval I with limsup over N of
-|D_N(I)| infinite. For I = [0, alpha), |D_N(I)| is Schmidt's D(N,alpha), so
-the
-[[schmidt_1972_irregularities_distribution/corollary_p64|Corollary]]
-(p. 64) gives, for a sequence in (0,1], such an interval [0, alpha) for every
-alpha in (0,1] outside a countable set. The printed statement takes the
-sequence in (0,1] and does not cover terms equal to 0, which the problem
-admits. The Section 7
-[[schmidt_1972_irregularities_distribution/corollary_p72|Corollary]]
-concerns how large S(kappa) can be and does not bear on the problem's
-question.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context for the bounded-remainder machinery the corpus has
+played against rotations, not a consumed result: no claim or research page
+uses the paper. [[kesten_1966_bounded_remainder/_index|Kesten (1966)]]
+characterizes the bounded-remainder intervals of the sequence {k theta},
+[[dupain_sos_1980_one_sided_discrepancy_boundedness/_index|Dupain–Sós (1980)]]
+and [[ying_zheng_2022_bounded_remainder/_index|Ying–Zheng (2022)]] treat
+one-sided boundedness, and L527's walled
+[[../wiki/research/spine_potential/g1_tower_kill_l527/doors/kesten_timetable_discrepancy/_index|Kesten timetable door]]
+priced that machinery against the deep-horn timetable. Schmidt's
+[[schmidt_1972_irregularities_distribution/corollary_p64|Corollary]] is the
+statement for an arbitrary sequence: at most countably many anchored
+intervals [0, alpha) have bounded discrepancy. For the sequence {k theta} the
+paper recalls that these are exactly the alpha = {k theta} (Hecke, Kesten),
+while continuum many unanchored intervals have bounded discrepancy
+(Ostrowski, Kesten). The paper gives no criterion for any particular sequence
+and does not touch the door's wall, a mismatch between the O(1) visits the
+tower forces per deep band and the visit rates discrepancy bounds price.

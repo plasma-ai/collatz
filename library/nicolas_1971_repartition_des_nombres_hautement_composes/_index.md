@@ -1,14 +1,19 @@
 ---
 name: nicolas_1971_repartition_des_nombres_hautement_composes
+title: "Nicolas (1971): Répartition des nombres hautement composés de Ramanujan"
 desc: |
-  Proves that the number of highly composite numbers up to X is O((log
-  X)^{1+c}) and improves Erdos's lower bound exponent.
+  The highly composite numbers below X number O((log X)^(1+c)) and at least
+  (log X)^(1+c'), through the Diophantine approximation of
+  theta = log(3/2)/log 2 = log2(3) - 1 and Feldman's effective measure.
+  Context for the effective irrationality measures of log2(3) in G1 and G0.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T18:17:13Z
 ---
 
-# nicolas_1971_repartition_des_nombres_hautement_composes
+# Nicolas (1971): Répartition des nombres hautement composés de Ramanujan
 
 [[_index|..]]
 
@@ -65,18 +70,9 @@ reproves Erdos's lower bound Q(X) >= (log X)^{1+c'} with a slightly larger
 constant c' by a pigeonhole argument on fractional parts {u theta + v theta'}.
 The paper also conjectures that log Q(X)/log log X tends to 1 +
 (log(3/2)+log(5/4))/(4 log 2) = log 30/log 16 = 1.2267... (the print gives 1.277
-on p. 117 and p. 130, a misprint of the exact expression), which is the
-asymptotic prediction relevant to problem 381.
+on p. 117 and p. 130, a misprint of the exact expression).
 
 Source: <https://doi.org/10.4153/cjm-1971-012-6>.
-
-**Bears on.** [[../wiki/problems/divisors/E0381/_index|#381]]: Théorème 4
-gives Q(X) = O((log X)^{1+c}) for the number Q(X) of highly composite numbers
-below X, so the count stays below a fixed power of log X and the problem's
-question, whether Q(x) >> (log x)^k for every k, is answered no. Théorème 5
-gives Q(X) >= (log X)^{1+c'} for a constant c' > 0, the bound asked for only
-for the exponents k <= 1 + c'. The conjecture of p. 117 predicts the limit of
-log Q(X)/log log X and is not proved in the paper.
 
 **Results.**
 [[nicolas_1971_repartition_des_nombres_hautement_composes/theorem_1|Théorème 1]]
@@ -94,3 +90,29 @@ log Q(X)/log log X and is not proved in the paper.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, a worked application of the Diophantine approximation
+of log2(3) that the corpus relies on. The paper's theta = log(3/2)/log 2 is
+log2(3) - 1, so its linear form v theta - u is v log2(3) - (u + v), and the
+continued-fraction denominators of theta are those of log2(3). The proof of
+[[nicolas_1971_repartition_des_nombres_hautement_composes/theorem_1|Théorème 1]]
+spaces the values log d(M_h), -H <= h <= H, of its comparison family by at
+most ||v_n theta|| log 2, v_n a continued-fraction denominator of theta, and
+Feldman's refinement of Baker's theorem, |v theta - u| > c_1/v^kappa
+(p. 122), bounds that spacing by a negative power of H. That is the kind of
+input the [[../wiki/theory/g1_tower/_index|G1 tower]] takes from
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328, the anchored depth law]],
+the effective measure |log2(3) - p/q| > 1/(360 q^14.3) with its
+continued-fraction-denominator control form, and the convergents and
+semiconvergents of log2(3) are where
+[[../wiki/theory/g0_cycles/L3_cycle_product_identity/_index|L3's cycle product identity]]
+and [[../wiki/theory/g0_cycles/L46_records_are_rungs/_index|L46's rung ladder]]
+place the near-misses of G0 cycles.
+[[nicolas_1971_repartition_des_nombres_hautement_composes/theorem_5|Théorème 5]]
+works the other way, by Dirichlet's pigeonhole principle on the fractional
+parts {u theta + v theta'}. The paper shows how an effective measure for
+log2(3) becomes a counting bound, a possible technique; it uses Feldman's
+measure rather than L328's, proves nothing about the Collatz map, and no lead
+or claim consumes it.

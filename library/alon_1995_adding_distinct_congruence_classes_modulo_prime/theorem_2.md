@@ -54,13 +54,8 @@ Theorem 1 of the same paper (the polynomial method).
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0476/_index|Problem 476]]: the problem's
-  $A\hat{+}A=\{a+b:a\ne b\in A\}$ is $2^\wedge A$, so this is the displayed
-  inequality $|A\hat{+}A|\ge\min(2|A|-3,p)$ for every $A\subseteq\mathbb F_p$
-  with $|A|\ge2$ (for $|A|\le1$ the left side is empty and the right side is
-  at most $0$). The paper proves that inequality (p. 5), attributing the
-  theorem to Dias da Silva and Hamidoune; their paper, which erdosproblems.com
-  names as the source of the resolution, proves the general bound for sums of
-  $m$ distinct elements as its
-  [[dias_da_silva_hamidoune_1994_cyclic_spaces_grassmann_derivatives_additive_theory/theorem_4_1|Theorem 4.1]],
-  read there on the page image.
+- [[../wiki/theory/g0_cycles/L59_unipotent_transfer_matrix_identity/_index|L59]]:
+  context only, a possible technique for counting the residues mod p that
+  cycle numerators cover, as the
+  [[alon_1995_adding_distinct_congruence_classes_modulo_prime/_index|source card]]
+  says.

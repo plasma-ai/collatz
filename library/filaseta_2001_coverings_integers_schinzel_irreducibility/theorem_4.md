@@ -33,5 +33,10 @@ with "three" replaced by "two" in (i) would give an $f(x)\in\mathbb Z^+[x]$
 with $f(x)x^n+2$ reducible for all $n\geq0$.
 
 **Bears on.** The result is a repeated-modulus relaxation of
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]]. It does not give a covering
-with distinct moduli.
+[[filaseta_2001_coverings_integers_schinzel_irreducibility/open_problem_2|Open Problem 2]].
+It does not give a covering with distinct moduli. It is a possible technique
+for the congruence-cover design of
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's non-lift congruence-cover route]],
+as the
+[[filaseta_2001_coverings_integers_schinzel_irreducibility/_index|source card]]
+explains.

@@ -67,9 +67,8 @@ named on the
 
 ## Bears on
 
-- [[../wiki/problems/unit_fractions/E0282/_index|Problem 282]]: the theorem
-  lists, for each even numerator, the reduced fractions on which the odd greedy
-  algorithm stops after exactly two steps, and Proposition 2.1 shows that a
-  reduced fraction with odd numerator never stops after an even number of
-  steps. These describe terminating runs of a given length; the paper does not
-  show that every run terminates.
+- [[../wiki/problems/collatz/collatz_conjecture/_index|The Collatz conjecture]]:
+  an analogue only, as the
+  [[louwsma_martino_2023_rational_numbers_odd_greedy_expansion_fixed_length/_index|source card]]
+  explains; the result describes terminating runs and does not show that
+  every run terminates.

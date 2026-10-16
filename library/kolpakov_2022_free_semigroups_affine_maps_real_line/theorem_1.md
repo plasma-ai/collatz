@@ -61,6 +61,4 @@ pp. 1--7.
 
 No problem page directly. It is the paper's freeness criterion, the
 direction opposite to the non-freeness of
-[[kolpakov_2022_free_semigroups_affine_maps_real_line/theorem_3|Theorem 3]],
-which bears on
-[[../wiki/problems/integer_sequences/E0481/_index|Problem 481]].
+[[kolpakov_2022_free_semigroups_affine_maps_real_line/theorem_3|Theorem 3]].

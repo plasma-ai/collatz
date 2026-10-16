@@ -68,9 +68,3 @@ $\beta^{-1}$ from Lemma 4.6 give (4.4) and (4.5); condition (4.1) gives
 gives (4.8), and
 the resulting inequalities (4.9) and (4.11) bound $h_A$ outside a proper
 closed set, which with ampleness of $A$ gives finiteness.
-
-## Bears on
-
-No Erdős problem page of the corpus cites this theorem. The source card's
-Relation to E699 section explains why its counting thresholds and hypotheses
-do not fit Problem 699.

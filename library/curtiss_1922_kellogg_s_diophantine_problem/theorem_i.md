@@ -38,14 +38,13 @@ Equivalently: the least positive value of $1-\sum_{k=1}^{n-1}1/x_k$ over
 positive integers is $1/u_n$, attained only at $x_k=u_k+1$. Consequences:
 Kellogg's assertion that in any solution of $1=\sum_{i=1}^n1/x_i$ in positive
 integers the largest unknown is at most $u_n$ (since $x_n=f_{n-1}(x)$ by (1)
-and (3)); and, in the language of problem 206 (a deduction recorded here,
-not a statement of the paper), since the $x_k$ in Theorem I need not be
-distinct while the unique optimal set $x_k=u_k+1$ has distinct members, the
-best sum of $n-1$ distinct unit fractions below $1$ is
-$\sum_{k\le n-1}1/(u_k+1)=1-1/u_n$, so the best underapproximations of $1$
-are nested and greedy for every $n$, not only eventually. Curtiss notes (p. 382) that, unlike Kellogg,
-he does not restrict to $x$'s making $f_{n-1}(x)$ an integer; the maximum
-turns out to be one.
+and (3)); and (a deduction recorded here, not a statement of the paper),
+since the $x_k$ in Theorem I need not be distinct while the unique optimal
+set $x_k=u_k+1$ has distinct members, the best sum of $n-1$ distinct unit
+fractions below $1$ is $\sum_{k\le n-1}1/(u_k+1)=1-1/u_n$, so the best
+underapproximations of $1$ are nested and greedy for every $n$. Curtiss
+notes (p. 382) that, unlike Kellogg, he does not restrict to $x$'s making
+$f_{n-1}(x)$ an integer; the maximum turns out to be one.
 
 ## Proof structure (pp. 382--386)
 
@@ -86,7 +85,9 @@ reviewed.
 Claims checked (Theorem I and definitions (1)--(4) read clause by clause on
 the page images of pp. 380--382); proof read for structure.
 
-**Bears on.** [[../wiki/problems/unit_fractions/E0206/_index|#206]]: the case $x=1$, where
-by the deduction above (not a statement of the paper), the best sums of
-$n$ distinct unit fractions below $1$ are greedy at every length; it says
-nothing about other $x$.
+## Bears on
+
+- [[../wiki/theory/g0_cycles/L3_cycle_product_identity/_index|L3]]:
+  context only, a possible technique for bounding cycle elements through
+  the product identity, as the
+  [[curtiss_1922_kellogg_s_diophantine_problem/_index|source card]] says.

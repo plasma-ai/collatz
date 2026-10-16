@@ -1,15 +1,19 @@
 ---
 name: teravainen_2018_binary_correlations_multiplicative_functions
+title: "Teräväinen (2018): On binary correlations of multiplicative functions"
 desc: |
-  Proves a discorrelation estimate for logarithmically averaged binary
-  correlations of multiplicative functions equidistributed in fixed-modulus
-  progressions.
+  Logarithmically averaged binary correlations of real multiplicative
+  functions, one equidistributed in progressions to fixed moduli, factor into
+  mean values, by Tao's entropy decrement argument; applications include
+  consecutive smooth numbers. Context for the entropy-decrement lead on L534.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T17:41:31Z
 ---
 
-# teravainen_2018_binary_correlations_multiplicative_functions
+# Teräväinen (2018): On binary correlations of multiplicative functions
 
 [[_index|..]]
 
@@ -82,33 +86,13 @@ character chi_Q mod Q has logarithmic average o(1) along n(n+h) (Theorem 1.21,
 pp. 7--8). The proof of Theorem 1.4 (Sections 2--3, pp. 9--21) combines Tao's
 entropy decrement argument with circle method estimates and a short
 exponential sum estimate for multiplicative functions, using the
-equidistribution hypothesis in place of non-pretentiousness. Theorem 1.14 bears
-on Erdős problem 928 and Theorems 1.16 and 1.17 on problem 371; they hold for
-logarithmic density only, so none settles its problem. For problem 1201 the
-paper is background only: it treats the pair n, n+1 and states no result on
-P(n(n+1) ... (n+k)), though the problem's forum thread cites it.
+equidistribution hypothesis in place of non-pretentiousness.
 
 Read status: claims checked for the results linked below, statements read
 clause by clause on the printed pages of arXiv v2; no proof is checked step by
 step.
 
 Source: <https://arxiv.org/abs/1710.01195v2>.
-
-**Bears on.**
-
-- [[../wiki/problems/arithmetic_functions/E0371/_index|#371]]: Theorem 1.16
-  gives the set of n with P^+(n) < P^+(n+1) logarithmic density 1/2, and
-  Theorem 1.17 gives the set of n with P^+(n+1) > P^+(n) n^alpha, alpha in
-  [0, 1], a logarithmic density equal to a Dickman double integral; neither
-  shows that the asymptotic density exists.
-- [[../wiki/problems/arithmetic_functions/E0928/_index|#928]]: Theorem 1.14
-  gives the set of n with P^+(n) <= n^a and P^+(n+1) <= n^b, a, b in (0, 1),
-  logarithmic density rho(1/a) rho(1/b); Theorems 1.11 and 1.19 give sets of
-  this kind positive lower asymptotic density. None shows that the asymptotic
-  density exists.
-- [[../wiki/problems/primes/E1201/_index|#1201]]: background only; the paper
-  states results for the pair n, n+1 and none on P(n(n+1) ... (n+k)), though
-  the problem's forum thread cites it.
 
 **Results.**
 
@@ -135,3 +119,25 @@ Source: <https://arxiv.org/abs/1710.01195v2>.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result.
+[[../wiki/research/g2_divergence/div/corset_pivot_enemy_form_l534/leads/tao_entropy_decrement/_index|The entropy-decrement lead]]
+on [[../wiki/research/g2_divergence/div/corset_pivot_enemy_form_l534/_index|the L534 enemy form]]
+proposes to adapt Tao's entropy decrement argument, in which persistent
+correlation across scales costs a telescoping mutual-information budget that
+forces scales of near-independence, as the non-counting cross-scale mechanism
+for the block-entry sparsity that
+[[../wiki/theory/g2_divergence/div/L534_corset_pivot_enemy_form/_index|L534]]'s
+capacity fence demands. The proof of
+[[teravainen_2018_binary_correlations_multiplicative_functions/theorem_1_4|Theorem 1.4]]
+is a worked instance of that argument beyond Tao's non-pretentious setting:
+the entropy decrement (Lemma 2.1, p. 10) replaces the correlation by a
+bilinear average over primes at almost all dyadic scales, and an
+equidistribution hypothesis in progressions stands in for
+non-pretentiousness. The lead's fence applies unchanged: the argument
+transports correlation between scales by sampling along primes, which uses
+multiplicativity, and no Collatz analog of that transport is recorded. The
+card checks the statements, not the proofs, and no lead or claim consumes
+the source.

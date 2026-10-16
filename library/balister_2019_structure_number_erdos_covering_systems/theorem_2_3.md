@@ -118,8 +118,7 @@ applied there with $C=4$ (p. 28).
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E1189/_index|Problem 1189]]: only
-  through
-  [[balister_2019_structure_number_erdos_covering_systems/theorem_1_1|Theorem 1.1]],
-  whose upper bound it serves; the theorem itself counts nothing and
-  concerns covers of products of finite sets, not covering sets of moduli.
+Context only, not a consumed result: the
+[[balister_2019_structure_number_erdos_covering_systems/_index|source card]]
+ties the paper to the residue-class partitions of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]].

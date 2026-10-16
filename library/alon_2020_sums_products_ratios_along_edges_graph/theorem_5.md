@@ -45,10 +45,9 @@ edge lies in $\mathcal A+\mathcal A$, and each ratio depends only on $c$
 and $b/a$ (the paper writes it as $(1+\zeta c)/(b/a-\zeta c)$), giving at
 most $|\mathcal A||\mathcal A/\mathcal A|$ ratios.
 
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0052/_index|#52]]
-as context only: the paper frames Section 3.1 (p. 3) as asking what a
-counterexample to its Conjecture 1, the sum-product conjecture the problem
-states, would imply along a dense graph; the theorem is conditional on a set
-of reals with the stated sumset, product-set and ratio-set bounds and proves
-nothing about the problem. The paper's version that needs no ratio-set
-hypothesis is [[alon_2020_sums_products_ratios_along_edges_graph/theorem_7|Theorem 7]].
+The paper frames Section 3.1 (p. 3) as asking what a counterexample to its
+Conjecture 1, the Erdős–Szemerédi sum-product conjecture, would imply along a
+dense graph; the theorem is conditional on a set of reals with the stated
+sumset, product-set and ratio-set bounds. The paper's version that needs no
+ratio-set hypothesis is
+[[alon_2020_sums_products_ratios_along_edges_graph/theorem_7|Theorem 7]].

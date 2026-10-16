@@ -1,16 +1,20 @@
 ---
 name: erdos_1974_irrationality_certain_series
+title: "Erdős–Straus (1974): On the irrationality of certain series"
 desc: |
   Gives an exact rationality criterion for series of b_n over the product
   of a_1 through a_n, derives the irrationality of the prime series over
   monotone denominators, and proves the rational independence of one and
-  the totient, divisor-sum and small-numerator series.
+  the totient, divisor-sum and small-numerator series; context and a
+  possible technique for the 2-adic seed irrationality of L601 and L527.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T07:55:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# erdos_1974_irrationality_certain_series
+# Erdős–Straus (1974): On the irrationality of certain series
 
 [[_index|..]]
 
@@ -33,8 +37,8 @@ factorial.
 plus delta, the numbers one, the sum of phi(n) over a_1 through a_n, the
 sum of sigma(n) over a_1 through a_n and the sum over a_1 through a_n of
 any small integer numerators, infinitely many of them nonzero, are
-rationally independent; with a_n equal to n this gives the case k equal
-to one of problem 252.
+rationally independent; with a_n equal to n this gives the irrationality
+of the sum of sigma(n) over n factorial.
 
 ***
 
@@ -111,12 +115,12 @@ Arch. Math. Naturvid. 47 (1943), 87--105.
   [[erdos_1958_sur_certaines_series_valeur_irrationnelle_french/main_theorem|Erdős 1958]],
   cited as [1]. Neither extends to $\sum p_n^k/n!$ for $k\ge2$, where
   $b_n/(a_{n-1}a_n)\to0$ fails.
-- *Problem 252 for $k=1$.* With $a_n=n$, Theorem 3.7 gives the rational
-  independence of $1$, $\sum\varphi(n)/n!$ and $\sum\sigma(n)/n!$, in
-  particular the irrationality of $\sum\sigma(n)/n!$, the case $k=1$ of
-  problem 252; the irrationality alone is already Theorem 1.1, that is the
-  1971 paper, with $a_n=n\ge n^{11/12}$. Nothing in the paper concerns
-  $\sigma_k$ for $k\ge2$.
+- *The divisor-sum factorial series.* With $a_n=n$, Theorem 3.7 gives the
+  rational independence of $1$, $\sum\varphi(n)/n!$ and $\sum\sigma(n)/n!$,
+  in particular the irrationality of $\sum\sigma(n)/n!$, the case $k=1$ of
+  $\sum\sigma_k(n)/n!$; the irrationality alone is already Theorem 1.1, that
+  is the 1971 paper, with $a_n=n\ge n^{11/12}$. Nothing in the paper
+  concerns $\sigma_k$ for $k\ge2$.
 - *Formalization.* The Archive of Formal Proofs lists an Isabelle entry
   "Irrationality Criteria for Series by Erdős and Straus" by Angeliki
   Koutsoukou-Argyraki and Wenda Li (12 May 2020,
@@ -134,11 +138,36 @@ Corollary 2.10 and Theorem 3.1 were read for structure and are summarized
 on the result pages, and the proof of Theorem 3.7 from the text layer only.
 No proof is rewritten in full and none has been independently reviewed.
 
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]] (context: Theorem 3.1
-and Corollary 2.10 reprove the $k=1$ theorem cited on the problem page and
-Theorem 3.1 treats the monotone relatives of its series),
-[[../wiki/problems/irrationality/E0252/_index|#252]] (Theorem 3.7 and the restated
-Theorem 1.1 with $a_n=n$ give the case $k=1$).
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result.
+[[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601, the tape-infinitude form]],
+restates
+[[../wiki/theory/spine_potential/L527_g1_tower_kill/_index|L527]]
+as TIF*: the 2-adic seed of every parity word with DIV* and H1 has
+infinitely many nonzero binary digits. The
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|Tschakaloff ramp-seed lead]]
+collapses the seeds of depth-ramp words to single values of the Tschakaloff
+series T_q(z) = sum_n z^n q^(-n(n-1)/2), which for integers q and z is, up
+to its constant term, a series of this paper's shape, sum b_n/(a_1 ... a_n)
+with b_n = z^n and a_n = q^(n-1); and the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/countable_family_exclusion_map/_index|countable-family exclusion map]]
+lists a novelty check against the p-adic Cantor-series literature among the
+gaps of its ratio-corridor lacunarity candidate, which compares a 2-adic tail
+valuation of the seed series with the archimedean size of the cleared
+integer.
+[[erdos_1974_irrationality_certain_series/theorem_2_1|Theorem 2.1]] is an
+exact rationality test for such series over the reals, for a_n >= 2 from some
+point on and b_n small against a_(n-1) a_n: the sum is rational exactly when
+a positive integer B and integers c_n satisfy B b_n = c_n a_n - c_(n+1) and
+the bound |c_(n+1)| < a_n/2 for all large n. Its proof clears denominators
+and uses tails smaller than 1/2 in absolute value, a real analogue of that
+tail argument and a possible pattern for exact tests on seed series. It does
+not apply as stated: the paper's sums are real with integer terms, the seeds
+are 2-adic, the ramp seeds' q = (3/2)^c and argument z are not integers, and
+TIF* asks only that a seed not be a non-negative integer, which 2-adic
+irrationality implies but does not exhaust. No claim or lead cites the
+source.

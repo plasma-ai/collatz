@@ -53,8 +53,8 @@ $$
 (m,k)\in\{(3,2),(3,3),(4,2)\}.
 $$
 
-These are conditional restrictions. The construction resolving Problem
-937 is the unconditional exceptional case $(m,k)=(4,2)$ in
+These are conditional restrictions. The pairwise-coprime four-term
+construction is the unconditional exceptional case $(m,k)=(4,2)$ in
 [[bajpai_2024_arithmetic_progressions_squarefull_numbers/theorem_1_2|Theorem 1.2]].
 
 **Dependencies.**
@@ -220,4 +220,7 @@ $abc$ equation. The powerfulness hypothesis makes its radical small, while
 normalizing by $t=\gcd(N,d)$ tracks exactly how a primitive progression can
 escape the resulting bound.
 
-**Bears on.** [[../wiki/problems/diophantine_problems/E0937/_index|#937]].
+**Bears on.** Weak context for [[rozier_2023_abc/_index|Rozier (2023)]] and
+the corpus's abc-conditional bounds, as the
+[[bajpai_2024_arithmetic_progressions_squarefull_numbers/_index|source card]]
+says.

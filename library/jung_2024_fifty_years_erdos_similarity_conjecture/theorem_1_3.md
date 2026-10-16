@@ -61,11 +61,3 @@ K. J. Falconer, *On a problem of Erdős on sequences and measurable sets*,
 Proc. Amer. Math. Soc. 90 (1984), no. 1, 77--78; S. J. Eigen, *Putting
 convergent sequences into measurable sets*, Studia Sci. Math. Hungar. 20
 (1985), 411--412.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E0120/_index|Problem 120]]: answers the question
-  affirmatively for every infinite set containing a decreasing sequence
-  $a_n\to0$ with $a_{n+1}/a_n\to1$: some set of positive measure contains no
-  nontrivial affine copy of it. It says nothing about sequences that decrease
-  geometrically or faster, such as $2^{-n}$, and does not settle the problem.

@@ -64,14 +64,3 @@ Pólya's theorem on the gaps between integers composed of a fixed finite set
 of primes, which the paper cites by name without a reference; see G. Pólya,
 Zur arithmetischen Untersuchung der Polynome, Math. Z. 1 (1918), 143--148
 ([[polya_1918_zur_arithmetischen_untersuchung_der_polynome/_index|source card]]).
-
-## Bears on
-
-- [[../wiki/problems/primes/E0890/_index|Problem 890]]: the problem's first
-  question asks whether $\liminf_n\sum_{0\le i<k}\omega_k(n+i)\le k$, where
-  $\omega_k$ counts only the distinct prime factors exceeding $k$. The paper's
-  (1) and (2) concern the count of all distinct prime factors, so neither is
-  that question as stated. The derivation of (1) shows that for large $n$ at
-  least $k-1$ of $n,\ldots,n+k-1$ have a prime factor greater than $k$, so
-  the liminf in the problem is at least $k-1$; the paper proves no upper
-  bound.

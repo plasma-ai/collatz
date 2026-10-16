@@ -59,8 +59,3 @@ structure and is not reconstructed or independently reviewed here.
 de Ramanujan, Canadian J. Math. 23 (1971), no. 1, 116–130,
 doi:10.4153/cjm-1971-012-6; the edition read is named on the
 [[nicolas_1971_repartition_des_nombres_hautement_composes/_index|source card]].
-
-## Bears on
-
-No Erdős problem directly; the theorem describes the exponents of highly
-composite numbers and is not used in the paper's counting results.

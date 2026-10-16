@@ -3,8 +3,8 @@ name: erdos_1971_number_theoretic_results/theorem_2_23
 title: "Theorem 2.23: the divisor series over a_1⋯a_n is irrational for every nondecreasing a_n ≥ 2"
 desc: |
   The series of d(n) over a_1 through a_n is irrational whenever the
-  integers satisfy 2 <= a_1 <= a_2 <= ...; the monotone case of
-  Problem 258, obtained by joining Lemma 2.2 and Lemma 2.14.
+  integers satisfy 2 <= a_1 <= a_2 <= ..., obtained by joining Lemma 2.2
+  and Lemma 2.14.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -69,18 +69,17 @@ Indian Math. Soc. 12 (1948), 63--66, the case $a_n=t$ constant (p. 638).
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0258/_index|#258]]: proves the problem's
-  irrationality for every nondecreasing sequence of integers with
-  $a_1\ge2$. A nondecreasing sequence of positive integers that begins with
-  some $1$s but is not constantly $1$ reduces to this case by replacing
-  its $j$ leading $1$s with $2$s: the new series is a rational number plus
-  $2^{-j}$ times the old one, so the two are irrational together; this
-  reduction is this page's.
-  Sequences tending to infinity without being monotone are outside the
-  theorem; the problem's question for them is the paper's
-  [[erdos_1971_number_theoretic_results/conjecture_2_24|Conjecture 2.24]].
-- [[../wiki/problems/irrationality/E0252/_index|#252]]: the sequence
-  $2,2,3,4,5,\ldots$ satisfies the hypothesis and its series is
-  $\tfrac12\sum d(n)/n!$, so $\sum d(n)/n!$ is irrational: the divisor-count
-  case $k=0$, outside the problem's range $k\ge1$. The reduction is this
-  page's; the paper does not state the $n!$ case.
+A nondecreasing sequence of positive integers that begins with some $1$s but
+is not constantly $1$ reduces to this case by replacing its $j$ leading $1$s
+with $2$s: the new series is a rational number plus $2^{-j}$ times the old
+one, so the two are irrational together; this reduction is this page's.
+Sequences tending to infinity without being monotone are outside the
+theorem; for them the paper poses
+[[erdos_1971_number_theoretic_results/conjecture_2_24|Conjecture 2.24]].
+The sequence $2,2,3,4,5,\ldots$ satisfies the hypothesis and its series is
+$\tfrac12\sum d(n)/n!$, so $\sum d(n)/n!$ is irrational. The reduction is
+this page's; the paper does not state the $n!$ case.
+
+- [[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601]]:
+  context only, as an archimedean template for seed irrationality; the
+  source card states the tie.

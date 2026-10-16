@@ -1,14 +1,20 @@
 ---
 name: pratt_2024_irrationality_prime_factor_series_under_prime
+title: "Pratt (2024): The irrationality of a prime factor series under a prime tuples conjecture"
 desc: |
-  Shows that a uniform quantitative prime k-tuples conjecture implies the sum
-  of omega(n)/t^n is irrational for every integer t at least 2.
+  Under a uniform quantitative prime K-tuples conjecture, the sum of
+  omega(n)/t^n over n ≥ 1 is irrational for every integer t ≥ 2, by showing
+  that an integer tail b sum omega(N+k)/t^k cannot be an integer at a
+  well-chosen N. Thin context for the base-2 seed-irrationality lane of L527
+  and the irrational generating functions of divergent orbits (L172).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T14:17:40Z
 ---
 
-# pratt_2024_irrationality_prime_factor_series_under_prime
+# Pratt (2024): The irrationality of a prime factor series under a prime tuples conjecture
 
 [[_index|..]]
 
@@ -55,39 +61,24 @@ Proposition 2.1 (from the prime-tuples input) gives n_0 <= x with
 n_0 Q/k + 1 prime for k <= K, which with N = n_0 Q splits T(N) as
 a + b/(t-1) + S_2 + E with E = O(log K / t^K) and
 b log log x / (10 t^{K+1}) <= S_2 <= b L (log log x)^2 / t^K, and T(N)
-cannot then be an integer (pp. 3--4). This settles Erdos
-problem 69, the irrationality of sum omega(n)/2^n, conditionally on the prime
-tuples conjecture, and the paper explicitly links to the related erdosproblems
-entries 249 and 250.
+cannot then be an integer (pp. 3--4). With t = 2 this makes
+sum omega(n)/2^n irrational, conditionally on the prime tuples conjecture.
 
-Mentions of problems 249 and 250 (arXiv v1, p. 1, read on the PDF). The
-introduction says that Erdős [2] proved sum_{n>=1} tau(n)/t^n irrational for
-integers t >= 2 "and noted that proving analogous results for" the three series
-sum phi(n)/t^n, sum sigma(n)/t^n and sum omega(n)/t^n "seems 'to present
-difficulties'", that "Erdős repeatedly mentioned the problems of proving the
-irrationality of these series (see e.g. [3, 4], [5, p. 61])", and that "The
-series involving sigma(n) is now known to be transcendental as a corollary of
-deep work of Nesterenko [14], but the questions for the other two sums are
-open." Footnote 1 points to the erdosproblems.com pages of problems 69, 249
-and 250. The
-paper's [2] is the 1948 Lambert-series paper, [3] the 1957 Indag. Math. note,
-[4] the 1988 Durham survey, [5] the 1980 Erdős--Graham monograph and [14]
-Nesterenko, Mat. Sb. 187 (1996), no. 9, 65--96. The paper proves nothing about
-the phi or sigma series: for problems 249 and 250 it is a 2024 statement that
-the phi question is open and the sigma question settled, and its own subject
-is the omega analog of problem 69.
+The introduction (arXiv v1, p. 1, read on the PDF) says that Erdős [2] proved
+sum_{n>=1} tau(n)/t^n irrational for integers t >= 2 "and noted that proving
+analogous results for" the three series sum phi(n)/t^n, sum sigma(n)/t^n and sum
+omega(n)/t^n "seems 'to present difficulties'", that "Erdős repeatedly mentioned
+the problems of proving the irrationality of these series (see e.g. [3, 4], [5,
+p. 61])", and that "The series involving sigma(n) is now known to be
+transcendental as a corollary of deep work of Nesterenko [14], but the questions
+for the other two sums are open." The paper's [2] is the 1948 Lambert-series
+paper, [3] the 1957 Indag. Math. note, [4] the 1988 Durham survey, [5] the 1980
+Erdős--Graham monograph and [14] Nesterenko, Mat. Sb. 187 (1996), no. 9, 65--96.
+The paper proves nothing about the phi or sigma series: it is a 2024 statement
+that the phi question is open and the sigma question settled, and its own
+subject is the omega series.
 
 Source: <https://arxiv.org/abs/2409.15185>.
-
-**Bears on.** [[../wiki/problems/irrationality/E0069/_index|#69]]:
-[[pratt_2024_irrationality_prime_factor_series_under_prime/theorem_1_3|Theorem 1.3]]
-with t = 2 proves sum omega(n)/2^n irrational, conditionally on
-[[pratt_2024_irrationality_prime_factor_series_under_prime/conjecture_1_2|Conjecture 1.2]],
-which is unproven.
-[[../wiki/problems/irrationality/E0249/_index|#249]] and
-[[../wiki/problems/irrationality/E0250/_index|#250]] (mentions only: the introduction states
-the phi question as open and the sigma question as settled by Nesterenko; the
-paper proves nothing about either series).
 
 **Results.** Labels and pages are those of arXiv v1.
 
@@ -106,3 +97,26 @@ paper proves nothing about either series).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The tie is thin.
+[[pratt_2024_irrationality_prime_factor_series_under_prime/theorem_1_3|Theorem 1.3]]
+proves a base-$t$ value irrational by showing that an integer tail of its
+expansion cannot be an integer; it is the omega analogue of Erdős's theorem
+for $\sum\tau(n)/t^n$. The corpus asks for irrationality in base 2 in the
+seed-irrationality lane of L527, where
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/_index|the eventually-periodic lead]]
+shows that an eventually periodic parity word in the divergent regime has a
+negative rational 2-adic seed and
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the Tschakaloff ramp-seed lead]]
+proves the seed of an AP-ramp word irrational by a 2-adic Tschakaloff
+lemma, and
+[[../wiki/theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172]]
+makes the forward-orbit generating function of a divergent orbit an
+irrational function. The paper is context and a possible technique for that
+lane, an integer-tail argument driven by the arithmetic of the coefficients,
+not a consumed result: its theorem rests on the unproven
+[[pratt_2024_irrationality_prime_factor_series_under_prime/conjecture_1_2|Conjecture 1.2]],
+it says nothing about Collatz seeds or orbit generating functions, and no
+lead uses it.

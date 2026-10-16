@@ -64,8 +64,6 @@ card]]; labels and pages are that version's.
 **Read depth.** Claims checked: the statement and the proof in §3.4 were read
 clause by clause on pp. 7 and 9. Nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/polynomials/E1150/_index|Problem 1150]]
-(context only): the source card notes that, for $\pm1$ values and a fixed arc
-containing the spectrum, Lemma 3 and this proof give a period at most $2^n$;
-the paper does not relate the prediction length $n$ or the spectral gap to the
-maximum modulus of a $\pm1$ polynomial, and it does not mention the problem.
+**Bears on.** Context for
+[[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/parity_series_probe/_index|L172's parity-series probe door]],
+as the source card explains; no lead or claim consumes it.

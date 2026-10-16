@@ -118,7 +118,7 @@ and dividing by $B_K$ counts distinct primes.
 Assumed and not proved in the manuscript: Inputs 4.1, 5.1 and 5.2, which it
 attributes to the companion *Primitive roots for every admissible integer
 base*
-([[integer_sequences/openai_2026_primitive_roots_admissible_integer_base/_index|card]]):
+([[openai_2026_primitive_roots_every_admissible_integer_base/_index|card]]):
 Input 4.1 to the coefficient criterion of its Lemma 10.2 specialized to
 these marks and to the cancellation verified in the proof of its
 Proposition 10.3, Input 5.1 to its Lemma 11.1 and Input 5.2 to its Lemma
@@ -126,8 +126,3 @@ Proposition 10.3, Input 5.1 to its Lemma 11.1 and Input 5.2 to its Lemma
 statement level and not checked here: the prime number theorem for a fixed
 modulus, the Bombieri--Vinogradov theorem (Bombieri 1965, Vinogradov 1965),
 Mertens' theorem and Fourier inversion.
-
-## Bears on
-
-The manuscript names no Erdős problem, and no problem page is identified as
-using this proposition; the card says why Problem 1065 is not listed.

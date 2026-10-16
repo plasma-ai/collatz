@@ -1,15 +1,19 @@
 ---
 name: guo_sun_2005_odd_covering_systems_distinct_moduli
-title: On Odd Covering Systems with Distinct Moduli
+title: "Guo–Sun (2005): On odd covering systems with distinct moduli"
 desc: |
-  Proves that a distinct odd covering with square-free least common multiple
-  would require at least twenty-two different prime divisors.
+  Guo and Sun prove that a covering of the integers by residue classes with
+  distinct odd moduli and a square-free least common multiple would need at
+  least twenty-two primes in that multiple; a possible technique source for
+  the congruence covers of L568's nonlift_congruence_cover route.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-05T23:37:39Z
 updated: 2026-10-08T16:16:32Z
 ---
 
-# On Odd Covering Systems with Distinct Moduli
+# Guo–Sun (2005): On odd covering systems with distinct moduli
 
 [[_index|..]]
 
@@ -35,15 +39,13 @@ reserved.
 improves earlier necessary conditions for a hypothetical distinct odd
 covering in the square-free case. It says that the least common multiple of
 the moduli must contain at least twenty-two distinct primes. This is a
-historical restriction on a special case of
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]], not a resolution of the
-unrestricted question.
+historical restriction on a special case of the question whether a distinct
+odd covering exists, not a resolution of the unrestricted question.
 
 Within the square-free case, this older necessary condition is superseded by
 [[balister_2021_erdos_selfridge_problem_square_free_moduli/theorem_1_1|Balister--Bollobás--Morris--Sahasrabudhe--Tiba's Theorem 1.1]],
 which proves that every finite distinct cover by square-free moduli greater
-than one contains an even modulus. That later theorem excludes the square-free
-case of Problem 7 entirely. Its complete proof and certificate scope are
+than one contains an even modulus. Its complete proof and certificate scope are
 recorded on its canonical pages and are not re-reviewed in this filing.
 
 ## Compiled scope
@@ -59,11 +61,22 @@ against the print. The proof (pp. 3--6) is unchecked.
 
 - [[guo_sun_2005_odd_covering_systems_distinct_moduli/theorem_1|Theorem 1]]
 
-**Bears on.** [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]:
-Theorem 1 is a necessary condition in the square-free case only. A distinct
-odd covering whose least common multiple is square-free would need at least
-$22$ prime divisors of that multiple. The theorem does not decide that case
-or the unrestricted question.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.**
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's nonlift_congruence_cover route]]
+builds the cover layer of a selection functional for the conditional
+inventory of
+[[../wiki/theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]
+as a congruence cover: at each rung it picks a certified divisor m of the
+period P_k and residue classes mod m whose landed offsets cover all of
+Z/P_k, and it poses the rung-uniform cover theorem as open. Theorem 1 is a
+constraint on covers of the integers by residue classes with distinct odd
+moduli, a possible technique source if that design question turns to covers
+with distinct moduli. It does not apply as stated: the route's covers use
+classes to a single modulus m, and Theorem 1 is a necessary condition, not a
+construction. The source is context and a possible technique, not a consumed
+result; no claim cites it and no lead is opened.

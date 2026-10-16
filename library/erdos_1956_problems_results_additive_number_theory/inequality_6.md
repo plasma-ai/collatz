@@ -112,16 +112,3 @@ Colloque sur la Théorie des Nombres, Bruxelles, 1955, pp. 127--137,
 George Thone, Liège; Masson and Cie, Paris, 1956; the edition read is
 named on the
 [[erdos_1956_problems_results_additive_number_theory/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0066/_index|Problem 66]]: the
-  question after (7), whether some sequence has $f(n)/\log n$ tending to a
-  limit $\ne0$, is the problem's question with $f=1_A\ast1_A$; the paper
-  leaves it open.
-- [[../wiki/problems/additive_bases/E0029/_index|Problem 29]]: (5) gives
-  a sequence with $f(n)>0$ for all large $n$ and $f(n)=o(n^{\varepsilon})$
-  for every $\varepsilon>0$, obtained by a probabilistic argument; the
-  paper says it did not succeed in constructing one, which is the
-  explicit construction the problem asks for. The paper's sequence covers
-  all sufficiently large $n$, not every $n$.

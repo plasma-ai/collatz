@@ -128,15 +128,6 @@ the argument to Carlitz (its reference [11]).
 
 ## Bears on
 
-- [[../wiki/problems/discrete_geometry/E0188/_index|Problem 188]]: the paper
-  does not treat the problem. For the finite-field unit graph $E_q(2,1)$,
-  where the bound holds, it gives every nontrivial eigenvalue absolute value
-  at most $2\sqrt q$; with the degree $q-\chi(-1)$ from
-  [[medrano_1996_finite_analogues_euclidean_space/theorem_1|Theorem 1]],
-  Hoffman's bound then gives a chromatic number at least
-  $1+(q-\chi(-1))/(2\sqrt q)=q^{1/2}(1/2+o(1))$, the lower bound of Vinh's
-  Theorem 1 as the
-  [[discrete_geometry/vinh_2005_chromatic_number_unit_quadrance_graphs_finite/_index|Vinh card]]
-  records it, and Table 1's eigenvalue $-3.2361$ of $E_5(2,1)$
-  shows that the sharper bound $\sqrt q$ printed in Vinh's Lemma 4 is false at
-  $q=5$. Nothing here concerns colorings of the real plane.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/_index|L526's order_carrier_omission_path route]]:
+  a remote complete-sum technique beside its small-subgroup exponential-sum
+  lane, not a consumed result; the source card states the tie.

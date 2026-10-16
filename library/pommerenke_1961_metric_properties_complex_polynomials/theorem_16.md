@@ -4,8 +4,9 @@ title: "Theorem 16: Δ_n ≤ 2^{4(n-1)} n^n for n points of diameter at most 2, 
 desc: |
   The maximum of the ordered product of the distances among n points of
   diameter at most 2 is at most 2^{4(n-1)} n^n, from Theorem 15 on convex
-  continua of capacity 1; the first general upper bound for Problem 1045,
-  with the remark that the hull of a maximal system is nearly a disk.
+  continua of capacity 1; the first general upper bound for Problem 13 of
+  the 1958 paper, with the remark that the hull of a maximal system is
+  nearly a disk.
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-07T20:23:45Z
 ---
@@ -43,9 +44,9 @@ observation in favor of the conjecture of Erdös, Herzog and Piranian about
 $\Delta_n$. The convex hull $K_n$ of a maximal system
 $\{z_n^{(n)},\cdots,z_n^{(n)}\}$ [sic] is nearly a disk, for large $n$."
 
-The product in (10) is Problem 1045's $\Delta(z_1,\ldots,z_n)$ and the
-$D_k$ of Danzer and Pommerenke (1967); the even-$n$ value $n^n$ the
-conjecture implies was refuted there for every even $n\ge4$
+The product in (10) is the $D_k$ of Danzer and Pommerenke (1967); the
+even-$n$ value $n^n$ the conjecture implies was refuted there for every even
+$n\ge4$
 ([[danzer_pommerenke_1967_ber_die_diskriminante_von_mengen_gegebenen_durchmessers/_index|card]]),
 and this paper proves nothing about the regular polygon.
 
@@ -107,10 +108,7 @@ $2\operatorname{cap}K\le\operatorname{diam}K$.
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E1045/_index|Problem 1045]]: the first general upper bound
-  $\Delta_n\le2^{4(n-1)}n^n$ on the problem's maximum, exponentially
-  above the conjectured $n^n$ scale, later replaced by the
-  $n^n\exp(15n^{6/7})$ of Danzer and Pommerenke (1967); the remark shows
-  the convex hull of a maximal system is nearly a disk for large $n$. The
-  paper decides nothing about the regular polygon, and its record of the
-  conjecture's even value $n^n$ is the statement the 1967 paper refutes.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/recorded_ideation_kills_corner/_index|The cycle corner's recorded ideation kills]]:
+  context only; Theorem 15 is an explicit energy-versus-capacity bound of the
+  kind that door's walled adelic capacity test compares, and it reads no
+  integrality.

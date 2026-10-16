@@ -68,10 +68,3 @@ the characterization and the equality of the two notions.
 
 - The coset expansion of relations on $Z_{pq}$ (Example 2.9, p. 336); see
   [[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/theorem_2_12|Theorem 2.12]].
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: a complete
-  description of the dissociated (quasi-independent) sets of $pq$-th roots
-  of unity, where they coincide with the independent sets; it concerns
-  complex roots of unity only and settles nothing about the problem.

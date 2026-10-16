@@ -115,15 +115,7 @@ and products of the example, Lemma 17 (i) through the prime number theorem.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0053/_index|Problem 53]]: the
-  problem asks whether, for every $k$, a finite set $A$ of integers with
-  $\lvert A\rvert$ large in terms of $k$ has at least $\lvert A\rvert^k$
-  integers that are a sum or a product of distinct elements of $A$. The
-  lower bound (2.2), stated for every $\varepsilon$ and for sets of positive
-  integers, makes $\lvert A[1]\rvert+\lvert A\{1\}\rvert$ exceed every fixed
-  power of $\lvert A\rvert$ once $\lvert A\rvert$ is large; the union
-  $A[1]\cup A\{1\}$ has at least half that many elements, so the answer is
-  yes for sets of positive integers. The summary (p. 1) defines $g(k)$
-  over sets of integers, but Conjecture 2, Theorem 2 and the proofs are
-  stated for sets of positive integers (pp. 2 and 11); the paper does not
-  treat sets with negative elements or zero.
+Indirect context for sums of distinct $\{2,3\}$-units on the
+[[diophantine_s_unit|S-unit shelf]]; the
+[[chang_2003_erdos_szemeredi_problem_sum_set_product_set/_index|source card]]
+states the tie.

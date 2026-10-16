@@ -60,6 +60,3 @@ sides equal $x_0^2$.
 factorization of the Möbius function. No external Fourier theorem is
 needed: the relevant Parseval identity was just proved. This supplies
 the lower bound in [[fornal_2026_large_gcd_disjoint_residue_classes/proposition_2_2|Proposition 2.2]].
-
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]], through
-[[fornal_2026_large_gcd_disjoint_residue_classes/corollary_1_2|Corollary 1.2]].

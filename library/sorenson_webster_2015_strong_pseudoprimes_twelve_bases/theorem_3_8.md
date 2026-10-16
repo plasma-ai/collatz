@@ -79,7 +79,9 @@ Conjecture 3.6 (assumed, p. 10); Lemmas 3.1--3.3 (p. 9) and Theorem 3.7
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E1057/_index|Problem 1057]], which
-  asks whether the count $C(x)$ of Carmichael numbers up to $x$ is
-  $x^{1-o(1)}$: the theorem is a conditional running-time bound for a search
-  for strong pseudoprimes and says nothing about $C(x)$.
+- [[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]]:
+  context only; with the bases $2$ and $3$ alone, $\lambda_p$ is the index
+  $\operatorname{lcm}(\operatorname{ord}_p2,\operatorname{ord}_p3)$ of L73's
+  lattice, as the
+  [[sorenson_webster_2015_strong_pseudoprimes_twelve_bases/_index|source card]]
+  says.

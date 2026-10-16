@@ -71,4 +71,8 @@ the edition named on the
 
 ## Bears on
 
-No Erdős problem: the paper names none.
+A possible route to a constructive form of the
+[[peres_schlag_2010_lacunary_sequences/_index|Peres–Schlag local-lemma avoidance argument]],
+as the
+[[harris_2016_lopsidependency_moser_tardos/_index|source card]]
+records; this SAT application is not itself used.

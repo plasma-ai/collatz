@@ -73,11 +73,3 @@ $\frac12(p+1)\le\sqrt n$ and $q\le p<\sqrt{2n}$.
 
 [[atkinson_1961_problem_erdos_szekeres/lemma_2|Lemma 2]], which rests
 on [[atkinson_1961_problem_erdos_szekeres/lemma_1|Lemma 1]].
-
-## Bears on
-
-- [[../wiki/problems/analysis/E0256/_index|Problem 256]]: the problem asks to
-  estimate $f(n)$ and whether $\log f(n)\gg n^c$ for some constant $c>0$.
-  Inequality (5) gives $\log f(n)\ll n^{1/2}\log n$, so no constant
-  $c>\frac12$ works; it does not decide the question for
-  $0<c\le\frac12$.

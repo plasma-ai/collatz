@@ -34,9 +34,6 @@ on p. 253, its proof on pp. 253–254, attributed there to
 The proof is supplied locally. The printed strict “less than”
 must be $\le$, as its proof and equality examples require.
 
-**Bears on.** [[../wiki/problems/analysis/E0498/_index|Problem 498]], through the
-two-color Sperner theorem.
-
 ## Proof
 
 Partition $\mathcal B_n$ into the symmetric chains of

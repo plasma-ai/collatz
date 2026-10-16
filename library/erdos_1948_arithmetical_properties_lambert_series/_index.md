@@ -1,15 +1,20 @@
 ---
 name: erdos_1948_arithmetical_properties_lambert_series
+title: "Erdős (1948): On arithmetical properties of Lambert series"
 desc: |
-  Proves that the Lambert series sum of one over t to the n minus one is
-  irrational for every integer t above one, and asserts without details the
-  same for its sine analog and for t below minus one.
+  Proves that the Lambert series sum 1/(t^n - 1) = sum tau(n)/t^n is
+  irrational for every integer t > 1, by showing its base-t expansion is
+  neither finite nor periodic, and asserts without details the same for its
+  sine analog and for t < -1. Context for the q-series irrationality behind
+  the Tschakaloff-type tape seeds of L601 and the L527 leads.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T01:29:58Z
 ---
 
-# erdos_1948_arithmetical_properties_lambert_series
+# Erdős (1948): On arithmetical properties of Lambert series
 
 [[_index|..]]
 
@@ -35,12 +40,9 @@ used above" and gives no details (p. 66).
 completes the argument for f at negative t. The closing remark (p. 66, quoted
 below) flags the analogous questions for sum phi(n)/t^n, sum sigma(n)/t^n and
 sum vartheta(n)/t^n, vartheta(n) the number of prime factors of n, as hard.
-The paper is the reference point for problem
-1049 (irrationality of sum 1/(t^n-1) = sum tau(n)/t^n for rational t > 1,
-still open beyond the integer case proved here), problem 1050 (sum 1/(2^n-3),
-a shifted variant later settled by Borwein), problem 257 (sum over an infinite
-set of 1/(2^n-1)), problem 258 (sum tau(n)/(a_1...a_n)) and problem 69 (sum
-omega(n)/2^n, one of the difficult analogs flagged at the end).
+The irrationality of sum 1/(t^n-1) = sum tau(n)/t^n for rational t > 1 is
+still open beyond the integer case proved here, and the shifted variant
+sum 1/(2^n-3) was later settled by Borwein.
 
 Closing remark, printed p. 66 (physical PDF p. 4), read on the page image:
 "The analogous problems about
@@ -57,9 +59,8 @@ factors of $n$, seem to present difficulties." The paper writes $\phi'$ for
 the sum of divisors and $\vartheta$ for the number of prime factors without
 saying whether repeated factors count; the restatement on p. 212 of
 [[erdos_1957_irrationality_certain_series/remark_p212|erdos_1957_irrationality_certain_series]]
-reads the third function as the number of distinct prime factors. For the
-base $t=2$ these are the questions of problems 249, 250 and 69; the paper
-proves nothing about them.
+reads the third function as the number of distinct prime factors. The paper
+proves nothing about the three series.
 
 Source: <https://users.renyi.hu/~p_erdos/1948-04.pdf>. No copyright or license
 line is printed on the file's four pages (pp. 63--66); the hosting archive's
@@ -68,11 +69,6 @@ reserved. All material on this site is for scientifics purposes only.",
 https://users.renyi.hu/~p_erdos/, read 2026-10-02); the publisher's page could
 not be read on 2026-10-02 (the journal's current site answered HTTP 403), and no
 Crossref record exists for the article, which has no DOI; the term is unstated.
-
-**Bears on.** [[../wiki/problems/irrationality/E0069/_index|#69]],
-[[../wiki/problems/irrationality/E0249/_index|#249]], [[../wiki/problems/irrationality/E0250/_index|#250]],
-[[../wiki/problems/irrationality/E0257/_index|#257]], [[../wiki/problems/irrationality/E0258/_index|#258]],
-[[../wiki/problems/irrationality/E1049/_index|#1049]], [[../wiki/problems/irrationality/E1050/_index|#1050]]
 
 **Results.**
 
@@ -90,3 +86,26 @@ Crossref record exists for the article, which has no DOI; the term is unstated.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: context for the $q$-series irrationality that the
+tower front's Tschakaloff leads need, not a consumed result.
+[[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601]] states
+L527 as the demand that the 2-adic seed of every parity word with DIV* and
+H1 have infinitely many nonzero binary digits.
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's
+tschakaloff_ramp_seed_irrationality lead]] collapses the seed of an AP-ramp
+word to one Tschakaloff value at the base $Q=(3/2)^{2a}$ and needs that value
+irrational in $\mathbb Q_2$, and
+[[../wiki/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|L601's
+qdiff_tschakaloff_transposition lead]] transposes Zudilin's approximants to
+the $2$-adic numbers for the pair $(3,2)$. Erdős's theorem is a $q$-series
+irrationality result of another kind: the Lambert series
+$\sum1/(t^n-1)=\sum\tau(n)/t^n$ at an integer $t$, proved through a
+Chinese-remainder construction of blocks of consecutive integers whose
+divisor-function values force the base-$t$ expansion to be neither finite
+nor eventually periodic. Its base is an integer, its series are real, and
+they are not Tschakaloff series, while the leads need a Tschakaloff value at
+a non-integer rational base at the $2$-adic place, so no statement transfers.
+No claim or lead cites it.

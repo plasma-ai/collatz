@@ -59,11 +59,3 @@ spike outside $E$ and gives a nonzero quasirelation supported on $E$.
 
 - Lemma 2.1 (p. 333): the characteristic function of a coset of a nonzero
   subgroup is a relation.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: a local
-  certificate that a set of roots of unity is not dissociated
-  (quasi-independent), used in this paper for the upper bounds on
-  $\Psi$ (display (7--2) and Lemma 7.2); it concerns
-  complex roots of unity only and settles nothing about the problem.

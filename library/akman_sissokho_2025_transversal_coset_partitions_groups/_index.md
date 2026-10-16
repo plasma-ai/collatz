@@ -1,16 +1,20 @@
 ---
 name: akman_sissokho_2025_transversal_coset_partitions_groups
-title: "Transversal coset partitions of groups"
+title: "Akman–Sissokho (2025): Transversal coset partitions of groups"
 desc: |
-  Proves the Herzog--Schönheim conjecture for partitions using at most seven
-  distinct subgroups and develops direct-product and parallelism constructions
-  that still repeat subgroup indices.
+  The Herzog–Schönheim conjecture for coset partitions by at most seven
+  distinct subgroups, the structure of transversal partitions by two subgroups
+  or three mutually commuting ones, and direct-product and parallelism
+  constructions that repeat an index. Context for the residue-class partitions
+  of Z behind class transpositions (Kourovka 21.74).
+tags: []
+sources: []
 license: unstated
 created: 2026-09-18T02:00:29Z
 updated: 2026-10-08T14:36:14Z
 ---
 
-# Transversal coset partitions of groups
+# Akman–Sissokho (2025): Transversal coset partitions of groups
 
 [[_index|..]]
 
@@ -121,13 +125,12 @@ coprime pair. Appendix A (pp. 20--21) prints the $r=3,4,5$ outputs, the
 lists with distinct denominators, and points to external code; that code was
 not read.
 
-Thus a counterexample to
-[[../wiki/problems/covering_systems/E0274/_index|Problem 274]] in the distinct-index
-formulation must contain at least eight cosets belonging to at least eight
-distinct subgroups. This is only a lower bound: the computation stopped at
-$r=7$, and the paper gives numerical distinct-index candidates with $r=13$
-and $r=15$ (the latter from its reference [20]) that survive its three
-elementary filters, without realizing either list as a group coset partition.
+Thus a counterexample to the Herzog--Schönheim conjecture must contain at
+least eight cosets belonging to at least eight distinct subgroups. This is
+only a lower bound: the computation stopped at $r=7$, and the paper gives
+numerical distinct-index candidates with $r=13$ and $r=15$ (the latter from
+its reference [20]) that survive its three elementary filters, without
+realizing either list as a group coset partition.
 
 **Theorem 7 (p. 3; construction in Section 6, pp. 13--16).** If $r\geq4$
 and the finite group $G=H_1\times\cdots\times H_r$ is a direct product of
@@ -160,8 +163,7 @@ preserving mutual commutativity of the distinct subgroups.
 
 This transfer is about finite subgroup indices, the paper's formulation of
 Herzog--Schönheim. For finite $G$, distinct subgroup indices are equivalent
-to distinct coset cardinalities. That distinction should remain explicit when
-reading the word "sizes" in Problem 274 for an infinite group.
+to distinct coset cardinalities.
 
 ## Direct-product and parallelism constructions
 
@@ -232,7 +234,8 @@ construction; and Example 33 (p. 19), the $S_4$ construction using its
 normal Klein four-group. The precursor pure partitions are Examples 13 and 14
 (p. 6), obtained from cosets of conjugates by Lemma 12.
 
-None of these explicit constructions answers Problem 274:
+None of these explicit constructions is a counterexample to the
+Herzog--Schönheim conjecture:
 
 - Example 24 has two cosets from each order-$2$ factor, and all four factors
   have index $8$.
@@ -282,16 +285,27 @@ replayed because its ancillary code was not read.
   (p. 4): finite and infinite groups realize the same index lists, with
   Lemmas 8 and 9.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]:
-Theorem 6 excludes a partition of any group into two to seven cosets of
-pairwise different indices, so a counterexample in that formulation has at
-least eight cells; Theorems 2 and 4 are its cases of two and three cells
-without the computer search, and Theorem 5 the four-cell case for mutually
-commuting subgroups one of which has index $2$. Corollary 10 shows that an index list is realized in some group
-exactly when it is realized in a finite group, and records that nilpotent
-groups satisfy the conjecture by Berger, Felzenbaum and Fraenkel. Theorem 7
-and the parallelism constructions all repeat an index, so none of them gives
-a partition of the kind the problem asks for.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: context for the residue-class partitions of
+$\mathbb Z$ behind class transpositions. A partition of $\mathbb Z$ into
+finitely many residue classes $r(m)$ is a coset partition by the subgroups
+$m\mathbb Z$, which mutually commute since $\mathbb Z$ is abelian; the class
+transpositions of [[kohl_2010_residue_class_simple_group/_index|Kohl (2010)]]
+interchange two disjoint residue classes, and
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka
+21.74]] (a) asks whether it is decidable that an element of CT(Z) permutes a
+nontrivial such partition. Read in $\mathbb Z$, Theorems 2 and 3 describe the
+partitions that use classes of exactly two, or exactly three, distinct
+moduli: the join of $m_1\mathbb Z$ and $m_2\mathbb Z$ is
+$\gcd(m_1,m_2)\mathbb Z$, so a partition into classes modulo $m_1$ and
+modulo $m_2$, both used, exists exactly when $\gcd(m_1,m_2)>1$, and it splits
+whole classes modulo the gcd; three moduli are split in the same way through
+the gcds of the pairs and of all three. The Herzog--Schönheim conjecture
+already holds for $\mathbb Z$, an abelian group, by Corollary 10's part 3.
+The paper's statements concern partitions of a group, not permutations of the
+classes, block systems, cycles or decidability. The source is context, not a
+consumed result. No lead consumes it.

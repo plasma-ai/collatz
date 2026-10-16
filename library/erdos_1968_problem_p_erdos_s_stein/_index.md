@@ -1,15 +1,20 @@
 ---
 name: erdos_1968_problem_p_erdos_s_stein
-title: On a problem of P. Erdős and S. Stein
+title: "Erdős–Szemerédi (1968): On a problem of P. Erdős and S. Stein"
 desc: |
-  The complete original density-zero proof, its quantitative lower
-  construction, and the distinct limitation of the pairwise-gcd method.
+  Proves that pairwise disjoint residue classes with distinct proper moduli
+  at most x number fewer than x/(log x)^c, so o(x), and constructs such
+  families of more than x/exp((log x)^(1/2+eps)) classes; combinatorial
+  context for the disjoint residue classes of class transpositions and the
+  residue-class partitions of CT(Z) (Kourovka 18.47 and 21.74).
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-05T05:52:35Z
 ---
 
-# On a problem of P. Erdős and S. Stein
+# Erdős–Szemerédi (1968): On a problem of P. Erdős and S. Stein
 
 [[_index|..]]
 
@@ -182,12 +187,6 @@ proved in this unit and are not inputs to Theorems 1–2.
 
 ## Relationships and historical scope
 
-The density-zero conjecture addressed here is historical progress on
-[[../wiki/problems/covering_systems/E0202/_index|Problem 202]]. The disjoint-system
-and reciprocal-sum constructions also bear on
-[[../wiki/problems/covering_systems/E1190/_index|Problem 1190]], without supplying
-that problem's later optimized tail estimate.
-
 Later sources use stronger mechanisms:
 [[crootiii_2003_non_intersecting_arithmetic_progressions/_index|Croot (2003)]],
 [[chen_2005_disjoint_arithmetic_progressions/_index|Chen (2005)]],
@@ -197,3 +196,21 @@ proof. The introductory covering-system discussion and the paper's
 speculation about stronger bounds describe the literature at the
 time. No present-day openness, optimality, novelty or formal-build
 claim is made by this source digest.
+
+## Bears on
+
+**Bears on.** Combinatorial context, not a consumed result. A class
+transposition interchanges two disjoint residue classes;
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+asks whether it is decidable that an element of CT(Z) permutes a nontrivial
+partition of Z into residue classes, has only finite cycles, or has none, and
+[[../wiki/problems/class_transposition_groups/kourovka_18_47_three_class_transpositions/_index|Kourovka 18.47]]
+asks whether three class transpositions generate a group with only finite
+orbits, or one transitive on the nonnegative integers in its support.
+[[erdos_1968_problem_p_erdos_s_stein/theorem_1|Theorem 1]] shows that, for
+all large $x$, pairwise disjoint residue classes with distinct proper moduli
+at most $x$ number fewer than $x/(\log x)^c$, so such a family uses a
+vanishing proportion of the moduli up to $x$, and a disjoint family with more
+members must repeat a modulus. The source says nothing about decidability, about the cycles or
+orbits of an element of CT(Z), or about families whose moduli repeat, as a
+residue-class partition may, and no claim or lead cites it.

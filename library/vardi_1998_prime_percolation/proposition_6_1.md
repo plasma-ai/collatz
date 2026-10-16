@@ -48,14 +48,12 @@ Propositions 6.1--6.3 are called clear.
 
 None.
 
-## Bears on
+## Remarks
 
-- [[../wiki/problems/number_theory/E0952/_index|#952]]: the finite check
-  behind the paper's deduction of
-  [[vardi_1998_prime_percolation/theorem_7_1|Theorem 7.1]] (no
-  unbounded walk of step $\sqrt2$, with $N=130$). All but finitely many
-  Gaussian primes are coprime to a given $N$, so finding no crossing path for
-  one $N$ and one step rules out a walk to infinity along the Gaussian primes
-  with that step; the paper notes (p. 284) that the $N$ needed should grow
-  doubly exponentially in the step, so the method is feasible only for very
-  small steps.
+The proposition is the finite check behind the paper's deduction of
+[[vardi_1998_prime_percolation/theorem_7_1|Theorem 7.1]] (no unbounded walk
+of step $\sqrt2$, with $N=130$). All but finitely many Gaussian primes are
+coprime to a given $N$, so finding no crossing path for one $N$ and one step
+rules out a walk to infinity along the Gaussian primes with that step; the
+paper notes (p. 284) that the $N$ needed should grow doubly exponentially in
+the step, so the method is feasible only for very small steps.

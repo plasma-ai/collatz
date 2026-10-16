@@ -42,8 +42,4 @@ named on the [[erdos_1946_distribution_function_additive_functions/_index|source
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0491/_index|Problem 491]]: the theorem gives $f(n)=c\log n$, the problem's conclusion with
-  error term 0, for additive $f$ that are nondecreasing, a hypothesis
-  different from the problem's bounded differences.
-- [[../wiki/problems/arithmetic_functions/E1122/_index|Problem 1122]]: the theorem is the problem's case in which the set
-  $\{n: f(n+1)<f(n)\}$ is empty.
+None directly.

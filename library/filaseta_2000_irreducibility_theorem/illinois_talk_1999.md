@@ -68,10 +68,9 @@ slide is an abbreviated presentation of the manuscript result, not a stronger
 version. In particular, the minus sign in $-f(x)g(x)$ occurs in both
 versions.
 
-Slide 3 also states the distinct odd-modulus covering question recorded as
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]]. Slide 12 gives the Capelli
-reduction that motivates the bivariate irreducibility target; it does not add
-a separate proof to the manuscript.
+Slide 3 also states the distinct odd-modulus covering question. Slide 12
+gives the Capelli reduction that motivates the bivariate irreducibility
+target; it does not add a separate proof to the manuscript.
 
 **Read scope.** Slides 1, 3--6 and 11--12 were read against their rendered
 pages. The comparison source was the 10-page article manuscript,
@@ -79,5 +78,3 @@ especially manuscript pp. 1--3. Official publication records establish the
 publication identity of the corresponding work, not the byte identity of the
 manuscript read; no publisher facsimile was acquired or identified. No
 proof in either version was independently checked or reconstructed.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0007/_index|Problem 7]].

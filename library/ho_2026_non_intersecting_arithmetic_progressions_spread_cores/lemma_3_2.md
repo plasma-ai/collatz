@@ -91,6 +91,3 @@ $x$.
 $1\le y<2$. Specifying integer $K,W$ makes the source's step
 $K-W\ge1$ valid. The underlying BFV counting proof remains at its
 canonical source.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]] and
-[[../wiki/problems/covering_systems/E1190/_index|Problem 1190]].

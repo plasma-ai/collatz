@@ -65,7 +65,6 @@ declarations of `Erdos728b.lean`.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0728/_index|Problem 728]]: the
-  examples the problem asks for, with $a,b\ge\varepsilon n$ and a gap
-  $a+b-n$ above $C_1\log n$; the theorem also bounds the gap above by
-  $C_2\log n$.
+- [[../wiki/theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]]:
+  context only, for the statistics of the Kummer carries in its ledger; the
+  source card states the tie.

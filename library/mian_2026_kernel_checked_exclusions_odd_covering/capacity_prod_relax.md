@@ -37,7 +37,3 @@ p. 6, §4.4, the named `capacity_prod_relax` input. The pinned
 Its nearby prose saying that dropping members lowers the product is
 reversed; the formal statement and the proof above increase it.
 This is a wording correction, not a new capacity theorem.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]].

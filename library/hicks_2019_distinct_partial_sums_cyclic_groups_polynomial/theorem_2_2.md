@@ -60,12 +60,11 @@ the coefficients.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0475/_index|Problem 475]]: the
-  paper deduces from this theorem the distinct-partial-sums conjecture
-  (Conjecture 1.2) for prime $n$ and $k\le10$ (Theorem 2.3, p. 6); the
-  implication of Archdeacon, Dinitz, Mattern and Stinson behind it, which
-  p. 2 states without sizes (their paper is not held), uses Alspach's
-  conjecture at size $k$ for a set of size $k$ with nonzero sum and at
-  size $k-1$ for one with zero sum, both covered here, so this theorem
-  gives Graham's statement for $t\le10$; superseded for the problem by
-  [[additive_combinatorics/costa_2020_new_results_about_conjecture_brian_alspach/proposition_4_2|Costa and Pellegrini's $t\le12$]].
+Context only: the polynomial method here is a possible technique for the
+subset-sum covering in
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|the corner window's p-adic depth wall]]
+and in the conductor sieve of
+[[../wiki/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573]],
+as the
+[[hicks_2019_distinct_partial_sums_cyclic_groups_polynomial/_index|source card]]
+explains.

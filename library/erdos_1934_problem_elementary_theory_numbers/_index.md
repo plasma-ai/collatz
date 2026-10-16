@@ -1,15 +1,20 @@
 ---
 name: erdos_1934_problem_elementary_theory_numbers
+title: "Erdős–Turán (1934): On a problem in the elementary theory of numbers"
 desc: |
   Proves elementarily that, for any k primes, every set of 3 times 2 to the
   power k-1 positive integers has a pairwise sum with a prime factor outside
-  those k primes.
+  those k primes, and that no two infinite sets have all cross sums so
+  composed. A combinatorial S-unit bound on the S-unit shelf, context for
+  the S-unit counting leads on L580's bounded-bank hops.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T14:44:24Z
 ---
 
-# erdos_1934_problem_elementary_theory_numbers
+# Erdős–Turán (1934): On a problem in the elementary theory of numbers
 
 [[_index|..]]
 
@@ -59,21 +64,9 @@ a_i + b_j cannot all be composed of only k primes if some b exceeds a_{k+1}^k,
 proved by assigning to each a_i a prime power exceeding a_{k+1} and showing
 distinct a_i get distinct primes. The paper also states the conjecture that
 the maximal n(k) satisfies n(k) = O(k^{1+eps}) for every eps > 0, which the
-authors could not prove. For problem 126 this is the primary source,
-supplying n(k) < 3 . 2^{k-1}, the pi(n) >> log n corollary, the two-set
-theorem, and the n(k) = O(k^{1+eps}) conjecture.
+authors could not prove.
 
 Source: <https://users.renyi.hu/~p_erdos/1934-03.pdf>.
-
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0126/_index|#126]]:
-[[erdos_1934_problem_elementary_theory_numbers/theorem_i|Theorem I]]
-(p. 609) gives, for a set of n >= 2 distinct positive integers whose product of
-pairwise sums has k distinct prime factors, n < 3 . 2^{k-1}, so k > log_2(2n/3)
-(the deduction is the result page's); this is the lower bound f(n) >> log n that
-the problem page attributes to the paper, and it does not decide whether
-f(n)/log n tends to infinity. The paper proves no upper bound for f(n). The
-[[erdos_1934_problem_elementary_theory_numbers/conjecture_p609|conjecture of p. 609]],
-n(k) = O(k^{1+eps}) for every eps > 0, is unproved in the paper.
 
 **Results.** Pages are those of the printed journal (pp. 608-611).
 
@@ -105,3 +98,29 @@ n(k) = O(k^{1+eps}) for every eps > 0, is unproved in the paper.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** S-unit context, not a consumed result.
+[[erdos_1934_problem_elementary_theory_numbers/theorem_i|Theorem I]] bounds a
+set of distinct positive integers whose pairwise sums are all composed of $k$
+given primes, that is, are all $S$-units for those primes and the archimedean
+place, by $n(k)\le3\cdot2^{k-1}-1$, a bound depending on $k$ only, and
+[[erdos_1934_problem_elementary_theory_numbers/theorem_iii|Theorem III]]
+excludes two infinite sets with all their cross sums so composed; both
+arguments are elementary, through $p$-adic valuations, with no appeal to an
+$S$-unit finiteness theorem. They sit on the
+[[diophantine_s_unit|S-unit shelf]] beside the
+[[adamczewski_2026_erdos126/_index|Adamczewski (2026) exposition]], whose
+bound for the same sets is polynomial in the number of primes, and
+[[erdos_stewart_tijdeman_1988_many_solutions/_index|Erdős–Stewart–Tijdeman (1988)]].
+The corpus's $S$-unit counting runs through
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/_index|L580's bounded-bank approaches]]:
+the [[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/smooth_support_exclusion/_index|smooth-support exclusion lead]]
+bounds how many hops of a divergent orbit have both endpoint mantissas smooth
+over a fixed prime set, through a four-term $S$-unit equation, and the
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/ess_uniform_count/_index|uniform-count lead]]
+counts bounded-bank anchor pairs through a coefficient-uniform $S$-unit count.
+The paper constrains the pairwise sums of a single set, not a chain of hop
+equations, so it offers a counting pattern for comparison and no input to
+either lead or to any claim.

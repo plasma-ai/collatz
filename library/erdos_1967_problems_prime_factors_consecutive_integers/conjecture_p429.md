@@ -47,11 +47,3 @@ $$
 \limsup_{n\to\infty}\Bigl(\max_{1\le m\le n}\bigl(\nu(m)+\nu(m+1)\bigr)
 -\max_{1\le m\le n}\nu(m)\Bigr)=\infty .
 $$
-
-## Bears on
-
-- [[../wiki/problems/primes/E0890/_index|Problem 890]]: the problem's second
-  question is this conjecture, with the sum written over $0\le i<k$; as $k$
-  ranges over all values the two indexings give the same family of
-  statements. The paper poses it and proves nothing towards it beyond the
-  case of a single term.

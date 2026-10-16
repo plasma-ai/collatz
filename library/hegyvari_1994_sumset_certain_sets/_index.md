@@ -1,15 +1,20 @@
 ---
 name: hegyvari_1994_sumset_certain_sets
+title: "Hegyvári (1994): On sumset of certain sets"
 desc: |
   Shows continuum many pairs make A_{alpha,beta} not even subcomplete, that
   for finite-dyadic alpha the normalized count g_alpha(m) of finite-dyadic
-  partners making it complete tends to 1, and describes gaps in P(A_alpha).
+  partners making it complete tends to 1, and describes gaps in P(A_alpha);
+  the floors [2^n alpha] follow alpha's binary digits, context for the
+  integer parts of x (3/2)^n in Mahler's 3/2 problem.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T14:30:02Z
 ---
 
-# hegyvari_1994_sumset_certain_sets
+# Hegyvári (1994): On sumset of certain sets
 
 [[_index|..]]
 
@@ -62,30 +67,15 @@ analyses the largest gap f_alpha(x) of P(A_alpha) in [1,x], proving limsup
 f_alpha(x)/log_2 x <= 1, that f_alpha(x)/log_2 x tends to 1/2 for almost all
 alpha (p. 116 prints lim f_alpha(x) = 1/2, a misprint; the proof on p. 121
 concludes the ratio form), and a Gaussian limit law lim mu(G(eta,x)) =
-Phi(eta) for the normalized gap of alpha in [A-1,A). These results are
-background for problem 354, which assumes alpha/beta irrational: the pairs of
+Phi(eta) for the normalized gap of alpha in [A-1,A). The pairs of
 Theorem 1 have rational ratio, since the proof (pp. 117--118) takes beta =
-2^n alpha with alpha >= 2, and so do the type-F pairs of Theorem 2, so
-neither theorem settles a case of the problem.
+2^n alpha with alpha >= 2, and so do the type-F pairs of Theorem 2.
 
 Read status: claims checked. The statements of Theorems A, 1, 2 and 3, Lemma
 1 and Definitions 1 to 3 were read clause by clause on the journal print; the
 proofs were read but not checked step by step.
 
 Source: <https://publi.math.unideb.hu/load_doi.php?pdoi=10_5486_PMD_1994_1404>.
-
-**Bears on.** [[../wiki/problems/additive_bases/E0354/_index|#354]]:
-the pairs that the proof of
-[[hegyvari_1994_sumset_certain_sets/theorem_1|Theorem 1]]
-(p. 116; proof pp. 117--118) builds, and the pairs of
-[[hegyvari_1994_sumset_certain_sets/lemma_1|Lemma 1]]
-(p. 117), have beta = 2^n alpha and alpha >= 2, and
-[[hegyvari_1994_sumset_certain_sets/theorem_2|Theorem 2]]
-(p. 116) concerns pairs of dyadic rationals; in every case alpha/beta is rational,
-outside the problem's hypothesis, so none of them decides a case of the
-problem. Theorem 1 shows that for such ratios the subset sums can contain no
-infinite arithmetic progression at all; Lemma 1 restates, without proof, the
-1989 incompleteness for beta = 2^n alpha that the problem page records.
 
 **Results.**
 
@@ -113,3 +103,24 @@ infinite arithmetic progression at all; Lemma 1 restates, without proof, the
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The proofs of Theorems 1 and 3
+run on the recursion a_{n+1} = 2a_n + epsilon_{n+1}(alpha) for
+a_n = [2^n alpha], which reads the integer parts of 2^n alpha off the binary
+digits of alpha, and in
+[[hegyvari_1994_sumset_certain_sets/theorem_3|Theorem 3]] the largest gap of
+P(A_alpha) in [1,a_n] has length
+epsilon_1(alpha) + ... + epsilon_n(alpha) + a_0 - 1 (Lemma 3.1, p. 120), so
+the digit frequency of alpha controls it.
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+concerns the fractional parts of x (3/2)^n, and
+[[mahler_1968_powers_three_halves/_index|Mahler (1968)]] pairs them with the
+integer parts through his recurrence (2), which holds only under
+confinement; there the multiplier is not an integer. The paper treats only
+doubling, under which the integer parts are exact shifts of the binary
+digits, and says nothing about x (3/2)^n;
+[[lagarias_2009_ternary_expansions_powers_2/_index|Lagarias (2009)]] reads
+doubling in base 3, where it is no longer a digit shift. No claim or lead
+cites the source.

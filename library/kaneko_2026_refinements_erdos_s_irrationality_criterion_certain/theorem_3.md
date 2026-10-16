@@ -67,14 +67,13 @@ Since $z_j\ge1$, its support count is not $o(x_j/z_j)$.
 Any coefficientwise splitting $a(n)+b(n)=\varphi(n)$ also fails:
 the union of the two supports must contain every positive integer.
 This is a failure of direct application, not a ban on other series with
-the same value. The
-[[../wiki/research/leads/totient_binary_series/analytic_sources|research account]]
-proves a fixed-dyadic-filter obstruction and gives a conditional signed
-multiplier to which this theorem would apply.
+the same value.
 
 The theorem and inherited condition were compared with the page images.
 The proof route and integer specialization were read. No independent
 review, native tier or complete source-proof reconstruction is claimed.
 
-**Bears on.** [[../wiki/problems/irrationality/E0249/_index|Problem 249]] as a
-conditional method; the target's irrationality remains unresolved.
+**Bears on.** [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's Tschakaloff ramp-seed lead]]:
+context only; an archimedean irrationality criterion for sparse series at an
+integer base, not a consumed result, as the
+[[kaneko_2026_refinements_erdos_s_irrationality_criterion_certain/_index|source record]] says.

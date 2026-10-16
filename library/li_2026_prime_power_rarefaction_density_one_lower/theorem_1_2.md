@@ -57,11 +57,7 @@ p. 6 was read through.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0400/_index|Problem 400]]: an
-  upper bound for $g_k(n)$ at every large $n$, so any constant $c_k$ the
-  problem asks for, in either of its two forms, is at most $(k-1)/\log2$.
-  With
-  [[li_2026_prime_power_rarefaction_density_one_lower/theorem_1_1|Theorem 1.1]]
-  it gives the bracket of
-  [[li_2026_prime_power_rarefaction_density_one_lower/corollary_1_3|Corollary 1.3]];
-  it does not decide whether such a constant exists.
+- [[../wiki/theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]]:
+  context only, a Kummer count of binary carries like that of its ledger,
+  as the
+  [[li_2026_prime_power_rarefaction_density_one_lower/_index|source card]] says.

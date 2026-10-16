@@ -1,16 +1,20 @@
 ---
 name: garonzi_margolis_2025_herzog_schonheim_conjecture_simple_symmetric_groups
-title: "The Herzog-Schönheim conjecture for simple and symmetric groups"
+title: "Garonzi–Margolis (2025): The Herzog-Schönheim conjecture for simple and symmetric groups"
 desc: |
-  Proves the Herzog-Schönheim conjecture for simple and symmetric groups via
-  reciprocal sums of distinct subgroup indices, with asymptotics and limits of
-  the method.
+  Proves the Herzog-Schönheim conjecture for simple and symmetric groups: a
+  partition into finitely many, at least two, cosets of proper subgroups
+  repeats an index, the finite case through reciprocal sums of distinct
+  subgroup indices; context for the residue-class partitions of Z that
+  class transposition groups act on.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T02:00:29Z
 updated: 2026-10-08T17:04:21Z
 ---
 
-# The Herzog-Schönheim conjecture for simple and symmetric groups
+# Garonzi–Margolis (2025): The Herzog-Schönheim conjecture for simple and symmetric groups
 
 [[_index|..]]
 
@@ -73,8 +77,7 @@ $\sum_i1/[G:H_i]=1$. If all indices $[G:H_i]$ were distinct, these reciprocals
 would all occur among the summands of $\mathcal J(G)$. Because each $H_i$ is
 proper, none has index $1$, while $1/[G:G]=1$ is an additional summand. Hence
 $\mathcal J(G)\geq2$, contrary to the hypothesis. For finite groups, distinct
-coset sizes and distinct subgroup indices are equivalent, so this is directly
-the obstruction relevant to Problem 274.
+coset sizes and distinct subgroup indices are equivalent.
 
 **[[garonzi_margolis_2025_herzog_schonheim_conjecture_simple_symmetric_groups/proposition_3_2|Proposition 3.2]] (Section 3, "Symmetric and alternating groups", p. 7).** For every
 integer $n\geq3$,
@@ -158,7 +161,7 @@ partition or disprove Herzog--Schönheim. It shows only that the sufficient
 criterion $\mathcal J(G)<2$ eventually becomes unavailable, so products expose
 a limit of the proof method rather than a limit of the conjecture.
 
-## Consequence for the $A_5$ refinement
+## Consequence for $A_5$
 
 The proof of Corollary 2.5 (Section 2, p. 5, immediately after Lemma 2.4) records the
 exact value
@@ -168,12 +171,7 @@ $$
 $$
 
 Accordingly, $A_5$ itself cannot host an exact coset partition with pairwise
-distinct indices. In particular, refining a repeated-index partition inside
-$A_5$ cannot produce the distinct-size exact partition sought in
-[[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: whatever the route to the final
-cosets, Lemma 2.1(1) rules out the resulting partition. Passing to larger direct
-products changes the arithmetic enough that the $\mathcal J<2$ certificate may
-fail, but Remark 5.1 supplies no partition there either.
+distinct indices.
 
 ## Reading status
 
@@ -197,18 +195,27 @@ cited computer calculations have not been independently verified here.
 - [[garonzi_margolis_2025_herzog_schonheim_conjecture_simple_symmetric_groups/remark_5_1|Remark 5.1]] (p. 19): $\mathcal J$ is unbounded on some
   almost simple groups and some products of nonabelian simple groups.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]:
-Theorems 1.2 and 1.3 prove the Herzog--Schönheim conjecture for symmetric
-groups and for simple groups, finite or infinite. For the finite groups in
-those two classes this answers the problem's question in the negative: no
-finite symmetric or finite simple group is exactly covered by two or more
-cosets of pairwise different sizes. The infinite case concerns indices: no
-infinite symmetric or infinite simple group is partitioned into finitely
-many, at least two, cosets of proper subgroups with pairwise different
-indices. Lemma 2.1(1) is the criterion the finite case rests on, and
-Proposition 3.2 is its estimate for symmetric and alternating groups.
-Theorem 1.4 and Remark 5.1 bear only on the reach of the method. None of
-these results settles the problem for arbitrary groups.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. Part (a) of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+asks whether it is decidable that a given element of CT(Z) permutes a
+nontrivial partition of $\mathbb Z$ into residue classes. A residue class
+$r(m)=r+m\mathbb Z$ is a coset of the subgroup $m\mathbb Z$, of index $m$,
+so a partition of $\mathbb Z$ into finitely many residue classes is a coset
+partition, and the Herzog–Schönheim conjecture asserts, for every group, that
+such a partition into at least two cosets of proper subgroups repeats an
+index. The paper proves it for symmetric and simple groups, the finite case
+through the criterion $\mathcal J(G)<2$ of
+[[garonzi_margolis_2025_herzog_schonheim_conjecture_simple_symmetric_groups/lemma_2_1|Lemma 2.1]].
+$\mathbb Z$ is neither, so no result here concerns partitions of
+$\mathbb Z$, and the problem asks which partitions an element preserves, not
+whether a partition repeats a modulus. CT(Z) is itself simple by
+[[kohl_2010_residue_class_simple_group/_index|Kohl (2010)]], so the infinite
+case of
+[[garonzi_margolis_2025_herzog_schonheim_conjecture_simple_symmetric_groups/theorem_1_3|Theorem 1.3]]
+applies to it, but there it says only that an infinite simple group has no
+proper subgroup of finite index. No claim or lead cites the source.

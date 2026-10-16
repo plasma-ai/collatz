@@ -65,5 +65,3 @@ $p\ge2$, and the product contains finitely many primes.
 display on p. 368 are $\le$; they must be $\ge$, as proved above.
 This corrects the displayed calculation, not the intended conclusion,
 and is not attributed to an author-issued erratum.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

@@ -70,10 +70,6 @@ Kummer's theorem (Section 3, p. 637).
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0376/_index|Problem 376]]: the
-  problem asks whether infinitely many $n$ have $\binom{2n}{n}$ coprime to
-  $105$. Lemma 1 bounds, for each of $p=3,5,7$ separately, how many
-  $n\le x$ escape divisibility by $p$; it gives no lower bound and says
-  nothing about the three primes jointly. The independence heuristic built
-  on it predicts infinitely many such $n$ but is not a proof, and
-  the paper does not settle the problem.
+- [[../wiki/theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]]:
+  context and a possible technique for its Kummer carry ledger and
+  digit-restricted counts, not a consumed result, as the source card says.

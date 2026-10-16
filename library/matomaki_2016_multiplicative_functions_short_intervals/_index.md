@@ -1,14 +1,20 @@
 ---
 name: matomaki_2016_multiplicative_functions_short_intervals
+title: "Matomäki–Radziwiłł (2016): Multiplicative functions in short intervals"
 desc: |
   Shows that the short-interval average of a bounded multiplicative function
   matches its long average in almost all intervals of any growing length.
+  A technique at two removes for Collatz orbit words: Tao's Erdős
+  discrepancy proof rests on a correlation estimate whose proof uses these
+  short-interval mean values.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T17:47:53Z
 ---
 
-# matomaki_2016_multiplicative_functions_short_intervals
+# Matomäki–Radziwiłł (2016): Multiplicative functions in short intervals
 
 [[_index|..]]
 
@@ -79,18 +85,8 @@ multiplicative functions with a positive proportion of sign changes (Corollary
 multiplicative f, in all square-root-length intervals (Corollaries 4 and 5),
 and the asymptotic count rho(u) psi(x) of x^{1/u}-smooth integers in almost all
 intervals [x, x+psi(x)] (Corollary 6).
-For problem 1201 Theorem 1 is the uniform almost-all-short-interval estimate
-that Chojecki's note applies, in a half-open form, to the indicator of the
-smooth integers to deduce the lower-density form of the problem.
 
 Source: <https://doi.org/10.4007/annals.2016.183.3.6>.
-
-**Bears on.** [[../wiki/problems/primes/E1201/_index|#1201]]: the paper does
-not mention the problem. Chojecki's note
-([[chojecki_2026_note_erdos_problem_1201/_index|its card]]) applies a
-half-open form of [[matomaki_2016_multiplicative_functions_short_intervals/theorem_1|Theorem 1]] to the indicator of the
-integers with no prime factor above X^β, β = 1-ε/2, and deduces the problem's
-statement with lower density in place of density.
 
 **Results.** Labels and pages are those of the Annals print named above.
 Read depth: claims checked for each page below; no proof was checked
@@ -136,3 +132,21 @@ page here.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A technique at two removes, not a consumed result.
+[[tao_2016_erdos_discrepancy/_index|Tao's Erdős discrepancy theorem]], which
+the library reads for Collatz parity words, is proved through Tao's
+logarithmically averaged Elliott estimate (its Theorem 1.10, quoted from his
+*The logarithmically averaged Chowla and Elliott conjectures for two-point
+correlations*), and the revision of Tao's paper that the library holds says
+on p. 5 that the proof of that estimate relies on, among other tools, this
+paper's results on mean values of multiplicative functions in short intervals.
+The same Chowla-Elliott paper supplies the entropy decrement argument that
+[[../wiki/research/g2_divergence/div/corset_pivot_enemy_form_l534/leads/tao_entropy_decrement/_index|the entropy-decrement lead]]
+takes as the design for a cross-scale mechanism. Every result here concerns
+bounded multiplicative functions, and a Collatz parity word is not one, so
+nothing here applies to an orbit directly; Tao's theorem itself gives
+unbounded sums along some homogeneous progressions of time indices, not a
+drift sign. No claim or lead cites the source.

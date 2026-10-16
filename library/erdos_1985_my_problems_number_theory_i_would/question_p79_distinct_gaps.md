@@ -52,10 +52,3 @@ attribution to Brun's method.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/primes/E0852/_index|Problem 852]]: the problem's $h(x)$
-  is the one defined here, and its two displayed questions,
-  $h(x)>(\log x)^c$ for some $c>0$ and $h(x)=o(\log x)$, are the expectation
-  on p. 79 and the guess (12). The paper proves neither.

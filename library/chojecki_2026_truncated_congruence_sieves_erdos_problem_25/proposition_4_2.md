@@ -61,11 +61,3 @@ $n\le X$ in $E_i$ as $t\le(X-a_i)/n_i$ in $S_i$ gives $e_i=d_i/n_i$.
 ## Dependencies
 
 [[chojecki_2026_truncated_congruence_sieves_erdos_problem_25/proposition_4_1|Proposition 4.1]].
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]]: turns the
-  harmonic mass of each first-kill set into a harmonic sum over the finite
-  sieve $S_i$, the quantity that the paper's
-  [[chojecki_2026_truncated_congruence_sieves_erdos_problem_25/conjecture_5_1|Conjecture 5.1]] is about; on its own it decides
-  nothing about the density of $A$.

@@ -64,9 +64,8 @@ Proposition 2 (p. 4); otherwise self-contained.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0482/_index|Problem 482]]: for every
-  positive real $w$ (hence for every $\sqrt m$ and every positive algebraic
-  number) and every integer base $g\ge2$, the base-$g$ digits of $w$ are the
-  differences $u_{2n+1}-gu_{2n-1}$ of a recurrence of the Graham--Pollak shape
-  with multipliers $a$ and $g/a$, the problem's own recurrence being binary;
-  the theorem gives one family of such recurrences, not a classification.
+Context only, as a digit-encoding integer-part recurrence beside
+[[mahler_1968_powers_three_halves/_index|Mahler's integer/fractional-part recurrence]];
+the
+[[stoll_2005_families_nonlinear_recurrences_related_digits/_index|source digest]]
+states the tie.

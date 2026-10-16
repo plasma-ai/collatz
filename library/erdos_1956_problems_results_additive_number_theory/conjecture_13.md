@@ -71,11 +71,3 @@ Colloque sur la Théorie des Nombres, Bruxelles, 1955, pp. 127--137,
 George Thone, Liège; Masson and Cie, Paris, 1956; the edition read is
 named on the
 [[erdos_1956_problems_results_additive_number_theory/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0035/_index|Problem 35]]:
-  conjecture (13) is the problem's inequality, for $B$ a basis of order
-  $k$ in the paper's sense (every integer a sum of at most $k$ terms) and
-  $d_s(A)=\alpha$; the paper reports only Erdős's earlier bound (12), with
-  $2k$ in place of $k$.

@@ -1,14 +1,20 @@
 ---
 name: velammal_1995_is_binomial_coefficient_squarefree
+title: "Velammal (1995): Is the binomial coefficient (2n choose n) squarefree?"
 desc: |
-  Proves the Erdos conjecture that the central binomial coefficient is never
-  squarefree for every n greater than four.
+  Proves that binom(2n, n) is not squarefree for any n > 4: analytically for
+  n >= 2^8000, and below that by a base-P digit criterion with a computer
+  check of the base-P digits of 2^j for primes P < 100. Context for the
+  digits of powers of 2 in base 3 and other bases, beside Lagarias (2009)
+  and Stewart (1980).
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T18:17:13Z
 ---
 
-# velammal_1995_is_binomial_coefficient_squarefree
+# Velammal (1995): Is the binomial coefficient (2n choose n) squarefree?
 
 [[_index|..]]
 
@@ -61,14 +67,6 @@ independently of each other.
 
 Source: <https://hrj.episciences.org/132>.
 
-**Bears on.** [[../wiki/problems/factorials_binomials/E0175/_index|#175]]:
-the [[velammal_1995_is_binomial_coefficient_squarefree/main_theorem|main theorem]] (abstract, p. 23; proof completed
-p. 43) is the problem's statement, that $\binom{2n}{n}$ is not
-squarefree for any $n\ge5$, proved for every such $n$; the
-[[velammal_1995_is_binomial_coefficient_squarefree/theorem_p24|Theorem]] (p. 24) proves it for $n\ge2^{8000}$ and
-[[velammal_1995_is_binomial_coefficient_squarefree/theorem_2|Theorem 2]] (p. 43), with the computation reported after
-it, is the paper's means for the range $4<n<2^{8000}$.
-
 **Results.**
 
 - [[velammal_1995_is_binomial_coefficient_squarefree/main_theorem|Main theorem]] (abstract, p. 23; proof completed
@@ -80,3 +78,23 @@ it, is the paper's means for the range $4<n<2^{8000}$.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. For $4<n<2^{8000}$ the paper's
+$P=2$ step leaves only $n=2^j$, and that case is settled by the base-$P$
+digits of powers of $2$:
+[[velammal_1995_is_binomial_coefficient_squarefree/theorem_2|Theorem 2]]
+asks for two base-$P$ digits of $2^j$ at least $(P+1)/2$, which for $P=3$
+means two ternary digits equal to $2$, and the paper reports a computer check
+finding such a prime $P<100$ for every $j$ with $2<j\le8000$ except $j=4$.
+The ternary digits of powers of $2$ are the subject of
+[[lagarias_2009_ternary_expansions_powers_2/_index|Lagarias (2009)]], which
+bounds how often doubling omits the ternary digit $2$, and digits of one
+integer in two multiplicatively independent bases are the subject of
+[[stewart_1980_two_bases/_index|Stewart (1980)]], the published anchor of
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine/_index|L419's stewart_two_base_engine lead]].
+The paper's check is a finite computation over $j\le8000$, not rerun here;
+it makes no asymptotic statement about the digits of $2^j$ in any base, and it
+bounds neither the frequency of digit omission nor the number of nonzero
+digits in two bases. No lead or claim consumes the source.

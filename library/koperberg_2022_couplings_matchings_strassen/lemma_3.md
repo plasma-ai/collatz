@@ -79,7 +79,3 @@ Strassen's theorem, arXiv:2202.02092, version 1 (4 February 2022); published
 in Statistics & Probability Letters 209 (2024), article 110089,
 doi:10.1016/j.spl.2024.110089. The edition read is named on the
 [[koperberg_2022_couplings_matchings_strassen/_index|source card]].
-
-## Bears on
-
-None. The paper names no Erdős problem, and no problem page cites it.

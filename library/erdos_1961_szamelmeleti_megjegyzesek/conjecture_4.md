@@ -4,7 +4,7 @@ title: "Conjecture (4): the sum over primes p < x of the least k-th power nonres
 desc: |
   Erdős's conjecture that the least k-th power nonresidue n_k(p), summed
   over the primes p < x, is (1 + o(1)) c_k x / log x, with the sufficient
-  condition he could not establish for k > 2; the question of Problem 980.
+  condition he could not establish for k > 2.
 created: 2026-10-08T14:30:02Z
 updated: 2026-10-08T14:30:02Z
 ---
@@ -61,8 +61,7 @@ equation (3).
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0980/_index|Problem 980]]: (4) is
-  the problem's question, posed here for the least $k$-th power nonresidue
-  with no convention for the primes that have none; the problem page cites
-  it at p. 11 and records how it reads the sum. This paper proves only the
-  case $k=2$.
+- [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/stabilization_index_import/_index|L568's power-residue membership lead]]:
+  context only, as the
+  [[erdos_1961_szamelmeleti_megjegyzesek/_index|source card]] explains; not
+  consumed.

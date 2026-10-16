@@ -69,10 +69,3 @@ points.
 elliptic analogue, J. Number Theory 64 (1997), 276--290,
 DOI 10.1006/jnth.1997.2114; see the
 [[corralesrodriganez_1997_support_problem_elliptic_analogue/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/diophantine_problems/E1214/_index|Problem 1214]]: the
-  paper presents Theorem 2 as the elliptic analogue of Theorem 1, the result
-  it uses to answer the problem; Theorem 2 itself concerns points on elliptic
-  curves and does not bear on the problem's integers directly.

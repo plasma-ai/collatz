@@ -56,9 +56,3 @@ represent the previous integer.
 ## Dependencies
 
 None beyond the definitions.
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0349/_index|Problem 349]]: the tool behind [[doorn_2026_completeness_exponentially_increasing_sequences/corollary_1|Corollary 1]], through which
-  the paper proves non-completeness for $\alpha\ge\varphi$; on its own the
-  lemma gives no completeness verdict for any pair.

@@ -46,9 +46,3 @@ $n\ge1$, and the paper's Lemma 3 concludes (p. 6).
 ## Dependencies
 
 [[doorn_2026_completeness_exponentially_increasing_sequences/lemma_4|Lemma 4]], Lemma 3 of the paper, and Graham (1964) for $t<1$.
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0349/_index|Problem 349]]: every pair with $1<\alpha<\tfrac32$ and $t<2/\alpha$ gives a
-  complete sequence; the pairs with $t\ge2/\alpha$ are left open by this
-  result.

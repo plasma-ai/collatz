@@ -1,14 +1,19 @@
 ---
 name: heule_2024_happy_ending_empty_hexagon_30_points
+title: "Heule and Scheucher (2024): Happy Ending: An Empty Hexagon in Every Set of 30 Points"
 desc: |
-  Proves by SAT solving that every set of 30 points in general position in the
-  plane contains an empty hexagon, so h(6) = 30.
+  Heule-Scheucher (2024): every set of 30 points in general position in the
+  plane contains an empty hexagon, so h(6) = 30, by a compact SAT encoding,
+  symmetry breaking, a partitioned parallel search and clausal proof checking.
+  A technique reference for SAT-based Collatz work and certified computation.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# heule_2024_happy_ending_empty_hexagon_30_points
+# Heule and Scheucher (2024): Happy Ending: An Empty Hexagon in Every Set of 30 Points
 
 [[_index|..]]
 
@@ -37,14 +42,9 @@ counterclockwise systems, so for 6-holes the combinatorial abstraction gives the
 same bounds as the geometric one. This closes the gap between Gerken's upper
 bound h(6) <= g(9) <= 1717 (every convex 9-gon yields a 6-hole, and 1717 is Tóth
 and Valtr's bound on the number of points forcing a convex 9-gon; Nicolás proved
-independently that h(6) is finite) and Overmars's lower bound h(6) >= 30. In the
-notation of Problem 216, whose g(k) is the paper's h(k), it determines g(6) =
-30; the problem's negative answer, that g(k) does not exist for k >= 7, is
-Horton's.
+independently that h(6) is finite) and Overmars's lower bound h(6) >= 30.
 
 Source: <https://arxiv.org/abs/2403.00737v1>.
-
-**Bears on.** [[../wiki/problems/discrete_geometry/E0216/_index|#216]]
 
 **Results.**
 
@@ -55,3 +55,23 @@ Source: <https://arxiv.org/abs/2403.00737v1>.
 - SAT encoding: A compact encoding of k-gon and k-hole problems using O(n^4)
   clauses, with a search-space partitioning giving linear-time parallel
   speedups, and clausal proofs checking most of the results.
+
+## Bears on
+
+**Bears on.** Context only, as a technique reference for SAT-based Collatz
+work. The paper shows how a SAT computation of this size is made feasible and
+trustworthy: a compact encoding, symmetry breaking, a partition of the search
+space into many cubes solved in parallel, and clausal proof checking for most
+of the results, with a validation method that checks the proof while the
+problem is being solved. The corpus's SAT route is the program, with Heule
+among its authors, carded at
+[[yolcu_aaronson_heule_2021_automated_collatz/_index|Yolcu, Aaronson and Heule (2021)]],
+which searches by SAT for termination certificates of a rewriting system
+encoding the Collatz map;
+[[../wiki/research/models_computation/trajectory_forcing_kill_l41/leads/yah_encoding_boundary/_index|the encoding-boundary lead on L41]]
+asks whether L41's kills cover that search space, and
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/_index|the termination-certificate route on L568]]
+holds a SAT gate at its stage (c), still waiting on an encoding lemma. The
+paper's methods are a reference for running and certifying such a gate at
+scale. It proves nothing about Collatz maps, rewriting systems or
+termination; no lead or claim consumes it, and no verdict changes.

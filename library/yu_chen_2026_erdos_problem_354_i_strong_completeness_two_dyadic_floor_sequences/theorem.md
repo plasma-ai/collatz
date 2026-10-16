@@ -5,7 +5,7 @@ desc: |
   For positive reals with irrational ratio and every finite set F, all
   sufficiently large integers are sums of distinct nonzero floors of the two
   doubling-multiple sequences outside F; an unreviewed manuscript claim with
-  its own Lean formalization, implying the first question of Problem 354.
+  its own Lean formalization, implying the indexed form of the statement.
 created: 2026-09-28T03:20:00Z
 updated: 2026-10-07T20:33:22Z
 ---
@@ -47,7 +47,7 @@ sum of distinct values of the set is an indexed sum after choosing one
 index per value, and zero terms change no sum. The paper's scope
 statement (pp. 1--2): base exactly $2$ and the irrational-ratio case; the
 rational-ratio cases of Hegyvári's conjecture and the variable-base
-second question are different statements.
+question are different statements.
 
 ## Proof pointer
 
@@ -60,12 +60,7 @@ sparse rational-approximation windows, a compactness bound on ratios of
 sparse binary sums and a counting contradiction. Section 12 (p. 15) maps
 the steps to the repository's Lean declarations; the repository reports
 (its own account) 381 theorems audited under Lean 4.27.0 with axioms
-inside `propext`, `Classical.choice`, `Quot.sound`. Not read here. The
-argument is written out section by section, as an author-recorded
-reconstruction that is not a review, on
-[[../wiki/research/erdos_354/yu_chen_theorem_reconstruction|the theorem's reconstruction page]]
-and the pages it links in the Problem 354 research folder; the Appendix
-A certificate is rechecked by that folder's evidence.
+inside `propext`, `Classical.choice`, `Quot.sound`. Not read here.
 
 ## Dependencies
 
@@ -75,9 +70,6 @@ computation per the paper (p. 15). Nothing checked here.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0354/_index|Problem 354]]: an outstanding claim for
-  the first question, stronger than it (strong completeness of the value
-  set implies the indexed statement); it changes no status, the first
-  question having a Conjectures.io-accepted Lean answer (record `815c1d5f`, 11
-  September 2026) that precedes this manuscript, and this claim having no
-  acceptance evidence on 2026-09-28.
+- [[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]:
+  context at one remove, as the source card explains; nothing here is
+  consumed.

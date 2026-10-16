@@ -66,11 +66,3 @@ problem, arXiv:2208.12182v2 (2 January 2023); journal version Int. J. Number
 Theory 19 (2023), no. 8, 1783--1800, doi:10.1142/S1793042123500860. Pages
 are those of the arXiv v2 print; the edition read is named on the
 [[steinerberger_2022_remarks_erdos_distinct_subset_sums_problem/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0001/_index|Problem 1]]: with
-  Theorem 1 it gives every $n$-element set of positive integers with
-  distinct subset sums a largest element at least
-  $(1+o(1))2^n/\sqrt{\pi n}$, a bound of order $2^n/\sqrt n$, short of the
-  order $2^n$ in the problem's statement.

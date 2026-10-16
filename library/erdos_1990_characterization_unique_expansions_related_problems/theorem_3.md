@@ -48,11 +48,13 @@ None outside the paper.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E1096/_index|Problem 1096]]: the proof of
-  [[erdos_1990_characterization_unique_expansions_related_problems/theorem_4|Theorem 4]]
-  d) (p. 389) uses that $1$ has $2^{\aleph_0}$ expansions in the base $q$
-  with $q^3=q^2+1$, which lies below $A$, giving it infinite expansions of
-  $1$ besides its finite one; the print justifies this only by "(because
-  $q<A$)", which is the case $x=1$ of this theorem and the result recalled
-  from [5] on p. 385, and does not name Theorem 3. The theorem itself says
-  nothing about the gaps of the problem's sequence.
+Context only, through the source card's tie to
+[[akiyama_frougny_sakarovitch_2008/_index|Akiyama–Frougny–Sakarovitch (2008)]].
+The proof of
+[[erdos_1990_characterization_unique_expansions_related_problems/theorem_4|Theorem 4]]
+d) (p. 389) uses that $1$ has $2^{\aleph_0}$ expansions in the base $q$ with
+$q^3=q^2+1$, which lies below $A$, giving it infinite expansions of $1$
+besides its finite one; the print justifies this only by "(because $q<A$)",
+which is the case $x=1$ of this theorem and the result recalled from [5] on
+p. 385, and does not name Theorem 3. The theorem itself says nothing about the
+gaps $y_{n+1}-y_n$ of Theorem 4.

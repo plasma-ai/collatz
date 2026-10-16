@@ -72,9 +72,7 @@ is named on the
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0016/_index|Problem 16]]: the theorem
-  supplies an infinite arithmetic progression inside the set of odd
-  integers not of the form $2^k+p$, the progression part of the
-  decomposition the problem asks about; it says nothing about whether the
-  rest of that set has density $0$. The problem's claim page records the
-  later work on the question.
+Context for
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity/_index|L526's auxiliary-modulus vacuity obstruction]],
+as the [[erdos_1950_integers_form_related_problems/_index|source card]]
+explains; not consumed.

@@ -54,4 +54,7 @@ factors, and an angle with $0<A<B$, and change signs and take $\gamma<1$ as for
 
 ## Bears on
 
-No Erdős problem in the corpus.
+Context only for the many-solutions shape constraints of the
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|est_uniform_count_check lead]];
+the [[mahler_1935_lattice_points_curves_genus_1/_index|source card]] states
+the tie.

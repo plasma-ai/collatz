@@ -63,4 +63,5 @@ through Corollary 6.1 (p. 13).
 
 ## Bears on
 
-No Erdős problem page cites this result.
+A possible technique for the affine branch maps of Collatz-type systems, as
+the [[moreira_2017_monochromatic_sums_products/_index|source card]] states.

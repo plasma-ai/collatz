@@ -89,14 +89,3 @@ holds.
 
 [[filaseta_2000_irreducibility_theorem/theorem_2|Theorem 2]]
 of the same paper; Capelli's theorem.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: the paper
-  recalls (p. 1) Schinzel's result that a polynomial $f\in\mathbb Z[x]$ with
-  $f(1)\ne-1$ and $f(x)x^n+1$ reducible for every positive integer $n$ would
-  force an odd covering of the integers, and says its approach gives
-  factorization information on $f(x)x^n+1$ sufficient to carry out that
-  connection (p. 2). The case $g=1$ of the Corollary supplies that
-  information with an explicit range of $n$. Neither the paper nor this page
-  constructs a covering or decides whether an odd covering exists.

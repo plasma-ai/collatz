@@ -49,11 +49,3 @@ Conjectures 2 and 3 are Tenenbaum's (p. 375).
 No separate proof is printed; the corollary is stated directly after
 [[ford_2008_distribution_integers_divisor_given_interval/theorem_4|Theorem 4]] and
 [[ford_2008_distribution_integers_divisor_given_interval/theorem_5|Theorem 5]].
-
-## Bears on
-
-- [[../wiki/problems/divisors/E0446/_index|Problem 446]]: with $r=1$ and
-  $\lambda=2$, $\varepsilon_1(y,2y)\gg\varepsilon(y,2y)$, so Erdős's
-  expectation $\delta_1(n)=o(\delta(n))$ fails. The paper's intervals are
-  $(y,2y]$ where the problem writes $(n,2n)$; the integers divisible by $2n$
-  have density $1/(2n)$, which does not affect the comparison.

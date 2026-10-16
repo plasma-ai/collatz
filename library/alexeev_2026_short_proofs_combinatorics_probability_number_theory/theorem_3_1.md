@@ -77,11 +77,9 @@ $r$ gives $|S_L(k)|\ll2^{b/2}\sqrt b\ll\sqrt{k\log(2k)}$, uniformly in $L$.
 
 ## Bears on
 
-- [[../wiki/problems/discrepancy/E0987/_index|Problem 987]]: the problem's
-  $A_k$ is the limsup quantity $\widetilde A_k$ above, and its second
-  question asks whether $A_k=o(k)$ is possible. The theorem's sequence has
-  $\widetilde A_k\le A_k\ll\sqrt{k\log(2k)}=o(k)$; the paper states that it
-  answers this question (p. 8). The sequence lies in $\mathbb R/\mathbb Z$.
-  The theorem does not address the first question; on it the paper recalls
-  Erdős's observation that $\widetilde A_k$ always diverges and Clunie's
-  lower bound (p. 8).
+- [[../wiki/research/wall/strips/twin_strip_finiteness_l321/doors/missing_floor/_index|L321's missing-floor door]]:
+  context only; exponential-sum bounds of this kind give discrepancy upper
+  bounds through the Erdős–Turán inequality, the side the door records as the
+  wrong one for its floor, as the
+  [[alexeev_2026_short_proofs_combinatorics_probability_number_theory/_index|source card]]
+  explains.

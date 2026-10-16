@@ -111,14 +111,17 @@ multiplicative energy by the sumset, Adv. Math. 222 (2009), 402-408, §2.3.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]: the
-  problem asks whether $\max(|A+A|,|AA|)\gg_\epsilon|A|^{2-\epsilon}$ for
-  finite sets of integers. By (1.1) on p. 2, $|S+S|\ge|S|^4/E_+(S)$, and its
-  multiplicative analogue, a decomposition with
-  $\max\{E_+(B),E_\times(C)\}\ll|A|^{2+\varepsilon}$ would give the bound
-  asked for; the paper says so on pp. 2-3. Applied to whichever of $B,C$ has
-  at least $|A|/2$ elements, Theorem 1.1 itself gives only
-  $\max\{|A+A|,|A\cdot A|\}\gg|A|^{1+2/33}(\log|A|)^{-31/33}$ (an observation
-  of this page), weaker than Solymosi's bound
-  $|A|^{4/3}/(2\lceil\log|A|\rceil^{1/3})$ that the paper quotes on p. 1. It
-  does not settle the problem.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/_index|L526's order-carrier omission route]]:
+  context only, as the
+  [[balog_wooley_2015_low_energy_decomposition_theorem/_index|source card]]
+  says.
+
+The Erdős-Szemerédi conjecture asks whether
+$\max(|A+A|,|AA|)\gg_\epsilon|A|^{2-\epsilon}$ for finite sets of integers.
+By (1.1) on p. 2, $|S+S|\ge|S|^4/E_+(S)$, and its multiplicative analogue, a
+decomposition with $\max\{E_+(B),E_\times(C)\}\ll|A|^{2+\varepsilon}$ would
+give that bound; the paper says so on pp. 2-3. Applied to whichever of $B,C$
+has at least $|A|/2$ elements, Theorem 1.1 itself gives only
+$\max\{|A+A|,|A\cdot A|\}\gg|A|^{1+2/33}(\log|A|)^{-31/33}$ (an observation
+of this page), weaker than Solymosi's bound
+$|A|^{4/3}/(2\lceil\log|A|\rceil^{1/3})$ that the paper quotes on p. 1.

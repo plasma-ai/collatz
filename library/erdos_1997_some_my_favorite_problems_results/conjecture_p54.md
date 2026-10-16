@@ -5,8 +5,7 @@ desc: |
   Erdős's 1997 statement of his conjecture that every finite Sidon sequence
   extends to a Singer perfect difference set modulo p^2+p+1 for some prime
   power p, his remark that it is perhaps too optimistic, and the weaker
-  conjecture on completing to a Sidon sequence with a_n < (1+ε) n^2; the
-  origin wording of Problem 707.
+  conjecture on completing to a Sidon sequence with a_n < (1+ε) n^2.
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T01:29:58Z
 ---
@@ -43,11 +42,9 @@ $$
 In view of (2.12), this would be best possible."
 
 Two filing observations. The modulus is $p^2+p+1$ with $p=q^\alpha$ a
-prime power, as in Singer's theorem, where erdosproblems.com's Problem 707 asks
-for a prime $p$; a disproof for prime $p$ is not by itself a disproof of the
-printed form. No prize is printed for this conjecture; the prize on the
-same page is offered for (2.14) and (2.15), the size of a maximal Sidon set
-in $\{1,\ldots,n\}$.
+prime power, as in Singer's theorem. No prize is printed for this
+conjecture; the prize on the same page is offered for (2.14) and (2.15), the
+size of a maximal Sidon set in $\{1,\ldots,n\}$.
 
 **Source.** P. Erdős, *Some of My Favorite Problems and Results*, The
 Mathematics of Paul Erdős I (1997), 47--67; printed p. 54 (PDF p. 69 of
@@ -62,8 +59,7 @@ Nothing here is independently reviewed.
 
 ## Proof pointer
 
-None printed. The Problem 707 page records the 2025 disproof of Alexeev
-and Mixon.
+None printed.
 
 ## Dependencies
 
@@ -71,7 +67,4 @@ None stated.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0707/_index|Problem 707]]: the
-  erdosproblems.com source for the problem; the conjecture as Erdős stated it in
-  1997, modulo $p^2+p+1$ for a prime power $p$, the author's own doubt about it,
-  and the weaker completion conjecture he offered instead.
+None recorded.

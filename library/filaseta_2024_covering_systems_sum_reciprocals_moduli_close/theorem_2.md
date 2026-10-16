@@ -72,12 +72,3 @@ ends by rewriting the constants in terms of $\Delta$.
 
 Lemmas 1 to 4 of the same paper (pp. 6-8) and the argument of
 [[filaseta_2024_covering_systems_sum_reciprocals_moduli_close/theorem_1|Theorem 1]].
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0273/_index|Problem 273]]: a distinct
-  covering system with every modulus of the form $p-1$, $p\ge5$, that uses the
-  modulus $4$ falls outside Theorem 1; if its $3$-smooth moduli leave a
-  density $\Delta$ in $(0,1/12)$, Theorem 2 bounds its reciprocal sum below by
-  the expression above. This is a necessary condition, it says nothing when
-  $\Delta=0$, and it does not decide the problem.

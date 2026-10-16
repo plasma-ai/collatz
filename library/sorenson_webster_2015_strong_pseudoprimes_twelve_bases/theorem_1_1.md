@@ -75,12 +75,3 @@ $\nu$ exactly when it is a pseudoprime to each base and all the $p_i$ have
 the same signature. Bleichenbacher's GCD condition (Theorem 2.3, p. 4).
 Propositions 2.5 and 2.6 (p. 5) on quadratic characters. The Dorais--Klyve
 computation (p. 3).
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E1057/_index|Problem 1057]], which
-  asks whether the count $C(x)$ of Carmichael numbers up to $x$ is
-  $x^{1-o(1)}$: the theorem computes two least strong pseudoprimes and says
-  nothing about $C(x)$. The paper contrasts the two classes (p. 1):
-  Carmichael numbers are pseudoprimes to all bases, while no composite is a
-  strong pseudoprime to all bases.

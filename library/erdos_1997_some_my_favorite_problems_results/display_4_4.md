@@ -7,7 +7,7 @@ desc: |
   reciprocal sum one, with the threshold f(k), the every-positive-rational
   conjecture, and the density forms: a reciprocal sum growing faster than
   (log log n)^2 should force a unit subsum, and a reciprocal sum above
-  c log n is believed to; the origin wording of Problems 46 and 47.
+  c log n is believed to.
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T00:15:48Z
 ---
@@ -60,12 +60,7 @@ our problem is a "Turán"-type problem."
 Filing observations. The letter $f$ is used twice, for the coloring
 threshold $f(k)$ and for the reciprocal-sum threshold $f(n)$; and the
 sequence is written $a_1<\cdots\le a_k\le n$ with $k$ reused for its
-length. No prize is printed for (4.4) or for the thresholds; the
-erdosproblems.com discussion thread for Problem 46 reports a prize from another
-source. The last display is the hypothesis of Problem 47 ($\delta\log N$), and
-the $(\log\log n)^2$ conjectures are the speculation the Problem 47 page records
-with Pomerance's construction showing that $(\log\log N)^2$ would be best
-possible.
+length. No prize is printed for (4.4) or for the thresholds.
 
 **Source.** P. Erdős, *Some of My Favorite Problems and Results*, The
 Mathematics of Paul Erdős I (1997), 47--67; printed pp. 63--64 (PDF
@@ -78,11 +73,10 @@ page images. No proof is printed. Nothing here is independently reviewed.
 
 ## Proof pointer
 
-None printed. The coloring question is answered by
-[[unit_fractions/croot_2003_coloring_conjecture_about_unit_fractions/corollary|Croot's Corollary]]
-and the $c\log n$ threshold by
-[[unit_fractions/bloom_2021_density_conjecture_about_unit_fractions/theorem_3|Bloom's Theorem 3]],
-as the problem pages record.
+None printed. The coloring question is answered by the Corollary of
+E. S. Croot III, *On a coloring conjecture about unit fractions* (2003), and
+the $c\log n$ threshold by Theorem 3 of T. F. Bloom, *On a density
+conjecture about unit fractions* (2021).
 
 ## Dependencies
 
@@ -90,15 +84,4 @@ None stated.
 
 ## Bears on
 
-- [[../wiki/problems/unit_fractions/E0046/_index|Problem 46]]: the
-  erdosproblems.com source for the problem; the question (4.4) in Erdős's words,
-  with "We could never prove this even for $k=2$", the finite threshold $f(k)$
-  and the every-positive-rational conjecture that the erdosproblems.com
-  commentary derives from the case of $1$.
-- [[../wiki/problems/unit_fractions/E0047/_index|Problem 47]]: the
-  erdosproblems.com source for the problem; the $c\log n$ hypothesis is the
-  problem's statement, stated here as a belief, and the $(\log\log n)^2$ forms
-  are the stronger speculation the page records.
-- [[../wiki/problems/unit_fractions/E0298/_index|Problem 298]]: the density form is not
-  stated here; the passage's thresholds are the finite forms between it
-  and the coloring question.
+None recorded.

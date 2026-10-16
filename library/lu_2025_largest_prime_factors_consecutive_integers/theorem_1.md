@@ -104,8 +104,7 @@ Mathematika, to appear).
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0371/_index|Problem 371]]: the
-  problem asks whether the set of $n$ with $P(n)<P(n+1)$, $P$ the largest
-  prime factor, has density $1/2$. Theorem 1 gives that set, and the set with
-  the reverse inequality, lower density at least $0.2017$; it does not show
-  that the density exists or equals $1/2$.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/mcld_start_moment_stratification/_index|The start-side moment lead on the moving conductors]]:
+  context only, a weaker precursor of the joint Dickman law for n and n + 1,
+  an unconditioned model for the smoothness of Collatz conductors, as the
+  source card says.

@@ -4,7 +4,7 @@ title: "Statements (i)–(vi) (p. 169): six assertions on iterates of σ the aut
 desc: |
   Six assertions on the iterates of the sum-of-divisors function, listed by
   Erdős, Granville, Pomerance and Spiro as ones they can neither prove nor
-  disprove; (iii) is Problem 410 and (vi) is Problem 412.
+  disprove.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -54,8 +54,4 @@ None.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0410/_index|Problem 410]]:
-  statement (iii) is the problem's assertion.
-- [[../wiki/problems/arithmetic_functions/E0412/_index|Problem 412]]:
-  statement (vi) is the problem's assertion, with $k,\ell$ for the problem's
-  $i,j$.
+No problem page of this corpus.

@@ -104,5 +104,3 @@ does not assume that external theorem. See the
 for the attribution and external reading depth.
 The fixed maps are used at every stage and every block pair in
 [[openai_2026_ten_advances_mathematics_theoretical_computer_science/chapter_9/proposition_3_1|Proposition 3.1]].
-
-**Bears on.** [[../wiki/problems/ramsey_theory/E0183/_index|#183]].

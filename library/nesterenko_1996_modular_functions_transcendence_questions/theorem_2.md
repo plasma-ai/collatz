@@ -54,7 +54,3 @@ On p. 75 the paper says that Theorem 2 comes from replacing the algebraic
 independence criterion used for Theorem 1 (Lemma 2.5) by a criterion of
 M. Ably (J. Number Theory 42 (1992), 194--231), which yields an intermediate
 bound for ideals (Theorem 4, p. 75). None of this was checked here.
-
-## Bears on
-
-No Erdős problem in the corpus.

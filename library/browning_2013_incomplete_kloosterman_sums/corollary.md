@@ -64,7 +64,5 @@ of the same paper.
 
 ## Bears on
 
-No Erdős problem directly: it concerns many pairs of intervals, while
-[[../wiki/problems/diophantine_problems/E0445/_index|Problem 445]] asks
-about a single interval, for which the problem page uses the $J=1$ case of
-Theorem 1.
+Context only, through the source card's tie to the
+[[number_theory_exponential_sums|exponential-sums shelf]].

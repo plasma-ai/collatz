@@ -77,10 +77,6 @@ included.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0476/_index|Problem 476]]:
-  the case $k=1$, $A_0=A$, $A_1=A-\{a\}$ is the paper's first derivation
-  of the problem's inequality $|A\hat{+}A|\ge\min(2|A|-3,p)$, recorded as
-  [[alon_1996_polynomial_method_restricted_sums_congruence_classes/theorem_1_3|Theorem 1.3]];
-  the proposition itself gives the bound $2|A|-3$ only when
-  $2|A|-1\le p+2$, and the paper's "This easily implies" covers the
-  remaining range.
+- [[../wiki/theory/g0_cycles/L59_unipotent_transfer_matrix_identity/_index|L59]]:
+  context only, a possible technique for counting the residues mod p that
+  cycle numerators cover, as the source card says.

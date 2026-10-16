@@ -60,10 +60,3 @@ branch, so uniqueness also follows from Proposition 4.
 
 Identity (3.5) of the same paper; Proposition 4 (p. 387) for the alternative
 reading.
-
-## Bears on
-
-- [[../wiki/problems/diophantine_problems/E0261/_index|Problem 261]]: gives
-  infinitely many rationals with exactly one representation, so a rational
-  with $2^{\aleph_0}$ representations, which the third question asks for,
-  cannot be found among them; it does not decide that question.

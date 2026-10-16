@@ -67,9 +67,11 @@ Theorem 7.2 (p. 12) for the last clause.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0414/_index|Problem 414]]: since
-  $|E_k|\ge2$ always, the static bound $R(X)\le|E_k|$ of
+- [[../wiki/theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]]:
+  an analogue only, for the graph joining each n to its Collatz image; the
+  source card states the tie. For $T$, since $|E_k|\ge2$ always, the static
+  bound $R(X)\le|E_k|$ of
   [[li_2026_square_annular_dynamics_coalescence_frontiers_n/proposition_5_4|Proposition 5.4]]
   can never show connectedness; the paper concludes that a proof needs the
   dynamic widths. It is an obstruction to one route, not progress on the
-  problem.
+  coalescence question.

@@ -61,6 +61,7 @@ continuum hypothesis.
 
 ## Bears on
 
-No problem page asks for this ultrafilter. Problem 532's page records the
-corollary as a consequence of Theorem 3.1; it adds nothing to the problem's
-statement.
+- [[../wiki/research/spine_potential/no_divergent_orbit_l529/doors/unexplored_leads_cross_gap/_index|The cross-gap door of L529]]:
+  context only; the door's invariant-ultrafilter no-go concerns the
+  Collatz map on $\beta N$, not addition, and the source card states the
+  tie.

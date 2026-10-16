@@ -36,16 +36,15 @@ edition read is identified on the
 **Read depth.** Claims checked: the sentence and the heuristic before it
 were read on the printed page.
 
-## Bears on
+## Remarks
 
-- [[../wiki/problems/number_theory/E0952/_index|#952]]: for each $k$ the
-  conjecture is equivalent to the negative answer to the problem with step
-  bound $k$ (an observation of this page): an infinite sequence of distinct
-  Gaussian primes with steps at most $k$ lies in one component of the
-  distance-$k$ graph, which is then infinite; conversely that graph is
-  locally finite, so an infinite component contains such a sequence. The
-  paper offers the conjecture on heuristic grounds and deduces only the
-  step-$\sqrt2$ case (Theorem 7.1). Theorem 1.1 of the
-  2026 OpenAI manuscript asserts this content for every real step bound,
-  without naming the conjecture; its standing is recorded on
-  [[../wiki/problems/number_theory/E0952/claims/2026_09_26_openai|the claim page]].
+For each $k$ the conjecture is equivalent to the negative answer to Gordon's
+question with step bound $k$ (an observation of this page): an infinite
+sequence of distinct Gaussian primes with steps at most $k$ lies in one
+component of the distance-$k$ graph, which is then infinite; conversely that
+graph is locally finite, so an infinite component contains such a sequence.
+The paper offers the conjecture on heuristic grounds and deduces only the
+step-$\sqrt2$ case (Theorem 7.1). Theorem 1.1 of a 2026 preprint, OpenAI,
+*Bounded-Step Walks on Gaussian Primes* (OpenAI Math Release, September 26,
+2026), asserts this content for every real step bound, without naming the
+conjecture; the library does not hold that preprint.

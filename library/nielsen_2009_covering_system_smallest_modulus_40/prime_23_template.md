@@ -107,5 +107,3 @@ marked tail.
 
 **Used by.** Later Nielsen templates and
 [[owens_2014_covering_system_minimum_modulus_42/_index|Owens's construction]].
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

@@ -61,12 +61,3 @@ Akad. Nauk SSSR Ser. Mat. 12 (1948), 123--128, its footnote 5).
 problems, Summa Brasil. Math. 2 (1950), fasc. 8, 113--123; the edition read
 is named on the
 [[erdos_1950_integers_form_related_problems/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/primes/E0237/_index|Problem 237]]: the set
-  $A=\{2^k\}$ has about $\log_2N$ elements up to $N$, so the theorem answers
-  the problem's question yes for that set; it says nothing about other sets
-  $A$. The problem's claim page for this paper records that case. The
-  paper's own conjecture for general sets is on
-  [[erdos_1950_integers_form_related_problems/conjecture_p115|the p. 115 page]].

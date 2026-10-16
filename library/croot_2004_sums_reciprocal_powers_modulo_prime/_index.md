@@ -1,18 +1,20 @@
 ---
 name: croot_2004_sums_reciprocal_powers_modulo_prime
+title: "Croot (2004): Sums of the form 1/x_1^k + ... + 1/x_n^k modulo a prime"
 desc: |
   Proves from the Bourgain-Katz-Tao sum-product estimate that for every epsilon
-  in (0, 1] and every k at least 1 there is an N(epsilon, k) such that every
-  residue modulo every prime p is a sum of at most N inverses of k-th powers
-  of integers at most p to the epsilon (exactly N as printed, which fails for
-  small primes); with k equal to 1 the Erdős-Graham inverse question for every
-  prime, extending Shparlinski.
+  in (0, 1] and every k at least 1 boundedly many inverses of k-th powers of
+  integers at most p to the epsilon represent every residue modulo every prime
+  p; a worked instance of the sum-product engine behind the held
+  Bourgain-Glibichuk-Konyagin exponential sums over small subgroups.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-18T15:30:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# croot_2004_sums_reciprocal_powers_modulo_prime
+# Croot (2004): Sums of the form 1/x_1^k + ... + 1/x_n^k modulo a prime
 
 [[_index|..]]
 
@@ -21,7 +23,7 @@ least 1 there is N(epsilon, k) such that for every prime p and every residue
 a modulo p some integers x_1, ..., x_N in [1, p^epsilon] have a congruent to
 the sum of the inverses of the x_i^k modulo p (for the small primes, only
 with at most N summands); with k equal to 1 the affirmative answer to
-Problem 1180 for every prime.
+the Erdős-Graham inverse question for every prime.
 
 ***
 
@@ -29,8 +31,7 @@ Ernie Croot, *Sums of the form $1/x_1^k+\cdots+1/x_n^k$ modulo a prime*,
 Integers **4** (2004), Paper A20; arXiv:math/0403360 (v1 22 March 2004,
 under the title "Reciprocal power sums modulo a prime"; v2 21 October 2004,
 with the comment "Light Corrections. The parameter h in the definition of T
-had to be a lot larger", the arXiv listing read 2026-09-18). erdosproblems.com's
-Problem 1180 commentary names the author without a key.
+had to be a lot larger", the arXiv listing read 2026-09-18).
 
 The copy read for this card is a
 six-page manuscript (Ghostscript 7.07 output with a text layer) headed with
@@ -124,18 +125,30 @@ every prime $p\ge2$, the finitely many small primes being absorbed by
 enlarging $N$ (p. 2); that step needs $N$ read as a bound on the number of
 summands, since for $p^\epsilon<2$, and for $p=2$ at every $\epsilon\le1$,
 the only admissible $x_i$ is $1$, and exactly $N$ of them give the single
-residue $N\bmod p$. The paper does not state the $(\log p)^{3+o(1)}$ bound
-that erdosproblems.com's Problem 1180 commentary attributes to Croot;
-Glibichuk's introduction attributes that bound to Croot's 1999 Mathematika
-paper, filed as
-[[unit_fractions/crootiii_1999_questions_erdos_graham_about_egyptian_fractions/_index|crootiii_1999_questions_erdos_graham_about_egyptian_fractions]].
-
-**Bears on.** [[../wiki/problems/number_theory/E1180/_index|#1180]] (Theorem 2 with $k=1$,
-p. 2: at most $C_\epsilon=N(\epsilon,1)$ summands suffice for every prime
-and every residue when $0<\epsilon\le1$, the small primes needing the
-at-most reading; the introduction's attribution of the first affirmative
-answer to Shparlinski [5]).
+residue $N\bmod p$. The paper does not state a $(\log p)^{3+o(1)}$ bound on
+the number of summands; Glibichuk's introduction attributes that bound to
+Croot's 1999 Mathematika paper, E. S. Croot III, *On some questions of Erdős
+and Graham about Egyptian fractions*, Mathematika 46 (1999), 359--372, which
+the library does not hold.
 
 No file of this source is held: no license on record covers the manuscript
 read (the published version's CC-BY-4.0 deposit would allow holding that
 edition), and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a worked example of a technique, not a consumed
+result. The paper quotes the Bourgain--Katz--Tao sum-product estimate as its
+Theorem 1 and iterates $S+S$ or $S\cdot S$ to grow a set of residues past
+$p^{2/3}$, then finishes with an exponential-sum lemma (Lemma 1, for sets of
+more than $p^{1/2+\beta}$ elements). That sum-product engine is what
+[[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain–Glibichuk–Konyagin (2006)]]
+turn into exponential-sum bounds over multiplicative subgroups of order at
+least $p^\delta$, carded with
+[[kowalski_2024_exponential_sums_small_subgroups/_index|Kowalski's expository account (2024)]].
+Those cards name the sum-product school as the nearest cancellation technology
+to the incomplete orbit sums of
+[[../wiki/theory/g0_cycles/L84_shift_twisted_symmetrization_identities/_index|L84]],
+prospectively and with the fit gap they state. Croot proves no exponential-sum
+bound over a subgroup, and his proof was read for structure only. No claim or
+lead cites the source.

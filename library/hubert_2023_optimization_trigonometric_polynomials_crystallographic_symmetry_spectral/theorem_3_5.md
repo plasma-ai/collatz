@@ -86,9 +86,13 @@ $\bigcup_d\mathcal F_d=\mathbb R[z]$; the moment values are squeezed between.
 
 ## Bears on
 
-No Erdős problem directly. The theorem is the optimization engine behind the
-paper's spectral bounds in Section 4 (see
+The theorem is the optimization engine behind the paper's spectral bounds in
+Section 4 (see
 [[hubert_2023_optimization_trigonometric_polynomials_crystallographic_symmetry_spectral/theorem_3_8|Theorem 3.8]]
 and
-[[hubert_2023_optimization_trigonometric_polynomials_crystallographic_symmetry_spectral/theorem_4_2|Theorem 4.2]]);
-the source card states how that section relates to problems 508 and 1070.
+[[hubert_2023_optimization_trigonometric_polynomials_crystallographic_symmetry_spectral/theorem_4_2|Theorem 4.2]]).
+The
+[[hubert_2023_optimization_trigonometric_polynomials_crystallographic_symmetry_spectral/_index|source card]]
+states its weak tie to the corpus's certified bounds for
+[[../wiki/theory/models_computation/L492_survival_spectral_gap/_index|L492]]
+and [[../wiki/theory/wall/smooth_flow/L178_stage2_annihilation_test/_index|L178]].

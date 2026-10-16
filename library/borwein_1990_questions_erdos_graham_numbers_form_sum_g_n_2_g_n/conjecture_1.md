@@ -59,9 +59,7 @@ None.
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0261/_index|Problem 261]]: the
-  hypothesis under which the paper's Corollary 1 gives every dyadic rational
-  a terminating representation, and under which the splitting (2.5) is
-  finite (p. 384), which gives $n/2^n$ a representation with at least two
-  terms for every $n\ge2$ (the second question); it is unproved, so it
-  settles no part of the problem.
+- [[../wiki/theory/models_computation/_index|The models-of-computation wing]]:
+  context only, a neighboring termination question for an arithmetic
+  iteration, as the
+  [[borwein_1990_questions_erdos_graham_numbers_form_sum_g_n_2_g_n/_index|source card]] says.

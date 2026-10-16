@@ -24,8 +24,8 @@ The exact public HTML was captured as compressed
 problem-page (problem_20260917.html.gz, not held),
 discussion (discussion_20260917.html.gz, not held),
 proof-claims (proof_claims_20260917.html.gz, not held) and
-history (history_20260917.html.gz, not held) snapshots. Their URLs and retrieval
-times are in [the source snapshot](web_source_snapshot.json). erdosproblems.com
+history (history_20260917.html.gz, not held) snapshots. Their URLs and the
+retrieval window are those given above. erdosproblems.com
 inserts per-request tokens, so byte hashes of two fetches never agree; the
 visible text is what was compared. These are source attachments; web scripts
 were not executed as part of this compilation.
@@ -35,8 +35,8 @@ were not executed as part of this compilation.
 Status banner "OPEN", with the hover text "This is open, and cannot be
 resolved with a finite computation." Statement: "Is
 $\sum\frac{p_n}{2^n}$ irrational? (Here $p_n$ is the $n$th prime.)"
-Reference keys [Er58b], [ErGr80, p.62], [Er88c, p.103]; tags
-"number theory", "irrationality". Commentary:
+It cites Erdős (1958), Erdős and Graham (1980, p. 62) and Erdős (1988,
+p. 103); tags "number theory", "irrationality". Commentary:
 "Erdős [Er58b] proved that $\sum\frac{p_n^k}{n!}$ is irrational for every
 $k\geq1$. In [Er88c] he further conjectures that $\sum\frac{p_n^k}{2^n}$
 is irrational for every $k$, and that if $g_n\geq2$ and $g_n=o(p_n)$ then
@@ -47,10 +47,9 @@ OEIS." Further fields: "Formalised statement? Yes" (linking the
 formal-conjectures file); "Proof expositions (0)"; "Comments (9)"; "Proof
 claims (1)"; four likes; no "Currently working on" entries. The history
 page lists one earlier revision, displayed as 2025-10-20, whose text
-differs from the current text only by paragraph markers. The problem page
-of this repository records the qualifications of this commentary (the
-1958 paper proves $k=1$ only; the 1988 wording is weaker than
-"conjectures").
+differs from the current text only by paragraph markers. This commentary
+carries two qualifications: the 1958 paper proves $k=1$ only, and the
+1988 wording is weaker than "conjectures".
 
 ## The discussion (nine comments, erdosproblems.com clock)
 
@@ -66,9 +65,9 @@ of this repository records the qualifications of this commentary (the
    on
    [[bloom_2026_erdos_problem_251_discussion/reformulation_gap_series|reformulation_gap_series]].
 2. **Alfaiz, 03:28 on 15 Apr 2026.** Points to Schlage-Puchta's paper
-   ([ScPu11] on erdosproblems.com; Acta Arith. 126 (2007); the card
-   [[irrationality/schlagepuchta_2011_irrationality_number_theoretical_series/_index|schlagepuchta_2011_irrationality_number_theoretical_series]])
-   as "related to this problem. (See Theorem 2)."
+   (J.-C. Schlage-Puchta, *The irrationality of some number theoretical
+   series*, Acta Arith. 126 (2007), which the library does not hold) as
+   "related to this problem. (See Theorem 2)."
 3. **Vjeko_Kovac, 11:13 on 15 Apr 2026.** "The last conjecture below the
    main problem statement has an (overly simple) negative answer." Gives
    the telescoping idea ($c_{n+1}=c_ng_n-p_n$, $c_{n+1}\equiv-p_n\pmod{c_n}$,
@@ -122,8 +121,7 @@ of this repository records the qualifications of this commentary (the
    responsible for the claims and for correcting errors. These notes have
    not had independent mathematical review; formal checks apply only to
    the statements identified, not to novelty or to the papers as a
-   whole." The note is not filed as a source; the problem page records it
-   as research context.
+   whole." The note is not filed as a source.
 
 The thread's footer reads "All comments are the responsibility of the
 user. Comments appearing on this page are not verified for correctness."
@@ -152,17 +150,6 @@ highlight connections to existing literature, possible transfers, and the
 high level idea of the proof, I think it would still benefit from a proper
 digestion."
 
-## The community database
-
-The `teorth/erdosproblems` wiki page "AI contributions to Erdős problems",
-read as raw markdown on 2026-09-17, lists under "AI standalone" a row for
-Problem 251 (GPT-5.4 Pro, 15 Apr, 2026) with the outcome "Solution to
-variant problem", marked with the page's yellow indicator for partial
-progress, and no row for the September 2026 conditional claims. The
-database's `problems.yaml` entry for 251 (its commit of 2026-09-16, the
-version current on 2026-09-17) gives `state: "open"` under `status`,
-`state: "unformalized"` under `formal_status` and `state: "yes"` under
-`formalized`: the statement is formalized and no solution is.
-These are listings, not acceptance.
-
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]].
+**Bears on.** Context only for
+[[../wiki/research/g2_divergence/gf/_index|the gf family]], as the
+[[bloom_2026_erdos_problem_251_discussion/_index|source card]] records.

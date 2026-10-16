@@ -1,14 +1,20 @@
 ---
 name: heule_2018_computing_small_unit_distance_graphs_chromatic
+title: "Heule (2018): Computing Small Unit-Distance Graphs with Chromatic Number 5"
 desc: |
-  Uses clausal proof minimization to shrink unit-distance graphs of chromatic
-  number 5 down to 553 vertices, far below the previous 1581.
+  Computer-found unit-distance graphs on 553 vertices with chromatic number
+  5, shrunk from larger ones by minimizing clausal refutations and keeping
+  their unsatisfiable cores, and certified by DRAT proofs. Context and a
+  possible technique for the SAT verdicts behind L347's
+  automatic-certificate kills.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T15:54:55Z
 ---
 
-# heule_2018_computing_small_unit_distance_graphs_chromatic
+# Heule (2018): Computing Small Unit-Distance Graphs with Chromatic Number 5
 
 [[_index|..]]
 
@@ -45,19 +51,12 @@ theorem numbering is used; the contributions are the method, the graphs, and
 the certificates, all released publicly. The Conclusions (p. 18) also report
 that the graph (S_199 + S_199) union theta_4(S_199 + S_199), with + the
 Minkowski sum, is 5-colorable, though a 5-coloring is expensive to compute.
-For problem 508 the paper gives smaller computer-certified witnesses to the
-lower bound chi(R^2) >= 5 and a search method: 4-coloring CNF encodings, DRAT
-proof minimization, unsatisfiable-core graph trimming, and exact algebraic
-edge checking.
+The paper gives smaller computer-certified witnesses to the lower bound
+chi(R^2) >= 5 and a search method: 4-coloring CNF encodings, DRAT proof
+minimization, unsatisfiable-core graph trimming, and exact algebraic edge
+checking.
 
 Source: <https://arxiv.org/abs/1805.12181v1>.
-
-**Bears on.** [[../wiki/problems/discrete_geometry/E0508/_index|#508]]: the
-[[heule_2018_computing_small_unit_distance_graphs_chromatic/main_theorem|main result]]
-gives computer-certified 553-vertex unit-distance graphs with chromatic number
-5, each a witness to the lower bound chi(R^2) >= 5 that de Grey's graphs
-already gave; it gives no upper bound and does not determine the chromatic
-number the problem asks for.
 
 **Results.**
 
@@ -68,3 +67,26 @@ number the problem asks for.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result. The
+paper's method minimizes a clausal refutation, keeps the clauses of its
+unsatisfiable core, and certifies each unsatisfiability verdict by a DRAT proof
+that the DRAT-trim checker validates (Section 3, pp. 4--7).
+[[../wiki/theory/models_computation/L347_automatic_certificate_kills/_index|L347]]
+rests on unsatisfiability verdicts and works with unsatisfiable cores: its
+Remark 2.1 shows that a minimal core extracted at one exponent kills only its
+own residue class, and its Theorem K4 rests on twelve SAT-derived window
+verdicts whose run records are pinned as evidence assets, not re-run, the gap
+[[../wiki/research/models_computation/automatic_certificate_kills_l347/doors/n4_window_reverification/_index|the n4_window_reverification door]]
+keeps open. A checkable DRAT proof per window point is one form a re-runnable
+record of those verdicts could take; the door's own ways in name fresh solver
+runs and a solver-free search, not proof checking. The author's later SAT work
+on the Collatz problem itself is carded at
+[[yolcu_aaronson_heule_2021_automated_collatz/_index|Yolcu–Aaronson–Heule (2021/2023)]],
+and the sequel to this method, which optimizes each proof against the original
+formula as well, at
+[[heule_2019_trimming_graphs_using_clausal_proof_optimization/_index|Heule (2019)]].
+The paper says nothing about the Collatz problem or automatic certificates, and
+no lead or claim consumes it.

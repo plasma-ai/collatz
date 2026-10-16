@@ -3,8 +3,7 @@ name: dusart_2010_estimates_some_functions_over_primes_without_r_h/theorem_6_10
 title: "Theorem 6.10 (p. 10): sum_{p<=x} 1/p - ln ln x - B lies within 1/(10 ln^2 x) + 4/(15 ln^3 x)"
 desc: |
   Dusart's explicit form of Mertens's second theorem: the error in the sum of
-  prime reciprocals is bounded below for x > 1 and above for x >= 10372;
-  Wang and Crapis import it for Problem 690.
+  prime reciprocals is bounded below for x > 1 and above for x >= 10372.
 created: 2026-10-08T16:09:39Z
 updated: 2026-10-08T16:09:39Z
 ---
@@ -65,8 +64,7 @@ computer check covers smaller $x$.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0690/_index|Problem 690]]:
-  [[arithmetic_functions/wang_crapis_2026_complete_answer_erdos_problem_690/lemma_4_1|Wang–Crapis, Lemma 4.1]]
-  imports both bounds, as its item 5 (lower side for $y>1$, upper side for
-  $y>10372$), among the external premises of the pending Wang–Crapis claim
-  for every $k\ge4$.
+- [[../wiki/theory/g0_cycles/_index|The cycle area]]: a possible source of
+  explicit constants for its prime counts, as the
+  [[dusart_2010_estimates_some_functions_over_primes_without_r_h/_index|source card]]
+  explains; not consumed.

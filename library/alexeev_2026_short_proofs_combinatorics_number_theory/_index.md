@@ -1,14 +1,20 @@
 ---
 name: alexeev_2026_short_proofs_combinatorics_number_theory
+title: "Alexeev–Putterman–Sawhney–Sellke–Valiant (2026): Short proofs in combinatorics and number theory"
 desc: |
-  Answers three Erdos questions: small prime factors of binomial coefficients,
-  splitting additive bases, and equidistribution of alpha times primes.
+  Three short proofs: a polylogarithmic bound on the least k at which the
+  small-prime part of binom(n,k) exceeds n^2, by Legendre's formula; an
+  order-2 basis that no bipartition splits into parts with bounded-gap
+  self-sumsets; and, for every real alpha, failure of well-distribution of
+  alpha p_n modulo 1. Weak context for distribution modulo 1.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T14:30:02Z
 ---
 
-# alexeev_2026_short_proofs_combinatorics_number_theory
+# Alexeev–Putterman–Sawhney–Sellke–Valiant (2026): Short proofs in combinatorics and number theory
 
 [[_index|..]]
 
@@ -49,45 +55,25 @@ f(n) <= (24/(pi^2-6) + o(1))(log n)^2 <= 6.20219 (log n)^2 for n sufficiently
 large, together with f(n_j) >= (1/2 + o(1)) log n_j along a sequence n_j,
 via Legendre's formula and the observation that n mod p >= p - A forces p to
 divide (n+1)...(n+A); this is a large improvement on the earlier
-f(n) <= n^{30/43+o(1)} recorded for problem 684. Theorem 3.1 (p. 4) answers
-the second question of problem 741 affirmatively (the paper words this as a
-negative answer to whether every basis splits into two parts whose
-self-sumsets have bounded gaps), giving an explicit basis A of order 2,
-built from c_k = 4*5^{k-1}, B_k and F_k at scales 5^{k-1}, such that in
-every partition A = A_1 union A_2 at least one of A_1+A_1, A_2+A_2 does not
-have bounded gaps; Lemma 3.2 (p. 4) gives [4, 6*5^k] in A_k + A_k and
-Lemma 3.3 (p. 5) shows the sums in [9*5^{k-1}, 10*5^{k-1} - 1] arise only
-as c_k plus an element of B_k. On p. 5 the print refers to these lemmas as
-Theorem 3.2 and Theorem 3.3. Theorem 4.1 (p. 5) settles problem 997 by
-showing that for every real alpha the sequence of fractional parts
-{alpha p_n} over the primes is not well-distributed in the Hlawka-Petersen
-sense, deduced from Dirichlet approximation plus Theorem 4.2 (p. 6), which
-the paper states as a corollary of Corollary 3 of Banks, Freiberg and
-Turnage-Butterbaugh resting on the work of Maynard and Tao, and which
-supplies long runs of consecutive primes in a fixed residue class.
+f(n) <= n^{30/43+o(1)}. Theorem 3.1 (p. 4), in the paper's words a negative
+answer to whether every basis splits into two parts whose self-sumsets have
+bounded gaps, gives an explicit basis A of order 2, built from
+c_k = 4*5^{k-1}, B_k and F_k at scales 5^{k-1}, such that in every partition
+A = A_1 union A_2 at least one of A_1+A_1, A_2+A_2 does not have bounded
+gaps; Lemma 3.2 (p. 4) gives [4, 6*5^k] in A_k + A_k and Lemma 3.3 (p. 5)
+shows the sums in [9*5^{k-1}, 10*5^{k-1} - 1] arise only as c_k plus an
+element of B_k. On p. 5 the print refers to these lemmas as Theorem 3.2 and
+Theorem 3.3. Theorem 4.1 (p. 5) shows that for every real alpha the sequence
+of fractional parts {alpha p_n} over the primes is not well-distributed in
+the Hlawka-Petersen sense, deduced from Dirichlet approximation plus
+Theorem 4.2 (p. 6), which the paper states as a corollary of Corollary 3 of
+Banks, Freiberg and Turnage-Butterbaugh resting on the work of Maynard and
+Tao, and which supplies long runs of consecutive primes in a fixed residue
+class.
 
 Source: <https://arxiv.org/abs/2603.29961v2>. The arXiv record names arXiv's
 non-exclusive distribution license (arXiv:2603.29961), every other right
 reserved.
-
-**Bears on.**
-
-- [[../wiki/problems/factorials_binomials/E0684/_index|#684]]:
-  [[alexeev_2026_short_proofs_combinatorics_number_theory/theorem_2_1|Theorem 2.1]]
-  bounds f(n) above by (24/(pi^2-6) + o(1))(log n)^2 for all large n and
-  below by (1/2 + o(1)) log n along one sequence; it does not determine the
-  order of f(n).
-- [[../wiki/problems/additive_combinatorics/E0741/_index|#741]]:
-  [[alexeev_2026_short_proofs_combinatorics_number_theory/theorem_3_1|Theorem 3.1]]
-  answers the second question (a basis of order 2 none of whose
-  bipartitions has both self-sumsets with bounded gaps) with yes, by an
-  explicit basis; the paper does not address the first question, on
-  positive density.
-- [[../wiki/problems/discrepancy/E0997/_index|#997]]:
-  [[alexeev_2026_short_proofs_combinatorics_number_theory/theorem_4_1|Theorem 4.1]]
-  answers the question with yes for every real alpha, using
-  [[alexeev_2026_short_proofs_combinatorics_number_theory/theorem_4_2|Theorem 4.2]]
-  as input.
 
 **Results.**
 
@@ -111,3 +97,25 @@ reserved.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Weak context, not a consumed result.
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+asks how the fractional parts of $x(3/2)^n$ are distributed, a question about
+a real multiple of a fixed sequence modulo 1;
+[[alexeev_2026_short_proofs_combinatorics_number_theory/theorem_4_1|Theorem 4.1]]
+answers one such question for the primes, showing for every real $\alpha$ that
+$(\{\alpha p_n\})$ is not well-distributed (a uniform-in-shift notion stronger
+than equidistribution), where
+[[champagne_2024_well_distribution_modulo_one_primes/_index|Champagne, Lê, Liu and Wooley (2024)]]
+had built one transcendental $\alpha$. Its mechanism, Dirichlet approximation
+of $\alpha$ by $a/q$ together with runs of consecutive primes in one residue
+class modulo $q$, uses the arithmetic of the primes and says nothing about the
+powers $(3/2)^n$ or Z-numbers.
+[[alexeev_2026_short_proofs_combinatorics_number_theory/theorem_2_1|Theorem 2.1]]
+runs on Legendre's formula for $p$-adic valuations, the classical count that
+[[../wiki/theory/g0_cycles/L76_ray_padic_rigidity/_index|L76]] also uses for
+its summed lift along a ray; the paper adds nothing there that the corpus
+needs, and Theorem 3.1 has no tie to the corpus. No claim or lead cites the
+source.

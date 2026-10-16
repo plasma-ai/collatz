@@ -1,16 +1,20 @@
 ---
 name: benli_2026_digits_sum_proper_divisors
-title: On the Digits of the Sum of Proper Divisors
+title: "Benli–Dartyge–Dombrowsky–Pollack–Thompson (2026): On the digits of the sum of proper divisors"
 desc: |
-  Studies typical digits of the sum of proper divisors and sharpens
-  missing-digit preimage bounds after composite inputs are separated from
-  primes.
+  For the sum of proper divisors s(n): almost every n has every base-g digit
+  among the first and the last k(x) digits of s(n), s(n) obeys Benford's law
+  in logarithmic density, and the n whose s(n) omits a fixed digit have
+  density zero, with a sharper stated rate for composite n and a nonzero
+  digit. Context and a possible technique for the corpus's digit counts.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-07T13:19:31Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# On the Digits of the Sum of Proper Divisors
+# Benli–Dartyge–Dombrowsky–Pollack–Thompson (2026): On the digits of the sum of proper divisors
 
 [[_index|..]]
 
@@ -56,8 +60,8 @@ $$
 \ll x\exp(-c\sqrt{\log x}),
 $$
 
-where $c=c(g)>0$. Prime inputs must be restored separately before drawing an
-E955 consequence, since $s(p)=1$.
+where $c=c(g)>0$. Prime inputs must be restored separately before drawing a
+consequence for all inputs, since $s(p)=1$.
 
 ## Overview
 
@@ -106,14 +110,12 @@ therefore a theorem *stated* by the paper; this is the compilation's reading of
 the printed argument, not a published erratum, and the displayed argument needs
 repair before that rate can be used as proved.
 
-## Relation to E955
+## Relation to Conjecture 1.3
 
-This source bears on [[../wiki/problems/arithmetic_functions/E0955/_index|Problem 955]].
-
-E955 is exactly Conjecture 1.3 with $A=\mathcal A$: it asks whether $d(A)=0$
-always implies $d(s^{-1}(A))=0$. For a fixed proper digit alphabet
-$\mathcal D\subsetneq\{0,\ldots,g-1\}$, the paper's $\mathcal W_{\mathcal D}$
-(§1.1, p. 3) is a density-zero target. The cited Theorem 1.4 (p. 2) supplies
+Conjecture 1.3 asks whether $d(A)=0$ always implies $d(s^{-1}(A))=0$. For a
+fixed proper digit alphabet $\mathcal D\subsetneq\{0,\ldots,g-1\}$, the
+paper's $\mathcal W_{\mathcal D}$ (§1.1, p. 3) is a density-zero target. The
+cited Theorem 1.4 (p. 2) supplies
 $\#\{n\leq x:s(n)\in\mathcal W_{\mathcal D}\}\ll x\exp(- (\log\log x)^\gamma)$
 for each fixed $0<\gamma<1$, including prime inputs. Theorem 1.1 (p. 1) also
 gives a qualitative zero-density preimage conclusion for each fixed missing
@@ -129,9 +131,7 @@ followed by congruences modulo $g^k$ and Lemma 4.3 (p. 13), suggest a route for
 other targets with controlled residue counts and divisibility conditions.
 Density zero alone supplies neither property. The Benford result concerns
 logarithmic density, and Proposition 3.6 (p. 11) rules out its natural-density
-analog; neither establishes E955.
-
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0955/_index|#955]].
+analog; neither establishes Conjecture 1.3.
 
 **Results.**
 
@@ -144,3 +144,25 @@ analog; neither establishes E955.
 Theorems 1.4 and 1.5, the nonzero-digit restriction, and the relevant proof
 sections were checked against the selected arXiv v1 PDF. No complete proof is
 supplied, reconstructed, or independently certified here.
+
+## Bears on
+
+**Bears on.**
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|L568's
+digit_fiber_count_estimate lead]] wants a constant-factor upper bound on the
+number of base-$2$ digit-restricted integers that multiplication by a fixed odd
+unit sends into a short interval modulo a power of $2$, and
+[[lagarias_2009_ternary_expansions_powers_2/_index|Lagarias's ternary
+expansions of powers of 2]] carries the corpus's question about the ternary
+digits of $2^n$. This paper counts a different object, the inputs $n$ whose
+image $s(n)$ has restricted base-$g$ digits, and its tools are a possible
+technique for such counts: the trailing digits are read through
+$s(n)\equiv-n\pmod{g^k}$ once $g^k\mid\sigma(n)$, and the binary all-ones case
+of Theorem 1.4 combines residue classes modulo a power of $2$ with a valuation
+estimate (Appendix A). That trailing-digit step works in residue classes modulo
+a power of the base, the form the lead records as degenerate for its own count,
+which needs the short-interval form. The results are almost-all and
+density-zero statements about $s$: none bounds a digit-restricted fiber count
+at a power-of-$2$ modulus or decides the digits of a specified orbit such as
+the powers of $2$. The source is context and a possible technique, not a
+consumed result.

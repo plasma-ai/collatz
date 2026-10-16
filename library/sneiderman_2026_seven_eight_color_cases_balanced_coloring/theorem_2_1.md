@@ -16,9 +16,10 @@ updated: 2026-10-08T14:24:01Z
 
 **Setting** (§2, p. 2). The edges of $K_{r^2+1}$ are colored with $r$ colors
 so that every $(r+1)$-set of vertices sees all $r$ colors, the hypothetical
-counterexample to Problem 617 that the paper refutes, and $G_i$ is the graph
-of the edges of color $i$. Then $\alpha(G_i)\le r$ (equation (1)), and every
-$(r+1)$-set spans at most $\binom r2+1$ edges of color $i$ (equation (2)).
+counterexample to the Erdős–Gyárfás question that the paper refutes, and $G_i$
+is the graph of the edges of color $i$. Then $\alpha(G_i)\le r$ (equation
+(1)), and every $(r+1)$-set spans at most $\binom r2+1$ edges of color $i$
+(equation (2)).
 
 **Theorem 2.1** (Colored terminal core, p. 3). "Let $r\ge6$. There is no
 vertex set $W$ of order at least $2r$ such that
@@ -55,10 +56,8 @@ theorem; the Andrásfai–Erdős–Sós theorem (the paper's [1]).
 
 ## Bears on
 
-- [[../wiki/problems/extremal_graph_theory/E0617/_index|Problem 617]]: a
-  statement about a hypothetical counterexample for any fixed $r\ge6$. It is
-  the case $s=2$ of
-  [[sneiderman_2026_seven_eight_color_cases_balanced_coloring/theorem_2_2|Theorem 2.2]]
-  and an input to the paper's proofs of the cases $r=7$ and $r=8$
-  ([[sneiderman_2026_seven_eight_color_cases_balanced_coloring/theorem_1_1|Theorem 1.1]]);
-  on its own it settles no case of the problem.
+No page of the corpus uses this result; the
+[[sneiderman_2026_seven_eight_color_cases_balanced_coloring/_index|source card]]
+ties the paper's LRAT-certified finite checks to the SAT-derived Theorem K4
+verdicts of
+[[../wiki/theory/models_computation/L347_automatic_certificate_kills/_index|L347]].

@@ -73,6 +73,3 @@ $\sqrt{d-1}$ always exists in this parity class is the paper's Question
 [[hollom_sorkin_2025_reverse_littlewood_offord_parity_conditions/theorem_1_5|Hollom–Sorkin Theorem 1.5]]
 at radius $\sqrt{d-\varepsilon}$. This page records no proof coverage and
 no verification tier.
-
-**Bears on.** [[../wiki/problems/analysis/E0395/_index|#395]] — the higher-dimensional
-parity variant; its planar case is Theorem 1.7.

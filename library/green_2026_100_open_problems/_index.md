@@ -1,14 +1,19 @@
 ---
 name: green_2026_100_open_problems
+title: "Green (2026): 100 open problems"
 desc: |
-  A personal collection of one hundred open problems in additive combinatorics
-  and number theory, with commentary and updates on those since solved.
+  Ben Green's list of one hundred open problems in additive combinatorics and
+  number theory, with commentary and dated updates on those since solved;
+  context only for the sum-product and Fourier questions near the
+  exponential-sums shelf, with no statement consumed.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T01:29:58Z
 ---
 
-# green_2026_100_open_problems
+# Green (2026): 100 open problems
 
 [[_index|..]]
 
@@ -26,49 +31,35 @@ references and dated Update paragraphs recording partial or complete solutions -
 for example Problem 49, the polynomial Freiman-Ruzsa (Marton) conjecture over
 F_2^n, is marked solved with the Gowers-Manners-Tao-Green proof, while Problem
 50, polynomial Bogolyubov, records Kosciuszko's n - O(log^(3+eta)(1/alpha))
-bound. Numbering is deliberately frozen so solved entries keep their slot, and
-the author points readers to the erdosproblems.com discussion forums. For
-problem 1192 this was a negative check: searching the sumsets-and-bases section
-and the whole text turns up no just-basis formulation and no Ruzsa just-basis
-mention, so the list offers no order-r >= 3 restatement of that question.
+bound. Numbering is deliberately frozen so solved entries keep their slot.
 
 Source: <https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf>.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0687/_index|#687]]: Problem 46,
-p. 23 (PDF p. 23 of the January 2026 PDF read for this card, text layer):
+Three problems of Section 6 (Sieving) were read in the January 2026 PDF.
+Problem 46, p. 23 (PDF p. 23, text layer):
 "What is the largest $y$ for which one may cover the interval $[y]$ by residue
-classes $a_p\pmod p$, one for each prime $p\le x$?", the problem's $Y(x)$;
-the comments call it "the Jacobsthal problem", record
+classes $a_p\pmod p$, one for each prime $p\le x$?"; the comments call it "the
+Jacobsthal problem", record
 the lower bound $y\gg x\log x\log\log\log x/\log\log x$ from [121], any
 improvement of which would enlarge the known lower bound on the largest
 prime gap, name Iwaniec's $y\ll x^2$ [176] as the best upper
 bound, and conjecture $y\ll x^{1+o(1)}$, a proof of which, the author
 notes, would not improve the upper bound on prime gaps but only bound what
-one method of producing them can achieve; the problem's two displayed
-questions.
-[[../wiki/problems/integer_sequences/E0689/_index|#689]]: Problem 45, p. 23 (PDF p. 23,
-text layer): "Can we pick residue classes $a_p\pmod p$, one for each prime
-$p\le N$, such that every integer $\le N$ lies in at least 10 of them?",
-traced by the comments to [109, Section 6, Problem 6] (Erdős's 1980
-survey), where, the comments report, Erdős says he cannot answer it with
-$10$ replaced by $2$; the problem's question; "Update 2025" points to the
-erdosproblems.com page for the problem.
-[[../wiki/problems/primes/E1202/_index|#1202]]: Problem 44, p. 22 (PDF p. 22 of the
-January 2026 PDF read for this card, page image and text layer), a qualified
-row: "Sieve $[N]$ by removing half the residue classes mod $p_i$, for primes
+one method of producing them can achieve.
+Problem 45, p. 23 (PDF p. 23, text layer): "Can we pick residue classes
+$a_p\pmod p$, one for each prime $p\le N$, such that every integer $\le N$
+lies in at least 10 of them?", traced by the comments to [109, Section 6,
+Problem 6] (Erdős's 1980 survey), where, the comments report, Erdős says he
+cannot answer it with $10$ replaced by $2$.
+Problem 44, p. 22 (PDF p. 22, page image and text layer): "Sieve $[N]$ by
+removing half the residue classes mod $p_i$, for primes
 $2\le p_1<p_2<\cdots<p_{1000}<N^{9/10}$. Does the remaining set have size
 at most $\frac1{10}N$?"; the comments (pp. 22--23) trace it to [109,
 Section 6, Problem 3] (Erdős's 1980 survey), report Erdős's remark that
 the large sieve gives an affirmative answer when every prime is below
 $N^{1/2}$, and add that the author knows of nothing on it beyond Erdős's
 survey of nearly forty years earlier, whose treatment of it has apparently
-not been cited since. Problem 44 fixes the parameters ($1000$
-primes, exponent $9/10$, bound $N/10$) where the problem's statement
-quantifies $\epsilon$, $\eta$ and $k$; it is a cousin of the problem, not
-its question, and the list records no solution.
-[[../wiki/problems/additive_bases/E1192/_index|#1192]]: a negative check; the
-list has no just-basis formulation and does not restate the problem's question
-for any order $r$ (Section 3, Sumsets and bases, and the whole text searched).
+not been cited since; the list records no solution.
 
 **Results.**
 
@@ -84,11 +75,30 @@ for any order $r$ (Section 3, Sumsets and bases, and the whole text searched).
   guaranteed inside 2A? Known: dimension >>_alpha n (at least c(alpha) n for
   some c(alpha) > 0 depending on alpha), but not always n - sqrt(n).
 - Structure of the list: Twelve thematic sections with frozen numbering,
-  commentary and dated Update paragraphs; no just-basis problem appears and
-  nothing restates Problem 1192's question, which is the relevant negative
-  finding here; the one order-r basis question, the Erdos-Sarkozy-Sos bonus
-  question on p. 19 whether an infinite Sidon set can be an asymptotic basis of
-  order 3, is marked resolved in the affirmative by Pilatte (Update 2023).
+  commentary and dated Update paragraphs; the one order-r basis question, the
+  Erdos-Sarkozy-Sos bonus question on p. 19 whether an infinite Sidon set can
+  be an asymptotic basis of order 3, is marked resolved in the affirmative by
+  Pilatte (Update 2023).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, not a consumed result. The library's
+exponential-sums shelf carries the sum-product route to cancellation over small
+multiplicative subgroups, through
+[[kowalski_2024_exponential_sums_small_subgroups/_index|Kowalski's account of the Bourgain-Glibichuk-Konyagin bound]]
+and the
+[[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain-Glibichuk-Konyagin card]],
+which name as their prospective use the incomplete doubling-orbit sums of
+[[../wiki/theory/g0_cycles/L84_shift_twisted_symmetrization_identities/_index|L84]]
+and the corner-versus-box coordinates of
+[[../wiki/theory/g0_cycles/L85_two_shift_normal_form/_index|L85]]. Green's list
+touches the neighbouring questions at a few entries: product-free sets
+(Section 1), the residues modulo a prime of products of two primes (Problem
+62), and the Fourier coefficients of subsets of Z/qZ (Section 11). It states no
+problem on exponential sums over a multiplicative subgroup, on the doubling
+orbit modulo a prime or on 2^A - 3^K, proves nothing, and no claim or lead
+cites it; its use is as a pointer to literature, read entry by entry when a
+question there becomes relevant.

@@ -59,7 +59,3 @@ The strict last inequality follows from
 $\log(n/(n-1))>1/n$. The remaining cardinality is a nonnegative integer, hence
 zero. Exactly one hyperplane was chosen for each nonempty fixed set, so the
 cover is nonparallel and nontrivial.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Erdős Problem 7]], the odd-covering problem.

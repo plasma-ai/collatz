@@ -6,8 +6,8 @@ desc: |
   plus delta, the numbers one, the sum of phi(n) over a_1 through a_n, the
   sum of sigma(n) over a_1 through a_n and the sum over a_1 through a_n of
   any small integer numerators, infinitely many of them nonzero, are
-  rationally independent; with a_n equal to n this gives the case k equal
-  to one of problem 252.
+  rationally independent; with a_n equal to n this gives the irrationality
+  of the sum of sigma(n) over n factorial.
 created: 2026-09-17T07:55:00Z
 updated: 2026-10-07T20:53:42Z
 ---
@@ -60,19 +60,17 @@ $\sigma(p+1)/(p+1)$ dense in $(1,\infty)$ (and $\varphi(p+1)/(p+1)$ dense
 in $(0,1)$ when $B=0$), a contradiction. Case $A+B=0$: the same argument
 along the indices $2p$.
 
-## Relation to problem 252
+## The factorial case
 
 With $a_n=n$ (monotone; $n>n^{1/2+\delta}$ for $\delta<1/2$): the numbers
 $1$, $\sum\varphi(n)/n!$, $\sum\sigma(n)/n!$ and $\sum d_n/n!$ are
 rationally independent; in particular $\sum\sigma(n)/n!$ is irrational,
-which is problem 252 for $k=1$. The irrationality alone is already Theorem
-1.1 of the card, that is the authors' 1971 result with $a_n=n\ge n^{11/12}$;
-the 1974 contribution is the linear independence. Hančl–Tijdeman 2005
-(p. 2) and 2010 (p. 2) cite this theorem for the independence of $1$,
+the case $k=1$ of $\sum\sigma_k(n)/n!$. The irrationality alone is already
+Theorem 1.1 of the card, that is the authors' 1971 result with
+$a_n=n\ge n^{11/12}$; the 1974 contribution is the linear independence.
+Hančl–Tijdeman 2005 (p. 2) and 2010 (p. 2) cite this theorem for the
+independence of $1$,
 $\sum\sigma(n)/n!$, $\sum\varphi(n)/n!$ and $\sum b_n/n!$ with
 $|b_n|<n^{1/2-\varepsilon}$, and Hančl–Tijdeman 2010 credits the cases
 $k=0,1$ of $\sum\sigma_k(n)/n!$ to this paper. Nothing here concerns
 $\sigma_k$ for $k\ge2$.
-
-**Bears on.** [[../wiki/problems/irrationality/E0252/_index|#252]] (the case $k=1$, as a
-consequence of the rational independence; no bearing on $k\ge2$).

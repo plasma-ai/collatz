@@ -71,9 +71,6 @@ Ordinary uniform distribution (mod 1).
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0492/_index|Problem 492]]: the problem's
-  $f(x)=(x-a_i)/(a_{i+1}-a_i)$ for $x\in[a_i,a_{i+1})$ is
-  $\langle x\rangle_\Delta$ for the subdivision with points $a_1<a_2<\cdots$
-  (for $x\ge a_1$), and the question asks whether $\{k\alpha\}$ is u.d.
-  (mod $\Delta$) for almost all $\alpha>0$ in this sense (an authored
-  identification; the paper does not pose the question).
+- [[lagarias_soundararajan_2006_benford/_index|Lagarias and Soundararajan's Benford card]]:
+  context for its equidistribution statistics, not a consumed result, as the
+  source card says.

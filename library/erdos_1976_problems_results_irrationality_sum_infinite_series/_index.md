@@ -1,14 +1,20 @@
 ---
 name: erdos_1976_problems_results_irrationality_sum_infinite_series
+title: "Erdős (1976): Irrationality of the sum of infinite series"
 desc: |
   Proves irrationality and Liouville criteria for sums of reciprocals of
-  fast-growing integer sequences, and lists many related open problems.
+  fast-growing integer sequences and property P for 2^(2^k), and asks
+  whether the sum of n_k/2^{n_k} is irrational when limsup n_k/k is
+  infinite, unproved there even for gaps tending to infinity: the
+  growing-gap binary series shape of L527's Tschakaloff ramp-seed lead.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T16:18:49Z
 ---
 
-# erdos_1976_problems_results_irrationality_sum_infinite_series
+# Erdős (1976): Irrationality of the sum of infinite series
 
 [[_index|..]]
 
@@ -70,10 +76,10 @@ Erdős–Straus property P for sequences n_k (pp. 2-3), proving that n_k = 2^{2^
 has property P (Theorem 3, p. 6), remarking that property P is interesting only
 when lim n_k^{1/2^k} is finite, that he cannot prove a property-P sequence of
 that kind exists when the n_i are also pairwise coprime, and that he does not
-know whether a property-P sequence exists that fails to grow very fast; this is
-the growth question of Problem 262. It closes (p. 7) unable to decide whether a
-property-P sequence u_k exists with u_k^{1/2^k} -> 1, or with u_k > C^{2^k} and
-the u_i pairwise coprime, and guesses that such sequences exist.
+know whether a property-P sequence exists that fails to grow very fast. It
+closes (p. 7) unable to decide whether a property-P sequence u_k exists with
+u_k^{1/2^k} -> 1, or with u_k > C^{2^k} and the u_i pairwise coprime, and
+guesses that such sequences exist.
 
 Source: <https://users.renyi.hu/~p_erdos/1976-44.pdf>. No copyright or license
 line is printed on the first or last pages of the reprint, whose head reads
@@ -91,22 +97,6 @@ The copy read for this card is the reprint at the address above.
 closing question on p. 7 were read clause by clause on the printed pages. The
 proofs (pp. 3-7) were read but not checked step by step.
 
-**Bears on.** [[../wiki/problems/irrationality/E0262/_index|#262]]: Theorem 3
-shows that 2^{2^n} is an irrationality sequence of the problem's kind; the
-paper states that it does not know whether slower sequences exist.
-[[../wiki/problems/irrationality/E0260/_index|#260]]: the question on p. 2 asks
-whether the sum of n_k/2^{n_k} is irrational under limsup n_k/k = infinity, a
-hypothesis weaker than the problem's a_n/n -> infinity, so a yes would answer
-the problem; the paper answers neither.
-[[../wiki/problems/irrationality/E0247/_index|#247]]: the problem asks about
-the sum of 1/2^{a_n} under the growth hypothesis of the p. 2 question; the
-paper does not state Problem 247, and Theorem 2 with n_k = 2^{a_k} gives
-transcendence only for a_k with limsup a_k/t^k = infinity for every t, an
-observation of the Theorem 2 page.
-[[../wiki/problems/irrationality/E0068/_index|#68]]: the paper states (p. 2)
-that it cannot prove the sum of 1/(n! - 1) irrational, the problem's question,
-and gives no result on it.
-
 **Results.**
 [[erdos_1976_problems_results_irrationality_sum_infinite_series/theorem_1|Theorem 1]]
 (p. 1), with the sharpness remarks of p. 2 and the variant of p. 6;
@@ -121,3 +111,23 @@ and Theorem 2 pages.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, a shape and not a consumed result. The question
+on p. 2 asks whether the binary series sum of n_k/2^{n_k} is irrational
+whenever limsup n_k/k = infinity, and Erdős could not prove it even when the
+gaps n_{k+1} - n_k tend to infinity; that case is the theorem of
+[[erdos_1981_sur_l_irrationalite_d_une_certaine/_index|Erdős (1981)]]. On L527,
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the Tschakaloff ramp-seed lead]]
+studies the same growing-gap shape 2-adically: its growing-gap extension
+takes words whose runs of ones and gaps of zeros grow linearly, writes the
+seed in Z_2 through two values of the Tschakaloff series, and gives a tier-0
+candidate proof, conditional on an imported theorem of Väänänen and
+Wallisser, that the seed is irrational when the gap growth h exceeds about
+0.2375 times the run growth c. The question here and the 1981 theorem are
+statements about real numbers with coefficient n_k at the place n_k, while
+the seed is a 2-adic sum with weights 1 - 2^{-g} and powers of 3 in the
+denominators, so neither transfers. Theorems 1 to 3, on reciprocal sums of
+fast-growing integers, bear on no corpus page, and no claim or lead cites the
+source.

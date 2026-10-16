@@ -101,15 +101,3 @@ Elementary: the definitions on the
 and the Cauchy--Schwarz inequality. The upper bound of Theorem 1 and
 Corollaries 1--2 are the inputs to
 [[downarowicz_lacroix_1998_merit_factors_morse_sequences/theorem_2|Theorem 2]].
-
-## Bears on
-
-- [[../wiki/problems/polynomials/E1150/_index|Problem 1150]]: by
-  [[downarowicz_lacroix_1998_merit_factors_morse_sequences/lemma_0|Lemma 0]],
-  $M$ of a binary word is half the excess of the fourth power of the $L^4$
-  norm of its normalized polynomial over $1$, and the product word has
-  polynomial $P_{A\times B}(z)=P_A(z)P_B(z^a)$. The theorem and corollaries
-  therefore estimate the $L^4$ excess of such factored polynomials with
-  coefficients $\pm1$. They give no lower bound for $M$ over all binary
-  words, and they concern the $L^4$ norm, not the maximum modulus the problem
-  asks about.

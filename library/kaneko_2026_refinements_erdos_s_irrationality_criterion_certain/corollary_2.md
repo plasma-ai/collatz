@@ -58,17 +58,13 @@ retain $\varphi(n)$ only when the odd part of $n$ belongs to
 $\mathcal M$. The support count is $O_{\mathcal M}(\log x)$ and
 $0\le a(n)\le n$, so $Q(x)=x$ for $x\ge1$. Consequently the displayed
 limsup is infinite for every fixed $\ell$. At $q=2$ the resulting
-finite-orbit series is transcendental. The
-[[../wiki/research/leads/totient_binary_series/analytic_sources|research construction]]
-proves these bounds and shows why letting the number of retained odd
-parts grow does not transfer its positive small-tail argument to the
-complete totient series.
+finite-orbit series is transcendental.
 
 The full statement was checked against the p. 4 image, and the proof
 route on pp. 14–17 was read. This is an author extraction and
 specialization, without a complete reconstructed source proof or
 independent acceptance.
 
-**Bears on.** [[../wiki/problems/irrationality/E0249/_index|Problem 249]], through
-the sparse finite-orbit subseries; it gives no conclusion for the full
-dense numerator sequence.
+**Bears on.** [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pisot_collar_skeleton/_index|The Pisot collar skeleton route]]:
+context only; a degree exclusion for sparse series at a Pisot or Salem base,
+not a consumed result, as the [[kaneko_2026_refinements_erdos_s_irrationality_criterion_certain/_index|source record]] says.

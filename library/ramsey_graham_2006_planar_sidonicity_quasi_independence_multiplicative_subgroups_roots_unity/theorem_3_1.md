@@ -53,12 +53,3 @@ reached; Pisier's criterion then gives Sidonicity.
   [[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/theorem_2_12|Theorem 2.12]].
 - Pisier's criterion; see the
   [[pisier_1983_arithmetic_characterizations_sidon_sets/_index|Pisier 1983 card]].
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: in the
-  roots-of-unity analogue it reduces the problem's hypothesis
-  (proportional dissociated, that is quasi-independent, subsets) to finite
-  sets inside cosets of square-free order; it gives no cover by finitely many
-  quasi-independent sets and concerns complex roots of unity, not natural
-  numbers, so it settles nothing about the problem.

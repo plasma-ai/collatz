@@ -69,9 +69,4 @@ the published edition was not consulted.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0378/_index|Problem 378]]: the
-  problem asks whether the integers $n$ with at least $r$ squarefree
-  $\binom nk$, $1\le k<n$, have a density and whether it is positive. The
-  theorem gives the densities of the rows with exactly $2m$ such entries; the
-  problem's claim page records the derivation of both answers from it, which
-  uses the positivity $\eta_m>0$ for $m\ge1$.
+None recorded in the corpus.

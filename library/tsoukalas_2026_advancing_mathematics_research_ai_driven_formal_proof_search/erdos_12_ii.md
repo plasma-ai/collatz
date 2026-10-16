@@ -38,10 +38,9 @@ one set for each $\varepsilon$, not one set for every $\varepsilon$. The
 construction fixes the exponent first (the proof calls it $c$) and chooses an
 integer $m\ge2$ with $m>(2m+1)^{1-\varepsilon/2}$ (p. 33), so the printed
 order of the quantifiers is stronger than the proof. The proved form is what
-the theorem's "consequently" sentence needs and what the Lean target states. A
-single set with at least $N^{1-\varepsilon}$ elements for every $\varepsilon$
-does exist, by the sharpening recorded on the problem page, but this proof
-does not supply it.
+the theorem's "consequently" sentence needs and what the Lean target states.
+This proof does not supply a single set with at least $N^{1-\varepsilon}$
+elements for every $\varepsilon$.
 
 **Lean.** The paper links
 [`erdos_12.parts.ii.lean`](https://github.com/google-deepmind/alphaproof-nexus-results/blob/42f344cfa9d57154f36e6b9bef1f71760a438c54/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean)
@@ -80,11 +79,3 @@ third question, whether $\sum_{a\in A}1/a$ can diverge, is open (p. 34).
 
 Behrend's construction of sets without three-term progressions and the Chinese
 remainder theorem; no other source.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0012/_index|Problem 12]]: the second
-  question asks whether some absolute $c>0$ makes every such set thinner than
-  $N^{1-c}$ infinitely often; the theorem answers it no, and with it the first
-  question yes. The result is recorded on the claim page
-  [[../wiki/problems/integer_sequences/E0012/claims/2026_04_03_deepmind|Google DeepMind 2026]].

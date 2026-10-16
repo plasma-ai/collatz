@@ -70,7 +70,3 @@ distances rational (p. 117).
 
 The partition theorem of Dushnik and Miller (Amer. J. Math. 63 (1941)), cited
 by the paper, which has no page here.
-
-## Bears on
-
-No Erdős problem page of the corpus cites this theorem.

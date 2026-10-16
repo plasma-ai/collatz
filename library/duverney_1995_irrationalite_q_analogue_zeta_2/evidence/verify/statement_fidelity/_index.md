@@ -21,7 +21,7 @@ updated: 2026-10-15T23:40:39Z
 **Accepted scope.** The independent [report](report.txt) has verdict
 **refutation-failed** for the frozen source statements, definitions, sparse
 series formulas, disclosed proof-outline comparison, and exact specialization
-to [[../wiki/problems/irrationality/E0250/_index|Problem 250]]. It found no transcription,
+to Problem 250. It found no transcription,
 hypothesis, quantifier, sign, index-range, locator or application defect.
 This is focused statement-fidelity acceptance. It awards no native tier and
 does not certify the complete source proof, any unread external theorem or

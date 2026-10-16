@@ -69,6 +69,5 @@ list prints the pages as 838--891).
 
 ## Bears on
 
-No numbered problem directly. The announced result concerns complements
-of general sequences with $B(x)>c_3\log x$, not the powers of $2$ of
-Problem 221.
+None in the corpus. The announced result concerns complements of general
+sequences with $B(x)>c_3\log x$, not the powers of $2$.

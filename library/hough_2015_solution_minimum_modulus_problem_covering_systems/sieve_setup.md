@@ -108,5 +108,3 @@ Section 2's products of primes describe only its square-free overview.
 Empty products are $1$ and empty sums are $0$. A stage with no new
 prime divisor of $Q$ has $\mathcal N_{i+1}=\varnothing$, no new exclusion,
 and every surviving fiber is good. This also covers $\mathcal M=\varnothing$.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

@@ -124,10 +124,7 @@ checked here.
 
 ## Bears on
 
-- [[../wiki/problems/discrete_geometry/E0508/_index|Problem 508]]: lemma or input
-  the page lacks. The theorem is what would let a measure-theoretic
-  obstruction speak to colorings with arbitrary classes, the gap left by the
-  measurable results the manuscript cites (Falconer 1981, Payne 2009), which
-  the page does not record; on its own it fixes no value of
-  $\chi(\mathbb R^2)$. Unverified here; the page's status rests on
-  acceptance evidence.
+Context only, through the Haar-rigidity Theorem 2.3 behind the forward
+direction, for [[dynamics_rigidity|the rigidity shelf]]; the
+[[openai_2026_euclidean_plane_not_five_colorable/_index|source card]] states
+the tie.

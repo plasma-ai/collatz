@@ -1,15 +1,20 @@
 ---
 name: kleitman_1965_lemma_littlewood_offord_distribution_certain_sums
-title: "Kleitman: the Littlewood–Offord plane bound"
+title: "Kleitman (1965): On a lemma of Littlewood and Offord on the distribution of certain sums"
 desc: |
-  Proves the sharp complex signed-sum bound through symmetric chains
-  and two-color Sperner, while preserving the later geometric proof limits.
+  For complex coefficients of modulus greater than one, at most the middle
+  binomial coefficient of the 2^n signed sums lie in any closed unit disc,
+  proved by symmetric chains and a two-color Sperner theorem; the
+  higher-dimensional claims stay at pointer scope. A possible counting tool
+  for parity-vector sums in the cycle equation and in stochastic models.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-05T19:30:01Z
-updated: 2026-10-08T14:54:07Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# Kleitman: the Littlewood–Offord plane bound
+# Kleitman (1965): On a lemma of Littlewood and Offord on the distribution of certain sums
 
 [[_index|..]]
 
@@ -30,6 +35,8 @@ and records why the corresponding closed-disc statement is false.
 
 [[kleitman_1965_lemma_littlewood_offord_distribution_certain_sums/remark_p253|remark_p253]]: Counts chains with at least a prescribed number of members by a
 single rank level, with exact parity and endpoint conventions.
+
+[[kleitman_1965_lemma_littlewood_offord_distribution_certain_sums/source_record.json|source_record.json]]: ...
 
 [[kleitman_1965_lemma_littlewood_offord_distribution_certain_sums/theorem_i|theorem_i]]: Proves the sharp middle-binomial bound for sign choices in a closed
 unit disc when all complex coefficients have modulus greater than one.
@@ -56,8 +63,10 @@ issue number and DOI are from the Crossref record read 2026-10-07
 The copy read for this card
 is the GDZ scan of the published article, with its archive cover
 preserved. It has ten physical pages: cover, then printed
-251–259 on PDF pages 2–10. The [source record](source_record.json) identifies
-the primary download and IIIF provenance. The prepended archive cover prints the
+251–259 on PDF pages 2–10. The primary download is the GDZ article download
+linked below, and the archive also serves the article through its
+[IIIF manifest](https://manifests.sub.uni-goettingen.de/iiif/presentation/PPN266833020_0090/range/LOG_0051).
+The prepended archive cover prints the
 digitizer's terms, "The Goettingen State and University Library provides access
 to digitized documents strictly for noncommercial educational, research and
 private purposes" and "Publication and/or broadcast in any form (including
@@ -137,15 +146,22 @@ weak proof conclusion; correcting that wording does not close the
 remaining geometric arguments. The separate 1970 paper and later refinements
 are not compiled as part of this 1965 source.
 
-## Bears on
-
-- [[../wiki/problems/analysis/E0498/_index|Problem 498]]: Theorem I bounds
-  by $\binom n{\lfloor n/2\rfloor}$ the sign choices whose sum lies in a
-  unit disc when every $|a_i|>1$; the open-disc transfer, a deduction of
-  this card rather than a statement of the paper, gives the problem's
-  open-disc reading with $|z_i|\ge1$. Theorem III gives the same bound in
-  each finite dimension only for large $n$ and adds nothing to the plane
-  case.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible counting technique, not a consumed
+result. The [[../wiki/theory/g0_cycles/_index|G0 cycles area]] works from the
+cycle equation $x_0(2^n-3^k)=\rho_n=\sum_{i=1}^k3^{k-i}2^{q_i}$ of
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]], a
+sum over the odd-step positions of a parity word, and the
+[[collatz_stochastic_models|stochastic-models shelf]] collects the
+probabilistic models of 3x+1 orbits. Theorem I is the sharp Littlewood–Offord
+count: when each of $m$ fixed coefficients has modulus greater than one, at
+most $\binom m{\lfloor m/2\rfloor}$ of the $2^m$ sign choices put the signed
+sum in a closed unit disc. It applies to a sum of fixed coefficients under a
+choice of signs; in $\rho_n$ the weight $3^{k-i}$ of an odd step depends on
+how many odd steps precede it, and the paper counts closeness in the plane,
+not residues modulo $2^n-3^k$. No corpus page cites the Littlewood–Offord
+bound, and no lead or claim consumes the paper.

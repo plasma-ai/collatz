@@ -50,7 +50,7 @@ None beyond the tree-diagram notation of Section 2.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: the cover
-  repeats one modulus, so it is not a distinct covering and does not answer
-  Problem 7. A distinct odd covering would give $t_p\le1$ for every odd prime
-  $p$ (p. 2); the theorem bounds $t_p$ from above only.
+- [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's nonlift_congruence_cover route]]:
+  a possible technique source for its congruence covers, not consumed; the
+  [[harrington_sun_wong_2022_covering_systems_odd_moduli/_index|source card]]
+  states the fit.

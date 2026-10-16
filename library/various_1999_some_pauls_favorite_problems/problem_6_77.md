@@ -29,10 +29,14 @@ This is an infinitely-often probability for the number of sites tied at
 one time. It differs from counting all sites that have ever been favorites,
 as in [[various_1999_some_pauls_favorite_problems/problem_6_78|Problem 6.78]].
 The modern resolution for planar symmetric simple random walk is recorded
-in [[analysis/hao_2024_favorite_sites_simple_random_walk_two/_index|Hao–Li–Okada–Zheng]].
+in Hao, Li, Okada and Zheng (2024), *Favorite sites for simple random walk in
+two and more dimensions*, which the library does not hold.
 
 **Proof scope.** Original problem statement only; no proof is supplied by
 this source entry. The exact walk law and time-zero convention of a later
 resolution must be checked separately.
 
-**Bears on.** [[../wiki/problems/analysis/E1165/_index|#1165]].
+**Bears on.** Background for
+[[collatz_stochastic_models|the stochastic-models shelf]]; the
+[[various_1999_some_pauls_favorite_problems/_index|source card]] states the
+tie.

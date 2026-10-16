@@ -107,10 +107,7 @@ is named on the
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0376/_index|Problem 376]]: Theorem
-  2 is the input from which the paper derives
-  [[croot_et_al_2023_conjecture_graham_p_divisibility_central_binomial_coefficients/theorem_1|Theorem 1]],
-  its low-multiplicity weakening of the problem for sufficiently large
-  primes. On its own it imposes small-digit conditions in several odd prime
-  bases on numbers $s\cdot2^n$, not on the digits of a whole integer, and
-  does not answer the problem.
+- [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/stewart_two_base_engine/_index|L568's stewart_two_base_engine lead]]:
+  context only, for its multi-base digit question, as the
+  [[croot_et_al_2023_conjecture_graham_p_divisibility_central_binomial_coefficients/_index|source card]]
+  states.

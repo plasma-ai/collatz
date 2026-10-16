@@ -78,11 +78,9 @@ Lemma 1.
 
 ## Bears on
 
-- [[../wiki/problems/group_theory/E1161/_index|Problem 1161]]: the problem's
-  count is $f_k(n)=n!\,p_n(k)$, so the theorem gives
-  $\max_k f_k(n)\sim(n-1)!$ and, for large $n$, places every maximizing $k$
-  among the values $n-k'$ with $k'\in K_n$. The exact maximizer is
-  [[beker_2025_most_probable_order_random_permutation/theorem_1_2|Theorem 1.2]].
-  The paper does not cite the problem by number; it answers the question of
-  Erdős and Turán (Acta Math. Acad. Sci. Hungar. 19 (1968), p. 414) as
-  restated by Acan et al.
+A random baseline, not a consumed result, for the orders of structured
+permutations such as the conjugacy map's permutations $\Phi_n$ of
+$\mathbb Z/2^n$ on the
+[[bernstein_lagarias_1996_conjugacy_map/_index|Bernstein–Lagarias card]], as
+the [[beker_2025_most_probable_order_random_permutation/_index|source card]]
+says.

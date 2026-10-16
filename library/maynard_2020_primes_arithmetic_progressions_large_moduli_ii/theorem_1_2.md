@@ -74,7 +74,6 @@ literature.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0158/_index|Problem 158]]: the paper
-  does not mention the problem. The theorem is an average over moduli
-  weighted by linear sieve upper bound weights in one fixed residue class, and
-  gives no estimate for a single modulus or for varying residues.
+- [[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|The conditional-routes market under L315]]:
+  context only, for the sieve behind its GRH-ARTIN row's prime reservoir; the
+  source card states the tie.

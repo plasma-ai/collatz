@@ -1,25 +1,27 @@
 ---
 name: olson_1968_addition_theorem_modulo
+title: "Olson (1968): An addition theorem modulo p"
 desc: |
-  Olson's 1968 proof of the Erdős–Heilbronn conjecture for prime moduli: s
-  distinct nonzero residues modulo a prime p with s > (4p - 3)^{1/2} represent
-  every residue class, zero included, as a sum of a nonempty subfamily, so the
-  zero-sum threshold for primes is at most 2 sqrt p; with Theorem 2, at least
-  min{(p+3)/2, s(s+1)/2} distinct subset sums when no two residues are equal
-  or opposite.
+  Proves the Erdős–Heilbronn conjecture for prime moduli: s distinct nonzero
+  residues modulo a prime p with s > (4p - 3)^{1/2} represent every class as
+  a nonempty subset sum, through a lower bound for the number of subset sums;
+  a possible lemma for covering residues by cycle-equation carries modulo
+  primes dividing 2^A - 3^K.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-08T15:15:39Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# olson_1968_addition_theorem_modulo
+# Olson (1968): An addition theorem modulo p
 
 [[_index|..]]
 
 [[olson_1968_addition_theorem_modulo/theorem_1|theorem_1]]: Olson's Theorem 1, that s distinct nonzero residue classes modulo a prime p
 with s > (4p - 3)^{1/2} represent every residue class as a sum of a nonempty
 subfamily, which is the Erdős–Heilbronn conjecture for primes with the
-constant 2 and settles the prime case of Problem 540.
+constant 2.
 
 [[olson_1968_addition_theorem_modulo/theorem_2|theorem_2]]: Olson's Theorem 2, a lower bound for the number of residue classes modulo a
 prime p, zero included, that are sums of subfamilies of s nonzero residues
@@ -33,9 +35,9 @@ John E. Olson, *An Addition Theorem Modulo p*, J. Combinatorial Theory **5**
 (1968), no. 1, 45--52, DOI 10.1016/S0021-9800(68)80027-4 (the running head
 prints "Journal of Combinatorial Theory 5, 45--52 (1968)"); the author at the
 University of Wisconsin, Madison; communicated by Gian-Carlo Rota (p. 45). No
-received date is printed. Cited as [Ol68] on the problem page. Its two
-references (p. 52) are Erdős and Heilbronn, On the addition of residue
-classes mod $p$, Acta Arith. 9 (1964), 149--159, the origin paper filed as
+received date is printed. Its two references (p. 52) are Erdős and
+Heilbronn, On the addition of residue classes mod $p$, Acta Arith. 9 (1964),
+149--159, the origin paper filed as
 [[erdos_1964_addition_residue_classes_mod/_index|erdos_1964_addition_residue_classes_mod]],
 and Mann, Addition Theorems (Wiley, 1965), cited for Vosper's theorem.
 
@@ -150,36 +152,14 @@ of their inequalities was checked. Nothing here is independently reviewed.
 
 ## Compiled scope
 
-The paper is compiled at statement depth for the result Problem 540
-consumes: Theorem 1 (p. 45), read on the page image with its one-paragraph
-proof (pp. 46--47) and paged on
+The paper is compiled at statement depth for Theorem 1 (p. 45), read on the
+page image with its one-paragraph proof (pp. 46--47) and paged on
 [[olson_1968_addition_theorem_modulo/theorem_1|theorem_1]].
 Theorem 2 (pp. 45--46), the lower bound that proof uses, is paged on
 [[olson_1968_addition_theorem_modulo/theorem_2|theorem_2]].
 Theorem 2 and Lemma 2.1 are recorded as statements read on the page images;
 the proofs of Lemmas 2.2--2.3 and of Theorem 2 were read for structure only.
 Nothing here is independently reviewed.
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0540/_index|#540]]: Theorem 1 (printed
-p. 45, PDF p. 1), "If $s>(4p-3)^{1/2}$, then $r=p$", is erdosproblems.com's
-"proved for $N$ prime by Olson [Ol68]": since $r$ counts the classes represented
-with the $\epsilon_i$ not all 0, $r=p$ puts $0$ among the nonempty subset
-sums, so every set of $s>(4p-3)^{1/2}$ distinct nonzero residues modulo a
-prime $p$ has a nonempty zero-sum subset, and $(4p-3)^{1/2}<2\sqrt p$ gives
-the Erdős--Heilbronn constant $2$ of
-[[erdos_1964_addition_residue_classes_mod/conjecture_3|Conjecture 3]]
-for primes. The abstract's claim sentence quoted under Contents states
-instead the representation of every class once $s>2p^{1/2}$, the constant
-$2$ in Erdős and Heilbronn's Theorem I (their Conjecture 1).
-The paper treats prime moduli only; the composite and
-abelian-group cases are Szemerédi's
-[[szemeredi_1970_conjecture_erdos_heilbronn/theorem|Theorem]],
-and the constant $\sqrt2$ for primes is Balandraud's
-[[balandraud_2012_addition_theorem_maximal_zero_sum_free_sets/theorem_9|Theorem 9]].
-[[olson_1968_addition_theorem_modulo/theorem_2|Theorem 2]]
-(pp. 45--46) bears on #540 only as an input: the proof of Theorem 1 applies
-it to the two halves of the residues, as the problem page's prose says; it
-counts the empty sum and does not by itself give a nonempty zero-sum subset.
 
 **Results.**
 
@@ -196,3 +176,26 @@ counts the empty sum and does not by itself give a nonempty zero-sum subset.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result. A cycle at a cell
+$(K,A)$ makes its carry $\sum_{j=1}^{K}3^{K-j}2^{q_j}$, with
+$0\le q_1<\cdots<q_K\le A-1$, divisible by $2^A-3^K$
+([[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2, the cycle equation]],
+in [[../wiki/theory/g0_cycles/_index|the cycle chapter (G0)]]), so a prime $p$
+dividing $2^A-3^K$ could exclude a cell only if no carry fell in the class $0$
+modulo $p$. On
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|the corner window's p-adic depth wall]],
+Theorem 7 (a candidate proof awaiting adversarial audit) shows that the
+carries at a cell contain a translate of the subset sums of the
+$s=\min(K,A-K)$ units $v_i=3^{K-i}2^{2i-2}$ and, by a self-contained growth
+step, cover every class modulo each $M$ prime to $6$ with $M\le s+1$; beyond
+that bound the covering rests on computation. For a prime $p\ge5$ the $v_i$
+take $\min(s,e)$ distinct nonzero values modulo $p$, with $e$ the order of
+$4/3$ modulo $p$, and Theorem 1 applied to those values shows that the
+carries cover every class modulo $p$ whenever $\min(s,e)>(4p-3)^{1/2}$, a
+reach of about $s^2/4$ rather than $s+1$ when $e\ge s$ (an observation of
+this card). It covers prime moduli only, needs the order of $4/3$ to be
+large, and does not reach the full modulus $2^A-3^K$, which the page places
+above the covering threshold. No claim or lead cites the source.

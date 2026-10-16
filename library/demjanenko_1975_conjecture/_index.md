@@ -1,14 +1,19 @@
 ---
 name: demjanenko_1975_conjecture
+title: "Demʹjanenko (1975): On a conjecture of A. Schinzel"
 desc: |
-  Claims a proof of Schinzel's conjecture that natural solutions x, y, z > 1 of
-  x to the x times y to the y equals z to the z share the same prime divisors.
+  Claims a proof of Schinzel's conjecture that natural solutions x, y, z > 1
+  of x^x y^y = z^z share the same prime divisors, by a Baker-Feldman bound
+  below 2^200 followed by numerical exclusion. Weak technique context for
+  the bound-then-compute pattern of the cycle exclusion ladder.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T18:03:01Z
 ---
 
-# demjanenko_1975_conjecture
+# Demʹjanenko (1975): On a conjecture of A. Schinzel
 
 [[_index|..]]
 
@@ -48,7 +53,7 @@ linear forms in logarithms). Lemma 2 (pp. 43--44) gives an explicit
 parametrization (14) of a solution whose x, y, z do not have the same prime
 divisors; the same results of Baker and Feldman then bound alpha_0, gamma_0 <
 2^200 in (19), and the author states that the method of Lemma 1 excludes the
-remaining values (p. 45). Problem 674 lists the paper among its references.
+remaining values (p. 45).
 
 Source: <https://www.mathnet.ru/eng/ivm6426>. The scan prints no copyright or
 license line on any of its seven pages, and the article page shows only the site
@@ -61,13 +66,6 @@ copyright holder" and that "Reproduction or republication of the materials
 contained on Math-Net.Ru in any form requires written permission of the
 copyright holder", allowing printing for noncommercial teaching or research only
 and naming no open license, every other right reserved.
-
-**Bears on.** [[../wiki/problems/diophantine_problems/E0674/_index|#674]]: the
-problem asks whether x^x y^y = z^z has integer solutions with x, y, z > 1.
-The paper does not address whether solutions exist; its
-[[demjanenko_1975_conjecture/main_theorem|main theorem]]
-(p. 39) states that in every such solution x, y and z have the same prime
-divisors.
 
 **Results.**
 
@@ -84,3 +82,21 @@ divisors.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Weak technique context for
+[[../wiki/problems/collatz/no_nontrivial_cycles/_index|the no-nontrivial-cycles problem]]
+and [[../wiki/theory/g0_cycles/_index|the cycle area]]. The paper's route, a
+bound below $2^{200}$ from the results of Baker and Feldman on linear forms in
+logarithms ((12) in Lemma 1, (19) in the closing step) followed by numerical
+exclusion of the range below it, is the pattern of the cycle exclusion ladder:
+[[simons_2005_no_two_cycles/_index|Simons (2005)]] bounds $K$ through the
+Laurent–Mignotte–Nesterenko bound for a linear form in two logarithms and
+excludes the remaining range by continued-fraction computation, and
+[[simons_de_weger_2010_mcycles_bounds/_index|Simons–de Weger (2010)]] carries
+linear forms in logarithms, continued fractions and approximation lattices to
+$m$-cycles. The equation $x^xy^y=z^z$ is not a cycle equation, the paper
+prints no computation for its final exclusion step, and it supplies no bound
+or lemma the corpus uses. No lead or claim consumes it, and no verdict
+changes.

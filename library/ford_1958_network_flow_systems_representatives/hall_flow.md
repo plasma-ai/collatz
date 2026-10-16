@@ -58,5 +58,4 @@ author-issued erratum.
 **Bears on.** This is a materially different proof from Hall's original
 forced-intersection induction. It supplies the finite Hall interface
 used in [[edmonds_1965_transversals_matroid_partition/hall_partition|the Edmonds–Fulkerson partition argument]],
-but retains a max-flow theorem as an external input. No Erdős problem:
-the paper states no relation to a numbered Erdős problem.
+but retains a max-flow theorem as an external input.

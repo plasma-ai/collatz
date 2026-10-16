@@ -61,16 +61,5 @@ computation.
 
 The Hoheisel-Ingham theorem, cited to A. E. Ingham, Quarterly Journal of
 Mathematics 8 (1937), 255-266. Lorentz's bound (1), which Theorem 1 improves
-for the primes, is the subject of
-[[additive_bases/lorentz_1954_problem_additive_number_theory/theorem_1|Lorentz's Theorem 1]].
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0032/_index|Problem 32]]: the problem
-  asks whether some $A\subset\mathbb N$ with
-  $\lvert A\cap\{1,\ldots,N\}\rvert=o((\log N)^2)$ has every large integer of
-  the form $p+a$, whether $O(\log N)$ is possible, and whether
-  $\liminf\lvert A\cap\{1,\ldots,N\}\rvert/\log N>1$ is forced. Theorem 1 is
-  the bound $O((\log N)^2)$ that the first question asks to improve; it
-  answers none of the three questions. The lower bound $c_3\log n$ noted on
-  p. 847 has an unspecified constant and does not answer the third.
+for the primes, is the subject of Theorem 1 of G. G. Lorentz, On a problem
+of additive number theory, Proc. Amer. Math. Soc. 5 (1954), 838-841.

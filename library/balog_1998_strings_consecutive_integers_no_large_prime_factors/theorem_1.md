@@ -72,21 +72,8 @@ of the same paper.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0369/_index|Problem 369]]: with
-  $u=1/\epsilon$ (for $\epsilon<1$; a larger $\epsilon$ follows from a smaller
-  one) the theorem gives infinitely many $m$ with $m+1,\ldots,m+k$ all
-  $m^\epsilon$-smooth, for every $k$. Such a run lies in $\{1,\ldots,n\}$ and
-  is $n^\epsilon$-smooth for every $n\ge m+k$, which gives the erdosproblems.com
-  wording with a nontrivial run; each member $x$ is $x^\epsilon$-smooth, which
-  is the first reading on the problem page; and the run lies in $[n/2,n]$ for
-  infinitely many $n$ only, not for all large $n$ as the second reading asks.
-  The paper does not state the problem. The problem's
-  [[../wiki/problems/arithmetic_functions/E0369/claims/1998_04_01_balog_wooley|claim page for this paper]]
-  records the relation.
-- [[../wiki/problems/arithmetic_functions/E0370/_index|Problem 370]]: with
-  $u=2$ and $m=n+1$, the theorem gives infinitely many $m$ whose largest
-  prime factor and that of $m+1$ are at most $n^{1/2}$, hence below
-  $m^{1/2}$ and $(m+1)^{1/2}$ respectively, which answers the erdosproblems.com
-  question yes (an observation of this page; the paper does not state the
-  problem). The erdosproblems.com wording is already settled by a trivial
-  construction recorded on the problem page.
+- [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/_index|L568's open coset-minimum bound]]:
+  context only; the theorem's growing smoothness bound is the opposite regime
+  to the fixed prime set 2, 3 of the coset-minimum work, as the
+  [[balog_1998_strings_consecutive_integers_no_large_prime_factors/_index|source card]]
+  says.

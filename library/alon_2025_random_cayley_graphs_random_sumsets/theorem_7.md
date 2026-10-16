@@ -67,8 +67,3 @@ doubling at most $1/\delta$ since $\lvert A+A\rvert\le n$.
 
 [[alon_2025_random_cayley_graphs_random_sumsets/theorem_6|Theorem 6]]
 through its sumset case, Theorem 12 of the paper, at statement level.
-
-## Bears on
-
-No Erdős problem in this corpus; the source card records the paper's
-relation to Problem 788.

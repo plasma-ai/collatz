@@ -1,15 +1,20 @@
 ---
 name: chojecki_2026_truncated_congruence_sieves_erdos_problem_25
+title: "Chojecki (2026): Truncated congruence sieves and Erdős Problem 25"
 desc: |
-  Proves natural density for summable and pairwise-coprime truncated
-  congruence sieves, and reduces Erdős problem 25 to uniform harmonic control
-  of finite quotient sieves with globally sublogarithmic tower charges.
+  Proves natural density for the set left by infinitely many truncated
+  residue-class exclusions, one class per modulus, when the sum of 1/n_i
+  converges or the moduli are pairwise coprime, and logarithmic density in
+  general under an unproved harmonic estimate for finite quotient sieves.
+  Context for densities of stopping-time residue-class sets.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T15:50:52Z
 ---
 
-# chojecki_2026_truncated_congruence_sieves_erdos_problem_25
+# Chojecki (2026): Truncated congruence sieves and Erdős Problem 25
 
 [[_index|..]]
 
@@ -68,7 +73,7 @@ returned no result on 2026-10-02); the hosting organization's research page
 shows only the site footer "© 2017-2026 ULAM" and names no license
 (https://www.ulam.ai/research, read 2026-10-02), every other right reserved.
 
-The note treats the singleton-residue truncated sieve in Erdős problem 25. For
+The note treats the singleton-residue truncated sieve. For
 $1\leq n_1<n_2<\cdots$ and one chosen class $a_i\pmod {n_i}$ per modulus, put
 
 $$
@@ -184,15 +189,6 @@ $\sum_{n_i\leq X}\tau_i/n_i=o(\log X)$. Proposition 6.3 shows why the charge
 cannot simply be omitted; the paper supplies neither this charging theorem nor
 an unconditional replacement.
 
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0025/_index|E0025]]: Theorems 3.1
-  and 3.2 answer the problem's question yes when $\sum_i1/n_i<\infty$ and
-  when the $n_i$ are pairwise coprime; Theorem 5.4 answers it yes for every
-  sequence only under the unproved Conjecture 5.1. The general problem is left
-  open, and Propositions 6.1 and 6.3 are obstructions to proof routes, not
-  answers to the question.
-
 ## Results
 
 Labels and pages are those of the edition named above.
@@ -219,3 +215,26 @@ Labels and pages are those of the edition named above.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result. The
+paper's setting has the shape of the corpus's stopping-time densities: finite
+truncations that are eventually periodic, so that each has a density (Lemma
+2.1), and the question whether the infinite intersection inherits the limit of
+those densities. In
+[[terras_1976_stopping_time_problem/theorems_1_11_and_1_17|Terras's stopping-time tails]]
+the limit is zero, so the intersection has density zero at once;
+[[../wiki/research/frontiers|the positive-density convergence frontier]] and
+[[../wiki/research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|the density-zero door for the bad set B]]
+concern sets of starts where nothing so simple holds, and the door records that
+upper density is not countably subadditive, so bounds on the pieces of a
+countable union do not bound the union. Theorem 3.1 (a convergent sum of
+$1/n_i$ gives natural density), the first-kill decomposition of Propositions
+4.1 and 4.2, and Proposition 6.1, where every tail union has logarithmic
+density one, work through that caution in the singleton-residue setting;
+Proposition 6.3's moduli $u2^{r-j}3^j$ come from a sieve gadget, not from
+Collatz dynamics. The paper proves nothing about Collatz sets, and its sieve,
+with one excluded class per modulus and strictly increasing moduli, does not
+fit stopping-time sets as stated, which exclude many classes modulo each power
+of 2. No claim or lead cites the source.

@@ -1,16 +1,20 @@
 ---
 name: hollom_2025_double_jump_phase_transition_reverse_littlewood_offord
+title: "Hollom–Portier–Souza (2025): Double-jump phase transition for the reverse Littlewood–Offord problem"
 desc: |
-  Disproves the odd-n unit-radius form of Erdős's reverse Littlewood-Offord
-  conjecture with an O(n^{-3/2}) construction, proves the order-1/n bound at
-  every radius above one and an exponential bound at radius one, and compares
-  orthogonal, simplicial and mixed minimizers at radius root d.
+  Lower bounds and constructions for the probability that a random signed
+  sum of n unit vectors lands in a small ball: order 1/n at every radius
+  above one for odd n in the plane, at most O(n^{-3/2}) at radius one, and
+  minimizer comparisons at radius root d. Context for the Littlewood-Offord
+  reading of L371's cycle carry sums; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-21T06:17:37Z
 updated: 2026-10-08T14:49:04Z
 ---
 
-# hollom_2025_double_jump_phase_transition_reverse_littlewood_offord
+# Hollom–Portier–Souza (2025): Double-jump phase transition for the reverse Littlewood–Offord problem
 
 [[_index|..]]
 
@@ -63,6 +67,13 @@ London Mathematical Society (2026), DOI 10.1112/jlms.70539; that version was not
 acquired and no version of record was compared, so every locator below is to
 arXiv v1. The arXiv record names arXiv's non-exclusive distribution license
 (arXiv:2503.24202), every other right reserved.
+
+No file of this source is held. The edition read, arXiv v1, carries only
+arXiv's non-exclusive distribution license; the version of record, Journal
+of the London Mathematical Society 113 (2026), no. 5, e70539, is under
+CC BY 4.0 according to its Crossref record
+(<https://api.crossref.org/works/10.1112/jlms.70539>, read 2026-10-07), but
+it was not acquired, and the card cites the arXiv edition named above.
 
 Read status: claims checked for Theorems 1.4, 1.6, 1.7, 1.8, 1.13, 1.14
 and 1.15 on the page images; all 32 pages were read at filing. The proofs
@@ -131,8 +142,8 @@ $\Pr(\lVert\sigma_V\rVert_2\le\sqrt d)$:
   factor $\delta$; for $d\ge3$ the set is of mixed type.
 
 Section 2 (pp. 6–7) states the tools: Proposition 2.1 is the pairing
-estimate of
-[[analysis/he_2024_reverse_littlewood_offord_problem_erdos/_index|He–Juškevičius–Narayanan–Spiro]]
+estimate of He, Juškevičius, Narayanan and Spiro (2024), *On the reverse
+Littlewood–Offord problem of Erdős*
 (their Proposition 2.1, quoted for $2n$ unit vectors), Proposition 2.2 is
 Robbins's form of Stirling's formula, Proposition 2.3 the asymptotic of
 $\sum_k\binom mk^q$ (attributed to Pólya–Szegő and Farmer–Leth), and
@@ -188,12 +199,12 @@ The base $0.525$ of Theorem 1.6 rests on $2^{-13/14}>21/40$ (p. 15, where
 $2^{-13/14}\approx0.5253$), which is equivalent to $40^{14}>21^{14}2^{13}$
 and holds.
 
-## Relation to problem 395
+## Relation to the radius-$\sqrt2$ question
 
-Problem 395 asks the radius-$\sqrt2$ question for arbitrary $n$, which
-Theorem 1.2 (Beck) and the elementary proof of
-[[analysis/he_2024_reverse_littlewood_offord_problem_erdos/theorem_1_1|He–Juškevičius–Narayanan–Spiro Theorem 1.1]]
-settle affirmatively. This paper does not change that status. It settles
+The radius-$\sqrt2$ question for arbitrary $n$ is settled affirmatively by
+Theorem 1.2 (Beck) and the elementary proof of Theorem 1.1 of He,
+Juškevičius, Narayanan and Spiro (2024), *On the reverse Littlewood–Offord
+problem of Erdős*. This paper does not change that status. It settles
 the odd-$n$ unit-radius variant negatively (Theorem 1.7), proves the
 approximate form at radius $1+\delta$ (Theorem 1.4), and by Theorem 1.13
 disproves He–Juškevičius–Narayanan–Spiro Conjecture 4.3 and answers the
@@ -201,20 +212,22 @@ second part of their Question 4.2 negatively; it leaves open which planar
 configurations minimize the radius-$\sqrt2$ probability (Question 7.2,
 p. 25).
 
-**Bears on.** [[../wiki/problems/analysis/E0395/_index|#395]] — variants of the
-erdosproblems.com question, not whether its radius-$\sqrt2$ probability is
-$\gg1/n$: for odd $n$, lower bounds $c_\delta/n$ at radius $1+\delta$
-(Theorem 1.4) and $\tfrac14(0.525)^n$ at radius $1$ (Theorem 1.6), and a
-construction with probability $O(n^{-3/2})$ at radius $1$ that disproves
-He–Juškevičius–Narayanan–Spiro Conjecture 4.1 (Theorem 1.7); at radius
-$\sqrt2$, an upper bound $(1+o(1))\,2\sqrt3/(\pi n)$ on the least
-probability for $n=3k$, which by p. 5 disproves their Conjecture 4.3
-(Theorem 1.13); and higher-dimensional analogues at radius $\sqrt{d-1}$
-(Theorem 1.8) and $\sqrt d$ (Theorems 1.14 and 1.15).
+## Bears on
 
-No file of this source is held. The edition read, arXiv v1, carries only
-arXiv's non-exclusive distribution license; the version of record, Journal
-of the London Mathematical Society 113 (2026), no. 5, e70539, is under
-CC BY 4.0 according to its Crossref record
-(<https://api.crossref.org/works/10.1112/jlms.70539>, read 2026-10-07), but
-it was not acquired, and the card cites the arXiv edition named above.
+**Bears on.** Context only, not a consumed result. The
+[[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|hardness-frontier register]]
+records the exact two-word bottom spectrum of
+[[../wiki/theory/g0_cycles/L371_t_equals_f/_index|L371]](ii), the only
+cycle-word carry sums $S(w)=\sum_{j=0}^{K-1}3^{K-1-j}2^{c_j}$ at most $3^K$
+($c_j$ the partial sums of the word), as adjacent to Tao's 2011
+Littlewood–Offord reduction, and
+[[tao_vu_2006_additive_combinatorics/_index|Tao–Vu (2006)]] maps the
+Littlewood–Offord chapter the corpus would read for such concentration
+questions. This paper works the reverse problem of that theory: it gives
+lower bounds, and constructions showing their limits, for the probability
+that a signed sum of unit vectors in $\mathbb R^d$ with independent uniform
+signs lands in a ball about the origin, and shows how that probability
+jumps with the radius and the parity of $n$. It supplies examples of how
+small-ball probabilities of signed unit-vector sums behave, not a bound on
+carry sums, whose terms $3^{K-1-j}2^{c_j}$ are fixed by a word rather than
+unit vectors with independent signs; no claim or lead cites the paper.

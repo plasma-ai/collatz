@@ -69,7 +69,6 @@ Section 3 (pp. 5--10).
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0069/_index|#69]]: the case $t=2$ is the
-  irrationality of $\sum_{n\ge1}\omega(n)/2^n$, proved here only under
-  Conjecture 1.2; the conditional claim is recorded on
-  [[../wiki/problems/irrationality/E0069/claims/2024_09_23_pratt|its claim page]].
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's Tschakaloff ramp-seed lead]]:
+  context only, as an integer-tail irrationality argument; the
+  [[pratt_2024_irrationality_prime_factor_series_under_prime/_index|source card]] states the tie.

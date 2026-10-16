@@ -67,14 +67,3 @@ checked here.
 ## Dependencies
 
 Legendre's formula and the prime number theorem; no other source.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0684/_index|Problem 684]]: the
-  problem's $f(n)$, the least $k$ with $u>n^2$ in the factorization
-  $\binom nk=uv$, is the paper's $f(n)$. The theorem bounds it above by
-  $(24/(\pi^2-6)+o(1))(\log n)^2$ for all large $n$ and below by
-  $(1/2+o(1))\log n_j$ along one sequence $n_j$. It does not determine the
-  order of $f(n)$. The claim page
-  [[../wiki/problems/factorials_binomials/E0684/claims/2026_03_31_alexeev_putterman_sawhney_sellke_valiant|Alexeev, Putterman, Sawhney, Sellke and Valiant 2026]]
-  records it.

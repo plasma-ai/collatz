@@ -70,7 +70,3 @@ computation.
 Lemma 1.9.3 and Lemma 1.7.4 of the paper. Read depth: claims checked; the
 statements and the definitions they use were read clause by clause on
 pp. 19, 38--40.
-
-## Bears on
-
-No Erdős problem page cites this result.

@@ -40,6 +40,8 @@ input to the complete proof of $f(x)=o(x)$ on
 The source's separate cited impossibility of a distinct-modulus
 disjoint covering is likewise an external historical result.
 
-**Bears on.** The reciprocal-sum background for
-[[../wiki/problems/covering_systems/E1190/_index|Problem 1190]]. This finite-$k$
-bound is not the later optimized tail estimate in that problem.
+**Bears on.** Context only for
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+and
+[[../wiki/problems/class_transposition_groups/kourovka_18_47_three_class_transpositions/_index|Kourovka 18.47]],
+as the [[erdos_1968_problem_p_erdos_s_stein/_index|source card]] records.

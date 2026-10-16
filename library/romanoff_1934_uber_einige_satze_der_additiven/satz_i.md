@@ -82,7 +82,7 @@ prime factors of a squarefree integer.
 
 ## Bears on
 
-The problems on the source card concern a prime plus a power of a fixed base,
-which is
-[[romanoff_1934_uber_einige_satze_der_additiven/satz_ii|Satz II]];
-Satz I, on a prime plus a $k$th power, bears on none of them.
+The source card's tie to
+[[../wiki/theory/g0_cycles/_index|the cycle question's theory area]] rests on
+[[romanoff_1934_uber_einige_satze_der_additiven/satz_ii|Satz II]]; Satz I, on
+a prime plus a $k$th power, does not enter it.

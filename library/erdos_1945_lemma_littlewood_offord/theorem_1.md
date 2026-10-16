@@ -60,6 +60,7 @@ even $N$; the displayed center also handles odd $N$. A closed interval
 of length two does not satisfy the theorem: for $N=1,x_1=1$, the interval
 $[-1,1]$ contains two assignments, whereas $B_1=1$.
 
-**Bears on.** [[../wiki/problems/analysis/E0498/_index|Problem 498]]: proves the
-problem's bound $B_N$ when every input is real, since an open unit disk
-meets the real line in an open interval of length at most two.
+**Bears on.** Context only, as a possible anticoncentration technique for the
+Syracuse random variables of
+[[tao_2019_almost_all_orbits/_index|Tao (2019)]], as the
+[[erdos_1945_lemma_littlewood_offord/_index|source card]] explains.

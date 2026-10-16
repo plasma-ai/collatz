@@ -57,8 +57,3 @@ finite spaces and applications, Trans. Amer. Math. Soc. 379 (2026),
 no. 1, 137--156, doi:10.1090/tran/9483, read in the author's
 manuscript identified on the [[nagy_pach_tomon_2026_hyperplane_covers_finite_spaces/_index|source card]]; Theorem 8.1 is on p. 14, its proof on pp. 15--16.
 Page numbers are the manuscript's.
-
-## Bears on
-
-No Erdős problem: the paper names none, and no problem page of the
-corpus is stated in terms of this result.

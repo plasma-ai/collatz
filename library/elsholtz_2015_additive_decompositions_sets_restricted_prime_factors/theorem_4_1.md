@@ -98,7 +98,7 @@ Lemmas 3.1-3.4 (pp. 7-9); Propositions 4.2, 4.3 and 4.5 (pp. 14-15).
 
 ## Bears on
 
-No Erdős problem is recorded for this result. The paper derives
+The paper derives
 [[elsholtz_2015_additive_decompositions_sets_restricted_prime_factors/theorem_2_1|Theorem 2.1]]
 and
 [[elsholtz_2015_additive_decompositions_sets_restricted_prime_factors/theorem_2_4|Theorem 2.4]]

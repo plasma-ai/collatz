@@ -99,8 +99,7 @@ elementary and based on ideas of Erdős and Heilbronn 1964
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0540/_index|Problem 540]]: an input
-  only. Theorem 2 is the lower bound that the proof of
-  [[olson_1968_addition_theorem_modulo/theorem_1|Theorem 1]]
-  (pp. 46--47) applies to the two halves of the residues; it does not by itself
-  give a nonempty zero-sum subset.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|padic_depth_wall]]:
+  context only, a possible lemma for covering residues by cycle-equation
+  carries modulo primes dividing $2^A-3^K$, as the
+  [[olson_1968_addition_theorem_modulo/_index|source digest]] says.

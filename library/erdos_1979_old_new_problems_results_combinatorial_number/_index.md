@@ -1,14 +1,20 @@
 ---
 name: erdos_1979_old_new_problems_results_combinatorial_number
+title: "Erdős–Graham (1979): Old and new problems and results in combinatorial number theory: van der Waerden's theorem and related topics"
 desc: |
   A survey chapter collecting problems and results around van der Waerden's
   theorem, arithmetic progressions and related combinatorial number theory.
+  It reports the Erdős–Klarner–Rado theorem that sets closed under maps
+  a_i x + b_i with sum 1/a_i < 1 have density zero: context for the
+  affine-semigroup form of the 3x+1 problem.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T01:29:58Z
 ---
 
-# erdos_1979_old_new_problems_results_combinatorial_number
+# Erdős–Graham (1979): Old and new problems and results in combinatorial number theory: van der Waerden's theorem and related topics
 
 [[_index|..]]
 
@@ -34,39 +40,29 @@ remarks on Erdos's 1963 collection). Section 2 introduces W(n), the van der
 Waerden function for two-colorings, notes that all known proofs give bounds not
 even primitive recursive, and proceeds through the surrounding circle of
 questions on arithmetic progressions in colorings and in dense sets. The
-chapter is the source cited by a large number of erdosproblems.com entries: it
-is where many of the listed problems on arithmetic progressions, van der Waerden
+chapter is where many problems on arithmetic progressions, van der Waerden
 and Szemeredi-type statements, monochromatic structures in partitions, and the
 associated density and Ramsey-type questions were first stated or given their
-current status, rather than a paper proving a single theorem. Statements about what was
-known in this digest describe the paper's 1979 context. The problem links
-below were checked against the chapter's twenty pages; problems the chapter
-does not state, whose erdosproblems.com pages cite the 1980 monograph [ErGr80]
-(its pp. 26--94) and not this chapter, are not linked. Because the text is a
-problem list, the specific numbered results are references to other papers
-rather than new theorems proved here. Problem 289, the question whether $1$
-is a sum of reciprocals over $k$ separated blocks of consecutive integers, is
-not linked: the chapter's twenty pages (text layer searched; the plan on
-printed p. 326 read on the page image) contain no unit-fraction passage, and
-the question's passage is printed p. 34 of the 1980 monograph.
+current status, rather than a paper proving a single theorem. Statements about
+what was known in this digest describe the paper's 1979 context. Because the
+text is a problem list, the specific numbered results are references to other
+papers rather than new theorems proved here.
 
 Source: <https://users.renyi.hu/~p_erdos/1979-07.pdf>. The copy read for this
 card is the 20-page PDF of 1,593,809 bytes; no notice is printed in it; the
 e-periodica volume page for L'Enseignement Mathématique (2) 25 (1979),
 identifier ens-001:1979:25, shows no rights statement and does not list the
-article (read 2026-10-02), and e-periodica's terms page, which speaks for every
-item erdosproblems.com hosts, states that "The rights usually lie with the
-publishers or the external rights holders" and that the documents are "freely
-available for individuals to use for private, non-commercial and educational
-purposes", naming no Creative Commons license
+article (read 2026-10-02), and e-periodica's terms page states that "The
+rights usually lie with the publishers or the external rights holders" and
+that the documents are "freely available for individuals to use for private,
+non-commercial and educational purposes", naming no Creative Commons license
 (https://www.e-periodica.ch/digbib/terms?lang=en, read 2026-10-02), every other
 right reserved.
 
 ## Checked plane-coloring passage
 
 The [[erdos_1979_old_new_problems_results_combinatorial_number/conjecture_p331|question on printed pp. 330–331]]
-is the historical source for [[../wiki/problems/discrete_geometry/E0188/_index|Problem 188]].
-It reappears on pp. 14–15 of the
+reappears on pp. 14–15 of the
 [[erdos_1980_old_new_problems_results_combinatorial_number_theory/_index|1980 monograph]].
 Both passages leave the blue progression's step unspecified. The separate
 [[erdos_1979_old_new_problems_results_combinatorial_number/unit_step_qualification|complete van der Waerden deduction]]
@@ -89,16 +85,13 @@ observation that $h(d)<cd$ is forced, the Petruska--Szemerédi
 [Pe-Sz ($\infty$)] improvement to $h(d)<cd^{1/2}$, and Beck's [Bec (xx)]
 very recent bound $h(d)<\frac{(1+o(1))\log d}{\log2}$; van der Waerden's
 theorem gives $h(d)\to\infty$, and the authors say they have no usable
-lower bound. This is the question of
-[[../wiki/problems/ramsey_theory/E0187/_index|Problem 187]]; the bibliography lists
-[Pe-Sz ($\infty$)] as unpublished and leaves [Bec (xx)] blank.
+lower bound. The bibliography lists [Pe-Sz ($\infty$)] as unpublished and
+leaves [Bec (xx)] blank.
 
 The second is the question "Is it true that for any partition of the pairs
 of positive integers into two classes, the sums $\sum_{x\in X}\frac1{\log x}$
 are unbounded where $X$ ranges over all subsets which have all pairs
-belonging to one class?" This is the question of [[../wiki/problems/ramsey_theory/E0191/_index|Problem 191]], for which
-erdosproblems.com cites this page; the chapter's vertex set is all the positive
-integers, where erdosproblems.com starts at $2$.
+belonging to one class?"
 
 ## The non-averaging passage on printed p. 334 (PDF p. 10)
 
@@ -112,149 +105,98 @@ is a non-averaging sequence $1\le a_1<\ldots<a_r\le n$, i.e., no $a_i$ is
 the arithmetic mean of other $a_j$'s." The chapter records the
 Erdős--Straus [Er-Str (70)] bounds $\exp(c\sqrt{\log n})<F(n)<n^{2/3}$ and
 Abbott's [Ab (75)] then new lower bound $F(n)>n^{1/10}$, which the authors
-call unexpected, and asks for the correct exponent. This is the question of
-[[../wiki/problems/additive_combinatorics/E0186/_index|Problem 186]], for which
-erdosproblems.com cites this page; the bibliography resolves [Er-Str (70)] to
-Erdős and Straus, Nonaveraging sets II (Colloq. Math. Soc. János Bolyai, 1970)
-and [Ab (75)] to Abbott's Aberdeen 1975 note, neither held.
+call unexpected, and asks for the correct exponent. The bibliography resolves
+[Er-Str (70)] to Erdős and Straus, Nonaveraging sets II (Colloq. Math. Soc.
+János Bolyai, 1970) and [Ab (75)] to Abbott's Aberdeen 1975 note, neither
+held.
 
-**Bears on.** [[../wiki/problems/unit_fractions/E0046/_index|#46]] (a
-problem-list association, checked in the text layer of all twenty pages: the
-chapter carries no passage on splitting the integers into classes and finding a
-set of unit fractions summing to 1 inside one class; the problem's passage is on
-printed p. 36 of the 1980 monograph (PDF p. 32 of the copy read for
-[[erdos_1980_old_new_problems_results_combinatorial_number_theory/_index|the monograph's card]]),
-"Suppose we arbitrarily split the integers into r classes. Is it true that
-some element of X belongs entirely to one class?", read on the page image,
-not in this chapter),
-[[../wiki/problems/additive_combinatorics/E0140/_index|#140]] (printed p. 327, PDF p. 3, page image:
-whether $r_k(n)=o(n/(\log n)^t)$ for every $t$, this problem being the case
-$k=3$),
-[[../wiki/problems/unit_fractions/E0294/_index|#294]] (a problem-list
-association, checked in the text layer of all twenty pages: the chapter carries
-no passage on the least integer not occurring as the smallest denominator in a
-unit-fraction representation of 1 with denominators at most n; the problem's
-passage is on printed p. 35 of the 1980 monograph (PDF p. 31 of the copy read for
-[[erdos_1980_old_new_problems_results_combinatorial_number_theory/_index|the monograph's card]]),
-"Denote by k_r(n) the least integer which does not occur as x_r in any {x_1,
-..., x_t} in X with x_1 < ... < x_t <= n", with the bounds k_1(n) < cn log
-log n / log n and k_1(n) < cn / log n, read on the page image, not in this
-chapter),
-[[../wiki/problems/integer_sequences/E0467/_index|#467]] (a problem-list association,
-checked on the page images and in the text layer of all
-twenty pages, claims checked for the plan and the covering passages: the
-chapter's plan on printed p. 326, PDF p. 2, announces the monograph's
-covering-congruence chapter; the chapter's own covering passages, printed
-pp. 334--335, PDF pp. 10--11, concern disjoint coverings by generalized
-arithmetic progressions, not residue classes modulo primes; the two-class
-prime covering question of the problem is not in this chapter but on
-printed p. 93 of the 1980 monograph),
-[[../wiki/problems/additive_combinatorics/E1112/_index|#1112]] (printed p. 334, PDF p. 10, page image:
-for every sequence with $b_1\ge5$ and $b_{i+1}\ge2b_i$, a set with consecutive
-gaps 2 or 3 whose sumset $A+A$ misses every $b_i$, and whether the same can
-hold for $A+A+A$ or more summands, which is not known),
-[[../wiki/problems/ramsey_theory/E0187/_index|#187]] (printed p. 333, PDF p. 9, page image:
-Cohen's question on $h(d)$ with the Petruska--Szemerédi and Beck bounds as
-reported in 1979),
-[[../wiki/problems/ramsey_theory/E0191/_index|#191]] (printed p. 333, PDF p. 9, page image:
-the unbounded sums $\sum1/\log x$ over monochromatic complete sets),
-[[../wiki/problems/additive_combinatorics/E0186/_index|#186]] (printed p. 334, PDF p. 10,
-page image: the non-averaging function $F(n)$ with the Erdős--Straus bounds
-$\exp(c\sqrt{\log n})<F(n)<n^{2/3}$ and Abbott's $F(n)>n^{1/10}$, recorded
-above; the erdosproblems.com key [ErGr79, p. 334]),
-[[../wiki/problems/additive_combinatorics/E0003/_index|#3]] (printed p. 327, PDF p. 3, page image:
-whether a set of positive integers whose reciprocal sum diverges must contain
-arbitrarily long A.P.'s, with Erdős's prize offer),
-[[../wiki/problems/discrepancy/E0067/_index|#67]] (printed p. 332, PDF p. 8, page image:
-whether for every $\pm1$ function $g$ and every $c$ some $d$ and $m$ give
-$|\sum_{k\le m}g(kd)|>c$, growth $c\log n$ being the best hoped for),
-[[../wiki/problems/additive_combinatorics/E0138/_index|#138]] (printed pp. 326 and 331, PDF pp. 2 and 7, page images:
-the van der Waerden function $W(n)$, Berlekamp's bound $W(n+1)>n2^n$ for prime
-$n$, and the remark that $\lim W(n)^{1/n}=\infty$ seems likely),
-[[../wiki/problems/additive_combinatorics/E0168/_index|#168]] (printed p. 336, PDF p. 12, page image:
-the limiting density, known to exist, of a largest subset of $\{1,\ldots,n\}$
-containing no $x$, $2x$ and $3x$ together, and the request to prove it
-irrational),
-[[../wiki/problems/additive_combinatorics/E0169/_index|#169]] (printed pp. 327--328, PDF pp. 3--4, page images:
-$\alpha_k$, the supremum of $\sum1/a$ over sets with no $k$-term A.P.,
-Gerver's lower bound, and whether $\alpha_k/\log W(k)\to\infty$),
-[[../wiki/problems/additive_combinatorics/E0171/_index|#171]] (printed pp. 328--329, PDF pp. 4--5, page images:
-the density form of the Hales--Jewett theorem, true for $t=2$ by Sperner's
-theorem and wide open for $t\ge3$),
-[[../wiki/problems/ramsey_theory/E0172/_index|#172]] (printed pp. 329--330, PDF pp. 5--6, page images:
-after Hindman's two- and seven-class partitions, whether every partition of
-the positive integers into finitely many classes has arbitrarily large finite
-sets whose pair sums $x_i+x_j$ and pair products $x_ix_j$ of distinct elements
-lie in one class, called completely open),
-[[../wiki/problems/discrete_geometry/E0173/_index|#173]] (printed p. 330, PDF p. 6, page image:
-the conjecture that for every partition of the plane into two classes some
-class contains congruent copies of all 3-point sets, except possibly one
-equilateral triangle),
-[[../wiki/problems/discrete_geometry/E0174/_index|#174]] (printed p. 330, PDF p. 6, page image:
-Ramsey configurations, which include the vertex sets of bricks and must lie on
-a sphere, with the unofficial consensus, not backed by strong evidence, that
-they are just the subsets of bricks),
-[[../wiki/problems/discrepancy/E0176/_index|#176]] (printed p. 331, PDF p. 7, page image:
-$f(n,k)$, forcing an $n$-term A.P. on which the first class outnumbers the
-second by more than $k$, and whether $\lim f(n,cn)^{1/n}$,
-$\lim f(n,\sqrt n)^{1/n}$ and even $\lim f(n,1)^{1/n}$ are finite),
-[[../wiki/problems/discrepancy/E0177/_index|#177]] (printed p. 332, PDF p. 8, page image:
-the Cantor--Erdős--Schreiber--Straus function $h(d)$ bounding the sums of a
-$\pm1$ function along progressions of difference at most $d$, with no good
-lower bound known),
-[[../wiki/problems/discrepancy/E0178/_index|#178]] (printed p. 332, PDF p. 8, page image:
-the same question for any infinite family of infinite sets $A_k$, which the
-authors expect to have an affirmative answer),
-[[../wiki/problems/additive_combinatorics/E0179/_index|#179]] (printed pp. 332--333, PDF pp. 8--9, page images:
-$f_r(n;s)$, with the guess $f_3(n;s)=o(n^2)$ for $s=o(\log n)$, false for
-$s>\varepsilon\log n$, and even $f_3(n;4)=o(n^2)$ unproved),
-[[../wiki/problems/discrete_geometry/E0188/_index|#188]] (printed pp. 330--331,
-PDF pp. 6--7, the
-[[erdos_1979_old_new_problems_results_combinatorial_number/conjecture_p331|plane-coloring question]]),
-[[../wiki/problems/discrete_geometry/E0189/_index|#189]] (printed p. 331, PDF p. 7, page image:
-given that every finite coloring of the plane has a class containing triangles
-of every area, whether the same holds for rectangles or parallelograms; it
-fails for rhombuses),
-[[../wiki/problems/additive_combinatorics/E0190/_index|#190]] (printed p. 333, PDF p. 9, page image:
-$H(n)$, forcing an $n$-term A.P. whose terms lie in one class or all in
-different classes, with $H(n)^{1/n}\to\infty$ easy and $H(n)^{1/n}/n\to\infty$
-perhaps much harder),
-[[../wiki/problems/additive_combinatorics/E0192/_index|#192]] (printed p. 336, PDF p. 12, page image:
-increasing unit-step lattice sequences, which in the plane can avoid 5-term
-but not 4-term A.P.'s and in $\mathbb{E}^5$ can avoid 3-term ones,
-$\mathbb{E}^3$ and $\mathbb{E}^4$ being open),
-[[../wiki/problems/discrete_geometry/E0193/_index|#193]] (printed p. 337, PDF p. 13, page image:
-Gerver and Ramsey's $S$-walks, and whether some infinite $S$-walk in
-$\mathbb{Z}^3$ with $S$ finite has no three collinear points),
-[[../wiki/problems/additive_combinatorics/E0194/_index|#194]] (printed p. 338, PDF p. 14, page image:
-whether every ordering of the reals contains a monotone $k$-term A.P. for
-every $k$),
-[[../wiki/problems/additive_combinatorics/E0195/_index|#195]] (printed pp. 337--338, PDF pp. 13--14, page images:
-monotone A.P.'s in permutations of all the integers, where less is known, and
-Odda's result that monotone 7-term A.P.'s can be avoided in the
-singly-infinite case),
-[[../wiki/problems/additive_combinatorics/E0196/_index|#196]] (printed p. 337, PDF p. 13, page image:
-whether every permutation of the positive integers contains a monotone 4-term
-A.P., called completely open, increasing 3-term A.P.'s being unavoidable and
-monotone 5-term ones avoidable),
-[[../wiki/problems/additive_combinatorics/E0197/_index|#197]] (printed p. 338, PDF p. 14, page image:
-whether the positive integers split into two sets each of which can be
-permuted to avoid monotone 3-term A.P.'s, three sets being possible),
-[[../wiki/problems/additive_combinatorics/E0198/_index|#198]] (printed p. 339, PDF p. 15, page image:
-the chapter's report that Baumgartner proved Erdős's conjecture that the
-complement of a sequence of positive integers with all sums $a+a'$ distinct
-contains an infinite A.P.; the problem page records the answer as no, and
-[[additive_combinatorics/baumgartner_1975_partitioning_vector_spaces/_index|Baumgartner's 1975 paper]]
-states no Sidon theorem),
-[[../wiki/problems/additive_combinatorics/E0199/_index|#199]] (printed p. 339, PDF p. 15, page image:
-Erdős's question whether the complement of a set of reals with no 3-term A.P.
-must contain an infinite A.P., answered no by R. O. Davies under the continuum
-hypothesis and by Baumgartner without it),
-[[../wiki/problems/additive_combinatorics/E0200/_index|#200]] (printed p. 339, PDF p. 15, page image:
-whether the longest A.P. of primes below $x$ has length $o(\log x)$, only
-$(1+o(1))\log x$ following from the prime number theorem),
-[[../wiki/problems/additive_combinatorics/E0201/_index|#201]] (printed p. 333, PDF p. 9, page image:
-Abbott, Liu and Riddell's $g_k(n)$ and whether $r_3(n)/g_3(n)\to1$)
+## Further passages
+
+Each passage below was read on the page image of the printed page named.
+
+- Printed pp. 326 and 331 (PDF pp. 2 and 7): the van der Waerden function
+  $W(n)$, Berlekamp's bound $W(n+1)>n2^n$ for prime $n$, and the remark that
+  $\lim W(n)^{1/n}=\infty$ seems likely.
+- Printed p. 327 (PDF p. 3): whether $r_k(n)=o(n/(\log n)^t)$ for every $t$.
+- Printed p. 327 (PDF p. 3): whether a set of positive integers whose
+  reciprocal sum diverges must contain arbitrarily long A.P.'s, with Erdős's
+  prize offer.
+- Printed pp. 327--328 (PDF pp. 3--4): $\alpha_k$, the supremum of
+  $\sum1/a$ over sets with no $k$-term A.P., Gerver's lower bound, and whether
+  $\alpha_k/\log W(k)\to\infty$.
+- Printed pp. 328--329 (PDF pp. 4--5): the density form of the Hales--Jewett
+  theorem, true for $t=2$ by Sperner's theorem and wide open for $t\ge3$.
+- Printed pp. 329--330 (PDF pp. 5--6): after Hindman's two- and seven-class
+  partitions, whether every partition of the positive integers into finitely
+  many classes has arbitrarily large finite sets whose pair sums $x_i+x_j$
+  and pair products $x_ix_j$ of distinct elements lie in one class, called
+  completely open.
+- Printed p. 330 (PDF p. 6): the conjecture that for every partition of the
+  plane into two classes some class contains congruent copies of all 3-point
+  sets, except possibly one equilateral triangle.
+- Printed p. 330 (PDF p. 6): Ramsey configurations, which include the vertex
+  sets of bricks and must lie on a sphere, with the unofficial consensus, not
+  backed by strong evidence, that they are just the subsets of bricks.
+- Printed p. 331 (PDF p. 7): $f(n,k)$, forcing an $n$-term A.P. on which the
+  first class outnumbers the second by more than $k$, and whether
+  $\lim f(n,cn)^{1/n}$, $\lim f(n,\sqrt n)^{1/n}$ and even
+  $\lim f(n,1)^{1/n}$ are finite.
+- Printed p. 331 (PDF p. 7): given that every finite coloring of the plane
+  has a class containing triangles of every area, whether the same holds for
+  rectangles or parallelograms; it fails for rhombuses.
+- Printed p. 332 (PDF p. 8): whether for every $\pm1$ function $g$ and every
+  $c$ some $d$ and $m$ give $|\sum_{k\le m}g(kd)|>c$, growth $c\log n$ being
+  the best hoped for.
+- Printed p. 332 (PDF p. 8): the Cantor--Erdős--Schreiber--Straus function
+  $h(d)$ bounding the sums of a $\pm1$ function along progressions of
+  difference at most $d$, with no good lower bound known, and the same
+  question for any infinite family of infinite sets $A_k$, which the authors
+  expect to have an affirmative answer.
+- Printed pp. 332--333 (PDF pp. 8--9): $f_r(n;s)$, with the guess
+  $f_3(n;s)=o(n^2)$ for $s=o(\log n)$, false for $s>\varepsilon\log n$, and
+  even $f_3(n;4)=o(n^2)$ unproved.
+- Printed p. 333 (PDF p. 9): $H(n)$, forcing an $n$-term A.P. whose terms
+  lie in one class or all in different classes, with $H(n)^{1/n}\to\infty$
+  easy and $H(n)^{1/n}/n\to\infty$ perhaps much harder.
+- Printed p. 333 (PDF p. 9): Abbott, Liu and Riddell's $g_k(n)$ and whether
+  $r_3(n)/g_3(n)\to1$.
+- Printed p. 334 (PDF p. 10): for every sequence with $b_1\ge5$ and
+  $b_{i+1}\ge2b_i$, a set with consecutive gaps 2 or 3 whose sumset $A+A$
+  misses every $b_i$, and whether the same can hold for $A+A+A$ or more
+  summands, which is not known.
+- Printed p. 336 (PDF p. 12): the limiting density, known to exist, of a
+  largest subset of $\{1,\ldots,n\}$ containing no $x$, $2x$ and $3x$
+  together, and the request to prove it irrational.
+- Printed p. 336 (PDF p. 12): increasing unit-step lattice sequences, which
+  in the plane can avoid 5-term but not 4-term A.P.'s and in $\mathbb{E}^5$
+  can avoid 3-term ones, $\mathbb{E}^3$ and $\mathbb{E}^4$ being open.
+- Printed p. 337 (PDF p. 13): Gerver and Ramsey's $S$-walks, and whether some
+  infinite $S$-walk in $\mathbb{Z}^3$ with $S$ finite has no three collinear
+  points.
+- Printed p. 337 (PDF p. 13): whether every permutation of the positive
+  integers contains a monotone 4-term A.P., called completely open,
+  increasing 3-term A.P.'s being unavoidable and monotone 5-term ones
+  avoidable.
+- Printed pp. 337--338 (PDF pp. 13--14): monotone A.P.'s in permutations of
+  all the integers, where less is known, and Odda's result that monotone
+  7-term A.P.'s can be avoided in the singly-infinite case.
+- Printed p. 338 (PDF p. 14): whether every ordering of the reals contains a
+  monotone $k$-term A.P. for every $k$.
+- Printed p. 338 (PDF p. 14): whether the positive integers split into two
+  sets each of which can be permuted to avoid monotone 3-term A.P.'s, three
+  sets being possible.
+- Printed p. 339 (PDF p. 15): the chapter's report that Baumgartner proved
+  Erdős's conjecture that the complement of a sequence of positive integers
+  with all sums $a+a'$ distinct contains an infinite A.P.; J. E.
+  Baumgartner, Partitioning vector spaces, J. Combin. Theory Ser. A 18
+  (1975), states no Sidon theorem.
+- Printed p. 339 (PDF p. 15): Erdős's question whether the complement of a
+  set of reals with no 3-term A.P. must contain an infinite A.P., answered no
+  by R. O. Davies under the continuum hypothesis and by Baumgartner without
+  it.
+- Printed p. 339 (PDF p. 15): whether the longest A.P. of primes below $x$
+  has length $o(\log x)$, only $(1+o(1))\log x$ following from the prime
+  number theorem.
 
 **Results.**
 
@@ -271,3 +213,39 @@ Abbott, Liu and Riddell's $g_k(n)$ and whether $r_3(n)/g_3(n)\to1$)
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result, for the affine-semigroup form of
+the 3x+1 problem. On printed pp. 338--339 (PDF pp. 14--15, read in a text
+conversion of the copy named above; claims checked for the statements
+reported) the chapter surveys work of Hoffman, Klarner and Rado on
+$\langle R:A\rangle$, the smallest set containing $A$ and closed under a set
+$R$ of linear operations on the nonnegative integers. For
+$R=\{a_1x+b_1,\ldots,a_rx+b_r\}$ it reports the theorem of Erdős, Klarner and
+Rado, cited to
+[[klarner_1974_arithmetic_properties_certain_recursively_defined_sets/_index|Klarner and Rado (1974)]],
+that $\langle R:A\rangle$ has density $0$ when $\sum_k1/a_k<1$; it calls the
+case $\sum_k1/a_k=1$ not completely understood and says that it depends, for
+example, on whether the maps $x\mapsto a_ix+b_i$ generate a free semigroup
+under composition.
+[[lagarias_2016_erdos_klarner_3x1_problem/_index|Lagarias (2016)]] traces
+this line of work to the 3x+1 problem and restates the conjecture as an
+orbit statement for the semigroup the inverse maps $2x$ and $(2x-1)/3$
+generate;
+[[applegate_lagarias_2006_semigroup/_index|Applegate and Lagarias (2006)]]
+treat a multiplicative relaxation, the semigroup of positive rationals
+generated by step ratios, and
+[[misiurewicz_rodrigues_2005_real_3x1/_index|Misiurewicz and Rodrigues (2005)]]
+the free semigroup of the two branch maps $x/2$ and $(3x+1)/2$ acting on the
+positive reals. The density criterion does not reach the predecessor trees
+behind
+[[../wiki/research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|the density-zero door on L9]],
+which needs uniform upper bounds on the predecessor trees of alien roots: the
+inverse maps have reciprocal multipliers $1/2$ and $3/2$, summing to $2$, and
+$(2x-1)/3$ is not an integer affine map. The passages on generalized A.P.'s
+$[\alpha n+\beta]$ on printed pp. 334--335 (PDF pp. 10--11, read the same
+way), Pollington's theorem that no sequence with $b_{k+1}/b_k\ge c>1$ hits
+every generalized A.P. and the results of Beatty and Uspensky on partitions
+of the positive integers into sequences $[\alpha n]$, are further context. No
+lead or claim consumes the chapter.

@@ -57,19 +57,16 @@ paper says immediately gives the theorem.
 [[alexeev_2026_short_proofs_combinatorics_number_theory/theorem_4_2|Theorem 4.2]],
 the paper's form of a corollary of Banks, Freiberg and Turnage-Butterbaugh
 (Acta Arith. 167, 2015, Corollary 3), which rests on the work of Maynard
-([[primes/maynard_2015_small_gaps_between_primes/_index|maynard_2015_small_gaps_between_primes]])
-and Tao; and Dirichlet's approximation theorem.
+(Maynard (2015), *Small gaps between primes*) and Tao; and Dirichlet's
+approximation theorem.
 
 ## Bears on
 
-- [[../wiki/problems/discrepancy/E0997/_index|Problem 997]]: the problem
-  asks whether, for every $\alpha$, the sequence $\{\alpha p_n\}$ is not
-  well-distributed. The theorem answers yes for every real $\alpha$. The
-  paper's definition takes closed intervals $[a,b]\subseteq[0,1]$ and the
-  limit of a supremum; the problem's statement takes every interval
-  $I\subseteq[0,1]$ in an $\epsilon$ form. Champagne, Lê, Liu and Wooley
+- [[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]:
+  weak context only; both concern the distribution modulo 1 of a real
+  multiple of a fixed sequence, as the
+  [[alexeev_2026_short_proofs_combinatorics_number_theory/_index|source card]]
+  says. The paper reports (p. 5) that Champagne, Lê, Liu and Wooley
   ([[champagne_2024_well_distribution_modulo_one_primes/_index|champagne_2024_well_distribution_modulo_one_primes]])
-  had earlier proved, as the paper reports (p. 5), that some irrational such
-  $\alpha$ exists. The claim page
-  [[../wiki/problems/discrepancy/E0997/claims/2026_03_31_alexeev_putterman_sawhney_sellke_valiant|Alexeev, Putterman, Sawhney, Sellke and Valiant 2026]]
-  records it.
+  had earlier proved that some irrational $\alpha$ makes $(\{\alpha p_n\})$
+  not well-distributed.

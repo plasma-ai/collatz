@@ -82,16 +82,10 @@ which the paper states without details.
 
 ## Bears on
 
-- [[../wiki/problems/discrepancy/E0176/_index|Problem 176]]: the paper's
-  $B(\varepsilon,n)$ uses the same non-strict condition as the problem's
-  $N(k,\ell)$, with $\ell=\varepsilon k$. The following reading is this
-  page's and not the paper's: if $0<c\le1$, $n\ge2$ and $k$ is an integer
-  with $k\ge100\,000\log n/c^2$, Theorem III gives a split of $[1,n]$ in
-  which every $k$-term progression has sum of absolute value below $ck$, so
-  $N(k,ck)>n$. That is a lower bound exponential in $c^2k$; the problem asks
-  for upper bounds, and the bound settles none of its displayed questions.
-  The paper states no bound in the form $N(k,ck)>(1+\alpha_c)^k$ that the
-  erdosproblems.com commentary attributes to it; that form's limit $\sqrt2-1$ as
-  $c\to1$ matches the base of the van der Waerden lower bound (8) the paper
-  records, not Theorem III. The reading above has not been checked by review
-  or formalization.
+- [[tao_2016_erdos_discrepancy/_index|Tao (2016)]]: context only, for its
+  limited reading of discrepancy on Collatz parity words; the source card
+  states the tie. The following reading is this page's and not the paper's:
+  if $0<c\le1$, $n\ge2$ and $k$ is an integer with $k\ge100\,000\log n/c^2$,
+  Theorem III gives a split of $[1,n]$ in which every $k$-term progression
+  has sum of absolute value below $ck$. The reading has not been checked by
+  review or formalization.

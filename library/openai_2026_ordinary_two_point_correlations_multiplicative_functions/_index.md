@@ -1,17 +1,20 @@
 ---
 name: openai_2026_ordinary_two_point_correlations_multiplicative_functions
+title: "OpenAI (2026): Ordinary two-point correlations of multiplicative functions"
 desc: |
-  An 87-page manuscript of the OpenAI mathematics release claiming the ordinary
-  two-point Chowla conjecture, with a power-of-logarithm saving for Liouville
-  correlations along fixed nonproportional affine forms, and the binary
-  corrected Elliott conjecture for ordinary averages, both by divisor-graph
-  trace bounds; it names no Erdős problem.
+  An unrefereed release manuscript claiming the ordinary two-point Chowla
+  conjecture, with a power-of-logarithm saving for Liouville correlations along
+  fixed nonproportional affine forms, and the binary corrected Elliott
+  conjecture for ordinary averages; claims checked only. Context for the
+  logarithmically averaged correlation input of Tao's Erdős discrepancy proof.
+tags: []
+sources: []
 license: Apache-2.0
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-12T23:13:55Z
 ---
 
-# openai_2026_ordinary_two_point_correlations_multiplicative_functions
+# OpenAI (2026): Ordinary two-point correlations of multiplicative functions
 
 [[_index|..]]
 
@@ -134,8 +137,7 @@ the Möbius specializations have no comparator statement. The release's catalog
 entry for this manuscript, under its `status.main_results`, and its `review`
 field reads `status: unchecked`. All of this is read statically from the
 release's Lean page and comparator files; nothing was built, replayed or
-audited for fidelity in this repository. No Lean file here is a proof of any
-Erdős problem.
+audited for fidelity in this repository.
 
 **Companions.** The release groups this manuscript alone in its family; it has
 no companion manuscript and no earlier dated version in the release. In a
@@ -380,13 +382,18 @@ folder.
 
 ## Bears on
 
-The manuscript names no Erdős problem, and no problem page is identified as
-using it. The nearest pages were read and none gives a row of the allowed
-kinds. Problems 371 and 928, on the largest prime factors of $n$ and $n+1$,
-are recorded as solved through the release's joint Dickman manuscript, which
-does not cite this one. The open natural-density variant of Problem 1201 is
-reached on its page only by a rejected conditional claim, under an unproven
-hypothesis (named LPD there) on the joint distribution of the large prime
-divisors of many consecutive integers at every scale, and only for
-$\epsilon<1/2$; Theorem 1.2 concerns two fixed multiplicative functions and
-supplies no such asymptotic.
+**Bears on.** Indirect: context for the correlation input of
+[[tao_2016_erdos_discrepancy/_index|Tao's Erdős discrepancy theorem]], which the
+library holds as a constraint on Collatz orbit-word models. Tao's proof reduces
+the discrepancy problem to random completely multiplicative functions and then
+applies a logarithmically averaged, nonasymptotic form of the binary Elliott
+conjecture (his Theorem 1.10, from his two-point paper); he remarks that a
+direct lower bound (2.4) for deterministic completely multiplicative functions,
+the reduction the Polymath5 project preferred, would seem to need that
+logarithmic averaging removed. This manuscript claims the binary corrected
+Elliott conjecture with ordinary averages (Theorem 1.2) and, for the Liouville
+function, a power-of-logarithm saving (Theorem 1.1). It proves no discrepancy
+bound, whether its ordinary averages give (2.4) is not examined here, and
+nothing in it concerns Collatz orbits; its claims are unrefereed and checked
+for statement only. The source is context, not a consumed result. No lead
+consumes it.

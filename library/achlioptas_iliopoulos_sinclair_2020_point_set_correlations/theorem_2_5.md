@@ -76,7 +76,3 @@ Lovász Local Lemma: point to set correlations and their algorithmic
 applications, arXiv:1805.02026v4 (2020); preliminary version in FOCS 2019,
 pp. 725--744, doi:10.1109/FOCS.2019.00049; the edition read is named on the
 [[achlioptas_iliopoulos_sinclair_2020_point_set_correlations/_index|source card]].
-
-## Bears on
-
-No Erdős problem: the paper names none.

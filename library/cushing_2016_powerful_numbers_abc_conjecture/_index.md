@@ -1,14 +1,20 @@
 ---
 name: cushing_2016_powerful_numbers_abc_conjecture
+title: "Cushing–Pascoe (2016): Powerful numbers and the ABC-conjecture"
 desc: |
-  Assuming the abc conjecture, powerful numbers occur near a factorial only
-  finitely often and coprime progressions hold finitely many powerful triples.
+  An expository note: assuming abc, powerful numbers lie within a fixed
+  distance of a factorial only finitely often, and a coprime arithmetic
+  progression holds finitely many powerful triples; 2^n + 1 powerful only
+  finitely often is posed as an exercise. Genre context for the abc-radical
+  bounds on 2^A - 3^K in the corpus's conditional leads.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T16:39:21Z
 ---
 
-# cushing_2016_powerful_numbers_abc_conjecture
+# Cushing–Pascoe (2016): Powerful numbers and the ABC-conjecture
 
 [[_index|..]]
 
@@ -75,22 +81,6 @@ Theorem 5.2 and the Section 6 exercises, read clause by clause on the page
 images; the proofs were read for structure only, and nothing here is
 independently reviewed.
 
-**Bears on.** [[../wiki/problems/diophantine_problems/E0936/_index|#936]]:
-Theorem 4.1 with $k=1$ gives, assuming abc, that $n!+1$ and $n!-1$ are
-powerful for only finitely many $n$; the $n!+1$ case is proved as Lemma 4.3,
-and the $n!-1$ case rests on Exercise 4.4, left to the reader. That $2^n+1$ is
-powerful only finitely often is posed as an exercise and not proved, and
-$2^n-1$ is not treated.
-[[../wiki/problems/diophantine_problems/E0364/_index|#364]]: Theorem 5.2 for
-the progression of positive integers gives, assuming abc, only finitely many
-triples of consecutive powerful integers, a finiteness statement that does not
-answer whether any such triple exists.
-[[../wiki/problems/factorials_binomials/E0398/_index|#398]]: since squares are
-powerful, Lemma 4.3 with $k=1$ gives, assuming abc, only finitely many
-solutions of $n!+1=x^2$, which the introduction (p. 2) recalls as Overholt's
-earlier result under abc; it does not answer whether the known solutions are
-the only ones.
-
 **Results.**
 
 - [[cushing_2016_powerful_numbers_abc_conjecture/theorem_4_1|Theorem 4.1]]
@@ -105,3 +95,20 @@ the only ones.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Genre context, not a consumed result: no claim or lead cites the
+paper. Its method throughout, applying the abc conjecture to a coprime triple
+whose radical is known to be small, is the device of the corpus's abc pages
+on $2^A-3^K$, and Section 6 (item 4, p. 7) poses as an exercise, with no
+proof, that $2^n+1$ is powerful only finitely often under abc.
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider/_index|L526's abc strip-collapse rider]]
+applies abc to $3^K+\Delta=2^A$ through the identity
+$\operatorname{rad}(2^A3^K|\Delta|)=6\operatorname{rad}(|\Delta|)$, and
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/market_proofs|the conditional-routes market's abc-radical proof]]
+derives from the triple $3^k+D=2^E$ the squarefull-excess bound
+$D/\operatorname{rad}D<6K_\epsilon^{1/(1+\epsilon)}2^{E\epsilon/(1+\epsilon)}$.
+The paper treats no equation in powers of 2 and 3, and its abc-conditional
+finiteness statements come with no explicit bound, so it adds no input to
+either page.

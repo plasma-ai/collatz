@@ -110,21 +110,7 @@ is at most $B_k+C(A-B_k)$ for every $k$, and letting $k\to\infty$ proves (4).
 
 ## Bears on
 
-- [[../wiki/problems/divisors/E0486/_index|Problem 486]]: when every $X_n$ is
-  the zero class, the problem's set is the complement of the proper multiples
-  of $A$; the theorem gives the set of all multiples a logarithmic density, and
-  the problem's
-  [[../wiki/problems/divisors/E0486/claims/1936_01_01_davenport_erdos|claim page for that case]]
-  reaches the problem's set from it through Behrend's bound on primitive sets,
-  a step the paper does not take. Other residue choices are not covered.
-- [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]]: when every
-  $a_i=0$, the problem's set is the complement of the multiples of the $n_i$,
-  so it has logarithmic density by the theorem. The paper does not state this
-  case, and its argument relies on the forbidden set being closed under taking
-  multiples, which fails for nonzero residues; the general problem is not
-  covered.
-- [[../wiki/problems/divisors/E1217/_index|Problem 1217]]: context only. The
-  problem's references list this paper, but it contains no divisibility-chain
-  result; the chain theorem is
-  [[davenport_1936_sequences_positive_integers/theorem_2|Theorem 2 of the 1936 paper]],
-  whose proof uses the logarithmic-density result reproved here.
+Context only, for
+[[../wiki/research/frontiers|the frontier map's section on positive-density convergence]];
+the [[davenport_1951_sequences_positive_integers/_index|source card]] states
+the tie.

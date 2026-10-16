@@ -60,7 +60,7 @@ pp. 3–26; the edition read is named on the
 
 None directly. Satz 2 bounds the singular pairs met in the count of $M(z)$
 on the way to
-[[mahler_1935_uber_den_grossten_primteiler_spezieller/satz_3|Satz 3]],
-which bears on
-[[../wiki/problems/arithmetic_functions/E0368/_index|Problem 368]] and
-[[../wiki/problems/arithmetic_functions/E0649/_index|Problem 649]].
+[[mahler_1935_uber_den_grossten_primteiler_spezieller/satz_3|Satz 3]]. The
+[[mahler_1935_uber_den_grossten_primteiler_spezieller/_index|source card]]
+places the paper beside
+[[beukers_1981_ramanujan_nagell/_index|Beukers (1981)]] as context only.

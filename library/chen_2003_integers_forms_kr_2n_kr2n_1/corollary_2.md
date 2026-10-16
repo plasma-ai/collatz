@@ -50,8 +50,6 @@ proof is the paper's one-line sketch on p. 318.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]: part (ii)
-  asserts, for each odd $r$ with $3\nmid r$, infinitely many primes $p$ for
-  which $p^{2r}$ is a Sierpinski number in the problem's sense. Its printed
-  support is the construction for Theorem 2(ii), noted on that page. The
-  corollary does not decide the problem.
+Context only, through
+[[chen_2003_integers_forms_kr_2n_kr2n_1/theorem_2|Theorem 2]], as the
+[[chen_2003_integers_forms_kr_2n_kr2n_1/_index|source card]] explains.

@@ -73,8 +73,3 @@ follows as at the end of the proof of
 
 [[teravainen_2018_binary_correlations_multiplicative_functions/theorem_1_4|Theorem 1.4]];
 the Burgess bound for character sums.
-
-## Bears on
-
-No Erdős problem page of the corpus concerns character sums over the values
-$n(n+h)$.

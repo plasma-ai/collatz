@@ -48,10 +48,3 @@ is, so the congruence persists up to $k_{p-2}'$.
 ## Dependencies
 
 Same-paper Lemma 2.1, Theorem 2.3(c) and Lemma 3.1; Wilson's theorem.
-
-## Bears on
-
-- [[../wiki/problems/unit_fractions/E0282/_index|Problem 282]]: for each odd
-  prime $p$, one explicit odd-denominator fraction on which the greedy odd
-  algorithm stops, with numerators $2,3,\dots,p-1,1$; this decides nothing
-  about termination in general.

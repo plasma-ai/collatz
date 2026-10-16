@@ -89,12 +89,6 @@ full, so nothing outside is used.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0476/_index|Problem 476]]:
-  the theorem does not mention the problem; it is the criterion from which
-  the paper derives
-  [[alon_1996_polynomial_method_restricted_sums_congruence_classes/proposition_1_2|Proposition 1.2]]
-  (with $h=\prod_{k\ge i>j\ge0}(x_i-x_j)$, whose nonzero set is the tuples
-  of pairwise distinct entries), and from that the problem's inequality as
-  [[alon_1996_polynomial_method_restricted_sums_congruence_classes/theorem_1_3|Theorem 1.3]]
-  and, more generally,
-  [[alon_1996_polynomial_method_restricted_sums_congruence_classes/theorem_3_3|Theorem 3.3]].
+- [[../wiki/theory/g0_cycles/L59_unipotent_transfer_matrix_identity/_index|L59]]:
+  context only, a possible technique for counting the residues mod p that
+  cycle numerators cover, as the source card says.

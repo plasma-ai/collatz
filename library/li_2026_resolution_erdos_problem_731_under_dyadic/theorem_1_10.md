@@ -70,12 +70,3 @@ and Corollary 1.6 (p. 6), hence
 [[li_2026_resolution_erdos_problem_731_under_dyadic/theorem_1_3|Theorem 1.3]]
 (1.1). Read depth: claims checked; statement, definition and the proofs of
 Corollary 1.6 and the theorem read on the print.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0731/_index|Problem 731]]: the
-  problem asks for a reasonable $f$ with $A(n)\sim f(n)$ for almost all $n$.
-  The theorem shows that no $f$ in the dyadically regular class has this
-  property in natural density, a negative answer when "reasonable" is read as
-  dyadically regular; the paper presents it as resolving the problem under
-  that formalization (pp. 1 and 23).

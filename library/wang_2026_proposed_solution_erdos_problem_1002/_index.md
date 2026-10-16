@@ -1,14 +1,19 @@
 ---
 name: wang_2026_proposed_solution_erdos_problem_1002
+title: "Wang (2026): A Proposed Solution to Erdős Problem 1002"
 desc: |
   Claims that the normalized discrepancy sum of a random rotation converges to
-  a centered Cauchy law with scale one over two pi.
+  a centered Cauchy law with scale one over two pi; an unrefereed preprint,
+  context beside the bounded-remainder results the corpus reads for the
+  rotation by log2(3).
+tags: []
+sources: []
 license: MIT
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# wang_2026_proposed_solution_erdos_problem_1002
+# Wang (2026): A Proposed Solution to Erdős Problem 1002
 
 [[_index|..]]
 
@@ -41,15 +46,9 @@ and a continued-fraction rare-event theorem for signed marked resonances
 giving a marked Poisson process whose Poisson integral has the stated Cauchy
 scale (Section 4: Lemma 4.1 on signed marked resonances, Lemma 4.2 on
 finite-shot convergence and Lemma 4.3 on the Poisson integral). The document
-states that the proposed solution was found by GPT-5.6. The wiki notes file it
-against #1002 as the claimed Kesten-style Cauchy(0, 1/(2 pi)) limit law. The
-paper is not refereed, but the claim is accepted on this corpus's build and
-audit of a port of Wang's Lean proof in Boris Alexeev's repository, recorded on
-[[../wiki/problems/irrationality/E1002/claims/2026_07_21_wang|its claim page]].
+states that the proposed solution was found by GPT-5.6.
 
 Source: <https://github.com/ShouqiaoW/erdos/tree/main/1002>.
-
-**Bears on.** [[../wiki/problems/irrationality/E1002/_index|#1002]]
 
 **Results.**
 
@@ -73,3 +72,28 @@ Source: <https://github.com/ShouqiaoW/erdos/tree/main/1002>.
 - Lemma 4.3 (Poisson integral): As the cutoff A tends to infinity, the
   limiting finite Poisson shot sums converge to the Cauchy variable with
   characteristic function exp(-|t|/(2 pi)), that is, Cauchy scale 1/(2 pi).
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The walled
+[[../wiki/research/spine_potential/g1_tower_kill_l527/doors/kesten_timetable_discrepancy/_index|Kesten timetable door on L527]]
+played the bounded-remainder results of
+[[kesten_1966_bounded_remainder/_index|Kesten (1966)]] and
+[[dupain_sos_1980_one_sided_discrepancy_boundedness/_index|Dupain–Sós (1980)]]
+against the deep-horn timetable through the discrepancy of its rotation
+coordinate;
+[[../wiki/research/wall/strips/twin_strip_finiteness_l321/doors/missing_floor/_index|the missing-floor door on L321]]
+shelves Kesten's characterization as charting drift control under the
+rotation by log2(3); and
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|the burst-energy floor route]]
+reads the one-sided criterion of
+[[ying_zheng_2022_bounded_remainder/_index|Ying–Zheng (2022)]] at the
+continued fraction of log2(3). Those results say which intervals have bounded
+remainder for a fixed rotation. This preprint instead claims the typical size
+of S_N(alpha) for a random alpha with the rotation started at zero: of order
+log N, with a Cauchy limit law (Theorem 1.1). The Kesten theorems it sets
+itself against are his limit theorems of 1960 and 1961/62, which also average
+the starting point, not the 1966 bounded-remainder theorem. A statement in
+distribution over alpha gives no bound for the single rotation by log2(3),
+the claim is unrefereed, and the library records no check of it. No claim or
+lead cites the source.

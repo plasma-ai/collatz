@@ -53,7 +53,4 @@ result of Erdős's 1976 aliquot paper (the paper's reference [8]).
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0955/_index|Problem 955]]: the
-  proof uses exactly the problem's assertion, that density-zero sets have
-  density-zero preimages under $s$, so a positive answer to the problem would
-  give Conjecture 3. The theorem does not bear on the problem's own truth.
+No problem page of this corpus.

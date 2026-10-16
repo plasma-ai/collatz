@@ -1,14 +1,20 @@
 ---
 name: dvoretzky_1959_divergence_random_power_series
+title: "Dvoretzky–Erdős (1959): Divergence of random power series"
 desc: |
-  Gives a condition on coefficient size under which almost all randomly signed
-  power series diverge at every point of the unit circle.
+  Under a limsup condition on the coefficient sizes (in particular when
+  |a_n| >= c/sqrt(n)), almost every Rademacher-signed power series
+  sum ±a_n z^n diverges at every point of |z| = 1. Context for the boundary
+  behavior of orbit generating functions and the natural-boundary results
+  of the divergence area.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T18:03:01Z
 ---
 
-# dvoretzky_1959_divergence_random_power_series
+# Dvoretzky–Erdős (1959): Divergence of random power series
 
 [[_index|..]]
 
@@ -79,21 +85,30 @@ only."); the Crossref record for DOI 10.1307/mmj/1028998280, read 2026-10-02,
 names no license, and the publisher's page was not consulted; the term is
 unstated.
 
-**Bears on.** [[../wiki/problems/analysis/E0527/_index|#527]], which asks
-whether, for real $a_n$ with $\sum|a_n|^2=\infty$ and $|a_n|=o(1/\sqrt n)$,
-almost every choice of signs gives a series converging at some point of
-$|z|=1$. The
-[[dvoretzky_1959_divergence_random_power_series/corollary|Corollary]]
-shows that when instead $|a_n|\ge c/\sqrt n$ for all large $n$, almost every
-choice of signs gives divergence at every point of $|z|=1$, and the
-[[dvoretzky_1959_divergence_random_power_series/theorem|Theorem]]
-gives a more general sufficient condition for that outcome.
-[[dvoretzky_1959_divergence_random_power_series/remark_4_1|Remark 4.1]]
-asserts, without proof, that for some monotone sequence with
-$\sum|a_n|^2=\infty$ almost every choice of signs gives, on every arc of
-$|z|=1$, a set of convergence points of the power of the continuum; it does not
-state how that sequence compares with $1/\sqrt n$. The paper does not pose the
-problem.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The
+[[../wiki/theory/g2_divergence/_index|divergence area]]'s orbit
+generating-function framework sorts orbits by the radius of convergence of
+their generating function, and its D1 stratum, a divergent orbit whose
+generating function has radius exactly 1, is where Pólya–Carlson forces a
+natural boundary on $|z|=1$; the
+[[../wiki/theory/g2_divergence/gf/_index|generating-function lane]] records
+why that route stalls, and
+[[bell_lagarias_2014_genfun_natural_boundaries/_index|Bell–Lagarias (2014)]]
+prove the literature's Collatz natural boundaries, for inverse-orbit series.
+This paper is the random-coefficient picture at radius 1: the
+[[dvoretzky_1959_divergence_random_power_series/theorem|Theorem]] proves
+divergence at every point of $|z|=1$ for almost all sign choices once the
+coefficients are large enough, and
+[[dvoretzky_1959_divergence_random_power_series/remark_4_1|Remark 4.1]]
+asserts without proof that a weaker size condition can leave a continuum of
+convergence points on every arc. It concerns convergence of the series at
+points of the circle, not analytic continuation, so it proves no natural
+boundary. The corpus's series have integer coefficients, infinitely many of
+them nonzero, so their terms do not tend to zero on $|z|=1$ and divergence
+at every point of the circle is automatic for them (an observation of this
+card). No claim or lead cites the source.

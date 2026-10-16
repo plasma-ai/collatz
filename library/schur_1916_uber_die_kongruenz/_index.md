@@ -1,17 +1,20 @@
 ---
 name: schur_1916_uber_die_kongruenz
+title: "Schur (1916): Über die Kongruenz x^m + y^m ≡ z^m (mod p)"
 desc: |
-  Proves that any partition of 1 to N into m classes with N > m!e has a class
-  containing two numbers whose difference lies in the same class, and derives
-  Dickson's theorem on the congruence x^m + y^m = z^m (mod p) with the bound
-  M = m!e + 1; p. 117 gives the lower bound (3^m - 1)/2 for the largest
-  interval admitting a difference-free partition into m classes.
+  Any partition of 1 to N into m classes with N > m!e has a class holding two
+  numbers and their difference; hence Dickson's theorem that x^m + y^m = z^m
+  (mod p) is solvable prime to p once p > m!e + 1, and p. 117 bounds the
+  Schur numbers below by (3^m - 1)/2. Context for additive structure in
+  multiplicative subgroups mod p (BGK, L84, L85).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T14:17:40Z
 ---
 
-# schur_1916_uber_die_kongruenz
+# Schur (1916): Über die Kongruenz x^m + y^m ≡ z^m (mod p)
 
 [[_index|..]]
 
@@ -112,27 +115,33 @@ independently reviewed.
 Printed pp. 114--117 were read on the page images. No statement here is
 independently reviewed.
 
-**Bears on.** [[../wiki/problems/ramsey_theory/E0554/_index|#554]]:
-erdosproblems.com credits Schur with $C^k\ll R_k(K_3)\ll k!$; the paper contains
-the Hilfssatz, the source of the factorial upper bound on Schur numbers, and on
-p. 117 the construction $N_{m+1}\ge3N_m+1$ giving the exponential lower bound
-$N_m\ge(3^m-1)/2$ on the largest sum-free-partitionable interval
-([[schur_1916_uber_die_kongruenz/lower_bound_p117|lower bound, p. 117]]),
-both read on the page images; it says nothing about graphs or Ramsey numbers.
-Only the lower bound passes to $R_k(K_3)$ by a later translation, the difference
-coloring that gives $R_k(K_3)\ge S(k)+2$; the factorial upper bound on
-$R_k(K_3)$ comes from running the Hilfssatz's argument on edge colorings (the
-Greenwood--Gleason recursion), not from $S(k)<k!\,e$.
-[[../wiki/problems/ramsey_theory/E0483/_index|#483]]: the Hilfssatz is the origin of the
-factorial upper bound on the Schur function, $f(m)\le\lfloor m!\,e\rfloor+1$
-in the erdosproblems.com convention $f(m)=S(m)+1$ (read on the page image of p.
-114; the
-[[schur_1916_uber_die_kongruenz/hilfssatz_p114|Hilfssatz]] page
-records the statement), and p. 117 gives the lower bound $S(m)=N_m\ge(3^m-1)/2$,
-so $f(m)\ge(3^m+1)/2$
-([[schur_1916_uber_die_kongruenz/lower_bound_p117|lower bound, p. 117]]);
-the exponential upper-bound question $f(k)<c^k$ that Problem 483 asks is not
-touched.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, for the corpus's line on additive relations
+inside multiplicative subgroups of $\mathbb F_p^*$; no lead or claim consumes
+the paper. Schur's deduction of
+[[schur_1916_uber_die_kongruenz/dicksonscher_satz_p115|Dickson's theorem]]
+distributes $1,\ldots,p-1$ into the $m$ cosets of the subgroup of $m$-th
+power residues, of index $m$ when $m\mid p-1$, and the
+[[schur_1916_uber_die_kongruenz/hilfssatz_p114|Hilfssatz]] finds, once
+$p-1>m!\,e$, two elements of one coset whose difference lies in the same
+coset; dividing by the coset representative solves
+$x^m+y^m\equiv z^m\pmod p$ prime to $p$. The
+[[kowalski_2024_exponential_sums_small_subgroups/_index|Kowalski card]]
+names the exponential-sum bounds of
+[[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain–Glibichuk–Konyagin (2006)]]
+over subgroups of order at least $p^\delta$ as the nearest cancellation
+technology for the analytic wall of
+[[../wiki/theory/g0_cycles/L84_shift_twisted_symmetrization_identities/_index|L84]]
+and
+[[../wiki/theory/g0_cycles/L85_two_shift_normal_form/_index|L85]], where the
+cycle equation's staircase coefficients modulo $p$ factor through the cyclic
+group $\langle2,3\rangle\le\mathbb F_p^*$ and the index
+$[\langle2,3\rangle:\langle2\rangle]$ enters the $k=2$ avoider criterion.
+Schur's lemma is the elementary, bounded-index end of that question: it gives
+one solution and no count, and it says nothing about subgroups whose index
+grows with $p$, the regime of those bounds, or about exponential sums. No
+verdict changes.

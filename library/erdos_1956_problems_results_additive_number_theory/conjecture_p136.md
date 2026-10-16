@@ -62,10 +62,3 @@ Colloque sur la Théorie des Nombres, Bruxelles, 1955, pp. 127--137,
 George Thone, Liège; Masson and Cie, Paris, 1956; the edition read is
 named on the
 [[erdos_1956_problems_results_additive_number_theory/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0037/_index|Problem 37]]:
-  read with the lacunary hypothesis, the conjecture is the negative
-  answer to the problem's question whether a lacunary set can be an
-  essential component; the paper does not prove it.

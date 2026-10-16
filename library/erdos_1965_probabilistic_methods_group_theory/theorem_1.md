@@ -79,13 +79,6 @@ read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E1179/_index|Problem 1179]]:
-  the theorem is an upper bound of the kind the problem asks to estimate,
-  with about $2\log_2 n$ elements, where the problem asks whether
-  $(1+o_\epsilon(1))\log_2 N$ elements suffice. The paper chooses the
-  elements independently with repetition allowed, where the problem takes a
-  uniformly random $k$-subset, and it bounds the probability below by
-  $1-\delta$ for a given $\delta$, where the problem asks for probability
-  tending to $1$. The paper's
-  [[erdos_1965_probabilistic_methods_group_theory/conjecture_p129|conjecture]]
-  (p. 129) is that the factor $2$ of $\log n$ cannot be reduced.
+The [[erdos_1965_probabilistic_methods_group_theory/_index|source card]]
+relates the second-moment method of this theorem to the equidistribution of
+Syracuse-type sums in [[tao_2019_almost_all_orbits/_index|Tao (2019)]].

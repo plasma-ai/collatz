@@ -1,18 +1,22 @@
 ---
 name: luca_2014_squares_factorials_products_factorials
+title: "Luca–Saradha–Shorey (2014): Squares and factorials in products of factorials"
 desc: |
-  Bounds the number of integers up to X that are the largest of three
-  distinct factorials whose product is a square, and of no fewer, by X over
-  an exponential in a fourth root of log X, sharpening the Erdős–Graham
-  bound little-o of X, and bounds the related set of integers whose block
-  product has its largest prime to a power above one. Also treats products
-  of factorials that are a factorial.
+  Bounds by X/exp(c (log X)^{1/4} (log log X)^{3/4}) the integers up to X in
+  D_3 (largest element of a three-element set whose factorials multiply to a
+  square, and of no smaller one) and the left ends of blocks whose greatest
+  prime factor is repeated; bounds a_2 in a_2!...a_t! = m(m+1)...(m+k-1).
+  Its statement of Baker's explicit abc conjecture, with Laishram–Shorey's
+  consequence c < N(abc)^{7/4}, bears on the explicit abc constant L526's
+  abc-strip rider asks for.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-17T10:33:45Z
 updated: 2026-10-08T14:54:07Z
 ---
 
-# luca_2014_squares_factorials_products_factorials
+# Luca–Saradha–Shorey (2014): Squares and factorials in products of factorials
 
 [[_index|..]]
 
@@ -60,18 +64,15 @@ Read status: claims checked for Theorems 1--4, whose statements were read
 clause by clause on the manuscript's pages; their proofs were read for
 structure and not verified. Each theorem has a result page:
 [[luca_2014_squares_factorials_products_factorials/theorem_1|Theorem 1]], [[luca_2014_squares_factorials_products_factorials/theorem_2|Theorem 2]],
-[[luca_2014_squares_factorials_products_factorials/theorem_3|Theorem 3]] and [[luca_2014_squares_factorials_products_factorials/theorem_4|Theorem 4]]. The problem page
-[[../wiki/problems/diophantine_problems/E0374/_index|#374]] consumes Theorem 1's
-bound for $D_3$.
+[[luca_2014_squares_factorials_products_factorials/theorem_3|Theorem 3]] and [[luca_2014_squares_factorials_products_factorials/theorem_4|Theorem 4]].
 
 ## Contents
 
 - Definitions (pp. 1--3): for a finite set $A$ of positive integers,
   $m(A)=\prod_{a\in A}a!$ and $M(A)=\max A$; $F_k=\{n:\exists A,\ |A|\le
   k,\ M(A)=n,\ m(A)\text{ a square}\}$, $D_k=F_k\setminus F_{k-1}$, and
-  $D_k(X)=D_k\cap[1,X]$. For $k\ge3$ the paper's $D_k$ is the problem's
-  $D_k=\{m:F(m)=k\}$. Recalled from Erdős and Graham 1976 (the problem's
-  [ErGr76]): $F_k$ contains no prime; $D_1=F_1=\{1\}$; $D_2$ is the set of
+  $D_k(X)=D_k\cap[1,X]$. Recalled from Erdős and Graham 1976 ([ErGr76]):
+  $F_k$ contains no prime; $D_1=F_1=\{1\}$; $D_2$ is the set of
   squares $>1$; $D_3$ contains the integers $a^2Q(b!)$ ($a,b>1$, $Q$ the
   squarefree part) and, under two provisos the manuscript omits, $ux^2$
   with $x$ solving the Pell equation $ux^2-vy^2=1$, $uv=Q(a!)$ for some
@@ -109,8 +110,7 @@ bound for $D_3$.
   conjecture in Baker's form, $a_2\le e^{24}$ for $k\ge k_1$ and
   $a_2\le\max\{e^{10},10k_1\log k_1\}$ for $k\le k_1$ (Theorem 3);
   unconditionally, $a_2\le1.5\log m$ for $k\ge k_2$ and
-  $a_2(\log a_2-1)\le k\log(2m)$ (Theorem 4). These concern a different
-  question from #374's.
+  $a_2(\log a_2-1)\le k\log(2m)$ (Theorem 4).
 
 ## Compiled scope
 
@@ -119,31 +119,26 @@ Theorems 1--4 were checked clause by clause on the manuscript's pages; the
 proofs (sections 2--6) were skimmed for their structure and not verified. The
 journal version was not compared. Nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/diophantine_problems/E0374/_index|#374]], as an
-upper bound for $|D_3\cap\{1,\dots,n\}|$, the $k=3$ case of the problem's
-question, improving Erdős and Graham's $o(n)$; Tao's 2026 preprint
-([[diophantine_problems/tao_2026_products_consecutive_integers_unusual_anatomy/_index|card]])
-gives the much sharper upper bound $n^{1/2+o(1)}$. The paper does not treat
-$k=4,5,6$ or the conjectured $|D_6\cap\{1,\dots,n\}|\gg n$
-([[luca_2014_squares_factorials_products_factorials/theorem_1|Theorem 1]]).
-
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0380/_index|#380]], as
-an upper bound for the set $S$ of left ends of the problem's bad intervals,
-which contains every $n>1$ with $P(n)^2\mid n$ and lies inside the set the
-problem's $B(x)$ counts; Theorem 2 as printed does not bound $B(x)$ and does
-not address the problem's asymptotic
-([[luca_2014_squares_factorials_products_factorials/theorem_2|Theorem 2]]).
-
-**Bears on.** [[../wiki/problems/factorials_binomials/E0373/_index|#373]],
-through the equation $a_2!\cdots a_t!=m(m+1)\cdots(m+k-1)$ obtained from
-$n!=a_1!\cdots a_t!$ with $k=n-a_1\ge2$ and $m=a_1+1$: Theorem 3 bounds
-$a_2$ by an absolute constant under Baker's explicit abc conjecture, and
-Theorem 4 bounds $a_2$ unconditionally in terms of $m$ and $k$. Neither
-states finiteness of the solutions; the paper remarks (p. 5) that a bound
-for $a_2$ leaves only finitely many solutions and presents Theorem 3 as an
-explicit version of Luca's finiteness result under the abc conjecture, and
-neither settles the problem
-([[luca_2014_squares_factorials_products_factorials/theorem_3|Theorem 3]], [[luca_2014_squares_factorials_products_factorials/theorem_4|Theorem 4]]).
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.**
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider/_index|L526's abc_strip_collapse_rider lead]]
+reads the cycle equation's cell $3^K+\Delta=2^A$ as an abc triple and derives,
+under abc at a fixed $\eta$, the threshold bound
+$T\le c_\eta^{-1}3^{\eta K}$; it names an explicit constant at one fixed
+$\eta$ as what would make its excluded range of $K$ numerical, since ordinary
+abc supplies none. The radical bound ABC-RAD on $D=2^E-3^k$ in
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/bridge_obligations|L315's conditional-routes market]]
+carries the same unspecified constant $K_\epsilon$. On p. 5 this paper states
+Baker's explicit abc conjecture and records Laishram and Shorey's result that
+it implies $c<N(abc)^{7/4}$ for pairwise coprime positive $a+b=c$, an abc
+inequality with an explicit constant at one fixed exponent; the
+[[luca_2014_squares_factorials_products_factorials/theorem_3|Theorem 3]]
+page sets both out. The explicit form is still a conjecture, the paper quotes
+it and the implication without proof, nothing in it concerns $2^A-3^K$, and
+its theorems are about factorials and blocks of consecutive integers. The
+source is context and a pointer into the explicit abc literature, not a
+consumed result.

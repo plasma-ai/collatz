@@ -66,7 +66,3 @@ distinct; it concludes at $k=0.999\log_2p$ (p. 16).
 ## Dependencies
 
 Talagrand's inequality and the second-moment method, at statement level.
-
-## Bears on
-
-No Erdős problem in this corpus.

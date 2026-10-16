@@ -52,14 +52,13 @@ dissociate in the sense of Graham and McGehee; if $\beta(E)=\infty$, $E$ is
 independent; and $E$ is quasi-independent exactly when it supports no
 nonzero quasirelation.
 
-**In the problem's terms.** For a set of distinct complex numbers,
+**In subset-sum terms.** For a set of distinct complex numbers,
 quasi-independence says that no two distinct finite subsets have the same
 sum: cancelling the common part of two such subsets gives a nonzero
-$\{0,\pm1\}$ relation, and conversely. This is the property Problem 774
-calls *dissociated*, here for subsets of $\mathbb C$ rather than of the
-natural numbers. The paper's *dissociate*, in the sense of Graham and McGehee, which
-$\beta(E)\ge2$ implies, is a different and stronger notion, excluding
-relations with coefficients up to 2 in absolute value.
+$\{0,\pm1\}$ relation, and conversely. The paper's *dissociate*, in the
+sense of Graham and McGehee, which $\beta(E)\ge2$ implies, is a different and
+stronger notion, excluding relations with coefficients up to 2 in absolute
+value.
 
 **Read depth.** Claims checked: pp. 325--326 and 329--330 were read clause by
 clause on the printed pages. Nothing here is independently reviewed.
@@ -72,11 +71,3 @@ written here.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: the
-  paper's quasi-independence in $\mathbb C$ is the problem's dissociation
-  transplanted from the natural numbers to the complex roots of unity; it is
-  the vocabulary in which this paper's results are read against the problem,
-  and it settles nothing about the problem by itself.

@@ -1,15 +1,19 @@
 ---
 name: ford_1956_maximal_flow_through_network
-title: "Ford and Fulkerson: Maximal Flow Through a Network"
-desc: >
-  Ford and Fulkerson (1956), real-capacity chain-flow duality, a finite
-  ab-planar deletion procedure, and planar shortest-path reduction.
+title: "Ford–Fulkerson (1956): Maximal flow through a network"
+desc: |
+  Proves that the maximal flow through a finite undirected network with
+  positive real capacities equals the minimal capacity of a disconnecting
+  set, with a finite deletion procedure for ab-planar networks; the primary
+  source of the flow-cut duality behind a closed DIV/CARRY lead.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-05T17:10:30Z
-updated: 2026-10-08T18:05:10Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# Ford and Fulkerson: Maximal Flow Through a Network
+# Ford–Fulkerson (1956): Maximal flow through a network
 
 [[_index|..]]
 
@@ -44,6 +48,8 @@ updated: 2026-10-08T18:05:10Z
 [[ford_1956_maximal_flow_through_network/rerouting|rerouting]]: Expands the two path-exchange operations used in the saturation proof and checks overlapping edges after cycle erasure.
 
 [[ford_1956_maximal_flow_through_network/shortest_path_duality|shortest_path_duality]]: Proves the exact ab-planar path and dual-cut correspondence, with the auxiliary dual edge removed and the finite minimum-cut output supplied.
+
+[[ford_1956_maximal_flow_through_network/source_record.json|source_record.json]]: ...
 
 [[ford_1956_maximal_flow_through_network/theorem_1|theorem_1]]: Proves maximum chain-flow value equals minimum disconnecting capacity by the universally saturated left-arc construction.
 
@@ -148,9 +154,8 @@ The source's simplex comparison, Harris attribution,
 Dantzig footnote and Whitney references are documented
 on the input page with their actual historical scopes.
 No general irrational-capacity augmentation termination,
-modern complexity bound, computer implementation,
-formal verification or numbered Erdős status change is
-claimed by this unit.
+modern complexity bound, computer implementation or
+formal verification is claimed by this unit.
 
 **Read status.** Claims checked: the printed statements of
 [[ford_1956_maximal_flow_through_network/theorem_1|Theorem 1]] (p. 400),
@@ -164,8 +169,24 @@ of those pages quotes the printed statement beside the corpus's version.
 The proofs on the result pages are the corpus's own and are not
 independently reviewed.
 
-**Bears on.** No numbered Erdős problem. The paper states no result
-about one, and no problem page cites it.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and the historical primary statement, not a consumed
+result. The
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_div_carry/_index|DIV/CARRY door's sheaf max-flow/min-cut entry]]
+lets a divergent orbit induce a unit escaping flow on the block complex and
+uses flow-cut duality to make capacity facts local cut data; its finite-LP
+test decided no as posed, since the only binding cut family is the sign-blind
+pigeonhole and a feasible flow with headroom exists, and the entry reopens on a
+band cap of the shape $2^j/j^{2+\varepsilon}$ or on a cut functional whose
+binding certificate distinguishes $3n+1$ from $5n+1$. Theorem 1 here proves
+that maximal flow equals minimal cut capacity for a finite undirected network
+with positive real capacities and flows carried on simple terminal paths. The
+entry's cut class on the block complex and its finite LP lie outside that
+setting, so the paper supplies the classical duality the entry names, not a
+statement the entry consumes; the directed integer algorithm is in the
+[[ford_1957_maximal_network_flows_hitchcock/_index|1957 sequel]]. No claim
+or lead cites the source.

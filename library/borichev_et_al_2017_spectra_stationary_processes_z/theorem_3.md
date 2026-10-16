@@ -58,10 +58,6 @@ statement were read clause by clause on pp. 6--7. The one-line derivation
 from Theorems 1 and 4 is spelled out above; nothing here is independently
 reviewed.
 
-**Bears on.** [[../wiki/problems/polynomials/E1150/_index|Problem 1150]]
-(context only): the source card shows that the randomized cyclic word of a
-$\pm1$ polynomial is a stationary $\{-1,1\}$-valued process, to which Theorem
-3 applies only to return the periodicity built into it, and that a stationary
-limit of polynomials of maximum modulus $(1+o(1))\sqrt n$ has Lebesgue
-spectral measure, outside the theorem's hypothesis. The theorem gives no bound
-on the maximum modulus, and the paper does not mention the problem.
+**Bears on.** Context for
+[[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/parity_series_probe/_index|L172's parity-series probe door]],
+as the source card explains; no lead or claim consumes it.

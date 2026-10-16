@@ -1,22 +1,27 @@
 ---
 name: smet_2009_irrationality_proof_q_extension_zeta_2
+title: "Smet–Van Assche (2009): Irrationality proof of a q-extension of ζ(2) using little q-Jacobi polynomials"
 desc: |
-  Proves that zeta_q(2) is irrational with irrationality measure at most
-  10 pi^2/(5 pi^2 - 24), about 3.8936, for q the reciprocal of an integer
-  at least 2, by Hermite-Padé approximation with little q-Jacobi polynomials.
+  For q = 1/p with p an integer at least 2, zeta_q(2) is irrational with
+  irrationality measure at most 10 pi^2/(5 pi^2 - 24), about 3.8936, by
+  type I Hermite-Padé approximation with little q-Jacobi polynomials. An
+  integer-base, Archimedean q-series measure, context for the q-series
+  windows the tower's Tschakaloff leads read.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T07:45:00Z
-updated: 2026-10-08T15:22:58Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# smet_2009_irrationality_proof_q_extension_zeta_2
+# Smet–Van Assche (2009): Irrationality proof of a q-extension of ζ(2) using little q-Jacobi polynomials
 
 [[_index|..]]
 
 [[smet_2009_irrationality_proof_q_extension_zeta_2/theorem_1_1|theorem_1_1]]: States that for q the reciprocal of an integer at least 2 the number
 zeta_q(2) is irrational and its irrationality measure is at most
-10 pi^2/(5 pi^2 - 24), about 3.8936; at 1/q = 2 this is the series of
-problem 250.
+10 pi^2/(5 pi^2 - 24), about 3.8936; at 1/q = 2 this is the series
+sum sigma(n)/2^n.
 
 ***
 
@@ -79,14 +84,31 @@ and [15] Zudilin, Mat. Sb. 193 (2002), no. 8, 49--70
 
 Theorem 1.1 was read on the page image and is recorded with its
 specialization to $p=2$; the proof was not read. Relied on as a refereed
-publication. At $p=2$ it proves again the irrationality of the number of
-Problem 250, which the paper credits to Duverney in 1995 (p. 1), and adds
-the measure bound.
-
-**Bears on.** [[../wiki/problems/irrationality/E0250/_index|#250]]: Theorem 1.1 at $p=2$
-proves the problem's number $\sum_{n\ge1}\sigma(n)/2^n=\zeta_{1/2}(2)$
-irrational, with irrationality measure at most
-$10\pi^2/(5\pi^2-24)\approx3.8936$.
+publication. At $p=2$ it proves again the irrationality of
+$\zeta_{1/2}(2)=\sum_{n\ge1}\sigma(n)/2^n$, which the paper credits to
+Duverney in 1995 (p. 1), and adds the measure bound.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result. The
+corpus reads q-series irrationality measures as possible seeds for the 2-adic
+tower:
+[[../wiki/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|the 2-adic Tschakaloff transposition lead]]
+transposes the integer forms of
+[[zudilin_2005_tschakaloff_irrationality/_index|Zudilin's (2005) Tschakaloff note]]
+to Q_2 at the Collatz pair (3, 2), and
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|the q-difference window lead]]
+records which published q-series windows reach that pair, beside the held
+q-series sources
+[[tschakaloff_1919_arithmetic_properties_theta_series/_index|Tschakaloff (1919)]]
+and [[vaananen_2009_arithmetic_properties_qseries/_index|Väänänen's (2009) survey]].
+[[smet_2009_irrationality_proof_q_extension_zeta_2/theorem_1_1|Theorem 1.1]]
+is a further q-series measure, for zeta_q(2), through type I Hermite–Padé
+approximation with little q-Jacobi polynomials rather than the Tschakaloff
+approximants. It is Archimedean and covers only q = 1/p with p an integer,
+an integer base, while the leads need the rational base q = 3/2 at the
+2-adic place; it says nothing about the Tschakaloff function, and its proof
+was not read for this card. No claim or lead cites the source.

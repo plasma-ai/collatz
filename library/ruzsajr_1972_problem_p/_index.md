@@ -1,15 +1,20 @@
 ---
 name: ruzsajr_1972_problem_p
+title: "Ruzsa Jr. (1972): On a problem of P. Erdős"
 desc: |
-  Constructs a sequence of counting function at most a constant times x over
-  log x such that every large integer is a power of 2 plus a term of the
-  sequence.
+  Ruzsa's construction of a sequence with fewer than c_1 x/log x terms up to
+  x such that every sufficiently large integer is a power of 2 plus a term,
+  answering Erdős's 1954 question through 2 being a primitive root modulo
+  every power of 5. Context for the sums of powers of 2 in the cycle
+  equation (G0).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T18:03:01Z
 ---
 
-# ruzsajr_1972_problem_p
+# Ruzsa Jr. (1972): On a problem of P. Erdős
 
 [[_index|..]]
 
@@ -55,15 +60,6 @@ O(x log log x / log x) here), the factor x is evidently intended.
 
 Source: <https://doi.org/10.4153/cmb-1972-058-2>.
 
-**Bears on.**
-
-- [[../wiki/problems/additive_bases/E0221/_index|Problem 221]]: the
-  construction of
-  [[ruzsajr_1972_problem_p/theorem_p309|the theorem on p. 309]]
-  gives a set with fewer than c_1 x / log x elements up to x such that every
-  sufficiently large integer is a power of 2 plus one of its elements, the two
-  properties the problem asks of a set.
-
 **Results.**
 
 - [[ruzsajr_1972_problem_p/theorem_p309|Theorem]] (p. 309,
@@ -78,3 +74,19 @@ Source: <https://doi.org/10.4153/cmb-1972-058-2>.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only. The cycle equation of
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] writes
+a cycle's numerator as rho = sum_i 3^(k-i) 2^(q_i), a sum of distinct powers
+of 2 weighted by powers of 3, and the library records Erdős's representation
+question for single powers of 2 at
+[[erdos_1954_results_additive_number_theory/question_p853|the 1954 question]].
+[[ruzsajr_1972_problem_p/theorem_p309|The theorem on p. 309]] answers that
+question: a set with fewer than c_1 x / log x elements up to x has every
+sufficiently large integer as a power of 2 plus one of its elements. What the
+note could lend is its covering step: since 2 is a primitive root modulo every
+power of 5, the powers 2^k with k < 5^r meet every residue class modulo 5^r
+prime to 5. It says nothing about weights that are powers of 3 or about
+divisibility by 2^n - 3^k, so no statement transfers and no claim consumes it.

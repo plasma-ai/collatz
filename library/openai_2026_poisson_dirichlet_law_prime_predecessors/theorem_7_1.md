@@ -100,18 +100,3 @@ sieve, imported from the companion
 [[openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/_index|S]],
 Lemma 2.9), and through Theorem 6.1 the dilation-graph operator theorems of
 S. External premises are taken at statement level; none was checked here.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E1057/_index|Problem 1057]]: only through
-  [[openai_2026_poisson_dirichlet_law_prime_predecessors/theorem_1_1|Theorem 1.1]],
-  whose consequence (1.3) is the smooth-shifted-prime input to the
-  Alford--Granville--Pomerance construction that the page lacks; this theorem
-  alone is an interior statistic and does not state a smooth-prime count.
-  Unverified here; the page's status rests on acceptance evidence.
-- [[../wiki/problems/arithmetic_functions/E0821/_index|Problem 821]]: only through
-  Theorem 1.1, whose consequence (1.3) is the smooth-shifted-prime count that
-  the Erdős--Pomerance route recorded on the Baker--Harman and Lichtman cards
-  (the page's references) turns into fiber bounds; nothing here concerns
-  totient fibers directly. Unverified here; the page's status rests on
-  acceptance evidence.

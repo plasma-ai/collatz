@@ -83,9 +83,6 @@ Lemma 3 of the same paper (p. 6), summarized on the
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: the theorem is
-  the step from which the paper derives its
-  [[filaseta_2000_irreducibility_theorem/corollary_p3|Corollary]]
-  on $f(x)x^n+g(x)$, whose case $g=1$ concerns the polynomials in Schinzel's
-  link to odd coverings. The theorem says nothing directly about coverings
-  and leaves the problem where it stood.
+- [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|nonlift_congruence_cover route]]:
+  a possible technique only, through Lemma 3 in the proof, as the source card
+  states; no statement transfers.

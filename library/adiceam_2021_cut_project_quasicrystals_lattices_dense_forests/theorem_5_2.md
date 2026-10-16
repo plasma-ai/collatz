@@ -98,10 +98,8 @@ paper; Mahler's transference theorem (Lemma 6.4 of the paper).
 
 ## Bears on
 
-- [[../wiki/problems/discrete_geometry/E0188/_index|Problem 188]]: the paper
-  does not mention the problem. In a coloring as the problem asks, the red
-  points have no two at distance $1$ and include a point of every
-  $K_*$-term progression with unit step (an observation of this page): an
-  exact condition on equally spaced points, where a dense forest need only
-  come within $\varepsilon$ of every long segment. This result gives no
-  coloring and no bound on $K_*$.
+Low-confidence context only: the hitting-time mechanism of the proof is a
+possible technique beside the effective irrationality measure of $\log_2 3$ in
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]], as the
+[[adiceam_2021_cut_project_quasicrystals_lattices_dense_forests/_index|source card]]
+explains; no bound for $\log_2 3$ is derived.

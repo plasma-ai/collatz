@@ -56,5 +56,11 @@ p. 391).
 
 ## Bears on
 
-No Erdős problem directly. The proof of Theorem 3 (Section 3, pp. 391--394)
-applies Theorem 1 and not this theorem.
+- [[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain–Glibichuk–Konyagin (2006)]]:
+  sum-product context for its exponential sums over small multiplicative
+  subgroups, as the
+  [[glibichuk_2006_combinatorial_properties_sets_residues_modulo_prime/_index|source digest]]
+  states; not consumed.
+
+The proof of Theorem 3 (Section 3, pp. 391--394) applies Theorem 1 and not
+this theorem.

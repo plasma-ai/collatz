@@ -1,14 +1,20 @@
 ---
 name: sorenson_webster_2015_strong_pseudoprimes_twelve_bases
-desc: >-
-  Sorenson and Webster's exact values and algorithmic results for strong
-  pseudoprimes to the first twelve prime bases.
+title: "Sorenson–Webster (2015): Strong pseudoprimes to twelve prime bases"
+desc: |
+  Computes the least strong pseudoprimes to the first 12 and 13 prime bases
+  by a search that sieves with lambda_p, the lcm of the orders of the bases
+  modulo p, and with the 2-adic signatures of those orders, and bounds its
+  running time. Context for the index lcm(ord_p 2, ord_p 3) of the cycle
+  question's divisor lattice (L73).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-06T00:03:55Z
 updated: 2026-10-08T17:21:06Z
 ---
 
-# sorenson_webster_2015_strong_pseudoprimes_twelve_bases
+# Sorenson–Webster (2015): Strong pseudoprimes to twelve prime bases
 
 [[_index|..]]
 
@@ -49,16 +55,6 @@ Read status: claims checked for the results linked below, statements read
 clause by clause on the printed pages of arXiv v1; the computation is not
 repeated and no proof is checked step by step.
 
-**Bears on.**
-
-- [[../wiki/problems/integer_sequences/E1057/_index|#1057]]: the problem asks
-  whether the count $C(x)$ of Carmichael numbers up to $x$ is $x^{1-o(1)}$.
-  The paper's results concern strong pseudoprimes to the first $m$ prime
-  bases, a class it contrasts with Carmichael numbers (p. 1), and none of
-  them gives an estimate of $C(x)$. Erdős's 1956 paper on the problem is
-  recorded on
-  [[erdos_1956_pseudoprimes_carmichael_numbers/_index|erdos_1956_pseudoprimes_carmichael_numbers]].
-
 **Results.**
 
 - [[sorenson_webster_2015_strong_pseudoprimes_twelve_bases/theorem_1_1|Theorem 1.1 (p. 2)]]:
@@ -77,3 +73,22 @@ repeated and no proof is checked step by step.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The paper's search is organized
+by two invariants of a prime $p$: $\lambda_p$, the least common multiple of
+the multiplicative orders of the bases $2,3,5,\ldots$ modulo $p$ (p. 5), and
+the signature of $p$, the vector of the $2$-adic valuations of those orders
+(p. 3). With the first two bases alone, $\lambda_p$ is
+$\operatorname{lcm}(\operatorname{ord}_p2,\operatorname{ord}_p3)$, the index
+of the lattice that
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73, the cycle area's divisor-lattice structure]]
+attaches to every prime dividing some $2^n-3^k$;
+[[../wiki/theory/g0_cycles/L74_forced_prime_classes/_index|L74]], in the same
+band, records the residue classes such primes are forced into. The paper uses
+these invariants as sieving data for pseudoprime candidates. It proves nothing
+about the primes dividing $2^n-3^k$, and its sums of $1/\lambda$ (Lemma 3.4
+and Conjecture 3.6, p. 10) run over primes, or over integers whose prime
+factors share a signature, not over the divisors of that family. No claim or
+lead cites the source.

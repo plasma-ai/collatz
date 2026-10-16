@@ -84,12 +84,16 @@ and these layers contribute disjoint solutions to $E_+(B)$.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]: the
-  problem asks whether $\max(|A+A|,|AA|)\gg_\epsilon|A|^{2-\epsilon}$ for
-  finite sets of integers. The paper notes (pp. 2-3) that decompositions with
-  $\max\{E_+(B),E_\times(C)\}\ll|A|^{2+\varepsilon}$ would imply the
-  Erdős-Szemerédi conjecture through (1.1); Theorem 1.2 shows they do not
-  exist in general, and its example is a set of integers, so this route to
-  the problem is closed. The example is not a counterexample to the problem:
-  the source card shows that $|A+A|\gg|A|^2$ for this set (an observation of
-  the card, not of the paper). The theorem does not settle the problem.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/_index|L526's order-carrier omission route]]:
+  context only, as the
+  [[balog_wooley_2015_low_energy_decomposition_theorem/_index|source card]]
+  says.
+
+The Erdős-Szemerédi conjecture asks whether
+$\max(|A+A|,|AA|)\gg_\epsilon|A|^{2-\epsilon}$ for finite sets of integers.
+The paper notes (pp. 2-3) that decompositions with
+$\max\{E_+(B),E_\times(C)\}\ll|A|^{2+\varepsilon}$ would imply it through
+(1.1); Theorem 1.2 shows they do not exist in general, and its example is a
+set of integers, so this route to the conjecture is closed. The example is
+not a counterexample to the conjecture: the source card shows that
+$|A+A|\gg|A|^2$ for this set (an observation of the card, not of the paper).

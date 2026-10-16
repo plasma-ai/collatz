@@ -45,11 +45,7 @@ None.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0830/_index|Problem 830]]: the
-  problem's two questions are the paper's open question (are there
-  infinitely many amicable numbers?) and a lower bound $A(x)>x^{1-o(1)}$ of
-  the shape of this conjecture. The conjecture counts amicable numbers
-  below $n$, while $A(x)$ counts pairs with both members at most $x$; since
-  $A(x)$ is at most the number of amicable numbers up to $x$, the problem's
-  bound implies the conjecture, and the paper does not compare the two
-  counts in the other direction.
+Context only: amicable pairs are the 2-cycles of the aliquot map, the
+analogue the [[erdos_1955_amicable_numbers/_index|source card]] draws with
+the
+[[../wiki/problems/collatz/no_nontrivial_cycles/_index|no-nontrivial-cycles problem]].

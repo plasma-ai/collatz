@@ -27,9 +27,9 @@ The two cases are restated separately in the body of the paper.
   nine-vertex set that omits at least one color."
 
 Remark 1.2 (p. 1) calls the theorem a pair of fixed-parameter results and
-says it proves neither Problem 617 for every $r$ nor the case $r=9$, gives no
-Lean formalization and claims no external review; §9 (p. 20) repeats these
-nonclaims.
+says it proves neither the Erdős–Gyárfás question for every $r$ nor the case
+$r=9$, gives no Lean formalization and claims no external review; §9 (p. 20)
+repeats these nonclaims.
 
 **Source.** Robert Sneiderman, The seven- and eight-color cases of an
 Erdős–Gyárfás balanced-coloring problem, preprint dated 20 July 2026;
@@ -98,9 +98,8 @@ and DRAT-trim's LRAT checker (its [4], [8]) for the certificates.
 
 ## Bears on
 
-- [[../wiki/problems/extremal_graph_theory/E0617/_index|Problem 617]]: the
-  theorem is the problem's statement at $r=7$ and at $r=8$, and nothing for
-  any other $r$. It is recorded as a claimed partial result on the claim page
-  [[../wiki/problems/extremal_graph_theory/E0617/claims/2026_07_20_sneiderman_r7_r8|2026_07_20_sneiderman_r7_r8]],
-  which also records a reported gap in the proof of Proposition 2.4 and its
-  proposed repair.
+Context only, not a consumed result: the
+[[sneiderman_2026_seven_eight_color_cases_balanced_coloring/_index|source card]]
+ties the certified finite branches of this proof, the $862$ LRAT refutations,
+to the SAT-derived Theorem K4 verdicts of
+[[../wiki/theory/models_computation/L347_automatic_certificate_kills/_index|L347]].

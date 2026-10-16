@@ -52,7 +52,3 @@ keeps the invariant and turns them into lattice points.
 ## Dependencies
 
 Theorems 8 and 10 of the paper (pp. 459, 461), which have no pages here.
-
-## Bears on
-
-No Erdős problem in the corpus.

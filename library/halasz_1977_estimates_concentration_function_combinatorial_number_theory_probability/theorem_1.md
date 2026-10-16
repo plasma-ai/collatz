@@ -78,7 +78,8 @@ Within the paper:
 
 ## Bears on
 
-No erdosproblems.com problem directly. Its hypothesis is part of the hypothesis
-of
-[[halasz_1977_estimates_concentration_function_combinatorial_number_theory_probability/theorem_2|Theorem 2]],
-whose page states that theorem's relation to Problem 362.
+A possible tool for the random models of
+[[collatz_stochastic_models|the stochastic-models shelf]] and the counting of
+cycle-equation sums, not a consumed result, as the
+[[halasz_1977_estimates_concentration_function_combinatorial_number_theory_probability/_index|source card]]
+says.

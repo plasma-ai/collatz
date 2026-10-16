@@ -1,14 +1,19 @@
 ---
 name: izotov_1995_note_sierpinski_numbers
+title: "Izotov (1995): A note on Sierpiński numbers"
 desc: |
-  Produces infinitely many Sierpinski numbers of a new kind, fourth powers
-  whose compositeness rests partly on an algebraic factorization.
+  Izotov (1995): infinitely many Sierpinski numbers k = t^4, k 2^n + 1
+  composite by a covering set of primes for n not of the form 4m + 2 and by
+  Sophie Germain's factorization for n = 4m + 2. Context for the
+  order-of-2 and primitive-divisor arguments on the cycle side.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T16:39:21Z
 ---
 
-# izotov_1995_note_sierpinski_numbers
+# Izotov (1995): A note on Sierpiński numbers
 
 [[_index|..]]
 
@@ -37,10 +42,9 @@ exceeding 1. Izotov notes k*2^{4m+2} + 1 is congruent to 1 mod 5, so
 Sierpinski's full covering set is not a covering set for these k; the author
 asks whether there are other Sierpinski numbers analogous to Theorem 1 and
 suggests that the least Sierpinski number k_0 may have no covering set.
-Problem 1113 asks whether there are Sierpinski numbers with no finite covering
-set of primes: the paper gives explicit families whose compositeness is partly
-algebraic, but it shows only that Sierpinski's set is not a covering set for
-these k, not that they have no finite covering set.
+The paper gives explicit families whose compositeness is partly algebraic, but
+it shows only that Sierpinski's set is not a covering set for these k, not that
+they have no finite covering set.
 
 Source: <https://www.fq.math.ca/33-3.html>.
 
@@ -48,17 +52,30 @@ Source: <https://www.fq.math.ca/33-3.html>.
 proof and the closing question (p. 207) were read clause by clause on the
 printed pages, and the proof (pp. 206-207) was followed step by step.
 
-**Bears on.** [[../wiki/problems/covering_systems/E1113/_index|#1113]]:
-Theorem 1 gives infinitely many Sierpinski numbers k = t^4 whose values
-k 2^n + 1 at n = 4m + 2 are composite by an algebraic factorization rather than
-by a covering prime, and the remark after it shows that Sierpinski's set
-{3, 5, 17, 257, 641, 65537, 6700417} does not cover them. The paper does not
-exhibit a Sierpinski number with no finite covering set, so it does not answer
-the problem.
-
 **Results.**
 [[izotov_1995_note_sierpinski_numbers/theorem_1|Theorem 1]]
 (p. 206, with the remark, question and suggestion on p. 207).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: context for the order-of-2 arguments on the cycle
+side. Izotov's covering argument is bookkeeping by the multiplicative order of
+$2$ modulo each covering prime: in the
+[[izotov_1995_note_sierpinski_numbers/theorem_1|proof sketch]], $2$ has order
+$2$, $8$, $16$, $32$, $64$ and $64$ modulo $3$, $17$, $257$, $65537$,
+$6700417$ and $641$, and each of these primes divides $k\cdot2^n+1$ on one
+residue class of $n$ modulo that order. Multiplicative orders modulo a prime
+also carry the cycle side: $\mathrm{ord}_p2$ enters
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73's divisor
+lattice]] of the numbers $2^n-3^k$, whose index is
+$\mathrm{lcm}(\mathrm{ord}_p2,\mathrm{ord}_p3)$, and
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_index|L75's ray-primitive
+primes]] are those at which $2^{\hat n}3^{-\hat k}$ has exact order $g$. The
+paper's second mechanism, compositeness of $k\cdot2^{4m+2}+1$ from Sophie
+Germain's identity rather than from a fixed prime, is specific to the fourth
+powers $k=t^4$. The paper treats one base, the numbers $k\cdot2^n+1$, and says
+nothing about differences of powers of $2$ and $3$; no statement transfers.
+The source is context, not a consumed result. No lead consumes it.

@@ -52,15 +52,13 @@ proof map, not a full reconstruction. The card records a material gap in the
 printed small-gcd step for $g\geq3$ (pp. 15--16), so the rate is stated by the
 paper but not established by the printed argument.
 
-**Relation to E955.** The set $A_{a_0}$ has density zero, so the theorem plus
-the prime-input bridge would give the EGPS conclusion for targets omitting one
-fixed nonzero digit, with the stated rate once the printed proof is repaired.
-The qualitative conclusion for these targets already follows from Theorem 1.4
-with $D=\{0,1,\ldots,g-1\}\setminus\{a_0\}$. It remains a structured
-special case and does not settle
-[[../wiki/problems/arithmetic_functions/E0955/_index|Problem 955]].
-
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0955/_index|#955]].
+**Relation to the EGPS conjecture.** The set $A_{a_0}$ has density zero, so
+the theorem plus the prime-input bridge would give the EGPS conclusion for
+targets omitting one fixed nonzero digit, with the stated rate once the printed
+proof is repaired. The qualitative conclusion for these targets already follows
+from Theorem 1.4 with $D=\{0,1,\ldots,g-1\}\setminus\{a_0\}$. It remains a
+structured special case and does not settle
+[[erdos_1990_normal_behavior_iterates_arithmetic_functions/conjecture_4|the EGPS conjecture]].
 
 **Living verification.** Needs review. The composite-input hypothesis,
 nonzero-digit restriction, bound, prime-input transfer, and proof locator were

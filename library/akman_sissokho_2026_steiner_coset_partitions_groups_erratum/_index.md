@@ -1,15 +1,20 @@
 ---
 name: akman_sissokho_2026_steiner_coset_partitions_groups_erratum
-title: "Steiner Coset Partitions of Groups – ERRATUM"
+title: "Akman and Sissokho (2026): Steiner Coset Partitions of Groups – ERRATUM"
 desc: |
-  Corrects the scope of a nonexistence claim in the 2025 paper's abstract
-  and repairs its defining notation for a_J.
+  The erratum to Akman and Sissokho's 2025 paper: the nonexistence of Steiner
+  coset partitions from mutually commuting subgroups that its abstract credits
+  to earlier work holds for r in {2,3}, not for every r >= 2, and the
+  definition of a_J is repaired. Context, with that paper, for the
+  residue-class partitions of Z behind class transpositions.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-18T02:00:29Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-08T01:29:58Z
 ---
 
-# Steiner Coset Partitions of Groups – ERRATUM
+# Akman and Sissokho (2026): Steiner Coset Partitions of Groups – ERRATUM
 
 [[_index|..]]
 
@@ -78,7 +83,16 @@ supplies corrections, not proofs.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]. The correction narrows a
-  special-case obstruction involving mutually commuting subgroups; it neither
-  resolves the unrestricted exact-covering question nor changes its open
-  status.
+**Bears on.** Context, with the
+[[akman_sissokho_2025_steiner_coset_partitions_groups/_index|2025 article]] it
+corrects, for the residue-class partitions behind class transpositions. In Z
+the cosets of the subgroups mZ with m >= 1 are the residue classes r(m), so a
+coset partition of Z into such cosets is a partition of Z into residue
+classes, the object that
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+asks, in part (a), whether an element of CT(Z) permutes; and Z is abelian, so
+its subgroups commute. The erratum fixes which commuting-subgroup
+nonexistence results may be cited: $r\in\{2,3\}$ from the earlier paper, and
+the 2025 article's own Theorem 2 for $r=4$. It proves nothing itself and says
+nothing about class transpositions or decidability. No lead or claim consumes
+it, and no verdict changes.

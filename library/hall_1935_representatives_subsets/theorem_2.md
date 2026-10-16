@@ -73,7 +73,3 @@ written here is the immediate necessary condition.
 [[hall_1935_representatives_subsets/theorem_3|Theorem 3]].
 The definitions and finite-index qualifications are recorded on the
 [[hall_1935_representatives_subsets/definitions|definitions page]].
-
-**Bears on.** No problem. The
-[[../wiki/problems/arithmetic_functions/E0126/_index|Problem 126]] argument
-cites only Theorem 1, not this partition form.

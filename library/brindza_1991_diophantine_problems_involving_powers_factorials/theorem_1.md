@@ -61,14 +61,3 @@ only. The ineffectivity of (4) is why no explicit $n_0(r)$ is given.
 The prime-gap estimate (4) from the literature, as above. Read depth: claims
 checked; the statement and its quantifiers were read clause by clause on the
 print, the proof for its structure only.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E1108/_index|Problem 1108]]: the
-  problem asks whether the sums of finitely many distinct factorials include
-  only finitely many $k$th powers for each $k\ge2$, and only finitely many
-  powerful numbers. Theorem 1 shows that, for each fixed number $r$ of
-  summands, no sum $n_1!+\cdots+n_r!$ with $n_0(r)<n_1<\cdots<n_r$ is
-  powerful (so none is a $k$th power). It says nothing about sums containing
-  a factorial $n!$ with $n\le n_0(r)$, nor about sums whose number of
-  summands is unbounded, so it does not settle either question.

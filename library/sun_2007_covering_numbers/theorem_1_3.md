@@ -65,10 +65,9 @@ Theorem 1.1; Lemma 2.1 (p. 6), stated on the
 
 ## Bears on
 
-[[../wiki/problems/covering_systems/E1189/_index|Problem 1189]], through
+[[sun_2007_covering_numbers/corollary_1_3|Corollary 1.3]], through
 [[sun_2007_covering_numbers/theorem_1_4|Theorem 1.4]] (i),
-whose sufficiency half is the case $r=2$, and
-[[sun_2007_covering_numbers/corollary_1_3|Corollary 1.3]].
+whose sufficiency half is the case $r=2$.
 For $r\ge3$ the theorem gives primitive covering numbers $n$; the paper
 does not say whether the divisors of such $n$ greater than one form an
 irreducible covering set.

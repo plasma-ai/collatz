@@ -1,15 +1,20 @@
 ---
 name: ramsey_1930_problem_formal_logic
-title: "On a problem of formal logic"
-desc: >
-  Reconstructs Ramsey's finite and infinite subset theorems and his decision
-  procedure for the relational existential-before-universal prefix class.
+title: "Ramsey (1930): On a problem of formal logic"
+desc: |
+  Ramsey's infinite and finite homogeneous-subset theorems, with explicit
+  finite bounds, and his decision procedure for relational sentences with
+  every existential quantifier before every universal one. Classical glue
+  named by L529's record-jump termination lead and L527's tower door, and
+  decidability context for the models-of-computation approaches.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-05T16:20:55Z
-updated: 2026-10-08T15:44:33Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# On a problem of formal logic
+# Ramsey (1930): On a problem of formal logic
 
 [[_index|..]]
 
@@ -28,6 +33,8 @@ updated: 2026-10-08T15:44:33Z
 [[ramsey_1930_problem_formal_logic/single_binary_relation_six_types|single_binary_relation_six_types]]: Specializes the serial-form theorem to one binary relation and proves the exact correspondence with six canonical relation types.
 
 [[ramsey_1930_problem_formal_logic/source_corrections|source_corrections]]: Records the selected scan, page mapping, historical dates, and the precise modern endpoint clarifications used in the reconstruction.
+
+[[ramsey_1930_problem_formal_logic/source_record.json|source_record.json]]: ...
 
 [[ramsey_1930_problem_formal_logic/theorem_a_infinite_ramsey|theorem_a_infinite_ramsey]]: Reconstructs Ramsey's stop-or-continue proof for finite colorings of fixed-size subsets of an infinite set.
 
@@ -135,17 +142,34 @@ of Part III and the reduction of Part IV were read clause by clause on the
 page images, and their proofs were read and are reconstructed on the result
 pages. No independent review of those reconstructions is recorded.
 
-**Bears on.** No Erdős problem is settled or bounded by this paper. Theorem A
-(every infinite class whose $r$-combinations are divided into $\mu$ classes
-has an infinite sub-class whose $r$-combinations all lie in one class, for
-positive integers $r$ and $\mu$; in arrow notation
-$\omega\to(\omega)^r_\mu$) asserts only an infinite homogeneous sub-class,
-not an uncountable one, and gives no part of the answer to
-[[../wiki/problems/set_theory/E1219/_index|Problem 1219]].
-
 ## Source files
 
 - [Source record](source_record.json)
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Classical glue, not a consumed result.
+[[ramsey_1930_problem_formal_logic/theorem_a_infinite_ramsey|Theorem A]]
+gives, for positive integers $r$ and $\mu$, an infinite sub-class of any
+infinite class whose $r$-combinations, divided into $\mu$ classes, all lie in
+one class ($\omega\to(\omega)^r_\mu$); its case $r=2$ is the infinite
+Ramsey theorem for pairs.
+[[../wiki/research/spine_potential/no_divergent_orbit_l529/leads/record_jump_termination/_index|L529's record-jump termination lead]]
+names that theorem, through the Podelski–Rybalchenko transition-invariant
+gluing, in its bridge obligation: it is the step that turns finitely many
+well-founded relations covering every composed record pair into termination
+of the record-jump map.
+[[../wiki/research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_tower/_index|L527's tower door]]
+lists a Ramsey transition-invariant entry that colours pairs of undercut
+events and takes a monochromatic chain. In both, Theorem A is only the glue:
+the content lies in the well-founded relations or the per-colour lemmas, which
+the paper does not supply. Ramsey's decision procedure for the relational
+$\exists^*\forall^*$ prefix class
+([[ramsey_1930_problem_formal_logic/existential_universal_extension|the final reduction]])
+is classical decidability context for the
+[[../wiki/research/models_computation/_index|models-of-computation approaches]];
+no page there names it, and it decides no Collatz language or certificate
+class. No lead or claim consumes the paper.

@@ -93,7 +93,7 @@ Uses in the release. Within this manuscript, Lemma 3.3 bounds the long part
 of the truncated Dirichlet series in Lemma 3.4, and so enters
 [[openai_2026_prime_predecessors_even_number_prime_factors/lemma_3_1|Lemma 3.1]].
 The Artin-conjecture manuscript
-([[integer_sequences/openai_2026_primitive_roots_admissible_integer_base/_index|card]])
+([[openai_2026_primitive_roots_every_admissible_integer_base/_index|card]])
 cites it as "valid for arbitrary residue classes and subintervals" (its
 `sections/08-type-ii.tex` lines 499--502, PDF p. 69), for the range
 $\exp(L/(\log L)^2)\le|u|<x^2$ of the high-frequency bound on its comparison
@@ -101,6 +101,8 @@ weight in the proof of its Proposition 10.3.
 
 ## Bears on
 
-No problem page is identified as using this lemma. It reaches problem pages
-only through the Artin manuscript's Theorem 1.1, whose card records its own
-rows.
+The lemma reaches the corpus only through the Artin manuscript's Theorem 1.1,
+which
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|the conditional-routes market under L315]]
+cites for its supply of primes with primitive root 2; no page uses the lemma
+itself.

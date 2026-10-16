@@ -5,7 +5,7 @@ desc: |
   A subset of a discrete abelian group is Sidon if and only if, for some
   integer k, every finite subset A contains a quasi-independent subset of size
   at least |A|/k; for infinite sets of positive integers this is proportionate
-  dissociation as in Problem 774.
+  dissociation.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -51,15 +51,18 @@ in place of $1/k$.
 
 **Integer case.** This paragraph is the corpus's translation, not the
 paper's. For $\widehat G=\mathbb Z$ (so $G=\mathbb T$) and
-$\Lambda\subset\mathbb N$, quasi-independence is dissociation in the sense of
-Problem 774: a nonzero relation splits its support into the coefficient-$1$
-and coefficient-$(-1)$ parts, two distinct finite subsets with equal sums, and
-conversely two distinct finite subsets with equal sums give, after removing
-their intersection, a nonzero relation. A size bound $\ge c|B|$ with a
+$\Lambda\subset\mathbb N$, quasi-independence is dissociation, distinct finite
+subsets having distinct sums: a nonzero relation splits its support into the
+coefficient-$1$ and coefficient-$(-1)$ parts, two distinct finite subsets with
+equal sums, and conversely two distinct finite subsets with equal sums give,
+after removing their intersection, a nonzero relation. Call an infinite
+$\Lambda\subset\mathbb N$ proportionately dissociated when, for one constant
+$c>0$, every finite $B\subset\Lambda$ contains a dissociated subset of size
+$\ge c|B|$. A size bound $\ge c|B|$ with a
 constant $c>0$ gives (vii) with any integer $k\ge1/c$, and (vii) gives it
 with $c=1/k$. So an
-infinite $\Lambda\subset\mathbb N$ is proportionately dissociated in that
-problem's sense if and only if it is a Sidon set.
+infinite $\Lambda\subset\mathbb N$ is proportionately dissociated if and only
+if it is a Sidon set.
 
 ## Proof pointer
 
@@ -85,17 +88,7 @@ Pisier's reference [5] for the direction from Sidon to (vii).
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: by the
-  integer case above, the problem's hypothesis on an infinite set of
-  positive integers is equivalent to its being a Sidon set, and the problem
-  asks exactly the case of sets of positive integers of Pisier's closing
-  question (p. 89): "Is
-  every set satisfying (vii) a finite union of quasi-independent sets?" The
-  theorem does not answer that question.
-- [[../wiki/problems/number_theory/E0963/_index|Problem 963]]: context only.
-  For sets of reals, quasi-independence in the discrete group $\mathbb R$ is
-  dissociation in that problem's sense, by the splitting argument above, so
-  the finite subsets of one Sidon set of reals contain dissociated subsets of
-  proportional size. The problem
-  asks about every $n$-element set of reals, and the theorem gives no bound on
-  its $f(n)$.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_corner_displacement/_index|L526's corner-displacement door]]:
+  context only, as the
+  [[pisier_1983_arithmetic_characterizations_sidon_sets/_index|source card]]
+  states.

@@ -1,15 +1,20 @@
 ---
 name: erdos_1954_results_additive_number_theory
+title: "Erdős (1954): Some results on additive number theory"
 desc: |
   Builds a set with at most a constant times (log n)^2 elements up to n whose
-  sums with the primes cover all large integers, and shows that (log n)^2
-  cannot be lowered for some sequences of positive lower density.
+  sums with the primes cover all large integers, shows that (log n)^2 cannot
+  be lowered for some sequences of positive lower density, and asks how thin
+  a set B can be with every large integer of the form 2^l + b. Context for
+  the sums of powers of 2 in the cycle equation (G0).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T16:18:49Z
 ---
 
-# erdos_1954_results_additive_number_theory
+# Erdős (1954): Some results on additive number theory
 
 [[_index|..]]
 
@@ -84,20 +89,6 @@ the printed pages. The proofs of Theorems 1 and 2 and of the pseudorational
 theorem were read but not checked step by step; the remarks of pp. 852--853
 have no proofs in the paper beyond the construction named for squares.
 
-**Bears on.** [[../wiki/problems/additive_bases/E0032/_index|#32]]: Theorem 1
-gives a set A with |A ∩ [1,N]| < c_5 (log N)^2 such that every large integer
-is p + a, the bound the problem's first question asks to improve to
-o((log N)^2); it answers none of the problem's three questions. Theorem 2
-concerns a sequence of positive lower density, which the primes are not, and
-gives no bound for the problem.
-[[../wiki/problems/additive_bases/E0033/_index|#33]]: the remark of p. 853
-gives a set A with |A ∩ [1,N]| < c_10 N^{1/2} and every large integer of the
-form n^2 + a, so the problem's smallest limsup is finite; the paper names no
-value for c_10, and the remark determines neither of the problem's questions.
-[[../wiki/problems/additive_bases/E0221/_index|#221]]: the paper's closing
-question (p. 853) is the question of the problem; the paper does not answer
-it.
-
 **Results.**
 [[erdos_1954_results_additive_number_theory/theorem_1|Theorem 1]]
 (p. 847, with the Lemma of p. 848);
@@ -113,3 +104,21 @@ Theorem 2 page.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only. The cycle equation of
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] writes
+a cycle's numerator as rho = sum_i 3^(k-i) 2^(q_i), a sum of distinct powers
+of 2 weighted by powers of 3. The paper's closing
+[[erdos_1954_results_additive_number_theory/question_p853|question]] (p. 853)
+asks whether some set B with N(B,x) < c'_10 x/log x has every sufficiently
+large integer of the form 2^l + b, a representation question for single
+powers of 2;
+[[erdos_1956_problems_results_additive_number_theory/problem_p133|Erdős (1956)]]
+poses the same question and says it cannot even prove that some such B has
+lim inf B(x) log x/x < infinity. The paper leaves the question open, and its
+theorems concern additive complements of the primes, of sequences of
+positive lower density and of the squares. It says nothing about
+weights that are powers of 3 or about divisibility by 2^n - 3^k, so no
+statement transfers and no claim consumes it.

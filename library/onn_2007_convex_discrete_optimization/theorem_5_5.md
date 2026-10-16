@@ -60,7 +60,3 @@ and Theorem 2.4 finishes.
 [[onn_2007_convex_discrete_optimization/theorem_4_11|Theorem 4.11]],
 Theorem 4.7 and Lemma 5.3. Read depth: claims checked; the statement was
 read clause by clause, the proof for its structure.
-
-## Bears on
-
-No Erdős problem in the corpus.

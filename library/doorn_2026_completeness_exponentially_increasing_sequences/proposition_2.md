@@ -45,7 +45,3 @@ terms stop being powers of two, to which Corollary 1 applies (p. 4).
 ## Dependencies
 
 [[doorn_2026_completeness_exponentially_increasing_sequences/corollary_1|Corollary 1]].
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0349/_index|Problem 349]]: decides every pair with $\alpha=2$.

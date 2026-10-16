@@ -1,14 +1,21 @@
 ---
 name: stanley_1980_weyl_groups_hard_lefschetz_theorem_sperner
+title: "Stanley (1980): Weyl groups, the hard Lefschetz theorem, and the Sperner property"
 desc: |
-  Uses the hard Lefschetz theorem to prove posets from algebraic varieties
-  have the k-Sperner property, settling an Erdos-Moser conjecture.
+  Uses the hard Lefschetz theorem to prove that the cell poset of a
+  nonsingular complex projective variety with a cellular decomposition is
+  k-Sperner for every k, and deduces sharp bounds on how many subsets of n
+  distinct reals can have sums taking at most k values, the Erdős–Moser
+  conjecture included. Borderline context for counting sums in the cycle
+  equation.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T15:21:23Z
 ---
 
-# stanley_1980_weyl_groups_hard_lefschetz_theorem_sperner
+# Stanley (1980): Weyl groups, the hard Lefschetz theorem, and the Sperner property
 
 [[_index|..]]
 
@@ -62,10 +69,8 @@ subgroup of G = SO(2n+1), Stanley deduces the following conjecture of Erdos and
 Moser: if S is a set of 2l+1 distinct real numbers and T_1,...,T_k are subsets
 of S whose element sums are all equal, then k is at most the middle
 coefficient of 2(1+q)^2(1+q^2)^2 ... (1+q^l)^2, and this bound is best possible.
-It bears on the first question of Erdos problem 362, which asks whether at
-most a constant times 2^N/N^{3/2} subsets of an N-element set of positive
-integers can share a sum: Corollaries 5.1 and 5.3 below give exact maxima,
-and the paper states no asymptotic order for them.
+Corollaries 5.1 and 5.3 below give exact maxima, and the paper states no
+asymptotic order for them.
 
 Source: <https://math.mit.edu/~rstan/pubs/>.
 
@@ -112,13 +117,6 @@ of the Bruhat-order posets $W^J$, via the hard Lefschetz theorem) and
 Proposition 2.5 (on products of varieties with cellular decompositions), were
 not checked. Nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/number_theory/E0362/_index|#362]] (Corollary 5.1, p. 178:
-with $\nu=\zeta=0$, $k=1$, the exact maximum number of subsets of $N$ distinct
-positive reals with a common sum, the middle coefficient of
-$(1+q)(1+q^2)\cdots(1+q^N)$, attained by $\{1,\ldots,N\}$; Corollary 5.3,
-p. 179: the maximum over all sets of $N$ distinct reals, attained by
-$\{-[(N-1)/2],\ldots,[N/2]\}$, the set the erdosproblems.com commentary names)
-
 **Results.**
 
 - Lemma 1.1 (p. 168): For a finite graded rank-symmetric poset P of rank n,
@@ -158,3 +156,25 @@ $\{-[(N-1)/2],\ldots,[N/2]\}$, the set the erdosproblems.com commentary names)
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Borderline context and a possible counting tool, not a consumed
+result. A positive cycle with $k$ odd steps among $n$ satisfies
+$x_0(2^n-3^k)=\rho$, where $\rho=\sum_i3^{k-i}2^{q_i}$ is read off the
+positions $q_1<\cdots<q_k$ of the odd steps
+([[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2, the cycle equation]]),
+and
+[[../wiki/theory/g0_cycles/L59_unipotent_transfer_matrix_identity/_index|L59]]
+counts the admissible position vectors in each residue class of $\rho$ modulo a
+prime. Corollaries 5.1 and 5.3 are sharp bounds on how many subsets of a set
+of distinct reals can have sums taking at most a given number of values; for
+one value and a set of $N$ distinct positive reals, Corollary 5.1 gives the
+exact maximum number of subsets with a common sum, attained by
+$\{1,\ldots,N\}$. They are a possible tool for bounding coincidences among
+such sums. They do not apply as stated: they count exact equalities of real
+sums of subsets of one fixed set, whereas the cycle equation is a
+divisibility condition, and the summands of $\rho$ carry the rank weights
+$3^{k-i}$, so $\rho$ is not a subset sum of one fixed set. The hard-Lefschetz
+Sperner machinery of Theorems 2.4 and 3.1 is remote from the corpus. No claim
+or lead cites the source.

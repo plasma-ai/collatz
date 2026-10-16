@@ -83,9 +83,3 @@ $S_k$. Not reconstructed here.
 
 Dirichlet's theorem on simultaneous approximation; Lemma 2 of the paper
 (p. 142).
-
-## Bears on
-
-No problem page is reached by this result. The Croft question it settles
-is not an Erdős problem in the corpus; Schmidt credits Erdős with drawing
-the author's attention to these problems (p. 138).

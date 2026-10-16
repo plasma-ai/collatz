@@ -100,7 +100,7 @@ here.
 ## Consequences named by the paper
 
 [[ringer_2026_local_gap_statistics_telescoping_normality/corollary_1_2|Corollary 1.2]]
-(the base-$B$ prime series and Problem 251); the square-gap series
+(the base-$B$ prime series); the square-gap series
 $\sum g_n^2/2^n$ in the degree-two range (p. 4); Corollary 3.4 (p. 12), the
 rounded gap-power series
 $V_{r,\alpha}=\sum_{h\ge0}\lfloor g_{kh+r}^{\alpha}\rfloor B^{-kh-r}$
@@ -109,5 +109,8 @@ with $1$ is linearly independent over $\mathbb Q$, in the degree-one range
 $1/\log B\le\kappa$ (p. 13). The paper excludes $\sum p_n^2/2^n$
 (Section 6).
 
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]], through Corollary 1.2
-only, as a claimed conditional result.
+**Bears on.** Context for the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/signed_presentation_inequality/_index|signed presentation inequality lead]]'s
+normality-class obligation (Q), as the
+[[ringer_2026_local_gap_statistics_telescoping_normality/_index|source card]]
+explains; not consumed.

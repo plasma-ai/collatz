@@ -78,5 +78,4 @@ can be propagated by this same recurrence.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0007/_index|Erdős Problem 7]].
 - [[balister_2021_erdos_selfridge_problem_square_free_moduli/corollary_5_2|The square-free paper's Corollary 5.2]].

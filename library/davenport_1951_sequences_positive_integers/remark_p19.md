@@ -50,9 +50,7 @@ tail tends to $0$ as $m\to\infty$, so the proportion tends to $A$.
 
 ## Bears on
 
-- [[../wiki/problems/divisors/E0026/_index|Problem 26]]: the
-  [[../wiki/problems/divisors/E0026/claims/1951_01_01_davenport_erdos|claim page crediting this paper]]
-  starts from the remark. The further step, that this density is below one
-  when every $a_j\geq2$, so that no shift of a set with convergent reciprocal
-  sum has almost all integers as multiples, is the claim page's own; the paper
-  does not state it.
+Context only, for
+[[../wiki/research/frontiers|the frontier map's section on positive-density convergence]];
+the [[davenport_1951_sequences_positive_integers/_index|source card]] states
+the tie.

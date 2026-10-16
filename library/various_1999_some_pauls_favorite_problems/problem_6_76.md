@@ -36,14 +36,16 @@ $$
 
 Small-time occurrences of $R_n=0$ can be handled with
 $\log(\max\{R_n,1\})$ without affecting the eventual question.
-The later [[analysis/dembo_2004_cover_times_brownian_motion_random_walks/theorem_1_4|disc-cover theorem]]
-yields $\lambda=4$; its
-[[analysis/dembo_2004_cover_times_brownian_motion_random_walks/radius_distribution|radius deduction]]
-spells out the change of variables and boundary conventions.
+The later disc-cover theorem, Theorem 1.4 of Dembo, Peres, Rosen and Zeitouni
+(2004), *Cover times for Brownian motion and random walks in two dimensions*,
+yields $\lambda=4$; the library does not hold that paper.
 
 **Proof scope.** Historical conjecture statement only. No proof is printed
 here or claimed from the booklet. The booklet describes a walk on
 $\mathbb Z^2$; the cited resolution is for symmetric nearest-neighbor
 simple random walk, not an arbitrary law of increments.
 
-**Bears on.** [[../wiki/problems/analysis/E1164/_index|#1164]].
+**Bears on.** Background for
+[[collatz_stochastic_models|the stochastic-models shelf]]; the
+[[various_1999_some_pauls_favorite_problems/_index|source card]] states the
+tie.

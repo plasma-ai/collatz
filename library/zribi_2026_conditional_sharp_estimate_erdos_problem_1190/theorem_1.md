@@ -1,6 +1,6 @@
 ---
 name: zribi_2026_conditional_sharp_estimate_erdos_problem_1190/theorem_1
-title: "Theorem 1: the sharp estimate for ε_m conditional on the sharp Problem 202 asymptotic"
+title: "Theorem 1: the sharp estimate for ε_m conditional on the sharp asymptotic for f(N)"
 desc: |
   States that if the maximum number of disjoint residue classes with
   distinct moduli at most N is N times L(N) to the power minus 1 plus o(1),
@@ -88,9 +88,9 @@ calls the sharp form of Erdős Problem 202 and does not prove.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E1190/_index|Problem 1190]]: Theorem 1
-  derives the estimate $\epsilon_m=L(m)^{-1+o(1)}$ for the problem's
-  $\epsilon_m$ from the assumed asymptotic (1) for
-  [[../wiki/problems/covering_systems/E0202/_index|Problem 202]]. It is a
-  conditional implication; the note proves no bound on $\epsilon_m$ without
-  (1).
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context only, on the density of disjoint residue-class families; the source
+  card states the tie. Theorem 1 derives the estimate
+  $\epsilon_m=L(m)^{-1+o(1)}$ from the assumed asymptotic (1) for $f(N)$. It
+  is a conditional implication; the note proves no bound on $\epsilon_m$
+  without (1).

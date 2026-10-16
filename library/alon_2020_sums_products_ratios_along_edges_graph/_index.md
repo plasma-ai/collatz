@@ -1,14 +1,20 @@
 ---
 name: alon_2020_sums_products_ratios_along_edges_graph
+title: "Alon–Ruzsa–Solymosi (2020): Sums, products, and ratios along the edges of a graph"
 desc: |
   Refutes the strong graph form of the Erdos-Szemeredi sum-product conjecture
-  and gives bounds for sums, products and ratios along graph edges.
+  and bounds the sums, products and ratios along the edges of a graph; the set
+  of the numbers +-(2^i - 2^j) carries a dense graph with few sums and ratios.
+  Weak context for the sum-product surfaces that L526's consecutive-chain lead
+  and L528's ladder-slicing lead name.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T18:03:01Z
 ---
 
-# alon_2020_sums_products_ratios_along_edges_graph
+# Alon–Ruzsa–Solymosi (2020): Sums, products, and ratios along the edges of a graph
 
 [[_index|..]]
 
@@ -87,22 +93,6 @@ Source: <https://arxiv.org/abs/1802.06405v1>. The arXiv record names arXiv's
 non-exclusive distribution license (arXiv:1802.06405), every other right
 reserved.
 
-**Bears on.**
-
-- [[../wiki/problems/additive_combinatorics/E0808/_index|#808]]: the problem
-  states the paper's Conjecture 2, with the larger of the two sizes in place
-  of their sum. The paper refutes Conjecture 2: [[alon_2020_sums_products_ratios_along_edges_graph/theorem_4|Theorem 4]]
-  is its counterexample for every 0 < c < 1, with edge count and sum-product
-  bound holding up to powers of log n, and [[alon_2020_sums_products_ratios_along_edges_graph/theorem_3|Theorem 3]] is the
-  first construction. [[alon_2020_sums_products_ratios_along_edges_graph/theorem_10|Theorem 10]] is the paper's lower bound
-  on the same quantity for every graph.
-- [[../wiki/problems/additive_combinatorics/E0052/_index|#52]] as context only:
-  [[alon_2020_sums_products_ratios_along_edges_graph/theorem_5|Theorem 5]] and [[alon_2020_sums_products_ratios_along_edges_graph/theorem_7|Theorem 7]] state what a set
-  of reals with small sumset and small product set (and, for Theorem 5,
-  small ratio set), such as a counterexample
-  to the paper's Conjecture 1 (the sum-product conjecture the problem states),
-  would give along a dense graph; they prove nothing about the problem.
-
 **Results.**
 
 - [[alon_2020_sums_products_ratios_along_edges_graph/conjecture_2|Conjecture 2]] (p. 1): the strong Erdős-Szemerédi
@@ -131,3 +121,23 @@ reserved.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Weak context, not a consumed result. Two spine-front leads name
+sum-product tools as the place where further input could enter:
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/consecutive_chain_conductor_recycling/_index|L526's consecutive-chain conductor-recycling lead]]
+puts sum-product and multiplicative-energy tools at the first-hit laws for the
+affine 2-3 walk modulo a prime, and
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion/_index|L528's ladder-slicing two-base repulsion lead]]
+names short exponential sums over the powers of 2 modulo 2^A - 3^K as the one
+place the sum-product circle could beat its generic threshold. The results
+recorded here concern finite sets of reals or integers and count sums,
+products and ratios along the edges of a graph; none is a statement modulo a
+prime or about exponential sums. The powers-of-2 construction here is
+[[alon_2020_sums_products_ratios_along_edges_graph/theorem_9|Theorem 9]]: the
+set of the numbers +-(2^i - 2^j) carries a graph with Omega(n^{3/2}) edges
+along which sums and ratios together number O(|A|), since the sums along its
+edges are again differences of powers of 2 and each ratio is minus a quotient
+(2^s - 1)/(2^t - 1). That is an analogy with the 2-3 structures of those
+leads, not an input to them, and no claim or lead cites the source.

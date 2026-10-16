@@ -1,14 +1,20 @@
 ---
 name: adamczewski_2026_erdos126
+title: "Adamczewski (2026): A two-copy proof of Erdős Problem 126"
 desc: |
-  Gives the signed-laminar and two-copy matching proof of the square-root
-  prime-support bound for pairwise sums in Erdős Problem 126.
+  Proves that a finite set of nonnegative integers whose sums of two
+  distinct elements have r prime factors in all has O(r^2) elements, by a
+  signed-laminar estimate and a two-copy matching: a bound on sets whose
+  pairwise sums are S-units, context beside Erdős–Stewart–Tijdeman on the
+  S-unit shelf.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-05T05:03:38Z
-updated: 2026-10-08T14:50:29Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# adamczewski_2026_erdos126
+# Adamczewski (2026): A two-copy proof of Erdős Problem 126
 
 [[_index|..]]
 
@@ -16,7 +22,7 @@ updated: 2026-10-08T14:50:29Z
 a conditionally negative semidefinite kernel.
 
 [[adamczewski_2026_erdos126/main_theorem|main_theorem]]: Proves a square-root lower bound for the number of primes dividing
-off-diagonal pair sums, resolving Erdős Problem 126.
+off-diagonal pair sums.
 
 [[adamczewski_2026_erdos126/proposition_1|proposition_1]]: Bounds the number of vertices by three times the square of the number
 of signed laminar families under a negative-kernel condition.
@@ -30,7 +36,7 @@ with every assigned vertex used at most twice.
 exposition generated from a GPT-6 Astra formal proof and supplied by Thomas
 F. Bloom. Tom Adamczewski maintains the original proof repository as part of
 the FrontierMath Erdős work with Bloom. The source slug identifies that
-repository's maintainer; erdosproblems.com credits the proof to GPT-6 Astra.
+repository's maintainer.
 
 **Canonical source.** The three-page PDF was downloaded 2026-09-05 from
 [erdosproblems.com's proof
@@ -49,11 +55,11 @@ read 2026-10-02) but does not hold this exposition; the term is unstated.
 For a finite set $A$ of nonnegative integers, let $S(A)$ be the set of
 primes $p$ with $p\mid a+b$ for some $a\ne b$ in $A$. The exposition proves
 $|A|\ll|S(A)|^2+1$ with an absolute implied constant (p. 1), and concludes
-that the extremal function $f(n)$ of Problem 126 satisfies $f(n)\gg\sqrt n$,
-so $f(n)/\log n\to\infty$. Its constants are not printed; the result pages
-derive $|A|\leq3|S(A)|^2+2$, and $n\leq3r^2$ for $n\geq2$ positive
-integers. No matching square-root upper bound or optimum exponent is
-claimed.
+that the extremal function $f(n)$, the least $|S(A)|$ over $n$-element sets,
+satisfies $f(n)\gg\sqrt n$, so $f(n)/\log n\to\infty$. Its constants are
+not printed; the result pages derive $|A|\leq3|S(A)|^2+2$, and $n\leq3r^2$
+for $n\geq2$ positive integers. No matching square-root upper bound or
+optimum exponent is claimed.
 
 The result pages, with labels and pages from the print:
 
@@ -122,26 +128,29 @@ how many methods are materially distinct.
 The historical
 [[erdos_1934_problem_elementary_theory_numbers/_index|Erdős–Turán
 paper]] remains separately filed. Its original proofs and all later bounds
-have not been fully compiled in this source unit. The natural-language
-proof associated with a separate JohnVictor36 claim also remains outside
-the accepted proof chain pending independent review and acceptance evidence.
-Upload dates alone do not establish mathematical priority or independence.
-
-The dated status check covers the erdosproblems.com statement and discussion,
-Bloom's proof-claim entry for GPT-6 Astra, the pinned public proof repository
-and its CI, and the [FrontierMath
-report](https://epoch.ai/files/frontiermath-erdos.pdf). It establishes the
-reported resolution and the source of the stronger written proof; it is not an
-exhaustive novelty search or a proof of optimality.
-
-**Bears on.**
-
-- [[../wiki/problems/arithmetic_functions/E0126/_index|Problem 126]]: the
-  [[adamczewski_2026_erdos126/main_theorem|main theorem]]
-  gives $f(n)\gg\sqrt n$ for the problem's $f(n)$, which answers its
-  question whether $f(n)/\log n\to\infty$ affirmatively; the other result
-  pages bear on the problem only through that theorem. The exposition is not
-  refereed, and the problem's standing is recorded on its claim pages.
+have not been fully compiled in this source unit.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** S-unit and smooth-value context, not a consumed result. The
+[[adamczewski_2026_erdos126/main_theorem|main theorem]] is a statement about
+S-units: if every sum $a+b$ of two distinct elements of a finite set $A$ of
+nonnegative integers is composed of primes from a set $S$ of $r$ primes, then
+$|A|\leq3r^2+2$, with the constant derived on that page. It sits on the
+[[diophantine_s_unit|S-unit shelf]] beside
+[[erdos_stewart_tijdeman_1988_many_solutions/_index|Erdős–Stewart–Tijdeman (1988)]],
+whose Theorem 4 goes the other way for one equation: for $s>s_0(\varepsilon)$
+it builds a set $S$ of $s$ primes for which $x+y=z$ has at least
+$\exp((4-\varepsilon)(s/\log s)^{1/2})$ coprime solutions composed of primes
+from $S$. The corpus's nearest question,
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/smooth_support_exclusion/_index|the smooth-support exclusion lead]]
+on L580's bounded-bank approaches, bounds how many hops of a divergent orbit
+have both endpoint mantissas smooth over a fixed prime set, through a
+four-term S-unit equation and an exponential count. The bound here is
+polynomial in the number of primes, but it concerns the pairwise sums of one
+set, not a chain of hop equations, and it gives no input to that lead or to
+any claim. The exposition is unrefereed, and its statements are claims checked
+only.

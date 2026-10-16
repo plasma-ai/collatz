@@ -85,13 +85,3 @@ Lemma 3.4 rests on
 Claims checked: Theorem 1.2, Lemma 4.1 and the consequence on p. 298 were
 read clause by clause on the page images of the print, and the proofs of
 Section 4 were followed. Nothing here is independently reviewed.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0771/_index|Problem 771]]: the
-  problem's $f(n)$ is the least of the $f(n,m)$ over $m\ge1$. The
-  consequence on p. 298 gives, for every $n$, an $m$ with
-  $f(n,m)=(1/2+o(1))\,n/\log n$, an upper bound for $f(n)$; with the lower
-  bound of Erdős and Graham that the paper restates, this is the asymptotic
-  $f(n)=(1/2+o(1))\,n/\log n$ the problem asks about, and the paper says it
-  verifies their conjecture.

@@ -41,11 +41,3 @@ consequence were read clause by clause on p. 120 of the print.
 problems, Summa Brasil. Math. 2 (1950), fasc. 8, 113--123; the edition read
 is named on the
 [[erdos_1950_integers_form_related_problems/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0002/_index|Problem 2]]: the
-  conjecture asserts the yes answer to the problem's modified Statement,
-  covering systems with distinct moduli and arbitrarily large smallest
-  modulus; the paper prints the distinctness as $n_1<n_2<\cdots<n_k$. The
-  problem page records the later work on the question.

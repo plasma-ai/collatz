@@ -72,8 +72,12 @@ read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0343/_index|Problem 343]]:
-  Corollary 5.2 is the input of
-  [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/lemma_6_10|Lemma 6.10]],
-  through which the paper proves
-  [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/theorem_6_3|Theorem 6.3]].
+- [[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle equation]]:
+  remote context only; the
+  [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/_index|source card]]
+  states the tie and its limits.
+
+Within the paper, Corollary 5.2 is the input of
+[[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/lemma_6_10|Lemma 6.10]],
+through which the paper proves
+[[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/theorem_6_3|Theorem 6.3]].

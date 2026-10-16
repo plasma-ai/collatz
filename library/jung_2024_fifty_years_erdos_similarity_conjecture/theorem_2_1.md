@@ -69,13 +69,3 @@ bounded above and below.
 ## Dependencies
 
 Lemma 2.2 (p. 5) and the Lebesgue density theorem.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E0120/_index|Problem 120]]: part (1) answers the
-  question affirmatively for strictly decreasing sublacunary sequences, as
-  Theorem 1.3 does. Part (2) concerns the weaker bi-Lipschitz embedding: it
-  shows that this relaxation cannot avoid sequences with
-  $\limsup a_{n+1}/a_n<1$, such as $2^{-n}$, and says nothing about whether a
-  set of positive measure contains an affine copy of them. It does not settle
-  the problem.

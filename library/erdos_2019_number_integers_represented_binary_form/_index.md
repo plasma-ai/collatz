@@ -1,15 +1,20 @@
 ---
 name: erdos_2019_number_integers_represented_binary_form
+title: "Erdős–Mahler (2019): On the number of integers which can be represented by a binary form"
 desc: |
-  Shows the count of integers up to u represented by an integral binary form
-  of degree n at least three with nonzero discriminant grows at least on the
-  order of u^{2/n}.
+  An integral binary form of degree n >= 3 with nonzero discriminant takes
+  at least order u^{2/n} distinct absolute values up to u, through Mahler's
+  p-adic Thue-Siegel theorem; with Siegel's cited bound the order is exact.
+  Context in the p-adic Thue-Siegel genre that L527's S-unit alignment
+  bridge and the G1 collar route weigh.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T16:39:21Z
 ---
 
-# erdos_2019_number_integers_represented_binary_form
+# Erdős–Mahler (2019): On the number of integers which can be represented by a binary form
 
 [[_index|..]]
 
@@ -52,12 +57,7 @@ N^theta. The authors assert, without a separate proof, that the result persists
 when x, y are restricted by x >= 0 and alpha x <= y <= beta x for constants
 alpha, beta, and so when F is not negative definite and A(u) counts k <= u with
 a solution of F(x,y) = k; Erdős had earlier given an elementary proof for the
-special case F = x^n + y^n with n >= 3 odd, but it did not generalize. For
-problem 325, which asks about sums of three nonnegative kth powers, this paper
-gives the two-summand analogue: with F = x^k + y^k (directly for even k, and for
-odd k under the asserted restriction x >= 0, 0 <= y <= x), the integers up to u
-that are sums of two nonnegative kth powers number at least of order u^{2/k}. It
-proves nothing about three summands.
+special case F = x^n + y^n with n >= 3 odd, but it did not generalize.
 
 Source: <https://carmamaths.org/resources/mahler/collected.html>. The copy read for this card
 is the offprint facsimile of the 1938 Journal of the London Mathematical Society
@@ -102,20 +102,27 @@ Theorem 1 and have no pages of their own.
 **Read status.** Claims checked for the three results above, read clause by
 clause on the print; the proofs were read for their structure only.
 
-## Bears on
-
-- [[../wiki/problems/diophantine_problems/E0325/_index|Problem 325]]:
-  two-summand analogue only. The main theorem (a), applied to $x^k+y^k$ for
-  even $k\ge3$, and its asserted restricted-range form ($x\ge0$,
-  $0\le y\le x$) for odd $k\ge3$, give at least order $u^{2/k}$ integers up
-  to $u$ that are sums of two nonnegative $k$th powers, hence a lower bound of
-  that order for the problem's $f_{k,3}(u)$; the problem asks for $u^{3/k}$,
-  and the paper says nothing about three summands.
-- [[../wiki/problems/diophantine_problems/E0323/_index|Problem 323]]: the main
-  theorem (a), applied to $x^k+y^k$ for even $k\ge4$, gives
-  $f_{k,2}(u)\gg u^{2/k}$, the problem's second question at $m=2$ for every
-  even $k$, as the problem page derives; for odd $k$ the same needs the
-  restricted range, which the paper asserts without proof.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context in the $p$-adic Thue--Siegel genre, not a consumed
+result. The proof of
+[[erdos_2019_number_integers_represented_binary_form/theorem_1|Theorem 1]]
+rests on Lemma 7 (pp. 137--138), which the paper derives from Mahler's
+Satz 6: for $t$ given primes and $Q(x,y)$ the largest product of their
+powers dividing $F(x,y)$, the coprime pairs whose cofactor
+$|F(x,y)|/Q(x,y)$ lies below a fixed power of $\max(|x|,|y|)$ number at
+most $c_3^{t+1}$, with $c_3$ depending only on $F$; Lemma 1 (p. 135)
+bounds the product of the small-prime-power parts of the values $F(x,y)$.
+That is the shape of an $S$-part bound.
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/sunit_alignment_bridge/_index|The S-unit alignment bridge on L527]]
+asks for a growing-term-count $p$-adic finiteness theorem and says that
+ineffective subspace or Ridout conclusions would suffice, and
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/collar_inertness/_index|the collar-inertness route on L428]]
+prices, in its height-darkness note, the published $p$-adic bounds for
+$v_2(3^dm-1)$ and the subspace/Ridout order shortfall. The lemma concerns
+the values of one binary form of fixed degree; it supplies no
+growing-term-count statement and no bound along the exponent families those
+pages need. No lead or claim consumes it, and no verdict changes.

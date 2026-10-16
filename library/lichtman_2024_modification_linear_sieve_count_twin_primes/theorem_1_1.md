@@ -89,10 +89,6 @@ sequences (Remark 2.6, p. 6).
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0158/_index|Problem 158]]: the problem
-  page names this paper only in its list of linked library material, which
-  is generated from the source card's own link. The theorem is about primes in
-  arithmetic progressions and does not mention sets with bounded
-  representation functions; its estimate averages over moduli with signed
-  weights for one fixed residue class and gives no bound for a single
-  modulus or uniformly over residues. It settles no part of Problem 158.
+- [[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|The conditional-routes market under L315]]:
+  context only, for the sieve behind its GRH-ARTIN row's prime reservoir; the
+  source card states the tie.

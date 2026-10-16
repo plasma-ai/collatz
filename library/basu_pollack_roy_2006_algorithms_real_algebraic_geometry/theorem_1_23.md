@@ -69,8 +69,3 @@ Algorithms and Computation in Mathematics 10,
 doi:10.1007/3-540-33099-2; the copy read and its pagination are described
 on the
 [[basu_pollack_roy_2006_algorithms_real_algebraic_geometry/_index|source card]].
-
-## Bears on
-
-None. The book states no relation between this theorem and any numbered
-Erdős problem.

@@ -59,9 +59,5 @@ Definition 1.1 (p. 1).
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0172/_index|Problem 172]]: the problem
-  asks for arbitrarily large finite $A$ with all sums and products of
-  distinct elements of $A$ in one color. For $A=\{x,y\}$, counting the
-  elements themselves, that puts $x\neq y$, $x+y$ and $xy$ in one color.
-  Question 1.3 asks the same without requiring $x\neq y$, so a positive
-  answer to the problem answers it. The paper leaves it open.
+A possible technique for the affine branch maps of Collatz-type systems, as
+the [[moreira_2017_monochromatic_sums_products/_index|source card]] states.

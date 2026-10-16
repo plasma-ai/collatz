@@ -68,16 +68,3 @@ Cauchy--Davenport theorem (through Fact 2.4, p. 4) and a Chernoff bound for
 hypergeometric distributions cited from Janson, Łuczak and Ruciński,
 *Random graphs* (the paper's [8], Theorem 2.10 and Eq. (2.6), cited on
 pp. 7--8); the earlier range results only for the completion sentence.
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0475/_index|Problem 475]]:
-  erdosproblems.com's "medium $A$ case", $1\ll_\alpha t\le p^{1-\alpha}$, which
-  with the small ranges of
-  [[additive_combinatorics/bedert_2024_graham_s_rearrangement_conjecture_beyond_rectification/theorem_1_2|Bedert--Kravitz]]
-  or
-  [[additive_combinatorics/costa_2026_new_bounds_weak_sequenceability/theorem_1_3|Costa--Della Fiore]]
-  and the large ranges of
-  [[additive_combinatorics/bedert_2025_graham_s_rearrangement_conjecture_over/theorem_1_4|Bedert, Bucić, Kravitz, Montgomery and Müyesser]]
-  covers every size for all sufficiently large primes, with no explicit
-  threshold on $p$; a preprint.

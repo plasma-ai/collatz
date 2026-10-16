@@ -25,8 +25,7 @@ of $S(k)$ differ by one, depending on the definition."
 **Main result** (the abstract, p. 1, and p. 2: "We prove that
 $S(5)=160$."). Every five-coloring of $\{1,\ldots,161\}$ has a
 monochromatic solution of $a+b=c$, and some five-coloring of
-$\{1,\ldots,160\}$ has none. In the erdosproblems.com convention, the least $N$
-forcing a monochromatic solution, this reads $f(5)=161$.
+$\{1,\ldots,160\}$ has none.
 
 The paper's own summary of the evidence (p. 1, the introduction and its
 contributions list): a propositional formula that is satisfiable if and
@@ -78,23 +77,10 @@ proof that the cubes cover all assignments. The parts were produced in the
 DRAT format, converted to LRAT and certified by a verified LRAT checker
 written in ACL2; only the generation of $F^5_{161}$ was not checked by a
 theorem prover (p. 7). The lower
-bound is the explicit partition of Exoo
-([[ramsey_theory/exoo_1994_lower_bound_schur_numbers_multicolor_ramsey/lower_bound_p2|result page]]).
+bound is the explicit partition of Exoo (1994), *A lower bound for Schur
+numbers and multicolor Ramsey numbers of $K_3$*.
 
 ## Dependencies
 
 Exoo's partition for $S(5)\ge160$; the SAT computation and its certificate
 for $S(5)\le160$, external to this compilation.
-
-## Bears on
-
-- [[../wiki/problems/ramsey_theory/E0483/_index|Problem 483]]: the exact value
-  $f(5)=161$, through $f(k)=S(k)+1$ (footnote 1); erdosproblems.com credits this
-  value to Heule [He17]. A single exact value does not bear on the growth
-  question.
-- [[../wiki/problems/ramsey_theory/E0183/_index|Problem 183]]: context only.
-  The paper recalls $S(k)\le R_k(3)-2$ (Schur 1917, p. 2), where $R_k(3)$ is
-  the problem's $R(3;k)$. With the lower half $S(5)\ge160$, which is Exoo's,
-  it gives $R(3;5)\ge162$, Exoo's bound; the paper's new upper half
-  $S(5)\le160$ gives no bound on $R(3;5)$. The paper states no bound on
-  $R(3;5)$ and does not discuss the limit.

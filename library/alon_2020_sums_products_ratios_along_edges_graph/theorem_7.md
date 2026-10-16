@@ -78,9 +78,7 @@ $b+\zeta ac$ with $(a,b)$ an edge of $H_n$. The paper explains (p. 4),
 by Ruzsa's construction with digits from $\{0,1,3\}$, why a small product
 set alone does not bound the ratio set, which is why the lemma is needed.
 
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0052/_index|#52]]
-as context only: the paper presents the construction as showing that a
-counterexample to its Conjecture 1, the sum-product conjecture the problem
-states, would give a set and a graph with many edges along which the sumset
-and the ratio set are both small (p. 5); the hypothesis is on a set of reals
-and the theorem proves nothing about the problem.
+The paper presents the construction as showing that a counterexample to its
+Conjecture 1, the Erdős–Szemerédi sum-product conjecture, would give a set and
+a graph with many edges along which the sumset and the ratio set are both
+small (p. 5); the hypothesis is on a set of reals.

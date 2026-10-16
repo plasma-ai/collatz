@@ -55,14 +55,3 @@ is the density-zero argument of the Remark (p. 432).
 The
 [[sun_fang_2008_density_integers_form_p_1_2_n_arithmetic_progressions/theorem_p433|Theorem (p. 433)]]
 and the Remark of Section 1 (p. 432).
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]: the paper
-  presents the Corollary as its answer, in the case of an arithmetic
-  progression of odd numbers, to the question of Erdős and Odlyzko whether
-  non-representable odd integers fail to be representable because of a
-  covering system (p. 432). It is a statement about
-  densities of residue classes; it says nothing about an individual
-  Sierpiński number, so it does not decide whether one without a finite
-  covering set exists.

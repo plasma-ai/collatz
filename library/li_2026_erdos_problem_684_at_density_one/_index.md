@@ -1,21 +1,26 @@
 ---
 name: li_2026_erdos_problem_684_at_density_one
+title: "Li (2026): Small-prime Parts of Binomial Coefficients and Gaussian Fluctuations"
 desc: |
-  Determines, for almost all n, when the small-prime part of a binomial
-  coefficient first exceeds a power of n, with Gaussian fluctuations.
+  For almost all n, the part of binom(n, k) made of primes at most k first
+  exceeds n^c at k = (c/(1 - gamma) + o(1)) log n, and its logarithm, a
+  weighted count of Kummer carries, has Gaussian fluctuations. Context and a
+  possible technique for the carry statistics of L541's Kummer carry ledger;
+  not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T14:17:40Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# li_2026_erdos_problem_684_at_density_one
+# Li (2026): Small-prime Parts of Binomial Coefficients and Gaussian Fluctuations
 
 [[_index|..]]
 
 [[li_2026_erdos_problem_684_at_density_one/corollary_1_2|corollary_1_2]]: For almost all positive integers n, the least k at which the part of n
 choose k made of primes at most k exceeds n^2 is (2/(1 - gamma) + o(1))
-log n, that is 4.7305... log n; Problem 684's f(n) at density one, not at
-every n.
+log n, that is 4.7305... log n; at density one, not at every n.
 
 [[li_2026_erdos_problem_684_at_density_one/proposition_5_3|proposition_5_3]]: For fixed A, delta > 0, all but o(X) integers n in [X, 2X) satisfy
 |log u(n,k) - (1 - gamma)k| <= delta log X simultaneously for every integer
@@ -117,7 +122,7 @@ f_c(n)=\left(\frac{c}{1-\gamma}+o(1)\right)\log n
 $$
 
 for almost all positive integers $n$. Corollary 1.2 (p. 2) specializes this to
-the Erdős Problem 684 threshold:
+$c=2$:
 
 $$
 f_2(n)=\left(\frac{2}{1-\gamma}+o(1)\right)\log n
@@ -153,41 +158,13 @@ and the $L^2$-negligibility of the centered higher-prime-power contribution is
 Lemma 7.3 (pp. 15--17). Higher powers remain necessary in the mean; only after
 centering do the prime levels alone govern the Gaussian scale.
 
-## Relevance and limit for E0699
-
-The carry formula is relevant to
-[[../wiki/problems/factorials_binomials/E0699/_index|E0699]] because it gives an exact local
-criterion for a prime to divide each binomial coefficient. For fixed
-$1\leq i<j\leq n/2$, a common prime $p$ would require a carry at at least one
-$p$-power level for each of $\binom ni$ and $\binom nj$. This makes Li's
-residue-indicator and Chinese-remainder framework potentially useful for
-studying the needed two-coefficient correlation.
-
-The paper does not prove that correlation. Its variables sum the weighted
-valuations of one coefficient $\binom nk$ over primes $p\leq k$, whereas E0699
-asks, for every triple $(n,i,j)$, for one *same* prime $p\geq i$ dividing both
-$\binom ni$ and $\binom nj$. Large values of the two small-prime parts could be
-supported on disjoint primes, and every prime counted for $u(n,i)$ is at most
-$i$, so only $p=i$ can meet E0699's lower cutoff $p\geq i$. Moreover, the
-concentration and Gaussian laws average over $n\in[X,2X)$ and permit an $o(X)$
-exceptional set; E0699 is pointwise in every $n,i,j$, precisely where discarded
-congruence obstructions may matter. Density-one one-coefficient averages
-therefore do not establish a pointwise simultaneous-common-prime theorem.
-
-**Bears on.** [[../wiki/problems/factorials_binomials/E0699/_index|#699]] (methodological
-context; does not resolve the pointwise common-prime question),
-[[../wiki/problems/factorials_binomials/E0684/_index|#684]] (Corollary 1.2, p. 2, gives
-the problem's $f(n)=f_2(n)$ as $(2/(1-\gamma)+o(1))\log n$ outside a set of
-natural density zero; no bound on $f(n)$ at an individual $n$, and the paper
-says it should not be quoted as a resolution of the pointwise problem, p. 18)
-
 **Results.**
 
 - [[li_2026_erdos_problem_684_at_density_one/theorem_1_1|Theorem 1.1]]
   (p. 2): $f_c(n)=(c/(1-\gamma)+o(1))\log n$ for almost all $n$, each fixed
   $c>0$.
 - [[li_2026_erdos_problem_684_at_density_one/corollary_1_2|Corollary 1.2]]
-  (p. 2): the case $c=2$, Problem 684's threshold.
+  (p. 2): the case $c=2$.
 - [[li_2026_erdos_problem_684_at_density_one/theorem_1_3|Theorem 1.3]]
   (p. 3): Gaussian fluctuations of $U_k(n)$ for $k\to\infty$ with
   $k\le A\log X$.
@@ -199,3 +176,21 @@ submitted and dated 2026-06-06.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.**
+[[../wiki/theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541's Kummer carry ledger]]
+counts, at each odd step of the 3x+1 map, the binary carries c in the addition
+2x + (x+1) = 3x+1, and its clause (b), open there, is a Cesàro upper bound on
+s_2(x_i) - c_i along an orbit of bounded depth. By Kummer's theorem that carry
+count is the 2-adic valuation of the binomial coefficient binom(3x+1, x+1).
+This paper's residue-indicator form of Kummer's theorem, its complete-residue
+mean, and its central limit theorem for carry counts summed over many primes,
+proved by comparison with independent Bernoulli variables through the Chinese
+remainder theorem, are a possible technique for carry statistics in a
+stochastic digit model. That is context, not a consumed result: the paper
+averages over n uniform in [X, 2X), discards a set of density zero, takes
+k at most A log X and sums over every prime p at most k, while the ledger needs
+the single base 2 along one orbit, where an average over n says nothing; no
+statement of the paper bears on clause (b). No claim or lead cites the source.

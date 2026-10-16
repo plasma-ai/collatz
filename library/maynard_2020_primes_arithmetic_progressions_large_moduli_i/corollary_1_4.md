@@ -48,7 +48,3 @@ and rename $\epsilon$.
 
 [[maynard_2020_primes_arithmetic_progressions_large_moduli_i/theorem_1_1|Theorem 1.1]]
 of the same paper.
-
-## Bears on
-
-No Erdős problem: the corpus cites this corollary on no problem page.

@@ -67,8 +67,8 @@ the weak form, Lemma 3 (p. 359), from Mahler (1957) and Ridout (1957).
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]: the paper
-  does not mention the problem. The lemma counts coefficients $M\le x$
-  relative to a prime set fixed in advance; it says nothing about the covering
-  sets of any single coefficient, so it neither produces a Sierpiński number
-  without a finite covering set nor rules one out.
+Covering-congruence context for
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|L527's pair-rigidity saturation route]]
+and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity/_index|L526's auxiliary-modulus vacuity fence]],
+as the [[chen_2000_integers_form_k2n_1/_index|source card]] states.

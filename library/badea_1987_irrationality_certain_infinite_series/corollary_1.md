@@ -57,14 +57,7 @@ read clause by clause on p. 224 of the print.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0243/_index|Problem 243]]: by
-  contraposition, a sequence of positive integers with rational reciprocal
-  sum has
-  $a_{n+1}\le a_n^2-a_n+1$ for infinitely many $n$. The problem asks for
-  equality for all large $n$ under its hypotheses, which the corollary
-  does not give. The sharpness example is the problem's recurrence.
-- [[../wiki/problems/irrationality/E0267/_index|Problem 267]]: the paper
-  proves
-  [[badea_1987_irrationality_certain_infinite_series/corollary_4|Corollary 4]]
-  by checking (8) for $a_n=F_{2^n+1}$, which gives the instance
-  $n_k=2^k+1$ of the problem.
+Context for the Mahler-value line of
+[[bell_bugeaud_coons_2015_mahler_numbers/_index|Bell–Bugeaud–Coons]], as the
+[[badea_1987_irrationality_certain_infinite_series/_index|source card]]
+explains; not consumed.

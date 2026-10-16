@@ -82,12 +82,10 @@ and its known special cases are
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0243/_index|Problem 243]]: by
-  [[koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences/theorem_16|Theorem 16]],
-  the conjecture holds exactly when the problem's question has an
-  affirmative answer. The computer check is evidence, not a case of the
-  problem.
-- [[../wiki/problems/unit_fractions/E0282/_index|Problem 282]]: the paper
-  remarks (p. 9) that the conjecture "resembles the termination problem of
-  the odd greedy expansion", which it records (p. 7) as open, citing Guy's
-  problem book. No implication either way is stated or proved.
+The paper remarks (p. 9) that the conjecture "resembles the termination
+problem of the odd greedy expansion", which it records (p. 7) as open, citing
+Guy's problem book. No implication either way is stated or proved. The
+[[koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences/_index|source card]]
+sets this beside the termination question of
+[[../wiki/problems/collatz/collatz_conjecture/_index|the Collatz conjecture]]
+as context.

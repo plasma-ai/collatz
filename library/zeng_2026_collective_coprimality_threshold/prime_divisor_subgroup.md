@@ -49,5 +49,4 @@ so $|H|\le n$.
 **Dependencies.** The elementary root bound for a polynomial over a field.
 
 **Bears on.** The large- and small-prime cases in
-[[zeng_2026_collective_coprimality_threshold/partial_threshold_theorem|the partial threshold theorem]] and
-[[../wiki/problems/integer_sequences/E0770/_index|Problem 770]].
+[[zeng_2026_collective_coprimality_threshold/partial_threshold_theorem|the partial threshold theorem]].

@@ -57,12 +57,3 @@ Chebyshev's bound $R\le\exp(4P(abc))$ finishes.
 [[pasten_2024_largest_prime_factor_improvements_subexponential/theorem_1_4|Theorem 1.4]], item 2, and Chebyshev's bound. Read depth:
 claims checked; the statement was read clause by clause on p. 3 and the
 deduction on p. 9.
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0368/_index|Problem 368]]: the
-  specialization $x=1$, $y=n$ gives the lower bound
-  $P(n(n+1))\ge\kappa(\log_2n)^2/\log_3n$ for all large $n$. It is a
-  lower bound only; it does not determine how large the largest prime
-  factor of $n(n+1)$ is, and it is far from the $(\log n)^2$ scale the
-  problem page records as expected.

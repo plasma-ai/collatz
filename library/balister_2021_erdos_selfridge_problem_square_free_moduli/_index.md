@@ -1,17 +1,22 @@
 ---
 name: balister_2021_erdos_selfridge_problem_square_free_moduli
-title: "The Erdős–Selfridge problem with square-free moduli"
+title: "Balister–Bollobás–Morris–Sahasrabudhe–Tiba (2021): The Erdős–Selfridge problem with square-free moduli"
 desc: |
-  Complete published square-free and small-prime-square-free obstructions,
-  with full sieve proofs and exact finite certificates.
+  Every finite covering of the integers by distinct square-free moduli
+  greater than one has an even modulus, by a prime-by-prime fiber sieve on
+  the odd-prime box with exact finite certificates; square-freeness is
+  needed only at primes up to 73. Context for the odd-frame covering
+  relaxation of an L527 lead.
+tags: []
+sources: []
 license:
   balister_2021_erdos_selfridge_problem_square_free_moduli.pdf: reserved
   balister_2021_erdos_selfridge_problem_square_free_moduli_arxiv_v1.pdf: reserved
 created: 2026-09-05T08:36:58Z
-updated: 2026-10-07T19:30:53Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# The Erdős–Selfridge problem with square-free moduli
+# Balister–Bollobás–Morris–Sahasrabudhe–Tiba (2021): The Erdős–Selfridge problem with square-free moduli
 
 [[_index|..]]
 
@@ -20,6 +25,8 @@ prime sieve.
 
 [[balister_2021_erdos_selfridge_problem_square_free_moduli/evidence/_index|evidence/]]: Exact checks of the finite certificates in the square-free covering proof:
 the primal measures, the initial parameters and the large-prime recurrence.
+
+[[balister_2021_erdos_selfridge_problem_square_free_moduli/initial_measures.json.gz|initial_measures.json.gz]]: ...
 
 [[balister_2021_erdos_selfridge_problem_square_free_moduli/lemma_2_1|lemma_2_1]]: Defines the fiber sieve, proves its three measure bounds, and handles
 zero-mass fibers.
@@ -202,8 +209,30 @@ constants in the separate density paper are not certified here.
 
 This square-free source is distinct from *On the Erdős covering problem: the
 density of the uncovered set*. It establishes a special case and necessary
-conditions for [[../wiki/problems/covering_systems/E0007/_index|Erdős Problem 7]], not a
-resolution of unrestricted odd covering systems.
+conditions for the odd covering problem, not a resolution of unrestricted odd
+covering systems.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, and at most a possible technique, for
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/odd_frame_periodic_relaxation/_index|the odd-frame relaxation lead on L527]],
+whose received object is a relaxation of covering systems at odd moduli:
+frames $L$ with $v_2(L)=0$, labels of exact masses $1/(q-1)$ and
+$1/(q-1)^2$ at the owned primes $q$, complements that multiply across
+coprime blocks, and a capacity functional whose semantics the lead flags as
+reconstruction-owing. This paper is the published obstruction of that genre
+at odd square-free moduli:
+[[balister_2021_erdos_selfridge_problem_square_free_moduli/theorem_1_1|Theorem 1.1]]
+excludes every finite covering by distinct odd square-free moduli greater
+than one, through the fiber sieve of
+[[balister_2021_erdos_selfridge_problem_square_free_moduli/lemma_2_1|Lemma 2.1]],
+which distorts a probability measure on the odd-prime box one prime
+coordinate at a time, and the first- and second-moment criterion of
+[[balister_2021_erdos_selfridge_problem_square_free_moduli/theorem_3_1|Theorem 3.1]].
+A reconstruction of the lead's composition law could start from that sieve.
+The paper defines none of the lead's labels, levels or payability, and it
+says nothing about the 2-adic aperiodicity forcing whose boundary the lead
+records; no lead or claim consumes it, and no verdict changes.

@@ -5,7 +5,7 @@ desc: |
   Tang and Zhang's 2025 theorem that for every epsilon > 0 the sum over odd
   primes p up to x of the first time the Legendre-symbol partial sum S_l(p)
   drops below epsilon l is asymptotic to c_epsilon x/log x; the first-passage
-  variant of Erdős's eventual-time Problem 981, not the problem itself.
+  variant of Erdős's eventual-time question, not that question itself.
 created: 2026-09-18T15:30:00Z
 updated: 2026-10-08T15:24:51Z
 ---
@@ -40,10 +40,7 @@ every $\ell\ge F_\varepsilon(p)$ (Conjecture 1.1, p. 1; "proved by Elliott
 (1.1) forces $S_{F_\varepsilon(p)}(p)<\varepsilon F_\varepsilon(p)$. However,
 an asymptotic formula for $\sum_{p\le x}F_\varepsilon(p)$ does not by itself
 imply the corresponding asymptotic for $\sum_{p\le x}f_\varepsilon(p)$"
-(p. 2). Footnote 1 (p. 1) records that an earlier version of erdosproblems.com's
-Problem 981 page stated the first-passage threshold in place of Erdős's
-eventual-time one, and that the paper "studies and resolves that earlier
-first-passage formulation".
+(p. 2).
 
 **Source.** Q. Tang and H. Zhang, *Average first-passage times for
 character sums*, arXiv:2512.24631v2 (18 January 2026), 9 pages; Theorem 1.2
@@ -97,14 +94,12 @@ Bretèche, Kurlberg and Shparlinski in Remark 2.4).
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0981/_index|Problem 981]]: the first-passage variant
-  of the problem's eventual-time question, which the erdosproblems.com page
-  stated in error before 27 December 2025 and now records in its commentary as
-  proved by Tang and Zhang; the theorem does not imply Erdős's (80), whose proof
-  erdosproblems.com and this paper attribute to Elliott (1969), the paper's [4].
-  Elliott's paper is filed as
-  [[elliott_1969_conjecture_erdos_concerning_character_sums/_index|elliott_1969_conjecture_erdos_concerning_character_sums]];
-  its Theorem, for the two-sided eventual-time threshold $g(\epsilon,p)$,
-  is on printed p. 165 (PDF p. 2), read there clause by clause on the page
-  image and paged on
+- [[../wiki/research/g2_divergence/b2/tao_consumption_map_l434/doors/first_passage_restart/_index|L434's first-passage/restart door]]:
+  context only, a first-passage analysis of a different walk; the source card
+  states the tie.
+- [[elliott_1969_conjecture_erdos_concerning_character_sums/_index|Elliott (1969)]]:
+  the eventual-time asymptotic, which the theorem does not imply; its
+  Theorem, for the two-sided eventual-time threshold $g(\epsilon,p)$, is on
+  printed p. 165 (PDF p. 2), read there clause by clause on the page image and
+  paged on
   [[elliott_1969_conjecture_erdos_concerning_character_sums/theorem_p165|theorem_p165]].

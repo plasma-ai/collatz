@@ -62,9 +62,9 @@ None.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]: the
-  paper's $f(n)$ counts $|A+A\cup AA|$ for $A=\{a_1,\ldots,a_n\}$, which
-  lies between $\max(|A+A|,|AA|)$ and twice it, so the conjecture
-  $f(n)>n^{2-\epsilon}$ is the erdosproblems.com statement, and display (1)
-  records the Erdős–Szemerédi lower bound $n^{1+c}$ and an upper bound showing
-  that the $\epsilon$ in the statement cannot be dropped.
+Context only: display (1) is the integer form of the sum-product question
+behind the small-subgroup exponential-sum bounds of
+[[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain–Glibichuk–Konyagin (2006)]],
+as
+[[erdos_1981_applications_graph_theory_combinatorial_methods_number/_index|the card]]
+records; no page consumes it.

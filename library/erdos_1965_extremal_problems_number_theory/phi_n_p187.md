@@ -52,7 +52,7 @@ North-Holland (1975), 269--273.
 Pure Math. VIII (Theory of Numbers), Amer. Math. Soc. (1965), 181--189, DOI
 10.1090/pspum/008/0174539; printed p. 187 (PDF p. 7 of the eleven-page
 scan read for this page) and the Additions on printed p. 190 (PDF p. 10), read on
-the page images; the erdosproblems.com key [Er65, p. 187] for Problem 787.
+the page images.
 
 **Read depth.** Claims checked: the passage was read clause by clause on
 the page image. The limit $\phi(n)\to\infty$ is stated as the paper's own
@@ -69,18 +69,10 @@ None on the page for the lower bounds. The $3m$-number example: for
 $k\le m-2$ any two numbers of a triplet sum to $2^{k+3}-1$, $2^{k+3}$ or
 $2^{k+3}+1$, a member of the next triplet, so at most one number can be
 chosen from each of the first $m-1$ triplets and at most three from the
-last, which gives $\phi(3m)\le m+2$. Later papers (Choi 1971, not filed;
-Sanders 2021 and Beker 2025, each filed as a card) supply proofs of
-$\phi(n)\ge\log_2n$ and the history, as the page of Problem 787 records.
+last, which gives $\phi(3m)\le m+2$. Later papers (Choi 1971,
+Sanders 2021 and Beker 2025, none filed in the library) supply proofs of
+$\phi(n)\ge\log_2n$ and the history.
 
 ## Dependencies
 
 None stated.
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0787/_index|Problem 787]]: the original
-  statement of the problem's $g(n)$ (here $\phi(n)$), its first bounds
-  $c\log n<\phi(n)<(1/4+\epsilon)n$ and the expectation $\phi(n)=o(n)$;
-  the Additions' report of Choi's $cn/\log n$ is the first sublinear
-  bound.

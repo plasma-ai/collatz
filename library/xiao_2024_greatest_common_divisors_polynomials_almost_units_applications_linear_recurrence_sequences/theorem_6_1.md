@@ -86,10 +86,3 @@ pages are those of the arXiv v3 edition identified on the
 **Read depth.** Claims checked: Theorems 1.7 and 6.1 were read clause by
 clause on the page images; the proof was followed in outline only. Nothing
 here is independently reviewed.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: like [[xiao_2024_greatest_common_divisors_polynomials_almost_units_applications_linear_recurrence_sequences/theorem_4_9|Theorem 4.9]], this concerns a gcd larger than
-  $\epsilon\max\{m,n\}$ for fixed recurrences, which the source card records
-  as far from the problem's positivity question. The theorem says nothing
-  about the problem, which the paper does not mention.

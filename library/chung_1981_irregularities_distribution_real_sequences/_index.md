@@ -1,16 +1,20 @@
 ---
 name: chung_1981_irregularities_distribution_real_sequences
+title: "Chung–Graham (1981): On irregularities of distribution of real sequences"
 desc: |
   Chung and Graham's one-page 1981 announcement of the sharp clustering bound
-  for sequences in the unit interval: C at most 0.39441967..., the
-  Fibonacci-digit extremal sequence and the permutation theorem, with the
-  proofs deferred to their 1984 chapter.
+  for sequences in the unit interval: C at most 0.39441967..., attained by a
+  Fibonacci-digit sequence, and the permutation theorem, with the proofs
+  deferred to their 1984 chapter. Discrepancy context for the corpus's
+  rotation by log2 3 and its Ostrowski digits.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-18T15:40:00Z
 updated: 2026-10-08T15:28:38Z
 ---
 
-# chung_1981_irregularities_distribution_real_sequences
+# Chung–Graham (1981): On irregularities of distribution of real sequences
 
 [[_index|..]]
 
@@ -39,7 +43,6 @@ PMC319712). A one-page announcement in the journal's
 Mathematics section; the proofs "are somewhat delicate and rather lengthy
 and will be given elsewhere", namely in the 1984 chapter filed as
 [[chung_1984_irregularities_distribution/_index|chung_1984_irregularities_distribution]].
-erdosproblems.com cites only the chapter (key ChGr84) for Problem 480.
 
 **Edition.** The copy read for this card is the first author's
 publication-page copy, a one-page scan of the printed page (Acrobat 4.05 scan
@@ -107,19 +110,7 @@ page image; the page contains no proofs.
 The whole page was read on the page image. Theorems 1, 2 and 3, the
 paper's three results, are each compiled as a statement whose proof lives
 in the 1984 chapter. The announcement indexes its sequences from $x_0$; the
-chapter and erdosproblems.com from $x_1$, a shift of labels that leaves $C$
-unchanged.
-
-**Bears on.** [[../wiki/problems/number_theory/E0480/_index|#480]]: the
-authors' own first publication (1981) of the bound
-$C(\bar x)\le0.39441967\ldots<5^{-1/2}$ that answers the problem, as a
-statement without proof, with the same Newman attribution erdosproblems.com
-gives; the 1980 Erdős--Graham monograph had already reported the result as just
-proved by Chung and Graham (Added in proof (iii), p. 107), and the proof
-is in the 1984 chapter. Theorem 2 announces, also without proof, that the
-constant $0.39441967\ldots$ is best possible. Theorem 3, on permutations,
-does not concern the problem's sequences; the 1984 chapter derives its
-Theorem 1 from it.
+chapter from $x_1$, a shift of labels that leaves $C$ unchanged.
 
 **Results.**
 
@@ -136,3 +127,27 @@ Theorem 1 from it.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only. The announcement's extremal objects come from
+the golden ratio: the sequence of
+[[chung_1981_irregularities_distribution_real_sequences/theorem_2|Theorem 2]]
+is built from the digits of $n$ in the even-indexed Fibonacci numbers, and
+the extremal permutations of
+[[chung_1981_irregularities_distribution_real_sequences/theorem_3|Theorem 3]]
+are those that order the rotation $\{k\tau\}$, $\tau=(1+\sqrt5)/2$. The
+corpus reads the rotation by $\theta=\log_23$ through the continued fraction
+of $\log_23$ and its Ostrowski digits:
+[[../wiki/theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188]]
+proves exact Ostrowski anchor floors for that rotation,
+[[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/ostrowski_floor_transport/_index|the ostrowski_floor_transport lead]]
+points a missing absolute constant of the z lane at that certified floor
+supply, and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/three_gap_rotation_port/_index|L526's closed three-gap rotation port]]
+records that no published three-gap or bounded-remainder theorem covers its
+band-renormalized class. The announcement bounds the clustering of an
+arbitrary sequence in $[0,1]$ and says nothing about $\log_23$; its
+statements carry no proofs, which are in
+[[chung_1984_irregularities_distribution/_index|the 1984 chapter]]. No lead
+consumes it and no verdict changes.

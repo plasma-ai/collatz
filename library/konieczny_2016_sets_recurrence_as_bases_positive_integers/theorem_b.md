@@ -63,10 +63,3 @@ integers, Acta Arith. 174 (2016), no. 4, 309--338,
 doi:10.4064/aa8125-4-2016; the edition read and its page numbers are named
 on the
 [[konieczny_2016_sets_recurrence_as_bases_positive_integers/_index|source card]].
-
-## Bears on
-
-None: Problem 1147 concerns $\alpha n^2$, and the paper's degree-$2$
-results are on the
-[[konieczny_2016_sets_recurrence_as_bases_positive_integers/theorem_a|Theorem A]]
-page.

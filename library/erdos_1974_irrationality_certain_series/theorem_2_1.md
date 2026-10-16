@@ -66,14 +66,14 @@ The criterion behind
 and
 [[erdos_1974_irrationality_certain_series/theorem_3_7|Theorem 3.7]].
 For $a_n=n$ it is a criterion for factorial series with $b_n=o(n^2)$; the
-later exact tests of
-[[irrationality/tijdeman_2002_rationality_cantor_ahmes_series/theorem_3_1|Tijdeman–Yuan 2002]]
-and
+later exact tests of Tijdeman–Yuan 2002 (R. Tijdeman and P. Yuan, *On the
+rationality of Cantor and Ahmes series*, Theorem 3.1) and
 [[hancl_2004_irrationality_cantor_series/corollary_4_2|Hančl–Tijdeman 2004]]
 work from increments $b_{n+1}-b_n$ instead. The paper says the section
 modifies [2, Lemma 2.29] of the authors' 1971 paper. The Archive of Formal
 Proofs entry named on the card reports a formalization of this theorem;
 not inspected here.
 
-**Bears on.** No erdosproblems.com problem directly; it is the tool behind the
-results linked above.
+**Bears on.**
+[[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601]]: a possible
+technique only, as the source card states; no statement transfers.

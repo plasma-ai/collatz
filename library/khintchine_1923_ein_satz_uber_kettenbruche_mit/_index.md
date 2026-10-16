@@ -1,15 +1,20 @@
 ---
 name: khintchine_1923_ein_satz_uber_kettenbruche_mit
+title: "Khintchine (1923): Ein Satz über Kettenbrüche, mit arithmetischen Anwendungen"
 desc: |
-  Proves the sum of the first n partial quotients is almost always o(n^{1+e}),
-  applies this to almost-everywhere discrepancy bounds for the multiples kx,
-  and poses Khintchine's question on measurable sets (Problem 994).
+  Khintchine (1923): for almost every x the sum of the first n partial
+  quotients is o(n^{1+ε}), applied to the discrepancy of the multiples kx
+  (almost everywhere o(lg^{1+ε} n), and Ω(lg n)), to lattice points in dilated
+  polygons, and to a question on measurable sets. Metric background for the
+  continued fraction of log2 3 and for the discrepancy of {nα}.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T18:03:01Z
 ---
 
-# khintchine_1923_ein_satz_uber_kettenbruche_mit
+# Khintchine (1923): Ein Satz über Kettenbrüche, mit arithmetischen Anwendungen
 
 [[_index|..]]
 
@@ -92,14 +97,6 @@ any form (including electronic) requires prior written permission from the
 Goettingen State- and University Library.", not the publisher's line, every
 other right reserved.
 
-**Bears on.** [[../wiki/problems/discrepancy/E0994/_index|#994]]:
-[[khintchine_1923_ein_satz_uber_kettenbruche_mit/problem_p303|the question of § 5]]
-(p. 304) is the problem's question, posed by Khintchine for a fixed Lebesgue
-measurable $E\subseteq(0,1)$ and almost all $x$; the paper answers it yes
-only for unions of disjoint intervals with tail sums $O(n^{-\varepsilon})$
-([[khintchine_1923_ein_satz_uber_kettenbruche_mit/theorem_p305|Satz, p. 305]])
-and proves no general answer.
-
 Read status: claims checked for the theorems listed below, the Hilfssätze of
 pp. 300--301 and p. 304 and the question of § 5, read clause by clause on
 the page images of the print; the proofs were followed for structure. Nothing
@@ -134,3 +131,26 @@ here is independently reviewed.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only. The main
+[[khintchine_1923_ein_satz_uber_kettenbruche_mit/theorem_p289|Satz of § 1]]
+bounds the growth of the partial quotients of almost every $x$ from above,
+$A_n(x)=o(n^{1+\varepsilon})$: metric background for the continued fraction
+of log2 3, on which
+[[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors/r_a_canonical_availability/_index|the (R-a) rung-availability door of L441]]
+asks for a recurring lower bound on the growth of the convergent
+denominators. An almost-everywhere upper bound says nothing about the single
+number log2 3, and nothing about how large its partial quotients must
+recurringly be. The discrepancy theorems of §§ 2--3
+([[khintchine_1923_ein_satz_uber_kettenbruche_mit/theorem_2|Satz 2]] and
+[[khintchine_1923_ein_satz_uber_kettenbruche_mit/theorem_p298|the Satz of § 3]],
+error $o(\lg^{1+\varepsilon}n)$ for almost every $x$) sit beside the
+bounded-remainder theorems of
+[[kesten_1966_bounded_remainder/_index|Kesten (1966)]] and
+[[dupain_sos_1980_one_sided_discrepancy_boundedness/_index|Dupain-Sós (1980)]],
+which
+[[../wiki/research/spine_potential/g1_tower_kill_l527/doors/kesten_timetable_discrepancy/_index|the walled Kesten timetable door of L527]]
+played against the deep-horn timetable; they price the discrepancy of
+$\rho(kx)$ for almost every $x$, and no claim consumes them.

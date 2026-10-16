@@ -62,5 +62,7 @@ $\lvert A\overset{G}{+}A\rvert\ge(\delta')^2N^4/\beta>CN^2$.
 
 ## Bears on
 
-No problem page is linked: the paper ties the theorem to an Erdős--Szemerédi
-conjecture on graphs that it does not state.
+Indirect context for sums of distinct $\{2,3\}$-units on the
+[[diophantine_s_unit|S-unit shelf]]; the
+[[chang_2003_erdos_szemeredi_problem_sum_set_product_set/_index|source card]]
+states the tie.

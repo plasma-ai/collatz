@@ -58,8 +58,8 @@ The [[moody_2000_model_sets_survey/definition_p4|definitions]] of Section 2.
 
 ## Bears on
 
-- [[../wiki/problems/discrete_geometry/E0188/_index|Problem 188]]: the paper
-  does not mention the problem. It is a survey of the cut-and-project
-  construction of aperiodic point sets; it says nothing about unit distances,
-  two-colorings of the plane or arithmetic progressions, and gives no coloring
-  and no bound on the number of terms the problem asks about.
+Context only for the
+[[dynamics_symbolic|symbolic-dynamics shelf]]'s Sturmian and
+bounded-remainder cards, as the
+[[moody_2000_model_sets_survey/_index|source card]] explains; nothing here is
+consumed.

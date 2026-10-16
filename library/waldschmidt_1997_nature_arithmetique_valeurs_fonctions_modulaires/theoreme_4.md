@@ -53,19 +53,14 @@ algebraically independent); Corollaire 4 (Jacobi theta series;
 $\theta_3(q)$ transcendental for algebraic $q$ with $0<|q|<1$); Corollaire 5
 (Lucas sequences). The card lists them with page numbers.
 
-## Relation to Problem 250
-
-For algebraic $q$ the theorem gives that $P(q),Q(q),R(q)$ are algebraically
-independent (Nesterenko's
-[[nesterenko_1996_modular_functions_transcendence_questions/corollary_2|Corollary 2]]);
-at $q=1/2$, $P(1/2)=1-24\sum_{n\ge1}\sigma(n)/2^n$ is transcendental and so
-is the problem's number. The exposé does not state this specialization.
-
 ## Coverage
 
 Statement read on the page image. The role of this page is exposition: a
 Bourbaki seminar report of November 1996 restating the theorem. No proof
 is checked here.
 
-**Bears on.** [[../wiki/problems/irrationality/E0250/_index|#250]], as a restatement of
-the theorem behind the transcendence of $\sum_{n\ge1}\sigma(n)/2^n$.
+**Bears on.** Transcendence-method context for
+[[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]
+and the corpus's q-series sources, as the
+[[waldschmidt_1997_nature_arithmetique_valeurs_fonctions_modulaires/_index|source card]]
+states; no corpus page consumes the theorem.

@@ -1,16 +1,19 @@
 ---
 name: baillie_et_al_1981_problem_sierpinski_concerning_k_2n_1
-title: "Baillie et al.: The problem of Sierpiński concerning 𝑘⋅2ⁿ+1"
+title: "Baillie–Cormack–Williams (1981): The problem of Sierpiński concerning k·2^n+1"
 desc: |
-  Reports a computer search over odd k below 78557 for the least Sierpiński
-  number, leaving 118 candidates whose terms k 2^n + 1 were composite for every
-  tested n.
+  A computer search over odd k below 78557 for the least Sierpiński number,
+  leaving 118 candidates whose terms k 2^n + 1 were composite for every
+  tested n, with the classic covering sets recalled and rechecked here.
+  Context for the covering-congruence lane of the L527 and L526 research.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-21T00:00:00Z
 updated: 2026-10-08T16:43:12Z
 ---
 
-# Baillie et al.: The problem of Sierpiński concerning 𝑘⋅2ⁿ+1
+# Baillie–Cormack–Williams (1981): The problem of Sierpiński concerning k·2^n+1
 
 [[_index|..]]
 
@@ -123,21 +126,24 @@ reports them, except the covering congruences, which were recomputed.
 - [[baillie_et_al_1981_problem_sierpinski_concerning_k_2n_1/table_3|Table 3]]
   (p. 230): the $110$ values $10000<k<78557$, and the two missing.
 
-**Bears on.**
-
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]: the paper
-  does not mention the problem. The
-  [[baillie_et_al_1981_problem_sierpinski_concerning_k_2n_1/covering_p229|covering sets]]
-  it recalls give odd $m$, among them $201446503145165177$, $271129$ and
-  $78557$, with a finite covering set in the problem's sense, the exponent $0$
-  included; these are the Sierpiński numbers the problem sets aside. The
-  [[baillie_et_al_1981_problem_sierpinski_concerning_k_2n_1/main_result|main result]]
-  and Tables 1 and 3 record only that no prime was found within finite
-  ranges: they show neither that a remaining $k$ is a Sierpiński number nor
-  that one lacks a finite covering set, and the remark that these $k$ seem to
-  have no small covering set is an observation. The case $k=65536$, said to
-  have no finite covering, is even, so it is outside the problem, which asks
-  for odd $m$.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result, for the covering-congruence lane
+of the cycle and tower research. The
+[[baillie_et_al_1981_problem_sierpinski_concerning_k_2n_1/covering_p229|covering sets]]
+the paper recalls are classic instances of the technique: each prime $p$ of
+the set divides $k\cdot2^n+1$ on one residue class of $n$ modulo the order of
+$2$ mod $p$, and the classes together cover every exponent.
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|The pair-rigidity saturation route on L527]]
+names covering congruences among the five lanes of its literature pass for
+$3^n\equiv-a\pmod{2^k}$ with small $a$, and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity/_index|the auxiliary-modulus vacuity lead on L526]]
+records why such programs cannot decide the cycle closure demand
+$\Delta\mid\Sigma(w)$, $\Delta=2^A-3^K$: a modulus coprime to $\Delta$ sees
+no constraint at all, covering-congruence programs included. The paper
+supplies worked covering sets and the search data around the least
+Sierpiński number; it says nothing about powers of $3$ modulo powers of $2$,
+and no lead or claim consumes it.

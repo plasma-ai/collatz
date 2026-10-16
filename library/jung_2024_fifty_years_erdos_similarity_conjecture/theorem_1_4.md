@@ -53,11 +53,3 @@ the proof by T. Tao.
 J. Bourgain, *Construction of sets of positive measure not containing an
 affine image of a given infinite structure*, Israel J. Math. 60 (1987), no. 3,
 333--344.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E0120/_index|Problem 120]]: answers the question
-  affirmatively for every infinite set containing a sumset $A_1+A_2+A_3$ of
-  three infinite sets of reals, including sums of rapidly decaying sequences.
-  It does not decide a single sequence such as $2^{-n}$, which the survey
-  records as open (p. 2), and does not settle the problem.

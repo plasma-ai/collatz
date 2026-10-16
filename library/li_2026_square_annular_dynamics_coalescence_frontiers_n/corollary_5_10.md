@@ -60,7 +60,9 @@ Proposition 5.8 (p. 9).
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0414/_index|Problem 414]]: a
-  sufficient condition for the problem, namely that the one-step width
-  $|\mathcal A_k(E_k)|$ equals $1$ for infinitely many $k$. The condition is
-  unproved, so the corollary does not settle the problem.
+- [[../wiki/theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]]:
+  an analogue only, for the graph joining each n to its Collatz image; the
+  source card states the tie. For $T$ it gives a sufficient condition for
+  coalescence, namely that the one-step width $|\mathcal A_k(E_k)|$ equals $1$
+  for infinitely many $k$. The condition is unproved, so the corollary does not
+  settle the question.

@@ -23,9 +23,6 @@ The source begins at $n=1$; the proof below includes $n=0$ and
 explicitly discards empty residual chains.
 See [[kleitman_1965_lemma_littlewood_offord_distribution_certain_sums/notation|notation]].
 
-**Bears on.** [[../wiki/problems/analysis/E0498/_index|Problem 498]], through the
-two-color subset bound.
-
 ## Proof
 
 For $n=0$, the one-member chain $\{\varnothing\}$ is a partition.

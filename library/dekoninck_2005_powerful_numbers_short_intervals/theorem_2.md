@@ -51,7 +51,7 @@ The ABC conjecture (the paper's Conjecture 1, p. 14).
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0942/_index|Problem 942]]: none
-  for $\kappa=2$. The interval then has length $L^{-\delta/2}<1$, so the
-  conclusion holds trivially and says nothing about powerful numbers between
-  consecutive squares. The paper does not mention the problem.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider/_index|L526's abc strip-collapse rider]]:
+  read for the $\kappa$-full pair $2^A$, $3^K$, the theorem gives an
+  abc-conditional lower bound on $|2^A-3^K|$, as the
+  [[dekoninck_2005_powerful_numbers_short_intervals/_index|source card]] says.

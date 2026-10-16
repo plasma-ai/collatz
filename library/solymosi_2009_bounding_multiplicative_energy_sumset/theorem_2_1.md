@@ -60,13 +60,8 @@ the paper cites from earlier literature (p. 3, footnote 1).
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0818/_index|Problem 818]]: the
-  problem asks, for finite sets of integers with $\lvert A+A\rvert\ll\lvert
-  A\rvert$, whether $\lvert AA\rvert\gg\lvert A\rvert^2/(\log\lvert
-  A\rvert)^C$ for some $C>0$. For finite sets of positive reals with
-  $\lvert A+A\rvert\le K\lvert A\rvert$, Theorem 2.1 rearranges to
-  $\lvert AA\rvert\ge\lvert A\rvert^2/(4K^2\lceil\log\lvert A\rvert\rceil)$,
-  the asked form with $C=1$; the paper does not write out this
-  rearrangement, nor the passage from positive reals to sets of integers
-  that may contain $0$ or negative numbers. It says only that the theorem
-  shows the product set must be very large when the sumset is small (p. 5).
+Background for the sum-product methods behind exponential sums over small
+multiplicative subgroups, on
+[[number_theory_exponential_sums|the exponential-sums shelf]]; the
+[[solymosi_2009_bounding_multiplicative_energy_sumset/_index|source card]]
+states the fit. No claim consumes it.

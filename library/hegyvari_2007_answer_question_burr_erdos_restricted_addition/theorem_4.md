@@ -65,13 +65,3 @@ Burr and Erdős on restricted addition, and related results, Combin. Probab.
 Comput. 16 (2007), no. 5, 747--756, doi:10.1017/S0963548306008224. Labels and
 page numbers are those of the authors' preprint named on the
 [[hegyvari_2007_answer_question_burr_erdos_restricted_addition/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0338/_index|Problem 338]]: the problem
-  asks, among other things, whether the restricted order, when it exists, can
-  be bounded in terms of the order of the basis. The basis behind Theorem 4
-  shows that any such bound must be at least $2^{h-2}+h-1$ for a basis of
-  order $h\ge3$, and it is an example of a basis of order $h$ whose restricted
-  order exists and differs from $h$. The paper does not decide whether a bound
-  exists, and it gives no necessary and sufficient conditions.

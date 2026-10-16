@@ -50,6 +50,3 @@ proposed improvement follows from it.
 **Dependencies and limits.** The partition itself is elementary. The
 quantitative estimate remains a source sketch, with the exact
 partition/divisor estimates and their application not supplied here.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]], as a
-possible alternative route to related structural bounds.

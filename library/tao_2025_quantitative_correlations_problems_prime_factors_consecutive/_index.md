@@ -1,14 +1,20 @@
 ---
 name: tao_2025_quantitative_correlations_problems_prime_factors_consecutive
+title: "Tao–Teräväinen (2025): Quantitative correlations and some problems on prime factors of consecutive integers"
 desc: |
-  Proves results on consecutive prime factors and related irrationality;
-  v2 Remark 1.4 also states the exact arbitrary-sequence result in problem 258.
+  Infinitely many n have omega(n+k) <= Omega(n+k) <= Ck for every k, the sum
+  of 1/(2^p - 1) over primes is irrational, and the probability that
+  omega(n) = omega(n+1) has an asymptotic at almost all scales, through a
+  two-point correlation estimate with a power-of-log saving. Context for the
+  every-scale question on L534's entropy-decrement lead; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T01:29:58Z
 ---
 
-# tao_2025_quantitative_correlations_problems_prime_factors_consecutive
+# Tao–Teräväinen (2025): Quantitative correlations and some problems on prime factors of consecutive integers
 
 [[_index|..]]
 
@@ -25,25 +31,19 @@ version. It is a preprint; no journal acceptance is claimed. The arXiv record
 names arXiv's non-exclusive distribution license (arXiv:2512.01739), every other
 right reserved.
 
-Theorem 1.1 proves a conjecture of Erdős and Straus (problem 248): there is
-an absolute $C$ such that for infinitely many $n$,
+Theorem 1.1 proves a conjecture of Erdős and Straus: there is an absolute
+$C$ such that for infinitely many $n$,
 
 $$
 \omega(n+k)\leq\Omega(n+k)\leq Ck
 $$
 
 for every positive integer $k$, and hence $\tau(n+k)\leq2^{Ck}$. Theorem 1.3
-settles problem 69 by proving that
-$\sum_{n\geq1}\omega(n)/2^n=\sum_p1/(2^p-1)$ is irrational. The paper
-contains no result or remark on the totient series $\sum_{n\geq1}\phi(n)/2^n$
-of problem 249: $\phi$ is introduced as notation (Section 1.6, p. 9) and
-appears only as a factor in the sieve and main-term computations of Sections
-2--4 (for instance in the constant $\kappa$ of (4.5), p. 35), so Theorem 1.3
-settles the $\omega$ analog and leaves the $\phi$ analog untouched.
+proves that $\sum_{n\geq1}\omega(n)/2^n=\sum_p1/(2^p-1)$ is irrational.
 
-Remark 1.4 on physical/printed p.5 states a separate exact consequence for
-problem 258: if $a_1,a_2,\ldots$ are arbitrary natural numbers going to
-infinity, with no monotonicity assumption, then
+Remark 1.4 on physical/printed p.5 states a separate exact consequence: if
+$a_1,a_2,\ldots$ are arbitrary natural numbers going to infinity, with no
+monotonicity assumption, then
 
 $$
 \sum_n\frac{\tau(n)}{a_1\cdots a_n}
@@ -72,37 +72,23 @@ $\rho(u)\rho(v)+O(\log^{-c}x)$. The main tools are a Maynard-type
 high-dimensional sieve with slowly growing dimension for Theorem 1.1 and the
 quantitative two-point correlation estimate of Theorem 3.1, derived from
 recent work of Pilatte and combined with probabilistic and circle-method
-arguments. Remark 1.2 discusses the variant in problem 679 and
-$\log k/\log\log k$ thresholds; a footnote records later
-$\omega(n\pm k)\ll\log k$ refinements. For problem 1203, the neighboring
-problem-248 theorem and problem-679 discussion remain qualified contextual
-evidence rather than a solution of that separate question.
+arguments. Remark 1.2 discusses a variant with $\log k/\log\log k$
+thresholds; a footnote records later $\omega(n\pm k)\ll\log k$ refinements.
 
 The remaining theorem and method summaries were outside the check of Remark 1.4.
 
 Source: [arXiv v2](https://arxiv.org/abs/2512.01739v2), 25 April
 2026; [version record](https://arxiv.org/abs/2512.01739) checked 2026-09-06.
 
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0248/_index|#248]]
-(Theorem 1.1), [[../wiki/problems/irrationality/E0069/_index|#69]] (Theorem
-1.3), [[../wiki/problems/irrationality/E0257/_index|#257]] (Theorem 1.3 is
-its case where $A$ is the primes, p. 4),
-[[../wiki/problems/divisors/E0946/_index|#946]] (Theorem 1.7, the $\tau$
-asymptotic), [[../wiki/problems/irrationality/E0258/_index|#258]],
-[[../wiki/problems/arithmetic_functions/E1203/_index|#1203]],
-[[../wiki/problems/divisors/E0964/_index|#964]], and
-[[../wiki/problems/irrationality/E0249/_index|#249]] (a mention: the $\omega$
-analog is settled and the paper says nothing about the $\phi$ series).
-
 **Results.**
 
-- Theorem 1.1 (Erdős problem 248): there is $C>0$ such that for infinitely many
+- Theorem 1.1: there is $C>0$ such that for infinitely many
   $n$, $\omega(n+k)\leq\Omega(n+k)\leq Ck$ for all positive integers $k$;
   hence $\tau(n+k)\leq2^{Ck}$.
-- Theorem 1.3 (Erdős problem 69): the series
+- Theorem 1.3: the series
   $\sum_{n\geq1}\omega(n)/2^n=\sum_p1/(2^p-1)=0.5169428\ldots$ is
   irrational.
-- Remark 1.4 (Erdős problem 258), v2 p.5: for arbitrary natural numbers
+- Remark 1.4, v2 p.5: for arbitrary natural numbers
   $a_1,a_2,\ldots\to\infty$, the series
   $\sum_n\tau(n)/(a_1\cdots a_n)$ is irrational. The source credits Przemek
   Chojecki using GPT 5.4 Thinking. Full-proof and Lean-review credit remain
@@ -122,9 +108,32 @@ analog is settled and the paper says nothing about the $\phi$ series).
   and denominator, gives the asymptotic for
   $\tau(n+1)/\tau(n)=2^m a/b$ uniformly in integer $m$ outside the exceptional
   set inherited from Theorem 1.7. The source leaves the fixed-ratio
-  generalization to the reader, so this is not a complete proof of problem 964.
-- Remark 1.2: discusses the variant in problem 679 and later
-  $\omega(n\pm k)\ll\log k$ refinements for $2\leq k\leq n$.
+  generalization to the reader.
+- Remark 1.2: discusses a variant with $\log k/\log\log k$ thresholds and
+  later $\omega(n\pm k)\ll\log k$ refinements for $2\leq k\leq n$.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, not a consumed result. The
+[[../wiki/research/g2_divergence/div/corset_pivot_enemy_form_l534/leads/tao_entropy_decrement/_index|tao_entropy_decrement lead]]
+reads Tao's entropy decrement argument as a cross-scale mechanism that forces
+scales of near-independence, and weighs beside it a release manuscript's
+ordinary two-point Chowla bound with a power-of-logarithm saving at every
+cutoff, noting that the log-averaged argument and its ordinary-average
+descendants give cancellation only outside a set of scales of logarithmic
+density zero. Theorem 3.1 here, a quantitative two-point correlation
+estimate with a small power-of-logarithm saving derived from Pilatte's work,
+is a member of that genre; the results the card lists after it, Theorems 1.7
+and 1.8, are stated at logarithmic-density-one and almost all scales, and
+whether Theorem 3.1 itself reaches every scale was not checked here. It is an
+estimate for multiplicative functions, and the lead's fence records that
+Collatz orbit data has no analog of the multiplicative transport such
+arguments lean on. Separately, Theorem 1.3's irrationality of
+$\sum_p1/(2^p-1)$ sits beside the library's irrationality results for values
+of power series at rational points, such as
+[[tschakaloff_1919_arithmetic_properties_theta_series/_index|Tschakaloff (1919)]]
+and [[bell_bugeaud_coons_2015_mahler_numbers/_index|Bell–Bugeaud–Coons (2015)]].
+No corpus page cites the paper.

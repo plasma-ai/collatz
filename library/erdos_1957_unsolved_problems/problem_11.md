@@ -46,12 +46,3 @@ page images of the journal print. The upper bound is cited, not proved here.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0001/_index|Problem 1]]: by the
-  definition of $h$, a set of $n$ integers in $\{1,\ldots,N\}$ with distinct
-  subset sums has $n\le h(N)$, so the closing guess
-  $h(x)=(\log x)/\log2+O(1)$ is the problem's assertion $N\gg2^n$ written in
-  terms of $h$. The first question asks for such a set with $n=k+2$ and
-  $N=2^k$. The paper resolves neither.

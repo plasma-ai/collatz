@@ -24,8 +24,9 @@ The printed statement does not exclude the trivial coefficient
 $\binom{k+1}{k}=k+1$, whose least prime factor exceeds $k$ when $k+1$ is
 prime. The proof (p. 24) works in Erdős, Lacampagne and Selfridge's setting,
 where the coefficient is $(n+1)\cdots(n+k)/k!$ and the bound
-$n\gg k^2/\log k$ is assumed from [ELS]. That paper,
-[[factorials_binomials/erdos_1993_estimates_least_prime_factor_binomial_coefficient/_index|Erdős, Lacampagne and Selfridge (1993)]],
+$n\gg k^2/\log k$ is assumed from [ELS]. That paper, Erdős, Lacampagne and
+Selfridge (1993), *Estimates of the least prime factor of a binomial
+coefficient*,
 proves the bound for $g(k)$, the least $N>k+1$ such that every prime factor
 of $\binom Nk$ exceeds $k$. Read in that setting, the theorem says
 $g(k)>\exp(c(\log^3k/\log\log k)^{1/2})$.
@@ -63,8 +64,4 @@ the published edition was not consulted.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E1095/_index|Problem 1095]]: read
-  as above, the theorem gives the lower bound
-  $g(k)>\exp(c(\log^3k/\log\log k)^{1/2})$ for the problem's $g(k)$. It is
-  weaker than the bound $g(k)\gg\exp(c(\log k)^2)$ that the problem page
-  credits to Konyagin (1999), and it does not estimate $g(k)$.
+None recorded in the corpus.

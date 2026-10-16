@@ -65,12 +65,3 @@ E. D. Bolker, Simplicial geometry and transportation polytopes, Trans. Amer.
 Math. Soc. 217 (1976), 121--142 (the paper cites its Theorems 27 and 28);
 R. M. Adin, Counting colorful multi-dimensional trees, Combinatorica 12 (1992),
 247--260. Neither has a library card.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: indirectly.
-  A subset of $Z_n$ that is a $\mathbb Q$-basis of $\mathbb Q(\zeta)$ is a
-  $\mathbb Q$-linearly independent set of $\phi(n)$ roots of unity, hence
-  dissociated; the corollary counts such maximal independent sets. It concerns
-  roots of unity, not subsets of the natural numbers, and says nothing about
-  dissociated sets that are not $\mathbb Q$-linearly independent.

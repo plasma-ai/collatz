@@ -42,5 +42,4 @@ it does not reproduce the separate Hoffman–Kuhn proof or the broader
 partition-quota result mentioned in the introduction.
 
 **Bears on.** Mandatory-element variants of finite transversal
-constructions. No Erdős problem: the paper states no relation to a
-numbered Erdős problem.
+constructions.

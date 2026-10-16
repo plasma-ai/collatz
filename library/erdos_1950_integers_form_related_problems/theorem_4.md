@@ -71,14 +71,3 @@ $\pi(n)$.
 problems, Summa Brasil. Math. 2 (1950), fasc. 8, 113--123; the edition read
 is named on the
 [[erdos_1950_integers_form_related_problems/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/primes/E0244/_index|Problem 244]]: for an integer
-  $C\ge2$ the sequence $a_k=C^k$ satisfies $a_k\mid a_{k+1}$, (4), since
-  $\log a_k/k=\log C$, and (5), since $\sum_{d\mid C^i}1/d$ is at most
-  $\prod_{q\mid C}q/(q-1)$ over the primes $q$ dividing $C$; so the
-  integers $p+C^k$ have positive lower density. This application is an
-  observation of this page, not of the paper; it recovers the integer case
-  that the problem page credits to Romanoff and says nothing about
-  non-integer $C$.

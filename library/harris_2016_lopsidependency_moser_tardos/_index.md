@@ -1,14 +1,20 @@
 ---
 name: harris_2016_lopsidependency_moser_tardos
-desc: >-
-  Harris's lopsided-dependency extension of the Moser–Tardos framework,
-  including its orderability criterion and resampling bounds.
+title: "Harris (2016): Lopsidependency in the Moser–Tardos framework"
+desc: |
+  Harris's lopsided-dependency extension of the Moser–Tardos framework: an
+  orderable-set criterion under which the resampling algorithm terminates,
+  with expected resampling bounds, a parallel version, and SAT and Ramsey
+  applications; a possible route to a constructive form of Peres–Schlag's
+  local-lemma avoidance multiplier, context for Mahler's 3/2 problem.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-06T00:03:55Z
 updated: 2026-10-08T18:28:39Z
 ---
 
-# harris_2016_lopsidependency_moser_tardos
+# Harris (2016): Lopsidependency in the Moser–Tardos framework
 
 [[_index|..]]
 
@@ -95,19 +101,31 @@ Read status: claims checked for the results linked above, read clause by
 clause on the print; proofs followed for structure only. Nothing here is
 independently reviewed.
 
-**Bears on.** [[../wiki/problems/ramsey_theory/E0986/_index|#986]]:
-the problem asks, for each fixed \(s\ge3\), for
-\(R(s,k)\gg k^{s-1}/(\log k)^c\) with some \(c=c(s)>0\). Theorem 4.5
-gives randomized algorithms whose colourings of \(K_n\), for \(n\) up to
-\((t/\log t)^{(s+1)/2}(c_s-o(1))\), have no red \(K_s\) and no blue
-\(K_t\) except with failure probability \(n^{-\Omega(1)}\), the order of
-the lower bound the paper attributes to Spencer. At \(s=3\) this order is
-the problem's bound with \(c=2\), the case the problem page credits to
-Spencer (1977); for \(s\ge4\) the exponent \((s+1)/2\) is below
-\(s-1\). The paper does not mention the problem and claims no new Ramsey
-bound; its contribution here is the running time.
-
 This is a method source for algorithmic local-lemma and set-system work.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result.
+[[peres_schlag_2010_lacunary_sequences/theorem_1_1|Peres–Schlag's Theorem 1.1]]
+proves by a Lovász local lemma existence argument that every lacunary sequence
+of positive integers has a real multiplier keeping all its terms a uniform
+distance from the integers, and
+[[peres_schlag_2010_lacunary_sequences/_index|its card]]
+reads it as an adversarial model for Collatz arguments that expect exponential
+spacing alone to force visits to a forbidden window.
+[[harris_2016_lopsidependency_moser_tardos/theorem_1_2|Theorem 1.2]]
+gives a criterion under which the Moser–Tardos resampling algorithm finds an
+assignment avoiding every bad event, with expected resampling counts, so it
+could make such an avoidance argument constructive. It applies only in the
+variable-assignment setting, where the variables are drawn independently and
+each bad event is a conjunction of values of finitely many of them; this card
+does not check that the Peres–Schlag events fit that setting, and an algorithm
+for the multiplier would not select the multiplier that an integer Collatz
+orbit prescribes.
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+asks for a real x keeping every x (3/2)^n in [0, 1/2) modulo 1, an avoidance
+condition of the same shape for a lacunary sequence that is not integral;
+neither source addresses it. No claim or lead cites the source.

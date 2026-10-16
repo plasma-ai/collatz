@@ -77,8 +77,6 @@ Kummer's theorem (Section 3, p. 637) and Lemma 2 (p. 640).
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0396/_index|Problem 396]]: the
-  problem asks whether for every $k$ some $n$ has
-  $n(n-1)\cdots(n-k)\mid\binom{2n}{n}$. Theorem 2 and the remark concern
-  the shifts $n+1,\ldots,n+k$ above $n$, not the factors $n,n-1,\ldots,n-k$
-  the problem asks about, so they settle no instance of it.
+- [[../wiki/theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]]:
+  context and a possible technique for its Kummer carry ledger and
+  digit-restricted counts, not a consumed result, as the source card says.

@@ -92,15 +92,8 @@ Milne (ray class characters). None was checked here.
 
 ## Bears on
 
-No Erdős problem is named. The theorem is a weaker form of
-[[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/theorem_1_1|Theorem 1.1]];
-the Siegel-zero relations recorded on that page and on the card (Problems
-1204 and 855, the Granville, Blomer--Granville and Fan--Pollack pages) and
-the power-saving relation to Problem 969 would hold for it in weaker form if
-it is correct: a half-plane $\operatorname{Re}s>11/12$ would still forbid
-every real zero in $(11/12,1)$ and would still make $1/\zeta(2s)$
-holomorphic in $\operatorname{Re}s>11/24$. The least-nonresidue consequence
-(Corollary 1.2, behind the Problem 770 and 769 rows) is derived in the
-manuscript from the $7/8$ boundary, through the strip
-$1/16<\operatorname{Re}s<15/16$; no $11/12$ version of it is stated there,
-and none is inferred here. Nothing is added on this page.
+- [[openai_2026_primitive_roots_every_admissible_integer_base/_index|The primitive-roots preprint]]:
+  context only; it follows the reflection and additive-probe method of Part I
+  (Sections 5–7) over each fixed cyclotomic field, as the
+  [[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/_index|source card]]
+  explains.

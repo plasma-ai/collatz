@@ -79,17 +79,3 @@ so of primes $Wn+1$.
   Appendix A (pp. 51--55) from the Goldston--Yıldırım estimates
   (Propositions 9.5 and 9.6, pp. 37--38) and the classical zero-free region
   for $\zeta$ (Lemma A.1, p. 51).
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0219/_index|Problem 219]]: the
-  theorem answers the problem's question yes, and gives more (infinitely
-  many progressions of each length).
-- [[../wiki/problems/additive_combinatorics/E0003/_index|Problem 3]]: the
-  theorem is the conclusion of the problem for $A$ the set of primes, a
-  special case; the paper records the problem itself as
-  [[green_2008_primes_contain_arbitrarily_long_arithmetic_progressions/conjecture_2_2|Conjecture 2.2]]
-  and makes no progress on it.
-- [[../wiki/problems/additive_combinatorics/E0141/_index|Problem 141]]: the
-  theorem's progressions of primes need not consist of consecutive primes,
-  so it does not answer the problem.

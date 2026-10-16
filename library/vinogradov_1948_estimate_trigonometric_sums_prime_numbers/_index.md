@@ -1,15 +1,20 @@
 ---
 name: vinogradov_1948_estimate_trigonometric_sums_prime_numbers
+title: "Vinogradov (1948): On an estimate of trigonometric sums with prime numbers"
 desc: |
   Proves general bounds for exponential sums over primes when a polynomial
   coefficient has a good rational approximation whose denominator is at
-  least a fixed power of P.
+  least a fixed power of P, or the phase is smooth with controlled
+  derivatives, and the matching distribution laws for {f(p)}; technique
+  context for the exponential-sums shelf, consumed by no claim.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T14:36:14Z
 ---
 
-# vinogradov_1948_estimate_trigonometric_sums_prime_numbers
+# Vinogradov (1948): On an estimate of trigonometric sums with prime numbers
 
 [[_index|..]]
 
@@ -78,14 +83,13 @@ rho'. The proof is the Vinogradov method: sieving
 the primes into bilinear pieces, divisor-sum lemmas (Lemmas 1 and 2, the
 latter credited to Mardzhanishvili), and a mean-value estimate for multiple
 exponential-sum integrals (Lemma 3), followed by a counting argument for the
-number of boxes of coefficient vectors. For problem 972 the erdosproblems.com
-commentary cites the paper for the uniform distribution of {p alpha}, alpha
-irrational, as Erdős's 1965 lecture does; the four theorems as read here require
+number of boxes of coefficient vectors. The four theorems as read here require
 a polynomial phase a_n x^n + ... + a_1 x in which some coefficient a_s with 2 <=
 s <= n has a rational approximation of the kind above, or a smooth phase with
-derivative conditions, and do not state the linear case, which belongs to
-Vinogradov's earlier work (the paper's references are his Doklady notes of 1946
-and 1947 and his 1947 book on the method of trigonometric sums).
+derivative conditions, and do not state the linear case, the uniform
+distribution of {p alpha} for irrational alpha, which belongs to Vinogradov's
+earlier work (the paper's references are his Doklady notes of 1946 and 1947 and
+his 1947 book on the method of trigonometric sums).
 
 Source: <https://www.mathnet.ru/eng/im3028>.
 
@@ -106,17 +110,6 @@ Institute, Russian Academy of Sciences, and/or by other copyright holder" and
 that reproduction or republication "requires written permission of the copyright
 holder" (https://www.mathnet.ru/php/agreement.phtml?option_lang=eng, read
 2026-10-02), every other right reserved.
-
-**Bears on.** [[../wiki/problems/number_theory/E0972/_index|#972]]
-(erdosproblems.com's [Vi48] key, and Erdős's 1965 lecture, for the uniform
-distribution of {p alpha}, alpha irrational, from which the problem page derives
-the one-prime statement; Theorems 1-4 as read here do not state the linear case,
-a source-identity remark recorded on the problem page, and none addresses the
-two-prime question;
-[[vinogradov_1948_estimate_trigonometric_sums_prime_numbers/theorem_1|theorem_1]],
-[[vinogradov_1948_estimate_trigonometric_sums_prime_numbers/theorem_2|theorem_2]],
-[[vinogradov_1948_estimate_trigonometric_sums_prime_numbers/theorem_3|theorem_3]],
-[[vinogradov_1948_estimate_trigonometric_sums_prime_numbers/theorem_4|theorem_4]])
 
 **Results.**
 
@@ -142,3 +135,24 @@ two-prime question;
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Technique context only, a weak link, not a consumed result. The
+library's
+[[number_theory_exponential_sums|exponential-sums shelf]]
+collects cancellation for sums over small multiplicative subgroups, the
+geometric phases c 2^q modulo p that
+[[kowalski_2024_exponential_sums_small_subgroups/_index|Kowalski's card]]
+ties to
+[[../wiki/theory/g0_cycles/L84_shift_twisted_symmetrization_identities/_index|L84's incomplete doubling-orbit sums]],
+and
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+asks about the fractional parts of x (3/2)^n. Vinogradov's method (sieving the
+primes into bilinear sums and a mean-value estimate for polynomial phases) is
+a classical minor-arc method with an explicit power saving, and Theorems 3
+and 4 turn such bounds into distribution laws for fractional parts. None of
+the four theorems applies to either object as stated: their variable runs over
+the primes, and their phases are polynomials with a coefficient of degree at
+least 2 near a rational, or smooth functions whose n-th derivative is of size
+P^{-(n+1)/2-f}, not geometric sequences. No claim or lead cites the source.

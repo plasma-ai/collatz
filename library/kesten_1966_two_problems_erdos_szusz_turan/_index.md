@@ -1,14 +1,20 @@
 ---
 name: kesten_1966_two_problems_erdos_szusz_turan
+title: "Kesten–Sós (1966): On two problems of Erdős, Szüsz and Turán concerning diophantine approximations"
 desc: |
-  Shows two limiting measures of Erdős, Szüsz and Turán exist, and evaluates
-  the one counting convergents with denominator in a given range.
+  The measure of the xi in [0,1] with a continued-fraction convergent
+  denominator in [N, cN] tends to an explicit constant, and the limiting
+  measure of a second diophantine approximation set exists. Metric context
+  for the convergents of log2(3) in L441's CF-lock door and L526's closed
+  three-gap port.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T20:53:39Z
 ---
 
-# kesten_1966_two_problems_erdos_szusz_turan
+# Kesten–Sós (1966): On two problems of Erdős, Szüsz and Turán concerning diophantine approximations
 
 [[_index|..]]
 
@@ -40,8 +46,7 @@ of v^{-1} log(1+v) dv, solving Problem 2 in closed form. Section 3 uses Theorem
 quantities M_1 and M_2, the least values of b |b xi - a| over the admissible b
 above and below q_{m+1}; the authors give only an indication of this proof
 (Lemma 4 is stated without proof), and the explicit value of the limit is not
-obtained. This existence-and-evaluation work on measures of approximation sets
-is what Problem 1001 cites.
+obtained.
 
 Source:
 <https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/12/2/96035/on-two-problems-of-erdos-szusz-and-turan-concerning-diophantine-approximations>.
@@ -53,10 +58,6 @@ read 2026-10-02): the Creative Commons Attribution license, with no version
 stated.
 
 Reading copy: [Markdown transcription](kesten_1966_two_problems_erdos_szusz_turan.md) of the retained PDF; the PDF is canonical.
-
-**Bears on.** [[../wiki/problems/irrationality/E1001/_index|#1001]]: the
-problem is the paper's Problem 1; Theorem 2 gives the existence of the limit for
-all A >= 0 and c >= 1 by an indicated proof, and leaves its value open.
 
 **Results.**
 
@@ -76,3 +77,21 @@ all A >= 0 and c >= 1 by an indicated proof, and leaves its value open.
   distribution of Lemma 3, applied to M_1 and to M_2 = min_b min_{(a,b)=1} b |b
   xi - a| over b in [N, min(q_{m+1}, cN)]; the proof is only indicated, and the
   explicit value is not determined.
+
+## Bears on
+
+**Bears on.** Metric context, not a consumed result.
+[[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors/r_a_canonical_availability/_index|L441's CF-lock door on rung availability]]
+asks for a recurring growth condition on the continued-fraction convergents of
+log2(3) itself, beyond the certified ladder. This paper's results are metric:
+for xi uniform in [0,1] they give the limiting probability that some
+convergent denominator lies in [N, cN], and the limiting joint law of the
+convergent denominators on either side of N. They describe how often a typical
+number has a convergent near a given scale and prove nothing about the
+convergents of log2(3) or of any other single number. The closed
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/three_gap_rotation_port/_index|three-gap rotation port on L526]]
+reopens only on a three-gap-type position theorem for S-adic systems with
+expanding alphabets, which this paper does not provide. It is a different
+paper from Kesten's bounded-remainder theorem of the same year, carded as
+[[kesten_1966_bounded_remainder/_index|Kesten (1966)]], which the corpus cites
+elsewhere. No lead or claim consumes it.

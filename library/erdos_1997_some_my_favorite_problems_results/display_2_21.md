@@ -4,8 +4,7 @@ title: "Display (2.21): d_n > (log n)^{1+ε} infinitely often, with the Erdős�
 desc: |
   Erdős's 1997 prime-gap passage: his 1934 bound, Rankin's 1938 factor, the
   conjecture that the Rankin bound holds for every constant c infinitely
-  often (the offer lowered) and the new offer for d_n > (log n)^{1+ε}; the
-  origin wording of Problem 4.
+  often (the offer lowered) and the new offer for d_n > (log n)^{1+ε}.
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T00:15:31Z
 ---
@@ -40,10 +39,7 @@ for some $\epsilon>0$. Of course, this would also imply the previous
 conjecture, so I suppose that (2.21) would actually cost me \$15000!"
 
 The first display writes "$d(n)$" where the surrounding text writes $d_n$;
-recorded as printed. The conjecture "for every $c$ and infinitely many $n$"
-is the statement of Problem 4, which carries an erdosproblems.com prize; this
-chapter prints a lower offer for it and moves the erdosproblems.com prize to
-(2.21).
+recorded as printed.
 
 **Source.** P. Erdős, *Some of My Favorite Problems and Results*, The
 Mathematics of Paul Erdős I (1997), 47--67; printed p. 58 (PDF p. 73 of
@@ -57,9 +53,7 @@ bounds. Nothing here is independently reviewed.
 
 ## Proof pointer
 
-None printed. The Problem 4 page records the resolving sources (Ford,
-Green, Konyagin, Maynard and Tao 2018, after Ford, Green, Konyagin and Tao
-2016 and Maynard 2016); the chapter predates them.
+None printed.
 
 ## Dependencies
 
@@ -67,7 +61,4 @@ None stated.
 
 ## Bears on
 
-- [[../wiki/problems/primes/E0004/_index|Problem 4]]: the origin wording of the statement,
-  "for every $c$ and infinitely many $n$", with Erdős's 1934 bound and
-  Rankin's factor as the history; the offer printed here is lower, the
-  erdosproblems.com prize being attached here to the stronger (2.21).
+None recorded.

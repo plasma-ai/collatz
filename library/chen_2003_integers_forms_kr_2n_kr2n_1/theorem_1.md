@@ -58,14 +58,8 @@ one-line sketch.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]: part (ii)
-  gives, for each odd $r$, infinitely many odd $k$ for which $m=k^r$ has
-  $m2^n+1$ composite for every $n\ge1$; for $k\ge3$ the value $m+1$ at
-  $n=0$ is even and larger than $2$, so these $m$ are Sierpinski numbers in
-  the problem's sense. The paper states no covering set, but its conditions
-  for part (ii) (p. 315) give $p_i\mid k^r2^n+1$ whenever
-  $n\equiv a_ir\pmod{n_i}$, so by the covering (4) the seven primes
-  $3,5,17,257,65537,641,6700417$ form a finite covering set for every $k^r$
-  built this way; this is a deduction recorded here, not a statement of the
-  paper. The theorem produces no Sierpinski number without a finite covering
-  set and does not decide the problem.
+Context only: the covering construction of part (i) forces one of seven fixed
+primes into every $M^r-2^n$ for the constructed bases $M$, the technique the
+[[chen_2003_integers_forms_kr_2n_kr2n_1/_index|source card]] sets beside the
+divisor-lattice obstructions of the
+[[../wiki/theory/g0_cycles/_index|cycle area]].

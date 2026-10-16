@@ -45,7 +45,3 @@ primitive covering number for each.
 ## Dependencies
 
 Theorem 1.3; Dirichlet's theorem on primes in arithmetic progressions.
-
-## Bears on
-
-No problem directly.

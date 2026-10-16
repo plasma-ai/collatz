@@ -1,14 +1,20 @@
 ---
 name: erdos_1959_product
+title: "Erdős–Szekeres (1959): On the product ∏_{k=1}^n (1 − z^{a_k})"
 desc: |
-  Shows the least possible maximum modulus of a product of n terms of the form
-  one minus z to a power grows subexponentially.
+  The least maximum modulus f(n) on the unit circle of a product of n factors
+  1 - z^(a_i) satisfies f(n) >= sqrt(2n) and f(n)^(1/n) -> 1, through a bound
+  for products of |1 - e^(2 pi i t alpha)| away from small-denominator
+  rationals. Context for the Thue–Morse product and the Mahler-series pages
+  built on the Thue–Morse word.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T16:43:12Z
 ---
 
-# erdos_1959_product
+# Erdős–Szekeres (1959): On the product ∏_{k=1}^n (1 − z^{a_k})
 
 [[_index|..]]
 
@@ -58,8 +64,7 @@ without proving it, and they say the determination of f(n) seems to be a very
 difficult question. They also remark that the limit of M(1,2,...,n)^{1/n} exists
 and lies between 1 and 2, and they outline why, for almost all α
 (Lebesgue-almost all), the product of the distances |1 - e^{2πikα}| over k <= n
-has lower limit 0. This is the source of problem 256, which asks for the true
-growth rate of the minimal maximum modulus f(n).
+has lower limit 0.
 
 Source: <https://users.renyi.hu/~p_erdos/1959-17.pdf>. The file is an offprint
 ("Extrait des Publications de l'Institut Mathématique T. XIII, Beograd 1959")
@@ -69,22 +74,6 @@ speaks for the site, not the paper (https://users.renyi.hu/~p_erdos/, read
 scientifics purposes only."); the publisher's site could not be read on
 2026-10-02 (publications.mi.sanu.ac.rs refused the connection), and the card
 records no DOI, so no Crossref record was available; the term is unstated.
-
-**Bears on.** [[../wiki/problems/analysis/E0256/_index|#256]], which asks
-to estimate $f(n)$, defined there as here, and whether $\log f(n)\gg n^c$
-for some $c>0$:
-[[erdos_1959_product/theorem_2|Theorem 2]] gives the upper
-estimate $\log f(n)=o(n)$ and
-[[erdos_1959_product/theorem_3|Theorem 3]] the lower bound
-$f(n)\ge\sqrt{2n}$; neither determines the order of $f(n)$ or settles
-whether $\log f(n)\gg n^c$, and the bound $f(n)<\exp(n^{1-c})$ is only
-suggested, not proved.
-[[../wiki/problems/polynomials/E0119/_index|#119]]: the
-[[erdos_1959_product/conjecture_p30|old conjecture of Erdős]]
-recorded on p. 30 is that problem's first question, whether the maximum on
-the unit circle of $\prod_{i\le n}\lvert z-z_i\rvert$ is unbounded for every
-sequence $z_i$ on the circle; the paper states it and proves nothing about
-it.
 
 **Results.**
 [[erdos_1959_product/theorem_1|Theorem 1]] (pp. 31--32);
@@ -99,3 +88,28 @@ for an arbitrary increasing sequence $a_k$, have no result pages.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, for the corpus's Thue–Morse lines; no lead or
+claim consumes the paper. The partial products $\prod_{i<p}(1-z^{2^i})$ of the
+$\pm1$ Thue–Morse series are products of the paper's form, with exponents
+$a_i=2^{i-1}$, so the paper's $M$ and $f(n)$ measure the family that contains
+them; the
+[[downarowicz_lacroix_1998_merit_factors_morse_sequences/_index|Downarowicz–Lacroix card]]
+writes the same polynomials as block products of the Thue–Morse word. The
+$0/1$ form of that word, through its Mahler series, drives
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/tm_code_seed_transcendence/_index|the Thue–Morse seed-transcendence route on L528]]
+and
+[[../wiki/research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/w_tm_witness_kill/_index|the W_TM witness-kill lead on L647]],
+and [[allouche_shallit_2003_automatic_sequences/_index|Allouche–Shallit]] is
+the library's general reference for such automatic sequences. What the paper
+could supply is size on the unit circle:
+[[erdos_1959_product/theorem_2|Theorem 2]] and
+[[erdos_1959_product/theorem_3|Theorem 3]] bracket the least maximum modulus
+over all exponent choices, and [[erdos_1959_product/theorem_1|Theorem 1]]
+bounds the products over the exponents $1,\ldots,n$. Apart from the lower
+bound of Theorem 3, which holds for every choice of exponents, these results
+give no estimate for the choice $a_i=2^{i-1}$, and the paper says nothing
+about the values of these series at algebraic points inside the disk, real or
+2-adic, which is what both pages need.

@@ -66,5 +66,3 @@ $$
 This uses the multiplicativity established in
 [[hough_2015_solution_minimum_modulus_problem_covering_systems/initial_stage|the initial-stage proof]].
 It proves the claim, including primes with $v_p(Q)=0$ and empty bands.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

@@ -3,10 +3,9 @@ name: wang_2026_exact_formula_erdos_problem_1005/theorem_1_2
 title: "Theorem 1.2 (p. 1): f(n) = U(n) = floor(n/4) + d for all sufficiently large n (claimed)"
 desc: |
   The claimed main theorem of the 2026 Wang-Xie-Zhao preprint: for all
-  sufficiently large n the Problem 1005 function equals van Doorn's upper
+  sufficiently large n the Farey function f(n) equals van Doorn's upper
   bound U(n), which is m + 1, m + 2, m + 2, m + 4 for n = 4m + 0, 1, 2, 3; an
-  AI-assisted preprint and a proof claim on the erdosproblems.com tab, compiled
-  at statement depth only.
+  AI-assisted preprint, compiled at statement depth only.
 created: 2026-09-18T16:10:00Z
 updated: 2026-10-08T15:17:51Z
 ---
@@ -36,8 +35,7 @@ a set of fifteen $n\le91$. Theorem 1.2 alone gives van Doorn's conjecture
 paper puts it: "van Doorn's conjecture hold [sic] for all sufficiently large
 $n$" (p. 1).
 The paper's $f(n)$ is the intervening-count convention of the Cipollini
-preprint, which equals the problem's largest guaranteed index gap (the
-authored remark on the consuming page).
+preprint.
 
 **Source.** Y. Wang, M. Xie and Z. Zhao, *An exact formula for Erdős'
 problem 1005*, arXiv:2608.15681v1 (16 August 2026); Theorems 1.1--1.3 on
@@ -48,8 +46,7 @@ AI assistance and the code repository are identified in the
 **Read depth.** Claims checked: Theorems 1.1--1.3 and the definition (1)
 were read clause by clause on p. 1. The proof (Sections 2--4, pp. 2--8) was
 read for its structure only; no step was checked; nothing is independently
-reviewed. Acceptance: none beyond the erdosproblems.com proof-claims tab, which
-lists the claim as not yet peer reviewed.
+reviewed.
 
 ## Proof pointer
 
@@ -78,11 +75,3 @@ $m\ge1$, whose cases $m<360$ the paper settles by the integer computation of
 Section 5 (p. 2); the framework of the
 [[cipollini_2026_optimality_van_doorn_upper_bound_mayer_erdos_farey/_index|Cipollini preprint]]
 (claims checked only).
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E1005/_index|Problem 1005]]: claims that
-  van Doorn's upper bound $U(n)$ is the exact value of $f(n)$ for all
-  sufficiently large $n$, sharpening the asymptotic answer $f(n)=(1/4+o(1))n$
-  to an exact formula; unrefereed, AI-assisted, and not a status source for
-  the page.

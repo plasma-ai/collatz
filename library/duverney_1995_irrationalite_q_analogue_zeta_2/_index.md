@@ -1,15 +1,20 @@
 ---
 name: duverney_1995_irrationalite_q_analogue_zeta_2
+title: "Duverney (1995): Irrationalité d'un q-analogue de ζ(2)"
 desc: |
   Proves that the q-analog zeta(q;2), equal to (q-1)^2 times the sum of
   sigma(n) over q^n, is irrational for every integer q other than -1, 0 and
-  1; the case q = 2 is the divisor-sum series of problem 250.
+  1, through a linear independence lemma for the Euler product at 1/q. A
+  member, at the real place and integer q, of the q-series irrationality
+  genre the L527 Tschakaloff leads draw on; context, not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T07:45:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# duverney_1995_irrationalite_q_analogue_zeta_2
+# Duverney (1995): Irrationalité d'un q-analogue de ζ(2)
 
 [[_index|..]]
 
@@ -25,7 +30,7 @@ the rationals; the tool behind the Théorème.
 q-analog
 zeta(q;2), equal to (q-1)^2 times the sum of sigma(n) over q^n, is
 irrational for every integer q other than -1, 0 and 1; at q = 2 this is
-the divisor-sum series of problem 250.
+the sum of sigma(n) over 2^n.
 
 ***
 
@@ -73,7 +78,7 @@ Erdös ([4], [5])" (p. 1287), where [4] is the
 - [[duverney_1995_irrationalite_q_analogue_zeta_2/theoreme|Théorème]]
   (p. 1287; proof p. 1289): if $q\in\mathbb Z\setminus\{-1,0,1\}$, then
   $\zeta(q;2)$ is irrational. At $q=2$ the factor $(q-1)^2$ is $1$ and the
-  number is $\sum_{n\ge1}\sigma(n)/2^n$, the number of Problem 250.
+  number is $\sum_{n\ge1}\sigma(n)/2^n$.
 - [[duverney_1995_irrationalite_q_analogue_zeta_2/lemme|Lemme]]
   (p. 1288; proof pp. 1288--1289): for the same $q$ and
   $f(x)=\prod_{n\ge1}(1-x^n)$, the numbers $1$, $f(1/q)$ and $(1/q)f'(1/q)$
@@ -95,9 +100,7 @@ Elliptic functions, 1985; [3] Duverney, Acta Arith. 64 (1993), 175--188;
 advances in transcendence theory, 1988; [6] Exton 1983; [7] Gasper and
 Rahman 1990; [8] Hardy and Wright, 5th edition, 1989.
 
-The note concerns only the divisor-sum series. It says nothing about the
-totient series of Problem 249 or the prime-factor series of Problem 69, so
-no link to those pages is made.
+The note concerns only the divisor-sum series.
 
 ## Compiled scope
 
@@ -112,21 +115,37 @@ the fresh-context [[duverney_1995_irrationalite_q_analogue_zeta_2/evidence/verif
 verdict refutation-failed, and the distinct [[duverney_1995_irrationalite_q_analogue_zeta_2/evidence/verify/reconstruction_grade|grade]] passed it. They are
 independently accepted compilation proof coverage relative to Euler's
 theorem, consumed as an unproved external statement, and to Théorème 2,
-whose statement and proof were checked; nothing about Nesterenko's proof
-was reviewed. The status of Problem 250 rests on this refereed note
-together with Nesterenko's transcendence theorem
-([[nesterenko_1996_modular_functions_transcendence_questions/_index|card]]),
-not on the local reconstruction. An earlier focused statement-fidelity
+whose statement and proof were checked. Nesterenko's transcendence theorem
+([[nesterenko_1996_modular_functions_transcendence_questions/_index|card]])
+makes $\sum_{n\ge1}\sigma(n)/2^n$ transcendental; nothing about its proof
+was reviewed. An earlier focused statement-fidelity
 review of the campaign's extraction pages of this note and of their exact
-Problem 250 specialization, filed as
+specialization at $q=2$, filed as
 [[duverney_1995_irrationalite_q_analogue_zeta_2/evidence/verify/statement_fidelity/_index|statement_fidelity]],
 has verdict refutation-failed for that frozen extraction, disclosed proof
 outline and exact specialization; it awards no tier and does not extend the
 reconstruction review.
 
-**Bears on.** [[../wiki/problems/irrationality/E0250/_index|#250]]: the Théorème at
-$q=2$ settles the exact question in the affirmative; it is the first
-published proof of that irrationality.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context in a method family, not a consumed result. The tower side
+meets the irrationality of $q$-series values:
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the Tschakaloff ramp-seed lead under L527]]
+collapses an AP-ramp seed to a single Tschakaloff value and gives a candidate
+proof of its irrationality through a 2-adic lemma that is a special case of
+[[vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]], and
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/sibling_v3_finite_flip_rigidity/_index|the sibling finite-flip rigidity route under L527]]
+names p-adic Tschakaloff and $q$-series irrationality, the
+Bundschuh–Väänänen–Duverney genre, as a print door for its obstruction B2. This
+note is a member of that genre at the real place: for every integer $q$ with
+$|q|\ge2$ it proves $1$, $f(1/q)$ and $(1/q)f'(1/q)$ linearly independent over
+$\mathbb Q$ for $f(x)=\prod_{n\ge1}(1-x^n)$, by the pentagonal number theorem
+and the partial-sum criterion of
+[[duverney_1993_proprietes_arithmetiques_serie_fonctions_theta/theoreme_2|Duverney 1993]],
+and deduces the irrationality of $\zeta(q;2)$ along the route of Bundschuh and
+Väänänen. It treats integer $q$ at the real place only and says nothing about
+rational non-integer $q$, 2-adic values, the Tschakaloff function or the S-unit
+series of the route, so it is context for those pages, not an input.

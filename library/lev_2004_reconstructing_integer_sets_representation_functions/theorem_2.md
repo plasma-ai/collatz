@@ -72,8 +72,3 @@ is excluded.
 ## Dependencies
 
 No other result of the paper.
-
-## Bears on
-
-No Erdős problem in this corpus. The theorem answers, for $R^{(3)}$, a
-question the paper attributes to Sárközy.

@@ -99,6 +99,7 @@ pp. 3–26; the edition read is named on the
 
 None directly. Satz 1, with Størmer's theorem for $A=1$, is the step that
 makes the set $M(z)$ of [[mahler_1935_uber_den_grossten_primteiler_spezieller/satz_3|Satz 3]]
-computable, and Satz 3 bears on
-[[../wiki/problems/arithmetic_functions/E0368/_index|Problem 368]] and
-[[../wiki/problems/arithmetic_functions/E0649/_index|Problem 649]].
+computable. The
+[[mahler_1935_uber_den_grossten_primteiler_spezieller/_index|source card]]
+places the paper beside
+[[beukers_1981_ramanujan_nagell/_index|Beukers (1981)]] as context only.

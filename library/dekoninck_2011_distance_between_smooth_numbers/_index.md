@@ -1,15 +1,20 @@
 ---
 name: dekoninck_2011_distance_between_smooth_numbers
+title: "De Koninck–Doyon (2011): On the distance between smooth numbers"
 desc: |
-  Studies the distance from an integer to the nearest number no rougher than
-  itself, giving heuristics and bounds for sums of that distance and its
-  reciprocal.
+  The distance delta(n) from n to the nearest other integer whose largest
+  prime factor is at most that of n: a heuristic for the sum of 1/delta(n),
+  bounds for sums of a generalized delta_f over intervals, and a lower bound
+  for delta at smooth n drawn from Tijdeman's gap theorem. Context for that
+  theorem on the {2,3}-smooth numbers.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# dekoninck_2011_distance_between_smooth_numbers
+# De Koninck–Doyon (2011): On the distance between smooth numbers
 
 [[_index|..]]
 
@@ -40,16 +45,12 @@ that if f(m) >= f(a) for all m in [a,b) then sum_{a<n<b} delta_f(n) <=
 is c=c(B)>0 with delta(n) > n/(log n)^c for all B-smooth n large enough,
 confirming that genuinely smooth numbers are very isolated, although small
 examples such as n = 11859211 with delta(n)=1 show the rule of thumb fails for
-small n. The work bears on problem 372, which asks for infinitely many n with
-P(n)>P(n+1)>P(n+2): Section 3 (p. 6) recalls Balog's 2001 bound, that the
-number of n <= x with P(n-1)>P(n)>P(n+1) is >> sqrt(x), and Balog's expectation
-that such n have density 1/6, and on p. 7 states Hypothesis A, the
-unproved assumption that each ordering of P(n), ..., P(n+k-1) has
-probability 1/k!. The paper proves nothing new about Problem 372.
+small n. Section 3 (p. 6) recalls Balog's 2001 bound, that the number of
+n <= x with P(n-1)>P(n)>P(n+1) is >> sqrt(x), and Balog's expectation that
+such n have density 1/6, and on p. 7 states Hypothesis A, the unproved
+assumption that each ordering of P(n), ..., P(n+k-1) has probability 1/k!.
 
 Source: <https://math.colgate.edu/~integers/vol11.html>.
-
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0372/_index|#372]]
 
 **Results.**
 
@@ -63,3 +64,20 @@ Source: <https://math.colgate.edu/~integers/vol11.html>.
   delta(n) > n/(log n)^c for all B-smooth n >= n_0.
 - Equation (1) (p. 2): delta(2^a) = 2^{a-1} for every a >= 1, so the most
   isolated integer up to x is the largest power of 2 not exceeding x.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The proof of Lemma 3 (p. 6)
+quotes Tijdeman's gap theorem for the B-smooth numbers n_1 < n_2 < ... in
+two-sided form, n_i/(log n_i)^{c_1(B)} << n_{i+1} - n_i <<
+n_i/(log n_i)^{c_2(B)}, citing Tijdeman's 1974 paper, and derives the lower
+bound for delta from it. The lower half is the gap theorem that
+[[de_weger_1989_algorithms_diophantine_equations/_index|de Weger (1989)]]
+quotes from
+[[tijdeman_1973_integers_many_small_prime_factors/_index|Tijdeman (1973)]]
+and that
+[[../wiki/research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the bounded_type_hop_ceiling route]]
+applies as a per-hop depth ceiling; for the primes 2 and 3 it bounds the
+difference |2^a - 3^b| from below. The paper adds nothing to that theorem:
+Lemma 3 is a weaker consequence of it, and the paper's own results concern
+sums of delta and delta_f over intervals, not the gaps themselves.

@@ -53,8 +53,10 @@ independently reviewed.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: the
-  problem's research notes check a finite progression statement used in one
-  route against this corollary, and record that the progression it supplies
-  carries its own additive relations; the corollary does not bear on the
-  problem's extraction condition.
+- [[tao_2016_erdos_discrepancy/_index|Tao (2016)]]: read on an orbit's parity
+  word as a 2-coloring of the time indices, the corollary gives monochromatic
+  progressions of every finite length, a constraint of the kind that card
+  records, which holds for every word and separates no class of orbits, as
+  the
+  [[graham_rothschild_1971_ramseys_theorem_n_parameter_sets/_index|source digest]]
+  says.

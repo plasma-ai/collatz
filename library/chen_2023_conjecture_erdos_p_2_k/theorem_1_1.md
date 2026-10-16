@@ -70,8 +70,7 @@ Erdős's 1950 progression in $\mathcal U$.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0016/_index|Problem 16]]: the problem
-  asks whether the odd integers not of the form $2^k+p$ are the union of an
-  infinite arithmetic progression and a set of density $0$. Corollary 1.2,
-  with $k\ge1$ as the paper fixes it, answers no, and Theorem 1.1 rules out
-  finitely many progressions even after adding any density-zero set.
+Order-of-2 context for
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]] and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity/_index|L526's auxiliary-modulus vacuity fence]],
+as the [[chen_2023_conjecture_erdos_p_2_k/_index|source card]] states.

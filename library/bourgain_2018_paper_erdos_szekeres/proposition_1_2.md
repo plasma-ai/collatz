@@ -68,13 +68,3 @@ Choosing $k_0$ large and then $\tau$ small leaves a lower bound $cn/2$.
 
 Facts 1 and 2 of the paper (p. 4); otherwise none beyond the Fejér kernel
 and the Dirichlet kernel identities, which the proof uses directly.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E0256/_index|Problem 256]]: the proposition
-  bounds the product's maximum below only for exponent sets that fill all
-  but a $\tau$ proportion of an interval $\{1,\dots,N\}$. It gives no lower
-  bound for $f(n)$ or $f_*(n)$, which minimize over all exponent sets, and
-  bears on the problem only in that, since
-  $f_*(n)<\exp\{O(n^{1/2}\log n)\}$ (1.7), the sets of distinct exponents
-  attaining $f_*(n)$ for large $n$ cannot be of this kind.

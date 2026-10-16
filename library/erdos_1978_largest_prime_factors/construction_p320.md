@@ -65,11 +65,3 @@ $P(p^{2^{k_0}})=p<P(p^{2^{k_0}}+1)$. For the left inequality,
 $p^{2^{k_0}}-1=(p-1)\prod_{j<k_0}(p^{2^j}+1)$, and every prime factor of each
 factor is at most $p$ by the minimality of $k_0$, and is not
 $p$; so $P(p^{2^{k_0}}-1)<p$.
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0372/_index|Problem 372]]: the
-  construction gives the ascending pattern, not the descending one the
-  problem asks for. Display (20) is the descending pattern, which the paper
-  says it could not find infinitely often; the problem page records it as a
-  conjecture of this paper.

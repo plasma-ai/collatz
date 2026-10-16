@@ -66,8 +66,8 @@ None outside the note.
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0532/_index|Problem 532]]: the form of Hindman's
-  theorem the note proves; Problem 532's statement is the case $k=2$ of
-  [[baumgartner_1974_short_proof_hindman_theorem/theorem_1|Theorem 1]],
-  read with the $x_n$ distinct and positive as that page explains, which the
-  note derives from it.
+A possible glue for the Ramsey entry of
+[[../wiki/research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_tower/_index|the dormant tower door of L527]],
+as the
+[[baumgartner_1974_short_proof_hindman_theorem/_index|source card]]
+explains; nothing in the corpus consumes it.

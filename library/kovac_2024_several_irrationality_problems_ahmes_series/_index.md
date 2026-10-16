@@ -1,15 +1,20 @@
 ---
 name: kovac_2024_several_irrationality_problems_ahmes_series
+title: "Kovač–Tao (2024): On several irrationality problems for Ahmes series"
 desc: |
-  Settles several Erdos questions on series of distinct unit fractions, among
-  them Stolarsky's conjecture, the interior question in all dimensions and the
-  Type 3 case 2^n; the Type 2 case 2^(2^n) and the Type 3 case n! stay open.
+  Shows that random subseries of a sparse harmonic series are irrational
+  almost surely, that merged Lambert subseries of 1/(t_k^n - 1) can be
+  rational and that 2^n is not a Type 3 irrationality sequence, and disproves
+  Stolarsky's conjecture; context for the 2-adic seeds of L601's
+  tape-infinitude form.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-07T20:53:42Z
 ---
 
-# kovac_2024_several_irrationality_problems_ahmes_series
+# Kovač–Tao (2024): On several irrationality problems for Ahmes series
 
 [[_index|..]]
 
@@ -31,34 +36,29 @@ merges Lambert-type series: if 2 <= t_1 < ... < t_m satisfy sum 1/(t_k - 1) > 1,
 then suitable sets A_k, at least one infinite, make the merged sum of
 1/(t_k^n - 1) rational. On irrationality sequences, Theorem 2.4 shows any
 sequence with sum 1/a_n convergent and a_{n+1}/a_n^2 to 0 is not a Type 2
-irrationality sequence (problem 263), just missing a_n = 2^(2^n); Theorem 2.5
-and Corollary 2.6 show sequences with a suitable tail condition, in particular
+irrationality sequence, just missing a_n = 2^(2^n); Theorem 2.5 and
+Corollary 2.6 show sequences with a suitable tail condition, in particular
 any with bounded ratio a_{n+1}/a_n, are not Type 3 irrationality sequences,
-answering the Erdos-Graham question about a_n = 2^n negatively (problem 264),
-while Theorem 2.7 constructs Type 3 irrationality sequences with a_n
-asymptotic to any prescribed F(n) whose ratios tend to infinity (problem 264:
-growth alone cannot answer its n! case negatively). For every positive
-integer $d$, Theorem 2.8 gives a $\beta>1$ such
-that the $d$-tuples $(\sum_k1/a_k,\ldots,\sum_k1/(a_k+d-1))$ from strictly
+answering the Erdos-Graham question about a_n = 2^n negatively, while
+Theorem 2.7 constructs Type 3 irrationality sequences with a_n asymptotic to
+any prescribed F(n) whose ratios tend to infinity (growth alone cannot answer
+the n! case negatively). For every positive integer $d$, Theorem 2.8 gives a
+$\beta>1$ such that the
+$d$-tuples $(\sum_k1/a_k,\ldots,\sum_k1/(a_k+d-1))$ from strictly
 increasing sequences with $\lim_{k\to\infty}a_k^{1/\beta^k}=\infty$ form a set
 with non-empty interior. Corollary 2.9 extracts one such sequence for which all
 $d$ shifted sums $1/(a_k+j)$ are rational. Corollary 2.10 states the
 unrestricted $d$-dimensional interior theorem over all infinite $A$ with
-convergent reciprocal sum, extending Problem 268. Theorem 2.8 and Corollary 2.9
-bear on Erdős's growth question (Problem 265): doubly exponential growth is
-possible, the optimal exponent left open. Theorem 2.3 bears on the Lambert
-subseries question (Problem 257) without settling it. Theorem 2.11 disproves a
-conjecture of Stolarsky (problem 266) by constructing a sequence for which sum
-1/(a_n + t) is rational for every rational t other than the poles.
+convergent reciprocal sum. Theorem 2.8 and Corollary 2.9 bear on Erdős's
+growth question: doubly exponential growth is possible, the optimal exponent
+left open. Theorem 2.3 bears on whether a single infinite Lambert subseries
+can be rational, without settling it. Theorem 2.11 disproves a conjecture of
+Stolarsky by constructing a sequence for which sum 1/(a_n + t) is rational for
+every rational t other than the poles.
 
 Source: <https://arxiv.org/abs/2406.17593v4>. The arXiv record names arXiv's
 non-exclusive distribution license (arXiv:2406.17593), every other right
 reserved.
-
-**Bears on.** [[../wiki/problems/irrationality/E0257/_index|#257]],
-[[../wiki/problems/irrationality/E0263/_index|#263]], [[../wiki/problems/irrationality/E0264/_index|#264]],
-[[../wiki/problems/irrationality/E0265/_index|#265]], [[../wiki/problems/irrationality/E0266/_index|#266]],
-[[../wiki/problems/number_theory/E0268/_index|#268]]
 
 **Results.**
 
@@ -170,17 +170,15 @@ increase through a diagonal approximation. This theorem concerns a specially
 constructed sequence and does not assert such simultaneous rationality for
 standard sequences such as $n!$.
 
-## Relation to E264
+## The factorial case
 
-This source bears on [[../wiki/problems/irrationality/E0264/_index|Problem 264]].
-
-E264 is exactly the paper's Type 3 question for $a_n=n!$: determine whether
+The paper's Type 3 question for $a_n=n!$ is to determine whether
 
 $$\sum_{n=1}^{\infty}\frac1{n!+b_n}\notin\mathbb Q$$
 
 for every bounded integer sequence $(b_n)$ satisfying $b_n\ne0$ and
-$n!+b_n\ne0$. The paper explicitly identifies the $n!$ question with Erdős
-Problem 264 in §2.1.3 (p. 7), but leaves it open.
+$n!+b_n\ne0$. The paper states the $n!$ question in §2.1.3 (p. 7), but
+leaves it open.
 
 The negative criterion in Theorem 2.5 (p. 7) does not apply. Indeed,
 
@@ -205,23 +203,50 @@ sufficiently far out, distinct bounded offset sequences $(b_n)$ give distinct
 factorial tail sums. Consequently, for each bound $C$ and each rational target,
 there is at most one admissible tail $(b_n)\in[-C,C]^{\mathbb N}$ attaining that
 target; hence only countably many bounded perturbations can be counterexamples.
-E264 requires ruling out all of those exceptional candidates, and the
-probabilistic step in Proposition 6.1 (pp. 18–19) supplies no arithmetic
+A positive answer requires ruling out all of those exceptional candidates, and
+the probabilistic step in Proposition 6.1 (pp. 18–19) supplies no arithmetic
 obstruction for the fixed centers $n!$.
 
 For comparison, Theorem 2.4 (p. 6) does apply to $n!$, because
 $(n+1)!/(n!)^2=(n+1)/n!\to0$. Thus $n!$ is not a Type 2 irrationality sequence:
 there are positive integers $x_n\sim n!$ with $\sum1/x_n\in\mathbb Q$. The
-resulting additive errors need not be bounded, so this is not a resolution of
-E264.
+resulting additive errors need not be bounded, so this does not settle the
+Type 3 question for $n!$.
 
 A concrete obstruction remains the special bounded perturbation $b_1=1$ and
 $b_n=-1$ for $n\ge2$. The paper states in §2.1.3 (p. 7) that irrationality of
 $\sum_{n=2}^{\infty}1/(n!-1)$ is itself open. Rationality of that series would
-immediately disprove E264, while its irrationality would verify only this single
-perturbation. Thus the paper locates the factorial case beyond both its
-interval-covering counterexample criterion and its generic probabilistic
-existence theorem.
+immediately show that $n!$ is not a Type 3 irrationality sequence, while its
+irrationality would verify only this single perturbation. Thus the paper
+locates the factorial case beyond both its interval-covering counterexample
+criterion and its generic probabilistic existence theorem.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result.
+[[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601, the tape-infinitude form]],
+restates
+[[../wiki/theory/spine_potential/L527_g1_tower_kill/_index|L527]]
+as TIF*: the 2-adic seed of every parity word with DIV* and H1, the negative
+of the sum of 2^k 3^(-O_(k+1)) over the positions k of the word's ones, has
+infinitely many nonzero binary digits. The
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|Tschakaloff ramp-seed lead]]
+on L527 collapses the seeds of depth-ramp words to single values of a
+q-series and gives a tier-0 candidate proof that they are irrational for
+those families. This paper studies a real-number analogue, which subseries
+of a fixed lacunary series have rational sums. Propositions 2.1 and 2.2 make
+irrationality generic, almost sure under random membership and comeager in
+the Cantor space of subsets; Theorem 2.3 makes merged Lambert subseries of
+1/(t_k^n - 1) rational once the sum of 1/(t_k - 1) exceeds 1, by an
+interval-filling argument; and Corollary 2.6 shows that 2^n is not a Type 3
+irrationality sequence, bounded shifts in {1,...,5} giving the sum 3/4.
+These are a pattern for how rational values arise in base-2 lacunary sums
+and a generic-irrationality method, both possible techniques. They do not
+apply as stated: the paper's sums are real, the seeds are 2-adic, TIF* asks
+only that a seed not be a non-negative integer, which 2-adic irrationality
+implies but does not exhaust, and a statement about generic subsets says
+nothing about the single words that DIV* and H1 select. No claim or lead
+cites the source.

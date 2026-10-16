@@ -121,15 +121,7 @@ $C(N(J)\theta)\ne0$, and $\alpha=\{N(J)\theta\}$ works.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E1189/_index|Problem 1189]]: the
-  problem counts irreducible covering sets, sets of distinct moduli
-  $1<n_1<\cdots<n_k$ that admit a covering choice of residues while no
-  proper subset does. For such a set, any covering choice of residues is a
-  minimal 1-cover, so consequence (b) applies to it with $m=1$, where the
-  condition $[\sum_{s\in I}1/n_s]\ge0$ is empty. The $n_t$ values
-  $(\alpha_t+r)/n_t$ are then fractional parts of subset sums over distinct
-  sets $I\subseteq\{1,\ldots,k\}\setminus\{t\}$, which gives
-  $n_t\le2^{k-1}$ for every $t$ (an observation of this page; the paper
-  draws no conclusion about irreducible covering sets). This is a necessary
-  condition on the moduli, not a count, and the theorem does not answer the
-  problem.
+Context for
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's non-lift congruence-cover route]],
+not a consumed result, as the
+[[sun_1999_covering_multiplicity/_index|source card]] says.

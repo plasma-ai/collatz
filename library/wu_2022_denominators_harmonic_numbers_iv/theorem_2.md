@@ -58,16 +58,16 @@ and 442), plus Conjecture 1 as an explicit hypothesis. Read depth: claims
 checked; the proof read through, not verified; nothing independently
 reviewed.
 
-## Relation to Problem 291
+## The gcd form of the condition
 
 With $\sum_{k\le n}1/k=a_n/L_n$ and $L_n=\mathrm{lcm}(1,\ldots,n)$,
 $v_n=L_n/(a_n,L_n)$, so $n\in\mathcal L$ exactly when $(a_n,L_n)>1$.
-Theorem 2 says, conditionally, that this half of Problem 291 holds on a
-set of upper density $1$; unconditionally that half is settled by the
-leading-digit criterion (a set of positive lower density). The theorem
-says nothing about the other half, $(a_n,L_n)=1$ infinitely often, and
-Conjecture 1 remains open (a 2011 MathOverflow question asking for it had
-no answer on 2026-09-18).
+Theorem 2 says, conditionally, that $(a_n,L_n)>1$ on a set of upper density
+$1$; unconditionally that holds on a set of positive lower density, by the
+leading-digit criterion. The theorem says nothing about whether
+$(a_n,L_n)=1$ infinitely often, and Conjecture 1 remains open (a 2011
+MathOverflow question asking for it had no answer on 2026-09-18).
 
-**Bears on.** [[../wiki/problems/unit_fractions/E0291/_index|#291]] (conditional density
-statement for the trivial half).
+**Bears on.** Context only, at one remove from the powers of 2 and 3 in the
+cycle and tower areas, as the
+[[wu_2022_denominators_harmonic_numbers_iv/_index|source card]] explains.

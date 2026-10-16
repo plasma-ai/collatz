@@ -68,5 +68,5 @@ of the same paper.
 
 ## Bears on
 
-No Erdős problem directly. It extends the bounds of Theorem 1.3 to covers
-of non-abelian groups along their abelian subgroups.
+None recorded. It extends the bounds of Theorem 1.3 to covers of
+non-abelian groups along their abelian subgroups.

@@ -1,14 +1,20 @@
 ---
 name: kovac_2025_number_divisors_mersenne_numbers
+title: "Kovač–Luca (2025): On the number of divisors of Mersenne numbers"
 desc: |
-  Proves the doubling ratios of the summed divisor counts of Mersenne numbers
-  are unbounded, so Erdos's limit cannot be finite.
+  Proves the doubling ratios f(2n)/f(n) of f(n), the sum of tau(2^k - 1) over
+  k <= n, are unbounded, so no finite limit exists; they tend to infinity
+  under either of two conjectures, one bounding omega(Phi_d(2)) by 10 log d.
+  Context for the primitive-divisor and cyclotomic structure of 2^n - 3^k
+  on the cycle side.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T16:58:15Z
 ---
 
-# kovac_2025_number_divisors_mersenne_numbers
+# Kovač–Luca (2025): On the number of divisors of Mersenne numbers
 
 [[_index|..]]
 
@@ -43,15 +49,10 @@ either Conjecture 1 (tau(2^N + 1)/N -> infinity along indices N of
 highly-composite Mersenne numbers) or Conjecture 2 (omega(Phi_d(2)) <= 10 log d
 for all d >= 2 with at most finitely many exceptions), and Section 4 supplies
 extensive computation using the OEIS tables of Eldar and Alekseyev and
-Gillies' approximation. For #893 the paper answers unconditionally that no
-finite limit exists, and shows divergence to infinity only conditionally; the
-problem page lists it among its references.
+Gillies' approximation. The paper answers unconditionally that no finite limit
+exists, and shows divergence to infinity only conditionally.
 
 Source: <https://arxiv.org/abs/2506.04883v4>.
-
-**Bears on.** [[../wiki/problems/divisors/E0893/_index|#893]]: Theorem 1
-rules out every finite limit of f(2n)/f(n); Theorem 3 gives f(2n)/f(n) ->
-infinity only under Conjecture 1 or Conjecture 2, neither proved.
 
 **Results.**
 
@@ -71,3 +72,23 @@ infinity only under Conjecture 1 or Conjecture 2, neither proved.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The cycle side's divisor and
+primitive-divisor obstructions live on $D=2^n-3^k$:
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]]
+describes which members of the family a prime divides as a lattice,
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]] finds a
+ray-primitive prime of $D$ whenever $\gcd(n,k)\ge2$, and
+[[../wiki/theory/g0_cycles/L80_primitive_part_effectivity/_index|L80]]
+bounds the primitive part of the cyclotomic factor $\Phi_g(X,Y)$ on a ray
+$X=2^{\hat n}$, $Y=3^{\hat k}$. This paper works with the one-base family
+$2^k-1=\prod_{d\mid k}\Phi_d(2)$, the case $Y=1$ of that factorization: its
+unconditional input is that each divisor of $k$ other than $1$ and $6$ gives
+$2^k-1$ a primitive prime factor (Bang, Zsigmondy), and its Conjecture 2
+bounds the number of distinct primes of $\Phi_d(2)$ by $10\log d$ for all
+but finitely many $d$, with $\omega(\Phi_d(2))\le1.51\log d$ computed for
+$d\le1206$. It proves nothing about $2^n-3^k$, and its prime count for
+$\Phi_d(2)$ is a conjecture. No lead or claim consumes it, and no verdict
+changes.

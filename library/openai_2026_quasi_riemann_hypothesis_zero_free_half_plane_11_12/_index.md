@@ -1,16 +1,20 @@
 ---
 name: openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12
+title: "OpenAI (2026): The Quasi-Riemann Hypothesis (zero-free half-plane Re s > 11/12)"
 desc: |
   Claims every finite-order Hecke L-function over Q(sqrt(-3)), hence every
   Dirichlet L-function and zeta, is zero-free for Re s > 11/12, by a mean-square
   bound for sextic-twisted Möbius sums (Poisson summation, cubic theta, quadratic
-  large sieve); proposed input for Problems 770, 985, 969, 769, 1204 and 855.
+  large sieve): an alternate proof of the 7/8 manuscript's Part I. Context for
+  the analytic rows of L568's import-triviality frontier; unverified.
+tags: []
+sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12
+# OpenAI (2026): The Quasi-Riemann Hypothesis (zero-free half-plane Re s > 11/12)
 
 [[_index|..]]
 
@@ -300,86 +304,26 @@ literature.
 
 ## Bears on
 
-The manuscript names no Erdős problem. Every row below is a proposed relation,
-the claim behind it is unverified here, and each page's status rests on its own
-acceptance evidence, not on this card.
-
-- [[../wiki/problems/integer_sequences/E0770/_index|Problem 770]]: proposed input to
-  question 3. The partial result the page records proves $h(n)=P(n)$ for
-  $P(n)>n^\epsilon$ only for $\epsilon>1/2$; its criterion $C(p)>n$ needs
-  $p>\sqrt n$. Section 1 of the manuscript states, with citations to Rodosskii
-  and Montgomery--Vaughan's Theorem 13.12 and without proof, that Theorem 1.1
-  gives a bound of the form $(\log p)^{C}$ for the least quadratic nonresidue
-  modulo an odd prime $p$; the manuscript states only the quadratic case. The
-  page records Plasma AI's observation, which answers the third question
-  from the companion manuscript's half-plane $\operatorname{Re}s>7/8$; its
-  lemma needs only a zero-free half-plane for Dirichlet $L$-functions uniform
-  in the conductor, so this theorem's $\operatorname{Re}s>11/12$ would serve
-  it with $(\log n)^{12}$ in place of $(\log n)^8$. That is an inference of
-  this card, stated neither in the manuscript nor in the observation, and not
-  checked. The claim is unverified; the page's status rests on acceptance
-  evidence.
-- [[../wiki/problems/integer_sequences/E0985/_index|Problem 985]]: proposed input only.
-  The manuscript mentions neither primitive roots nor this question; its
-  uniform zero-free half-plane for all Dirichlet $L$-functions (Theorem 1.1)
-  and its uniform progression count (Corollary 1.2) are the kind of hypothesis
-  under which a prime primitive root below $p$ has been approached, and the
-  reading that they replace GRH in such an argument is this corpus's reading, not the
-  paper's. Unverified; the page's status rests on acceptance evidence.
-- [[../wiki/problems/diophantine_problems/E0969/_index|Problem 969]]: proposed input
-  only. A fixed zero-free half-plane for $\zeta(s)$ gives a power-saving bound
-  for the Möbius sum (the manuscript's Section 3 proves the ideal-sum form
-  (3.3) with exponent $11/12$), and an error term for the squarefree count
-  below the $x^{1/2}$ barrier would follow through the series
-  $\zeta(s)/\zeta(2s)$; the manuscript mentions neither the count of
-  squarefree rational integers nor this question, and the deduction was not
-  checked here. Unverified; the page's status rests on acceptance evidence.
-- [[../wiki/problems/discrete_geometry/E0769/_index|Problem 769]]: proposed input to an
-  unaccepted proof claim. The page records a claimed upper bound for odd $n$
-  with the exponent $1/(4\sqrt e)$, which is the Burgess exponent for the
-  least quadratic nonresidue, and $C(\log n)^2$ under GRH; that the
-  manuscript's stated but unproved polylogarithmic nonresidue consequence
-  could sharpen the unconditional exponent is an inference from the matching
-  exponent alone, since the claim's write-up was not read here and the
-  manuscript's consequence concerns prime moduli. The manuscript names neither
-  the problem nor cube decompositions. Unverified; the page's status rests on
-  acceptance evidence.
-- [[../wiki/problems/integer_sequences/E1204/_index|Problem 1204]]: removal of a
-  conditional obstruction. Granville's card, which bears on the page, records
-  constructions that assume infinitely many Siegel zeros and would make
-  $A(k)\sim k\log k$ fail;
-  the manuscript claims (abstract and Section 1.1) that Theorem 1.1 rules out
-  Landau--Siegel zeros, which would leave those constructions with a false
-  hypothesis. It proves nothing about $A(k)$ or $B(k)$ and changes no status.
-  Unverified; the page's status rests on acceptance evidence.
-- [[../wiki/problems/primes/E0855/_index|Problem 855]]: the same conditional
-  obstruction, through the same card; the manuscript says nothing about
-  $\pi(x+y)\le\pi(x)+\pi(y)$ or primes in short intervals (Corollary 1.2 has
-  error $x^{11/12}\log x$, far above any short-interval scale). Unverified;
-  the page's status rests on acceptance evidence.
-- [[zeng_2026_collective_coprimality_threshold/_index|Partial collective-coprimality threshold bound]]:
-  the card's result stops at $\epsilon>1/2$ (its criterion $C(p)>n$ needs
-  $p>\sqrt n$); the manuscript's stated (cited, unproved in the text)
-  polylogarithmic bound for the least quadratic nonresidue would be an input
-  to a different argument below $\epsilon=1/2$, not made in the manuscript and
-  not checked here. Unverified.
-- [[integer_sequences/granville_2020_sieving_intervals_siegel_zeros/_index|Sieving intervals and Siegel zeros]]:
-  the card's Corollary 3, Proposition 2 and the conditional consequence for
-  $A(k)$ assume infinitely many Siegel zeros; the manuscript claims to exclude
-  Landau--Siegel zeros, so if its claim stands those results have a false
-  hypothesis and no unconditional content. Unverified.
-- [[diophantine_problems/blomer_2006_estimates_representation_numbers_quadratic_forms/_index|Estimates for representation numbers of quadratic forms]]:
-  the card's Theorem 5 has a sharper form "when there are no Siegel zeros";
-  the manuscript's claim would make that form unconditional. The problem that
-  card bears on is already disproved, so no status is affected. Unverified.
-- [[fan_2025_maximal_order_shifted_prime_divisor_function/_index|The maximal order of the shifted-prime divisor function]]:
-  the card's unconditional good-moduli page imports an exceptional-zero
-  statement (at most one primitive character of conductor below $V$ with a
-  zero in $\operatorname{Re}s>1-1/W$, $|\operatorname{Im}s|\le V$) and
-  Montgomery's zero-density count of the characters with a zero in that
-  region, where $W=((2/5)\log x)^{3/4}$; once $W>12$ the region lies inside
-  $\operatorname{Re}s>11/12$, so if Theorem 1.1 holds both the
-  exceptional-conductor deletion and the zero-density count become vacuous
-  for large $x$. The numerical constant $\theta=0.4736$ and the card's
-  GRH-conditional branch are unchanged, the latter not reached by a
-  half-plane at $11/12$. Unverified.
+**Bears on.** Context for
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/import_triviality_frontier/_index|L568's import-triviality frontier]],
+not a consumed result. Row 7 of that lead's table cites the companion
+manuscript filed at
+[[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/_index|the 7/8 card]]
+as the unconditional Ankeny-type row: a fixed zero-free half-plane makes the
+polylogarithmic control of the GRH row unconditional at the price of a larger
+exponent. Theorem 1.1 here claims the weaker half-plane
+$\operatorname{Re}s>11/12$, the boundary the 7/8 manuscript reaches in its
+Part I, by a different proof, so it would back the same row with a larger
+exponent; the manuscript states the least quadratic nonresidue consequence only
+with citations, for prime moduli. Corollary 1.2, primes in progressions with
+error $x^{11/12}\log x$ uniformly for $q\le x$, is a further consequence of
+the same half-plane, about prime counts rather than the short character sums
+the table needs. The lead finds the deep regime's constant-length intervals
+beyond every analytic row, conditional or not, so neither statement would
+change its verdict. The held
+[[openai_2026_primitive_roots_every_admissible_integer_base/_index|primitive-roots preprint]],
+which the corpus consumes for a reservoir of primes with primitive root 2,
+constructs over each fixed field the coefficient reflection and additive probe
+that a companion Quasi-Riemann Hypothesis preprint develops over
+$\mathbb Q(\sqrt{-3})$. The claim is unverified here; no lead or claim
+consumes this manuscript, and no verdict changes.

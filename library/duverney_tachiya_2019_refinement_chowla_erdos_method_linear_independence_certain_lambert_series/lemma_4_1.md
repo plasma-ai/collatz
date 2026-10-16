@@ -51,11 +51,7 @@ authors' 11-page preprint named on the
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0257/_index|Problem 257]]: for any set
-  $\mathcal A$ of positive integers the coefficient
-  $c_{\mathcal A}(n)=\#\{a\in\mathcal A:a\mid n\}$ of
-  $\sum_{a\in\mathcal A}1/(2^a-1)=\sum_n c_{\mathcal A}(n)/2^n$ is at most
-  $d(n)$, so by the lemma it satisfies $(H_2)$; this specialization is the
-  corpus's. For a nonempty set, the divisibility condition $(H_1)$ of
-  Theorem 1.1 is then the only hypothesis left to check, and the lemma
-  does not touch it.
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's tschakaloff_ramp_seed_irrationality lead]]:
+  context only, a possible technique; the
+  [[duverney_tachiya_2019_refinement_chowla_erdos_method_linear_independence_certain_lambert_series/_index|source card]]
+  states the tie and its limits.

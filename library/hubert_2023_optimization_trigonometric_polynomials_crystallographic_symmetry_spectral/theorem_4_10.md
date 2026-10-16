@@ -70,9 +70,3 @@ $\mathbb B^1_2=\mathcal W(2\omega_1)\cup\mathcal W\omega_2$. With
 $c=1/(2n-1)$, the combination $cT_{2\omega_1}+(1-c)T_{\omega_2}$ equals
 $(2nz_1^2-1)/(2n-1)\ge-1/(2n-1)$, using the expression for $T_{2\omega_1}$
 from the proof of Theorem 4.5, so (4.4) gives at least $1+(2n-1)=2n$.
-
-## Bears on
-
-No Erdős problem directly: the graphs are on $\mathbb Z^n$ with
-$\ell_1$-distances as the avoided set. The source card states how the paper
-relates to problems 508 and 1070.

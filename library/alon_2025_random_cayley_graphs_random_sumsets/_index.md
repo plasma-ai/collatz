@@ -1,30 +1,34 @@
 ---
 name: alon_2025_random_cayley_graphs_random_sumsets
+title: "Alon–Pham (2025): Random Cayley graphs and random sumsets"
 desc: |
-  Shows every small-doubling sumset contains a dense structured set from a
-  short list, improving bounds for random Cayley graphs and non-sumsets.
+  Proves that in a finite abelian group the sumset of every set of small
+  doubling contains a whole member of one of few families of large sets,
+  and derives the bound O~(p^(-3/2)) on the independence number of sparse
+  random Cayley graphs. Context for the small-doubling steps of the
+  carry-spectrum gap lead and the pin-class Freiman lead.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-14T01:26:18Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# alon_2025_random_cayley_graphs_random_sumsets
+# Alon–Pham (2025): Random Cayley graphs and random sumsets
 
 [[_index|..]]
 
 [[alon_2025_random_cayley_graphs_random_sumsets/conjecture_2|conjecture_2]]: The conjecture, attributed to Alon's earlier work and restated by Alon and
 Pham, that random Cayley graphs G(p) have independence number O~(1/p) whp,
-as random regular graphs of the same degree do; erdosproblems.com's account
-says it would give the conjectured n^(1/2+o(1)) of Problem 788.
+as random regular graphs of the same degree do.
 
 [[alon_2025_random_cayley_graphs_random_sumsets/theorem_4|theorem_4]]: The Alon–Pham bound on the typical independence number of sparse random
 Cayley and Cayley sum graphs, the first improvement of the exponent 2 in
-Alon's p^(-2) bound; the input erdosproblems.com's reduction uses for the
-n^(3/5+o(1)) bound of Problem 788.
+Alon's p^(-2) bound.
 
 [[alon_2025_random_cayley_graphs_random_sumsets/theorem_5|theorem_5]]: The Alon–Pham upper bound O~(n^(3/5)) for Green's largest f(n) such that
 every subset of Z_n of size more than n - f(n) is a sumset A+A, improving
-O~(n^(2/3)); a function distinct from the f(n) of Problem 788.
+O~(n^(2/3)).
 
 [[alon_2025_random_cayley_graphs_random_sumsets/theorem_6|theorem_6]]: The Alon–Pham covering theorem: in an abelian group of order n, collections
 F_l of at most exp(C min(2^(2l)(log n)^2, sqrt(2^l s (log n)^(3/2)))) sets,
@@ -64,17 +68,11 @@ most $\exp(C(\log n)^2)$ sets of size at least $\epsilon n$ such that $A+A$
 contains one of them whenever $|A|\ge\delta n$. Theorem 8 (p. 5) shows that
 for a random subset $A$ of $\mathbb Z_p$, $p$ a large prime, of density
 $1/\sqrt p$, the longest arithmetic progression in $A+A$ has length
-$\Theta(\log p)$ whp. For Erdős problem 788 the relevant result is Theorem 4,
-the independence number: the erdosproblems.com commentary combines a reduction
-sketched in the problem's discussion thread (a random $B$ whose Cayley sum graph
-on the interval has independence number $\ll p^{-c-o(1)}$ gives
-$f(n)\le n^{c/(c+1)+o(1)}$) with Theorem 4 to obtain $f(n)\le n^{3/5+o(1)}$,
-and Conjecture 2 ($\tilde O(p^{-1})$, p. 2, stated for $G(p)$) would give the
-conjectured $n^{1/2+o(1)}$. Theorem 5 concerns a different function also
-written $f(n)$, Green's largest $f(n)$ such that every subset of
-$\mathbb Z_n$ of size more than $n-f(n)$ is a sumset $A+A$, for which it
-gives $\tilde O(n^{3/5})$ in place of the earlier $\tilde O(n^{2/3})$; it is
-not a result on problem 788, which the paper does not mention.
+$\Theta(\log p)$ whp. Conjecture 2 (p. 2), stated for $G(p)$, is the bound
+$\tilde O(p^{-1})$. Theorem 5 concerns Green's largest $f(n)$ such that every
+subset of $\mathbb Z_n$ of size more than $n-f(n)$ is a sumset $A+A$, for
+which it gives $\tilde O(n^{3/5})$ in place of the earlier
+$\tilde O(n^{2/3})$.
 
 The copy read for this card is arXiv:2509.02561v1 (2 September 2025; 19
 pages), the only arXiv version on 2026-09-18, with no journal reference on
@@ -87,14 +85,6 @@ arXiv's non-exclusive distribution license (arXiv:2509.02561), every other right
 reserved.
 
 Source: <https://arxiv.org/abs/2509.02561v1>.
-
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0788/_index|#788]]:
-Theorem 4 (p. 3), the independence number $\tilde O(p^{-3/2})$ of the random
-Cayley and Cayley sum graphs, is the input of erdosproblems.com's reduction
-giving $f(n)\le n^{3/5+o(1)}$; Conjecture 2 (p. 2) is the input from which
-erdosproblems.com's account says the conjectured $n^{1/2+o(1)}$ would follow.
-The reduction is the thread's, not a statement of this paper, which does not
-mention the problem; Theorem 5's function is not the problem's.
 
 **Results.** Labels and pages are those of v1.
 
@@ -113,3 +103,22 @@ mention the problem; Theorem 5's function is not the problem's.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result. The
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/merge_renorm_gap_functional/_index|merge-renormalization gap-functional lead]]
+on L526 asks first for a doubling lemma for the carry spectrum,
+$|C+C|\le cA|C|$, which it has measured at four toy cells and not proved, and
+then for a published additive-structure theorem to turn that doubling into a
+gap alphabet;
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_div_carry/_index|the DIV/CARRY door's pin-class Freiman dichotomy]]
+on L528 proposes to measure the doubling and Freiman rank of pin sets.
+Theorem 6 is a candidate input for either step once a doubling bound is in
+hand: a finite set of integers placed in a cyclic group large enough that no
+sum wraps around keeps its size and doubling (an observation of this card), and
+then a set of size $s$ with doubling at most $K$ has a sumset containing a whole
+member of one of the collections $\mathcal F_\ell$, $\ell\le\log_2K$. It is a
+covering statement: it gives no generalized arithmetic progression, no
+Freiman rank and no gap structure, and it proves no doubling bound. No claim
+or lead cites the source.

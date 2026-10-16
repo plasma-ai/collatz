@@ -73,11 +73,3 @@ problem, arXiv:2208.12182v2 (2 January 2023); journal version Int. J. Number
 Theory 19 (2023), no. 8, 1783--1800, doi:10.1142/S1793042123500860. Pages
 are those of the arXiv v2 print; the edition read is named on the
 [[steinerberger_2022_remarks_erdos_distinct_subset_sums_problem/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0001/_index|Problem 1]]: it is
-  the term that raises the constant from $1/\sqrt\pi$ (Lemma 1 alone) to
-  $\sqrt{2/\pi}$ in
-  [[steinerberger_2022_remarks_erdos_distinct_subset_sums_problem/corollary_2|Corollary 2]];
-  the bound stays of order $2^n/\sqrt n$.

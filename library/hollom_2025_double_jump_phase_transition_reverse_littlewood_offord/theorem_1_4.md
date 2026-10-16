@@ -38,8 +38,8 @@ The proof pairs all but one of the vectors after ordering by angle (Lemma
 remaining pairing has small energy (Lemmas 3.2, 3.3 and Corollary 3.4,
 pp. 8–9), balances the unpaired odd remainder inside the unit disk by
 Swanepoel's Theorem 1.5 (p. 2), and applies Proposition 2.1, the pairing
-estimate imported from
-[[analysis/he_2024_reverse_littlewood_offord_problem_erdos/_index|He–Juškevičius–Narayanan–Spiro]]
+estimate imported from He, Juškevičius, Narayanan and Spiro (2024), *On the
+reverse Littlewood–Offord problem of Erdős*
 (their Proposition 2.1), to the paired part (p. 10). Section 7 (p. 24)
 records that the constant obtained is $c_\delta=\Omega(\delta^2e^{-1/\delta^2})$
 and asks how the true constant behaves as $\delta\to0$.
@@ -52,6 +52,3 @@ one: together with
 it shows that the odd-$n$ infimum probability is of order $1/n$ for every
 radius above one and at most $O(n^{-3/2})$ at radius one. This page
 records no proof coverage and no verification tier.
-
-**Bears on.** [[../wiki/problems/analysis/E0395/_index|#395]] — the odd-$n$ variant of
-the erdosproblems.com question at radii between one and $\sqrt2$.

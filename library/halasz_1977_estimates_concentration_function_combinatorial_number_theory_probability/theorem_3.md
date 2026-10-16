@@ -76,4 +76,8 @@ and its proof in § 3 (pp. 200--208), and Wiener's lemma of § 5
 
 ## Bears on
 
-No erdosproblems.com problem directly.
+A possible tool for the random models of
+[[collatz_stochastic_models|the stochastic-models shelf]] and the counting of
+cycle-equation sums, not a consumed result, as the
+[[halasz_1977_estimates_concentration_function_combinatorial_number_theory_probability/_index|source card]]
+says.

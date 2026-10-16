@@ -59,14 +59,3 @@ to zero. Not reconstructed here.
 
 Fejér's theorem on u.d. (mod 1) of $f(k)$, cited from Koksma,
 *Diophantische Approximationen* (1936), pp. 88--89.
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E0492/_index|Problem 492]]: the paper
-  derives the opening sentence of §4 (p. 763), u.d. of $\{k\theta\}$ (mod
-  $\Delta$) for each $\theta>0$ when $z_n-z_{n-1}\nearrow\infty$ with
-  $z_{n-1}\sim z_n$, from Theorem 2 "and also from the variation of
-  Theorem 3" (recorded on the
-  [[leveque_1953_uniform_distribution_modulo_subdivision/theorem_4|Theorem 4 page]]).
-  For $x_k=k\theta$ the increments are constant, so (ii$'$) holds and (ii)
-  does not.

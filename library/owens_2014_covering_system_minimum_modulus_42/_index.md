@@ -1,14 +1,20 @@
 ---
 name: owens_2014_covering_system_minimum_modulus_42
+title: "Owens (2014): A Covering System with Minimum Modulus 42"
 desc: |
-  Owens's 2014 master's thesis construction claiming a distinct covering
-  system with least modulus 42, with the exact local reconstruction boundary.
+  A master's thesis constructing a finite covering of the integers by
+  residue classes with distinct moduli and least modulus 42, in Nielsen's
+  prime-tree notation; the local reconstruction is conditional at named
+  interfaces. A possible construction technique for the congruence-cover
+  design of L568's non-lift cover route; nothing consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T14:51:20Z
 ---
 
-# owens_2014_covering_system_minimum_modulus_42
+# Owens (2014): A Covering System with Minimum Modulus 42
 
 [[_index|..]]
 
@@ -98,17 +104,23 @@ Accordingly, the theorem remains the thesis's stated mathematical result,
 while the local proof reconstruction is explicitly conditional at those
 interfaces. No erratum to Owens's thesis is asserted.
 
-**Bears on.**
-
-- [[../wiki/problems/covering_systems/E0002/_index|Problem 2]]:
-  [[owens_2014_covering_system_minimum_modulus_42/main_theorem|the thesis's main result]]
-  (unnumbered; abstract, physical p. 3, and p. 1) asserts a finite covering system
-  with distinct moduli greater than $1$ whose least modulus is $42$. That is a
-  lower bound of $42$ for the largest least modulus such a system can have.
-  It does not answer the problem's question whether the least modulus can be
-  arbitrarily large, which the thesis (p. 1) reports Hough answered in the
-  negative. The construction is recorded here, and its local reconstruction
-  is conditional at the interfaces named above.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.**
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's non-lift congruence-cover route]]
+licenses anchors by residue classes modulo a certified divisor m of the
+period, chosen so that the landed classes cover Z/m, and poses a rung-uniform
+cover theorem with moduli from certified orders and bounded design size. This
+thesis is a worked construction of a cover of the integers by residue classes,
+with the CRT bookkeeping (Nielsen's prime-tree notation and the finite-arrow
+closure) by which classes to many distinct moduli combine. That is context and
+a possible construction technique for the route's cover design, not a consumed
+result: the route's recorded designs use one modulus m <= 9, where a full set
+of classes already covers; the thesis's distinct-moduli and least-modulus
+constraints are not the route's; its moduli are built from the primes through
+89 and fresh terminal primes beyond them, far from the route's bounded design
+size; and its own local reconstruction here is conditional at the interfaces
+named above. No claim or lead cites the source.

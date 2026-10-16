@@ -73,13 +73,3 @@ Dense forests and Danzer sets, Ann. Sci. Éc. Norm. Supér. 49 (2016), 1049-1070
 (proof of their Theorem 1.3, which the paper adapts); the description of
 invariant ergodic measures for linear flows on tori (Cornfeld, Fomin and Sinai,
 *Ergodic theory*, Chap. 3, cited by the paper).
-
-## Bears on
-
-- [[../wiki/problems/discrete_geometry/E0188/_index|Problem 188]]: the paper
-  does not mention the problem. In a coloring as the problem asks, the red
-  points have no two at distance $1$ and include a point of every
-  $K_*$-term progression with unit step (an observation of this page): an
-  exact condition on equally spaced points, where a dense forest need only
-  come within $\varepsilon$ of every long segment. This result gives no
-  coloring and no bound on $K_*$.

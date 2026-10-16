@@ -67,13 +67,3 @@ paper says "We leave the details to the interested reader" (p. 37).
 (adapted), the argument of
 [[tao_2019_structure_correlations_multiplicative_functions_at_almost/corollary_1_13|Corollary 1.13]],
 and Teräväinen's logarithmic theorem, cited.
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0371/_index|Problem 371]]: the
-  problem asks that the set of $n$ with $P(n)<P(n+1)$ have density $1/2$.
-  The corollary gives the proportion $1/2$ along all scales $X$ outside a
-  set of logarithmic density zero, not along all $X$, so it does not by
-  itself give the natural density the problem asks for; the paper records
-  the full statement as an old conjecture from the correspondence of Erdős
-  and Turán and does not prove it.

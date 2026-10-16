@@ -1,16 +1,20 @@
 ---
 name: erdos_1958_sur_certaines_series_valeur_irrationnelle_french
+title: "Erdős (1958): Sur certaines séries à valeur irrationnelle"
 desc: |
-  Proves that the sum of p_n over n factorial is irrational, asserts the same
-  for every power of p_n without proof, and characterizes the rational
-  values of the prime series over monotone denominators growing at least
-  like n over a power of log n.
+  Proves sum p_n/n! irrational, asserting the higher powers without proof,
+  and that sum p_n/(q_1...q_n), for nondecreasing q_n growing at least like n
+  over a power of log n, is rational only when q_n = q p_n + 1 eventually;
+  leaves sum p_n/2^n open. Context for the exact tail conditions behind the
+  2-adic seed termination of L527's hop-cancellation lead and L601's TIF*.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T14:31:45Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# erdos_1958_sur_certaines_series_valeur_irrationnelle_french
+# Erdős (1958): Sur certaines séries à valeur irrationnelle
 
 [[_index|..]]
 
@@ -27,8 +31,8 @@ integers c_n of size o(n squared) whose fractional parts of c_n over n do
 not tend to one give an irrational sum of c_n over n factorial.
 
 [[erdos_1958_sur_certaines_series_valeur_irrationnelle_french/remark_p94|remark_p94]]: Records the three series with prime terms whose irrationality Erdős says
-he could not prove, the second being the series of problem 251, with the
-pointer to the 1957 note for similar series.
+he could not prove, the second being the sum of p_n over 2 to the n, with
+the pointer to the 1957 note for similar series.
 
 [[erdos_1958_sur_certaines_series_valeur_irrationnelle_french/theorem_section_3|theorem_section_3]]: States exactly the theorem that the sum of p_n over q_1 through q_n, for
 nondecreasing integer q_n above one with the printed growth hypothesis
@@ -73,21 +77,19 @@ large $n$) does not apply because $p_n>n$. Then, verbatim (p. 93):
 étant assez compliquée pour $k>1$, je ne donnerai au § 2 que la
 démonstration pour $k=1$." The paper therefore **proves the case $k=1$
 and asserts the cases $k\ge2$ without proof.** The first proof in print of
-the cases $k\ge2$ is Theorem 3 of Schlage-Puchta, Acta Arith. 126 (2007),
-[[irrationality/schlagepuchta_2011_irrationality_number_theoretical_series/theorem_3|filed here]],
-whose p. 2 says "it appears that, for $k>1$, no proof has appeared in
-print"; Hančl and Tijdeman record the same split in
+the cases $k\ge2$ is Theorem 3 of Schlage-Puchta, *The irrationality of some
+number theoretical series*, Acta Arith. 126 (2007), whose p. 2 says "it
+appears that, for $k>1$, no proof has appeared in print"; Hančl and Tijdeman
+record the same split in
 [[hancl_2004_irrationality_cantor_series/_index|2004]]
-(p. 2, "Unfortunately he proved only the case $k=1$"),
-[[irrationality/hancl_2005_irrationality_factorial_series/_index|2005]]
-(p. 2) and
+(p. 2, "Unfortunately he proved only the case $k=1$"), in *On the
+irrationality of factorial series* (2005, p. 2) and in
 [[hancl_2010_irrationality_factorial_series_ii/_index|2010]]
-(p. 2, "was recently confirmed by Schlage-Puchta"). The remark on
-erdosproblems.com/251 attributes the whole theorem to this paper.
+(p. 2, "was recently confirmed by Schlage-Puchta").
 
 - [[erdos_1958_sur_certaines_series_valeur_irrationnelle_french/remark_p94|Remark on p. 94]]:
   the three series Erdős could not prove irrational, $\sum 1/(p_n\,n!)$,
-  $\sum p_n/2^n$ (problem 251) and $\sum 1/(p_n2^n)$; "voir [2]" for
+  $\sum p_n/2^n$ and $\sum 1/(p_n2^n)$; "voir [2]" for
   similar series, [2] being the 1957 Indag. Math. note
   [[erdos_1957_irrationality_certain_series/_index|erdos_1957_irrationality_certain_series]].
 - [[erdos_1958_sur_certaines_series_valeur_irrationnelle_french/main_theorem|Main theorem]]
@@ -126,9 +128,8 @@ Reproofs of the case $k=1$ by general criteria:
 [[erdos_1974_irrationality_certain_series/corollary_2_10|Erdős–Straus 1974, Corollary 2.10]]
 and
 [[erdos_1974_irrationality_certain_series/theorem_3_1|Theorem 3.1]]
-(with $a_n=n$),
-[[irrationality/tijdeman_2002_rationality_cantor_ahmes_series/theorem_3_1|Tijdeman–Yuan 2002, Theorem 3.1]]
-and
+(with $a_n=n$), Tijdeman–Yuan 2002, *On the rationality of Cantor and Ahmes
+series*, Theorem 3.1, and
 [[hancl_2004_irrationality_cantor_series/corollary_4_2|Hančl–Tijdeman 2004, Corollary 4.2]]
 (exact rationality tests for factorial series with increments $o(n)$).
 Strengthenings of the section 3 theorem:
@@ -136,7 +137,8 @@ Strengthenings of the section 3 theorem:
 (monotone $a_n$ with $p_n=o(a_n^2)$) and
 [[hancl_2004_irrationality_cantor_series/theorem_6_1|Theorem 6.1]]
 (monotone $a_n$ with $a_n/\log n\to\infty$). The 1988 survey restates the
-claim for every $k$ and states the expectations behind problem 251 on
+claim for every $k$, says that $\sum p_n^k/2^n$ could not be proved
+irrational and states the expectation for slowly growing denominators on
 [[erdos_1988_irrationality_certain_series_problems_results/problem_p103|its p. 103]].
 
 ## Compiled scope and standing
@@ -150,17 +152,38 @@ no independent review of its statement and deductions has been filed, and
 until one is filed under this card's `evidence/verify/` it does not count as
 independently accepted proof coverage. The section 3 theorem is stated
 exactly, with hypothesis (5) quoted as printed, and its proof is summarized
-with page pointers, not reconstructed. Nothing on this card changes the
-status of problem 251: the paper leaves $\sum p_n/2^n$ open on p. 94 and
-again on p. 99.
-
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]] (the second
-of the three series that the remark on p. 94 says the author could not prove
-irrational, $\sum p_n/2^n$, is the problem's series, and the case $q_n=2$ that
-p. 99 says escapes the author entirely is the same series; the paper proves
-nothing about it. The erdosproblems.com remark on the problem attributes the
-irrationality of $\sum p_n^k/n!$ for every $k\ge1$ to this paper, which asserts
-it for every $k$ on p. 93 but proves the case $k=1$ only.)
+with page pointers, not reconstructed. The paper leaves $\sum p_n/2^n$ open on
+p. 94 and again on p. 99.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result.
+[[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601]] makes the
+tower kill L527 equivalent to TIF*, the demand that the $2$-adic seed
+$\nu(w)$ of every parity word with DIV* and H1 have infinitely many nonzero
+binary digits, and
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/hop_cancellation_chain/_index|the hop-cancellation lead]]
+reads termination off the seed's tails: its F2 writes $\nu(w)$ as a series of
+Mersenne deposits at strictly increasing scales, and its F3 says that
+$\nu(w)$ is a nonnegative integer exactly when, from some anchor on, every
+deposit lands on a pending $1$-bit and zeroes the next window, an exact
+condition at every later step. The
+[[erdos_1958_sur_certaines_series_valeur_irrationnelle_french/theorem_section_3|section 3 theorem]]
+turns rationality into an exact eventual tail condition of the same kind for
+a real mixed-radix series: if $t=\sum p_n/(q_1\cdots q_n)$ is rational, the
+scaled tails $r_n$ equal a constant $c/q$ exactly for all large $n$, which
+forces $q_n=qp_n+1$, and the converse is a telescoping identity. Its proof
+needs $q_n\to\infty$ and $(p_{n+1}-p_n)/q_n\to0$ and uses primality in its
+last step; for the constant radix $q_n=2$, the series $\sum p_n/2^n$ that the
+[[erdos_1958_sur_certaines_series_valeur_irrationnelle_french/remark_p94|remark on p. 94]]
+leaves open, the paper says on p. 99 that the case escapes it entirely.
+[[land_2026_conditional_proof_irrationality_prime_series/_index|Land (2026)]],
+a claimed and unreviewed draft, derives the irrationality of that base-$2$
+series from a form of the prime-tuples conjecture by a lattice argument on
+its tails. The seed's deposits are $2$-adic, with powers of $3$ in their
+denominators, so no statement transfers; the theorem shows an exact eventual
+tail recurrence deciding rationality for one family of series. No claim or
+lead cites the paper.

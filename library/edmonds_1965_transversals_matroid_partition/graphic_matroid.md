@@ -62,7 +62,6 @@ $r(E)-r(A)=c(A)-c(E)$, giving the displayed inequality.
 A base is exactly a forest with the same components as
 $G$, as the maximality argument showed. $\square$
 
-No numbered Erdős-problem implication or current graph bound
-is inferred here. The exact equivalence to other vertex-partition
-formulations in the cited Tutte and Edmonds papers remains
-outside this source compilation.
+No current graph bound is inferred here. The exact equivalence
+to other vertex-partition formulations in the cited Tutte and
+Edmonds papers remains outside this source compilation.

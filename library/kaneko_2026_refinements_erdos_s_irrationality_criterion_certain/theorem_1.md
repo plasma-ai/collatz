@@ -93,8 +93,7 @@ source-proof reconstruction or independent acceptance is recorded.
 The quantitative replacement of the tail hypothesis is
 [[kaneko_2026_refinements_erdos_s_irrationality_criterion_certain/theorem_2|Theorem 2]].
 
-**Bears on.** [[../wiki/problems/irrationality/E0249/_index|Problem 249]] as a possible
-transformation criterion. Its dense numerator sequence does not meet the
-sparsity hypothesis; the
-[[../wiki/research/leads/totient_binary_series/analytic_sources|research account]]
-states the remaining signed-transform and complete-tail obligations.
+**Bears on.** [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's Tschakaloff ramp-seed lead]] and
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/pisot_collar_skeleton/_index|the Pisot collar skeleton route]]:
+context only; an archimedean criterion at a Pisot or Salem base, not a
+consumed result, as the [[kaneko_2026_refinements_erdos_s_irrationality_criterion_certain/_index|source record]] says.

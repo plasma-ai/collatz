@@ -1,15 +1,19 @@
 ---
 name: maciejewski_2026_bounded_box_reductions_subbarao_warren_problem
+title: "Maciejewski (2026): Bounded-box reductions in the Subbarao-Warren problem for unitary perfect numbers"
 desc: |
-  Within a bounded box of source kernels, isolates the obstruction to a sixth
-  unitary perfect number in a set H_even, whose finiteness reduces to one prime
-  branch, and bounds H_even up to 50000 by computation.
+  Within a bounded box of source kernels, Zsigmondy-type filters and a 2-adic
+  balance reduce a sixth unitary perfect number to the set H_even of even m
+  with every prime divisor of 2^m+1 3-Higgs, finite if its prime branch is.
+  Primitive-divisor context for the divisor-lattice wall of the cycle area.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# maciejewski_2026_bounded_box_reductions_subbarao_warren_problem
+# Maciejewski (2026): Bounded-box reductions in the Subbarao-Warren problem for unitary perfect numbers
 
 [[_index|..]]
 
@@ -47,12 +51,9 @@ downward-closed prime sets; it does not give finiteness. Theorems 28 and 31
 are conditional on analytic hypotheses. The paper does not prove the full
 conjecture; in the abstract's words (p. 1), "it supplies a bounded-box
 elimination, a finite verified frontier, and a precise analytic target for the
-remaining obstruction." This is the May 2026 substantial-progress item
-recorded for problem 1052.
+remaining obstruction."
 
 Source: <https://arxiv.org/abs/2605.20475v2>.
-
-**Bears on.** [[../wiki/problems/arithmetic_functions/E1052/_index|#1052]]
 
 **Results.**
 
@@ -77,3 +78,26 @@ Source: <https://arxiv.org/abs/2605.20475v2>.
   finite (Theorem 28); H_even is finite under two effective hypotheses on the
   prime divisors of Phi_{4p}(2), one of Chebotarev type and one on the growth
   of their number (Theorem 31).
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The divisor-lattice wall of
+[[../wiki/theory/g0_cycles/_index|the cycle area]] studies the prime divisors
+of 2^n - 3^k: their lattice structure
+([[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]]), a
+Zsigmondy theorem along rays
+([[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]]) and the effective
+size of the ray-primitive part
+([[../wiki/theory/g0_cycles/L80_primitive_part_effectivity/_index|L80]]). This
+paper works a one-base analogue. It filters the prime divisors of 2^m+1
+through Zsigmondy's theorem, citing
+[[bilu_hanrot_voutier_2001_primitive_divisors/_index|Bilu, Hanrot and Voutier]]
+for it, so that a primitive prime divisor r of 2^{2k}+1 with k odd has
+r = 1 (mod 4k), and it pairs these filters with the 2-adic balance
+(2^a+1) prod (p_i^{e_i}+1) = 2^{a+1} prod p_i^{e_i}: a product of shifted
+factors equals a power of 2 times the product of the unshifted ones, the shape
+of the cycle valuation balance prod (3y_i+1) = 2^n prod y_i of
+[[../wiki/theory/g0_cycles/L77_cycle_valuation_balance/_index|L77]]. It could
+supply worked examples of primitive-divisor filtering and of a 2-adic budget
+argument on such a balance. It says nothing about the two-base values
+2^n - 3^k or about Collatz cycles, and no lead or claim consumes it.

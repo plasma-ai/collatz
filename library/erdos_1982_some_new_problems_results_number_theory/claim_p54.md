@@ -5,8 +5,7 @@ desc: |
   Erdős's unproved claim that whenever k classes cover the integers,
   the subset-sum set of some class has upper density 1 and upper logarithmic
   density at least 1/2, with his block partition n_{i+1} = n_i^4 offered as
-  showing the constant cannot exceed 3/4; the source of Problem 1211's lower
-  bound.
+  showing the constant cannot exceed 3/4.
 created: 2026-10-08T14:30:02Z
 updated: 2026-10-08T14:30:02Z
 ---
@@ -72,15 +71,11 @@ $\frac34$ figures.
 - [[erdos_1982_some_new_problems_results_number_theory/lemma_p53|Lemma (p. 53)]],
   named by the paper as the input; how it is used is not stated.
 
-## Bears on
+## The block example
 
-- [[../wiki/problems/ramsey_theory/E1211/_index|Problem 1211]]: the problem
-  asks how large the larger upper logarithmic density of the two subset-sum
-  sets must be when the natural numbers are split into two classes. For
-  $k=2$ the claim is the lower bound $\frac12$ for that quantity, stated
-  without proof. The block partition is the construction behind the
-  erdosproblems.com example of the $n$ with $\lfloor\log_4\log n\rfloor$ even.
-  Conlon, Fox and Pham take Erdős's example as the coloring by the parity of
-  $\lfloor\log_4\log_2n\rfloor$ and compute, as their card records, that
-  both subset-sum sets then have upper logarithmic density $\frac{14}{15}$,
-  not at most $\frac34$. The problem page records the standing.
+For $k=2$ the claim is the lower bound $\frac12$ for the larger upper
+logarithmic density of the two subset-sum sets, stated without proof.
+Conlon, Fox and Pham take Erdős's example as the coloring by the parity of
+$\lfloor\log_4\log_2n\rfloor$ and compute, as their card records, that both
+subset-sum sets then have upper logarithmic density $\frac{14}{15}$, not at
+most $\frac34$.

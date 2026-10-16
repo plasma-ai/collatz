@@ -59,12 +59,7 @@ clause by clause on p. 4 and the deduction on p. 15.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]:
-  partial range only. Problem 52 asks whether
-  $\max(|A+A|,|AA|)\gg_\epsilon|A|^{2-\epsilon}$ for every finite
-  $A\subset\mathbb Z$ and every $\epsilon>0$. By the case $k=2$ above, a set
-  with $|AA|\le|A|^{1+\delta}$, $0<\delta<1$, has
-  $|A+A|\gg|A|^{2-8\sqrt\delta}$; so the problem's inequality holds, for a
-  given $\epsilon$, for all sets with $|AA|\le|A|^{1+\delta}$ once
-  $8\sqrt\delta\le\epsilon$. When $|AA|$ is a larger power of $|A|$ the
-  bound loses a fixed power, and the theorem does not decide the problem.
+- [[../wiki/research/g0_cycles/real_relaxation_barrier_l5/doors/s_unit_subspace_recast/_index|L5's S-unit door]]:
+  background only; the
+  [[zhelezov_palvolgyi_2020_query_complexity_polynomial_freiman_ruzsa_conjecture/_index|source card]]
+  states the tie.

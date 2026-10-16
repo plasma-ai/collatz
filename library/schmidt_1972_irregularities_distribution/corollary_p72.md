@@ -81,9 +81,8 @@ by showing its constant is of the right order.
 
 ## Bears on
 
-- [[../wiki/problems/discrepancy/E0255/_index|Problem 255]]: the example
-  shows that a single sequence can have bounded anchored discrepancy at
-  infinitely many points, with derived sets of every finite order; it does
-  not bear on whether some interval has unbounded discrepancy, which the
-  [[schmidt_1972_irregularities_distribution/corollary_p64|Corollary on p. 64]]
-  addresses.
+Context only, beside the
+[[kesten_1966_bounded_remainder/_index|Kesten (1966)]] bounded-remainder
+characterization; the
+[[schmidt_1972_irregularities_distribution/_index|source card]] states the
+tie.

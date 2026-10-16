@@ -5,7 +5,7 @@ desc: |
   The 1991 question of Erdős, Lacampagne and Selfridge for a good lower
   bound on g(k), whether g(k) > k^2 and even g(k) > k^3 for large k, with
   the remark reporting Erdős's g(k) > ck^2/ln k and Granville's hope of a
-  bound beyond every power; the function of Problem 1095.
+  bound beyond every power.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -59,17 +59,3 @@ None for the questions. The set gives no argument for the reported bound.
 
 - [[guy_1991_western_number_theory_problems/problem_86_18|Problem 86:18]]
   supplies the definition of deficiency that the remark's inequality uses.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E1095/_index|Problem 1095]]: the
-  item's $g(k)$ is the problem's function (the least $n>k+1$ with every prime
-  factor of $\binom nk$ greater than $k$), and its request for a lower bound
-  is part of the problem's request to estimate $g(k)$. The set poses the
-  questions $g(k)>k^2$ and $g(k_1)>k_1^3$ and reports, without proof, a
-  lower bound of order $k^2/\ln k$.
-- [[../wiki/problems/factorials_binomials/E1093/_index|Problem 1093]]: the
-  remark's inequality $n+k\ge g(k)$ says that every binomial coefficient with
-  a deficiency has its upper entry at least $g(k)$, so lower bounds for
-  $g(k)$ say how far out such coefficients begin. The set draws no further
-  consequence for the problem's questions.

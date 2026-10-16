@@ -57,7 +57,11 @@ Rosser and Schoenfeld.
 
 ## Bears on
 
-No problem page cites it. Within the paper it is the companion of
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]: residue-class
+  partitions of $\mathbb Z$ with all moduli large, the objects question (a)
+  concerns; context, as the source card states, not consumed.
+
+Within the paper it is the companion of
 [[filaseta_2007_sieving_large_integers_covering_systems_congruences/theorem_2|Theorem 2]]:
 coverings with all moduli above $N$ exist at multiplicity
 $\exp\bigl(b\sqrt{\log N\log\log N}\bigr)$ with $b=1$, while Theorem 2

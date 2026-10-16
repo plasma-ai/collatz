@@ -44,6 +44,3 @@ and the `Set.Finite.rado_selection_subtype` variant in the same file.
 The source code was inspected; its proof uses compactness of products of finite
 discrete spaces. This records an existing formalization of the selection
 principle, not a formalization of Theorem 1 or of any result of this paper.
-
-**Bears on.** [[../wiki/problems/graph_coloring/E0057/_index|#57]],
-[[../wiki/problems/graph_coloring/E0063/_index|#63]].

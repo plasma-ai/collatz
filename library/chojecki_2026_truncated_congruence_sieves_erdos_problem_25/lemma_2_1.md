@@ -49,12 +49,3 @@ $L_k$.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]]: defines
-  the truncation densities $\delta_k$ and their limit $\delta$, the value
-  that the paper's
-  [[chojecki_2026_truncated_congruence_sieves_erdos_problem_25/theorem_3_1|Theorem 3.1]] and
-  [[chojecki_2026_truncated_congruence_sieves_erdos_problem_25/theorem_5_4|Theorem 5.4]] give for the density of $A$; on its own it
-  says nothing about the density of $A$.

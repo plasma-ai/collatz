@@ -35,12 +35,3 @@ $N((z_n+z_{n+1})/2)\sim N(z_{n+1})$. Not reconstructed here.
 
 The counting criterion of §2 (p. 758), on the
 [[leveque_1953_uniform_distribution_modulo_subdivision/definition_p757|definition page]].
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E0492/_index|Problem 492]]: for
-  $x_k=k\theta$ with $\theta>0$ one has $N(x)=\lfloor x/\theta\rfloor$, so
-  the condition reads $z_{n+1}\sim z_n$; by Theorem 1, the problem's
-  hypothesis $a_{i+1}/a_i\to1$ is necessary for $\{k\theta\}$ to be u.d.
-  modulo the subdivision for even one $\theta>0$ (an authored deduction;
-  the paper does not draw it).

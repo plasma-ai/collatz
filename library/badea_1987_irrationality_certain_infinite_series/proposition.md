@@ -51,8 +51,3 @@ only.
 
 Corollary 3 (p. 225) and through it the
 [[badea_1987_irrationality_certain_infinite_series/theorem|Theorem]].
-
-## Bears on
-
-None: the paper relates the Proposition to no Erdős problem, and no
-problem page cites it.

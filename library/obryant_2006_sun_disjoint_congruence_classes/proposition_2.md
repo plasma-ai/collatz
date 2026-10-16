@@ -25,6 +25,7 @@ $$
 pigeonhole argument for $k=3$ on pp. 1--2. No separate proof accompanies the numbered
 statement, and no independent proof review is claimed here.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]]:
-the criterion decides pairwise disjointness, the condition on the families
-that problem counts. The paper does not apply it to that problem.
+**Bears on.** Context for
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]];
+the [[obryant_2006_sun_disjoint_congruence_classes/_index|source card]] states
+the tie.

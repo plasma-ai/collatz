@@ -1,15 +1,20 @@
 ---
 name: schmidt_1969_disproof_conjectures_diophantine_approximations
+title: "Schmidt (1969): Disproof of some conjectures on Diophantine approximations"
 desc: |
-  Disproves the Davenport-Erdos uniform distribution conjecture and Croft's
-  conjecture on infinite-measure sets containing multiples of almost every
-  real.
+  Disproves the Davenport-Erdős conjecture on uniform distribution of the
+  multiples of almost every alpha > 0 relative to a subdivision with ratios
+  tending to one, and Croft's conjecture on infinite-measure sets holding
+  infinitely many multiples of almost every alpha. Metric context on the
+  rational-approximation shelf; not consumed.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T14:48:52Z
 ---
 
-# schmidt_1969_disproof_conjectures_diophantine_approximations
+# Schmidt (1969): Disproof of some conjectures on Diophantine approximations
 
 [[_index|..]]
 
@@ -46,8 +51,7 @@ of the sets in Theorem 2 is necessary.
 ***
 
 Schmidt, W. M., Disproof of some conjectures on Diophantine approximations.
-Studia Sci. Math. Hungar. 4 (1969), 137-144 (received April 2, 1968). The
-erdosproblems.com key Sc69 for Problems 492 and 1195.
+Studia Sci. Math. Hungar. 4 (1969), 137-144 (received April 2, 1968).
 
 The copy read for this card is the REAL-J repository's scan of the whole volume,
 *Studia Scientiarum Mathematicarum Hungarica*, Tomus IV, Fasc. 1--4 (1969), 488
@@ -56,25 +60,23 @@ printed pp. 137--144, which are physical pp. 139--146 (printed p. $n$ is
 physical p. $n+2$ for this paper; the mapping was confirmed on the page images).
 The paper's own running header on its first page reads "Studia Scientiarum
 Mathematicarum Hungarica 3 (1968) 137--144", a misprint: the volume's cover and
-title page and the page footers give Tomus IV (1969), the citation
-erdosproblems.com uses. No other page of the volume is cited here. Every
-statement below was read on rendered page images. No notice is printed in the
-volume scan (the cover, PDF p. 1, the imprint page, PDF p. 2, which names
-Akadémiai Kiadó as publisher, and the last page, PDF p. 488, carry no copyright
-line); the repository's record for the sibling volume of the same journal
-(https://real-j.mtak.hu/5461/, read 2026-10-02) states no copyright, license or
-terms, and this volume's own record (https://real-j.mtak.hu/5455/) was not read
-for terms; the term is unstated.
+title page and the page footers give Tomus IV (1969). No other page of the
+volume is cited here. Every statement below was read on rendered page images. No
+notice is printed in the volume scan (the cover, PDF p. 1, the imprint page, PDF
+p. 2, which names Akadémiai Kiadó as publisher, and the last page, PDF p. 488,
+carry no copyright line); the repository's record for the sibling volume of the
+same journal (https://real-j.mtak.hu/5461/, read 2026-10-02) states no
+copyright, license or terms, and this volume's own record
+(https://real-j.mtak.hu/5455/) was not read for terms; the term is unstated.
 
-Read status: claims checked for the definitions (1)--(5), the account of
-the earlier positive results and Theorem 1 (printed p. 137, physical
-p. 139), read clause by clause on the page image for Problem
-492; the statements of Theorems 2 and 3, the remarks and the question with
-its footnote 2 (all on p. 138) and Lemma 1 (pp. 138--139) read clause by
-clause on the page images; the proofs of Lemma 1 and Theorem 1
-(pp. 139--141), of Theorem 2 with Lemma 2 (Section 4, pp. 141--143) and of
-Theorem 3 with Lemma 3 (Section 5, pp. 143--144) read for their structure
-and not checked. Nothing here is independently reviewed.
+Read status: claims checked for the definitions (1)--(5), the account of the
+earlier positive results and Theorem 1 (printed p. 137, physical p. 139), read
+clause by clause on the page image; the statements of Theorems 2 and 3, the
+remarks and the question with its footnote 2 (all on p. 138) and Lemma 1
+(pp. 138--139) read clause by clause on the page images; the proofs of
+Lemma 1 and Theorem 1 (pp. 139--141), of Theorem 2 with Lemma 2 (Section 4,
+pp. 141--143) and of Theorem 3 with Lemma 3 (Section 5, pp. 143--144) read for
+their structure and not checked. Nothing here is independently reviewed.
 
 Schmidt disproves two conjectures on Diophantine approximation. Given a
 strictly increasing sequence x_0 = 0 < x_1 < x_2 < ... with x_n tending to
@@ -103,26 +105,6 @@ integer must have finite measure, and records in a note added in proof that
 Erdos informed the author Szemeredi can show mu(S) need not be finite.
 
 Source: <https://real-j.mtak.hu/5455/>.
-
-**Bears on.** [[../wiki/problems/number_theory/E0492/_index|#492]]: Theorem 1 (printed
-p. 137, physical p. 139, page image) is erdosproblems.com's "The general
-conjecture is false, as shown by Schmidt [Sc69]": a real sequence
-$x_0=0<x_1<\cdots$ with $x_{n+1}/x_n\to1$ relative to which the multiples of
-almost every $\alpha>0$ are not uniformly distributed, the half-interval test
-function (5) having $\limsup|N^{-1}\sum_{n\le N}f(\alpha n)|=1$; p. 137 also
-attests the positive cases (LeVeque and Davenport--LeVeque for monotonic
-$x_{n+1}-x_n$; Davenport--Erdős for $x_n\gg n^{1/2+\delta}$) and names
-Davenport and Erdős as the conjecture's authors; the constructed sequence
-has gaps tending to zero (p. 141), so it is not a set of integers
-([[schmidt_1969_disproof_conjectures_diophantine_approximations/theorem_1|theorem_1]]; its subdivision lemma is
-[[schmidt_1969_disproof_conjectures_diophantine_approximations/lemma_1|lemma_1]]).
-[[../wiki/problems/analysis/E1195/_index|#1195]]: the question Schmidt
-leaves open on printed p. 138 (physical p. 140), whether a measurable set of
-positive reals in which the quotient of two distinct elements is never an
-integer must have finite measure, and its footnote 2, added in proof, that
-Erdős told the author Szemerédi can show the measure need not be finite
-([[schmidt_1969_disproof_conjectures_diophantine_approximations/question_p138|question_p138]]); the problem asks how fast the
-measure of such a set can grow, which the paper does not address.
 
 **Results.**
 
@@ -157,3 +139,19 @@ and are described on those pages.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, on
+[[diophantine_rational_approximation|the rational-approximation shelf]]:
+the paper is metric theory of uniform distribution for the multiples
+alpha, 2 alpha, 3 alpha, ... of almost every alpha > 0, measured against a
+subdivision of the half-line, and its constructions (Lemma 1 and Theorem 2)
+rest on Dirichlet's theorem on simultaneous approximation of the numbers
+log m, 1 <= m <= N, by fractions with one denominator. The corpus's
+distribution questions concern single named numbers, such as the fractional
+parts of x (3/2)^n in
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]];
+an almost-every statement, positive or negative, decides nothing about a
+given number, and the paper concerns multiples, not powers. It supplies no
+bound the corpus uses. No claim or lead cites the source.

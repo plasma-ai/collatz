@@ -59,16 +59,3 @@ argument out, and it is not reconstructed here.
 Carmichael numbers, Publ. Math. Debrecen 4 (1956), and C. Pomerance, Popular
 values of Euler's function, Mathematika 27 (1980) (the paper's references
 [12] and [24]); not examined here.
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0821/_index|Problem 821]]: with
-  $g(n)=\#\{m:\varphi(m)=n\}$, the problem asks whether, for every
-  $\epsilon>0$, $g(n)>n^{1-\epsilon}$ for infinitely many $n$. The
-  corollary gives $g(n)\ge n^{0.7156}$ for infinitely many $n$, which
-  answers the question for every $\epsilon>0.2844$. The corpus's claim
-  page
-  [[../wiki/problems/arithmetic_functions/E0821/claims/2022_11_14_lichtman|Lichtman 2022]]
-  also covers $\epsilon=0.2844$ by running the same transfer at a
-  $\beta$ between $15/(32\sqrt e)$ and $0.2844$, a step the paper does
-  not state. The corollary says nothing for smaller $\epsilon$.

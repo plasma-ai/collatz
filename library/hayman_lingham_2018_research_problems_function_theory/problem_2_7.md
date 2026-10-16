@@ -47,9 +47,9 @@ of $\Gamma_\infty$ up to its first intersection with $|z|=r$. It reports:
 
 It refers further to Update 2.10 and to Lewis, Rossi and Weitsman (the book's
 [518]). The book prints [319] as Mat. Sb. (N.S.) 79, 109 (151) (No. 4),
-555--581, 1982; the paper appeared in Mat. Sb. 109 (151) (1979), as the
-[[analysis/goldberg_1979_asymptotic_curves_entire_functions_finite_order/_index|Gol'dberg–Eremenko card]]
-records. Update 2.41 (p. 38) states the finite-value examples for every order
+555--581, 1982; the paper, Gol'dberg and Eremenko, *On asymptotic curves of
+entire functions of finite order*, appeared in Mat. Sb. 109 (151) (1979).
+Update 2.41 (p. 38) states the finite-value examples for every order
 $\rho>1/2$; see
 [[hayman_lingham_2018_research_problems_function_theory/problem_2_41|Problem 2.41]].
 
@@ -69,12 +69,3 @@ None; a problem.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E1115/_index|Problem 1115]]: Problem 2.7 is the
-  earlier form of the question; Update 2.41 calls Problem 2.41, the source of
-  #1115's wording, "a refined form of Problem 2.7". The problem page cites
-  Update 2.7 for Toppila's independent proof and for Chang's bound, which is
-  stated for the length up to the first intersection with $|z|=r$, not for
-  the whole length inside the disc.

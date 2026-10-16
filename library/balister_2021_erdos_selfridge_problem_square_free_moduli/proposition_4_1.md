@@ -55,7 +55,3 @@ all fixed sets avoid $[C]$.
 This spells out the quantifier order in the published construction: the
 sequence is fixed once, and only the suffix and $n$ depend on $C$. The published
 statement uses a limit; the earlier v1 statement used a limit inferior.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Erdős Problem 7]], the odd-covering problem.

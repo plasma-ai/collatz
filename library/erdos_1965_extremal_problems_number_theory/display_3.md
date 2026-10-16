@@ -24,13 +24,11 @@ are all distinct. What is the maximum of $z$? I proved that
 $z<\pi(n)+2n^{2/3}$ and it seems likely that $z<\pi(n)+cn^{1/2}/\log n$."
 
 The page continues with display (4), the equal-product-length condition
-of Problem 786 ("a completely different question"), which the source card
-treats.
+("a completely different question"), which the source card treats.
 
 **Source.** P. Erdős, *Extremal problems in number theory*, Proc. Sympos.
 Pure Math. VIII (1965), 181--189; printed p. 182 (PDF p. 2 of the 11-page
-scan read for this page), read on the page image; an erdosproblems.com key for
-Problem 795.
+scan read for this page), read on the page image.
 
 **Read depth.** Claims checked: the passage was read clause by clause on
 the page image. The bound $z<\pi(n)+2n^{2/3}$ is asserted as proved
@@ -44,18 +42,8 @@ $cn^{1/2}/\log n$ bound is a guess.
 ## Proof pointer
 
 None on the page; the Hungarian paper that footnote 1 names sketches the
-proof of the $2n^{2/3}$ bound on its p. 235. Problem 795's page records
-Erdős's later papers, which prove the guessed bound and discuss the
-second-order term.
+proof of the $2n^{2/3}$ bound on its p. 235.
 
 ## Dependencies
 
 None stated.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0795/_index|Problem 795]]: Erdős's 1965 statement
-  of the problem's question, with the bound he had proved and the bound he
-  expected.
-- Problem 786: display (4) on the same page is that problem's question;
-  covered on the source card, not here.

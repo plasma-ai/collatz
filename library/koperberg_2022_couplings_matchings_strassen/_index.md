@@ -1,14 +1,19 @@
 ---
 name: koperberg_2022_couplings_matchings_strassen
-title: "Couplings and matchings: combinatorial notes on Strassen's theorem"
+title: "Koperberg (2022): Couplings and matchings: combinatorial notes on Strassen's theorem"
 desc: |
-  Gives finite coupling criteria, an equivalent weighted edge-flow statement, Hall-type deficiency bounds, and combinatorial derivations through a subforest lemma.
+  Koperberg (2022): a combinatorial proof of Strassen's coupling theorem for
+  finite sets through a weighted subforest lemma, with Hall's theorem and
+  deficiency forms of both. Context for coupling comparisons with stochastic
+  models and for the Hall-type step behind the Tarski alternative on G_T.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-06T00:01:49Z
 updated: 2026-10-08T18:28:39Z
 ---
 
-# Couplings and matchings: combinatorial notes on Strassen's theorem
+# Koperberg (2022): Couplings and matchings: combinatorial notes on Strassen's theorem
 
 [[_index|..]]
 
@@ -147,17 +152,13 @@ theorem, by a method similar to the derivation of the marriage theorem from
 max-flow min-cut in
 [[ford_1958_network_flow_systems_representatives/_index|Ford and
 Fulkerson's representative-flow paper]] (the paper's reference [4]). The
-coupling and matching formulations remain distinct. No numbered Erdős-problem
-connection is supported by the inspected material. The selected definitions,
+coupling and matching formulations remain distinct. The selected definitions,
 statements and method pointers were checked on PDF pp. 1–9; no complete proof
 credit is claimed.
 
 **Read status.** Claims checked: Theorems 1 and 2, Lemma 3, Remark 1 and
 Propositions 4 to 6 were read clause by clause on the print (pp. 2–8), and
 their proofs (pp. 4–9) were followed but not checked step by step.
-
-**Bears on.** None: the paper names no Erdős problem, and no problem page
-cites it.
 
 **Results.**
 [[koperberg_2022_couplings_matchings_strassen/theorem_1|Theorem 1]]
@@ -173,3 +174,27 @@ cites it.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, as a possible technique on two fronts. The
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|Tarski-side lead on L526]]
+asks whether Kohl's group G_T is amenable or paradoxical. The Tarski
+alternative that question turns on, stated for pseudogroups as
+[[ceccherini_grigorchuk_delaharpe_1999_amenability/theorem_7|Theorem 7 of Ceccherini-Silberstein, Grigorchuk and de la Harpe]],
+is derived there through a Hall–Rado theorem (their Theorem 35, not read in
+the corpus). Koperberg's weighted Hall condition
+([[koperberg_2022_couplings_matchings_strassen/proposition_4|Proposition 4]])
+and deficiency forms
+([[koperberg_2022_couplings_matchings_strassen/proposition_6|Propositions 5 and 6]])
+are finite statements of the same kind, so they are context for that
+Hall-type step, not a substitute for it. Second, comparisons between Collatz
+statistics and the stochastic models carded at
+[[kontorovich_lagarias_2009_stochastic_models/_index|Kontorovich and Lagarias (2009)]]
+could use a coupling criterion:
+[[koperberg_2022_couplings_matchings_strassen/theorem_1|Theorem 1]] decides
+when two finite distributions can be coupled so that a given relation holds
+almost surely, and Proposition 6 when it holds with probability at least
+$1-\varepsilon$. The paper concerns finite sets and finite bipartite graphs
+and says nothing about G_T, its Schreier graphs, amenability or Collatz
+orbits; no lead or claim consumes it, and no verdict changes.

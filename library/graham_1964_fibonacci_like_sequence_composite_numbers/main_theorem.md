@@ -91,9 +91,6 @@ simultaneous solution since the $a_n$ are distinct primes.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0276/_index|Problem 276]]: for a
-  pair that solves (2), each term is divisible by one of the eighteen
-  primes, so their product has a common factor with every term; such a
-  sequence fails the problem's second condition and is not an example for
-  it. The printed pair does not solve (2) (see the Correction), and the
-  paper says nothing about sequences with no such common-factor integer.
+- [[../wiki/theory/g0_cycles/_index|G0 cycles chapter]]: a covering-set
+  pattern for forced prime divisors beside the divisor lattice of $2^n-3^k$;
+  context, as the source card states, not consumed.

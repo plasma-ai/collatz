@@ -5,7 +5,7 @@ desc: |
   Koizumi's Conjecture 6 on pseudo-greedy expansions of rationals holds if
   and only if every positive-integer sequence with a_n^2/a_{n+1} -> 1 and
   rational reciprocal sum eventually satisfies a_{n+1} = a_n^2 - a_n + 1,
-  the question of Problem 243.
+  Erdős and Graham's Question 5.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -68,13 +68,8 @@ Corollary 10 its
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0243/_index|Problem 243]]: the
-  theorem reduces the problem to
-  [[koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences/conjecture_6|Conjecture 6]];
-  it settles neither. The problem's statement takes
-  $1\le a_1<a_2<\cdots$ and $a_n/a_{n-1}^2\to1$, while Question 5 asks no
-  monotonicity. The two questions are equivalent, an observation of this
-  page: a sequence meeting Question 5's hypotheses has $a_n\to\infty$ and
-  $a_{n+1}/a_n\to\infty$, so some tail is strictly increasing, and dropping
-  finitely many terms keeps the reciprocal sum rational and does not change
-  whether the recurrence holds eventually.
+Context for
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+and for open termination questions, as the
+[[koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences/_index|source card]]
+states.

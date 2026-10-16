@@ -69,10 +69,3 @@ not written out here. Nothing here is independently reviewed.
 parameter sets, J. Combin. Theory Ser. A 35 (1983), no. 3, 309--327,
 doi:10.1016/0097-3165(83)90016-x; the edition read is named on the
 [[promel_voigt_1983_canonical_partition_theorems_parameter_sets/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: no direct
-  bearing. The theorem canonizes equivalence relations on finite unions of
-  disjoint sets; it says nothing about subset sums of integers or dissociated
-  sets, and no use of it for the problem has been carried out.

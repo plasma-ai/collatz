@@ -1,14 +1,20 @@
 ---
 name: erdos_1972_linear_diophantine_problem_frobenius
+title: "Erdős–Graham (1972): On a linear diophantine problem of Frobenius"
 desc: |
-  Bounds the largest integer not representable by a set of n coprime integers,
-  giving a general bound and the extremal value up to a constant factor.
+  For coprime 0 < a_1 < ... < a_n, the largest integer with no
+  representation as a nonnegative combination is at most
+  2 a_{n-1} [a_n/n] - a_n, and its maximum over coprime n-element subsets
+  of [1, t] is of order t^2/n. Money-changing context for the coin counts
+  behind Wirsching's predecessor-set lower bound.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T20:53:39Z
 ---
 
-# erdos_1972_linear_diophantine_problem_frobenius
+# Erdős–Graham (1972): On a linear diophantine problem of Frobenius
 
 [[_index|..]]
 
@@ -32,10 +38,7 @@ tight up to a constant factor. The authors suggest, without proof, that g(3,t)
 2c^2 n and g(n,n^2) < 2n^3 of the Corollary are probably about twice the true
 values. Theorem 2 determines g(n,2n+k) exactly for fixed k and n large: it is
 2n+2k-1 for k <= -1, 2n+1 for k = 0, and for k >= 1 it is 2n+4k-1 when n-k = 1
-(mod 3) and 2n+4k+1 otherwise. This paper is the reference
-[ErGr72] behind problem 433: the upper bound g(k,n) < 2n^2/k and the matching
-lower bound n^2/(k-1)-5n quoted there are Theorem 1's corollary and the
-construction above.
+(mod 3) and 2n+4k+1 otherwise.
 
 Source: <https://users.renyi.hu/~p_erdos/1972-06.pdf>. The file is the hosting
 archive's scan of the printed article and prints no copyright or license line;
@@ -45,8 +48,6 @@ named (https://www.impan.pl/get/doi/10.4064/aa-21-1-399-408, read 2026-10-02),
 so the term is the Creative Commons Attribution license without a version; the
 site footer "Copyright © 2026 by IMPAN. All rights reserved." is the website's,
 not the article's.
-
-**Bears on.** [[../wiki/problems/diophantine_problems/E0433/_index|#433]]
 
 **Results.**
 
@@ -64,3 +65,18 @@ not the article's.
 - n=2 case: G(a_1,a_2) = (a_1-1)(a_2-1)-1, and for a_2 odd Theorem 1 gives
   exactly this value, so the bound is best possible there; also g(2,t) =
   (t-1)(t-2)-1.
+
+## Bears on
+
+**Bears on.** Money-changing context for
+[[wirsching_1996_predecessor_sets_combinatorial_structure/_index|Wirsching (1996)]],
+whose Theorem 2.4 bounds the predecessor counts |P_n(a)| below by sums of
+p_μ(m), the number of ways to pay m with the coins 1, 2·3^0, ...,
+2·3^{μ−1}, and for
+[[../wiki/research/g2_divergence/c1/odd_children_rotation_l14/leads/wirsching_predecessor_density/_index|L14's
+Wirsching predecessor-density lead]], whose predecessor-counting functions
+carry the same coin partition function. This paper bounds the largest
+amount a coprime coin set cannot pay; it does not count the ways to pay an
+amount, and since 1 is among Wirsching's coins every amount is payable, so
+its Frobenius bounds supply no input to those counts. It is context on the
+coin problem, not a consumed result, and no lead or claim uses it.

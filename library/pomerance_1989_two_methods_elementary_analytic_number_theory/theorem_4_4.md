@@ -61,13 +61,3 @@ least $x/L(x)^{1+o(1)}$ integers $m\le x$ with $P(\varphi(m))\le\log x$
   the upper bound.
 - [[pomerance_1989_two_methods_elementary_analytic_number_theory/theorem_3_1|Theorem 3.1]]:
   the lower-bound construction is the same, with (3.6).
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0821/_index|Problem 821]]: the
-  problem's $g(n)$ is the paper's $N(n)$. The theorem is conditional on
-  Hypothesis 4.3. Under that hypothesis, $N^*(x)=x/L(x)^{1+o(1)}$, and since
-  $\log L(x)=o(\log x)$ this would give, for every $\epsilon>0$, infinitely
-  many $n$ with $N(n)>n^{1-\epsilon}$, the problem's assertion; that
-  deduction is drawn here, not in the paper. Unconditionally the theorem
-  gives nothing toward the problem.

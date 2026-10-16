@@ -118,13 +118,15 @@ or compared.
 Uses in the release. Within this manuscript, Lemma 3.1 bounds the long prime
 polynomial in the proof of Theorem 4.1 at heights from a fixed power of $L$
 up to below $x^2$ (PDF p. 21). The Artin-conjecture manuscript
-([[integer_sequences/openai_2026_primitive_roots_admissible_integer_base/_index|card]])
+([[openai_2026_primitive_roots_every_admissible_integer_base/_index|card]])
 applies it, after partial summation, in one prime slot of each box of the
 prime-product sequence in the proof of its Proposition 10.3, for frequencies
 $L^{B_0}\le|u|\le x^2$ (its `sections/08-type-ii.tex` line 456, PDF p. 69).
 
 ## Bears on
 
-No problem page is identified as using this lemma. It reaches problem pages
-only through the Artin manuscript's Theorem 1.1, whose card records its own
-rows.
+The lemma reaches the corpus only through the Artin manuscript's Theorem 1.1,
+which
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|the conditional-routes market under L315]]
+cites for its supply of primes with primitive root 2; no page uses the lemma
+itself.

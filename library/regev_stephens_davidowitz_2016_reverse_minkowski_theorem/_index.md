@@ -1,15 +1,20 @@
 ---
 name: regev_stephens_davidowitz_2016_reverse_minkowski_theorem
-title: "A Reverse Minkowski Theorem"
+title: "Regev–Stephens-Davidowitz (2016): A reverse Minkowski theorem"
 desc: |
-  Develops reverse-Minkowski and stable-lattice Gaussian estimates used in
-  the E0774 Boolean-moment construction.
+  Proves Dadush's reverse Minkowski conjecture: a lattice all of whose
+  sublattices have determinant at least one has Gaussian mass at most 3/2 at
+  parameter 1/(10(log n + 2)), hence few points in every ball. Context for
+  the geometry-of-numbers counts on the cycle side: short kernel vectors of
+  the census linear form and the exponent lattice of L78.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-21T17:56:01Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-08T01:29:58Z
 ---
 
-# A Reverse Minkowski Theorem
+# Regev–Stephens-Davidowitz (2016): A reverse Minkowski theorem
 
 [[_index|..]]
 
@@ -124,64 +129,25 @@ displayed as equation (4) is only proposed as a future goal, not proved. Section
 points in balls, and Proposition 8.3 shows that stable random lattices nearly
 attain the large-radius point-counting scale.
 
-## Relation to E774
+## Bears on
 
-For E774, write an infinite set as $A\subseteq\mathbb Z$. For a finite subset
-$F=\{a_1,\ldots,a_m\}\subseteq A$, introduce its relation lattice
-$$
-R(F):=\left\{z\in\mathbb Z^m:\sum_{i=1}^m z_i a_i=0\right\}\subseteq\mathbb R^m.
-$$
-A coordinate subset $I\subseteq[m]$ indexes a dissociated subset of $F$
-precisely when
-$$
-R(F)\cap\bigl(\{-1,0,1\}^{I}\times\{0\}^{[m]\setminus I}\bigr)=\{0\}.
-$$
-Thus a partition of $F$ into $q$ dissociated sets is a $q$-coloring of $[m]$
-having no monochromatic support of a nonzero vector in $R(F)\cap\{-1,0,1\}^m$.
-In the usual finite-extraction formulation, proportional dissociation supplies a
-constant $\delta>0$ such that every finite $F\subseteq A$ has such an
-independent coordinate set of size at least $\delta|F|$; E774 asks whether this
-forces a uniform finite coloring of every finite subsystem, and hence of $A$.
-
-The paper’s theorem does apply formally to $R(F)$. Every sublattice
-$M\subseteq R(F)\subseteq\mathbb Z^m$ has determinant at least one in its real
-span: for an integral basis matrix $B$, Cauchy–Binet makes $\det(B^TB)$ a
-positive integer. Hence, if $d=\operatorname{rank}R(F)>0$ and $t=10(\log d+2)$,
-Theorem 1.2 yields the weighted relation bound
-$$
-\sum_{z\in R(F)}e^{-\pi t^2\lVert z\rVert_2^2}\le\frac32,
-\qquad
-\sum_{0\ne z\in R(F)}e^{-\pi t^2\lVert z\rVert_2^2}\le\frac12.
-$$
-Consequently, for $H\ge1$,
-$$
-\#\{z\in R(F)\cap\{-1,0,1\}^m:|\operatorname{supp}z|\le H\}
-\le \frac32e^{\pi t^2H},
-$$
-since such a vector has squared Euclidean norm at most $H$. This is also the
-unshifted instance of Corollary 1.4(1). It could serve as a global count of
-bounded-length signed relations in an argument that models E774 by the conflict
-hypergraph whose edges are their supports. The canonical filtration of
-Proposition 2.5 may likewise organize $R(F)$ into stable quotient lattices,
-while Lemma 2.3 controls Gaussian mass under that decomposition.
-
-The connection is nevertheless weak. The determinant hypothesis is automatic for
-every integral relation lattice and therefore does not encode the
-proportional-dissociation constant $\delta$. The resulting bound is
-approximately $\exp(O(H\log^2 d))$; a direct random-coloring union bound would
-consequently require a number of colors growing with $d$, whereas E774 requires
-one finite number independent of $F$. Moreover, the estimates are global point
-counts and give no local degree or incidence control for the relation-support
-hypergraph. The canonical filtration decomposes a Euclidean lattice through
-sublattices and orthogonal quotient lattices, not the coordinate ground set $F$,
-so its stable factors do not themselves produce a partition of $F$.
-
-Most importantly, dissociation requires exclusion of signed relations of every
-support size as $|F|$ grows. Theorems 1.2, 1.3, and 1.6 control Gaussian mass or
-Euclidean balls but do not turn proportional extraction into a uniform coloring,
-and the paper contains no theorem about Sidon sets, dissociated sets, or
-torsion-free additive groups. Thus the paper supplies a possible quantitative
-tool for counting short relation vectors, but it neither proves nor disproves
-E774.
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0774/_index|E0774]].
+**Bears on.** A possible technique, not a consumed result. The
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/linear_form_kernel/_index|linear-form kernel lead]]
+on L526 writes the fixed-defect census at the cell $(7,5)$ as one
+$\mathbb Z$-linear form whose kernel, modulo the lead's prime $P$, is a
+lattice of determinant $P$ in dimension 46, so that census collisions are
+short kernel vectors, and
+[[../wiki/theory/g0_cycles/L78_coprime_hit_lattice/_index|L78]] bounds the
+successive minima of the exponent lattice $L_p\subseteq\mathbb Z^2$ by
+Minkowski's theorems. Theorem 1.2 and Corollary 1.4 run the other way: they
+cap the number of lattice points in a ball of radius $r$, with any centre, by a
+bound depending only on $n$ and $r$, for every lattice whose sublattices all
+have determinant at least $1$. Every sublattice of $\mathbb Z^n$ meets that
+hypothesis, since for an integral basis matrix $B$ the Gram determinant
+$\det(B^TB)$ is a positive integer, so the count applies to the kernel lattice
+but does not see its determinant $P$; and a count uniform in the centre is a
+phase-blind summary of the kind that
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/relative_phase_wall|the relative-phase wall]]
+shows cannot decide the lead's containment question alone. L78's lattice is
+two-dimensional, and its evidence computes the successive minima exactly, so
+there the theorem is context. No claim or lead cites the source.

@@ -60,7 +60,3 @@ checked line by line. Nothing here is independently reviewed.
 
 [[lawler_martel_1980_polymatroidal_network_flows/theorem_9_2|Theorem 9.2]], for the augmentation amount and critical pairs
 (Theorem 9.1).
-
-## Bears on
-
-No Erdős problem: the paper states no relation to a numbered Erdős problem.

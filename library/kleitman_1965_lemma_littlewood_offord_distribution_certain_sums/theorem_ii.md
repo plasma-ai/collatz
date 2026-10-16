@@ -35,9 +35,6 @@ on pp. 251–252, its proof on p. 254.
 The argument below retains the chain/fiber method and expands the
 last parity-sensitive binomial identity.
 
-**Bears on.** [[../wiki/problems/analysis/E0498/_index|Problem 498]], through the
-plane signed-sum theorem.
-
 ## Proof
 
 Put $|T|=m$, $|U|=p$, so $m+p=n$. Partition $\mathcal B(T)$

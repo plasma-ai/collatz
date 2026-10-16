@@ -61,10 +61,3 @@ Colloque sur la Théorie des Nombres, Bruxelles, 1955, pp. 127--137,
 George Thone, Liège; Masson and Cie, Paris, 1956; the edition read is
 named on the
 [[erdos_1956_problems_results_additive_number_theory/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0763/_index|Problem 763]]:
-  with $f=1_A\ast1_A$, (2) rules out $\sum_{n\le N}1_A\ast1_A(n)=cN+O(1)$
-  for every $c>0$, which answers the problem's question no; the paper
-  reports the theorem and does not prove it.

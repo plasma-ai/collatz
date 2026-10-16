@@ -66,9 +66,3 @@ Remark 2.4 (p. 204) notes that the congruence on $k$ is not necessary for
 
 Same-paper Lemma 2.1 (which repeats Corollary 3.3 of the 2001 paper) and
 Lemma 2.2.
-
-## Bears on
-
-- [[../wiki/problems/unit_fractions/E0282/_index|Problem 282]]: the theorem
-  controls the first $n+1$ numerators of the greedy odd algorithm for these
-  fractions; on its own it does not show that the algorithm stops.

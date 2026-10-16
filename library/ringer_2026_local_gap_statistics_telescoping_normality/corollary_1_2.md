@@ -5,7 +5,8 @@ desc: |
   Claims that, under the positive-comparison prime-tuples hypothesis of
   Theorem 1.1 with parameter at least one over log B, the series of p_n over
   B to the n is normal to base B, so that Kuperberg's conjecture would imply
-  the irrationality asked by problem 251; unreviewed, conditional.
+  the irrationality of the series of p_n over 2 to the n; unreviewed,
+  conditional.
 created: 2026-09-17T07:45:00Z
 updated: 2026-10-07T20:53:39Z
 ---
@@ -55,10 +56,11 @@ and $A>40\kappa$, the main term of (22) with error
 $O_A(x\exp\{-A(\log\log x)^2\})$, uniformly over admissible sets
 $E\subset[0,(\log x)^2]$ with $|E|\le(A/2)\log\log x$, already gives
 $(\mathrm{AHL}_\kappa)$ at that $\kappa$, enough for the qualitative
-conclusions. The exact statement of the conjecture is on
-[[primes/kuperberg_2023_sums_singular_series_large_sets_tail/conjecture_1_3|its own page]].
+conclusions. The exact statement of the conjecture is Conjecture 1.3 of
+V. Kuperberg (2023), *Sums of singular series with large sets and the tail
+of the distribution of primes*.
 
-## Relation to Problem 251
+## The base-2 case
 
 The case $B=2$, $c_n\equiv1$ is the statement that
 $S=\sum_{n\ge1}p_n/2^n$ is normal to base $2$, hence irrational. The
@@ -70,10 +72,7 @@ $$
 
 and more (normality, and the same for every base $B\ge2$, each base giving
 a different number). The conjecture is unproved, so even full acceptance
-of this claim would leave the problem's status open; the problem page
-records it as a claimed conditional result. The erdosproblems.com proof-claims
-page lists the work as a partial proof "using GPT 6 Astra, Fable 5.1" (submitted
-2026-09-13). Land's manuscript claims the same implication by a different
+of this claim would leave the irrationality of $S$ open. Land's manuscript claims the same implication by a different
 argument
 ([[land_2026_conditional_proof_irrationality_prime_series/theorem_2|Theorem 2]]);
 the two use different specializations of the conjecture, and Ringer
@@ -91,5 +90,8 @@ statement models the intended mathematics." No Lean statement was compared
 with this corollary here, and the package is not part of any accepted
 closure in this repository.
 
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]], as a claimed
-conditional result under an unproved conjecture.
+**Bears on.** Context for the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/signed_presentation_inequality/_index|signed presentation inequality lead]]'s
+normality-class obligation (Q), as the
+[[ringer_2026_local_gap_statistics_telescoping_normality/_index|source card]]
+explains; not consumed.

@@ -204,8 +204,8 @@ above. All representation, concentration, exceptional-conductor deletion,
 entropy, parameter optimization, and final asymptotic translations within
 Fan--Pollack are reconstructed.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0820/_index|Problem 820]]
-(not directly: the unconditional bound is the input to the
-[[fan_2025_maximal_order_shifted_prime_divisor_function/h_n_corollary|derived $H(n)$ corollary]],
-which gives $H(n)>\exp(n^{0.6736\log2/\log\log n})$ for infinitely many
-$n$).
+**Bears on.** Context for the gcd of $2^n-1$ and $3^n-1$ on
+[[../wiki/research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier/_index|L372's published-frontier lead]],
+as the
+[[fan_2025_maximal_order_shifted_prime_divisor_function/_index|source card]]
+explains; no claim consumes it.

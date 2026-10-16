@@ -76,10 +76,7 @@ algorithms' proofs.
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0261/_index|Problem 261]]: the
-  algorithm is the tool behind the paper's results on the problem; its run
-  on $(m-2)/2^m$ underlies
-  [[borwein_1990_questions_erdos_graham_numbers_form_sum_g_n_2_g_n/proposition_1|Proposition 1]],
-  and its run on a dyadic rational underlies
-  [[borwein_1990_questions_erdos_graham_numbers_form_sum_g_n_2_g_n/corollary_1|Corollary 1]].
-  By itself it settles no part of the problem.
+- [[../wiki/theory/models_computation/_index|The models-of-computation wing]]:
+  context only, the digit conversion driven by an open termination
+  question, as the
+  [[borwein_1990_questions_erdos_graham_numbers_form_sum_g_n_2_g_n/_index|source card]] says.

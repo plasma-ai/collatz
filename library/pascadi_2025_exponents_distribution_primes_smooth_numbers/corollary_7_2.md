@@ -45,7 +45,3 @@ $q_0=a$, $a_1=-(ad-bc)$ and $a_2=c$ (p. 40).
 
 [[pascadi_2025_exponents_distribution_primes_smooth_numbers/theorem_7_1|Theorem 7.1]]; the upper-bound sieve argument of de la
 Bretèche and Drappeau (cited).
-
-## Bears on
-
-No Erdős problem page in the corpus links this corollary.

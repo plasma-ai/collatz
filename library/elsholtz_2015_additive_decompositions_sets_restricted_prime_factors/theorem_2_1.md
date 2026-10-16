@@ -69,7 +69,6 @@ alternative of Theorem 4.1.
 
 ## Bears on
 
-No Erdős problem is recorded for this result. It is the binary counting input
-to
+It is the binary counting input to
 [[elsholtz_2015_additive_decompositions_sets_restricted_prime_factors/corollary_2_2|Corollary 2.2]],
 the ternary form of Sárközy's Conjecture 1.4 (p. 3) for small exponents.

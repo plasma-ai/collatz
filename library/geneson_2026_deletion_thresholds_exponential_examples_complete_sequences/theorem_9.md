@@ -5,7 +5,7 @@ desc: |
   At one Salem number gamma between 6/5 and 13/10 there are arbitrarily large
   t with every floor of t gamma to the n even, so the sequence is not
   complete; a counterexample to Graham's conjecture for bases below the
-  golden ratio (Problem 349).
+  golden ratio.
 created: 2026-09-28T03:20:00Z
 updated: 2026-10-08T03:51:49Z
 ---
@@ -53,15 +53,10 @@ $t_m=2\eta\gamma^m\to\infty$ works for all $n\ge0$. For Theorem 9,
 $P(1)=-5$; the sign checks $5^{18}P(6/5)<0<10^{18}P(13/10)$ locate the
 root in $(6/5,13/10)$, and as every other root of $P$ has modulus at most
 $1$, the root found is $\gamma$; all terms are even, so no odd integer is
-a sum of terms (p. 12); the proof, with
-Proposition 11, is written out as an author-recorded reconstruction, not
-a review, on
-[[../wiki/research/erdos_354/geneson_theorem_9_reconstruction|the Theorem 9 reconstruction page]]
-in the Problem 354 research folder, whose evidence rechecks the two
-evaluations. The paper adds that van
-Doorn's Proposition 8 (complete for $1.2<\gamma\le1.3$ and $0<t\le5$)
-forces every counterexample coefficient at this base to exceed $5$, and
-that the argument gives no explicit coefficient.
+a sum of terms (p. 12). The paper adds that van Doorn's Proposition 8
+(complete for $1.2<\gamma\le1.3$ and $0<t\le5$) forces every
+counterexample coefficient at this base to exceed $5$, and that the
+argument gives no explicit coefficient.
 
 ## Dependencies
 
@@ -73,11 +68,5 @@ coefficient: on its card,
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0349/_index|Problem 349]]: refutes the conjecture,
-  of Graham and of the 1980 monograph, that $\lfloor t\gamma^n\rfloor$ is
-  complete for all $t>0$ and $1<\gamma<\varphi$, at one base and for
-  unspecified large $t$; it does not classify the pairs $(t,\gamma)$. A
-  preprint claim; separate triage of that page is pending.
-- [[../wiki/problems/additive_bases/E0354/_index|Problem 354]]: the input to
-  [[geneson_2026_deletion_thresholds_exponential_examples_complete_sequences/corollary_12|Corollary 12]],
-  the two-coefficient example at the same base.
+- [[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]:
+  context at a Salem base, not the base $3/2$; the source card states the tie.

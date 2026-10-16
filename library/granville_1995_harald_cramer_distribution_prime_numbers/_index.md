@@ -1,16 +1,20 @@
 ---
 name: granville_1995_harald_cramer_distribution_prime_numbers
+title: "Granville (1995): Harald Cramér and the distribution of prime numbers"
 desc: |
-  Surveys Cramér's probabilistic model of the primes and its history,
-  explains Maier's theorem against it, and argues from a sieve-corrected
-  model that the largest prime gap up to x should be at least about
-  2e^{-gamma} log^2 x rather than Cramér's log^2 x.
+  A survey of Cramér's random model of the primes and its prediction of
+  largest prime gaps about log^2 x, Maier's theorem against the model, and a
+  sieve-corrected model suggesting gaps of at least about 2e^{-gamma} log^2 x.
+  Context for the stochastic-models shelf, a worked case of a probabilistic
+  heuristic failing; nothing consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T10:48:33Z
 updated: 2026-10-08T14:56:45Z
 ---
 
-# granville_1995_harald_cramer_distribution_prime_numbers
+# Granville (1995): Harald Cramér and the distribution of prime numbers
 
 [[_index|..]]
 
@@ -107,17 +111,24 @@ independently reviewed.
   the sieve-corrected model and its suggestion
   $\max_{p_n\le x}(p_{n+1}-p_n)\gtrsim2e^{-\gamma}\log^2x$.
 
-**Bears on.** [[../wiki/problems/primes/E0680/_index|#680]]: the paper does
-not mention the problem or the least prime factor of $n+k$, and proves
-nothing about either of its questions. It records Cramér's conjecture
-[[granville_1995_harald_cramer_distribution_prime_numbers/equation_14|(14)]]
-with Shanks's form, in which a gap of size $g$ is first expected near
-$e^{(1+o(1))\sqrt g}$, the shape of the threshold
-$e^{(1+\epsilon)\sqrt k}$ in the problem's second question (an observation
-of this card), and the
-[[granville_1995_harald_cramer_distribution_prime_numbers/heuristic_p24|heuristic on p. 24]]
-that the largest prime gap up to $x$ should be at least about
-$2e^{-\gamma}\log^2x$, contradicting (14).
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The 3x+1 models of
+[[collatz_stochastic_models|the stochastic-models shelf]],
+[[lagarias_weiss_1992_stochastic_models/_index|Lagarias–Weiss (1992)]] and
+[[kontorovich_lagarias_2009_stochastic_models/_index|Kontorovich–Lagarias (2009)]],
+predict orbit statistics from independent random steps, and the shelf asks for a
+separate deterministic transfer before any prediction is used. This survey is a
+worked case, from the primes, of why that transfer is owed: Cramér's model of
+independent urns with probability 1/log n predicts a largest prime gap up to x
+of about log^2 x, (14); Maier's theorem shows that prime counts in intervals of
+length log^N x exceed the model's prediction by the factor 1+delta_N for some
+arbitrarily large x and fall below it by the factor 1-delta_N for others; and a
+model corrected for small prime factors suggests gaps of at least about
+2e^{-gamma} log^2 x, contradicting (14). That is context for reading a
+probabilistic heuristic, not a consumed result: the survey proves no new
+theorem, its corrected model is itself a heuristic, and nothing in it concerns
+the 3x+1 map or its models. No claim or lead cites the source.

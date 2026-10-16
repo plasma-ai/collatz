@@ -102,7 +102,3 @@ The checker is an executable part of this finite proof. It verifies the
 published threshold, not a new bound for unrestricted odd covering systems.
 The much longer second run in the authors' separate `coverasymp.c` concerns
 the density paper's sharper table and is not needed or certified here.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Erdős Problem 7]], the odd-covering problem.

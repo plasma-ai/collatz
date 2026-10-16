@@ -1,14 +1,20 @@
 ---
 name: erdos_1985_problems_results_number_theory
+title: "Erdős (1985): Some problems and results in number theory"
 desc: |
-  A survey of Erdos problems on divisor functions, consecutive divisors, prime
-  gaps and equidistribution, with several new bounds announced.
+  Erdős's 1985 problem survey: runs of consecutive integers with distinct
+  divisor counts or totients, consecutive divisors, squarefree progressions
+  and prime gaps, with announced bounds; its last pages conjecture that
+  {p_n alpha} is not well distributed for any irrational alpha. Context on
+  distribution mod 1 for the corpus's fractional-part questions.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-07T20:53:42Z
 ---
 
-# erdos_1985_problems_results_number_theory
+# Erdős (1985): Some problems and results in number theory
 
 [[_index|..]]
 
@@ -55,18 +61,12 @@ states the stronger (44), that for every irrational alpha, epsilon > 0 and
 h > h_0(epsilon) some n has 0 < {p_{n+i} alpha} < epsilon for all 0 < i < h
 (the print has epsilon > alpha and 0 < i < k), which he calls unattackable,
 and recalls Hlawka's definition of a well-distributed sequence.
-That passage is the source for Problem 997; p. 66 is the source for Problem 945
-and p. 67 for Problems 1003 and 1004. The distinct-totient-run material is
+The distinct-totient-run material is
 separated in [[erdos_1985_problems_results_number_theory/theorem_p67_phi_distinct_run|its own result page]], which
 distinguishes Erdős's every-$c$ expectation from the announced upper
 restriction on a run.
 
 Source: <https://users.renyi.hu/~p_erdos/1985-32.pdf>.
-
-**Bears on.** [[../wiki/problems/divisors/E0945/_index|#945]],
-[[../wiki/problems/discrepancy/E0997/_index|#997]],
-[[../wiki/problems/arithmetic_functions/E1003/_index|#1003]],
-[[../wiki/problems/arithmetic_functions/E1004/_index|#1004]]
 
 **Results.**
 
@@ -107,3 +107,19 @@ is supplied, reconstructed, or independently certified here.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only. The survey's last pages (86-87) concern the
+distribution mod 1 of {p_n alpha}, the primes scaled by an irrational alpha:
+Erdős expects that the sequence is not well distributed for any irrational
+alpha, states the stronger conjecture (44), and retracts his old claim of a
+proof for some alpha. The corpus meets distribution mod 1 in other sequences:
+the fractional parts of x(3/2)^n in
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]],
+and the rotation by theta = log2 3, for which
+[[../wiki/theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188]]
+proves exact Ostrowski anchor floors on the margin ceil(x theta) - x theta.
+The survey proves nothing on the point and names neither sequence; its
+conjecture concerns the primes and an arbitrary irrational alpha. No claim or
+lead consumes it.

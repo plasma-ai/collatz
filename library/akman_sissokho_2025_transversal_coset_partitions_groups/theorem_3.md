@@ -68,10 +68,9 @@ Lemmas 20--22 of the same paper (pp. 9--10), all elementary.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: for three
-  mutually commuting distinct proper subgroups, no partition of the group uses
-  exactly one coset of each, so no such partition into three cosets of
-  pairwise different sizes exists.
-  [[akman_sissokho_2025_transversal_coset_partitions_groups/theorem_4|Theorem 4]]
-  reaches that conclusion without the commutation hypothesis when the
-  indices are not all $3$.
+Context for the residue-class partitions of $\mathbb Z$ behind class
+transpositions
+([[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]),
+as the
+[[akman_sissokho_2025_transversal_coset_partitions_groups/_index|source card]]
+states.

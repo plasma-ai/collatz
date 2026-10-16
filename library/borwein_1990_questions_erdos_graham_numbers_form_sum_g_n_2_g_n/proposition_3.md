@@ -69,12 +69,3 @@ Conjecture 1 the dyadic rationals are covered by (b).
 for (b) and (d),
 [[borwein_1990_questions_erdos_graham_numbers_form_sum_g_n_2_g_n/conjecture_1|Conjecture 1]],
 unproved.
-
-## Bears on
-
-- [[../wiki/problems/diophantine_problems/E0261/_index|Problem 261]]: the
-  third question asks for a rational with $2^{\aleph_0}$ representations.
-  Part (a) gives uncountably many representations only for irrationals;
-  part (b) gives, under the unproved Conjecture 1, countably infinitely many
-  terminating representations of each dyadic rational. Neither decides the
-  question.

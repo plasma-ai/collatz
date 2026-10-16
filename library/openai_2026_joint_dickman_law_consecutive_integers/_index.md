@@ -1,28 +1,32 @@
 ---
 name: openai_2026_joint_dickman_law_consecutive_integers
+title: "OpenAI (2026): The joint Dickman law for consecutive integers"
 desc: |
-  An 84-page manuscript of the OpenAI mathematics release claiming the joint
-  Dickman law in ordinary natural density for the largest prime factors of n
-  and n+1, by amplifying a mixed bin-character correlation into a divisor graph
-  controlled by short-interval estimates; it addresses Problems 928 and 371.
+  An 84-page release manuscript claiming that the largest prime factors of n
+  and n+1 are independent in the limit, in ordinary natural density, each
+  with its Dickman law, by amplifying a mixed correlation into a divisor
+  graph. Context for the conductor smoothness questions of L526's MCLD lead;
+  unverified, not consumed.
+tags: []
+sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# openai_2026_joint_dickman_law_consecutive_integers
+# OpenAI (2026): The joint Dickman law for consecutive integers
 
 [[_index|..]]
 
 [[openai_2026_joint_dickman_law_consecutive_integers/corollary_1_2|corollary_1_2]]: The Erdős--Turán comparison statement for the largest prime factors of
 consecutive integers, deduced in the OpenAI release from the joint Dickman
-law by continuity of the limiting law; the claimed resolution of Problem 371.
+law by continuity of the limiting law.
 
 [[openai_2026_joint_dickman_law_consecutive_integers/openai_2026_joint_dickman_law_consecutive_integers.pdf|openai_2026_joint_dickman_law_consecutive_integers.pdf]]: ...
 
 [[openai_2026_joint_dickman_law_consecutive_integers/theorem_1_1|theorem_1_1]]: The joint Dickman law for consecutive integers in ordinary natural density,
 claimed by the OpenAI release through a mixed decorrelation of bin characters
-amplified into a divisor graph; the claimed resolution of Problem 928.
+amplified into a divisor graph.
 
 ***
 
@@ -88,8 +92,6 @@ short-average estimates. The release's catalog file
 `lean/formalization.yaml` carries no entry for this manuscript. All of this is
 read statically from the release's Lean documentation page, comparator files and
 source tree; not built, replayed or audited for fidelity in this repository.
-Whether a release declaration settles the problem is recorded on the problem's
-claim pages, not on this card.
 
 The release groups this manuscript alone in its family; it has no
 companion manuscript in the release.
@@ -262,40 +264,8 @@ its only self-declared ineffectivity is the Siegel-type constant in Lemma 3.1.
 The release folder holds `paper.pdf`, `README.md` and a `build` directory and
 no `verification/` folder.
 
-## Bears on
+Against the library's cards on the same pair of prime factors:
 
-- [[../wiki/problems/arithmetic_functions/E0928/_index|Problem 928]]: claimed
-  resolution. Theorem 1.1 asserts that the density of $n$ with $P^+(n)\le n^a$
-  and $P^+(n+1)\le n^b$ exists for every $a,b\in(0,1)$ and equals
-  $\rho(1/a)\rho(1/b)$. The problem's event uses $(n+1)^\beta$ for the second
-  threshold and strict inequalities; the manuscript's displayed statement uses
-  $n^b$ and weak inequalities, and its Section 11 handles the strict-versus-weak
-  change only for fixed thresholds $X^c$. The passage to the problem's exact
-  form is not written in the manuscript. The claim is unverified here; the
-  page's status rests on acceptance evidence.
-- [[../wiki/problems/arithmetic_functions/E0371/_index|Problem 371]]: claimed
-  resolution. Corollary 1.2 asserts natural density $1/2$ for
-  $P^+(n)<P^+(n+1)$ and for the reverse ordering, deduced from Theorem 1.1 by
-  continuity of the limiting law. The manuscript records the previous lower
-  density bounds ($0.2017$ by Lü and Wang, $0.280$ by Yang) and Teräväinen's
-  logarithmic-density $1/2$ as the prior state. Unverified here; the page's
-  status rests on acceptance evidence.
-- [[../wiki/problems/arithmetic_functions/E0370/_index|Problem 370]]: claimed
-  stronger form of a problem the page records as proved. The problem asks for
-  infinitely many $n$ with $P^+(n)<n^{1/2}$ and $P^+(n+1)<(n+1)^{1/2}$.
-  Theorem 1.1 at $a=b=1/2$ gives the set of $n$ with $P^+(n)\le n^{1/2}$ and
-  $P^+(n+1)\le n^{1/2}$ natural density $\rho(2)^2=(1-\log2)^2$; the $n$ with
-  $P^+(n)=n^{1/2}$ are the squares of primes, a set of density zero, and
-  $P^+(n+1)\le n^{1/2}<(n+1)^{1/2}$, so the problem's set would have lower
-  density at least $\rho(2)^2>0$. This deduction is made here, not in the
-  manuscript, which does not name the problem. Unverified here; nothing here
-  changes the page's status, which rests on its acceptance evidence.
-- [[../wiki/problems/primes/E1201/_index|Problem 1201]]: does not apply. The
-  manuscript treats the single shift $n\mapsto n+1$ and the pair
-  $(P^+(n),P^+(n+1))$; it says nothing about $P^+(n(n+1)\cdots(n+k))$, about
-  longer runs of shifts, or about the problem, and it is not an input the page
-  lacks. The row is recorded because the problem shares the subject. Nothing
-  here bears on the page's status, which rests on acceptance evidence.
 - [[lu_2025_largest_prime_factors_consecutive_integers/_index|Lü and Wang 2025]]:
   comparison. That card records Theorem 1 of the 2018 text, lower density
   $0.2017$ for each ordering and no density $1/2$; the manuscript cites the
@@ -316,3 +286,28 @@ no `verification/` folder.
   independence conjecture, its Theorem 1 and the bound $0.0099$, and derives
   the fixed-scale upper-tail independence law of its p. 311 as display (11.8).
   Unverified here.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result.
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/mcld_start_moment_stratification/_index|The MCLD start-moment lead]]
+under L526 works with conductors $c_\nu$ built from $u_\nu$, the odd part of
+$x_\nu+1$, and names a smooth-moduli multiplicity input as its open hole;
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/mcld_start_moment_stratification/evidence/dickman_audit|its Dickman audit]]
+finds that a Dickman product $\rho(u)^r$ over $r$ crossings would need a proved
+survivor-conditioned long-range assembly, since adjacent conductor divisibility
+is strongly anti-correlated. Theorem 1.1 treats one pair $n$, $n+1$: the events
+that $n$ is $n^a$-smooth and that $n+1$ is $n^b$-smooth become independent in
+the limit, with density $\rho(1/a)\rho(1/b)$. Since $x+1$ and its odd part have
+the same largest prime factor once $x+1$ is not a power of 2, it would give the
+joint smoothness law of $x$ and $u$ for $x$ drawn from all integers up to $X$;
+it does not treat odd $x$ alone, conductors along an orbit, conditioning on
+survival or products over many crossings, so it supplies neither the audit's
+assembly nor anything about its anti-correlation. Its method belongs to the same
+family as the release manuscript on ordinary two-point correlations that
+[[../wiki/research/g2_divergence/div/corset_pivot_enemy_form_l534/leads/tao_entropy_decrement/_index|the tao_entropy_decrement lead under L534]]
+cites: Section 4 builds its divisor weight from the factorizations $n=am$,
+$n+1=cl$, and Sections 4 and 5 rest on the invariance of the labels under fixed
+multipliers (Lemma 2.1), the multiplicative transport that the lead's fence says
+Collatz orbit data lacks. The claims are unverified here, and no lead or verdict
+changes.

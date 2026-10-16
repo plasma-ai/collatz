@@ -45,9 +45,13 @@ read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0343/_index|Problem 343]]: the step of
-  the proof of
-  [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/theorem_6_3|Theorem 6.3]]
-  that puts long progressions into the subset sums of each dyadic block; its
-  distinct-element analogue for Problem 344 is
-  [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/lemma_9_3|Lemma 9.3]].
+- [[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle equation]]:
+  remote context only; the
+  [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/_index|source card]]
+  states the tie and its limits.
+
+Within the paper, the lemma is the step of the proof of
+[[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/theorem_6_3|Theorem 6.3]]
+that puts long progressions into the subset sums of each dyadic block; its
+distinct-element analogue is
+[[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/lemma_9_3|Lemma 9.3]].

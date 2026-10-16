@@ -61,10 +61,7 @@ structure, not checked step by step. Nothing here is independently reviewed.
 
 ## Bears on
 
-- [[../wiki/problems/primes/E1184/_index|Problem 1184]]: with $f(n,k)$ the
-  number of $1\leq i\leq k$ with $P(n+i)>k$, Theorem 2 with $u=n$ gives
-  $f(n,k)\geq k-\pi(k)$ for all $k\geq2$ and $n\geq\exp(C(\log k)^2)$. The
-  problem asks about $n=k^{\alpha+o(1)}$ with $\alpha>1$ fixed, where
-  $\log n/\log k\to\alpha$; in the theorem's range
-  $\log n/\log k\geq C\log k$, which is unbounded, so for large $k$ the
-  theorem does not reach the problem's range.
+- [[../wiki/theory/g0_cycles/_index|The cycle chapter (G0)]]: technique
+  context only, an application of linear forms in logarithms, as the
+  [[ramachandra_1976_grimm_s_problem_relating_factorisation_block/_index|source card]]
+  says.

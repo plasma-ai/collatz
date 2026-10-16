@@ -1,14 +1,20 @@
 ---
 name: erdos_1978_set_theoretic
+title: "Erdős (1978): Problems concerning point sets in Euclidean space"
 desc: |
-  A survey of point-set problems, proving that every infinite set in k-space
-  has an equally large subset with all distances distinct.
+  A survey of point-set problems: every infinite set in k-space has an equally
+  large subset with all distances distinct, and if c > aleph_1 some part of
+  every countable cover of the line repeats a distance; it states the
+  similarity conjecture and reports bounds for plane point sets with all
+  distances away from the integers. Thin context for lacunary avoidance.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T16:39:21Z
 ---
 
-# erdos_1978_set_theoretic
+# Erdős (1978): Problems concerning point sets in Euclidean space
 
 [[_index|..]]
 
@@ -70,9 +76,9 @@ density theorem as an exercise, that a plane set of infinite measure contains
 the vertices of a triangle of any prescribed area, and that some set of infinite
 measure has no unit-area equilateral triangle, and states the Erdős similarity
 conjecture that every infinite A on the line is avoided up to similarity by some
-set of positive measure. Problem 352 is the question raised on pages 122-123:
-is there an absolute constant C such that every plane set of measure greater
-than C contains the vertices of a triangle of area 1, where Erdős notes the disc
+set of positive measure. On pages 122-123 it asks whether there is an absolute
+constant C such that every plane set of measure greater than C contains the
+vertices of a triangle of area 1, where Erdős notes the disc
 |z| < 2*3^{-3/4} of area 4pi*3^{-3/2} contains no such triangle and may give the
 correct C. Section 2 proves Theorem 2 (p. 127): if c > aleph_1, every
 decomposition of the line into countably many sets has a set with a repeated
@@ -85,40 +91,6 @@ rights reserved. All material on this site is for scientifics purposes only.");
 the publisher's page could not be read on 2026-10-02 (Project Euclid returned
 only a bot-detection page), and the Crossref record for doi:10.2307/44151159
 records no license; the term is unstated.
-
-**Bears on.**
-
-- [[../wiki/problems/discrete_geometry/E0352/_index|#352]]: the problem is the
-  question of pages 122-123; the paper gives the disc example, showing any
-  such constant is at least 4pi*3^{-3/2}, and does not answer it
-  ([[erdos_1978_set_theoretic/question_p122|the question]]).
-- [[../wiki/problems/analysis/E0120/_index|#120]]: the problem is the
-  similarity conjecture of p. 123, stated as open
-  ([[erdos_1978_set_theoretic/conjecture_p123|the conjecture]]).
-- [[../wiki/problems/discrete_geometry/E0353/_index|#353]]: the paper asserts
-  without proof (p. 122) that a plane set of infinite measure contains
-  isosceles and right-angled triangles of every area; these are the problem's
-  two triangle variants, and the paper says nothing on its other parts
-  ([[erdos_1978_set_theoretic/assertion_p122|the assertion]]).
-- [[../wiki/problems/set_theory/E1127/_index|#1127]]: the paper states the
-  problem as Erdős's conjecture under c = aleph_1 and reports Davies's proof
-  for the plane and Kunen's for all k (p. 121); Theorem 2 shows that the line
-  has no such decomposition when c > aleph_1
-  ([[erdos_1978_set_theoretic/theorem_2|Theorem 2]]).
-- [[../wiki/problems/number_theory/E0465/_index|#465]] and
-  [[../wiki/problems/number_theory/E0466/_index|#466]]: the paper states
-  Erdős's conjectures that N(x,delta) = o(x) for every 0 < delta < 1/2 (the
-  first question of #465; the paper does not ask the second) and that
-  N(x,delta_0) tends to infinity for some delta_0 > 0 (#466). It reports,
-  without proof, that Sárközy proved the first with
-  N(x,delta) < (4*10^4/delta^3) x/log log x, that Graham proved the second with
-  N(x,1/10) > (log x)/10, and Sárközy's lower bounds N(x,1/10) > x^c and
-  N(x,delta) > x^{1/2-epsilon} for delta < delta(epsilon) (pp. 123-124); no page
-  here.
-- [[../wiki/problems/distance_problems/E0214/_index|#214]]: the paper reports,
-  without proof, Juhász's theorem that the complement of a plane set with no
-  two points at distance one contains a congruent copy of every four-point set
-  (p. 126); no page here.
 
 **Results.** Labels and pages are those of the journal print.
 
@@ -145,8 +117,38 @@ records no license; the term is unstated.
 
 The survey's other statements are reported results of others (Larman, Rogers
 and Seidel on two-distance sets, p. 120; Erdős and Kakutani on Hamel bases,
-pp. 120-121; Euclidean Ramsey theory, pp. 125-126; Section 3, pp. 136-138) or
-problems with no page here.
+pp. 120-121; Euclidean Ramsey theory, pp. 125-126, with Juhász's theorem,
+reported without proof, that the complement of a plane set with no two points
+at distance one contains a congruent copy of every four-point set, p. 126;
+Section 3, pp. 136-138) or problems with no page here.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Thin context, not a consumed result. Two passages of the survey
+concern sets that avoid a pattern or keep away from the integers, the shape
+of
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]],
+which asks for an x keeping every fractional part of x (3/2)^n in [0, 1/2),
+and of
+[[peres_schlag_2010_lacunary_sequences/theorem_1_1|Peres–Schlag's Theorem 1.1]],
+which gives every lacunary sequence of positive integers a real multiplier
+keeping all its terms a uniform distance from the integers. The
+[[erdos_1978_set_theoretic/conjecture_p123|similarity conjecture]] (p. 123)
+asks for a set of positive measure on the line containing no set similar to a
+given infinite set, which may be taken to be a sequence of positive numbers
+tending to 0, a geometric sequence such as 2^{-n} among them. On pp. 123-124
+the survey defines N(x,delta) as the largest number of points that can be
+chosen in the circle of radius x with every pairwise distance at least delta
+from every integer, states Erdős's conjectures that N(x,delta) = o(x) for
+every 0 < delta < 1/2 and that N(x,delta_0) tends to infinity for some
+delta_0 > 0, and reports, without proof, Sárközy's bound
+N(x,delta) < (4*10^4/delta^3) x/log log x, Graham's N(x,1/10) > (log x)/10,
+and Sárközy's N(x,1/10) > x^c and N(x,delta) > x^{1/2-epsilon} for
+delta < delta(epsilon) and x large; it calls the one-dimensional analogues
+trivial. The survey proves nothing toward the similarity conjecture, its
+distance bounds constrain every pairwise distance of a plane point set, not
+the multiples of one sequence by one real number, and no claim or lead cites
+the source.

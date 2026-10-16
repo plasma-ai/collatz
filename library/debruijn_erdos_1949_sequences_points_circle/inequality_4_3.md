@@ -23,9 +23,9 @@ $$
 \tag{4.3}
 $$
 
-Taking the supremum over sequences, $\lambda_r\le\frac{r}{r+1}/\log(1+1/r)$,
-the bound erdosproblems.com quotes. For $r=1$ it gives $\lambda_1\le1/\log4$,
-attained by the Section 2 sequence. Footnote 2 (p. 15) credits van
+Taking the supremum over sequences, $\lambda_r\le\frac{r}{r+1}/\log(1+1/r)$.
+For $r=1$ it gives $\lambda_1\le1/\log4$, attained by the Section 2
+sequence. Footnote 2 (p. 15) credits van
 Aardenne-Ehrenfest with an independent discovery of the Section 4 proof.
 
 **Source.** N. G. de Bruijn and P. Erdős, *Sequences of points on a
@@ -61,10 +61,7 @@ $$
 and $\tau_n>1/\log4$, $\tau_n\to1/\log4$, so $\lambda_1(a)\le1/\log4$. For
 general $r$ the same count, applied to $r$-spans and to $k$ with
 $rn<k\le(r+1)n$, gives a bound whose limit is $\frac{r}{r+1}/\log(1+1/r)$.
-Since $\log(1+1/r)>1/(r+1)$, the bound is below $r$. The argument, with
-the general-$r$ case written out and the printed slip recorded, is
-reconstructed (author-recorded, unreviewed) at
-[[../wiki/research/erdos_1221/dber49_inequality_4_3_reconstruction|its reconstruction page]].
+Since $\log(1+1/r)>1/(r+1)$, the bound is below $r$.
 
 ## Mean-normalized form
 
@@ -79,8 +76,8 @@ so the bound reads $r-\lambda_r\ge\tfrac12-\tfrac5{12r}+O(r^{-2})$, that
 is, $r(1-\lambda_r/r)\ge\tfrac12+o(1)$. This is the form in which the
 second expression of the
 [[debruijn_erdos_1949_sequences_points_circle/conjecture_p17|Section 6 conjecture]]
-is a nontrivial question. Read as Bloom's catalog words it, without the
-normalization, the second expression tends to $-\infty$: a sum of $r$
+is a nontrivial question. Read without the normalization, the second
+expression tends to $-\infty$: a sum of $r$
 consecutive intervals is at least $r$ times the smallest interval, so
 $nm_n^r(a)\ge r\,nm_n^1(a)$ for every $n$, hence $\lambda_r(a)\ge r\lambda_1(a)$
 and $\lambda_r\ge r\lambda_1=r/\log4>1$ for $r\ge2$ (an authored one-line
@@ -92,8 +89,7 @@ None beyond the Section 1 definitions.
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E1221/_index|Problem 1221]]: the second of the
-  three bounds erdosproblems.com quotes. The literal second expression
-  $r(1-\lambda_r)$ of the problem tends to $-\infty$ rather than to $+\infty$ by
-  the remark above, $\lambda_r\ge r\lambda_1=r/\log4$, not by (4.3), which
-  bounds $\lambda_r$ only from above.
+- [[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/_index|L441's cf_lock leads]]:
+  context only, through the gaps of the rotation by $\log_23$; the
+  [[debruijn_erdos_1949_sequences_points_circle/_index|source card]] states
+  the tie and its limits.

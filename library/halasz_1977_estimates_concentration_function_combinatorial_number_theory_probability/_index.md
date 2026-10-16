@@ -1,19 +1,20 @@
 ---
 name: halasz_1977_estimates_concentration_function_combinatorial_number_theory_probability
+title: "Halász (1977): Estimates for the concentration function of combinatorial number theory and probability"
 desc: |
-  Halász's 1977 bounds on how many of the 2^n signed sums of n vectors in
-  d-space can fall into one unit ball: 2^n n^{-d/2} for d-dimensional
-  configurations (Theorem 1), 2^n n^{-1-d/2} when the vectors are also
-  1-separated (Theorem 2) and 2^n n^{-3d/2} for scattered ones (Theorem 3),
-  from the paper's concentration inequality for sums of independent random
-  vectors (Theorem 4); Theorem 2 confirms Erdős's conjecture that fixing the
-  number of plus signs in the Sárközy–Szemerédi problem gives 2^n n^{-2}.
+  A concentration inequality for sums of independent random vectors in d-space
+  (Theorem 4), giving at most 2^n n^{-d/2}, 2^n n^{-1-d/2} or 2^n n^{-3d/2} of
+  the 2^n signed sums of n vectors in one unit ball under growing hypotheses
+  (Theorems 1 to 3). A possible probability tool for stochastic orbit models
+  and for counting cycle-equation sums; nothing consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T15:28:38Z
 ---
 
-# halasz_1977_estimates_concentration_function_combinatorial_number_theory_probability
+# Halász (1977): Estimates for the concentration function of combinatorial number theory and probability
 
 [[_index|..]]
 
@@ -48,12 +49,12 @@ no. 3--4, 197--211, DOI 10.1007/BF02018403 (the running head prints
 p. 197; the DOI is the publisher's, not printed); the author at the
 Mathematical Institute of the Hungarian Academy of Sciences, Budapest;
 received 29 January 1976 (p. 211). AMS (MOS) subject classifications (1970):
-primary 10K99, secondary 60G50 (p. 197). Cited as [Ha77] on the problem page.
+primary 10K99, secondary 60G50 (p. 197).
 The edition cited is the publisher's version of record at
 <https://doi.org/10.1007/BF02018403>; no preprint or repository version is
 known here. The paper's [5] is the Sárközy--Szemerédi paper filed as
 [[sarkozi_1965_uber_ein_problem_von_erdos_und/_index|sarkozi_1965_uber_ein_problem_von_erdos_und]]
-(the paper spells the first author Sárközi, as the erdosproblems.com key does),
+(the paper spells the first author Sárközi),
 its [1] is Erdős's 1945 note on the Littlewood--Offord lemma, its [2]--[4] are
 the Katona and Kleitman papers on that lemma, and its [11] is the author's 1975
 Acta Arithmetica paper on additive arithmetic functions, whose method the
@@ -126,9 +127,9 @@ nothing here is independently reviewed.
   $\mathbf a_k=(a_k,1)$ with $|a_k-a_{k'}|\ge1$, that is, for the
   Sárközi--Szemerédi setting with the number of $+$ signs in $\mathbf S$
   also fixed, $N\le c2^nn^{-2}$. The paper calls this question the
-  starting point of its work in higher dimensions; the Bears-on paragraph
-  below quotes the sentence. Theorem 3 (p. 198, quoted): "If the condition
-  of Theorem 1 is satisfied and from among the $2^{d-1}n^d$ vectors
+  starting point of its work in higher dimensions. Theorem 3 (p. 198,
+  quoted): "If the condition of Theorem 1 is satisfied and from among the
+  $2^{d-1}n^d$ vectors
   $\mathbf b=\mathbf a_{k_1}\pm\cdots\pm\mathbf a_{k_d}$ ($1\le k_i\le n$)
   one can select at least $\delta n^d$, each two having a distance
   $|\mathbf b-\mathbf b'|\ge1$, then $N\le c(\delta,d)2^nn^{-3d/2}$." The
@@ -240,9 +241,9 @@ nothing here is independently reviewed.
 
 ## Compiled scope
 
-The paper is compiled at statement depth for the result the citing problem
-consumes: Theorem 2 with the condition of Theorem 1 and the remark that
-follows it (p. 198), read on the page images and paged on
+The paper is compiled at statement depth for Theorem 2 with the condition of
+Theorem 1 and the remark that follows it (p. 198), read on the page images and
+paged on
 [[halasz_1977_estimates_concentration_function_combinatorial_number_theory_probability/theorem_2|theorem_2]].
 Theorems 1, 3 and 4 are recorded as statements read on the page images, on
 their own result pages. The proofs of Theorems 1--3 (pp. 208--209) are short
@@ -251,54 +252,50 @@ proof of Theorem 3 is written for $d=2$. The proof of Theorem 4
 (pp. 200--208) was read in the text layer for structure only, and nothing
 was checked. Nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/number_theory/E0362/_index|#362]]: Theorem 2 (printed
-p. 198, PDF p. 2), "If in addition to the condition of Theorem 1 also
-$|\mathbf a_k-\mathbf a_{k'}|\ge1$ ($k\ne k'$), then
-$N\le c(\delta,d)2^nn^{-1-d/2}$", is the "more general multi-dimensional
-result" erdosproblems.com names, and the remark that follows it (p. 198) is the
-problem's second question in the paper's own words: "a conjecture of Erdős
-(oral communication), confirmed by Theorem 2: $N\le c2^nn^{-2}$ if
-$\mathbf a_k=(a_k,1)$, $|a_k-a_{k'}|\ge1$, i.e., if in the above result of
-Sárközi and Szemerédi the number of $+$ signs in $\mathbf S$ is also fixed."
-For an $N$-element set $A\subseteq\mathbb N$ the subsets of size $l$ with sum
-$t$ are the sign vectors whose sum $\sum_k\varepsilon_k(a_k,1)$ is the single
-point $(2t-\sum A,\,2l-N)$; the passage from the paper's ball count to that
-count, including the translation of $A$ that supplies the condition of
-Theorem 1, is the authored reduction recorded on the result page and on the
-problem page. The paper's p. 198 also places the
-[[sarkozi_1965_uber_ein_problem_von_erdos_und/satz|Sárközy--Szemerédi Satz]]
-of the first question as a weaker form, counting the sums equal to one
-point, of the $d=1$ case of $N\le c(d)2^nn^{-3/2}$ under
-$|\mathbf a_k-\mathbf a_{k'}|\ge1$. The problem page reads Theorem 2 and the
-remark on the page image at statement depth; the proof of Theorem 2 is a
-paragraph modifying the proof of Theorem 4 and was read for structure only.
-
 **Results.**
 
 - [[halasz_1977_estimates_concentration_function_combinatorial_number_theory_probability/theorem_1|Theorem 1]]
   (p. 197): if for some $\delta>0$ and every unit vector $\mathbf e$ at
   least $\delta n$ of the $\mathbf a_k$ have $|(\mathbf a_k,\mathbf e)|\ge1$,
   at most $c(\delta,d)2^nn^{-d/2}$ of the $2^n$ signed sums lie in one open
-  unit ball. No erdosproblems.com problem directly.
+  unit ball.
 - [[halasz_1977_estimates_concentration_function_combinatorial_number_theory_probability/theorem_2|Theorem 2]]
   (p. 198): under the condition of Theorem 1 and
   $|\mathbf a_k-\mathbf a_{k'}|\ge1$ for $k\ne k'$, at most
   $c(\delta,d)2^nn^{-1-d/2}$ of the $2^n$ signed sums lie in one open unit
   ball; with the remark that this confirms Erdős's conjecture
-  $N\le c2^nn^{-2}$ for $\mathbf a_k=(a_k,1)$. Bears on #362 as stated
-  above.
+  $N\le c2^nn^{-2}$ for $\mathbf a_k=(a_k,1)$.
 - [[halasz_1977_estimates_concentration_function_combinatorial_number_theory_probability/theorem_3|Theorem 3]]
   (p. 198): under the condition of Theorem 1, if one can select at least
   $\delta n^d$ of the $2^{d-1}n^d$ vectors
   $\mathbf a_{k_1}\pm\cdots\pm\mathbf a_{k_d}$ pairwise at distance at
   least $1$, at most $c(\delta,d)2^nn^{-3d/2}$ of the signed sums lie in
-  one open unit ball. No erdosproblems.com problem directly.
+  one open unit ball.
 - [[halasz_1977_estimates_concentration_function_combinatorial_number_theory_probability/theorem_4|Theorem 4]]
   (p. 199): the concentration inequality
   $Q\le c(d)\mu n^{-1}D^{-d/2}$ ($n\ge8$) for a sum of $n$ independent
   random vectors in $\mathbb R^d$, with $D$ and $\mu$ defined from the
-  symmetrized summands. Bears on #362 only through Theorem 2, whose proof
-  modifies its proof.
+  symmetrized summands.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The random-walk models of
+[[collatz_stochastic_models|the stochastic-models shelf]] (Lagarias–Weiss,
+Kontorovich–Lagarias) are built from sums of independent steps, and the
+counting infrastructure of [[../wiki/theory/g0_cycles/_index|the cycle area]]
+works with the sum on the right of
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle equation]]
+x_0(2^n - 3^k) = sum_i 3^(k-i) 2^(q_i). Theorem 4 bounds the concentration
+function of a sum of independent random vectors in R^d, the largest probability
+of one open unit ball, by how far the symmetrized summands spread in every
+direction and how many of them crowd one point, and Theorems 1 to 3 turn it into
+anticoncentration for the 2^n signed sums of n fixed vectors. That is a possible
+probabilistic tool for such a model or count, not a consumed result: the bounds
+count sums in a unit ball of R^d, not in a residue class; Theorems 1 to 3 need
+fixed vectors with free signs, while the weights 3^(k-i) of the cycle-equation
+sum depend on the parity word itself, so they do not apply to it as stated; and
+the proof of Theorem 4 was read for structure only. No claim or lead cites the
+source.

@@ -55,8 +55,3 @@ and
 [[ailon_2004_torsion_points_curves_common_divisors/theorem_3|Theorem 3]]
 make this step explicit. A constant image is treated separately; the curve
 theorem is not applied to a point.
-
-**Bears on.** The polynomial analog of
-[[../wiki/problems/integer_sequences/E0820/_index|Problem 820]], with contextual relevance
-to [[../wiki/problems/integer_sequences/E0770/_index|Problem 770]]. This external theorem
-alone does not settle either integer question.

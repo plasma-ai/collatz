@@ -57,13 +57,7 @@ planar unit vectors do minimize it.
 ## Use and standing
 
 The theorem concerns the minimizers of the radius-$\sqrt2$ probability,
-not its order of magnitude, which remains $\Theta(1/n)$ by
-[[analysis/he_2024_reverse_littlewood_offord_problem_erdos/theorem_1_1|He–Juškevičius–Narayanan–Spiro Theorem 1.1]].
+not its order of magnitude, which remains $\Theta(1/n)$ by Theorem 1.1 of
+He, Juškevičius, Narayanan and Spiro (2024), *On the reverse
+Littlewood–Offord problem of Erdős*.
 This page records no proof coverage and no verification tier.
-
-**Bears on.** [[../wiki/problems/analysis/E0395/_index|#395]] — for $n=3k$ it
-bounds the infimum of the erdosproblems.com question's probability above by
-$(1+o(1))\,2\sqrt3/(\pi n)$ as $k\to\infty$, which by p. 5 disproves Conjecture 4.3 and answers
-the second part of Question 4.2 of the He–Juškevičius–Narayanan–Spiro
-paper cited on the problem page negatively; it does not bear on whether
-the probability is $\gg1/n$.

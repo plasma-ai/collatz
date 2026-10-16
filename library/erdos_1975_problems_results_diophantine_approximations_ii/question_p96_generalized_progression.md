@@ -47,14 +47,3 @@ None. The chapter poses the question and proves nothing about it.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E0464/_index|Problem 464]]: not a
-  statement of the problem. The problem page mentions this paragraph, quoting
-  only its "sufficiently fast", after quoting the lacunary density question,
-  and records from Erdős and Graham's 1980
-  book (its printed p. 18) results of Graham and Sós and of Pollington on
-  generalized arithmetic progressions in the complement of a sequence with
-  ratios bounded below. The book's definition allows any real $\alpha\ne0$,
-  where the chapter requires $\alpha>1$. The chapter records no answer.

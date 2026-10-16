@@ -1,15 +1,20 @@
 ---
 name: erdos_1969_irrationality_certain_series
+title: "Erdős (1969): On the irrationality of certain series"
 desc: |
-  Proves the sum of one over t to the n_i minus one is irrational for every
-  integer t at least 2 when the n_i are pairwise coprime with convergent
-  reciprocal sum.
+  Proves that the sum of 1/(t^{n_i} - 1) is irrational for every integer
+  t >= 2 when the n_i are pairwise coprime with convergent reciprocal sum,
+  through long zero runs in a t-ary expansion that never terminates; a
+  q-series and digit-run irrationality technique beside the Tschakaloff
+  tape-seed leads of L527.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T17:21:06Z
 ---
 
-# erdos_1969_irrationality_certain_series
+# Erdős (1969): On the irrationality of certain series
 
 [[_index|..]]
 
@@ -68,20 +73,6 @@ open questions summarized above (pp. 222, 223 and 226) were read clause by
 clause on the printed pages. The proof (pp. 223--225) was read but not checked
 step by step.
 
-**Bears on.**
-
-- [[../wiki/problems/irrationality/E0257/_index|#257]]: at t = 2 the Theorem
-  answers the question yes for every infinite pairwise coprime set with
-  convergent reciprocal sum, and says nothing about other sets; the paper's
-  statement that coprimality is superfluous is given without details.
-- [[../wiki/problems/irrationality/E0069/_index|#69]]: the paper restates as
-  unproved the conjecture that the sum of V(n)/t^n is irrational, whose case
-  t = 2 is the problem; the Theorem does not apply to the primes, whose
-  reciprocal sum diverges, and the paper proves nothing on the problem.
-- [[../wiki/problems/irrationality/E0068/_index|#68]]: the paper states that
-  Erdős cannot show the sum of 1/(n! - 1) irrational (p. 223), and proves
-  nothing on it.
-
 **Results.**
 [[erdos_1969_irrationality_certain_series/theorem_p222|The Theorem]]
 (p. 222, unnumbered). The Lemma on p. 225 and the numbered displays (3) to
@@ -89,3 +80,26 @@ step by step.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique only. On L527,
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the Tschakaloff ramp-seed lead]]
+and
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_resonant_comb_extension/_index|its resonant-comb extension]]
+give tier-0 candidate proofs that the tape seeds of named word families are
+irrational, the seeds being 2-adic values of words in the coordinates of
+[[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601]], whose
+target is a seed with infinitely many nonzero bits; each family's seed
+collapses to one or two values of the Tschakaloff q-series. This paper proves
+irrationality for another q-series shape, the Lambert subseries sum of
+1/(t^{n_i} - 1), and its proof is a digit argument: the t-ary expansion of
+the value never terminates but has, for every large k, a run of at least k/2
+zeros, built from congruences that pairwise coprimality of the n_i makes
+consistent. The argument is Archimedean and rests on that coprimality; the
+seed of a word with constant gap g is affine in a 2-adic sum over blocks of
+2^{gu}(2/3)^{D_{u+1}}, not a Lambert subseries, so the paper offers a
+technique to weigh, not a result any lead consumes. No claim or lead cites
+it; the
+[[vaananen_2009_arithmetic_properties_qseries/_index|Väänänen (2009) survey]]
+is the library's map of q-series irrationality results.

@@ -1,11 +1,11 @@
 ---
 name: feng_2026_semi_autonomous_mathematics_discovery_gemini_case/solution_p10
-title: "Solution to Problem 652 (p. 10): alpha_k grows at least like k to the 1/4"
+title: "Section 2.1 solution (p. 10): alpha_k grows at least like k to the 1/4"
 desc: |
   The least constants alpha_k for which some n-point planar set has its k-th
   poorest point spanning fewer than alpha_k n^(1/2) distances satisfy
-  alpha_k = Omega(k^(1/4)), so alpha_k tends to infinity; Problem 652
-  answered yes, as a preprint claim.
+  alpha_k = Omega(k^(1/4)), so alpha_k tends to infinity, as a preprint
+  claim.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -52,11 +52,3 @@ step; the displayed solution corrects both.
 
 Pach and Sharir, the incidence bound for curves with $k$ degrees of freedom
 and multiplicity type $s$ (cited, not held).
-
-## Bears on
-
-- [[../wiki/problems/distance_problems/E0652/_index|Problem 652]]: the
-  statement answers the question as posed, with the rate $k^{1/4}$; the
-  paper notes (p. 9) that the solution is an immediate reduction to the
-  literature and that a later solution by others uses a theorem of
-  Mathialagan instead.

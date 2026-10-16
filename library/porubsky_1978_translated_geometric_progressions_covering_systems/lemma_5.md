@@ -68,7 +68,11 @@ doi:10.21136/CPM.1978.108625; the edition read is named on the
 
 ## Bears on
 
-No problem page directly. The lemma is the bridge the paper uses to derive
+Context only, not a consumed result: the
+[[porubsky_1978_translated_geometric_progressions_covering_systems/_index|source card]]
+ties the paper to the divisibility of $2^n-3^k$ in
+[[../wiki/theory/g0_cycles/_index|the g0_cycles theory area]].
+The lemma is the bridge the paper uses to derive
 [[porubsky_1978_translated_geometric_progressions_covering_systems/theorem_1|Theorem 1]],
 [[porubsky_1978_translated_geometric_progressions_covering_systems/theorem_2|Theorem 2]] and
 [[porubsky_1978_translated_geometric_progressions_covering_systems/theorem_3|Theorem 3]] from LeVan's results on minimal admissible sets.

@@ -49,7 +49,3 @@ print. Nothing here is independently reviewed.
 ## Dependencies
 
 [[lawler_martel_1980_polymatroidal_network_flows/theorem_11_5|Theorem 11.5]].
-
-## Bears on
-
-No Erdős problem: the paper states no relation to a numbered Erdős problem.

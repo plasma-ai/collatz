@@ -50,11 +50,3 @@ Cauchy--Schwarz gives $|A|^{2\ell}\le|A^\ell|$ times that number.
 [[bourgain_chang_2009_sum_product_theorems_algebraic_number_fields/proposition_13|Proposition 13]].
 Read depth: claims checked; the statement was read clause by clause on p. 23
 and p. 4.
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]: a
-  lower bound for product sets alone, for algebraic integers of bounded
-  degree and height at most $M$, with a loss governed by $M$ rather than by
-  $|A|$. It involves no sums, and the paper draws no consequence for the
-  problem from it.

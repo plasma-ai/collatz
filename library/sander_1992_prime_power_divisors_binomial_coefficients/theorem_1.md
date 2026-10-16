@@ -56,10 +56,10 @@ was read clause by clause on the print and the proof for its structure only.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0175/_index|Problem 175]]: with
-  $a=2$, $m=2n$ and $k=n$ the theorem gives, for every sufficiently
-  large $n$, a prime $p>\tfrac12(2n)^{1/3}$ with $p^2\mid\binom{2n}{n}$,
-  so $\binom{2n}{n}$ is not squarefree for all large $n$. This recovers
-  the case of large $n$, which the paper records (p. 1) as settled by
-  Sárközy in 1985, with no explicit threshold; it does not cover every
-  $n\ge5$.
+The
+[[sander_1992_prime_power_divisors_binomial_coefficients/_index|source card]]
+relates the method of
+[[sander_1992_prime_power_divisors_binomial_coefficients/theorem_3|Theorem 3]],
+which this proof uses, to
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]];
+the statement here is not tied to it.

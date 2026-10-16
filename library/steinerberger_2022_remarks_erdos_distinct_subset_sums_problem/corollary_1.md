@@ -54,6 +54,7 @@ are those of the arXiv v2 print; the edition read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0001/_index|Problem 1]]: an
-  exact Fourier test for the distinct-subset-sums hypothesis of the
-  problem's statement; it gives no bound on the largest element by itself.
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/sunit_alignment_bridge/_index|L527's S-unit alignment bridge]]:
+  a possible certificate that a list of positive integers has distinct subset
+  sums, not a consumed result, as the
+  [[steinerberger_2022_remarks_erdos_distinct_subset_sums_problem/_index|source card]] says.

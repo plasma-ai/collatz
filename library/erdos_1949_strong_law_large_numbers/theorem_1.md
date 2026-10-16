@@ -84,14 +84,7 @@ Soc. 67 (1949), 51--56; the edition read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/discrepancy/E0995/_index|Problem 995]]: Theorem 1 shows
-  that the sums $\sum_{k\le N}f(n_kx)$ need not be $o(N)$ almost everywhere
-  for a lacunary sequence and a mean-zero $f$ with $\int_0^1f^2=1$. It does
-  not address the problem's example question about $o(N\sqrt{\log\log N})$;
-  the sharper growth statements are the
-  [[erdos_1949_strong_law_large_numbers/remark_p52|remarks (6) and (7)]].
-- [[../wiki/problems/analysis/E0996/_index|Problem 996]]: (5) states, without
-  proof, that some $f$ and $n_k$ satisfy (3) and have mean-square Fourier
-  tail below $(\log\log\log n)^{-\epsilon}$, with $\epsilon$ unquantified;
-  the paper notes a gap between (4) and (5) and does not claim an answer to
-  the problem's question.
+- [[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]:
+  context only; the
+  [[erdos_1949_strong_law_large_numbers/_index|source card]] states the tie
+  and its limits.

@@ -56,10 +56,3 @@ Pratt trees, Geom. Funct. Anal. 20 (2010), no. 5, 1231--1258,
 doi:10.1007/s00039-010-0089-0, arXiv:0904.0473; page numbers are those of the
 arXiv version 4 named on the
 [[ford_2010_prime_chains_pratt_trees/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0695/_index|Problem 695]]: context
-  only. Theorem 1 counts all prime chains from a given starting prime; it
-  says nothing about the growth of a single infinite chain and answers
-  neither of the problem's questions.

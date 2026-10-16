@@ -68,7 +68,8 @@ read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]: the
-  lemma is the step that gives the lower bound $n^{1+c_1}$ of Theorem 1,
-  the paper's partial result towards the problem's bound; on its own it
-  concerns sets inside one interval $(m,2m]$ and pairs $i<j$.
+- [[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain–Glibichuk–Konyagin (2006)]]:
+  sum-product context for its exponential sums over small multiplicative
+  subgroups, as the
+  [[erdos_1983_sums_products_integers/_index|source card]]
+  states; not consumed.

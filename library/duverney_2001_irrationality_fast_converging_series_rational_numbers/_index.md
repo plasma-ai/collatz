@@ -1,12 +1,20 @@
 ---
 name: duverney_2001_irrationality_fast_converging_series_rational_numbers
-desc: Irrationality of fast converging series of rational numbers.
+title: "Duverney (2001): Irrationality of fast converging series of rational numbers"
+desc: |
+  Irrationality criteria and measures, by a weak form of Mahler's method in
+  the Loxton-van der Poorten form, for series of rationals a_n/(b_n u_n)
+  with u_(n+1) of the order of u_n^2; archimedean context for the g1 tower's
+  Mahler line, which proves the L601 tape seed irrational at the 2-adic
+  place (L696, L697, L699).
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T17:21:06Z
 ---
 
-# duverney_2001_irrationality_fast_converging_series_rational_numbers
+# Duverney (2001): Irrationality of fast converging series of rational numbers
 
 [[_index|..]]
 
@@ -93,13 +101,28 @@ statements were read clause by clause in the printed article and their
 proofs for structure only. The other corollaries are summarized from their
 printed statements, not checked clause by clause.
 
-## Bears on
-
-- [[../wiki/problems/irrationality/E0243/_index|Problem 243]]:
-  [[duverney_2001_irrationality_fast_converging_series_rational_numbers/corollary_3_2|Corollary 3.2]]
-  with every $a_n=1$ decides the problem for the sequences whose relative
-  errors $u_{n+1}/u_n^2-1$ form a convergent series, and says nothing about
-  sequences whose relative error tends to $0$ without forming one.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result.
+[[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601]] shows
+L527 equivalent to tape infinitude: every parity word with DIV* and H1 has a
+2-adic seed with infinitely many nonzero binary digits, and the g1 tower's
+Mahler line proves this for particular words by showing the seed irrational.
+[[../wiki/theory/g1_tower/L696_doubling_ladder_mahler_class/_index|L696]]
+expresses the seed of the doubled-pair words through the value at
+$q=(2/3)^D$ of a one-variable Mahler function, and
+[[../wiki/theory/g1_tower/L697_degree_one_mahler_pinch/_index|L697]] and
+[[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]
+prove such 2-adic values irrational by approximation pinches. Duverney's
+criteria belong to the same genre at the real place: a weak form of Mahler's
+method gives, under growth conditions, criteria for the rationality of real
+series $\sum a_n/(b_nu_n)$ with $u_{n+1}$ of the order of $u_n^2$, whose
+terms decay doubly exponentially as the terms $q^{s^m}$ of those Mahler
+values do 2-adically, and
+[[duverney_2001_irrationality_fast_converging_series_rational_numbers/theorem_3_2|Theorem 3.2]]
+adds an irrationality measure. The paper works only with real sums, so it
+covers neither the 2-adic value at $q=(2/3)^D$ nor any tape seed, and no
+claim or lead cites it.

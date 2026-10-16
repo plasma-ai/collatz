@@ -1,14 +1,19 @@
 ---
 name: crocker_1971_sum_prime_two_powers_two
+title: "Crocker (1971): On the sum of a prime and of two powers of two"
 desc: |
-  Proves there are infinitely many odd integers that are not the sum of a
-  prime and two powers of two.
+  Proves that infinitely many odd integers are not a prime plus two positive
+  powers of 2, by a covering system on the exponents carried to primes p with
+  2^m ≡ 1 (mod p) and by products of divisors of Fermat numbers. Context for
+  representations by powers of 2 and for covering-congruence exclusions.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T14:17:40Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# crocker_1971_sum_prime_two_powers_two
+# Crocker (1971): On the sum of a prime and of two powers of two
 
 [[_index|..]]
 
@@ -18,8 +23,8 @@ plus two distinct positive powers of 2.
 
 [[crocker_1971_sum_prime_two_powers_two/theorem_i|theorem_i]]: Crocker's covering-congruence construction of infinitely many distinct odd
 integers that are not the sum of a prime and two positive powers of 2, with
-the properties of the constructed integers that the Grechuk variant of
-Problem 10 consumes.
+the properties of the constructed integers that a parity bridge to even
+integers consumes.
 
 ***
 
@@ -46,8 +51,7 @@ w B_0 ... B_{n-1} are not a prime plus two distinct positive powers of two;
 combining Lemma II with the covering system excludes both a prime plus one
 positive power of two and a prime plus two distinct positive powers of two,
 from which Theorem I follows immediately. Crocker also remarks that the
-analogous question for bases other than 2 is easy. This is the negative result
-cited for Problem 9 on representing integers as a prime plus powers of two.
+analogous question for bases other than 2 is easy.
 
 Crocker's construction gives the integers $t$ of Theorem I as
 $t=w\prod_{i<n}B_i$ with $w\equiv1\pmod{16}$, $B_i\mid2^{2^i}+1$, $k=10$ and
@@ -55,15 +59,13 @@ $G_{10}=(2^{2^{10}}+1)/(2^{12}\cdot11131+1)$; in its proof each $t$ is
 congruent to $-1$ modulo $16$, divisible by $B_0B_1=15$ and larger (hence
 composite, a consequence the paper does not state), and, through the
 simultaneous system (2), not a prime plus a positive power of $2$. These
-properties of the construction, not the theorem statement alone, are what the
-parity bridge for Problem 10 consumes: $N=t+1$
-is even and not a prime plus at most three powers of $2$, the Grechuk variant
-of that problem. The two Lean proofs of the variant accepted by the bounty site
-Conjectures.io re-prove the construction with the same $k=10$ and cofactor
-$45592577$ and close the exponent-zero and equal-exponent boundary cases that
-the paper states only for positive exponents; see the
-[[daryxx_2026_erdos_problem_10_grechuk_partial_result/_index|gist card]]
-and Problem 10.
+properties of the construction, not the theorem statement alone, are what a
+parity bridge consumes: $N=t+1$ is even and not a prime plus at most three
+powers of $2$, the Grechuk variant. The two Lean proofs of the variant accepted
+by the bounty site Conjectures.io re-prove the construction with the same
+$k=10$ and cofactor $45592577$ and close the exponent-zero and equal-exponent
+boundary cases that the paper states only for positive exponents; see the
+[[daryxx_2026_erdos_problem_10_grechuk_partial_result/_index|gist card]].
 
 Source: <https://msp.org/pjm/1971/36-1/p09.xhtml>. The copy read for this card
 carries a journal cover page and pp. 103-107; its retrieval date is not
@@ -77,13 +79,6 @@ I (pp. 103-107) were read on the page images; the numerical
 verification of the covering system (1) and the existence of the primes $p_i$
 and the residue $c$ on p. 107 were not re-derived.
 
-**Bears on.** [[../wiki/problems/additive_bases/E0009/_index|#9]]: the theorem
-is erdosproblems.com's negative result for odd integers not a prime plus two
-powers of $2$. [[../wiki/problems/additive_bases/E0010/_index|#10]]: the
-construction is the input to the settled Grechuk variant, infinitely many even
-integers not a prime plus at most three powers of $2$, a partial result that
-leaves the question open.
-
 **Results.**
 [[crocker_1971_sum_prime_two_powers_two/theorem_i|Theorem I]]
 (p. 103);
@@ -93,3 +88,24 @@ that the construction rests on.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context for representations by powers of $2$ and for
+covering-congruence exclusions, not a consumed result: no claim or research
+page studies representations as a prime plus powers of $2$, and none cites the
+paper. The exclusion is a covering-congruence construction. Each prime $p_i$
+of the system (2) has $2^{m_i}\equiv1\pmod{p_i}$ and $t\equiv2^{a_i}$ modulo
+it, so $p_i$ divides $t-2^d$ whenever $d\equiv a_i\pmod{m_i}$: divisibility
+depends only on the exponent's residue, the one-base form of the periodicity
+that [[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]]
+states for $2^a-3^b$ through a lattice of index
+$\operatorname{lcm}(\operatorname{ord}_p2,\operatorname{ord}_p3)$. On the cycle
+front,
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity/_index|L526's closed auxiliary-modulus lead]]
+records that a covering-congruence program reading the closure demand modulo
+an $M$ coprime to the cycle denominator can never exclude a word, so the
+technique does not transfer there as it stands. The
+[[daryxx_2026_erdos_problem_10_grechuk_partial_result/_index|gist card]]
+records the construction carried into a Lean file. No lead is opened and no
+verdict changes.

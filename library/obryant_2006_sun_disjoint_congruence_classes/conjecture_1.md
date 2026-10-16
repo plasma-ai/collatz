@@ -36,8 +36,7 @@ and that $k=3$ follows from the pigeonhole principle (Graham, pp. 1--2).
 [[obryant_2006_sun_disjoint_congruence_classes/theorem_3|Theorem 3]]
 proves only the finite range recorded there.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]]:
-the conjecture concerns the moduli of any family of pairwise disjoint
-congruence classes, including the families with distinct moduli that problem
-counts, but it says nothing about that problem's
-maximum number of classes with distinct moduli at most $N$.
+**Bears on.** Context for
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]];
+the [[obryant_2006_sun_disjoint_congruence_classes/_index|source card]] states
+the tie.

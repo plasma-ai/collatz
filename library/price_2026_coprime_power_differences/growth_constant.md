@@ -1,9 +1,9 @@
 ---
 name: price_2026_coprime_power_differences/growth_constant
-title: Existence of the growth constants in Problem 820
+title: Existence of the growth constants for H(n) and K(n)
 desc: |
-  A positive lower bound and the finite upper bound give the requested
-  common growth constant by a limit superior, without identifying its value.
+  A positive lower bound and the finite upper bound give a common growth
+  constant by a limit superior, without identifying its value.
 created: 2026-09-05T08:49:21Z
 updated: 2026-10-08T14:17:34Z
 ---
@@ -119,20 +119,17 @@ $\limsup x_n\ge d-\epsilon$, and the eventual upper bound would imply
 $\limsup x_n\le d+\epsilon$, for every $\epsilon>0$. Thus $d=\limsup x_n$,
 proving uniqueness.
 
-## Meaning for Problem 820
+## Scope of the deduction
 
-The existential common-coefficient question in
-[[../wiki/problems/integer_sequences/E0820/_index|Problem 820]] asks for one positive
-constant giving these lower and upper quantifiers for $H$. Granting both
-cited bounds, the deduction above gives such a constant, even though its
-value is undetermined; the upper bound rests on an unpublished,
-unreviewed manuscript. The same argument gives a possibly
-different coefficient for the fixed-partner threshold $K$; its eventual
-upper bound with $\log2+\epsilon$ already follows directly from the
-manuscript.
+Granting both cited bounds, the deduction above gives one positive constant
+with these lower and upper quantifiers for $H$, even though its value is
+undetermined; the upper bound rests on an unpublished, unreviewed
+manuscript. The same argument gives a possibly different coefficient for the
+fixed-partner threshold $K$; its eventual upper bound with $\log2+\epsilon$
+already follows directly from the manuscript.
 
 None of these limit-superior statements proves that $H(n)=3$ infinitely
-often. That coprimality subquestion, the values of the constants, and
+often. That coprimality question, the values of the constants, and
 whether the two optimal constants coincide remain distinct questions.
 This implication is an ordinary mathematical deduction, not a local Lean
 verification or a claim of publication or community acceptance.

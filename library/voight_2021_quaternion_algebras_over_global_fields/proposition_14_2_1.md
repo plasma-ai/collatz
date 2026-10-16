@@ -65,13 +65,9 @@ computation of the odd and even Hilbert symbols (the book's 12.4.12 and
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0940/_index|Problem 940]]: the
-  research note
-  [[../wiki/research/erdos_940/quartic_complement|on the quartic complement]]
-  cites this proposition with
-  [[voight_2021_quaternion_algebras_over_global_fields/corollary_14_2_3|Corollary 14.2.3]]
-  for its $r=4$ step: a positive definite rational quaternary quadratic form of
-  square determinant is similar to the norm form of a quaternion algebra
-  ramified at $\infty$, so by reciprocity it is anisotropic at some finite
-  place. The proposition supplies only the reciprocity law; the local
-  calculations and the density argument are the note's own.
+A possible framing of the Jacobi-symbol steps of
+[[../wiki/theory/g0_cycles/L74_forced_prime_classes/_index|L74]] and the
+Legendre case table of
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]](vi), as
+the [[voight_2021_quaternion_algebras_over_global_fields/_index|source card]]
+records.

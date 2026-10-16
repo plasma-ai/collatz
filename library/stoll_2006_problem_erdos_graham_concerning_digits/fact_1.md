@@ -4,9 +4,8 @@ title: "Fact 1 (p. 89): the Graham-Pollak identity, u_{2n+1} - 2u_{2n-1} is the 
 desc: |
   The Graham-Pollak identity as Stoll restates it in 2006: for the sequence
   u_1 = 1, u_{n+1} = floor(sqrt 2 (u_n + 1/2)), the difference u_{2n+1} -
-  2u_{2n-1} is the n-th binary digit of sqrt 2; the statement of Problem 482's
-  first paragraph, held here in Stoll's restatement beside the 1970 note's
-  original.
+  2u_{2n-1} is the n-th binary digit of sqrt 2; held here in Stoll's
+  restatement beside the 1970 note's original.
 created: 2026-09-18T15:55:00Z
 updated: 2026-10-07T20:53:40Z
 ---
@@ -76,9 +75,3 @@ $w=\sqrt2$ the binary digits are obtained whenever $1/3\le\varepsilon<2/3$.
 ## Dependencies
 
 None beyond the definition of the sequence.
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E0482/_index|Problem 482]]: the identity stated in the
-  problem's first paragraph, attributed by erdosproblems.com to Graham and
-  Pollak [GrPo70]; held here through Stoll's restatement.

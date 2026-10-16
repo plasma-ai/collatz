@@ -1,18 +1,20 @@
 ---
 name: erdos_1960_evolution_random_graphs
+title: "Erdős and Rényi (1960): On the evolution of random graphs"
 desc: |
-  Erdős and Rényi's 1960 study of the uniform random graph with n labeled
-  vertices and N edges as N grows: thresholds for subgraphs, the sizes of the
-  greatest tree and the greatest component with the double jump at N about
-  n/2, the giant component of size G(c)n for c above 1/2, and the open
-  problems of its last section, among them the order of magnitude of N(n)
-  for a Hamilton-line.
+  The uniform random graph with n labeled vertices and N edges as N grows:
+  subgraph thresholds, tree components and their Poisson laws, the double
+  jump of the largest component at N about n/2 and the giant component of
+  size G(c)n for c > 1/2. Probabilistic background for the branching and
+  random-tree models of the inverse 3x+1 tree.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T01:29:58Z
 ---
 
-# erdos_1960_evolution_random_graphs
+# Erdős and Rényi (1960): On the evolution of random graphs
 
 [[_index|..]]
 
@@ -25,11 +27,11 @@ V. A/1--2"); dedicated to P. Turán on his 50th birthday; received 28
 December 1959, with a remark added on 16 May 1960 (p. 60). The Rényi
 Institute's Erdős archive lists it as item 1960-10, "Magyar Tud. Akad. Mat.
 Kutató Int. Közl. 5 (1960), 17--61", MR 23 #A2338, Zentralblatt 103,163.
-Cited as [ErRe60] on the problem pages. Korshunov's 1976 announcement cites
-it as its reference 2 (Publ. Math. Inst. Hungar. Acad. Sci. 5 (1960), no.
-1--2, 17). **A second paper shares this title:** the archive's item 1961-15,
-Erdős and Rényi, On the evolution of random graphs, Bull. Inst. Internat.
-Statist. 38 (1961), no. 4, 343--347, a five-page paper, not held.
+Korshunov's 1976 announcement cites it as its reference 2 (Publ. Math. Inst.
+Hungar. Acad. Sci. 5 (1960), no. 1--2, 17). **A second paper shares this
+title:** the archive's item 1961-15, Erdős and Rényi, On the evolution of
+random graphs, Bull. Inst. Internat. Statist. 38 (1961), no. 4, 343--347, a
+five-page paper, not held.
 
 The copy read for this card is the Rényi
 archive's scan: 45 pages, printed pp. 17--61 = PDF pp. 1--45 (printed p. $n$
@@ -218,35 +220,35 @@ is independently reviewed.
 
 ## Compiled scope
 
-The paper is compiled at statement depth for the results the two citing
-problems consume: the Hamilton-line question of p. 60 and the
-component-size theorems of §§ 7 and 9 with the summary of p. 52, all read
-on the page images and quoted above. The rest of the paper is mapped from
-its text layer. No result page is paged here; the proofs were read for
-structure only, and nothing is independently reviewed.
-
-**Bears on.** [[../wiki/problems/extremal_graph_theory/E0746/_index|#746]]: p. 60 poses,
-first among the "other open problems" of § 10, the question "for what order
-of magnitude of $N(n)$ has $\Gamma_{n,N(n)}$ with probability tending to 1
-a Hamilton-line (i.e. a path which passes through all vertices)"; this is
-the printed origin that Korshunov's 1976 announcement, the reference list
-of Erdős's 1982 paper and Frieze's 2021 bibliography cite for the
-Erdős--Rényi question. The printed question asks for the order of
-magnitude of $N(n)$ and for a Hamilton path, states no conjectured
-threshold, and the paper proves nothing about it; the
-$(\tfrac12+\varepsilon)n\log n$ form with a Hamiltonian cycle is Erdős's
-later wording. The same sentence poses the factor-of-degree-one question
-that the 1966 paper
-[[extremal_graph_theory/erdos_1966_existence_factor_degree_one_connected_random/theorem_1|Erdős--Rényi 1966, Theorem 1]]
-answers. [[../wiki/problems/extremal_graph_theory/E0745/_index|#745]]: Theorem 7a
-(pp. 47--48), Theorem 7c (p. 49), the summary of p. 52 and Theorem 9b
-(p. 56) are the "singularity at $k=\tfrac n2$" of the largest component's
-size that Erdős's 1981 paper recalls: order $\log n$ for $N\sim cn$,
-$c<\tfrac12$; order $n^{2/3}$ for the greatest tree at $N\sim\tfrac n2$,
-stated for the largest component in the summary; size $G(c)n$ for
-$c>\tfrac12$. The paper says nothing about the second largest component,
-the object of the problem's question, and works with $N\sim cn$, not with
-the window $\tfrac n2+O(n^{2/3})$ of the later critical theory.
+The paper is compiled at statement depth for the Hamilton-line question of
+p. 60 and the component-size theorems of §§ 7 and 9 with the summary of
+p. 52, all read on the page images and quoted above. The rest of the paper
+is mapped from its text layer. No result page is paged here; the proofs were
+read for structure only, and nothing is independently reviewed.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, as probabilistic background. The
+[[collatz_stochastic_models|stochastic-models shelf]] gathers the probabilistic
+models of $3x+1$ orbits;
+[[applegate_lagarias_1995_tree_distribution/_index|Applegate–Lagarias (1995)]]
+compare the leaf counts of the pruned backward trees of the shortcut map with
+stochastic branching models, and
+[[lyons_peres_2016_probability_trees_networks/_index|Lyons–Peres]] give the
+language of branching number, cutsets and flows on trees. This paper is the
+classical random-graph account of tree statistics and a size threshold: the
+number of tree components of each order (about
+$\frac n{2c}\frac{k^{k-2}}{k!}(2ce^{-2c})^k$ of order $k$ for $c>\tfrac12$,
+p. 57), Poisson limit laws for the number of large trees (Theorem 7b), and the
+jump of the largest component from order $\log n$ through $n^{2/3}$ to $G(c)n$
+as $N/n$ passes $\tfrac12$ (the summary of p. 52, with Theorems 7a and 9b; at
+$N\sim\tfrac n2$ Theorem 7c proves the order $n^{2/3}$ for the greatest tree
+only). Its object is a uniform random graph on labeled vertices, not a
+branching process and not the arithmetic tree of $3x+1$ preimages, and
+nothing in it transfers to the inverse tree without a comparison argument;
+the Applegate–Lagarias card's caution that a branching-model theorem is not a
+statement about each actual inverse tree applies here with more force. No
+claim or lead of the corpus consumes it.

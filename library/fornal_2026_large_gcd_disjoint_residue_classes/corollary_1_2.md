@@ -72,15 +72,16 @@ $$
 The simultaneous every-positive-error form follows from the same
 bound for $g$; no separately selected pair is needed.
 
-**Application to Problem 202.** Ho's
+**Application to largest families.** Let $f(x)$ be the largest number of
+distinct moduli in $[1,x]$ that carry pairwise disjoint residue classes.
+Ho's
 [[ho_2026_non_intersecting_arithmetic_progressions_spread_cores/theorem_1_1|sharp counting theorem]]
 gives $f(x)=xL(x)^{-1+o(1)}$. Therefore every family with maximum
-cardinality $f(x)$ satisfies this corollary. For integer cutoffs, Ho's
-finite maximum is exactly the one recorded in
-[[../wiki/problems/covering_systems/E0202/_index|Problem 202]]; passing to $\lfloor x\rfloor$
-does not change the logarithmic asymptotic. A large family cannot
-contain modulus 1, whose sole residue class meets every other class.
-Thus the conventions allowing modulus 1 or starting at 2 agree here.
+cardinality $f(x)$ satisfies this corollary. For integer cutoffs, passing
+to $\lfloor x\rfloor$ does not change the logarithmic asymptotic. A large
+family cannot contain modulus 1, whose sole residue class meets every
+other class. Thus the conventions allowing modulus 1 or starting at 2
+agree here.
 
 This is a structural conclusion about a pair inside any family at the
 stated counting scale. It neither gives a ratio asymptotic for $f(x)$
@@ -91,4 +92,6 @@ cardinality-to-gcd deduction proved above.
 **Dependencies.** [[fornal_2026_large_gcd_disjoint_residue_classes/theorem_1_1|Theorem 1.1]]; Ho's theorem only for
 the last maximum-cardinality application.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]].
+**Bears on.** [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+context only, on disjoint residue-class families; the source card states
+the tie.

@@ -62,7 +62,3 @@ satisfiability is decided by a maximum matching (Lemma 1.7.4, p. 32).
 [[kullmann_2011_constraint_satisfaction_clausal_form/theorem_1_8_4|Theorem 1.8.4]].
 Read depth: claims checked; the statement and the definitions it uses were
 read clause by clause on pp. 30--35.
-
-## Bears on
-
-No Erdős problem page cites this result.

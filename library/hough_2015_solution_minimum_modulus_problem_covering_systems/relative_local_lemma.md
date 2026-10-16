@@ -83,4 +83,6 @@ needed when a modulus has no coprime companion events. Appendix B's
 last product has suppressed $j_\ell$ subscripts; the proof above keeps
 the actual indexed events. No external local-lemma theorem is assumed.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].
+**Bears on.**
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's non-lift congruence-cover route]],
+as context and a possible technique only, as the source card states.

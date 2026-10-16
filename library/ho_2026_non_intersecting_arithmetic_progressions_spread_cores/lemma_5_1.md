@@ -104,5 +104,3 @@ majorant above uses this valid form and completes the source's
 asymptotic without exchanging uncontrolled errors with an infinite
 sum. This is a compilation-supplied clarification, not an author
 erratum.
-
-**Bears on.** [[../wiki/problems/covering_systems/E1190/_index|Problem 1190]].

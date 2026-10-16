@@ -112,14 +112,8 @@ doi:10.1016/0097-3165(83)90016-x; the edition read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: no direct
-  bearing. The paper says nothing about subset sums or dissociated sets; the
-  corpus's research on the problem lists this theorem as a possible tool for
-  putting colorings of parameter-word encodings into canonical form. Its
-  route
-  [[../wiki/research/erdos_774/routes/parameter_word_limits|parameter_word_limits]]
-  records that, for fixed-alphabet coordinatewise encodings into
-  conductor-disjoint odd-root groups, some finite coloring makes every
-  monochromatic parameter-subspace image rationally independent, so this
-  theorem and Theorem C.3 supply no relation-preserving amplification by
-  themselves. No use of the theorem for the problem has been carried out.
+Through its Erdős--Rado corollary only: the
+[[promel_voigt_1983_canonical_partition_theorems_parameter_sets/_index|source card]]
+places that corollary beside the Ramsey gluing of
+[[../wiki/research/spine_potential/no_divergent_orbit_l529/leads/record_jump_termination/_index|the record-jump termination lead under L529]];
+no page cites the theorem.

@@ -1,9 +1,14 @@
 ---
 name: crootiii_2003_non_intersecting_arithmetic_progressions
-title: On non-intersecting arithmetic progressions
+title: "Croot (2003): On non-intersecting arithmetic progressions"
 desc: |
-  Croot's upper and constructive lower bounds for disjoint progressions,
-  with the published source.
+  Bounds the largest family of pairwise disjoint residue classes with distinct
+  moduli up to x between x exp(-(sqrt 2 + o(1)) T(x)) and
+  x exp(-(1/6 - o(1)) T(x)), T(x) = sqrt(log x log log x), with 1/2 for
+  squarefree moduli; context for the disjoint residue classes that class
+  transpositions interchange (Kourovka 18.47 and 21.74).
+tags: []
+sources: []
 license:
   crootiii_2003_non_intersecting_arithmetic_progressions.pdf: LicenseRef-CC-BY
   crootiii_2003_non_intersecting_arithmetic_progressions_arxiv_v1.pdf: reserved
@@ -12,7 +17,7 @@ created: 2026-09-04T09:41:06Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# On non-intersecting arithmetic progressions
+# Croot (2003): On non-intersecting arithmetic progressions
 
 [[_index|..]]
 
@@ -62,7 +67,7 @@ copyright or license line; the publisher's article page offers the PDF "Free
 download under CC-BY license", naming no version
 (https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/110/3/82874/on-non-intersecting-arithmetic-progressions,
 read 2026-10-02), and its footer "Copyright © 2026 by IMPAN. All rights
-reserved." speaks for erdosproblems.com, not the paper. For the arXiv v1 PDF,
+reserved." speaks for the site, not the paper. For the arXiv v1 PDF,
 the arXiv record carries no license field, so arXiv's assumed license applies
 (arXiv:math/0208236), every other right reserved. The author manuscript PDF
 prints no copyright or license line, and the author's home page that linked it
@@ -95,9 +100,6 @@ x e^{-(1/6-\eta)T(x)}.
 $$
 
 For squarefree moduli the upper coefficient improves to $1/2$.
-These are historical bounds for
-[[../wiki/problems/covering_systems/E0202/_index|Problem 202]], not a claim of the current
-sharp answer.
 
 The
 [[crootiii_2003_non_intersecting_arithmetic_progressions/lower_bound|lower-bound construction]]
@@ -135,16 +137,24 @@ its Canfield–Erdős–Pomerance source.
 No Lean build, later sharp bound, or current-status determination is supplied
 by this source unit.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|#202]]: the
-[[crootiii_2003_non_intersecting_arithmetic_progressions/lower_bound|construction on p. 234]]
-and the
-[[crootiii_2003_non_intersecting_arithmetic_progressions/corollary_to_theorem_1|Corollary to Theorem 1]]
-bound the problem's maximum $f(N)$ below and above on the scale
-$\sqrt{\log N\log\log N}$, with coefficients $\sqrt2$ and $1/6$;
-[[crootiii_2003_non_intersecting_arithmetic_progressions/theorem_1|Theorem 1]]
-gives the upper coefficient $1/2$ only for families whose moduli are all
-squarefree. The paper does not determine the sharp coefficient.
-
 Only the edition under an open license is held; the source's other editions are
 not, since no license on record permits their redistribution, and the card cites
 the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. A class transposition
+$\tau_{r_1(m_1),r_2(m_2)}$ interchanges two disjoint residue classes, and any
+two classes of a family the paper counts are disjoint, so a class
+transposition interchanges any pair of them.
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+asks whether it is decidable that an element of CT(Z) permutes a nontrivial
+partition of Z into residue classes, has only finite cycles, or has none, and
+[[../wiki/problems/class_transposition_groups/kourovka_18_47_three_class_transpositions/_index|Kourovka 18.47]]
+asks whether finite orbits and transitivity are decidable for groups generated
+by three class transpositions. The paper bounds how many pairwise disjoint
+classes with distinct moduli in $[2,x]$ can coexist, between
+$xe^{-(\sqrt2+o(1))T(x)}$ and $xe^{-(1/6-o(1))T(x)}$; it says nothing about
+the permutations that class transpositions generate, their orbits or their
+cycles, and neither problem asks for such a count. No claim or lead cites the
+source.

@@ -1,15 +1,20 @@
 ---
 name: chen_2023_conjecture_erdos_p_2_k
+title: "Chen (2023): A conjecture of Erdős on p+2^k"
 desc: |
   Refutes an Erdos conjecture by showing the odd integers not of the form a
   prime plus a power of two are not finitely many progressions plus a
-  zero-density set.
+  zero-density set; its progressions come from coverings of the exponent by
+  classes modulo the orders of 2. Context for the order-of-2 arithmetic of
+  L73's divisor lattice and for L526's auxiliary-modulus fence.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T17:25:16Z
 ---
 
-# chen_2023_conjecture_erdos_p_2_k
+# Chen (2023): A conjecture of Erdős on p+2^k
 
 [[_index|..]]
 
@@ -58,51 +63,36 @@ reserved. The copy read for this card is arXiv:2312.04120v3 (18 February 2024).
 Chen studies the set U of positive odd integers that cannot be written as the
 sum of a prime and a power of two, p + 2^k with k a positive integer. Erdos
 conjectured (Conjecture A, p. 2) that U is the union of one infinite arithmetic
-progression of odd integers and a set of asymptotic density zero; the paper
-identifies this as Problem 16 of Bloom's list. Theorem 1.1 (p. 2) refutes it in
-a stronger form: for every set S of asymptotic density zero, the union of U
-and S is not a union of finitely many infinite arithmetic progressions and a
-set of density zero; Corollary 1.2 is the case S empty. Section 3 gives a
-second proof that Conjecture A is false (Theorem 3.1, p. 13) from two explicit
-progressions modulo 11184810 contained in U (Lemmas 3.3 and 3.4). Theorem 1.3
-(p. 2) shows that among infinite progressions mh+a that lie in U up to a set
-of density zero, the least modulus is m = 11184810 and the least number of
-distinct prime factors of m is 7, attained only at that modulus; Corollary 1.4
-gives the same for progressions contained in U. Theorem 1.5 (p. 3) lists the
-48 residues a for which 11184810h+a is a longest quasi-non-representable
-progression (a > 0, in U up to a set of density zero, and a proper subset of
-no other such progression), and Corollary 1.6 shows that the progression
-11184810h+b, h >= 0, is contained in U exactly when b >= 0 and b is congruent
-to a residue on that list; Section 4 uses Theorems 1.3 and 1.5 for a third
-disproof of Conjecture A (p. 25). Theorem 1.9 (p. 4) characterizes the
-elements a of U that lie in some infinite progression contained in U: those
-for which some integer m > 1 has gcd(a - 2^k, m) > 1 for every positive
-integer k. Theorem 1.15 (p. 6) shows that these progressions may be taken
-with common difference a power of 2 times a squarefree odd integer, and with
-squarefree common difference if there are infinitely many Mersenne primes.
-The introduction also poses Problems 1.7, 1.8 and 1.11-1.13 and Conjecture
-1.14: the set of positive integers a for which no integer m > 1 satisfies
-gcd(a - 2^k, m) > 1 for every positive integer k has positive lower asymptotic
-density.
+progression of odd integers and a set of asymptotic density zero. Theorem 1.1
+(p. 2) refutes it in a stronger form: for every set S of asymptotic density
+zero, the union of U and S is not a union of finitely many infinite arithmetic
+progressions and a set of density zero; Corollary 1.2 is the case S empty.
+Section 3 gives a second proof that Conjecture A is false (Theorem 3.1, p. 13)
+from two explicit progressions modulo 11184810 contained in U (Lemmas 3.3 and
+3.4). Theorem 1.3 (p. 2) shows that among infinite progressions mh+a that lie in
+U up to a set of density zero, the least modulus is m = 11184810 and the least
+number of distinct prime factors of m is 7, attained only at that modulus;
+Corollary 1.4 gives the same for progressions contained in U. Theorem 1.5 (p. 3)
+lists the 48 residues a for which 11184810h+a is a longest
+quasi-non-representable progression (a > 0, in U up to a set of density zero,
+and a proper subset of no other such progression), and Corollary 1.6 shows that
+the progression 11184810h+b, h >= 0, is contained in U exactly when b >= 0 and b
+is congruent to a residue on that list; Section 4 uses Theorems 1.3 and 1.5 for
+a third disproof of Conjecture A (p. 25). Theorem 1.9 (p. 4) characterizes the
+elements a of U that lie in some infinite progression contained in U: those for
+which some integer m > 1 has gcd(a - 2^k, m) > 1 for every positive integer k.
+Theorem 1.15 (p. 6) shows that these progressions may be taken with common
+difference a power of 2 times a squarefree odd integer, and with squarefree
+common difference if there are infinitely many Mersenne primes. The introduction
+also poses Problems 1.7, 1.8 and 1.11-1.13 and Conjecture 1.14: the set of
+positive integers a for which no integer m > 1 satisfies gcd(a - 2^k, m) > 1 for
+every positive integer k has positive lower asymptotic density.
 
 Read status: claims checked for the results linked below, statements read
 clause by clause on the printed pages of arXiv v3; no proof is checked step
 by step.
 
 Source: <https://arxiv.org/abs/2312.04120v3>.
-
-**Bears on.**
-
-- [[../wiki/problems/additive_bases/E0016/_index|#16]]: Corollary 1.2 and
-  Theorem 3.1 answer the problem's question no, with k >= 1 as the paper fixes
-  it; Theorem 1.1 rules out finitely many progressions plus a density-zero
-  set, even after adding any density-zero set.
-- [[../wiki/problems/primes/E0236/_index|#236]]: context only. The paper
-  concerns the integers with no representation n = p + 2^k and proves nothing
-  about the size of the number f(n) of representations that the problem asks
-  about; it uses, as a cited tool, the bound sum_{n <= x} r(n)^2 << x for the
-  number r(n) of representations with k >= 1 (its (2.11), p. 9), which differs
-  from the problem's f(n), counted with k >= 0, by at most 1.
 
 **Results.**
 
@@ -123,3 +113,26 @@ Source: <https://arxiv.org/abs/2312.04120v3>.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The progressions the paper finds
+inside the non-representable odd integers come from covering congruences on
+the exponent: for an odd prime $p$, whether $p$ divides $a-2^k$ depends only on
+$k$ modulo the order of $2$ modulo $p$, and
+[[chen_2023_conjecture_erdos_p_2_k/theorem_1_9|Theorem 1.9]] puts $a$ in such a
+progression exactly when some $m>1$ has $\gcd(a-2^k,m)>1$ for every $k\ge1$;
+the proof of
+[[chen_2023_conjecture_erdos_p_2_k/theorem_1_3|Theorem 1.3]] finds the least
+modulus $11184810$ through coverings of the integers by classes modulo these
+orders. The same order arithmetic governs the cycle denominators:
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]] in
+[[../wiki/theory/g0_cycles/_index|the cycle area G0]] describes the pairs
+$(a,b)$ with $p\mid2^a-3^b$ as a lattice of index
+$\operatorname{lcm}(\operatorname{ord}_p2,\operatorname{ord}_p3)$, and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity/_index|L526's auxiliary-modulus vacuity fence]]
+records that a covering-congruence program at a modulus coprime to the cycle
+denominator sees no constraint. The covering mechanism is the one of
+[[chen_2000_integers_form_k2n_1/_index|Chen (2000)]] on $k2^n+1$. The paper
+treats the sums $p+2^k$ only and says nothing about powers of $3$, cycle
+denominators or Collatz orbits.

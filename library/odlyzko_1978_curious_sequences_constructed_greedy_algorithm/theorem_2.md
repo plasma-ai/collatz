@@ -61,11 +61,3 @@ independently reviewed.
 ## Proof pointer
 
 None in the memorandum.
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0271/_index|Problem 271]]: for
-  $n=2\cdot3^m$ the theorem is meant to determine $A(n)$ explicitly. As
-  printed it is false for every $m\ge1$, and for $n=2$ it is stated without
-  proof. The amended form above is supported here only by computation for
-  $m\le4$ and $t\le20{,}000$.

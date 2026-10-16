@@ -1,9 +1,14 @@
 ---
 name: mcnew_2026_densities_covering_numbers_abundant_numbers
-title: On the densities of covering numbers and abundant numbers
+title: "McNew–Setty (2026): On the densities of covering numbers and abundant numbers"
 desc: |
-  McNew and Setty's covering-number theory and density-existence proof, with
-  explicit counterexamples to two unrestricted bounds in arXiv v2.
+  McNew and Setty study the covering numbers, the n whose divisors greater
+  than one carry a covering by classes with distinct moduli: each is abundant,
+  they have a natural density, and almost-coverings are built; two
+  unrestricted v2 bounds fail. Context for the covers of Z/P_k by classes
+  modulo a divisor of P_k in L568's nonlift_congruence_cover route.
+tags: []
+sources: []
 license:
   mcnew_2026_densities_covering_numbers_abundant_numbers.pdf: reserved
   mcnew_2026_densities_covering_numbers_abundant_numbers_author_20260905.pdf: reserved
@@ -11,7 +16,7 @@ created: 2026-09-05T07:47:17Z
 updated: 2026-10-08T16:29:53Z
 ---
 
-# On the densities of covering numbers and abundant numbers
+# McNew–Setty (2026): On the densities of covering numbers and abundant numbers
 
 [[_index|..]]
 
@@ -162,11 +167,26 @@ checked: their statements were read against the printed v2 pages, and the
 computations of §§5–7 behind Theorems 2.1 and 2.2 were not reproduced. Lemma
 4.10 and Theorem 4.11 carry counterexamples instead of proofs.
 
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: the odd-covering question is
-  equivalent to the existence of an odd covering number. The paper states the
-  conjecture as open; its density results do not settle that question.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.**
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's nonlift_congruence_cover route]]
+builds the cover layer of a selection functional for the conditional
+inventory of
+[[../wiki/theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]
+by covering Z/P_k, P_k the rung's period, with residue classes modulo a
+certified divisor m of P_k, and it poses the rung-uniform cover theorem as
+open. The paper works in that setting: a covering number n is one whose
+divisors greater than one carry a covering by classes with distinct moduli,
+which is a cover of Z/n, and r(n) is the largest number of residues mod n
+such classes cover. It could supply facts about covers of Z/P_k that use one
+class to each of several distinct divisors of P_k: by Corollary 4.2 such a
+cover exists only if P_k is abundant, and Theorem 4.6 and Corollary 4.8 build
+almost-coverings and coverings. The route's own design uses classes to one
+modulus m and needs none of this; the density theorems say nothing about a
+particular P_k, and Lemma 4.10 and Theorem 4.11 fail as stated in v2 (above).
+The source is context and a possible technique, not a consumed result; no
+claim cites it and no lead is opened.

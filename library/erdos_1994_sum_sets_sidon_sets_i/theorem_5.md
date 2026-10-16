@@ -59,8 +59,5 @@ The argument behind (11.1) in Halberstam and Roth, *Sequences*, pp. 89--90.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0158/_index|Problem 158]]: the bound
-  (11.1) recalled here answers the problem yes for Sidon sets, and the paper's
-  [[erdos_1994_sum_sets_sidon_sets_i/problem_9|Problem 9]]
-  asks whether it extends to sets with at most two representations. Theorem 5
-  itself is about finite Sidon sets and decides no case of the problem.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/spacing_shelf_exhaustion/_index|The L526 corner-window spacing survey]]:
+  context, not a consumed result, as the source card says.

@@ -94,15 +94,3 @@ which the paper applies to choosing random probable primes.
 
 - [[pomerance_1989_two_methods_elementary_analytic_number_theory/theorem_4_1|Theorem 4.1]]:
   its argument proves Lemma 5.2.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E1057/_index|Problem 1057]]: the
-  problem asks whether $C(x)=x^{1-o(1)}$, which is a question about how
-  large $C(x)$ is from below. Theorem 5.1 is an upper bound; it shows
-  $C(x)=o(x)$ and is consistent with $C(x)=x^{1-o(1)}$, since
-  $\log L(x)=o(\log x)$, but proves nothing toward it. The heuristic of
-  pp. 155--156 suggests $C(x)\ge x/L(x)^{1+o(1)}$, which would give
-  $C(x)=x^{1-o(1)}$ (a deduction drawn here); it rests on the unproved
-  conjecture (5.8) and an equidistribution assumption, and the paper
-  proves no lower bound for $C(x)$.

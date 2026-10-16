@@ -75,13 +75,3 @@ exceptional Maass forms with additively structured sequences
 
 [[pascadi_2025_exponents_distribution_primes_smooth_numbers/definition_1_1|Definition 1.1]]; the paper's Propositions 4.4, 4.5 and
 5.2, resting on the large sieve inequalities cited as Propositions 3.4 and 3.5.
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0158/_index|Problem 158]]: indirect only.
-  An exponent of distribution here controls a weighted sum over all moduli up
-  to the level for one fixed residue class (p. 2), while the
-  [[../wiki/research/leads/two_representation_exponent_frontier/_index|exponent-frontier lead]]
-  asks for a third-moment bound on fiber occupancies at fixed moduli as the
-  residues vary; the theorem does not by itself supply that bound, and the
-  paper does not mention the problem.

@@ -1,14 +1,20 @@
 ---
 name: erdos_1947_remarks_polynomials
+title: "Erdős (1947): Some remarks on polynomials"
 desc: |
   Collects results on sums of a polynomial's critical values, on Lagrange
-  interpolation sums, and on leading coefficients of integer polynomials.
+  interpolation sums, on leading coefficients and roots of integer
+  polynomials, and on derivative growth on sets of transfinite diameter 0.
+  Context for the integer-polynomial machinery behind the measures for
+  1, log 2, log 3 that the depth law L328 rests on.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T18:25:18Z
 ---
 
-# erdos_1947_remarks_polynomials
+# Erdős (1947): Some remarks on polynomials
 
 [[_index|..]]
 
@@ -84,27 +90,12 @@ enters only in Schur's remark that the case a_0 = 1 is immediate. Theorems 5 and
 6 answer in the negative two open questions on the growth of derivatives at a
 point of a closed set on which the polynomials are bounded, and Theorem 7 bounds
 a real polynomial bounded by 1 on [-1,1] by the Chebyshev polynomial at points
-z_0 with |z_0| >= 1. The two questions of Problem 1130 are the two conjectures
-of the remark after Theorem 2: that the least over the intervals of the maximum
-of sum_k |l_k(x)| is O(log n), and that the nodes with all interval maxima
-equal maximize it; Theorem 2 proves the bound n^{1/2}.
+z_0 with |z_0| >= 1.
 
 Source: <https://users.renyi.hu/~p_erdos/1947-08.pdf>.
 
 Read status: **claims checked** for the statements on the result pages, read
 clause by clause on the print; the proofs were read but not checked step by step.
-
-**Bears on.**
-
-- [[../wiki/problems/polynomials/E1130/_index|#1130]]: the source of the
-  question. The remark after Theorem 2 (p. 1172) conjectures the bound c log n
-  and the equal-sums maximizer; Theorem 2 (p. 1171) proves only the bound
-  n^{1/2}. The paper does not settle the problem.
-- [[../wiki/problems/polynomials/E1129/_index|#1129]]: background. The paper
-  states (p. 1171) that the problem of the nodes minimizing the maximum of
-  sum_k |l_k(x)| over [-1,1] is unsolved and records the conjecture that the
-  nodes with all n+1 interval maxima (4) equal are the minimizers. It does not
-  settle the problem.
 
 Result pages:
 [[erdos_1947_remarks_polynomials/theorem_1|Theorem 1]] (p. 1169),
@@ -117,3 +108,34 @@ Result pages:
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: context for the integer-polynomial machinery behind
+the corpus's effective irrationality measure for log2 3, not a consumed
+result.
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]], the
+anchored depth law of the
+[[../wiki/theory/g1_tower/_index|2-adic tower area]], consumes the
+Proposition of [[rhin_1987_pade_effective_measures/_index|Rhin (1987)]], a
+linear independence measure for 1, log 2, log 3; its
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|source ledger]]
+cross-checks it against
+[[wu_2000_linear_independence_thesis/_index|Wu's thesis (2000)]], whose title
+pairs such measures with the integer transfinite diameter, and takes its
+sharpening bench from
+[[wu_2003_linear_independence_logs/_index|Wu (2003)]], whose measures come
+via integer polynomials of small norm on intervals. Theorems 3 to 5 here are
+classical results of that area:
+[[erdos_1947_remarks_polynomials/theorem_3|Theorem 3]], the Schur–Erdős lower
+bound $2^{n/2}$ on the leading coefficient of an integer polynomial with roots
+in $[-1,1]$ (tacit in the print) and nonzero at $-1$, $0$, $1$;
+[[erdos_1947_remarks_polynomials/theorem_4|Theorem 4]], the vanishing mean of
+the roots of integer polynomials with a fixed leading coefficient whose roots
+are distinct on the unit circle or all inside it; and
+[[erdos_1947_remarks_polynomials/theorem_5|Theorem 5]], a closed countable set
+of transfinite diameter 0 on which polynomials of degree $n$ bounded by 1 have
+derivative less than $c^n$ at the set's point 0. They are background to that
+machinery and a possible source of technique. The paper proves no measure for
+linear forms in logarithms and computes no integer transfinite diameter; L328
+consumes Rhin's printed Proposition, not this paper, and no claim cites it.

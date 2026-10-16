@@ -87,11 +87,6 @@ moving short interval, with insertion time as a second coordinate, and
 applying the $L^1$ form of Halász's planar discrepancy theorem (Theorem
 7.1, p. 13) forces an error of order $\sqrt{\log L}$ for $L$ of polynomial
 size in $r$ (Lemma 7.2), which contradicts a small $c$ for large $r$.
-Both proofs are written out step by step, with the two imported
-theorems stated and labeled as unchecked, on
-[[../wiki/research/erdos_1221/ko26b_theorem_1_1_reconstruction|the reconstruction page]]
-and its lemma pages (author-recorded, unreviewed; the standing above is
-unchanged).
 
 ## Dependencies
 
@@ -106,25 +101,22 @@ input was checked here.
 ## Hypotheses and fidelity
 
 - The infimum and supremum run over sequences of *distinct* points.
-  Neither the erdosproblems.com wording of Problem 1221 nor Section 1 of the
-  1949 note (numbers mod $1$; $n$ intervals of total length $1$) excludes
-  coincident points. Whether the constants $\Lambda_r$, $\lambda_r$,
-  $\mu_r$ over all sequences equal those over distinct sequences is not
-  settled in the sources read; the theorem's scope is the distinct-point
-  family.
+  Section 1 of the 1949 note (numbers mod $1$; $n$ intervals of total
+  length $1$) does not exclude coincident points. Whether the constants
+  $\Lambda_r$, $\lambda_r$, $\mu_r$ over all sequences equal those over
+  distinct sequences is not settled in the sources read; the theorem's scope
+  is the distinct-point family.
 - The theorem proves the mean-normalized reading of the 1949 conjecture,
-  $\Lambda_r-r\to\infty$ and $r-\lambda_r\to\infty$, not erdosproblems.com's
+  $\Lambda_r-r\to\infty$ and $r-\lambda_r\to\infty$, not the note's
   literal first two expressions $r(\Lambda_r-1)$ and $r(1-\lambda_r)$,
   which are defective (see the
   [[debruijn_erdos_1949_sequences_points_circle/conjecture_p17|conjecture page]]).
-  Its third part is erdosproblems.com's third part restricted to distinct
+  Its third part is the note's third part restricted to distinct
   sequences.
-- erdosproblems.com's $M_r(a)$ and $m_r(a)$, the maximum and minimum "distance
-  between $r$-consecutive points" measured around the circle, are the
-  $r$-spans here (the forward arc through the $r-1$ intervening points).
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E1221/_index|Problem 1221]]: the claimed resolution
-  registered on erdosproblems.com as a full proof claim (2026-09-08); the
-  problem page keeps status open and records this theorem as a claim.
+- [[../wiki/research/g2_divergence/z/_index|The z family]]: uniform-distribution
+  context for its rotation and three-gap material, as the
+  [[korsky_2026_resolution_debruijn_erdos_consecutive_gap_problem/_index|source digest]]
+  states; not consumed.

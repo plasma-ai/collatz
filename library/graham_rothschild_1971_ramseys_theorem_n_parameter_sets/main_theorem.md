@@ -103,13 +103,9 @@ followed. Nothing here is independently reviewed.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: the
-  problem's research notes consider the theorem as a possible amplification
-  step, forcing a monochromatic copy of a finite relation gadget once it is
-  encoded by parameter words. The theorem gives only monochromatic
-  substructures; it gives no lower bound on the largest relation-free subset
-  of a host set, which is the density side the problem needs, and it neither
-  proves nor refutes any part of the problem.
-- [[../wiki/problems/ramsey_theory/E0531/_index|Problem 531]]: through
-  Corollaries 3 and 4, the existence of the problem's $F(k)$, with no usable
-  bound.
+- [[../wiki/research/spine_potential/no_divergent_orbit_l529/leads/record_jump_termination/_index|L529's record-jump termination lead]]
+  and
+  [[../wiki/research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_tower/_index|the tower door's Ramsey glue]]:
+  context for their Ramsey step, not a consumed result, as the
+  [[graham_rothschild_1971_ramseys_theorem_n_parameter_sets/_index|source digest]]
+  says.

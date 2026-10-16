@@ -1,13 +1,13 @@
 ---
 name: plasma_ai_2026_normal_order_number_iterations_euler_s_function/evidence
 desc: |
-  The held Lean formalization of Plasma AI's Problem 408 preprint, as the
-  repository's tree at its pinned commit without the paper, and this corpus's
-  verification records of it.
+  The held Lean formalization of Plasma AI's preprint on the iterations of
+  Euler's function, as the repository's tree at its pinned commit without the
+  paper, and this corpus's verification records of it.
 tags: []
 sources: []
 created: 2026-10-14T20:24:15Z
-updated: 2026-10-14T22:52:50Z
+updated: 2026-10-16T00:44:01Z
 ---
 
 # plasma_ai_2026_normal_order_number_iterations_euler_s_function/evidence
@@ -15,9 +15,9 @@ updated: 2026-10-14T22:52:50Z
 [[plasma_ai_2026_normal_order_number_iterations_euler_s_function/_index|..]]
 
 [[plasma_ai_2026_normal_order_number_iterations_euler_s_function/evidence/verify/_index|verify/]]: This corpus's verification records for the held Lean formalization of
-Plasma AI's Problem 408 preprint: the receipt of its rebuild, Comparator
-check and kernel replay, and the statement-fidelity audit of its three
-challenge statements with the audit's distinct grade.
+Plasma AI's preprint on the iterations of Euler's function: the receipt of
+its rebuild, Comparator check and kernel replay, and the statement-fidelity
+audit of its three challenge statements with the audit's distinct grade.
 
 ***
 

@@ -4,7 +4,7 @@ title: "Question (p. 91): n!/(a!b!) with a + b > n + c log n and only small prim
 desc: |
   Whether for every c there is a k such that for infinitely many n some
   a, b with a + b > n + c log n leave no prime above k in the denominator
-  of n!/(a!b!); the source of Problem 729.
+  of n!/(a!b!).
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -48,11 +48,3 @@ or left without details.
 
 P. Erdős, Aufgabe 557, Elemente Math. 23 (1968), 111--113 (the paper's
 [3]), for the background result.
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0729/_index|Problem 729]]: the
-  problem asks, for a constant $C>0$, for infinitely many $a,b,n$ with
-  $a+b>n+C\log n$ whose quotient $n!/(a!\,b!)$ has only primes bounded in
-  terms of $C$ in its denominator, which is this question in its
-  "infinitely many $n$" form. The paper records no answer.

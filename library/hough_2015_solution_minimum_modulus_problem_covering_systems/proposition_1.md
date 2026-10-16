@@ -85,5 +85,3 @@ This is precisely (4), and $B$ is the required surviving fiber.
 **Source precision.** The separate $\lambda=0$ argument avoids the
 printed proof's division by $1-e^{-\lambda}$ at its stated endpoint.
 The empty collection and empty relative subcollection are also included.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]].

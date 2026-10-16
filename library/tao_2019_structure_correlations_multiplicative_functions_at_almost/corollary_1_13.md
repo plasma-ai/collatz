@@ -65,6 +65,6 @@ and Tao's two-point logarithmic Elliott theorem, cited.
 
 ## Bears on
 
-No Erdős problem directly. It feeds
+It feeds
 [[tao_2019_structure_correlations_multiplicative_functions_at_almost/corollary_1_14|Corollary 1.14]]
 for $k=2$.

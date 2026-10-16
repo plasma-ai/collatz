@@ -43,14 +43,13 @@ an improvement on the upper bound of $W(n)$", and "Our proof uses the
 question of Spencer has interest: Is there a *recursive* 2-coloring of the
 integers with $F(d)\le(1+\varepsilon)\log_2d$?"
 
-What the theorem says about erdosproblems.com's $f(d)$ (the best function such
-that some class has, for infinitely many $d$, a progression of difference
-$d$ and length $f(d)$): for every $\varepsilon>0$ there is a 2-coloring
-under which, for all large $d$, no monochromatic progression of difference
-$d$ has more than $(1+\varepsilon)\log_2d$ terms; so
-$f(d)\le(1+o(1))\log_2d$, as erdosproblems.com writes it. The "best possible"
-remark is relative to the 1980 bound $W(n)\le\log_2n$ and is not an
-absolute optimality claim.
+What the theorem says about the best function $f(d)$ such that some class
+has, for infinitely many $d$, a progression of difference $d$ and length
+$f(d)$: for every $\varepsilon>0$ there is a 2-coloring under which, for all
+large $d$, no monochromatic progression of difference $d$ has more than
+$(1+\varepsilon)\log_2d$ terms; so $f(d)\le(1+o(1))\log_2d$. The "best
+possible" remark is relative to the 1980 bound $W(n)\le\log_2n$ and is not
+an absolute optimality claim.
 
 **Source.** J. Beck, *A remark concerning arithmetic progressions*, J.
 Combin. Theory Ser. A 29 (1980), no. 3, 376--379, DOI
@@ -91,12 +90,12 @@ the condition (p. 379).
 Spencer's weighted local lemma (J. Spencer, Asymptotic lower bounds for
 Ramsey functions, Discrete Math. 20 (1977), 69--76, which Beck's reference
 [5] dates 1976; Lemma 2, quoted without proof; Spencer's statement is
-[[ramsey_theory/spencer_1977_asymptotic_lower_bounds_ramsey_functions/theorem_1_1|Theorem 1.1]])
-and the compactness principle.
+Theorem 1.1 of that paper, which the library does not hold) and the
+compactness principle.
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0187/_index|Problem 187]]: the best known upper bound
-  $f(d)\le(1+o(1))\log_2d$, with the same "for infinitely many $d$"
-  quantifier as the erdosproblems.com statement; no lower bound is proved here
-  or anywhere found.
+Context only for the section on discrepancy across time indices of the
+[[dynamics_symbolic|symbolic-dynamics shelf]], as the
+[[beck_1980_remark_concerning_arithmetic_progressions/_index|source card]]
+records.

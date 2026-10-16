@@ -1,16 +1,20 @@
 ---
 name: openai_2026_catalans_constant_irrational
+title: "OpenAI (2026): Catalan's constant is irrational"
 desc: |
   A 44-page manuscript of the OpenAI mathematics release claiming that
-  Catalan's constant G, the sum of (-1)^j/(2j+1)^2 over j >= 0, is irrational,
-  by comparing a finite-place lower bound with a certified real-place upper
-  bound for growing determinants of mixed moments; it names no Erdős problem.
+  Catalan's constant G is irrational, by comparing a finite-place lower bound
+  with a certified real-place upper bound for growing determinants of mixed
+  moments; a product-formula technique beside the 2-adic Tschakaloff
+  transposition on L601 and the log2(3) measure L328. Claims checked only.
+tags: []
+sources: []
 license: Apache-2.0
 created: 2026-10-12T23:13:55Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# openai_2026_catalans_constant_irrational
+# OpenAI (2026): Catalan's constant is irrational
 
 [[_index|..]]
 
@@ -84,8 +88,7 @@ hyperbolic-volume consequences are not part of it. The release's catalog
 `lean/formalization.yaml` at this revision lists no entry for this comparator
 under its `status.main_results`, and its own `review` field reads
 `status: unchecked`. All of this is read statically from the release's files;
-nothing was built, replayed or audited for fidelity in this repository. No Lean
-file here is a proof of any Erdős problem.
+nothing was built, replayed or audited for fidelity in this repository.
 
 **Companions.** The release lists this manuscript as the only member of its
 family, in both its manuscript map and its overview, and holds no earlier dated
@@ -243,9 +246,27 @@ manuscript flags no input as conditional.
 
 ## Bears on
 
-The manuscript names no Erdős problem, and no problem page is identified as
-using it. The problem pages were searched for Catalan's constant, the
-Dirichlet beta function, $L(2,\chi_{-4})$ and hyperbolic volumes, and the
-statements of the irrationality problems were read; none asks about $G$ or
-these values, and none records an argument that takes the irrationality of
-$G$ or this determinant method as an input.
+**Bears on.** A possible technique, not a consumed result. The proof is a
+collision of places through the product formula: if $G$ were rational, the
+determinants $\Delta_N$ would be rationals, nonzero along large primes, whose
+denominators, bounded prime by prime, keep
+$\log|\Delta_N|/n^2-\tfrac12\log2$ above $-2.29084$ in the limit
+(Proposition 3.4), while an analytic estimate at the real place, with no
+hypothesis on $G$, keeps it below $-2.290939875$ (Proposition 7.1). The
+corpus runs a collision of the same kind with the roles of the places
+exchanged in
+[[../wiki/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|the 2-adic Tschakaloff transposition]]
+on L601's tape-infinitude form: integer forms whose smallness is measured
+2-adically, against archimedean heights, through $|N|\ge2^{v_2(N)}$ for a
+nonzero integer $N$.
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]'s
+effective irrationality measure for $\log_23$, derived from Rhin's 1987
+integrals, is the archimedean measure the corpus consumes, and
+[[../wiki/research/g1_tower/rhin87_effective_measure_l328/_index|its research page]]
+looks for sharper constructions. The manuscript offers a model of a
+determinantal collision with exactly certified analytic constants; it says
+nothing about $\log_23$, 2-adic seeds or Tschakaloff values, gives no
+irrationality measure, which it says "would require additional control of
+rational approximations" (p. 3), separates its two constants by about
+$1.3\cdot10^{-4}$, and is an unrefereed release preprint whose statements are
+claims checked only. No claim or lead cites it.

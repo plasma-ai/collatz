@@ -69,9 +69,3 @@ fundamental weights in Appendix A, $(2^n-1)c_i\mathfrak c_i(u)$ is the $i$-th
 elementary symmetric function of $\cos(2\pi u_1),\ldots,\cos(2\pi u_n)$, so
 $(2^n-1)\sum c_iz_i=\prod_k(1+\cos(2\pi u_k))-1\ge-1$, with equality at
 $u=\omega_j/2$. The bound is then $1-(2^n-1)/(-1)=2^n$.
-
-## Bears on
-
-No Erdős problem directly: the avoided sets are polytope boundaries, not the
-unit circle. The source card states how the paper relates to problems 508 and
-1070.

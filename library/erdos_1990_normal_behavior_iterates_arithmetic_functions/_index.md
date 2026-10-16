@@ -1,15 +1,20 @@
 ---
 name: erdos_1990_normal_behavior_iterates_arithmetic_functions
+title: "Erdős–Granville–Pomerance–Spiro (1990): On the normal behavior of the iterates of some arithmetic functions"
 desc: |
-  Determines normal orders for iterates of arithmetic functions and states
-  the image-density conjecture for the sum-of-proper-divisors function that
-  is equivalent to the EGPS preimage conjecture.
+  Normal and average orders for the iterates of Euler's function and of the
+  aliquot function s(n) = sigma(n) - n: the number of steps for phi to reach
+  1 has normal order alpha log n under an Elliott-Halberstam-type
+  hypothesis, and s_2(n)/s(n) < s(n)/n + eps for almost all n. Context for
+  the 3x+1 orbit questions, as almost-all theorems on other integer maps.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T14:17:40Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# erdos_1990_normal_behavior_iterates_arithmetic_functions
+# Erdős–Granville–Pomerance–Spiro (1990): On the normal behavior of the iterates of some arithmetic functions
 
 [[_index|..]]
 
@@ -23,7 +28,7 @@ density-zero sets have density-zero preimages.
 
 [[erdos_1990_normal_behavior_iterates_arithmetic_functions/statements_p169|statements_p169]]: Six assertions on the iterates of the sum-of-divisors function, listed by
 Erdős, Granville, Pomerance and Spiro as ones they can neither prove nor
-disprove; (iii) is Problem 410 and (vi) is Problem 412.
+disprove.
 
 [[erdos_1990_normal_behavior_iterates_arithmetic_functions/theorem_2_1|theorem_2_1]]: Erdős, Granville, Pomerance and Spiro's conditional average order: if the
 prime-modulus estimate A_ε holds for an acceptable ε(x), the mean of the
@@ -80,8 +85,8 @@ Section 2 conditionally studies the normal and average order of a completely
 additive function $F$ under strong Elliott--Halberstam hypotheses; $F(n)$
 counts the even terms among $n,\varphi(n),\varphi_2(n),\ldots$ and differs from
 the least $k$ with $\varphi_k(n)=1$ by at most one (p. 166), so under those
-hypotheses the paper gives the normal order $\alpha\log n$ asked for in
-[[../wiki/problems/arithmetic_functions/E0408/_index|Problem 408]].
+hypotheses the paper gives the least such $k$ the normal order
+$\alpha\log n$.
 
 Section 5 turns to aliquot sequences.
 [[erdos_1990_normal_behavior_iterates_arithmetic_functions/theorem_5_1|Theorem 5.1]] proves the first-iterate case of
@@ -92,19 +97,15 @@ up to $x$ outside the range of $s_k$ by $O(x^{1-\delta_0})$. Conjecture 4, on
 physical p. 6/printed p. 169, says that a set $\mathcal{A}$ of positive upper
 density has an image $s(\mathcal{A})$ of positive upper density. On physical
 p. 37/printed p. 200 the authors invoke its equivalent preimage form: a
-density-zero set has a density-zero preimage under $s$. That is exactly the
-assertion of
-[[../wiki/problems/arithmetic_functions/E0955/_index|Problem 955]].
+density-zero set has a density-zero preimage under $s$.
 
 In the [[erdos_1990_normal_behavior_iterates_arithmetic_functions/statements_p169|list on physical p. 6/printed p. 169]],
 statement (iii) asserts that $\sigma_k(n)^{1/k}\to\infty$ for every $n>1$,
-the assertion of [[../wiki/problems/arithmetic_functions/E0410/_index|Problem 410]],
 and statement (vi) that for every $n,m>1$ some $\sigma_k(m)$ equals some
-$\sigma_\ell(n)$, the assertion of
-[[../wiki/problems/arithmetic_functions/E0412/_index|Problem 412]]. The
-authors state that they can neither prove nor disprove any of the six listed
-statements. The retraction of an earlier Erdős claim, Conjecture 3, and
-Theorem 5.2 concern the aliquot iterates $s_k$, not $\sigma_k$.
+$\sigma_\ell(n)$. The authors state that they can neither prove nor disprove
+any of the six listed statements. The retraction of an earlier Erdős claim,
+Conjecture 3, and Theorem 5.2 concern the aliquot iterates $s_k$, not
+$\sigma_k$.
 
 Source: <https://math.dartmouth.edu/~carlp/iterate.pdf>.
 
@@ -138,31 +139,6 @@ Pages are cited by the printed page numbers.
   $O(x^{1-\delta_0})$ odd exceptions up to $x$ to the range of $s_k$,
   uniformly in $k$ and $x$.
 
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0408/_index|#408]]:
-  [[erdos_1990_normal_behavior_iterates_arithmetic_functions/theorem_2_2|Theorem 2.2]] gives the least $k$ with
-  $\varphi_k(n)=1$ the normal order $\alpha\log n$ under hypothesis
-  $B_\epsilon$, a strong form of the Elliott--Halberstam conjecture that the
-  paper assumes and does not prove; [[erdos_1990_normal_behavior_iterates_arithmetic_functions/theorem_2_1|Theorem 2.1]] gives its average order under
-  $A_\epsilon$. Neither bears on the problem's third question, on the largest
-  prime factor of $\varphi_k(n)$ at $k=\log\log n$; the paper's Conjecture 2
-  (p. 168) concerns that prime factor only as $k\to\infty$ for a fixed
-  exponent $\epsilon$, not at $k=\log\log n$. Plasma AI's 2026 preprint
-  ([[plasma_ai_2026_normal_order_number_iterations_euler_s_function/_index|its card]]) claims Theorem 2.2's conclusion without the
-  hypothesis, through a quantitative estimate for the prime factors of
-  $p-1$; the claim is pending this corpus's review.
-- [[../wiki/problems/arithmetic_functions/E0410/_index|#410]]: statement (iii)
-  of the [[erdos_1990_normal_behavior_iterates_arithmetic_functions/statements_p169|list on p. 169]] is the problem's assertion;
-  the paper neither proves nor disproves it.
-- [[../wiki/problems/arithmetic_functions/E0412/_index|#412]]: statement (vi)
-  of the same list is the problem's assertion; the paper neither proves nor
-  disproves it.
-- [[../wiki/problems/arithmetic_functions/E0955/_index|#955]]: the problem's
-  assertion is the preimage form of [[erdos_1990_normal_behavior_iterates_arithmetic_functions/conjecture_4|Conjecture 4]], used on
-  p. 200 in the proof of [[erdos_1990_normal_behavior_iterates_arithmetic_functions/theorem_5_2|Theorem 5.2]], which derives
-  Conjecture 3 from it. The paper states the conjecture and does not prove it.
-
 **Living verification.** Needs review. The article identity and page map were
 checked against the scan described above, and each result page linked above
 was checked clause by clause against the print, at the depth its own Read
@@ -171,3 +147,30 @@ independently certified here.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only. The paper studies orbits of integer maps other
+than the $3x+1$ map, the totient iteration $n,\varphi(n),\varphi_2(n),\ldots$,
+whose orbits all reach 1, and the aliquot iteration $n,s(n),s_2(n),\ldots$,
+and its results are almost-all statements of the kind the
+[[../wiki/problems/collatz/collatz_conjecture/_index|Collatz conjecture problem page]]
+records for the $3x+1$ map, such as Everett's density-one descent and
+[[tao_2019_almost_all_orbits/_index|Tao (2019)]]'s almost-all orbit bound.
+Under the hypothesis $B_\epsilon$,
+[[erdos_1990_normal_behavior_iterates_arithmetic_functions/theorem_2_2|Theorem 2.2]]
+gives the number of steps for $\varphi$ to reach 1 the normal order
+$\alpha\log n$, a stopping-time law for a map that always terminates; the
+library's
+[[plasma_ai_2026_normal_order_number_iterations_euler_s_function/_index|Plasma AI (2026)]]
+card records a preprint, with a Lean formalization, claiming that conclusion
+without the hypothesis.
+[[erdos_1990_normal_behavior_iterates_arithmetic_functions/theorem_5_1|Theorem 5.1]]
+compares the first two growth ratios of almost every aliquot orbit, and
+[[erdos_1990_normal_behavior_iterates_arithmetic_functions/conjecture_3|Conjecture 3]]
+extends the comparison to the first $k$. The arguments are multiplicative
+(sieve bounds on the primes dividing $\varphi_k(n)$, Turán's method,
+Brun--Titchmarsh), nothing in them concerns parity words or the $3x+1$ map,
+and no statement transfers to the
+[[../wiki/problems/collatz/no_divergent_orbit/_index|no-divergent-orbit problem]].
+The source is context, not a consumed result; no lead or claim consumes it.

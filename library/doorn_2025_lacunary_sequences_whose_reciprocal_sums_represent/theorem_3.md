@@ -71,11 +71,3 @@ Corollary 6 (p. 7). Read for structure only; not verified here.
 Same paper: Proposition 8, Lemma 11, Corollary 6. Read depth: claims checked
 (Theorem 3 read clause by clause on the page image of p. 3; the optimality
 remark on p. 15 read); proof read for structure; not verified.
-
-## Bears on
-
-- [[../wiki/problems/unit_fractions/E0355/_index|Problem 355]]: a
-  strengthening of the affirmative answer in
-  [[doorn_2025_lacunary_sequences_whose_reciprocal_sums_represent/theorem_1|Theorem 1]](a),
-  allowing infinitely many ratios above any $\Lambda\ge2$ when
-  $1<\lambda<\Lambda/(\Lambda-1)$; it is not needed for the answer.

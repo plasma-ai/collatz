@@ -52,4 +52,9 @@ above as an external standard input. No general CRT proof is repeated.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]].
+Context only: the exact count is the kind of count a rung-uniform cover
+theorem on
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's non-lift congruence-cover route]]
+could use, as the
+[[mian_2026_kernel_checked_exclusions_odd_covering/_index|source card]]
+explains.

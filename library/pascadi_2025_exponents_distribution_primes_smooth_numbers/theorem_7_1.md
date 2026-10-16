@@ -56,7 +56,3 @@ triple convolution estimate Proposition 6.3 (p. 37).
 
 The paper's Proposition 6.3 and the bound (6.10) (p. 39); de la Bretèche and
 Drappeau's treatment of small conductors (cited).
-
-## Bears on
-
-No Erdős problem page in the corpus links this theorem.

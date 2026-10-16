@@ -64,4 +64,9 @@ and the remark before Hypothesis 4.3 (pp. 148--149).
 
 ## Bears on
 
-No Erdős problem in the corpus cites this theorem.
+Context only, as the count of y-smooth integers behind the smooth-conductor
+input that
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/mcld_start_moment_stratification/_index|the start-moment lead on the moving-conductor LCM decay lemma]]
+names as open, as the
+[[pomerance_1989_two_methods_elementary_analytic_number_theory/_index|source card]]
+explains.

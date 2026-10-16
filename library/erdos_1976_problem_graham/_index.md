@@ -1,15 +1,20 @@
 ---
 name: erdos_1976_problem_graham
+title: "Erdős–Szemerédi (1976): On a problem of Graham"
 desc: |
   Proves Graham's conjecture for all sufficiently large primes: if every
   nonempty zero subset sum of p nonzero residues has the same number of
-  terms, only two distinct residues occur.
+  terms, only two distinct residues occur. Its Theorem 1, every residue mod
+  p a nonempty subset sum of a large, spread set of residues, is context
+  for mod-p reachability in the cycle equation.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T15:28:38Z
 ---
 
-# erdos_1976_problem_graham
+# Erdős–Szemerédi (1976): On a problem of Graham
 
 [[_index|..]]
 
@@ -39,18 +44,16 @@ target r mod p is representable as a subset sum sum e_i a_i with e_i in
 with multiplicity below eta_0 p, by splitting the multiset into two sets
 each satisfying Theorem 1 so that the number of terms in a zero sum cannot
 be unique. The proof works with the sets F(D) of subset sums of a subset D
-and iterated sumsets X + Y through a Lemma on subsets B of A. For problem
-541 this paper proves Graham's conjecture for all sufficiently large primes,
-for nonzero residues.
+and iterated sumsets X + Y through a Lemma on subsets B of A.
 
 The copy read for this card is a five-page scan (Publ. Math. Debrecen 23
 (1976), no. 1--2, 123--127, DOI 10.5486/pmd.1976.23.1-2.20; the byline prints
 "E. Erdős"); printed p. n is PDF p. n - 122, and the text layer is noisy.
-The paper's statement of Graham's conjecture has p non-zero residues;
-erdosproblems.com's Problem 541 and the later Gao--Hamidoune--Wang theorem admit
-the residue 0. Read status: claims checked for the conjecture as stated, Theorem
-1, the deduction paragraph and the statement of the Lemma (p. 123), read on
-the page image; the proof (pp. 123--127) has not been checked. Result pages:
+The paper's statement of Graham's conjecture has p non-zero residues; the
+later Gao--Hamidoune--Wang theorem admits the residue 0. Read status: claims
+checked for the conjecture as stated, Theorem 1, the deduction paragraph and
+the statement of the Lemma (p. 123), read on the page image; the proof
+(pp. 123--127) has not been checked. Result pages:
 [[erdos_1976_problem_graham/main_theorem|main_theorem]]
 and [[erdos_1976_problem_graham/theorem_1|theorem_1]]. No
 copyright or license line is printed on the scan's pages; this article's own
@@ -60,12 +63,6 @@ the site-wide footer "© 2026, Publicationes Mathematicae, Debrecen, Hungary" an
 names no license, every other right reserved.
 
 Source: <https://users.renyi.hu/~p_erdos/Erdos.html>.
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0541/_index|#541]]: the
-main theorem is the problem's statement for every sufficiently large prime p,
-with the a_i restricted to nonzero residues; it leaves the small primes and
-sequences containing the residue 0, which the erdosproblems.com wording admits.
-Theorem 1 gives the case in which no residue occurs eta_0 p times or more.
 
 **Results.**
 
@@ -85,3 +82,28 @@ Theorem 1 gives the case in which no residue occurs eta_0 p times or more.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A nontrivial cycle of the shortcut map must satisfy the cycle
+equation of
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]],
+x_0 (2^n - 3^k) = rho_n = sum_{i=1}^k 3^{k-i} 2^{q_i}, so 2^n - 3^k must
+divide rho_n; the
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity/_index|auxiliary-modulus lead]]
+writes this demand as Delta | Sigma(w) and shows that it constrains nothing
+modulo any M coprime to Delta, so it is felt only at the primes of Delta. At
+such a prime p the demand asks whether a sum of terms reaches the residue 0,
+and Theorem 1 answers a question of that kind for 0-1 subset sums: for
+eta < eta_0 and p > p_0(eta), every residue mod p, 0 included, is a nonempty
+subset sum of more than eta^{1/10} p nonzero residues of which no residue
+occurs eta p times. The
+[[erdos_1964_addition_residue_classes_mod/_index|Erdős–Heilbronn (1964)]]
+card holds the same kind of statement for any m distinct nonzero classes
+once m >= 3(6p)^{1/2}. Neither transfers as it stands: rho_n is not a free
+subset sum but has exactly k terms whose weights 3^{k-i} 2^{q_i} follow one
+increasing position sequence, Theorem 1 needs a number of summands
+proportional to p and so speaks only to primes of Delta below a fixed
+multiple of the number of terms, and p_0(eta) is not given. The source is
+context and a possible technique for mod-p reachability, not a consumed
+result.

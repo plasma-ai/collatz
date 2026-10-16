@@ -83,13 +83,11 @@ the edition named on the
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: a
+- [[../wiki/theory/g0_cycles/_index|The g0_cycles chapter's divisor-lattice wall]],
+  as a speculative possible technique only (see the source card): a
   polynomial with nonnegative integer coefficients divisible by $\Phi_n(x)$ is
   a vanishing sum of $n$-th roots of unity with nonnegative coefficients, and
   by the equivalence drawn on p. 2, for the $n$ it covers the theorem says
-  that no nonempty such sum leaves
-  more than $n/p-1$ consecutive $n$-th roots of unity unused, and that
-  the sums leaving exactly that many unused are the multiples of rotated
-  regular $p$-gons. This is a constraint on positive
-  relations among roots of unity; the paper does not mention dissociated sets
-  or the problem and proves nothing about it.
+  that no nonempty such sum leaves more than $n/p-1$ consecutive $n$-th roots
+  of unity unused, and that the sums leaving exactly that many unused are the
+  multiples of rotated regular $p$-gons.

@@ -81,6 +81,7 @@ insert primes absent from $Q$, with a singleton coordinate and $B_i$ empty;
 the formulas and proofs remain valid. This is the convention when a later
 application numbers all primes, rather than just the primes dividing $Q$.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]] and
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]], through the linked sieve
-applications.
+**Bears on.** The corpus's residue-class density arguments, as context and a
+possible technique only: the [[../wiki/research/frontiers|frontier map]]'s
+orbit-free sufficient conditions and the divergence area's
+[[../wiki/theory/g2_divergence/realization/_index|realization barriers]].

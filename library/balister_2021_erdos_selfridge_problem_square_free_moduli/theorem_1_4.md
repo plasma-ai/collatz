@@ -57,7 +57,3 @@ is less than one. [[balister_2021_erdos_selfridge_problem_square_free_moduli/the
 $n$. This proves the contrapositive, with one $C$ for the entire sequence.
 If a cover contains the trivial hyperplane, its fixed set is empty and the
 stated conclusion already holds.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Erdős Problem 7]], the odd-covering problem.

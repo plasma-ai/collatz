@@ -1,14 +1,20 @@
 ---
 name: korec_znam_1977_disjoint_covering_groups_cosets
-title: "On disjoint covering of groups by their cosets"
+title: "Korec–Znám (1977): On disjoint covering of groups by their cosets"
 desc: |
-  Source record and research digest.
+  Proves that a partition of a group into finitely many cosets uses only
+  finite-index subgroups, whose reciprocal indices sum to 1 and pairwise share
+  a prime; that its index list is realized in a finite group of bounded order;
+  and that realizability of a given list is decidable. Context for the
+  residue-class partitions of Z behind class transpositions and CT(Z).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T02:46:26Z
 updated: 2026-10-08T17:04:21Z
 ---
 
-# On disjoint covering of groups by their cosets
+# Korec–Znám (1977): On disjoint covering of groups by their cosets
 
 [[_index|..]]
 
@@ -168,14 +174,14 @@ distinct. Theorem 4 shows that any such counterexample in any group would
 already occur in a finite group with the same distinct index list. Conversely,
 a finite counterexample is of course a counterexample among arbitrary groups.
 
-This also reconciles the “different sizes” wording of
-[[../wiki/problems/covering_systems/E0274/_index|Problem 274]] with the index formulation. In
-a finite group, the coset size is $|G|/n_i$, so pairwise different coset sizes
-are equivalent to pairwise different indices. In an infinite group, Theorem 1
-makes every $G_i$ finite-index, and every such subgroup has the same infinite
-cardinality as $G$; literal pairwise differences in cardinal size therefore
-cannot occur there. Thus the existence problem in E0274 reduces completely to
-the finite, distinct-index case.
+This also reconciles a “different sizes” wording of the question with the
+index formulation. In a finite group, the coset size is $|G|/n_i$, so pairwise
+different coset sizes are equivalent to pairwise different indices. In an
+infinite group, Theorem 1 makes every $G_i$ finite-index, and every such
+subgroup has the same infinite cardinality as $G$; literal pairwise
+differences in cardinal size therefore cannot occur there. Thus the existence
+question for coset partitions of pairwise different sizes reduces completely
+to the finite, distinct-index case.
 
 Theorems 2 and 3 impose necessary arithmetic conditions on any putative
 counterexample:
@@ -209,20 +215,6 @@ Result pages:
 [[korec_znam_1977_disjoint_covering_groups_cosets/theorem_5|theorem_5]] and
 [[korec_znam_1977_disjoint_covering_groups_cosets/theorem_6|theorem_6]].
 
-**Bears on.** [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]:
-[[korec_znam_1977_disjoint_covering_groups_cosets/theorem_1|Theorem 1]] (p. 4) makes every subgroup in a finite coset
-partition of a group finite-index, which the problem page uses to show that
-in an infinite group all the cosets have the cardinality of the group, so
-different sizes can occur only in finite groups;
-[[korec_znam_1977_disjoint_covering_groups_cosets/theorem_4|Theorem 4]] (p. 6) carries any partition with pairwise
-different indices to a finite group with the same indices, and
-[[korec_znam_1977_disjoint_covering_groups_cosets/theorem_5|Theorem 5]] (p. 6) carries one of an abelian group to a
-finite abelian group with the same indices;
-[[korec_znam_1977_disjoint_covering_groups_cosets/theorem_2|Theorems 2]] and [[korec_znam_1977_disjoint_covering_groups_cosets/theorem_3|3]] (pp. 4--5) give
-necessary conditions on the indices; [[korec_znam_1977_disjoint_covering_groups_cosets/theorem_6|Theorem 6]] (p. 6)
-decides realizability one given sequence at a time. None of these decides
-the problem.
-
 **Results.**
 
 - [[korec_znam_1977_disjoint_covering_groups_cosets/theorem_1|Theorem 1]] (p. 4): every subgroup in a DCS has finite
@@ -240,3 +232,25 @@ the problem.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: context for the residue-class partitions of
+$\mathbb Z$ behind class transpositions, not a consumed result.
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka
+21.74]] (a) asks whether it is decidable that an element of CT(Z) permutes a
+nontrivial partition of $\mathbb Z$ into residue classes, and
+[[kourovka_2026_notebook_unsolved_problems_group_theory/problem_21_74|the
+notebook entry's page]] reads that partition as finite. A partition of
+$\mathbb Z$ into $k>1$ residue classes $r_i(m_i)$ is a DCS of $\mathbb Z$ by
+cosets of the subgroups $m_i\mathbb Z$, with indexing $m_1,\ldots,m_k$, so
+Theorems 2 and 3 give $\sum_i1/m_i=1$ and $\gcd(m_i,m_j)>1$, and the remark
+after Theorem 5 reads it in the cyclic group modulo
+$\operatorname{lcm}(m_1,\ldots,m_k)$. Theorem 6 decides whether one given
+index list is realized by some group, a question unrelated to (a); the paper
+says nothing about which partitions an element of CT(Z) permutes, about
+cycles, or about the decidability (a) asks for. The same authors' note on
+the 3x+1 problem, carded as
+[[korec_znam_1987_note_3x1/_index|Korec–Znám (1987)]], treats sufficient
+residue classes for the 3x+1 map, a separate question. No claim or lead
+cites this paper.

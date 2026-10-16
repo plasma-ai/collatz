@@ -1,15 +1,20 @@
 ---
 name: feng_2016_topology_polynomials_bounded_integer_coefficients
+title: "Feng (2016): On the topology of polynomials with bounded integer coefficients"
 desc: |
-  Proves the set of values at q of polynomials with integer coefficients of
-  absolute value at most m is dense in the reals exactly when q is under m
-  plus one and not Pisot.
+  For q > 1 and an integer m >= 1, the values at q of polynomials with
+  coefficients in {0, ±1, ..., ±m} are dense in R exactly when q < m + 1
+  and q is not a Pisot number. Context for the Pisot numbers as exceptional
+  bases, beside the held Bernoulli-convolution sources and the fractional
+  parts of x alpha^n.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T15:28:38Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# feng_2016_topology_polynomials_bounded_integer_coefficients
+# Feng (2016): On the topology of polynomials with bounded integer coefficients
 
 [[_index|..]]
 
@@ -34,7 +39,7 @@ in the reals exactly when q < m+1 and q is not a Pisot number.
 the upper limit L_m(q) of the consecutive gaps of the finite sums of powers
 of q with digits 0, ..., m is zero; with m = 1 and the absence of Pisot
 numbers below q_0 = 1.3247..., this gives x_{k+1} - x_k -> 0 for every q in
-(1, sqrt(q_0)), the question of Problem 1096.
+(1, sqrt(q_0)).
 
 [[feng_2016_topology_polynomials_bounded_integer_coefficients/theorem_1_6|theorem_1_6]]: Feng's theorem, conjectured by Akiyama and Komornik, that for
 1 < q <= m+1 the set Y_m(q) of values at q of polynomials with
@@ -46,7 +51,6 @@ when 0 is not one of its accumulation points.
 Feng, De-Jun, On the topology of polynomials with bounded integer coefficients.
 J. Eur. Math. Soc. (JEMS) **18** (2016), no. 1, 181--193; DOI 10.4171/JEMS/587
 (the Crossref record, read 2026-09-18, dates the article 16 December 2015).
-The erdosproblems.com key Fe16.
 
 The copy read for this card
 is arXiv:1109.1407v3 (1 February 2015; "15 pages, to appear in J. Eur. Math.
@@ -79,14 +83,13 @@ gives a nonzero integer and hence |P(q)| > m^{-d}(1-rho)^d, so 0 is isolated and
 >= m+1 the digit sums cannot bridge the gap below q^n (Erdős-Komornik). The
 positive direction, that density holds for all non-Pisot q < m+1, is proved by
 iterated function system techniques, the paper's stated keywords being Pisot
-numbers and iteration function systems. For problem 1096 the operative
-statement is not the main theorem but Theorem 1.4 (p. 3): for
+numbers and iteration function systems. For the gaps themselves the
+operative statement is not the main theorem but Theorem 1.4 (p. 3): for
 $1<q<\sqrt{m+1}$ with $q^2$ not a Pisot number, $L_m(q)=0$, and in particular
 $L_1(q)=0$ for $q\in(1,\sqrt2)$ with $q^2$ not Pisot, where $L_1(q)$ is the
-upper limit of the gaps $x_{n+1}-x_n$ of the problem's sequence; since no
-Pisot number lies in $(1,q_0)$, $q_0\approx1.3247$ the smallest Pisot
-number, the gaps tend to $0$ for every $1<q<\sqrt{q_0}$, which answers the
-problem (the deduction is written on the problem page).
+upper limit of the gaps $x_{n+1}-x_n$ of the ordered sums of distinct powers
+of $q$; since no Pisot number lies in $(1,q_0)$, $q_0\approx1.3247$ the
+smallest Pisot number, the gaps tend to $0$ for every $1<q<\sqrt{q_0}$.
 
 ## Contents
 
@@ -161,21 +164,33 @@ recalled), Corollary 1.12 and Section 3 are recorded in the contents above
 and have no page of their own. No proof was checked and nothing here is
 independently reviewed.
 
-**Bears on.** [[../wiki/problems/number_theory/E1096/_index|#1096]]:
-[[feng_2016_topology_polynomials_bounded_integer_coefficients/theorem_1_4|Theorem 1.4]] with $m=1$ gives $\lim(x_{n+1}-x_n)=0$ for
-every $q\in(1,\sqrt2)$ whose square is not a Pisot number, hence for every
-$1<q<\sqrt{q_0}\approx1.151$, since then $q^2\in(1,q_0)$, an interval
-that contains no Pisot number. Erdős and Komornik's
-[[erdos_komornik_1998_developments_non_integer_bases/theorem_iv|Theorem IV]],
-whose range Feng's survey paragraph reports as $1<q\le2^{1/4}$ with the
-possible exception of the square root of the second Pisot number $q_1$,
-covers the longer interval $(1,\sqrt{q_1})$, $\sqrt{q_1}\approx1.175$;
-Theorem 1.4 itself reaches every $q\in(1,\sqrt2)$ whose square is not
-Pisot and is silent at the square roots of Pisot numbers.
-[[feng_2016_topology_polynomials_bounded_integer_coefficients/theorem_1_2|Theorem 1.2]] and [[feng_2016_topology_polynomials_bounded_integer_coefficients/corollary_1_3|Corollary 1.3]]
-concern density and the lower limit $\ell_1(q)$ of the gaps, not the
-problem's limit; Corollary 1.3 at $q^2$ is the input of Theorem 1.4.
-Theorems 1.6 and 1.11 and Corollary 1.7 bear on no Erdős problem directly.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Pisot numbers are the exceptional bases on both sides of
+this paper:
+[[feng_2016_topology_polynomials_bounded_integer_coefficients/theorem_1_2|Theorem 1.2]]
+makes the Pisot numbers below $m+1$ exactly the bases $q<m+1$ at which the
+values $Y_m(q)$ fail to be dense, the Pisot side being Garsia's separation
+argument recalled above. The same numbers are exceptional in the held
+sources on Bernoulli convolutions, whose reciprocal Pisot parameters give
+singular measures ([[varju_2016_bernoulli_convolutions/_index|Varju (2016)]];
+Proposition 4.2 of the
+[[openai_2026_arithmetic_classification_non_pisot_bernoulli_convolutions/_index|arithmetic-classification preprint]]),
+and for the fractional parts of $\xi\theta^n$, where
+[[flatto_lagarias_pollington_1995_fractional_parts/_index|Flatto–Lagarias–Pollington (1995)]]
+record that for $\theta=\lambda^2$, with $\lambda$ a totally real Pisot
+number, a choice of $\xi>0$ makes the spread of $\{\xi\theta^n\}$ smaller
+than any $\varepsilon>0$, while for $\theta=3/2$ the spread is at least
+$1/3$ for every $\xi>0$, the setting of
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]].
+The paper sits beside
+[[erdos_komornik_1998_developments_non_integer_bases/_index|Erdős–Komornik (1998)]]
+and [[erdos_1996_pisot_numbers/_index|Erdős–Joó–Schnitzer (1996)]], which
+study the gaps of the same digit sums. The base $3/2$ is below $2$ and not
+an algebraic integer, so Theorem 1.2 makes $Y_1(3/2)$ dense; that concerns
+sums of powers of $3/2$ with small digits, not the fractional parts of
+$\xi(3/2)^n$, and settles nothing about Z-numbers. The source is context
+for the Pisot case, not a consumed result; no claim uses it.

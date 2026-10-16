@@ -70,13 +70,8 @@ note in Mathematics Magazine (the paper's reference [1]).
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0009/_index|Problem 9]]: the lemma is the
-  step of
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity/_index|L526's auxiliary-modulus lead]]:
+  context only, through the step of
   [[crocker_1971_sum_prime_two_powers_two/theorem_i|Theorem I]]
-  that excludes a prime plus two distinct positive powers of $2$; on its own
-  it says nothing about density.
-- [[../wiki/problems/additive_bases/E0010/_index|Problem 10]]: through the
-  construction of Theorem I, the lemma gives the constructed integers the
-  exclusion of a prime plus two distinct positive powers of $2$ that the
-  parity argument for the settled Grechuk variant uses; it does not bear on
-  the problem's main question.
+  that excludes a prime plus two distinct positive powers of $2$, as the
+  [[crocker_1971_sum_prime_two_powers_two/_index|source card]] says.

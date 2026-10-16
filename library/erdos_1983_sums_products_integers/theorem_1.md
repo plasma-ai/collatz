@@ -88,15 +88,8 @@ read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]: the
-  conjecture printed before Theorem 1 is the problem's bound for sets of
-  positive integers, counted as the union of sums and products. Since
-  $\max(|A+A|,|AA|)\ge\frac12|(A+A)\cup AA|$, the lower bound in (2) gives
-  $\max(|A+A|,|AA|)\ge\frac12|A|^{1+c_1}$ for every set $A$ of $n$
-  positive integers with $n$ large, an exponent $1+c_1$ with $c_1$ unspecified, which does
-  not reach the problem's $2-\epsilon$. The upper bound in (2) gives sets of
-  positive integers with
-  $\max(|A+A|,|AA|)<|A|^2\exp(-c_2\log|A|/\log\log|A|)$, so the problem's
-  bound cannot hold with $\epsilon=0$. Negating a set of negative integers
-  preserves both counts, so the restriction to positive integers costs at
-  most a factor of about $2$ in $|A|$ for sets without $0$.
+- [[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain–Glibichuk–Konyagin (2006)]]:
+  sum-product context for its exponential sums over small multiplicative
+  subgroups, as the
+  [[erdos_1983_sums_products_integers/_index|source card]]
+  states; not consumed.

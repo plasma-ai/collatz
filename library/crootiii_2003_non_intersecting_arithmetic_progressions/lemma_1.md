@@ -20,9 +20,10 @@ That paper numbers no Lemma 3.1. Its Section 3 prints an unnumbered lemma
 Corollary (p. 15), which the paper itself cites on p. 7 as the Corollary to
 Theorem 3.1. Lemma 1 follows from that Corollary with
 $u=c^{-1}\sqrt{\log x/\log\log x}$, for which $x^{1/u}=L(c,x)$.
-The [[number_theory/canfield_1983_problem_oppenheim_factorisatio_numerorum/_index|canonical published source]]
-and its [[number_theory/canfield_1983_problem_oppenheim_factorisatio_numerorum/corollary_p15|uniform smooth-number corollary]]
-are already filed separately. Their analytic proof remains external here.
+The canonical published source, Canfield, Erdős and Pomerance (1983), “On a
+problem of Oppenheim concerning ‘factorisatio numerorum’,” with its uniform
+smooth-number Corollary (p. 15), is not held in the library, and its analytic
+proof remains external here.
 
 Define, for $x>e$ and $y\ge2$,
 
@@ -62,6 +63,5 @@ author manuscript date reference [1] to 1980; the published bibliography gives
 1983.
 
 **Bears on.**
-[[crootiii_2003_non_intersecting_arithmetic_progressions/theorem_1|Theorem 1]],
-[[crootiii_2003_non_intersecting_arithmetic_progressions/lower_bound|the construction]], and
-[[../wiki/problems/covering_systems/E0202/_index|Problem 202]].
+[[crootiii_2003_non_intersecting_arithmetic_progressions/theorem_1|Theorem 1]] and
+[[crootiii_2003_non_intersecting_arithmetic_progressions/lower_bound|the construction]].

@@ -37,8 +37,7 @@ $d_n>c\log n\log\log n/(\log\log\log n)^2$ for infinitely many $n$, proved
 "by using Brun's method"; the iterated-logarithm shape printed in (29) is
 that of Rankin's (14) on the same page ($\log\log\log\log n$ in the
 numerator), so the attribution to (13) is recorded as printed and not
-reconciled here. In the notation of Problem 970, $g$ is $j$ and
-$C(r)=h(r)-1$, a shift by one that does not affect orders of magnitude.
+reconciled here.
 
 **Source.** P. Erdős, *Some recent advances and current problems in number
 theory*, Lectures on Modern Mathematics, Vol. III, Wiley (1965), 196--244;
@@ -61,10 +60,3 @@ out in the paper.
 ## Dependencies
 
 Display (13) of the same lecture (Erdős 1935) and Brun's method, as cited.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0970/_index|Problem 970]]: the earliest two-sided
-  bound for the problem's $h(k)$ in erdosproblems.com's cited source; the left
-  side is stronger by a factor of $\log r$ than the lower bound the
-  erdosproblems.com commentary displays.

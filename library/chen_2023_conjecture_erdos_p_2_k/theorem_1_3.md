@@ -65,7 +65,7 @@ of 2; Lemma 3.3 for the extremal progression.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0016/_index|Problem 16]]: the paper
-  derives from Theorems 1.3 and 1.5 a third proof (p. 25) that the answer
-  to the problem is no; see
-  [[chen_2023_conjecture_erdos_p_2_k/theorem_3_1|Theorem 3.1]].
+Order-of-2 context for
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]] and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity/_index|L526's auxiliary-modulus vacuity fence]],
+as the [[chen_2023_conjecture_erdos_p_2_k/_index|source card]] states.

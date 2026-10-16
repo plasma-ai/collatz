@@ -101,5 +101,9 @@ Used in the proof of
 [[erdos_1957_irrationality_certain_series/theorem_2|Theorem 2]]
 (pp. 218--219).
 
-**Bears on.** No erdosproblems.com problem directly; it is the tool behind
-Theorem 2 and contains Lemma 1 as a special case.
+**Bears on.**
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's tschakaloff_ramp_seed_irrationality lead]]:
+context only; the lemma is the tool behind Theorem 2 and contains Lemma 1 as a
+special case, an Archimedean criterion the
+[[erdos_1957_irrationality_certain_series/_index|source card]] sets beside the
+lead's $2$-adic seeds.

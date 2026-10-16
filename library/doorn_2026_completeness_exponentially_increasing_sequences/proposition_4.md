@@ -43,7 +43,3 @@ Lemma 2, p. 4) gives entire completeness (p. 5).
 ## Dependencies
 
 [[doorn_2026_completeness_exponentially_increasing_sequences/corollary_1|Corollary 1]], [[doorn_2026_completeness_exponentially_increasing_sequences/lemma_4|Lemma 4]], Lemma 3 of the paper, and Theorem 2 of Graham (1964).
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0349/_index|Problem 349]]: decides every pair with $\varphi\le\alpha<5^{1/3}$.

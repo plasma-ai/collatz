@@ -72,7 +72,3 @@ $O(n^c)$ elements.
 Lemmas 4.6, 4.9 and 4.10, Theorems 4.4 and 4.7, and Lemma 4.2. Read depth:
 claims checked; the statement and the definition of $A^{(n)}$ were read
 clause by clause, the proofs for their structure.
-
-## Bears on
-
-No Erdős problem in the corpus.

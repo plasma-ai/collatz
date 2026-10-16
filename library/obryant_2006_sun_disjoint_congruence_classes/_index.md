@@ -1,15 +1,20 @@
 ---
 name: obryant_2006_sun_disjoint_congruence_classes
-title: On Z.-W. Sun's Disjoint Congruence Classes Conjecture
+title: "O'Bryant (2006): On Z.-W. Sun's disjoint congruence classes conjecture"
 desc: |
-  Proves Sun's large-common-divisor conjecture for at most twenty disjoint
-  congruence classes and develops a finite search for minimal counterexamples.
+  Among k pairwise disjoint congruence classes with 2 <= k <= 20, two moduli
+  have gcd at least k, Sun's conjecture in that range, by a reduction of a
+  least counterexample to a finite search; with the two-class disjointness
+  criterion and the Huhn-Megyesi test on moduli. Context for residue-class
+  partitions and class transpositions (Kourovka 21.74).
+tags: []
+sources: []
 license: reserved
 created: 2026-09-05T23:37:39Z
 updated: 2026-10-08T18:03:01Z
 ---
 
-# On Z.-W. Sun's Disjoint Congruence Classes Conjecture
+# O'Bryant (2006): On Z.-W. Sun's disjoint congruence classes conjecture
 
 [[_index|..]]
 
@@ -81,13 +86,20 @@ computation were not reconstructed or independently checked.
 - [[obryant_2006_sun_disjoint_congruence_classes/conjecture_4|Conjecture 4]]
 - [[obryant_2006_sun_disjoint_congruence_classes/lemma_5|Lemma 5]]
 
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]]:
-the paper's results concern the moduli of any family of pairwise disjoint
-congruence classes, so they apply to the families that problem counts, whose
-moduli are also distinct. Theorem 3 gives, for two to twenty such classes, two moduli with gcd at least the number of classes,
-and Lemma 5 is a necessary condition on the moduli of such a family. The
-paper does not treat that problem's maximum number of classes with distinct
-moduli at most $N$, and no bound for it is attributed to the paper.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result.
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+asks whether it is decidable that an element of CT(Z) permutes a nontrivial
+partition of Z into residue classes, and each class transposition
+$\tau_{r_1(m_1),r_2(m_2)}$ is defined on two disjoint residue classes.
+[[obryant_2006_sun_disjoint_congruence_classes/proposition_2|Proposition 2]]
+is the exact test for when two classes are disjoint, and
+[[obryant_2006_sun_disjoint_congruence_classes/theorem_3|Theorem 3]] and
+[[obryant_2006_sun_disjoint_congruence_classes/lemma_5|Lemma 5]] constrain
+the moduli of any family of pairwise disjoint classes, the classes of a finite
+residue-class partition among them. The paper says nothing about permutations
+of Z, class transpositions or decidability, and no lead or claim consumes it.

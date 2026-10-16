@@ -1,16 +1,20 @@
 ---
 name: zhelezov_palvolgyi_2020_query_complexity_polynomial_freiman_ruzsa_conjecture
-title: "Query complexity and the polynomial Freiman-Ruzsa conjecture"
+title: "Zhelezov–Pálvölgyi (2020): Query complexity and the polynomial Freiman-Ruzsa conjecture"
 desc: |
-  Uses an adaptive coordinate-query form of polynomial Freiman--Ruzsa on
-  prime-valuation vectors to prove near-maximal additive growth for integer
-  sets at the few-products endpoint.
+  Few products force many sums: a finite integer set with K_* = |AA|/|A| has
+  |kA| >>_k |A|^(k - 2 eps k log_2 k) K_*^(-2k/eps), proved by an adaptive
+  coordinate-query form of polynomial Freiman-Ruzsa on prime-valuation
+  vectors. Context for the sums of {2,3}-monomials behind the cycle equation
+  and L5's S-unit door.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T02:00:29Z
 updated: 2026-10-08T16:43:12Z
 ---
 
-# Query complexity and the polynomial Freiman-Ruzsa conjecture
+# Zhelezov–Pálvölgyi (2020): Query complexity and the polynomial Freiman-Ruzsa conjecture
 
 [[_index|..]]
 
@@ -179,7 +183,7 @@ sum-product exponent of order $\log k/\log\log k$. Proposition 1.5 gives a
 matching-order integer construction, so that iterated result is essentially
 sharp in its dependence on $k$.
 
-## Scope for Problem 52
+## The case k = 2
 
 At $k=2$, Theorem 1.2 reads
 
@@ -195,31 +199,33 @@ $$
 $$
 
 Consequently $|AA|=|A|^{1+o(1)}$ forces
-$|A+A|=|A|^{2-o(1)}$ for integer sets. This is the small-product endpoint of
-[[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]], not a resolution of its
-full intermediate regime: when $\delta$ stays bounded away from both endpoint
-scales, the displayed loss is a fixed power and does not prove that one of
-$|A+A|$ and $|AA|$ is $|A|^{2-o(1)}$.
+$|A+A|=|A|^{2-o(1)}$ for integer sets. This is the small-product endpoint, not
+the full intermediate regime: when $\delta$ stays bounded away from both
+endpoint scales, the displayed loss is a fixed power and does not prove that
+one of $|A+A|$ and $|AA|$ is $|A|^{2-o(1)}$.
 
-Nor does the argument provide a rational realization of the later BSSZ
-real-number construction. Remark 1.1 already isolates the obstruction: the
-method extends to algebraic numbers of degree $O(\log|A|)$, but finite-prime
-valuations do not control large-degree unit groups. BSSZ exploits precisely
-such units in number fields whose degree grows with the set. Realizing its
-sum/product incidence pattern over $\mathbb Q$ would be decisive for E0052,
-because clearing a common denominator preserves both sumset and product-set
-cardinalities; this paper instead proves a lower bound for actual integer sets
-in the regime $K_*=|A|^{o(1)}$.
-
-**Bears on.**
-
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]:
-  [[zhelezov_palvolgyi_2020_query_complexity_polynomial_freiman_ruzsa_conjecture/theorem_1_2|Theorem 1.2]] at $k=2$ gives
-  $|A+A|\gg|A|^{2-8\sqrt\delta}$ for integer sets with
-  $|AA|\le|A|^{1+\delta}$, $0<\delta<1$, so the problem's inequality holds
-  for a given $\epsilon$ on sets with $|AA|\le|A|^{1+\delta}$ once
-  $8\sqrt\delta\le\epsilon$; it does not decide the problem. Theorems 1.1,
-  1.3 and 1.4, Proposition 1.5 and Lemma 4.1 are background only.
+Remark 1.1 isolates the limit of the method: it extends to algebraic numbers
+of degree $O(\log|A|)$, but finite-prime valuations do not control
+large-degree unit groups.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The cycle equation of
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] sets
+$x_0(2^n-3^k)$ equal to $\rho_n=\sum_i3^{k-i}2^{q_i}$, a sum of $k$
+$\{2,3\}$-monomials, and
+[[../wiki/research/g0_cycles/real_relaxation_barrier_l5/doors/s_unit_subspace_recast/_index|L5's walled S-unit door]]
+recasts it as a vanishing sum of such monomials. A set $A$ of numbers
+$2^a3^b$ with $(a,b)$ ranging over a box has $|AA|<4|A|$, so $K_*<4$, and
+[[zhelezov_palvolgyi_2020_query_complexity_polynomial_freiman_ruzsa_conjecture/theorem_1_2|Theorem 1.2]]
+gives $|kA|\ge c(k,\epsilon)|A|^{k-2\epsilon k\log_2k}$: the $k$-fold sums of
+such monomials take nearly as many distinct values as the $|A|^k$ choices
+allow. That count is what the source could supply. It establishes nothing
+about a given sum: it cannot say whether one signed sum of
+$\{2,3\}$-monomials vanishes or whether $\rho_n$ is a multiple of $2^n-3^k$,
+and the door's second wall records that counting bounds of this kind cannot
+reach the emptiness a cycle exclusion needs. No lead or claim consumes the
+source.

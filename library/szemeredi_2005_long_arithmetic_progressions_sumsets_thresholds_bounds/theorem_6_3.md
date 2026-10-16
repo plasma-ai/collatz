@@ -69,10 +69,7 @@ read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0343/_index|Problem 343]]: Theorem 6.3
-  states, for one constant $C$, the property asked for under the problem's
-  modified Statement, a counting bound $A(n)\ge Cn$ for all sufficiently
-  large $n$ on a sequence of positive integers with repetitions. The
-  problem's
-  [[../wiki/problems/additive_bases/E0343/claims/2005_07_26_szemeredi_vu|claim page]]
-  records how it is read against the problem.
+- [[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle equation]]:
+  remote context only; the
+  [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/_index|source card]]
+  states the tie and its limits.

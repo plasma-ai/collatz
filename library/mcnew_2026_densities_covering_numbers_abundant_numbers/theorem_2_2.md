@@ -37,8 +37,3 @@ $c'(n)$ or
 **Read depth.** Claims checked: the statement on p. 3 and the description of
 the computation (pp. 14–18) were read against the printed v2 pages. The
 computation was not reproduced.
-
-## Bears on
-
-No Erdős problem in the corpus concerns the density of the abundant numbers.
-The result is recorded as a main result of the paper.

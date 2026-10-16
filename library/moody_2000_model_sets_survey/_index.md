@@ -1,14 +1,20 @@
 ---
 name: moody_2000_model_sets_survey
+title: "Moody (2000): Model Sets: A Survey"
 desc: |
-  Survey of the cut-and-project construction of model sets, covering their
-  geometry, arithmetic, harmonic analysis, diffraction and dynamics.
+  A survey of cut-and-project model sets: Meyer's embedding theorem, uniform
+  distribution of the star-images of a regular model set over its window,
+  minimality and unique ergodicity of the torus action for a generic one, and
+  pure point diffraction. In dimension one these include rotation visit sets,
+  context for the Sturmian, bounded-remainder and symbolic-dynamics cards.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T15:52:57Z
 ---
 
-# moody_2000_model_sets_survey
+# Moody (2000): Model Sets: A Survey
 
 [[_index|..]]
 
@@ -78,16 +84,6 @@ of the window's indicator function.
 
 Source: <https://arxiv.org/abs/math/0002020v1>.
 
-**Bears on.** [[../wiki/problems/discrete_geometry/E0188/_index|#188]]: the
-survey does not mention the problem. Its definitions and theorems
-([[moody_2000_model_sets_survey/definition_p4|definitions]],
-[[moody_2000_model_sets_survey/theorem_2|Theorem 2]],
-[[moody_2000_model_sets_survey/theorem_9|Theorem 9]],
-[[moody_2000_model_sets_survey/theorem_12|Theorem 12]])
-describe cut-and-project point sets in general; they say nothing about unit
-distances, two-colorings of the plane or arithmetic progressions, and give no
-coloring and no bound on the number of terms the problem asks about.
-
 **Results.**
 
 - [[moody_2000_model_sets_survey/definition_p4|Definitions]] (pp. 4-7): cut and project scheme (a
@@ -118,3 +114,31 @@ coloring and no bound on the number of terms the problem asks about.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. In dimension one, with the
+circle R/Z as internal group, the lattice of the points (n, n alpha mod 1)
+for an irrational alpha, and a closed arc as window, a model set is the set
+of times n at which the rotation by alpha visits the arc; an arc of length
+alpha gives, up to its endpoints, the positions of the letter 1 in a
+mechanical word of slope alpha (an observation of this card, from the
+[[moody_2000_model_sets_survey/definition_p4|definitions]]). Read in that
+case, [[moody_2000_model_sets_survey/theorem_2|Theorem 2]] is the uniform
+distribution of the points n alpha mod 1 over the arc, and
+[[moody_2000_model_sets_survey/theorem_9|Theorem 9]] is the minimality and
+unique ergodicity of the translation flow on T, here a two-dimensional
+torus. That is the qualitative frame of the
+[[dynamics_symbolic|symbolic-dynamics shelf]]'s rotation codings: the
+Sturmian words of
+[[lothaire_2002_algebraic_combinatorics_words/_index|Lothaire (2002)]] and
+[[morse_hedlund_1940_sturmian_trajectories/_index|Morse–Hedlund (1940)]],
+which [[../wiki/theory/g2_divergence/z/L346_balanced_word_kill/_index|L346]]
+excludes as parity words of divergent orbits, and the bounded-remainder
+cards, [[kesten_1966_bounded_remainder/_index|Kesten (1966)]] for intervals
+and [[grepstad_lev_2014_bounded_discrepancy_rotation/_index|Grepstad–Lev (2014)]]
+for the d-torus. The library's other cut-and-project card is
+[[adiceam_2021_cut_project_quasicrystals_lattices_dense_forests/_index|Adiceam–Solomon–Weiss (2021)]].
+The survey states no discrepancy or bounded-remainder bound and no rate of
+equidistribution, and nothing in it concerns log2(3) or a Collatz word. No
+claim or lead cites the source.

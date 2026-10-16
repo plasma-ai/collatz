@@ -81,18 +81,5 @@ the paper cites from J. M. Borwein and P. B. Borwein, *Pi and the AGM*
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E1050/_index|Problem 1050]]: the case
-  $q=2$, $c=-3$ is the problem's series, so the theorem gives a second proof
-  of its irrationality, after the 1991 paper.
-- [[../wiki/problems/irrationality/E0257/_index|Problem 257]]: the case
-  $q=2$, $c=-1$ gives the irrationality of $\sum_{n\ge1}1/(2^n-1)$, the set
-  of all positive integers. With $q=2^d$ and $c=-2^{-a}$ the theorem gives
-  every set $\{a+dk:k\ge0\}$ with $a,d\ge1$, and finitely modifying a set
-  changes the sum by a rational number; the
-  [[borwein_1992_irrationality_certain_series/_index|source card]]
-  works this specialization out. The paper does not state these cases, and it
-  says nothing about a general infinite set.
-- [[../wiki/problems/irrationality/E0264/_index|Problem 264]]: context only.
-  The theorem treats a constant shift of $q^n$; it says nothing about
-  factorials, and it does not give the problem's predicate for $2^n$, which
-  quantifies over every bounded nonzero integer sequence of shifts.
+- [[../wiki/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|L601's $q$-difference Tschakaloff transposition lead]]:
+  context, not consumed; the source card's Bears on states the tie.

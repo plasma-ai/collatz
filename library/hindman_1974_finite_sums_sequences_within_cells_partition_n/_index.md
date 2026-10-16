@@ -1,18 +1,20 @@
 ---
 name: hindman_1974_finite_sums_sequences_within_cells_partition_n
+title: "Hindman (1974): Finite sums from sequences within cells of a partition of N"
 desc: |
-  Hindman's 1974 proof of the Graham–Rothschild conjecture, now Hindman's
-  theorem: for every finite partition of the positive integers, some cell
-  contains a sequence all of whose finite sums of distinct terms lie in that
-  cell (Theorem 3.1), with the finite-unions form (Corollary 3.3), an
-  ultrafilter corollary under the continuum hypothesis, and the remark that
-  no bound on the terms holds uniformly over the partitions.
+  Hindman's theorem: for every finite partition of the positive integers,
+  some cell contains a sequence all of whose finite sums of distinct terms lie
+  in that cell, with the finite-unions form and, under the continuum
+  hypothesis, an ultrafilter p with {x : A - x in p} in p for all A in p.
+  Context for coloring and ultrafilter arguments on N in the divergence work.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-08T14:17:40Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# hindman_1974_finite_sums_sequences_within_cells_partition_n
+# Hindman (1974): Finite sums from sequences within cells of a partition of N
 
 [[_index|..]]
 
@@ -29,12 +31,12 @@ such sets, which the proof makes pairwise disjoint.
 [[hindman_1974_finite_sums_sequences_within_cells_partition_n/lemma_2_2|lemma_2_2]]: Every sequence of positive integers has a sequence whose finite sums lie
 among its own and in which each term is divisible by the power of 2 just
 above the previous term; the step that makes Hindman's sequence strictly
-increasing, so that its terms form the infinite set Problem 532 asks for.
+increasing.
 
 [[hindman_1974_finite_sums_sequences_within_cells_partition_n/theorem_3_1|theorem_3_1]]: Hindman's theorem as Hindman states it: for every finite partition of the
 positive integers there are a cell and a sequence all of whose finite sums
 of distinct terms lie in that cell; the two-cell case is the conjecture of
-Graham and Rothschild and the statement of Problem 532.
+Graham and Rothschild.
 
 ***
 
@@ -44,9 +46,9 @@ $N$*, J. Combinatorial Theory Ser. A **17** (1974), no. 1, 1--11, DOI
 Combinatorial Theory (A) 17, 1--11 (1974)"; published July 1974 per the
 Crossref record); the author at California State University, Los Angeles;
 communicated by the Managing Editors, received October 1, 1972 (p. 1).
-Cited as [Hi74] on the problem pages. Its five references (p. 11) are
-Erdős, Problems and results on combinatorial number theory, cited as a
-preprint (the title of the 1973 Fort Collins survey filed as
+Its five references (p. 11) are Erdős, Problems and results on combinatorial
+number theory, cited as a preprint (the title of the 1973 Fort Collins
+survey filed as
 [[erdos_1973_problems_results_combinatorial_number_theory/_index|erdos_1973_problems_results_combinatorial_number_theory]],
 whose p. 122 poses the question; the identification is made here, not by
 the paper); Graham and Rothschild, Ramsey's theorem for $n$-parameter sets,
@@ -221,9 +223,8 @@ is independently reviewed.
 
 ## Compiled scope
 
-The paper is compiled at statement depth for the result the citing
-problems consume: Theorem 3.1 with Definition 2.1 and the notation of
-p. 1, read on the page images and paged on
+The paper is compiled at statement depth for Theorem 3.1, with Definition
+2.1 and the notation of p. 1, read on the page images and paged on
 [[hindman_1974_finite_sums_sequences_within_cells_partition_n/theorem_3_1|theorem_3_1]],
 with Lemma 2.2 and Lemma 2.12 read on the page images as the two lemmas
 that bridge the statement to an increasing sequence and to the compactness
@@ -233,26 +234,6 @@ recorded here as statements read on the page images. The statements of the
 lemma chain of pp. 3--9 were checked on the page images and its proofs
 were not, Lemma 2.2 rests on the author's 1972 paper, which is
 not held, and nothing here is independently reviewed.
-
-**Bears on.** [[../wiki/problems/ramsey_theory/E0532/_index|#532]]: Theorem 3.1 (printed
-p. 9 = PDF p. 9), "Let $\alpha$ be a finite partition of $N$ with
-$\alpha=\{A_i\}_{i=1}^a$. There exist $i$ in $\{1,2,\ldots,a\}$ and a
-sequence $\langle x_m\rangle_{m=1}^\infty$ such that
-$FS(\langle x_m\rangle_{m=1}^\infty)\subseteq A_i$", is the theorem behind
-the problem's label, in the problem's own positive integers; with $a=2$ it
-is the erdosproblems.com statement, the sequence made strictly increasing by
-[[hindman_1974_finite_sums_sequences_within_cells_partition_n/lemma_2_2|Lemma 2.2]]
-(p. 2) so that its terms are the infinite set the problem asks for,
-and the abstract states the two-class case in the words of the Graham and
-Rothschild conjecture (p. 1). The erdosproblems.com remark that the result holds
-however many colors are used is the theorem's $a$. This is the original
-proof the problem page compiled through Baumgartner's note before the
-paper itself was read.
-[[../wiki/problems/ramsey_theory/E1198/_index|#1198]]: Theorem 3.1 (p. 9) is the case in
-which every $S_i$ is a singleton, the problem's sums-only case, as the
-problem's commentary says; the paper treats sums and, in Corollary 3.3,
-unions, never products, and the closing remark (p. 11) bears on the theme
-of Problem 948 rather than on this problem.
 
 **Results.**
 
@@ -275,3 +256,25 @@ of Problem 948 rather than on this problem.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, for coloring and ultrafilter arguments on the
+positive integers in the divergence work. The
+[[../wiki/research/spine_potential/no_divergent_orbit_l529/doors/unexplored_leads_cross_gap/_index|dormant cross-gap door of L529]]
+lists, among unexplored instruments never pushed past a first test, an
+invariant-ultrafilter no-go: the claim that the Collatz map admits no
+invariant ultrafilter on $N$ whatever the truth of the conjecture, which would
+close every route through a fixed point on $\beta N$ for reasons that do not
+touch the problem.
+[[hindman_1974_finite_sums_sequences_within_cells_partition_n/corollary_3_2|Corollary 3.2]]
+is about a different structure on the same space, an ultrafilter $p$ with
+$\{x:A-x\in p\}\in p$ for every $A\in p$, a statement about addition rather
+than about the map, and it assumes the continuum hypothesis.
+[[hindman_1974_finite_sums_sequences_within_cells_partition_n/theorem_3_1|Theorem 3.1]]
+puts all finite sums of one sequence inside some cell of any finite partition
+of $N$, but it does not say which cell and carries no density statement, so
+it adds nothing to the density arguments of the
+[[../wiki/research/frontiers|frontier map's]] section "Positive-density
+convergence and the remaining starts". No statement transfers, and no lead or
+claim consumes it.

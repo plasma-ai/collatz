@@ -33,7 +33,3 @@ $\prod_{i=1}^C p_i$. A trivial hyperplane already has the empty fixed set.
 The paper's independently proved [[balister_2021_erdos_selfridge_problem_square_free_moduli/theorem_1_4|Theorem 1.4]] extends this
 geometric conclusion to coordinate sequences growing linearly with lower
 limiting ratio greater than three.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Erdős Problem 7]], the odd-covering problem.

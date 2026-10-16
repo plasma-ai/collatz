@@ -1,14 +1,20 @@
 ---
 name: erdos_1964_applications_probability_analysis_number_theory
+title: "Erdős (1964): On some applications of probability to analysis and number theory"
 desc: |
-  Survey of Erdos's probabilistic methods, announcing that almost all integers
-  have two divisors within a factor of two of each other.
+  Short survey of Erdős's probabilistic results: gap power series, singular
+  radii, randomly signed series and a central limit theorem for lacunary
+  trigonometric sums, with unpublished announcements on divisors (the
+  density-one claim for two close divisors among them). Context for the
+  generating-function and natural-boundary line of g2_divergence.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T18:17:13Z
 ---
 
-# erdos_1964_applications_probability_analysis_number_theory
+# Erdős (1964): On some applications of probability to analysis and number theory
 
 [[_index|..]]
 
@@ -44,10 +50,10 @@ about (1+eps)(log n)/log 2 elements of an n-element abelian group has all subset
 sums covering the group, and the resulting asymptotic for Pillai's counting
 function Q(n). The survey also recalls the published Erdős-Rényi probabilistic
 proof that some sequence with a_k < k^{2+eps} has a bounded number of
-representations as sums of two terms. Bearing on problem 144, Erdős states he
-had earlier proved that the density of integers with two divisors d_1 < d_2 < 2
-d_1 exists, and announces here ("Unless I made a mistake", p. 696) that this
-density is 1, in the sharper form that for every eta > 0 the density is 1 for
+representations as sums of two terms. Erdős states he had earlier proved that
+the density of integers with two divisors d_1 < d_2 < 2 d_1 exists, and
+announces here ("Unless I made a mistake", p. 696) that this density is 1,
+in the sharper form that for every eta > 0 the density is 1 for
 d_1 < d_2 < d_1(1 + (e/3)^{(1-eta) log log n}), that is, a gap (log
 n)^{-(1-eta)(log 3 - 1)}, and 0 with 1+eta in place of 1-eta (printed pp.
 695--696, displays (8) and (9)). Erdős and Hall withdrew the density-one claim
@@ -61,12 +67,6 @@ Mathematical Society 2026", names Wiley as the publisher that handles rights
 and permissions through Wiley Online Library, and names no blanket license for
 the hybrid open-access journal, and Wiley Online Library could not be read;
 every other right reserved.
-
-**Bears on.** [[../wiki/problems/divisors/E0144/_index|#144]]:
-[[erdos_1964_applications_probability_analysis_number_theory/item_2|item 2]]
-announces without proof, qualified by "Unless I made a mistake" (p. 696),
-that the density of integers with two divisors d_1 < d_2 < 2 d_1 is 1, via
-the sharper display (8); the paper proves nothing toward the problem.
 
 **Result pages.** Claims checked on the page images of the print:
 [[erdos_1964_applications_probability_analysis_number_theory/item_1|item 1]]
@@ -101,3 +101,25 @@ and
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, for the generating-function line of the
+divergence area:
+[[../wiki/theory/g2_divergence/_index|the area's orbit generating-function framework]]
+records where natural boundaries enter its strata (Pólya–Carlson at
+radius 1),
+[[../wiki/research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/parity_series_probe/_index|its dormant parity-series probe]]
+asks when the {0, 1} series of an orbit's parity word has the unit circle
+as natural boundary, and
+[[bell_lagarias_2014_genfun_natural_boundaries/_index|Bell–Lagarias (2014)]]
+prove natural boundaries for inverse-orbit generating functions. The
+survey's analytic half sits beside that line through its gap power series
+and the singular radii of power series (with Rényi), and beside the
+lacunary sequences of
+[[peres_schlag_2010_lacunary_sequences/_index|Peres–Schlag (2010)]] through
+its central limit theorem for lacunary trigonometric sums. These items are
+summaries on this card, not result pages, and the card records no clause by
+clause check of them; none concerns a Collatz orbit series, and none
+decides the boundary of a given series of the kind the probe needs. No
+claim or lead cites the source.

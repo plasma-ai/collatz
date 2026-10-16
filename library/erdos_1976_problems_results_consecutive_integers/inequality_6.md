@@ -5,7 +5,7 @@ desc: |
   Erdős's 1976 upper bound for the least n such that all of n+1 through n+k
   have a prime factor above k, with his conjecture (7) of the lower bound
   exp((log k)^{2-eps}) and his reported bound n_k > k^2 exp((log k)^c); in
-  Problem 962's inverse notation, the lower and upper bounds for k(n).
+  the inverse notation k(n), the lower and upper bounds for k(n).
 created: 2026-09-18T11:05:00Z
 updated: 2026-10-08T01:29:58Z
 ---
@@ -41,21 +41,19 @@ $n_k>k^{2+\epsilon}$ which seems a ridiculously weak result. The best that
 I can show is $n_k>k^2\exp((\log k)^c)$ for a certain $c>0$."
 
 So $n_k$ is the least $n$ such that each of $n+1,\ldots,n+k$ has a prime
-factor greater than $k$. In the notation of Problem 962, where $k(n)$ is the
-largest $k$ for which some $m\le n$ has every $m+1,\ldots,m+k$ divisible by
-a prime $>k$, one has $k(n)\ge k$ exactly when $n_k\le n$, so
-$k(n)=\max\{k:n_k\le n\}$ (an observation made here). Under this inverse,
+factor greater than $k$. Write $k(n)$ for the largest $k$ for which some
+$m\le n$ has every $m+1,\ldots,m+k$ divisible by a prime $>k$; one has
+$k(n)\ge k$ exactly when $n_k\le n$, so $k(n)=\max\{k:n_k\le n\}$ (an
+observation made here). Under this inverse,
 (6) gives $\log k(n)\ge(1/\sqrt2-o(1))\sqrt{\log n\log\log n}$ (a
 substitution made here: with $\log k=c\sqrt{\log n\log\log n}$, the
 exponent $(\log k)^2/\log\log k$ of (6) is $(2c^2+o(1))\log n$, which is at
 most $\log n$ for large $n$ whenever $c<1/\sqrt2$); the conjecture (7) is
-$\log k(n)\le(\log n)^{1/(2-\epsilon)}$, erdosproblems.com's displayed question
-$\log k(n)\le(\log n)^{1/2+o(1)}$; the reported bound
+$\log k(n)\le(\log n)^{1/(2-\epsilon)}$; the reported bound
 $n_k>k^2\exp((\log k)^c)$ gives $k(n)\le n^{1/2}\exp(-(\log n)^{c'})$ for
 some $c'>0$; and the unproved $n_k>k^{2+\epsilon}$ is $k(n)\le n^{1/2-c}$.
 These translations are the page's own one-line substitutions, named as
-such; erdosproblems.com's Problem 962 commentary states the same translated
-bounds.
+such.
 
 **Source.** P. Erdős, *Problems and results on consecutive integers*, Publ.
 Math. Debrecen 23 (1976), no. 3--4, 271--282, DOI 10.5486/pmd.1976.23.3-4.15
@@ -80,18 +78,9 @@ $\le k$ (otherwise $n_k$ would not be minimal), so $U(n_k,k)\ge n_k/k$;
 comparing with de Bruijn's $U(k^\alpha,k)=(c_\alpha+o(1))k^\alpha$, where
 $c_\alpha\to0$ "a little faster than $(([\alpha]+1)!)^{-1}$" (p. 272),
 bounds the exponent $\alpha$ of $n_k=k^\alpha$ by $(1+o(1))\log k/\log\log k$.
-The same pigeonhole with the Dickman--de Bruijn asymptotic, carried out
-with constants, is the argument of a 2025 forum note on Problem 962 (Tang),
-recorded on that problem's page as a lead.
 
 ## Dependencies
 
 De Bruijn's asymptotic (2) for the count of $k$-smooth integers up to
 $k^\alpha$ (N. G. de Bruijn, Indag. Math. 13 (1951), 50--60, the paper's
 [1]).
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0962/_index|Problem 962]]: Erdős's 1976 bounds
-  for the inverse function of $k(n)$, his conjecture (7), which is the
-  problem's displayed question, and his remark that (6) is "fairly sharp".

@@ -61,9 +61,12 @@ pair. The lower bounds on all three thresholds then prove the equivalences.
 **Dependencies.** Elementary divisibility and [[erdos_1974_remarks_problems_number_theory/remark_p199]]. No asymptotic
 estimate is used.
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0770/_index|#770]] and
-[[../wiki/problems/integer_sequences/E0820/_index|#820]]. In particular, the infinitely-often
-question about value three is shared by the two problems. A subexponential
-upper bound for the gcd, such as the
-[[bugeaud_corvaja_zannier_2003_gcd_upper_bound/theorem|BCZ theorem]],
-does not by itself prove that the gcd equals one infinitely often.
+A subexponential upper bound for the gcd, such as the
+[[bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|BCZ theorem]], does not by
+itself prove that the gcd equals one infinitely often.
+
+**Bears on.** Context for
+[[../wiki/theory/g0_cycles/L337_necklace_gcd_package/_index|L337]], whose
+cross-level divisor law makes the gcd of two ladder denominators divide
+$\gcd(2^d-1,3^d-1)$, so the condition above, at $n=d$, makes them coprime. The
+card's Bears on section gives the details; no corpus page consumes this result.

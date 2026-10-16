@@ -144,4 +144,6 @@ supremum. The older problem's maximum notation, its finite
 nonattainment, and the endpoint $\epsilon_1=1$ are treated separately
 in the linked compilation addition.
 
-**Bears on.** [[../wiki/problems/covering_systems/E1190/_index|Problem 1190]].
+**Bears on.** [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+context only, on disjoint residue-class families; the source card states
+the tie.

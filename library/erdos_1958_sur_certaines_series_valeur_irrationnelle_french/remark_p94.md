@@ -1,10 +1,10 @@
 ---
 name: erdos_1958_sur_certaines_series_valeur_irrationnelle_french/remark_p94
-title: "Remark on p. 94: three prime series left unresolved, among them the series of problem 251"
+title: "Remark on p. 94: three prime series left unresolved"
 desc: |
   Records the three series with prime terms whose irrationality Erdős says
-  he could not prove, the second being the series of problem 251, with the
-  pointer to the 1957 note for similar series.
+  he could not prove, the second being the sum of p_n over 2 to the n, with
+  the pointer to the 1957 note for similar series.
 created: 2026-09-17T07:55:00Z
 updated: 2026-10-05T05:52:35Z
 ---
@@ -33,16 +33,20 @@ Math. 19 (1957), 212--219, filed as
 that note treats $\sum1/t^{\varphi(n)}$, $\sum1/t^{\sigma(n)}$ and lacunary
 series $\sum1/t^{n_k}$, not these three.
 
-## Relation to problem 251
+## The base-2 series
 
-The second series is exactly problem 251, which Bloom's catalog labeled open.
-Section 3 of the paper (p. 99) returns to it as the case $q_n=2$ of the
+Section 3 of the paper (p. 99) returns to the second series as the case
+$q_n=2$ of the
 [[erdos_1958_sur_certaines_series_valeur_irrationnelle_french/theorem_section_3|section 3 theorem]]
 that "m'échappe entièrement", and the 1988 survey repeats the expectation
 on
 [[erdos_1988_irrationality_certain_series_problems_results/problem_p103|its p. 103]]
-("This is probably very difficult already for $k=1$"). The first and third
-series are not erdosproblems.com problems, and this library records no result on
-either.
+("This is probably very difficult already for $k=1$"). This library records
+no result on the first and third series.
 
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]].
+**Bears on.**
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/hop_cancellation_chain/_index|L527's hop-cancellation lead]]:
+context only; the second series is the constant-radix case that the section 3
+method leaves open, as the
+[[erdos_1958_sur_certaines_series_valeur_irrationnelle_french/_index|source card]]
+says.

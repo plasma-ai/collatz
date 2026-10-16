@@ -1,15 +1,20 @@
 ---
 name: konieczny_2016_sets_recurrence_as_bases_positive_integers
+title: "Konieczny (2016): Sets of recurrence as bases for the positive integers"
 desc: |
-  Answers Erdős's question negatively for sets of n with alpha n^2 near an
-  integer being bases of order two, for sqrt2 and almost all alpha, and
-  proves they are almost bases.
+  For irrational alpha, {n : ||alpha n^2|| < eps(n)} is an almost basis of
+  order 2 for slowly decaying eps, but for eps(n) -> 0 not a basis of order 2
+  for sqrt2, quadratic irrationals and almost all alpha, with continued
+  fractions and irrationality measures setting the bounds. Context and a
+  possible technique for the corpus's {n alpha} discrepancy sources.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T17:47:53Z
 ---
 
-# konieczny_2016_sets_recurrence_as_bases_positive_integers
+# Konieczny (2016): Sets of recurrence as bases for the positive integers
 
 [[_index|..]]
 
@@ -118,21 +123,6 @@ clause on the page images of the print; the proofs of Lemmas 1.1 and 1.2 and
 Proposition 1.3 were followed, the others read in outline. Nothing here is
 independently reviewed.
 
-**Bears on.** [[../wiki/problems/additive_bases/E1147/_index|#1147]]: the
-problem asks whether $\{n\ge1:\|\alpha n^2\|<1/\log n\}$ is a basis of
-order $2$ for irrational $\alpha>0$.
-[[konieczny_2016_sets_recurrence_as_bases_positive_integers/proposition_1_3|Proposition 1.3]]
-(p. 6) says it is not for $\alpha=\sqrt2$, the paper's negative answer to
-[[konieczny_2016_sets_recurrence_as_bases_positive_integers/question_1|Question 1]],
-and
-[[konieczny_2016_sets_recurrence_as_bases_positive_integers/theorem_a4|Theorem (A4 reiterated)]]
-(p. 4) says it is not for $\alpha$ outside a Lebesgue-null set or in
-$\mathbb Q[\sqrt d]\setminus\mathbb Q$, since $1/\log n\to0$. A2
-([[konieczny_2016_sets_recurrence_as_bases_positive_integers/proposition_2_9|Proposition 2.9]])
-gives bases of order $2$ for uncountably many $\alpha$ only above a rate the
-paper does not compare with $1/\log n$, so the paper decides nothing for the
-remaining $\alpha$.
-
 **Results.**
 
 - [[konieczny_2016_sets_recurrence_as_bases_positive_integers/question_1|Question 1]]
@@ -165,3 +155,30 @@ remaining $\alpha$.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result. The
+corpus meets equidistribution mod 1 in the linear rotation by $\log_23$:
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|the burst-energy-floor route]]
+reads its cheap-window counts through the one-sided bounded-remainder
+criterion of [[ying_zheng_2022_bounded_remainder/_index|Ying–Zheng (2022)]],
+a divisibility condition on the convergent denominators along one parity of
+index, and
+[[../wiki/research/spine_potential/g1_tower_kill_l527/doors/kesten_timetable_discrepancy/_index|the walled Kesten-timetable door]]
+played the bounded-remainder machinery of
+[[kesten_1966_bounded_remainder/_index|Kesten (1966)]] against the deep-horn
+timetable. This paper works one degree up, on $\|\alpha n^2\|$, with the same
+rational-approximation tools: an odd $N$ with $N\alpha$ within $(1-\delta)/(kN)$
+of $m/k$, $k$ even and $m$ odd, is not a sum of two elements of the set
+([[konieczny_2016_sets_recurrence_as_bases_positive_integers/lemma_1_1|Lemma 1.1]]);
+the bases of
+[[konieczny_2016_sets_recurrence_as_bases_positive_integers/proposition_2_9|Proposition 2.9]]
+come from divisibility of the convergent denominators and partial quotients
+along even and odd indices; and the complement bounds of
+[[konieczny_2016_sets_recurrence_as_bases_positive_integers/theorem_2_6|Theorem 2.6]]
+depend on whether $\alpha$ has finite irrationality measure or is badly
+approximable. Its only linear statement is the degree-one remark on p. 2,
+whose details it leaves to the reader. It proves nothing about $\log_23$,
+about the discrepancy of $\{n\alpha\}$ or about bounded remainder sets, and
+no claim or lead cites it.

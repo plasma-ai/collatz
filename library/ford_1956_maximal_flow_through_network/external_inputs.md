@@ -76,5 +76,4 @@ The
 has a different directed integer algorithm and a Hitchcock transportation
 argument. Neither proof is duplicated here. This source unit makes no
 claim about general irrational-capacity augmentation termination, modern
-complexity, numerical implementation, formal verification or a numbered
-Erdős problem's status.
+complexity, numerical implementation or formal verification.

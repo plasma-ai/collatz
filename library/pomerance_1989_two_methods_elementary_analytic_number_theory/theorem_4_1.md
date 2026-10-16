@@ -47,15 +47,3 @@ bound.
 None in this paper beyond the estimates in the proof of Theorem 3.1. The
 same argument proves Lemma 5.2, used for
 [[pomerance_1989_two_methods_elementary_analytic_number_theory/theorem_5_1|Theorem 5.1]].
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0821/_index|Problem 821]]: the
-  problem's $g(n)$ is the paper's $N(n)$, and the problem asks whether for
-  every $\epsilon>0$ infinitely many $n$ have $g(n)>n^{1-\epsilon}$.
-  Theorem 4.1 is an upper bound and does not answer that question; it shows
-  only that no $n\le x$ has more than $x/L(x)^{1+o(1)}$ preimages. The lower
-  bounds the paper gives are on the pages of
-  [[pomerance_1989_two_methods_elementary_analytic_number_theory/theorem_4_4|Theorem 4.4]]
-  and
-  [[pomerance_1989_two_methods_elementary_analytic_number_theory/theorem_4_6|Theorem 4.6]].

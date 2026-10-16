@@ -64,9 +64,14 @@ read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0344/_index|Problem 344]]: the paper
-  says (p. 62) that its proof of the square-root density conjecture,
-  [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/theorem_9_4|Theorem 9.4]],
-  requires Theorem 7.1; the only new step of that proof is
-  [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/lemma_9_3|Lemma 9.3]],
-  on subset sums of distinct integers.
+- [[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle equation]]:
+  remote context only; the
+  [[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/_index|source card]]
+  states the tie and its limits.
+
+Within the paper, the authors say (p. 62) that their proof of the square-root
+density conjecture,
+[[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/theorem_9_4|Theorem 9.4]],
+requires Theorem 7.1; the only new step of that proof is
+[[szemeredi_2005_long_arithmetic_progressions_sumsets_thresholds_bounds/lemma_9_3|Lemma 9.3]],
+on subset sums of distinct integers.

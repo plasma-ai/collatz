@@ -5,8 +5,8 @@ desc: |
   Erdős and Komornik's theorem that the consecutive gaps of the ordered finite
   sums of powers of q with digits 0, ..., m tend to zero for every m when
   1 < q <= 2^(1/4) and q is not the square root of the second Pisot number; the
-  m = 1 case is the first resolution of Problem 1096, on a range whose two
-  second-hand accounts the printed statement reconciles.
+  m = 1 case is the paper's affirmative answer to Problem 4 of the 1990
+  Bulletin paper.
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-07T15:58:30Z
 ---
@@ -43,19 +43,16 @@ gaps are known to tend to 0, their convergence rate becomes the question;
 the paper has only partial results, Proposition 3.4 giving an exponential
 rate for $q=\sqrt2$ and $m=1$.
 
-For $m=1$ the sequence $(y_k)$ is the sequence $(x_k)$ of Problem 1096, and
-the introduction (p. 57) announces the case, $y_{k+1}-y_k\to0$ for every
-$q$ between 1 and $2^{1/4}$ "except possibly the square root of the second
-Pisot number $\sqrt{p_2}\approx1.175$", after naming the question as
+For $m=1$ the introduction (p. 57) announces the case, $y_{k+1}-y_k\to0$ for
+every $q$ between 1 and $2^{1/4}$ "except possibly the square root of the
+second Pisot number $\sqrt{p_2}\approx1.175$", after naming the question as
 "raised in [4], Problem 4", the 1990 Bulletin paper's
 [[erdos_1990_characterization_unique_expansions_related_problems/problem_4|Problem 4]],
 and saying "One of the purposes of this paper is to give an affirmative
 answer to this question." Numerically $2^{1/4}\approx1.1892$,
 $\sqrt{p_1}\approx1.1510$ and $\sqrt{p_2}\approx1.1749$ ($p_1$ the real root
-of $x^3=x+1$, $p_2$ the real root above 1 of $x^4=x^3+1$; the problem page
-and erdosproblems.com write $q_0$ and $q_1$ for these), so the theorem covers
-every $q$ in $(1,\sqrt{p_2})\cup(\sqrt{p_2},2^{1/4}]$, and the problem's
-$\epsilon$ may be any number at most $\sqrt{p_2}-1\approx0.175$.
+of $x^3=x+1$, $p_2$ the real root above 1 of $x^4=x^3+1$), so the theorem
+covers every $q$ in $(1,\sqrt{p_2})\cup(\sqrt{p_2},2^{1/4}]$.
 
 **Source.** P. Erdős and V. Komornik, *Developments in non-integer bases*,
 Acta Math. Hungar. 79 (1998), no. 1--2, 57--83; Theorem IV and Remark (a)
@@ -137,13 +134,3 @@ $p_3\approx1.443$, $p_5\approx1.502$ and $p_6\approx1.534$ are the paper's
 $\sqrt{p_2}\approx1.175$, p. 57) and is computed here, and $p_1$, $p_2$ and
 $p_3$ were recomputed here as the real roots above 1 of $x^3-x-1$,
 $x^4-x^3-1$ and $x^5-x^4-x^3+x^2-1$.
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E1096/_index|Problem 1096]]: the first resolution of the
-  problem, in the paper's own words an "affirmative answer" to the question
-  of the 1990 Problem 4; with $m=1$, $x_{k+1}-x_k\to0$ for every
-  $1<q\le2^{1/4}$ other than $\sqrt{p_2}$, hence for every $q$ in
-  $(1,1+\epsilon)$ with $\epsilon\le\sqrt{p_2}-1\approx0.175$. The printed
-  range is the one Feng's introduction reports; erdosproblems.com's range
-  $(1,\sqrt{q_1})$ is its part below the excluded point.

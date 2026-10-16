@@ -67,8 +67,6 @@ None in this paper; the algorithm modifies Borwein and Loring's Algorithm 2
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0261/_index|Problem 261]]: with
-  the case $n=1$ from Theorem 2.5, every $n\le10^4$ has the property of the
-  problem's second question, $n/2^n$ being a sum of at least two distinct
-  terms $a/2^a$. The theorem says nothing about $n>10^4$ and leaves the
-  second question open; it does not address the first or the third.
+Context only, for [[../wiki/theory/g0_cycles/_index|the cycle area]]; the
+[[tengely_2020_diophantine_equation_erdos_graham/_index|source card]] states
+the tie.

@@ -134,7 +134,3 @@ Exponents zero and the empty product $h=1$ are allowed. This last step
 requires finite support $S$ separately; a bound at each point alone does
 not provide it. That support is proved in
 [[ailon_2004_torsion_points_curves_common_divisors/theorem_3|Theorem 3]].
-
-**Bears on.** The polynomial matrix analog of the gcd questions in
-[[../wiki/problems/integer_sequences/E0820/_index|Problem 820]] and, contextually,
-[[../wiki/problems/integer_sequences/E0770/_index|Problem 770]].

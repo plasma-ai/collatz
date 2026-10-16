@@ -49,14 +49,9 @@ None stated.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0377/_index|Problem 377]]: the
-  problem asks whether $f(n)$ is bounded; the paper notes that a bounded
-  $f$ would give (7) "for any $c>1-\epsilon$", read above as
-  $c=1-\epsilon$. (7) itself does not bound $f$.
-- [[../wiki/problems/integer_sequences/E0726/_index|Problem 726]]: the
-  paper states the problem's conjecture
-  ([[erdos_1975_prime_factors/conjecture_p90_starred_sum|starred sum]])
-  "in this connection" right after (7). By the digit criterion (1) of p. 84,
-  each prime $p\le n$ with $n\equiv r\pmod p$, $p/2<r<p$, divides
-  $\binom{2n}{n}$, so the problem's sum is part of the sum in (7); this is
-  an observation of this page, and (7) gives no bound on the problem's sum.
+- [[erdos_1975_prime_factors/conjecture_p90_starred_sum|Starred-sum conjecture]]:
+  the paper states it "in this connection" right after (7). By the digit
+  criterion (1) of p. 84, each prime $p\le n$ with $n\equiv r\pmod p$,
+  $p/2<r<p$, divides $\binom{2n}{n}$, so the starred sum is part of the sum
+  in (7); this is an observation of this page, and (7) gives no bound on the
+  starred sum.

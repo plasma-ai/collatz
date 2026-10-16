@@ -56,13 +56,3 @@ consider the interval $[0,\pi/d)$, where $d=K^N$. Its expected share of
 zeros is $1/2$, but it holds the $N+1$ copies of the positive zero, so the
 discrepancy is at least $N+1/2$. A bound $C\sqrt{\nu(f)\log M(f)}$ would
 give $N+1/2\le C\sqrt{(N+2)\log3}$, false for large $N$.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E0990/_index|Problem 990]]: the problem asks
-  whether the discrepancy of the root arguments over every interval is
-  $\ll(n\log M)^{1/2}$, with $n$ the number of nonzero coefficients and $M$
-  as above. The theorem says no absolute constant gives this bound over the
-  half-open intervals $[\alpha,\beta)$, and the paper states that this
-  answers the question Erdős raised (p. 1). The paper also cites Hayman's
-  bound $\nu(f)-1$ for the same discrepancy (p. 21).

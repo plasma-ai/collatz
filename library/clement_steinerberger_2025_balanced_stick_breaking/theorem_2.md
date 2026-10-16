@@ -62,12 +62,8 @@ on p. 9). Section 2 (pp. 3--9) proves Theorem 3 for the van der Corput
 sequence through an ordering lemma (Lemma 1, p. 4) and Lemmas 2--4
 (p. 5); Section 3 (pp. 9--11) proves it for the golden-ratio sequence
 through the three-distance structure of the Kronecker sequence (Lemma 5,
-p. 9). Not reconstructed here. The derivation of Theorem 2 from Theorem
-3, with the quantifiers made explicit and the literal $r=1$ case of both
-statements recorded as false, is reconstructed (author-recorded,
-unreviewed) at
-[[../wiki/research/erdos_1221/clst25_theorem_2_reconstruction|its reconstruction page]];
-the proofs of Theorem 3 remain unreconstructed.
+p. 9). Not reconstructed here. Read literally, the $r=1$ case of both
+statements is false.
 
 ## Dependencies
 
@@ -76,12 +72,16 @@ sequences; the paper's own short-interval discrepancy estimates.
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E1221/_index|Problem 1221]]: with
-  $\mu_r=\inf_a\limsup_nM_n^r(a)/m_n^r(a)$ this gives
-  $\mu_r\le1+c\log r/r$ for every $r\ge2$ (an authored one-line remark; at
-  $r=1$ the printed statement would give $\mu_1\le1$, while $\mu_1=2$), so
-  $r(\mu_r-1)\le c\log r$: the third expression of the de Bruijn--Erdős
-  conjecture grows at most logarithmically if it grows at all. The 1949
-  lower bound is
-  [[debruijn_erdos_1949_sequences_points_circle/inequality_5_7|(5.7)]],
-  $\mu_r\ge1+1/r$.
+With $\mu_r=\inf_a\limsup_nM_n^r(a)/m_n^r(a)$ this gives
+$\mu_r\le1+c\log r/r$ for every $r\ge2$ (an authored one-line remark; at
+$r=1$ the printed statement would give $\mu_1\le1$, while $\mu_1=2$), so
+$r(\mu_r-1)\le c\log r$: the third expression of the de Bruijn--Erdős
+conjecture grows at most logarithmically if it grows at all. The 1949
+lower bound is
+[[debruijn_erdos_1949_sequences_points_circle/inequality_5_7|(5.7)]],
+$\mu_r\ge1+1/r$.
+
+In the corpus, Theorem 3's short-interval count is context for
+[[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors/r_b_uniform_intercept_timing/_index|L441's uniform-intercept timing door]];
+the [[clement_steinerberger_2025_balanced_stick_breaking/_index|source digest]]
+states the tie.

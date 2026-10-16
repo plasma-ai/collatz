@@ -63,9 +63,9 @@ structure. Nothing here is independently reviewed.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0243/_index|Problem 243]]: the
-  problem's hypothesis $a_n/a_{n-1}^2\to1$ gives (i), and Theorem 3 then
-  gives the problem's conclusion for every such sequence that also
-  satisfies (ii$''$). Sequences for which the limit superior in (ii$''$) is
-  positive are not covered. The problem's claim page for this paper
-  records the theorem as a partial result.
+No corpus page uses this result. The
+[[erdos_1964_irrationality_certain_ahmes_series/_index|source card]]
+sets the paper's irrationality criteria beside the 2-adic questions of L527's
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/sparse_twist_minimal_fold/_index|sparse-twist minimal-fold lead]]
+and of
+[[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]].

@@ -48,11 +48,3 @@ splits layer by layer into relations supported on the sets $E\cap(t+H)$.
 
 - Lemma 2.10 (p. 336) and Corollary 2.7 (p. 335), the coset basis of the
   relations.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: a
-  layer-by-layer gluing rule for quasi-independent (dissociated) sets of
-  roots of unity, used in this paper to build large quasi-independent sets
-  (Theorem 4.1(4), Lemma 7.1); it concerns complex roots of unity only and
-  settles nothing about the problem.

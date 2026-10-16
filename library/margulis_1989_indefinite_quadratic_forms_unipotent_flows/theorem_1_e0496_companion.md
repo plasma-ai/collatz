@@ -88,9 +88,7 @@ Margulis's theorem.
 
 The tolerance, coordinate exclusions, absolute values and $3$-$4$-$5$
 replacement are compilation-supplied deductions. They are not claimed as
-additional clauses printed in Theorem 1. The result resolves the intended
-$\alpha>0$ variant of
-[[../wiki/problems/irrationality/E0496/_index|Problem 496]].
+additional clauses printed in Theorem 1.
 
 ## Source identity and remaining scope
 
@@ -98,7 +96,7 @@ This Banach Center paper is distinct from Margulis's *Discrete Subgroups and
 Ergodic Theory*, in *Number Theory, Trace Formulas and Discrete Groups*
 (1989), 377--398, DOI
 [10.1016/B978-0-12-067570-8.50029-9](https://doi.org/10.1016/B978-0-12-067570-8.50029-9).
-The latter is the legacy [Ma89] Oslo chapter. Its exact full text remains
+The latter is the Oslo chapter. Its exact full text remains
 unavailable in the retained acquisition record; metadata alone supply no
 theorem locator or proof. This accessible paper does not count as acquiring
 that chapter. Ji's survey is secondary confirmation, not the primary theorem
@@ -109,4 +107,7 @@ theorem and awaits independent strong review. Full Margulis proof
 compilation, exact Oslo acquisition and formal verification remain distinct
 tasks; no such credit is assigned here.
 
-**Bears on.** [[../wiki/problems/irrationality/E0496/_index|Problem 496]].
+**Bears on.** Context for [[dynamics_rigidity|the measure-rigidity shelf]], as
+the
+[[margulis_1989_indefinite_quadratic_forms_unipotent_flows/_index|source card]]
+states.

@@ -41,7 +41,3 @@ p. 4, Lemma 4.1 and its residue-counting input `card_filter_mod_le`.
 This supplies the complete elementary counting proof underlying the
 source's finite, rational and integer formulations. No external
 non-elementary theorem or Lean execution is used in this deduction.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]].

@@ -74,7 +74,3 @@ claims a counterexample with $a_n=o(p_n)$.
 positive integers $b_n$ with $b_n=o(a_n^2)$ and $a_{2n}b_{2n}=o(na_n^2)$;
 Example 5.1 (p. 11): $\sum_{n\ge1}(p_n/n!)^k$ is irrational for every
 integer $k\ge1$ (a different series from $\sum p_n^k/n!$).
-
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]] (the monotone
-relatives of the problem's series; the theorem excludes bounded $a_n$
-through $p_n=o(a_n^2)$).

@@ -73,8 +73,7 @@ theorem with error term $O(ze^{-d\sqrt{\log z}})$.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0520/_index|Problem 520]]: this is
-  the Gaussian version of the random prime sum
-  $\sum_p f(p)\cos(t\log p)/p^{1/2+1/\log x}$ that the paper uses for
-  [[harper_2013_bounds_suprema_gaussian_processes_omega_results/corollary_3|Corollary 3]];
-  on its own it says nothing about the problem's sums.
+A possible tool for the [[probability|probability shelf]], not a consumed
+result; the
+[[harper_2013_bounds_suprema_gaussian_processes_omega_results/_index|source card]]
+says what it could supply and what it does not establish.

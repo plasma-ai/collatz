@@ -83,8 +83,7 @@ Theorem 5(ii)).
 
 ## Bears on
 
-[[../wiki/problems/covering_systems/E1189/_index|Problem 1189]]: part (i)
-makes $2^{p-1}p$ a primitive covering number for every odd prime $p$,
-the input from which
+Part (i) makes $2^{p-1}p$ a primitive covering number for every odd prime
+$p$, the input from which
 [[sun_2007_covering_numbers/corollary_1_3|Corollary 1.3]]
-answers the problem's last question.
+answers Erdős's 1980 question.

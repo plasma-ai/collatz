@@ -34,7 +34,10 @@ $m_i>1$, and $\min_i m_i=40$.
 
 The paper gives the result no theorem number; Section 1 (p. 1) restates it
 as a construction with minimum modulus $N=40$, improving the value $N=25$
-it attributes to Gibson (2006).
+it attributes to Gibson (2006). The theorem does not answer whether the least
+modulus of such systems can be arbitrarily large. The paper (p. 1) calls that
+question open and says its method leads the author to believe the answer is
+negative.
 
 ## Proof pointer
 
@@ -85,10 +88,7 @@ pages are cited here, is named on the
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0002/_index|Problem 2]]: the theorem
-  exhibits a covering system with distinct moduli whose least modulus is
-  $40$. If the least modulus of such systems is bounded, the bound is
-  therefore at least $40$. The theorem does not answer whether the least
-  modulus can be arbitrarily large. The paper (p. 1) calls that question
-  open and says its method leads the author to believe the answer is
-  negative.
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's
+nonlift_congruence_cover route]], as context for its congruence-cover design;
+the [[nielsen_2009_covering_system_smallest_modulus_40/_index|source card]]
+states the tie.

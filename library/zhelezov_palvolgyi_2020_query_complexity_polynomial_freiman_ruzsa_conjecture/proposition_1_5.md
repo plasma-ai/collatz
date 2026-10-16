@@ -53,7 +53,7 @@ read on p. 6.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]:
-  background only. The construction concerns $k$-fold sums and products as
-  $k$ grows; it is not a counterexample to the problem's $k=2$ question and
-  gives no bound for it.
+- [[../wiki/research/g0_cycles/real_relaxation_barrier_l5/doors/s_unit_subspace_recast/_index|L5's S-unit door]]:
+  background only; the
+  [[zhelezov_palvolgyi_2020_query_complexity_polynomial_freiman_ruzsa_conjecture/_index|source card]]
+  states the tie.

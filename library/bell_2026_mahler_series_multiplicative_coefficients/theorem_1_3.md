@@ -72,9 +72,7 @@ $$
 These values form an infinite set, for each fixed integer $r\ge0$,
 contradicting eventual periodicity. Thus
 $\sum_{n\ge1}\varphi(n)x^n$ is not $k$-Mahler for any $k\ge2$.
-The [[../wiki/research/leads/totient_binary_series/analytic_sources|research account]]
-details this deduction and separates it from an assertion about its
-value at $x=1/2$. Its applicable regularity branch is Proposition 5.1,
+The applicable regularity branch here is Proposition 5.1,
 since $\varphi(q^2)-\varphi(q)^2=q-1\ne0$ at every prime $q$.
 
 The complete statement was compared with the source image; the
@@ -82,5 +80,7 @@ definitions and proof assembly were read. This is an author extraction
 and specialization, with no independent review or native tier.
 Full source-proof reconstruction and its review remain outstanding.
 
-**Bears on.** [[../wiki/problems/irrationality/E0249/_index|Problem 249]], through the
-functional obstruction above, not a resolution of its value question.
+**Bears on.** [[../wiki/theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699's Mahler bridge]]:
+context only, as the
+[[bell_2026_mahler_series_multiplicative_coefficients/_index|source record]]
+says.

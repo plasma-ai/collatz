@@ -67,11 +67,8 @@ Theorem 4.1 (ii).
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: no
-  application. The theorem concerns forms in $n+1\ge3$ variables, at least
-  $n+2$ forms $F_i$ besides $G$, all absolutely irreducible and in general
-  position, and concludes about one value dividing another. The problem
-  concerns the values of the one-variable polynomials $\binom xi$ and
-  $\binom xj$, of which $\binom xj$ is reducible, and asks for a large common
-  prime factor. The source card's Relation to E699 section records the
-  comparison.
+Context for the gcd form of the cycle question,
+[[../wiki/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|the G0 shell's gcd upper-bound door]],
+as the
+[[rousseau_et_al_2024_divisibility_polynomials_degeneracy_integral_points/_index|source card]]
+explains; no claim or lead cites it.

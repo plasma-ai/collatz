@@ -52,7 +52,7 @@ here is independently reviewed.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: a necessary
-  condition only. Any partition of a group into cosets of subgroups with
-  pairwise different indices must have reciprocal indices summing to 1;
-  the theorem does not show that two indices must be equal.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context for its residue-class partitions of $\mathbb Z$, as the
+  [[korec_znam_1977_disjoint_covering_groups_cosets/_index|source card]]
+  explains; not consumed.

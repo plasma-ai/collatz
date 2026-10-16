@@ -1,17 +1,20 @@
 ---
 name: graham_1977_extremal_density_theorems_linear_forms
+title: "Graham–Witsenhausen–Spencer (1977): On extremal density theorems for linear forms"
 desc: |
-  Introduces the critical density of a system of linear forms, proves the
-  density 1 minus 1/n for augmented arithmetic progressions, derives a
-  series formula for the largest density of a set with no triple n, 2n,
-  3n, and asks whether that density is irrational, the question of
-  problem 168.
+  Defines the critical density of a system of linear forms, proves the
+  density 1 - 1/n for augmented arithmetic progressions, and writes the
+  largest density of a set with no triple n, 2n, 3n as a series over the
+  3-smooth numbers 2^a 3^b. Context for the 2-3 multiplicative skeleton of
+  the cycle equation; no claim consumes it.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T10:30:00Z
-updated: 2026-10-08T14:30:02Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# graham_1977_extremal_density_theorems_linear_forms
+# Graham–Witsenhausen–Spencer (1977): On extremal density theorems for linear forms
 
 [[_index|..]]
 
@@ -19,7 +22,7 @@ updated: 2026-10-08T14:30:02Z
 largest subsets of [1, N] with no triple n, 2n, 3n have a limiting density,
 equal to one third of the sum of 1/d_k over the indices k at which the
 extremal count on the first k 3-smooth numbers grows; they ask whether this
-density is irrational, the question of Problem 168.
+density is irrational.
 
 [[graham_1977_extremal_density_theorems_linear_forms/theorem_1|theorem_1]]: Graham, Witsenhausen and Spencer's extremal theorem for augmented
 arithmetic progressions: every subset of the first N integers with more
@@ -36,8 +39,7 @@ with the remark that the Section 4 arguments prove it.
 
 R. L. Graham, H. S. Witsenhausen and J. H. Spencer, *On extremal density
 theorems for linear forms*, in *Number Theory and Algebra*, Academic Press, New
-York, 1977, pp. 103--109. The offprint prints the authors in this order; the
-problem page lists them as Graham, Spencer and Witsenhausen.
+York, 1977, pp. 103--109. The offprint prints the authors in this order.
 
 The copy read for this card is an image-only scan of the offprint (seven
 pages, distilled in 2005, no text layer; physical PDF p. $n$ is printed p.
@@ -108,18 +110,6 @@ of Theorem 1 and the derivation of (11) and (12) were read for their structure,
 not checked line by line; Theorem 2 and the values of Section 6 are asserted in
 the paper without proof. Nothing has been independently reviewed.
 
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0168/_index|#168]]: a set with no
-triple $\{n,2n,3n\}$ is exactly an $\{x,2x,3x\}$-free set, so
-[[graham_1977_extremal_density_theorems_linear_forms/equation_12|equations (11) and (12)]]
-(pp. 107--108) show that the problem's limit exists and equal it to
-$\delta(\{x,2x,3x\})$, given as the series (12) over the set $K(\mathscr L)$
-determined by the extremal counts $f(k)$ on the $3$-smooth numbers; the paper
-tabulates $f(k)$ for $k\le36$ and raises the irrationality question that the
-problem repeats. It does not determine $K(\mathscr L)$ or evaluate the limit,
-and it leaves the irrationality question open.
-[[graham_1977_extremal_density_theorems_linear_forms/theorem_2|Theorem 2]]
-(p. 109) contains this case and adds nothing to it.
-
 **Results.** Labels and pages are those of the printed volume.
 
 - [[graham_1977_extremal_density_theorems_linear_forms/theorem_1|Theorem 1]]
@@ -138,3 +128,16 @@ and it leaves the irrationality question open.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, not a consumed result. The paper's objects are the
+3-smooth numbers $2^a3^b$ in increasing order and, for $t$ prime to $6$, the
+classes $[1,N]\cap t\cdot\{2^a3^b\}$ that partition $[1,N]$, each triple
+$t',2t',3t'$ lying inside one class (Section 4, p. 107). The same two-prime
+skeleton carries
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle equation]]
+$x_0(2^n-3^k)=\sum_i3^{k-i}2^{q_i}$, whose right side is a sum of 3-smooth
+numbers. The paper asks only an extremal density question on that skeleton:
+it proves nothing about sums of 3-smooth numbers, about $2^n-3^k$ or about the
+Collatz map, and no claim or lead cites it.

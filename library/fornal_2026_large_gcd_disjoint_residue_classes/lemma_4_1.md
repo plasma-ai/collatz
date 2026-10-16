@@ -118,6 +118,3 @@ loops. The upper-bound application preserves that convention in
 **Dependencies.** [[fornal_2026_large_gcd_disjoint_residue_classes/graph_weights|The divisor classes and weights]].
 The structural proof itself uses only the pairwise gcd bound; the
 residue disjointness condition enters later through CRT.
-
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]], through
-[[fornal_2026_large_gcd_disjoint_residue_classes/corollary_1_2|Corollary 1.2]].

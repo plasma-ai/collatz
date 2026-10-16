@@ -83,7 +83,8 @@ theorem on inhomogeneous approximation.
 
 ## Bears on
 
-- [[../wiki/problems/discrepancy/E0255/_index|Problem 255]]: the Theorem is
-  the source of the countability statement of
-  [[schmidt_1972_irregularities_distribution/corollary_p64|the Corollary on p. 64]],
-  whose page states the relation to the problem.
+Context only, beside the
+[[kesten_1966_bounded_remainder/_index|Kesten (1966)]] bounded-remainder
+characterization; the
+[[schmidt_1972_irregularities_distribution/_index|source card]] states the
+tie.

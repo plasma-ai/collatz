@@ -4,7 +4,7 @@ title: "Section 6 conjecture (p. 17): r(Λ_r − 1), r(1 − λ_r) and r(μ_r �
 desc: |
   The closing conjecture of the note, that r(Λ_r − 1), r(1 − λ_r) and
   r(μ_r − 1) tend to infinity with r, with its normalization defect and the
-  mean-normalized reading recorded; the question behind Problem 1221.
+  mean-normalized reading recorded.
 created: 2026-09-28T03:00:00Z
 updated: 2026-10-07T15:37:17Z
 ---
@@ -30,7 +30,7 @@ $$
 third part alone, as the conjecture that $r(\mu_r-1)$ is unbounded, and
 adds that the "just distributions" theorem of van Aardenne-Ehrenfest
 (Proc. 48 (1945), 266--271 = Indag. Math. 7 (1946), 71--76) would follow
-from it. erdosproblems.com's Problem 1221 reproduces the Section 6 wording.
+from it.
 
 **Source.** N. G. de Bruijn and P. Erdős, *Sequences of points on a
 circle*, Proc. 52 (1949), 14--17; Section 6 on printed p. 17 and the
@@ -76,18 +76,9 @@ and $1$, so that each part asks whether a bounded lower bound can be
 replaced by one that grows. This is the reading the later literature
 adopts (Korsky's 2026 preprint restates the conjecture as
 $\bar A_r-r\to\infty$, $r-\underline A_r\to\infty$, $r(\mu_r-1)\to\infty$, a
-corrected paraphrase rather than the note's wording), and the reading
-the community database marks the erdosproblems.com statement as needing
-("ambiguous statement"; a missing factor of $r$).
+corrected paraphrase rather than the note's wording).
 
 ## Dependencies
 
 The three bounds of Sections 3--5 for the analysis above; none for the
 conjecture itself.
-
-## Bears on
-
-- [[../wiki/problems/analysis/E1221/_index|Problem 1221]]: this passage is the problem.
-  The erdosproblems.com wording inherits the normalization slip; the problem
-  page shows the mean-normalized form as its modified Statement and records the
-  2026 preprint that claims all three parts of it.

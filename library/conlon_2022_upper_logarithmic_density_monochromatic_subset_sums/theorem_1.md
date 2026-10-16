@@ -89,13 +89,3 @@ Theorem 6.1 of
 [[conlon_2021_subset_sums_completeness_colorings/_index|Conlon, Fox and Pham, Subset sums, completeness and colorings]]
 (arXiv:2104.14766, a preprint), for the lower bound; the upper bound is
 self-contained.
-
-## Bears on
-
-- [[../wiki/problems/ramsey_theory/E1211/_index|Problem 1211]]: the problem's quantity is
-  $c_2$ in the paper's notation, and the theorem determines it as
-  $(2+\sqrt3)/4$, with the coloring of $n$ by
-  $\lfloor\log_{2+\sqrt3}\log n\rfloor$ modulo $2$ as a partition attaining
-  it; the bound for $r\ge3$ and its
-  conjectured tightness (Conjecture 10, p. 9) are context, not the
-  problem.

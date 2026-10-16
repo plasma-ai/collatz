@@ -76,10 +76,12 @@ $p$-complement theorem and the conjecture for pyramidal groups
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: for a
-  finite group, cosets of different sizes are cosets of subgroups of
-  different indices, so the theorem says that no group of order below $1440$
-  has an exact covering by two or more cosets of pairwise different sizes.
-  It says nothing about larger groups. The problem page records the theorem
-  on the
-  [[../wiki/problems/covering_systems/E0274/claims/2018_03_09_margolis_schnabel|Margolis and Schnabel claim page]].
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context only, as the
+  [[margolis_2019_herzog_schonheim_conjecture_small_groups/_index|source card]]
+  says.
+
+For a finite group, cosets of different sizes are cosets of subgroups of
+different indices, so the theorem says that no group of order below $1440$
+has an exact covering by two or more cosets of pairwise different sizes. It
+says nothing about larger groups.

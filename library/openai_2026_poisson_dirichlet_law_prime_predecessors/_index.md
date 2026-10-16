@@ -1,16 +1,20 @@
 ---
 name: openai_2026_poisson_dirichlet_law_prime_predecessors
+title: "OpenAI (2026): The Poisson–Dirichlet law for prime predecessors"
 desc: |
   A 74-page release manuscript claiming the Poisson-Dirichlet law for the
   ordered prime factors of p-1 over primes p up to x (the Ford-Konyagin-Luca
   conjecture) by two marked correlation estimates and size-biased sampling;
-  it touches Problems 821 and 1057 only through the smooth-prime counts implied.
+  unrefereed, claims checked. Weak primitive-root context: the orders of 2
+  and 3 modulo p divide p-1.
+tags: []
+sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# openai_2026_poisson_dirichlet_law_prime_predecessors
+# OpenAI (2026): The Poisson–Dirichlet law for prime predecessors
 
 [[_index|..]]
 
@@ -229,54 +233,19 @@ PDF, its build files and the README; there is no verification folder.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0408/_index|Problem 408]]: input to a claimed resolution. Theorem 2.1 of Plasma AI's 2026
-  preprint ([[plasma_ai_2026_normal_order_number_iterations_euler_s_function/_index|its card]]) extends
-  [[openai_2026_poisson_dirichlet_law_prime_predecessors/theorem_7_1|Theorem 7.1]]
-  to weights that depend jointly on all but one prime factor of $p-1$ and to
-  an explicit error near the boundary of the region. That is the input that
-  removes the Elliott--Halberstam-type hypothesis from the
-  Erdős--Granville--Pomerance--Spiro normal order of the number of totient
-  iterations. Unverified here; the claim is pending this corpus's review.
-- [[../wiki/problems/arithmetic_functions/E0821/_index|Problem 821]]: a claimed input
-  to the Erdős--Pomerance smooth-shifted-prime route recorded on the
-  [[baker_1998_shifted_primes_without_large_prime_factors/_index|Baker--Harman]]
-  and
-  [[lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/_index|Lichtman]]
-  cards (the page's references), not a claimed answer. The problem asks for
-  infinitely many $n$ with more than $n^{1-\epsilon}$ totient preimages; the
-  manuscript states no result about totient fibers and names that question
-  only as the origin (Erdős 1935, Pomerance 1980) of the smooth-shifted-prime
-  question. Its claimed consequence (1.3) gives, for every fixed $u$, a
-  positive proportion $\rho(u)$ of primes $p\le x$ with
-  $P^+(p-1)\le x^{1/u}$, stronger in form than the counts those cards
-  record, which reach one threshold each (Baker--Harman at $x^{0.2961}$,
-  Lichtman at $x^{0.2844}$) and whose corollaries, recorded on those cards,
-  turn each count into a fiber bound at that one threshold. The manuscript
-  draws no fiber conclusion, this corpus has not checked any transfer against
-  (1.3), and the fiber claim of the family is made by the companion S from
-  its own count. Nothing here is verified in this corpus, and the page's
-  status rests on acceptance evidence, not on this card.
-- [[../wiki/problems/integer_sequences/E1057/_index|Problem 1057]]: a claimed input
-  the page lacks. Theorem 1 of Alford, Granville and Pomerance gives
-  $C(x)\ge x^{EB}$ for every $E$ such that a positive proportion of primes
-  $p\le x$ have $P^+(p-1)\le x^{1-E}$ and every admissible progression
-  exponent $B$; the manuscript's consequence (1.3) would make every $E<1$
-  admissible, which is Erdős's conjecture recorded on the AGP card, so the
-  Carmichael exponent would become the best admissible $B$ alone. The
-  manuscript does not state this consequence; it mentions the AGP
-  construction in one sentence and claims no Carmichael count. The claim is
-  unverified here and the page's status rests on acceptance evidence.
-- [[alford_1994_infinitely_many_carmichael_numbers/_index|Alford, Granville and Pomerance (1994)]]:
-  if (1.3) holds as claimed, the set $\mathcal E$ of that card would be all
-  of $(0,1)$, the hypothesis side of its Theorem 1; the manuscript does not
-  state this and nothing is verified here.
-- [[baker_1998_shifted_primes_without_large_prime_factors/_index|Baker and Harman (1998)]]
-  and
-  [[lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/_index|Lichtman (2022)]]:
-  the manuscript cites both as the previous lower bounds $x/(\log x)^C$ at
-  thresholds $x^{0.2961}$ and $x^{0.2844}$ and claims, through (1.3), the
-  asymptotic $\pi(x)\rho(u)$ at every fixed threshold $x^{1/u}$, a stronger
-  claimed form, for the shift $a=1$ only, of their Theorems 1 and 1.1 (which
-  treat every fixed nonzero shift $a$) as counts of smooth shifted primes
-  (not of their totient or Carmichael corollaries, which need further inputs);
-  unverified here.
+**Bears on.** Weak context, not a consumed result. The orders of 2 and 3
+modulo a prime $p$ divide $p-1$, so the anatomy of $p-1$ over primes is the
+background of the corpus's primitive-root and order questions: the held
+[[openai_2026_primitive_roots_every_admissible_integer_base/_index|primitive-root preprint]]
+supplies primes with primitive root 2 to the Artin row of
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|the conditional-routes market under L315]],
+and
+[[../wiki/research/wall/wallk/anchored_census_transport_l273/leads/hasse_even_order_density/_index|the Hasse even-order lead]]
+uses the density of primes with even $\operatorname{ord}_p(2)$.
+[[openai_2026_poisson_dirichlet_law_prime_predecessors/theorem_1_1|Theorem 1.1]]
+claims the joint law of the largest prime factors of $p-1$ on the logarithmic
+scale and, through (1.3), the proportion of primes with $p-1$ smooth. It says
+nothing about which divisor of $p-1$ is the order of 2 or of 3, gives no count
+of primes with a prescribed order or primitive root, and concerns all primes
+up to $x$, not the prime divisors of a thin sequence such as $2^E-3^k$. The
+claims are unverified here, and no lead or claim consumes the manuscript.

@@ -64,10 +64,3 @@ compositeness was certified for each $n\le B$.
 ## Dependencies
 
 None within the paper.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E1113/_index|Problem 1113]]: the paper
-  does not mention the problem. The table records only that no prime was found
-  up to $B$; it does not show that any of the eight $k$ is a Sierpiński
-  number, nor that any lacks a finite covering set.

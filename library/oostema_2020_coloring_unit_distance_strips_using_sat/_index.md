@@ -1,14 +1,19 @@
 ---
 name: oostema_2020_coloring_unit_distance_strips_using_sat
+title: "Oostema–Martins–Heule (2020): Coloring unit-distance strips using SAT"
 desc: |
   Uses SAT solvers on tiled finite instances to find unit-distance colorings
   of infinite plane strips, raising the 5-color strip height to 1.70084.
+  Context for the corpus's SAT-backed certificate searches, such as L347's
+  finite-window UNSAT verdicts.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T15:54:55Z
 ---
 
-# oostema_2020_coloring_unit_distance_strips_using_sat
+# Oostema–Martins–Heule (2020): Coloring unit-distance strips using SAT
 
 [[_index|..]]
 
@@ -42,9 +47,7 @@ to 6 colors, and Table 3 (p. 11) the configurations needed at the best known
 heights. For 6 colors the authors could not match the known height 3.668 without
 scaling, and solved height 3.66 only in a relaxed instance in which each tile's
 colored part is shrunk to at most 0.6 of its edge length, leaving part of the
-strip uncolored. For problem 508 the review note records this as the closest
-direct precedent for using SAT to synthesize periodic tile colorings, while
-noting the result is a strip-height improvement, not a whole-plane 6-coloring.
+strip uncolored.
 
 Source: <https://www.cs.cmu.edu/~mheule/publications/LPAR23-CNP.pdf>.
 
@@ -65,12 +68,23 @@ printed pages. The optimality claim and the validity argument are informal in
 the paper and were not independently verified; the computations were not
 reproduced.
 
-**Bears on.**
-
-- [[../wiki/problems/discrete_geometry/E0508/_index|#508]]: the paper presents
-  strip coloring as related to the chromatic number of the plane (pp. 1-3).
-  Its colorings are of strips of bounded height, which give no bound on the
-  chromatic number of the plane, and it proves none.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context for the corpus's SAT-backed certificate searches, and at
+most a possible technique. The paper turns a question about an infinite strip
+into SAT instances on a bounded section of width 8 with monochromatic tiles,
+and reads candidate periodic patterns off the solver's solutions; its headline
+coloring is such a pattern, generalized and argued by hand. In the corpus,
+[[../wiki/theory/models_computation/L347_automatic_certificate_kills/_index|L347]]
+uses bounded SAT instances the other way: its threshold pumping makes UNSAT
+verdicts on a finite window of exponents rule out small automatic descent
+certificates at every threshold. With Heule a coauthor of both,
+[[yolcu_aaronson_heule_2021_automated_collatz/_index|Yolcu–Aaronson–Heule (2021)]]
+encode the Collatz map as a string rewriting system and prove restricted
+versions terminating with matrix interpretations searched by a SAT solver.
+The paper's bounded-strip computations are experimental reports and settle no
+infinite statement by themselves; no lead or claim consumes it, and no verdict
+changes.

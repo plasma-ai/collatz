@@ -50,7 +50,3 @@ The proof assumes $t\ge1$, which the paper says it is free to do (p. 11).
 ## Dependencies
 
 [[doorn_2026_completeness_exponentially_increasing_sequences/lemma_5|Lemma 5]], Lemmas 6 and 7 of the paper (pp. 6--7).
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0349/_index|Problem 349]]: every pair in this unbounded region gives a complete sequence.

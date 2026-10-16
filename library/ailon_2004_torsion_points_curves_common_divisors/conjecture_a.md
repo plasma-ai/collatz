@@ -40,7 +40,7 @@ proves a stronger conclusion for nonconstant complex polynomials. Its
 torsion-point argument does not prove the integer assertion.
 
 The introduction also cites the
-[[bugeaud_corvaja_zannier_2003_gcd_upper_bound/theorem|Bugeaud–Corvaja–Zannier bound]]:
+[[bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|Bugeaud–Corvaja–Zannier bound]]:
 for fixed independent integers $a,b>1$ and each $\varepsilon>0$,
 $\gcd(a^k-1,b^k-1)<\exp(\varepsilon k)$ for all sufficiently large $k$.
 This upper bound permits gcds larger than one and does not imply the
@@ -59,11 +59,7 @@ whereas even $k$ give $|a^k-1|$. For odd $a$ the odd-exponent gcd is two;
 such $a$ already violate $\gcd(a-1,-a-1)=1$. This parity qualification
 makes the source's brief example explicit.
 
-**Bears on.** The case $a=2,b=3$ is precisely the infinitely-often
-coprimality subquestion in
-[[../wiki/problems/integer_sequences/E0820/_index|Problem 820]]. The conjecture does not
-settle that problem's further estimates for $H(n)$. The same case is
-equivalent to $h(n)=3$ for infinitely many $n$ in
-[[../wiki/problems/integer_sequences/E0770/_index|Problem 770]], so it would
-answer that problem's second question negatively; it would not decide the
-density question or the third question.
+**Bears on.** Context, at $a=2,b=3$, for the gcd questions of
+[[../wiki/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|L372's BCZ gcd door]],
+as the [[ailon_2004_torsion_points_curves_common_divisors/_index|source card]]
+explains; no consumer uses the conjecture.

@@ -65,14 +65,3 @@ and Lemma 2 of the paper (p. 451).
 group theory, Comment. Math. Helv. 53 (1978), no. 3, 448--457,
 doi:10.1007/BF02566090; the edition read is named on the
 [[erdos_1978_new_results_probabilistic_group_theory/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/group_theory/E0543/_index|Problem 543]]: a lower
-  bound for cyclic groups in the paper's model. Since $\lambda=2^k/n$, the
-  condition $\lambda<b\log\log n$ reads $k<\log_2n+\log_2\log\log n+\log_2b$;
-  for such $k$, $k$ independent uniform elements of a cyclic group of order
-  $n$ leave some element unrepresented with probability tending to 1. The
-  problem takes a uniformly random $k$-element subset and asks whether
-  $f(N)\le\log_2N+o(\log\log N)$; the theorem does not decide that
-  question.

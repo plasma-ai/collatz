@@ -21,9 +21,11 @@ bound $\tau(2^k-1)\geq2^{\tau(k)-2}$ (the paper's (5), p. 4); the size of
 $\tau$ at highly composite numbers (the paper's (8), p. 5); Bang's
 primitive-divisor theorem.
 
-**Bears on.** [[../wiki/problems/divisors/E0893/_index|#893]]: the theorem
-gives $f(2n)/f(n)\to\infty$ only conditionally, under either of two
-conjectures the paper does not prove.
+**Bears on.** Context only for
+[[../wiki/theory/g0_cycles/L80_primitive_part_effectivity/_index|L80's cyclotomic factors]],
+as the [[kovac_2025_number_divisors_mersenne_numbers/_index|source card]]
+explains. The theorem gives $f(2n)/f(n)\to\infty$ only conditionally, under
+either of two conjectures the paper does not prove.
 
 ## Definitions and conjectures
 

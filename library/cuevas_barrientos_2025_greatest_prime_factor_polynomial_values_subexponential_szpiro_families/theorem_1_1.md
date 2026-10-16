@@ -64,8 +64,7 @@ of the paper; Theorem 1.5 (Murty and Pasten, reference [10], Thm. 7.1) and
 Theorem 1.6 (Pasten, reference [11], Cor. 16.3), both quoted on p. 4 from
 other papers.
 
-**Bears on.** No Erdős problem is linked to this result here; it is the
-input to
+**Bears on.** It is the input to
 [[cuevas_barrientos_2025_greatest_prime_factor_polynomial_values_subexponential_szpiro_families/theorem_1_3|Theorem 1.3]].
 
 **Living verification.** Needs review. The arXiv v3 PDF named above was

@@ -53,9 +53,7 @@ Lemmas 1 and 2 of the paper (pp. 3--6), stated on the
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: a
-  partition of any group into cosets of subgroups with pairwise different
-  indices yields one in a finite group with the same indices, so the
-  question for indices over all groups reduces to finite groups, as the
-  problem page states. The theorem does not decide whether such a partition
-  exists.
+- [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+  context for its residue-class partitions of $\mathbb Z$, as the
+  [[korec_znam_1977_disjoint_covering_groups_cosets/_index|source card]]
+  explains; not consumed.

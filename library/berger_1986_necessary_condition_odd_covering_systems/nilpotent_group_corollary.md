@@ -76,6 +76,8 @@ For Part II, which is formulated with aligned intervals, use the
 The arbitrary labelings used above need not map cosets in a noncyclic
 Sylow group to aligned intervals. The proof does not assert that they do.
 
-**Bears on.** General group background for
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]], whose congruence classes
-give covers of finite cyclic groups.
+**Bears on.** Context, not a consumed result, for
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/odd_frame_periodic_relaxation/_index|the odd-frame relaxation lead on L527]],
+as the
+[[berger_1986_necessary_condition_odd_covering_systems/_index|source card]]
+says.

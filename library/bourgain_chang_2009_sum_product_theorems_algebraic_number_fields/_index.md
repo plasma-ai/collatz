@@ -1,16 +1,20 @@
 ---
 name: bourgain_chang_2009_sum_product_theorems_algebraic_number_fields
-title: "Sum-product theorems in algebraic number fields"
+title: "Bourgain–Chang (2009): Sum-product theorems in algebraic number fields"
 desc: |
-  Develops a fixed-degree algebraic-number version of the few-products,
-  many-sums principle and isolates the degree barrier escaped by later real
-  counterexamples.
+  For sets of algebraic numbers of bounded degree, small multiplicative
+  doubling forces bounded higher additive energies and near-maximal sumsets,
+  through the Evertse-Schlickewei-Schmidt bound for unit equations; every
+  constant depends on the degree. Context for the sum-product route to short
+  exponential sums over <2> modulo 2^A - 3^K on the bounded-depth horn.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-18T02:17:52Z
 updated: 2026-10-08T16:18:49Z
 ---
 
-# Sum-product theorems in algebraic number fields
+# Bourgain–Chang (2009): Sum-product theorems in algebraic number fields
 
 [[_index|..]]
 
@@ -54,15 +58,14 @@ terms could be checked; the term is unstated.
 page numbers.
 
 The paper proves a bounded-degree algebraic-number analogue of the
-few-products/many-sums direction surrounding
-[[../wiki/problems/additive_combinatorics/E0052/_index|Problem 52]]. Its hypothesis is much
-stronger than merely having a subquadratic product set: if a finite set of
-degree-at-most-$d$ algebraic numbers has small *multiplicative doubling*, then
-its additive relations are sparse and its iterated sumsets are nearly as large
-as possible. The constants are allowed to depend on $d$ throughout. The
-introduction writes the multiplicative-doubling constant $R$, as this card
-does; the statements in Section 2 write it $K$, the same letter as the field
-in $\mathcal O_K$.
+few-products/many-sums direction of the sum-product problem. Its hypothesis
+is much stronger than merely having a subquadratic product set: if a finite
+set of degree-at-most-$d$ algebraic numbers has small *multiplicative
+doubling*, then its additive relations are sparse and its iterated sumsets are
+nearly as large as possible. The constants are allowed to depend on $d$
+throughout. The introduction writes the multiplicative-doubling constant $R$,
+as this card does; the statements in Section 2 write it $K$, the same letter
+as the field in $\mathcal O_K$.
 
 ## Bounded-degree structure
 
@@ -149,9 +152,8 @@ and proves the algebraic-number form above.
 The proof repeatedly applies Cauchy--Schwarz until the mixed energy is bounded
 by a $2q$-fold additive relation count, then invokes Proposition 10. In
 particular, taking $B=D=A$ gives a nearly quadratic sumset when $R$ is fixed,
-but it does not settle E0052 for arbitrary $A$: a merely subquadratic $AA$ can
-have $R$ growing as a power of $N$, and the loss $R^{C(d,\varepsilon)}$ then
-matters.
+but not for arbitrary $A$: a merely subquadratic $AA$ can have $R$ growing as
+a power of $N$, and the loss $R^{C(d,\varepsilon)}$ then matters.
 
 **Corollary 12 (Section 2, p. 20; proof pp. 20--22).** For every
 $d,m\in\mathbb Z_+$ there is $\ell=\ell(d,m)\in\mathbb Z_+$ such that every
@@ -167,7 +169,7 @@ a large subset in a bounded-degree field. Factoring the chain of product-set
 growth then finds an intermediate $A^{2^s}$ with small multiplicative
 doubling. Theorem 11 is iterated to make the sumset exceed $N^m$. This is the
 paper's many-sums-and-products conclusion; it does not reduce $\ell$ to the
-two-fold operations in E0052.
+two-fold sum and product sets.
 
 ## Bounded height
 
@@ -241,19 +243,6 @@ Read status: claims checked. The complete preprint was read; the statements and
 page locators above were checked, and the proof architecture was traced through
 the cited reductions. No proof was independently verified.
 
-**Bears on.**
-
-- [[../wiki/problems/additive_combinatorics/E0052/_index|#52]]: Theorem 11
-  proves the few-products/many-sums direction for algebraic numbers of
-  bounded degree, integers included:
-  $|A+A|>R^{-C(d,\varepsilon)}N^{-\varepsilon}|A|^{2-\varepsilon}$ when
-  $|AA|<R|A|$. The loss $R^{C(d,\varepsilon)}$ makes this the problem's
-  conclusion only when $R$ is at most a small power of $N$, so it does not
-  answer the problem for sets whose product set is merely subquadratic.
-  Corollary 12 is an $\ell$-fold statement with $\ell=\ell(d,m)$, not the
-  two-fold one. The dependence of every constant on $d$ marks the boundary
-  that BSSZ's growing-degree construction crosses.
-
 **Results.**
 
 - [[bourgain_chang_2009_sum_product_theorems_algebraic_number_fields/proposition_6|Proposition 6 (p. 10)]]: A set of algebraic integers of
@@ -276,3 +265,28 @@ the cited reductions. No proof was independently verified.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result.
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion/_index|The two-base repulsion sketch-map on the bounded-depth horn]]
+notes that at an S-unit conductor $D=|2^A-3^K|$ the subgroup $\langle2\rangle$
+modulo $D$ contains $3^K$, names short exponential sums over
+$\langle2\rangle$ modulo $2^A-3^K$ that use this relation as the one place
+the sum-product circle could beat its generic threshold, and records that
+nothing S-unit-specific exists in the published record. This paper is a
+sum-product theorem driven by S-unit bounds, but in characteristic zero:
+Proposition 10 bounds the additive energies of a set with small
+multiplicative doubling by reducing to units of a bounded-degree field and
+applying the
+[[evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|Evertse–Schlickewei–Schmidt bound]],
+and Theorem 11 turns this into sumset lower bounds. A finite set of
+numbers $2^a3^b$ with exponents in a box has $|AA|<4|A|$ and degree $1$, so
+Theorem 11 gives it a nearly quadratic sumset; the paper's sums are taken in
+$\mathbb C$, not modulo $D$, and it bounds no exponential sum. The
+finite-field sum-product mechanism behind exponential sums over small
+multiplicative subgroups is the one
+[[kowalski_2024_exponential_sums_small_subgroups/_index|Kowalski (2024)]]
+expounds for
+[[bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|Bourgain–Glibichuk–Konyagin (2006)]].
+No lead or claim consumes the paper, and no verdict changes.

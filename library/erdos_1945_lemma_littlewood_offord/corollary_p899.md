@@ -47,7 +47,3 @@ The sharper
 [[erdos_1945_lemma_littlewood_offord/theorem_3|Theorem 3]]
 replaces this coarse multiple by the sum of the $r$ largest binomial
 coefficients, truncated when $r>N+1$.
-
-**Bears on.** [[../wiki/problems/analysis/E0498/_index|Problem 498]]: an input to the order bound of
-[[erdos_1945_lemma_littlewood_offord/theorem_2|Theorem 2]],
-not the problem's exact bound.

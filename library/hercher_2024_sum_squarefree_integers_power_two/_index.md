@@ -1,14 +1,19 @@
 ---
 name: hercher_2024_sum_squarefree_integers_power_two
+title: "Hercher (2024): On the sum of squarefree integers and a power of two"
 desc: |
-  Verifies computationally that every odd integer below 2^50 is a squarefree
-  number plus a power of two, using at most 2^13.
+  A GPU computation showing that every odd n with 1 < n < 2^50 is a
+  squarefree number plus 2^k for some 1 <= k <= 13, with heuristics for the
+  least exponent needed. Context for large exhaustive verifications, by the
+  author of the m-cycle exclusion ladder; no corpus page consumes it.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# hercher_2024_sum_squarefree_integers_power_two
+# Hercher (2024): On the sum of squarefree integers and a power of two
 
 [[_index|..]]
 
@@ -22,7 +27,7 @@ The arXiv record (https://arxiv.org/abs/2411.01964,
 read 2026-10-02) names the Creative Commons Attribution 4.0 license.
 
 Erdos conjectured that every odd n > 1 is the sum of a squarefree number and a
-power of two (Problem #11); previous numerical checks reached 10^7 (Odlyzko) and
+power of two; previous numerical checks reached 10^7 (Odlyzko) and
 1.4 * 10^9 (McCranie). Hercher extends the verification to all odd n < 2^50,
 more than 8 * 10^5 times further, using a highly parallel GPU algorithm that
 sieves squarefree numbers and tests representations. Theorem 5 records the
@@ -40,8 +45,6 @@ many non-Wieferich primes.
 
 Source: <https://arxiv.org/abs/2411.01964v1>.
 
-**Bears on.** [[../wiki/problems/additive_bases/E0011/_index|#11]]
-
 **Results.**
 
 - Theorem 5: For every odd 1 < n < 2^50 there exist a squarefree positive
@@ -55,3 +58,20 @@ Source: <https://arxiv.org/abs/2411.01964v1>.
   non-squarefree, for each m in the searched range.
 - Algorithm (Section 3): Massively parallel GPU sieve of squarefree numbers
   combined with per-n representation testing, enabling the 2^50 range.
+
+## Bears on
+
+**Bears on.** Context only, not a consumed result. Its author also wrote
+[[hercher_2023_no_mcycles_91/_index|Hercher (2023)]], the frontier of the
+m-cycle exclusion ladder, and this paper documents a large exhaustive
+computation: a GPU sieve marks the squarefree odd numbers in intervals of
+length 2^30, a parallel search finds for each odd n the least k with n - 2^k
+squarefree, and the run over every odd n < 2^50 took about 120 hours on one
+desktop machine (Sections 3 and 4). It sits beside the corpus's convergence
+verifications, among them
+[[barina_2025_improved_verification_limit/_index|Barina (2025)]], whose
+exhaustive search below 2^71 also accelerates its tests with sieves and GPU
+implementations, as an example of that search design. Its theorem concerns
+sums of a squarefree number and a power of two, not Collatz orbits: it
+supplies no coverage interval, no cycle bound and no descent step, and no
+corpus page cites it.

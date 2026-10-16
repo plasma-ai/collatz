@@ -93,6 +93,8 @@ This last computation only shows that the exponent-free first
 inequality does not exclude that prime list. It does not assert the
 existence of a covering.
 
-**Bears on.** Historical necessary conditions for
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]]. No current-best or
-unrestricted nonexistence claim is made.
+**Bears on.** Context, not a consumed result, for
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/odd_frame_periodic_relaxation/_index|the odd-frame relaxation lead on L527]],
+as the
+[[berger_1986_necessary_condition_odd_covering_systems/_index|source card]]
+says. No current-best or unrestricted nonexistence claim is made.

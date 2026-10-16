@@ -4,7 +4,7 @@ title: "Conjecture (p. 55): the least integer not a sum a + b with all prime fac
 desc: |
   Erdős's old conjecture, restated as item 4 of §1, that the least integer not
   of the form a + b with the largest prime factor of ab at most n exceeds n^k
-  for every k once n > n_0(k); the form in which the paper poses Problem 334.
+  for every k once n > n_0(k), a question on sums of two smooth integers.
 created: 2026-10-08T14:30:02Z
 updated: 2026-10-08T14:30:02Z
 ---
@@ -46,8 +46,9 @@ None.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0334/_index|Problem 334]]: the
-  problem asks for the best function $f$ such that every $n$ is a sum of
-  two $f(n)$-smooth integers, and expects $f(n)\le n^{o(1)}$. Read with
-  $P(ab)$, the conjecture is that expectation in another parametrization,
-  as the problem page records. The paper proves nothing toward it.
+- [[../wiki/research/g0_cycles/real_relaxation_barrier_l5/doors/s_unit_subspace_recast/_index|G0's walled S-unit door]]:
+  context at one remove; the conjecture concerns sums of two $S$-units with
+  $S$ the primes up to $n$, where the door recasts the cycle equation over the
+  fixed set $\{2,3\}$, as the
+  [[erdos_1982_some_new_problems_results_number_theory/_index|source digest]]
+  says. The paper proves nothing toward it.

@@ -216,14 +216,13 @@ it. Proposition 2.1 is proved in Sections 4--5 (pp. 6--20) from Inputs 4.1,
 Assumed and not proved in the manuscript: Inputs 3.1, 4.1, 5.1 and 5.2. The
 manuscript attributes them to the companion *Primitive roots for every
 admissible integer base*
-([[integer_sequences/openai_2026_primitive_roots_admissible_integer_base/_index|card]]):
-Input 3.1 to its Theorem 1.2
-([[integer_sequences/openai_2026_primitive_roots_admissible_integer_base/theorem_1_2|result page]]),
-Input 4.1 to the coefficient criterion of its Lemma 10.2 specialized to these
-marks and to the cancellation verified in the proof of its Proposition 10.3,
-Input 5.1 to its Lemma 11.1 and Input 5.2 to its Lemma 11.2. Proved in the
-manuscript from the Inputs: Propositions 2.1 and 2.2. External results cited
-at statement level and not checked here: quadratic reciprocity, Euler's
+([[openai_2026_primitive_roots_every_admissible_integer_base/_index|card]]):
+Input 3.1 to its Theorem 1.2, Input 4.1 to the coefficient criterion of its
+Lemma 10.2 specialized to these marks and to the cancellation verified in the
+proof of its Proposition 10.3, Input 5.1 to its Lemma 11.1 and Input 5.2 to
+its Lemma 11.2. Proved in the manuscript from the Inputs: Propositions 2.1
+and 2.2. External results cited at statement level and not checked here:
+quadratic reciprocity, Euler's
 criterion and the Chinese remainder theorem (Section 2); abelian Artin
 formalism (Neukirch, Chapter VII, Corollary 10.5 and Theorem 10.6), the
 entirety of nonprincipal Hecke $L$-functions (Tate 1967) and the zero count
@@ -234,18 +233,8 @@ Proposition 2.1.
 
 ## Bears on
 
-The manuscript names no Erdős problem; the row below is a background lead
-inferred on this page, not stated in the manuscript and unverified here, and
-the page's status rests on its own acceptance evidence.
-
-- [[../wiki/problems/integer_sequences/E0985/_index|Problem 985]]: background.
-  The corrected question asks whether every prime $p>2$ has a prime
-  primitive root $q<p$. Under Inputs 3.1, 4.1, 5.1 and 5.2 the theorem gives,
-  for any fixed finite set of primes, infinitely many $p$ at which all of
-  them are primitive roots, so each such $p$ has a prime primitive root below
-  it; for a single prime base, $2$ for instance, the companion claims this
-  without hypotheses, and the manuscript's introduction reads Heath-Brown's
-  theorem, cited on the page, as giving it for one of any three distinct
-  primes. The theorem says nothing about the "every $p$" quantifier and
-  bounds the least prime primitive root of no given $p$; no deduction toward
-  the question is known. Unverified.
+Context only, for the primes at which 2 and 3 are both primitive roots in
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73's divisor lattice]],
+as the
+[[openai_2026_simultaneous_primitive_roots_conditional_lower_bound_prime_bases/_index|source card]]
+explains.

@@ -43,9 +43,3 @@ Graham (1964) and gives no further proof (p. 4).
 ## Dependencies
 
 Lemma 4 of R. L. Graham, *On a conjecture of Erdős in additive number theory*, Acta Arith. 10 (1964), 63--70.
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0349/_index|Problem 349]]: the doubling bound that [[doorn_2026_completeness_exponentially_increasing_sequences/lemma_5|Lemma 5]] and
-  Propositions 4--6 use to propagate a run of subset sums; it decides no
-  pair on its own.

@@ -1,42 +1,48 @@
 ---
 name: sneiderman_2026_nine_color_case_balanced_coloring
-title: "Sneiderman: The nine-color case of an Erdős–Gyárfás balanced-coloring problem"
+title: "Sneiderman (2026): The nine-color case of an Erdős–Gyárfás balanced-coloring problem"
 desc: |
-  Gives a computer-assisted proof of the fixed nine-color case of Problem 617
-  through finite classifications and LRAT-certified terminal branches.
+  Every nine-coloring of the edges of K_82 has ten vertices whose induced
+  edges omit a color, the case r = 9 of the Erdős–Gyárfás balanced-coloring
+  problem, by an unrefereed computer-assisted proof with LRAT-certified
+  terminal branches. Its certificate trust boundary is a model for
+  re-establishing the SAT-derived window verdicts of L347's Theorem K4.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-21T22:33:41Z
-updated: 2026-10-08T14:36:14Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# Sneiderman: The nine-color case of an Erdős–Gyárfás balanced-coloring problem
+# Sneiderman (2026): The nine-color case of an Erdős–Gyárfás balanced-coloring problem
 
 [[_index|..]]
 
-[[sneiderman_2026_nine_color_case_balanced_coloring/lemma_2_1|lemma_2_1]]: Under the counterexample hypothesis for the nine-color case of Problem 617,
-every color graph induces at most C(n,2) - 8p_9(n) edges on every n-vertex
-set, p_9(n) being the Turán floor for independence number nine.
+[[sneiderman_2026_nine_color_case_balanced_coloring/lemma_2_1|lemma_2_1]]: Under the counterexample hypothesis for the nine-color case of the
+Erdős–Gyárfás problem, every color graph induces at most C(n,2) - 8p_9(n)
+edges on every n-vertex set, p_9(n) being the Turán floor for independence
+number nine.
 
-[[sneiderman_2026_nine_color_case_balanced_coloring/lemma_6_1|lemma_6_1]]: The full-color bridge P_4(37) >= 192 of the nine-color case of Problem 617,
-derived by hand from Theorems 4.1 and 5.1; it makes the degree-eight row of
-the outer packing margins strict.
+[[sneiderman_2026_nine_color_case_balanced_coloring/lemma_6_1|lemma_6_1]]: The full-color bridge P_4(37) >= 192 of the nine-color case of the
+Erdős–Gyárfás problem, derived by hand from Theorems 4.1 and 5.1; it makes
+the degree-eight row of the outer packing margins strict.
 
 [[sneiderman_2026_nine_color_case_balanced_coloring/proposition_2_4|proposition_2_4]]: The residual families F(a,n) of Definition 2.2, the emptiness thresholds of
 Lemma 2.3, and the recursive bound e(F) >= B(a,n), with B(a,n) = +infinity
-certifying emptiness, in the nine-color case of Problem 617.
+certifying emptiness, in the nine-color case of the Erdős–Gyárfás problem.
 
 [[sneiderman_2026_nine_color_case_balanced_coloring/theorem_1_1|theorem_1_1]]: Every edge-coloring of K_82 with nine colors has a ten-vertex set on whose
-induced edges some color is absent; the fixed case r = 9 of Problem 617,
-stated with an unrefereed, computer-assisted proof.
+induced edges some color is absent; the fixed case r = 9 of the
+Erdős–Gyárfás problem, stated with an unrefereed, computer-assisted proof.
 
-[[sneiderman_2026_nine_color_case_balanced_coloring/theorem_4_1|theorem_4_1]]: The 26-vertex terminal bound P_3(26) >= 121 of the nine-color case of
-Problem 617, with Lemma 4.2 and the finite core-level exclusion
+[[sneiderman_2026_nine_color_case_balanced_coloring/theorem_4_1|theorem_4_1]]: The 26-vertex terminal bound P_3(26) >= 121 of the nine-color case of the
+Erdős–Gyárfás problem, with Lemma 4.2 and the finite core-level exclusion
 Proposition 4.3 on which it rests.
 
-[[sneiderman_2026_nine_color_case_balanced_coloring/theorem_5_1|theorem_5_1]]: The 27-vertex terminal result of the nine-color case of Problem 617: no
-inherited residual graph on 27 vertices has independence number at most
-three and clique number at most eight; the 10-regular case is refuted by
-50 LRAT certificates.
+[[sneiderman_2026_nine_color_case_balanced_coloring/theorem_5_1|theorem_5_1]]: The 27-vertex terminal result of the nine-color case of the Erdős–Gyárfás
+problem: no inherited residual graph on 27 vertices has independence number
+at most three and clique number at most eight; the 10-regular case is
+refuted by 50 LRAT certificates.
 
 ***
 
@@ -51,9 +57,8 @@ problem," preprint dated 21 July 2026.
 
 The preprint is distributed from the author's repository
 https://github.com/Robby955/erdos-617-fixed-cases (release
-`fixed-r9-2026-07-21`, asset `erdos-617-r9.pdf`), as listed in the
-erdosproblems.com proof-claims thread for Problem 617; the copy's retrieval date
-is not recorded.
+`fixed-r9-2026-07-21`, asset `erdos-617-r9.pdf`); the copy's retrieval date is
+not recorded.
 
 **Read status.** Claims checked: Theorem 1.1, Lemma 2.1, Definition 2.2,
 Lemma 2.3, Proposition 2.4, Theorem 4.1, Lemma 4.2, Proposition 4.3,
@@ -61,17 +66,6 @@ Theorem 5.1, Proposition 5.2 and Lemma 6.1 were read clause by clause against
 the print; the proofs were read for structure only, and none of the finite
 computations or certificates was replayed. The preprint states that it has
 not received external mathematical review (§11, p. 12).
-
-**Bears on.** [[../wiki/problems/extremal_graph_theory/E0617/_index|Problem 617]]:
-[[sneiderman_2026_nine_color_case_balanced_coloring/theorem_1_1|Theorem 1.1]]
-(p. 1) is the problem's assertion for the single value $r=9$, every
-nine-coloring of $E(K_{82})$ having ten vertices whose induced edges omit a
-color, stated with an unrefereed, computer-assisted proof; the other results
-listed below hold only under the hypothesis that this assertion fails and are
-steps of its proof. The paper states that the result does not imply the case
-$r=10$ and does not settle the problem for arbitrary $r$ (§11, p. 12). A
-reported gap in the proof of Proposition 2.4 is recorded on the
-[[../wiki/problems/extremal_graph_theory/E0617/claims/2026_07_21_sneiderman_r9|claim page]].
 
 **Results.**
 
@@ -192,15 +186,10 @@ received external mathematical review at its date. Appendix A (Table 3)
 gives the dependency map for the terminal bounds, all 45 outer cells, and
 Theorem 1.1.
 
-## Relation to E617
-
-In E617 notation, specialize $r=9$. Then $r^2+1=82$ and $r+1=10$, so
-**Theorem 1.1 is exactly the positive assertion of E617 for $r=9$**: every
-nine-coloring of $E(K_{82})$ contains ten vertices whose induced edges omit at
-least one of the nine colors.
+## Scope and method
 
 For a color $c\in[9]$, the paper's $G_c$ is the spanning graph consisting of
-edges colored $c$. Negating E617 at $r=9$ says that every ten-set sees every
+edges colored $c$. Negating Theorem 1.1 says that every ten-set sees every
 color. Consequently $\alpha(G_c)\le9$, and each ten-set contains at most
 $\binom{10}{2}-8=37$ edges of color $c$. Lemma 2.1 is the useful global
 strengthening: on every $n$-vertex set, the eight other color graphs each have
@@ -211,32 +200,57 @@ e(G_c[W])\le\binom n2-8p_9(n).
 $$
 
 The paper's $\mathcal F(a,n)$ should be read as a class of residual induced
-subgraphs arising from this same hypothetical E617 counterexample, not as the
+subgraphs arising from this same hypothetical counterexample, not as the
 class of all graphs with $\alpha\le a$ and $\omega\le8$. This provenance is
 essential: Proposition 2.4, Theorems 4.1 and 5.1, and Lemma 6.1 use the
 inherited multicolor density restrictions. Thus the terminal statements cannot
 automatically be imported as unrestricted Ramsey or extremal-graph results.
 
-The proof mechanism usable in further work on E617 is the following fixed-$r$
-template: choose a sparsest color; take a minimum-degree vertex; greedily pack
-monochromatic $K_r$'s in its same-color nonneighborhood; translate failure to
-extend the packing into a residual family with a reduced independence cap; and
-compare a recursive lower edge bound with the sparsest-color budget. For $r=9$,
-Theorem 4.1 supplies the $26$-vertex terminal bound, Theorem 5.1 supplies the
-$27$-vertex emptiness result, and Lemma 6.1 bridges them to the $37$-vertex
-bound that closes the formerly deficient degree-eight row of Table 2. Lemma 3.1
-is the combinatorial device that lowers the residual independence cap, while
-Lemma 3.2 turns five forced $K_9$ blocks into the final contradiction.
+The proof mechanism is the following fixed-$r$ template: choose a sparsest
+color; take a minimum-degree vertex; greedily pack monochromatic $K_r$'s in its
+same-color nonneighborhood; translate failure to extend the packing into a
+residual family with a reduced independence cap; and compare a recursive lower
+edge bound with the sparsest-color budget. For $r=9$, Theorem 4.1 supplies the
+$26$-vertex terminal bound, Theorem 5.1 supplies the $27$-vertex emptiness
+result, and Lemma 6.1 bridges them to the $37$-vertex bound that closes the
+formerly deficient degree-eight row of Table 2. Lemma 3.1 is the combinatorial
+device that lowers the residual independence cap, while Lemma 3.2 turns five
+forced $K_9$ blocks into the final contradiction.
 
 What the paper claims is only the $r=9$ case. The constants
 $37,121,135,192,369$, the thresholds in Lemma 2.3, the finite core catalogs, and
-the Table 2 margins are parameter-specific. The paper neither proves E617 for
-unbounded $r$ nor constructs a counterexample; Section 11 states
+the Table 2 margins are parameter-specific. The paper neither proves the
+assertion for unbounded $r$ nor constructs a counterexample; Section 11 states
 that it does not imply the case $r=10$ and does not settle the problem for
-arbitrary $r$. Its broader value for E617 is therefore
-methodological: it exhibits a full-color induced-density and clique-packing
-framework that might be recalculated for other fixed values of $r$, but the
-paper gives no uniform estimates that would settle the problem for every $r$.
+arbitrary $r$. Its broader value is therefore methodological: it exhibits a
+full-color induced-density and clique-packing framework that might be
+recalculated for other fixed values of $r$, but the paper gives no uniform
+estimates that would settle the problem for every $r$.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: a model for certifying SAT-derived verdicts, not a
+consumed result.
+[[../wiki/theory/models_computation/L347_automatic_certificate_kills/_index|L347]]'s
+Theorem K4 rests on twelve window verdicts, all UNSAT, established by SAT
+solving; the claim's evidence pins the original run records without re-running
+them, and the
+[[../wiki/research/models_computation/automatic_certificate_kills_l347/doors/n4_window_reverification/_index|n4_window_reverification door]]
+asks for a re-establishment by re-runnable means, the first way in being two
+solver families on a fresh encoding written from the definitions. This paper
+sets out such a trust boundary for the 50 UNSAT branches of Proposition 5.2
+(p. 9 and §8, p. 11): separate code rebuilds every formula without importing the
+generator and compares the generated clauses as multisets, every LRAT refutation
+is replayed by a checker, and solver logs are not treated as proofs. It also
+states why a CNF relaxation is sound for exclusion, UNSAT excluding every
+genuine configuration while SAT would construct nothing, the logic of the
+weakened, still necessary constraint system against which L347's Theorem K3
+enumerates. The paper supplies a procedure, not a fact about automata or the
+3x+1 map; whether replayed refutations meet the door's evidence policy is that
+door's question. A review reports a gap in the proof of
+[[sneiderman_2026_nine_color_case_balanced_coloring/proposition_2_4|Proposition 2.4]],
+on which Theorem 1.1 rests; the certificate procedure does not depend on it. No
+claim or lead cites the paper.

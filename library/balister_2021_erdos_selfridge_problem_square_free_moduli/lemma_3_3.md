@@ -45,7 +45,3 @@ P_k(A)\le\frac{P_{k-1}(A)}{1-\delta_k}
 $$
 
 This completes the induction, including empty fixed sets.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Erdős Problem 7]], the odd-covering problem.

@@ -42,9 +42,3 @@ in $[s_1,x]$ is a term), and closing each case with
 ## Dependencies
 
 [[doorn_2026_completeness_exponentially_increasing_sequences/lemma_5|Lemma 5]], Lemmas 6 and 7 of the paper (pp. 6--7).
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E0349/_index|Problem 349]]: every pair with $1<\alpha\le5/4$ and $t<4/\alpha$ gives a
-  complete sequence, a region below $\varphi$ beyond the entire-completeness
-  range of [[doorn_2026_completeness_exponentially_increasing_sequences/proposition_6|Proposition 6]].

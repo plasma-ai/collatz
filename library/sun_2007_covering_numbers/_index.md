@@ -1,14 +1,20 @@
 ---
 name: sun_2007_covering_numbers
+title: "Sun (2007): On covering numbers"
 desc: |
-  Gives sufficient conditions for an integer to be a covering number and
-  answers affirmatively a 1980 question of Erdos on forced divisor moduli.
+  Sufficient conditions on the factorization of n for the divisors of n above
+  one to be the moduli of a cover of the integers with distinct moduli, the
+  exponent patterns that occur, and classifications of the primitive covering
+  numbers. Context for covers of a rung's period by classes to its divisors on
+  L568's non-lift cover route.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T17:41:31Z
 ---
 
-# sun_2007_covering_numbers
+# Sun (2007): On covering numbers
 
 [[_index|..]]
 
@@ -94,19 +100,6 @@ independently reviewed.
 
 Source: <https://arxiv.org/abs/math/0601017v2>.
 
-**Bears on.**
-[[../wiki/problems/covering_systems/E1189/_index|#1189]]:
-[[sun_2007_covering_numbers/corollary_1_3|Corollary 1.3]]
-(p. 5) and its proof show that for each odd prime p the divisors of 2^{p-1}p
-greater than one form a covering set no proper subset of which is a covering
-set, answering the problem's last question yes; the paper does not address
-the problem's other questions.
-[[../wiki/problems/covering_systems/E0007/_index|#7]]:
-[[sun_2007_covering_numbers/conjecture_1_1|Conjecture 1.1]]
-(p. 5) would, by the paper's Remark 1.4, imply the Erdős--Selfridge
-conjecture that no cover with distinct moduli greater than one has all moduli
-odd, a negative answer to the problem; the paper proves neither.
-
 **Results.**
 
 - [[sun_2007_covering_numbers/theorem_1_1|Theorem 1.1]]
@@ -129,3 +122,26 @@ odd, a negative answer to the problem; the paper proves neither.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.**
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's nonlift_congruence_cover route]]
+builds the cover layer of a selection functional for the conditional
+inventory of
+[[../wiki/theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]
+by covering Z/P_k, P_k the rung's period, with residue classes modulo a
+certified divisor m of P_k, and it poses the rung-uniform cover theorem as
+open. The paper works in the divisor setting of that cover: n is a covering
+number when its divisors greater than one carry a cover of Z by classes with
+distinct moduli, which is a cover of Z/n. It could supply facts about covers
+of Z/P_k that use one class to each of several distinct divisors of P_k:
+Theorem 1.1 gives a sufficient condition on the factorization of n,
+Theorem 1.2 says which exponent patterns admit such n, and Theorem 1.4
+classifies the primitive covering numbers with at most two prime divisors as
+the numbers 2^{p-1}p, p an odd prime. The route's own design uses classes to
+one modulus m and needs none of this, and the paper says nothing about a
+particular P_k.
+[[mcnew_2026_densities_covering_numbers_abundant_numbers/_index|McNew and Setty (2026)]]
+treat the same numbers by density. The source is context and a possible
+technique, not a consumed result; no claim cites it and no lead is opened.

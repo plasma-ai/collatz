@@ -80,7 +80,6 @@ and the structure of the unit group of a quadratic field.
 
 ## Bears on
 
-No Erdős problem page in the corpus consumes Satz II. The paper's link to
-Problem 891 runs through
+No page in the corpus consumes Satz II. The card's ties run through
 [[polya_1918_zur_arithmetischen_untersuchung_der_polynome/equation_14|equation (14)]],
 the reformulation of Satz I.

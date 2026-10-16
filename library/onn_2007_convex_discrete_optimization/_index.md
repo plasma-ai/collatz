@@ -1,17 +1,20 @@
 ---
 name: onn_2007_convex_discrete_optimization
-title: "Convex Discrete Optimization"
+title: "Onn (2007): Convex Discrete Optimization"
 desc: |
   Onn's monograph on maximizing convex functions of linear forms over discrete
-  sets, through edge-directions, Graver bases and n-fold integer programming,
-  with result pages for its main theorems and for the Graver-basis lemma that
-  the E0774 digest uses.
+  sets, through edge-directions, Graver bases and n-fold integer programming;
+  Lemma 4.2 writes every integer kernel vector as a conformal sum of Graver
+  basis elements. Vocabulary for the toric frame grammar row of L372's
+  shell-ascent door, whose first test computes a Graver basis; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T02:43:17Z
-updated: 2026-10-08T16:43:12Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# Convex Discrete Optimization
+# Onn (2007): Convex Discrete Optimization
 
 [[_index|..]]
 
@@ -76,8 +79,8 @@ primitive integer kernel vectors of minimal support; every circuit lies in the
 Graver basis, the two sets coincide when the matrix is totally unimodular, and
 in general the Graver basis is much larger (p. 29).
 
-For E0774 this language can organize the signed-relation hypergraph of an
-integer encoding.  If all primitive kernel moves of a proposed block can be
+This language can organize the signed relations among a finite set of
+integers.  If all primitive kernel moves of a proposed block can be
 classified and their coefficients controlled, dissociation becomes a finite
 condition: since a conformal summand of a relation with coefficients in
 \(\{0,\pm1\}\) again has such coefficients, a subset is dissociated exactly
@@ -85,7 +88,8 @@ when it contains the support of no Graver element with entries in
 \(\{0,\pm1\}\).  Circuits alone do not suffice: for the block \(\{1,2,3\}\) the
 relation \(1+2-3=0\) has such coefficients while no circuit does.  The chief
 caveat is coefficient size: Graver elements and circuits need not lie in
-\(\{0,\pm1\}\), while E0774 ignores dependencies with larger coefficients.
+\(\{0,\pm1\}\), while dissociation ignores dependencies with larger
+coefficients.
 
 
 ## Results
@@ -123,14 +127,25 @@ printed page number is one less than the PDF page number).
 clause on the print; the proofs were read for their structure, and that of
 Lemma 4.2 was checked.
 
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: a
-  language only. Lemma 4.2 lets dissociation of a finite set be read as the
-  absence of Graver elements with entries in $\{0,\pm1\}$, as the digest
-  above explains; the paper proves nothing about dissociated sets and does
-  not consider the problem. The paper's other results bear on no Erdős
-  problem in the corpus.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result.
+[[../wiki/research/g0_cycles/area1_shell_l372/doors/unexplored_leads_shell_ascent/_index|The shell-ascent door of L372's area-1 shell]]
+records the toric frame grammar: the trade calculus of the depth ladder is
+reduction modulo the binomial lattice ideal $(x^{p_j}-y^{q_j})$ in
+$\mathbb Z[x,y]$, one-step trades are the binomial reduction moves, and the
+row's first test is to compute a Graver basis of the ideal on one bounded window
+and compare its moves with the trades the frame rule admits. Onn's Section 4.2
+supplies the definitions that test rests on: the Graver basis of an integer
+matrix as the conformally minimal nonzero integer kernel vectors, and
+[[onn_2007_convex_discrete_optimization/lemma_4_2|Lemma 4.2]], that every
+nonzero integer kernel vector is a conformal sum of Graver basis elements, which
+makes the finite Graver basis a complete set of moves. Onn calls the computation
+of a Graver basis typically very hard, gives a polynomial-time algorithm for the
+Graver bases of $n$-fold matrices (Theorem 4.7), and points to Sturmfels for the
+connection with Gröbner bases. The monograph says nothing about binomial ideals
+of the form $(x^p-y^q)$, about the frame rule's trades or about size bounds,
+which the row itself says the grammar does not supply.

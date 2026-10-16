@@ -1,14 +1,20 @@
 ---
 name: maynard_2020_primes_arithmetic_progressions_large_moduli_iii
+title: "Maynard (2020): Primes in arithmetic progressions to large moduli III: Uniform residue classes"
 desc: |
-  Proves mean value theorems for primes to moduli just past the square root of
-  x that are fully uniform in the residue classes considered.
+  Primes to moduli just past x^(1/2), uniformly over residue classes: a
+  weak-error extension of Bombieri-Vinogradov, three-factor and minorant
+  versions, and primes in every primitive class modulo almost all suitably
+  factored moduli. A possible technique for primes in prescribed classes,
+  as in the conditional-routes market's GRH-ARTIN row; not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T15:54:55Z
 ---
 
-# maynard_2020_primes_arithmetic_progressions_large_moduli_iii
+# Maynard (2020): Primes in arithmetic progressions to large moduli III: Uniform residue classes
 
 [[_index|..]]
 
@@ -61,11 +67,6 @@ function bounds; the constants are ineffective because of possible Siegel zeros.
 
 Source: <https://arxiv.org/abs/2006.08250v1>.
 
-**Bears on.** [[../wiki/problems/additive_bases/E0158/_index|#158]]: the
-paper does not mention the problem. Its results count primes in single
-progressions to moduli up to x^{1/2+delta} with delta small, and none bounds a
-set with few representations as a sum of two elements.
-
 **Results.** Labels and pages are those of v1.
 [[maynard_2020_primes_arithmetic_progressions_large_moduli_iii/theorem_1_1|Theorem 1.1]] (p. 3, uniform equidistribution with a weak
 error term);
@@ -83,3 +84,27 @@ inputs and have no pages.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The GRH-ARTIN row of
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|the conditional-routes market under L315]]
+takes its reservoir of primes with ord_p(2) = p - 1 from
+[[openai_2026_primitive_roots_every_admissible_integer_base/_index|OpenAI (2026), primitive roots for every admissible integer base]],
+whose prime construction (its Proposition 2.1) finds many primes in one
+prescribed class u modulo a fixed M with p - 1 of a prescribed shape, through
+a sieve with Bombieri-Vinogradov distribution; the row's target is
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|L568's dlog_avoidance_count lead]].
+Theorems 1.1-1.3 carry equidistribution in residue classes past x^{1/2},
+uniform or almost uniform in the class, for the primes or for a minorant of
+them, and Corollary 1.4 puts the expected order of primes in
+every primitive class modulo every q <= x^{1/2+delta} with a divisor in
+[x^{2/5+delta}, x^{3/7}] outside a sparse exceptional set. That is a possible
+technique for finding primes in prescribed classes to large moduli, not a
+consumed result: the theorems need delta small, allow exceptional moduli and
+have ineffective constants, they say nothing about ord_p(2) or about the prime
+divisors of a rung 2^E - 3^k, and they advance none of the market's bridges
+THIN-ARTIN, CRT-ORDER and DL-POSITION. The row's kill for L568's every-rung
+target, by
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73 (vi)]],
+stands as the market records it.

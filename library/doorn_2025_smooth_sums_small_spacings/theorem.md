@@ -91,10 +91,5 @@ Selfridge, *3-smooth representations of integers*, Amer. Math. Monthly 105
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0845/_index|Problem 845]]: the
-  problem asks, for a constant $C$, whether the integers
-  $b_1+\cdots+b_t$ with distinct $b_i=2^{k_i}3^{l_i}$ and $b_t\le Cb_1$ have
-  density $0$. The case $p=3$ gives every positive integer such a sum with
-  $b_t<6b_1$, so for every $C\ge6$ the set is all positive integers. Part 3,
-  at $p=3$, shows that for every $1<C<3$ almost all integers are not such
-  sums with $b_t<Cb_1$. The paper decides nothing for $3\le C<6$.
+- [[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]]:
+  context only, as the source card states; no statement transfers.

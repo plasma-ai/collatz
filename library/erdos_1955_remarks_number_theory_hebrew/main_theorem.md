@@ -88,4 +88,6 @@ Hartman's remark (1) and the lemma of p. 46, both inside the paper.
 
 ## Bears on
 
-No Erdős problem in this corpus is borne on by this result.
+- [[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]:
+  context only, as the
+  [[erdos_1955_remarks_number_theory_hebrew/_index|source card]] states.

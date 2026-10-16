@@ -41,11 +41,6 @@ Math. Soc. 13 (1938), 242--247, and reference [13] is "Halberstam and
 Richert, Sieve Methods", the book, with no page given: Rosser's bound is
 cited through that book, not through a paper of Rosser.
 
-In the notation of Problem 929, $S(k)$ is $p_\ell$ for the least $\ell$ with
-$\alpha(k,\ell)>0$ (the least prime cutoff giving a positive density of
-blocks), so Rosser's bound reads $S(k)>k^{1/2-o(1)}$ and the conjecture
-reads $S(k)\ge k^{1-o(1)}$; the identification is made on the problem page.
-
 **Source.** P. Erdős, *Problems and results on number theoretic properties
 of consecutive integers and related questions*, Proceedings of the Fifth
 Manitoba Conference on Numerical Mathematics (Winnipeg, 1975), 25--44
@@ -65,10 +60,3 @@ None; a report of two cited bounds and a conjecture.
 
 Rosser's sieve bound, cited to the Halberstam--Richert book [13], and
 Rankin's 1938 theorem [15], as cited; neither source is held here.
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0929/_index|Problem 929]]:
-  erdosproblems.com's cited origin; the conjecture is the problem's displayed
-  question and Rosser's bound is the lower bound the erdosproblems.com
-  commentary quotes.

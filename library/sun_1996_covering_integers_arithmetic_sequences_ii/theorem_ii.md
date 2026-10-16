@@ -95,11 +95,3 @@ As the paper's remarks state:
 - (iv) from Corollary 12, since $\sum_{s=1}^k1/n_s=m$ (p. 40).
 
 No proof is reconstructed here.
-
-## Bears on
-
-No row. The statements concern exact $m$-covers in general, and no problem
-page uses them. The exclusion of exact covers with distinct moduli
-([[../wiki/problems/covering_systems/E0947/_index|Problem 947]]) is recorded
-under part (iv) of
-[[sun_1996_covering_integers_arithmetic_sequences_ii/theorem_i|Theorem I]].

@@ -114,5 +114,4 @@ $\log\log i-\log\log(i-1)$. No source correction is needed at this step.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0007/_index|Erdős Problem 7]].
 - [[balister_2021_erdos_selfridge_problem_square_free_moduli/theorem_5_1|The square-free paper's Theorem 5.1]].

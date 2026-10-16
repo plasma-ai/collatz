@@ -71,10 +71,3 @@ theorem (Theorem 14.3.4, p. 223) and the
 [[voight_2021_quaternion_algebras_over_global_fields/theorem_14_3_3|Hasse--Minkowski theorem over Q]];
 the correspondence between quaternion algebras and ternary quadratic forms
 (the book's Chapter 5).
-
-## Bears on
-
-The theorem classifies quaternion algebras and bears on no Erdős problem
-directly. Its parity half, Corollary 14.2.3, is the part the corpus's
-[[../wiki/problems/diophantine_problems/E0940/_index|Problem 940]] research
-uses; see that page.

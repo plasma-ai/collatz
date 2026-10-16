@@ -77,9 +77,7 @@ Measure*, Th. 27.2) and Rosenthal's inequality, as cited in the paper.
 
 ## Bears on
 
-None directly. The theorem describes the distribution of the small-prime
-part at a fixed logarithmic $k$; it is not used for the first-crossing
-result
-[[li_2026_erdos_problem_684_at_density_one/theorem_1_1|Theorem 1.1]]
-that bears on
-[[../wiki/problems/factorials_binomials/E0684/_index|Problem 684]].
+Context for the carry ledger of
+[[../wiki/theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]],
+as the [[li_2026_erdos_problem_684_at_density_one/_index|source card]]
+explains; not consumed.

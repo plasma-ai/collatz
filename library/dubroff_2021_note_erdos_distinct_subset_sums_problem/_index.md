@@ -1,14 +1,20 @@
 ---
 name: dubroff_2021_note_erdos_distinct_subset_sums_problem
+title: "Dubroff–Fox–Xu (2021): A note on the Erdős distinct subset sums problem"
 desc: |
-  Gives two short proofs of the best known lower bound on the largest element
-  of a set of n positive integers with all subset sums distinct.
+  Proves that a set of n positive integers with distinct subset sums has
+  largest element at least binom(n, floor(n/2)), asymptotically
+  (sqrt(2/pi) - o(1)) n^(-1/2) 2^n, once by Berry–Esseen and once by
+  Harper's isoperimetric inequality; context for the gap structure of the
+  carry spectrum, the weighted subset sums of the cycle equation.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T20:53:39Z
 ---
 
-# dubroff_2021_note_erdos_distinct_subset_sums_problem
+# Dubroff–Fox–Xu (2021): A note on the Erdős distinct subset sums problem
 
 [[_index|..]]
 
@@ -71,11 +77,8 @@ to normal and comparing Pr[|X| <= l] <= (l+1)2^{-n} with the Gaussian
 estimate yields the constant. The second proof uses Harper's
 vertex-isoperimetric inequality (Theorem 3) to show a_n >= binom(n,
 floor(n/2)) for every n, an exact bound with no o(1) that implies Theorem 1
-through the central binomial asymptotic. On problem 1 (Erdős's prize
-conjecture that N >> 2^n, disproved in 2026 as the problem page records) this
-was the strongest lower bound recorded before the disproof, a factor sqrt(n)
-below the conjectured order; the paper cites Bohman's construction with a_n
-<= 0.22002 * 2^n as the best upper side known to it.
+through the central binomial asymptotic. The paper cites Bohman's
+construction with a_n <= 0.22002 * 2^n as the best upper side known to it.
 
 ## Result
 
@@ -176,10 +179,9 @@ differences are integers, so they occupy distinct points of one unit-spaced
 lattice inside an interval of length $a_n$. Consequently
 $|\partial\mathcal F|\leq a_n$, proving the exact central-binomial bound.
 
-## Consequence for the interval competitor in Problem 963
+## Consequence for dissociated subsets of an interval
 
-Write $d(A)$ for the greatest size of a dissociated subset of $A$, in the
-notation of [[../wiki/problems/number_theory/E0963/_index|Problem 963]], and put
+Write $d(A)$ for the greatest size of a dissociated subset of $A$, and put
 $m=d([N])$. A largest dissociated $B\subseteq[N]$ is an $m$-element set of
 positive integers with distinct subset sums and $\max B\leq N$. Applying the
 exact bound to $B$ gives
@@ -202,30 +204,7 @@ d([N])\leq
 \log_2 N+\frac12\log_2\log_2 N+O(1).
 $$
 
-This constrains one admissible competitor; it does not prove the universal
-lower bound asked for in Problem 963. Indeed, if
-$f(N)=\min_{|A|=N}d(A)$, then choosing $A=[N]$ gives
-$f(N)\leq d([N])$, the opposite direction from the proposed
-$f(N)\geq\lfloor\log_2N\rfloor$. The paper's theorem also uses positivity and
-integrality after a dissociated subset has already been selected. Problem 963
-ranges over every $N$-element set of reals, so a lower bound for $f(N)$ must
-produce a large dissociated subset uniformly for all such sets.
-
 Source: <https://arxiv.org/abs/2006.12988v2>.
-
-**Bears on.** [[../wiki/problems/additive_combinatorics/E0001/_index|#1]]: the problem
-page's pre-disproof lower bound $N\ge\binom n{\lfloor n/2\rfloor}$ is the
-unnumbered bound on
-[[dubroff_2021_note_erdos_distinct_subset_sums_problem/central_binomial_bound|central_binomial_bound]]
-(with $a_n\le N$ for $A\subseteq\{1,\ldots,N\}$), and its asymptotic form
-$(\sqrt{2/\pi}-o(1))\,n^{-1/2}2^n$ is
-[[dubroff_2021_note_erdos_distinct_subset_sums_problem/theorem_1|Theorem 1]];
-erdosproblems.com lists the paper as [DFX21]. The page's status, disproved,
-rests on the 2026 construction filed separately, not on this source. Both
-statements are claims checked against the arXiv v2 only; the proofs are not
-verified here. [[../wiki/problems/number_theory/E0963/_index|#963]]: the upper
-bound for the interval competitor $d([N])$ derived above, which constrains one
-admissible competitor and does not bound $f(N)$ from below.
 
 **Results.**
 
@@ -249,3 +228,25 @@ admissible competitor and does not bound $f(N)$ from below.
   C psi with C an absolute constant and psi = sigma^{-3} sum rho_i; the paper
   adds that [10] (Shevtsova 2010) allows C = 0.56. Recorded as the paper
   quotes it; not checked against [10] or any other source.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result. On
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/_index|the corner-window door]]
+of the no-nontrivial-cycles shell, a cycle at a cell $(K,A)$ is a word whose
+carry $\sum_{j=1}^{K}3^{K-j}2^{q_j}$, with $0\le q_1<\cdots<q_K\le A-1$,
+equals an admissible multiple of $2^A-3^K$, and the carry spectrum is the
+sorted list of these weighted subset sums off the $\{2^a3^b\}$ skeleton.
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/spacing_shelf_exhaustion/_index|The spacing-shelf survey]]
+records that no published spacing theorem gives a one-sided gap at a
+specified element of such a spectrum, and
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/merge_renorm_gap_functional/_index|the merge-renormalization lead]]
+seeks its gap structure from its own two-branch recursion instead. The
+paper's two arguments, a Berry–Esseen comparison and Harper's
+vertex-isoperimetric inequality on the cube, show how far $2^n$ distinct
+subset sums must spread; they are a possible technique for spread or
+small-ball bounds on the carry spectrum. They do not apply as stated: a carry
+has exactly $K$ summands whose weights $3^{K-j}$ are fixed by rank, not an
+arbitrary subset of a fixed set of integers, and the paper's bounds are
+whole-set statements that give no gap at a specified element, the shape the
+survey asks for. No claim or lead cites the source.

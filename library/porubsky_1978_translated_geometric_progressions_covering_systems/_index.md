@@ -1,15 +1,19 @@
 ---
 name: porubsky_1978_translated_geometric_progressions_covering_systems
-title: Translated geometric progressions and covering systems
+title: "Porubský (1978): Translated geometric progressions and covering systems"
 desc: |
-  Connects translated geometric progressions with finite covering systems and
-  gives prime-adic and size bounds for irredundant coverings.
+  Ties the primes dividing a translated geometric progression {ar^n + b} to
+  covering systems of exponent classes: the moduli of an irredundant covering
+  of k classes are at most 2^(k-1), and progressions with only composite
+  members exist. Context for the divisibility of D = 2^n - 3^k in g0_cycles.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-06T00:29:41Z
 updated: 2026-10-08T17:37:23Z
 ---
 
-# Translated geometric progressions and covering systems
+# Porubský (1978): Translated geometric progressions and covering systems
 
 [[_index|..]]
 
@@ -91,14 +95,10 @@ every $k$ by exactly covering systems described by Stein. Here irredundant
 means that no proper subsystem is itself covering (printed p. 142), and the
 moduli need not be distinct.
 
-For [[../wiki/problems/covering_systems/E1189/_index|Problem 1189]], whose
-irreducible covering sets have distinct moduli and minimize over choices of
-residues, the two minimality notions should be kept distinct. A covering choice
-of residues for an irreducible covering set is an irredundant system, so
-Theorem 3 gives $n_k\leq2^{k-1}$ there; but the exactly covering system the
-paper prints on p. 144, $2^{i-1}\bmod2^i$ ($i=1,\ldots,k-1$) with
-$2^{k-1}\bmod2^{k-1}$, uses its largest modulus twice, and the paper's
-sharpness remark says nothing about distinct moduli.
+The exactly covering system the paper prints on p. 144,
+$2^{i-1}\bmod2^i$ ($i=1,\ldots,k-1$) with $2^{k-1}\bmod2^{k-1}$, uses its
+largest modulus twice, and the paper's sharpness remark says nothing about
+distinct moduli.
 
 **Results.**
 
@@ -128,12 +128,27 @@ sharpness remark says nothing about distinct moduli.
   to all preceding elements exists exactly when there is no finite
   admissible set.
 
-**Bears on.** [[../wiki/problems/covering_systems/E1189/_index|#1189]]:
-[[porubsky_1978_translated_geometric_progressions_covering_systems/theorem_3|Theorem 3]] (p. 144) bounds every modulus of an irredundant
-covering system of $k>1$ classes, moduli not required distinct, by
-$2^{k-1}$, which bounds the largest modulus $n_k$ of an irreducible covering
-set of size $k$ by $2^{k-1}$; the paper treats neither distinct moduli nor the
-problem's other questions.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. For a fixed $k$ the integers
+$D(n,k)=2^n-3^k$ ($n\geq1$) form a translated geometric progression with
+$a=1$, $r=2$ and $b=-3^k$, and for a fixed $n$ the integers $3^k-2^n$ form
+one with $r=3$.
+[[../wiki/theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]], in
+[[../wiki/theory/g0_cycles/_index|the g0_cycles theory area]], shows that for
+each prime $p$ dividing a member the pairs $(n,k)$ with $p\mid2^n-3^k$ form a
+rank-2 lattice; along one row this is the paper's class $n(p)\bmod e(p)$ of
+exponents at which $p$ divides a member, $e(p)$ the order of $r$ modulo $p$.
+What the paper adds is the passage between finite sets of primes meeting every
+member of a progression and covering systems of those exponent classes
+(Lemma 5), the infinite coprime subprogressions that exist exactly when no
+such finite set does (Theorems 7 and 8), and Theorem 4's construction of such
+progressions from primitive prime factors of $r^m-1$, the kind of input that
+[[../wiki/theory/g0_cycles/L75_ray_zsygmondy/_index|L75]] draws from
+Zsigmondy along rays. A cycle bears on the primes of one $D$, which divide the
+cycle's $\rho$, not on primes shared by every member of a row, so the paper
+supplies vocabulary and constructions for these 2-power and 3-power
+expressions and no input that a claim consumes; no claim or lead cites it.

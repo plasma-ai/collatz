@@ -71,9 +71,9 @@ minimal polynomial ([8], Lang, Theorem 6, p. 397).
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0476/_index|Problem 476]]:
-  read with the $\min$, it is the step of the proof of
-  [[dias_da_silva_hamidoune_1994_cyclic_spaces_grassmann_derivatives_additive_theory/theorem_4_1|Theorem 4.1]]
-  that bounds the number of distinct eigenvalues of the diagonal operator
-  $Df$, the sums of the $m$-subsets of $A$; the case $m=2$ in $Z_p$ is the
-  problem's inequality.
+Only through
+[[dias_da_silva_hamidoune_1994_cyclic_spaces_grassmann_derivatives_additive_theory/theorem_4_1|Theorem 4.1]],
+whose proof uses it read with the $\min$: the subset-sum covering that the
+[[dias_da_silva_hamidoune_1994_cyclic_spaces_grassmann_derivatives_additive_theory/_index|source digest]]
+offers as a possible technique for
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|the corner window's p-adic depth wall]].

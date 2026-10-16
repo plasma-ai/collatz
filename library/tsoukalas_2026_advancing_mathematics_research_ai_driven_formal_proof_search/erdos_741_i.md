@@ -25,9 +25,8 @@ $A=A_1\sqcup A_2$ with $A_1+A_1$ and $A_2+A_2$ both of positive upper density
 
 The paper reports (p. 37, and Section 3, p. 6) that the agent first disproved
 the formulation in which density must exist as a limit, and that the formal
-statement was amended to upper density, following the erdosproblems.com
-curator's remark that Erdős likely meant upper density, before the agent proved
-the statement above.
+statement was amended to upper density, following a remark that Erdős likely
+meant upper density, before the agent proved the statement above.
 
 **Discrepancy: the linked Lean file proves the exact-density answer.** The
 paper (p. 37) gives
@@ -44,8 +43,8 @@ intervals $[4^{3^k},10\cdot4^{3^k})$: the counterexample first posted on
 statement, which upstream now calls `erdos_741.variants.exact_density`. The
 repository's prose PDF `erdos741i.pdf` is the upper-density proof, so the
 paper's prose and its Lean file disagree. The Lean proof of the upper-density
-statement is the formal-conjectures commit of 2026-04-16 linked from the claim
-page below. Read statically, not built.
+statement is a formal-conjectures commit of 2026-04-16. Read statically, not
+built.
 
 **Read depth.** Claims checked: the question and both cases of the proof were
 read clause by clause on the page images of pp. 36--37. The proof was read
@@ -69,12 +68,3 @@ $N$, and symmetrically for $A_2$ at $N=M_{2k+2}$ (pp. 36--37).
 ## Dependencies
 
 None; the argument is elementary.
-
-## Bears on
-
-- [[../wiki/problems/additive_combinatorics/E0741/_index|Problem 741]]: the
-  first question, under the upper-density reading erdosproblems.com adopts, is
-  answered yes. The paper calls the problem's thread its original communication
-  of the result (p. 38). The result is recorded on the claim page
-  [[../wiki/problems/additive_combinatorics/E0741/claims/2026_03_31_deepmind|Google DeepMind 2026]],
-  which also records the exact-density answer that the linked Lean file proves.

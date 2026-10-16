@@ -39,10 +39,6 @@ range lies in one class modulo $m$. Taking the least common multiple of the
 maximal moduli then forces $m=1$. This is a pointer to the source's proof, not
 an independent proof review.
 
-**Bears on.** For a system with distinct moduli, the maximal moduli in the
-hypothesis are automatically distinct, so the result shows that $w(x)$ takes
-values of both parities. This does not rule out
-[[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: the parity here is the parity of
-the number of congruences containing $x$, while that problem asks for every
-modulus to be odd. A hypothetical distinct all-odd-modulus cover may still
-have covering multiplicities of both parities.
+For a system with distinct moduli, the maximal moduli in the hypothesis are
+automatically distinct, so the result shows that $w(x)$ takes values of both
+parities.

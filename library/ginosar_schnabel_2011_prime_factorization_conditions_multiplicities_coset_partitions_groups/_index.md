@@ -1,15 +1,20 @@
 ---
 name: ginosar_schnabel_2011_prime_factorization_conditions_multiplicities_coset_partitions_groups
-title: "Ginosar–Schnabel: Prime Factorization Conditions Providing Multiplicities in Coset Partitions of Groups"
+title: "Ginosar–Schnabel (2011): Prime factorization conditions providing multiplicities in coset partitions of groups"
 desc: |
-  Proves the Herzog–Schönheim conjecture for several families of finite groups
-  using prime-factorization bounds and intersecting support hypergraphs.
+  Proves the Herzog–Schönheim conjecture (a partition of a group into more
+  than one coset repeats an index) for finite groups of several orders and for
+  A_5, S_5, Sz(8) and Sz(32), using prime-factorization bounds and
+  intersecting support hypergraphs. Context for the residue-class partitions
+  of Z behind class transpositions and CT(Z).
+tags: []
+sources: []
 license: unstated
 created: 2026-09-21T22:57:59Z
 updated: 2026-10-08T17:04:21Z
 ---
 
-# Ginosar–Schnabel: Prime Factorization Conditions Providing Multiplicities in Coset Partitions of Groups
+# Ginosar–Schnabel (2011): Prime factorization conditions providing multiplicities in coset partitions of groups
 
 [[_index|..]]
 
@@ -147,22 +152,22 @@ for partitions in which every subgroup misses a Sylow $2$-subgroup and every
 index exceeds $2$. These lemmas are the mechanism used in Theorems B and C and
 in the Suzuki-group calculations.
 
-## Relation to E274
+## Partitions with distinct indices
 
 Write an exact partition as $G=\bigsqcup_{i=1}^r a_iH_i$ with $r>1$, so
 every $H_i$ is proper, and put $m_i=[G:H_i]$. The paper’s term “multiplicity”
 means precisely that $m_i=m_j$ for some $i\ne j$. When $G$ is finite, distinct
 $m_i$ are equivalent to distinct coset sizes $|H_i|$, since $|H_i|=|G|/m_i$.
-Thus, for each finite group the paper proves HS, no partition of that group of
-the kind E274 asks for exists.
+Thus, for each finite group the paper proves HS, no partition of that group
+into more than one coset of pairwise different sizes exists.
 
-The immediately usable exclusions are Theorems A–C: no partition of the kind
-E274 asks for exists in a finite group whose order satisfies (1.1), or has at
-most two prime divisors, or has exactly three prime divisors and is not
-divisible by $6$. Sections 6.1–6.4 additionally exclude $A_5$,
-$S_5$, $\operatorname{Sz}(8)$, and $\operatorname{Sz}(32)$. The finite-group
-reduction mentioned in §1 is attributed to Korec–Znám and is not reproved as a
-main theorem here.
+The immediately usable exclusions are Theorems A–C: no partition into more
+than one coset of pairwise different sizes exists in a finite group whose
+order satisfies (1.1), or has at most two prime divisors, or has exactly three
+prime divisors and is not divisible by $6$. Sections 6.1–6.4 additionally
+exclude $A_5$, $S_5$, $\operatorname{Sz}(8)$, and $\operatorname{Sz}(32)$. The
+finite-group reduction mentioned in §1 is attributed to Korec–Znám and is not
+reproved as a main theorem here.
 
 For a prospective finite counterexample, Corollary 2.1 imposes the necessary
 condition $\gcd(m_i,m_j)>1$ for every pair of parts. More sharply, define
@@ -187,10 +192,10 @@ index-$2$ step, the proof extends a distinct-index partition of $N$ by the other
 coset of $N$; the old indices are doubled and the new index is $2$, so
 distinctness is preserved.
 
-The paper does **not** settle E274 globally. It neither excludes finite groups
-with arbitrary prime factorizations—Theorem C leaves out orders with three
-prime divisors that are divisible by $6$—nor constructs a distinct-index
-partition.
+The paper does **not** settle the conjecture globally. It neither excludes
+finite groups with arbitrary prime factorizations—Theorem C leaves out orders
+with three prime divisors that are divisible by $6$—nor constructs a
+distinct-index partition.
 It also does not prove closure of the HS property under arbitrary subgroups,
 extensions, or products; Theorem D is restricted to subnormal subgroups of
 $2$-power index. Its contribution is therefore a collection of
@@ -234,17 +239,24 @@ statement, hypotheses, label and page against the print.
   (p. 5): under (2.6), a partition whose cells miss a Sylow $2$-subgroup and
   have index above $2$ has multiplicity.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]:
-for a finite group, a partition into more than one coset of pairwise different
-sizes is a nontrivial coset partition without multiplicity. Theorems A, B and C
-exclude such partitions in every finite group whose order satisfies (1.1), has
-at most two prime divisors, or has three prime divisors and is not divisible by
-$6$; Section 6 excludes them in $A_5$, $S_5$, $\operatorname{Sz}(8)$ and
-$\operatorname{Sz}(32)$. Corollary 2.1, Lemma 2.2 and Lemma 2.4 are necessary
-conditions such a partition must meet, Lemma 2.3 a reduction, and Theorem D
-transfers such a partition from a subnormal subgroup of $2$-power index to the
-whole group. The paper constructs no such partition and does not settle the
-problem.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Indirect: context for the residue-class partitions of
+$\mathbb Z$ behind class transpositions, not a consumed result.
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka
+21.74]] (a) asks whether it is decidable that an element of CT(Z) permutes a
+nontrivial partition of $\mathbb Z$ into residue classes, and
+[[kourovka_2026_notebook_unsolved_problems_group_theory/problem_21_74|the
+notebook entry's page]] reads that partition as finite. A partition of
+$\mathbb Z$ into $k>1$ residue classes $r_i(m_i)$ is a coset partition of the
+finite cyclic group $\mathbb Z/L\mathbb Z$, $L$ the least common multiple of
+the moduli, in which the class $r_i(m_i)$ becomes a coset of the subgroup of
+index $m_i$. Corollary 2.1 then makes any two moduli share a prime factor, and
+Theorems A–C force two equal moduli whenever $L$ satisfies (1.1), has at most
+two prime divisors, or has three prime divisors and is not divisible by $6$.
+The paper constrains the shape of the block systems question (a) looks for;
+it says nothing about which partitions an element of CT(Z) permutes, about
+cycles, or about decidability, and no claim or lead cites it.

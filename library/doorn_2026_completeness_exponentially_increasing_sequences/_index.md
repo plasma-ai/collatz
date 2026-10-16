@@ -1,14 +1,20 @@
 ---
 name: doorn_2026_completeness_exponentially_increasing_sequences
+title: "van Doorn (2026): Completeness of exponentially increasing sequences"
 desc: |
-  Extends Graham's characterization of when the sequence of floors of t times
-  alpha to the n is complete, settling all alpha at least the golden ratio.
+  With Graham's 1964 results, settles for every alpha at least the golden
+  ratio which t make the integer parts floor(t alpha^n) a complete sequence,
+  and decides entire completeness for 1 < alpha <= 5^(1/3), at alpha = 3/2
+  exactly when t < 4/3. Context for Mahler's 3/2 problem: at alpha = 3/2
+  these are the integer parts of t (3/2)^n.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T15:50:52Z
 ---
 
-# doorn_2026_completeness_exponentially_increasing_sequences
+# van Doorn (2026): Completeness of exponentially increasing sequences
 
 [[_index|..]]
 
@@ -90,19 +96,11 @@ computer-assisted one (Proposition 8:
 complete for all t <= 3, 5, 10, 50 when alpha lies in (1.3, 1.4], (1.2, 1.3],
 (1.1, 1.2], (1, 1.1] respectively, with data on GitHub). Proposition 9 supplies
 the infinite-area partial result: S_t(alpha) is complete whenever 1 < alpha <=
-1 + 1/(ceil(t) + 2 ceil(sqrt t)). These results bear on problem 349, which the
-preprint leaves open for 1 < alpha < phi outside the regions it settles.
+1 + 1/(ceil(t) + 2 ceil(sqrt t)).
 
 Source: <https://arxiv.org/abs/2602.23394v1>. The arXiv record names arXiv's
 non-exclusive distribution license (arXiv:2602.23394), every other right
 reserved.
-
-**Bears on.** [[../wiki/problems/additive_bases/E0349/_index|#349]]: for
-every alpha >= phi the paper, with Graham's 1964 results for t < 1, determines
-which t give a complete sequence (p. 1); for 1 < alpha < phi it determines
-entire completeness and proves completeness on the regions of Propositions
-7-9, leaving the problem's question open for the other pairs with
-t >= min(2/alpha, 3/alpha^2).
 
 **Results.** Labels and pages are those of v1.
 
@@ -139,3 +137,22 @@ t >= min(2/alpha, 3/alpha^2).
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only. At alpha = 3/2 the terms s_n = floor(t (3/2)^n)
+are the integer parts g_n of t (3/2)^n studied by
+[[mahler_1968_powers_three_halves/_index|Mahler (1968)]], whose recurrence (2)
+records the integer and fractional parts of a Z-number orbit, the object of
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]].
+The value 3/2 is a threshold of the paper's case analysis:
+[[doorn_2026_completeness_exponentially_increasing_sequences/lemma_4|Lemma 4]]
+changes its range there, and
+[[doorn_2026_completeness_exponentially_increasing_sequences/proposition_5|Proposition 5]]
+makes S_t(3/2) entirely complete exactly when t < 4/3 (claims checked on its
+page, the proof read for structure only). None of the completeness regions of
+Propositions 7 to 9 reaches alpha = 3/2, so for t >= 4/3 the paper leaves the
+completeness of S_t(3/2) open. The paper asks which integers are sums of
+distinct terms; it says nothing about the fractional parts of t (3/2)^n, the
+parity of the integer parts or the existence of Z-numbers. No lead consumes it
+and no verdict changes.

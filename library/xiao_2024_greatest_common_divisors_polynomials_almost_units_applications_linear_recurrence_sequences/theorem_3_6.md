@@ -93,8 +93,5 @@ reviewed.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: the
-  source card records that this bound does not apply to the problem's pair
-  $\binom Xi,\binom Xj$, which both vanish at $X=0$ and are not coprime,
-  and that an upper bound on a gcd cannot give the positivity the problem asks
-  for. The paper does not mention the problem.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/_index|L526's small-order strata sieve]]:
+  context, not consumed; the source card's Bears on states the tie.

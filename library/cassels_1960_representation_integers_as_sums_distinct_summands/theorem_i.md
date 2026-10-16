@@ -56,10 +56,6 @@ $\log\log n$, not merely to tend to infinity.
   and Szekeres that the first condition may be weakened provided the second
   is appropriately strengthened.
 
-The paper states no result about the values of a polynomial; the
-completeness of polynomial values that the literature attributes to this
-paper is not among its statements (see Bears on).
-
 **Source.** J. W. S. Cassels, On the representation of integers as the sums
 of distinct summands taken from a fixed set, Acta Sci. Math. (Szeged) 21
 (1960), 111--124: the setting and Theorem I on p. 111, the remarks on
@@ -102,25 +98,5 @@ Pólya, Inequalities (Cambridge, 1934), Chapter X and Theorem 378.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0254/_index|Problem 254]]: the
-  problem asks for completeness under the weaker hypotheses
-  $\lvert A\cap[1,2x]\rvert-\lvert A\cap[1,x]\rvert\to\infty$ and
-  $\sum_{a\in A}\lVert a\theta\rVert=\infty$ for every $\theta\in(0,1)$.
-  Theorem I's hypotheses imply these (an observation of this page): the
-  first gives $A(2n)-A(n)\to\infty$, which bounds the real-$x$ increment from
-  below at $n=\lfloor x\rfloor$, and since $\lVert x\rVert\le1/2$,
-  $\lVert a\theta\rVert^2\le\lVert a\theta\rVert/2$. So Theorem I gives the
-  problem's conclusion for the sets that satisfy its stronger hypotheses, and
-  says nothing about the other sets the problem covers.
-- [[../wiki/problems/diophantine_problems/E0246/_index|Problem 246]]: the
-  problem asks whether the numbers $a^kb^l$ ($k,l\ge0$) are complete for
-  coprime $a,b$. The paper states that Birch's results on this set are an
-  immediate consequence of Theorem I (p. 111) and does not write out the
-  deduction.
-- [[../wiki/problems/unit_fractions/E0283/_index|Problem 283]]: the problem
-  asks for representations $m=p(n_1)+\cdots+p(n_k)$ with
-  $\sum1/n_i=1$. Its page records an attribution to this paper of the
-  completeness of the values $p(a_i)$ over distinct $a_i$, without the
-  reciprocal condition. The paper does not state that result, and Theorem I
-  involves no condition on reciprocals, so it settles no instance of the
-  problem.
+- [[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|The cycle equation (L2)]]:
+  context only, through the Birch remark above, as the source card says.

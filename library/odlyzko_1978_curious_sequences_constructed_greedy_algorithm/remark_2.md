@@ -60,7 +60,6 @@ Theorems 1 and 2.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0271/_index|Problem 271]]: for
-  $n=3^m$ and $n=2\cdot3^m$, (2) answers the growth question with order
-  $k^{\log3/\log2}$, as a statement without proof resting on Theorems 1
-  and 2.
+- [[lagarias_2009_ternary_expansions_powers_2/_index|Lagarias (2009)]]: the
+  exponent $\alpha$ is the reciprocal of the exponent $\log_32$ of that card's
+  omission count; context, as the source card states, not consumed.

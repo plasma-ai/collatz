@@ -1,25 +1,29 @@
 ---
 name: hancl_2004_irrationality_cantor_series
+title: "Hančl–Tijdeman (2004): On the irrationality of Cantor series"
 desc: |
   Gives irrationality and exact rationality criteria for Cantor series,
   including the prime series over monotone denominators with a_n over log
   n tending to infinity, the factorial series with increments o(n), and
-  the sums of p_n to the k over 2 to the p_n.
+  the sums of p_n to the k over 2 to the p_n; context and a possible
+  technique for the 2-adic seed irrationality of L601 and L527.
+tags: []
+sources: []
 license:
   hancl_2004_irrationality_cantor_series.pdf: unstated
   hancl_2004_irrationality_cantor_series.ps.gz: unstated
 created: 2026-09-17T07:55:00Z
-updated: 2026-10-08T14:30:02Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# hancl_2004_irrationality_cantor_series
+# Hančl–Tijdeman (2004): On the irrationality of Cantor series
 
 [[_index|..]]
 
 [[hancl_2004_irrationality_cantor_series/algorithm_3_1|algorithm_3_1]]: Gives, for a nondecreasing sequence of positive integers b_n with the sum
 of b_n over 2 to the n convergent, a choice of a_n in {2, 3, 4} making the
 Cantor series equal any prescribed value in an interval; with b_n the
-primes, the interval ends at the constant of problem 251.
+primes, the interval ends at the sum of p_n over 2 to the n.
 
 [[hancl_2004_irrationality_cantor_series/corollary_4_2|corollary_4_2]]: States the exact rationality test for the sum of positive integers b_n
 over n factorial when b_(n+1) minus b_n is o(n), which reproves the
@@ -27,12 +31,12 @@ irrationality of the sum of p_n over n factorial from a prime gap bound.
 
 [[hancl_2004_irrationality_cantor_series/example_2_1|example_2_1]]: Records the two-line proof that the sums of phi(n) over n factorial and
 of sigma(n) over n factorial are irrational, from the integrality of the
-tails at prime indices; the second is the case k equal to one of problem
-252.
+tails at prime indices; the second is the case k equal to one of the sum
+of sigma_k(n) over n factorial.
 
 [[hancl_2004_irrationality_cantor_series/example_3_1|example_3_1]]: Proves that the sum of p_n to the k over 2 to the p_n is irrational for
 every positive integer k, from Theorem 3.1 and Westzynthius's unbounded
-normalized prime gaps; an adjacent series to that of problem 251.
+normalized prime gaps; a sparser relative of the sum of p_n over 2 to the n.
 
 [[hancl_2004_irrationality_cantor_series/theorem_3_1|theorem_3_1]]: States that positive integers b_n with b_(n+1) below (1 plus epsilon)
 times b_n for a fixed epsilon below one, and with b_n over a_n tending to
@@ -193,17 +197,37 @@ Theorem 3.1, Example 3.1, Corollaries 4.1--4.2 and Algorithm 3.1 read in
 full and sketched on their pages; the proofs of Theorems 3.2, 5.1, 5.2,
 6.1 and 6.2 read for structure. None has been independently reviewed.
 
-**Bears on.** [[../wiki/problems/irrationality/E0251/_index|#251]] (Corollary 4.2
-reproves the irrationality of $\sum p_n/n!$, the 1958 theorem cited on the
-problem page; Theorems 5.1 and 6.1 are exact rationality tests for
-$\sum p_n/(a_1\cdots a_n)$ with monotonic $a_n$ under growth conditions
-that exclude $a_n=2$, and p. 11 records that $\sum p_n/2^n$ stays out of
-the authors' reach; Algorithm 3.1 with $b_n=p_n$ writes every number of
-$(T/3,T]$, $T$ the problem's constant, as such a sum with all $a_n$ in
-$\{2,3,4\}$, and says nothing about $T$ itself; Example 3.1 treats the
-different series $\sum p_n^k/2^{p_n}$),
-[[../wiki/problems/irrationality/E0252/_index|#252]] (Example 2.1 gives the case $k=1$
-by an elementary argument).
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context and a possible technique, not a consumed result.
+[[../wiki/theory/g1_tower/L601_tape_infinitude_form/_index|L601, the tape-infinitude form]],
+restates
+[[../wiki/theory/spine_potential/L527_g1_tower_kill/_index|L527]]
+as TIF*: the 2-adic seed of every parity word with DIV* and H1 has
+infinitely many nonzero binary digits. The
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|Tschakaloff ramp-seed lead]]
+collapses the seeds of depth-ramp words to single values of the Tschakaloff
+series T_q(z) = sum_n z^n q^(-n(n-1)/2), for integers q and z a Cantor series
+up to its constant term, and the
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/countable_family_exclusion_map/_index|countable-family exclusion map]]
+lists a novelty check against the p-adic Cantor-series literature among the
+gaps of its ratio-corridor lacunarity candidate, which compares a 2-adic tail
+valuation of the seed series with the archimedean size of the cleared
+integer. This paper treats the real-number Cantor series. Most of its proofs
+combine Lemma 2.1, that a rational sum r/q makes every scaled tail qS_N an
+integer, with size bounds on the tails; Theorem 3.1 is a short instance, and
+[[hancl_2004_irrationality_cantor_series/example_3_1|Example 3.1]] applies it
+to the sparse binary series sum p_n^k/2^(p_n), written as a Cantor series
+with a_n = 2^(p_n - p_(n-1)), the paper's irrational series over powers of 2.
+[[hancl_2004_irrationality_cantor_series/algorithm_3_1|Algorithm 3.1]] shows
+the limit of such tests: for nondecreasing positive integers b_n with
+sum b_n 2^(-n) convergent, denominators a_n in {2, 3, 4} reach every value of
+an interval, rationals included, so some growth condition is needed. None
+of this applies as stated: the paper's sums are real with integer terms, the
+seeds are 2-adic with powers of 3 in the denominators of their terms, and
+TIF* asks only that a seed not be a non-negative integer, which 2-adic
+irrationality implies but does not exhaust. No claim or lead cites the
+source.

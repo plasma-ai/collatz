@@ -92,7 +92,8 @@ The exact finite specialization also supplies the Hall inputs in
 and [[edmonds_1965_transversals_matroid_partition/hall_partition|the replicated-family partition proof]].
 Their other arguments and external dependencies are not re-proved here.
 
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0126/_index|Problem 126]]:
-the two-copy matching argument for that problem cites this theorem for
-its Hall step. Hall's paper does not mention the problem. The theorem
-covers finitely many indexed sets, not an arbitrarily indexed family.
+**Bears on.** Finite-index context for the Tarski alternative used by the
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|Tarski-side lead]]
+on G_T; the theorem covers finitely many indexed sets, not an arbitrarily
+indexed family, and the
+[[hall_1935_representatives_subsets/_index|source card]] states the tie.

@@ -76,9 +76,9 @@ edition read is named on the
 
 ## Bears on
 
-- [[../wiki/problems/analysis/E1154/_index|Problem 1154]]: Satz 1 answers
-  the analogous question for additive groups, giving for every
-  $\alpha\in(0,1)$ an additive subgroup of the reals of Hausdorff dimension
-  $\alpha$. The paper does not show $G(\alpha)$ to be a ring or a field,
-  and it states (p. 203) that the question for real fields, raised in
-  Volkmann's 1960 paper, is to the authors' knowledge still unsolved.
+- [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension/_index|The corridor-family dimension lead on L527]]:
+  context only; the digit-counting dimension computation is a possible
+  citation for the lead's owed literature row on the dimension of digit and
+  parity classes, as the
+  [[erdos_1966_additive_gruppen_mit_vorgegebener_hausdorffscher_dimension/_index|source card]]
+  says.

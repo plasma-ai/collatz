@@ -72,12 +72,3 @@ square of a squarefree number (for instance $x=1$ or $x=4$). The proof of
 Lemma 4.3 uses only the non-strict form. It also uses
 $\operatorname{rad}(n!)=n\#$, the product of the primes up to $n$
 (Lemma 2.5 with Definition 2.4, p. 3).
-
-## Bears on
-
-- [[../wiki/problems/diophantine_problems/E0936/_index|Problem 936]]: with
-  $k=1$ the theorem gives, assuming abc, that $n!+1$ and $n!-1$ are powerful
-  for only finitely many $n$, the factorial half of the problem
-  conditionally; the $n!+1$ case is proved as Lemma 4.3, while the $n!-1$
-  case rests on Exercise 4.4, which the paper leaves to the reader. The
-  theorem says nothing about $2^n\pm1$.

@@ -1,16 +1,20 @@
 ---
 name: openai_2026_weak_inhomogeneous_duffin_schaeffer_conjecture
+title: "OpenAI (2026): The Weak Inhomogeneous Duffin–Schaeffer Conjecture"
 desc: |
   An 87-page manuscript of the OpenAI mathematics release claiming the weak
   inhomogeneous Duffin–Schaeffer conjecture for every fixed real shift, by a
   finite-block second-moment construction with adaptive prime-step weights;
-  a shifted variant of Problem 999, recorded as a claim and unverified here.
+  recorded as a claim and unverified here. Metric context beside the held
+  Beresnevich–Leong fixed-shift bounds on the rational-approximation shelf.
+tags: []
+sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:55Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-08T01:49:59Z
 ---
 
-# openai_2026_weak_inhomogeneous_duffin_schaeffer_conjecture
+# OpenAI (2026): The Weak Inhomogeneous Duffin–Schaeffer Conjecture
 
 [[_index|..]]
 
@@ -181,12 +185,19 @@ holds no `verification/` folder for this manuscript.
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0999/_index|Problem 999]]: the manuscript's
-  Theorem 1.1 at shift $\gamma=0$ is the unrestricted-numerator divergence
-  half of the problem's statement and follows from the problem's proved
-  coprime-numerator form; for $\gamma\ne0$ it is a claimed extension of that
-  weak form to every fixed real shift, a variant the page does not ask about
-  and that the manuscript itself distinguishes from the coprime version,
-  which it reports false for nonzero rational shifts. The claim is unverified
-  here, and the page's status rests on the acceptance evidence it records;
-  this card predicts no change to it. The manuscript names no Erdős problem.
+**Bears on.** Context, not a consumed result. The manuscript claims a metric
+theorem for inhomogeneous approximation at a fixed real shift $\gamma$: when
+$\sum_q\phi(q)\psi(q)/q$ diverges, almost every $x$ has
+$\|qx-\gamma\|<\psi(q)$ for infinitely many $q$. It sits on the
+[[diophantine_rational_approximation|rational-approximation shelf]] beside
+[[beresnevich_leong_2017_inhomogeneous_shifted/_index|Beresnevich–Leong (2017)]],
+whose explicit bounds for sums of $1/\|n\alpha-\gamma\|$ at a fixed shift the
+[[../wiki/research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst-energy floor route]]
+of the [[../wiki/theory/g1_tower/_index|g1_tower area]] names as the
+inhomogeneous variant of its cumulative floor, and beside the homogeneous
+theorem of
+[[koukoulopoulos_2020_duffin_schaeffer_conjecture/_index|Koukoulopoulos and Maynard]].
+Beresnevich–Leong bound every irrational $\alpha$; the manuscript's statement
+holds off a null set of $x$ that it does not identify, so it says nothing
+about a specific number such as $\log_23$ and supplies no bound to that route
+or to any claim. Its claims are unrefereed and unverified here.

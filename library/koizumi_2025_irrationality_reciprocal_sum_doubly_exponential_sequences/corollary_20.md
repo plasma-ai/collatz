@@ -79,7 +79,8 @@ cites them (not held here).
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0243/_index|Problem 243]]: the
-  corollary decides the problem's question for the sequences meeting
-  condition 1 or condition 2, results the paper credits to Erdős and Straus
-  and to Badea and re-derives here; other sequences are not covered.
+Context for
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+and for open termination questions, as the
+[[koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences/_index|source card]]
+states.

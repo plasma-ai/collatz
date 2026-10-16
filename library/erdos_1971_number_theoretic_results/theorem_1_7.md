@@ -67,4 +67,6 @@ J. Math. Sci. (Delhi) 1 (1966), 77--80 (reference [4]).
 
 ## Bears on
 
-No numbered Erdős problem is linked from this page.
+- [[../wiki/theory/g0_cycles/L120_achievable_set_parametrization/_index|L120]]:
+  context only, as a possible technique for how the achievable cycle-constant
+  set concentrates modulo D; the source card states the tie.

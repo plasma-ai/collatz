@@ -94,5 +94,4 @@ it is the $X=\varnothing$ instance of the stated criterion.
 [[edmonds_1965_transversals_matroid_partition/hall_partition|transversal partition proofs]]
 to both lower and upper occurrence bounds. It asserts existence
 for one indexed family, not the stronger common-family statement
-without its additional tests. No Erdős problem: the paper states no
-relation to a numbered Erdős problem.
+without its additional tests.

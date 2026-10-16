@@ -93,19 +93,21 @@ zweiten Grades, Archiv for Mathematik og Naturvidenskab 41 (1935), no. 6,
 pp. 3–26; the edition read is named on the
 [[mahler_1935_uber_den_grossten_primteiler_spezieller/_index|source card]].
 
+## Consecutive integers
+
+With $D_1=1$, $A_0=1$ and $x_0=2n+1$ one has $x_0^2-1=4n(n+1)$, and the
+prime the theorem of pp. 3–4 gives exceeds $2$ once $n$ is large, so it
+divides $n(n+1)$; as $\log\log(2n+1)\ge\log\log n$, the largest prime factor
+of $n(n+1)$ exceeds $(\log\log n)/(1+\varepsilon)$ for every
+$\varepsilon>0$ and all large $n$ (a deduction of this page; the paper does
+not state it). The same specialization gives that the largest prime factor
+of $n(n+1)$ tends to infinity, so for each fixed pair of primes $p,q$ at
+most finitely many $n$ have $P(n)=p$ and $P(n+1)=q$, where $P(m)$ is the
+largest prime factor of $m$ (a deduction of this page).
+
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0368/_index|Problem 368]]: with
-  $D_1=1$, $A_0=1$ and $x_0=2n+1$ one has $x_0^2-1=4n(n+1)$, and the prime
-  the theorem of pp. 3–4 gives exceeds $2$ once $n$ is large, so it divides
-  $n(n+1)$; as $\log\log(2n+1)\ge\log\log n$, the largest prime factor of
-  $n(n+1)$ exceeds $(\log\log n)/(1+\varepsilon)$ for every
-  $\varepsilon>0$ and all large $n$ (a deduction of this page; the paper
-  does not state it). This is a lower bound only and does not determine the
-  order the problem asks for.
-- [[../wiki/problems/arithmetic_functions/E0649/_index|Problem 649]]: the
-  same specialization gives that the largest prime factor of $n(n+1)$ tends
-  to infinity, so for each fixed pair of primes $p,q$ at most finitely many
-  $n$ have $P(n)=p$ and $P(n+1)=q$ (a deduction of this page). It bounds the
-  number of such $n$ and does not decide whether one exists, which is what
-  the problem asks.
+None directly. The
+[[mahler_1935_uber_den_grossten_primteiler_spezieller/_index|source card]]
+places the paper beside
+[[beukers_1981_ramanujan_nagell/_index|Beukers (1981)]] as context only.

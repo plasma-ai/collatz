@@ -68,9 +68,8 @@ None; a quotation of a source the library does not hold.
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0001/_index|Problem 1]]: the tool behind the
-  exact bound $a_n\ge\binom{n}{\lfloor n/2\rfloor}$ on
-  [[dubroff_2021_note_erdos_distinct_subset_sums_problem/central_binomial_bound|central_binomial_bound]],
-  applied on p. 2 to the half of $\{-\frac12,\frac12\}^n$ where
-  $a\cdot\epsilon<0$; quoted second-hand, not consumed directly by the problem
-  page.
+- [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/spacing_shelf_exhaustion/_index|spacing_shelf_exhaustion]]:
+  context only, a possible technique for the spread of the carry spectrum's
+  weighted subset sums, as the
+  [[dubroff_2021_note_erdos_distinct_subset_sums_problem/_index|source card]]
+  says.

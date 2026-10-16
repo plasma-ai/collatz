@@ -1,15 +1,20 @@
 ---
 name: burr_1985_ramsey_type_property_additive_number_theory
+title: "Burr–Erdős (1985): A Ramsey-type property in additive number theory"
 desc: |
-  Bounds how fast a sequence of integers can grow and still be Ramsey-complete:
-  one exists with fewer than 2 lg^2 x terms in each window (x/2, x], for some
-  ε > 0 none has fewer than ε lg x, and a substantial gap remains.
+  Bounds how fast a sequence of integers can grow and still be Ramsey-complete,
+  every large integer a sum of distinct terms of one class of any two-class
+  split: one exists with fewer than 2 lg^2 x terms in each window (x/2, x], and
+  for some ε > 0 none has fewer than ε lg x; one-remove context for predecessor
+  counting through sums built from powers of 2 and 3 in the divergence area.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-07T19:30:53Z
 ---
 
-# burr_1985_ramsey_type_property_additive_number_theory
+# Burr–Erdős (1985): A Ramsey-type property in additive number theory
 
 [[_index|..]]
 
@@ -53,11 +58,10 @@ sequence with a_x > 2^{C sqrt(x)} for large x is Ramsey-complete for some
 C > 0; the authors note the proof of Theorem 2a is complicated and the gap
 between Theorems 1 and 2 remains substantial. Every theorem concerns
 partitions into two classes.
-Problem 54 asks to improve the two-class bounds of Theorems 1 and 2; the
-paper's only content on partitions into three or more classes, the subject of
-Problem 55, is the conjecture on p. 10 that some sequence with a_x > 2^{x^β}
-is Ramsey-complete for three classes, with the caveat that no such β and A may
-exist. Bounds matching up to a constant factor, for every number of classes,
+The paper's only content on partitions into three or more classes is the
+conjecture on p. 10 that some sequence with a_x > 2^{x^β} is Ramsey-complete
+for three classes, with the caveat that no such β and A may exist. Bounds
+matching up to a constant factor, for every number of classes,
 are now Theorem 1.1 of Conlon, Fox and Pham
 ([[conlon_2021_subset_sums_completeness_colorings/theorem_1_1|result page]]).
 
@@ -76,9 +80,6 @@ read 2026-10-02) shows "Copyright © Glasgow Mathematical Journal Trust 1985" an
 names no open access or Creative Commons license, every other right reserved.
 
 Source: <https://users.renyi.hu/~p_erdos/1985-05.pdf>.
-
-**Bears on.** [[../wiki/problems/ramsey_theory/E0054/_index|#54]],
-[[../wiki/problems/ramsey_theory/E0055/_index|#55]]
 
 **Results.**
 
@@ -103,3 +104,21 @@ Source: <https://users.renyi.hu/~p_erdos/1985-05.pdf>.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context one remove away, not a consumed result. The paper asks
+how sparse a sequence can be while the sums of distinct terms of one of its two
+classes still reach every large integer, and its construction is built from
+blocks of terms 2^n and 2^n + 2^i. The divergence area counts predecessors, the
+integers whose orbits reach a given root:
+[[../wiki/theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_index|L52, the sharpened root-uniform predecessor floor]],
+bounds that count from below with constants independent of the root, and
+[[wirsching_1996_predecessor_sets_combinatorial_structure/_index|Wirsching (1996)]]
+writes each predecessor of a noncyclic a as c(s)a - r(s), with c(s) a power of
+2 over a power of 3 and r(s) a sum of such ratios, and bounds their number from
+below by counting the ways to pay an amount with coins of the values 1,
+2·3^0, ..., 2·3^{μ-1}. The paper shares only the theme of representing
+integers by sums of structured terms: its sums are of distinct terms of a
+sparse sequence, not of the ratios a predecessor carries; it says nothing about
+the 3n + 1 map, and no claim or lead cites it.

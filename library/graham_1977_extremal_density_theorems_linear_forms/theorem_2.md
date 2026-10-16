@@ -82,7 +82,7 @@ The Section 4 argument of the same paper,
 
 ## Bears on
 
-- [[../wiki/problems/additive_combinatorics/E0168/_index|Problem 168]]: the
-  case $A=\{1,2,3\}$ is the problem's density, given by (12); Theorem 2 adds
-  nothing to that case, and the paper's closing remark records that no system
-  with irrational critical density was known.
+- [[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle equation]]:
+  context only, through the case $A=\{1,2,3\}$, as the
+  [[graham_1977_extremal_density_theorems_linear_forms/_index|source card]]
+  says.

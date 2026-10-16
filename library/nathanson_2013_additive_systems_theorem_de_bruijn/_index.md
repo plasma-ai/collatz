@@ -1,16 +1,20 @@
 ---
 name: nathanson_2013_additive_systems_theorem_de_bruijn
-title: "Nathanson: Additive systems and a theorem of de Bruijn"
+title: "Nathanson (2013): Additive systems and a theorem of de Bruijn"
 desc: |
-  Proves de Bruijn's theorem that every additive system decomposing the
-  nonnegative integers is a British (mixed-radix) number system or a contraction
-  of one.
+  Nathanson (2013): de Bruijn's theorem that every family of integer sets
+  writing each nonnegative integer exactly once as a sum is a mixed-radix
+  (British) number system with integer radices, or a grouping of its digit
+  positions. Context for the rational-base (p/q, base 3/2) numeration lane;
+  not consumed.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-21T00:00:00Z
 updated: 2026-10-08T15:50:52Z
 ---
 
-# Nathanson: Additive systems and a theorem of de Bruijn
+# Nathanson (2013): Additive systems and a theorem of de Bruijn
 
 [[_index|..]]
 
@@ -134,20 +138,10 @@ is not proved here; Remark 3 lists general decomposition and approximate-sumset
 questions; Remark 4 notes that the analogous classification over $\mathbf Z$
 remains unsolved.
 
-## Relation to E1145
+## Complementary pairs
 
-This source bears on [[../wiki/problems/additive_bases/E1145/_index|Problem 1145]].
-
-Write E1145’s representation function as
-
-$$
-r_{A,B}(n)=(1_A*1_B)(n)=|\{(a,b)\in A\times B:a+b=n\}|.
-$$
-
-The paper does not discuss E1145, but its Example 2 and Lemma 2 yield the
-standard obstruction showing why E1145 needs the balance hypothesis. From the
-binary system in Example 2, partition the digit components by parity and apply
-Lemma 2:
+From the binary system in Example 2, partition the digit components by parity
+and apply Lemma 2:
 
 $$
 U=\left\{\sum_{j\ge0}\varepsilon_j2^{2j}:\varepsilon_j\in\{0,1\},\ \varepsilon_j=0\text{ eventually}\right\},
@@ -157,40 +151,12 @@ $$
 V=\left\{\sum_{j\ge0}\varepsilon_j2^{2j+1}:\varepsilon_j\in\{0,1\},\ \varepsilon_j=0\text{ eventually}\right\}=2U.
 $$
 
-Then $\mathbf N_0=U\oplus V$. To match E1145’s requirement that both sets
-contain only positive integers, set
-
-$$
-A=U+1,\qquad B=V+1.
-$$
-
-Every $n\ge2$ then has exactly one representation $n=a+b$, so $r_{A,B}(n)=1$ for
-all $n\ge2$. If $U=\{u_1<u_2<\cdots\}$, with $u_1=0$, then
-
-$$
-a_n=u_n+1,\qquad b_n=2u_n+1,
-$$
-
-and hence $a_n/b_n\to1/2$, not $1$. Thus the construction does not refute E1145;
-it isolates precisely the hypothesis it fails.
-
-More generally, Theorem 2 and Lemma 2 generate exact complementary pairs by
-partitioning the digit positions of any mixed-radix system. Conversely, if a pair
-$(U,V)$ with $0\in U\cap V$ and $|U|,|V|\ge2$ satisfies the much stronger
-condition $\mathbf N_0=U\oplus V$, Theorem 3 and equation (4) force it to arise by
-partitioning the digit blocks $G_{n-1}*[0,g_n)$ of some British number system.
-This classification could enter an argument that first reduces a putative
-bounded-representation counterexample to an exact unique complement: the
-remaining task would be to show that no two-block contraction in (4) can have
-its increasing enumerations asymptotic to one another.
-
-The paper itself provides no such reduction or balance estimate. It treats
-multiplicity exactly $1$, not arbitrary uniformly bounded $r_{A,B}$; it assumes
-coverage of every nonnegative integer rather than eventual coverage; and it
-contains no theorem relating the partition $(L_i)$, counting functions, or
-increasing enumerations to $a_n/b_n$. Consequently it demonstrates the sharp
-relevance of the balance condition and classifies the unique-representation
-model cases, but it does not prove the unboundedness asserted in E1145.
+Then $\mathbf N_0=U\oplus V$. More generally, Theorem 2 and Lemma 2 generate
+exact complementary pairs by partitioning the digit positions of any mixed-radix
+system. Conversely, if a pair $(U,V)$ with $0\in U\cap V$ and $|U|,|V|\ge2$
+satisfies $\mathbf N_0=U\oplus V$, Theorem 3 and equation (4) force it to arise
+by partitioning the digit blocks $G_{n-1}*[0,g_n)$ of some British number
+system.
 
 ## Results
 
@@ -203,14 +169,21 @@ model cases, but it does not prove the unboundedness asserted in E1145.
 Labels and pages are those of the arXiv version named above. The result pages
 state the results and point to the proofs; no proof is transcribed.
 
-**Bears on.** [[../wiki/problems/additive_bases/E1145/_index|Problem 1145]]
-(context only): Theorems 2 and 3 with Lemma 2 describe exactly the pairs
-$(U,V)$ of sets with $0\in U\cap V$, $|U|,|V|\ge2$ and $\mathbf N_0=U\oplus V$,
-that is, whose sums $u+v$ are exactly the nonnegative integers, each formed
-once. The parity split of the binary system gives such a pair whose positive
-translates have $n$th elements in ratio tending to $1/2$, as worked out above.
-The paper does not mention the problem, and none of its results concerns
-representation counts above $1$, eventual coverage, or the ratio $a_n/b_n$.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, for the rational-base numeration that
+[[../wiki/theory/models_computation/_index|the models_computation area]] lists
+as an adjacent lane with no retained instrument: base-3/2 numeration in the
+style of
+[[akiyama_frougny_sakarovitch_2008/_index|Akiyama–Frougny–Sakarovitch (2008)]].
+Theorem 3 says that every additive system, a family of integer sets writing
+each nonnegative integer exactly once as a finite sum with one term from each
+set, is a mixed-radix system with integer radices $g_i\ge2$ or a grouping of
+its digit positions. That is the integer-radix baseline against which the p/q
+number system can be set, and the paper supplies nothing more: it does not
+treat rational or non-integer bases, the digit weights $(1/q)(p/q)^i$ of the
+p/q system are not integers, and none of its theorems describes
+p/q-expansions. No page of the corpus consumes it.

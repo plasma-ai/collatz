@@ -52,8 +52,8 @@ $d(A')>d(A)$, a highly composite number lies in $(A,A']$.
 
 The paper's Proposition 4 (p. 120) and displays (12), (13), (15)
 (pp. 118–120); Ingham's theorem on primes in short intervals (display (4),
-p. 116). Erdős's earlier proof:
-[[divisors/erdos_1944_highly_composite_numbers/theorem|Erdős 1944, Theorem]].
+p. 116). Erdős's earlier proof: the Theorem of Erdős (1944), *On highly
+composite numbers*.
 
 ## Read depth
 
@@ -65,11 +65,3 @@ structure and is not reconstructed or independently reviewed here.
 de Ramanujan, Canadian J. Math. 23 (1971), no. 1, 116–130,
 doi:10.4153/cjm-1971-012-6; the edition read is named on the
 [[nicolas_1971_repartition_des_nombres_hautement_composes/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/divisors/E0381/_index|Problem 381]]: the theorem gives
-  $Q(x)\ge(\log x)^{1+c'}$, so the bound the problem asks for holds for the
-  exponents $k\le1+c'$; it does not decide the question, which
-  [[nicolas_1971_repartition_des_nombres_hautement_composes/theorem_4|Théorème 4]]
-  answers.

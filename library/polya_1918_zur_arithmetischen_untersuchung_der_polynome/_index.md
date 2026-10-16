@@ -1,16 +1,20 @@
 ---
 name: polya_1918_zur_arithmetischen_untersuchung_der_polynome
+title: "Pólya (1918): Zur arithmetischen Untersuchung der Polynome"
 desc: |
   Shows the largest prime factor of f(n) tends to infinity for products of two
   essentially different linear factors (Thue's result) and for irreducible
   quadratics, hence integers built from a fixed finite set of primes have
-  growing gaps.
+  growing gaps, so |2^a - 3^b| tends to infinity, with no rate: the ineffective
+  ancestor of Tijdeman's gap theorem on the 2-3 corridor.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T16:43:12Z
 ---
 
-# polya_1918_zur_arithmetischen_untersuchung_der_polynome
+# Pólya (1918): Zur arithmetischen Untersuchung der Polynome
 
 [[_index|..]]
 
@@ -70,16 +74,6 @@ Source:
 read clause by clause on the printed pages. The proofs (pp. 145-148) were
 followed for structure and not verified.
 
-**Bears on.** [[../wiki/problems/arithmetic_functions/E0368/_index|#368]]:
-Satz I for f(x) = x(x+1) gives that the largest prime factor of n(n+1) tends
-to infinity, with no rate; the problem asks how large it is.
-[[../wiki/problems/arithmetic_functions/E0891/_index|#891]]: the paper does
-not state the problem; Erdos and Selfridge (1967, p. 430) invoke the gap
-statement (14) and report Schinzel's deduction from it that, with possibly
-finitely many exceptions, among any p_1...p_{k-1}p_{k+1} consecutive integers
-one has more than k prime factors, a longer length than the p_1...p_k the
-problem asks about.
-
 **Results.**
 [[polya_1918_zur_arithmetischen_untersuchung_der_polynome/satz_1|Satz I]]
 (p. 144);
@@ -91,3 +85,23 @@ and stated on the pages of the two Satze as their dependency.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Equation (14) is the ineffective ancestor of the gap theorem the
+corpus reads in
+[[tijdeman_1973_integers_many_small_prime_factors/_index|Tijdeman (1973)]]:
+for a fixed set of at least two primes, the gaps between consecutive integers
+composed of them tend to infinity, and for the primes 2 and 3 this gives
+|2^a - 3^b| -> infinity as min(2^a, 3^b) grows. The paper proves it through
+Thue's finiteness theorem and gives no rate.
+[[../wiki/research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index|The pillai_source_pass lead]]
+names Pólya 1918 as the source of coefficient-free finiteness for Pillai's
+equation a^x - b^y = c, and
+[[../wiki/research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier/_index|the demand_set_published_frontier lead]]
+lists Tijdeman-type gap bounds among the instruments that bound
+|u log 2 + v log 3| from below. On the cycle side, the factor 2^n - 3^k of
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle equation]]
+is such a difference, and (14) says only that it grows without bound. The
+card is context and lineage, not a consumed result: no claim consumes (14),
+and the effective form the corpus cites is Tijdeman's.

@@ -2,10 +2,10 @@
 name: koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences/remark_22
 title: "Remark 22: an affirmative answer to Question 5 would make 2^{2^n} a Type 2 irrationality sequence"
 desc: |
-  Koizumi's remark that if the Sylvester-recurrence question of Problem 243
+  Koizumi's remark that if the Sylvester-recurrence question (Question 5)
   has an affirmative answer, the exceptional set of Theorem 4 consists of the
   transcendental numbers c(m)^{2^{-N}}, so every algebraic alpha > 1,
-  including alpha = 2 of Problem 263, is not exceptional.
+  including alpha = 2, is not exceptional.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -65,11 +65,8 @@ transcendence of $c(m)$, as the paper cites it (not held here).
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0263/_index|Problem 263]]: a
-  conditional implication. An affirmative answer to the question of
-  [[../wiki/problems/irrationality/E0243/_index|Problem 243]] would answer
-  the first question of Problem 263 affirmatively; the remark proves
-  nothing unconditionally, and says nothing on the second question.
-- [[../wiki/problems/irrationality/E0243/_index|Problem 243]]: the
-  remark records a consequence of an affirmative answer, not progress on
-  the question.
+Context for
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]]
+and for open termination questions, as the
+[[koizumi_2025_irrationality_reciprocal_sum_doubly_exponential_sequences/_index|source card]]
+states.

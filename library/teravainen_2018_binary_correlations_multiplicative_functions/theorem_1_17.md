@@ -65,13 +65,3 @@ rectangles extends this to Riemann-measurable sets such as $T_\alpha$.
 ## Dependencies
 
 [[teravainen_2018_binary_correlations_multiplicative_functions/theorem_1_14|Theorem 1.14]].
-
-## Bears on
-
-- [[../wiki/problems/arithmetic_functions/E0371/_index|Problem 371]]: the case
-  $\alpha=0$ gives
-  [[teravainen_2018_binary_correlations_multiplicative_functions/theorem_1_16|Theorem 1.16]].
-  The problem page also records Erdős's further question whether the set of
-  $n$ with $P(n+1)>P(n)n^{\alpha}$ has a density; the theorem answers it
-  with logarithmic density in place of density and does not show that the
-  asymptotic density exists.

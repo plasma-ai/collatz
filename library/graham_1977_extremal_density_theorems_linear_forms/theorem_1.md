@@ -86,7 +86,3 @@ paper's (6), hence $\lvert R\rvert\le[(n-1)(N+1)/n]=N-[N/n]$, (7).
 None beyond the definitions of the same paper. Szemerédi's theorem (Acta
 Arith. 27 (1975), 199--245) is cited only for the contrast with
 $\mathscr L_n$.
-
-## Bears on
-
-No Erdős problem in the corpus cites this theorem.

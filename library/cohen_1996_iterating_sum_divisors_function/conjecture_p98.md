@@ -73,9 +73,8 @@ pp. 97-98.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0412/_index|Problem 412]]:
-  statement (vi) is the problem's question. The conjecture, if true, would
-  give pairs such as $n_1=2$, $n_2=5$, roots of different trees, with
-  $\sigma^{m_1}(n_1)\ne\sigma^{m_2}(n_2)$ for all $m_1,m_2\ge1$, a negative
-  answer. The paper establishes only that the trees do not meet below
-  $10^{200}$, which decides nothing.
+Context only, as the
+[[cohen_1996_iterating_sum_divisors_function/_index|source card]] states: the
+$\sigma$ counterpart of the orbit merging that the
+[[../wiki/problems/collatz/collatz_conjecture/_index|Collatz conjecture]]
+asserts for the $3x+1$ map.

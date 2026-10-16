@@ -65,11 +65,3 @@ zero.
 [[borwein_1990_questions_erdos_graham_numbers_form_sum_g_n_2_g_n/conjecture_1|Conjecture 1]],
 unproved, and
 [[borwein_1990_questions_erdos_graham_numbers_form_sum_g_n_2_g_n/algorithm_1|Algorithm 1]].
-
-## Bears on
-
-- [[../wiki/problems/diophantine_problems/E0261/_index|Problem 261]]: a
-  conditional answer to the second question, whether $n/2^n$ is a sum of at
-  least two distinct terms $a/2^a$ for every $n$: under Conjecture 1, (2.5)
-  gives this for every $n\ge2$, and $n=1$ holds by the check above. The
-  hypothesis is unproved, so the corollary settles no part of the problem.

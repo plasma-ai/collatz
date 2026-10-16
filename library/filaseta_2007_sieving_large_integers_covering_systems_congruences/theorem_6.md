@@ -70,9 +70,6 @@ modulus $25$.
 
 ## Bears on
 
-No problem page cites it.
 [[filaseta_2007_sieving_large_integers_covering_systems_congruences/_index|The source card]]
-uses it to note, for
-[[../wiki/problems/integer_sequences/E0025/_index|Problem 25]], that the
-comparison with the product $\prod(1-1/n)$ weakens once the window of moduli
-is long.
+uses it to note that the comparison with the product $\prod(1-1/n)$ weakens
+once the window of moduli is long.

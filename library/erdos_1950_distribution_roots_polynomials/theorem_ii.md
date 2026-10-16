@@ -72,4 +72,6 @@ unit circle through the product of the moduli of the roots.
 
 ## Bears on
 
-No Erdős problem page cites this result.
+- [[../wiki/theory/g2_divergence/gf/_index|The orbit generating-function lane]]:
+  a possible technique for the zeros of the sections of its integer series,
+  not a consumed result, as the source card says.

@@ -60,7 +60,8 @@ $\sqrt[3]n$, and so on (p. 284).
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0961/_index|Problem 961]]: the lemma
-  is a step of Erdős's proof (pp. 283--288) of the theorem, which in that
-  problem's notation is the bound $f(k)\le k$; the lemma alone gives no
-  bound on $f(k)$.
+- [[../wiki/theory/g0_cycles/L76_ray_padic_rigidity/_index|L76]]: context
+  only; its per-level cap on prime valuations has the same shape as this
+  lemma's use in the paper; the
+  [[erdos_1934_theorem_sylvester_schur/_index|source card]]
+  states the fit.

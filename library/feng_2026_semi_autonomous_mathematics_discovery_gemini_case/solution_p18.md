@@ -1,11 +1,10 @@
 ---
 name: feng_2026_semi_autonomous_mathematics_discovery_gemini_case/solution_p18
-title: "Solution to Problem 1040, first question (pp. 18-19): two capacity-zero sets with different mu"
+title: "Section 3.2 solution, first question (pp. 18-19): two capacity-zero sets with different mu"
 desc: |
   Two countable compact sets of transfinite diameter zero, one with
   mu(F) at least pi/4 and one with mu(F) as small as desired, show that
-  mu(F) is not determined by the transfinite diameter; the first question
-  of Problem 1040 answered no.
+  mu(F) is not determined by the transfinite diameter.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -54,12 +53,3 @@ and that it is easy to verify directly for the two sets.
 
 Ransford, *Potential Theory in the Complex Plane* (1995), Corollary 3.2.5,
 for the capacity-zero claim (cited in the footnote, not held).
-
-## Bears on
-
-- [[../wiki/problems/analysis/E1040/_index|Problem 1040]]: answers its first
-  question, whether $\mu(F)$ is determined by the transfinite diameter, in
-  the negative. The second question, whether $\mu(F)=0$ whenever the
-  transfinite diameter is at least $1$, is not addressed: Remark 3.2 (p. 18)
-  says the model's argument for it was an incorrect reduction to the
-  literature and was omitted.

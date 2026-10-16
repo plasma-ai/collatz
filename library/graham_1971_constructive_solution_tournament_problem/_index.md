@@ -1,15 +1,20 @@
 ---
 name: graham_1971_constructive_solution_tournament_problem
+title: "Graham–Spencer (1971): A constructive solution to a tournament problem"
 desc: |
-  Gives an explicit Paley tournament in which every k vertices are dominated
-  by a common vertex, for primes congruent to 3 modulo 4 above k squared
-  times 2^(2k-2).
+  Graham–Spencer (1971): for a prime p congruent to 3 mod 4 with
+  p > k^2 2^(2k-2), the Paley tournament T_p has property P_k (every k
+  vertices are dominated by a common vertex), by a complete character-sum
+  bound for shifted Legendre symbols credited to Burgess. Context for the
+  exponential-sums shelf; no corpus claim consumes it.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T14:19:50Z
 ---
 
-# graham_1971_constructive_solution_tournament_problem
+# Graham–Spencer (1971): A constructive solution to a tournament problem
 
 [[_index|..]]
 
@@ -35,11 +40,10 @@ sums to show g(A) > 0.
 The paper quotes rather than proves the surrounding bounds on the minimal f(k):
 Erdos's probabilistic upper bound f(k) <= k^2 2^k (log 2 + epsilon) and the
 Szekeres-Szekeres lower bound f(k) >= (k+2)2^(k-1) - 1 (both printed with weak
-inequality signs, displays (1) and (2) on p. 45). For problem 902 this is the
-source the erdosproblems.com forum cites, but note that its constructive
-threshold k^2 2^(2k-2) is roughly the square of Erdos's probabilistic bound, so
-while it makes the existence explicit it does not narrow the gap, a factor of
-order k, between the bounds (1) and (2); the introduction says that "for small
+inequality signs, displays (1) and (2) on p. 45). Its constructive threshold
+k^2 2^(2k-2) is roughly the square of Erdos's probabilistic bound, so while it
+makes the existence explicit it does not narrow the gap, a factor of order k,
+between the bounds (1) and (2); the introduction says that "for small
 values of k, our tournaments are minimal" (p. 45), which the concluding remarks
 (p. 47) support for k = 2 and k = 3 only (T_7 and T_19, minimal because [6]
 shows f(2) = 7 and f(3) = 19), while for k = 4 they say that T_67 has property
@@ -68,11 +72,9 @@ proof (pp. 45--47, a character-sum estimate through Burgess's bound) was read
 for structure only. Paged at
 [[graham_1971_constructive_solution_tournament_problem/theorem_p45|theorem_p45]].
 
-**Bears on.** [[../wiki/problems/extremal_graph_theory/E0902/_index|#902]]: not
-an erdosproblems.com key (the erdosproblems.com thread of 14 December 2025 cites
-it as GrSp71); p. 45 (page image) opens with Schütte's question of 1962, cited
-to [2] (Erdős, Proc. of Colloq. on Combinatorial Methods in Probability Theory,
-1962, pp. 90--92) and quoted as posed: "Given $k>0$, is there a tournament
+P. 45 (page image) opens with Schütte's question of 1962, cited to [2] (Erdős,
+Proc. of Colloq. on Combinatorial Methods in Probability Theory, 1962, pp.
+90--92) and quoted as posed: "Given $k>0$, is there a tournament
 $T_{n(k)}$ such that for any set $S$ of $k$ vertices of $T_{n(k)}$ there is a
 vertex $y$ which dominates all $k$ elements of $S$" (property $P_k$); $f(k)$ is
 the least such $n(k)$; display (1), $f(k)\le k^22^k(\log2+\varepsilon)$ for
@@ -113,3 +115,22 @@ paper is not held (paged at
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** The tournament theorem itself bears on nothing in the corpus; its
+proof is the link. The proof's one analytic input is the paper's display (7),
+credited to D. A. Burgess, *On character sums and primitive roots*, Proc.
+London Math. Soc. (3) 12 (1962), 179–192: for distinct a_1, ..., a_s the
+complete sum over all x mod p of chi(x - a_1) ... chi(x - a_s), chi the
+Legendre symbol, has absolute value at most (s - 1) sqrt p. That is
+square-root cancellation for the quadratic character, which detects the
+index-2 subgroup of residues mod p, summed over all of Z/p. It is context for
+[[number_theory_exponential_sums|the exponential-sums shelf]], whose Collatz
+interest is the opposite regime of small multiplicative subgroups, and for
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/import_triviality_frontier/_index|L568's import-triviality frontier]],
+which matches the same 1962 Burgess paper, in its short-interval form, against
+the character cells that cut out the powers of 2 modulo a conductor f. A
+complete sum for a subgroup of index 2 controls neither short intervals nor
+small subgroups, so the source supplies no estimate either page needs, and no
+corpus claim consumes it.

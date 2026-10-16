@@ -1,16 +1,21 @@
 ---
 name: wu_2022_denominators_harmonic_numbers_iv
+title: "Wu–Yan (2022): On the denominators of harmonic numbers. IV"
 desc: |
   Proves, assuming that the reciprocals of the logarithms of distinct primes
   are linearly independent over the rationals, that the integers n whose
   harmonic-number denominator is smaller than lcm(1, ..., n) have upper
-  asymptotic density 1.
+  asymptotic density 1, by Kronecker approximation of the ratios
+  log 3/log p. Context, at one remove, for the powers of 2 and 3 in the
+  cycle and tower areas.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-17T10:40:00Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T20:33:23Z
 ---
 
-# wu_2022_denominators_harmonic_numbers_iv
+# Wu–Yan (2022): On the denominators of harmonic numbers. IV
 
 [[_index|..]]
 
@@ -80,9 +85,20 @@ The statements above were checked in the text layer; the proof was read as
 an outline only and is not verified here. Nothing here is independently
 reviewed.
 
-**Bears on.** [[../wiki/problems/unit_fractions/E0291/_index|#291]]: writing
-$H_n=a_n/L_n$ with $L_n=\mathrm{lcm}(1,\dots,n)$ gives $v_n=L_n/(a_n,L_n)$,
-so $n\in\mathcal L$ exactly when $(a_n,L_n)>1$; Theorem 2 shows,
-conditionally on Conjecture 1, that this half of the problem holds on a set
-of upper density $1$, hence for infinitely many $n$; the paper says nothing
-about the other half, $(a_n,L_n)=1$ for infinitely many $n$.
+## Bears on
+
+**Bears on.** Context at one remove, not a consumed result. The proof assumes
+[[wu_2022_denominators_harmonic_numbers_iv/theorem_2|Conjecture 1]] to make
+the ratios $\log p_2/\log p_i$ linearly independent over $\mathbb Q$, with
+$p_2=3$, and uses Kronecker's theorem to put prime powers $p_i^{s_i}$ within a
+factor $p_i^{\pm\delta}$ of scaled powers $a_{i-1}3^q$, then reads the
+$p_i$-adic valuation of $H_n$ on the intervals this yields. The corpus meets
+the approximation of powers by powers in the pair 2 and 3: the cycle window
+of the [[../wiki/theory/g0_cycles/_index|cycle area]] has $2^A$ just above
+$3^K$, and
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]], an
+effective irrationality measure for $\log_2 3$, is the depth law of the
+[[../wiki/theory/g1_tower/_index|tower area]]. Kronecker's theorem is
+qualitative, the paper needs an unproved conjecture to apply it, and its
+primes start at $p_2=3$ and never include 2, so it supplies no effective
+bound and no input to either area. No lead or claim consumes it.

@@ -88,7 +88,9 @@ eigenvalue bound, cited there.
 
 ## Bears on
 
-- [[../wiki/problems/additive_bases/E0158/_index|Problem 158]]: the paper
-  does not mention the problem. The theorem is an average over moduli for
-  one fixed residue class, and it gives no bound for an individual modulus or
-  for residues that vary with the modulus.
+- [[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/bridge_obligations|The GRH-ARTIN row of L315's conditional-routes market]]:
+  context only, as the
+  [[maynard_2020_primes_arithmetic_progressions_large_moduli_i/_index|source card]]
+  says. The theorem is an average over moduli for one fixed residue class,
+  and it gives no bound for an individual modulus or for residues that vary
+  with the modulus.

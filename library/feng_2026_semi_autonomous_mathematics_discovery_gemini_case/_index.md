@@ -1,63 +1,63 @@
 ---
 name: feng_2026_semi_autonomous_mathematics_discovery_gemini_case
+title: "Feng et al. (2026): Semi-Autonomous Mathematics Discovery with Gemini"
 desc: |
-  Reports thirteen Erdős problems addressed by a Gemini-based research agent
-  with expert vetting, four of them by apparently new proofs.
+  A case study of a Gemini-based research agent run on 700 then-open Erdős
+  problems with expert vetting: thirteen responses judged meaningful, four
+  with apparently new proofs, and the authors' cautions on intended
+  statements and novelty. Context for agent-driven research; its Lemmas 3-4
+  settle small equations in powers of 2 and 3.
+tags: []
+sources: []
 license: CC-BY-NC-ND-4.0
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T14:17:40Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# feng_2026_semi_autonomous_mathematics_discovery_gemini_case
+# Feng et al. (2026): Semi-Autonomous Mathematics Discovery with Gemini
 
 [[_index|..]]
 
 [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/solution_p10|solution_p10]]: The least constants alpha_k for which some n-point planar set has its k-th
 poorest point spanning fewer than alpha_k n^(1/2) distances satisfy
-alpha_k = Omega(k^(1/4)), so alpha_k tends to infinity; Problem 652
-answered yes, as a preprint claim.
+alpha_k = Omega(k^(1/4)), so alpha_k tends to infinity, as a preprint
+claim.
 
 [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/solution_p18|solution_p18]]: Two countable compact sets of transfinite diameter zero, one with
 mu(F) at least pi/4 and one with mu(F) as small as desired, show that
-mu(F) is not determined by the transfinite diameter; the first question
-of Problem 1040 answered no.
+mu(F) is not determined by the transfinite diameter.
 
 [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/solution_p22|solution_p22]]: For every l >= 2 the powerful part of n(n+1)...(n+l), divided by n^2, has
 infinite limsup, by Pell solutions n = 8y^2, n+1 = x^2 and Lemma 5 for
-primes 5 mod 8; the second question of Problem 935, found earlier in the
-discussion of Problem 367.
+primes 5 mod 8; the same construction appeared earlier in an online
+comment on an almost identical question.
 
 [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/solution_p24|solution_p24]]: The n points nearest the origin in the lattice of integers of Q(sqrt(-7))
 determine O(n / sqrt(log n)) distinct distances while every four of them
-determine at least three; Problem 659 answered yes, found earlier in part
-in the literature.
+determine at least three, found earlier in part in the literature.
 
 [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/source_digest|source_digest]]: Records selected source statements, reported experiment results, and
 verification scope for the Feng et al. preprint, arXiv v3.
 
 [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/theorem_14|theorem_14]]: Assuming the continuum hypothesis, a shift graph of chromatic number
 aleph_1 in which every n-vertex subgraph has an independent set of size at
-least n/4; it answers a wording of Problem 75's strengthened question that
-omits the aleph_1-vertex condition, not the intended one.
+least n/4; the graph is not asserted to have aleph_1 vertices, which the
+intended strengthened question also demands.
 
 [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/theorem_2|theorem_2]]: For a strictly increasing sequence of positive integers with
-liminf a_n^(1/2^n) > 1, the sum of 1/(a_n a_(n+1)) is irrational; the
-affirmative answer to Problem 1051.
+liminf a_n^(1/2^n) > 1, the sum of 1/(a_n a_(n+1)) is irrational.
 
 [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/theorem_3|theorem_3]]: For n = 4m with m >= 10, signed powers of 3 on one axis and of 2 on the
 other give n points, no four on a circle (Lemma 3), each spanning fewer
-than 3n/4 distinct distances; a negative answer to the first question of
-Problem 654.
+than 3n/4 distinct distances.
 
 [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/theorem_4|theorem_4]]: For every k >= 3 the sets {k, 2k-2, 8k^2-8k+2} and {k-1, 2k, 8k^2-8k+1}
 have equal products of central binomial coefficients, giving infinitely
-many solutions; a negative answer to Problem 397, found earlier in the
-literature.
+many such pairs, found earlier in the literature.
 
 [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/theorem_5|theorem_5]]: The least g_d(n) such that every g_d(n) points of R^d determine at least
 n distinct nonzero distances has g_d(1) = 2 and g_d(n)/d^(n-1) -> 1/(n-1)!
-for n >= 2; the limit Problem 1089 asks about, found earlier by Bannai and
-Bannai.
+for n >= 2, found earlier by Bannai and Bannai.
 
 ***
 
@@ -79,10 +79,10 @@ problem statements and the selected source results are collected in [the source
 digest](source_digest.md), together with the paper's cautions about intended
 statements, literature searches, and novelty attribution.
 
-**Formalization report.** Remark 2.2 (p. 11) states that the E1051 solution
-"has been formalised in Lean 4 by Barreto". The paper supplies no formal file,
-version, or build result; the paper's source and version are the authority for
-the result summary.
+**Formalization report.** Remark 2.2 (p. 11) states that the solution of
+Theorem 2 "has been formalised in Lean 4 by Barreto". The paper supplies no
+formal file, version, or build result; the paper's source and version are the
+authority for the result summary.
 
 **Reported verification.** The experiment dates, model classifications, human
 evaluation, and AI roles below are the authors' report. The paper notes that
@@ -96,88 +96,37 @@ taxonomy, selected problem statements and results, and the disclosure. The diges
 records which statements are source-reported and which checks were local. Pages
 9--39 were read on the print for the result pages listed below.
 
-**Problem-link scope.** E652 and E1051 are classified as autonomous; E654 and
-E1040 as partial; E397, E659, E935, and E1089 as independent rediscoveries; and
-E333, E591, E705, E992, and E1105 as literature identifications. The last
-category records pointers to earlier work rather than a new result.
+**Provenance context.** For the powerful-part result of Section 4.2,
+Addendum 4.1 records that van Doorn's 2025-11-20 online comment on an almost
+identical question gives the same construction.
 
-**Provenance context.** For E935, Addendum 4.1 records that van Doorn's 2025-11-20
-comment on [[../wiki/problems/arithmetic_functions/E0367/_index|#367]] gives the same construction
-for an almost identical question; this link is provenance context only, and no E367
-mathematical result is credited.
-
-**Appendix A.** Beyond the thirteen, Appendix A (pp. 34--39) documents
-[[../wiki/problems/graph_coloring/E0075/_index|#75]]: Theorem 12 (p. 35)
-answers the $n^{1-\epsilon}$ question as erdosproblems.com then listed it, by
-reduction to a 2020 theorem of Lambie-Hanson, and Theorem 14 (p. 37)
-answers, under the continuum hypothesis, the strengthened $\gg n$ version as
-the paper poses it. Neither wording (pp. 35, 37) requires the graph to have
-$\aleph_1$ vertices, and neither theorem asserts it. The paper states that
-the problem as listed on erdosproblems.com was not the intended formulation
+**Appendix A.** Beyond the thirteen, Appendix A (pp. 34--39) documents a
+question on graphs of chromatic number $\aleph_1$ whose finite subgraphs have
+large independent sets: Theorem 12 (p. 35) answers the $n^{1-\epsilon}$
+question as then listed, by reduction to a 2020 theorem of Lambie-Hanson, and
+Theorem 14 (p. 37) answers, under the continuum hypothesis, the strengthened
+$\gg n$ version as the paper poses it. Neither wording (pp. 35, 37) requires
+the graph to have $\aleph_1$ vertices, and neither theorem asserts it. The
+paper states that the question as listed was not the intended formulation
 (p. 34) and that the correct strengthened statement also demands cardinality
 $\aleph_1$ (p. 37).
 
-**Bears on.** Each row states what the paper's text gives; standing is
-recorded on the problem pages.
-
-- [[../wiki/problems/distance_problems/E0652/_index|#652]]: the solution on
-  p. 10 proves $\alpha_k=\Omega(k^{1/4})$, a yes answer, by reduction to the
-  Pach--Sharir incidence bound.
-- [[../wiki/problems/irrationality/E1051/_index|#1051]]: Theorem 2
-  (pp. 11--12) is the question for strictly increasing positive integers and
-  answers it yes.
-- [[../wiki/problems/distance_problems/E0654/_index|#654]]: Theorem 3 with
-  Lemma 3 (pp. 16--17) gives sets of $n=4m$ points, $m\ge10$, no four on a
-  circle, every point with fewer than $\frac34n$ distances; no to the
-  $(1-o(1))n$ question, nothing on the $(1/3+c)n$ question or on the
-  no-three-collinear variant.
-- [[../wiki/problems/analysis/E1040/_index|#1040]]: the solution on
-  pp. 18--19 answers the first question no; the second question is omitted
-  (Remark 3.2).
-- [[../wiki/problems/factorials_binomials/E0397/_index|#397]]: Theorem 4
-  (p. 20) gives infinitely many solutions, a no answer; classed as an
-  independent rediscovery.
-- [[../wiki/problems/distance_problems/E0659/_index|#659]]: the solution on
-  pp. 24--26 answers yes; classed as an independent rediscovery, Remark 4.3
-  finding essentially the same result in a 2014 blog post of Sheffer.
-- [[../wiki/problems/diophantine_problems/E0935/_index|#935]]: the solution
-  on pp. 22--23 answers the second of three questions yes; classed as an
-  independent rediscovery (Addendum 4.1).
-- [[../wiki/problems/distance_problems/E1089/_index|#1089]]: Theorem 5
-  (pp. 26--27) evaluates the limit; classed as an independent rediscovery of
-  Bannai and Bannai (1981), Remark 3(ii).
-- [[../wiki/problems/additive_bases/E0333/_index|#333]],
-  [[../wiki/problems/set_theory/E0591/_index|#591]],
-  [[../wiki/problems/discrete_geometry/E0705/_index|#705]],
-  [[../wiki/problems/discrepancy/E0992/_index|#992]],
-  [[../wiki/problems/ramsey_theory/E1105/_index|#1105]]: literature
-  identifications (pp. 29--34), pointers to Erdős and Newman (1977),
-  Schipperus (2010) with Darby and Larson, O'Donnell (1999--2000), Berkes
-  and Philipp (1994), and Montellano-Ballesteros and Neumann-Lara (2005) for
-  cycles with Yuan's unpublished 2021 paper for paths; the paper adds no new
-  result for these.
-- [[../wiki/problems/graph_coloring/E0075/_index|#75]]: Theorem 12 (p. 35)
-  and Theorem 14 (p. 37, under CH) answer only wordings without the
-  $\aleph_1$-vertex condition, which the paper says were not the intended
-  formulation; neither answers the problem as stated with $\aleph_1$
-  vertices.
-
 **Results.**
 
-- [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/solution_p10|Solution to Problem 652]]
+- [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/solution_p10|Section 2.1 solution]]
   (p. 10): $\alpha_k=\Omega(k^{1/4})$.
 - [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/theorem_2|Theorem 2]]
   (pp. 11--12): irrationality of $\sum1/(a_na_{n+1})$ under
   $\liminf a_n^{1/2^n}>1$.
 - [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/theorem_3|Theorem 3]]
   (p. 17), with Lemma 3 (p. 16): the two-axis construction.
-- [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/solution_p18|Solution to Problem 1040]]
+- [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/solution_p18|Section 3.2 solution]]
   (pp. 18--19): two capacity-zero sets with different $\mu$.
 - [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/theorem_4|Theorem 4]]
   (p. 20): infinitely many equal central binomial products.
-- [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/solution_p22|Solution to Problem 935]]
+- [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/solution_p22|Section 4.2 solution]]
   (pp. 22--23), with Lemma 5 (p. 22): the unbounded limsup.
-- [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/solution_p24|Solution to Problem 659]]
+- [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/solution_p24|Section 4.3 solution]]
   (pp. 24--26): the $\mathbb Q(\sqrt{-7})$ lattice construction.
 - [[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/theorem_5|Theorem 5]]
   (pp. 26--27): $g_d(n)/d^{n-1}\to1/(n-1)!$.
@@ -189,3 +138,25 @@ submitted 2026-02-05.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context in two ways; no claim or lead consumes the paper. First,
+it reports agent-found mathematics vetted by people, with cautions that bear
+on how the corpus records results found in its own agent-driven research:
+a response may answer a statement other than the intended one, novelty
+classifications are upper bounds, and a reasoning trace cannot exclude an
+argument reproduced from training (pp. 5-7). The corpus's review rules in
+`docs/verification.md` apply whether people or isolated AI agents perform the
+review. Second, Lemmas 3 and 4 of
+[[feng_2026_semi_autonomous_mathematics_discovery_gemini_case/theorem_3|the axis construction]]
+(pp. 16-17) settle elementary equations in powers of 2 and 3: a power of 3
+equals a power of 2 only at exponent zero, and the proof of Lemma 4 solves
+3^k + 1 = 2^m and 2^m + 1 = 3^k by factoring a difference of squares and
+reducing mod 3 and mod 4, the only solutions in its range being 3 + 1 = 4 and
+8 + 1 = 9. These are the cases |2^n - 3^k| = 1 of the denominator of the
+cycle equation x_0 = rho_n/(2^n - 3^k) of
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]], and
+two-term equations of the kind the
+[[diophantine_s_unit|S-unit shelf]] collects. The results are classical, and
+the paper adds nothing the cycle question needs.

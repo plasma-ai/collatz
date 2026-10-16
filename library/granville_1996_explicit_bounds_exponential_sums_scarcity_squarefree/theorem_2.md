@@ -73,11 +73,4 @@ the published edition was not consulted.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0378/_index|Problem 378]]: the
-  theorem confines the squarefree entries of each large row to within
-  $\exp(\tau_1(\log n)^{2/3}(\log\log n)^{1/3})$ of the row's ends, and it
-  is one of the inputs to
-  [[granville_1996_explicit_bounds_exponential_sums_scarcity_squarefree/theorem_7|Theorem 7]]
-  and hence to
-  [[granville_1996_explicit_bounds_exponential_sums_scarcity_squarefree/theorem_5|Theorem 5]],
-  which answers the problem. On its own it does not answer the problem.
+None recorded in the corpus.

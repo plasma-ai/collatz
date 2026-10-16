@@ -74,10 +74,3 @@ card]]; labels and pages are that version's.
 **Read depth.** Claims checked: Theorem 11, Corollary 12, Theorem 13 as
 restated, the example of §6.1 and the proof were read clause by clause on
 pp. 19--21. Nothing here is independently reviewed.
-
-**Bears on.** [[../wiki/problems/polynomials/E1150/_index|Problem 1150]]
-(context only): the source card notes that a stationary $\{-1,1\}$-valued
-process with spectrum in an arc shorter than $\pi$ would, by (6), be constant
-or alternating, and that a stationary limit of $\pm1$ polynomials of maximum
-modulus $(1+o(1))\sqrt n$ has full spectrum instead. The theorem gives no
-bound on the maximum modulus, and the paper does not mention the problem.

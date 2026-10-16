@@ -65,9 +65,3 @@ Hence $(p-1)|S(m,c;p)|^4\le3p^2(p-1)^2<3p^3(p-1)$, which is (3).
 
 None in the article for (3). Display (4) is Weil's theorem (the article's
 reference [13]).
-
-## Bears on
-
-No Erdős problem directly. The article's
-[[heathbrown_2000_arithmetic_applications_kloosterman_sums/estimate_p382|origin-rectangle estimate]],
-the result the corpus cites, uses Weil's bound (4), not (3).

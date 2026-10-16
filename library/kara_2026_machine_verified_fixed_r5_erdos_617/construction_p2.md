@@ -48,12 +48,12 @@ applies to it.
 ## Dependencies
 
 None beyond the structure of the affine plane over $\mathbb F_5$; the
-Ramsey-number reading is from Sneiderman's preprint
-([[extremal_graph_theory/sneiderman_2026_five_color_case_balanced_coloring/_index|its card]]).
+Ramsey-number reading is from Robert Sneiderman's preprint "The five-color
+case of an Erdős–Gyárfás balanced-coloring problem" (2026).
 
 ## Bears on
 
-- [[../wiki/problems/extremal_graph_theory/E0617/_index|Problem 617]]: at
-  $r=5$ the assertion fails on $r^2=25$ vertices, so $r^2+1=26$, the order
-  in the problem, is the least order at which it can hold for five colors.
-  The construction proves nothing about the assertion itself.
+- [[collatz_computation|The computation shelf]]: context only, through the
+  certificate method; the
+  [[kara_2026_machine_verified_fixed_r5_erdos_617/_index|source card]] states
+  the tie and its limits.

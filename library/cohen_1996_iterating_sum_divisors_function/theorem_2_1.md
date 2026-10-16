@@ -52,6 +52,5 @@ the statement and the corollary were read clause by clause on p. 93.
 
 ## Bears on
 
-None of the corpus's Erdős problems directly. The theorem concerns
-$(2,k)$-perfect numbers, which the paper studies alongside the six statements
-on iterates of $\sigma$ that it quotes on p. 92.
+The theorem concerns $(2,k)$-perfect numbers, which the paper studies
+alongside the six statements on iterates of $\sigma$ that it quotes on p. 92.

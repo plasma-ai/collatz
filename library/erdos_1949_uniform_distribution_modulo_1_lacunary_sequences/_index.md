@@ -1,15 +1,20 @@
 ---
 name: erdos_1949_uniform_distribution_modulo_1_lacunary_sequences
+title: "Erdős–Koksma (1949): On the uniform distribution modulo 1 of lacunary sequences"
 desc: |
-  Gives an almost-everywhere discrepancy bound for lacunary sequences, which
-  the authors call sharper than all known results for sequences of the shape
-  theta times lambda_n.
+  For lacunary positive lambda_n and almost every theta, the discrepancy of
+  theta lambda_n modulo 1 satisfies N D(N) = o(N^{1/2} log^{3/2} N
+  (log log N)^{1/2} omega(N)), a case of a general metric discrepancy
+  theorem. With lambda_n = (3/2)^n it is metric background for Mahler's 3/2
+  problem.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T18:03:01Z
 ---
 
-# erdos_1949_uniform_distribution_modulo_1_lacunary_sequences
+# Erdős–Koksma (1949): On the uniform distribution modulo 1 of lacunary sequences
 
 [[_index|..]]
 
@@ -60,11 +65,7 @@ condition (Condition A) on differences of sums over r-tuples. Theorem 4 is the
 matching exponential-sum bound, a form of Lemma 2. The method bounds high
 moments of exponential sums and applies the Erdős--Turán inequality; the
 authors note that it meets great difficulties in the non-lacunary case, which
-they treat with another method in a following paper. Problem 992 does not cite
-this paper: its [ErKo49] is the authors' companion paper On the uniform
-distribution modulo 1 of sequences (f(n, theta)) (Nederl. Akad. Wetensch. Proc.
-52 (1949), 851-854 = Indag. Math. 11 (1949), 299-302); this paper's lacunary
-bound is context for the problem's lacunary case.
+they treat with another method in a following paper.
 
 Source: <https://users.renyi.hu/~p_erdos/1949-10.pdf>. No notice is printed; the
 hosting archive's site footer speaks for the site, not the paper
@@ -100,11 +101,27 @@ Lemma 3 (p. 86) is the Erdős--Turán inequality, quoted from Erdős and Turán
 **Read status.** Claims checked for Theorems 1 to 5, read clause by clause on
 the print; the proofs in §§ 6--9 were followed for their structure only.
 
-**Bears on.** [[../wiki/problems/discrepancy/E0992/_index|#992]]: for a lacunary
-integer sequence, Theorem 1 gives a count discrepancy o(N^{1/2} (log N)^{3/2}
-(log log N)^{1/2} omega(N)) for almost all alpha, which is weaker than both
-bounds the problem asks about and answers neither; the paper does not mention
-the problem.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Metric background for
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2
+problem]], which asks whether some $x>0$ keeps the fractional part of
+$x(3/2)^n$ in $[0,1/2)$ for every $n\ge0$. The sequence $\lambda_n=(3/2)^n$
+satisfies the lacunarity condition (4) with $\delta=1/2$, so
+[[erdos_1949_uniform_distribution_modulo_1_lacunary_sequences/theorem_1|Theorem 1]]
+bounds the discrepancy of $x(3/2)^n$ modulo 1 for almost every $x$; such an
+$x$ has its fractional parts equidistributed and is not a Z-number. The
+theorem is an almost-everywhere statement: it decides no given $x$, and the
+null-set conclusion is already implied by
+[[mahler_1968_powers_three_halves/_index|Mahler's]] eventual bound (24) on the
+number of Z-numbers in $[0,N]$. The held lacunary sources construct the
+exceptions:
+[[peres_schlag_2010_lacunary_sequences/_index|Peres–Schlag]] and
+[[dubickas_2006_fractional_parts_lacunary/_index|Dubickas]] give multipliers
+whose fractional parts along a lacunary sequence, after a fixed shift in
+Dubickas's case, avoid an interval, and Theorem 1 confines such multipliers
+to a null set. The source is context, not
+a consumed result. No lead consumes it.

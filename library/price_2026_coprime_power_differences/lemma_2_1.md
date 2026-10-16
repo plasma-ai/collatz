@@ -54,9 +54,3 @@ $\log X\ll(\sigma+1)\log(\Delta+2)$ because $\sigma\le\Delta/2$.
 
 **Dependencies.** The Chinese remainder theorem and elementary
 inequalities. No asymptotic sieve theorem is used.
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0820/_index|#820]],
-only as the sieve step of
-[[price_2026_coprime_power_differences/theorem_1_1|Theorem 1.1]].
-The lemma concerns finitely many forbidden classes and claims no optimal
-bound for the least avoiding integer.

@@ -1,26 +1,27 @@
 ---
 name: yu_chen_2026_erdos_problem_354_i_strong_completeness_two_dyadic_floor_sequences
-title: "Yu and Chen: Erdős Problem 354(i): Strong completeness of two dyadic floor sequences"
+title: "Yu and Chen (2026): Strong completeness of two dyadic floor sequences"
 desc: |
-  An unrefereed manuscript of 13 September 2026 with its own Lean
-  formalization claiming that for two positive reals with irrational ratio
-  the nonzero floors of their doubling multiples form a strongly complete
-  set, which implies the first question of Problem 354; later than the
-  bounty site's accepted proof, listed as a proof claim on
-  erdosproblems.com, and not reviewed here.
+  An unrefereed manuscript of 13 September 2026, with its own Lean
+  formalization, claiming that for positive reals alpha, beta with irrational
+  ratio the nonzero values of floor(2^n alpha) and floor(2^n beta) form a
+  strongly complete set; not reviewed here. Context at one remove for
+  Mahler's 3/2 problem, through integer parts and binary digit structure.
+tags: []
+sources: []
 license: CC-BY-4.0
 created: 2026-09-28T03:20:00Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# Yu and Chen: Erdős Problem 354(i): Strong completeness of two dyadic floor sequences
+# Yu and Chen (2026): Strong completeness of two dyadic floor sequences
 
 [[_index|..]]
 
 [[yu_chen_2026_erdos_problem_354_i_strong_completeness_two_dyadic_floor_sequences/theorem|theorem]]: For positive reals with irrational ratio and every finite set F, all
 sufficiently large integers are sums of distinct nonzero floors of the two
 doubling-multiple sequences outside F; an unreviewed manuscript claim with
-its own Lean formalization, implying the first question of Problem 354.
+its own Lean formalization, implying the indexed form of the statement.
 
 [[yu_chen_2026_erdos_problem_354_i_strong_completeness_two_dyadic_floor_sequences/yu_chen_2026_erdos_problem_354_i_strong_completeness_two_dyadic_floor_sequences.pdf|yu_chen_2026_erdos_problem_354_i_strong_completeness_two_dyadic_floor_sequences.pdf]]: ...
 
@@ -64,12 +65,12 @@ and claims (Theorem, p. 1) that when $\alpha/\beta$ is irrational,
 removing any finite $F\subseteq\mathbb Z$ from $A_{\alpha,\beta}$ leaves
 a set whose sums of distinct elements contain every integer from some
 threshold $H$ on; that is, $A_{\alpha,\beta}$ is strongly complete. The
-paper notes that this implies the indexed statement of erdosproblems.com's first
-question (each index used at most once, equal values at different
-indices allowed) and that its theorem is the stronger distinct-values
-form; it treats base $2$ and the irrational-ratio case only, and says the
-rational-ratio cases of Hegyvári's conjecture and the variable-base
-second question "are different statements" (pp. 1--2).
+paper notes that this implies the indexed statement (each index used at
+most once, equal values at different indices allowed) and that its
+theorem is the stronger distinct-values form; it treats base $2$ and the
+irrational-ratio case only, and says the rational-ratio cases of
+Hegyvári's conjecture and the variable-base question "are different
+statements" (pp. 1--2).
 
 The argument, as the abstract and Section 1 outline it: normalize by
 powers of $2$ (deleting only finite prefixes) so that
@@ -106,12 +107,6 @@ no `sorry`, custom axiom or `native_decide`, a verified Lean source commit
 
 ## Standing
 
-- erdosproblems.com, proof-claims tab of Problem 354 (read 2026-09-28):
-  one full-proof claim, "claimed by Yingzhe Yu, Kani Chen", submitted
-  2026-09-13 15:48:40, with a summary of the strong-completeness argument
-  and links to the proof and the formalization, 0 comments, under
-  erdosproblems.com's notice that "Appearing on this page is no guarantee of
-  proof correctness".
 - google-deepmind/formal-conjectures: issue #6431 (2026-09-20, open, no
   labels, "Erdős 354(i): external Lean proof and proposed status update")
   and PR #6433 (2026-09-20, open, labeled `erdos-problems` and
@@ -123,14 +118,22 @@ no `sorry`, custom axiom or `native_decide`, a verified Lean source commit
   [[jenw1n_2026_erdos_354_part_i_lean_proof/_index|Conjectures.io record]].
 - No refereed or independent review found.
 
-**Bears on.** [[../wiki/problems/additive_bases/E0354/_index|#354]]: an outstanding
-claim for the first question, stronger than it (strong completeness of
-the nonzero value set implies the indexed answer yes); it changes no
-status, since the first question already has a Conjectures.io-accepted answer
-and this manuscript has no acceptance evidence.
-
 **Results.**
 
 - [[yu_chen_2026_erdos_problem_354_i_strong_completeness_two_dyadic_floor_sequences/theorem|Theorem]]
   (p. 1): strong completeness of $A_{\alpha,\beta}$ for $\alpha/\beta$
   irrational.
+
+## Bears on
+
+**Bears on.** Context at one remove for
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]].
+The integer parts $\lfloor2^n\alpha\rfloor$ are the truncations of the binary
+expansion of $\alpha$, so the paper's events (the layers at which a binary
+digit of $\alpha$ or $\beta$ is nonzero) and its rational-approximation
+windows are arguments about the digit structure of two orbits of the doubling
+map; Mahler's question asks about the fractional parts of $x(3/2)^n$, in the
+non-integer base $3/2$, which the paper does not treat. The manuscript could
+at most supply a technique for weighing digit events against rational
+approximation. It establishes nothing about the base $3/2$ or about
+Z-numbers, its theorem is an unreviewed claim, and no corpus page consumes it.

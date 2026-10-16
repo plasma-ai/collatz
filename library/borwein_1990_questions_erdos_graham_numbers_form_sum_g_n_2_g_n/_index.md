@@ -1,17 +1,20 @@
 ---
 name: borwein_1990_questions_erdos_graham_numbers_form_sum_g_n_2_g_n
+title: "Borwein–Loring (1990): Some questions of Erdős and Graham on numbers of the form Σ g_n/2^(g_n)"
 desc: |
-  Answers the first Erdős–Graham question on sums of distinct terms k over
-  two to the k by an explicit identity giving infinitely many n with n over
-  two to the n so representable, reduces the all-n question to a termination
-  conjecture for the iteration a to 2 times a mod n, and studies uniqueness
-  and multiplicity of such representations.
+  Infinitely many n/2^n are sums of at least two distinct terms k/2^k, by an
+  explicit identity; every n would follow from the conjectured termination of
+  the iteration a -> 2(a mod n), checked numerically. Context for the
+  models-of-computation wing: an open termination question for an arithmetic
+  iteration, which the authors liken to the 3x+1 problem.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T10:33:45Z
 updated: 2026-10-08T14:33:26Z
 ---
 
-# borwein_1990_questions_erdos_graham_numbers_form_sum_g_n_2_g_n
+# Borwein–Loring (1990): Some questions of Erdős and Graham on numbers of the form Σ g_n/2^(g_n)
 
 [[_index|..]]
 
@@ -77,17 +80,12 @@ Read status: claims checked for Algorithm 1, Conjecture 1, Corollary 1,
 Proposition 1, Proposition 2 with Corollary 2, Proposition 3, Proposition 5,
 Proposition 6 and Proposition 8, whose statements were read clause by clause
 on the page images, again for the result pages listed below; proofs were read
-but not verified. The problem page and the claim pages
-[[../wiki/problems/diophantine_problems/E0261/claims/1990_01_01_borwein_loring|Borwein and Loring 1990]]
-and
-[[../wiki/problems/diophantine_problems/E0261/claims/1990_01_01_borwein_loring_conditional|its conditional companion]]
-consume Proposition 1, Corollary 1 with Conjecture 1, Algorithm 1,
-Proposition 8, and Propositions 3 and 5.
+but not verified.
 
 ## Contents
 
 - The questions (pp. 377--378; read on the page images): the paper opens
-  with three questions of Erdős and Graham (the problem's [ErGr80]): whether
+  with three questions of Erdős and Graham: whether
   $$
   \frac{n}{2^n}=\sum_{k=1}^{T}\frac{g_k}{2^{g_k}},\qquad T>1, \tag{1.1}
   $$
@@ -182,25 +180,6 @@ computations of section 5 were not repeated. The arithmetic check of
 Proposition 5's listed values was done here from the identity (3.5).
 Nothing here is independently reviewed.
 
-**Bears on.** [[../wiki/problems/diophantine_problems/E0261/_index|#261]], whose first two
-questions are the paper's (1.1) questions and whose third, a rational with
-$2^{\aleph_0}$ representations, strengthens the paper's (1.2), which asks for
-two: Proposition 1 answers the "infinitely many $n$" part
-affirmatively with an explicit identity; the "all $n$" part is reduced to
-Conjecture 1 (Corollary 1), supported by the computations of section 5; for
-the last part, Proposition 3 gives irrationals with uncountably many
-representations and, under Conjecture 1, dyadic rationals with infinitely
-many, while Proposition 5 gives rationals with a unique representation, and
-whether some rational has $2^{\aleph_0}$ representations is not settled
-here. [[../wiki/problems/irrationality/E0260/_index|#260]]: Corollary 2's
-consequence proves $\sum a_n/2^{a_n}$ irrational whenever
-$\limsup(a_{n+1}-a_n)/\log a_{n+1}=\infty$, a gap condition that neither
-implies nor follows from the problem's $a_n/n\to\infty$, so it gives the
-problem's conclusion only for the sequences that meet both and does not
-decide the problem; Proposition 6 shows, under
-Conjecture 1, that the logarithmic scale cannot be lowered. The paper does
-not state the problem's formulation.
-
 **Results.**
 
 - [[borwein_1990_questions_erdos_graham_numbers_form_sum_g_n_2_g_n/algorithm_1|Algorithm 1]] (p. 379): the greedy
@@ -226,3 +205,25 @@ not state the problem's formulation.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context for the
+[[../wiki/theory/models_computation/_index|models-of-computation wing]], which
+recasts the Collatz system as machines and asks which termination
+certificates exist for them;
+[[../wiki/theory/models_computation/L43_affine_measure_unsat/_index|L43]], for
+one, rules out affine termination measures for De Mol's tag system.
+[[borwein_1990_questions_erdos_graham_numbers_form_sum_g_n_2_g_n/conjecture_1|Conjecture 1]]
+is an open termination question for a different arithmetic iteration,
+$a_{n+1}=2(a_n\bmod n)$, a doubling with a reduction modulo the step index,
+and
+[[borwein_1990_questions_erdos_graham_numbers_form_sum_g_n_2_g_n/algorithm_1|Algorithm 1]]
+is the digit conversion it drives, from binary to $*$-binary digits. The
+paper calls Conjecture 3 hard and says that, though not directly related, it
+has a similar feel to the $3x+1$ conjecture (p. 392), citing
+[[lagarias_1985_generalizations/_index|Lagarias's 1985 survey]]. It proves
+no case of the conjecture beyond the computations of
+[[borwein_1990_questions_erdos_graham_numbers_form_sum_g_n_2_g_n/proposition_8|Proposition 8]]
+and says nothing about the Collatz map, so it is context, a neighboring
+termination problem, not a consumed result; no lead or claim consumes it.

@@ -69,8 +69,7 @@ feasible $\mathbf X$ for large $d$, so $F(S,d)\ge F(S)-\varepsilon$.
 
 ## Bears on
 
-No Erdős problem directly. With the constraints specialized to nonnegative
-coefficients summing to one, this is the computation behind
+With the constraints specialized to nonnegative coefficients summing to one,
+this is the computation behind
 [[hubert_2023_optimization_trigonometric_polynomials_crystallographic_symmetry_spectral/theorem_4_2|Corollary 4.3]]
-and all numerical spectral bounds of Section 4; the source card states how that
-section relates to problems 508 and 1070.
+and all numerical spectral bounds of Section 4.

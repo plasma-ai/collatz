@@ -73,10 +73,9 @@ takes from [S99, Lemma 2] of
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E1189/_index|Problem 1189]]: in an
-  irreducible covering set $1<n_1<\cdots<n_k$ with covering residues, each
-  class $a_t(n_t)$ has a point covered by it alone; there $N_a=n_t$ and the
-  theorem gives $k\ge1+f(n_t)$, hence $n_t\le2^{f(n_t)}\le2^{k-1}$ by
-  Remark 1.1 (p. 341). This is a deduction made here, not a statement of
-  the paper; the same bound follows from
-  [[lettl_sun_2008_covers_abelian_groups_cosets/theorem_1_3|Theorem 1.3]].
+Context for
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]:
+at $m=1$ the theorem bounds the moduli of a partition of $\mathbb Z$ into
+residue classes by its number of classes, as the
+[[lettl_sun_2008_covers_abelian_groups_cosets/_index|source card]] records;
+no corpus page consumes the theorem.

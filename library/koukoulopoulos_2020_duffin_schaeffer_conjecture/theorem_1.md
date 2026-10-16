@@ -88,10 +88,6 @@ values of $\psi$ and the overlap bound for $\mathcal A_q\cap\mathcal A_r$).
 
 ## Bears on
 
-- [[../wiki/problems/irrationality/E0999/_index|Problem 999]]: Theorem 1 is
-  the divergence half of the problem's equivalence and (1.5) the
-  convergence half, both for real-valued $\psi\ge0$, for $\alpha\in[0,1]$
-  and with the non-strict inequality $\le$. The problem states the
-  equivalence for $f:\mathbb N\to\mathbb N$ with the strict inequality $<$;
-  the paper does not address that wording, and the problem's claim page
-  records the translation.
+- [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|The anchored depth law (L328)]]:
+  context only, as the source card says; a metric theorem gives no bound for
+  log2(3).

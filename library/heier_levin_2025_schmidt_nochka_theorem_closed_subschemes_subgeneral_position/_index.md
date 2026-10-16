@@ -1,15 +1,20 @@
 ---
 name: heier_levin_2025_schmidt_nochka_theorem_closed_subschemes_subgeneral_position
-title: "Heier–Levin: A Schmidt-Nochka Theorem for closed subschemes in subgeneral position"
+title: "Heier–Levin (2025): A Schmidt-Nochka Theorem for closed subschemes in subgeneral position"
 desc: |
-  Weighted Diophantine approximation for closed subschemes in subgeneral
-  position, with an account of why it proves no case of Problem 699.
+  A weighted Schmidt subspace inequality for arbitrary closed subschemes of a
+  projective variety, with coefficient n+1 times the largest ratio of weight
+  to codimension, and Nochka-type bounds in subgeneral position; ineffective,
+  off a proper Zariski-closed set. Context for the subspace-school gcd bounds
+  that the cycle routes name.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-22T17:32:03Z
 updated: 2026-10-08T17:04:21Z
 ---
 
-# Heier–Levin: A Schmidt-Nochka Theorem for closed subschemes in subgeneral position
+# Heier–Levin (2025): A Schmidt-Nochka Theorem for closed subschemes in subgeneral position
 
 [[_index|..]]
 
@@ -57,11 +62,6 @@ subgeneral position," arXiv:2308.11460 (2023). The paper appeared in J. Reine
 Angew. Math., published online 28 November 2024, doi:10.1515/crelle-2024-0085;
 the journal version was not compared, and the labels below are the arXiv
 version's.
-
-**Bears on:** [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]:
-the paper does not mention binomial coefficients or the problem, and no case
-of it follows from the paper's results; the section on Problem 699 below
-records why Theorem 1.2 and Lemma 3.1 do not apply.
 
 ## Overview
 
@@ -194,53 +194,29 @@ and equation labels.
 - [[heier_levin_2025_schmidt_nochka_theorem_closed_subschemes_subgeneral_position/theorem_1_8|Theorems 1.8--1.10]]
   (p. 5): the Nevanlinna-theory analogues, stated without separate proofs.
 
-## Relation to E699
-
-Write the integer in E699 as $N$ to avoid confusion with the paper’s geometric
-dimension $n$. For
-
-$$
-B_r(N)=\binom Nr,
-$$
-
-E699 asks whether, for every $1\le i<j\le N/2$, the integer
-
-$$
-\gcd(B_i(N),B_j(N))
-$$
-
-has a prime divisor $p\ge i$. Thus the essential requirement is simultaneous
-divisibility at one prime whose size is constrained relative to the varying
-index $i$.
-
-There is no direct specialization of the paper that proves this. At a fixed
-place $v$ corresponding to a prime, simultaneous divisibility could in principle
-be represented geometrically by simultaneous proximity to two vanishing
-conditions, and the paper’s scheme-theoretic intersections (equation (3))
-provide a language for such common conditions. Theorem 1.2 would then give an
-**upper bound** for a weighted sum of local proximities at a predetermined
-finite set $S$ of places. E699 instead requires a **lower/existence statement**:
-at least one common prime must occur among the moving, unbounded collection
-$p\ge i$. Absence of such a prime does not, from the paper, force the excessive
-local proximity needed to contradict Theorem 1.2.
-
-Several further mismatches prevent a pointwise application. The subschemes and
-finite set $S$ in Theorem 1.2 are fixed, whereas $N,i,j$ and the threshold set
-of primes vary; its conclusion excludes a proper Zariski-closed set, whereas
-E699 quantifies over every eligible triple; and its height inequalities include
-$\epsilon$ and bounded ambiguities rather than exact divisibility criteria. The
-generalized Chebyshev inequality of Lemma 3.1 could be reused as an abstract
-device for combining ordered nonnegative quantities—such as valuations, if an
-independent reduction supplied them—but it neither identifies a common prime nor
-controls the condition $p\ge i$.
-
-Consequently, the paper supplies only a possible geometric vocabulary for
-aggregating simultaneous local conditions. To make it usable for E699 one would
-first need a separate algebraic parametrization of the binomial pairs, fixed
-subschemes detecting their common prime divisors, and a mechanism converting the
-failure of E699 into a large weighted proximity sum outside the exceptional set.
-None of those reductions is present, so the paper proves no case of E699 and
-gives no counterexample.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result.
+[[levin_2019_gcd_vojta_blowups/_index|Levin (2019)]] proves its gcd theorem,
+for two fixed coprime polynomials at the points of a finitely generated group,
+with Schmidt's Subspace Theorem; this paper, with Heier, is a weighted Subspace
+inequality for arbitrary closed subschemes, and it recovers the authors'
+closed-subscheme Subspace Theorem (Theorem 1.1) when the subschemes are in
+general position and every weight is 1. Its scheme-theoretic intersections
+(equation (3)) measure simultaneous proximity to two vanishing conditions, the
+local form of a common divisor. That is the subspace-school shape that
+[[../wiki/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|L372's bcz_gcd_upper_bound door]]
+asks for in effective form, for gcd(2^A - 3^K, rho), and that
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/_index|L526's small-order strata sieve]]
+uses only as finite exact computation in its BCZ gcd mass ledger. What the paper could supply is a
+sharper coefficient when the subschemes are not in general position, if a gcd
+question there were cast as proximity to fixed subschemes. It does not
+establish what either page needs: every inequality holds off a proper
+Zariski-closed set with an arbitrary epsilon, the subschemes and the place set
+S are fixed in advance while rho moves with the word, and no effective form is
+stated, so it gives neither the effective bound the door asks for nor a
+certificate beyond the sieve's computed range. No claim or lead cites the
+source.

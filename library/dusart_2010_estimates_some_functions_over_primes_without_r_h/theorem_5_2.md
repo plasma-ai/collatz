@@ -4,7 +4,7 @@ title: "Theorem 5.2 (p. 4): |theta(x) - x| < eta_k x / ln^k x for x >= x_k, with
 desc: |
   Dusart's two-sided explicit bounds for the Chebyshev function theta in the
   form eta_k x / ln^k x, for k from 0 to 4 with a table of constants and
-  thresholds; the case k = 1 is imported for Problem 690.
+  thresholds.
 created: 2026-10-08T16:09:39Z
 updated: 2026-10-08T16:09:39Z
 ---
@@ -76,12 +76,7 @@ $59$ and $1423$.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0690/_index|Problem 690]]:
-  [[arithmetic_functions/wang_crapis_2026_complete_answer_erdos_problem_690/lemma_4_1|Wang–Crapis, Lemma 4.1]]
-  imports the column $k=1$, $\eta_1=1.2323$, $x_1=2$, in the one-sided form
-  $\vartheta(x)>x(1-1.2323/\ln x)$ for $x>2$, among the external premises of
-  the pending Wang–Crapis claim for every $k\ge4$.
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: only
-  through Proposition 6.8, whose proof takes $k=2$ with $\eta_2=0.0195$ for
-  $\ln x\ge28$. That value is not a printed column of the theorem; Table 6.4
-  gives $\eta_2=0.01941$ on the row $b_i=28$.
+- [[../wiki/theory/g0_cycles/_index|The cycle area]]: a possible source of
+  explicit constants for its prime counts, as the
+  [[dusart_2010_estimates_some_functions_over_primes_without_r_h/_index|source card]]
+  explains; not consumed.

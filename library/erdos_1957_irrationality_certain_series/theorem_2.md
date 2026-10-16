@@ -4,8 +4,8 @@ title: "Theorem 2: sparse power series in 1/t satisfy no low-degree equation"
 desc: |
   Proves that the sum of one over t to the n_k satisfies no integer
   polynomial equation of degree at most l when n_k over k to the l has
-  limit superior infinity, and states the algebraicity question of
-  problem 247.
+  limit superior infinity, and asks whether such a sum can be algebraic
+  when n_k over k has limit superior infinity.
 created: 2026-09-17T07:21:00Z
 updated: 2026-10-07T20:23:45Z
 ---
@@ -70,15 +70,15 @@ integers $d_i$, $d_0>0$ and $1\le l_1\le l$.
 These steps were read for structure and are recorded as a sketch; no
 complete rewritten proof and no independent review exist here.
 
-## Relation to Problem 247
+## Relation to the p. 213 question
 
-Problem 247 asks whether $\sum_n1/2^{a_n}$ is transcendental whenever
-$1\le a_1<a_2<\cdots$ and $\limsup a_n/n=\infty$. The p. 213 question
-quoted above is that problem for a general integer base $t$, and Theorem 2
-is its partial result: under $\limsup n_k/k^l=\infty$ the sum satisfies no
-integer equation of degree at most $l$, which for the hypothesis of
-Problem 247 ($l=1$) gives irrationality only. Transcendence under
+Theorem 2 is a partial answer to the p. 213 question quoted above: under
+$\limsup n_k/k^l=\infty$ the sum satisfies no integer equation of degree at
+most $l$, which under the question's hypothesis $\limsup n_k/k=\infty$
+($l=1$) gives irrationality only. Transcendence under
 $\limsup n_k/k=\infty$ is left open by the paper.
 
-**Bears on.** [[../wiki/problems/irrationality/E0247/_index|#247]], as a partial result
-and a 1957 statement of the question.
+**Bears on.**
+[[../wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's tschakaloff_ramp_seed_irrationality lead]]:
+context only, a real counterpart of the lead's lacunary $2$-adic seeds, as the
+[[erdos_1957_irrationality_certain_series/_index|source card]] says.

@@ -46,9 +46,3 @@ theorem, so the effective exponent is $EB$ with $E,B<5/12$.
 ## Dependencies
 
 Theorems 1 and 3 and the effective Theorem 2.1 (p. 712).
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E1057/_index|Problem 1057]]: an
-  effective lower bound $C(x)\ge x^\alpha$ for $\alpha<25/144$, weaker in
-  exponent than Theorem 1's $x^{2/7}$; it does not decide the problem.

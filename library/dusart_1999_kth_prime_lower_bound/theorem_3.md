@@ -144,12 +144,3 @@ $$
 Thus no stronger external inequality is needed for that strict
 inductive step. This identifies the interface; the canonical BBMST
 proof is not duplicated or modified here.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0002/_index|Problem 2]]: the weak
-  bound (1) is the external prime input of BBMST's Theorem 6.1, on which
-  their bound $616000$ for the minimum modulus of a distinct cover rests.
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: through the
-  same Theorem 6.1, (1) is an input to the 2021 square-free obstruction,
-  which covers only the square-free special case.

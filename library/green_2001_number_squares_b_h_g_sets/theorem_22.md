@@ -63,7 +63,3 @@ $v=N^{1-1/4k}$.
 ## Dependencies
 
 None outside the paper.
-
-## Bears on
-
-No Erdős problem in the corpus asks about $B_h$ sets for large $h$.

@@ -59,8 +59,9 @@ Lemma 20 (p. 9); the reciprocal-sum identity, from
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: a
-  partition of a group into three cosets of pairwise different indices would
-  be a pure transversal partition by three distinct proper subgroups whose
-  indices are not all $3$, so none exists. This is the case $r=3$ of
-  [[akman_sissokho_2025_transversal_coset_partitions_groups/theorem_6|Theorem 6]].
+Context for the residue-class partitions of $\mathbb Z$ behind class
+transpositions
+([[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]),
+as the
+[[akman_sissokho_2025_transversal_coset_partitions_groups/_index|source card]]
+states.

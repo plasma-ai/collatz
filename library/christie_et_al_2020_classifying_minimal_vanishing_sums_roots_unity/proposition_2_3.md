@@ -87,10 +87,10 @@ here are those of the edition read, named on the
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: a signed
-  relation $\sum\epsilon_i\omega_i=0$ with $\epsilon_i=\pm1$ among roots of
-  unity is a vanishing sum once each term $\epsilon_i\omega_i$ is read as a
-  root of unity, so the proposition is a test of whether such a relation has
-  a vanishing proper subrelation. That reading is the corpus's; the paper
-  does not mention dissociated sets or the problem, and proves nothing about
-  it.
+None directly. A signed relation $\sum\epsilon_i\omega_i=0$ with
+$\epsilon_i=\pm1$ among roots of unity is a vanishing sum once each term
+$\epsilon_i\omega_i$ is read as a root of unity, so the proposition is a test
+of whether such a relation has a vanishing proper subrelation; that reading
+is the corpus's. The
+[[christie_et_al_2020_classifying_minimal_vanishing_sums_roots_unity/_index|source card]]
+relates the paper to the vanishing-sum leads as context only.

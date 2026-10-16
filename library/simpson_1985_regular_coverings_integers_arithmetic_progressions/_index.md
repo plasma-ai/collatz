@@ -1,14 +1,20 @@
 ---
 name: simpson_1985_regular_coverings_integers_arithmetic_progressions
+title: "Simpson (1985): Regular coverings of the integers by arithmetic progressions"
 desc: |
-  Proves Znam's conjecture that any minimal covering of the integers by
-  arithmetic progressions has at least f(P)+1 progressions.
+  Znam's conjecture proved: a regular (irredundant) covering of the integers
+  by finitely many arithmetic progressions, P the lcm of its moduli, has at
+  least f(P)+1 members, f(n) = sum alpha_i (p_i - 1), so regularity and not
+  disjointness suffices. Context for residue-class partitions (Kourovka 21.74)
+  and L568's congruence-cover route.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-07T20:53:39Z
 ---
 
-# simpson_1985_regular_coverings_integers_arithmetic_progressions
+# Simpson (1985): Regular coverings of the integers by arithmetic progressions
 
 [[_index|..]]
 
@@ -44,15 +50,10 @@ divide D is at least 1 + f(P/D), where f is the completely additive function
 with f(n) = sum alpha_i(p_i - 1). Corollary 2 takes D = 1 and gives
 |A| >= f(P) + 1, which is exactly the conjecture of Znam that regularity, not
 disjointness, suffices; Theorem 2 is proved by induction on how many distinct
-primes divide P, using a reduction lemma for minimal subcoverings. For Erdos
-problem 1189 on irreducible covering sets of distinct moduli, every covering
-realization is regular. The paper's f(P)+1 lower bound therefore constrains the
-size of such a set in terms of its moduli's least common multiple.
+primes divide P, using a reduction lemma for minimal subcoverings.
 
 Source:
 <https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/45/2/104634/regular-coverings-of-the-integers-by-arithmetic-progressions>.
-
-**Bears on.** [[../wiki/problems/covering_systems/E1189/_index|#1189]]
 
 **Extracted result.**
 
@@ -83,3 +84,22 @@ Write $C(a,d)=a+d\mathbb Z$.
 - Lemma 3: Reduction lemma: a minimal covering of a progression <a,d> can be
   reduced modulo d to a regular covering of the integers with moduli
   d_i/(d,d_i).
+
+## Bears on
+
+**Bears on.** Context for two places where the corpus meets coverings of the
+integers by residue classes.
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+asks in part (a) whether it is decidable that an element of CT(Z) permutes a
+nontrivial partition of Z into residue classes; a finite such partition is a
+disjoint, hence regular, covering, so Corollary 2 bounds its number of classes
+below by f(P)+1, P the lcm of its moduli.
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's non-lift congruence-cover route]]
+licenses anchors by residue classes chosen to cover Z/m for a certified
+divisor m of the period, and weighs sub-covering designs that trade density
+for width. Simpson's theorems bound the size of an irredundant covering and
+locate disjoint companions inside it (Theorem 1). They say nothing about which
+partitions a product of class transpositions permutes, or about decidability;
+the route's covers use the classes of one modulus m, where covering Z already
+takes all m classes, and its sub-covering designs are not coverings of Z.
+Context only: no lead or claim consumes the paper, and no verdict changes.

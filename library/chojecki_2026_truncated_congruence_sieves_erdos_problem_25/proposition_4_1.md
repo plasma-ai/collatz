@@ -54,10 +54,3 @@ telescopes to $1-\delta_m$ before $m\to\infty$.
 ## Dependencies
 
 [[chojecki_2026_truncated_congruence_sieves_erdos_problem_25/lemma_2_1|Lemma 2.1]].
-
-## Bears on
-
-- [[../wiki/problems/integer_sequences/E0025/_index|Problem 25]]: the
-  decomposition on which the paper's conditional
-  [[chojecki_2026_truncated_congruence_sieves_erdos_problem_25/theorem_5_4|Theorem 5.4]] rests; on its own it decides nothing about
-  the density of $A$.

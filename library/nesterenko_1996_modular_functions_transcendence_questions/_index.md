@@ -1,16 +1,20 @@
 ---
 name: nesterenko_1996_modular_functions_transcendence_questions
+title: "Nesterenko (1996): Modular functions and transcendence questions"
 desc: |
-  Proves that for every complex q with 0 < |q| < 1 at least three of q,
-  P(q), Q(q), R(q) are algebraically independent, so the Ramanujan function
-  values at algebraic q, among them 1 - 24 times the sum of sigma(n) over
-  2^n, are transcendental.
+  Proves that for every complex q with 0 < |q| < 1 at least three of q, P(q),
+  Q(q), R(q) (Ramanujan's Eisenstein series) are algebraically independent,
+  so their values at algebraic q, among them 1 - 24 times the sum of sigma(n)
+  over 2^n, are transcendental. Transcendence context for L601's q-series
+  lead and the library's Mahler-value sources.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-17T07:45:00Z
 updated: 2026-10-08T15:23:28Z
 ---
 
-# nesterenko_1996_modular_functions_transcendence_questions
+# Nesterenko (1996): Modular functions and transcendence questions
 
 [[_index|..]]
 
@@ -65,12 +69,12 @@ Math-Net.Ru in any form requires written permission of the copyright holder",
 allowing printing for noncommercial teaching or research only and naming no open
 license, every other right reserved.
 
-**Announcement version.** The erdosproblems.com reference [Ne96] for Problem 250
-is the C. R. note: Yu. V. Nesterenko, Modular functions and transcendence
-problems, C. R. Acad. Sci. Paris Sér. I Math. **322** (1996), no. 10,
-909--914, Zbl 0859.11047 (reviewer F. Gramain). It was not read here (no
-free copy; only its zbMATH record was read), its own labels are unknown, and
-the Mat. Sb. paper's nineteen-item bibliography does not cite it.
+**Announcement version.** The result was also announced in a C. R. note:
+Yu. V. Nesterenko, Modular functions and transcendence problems, C. R. Acad.
+Sci. Paris Sér. I Math. **322** (1996), no. 10, 909--914, Zbl 0859.11047
+(reviewer F. Gramain). It was not read here (no free copy; only its zbMATH
+record was read), its own labels are unknown, and the Mat. Sb. paper's
+nineteen-item bibliography does not cite it.
 Waldschmidt's Bourbaki exposé
 ([[waldschmidt_1997_nature_arithmetique_valeurs_fonctions_modulaires/_index|card]])
 cites the two as [2] and [3] and presents the theorem as "le résultat
@@ -160,12 +164,25 @@ onward) were not read; the theorem is relied on as accepted literature
 Lecture Notes in Mathematics 1752, and followed by the 1997 Ostrowski Prize
 to Nesterenko). No reconstruction is planned here.
 
-**Bears on.** [[../wiki/problems/irrationality/E0250/_index|#250]]: Corollary 2 at
-$q=1/2$ gives the transcendence, hence the irrationality, of
-$\sum_{n\ge1}\sigma(n)/2^n=(1-P(1/2))/24$; erdosproblems.com's [Ne96] is the C.
-R. announcement of this result. Theorem 1 is the general statement Corollary 2
-specializes, and Theorem 3 is the zero estimate the proof of Theorem 1 rests
-on; Theorem 2 and Corollary 5 bear on no problem in the corpus.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The paper's numbers are values
+at algebraic q of q-series with divisor-sum coefficients, among them
+P(1/2) = 1 - 24 sum sigma(n)/2^n, and its theorem is a transcendence result at
+the archimedean place. The corpus's q-series line is
+[[../wiki/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|L601's Tschakaloff transposition lead]],
+which carries the irrationality construction of
+[[zudilin_2005_tschakaloff_irrationality/_index|Zudilin (2005)]] for the
+Tschakaloff series to the 2-adic place; Zudilin's note records the
+transcendence of T_q(q^k) for algebraic q with |q| > 1 and integer k through
+Nesterenko's theorem. The Mahler-value line reads
+[[nishioka_1996_lnm1631/_index|Nishioka's monograph]], behind L699's Mahler
+bridge, and
+[[nishioka_1996_algebraic_independence_mahler_values/_index|Nishioka (1996)]]
+on the algebraic independence of Mahler values. This paper sits beside both as
+transcendence context: it concerns the fixed functions P, Q, R at the
+archimedean place, says nothing about 2-adic values or parity words, and no
+claim or lead cites it.

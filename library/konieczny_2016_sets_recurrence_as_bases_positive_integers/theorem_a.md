@@ -83,11 +83,3 @@ integers, Acta Arith. 174 (2016), no. 4, 309--338,
 doi:10.4064/aa8125-4-2016; the edition read and its page numbers are named
 on the
 [[konieczny_2016_sets_recurrence_as_bases_positive_integers/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/additive_bases/E1147/_index|Problem 1147]]: A4 says the
-  problem's set is not a basis of order $2$ for almost all $\alpha$, since
-  $1/\log n\to0$. A2 and A3 hold only for $\epsilon$ above an
-  $\alpha$-dependent rate that the paper does not compare with $1/\log n$,
-  so they say nothing about the problem's set.

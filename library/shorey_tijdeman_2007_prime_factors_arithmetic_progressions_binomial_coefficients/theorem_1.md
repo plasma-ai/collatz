@@ -68,12 +68,3 @@ progressions and binomial coefficients, in *Diophantine Geometry*, CRM Series
 4, Edizioni della Normale, 2007, 283--296. Labels and pages are those of the
 authors' preprint identified on the
 [[shorey_tijdeman_2007_prime_factors_arithmetic_progressions_binomial_coefficients/_index|source card]].
-
-## Bears on
-
-- [[../wiki/problems/factorials_binomials/E0699/_index|Problem 699]]: the
-  problem asks whether some prime $p\geq i$ divides both $\binom ni$ and
-  $\binom nj$ for all $1\leq i<j\leq n/2$. The theorem bounds below the
-  number of distinct primes of each binomial coefficient separately; it says
-  nothing about which primes two coefficients share, and gives no case of the
-  problem.

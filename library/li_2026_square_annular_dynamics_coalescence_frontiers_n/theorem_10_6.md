@@ -65,6 +65,8 @@ Lemma 10.2 (pp. 31-32) and the prime number theorem.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0414/_index|Problem 414]]: a
-  property any counterexample pair of orbits to the problem must have. It does
-  not rule such pairs out and makes no progress on the problem.
+- [[../wiki/theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]]:
+  an analogue only, for the graph joining each n to its Collatz image; the
+  source card states the tie. For $T$ it is a property any pair of orbits that
+  never meet must have. It does not rule such pairs out and makes no progress on
+  the coalescence question.

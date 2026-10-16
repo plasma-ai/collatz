@@ -2,8 +2,8 @@
 name: doorn_2025_improved_bounds_mayer_erdos_phenomenon_similarly/theorem_3
 title: "Theorem 3 (p. 8): two Farey fractions x/n apart either bracket a Farey fraction of denominator below 6/x or lie more than nx(1/12 - o(1)) places apart"
 desc: |
-  Van Doorn's 2025 local-density form of the paper's lower bound for
-  Problem 1005: two Farey fractions of order n that differ by x/n either
+  Van Doorn's 2025 local-density form of the paper's lower bound: two
+  Farey fractions of order n that differ by x/n either
   enclose a Farey fraction of denominator below 6/x or are more than
   nx(1/12 - o(1)) places apart in the sequence.
 created: 2026-10-08T15:25:14Z
@@ -62,10 +62,8 @@ The proof of Theorem 2 and its Lemmas 2--6; Lemma 4 is F. Dress,
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E1005/_index|Problem 1005]]: the
-  general form, in terms of the gap $x/n$ between the two fractions, of what
-  the proof of the paper's lower bound on the problem's $f(n)$ gives. It
-  does not improve the bound $(\frac1{12}-o(1))n$ of Theorem 2. The remark
-  on badly ordered pairs with $a_k/b_k\ge\frac12-o(1)$ gives the constant
-  $\frac18$ for such pairs, against the index distance $\lfloor n/4\rfloor+O(1)$
-  of the badly ordered pairs in Theorem 1's proof.
+Weak Farey-sequence context for the open cycle statement
+[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]],
+as the
+[[doorn_2025_improved_bounds_mayer_erdos_phenomenon_similarly/_index|source digest]]
+explains; no claim consumes it.

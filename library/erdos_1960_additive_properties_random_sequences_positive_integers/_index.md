@@ -1,14 +1,20 @@
 ---
 name: erdos_1960_additive_properties_random_sequences_positive_integers
+title: "Erdős–Rényi (1960): Additive properties of random sequences of positive integers"
 desc: |
-  Shows random integer sequences of square-root-type density have sumsets of
-  positive density with Poisson-distributed representation counts.
+  Random sequences that contain each n independently with probability p_n:
+  the representation counts of n as sums of terms are asymptotically Poisson,
+  almost surely with Poisson densities, with normal limits, a B_2 regime and
+  stochastic analogs of Romanoff's theorem. A rigorous template for the
+  Poisson models and benchmarks of the divergence area.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-15T23:40:39Z
 ---
 
-# erdos_1960_additive_properties_random_sequences_positive_integers
+# Erdős–Rényi (1960): Additive properties of random sequences of positive integers
 
 [[_index|..]]
 
@@ -31,13 +37,11 @@ v_k + v_l, Theorem 5 gives asymptotic normality of f(n) when its variance tends
 to infinity, and Theorem 8 shows that for p_n = c n^{-1/2-epsilon}, with 0 <
 epsilon < 1/2, the sequence is almost surely a B_2 sequence with f(n) bounded,
 at most [1/(2 epsilon)] apart from finitely many n. Section 6 is the r-fold
-generalization cited for problem 1192: Theorem 6 takes p_n = c n^{1/s - 1} for
+generalization: Theorem 6 takes p_n = c n^{1/s - 1} for
 an integer s >= 3, so the sequence has counting function of order x^{1/s}, and
 shows the number of representations as a sum of s increasing terms has, with
 probability 1, Poisson densities with mean lambda = c^s Gamma(1/s)^s / s! - so
-the representation counts stay bounded in mean. The paper does not estimate the
-sum of f_s(n)^2 up to x, the quantity in the problem statement, and the sequence
-is not a basis, since S_0 has positive density; that gap is the problem.
+the representation counts stay bounded in mean.
 Theorems 11 and 12 give stochastic analogs of Romanoff's theorem.
 
 Source: <https://www.renyi.hu/~p_erdos/1960-02.pdf>. The file's text layer
@@ -46,8 +50,6 @@ the download link "Pobierz zgodnie z CC-BY", rendered "Free download under CC-BY
 license" on the English site, and names no version or URL for it
 (https://www.impan.pl/get/doi/10.4064/aa-6-1-83-110, read 2026-10-02): the
 Creative Commons Attribution license, with no version stated.
-
-**Bears on.** [[../wiki/problems/additive_bases/E1192/_index|#1192]]
 
 **Results.**
 
@@ -77,3 +79,21 @@ Creative Commons Attribution license, with no version stated.
   sums r_k = sum_{j<k} p_j q_{k-j} over k <= n, the set of n with exactly r
   representations n = v_k + mu_l has density lambda^r e^{-lambda}/r! with
   probability 1. It covers cases where condition (2.5) of Theorem 2 fails.
+
+## Bears on
+
+**Bears on.** A possible template, not a consumed result. Two divergence-area
+pages hold Collatz data against Poisson models: the dormant
+[[../wiki/research/g2_divergence/div/run_count_law_kernel_l348/doors/coupling_calibration_census/_index|coupling_calibration_census door]]
+of the L348 run-count family measures how far the pinning census's
+dwell-candidate statistics sit from the Poisson model the heuristics assume,
+and the
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/_index|zone_ii_statement lead]]
+on L568 tests a chain-head Poisson benchmark for window counts and records
+exact cells where it and its factor-two version fail. Theorems 1, 2 and 12
+prove Poisson limits and almost-sure Poisson densities for representation
+counts when each integer enters a sequence independently, so the paper shows
+the shape of a rigorous Poisson statement for a random-set model. Collatz
+chain heads and pinning events are deterministic, not independent draws: the
+paper supplies no estimate for either page and does not justify the Poisson
+heuristics there.

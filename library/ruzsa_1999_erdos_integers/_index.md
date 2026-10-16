@@ -1,25 +1,26 @@
 ---
 name: ruzsa_1999_erdos_integers
+title: "Ruzsa (1999): Erdős and the Integers"
 desc: |
-  Ruzsa's 1999 survey of Erdős's work on the integers, in five parts (primes;
-  divisors, sets of multiples and primitive sequences; arithmetical functions;
-  additive problems; miscellany) with the later results that grew out of his
-  questions: it defines essential components and records Erdős's question
-  whether the numbers 2^m 3^n form one, and it states the 1999 bounds on the
-  largest number of integers up to n with all subset sums distinct.
+  Ruzsa's 1999 survey of Erdős's work on the integers and what grew from it:
+  it defines essential components, records Erdős's question whether the
+  numbers 2^m 3^n form one, and states the bounds on distinct subset sums.
+  Context for the sums of numbers 2^a 3^b that make up L2's cycle numerator.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-07T20:53:42Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# ruzsa_1999_erdos_integers
+# Ruzsa (1999): Erdős and the Integers
 
 [[_index|..]]
 
 [[ruzsa_1999_erdos_integers/question_p147|question_p147]]: Ruzsa's record of Erdős's question whether the set of numbers of the form
 2^m 3^n is an essential component, with the survey's definition of an
-essential component; the question of Problem 1146 in the survey's words,
-left unanswered by its author, who has no plausible guess.
+essential component; the question in the survey's words, left unanswered
+by its author, who has no plausible guess.
 
 ***
 
@@ -31,7 +32,7 @@ Institute of the Hungarian Academy of Sciences, supported by a Hungarian
 National Foundation for Scientific Research grant (footnote, p. 115). The
 copyright line on p. 115 reads "Copyright © 1998 by the author.
 Reproduction of this article by any means for noncommercial purposes is
-permitted." Cited as [Ru99] on the problem pages. The paper is a survey of
+permitted." The paper is a survey of
 Erdős's work in number theory written after his death, and by its own
 introduction (p. 115) it describes "later achievements that grew out of his
 ideas" as well as his results, leaves out the statistical theory of
@@ -177,41 +178,13 @@ here is independently reviewed.
 
 ## Compiled scope
 
-The survey is compiled at statement depth for the two passages the citing
-problems consume: the essential-component definition and the $2^m3^n$
-question (pp. 146--147), paged on
+The survey is compiled at statement depth for two passages: the
+essential-component definition and the $2^m3^n$ question (pp. 146--147),
+paged on
 [[ruzsa_1999_erdos_integers/question_p147|question_p147]],
 and the § 16 bounds on $g(n)$ (p. 151), recorded above. Both were read on
 the page images. The rest of the survey is mapped from its text layer; the
 survey gives no full proofs, and nothing here is independently reviewed.
-
-**Bears on.** [[../wiki/problems/integer_sequences/E1146/_index|#1146]]: the survey is the
-problem's only cited source. The definition on p. 146 (PDF p. 32) is the
-problem's, with $\sigma$ the Schnirelmann density of § 10 (p. 139) and
-the asymptotic-density variant allowed in parentheses, and the question on
-p. 147 (PDF p. 33) is the problem's question in the survey's words: "The
-simplest set with a chance to be an essential component is the collection
-of numbers in the form $2^m3^n$, and Erdős often asked whether it is an
-essential component or not; I do not even have a plausible guess." The
-survey attributes the question to Erdős's repeated asking and gives no
-written source for it. It records no result on the set itself; the two
-results it states nearby, that every basis is an essential component
-(p. 146) and that essential components exist with
-$V(x)=O((\log x)^{1+\varepsilon})$ but not with $V(x)=O((\log x)^{1+o(1)})$
-(p. 147, citing Ruzsa, 1987), leave the question open, and the page's
-status is unchanged.
-[[../wiki/problems/additive_combinatorics/E0001/_index|#1]]: § 16 (p. 151, PDF p. 37)
-states the distinct-subset-sums problem as the "\$300 problem" of Erdős
-and Spencer's last chapter and records the bounds
-$1+[\log_2n]\le g(n)\le\log_2n+\log_2\log_2n+o(1)$ for the maximal
-number $g(n)$ of integers in $[1,n]$ with distinct subset sums, the
-Erdős--Moser halving of the $\log_2\log_2n$ term (Erdős, 1956b) and the
-Conway--Guy improvement of the lower bound by one for $n\ge2^{21}$ (Guy,
-1982). In the problem's letters, $g(n)$ is the largest $|A|$ for
-$A\subseteq\{1,\ldots,N\}$ with $N=n$, and the conjecture $N\gg2^{|A|}$
-reads $g(n)\le\log_2n+O(1)$; the survey does not state the conjecture
-itself, the prize, or any result beyond these bounds, and it bears on
-neither the 2026 disproof nor the page's status.
 
 **Results.**
 
@@ -221,3 +194,21 @@ neither the 2026 disproof nor the page's status.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only. The numerator of
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle equation]],
+$\rho_n=\sum_{i=1}^{k}3^{k-i}2^{q_i}$, is a sum of numbers $2^a3^b$, and the
+library's sources on such sums include
+[[erdos_1996_d_complete_sequences_integers/_index|Erdős–Lewin (1996)]], every
+positive integer a sum of numbers $2^a3^b$ none of which divides another, and
+[[tijdeman_wang_1988_sums_products_prime_powers/_index|Tijdeman–Wang (1988)]],
+on the number of representations by short sums of products of powers of $2$
+and $3$. The survey's question (p. 147) asks something else of the same set:
+whether the sumset $\mathscr A+\{2^m3^n\}$ has Schnirelmann density above
+$\sigma(\mathscr A)$ for every set $\mathscr A$ with $0<\sigma(\mathscr A)<1$.
+The survey records no result on that set, and the size theorem it states
+nearby (Ruzsa, 1987) does not decide the question, as
+[[ruzsa_1999_erdos_integers/question_p147|the question's page]] notes. The
+survey supplies nothing about the cycle numerator, and no claim consumes it.

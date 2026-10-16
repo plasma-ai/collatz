@@ -55,14 +55,6 @@ arXiv v3 text, the edition named on the
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: the lemma concerns vanishing sums of roots of unity and says
-  nothing about sets of natural numbers. A signed relation
-  $\sum_{z\in F}\varepsilon_z z=0$, $\varepsilon_z=\pm1$, among distinct
-  roots of odd order becomes a relation of the paper's kind on distinct roots
-  by taking each negatively signed term as the root $-z$ with coefficient
-  $1$; the new roots stay distinct because $-z$ has even order, and
-  minimality carries over;
-  the lemma then confines a minimal such relation with $m$ terms, after
-  rotation, to roots whose orders divide a squarefree number with no prime
-  factor above $m$. The source card records this reading for the problem's
-  roots-of-unity analogue; it decides neither direction of the problem.
+[[../wiki/theory/g0_cycles/L238_wedge_census_pin/_index|L238's wedge census]],
+as context only: the source card ties the classification to the
+roots-of-unity count in L238's appendix.

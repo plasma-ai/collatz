@@ -21,10 +21,9 @@ therefore coincide.
 decomposition (*) attributed to Edmonds (1965), *Paths, Trees and
 Flowers*, Section 6, exactly as recorded in
 [[edmonds_1965_transversals_matroid_partition/external_inputs|external inputs]]. The stronger original theorem is
-compiled separately as the
-[[extremal_graph_theory/edmonds_1965_paths_trees_flowers/matching_decomposition|matching-decomposition interface]], based on
-[[extremal_graph_theory/edmonds_1965_paths_trees_flowers/theorem_6_2|Edmonds's Theorem 6.2]]. It remains external to this source
-unit.
+the matching-decomposition interface of *Paths, Trees and Flowers*,
+based on Edmonds's Theorem 6.2 there. It remains external to this
+source unit.
 
 **Proof.** First consider the full vertex ground set $V=V(G)$.
 Let $J$ consist of the vertices covered by every maximum-cardinality

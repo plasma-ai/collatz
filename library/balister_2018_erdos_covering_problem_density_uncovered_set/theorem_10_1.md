@@ -104,11 +104,5 @@ in [[balister_2018_erdos_covering_problem_density_uncovered_set/external_inputs|
 averaging is expanded above to account for every intermediate residue
 space and the possibility of an already empty uncovered set.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]], as a limitation
-of reciprocal-sum density criteria; it does not construct a covering with
-arbitrarily large distinct moduli.
-
-For [[../wiki/problems/integer_sequences/E0688/_index|Problem 688]], these examples only
-illustrate the limits of reciprocal-sum arguments. They do not satisfy its
-prime-modulus window or its prescribed finite-interval condition and give
-no bound for $\varepsilon_n$.
+The theorem is a limitation of reciprocal-sum density criteria; it does not
+construct a covering with arbitrarily large distinct moduli.

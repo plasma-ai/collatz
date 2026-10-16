@@ -79,7 +79,3 @@ line. Nothing here is independently reviewed.
 ## Dependencies
 
 None in the corpus.
-
-## Bears on
-
-No Erdős problem: the paper states no relation to a numbered Erdős problem.

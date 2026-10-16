@@ -54,8 +54,8 @@ assessment by themselves. Classical prime estimates, Bertrand's
 postulate and CRT are the exact external inputs identified separately;
 no fresh formal verification is claimed.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0202/_index|Problem 202]].
-The paper's disjoint systems and the accompanying reciprocal-sum
-bound also belong to the historical background of
-[[../wiki/problems/covering_systems/E1190/_index|Problem 1190]]; its later tail
-optimization is not asserted or proved here.
+**Bears on.** Context only for
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]
+and
+[[../wiki/problems/class_transposition_groups/kourovka_18_47_three_class_transpositions/_index|Kourovka 18.47]],
+as the [[erdos_1968_problem_p_erdos_s_stein/_index|source card]] records.

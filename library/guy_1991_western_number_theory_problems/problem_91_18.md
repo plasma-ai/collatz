@@ -4,8 +4,7 @@ title: "Problem 91:18 (p. 16): do the gaps between sums of distinct powers of q 
 desc: |
   The 1991 question of Erdős and Joó: for 1 < q < 1 + ε, order the finite
   sums of distinct powers q^i and prove that consecutive gaps tend to 0 when
-  ε is small, perhaps for every q below the smallest Pisot number; the
-  [GWNT91] source of Problem 1096.
+  ε is small, perhaps for every q below the smallest Pisot number.
 created: 2026-10-08T14:17:40Z
 updated: 2026-10-08T14:17:40Z
 ---
@@ -44,11 +43,3 @@ None. The set poses the question and the stronger guess and stops.
 ## Dependencies
 
 None.
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E1096/_index|Problem 1096]]: the first
-  question is the problem's (erdosproblems.com orders the same sums from
-  $x_1=0$), and this item is the 1991 problem session erdosproblems.com cites as
-  [GWNT91]. The guess for every $q$ below the smallest Pisot number goes beyond
-  the problem's statement. The set records no result on either.

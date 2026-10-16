@@ -5,7 +5,7 @@ desc: |
   The claimed resolution of Erdős's conjecture on the largest totient fibers:
   for every ε > 0 infinitely many n have more than n^(1-ε) preimages under
   Euler's function, derived from Theorem 1.2 by products of smooth-predecessor
-  primes and a pigeonhole count; Problem 821's question, unverified here.
+  primes and a pigeonhole count; unverified here.
 created: 2026-10-06T23:57:54Z
 updated: 2026-10-08T01:29:58Z
 ---
@@ -22,11 +22,10 @@ $g(n)>n^{1-\varepsilon}$."
 The manuscript says the theorem "resolves positively Erdős's conjecture on
 the largest fibers of Euler's totient function", citing Pomerance 1980, p. 84,
 for the formulation $C=1$, with $C$ the least upper bound of the exponents $c$
-for which infinitely many $n$ have $g(n)>n^c$, attributed there to Erdős
-1956. The
-elementary bound $g(n)\ll_\eta n^{1+\eta}$ for every $\eta>0$ (Lemma 8.1) is
-recorded to show that the exponent $1-\varepsilon$ cannot be replaced by any
-exponent above $1$.
+for which infinitely many $n$ have $g(n)>n^c$, attributed there to
+Erdős 1956. The elementary bound $g(n)\ll_\eta n^{1+\eta}$ for every
+$\eta>0$ (Lemma 8.1) is recorded to show that the exponent $1-\varepsilon$
+cannot be replaced by any exponent above $1$.
 
 **Source.** OpenAI, *Weighted dilation graphs, smooth shifted primes and
 totient fibers*, release folder
@@ -73,11 +72,6 @@ the source of the method, not used as an input. None was checked here.
 
 ## Bears on
 
-- [[../wiki/problems/arithmetic_functions/E0821/_index|Problem 821]]: the statement
-  is the problem's question answered in the affirmative, with the same $g$
-  and the same quantifiers (every $\epsilon>0$, infinitely many $n$); a
-  claimed resolution, unverified here, and the page's open status rests on
-  acceptance evidence.
 - [[baker_1998_shifted_primes_without_large_prime_factors/_index|Baker and Harman 1998]]
   and
   [[lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/_index|Lichtman 2022]]:
@@ -88,8 +82,3 @@ the source of the method, not used as an input. None was checked here.
   comparison concerns the exponent alone: both corollaries assert a
   sequence of $n$ with $\log n_{i+1}/\log n_i\to1$, and Theorem 1.1 claims
   only infinitely many $n$; unverified here.
-- [[../wiki/research/erdos_416/connections|Problem 416 connections page]]
-  and [[../wiki/research/erdos_49/connections|Problem 49 connections page]]:
-  both record that Problem 821 needs the smooth-shifted-prime mechanism
-  rather than the mechanisms examined there; this theorem is the claimed
-  completion of that mechanism, unverified here.

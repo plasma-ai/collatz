@@ -1,15 +1,20 @@
 ---
 name: alexander_nd_density_multiplicative_structure_sets_integers
+title: "Alexander (1967): Density and multiplicative structure of sets of integers"
 desc: |
-  Extends Erdos-Davenport logarithmic density theory, sharpening results on
-  division chains and on the irregularity of prime factors of almost all
-  integers.
+  Frames natural and logarithmic density as densities induced by weighted
+  counting measures; a set of multiples has a logarithmic density equal to its
+  lower natural density (Erdős-Davenport), and the division-chain results are
+  sharpened. Context for the logarithmic- and natural-density conclusions of
+  the positive-density convergence frontier.
+tags: []
+sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-15T23:41:05Z
+updated: 2026-10-07T20:33:23Z
 ---
 
-# alexander_nd_density_multiplicative_structure_sets_integers
+# Alexander (1967): Density and multiplicative structure of sets of integers
 
 [[_index|..]]
 
@@ -42,9 +47,7 @@ irregularity of prime factors of almost all integers: for any positive integer r
 and suitable f, all but a set of zero natural density of integers n have prime
 factors p_1 < ... < p_t with p_{i+1} > f(p_i) for at least r values of i,
 complementing a related theorem of Erdős; Theorem 3.20 shows this fails for
-faster-growing f. This bears on problem 858 through the quantitative structure
-of gaps between consecutive prime factors of typical integers and the existence
-of division chains inside sets of positive density.
+faster-growing f.
 
 Source:
 <https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/12/4/96312/density-and-multiplicative-structure-of-sets-of-integers>.
@@ -54,8 +57,6 @@ license line, and the publisher's record
 read 2026-10-02) offers the PDF under the link "Free download under CC-BY
 license", a Creative Commons Attribution license whose version the record does
 not name.
-
-**Bears on.** [[../wiki/problems/divisors/E0858/_index|#858]]
 
 **Results.**
 
@@ -79,3 +80,22 @@ not name.
   convergent, then l(A(f)) > 0, showing Theorem 3.19 fails for faster-growing f.
 - Theorem 3.6 (Erdős-Davenport): Every multiplicative set C has a logarithmic
   density, and it equals the lower natural density of C.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The frontier map's
+[[../wiki/research/frontiers|positive-density convergence section]] records
+Mazur's results in natural density, and
+[[mazur_2026_natural_density_log_time/_index|Mazur's natural-density paper]]
+strengthens the logarithmic-density conclusion of
+[[tao_2019_almost_all_orbits/_index|Tao's almost-bounded-values theorem]] to
+natural density. This paper sets both notions in one frame, densities induced
+by weighted counting measures (Definition 1.2: weights 1 give natural density,
+weights 1/i logarithmic density), and Theorem 3.6 is a case where they meet: a
+set of multiples has a logarithmic density, equal to its lower natural density,
+though by Besicovitch's example, recalled in the introduction, it need not have
+a natural density. Theorem 3.6 applies only to sets of multiples and the paper
+says nothing about Collatz orbits, so nothing here converts a
+logarithmic-density conclusion into a natural-density one; the paper is
+background for reading the two conventions side by side. No claim or lead
+cites it.

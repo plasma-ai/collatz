@@ -54,7 +54,3 @@ $$
 
 Summing the smaller applicable bound and using
 $P_n(R_n)\ge1-\sum_{k>a}P_k(B_k)$ proves $P_n(R_n)>0$.
-
-## Bears on
-
-- [[../wiki/problems/covering_systems/E0007/_index|Erdős Problem 7]], the odd-covering problem.

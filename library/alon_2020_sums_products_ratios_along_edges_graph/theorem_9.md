@@ -41,4 +41,10 @@ four non-collinear $n$-pencils with $\Omega(n^{3/2})$ points incident to
 four lines, so that $\delta\le1/2$ in the Chang--Solymosi bound
 $O(n^{2-\delta})$ for Rudnev's question.
 
-**Bears on.** No Erdős problem is recorded for this result.
+**Bears on.** Weak context for the sum-product surfaces named by
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/consecutive_chain_conductor_recycling/_index|L526's consecutive-chain lead]]
+and
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion/_index|L528's ladder-slicing lead]],
+as the
+[[alon_2020_sums_products_ratios_along_edges_graph/_index|source card]]
+explains.

@@ -79,9 +79,9 @@ from
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: an index
-  list with pairwise different indices is realized in some group exactly when
-  it is realized in a finite group, so the index formulation of the problem
-  reduces to finite groups, where different indices mean different coset
-  sizes. Part 3 settles the nilpotent case, which includes the abelian
-  groups Erdős asked about.
+Context for the residue-class partitions of $\mathbb Z$ behind class
+transpositions
+([[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]]),
+as the
+[[akman_sissokho_2025_transversal_coset_partitions_groups/_index|source card]]
+states.

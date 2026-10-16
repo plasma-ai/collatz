@@ -103,12 +103,5 @@ Theorem 3.2 (p. 5), and the dynamical Theorem 3.1 (p. 5).
 
 ## Bears on
 
-- [[../wiki/problems/ramsey_theory/E0172/_index|Problem 172]]: the problem
-  asks for arbitrarily large finite $A$ with all sums and products of
-  distinct elements of $A$ in one color. The theorem puts in one color a
-  product $x_0\cdots x_s$ with sums of partial products and polynomial
-  values, among them the three-element pattern $\{x,x+y,xy\}$ of
-  [[moreira_2017_monochromatic_sums_products/corollary_1_5|Corollary 1.5]].
-  The paper does not derive from it the pattern $\{x,y,x+y,xy\}$, the case
-  $|A|=2$ apart from the requirement $x\neq y$, which it leaves open as
-  [[moreira_2017_monochromatic_sums_products/question_1_3|Question 1.3]].
+A possible technique for the affine branch maps of Collatz-type systems, as
+the [[moreira_2017_monochromatic_sums_products/_index|source card]] states.

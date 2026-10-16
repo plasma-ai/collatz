@@ -1,15 +1,20 @@
 ---
 name: mahler_1935_lattice_points_curves_genus_1
+title: "Mahler (1935): On the lattice points on curves of genus 1"
 desc: |
-  Shows cubic curves of genus 1 can carry arbitrarily many lattice points, with
-  infinitely many integers having more than (log k)^{1/4} representations as
-  sums of two cubes of positive integers.
+  For a cubic binary form F with integer coefficients and only simple linear
+  factors, some k with 0 < |k| <= e^{gamma t^4} has at least t integer
+  solutions of F(x, y) = k, so Thue equations have unboundedly many solutions
+  as k varies. Context for the many-solutions shape constraints audited
+  against L611's uniform-count import.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T16:39:21Z
 ---
 
-# mahler_1935_lattice_points_curves_genus_1
+# Mahler (1935): On the lattice points on curves of genus 1
 
 [[_index|..]]
 
@@ -61,15 +66,14 @@ solutions confined to a prescribed angle about the origin. Specializing the form
 and the angle in Theorem 5 gives Theorem 6, an infinite sequence k_1 < k_2 < ...
 of integers whose number of representations as a sum of two positive cubes
 exceeds the fourth root (log k_v)^{1/4}, and Theorem 7 the analog for k =
-pq(p+q); this lower bound on the multiplicity of sums of two cubes is the
-paper's bearing on problem 829. Theorems 9-14 push further: for any rational J
-and any t there is a cubic curve of absolute invariant J with at least t lattice
-points (Theorem 11, pp. 461-462), and for any f of exact degree 3 or 4 with
-rational coefficients some integer k != 0 makes k f(x) the square of an integer
-for at least t rational x (Theorem 12), with corollaries about quadratics that
-are perfect cubes or fourth powers at at least t integer arguments. The copy
-read for this card is a legible scan of the original paper, with some formulas
-garbled in its text layer but the theorem statements readable.
+pq(p+q). Theorems 9-14 push further: for any rational J and any t there is a
+cubic curve of absolute invariant J with at least t lattice points (Theorem 11,
+pp. 461-462), and for any f of exact degree 3 or 4 with rational coefficients
+some integer k != 0 makes k f(x) the square of an integer for at least t
+rational x (Theorem 12), with corollaries about quadratics that are perfect
+cubes or fourth powers at at least t integer arguments. The copy read for this
+card is a legible scan of the original paper, with some formulas garbled in its
+text layer but the theorem statements readable.
 
 Source: <https://carmamaths.org/resources/mahler/collected.html>. No notice is
 printed on the scan of the Proceedings article (pp. 431-466, "[Received and read
@@ -85,13 +89,6 @@ reserved."; the London Mathematical Society's page for its Journal describes
 that journal as "Hybrid open access" with rights and permissions handled by
 Wiley (https://www.lms.ac.uk/publications/jlms, read 2026-10-02), every other
 right reserved.
-
-**Bears on.** [[../wiki/problems/diophantine_problems/E0829/_index|#829]]:
-the problem asks whether the number of representations of n as a sum of two
-cubes is at most a power of log n. Theorem 6 gives infinitely many k with more
-than (log k)^{1/4} representations as a sum of two cubes of positive
-integers, so a bound by (log n)^c would need c >= 1/4. The paper proves no
-upper bound, which is what the problem asks for.
 
 **Results.**
 
@@ -126,3 +123,22 @@ and Theorem 15 (p. 464, on curves of genus 1 in space) are not given pages.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only, as an early many-solutions lower bound. The
+[[../wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|est_uniform_count_check lead]]
+reads bounds of this kind, Theorem 4 of
+[[erdos_stewart_tijdeman_1988_many_solutions/_index|Erdős–Stewart–Tijdeman (1988)]]
+with their Thue–Mahler Theorem 5 beside it, as shape constraints on solution
+counts, and finds that they do not contact the coefficient-uniform count that
+[[../wiki/theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]]
+imports at fixed dimension, rank and group. Theorem 1 here gives, for each form
+F as above and every large t, some k with 0 < |k| <= e^{gamma t^4} at which
+F(x,y) = k has at least t integer solutions; so where Thue's theorem makes each
+count finite, no bound on it is uniform in the right-hand side, and Theorems 6
+and 7 specialize this to sums of two positive cubes and to pq(p+q). The
+solutions need not be coprime (the paper says it cannot prove the same for
+primitive solutions, pp. 431-432), each count is at one right-hand side, and no
+equation here is a linear equation in a multiplicative group of fixed rank: the
+paper says nothing about L611's count at fixed (n, r), and no claim consumes it.

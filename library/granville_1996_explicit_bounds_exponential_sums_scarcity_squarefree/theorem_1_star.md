@@ -71,9 +71,8 @@ the published edition was not consulted.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0175/_index|Problem 175]]: for
-  $n\ge2082$ the theorem gives the problem's conclusion with the extra
-  information that the square comes from a prime at least $\sqrt{n/5}$. The
-  problem itself is settled by
-  [[granville_1996_explicit_bounds_exponential_sums_scarcity_squarefree/theorem_1|Theorem 1]],
-  which does not depend on the computation behind this theorem.
+- [[../wiki/theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]]:
+  context only; Lemma 2.2's carries in the two lowest base-$p$ digits of $n+n$
+  are a carry count of the kind L541's ledger records, as the
+  [[granville_1996_explicit_bounds_exponential_sums_scarcity_squarefree/_index|source card]]
+  says.

@@ -92,9 +92,7 @@ pp. 31--32) and the structural
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E1189/_index|Problem 1189]]: the
-  theorem counts minimal covering systems, not irreducible covering sets of
-  moduli. The problem's claim page for these authors deduces from it an
-  upper bound on the number of irreducible covering sets of size $k$, by
-  attaching covering residues to each such set; the paper itself does not
-  state that deduction.
+Context only, not a consumed result: the
+[[balister_2019_structure_number_erdos_covering_systems/_index|source card]]
+ties the paper to the residue-class partitions of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]].

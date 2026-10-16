@@ -6,8 +6,7 @@ desc: |
   the Beatty values floor(alpha n + beta), n up to N, lying in a residue
   class a mod q, uniform for q up to a small power of N when alpha is
   irrational of finite type; with Corollaries 5.5 and 5.6 it gives the
-  expected count of primes in a Beatty sequence, the one-prime statement
-  behind Problem 972.
+  expected count of primes in a Beatty sequence.
 created: 2026-09-18T15:30:00Z
 updated: 2026-10-08T01:29:58Z
 ---
@@ -105,9 +104,6 @@ the corollaries.
 
 ## Bears on
 
-- [[../wiki/problems/number_theory/E0972/_index|Problem 972]]: the quantitative one-prime
-  statement, that a Beatty sequence with $\alpha$ irrational of finite type
-  contains the expected number of primes, and their distribution in residue
-  classes; the problem asks for both $p$ and $\lfloor p\alpha\rfloor$ prime,
-  a two-prime condition the paper does not address, and its hypothesis
-  covers almost all $\alpha$, not every irrational $\alpha>1$.
+- [[../wiki/theory/models_computation/L21_fixed_level_obstruction/_index|L21]]:
+  context for the Beatty levels of log2(3), not a consumed result, as the
+  source card says.

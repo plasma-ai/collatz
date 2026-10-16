@@ -1,14 +1,20 @@
 ---
 name: conlon_2022_upper_logarithmic_density_monochromatic_subset_sums
+title: "Conlon–Fox–Pham (2022): The upper logarithmic density of monochromatic subset sums"
 desc: |
-  Determines the optimal constant for two-colorings: some color class has
-  subset sums of upper logarithmic density at least (2+sqrt 3)/4.
+  Every two-coloring of the positive integers has a class whose subset sums
+  have upper logarithmic density at least (2 + sqrt 3)/4, and this is best
+  possible; for r colors an explicit upper bound, with a completeness lemma
+  for the subset sums of one class of [N, eN). Context for the library's
+  logarithmic-density and Ramsey-complete sources.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
 updated: 2026-10-08T01:29:58Z
 ---
 
-# conlon_2022_upper_logarithmic_density_monochromatic_subset_sums
+# Conlon–Fox–Pham (2022): The upper logarithmic density of monochromatic subset sums
 
 [[_index|..]]
 
@@ -57,12 +63,11 @@ in [3] that in his construction the upper logarithmic density of both
 Sigma(A_i) is at most 3/4"; p. 3 adds that a weaker version of Lemma 2, "from
 which the bound c_r >= 1/2 easily follows, was previously claimed by Erdős [4,
 Theorem 3], though the proof of this statement was never published". The
-paper answers "a forty-year-old question of Erdős" (abstract), the question
-recorded as problem 1211, which asks how large the larger upper logarithmic
-density of S(A) and S(B) must be for a two-class partition. The concluding
-remarks (p. 9) conjecture that the bound of Theorem 1 is the value of c_r for
-every r >= 3 (Conjecture 10) and say the authors could not prove it without
-additional assumptions.
+paper answers "a forty-year-old question of Erdős" (abstract): how large the
+larger upper logarithmic density of S(A) and S(B) must be for a two-class
+partition. The concluding remarks (p. 9) conjecture that the bound of
+Theorem 1 is the value of c_r for every r >= 3 (Conjecture 10) and say the
+authors could not prove it without additional assumptions.
 
 Read status: claims checked for Theorem 1, the definitions of c_r and of the
 upper logarithmic density and the upper-bound argument, read clause by clause
@@ -72,11 +77,6 @@ proof of the lower bound for c_2 (pp. 3--8) was not read. Result page:
 [[conlon_2022_upper_logarithmic_density_monochromatic_subset_sums/theorem_1|theorem_1]].
 
 Source: <https://arxiv.org/abs/2105.15195>.
-
-**Bears on.** [[../wiki/problems/ramsey_theory/E1211/_index|#1211]] (Theorem 1, p. 2: the
-problem's quantity is c_2, determined as (2 + sqrt 3)/4 with the coloring by
-the parity of floor(log_{2+sqrt 3} log n) as the extremal partition; the
-history of the 1/2 and 3/4 figures on pp. 1 and 3)
 
 **Results.**
 
@@ -101,3 +101,23 @@ history of the 1/2 and 3/4 figures on pp. 1 and 3)
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The paper is additive number
+theory in the logarithmic-density setting: Theorem 1 measures subset-sum sets
+by upper logarithmic density, and Lemma 2 is a completeness statement, that
+for every partition of the integers of [N, eN) into r classes some class has
+subset sums containing every integer of [CN, C'N^2]. Logarithmic density is
+the density of [[tao_2019_almost_all_orbits/_index|Tao (2019)]]'s almost-all
+theorem, which
+[[../wiki/research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|L9's density-zero door]]
+sets against the constant-threshold bad set, and
+[[tao_2016_erdos_discrepancy/_index|Tao (2016)]] rests on logarithmically
+averaged correlations. Lemma 2 is kin to the Ramsey-complete sequences of
+[[burr_1985_ramsey_type_property_additive_number_theory/_index|Burr and Erdős (1985)]],
+whose card ties them, one remove away, to predecessor counting in the
+divergence area. The paper says nothing about the 3n + 1 map; its classes
+partition all positive integers and its sums are of distinct elements, which
+matches no orbit or predecessor set, so it supplies a density and completeness
+vocabulary, not an input. No claim or lead cites the source.

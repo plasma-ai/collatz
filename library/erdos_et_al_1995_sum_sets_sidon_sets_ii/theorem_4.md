@@ -56,7 +56,3 @@ $0\le u\le v\le2g-1$ has at most $g$ such pairs $(u,v)$ (Eqs.
 
 None outside the paper beyond the existence of Sidon sets of every finite
 size.
-
-## Bears on
-
-None among the corpus's problem pages: no problem page cites this result.

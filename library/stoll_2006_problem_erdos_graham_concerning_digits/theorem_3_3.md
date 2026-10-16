@@ -89,12 +89,3 @@ here.
 ## Dependencies
 
 Proposition 4.1 (p. 95); otherwise self-contained.
-
-## Bears on
-
-- [[../wiki/problems/number_theory/E0482/_index|Problem 482]]: Theorem 3.3 contains the
-  Graham--Pollak recurrence as one member ($w=\sqrt2$, $\varepsilon=1/2$,
-  $(m,l,k)=(1,0,0)$) of a family that produces the binary digits of every
-  positive real $w$; together with Theorem 3.4 and Beatty's theorem it gives
-  Corollary 3.5, which identifies what the original recurrence computes for
-  every starting value $m\notin\{-1,0\}$.

@@ -1,16 +1,20 @@
 ---
 name: promel_voigt_1983_canonical_partition_theorems_parameter_sets
-title: "Canonical partition theorems for parameter sets"
+title: "Prömel and Voigt (1983): Canonical partition theorems for parameter sets"
 desc: |
-  Proves a canonical Graham-Rothschild theorem for k-parameter words, with
-  the Erdős-Rado canonization theorem, a three-type canonical finite union
-  theorem and a canonical Schur theorem as corollaries.
+  Proves a canonical Graham-Rothschild theorem for k-parameter words, with the
+  Erdős-Rado canonization theorem, a three-type canonical finite union theorem
+  and a canonical Schur theorem as corollaries. A possible canonical form for
+  the Ramsey gluing of L529's record-jump lead and L527's tower door when the
+  colorings have unboundedly many colors.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T02:43:17Z
 updated: 2026-10-08T17:25:16Z
 ---
 
-# Canonical partition theorems for parameter sets
+# Prömel and Voigt (1983): Canonical partition theorems for parameter sets
 
 [[_index|..]]
 
@@ -78,19 +82,7 @@ colorings of two-element chains, each matched to a 1-canonical sequence
 (pp. 326--327).
 
 The paper is about canonical forms of colorings of parameter words and of
-finite unions; it contains no subset-sum or dissociativity statement. The
-corpus's research on Problem 774 lists it as a possible structural tool for
-a parameter-set encoding of additive relations. That use would have to name
-the encoding, the canonical form obtained, and why that form either
-preserves proportional dissociated subsets or forces a monochromatic signed
-relation; the theorem does not by itself produce a high-chromatic relation
-hypergraph. A later route in that research,
-[[../wiki/research/erdos_774/routes/parameter_word_limits|parameter_word_limits]],
-checks the paper's parameter-word definitions and Theorems C.3 and C.7 and
-records an obstruction: for a fixed alphabet encoded coordinatewise into
-conductor-disjoint odd-root groups, some finite coloring makes every
-monochromatic parameter-subspace image rationally independent, so these
-theorems give no relation-preserving amplification by themselves.
+finite unions.
 
 Read status: claims checked for the definitions of Section B and
 Definitions C.1 to C.6, Theorem C.7, its Lemma and Proposition 5, the
@@ -103,17 +95,6 @@ here is independently reviewed. Result pages:
 [[promel_voigt_1983_canonical_partition_theorems_parameter_sets/theorem_d_2|theorem_d_2]]
 and
 [[promel_voigt_1983_canonical_partition_theorems_parameter_sets/theorem_d_5|theorem_d_5]].
-
-**Bears on.** [[../wiki/problems/integer_sequences/E0774/_index|E0774]]: no
-result of the paper concerns the problem. The problem's research lists
-[[promel_voigt_1983_canonical_partition_theorems_parameter_sets/theorem_c_7|Theorem C.7]]
-as a candidate tool for canonizing colorings in a parameter-set encoding of
-subset-sum relations, and its route
-[[../wiki/research/erdos_774/routes/parameter_word_limits|parameter_word_limits]]
-records that, for fixed-alphabet coordinatewise encodings into
-conductor-disjoint odd-root groups, this theorem and Theorem C.3 supply no
-relation-preserving amplification by themselves. No application to the
-problem has been made.
 
 **Results.**
 
@@ -132,3 +113,25 @@ problem has been made.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Two divergence-side ideas glue finitely many relations with
+infinite Ramsey for pairs. The
+[[../wiki/research/spine_potential/no_divergent_orbit_l529/leads/record_jump_termination/_index|record-jump termination lead under L529]]
+restates no divergence as a cover of every composed record pair of every orbit
+by finitely many well-founded relations, glued by infinite Ramsey for pairs
+(the Podelski–Rybalchenko transition-invariant argument), and
+[[../wiki/research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_tower/_index|the tower door's Ramsey transition-invariant glue under L527]]
+colors undercut-event pairs by the joint sign regime of proved ledger
+comparisons. Both colorings have finitely many colors. The Erdős--Rado
+canonization theorem, which the paper states (p. 310) and derives from Theorem
+C.7 (pp. 322--323), is Ramsey's theorem for colorings with any number of
+colors: for k = 2 a coloring of pairs is, on some m-element set, constant,
+determined by the smaller element, determined by the larger, or one-to-one. It
+could replace the finite-color step if a cover needed unboundedly many
+relations, with the three nonconstant types still to be ruled out or used. It
+is a possible technique, not a consumed result: the paper's canonical theorems
+for pairs are finite (an m-element set inside a large enough n) while the
+gluing needs an infinite chain, it says nothing about orbits or well-founded
+relations, and no page cites it.

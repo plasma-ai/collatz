@@ -68,8 +68,4 @@ the published edition was not consulted.
 
 ## Bears on
 
-- [[../wiki/problems/factorials_binomials/E0378/_index|Problem 378]]: the
-  theorem gives, for each fixed $k$, a positive density of $n$ with
-  $\binom nk$ squarefree, and it is an input to
-  [[granville_1996_explicit_bounds_exponential_sums_scarcity_squarefree/theorem_5|Theorem 5]],
-  which answers the problem. On its own it does not answer the problem.
+None recorded in the corpus.

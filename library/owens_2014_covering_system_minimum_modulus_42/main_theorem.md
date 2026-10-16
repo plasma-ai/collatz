@@ -67,6 +67,7 @@ pages alone. The unconditional statement above is therefore attributed to
 Owens's thesis; this page does not label the local reconstruction as an
 independent complete proof of it.
 
-**Bears on.** [[../wiki/problems/covering_systems/E0002/_index|Problem 2]],
-as a lower bound of $42$ for the largest least modulus of a distinct
-covering system; it does not answer that problem's question.
+**Bears on.** Context for
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's non-lift congruence-cover route]],
+not a consumed result, as the
+[[owens_2014_covering_system_minimum_modulus_42/_index|source card]] says.

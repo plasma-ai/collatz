@@ -58,8 +58,7 @@ $t+1$, contribute at least $\prod_{t=1}^{r-1}t/(t+1)=1/r$.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0274/_index|Problem 274]]: a
-  partition of $G$ into $k>1$ cosets is a nontrivial uniform cover, so
-  under either hypothesis it has two cosets of subgroups with equal index.
-  The corollary needs subnormality only for the subgroups of index at least
-  $p$, and it does not settle the problem.
+No corpus page consumes this result; the card's Bears on section gives its
+context for
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka
+21.74]].

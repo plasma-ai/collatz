@@ -4,8 +4,8 @@ title: "Question (p. 147): is the set of numbers 2^m 3^n an essential component?
 desc: |
   Ruzsa's record of Erdős's question whether the set of numbers of the form
   2^m 3^n is an essential component, with the survey's definition of an
-  essential component; the question of Problem 1146 in the survey's words,
-  left unanswered by its author, who has no plausible guess.
+  essential component; the question in the survey's words, left unanswered
+  by its author, who has no plausible guess.
 created: 2026-09-22T00:00:00Z
 updated: 2026-10-08T01:29:58Z
 ---
@@ -27,8 +27,7 @@ form $2^m3^n$, and Erdős often asked whether it is an essential component
 or not; I do not even have a plausible guess."
 
 The survey attributes the question to Erdős's repeated asking and gives no
-written source for it. It is the question of Problem 1146, with the
-Schnirelmann-density form of the definition.
+written source for it.
 
 **Source.** I. Z. Ruzsa, Erdős and the Integers, J. Number Theory 79
 (1999), 115--163; the definition on printed p. 146 (PDF p. 32 of the
@@ -61,8 +60,7 @@ None.
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E1146/_index|Problem 1146]]: the problem's question
-  and definition in the words of its only cited source; the survey records
-  no result on the set $\{2^m3^n\}$ and leaves the question unanswered
-  (its author has "not even ... a plausible guess"), so the page's status
-  is unchanged.
+- [[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle equation]]:
+  context only; its numerator is a sum of numbers $2^a3^b$, and a question
+  on the density of sumsets with the set of all such numbers says nothing
+  about that sum.

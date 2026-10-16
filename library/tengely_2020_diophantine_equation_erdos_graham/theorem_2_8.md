@@ -59,9 +59,6 @@ for $k\le8$.
 
 ## Bears on
 
-- [[../wiki/problems/diophantine_problems/E0261/_index|Problem 261]]: for
-  a given $n$ and number of terms $k$, the theorem bounds every term of a
-  representation of $n/2^n$, so whether one exists is a finite search. It
-  gives no bound on $k$ in terms of $n$, so it does not reduce the problem's
-  second question to a finite computation for any $n$, and it does not touch
-  the other two questions.
+Context only, for [[../wiki/theory/g0_cycles/_index|the cycle area]]; the
+[[tengely_2020_diophantine_equation_erdos_graham/_index|source card]] states
+the tie.

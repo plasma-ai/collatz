@@ -57,7 +57,3 @@ reviewed.
 
 - [[matomaki_2016_multiplicative_functions_short_intervals/theorem_2|Theorem 2]] (qualitative form), or Theorem 4 (p. 1021) for the stated
   $C(\varepsilon)$.
-
-## Bears on
-
-No Erdős problem page of the corpus cites this corollary.

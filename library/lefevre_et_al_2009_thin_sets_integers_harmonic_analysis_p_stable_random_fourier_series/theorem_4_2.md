@@ -51,8 +51,9 @@ See
 
 ## Bears on
 
-- [[../wiki/problems/integer_sequences/E0774/_index|Problem 774]]: background
-  only. At $q=1$ the paper's comment after Theorem 4.3 gives $s=1$, and
-  $1$-Rider sets are the Sidon sets by Rider's theorem (p. 4); the equivalence
-  then concerns Sidon sets and does not address finite decomposition into
-  dissociated sets.
+- [[../wiki/research/g0_cycles/real_relaxation_barrier_l5/doors/s_unit_subspace_recast/_index|L5's S-unit door]]
+  and
+  [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/staircase_descent_theorem/_index|L526's staircase descent lead]]:
+  background only; the
+  [[lefevre_et_al_2009_thin_sets_integers_harmonic_analysis_p_stable_random_fourier_series/_index|source card]]
+  states the tie.

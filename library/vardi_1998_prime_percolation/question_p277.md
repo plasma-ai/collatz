@@ -32,12 +32,3 @@ reference on p. 289. The edition read is identified on the
 [[vardi_1998_prime_percolation/_index|source card]].
 
 **Read depth.** Claims checked: the passage was read on the printed page.
-
-## Bears on
-
-- [[../wiki/problems/primes/E1212/_index|#1212]]: the question's graph has
-  the problem's adjacency (two integer points at distance one differ by $\pm1$
-  in one coordinate) on the coprime pairs of the whole plane, not only of
-  $\mathbb N^2$, and without the problem's conditions $\min(x,y)>1$ and a
-  composite coordinate; it asks about density, not about a path to infinity.
-  The paper proves nothing about it.

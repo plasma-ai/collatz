@@ -45,7 +45,3 @@ gives the integer $k$.
 ## Dependencies
 
 None outside the paper's own method.
-
-## Bears on
-
-No Erdős problem in the corpus.

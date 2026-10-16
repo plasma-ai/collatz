@@ -1,16 +1,20 @@
 ---
 name: ramsey_graham_2006_permutation_extension_planar_quasi_independent_subsets_roots_unity
-title: "Permutation and extension for planar quasi-independent subsets of the roots of unity"
+title: "Ramsey–Graham (2006): Permutation and extension for planar quasi-independent subsets of the roots of unity"
 desc: |
   Characterizes the permutations of the n-th roots of unity that preserve
   their quasi-independent or independent subsets in the plane, and bounds the
-  largest quasi-independent subset as a prime factor of n is enlarged.
+  largest quasi-independent subset as a prime factor of n is enlarged; a
+  possible technique for the signed vanishing sums of roots of unity at
+  L526's small-order strata sieve.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-18T02:43:17Z
 updated: 2026-10-08T16:43:12Z
 ---
 
-# Permutation and extension for planar quasi-independent subsets of the roots of unity
+# Ramsey–Graham (2006): Permutation and extension for planar quasi-independent subsets of the roots of unity
 
 [[_index|..]]
 
@@ -93,13 +97,6 @@ $\Psi(pqr)\ge\phi(pqr)+5$ for odd primes $p<q<r$ with $5<q$
 (Corollary 4.3.2(2)), and records that it is not known whether
 $\Psi(n)-\phi(n)$ is unbounded (p. 17).
 
-For E0774, these results are most useful operationally: quotient candidate
-blocks by coordinatewise symmetry, transport a good configuration to larger
-prime boxes, and test whether a recursively enlarged family retains a uniform
-extraction ratio. They do not by themselves force high chromatic number, and
-the construction still lives among planar roots of unity rather than positive
-integers.
-
 **Read status.** Claims checked: Theorems 1.2.1, 1.2.2, 3.1.2 and 4.1.1 and
 Corollaries 2.1.3 and 2.1.4 were read clause by clause on the printed pages.
 The proofs (pp. 4-15) were read but not checked step by step; Corollary 2.1.3
@@ -113,15 +110,40 @@ and Theorem 1.2.2(1) have no proof in the paper.
 [[ramsey_graham_2006_permutation_extension_planar_quasi_independent_subsets_roots_unity/theorem_3_1_2|Theorem 3.1.2]] (p. 8, with Corollary 3.1.4);
 [[ramsey_graham_2006_permutation_extension_planar_quasi_independent_subsets_roots_unity/theorem_4_1_1|Theorem 4.1.1]] (pp. 13-14).
 
-**Bears on.** [[../wiki/problems/integer_sequences/E0774/_index|E0774]]: in
-a torsion-free group such as $\mathbb C$, quasi-independence is the
-problem's dissociation, and the paper is motivated by whether the set of all
-roots of unity is a Sidon set, which by Pisier's theorem means proportional
-quasi-independence (p. 1). Its results describe the symmetries of
-quasi-independence among the $n$-th roots of unity and give lower bounds on
-$\Psi(n)$; they concern roots of unity, not sets of natural numbers, decompose
-no set into quasi-independent sets, and decide neither direction of the
-problem.
-
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** A possible technique, not a consumed result, for sub-problem
+(a) of
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/_index|the small-order strata sieve]]
+on [[../wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]].
+A set of roots of unity is quasi-independent when no sum over it with
+coefficients in $\{0,\pm1\}$, not all zero, vanishes; the paper is motivated
+by whether the set of all roots of unity is a Sidon set, which by Pisier's
+theorem means proportional quasi-independence (p. 1). The route's degenerate
+branch, $\Phi_d\mid R_d\ne0$, is a vanishing sum of $d$-th roots of unity, and
+its recorded witness $R_6=(T-1)(T^3+1)$ has coefficients in $\{0,\pm1\}$. The
+route repairs that branch with the classification of such sums into signed
+prime polygons due to Mann, to
+[[conway_jones_1976_trigonometric_diophantine_equations_vanishing_sums_roots_unity/_index|Conway and Jones]]
+and to Dvornicich and Zannier, and its probe checks 106,854 residual supports
+at $d\in\{6,18,28\}$. This paper offers two tools for such an enumeration.
+[[ramsey_graham_2006_permutation_extension_planar_quasi_independent_subsets_roots_unity/theorem_3_1_2|Theorem 3.1.2]]
+(every $n\ge2$) and
+[[ramsey_graham_2006_permutation_extension_planar_quasi_independent_subsets_roots_unity/theorem_1_2_1|Theorem 1.2.1]]
+(odd square-free $n$) list the permutations of $Z_n$ that carry
+quasi-independent sets to quasi-independent sets and independent sets to
+independent sets, so supports could be grouped for those two properties; the
+[[ramsey_graham_2006_permutation_extension_planar_quasi_independent_subsets_roots_unity/corollary_2_1_3|Empty Floor criterion]]
+checks a set that misses a whole coset coset by coset, for square-free $n$
+only, and of the route's orders only $d=6$ is square-free. The route's own
+test, whether a support's rational relations are spanned by the signed prime
+polygons it contains, is not a property these theorems address.
+The paper decomposes no given vanishing sum into polygons and says nothing
+about which polygon combinations closure words realize or about the
+characteristic-zero lift the route leaves open; the companion
+[[ramsey_graham_2006_planar_sidonicity_quasi_independence_multiplicative_subgroups_roots_unity/_index|Planar Sidonicity paper]]
+carries the relation-space results nearer to the route. No claim or lead
+cites the source.

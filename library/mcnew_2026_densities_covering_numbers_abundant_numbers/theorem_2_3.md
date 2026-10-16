@@ -25,8 +25,9 @@ The factor $\log\log x$ is outside the square root.
 
 The proof imports two precisely stated results:
 
-- [[number_theory/canfield_1983_problem_oppenheim_factorisatio_numerorum/corollary_p15|Canfield–Erdős–Pomerance's smooth-number corollary]]
-  on p. 15, including its uniform range and error bound;
+- Canfield–Erdős–Pomerance's smooth-number corollary, in their *On a problem
+  of Oppenheim concerning factorisatio numerorum* (1983), on p. 15, including
+  its uniform range and error bound;
 - [[norton_1994_frequencies_large_values_divisor_functions/theorem_1_11|Norton's Theorem 1.11]],
   specialized to the ordinary divisor function, as a one-sided upper tail
   bound with its exact threshold condition.
@@ -115,6 +116,7 @@ It does not use Lemma 4.10, Theorem 4.11 or any numerical density computation.
 
 ## Bears on
 
-- [[../wiki/problems/covering_systems/E0007/_index|Problem 7]]: counts possible primitive
-  covering periods and supports a density-existence argument; it does not
-  decide whether any are odd.
+Context for the congruence covers of
+[[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/nonlift_congruence_cover/_index|L568's nonlift_congruence_cover route]],
+as the [[mcnew_2026_densities_covering_numbers_abundant_numbers/_index|card]]
+states. No claim consumes it.

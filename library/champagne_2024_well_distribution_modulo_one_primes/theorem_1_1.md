@@ -75,12 +75,5 @@ and 3).
 
 ## Bears on
 
-- [[../wiki/problems/discrepancy/E0997/_index|Problem 997]]: the problem
-  asks whether, for every $\alpha$, the sequence $\{\alpha p_n\}$ is not
-  well-distributed. The theorem gives this conclusion for one irrational,
-  indeed transcendental, $\alpha$ (and the many variants the paper describes),
-  not for every $\alpha$. The paper's definition fixes a closed interval
-  $[a,b]$ and asks for the limit uniformly in the shift; the problem's
-  statement asks for a bound uniform in both the shift and the interval
-  $I\subseteq[0,1]$, so a failure in the paper's sense is a failure in the
-  problem's. The paper does not cite Erdős or the problem.
+Context only, through the source card's tie to
+[[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's 3/2 problem]].

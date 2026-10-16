@@ -1,90 +1,85 @@
 ---
 name: erdos_1997_some_my_favorite_problems_results
+title: "Erdős (1997): Some of My Favorite Problems and Results"
 desc: |
   Erdős's 1997 survey of his favorite problems in number theory,
-  polynomials, combinatorics and geometry, with their prizes: the Ramsey
-  limit and its constructive lower bound, the orders of r(3,n) and r(4,n),
-  hypergraph Ramsey bounds, the monochromatic unit-fraction question with
-  its reciprocal-sum thresholds, the degenerate Turán conjecture, prime
-  gaps, limit points of d_n/log n, an asymptotic formula for r_k(n), the
-  dilation question, Sidon completion and the convex polygon distance sum.
+  polynomials, combinatorics and geometry, stated with prizes and without
+  proofs; its number-theory section poses the ±1 discrepancy conjecture
+  that Tao later proved and the covering-congruence problems with their
+  2^k + p origin, context for orbit-word discrepancy and residue-class
+  covers.
+tags: []
+sources: []
 license: reserved
 created: 2026-09-22T00:00:00Z
-updated: 2026-10-14T01:26:18Z
+updated: 2026-10-16T00:44:01Z
 ---
 
-# erdos_1997_some_my_favorite_problems_results
+# Erdős (1997): Some of My Favorite Problems and Results
 
 [[_index|..]]
 
 [[erdos_1997_some_my_favorite_problems_results/conjecture_p54|conjecture_p54]]: Erdős's 1997 statement of his conjecture that every finite Sidon sequence
 extends to a Singer perfect difference set modulo p^2+p+1 for some prime
 power p, his remark that it is perhaps too optimistic, and the weaker
-conjecture on completing to a Sidon sequence with a_n < (1+ε) n^2; the
-origin wording of Problem 707.
+conjecture on completing to a Sidon sequence with a_n < (1+ε) n^2.
 
 [[erdos_1997_some_my_favorite_problems_results/conjecture_p65|conjecture_p65]]: Erdős's 1997 statement that for n points forming a convex polygon, with
 s_i the number of pairs at the i-th distance, he conjectured and Fishburn
 proved that the sum of the squares of the s_i is below c n^3, with the
 regular n-gon conjecture and the prize conjecture (5.3) for point sets
-without convexity; the origin wording of Problem 94.
+without convexity.
 
 [[erdos_1997_some_my_favorite_problems_results/display_2_20|display_2_20]]: Erdős's 1997 dilation question: a sequence of reals above one with
 |kα_i − α_j| ≥ 1 for all i ≠ j and all k generalizes a primitive
-sequence; the printed question on the reciprocal sums, whose signs are
-the reverse of erdosproblems.com's, and the prize offer; the origin wording of
-Problem 143.
+sequence; the printed question on the reciprocal sums, whose signs read
+as reversed by a misprint, and the prize offer.
 
 [[erdos_1997_some_my_favorite_problems_results/display_2_21|display_2_21]]: Erdős's 1997 prime-gap passage: his 1934 bound, Rankin's 1938 factor, the
 conjecture that the Rankin bound holds for every constant c infinitely
-often (the offer lowered) and the new offer for d_n > (log n)^{1+ε}; the
-origin wording of Problem 4.
+often (the offer lowered) and the new offer for d_n > (log n)^{1+ε}.
 
 [[erdos_1997_some_my_favorite_problems_results/display_4_2|display_4_2]]: Erdős's 1997 statement of the Erdős–Szekeres bounds on the diagonal
 Ramsey number, his offers of prizes for the existence and for
 the value of the limit of f(n)^{1/n} with the guess c = 2,
-and his offer for a constructive exponential lower bound; the
-origin wording of Problems 77 and 78.
+and his offer for a constructive exponential lower bound.
 
 [[erdos_1997_some_my_favorite_problems_results/display_4_3|display_4_3]]: Erdős's 1997 statement of the Erdős–Hajnal–Rado bounds on the two-color
 Ramsey number of the complete 3-uniform hypergraph, his belief that the
 double-exponential upper bound is the truth, the Erdős–Hajnal unbalanced
 triples result that seems to favor the lower bound, the criterion that
 would make him doubt the upper bound, and Hajnal's four-color bound
-r_3(n,n,n,n) > 2^{c 2^n}; the erdosproblems.com form of the bounds for
-Problem 564.
+r_3(n,n,n,n) > 2^{c 2^n}.
 
 [[erdos_1997_some_my_favorite_problems_results/display_4_4|display_4_4]]: Erdős's 1997 statement of the Erdős–Graham question whether every
 k-coloring of the integers at least 2 has a finite monochromatic set with
 reciprocal sum one, with the threshold f(k), the every-positive-rational
 conjecture, and the density forms: a reciprocal sum growing faster than
 (log log n)^2 should force a unit subsum, and a reciprocal sum above
-c log n is believed to; the origin wording of Problems 46 and 47.
+c log n is believed to.
 
 [[erdos_1997_some_my_favorite_problems_results/display_4_5|display_4_5]]: Erdős's 1997 statement, attributed to Simonovits and himself, of the
-degenerate Turán conjecture with the parameter shifted by one from
-erdosproblems.com's, the remark that it is open even for r = 3, the companion
+degenerate Turán conjecture with its parameter one more than the
+degeneracy, the remark that it is open even for r = 3, the companion
 lower-bound conjecture for graphs with an induced subgraph of minimum
-degree at least r, and the prize offers; the origin wording of
-Problem 146.
+degree at least r, and the prize offers.
 
 [[erdos_1997_some_my_favorite_problems_results/problem_p51|problem_p51]]: Erdős's 1997 statement of the progression-free function r_k(n), the
 bounds on r_3(n) he lists as current records, and his offers of prizes
 for r_3(n) < n/(log n)^c for every c and for any
-asymptotic formula for r_k(n); the origin wording of Problems 140 and 142.
+asymptotic formula for r_k(n).
 
 [[erdos_1997_some_my_favorite_problems_results/problem_p62|problem_p62]]: Erdős's 1997 account of the off-diagonal Ramsey numbers: the bounds
 c_1 n^2/log n < r_2(3,n) < c_2 n^2/log n credited to Ajtai, Komlós and
 Szemerédi and to Kim, the wish for an asymptotic formula for r_2(3,n),
 his former expectation r_2(4,n) > n^{3−ε} and
 r_2(k,n) > n^{k−1}/(log n)^2 now doubted, Spencer's c n^{5/2} and the
-printed upper bound r_2(ℓ,n) < c n^{ℓ−1}/log n; the origin wording of
-Problems 165 and 166.
+printed upper bound r_2(ℓ,n) < c n^{ℓ−1}/log n.
 
 [[erdos_1997_some_my_favorite_problems_results/remark_p58|remark_p58]]: Erdős's 1997 sentence that he and Ricci proved the set of limit points of
 the normalized prime gaps d_n/log n has positive measure, with the
 expectation that the limit points are everywhere dense and the note on
-Maier's partial results; the origin wording of Problem 5.
+Maier's partial results.
 
 ***
 
@@ -96,8 +91,7 @@ Hungarian Academy of Sciences, Budapest (head of p. 47). The chapter opens
 Part I, "Early Days", of the volume (contents, p. XI), after the editors'
 introduction (pp. 45--46), which presents it as a typical Erdős problem
 article of the period, unusual only in ranging over all of his fields
-(p. 46). Cited as [Er97c] on the problem pages, the erdosproblems.com
-key. The volume's copyright page prints "© Springer-Verlag Berlin
+(p. 46). The volume's copyright page prints "© Springer-Verlag Berlin
 Heidelberg 1997", "Softcover reprint of the hardcover 1st edition 1997",
 ISBN-13 978-3-642-64394-1, e-ISBN-13 978-3-642-60408-9 and the volume DOI
 10.1007/978-3-642-60408-9; the editors' memorial note (an unnumbered page,
@@ -108,9 +102,8 @@ that Erdős had died on 20 September 1996. The chapter's 21 references
 journal papers by others (Choi [2], Crocker [3], Gallagher [14] and
 Romanoff [20]); among them [12] is
 [[erdos_1980_old_new_problems_results_combinatorial_number_theory/_index|erdos_1980_old_new_problems_results_combinatorial_number_theory]]
-and [19] is the volume from which
-[[ramsey_theory/erdos_1990_problems_results_graphs_hypergraphs_similarities_differences/_index|erdos_1990_problems_results_graphs_hypergraphs_similarities_differences]]
-is extracted.
+and [19] is the volume from which P. Erdős, *Problems and results on graphs
+and hypergraphs: similarities and differences* (1990), is extracted.
 
 The copy read for this card is the whole eBook of Volume I, from which the
 chapter was read: 413 PDF pages (front matter pp. I--XVI and printed
@@ -134,8 +127,8 @@ translation, reprinting and reuse of illustrations among them, on the
 volume's copyright page (PDF p. 5), which covers the chapter, every other
 right reserved.
 
-Read status: claims checked for the passages the citing problems consume,
-each read clause by clause on the page images of PDF pp. 62, 65--66, 69,
+Read status: claims checked for the passages listed here, each read clause
+by clause on the page images of PDF pp. 62, 65--66, 69,
 72--73 and 77--80 (printed pp. 47, 50--51, 54, 57--58 and 62--65): the title
 page (p. 47), the definition of $r_k(n)$ (p. 50), the $r_3(n)$ bounds and the
 two offers (p. 51), the Singer passage and the Sidon completion conjecture (p.
@@ -182,12 +175,12 @@ have come to carry cash prizes.
   1/4$; the two offers paged on
   [[erdos_1997_some_my_favorite_problems_results/problem_p51|problem_p51]]
   (a prize for $r_3(n)<n/(\log n)^c$ for every $c$, a prize for an asymptotic
-  formula for $r_k(n)$, which he calls probably unattackable at present) and
-  quoted under #142 below. Szemerédi's 1974 theorem and its
-  prize, Furstenberg; the conjecture (2.5) that $\sum1/a_k=\infty$ forces
-  arbitrarily long progressions; consecutive primes in
-  progression; p. 52: display (2.6) on $\sum1/a_i$ against $\ln W(k)$ for
-  $k$-progression-free sequences, and $W(3)=9$, $W(4)=35$, $W(5)=178$.
+  formula for $r_k(n)$, which he calls probably unattackable at present).
+  Szemerédi's 1974 theorem and its prize, Furstenberg; the conjecture (2.5)
+  that $\sum1/a_k=\infty$ forces arbitrarily long progressions; consecutive
+  primes in progression; p. 52: display (2.6) on $\sum1/a_i$ against
+  $\ln W(k)$ for $k$-progression-free sequences, and $W(3)=9$, $W(4)=35$,
+  $W(5)=178$.
 - § 2, pp. 52--55 (p. 54 page image): Sidon's two questions;
   $c_1\log n<f(n)<c_2\log n$ (2.7) by a random sequence, the Erdős--Turán
   conjecture $\limsup f(n)=\infty$, a prize for a constructive
@@ -275,152 +268,11 @@ have come to carry cash prizes.
 
 ## Compiled scope
 
-The chapter is compiled at statement depth for the passages the fifteen
-citing problem pages consume, read clause by clause on the page images and
-quoted or restated above or on the eleven result pages. The other passages are
-summarized from the text layer for identification only. The chapter proves
-nothing, and nothing here is independently reviewed. The prizes are
-recorded as printed in 1997; several differ from erdosproblems.com's (the
-erdosproblems.com prize for Problem 4 is here smaller, moved to (2.21); Problem
-142's asymptotic formula carries a smaller prize here; Problems 46, 94 and 707
-carry no offer here).
-
-**Bears on.** [[../wiki/problems/primes/E0004/_index|#4]], as the
-erdosproblems.com source Er97c: p. 58 (PDF p. 73), "I used to offer \$10000 for
-a proof that $d_n>c\log n\log\log n\log\log\log\log n/(\log\log\log n)^2$ holds
-for every $c$ and infinitely many $n$. However, I would now like to offer only
-\$5000 for this conjecture, and instead offer \$10000 for a proof that
-$d_n>(\log n)^{1+\epsilon}$ (2.21) for some $\epsilon>0$", with Erdős's
-1934 bound and Rankin's 1938 factor; paged on
-[[erdos_1997_some_my_favorite_problems_results/display_2_21|display_2_21]].
-[[../wiki/problems/primes/E0005/_index|#5]], as the erdosproblems.com source
-Er97c: p. 58 (PDF p. 73), "Ricci and I proved that the set of limit points of
-$d_n/\log_n$ [sic] has positive measure. No doubt they are everywhere dense"
-($\log_n$ so printed, for $\log n$), with the note that the strongest partial
-results are Maier's and that Erdős has paid him a prize on more than one
-occasion for some of them; paged on
-[[erdos_1997_some_my_favorite_problems_results/remark_p58|remark_p58]].
-[[../wiki/problems/unit_fractions/E0046/_index|#46]], as the erdosproblems.com
-source Er97c: p. 63 (PDF p. 78), introduced as an old conjecture of Graham and
-Erdős that he places where Ramsey theory meets number theory, and posed as: "Is
-it true that no matter how one $k$-colors the integers $\ge2$ one can always
-find a solution to $1=\sum_{a\in A}\frac1a$, for a finite monochromatic subset
-$A$? (4.4)", which they could not prove even for $k=2$, with the threshold
-$f(k)$ and the every-positive-rational conjecture; no prize is printed for
-(4.4); paged
-on
-[[erdos_1997_some_my_favorite_problems_results/display_4_4|display_4_4]].
-[[../wiki/problems/unit_fractions/E0047/_index|#47]], as the erdosproblems.com
-source Er97c: pp. 63--64 (PDF pp. 78--79), the reciprocal-sum thresholds after
-(4.4): for integers $1<a_1<\cdots\le a_k\le n$ with $\sum_{i\le k}1/a_i>f(n)$,
-whether $f(n)/(\log\log n)^2\to\infty$ forces a subsequence of the $a_i$ whose
-reciprocals sum to exactly $1$; the "strongest conjecture", an absolute
-constant $c$ with the threshold $(c\pm\epsilon)(\log\log n)^2$; and the
-belief that $\sum_{a_i<n}\frac1{a_i}>c\log n$ already forces a solution of
-(4.4) among the $a_i$, the problem's $\delta\log N$ form; paged on
-[[erdos_1997_some_my_favorite_problems_results/display_4_4|display_4_4]].
-[[../wiki/problems/ramsey_theory/E0077/_index|#77]], as the erdosproblems.com
-source Er97c: p. 62 (PDF p. 77), with $f(n)$ the smallest integer satisfying
-$f(n)\to(n)_2^2$, that is $f(n)=r_2^2(n,n)$: "I offer \$100 for a proof that
-$\lim_{n\to\infty}f(n)^{1/n}$ exists, and \$250 for the value $c$ of this
-limit"; (4.2) gives $\sqrt2\le c\le4$, he asks "Perhaps $c=2$?", and he
-remarks that these questions had seen almost no progress; paged on
-[[erdos_1997_some_my_favorite_problems_results/display_4_2|display_4_2]].
-[[../wiki/problems/ramsey_theory/E0078/_index|#78]], as the erdosproblems.com
-source Er97c: p. 62 (PDF p. 77), noting that his proof of the lower bound in
-(4.2) is nonconstructive: "I offer \$100 for a constructive proof that
-$f(n)>(1+\epsilon)^n$", with Frankl and Wilson's constructive
-$f(n)>n^{c\log n}$ as the record; paged on
-[[erdos_1997_some_my_favorite_problems_results/display_4_2|display_4_2]].
-[[../wiki/problems/distance_problems/E0094/_index|#94]], as the
-erdosproblems.com source Er97c: p. 65 (PDF p. 80): for $x_1,\ldots,x_n$ the
-vertices of a convex polygon in the plane, with $s_i$ the number of the
-$\binom n2$ distances $d(x_i,x_j)$ equal to the $i$-th distance $u_i$ (so
-$\sum_is_i=\binom n2$), "I conjectured and Fishburn proved that
-$\sum_is_i^2<cn^3$", followed by the regular $n$-gon conjecture and (5.3) for
-point sets not assumed convex; the theorem is stated without proof or reference,
-Fishburn's paper "Distances in Convex Polygons" being in Volume II of the same
-work (contents, p. XV); paged on
-[[erdos_1997_some_my_favorite_problems_results/conjecture_p65|conjecture_p65]].
-[[../wiki/problems/additive_combinatorics/E0140/_index|#140]], as the
-erdosproblems.com source Er97c: p. 51 (PDF p. 66), "I offer \$500 for a proof
-that $r_3(n)<n/(\log n)^c$ for every $c$", the problem's statement and its
-prize, in the chapter's $r_3(n)$ (the smallest size forcing a 3-term
-progression, one more than erdosproblems.com's $r_3(N)$, which leaves the bound
-unchanged); paged on
-[[erdos_1997_some_my_favorite_problems_results/problem_p51|problem_p51]].
-[[../wiki/problems/additive_combinatorics/E0142/_index|#142]], as the
-erdosproblems.com source Er97c: pp. 50--51 (PDF pp. 65--66), the definition of
-$r_k(n)$ as the smallest $t$ forcing a $k$-term progression (one more than
-erdosproblems.com's largest progression-free size), the $r_3(n)$ bounds, and "I
-offer \$500 for a proof that $r_3(n)<n/(\log n)^c$ for every $c$, and \$1000 for
-any asymptotic formula for $r_k(n)$. This is probably unattackable at present";
-paged on
-[[erdos_1997_some_my_favorite_problems_results/problem_p51|problem_p51]].
-[[../wiki/problems/divisors/E0143/_index|#143]], as the erdosproblems.com source
-Er97c: pp. 57--58 (PDF pp. 72--73): for real numbers
-$1<\alpha_1<\alpha_2<\cdots$ with $|k\alpha_i-\alpha_j|\ge1$ for all $i\ne j$
-and all $k$ (display (2.20)), a condition which for integers $\alpha_i$ says
-that no $\alpha_i$ divides another $\alpha_j$, the question as posed: "Does
-(2.20) imply $\sum_i\frac1{\alpha_i\log\alpha_i}=\infty$ or
-$\frac1{\log x}\sum_{\alpha_i<x}\frac1{\alpha_i}\to\infty$ as
-$x\to\infty$? [sic]" and "I offer \$500 for settling this annoying
-diophantine problem"; the printed question has the signs reversed relative
-to the erdosproblems.com statement (recorded on the result page); paged on
-[[erdos_1997_some_my_favorite_problems_results/display_2_20|display_2_20]].
-[[../wiki/problems/extremal_graph_theory/E0146/_index|#146]], as the
-erdosproblems.com source Er97c: p. 64 (PDF p. 79), "Simonovits and I conjectured
-long ago that if $H$ is bipartite and every induced subgraph of $H$ has a vertex
-of degree $<r$, then $T_n(H)<cn^{2-1/(r-1)}$. (4.5)", which he says is open even
-for $r=3$, with the companion lower-bound conjecture and "I offer \$500 for a
-proof or disproof of each of our conjectures"; the printed parameter $r$
-is erdosproblems.com's $r$ plus one, so (4.5) is the erdosproblems.com statement
-and "open even for $r=3$" is its case $r=2$; the attribution to Simonovits and
-Erdős jointly is in Erdős's own words; paged on
-[[erdos_1997_some_my_favorite_problems_results/display_4_5|display_4_5]].
-[[../wiki/problems/ramsey_theory/E0165/_index|#165]], as the erdosproblems.com
-source Er97c: p. 62 (PDF p. 77), the bounds
-$\frac{c_1n^2}{\log n}<r_2(3,n)<\frac{c_2n^2}{\log n}$ stated as now known, the
-upper bound credited to Ajtai, Komlós and Szemerédi and the recent lower bound
-to J. H. Kim's probability arguments, then the wish as posed: "It would be nice
-to have an asymptotic formula for $r_2(3,n)$"; no prize is attached to this wish
-here; paged on
-[[erdos_1997_some_my_favorite_problems_results/problem_p62|problem_p62]].
-[[../wiki/problems/ramsey_theory/E0166/_index|#166]], as the erdosproblems.com
-source Er97c: pp. 62--63 (PDF pp. 77--78), his former expectation that
-probabilistic arguments would establish $r_2(4,n)>n^{3-\epsilon}$ and, for each
-fixed $k$ and all large $n$, $r_2(k,n)>\frac{n^{k-1}}{(\log n)^2}$, retracted in
-his words: "It now seems that I am wrong and new ideas will be required", with
-Spencer's $cn^{5/2}$ as the current lower-bound record for $r_2(4,n)$ and the
-upper bound $r_2(\ell,n)<cn^{\ell-1}/\log n$ for fixed $\ell$ credited to the
-Ajtai--Komlós--Szemerédi proof; the chapter states the problem as a former
-expectation, not
-as a conjecture with a prize, and its Spencer bound carries no logarithmic
-factor; paged on
-[[erdos_1997_some_my_favorite_problems_results/problem_p62|problem_p62]].
-[[../wiki/problems/ramsey_theory/E0564/_index|#564]], as the erdosproblems.com
-source Er97c: p. 63 (PDF p. 78), the Erdős--Hajnal--Rado bounds
-$2^{cn^2}<r_3(n,n)<2^{2^n}$ (display (4.3)), then "We believe the upper bound is
-closer to the truth", qualified by an Erdős--Hajnal result that seems to favor
-the lower bound, the unbalanced triples result with $s=[(\log n)^{1/2}]$, the
-doubt criterion, and the four-color bound $r_3(n,n,n,n)>2^{c2^n}$, credited to
-Hajnal and called very strong evidence for the upper bound in (4.3); the
-erdosproblems.com form of the 1965 bounds, $2^{cn^2}<R_3(n)<2^{2^n}$, is (4.3)
-as printed here, and the four-color bound erdosproblems.com attributes to the
-1984 book is attributed here to Hajnal, without proof or reference; paged on
-[[erdos_1997_some_my_favorite_problems_results/display_4_3|display_4_3]].
-[[../wiki/problems/additive_bases/E0707/_index|#707]], as the erdosproblems.com
-source Er97c: p. 54 (PDF p. 69), the conjecture Erdős says he made many years
-ago: for every finite Sidon sequence $a_1<\cdots<a_t$ there are a prime power
-$p=q^\alpha$ and an extension
-$a_1<\cdots<a_t<a_{t+1}<\cdots<a_{p+1}<p^2+p+1$ forming a Singer perfect
-difference set modulo $p^2+p+1$; he adds that he now feels the conjecture
-"is perhaps too optimistic", followed by the weaker $(1+\epsilon)n^2$
-conjecture and
-(2.16); the modulus here allows a prime power $p=q^\alpha$ where the
-erdosproblems.com statement says a prime, and no prize is printed for it; paged
-on
-[[erdos_1997_some_my_favorite_problems_results/conjecture_p54|conjecture_p54]].
+The chapter is compiled at statement depth for the passages quoted or
+restated above or on the eleven result pages, read clause by clause on the
+page images. The other passages are summarized from the text layer for
+identification only. The chapter proves nothing, and nothing here is
+independently reviewed. The prizes are recorded as printed in 1997.
 
 **Results.** All are statements without proof.
 
@@ -459,3 +311,26 @@ on
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context only; no claim or lead consumes the chapter, which
+proves nothing. Two passages of § 2, read in the text layer only, touch the
+corpus. The first is the $\pm1$ discrepancy conjecture (pp. 55--56): for
+every sequence $f(n)=\pm1$ and every $c$ there is a $d$ with
+$\max_n|\sum_{k=1}^nf(kd)|>c$, offered with a prize and a stronger
+$c\log n$ form. The first form is the statement that
+[[tao_2016_erdos_discrepancy/_index|Tao (2016)]] proves as Corollary 1.2,
+which [[dynamics_symbolic|the symbolic-dynamics shelf]] reads under
+discrepancy across time indices: Collatz parity words encoded as signs meet
+its hypotheses, but unbounded sums along homogeneous progressions of indices
+are not a drift statement. The second is the covering-congruence passage
+(pp. 47--49): the systems (2.3) with distinct moduli, the question whether
+the least modulus can be arbitrarily large, the odd-moduli question and
+Schinzel's question, with Erdős's account of devising covering congruences
+for Romanoff's question on odd numbers not of the form $2^k+p$. Erdős's
+systems may overlap; a partition of $\mathbb Z$ into residue classes, the
+object of part (a) of
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka 21.74]],
+is a cover without overlaps, and the chapter says nothing about class
+transpositions or permutations of $\mathbb Z$.

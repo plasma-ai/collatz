@@ -103,14 +103,3 @@ probability $O(1/\log^4n)$, then along a sparse sequence and interpolated.
 Lemma 4.4.1 of R. Salem and A. Zygmund, Some properties of trigonometric
 series whose terms have random signs, Acta Math. 91 (1954), 245--301, cited
 on p. 374; Bernstein's inequality for trigonometric polynomials.
-
-## Bears on
-
-- [[../wiki/problems/polynomials/E0523/_index|Problem 523]]: the problem
-  asks about the power polynomial $\sum_{0\le k\le n}\epsilon_kz^k$ on
-  $\lvert z\rvert=1$, not the cosine polynomial. Since $f_n$ is the real part
-  of $\sum_{k=1}^n\varepsilon_ke^{ik\vartheta}$, the theorem's lower bound
-  gives the problem's maximum at least
-  $(1+o(1))\sqrt{n\log n}$ almost surely. The matching upper bound is the
-  paper's extension to power polynomials, stated on its
-  [[halasz_1973_result_salem_zygmund_concerning_random_polynomials/remark_p377|p. 377 page]].

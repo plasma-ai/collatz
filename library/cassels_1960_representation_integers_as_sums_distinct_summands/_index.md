@@ -1,14 +1,20 @@
 ---
 name: cassels_1960_representation_integers_as_sums_distinct_summands
+title: "Cassels (1960): On the representation of integers as the sums of distinct summands taken from a fixed set"
 desc: |
-  Gives a circle-method criterion under which every large integer is a sum of
-  distinct elements of a set, and shows growth and congruence do not suffice.
+  A circle-method criterion: a set whose dyadic counts outgrow log log n and
+  whose sums of ||a*theta||^2 diverge for every theta in (0,1) represents every
+  large integer as a sum of distinct elements, which Cassels says yields
+  Birch's theorem on sums of distinct p^a q^b; growth and congruence alone do
+  not suffice. Context for the sums of products 2^a 3^b in L2's cycle equation.
+tags: []
+sources: []
 license: unstated
 created: 2026-09-04T09:21:15Z
 updated: 2026-10-08T14:56:45Z
 ---
 
-# cassels_1960_representation_integers_as_sums_distinct_summands
+# Cassels (1960): On the representation of integers as the sums of distinct summands taken from a fixed set
 
 [[_index|..]]
 
@@ -63,8 +69,6 @@ C. The construction (Section 3, pp. 122–124) takes the integers d with
 quotients, from some point on; every sum of distinct elements then lies in a
 set of density epsilon/2.
 
-The paper states no result about the values of a polynomial.
-
 **Results.**
 [[cassels_1960_representation_integers_as_sums_distinct_summands/theorem_i|Theorem I]]
 (p. 111);
@@ -77,26 +81,6 @@ pp. 111–112 were read clause by clause on the printed pages. The proofs
 (Sections 2 and 3) were read for the proof pointers but not checked step by
 step.
 
-**Bears on.**
-
-- [[../wiki/problems/integer_sequences/E0254/_index|#254]]: Theorem I's
-  hypotheses imply the problem's (A(2n)-A(n) -> infinity and a divergent sum
-  of ||a*theta|| for every theta in (0,1)), so Theorem I gives the problem's
-  conclusion for the sets that meet its stronger hypotheses only.
-- [[../wiki/problems/diophantine_problems/E0246/_index|#246]]: Cassels states
-  that Birch's results on the representation of integers as sums of the
-  numbers p^α q^β for coprime p, q are an immediate consequence of
-  Theorem I (p. 111), without writing out the deduction.
-- [[../wiki/problems/integer_sequences/E0253/_index|#253]]: for
-  epsilon <= 1/2, the set of Theorem II has c_{n+1}/c_n -> 1 and infinitely
-  many elements, hence sums of distinct elements, in every infinite
-  arithmetic progression, while infinitely many integers are not such sums;
-  it satisfies the problem's hypotheses and fails its conclusion.
-- [[../wiki/problems/unit_fractions/E0283/_index|#283]]: the problem's page
-  records an attribution to this paper of the completeness of polynomial
-  values over distinct arguments; the paper states no such result, and
-  neither theorem involves the problem's condition on reciprocals.
-
 Source:
 <http://acta.bibl.u-szeged.hu/13906/1/math_021_fasc_003_004_111-124.pdf>, a
 14-page scan whose PDF page 1 is printed p. 111. No notice is printed on the
@@ -106,3 +90,23 @@ hosting repository's record shows no rights, license or terms statement
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
+
+## Bears on
+
+**Bears on.** Context, not a consumed result. The
+[[../wiki/theory/g0_cycles/L2_cycle_equation_admissibility/_index|cycle equation (L2)]]
+writes a cycle's element as rho_n/(2^n - 3^k), with rho_n a sum of distinct
+products 3^(k-i) 2^(q_i). Cassels states (p. 111) that Birch's theorem, that
+every sufficiently large integer is a sum of distinct numbers p^α q^β for
+coprime p, q > 1, follows at once from
+[[cassels_1960_representation_integers_as_sums_distinct_summands/theorem_i|Theorem I]].
+For p = 2 and q = 3 the theorem's second hypothesis is a fractional-part
+condition: it asks that the sum of ||2^a 3^b theta||^2 over all a, b >= 0
+diverge for every theta in (0, 1). The deduction is not written out; the
+effective form of Birch's theorem in the library is
+[[fang_2017_quantitative_form_erdos_birch_theorem/_index|Fang–Chen (2017)]].
+What the paper could supply is a circle-method route to which integers sums of
+products of powers of 2 and 3 reach. It says nothing about the cycle
+equation's sums, in which each power 3^(k-i) occurs once against strictly
+increasing powers of 2 and the total must be divisible by 2^n - 3^k, and it
+gives no constraint on cycles.
